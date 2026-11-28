@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 02:12:04",
+ "generated_at": "2026/11/29 02:32:00",
  "recent_days": 7,
  "industries": [
   {
@@ -138,12 +138,28 @@ window.INDUSTRY_DATA = {
      "zh": "具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽通境四个月融近亿"
     },
     {
+     "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
+     "link": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
+     "pubDate": "Fri, 27 Nov 2026 15:00:00 +0000",
+     "summary": "A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.",
+     "source": "KDnuggets",
+     "zh": "Blending Unsupervised Clustering Tasks with Scikit-LLM"
+    },
+    {
      "title": "颤抖吧剪辑师！你豆姐能直接操控剪映了！",
      "link": "https://zhidx.com/p/615139.html",
      "pubDate": "Fri, 27 Nov 2026 21:08:20 +0800",
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西11月27日报道，今天， 豆包工作宣布接入剪映官方插件 ，支持通过自然语言完成视频剪辑、多轮修改和多轨编辑。 用户只需要提供素材，再用一句话描述剪辑需求，豆包工作就能 调用剪映完成相关操作 ，还可以直接打开剪映草稿进行后续调整。 此外，此次接入还支持调用剪映Hub， 将文稿、代码、脚本或商品图转化为科普动画、知识短视频、短漫剧 等内容。 为了看看这套功能究竟好不好用，智东西准备了 口播、古风短视频、纪录片、二次元动漫和长视频 等不同类型的素材，让豆包工作直接完成剪辑。 一、实测一句话剪视频：口播表现最好，古风短视频",
      "source": "智东西",
      "zh": "颤抖吧剪辑师！你豆姐能直接操控剪映了！"
+    },
+    {
+     "title": "10 GitHub Repositories to Master AI Decision Models",
+     "link": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
+     "pubDate": "Fri, 27 Nov 2026 13:00:00 +0000",
+     "summary": "Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decisions.",
+     "source": "KDnuggets",
+     "zh": "10 GitHub Repositories to Master AI Decision Models"
     },
     {
      "title": "Hugging Face工程师新研究：20美元，让多智能体协同任务成功率大涨11倍",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸"
-    },
-    {
-     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-     "link": "https://huggingface.co/blog/video-trainium3",
-     "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
-    },
-    {
-     "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-     "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-     "pubDate": "Thu, 26 Nov 2026 22:06:40 +0000",
-     "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
-     "source": "MarkTechPost",
-     "zh": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano"
     }
    ]
   },
@@ -1738,12 +1738,12 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-     "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-     "pubDate": "Sat, 28 Nov 2026 17:53:02 +0000",
-     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 13 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
+     "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+     "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 18:15:00 +0000",
+     "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+     "source": "WIRED",
+     "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
     },
     {
      "title": "The Best Hatch Black Friday Deals (2026)",
@@ -1752,14 +1752,6 @@ window.INDUSTRY_DATA = {
      "summary": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30.",
      "source": "WIRED",
      "zh": "The Best Hatch Black Friday Deals (2026)"
-    },
-    {
-     "title": "The race is not inevitable",
-     "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
-     "pubDate": "Sat, 28 Nov 2026 17:45:23 +0000",
-     "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 4 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "The race is not inevitable"
     },
     {
      "title": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
@@ -1778,14 +1770,6 @@ window.INDUSTRY_DATA = {
      "zh": "阿富汗女性，连拥有一个名字都要抗争"
     },
     {
-     "title": "Computer Disease",
-     "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "pubDate": "Sat, 28 Nov 2026 17:12:25 +0000",
-     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 36 # Comments: 11",
-     "source": "Hacker News",
-     "zh": "Computer Disease"
-    },
-    {
      "title": "This new sports app is designed specifically for women’s sports",
      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
      "pubDate": "Sat, 28 Nov 2026 16:43:39 +0000",
@@ -1802,36 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "宝马新X5为什么没有把车身铸成一整块？"
     },
     {
-     "title": "GTA 6 Graphics Rendering: What We Know So Far",
-     "link": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
-     "pubDate": "Sat, 28 Nov 2026 16:35:03 +0000",
-     "summary": "Article URL: https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far Comments URL: https://news.ycombinator.com/item?id=50679288 Points: 12 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "GTA 6 Graphics Rendering: What We Know So Far"
-    },
-    {
      "title": "最会拍肥皂剧的拉美，被土耳其剧抄了后院",
      "link": "https://www.huxiu.com/article/4909240.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 00:33:09 +0800",
      "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 11月6日，Netflix宣布，将在2026年至2028年间向土耳其影视制作领域投入100亿土耳其里拉。过去十年，这家平台已经把90多部土耳其影视作品送向全球，其中不少进入过90多个国家的收视榜前十。 这笔预算公布前不到两个月，9月17日，土耳其悬疑剧《Not a Stranger》上线Netflix。开播第二周，它拿下970万次观看、6570万小时观看时长，登顶全球非英语剧集榜，并连续两周排在第一。 前五周累计观看量达到2470万次，成为Netflix迄今表现最好的土耳其原创剧集之一。 除了在巴西、阿根廷、沙特和埃及这些老市场照",
      "source": "虎嗅",
      "zh": "最会拍肥皂剧的拉美，被土耳其剧抄了后院"
-    },
-    {
-     "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-     "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-     "pubDate": "Sat, 28 Nov 2026 16:30:00 +0000",
-     "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-     "source": "WIRED",
-     "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
-    },
-    {
-     "title": "The Last Thing They Said",
-     "link": "https://socialhome.network/content/31594834",
-     "pubDate": "Sat, 28 Nov 2026 16:20:35 +0000",
-     "summary": "Article URL: https://socialhome.network/content/31594834 Comments URL: https://news.ycombinator.com/item?id=50679130 Points: 10 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "The Last Thing They Said"
     },
     {
      "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
@@ -1864,14 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 知识自动化 ，作者：林雪萍，原文标题：《林雪萍｜美国新关税对中国的明枪与暗箭》 美国的关税屠刀再次出鞘。美国贸易代表办公室USTR在11月25日出台的新关税条款露出了真面目。它出现了很多新鲜元素，下一步会成为中国和全球制造走向的关键风向标。 USTR此次出台的301关税（姑且称之为“新301”）公报，既有全新定义的概念，也充斥了大量交易性关税。可以说，这是美国从2018年以来，最为精心准备的一套关税进攻体系。然而它真正的意图，并非只有关税本身。这背后还有一个巨大的关税渔网，从第三方国家伏击中国。 新301给出了一个从未出现过的概念：“结构性产能过剩”。它的基本公式大概是“",
      "source": "虎嗅",
      "zh": "美国新关税对中国的明枪与暗箭"
-    },
-    {
-     "title": "Silently degrading the model's capabilities IS sabotage",
-     "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "pubDate": "Sat, 28 Nov 2026 15:55:54 +0000",
-     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 177 # Comments: 55",
-     "source": "Hacker News",
-     "zh": "Silently degrading the model's capabilities IS sabotage"
     },
     {
      "title": "图书作者指控英伟达做种盗版电子书",
@@ -1976,6 +1928,54 @@ window.INDUSTRY_DATA = {
      "summary": "美团Q3扭亏，利润修复下仍存长期增长待解问题。",
      "source": "钛媒体",
      "zh": "美团Q3扭亏：利润回来了，但“边界”问题没有"
+    },
+    {
+     "title": "资本泡沫破了，AI应用与中国公司的机会就来了",
+     "link": "https://www.tmtpost.com/8221264.html",
+     "pubDate": "Sat, 28 Nov 2026 20:55:15 +0800",
+     "summary": "算力便宜了，机会轮到应用。",
+     "source": "钛媒体",
+     "zh": "资本泡沫破了，AI应用与中国公司的机会就来了"
+    },
+    {
+     "title": "每日优鲜消失后，我在小象超市买不到“对味”",
+     "link": "https://www.tmtpost.com/8220757.html",
+     "pubDate": "Sat, 28 Nov 2026 20:55:05 +0800",
+     "summary": "生鲜赛道巨头收割，平价好货成为过往。",
+     "source": "钛媒体",
+     "zh": "每日优鲜消失后，我在小象超市买不到“对味”"
+    },
+    {
+     "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+     "link": "https://www.wired.com/story/best-black-friday-toy-deals-11-28-26/",
+     "pubDate": "Sat, 28 Nov 2026 12:49:46 +0000",
+     "summary": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
+     "source": "WIRED",
+     "zh": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys"
+    },
+    {
+     "title": "Best Dyson Vacuum Black Friday Deals (2026): Up to $400 Off",
+     "link": "https://www.wired.com/story/best-black-friday-dyson-vacuum-deals-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 12:42:31 +0000",
+     "summary": "If a Dyson vacuum is on yours (or a loved one’s) Christmas list, Black Friday is the best time to shop.",
+     "source": "WIRED",
+     "zh": "Best Dyson Vacuum Black Friday Deals (2026): Up to $400 Off"
+    },
+    {
+     "title": "有人进门就点名宁德时代，有人甩出5亿欧元清单，309家海外采购团挤爆深圳",
+     "link": "https://www.tmtpost.com/8221377.html",
+     "pubDate": "Sat, 28 Nov 2026 20:40:28 +0800",
+     "summary": "光储充出海买家多极化，但各地采购逻辑分化，中国企业须匹配差异化能力而非仅追求订单量。",
+     "source": "钛媒体",
+     "zh": "有人进门就点名宁德时代，有人甩出5亿欧元清单，309家海外采购团挤爆深圳"
+    },
+    {
+     "title": "AI短剧，正把游戏踹下吸金王座",
+     "link": "https://www.tmtpost.com/8221355.html",
+     "pubDate": "Sat, 28 Nov 2026 20:40:24 +0800",
+     "summary": "游戏这门年入三千亿的爽感生意，面临着被AI短剧高效绞杀的局面。",
+     "source": "钛媒体",
+     "zh": "AI短剧，正把游戏踹下吸金王座"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
+     "link": "https://www.gsmarena.com/report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686.php",
+     "pubDate": "Sat, 28 Nov 2026 19:09:02 +0100",
+     "summary": "According to a tipster on Weibo, Apple is preparing to go all out on the new iPhone 20 Pro. The manufacturer will reportedly delay the release of the standard version once again, likely pushing the release time frame to 2028, so that it can pour its efforts and resources into the anniversary iPhone ",
+     "source": "GSMArena",
+     "zh": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version"
+    },
     {
      "title": "The Reason NVIDIA's First GPU Was So Iconic",
      "link": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
@@ -2216,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "The OnePlus Pad Go 2 was launched in December of last year and now the company is allegedly preparing to unveil a new member of this family. According to a tipster on X, OnePlus is currently putting the finishing touches on the OnePlus Pad Go 2r. This device will apparently be launching in India on ",
      "source": "GSMArena",
      "zh": "The name of OnePlus' next tablet leaks along with its launch date"
-    },
-    {
-     "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
-     "link": "https://sspai.com/post/119686",
-     "pubDate": "Sat, 28 Nov 2026 08:47:47 +0800",
-     "summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ... 查看全文",
-     "source": "少数派",
-     "zh": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限"
     }
    ]
   },
@@ -2233,6 +2233,14 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
+     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
+     "source": "MarketWatch",
+     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
+    },
     {
      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
@@ -2370,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?"
     },
     {
-     "title": "MG宣布2027年起停产燃油车 其国内销量疲软、燃油车占比仅约2%",
-     "link": "http://www.eeo.com.cn/2026/1128/1106828.shtml",
-     "pubDate": "Sat, 28 Nov 2026 22:47:56 +0800",
-     "summary": "上汽MG内部人士对经济观察报表示，目前新能源产品MG4、MG07销量不断提升，MG新能源月销3万多辆，已经在国内新能源品牌中“上桌”，停产燃油车是趁势而为。",
-     "source": "经济观察网",
-     "zh": "MG宣布2027年起停产燃油车 其国内销量疲软、燃油车占比仅约2%"
-    },
-    {
      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
      "pubDate": "Sat, 28 Nov 2026 14:34:51 GMT",
@@ -2402,14 +2402,6 @@ window.INDUSTRY_DATA = {
      "zh": "What’s the most tax-efficient way to donate to charity?"
     },
     {
-     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-     "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 14:01:00 GMT",
-     "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-     "source": "MarketWatch",
-     "zh": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
-    },
-    {
      "title": "AI data center boom strains construction labor across the U.S.",
      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
      "pubDate": "Sat, 28 Nov 2026 14:00:01 GMT",
@@ -2426,22 +2418,6 @@ window.INDUSTRY_DATA = {
      "zh": "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims"
     },
     {
-     "title": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？",
-     "link": "http://www.eeo.com.cn/2026/1128/1106825.shtml",
-     "pubDate": "Sat, 28 Nov 2026 21:46:35 +0800",
-     "summary": "11月27日晚，多家媒体报道AI（人工智能）视频创作平台LibTV的母公司北京演语科技有限公司（以下简称“演语科技”）完成新一轮近2亿美元融资，投后估值达32亿美元。今年6月份演语科技以20.5亿美元估值完成3亿美元B+轮融资后，不到半年内估值再度跃升。 公开信息显示，演语科技成立于2023年，旗下拥有AI创作社区LiblibAI、设计智能体星流（海外版Lovart）和一站式AI视频创作平台LibTV。其中，LibTV已成为公司最大收入来源，...",
-     "source": "经济观察网",
-     "zh": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？"
-    },
-    {
-     "title": "资产负债统筹能力检验险企治理水平",
-     "link": "http://www.eeo.com.cn/2026/1128/1106824.shtml",
-     "pubDate": "Sat, 28 Nov 2026 21:46:16 +0800",
-     "summary": "■冷翠华 《保险公司资产负债管理办法》（以下简称《办法》）将于2027年1月1日起施行。《办法》进一步强化资产负债管理工作的重要性，压实保险公司董事会最终责任。资产负债管理成效，正是衡量保险公司治理成色的一把尺子，保险公司需要多维度完善机制，做好资产负债管理。 压实各层级责任，理顺资产负债管理的治理结构。保险公司董事会要统筹审定资产负债战略、重大产品方案、长期资产配置政策，持续跟踪错配风险...",
-     "source": "经济观察网",
-     "zh": "资产负债统筹能力检验险企治理水平"
-    },
-    {
      "title": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”",
      "link": "http://stock.eastmoney.com/news/11219,202611283942396292.html",
      "pubDate": "Sat, 28 Nov 2026 20:55:26 +0800",
@@ -2450,28 +2426,52 @@ window.INDUSTRY_DATA = {
      "zh": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”"
     },
     {
-     "title": "2027款岚图泰山开启预售 预售价43.99万元",
-     "link": "http://www.eeo.com.cn/2026/1128/1106814.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:47 +0800",
-     "summary": "智能化方面，新车搭载华为乾崑智驾ADS5四激光方案、鸿蒙座舱HarmonySpace6及双15.6英寸华为车载智慧双联屏。座舱采用六座布局，提供AI云舒座椅、双享零重力座椅、32扬声器Voyah Sound音响、13L双开门冷暖冰箱和二排21.4英寸顶屏等配置。",
-     "source": "经济观察网",
-     "zh": "2027款岚图泰山开启预售 预售价43.99万元"
+     "title": "11月28日晚间央视新闻联播要闻集锦",
+     "link": "http://finance.eastmoney.com/news/1345,202611283942394613.html",
+     "pubDate": "Sat, 28 Nov 2026 20:38:00 +0800",
+     "summary": "今日摘要 习近平总书记指出，要扎实做好非物质文化遗产的系统性保护，更好满足人民日益增长的精神文化需求，推进文化自信自强。党的十八大以来，以习近平同志为核心的党中央高度重视非遗保护传承工作，推动非遗在创造性转化、创新性发展中融入现代生活，焕发时代光彩。 系列报道《学习贯彻五中全会精神在基层》今天播出：福建漳州、山东青岛落实全会精神，推动基层党建服务民生一线。 1至10月，全国社会 物流 总额同比增长4.8%，高端 物流 需求加快释放。 《活力中国调研行》今天播出：各地如何补短板、通堵点，让开放之路越走越宽。 神舟二十三号和神舟二十四号航天员完成在轨交接。 伊朗称，夺回两艘此前被美军劫持的油轮；美",
+     "source": "东方财富资讯",
+     "zh": "11月28日晚间央视新闻联播要闻集锦"
     },
     {
-     "title": "尚界Z7T星野套装亮相广州车展",
-     "link": "http://www.eeo.com.cn/2026/1128/1106813.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:37 +0800",
-     "summary": "尚界表示后续将推出多款新车型。其中，中大型SUV尚界Z9已完成公示，车长超5.1米、轴距超3米，提供双电机及5/6座可选布局。渠道方面，尚界将推进专网建设。",
-     "source": "经济观察网",
-     "zh": "尚界Z7T星野套装亮相广州车展"
+     "title": "广汽传祺给油混加大电池，明年连推三款新车",
+     "link": "https://wallstreetcn.com/articles/3786918",
+     "pubDate": "Sat, 28 Nov 2026 19:58:20 +0800",
+     "summary": "不插电混动的产品竞争，开始延伸到停车后的用电体验。 11月27日，广汽传祺在广州车展发布星源超级双擎技术，计划2027年推出三款搭载5.4kWh电池的HEV+车型，并推出两款新能源车型。 其中，HEV+仍采用无需外接充电的混动路线。传祺希望通过增加电池容量和供电能力，让这类产品在节油之外，承担更多座舱及驻车用电需求。 按照公司公布的方案，新系统可在不启动发动机的情况下支持空调运行2至3小时，并支持离车后的哨兵模式、后台OTA及2.2kW对外放电。电池的作用由行驶中的动力辅助，进一步扩展至停车后的持续供电。 这也是此次技术更新与传统油混卖点的主要区别。 传统HEV主要通过发动机与电机配合、制动能",
+     "source": "华尔街见闻",
+     "zh": "广汽传祺给油混加大电池，明年连推三款新车"
     },
     {
-     "title": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级",
-     "link": "http://www.eeo.com.cn/2026/1128/1106812.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:20 +0800",
-     "summary": "长安汽车表示，未来将持续推进L3、L4级自动驾驶牌照申报，并加速新能源“香格里拉”计划、全球化“海纳百川”计划落地。",
-     "source": "经济观察网",
-     "zh": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级"
+     "title": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票",
+     "link": "https://wallstreetcn.com/articles/3786916",
+     "pubDate": "Sat, 28 Nov 2026 19:53:08 +0800",
+     "summary": "全球规模最大的主权财富基金再度向马斯克的薪酬方案亮出红牌。 据彭博报道，挪威主权财富基金Norges Bank Investment Management（NBIM）周六披露投票意向， 宣布将在特斯拉12月3日召开的年度股东大会上，对马斯克2025年薪酬方案投下反对票。这已是该基金连续第二年就薪酬问题与马斯克正面交锋。该基金管理资产规模达2.2万亿美元。 NBIM在声明中表示， 投票反对的核心理由在于薪酬透明度不足，并指出\"董事会应确保所有福利具有明确的商业合理性\"。 此次表决属于不具约束力的\"薪酬咨询投票\"，针对的是马斯克2025年薪酬方案——该方案被广泛描述为史上规模最大的企业高管薪酬包，",
+     "source": "华尔街见闻",
+     "zh": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票"
+    },
+    {
+     "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？",
+     "link": "https://wallstreetcn.com/articles/3786914",
+     "pubDate": "Sat, 28 Nov 2026 19:31:31 +0800",
+     "summary": "野村证券警告 ，美联储当前缺乏转向鸽派的宏观依据，但一场由\"替罪羊\"引发的“小型金融冲击”，或将成为其政策转向的导火索——候选对象包括一家小型新云公司或科技投资基金的倒闭，而非超大规模科技巨头。 据追风交易台，野村证券首席策略师Naka Matsuzawa在11月27日发布的宏观策略周报中指出， 近期美国经济数据持续强劲，通胀与增长均未给美联储提供任何暂停加息的理由 。然而，科技板块信用利差持续走阔，市场已开始定价政策失误与衰退风险。他预计，在12月8日至9日美联储议息会议前的静默期内，市场与央行之间的经济评估分歧将成为主导主题。 Matsuzawa认为， 若上述小规模冲击成真，将是投资者转为",
+     "source": "华尔街见闻",
+     "zh": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？"
+    },
+    {
+     "title": "下周A股解禁市值逾430亿元 矿业巨头解禁居首",
+     "link": "http://stock.eastmoney.com/news/11134,202611283942384274.html",
+     "pubDate": "Sat, 28 Nov 2026 18:50:00 +0800",
+     "summary": "下周A股解禁市值逾 430亿元 。 据证券时报·数据宝统计，下周（11月30日至12月4日），A股将有32家上市公司迎来限售股解禁。以最新价计算，32家上市公司解禁股对应市值合计约 433.07亿元 。 从规模上看，8股解禁市值超过10亿元。 中国铀业 解禁市值达 201.39亿元 ，居于第一； 京仪装备 、 鑫宏业 、 深粮控股 、 中机认检 分列第二至第五，解禁市值均在30亿元以上。从类型上看，除 深粮控股 为定向增发机构配售股份，其余4股均为首发限售股份。 中国铀业 前三季度实现营收157.99亿元，同比增长14.78%；归母净利润14.39亿元，同比增长19.92%。公司是唯一在A股上",
+     "source": "东方财富资讯",
+     "zh": "下周A股解禁市值逾430亿元 矿业巨头解禁居首"
+    },
+    {
+     "title": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复",
+     "link": "https://wallstreetcn.com/articles/3786912",
+     "pubDate": "Sat, 28 Nov 2026 18:35:00 +0800",
+     "summary": "霍尔木兹海峡正陷入一场双向封锁的僵局。美国持续以海上封锁和制裁压制伊朗经济，伊朗则以愈发激进的袭船战术反制过往船只，两股力量的对峙正将这条全球最重要的能源航运通道推向长期失序的边缘。 据媒体报道，美国中央司令部于当地时间周五宣布，美军飞机于周四击中并瘫痪了一艘在阿曼湾试图突破美国海上封锁的帕劳籍散货船M/V Pacific Archer。该船从伊朗港口城市班达尔阿巴斯出发，在多次警告无效后遭到打击，船尾受损。 这是美军迄今第六次对拒绝服从警告的船只动用武力。 与此同时， 伊朗在过去两个月内对至少六艘船只实施了\"二次打击\"战术， 将同一艘船连续袭击两次乃至三次，以彻底瘫痪船只并干扰救援行动。航运",
+     "source": "华尔街见闻",
+     "zh": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复"
     }
    ]
   },

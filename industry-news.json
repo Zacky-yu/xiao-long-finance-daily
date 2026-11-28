@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 07:31:53",
+ "generated_at": "2026/11/29 07:52:03",
  "recent_days": 7,
  "industries": [
   {
@@ -89,6 +89,14 @@
      "zh": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token"
     },
     {
+     "title": "机器人挑战中式刀工天花板！拿下名菜“蓑衣黄瓜”",
+     "link": "https://zhidx.com/p/614041.html",
+     "pubDate": "Sat, 28 Nov 2026 12:46:00 +0800",
+     "summary": "智东西 作者 | 周加琦 编辑 | 漠影 先来看一段视频。 机器人拿着菜刀，对一根黄瓜连续下刀。切完一面，它又自主翻转黄瓜，重新定位，完成另一面的切割。 这可不是一次普通的切黄瓜，而是一道连老师傅都要反复练习才能切好的蓑衣黄瓜。 蓑衣黄瓜是中式凉菜里的经典刀工菜，因切好后能像蓑衣一样层层展开而得名。因对刀工要求高蓑衣黄瓜常被当作检验刀工基本功的项目：手稳不稳、对力气的分寸拿不拿得准，几刀就看得出来。 智东西11月28日报道，这段视频来自 老板电器 。在这个过程中，机器人能够根据食材的接触反馈调整力度，还能通过视觉感知识别食材状态，完成翻转后的重新定位。 在面对真实食材时，它做到了像厨师一样进行",
+     "source": "智东西",
+     "zh": "机器人挑战中式刀工天花板！拿下名菜“蓑衣黄瓜”"
+    },
+    {
      "title": "Astra、Fable轮番没拿下的题，Carbon一个提示，103分钟交出43页证明",
      "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745576&idx=3&sn=a49245a39f77280484e491ad288684d2",
      "pubDate": "Sat, 28 Nov 2026 12:06:00 +0800",
@@ -145,12 +153,36 @@
      "zh": "Blending Unsupervised Clustering Tasks with Scikit-LLM"
     },
     {
+     "title": "颤抖吧剪辑师！你豆姐能直接操控剪映了！",
+     "link": "https://zhidx.com/p/615139.html",
+     "pubDate": "Fri, 27 Nov 2026 21:08:20 +0800",
+     "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西11月27日报道，今天， 豆包工作宣布接入剪映官方插件 ，支持通过自然语言完成视频剪辑、多轮修改和多轨编辑。 用户只需要提供素材，再用一句话描述剪辑需求，豆包工作就能 调用剪映完成相关操作 ，还可以直接打开剪映草稿进行后续调整。 此外，此次接入还支持调用剪映Hub， 将文稿、代码、脚本或商品图转化为科普动画、知识短视频、短漫剧 等内容。 为了看看这套功能究竟好不好用，智东西准备了 口播、古风短视频、纪录片、二次元动漫和长视频 等不同类型的素材，让豆包工作直接完成剪辑。 一、实测一句话剪视频：口播表现最好，古风短视频",
+     "source": "智东西",
+     "zh": "颤抖吧剪辑师！你豆姐能直接操控剪映了！"
+    },
+    {
      "title": "10 GitHub Repositories to Master AI Decision Models",
      "link": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
      "pubDate": "Fri, 27 Nov 2026 13:00:00 +0000",
      "summary": "Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decisions.",
      "source": "KDnuggets",
      "zh": "10 GitHub Repositories to Master AI Decision Models"
+    },
+    {
+     "title": "Hugging Face工程师新研究：20美元，让多智能体协同任务成功率大涨11倍",
+     "link": "https://zhidx.com/p/615054.html",
+     "pubDate": "Fri, 27 Nov 2026 20:20:11 +0800",
+     "summary": "&nbsp; 智东西 作者 | 孙小雯 编辑 | 云鹏 4个智能体组队，就一定比各自独立工作更强吗？答案未必。 智东西11月27日消息，近日，开源社区Hugging Face公布一项多智能体训练实验及其复现教程，探索如何让智能体在组队后学会有效配合。 ▲Hugging Face多智能体训练博客页面（图源：Hugging Face） 研究人员让4个智能体共用阿里6亿参数模型Qwen3-0.6B，学习交换各自掌握的信息。经过75次训练更新，四个智能体组成的团队在训练任务中的成功率从6.56%升至82.34%，每次团队尝试平均生成的Token数量减少37.4%。 实验中，4个智能体各自拥有独立上下文",
+     "source": "智东西",
+     "zh": "Hugging Face工程师新研究：20美元，让多智能体协同任务成功率大涨11倍"
+    },
+    {
+     "title": "3万+付费商家！有赞龙虾干了5000万次任务，对话CEO白鸦",
+     "link": "https://zhidx.com/p/615061.html",
+     "pubDate": "Fri, 27 Nov 2026 20:11:48 +0800",
+     "summary": "智东西 作者 | 李水青 编辑 | 云鹏 智东西11月27日报道，今日，在港股SaaS企业 有赞 十四周年大会上，有赞 创始人兼CEO白鸦 公布了一系列AI落地成果。 经营Agent 有赞龙虾 上线以来，已经服务 3万多 家付费商家、 10万多 名付费用户，累计完成 5000万次 任务； AI客户运营产品「一客一策」 帮助商家将客户回复率平均提升至群发的 10倍 以上； AI客销 则开始承接咨询接待与销售转化，在医疗健康、母婴、消费电子等行业形成可复用的应用场景。 当天，有赞还宣布 开源全平台商品库和交易支付能力 ，进一步向AI创业者开放经营基础设施。 从消费者决策到商家日常经营，再到企业内部",
+     "source": "智东西",
+     "zh": "3万+付费商家！有赞龙虾干了5000万次任务，对话CEO白鸦"
     },
     {
      "title": "NeurIPS 2026｜基模告别重训！港科大、混元开源Rosetta：终结基模「学新忘旧」",
@@ -167,6 +199,22 @@
      "summary": "一目科技战略升级：基于触觉感知，构建机器人灵巧操作生态",
      "source": "机器之心",
      "zh": "具身智能新一局，这家公司「出手」了"
+    },
+    {
+     "title": "同道猎聘宣布招聘智能体Lily上线，联手清华发布AI组织研究报告",
+     "link": "https://zhidx.com/p/614742.html",
+     "pubDate": "Fri, 27 Nov 2026 15:51:57 +0800",
+     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西11月27日报道，11月20日，“非凡2026”智能经济论坛在清华大学举行。现场，同道猎聘集团董事会主席兼CEO戴科彬宣布，猎聘招聘智能体Lily作为独立产品正式上线。论坛同时发布《AI转型与碳硅能力——“非凡2026”调研报告》。 “非凡2026”智能经济论坛由清华大学经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院和同道猎聘集团联合举办。 猎聘非凡雇主活动始于2015年，秉承“Work Different——因不同，而非凡”的理念，持续关注组织创新、人才价值与职场生态变化。“非凡2026”是猎聘与清华两家研究机构联合发起的“人工",
+     "source": "智东西",
+     "zh": "同道猎聘宣布招聘智能体Lily上线，联手清华发布AI组织研究报告"
+    },
+    {
+     "title": "DeepSeek的账本来了！聊天多少钱，一目了然",
+     "link": "https://zhidx.com/p/614968.html",
+     "pubDate": "Fri, 27 Nov 2026 14:18:17 +0800",
+     "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 DeepSeek：些许风霜罢了。 智东西11月27日报道，昨晚，DeepSeek App推送了新版本，有用户发现，更新后的DeepSeek在对话结束后会有一个很小的标识， 点击后可以查看“本轮消耗额度” ，也即该轮免费对话按API定价计算的花费。 不过，这个额度查询右侧会显示“免费”，意思就是 给你看看免费对话如果要收费的话需要多少钱 。 这个新功能的出现，确实是很耐人寻味，因为近期 关于DeepSeek的额度和收费问题，在互联网上引起了巨大的争议 ，文游玩家、打击反代的正义人士、主张DS无罪的网友、常用API的开发者，",
+     "source": "智东西",
+     "zh": "DeepSeek的账本来了！聊天多少钱，一目了然"
     },
     {
      "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
@@ -199,54 +247,6 @@
      "summary": "你还记得高中地理课上的晨昏线吗？这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。如果这颗星球不是完美",
      "source": "新智元",
      "zh": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明"
-    },
-    {
-     "title": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=1&sn=478c549c3277053997cc115dbce4d4fc",
-     "pubDate": "Fri, 27 Nov 2026 11:29:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸"
-    },
-    {
-     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-     "link": "https://huggingface.co/blog/video-trainium3",
-     "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
-    },
-    {
-     "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-     "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-     "pubDate": "Thu, 26 Nov 2026 22:06:40 +0000",
-     "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
-     "source": "MarkTechPost",
-     "zh": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano"
-    },
-    {
-     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-     "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-     "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
-     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-     "source": "TechCrunch AI",
-     "zh": "Nvidia hits pause on chip shipments to Southeast Asia"
-    },
-    {
-     "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-     "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-     "pubDate": "Thu, 26 Nov 2026 16:00:00 +0000",
-     "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-     "source": "TechCrunch AI",
-     "zh": "Grand Theft Auto VI proves why efficiency isn’t a virtue"
-    },
-    {
-     "title": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work",
-     "link": "https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work",
-     "pubDate": "Thu, 26 Nov 2026 15:00:00 +0000",
-     "summary": "The skills that keep you irreplaceable when AI handles the boilerplate.",
-     "source": "KDnuggets",
-     "zh": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work"
     }
    ]
   },
@@ -1737,6 +1737,46 @@
    "total": 18,
    "items": [
     {
+     "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+     "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 23:47:11 +0000",
+     "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+     "source": "WIRED",
+     "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
+    },
+    {
+     "title": "突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验",
+     "link": "https://www.ithome.com/1/034/033.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:20:00 GMT",
+     "summary": "IT之家 11 月 29 日消息，PS5 越狱玩家正充分利用解密后的 R 星游戏文件，制作出能够突破 30fps 限制的《GTA 6》性能 mod。北京时间今天（29 日）凌晨，自制程序开发者 Sword 则展示了新的成果：游戏画面可以 达到 4K 分辨率和 120fps 。 Sword 此前曾在 PS2 模拟器 PS5SX2 上试验帧生成技术。这次社交媒体流传的视频据称录自 PS5 Pro，而且与其他演示不同，画面输出 并未经过 PC 采集卡增强 。 演示中的帧率无法一直保持在 120fps，绝大多数时候却都能够超过 100fps。只有进入车流密集的繁忙城区后，游戏性能才会下降。 监控数据显",
+     "source": "IT之家",
+     "zh": "突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验"
+    },
+    {
+     "title": "马斯克确认特斯拉 FSD v15 新功能一两周内到来：屏幕上点一下，车自己开过去",
+     "link": "https://www.ithome.com/1/034/032.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:19:37 GMT",
+     "summary": "IT之家 11 月 29 日消息，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 上回复 FSD v15 用户称，“在屏幕上的实景视图（Reality View）里点一个位置、让车开过去”的能力，会在未来一两周内通过一个小版本更新推出。 这是 FSD v15 上周开始推送以来，最早被确认的新功能之一。 IT之家注意到，FSD v15 的泊车已经比早期版本更好。到达目的地时，实景视图会在屏幕上高亮停车场和路边车位，点选其中一个，就等于告诉 FSD 停在哪里。现在它甚至能把车开进家里的车库。 目前还做不到的是，在 FSD 驾驶过程中指定具体车位。车位由 FSD 自己挑，往往会参考用户",
+     "source": "IT之家",
+     "zh": "马斯克确认特斯拉 FSD v15 新功能一两周内到来：屏幕上点一下，车自己开过去"
+    },
+    {
+     "title": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
+     "link": "https://www.ithome.com/1/034/031.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:08:44 GMT",
+     "summary": "IT之家 11 月 29 日消息，早在 Copilot+ PC 出现之前，微软和其合作伙伴就已经在推销可跑本地模型的“AI PC”了，只是那时搭载的神经网络处理器（NPU）性能更弱。到了 Copilot+ PC，微软的说法变成 AI 终于在你的电脑上落了地。戴尔此前也曾承诺带来“突破性的 AI 体验”，但当时这个承诺并没有兑现多少。2026 年 1 月，戴尔甚至表示会把重心放在游戏性能和做工上，因为消费者并不为笔记本的 AI 功能买单。 如今在 Ignite 2026 上，戴尔承认 AI PC 当年可能确实有点操之过急，但它依然认为企业应该买一台。 “几年前，AI PC 在当时可能确实早了一点",
+     "source": "IT之家",
+     "zh": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实"
+    },
+    {
+     "title": "华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.130 升级，新增远程 PC 功能",
+     "link": "https://www.ithome.com/1/034/030.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:06:57 GMT",
+     "summary": "IT之家 11 月 29 日消息，据用户反馈，华为 MateBook 鸿蒙电脑已开启 HarmonyOS 7.0.0.130 版本升级，包体大小约 3.94GB。本次更新不但在主题、桌面等常用界面提供更多新颖的视效体验，同时新增置顶最近应用、支持设置打印缩放比例等实用功能。 ▲ IT之家图赏：华为 MateBook 14 鸿蒙版实拍 IT之家附华为 MateBook Pro 鸿蒙电脑本次版本更新内容如下： 主题 1.新增毛茸奇旅系列主题，以柔软梦幻的毛茸风格，再现环球景观。 2.支持更多在线主题等换肤内容（设置 > 桌面和个性化 > 更多主题 > 更多在线主题）。 桌面 新增“人像推荐”、“时",
+     "source": "IT之家",
+     "zh": "华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.130 升级，新增远程 PC 功能"
+    },
+    {
      "title": "一代人有一代人的文化垃圾",
      "link": "https://www.huxiu.com/article/4908688.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 07:00:02 +0800",
@@ -1761,6 +1801,22 @@
      "zh": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充"
     },
     {
+     "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+     "link": "https://github.com/Zabaca/peat",
+     "pubDate": "Sat, 28 Nov 2026 22:39:20 +0000",
+     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
+    },
+    {
+     "title": "Leaked Rosstat data reveals 500k Russian war dead",
+     "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+     "pubDate": "Sat, 28 Nov 2026 22:36:06 +0000",
+     "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 18 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Leaked Rosstat data reveals 500k Russian war dead"
+    },
+    {
      "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
      "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 22:33:42 +0000",
@@ -1780,7 +1836,7 @@
      "title": "PocketBase has moved off GitHub",
      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
      "pubDate": "Sat, 28 Nov 2026 22:12:15 +0000",
-     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 49 # Comments: 20",
+     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 64 # Comments: 29",
      "source": "Hacker News",
      "zh": "PocketBase has moved off GitHub"
     },
@@ -1820,7 +1876,7 @@
      "title": "Connect to a livestream and make a robot toss balls",
      "link": "https://balltoss.comma.ai/",
      "pubDate": "Sat, 28 Nov 2026 21:07:14 +0000",
-     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 12 # Comments: 1",
      "source": "Hacker News",
      "zh": "Connect to a livestream and make a robot toss balls"
     },
@@ -1841,36 +1897,12 @@
      "zh": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)"
     },
     {
-     "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-     "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-     "pubDate": "Sat, 28 Nov 2026 20:47:38 +0000",
-     "summary": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 14 # Comments: 13",
-     "source": "Hacker News",
-     "zh": "Werner Vogels' Tech predictions for 2027 and beyond"
-    },
-    {
      "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
      "link": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 20:19:56 +0000",
      "summary": "Black Friday sales are still going strong on our favorite air purifiers from Coway, Levoit, Air Doctor, and more.",
      "source": "WIRED",
      "zh": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)"
-    },
-    {
-     "title": "Show HN: I made a tiny live replica of SFO",
-     "link": "https://tinysfo.com/",
-     "pubDate": "Sat, 28 Nov 2026 20:19:37 +0000",
-     "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay oma",
-     "source": "Hacker News",
-     "zh": "Show HN: I made a tiny live replica of SFO"
-    },
-    {
-     "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
-     "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
-     "pubDate": "Sat, 28 Nov 2026 20:15:00 +0000",
-     "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
-     "source": "WIRED",
-     "zh": "The Best Black Friday MacBook Deals Take Up to $300 Off"
     },
     {
      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
@@ -1943,38 +1975,6 @@
      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 十一月下旬的互联网上，两桩看似八竿子打不着的热搜，几乎前后脚撞在了一起。 一头是51岁的胡海泉。这位早年唱红过《奔跑》与《最美》、后来跨界创投圈摸爬滚打了十几年、名下关联着58家企业的老兵，接连在社交平台上发了好几条近乎家常的“碎碎念”视频。 其中一条近两分钟的口播里，他没有提任何一张具体的资产负债表，只是对着镜头叹气说，“这一波啊，几乎没有一个漏网之鱼，绝大多数人都在经受考验”，但财运不好不代表命不好，只是注定要有“深蹲的这一下”。 说到兴起处，他苦笑着自嘲：“年纪大了，深蹲后腿就麻了，扶墙起来都费劲。”他想起自己早年北漂最穷困时住地下室、锅炉",
      "source": "虎嗅",
      "zh": "胡海泉的碎碎念和南开的过日子课"
-    },
-    {
-     "title": "图书作者指控英伟达做种盗版电子书",
-     "link": "https://www.solidot.org/story?sid=86020",
-     "pubDate": "Sat, 28 Nov 2026 23:37:07 +0800",
-     "summary": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF 文件中提取 token 去构建差异化模型，它还将 PDF 提取功能整合进 NeMo 管线让客户能利用其 PDF 内容。",
-     "source": "Solidot",
-     "zh": "图书作者指控英伟达做种盗版电子书"
-    },
-    {
-     "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
-     "link": "https://www.ithome.com/1/034/026.htm",
-     "pubDate": "Sat, 28 Nov 2026 15:21:38 GMT",
-     "summary": "IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布 ，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍 针对近日关于星芒 OSTA O1 Pro 开售 3 天首销激活销量约 4700 台的爆料，刘赫回应：“ 呵呵，不予置评。 ” 参考IT之家此前报道，OSTA O1 Pro 提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200Mp 1",
-     "source": "IT之家",
-     "zh": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评"
-    },
-    {
-     "title": "消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验",
-     "link": "https://www.ithome.com/1/034/025.htm",
-     "pubDate": "Sat, 28 Nov 2026 15:17:00 GMT",
-     "summary": "IT之家 11 月 28 日消息，据博主 @汽车志 今日分享消息，BMW ALPINA 官方中文名为宝马阿尔宾纳，未来将由宝马集团工厂直接生产。 据其透露，宝马阿尔宾纳 2027 年起将能够体验到首款车型，具体上市时间及产品规划近期公布。品牌定位方面，该系列区别于 BMW M 追求赛道极限与操控，ALPINA 更注重高速巡航、长途舒适性与豪华体验。 此外，宝马 ALPINA 标志性车身配色、20 辐轮毂、椭圆形双出排气、经典车身装饰线条都将得到传承。 IT之家注意到，宝马中国于今年 1 月宣布，BMW ALPINA 将作为宝马集团旗下专属独立品牌全新登场。宝马中国 5 月正式发布 Vision",
-     "source": "IT之家",
-     "zh": "消息称宝马 ALPINA 中文名为“阿尔宾纳”，首款车型 2027 年可体验"
-    },
-    {
-     "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
-     "link": "https://www.solidot.org/story?sid=86019",
-     "pubDate": "Sat, 28 Nov 2026 23:03:53 +0800",
-     "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻底改变，互联网所依赖的安全基础可能随之动摇。最坏的情况将是 P = NP 被证明",
-     "source": "Solidot",
-     "zh": "前沿 AI 实验室可能找到了 RSA 的弱点"
     }
    ]
   },
@@ -1984,6 +1984,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "BMW explains why it’s skipping CarPlay Ultra: ‘We want to keep the data’",
+     "link": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+     "pubDate": "Sat, 28 Nov 2026 23:42:46 +0000",
+     "summary": "BMW made it clear last year that it has no plans to support Apple’s CarPlay Ultra platform, calling it “not so exciting.” In a new interview this week, the automaker doubled down on that decision, saying it comes down to keeping user data in-house so it’s “very secure.” 9to5Mac is supported by Twelv",
+     "source": "9to5Mac",
+     "zh": "BMW explains why it’s skipping CarPlay Ultra: ‘We want to keep the data’"
+    },
+    {
+     "title": "Your iPhone's camera can do a lot more than take pictures",
+     "link": "https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/",
+     "pubDate": "Sat, 28 Nov 2026 23:30:00 +0000",
+     "summary": "The iPhone camera app has some surprisingly handy tricks that go beyond taking pictures. Here are a few lesser-known capabilities worth knowing about.",
+     "source": "Engadget",
+     "zh": "Your iPhone's camera can do a lot more than take pictures"
+    },
     {
      "title": "Common reasons your Apple AirTag will randomly beep",
      "link": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/",
@@ -2031,14 +2047,6 @@
      "summary": "Fingerprints on your laptop screen are a pain to clean. Before you reach for an alcohol wipe, see what the top laptop makers recommend and what to avoid.",
      "source": "Engadget",
      "zh": "The risks of using alcohol wipes on your laptop screen"
-    },
-    {
-     "title": "How far can you track a Samsung SmartTag?",
-     "link": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
-     "pubDate": "Sat, 28 Nov 2026 21:30:00 +0000",
-     "summary": "Samsung's SmartTag3 promises a longer tracking range than past models. Here's what that means when your stuff is nearby and when it's long gone.",
-     "source": "Engadget",
-     "zh": "How far can you track a Samsung SmartTag?"
     },
     {
      "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
@@ -2137,14 +2145,6 @@
      "zh": "Deal: the Apple AirPods Pro 3 are 40% off, the Samsung Galaxy Buds4 Pro are 32% off"
     },
     {
-     "title": "Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more",
-     "link": "https://9to5mac.com/2026/11/28/best-homekit-black-friday-deals-home-key-locks-adaptive-temperature-more/",
-     "pubDate": "Sat, 28 Nov 2026 15:02:18 +0000",
-     "summary": "With AirPods Pro 3 still down at a wild $100 off , and the crazy $400 price drop on M5 MacBook Air , it’s time to take stock of your Apple Home rig. While you’re going to have a hard time securing the new HomeView with delivery any time soon at this point, there are loads of brilliant deals on gear ",
-     "source": "9to5Mac",
-     "zh": "Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more"
-    },
-    {
      "title": "With the way things are going, you’ll probably never get this $699 Samsung Tab S11 deal again",
      "link": "https://9to5google.com/2026/11/28/samsung-galaxy-tab-s11-black-friday-deal-2026/",
      "pubDate": "Sat, 28 Nov 2026 14:17:41 +0000",
@@ -2233,6 +2233,30 @@
    "total": 13,
    "items": [
     {
+     "title": "伊朗国防部副部长：伊朗正在成为超级大国；美伊战争让伊朗导弹实力有所增强；过去数十年伊朗武器生产能力增长数十倍，质量则提升数百倍",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942422881.html",
+     "pubDate": "Sun, 29 Nov 2026 07:37:13 +0800",
+     "summary": "据伊朗法尔斯通讯社当地时间28日报道，伊朗国防部副部长礼萨·塔莱伊-尼克准将称，伊朗“ 正走在成为超级大国的道路上 ”，并表示，自美以伊冲突爆发以来，伊朗反而在 导弹实力方面有所增强 。 塔莱伊-尼克表示，自1979年以来，伊朗国内的武器和军事装备生产“ 增长了数十倍 ”，而战略武器——尤其是导弹和 无人机 ——这些领域取得了实质性进展。 他进一步表示，在数十年的时间里，伊朗军事装备质量和相关能力水平更是提升了“ 数百倍 ”。 塔莱伊-尼克总结道，在伊朗高层的领导下，依靠武装部队的强大实力与科技进步，伊朗多年来一直在挫败世界上最强大的“邪恶势力”美国，尤其是在美以伊冲突期间。“这代表着伊朗迈向",
+     "source": "东方财富股票",
+     "zh": "伊朗国防部副部长：伊朗正在成为超级大国；美伊战争让伊朗导弹实力有所增强；过去数十年伊朗武器生产能力增长数十倍，质量则提升数百倍"
+    },
+    {
+     "title": "A股忽悠式增持再现！证监局出手 要求完成增持",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942422655.html",
+     "pubDate": "Sun, 29 Nov 2026 07:34:23 +0800",
+     "summary": "随着A股增持变多，忽悠式增持的现象也开始受到关注。 上市公司 华达科技 公告称，股东将增持公司股票，金额位于1.5亿元到3亿元之间。结果期满后仅实际增持了不到7000万元。近日，江苏证监局出手了，要求其切实采取有效措施完成增持承诺。 上海久诚律师事务所资深律师许峰向券商中国记者表示：“对于违反增持承诺的行为，要不要按照信息披露违规来处理，目前还有争议，因为增持承诺的确有些特殊，比如后面财务状况发生变化之类。不过对于恶意违反增持承诺的，确实应该给予一定惩罚。” 证监局要求完成增持承诺 近日，江苏证监局发布了关于对张耀坤采取责令改正措施的决定。经查， 华达科技 于2026年4月16日披露《关于持股",
+     "source": "东方财富股票",
+     "zh": "A股忽悠式增持再现！证监局出手 要求完成增持"
+    },
+    {
+     "title": "中东冲突，最新消息",
+     "link": "http://finance.eastmoney.com/news/11233,202611293942422293.html",
+     "pubDate": "Sun, 29 Nov 2026 07:24:47 +0800",
+     "summary": "伊朗海军司令：伊军事行动最终目标是将美国逐出西亚 新华社德黑兰11月28日电（记者刁慧琳?沙达提）据伊朗塔斯尼姆通讯社28日报道，伊朗海军司令伊拉尼日前表示，伊朗“不久后”将开展多项军事行动，“最终目标”是将美国逐出整个西亚地区。 伊拉尼27日接受伊朗媒体采访时说，伊朗最高领袖穆杰塔巴已向伊朗武装力量下达指示，取消军事行动的地理范围限制。 伊朗武装力量已接到相关任务指令，将于不久后执行。随着地理范围限制被取消，伊朗可以投入射程更远的武器装备。 伊拉尼表示，打破美国对伊朗实施的海上封锁并非伊朗军事行动的终点。伊朗武装力量已将美军阻挡在阿拉伯海和印度洋北部，未来将进一步迫使其后撤。 伊朗海军将以最",
+     "source": "东方财富股票",
+     "zh": "中东冲突，最新消息"
+    },
+    {
      "title": "伊朗海军司令：最终目标是将美国逐出西亚！内塔尼亚胡：愿与埃森科特轮流执政！骤然拉升，金银价格拐点来了？摩根大通，最新发声",
      "link": "http://finance.eastmoney.com/news/11233,202611293942421771.html",
      "pubDate": "Sun, 29 Nov 2026 07:21:00 +0800",
@@ -2249,36 +2273,12 @@
      "zh": "【大宗周刊】从寻源到结算，AI构建现货流转新链路"
     },
     {
-     "title": "新疆油田天然气日产突破1700万立方米，创历史新高",
-     "link": "http://finance.eastmoney.com/news/11219,202611293942421551.html",
-     "pubDate": "Sun, 29 Nov 2026 07:19:36 +0800",
-     "summary": "中石油消息，我国西部千万吨级大油田——新疆油田 天然气 日产量首次突破1700万立方米，创下投产以来历史最高水平。 地处准噶尔盆地的新疆油田是国家重要油气生产基地。今年以来，多个区块一批新井陆续投入生产，同时深挖老井产气潜力。（央视新闻） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "新疆油田天然气日产突破1700万立方米，创历史新高"
-    },
-    {
      "title": "联合国报告：厄尔尼诺现象影响全球多个地区粮食安全",
-     "link": "http://finance.eastmoney.com/news/1352,202611293942421644.html",
-     "pubDate": "Sun, 29 Nov 2026 07:18:48 +0800",
+     "link": "http://finance.eastmoney.com/news/1352,202611293942421996.html",
+     "pubDate": "Sun, 29 Nov 2026 07:20:32 +0800",
      "summary": "联合国粮农组织与世界粮食计划署11月27日联合发布最新一期《饥饿热点》报告。报告称，受厄尔尼诺现象影响，非洲和中美洲部分地区被列入饥饿热点清单。预计在2026年12月至2027年5月期间，这些地区的严重粮食不安全状况将显著恶化。（央视新闻） （文章来源：界面新闻）",
      "source": "东方财富股票",
      "zh": "联合国报告：厄尔尼诺现象影响全球多个地区粮食安全"
-    },
-    {
-     "title": "上海威尼斯小镇焕新！沪西首个原创IP商场落地，“IP经济”拼的不只是流量",
-     "link": "http://finance.eastmoney.com/news/11219,202611293942421375.html",
-     "pubDate": "Sun, 29 Nov 2026 07:18:07 +0800",
-     "summary": "上海“打谷”版图又添新一站。经过半年多改造， 迪美M3将于12月3日在普陀区老牌商圈金沙江路118广场开业 。这座建筑面积约1.3万平方米的原创IP主题商业空间，也是 沪西首个规模化IP商场 。 118广场，老普陀人并不陌生。这里曾是农工商 超市 所在地，后来又因威尼斯小镇成为一处网红地标。如今，熟悉的欧式建筑里，正涌入一群新的年轻人。 这周六启动试营业的118广场，已经呈现出与周边不一样的氛围。各式slogan（标语）、动漫海报挂满墙面，不少Coser（角色扮演者）在拍照、跳舞。 国内连锁手办店“漫魂”也在这里开出新店，《明日方舟》相关周边和联名商品品类丰富，吸引粉丝排队购买。 迪美外墙上，",
-     "source": "东方财富股票",
-     "zh": "上海威尼斯小镇焕新！沪西首个原创IP商场落地，“IP经济”拼的不只是流量"
-    },
-    {
-     "title": "美国航空公司两架客机发生擦碰事故",
-     "link": "http://finance.eastmoney.com/news/11790,202611293942421297.html",
-     "pubDate": "Sun, 29 Nov 2026 07:14:16 +0800",
-     "summary": "美国航空 公司两架客机11月27日在罗纳德·里根华盛顿国家 机场 发生机翼擦碰事故，其中一架客机的翼梢小翼撞断，所幸没有人员伤亡。这两架客机机型均为 波音 737，航班号分别是638和2152，一架目的地为达拉斯，另一架计划飞往芝加哥。（新华社） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "美国航空公司两架客机发生擦碰事故"
     },
     {
      "title": "经济日报金观平：稳资本市场就是稳发展大局",
@@ -2327,6 +2327,14 @@
      "summary": "在经历前一周的剧烈抛售后，美股本周迎来强劲反弹，但 人工智能 （AI）投资前景的不确定性及美联储进一步加息的预期，仍令投资者保持警惕。下周， 美国11月非农就业报告 和多家AI相关企业的财报将成为检验美股反弹能否延续的重要因素。 本周， 标普500指数累计上涨5.60% ，创2025年4月以来最大单周涨幅， 纳指上涨6.68% ， 道指上涨5.46% 。 黄仁勋重新掌舵 英伟达 成为本周美股反弹的重要催化剂。不过，科技股随后仍剧烈波动，标普500指数和纳指较10月6日创下的历史高点仍分别下跌约7%和13%。 截至周五，被称为华尔街“恐慌指数”的VIX指数仍处于24附近，明显高于17.6的长期中",
      "source": "东方财富资讯",
      "zh": "环球下周看点：非农数据牵动加息预期 英伟达再迎关键考验"
+    },
+    {
+     "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
+     "link": "http://finance.eastmoney.com/news/1354,202611293942415376.html",
+     "pubDate": "Sun, 29 Nov 2026 04:30:00 +0800",
+     "summary": "多位顶尖专家认为，前沿 人工智能 （AI）公司可能已经在密码学领域取得尚未公开的 重大突破 ，而这些突破最快可能在几个月内动摇 银行 和政府机构的安全基石。 著名理论 计算机 科学家斯科特·阿伦森（Scott Aaronson）对媒体透露，有“得到多方可靠消息佐证的传闻”称，强大的AI模型已在一些存在数十年、涉及全球秘密信息加密方式的数学难题上取得 突破性进展 。 视具体研究成果而定，黑客及其他人士可能很快就能更加轻易地破解全球机密 通信 ，包括 银行 交易信息、外交电报和私人 电子 邮件等。 如果这种情况发生，情报机构、政府、 银行 和私营企业可能被迫在极短时间内更新其 通信 系统的底层安全",
+     "source": "东方财富资讯",
+     "zh": "AI或已在密码学领域取得重大突破 专家警告全球安全风险"
     },
     {
      "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
@@ -2439,14 +2447,6 @@
      "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
      "source": "CNBC",
      "zh": "The Iran war could shatter rising expectations of surplus oil supply in coming months"
-    },
-    {
-     "title": "国常会定调后 资本市场持续回暖有望获支撑",
-     "link": "http://stock.eastmoney.com/news/11215,202611283942404556.html",
-     "pubDate": "Sat, 28 Nov 2026 22:27:40 +0800",
-     "summary": "11月27日召开的国务院常务会议研究持续深化资本市场投融资 综合 改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。 政策端与资金端同向发力 ，成为观察下一阶段市场运行的重要线索。 下周政策接力落地信号明确：融资交易保证金比例调整周一实施。 中国证券报记者获悉，为持续丰富场外中低波动产品供给，吸引更多中长期资金入市，证监会近期将推出首批场外股债恒定比例指数基金。首批产品将优先面向中小基金公司，支持其特色化、差异化发展。下周，证监会将组织首批基金公司上报产品，加快推动产品落地，并有序实现产品的常态化注册。 ",
-     "source": "东方财富资讯",
-     "zh": "国常会定调后 资本市场持续回暖有望获支撑"
     },
     {
      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",

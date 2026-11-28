@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 03:31:59",
+ "generated_at": "2026/11/29 03:52:05",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,6 +1738,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+     "link": "https://www.techmeme.com/261128/p9#a261128p9",
+     "pubDate": "Sat, 28 Nov 2026 14:30:01 -0500",
+     "summary": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash &nbsp; &mdash;&nbsp; Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run pro",
+     "source": "Techmeme",
+     "zh": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)"
+    },
+    {
      "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
      "link": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/",
      "pubDate": "Sat, 28 Nov 2026 19:00:00 +0000",
@@ -1765,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "5.0 Earthquake West of LA",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
      "pubDate": "Sat, 28 Nov 2026 17:53:53 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 23 # Comments: 2",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 35 # Comments: 4",
      "source": "Hacker News",
      "zh": "5.0 Earthquake West of LA"
     },
@@ -1773,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
      "pubDate": "Sat, 28 Nov 2026 17:53:02 +0000",
-     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 202 # Comments: 30",
+     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 236 # Comments: 40",
      "source": "Hacker News",
      "zh": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
     },
@@ -1781,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Patrick Collison you are WRONG about street furniture!!!",
      "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
      "pubDate": "Sat, 28 Nov 2026 17:49:13 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 61 # Comments: 44",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 72 # Comments: 56",
      "source": "Hacker News",
      "zh": "Patrick Collison you are WRONG about street furniture!!!"
     },
@@ -1797,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "The race is not inevitable",
      "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
      "pubDate": "Sat, 28 Nov 2026 17:45:23 +0000",
-     "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 79 # Comments: 35",
+     "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 92 # Comments: 50",
      "source": "Hacker News",
      "zh": "The race is not inevitable"
     },
@@ -1821,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Computer Disease",
      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
      "pubDate": "Sat, 28 Nov 2026 17:12:25 +0000",
-     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 85 # Comments: 33",
+     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 99 # Comments: 35",
      "source": "Hacker News",
      "zh": "Computer Disease"
     },
@@ -1829,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "1984 Hosting services are currently being brought back online",
      "link": "https://1984.hosting/",
      "pubDate": "Sat, 28 Nov 2026 17:11:34 +0000",
-     "summary": "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 12 # Comments: 4",
+     "summary": "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 14 # Comments: 4",
      "source": "Hacker News",
      "zh": "1984 Hosting services are currently being brought back online"
     },
@@ -1968,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Score deals on WIRED-tested headphones, laptops, and soundbars.",
      "source": "WIRED",
      "zh": "17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off"
-    },
-    {
-     "title": "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块",
-     "link": "https://www.solidot.org/story?sid=86018",
-     "pubDate": "Sat, 28 Nov 2026 21:34:09 +0800",
-     "summary": "Nala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。 结果claude花了20分钟用汇编写了个微缩版本，可以在PC上直接启动并且进入打方块游戏，游戏是用Scheme写的，用我的Laco编译器编译的。理论上如果bios支持legacy CSM的话，是可以直接把这7KB镜像烧入软盘或者U盘直接启动的，否则只能在qemu上启动。 我认为这是AI试图挑战old-school hacker的一次例证，如果再这么搞下去，感觉人类快要完蛋了。 总之各位少年，在人类完蛋之前不打",
-     "source": "Solidot",
-     "zh": "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块"
     }
    ]
   },
@@ -1985,6 +1985,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+     "link": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/",
+     "pubDate": "Sat, 28 Nov 2026 19:44:43 +0000",
+     "summary": "I’ve been a loving user of the iPhone Duo since it launched just over a month ago. That said, it isn’t perfect. Over the same period of time, I’ve also had the opportunity to try out the Galaxy Z Fold 8 , and while I’m certainly not a fan of OneUI, there’s a lot this phone does well that’s worth app",
+     "source": "9to5Mac",
+     "zh": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better"
+    },
+    {
+     "title": "How you can spot and avoid scam ads on social media",
+     "link": "https://www.engadget.com/2326025/spot-and-avoid-social-media-scam-ads/",
+     "pubDate": "Sat, 28 Nov 2026 19:30:00 +0000",
+     "summary": "When you see a social media ad that seems too good to be true, a few checks can help you avoid an expensive mistake.",
+     "source": "Engadget",
+     "zh": "How you can spot and avoid scam ads on social media"
+    },
     {
      "title": "5 Android Auto navigation apps you could be using instead of Google Maps",
      "link": "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/",
@@ -2032,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "According to a tipster on Weibo, Apple is preparing to go all out on the new iPhone 20 Pro. The manufacturer will reportedly delay the release of the standard version once again, likely pushing the release time frame to 2028, so that it can pour its efforts and resources into the anniversary iPhone ",
      "source": "GSMArena",
      "zh": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version"
-    },
-    {
-     "title": "The Reason NVIDIA's First GPU Was So Iconic",
-     "link": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
-     "pubDate": "Sat, 28 Nov 2026 18:00:00 +0000",
-     "summary": "NVIDIA's first GPU was the start of a major graphics card revolution.",
-     "source": "Engadget",
-     "zh": "The Reason NVIDIA's First GPU Was So Iconic"
     },
     {
      "title": "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend",
@@ -2138,14 +2146,6 @@ window.INDUSTRY_DATA = {
      "zh": "With the way things are going, you’ll probably never get this $699 Samsung Tab S11 deal again"
     },
     {
-     "title": "Apple Cyber Monday Weekend deals: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTags 2, more",
-     "link": "https://9to5mac.com/2026/11/28/best-apple-black-friday-deals-airpods-pro-3-macbook/",
-     "pubDate": "Sat, 28 Nov 2026 13:26:54 +0000",
-     "summary": "The official Amazon Black Friday sale has now transitioned to the official Cyber Monday Weekend event , and the Apple deals are still soaring. Alongside AirPods Pro 3 at the fantastic $100 off and AirPods Max at $130 off , we also still have the Apple Watch Series 12 lineup at $100 off , the just-re",
-     "source": "9to5Mac",
-     "zh": "Apple Cyber Monday Weekend deals: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTags 2, more"
-    },
-    {
      "title": "Nebula P1 projector with detachable speakers gets $250 markdown",
      "link": "https://www.androidauthority.com/soundcore-nebula-p1-black-friday-deal-3740618/",
      "pubDate": "Sat, 28 Nov 2026 13:21:21 +0000",
@@ -2233,6 +2233,14 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
+     "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
+    },
     {
      "title": "大洗牌！2026世界一二线城市又变了",
      "link": "http://finance.eastmoney.com/news/1352,202611283942394079.html",
@@ -2360,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "“My wife stopped working outside the home in 1970.”",
      "source": "MarketWatch",
      "zh": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
-    },
-    {
-     "title": "Notable tech headlines for the week: Nvidia, Dell, and CrowdStrike in focus",
-     "link": "https://seekingalpha.com/news/4677081-notable-tech-headlines-for-the-week-nvidia-dell-and-crowdstrike-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 10:05:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Notable tech headlines for the week: Nvidia, Dell, and CrowdStrike in focus"
     },
     {
      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",

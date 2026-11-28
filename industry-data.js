@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 01:11:55",
+ "generated_at": "2026/11/29 01:32:05",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,6 +1738,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
+     "link": "https://www.techmeme.com/261128/p8#a261128p8",
+     "pubDate": "Sat, 28 Nov 2026 12:25:00 -0500",
+     "summary": "Robin Respaut / Reuters : Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it &nbsp; &mdash;&nbsp; The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value overn",
+     "source": "Techmeme",
+     "zh": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)"
+    },
+    {
+     "title": "阿富汗女性，连拥有一个名字都要抗争",
+     "link": "https://www.huxiu.com/article/4909242.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 01:16:55 +0800",
+     "summary": "本文来自微信公众号： 高恒说 ，作者：高恒说 平时，我很少就这类事件公开表态，但看到阿富汗女性的处境，还是深感震惊。为此，我查阅了大量资料，试图还原事情的来龙去脉，也希望更多人能够了解她们正在经历什么。 以下为正文： 在阿富汗北部的巴尔赫省，一个女人去医院看病，医生开具的处方上，可能不再出现她的名字。 11月12日，阿富汗独立媒体Zan Times与英国《卫报》发布联合调查称，当地塔利班道德监管部门要求医疗机构以“Bibi”代替女性患者的真实姓名。这原本是当地对女性的一种传统尊称，如今却被要求用于替代女性的个人姓名，甚至医疗处方也不例外。 六年前，阿富汗女性曾为自己的名字赢得过一次胜利。202",
+     "source": "虎嗅",
+     "zh": "阿富汗女性，连拥有一个名字都要抗争"
+    },
+    {
+     "title": "10x faster than Spark on a laptop",
+     "link": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+     "pubDate": "Sat, 28 Nov 2026 16:48:03 +0000",
+     "summary": "Article URL: https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark Comments URL: https://news.ycombinator.com/item?id=50679459 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "10x faster than Spark on a laptop"
+    },
+    {
      "title": "This new sports app is designed specifically for women’s sports",
      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
      "pubDate": "Sat, 28 Nov 2026 16:43:39 +0000",
@@ -1805,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Silently degrading the model's capabilities IS sabotage",
      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
      "pubDate": "Sat, 28 Nov 2026 15:55:54 +0000",
-     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 47 # Comments: 14",
+     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 84 # Comments: 20",
      "source": "Hacker News",
      "zh": "Silently degrading the model's capabilities IS sabotage"
     },
@@ -1861,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Physics Breakthrough Simulator",
      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
      "pubDate": "Sat, 28 Nov 2026 14:52:45 +0000",
-     "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 72 # Comments: 12",
+     "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 78 # Comments: 14",
      "source": "Hacker News",
      "zh": "Physics Breakthrough Simulator"
     },
@@ -1893,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Google will soon share Android developers' addresses publicly",
      "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
      "pubDate": "Sat, 28 Nov 2026 14:23:44 +0000",
-     "summary": "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 40 # Comments: 13",
+     "summary": "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 49 # Comments: 15",
      "source": "Hacker News",
      "zh": "Google will soon share Android developers' addresses publicly"
     },
@@ -1901,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
      "link": "https://github.com/RiccardoSottini/AffrescoUI",
      "pubDate": "Sat, 28 Nov 2026 14:09:39 +0000",
-     "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 39 # Comments: 37",
+     "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 42 # Comments: 39",
      "source": "Hacker News",
      "zh": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
     },
@@ -1938,14 +1962,6 @@ window.INDUSTRY_DATA = {
      "zh": "美团每年砸百亿做AI，王兴不想只做外卖生意"
     },
     {
-     "title": "PostgreSQL 18.7 and 19.0: Expression Aggregates 31.6% Slower",
-     "link": "https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/",
-     "pubDate": "Sat, 28 Nov 2026 13:10:35 +0000",
-     "summary": "Article URL: https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/ Comments URL: https://news.ycombinator.com/item?id=50677252 Points: 8 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "PostgreSQL 18.7 and 19.0: Expression Aggregates 31.6% Slower"
-    },
-    {
      "title": "美团Q3扭亏：利润回来了，但“边界”问题没有",
      "link": "https://www.tmtpost.com/8220533.html",
      "pubDate": "Sat, 28 Nov 2026 20:59:21 +0800",
@@ -1960,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "算力便宜了，机会轮到应用。",
      "source": "钛媒体",
      "zh": "资本泡沫破了，AI应用与中国公司的机会就来了"
-    },
-    {
-     "title": "每日优鲜消失后，我在小象超市买不到“对味”",
-     "link": "https://www.tmtpost.com/8220757.html",
-     "pubDate": "Sat, 28 Nov 2026 20:55:05 +0800",
-     "summary": "生鲜赛道巨头收割，平价好货成为过往。",
-     "source": "钛媒体",
-     "zh": "每日优鲜消失后，我在小象超市买不到“对味”"
-    },
-    {
-     "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-     "link": "https://www.wired.com/story/best-black-friday-toy-deals-11-28-26/",
-     "pubDate": "Sat, 28 Nov 2026 12:49:46 +0000",
-     "summary": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
-     "source": "WIRED",
-     "zh": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys"
     }
    ]
   },
@@ -1985,6 +1985,46 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend",
+     "link": "https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend/",
+     "pubDate": "Sat, 28 Nov 2026 17:18:44 +0000",
+     "summary": "Beats 360, the long-awaited and customizable new Beats headphones from Apple, just received their first major discount since they released back in September. For Black Friday weekend, you can score a pair for just $249, a $100 discount from their $349 launch price. more…",
+     "source": "9to5Mac",
+     "zh": "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend"
+    },
+    {
+     "title": "NASA is sending a first-of-its-kind space crop growing system to the ISS",
+     "link": "https://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss/",
+     "pubDate": "Sat, 28 Nov 2026 17:15:22 +0000",
+     "summary": "Ohalo III, NASA's new crop production rig for space, is heading to the ISS for testing.",
+     "source": "Engadget",
+     "zh": "NASA is sending a first-of-its-kind space crop growing system to the ISS"
+    },
+    {
+     "title": "5 Whoop alternatives worth considering for health & fitness tracking",
+     "link": "https://www.engadget.com/2328180/whoop-alternatives-worth-considering-health-fitness-tracking/",
+     "pubDate": "Sat, 28 Nov 2026 17:15:00 +0000",
+     "summary": "Whoop's screenless, lightweight band comes with a costly subscription. These alternatives track similar data without the commitment.",
+     "source": "Engadget",
+     "zh": "5 Whoop alternatives worth considering for health & fitness tracking"
+    },
+    {
+     "title": "Why did Android change the name of its Smart Lock feature?",
+     "link": "https://www.engadget.com/2326003/why-android-change-name-smart-lock-feature/",
+     "pubDate": "Sat, 28 Nov 2026 17:15:00 +0000",
+     "summary": "Android renamed Smart Lock to Extend Unlock. Here's why that name better reflects how the feature operates and how it differs from Watch Unlock.",
+     "source": "Engadget",
+     "zh": "Why did Android change the name of its Smart Lock feature?"
+    },
+    {
+     "title": "This $29 UGREEN 10,000mAh magnetic power bank is the biggest no-brainer deal today",
+     "link": "https://9to5google.com/2026/11/28/this-29-ugreen-10000mah-magnetic-power-bank-is-the-biggest-no-brainer-deal-today/",
+     "pubDate": "Sat, 28 Nov 2026 17:12:56 +0000",
+     "summary": "This power bank’s battery is twice the size of most phones, and it can even charge two devices at the same time for a lot less thanks to UGREEN’s Black Friday weekend sales. more…",
+     "source": "9to5Google",
+     "zh": "This $29 UGREEN 10,000mAh magnetic power bank is the biggest no-brainer deal today"
+    },
     {
      "title": "A perk of buying gadgets from Anker's official store instead of Amazon",
      "link": "https://www.engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon/",
@@ -2032,30 +2072,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon announced its new lineup of Echo devices and smart features. These are the ones we're most excited about.",
      "source": "Engadget",
      "zh": "5 cool Amazon Echo Show features you shouldn't overlook"
-    },
-    {
-     "title": "Should you repair or replace your PC's motherboard?",
-     "link": "https://www.engadget.com/2325993/pc-motherboard-repair-or-replace/",
-     "pubDate": "Sat, 28 Nov 2026 16:15:00 +0000",
-     "summary": "Fixing is likely cheaper, but replacing a board can sometimes come down to an upgrade that may be beneficial to you in the long run.",
-     "source": "Engadget",
-     "zh": "Should you repair or replace your PC's motherboard?"
-    },
-    {
-     "title": "Why updating your iPhone can improve your CarPlay experience",
-     "link": "https://www.engadget.com/2325979/iphone-update-improves-carplay-experience/",
-     "pubDate": "Sat, 28 Nov 2026 16:00:00 +0000",
-     "summary": "Wondering how to update CarPlay? The answer isn't on your car's screen. Here's where to look and what new features you could be missing out on.",
-     "source": "Engadget",
-     "zh": "Why updating your iPhone can improve your CarPlay experience"
-    },
-    {
-     "title": "How you can give your old DJI drone new purpose",
-     "link": "https://www.engadget.com/2326178/give-old-dji-drone-device-new-purpose/",
-     "pubDate": "Sat, 28 Nov 2026 15:45:00 +0000",
-     "summary": "An older DJI drone can still fly steady and shoot great video. Find out how to give yours a second act that goes well beyond the junk drawer.",
-     "source": "Engadget",
-     "zh": "How you can give your old DJI drone new purpose"
     },
     {
      "title": "Save $420 on the Roomba Plus 415X Combo for Black Friday",
@@ -2194,14 +2210,6 @@ window.INDUSTRY_DATA = {
      "zh": "「黑五」值得买：不容错过的数码硬件优惠"
     },
     {
-     "title": "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]",
-     "link": "https://9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement/",
-     "pubDate": "Sat, 28 Nov 2026 03:07:04 +0000",
-     "summary": "Earlier this week, Bloomberg reported that Apple was gearing up to launch Product(RED) versions of select products, including the HomePod mini 2. However, a retail store may have inadvertently put the new model on display ahead of its official announcement. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]"
-    },
-    {
      "title": "The name of OnePlus' next tablet leaks along with its launch date",
      "link": "https://www.gsmarena.com/the_name_of_oneplus_next_tablet_leaks_along_with_its_launch_date-news-75681.php",
      "pubDate": "Sat, 28 Nov 2026 04:04:02 +0100",
@@ -2216,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ... 查看全文",
      "source": "少数派",
      "zh": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限"
-    },
-    {
-     "title": "Galaxy S27 Ultra tipped to improve night photography and video",
-     "link": "https://www.gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php",
-     "pubDate": "Sat, 28 Nov 2026 01:21:02 +0100",
-     "summary": "We've already heard that the upcoming Samsung Galaxy S27 Ultra may drop both its 3x telephoto camera and its laser autofocus module. Today a tipster on X claims there's some good news too, with the new main camera having significantly improved the brightness and detail in night photography. The vide",
-     "source": "GSMArena",
-     "zh": "Galaxy S27 Ultra tipped to improve night photography and video"
     }
    ]
   },
@@ -2234,12 +2234,44 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
+     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
+    },
+    {
+     "title": "武契奇遭遇“政治清算”：进行绝食抗议只是时间早晚问题",
+     "link": "http://global.eastmoney.com/news/1959,202611293942414441.html",
+     "pubDate": "Sun, 29 Nov 2026 01:13:15 +0800",
+     "summary": "据参考消息援引英国商业情报网11月26日报道，塞尔维亚前总统阿莱克桑达尔·武契奇威胁称，如果他被该国新当局逮捕，他将进行 绝食抗议 。他还表示，一旦 绝食抗议 ，就将拒绝接受任何医疗救治。 11月25日，武契奇在接受线人电视台采访时说：“我进行绝食抗议只是时间早晚问题。一旦开始，就绝无回头路，我会以书面形式禁止医生向我提供任何救助。” 他的绝食威胁是因为此前警方拘留了《线人报》的所有者兼总编辑 德拉甘·武契切维奇 。该媒体一直坚定支持武契奇及其领导的塞尔维亚前进党。 武契切维奇是根据地方检察院的命令被拘留的。他被指控多次煽动恐慌与制造混乱，妨碍司法公正。他原定于26日接受检察官讯问。 目前领导",
+     "source": "东方财富股票",
+     "zh": "武契奇遭遇“政治清算”：进行绝食抗议只是时间早晚问题"
+    },
+    {
+     "title": "内塔尼亚胡称其愿与埃森科特轮流执政",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942414392.html",
+     "pubDate": "Sun, 29 Nov 2026 01:08:54 +0800",
+     "summary": "当地时间28日，以色列看守政府总理内塔尼亚胡发表声明说，为应对所谓“国家面临的紧迫安全威胁”，他决定放下“第一大党优先”原则，同意与受命组建新政府的以色列正直党领导人埃森科特组建跨阵营大联合政府，并实行总理轮流执政。由埃森科特在任期前半段出任总理，内塔尼亚胡本人担任候补总理。 内塔尼亚胡在声明中表示，尽管其领导的利库德集团是议会第一大党，理应主导组阁或率先出任总理，但鉴于当前“以色列面临严峻的生存威胁”，且可能出现一个无力应对危机的政府，他决定作出上述重大让步，并呼吁反对派阵营结束对他的政治抵制。 据以色列方面27日消息，受命组建新政府的以色列正直党领导人埃森科特向已与其签署组阁协议的“以色列",
+     "source": "东方财富股票",
+     "zh": "内塔尼亚胡称其愿与埃森科特轮流执政"
+    },
+    {
      "title": "Real estate stocks jump amid broader market optimism",
      "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Real estate stocks jump amid broader market optimism"
+    },
+    {
+     "title": "The Russian billionaire with a secret stake in Tether",
+     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
+     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+     "source": "Financial Times",
+     "zh": "The Russian billionaire with a secret stake in Tether"
     },
     {
      "title": "特朗普签署灾难声明也不忘夸耀自己的签名，称“他们说我很有艺术天赋”，网友评价：自恋，像心电图；此前他常常攻击拜登使用自动签名笔",
@@ -2272,22 +2304,6 @@ window.INDUSTRY_DATA = {
      "summary": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。 据称，姆拉德诺夫本周致信内塔尼亚胡，要求其严格履行美国总统特朗普提出的关于结束加沙冲突的“20点计划”以及2025年10月签署的停火协议条款，并强调内塔尼亚胡此前已批准这两项协议，但执行进度严重滞后。 特朗普的女婿库什纳本周早些时候警告称，如果以色列继续阻挠该计划的实施，将面临沦为“全球弃儿”的风险。据以媒报道，以色列安全内阁将于29日召开会议，审议并批准一系列与加沙有关的措施，包括允许部署内部安全部队、建造用于安置国际维稳部队士兵的设施等。 近期，",
      "source": "东方财富股票",
      "zh": "美方被曝正施压以色列落实加沙停火协议"
-    },
-    {
-     "title": "2026世界生命科学大会在广州开幕\r\n                         共探生命科学开放融合创新之路",
-     "link": "http://finance.eastmoney.com/news/1360,202611293942413466.html",
-     "pubDate": "Sun, 29 Nov 2026 00:13:52 +0800",
-     "summary": "信息时报讯 （记者 张漫 刘丽莹） 昨日，由中国科协生命科学学会联合体与中山大学共同主办的 2026世界生命科学大会 在广州白云国际会议中心国际会堂开幕。本届大会为期3天（11月28日~30日），以“生命科学： 开放·融合·创新 ”为主题，设置11场高规格主旨报告和37个分论坛及特色论坛，参会规模超过2000人，旨在分享生命科学领域前沿进展，探寻科技创新新路径。 共商生命科学应对全球性挑战 当前，基因编辑、再生医学等前沿领域持续突破， 人工智能 、 合成生物 学和生物制造等技术加速发展，正在深刻重塑生命科学研究范式与产业形态，为应对重大疾病防治、粮食安全、生态 环境治理 等全球性挑战提供新的解",
-     "source": "东方财富股票",
-     "zh": "2026世界生命科学大会在广州开幕\r\n                         共探生命科学开放融合创新之路"
-    },
-    {
-     "title": "美国媒体人：中国电动汽车何以领跑全球？",
-     "link": "http://finance.eastmoney.com/news/1348,202611283942408446.html",
-     "pubDate": "Sun, 29 Nov 2026 00:12:34 +0800",
-     "summary": "从智能化配置、续航能力到自动化生产，中 国新能源 汽车 产业近年来的快速发展引发国际关注。近日，彭博商业周刊编辑布拉德·斯通在参观了中国电动 汽车 工厂后表示，中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。 彭博商业周刊编辑 布拉德·斯通： 中国 汽车 制造商正在尝试各种创新，其中一些体现在汽车的外观和配置上，比如 激光雷达 ，以及电动汽车上常见的感应装置，让你无需钥匙就能打开车门。车内还有按摩座椅，包括后排座椅。还有一些很特别的 机器人 式显示屏，当你与汽车对话时，屏幕上的眼睛甚至会跟着你转动。 但还有一些创新是看不见的，比如续航里",
-     "source": "东方财富股票",
-     "zh": "美国媒体人：中国电动汽车何以领跑全球？"
     },
     {
      "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
@@ -2338,28 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "Notable analyst calls this week: Nvidia, Micron and Texas Instruments among top picks"
     },
     {
-     "title": "Brazilian stocks, Visa, Mastercard, Chaince Digital among gainers: week's financials wrap",
-     "link": "https://seekingalpha.com/news/4677106-brazilian-stocks-visa-mastercard-chaince-digital-among-gainers-weeks-financials-wrap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 10:00:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brazilian stocks, Visa, Mastercard, Chaince Digital among gainers: week's financials wrap"
-    },
-    {
      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
      "pubDate": "Sat, 28 Nov 2026 15:00:00 GMT",
      "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
      "source": "MarketWatch",
      "zh": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?"
-    },
-    {
-     "title": "MG宣布2027年起停产燃油车 其国内销量疲软、燃油车占比仅约2%",
-     "link": "http://www.eeo.com.cn/2026/1128/1106828.shtml",
-     "pubDate": "Sat, 28 Nov 2026 22:47:56 +0800",
-     "summary": "上汽MG内部人士对经济观察报表示，目前新能源产品MG4、MG07销量不断提升，MG新能源月销3万多辆，已经在国内新能源品牌中“上桌”，停产燃油车是趁势而为。",
-     "source": "经济观察网",
-     "zh": "MG宣布2027年起停产燃油车 其国内销量疲软、燃油车占比仅约2%"
     },
     {
      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
@@ -2410,22 +2410,6 @@ window.INDUSTRY_DATA = {
      "zh": "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims"
     },
     {
-     "title": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？",
-     "link": "http://www.eeo.com.cn/2026/1128/1106825.shtml",
-     "pubDate": "Sat, 28 Nov 2026 21:46:35 +0800",
-     "summary": "11月27日晚，多家媒体报道AI（人工智能）视频创作平台LibTV的母公司北京演语科技有限公司（以下简称“演语科技”）完成新一轮近2亿美元融资，投后估值达32亿美元。今年6月份演语科技以20.5亿美元估值完成3亿美元B+轮融资后，不到半年内估值再度跃升。 公开信息显示，演语科技成立于2023年，旗下拥有AI创作社区LiblibAI、设计智能体星流（海外版Lovart）和一站式AI视频创作平台LibTV。其中，LibTV已成为公司最大收入来源，...",
-     "source": "经济观察网",
-     "zh": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？"
-    },
-    {
-     "title": "资产负债统筹能力检验险企治理水平",
-     "link": "http://www.eeo.com.cn/2026/1128/1106824.shtml",
-     "pubDate": "Sat, 28 Nov 2026 21:46:16 +0800",
-     "summary": "■冷翠华 《保险公司资产负债管理办法》（以下简称《办法》）将于2027年1月1日起施行。《办法》进一步强化资产负债管理工作的重要性，压实保险公司董事会最终责任。资产负债管理成效，正是衡量保险公司治理成色的一把尺子，保险公司需要多维度完善机制，做好资产负债管理。 压实各层级责任，理顺资产负债管理的治理结构。保险公司董事会要统筹审定资产负债战略、重大产品方案、长期资产配置政策，持续跟踪错配风险...",
-     "source": "经济观察网",
-     "zh": "资产负债统筹能力检验险企治理水平"
-    },
-    {
      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
      "pubDate": "Sat, 28 Nov 2026 13:30:00 GMT",
@@ -2442,36 +2426,52 @@ window.INDUSTRY_DATA = {
      "zh": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”"
     },
     {
-     "title": "2027款岚图泰山开启预售 预售价43.99万元",
-     "link": "http://www.eeo.com.cn/2026/1128/1106814.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:47 +0800",
-     "summary": "智能化方面，新车搭载华为乾崑智驾ADS5四激光方案、鸿蒙座舱HarmonySpace6及双15.6英寸华为车载智慧双联屏。座舱采用六座布局，提供AI云舒座椅、双享零重力座椅、32扬声器Voyah Sound音响、13L双开门冷暖冰箱和二排21.4英寸顶屏等配置。",
-     "source": "经济观察网",
-     "zh": "2027款岚图泰山开启预售 预售价43.99万元"
-    },
-    {
-     "title": "尚界Z7T星野套装亮相广州车展",
-     "link": "http://www.eeo.com.cn/2026/1128/1106813.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:37 +0800",
-     "summary": "尚界表示后续将推出多款新车型。其中，中大型SUV尚界Z9已完成公示，车长超5.1米、轴距超3米，提供双电机及5/6座可选布局。渠道方面，尚界将推进专网建设。",
-     "source": "经济观察网",
-     "zh": "尚界Z7T星野套装亮相广州车展"
-    },
-    {
-     "title": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级",
-     "link": "http://www.eeo.com.cn/2026/1128/1106812.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:20 +0800",
-     "summary": "长安汽车表示，未来将持续推进L3、L4级自动驾驶牌照申报，并加速新能源“香格里拉”计划、全球化“海纳百川”计划落地。",
-     "source": "经济观察网",
-     "zh": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级"
-    },
-    {
      "title": "11月28日晚间央视新闻联播要闻集锦",
      "link": "http://finance.eastmoney.com/news/1345,202611283942394613.html",
      "pubDate": "Sat, 28 Nov 2026 20:38:00 +0800",
      "summary": "今日摘要 习近平总书记指出，要扎实做好非物质文化遗产的系统性保护，更好满足人民日益增长的精神文化需求，推进文化自信自强。党的十八大以来，以习近平同志为核心的党中央高度重视非遗保护传承工作，推动非遗在创造性转化、创新性发展中融入现代生活，焕发时代光彩。 系列报道《学习贯彻五中全会精神在基层》今天播出：福建漳州、山东青岛落实全会精神，推动基层党建服务民生一线。 1至10月，全国社会 物流 总额同比增长4.8%，高端 物流 需求加快释放。 《活力中国调研行》今天播出：各地如何补短板、通堵点，让开放之路越走越宽。 神舟二十三号和神舟二十四号航天员完成在轨交接。 伊朗称，夺回两艘此前被美军劫持的油轮；美",
      "source": "东方财富资讯",
      "zh": "11月28日晚间央视新闻联播要闻集锦"
+    },
+    {
+     "title": "广汽传祺给油混加大电池，明年连推三款新车",
+     "link": "https://wallstreetcn.com/articles/3786918",
+     "pubDate": "Sat, 28 Nov 2026 19:58:20 +0800",
+     "summary": "不插电混动的产品竞争，开始延伸到停车后的用电体验。 11月27日，广汽传祺在广州车展发布星源超级双擎技术，计划2027年推出三款搭载5.4kWh电池的HEV+车型，并推出两款新能源车型。 其中，HEV+仍采用无需外接充电的混动路线。传祺希望通过增加电池容量和供电能力，让这类产品在节油之外，承担更多座舱及驻车用电需求。 按照公司公布的方案，新系统可在不启动发动机的情况下支持空调运行2至3小时，并支持离车后的哨兵模式、后台OTA及2.2kW对外放电。电池的作用由行驶中的动力辅助，进一步扩展至停车后的持续供电。 这也是此次技术更新与传统油混卖点的主要区别。 传统HEV主要通过发动机与电机配合、制动能",
+     "source": "华尔街见闻",
+     "zh": "广汽传祺给油混加大电池，明年连推三款新车"
+    },
+    {
+     "title": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票",
+     "link": "https://wallstreetcn.com/articles/3786916",
+     "pubDate": "Sat, 28 Nov 2026 19:53:08 +0800",
+     "summary": "全球规模最大的主权财富基金再度向马斯克的薪酬方案亮出红牌。 据彭博报道，挪威主权财富基金Norges Bank Investment Management（NBIM）周六披露投票意向， 宣布将在特斯拉12月3日召开的年度股东大会上，对马斯克2025年薪酬方案投下反对票。这已是该基金连续第二年就薪酬问题与马斯克正面交锋。该基金管理资产规模达2.2万亿美元。 NBIM在声明中表示， 投票反对的核心理由在于薪酬透明度不足，并指出\"董事会应确保所有福利具有明确的商业合理性\"。 此次表决属于不具约束力的\"薪酬咨询投票\"，针对的是马斯克2025年薪酬方案——该方案被广泛描述为史上规模最大的企业高管薪酬包，",
+     "source": "华尔街见闻",
+     "zh": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票"
+    },
+    {
+     "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？",
+     "link": "https://wallstreetcn.com/articles/3786914",
+     "pubDate": "Sat, 28 Nov 2026 19:31:31 +0800",
+     "summary": "野村证券警告 ，美联储当前缺乏转向鸽派的宏观依据，但一场由\"替罪羊\"引发的“小型金融冲击”，或将成为其政策转向的导火索——候选对象包括一家小型新云公司或科技投资基金的倒闭，而非超大规模科技巨头。 据追风交易台，野村证券首席策略师Naka Matsuzawa在11月27日发布的宏观策略周报中指出， 近期美国经济数据持续强劲，通胀与增长均未给美联储提供任何暂停加息的理由 。然而，科技板块信用利差持续走阔，市场已开始定价政策失误与衰退风险。他预计，在12月8日至9日美联储议息会议前的静默期内，市场与央行之间的经济评估分歧将成为主导主题。 Matsuzawa认为， 若上述小规模冲击成真，将是投资者转为",
+     "source": "华尔街见闻",
+     "zh": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？"
+    },
+    {
+     "title": "下周A股解禁市值逾430亿元 矿业巨头解禁居首",
+     "link": "http://stock.eastmoney.com/news/11134,202611283942384274.html",
+     "pubDate": "Sat, 28 Nov 2026 18:50:00 +0800",
+     "summary": "下周A股解禁市值逾 430亿元 。 据证券时报·数据宝统计，下周（11月30日至12月4日），A股将有32家上市公司迎来限售股解禁。以最新价计算，32家上市公司解禁股对应市值合计约 433.07亿元 。 从规模上看，8股解禁市值超过10亿元。 中国铀业 解禁市值达 201.39亿元 ，居于第一； 京仪装备 、 鑫宏业 、 深粮控股 、 中机认检 分列第二至第五，解禁市值均在30亿元以上。从类型上看，除 深粮控股 为定向增发机构配售股份，其余4股均为首发限售股份。 中国铀业 前三季度实现营收157.99亿元，同比增长14.78%；归母净利润14.39亿元，同比增长19.92%。公司是唯一在A股上",
+     "source": "东方财富资讯",
+     "zh": "下周A股解禁市值逾430亿元 矿业巨头解禁居首"
+    },
+    {
+     "title": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复",
+     "link": "https://wallstreetcn.com/articles/3786912",
+     "pubDate": "Sat, 28 Nov 2026 18:35:00 +0800",
+     "summary": "霍尔木兹海峡正陷入一场双向封锁的僵局。美国持续以海上封锁和制裁压制伊朗经济，伊朗则以愈发激进的袭船战术反制过往船只，两股力量的对峙正将这条全球最重要的能源航运通道推向长期失序的边缘。 据媒体报道，美国中央司令部于当地时间周五宣布，美军飞机于周四击中并瘫痪了一艘在阿曼湾试图突破美国海上封锁的帕劳籍散货船M/V Pacific Archer。该船从伊朗港口城市班达尔阿巴斯出发，在多次警告无效后遭到打击，船尾受损。 这是美军迄今第六次对拒绝服从警告的船只动用武力。 与此同时， 伊朗在过去两个月内对至少六艘船只实施了\"二次打击\"战术， 将同一艘船连续袭击两次乃至三次，以彻底瘫痪船只并干扰救援行动。航运",
+     "source": "华尔街见闻",
+     "zh": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复"
     }
    ]
   },

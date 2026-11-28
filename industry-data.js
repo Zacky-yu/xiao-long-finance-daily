@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 06:51:56",
+ "generated_at": "2026/11/29 07:11:53",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,12 +1738,12 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充",
-     "link": "https://www.ithome.com/1/034/028.htm",
-     "pubDate": "Sat, 28 Nov 2026 22:45:50 GMT",
-     "summary": "IT之家 11 月 29 日消息，小鹏汽车官方宣布，目前， 小鹏 X-Energy 兆瓦闪充已在中国香港投入运营 （根据此前消息，今年 9 月 15 日，小鹏集团全球首座 X-Energy 兆瓦闪充站正式落地香港并投入运营，该站由小鹏集团携手 Halo 共同建设，并面向全品牌车主开放。）。 另外，小鹏计划于三个月内在德国、澳大利亚开启部署， 建成欧洲首座、澳洲首座兆瓦闪充 ，进一步拓展欧洲、亚太市场的补能网络布局。 据IT之家此前报道，小鹏集团董事长、CEO 何小鹏此前在 MONA L03 发布会上提到，小鹏目标在欧洲 13 国建成超 1000 座自营超充站， 同时全新 X-Energy 兆瓦",
-     "source": "IT之家",
-     "zh": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充"
+     "title": "一代人有一代人的文化垃圾",
+     "link": "https://www.huxiu.com/article/4908688.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 07:00:02 +0800",
+     "summary": "出品 | 虎嗅青年文化组 作者 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那个NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 &ldquo;比起捕获猎物本身，人们更喜欢狩猎。&rdquo; &mdash;&mdash;帕斯卡《思想录&middot;消遣》 最近，有些中国家长心情不太好。 好不容易把孩子的手机收了，校门口的文具店又开始卖纸质版短剧。 一块钱一本，巴掌大小，拉开半米长，里面印着AI短剧的截图和对白。孩子倒是听话，确实没玩手机，正低头读《隐婚老公是大佬》。 孩子看多了会不会变傻？这玩意儿摆在小学门口，到底会不会毒害小青苗",
+     "source": "虎嗅",
+     "zh": "一代人有一代人的文化垃圾"
     },
     {
      "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
@@ -1760,6 +1760,14 @@ window.INDUSTRY_DATA = {
      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
      "source": "TechCrunch",
      "zh": "Iran reportedly used Starlink in military operations against U.S."
+    },
+    {
+     "title": "PocketBase has moved off GitHub",
+     "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+     "pubDate": "Sat, 28 Nov 2026 22:12:15 +0000",
+     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 15 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "PocketBase has moved off GitHub"
     },
     {
      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
@@ -1789,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Connect to a livestream and make a robot toss balls",
      "link": "https://balltoss.comma.ai/",
      "pubDate": "Sat, 28 Nov 2026 21:07:14 +0000",
-     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 7 # Comments: 0",
      "source": "Hacker News",
      "zh": "Connect to a livestream and make a robot toss balls"
     },
@@ -1813,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
      "pubDate": "Sat, 28 Nov 2026 20:47:38 +0000",
-     "summary": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 7 # Comments: 6",
+     "summary": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 8 # Comments: 7",
      "source": "Hacker News",
      "zh": "Werner Vogels' Tech predictions for 2027 and beyond"
     },
@@ -1845,17 +1853,9 @@ window.INDUSTRY_DATA = {
      "title": "Gmail \"Send as\" ends January 2027",
      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
      "pubDate": "Sat, 28 Nov 2026 20:07:37 +0000",
-     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 174 # Comments: 136",
+     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 181 # Comments: 142",
      "source": "Hacker News",
      "zh": "Gmail \"Send as\" ends January 2027"
-    },
-    {
-     "title": "Language Modeling Is Compression [pdf]",
-     "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-     "pubDate": "Sat, 28 Nov 2026 20:03:12 +0000",
-     "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 38 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Language Modeling Is Compression [pdf]"
     },
     {
      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
@@ -1930,14 +1930,6 @@ window.INDUSTRY_DATA = {
      "zh": "胡海泉的碎碎念和南开的过日子课"
     },
     {
-     "title": "美国新关税对中国的明枪与暗箭",
-     "link": "https://www.huxiu.com/article/4909237.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 00:08:51 +0800",
-     "summary": "本文来自微信公众号： 知识自动化 ，作者：林雪萍，原文标题：《林雪萍｜美国新关税对中国的明枪与暗箭》 美国的关税屠刀再次出鞘。美国贸易代表办公室USTR在11月25日出台的新关税条款露出了真面目。它出现了很多新鲜元素，下一步会成为中国和全球制造走向的关键风向标。 USTR此次出台的301关税（姑且称之为“新301”）公报，既有全新定义的概念，也充斥了大量交易性关税。可以说，这是美国从2018年以来，最为精心准备的一套关税进攻体系。然而它真正的意图，并非只有关税本身。这背后还有一个巨大的关税渔网，从第三方国家伏击中国。 新301给出了一个从未出现过的概念：“结构性产能过剩”。它的基本公式大概是“",
-     "source": "虎嗅",
-     "zh": "美国新关税对中国的明枪与暗箭"
-    },
-    {
      "title": "图书作者指控英伟达做种盗版电子书",
      "link": "https://www.solidot.org/story?sid=86020",
      "pubDate": "Sat, 28 Nov 2026 23:37:07 +0800",
@@ -1976,6 +1968,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 28 日消息，据新浪汽车，在 2026 广州车展，长安汽车品牌部总经理赵春艳透露 2026 年长安出海规模将突破 100 万辆。 出海业务上，长安已完成年初出海目标，1‑10 月长安海外销量 83 万辆，同比增长 58.7%， 预计全年海外销量突破 100 万 。采用多品牌分层出海，阿维塔主攻高端、深蓝面向科技年轻群体，长安启源与 V 标燃油车覆盖主流市场。 此外， 长安计划到 2030 年，长安海外销量突破 200 万辆 ，海外销量占比 50%。 据IT之家此前报道， 长安汽车 10 月汽车销量 23.38 万辆 ；其中 海外销量 102,400 辆 ，同比增长 77.3",
      "source": "IT之家",
      "zh": "长安汽车预计全年海外销量突破 100 万辆，计划到 2030 年海外销量突破 200 万"
+    },
+    {
+     "title": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断",
+     "link": "https://www.ithome.com/1/034/022.htm",
+     "pubDate": "Sat, 28 Nov 2026 14:55:30 GMT",
+     "summary": "IT之家 11 月 28 日消息，据央视新闻今日报道，美国航空公司两架客机 27 日在罗纳德 · 里根华盛顿国家机场发生机翼擦碰事故， 其中一架客机的翼梢小翼撞断 ，所幸没有人员伤亡。 报道提到，这两架客机机型均为波音 737，航班号分别是 638 和 2152，一架目的地为达拉斯，另一架计划飞往芝加哥。 事故发生在客机滑行前往跑道期间。空管无线电通话录音显示，638 航班于 27 日 17 时许准备起飞时，机长报告说该机位置略微越过了等待线， 机翼与紧随其后的一架客机发生擦碰 。 其中一架飞机上的一名乘客回忆说：“撞击感非常强烈。”这名乘客说：“起初飞机晃动时，好几个人发出了惊呼。随后大家纷",
+     "source": "IT之家",
+     "zh": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Common reasons your Apple AirTag will randomly beep",
+     "link": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/",
+     "pubDate": "Sat, 28 Nov 2026 23:00:00 +0000",
+     "summary": "Sometimes, your AirTag could randomly chime even if you're not making it a play a sound through Find My.",
+     "source": "Engadget",
+     "zh": "Common reasons your Apple AirTag will randomly beep"
+    },
     {
      "title": "Anker’s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday",
      "link": "https://9to5mac.com/2026/11/28/anker-maggo-2-pro-25w-magsafe-battery-for-iphone-black-friday/",
@@ -2032,14 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung's SmartTag3 promises a longer tracking range than past models. Here's what that means when your stuff is nearby and when it's long gone.",
      "source": "Engadget",
      "zh": "How far can you track a Samsung SmartTag?"
-    },
-    {
-     "title": "These budget-friendly security cameras don't have a monthly subscription fee",
-     "link": "https://www.engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee/",
-     "pubDate": "Sat, 28 Nov 2026 21:15:00 +0000",
-     "summary": "There are lots of options if you don't to pay for monthly cloud storage.",
-     "source": "Engadget",
-     "zh": "These budget-friendly security cameras don't have a monthly subscription fee"
     },
     {
      "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
@@ -2234,6 +2234,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "胡塞武装称对沙特多地目标实施打击",
+     "link": "http://finance.eastmoney.com/news/1356,202611293942420457.html",
+     "pubDate": "Sun, 29 Nov 2026 06:59:27 +0800",
+     "summary": "当地时间11月28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际 机场 ；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的炼油厂；沙特东部省哈萨地区南部的 天然气 设施，以及舒盖格和吉赞的两座发电站。（央视新闻） （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "胡塞武装称对沙特多地目标实施打击"
+    },
+    {
+     "title": "新疆和田地区皮山县发生3.8级地震，震源深度15千米",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942420522.html",
+     "pubDate": "Sun, 29 Nov 2026 06:53:02 +0800",
+     "summary": "中国地震台网正式测定：11月29日02时19分在新疆和田地区皮山县（北纬37.26度，东经78.86度）发生3.8级地震，震源深度15千米。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "新疆和田地区皮山县发生3.8级地震，震源深度15千米"
+    },
+    {
+     "title": "内塔尼亚胡妥协：愿作出重大让步，轮流出任总理，且由埃森科特先出任；埃森科特：邀请内塔尼亚胡见面谈一谈，因为他过去三周一直回避谈判",
+     "link": "http://finance.eastmoney.com/news/1438,202611293942420127.html",
+     "pubDate": "Sun, 29 Nov 2026 06:47:17 +0800",
+     "summary": "当地时间28日，以色列看守政府总理内塔尼亚胡发表声明说，为应对所谓“国家面临的紧迫安全威胁”，他决定放下“第一大党优先”原则，愿意与主要政治对手、获总统授权组阁的正直党领导人埃森科特在拟议的联合政府中 轮流出任总理，且由埃森科特先出任 。 内塔尼亚胡在声明中表示，尽管其领导的利库德集团是议会第一大党，理应主导组阁或率先出任总理，但鉴于当前“以色列面临严峻的生存威胁”，且可能出现一个无力应对危机的政府，他决定作出上述 重大让步 ，并呼吁反对派阵营结束对他的政治抵制。 内塔尼亚胡在声明中呼吁双方立即启动真诚、高效的谈判，并表示希望埃森科特也能有“类似的妥协和让步意愿”，以组建一个能够抵御危机、确保",
+     "source": "东方财富股票",
+     "zh": "内塔尼亚胡妥协：愿作出重大让步，轮流出任总理，且由埃森科特先出任；埃森科特：邀请内塔尼亚胡见面谈一谈，因为他过去三周一直回避谈判"
+    },
+    {
+     "title": "胡塞武装过去48小时发动5次军事行动，再袭沙特首都哈立德国王国际机场及多地雷达、油气与发电设施；沙特：实施反击，摧毁多处重要目标",
+     "link": "http://finance.eastmoney.com/news/1356,202611293942420234.html",
+     "pubDate": "Sun, 29 Nov 2026 06:47:11 +0800",
+     "summary": "当地时间28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际 机场 ；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的炼油厂；沙特东部省哈萨地区南部的 天然气 设施，以及舒盖格和吉赞的两座发电站。 当地时间11月28日晚，沙特主导的多国联军发言人马利基表示，联军当晚对也门胡塞武装实施军事反击，摧毁了为其军事行动提供支持的多处重要目标。 马利基称，胡塞武装利用这些目标为其发射弹道导弹、出动 无人机 提供支持，袭击也门和沙特境内的平民及民用设施，并威胁红海南部和曼德海峡的航行自由。 胡塞武装对此暂无回应。 来源：总台央视新闻 （文章来源：",
+     "source": "东方财富股票",
+     "zh": "胡塞武装过去48小时发动5次军事行动，再袭沙特首都哈立德国王国际机场及多地雷达、油气与发电设施；沙特：实施反击，摧毁多处重要目标"
+    },
+    {
+     "title": "经济日报金观平：稳资本市场就是稳发展大局",
+     "link": "http://finance.eastmoney.com/news/11215,202611293942420340.html",
+     "pubDate": "Sun, 29 Nov 2026 06:46:00 +0800",
+     "summary": "首次作出“资本市场事关经济发展大局”的定位表述 ，首次在一个月内两次就资本市场作出专门部署，首次明确使用“国家队”……11月27日召开的国务院常务会议，在研究持续深化资本市场投融资 综合 改革工作时，出现多个历史首次，彰显了对资本市场的重视，对促进市场平稳健康发展的决心。会议释放的信号更是清晰明确： 稳资本市场就是稳经济，就是稳发展，就是稳大局 。 看定位，前所未有。会议将资本市场置于经济发展大局的高度考量，意味着资本市场的平稳健康运行，不只是金融一域之事，而是牵动投资、消费、创新的全局性变量，是稳增长、稳就业、防风险、促创新的关键性举措。 看行动，直白有力。首次在国常会使用“ 国家队 ”一词",
+     "source": "东方财富股票",
+     "zh": "经济日报金观平：稳资本市场就是稳发展大局"
+    },
+    {
      "title": "沙特主导联军称对也门胡塞武装实施军事反击",
      "link": "http://finance.eastmoney.com/news/1351,202611293942418512.html",
      "pubDate": "Sun, 29 Nov 2026 06:41:34 +0800",
@@ -2250,52 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?"
     },
     {
-     "title": "早读｜超强厄尔尼诺影响加强，北方或出现长时间大范围重污染",
-     "link": "http://finance.eastmoney.com/news/1352,202611293942417450.html",
-     "pubDate": "Sun, 29 Nov 2026 06:28:03 +0800",
-     "summary": "早上好！上观新闻『早读』来啦！今天是2026年11月29日星期日，农历十月廿一。 §昨日今晨 在轨交接｜ 神舟二十三号和神舟二十四号航天员28日下午进行交接仪式， 移交了中国空间站的钥匙 。根据任务计划安排，巴基斯坦航天员穆罕默德·齐尚·阿里将乘坐神舟二十三号飞船返回，航天员朱杨柱将留轨完成一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行神舟二十四号载人飞行任务。航天员张志远、黎家盈、齐尚·阿里将于近日搭乘飞船返回东风着陆场，还将带回来自“天宫”的“神秘礼物”。 天地通话｜ 巴基斯坦总理夏巴兹28日与在中国空间站执行神舟二十四号载人飞行任务的巴基斯坦航天员穆罕默德·齐尚·阿里进行了天地通",
-     "source": "东方财富股票",
-     "zh": "早读｜超强厄尔尼诺影响加强，北方或出现长时间大范围重污染"
-    },
-    {
-     "title": "黄金白银双双大涨，国内金饰克价涨至1092元",
-     "link": "http://finance.eastmoney.com/news/1361,202611293942417567.html",
-     "pubDate": "Sun, 29 Nov 2026 06:26:00 +0800",
-     "summary": "11月27日，部分投资者赶在国际金价和银价震荡回调之际，选择逢低买入，推动国际金银价格上涨。 美东时间周五，国际 贵金属 大涨。 COMEX 黄金 期货 涨2.44%，报3681.1美元/盎司 ； COMEX 白银 期货 涨5.35%，报43.985美元/盎司 。 现货 黄金 涨2.45%，报3653.50美元/盎司 ； 现货 白银 涨5.24%，报43.717美元/盎司 。此前，金价周三一度跌至2025年8月以来最低水平。 据记者查询国内金饰价格， 老凤祥 黄金 报价1092元/克，较昨日大涨22元。 来源：第一财经 （文章来源：江南都市报）",
-     "source": "东方财富股票",
-     "zh": "黄金白银双双大涨，国内金饰克价涨至1092元"
-    },
-    {
-     "title": "八国外长呼吁巴勒斯坦于2027年第一季度举行选举",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942416523.html",
-     "pubDate": "Sun, 29 Nov 2026 06:21:16 +0800",
-     "summary": "法国、澳大利亚、比利时、加拿大、卢森堡、挪威、波兰和英国八国外交部长28日发表联合声明，呼吁巴勒斯坦民族权力机构在2027年第一季度举行立法委员会选举和总统选举。 八国外长在声明中表示，对巴勒斯坦总统阿巴斯推迟原定11月28日举行的立法委员会选举和原定2027年初举行的总统选举表示遗憾，呼吁各方采取必要措施，推动在整个被占领巴勒斯坦领土举行选举。 声明说，距巴勒斯坦上一次全国性选举已过去20年，举行选举能使巴勒斯坦领导人更新其合法性，从而代表巴勒斯坦人民，对巴勒斯坦民族权力机构重返加沙、恢复其对整个巴勒斯坦领土的管辖权也尤为重要。 八国外长表示，将继续支持巴勒斯坦民族权力机构及其巩固机构建设的",
-     "source": "东方财富股票",
-     "zh": "八国外长呼吁巴勒斯坦于2027年第一季度举行选举"
-    },
-    {
-     "title": "用户规模突破8.5亿！千亿新赛道爆发，带火“一座城”→",
-     "link": "http://finance.eastmoney.com/news/1355,202611293942416970.html",
-     "pubDate": "Sun, 29 Nov 2026 06:16:35 +0800",
-     "summary": "近年来，我国微短剧发展迅速。数据显示，全国微短剧累计用户规模突破 8.5亿 ，市场迈入 千亿量级 。与此同时，微短剧也正在成为地方文旅传播与吸引客流的轻量化载体。 一部剧带火一座城 线上流量变成真金 白银 数据显示，2026年国家广播电视总局“微短剧+”行动计划，两批共281部推荐剧目中，“跟着微短剧去旅行”文旅赛道共入选 131部 ，居各单元之首。 多地依托本土资源，把非遗、民俗、自然景观、茶文化等特色元素搬进短剧，通过线上优质内容引流，带动线下景区、商圈消费，让线上流量转化为实实在在的消费增量。 浙江绍兴： 一部微短剧播放量破2亿 带动线下文旅消费 绍兴本土非遗主题文旅微短剧《楝树花开之我",
-     "source": "东方财富股票",
-     "zh": "用户规模突破8.5亿！千亿新赛道爆发，带火“一座城”→"
-    },
-    {
      "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
      "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
      "pubDate": "Sat, 28 Nov 2026 22:15:00 GMT",
      "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
      "source": "MarketWatch",
      "zh": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?"
-    },
-    {
-     "title": "消息称高市早苗从同一集团下属多家公司收受捐款",
-     "link": "http://finance.eastmoney.com/news/1959,202611293942417152.html",
-     "pubDate": "Sun, 29 Nov 2026 06:10:11 +0800",
-     "summary": "据日本杂志《周刊文春》 电子 版28日报道，日本首相高市早苗从同一集团下属的4家公司收受了总额达3000万日元（约合125万元人民币）的企业捐款。报道称，相关捐款涉嫌规避《政治资金规正法》规定的企业捐款上限。（央视新闻） （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "消息称高市早苗从同一集团下属多家公司收受捐款"
     },
     {
      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",

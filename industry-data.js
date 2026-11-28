@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 00:12:02",
+ "generated_at": "2026/11/29 00:25:50",
  "recent_days": 7,
  "industries": [
   {
@@ -693,7 +693,7 @@ window.INDUSTRY_DATA = {
      "title": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend",
      "link": "https://electrek.co/2026/11/27/ionnas-got-a-50-discount-off-ev-charging-over-thanksgiving-weekend/",
      "pubDate": "Sat, 28 Nov 2026 00:20:41 +0000",
-     "summary": "IONNA has a great deal for Thanksgiving EV road-trippers: Charging across its entire fast-charging network is half off until thep=[]””” end of Sunday, November 29. more…",
+     "summary": "IONNA has a great deal for Thanksgiving EV road-trippers: Charging across its entire fast-charging network is half off until the end of Sunday, November 29. more…",
      "source": "Electrek",
      "zh": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend"
     },
@@ -1738,6 +1738,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+     "link": "https://www.techmeme.com/261128/p7#a261128p7",
+     "pubDate": "Sat, 28 Nov 2026 11:15:03 -0500",
+     "summary": "Christian Davies / Financial Times : The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom &nbsp; &mdash;&nbsp; Boeing and leading defence contractors wrestle with ballooning backlogs fuelled by a surge i",
+     "source": "Techmeme",
+     "zh": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)"
+    },
+    {
+     "title": "当治理也成为一种需要增长的能力",
+     "link": "https://www.huxiu.com/article/4909239.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 00:15:01 +0800",
+     "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹 从近期全球AI治理实践，看人工智能、安全科学与制度建设的三种速度 -- 2026年11月22日，OpenAI首席科学家Jakub Pachocki发表了一篇题为《Perplexity and Intelligence》（困惑度与智能）的文章。 有两个不太寻常的细节： 第一，OpenAI主动公开了一部分长期用于衡量内部预训练进展的数据。这些数据具有相当的商业敏感性，因为它们能够帮助竞争对手更加准确地判断OpenAI的技术发展水平。 第二，Pachocki提议，全球前沿模型开发者应该共同建立一套可比较的测量标准，并在此基础上约定某种开发上限。",
+     "source": "虎嗅",
+     "zh": "当治理也成为一种需要增长的能力"
+    },
+    {
+     "title": "胡海泉的碎碎念和南开的过日子课",
+     "link": "https://www.huxiu.com/article/4909238.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 00:12:21 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 十一月下旬的互联网上，两桩看似八竿子打不着的热搜，几乎前后脚撞在了一起。 一头是51岁的胡海泉。这位早年唱红过《奔跑》与《最美》、后来跨界创投圈摸爬滚打了十几年、名下关联着58家企业的老兵，接连在社交平台上发了好几条近乎家常的“碎碎念”视频。 其中一条近两分钟的口播里，他没有提任何一张具体的资产负债表，只是对着镜头叹气说，“这一波啊，几乎没有一个漏网之鱼，绝大多数人都在经受考验”，但财运不好不代表命不好，只是注定要有“深蹲的这一下”。 说到兴起处，他苦笑着自嘲：“年纪大了，深蹲后腿就麻了，扶墙起来都费劲。”他想起自己早年北漂最穷困时住地下室、锅炉",
+     "source": "虎嗅",
+     "zh": "胡海泉的碎碎念和南开的过日子课"
+    },
+    {
+     "title": "美国新关税对中国的明枪与暗箭",
+     "link": "https://www.huxiu.com/article/4909237.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 00:08:51 +0800",
+     "summary": "本文来自微信公众号： 知识自动化 ，作者：林雪萍，原文标题：《林雪萍｜美国新关税对中国的明枪与暗箭》 美国的关税屠刀再次出鞘。美国贸易代表办公室USTR在11月25日出台的新关税条款露出了真面目。它出现了很多新鲜元素，下一步会成为中国和全球制造走向的关键风向标。 USTR此次出台的301关税（姑且称之为“新301”）公报，既有全新定义的概念，也充斥了大量交易性关税。可以说，这是美国从2018年以来，最为精心准备的一套关税进攻体系。然而它真正的意图，并非只有关税本身。这背后还有一个巨大的关税渔网，从第三方国家伏击中国。 新301给出了一个从未出现过的概念：“结构性产能过剩”。它的基本公式大概是“",
+     "source": "虎嗅",
+     "zh": "美国新关税对中国的明枪与暗箭"
+    },
+    {
+     "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+     "link": "https://www.cbc.ca/lite/story/9.7438910",
+     "pubDate": "Sat, 28 Nov 2026 15:55:42 +0000",
+     "summary": "Article URL: https://www.cbc.ca/lite/story/9.7438910 Comments URL: https://news.ycombinator.com/item?id=50678898 Points: 12 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "GTA VI writer behind female protagonist deletes X account after online hate"
+    },
+    {
      "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
      "link": "https://www.ithome.com/1/034/026.htm",
      "pubDate": "Sat, 28 Nov 2026 15:21:38 GMT",
@@ -1781,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Physics Breakthrough Simulator",
      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
      "pubDate": "Sat, 28 Nov 2026 14:52:45 +0000",
-     "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 45 # Comments: 8",
+     "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 51 # Comments: 8",
      "source": "Hacker News",
      "zh": "Physics Breakthrough Simulator"
     },
@@ -1810,10 +1850,18 @@ window.INDUSTRY_DATA = {
      "zh": "【视频】风云概念车 AURA 首次亮相，理工男奇瑞风云开始聊审美"
     },
     {
+     "title": "Google will soon share Android developers' addresses publicly",
+     "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+     "pubDate": "Sat, 28 Nov 2026 14:23:44 +0000",
+     "summary": "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 18 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Google will soon share Android developers' addresses publicly"
+    },
+    {
      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
      "link": "https://github.com/RiccardoSottini/AffrescoUI",
      "pubDate": "Sat, 28 Nov 2026 14:09:39 +0000",
-     "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 19 # Comments: 14",
+     "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 27 # Comments: 22",
      "source": "Hacker News",
      "zh": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
     },
@@ -1821,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
      "link": "https://koppar.ai/blog/lte-modem-bring-up/",
      "pubDate": "Sat, 28 Nov 2026 14:06:19 +0000",
-     "summary": "Article URL: https://koppar.ai/blog/lte-modem-bring-up/ Comments URL: https://news.ycombinator.com/item?id=50677822 Points: 33 # Comments: 19",
+     "summary": "Article URL: https://koppar.ai/blog/lte-modem-bring-up/ Comments URL: https://news.ycombinator.com/item?id=50677822 Points: 39 # Comments: 24",
      "source": "Hacker News",
      "zh": "The AI-designed USB-C LTE Modem is built, and it makes calls"
     },
@@ -1845,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
      "link": "https://github.com/MVS-sysgen/sysgen",
      "pubDate": "Sat, 28 Nov 2026 13:17:39 +0000",
-     "summary": "Article URL: https://github.com/MVS-sysgen/sysgen Comments URL: https://news.ycombinator.com/item?id=50677302 Points: 22 # Comments: 2",
+     "summary": "Article URL: https://github.com/MVS-sysgen/sysgen Comments URL: https://news.ycombinator.com/item?id=50677302 Points: 24 # Comments: 3",
      "source": "Hacker News",
      "zh": "IBM MVS 3.8j Community Edition (52-year old OS)"
     },
@@ -1880,14 +1928,6 @@ window.INDUSTRY_DATA = {
      "summary": "生鲜赛道巨头收割，平价好货成为过往。",
      "source": "钛媒体",
      "zh": "每日优鲜消失后，我在小象超市买不到“对味”"
-    },
-    {
-     "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-     "link": "https://scriptor-pro.github.io/luciole-mono/",
-     "pubDate": "Sat, 28 Nov 2026 12:50:15 +0000",
-     "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you thin",
-     "source": "Hacker News",
-     "zh": "Show HN: Luciole Mono – terminal font designed for legibility"
     },
     {
      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
@@ -1936,46 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法量化。一项新研究提出了一种发现未被监测船只的策略：将录音设备绑在海鸟身上。船只可通过关闭自动识别系统（AIS）追踪技术来隐匿其活动。研究人员将轻型录音设备安装在三种海鸟（北方塘鹅、韦斯特兰海燕和巴利阿里鹱，它们各自生活在不同的海洋环境中）身上。他们通过 GPS 绘制了些海鸟的活动轨迹，分析了记录各种独特船只声音的音频记录。他们发现，记录到的船只声音中有相当大一部分与 AIS 报告的活动并不重合。例如北方塘鹅平均每天在船只附近停留 68 分钟，其中至少有 22 分钟是在未被监测到的船只周围。换言之，在塘鹅捕捉到的船只",
      "source": "Solidot",
      "zh": "科学家用海鸟监视关闭 AIS 信号的船只"
-    },
-    {
-     "title": "The Best Black Friday Sonos Deals (2026): Up to 34% Off",
-     "link": "https://www.wired.com/story/best-black-friday-sonos-deals-11-28-26/",
-     "pubDate": "Sat, 28 Nov 2026 12:02:12 +0000",
-     "summary": "Always wanted a Sonos speaker but scared off by the price? Black Friday is one of the best times to shop the brand.",
-     "source": "WIRED",
-     "zh": "The Best Black Friday Sonos Deals (2026): Up to 34% Off"
-    },
-    {
-     "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-     "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-     "pubDate": "Sat, 28 Nov 2026 12:00:20 +0000",
-     "summary": "Kindles are getting costlier faster than they're getting better.",
-     "source": "Ars Technica",
-     "zh": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price"
-    },
-    {
-     "title": "The 29 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
-     "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
-     "pubDate": "Sat, 28 Nov 2026 12:00:04 +0000",
-     "summary": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
-     "source": "WIRED",
-     "zh": "The 29 Very Best Amazon Black Friday Deals (2026): Up to 60% Off"
-    },
-    {
-     "title": "7 Pro Tips to Get More Out of the Google Health App",
-     "link": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
-     "pubDate": "Sat, 28 Nov 2026 12:00:00 +0000",
-     "summary": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
-     "source": "WIRED",
-     "zh": "7 Pro Tips to Get More Out of the Google Health App"
-    },
-    {
-     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-     "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-     "pubDate": "Sat, 28 Nov 2026 11:57:04 +0000",
-     "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 96 # Comments: 35",
-     "source": "Hacker News",
-     "zh": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Should you repair or replace your PC's motherboard?",
+     "link": "https://www.engadget.com/2325993/pc-motherboard-repair-or-replace/",
+     "pubDate": "Sat, 28 Nov 2026 16:15:00 +0000",
+     "summary": "Fixing is likely cheaper, but replacing a board can sometimes come down to an upgrade that may be beneficial to you in the long run.",
+     "source": "Engadget",
+     "zh": "Should you repair or replace your PC's motherboard?"
+    },
     {
      "title": "Why updating your iPhone can improve your CarPlay experience",
      "link": "https://www.engadget.com/2325979/iphone-update-improves-carplay-experience/",
@@ -2056,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "AirDrop is supposed to be a simple tool, but when it trips up, you can fix it by toggling a few settings.",
      "source": "Engadget",
      "zh": "Why AirDrop isn't working on your Apple devices (and how to fix it)"
-    },
-    {
-     "title": "The most important Gemini security settings you should probably be using",
-     "link": "https://www.engadget.com/2325814/important-gemini-security-settings-should-be-using/",
-     "pubDate": "Sat, 28 Nov 2026 14:45:00 +0000",
-     "summary": "If you use Gemini, Google's probably got more information about you than you realize. Here's how to protect yourself.",
-     "source": "Engadget",
-     "zh": "The most important Gemini security settings you should probably be using"
     },
     {
      "title": "Telegram issues security warning to iPhone users running older iOS versions",
@@ -2250,6 +2250,14 @@ window.INDUSTRY_DATA = {
      "zh": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance"
     },
     {
+     "title": "俄机构：俄罗斯堪察加半岛发生6.2级地震",
+     "link": "http://finance.eastmoney.com/news/1351,202611283942413198.html",
+     "pubDate": "Sat, 28 Nov 2026 23:55:50 +0800",
+     "summary": "28日，俄罗斯科学院“统一地球物理局”堪察加分部在其网站上说，俄远东堪察加半岛发生6.2级地震。 地震发生于北京时间28日21时15分，震中位于北纬53.64度、东经158.09度，距堪察加边疆区首府堪察加彼得罗巴甫洛夫斯克市78公里，震源深度189公里。 目前尚无人员伤亡和财产损失的报告。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "俄机构：俄罗斯堪察加半岛发生6.2级地震"
+    },
+    {
      "title": "Black Friday online sales hit $13.1B, topping estimates: Adobe Analytics",
      "link": "https://seekingalpha.com/news/4677120-black-friday-online-sales-hit-131b-topping-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 28 Nov 2026 10:48:57 -0500",
@@ -2258,12 +2266,44 @@ window.INDUSTRY_DATA = {
      "zh": "Black Friday online sales hit $13.1B, topping estimates: Adobe Analytics"
     },
     {
+     "title": "“史上最强厄尔尼诺”来了！今冬天气，最新研判→",
+     "link": "http://finance.eastmoney.com/news/1352,202611283942413054.html",
+     "pubDate": "Sat, 28 Nov 2026 23:45:00 +0800",
+     "summary": "根据国家气候中心预测，今年发生的厄尔尼诺，可能是 70多年有监测记录以来最强的一次 。而世界气象组织的研判显示，本轮厄尔尼诺事件持续增强，预计将在12月达到最强水平。那么，今冬天气究竟如何？史上最强的厄尔尼诺又将如何影响全球天气呢？ 厄尔尼诺，就是赤道中东 太平洋 的海水异常升温，并持续半年以上，进而引发大气的连锁反应，搅动全球的气候格局。 这一关键海区的海温连续5个月达到或者超过常年0.5℃，就是一次厄尔尼诺事件；峰值达到或者高出2.5℃以上，就是超强厄尔尼诺。根据预测，此次超强厄尔尼诺事件的 峰值强度约3.3～3.5℃ ，远超此前的最高纪录2.9℃。 超强厄尔尼诺到底会带来什么呢？最直观的",
+     "source": "东方财富股票",
+     "zh": "“史上最强厄尔尼诺”来了！今冬天气，最新研判→"
+    },
+    {
+     "title": "生猪价格反弹至10元/公斤",
+     "link": "http://stock.eastmoney.com/news/11215,202611283942409195.html",
+     "pubDate": "Sat, 28 Nov 2026 23:40:00 +0800",
+     "summary": "【导读】生猪价格反弹，但继续上涨的动力不足 中国基金报记者郑俊婷 连跌六周后，猪价在11月下旬迎来了一轮显著修复。 农业农村部数据显示，11月第三周（11月16日—22日）全国生猪价格为 每公斤9.95元 ，环比上涨1.4%。 据中国养猪网数据，11月26日，全国外三元生猪均价回升至10.06元/公斤，重新站上10元关口；11月27日报10元/公斤，较11月20日的9.36元/公斤上涨6.8%。而在11月9日，全国外三元生猪均价为8.63元/公斤，创下年内低点。 卓创资讯 生猪分析师范晴晴将11月中下旬猪价上涨归因于供需两端的阶段性改善：需求端，北方气温走低带动猪肉消费边际好转，屠宰企业屠宰量",
+     "source": "东方财富股票",
+     "zh": "生猪价格反弹至10元/公斤"
+    },
+    {
+     "title": "湖北随州一厂区起火 市应急部门：无人员伤亡",
+     "link": "http://finance.eastmoney.com/news/11790,202611283942412783.html",
+     "pubDate": "Sat, 28 Nov 2026 23:33:00 +0800",
+     "summary": "海报新闻记者 文露漪 报道 11月28日下午，有网友发布视频称湖北随州市淅河镇一厂区发生火灾。当晚，随州市应急管理局回应：涉事公司做实验时发生爆燃起火，无人员伤亡。 网友拍摄到的厂区起火视频 多位网友发布视频称，11月28日下午，淅河镇一工厂发生大火，厂房屋顶可见火苗，黑烟滚滚。 针对该情况，11月28日晚，海报新闻记者致电随州市应急管理局，该局工作人员称，当日淅河镇一 新材料 公司的确出现火情，但在消防人员赶到前大火就已经扑灭，未造成人员伤亡，起火原因是该公司做实验时发生爆燃。 （文章来源：海报新闻）",
+     "source": "东方财富股票",
+     "zh": "湖北随州一厂区起火 市应急部门：无人员伤亡"
+    },
+    {
      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
      "pubDate": "Sat, 28 Nov 2026 15:30:00 GMT",
      "summary": "“My wife stopped working outside the home in 1970.”",
      "source": "MarketWatch",
      "zh": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
+    },
+    {
+     "title": "乘联分会崔东树：1—10月汽车行业销售利润率3.2%、收入增长1.9%",
+     "link": "http://finance.eastmoney.com/news/11262,202611283942412476.html",
+     "pubDate": "Sat, 28 Nov 2026 23:27:10 +0800",
+     "summary": "每经AI快讯，11月28日，乘联分会秘书长崔东树发文称，2026年1—10月， 汽车 生产2641万台，同比下降4%；收入90589亿元，增长1.9%；成本80809亿元，增长3.2%；利润2867亿元，下降26%；销售利润率3.2%。其中，10月 汽车 生产305万台，同比下降8%，销售收入10154亿元，下降3.3%；成本9128亿元，下降1.3%；利润191亿元，下降53%；销售利润率1.9%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "乘联分会崔东树：1—10月汽车行业销售利润率3.2%、收入增长1.9%"
     },
     {
      "title": "Notable tech headlines for the week: Nvidia, Dell, and CrowdStrike in focus",
@@ -2306,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. forces repelled drones at U.K. airbase this month: FT"
     },
     {
-     "title": "MG宣布2027年起停产燃油车 其国内销量疲软、燃油车占比仅约2%",
-     "link": "http://www.eeo.com.cn/2026/1128/1106828.shtml",
-     "pubDate": "Sat, 28 Nov 2026 22:47:56 +0800",
-     "summary": "上汽MG内部人士对经济观察报表示，目前新能源产品MG4、MG07销量不断提升，MG新能源月销3万多辆，已经在国内新能源品牌中“上桌”，停产燃油车是趁势而为。",
-     "source": "经济观察网",
-     "zh": "MG宣布2027年起停产燃油车 其国内销量疲软、燃油车占比仅约2%"
-    },
-    {
      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
      "pubDate": "Sat, 28 Nov 2026 14:34:51 GMT",
@@ -2354,52 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims"
     },
     {
-     "title": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？",
-     "link": "http://www.eeo.com.cn/2026/1128/1106825.shtml",
-     "pubDate": "Sat, 28 Nov 2026 21:46:35 +0800",
-     "summary": "11月27日晚，多家媒体报道AI（人工智能）视频创作平台LibTV的母公司北京演语科技有限公司（以下简称“演语科技”）完成新一轮近2亿美元融资，投后估值达32亿美元。今年6月份演语科技以20.5亿美元估值完成3亿美元B+轮融资后，不到半年内估值再度跃升。 公开信息显示，演语科技成立于2023年，旗下拥有AI创作社区LiblibAI、设计智能体星流（海外版Lovart）和一站式AI视频创作平台LibTV。其中，LibTV已成为公司最大收入来源，...",
-     "source": "经济观察网",
-     "zh": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？"
-    },
-    {
-     "title": "资产负债统筹能力检验险企治理水平",
-     "link": "http://www.eeo.com.cn/2026/1128/1106824.shtml",
-     "pubDate": "Sat, 28 Nov 2026 21:46:16 +0800",
-     "summary": "■冷翠华 《保险公司资产负债管理办法》（以下简称《办法》）将于2027年1月1日起施行。《办法》进一步强化资产负债管理工作的重要性，压实保险公司董事会最终责任。资产负债管理成效，正是衡量保险公司治理成色的一把尺子，保险公司需要多维度完善机制，做好资产负债管理。 压实各层级责任，理顺资产负债管理的治理结构。保险公司董事会要统筹审定资产负债战略、重大产品方案、长期资产配置政策，持续跟踪错配风险...",
-     "source": "经济观察网",
-     "zh": "资产负债统筹能力检验险企治理水平"
-    },
-    {
      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
      "pubDate": "Sat, 28 Nov 2026 13:30:00 GMT",
      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
      "source": "MarketWatch",
      "zh": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
-    },
-    {
-     "title": "2027款岚图泰山开启预售 预售价43.99万元",
-     "link": "http://www.eeo.com.cn/2026/1128/1106814.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:47 +0800",
-     "summary": "智能化方面，新车搭载华为乾崑智驾ADS5四激光方案、鸿蒙座舱HarmonySpace6及双15.6英寸华为车载智慧双联屏。座舱采用六座布局，提供AI云舒座椅、双享零重力座椅、32扬声器Voyah Sound音响、13L双开门冷暖冰箱和二排21.4英寸顶屏等配置。",
-     "source": "经济观察网",
-     "zh": "2027款岚图泰山开启预售 预售价43.99万元"
-    },
-    {
-     "title": "尚界Z7T星野套装亮相广州车展",
-     "link": "http://www.eeo.com.cn/2026/1128/1106813.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:37 +0800",
-     "summary": "尚界表示后续将推出多款新车型。其中，中大型SUV尚界Z9已完成公示，车长超5.1米、轴距超3米，提供双电机及5/6座可选布局。渠道方面，尚界将推进专网建设。",
-     "source": "经济观察网",
-     "zh": "尚界Z7T星野套装亮相广州车展"
-    },
-    {
-     "title": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级",
-     "link": "http://www.eeo.com.cn/2026/1128/1106812.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:20 +0800",
-     "summary": "长安汽车表示，未来将持续推进L3、L4级自动驾驶牌照申报，并加速新能源“香格里拉”计划、全球化“海纳百川”计划落地。",
-     "source": "经济观察网",
-     "zh": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级"
     },
     {
      "title": "广汽传祺给油混加大电池，明年连推三款新车",
@@ -2472,6 +2464,14 @@ window.INDUSTRY_DATA = {
      "summary": "Diverse societies need noble myths to keep them whole",
      "source": "Financial Times",
      "zh": "‘Only in America’ and other good lies"
+    },
+    {
+     "title": "AI agents are coming for big business",
+     "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+     "pubDate": "Sat, 28 Nov 2026 05:00:14 GMT",
+     "summary": "The technology could unleash much greater competition. But users are wary of giving away too much",
+     "source": "Financial Times",
+     "zh": "AI agents are coming for big business"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 00:52:00",
+ "generated_at": "2026/11/29 01:11:55",
  "recent_days": 7,
  "industries": [
   {
@@ -1805,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Silently degrading the model's capabilities IS sabotage",
      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
      "pubDate": "Sat, 28 Nov 2026 15:55:54 +0000",
-     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 24 # Comments: 4",
+     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 47 # Comments: 14",
      "source": "Hacker News",
      "zh": "Silently degrading the model's capabilities IS sabotage"
     },
@@ -1861,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Physics Breakthrough Simulator",
      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
      "pubDate": "Sat, 28 Nov 2026 14:52:45 +0000",
-     "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 64 # Comments: 11",
+     "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 72 # Comments: 12",
      "source": "Hacker News",
      "zh": "Physics Breakthrough Simulator"
     },
@@ -1893,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Google will soon share Android developers' addresses publicly",
      "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
      "pubDate": "Sat, 28 Nov 2026 14:23:44 +0000",
-     "summary": "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 32 # Comments: 9",
+     "summary": "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 40 # Comments: 13",
      "source": "Hacker News",
      "zh": "Google will soon share Android developers' addresses publicly"
     },
@@ -1901,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
      "link": "https://github.com/RiccardoSottini/AffrescoUI",
      "pubDate": "Sat, 28 Nov 2026 14:09:39 +0000",
-     "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 35 # Comments: 34",
+     "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 39 # Comments: 37",
      "source": "Hacker News",
      "zh": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
     },
@@ -1925,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
      "link": "https://github.com/MVS-sysgen/sysgen",
      "pubDate": "Sat, 28 Nov 2026 13:17:39 +0000",
-     "summary": "Article URL: https://github.com/MVS-sysgen/sysgen Comments URL: https://news.ycombinator.com/item?id=50677302 Points: 24 # Comments: 5",
+     "summary": "Article URL: https://github.com/MVS-sysgen/sysgen Comments URL: https://news.ycombinator.com/item?id=50677302 Points: 25 # Comments: 5",
      "source": "Hacker News",
      "zh": "IBM MVS 3.8j Community Edition (52-year old OS)"
     },
@@ -1936,6 +1936,14 @@ window.INDUSTRY_DATA = {
      "summary": "外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。",
      "source": "钛媒体",
      "zh": "美团每年砸百亿做AI，王兴不想只做外卖生意"
+    },
+    {
+     "title": "PostgreSQL 18.7 and 19.0: Expression Aggregates 31.6% Slower",
+     "link": "https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/",
+     "pubDate": "Sat, 28 Nov 2026 13:10:35 +0000",
+     "summary": "Article URL: https://thestacksentinel.com/articles/postgresql-18-7-and-19-0-expression-aggregates-31-6-slower-a64ecb0f/ Comments URL: https://news.ycombinator.com/item?id=50677252 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "PostgreSQL 18.7 and 19.0: Expression Aggregates 31.6% Slower"
     },
     {
      "title": "美团Q3扭亏：利润回来了，但“边界”问题没有",
@@ -1962,14 +1970,6 @@ window.INDUSTRY_DATA = {
      "zh": "每日优鲜消失后，我在小象超市买不到“对味”"
     },
     {
-     "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-     "link": "https://scriptor-pro.github.io/luciole-mono/",
-     "pubDate": "Sat, 28 Nov 2026 12:50:15 +0000",
-     "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you thin",
-     "source": "Hacker News",
-     "zh": "Show HN: Luciole Mono – terminal font designed for legibility"
-    },
-    {
      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
      "link": "https://www.wired.com/story/best-black-friday-toy-deals-11-28-26/",
      "pubDate": "Sat, 28 Nov 2026 12:49:46 +0000",
@@ -1985,6 +1985,30 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "A perk of buying gadgets from Anker's official store instead of Amazon",
+     "link": "https://www.engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon/",
+     "pubDate": "Sat, 28 Nov 2026 17:00:00 +0000",
+     "summary": "You can get everything you need from Anker on Amazon, but there are good reasons to buy directly from the company as well.",
+     "source": "Engadget",
+     "zh": "A perk of buying gadgets from Anker's official store instead of Amazon"
+    },
+    {
+     "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
+     "link": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/",
+     "pubDate": "Sat, 28 Nov 2026 16:51:03 +0000",
+     "summary": "November 28, 2026 : CardPointers is on sale for Black Friday right now. That brings the annual subscription to $50 per year (Reg. $100) and the lifetime purchase to $150 (Reg. $300) . I’ve covered CardPointers before at 9to5Mac, highlighting how helpful it is for maximizing credit card rewards and o",
+     "source": "9to5Mac",
+     "zh": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]"
+    },
+    {
+     "title": "Car speakers rattling? Try these fixes before calling a mechanic",
+     "link": "https://www.engadget.com/2326000/car-speakers-rattling-fixes-before-calling-mechanic/",
+     "pubDate": "Sat, 28 Nov 2026 16:45:00 +0000",
+     "summary": "Rattling speakers may need to be replaced, but they also could be rattling for very benign reasons. Here are things to check.",
+     "source": "Engadget",
+     "zh": "Car speakers rattling? Try these fixes before calling a mechanic"
+    },
     {
      "title": "Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon",
      "link": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/",
@@ -2042,28 +2066,12 @@ window.INDUSTRY_DATA = {
      "zh": "Save $420 on the Roomba Plus 415X Combo for Black Friday"
     },
     {
-     "title": "What to do if your Apple apps start showing subscription retention messages",
-     "link": "https://www.engadget.com/2325809/what-to-do-apple-apps-show-subscription-retention-messages/",
-     "pubDate": "Sat, 28 Nov 2026 15:30:00 +0000",
-     "summary": "Apple's new subscription retention messages mean some apps may push back when you cancel. Here's what to expect and how to handle them before you tap.",
-     "source": "Engadget",
-     "zh": "What to do if your Apple apps start showing subscription retention messages"
-    },
-    {
      "title": "A UK macro and wildlife specialist makes the case for protecting native species",
      "link": "https://www.dpreview.com/articles/a-uk-macro-and-wildlife-specialist-makes-the-case-for-protecting-native-species/",
      "pubDate": "Sat, 28 Nov 2026 15:22:18 +0000",
      "summary": "From kingfishers at Barnwell to slime moulds on the woodland floor, this photographer pairs an OM-1 Mark II and a Canon R5 for close-up and distant subjects. What's your favorite local patch to photograph?",
      "source": "DPReview",
      "zh": "A UK macro and wildlife specialist makes the case for protecting native species"
-    },
-    {
-     "title": "What does the 33 percent rule mean for installing solar panels?",
-     "link": "https://www.engadget.com/2325541/what-does-33-percent-rule-mean-installing-solar-panels/",
-     "pubDate": "Sat, 28 Nov 2026 15:15:00 +0000",
-     "summary": "Thinking about going solar? Before you fill your roof with panels, find out how a little-known fire code rule could shape your plans and your budget.",
-     "source": "Engadget",
-     "zh": "What does the 33 percent rule mean for installing solar panels?"
     },
     {
      "title": "Deal: the Apple AirPods Pro 3 are 40% off, the Samsung Galaxy Buds4 Pro are 32% off",
@@ -2216,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "We've already heard that the upcoming Samsung Galaxy S27 Ultra may drop both its 3x telephoto camera and its laser autofocus module. Today a tipster on X claims there's some good news too, with the new main camera having significantly improved the brightness and detail in night photography. The vide",
      "source": "GSMArena",
      "zh": "Galaxy S27 Ultra tipped to improve night photography and video"
-    },
-    {
-     "title": "In My Cart: Here are the Amazon Black Friday deals we are buying for ourselves",
-     "link": "https://9to5toys.com/2026/11/27/we-buying-amazon-black-friday-deals/",
-     "pubDate": "Fri, 27 Nov 2026 23:58:36 +0000",
-     "summary": "The main event Amazon Black Friday sale is flying , and, much like some of you, we didn’t quite finish up our shopping during yesterday’s wild sale. For Black Friday edition of In My cart we are sharing with everyone the deals we are about to or have already checked out with today. From Amazon’s new",
-     "source": "9to5Mac",
-     "zh": "In My Cart: Here are the Amazon Black Friday deals we are buying for ourselves"
     }
    ]
   },
@@ -2233,6 +2233,38 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Real estate stocks jump amid broader market optimism",
+     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Real estate stocks jump amid broader market optimism"
+    },
+    {
+     "title": "特朗普签署灾难声明也不忘夸耀自己的签名，称“他们说我很有艺术天赋”，网友评价：自恋，像心电图；此前他常常攻击拜登使用自动签名笔",
+     "link": "http://finance.eastmoney.com/news/11798,202611293942414225.html",
+     "pubDate": "Sun, 29 Nov 2026 00:51:49 +0800",
+     "summary": "27日，特朗普在宣布向佛罗里达州提供洪水灾害救济资金时， 夸耀了自己的签名 。 当他用记号笔签署灾难声明并展示给镜头时，他身后镜头外的一位官员说：“这签名真漂亮。” 特朗普似乎对这句话很满意，回答说：“人们喜欢它。” 镜头外的女子继续称赞他，特朗普补充道：“ 他们说我很有艺术天赋 。” 网友评论称“他的签名 像心电图 ”“他会想尽一切办法自恋”。 特朗普还经常对美国前总统乔·拜登在任期间使用自动签名笔表示不满，甚至在椭圆形办公室外的”总统星光大道“上，把本应悬挂第46任总统拜登肖像的位置，挂上了一张自动签名笔签署拜登名字的照片。 自动签名笔是一种能精准复制个人签名的设备，通常用于签署大批量或仪",
+     "source": "东方财富股票",
+     "zh": "特朗普签署灾难声明也不忘夸耀自己的签名，称“他们说我很有艺术天赋”，网友评价：自恋，像心电图；此前他常常攻击拜登使用自动签名笔"
+    },
+    {
+     "title": "乌克兰：泽连斯基希望彻底摧毁克里米亚大桥，将发动更多袭击",
+     "link": "http://global.eastmoney.com/news/11798,202611293942414125.html",
+     "pubDate": "Sun, 29 Nov 2026 00:51:46 +0800",
+     "summary": "据英国《每日电讯报》11月28日报道，乌克兰官员称，正计划发动更多袭击彻底摧毁克里米亚大桥。 11月16日至18日，乌克兰 无人机 和巡航导弹袭击了这座连接克里米亚与俄罗斯的大桥，一条四车道公路及其支撑拱桥坠入刻赤海峡，严重限制了俄罗斯向克里米亚部队供应物资的能力。 据乌克兰情报部门称，基辅的“海王星”导弹还严重削弱了大桥的加固铁路。 这次袭击造成克里米亚大桥公路桥和铁路桥严重受损。 “总统希望它被彻底摧毁。”一名军方消息人士表示，并补充说更多袭击正在筹备中。 这些来自乌克兰的简报反映出对国内军事能力日益增强的信心，同时也希望保持压力和威胁水平。但这并不简单。以往的行动都极为复杂，而且大桥的防",
+     "source": "东方财富股票",
+     "zh": "乌克兰：泽连斯基希望彻底摧毁克里米亚大桥，将发动更多袭击"
+    },
+    {
+     "title": "深海评|日本安全政策正在打开怎样的缺口？",
+     "link": "http://global.eastmoney.com/news/11798,202611283942408528.html",
+     "pubDate": "Sun, 29 Nov 2026 00:49:30 +0800",
+     "summary": "据日本媒体披露，日本政府考虑在年内修订“安保三文件”之《国家安全保障战略》时 给“无核三原则”设置例外 ，在紧急情况下允许核武器运进日本，并提出“启动研究” 引进核潜艇 。与此同时，日本与印度在“2+2”会谈中确认加强安保合作。这暴露出日本正将战后不容逾越的政治承诺，逐步改造成能便宜行事的“技术选项”。 警惕“切香肠”策略 2022年12月，日本在“安保三文件”中白纸黑字写下：坚持“无核三原则”的基本方针“今后不会改变”。不到四年，这句话本身就成了被修订的对象。防卫大臣小泉进次郎表示，讨论引进核潜艇问题时应“不排除任何选项”，而首相高市早苗更在今年10月明确表示，将就自卫队引进核潜艇展开“具体",
+     "source": "东方财富股票",
+     "zh": "深海评|日本安全政策正在打开怎样的缺口？"
+    },
     {
      "title": "美方被曝正施压以色列落实加沙停火协议",
      "link": "http://finance.eastmoney.com/news/1351,202611293942413910.html",
@@ -2256,30 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "从智能化配置、续航能力到自动化生产，中 国新能源 汽车 产业近年来的快速发展引发国际关注。近日，彭博商业周刊编辑布拉德·斯通在参观了中国电动 汽车 工厂后表示，中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。 彭博商业周刊编辑 布拉德·斯通： 中国 汽车 制造商正在尝试各种创新，其中一些体现在汽车的外观和配置上，比如 激光雷达 ，以及电动汽车上常见的感应装置，让你无需钥匙就能打开车门。车内还有按摩座椅，包括后排座椅。还有一些很特别的 机器人 式显示屏，当你与汽车对话时，屏幕上的眼睛甚至会跟着你转动。 但还有一些创新是看不见的，比如续航里",
      "source": "东方财富股票",
      "zh": "美国媒体人：中国电动汽车何以领跑全球？"
-    },
-    {
-     "title": "美国正向内塔尼亚胡施压，督促落实加沙停火协议；特朗普女婿库什纳：以色列再阻挠下去，将沦为“全球弃儿”",
-     "link": "http://global.eastmoney.com/news/1959,202611293942413398.html",
-     "pubDate": "Sun, 29 Nov 2026 00:06:58 +0800",
-     "summary": "据《以色列时报》28日报道，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。 报道称，姆拉德诺夫本周致信内塔尼亚胡，要求其严格履行美国总统特朗普提出的关于结束加沙冲突的“20点计划”以及2025年10月签署的停火协议条款，并强调内塔尼亚胡此前已批准这两项协议，但执行进度严重滞后。 特朗普的女婿库什纳本周早些时候警告称，如果以色列继续阻挠该计划的实施，将面临 沦为“全球弃儿”的风险 。 据以媒报道，以色列安全内阁将于29日召开会议，审议并批准一系列与加沙有关的措施，包括允许部署内部安全部队、建造用于安置国际维稳部队士兵的设施",
-     "source": "东方财富股票",
-     "zh": "美国正向内塔尼亚胡施压，督促落实加沙停火协议；特朗普女婿库什纳：以色列再阻挠下去，将沦为“全球弃儿”"
-    },
-    {
-     "title": "为扳倒勒庞，法国前总理德维尔潘将参加总统大选；他主张在乌克兰和中东更加主动，还称必须抵制美国关税，特朗普不是世界之王",
-     "link": "http://finance.eastmoney.com/news/1438,202611293942413269.html",
-     "pubDate": "Sun, 29 Nov 2026 00:06:57 +0800",
-     "summary": "当地时间11月20日，法国前总理多米尼克·德维尔潘宣布，将参加2027年总统大选。 在接受美联社采访时，73岁的他明确指出，他参加明年选举的主要原因是阻止勒庞当选。 德维尔潘进一步解释说，他的目标是阻止极右势力在法国掌权。“这对我们的共和国来说是巨大的危险，对民主来说也是巨大的危险。”“我相信，如果法国落入极右翼分子之手，整个欧洲都将沦陷。” 几个月来，民意调查一直显示勒庞是总统候选人的领跑者。 在国际舞台上，德维尔潘希望欧洲更加自信，敦促欧盟抵制美国总统特朗普的关税，并在乌克兰和中东问题上采取更大的外交主动性。 他化用法国音乐剧《罗密欧与朱丽叶》的经典插曲《世界之王》，对美联社说：“我们必须",
-     "source": "东方财富股票",
-     "zh": "为扳倒勒庞，法国前总理德维尔潘将参加总统大选；他主张在乌克兰和中东更加主动，还称必须抵制美国关税，特朗普不是世界之王"
-    },
-    {
-     "title": "伊军方称在霍尔木兹海峡上空击落一架无人机",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942413795.html",
-     "pubDate": "Sun, 29 Nov 2026 00:06:40 +0800",
-     "summary": "当地时间28日，伊朗军队表示，一架在霍尔木兹海峡上空飞行的敌方侦察 无人机 被伊朗军队防空系统发现并击落。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "伊军方称在霍尔木兹海峡上空击落一架无人机"
     },
     {
      "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
@@ -2346,14 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?"
     },
     {
-     "title": "U.S. forces repelled drones at U.K. airbase this month: FT",
-     "link": "https://seekingalpha.com/news/4677118-us-forces-repelled-drones-uk-airbase-this-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 09:53:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U.S. forces repelled drones at U.K. airbase this month: FT"
-    },
-    {
      "title": "MG宣布2027年起停产燃油车 其国内销量疲软、燃油车占比仅约2%",
      "link": "http://www.eeo.com.cn/2026/1128/1106828.shtml",
      "pubDate": "Sat, 28 Nov 2026 22:47:56 +0800",
@@ -2368,6 +2368,14 @@ window.INDUSTRY_DATA = {
      "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
      "source": "CNBC",
      "zh": "The Iran war could shatter rising expectations of surplus oil supply in coming months"
+    },
+    {
+     "title": "国常会定调后 资本市场持续回暖有望获支撑",
+     "link": "http://stock.eastmoney.com/news/11215,202611283942404556.html",
+     "pubDate": "Sat, 28 Nov 2026 22:27:40 +0800",
+     "summary": "11月27日召开的国务院常务会议研究持续深化资本市场投融资 综合 改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。 政策端与资金端同向发力 ，成为观察下一阶段市场运行的重要线索。 下周政策接力落地信号明确：融资交易保证金比例调整周一实施。 中国证券报记者获悉，为持续丰富场外中低波动产品供给，吸引更多中长期资金入市，证监会近期将推出首批场外股债恒定比例指数基金。首批产品将优先面向中小基金公司，支持其特色化、差异化发展。下周，证监会将组织首批基金公司上报产品，加快推动产品落地，并有序实现产品的常态化注册。 ",
+     "source": "东方财富资讯",
+     "zh": "国常会定调后 资本市场持续回暖有望获支撑"
     },
     {
      "title": "What’s the most tax-efficient way to donate to charity?",
@@ -2426,6 +2434,14 @@ window.INDUSTRY_DATA = {
      "zh": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
     },
     {
+     "title": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”",
+     "link": "http://stock.eastmoney.com/news/11219,202611283942396292.html",
+     "pubDate": "Sat, 28 Nov 2026 20:55:26 +0800",
+     "summary": "从两百万元级的行政旗舰，到十万元出头的家用轿车， 自主品牌在2026车市“收官之战”的广州车展集体“亮剑” 。 第二十四届广州国际车展以“新科技?新生活”为主题，展览面积达22万平方米，展车总数1106辆。其中， 首发新车115辆，创下广州车展 历史新高 ； 新能源 展车707辆，占比达63.9%，较去年增加78辆。 “随着年末促销、广州车展等活动陆续展开，如何将阶段性客流转化为有效订单，推动消费需求持续释放，成为产业链各方关注的重点。”中国 汽车 工业协会副秘书长陈士华表示。 本届车展上“东道主” 广汽、 比亚迪 继续包馆 。“自主一哥” 比亚迪 集团在2.1号馆打造品牌独立展区，王朝、海洋",
+     "source": "东方财富资讯",
+     "zh": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”"
+    },
+    {
      "title": "2027款岚图泰山开启预售 预售价43.99万元",
      "link": "http://www.eeo.com.cn/2026/1128/1106814.shtml",
      "pubDate": "Sat, 28 Nov 2026 20:45:47 +0800",
@@ -2450,28 +2466,12 @@ window.INDUSTRY_DATA = {
      "zh": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级"
     },
     {
-     "title": "广汽传祺给油混加大电池，明年连推三款新车",
-     "link": "https://wallstreetcn.com/articles/3786918",
-     "pubDate": "Sat, 28 Nov 2026 19:58:20 +0800",
-     "summary": "不插电混动的产品竞争，开始延伸到停车后的用电体验。 11月27日，广汽传祺在广州车展发布星源超级双擎技术，计划2027年推出三款搭载5.4kWh电池的HEV+车型，并推出两款新能源车型。 其中，HEV+仍采用无需外接充电的混动路线。传祺希望通过增加电池容量和供电能力，让这类产品在节油之外，承担更多座舱及驻车用电需求。 按照公司公布的方案，新系统可在不启动发动机的情况下支持空调运行2至3小时，并支持离车后的哨兵模式、后台OTA及2.2kW对外放电。电池的作用由行驶中的动力辅助，进一步扩展至停车后的持续供电。 这也是此次技术更新与传统油混卖点的主要区别。 传统HEV主要通过发动机与电机配合、制动能",
-     "source": "华尔街见闻",
-     "zh": "广汽传祺给油混加大电池，明年连推三款新车"
-    },
-    {
-     "title": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票",
-     "link": "https://wallstreetcn.com/articles/3786916",
-     "pubDate": "Sat, 28 Nov 2026 19:53:08 +0800",
-     "summary": "全球规模最大的主权财富基金再度向马斯克的薪酬方案亮出红牌。 据彭博报道，挪威主权财富基金Norges Bank Investment Management（NBIM）周六披露投票意向， 宣布将在特斯拉12月3日召开的年度股东大会上，对马斯克2025年薪酬方案投下反对票。这已是该基金连续第二年就薪酬问题与马斯克正面交锋。该基金管理资产规模达2.2万亿美元。 NBIM在声明中表示， 投票反对的核心理由在于薪酬透明度不足，并指出\"董事会应确保所有福利具有明确的商业合理性\"。 此次表决属于不具约束力的\"薪酬咨询投票\"，针对的是马斯克2025年薪酬方案——该方案被广泛描述为史上规模最大的企业高管薪酬包，",
-     "source": "华尔街见闻",
-     "zh": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票"
-    },
-    {
-     "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？",
-     "link": "https://wallstreetcn.com/articles/3786914",
-     "pubDate": "Sat, 28 Nov 2026 19:31:31 +0800",
-     "summary": "野村证券警告 ，美联储当前缺乏转向鸽派的宏观依据，但一场由\"替罪羊\"引发的“小型金融冲击”，或将成为其政策转向的导火索——候选对象包括一家小型新云公司或科技投资基金的倒闭，而非超大规模科技巨头。 据追风交易台，野村证券首席策略师Naka Matsuzawa在11月27日发布的宏观策略周报中指出， 近期美国经济数据持续强劲，通胀与增长均未给美联储提供任何暂停加息的理由 。然而，科技板块信用利差持续走阔，市场已开始定价政策失误与衰退风险。他预计，在12月8日至9日美联储议息会议前的静默期内，市场与央行之间的经济评估分歧将成为主导主题。 Matsuzawa认为， 若上述小规模冲击成真，将是投资者转为",
-     "source": "华尔街见闻",
-     "zh": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？"
+     "title": "11月28日晚间央视新闻联播要闻集锦",
+     "link": "http://finance.eastmoney.com/news/1345,202611283942394613.html",
+     "pubDate": "Sat, 28 Nov 2026 20:38:00 +0800",
+     "summary": "今日摘要 习近平总书记指出，要扎实做好非物质文化遗产的系统性保护，更好满足人民日益增长的精神文化需求，推进文化自信自强。党的十八大以来，以习近平同志为核心的党中央高度重视非遗保护传承工作，推动非遗在创造性转化、创新性发展中融入现代生活，焕发时代光彩。 系列报道《学习贯彻五中全会精神在基层》今天播出：福建漳州、山东青岛落实全会精神，推动基层党建服务民生一线。 1至10月，全国社会 物流 总额同比增长4.8%，高端 物流 需求加快释放。 《活力中国调研行》今天播出：各地如何补短板、通堵点，让开放之路越走越宽。 神舟二十三号和神舟二十四号航天员完成在轨交接。 伊朗称，夺回两艘此前被美军劫持的油轮；美",
+     "source": "东方财富资讯",
+     "zh": "11月28日晚间央视新闻联播要闻集锦"
     }
    ]
   },

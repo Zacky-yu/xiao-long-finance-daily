@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 02:52:04",
+ "generated_at": "2026/11/29 03:12:08",
  "recent_days": 7,
  "industries": [
   {
@@ -330,6 +330,14 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+     "link": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+     "pubDate": "Fri, 27 Nov 2026 15:54:59 GMT",
+     "summary": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
+     "source": "SemiAnalysis",
+     "zh": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive"
+    },
+    {
      "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
      "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
      "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
@@ -458,6 +466,14 @@ window.INDUSTRY_DATA = {
      "zh": "A Defect Is Not Yet a Scrap Decision"
     },
     {
+     "title": "Evaluating Recent Model Releases on GDPx",
+     "link": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
+     "pubDate": "Thu, 26 Nov 2026 00:05:35 GMT",
+     "summary": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
+     "source": "SemiAnalysis",
+     "zh": "Evaluating Recent Model Releases on GDPx"
+    },
+    {
      "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
      "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
      "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
@@ -480,22 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The post Chip Industry T",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
-    },
-    {
-     "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, is expanding its GaN laser product roadmap into surface-emitting lasers, adding a potential new product platform that complements its established edge-emitting laser bu",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass expands GaN laser product roadmap to surface-emitting lasers"
-    },
-    {
-     "title": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aoi-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 13:27:04 GMT",
-     "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
-     "source": "Semiconductor Today",
-     "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
     }
    ]
   },
@@ -1370,14 +1370,6 @@ window.INDUSTRY_DATA = {
      "zh": "Artemis III Astronaut Andre Douglas Visits VAB"
     },
     {
-     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
-     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
-    },
-    {
      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
      "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
      "pubDate": "Fri, 27 Nov 2026 14:22:00 +0000",
@@ -1408,14 +1400,6 @@ window.INDUSTRY_DATA = {
      "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
      "source": "NASA",
      "zh": "Shivelyuch Socked In"
-    },
-    {
-     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
-     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
     },
     {
      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
@@ -1458,30 +1442,6 @@ window.INDUSTRY_DATA = {
      "zh": "Cerberus to Acquire Airbus US Space & Defense"
     },
     {
-     "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-     "pubDate": "Wed, 25 Nov 2026 01:06:02 +0000",
-     "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions"
-    },
-    {
-     "title": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch",
-     "link": "https://www.nasaspaceflight.com/2026/11/bepicolombo-moi/",
-     "pubDate": "Tue, 24 Nov 2026 20:38:54 +0000",
-     "summary": "At 18:24 UTC on Saturday, Nov. 21, the European Space Agency (ESA) and the Japanese… The post BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch"
-    },
-    {
-     "title": "Tiangong Space Station welcomes first international visitor",
-     "link": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
-     "pubDate": "Tue, 24 Nov 2026 16:26:52 +0000",
-     "summary": "China has launched the Shenzhou-24 crewed spacecraft to the Tiangong (“heavenly palace”) space station. The… The post Tiangong Space Station welcomes first international visitor appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Tiangong Space Station welcomes first international visitor"
-    },
-    {
      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
      "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
      "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
@@ -1506,14 +1466,6 @@ window.INDUSTRY_DATA = {
      "zh": "Report Urges Congress to Designate Space as Critical Infrastructure"
     },
     {
-     "title": "Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits",
-     "link": "https://www.nasaspaceflight.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/",
-     "pubDate": "Mon, 23 Nov 2026 23:28:00 +0000",
-     "summary": "Northrop Grumman has contracted a sixth Falcon 9 launch for its Cygnus resupply spacecraft, extending… The post Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits"
-    },
-    {
      "title": "SpaceX launches classified payload for the U.S. Space Force",
      "link": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
      "pubDate": "Mon, 23 Nov 2026 22:21:32 +0000",
@@ -1528,6 +1480,30 @@ window.INDUSTRY_DATA = {
      "summary": "The Leo Europe 4 mission is the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana happened at 8:14 a.m. Kourou Time (6:14 a.m. EST / 1114 UTC) at the end of the launch window.",
      "source": "Spaceflight Now",
      "zh": "Arianespace launches 36 Amazon Leo sats amid rocket crunch"
+    },
+    {
+     "title": "NASA seeks to begin ‘intergalactic freight network’ with $1.3 billion block purchase of rockets, orbital transfer vehicles",
+     "link": "https://spaceflightnow.com/2026/11/23/nasa-seeks-to-begin-intergalactic-freight-network-with-1-3-billion-block-purchase-of-rockets-orbital-transfer-vehicles/",
+     "pubDate": "Mon, 23 Nov 2026 21:49:16 +0000",
+     "summary": "NASA announced the purchase of multiple modes of transportation to the Moon’s surface and cis-lunar space to help establish an understanding of what’s needed to execute on their Moon Base program agenda.",
+     "source": "Spaceflight Now",
+     "zh": "NASA seeks to begin ‘intergalactic freight network’ with $1.3 billion block purchase of rockets, orbital transfer vehicles"
+    },
+    {
+     "title": "As it happened: NG-25 preview news teleconference",
+     "link": "https://spaceflightnow.com/2026/11/23/as-it-happened-ng-25-preview-news-teleconference/",
+     "pubDate": "Mon, 23 Nov 2026 18:00:35 +0000",
+     "summary": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
+     "source": "Spaceflight Now",
+     "zh": "As it happened: NG-25 preview news teleconference"
+    },
+    {
+     "title": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027",
+     "link": "https://payloadspace.com/exclusive-verde-technologies-will-test-perovskite-solar-cells-on-the-iss-in-2027/",
+     "pubDate": "Mon, 23 Nov 2026 14:00:00 +0000",
+     "summary": "Solar cell manufacturer Verde Technologies signed a contract to send its lightweight, ultra-thin perovskite solar cells to the ISS. The post Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027 appeared first on Payload .",
+     "source": "Payload",
+     "zh": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027"
     }
    ]
   },
@@ -1738,6 +1714,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
+     "link": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/",
+     "pubDate": "Sat, 28 Nov 2026 19:00:00 +0000",
+     "summary": "It’s our favorite portable Bluetooth speaker for three reasons—namely portability, durability, and sound quality.",
+     "source": "WIRED",
+     "zh": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More"
+    },
+    {
      "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
      "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 18:30:00 +0000",
@@ -1754,10 +1738,18 @@ window.INDUSTRY_DATA = {
      "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
     },
     {
+     "title": "5.0 Earthquake West of LA",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+     "pubDate": "Sat, 28 Nov 2026 17:53:53 +0000",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 12 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "5.0 Earthquake West of LA"
+    },
+    {
      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
      "pubDate": "Sat, 28 Nov 2026 17:53:02 +0000",
-     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 104 # Comments: 6",
+     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 176 # Comments: 24",
      "source": "Hacker News",
      "zh": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
     },
@@ -1765,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "Patrick Collison you are WRONG about street furniture!!!",
      "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
      "pubDate": "Sat, 28 Nov 2026 17:49:13 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 22 # Comments: 5",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 44 # Comments: 26",
      "source": "Hacker News",
      "zh": "Patrick Collison you are WRONG about street furniture!!!"
     },
@@ -1781,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "The race is not inevitable",
      "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
      "pubDate": "Sat, 28 Nov 2026 17:45:23 +0000",
-     "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 29 # Comments: 5",
+     "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 68 # Comments: 23",
      "source": "Hacker News",
      "zh": "The race is not inevitable"
     },
@@ -1805,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Computer Disease",
      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
      "pubDate": "Sat, 28 Nov 2026 17:12:25 +0000",
-     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 55 # Comments: 22",
+     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 75 # Comments: 31",
      "source": "Hacker News",
      "zh": "Computer Disease"
     },
@@ -1813,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "1984 Hosting services are currently being brought back online",
      "link": "https://1984.hosting/",
      "pubDate": "Sat, 28 Nov 2026 17:11:34 +0000",
-     "summary": "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 12 # Comments: 4",
      "source": "Hacker News",
      "zh": "1984 Hosting services are currently being brought back online"
     },
@@ -1832,14 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 10月下旬，德国EuroCarBody 2026汽车车身技术大会上，宝马展示了第五代X5的车身结构。最引人注意的部分在后底板。 宝马用两根大型铝合金压铸纵梁，搭配四种后底板模块，组成一套能适配五种动力系统的车身结构。 两根纵梁由墨西哥汽车零部件巨头Nemak生产，使用布勒6100吨级压铸设备和双型腔模具，技术资料披露的减重效果约为11公斤。 同一年，行业里的主流做法是把后底板整块铸出来。 2026年4月量产的沃尔沃EX60，用一件大型铝铸件替代了约100个传统零部件，瑞典托斯兰达工厂为此装了两套8400吨级压铸单元。 图注：沃尔沃的EX6",
      "source": "虎嗅",
      "zh": "宝马新X5为什么没有把车身铸成一整块？"
-    },
-    {
-     "title": "GTA 6 Graphics Rendering: What We Know So Far",
-     "link": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
-     "pubDate": "Sat, 28 Nov 2026 16:35:03 +0000",
-     "summary": "Article URL: https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far Comments URL: https://news.ycombinator.com/item?id=50679288 Points: 47 # Comments: 35",
-     "source": "Hacker News",
-     "zh": "GTA 6 Graphics Rendering: What We Know So Far"
     },
     {
      "title": "最会拍肥皂剧的拉美，被土耳其剧抄了后院",
@@ -1968,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "Nala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。 结果claude花了20分钟用汇编写了个微缩版本，可以在PC上直接启动并且进入打方块游戏，游戏是用Scheme写的，用我的Laco编译器编译的。理论上如果bios支持legacy CSM的话，是可以直接把这7KB镜像烧入软盘或者U盘直接启动的，否则只能在qemu上启动。 我认为这是AI试图挑战old-school hacker的一次例证，如果再这么搞下去，感觉人类快要完蛋了。 总之各位少年，在人类完蛋之前不打",
      "source": "Solidot",
      "zh": "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块"
-    },
-    {
-     "title": "美团每年砸百亿做AI，王兴不想只做外卖生意",
-     "link": "https://www.tmtpost.com/8220970.html",
-     "pubDate": "Sat, 28 Nov 2026 21:14:51 +0800",
-     "summary": "外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。",
-     "source": "钛媒体",
-     "zh": "美团每年砸百亿做AI，王兴不想只做外卖生意"
     }
    ]
   },
@@ -1985,6 +1961,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "These settings can adjust your Samsung phone's display to your liking",
+     "link": "https://www.engadget.com/2326026/adjust-samsung-phone-display-settings/",
+     "pubDate": "Sat, 28 Nov 2026 19:00:00 +0000",
+     "summary": "Samsung makes great displays, but Galaxy phones ship with display settings throttled. You can adjust settings to maximize performance or battery life.",
+     "source": "Engadget",
+     "zh": "These settings can adjust your Samsung phone's display to your liking"
+    },
+    {
+     "title": "The safest way to eject a stuck disc from your PS5",
+     "link": "https://www.engadget.com/2326022/how-to-eject-stuck-disc-from-ps5/",
+     "pubDate": "Sat, 28 Nov 2026 18:45:00 +0000",
+     "summary": "Discs getting stuck in your PS5 is no fun, since you can't switch to another game. You can reclaim the disc by following a short process carefully.",
+     "source": "Engadget",
+     "zh": "The safest way to eject a stuck disc from your PS5"
+    },
     {
      "title": "Why your tablet speakers sound muffled (and how to fix them)",
      "link": "https://www.engadget.com/2326018/tablet-speaker-muffled-sound-fix/",
@@ -2026,28 +2018,12 @@ window.INDUSTRY_DATA = {
      "zh": "Apple Passwords vs. Google Password Manager: How are they different?"
     },
     {
-     "title": "How to access the hidden developer menu on your Apple TV",
-     "link": "https://www.engadget.com/2326005/how-to-access-apple-tv-hidden-developer-menu/",
-     "pubDate": "Sat, 28 Nov 2026 17:30:00 +0000",
-     "summary": "Your Apple TV has a hidden menu most owners never open. A short detour through its settings shows what lives inside and whether any of it is worth a tap.",
-     "source": "Engadget",
-     "zh": "How to access the hidden developer menu on your Apple TV"
-    },
-    {
      "title": "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend",
      "link": "https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend/",
      "pubDate": "Sat, 28 Nov 2026 17:18:44 +0000",
      "summary": "Beats 360, the long-awaited and customizable new Beats headphones from Apple, just received their first major discount since they released back in September. For Black Friday weekend, you can score a pair for just $249, a $100 discount from their $349 launch price. more…",
      "source": "9to5Mac",
      "zh": "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend"
-    },
-    {
-     "title": "NASA is sending a first-of-its-kind space crop growing system to the ISS",
-     "link": "https://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss/",
-     "pubDate": "Sat, 28 Nov 2026 17:15:22 +0000",
-     "summary": "Ohalo III, NASA's new crop production rig for space, is heading to the ISS for testing.",
-     "source": "Engadget",
-     "zh": "NASA is sending a first-of-its-kind space crop growing system to the ISS"
     },
     {
      "title": "This $29 UGREEN 10,000mAh magnetic power bank is the biggest no-brainer deal today",
@@ -2234,6 +2210,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "大洗牌！2026世界一二线城市又变了",
+     "link": "http://finance.eastmoney.com/news/1352,202611283942394079.html",
+     "pubDate": "Sun, 29 Nov 2026 03:06:31 +0800",
+     "summary": "世界一二线城市，揭榜。 日前，世界知名评级机构 GaWC发布《世界城市名册2026》 ，为全球城市进行分级。 根据在全球网络的位置和能级，GaWC将世界城市分为Alpha（一线）、Beta（二线）、Gamma（三线）、Sufficiency（四线）四大层级。 在全球300多座入选城市中， 中国共有45座城市跻身其中 ，包括6座Alpha级、17座Beta级、5座Gamma级，以及17座Sufficiency级。 从全球看中国城市，谁是真正的世界城市？ 01 世界一二线城市，又变了。 GaWC世界城市衡量城市的全球连通度，诉诸在全球城市网络中的位置，而非单纯以GDP论英雄。 简而言之，谁的高端服",
+     "source": "东方财富股票",
+     "zh": "大洗牌！2026世界一二线城市又变了"
+    },
+    {
+     "title": "新疆和田地区皮山县发生3.8级地震 震源深度15公里",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942414992.html",
+     "pubDate": "Sun, 29 Nov 2026 02:50:37 +0800",
+     "summary": "中国地震台网正式测定：11月29日2时19分，在新疆和田地区皮山县（北纬37.26度，东经78.86度）发生3.8级地震，震源深度15公里。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "新疆和田地区皮山县发生3.8级地震 震源深度15公里"
+    },
+    {
      "title": "超万亿资金 流向了哪里？",
      "link": "http://stock.eastmoney.com/news/11215,202611283942402053.html",
      "pubDate": "Sun, 29 Nov 2026 02:30:18 +0800",
@@ -2296,22 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
-    },
-    {
-     "title": "日本食品价格继续上涨 最高涨20%",
-     "link": "http://finance.eastmoney.com/news/1352,202611293942414519.html",
-     "pubDate": "Sun, 29 Nov 2026 01:14:19 +0800",
-     "summary": "据新华社消息，日本多家食品企业计划明年第一季度上调产品价格， 最大涨幅达到20% 。涨价时间恰逢日本政府计划明年4月开始下调食品消费税税率。 据共同社28日报道，计划涨价的企业包括明治控股有限公司。这家日本主要食品生产商计划上调34种奶酪、黄油和油脂产品价格，涨幅从大约3%至9%。另外，24款冰激凌的价格将上涨大约5%至12%。 可果美公司计划提高409种产品的价格，包括番茄酱等酱料类，最大涨幅为13.1%。 万字公司也将上调番茄酱等58种产品的价格，幅度从5%至15%不等。 纪文食品公司一系列产品将涨价，其中以鱼酱产品为主，涨幅最大达到20%。 报道说，此轮食品涨价发生在中东紧张局势导致原材",
-     "source": "东方财富股票",
-     "zh": "日本食品价格继续上涨 最高涨20%"
-    },
-    {
-     "title": "武契奇遭遇“政治清算”：进行绝食抗议只是时间早晚问题",
-     "link": "http://global.eastmoney.com/news/1959,202611293942414441.html",
-     "pubDate": "Sun, 29 Nov 2026 01:13:15 +0800",
-     "summary": "据参考消息援引英国商业情报网11月26日报道，塞尔维亚前总统阿莱克桑达尔·武契奇威胁称，如果他被该国新当局逮捕，他将进行 绝食抗议 。他还表示，一旦 绝食抗议 ，就将拒绝接受任何医疗救治。 11月25日，武契奇在接受线人电视台采访时说：“我进行绝食抗议只是时间早晚问题。一旦开始，就绝无回头路，我会以书面形式禁止医生向我提供任何救助。” 他的绝食威胁是因为此前警方拘留了《线人报》的所有者兼总编辑 德拉甘·武契切维奇 。该媒体一直坚定支持武契奇及其领导的塞尔维亚前进党。 武契切维奇是根据地方检察院的命令被拘留的。他被指控多次煽动恐慌与制造混乱，妨碍司法公正。他原定于26日接受检察官讯问。 目前领导",
-     "source": "东方财富股票",
-     "zh": "武契奇遭遇“政治清算”：进行绝食抗议只是时间早晚问题"
     },
     {
      "title": "Real estate stocks jump amid broader market optimism",

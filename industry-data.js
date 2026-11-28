@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 01:52:06",
+ "generated_at": "2026/11/29 02:12:04",
  "recent_days": 7,
  "industries": [
   {
@@ -138,28 +138,12 @@ window.INDUSTRY_DATA = {
      "zh": "具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽通境四个月融近亿"
     },
     {
-     "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
-     "link": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
-     "pubDate": "Fri, 27 Nov 2026 15:00:00 +0000",
-     "summary": "A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.",
-     "source": "KDnuggets",
-     "zh": "Blending Unsupervised Clustering Tasks with Scikit-LLM"
-    },
-    {
      "title": "颤抖吧剪辑师！你豆姐能直接操控剪映了！",
      "link": "https://zhidx.com/p/615139.html",
      "pubDate": "Fri, 27 Nov 2026 21:08:20 +0800",
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西11月27日报道，今天， 豆包工作宣布接入剪映官方插件 ，支持通过自然语言完成视频剪辑、多轮修改和多轨编辑。 用户只需要提供素材，再用一句话描述剪辑需求，豆包工作就能 调用剪映完成相关操作 ，还可以直接打开剪映草稿进行后续调整。 此外，此次接入还支持调用剪映Hub， 将文稿、代码、脚本或商品图转化为科普动画、知识短视频、短漫剧 等内容。 为了看看这套功能究竟好不好用，智东西准备了 口播、古风短视频、纪录片、二次元动漫和长视频 等不同类型的素材，让豆包工作直接完成剪辑。 一、实测一句话剪视频：口播表现最好，古风短视频",
      "source": "智东西",
      "zh": "颤抖吧剪辑师！你豆姐能直接操控剪映了！"
-    },
-    {
-     "title": "10 GitHub Repositories to Master AI Decision Models",
-     "link": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
-     "pubDate": "Fri, 27 Nov 2026 13:00:00 +0000",
-     "summary": "Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decisions.",
-     "source": "KDnuggets",
-     "zh": "10 GitHub Repositories to Master AI Decision Models"
     },
     {
      "title": "Hugging Face工程师新研究：20美元，让多智能体协同任务成功率大涨11倍",
@@ -248,6 +232,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸"
+    },
+    {
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "link": "https://huggingface.co/blog/video-trainium3",
+     "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+    },
+    {
+     "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
+     "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
+     "pubDate": "Thu, 26 Nov 2026 22:06:40 +0000",
+     "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
+     "source": "MarkTechPost",
+     "zh": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano"
     }
    ]
   },
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+     "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+     "pubDate": "Sat, 28 Nov 2026 12:00:00 -0600",
+     "summary": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million po",
+     "source": "OilPrice",
+     "zh": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign"
+    },
+    {
      "title": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road?",
      "link": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
      "pubDate": "Sat, 28 Nov 2026 16:00:35 +0000",
@@ -976,14 +984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Brent rebounded to $96 as Houthi attacks and tightening physical supplies raise the prospect of $100 oil despite oversupply forecasts. Friday, November 27, 2026 Oil prices are set to post a slight weekly gain, ending a three-week cold streak, with ICE Brent moving up to $96 per barrel on the back of",
      "source": "OilPrice",
      "zh": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive"
-    },
-    {
-     "title": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
-     "link": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
-     "pubDate": "Fri, 27 Nov 2026 11:00:00 -0600",
-     "summary": "More airlines could soon collapse, the boss of Easyjet has warned, as soaring fuel costs push carriers to the brink. Kenton Jarvis, the company’s chief executive, said Easyjet had sought to swerve the surge in jet fuel prices via a process known as hedging, in which fuel contracts are bought in adva",
-     "source": "OilPrice",
-     "zh": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy"
     },
     {
      "title": "Co-locating solar and storage integral to minimise ‘disruptive’ impacts on Central and Eastern European grids",
@@ -1738,6 +1738,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+     "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+     "pubDate": "Sat, 28 Nov 2026 17:53:02 +0000",
+     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 13 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
+    },
+    {
+     "title": "The Best Hatch Black Friday Deals (2026)",
+     "link": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 17:46:22 +0000",
+     "summary": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30.",
+     "source": "WIRED",
+     "zh": "The Best Hatch Black Friday Deals (2026)"
+    },
+    {
+     "title": "The race is not inevitable",
+     "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
+     "pubDate": "Sat, 28 Nov 2026 17:45:23 +0000",
+     "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The race is not inevitable"
+    },
+    {
      "title": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
      "link": "https://www.techmeme.com/261128/p8#a261128p8",
      "pubDate": "Sat, 28 Nov 2026 12:25:00 -0500",
@@ -1757,17 +1781,9 @@ window.INDUSTRY_DATA = {
      "title": "Computer Disease",
      "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
      "pubDate": "Sat, 28 Nov 2026 17:12:25 +0000",
-     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 7 # Comments: 4",
+     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 36 # Comments: 11",
      "source": "Hacker News",
      "zh": "Computer Disease"
-    },
-    {
-     "title": "10x faster than Spark on a laptop",
-     "link": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
-     "pubDate": "Sat, 28 Nov 2026 16:48:03 +0000",
-     "summary": "Article URL: https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark Comments URL: https://news.ycombinator.com/item?id=50679459 Points: 12 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "10x faster than Spark on a laptop"
     },
     {
      "title": "This new sports app is designed specifically for women’s sports",
@@ -1784,6 +1800,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 10月下旬，德国EuroCarBody 2026汽车车身技术大会上，宝马展示了第五代X5的车身结构。最引人注意的部分在后底板。 宝马用两根大型铝合金压铸纵梁，搭配四种后底板模块，组成一套能适配五种动力系统的车身结构。 两根纵梁由墨西哥汽车零部件巨头Nemak生产，使用布勒6100吨级压铸设备和双型腔模具，技术资料披露的减重效果约为11公斤。 同一年，行业里的主流做法是把后底板整块铸出来。 2026年4月量产的沃尔沃EX60，用一件大型铝铸件替代了约100个传统零部件，瑞典托斯兰达工厂为此装了两套8400吨级压铸单元。 图注：沃尔沃的EX6",
      "source": "虎嗅",
      "zh": "宝马新X5为什么没有把车身铸成一整块？"
+    },
+    {
+     "title": "GTA 6 Graphics Rendering: What We Know So Far",
+     "link": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+     "pubDate": "Sat, 28 Nov 2026 16:35:03 +0000",
+     "summary": "Article URL: https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far Comments URL: https://news.ycombinator.com/item?id=50679288 Points: 12 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "GTA 6 Graphics Rendering: What We Know So Far"
     },
     {
      "title": "最会拍肥皂剧的拉美，被土耳其剧抄了后院",
@@ -1805,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "The Last Thing They Said",
      "link": "https://socialhome.network/content/31594834",
      "pubDate": "Sat, 28 Nov 2026 16:20:35 +0000",
-     "summary": "Article URL: https://socialhome.network/content/31594834 Comments URL: https://news.ycombinator.com/item?id=50679130 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://socialhome.network/content/31594834 Comments URL: https://news.ycombinator.com/item?id=50679130 Points: 10 # Comments: 0",
      "source": "Hacker News",
      "zh": "The Last Thing They Said"
     },
@@ -1845,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Silently degrading the model's capabilities IS sabotage",
      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
      "pubDate": "Sat, 28 Nov 2026 15:55:54 +0000",
-     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 117 # Comments: 30",
+     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 177 # Comments: 55",
      "source": "Hacker News",
      "zh": "Silently degrading the model's capabilities IS sabotage"
     },
@@ -1898,14 +1922,6 @@ window.INDUSTRY_DATA = {
      "zh": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断"
     },
     {
-     "title": "Physics Breakthrough Simulator",
-     "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-     "pubDate": "Sat, 28 Nov 2026 14:52:45 +0000",
-     "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 83 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "Physics Breakthrough Simulator"
-    },
-    {
      "title": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
      "link": "https://www.techmeme.com/261128/p6#a261128p6",
      "pubDate": "Sat, 28 Nov 2026 09:40:01 -0500",
@@ -1928,14 +1944,6 @@ window.INDUSTRY_DATA = {
      "summary": "广州车展很难记住谁是谁，但风云AURA概念车一眼忘不掉：猎豹蓄力的低趴侧面、瓷器感车漆、珠宝级按键阻尼，把浪漫藏进每一处细节。 点击关注IT之家视频号",
      "source": "IT之家",
      "zh": "【视频】风云概念车 AURA 首次亮相，理工男奇瑞风云开始聊审美"
-    },
-    {
-     "title": "Google will soon share Android developers' addresses publicly",
-     "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
-     "pubDate": "Sat, 28 Nov 2026 14:23:44 +0000",
-     "summary": "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 56 # Comments: 22",
-     "source": "Hacker News",
-     "zh": "Google will soon share Android developers' addresses publicly"
     },
     {
      "title": "17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
@@ -1968,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "美团Q3扭亏，利润修复下仍存长期增长待解问题。",
      "source": "钛媒体",
      "zh": "美团Q3扭亏：利润回来了，但“边界”问题没有"
-    },
-    {
-     "title": "资本泡沫破了，AI应用与中国公司的机会就来了",
-     "link": "https://www.tmtpost.com/8221264.html",
-     "pubDate": "Sat, 28 Nov 2026 20:55:15 +0800",
-     "summary": "算力便宜了，机会轮到应用。",
-     "source": "钛媒体",
-     "zh": "资本泡沫破了，AI应用与中国公司的机会就来了"
     }
    ]
   },
@@ -1985,6 +1985,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The Reason NVIDIA's First GPU Was So Iconic",
+     "link": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+     "pubDate": "Sat, 28 Nov 2026 18:00:00 +0000",
+     "summary": "NVIDIA's first GPU was the start of a major graphics card revolution.",
+     "source": "Engadget",
+     "zh": "The Reason NVIDIA's First GPU Was So Iconic"
+    },
+    {
+     "title": "Apple Passwords vs. Google Password Manager: How are they different?",
+     "link": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/",
+     "pubDate": "Sat, 28 Nov 2026 17:45:00 +0000",
+     "summary": "See where Apple Passwords and Google Password Manager differ across iOS and macOS, and figure out which password manager makes more sense for your devices.",
+     "source": "Engadget",
+     "zh": "Apple Passwords vs. Google Password Manager: How are they different?"
+    },
     {
      "title": "How to access the hidden developer menu on your Apple TV",
      "link": "https://www.engadget.com/2326005/how-to-access-apple-tv-hidden-developer-menu/",
@@ -2034,28 +2050,12 @@ window.INDUSTRY_DATA = {
      "zh": "This $29 UGREEN 10,000mAh magnetic power bank is the biggest no-brainer deal today"
     },
     {
-     "title": "A perk of buying gadgets from Anker's official store instead of Amazon",
-     "link": "https://www.engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon/",
-     "pubDate": "Sat, 28 Nov 2026 17:00:00 +0000",
-     "summary": "You can get everything you need from Anker on Amazon, but there are good reasons to buy directly from the company as well.",
-     "source": "Engadget",
-     "zh": "A perk of buying gadgets from Anker's official store instead of Amazon"
-    },
-    {
      "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
      "link": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/",
      "pubDate": "Sat, 28 Nov 2026 16:51:03 +0000",
      "summary": "November 28, 2026 : CardPointers is on sale for Black Friday right now. That brings the annual subscription to $50 per year (Reg. $100) and the lifetime purchase to $150 (Reg. $300) . I’ve covered CardPointers before at 9to5Mac, highlighting how helpful it is for maximizing credit card rewards and o",
      "source": "9to5Mac",
      "zh": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]"
-    },
-    {
-     "title": "Car speakers rattling? Try these fixes before calling a mechanic",
-     "link": "https://www.engadget.com/2326000/car-speakers-rattling-fixes-before-calling-mechanic/",
-     "pubDate": "Sat, 28 Nov 2026 16:45:00 +0000",
-     "summary": "Rattling speakers may need to be replaced, but they also could be rattling for very benign reasons. Here are things to check.",
-     "source": "Engadget",
-     "zh": "Car speakers rattling? Try these fixes before calling a mechanic"
     },
     {
      "title": "Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon",
@@ -2234,6 +2234,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
+     "summary": "“Retirement is a financial status, not an age.”",
+     "source": "MarketWatch",
+     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
+    },
+    {
+     "title": "美国加州发生4.7级地震",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942414772.html",
+     "pubDate": "Sun, 29 Nov 2026 01:55:50 +0800",
+     "summary": "美东时间11月28日12时30分，据美国地质调查局测定，美国加利福尼亚州曼哈顿比奇西南偏西6公里处发生4.7级地震，震源深度12.2公里。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "美国加州发生4.7级地震"
+    },
+    {
      "title": "俄方称卢甘斯克地区民用设施遭袭 致3死3伤",
      "link": "http://finance.eastmoney.com/news/1351,202611293942414678.html",
      "pubDate": "Sun, 29 Nov 2026 01:41:13 +0800",
@@ -2296,14 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "27日，特朗普在宣布向佛罗里达州提供洪水灾害救济资金时， 夸耀了自己的签名 。 当他用记号笔签署灾难声明并展示给镜头时，他身后镜头外的一位官员说：“这签名真漂亮。” 特朗普似乎对这句话很满意，回答说：“人们喜欢它。” 镜头外的女子继续称赞他，特朗普补充道：“ 他们说我很有艺术天赋 。” 网友评论称“他的签名 像心电图 ”“他会想尽一切办法自恋”。 特朗普还经常对美国前总统乔·拜登在任期间使用自动签名笔表示不满，甚至在椭圆形办公室外的”总统星光大道“上，把本应悬挂第46任总统拜登肖像的位置，挂上了一张自动签名笔签署拜登名字的照片。 自动签名笔是一种能精准复制个人签名的设备，通常用于签署大批量或仪",
      "source": "东方财富股票",
      "zh": "特朗普签署灾难声明也不忘夸耀自己的签名，称“他们说我很有艺术天赋”，网友评价：自恋，像心电图；此前他常常攻击拜登使用自动签名笔"
-    },
-    {
-     "title": "乌克兰：泽连斯基希望彻底摧毁克里米亚大桥，将发动更多袭击",
-     "link": "http://global.eastmoney.com/news/11798,202611293942414125.html",
-     "pubDate": "Sun, 29 Nov 2026 00:51:46 +0800",
-     "summary": "据英国《每日电讯报》11月28日报道，乌克兰官员称，正计划发动更多袭击彻底摧毁克里米亚大桥。 11月16日至18日，乌克兰 无人机 和巡航导弹袭击了这座连接克里米亚与俄罗斯的大桥，一条四车道公路及其支撑拱桥坠入刻赤海峡，严重限制了俄罗斯向克里米亚部队供应物资的能力。 据乌克兰情报部门称，基辅的“海王星”导弹还严重削弱了大桥的加固铁路。 这次袭击造成克里米亚大桥公路桥和铁路桥严重受损。 “总统希望它被彻底摧毁。”一名军方消息人士表示，并补充说更多袭击正在筹备中。 这些来自乌克兰的简报反映出对国内军事能力日益增强的信心，同时也希望保持压力和威胁水平。但这并不简单。以往的行动都极为复杂，而且大桥的防",
-     "source": "东方财富股票",
-     "zh": "乌克兰：泽连斯基希望彻底摧毁克里米亚大桥，将发动更多袭击"
     },
     {
      "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
@@ -2432,14 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "■冷翠华 《保险公司资产负债管理办法》（以下简称《办法》）将于2027年1月1日起施行。《办法》进一步强化资产负债管理工作的重要性，压实保险公司董事会最终责任。资产负债管理成效，正是衡量保险公司治理成色的一把尺子，保险公司需要多维度完善机制，做好资产负债管理。 压实各层级责任，理顺资产负债管理的治理结构。保险公司董事会要统筹审定资产负债战略、重大产品方案、长期资产配置政策，持续跟踪错配风险...",
      "source": "经济观察网",
      "zh": "资产负债统筹能力检验险企治理水平"
-    },
-    {
-     "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-     "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 13:30:00 GMT",
-     "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-     "source": "MarketWatch",
-     "zh": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
     },
     {
      "title": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”",

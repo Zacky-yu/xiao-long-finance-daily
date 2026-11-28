@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 07:11:53",
+ "generated_at": "2026/11/29 07:31:53",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,22 @@ window.INDUSTRY_DATA = {
      "zh": "一代人有一代人的文化垃圾"
     },
     {
+     "title": "《GTA 6》Xbox Series S 采用 AMD FSR 超分，Series X 后续有望支持",
+     "link": "https://www.ithome.com/1/034/029.htm",
+     "pubDate": "Sat, 28 Nov 2026 22:56:43 GMT",
+     "summary": "IT之家 11 月 29 日消息，一份新报告显示，《GTA 6》在 Xbox Series S 上使用 AMD 的 FSR 超分技术，但性能更强的同系列主机 Xbox Series X 却没有采用这项技术。 Xbox Series X 版《GTA 6》依靠 Rockstar 自研的时间抗锯齿超分方案，将画面拉伸至 4K 分辨率，不过不少玩家更青睐 FSR 技术。Take-Two 与 Xbox 的发行合同里包含一项功能对等条款，玩家认为，这一条款或许能让 Rockstar 在后续更新中，为 Xbox Series X 版《GTA 6》加入 AMD FSR 超分功能。 IT之家注意到，推特账号“X",
+     "source": "IT之家",
+     "zh": "《GTA 6》Xbox Series S 采用 AMD FSR 超分，Series X 后续有望支持"
+    },
+    {
+     "title": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充",
+     "link": "https://www.ithome.com/1/034/028.htm",
+     "pubDate": "Sat, 28 Nov 2026 22:45:50 GMT",
+     "summary": "IT之家 11 月 29 日消息，小鹏汽车官方宣布，目前， 小鹏 X-Energy 兆瓦闪充已在中国香港投入运营 （根据此前消息，今年 9 月 15 日，小鹏集团全球首座 X-Energy 兆瓦闪充站正式落地香港并投入运营，该站由小鹏集团携手 Halo 共同建设，并面向全品牌车主开放。）。 另外，小鹏计划于三个月内在德国、澳大利亚开启部署， 建成欧洲首座、澳洲首座兆瓦闪充 ，进一步拓展欧洲、亚太市场的补能网络布局。 据IT之家此前报道，小鹏集团董事长、CEO 何小鹏此前在 MONA L03 发布会上提到，小鹏目标在欧洲 13 国建成超 1000 座自营超充站， 同时全新 X-Energy 兆瓦",
+     "source": "IT之家",
+     "zh": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充"
+    },
+    {
      "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
      "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 22:33:42 +0000",
@@ -1765,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "PocketBase has moved off GitHub",
      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
      "pubDate": "Sat, 28 Nov 2026 22:12:15 +0000",
-     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 15 # Comments: 5",
+     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 49 # Comments: 20",
      "source": "Hacker News",
      "zh": "PocketBase has moved off GitHub"
     },
@@ -1794,10 +1810,18 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)"
     },
     {
+     "title": "Show HN: Archive95, an independent archive of the early web",
+     "link": "https://archive95.net/",
+     "pubDate": "Sat, 28 Nov 2026 21:17:51 +0000",
+     "summary": "Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web. While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored dat",
+     "source": "Hacker News",
+     "zh": "Show HN: Archive95, an independent archive of the early web"
+    },
+    {
      "title": "Connect to a livestream and make a robot toss balls",
      "link": "https://balltoss.comma.ai/",
      "pubDate": "Sat, 28 Nov 2026 21:07:14 +0000",
-     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 11 # Comments: 1",
      "source": "Hacker News",
      "zh": "Connect to a livestream and make a robot toss balls"
     },
@@ -1821,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
      "pubDate": "Sat, 28 Nov 2026 20:47:38 +0000",
-     "summary": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 8 # Comments: 7",
+     "summary": "Article URL: https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html Comments URL: https://news.ycombinator.com/item?id=50681878 Points: 14 # Comments: 13",
      "source": "Hacker News",
      "zh": "Werner Vogels' Tech predictions for 2027 and beyond"
     },
@@ -1848,14 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
      "source": "WIRED",
      "zh": "The Best Black Friday MacBook Deals Take Up to $300 Off"
-    },
-    {
-     "title": "Gmail \"Send as\" ends January 2027",
-     "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "pubDate": "Sat, 28 Nov 2026 20:07:37 +0000",
-     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 181 # Comments: 142",
-     "source": "Hacker News",
-     "zh": "Gmail \"Send as\" ends January 2027"
     },
     {
      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
@@ -1960,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻底改变，互联网所依赖的安全基础可能随之动摇。最坏的情况将是 P = NP 被证明",
      "source": "Solidot",
      "zh": "前沿 AI 实验室可能找到了 RSA 的弱点"
-    },
-    {
-     "title": "长安汽车预计全年海外销量突破 100 万辆，计划到 2030 年海外销量突破 200 万",
-     "link": "https://www.ithome.com/1/034/023.htm",
-     "pubDate": "Sat, 28 Nov 2026 14:57:20 GMT",
-     "summary": "IT之家 11 月 28 日消息，据新浪汽车，在 2026 广州车展，长安汽车品牌部总经理赵春艳透露 2026 年长安出海规模将突破 100 万辆。 出海业务上，长安已完成年初出海目标，1‑10 月长安海外销量 83 万辆，同比增长 58.7%， 预计全年海外销量突破 100 万 。采用多品牌分层出海，阿维塔主攻高端、深蓝面向科技年轻群体，长安启源与 V 标燃油车覆盖主流市场。 此外， 长安计划到 2030 年，长安海外销量突破 200 万辆 ，海外销量占比 50%。 据IT之家此前报道， 长安汽车 10 月汽车销量 23.38 万辆 ；其中 海外销量 102,400 辆 ，同比增长 77.3",
-     "source": "IT之家",
-     "zh": "长安汽车预计全年海外销量突破 100 万辆，计划到 2030 年海外销量突破 200 万"
-    },
-    {
-     "title": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断",
-     "link": "https://www.ithome.com/1/034/022.htm",
-     "pubDate": "Sat, 28 Nov 2026 14:55:30 GMT",
-     "summary": "IT之家 11 月 28 日消息，据央视新闻今日报道，美国航空公司两架客机 27 日在罗纳德 · 里根华盛顿国家机场发生机翼擦碰事故， 其中一架客机的翼梢小翼撞断 ，所幸没有人员伤亡。 报道提到，这两架客机机型均为波音 737，航班号分别是 638 和 2152，一架目的地为达拉斯，另一架计划飞往芝加哥。 事故发生在客机滑行前往跑道期间。空管无线电通话录音显示，638 航班于 27 日 17 时许准备起飞时，机长报告说该机位置略微越过了等待线， 机翼与紧随其后的一架客机发生擦碰 。 其中一架飞机上的一名乘客回忆说：“撞击感非常强烈。”这名乘客说：“起初飞机晃动时，好几个人发出了惊呼。随后大家纷",
-     "source": "IT之家",
-     "zh": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断"
     }
    ]
   },
@@ -2234,52 +2234,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "胡塞武装称对沙特多地目标实施打击",
-     "link": "http://finance.eastmoney.com/news/1356,202611293942420457.html",
-     "pubDate": "Sun, 29 Nov 2026 06:59:27 +0800",
-     "summary": "当地时间11月28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际 机场 ；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的炼油厂；沙特东部省哈萨地区南部的 天然气 设施，以及舒盖格和吉赞的两座发电站。（央视新闻） （文章来源：界面新闻）",
+     "title": "伊朗海军司令：最终目标是将美国逐出西亚！内塔尼亚胡：愿与埃森科特轮流执政！骤然拉升，金银价格拐点来了？摩根大通，最新发声",
+     "link": "http://finance.eastmoney.com/news/11233,202611293942421771.html",
+     "pubDate": "Sun, 29 Nov 2026 07:21:00 +0800",
+     "summary": "早上好，来看一下最新消息。 伊朗海军司令：伊军事行动最终目标是将美国逐出西亚 据央视新闻报道，伊朗方面28日消息，伊朗海军司令伊拉尼日前表示，伊朗“不久后”将开展多项军事行动，最终目标是将美国逐出整个西亚地区。 伊拉尼27日接受伊朗媒体采访时说，伊朗最高领袖穆杰塔巴已向伊朗武装力量下达指示，取消军事行动的地理范围限制。 伊朗武装力量已接到相关任务指令，将于不久后执行。随着地理范围限制被取消，伊朗可以投入射程更远的武器装备。 伊拉尼表示，打破美国对伊朗实施的海上封锁并非伊朗军事行动的终点。伊朗武装力量已将美军阻挡在阿拉伯海和印度洋北部，未来将进一步迫使其后撤。伊朗海军将以最高战备状态应对敌方行动",
      "source": "东方财富股票",
-     "zh": "胡塞武装称对沙特多地目标实施打击"
+     "zh": "伊朗海军司令：最终目标是将美国逐出西亚！内塔尼亚胡：愿与埃森科特轮流执政！骤然拉升，金银价格拐点来了？摩根大通，最新发声"
     },
     {
-     "title": "新疆和田地区皮山县发生3.8级地震，震源深度15千米",
-     "link": "http://finance.eastmoney.com/news/11790,202611293942420522.html",
-     "pubDate": "Sun, 29 Nov 2026 06:53:02 +0800",
-     "summary": "中国地震台网正式测定：11月29日02时19分在新疆和田地区皮山县（北纬37.26度，东经78.86度）发生3.8级地震，震源深度15千米。 （文章来源：界面新闻）",
+     "title": "【大宗周刊】从寻源到结算，AI构建现货流转新链路",
+     "link": "http://finance.eastmoney.com/news/11219,202611293942421458.html",
+     "pubDate": "Sun, 29 Nov 2026 07:20:56 +0800",
+     "summary": "大宗商品现货流转是涵盖从寻源、调度、在库、交割到结算的连续过程。 人工智能 已嵌入大宗商品询价、采购、库存与履约的全流程决策环节，正为这个传统产业带来切实改变。 期货 日报记者梳理近期头部企业集中落地的 AI应用 案例，清晰勾勒出AI在各业务场景中释放的核心价值。 寻源与撮合 现货流转的起点在精准匹配货源与价格。作为国内头部产业AI服务平台，找钢网在钢材赛道链接约20万注册买家、1.5万家供应商，信息流速就是核心生产力。这家B2B电商龙头，依托企业微信与WorkBuddy联合打造的AI数字员工，累计完成 60余万次任务 ，等效承接约400名全职员工的工作量。2026年上半年，AI参与交易额突破",
      "source": "东方财富股票",
-     "zh": "新疆和田地区皮山县发生3.8级地震，震源深度15千米"
+     "zh": "【大宗周刊】从寻源到结算，AI构建现货流转新链路"
     },
     {
-     "title": "内塔尼亚胡妥协：愿作出重大让步，轮流出任总理，且由埃森科特先出任；埃森科特：邀请内塔尼亚胡见面谈一谈，因为他过去三周一直回避谈判",
-     "link": "http://finance.eastmoney.com/news/1438,202611293942420127.html",
-     "pubDate": "Sun, 29 Nov 2026 06:47:17 +0800",
-     "summary": "当地时间28日，以色列看守政府总理内塔尼亚胡发表声明说，为应对所谓“国家面临的紧迫安全威胁”，他决定放下“第一大党优先”原则，愿意与主要政治对手、获总统授权组阁的正直党领导人埃森科特在拟议的联合政府中 轮流出任总理，且由埃森科特先出任 。 内塔尼亚胡在声明中表示，尽管其领导的利库德集团是议会第一大党，理应主导组阁或率先出任总理，但鉴于当前“以色列面临严峻的生存威胁”，且可能出现一个无力应对危机的政府，他决定作出上述 重大让步 ，并呼吁反对派阵营结束对他的政治抵制。 内塔尼亚胡在声明中呼吁双方立即启动真诚、高效的谈判，并表示希望埃森科特也能有“类似的妥协和让步意愿”，以组建一个能够抵御危机、确保",
+     "title": "新疆油田天然气日产突破1700万立方米，创历史新高",
+     "link": "http://finance.eastmoney.com/news/11219,202611293942421551.html",
+     "pubDate": "Sun, 29 Nov 2026 07:19:36 +0800",
+     "summary": "中石油消息，我国西部千万吨级大油田——新疆油田 天然气 日产量首次突破1700万立方米，创下投产以来历史最高水平。 地处准噶尔盆地的新疆油田是国家重要油气生产基地。今年以来，多个区块一批新井陆续投入生产，同时深挖老井产气潜力。（央视新闻） （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "内塔尼亚胡妥协：愿作出重大让步，轮流出任总理，且由埃森科特先出任；埃森科特：邀请内塔尼亚胡见面谈一谈，因为他过去三周一直回避谈判"
+     "zh": "新疆油田天然气日产突破1700万立方米，创历史新高"
     },
     {
-     "title": "胡塞武装过去48小时发动5次军事行动，再袭沙特首都哈立德国王国际机场及多地雷达、油气与发电设施；沙特：实施反击，摧毁多处重要目标",
-     "link": "http://finance.eastmoney.com/news/1356,202611293942420234.html",
-     "pubDate": "Sun, 29 Nov 2026 06:47:11 +0800",
-     "summary": "当地时间28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际 机场 ；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的炼油厂；沙特东部省哈萨地区南部的 天然气 设施，以及舒盖格和吉赞的两座发电站。 当地时间11月28日晚，沙特主导的多国联军发言人马利基表示，联军当晚对也门胡塞武装实施军事反击，摧毁了为其军事行动提供支持的多处重要目标。 马利基称，胡塞武装利用这些目标为其发射弹道导弹、出动 无人机 提供支持，袭击也门和沙特境内的平民及民用设施，并威胁红海南部和曼德海峡的航行自由。 胡塞武装对此暂无回应。 来源：总台央视新闻 （文章来源：",
+     "title": "联合国报告：厄尔尼诺现象影响全球多个地区粮食安全",
+     "link": "http://finance.eastmoney.com/news/1352,202611293942421644.html",
+     "pubDate": "Sun, 29 Nov 2026 07:18:48 +0800",
+     "summary": "联合国粮农组织与世界粮食计划署11月27日联合发布最新一期《饥饿热点》报告。报告称，受厄尔尼诺现象影响，非洲和中美洲部分地区被列入饥饿热点清单。预计在2026年12月至2027年5月期间，这些地区的严重粮食不安全状况将显著恶化。（央视新闻） （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "胡塞武装过去48小时发动5次军事行动，再袭沙特首都哈立德国王国际机场及多地雷达、油气与发电设施；沙特：实施反击，摧毁多处重要目标"
+     "zh": "联合国报告：厄尔尼诺现象影响全球多个地区粮食安全"
+    },
+    {
+     "title": "上海威尼斯小镇焕新！沪西首个原创IP商场落地，“IP经济”拼的不只是流量",
+     "link": "http://finance.eastmoney.com/news/11219,202611293942421375.html",
+     "pubDate": "Sun, 29 Nov 2026 07:18:07 +0800",
+     "summary": "上海“打谷”版图又添新一站。经过半年多改造， 迪美M3将于12月3日在普陀区老牌商圈金沙江路118广场开业 。这座建筑面积约1.3万平方米的原创IP主题商业空间，也是 沪西首个规模化IP商场 。 118广场，老普陀人并不陌生。这里曾是农工商 超市 所在地，后来又因威尼斯小镇成为一处网红地标。如今，熟悉的欧式建筑里，正涌入一群新的年轻人。 这周六启动试营业的118广场，已经呈现出与周边不一样的氛围。各式slogan（标语）、动漫海报挂满墙面，不少Coser（角色扮演者）在拍照、跳舞。 国内连锁手办店“漫魂”也在这里开出新店，《明日方舟》相关周边和联名商品品类丰富，吸引粉丝排队购买。 迪美外墙上，",
+     "source": "东方财富股票",
+     "zh": "上海威尼斯小镇焕新！沪西首个原创IP商场落地，“IP经济”拼的不只是流量"
+    },
+    {
+     "title": "美国航空公司两架客机发生擦碰事故",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942421297.html",
+     "pubDate": "Sun, 29 Nov 2026 07:14:16 +0800",
+     "summary": "美国航空 公司两架客机11月27日在罗纳德·里根华盛顿国家 机场 发生机翼擦碰事故，其中一架客机的翼梢小翼撞断，所幸没有人员伤亡。这两架客机机型均为 波音 737，航班号分别是638和2152，一架目的地为达拉斯，另一架计划飞往芝加哥。（新华社） （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "美国航空公司两架客机发生擦碰事故"
     },
     {
      "title": "经济日报金观平：稳资本市场就是稳发展大局",
-     "link": "http://finance.eastmoney.com/news/11215,202611293942420340.html",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942420340.html",
      "pubDate": "Sun, 29 Nov 2026 06:46:00 +0800",
      "summary": "首次作出“资本市场事关经济发展大局”的定位表述 ，首次在一个月内两次就资本市场作出专门部署，首次明确使用“国家队”……11月27日召开的国务院常务会议，在研究持续深化资本市场投融资 综合 改革工作时，出现多个历史首次，彰显了对资本市场的重视，对促进市场平稳健康发展的决心。会议释放的信号更是清晰明确： 稳资本市场就是稳经济，就是稳发展，就是稳大局 。 看定位，前所未有。会议将资本市场置于经济发展大局的高度考量，意味着资本市场的平稳健康运行，不只是金融一域之事，而是牵动投资、消费、创新的全局性变量，是稳增长、稳就业、防风险、促创新的关键性举措。 看行动，直白有力。首次在国常会使用“ 国家队 ”一词",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "经济日报金观平：稳资本市场就是稳发展大局"
-    },
-    {
-     "title": "沙特主导联军称对也门胡塞武装实施军事反击",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942418512.html",
-     "pubDate": "Sun, 29 Nov 2026 06:41:34 +0800",
-     "summary": "当地时间11月28日晚，沙特主导的多国联军发言人马利基表示，联军当晚对也门胡塞武装实施军事反击，摧毁了为其军事行动提供支持的多处重要目标。 马利基称，胡塞武装利用这些目标为其发射弹道导弹、出动 无人机 提供支持，袭击也门和沙特境内的平民及民用设施，并威胁红海南部和曼德海峡的航行自由。 胡塞武装对此暂无回应。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "沙特主导联军称对也门胡塞武装实施军事反击"
     },
     {
      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
@@ -2306,12 +2314,36 @@ window.INDUSTRY_DATA = {
      "zh": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"
     },
     {
+     "title": "研究机构预测存储价格明年或下行 手机厂商下调出货目标",
+     "link": "http://auto.eastmoney.com/news/11262,202611283942399982.html",
+     "pubDate": "Sun, 29 Nov 2026 05:10:00 +0800",
+     "summary": "持续一年多后， 存储芯片 超级涨价周期或将于2027年终结，NAND Flash（闪存）与DRAM（内存）价格走势将现分化。 存储价格2027年将松动 集邦咨询最新发布产业研究成果指出，由于部分云端服务供应商（CSP）下修2027年存储器订单，预计NAND Flash产业在供给续增的情况下，将进入价格下行循环，全年产值因此较先前预估下调至约 4193亿美元 。 从需求端来看，NAND Flash领域，2026年第四季中旬开始，部分CSP考量GPU供给短缺，减少2027年Enterprise SSD采购需求，幅度高于北美CSP的订单成长。PC、智能手机等消费性 电子 则因低价库存耗尽，而且202",
+     "source": "东方财富资讯",
+     "zh": "研究机构预测存储价格明年或下行 手机厂商下调出货目标"
+    },
+    {
+     "title": "环球下周看点：非农数据牵动加息预期 英伟达再迎关键考验",
+     "link": "http://stock.eastmoney.com/news/11228,202611293942415930.html",
+     "pubDate": "Sun, 29 Nov 2026 05:06:42 +0800",
+     "summary": "在经历前一周的剧烈抛售后，美股本周迎来强劲反弹，但 人工智能 （AI）投资前景的不确定性及美联储进一步加息的预期，仍令投资者保持警惕。下周， 美国11月非农就业报告 和多家AI相关企业的财报将成为检验美股反弹能否延续的重要因素。 本周， 标普500指数累计上涨5.60% ，创2025年4月以来最大单周涨幅， 纳指上涨6.68% ， 道指上涨5.46% 。 黄仁勋重新掌舵 英伟达 成为本周美股反弹的重要催化剂。不过，科技股随后仍剧烈波动，标普500指数和纳指较10月6日创下的历史高点仍分别下跌约7%和13%。 截至周五，被称为华尔街“恐慌指数”的VIX指数仍处于24附近，明显高于17.6的长期中",
+     "source": "东方财富资讯",
+     "zh": "环球下周看点：非农数据牵动加息预期 英伟达再迎关键考验"
+    },
+    {
      "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
      "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
+    },
+    {
+     "title": "万亿资金“越跌越买” 路径高度集中 流向了哪里？",
+     "link": "http://stock.eastmoney.com/news/11215,202611283942402053.html",
+     "pubDate": "Sun, 29 Nov 2026 02:30:18 +0800",
+     "summary": "11月27日举行的国务院常务会议，听取推动高质量发展 综合 督查情况汇报，研究持续深化资本市场投融资 综合 改革工作等。据新华社报道，会议释放明确“资本市场事关经济发展大局”；“谋划出台增量政策”；“国家队”要加力；中长期资金怎么稳得到明确回应；“加强输入性风险防范应对”等五大鲜明信号。相关利好消息牵动市场神经，A股迎来大幅放量反弹。 今年7月以来，A股市场经历调整，审视ETF资金动向可见，7月以来各类机构及个人投资者净流入股票型ETF的金额已超过万亿元，“越跌越买”特征鲜明。 万亿资金“越跌越买” Wind数据显示，7月1日至11月27日，全部股票型ETF累计净流入 近1.2万亿元 。同期，",
+     "source": "东方财富资讯",
+     "zh": "万亿资金“越跌越买” 路径高度集中 流向了哪里？"
     },
     {
      "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
@@ -2440,38 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "11月27日晚，多家媒体报道AI（人工智能）视频创作平台LibTV的母公司北京演语科技有限公司（以下简称“演语科技”）完成新一轮近2亿美元融资，投后估值达32亿美元。今年6月份演语科技以20.5亿美元估值完成3亿美元B+轮融资后，不到半年内估值再度跃升。 公开信息显示，演语科技成立于2023年，旗下拥有AI创作社区LiblibAI、设计智能体星流（海外版Lovart）和一站式AI视频创作平台LibTV。其中，LibTV已成为公司最大收入来源，...",
      "source": "经济观察网",
      "zh": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？"
-    },
-    {
-     "title": "资产负债统筹能力检验险企治理水平",
-     "link": "http://www.eeo.com.cn/2026/1128/1106824.shtml",
-     "pubDate": "Sat, 28 Nov 2026 21:46:16 +0800",
-     "summary": "■冷翠华 《保险公司资产负债管理办法》（以下简称《办法》）将于2027年1月1日起施行。《办法》进一步强化资产负债管理工作的重要性，压实保险公司董事会最终责任。资产负债管理成效，正是衡量保险公司治理成色的一把尺子，保险公司需要多维度完善机制，做好资产负债管理。 压实各层级责任，理顺资产负债管理的治理结构。保险公司董事会要统筹审定资产负债战略、重大产品方案、长期资产配置政策，持续跟踪错配风险...",
-     "source": "经济观察网",
-     "zh": "资产负债统筹能力检验险企治理水平"
-    },
-    {
-     "title": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”",
-     "link": "http://stock.eastmoney.com/news/11219,202611283942396292.html",
-     "pubDate": "Sat, 28 Nov 2026 20:55:26 +0800",
-     "summary": "从两百万元级的行政旗舰，到十万元出头的家用轿车， 自主品牌在2026车市“收官之战”的广州车展集体“亮剑” 。 第二十四届广州国际车展以“新科技?新生活”为主题，展览面积达22万平方米，展车总数1106辆。其中， 首发新车115辆，创下广州车展 历史新高 ； 新能源 展车707辆，占比达63.9%，较去年增加78辆。 “随着年末促销、广州车展等活动陆续展开，如何将阶段性客流转化为有效订单，推动消费需求持续释放，成为产业链各方关注的重点。”中国 汽车 工业协会副秘书长陈士华表示。 本届车展上“东道主” 广汽、 比亚迪 继续包馆 。“自主一哥” 比亚迪 集团在2.1号馆打造品牌独立展区，王朝、海洋",
-     "source": "东方财富资讯",
-     "zh": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”"
-    },
-    {
-     "title": "2027款岚图泰山开启预售 预售价43.99万元",
-     "link": "http://www.eeo.com.cn/2026/1128/1106814.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:47 +0800",
-     "summary": "智能化方面，新车搭载华为乾崑智驾ADS5四激光方案、鸿蒙座舱HarmonySpace6及双15.6英寸华为车载智慧双联屏。座舱采用六座布局，提供AI云舒座椅、双享零重力座椅、32扬声器Voyah Sound音响、13L双开门冷暖冰箱和二排21.4英寸顶屏等配置。",
-     "source": "经济观察网",
-     "zh": "2027款岚图泰山开启预售 预售价43.99万元"
-    },
-    {
-     "title": "尚界Z7T星野套装亮相广州车展",
-     "link": "http://www.eeo.com.cn/2026/1128/1106813.shtml",
-     "pubDate": "Sat, 28 Nov 2026 20:45:37 +0800",
-     "summary": "尚界表示后续将推出多款新车型。其中，中大型SUV尚界Z9已完成公示，车长超5.1米、轴距超3米，提供双电机及5/6座可选布局。渠道方面，尚界将推进专网建设。",
-     "source": "经济观察网",
-     "zh": "尚界Z7T星野套装亮相广州车展"
     }
    ]
   },

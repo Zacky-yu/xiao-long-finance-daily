@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 00:25:50",
+ "generated_at": "2026/11/29 00:32:01",
  "recent_days": 7,
  "industries": [
   {
@@ -2345,12 +2345,28 @@
      "zh": "U.S. forces repelled drones at U.K. airbase this month: FT"
     },
     {
+     "title": "MG宣布2027年起停产燃油车 其国内销量疲软、燃油车占比仅约2%",
+     "link": "http://www.eeo.com.cn/2026/1128/1106828.shtml",
+     "pubDate": "Sat, 28 Nov 2026 22:47:56 +0800",
+     "summary": "上汽MG内部人士对经济观察报表示，目前新能源产品MG4、MG07销量不断提升，MG新能源月销3万多辆，已经在国内新能源品牌中“上桌”，停产燃油车是趁势而为。",
+     "source": "经济观察网",
+     "zh": "MG宣布2027年起停产燃油车 其国内销量疲软、燃油车占比仅约2%"
+    },
+    {
      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
      "pubDate": "Sat, 28 Nov 2026 14:34:51 GMT",
      "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
      "source": "CNBC",
      "zh": "The Iran war could shatter rising expectations of surplus oil supply in coming months"
+    },
+    {
+     "title": "国常会定调后 资本市场持续回暖有望获支撑",
+     "link": "http://stock.eastmoney.com/news/11215,202611283942404556.html",
+     "pubDate": "Sat, 28 Nov 2026 22:27:40 +0800",
+     "summary": "11月27日召开的国务院常务会议研究持续深化资本市场投融资 综合 改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。 政策端与资金端同向发力 ，成为观察下一阶段市场运行的重要线索。 下周政策接力落地信号明确：融资交易保证金比例调整周一实施。 中国证券报记者获悉，为持续丰富场外中低波动产品供给，吸引更多中长期资金入市，证监会近期将推出首批场外股债恒定比例指数基金。首批产品将优先面向中小基金公司，支持其特色化、差异化发展。下周，证监会将组织首批基金公司上报产品，加快推动产品落地，并有序实现产品的常态化注册。 ",
+     "source": "东方财富资讯",
+     "zh": "国常会定调后 资本市场持续回暖有望获支撑"
     },
     {
      "title": "What’s the most tax-efficient way to donate to charity?",
@@ -2385,6 +2401,22 @@
      "zh": "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims"
     },
     {
+     "title": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？",
+     "link": "http://www.eeo.com.cn/2026/1128/1106825.shtml",
+     "pubDate": "Sat, 28 Nov 2026 21:46:35 +0800",
+     "summary": "11月27日晚，多家媒体报道AI（人工智能）视频创作平台LibTV的母公司北京演语科技有限公司（以下简称“演语科技”）完成新一轮近2亿美元融资，投后估值达32亿美元。今年6月份演语科技以20.5亿美元估值完成3亿美元B+轮融资后，不到半年内估值再度跃升。 公开信息显示，演语科技成立于2023年，旗下拥有AI创作社区LiblibAI、设计智能体星流（海外版Lovart）和一站式AI视频创作平台LibTV。其中，LibTV已成为公司最大收入来源，...",
+     "source": "经济观察网",
+     "zh": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？"
+    },
+    {
+     "title": "资产负债统筹能力检验险企治理水平",
+     "link": "http://www.eeo.com.cn/2026/1128/1106824.shtml",
+     "pubDate": "Sat, 28 Nov 2026 21:46:16 +0800",
+     "summary": "■冷翠华 《保险公司资产负债管理办法》（以下简称《办法》）将于2027年1月1日起施行。《办法》进一步强化资产负债管理工作的重要性，压实保险公司董事会最终责任。资产负债管理成效，正是衡量保险公司治理成色的一把尺子，保险公司需要多维度完善机制，做好资产负债管理。 压实各层级责任，理顺资产负债管理的治理结构。保险公司董事会要统筹审定资产负债战略、重大产品方案、长期资产配置政策，持续跟踪错配风险...",
+     "source": "经济观察网",
+     "zh": "资产负债统筹能力检验险企治理水平"
+    },
+    {
      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
      "pubDate": "Sat, 28 Nov 2026 13:30:00 GMT",
@@ -2393,84 +2425,52 @@
      "zh": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
     },
     {
+     "title": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”",
+     "link": "http://stock.eastmoney.com/news/11219,202611283942396292.html",
+     "pubDate": "Sat, 28 Nov 2026 20:55:26 +0800",
+     "summary": "从两百万元级的行政旗舰，到十万元出头的家用轿车， 自主品牌在2026车市“收官之战”的广州车展集体“亮剑” 。 第二十四届广州国际车展以“新科技?新生活”为主题，展览面积达22万平方米，展车总数1106辆。其中， 首发新车115辆，创下广州车展 历史新高 ； 新能源 展车707辆，占比达63.9%，较去年增加78辆。 “随着年末促销、广州车展等活动陆续展开，如何将阶段性客流转化为有效订单，推动消费需求持续释放，成为产业链各方关注的重点。”中国 汽车 工业协会副秘书长陈士华表示。 本届车展上“东道主” 广汽、 比亚迪 继续包馆 。“自主一哥” 比亚迪 集团在2.1号馆打造品牌独立展区，王朝、海洋",
+     "source": "东方财富资讯",
+     "zh": "直击2026广州车展：“收官大战”打响 自主品牌羊城集体“亮剑”"
+    },
+    {
+     "title": "2027款岚图泰山开启预售 预售价43.99万元",
+     "link": "http://www.eeo.com.cn/2026/1128/1106814.shtml",
+     "pubDate": "Sat, 28 Nov 2026 20:45:47 +0800",
+     "summary": "智能化方面，新车搭载华为乾崑智驾ADS5四激光方案、鸿蒙座舱HarmonySpace6及双15.6英寸华为车载智慧双联屏。座舱采用六座布局，提供AI云舒座椅、双享零重力座椅、32扬声器Voyah Sound音响、13L双开门冷暖冰箱和二排21.4英寸顶屏等配置。",
+     "source": "经济观察网",
+     "zh": "2027款岚图泰山开启预售 预售价43.99万元"
+    },
+    {
+     "title": "尚界Z7T星野套装亮相广州车展",
+     "link": "http://www.eeo.com.cn/2026/1128/1106813.shtml",
+     "pubDate": "Sat, 28 Nov 2026 20:45:37 +0800",
+     "summary": "尚界表示后续将推出多款新车型。其中，中大型SUV尚界Z9已完成公示，车长超5.1米、轴距超3米，提供双电机及5/6座可选布局。渠道方面，尚界将推进专网建设。",
+     "source": "经济观察网",
+     "zh": "尚界Z7T星野套装亮相广州车展"
+    },
+    {
+     "title": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级",
+     "link": "http://www.eeo.com.cn/2026/1128/1106812.shtml",
+     "pubDate": "Sat, 28 Nov 2026 20:45:20 +0800",
+     "summary": "长安汽车表示，未来将持续推进L3、L4级自动驾驶牌照申报，并加速新能源“香格里拉”计划、全球化“海纳百川”计划落地。",
+     "source": "经济观察网",
+     "zh": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级"
+    },
+    {
+     "title": "11月28日晚间央视新闻联播要闻集锦",
+     "link": "http://finance.eastmoney.com/news/1345,202611283942394613.html",
+     "pubDate": "Sat, 28 Nov 2026 20:38:00 +0800",
+     "summary": "今日摘要 习近平总书记指出，要扎实做好非物质文化遗产的系统性保护，更好满足人民日益增长的精神文化需求，推进文化自信自强。党的十八大以来，以习近平同志为核心的党中央高度重视非遗保护传承工作，推动非遗在创造性转化、创新性发展中融入现代生活，焕发时代光彩。 系列报道《学习贯彻五中全会精神在基层》今天播出：福建漳州、山东青岛落实全会精神，推动基层党建服务民生一线。 1至10月，全国社会 物流 总额同比增长4.8%，高端 物流 需求加快释放。 《活力中国调研行》今天播出：各地如何补短板、通堵点，让开放之路越走越宽。 神舟二十三号和神舟二十四号航天员完成在轨交接。 伊朗称，夺回两艘此前被美军劫持的油轮；美",
+     "source": "东方财富资讯",
+     "zh": "11月28日晚间央视新闻联播要闻集锦"
+    },
+    {
      "title": "广汽传祺给油混加大电池，明年连推三款新车",
      "link": "https://wallstreetcn.com/articles/3786918",
      "pubDate": "Sat, 28 Nov 2026 19:58:20 +0800",
      "summary": "不插电混动的产品竞争，开始延伸到停车后的用电体验。 11月27日，广汽传祺在广州车展发布星源超级双擎技术，计划2027年推出三款搭载5.4kWh电池的HEV+车型，并推出两款新能源车型。 其中，HEV+仍采用无需外接充电的混动路线。传祺希望通过增加电池容量和供电能力，让这类产品在节油之外，承担更多座舱及驻车用电需求。 按照公司公布的方案，新系统可在不启动发动机的情况下支持空调运行2至3小时，并支持离车后的哨兵模式、后台OTA及2.2kW对外放电。电池的作用由行驶中的动力辅助，进一步扩展至停车后的持续供电。 这也是此次技术更新与传统油混卖点的主要区别。 传统HEV主要通过发动机与电机配合、制动能",
      "source": "华尔街见闻",
      "zh": "广汽传祺给油混加大电池，明年连推三款新车"
-    },
-    {
-     "title": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票",
-     "link": "https://wallstreetcn.com/articles/3786916",
-     "pubDate": "Sat, 28 Nov 2026 19:53:08 +0800",
-     "summary": "全球规模最大的主权财富基金再度向马斯克的薪酬方案亮出红牌。 据彭博报道，挪威主权财富基金Norges Bank Investment Management（NBIM）周六披露投票意向， 宣布将在特斯拉12月3日召开的年度股东大会上，对马斯克2025年薪酬方案投下反对票。这已是该基金连续第二年就薪酬问题与马斯克正面交锋。该基金管理资产规模达2.2万亿美元。 NBIM在声明中表示， 投票反对的核心理由在于薪酬透明度不足，并指出\"董事会应确保所有福利具有明确的商业合理性\"。 此次表决属于不具约束力的\"薪酬咨询投票\"，针对的是马斯克2025年薪酬方案——该方案被广泛描述为史上规模最大的企业高管薪酬包，",
-     "source": "华尔街见闻",
-     "zh": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票"
-    },
-    {
-     "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？",
-     "link": "https://wallstreetcn.com/articles/3786914",
-     "pubDate": "Sat, 28 Nov 2026 19:31:31 +0800",
-     "summary": "野村证券警告 ，美联储当前缺乏转向鸽派的宏观依据，但一场由\"替罪羊\"引发的“小型金融冲击”，或将成为其政策转向的导火索——候选对象包括一家小型新云公司或科技投资基金的倒闭，而非超大规模科技巨头。 据追风交易台，野村证券首席策略师Naka Matsuzawa在11月27日发布的宏观策略周报中指出， 近期美国经济数据持续强劲，通胀与增长均未给美联储提供任何暂停加息的理由 。然而，科技板块信用利差持续走阔，市场已开始定价政策失误与衰退风险。他预计，在12月8日至9日美联储议息会议前的静默期内，市场与央行之间的经济评估分歧将成为主导主题。 Matsuzawa认为， 若上述小规模冲击成真，将是投资者转为",
-     "source": "华尔街见闻",
-     "zh": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？"
-    },
-    {
-     "title": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复",
-     "link": "https://wallstreetcn.com/articles/3786912",
-     "pubDate": "Sat, 28 Nov 2026 18:35:00 +0800",
-     "summary": "霍尔木兹海峡正陷入一场双向封锁的僵局。美国持续以海上封锁和制裁压制伊朗经济，伊朗则以愈发激进的袭船战术反制过往船只，两股力量的对峙正将这条全球最重要的能源航运通道推向长期失序的边缘。 据媒体报道，美国中央司令部于当地时间周五宣布，美军飞机于周四击中并瘫痪了一艘在阿曼湾试图突破美国海上封锁的帕劳籍散货船M/V Pacific Archer。该船从伊朗港口城市班达尔阿巴斯出发，在多次警告无效后遭到打击，船尾受损。 这是美军迄今第六次对拒绝服从警告的船只动用武力。 与此同时， 伊朗在过去两个月内对至少六艘船只实施了\"二次打击\"战术， 将同一艘船连续袭击两次乃至三次，以彻底瘫痪船只并干扰救援行动。航运",
-     "source": "华尔街见闻",
-     "zh": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复"
-    },
-    {
-     "title": "马斯克：算力租赁价格走向分化",
-     "link": "https://wallstreetcn.com/articles/3786911",
-     "pubDate": "Sat, 28 Nov 2026 18:25:42 +0800",
-     "summary": "AI算力租赁市场出现新的价格信号。马斯克最新透露称， 面向大规模、高带宽AI训练的GPU集群租金正在显著上涨，而小规模算力租赁价格反而下跌。 马斯克周六在社交平台X上表示， 谷歌有意向SpaceX租用更多算力资源 。这一表态源于市场对谷歌与Anthropic谁会成为SpaceX更大算力客户的讨论。马斯克回应称： “不确定谁会租得更多，但谷歌已经表达了向我们租用更多算力的意愿。” 除了透露潜在客户需求，马斯克还谈到了AI算力租赁市场正在发生的价格变化。 他表示， 针对大规模、高度互联、专门用于高带宽AI训练的算力集群，租赁价格正在上涨，有时涨幅相当显著。与之相反，规模较小的算力租赁价格正在下降，",
-     "source": "华尔街见闻",
-     "zh": "马斯克：算力租赁价格走向分化"
-    },
-    {
-     "title": "40%！美国家庭股票敞口创历史新高，AI暴跌之际仍在疯狂买入",
-     "link": "https://wallstreetcn.com/articles/3786910",
-     "pubDate": "Sat, 28 Nov 2026 17:55:20 +0800",
-     "summary": "美国家庭对股市的押注已达到有史以来最高水平，即便AI股票近期大幅下挫，散户资金仍源源不断涌入。这场长达四年的牛市正将数以百万计的普通投资者推向前所未有的风险敞口，而他们的财富走向，也将在很大程度上左右市场能否企稳。 据德意志银行对EPFR数据的分析， 今年流入追踪美股的ETF及共同基金的新增资金已超过4500亿美元，有望创下历史纪录。即便在过去一个月AI交易全面瓦解、市场剧烈震荡之际，仅11月截至18日，美国股票基金仍净流入逾1410亿美元——彼时标普500指数已下跌3.4%。 Ned Davis Research首席美国策略师Ed Clissold的数据显示， 美国股票目前占美国家庭金融资产",
-     "source": "华尔街见闻",
-     "zh": "40%！美国家庭股票敞口创历史新高，AI暴跌之际仍在疯狂买入"
-    },
-    {
-     "title": "The mathematicians living through an AI revolution",
-     "link": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 05:00:32 GMT",
-     "summary": "Startling digitally assisted discoveries have raised questions about the future of human experts in the field",
-     "source": "Financial Times",
-     "zh": "The mathematicians living through an AI revolution"
-    },
-    {
-     "title": "Pedro Sánchez: the partisan warrior fighting to the last",
-     "link": "https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 05:00:32 GMT",
-     "summary": "Spain’s socialist prime minister is a political survivor — but anger over migration and housing could mark the end of his tenure",
-     "source": "Financial Times",
-     "zh": "Pedro Sánchez: the partisan warrior fighting to the last"
-    },
-    {
-     "title": "‘Only in America’ and other good lies",
-     "link": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 05:00:32 GMT",
-     "summary": "Diverse societies need noble myths to keep them whole",
-     "source": "Financial Times",
-     "zh": "‘Only in America’ and other good lies"
-    },
-    {
-     "title": "AI agents are coming for big business",
-     "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 05:00:14 GMT",
-     "summary": "The technology could unleash much greater competition. But users are wary of giving away too much",
-     "source": "Financial Times",
-     "zh": "AI agents are coming for big business"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 04:52:05",
+ "generated_at": "2026/11/29 05:12:02",
  "recent_days": 7,
  "industries": [
   {
@@ -329,6 +329,22 @@
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
+     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
+     "source": "Electronics Weekly",
+     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
+    },
+    {
+     "title": "Struggling Celerons",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
+     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Struggling Celerons"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -351,6 +367,38 @@
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
+    },
+    {
+     "title": "Kontron KBox industrial computer platform targets robotics and AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
+     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
+    },
+    {
+     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
+     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
+     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
+     "source": "Electronics Weekly",
+     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
+    },
+    {
+     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
+     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
+    },
+    {
+     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
+     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
+     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -447,46 +495,6 @@
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
-    },
-    {
-     "title": "AI Can Read The Code, But Can It Understand The Chip?",
-     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
-     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
-    },
-    {
-     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
-     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
-     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
-     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1729,6 +1737,22 @@
    "total": 18,
    "items": [
     {
+     "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
+     "link": "https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 21:01:24 +0000",
+     "summary": "My go-to frying pan, a deep sauté pan for one-pot dinners, and a countertop-worthy pepper mill are all on sale for Black Friday.",
+     "source": "WIRED",
+     "zh": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)"
+    },
+    {
+     "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
+     "link": "https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 21:00:00 +0000",
+     "summary": "It’s not often that buying the newest tech is also the better bargain. This is one of those times.",
+     "source": "WIRED",
+     "zh": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)"
+    },
+    {
      "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
      "link": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 20:19:56 +0000",
@@ -1756,7 +1780,7 @@
      "title": "Gmail \"Send as\" ends January 2027",
      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
      "pubDate": "Sat, 28 Nov 2026 20:07:37 +0000",
-     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 45 # Comments: 9",
+     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 67 # Comments: 32",
      "source": "Hacker News",
      "zh": "Gmail \"Send as\" ends January 2027"
     },
@@ -1764,7 +1788,7 @@
      "title": "Language Modeling Is Compression [pdf]",
      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
      "pubDate": "Sat, 28 Nov 2026 20:03:12 +0000",
-     "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf Comments URL: https://news.ycombinator.com/item?id=50681474 Points: 6 # Comments: 0",
      "source": "Hacker News",
      "zh": "Language Modeling Is Compression [pdf]"
     },
@@ -1793,26 +1817,10 @@
      "zh": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More"
     },
     {
-     "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
-     "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
-     "pubDate": "Sat, 28 Nov 2026 18:30:00 +0000",
-     "summary": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
-     "source": "WIRED",
-     "zh": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More"
-    },
-    {
-     "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-     "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-     "pubDate": "Sat, 28 Nov 2026 18:15:00 +0000",
-     "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-     "source": "WIRED",
-     "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
-    },
-    {
      "title": "5.0 Earthquake West of LA",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
      "pubDate": "Sat, 28 Nov 2026 17:53:53 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 73 # Comments: 29",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 78 # Comments: 33",
      "source": "Hacker News",
      "zh": "5.0 Earthquake West of LA"
     },
@@ -1820,7 +1828,7 @@
      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
      "pubDate": "Sat, 28 Nov 2026 17:53:02 +0000",
-     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 335 # Comments: 74",
+     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 347 # Comments: 77",
      "source": "Hacker News",
      "zh": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
     },
@@ -1828,7 +1836,7 @@
      "title": "Patrick Collison you are wrong about street furniture!",
      "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
      "pubDate": "Sat, 28 Nov 2026 17:49:13 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 104 # Comments: 85",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 111 # Comments: 87",
      "source": "Hacker News",
      "zh": "Patrick Collison you are wrong about street furniture!"
     },
@@ -1977,6 +1985,22 @@
    "total": 7,
    "items": [
     {
+     "title": "Infinity Vision vs. IMAX: what's the difference?",
+     "link": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison/",
+     "pubDate": "Sat, 28 Nov 2026 21:00:00 +0000",
+     "summary": "Infinity Vision is a theater certification program rather than a specific camera or film type.",
+     "source": "Engadget",
+     "zh": "Infinity Vision vs. IMAX: what's the difference?"
+    },
+    {
+     "title": "6 emergency gadgets you should keep in your car this winter",
+     "link": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials/",
+     "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
+     "summary": "Having your car break down in the winter is never fun. Here are some things to keep in your ride to keep things charged, inflated, safe and warm.",
+     "source": "Engadget",
+     "zh": "6 emergency gadgets you should keep in your car this winter"
+    },
+    {
      "title": "What is the globe icon on your MacBook keyboard used for?",
      "link": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon/",
      "pubDate": "Sat, 28 Nov 2026 20:30:00 +0000",
@@ -2015,22 +2039,6 @@
      "summary": "I’ve been a loving user of the iPhone Duo since it launched just over a month ago. That said, it isn’t perfect. Over the same period of time, I’ve also had the opportunity to try out the Galaxy Z Fold 8 , and while I’m certainly not a fan of OneUI, there’s a lot this phone does well that’s worth app",
      "source": "9to5Mac",
      "zh": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better"
-    },
-    {
-     "title": "How you can spot and avoid scam ads on social media",
-     "link": "https://www.engadget.com/2326025/spot-and-avoid-social-media-scam-ads/",
-     "pubDate": "Sat, 28 Nov 2026 19:30:00 +0000",
-     "summary": "When you see a social media ad that seems too good to be true, a few checks can help you avoid an expensive mistake.",
-     "source": "Engadget",
-     "zh": "How you can spot and avoid scam ads on social media"
-    },
-    {
-     "title": "5 Android Auto navigation apps you could be using instead of Google Maps",
-     "link": "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/",
-     "pubDate": "Sat, 28 Nov 2026 19:15:00 +0000",
-     "summary": "Google Maps isn't the only way to get around. Here are five navigation apps worth trying on Android Auto, whether you're commuting or heading somewhere new.",
-     "source": "Engadget",
-     "zh": "5 Android Auto navigation apps you could be using instead of Google Maps"
     },
     {
      "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",

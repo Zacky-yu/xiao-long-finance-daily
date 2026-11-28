@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 04:12:06",
+ "generated_at": "2026/11/29 04:32:02",
  "recent_days": 7,
  "industries": [
   {
@@ -330,22 +330,6 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
-     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
-     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
-     "source": "Electronics Weekly",
-     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
-    },
-    {
-     "title": "Struggling Celerons",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
-     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Struggling Celerons"
-    },
-    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -368,38 +352,6 @@ window.INDUSTRY_DATA = {
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
-    },
-    {
-     "title": "Kontron KBox industrial computer platform targets robotics and AI",
-     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
-     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
-    },
-    {
-     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
-     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
-     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
-     "source": "Electronics Weekly",
-     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
-    },
-    {
-     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
-     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
-    },
-    {
-     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
-     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
-     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -496,6 +448,46 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
+    },
+    {
+     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
+     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
+     "source": "Semiconductor Today",
+     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
+    },
+    {
+     "title": "Why AI Struggles To Reuse Chip Designs",
+     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
+     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Why AI Struggles To Reuse Chip Designs"
+    },
+    {
+     "title": "AI Vs. High-Level Synthesis",
+     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
+     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Vs. High-Level Synthesis"
+    },
+    {
+     "title": "AI Can Read The Code, But Can It Understand The Chip?",
+     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
+     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
+    },
+    {
+     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
+     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
+     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
+     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1738,12 +1730,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
+     "link": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 20:19:56 +0000",
+     "summary": "Black Friday sales are still going strong on our favorite air purifiers from Coway, Levoit, Air Doctor, and more.",
+     "source": "WIRED",
+     "zh": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)"
+    },
+    {
+     "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
+     "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 20:15:00 +0000",
+     "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
+     "source": "WIRED",
+     "zh": "The Best Black Friday MacBook Deals Take Up to $300 Off"
+    },
+    {
+     "title": "Gmail \"Send as\" ends January 2027",
+     "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+     "pubDate": "Sat, 28 Nov 2026 20:07:37 +0000",
+     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 11 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Gmail \"Send as\" ends January 2027"
+    },
+    {
      "title": "The Best Black Friday Action Camera Deals (2026)",
      "link": "https://www.wired.com/story/best-black-friday-camera-deals-11-28-26/",
      "pubDate": "Sat, 28 Nov 2026 20:00:00 +0000",
      "summary": "Action cameras are perfect for capturing travel adventures, recording social media vlogs, and more. Grab one for less today with these Black Friday deals.",
      "source": "WIRED",
      "zh": "The Best Black Friday Action Camera Deals (2026)"
+    },
+    {
+     "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+     "link": "https://elliotbonneville.com/a-715-painting/",
+     "pubDate": "Sat, 28 Nov 2026 19:55:00 +0000",
+     "summary": "Article URL: https://elliotbonneville.com/a-715-painting/ Comments URL: https://news.ycombinator.com/item?id=50681407 Points: 14 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code"
     },
     {
      "title": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
@@ -1781,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "5.0 Earthquake West of LA",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
      "pubDate": "Sat, 28 Nov 2026 17:53:53 +0000",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 59 # Comments: 20",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 63 # Comments: 22",
      "source": "Hacker News",
      "zh": "5.0 Earthquake West of LA"
     },
@@ -1789,31 +1813,23 @@ window.INDUSTRY_DATA = {
      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
      "pubDate": "Sat, 28 Nov 2026 17:53:02 +0000",
-     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 285 # Comments: 54",
+     "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 312 # Comments: 58",
      "source": "Hacker News",
      "zh": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
     },
     {
-     "title": "Patrick Collison you are WRONG about street furniture!!!",
+     "title": "Patrick Collison you are wrong about street furniture!",
      "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
      "pubDate": "Sat, 28 Nov 2026 17:49:13 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 92 # Comments: 63",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 96 # Comments: 78",
      "source": "Hacker News",
-     "zh": "Patrick Collison you are WRONG about street furniture!!!"
-    },
-    {
-     "title": "The Best Hatch Black Friday Deals (2026)",
-     "link": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
-     "pubDate": "Sat, 28 Nov 2026 17:46:22 +0000",
-     "summary": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30.",
-     "source": "WIRED",
-     "zh": "The Best Hatch Black Friday Deals (2026)"
+     "zh": "Patrick Collison you are wrong about street furniture!"
     },
     {
      "title": "The race is not inevitable",
      "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
      "pubDate": "Sat, 28 Nov 2026 17:45:23 +0000",
-     "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 109 # Comments: 77",
+     "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 114 # Comments: 81",
      "source": "Hacker News",
      "zh": "The race is not inevitable"
     },
@@ -1832,22 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 高恒说 ，作者：高恒说 平时，我很少就这类事件公开表态，但看到阿富汗女性的处境，还是深感震惊。为此，我查阅了大量资料，试图还原事情的来龙去脉，也希望更多人能够了解她们正在经历什么。 以下为正文： 在阿富汗北部的巴尔赫省，一个女人去医院看病，医生开具的处方上，可能不再出现她的名字。 11月12日，阿富汗独立媒体Zan Times与英国《卫报》发布联合调查称，当地塔利班道德监管部门要求医疗机构以“Bibi”代替女性患者的真实姓名。这原本是当地对女性的一种传统尊称，如今却被要求用于替代女性的个人姓名，甚至医疗处方也不例外。 六年前，阿富汗女性曾为自己的名字赢得过一次胜利。202",
      "source": "虎嗅",
      "zh": "阿富汗女性，连拥有一个名字都要抗争"
-    },
-    {
-     "title": "Computer Disease",
-     "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "pubDate": "Sat, 28 Nov 2026 17:12:25 +0000",
-     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 115 # Comments: 43",
-     "source": "Hacker News",
-     "zh": "Computer Disease"
-    },
-    {
-     "title": "1984 Hosting services are currently being brought back online",
-     "link": "https://1984.hosting/",
-     "pubDate": "Sat, 28 Nov 2026 17:11:34 +0000",
-     "summary": "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 16 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "1984 Hosting services are currently being brought back online"
     },
     {
      "title": "This new sports app is designed specifically for women’s sports",
@@ -1968,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇）， 要求三星电子、SK 海力士等大企业扩大招聘 。 IT之家从报道获悉，韩成淑走访了现场 34 家机构的招聘咨询展位。她向三星电子有关负责人询问明年计划招聘多少新员工，并表示“ 三星是大家都想去的公司，请多招一些人 ”，还希望三星在实习等环节提供更多实际工作体验的机会。 对 SK 海力士，她询问明年招聘计划是否已经确定，并称“多招一些会更好”；对 NAVER，她表示“明年也请认真准备”。 在与青年的对话环节，韩成淑表示，企业今后恐怕不会再花时间培训员",
      "source": "IT之家",
      "zh": "韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会"
-    },
-    {
-     "title": "【视频】风云概念车 AURA 首次亮相，理工男奇瑞风云开始聊审美",
-     "link": "https://www.ithome.com/1/034/019.htm",
-     "pubDate": "Sat, 28 Nov 2026 14:29:19 GMT",
-     "summary": "广州车展很难记住谁是谁，但风云AURA概念车一眼忘不掉：猎豹蓄力的低趴侧面、瓷器感车漆、珠宝级按键阻尼，把浪漫藏进每一处细节。 点击关注IT之家视频号",
-     "source": "IT之家",
-     "zh": "【视频】风云概念车 AURA 首次亮相，理工男奇瑞风云开始聊审美"
     }
    ]
   },
@@ -1985,6 +1977,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why",
+     "link": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026/",
+     "pubDate": "Sat, 28 Nov 2026 20:15:00 +0000",
+     "summary": "The Steam Deck was a great deal when it launched, but even the entry-level model comes at a steep price now.",
+     "source": "Engadget",
+     "zh": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why"
+    },
     {
      "title": "Using your phone to scan a barcode and identify products is surprisingly easy",
      "link": "https://www.engadget.com/2326033/use-phone-scan-barcode-identify-products-surprisingly-easy/",
@@ -2032,14 +2032,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung makes great displays, but Galaxy phones ship with display settings throttled. You can adjust settings to maximize performance or battery life.",
      "source": "Engadget",
      "zh": "These settings can adjust your Samsung phone's display to your liking"
-    },
-    {
-     "title": "The safest way to eject a stuck disc from your PS5",
-     "link": "https://www.engadget.com/2326022/how-to-eject-stuck-disc-from-ps5/",
-     "pubDate": "Sat, 28 Nov 2026 18:45:00 +0000",
-     "summary": "Discs getting stuck in your PS5 is no fun, since you can't switch to another game. You can reclaim the disc by following a short process carefully.",
-     "source": "Engadget",
-     "zh": "The safest way to eject a stuck disc from your PS5"
     },
     {
      "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
@@ -2242,6 +2234,30 @@ window.INDUSTRY_DATA = {
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
     },
     {
+     "title": "大洗牌！2026世界一二线城市又变了",
+     "link": "http://finance.eastmoney.com/news/1352,202611283942394079.html",
+     "pubDate": "Sun, 29 Nov 2026 03:06:31 +0800",
+     "summary": "世界一二线城市，揭榜。 日前，世界知名评级机构 GaWC发布《世界城市名册2026》 ，为全球城市进行分级。 根据在全球网络的位置和能级，GaWC将世界城市分为Alpha（一线）、Beta（二线）、Gamma（三线）、Sufficiency（四线）四大层级。 在全球300多座入选城市中， 中国共有45座城市跻身其中 ，包括6座Alpha级、17座Beta级、5座Gamma级，以及17座Sufficiency级。 从全球看中国城市，谁是真正的世界城市？ 01 世界一二线城市，又变了。 GaWC世界城市衡量城市的全球连通度，诉诸在全球城市网络中的位置，而非单纯以GDP论英雄。 简而言之，谁的高端服",
+     "source": "东方财富股票",
+     "zh": "大洗牌！2026世界一二线城市又变了"
+    },
+    {
+     "title": "新疆和田地区皮山县发生3.8级地震 震源深度15公里",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942414992.html",
+     "pubDate": "Sun, 29 Nov 2026 02:50:37 +0800",
+     "summary": "中国地震台网正式测定：11月29日2时19分，在新疆和田地区皮山县（北纬37.26度，东经78.86度）发生3.8级地震，震源深度15公里。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "新疆和田地区皮山县发生3.8级地震 震源深度15公里"
+    },
+    {
+     "title": "超万亿资金 流向了哪里？",
+     "link": "http://stock.eastmoney.com/news/11215,202611283942402053.html",
+     "pubDate": "Sun, 29 Nov 2026 02:30:18 +0800",
+     "summary": "11月27日举行的国务院常务会议，听取推动高质量发展 综合 督查情况汇报，研究持续深化资本市场投融资 综合 改革工作等。据新华社报道，会议释放明确“资本市场事关经济发展大局”；“谋划出台增量政策”；“国家队”要加力；中长期资金怎么稳得到明确回应；“加强输入性风险防范应对”等五大鲜明信号。相关利好消息牵动市场神经，A股迎来大幅放量反弹。 今年7月以来，A股市场经历调整，审视ETF资金动向可见，7月以来各类机构及个人投资者净流入股票型ETF的金额已超过万亿元，“越跌越买”特征鲜明。 万亿资金“越跌越买” Wind数据显示，7月1日至11月27日，全部股票型ETF累计净流入 近1.2万亿元 。同期，",
+     "source": "东方财富股票",
+     "zh": "超万亿资金 流向了哪里？"
+    },
+    {
      "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
      "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 28 Nov 2026 13:27:39 -0500",
@@ -2258,12 +2274,36 @@ window.INDUSTRY_DATA = {
      "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
     },
     {
+     "title": "美股强劲反弹后何去何从？华尔街多维度研判后市",
+     "link": "http://stock.eastmoney.com/news/11228,202611293942414881.html",
+     "pubDate": "Sun, 29 Nov 2026 02:10:20 +0800",
+     "summary": "在经历上周的剧烈抛售后，美股本周迎来强劲反弹。不过，对于这轮反弹能否持续、此前的回调是否会进一步演变为熊市，华尔街分析师看法不一。 历史经验表明，快速回调后的市场反弹未必意味着下跌行情已经结束，但当前宏观经济和货币政策环境也与以往多数熊市存在明显差异。 本周，标普500指数累计上涨5.6%，创下2025年4月以来最大单周涨幅，纳指和道指分别上涨6.68%和5.46%。截至周五收盘，标普500指数报7297.49点，较10月创下的历史收盘高位低约6.7%，已走出回调区间。 上周五（11月20日），标普500指数收于6910.39点，较10月6日创下的收盘历史高位累计下跌11.6%，自2025年4",
+     "source": "东方财富股票",
+     "zh": "美股强劲反弹后何去何从？华尔街多维度研判后市"
+    },
+    {
      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
      "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
      "summary": "“Retirement is a financial status, not an age.”",
      "source": "MarketWatch",
      "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
+    },
+    {
+     "title": "美国加州发生4.7级地震",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942414772.html",
+     "pubDate": "Sun, 29 Nov 2026 01:55:50 +0800",
+     "summary": "美东时间11月28日12时30分，据美国地质调查局测定，美国加利福尼亚州曼哈顿比奇西南偏西6公里处发生4.7级地震，震源深度12.2公里。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "美国加州发生4.7级地震"
+    },
+    {
+     "title": "俄方称卢甘斯克地区民用设施遭袭 致3死3伤",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942414678.html",
+     "pubDate": "Sun, 29 Nov 2026 01:41:13 +0800",
+     "summary": "俄罗斯方面任命的卢甘斯克地区领导人帕谢奇尼克11月28日通报称，乌军当天晚高峰时段袭击了该地区东部的购物中心、咖啡馆、 快递 取货点附近区域。初步消息显示，袭击造成3人身亡、3人受伤，伤者包括未成年人。 乌克兰方面目前对此暂无回应。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "俄方称卢甘斯克地区民用设施遭袭 致3死3伤"
     },
     {
      "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
@@ -2424,54 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "长安汽车表示，未来将持续推进L3、L4级自动驾驶牌照申报，并加速新能源“香格里拉”计划、全球化“海纳百川”计划落地。",
      "source": "经济观察网",
      "zh": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级"
-    },
-    {
-     "title": "11月28日晚间央视新闻联播要闻集锦",
-     "link": "http://finance.eastmoney.com/news/1345,202611283942394613.html",
-     "pubDate": "Sat, 28 Nov 2026 20:38:00 +0800",
-     "summary": "今日摘要 习近平总书记指出，要扎实做好非物质文化遗产的系统性保护，更好满足人民日益增长的精神文化需求，推进文化自信自强。党的十八大以来，以习近平同志为核心的党中央高度重视非遗保护传承工作，推动非遗在创造性转化、创新性发展中融入现代生活，焕发时代光彩。 系列报道《学习贯彻五中全会精神在基层》今天播出：福建漳州、山东青岛落实全会精神，推动基层党建服务民生一线。 1至10月，全国社会 物流 总额同比增长4.8%，高端 物流 需求加快释放。 《活力中国调研行》今天播出：各地如何补短板、通堵点，让开放之路越走越宽。 神舟二十三号和神舟二十四号航天员完成在轨交接。 伊朗称，夺回两艘此前被美军劫持的油轮；美",
-     "source": "东方财富资讯",
-     "zh": "11月28日晚间央视新闻联播要闻集锦"
-    },
-    {
-     "title": "广汽传祺给油混加大电池，明年连推三款新车",
-     "link": "https://wallstreetcn.com/articles/3786918",
-     "pubDate": "Sat, 28 Nov 2026 19:58:20 +0800",
-     "summary": "不插电混动的产品竞争，开始延伸到停车后的用电体验。 11月27日，广汽传祺在广州车展发布星源超级双擎技术，计划2027年推出三款搭载5.4kWh电池的HEV+车型，并推出两款新能源车型。 其中，HEV+仍采用无需外接充电的混动路线。传祺希望通过增加电池容量和供电能力，让这类产品在节油之外，承担更多座舱及驻车用电需求。 按照公司公布的方案，新系统可在不启动发动机的情况下支持空调运行2至3小时，并支持离车后的哨兵模式、后台OTA及2.2kW对外放电。电池的作用由行驶中的动力辅助，进一步扩展至停车后的持续供电。 这也是此次技术更新与传统油混卖点的主要区别。 传统HEV主要通过发动机与电机配合、制动能",
-     "source": "华尔街见闻",
-     "zh": "广汽传祺给油混加大电池，明年连推三款新车"
-    },
-    {
-     "title": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票",
-     "link": "https://wallstreetcn.com/articles/3786916",
-     "pubDate": "Sat, 28 Nov 2026 19:53:08 +0800",
-     "summary": "全球规模最大的主权财富基金再度向马斯克的薪酬方案亮出红牌。 据彭博报道，挪威主权财富基金Norges Bank Investment Management（NBIM）周六披露投票意向， 宣布将在特斯拉12月3日召开的年度股东大会上，对马斯克2025年薪酬方案投下反对票。这已是该基金连续第二年就薪酬问题与马斯克正面交锋。该基金管理资产规模达2.2万亿美元。 NBIM在声明中表示， 投票反对的核心理由在于薪酬透明度不足，并指出\"董事会应确保所有福利具有明确的商业合理性\"。 此次表决属于不具约束力的\"薪酬咨询投票\"，针对的是马斯克2025年薪酬方案——该方案被广泛描述为史上规模最大的企业高管薪酬包，",
-     "source": "华尔街见闻",
-     "zh": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票"
-    },
-    {
-     "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？",
-     "link": "https://wallstreetcn.com/articles/3786914",
-     "pubDate": "Sat, 28 Nov 2026 19:31:31 +0800",
-     "summary": "野村证券警告 ，美联储当前缺乏转向鸽派的宏观依据，但一场由\"替罪羊\"引发的“小型金融冲击”，或将成为其政策转向的导火索——候选对象包括一家小型新云公司或科技投资基金的倒闭，而非超大规模科技巨头。 据追风交易台，野村证券首席策略师Naka Matsuzawa在11月27日发布的宏观策略周报中指出， 近期美国经济数据持续强劲，通胀与增长均未给美联储提供任何暂停加息的理由 。然而，科技板块信用利差持续走阔，市场已开始定价政策失误与衰退风险。他预计，在12月8日至9日美联储议息会议前的静默期内，市场与央行之间的经济评估分歧将成为主导主题。 Matsuzawa认为， 若上述小规模冲击成真，将是投资者转为",
-     "source": "华尔街见闻",
-     "zh": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？"
-    },
-    {
-     "title": "下周A股解禁市值逾430亿元 矿业巨头解禁居首",
-     "link": "http://stock.eastmoney.com/news/11134,202611283942384274.html",
-     "pubDate": "Sat, 28 Nov 2026 18:50:00 +0800",
-     "summary": "下周A股解禁市值逾 430亿元 。 据证券时报·数据宝统计，下周（11月30日至12月4日），A股将有32家上市公司迎来限售股解禁。以最新价计算，32家上市公司解禁股对应市值合计约 433.07亿元 。 从规模上看，8股解禁市值超过10亿元。 中国铀业 解禁市值达 201.39亿元 ，居于第一； 京仪装备 、 鑫宏业 、 深粮控股 、 中机认检 分列第二至第五，解禁市值均在30亿元以上。从类型上看，除 深粮控股 为定向增发机构配售股份，其余4股均为首发限售股份。 中国铀业 前三季度实现营收157.99亿元，同比增长14.78%；归母净利润14.39亿元，同比增长19.92%。公司是唯一在A股上",
-     "source": "东方财富资讯",
-     "zh": "下周A股解禁市值逾430亿元 矿业巨头解禁居首"
-    },
-    {
-     "title": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复",
-     "link": "https://wallstreetcn.com/articles/3786912",
-     "pubDate": "Sat, 28 Nov 2026 18:35:00 +0800",
-     "summary": "霍尔木兹海峡正陷入一场双向封锁的僵局。美国持续以海上封锁和制裁压制伊朗经济，伊朗则以愈发激进的袭船战术反制过往船只，两股力量的对峙正将这条全球最重要的能源航运通道推向长期失序的边缘。 据媒体报道，美国中央司令部于当地时间周五宣布，美军飞机于周四击中并瘫痪了一艘在阿曼湾试图突破美国海上封锁的帕劳籍散货船M/V Pacific Archer。该船从伊朗港口城市班达尔阿巴斯出发，在多次警告无效后遭到打击，船尾受损。 这是美军迄今第六次对拒绝服从警告的船只动用武力。 与此同时， 伊朗在过去两个月内对至少六艘船只实施了\"二次打击\"战术， 将同一艘船连续袭击两次乃至三次，以彻底瘫痪船只并干扰救援行动。航运",
-     "source": "华尔街见闻",
-     "zh": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复"
     }
    ]
   },

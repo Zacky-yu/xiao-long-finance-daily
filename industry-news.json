@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/30 02:35:07",
+ "generated_at": "2026/11/30 02:52:04",
  "recent_days": 7,
  "industries": [
   {
@@ -361,6 +361,22 @@
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
+     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
+     "source": "Electronics Weekly",
+     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
+    },
+    {
+     "title": "Struggling Celerons",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
+     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Struggling Celerons"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -375,6 +391,38 @@
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
+    },
+    {
+     "title": "Kontron KBox industrial computer platform targets robotics and AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
+     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
+    },
+    {
+     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
+     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
+     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
+     "source": "Electronics Weekly",
+     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
+    },
+    {
+     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
+     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
+    },
+    {
+     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
+     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
+     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -447,46 +495,6 @@
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
-    },
-    {
-     "title": "AI Can Read The Code, But Can It Understand The Chip?",
-     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
-     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
-    },
-    {
-     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
-     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
-     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
-     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1321,12 +1329,12 @@
      "zh": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems"
     },
     {
-     "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
-     "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+     "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+     "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
-     "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
+     "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
      "source": "Space.com",
-     "zh": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more"
+     "zh": "Jupiter and the moon will look spectacular together before dawn Nov. 30"
     },
     {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -1729,6 +1737,22 @@
    "total": 18,
    "items": [
     {
+     "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+     "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
+     "pubDate": "Sun, 29 Nov 2026 18:40:00 +0000",
+     "summary": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
+     "source": "WIRED",
+     "zh": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)"
+    },
+    {
+     "title": "Trump-backed crypto token takes another dive",
+     "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+     "pubDate": "Sun, 29 Nov 2026 18:38:49 +0000",
+     "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+     "source": "TechCrunch",
+     "zh": "Trump-backed crypto token takes another dive"
+    },
+    {
      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
      "pubDate": "Sun, 29 Nov 2026 18:23:27 +0000",
@@ -1764,7 +1788,7 @@
      "title": "Microplastics in Household Dust",
      "link": "https://idw-online.de/en/news881452",
      "pubDate": "Sun, 29 Nov 2026 17:48:42 +0000",
-     "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 20 # Comments: 4",
+     "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 35 # Comments: 18",
      "source": "Hacker News",
      "zh": "Microplastics in Household Dust"
     },
@@ -1780,7 +1804,7 @@
      "title": "Nearly 2B credentials exposed in a publicly accessible database",
      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
      "pubDate": "Sun, 29 Nov 2026 17:26:09 +0000",
-     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 19 # Comments: 8",
+     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 34 # Comments: 14",
      "source": "Hacker News",
      "zh": "Nearly 2B credentials exposed in a publicly accessible database"
     },
@@ -1788,7 +1812,7 @@
      "title": "Building an Unpopular World",
      "link": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
      "pubDate": "Sun, 29 Nov 2026 17:19:13 +0000",
-     "summary": "Article URL: https://www.writingruxandrabio.com/p/building-an-unpopular-world Comments URL: https://news.ycombinator.com/item?id=50689977 Points: 16 # Comments: 11",
+     "summary": "Article URL: https://www.writingruxandrabio.com/p/building-an-unpopular-world Comments URL: https://news.ycombinator.com/item?id=50689977 Points: 25 # Comments: 18",
      "source": "Hacker News",
      "zh": "Building an Unpopular World"
     },
@@ -1796,7 +1820,7 @@
      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
      "link": "https://arxiv.org/abs/2611.27425",
      "pubDate": "Sun, 29 Nov 2026 17:12:02 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 83 # Comments: 26",
+     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 92 # Comments: 32",
      "source": "Hacker News",
      "zh": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming"
     },
@@ -1804,7 +1828,7 @@
      "title": "If you want failover to work well, use it often",
      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
      "pubDate": "Sun, 29 Nov 2026 17:02:54 +0000",
-     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 52 # Comments: 12",
+     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 70 # Comments: 13",
      "source": "Hacker News",
      "zh": "If you want failover to work well, use it often"
     },
@@ -1937,14 +1961,6 @@
      "zh": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off"
     },
     {
-     "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-     "link": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/",
-     "pubDate": "Sun, 29 Nov 2026 13:10:28 +0000",
-     "summary": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
-     "source": "WIRED",
-     "zh": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys"
-    },
-    {
      "title": "天文学家在月球表面下发现巨大隧道证据",
      "link": "https://www.solidot.org/story?sid=86022",
      "pubDate": "Sun, 29 Nov 2026 20:44:08 +0800",
@@ -1959,14 +1975,6 @@
      "summary": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs &nbsp; &mdash;&nbsp; Artificial intelligence is helping to drill wells faster and replacing workers in s",
      "source": "Techmeme",
      "zh": "The oil and gas industry&apos;s AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)"
-    },
-    {
-     "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
-     "link": "https://www.solidot.org/story?sid=86021",
-     "pubDate": "Sun, 29 Nov 2026 20:00:22 +0800",
-     "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 ",
-     "source": "Solidot",
-     "zh": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持"
     }
    ]
   },
@@ -1976,6 +1984,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to change the default browser on your Mac and stop any reverts",
+     "link": "https://www.engadget.com/2326408/how-to-change-default-browser-mac-stop-reverts/",
+     "pubDate": "Sun, 29 Nov 2026 18:30:00 +0000",
+     "summary": "If your chosen browser isn't sticking, here are a few things you can try.",
+     "source": "Engadget",
+     "zh": "How to change the default browser on your Mac and stop any reverts"
+    },
     {
      "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
      "link": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/",
@@ -2023,14 +2039,6 @@
      "summary": "Learn how to download Snapchat Memories, save future Snaps to your phone and back up photos and videos before you exceed Snapchat's 5GB storage limit.",
      "source": "Engadget",
      "zh": "You can save and store your Snapchat memories for free – here's how"
-    },
-    {
-     "title": "Why your desktop PC keeps waking up by itself (and how to make it stop)",
-     "link": "https://www.engadget.com/2326115/desktop-pc-keeps-waking-up-how-to-stop/",
-     "pubDate": "Sun, 29 Nov 2026 17:15:00 +0000",
-     "summary": "Random PC wakeups are annoying, but they usually have a clear cause. Windows can help you identify what needs to change.",
-     "source": "Engadget",
-     "zh": "Why your desktop PC keeps waking up by itself (and how to make it stop)"
     },
     {
      "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
@@ -2225,12 +2233,36 @@
    "total": 13,
    "items": [
     {
+     "title": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+     "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+     "pubDate": "Sun, 29 Nov 2026 18:46:46 GMT",
+     "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+     "source": "CNBC",
+     "zh": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
+    },
+    {
+     "title": "多维发力更好吸引外资来华投资创新",
+     "link": "http://finance.eastmoney.com/news/1352,202611303942550624.html",
+     "pubDate": "Mon, 30 Nov 2026 02:24:00 +0800",
+     "summary": "外资对华投资正呈现清晰的结构性新变化。商务部新闻发言人近日表示，高技术产业吸收外资持续增长、占比稳步提升，体现了外国投资者更加看重中国创新生态、产业链优势和长期发展机遇。随着中国新质生产力的不断发展， 到中国创新、去中国研发 已成为外资企业投资中国的新趋势。 商务部日前披露的前10个月外资运行数据显示，从行业上看， 高技术产业实际使用外资同比增长31.3%，占全国实际使用外资的41.7% 。这为市场观察外资在华布局偏好提供了新视角。中国丰富的应用场景、完整的制造业体系和快速成长的AI产业生态，正吸引越来越多的外资加码本土研发、技术共创，部分本土科创企业也得以依托联合创新，加速推动自研技术走向全",
+     "source": "东方财富股票",
+     "zh": "多维发力更好吸引外资来华投资创新"
+    },
+    {
      "title": "Newsletter platforms face growth test as AI, competition intensify",
      "link": "https://seekingalpha.com/news/4677143-newsletter-platforms-face-growth-test-as-ai-competition-intensify?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 13:15:55 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Newsletter platforms face growth test as AI, competition intensify"
+    },
+    {
+     "title": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举",
+     "link": "http://finance.eastmoney.com/news/11790,202611303942556959.html",
+     "pubDate": "Mon, 30 Nov 2026 02:04:17 +0800",
+     "summary": "厄瓜多尔29日提前举行原定于明年初的地方选举，选举将产生23名省长、222名市长及地方各级议会议员等，本次选举还将选出7名厄公民参与和社会监督委员会成员。选举结果将于当天投票结束后陆续公布。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举"
     },
     {
      "title": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools",
@@ -2329,22 +2361,6 @@
      "zh": "White House signals tighter chip controls as Nvidia faces congressional scrutiny"
     },
     {
-     "title": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实",
-     "link": "http://finance.eastmoney.com/news/1354,202611303942541950.html",
-     "pubDate": "Mon, 30 Nov 2026 01:08:53 +0800",
-     "summary": "SpaceX 回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实"
-    },
-    {
-     "title": "内塔尼亚胡与埃森科特面谈后，“双方将不再举行进一步会晤”",
-     "link": "http://global.eastmoney.com/news/11798,202611303942549965.html",
-     "pubDate": "Mon, 30 Nov 2026 01:08:47 +0800",
-     "summary": "据央视新闻报道，当地时间11月29日，以色列看守政府总理内塔尼亚胡与获以总统授权组阁的正直党领导人埃森科特在特拉维夫举行会面。会后，内塔尼亚胡领导的利库德集团和正直党发表联合声明称，此次会谈以安全简报开场，随后转入关于组建跨阵营大联合政府的讨论。 会谈在务实氛围中进行，双方均努力弥合彼此间存在的巨大分歧。 声明未再披露其他内容。 有消息称，埃森科特在会谈中向内塔尼亚胡表示，他目前更专注于同反对派阵营内的政治伙伴合作，他欢迎内塔尼亚胡领导的利库德集团在新政府正式成立后再加入。 他还表示，双方将不再举行进一步会晤。 另据新华社援引以色列媒体29日报道，内塔尼亚胡与艾森科特就组建“民族团结政府”举行",
-     "source": "东方财富股票",
-     "zh": "内塔尼亚胡与埃森科特面谈后，“双方将不再举行进一步会晤”"
-    },
-    {
      "title": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook",
      "link": "https://seekingalpha.com/news/4677137-opec-delays-capacity-review-as-oil-quota-dispute-clouds-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 12:01:38 -0500",
@@ -2409,14 +2425,6 @@
      "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
     },
     {
-     "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-     "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-     "pubDate": "Sun, 29 Nov 2026 14:28:45 GMT",
-     "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
-     "source": "CNBC",
-     "zh": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports"
-    },
-    {
      "title": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张",
      "link": "http://www.eeo.com.cn/2026/1129/1107733.shtml",
      "pubDate": "Sun, 29 Nov 2026 22:26:12 +0800",
@@ -2433,22 +2441,6 @@
      "zh": "A stock-market bottom could be forming — but the Fed remains a wild card"
     },
     {
-     "title": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942510231.html",
-     "pubDate": "Sun, 29 Nov 2026 21:18:56 +0800",
-     "summary": "近日， 弘信电子 （300657.SZ）公告称，控股子公司无锡燧弘华创科技有限公司与Z公司签署《算力技术服务协议》，合同含税总金额为7.45亿元，无锡燧弘将向Z公司提供算力技术服务。 值得注意的是，客户Z公司经营主要涉及具身智能及 物理AI ， 近几年A股上市公司频繁签下的算力大单中，明确指向具身智能及 物理AI 领域客户的并不多见。 本周举行的2026 物理AI 产业峰会上，财联社记者获悉，AI基础设施及智算云服务商九章云极与深圳市龙华区工业和信息化局、北京清程智汇有限公司、 怡亚通 （002183.SZ）签署物理AI工厂项目战略合作协议，目标打造物理AI一体化项目；另分别与 佳都科技 （6",
-     "source": "东方财富资讯",
-     "zh": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？"
-    },
-    {
-     "title": "美联储加息大消息！重大节点即将来袭！",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942507828.html",
-     "pubDate": "Sun, 29 Nov 2026 21:08:21 +0800",
-     "summary": "上周，AI相关个股剧烈波动，牵动着全球投资者情绪。进入本周，市场焦点转向美国月度就业报告，以及该数据对美联储加息路径的潜在影响。 北京时间周五（12月4日）晚间，美国将公布11月非农就业报告。这份报告将是美联储12月8日至9日政策会议前最受关注的经济数据。若数据显示经济日益过热，可能促使美联储更偏鹰派，从而给本已受挫的股市再添压力。 非农数据成关键变量 Wealth Enhancement高级投资策略师Ayako Yoshioka表示，强劲的增长背景只会给美联储另一个更有信心加息的理由。“因此，对股市而言，这是一把双刃剑。” 根据LSEG的调查，经济学家预计，美国11月非农就业人数将增加9万，",
-     "source": "东方财富资讯",
-     "zh": "美联储加息大消息！重大节点即将来袭！"
-    },
-    {
      "title": "Netflix&apos;s gaming strategy is maturing. Will it pay off?",
      "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
      "pubDate": "Sun, 29 Nov 2026 13:00:01 GMT",
@@ -2463,6 +2455,22 @@
      "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
      "source": "Financial Times",
      "zh": "Europe needs to learn to choose greed over fear"
+    },
+    {
+     "title": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连",
+     "link": "https://wallstreetcn.com/articles/3786940",
+     "pubDate": "Sun, 29 Nov 2026 20:38:21 +0800",
+     "summary": "德国软件巨头SAP证实遭遇网络安全事件，黑客利用窃取的员工凭证入侵其GitHub开发环境，复制并篡改源代码。SAP在其企业资料中称，全球最大的100家企业中有99家运行其软件，此次事件波及范围之广引发高度关注。 SAP在上周五（11月27日）发给BleepingComputer的声明中表示， “根据我们迄今为止的调查，我们未发现客户业务数据遭到未经授权访问的证据” ，并称公司已检测到可疑活动，并采取紧急措施保护客户。但SAP发言人拒绝透露哪些系统受到波及，也未说明从其GitHub代码库拉取代码的客户是否需要采取任何行动。 据德国《明镜》周刊（Der Spiegel）援引内部备忘录及公司内部人士",
+     "source": "华尔街见闻",
+     "zh": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连"
+    },
+    {
+     "title": "Democrats to target tax loophole beloved by US tech billionaires",
+     "link": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+     "pubDate": "Sun, 29 Nov 2026 12:01:40 GMT",
+     "summary": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
+     "source": "Financial Times",
+     "zh": "Democrats to target tax loophole beloved by US tech billionaires"
     }
    ]
   },

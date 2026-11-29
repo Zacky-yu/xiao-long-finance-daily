@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 19:31:54",
+ "generated_at": "2026/11/29 19:51:46",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,6 +1738,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
+     "link": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+     "pubDate": "Sun, 29 Nov 2026 11:30:00 +0000",
+     "summary": "Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.",
+     "source": "WIRED",
+     "zh": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of"
+    },
+    {
      "title": "短剧到底有没有冲击游戏行业？",
      "link": "https://www.huxiu.com/article/4909324.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 19:22:48 +0800",
@@ -1818,6 +1826,14 @@ window.INDUSTRY_DATA = {
      "zh": "NixOS 26.11 系统发布：搭载 GNOME 51、KDE Plasma 6.8"
     },
     {
+     "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+     "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "pubDate": "Sun, 29 Nov 2026 10:46:31 +0000",
+     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
+    },
+    {
      "title": "泡沫将破？融资是救心丸or毒药？",
      "link": "https://www.huxiu.com/article/4909311.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 18:42:39 +0800",
@@ -1866,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "The 7 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off"
     },
     {
-     "title": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)",
-     "link": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026/",
-     "pubDate": "Sun, 29 Nov 2026 10:00:00 +0000",
-     "summary": "A Nespresso under $100, $250 off a slim De’Longhi, and more deals on machines we’d make room for on our own counters.",
-     "source": "WIRED",
-     "zh": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)"
-    },
-    {
      "title": "育碧确认《雷曼：传奇再叙》需首日补丁，安装后可离线游玩",
      "link": "https://www.ithome.com/1/034/179.htm",
      "pubDate": "Sun, 29 Nov 2026 09:55:19 GMT",
@@ -1909,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
      "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
      "pubDate": "Sun, 29 Nov 2026 08:41:43 +0000",
-     "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 98 # Comments: 45",
+     "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 112 # Comments: 64",
      "source": "Hacker News",
      "zh": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail"
     },
@@ -1917,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Get a Cable Modem Go to Jail (1999)",
      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
      "pubDate": "Sun, 29 Nov 2026 08:37:49 +0000",
-     "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 22 # Comments: 3",
+     "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 26 # Comments: 4",
      "source": "Hacker News",
      "zh": "Get a Cable Modem Go to Jail (1999)"
     },
@@ -1968,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们做中东饰品，沙特 TikTok 直播刚起量，3 个人盯红人对接和直播排期。上个月谈了 11 个本地红人，实际开播只成了 4 场，两场因为红人临时改时间跟我们的上新节奏撞了，一场话术没对齐，转化只有 0.6%。现在斋月后的排期表已经排到月底，人手明显不够，每场直播前的脚本确认和货盘核对都要拖两天。试过提前两周锁档期、也试过用固定话术模板，还是卡在红人配合度和我们自己的审核节奏上。这种情况是该先砍红人数量保执行，还是先加人？",
      "source": "白鲸出海",
      "zh": "沙特 TikTok 直播红人合作排期总对不上，该压红人数量还是加人手？"
-    },
-    {
-     "title": "At Russia&apos;s AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people&apos;s lives\", but labor shortages and war undercut Russia&apos;s AI aims (Ivan Nechepurenko/New York Times)",
-     "link": "https://www.techmeme.com/261129/p7#a261129p7",
-     "pubDate": "Sun, 29 Nov 2026 02:00:01 -0500",
-     "summary": "Ivan Nechepurenko / New York Times : At Russia's AI Journey conference, Putin pushed for AI in &ldquo;all spheres of the economy and people's lives&rdquo;, but labor shortages and war undercut Russia's AI aims &nbsp; &mdash;&nbsp; Russian officials see artificial intelligence as a way to solve the c",
-     "source": "Techmeme",
-     "zh": "At Russia&apos;s AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people&apos;s lives\", but labor shortages and war undercut Russia&apos;s AI aims (Ivan Nechepurenko/New York Times)"
     }
    ]
   },
@@ -1985,6 +1985,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Black Friday drops eufy’s C28 robot vacuum by 53%",
+     "link": "https://www.androidauthority.com/eufy-c28-robot-vacuum-deal-3740959/",
+     "pubDate": "Sun, 29 Nov 2026 11:35:45 +0000",
+     "summary": "Save $420 on eufy's robot vacuum and mop with a self-cleaning roller mop and anti-tangle brushes for pet hair.",
+     "source": "Android Authority",
+     "zh": "Black Friday drops eufy’s C28 robot vacuum by 53%"
+    },
+    {
+     "title": "XGIMI’s book-sized Elfin Flip Plus projector falls to $293",
+     "link": "https://www.androidauthority.com/xgimi-elfin-flip-plus-deal-3740620/",
+     "pubDate": "Sun, 29 Nov 2026 11:35:08 +0000",
+     "summary": "XGIMI's compact Elfin Flip Plus is $86 off on Amazon, with Google TV, 500 ISO lumens, and a flip-up stand.",
+     "source": "Android Authority",
+     "zh": "XGIMI’s book-sized Elfin Flip Plus projector falls to $293"
+    },
     {
      "title": "These are the best new emulators for Android in 2026",
      "link": "https://www.androidauthority.com/best-new-emulators-for-android-in-2026-3738319/",
@@ -2208,22 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Nebula P1 drops to $549, its lowest price yet, with two wireless speakers you can place around the room.",
      "source": "Android Authority",
      "zh": "Nebula P1 projector with detachable speakers gets $250 markdown"
-    },
-    {
-     "title": "Lenovo’s Idea Tab Pro Gen 2 bundle gets a $200 discount",
-     "link": "https://www.androidauthority.com/lenovo-idea-tab-pro-gen-2-deal-black-friday-3741043/",
-     "pubDate": "Sat, 28 Nov 2026 13:04:37 +0000",
-     "summary": "Lenovo's 13-inch Idea Tab Pro Gen 2 with a pen and folio case included is down to $369.99, which is 35% off.",
-     "source": "Android Authority",
-     "zh": "Lenovo’s Idea Tab Pro Gen 2 bundle gets a $200 discount"
-    },
-    {
-     "title": "Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better",
-     "link": "https://9to5google.com/2026/11/28/narwal-freo-20-robot-vacuum-review/",
-     "pubDate": "Sat, 28 Nov 2026 13:00:00 +0000",
-     "summary": "Robot vacuums and mops have come a long way from that old Roomba you’ve been using, and having tested a lot of different options, the Narwal Freo 20 lands the title of my favorite options this year thanks to its thoughtful design, excellent performance, and solid value – and Black Friday makes it an",
-     "source": "9to5Google",
-     "zh": "Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better"
     }
    ]
   },
@@ -2233,6 +2233,38 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Go long the Mona Lisa and more bold AI predictions from Situational Awareness",
+     "link": "https://seekingalpha.com/news/4677130-go-long-the-mona-lisa-and-more-bold-ai-predictions-from-situational-awareness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 06:44:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Go long the Mona Lisa and more bold AI predictions from Situational Awareness"
+    },
+    {
+     "title": "美媒爆料：伊朗打击美国 “星链”有功？",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942501814.html",
+     "pubDate": "Sun, 29 Nov 2026 19:38:15 +0800",
+     "summary": "美国《华盛顿邮报》28日爆料，美国和以色列2月底对伊朗实施军事打击后，伊朗曾利用美国太空探索技术公司（ SpaceX ）旗下卫星 通信 系统 “星链” 对美军基地实施打击。报道称， SpaceX 首席执行官马斯克得知此事后大怒，该公司随即紧急采取“堵漏”措施，包括增设用户身份核验要求、取消 “星链” 终端间接分销模式等。 分析人士指出，“星链”卫星系统在美国对外武力干预中发挥重要作用，美国政府想借它来窥探伊朗，不愿彻底封堵漏洞，就难以杜绝伊朗反过来用它来“拿捏”美军的可能性。 11月11日，在位于德黑兰的伊朗国家航空航天公园展厅，人们参观被击落的美国和以色列装备。新华社记者沙达提摄伊朗用“星链",
+     "source": "东方财富股票",
+     "zh": "美媒爆料：伊朗打击美国 “星链”有功？"
+    },
+    {
+     "title": "11月29日晚间沪深上市公司重大事项公告最新快递",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942501211.html",
+     "pubDate": "Sun, 29 Nov 2026 19:32:23 +0800",
+     "summary": "沪深两市多家上市公司11月29日晚间发布公司公告，以下为重要公告汇总。 【品大事】 光弘科技 ：正积极评估在区内新设生产场地的可行性 有投资者在互动平台向 光弘科技 (300735)提问：据了解， 光弘科技 拟在广东惠州新添一个生产基地，未来可专门用于算力相关产品的生产，公司是否正在筹备这一事项，未来算力业务的增量是否巨大？对此，光弘科技11月29日回复，随着算力时代硬件需求的不断提升，尤其是国产算力产业链的发展，公司正大力推动算力相关业务的产能建设。公司已在惠州大亚湾和深圳坪山为相关业务预留了较大的空间，但可以预见，随着客户产品品类和订单量的增加，未来两到三年内，公司仍需更大的场地方可满足客",
+     "source": "东方财富股票",
+     "zh": "11月29日晚间沪深上市公司重大事项公告最新快递"
+    },
+    {
+     "title": "东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪",
+     "link": "http://finance.eastmoney.com/news/1350,202611293942497484.html",
+     "pubDate": "Sun, 29 Nov 2026 19:19:08 +0800",
+     "summary": "11月29日，记者从酒泉卫星发射中心了解到，目前东风着陆场 各项准备工作已经就绪 ，将于近日迎接张志远、黎家盈、穆罕默德·齐尚·阿里3名航天员乘神舟二十三号载人飞船返回。 这将是东风着陆场 首次迎回外籍航天员 。 “这次搜救处置工作主要是在暗夜低温条件下开展，需重点做好现场的照明保暖工作。”酒泉卫星发射中心毛永军介绍，着陆现场将采用“空地结合、一体照明”的保障方案，统筹优化点位布局与光源配置，整体照明亮度充足、视野清晰，能够保证暗夜环境下连贯作业。 11月底，东风着陆场所在地区气温较低。为确保任务顺利实施，着陆场精心组建空中分队、地面分队，两支分队均具备执行搜救任务的专业能力。 另外还组建了空",
+     "source": "东方财富股票",
+     "zh": "东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪"
+    },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
      "link": "https://wallstreetcn.com/articles/3782813",
@@ -2248,6 +2280,30 @@ window.INDUSTRY_DATA = {
      "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄仁勋与英伟达。 黄仁勋将出席参议院银行委员会听证，围绕“保护美国AI优势：监督出口管制”作证，此前先接受众议院闭门问询； 同周英伟达GTC华盛顿AI大会、亚马逊AWS re:Invent大会、硅谷人形机器人峰会同启，GTC主题演讲改由Ian",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会"
+    },
+    {
+     "title": "优必选发布全新一代人形机器人Walker S3",
+     "link": "http://finance.eastmoney.com/news/11362,202611293942501788.html",
+     "pubDate": "Sun, 29 Nov 2026 18:56:03 +0800",
+     "summary": "11月29日， 优必选 发布全新一代人形 机器人 Walker S3。据介绍，该产品搭载纯视觉空间智能方案，端侧芯片算力达到 2070 TOPS ，较上一代提升5-6倍，面对全新作业任务的适配效率提升50%以上。 Walker S3身高1.74米，整机重量59.3公斤，拥有51个自由度，单次作业最长可达8小时，支持不断电换电。为更快实现规模化量产交付，Walker S3进一步简化整机结构， 关键零部件全链条国产化率超93% ，总装复杂度降低40%。 （文章来源：时代财经）",
+     "source": "东方财富股票",
+     "zh": "优必选发布全新一代人形机器人Walker S3"
+    },
+    {
+     "title": "韩国金融业拟启动10.76万亿韩元股市稳定基金",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942492457.html",
+     "pubDate": "Sun, 29 Nov 2026 18:53:13 +0800",
+     "summary": "据报道，韩国金融业已就缴纳此前承诺的10.76万亿韩元股市稳定基金（证券市场稳定基金）出资款达成共识，并正加快基金启动准备工作。韩国股市稳定基金出资机构的投资管理委员会29日在首尔召开会议，决定对原定10.76万亿韩元的出资承诺启动资本催缴（Capital Call），要求相关机构实际缴纳资金。会议还讨论了调整基金启动条件。该基金此前在2020年新冠疫情期间制定的投资指引规定，韩国 综合 股价指数（KOSPI）跌破1500点时启动。由于目前KOSPI指数水平较当时明显提高，启动门槛也需要相应上调，具体调整方案尚未公开。 报道还称，韩国五大金融集团正在考虑将原有出资承诺额最多提高至两倍，使基金规",
+     "source": "东方财富股票",
+     "zh": "韩国金融业拟启动10.76万亿韩元股市稳定基金"
+    },
+    {
+     "title": "周末，利好来了！暗盘集体拉升！",
+     "link": "http://finance.eastmoney.com/news/11215,202611293942501374.html",
+     "pubDate": "Sun, 29 Nov 2026 18:51:17 +0800",
+     "summary": "大家好，明日即将开市，来看几则好消息。 增量资金即将进场 11月22日，经中国证监会批准，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例 由100%调低至80% ，相关规则调整自2026年11月30日起施行。 有分析认为，降低新增资金开仓成本，盘活融资合约存量资金，此次降低融资保证金比例理论上可带来增量资金 近4000亿元 。 今年1月，沪深北交易所根据当时的市场形势，将融资保证金比例由80%调高至100%，对于缓解杠杆风险顺周期累积、促进投资者理性交易起到了积极作用。对于本次调整前尚未了结的融资合约，证券公司可以按照修改后的规定计算投资者的保证金可用余额，进一步",
+     "source": "东方财富股票",
+     "zh": "周末，利好来了！暗盘集体拉升！"
     },
     {
      "title": "野村下调英伟达Rubin今年出货预期19%，SpaceX撑起明年增长",
@@ -2416,62 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
-    },
-    {
-     "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
-     "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 13:27:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
-    },
-    {
-     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
-     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-     "source": "MarketWatch",
-     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
-    },
-    {
-     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
-     "summary": "“Retirement is a financial status, not an age.”",
-     "source": "MarketWatch",
-     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
-    },
-    {
-     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
-     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
-    },
-    {
-     "title": "Real estate stocks jump amid broader market optimism",
-     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Real estate stocks jump amid broader market optimism"
-    },
-    {
-     "title": "The Russian billionaire with a secret stake in Tether",
-     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
-     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-     "source": "Financial Times",
-     "zh": "The Russian billionaire with a secret stake in Tether"
-    },
-    {
-     "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-     "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 16:00:00 GMT",
-     "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-     "source": "MarketWatch",
-     "zh": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance"
     }
    ]
   },

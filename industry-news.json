@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/30 03:31:55",
+ "generated_at": "2026/11/30 03:52:05",
  "recent_days": 7,
  "industries": [
   {
@@ -441,30 +441,6 @@
      "zh": "Siemens Adds SoC Verification and Software Debug with Two Planned Deals"
     },
     {
-     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
-     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
-     "source": "Semiconductor Today",
-     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
-    },
-    {
-     "title": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/californiadreams-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 14:02:14 GMT",
-     "summary": "California DREAMS (Defense Ready Electronics and Microdevices Superhub) and the California Pacific Northwest AI Hardware Hub are consolidating their organizations into a single, expanded superhub that will provide startups, defense contractors, commercial companies, innovators, and government partne",
-     "source": "Semiconductor Today",
-     "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
-    },
-    {
-     "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
-     "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
-     "summary": "Avicena Tech Corp of Sunnyvale, CA, USA, which is developing micro-LED-based optical interconnects, has raised over $100m in Series C funding to accelerate commercialization of its LightBundle platform for AI infrastructure. The round included new and existing investors InterVest, Tiger Global, Cerb",
-     "source": "Semiconductor Today",
-     "zh": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects"
-    },
-    {
      "title": "Blog Review: Nov. 25",
      "link": "https://semiengineering.com/blog-review-nov-25-3/",
      "pubDate": "Wed, 25 Nov 2026 08:01:39 +0000",
@@ -481,20 +457,36 @@
      "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
     },
     {
-     "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, is expanding its GaN laser product roadmap into surface-emitting lasers, adding a potential new product platform that complements its established edge-emitting laser bu",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass expands GaN laser product roadmap to surface-emitting lasers"
+     "title": "Why AI Struggles To Reuse Chip Designs",
+     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
+     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Why AI Struggles To Reuse Chip Designs"
     },
     {
-     "title": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aoi-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 13:27:04 GMT",
-     "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
-     "source": "Semiconductor Today",
-     "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
+     "title": "AI Vs. High-Level Synthesis",
+     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
+     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Vs. High-Level Synthesis"
+    },
+    {
+     "title": "AI Can Read The Code, But Can It Understand The Chip?",
+     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
+     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
+    },
+    {
+     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
+     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
+     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
+     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1329,12 +1321,12 @@
      "zh": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems"
     },
     {
-     "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
-     "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+     "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+     "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
-     "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
+     "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
      "source": "Space.com",
-     "zh": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more"
+     "zh": "Jupiter and the moon will look spectacular together before dawn Nov. 30"
     },
     {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -1737,12 +1729,28 @@
    "total": 18,
    "items": [
     {
-     "title": "Internal OpenAI doc: ~15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users&apos; emotions (Kashmir Hill/New York Times)",
+     "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+     "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+     "pubDate": "Sun, 29 Nov 2026 19:46:59 +0000",
+     "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+     "source": "TechCrunch",
+     "zh": "SpaceX denies that Starlink was used by Iranian military against U.S."
+    },
+    {
+     "title": "A look at curbs on smart glasses like Meta&apos;s, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)",
+     "link": "https://www.techmeme.com/261129/p13#a261129p13",
+     "pubDate": "Sun, 29 Nov 2026 14:30:02 -0500",
+     "summary": "Matt Burgess / Wired : A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans &nbsp; &mdash;&nbsp; Don't want some creep filming you with smart glasses?&nbsp; You're not alone.&nbsp; From the US to",
+     "source": "Techmeme",
+     "zh": "A look at curbs on smart glasses like Meta&apos;s, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)"
+    },
+    {
+     "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
      "link": "https://www.techmeme.com/261129/p12#a261129p12",
      "pubDate": "Sun, 29 Nov 2026 13:50:01 -0500",
-     "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users' emotions &nbsp; &mdash;&nbsp; Kyle wanted to meet the woman he could spend the rest of his life with.&nbsp; He thought",
+     "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern &ldquo;interpersonal challenges&rdquo;, and relationship advice can inflame user emotions &nbsp; &mdash;&nbsp; Kyle wanted to meet the woman he could spend the rest of his life with.&nb",
      "source": "Techmeme",
-     "zh": "Internal OpenAI doc: ~15% of ChatGPT chats are about life advice, nearly half on interpersonal issues, and its relationship advice can inflame users&apos; emotions (Kashmir Hill/New York Times)"
+     "zh": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)"
     },
     {
      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
@@ -1764,7 +1772,7 @@
      "title": "A curated selection of Arc-inspired browsers",
      "link": "https://arclikes.com",
      "pubDate": "Sun, 29 Nov 2026 18:35:45 +0000",
-     "summary": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 9 # Comments: 1",
      "source": "Hacker News",
      "zh": "A curated selection of Arc-inspired browsers"
     },
@@ -1780,7 +1788,7 @@
      "title": "Why I can't sell you a €1 email inbox",
      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
      "pubDate": "Sun, 29 Nov 2026 18:35:02 +0000",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 68 # Comments: 7",
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 117 # Comments: 34",
      "source": "Hacker News",
      "zh": "Why I can't sell you a €1 email inbox"
     },
@@ -1788,7 +1796,7 @@
      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
      "pubDate": "Sun, 29 Nov 2026 18:28:11 +0000",
-     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 20 # Comments: 1",
      "source": "Hacker News",
      "zh": "Four federal cases trace $974M in Nvidia chips and servers to China"
     },
@@ -1820,7 +1828,7 @@
      "title": "Have You Tried Using Your Agent?",
      "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
      "pubDate": "Sun, 29 Nov 2026 18:04:50 +0000",
-     "summary": "Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/ Comments URL: https://news.ycombinator.com/item?id=50690417 Points: 5 # Comments: 1",
+     "summary": "Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/ Comments URL: https://news.ycombinator.com/item?id=50690417 Points: 9 # Comments: 2",
      "source": "Hacker News",
      "zh": "Have You Tried Using Your Agent?"
     },
@@ -1828,7 +1836,7 @@
      "title": "Underrated reasons to be thankful VI",
      "link": "https://dynomight.net/thanks-6/",
      "pubDate": "Sun, 29 Nov 2026 18:03:47 +0000",
-     "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 7 # Comments: 0",
      "source": "Hacker News",
      "zh": "Underrated reasons to be thankful VI"
     },
@@ -1905,14 +1913,6 @@
      "zh": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实"
     },
     {
-     "title": "The best gadgets to gift the readers in your life this holiday season",
-     "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-     "pubDate": "Sun, 29 Nov 2026 15:04:15 +0000",
-     "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
-     "source": "TechCrunch",
-     "zh": "The best gadgets to gift the readers in your life this holiday season"
-    },
-    {
      "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
      "link": "https://www.ithome.com/1/034/243.htm",
      "pubDate": "Sun, 29 Nov 2026 15:03:27 GMT",
@@ -1967,14 +1967,6 @@
      "summary": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
      "source": "WIRED",
      "zh": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off"
-    },
-    {
-     "title": "天文学家在月球表面下发现巨大隧道证据",
-     "link": "https://www.solidot.org/story?sid=86022",
-     "pubDate": "Sun, 29 Nov 2026 20:44:08 +0800",
-     "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；",
-     "source": "Solidot",
-     "zh": "天文学家在月球表面下发现巨大隧道证据"
     }
    ]
   },
@@ -1984,6 +1976,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Why you probably shouldn't use your old Apple AirPort Express",
+     "link": "https://www.engadget.com/2326550/why-shouldnt-use-apple-airport-express/",
+     "pubDate": "Sun, 29 Nov 2026 19:30:00 +0000",
+     "summary": "It's been almost a decade since Apple last sold one of these things.",
+     "source": "Engadget",
+     "zh": "Why you probably shouldn't use your old Apple AirPort Express"
+    },
+    {
+     "title": "Starlink was reportedly used in Iran's drone attacks against the US",
+     "link": "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/",
+     "pubDate": "Sun, 29 Nov 2026 19:24:12 +0000",
+     "summary": "A report reveals two new instances of unauthorized Starlink usage for wartime purposes.",
+     "source": "Engadget",
+     "zh": "Starlink was reportedly used in Iran's drone attacks against the US"
+    },
+    {
+     "title": "Your Apple TV 4K may be making your movies look worse, but this setting helps",
+     "link": "https://www.engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix/",
+     "pubDate": "Sun, 29 Nov 2026 19:15:00 +0000",
+     "summary": "If movies just don't look right on your Apple TV 4K, don't worry; you're not imagining it. The streaming box's default settings aren't ideal for movies.",
+     "source": "Engadget",
+     "zh": "Your Apple TV 4K may be making your movies look worse, but this setting helps"
+    },
     {
      "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
      "link": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent/",
@@ -2009,36 +2025,12 @@
      "zh": "How to change the default browser on your Mac and stop any reverts"
     },
     {
-     "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
-     "link": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/",
-     "pubDate": "Sun, 29 Nov 2026 18:15:00 +0000",
-     "summary": "A problematic graphics card doesn't necessarily mean you have to rush out and buy a replacement, as some issues are reasonably easy and cheap to fix.",
-     "source": "Engadget",
-     "zh": "When is it worth investing in a graphics card repair vs. buying a new one?"
-    },
-    {
      "title": "What was the best phone of 2026? Vote for your favorites",
      "link": "https://www.gsmarena.com/what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635.php",
      "pubDate": "Sun, 29 Nov 2026 19:02:02 +0100",
      "summary": "We handed out the GSMArena End-of-Year Awards – we selected the best phones in multiple categories based on our experiences while reviewing them and our expert panel of judges decided on the winners. Now it’s your turn – which phones do you think were the standouts this year? We picked out the most ",
      "source": "GSMArena",
      "zh": "What was the best phone of 2026? Vote for your favorites"
-    },
-    {
-     "title": "Which Amazon Kindle models are good for reading manga and comics?",
-     "link": "https://www.engadget.com/2326387/amazon-kindle-models-good-for-reading-magna-comics/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:00 +0000",
-     "summary": "The rise of color E Ink screens has made reading comics on a Kindle better than ever.",
-     "source": "Engadget",
-     "zh": "Which Amazon Kindle models are good for reading manga and comics?"
-    },
-    {
-     "title": "How to tell if a USB-C port is damaged",
-     "link": "https://www.engadget.com/2326375/how-to-tell-usb-c-port-damaged/",
-     "pubDate": "Sun, 29 Nov 2026 17:45:00 +0000",
-     "summary": "Learn how to tell if your USB-C port is damaged, spot common warning signs and rule out cables and debris as the cause of charging and connection issues.",
-     "source": "Engadget",
-     "zh": "How to tell if a USB-C port is damaged"
     },
     {
      "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
@@ -2233,12 +2225,52 @@
    "total": 13,
    "items": [
     {
+     "title": "‘Hunger Games’ leads Thanksgiving box office as holiday ticket sales fall 25%",
+     "link": "https://seekingalpha.com/news/4677145-hunger-games-leads-thanksgiving-box-office-as-holiday-ticket-sales-fall-25-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 14:39:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "‘Hunger Games’ leads Thanksgiving box office as holiday ticket sales fall 25%"
+    },
+    {
+     "title": "因机上有未建交国家机组人员 一架飞往以色列的客机被迫返航",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942557593.html",
+     "pubDate": "Mon, 30 Nov 2026 03:24:29 +0800",
+     "summary": "当地时间11月29日晚，一架从阿塞拜疆起飞前往以色列本-古里安国际 机场 的客机被迫折返，原因是机上有一名突尼斯籍的机组人员。 以色列交通部当晚收到消息，得知该航班上有一名持有突尼斯护照的机组人员，而突尼斯与以色列没有建立外交关系。涉事客机随后被迫返航。 9月30日，迪拜航空FZ1073航班从阿联酋迪拜飞往以色列特拉维夫途中，阿曼籍副驾驶哈马姆·哈马米涉嫌在驾驶舱内用利器对机长行凶，随后被其他机组人员和乘客制服。根据相关协议，只有来自与以色列建交国家的飞行员才能获准执飞在以色列降落的航班。哈马米是一名阿曼公民，而阿曼与以色列没有建立外交关系，因此他原本不应得到执飞该航线的资格。 （文章来源：央",
+     "source": "东方财富股票",
+     "zh": "因机上有未建交国家机组人员 一架飞往以色列的客机被迫返航"
+    },
+    {
      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
      "pubDate": "Sun, 29 Nov 2026 19:15:00 GMT",
      "summary": "“My wife stopped working outside the home in 1970.”",
      "source": "MarketWatch",
      "zh": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
+    },
+    {
+     "title": "罚！多地证监局，密集披露",
+     "link": "http://finance.eastmoney.com/news/11215,202611303942557017.html",
+     "pubDate": "Mon, 30 Nov 2026 03:10:00 +0800",
+     "summary": "近日，多地证监局披露行政处罚和行政监管措施决定，涉及券商持续督导等环节履职不到位，以及证券从业人员违规买卖股票等问题。 深圳证监局 11月27日，深圳证监局对 中银证券 出具警示函。 中银证券 作为富兰克的辅导机构和持续督导主办券商，在履行相关职责过程中 未勤勉尽责 ，未发现富兰克内部控制、财务核算和信息披露等方面存在的问题，也未有效督促富兰克完善公司治理、提高规范运作水平、规范履行信息披露义务。 在从业人员违规交易方面，深圳证监局查明，李治呈在证券公司任职期间，使用他人名下的证券信用账户买卖股票，盈利813.79万元，被没收违法所得并处以罚款， 罚没合计1627.58万元 。 江苏证监局 江",
+     "source": "东方财富股票",
+     "zh": "罚！多地证监局，密集披露"
+    },
+    {
+     "title": "苏丹西部遭无人机袭击 致14人死亡",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942557450.html",
+     "pubDate": "Mon, 30 Nov 2026 03:04:44 +0800",
+     "summary": "当地时间11月29日，苏丹民间机构“科尔多凡观察站”发表声明称，苏丹西部西科尔多凡州两个地区当天遭遇 无人机 袭击，共造成14名平民死亡，另有多人受伤。 声明称，该州埃尔伊迪亚地区当天遭 无人机 袭击，一家餐馆被击中，造成6名平民死亡，另有多人受伤。此外，一辆民用车辆在从法库基前往加比什的公路上遭 无人机 袭击，车辆被炸毁，车内8名平民全部死亡。 近期，苏丹武装部队与快速支援部队在科尔多凡地区三个州的冲突升级。该地区已成为苏丹武装冲突新的焦点区域。 2023年4月15日，苏丹武装部队与快速支援部队在首都喀土穆爆发武装冲突，战火随后蔓延至其他地区，持续三年多的武装冲突已造成至少5.9万人死亡，并",
+     "source": "东方财富股票",
+     "zh": "苏丹西部遭无人机袭击 致14人死亡"
+    },
+    {
+     "title": "也门胡塞武装称袭击了沙特阿拉伯吉达港 沙特方面未予证实",
+     "link": "http://finance.eastmoney.com/news/1356,202611303942557310.html",
+     "pubDate": "Mon, 30 Nov 2026 03:03:19 +0800",
+     "summary": "也门胡塞武装称袭击了沙特阿拉伯吉达港，沙特方面未予证实。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装称袭击了沙特阿拉伯吉达港 沙特方面未予证实"
     },
     {
      "title": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist",
@@ -2265,6 +2297,14 @@
      "zh": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
     },
     {
+     "title": "阿尔及利亚能源部发表声明称 欧佩克+在周日的会议上决定维持当前的石油产量目标不变",
+     "link": "http://finance.eastmoney.com/news/1356,202611303942557285.html",
+     "pubDate": "Mon, 30 Nov 2026 02:43:46 +0800",
+     "summary": "阿尔及利亚能源部发表声明称，欧佩克+在周日的会议上决定维持当前的石油产量目标不变。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "阿尔及利亚能源部发表声明称 欧佩克+在周日的会议上决定维持当前的石油产量目标不变"
+    },
+    {
      "title": "多维发力更好吸引外资来华投资创新",
      "link": "http://finance.eastmoney.com/news/1352,202611303942550624.html",
      "pubDate": "Mon, 30 Nov 2026 02:24:00 +0800",
@@ -2281,14 +2321,6 @@
      "zh": "Newsletter platforms face growth test as AI, competition intensify"
     },
     {
-     "title": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举",
-     "link": "http://finance.eastmoney.com/news/11790,202611303942556959.html",
-     "pubDate": "Mon, 30 Nov 2026 02:04:17 +0800",
-     "summary": "厄瓜多尔29日提前举行原定于明年初的地方选举，选举将产生23名省长、222名市长及地方各级议会议员等，本次选举还将选出7名厄公民参与和社会监督委员会成员。选举结果将于当天投票结束后陆续公布。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举"
-    },
-    {
      "title": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools",
      "link": "https://seekingalpha.com/news/4677142-ge-healthcare-seeks-fda-clearance-for-expanded-brain-mri-analysis-tools?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 12:53:47 -0500",
@@ -2297,20 +2329,44 @@
      "zh": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools"
     },
     {
-     "title": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%",
-     "link": "http://finance.eastmoney.com/news/1438,202611303942553630.html",
-     "pubDate": "Mon, 30 Nov 2026 01:52:21 +0800",
-     "summary": "西班牙内政部初步数据显示，截至下午6点，西班牙大选投票率为67.7%，而2023年同期为53.1%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%"
+     "title": "“T类份额”落地 基金投顾走向服务定价",
+     "link": "http://www.eeo.com.cn/2026/1130/1107747.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:34 +0800",
+     "summary": "日前，基金公司密集发布公告，自11月30日起对旗下部分基金增加针对基金投资顾问业务、为个人投资者设立的T类基金份额（专属于投顾业务的份额类别）。 在受访机构人士看来，“T类份额”落地带来的变化不仅是在收费结构层面，更意味着基金投顾将逐步跳出规模扩张、佣金导向的旧路径，转向比拼资产配置、账户陪伴与长期客户价值的新赛道，买方投顾的信义根基由此进一步夯实。 增设公告密集发布 11月初，中国证券...",
+     "source": "经济观察网",
+     "zh": "“T类份额”落地 基金投顾走向服务定价"
     },
     {
-     "title": "厦门航空开通至埃塞俄比亚航线",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942551032.html",
-     "pubDate": "Mon, 30 Nov 2026 01:42:14 +0800",
-     "summary": "由厦门航空执飞的MF807航班28日自厦门高崎国际 机场 起飞，于29日凌晨降落在埃塞俄比亚首都亚的斯亚贝巴。这是厦航开辟的首条非洲航线，架起联通中非的“空中丝路”新通道。 航班落地后，亚的斯亚贝巴博莱国际 机场 以“水门仪式”迎接飞机，欢迎旅客的到来。 厦门是21世纪海上丝绸之路重要支点城市，厦门－亚的斯亚贝巴航线的开通，是共建“ 一带一路 ”互联互通的又一新举措。该航线将赋能中非人员和经贸往来，助力中国东南沿海地区优势产业开拓非洲市场，推动非洲特色产品便捷进入中国大市场，为双方投资合作、项目落地、产业链对接提供坚实支撑。 据介绍，厦航厦门－亚的斯亚贝巴航线采用 波音 787梦想飞机执飞，每",
-     "source": "东方财富股票",
-     "zh": "厦门航空开通至埃塞俄比亚航线"
+     "title": "央企董事会建设持续做强做优",
+     "link": "http://www.eeo.com.cn/2026/1130/1107746.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:31 +0800",
+     "summary": "“定战略、作决策、防风险、强监督”——近日，国务院国资委举办中央企业董事会工作专题研讨班，对中央企业董事会更好发挥功能作用作出新部署。 作为完善中国特色现代企业制度的重要一环，董事会建设历来是国有企业改革的重要内容之一，其既要解决“有没有”的覆盖问题，更要回答“好不好”的实效问题。 《证券日报》记者从国务院国资委了解到，截至目前，中央企业集团层面已全面建立外部董事占多数的董事会，因企...",
+     "source": "经济观察网",
+     "zh": "央企董事会建设持续做强做优"
+    },
+    {
+     "title": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身",
+     "link": "http://www.eeo.com.cn/2026/1130/1107745.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:24 +0800",
+     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，泰信基金董事长李高峰围绕“技术平权与基金业的百花齐放”发表了主旨演讲。贯穿其发言的一条主线，正是技术平权如何改变公募基金行业的竞争基础。 在李高峰看来，近三年技术层面出现两大值得重视的趋势：人工智能与线上营销。二者看似分属不同领域，却指向同一个结果——技术平权。所谓技术平权，是指算力可以租、模型可以买、平台可以接入，技术手...",
+     "source": "经济观察网",
+     "zh": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身"
+    },
+    {
+     "title": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本",
+     "link": "http://www.eeo.com.cn/2026/1130/1107744.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:22 +0800",
+     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，信达澳亚基金总经理方敬发表题为《让“长钱”成为“长资本”——金融机构如何做强耐心资本》的主旨演讲。 方敬认为，公募基金是连接居民财富与实体经济的重要桥梁，也是长期资金入市的重要载体。做强耐心资本，既是行业服务国家战略的责任所在，也是行业自身高质量发展的现实需要。展望未来，公募基金管理人可从五个方面持续探索。 一是优化...",
+     "source": "经济观察网",
+     "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
+    },
+    {
+     "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
+     "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
+     "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
+     "source": "经济观察网",
+     "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
     },
     {
      "title": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats",
@@ -2321,36 +2377,12 @@
      "zh": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats"
     },
     {
-     "title": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942546696.html",
-     "pubDate": "Mon, 30 Nov 2026 01:29:31 +0800",
-     "summary": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会"
-    },
-    {
-     "title": "缅甸中部一客车侧翻坠入山谷 致22死14伤",
-     "link": "http://finance.eastmoney.com/news/11790,202611303942545248.html",
-     "pubDate": "Mon, 30 Nov 2026 01:22:30 +0800",
-     "summary": "缅甸消防部门29日晚发布消息称，当日19时50分曼德勒省彬乌伦镇路段发生一起长途客车侧翻坠入山谷事故，已造成22人死亡、14人受伤。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "缅甸中部一客车侧翻坠入山谷 致22死14伤"
-    },
-    {
      "title": "White House signals tighter chip controls as Nvidia faces congressional scrutiny",
      "link": "https://seekingalpha.com/news/4677138-white-house-signals-tighter-chip-controls-as-nvidia-faces-congressional-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 12:10:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "White House signals tighter chip controls as Nvidia faces congressional scrutiny"
-    },
-    {
-     "title": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook",
-     "link": "https://seekingalpha.com/news/4677137-opec-delays-capacity-review-as-oil-quota-dispute-clouds-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 12:01:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook"
     },
     {
      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
@@ -2393,6 +2425,14 @@
      "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
     },
     {
+     "title": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张",
+     "link": "http://www.eeo.com.cn/2026/1129/1107733.shtml",
+     "pubDate": "Sun, 29 Nov 2026 22:26:12 +0800",
+     "summary": "近日，多家媒体报道，番茄小说背后的影视主体番茄好故事（北京）影视有限公司（以下简称“番茄好故事”）11月份在海南、四川、浙江新设3家全资影视子公司。 公开信息显示，截至目前，番茄好故事旗下存续区域影视主体共6家，分布于江苏南京、湖北武汉、海南、上海、四川成都、浙江杭州，叠加北京总部，覆盖华北、长三角、华中、西南及海南自贸港，基本完成国内核心影视文创产业带布局。 值得一提的是，番茄好故事与...",
+     "source": "经济观察网",
+     "zh": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张"
+    },
+    {
      "title": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？",
      "link": "http://finance.eastmoney.com/news/1345,202611293942510231.html",
      "pubDate": "Sun, 29 Nov 2026 21:18:56 +0800",
@@ -2423,54 +2463,6 @@
      "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
      "source": "Financial Times",
      "zh": "Europe needs to learn to choose greed over fear"
-    },
-    {
-     "title": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连",
-     "link": "https://wallstreetcn.com/articles/3786940",
-     "pubDate": "Sun, 29 Nov 2026 20:38:21 +0800",
-     "summary": "德国软件巨头SAP证实遭遇网络安全事件，黑客利用窃取的员工凭证入侵其GitHub开发环境，复制并篡改源代码。SAP在其企业资料中称，全球最大的100家企业中有99家运行其软件，此次事件波及范围之广引发高度关注。 SAP在上周五（11月27日）发给BleepingComputer的声明中表示， “根据我们迄今为止的调查，我们未发现客户业务数据遭到未经授权访问的证据” ，并称公司已检测到可疑活动，并采取紧急措施保护客户。但SAP发言人拒绝透露哪些系统受到波及，也未说明从其GitHub代码库拉取代码的客户是否需要采取任何行动。 据德国《明镜》周刊（Der Spiegel）援引内部备忘录及公司内部人士",
-     "source": "华尔街见闻",
-     "zh": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连"
-    },
-    {
-     "title": "明日起 两融账户融资空间多出25% 投资者该如何用好“稳市组合拳”？",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942504052.html",
-     "pubDate": "Sun, 29 Nov 2026 20:28:54 +0800",
-     "summary": "同样是100万 元保 证金，明日起，投资者最多可以多融资买入25万元证券。 11月30日，沪深北交易所将融资保证金比例下限由100%调回80%，100万元可用保证金对应的最高融资买入额将从100万元增至125万元。目前，各家证券公司已做好准备，包括 中信证券 、 广发证券 、银河证券等已发布相关公告。 11月以来稳市政策接连出台，11月2日部署优化两项结构性货币政策工具，到6日国常会定调“完善稳市机制”，再到22日三大举措落地，27日国常会研究深化资本市场投融资 综合 改革，要求落实存量政策、谋划增量政策，加力发挥“国家队”稳市作用，优化中央汇金类“平准基金”功能，稳市政策已连成一套组合拳。 ",
-     "source": "东方财富资讯",
-     "zh": "明日起 两融账户融资空间多出25% 投资者该如何用好“稳市组合拳”？"
-    },
-    {
-     "title": "AI化产能溢出 中国短剧“席卷”海外市场 头部企业生态初建下步谋盈利",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942508866.html",
-     "pubDate": "Sun, 29 Nov 2026 20:19:00 +0800",
-     "summary": "中国短剧的工业化产能正外溢至全球市场。新加坡研究机构Media Partners Asia（MPA）预计， 2026年中国以外微短剧市场规模约36亿美元，到2031年预计进一步达到95亿美元 ，五年复合增速约21%。这其中，中国厂商拿走了绝大多数市场份额。 但这背后，一个更现实的问题浮出水面：AI把制作成本打了下来，投流获客却越来越贵；App端流水在涨，钱却没赚到。出海下半场，盈利拐点何时出现？增量空间在哪里？行业格局将如何演变？ 财联社采访多位业内人士获悉，目前国内短剧出海虽未实现全面盈利，但经过前期的重资产投入、沉淀自有用户，头部企业的海外短剧基础设施建设初步建成，完整产业生态基本成型；未",
-     "source": "东方财富资讯",
-     "zh": "AI化产能溢出 中国短剧“席卷”海外市场 头部企业生态初建下步谋盈利"
-    },
-    {
-     "title": "Democrats to target tax loophole beloved by US tech billionaires",
-     "link": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 12:01:40 GMT",
-     "summary": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
-     "source": "Financial Times",
-     "zh": "Democrats to target tax loophole beloved by US tech billionaires"
-    },
-    {
-     "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
-     "link": "https://wallstreetcn.com/articles/3786939",
-     "pubDate": "Sun, 29 Nov 2026 19:56:21 +0800",
-     "summary": "随着韩国股市经历剧烈波动，韩国金融业正考虑大幅增加资金承诺， 韩国股市救市基金规模有望翻倍至约20万亿韩元（约合150亿美元） 。 据彭博社11月29日报道，韩联社援引行业消息人士报道， 韩国五大金融集团正考虑将各自对稳定基金的承诺出资额度提高至最高2万亿韩元 。加上其他贷款机构、保险公司和证券公司的资金承诺，这一举措将使该基金目前10.76万亿韩元的承诺资本规模接近翻倍。 这一救市举措的酝酿背景是韩国基准股指Kospi在2026年经历了罕见的暴涨与暴跌。在创纪录的 1540亿美元外资流出 的冲击下，该指数在抹去由全球人工智能交易热潮带来的大部分涨幅后，引发了市场对2027年前景的担忧。 韩国",
-     "source": "华尔街见闻",
-     "zh": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元"
-    },
-    {
-     "title": "11月29日晚间沪深上市公司重大事项公告最新快递",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942501211.html",
-     "pubDate": "Sun, 29 Nov 2026 19:32:23 +0800",
-     "summary": "沪深两市多家上市公司11月29日晚间发布公司公告，以下为重要公告汇总。 【品大事】 光弘科技 ：正积极评估在区内新设生产场地的可行性 有投资者在互动平台向 光弘科技 (300735)提问：据了解， 光弘科技 拟在广东惠州新添一个生产基地，未来可专门用于算力相关产品的生产，公司是否正在筹备这一事项，未来算力业务的增量是否巨大？对此，光弘科技11月29日回复，随着算力时代硬件需求的不断提升，尤其是国产算力产业链的发展，公司正大力推动算力相关业务的产能建设。公司已在惠州大亚湾和深圳坪山为相关业务预留了较大的空间，但可以预见，随着客户产品品类和订单量的增加，未来两到三年内，公司仍需更大的场地方可满足客",
-     "source": "东方财富资讯",
-     "zh": "11月29日晚间沪深上市公司重大事项公告最新快递"
     }
    ]
   },

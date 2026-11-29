@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 14:31:46",
+ "generated_at": "2026/11/29 14:51:50",
  "recent_days": 7,
  "industries": [
   {
@@ -329,6 +329,14 @@
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+     "link": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+     "pubDate": "Fri, 27 Nov 2026 15:54:59 GMT",
+     "summary": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
+     "source": "SemiAnalysis",
+     "zh": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive"
+    },
+    {
      "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
      "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
      "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
@@ -457,6 +465,14 @@
      "zh": "A Defect Is Not Yet a Scrap Decision"
     },
     {
+     "title": "Evaluating Recent Model Releases on GDPx",
+     "link": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
+     "pubDate": "Thu, 26 Nov 2026 00:05:35 GMT",
+     "summary": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
+     "source": "SemiAnalysis",
+     "zh": "Evaluating Recent Model Releases on GDPx"
+    },
+    {
      "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
      "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
      "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
@@ -479,22 +495,6 @@
      "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The post Chip Industry T",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
-    },
-    {
-     "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, is expanding its GaN laser product roadmap into surface-emitting lasers, adding a potential new product platform that complements its established edge-emitting laser bu",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass expands GaN laser product roadmap to surface-emitting lasers"
-    },
-    {
-     "title": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aoi-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 13:27:04 GMT",
-     "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
-     "source": "Semiconductor Today",
-     "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
     }
    ]
   },
@@ -841,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Gas Cars Suck. People Just Don’t Realize It Yet.",
+     "link": "https://cleantechnica.com/2026/11/28/gas-cars-suck-people-just-dont-realize-it-yet/",
+     "pubDate": "Sun, 29 Nov 2026 04:50:09 +0000",
+     "summary": "Professor Ray Willis, Raphael Wellmann, and Peter Newman had a very interesting article a few days ago on EV adoption trends in different countries and how full electrics (BEVs) eventually take over markets while plug-in hybrids (PHEVs) tend to have their moment somewhere along the growth curve but ",
+     "source": "CleanTechnica",
+     "zh": "Gas Cars Suck. People Just Don’t Realize It Yet."
+    },
+    {
      "title": "BYD’s Sales Abroad Up 103% in October",
      "link": "https://cleantechnica.com/2026/11/28/byds-sales-abroad-up-103-in-october/",
      "pubDate": "Sun, 29 Nov 2026 01:57:40 +0000",
@@ -967,14 +975,6 @@
      "summary": "Changes to solar incentives and long installation processes mean European homeowners could benefit from planning now. Winter is cold, dark, and grey. Yet for many Europeans, it’s a great time to switch to solar power. While many are focused on the holiday season, industry experts are urging homeowne",
      "source": "CleanTechnica",
      "zh": "Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter"
-    },
-    {
-     "title": "Monta Joins ChargeHub’s Passport Hub, North America’s Leading EV Roaming Platform",
-     "link": "https://cleantechnica.com/2026/11/27/monta-joins-chargehubs-passport-hub-north-americas-leading-ev-roaming-platform/",
-     "pubDate": "Fri, 27 Nov 2026 21:58:59 +0000",
-     "summary": "Monta joins Passport Hub, bringing nearly 4,500 charging ports from networks like EnviroSpark and FLASH to dozens of automakers, charging apps and fleets. “Every time a world-class CSMS like Monta joins Passport Hub, the whole ecosystem levels up” —Simon Ouellette, CEO of ChargeHub Monta, the global",
-     "source": "CleanTechnica",
-     "zh": "Monta Joins ChargeHub’s Passport Hub, North America’s Leading EV Roaming Platform"
     },
     {
      "title": "Georgia Voters to Decide Fate of $17 Billion Data Center Megaproject",
@@ -1297,14 +1297,6 @@
      "zh": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
     },
     {
-     "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
-     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
-     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo… The post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission"
-    },
-    {
      "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
      "link": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
      "pubDate": "Sat, 28 Nov 2026 20:00:00 +0000",
@@ -1401,14 +1393,6 @@
      "zh": "Artemis III Astronaut Andre Douglas Visits VAB"
     },
     {
-     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
-     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
-    },
-    {
      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
      "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
      "pubDate": "Fri, 27 Nov 2026 14:22:00 +0000",
@@ -1439,14 +1423,6 @@
      "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
      "source": "NASA",
      "zh": "Shivelyuch Socked In"
-    },
-    {
-     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
-     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
     },
     {
      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
@@ -1481,30 +1457,6 @@
      "zh": "Cerberus to Acquire Airbus US Space & Defense"
     },
     {
-     "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-     "pubDate": "Wed, 25 Nov 2026 01:06:02 +0000",
-     "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions"
-    },
-    {
-     "title": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch",
-     "link": "https://www.nasaspaceflight.com/2026/11/bepicolombo-moi/",
-     "pubDate": "Tue, 24 Nov 2026 20:38:54 +0000",
-     "summary": "At 18:24 UTC on Saturday, Nov. 21, the European Space Agency (ESA) and the Japanese… The post BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch"
-    },
-    {
-     "title": "Tiangong Space Station welcomes first international visitor",
-     "link": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
-     "pubDate": "Tue, 24 Nov 2026 16:26:52 +0000",
-     "summary": "China has launched the Shenzhou-24 crewed spacecraft to the Tiangong (“heavenly palace”) space station. The… The post Tiangong Space Station welcomes first international visitor appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Tiangong Space Station welcomes first international visitor"
-    },
-    {
      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
      "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
      "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
@@ -1527,6 +1479,30 @@
      "summary": "The report’s top recommendation to Congress is to designate space-based systems as the 17th critical infrastructure sector. The post Report Urges Congress to Designate Space as Critical Infrastructure appeared first on Payload .",
      "source": "Payload",
      "zh": "Report Urges Congress to Designate Space as Critical Infrastructure"
+    },
+    {
+     "title": "SpaceX launches classified payload for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
+     "pubDate": "Mon, 23 Nov 2026 22:21:32 +0000",
+     "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches classified payload for the U.S. Space Force"
+    },
+    {
+     "title": "Arianespace launches 36 Amazon Leo sats amid rocket crunch",
+     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
+     "pubDate": "Mon, 23 Nov 2026 22:14:49 +0000",
+     "summary": "The Leo Europe 4 mission is the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana happened at 8:14 a.m. Kourou Time (6:14 a.m. EST / 1114 UTC) at the end of the launch window.",
+     "source": "Spaceflight Now",
+     "zh": "Arianespace launches 36 Amazon Leo sats amid rocket crunch"
+    },
+    {
+     "title": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027",
+     "link": "https://payloadspace.com/exclusive-verde-technologies-will-test-perovskite-solar-cells-on-the-iss-in-2027/",
+     "pubDate": "Mon, 23 Nov 2026 14:00:00 +0000",
+     "summary": "Solar cell manufacturer Verde Technologies signed a contract to send its lightweight, ultra-thin perovskite solar cells to the ISS. The post Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027 appeared first on Payload .",
+     "source": "Payload",
+     "zh": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027"
     }
    ]
   },
@@ -1737,12 +1713,76 @@
    "total": 18,
    "items": [
     {
+     "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
+     "link": "https://www.techmeme.com/261129/p6#a261129p6",
+     "pubDate": "Sun, 29 Nov 2026 01:35:00 -0500",
+     "summary": "Financial Times : Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices &nbsp; &mdash;&nbsp; Investors seek assurance that firms will adapt to the technology with new billing practices&nbsp; &mda",
+     "source": "Techmeme",
+     "zh": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)"
+    },
+    {
+     "title": "R 星：《GTA 6》希望改变旧有设计，前作“凭空掏出火箭筒”等设定的乐趣很短暂",
+     "link": "https://www.ithome.com/1/034/098.htm",
+     "pubDate": "Sun, 29 Nov 2026 06:33:40 GMT",
+     "summary": "IT之家 11 月 29 日消息，《GTA 6》发售前不久，Rockstar North 开发负责人兼工作室联合负责人罗布 · 尼尔森接受了外媒 Eurogamer 的采访，其中，他谈到了 R 星希望改变的旧有设计。 尼尔森举了《GTA 5》的例子：“想想《GTA 5》里的 NPC，你凭空掏出一把霰弹枪，甚至是一支火箭筒，他们都不会有什么反应。 直到你拿枪瞄准他们，他们才会吓得四处逃窜 。你就像个无所不能的半神，在游戏世界里横行霸道。这确实很有趣，但这种乐趣又能维持多久呢？” IT之家获悉，为此，开发团队提高了实施暴力行为的门槛，同时让 NPC 作出更符合现实的反应 。“假如你不能再凭空掏出一",
+     "source": "IT之家",
+     "zh": "R 星：《GTA 6》希望改变旧有设计，前作“凭空掏出火箭筒”等设定的乐趣很短暂"
+    },
+    {
+     "title": "微软解释 Win11 资源管理器为何卡顿：主线程被不当任务阻塞",
+     "link": "https://www.ithome.com/1/034/097.htm",
+     "pubDate": "Sun, 29 Nov 2026 06:32:51 GMT",
+     "summary": "IT之家 11 月 29 日消息，如果你在用 Windows 11，大概率遇到过打开文件夹、或是在主页和此电脑页面之间切换时，资源管理器短暂卡死的情况。 如今微软给出了 Windows 11 资源管理器卡顿的官方解释： 微软把不少本该放在其他线程执行的任务堆积在了界面主线程里 ，其中就包括校验 OneDrive 文件是否可用的网络请求。Windows Latest 在微软 2026 Ignite 大会的一场分享中挖到了这段说明，核心操作系统负责人伊恩 · 勒格罗（Ian LeGrow）称， 这类校验任务现在已经迁移到后台线程运行，资源管理器里大约八成会引发卡顿的问题都已经清理完毕 。 官方解答",
+     "source": "IT之家",
+     "zh": "微软解释 Win11 资源管理器为何卡顿：主线程被不当任务阻塞"
+    },
+    {
+     "title": "AI抢完内存，开始抢汽车和医院的产线",
+     "link": "https://www.huxiu.com/article/4909283.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 14:32:12 +0800",
+     "summary": "本文来自微信公众号： 爱中 谭 AI服务器板正在把汽车电子、医疗设备、工业控制的订单挤出队列。 这不是涨价，是产能被挪走。 全球电子协会11月18日的报告，描述了一个正在发生的场景：同一种电路板，汽车电子和医疗设备的交期，从几周变成几个月。 没有人通知他们“产线被征用了”。 报告说得很直接：AI服务器板正在挤出汽车、医疗和军工的订单。 报告里最值得看的一组数字是：今年前九个月，北美PCB订单增长56.1%，出货量只增长13.3%。 订单比产能多跑出来的43个百分点，不会凭空消失。它会被分配——分配给出价最高、下单最狠的客户。 AI客户出得起价，因为一块AI机柜板，占整机成本比重低；而一块普通板",
+     "source": "虎嗅",
+     "zh": "AI抢完内存，开始抢汽车和医院的产线"
+    },
+    {
+     "title": "墨西哥独立站投放CPA涨到18美元，RFC和清关卡住后该不该转本土仓？",
+     "link": "https://www.baijing.cn/question/639047",
+     "pubDate": "Sun, 29 Nov 2026 06:31:55 +0000",
+     "summary": "墨西哥独立站做3C配件，起量阶段，月投放预算约1.2万美元，主投Meta和Google。上个月CPA从9美元涨到18美元，转化率掉到1.1%。排查发现两个卡点：一是清关用DHL小包直发，RFC税号还没下来，部分订单被卡在海关7-10天，客户退款率升到8%；二是落地页没做西班牙语本地化，支付只接了PayPal。已经试过换素材、加WhatsApp客服、投KOL，CPA没降。现在纠结是先解决RFC和清关转本土仓，还是继续烧广告等自然转化。想直接问：在墨西哥市场，RFC没下来之前，独立站投放是该先压预算等合规，还是转本土仓用美客多物流？",
+     "source": "白鲸出海",
+     "zh": "墨西哥独立站投放CPA涨到18美元，RFC和清关卡住后该不该转本土仓？"
+    },
+    {
+     "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
+     "link": "https://www.techmeme.com/261129/p5#a261129p5",
+     "pubDate": "Sun, 29 Nov 2026 01:30:00 -0500",
+     "summary": "Chong Ming Lee / South China Morning Post : A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed &ldquo;limited ability&rdquo; to self-replicate or deceive its creators &nbsp; &mdash;&nbsp; Chinese artificial intelligence start-up DeepSeek has commissio",
+     "source": "Techmeme",
+     "zh": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)"
+    },
+    {
+     "title": "银河航天两颗智能 SAR 卫星发射成功，单星算力超 200TOPS",
+     "link": "https://www.ithome.com/1/034/095.htm",
+     "pubDate": "Sun, 29 Nov 2026 06:26:39 GMT",
+     "summary": "IT之家 11 月 29 日消息，据银河航天官方，北京时间 2026 年 11 月 29 日 11 时 53 分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，成功将银河航天研制的 中科卫星 12 星、13 星 送入预定轨道，飞行试验任务取得圆满成功。 中科卫星 12 星、13 星为银河航天承担研制的智能 SAR 卫星，用户为中科卫星。 IT之家从官方介绍获悉，两颗卫星均为 X 波段 SAR（合成孔径雷达）卫星， 整星最高分辨率达到亚米级 ，具备重轨干涉测量的能力，可实现毫米级地质形变监测。 同时，单星搭载 超过 200TOPS 高性能星载异构算力单元 ，能实现 SAR 图像在轨预处理、智",
+     "source": "IT之家",
+     "zh": "银河航天两颗智能 SAR 卫星发射成功，单星算力超 200TOPS"
+    },
+    {
      "title": "Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year (Financial Times)",
      "link": "https://www.techmeme.com/261129/p4#a261129p4",
      "pubDate": "Sun, 29 Nov 2026 01:25:16 -0500",
      "summary": "Financial Times : Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year &nbsp; &mdash;&nbsp; Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
      "source": "Techmeme",
      "zh": "Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year (Financial Times)"
+    },
+    {
+     "title": "2026 贺岁档票房破亿，《魔法秘境》《泥面人》《饥饿游戏：收获日出》暂列前三",
+     "link": "https://www.ithome.com/1/034/094.htm",
+     "pubDate": "Sun, 29 Nov 2026 06:22:37 GMT",
+     "summary": "IT之家 11 月 29 日消息，据猫眼专业版数据， 2026 年贺岁档（11 月 27 日-12 月 31 日）总票房破亿 ，《魔法秘境》《泥面人》《饥饿游戏：收获日出》暂列贺岁档票房榜前三位。 据IT之家了解，今年贺岁档从 11 月 27 日开始，到 12 月 31 日结束， 共计 35 天 。截至目前， 已有超 50 部影片定档 ，题材多元、风格各异，覆盖不同年龄观众的观影喜好，包括《西游记之真假美猴王》《魔法秘境》《复仇者联盟 5》。 IT之家小伙伴记得用 最会买购买电影票 ，享受折扣价的同时还可以获得返利，预计每张票可以节省 5~15 元！ 延伸阅读 贺岁片的概念最早源自香港，一般指",
+     "source": "IT之家",
+     "zh": "2026 贺岁档票房破亿，《魔法秘境》《泥面人》《饥饿游戏：收获日出》暂列前三"
     },
     {
      "title": "Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions (The Times)",
@@ -1809,18 +1849,10 @@
      "zh": "中产育儿集体进入“纯过日子”时代"
     },
     {
-     "title": "消息称《植物大战僵尸 2》制作组正测鸿蒙版包体，预计 12 月开启稳定性测试",
-     "link": "https://www.ithome.com/1/034/091.htm",
-     "pubDate": "Sun, 29 Nov 2026 05:43:53 GMT",
-     "summary": "IT之家 11 月 29 日消息，据B站 UP 主“Kingh-J”消息，《植物大战僵尸 2》制作组正测试鸿蒙版包体，现向官方群成员发起招募， 预计将在 12 月中下旬进行稳定性测试 。 本次测试面向鸿蒙设备招募，iOS、安卓端无法参与； 名额有限，并非报名就有资格，将会选取合适样本发放，如果筛选通过，将会有制作组工作人员联系你填写的 QQ 号（通过官方群私聊）及邮箱，请保持通讯畅通； 由于是稳定性测试，希望多多观察不同机型的表现效果，鼓励各类鸿蒙机型报名，非常感谢大家的参与。 据IT之家此前报道，2024 年 2 月， 拓维信息宣布启动《植物大战僵尸 2》鸿蒙原生应用开发 ，该应用基于 Ha",
-     "source": "IT之家",
-     "zh": "消息称《植物大战僵尸 2》制作组正测鸿蒙版包体，预计 12 月开启稳定性测试"
-    },
-    {
      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
      "pubDate": "Sun, 29 Nov 2026 05:43:28 +0000",
-     "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 13 # Comments: 0",
+     "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 16 # Comments: 2",
      "source": "Hacker News",
      "zh": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]"
     },
@@ -1841,12 +1873,12 @@
      "zh": "TikTok Shop 马来站达人寄样，同一套素材为什么本地达人接受度差这么多？"
     },
     {
-     "title": "我国自主研制的中型预警机空警-500A 飞抵珠海，将亮相中国航展",
-     "link": "https://www.ithome.com/1/034/089.htm",
-     "pubDate": "Sun, 29 Nov 2026 05:29:55 GMT",
-     "summary": "IT之家 11 月 29 日消息，据央视军事报道，今天，空警-500A 飞抵珠海。 空警-500A 飞机是我国自主研制的中型预警机 ，主要担负空中巡逻警戒及指挥控制任务。 与空警-500 飞机相比，空警-500A 在预警指挥、远程远海作战等方面的效能有显著提升。 IT之家查询获悉， 空警-500A 是中国以运-9 飞机为平台研制的中型预警指挥机 ，采用背负圆盘式相控阵预警雷达布局，配备数字阵列雷达技术及国产化信息系统，具备全天候空中预警与指挥控制能力，被称作是空中“千里眼”。 该机型通过加装受油管实现与运油-20 的空中加油对接，空中加油后最大航程可达 1 万公里以上，留空时间达 10 小时。",
-     "source": "IT之家",
-     "zh": "我国自主研制的中型预警机空警-500A 飞抵珠海，将亮相中国航展"
+     "title": "Schneier: Recent outages have economic causes",
+     "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+     "pubDate": "Sun, 29 Nov 2026 05:35:06 +0000",
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html Comments URL: https://news.ycombinator.com/item?id=50685303 Points: 13 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Schneier: Recent outages have economic causes"
     },
     {
      "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
@@ -1884,17 +1916,9 @@
      "title": "An Update from Lapham's Quarterly",
      "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
      "pubDate": "Sun, 29 Nov 2026 05:08:56 +0000",
-     "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 17 # Comments: 0",
      "source": "Hacker News",
      "zh": "An Update from Lapham's Quarterly"
-    },
-    {
-     "title": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相",
-     "link": "https://www.ithome.com/1/034/088.htm",
-     "pubDate": "Sun, 29 Nov 2026 05:00:08 GMT",
-     "summary": "IT之家 11 月 29 日消息，据路透社报道，知情人士透露，三星电子上周向董事会展示了人形机器人原型，打算在明年 1 月对外发布这款产品。这家存储芯片与智能手机厂商正在寻找新的增长引擎。 这名知情人士称，三星计划在拉斯维加斯举办的国际消费电子展上展出该机器人。人形机器人赛道如今竞争日趋激烈，参与者包括宇树科技、特斯拉，以及现代集团旗下的波士顿动力。 早在今年 7 月，三星就成立了机器人体验事业部（RX），该部门直接向联席 CEO 卢泰文（TM Roh）汇报，统筹机器人研发、长期战略和商业化落地，本次新品发布正是该部门成立之后的重要动作。 知情人士介绍，周四这场演示在三星位于首尔的机器人研发中",
-     "source": "IT之家",
-     "zh": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相"
     },
     {
      "title": "DeepSeek成了知乎的答案",
@@ -1908,7 +1932,7 @@
      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
      "link": "https://github.com/petabyt/clanker-rkqemu",
      "pubDate": "Sun, 29 Nov 2026 04:52:21 +0000",
-     "summary": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 15 # Comments: 3",
+     "summary": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 16 # Comments: 3",
      "source": "Hacker News",
      "zh": "Show HN: RK3588 QEMU emulator running unmodified Armbian images"
     },
@@ -1921,60 +1945,12 @@
      "zh": "GPSR 标签改了德语西语两版，为什么素材点击率反而掉了？"
     },
     {
-     "title": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持",
-     "link": "https://www.ithome.com/1/034/087.htm",
-     "pubDate": "Sun, 29 Nov 2026 04:42:43 GMT",
-     "summary": "IT之家 11 月 29 日消息，据外媒 Wccftech 今天（29 日）凌晨报道，初代《寂静岭》刚推出支持光线追踪等现代渲染技术的原生 PC 移植版没几天，科乐美旗下经典生存恐怖系列的另一部作品《寂静岭 3》也迎来了玩家社区制作的大规模升级项目。 这项粉丝自制重制项目名叫《寂静岭 3：决定版》，针对 2003 年推出的 PC 版进行了 全面现代化改造 。项目采用静态重编译技术，搭配原生 64 位 DirectX 12 运行环境，并加入了多项现代图形技术。 项目开发者为 heather.masonn ，目标是在不要求玩家额外安装多个独立社区模组的情况下，解决《寂静岭 3》原版 PC 移植版的",
-     "source": "IT之家",
-     "zh": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持"
-    },
-    {
-     "title": "India&apos;s free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register)",
-     "link": "https://www.techmeme.com/261128/p13#a261128p13",
-     "pubDate": "Sat, 28 Nov 2026 23:35:00 -0500",
-     "summary": "Simon Sharwood / The Register : India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch &nbsp; &mdash;&nbsp; India's Digital Infrastructure for Governance Impact and Transformation tool can leak data&",
-     "source": "Techmeme",
-     "zh": "India&apos;s free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register)"
-    },
-    {
      "title": "澳新用户订阅AI工具，Stripe回款周期压得慌，该换本地支付吗？",
      "link": "https://www.baijing.cn/question/639042",
      "pubDate": "Sun, 29 Nov 2026 04:26:34 +0000",
      "summary": "我们做AI写作助手独立站，主攻澳大利亚和新西兰，团队5人，月流水刚过1.2万澳元。目前用Stripe收款，澳洲本地卡成功率还行，但新西兰用户拒付率接近9%，而且Stripe回款要7个自然日，现金流很紧。试过加PayPal，转化没明显提升，反而多了一层跳失。现在纠结要不要接Afterpay或本地银行转账这类方式，但担心接入成本和订阅续费扣款不稳定。像我们这种订阅制AI工具，在澳新市场到底该优先保回款速度还是保支付覆盖率？",
      "source": "白鲸出海",
      "zh": "澳新用户订阅AI工具，Stripe回款周期压得慌，该换本地支付吗？"
-    },
-    {
-     "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
-     "link": "https://www.tmtpost.com/8221763.html",
-     "pubDate": "Sun, 29 Nov 2026 12:13:11 +0800",
-     "summary": "一个真正成熟的商业社会，应该让人们把聪明才智用在研究问题上，而不是研究比自己更有权力的人",
-     "source": "钛媒体",
-     "zh": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价"
-    },
-    {
-     "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
-     "link": "https://www.tmtpost.com/8221788.html",
-     "pubDate": "Sun, 29 Nov 2026 12:13:09 +0800",
-     "summary": "答案泛滥的时代，好问题最值钱",
-     "source": "钛媒体",
-     "zh": "AI破解黎曼猜想后，提问成了人类最后的堡垒"
-    },
-    {
-     "title": "全球半导体TOP10，Q3纷争开始",
-     "link": "https://www.tmtpost.com/8221756.html",
-     "pubDate": "Sun, 29 Nov 2026 12:10:29 +0800",
-     "summary": "这是一个魔幻的时代，而今年的Q3，更是魔幻中的魔幻。",
-     "source": "钛媒体",
-     "zh": "全球半导体TOP10，Q3纷争开始"
-    },
-    {
-     "title": "UK&apos;s Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)",
-     "link": "https://www.techmeme.com/261128/p12#a261128p12",
-     "pubDate": "Sat, 28 Nov 2026 23:10:14 -0500",
-     "summary": "Nadeem Badshah / The Guardian : UK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised &nbsp; &mdash;&nbsp; Spokesperson says DWP working to understand cause of attack after benefits and pension serv",
-     "source": "Techmeme",
-     "zh": "UK&apos;s Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)"
     }
    ]
   },
@@ -2233,44 +2209,68 @@
    "total": 13,
    "items": [
     {
-     "title": "马斯克暴怒",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942457091.html",
-     "pubDate": "Sun, 29 Nov 2026 13:51:00 +0800",
-     "summary": "据中新社·东西问报道，美国《华盛顿邮报》当地时间28日报道称，伊朗在 美伊战事 爆发初期曾计划使用“星链”对美军发动袭击，“星链”甚至成为伊朗的另一种通讯手段；而美军则使用“星盾”进行单程 无人机 飞行，但美国国防部只支付了使用“星盾”支持地面行动的费用，而没有支付支持空中行动的费用——后者的费用是前者的5倍。以上种种令马斯克感到“怒不可遏”。 报道援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星 通信 系统辅助其对美军的军事打击。伊朗方面对此暂无回应。 据悉，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星 互联网服务 遭到“两起未经授权的使用”。他的团",
+     "title": "成渝铁路改造工程新金家岩隧道顺利贯通",
+     "link": "http://finance.eastmoney.com/news/1350,202611293942462148.html",
+     "pubDate": "Sun, 29 Nov 2026 14:35:46 +0800",
+     "summary": "记者从中国铁路成都局集团重庆建设指挥部获悉，11月29日，随着最后一次掘进，成渝铁路改造工程取得重大进展，由中铁八局承建的 新金家岩隧道顺利贯通 ，为全线按期推进奠定了坚实基础。 成渝铁路是 新中国第一条铁路 ，自1952年建成通车以来，始终承担着川渝两地人员互通、物资流通的重要功能，是支撑成渝地区发展的关键性交通动脉。 重庆至江津段改造工程 起于重庆江津站 ，沿既有铁路通道向东延伸，途经九龙坡、大渡口等片区，终至重庆站。工程通过截弯取直、新增双线、优化站场布局、升级信号设备、完善配套设施等系列改造，彻底优化九龙半岛片区线路通行条件，改造后全线长度约61公里。 新金家岩隧道位于重庆市大渡口区跳",
      "source": "东方财富股票",
-     "zh": "马斯克暴怒"
+     "zh": "成渝铁路改造工程新金家岩隧道顺利贯通"
     },
     {
-     "title": "多国联军，发动打击",
-     "link": "http://finance.eastmoney.com/news/11233,202611293942457493.html",
-     "pubDate": "Sun, 29 Nov 2026 13:49:46 +0800",
-     "summary": "来源：央视新闻 沙特主导联军称对也门胡塞武装实施军事反击 当地时间11月28日晚，沙特主导的多国联军发言人马利基表示，联军当晚对也门胡塞武装实施军事反击，摧毁了为其军事行动提供支持的多处重要目标。 马利基称，胡塞武装利用这些目标为其发射弹道导弹、出动 无人机 提供支持，袭击也门和沙特境内的平民及民用设施，并威胁红海南部和曼德海峡的航行自由。 胡塞武装对此暂无回应。 胡塞武装称对沙特多地目标实施打击 当地时间28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际 机场 ；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的炼油厂；沙特东部省哈",
+     "title": "四连板后，603030紧急公告：股价存快速下跌风险",
+     "link": "http://finance.eastmoney.com/news/11215,202611293942462276.html",
+     "pubDate": "Sun, 29 Nov 2026 14:30:00 +0800",
+     "summary": "27日晚间，“大牛股” 全筑股份 （603030）发布股票交易 风险提示 公告称，公司股价于11月24日、11月25日、11月26日、11月27日已 连续四个交易日涨停 。 全筑股份 表示，自2026年11月17日以来，公司股票 累计涨幅约79.55% ，公司股价涨幅显著偏离大盘指数。公司2026年11月24日、11月25日和11月26日、11月27日的换手率分别为10.38%、11.30%、24.73%、9.83%， 存在股价大幅上涨后快速下跌的风险 。 对市场传闻及热点概念风险等， 全筑股份 表示，公司前期设立子公司华芯全筑智源（上海）科技有限公司。该子公司 不涉及 光刻机 业务 ，截至目",
      "source": "东方财富股票",
-     "zh": "多国联军，发动打击"
+     "zh": "四连板后，603030紧急公告：股价存快速下跌风险"
     },
     {
-     "title": "下周，这些重磅事件落地！A股反弹能否延续？",
-     "link": "http://finance.eastmoney.com/news/11215,202611293942457149.html",
+     "title": "美环保署称美军炸药未致铅污染 环保人士：不信",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942462060.html",
+     "pubDate": "Sun, 29 Nov 2026 14:28:48 +0800",
+     "summary": "美国陆军近日在美国艾奥瓦州引爆并销毁近5吨含铅炸药，引发公众对相关环境污染与健康影响的担忧。美国环境保护署28日在官网上公布其采集的附近水样实验室检测初步结果，称在目前已检测的64份水样中 没有发现与军方引爆行动相关的铅污染迹象 。一些 环保 人士对这一结论表示质疑。 美国 环保 署28日接连发布两份声明。 声明说， 环保 署人员在爆炸后采集了1600多份空气、水、土壤和灰尘样本，与爆炸前采集数量大致相当，并评估了187处民居以及学校、托儿所、教堂等公共场所设施所受影响。初步检测结果显示，在爆炸后采自当地饮用水源的38份样本中均未发现与军方引爆行动相关的铅污染迹象；在另外26份采自池塘、湖泊等",
+     "source": "东方财富股票",
+     "zh": "美环保署称美军炸药未致铅污染 环保人士：不信"
+    },
+    {
+     "title": "1000万元自有资金参设逾1亿元基金，民丰特纸跨界股权投资：押注芯片半导体、商业航天、AI等新兴产业，业绩报酬以年化单利6%为计提基准",
+     "link": "http://finance.eastmoney.com/news/11065,202611293942462360.html",
+     "pubDate": "Sun, 29 Nov 2026 14:27:11 +0800",
+     "summary": "11月26日晚间，民丰 特种纸 股份有限公司发布与私募基金合作投资公告。公告称，公司作为有限合伙人以自有资金认缴出资 1000万元 ，参与设立初始募集规模 1.168亿元 的青岛景启股权投资合伙企业（有限合伙），出资占比8.56%，基金由北京新鼎荣盛资本管理有限公司担任普通合伙人及管理人，重点投向集成电路、芯片 半导体 、 商业航天 、 人工智能 、生物医药等新兴产业领域未上市企业股权。 本次投资经第十届董事会第六次会议9票全票通过，不构成关联交易、不构成重大资产重组，无需提交股东会审议。 公司称以自有资金出资、不影响正常经营，同时提示基金尚未完成工商变更与中基协备案，长周期投资存在收益不达预",
+     "source": "东方财富股票",
+     "zh": "1000万元自有资金参设逾1亿元基金，民丰特纸跨界股权投资：押注芯片半导体、商业航天、AI等新兴产业，业绩报酬以年化单利6%为计提基准"
+    },
+    {
+     "title": "高市早苗政治资金明细曝光：重金投向网络宣传，“YouTube频道拍摄与剪辑费”及“影片拍摄剪辑费”花费达2688万日元；妆发支出达187万日元",
+     "link": "http://finance.eastmoney.com/news/1959,202611293942461751.html",
+     "pubDate": "Sun, 29 Nov 2026 14:25:36 +0800",
+     "summary": "日本总务省27日公开2025年政治资金收支报告书。数据显示，日本政坛政治资金募款餐会总收入，较前一年（2024年曾因黑金风波而腰斩）大幅回升37.3％，达到 63.5亿日元 ，显示自民党派阀”黑金丑闻”后的自我约束氛围已明显松动。同时，各政党日益重视社群媒体营销，在广告费等宣传业务费上的支出普遍增加。 据日本共同社报导，随着高市早苗2025年10月，在自民党总裁选举中胜出，并就任日本首相，2025年政治资金收支报告显示，由高市早苗担任代表的资金管理团体“新时代政策研究会”，年度收入总额（含2024年结转金额）高达 20908万日元 。 在资金运用方面，“新时代政策研究会”的2025年支出总额为",
+     "source": "东方财富股票",
+     "zh": "高市早苗政治资金明细曝光：重金投向网络宣传，“YouTube频道拍摄与剪辑费”及“影片拍摄剪辑费”花费达2688万日元；妆发支出达187万日元"
+    },
+    {
+     "title": "受厄尔尼诺现象影响，秘鲁千年古城库埃拉普进入紧急状态",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942461644.html",
+     "pubDate": "Sun, 29 Nov 2026 14:23:24 +0800",
+     "summary": "当地时间11月28日，秘鲁文化部宣布，受厄尔尼诺现象及新一轮雨季影响，位于该国北部亚马孙大区的库埃拉普古城面临强降雨带来的建筑受损风险，进入为期90天的紧急状态。 库埃拉普古城始建于公元6世纪，距今约1400年，坐落于海拔约3000米的山顶，是前印加时期查查波亚斯文明的重要遗址。2022年，该古城曾因强降雨发生城墙坍塌。 根据相关决议，有关部门将在古城西南侧三处脆弱区域安装金属支撑装置，对古城建筑进行预防性加固，以降低强降雨引发的建筑坍塌风险。（央视新闻） （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "受厄尔尼诺现象影响，秘鲁千年古城库埃拉普进入紧急状态"
+    },
+    {
+     "title": "SK海力士员工人均全年奖金或近400万元！韩国总理敦促三星、SK海力士扩大招聘",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942458524.html",
+     "pubDate": "Sun, 29 Nov 2026 14:05:22 +0800",
+     "summary": "据中新经纬11月29日报道， 存储芯片 行情持续火热， SK海力士 、三星 半导体 三季度盈利暴增，两家公司的员工也将收获丰厚奖金。据韩国媒体ChosunBiz报道，据估算，仅今年第三季度， SK海力士 员工人均计提绩效奖金就达到2.3亿韩元（约合114.8万元人民币）。截至9月，员工累计人均计提奖金升至5.02亿韩元（约合250.5万元人民币）。若全年营业利润达到券商预测值，人均奖金将增至约7.85亿韩元（约合391.7万元人民币）。 报道称，由于 SK海力士 已计提将于明年初发放的奖金及各类薪酬，截至9月末，公司应付职工薪酬余额突破15万亿韩元（约合748.95亿元人民币）。SK海力士和三",
+     "source": "东方财富资讯",
+     "zh": "SK海力士员工人均全年奖金或近400万元！韩国总理敦促三星、SK海力士扩大招聘"
+    },
+    {
+     "title": "下周这些重磅事件落地！A股反弹能否延续？",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942457149.html",
      "pubDate": "Sun, 29 Nov 2026 13:45:30 +0800",
      "summary": "刚过去的交易周（11月23日～11月27日），A股市场先抑后扬，整体呈现“N字型”走势——周初反弹冲高后持续回落、周五再度强势反弹。 全A周涨4.42%，上证指数一周上涨2.06% 。 成长板块波动更大， 创业板指一周大涨10.45%，科创50周涨9.35% ，两者涨幅均靠周五当日实现（单日分别涨11.61%、15.07%）。 从个股涨跌来看， 本周共有4690家A股公司上涨（占比84%） ，为11月次高周，下跌家数为835家，另有56家平盘；相比较而言，创业板、科创板个股上涨家数占比（94.26%、93.86%）更为显著，均为11月最高单周。 综合 而言，从本周的行情来看，在周五国常会释放重",
-     "source": "东方财富股票",
-     "zh": "下周，这些重磅事件落地！A股反弹能否延续？"
-    },
-    {
-     "title": "18只主动ETF上市首周先抑后扬，总规模却缩水至270亿元 | 主动ETF周报",
-     "link": "http://finance.eastmoney.com/news/11215,202611293942457257.html",
-     "pubDate": "Sun, 29 Nov 2026 13:44:00 +0800",
-     "summary": "本周（11月23日~11月29日），首批 18只主动ETF 于周一集中挂牌上市，并完成首个完整交易周。当周前4个交易日主动ETF普遍承压，产品净值多在面值下方，周五在A股重磅利好催化下，多数产品净值反弹至1元面值上方。 不过，资金流向方面，首批18只ETF在上市首周净流出明显，有17只产品出现资金净流出，整体规模从上市前的360亿元降至 270.75亿元 ， 平均缩水近25% 。 业内分析认为，首批主动ETF个人投资者占比达77.12%，部分资金在净值回到面值附近时选择兑现，属于典型的处置效应。 18只主动ETF上市首周普遍缩水 总规模降至270亿元 11月23日，首批18只主动ETF集中上市",
-     "source": "东方财富股票",
-     "zh": "18只主动ETF上市首周先抑后扬，总规模却缩水至270亿元 | 主动ETF周报"
-    },
-    {
-     "title": "马斯克称谷歌有意从SpaceX租用更多算力",
-     "link": "http://finance.eastmoney.com/news/1416,202611293942456680.html",
-     "pubDate": "Sun, 29 Nov 2026 13:43:18 +0800",
-     "summary": "彭博社28日消息，马斯克周六在社交媒体上表示，Alphabet旗下的 谷歌公司有兴趣从 SpaceX 租用更多算力 。 作为云服务协议的一部分，谷歌在6月同意 每月向 SpaceX 支付9.2亿美元 ，该协议从2026年10月持续到2029年6月。该协议使谷歌能够使用 英伟达 11万个图形处理器芯片等其他组件。 马斯克创办的 SpaceX 还与 Anthropic 签署了类似协议， Anthropic 同意在 三年内支付近450亿美元 用于算力资源。 封面来源AI生成 （文章来源：经纬科创）",
-     "source": "东方财富股票",
-     "zh": "马斯克称谷歌有意从SpaceX租用更多算力"
+     "source": "东方财富资讯",
+     "zh": "下周这些重磅事件落地！A股反弹能否延续？"
     },
     {
      "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
@@ -2279,14 +2279,6 @@
      "summary": "曾经撑起每一轮美股回调的散户买盘，正在悄然撤退。 Vanda Research的Viraj Patel在最新报告中指出，剔除英伟达和Anthropic后，11月散户对其余个股的净流入为疫情以来最差月份，净卖出规模达 14亿美元 。与此同时，英伟达和Anthropic两只股票在同期吸走了约 44亿美元 的散户资金—— 抄底热情并未消失，只是高度集中于两个名字。 Patel的结论直接： “2026年的散户投资者是截然不同的物种，不愿再充当股市回调时的最后接盘人。” 这一转变的时机格外刺眼。周一纳斯达克大涨近7%，但散户当天对上述两只股票以外的个股净卖出 3.46亿美元 ，为2020年3月以来单日最",
      "source": "华尔街见闻",
      "zh": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录"
-    },
-    {
-     "title": "袁记食品港股发行市盈率接近蜜雪冰城：86%收入靠给加盟商供货 还要卖汉堡找增量",
-     "link": "http://hk.eastmoney.com/news/11223,202611293942455467.html",
-     "pubDate": "Sun, 29 Nov 2026 13:40:29 +0800",
-     "summary": "国内规模最大的饺子连锁店，即将登陆资本市场。 11月27日早间，连锁中餐袁记云饺母公司 袁记食品 （03364.HK）在港交所公告，公司拟全球发售1631.23万股H股，其中香港发售股份163.13万股H股，国际发售股份1468.10万股H股；预期股份将于2026年12月7日开始在香港联交所买卖， 发售价为每股23.00港元—28.00港元 。 资料显示，袁记云饺由湖南益阳人袁亮宏于2012年在广州创立，最初名为袁记饺子，主打售卖广式饺子云吞；2017年， 袁记食品 正式成立，“袁记饺子”也更名为“袁记云饺”，探索生熟一体化的门店模式。 疫情期间，袁记云饺逆势扩张，到2021年门店数量突破10",
-     "source": "东方财富股票",
-     "zh": "袁记食品港股发行市盈率接近蜜雪冰城：86%收入靠给加盟商供货 还要卖汉堡找增量"
     },
     {
      "title": "历时20个月湘财并购大智慧终止 “券商 + 金融科技”重组折戟",
@@ -2359,22 +2351,6 @@
      "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
      "source": "Financial Times",
      "zh": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement"
-    },
-    {
-     "title": "连续20个交易日收盘价低于1元 昔日文旅巨头被强制退市",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942448820.html",
-     "pubDate": "Sun, 29 Nov 2026 12:49:05 +0800",
-     "summary": "曾经的“生态园林第一股” *ST岭南 （002717.SZ）日前宣布 被深交所终止上市 。消息尘埃落定，停牌前最后一个交易日（10月12日）， *ST岭南 股价收报0.45元/股，总市值仅剩8.19亿元。距离其历史最高市值，已 蒸发超九成 。 公告显示， *ST岭南 于11月27日收到了深交所下发的《关于岭南生态文旅股份有限公司股票及可转换公司债券终止上市的决定》，深交所决定公司股票及“岭南转债”终止上市。 根据上市规则，上市公司连续二十个交易日每日股票收盘价均低于1元，将触及交易类强制退市。*ST岭南在2026年9月7日至10月12日期间， 连续20个交易日收盘价低于1元 ，触及交易类强制退",
-     "source": "东方财富资讯",
-     "zh": "连续20个交易日收盘价低于1元 昔日文旅巨头被强制退市"
-    },
-    {
-     "title": "长征六号丙送智能SAR卫星入轨：单星算力超200TOPS 太空算力赛道持续升温",
-     "link": "http://stock.eastmoney.com/news/11134,202611293942450692.html",
-     "pubDate": "Sun, 29 Nov 2026 12:48:00 +0800",
-     "summary": "今日11时53分，我国在太原卫星发射中心使用 长征六号丙运载火箭 ，成功将中科卫星12星、13星等4颗卫星送入预定轨道。 值得关注的是，中科卫星12星、13星均具备星载智能处理能力。在太空 算力概念 持续升温的当下，SAR遥感卫星也开始从“天上拍照、地面处理”向在轨计算延伸。 财联社记者从银河航天获悉，中科卫星12星、13星为该公司承担研制的智能SAR卫星，用户为中科卫星。两颗星均为X波段SAR卫星，整星最高分辨率达 亚米级 ，具备重轨干涉测量能力，可实现毫米级地质形变监测，将用于自然资源、农业农村、应急防灾、 水利建设 、城市规划等领域。 与传统SAR卫星将原始数据回传地面处理不同，这两颗卫",
-     "source": "东方财富资讯",
-     "zh": "长征六号丙送智能SAR卫星入轨：单星算力超200TOPS 太空算力赛道持续升温"
     },
     {
      "title": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶",

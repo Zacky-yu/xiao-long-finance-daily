@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 12:11:50",
+ "generated_at": "2026/11/29 12:32:03",
  "recent_days": 7,
  "industries": [
   {
@@ -466,22 +466,6 @@ window.INDUSTRY_DATA = {
      "zh": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects"
     },
     {
-     "title": "Blog Review: Nov. 25",
-     "link": "https://semiengineering.com/blog-review-nov-25-3/",
-     "pubDate": "Wed, 25 Nov 2026 08:01:39 +0000",
-     "summary": "PCIe SVC; co-packaged optics; liquid-cooled data center model; LUT-GEMM; automotive traceability. The post Blog Review: Nov. 25 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Nov. 25"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Nov. 25",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/",
-     "pubDate": "Wed, 25 Nov 2026 08:01:01 +0000",
-     "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The post Chip Industry T",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
-    },
-    {
      "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
      "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
      "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
@@ -496,6 +480,14 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
+    },
+    {
+     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
+     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
+     "source": "Semiconductor Today",
+     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
     }
    ]
   },
@@ -1738,6 +1730,86 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "澳新用户订阅AI工具，Stripe回款周期压得慌，该换本地支付吗？",
+     "link": "https://www.baijing.cn/question/639042",
+     "pubDate": "Sun, 29 Nov 2026 04:26:34 +0000",
+     "summary": "我们做AI写作助手独立站，主攻澳大利亚和新西兰，团队5人，月流水刚过1.2万澳元。目前用Stripe收款，澳洲本地卡成功率还行，但新西兰用户拒付率接近9%，而且Stripe回款要7个自然日，现金流很紧。试过加PayPal，转化没明显提升，反而多了一层跳失。现在纠结要不要接Afterpay或本地银行转账这类方式，但担心接入成本和订阅续费扣款不稳定。像我们这种订阅制AI工具，在澳新市场到底该优先保回款速度还是保支付覆盖率？",
+     "source": "白鲸出海",
+     "zh": "澳新用户订阅AI工具，Stripe回款周期压得慌，该换本地支付吗？"
+    },
+    {
+     "title": "微信输入法 iOS 版 TestFlight 更新 4.0.2 版本，支持语音免跳转模式输入",
+     "link": "https://www.ithome.com/1/034/081.htm",
+     "pubDate": "Sun, 29 Nov 2026 04:15:03 GMT",
+     "summary": "IT之家 11 月 29 日消息，微信输入法 iOS 版已在苹果 TestFlight 推送了 4.0.2 版本更新。 据用户反馈，该版本微信输入法采用 WKWebView 方案， 实现了完全的免跳转语音输入 。用户可在输入法中设置语音免跳转。相关页面显示，该功能支持： 无需跳转，即用即说 仅在语音输入时占用麦克风 唤起稍慢，暂不支持离线语音 IT之家附微信输入法本次更新日志如下： 语音输入支持「指令修改」，说完内容直接说要求，可改文字、加表情、翻译 新增「语音个人词典」，记住你的个性化用词，让语音识别更准 iPhone 15 Pro 及以上机型新增语音免跳转模式 隔空传送支持 Live Ph",
+     "source": "IT之家",
+     "zh": "微信输入法 iOS 版 TestFlight 更新 4.0.2 版本，支持语音免跳转模式输入"
+    },
+    {
+     "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
+     "link": "https://www.tmtpost.com/8221763.html",
+     "pubDate": "Sun, 29 Nov 2026 12:13:11 +0800",
+     "summary": "一个真正成熟的商业社会，应该让人们把聪明才智用在研究问题上，而不是研究比自己更有权力的人",
+     "source": "钛媒体",
+     "zh": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价"
+    },
+    {
+     "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+     "link": "https://www.tmtpost.com/8221788.html",
+     "pubDate": "Sun, 29 Nov 2026 12:13:09 +0800",
+     "summary": "答案泛滥的时代，好问题最值钱",
+     "source": "钛媒体",
+     "zh": "AI破解黎曼猜想后，提问成了人类最后的堡垒"
+    },
+    {
+     "title": "全球半导体TOP10，Q3纷争开始",
+     "link": "https://www.tmtpost.com/8221756.html",
+     "pubDate": "Sun, 29 Nov 2026 12:10:29 +0800",
+     "summary": "这是一个魔幻的时代，而今年的Q3，更是魔幻中的魔幻。",
+     "source": "钛媒体",
+     "zh": "全球半导体TOP10，Q3纷争开始"
+    },
+    {
+     "title": "UK&apos;s Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)",
+     "link": "https://www.techmeme.com/261128/p12#a261128p12",
+     "pubDate": "Sat, 28 Nov 2026 23:10:14 -0500",
+     "summary": "Nadeem Badshah / The Guardian : UK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised &nbsp; &mdash;&nbsp; Spokesperson says DWP working to understand cause of attack after benefits and pension serv",
+     "source": "Techmeme",
+     "zh": "UK&apos;s Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)"
+    },
+    {
+     "title": "昔日千亿房企，集体打响“1元保壳战”",
+     "link": "https://www.tmtpost.com/8220584.html",
+     "pubDate": "Sun, 29 Nov 2026 12:09:30 +0800",
+     "summary": "千亿房企的生存保卫战。",
+     "source": "钛媒体",
+     "zh": "昔日千亿房企，集体打响“1元保壳战”"
+    },
+    {
+     "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+     "link": "https://www.tmtpost.com/8221633.html",
+     "pubDate": "Sun, 29 Nov 2026 12:09:29 +0800",
+     "summary": "穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。",
+     "source": "钛媒体",
+     "zh": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？"
+    },
+    {
+     "title": "美团，画地为牢？",
+     "link": "https://www.tmtpost.com/8221641.html",
+     "pubDate": "Sun, 29 Nov 2026 12:09:28 +0800",
+     "summary": "美团重新赚钱了，但王兴可能还笑不出来",
+     "source": "钛媒体",
+     "zh": "美团，画地为牢？"
+    },
+    {
+     "title": "彭博社记者施赖尔：《GTA 6》故事或地图扩展包有望随在线模式一同发布",
+     "link": "https://www.ithome.com/1/034/080.htm",
+     "pubDate": "Sun, 29 Nov 2026 04:07:06 GMT",
+     "summary": "IT之家 11 月 29 日消息，《GTA Online》推出续作似乎已是大势所趋。与此同时，彭博社记者杰森 · 施赖尔认为，《GTA 6》也有望 获得剧情扩展和地图扩展内容 。 施赖尔在 YouTube 播客《Pablo Torre Finds Out》中透露，R 星方面称，开发下一款《GTA》不必再耗费 8 年时间。由于大量技术可以沿用，《GTA 7》或许会比玩家预想的更早到来。与此同时，沿用现有技术也可能让《GTA 6》更快迎来新内容。 施赖尔将这种开发思路称为“横向扩展”， 即以更快的速度推出更多内容 。他认为，与 2001 年《GTA 3》之后的情况颇为相似：《GTA：罪恶都市》在不",
+     "source": "IT之家",
+     "zh": "彭博社记者施赖尔：《GTA 6》故事或地图扩展包有望随在线模式一同发布"
+    },
+    {
      "title": "Shopee 巴西站的葡语素材，为什么本地买家对「包邮时效」的接受度差这么多？",
      "link": "https://www.baijing.cn/question/639041",
      "pubDate": "Sun, 29 Nov 2026 04:04:26 +0000",
@@ -1778,46 +1850,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI进工厂，具体解决什么问题？"
     },
     {
-     "title": "袁记水饺IPO：饺子是面子，供应链才是里子",
-     "link": "https://www.tmtpost.com/8221663.html",
-     "pubDate": "Sun, 29 Nov 2026 11:42:35 +0800",
-     "summary": "供应链上发大财",
-     "source": "钛媒体",
-     "zh": "袁记水饺IPO：饺子是面子，供应链才是里子"
-    },
-    {
-     "title": "电商三巨头交出三季报：阿里拼生态、京东拼履约、拼多多拼供给",
-     "link": "https://www.tmtpost.com/8221627.html",
-     "pubDate": "Sun, 29 Nov 2026 11:42:33 +0800",
-     "summary": "在存量时代，阿里巴巴、京东、拼多多正在驶向无可替代的下一个岔路口。",
-     "source": "钛媒体",
-     "zh": "电商三巨头交出三季报：阿里拼生态、京东拼履约、拼多多拼供给"
-    },
-    {
-     "title": "马云芯事",
-     "link": "https://www.tmtpost.com/8221691.html",
-     "pubDate": "Sun, 29 Nov 2026 11:42:30 +0800",
-     "summary": "芯片这件事，马云显然一直惦记着。",
-     "source": "钛媒体",
-     "zh": "马云芯事"
-    },
-    {
-     "title": "理想单季业绩回暖，李想却踩下换代改款“刹车”",
-     "link": "https://www.tmtpost.com/8221584.html",
-     "pubDate": "Sun, 29 Nov 2026 11:42:28 +0800",
-     "summary": "作为国内首个实现全年盈利的新势力车企，理想汽车正式宣布“放慢脚步”——其车型更新节奏将会从过去的一年一次，调整为两年左右一次。",
-     "source": "钛媒体",
-     "zh": "理想单季业绩回暖，李想却踩下换代改款“刹车”"
-    },
-    {
-     "title": "不做自营就出局，中国零售的集体转身",
-     "link": "https://www.tmtpost.com/8221603.html",
-     "pubDate": "Sun, 29 Nov 2026 11:42:21 +0800",
-     "summary": "一种零售升级的趋势",
-     "source": "钛媒体",
-     "zh": "不做自营就出局，中国零售的集体转身"
-    },
-    {
      "title": "真人秀正在成为当下最重要的社会文本？",
      "link": "https://www.huxiu.com/article/4909255.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 11:33:20 +0800",
@@ -1832,22 +1864,6 @@ window.INDUSTRY_DATA = {
      "summary": "Temu 美国站全托管上线三个月，团队 6 人，主做厨房小工具，首批备了 12 个 SKU 到平台仓，结果只有 2 个动销起来，其余 10 个一个月内销量跌到个位数。平台结算回款周期大概 45 天，仓储和头程费用已经压了近 20 万现金流。试过按平台热搜词换主图和调价，也参考了同类爆款的评价做微调，但新上的 5 个款依旧起不来。现在卡在选品判断上：全托管模式下看不到终端用户画像，只能靠平台选品中心和竞品销量猜。想问在这种回款周期下，选品该优先看动销速度还是毛利空间来筛？",
      "source": "白鲸出海",
      "zh": "Temu 美国全托管备货后动销慢，回款周期压到 45 天该怎么选品？"
-    },
-    {
-     "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
-     "link": "https://www.huxiu.com/article/4909265.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 11:30:09 +0800",
-     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 职场有时像一场猜谜游戏：领导不出题，员工得答对；答错了，还要被批评不机灵。题目藏在一个眼神、一句“你看着办”里，答案只有领导知道。 最近董明珠和魏建军直播，就把这门隐形课程搬到了镜头前。 体验格力咖啡机器人时，员工提前备好了咖啡。董明珠发现没有现场演示制作过程，当场破防爆了粗口。有人开始替董总解释：老板明显是想展示机器，员工却只想着给客人准备咖啡，没领会“真正的任务”，没有“眼力见”。 这套逻辑并不陌生。 小时候，长辈教我们要懂事、有眼力见、会察言观色；长大后，职场把它包装成主动性、情商和职业素养。可企业一边要求员工揣摩领导，一边又要求他们独",
-     "source": "虎嗅",
-     "zh": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价"
-    },
-    {
-     "title": "谁是窃密者？OpenAI正面硬刚苹果，引爆AI主权暗战",
-     "link": "https://www.tmtpost.com/8221662.html",
-     "pubDate": "Sun, 29 Nov 2026 11:23:18 +0800",
-     "summary": "一个想守住入口，一个想重建入口，看似偶然的法律冲突，本质上是新旧权力碰撞的必然结果。",
-     "source": "钛媒体",
-     "zh": "谁是窃密者？OpenAI正面硬刚苹果，引爆AI主权暗战"
     },
     {
      "title": "刚刚，A社否认“投毒AI研究”：恩…Claude会犯错",
@@ -1890,22 +1906,6 @@ window.INDUSTRY_DATA = {
      "zh": "零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务"
     },
     {
-     "title": "南极海冰面积四周锐减 50 万平方英里，创历史新低",
-     "link": "https://www.ithome.com/1/034/073.htm",
-     "pubDate": "Sun, 29 Nov 2026 02:58:11 GMT",
-     "summary": "IT之家 11 月 29 日消息，11 月 27 日周五发布的一份报告显示，2026 年 10 月，南极海冰面积减少约 50 万平方英里，创下历史新低。 澳大利亚南极司（AAD）的数据显示，南极海冰在 9 月 11 日达到本年度冬季峰值，面积为 684 万平方英里，这是自 1979 年卫星观测启动以来第三低的冬季峰值。 在之后的四周里，南极海冰面积在 10 月接连刷新单日最低值 ，低于 2023 年 10 月的极端低值。当年糟糕的海冰环境，曾造成数千只帝企鹅幼雏死亡。 澳大利亚南极司海冰科学家罗布 · 马松（Rob Massom）在报告中说：“令人担忧的是，本该是海水结冰、海冰范围持续扩张的时",
-     "source": "IT之家",
-     "zh": "南极海冰面积四周锐减 50 万平方英里，创历史新低"
-    },
-    {
-     "title": "6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源",
-     "link": "https://www.ithome.com/1/034/072.htm",
-     "pubDate": "Sun, 29 Nov 2026 02:48:07 GMT",
-     "summary": "IT之家 11 月 29 日消息，日前，广东品胜电子股份有限公司按照《消费品召回管理暂行规定》的要求，主动向深圳市市场监督管理局报告了召回计划，将自即日起，召回 2025 年 5 月 1 日至 2026 年 7 月 31 日期间制造的部分 PISEN 牌移动电源， 六款产品共计 11,860 个 。 IT之家了解到，本次召回范围内的移动电源，由于部分产品设计裕度不足、生产制造偏差等原因， 极少数产品在使用过程中可能出现过热现象 ，极端场景下存在安全隐患。 广东品胜电子股份有限公司将指导消费者做无害化处理并退款或为消费者退货退款 2 种处理方式，以消除安全隐患。 用户可登录广东品胜电子股份有限公",
-     "source": "IT之家",
-     "zh": "6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源"
-    },
-    {
      "title": "非洲短剧本地化：同一剧本在尼日利亚和肯尼亚的素材接受度差在哪？",
      "link": "https://www.baijing.cn/question/639038",
      "pubDate": "Sun, 29 Nov 2026 02:45:18 +0000",
@@ -1925,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Attention Kmart shoppers – music played over the store PA",
      "link": "https://www.attentionshoppers.net/",
      "pubDate": "Sun, 29 Nov 2026 02:24:23 +0000",
-     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 32 # Comments: 6",
+     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 47 # Comments: 12",
      "source": "Hacker News",
      "zh": "Attention Kmart shoppers – music played over the store PA"
     },
@@ -1954,18 +1954,10 @@ window.INDUSTRY_DATA = {
      "zh": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)"
     },
     {
-     "title": "北美站广告只有一个人盯，ACOS 从 28% 涨到 47% 该先砍词还是先调结构？",
-     "link": "https://www.baijing.cn/question/639036",
-     "pubDate": "Sun, 29 Nov 2026 01:52:41 +0000",
-     "summary": "我们做宠物用品，北美（美国站为主、加拿大站同步），现在起量阶段，月广告预算 3 万美元左右。团队一共 6 个人，广告这块就 1 个运营兼着，每天只能抽 1 小时看后台，周末基本不看。上个月 ACOS 从 28% 涨到 47%，我发现是几个大词竞价被自动广告带起来了，但手动广告的否定词一周才更新一次，等排到时间已经烧掉不少。已经试过把自动广告预算压到 30%、加了分时段调价，效果一般，卡在没人力做每日否词和搜索词报告逐条筛。像这种人手和排期都紧的情况，是该先把高 ACOS 的词直接暂停止损，还是先重构广告组结构、把自动和手动的预算比例调过来？",
-     "source": "白鲸出海",
-     "zh": "北美站广告只有一个人盯，ACOS 从 28% 涨到 47% 该先砍词还是先调结构？"
-    },
-    {
      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
      "pubDate": "Sun, 29 Nov 2026 01:14:32 +0000",
-     "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 14 # Comments: 0",
      "source": "Hacker News",
      "zh": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan"
     },
@@ -1973,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Cryptography Incident Review Group",
      "link": "https://cirg.org/",
      "pubDate": "Sun, 29 Nov 2026 01:10:45 +0000",
-     "summary": "Article URL: https://cirg.org/ Comments URL: https://news.ycombinator.com/item?id=50683945 Points: 16 # Comments: 3",
+     "summary": "Article URL: https://cirg.org/ Comments URL: https://news.ycombinator.com/item?id=50683945 Points: 18 # Comments: 3",
      "source": "Hacker News",
      "zh": "Cryptography Incident Review Group"
     }
@@ -2234,6 +2226,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶",
+     "link": "http://www.eeo.com.cn/2026/1129/1107136.shtml",
+     "pubDate": "Sun, 29 Nov 2026 12:13:13 +0800",
+     "summary": "建设现场。受访单位...",
+     "source": "经济观察网",
+     "zh": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶"
+    },
+    {
      "title": "以媒：阿拉伯裔政党领导人“承认哈马斯是恐怖组织”",
      "link": "http://finance.eastmoney.com/news/1351,202611293942442628.html",
      "pubDate": "Sun, 29 Nov 2026 11:53:17 +0800",
@@ -2282,6 +2282,14 @@ window.INDUSTRY_DATA = {
      "zh": "印尼中爪哇省发生洪灾 超千人受灾"
     },
     {
+     "title": "伊朗被曝使用“星链”协助对美军发动袭击",
+     "link": "http://www.eeo.com.cn/2026/1129/1107073.shtml",
+     "pubDate": "Sun, 29 Nov 2026 11:26:12 +0800",
+     "summary": "据新华社报道，美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。 报道称，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星互联网服务遭到“两起未经授权的使用”。他的团队认为，伊朗当时“正在利用‘星链’，为其针对美军的军事行动提供支持”。 报道还说，今年3月1日伊朗无人机打击位于科威特的美军基地。根据...",
+     "source": "经济观察网",
+     "zh": "伊朗被曝使用“星链”协助对美军发动袭击"
+    },
+    {
      "title": "谷歌，被勒令停止",
      "link": "http://finance.eastmoney.com/news/1416,202611293942441381.html",
      "pubDate": "Sun, 29 Nov 2026 11:25:13 +0800",
@@ -2298,12 +2306,68 @@ window.INDUSTRY_DATA = {
      "zh": "2027见闻历，财经人的桌面必备“神历”"
     },
     {
+     "title": "重资产模式拖累业绩 伯镭科技出海换打法",
+     "link": "http://www.eeo.com.cn/2026/1129/1107054.shtml",
+     "pubDate": "Sun, 29 Nov 2026 11:13:49 +0800",
+     "summary": "面向海外市场，伯镭科技放弃重资产模式，通过搭建五方合作，以轻资产模式出海。几家合作伙伴可以分担资金压力，保障车辆交付、矿区运维、补能网络建设，避免在海外市场扩张时带来产能包袱。伯镭科技则对接海外矿主，并提供车辆、智驾系统、集群调度平台。",
+     "source": "经济观察网",
+     "zh": "重资产模式拖累业绩 伯镭科技出海换打法"
+    },
+    {
+     "title": "多项积极因素汇聚 下周A股持续回暖有支撑",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942439587.html",
+     "pubDate": "Sun, 29 Nov 2026 11:01:30 +0800",
+     "summary": "《每日经济新闻》记者获悉，11月27日，国务院总理李强主持召开国务院常务会议，听取推动高质量发展 综合 督查情况汇报，研究持续深化资本市场投融资 综合 改革工作。会议明确指出“ 资本市场事关经济发展大局 ”。 这是继11月6日国常会提出“完善资本市场稳市机制，增强股市内在稳定性”之后，一个月内国务院第二次专题部署资本市场工作。A股市场当天也给出积极市场回应。 三大指数高开高走，截至收盘 上证指数、深证成指、创业板指分别上涨3.73%、7.24%和11.61% ，科创50涨幅达到15.07%； 两市成交约2万亿元，较前一交易日放量超6800亿元 。 在市场人士看来，本次会议的意义不止短期稳预期，",
+     "source": "东方财富资讯",
+     "zh": "多项积极因素汇聚 下周A股持续回暖有支撑"
+    },
+    {
+     "title": "本轮厄尔尼诺即将进入巅峰 我国迎暖冬、最大考验在明夏汛期",
+     "link": "http://finance.eastmoney.com/news/1352,202611293942439970.html",
+     "pubDate": "Sun, 29 Nov 2026 10:59:55 +0800",
+     "summary": "根据中国国家气候中心预测，今年发生的厄尔尼诺，可能是 70多年有监测记录以来最强的一次 。而世界气象组织的研判显示，本轮厄尔尼诺事件持续增强，预计将在12月达到最强水平。 厄尔尼诺是赤道中东 太平洋 海水持续异常增暖的气候现象，和拉尼娜现象互为相反状态，平均每2至7年发生一次，单次事件通常持续9到12个月。 它会扰乱全球大气环流，导致不同区域出现反常天气，对全球农业、生态和民生都有显著影响。 根据预测，此次超强厄尔尼诺事件的 峰值强度约3.3～3.5℃ ，远超此前的最高纪录2.9℃。 据央视新闻报道，超强厄尔尼诺将带来全球大范围的气候反常：这段时间本来该下雨的地方，比如澳大利亚、印尼等，干旱少",
+     "source": "东方财富资讯",
+     "zh": "本轮厄尔尼诺即将进入巅峰 我国迎暖冬、最大考验在明夏汛期"
+    },
+    {
+     "title": "谷歌被勒令停止在比利时建设数据中心",
+     "link": "http://www.eeo.com.cn/2026/1129/1107034.shtml",
+     "pubDate": "Sun, 29 Nov 2026 10:52:11 +0800",
+     "summary": "中新经纬11月29日电 法新社28日消息，谷歌周六表示，由于比利时地方政府裁定其数据中心缺乏规划许可，该公司已停止在比利时建设数据中心。 谷歌发言人表示，已根据指示暂停施工，并等待进一步的指导。 比利时当局周五表示，他们已告知这家美国科技巨头停止进行施工，因为谷歌没有获得规划许可。 据报道，谷歌曾申请修改其规划许可条款，提议将风冷改成液冷系统，从附近河流抽取水源散热，并将小型数据中心合...",
+     "source": "经济观察网",
+     "zh": "谷歌被勒令停止在比利时建设数据中心"
+    },
+    {
      "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
      "link": "https://wallstreetcn.com/articles/3786925",
      "pubDate": "Sun, 29 Nov 2026 10:31:20 +0800",
      "summary": "美银在最新年度展望报告中警告，当前AI市场与1990年代末互联网泡沫的相似程度已从“有趣”升级为“惊人”，而历史上每一次重大技术浪潮最终都以大规模资产泡沫收场。 美银信贷团队指出， 超大规模云计算企业（hyperscaler）的自由现金流预计将在2026年接近于零，2027年转为负1310亿美元，外部融资需求迫在眉睫。 与此同时，约2150亿美元的数据中心表外项目融资债务已悄然积聚，风险最终将通过保险和养老基金传导回公共市场。美银的核心判断是： AI信贷风险本质上是一种股权风险 ——债券持有人的上行空间有限，而股票投资者已将多年AI增长预期计入价格，一旦增长落空，下跌空间远大于债券。 美银援引",
      "source": "华尔街见闻",
      "zh": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？"
+    },
+    {
+     "title": "AI时代文娱走向两极分化？冯骥这样说！",
+     "link": "http://www.eeo.com.cn/2026/1129/1107006.shtml",
+     "pubDate": "Sun, 29 Nov 2026 10:26:13 +0800",
+     "summary": "上证报中国证券网讯（记者 罗茂林）11月27日，游戏科学创始人、CEO冯骥开通了个人微信公众号，并发布首篇文章《后AI时代最重要的问题》。文中他直言，此轮AI崛起的真正意义，在于令“智力在历史上第一次脱离肉身，从劳动要素变成了资本要素”。值得一提的是，作为国内知名游戏制作人，此次他也分享了自己对文化产业未来发展的观点。他以近期上线即爆火全球的游戏《GTA6》为例，坦言自己感受到了空前的“撕裂与两极分化”：一边是经...",
+     "source": "经济观察网",
+     "zh": "AI时代文娱走向两极分化？冯骥这样说！"
+    },
+    {
+     "title": "外贸企业忙结汇",
+     "link": "http://www.eeo.com.cn/2026/1129/1107104.shtml",
+     "pubDate": "Sun, 29 Nov 2026 10:26:00 +0800",
+     "summary": "马晖是一家股份制银行华东分行的对公部门业务主管，负责逾百家大中型外贸企业客户的跨境金融服务。他告诉经济观察报记者，在10月初人民币对美元汇率升破6.7整数关口后，急于结汇的外贸企业客户超过50家。 国家外汇管理局统计数据显示，综合9至10月情况看，企业等主体月均结汇率为64.3%，月均购汇率为59.3%，分别较8月提高2.8个和1.5个百分点。 面对强势美元，人民币升值正让外贸企业重新算一笔账——将外币收入投入境外理财，还是及时结汇避免汇兑损失？",
+     "source": "经济观察网",
+     "zh": "外贸企业忙结汇"
+    },
+    {
+     "title": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野",
+     "link": "http://finance.eastmoney.com/news/1350,202611293942434956.html",
+     "pubDate": "Sun, 29 Nov 2026 10:17:17 +0800",
+     "summary": "不到半个月，广东接连印发两份重要文件。 11月17日，广东省人民政府印发《数字广东建设\"十五五\"规划》（以下简称《数字规划》）；11月26日，省政务服务和数据管理局、省发展改革委联合印发《广东省算力发展\"十五五\"规划》（以下简称《算力规划》）。 记者注意到，两份文件一份定调全省数字化建设，一份专项部署算力产业，前者将\"词元（Token）交易\"写入省级规划文件，后者给出了智算规模从1000EFlops（FP16）到4000EFlops（FP16）的具体目标。 人工智能 分析师李云对记者表示，广东在半个月内连续部署数字建设与算力发展，一份着眼全局，一份聚焦基础设施，释放出较为明确的政策信号。规模目",
+     "source": "东方财富资讯",
+     "zh": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野"
     },
     {
      "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？",
@@ -2322,12 +2386,36 @@ window.INDUSTRY_DATA = {
      "zh": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力"
     },
     {
+     "title": "美国近两年规模最大银行破产案曝出！FDIC宣布关闭联合忠诚银行",
+     "link": "http://bank.eastmoney.com/news/1174,202611293942430260.html",
+     "pubDate": "Sun, 29 Nov 2026 09:20:52 +0800",
+     "summary": "美国联邦监管机构于当地时间周五（11月27日）晚间关闭了总部位于印第安纳州的联合忠诚 银行 （United Fidelity），这是自2024年4月以来 美国最大的 银行 倒闭事件 。 联邦存款保险公司（FDIC）宣布，第一公民 银行 （First Citizens）已同意接管联合忠诚银行全部的存款和资产。 不安全状态 对于这起最新的银行倒闭事件，FDIC官员表示，存有联合忠诚银行存款的客户将“保留所有资金”以及存款保险保障，现在这些客户已成为第一公民银行的客户。 官方还强调，周五晚间及整个周末期间，联合忠诚银行的储户仍可提取资金，包括通过支票、ATM取款以及使用借记卡等方式。 美国货币监理署",
+     "source": "东方财富资讯",
+     "zh": "美国近两年规模最大银行破产案曝出！FDIC宣布关闭联合忠诚银行"
+    },
+    {
      "title": "China’s green energy trading revolution",
      "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
      "pubDate": "Sun, 29 Nov 2026 01:16:40 GMT",
      "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
      "source": "Financial Times",
      "zh": "China’s green energy trading revolution"
+    },
+    {
+     "title": "新一代通信网怎么建 专家详解",
+     "link": "http://finance.eastmoney.com/news/1355,202611293942429396.html",
+     "pubDate": "Sun, 29 Nov 2026 09:09:06 +0800",
+     "summary": "到2030年，建成覆盖完善、性能领先的新一代 通信 网；适时开展6G网络建设，5G-A、万兆光网实现重点区域部署应用；低轨 卫星互联网 系统基本建成； 工业互联网 、车联网等融合网络实现规模化发展……经国务院同意，工业和信息化部等三部门日前印发 《新一代 通信 网建设实施方案》 ，明确路线图。 新一代 通信 网是以5G-A/6G、万兆光网、 卫星互联网 等为核心支撑，以 高速泛在、天地一体、云网融合、智能敏捷、绿色低碳、安全可控 为关键特征的智能化 综合 性数字信息基础设施。 相比传统通信网，新一代通信网主要“新”在哪？工业和信息化部信息通信发展司有关负责人将其概括为四个方面—— 一是新的连接",
+     "source": "东方财富资讯",
+     "zh": "新一代通信网怎么建 专家详解"
+    },
+    {
+     "title": "115台首发新车创新高 这届广州车展看点换了！蔚小理零“无首发” 自主合资“忙推新”",
+     "link": "http://stock.eastmoney.com/news/11219,202611293942428896.html",
+     "pubDate": "Sun, 29 Nov 2026 09:03:11 +0800",
+     "summary": "11月底的广州琶洲，再度进入车展时刻。 11月27日，2026年广州车展正式开幕。 作为今年国内 汽车 市场的年度收官A级车展，本届广州车展共有 115台首发新车 亮相，较上届增加22台； 新能源 展车达到 707台 ，占全部1106台展车的 63.9% 。 新车数量增加的背后，却是持续承压的 汽车 市场。乘联分会数据显示，今年1至10月，全国 乘用车 市场累计零售1497.8万辆， 同比下降22.3% 。在年末销量冲刺阶段，车企之间的市场争夺依然激烈。 值得注意的是，今年广州车展的新车发布阵容出现明显变化。曾经频频抢占车展舞台的头部造车新势力，集体放缓了新品发布节奏；传统自主品牌与合资品牌则",
+     "source": "东方财富资讯",
+     "zh": "115台首发新车创新高 这届广州车展看点换了！蔚小理零“无首发” 自主合资“忙推新”"
     },
     {
      "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
@@ -2376,102 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
-    },
-    {
-     "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
-     "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 13:27:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
-    },
-    {
-     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
-     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-     "source": "MarketWatch",
-     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
-    },
-    {
-     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
-     "summary": "“Retirement is a financial status, not an age.”",
-     "source": "MarketWatch",
-     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
-    },
-    {
-     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
-     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
-    },
-    {
-     "title": "Real estate stocks jump amid broader market optimism",
-     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Real estate stocks jump amid broader market optimism"
-    },
-    {
-     "title": "The Russian billionaire with a secret stake in Tether",
-     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
-     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-     "source": "Financial Times",
-     "zh": "The Russian billionaire with a secret stake in Tether"
-    },
-    {
-     "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
-     "link": "https://seekingalpha.com/news/4677103-insider-trades-palantir-walmart-home-depot-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 11:03:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Insider Trades: Palantir, Walmart, Home Depot among notable names"
-    },
-    {
-     "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-     "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 16:00:00 GMT",
-     "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-     "source": "MarketWatch",
-     "zh": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance"
-    },
-    {
-     "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-     "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 15:30:00 GMT",
-     "summary": "“My wife stopped working outside the home in 1970.”",
-     "source": "MarketWatch",
-     "zh": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
-    },
-    {
-     "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-     "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-     "pubDate": "Sat, 28 Nov 2026 14:34:51 GMT",
-     "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-     "source": "CNBC",
-     "zh": "The Iran war could shatter rising expectations of surplus oil supply in coming months"
-    },
-    {
-     "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-     "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-     "pubDate": "Sat, 28 Nov 2026 14:06:43 GMT",
-     "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-     "source": "CNBC",
-     "zh": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls"
-    },
-    {
-     "title": "AI data center boom strains construction labor across the U.S.",
-     "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-     "pubDate": "Sat, 28 Nov 2026 14:00:01 GMT",
-     "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-     "source": "CNBC",
-     "zh": "AI data center boom strains construction labor across the U.S."
     }
    ]
   },
@@ -2481,6 +2473,22 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:15:58 EST",
+     "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change",
+     "source": "ScienceDaily",
+     "zh": "Earth’s tectonic engine may have switched on 2.5 billion years ago"
+    },
+    {
+     "title": "Why damaged nerves struggle to heal may come down to a single protein",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+     "pubDate": "Sat, 28 Nov 2026 19:58:19 EST",
+     "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
+     "source": "ScienceDaily",
+     "zh": "Why damaged nerves struggle to heal may come down to a single protein"
+    },
     {
      "title": "Scientists may have discovered the hidden root cause of allergies",
      "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
@@ -2528,22 +2536,6 @@ window.INDUSTRY_DATA = {
      "summary": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side effects, enlicitide could open up new treatment possibilities for people struggling to control their chol",
      "source": "ScienceDaily",
      "zh": "New once-daily pill slashes “bad” cholesterol by up to 65%"
-    },
-    {
-     "title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
-     "pubDate": "Sat, 28 Nov 2026 00:32:52 EST",
-     "summary": "Scientists have linked two lesser-known “forever chemicals” to up to 2.5 times the odds of developing liver cancer. The findings reveal a potentially dangerous interaction between chemical exposure and a genetic susceptibility to fatty liver disease.",
-     "source": "ScienceDaily",
-     "zh": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer"
-    },
-    {
-     "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-     "pubDate": "Fri, 27 Nov 2026 23:03:17 EST",
-     "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered ",
-     "source": "ScienceDaily",
-     "zh": "Facing extinction, the world’s largest sea turtle is making a surprising move"
     },
     {
      "title": "Why are we the last humans standing? What interbreeding with Neanderthals reveals about the differences between us.",

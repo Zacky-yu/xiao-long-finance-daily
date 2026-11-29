@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 08:11:53",
+ "generated_at": "2026/11/29 08:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,60 +1738,76 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI 的价值不在于提效",
+     "link": "https://www.huxiu.com/article/4909244.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 08:16:53 +0800",
+     "summary": "本文来自微信公众号： 闲庭落木 ，作者：余闲庭 很多朋友都知道，我一直坚持认为AI的价值不在于提效。我去年写过一篇文章《变不可能为可能》已经讲过这个观点：提效不带来新需求，而针对已有需求的提效不创造新价值，只会改变价值的分配。我在那篇文章大概讲了下我认为AI真正的价值在于「变不可能为可能」。最近在这个话题上与不少朋友有过讨论，有一些思考，写篇文章记录下。 提效 很多朋友会觉得：提效有价值呀！AI将我之前需要一天的工作一小时就做完了，多出来的时间我可以去做更多的事情呀，怎么会没有价值呢？但这个逻辑的前提是：你多出来的时间可以去做有价值的事儿。这其实比大家想象中更难。事实上，绝大多数的人能产生的「",
+     "source": "虎嗅",
+     "zh": "AI 的价值不在于提效"
+    },
+    {
+     "title": "医疗大模型，频现超千万元订单",
+     "link": "https://www.huxiu.com/article/4909245.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 08:10:45 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：张晓旭，原文标题：《医疗大模型，频现超千万元订单！》 医疗大模型快速发展以来，商业化一直是业界关注的焦点。 过去几年，大模型在招采市场上大多是附属品：项目标的是智算集群、服务器、大模型一体机或区域信息化总包，大模型只是打包在内的一个模块。相比之下，医院更愿意采购一套硬件。 2025年以来，这种情况开始发生变化。越来越多的医疗大模型作为独立的服务标的进入招采市场，采购内容涵盖垂类医学大模型、模型底座、专科智能体、数据标注以及应用开发服务，其中不含或极少包含硬件。 更重要的是，一批千万级订单在此过程中诞生。医疗大模型及应用体系的建设，已经可以不依附硬件而单独卖",
+     "source": "虎嗅",
+     "zh": "医疗大模型，频现超千万元订单"
+    },
+    {
+     "title": "酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布",
+     "link": "https://www.ithome.com/1/034/044.htm",
+     "pubDate": "Sun, 29 Nov 2026 00:04:32 GMT",
+     "summary": "IT之家 11 月 29 日消息，酷态科 10 Ultra 充电器（型号 AD1204U）被曝存在安全隐患，官方在本月早些时候作出回应， 确认产品在极低概率下会出现协议芯片不响应问题 ，导致为耳机、键盘、鼠标等低压设备充电时可能输出异常电压并造成损坏，相关修复固件已通过 OTA 推送。 据多名用户 / 网友 / 博主反馈，酷态科已开启售后服务： ① 支持 18 个月内退货退款； ② 升级固件后可继续使用，支持联系客服申请补偿（提供 3 个小礼品可三选一，含挂绳线、磁吸短线、20W 快充头）。 参考IT之家此前报道，此次问题的公开化源于近期社交平台上集中出现的用户反馈。小红书用户反馈其 10 U",
+     "source": "IT之家",
+     "zh": "酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布"
+    },
+    {
+     "title": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高",
+     "link": "https://www.ithome.com/1/034/043.htm",
+     "pubDate": "Sun, 29 Nov 2026 00:02:32 GMT",
+     "summary": "IT之家 11 月 29 日消息，据路透社 28 日报道，Adobe Analytics 的数据显示，美国“黑色星期五”线上消费额增长 11%， 达到 131 亿美元 （IT之家注：现汇率约合 873.89 亿元人民币） ，高于预期并创下新高 。消费者争相购买热门玩具和搭载 AI 功能的电子设备，同时趁着促销囤积生活必需品，以应对通胀给节日消费预算带来的压力。 Adobe 此前预计当天的线上消费额约为 129 亿美元 （现汇率约合 860.55 亿元人民币） 。为吸引受到通胀和高油价困扰的美国消费者，零售商纷纷推出服装、家电等商品的折扣促销活动，带动消费额超出预期。 Adobe 在报告中指出，",
+     "source": "IT之家",
+     "zh": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高"
+    },
+    {
+     "title": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新",
+     "link": "https://www.ithome.com/1/034/042.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:57:34 GMT",
+     "summary": "IT之家 11 月 29 日消息，如果你的 iPhone Duo 出现内屏开裂问题，需要留意，现阶段苹果会优先维修设备，不再直接更换整机。 这款机型刚出现该故障时，苹果会为受影响的用户直接更换整机。不过如今苹果直营店和苹果授权服务商已经可以订购 iPhone Duo 的维修配件，苹果也通知技术人员，遇到内屏开裂的设备，优先尝试维修，只有必要时才更换整机。 MacRumors 论坛和 Reddit 上已有不少用户提到了这项变动。苹果针对故障 iPhone Duo 的维修方案，一般会更换内屏、带铰链的内屏总成以及两块电池。 有用户提到，如果你的 iPhone Duo 购买了 AppleCare+ ",
+     "source": "IT之家",
+     "zh": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新"
+    },
+    {
+     "title": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
+     "link": "https://www.ithome.com/1/034/041.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:56:08 GMT",
+     "summary": "IT之家 11 月 29 日消息，据《商业内幕》今天（29 日）凌晨报道，美国陆军瞄准了一项有望带来可观收益的业务： AI 数据中心 。 本月早些时候，美国陆军部宣布，公开招募有意租用陆军土地建设数据中心和发电设施的公共机构、非营利组织及私营机构，通过竞争方式遴选项目方案。 可供长期租赁的土地分布在布拉格堡、拉克尔堡和蓝草陆军仓库等多处军事设施内。 美国陆军倾向于 同步建设发电设施和商业数据中心 ，也接受单独建设发电设施的方案。陆军部明确指出，仅建设数据中心的方案将不予考虑。 今年 3 月，美国陆军曾宣布与两家公司达成有条件协议，计划利用军事基地的土地建设和运营超大规模数据中心。 其中，全球投",
+     "source": "IT之家",
+     "zh": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地"
+    },
+    {
+     "title": "韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏",
+     "link": "https://www.ithome.com/1/034/040.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:52:15 GMT",
+     "summary": "IT之家 11 月 29 日消息，近日， 苹果 iPhone Duo 内屏问题再度引发热议。起因是一韩国女主播在直播时，准备展开自己的 iPhone Duo，不料内屏当场“爆裂”。 录屏画面显示，伴随着“咔哒”碎裂声，女主播成功将 iPhone Duo 展开，但在开启瞬间， 内屏中央折叠区域瞬间出现裂纹，并伴有亮线显示异常问题 。同时，内屏也出现了漏液， 且在二次折叠展开后，漏液面积迅速扩大 ，相关过程也被录屏记录了下来。 据IT之家此前报道，苹果首款折叠屏手机 iPhone Duo 在 10 月 23 日正式上市后，有消费者反映手机内屏存在沿折叠区域开裂、出现亮线等问题。 苹果公司在向新华社",
+     "source": "IT之家",
+     "zh": "韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏"
+    },
+    {
+     "title": "黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露",
+     "link": "https://www.ithome.com/1/034/039.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:50:37 GMT",
+     "summary": "IT之家 11 月 29 日消息，据路透社报道，负责 SAT 大学入学考试运营的美国大学理事会表示，黑客侵入了用于新建账号和提交助学金申请的相关系统，这也是近期大型机构接连遭遇网络攻击事件中的最新一起。 据IT之家了解，这家非营利机构同时承办大学先修课程考试，运营一套应用广泛的大学助学金申请服务。其在当地时间周五晚间发布声明称，本次数据泄露事件导致部分用户的基础账号信息暴露，黑客还在部分情况下发起了密码重置操作。 这次攻击瞄准的是美国高等教育体系里一个关键入口。每年有数百万学生使用美国大学理事会的相关服务申请大学、获取学分以及申请助学金。 总部位于纽约的该机构已经暂停新账号注册，作为应对措施。",
+     "source": "IT之家",
+     "zh": "黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露"
+    },
+    {
      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
      "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 23:47:11 +0000",
      "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
      "source": "WIRED",
      "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
-    },
-    {
-     "title": "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录",
-     "link": "https://www.ithome.com/1/034/037.htm",
-     "pubDate": "Sat, 28 Nov 2026 23:37:25 GMT",
-     "summary": "IT之家 11 月 29 日消息，特斯拉目前已在得克萨斯州注册了超过 1000 辆 Cybercab。根据得州机动车管理局（Texas DMV）的数据，特斯拉做今年的感恩节单日注册了创纪录的 285 辆 Cybercab，使总数达到 1107 辆。 这是 Cybercab 注册量迄今最大的单日增幅，也是特斯拉首次跨过 1000 辆的门槛。 这些数字统计的是特斯拉在得州机动车管理局登记了多少辆 Cybercab，而不是此刻正在载客的数量。不过，它们仍能很好地反映车队扩张的速度。 IT之家注意到，上一次官方给出数字是在 10 月，当时特斯拉称有超过 300 辆 Cybercab 在奥斯汀运营。自那",
-     "source": "IT之家",
-     "zh": "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录"
-    },
-    {
-     "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
-     "link": "https://www.ithome.com/1/034/036.htm",
-     "pubDate": "Sat, 28 Nov 2026 23:35:14 GMT",
-     "summary": "“IT早报”时间，大家好，现在是 2026 年 11 月 29 日星期日，今天的重要科技资讯有： 1. 实测电视开机仍有广告引热议：小米客服称可向其申请关闭，消息称海信商场展示机已无广告 11 月 27 日，国家广播电视总局第 17 号令与第 18 号令正式施行，有线电视与 IPTV 广告禁令正式生效。据大风新闻 28 日报道，记者走访商场，实测 10 个品牌的电视机，仅小米电视仍存在开机广告。小米客服对此表示，小米电视属于互联网电视（OTT），用户只能向客服申请关闭开机广告，申请提交后，会在 24 小时内协助关闭。>> 查看详情 2. 仅今年第三季度，SK 海力士员工人均绩效奖金预估可达 2",
-     "source": "IT之家",
-     "zh": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代..."
-    },
-    {
-     "title": "创历史新高！我国新疆油田天然气日产量首次突破 1700 万立方米",
-     "link": "https://www.ithome.com/1/034/035.htm",
-     "pubDate": "Sat, 28 Nov 2026 23:28:46 GMT",
-     "summary": "IT之家 11 月 29 日消息，据央视新闻今天（29 日）早间报道，我国西部千万吨级大油田 —— 新疆油田天然气日产量首次突破 1700 万立方米，创下 投产以来历史最高水平 。 新疆油田地处准噶尔盆地，是国家重要油气生产基地。今年以来，多个区块一批新井陆续投入生产，同时深挖老井产气潜力。 根据中国石油新疆油田勘探事业部天山天然气项目经理部经理杜宗和介绍，通过钻井提速攻关，平均钻井周期 从 400 多天缩短到 210 天左右 ，呼图壁构造带已初步实现 150 天内完钻，超高压、压裂、试气、投产多项指标创造新纪录。 IT之家了解到，新疆油田主要的增产区域集中在天山北麓。此处天然气埋藏条件十分复",
-     "source": "IT之家",
-     "zh": "创历史新高！我国新疆油田天然气日产量首次突破 1700 万立方米"
-    },
-    {
-     "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
-     "link": "https://www.ithome.com/1/034/034.htm",
-     "pubDate": "Sat, 28 Nov 2026 23:27:11 GMT",
-     "summary": "IT之家 11 月 29 日消息，特斯拉正打算收购一家生产人形机器人相关设备的德国企业。据德国《商报》（Handelsblatt）报道，特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）的机床制造商。反垄断机构在周五列出了这笔交易，但没有提供更多细节。 Emag 生产的是用于批量制造金属零部件的机床和生产系统，其中就包括人形机器人所用的驱动系统。 特斯拉近期新设立了一家公司，名为 Tesla Machining Technologies Management SE。这家公司的负责人包括特斯拉德国的销售经理、一名美国机器人工程师，以及柏林超级工厂（",
-     "source": "IT之家",
-     "zh": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控"
-    },
-    {
-     "title": "突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验",
-     "link": "https://www.ithome.com/1/034/033.htm",
-     "pubDate": "Sat, 28 Nov 2026 23:20:00 GMT",
-     "summary": "IT之家 11 月 29 日消息，PS5 越狱玩家正充分利用解密后的 R 星游戏文件，制作出能够突破 30fps 限制的《GTA 6》性能 mod。北京时间今天（29 日）凌晨，自制程序开发者 Sword 则展示了新的成果：游戏画面可以 达到 4K 分辨率和 120fps 。 Sword 此前曾在 PS2 模拟器 PS5SX2 上试验帧生成技术。这次社交媒体流传的视频据称录自 PS5 Pro，而且与其他演示不同，画面输出 并未经过 PC 采集卡增强 。 演示中的帧率无法一直保持在 120fps，绝大多数时候却都能够超过 100fps。只有进入车流密集的繁忙城区后，游戏性能才会下降。 监控数据显",
-     "source": "IT之家",
-     "zh": "突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验"
-    },
-    {
-     "title": "马斯克确认特斯拉 FSD v15 新功能一两周内到来：屏幕上点一下，车自己开过去",
-     "link": "https://www.ithome.com/1/034/032.htm",
-     "pubDate": "Sat, 28 Nov 2026 23:19:37 GMT",
-     "summary": "IT之家 11 月 29 日消息，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 上回复 FSD v15 用户称，“在屏幕上的实景视图（Reality View）里点一个位置、让车开过去”的能力，会在未来一两周内通过一个小版本更新推出。 这是 FSD v15 上周开始推送以来，最早被确认的新功能之一。 IT之家注意到，FSD v15 的泊车已经比早期版本更好。到达目的地时，实景视图会在屏幕上高亮停车场和路边车位，点选其中一个，就等于告诉 FSD 停在哪里。现在它甚至能把车开进家里的车库。 目前还做不到的是，在 FSD 驾驶过程中指定具体车位。车位由 FSD 自己挑，往往会参考用户",
-     "source": "IT之家",
-     "zh": "马斯克确认特斯拉 FSD v15 新功能一两周内到来：屏幕上点一下，车自己开过去"
     },
     {
      "title": "一代人有一代人的文化垃圾",
@@ -1805,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
      "link": "https://github.com/Zabaca/peat",
      "pubDate": "Sat, 28 Nov 2026 22:39:20 +0000",
-     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 12 # Comments: 1",
      "source": "Hacker News",
      "zh": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
     },
@@ -1813,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Leaked Rosstat data reveals 500k Russian war dead",
      "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
      "pubDate": "Sat, 28 Nov 2026 22:36:06 +0000",
-     "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 38 # Comments: 8",
+     "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 54 # Comments: 20",
      "source": "Hacker News",
      "zh": "Leaked Rosstat data reveals 500k Russian war dead"
     },
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "PocketBase has moved off GitHub",
      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
      "pubDate": "Sat, 28 Nov 2026 22:12:15 +0000",
-     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 78 # Comments: 36",
+     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 93 # Comments: 41",
      "source": "Hacker News",
      "zh": "PocketBase has moved off GitHub"
     },
@@ -1877,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Connect to a livestream and make a robot toss balls",
      "link": "https://balltoss.comma.ai/",
      "pubDate": "Sat, 28 Nov 2026 21:07:14 +0000",
-     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 14 # Comments: 2",
+     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 14 # Comments: 4",
      "source": "Hacker News",
      "zh": "Connect to a livestream and make a robot toss balls"
     },
@@ -1960,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Christian Davies / Financial Times : The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom &nbsp; &mdash;&nbsp; Boeing and leading defence contractors wrestle with ballooning backlogs fuelled by a surge i",
      "source": "Techmeme",
      "zh": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)"
-    },
-    {
-     "title": "当治理也成为一种需要增长的能力",
-     "link": "https://www.huxiu.com/article/4909239.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 00:15:01 +0800",
-     "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹 从近期全球AI治理实践，看人工智能、安全科学与制度建设的三种速度 -- 2026年11月22日，OpenAI首席科学家Jakub Pachocki发表了一篇题为《Perplexity and Intelligence》（困惑度与智能）的文章。 有两个不太寻常的细节： 第一，OpenAI主动公开了一部分长期用于衡量内部预训练进展的数据。这些数据具有相当的商业敏感性，因为它们能够帮助竞争对手更加准确地判断OpenAI的技术发展水平。 第二，Pachocki提议，全球前沿模型开发者应该共同建立一套可比较的测量标准，并在此基础上约定某种开发上限。",
-     "source": "虎嗅",
-     "zh": "当治理也成为一种需要增长的能力"
-    },
-    {
-     "title": "胡海泉的碎碎念和南开的过日子课",
-     "link": "https://www.huxiu.com/article/4909238.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 00:12:21 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 十一月下旬的互联网上，两桩看似八竿子打不着的热搜，几乎前后脚撞在了一起。 一头是51岁的胡海泉。这位早年唱红过《奔跑》与《最美》、后来跨界创投圈摸爬滚打了十几年、名下关联着58家企业的老兵，接连在社交平台上发了好几条近乎家常的“碎碎念”视频。 其中一条近两分钟的口播里，他没有提任何一张具体的资产负债表，只是对着镜头叹气说，“这一波啊，几乎没有一个漏网之鱼，绝大多数人都在经受考验”，但财运不好不代表命不好，只是注定要有“深蹲的这一下”。 说到兴起处，他苦笑着自嘲：“年纪大了，深蹲后腿就麻了，扶墙起来都费劲。”他想起自己早年北漂最穷困时住地下室、锅炉",
-     "source": "虎嗅",
-     "zh": "胡海泉的碎碎念和南开的过日子课"
     }
    ]
   },
@@ -1985,6 +1985,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "11 handy ways you can reuse your old iPad",
+     "link": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad/",
+     "pubDate": "Sun, 29 Nov 2026 00:15:00 +0000",
+     "summary": "An old iPad can do a lot more than collect dust and play a game every once in a while. It can even stand in for other costly gadgets.",
+     "source": "Engadget",
+     "zh": "11 handy ways you can reuse your old iPad"
+    },
+    {
+     "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for",
+     "link": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
+     "pubDate": "Sun, 29 Nov 2026 01:09:02 +0100",
+     "summary": "According to a tipster from South Korea, Apple isn't planning the big upgrades for the iPhone Air 2 everyone is anticipating. Earlier rumors suggested that the company is planning to cram in a second speaker and make the phone even thinner, but the most recent report claims that none of these will a",
+     "source": "GSMArena",
+     "zh": "The iPhone Air 2 won't bring the upgrades everyone is hoping for"
+    },
     {
      "title": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125",
      "link": "https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/",
@@ -2048,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "These are the settings to look for in Google Maps and Waze.",
      "source": "Engadget",
      "zh": "How to get warnings about speed cameras in Android Auto"
-    },
-    {
-     "title": "iOS 27 has automatic subtitles, but you can simply turn them off",
-     "link": "https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off/",
-     "pubDate": "Sat, 28 Nov 2026 22:15:00 +0000",
-     "summary": "iOS 27 turns on automatic subtitles but you can switch them off in seconds. Learn how to disable captions and take control of your iPhone experience.",
-     "source": "Engadget",
-     "zh": "iOS 27 has automatic subtitles, but you can simply turn them off"
     },
     {
      "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
@@ -2216,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Apple AirPods Pro 3 were unveiled about a year ago with double the ANC performance, plus improved sound with a wider soundstage and deeper bass compared to the previous generation. Apple AirPods Pro 3 Battery life is 33% better than the Pro 2 buds to boot, lasting up to 8 hours with ANC enabled.",
      "source": "GSMArena",
      "zh": "Deal: the Apple AirPods Pro 3 are 32% off for Amazon Germany's Black Friday week"
-    },
-    {
-     "title": "Samsung is working on Vision mode and Auto portrait for its Camera app",
-     "link": "https://www.gsmarena.com/samsung_is_working_on_vision_mode_and_auto_portrait_for_its_camera_app-news-75679.php",
-     "pubDate": "Sat, 28 Nov 2026 07:07:02 +0100",
-     "summary": "Samsung recently launched the One UI 9.5 beta for the Galaxy S26 series. Today some strings in that software point to two new Camera app features in the works, called Vision mode and Auto portrait. Vision would be a new mode sitting alongside Photo, Video, and the rest. It appears to show an AI-writ",
-     "source": "GSMArena",
-     "zh": "Samsung is working on Vision mode and Auto portrait for its Camera app"
     }
    ]
   },
@@ -2242,52 +2242,12 @@ window.INDUSTRY_DATA = {
      "zh": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days"
     },
     {
-     "title": "广东湛江市徐闻县海域附近发生3.8级左右地震",
-     "link": "http://finance.eastmoney.com/news/11790,202611293942423722.html",
-     "pubDate": "Sun, 29 Nov 2026 07:56:59 +0800",
-     "summary": "中国地震台网自动测定：11月29日07时53分在广东湛江市徐闻县海域附近（北纬20.41度，东经110.62度）发生3.8级左右地震，最终结果以正式速报为准。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "广东湛江市徐闻县海域附近发生3.8级左右地震"
-    },
-    {
-     "title": "英国、法国、澳大利亚、比利时、加拿大、卢森堡、挪威、波兰等八国发表联合声明，呼吁巴勒斯坦于2027年第一季度举行选举",
-     "link": "http://finance.eastmoney.com/news/1959,202611293942423691.html",
-     "pubDate": "Sun, 29 Nov 2026 07:56:23 +0800",
-     "summary": "新华社消息，法国、澳大利亚、比利时、加拿大、卢森堡、挪威、波兰和英国八国外交部长28日发表联合声明，呼吁巴勒斯坦民族权力机构在 2027年第一季度 举行立法委员会选举和总统选举。 八国外长在声明中表示，对巴勒斯坦总统阿巴斯推迟原定11月28日举行的立法委员会选举和原定2027年初举行的总统选举表示遗憾，呼吁各方采取必要措施，推动在整个被占领巴勒斯坦领土举行选举。 声明说， 距巴勒斯坦上一次全国性选举已过去20年 ，举行选举能使巴勒斯坦领导人更新其合法性，从而代表巴勒斯坦人民，对巴勒斯坦民族权力机构重返加沙、恢复其对整个巴勒斯坦领土的管辖权也尤为重要。 八国外长表示，将继续支持巴勒斯坦民族权力机",
-     "source": "东方财富股票",
-     "zh": "英国、法国、澳大利亚、比利时、加拿大、卢森堡、挪威、波兰等八国发表联合声明，呼吁巴勒斯坦于2027年第一季度举行选举"
-    },
-    {
      "title": "全线跳水 超10万人爆仓！比特币再度跌破60000美元",
      "link": "http://finance.eastmoney.com/news/1345,202611293942423443.html",
      "pubDate": "Sun, 29 Nov 2026 07:55:11 +0800",
      "summary": "11月28日消息，刚刚过去的24小时内，加密货币市场全线跳水。截至发稿，比特币跌近4%，价格再度跌至60000美元下方； 以太坊 跌超4%，SOL跌超3%，HYPE跌近5%。 CoinGlass数据显示，最近24小时，共有100805人被爆仓，爆仓总金额为4.12亿美元，多单占比超80%。 近几周加密货币市场表现疲弱。11月27日，美国现货比特币ETF单日净流出3.89亿美元，连续第八个交易日遭遇资金流出；自11月17日起的八个交易日累计流出34.4亿美元，整个11月净流出总额达57.8亿美元。 据券商中国报道，比特币或将录得四年多来最差月度表现。11月迄今，比特币下跌约23%，原因是系列重大",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "全线跳水 超10万人爆仓！比特币再度跌破60000美元"
-    },
-    {
-     "title": "霍尔木兹海峡，传来大消息",
-     "link": "http://finance.eastmoney.com/news/11233,202611293942423591.html",
-     "pubDate": "Sun, 29 Nov 2026 07:54:34 +0800",
-     "summary": "来看最新消息。 伊朗海军司令：伊军事行动最终目标是将美国逐出西亚 据伊朗方面28日消息，伊朗海军司令伊拉尼表示，伊朗“不久后”将开展多项军事行动，“最终目标”是将美国逐出整个西亚地区。 伊拉尼27日接受伊朗媒体采访时说，伊朗最高领袖穆杰塔巴已向伊朗武装力量下达指示，取消军事行动的地理范围限制。伊朗武装力量已接到相关任务指令，将于不久后执行。 随着地理范围限制被取消，伊朗可以投入射程更远的武器装备。 伊拉尼表示，打破美国对伊朗实施的海上封锁并非伊朗军事行动的终点。伊朗武装力量已将美军阻挡在阿拉伯海和印度洋北部，未来将进一步迫使其后撤。伊朗海军将以最高战备状态应对敌方行动。 他说，美军不仅必须撤出",
-     "source": "东方财富股票",
-     "zh": "霍尔木兹海峡，传来大消息"
-    },
-    {
-     "title": "603893，端侧AI龙头，节后6个涨停！最新机构扎堆调研股揭秘",
-     "link": "http://finance.eastmoney.com/news/11134,202611293942423189.html",
-     "pubDate": "Sun, 29 Nov 2026 07:43:17 +0800",
-     "summary": "近一周（11月21日至27日），机构调研个股有120多只， 广信科技 调研机构数最多。 广信科技 有 77家机构调研 ，包括10家证券公司、36家基金、5家保险机构等。2026年1—9月公司实现营业收入7.51亿元，同比增长28.07%；归母净利润1.83亿元，同比增长21.76%，扣非归母净利润1.8亿元，同比增长22.19%。 调研纪要显示，公司募投项目“超/ 特高压 电气绝缘 新材料 产业园建设项目”由全资子公司邵阳 广信科技 有限公司实施，计划于2026年12月进入试生产阶段，2027年项目新增产能将有效释放。 另外，公司 海外业务 正按照计划推进，目前有东欧、美国等地区或国家的新客户",
-     "source": "东方财富股票",
-     "zh": "603893，端侧AI龙头，节后6个涨停！最新机构扎堆调研股揭秘"
-    },
-    {
-     "title": "内塔尼亚胡罕见让步：愿与对手轮流当总理，还让对方先当",
-     "link": "http://finance.eastmoney.com/news/1959,202611293942423294.html",
-     "pubDate": "Sun, 29 Nov 2026 07:42:00 +0800",
-     "summary": "内塔尼亚胡：愿让艾森科特先出任联合政府总理 以色列看守政府总理内塔尼亚胡28日晚发表声明表示，愿意与主要政治对手、获总统授权组阁的正直党领导人艾森科特在拟议的联合政府中轮流出任总理，且 由艾森科特先出任 。 内塔尼亚胡在声明中呼吁双方立即启动真诚、高效的谈判，并表示希望艾森科特也能有“类似的妥协和让步意愿”，以组建一个能够抵御危机、确保以色列安全和未来的联合政府。 以色列议会有120个席位。在10月27日的议会选举中，内塔尼亚胡阵营获53席，艾森科特阵营获48席， 均未达到单独组阁所需的61席门槛 ，不属于任何阵营但反对内塔尼亚胡政府的阿拉伯裔政党占19席。 以色列总统赫尔佐格8日正式授权艾森",
-     "source": "东方财富股票",
-     "zh": "内塔尼亚胡罕见让步：愿与对手轮流当总理，还让对方先当"
     },
     {
      "title": "A股忽悠式增持再现！证监局出手 要求完成增持",
@@ -2472,6 +2432,46 @@ window.INDUSTRY_DATA = {
      "summary": "11月27日晚，多家媒体报道AI（人工智能）视频创作平台LibTV的母公司北京演语科技有限公司（以下简称“演语科技”）完成新一轮近2亿美元融资，投后估值达32亿美元。今年6月份演语科技以20.5亿美元估值完成3亿美元B+轮融资后，不到半年内估值再度跃升。 公开信息显示，演语科技成立于2023年，旗下拥有AI创作社区LiblibAI、设计智能体星流（海外版Lovart）和一站式AI视频创作平台LibTV。其中，LibTV已成为公司最大收入来源，...",
      "source": "经济观察网",
      "zh": "AI视频应用赛道再现大额融资 能否驱动AI短剧制作成本下降？"
+    },
+    {
+     "title": "资产负债统筹能力检验险企治理水平",
+     "link": "http://www.eeo.com.cn/2026/1128/1106824.shtml",
+     "pubDate": "Sat, 28 Nov 2026 21:46:16 +0800",
+     "summary": "■冷翠华 《保险公司资产负债管理办法》（以下简称《办法》）将于2027年1月1日起施行。《办法》进一步强化资产负债管理工作的重要性，压实保险公司董事会最终责任。资产负债管理成效，正是衡量保险公司治理成色的一把尺子，保险公司需要多维度完善机制，做好资产负债管理。 压实各层级责任，理顺资产负债管理的治理结构。保险公司董事会要统筹审定资产负债战略、重大产品方案、长期资产配置政策，持续跟踪错配风险...",
+     "source": "经济观察网",
+     "zh": "资产负债统筹能力检验险企治理水平"
+    },
+    {
+     "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+     "link": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
+     "pubDate": "Sat, 28 Nov 2026 13:00:02 GMT",
+     "summary": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
+     "source": "CNBC",
+     "zh": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment"
+    },
+    {
+     "title": "2027款岚图泰山开启预售 预售价43.99万元",
+     "link": "http://www.eeo.com.cn/2026/1128/1106814.shtml",
+     "pubDate": "Sat, 28 Nov 2026 20:45:47 +0800",
+     "summary": "智能化方面，新车搭载华为乾崑智驾ADS5四激光方案、鸿蒙座舱HarmonySpace6及双15.6英寸华为车载智慧双联屏。座舱采用六座布局，提供AI云舒座椅、双享零重力座椅、32扬声器Voyah Sound音响、13L双开门冷暖冰箱和二排21.4英寸顶屏等配置。",
+     "source": "经济观察网",
+     "zh": "2027款岚图泰山开启预售 预售价43.99万元"
+    },
+    {
+     "title": "尚界Z7T星野套装亮相广州车展",
+     "link": "http://www.eeo.com.cn/2026/1128/1106813.shtml",
+     "pubDate": "Sat, 28 Nov 2026 20:45:37 +0800",
+     "summary": "尚界表示后续将推出多款新车型。其中，中大型SUV尚界Z9已完成公示，车长超5.1米、轴距超3米，提供双电机及5/6座可选布局。渠道方面，尚界将推进专网建设。",
+     "source": "经济观察网",
+     "zh": "尚界Z7T星野套装亮相广州车展"
+    },
+    {
+     "title": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级",
+     "link": "http://www.eeo.com.cn/2026/1128/1106812.shtml",
+     "pubDate": "Sat, 28 Nov 2026 20:45:20 +0800",
+     "summary": "长安汽车表示，未来将持续推进L3、L4级自动驾驶牌照申报，并加速新能源“香格里拉”计划、全球化“海纳百川”计划落地。",
+     "source": "经济观察网",
+     "zh": "长安汽车发布天枢领航Ultra 2.0  Pro版城区NCA开启OTA升级"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/30 02:23:16",
+ "generated_at": "2026/11/30 02:32:01",
  "recent_days": 7,
  "industries": [
   {
@@ -361,6 +361,22 @@
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
+     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
+     "source": "Electronics Weekly",
+     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
+    },
+    {
+     "title": "Struggling Celerons",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
+     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Struggling Celerons"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -375,6 +391,38 @@
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
+    },
+    {
+     "title": "Kontron KBox industrial computer platform targets robotics and AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
+     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
+    },
+    {
+     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
+     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
+     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
+     "source": "Electronics Weekly",
+     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
+    },
+    {
+     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
+     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
+    },
+    {
+     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
+     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
+     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -447,46 +495,6 @@
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
-    },
-    {
-     "title": "AI Can Read The Code, But Can It Understand The Chip?",
-     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
-     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
-    },
-    {
-     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
-     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
-     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
-     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -633,6 +641,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+     "link": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/",
+     "pubDate": "Sun, 29 Nov 2026 18:25:14 +0000",
+     "summary": "For the past few weeks, we’ve been asking Electrek readers what the majority Democrats of the incoming Congress should get to work doing about EVs, now that they have the numbers to push back against an administration that’s seemed determined to keep oil in the driver’s seat. After more than 2,500 r",
+     "source": "Electrek",
+     "zh": "Survey Sunday: the long-awaited blue wave is finally here – now what?"
+    },
+    {
      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
      "pubDate": "Sun, 29 Nov 2026 17:35:00 +0000",
@@ -711,14 +727,6 @@
      "summary": "The battery chemistry helps keep costs low. The prismatic cell takes the advantages far beyond that.",
      "source": "InsideEVs",
      "zh": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible"
-    },
-    {
-     "title": "Harbinger scores $340M in latest funding rounds [update]",
-     "link": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
-     "pubDate": "Sat, 28 Nov 2026 13:40:00 +0000",
-     "summary": "Electric truck maker Harbinger has been racking up wins in recent months, and after scoring a $300 million order from international shipping giant FedEx and a defense contract with the US military, the company has drummed up another $240 million in Series D funding. UPDATE 28NOV2026 : now, they’ve g",
-     "source": "Electrek",
-     "zh": "Harbinger scores $340M in latest funding rounds [update]"
     },
     {
      "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
@@ -1729,6 +1737,22 @@
    "total": 18,
    "items": [
     {
+     "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+     "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+     "pubDate": "Sun, 29 Nov 2026 18:23:27 +0000",
+     "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+     "source": "Ars Technica",
+     "zh": "Review: VisionQuest is a satisfying end to WandaVision trilogy"
+    },
+    {
+     "title": "中国客车出海的双雄，利润差距怎么这么大？",
+     "link": "https://www.huxiu.com/article/4909358.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 02:22:13 +0800",
+     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2025年，宇通客车营业收入414.26亿元，归母净利润55.54亿元；金龙汽车集团营业收入245.47亿元，归母净利润4.68亿元。两家公司的收入规模只差1.69倍，净利润却差出11.87倍。 如果扣除政府补助、资产处置等非经常性损益，宇通2025年的主营利润为45.80亿元，金龙只有1.99亿元，差距扩大到23倍。 进入2026年，这种分化没有因为行业周期变化而缩小，反而在最新披露的三季报里表现得更明显。 2026年前三季度，宇通客车实现营业收入258.16亿元，归母净利润31.84亿元，扣非净利润30.99亿元，同比增长18.45%",
+     "source": "虎嗅",
+     "zh": "中国客车出海的双雄，利润差距怎么这么大？"
+    },
+    {
      "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one&apos;s capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
      "link": "https://www.techmeme.com/261129/p11#a261129p11",
      "pubDate": "Sun, 29 Nov 2026 13:10:00 -0500",
@@ -1951,22 +1975,6 @@
      "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 ",
      "source": "Solidot",
      "zh": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持"
-    },
-    {
-     "title": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？",
-     "link": "https://www.baijing.cn/question/639055",
-     "pubDate": "Sun, 29 Nov 2026 09:39:18 +0000",
-     "summary": "我们做南非独立站，主卖手机配件，团队6人，月投放预算约1.2万美元，Google和Meta都跑，最近CPA从90兰特涨到180兰特，转化率从2.1%掉到1.3%。排查下来发现约翰内斯堡和开普敦以外订单的签收时长普遍要9-12天，客户在结账页看到预计送达就直接跳出。已经试过换本地仓和改运费门槛，但本地仓只覆盖豪登省，其他区域还是慢。现在卡在是继续加预算压CPA，还是先砍掉偏远地区投放保时效口碑，这个取舍的判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？"
-    },
-    {
-     "title": "ATT 弹窗后买量归因掉了一半，北美 6 人小团队该怎么排投放节奏？",
-     "link": "https://www.baijing.cn/question/639054",
-     "pubDate": "Sun, 29 Nov 2026 09:16:08 +0000",
-     "summary": "我们是一款在北美（美国 / 加拿大）上线的 SLG 手游，目前处于起量阶段，投放和运营一共 6 个人，其中专门盯买量的只有 2 人，月投放预算大概 15 万美元，主要跑 Meta 和 Google UAC，归因用 AppsFlyer。iOS 端 ATT 弹窗上线后，我们观察到归因回传的安装数比 SKAdNetwork 侧低了约 40%，两边对不上，导致优化师每天要花大量时间手动核对，原本计划的一周两次素材迭代也排不出来。我们试过在 ATT 弹窗前置加引导页、把预算往安卓倾斜，也试过让优化师只看 SKAN 的粗粒度回传，但安卓量级撑不起整体回收，SKAN 又看不到关键行为，卡在不知道该按哪套口径",
-     "source": "白鲸出海",
-     "zh": "ATT 弹窗后买量归因掉了一半，北美 6 人小团队该怎么排投放节奏？"
     }
    ]
   },
@@ -1976,6 +1984,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
+     "link": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/",
+     "pubDate": "Sun, 29 Nov 2026 18:15:00 +0000",
+     "summary": "A problematic graphics card doesn't necessarily mean you have to rush out and buy a replacement, as some issues are reasonably easy and cheap to fix.",
+     "source": "Engadget",
+     "zh": "When is it worth investing in a graphics card repair vs. buying a new one?"
+    },
     {
      "title": "What was the best phone of 2026? Vote for your favorites",
      "link": "https://www.gsmarena.com/what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635.php",
@@ -2023,14 +2039,6 @@
      "summary": "Random PC wakeups are annoying, but they usually have a clear cause. Windows can help you identify what needs to change.",
      "source": "Engadget",
      "zh": "Why your desktop PC keeps waking up by itself (and how to make it stop)"
-    },
-    {
-     "title": "10 uses for NFC tags in and around your home",
-     "link": "https://www.engadget.com/2328181/nfc-tags-practical-home-use/",
-     "pubDate": "Sun, 29 Nov 2026 17:15:00 +0000",
-     "summary": "NFC tags offer tons of great uses around your house, whether that's in the kitchen, your bedroom or attached to appliances.",
-     "source": "Engadget",
-     "zh": "10 uses for NFC tags in and around your home"
     },
     {
      "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
@@ -2273,12 +2281,28 @@
      "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
     },
     {
+     "title": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%",
+     "link": "http://finance.eastmoney.com/news/1438,202611303942553630.html",
+     "pubDate": "Mon, 30 Nov 2026 01:52:21 +0800",
+     "summary": "西班牙内政部初步数据显示，截至下午6点，西班牙大选投票率为67.7%，而2023年同期为53.1%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%"
+    },
+    {
      "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
      "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
      "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
      "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
      "source": "经济观察网",
      "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
+    },
+    {
+     "title": "厦门航空开通至埃塞俄比亚航线",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942551032.html",
+     "pubDate": "Mon, 30 Nov 2026 01:42:14 +0800",
+     "summary": "由厦门航空执飞的MF807航班28日自厦门高崎国际 机场 起飞，于29日凌晨降落在埃塞俄比亚首都亚的斯亚贝巴。这是厦航开辟的首条非洲航线，架起联通中非的“空中丝路”新通道。 航班落地后，亚的斯亚贝巴博莱国际 机场 以“水门仪式”迎接飞机，欢迎旅客的到来。 厦门是21世纪海上丝绸之路重要支点城市，厦门－亚的斯亚贝巴航线的开通，是共建“ 一带一路 ”互联互通的又一新举措。该航线将赋能中非人员和经贸往来，助力中国东南沿海地区优势产业开拓非洲市场，推动非洲特色产品便捷进入中国大市场，为双方投资合作、项目落地、产业链对接提供坚实支撑。 据介绍，厦航厦门－亚的斯亚贝巴航线采用 波音 787梦想飞机执飞，每",
+     "source": "东方财富股票",
+     "zh": "厦门航空开通至埃塞俄比亚航线"
     },
     {
      "title": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats",
@@ -2289,12 +2313,44 @@
      "zh": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats"
     },
     {
+     "title": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942546696.html",
+     "pubDate": "Mon, 30 Nov 2026 01:29:31 +0800",
+     "summary": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会"
+    },
+    {
+     "title": "缅甸中部一客车侧翻坠入山谷 致22死14伤",
+     "link": "http://finance.eastmoney.com/news/11790,202611303942545248.html",
+     "pubDate": "Mon, 30 Nov 2026 01:22:30 +0800",
+     "summary": "缅甸消防部门29日晚发布消息称，当日19时50分曼德勒省彬乌伦镇路段发生一起长途客车侧翻坠入山谷事故，已造成22人死亡、14人受伤。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "缅甸中部一客车侧翻坠入山谷 致22死14伤"
+    },
+    {
      "title": "White House signals tighter chip controls as Nvidia faces congressional scrutiny",
      "link": "https://seekingalpha.com/news/4677138-white-house-signals-tighter-chip-controls-as-nvidia-faces-congressional-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 12:10:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "White House signals tighter chip controls as Nvidia faces congressional scrutiny"
+    },
+    {
+     "title": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实",
+     "link": "http://finance.eastmoney.com/news/1354,202611303942541950.html",
+     "pubDate": "Mon, 30 Nov 2026 01:08:53 +0800",
+     "summary": "SpaceX 回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实"
+    },
+    {
+     "title": "内塔尼亚胡与埃森科特面谈后，“双方将不再举行进一步会晤”",
+     "link": "http://global.eastmoney.com/news/11798,202611303942549965.html",
+     "pubDate": "Mon, 30 Nov 2026 01:08:47 +0800",
+     "summary": "据央视新闻报道，当地时间11月29日，以色列看守政府总理内塔尼亚胡与获以总统授权组阁的正直党领导人埃森科特在特拉维夫举行会面。会后，内塔尼亚胡领导的利库德集团和正直党发表联合声明称，此次会谈以安全简报开场，随后转入关于组建跨阵营大联合政府的讨论。 会谈在务实氛围中进行，双方均努力弥合彼此间存在的巨大分歧。 声明未再披露其他内容。 有消息称，埃森科特在会谈中向内塔尼亚胡表示，他目前更专注于同反对派阵营内的政治伙伴合作，他欢迎内塔尼亚胡领导的利库德集团在新政府正式成立后再加入。 他还表示，双方将不再举行进一步会晤。 另据新华社援引以色列媒体29日报道，内塔尼亚胡与艾森科特就组建“民族团结政府”举行",
+     "source": "东方财富股票",
+     "zh": "内塔尼亚胡与埃森科特面谈后，“双方将不再举行进一步会晤”"
     },
     {
      "title": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook",
@@ -2385,6 +2441,22 @@
      "zh": "A stock-market bottom could be forming — but the Fed remains a wild card"
     },
     {
+     "title": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942510231.html",
+     "pubDate": "Sun, 29 Nov 2026 21:18:56 +0800",
+     "summary": "近日， 弘信电子 （300657.SZ）公告称，控股子公司无锡燧弘华创科技有限公司与Z公司签署《算力技术服务协议》，合同含税总金额为7.45亿元，无锡燧弘将向Z公司提供算力技术服务。 值得注意的是，客户Z公司经营主要涉及具身智能及 物理AI ， 近几年A股上市公司频繁签下的算力大单中，明确指向具身智能及 物理AI 领域客户的并不多见。 本周举行的2026 物理AI 产业峰会上，财联社记者获悉，AI基础设施及智算云服务商九章云极与深圳市龙华区工业和信息化局、北京清程智汇有限公司、 怡亚通 （002183.SZ）签署物理AI工厂项目战略合作协议，目标打造物理AI一体化项目；另分别与 佳都科技 （6",
+     "source": "东方财富资讯",
+     "zh": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？"
+    },
+    {
+     "title": "美联储加息大消息！重大节点即将来袭！",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942507828.html",
+     "pubDate": "Sun, 29 Nov 2026 21:08:21 +0800",
+     "summary": "上周，AI相关个股剧烈波动，牵动着全球投资者情绪。进入本周，市场焦点转向美国月度就业报告，以及该数据对美联储加息路径的潜在影响。 北京时间周五（12月4日）晚间，美国将公布11月非农就业报告。这份报告将是美联储12月8日至9日政策会议前最受关注的经济数据。若数据显示经济日益过热，可能促使美联储更偏鹰派，从而给本已受挫的股市再添压力。 非农数据成关键变量 Wealth Enhancement高级投资策略师Ayako Yoshioka表示，强劲的增长背景只会给美联储另一个更有信心加息的理由。“因此，对股市而言，这是一把双刃剑。” 根据LSEG的调查，经济学家预计，美国11月非农就业人数将增加9万，",
+     "source": "东方财富资讯",
+     "zh": "美联储加息大消息！重大节点即将来袭！"
+    },
+    {
      "title": "Netflix&apos;s gaming strategy is maturing. Will it pay off?",
      "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
      "pubDate": "Sun, 29 Nov 2026 13:00:01 GMT",
@@ -2399,70 +2471,6 @@
      "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
      "source": "Financial Times",
      "zh": "Europe needs to learn to choose greed over fear"
-    },
-    {
-     "title": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连",
-     "link": "https://wallstreetcn.com/articles/3786940",
-     "pubDate": "Sun, 29 Nov 2026 20:38:21 +0800",
-     "summary": "德国软件巨头SAP证实遭遇网络安全事件，黑客利用窃取的员工凭证入侵其GitHub开发环境，复制并篡改源代码。SAP在其企业资料中称，全球最大的100家企业中有99家运行其软件，此次事件波及范围之广引发高度关注。 SAP在上周五（11月27日）发给BleepingComputer的声明中表示， “根据我们迄今为止的调查，我们未发现客户业务数据遭到未经授权访问的证据” ，并称公司已检测到可疑活动，并采取紧急措施保护客户。但SAP发言人拒绝透露哪些系统受到波及，也未说明从其GitHub代码库拉取代码的客户是否需要采取任何行动。 据德国《明镜》周刊（Der Spiegel）援引内部备忘录及公司内部人士",
-     "source": "华尔街见闻",
-     "zh": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连"
-    },
-    {
-     "title": "Democrats to target tax loophole beloved by US tech billionaires",
-     "link": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 12:01:40 GMT",
-     "summary": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
-     "source": "Financial Times",
-     "zh": "Democrats to target tax loophole beloved by US tech billionaires"
-    },
-    {
-     "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
-     "link": "https://wallstreetcn.com/articles/3786939",
-     "pubDate": "Sun, 29 Nov 2026 19:56:21 +0800",
-     "summary": "随着韩国股市经历剧烈波动，韩国金融业正考虑大幅增加资金承诺， 韩国股市救市基金规模有望翻倍至约20万亿韩元（约合150亿美元） 。 据彭博社11月29日报道，韩联社援引行业消息人士报道， 韩国五大金融集团正考虑将各自对稳定基金的承诺出资额度提高至最高2万亿韩元 。加上其他贷款机构、保险公司和证券公司的资金承诺，这一举措将使该基金目前10.76万亿韩元的承诺资本规模接近翻倍。 这一救市举措的酝酿背景是韩国基准股指Kospi在2026年经历了罕见的暴涨与暴跌。在创纪录的 1540亿美元外资流出 的冲击下，该指数在抹去由全球人工智能交易热潮带来的大部分涨幅后，引发了市场对2027年前景的担忧。 韩国",
-     "source": "华尔街见闻",
-     "zh": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元"
-    },
-    {
-     "title": "2027见闻历，财经人的桌面必备“神历”",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Sun, 29 Nov 2026 19:16:19 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
-     "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
-     "link": "https://wallstreetcn.com/articles/3786937",
-     "pubDate": "Sun, 29 Nov 2026 19:09:43 +0800",
-     "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄仁勋与英伟达。 黄仁勋将出席参议院银行委员会听证，围绕“保护美国AI优势：监督出口管制”作证，此前先接受众议院闭门问询； 同周英伟达GTC华盛顿AI大会、亚马逊AWS re:Invent大会、硅谷人形机器人峰会同启，GTC主题演讲改由Ian",
-     "source": "华尔街见闻",
-     "zh": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会"
-    },
-    {
-     "title": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
-     "link": "https://wallstreetcn.com/articles/3786936",
-     "pubDate": "Sun, 29 Nov 2026 19:08:51 +0800",
-     "summary": "Claude蓄意破坏AI研究？A社回应了。 这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。 并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。 也是投上毒了。 面对愈演愈烈的声讨，Anthropic官方连发数帖紧急公关，表示绝对不是故意为之： Claude没有接受过任何破坏工作的训练。 是的，它有时会犯错，其他智能体可能会发现这些错误，但这并非蓄意破坏。 另一边，Cmpnd创始人Drew Breunig也公开发文为Claude站台，直言： 逼问一个模型根本无法",
-     "source": "华尔街见闻",
-     "zh": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错"
-    },
-    {
-     "title": "野村下调英伟达Rubin今年出货预期19%，SpaceX撑起明年增长",
-     "link": "https://wallstreetcn.com/articles/3786932",
-     "pubDate": "Sun, 29 Nov 2026 18:44:16 +0800",
-     "summary": "英伟达下一代Rubin芯片量产进度受阻，野村证券大幅下调2026年出货预期，同时将2027年增长押注于SpaceX的激进扩张计划，但2028年的隐忧已经浮出水面。 野村证券在最新研报中 将2026年Rubin及Rubin Ultra供应预测下调19%，至163万颗，此前预期为202万颗。 一系列零部件问题导致部分机架交付从2026年底推迟至2027年初。与此同时，野村将2026年NVL72机架预测从62000台小幅下调至60000台，但随即将2027年预测从66000台上调至75000台，增量需求主要来自马斯克旗下SpaceX的大规模扩容计划。 在市场影响层面，野村预计2027年全球AI服务器",
-     "source": "华尔街见闻",
-     "zh": "野村下调英伟达Rubin今年出货预期19%，SpaceX撑起明年增长"
-    },
-    {
-     "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-     "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-     "pubDate": "Sun, 29 Nov 2026 09:49:53 GMT",
-     "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-     "source": "CNBC",
-     "zh": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington"
     }
    ]
   },

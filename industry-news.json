@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 11:31:46",
+ "generated_at": "2026/11/29 11:51:42",
  "recent_days": 7,
  "industries": [
   {
@@ -329,22 +329,6 @@
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
-     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
-     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
-     "source": "Electronics Weekly",
-     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
-    },
-    {
-     "title": "Struggling Celerons",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
-     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Struggling Celerons"
-    },
-    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -367,38 +351,6 @@
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
-    },
-    {
-     "title": "Kontron KBox industrial computer platform targets robotics and AI",
-     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
-     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
-    },
-    {
-     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
-     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
-     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
-     "source": "Electronics Weekly",
-     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
-    },
-    {
-     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
-     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
-    },
-    {
-     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
-     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
-     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -495,6 +447,46 @@
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
+    },
+    {
+     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
+     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
+     "source": "Semiconductor Today",
+     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
+    },
+    {
+     "title": "Why AI Struggles To Reuse Chip Designs",
+     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
+     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Why AI Struggles To Reuse Chip Designs"
+    },
+    {
+     "title": "AI Vs. High-Level Synthesis",
+     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
+     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Vs. High-Level Synthesis"
+    },
+    {
+     "title": "AI Can Read The Code, But Can It Understand The Chip?",
+     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
+     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
+    },
+    {
+     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
+     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
+     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
+     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1737,6 +1729,30 @@
    "total": 18,
    "items": [
     {
+     "title": "真人秀正在成为当下最重要的社会文本？",
+     "link": "https://www.huxiu.com/article/4909255.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 11:33:20 +0800",
+     "summary": "本文来自微信公众号： 界面文化 ，作者：界面文化组，主持人：王鹏凯，本期嘉宾：李欣媛、丁欣雨、侯嘉煜、王鹏凯， 题图来自：视觉中国 过去几年，从《后会友期》《再见爱人》到《花儿与少年》，再到海外的《换乘恋爱》《思想验证区域》，社会讨论好像总会被这些现象级真人秀占据，又或者是张家齐、房主任等在某期真人秀中因争议出圈的公共人物，人们乐此不疲地考察节目细节，争论亲密关系、阶级乃至人性的种种问题。真人秀似乎或主动、或被动地被赋予了这样的责任和期待，并成为了当下最重要的社会文本。 本期节目从过去几年引发过剧烈社会讨论的真人秀出发，探讨为什么真人秀会成为人们讨论公共问题的中心。相比于电影、电视剧、纪录片、",
+     "source": "虎嗅",
+     "zh": "真人秀正在成为当下最重要的社会文本？"
+    },
+    {
+     "title": "Temu 美国全托管备货后动销慢，回款周期压到 45 天该怎么选品？",
+     "link": "https://www.baijing.cn/question/639040",
+     "pubDate": "Sun, 29 Nov 2026 03:30:58 +0000",
+     "summary": "Temu 美国站全托管上线三个月，团队 6 人，主做厨房小工具，首批备了 12 个 SKU 到平台仓，结果只有 2 个动销起来，其余 10 个一个月内销量跌到个位数。平台结算回款周期大概 45 天，仓储和头程费用已经压了近 20 万现金流。试过按平台热搜词换主图和调价，也参考了同类爆款的评价做微调，但新上的 5 个款依旧起不来。现在卡在选品判断上：全托管模式下看不到终端用户画像，只能靠平台选品中心和竞品销量猜。想问在这种回款周期下，选品该优先看动销速度还是毛利空间来筛？",
+     "source": "白鲸出海",
+     "zh": "Temu 美国全托管备货后动销慢，回款周期压到 45 天该怎么选品？"
+    },
+    {
+     "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
+     "link": "https://www.huxiu.com/article/4909265.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 11:30:09 +0800",
+     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 职场有时像一场猜谜游戏：领导不出题，员工得答对；答错了，还要被批评不机灵。题目藏在一个眼神、一句“你看着办”里，答案只有领导知道。 最近董明珠和魏建军直播，就把这门隐形课程搬到了镜头前。 体验格力咖啡机器人时，员工提前备好了咖啡。董明珠发现没有现场演示制作过程，当场破防爆了粗口。有人开始替董总解释：老板明显是想展示机器，员工却只想着给客人准备咖啡，没领会“真正的任务”，没有“眼力见”。 这套逻辑并不陌生。 小时候，长辈教我们要懂事、有眼力见、会察言观色；长大后，职场把它包装成主动性、情商和职业素养。可企业一边要求员工揣摩领导，一边又要求他们独",
+     "source": "虎嗅",
+     "zh": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价"
+    },
+    {
      "title": "谁是窃密者？OpenAI正面硬刚苹果，引爆AI主权暗战",
      "link": "https://www.tmtpost.com/8221662.html",
      "pubDate": "Sun, 29 Nov 2026 11:23:18 +0800",
@@ -1852,7 +1868,7 @@
      "title": "Attention Kmart shoppers – music played over the store PA",
      "link": "https://www.attentionshoppers.net/",
      "pubDate": "Sun, 29 Nov 2026 02:24:23 +0000",
-     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 15 # Comments: 2",
+     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 19 # Comments: 3",
      "source": "Hacker News",
      "zh": "Attention Kmart shoppers – music played over the store PA"
     },
@@ -1897,22 +1913,6 @@
      "zh": "有多少“924”可以重来｜财经峰评"
     },
     {
-     "title": "为什么厉娜记得许飞告密，却不记得许飞给她写过歌？",
-     "link": "https://www.huxiu.com/article/4909256.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 10:12:15 +0800",
-     "summary": "本文来自微信公众号： 果壳 ，作者：Margaret，编辑：李小葵 最近的大型悬疑综艺《后会友期》，嘉宾个个都像患上了健忘症。 厉娜一口咬定许飞没给她写过歌，但16年前，许飞不仅当面唱过一首为厉娜量身定制的歌，厉娜当时还在一旁回应：“马上三月份听到的就是厉娜的版本。” 之前在悬崖小屋，张萌提到，马天宇删除她的微信后没有向她本人道歉，反而向她老公表达了歉意。但马天宇完全不记得这件事。 这些对不上账的事情，究竟是综艺效果，还是双方都真心相信自己的记忆？ 是不是更悬疑了？接下来，我们把这份悬疑感转移到你自己身上。 1 《神探狄仁杰》中，狄仁杰经常说的一句话是“元芳你怎么看”，对吗？ 点击空白处查看答",
-     "source": "虎嗅",
-     "zh": "为什么厉娜记得许飞告密，却不记得许飞给她写过歌？"
-    },
-    {
-     "title": "爆品+跨界是个伪命题：错不在“跨界”，在入口挂错了名字",
-     "link": "https://www.huxiu.com/article/4909253.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 10:05:48 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 “爆品获客+跨界盈利”这组词流通得太广，广到很少有人停下来问一句：它举的那些案例，到底是不是“爆品”。Costco的4.99美元烤鸡、蜜雪冰城的4元柠檬水、山姆的瑞士卷——这些被反复引用的“爆品”，和抖音上八个月换一轮的美妆白牌，在商业结构上没有任何共同点。把它们放进同一个词里，等于把两种时间方向相反的东西焊在一起，然后宣称它们构成一条通往后端盈利的路径。这条路径在命名的那一步就已经断了。 一、爆品靠的是“你还不知道”，而“你还不知道”这件事会自己消失 爆品的成立基础是认知差。消费者在付款那一刻无法完整判断产品的真实表现，推动他完成交易的是成分",
-     "source": "虎嗅",
-     "zh": "爆品+跨界是个伪命题：错不在“跨界”，在入口挂错了名字"
-    },
-    {
      "title": "过去五年A股一级行业市销率（PS）估值的变化趋势与周期规律",
      "link": "https://www.tmtpost.com/8221731.html",
      "pubDate": "Sun, 29 Nov 2026 10:03:29 +0800",
@@ -1953,28 +1953,20 @@
      "zh": "肯尼亚 M-Pesa 收款对接卡在验证，备货和退货怎么算？"
     },
     {
-     "title": "北美 SaaS 做 PLG，付费投放 CPA 冲到 180 美元正常吗？",
-     "link": "https://www.baijing.cn/question/639034",
-     "pubDate": "Sun, 29 Nov 2026 00:58:08 +0000",
-     "summary": "我们做面向北美中小团队的协作类 SaaS，产品已上线 8 个月，处于起量阶段，团队 6 人，月投放预算约 1.5 万美元。最近一个月在 LinkedIn 和 Google 搜索投自助注册，注册 CPA 从 60 美元涨到 180 美元，试用转付费只有 4%，免费版自然流量又起不来。已经试过换落地页文案、把 CTA 从 demo 改成免费试用、砍掉一部分宽泛关键词，但 CPA 没降。现在纠结是继续加预算压渠道，还是先把 PLG 的激活环节补上再投。想直接问：在北美做 PLG，付费渠道的 CPA 到多少就该停投转产品驱动？",
-     "source": "白鲸出海",
-     "zh": "北美 SaaS 做 PLG，付费投放 CPA 冲到 180 美元正常吗？"
+     "title": "Cryptography Incident Review Group",
+     "link": "https://cirg.org/",
+     "pubDate": "Sun, 29 Nov 2026 01:10:45 +0000",
+     "summary": "Article URL: https://cirg.org/ Comments URL: https://news.ycombinator.com/item?id=50683945 Points: 9 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Cryptography Incident Review Group"
     },
     {
      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
      "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
      "pubDate": "Sun, 29 Nov 2026 00:57:07 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 41 # Comments: 23",
+     "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 48 # Comments: 26",
      "source": "Hacker News",
      "zh": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter"
-    },
-    {
-     "title": "Lua as a Query Language",
-     "link": "https://remy.wang/blog/lua-ql.html",
-     "pubDate": "Sun, 29 Nov 2026 00:09:06 +0000",
-     "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 39 # Comments: 11",
-     "source": "Hacker News",
-     "zh": "Lua as a Query Language"
     }
    ]
   },
@@ -2233,6 +2225,70 @@
    "total": 13,
    "items": [
     {
+     "title": "开机广告禁令落地 电视观众还会回来吗？",
+     "link": "http://hk.eastmoney.com/news/11362,202611293942442560.html",
+     "pubDate": "Sun, 29 Nov 2026 11:37:00 +0800",
+     "summary": "11月27日，国家广电总局第17号令、第18号令正式施行，明确有线电视和IPTV运营服务提供者 不得播放开机广告 。然而，新规实施首日，部分消费者发现，打开电视，熟悉的广告画面依然存在。 有媒体记者28日对长虹、海信、小米、三星等10个品牌的电视进行实测，发现只有小米电视开机后仍进入广告页面。对此，小米客服回应称，小米电视属于互联网OTT电视，与此次新规直接规范的有线电视、IPTV运营服务有所区别。 用户可以提供MAC地址申请关闭开机广告，通常24小时内协助处理，但目前没有推出新版本更新开机广告系统的计划。 一纸禁令，让电视开机广告再次成为焦点，也暴露出一个现实问题：对消费者来说，电视就是电视",
+     "source": "东方财富股票",
+     "zh": "开机广告禁令落地 电视观众还会回来吗？"
+    },
+    {
+     "title": "高盛交易员：市场等着“沃什救市”",
+     "link": "https://wallstreetcn.com/articles/3786926",
+     "pubDate": "Sun, 29 Nov 2026 11:34:07 +0800",
+     "summary": "高盛宏观策略团队在最新报告中指出， 市场正在“寻找一个锚”。 此前被视为足以止跌的三大支撑—— 估值大幅下修、对冲基金去杠杆、盈利强劲增长—— 均已到位，却仍未能托住市场，投资者正急切寻找宏观层面的支撑，即所谓的“沃什看跌期权”（Warsh Put）。 高盛宏观策略师Cosimo Codacci-Pisanelli与Rikin Shah在周五（11月27日）半日交易前发出的最新《宏观路线图》报告中写道， 始于10月的这轮下跌最初被解释为仓位与技术的调整、中期选举前的“健康回调”，如今已演变为对AI交易的更深层争论。 标普500远期市盈率年内已下修25%至16倍，三季度每股盈利同比增长超过30%",
+     "source": "华尔街见闻",
+     "zh": "高盛交易员：市场等着“沃什救市”"
+    },
+    {
+     "title": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
+     "link": "http://finance.eastmoney.com/news/1355,202611293942442118.html",
+     "pubDate": "Sun, 29 Nov 2026 11:29:38 +0800",
+     "summary": "中新网海口11月29日电 (记者 王子谦)海南全岛封关运作即将满一年，有意“掘金”自贸港的市场主体关注开放机遇。中共海南省委深改办(自贸港工委办)副主任王奉利28日说，海南推动政策从制度文本走向产业场景、从单项优惠走向系统集成，让企业真正用得上、用得好。 “高标准建设海南 自由贸易港 ”(西安市)专场新闻发布会28日举行。会上介绍， 海南自贸 港建设以来，以“零关税、低税率”和“贸易、投资、跨境资金流动、人员进出、运输来往自由便利及 数据安全 有序流动”为主要特征的自贸港政策制度体系初步建立。封关运作后，海南放大自贸港政策作为高质量发展提质器和加速器的效应，加快将政策优势转化为产业发展动能。 ",
+     "source": "东方财富股票",
+     "zh": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”"
+    },
+    {
+     "title": "空军运-9抵达珠海 将参加航展地面静态展示",
+     "link": "http://finance.eastmoney.com/news/1350,202611293942441066.html",
+     "pubDate": "Sun, 29 Nov 2026 11:27:49 +0800",
+     "summary": "今天上午10时许，一架空军运-9飞机抵达珠海金湾 机场 。据了解，这架运输机将参加第16届中国航展地面静态展示。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "空军运-9抵达珠海 将参加航展地面静态展示"
+    },
+    {
+     "title": "印尼中爪哇省发生洪灾 超千人受灾",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942442490.html",
+     "pubDate": "Sun, 29 Nov 2026 11:26:41 +0800",
+     "summary": "印尼中爪哇省芝拉扎县水利局局长塔里奥当地时间11月28日表示，连日强降雨导致当地发生洪灾，数百户房屋被淹。截至28日12时，初步统计已有1530人受灾。 塔里奥表示，当地救援部门正对河流决堤处采取临时封堵措施，并协调有关部门开展堤坝永久性修复工作，同时调配应急沙袋、食品等物资，为受灾居民提供救助保障。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "印尼中爪哇省发生洪灾 超千人受灾"
+    },
+    {
+     "title": "伊朗被曝使用“星链”协助对美军发动袭击",
+     "link": "http://www.eeo.com.cn/2026/1129/1107073.shtml",
+     "pubDate": "Sun, 29 Nov 2026 11:26:12 +0800",
+     "summary": "据新华社报道，美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。 报道称，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星互联网服务遭到“两起未经授权的使用”。他的团队认为，伊朗当时“正在利用‘星链’，为其针对美军的军事行动提供支持”。 报道还说，今年3月1日伊朗无人机打击位于科威特的美军基地。根据...",
+     "source": "经济观察网",
+     "zh": "伊朗被曝使用“星链”协助对美军发动袭击"
+    },
+    {
+     "title": "谷歌，被勒令停止",
+     "link": "http://finance.eastmoney.com/news/1416,202611293942441381.html",
+     "pubDate": "Sun, 29 Nov 2026 11:25:13 +0800",
+     "summary": "法新社28日消息，谷歌周六表示，由于比利时地方政府裁定其 数据中心 缺乏规划许可，该公司已停止在比利时建设 数据中心 。 谷歌发言人表示，已根据指示暂停施工，并等待进一步的指导。 比利时当局周五表示，他们已告知这家美国科技巨头停止进行施工，因为谷歌没有获得规划许可。 据报道，谷歌曾申请修改其规划许可条款，提议将风冷改成液冷系统，从附近河流抽取水源散热，并将小型 数据中心 合并成大型设施。 由于当地居民持续抗议、担心缺水、环境污染、能源过度消耗等，这个庞大的项目已经陷入法律诉讼。 谷歌已就此提起诉讼，听证会定于2027年1月份举行。 （文章来源：中新经纬）",
+     "source": "东方财富股票",
+     "zh": "谷歌，被勒令停止"
+    },
+    {
+     "title": "高交会意向成交金额突破1750亿元",
+     "link": "http://finance.eastmoney.com/news/1350,202611293942440916.html",
+     "pubDate": "Sun, 29 Nov 2026 11:24:16 +0800",
+     "summary": "11月28日，有着“中国科技第一展”之称的中国国际高新技术成果交易会（以下简称“高交会”）在深圳闭幕。本届高交会促成570余项供需对接与投融资对接项目现场签约，意向成交金额突破1750亿元。 本届高交会有来自全球120多个国家和地区的5千余家科创主体参展，1365个采购团参观采购，突破48万人次专业观众现场洽谈交易，其中国际观众超4.5万人次。 “高交会我们也是常客，今年海外的客户越来越多，很多海外的客户会主动链接中国。”万勋科技（深圳）有限公司市场总监成晖介绍，“他们对于中国创新非常感兴趣。我们也是通过这样的机会链接到了更多客户。” 本届高交会展览 综合 总面积达40万平方米，设置国之重器重",
+     "source": "东方财富股票",
+     "zh": "高交会意向成交金额突破1750亿元"
+    },
+    {
      "title": "2027见闻历，财经人的桌面必备“神历”",
      "link": "https://wallstreetcn.com/articles/3782813",
      "pubDate": "Sun, 29 Nov 2026 11:21:50 +0800",
@@ -2255,6 +2311,14 @@
      "summary": "《每日经济新闻》记者获悉，11月27日，国务院总理李强主持召开国务院常务会议，听取推动高质量发展 综合 督查情况汇报，研究持续深化资本市场投融资 综合 改革工作。会议明确指出“ 资本市场事关经济发展大局 ”。 这是继11月6日国常会提出“完善资本市场稳市机制，增强股市内在稳定性”之后，一个月内国务院第二次专题部署资本市场工作。A股市场当天也给出积极市场回应。 三大指数高开高走，截至收盘 上证指数、深证成指、创业板指分别上涨3.73%、7.24%和11.61% ，科创50涨幅达到15.07%； 两市成交约2万亿元，较前一交易日放量超6800亿元 。 在市场人士看来，本次会议的意义不止短期稳预期，",
      "source": "东方财富资讯",
      "zh": "多项积极因素汇聚 下周A股持续回暖有支撑"
+    },
+    {
+     "title": "本轮厄尔尼诺即将进入巅峰 我国迎暖冬、最大考验在明夏汛期",
+     "link": "http://finance.eastmoney.com/news/1352,202611293942439970.html",
+     "pubDate": "Sun, 29 Nov 2026 10:59:55 +0800",
+     "summary": "根据中国国家气候中心预测，今年发生的厄尔尼诺，可能是 70多年有监测记录以来最强的一次 。而世界气象组织的研判显示，本轮厄尔尼诺事件持续增强，预计将在12月达到最强水平。 厄尔尼诺是赤道中东 太平洋 海水持续异常增暖的气候现象，和拉尼娜现象互为相反状态，平均每2至7年发生一次，单次事件通常持续9到12个月。 它会扰乱全球大气环流，导致不同区域出现反常天气，对全球农业、生态和民生都有显著影响。 根据预测，此次超强厄尔尼诺事件的 峰值强度约3.3～3.5℃ ，远超此前的最高纪录2.9℃。 据央视新闻报道，超强厄尔尼诺将带来全球大范围的气候反常：这段时间本来该下雨的地方，比如澳大利亚、印尼等，干旱少",
+     "source": "东方财富资讯",
+     "zh": "本轮厄尔尼诺即将进入巅峰 我国迎暖冬、最大考验在明夏汛期"
     },
     {
      "title": "谷歌被勒令停止在比利时建设数据中心",
@@ -2345,14 +2409,6 @@
      "zh": "115台首发新车创新高 这届广州车展看点换了！蔚小理零“无首发” 自主合资“忙推新”"
     },
     {
-     "title": "增量资金来了！A股重要调整明起实施",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942428740.html",
-     "pubDate": "Sun, 29 Nov 2026 09:01:24 +0800",
-     "summary": "此次调整，理论上可带来增量资金 近4000亿元 。 11月22日，经中国证监会批准，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例 由100%调低至80% ，相关规则调整自2026年11月30日起施行。 降低新增资金开仓成本，盘活融资合约存量资金，此次降低融资保证金比例理论上可带来增量资金 近4000亿元 。 今年1月，沪深北交易所根据当时的市场形势，将融资保证金比例由80%调高至100%，对于缓解杠杆风险顺周期累积、促进投资者理性交易起到了积极作用。 近期，融资交易活跃度明显下降，整体杠杆水平不高，根据法定的逆周期调节安排，适当降低融资保证金比例，有助于适度提高",
-     "source": "东方财富资讯",
-     "zh": "增量资金来了！A股重要调整明起实施"
-    },
-    {
      "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
      "link": "https://wallstreetcn.com/articles/3786921",
      "pubDate": "Sun, 29 Nov 2026 09:00:03 +0800",
@@ -2367,14 +2423,6 @@
      "summary": "很多家庭，在教育孩子时，总是习惯批评和指责。 总觉得孩子不够好，孩子有问题，所以就更加管控，想要改造孩子。 结果就是，孩子要么变得沉默、退缩，把什么都憋在心里；要么孩子变得对抗、逆反，你说什么他都不听。 最终，亲子关系越来越远，家里的气氛越来越紧，问题不但没解决，反而越管越多。 ...",
      "source": "经济观察网",
      "zh": "心理学真相：家里最爱指责、批评、抱怨的人，才是问题的根源"
-    },
-    {
-     "title": "比亚迪海洋网发布第五大IP海鲸 30万级家用MPV赛道再添变量",
-     "link": "http://www.eeo.com.cn/2026/1129/1106896.shtml",
-     "pubDate": "Sun, 29 Nov 2026 08:41:14 +0800",
-     "summary": "对于海洋网而言，海鲸的战略意义在于将年销规模已逾800万辆的用户基盘向MPV品类延伸，并为9系序列确立旗舰而非走量的产品调性。",
-     "source": "经济观察网",
-     "zh": "比亚迪海洋网发布第五大IP海鲸 30万级家用MPV赛道再添变量"
     },
     {
      "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
@@ -2415,62 +2463,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
-    },
-    {
-     "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
-     "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 13:27:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
-    },
-    {
-     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
-     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-     "source": "MarketWatch",
-     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
-    },
-    {
-     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
-     "summary": "“Retirement is a financial status, not an age.”",
-     "source": "MarketWatch",
-     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
-    },
-    {
-     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
-     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
-    },
-    {
-     "title": "Real estate stocks jump amid broader market optimism",
-     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Real estate stocks jump amid broader market optimism"
-    },
-    {
-     "title": "The Russian billionaire with a secret stake in Tether",
-     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
-     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-     "source": "Financial Times",
-     "zh": "The Russian billionaire with a secret stake in Tether"
-    },
-    {
-     "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
-     "link": "https://seekingalpha.com/news/4677103-insider-trades-palantir-walmart-home-depot-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 11:03:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Insider Trades: Palantir, Walmart, Home Depot among notable names"
     }
    ]
   },

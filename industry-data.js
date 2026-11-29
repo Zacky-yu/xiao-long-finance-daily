@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 13:51:46",
+ "generated_at": "2026/11/29 14:11:49",
  "recent_days": 7,
  "industries": [
   {
@@ -16,6 +16,14 @@ window.INDUSTRY_DATA = {
      "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared fir",
      "source": "MarkTechPost",
      "zh": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs"
+    },
+    {
+     "title": "机器人也有“三折叠”了！明年量产进家庭",
+     "link": "https://www.qbitai.com/2026/11/513654.html",
+     "pubDate": "Sun, 29 Nov 2026 04:53:48 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "机器人也有“三折叠”了！明年量产进家庭"
     },
     {
      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
@@ -72,14 +80,6 @@ window.INDUSTRY_DATA = {
      "summary": "这两天转投Gemini的有福了！",
      "source": "量子位",
      "zh": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则"
-    },
-    {
-     "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-     "link": "https://www.qbitai.com/2026/11/513535.html",
-     "pubDate": "Sat, 28 Nov 2026 14:12:50 +0000",
-     "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-     "source": "量子位",
-     "zh": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开"
     },
     {
      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+     "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+     "pubDate": "Sun, 29 Nov 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+     "source": "NASA",
+     "zh": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
+    },
+    {
      "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
      "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
      "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
@@ -1448,14 +1456,6 @@ window.INDUSTRY_DATA = {
      "summary": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United […] The post The ‘bare-knuckled’ future of life in space with Tim Marshall appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "The ‘bare-knuckled’ future of life in space with Tim Marshall"
-    },
-    {
-     "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-     "link": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-     "pubDate": "Thu, 26 Nov 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation w",
-     "source": "NASA",
-     "zh": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis"
     },
     {
      "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
@@ -1738,6 +1738,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "脱鞋和白敬亭拍照，憋坏的北京打工人捧红自己的“安福路”",
+     "link": "https://www.huxiu.com/article/4909281.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 13:57:57 +0800",
+     "summary": "本文来自微信公众号： 新周刊 ，作者：贾小凡，编辑：Felicia 令人震惊的是，在室外气温为4摄氏度、刮着大风的北京街头，还是有人脱下鞋来模仿白敬亭的同款动作打卡。一拨又一拨人来到西兴隆街，但它离成为下一个“安福路”，还有多远？ 上海安福路的网红之风终于还是吹到了北京。 从10月国庆长假开始，到最近的赏秋热潮，位于北京前门附近的西兴隆街人流量一路暴涨。小红书网友将其称为“北京自己的安福路”，对标上海如今最知名、最洋气的潮人一条街。 街区内最吸引人打卡的，是当红男星井柏然和白敬亭的两张大海报，颇有首尔圣水洞凭借一张Jennie巨幅海报就吸引无数路人合影的架势。 白敬亭和井柏然大海报最近成为北京",
+     "source": "虎嗅",
+     "zh": "脱鞋和白敬亭拍照，憋坏的北京打工人捧红自己的“安福路”"
+    },
+    {
+     "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
+     "link": "https://www.techmeme.com/261129/p2#a261129p2",
+     "pubDate": "Sun, 29 Nov 2026 00:55:15 -0500",
+     "summary": "Stephen Morris / Financial Times : Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months &nbsp; &mdash;&nbsp; Kavukcuoglu tells the FT the success of its latest models has put the group back on ",
+     "source": "Techmeme",
+     "zh": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)"
+    },
+    {
+     "title": "Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January (Hyunjoo Jin/Reuters)",
+     "link": "https://www.techmeme.com/261129/p1#a261129p1",
+     "pubDate": "Sun, 29 Nov 2026 00:50:01 -0500",
+     "summary": "Hyunjoo Jin / Reuters : Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January &nbsp; &mdash;&nbsp; Samsung Electronics (005930.KS) presented its humanoid robot prototype to its board last week and ",
+     "source": "Techmeme",
+     "zh": "Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January (Hyunjoo Jin/Reuters)"
+    },
+    {
+     "title": "中产育儿集体进入“纯过日子”时代",
+     "link": "https://www.huxiu.com/article/4909280.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 13:49:27 +0800",
+     "summary": "本文来自微信公众号： 谷雨星球 ，作者：卷卷兔，原文标题：《中产育儿集体进入「纯过日子」时代》 大家好，我是卷卷兔。 临近年末，一个热梗在社交媒体上突然火了：喝大水，睡大觉，练薄肌。 比如拎一桶2升的纯净水去上班，晚上早点睡，有空就撸铁、徒步，身体要什么就给什么，俗称「全民进入纯过日子时代」，不瞎卷了，把力气收回到吃饭、睡觉、上班这些生活本身。 有意思的，几乎同时，我发现中产育儿也开始进入「纯过日子」时代。有点像在美国流行起来的「贝塔妈妈」，不再迷信外界资源堆砌，把目光转回更务实的生活本身。 更神奇的是，这些总说「什么也不管」的家长，却总是能养出很不错的孩子，「纯过日子」，是有点东西在身上的。",
+     "source": "虎嗅",
+     "zh": "中产育儿集体进入“纯过日子”时代"
+    },
+    {
+     "title": "消息称《植物大战僵尸 2》制作组正测鸿蒙版包体，预计 12 月开启稳定性测试",
+     "link": "https://www.ithome.com/1/034/091.htm",
+     "pubDate": "Sun, 29 Nov 2026 05:43:53 GMT",
+     "summary": "IT之家 11 月 29 日消息，据B站 UP 主“Kingh-J”消息，《植物大战僵尸 2》制作组正测试鸿蒙版包体，现向官方群成员发起招募， 预计将在 12 月中下旬进行稳定性测试 。 本次测试面向鸿蒙设备招募，iOS、安卓端无法参与； 名额有限，并非报名就有资格，将会选取合适样本发放，如果筛选通过，将会有制作组工作人员联系你填写的 QQ 号（通过官方群私聊）及邮箱，请保持通讯畅通； 由于是稳定性测试，希望多多观察不同机型的表现效果，鼓励各类鸿蒙机型报名，非常感谢大家的参与。 据IT之家此前报道，2024 年 2 月， 拓维信息宣布启动《植物大战僵尸 2》鸿蒙原生应用开发 ，该应用基于 Ha",
+     "source": "IT之家",
+     "zh": "消息称《植物大战僵尸 2》制作组正测鸿蒙版包体，预计 12 月开启稳定性测试"
+    },
+    {
+     "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+     "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+     "pubDate": "Sun, 29 Nov 2026 05:43:28 +0000",
+     "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]"
+    },
+    {
      "title": "竞男到底有什么魅力？",
      "link": "https://www.huxiu.com/article/4909278.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 13:41:57 +0800",
@@ -1752,6 +1800,14 @@ window.INDUSTRY_DATA = {
      "summary": "我们在马来西亚做家居收纳类目，TikTok Shop 马来站刚起量，本地团队 5 人，月寄样预算约 8000 马币。同一批寄样素材，给马来族达人用英文脚本加中文字幕，完播率只有 12%，评论区常问产品是不是中国直发；换成马来语口播、本地家庭场景拍摄后，完播率到 31%，但华人达人对马来语版本又反馈节奏太慢。现在卡在素材本地化标准上：寄样前是否要按达人族群拆分脚本版本，还是统一用英文加本地场景？判断素材该不该重拍的标准是什么？",
      "source": "白鲸出海",
      "zh": "TikTok Shop 马来站达人寄样，同一套素材为什么本地达人接受度差这么多？"
+    },
+    {
+     "title": "我国自主研制的中型预警机空警-500A 飞抵珠海，将亮相中国航展",
+     "link": "https://www.ithome.com/1/034/089.htm",
+     "pubDate": "Sun, 29 Nov 2026 05:29:55 GMT",
+     "summary": "IT之家 11 月 29 日消息，据央视军事报道，今天，空警-500A 飞抵珠海。 空警-500A 飞机是我国自主研制的中型预警机 ，主要担负空中巡逻警戒及指挥控制任务。 与空警-500 飞机相比，空警-500A 在预警指挥、远程远海作战等方面的效能有显著提升。 IT之家查询获悉， 空警-500A 是中国以运-9 飞机为平台研制的中型预警指挥机 ，采用背负圆盘式相控阵预警雷达布局，配备数字阵列雷达技术及国产化信息系统，具备全天候空中预警与指挥控制能力，被称作是空中“千里眼”。 该机型通过加装受油管实现与运油-20 的空中加油对接，空中加油后最大航程可达 1 万公里以上，留空时间达 10 小时。",
+     "source": "IT之家",
+     "zh": "我国自主研制的中型预警机空警-500A 飞抵珠海，将亮相中国航展"
     },
     {
      "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
@@ -1786,6 +1842,14 @@ window.INDUSTRY_DATA = {
      "zh": "越南短剧上线两周完播率跌到18%，本地化素材到底该怎么改？"
     },
     {
+     "title": "An Update from Lapham's Quarterly",
+     "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+     "pubDate": "Sun, 29 Nov 2026 05:08:56 +0000",
+     "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 9 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "An Update from Lapham's Quarterly"
+    },
+    {
      "title": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相",
      "link": "https://www.ithome.com/1/034/088.htm",
      "pubDate": "Sun, 29 Nov 2026 05:00:08 GMT",
@@ -1800,6 +1864,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 字母榜 ，作者：彦飞 知乎，连续押中了DeepSeek。 11月23日，知乎在港交所发布公告称，此前入股的天津砺思星深股权投资合伙企业，已通过投资主体，间接投资杭州深度求索人工智能基础技术研究有限公司（即DeepSeek）。 知乎没有披露间接持有多少DeepSeek股权，仅表示为“低个位数百分比”。据36氪测算，股权穿透后，知乎持股比例约为0.25%。 四天后，知乎又在内容层面与DeepSeek达成合作。知乎将通过数据开放平台，为DeepSeek提供社区问答、文章、热榜与话题讨论等内容的检索能力。 与DeepSeek产生股权和业务关联，让知乎股价迎来一波大涨。 11月23",
      "source": "虎嗅",
      "zh": "DeepSeek成了知乎的答案"
+    },
+    {
+     "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+     "link": "https://github.com/petabyt/clanker-rkqemu",
+     "pubDate": "Sun, 29 Nov 2026 04:52:21 +0000",
+     "summary": "Article URL: https://github.com/petabyt/clanker-rkqemu Comments URL: https://news.ycombinator.com/item?id=50685105 Points: 9 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: RK3588 QEMU emulator running unmodified Armbian images"
     },
     {
      "title": "GPSR 标签改了德语西语两版，为什么素材点击率反而掉了？",
@@ -1850,22 +1922,6 @@ window.INDUSTRY_DATA = {
      "zh": "澳新用户订阅AI工具，Stripe回款周期压得慌，该换本地支付吗？"
     },
     {
-     "title": "张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的",
-     "link": "https://www.ithome.com/1/034/083.htm",
-     "pubDate": "Sun, 29 Nov 2026 04:22:44 GMT",
-     "summary": "IT之家 11 月 29 日消息，在 28 日的“2026 关注流舞蹈盛典”活动中，搜狐创始人、董事局主席兼 CEO 张朝阳回应了搜狐不做大模型的选择。他坦言，2022 年大模型取得新技术突破之后，所有企业都在进入， 庆幸当时没有进场 。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。 张朝阳进一步说道：“看到国内外大模型行业的巨额算力投入，我们看起来是有点后怕， 这个钱是烧不完的 。” 另一方面，张朝阳依然看好 AI 技术本身的前景，认为其能够 帮助人类解决诸多问题 。然而，至于投资是否过热及“淘金热”能否赚到钱，又是另一回事。“有人直接下场淘金，有人为淘金者提供铲子，还有",
-     "source": "IT之家",
-     "zh": "张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的"
-    },
-    {
-     "title": "宝马 BMW 5 系曜影限量版新车官图发布，全国限量 2,000 台",
-     "link": "https://www.ithome.com/1/034/082.htm",
-     "pubDate": "Sun, 29 Nov 2026 04:19:47 GMT",
-     "summary": "IT之家 11 月 29 日消息，宝马中国官方微博今日放出了 BMW 5 系曜影限量版官图， 新车全国限量 2,000 台 。 BMW 国产车型中首次涂装个性化定制磨砂深灰色车漆，凸显车身线条力量感。 BMW 5 系长轴距版车型首次应用个性化定制 Merino 真皮内饰，天然细腻纹理与层次丰富的双色设计。 IT之家查询获悉，在 11 月 27 日开幕的 2026 广州车展上，宝马 5 系曜影限量版正式亮相。新车基于在售宝马 5 系打造，对外观和内饰进行了专属调整升级。动力方面， 新车与在售车型一致，依然搭载了 2.0T 汽油发动机 +48V 轻混系统 。 宝马 5 系曜影限量版基本延续在售车型",
-     "source": "IT之家",
-     "zh": "宝马 BMW 5 系曜影限量版新车官图发布，全国限量 2,000 台"
-    },
-    {
      "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
      "link": "https://www.tmtpost.com/8221763.html",
      "pubDate": "Sun, 29 Nov 2026 12:13:11 +0800",
@@ -1898,84 +1954,28 @@ window.INDUSTRY_DATA = {
      "zh": "UK&apos;s Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)"
     },
     {
+     "title": "Show HN: Interactive model benchmarks from routing real development work",
+     "link": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+     "pubDate": "Sun, 29 Nov 2026 04:07:39 +0000",
+     "summary": "I bought Devin last month mainly to use the free model. I built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so it gets a large share of the routed work. This is a benchmark of some of the actual tasks I’ve been ru",
+     "source": "Hacker News",
+     "zh": "Show HN: Interactive model benchmarks from routing real development work"
+    },
+    {
+     "title": "Learning Smalltalk with AI after reading a 1981 paper",
+     "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+     "pubDate": "Sun, 29 Nov 2026 04:05:39 +0000",
+     "summary": "Article URL: https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html Comments URL: https://news.ycombinator.com/item?id=50684898 Points: 3 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Learning Smalltalk with AI after reading a 1981 paper"
+    },
+    {
      "title": "Shopee 巴西站的葡语素材，为什么本地买家对「包邮时效」的接受度差这么多？",
      "link": "https://www.baijing.cn/question/639041",
      "pubDate": "Sun, 29 Nov 2026 04:04:26 +0000",
      "summary": "我们在 Shopee 巴西站做家居收纳，起量中，5 人小团队，月广告预算约 8000 雷亚尔。主图里一直用「Frete grátis」加圣保罗 3 日达的时效标，结果发现圣保罗州本地转化率 4.2%，但东北部（巴伊亚、伯南布哥）只有 1.1%，退货率还高 6 个点。已经试过把时效标从 3 日改成「5-7 dias úteis」，也找本地葡语母语者重写了文案，东北部转化只回到 1.6%。卡在不确定是素材里的时效承诺本身在当地不可信，还是物流实际妥投时长和素材对不上导致差评拉低权重。想直接问：巴西不同州对「包邮+时效」素材的信任度差异，判断标准到底看妥投时长分布还是看差评关键词？",
      "source": "白鲸出海",
      "zh": "Shopee 巴西站的葡语素材，为什么本地买家对「包邮时效」的接受度差这么多？"
-    },
-    {
-     "title": "淘宝京东们，挡住了美国“穷鬼折扣店”入华收割",
-     "link": "https://www.huxiu.com/article/4909268.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 11:53:22 +0800",
-     "summary": "本文来自微信公众号： 木禾商业财经 ，作者：何文顾 CK衣服两折、拉夫劳伦衬衫三折、古驰围巾五折……今年8月，美国最大的“软折扣大牌零售商”TJX宣布将加速全球开店，目标是使存量+新增店铺达到7500家（目前5000多家），重点开拓欧洲、北美、澳洲，但计划里暂时没有折扣经济正迎来风口的中国。 原因之一被分析为，中国电商竞争太激烈，中国消费者已对“天天持续的打折”心生麻痹。 霉霉也爱来这里“捡垃圾” 无论是国内的小红书，还是海外的社交媒体，TJX集团旗下、知名度最高的软折扣零售店T.J.Maxx，是一个热门的购物打卡地。 这里集满轻奢手袋、服饰、家居大牌新品尾货或库存。据说国内时下被称为中产三宝",
-     "source": "虎嗅",
-     "zh": "淘宝京东们，挡住了美国“穷鬼折扣店”入华收割"
-    },
-    {
-     "title": "AI进工厂，具体解决什么问题？",
-     "link": "https://www.huxiu.com/article/4909267.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 11:47:37 +0800",
-     "summary": "本文来自微信公众号： 曼谈AI ，作者：曼谈AI，原文标题：《AI进工厂，具体解决什么问题？｜融资周报（11.22—11.28）》 本周（11.22-11.28）追踪到78条融资记录，其中60条与AI产业链相关（76.9%）。排产、切削、配料，这些生产现场的日常问题，正在成为AI创业公司的业务入口。本期先看AI怎样改善现有生产，再看机器人从哪些任务获得收入，以及消费者为什么需要一件新的AI硬件。 层级 定义 本周覆盖 能源 AI运行的电力与能源供给 特种数字电源、液冷散热 芯片 把能源高效转化为算力的处理器 光源与光互连、封装材料、检测与测试、芯片设计 基础设施 把处理器编排成AI工厂的系统 ",
-     "source": "虎嗅",
-     "zh": "AI进工厂，具体解决什么问题？"
-    },
-    {
-     "title": "Hacker Laws",
-     "link": "https://github.com/dwmkerr/hacker-laws",
-     "pubDate": "Sun, 29 Nov 2026 03:42:13 +0000",
-     "summary": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 8 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Hacker Laws"
-    },
-    {
-     "title": "真人秀正在成为当下最重要的社会文本？",
-     "link": "https://www.huxiu.com/article/4909255.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 11:33:20 +0800",
-     "summary": "本文来自微信公众号： 界面文化 ，作者：界面文化组，主持人：王鹏凯，本期嘉宾：李欣媛、丁欣雨、侯嘉煜、王鹏凯， 题图来自：视觉中国 过去几年，从《后会友期》《再见爱人》到《花儿与少年》，再到海外的《换乘恋爱》《思想验证区域》，社会讨论好像总会被这些现象级真人秀占据，又或者是张家齐、房主任等在某期真人秀中因争议出圈的公共人物，人们乐此不疲地考察节目细节，争论亲密关系、阶级乃至人性的种种问题。真人秀似乎或主动、或被动地被赋予了这样的责任和期待，并成为了当下最重要的社会文本。 本期节目从过去几年引发过剧烈社会讨论的真人秀出发，探讨为什么真人秀会成为人们讨论公共问题的中心。相比于电影、电视剧、纪录片、",
-     "source": "虎嗅",
-     "zh": "真人秀正在成为当下最重要的社会文本？"
-    },
-    {
-     "title": "Temu 美国全托管备货后动销慢，回款周期压到 45 天该怎么选品？",
-     "link": "https://www.baijing.cn/question/639040",
-     "pubDate": "Sun, 29 Nov 2026 03:30:58 +0000",
-     "summary": "Temu 美国站全托管上线三个月，团队 6 人，主做厨房小工具，首批备了 12 个 SKU 到平台仓，结果只有 2 个动销起来，其余 10 个一个月内销量跌到个位数。平台结算回款周期大概 45 天，仓储和头程费用已经压了近 20 万现金流。试过按平台热搜词换主图和调价，也参考了同类爆款的评价做微调，但新上的 5 个款依旧起不来。现在卡在选品判断上：全托管模式下看不到终端用户画像，只能靠平台选品中心和竞品销量猜。想问在这种回款周期下，选品该优先看动销速度还是毛利空间来筛？",
-     "source": "白鲸出海",
-     "zh": "Temu 美国全托管备货后动销慢，回款周期压到 45 天该怎么选品？"
-    },
-    {
-     "title": "Frontier LLMs&apos; code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison&apos;s Weblog)",
-     "link": "https://www.techmeme.com/261128/p11#a261128p11",
-     "pubDate": "Sat, 28 Nov 2026 21:40:09 -0500",
-     "summary": "Simon Willison / Simon Willison's Weblog : Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive &nbsp; &mdash;&nbsp; An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to b",
-     "source": "Techmeme",
-     "zh": "Frontier LLMs&apos; code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison&apos;s Weblog)"
-    },
-    {
-     "title": "Attention Kmart shoppers – music played over the store PA",
-     "link": "https://www.attentionshoppers.net/",
-     "pubDate": "Sun, 29 Nov 2026 02:24:23 +0000",
-     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 132 # Comments: 32",
-     "source": "Hacker News",
-     "zh": "Attention Kmart shoppers – music played over the store PA"
-    },
-    {
-     "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
-     "link": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
-     "pubDate": "Sun, 29 Nov 2026 02:00:38 +0000",
-     "summary": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades.",
-     "source": "WIRED",
-     "zh": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More"
-    },
-    {
-     "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
-     "link": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
-     "pubDate": "Sun, 29 Nov 2026 01:59:08 +0000",
-     "summary": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now.",
-     "source": "WIRED",
-     "zh": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Deal: Galaxy S26+ receives a big price cut on Amazon UK for Black Friday",
+     "link": "https://www.gsmarena.com/deal_galaxy_s26_receives_a_big_price_cut_on_amazon_uk_for_black_friday-news-75676.php",
+     "pubDate": "Sun, 29 Nov 2026 07:02:02 +0100",
+     "summary": "Samsung’s Galaxy S26+ sits between the base Galaxy S26 and the top-end Galaxy S26 Ultra. It offers a larger display and battery than the S26, while featuring the same triple-rear camera setup like the base model. The phone is currently available on Amazon UK with a £390 discount for the 12GB/256GB v",
+     "source": "GSMArena",
+     "zh": "Deal: Galaxy S26+ receives a big price cut on Amazon UK for Black Friday"
+    },
     {
      "title": "Realme 17 Ultra's specs and image surface",
      "link": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php",
@@ -2210,14 +2218,6 @@ window.INDUSTRY_DATA = {
      "zh": "Save $800 on Sony’s BRAVIA Theater Trio home theater system at an all-time low"
     },
     {
-     "title": "Apple HomePod mini 2's (Product) Red version surfaces ahead of rumored launch",
-     "link": "https://www.gsmarena.com/apple_homepod_mini_2_product_red_images-news-75687.php",
-     "pubDate": "Sat, 28 Nov 2026 13:03:04 +0100",
-     "summary": "Apple announced the HomePod mini 2 in October, which comes in five colors: white, blue, green, pink, and midnight. We recently heard that Apple is planning to launch a (Product) Red version of the HomePod mini 2 on December 1, adding a new color to the lineup. There's no confirmation from Apple yet,",
-     "source": "GSMArena",
-     "zh": "Apple HomePod mini 2's (Product) Red version surfaces ahead of rumored launch"
-    },
-    {
      "title": "As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro",
      "link": "https://www.androidauthority.com/iphone-18-pro-settings-for-android-users-3738127/",
      "pubDate": "Sat, 28 Nov 2026 12:00:20 +0000",
@@ -2233,6 +2233,46 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "马斯克暴怒",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942457091.html",
+     "pubDate": "Sun, 29 Nov 2026 13:51:00 +0800",
+     "summary": "据中新社·东西问报道，美国《华盛顿邮报》当地时间28日报道称，伊朗在 美伊战事 爆发初期曾计划使用“星链”对美军发动袭击，“星链”甚至成为伊朗的另一种通讯手段；而美军则使用“星盾”进行单程 无人机 飞行，但美国国防部只支付了使用“星盾”支持地面行动的费用，而没有支付支持空中行动的费用——后者的费用是前者的5倍。以上种种令马斯克感到“怒不可遏”。 报道援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星 通信 系统辅助其对美军的军事打击。伊朗方面对此暂无回应。 据悉，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星 互联网服务 遭到“两起未经授权的使用”。他的团",
+     "source": "东方财富股票",
+     "zh": "马斯克暴怒"
+    },
+    {
+     "title": "多国联军，发动打击",
+     "link": "http://finance.eastmoney.com/news/11233,202611293942457493.html",
+     "pubDate": "Sun, 29 Nov 2026 13:49:46 +0800",
+     "summary": "来源：央视新闻 沙特主导联军称对也门胡塞武装实施军事反击 当地时间11月28日晚，沙特主导的多国联军发言人马利基表示，联军当晚对也门胡塞武装实施军事反击，摧毁了为其军事行动提供支持的多处重要目标。 马利基称，胡塞武装利用这些目标为其发射弹道导弹、出动 无人机 提供支持，袭击也门和沙特境内的平民及民用设施，并威胁红海南部和曼德海峡的航行自由。 胡塞武装对此暂无回应。 胡塞武装称对沙特多地目标实施打击 当地时间28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际 机场 ；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的炼油厂；沙特东部省哈",
+     "source": "东方财富股票",
+     "zh": "多国联军，发动打击"
+    },
+    {
+     "title": "下周，这些重磅事件落地！A股反弹能否延续？",
+     "link": "http://finance.eastmoney.com/news/11215,202611293942457149.html",
+     "pubDate": "Sun, 29 Nov 2026 13:45:30 +0800",
+     "summary": "刚过去的交易周（11月23日～11月27日），A股市场先抑后扬，整体呈现“N字型”走势——周初反弹冲高后持续回落、周五再度强势反弹。 万得全A周涨4.42%，上证指数一周上涨2.06% 。 成长板块波动更大， 创业板指一周大涨10.45%，科创50周涨9.35% ，两者涨幅均靠周五当日实现（单日分别涨11.61%、15.07%）。 从个股涨跌来看， 本周共有4690家A股公司上涨（占比84%） ，为11月次高周，下跌家数为835家，另有56家平盘；相比较而言，创业板、科创板个股上涨家数占比（94.26%、93.86%）更为显著，均为11月最高单周。 综合 而言，从本周的行情来看，在周五国常会释",
+     "source": "东方财富股票",
+     "zh": "下周，这些重磅事件落地！A股反弹能否延续？"
+    },
+    {
+     "title": "18只主动ETF上市首周先抑后扬，总规模却缩水至270亿元 | 主动ETF周报",
+     "link": "http://finance.eastmoney.com/news/11215,202611293942457257.html",
+     "pubDate": "Sun, 29 Nov 2026 13:44:00 +0800",
+     "summary": "本周（11月23日~11月29日），首批 18只主动ETF 于周一集中挂牌上市，并完成首个完整交易周。当周前4个交易日主动ETF普遍承压，产品净值多在面值下方，周五在A股重磅利好催化下，多数产品净值反弹至1元面值上方。 不过，资金流向方面，首批18只ETF在上市首周净流出明显，有17只产品出现资金净流出，整体规模从上市前的360亿元降至 270.75亿元 ， 平均缩水近25% 。 业内分析认为，首批主动ETF个人投资者占比达77.12%，部分资金在净值回到面值附近时选择兑现，属于典型的处置效应。 18只主动ETF上市首周普遍缩水 总规模降至270亿元 11月23日，首批18只主动ETF集中上市",
+     "source": "东方财富股票",
+     "zh": "18只主动ETF上市首周先抑后扬，总规模却缩水至270亿元 | 主动ETF周报"
+    },
+    {
+     "title": "马斯克称谷歌有意从SpaceX租用更多算力",
+     "link": "http://finance.eastmoney.com/news/1416,202611293942456680.html",
+     "pubDate": "Sun, 29 Nov 2026 13:43:18 +0800",
+     "summary": "彭博社28日消息，马斯克周六在社交媒体上表示，Alphabet旗下的 谷歌公司有兴趣从 SpaceX 租用更多算力 。 作为云服务协议的一部分，谷歌在6月同意 每月向 SpaceX 支付9.2亿美元 ，该协议从2026年10月持续到2029年6月。该协议使谷歌能够使用 英伟达 11万个图形处理器芯片等其他组件。 马斯克创办的 SpaceX 还与 Anthropic 签署了类似协议， Anthropic 同意在 三年内支付近450亿美元 用于算力资源。 封面来源AI生成 （文章来源：经纬科创）",
+     "source": "东方财富股票",
+     "zh": "马斯克称谷歌有意从SpaceX租用更多算力"
+    },
     {
      "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
      "link": "https://wallstreetcn.com/articles/3786929",
@@ -2250,36 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "袁记食品港股发行市盈率接近蜜雪冰城：86%收入靠给加盟商供货 还要卖汉堡找增量"
     },
     {
-     "title": "不靠 “拉平” 靠 “连接”！广东着力解决区域协调发展这个“头号难题”",
-     "link": "http://finance.eastmoney.com/news/1352,202611293942456243.html",
-     "pubDate": "Sun, 29 Nov 2026 13:39:53 +0800",
-     "summary": "城乡区域发展不平衡是广东高质量发展的最大短板 。2022年， 珠三角9市经济总量占全省81%，粤东西北12市仅占19% 。 2022年12月，广东举全省之力启动实施“百县千镇万村高质量发展工程”，瞄准一个目标： 把短板变为潜力板 ，着力解决区域协调发展这个“头号难题”。 4年来，一张新的“连接网络”正在南粤大地铺展。从 制度、要素和空间 多个层面接续发力， 系统重建区域连接能力 ：被行政区划隔断的资源流动起来，被距离稀释的要素聚合起来，被禀赋差异阻隔的人们共享发展成果。 制度连接： 从“给资源”到“建能力” 位于广州市从化区的流溪温泉广场驿站风景优美。这里，曾荒废多年，杂草长到膝盖高。如今，已",
-     "source": "东方财富股票",
-     "zh": "不靠 “拉平” 靠 “连接”！广东着力解决区域协调发展这个“头号难题”"
-    },
-    {
-     "title": "“忽悠式”增持再现！监管出手",
-     "link": "http://finance.eastmoney.com/news/11215,202611293942456180.html",
-     "pubDate": "Sun, 29 Nov 2026 13:37:15 +0800",
-     "summary": "监管鼓励增持回购提振信心，但仍有上市公司股东违背承诺，实施 “忽悠式”增持 。 近日，江苏证监局发布了一条关于对张耀坤采取责令改正措施的决定，直指 华达科技 股东张耀坤 未完成增持金额下限 。 经查， 华达科技 于2026年4月16日披露《关于持股5%以上股东增持股份计划实施结果及新一轮 增持计划 公告》称，张耀坤计划使用自有或自筹资金，自2026年4月14日起6个月内以集中竞价或大宗交易方式增持 华达科技 股份，增持金额不低于1.5亿元且不超过3亿元。 然而，截至2026年10月13日， 增持计划 期限届满，张耀坤 累计增持金额6578.76万元 ， 未达到 增持计划 金额下限 ，股份增持计",
-     "source": "东方财富股票",
-     "zh": "“忽悠式”增持再现！监管出手"
-    },
-    {
-     "title": "SK海力士员工前三季度人均绩效奖金计提5.02亿韩元，全年预计可达7.85亿韩元",
-     "link": "http://finance.eastmoney.com/news/1354,202611293942455643.html",
-     "pubDate": "Sun, 29 Nov 2026 13:34:38 +0800",
-     "summary": "11月29日消息，据报道， SK海力士 员工今年第三季度人均计提绩效奖金约2.3亿韩元， 前三季度累计达到5.02亿韩元 。若公司全年营业利润达到证券机构预测的水平，员工 全年人均绩效奖金预计约为7.85亿韩元 。 SK海力士 去年与员工达成协议，将 年度营业利润的10%用于利润分成奖金 ，并取消此前相当于基本工资1000%的奖金上限。公司今年第三季度营业利润为83.33万亿韩元，其中约8.33万亿韩元将用于分成奖金。按截至今年6月底的3.615万名员工计算，第三季度人均计提约2.3亿韩元。 SK海力士 今年全年营业利润预计为283.77万亿韩元，据此计算，员工全年人均分成奖金约为7.85亿韩",
-     "source": "东方财富股票",
-     "zh": "SK海力士员工前三季度人均绩效奖金计提5.02亿韩元，全年预计可达7.85亿韩元"
-    },
-    {
-     "title": "爱美客被调出沪深300、调入中证500，近年业绩增速下滑，年内股价跌超4成",
-     "link": "http://finance.eastmoney.com/news/11215,202611293942456470.html",
-     "pubDate": "Sun, 29 Nov 2026 13:31:15 +0800",
-     "summary": "11月27日，中证指数公司发布公告称，决定调整沪深300、 中证500 、中证1000、中证A50、中证A100、中证A500等指数样本，将于2026年12月11日收市后生效。其中，A股医美龙头、有“医美茅”之称的 爱美客 （300896）被调出沪深300指数样本、调入 中证500 指数样本 。 公开资料显示，沪深300锚定A股总市值、流动性排名前300的大盘龙头， 中证500 对应全市场第301—800名的中盘标的。 爱美客 此次被调出沪深300、调入中证500，意味着该公司总市值排名跌出全市场前300、落入300~800名区间。 公开资料显示， 爱美客 于2020年9月28日上市，公司主营",
-     "source": "东方财富股票",
-     "zh": "爱美客被调出沪深300、调入中证500，近年业绩增速下滑，年内股价跌超4成"
+     "title": "历时20个月湘财并购大智慧终止 “券商 + 金融科技”重组折戟",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942454740.html",
+     "pubDate": "Sun, 29 Nov 2026 13:23:18 +0800",
+     "summary": "11月27日晚间， 湘财股份 （600095.SH）与 大智慧 （601519.SH）同步发布公告，双方一致同意 撤回换股吸收合并及配套募资的关联交易申请 ，签署吸收合并协议解除协议。上交所同日出具决定，正式终止对该重大资产重组的审核。 这场备受市场关注的“券商+金融科技”跨界整合，在历经 20个月 推进、两度中止审核、多次延期授权后正式落幕。 本次重组最早启动于2025年3月， 湘财股份 与 大智慧 因筹划重大事项同步停牌，当月末董事会审议通过交易预案后复牌。2025年10月23日，重组申请正式获上交所受理，一周后便收到交易所审核问询函，进入实质性问询阶段。 审核推进过程中， 财务与估值数据",
+     "source": "东方财富资讯",
+     "zh": "历时20个月湘财并购大智慧终止 “券商 + 金融科技”重组折戟"
     },
     {
      "title": "美银“撕报告”后总结：“基本面”还重要吗？叙事为先！",
@@ -2288,6 +2304,54 @@ window.INDUSTRY_DATA = {
      "summary": "美国中期选举次日，AI股大涨，理由是监管收紧将放缓AI扩张步伐，利好行业；隔天同一批股票暴跌，理由是监管收紧将伤害AI，利空行业。美银（BofA）股票衍生品团队用这48小时内的戏剧性翻转，为2026年的市场画了一幅精准素描—— 在当今市场，驱动价格的不是基本面，而是叙事与注意力。 美银在其2027年展望报告《注意力是你拥有的一切（Attention Is All You Have）》中明确指出， 基本面越来越难以解释短期价格走势 ，市场已进入一个由“叙事物理学”主导的时代： 一旦某个叙事获得足够关注，投资者便从价格行为中反推基本面，形成自我强化的反身性循环，直至仓位极度集中、系统趋于脆弱，最终",
      "source": "华尔街见闻",
      "zh": "美银“撕报告”后总结：“基本面”还重要吗？叙事为先！"
+    },
+    {
+     "title": "市场情绪大幅回升 A股明天又要数涨停板？",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942453098.html",
+     "pubDate": "Sun, 29 Nov 2026 13:18:04 +0800",
+     "summary": "“行情总在狂热中见顶，在低沉处反转”，这一内在规律在今年6月与最新都一一清晰上演。11月27日，市场突然大涨，主要指数走出了3%~14%不等的超级行情，当天， 超5300只个股上涨，多达439只个股涨停 。 连续超跌之后，大反攻已经来了。 市场情绪大幅回升 11月27日，指数、板块与个股集体爆发，涨停股显著增多之后，连涨股与连板股数量也在大幅增加。 截至11月27日， 连涨天数在3天及以上的个股数量则达到了150家 ，行业分布在科技、建筑、消费、化工等多个主线（见表1）。 科技中的硬件设备最为“抢镜”。 11月27日市场整体大涨背后，连涨股的板块联动效应大幅增加，硬件设备是典型之一，其背后是 ",
+     "source": "东方财富资讯",
+     "zh": "市场情绪大幅回升 A股明天又要数涨停板？"
+    },
+    {
+     "title": "本周交易员下调加息押注！美联储加息生变？",
+     "link": "http://futures.eastmoney.com/news/11233,202611293942453831.html",
+     "pubDate": "Sun, 29 Nov 2026 13:08:00 +0800",
+     "summary": "本周，交易员下调对美联储加息的押注。 根据芝商所FedWatch工具，交易员目前预计美联储 到明年3月加息两次的概率为100% ， 到明年年中第三次加息的概率接近90% 。与两周前相比，市场对加息的押注有所降温，并开始预期美联储将在明年晚些时候转向宽松。两周前，交易员预期美联储会在明年9月前加息三次，第四次加息的概率为35%。 目前，一些交易员预计，随着加息影响显现以及股市下跌，美联储可能在明年晚些时候转向宽松。 近日，前 高盛 首席外汇策略师Robin Brooks警告称，在油价下跌的背景下，美联储收紧政策正推动实际利率大幅攀升；如果市场在12月8日至9日FOMC会议前先行崩跌， 可能迫使美",
+     "source": "东方财富资讯",
+     "zh": "本周交易员下调加息押注！美联储加息生变？"
+    },
+    {
+     "title": "东方财富陈果最新发声：价值蓝筹是重要底仓",
+     "link": "http://finance.eastmoney.com/news/1353,202611293942452617.html",
+     "pubDate": "Sun, 29 Nov 2026 13:07:08 +0800",
+     "summary": "11月28日， 东方财富 证券首席策略官陈果在2026 东方财富 资管论坛上表示：“资产价格的反应具备领先性，估值拐点领先于联储利率决策，应当持续观察高敏感资产的下跌动能何时收敛。” 对于碳基蓝筹的投资机会，他表示：“在市场整体下行环境中，碳基方向为组合带来了相对收益，有效控制净值回撤，继续挖掘碳基蓝筹机会。” 他还强调：“宽基龙头中，具备高壁垒的价值标的值得重估，价值蓝筹是底仓重要组成。” 对于AI，陈果认为：“明后年算力投资增速预计放缓但依然为正，AI硬件有结构性机会但不再是高成长赛道。” （文章来源：2026 东方财富 资管论坛）",
+     "source": "东方财富资讯",
+     "zh": "东方财富陈果最新发声：价值蓝筹是重要底仓"
+    },
+    {
+     "title": "Back when Big Tech was good",
+     "link": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+     "pubDate": "Sun, 29 Nov 2026 05:00:11 GMT",
+     "summary": "Adriano Olivetti saw a ‘technological republic’ as a means of social emancipation — not a tool to mine and monetise data",
+     "source": "Financial Times",
+     "zh": "Back when Big Tech was good"
+    },
+    {
+     "title": "连续20个交易日收盘价低于1元 昔日文旅巨头被强制退市",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942448820.html",
+     "pubDate": "Sun, 29 Nov 2026 12:49:05 +0800",
+     "summary": "曾经的“生态园林第一股” *ST岭南 （002717.SZ）日前宣布 被深交所终止上市 。消息尘埃落定，停牌前最后一个交易日（10月12日）， *ST岭南 股价收报0.45元/股，总市值仅剩8.19亿元。距离其历史最高市值，已 蒸发超九成 。 公告显示， *ST岭南 于11月27日收到了深交所下发的《关于岭南生态文旅股份有限公司股票及可转换公司债券终止上市的决定》，深交所决定公司股票及“岭南转债”终止上市。 根据上市规则，上市公司连续二十个交易日每日股票收盘价均低于1元，将触及交易类强制退市。*ST岭南在2026年9月7日至10月12日期间， 连续20个交易日收盘价低于1元 ，触及交易类强制退",
+     "source": "东方财富资讯",
+     "zh": "连续20个交易日收盘价低于1元 昔日文旅巨头被强制退市"
+    },
+    {
+     "title": "长征六号丙送智能SAR卫星入轨：单星算力超200TOPS 太空算力赛道持续升温",
+     "link": "http://stock.eastmoney.com/news/11134,202611293942450692.html",
+     "pubDate": "Sun, 29 Nov 2026 12:48:00 +0800",
+     "summary": "今日11时53分，我国在太原卫星发射中心使用 长征六号丙运载火箭 ，成功将中科卫星12星、13星等4颗卫星送入预定轨道。 值得关注的是，中科卫星12星、13星均具备星载智能处理能力。在太空 算力概念 持续升温的当下，SAR遥感卫星也开始从“天上拍照、地面处理”向在轨计算延伸。 财联社记者从银河航天获悉，中科卫星12星、13星为该公司承担研制的智能SAR卫星，用户为中科卫星。两颗星均为X波段SAR卫星，整星最高分辨率达 亚米级 ，具备重轨干涉测量能力，可实现毫米级地质形变监测，将用于自然资源、农业农村、应急防灾、 水利建设 、城市规划等领域。 与传统SAR卫星将原始数据回传地面处理不同，这两颗卫",
+     "source": "东方财富资讯",
+     "zh": "长征六号丙送智能SAR卫星入轨：单星算力超200TOPS 太空算力赛道持续升温"
     },
     {
      "title": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶",
@@ -2408,70 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
      "source": "CNBC",
      "zh": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"
-    },
-    {
-     "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-     "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 21:17:06 GMT",
-     "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
-     "source": "Financial Times",
-     "zh": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid"
-    },
-    {
-     "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
-     "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
-    },
-    {
-     "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
-     "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 13:27:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
-    },
-    {
-     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
-     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-     "source": "MarketWatch",
-     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
-    },
-    {
-     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
-     "summary": "“Retirement is a financial status, not an age.”",
-     "source": "MarketWatch",
-     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
-    },
-    {
-     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
-     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
-    },
-    {
-     "title": "Real estate stocks jump amid broader market optimism",
-     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Real estate stocks jump amid broader market optimism"
-    },
-    {
-     "title": "The Russian billionaire with a secret stake in Tether",
-     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
-     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-     "source": "Financial Times",
-     "zh": "The Russian billionaire with a secret stake in Tether"
     }
    ]
   },

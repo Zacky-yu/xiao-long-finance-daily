@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 13:11:44",
+ "generated_at": "2026/11/29 13:31:45",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+     "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+     "pubDate": "Sun, 29 Nov 2026 05:22:39 +0000",
+     "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared fir",
+     "source": "MarkTechPost",
+     "zh": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs"
+    },
     {
      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
      "link": "https://www.qbitai.com/2026/11/513642.html",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "Anthropic拆穿AI假遗忘！46万神经元动几十个，黑客知识就复活"
-    },
-    {
-     "title": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=2&sn=108a5e867a8bd75f7e51a3e8087a9232",
-     "pubDate": "Fri, 27 Nov 2026 11:29:00 +0800",
-     "summary": "你还记得高中地理课上的晨昏线吗？这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。如果这颗星球不是完美",
-     "source": "新智元",
-     "zh": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明"
     }
    ]
   },
@@ -1738,6 +1738,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
+     "link": "https://www.tmtpost.com/8219944.html",
+     "pubDate": "Sun, 29 Nov 2026 13:15:30 +0800",
+     "summary": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
+     "source": "钛媒体",
+     "zh": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”"
+    },
+    {
+     "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
+     "link": "https://www.tmtpost.com/8221620.html",
+     "pubDate": "Sun, 29 Nov 2026 13:15:15 +0800",
+     "summary": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”",
+     "source": "钛媒体",
+     "zh": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点"
+    },
+    {
+     "title": "2026中美创投：狂热与冷酷",
+     "link": "https://www.tmtpost.com/8221624.html",
+     "pubDate": "Sun, 29 Nov 2026 13:14:53 +0800",
+     "summary": "钱到底流向了哪里，押在了什么人身上，押在了什么事上，而它们终将面对怎样的退出环境。",
+     "source": "钛媒体",
+     "zh": "2026中美创投：狂热与冷酷"
+    },
+    {
+     "title": "越南短剧上线两周完播率跌到18%，本地化素材到底该怎么改？",
+     "link": "https://www.baijing.cn/question/639044",
+     "pubDate": "Sun, 29 Nov 2026 05:11:16 +0000",
+     "summary": "我们做竖屏短剧出海，越南是我们进东南亚的第一站，团队8个人，内容加投放各一半。上线前两周买量跑得还行，第三周开始完播率从35%掉到18%，付费转化也跟着腰斩。复盘发现越南用户对霸总复仇这类开场接受度明显低于印尼，评论区有人说“太吵”“看不懂人物关系”。我们试过把字幕从机器翻译换成越南本地兼职校对，也调整了前3秒的冲突镜头，但数据没回来。卡在不知道是题材本身不吃，还是配音、节奏、封面素材的本地化没做到位。想直接问：判断越南短剧素材能不能跑，你们一般看哪几个前置指标？",
+     "source": "白鲸出海",
+     "zh": "越南短剧上线两周完播率跌到18%，本地化素材到底该怎么改？"
+    },
+    {
+     "title": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相",
+     "link": "https://www.ithome.com/1/034/088.htm",
+     "pubDate": "Sun, 29 Nov 2026 05:00:08 GMT",
+     "summary": "IT之家 11 月 29 日消息，据路透社报道，知情人士透露，三星电子上周向董事会展示了人形机器人原型，打算在明年 1 月对外发布这款产品。这家存储芯片与智能手机厂商正在寻找新的增长引擎。 这名知情人士称，三星计划在拉斯维加斯举办的国际消费电子展上展出该机器人。人形机器人赛道如今竞争日趋激烈，参与者包括宇树科技、特斯拉，以及现代集团旗下的波士顿动力。 早在今年 7 月，三星就成立了机器人体验事业部（RX），该部门直接向联席 CEO 卢泰文（TM Roh）汇报，统筹机器人研发、长期战略和商业化落地，本次新品发布正是该部门成立之后的重要动作。 知情人士介绍，周四这场演示在三星位于首尔的机器人研发中",
+     "source": "IT之家",
+     "zh": "消息称三星人形机器人原型已向董事会展示，计划明年 1 月 CES 公开亮相"
+    },
+    {
      "title": "DeepSeek成了知乎的答案",
      "link": "https://www.huxiu.com/article/4909273.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 12:53:32 +0800",
@@ -1810,14 +1850,6 @@ window.INDUSTRY_DATA = {
      "zh": "宝马 BMW 5 系曜影限量版新车官图发布，全国限量 2,000 台"
     },
     {
-     "title": "微信输入法 iOS 版 TestFlight 更新 4.0.2 版本，支持语音免跳转模式输入",
-     "link": "https://www.ithome.com/1/034/081.htm",
-     "pubDate": "Sun, 29 Nov 2026 04:15:03 GMT",
-     "summary": "IT之家 11 月 29 日消息，微信输入法 iOS 版已在苹果 TestFlight 推送了 4.0.2 版本更新。 据用户反馈，该版本微信输入法采用 WKWebView 方案， 实现了完全的免跳转语音输入 。用户可在输入法中设置语音免跳转。相关页面显示，该功能支持： 无需跳转，即用即说 仅在语音输入时占用麦克风 唤起稍慢，暂不支持离线语音 IT之家附微信输入法本次更新日志如下： 语音输入支持「指令修改」，说完内容直接说要求，可改文字、加表情、翻译 新增「语音个人词典」，记住你的个性化用词，让语音识别更准 iPhone 15 Pro 及以上机型新增语音免跳转模式 隔空传送支持 Live Ph",
-     "source": "IT之家",
-     "zh": "微信输入法 iOS 版 TestFlight 更新 4.0.2 版本，支持语音免跳转模式输入"
-    },
-    {
      "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
      "link": "https://www.tmtpost.com/8221763.html",
      "pubDate": "Sun, 29 Nov 2026 12:13:11 +0800",
@@ -1850,30 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "UK&apos;s Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)"
     },
     {
-     "title": "昔日千亿房企，集体打响“1元保壳战”",
-     "link": "https://www.tmtpost.com/8220584.html",
-     "pubDate": "Sun, 29 Nov 2026 12:09:30 +0800",
-     "summary": "千亿房企的生存保卫战。",
-     "source": "钛媒体",
-     "zh": "昔日千亿房企，集体打响“1元保壳战”"
-    },
-    {
-     "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
-     "link": "https://www.tmtpost.com/8221633.html",
-     "pubDate": "Sun, 29 Nov 2026 12:09:29 +0800",
-     "summary": "穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。",
-     "source": "钛媒体",
-     "zh": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？"
-    },
-    {
-     "title": "美团，画地为牢？",
-     "link": "https://www.tmtpost.com/8221641.html",
-     "pubDate": "Sun, 29 Nov 2026 12:09:28 +0800",
-     "summary": "美团重新赚钱了，但王兴可能还笑不出来",
-     "source": "钛媒体",
-     "zh": "美团，画地为牢？"
-    },
-    {
      "title": "Shopee 巴西站的葡语素材，为什么本地买家对「包邮时效」的接受度差这么多？",
      "link": "https://www.baijing.cn/question/639041",
      "pubDate": "Sun, 29 Nov 2026 04:04:26 +0000",
@@ -1896,6 +1904,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 曼谈AI ，作者：曼谈AI，原文标题：《AI进工厂，具体解决什么问题？｜融资周报（11.22—11.28）》 本周（11.22-11.28）追踪到78条融资记录，其中60条与AI产业链相关（76.9%）。排产、切削、配料，这些生产现场的日常问题，正在成为AI创业公司的业务入口。本期先看AI怎样改善现有生产，再看机器人从哪些任务获得收入，以及消费者为什么需要一件新的AI硬件。 层级 定义 本周覆盖 能源 AI运行的电力与能源供给 特种数字电源、液冷散热 芯片 把能源高效转化为算力的处理器 光源与光互连、封装材料、检测与测试、芯片设计 基础设施 把处理器编排成AI工厂的系统 ",
      "source": "虎嗅",
      "zh": "AI进工厂，具体解决什么问题？"
+    },
+    {
+     "title": "Hacker Laws",
+     "link": "https://github.com/dwmkerr/hacker-laws",
+     "pubDate": "Sun, 29 Nov 2026 03:42:13 +0000",
+     "summary": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Hacker Laws"
     },
     {
      "title": "真人秀正在成为当下最重要的社会文本？",
@@ -1930,14 +1946,6 @@ window.INDUSTRY_DATA = {
      "zh": "印度短剧 App 单集完播率 38%，广告变现该先补内容还是先换聚合？"
     },
     {
-     "title": "非洲短剧本地化：同一剧本在尼日利亚和肯尼亚的素材接受度差在哪？",
-     "link": "https://www.baijing.cn/question/639038",
-     "pubDate": "Sun, 29 Nov 2026 02:45:18 +0000",
-     "summary": "我们做短剧出海，主攻尼日利亚和肯尼亚，团队8人，月投放预算约3万美元，主要跑TikTok和Meta。同一部豪门复仇题材，尼日利亚的素材完播率能到28%，肯尼亚只有11%，付费转化也差了一倍多。试过换本地演员配音、把斯瓦希里语字幕前置、调整前3秒冲突点，肯尼亚这边起色不大。现在卡在判断到底是题材本身不吃，还是素材剪辑节奏的问题。想直接问：同一剧本跨这两个市场，你们一般靠什么指标判断该换素材还是换题材？",
-     "source": "白鲸出海",
-     "zh": "非洲短剧本地化：同一剧本在尼日利亚和肯尼亚的素材接受度差在哪？"
-    },
-    {
      "title": "Frontier LLMs&apos; code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison&apos;s Weblog)",
      "link": "https://www.techmeme.com/261128/p11#a261128p11",
      "pubDate": "Sat, 28 Nov 2026 21:40:09 -0500",
@@ -1949,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Attention Kmart shoppers – music played over the store PA",
      "link": "https://www.attentionshoppers.net/",
      "pubDate": "Sun, 29 Nov 2026 02:24:23 +0000",
-     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 87 # Comments: 20",
+     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 123 # Comments: 29",
      "source": "Hacker News",
      "zh": "Attention Kmart shoppers – music played over the store PA"
     },
@@ -1968,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now.",
      "source": "WIRED",
      "zh": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)"
-    },
-    {
-     "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-     "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
-     "pubDate": "Sun, 29 Nov 2026 01:14:32 +0000",
-     "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 20 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan"
     }
    ]
   },
@@ -2234,76 +2234,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "韩国考虑将股市稳定基金规模扩大至20万亿韩元，暂不倾向全面禁止卖空",
-     "link": "http://hk.eastmoney.com/news/11223,202611293942450355.html",
-     "pubDate": "Sun, 29 Nov 2026 13:00:40 +0800",
-     "summary": "11月29日，据报道，韩国股市波动加剧，金融监管部门正讨论扩大证券市场稳定基金规模，现有10.76万亿韩元的基金可能增至 最高20万亿韩元 。 在卖空政策方面，监管部门目前倾向于维持现行制度，而非全面禁止卖空，重点加强对非法卖空及个股交易集中度的监控。韩国监管部门认为，卖空制度关系到外资进入韩国市场的便利性及国际市场对韩国资本市场的评价，且近期市场下跌未必主要由卖空推动。 （文章来源：界面新闻）",
+     "title": "李政道研究所启动AI驱动的自主物理实验室",
+     "link": "http://finance.eastmoney.com/news/1360,202611293942454256.html",
+     "pubDate": "Sun, 29 Nov 2026 13:21:14 +0800",
+     "summary": "让 人工智能 参与暗物质实验的数据筛选，在深海中微子观测中寻找稍纵即逝的信号，还能根据模拟和实验结果协助调整下一步研究方案。 11月28日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，宣布启动AI驱动的自主物理实验室。 实验室由李政道研究所筹建，将面向“极端宇宙条件下物质的起源与演化”这一基础物理问题，首批依托暗物质、中微子、天文观测和激光聚变等大科学平台开展研究。 据悉，与一般AI for Science（ 人工智能 赋能科学研究）平台不同，实验室围绕暗物质、中微子、天文观测、实验室天体物理和激光聚变等关键物理场景持续深耕。 首批先导方向将面向PandaX暗物质探测、海",
      "source": "东方财富股票",
-     "zh": "韩国考虑将股市稳定基金规模扩大至20万亿韩元，暂不倾向全面禁止卖空"
+     "zh": "李政道研究所启动AI驱动的自主物理实验室"
     },
     {
-     "title": "下周大事件（11月30日至12月6日）",
-     "link": "http://stock.eastmoney.com/news/11753,202611293942450232.html",
-     "pubDate": "Sun, 29 Nov 2026 13:00:15 +0800",
-     "summary": "新股申购/上市 下周无新股申购。 明天（11月30日）无新股上市。 限售解禁 下周（11月30日至12月6日）有43家公司限售股陆续解禁，当期解禁总市值为449.94亿元 ，305.49% 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "美银“撕报告”后总结：“基本面”还重要吗？叙事为先！",
+     "link": "https://wallstreetcn.com/articles/3786928",
+     "pubDate": "Sun, 29 Nov 2026 13:18:26 +0800",
+     "summary": "美国中期选举次日，AI股大涨，理由是监管收紧将放缓AI扩张步伐，利好行业；隔天同一批股票暴跌，理由是监管收紧将伤害AI，利空行业。美银（BofA）股票衍生品团队用这48小时内的戏剧性翻转，为2026年的市场画了一幅精准素描—— 在当今市场，驱动价格的不是基本面，而是叙事与注意力。 美银在其2027年展望报告《注意力是你拥有的一切（Attention Is All You Have）》中明确指出， 基本面越来越难以解释短期价格走势 ，市场已进入一个由“叙事物理学”主导的时代： 一旦某个叙事获得足够关注，投资者便从价格行为中反推基本面，形成自我强化的反身性循环，直至仓位极度集中、系统趋于脆弱，最终",
+     "source": "华尔街见闻",
+     "zh": "美银“撕报告”后总结：“基本面”还重要吗？叙事为先！"
+    },
+    {
+     "title": "A股，明天又要数涨停板？",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942453098.html",
+     "pubDate": "Sun, 29 Nov 2026 13:18:04 +0800",
+     "summary": "“行情总在狂热中见顶，在低沉处反转”，这一内在规律在今年6月与最新都一一清晰上演。11月27日，市场突然大涨，主要指数走出了3%~14%不等的超级行情，当天， 超5300只个股上涨，多达439只个股涨停 。 连续超跌之后，大反攻已经来了。 市场情绪大幅回升 11月27日，指数、板块与个股集体爆发，涨停股显著增多之后，连涨股与连板股数量也在大幅增加。 截至11月27日， 连涨天数在3天及以上的个股数量则达到了150家 ，行业分布在科技、建筑、消费、化工等多个主线（见表1）。 科技中的硬件设备最为“抢镜”。 11月27日市场整体大涨背后，连涨股的板块联动效应大幅增加，硬件设备是典型之一，其背后是 ",
      "source": "东方财富股票",
-     "zh": "下周大事件（11月30日至12月6日）"
+     "zh": "A股，明天又要数涨停板？"
     },
     {
-     "title": "伊朗称军事行动目标是将美逐出西亚",
-     "link": "http://finance.eastmoney.com/news/11790,202611293942450196.html",
-     "pubDate": "Sun, 29 Nov 2026 12:54:41 +0800",
-     "summary": "据伊朗塔斯尼姆通讯社报道，伊朗海军司令伊拉尼11月27日表示，伊朗最高领袖穆杰塔巴已向伊朗武装力量下达指示，取消军事行动的地理范围限制。伊朗武装力量已接到相关任务指令，将于不久后执行。 随着地理范围限制被取消，伊朗可以投入射程更远的武器装备。伊拉尼表示，伊朗武装力量已将美军阻挡在阿拉伯海和印度洋北部，未来将进一步迫使其后撤。 美军不仅必须撤出西亚，还必须撤离印度洋海域。（CCTV国际时讯） （文章来源：界面新闻）",
+     "title": "资本市场再定调：新定位、新举措、新展望 | 中国金融观察",
+     "link": "http://finance.eastmoney.com/news/11215,202611293942454089.html",
+     "pubDate": "Sun, 29 Nov 2026 13:15:08 +0800",
+     "summary": "11月27日，国务院常务会议专题研究持续深化资本市场投融资 综合 改革工作，明确提出：“ 资本市场事关经济发展大局 。” 这是国常会对资本市场战略定位的最新表述。新华社在权威解读中，将其列为五大信号之首，并指出资本市场一头连着企业融资、产业升级，另一头连着居民资产、消费信心；稳住股市也是稳预期，对于中国经济十分重要。 新定位：资本市场事关经济发展大局 回顾近年国常会通稿，资本市场的提法，持续演进：从2023年“活跃资本市场，提振投资者信心”，到2024年强调投融资动态平衡，再到2026年11月初提出完善稳市机制，政策重心逐步由情绪修复、制度完善走向稳定机制建设。 此次“事关经济发展大局”，则是",
      "source": "东方财富股票",
-     "zh": "伊朗称军事行动目标是将美逐出西亚"
+     "zh": "资本市场再定调：新定位、新举措、新展望 | 中国金融观察"
     },
     {
-     "title": "银河航天两颗智能SAR卫星发射成功 公司SAR卫星累计发射20颗",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942450030.html",
-     "pubDate": "Sun, 29 Nov 2026 12:52:59 +0800",
-     "summary": "北京时间2026年11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，成功将银河航天（北京）科技集团股份有限公司（以下简称：银河航天）研制的中科卫星12星、13星送入预定轨道，飞行试验任务取得圆满成功。 其中中科卫星12星、13星为银河航天承担研制的智能SAR卫星，用户为中科卫星。 两颗卫星均为X波段SAR卫星，整星最高分辨率达到亚米级，具备重轨干涉测量的能力，可实现毫米级地质形变监测。 同时，单星搭载 超过200Tops高性能星载异构算力单元 ，能实现SAR图像在轨预处理、智能解译、特征提取、冗余滤除、压缩编码等全链路闭环处理。 卫星将为自然资源、农业农村、应急防灾、",
+     "title": "参赛项目超3万个！“创客中国”总决赛收官，张雪机车又拿下一等奖",
+     "link": "http://finance.eastmoney.com/news/1355,202611293942454179.html",
+     "pubDate": "Sun, 29 Nov 2026 13:13:36 +0800",
+     "summary": "11月25日至27日，第十一届“创客中国”中小企业创新创业大赛全国总决赛在杨浦复兴岛举办。 大赛围绕 新型工业化 和先进制造重点领域，设置高端精密仪器与 传感器 、 人工智能 、 商业航天 、医药健康等专题赛道，推动地方政策与赛事激励机制有效联动，选育出一批高质量、易产业化的项目，通过市、省、国家层层选拔，打造 专精特新 企业培育的“源头活水”，构建起“赛事发掘—资源对接—培育赋能”全链条服务生态。 经过一天半的激烈角逐，重庆张雪机车、广州艾佛光通、苏州领慧立芯、武汉微泰 电子 、福建国光新业等 5家企业荣获企业组一等奖 ，企业组另评出二等奖15名、三等奖30名；创业组一等奖由武汉芯力科技术有",
      "source": "东方财富股票",
-     "zh": "银河航天两颗智能SAR卫星发射成功 公司SAR卫星累计发射20颗"
+     "zh": "参赛项目超3万个！“创客中国”总决赛收官，张雪机车又拿下一等奖"
     },
     {
-     "title": "法特迪冲刺创业板：深耕半导体测试接口 以自主创新跻身全球第一梯队",
-     "link": "http://finance.eastmoney.com/news/11215,202611293942449957.html",
-     "pubDate": "Sun, 29 Nov 2026 12:50:43 +0800",
-     "summary": "近日，苏州法特迪科技股份有限公司（下称 “法特迪”）创业板IPO进入上会审议阶段。法特迪自设立起即专注 半导体 封装测试消耗型硬件，以测试座作为核心产品。根据Yole统计，法特迪是2025年全球 半导体 测试座行业前十大厂商中 唯一的中国境内企业 ；根据Frost & Sullivan数据，2025年公司在 半导体 封装测试消耗型硬件领域 中国大陆市场排名第一 ，半导体测试座领域 中国大陆市场排名第一 。因此，法特迪成功发行上市后，将成为A股市场中较为稀缺的、半导体测试接口赛道的投资标的。 在国家加快实现高水平科技自立自强、推动关键核心技术攻关、提升产业链供应链韧性和安全水平的战略背景下，半导",
+     "title": "专家评审权，姓公不姓私！",
+     "link": "http://finance.eastmoney.com/news/1371,202611293942454349.html",
+     "pubDate": "Sun, 29 Nov 2026 13:13:35 +0800",
+     "summary": "专家评审权“姓公不姓私” ， 绝不能沦为少数人权力寻租的 “提线木偶” 。 近期，评审专家再次成为“政采圈”的焦点。财政部拟修订 《政府采购评审专家管理办法》 ，在评审专家入库资格、回避范围、评审义务及动态监管等方面作出显著调整；不少地方相继发布政府采购评审专家违法违规行为典型案例；微短剧《开标之战》将招投标领域“围猎”评审专家的完整链条搬上屏幕……这些都在传递一个信号： 专家评审权 “姓公不姓私” ，绝不能沦为少数人权力寻租的“提线木偶” 。 “围猎”评审专家，表面是人情往来， 实质是公权私用 。评审专家肩负公共项目评审的重任，一旦被“围猎”，损害的是政府采购制度的公信力。无论是帮助专家解决",
      "source": "东方财富股票",
-     "zh": "法特迪冲刺创业板：深耕半导体测试接口 以自主创新跻身全球第一梯队"
+     "zh": "专家评审权，姓公不姓私！"
     },
     {
-     "title": "新M8上市开门红、三季度净利环比回升，赛力斯以注销式回购与股东增持传递长期信心",
-     "link": "http://finance.eastmoney.com/news/11215,202611293942449678.html",
-     "pubDate": "Sun, 29 Nov 2026 12:50:43 +0800",
-     "summary": "11月13日，问界新M8正式上市， 2小时大定4600台 ；11月16日， 赛力斯 官宣海报显示，新M8上市 72小时大定突破1.1万台 。对于累计交付已超19万辆的问界M8而言，此次迭代焕新再次验证了问界品牌在国产高端智驾SUV市场的号召力。 近年来，问界品牌已成为 赛力斯 销量与利润的核心引擎。新M8也是 赛力斯 与华为9月30日锁定新一期五年合作后投向市场的首款产品，问界品牌经营体系的持续升级，背后是 赛力斯 一整套先进制造体系——其超级工厂已入选工信部2026年度领航级智能工厂培育名单，为 新能源 汽车 智能制造提供示范样本。 在业绩端，在 新能源 汽车 核心零部件价格上涨、整车成本承",
+     "title": "“妥妥的甲方客户都成了友商对手”一家GEO服务商眼中的热潮与现实",
+     "link": "http://finance.eastmoney.com/news/11362,202611293942453148.html",
+     "pubDate": "Sun, 29 Nov 2026 13:09:48 +0800",
+     "summary": "“推荐几款20万左右SUV”“空气压缩机靠谱供应商有哪些”“对比以下三个产品优缺点”，生成式AI正在加速渗透进生活与生产中。第三方监测数据显示，豆包App月活已超过4亿，ChatGPT全球月活也早已突破10亿。 “智能体正在改变品牌与消费者之间的信息连接方式。”在上海交通大学安泰经济与管理学院近期举办的2026上海营销论坛暨AI营销专委会成立活动上，波士顿咨询董事总经理、 全球合伙 人俞晨骜这样说。 有变化就有机会。一个服务于品牌方新需求的行业也正在涌入越来越多的参与者，即GEO（生成式引擎优化）。在今年的央视“3·15”晚会上，GEO行业乱象被曝光。 经历半年多的发展，随着市场监管更严格，行",
      "source": "东方财富股票",
-     "zh": "新M8上市开门红、三季度净利环比回升，赛力斯以注销式回购与股东增持传递长期信心"
-    },
-    {
-     "title": "连续20个交易日收盘价低于1元 昔日文旅巨头被强制退市",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942448820.html",
-     "pubDate": "Sun, 29 Nov 2026 12:49:05 +0800",
-     "summary": "曾经的“生态园林第一股” *ST岭南 （002717.SZ）日前宣布 被深交所终止上市 。消息尘埃落定，停牌前最后一个交易日（10月12日）， *ST岭南 股价收报0.45元/股，总市值仅剩8.19亿元。距离其历史最高市值，已 蒸发超九成 。 公告显示， *ST岭南 于11月27日收到了深交所下发的《关于岭南生态文旅股份有限公司股票及可转换公司债券终止上市的决定》，深交所决定公司股票及“岭南转债”终止上市。 根据上市规则，上市公司连续二十个交易日每日股票收盘价均低于1元，将触及交易类强制退市。*ST岭南在2026年9月7日至10月12日期间， 连续20个交易日收盘价低于1元 ，触及交易类强制退",
-     "source": "东方财富资讯",
-     "zh": "连续20个交易日收盘价低于1元 昔日文旅巨头被强制退市"
-    },
-    {
-     "title": "芯爱科技完成IPO辅导备案！比亚迪、OPPO系平台等产业资本在列",
-     "link": "http://stock.eastmoney.com/news/11219,202611293942443610.html",
-     "pubDate": "Sun, 29 Nov 2026 12:40:00 +0800",
-     "summary": "芯爱科技迈出对接资本市场的关键一步。 证监会网站显示，芯爱科技（南京）股份有限公司（简称“芯爱科技”）近日 完成IPO辅导备案 ，辅导机构为 国泰海通 证券。辅导备案报告显示，公司注册资本10.87亿元，注册地位于南京市浦口区，目前无控股股东。 芯爱科技是国内高阶IC封装基板供应商。天眼查信息显示，公司股东包括 比亚迪 、OPPO集团成员巡星投资（重庆）有限公司，以及 蓝思科技 创始人周群飞实际控制的长沙群欣投资咨询有限公司。近期公司宣布完成A2轮 近15亿元融资 ， 胜宏科技 、 瑞芯微 等产业战略投资方参与其中。 明星股东 云集 天眼查显示，芯爱科技背后站着一众重量级产业资本。在既有股东名",
-     "source": "东方财富资讯",
-     "zh": "芯爱科技完成IPO辅导备案！比亚迪、OPPO系平台等产业资本在列"
-    },
-    {
-     "title": "规划热、采购冷 电力机器人产业链为何难见“大结果”？",
-     "link": "http://stock.eastmoney.com/news/11219,202611293942443261.html",
-     "pubDate": "Sun, 29 Nov 2026 12:27:26 +0800",
-     "summary": "今年4月，国家电网有限公司《2026年具身智能发展规划》（下称“规划”）一经曝光，市场很快开始炒作 机器人 厂商出货量有望激增，但此后数月，罕有大单落地消息传出。临近2026年末，财联社记者对公开信息进行了梳理并采访了多位产业链人士，尝试厘清规划落地进展如何？以及推进过程中又面临哪些阻碍？ 在招投标方面，财联社记者查询了国网 电子 商务平台（ECP），在采购公告中检索“ 机器人 ”或“具身智能”能看到2025-2026年各有一起公开采购，产品均为配网带电作业 机器人 ，其中，2025年采购数量为223套，2026年仅有24套。 值得注意的是，配网带电作业 机器人 是已大规模落地的成熟产品，并非",
-     "source": "东方财富资讯",
-     "zh": "规划热、采购冷 电力机器人产业链为何难见“大结果”？"
+     "zh": "“妥妥的甲方客户都成了友商对手”一家GEO服务商眼中的热潮与现实"
     },
     {
      "title": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶",
@@ -2346,22 +2330,6 @@ window.INDUSTRY_DATA = {
      "zh": "重资产模式拖累业绩 伯镭科技出海换打法"
     },
     {
-     "title": "多项积极因素汇聚 下周A股持续回暖有支撑",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942439587.html",
-     "pubDate": "Sun, 29 Nov 2026 11:01:30 +0800",
-     "summary": "《每日经济新闻》记者获悉，11月27日，国务院总理李强主持召开国务院常务会议，听取推动高质量发展 综合 督查情况汇报，研究持续深化资本市场投融资 综合 改革工作。会议明确指出“ 资本市场事关经济发展大局 ”。 这是继11月6日国常会提出“完善资本市场稳市机制，增强股市内在稳定性”之后，一个月内国务院第二次专题部署资本市场工作。A股市场当天也给出积极市场回应。 三大指数高开高走，截至收盘 上证指数、深证成指、创业板指分别上涨3.73%、7.24%和11.61% ，科创50涨幅达到15.07%； 两市成交约2万亿元，较前一交易日放量超6800亿元 。 在市场人士看来，本次会议的意义不止短期稳预期，",
-     "source": "东方财富资讯",
-     "zh": "多项积极因素汇聚 下周A股持续回暖有支撑"
-    },
-    {
-     "title": "本轮厄尔尼诺即将进入巅峰 我国迎暖冬、最大考验在明夏汛期",
-     "link": "http://finance.eastmoney.com/news/1352,202611293942439970.html",
-     "pubDate": "Sun, 29 Nov 2026 10:59:55 +0800",
-     "summary": "根据中国国家气候中心预测，今年发生的厄尔尼诺，可能是 70多年有监测记录以来最强的一次 。而世界气象组织的研判显示，本轮厄尔尼诺事件持续增强，预计将在12月达到最强水平。 厄尔尼诺是赤道中东 太平洋 海水持续异常增暖的气候现象，和拉尼娜现象互为相反状态，平均每2至7年发生一次，单次事件通常持续9到12个月。 它会扰乱全球大气环流，导致不同区域出现反常天气，对全球农业、生态和民生都有显著影响。 根据预测，此次超强厄尔尼诺事件的 峰值强度约3.3～3.5℃ ，远超此前的最高纪录2.9℃。 据央视新闻报道，超强厄尔尼诺将带来全球大范围的气候反常：这段时间本来该下雨的地方，比如澳大利亚、印尼等，干旱少",
-     "source": "东方财富资讯",
-     "zh": "本轮厄尔尼诺即将进入巅峰 我国迎暖冬、最大考验在明夏汛期"
-    },
-    {
      "title": "谷歌被勒令停止在比利时建设数据中心",
      "link": "http://www.eeo.com.cn/2026/1129/1107034.shtml",
      "pubDate": "Sun, 29 Nov 2026 10:52:11 +0800",
@@ -2394,14 +2362,6 @@ window.INDUSTRY_DATA = {
      "zh": "外贸企业忙结汇"
     },
     {
-     "title": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942434956.html",
-     "pubDate": "Sun, 29 Nov 2026 10:17:17 +0800",
-     "summary": "不到半个月，广东接连印发两份重要文件。 11月17日，广东省人民政府印发《数字广东建设\"十五五\"规划》（以下简称《数字规划》）；11月26日，省政务服务和数据管理局、省发展改革委联合印发《广东省算力发展\"十五五\"规划》（以下简称《算力规划》）。 记者注意到，两份文件一份定调全省数字化建设，一份专项部署算力产业，前者将\"词元（Token）交易\"写入省级规划文件，后者给出了智算规模从1000EFlops（FP16）到4000EFlops（FP16）的具体目标。 人工智能 分析师李云对记者表示，广东在半个月内连续部署数字建设与算力发展，一份着眼全局，一份聚焦基础设施，释放出较为明确的政策信号。规模目",
-     "source": "东方财富资讯",
-     "zh": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野"
-    },
-    {
      "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？",
      "link": "https://wallstreetcn.com/articles/3786924",
      "pubDate": "Sun, 29 Nov 2026 10:12:23 +0800",
@@ -2424,14 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
      "source": "Financial Times",
      "zh": "China’s green energy trading revolution"
-    },
-    {
-     "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
-     "link": "https://wallstreetcn.com/articles/3786921",
-     "pubDate": "Sun, 29 Nov 2026 09:00:03 +0800",
-     "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄仁勋与英伟达。 黄仁勋将出席参议院银行委员会听证，围绕“保护美国AI优势：监督出口管制”作证，此前先接受众议院闭门问询； 同周英伟达GTC华盛顿AI大会、亚马逊AWS re:Invent大会、硅谷人形机器人峰会同启，GTC主题演讲改由Ian",
-     "source": "华尔街见闻",
-     "zh": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会"
     },
     {
      "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
@@ -2466,12 +2418,60 @@ window.INDUSTRY_DATA = {
      "zh": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"
     },
     {
+     "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+     "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+     "pubDate": "Sat, 28 Nov 2026 21:17:06 GMT",
+     "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+     "source": "Financial Times",
+     "zh": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid"
+    },
+    {
      "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
      "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
+    },
+    {
+     "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
+     "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 13:27:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
+    },
+    {
+     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
+     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
+     "source": "MarketWatch",
+     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
+    },
+    {
+     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
+     "summary": "“Retirement is a financial status, not an age.”",
+     "source": "MarketWatch",
+     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
+    },
+    {
+     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
+     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
+    },
+    {
+     "title": "Real estate stocks jump amid broader market optimism",
+     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Real estate stocks jump amid broader market optimism"
     }
    ]
   },

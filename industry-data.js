@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 06:32:07",
+ "generated_at": "2026/11/30 06:51:57",
  "recent_days": 7,
  "industries": [
   {
@@ -362,14 +362,6 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
-     "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
-     "link": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
-     "pubDate": "Fri, 27 Nov 2026 15:54:59 GMT",
-     "summary": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
-     "source": "SemiAnalysis",
-     "zh": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive"
-    },
-    {
      "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
      "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
      "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
@@ -466,14 +458,6 @@ window.INDUSTRY_DATA = {
      "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
     },
     {
-     "title": "Evaluating Recent Model Releases on GDPx",
-     "link": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
-     "pubDate": "Thu, 26 Nov 2026 00:05:35 GMT",
-     "summary": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
-     "source": "SemiAnalysis",
-     "zh": "Evaluating Recent Model Releases on GDPx"
-    },
-    {
      "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
      "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
      "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
@@ -496,6 +480,22 @@ window.INDUSTRY_DATA = {
      "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The post Chip Industry T",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
+    },
+    {
+     "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
+     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, is expanding its GaN laser product roadmap into surface-emitting lasers, adding a potential new product platform that complements its established edge-emitting laser bu",
+     "source": "Semiconductor Today",
+     "zh": "BluGlass expands GaN laser product roadmap to surface-emitting lasers"
+    },
+    {
+     "title": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aoi-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 13:27:04 GMT",
+     "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
+     "source": "Semiconductor Today",
+     "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
     }
    ]
   },
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
+     "link": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+     "pubDate": "Sun, 29 Nov 2026 22:40:57 +0000",
+     "summary": "Pakistan's Muhammad Zeeshan Ali, the first international astronaut ever to visit China's Tiangong space station, returned to Earth today (Nov. 29), along with two Chinese colleagues.",
+     "source": "Space.com",
+     "zh": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)"
+    },
+    {
      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
      "pubDate": "Sun, 29 Nov 2026 20:17:39 +0000",
@@ -1338,20 +1346,20 @@ window.INDUSTRY_DATA = {
      "zh": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket"
     },
     {
-     "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
-     "link": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
-     "pubDate": "Sun, 29 Nov 2026 14:00:00 +0000",
-     "summary": "I love this Astronaut Galaxy Star Projector's spaceman design, making it double as a fun toy. Now it's even cheaper in Amazon's Black Friday sale with 20% off.",
-     "source": "Space.com",
-     "zh": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems"
-    },
-    {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
      "pubDate": "Sun, 29 Nov 2026 05:05:00 +0000",
      "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
      "source": "NASA",
      "zh": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
+    },
+    {
+     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
+     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
+     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
     },
     {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
@@ -1402,6 +1410,14 @@ window.INDUSTRY_DATA = {
      "zh": "Artemis III Astronaut Andre Douglas Visits VAB"
     },
     {
+     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
+     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
+    },
+    {
      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
      "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
      "pubDate": "Fri, 27 Nov 2026 14:22:00 +0000",
@@ -1424,6 +1440,14 @@ window.INDUSTRY_DATA = {
      "summary": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
      "source": "NASA",
      "zh": "APOD: 2026 November 27 – The Moon Watchers"
+    },
+    {
+     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
+     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
+     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
+     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
     },
     {
      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
@@ -1458,6 +1482,30 @@ window.INDUSTRY_DATA = {
      "zh": "Cerberus to Acquire Airbus US Space & Defense"
     },
     {
+     "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
+     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
+     "pubDate": "Wed, 25 Nov 2026 01:06:02 +0000",
+     "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions"
+    },
+    {
+     "title": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch",
+     "link": "https://www.nasaspaceflight.com/2026/11/bepicolombo-moi/",
+     "pubDate": "Tue, 24 Nov 2026 20:38:54 +0000",
+     "summary": "At 18:24 UTC on Saturday, Nov. 21, the European Space Agency (ESA) and the Japanese… The post BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch"
+    },
+    {
+     "title": "Tiangong Space Station welcomes first international visitor",
+     "link": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
+     "pubDate": "Tue, 24 Nov 2026 16:26:52 +0000",
+     "summary": "China has launched the Shenzhou-24 crewed spacecraft to the Tiangong (“heavenly palace”) space station. The… The post Tiangong Space Station welcomes first international visitor appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Tiangong Space Station welcomes first international visitor"
+    },
+    {
      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
      "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
      "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
@@ -1480,30 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "The report’s top recommendation to Congress is to designate space-based systems as the 17th critical infrastructure sector. The post Report Urges Congress to Designate Space as Critical Infrastructure appeared first on Payload .",
      "source": "Payload",
      "zh": "Report Urges Congress to Designate Space as Critical Infrastructure"
-    },
-    {
-     "title": "SpaceX launches classified payload for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
-     "pubDate": "Mon, 23 Nov 2026 22:21:32 +0000",
-     "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches classified payload for the U.S. Space Force"
-    },
-    {
-     "title": "Arianespace launches 36 Amazon Leo sats amid rocket crunch",
-     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
-     "pubDate": "Mon, 23 Nov 2026 22:14:49 +0000",
-     "summary": "The Leo Europe 4 mission is the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana happened at 8:14 a.m. Kourou Time (6:14 a.m. EST / 1114 UTC) at the end of the launch window.",
-     "source": "Spaceflight Now",
-     "zh": "Arianespace launches 36 Amazon Leo sats amid rocket crunch"
-    },
-    {
-     "title": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027",
-     "link": "https://payloadspace.com/exclusive-verde-technologies-will-test-perovskite-solar-cells-on-the-iss-in-2027/",
-     "pubDate": "Mon, 23 Nov 2026 14:00:00 +0000",
-     "summary": "Solar cell manufacturer Verde Technologies signed a contract to send its lightweight, ultra-thin perovskite solar cells to the ISS. The post Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027 appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027"
     }
    ]
   },
@@ -1722,10 +1746,18 @@ window.INDUSTRY_DATA = {
      "zh": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&apos;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)"
     },
     {
+     "title": "The End of Robot Learning and the Last Research Agenda",
+     "link": "https://vedder.io/misc/end_of_robot_learning.html",
+     "pubDate": "Sun, 29 Nov 2026 21:48:10 +0000",
+     "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html Comments URL: https://news.ycombinator.com/item?id=50692592 Points: 9 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "The End of Robot Learning and the Last Research Agenda"
+    },
+    {
      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
      "pubDate": "Sun, 29 Nov 2026 21:46:02 +0000",
-     "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 24 # Comments: 1",
+     "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 102 # Comments: 33",
      "source": "Hacker News",
      "zh": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
     },
@@ -1736,22 +1768,6 @@ window.INDUSTRY_DATA = {
      "summary": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini.",
      "source": "WIRED",
      "zh": "Last Call for Black Friday iPad Deals (2026): Save Up to $100"
-    },
-    {
-     "title": "Software Is Dead, Dying, or on Notice",
-     "link": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
-     "pubDate": "Sun, 29 Nov 2026 21:17:55 +0000",
-     "summary": "Article URL: https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html Comments URL: https://news.ycombinator.com/item?id=50692234 Points: 32 # Comments: 28",
-     "source": "Hacker News",
-     "zh": "Software Is Dead, Dying, or on Notice"
-    },
-    {
-     "title": "I Fucking Hate Snaps",
-     "link": "https://ifuckinghatesnaps.com/",
-     "pubDate": "Sun, 29 Nov 2026 20:53:05 +0000",
-     "summary": "Article URL: https://ifuckinghatesnaps.com/ Comments URL: https://news.ycombinator.com/item?id=50691994 Points: 90 # Comments: 51",
-     "source": "Hacker News",
-     "zh": "I Fucking Hate Snaps"
     },
     {
      "title": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs",
@@ -1773,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "How the US Economy Works – an interactive map",
      "link": "https://economy.fogpier.com/",
      "pubDate": "Sun, 29 Nov 2026 20:16:21 +0000",
-     "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 68 # Comments: 24",
+     "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 91 # Comments: 30",
      "source": "Hacker News",
      "zh": "How the US Economy Works – an interactive map"
     },
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Why I can't sell you a €1 email inbox",
      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
      "pubDate": "Sun, 29 Nov 2026 18:35:02 +0000",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 504 # Comments: 249",
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 537 # Comments: 272",
      "source": "Hacker News",
      "zh": "Why I can't sell you a €1 email inbox"
     },
@@ -1845,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
      "pubDate": "Sun, 29 Nov 2026 18:28:11 +0000",
-     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 129 # Comments: 59",
+     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 147 # Comments: 65",
      "source": "Hacker News",
      "zh": "Four federal cases trace $974M in Nvidia chips and servers to China"
     },
@@ -1872,6 +1888,14 @@ window.INDUSTRY_DATA = {
      "summary": "The Information : Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late &nbsp; &mdash;&nbsp; Good morning!&nbsp; Phoebe and Qianer here.&nbsp; As Nvidia CEO, Jensen Huang has always kept a clos",
      "source": "Techmeme",
      "zh": "Sources: Nvidia asks neoclouds for lists of their customers and each one&apos;s capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)"
+    },
+    {
+     "title": "Have You Tried Using Your Agent?",
+     "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+     "pubDate": "Sun, 29 Nov 2026 18:04:50 +0000",
+     "summary": "Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/ Comments URL: https://news.ycombinator.com/item?id=50690417 Points: 29 # Comments: 18",
+     "source": "Hacker News",
+     "zh": "Have You Tried Using Your Agent?"
     },
     {
      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
@@ -1962,6 +1986,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Why does the iPhone Duo have two battery health values in Settings?",
+     "link": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
+     "pubDate": "Sun, 29 Nov 2026 22:30:00 +0000",
+     "summary": "Two battery health values on your iPhone Duo might look like a glitch. Here's what they actually tell you and when you should start paying attention.",
+     "source": "Engadget",
+     "zh": "Why does the iPhone Duo have two battery health values in Settings?"
+    },
+    {
      "title": "Can you play GTA 6 on your Xbox One?",
      "link": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6/",
      "pubDate": "Sun, 29 Nov 2026 22:15:00 +0000",
@@ -2008,14 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "Motorola announced the Edge 70 Neo this week. The phone abandons the compact form factor of its predecessor in favor of a 6.8-inch 144Hz AMOLED display and a much larger 7,000mAh battery with 45W charging. It features a Snapdragon 7s Gen 3 SoC, a 50MP main camera, a 2MP macro camera, and IP64 protec",
      "source": "GSMArena",
      "zh": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review"
-    },
-    {
-     "title": "How do AI note-taking earbuds work?",
-     "link": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
-     "pubDate": "Sun, 29 Nov 2026 21:00:00 +0000",
-     "summary": "Plaud and Anker's latest earbuds double as recorders, and one doesn't even need a smartphone.",
-     "source": "Engadget",
-     "zh": "How do AI note-taking earbuds work?"
     },
     {
      "title": "What was the best phone of 2026? Vote for your favorites",
@@ -2210,12 +2234,84 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "早读｜伊朗曾利用“星链”反击美军基地",
+     "link": "http://finance.eastmoney.com/news/1354,202611303942568732.html",
+     "pubDate": "Mon, 30 Nov 2026 06:37:01 +0800",
+     "summary": "§昨日今晨 圆满成功｜ 据中国载人 航天工程 办公室消息，北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。 76∶1｜ 中央机关及其直属机构2027年度考试录用公务员公共科目笔试29日在全国103494个考场同时举行，270.4万人参加考试，参考率约为88.6%，参加考试人数与录用计划数之比约为76∶1。本次国考在报名程序上增加了实名实人认证，矛头直指“公考围岗”。 催缴稳市｜ 财联社29日转引相关报道，韩国",
+     "source": "东方财富股票",
+     "zh": "早读｜伊朗曾利用“星链”反击美军基地"
+    },
+    {
+     "title": "Rubrik Q3 2027 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4677020-rubrik-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 17:35:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Rubrik Q3 2027 Earnings Preview"
+    },
+    {
+     "title": "Pyxis Tankers Q3 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4677021-pyxis-tankers-q3-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 17:35:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Pyxis Tankers Q3 Earnings Preview"
+    },
+    {
+     "title": "分析机构估算《GTA6》首周销量约5300万份；《影之刃零》新增战斗辅助与视角调节｜游戏早参",
+     "link": "http://finance.eastmoney.com/news/1354,202611303942568441.html",
+     "pubDate": "Mon, 30 Nov 2026 06:31:47 +0800",
+     "summary": "｜2026年11月30日 星期一｜ NO.1 分析机构估算《GTA6》首周销量约5300万份，PS5平台占比超七成 近日，据市场分析机构Alinea Analytics估算，《GTA6》（《侠盗猎车手6》）开售首周全球销量约 5300万份 ，销售总收入约 47亿美元 。PS5平台是首周销量主力，占比达 75.7% ，折算约4010万份；Xbox Series X|S合计约售出1300万份，占比24.3%。 点评： 首周约47亿美元收入与5300万份销量，进一步体现了《GTA6》作为行业级产品的商业体量，对公司短期收入与利润兑现形成强力支撑。对游戏板块而言，头部产品的虹吸效应在推高行业天花板的同",
+     "source": "东方财富股票",
+     "zh": "分析机构估算《GTA6》首周销量约5300万份；《影之刃零》新增战斗辅助与视角调节｜游戏早参"
+    },
+    {
+     "title": "美国总统特朗普：乌克兰总统泽连斯基已准备好沿当前接触线接受停火",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942567952.html",
+     "pubDate": "Mon, 30 Nov 2026 06:30:32 +0800",
+     "summary": "美国总统特朗普：乌克兰总统泽连斯基已准备好沿当前接触线接受停火。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国总统特朗普：乌克兰总统泽连斯基已准备好沿当前接触线接受停火"
+    },
+    {
      "title": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
      "pubDate": "Sun, 29 Nov 2026 22:26:45 GMT",
      "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
      "source": "CNBC",
      "zh": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington"
+    },
+    {
+     "title": "避免恶劣天气影响投票 厄瓜多尔地方选举提前",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942567872.html",
+     "pubDate": "Mon, 30 Nov 2026 06:24:58 +0800",
+     "summary": "11月29日，厄瓜多尔副总统玛丽亚·何塞·平托在位于首都基多的厄全国选举委员会总部举行的地方选举启动仪式上致辞。新华社发（里卡多·兰德塔摄） 厄瓜多尔11月29日提前举行原定于2027年初的地方选举，选举将产生23名省长、222名市长及地方各级议会议员等，本次选举还将选出7名厄公民参与和社会监督委员会成员。选举结果将于当天投票结束后陆续公布。 据厄全国选举委员会通报，将有超1380万名选民参加此次投票，共选出5742名地方各级政府官员及议员。此外，本次选举涉及公民参与和社会监督委员会，该机构负责推进公共管理透明化，并任命总检察长、总审计长等厄国家核心公职人员。 受厄尔尼诺现象影响，厄全国选举委",
+     "source": "东方财富股票",
+     "zh": "避免恶劣天气影响投票 厄瓜多尔地方选举提前"
+    },
+    {
+     "title": "也门胡塞武装称对停火倡议作出“积极回应”",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942567777.html",
+     "pubDate": "Mon, 30 Nov 2026 06:24:32 +0800",
+     "summary": "萨那消息：也门胡塞武装“最高政治委员会”主席迈赫迪·马沙特29日通过该组织控制的马西拉电视台发表声明说，胡塞武装已对一份由阿曼斡旋的与沙特阿拉伯的和平倡议作出“积极回应”，但沙特方面尚未回应。 声明说，该倡议要求双方“在陆地、海上和空中全面停火”，“重新开放两国所有 机场 和 港口 ”，并承诺不对这些设施实施袭击或封锁。倡议还包括，确保也门石油出口不受阻碍、释放双方关押的所有被俘人员、取消对两国公民产生不利影响的措施。马沙特在声明中强调，“违反任何一项条款都意味着违反整个倡议”。 马沙特表示，如果无法达成协议，胡塞武装将坚持现有立场，直至沙特停止军事行动并解除对该组织的封锁。 马沙特没有说明这",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装称对停火倡议作出“积极回应”"
+    },
+    {
+     "title": "黄仁勋预计不会出席2026年英伟达华盛顿GTC大会的公开活动",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942567632.html",
+     "pubDate": "Mon, 30 Nov 2026 06:23:41 +0800",
+     "summary": "黄仁勋预计不会出席2026年 英伟达 华盛顿GTC大会的公开活动。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "黄仁勋预计不会出席2026年英伟达华盛顿GTC大会的公开活动"
+    },
+    {
+     "title": "融资保证金比例降至80%今起施行 新老合约同步适用",
+     "link": "http://stock.eastmoney.com/news/11215,202611303942548878.html",
+     "pubDate": "Mon, 30 Nov 2026 06:18:00 +0800",
+     "summary": "11月22日，经中国证监会批准，沪深北交易所发布关于调整融资保证金比例等相关安排的通知，将融资保证金比例下限 从100%降低至80% 。调整将自2026年11月30日起实施，新开仓及存量未了结合约同步适用。 上海证券报记者从多家券商处获悉，经过一周准备期的系统调整与公告部署，各证券公司已准备就绪，可确保新规今起平稳落地。 “本次调整稳步推进，尽快落地但不仓促。”湘财证券分析师仇华表示，从2015年以来四次调整来看，准备期稳定在5至12天，此次8天处于惯例区间之内。准备期长短与紧急程度、改造复杂度直接相关。本次调整涉及存量重算，但此前11月2日证监会答记者问时已提前预告，券商早有预期，8天足够完",
+     "source": "东方财富资讯",
+     "zh": "融资保证金比例降至80%今起施行 新老合约同步适用"
     },
     {
      "title": "Far right wins chance to join Spanish government as Sánchez concedes defeat",
@@ -2226,51 +2322,27 @@ window.INDUSTRY_DATA = {
      "zh": "Far right wins chance to join Spanish government as Sánchez concedes defeat"
     },
     {
-     "title": "AI赋能江苏“链”上升级",
-     "link": "http://finance.eastmoney.com/news/11219,202611303942565486.html",
-     "pubDate": "Mon, 30 Nov 2026 05:58:07 +0800",
-     "summary": "电子 信息制造业是国民经济的支柱产业、实现 新型工业化 的重要力量。《 电子 信息制造业发展“十五五”规划》明确，到2030年规上企业营收突破30万亿元。蓝图落地，工业大省是中坚力量。本报今起推出“工业大省走在前”系列报道，聚焦他们在推动 电子 信息制造业跃升方面的产业实践。 江苏是全国电子信息制造业强省，2025年江苏电子信息制造业相关产业营业收入达 3.43万亿元 ，居全国第二位，约占全国的15%。今年前三季度，江苏 计算机 、 通信 和其他电子设备制造业增加值同比增长 15.2% ，其中集成电路、电子电路行业分别增长28.3%、25.4%，远高于规上工业6.6%的平均增速。 在AI算力需",
-     "source": "东方财富股票",
-     "zh": "AI赋能江苏“链”上升级"
+     "title": "11月30日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "http://finance.eastmoney.com/news/1621,202611303942535627.html",
+     "pubDate": "Mon, 30 Nov 2026 06:03:02 +0800",
+     "summary": "11月30日(星期一)，今日报刊头条主要内容精华如下： 上海证券报 多项维护资本市场平稳运行政策举措将出台 11月27日召开的国务院常务会议研究持续深化资本市场投融资 综合 改革工作，围绕增量资金入市、深化投融资改革、强化监管链条等方面作出系统部署，并指出“加力发挥‘国家队’稳市作用，进一步优化中央汇金公司的类‘平准基金’功能，提供充足流动性保障”。 融资保证金比例降至80%今起施行 新老合约同步适用 11月22日，经中国证监会批准，沪深北交易所发布关于调整融资保证金比例等相关安排的通知，将融资保证金比例下限从100%降低至80%。调整将自2026年11月30日起实施，新开仓及存量未了结合约同",
+     "source": "东方财富资讯",
+     "zh": "11月30日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
     },
     {
-     "title": "特朗普称赞黄仁勋，称其将推出新芯片",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942565076.html",
-     "pubDate": "Mon, 30 Nov 2026 05:55:06 +0800",
-     "summary": "美国总统特朗普称， 英伟达 能发展到今天离不开黄仁勋。他表示黄仁勋即将推出新芯片，相信没有其他人能够造出这类芯片，新品性能大幅领先Blackwell，并称黄仁勋是行业史上最杰出的人物，美国要保护这名天才。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普称赞黄仁勋，称其将推出新芯片"
-    },
-    {
-     "title": "据西班牙埃菲社：西班牙首相桑切斯致电人民党领导人费霍，承认在周日的选举中落败",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942564914.html",
-     "pubDate": "Mon, 30 Nov 2026 05:54:24 +0800",
-     "summary": "据西班牙埃菲社：西班牙首相桑切斯致电人民党领导人费霍，承认在周日的选举中落败。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据西班牙埃菲社：西班牙首相桑切斯致电人民党领导人费霍，承认在周日的选举中落败"
-    },
-    {
-     "title": "经济日报财经早餐【11月30日星期一】",
-     "link": "http://finance.eastmoney.com/news/11219,202611303942565337.html",
-     "pubDate": "Mon, 30 Nov 2026 05:53:29 +0800",
-     "summary": "■ 国家标准《非常规水利用量统计规范》近日发布，首次明晰划定了农业、工业、生活、生态四大非常规水用水领域，明确了再生水、集蓄雨水等五类非常规水源的统计范围和口径。该规范将于2027年5月1日起实施。 ■ 日前，新版《军语》已陆续颁发全军施行。 较2011年颁布的旧版《军语》，新版《军语》整体内容更新率超过80%。 新闻多一点： 军语是表达军事概念的规范用语，是军事组织和军事人员交流军事思想、传递军事信息、统一军事认知的重要工具。 ■ 国家公务员局：中央机关及其直属机构2027年度考试录用公务员公共科目笔试29日在全国31个省（自治区、直辖市）的248个城市、103494个考场同时举行，270.",
-     "source": "东方财富股票",
-     "zh": "经济日报财经早餐【11月30日星期一】"
-    },
-    {
-     "title": "俄罗斯：受气旋影响，楚科奇地区进出航班已暂停",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942564811.html",
-     "pubDate": "Mon, 30 Nov 2026 05:52:26 +0800",
-     "summary": "俄罗斯：受气旋影响，楚科奇地区进出航班已暂停。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "俄罗斯：受气旋影响，楚科奇地区进出航班已暂停"
+     "title": "东方财富财经早餐 11月30日周一",
+     "link": "http://finance.eastmoney.com/news/1344,202611293942527859.html",
+     "pubDate": "Mon, 30 Nov 2026 06:00:10 +0800",
+     "summary": "每日精选 国常会定调资本市场： 11月27日举行的国务院常务会议研究了持续深化资本市场投融资 综合 改革工作，释放五大鲜明稳市信号。会议指出，资本市场事关经济发展大局，会议强调，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。会议提出，完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量。10位券商首席经济学家及首席策略分析师认为，此次会议不仅从经济发展全局的高度提升了资本市场的战略定位，更标志着稳市机制正加速走向常态化； 在兼具“稳当前”与“利长远”的政策组合下，A股“政策底”已现，跨年行情值得期待 。 增量资金有望入场",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 11月30日周一"
     },
     {
      "title": "厄尔尼诺影响全球多地粮食安全 非洲中美洲多地被列入饥饿热点清单",
      "link": "http://finance.eastmoney.com/news/1352,202611293942524179.html",
      "pubDate": "Mon, 30 Nov 2026 05:52:13 +0800",
      "summary": "联合国粮农组织与世界粮食计划署27日联合发布最新一期《饥饿热点》报告：受厄尔尼诺现象影响，非洲和中美洲部分地区被列入饥饿热点清单。预计在2026年12月到2027年5月期间，这些地区的严重粮食不安全状况将显著恶化。 厄尔尼诺强度持续攀升。 受其影响，非洲南部高温干旱形势加剧，严重影响农作物种植。预计到2027年3月， 津巴布韦将有300万人、马拉维260万人、莫桑比克180万人 陷入严重粮食不安全状态。 在中美洲，预计今年10月到明年2月，危地马拉将有320万人面临粮食高度严重不足。而东非部分地区降雨增多则增加洪涝灾害风险。 （文章来源：央视财经）",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "厄尔尼诺影响全球多地粮食安全 非洲中美洲多地被列入饥饿热点清单"
     },
     {
@@ -2296,30 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "11月以来，国际金价剧烈震荡，出现大幅回调。 面对市场波动，11月25日， 中国银行 发布关于加强 贵金属 市场风险防范的提示。此前，上海 黄金 交易所及 工商银行 、 建设银行 、 招商银行 等多家 银行 同样发布 贵金属 投资 风险提示 ，提醒投资者审慎评估风险、合理控制仓位，避免盲目跟风操作。 《每日经济新闻》记者注意到，在短期风险集中释放的背景下，世界 黄金 协会在11月26日发布的报告中给出了 黄金 资产长期配置框架：建议根据所处经济周期，将黄金配置比例在 5%至28% 之间动态调整。 金价整体走势承压 自11月11日起，伦敦现货黄金一度跌破4000美元/盎司关口，随后接连下探，陆续",
      "source": "东方财富资讯",
      "zh": "金价大幅回调引银行密集预警 黄金资产如何科学配置？"
-    },
-    {
-     "title": "当前是买入最佳时机！“AI股神”重磅押注！",
-     "link": "http://stock.eastmoney.com/news/11230,202611293942528025.html",
-     "pubDate": "Mon, 30 Nov 2026 05:35:32 +0800",
-     "summary": "AI抛售行情，或许要变一变了。 近日，被誉为“AI股神”的利奥波德·阿申布伦纳致信投资者，反思其基金业绩的巨幅回撤，但同时坚持对AI产业的长期判断，称当前是基金成立以来“ 潜在回报最高的投资机会 ”。 据悉，阿申布伦纳管理的对冲基金Situational Awareness在今年上半年盈利高达 439% ，但在三季度猛烈回撤 65% ，截至9月底该基金年内仍盈利 88.5% 。 “AI股神”最新发声 据华尔街日报、金融时报等外媒报道，“AI股神”利奥波德·阿申布伦纳管理的对冲基金Situational Awareness今年三季度扣除费用后 亏损65% 。这只基金上半年曾因重仓AI基础设施 大",
-     "source": "东方财富资讯",
-     "zh": "当前是买入最佳时机！“AI股神”重磅押注！"
-    },
-    {
-     "title": "11月份 险资开始积极布局成长股！",
-     "link": "http://stock.eastmoney.com/news/11134,202611293942534796.html",
-     "pubDate": "Mon, 30 Nov 2026 05:33:13 +0800",
-     "summary": "保险资金最新持仓动向曝光。 11月29日，上海证券报记者梳理发现，11月份以来，随着部分上市公司披露前十大流通股东名单，多家险资机构新现身其中，涉及 长鑫科技 、 圣泉集团 、 豪美新材 、 均胜电子 、 香山股份 等上市公司。 部分险资机构正在 积极布局科技股投资 。例如， 长鑫科技 最新披露的前十大流通股东名单中，中邮人寿和 中国人寿 旗下保险产品均是新进入名单，持股比例均为约0.03%； 中国人寿 旗下保险产品新进 均胜电子 前十大流通股东名单，持股比例约0.24%；前海人寿旗下保险产品新进 香山股份 前十大流通股股东名单，持股比例约0.52%。 此外，人保财险旗下保险产品新进 圣泉集团",
-     "source": "东方财富资讯",
-     "zh": "11月份 险资开始积极布局成长股！"
-    },
-    {
-     "title": "国常会重要部署！专家解读",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942536419.html",
-     "pubDate": "Mon, 30 Nov 2026 05:22:49 +0800",
-     "summary": "近日，国务院常务会议专题研究持续深化资本市场投融资 综合 改革工作，明确提出“ 资本市场事关经济发展大局 ”，要求坚持逆周期调节和改革攻坚两手抓，持续完善资本市场稳市机制，实施好存量政策、谋划出台增量政策。这是11月之内国常会第二次聚焦资本市场建设。 受访市场专家认为，此次部署不是单纯的短期“托指数”，而是把稳预期、补制度、引长钱、强监管放在同一框架下统筹推进，意味着中国版稳市机制将向 常态化、制度化 迈出关键一步。 资本市场被抬升至“经济发展大局”高度 资本市场一端连着企业股权融资、产业升级与新质生产力培育，另一端牵动居民财富、消费信心与社会整体预期。近期海外风险扰动之下，国内市场波动放大，",
-     "source": "东方财富资讯",
-     "zh": "国常会重要部署！专家解读"
     },
     {
      "title": "SpaceX denies report linking Starlink to Iranian attacks on U.S. forces",
@@ -2386,68 +2434,44 @@ window.INDUSTRY_DATA = {
      "zh": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
     },
     {
-     "title": "Newsletter platforms face growth test as AI, competition intensify",
-     "link": "https://seekingalpha.com/news/4677143-newsletter-platforms-face-growth-test-as-ai-competition-intensify?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 13:15:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Newsletter platforms face growth test as AI, competition intensify"
-    },
-    {
-     "title": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools",
-     "link": "https://seekingalpha.com/news/4677142-ge-healthcare-seeks-fda-clearance-for-expanded-brain-mri-analysis-tools?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 12:53:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools"
-    },
-    {
-     "title": "“T类份额”落地 基金投顾走向服务定价",
-     "link": "http://www.eeo.com.cn/2026/1130/1107747.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:34 +0800",
-     "summary": "日前，基金公司密集发布公告，自11月30日起对旗下部分基金增加针对基金投资顾问业务、为个人投资者设立的T类基金份额（专属于投顾业务的份额类别）。 在受访机构人士看来，“T类份额”落地带来的变化不仅是在收费结构层面，更意味着基金投顾将逐步跳出规模扩张、佣金导向的旧路径，转向比拼资产配置、账户陪伴与长期客户价值的新赛道，买方投顾的信义根基由此进一步夯实。 增设公告密集发布 11月初，中国证券...",
-     "source": "经济观察网",
-     "zh": "“T类份额”落地 基金投顾走向服务定价"
-    },
-    {
-     "title": "央企董事会建设持续做强做优",
-     "link": "http://www.eeo.com.cn/2026/1130/1107746.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:31 +0800",
-     "summary": "“定战略、作决策、防风险、强监督”——近日，国务院国资委举办中央企业董事会工作专题研讨班，对中央企业董事会更好发挥功能作用作出新部署。 作为完善中国特色现代企业制度的重要一环，董事会建设历来是国有企业改革的重要内容之一，其既要解决“有没有”的覆盖问题，更要回答“好不好”的实效问题。 《证券日报》记者从国务院国资委了解到，截至目前，中央企业集团层面已全面建立外部董事占多数的董事会，因企...",
-     "source": "经济观察网",
-     "zh": "央企董事会建设持续做强做优"
-    },
-    {
-     "title": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身",
-     "link": "http://www.eeo.com.cn/2026/1130/1107745.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:24 +0800",
-     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，泰信基金董事长李高峰围绕“技术平权与基金业的百花齐放”发表了主旨演讲。贯穿其发言的一条主线，正是技术平权如何改变公募基金行业的竞争基础。 在李高峰看来，近三年技术层面出现两大值得重视的趋势：人工智能与线上营销。二者看似分属不同领域，却指向同一个结果——技术平权。所谓技术平权，是指算力可以租、模型可以买、平台可以接入，技术手...",
-     "source": "经济观察网",
-     "zh": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身"
-    },
-    {
-     "title": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本",
-     "link": "http://www.eeo.com.cn/2026/1130/1107744.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:22 +0800",
-     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，信达澳亚基金总经理方敬发表题为《让“长钱”成为“长资本”——金融机构如何做强耐心资本》的主旨演讲。 方敬认为，公募基金是连接居民财富与实体经济的重要桥梁，也是长期资金入市的重要载体。做强耐心资本，既是行业服务国家战略的责任所在，也是行业自身高质量发展的现实需要。展望未来，公募基金管理人可从五个方面持续探索。 一是优化...",
-     "source": "经济观察网",
-     "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
-    },
-    {
-     "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
-     "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
-     "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
-     "source": "经济观察网",
-     "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
-    },
-    {
      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
      "pubDate": "Sun, 29 Nov 2026 16:01:00 GMT",
      "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
      "source": "MarketWatch",
      "zh": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?"
+    },
+    {
+     "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
+     "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
+     "pubDate": "Sun, 29 Nov 2026 15:52:17 GMT",
+     "summary": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
+     "source": "Financial Times",
+     "zh": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower"
+    },
+    {
+     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+     "pubDate": "Sun, 29 Nov 2026 15:45:00 GMT",
+     "summary": "“Retirement is a financial status, not an age.”",
+     "source": "MarketWatch",
+     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
+    },
+    {
+     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+     "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+     "pubDate": "Sun, 29 Nov 2026 15:15:00 GMT",
+     "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+     "source": "MarketWatch",
+     "zh": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
+    },
+    {
+     "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+     "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+     "pubDate": "Sun, 29 Nov 2026 14:37:00 GMT",
+     "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
+     "source": "MarketWatch",
+     "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
     }
    ]
   },

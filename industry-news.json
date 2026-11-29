@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 09:31:54",
+ "generated_at": "2026/11/29 09:45:14",
  "recent_days": 7,
  "industries": [
   {
@@ -145,12 +145,28 @@
      "zh": "具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽通境四个月融近亿"
     },
     {
+     "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
+     "link": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
+     "pubDate": "Fri, 27 Nov 2026 15:00:00 +0000",
+     "summary": "A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.",
+     "source": "KDnuggets",
+     "zh": "Blending Unsupervised Clustering Tasks with Scikit-LLM"
+    },
+    {
      "title": "颤抖吧剪辑师！你豆姐能直接操控剪映了！",
      "link": "https://zhidx.com/p/615139.html",
      "pubDate": "Fri, 27 Nov 2026 21:08:20 +0800",
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西11月27日报道，今天， 豆包工作宣布接入剪映官方插件 ，支持通过自然语言完成视频剪辑、多轮修改和多轨编辑。 用户只需要提供素材，再用一句话描述剪辑需求，豆包工作就能 调用剪映完成相关操作 ，还可以直接打开剪映草稿进行后续调整。 此外，此次接入还支持调用剪映Hub， 将文稿、代码、脚本或商品图转化为科普动画、知识短视频、短漫剧 等内容。 为了看看这套功能究竟好不好用，智东西准备了 口播、古风短视频、纪录片、二次元动漫和长视频 等不同类型的素材，让豆包工作直接完成剪辑。 一、实测一句话剪视频：口播表现最好，古风短视频",
      "source": "智东西",
      "zh": "颤抖吧剪辑师！你豆姐能直接操控剪映了！"
+    },
+    {
+     "title": "10 GitHub Repositories to Master AI Decision Models",
+     "link": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
+     "pubDate": "Fri, 27 Nov 2026 13:00:00 +0000",
+     "summary": "Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decisions.",
+     "source": "KDnuggets",
+     "zh": "10 GitHub Repositories to Master AI Decision Models"
     },
     {
      "title": "Hugging Face工程师新研究：20美元，让多智能体协同任务成功率大涨11倍",
@@ -231,22 +247,6 @@
      "summary": "你还记得高中地理课上的晨昏线吗？这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。如果这颗星球不是完美",
      "source": "新智元",
      "zh": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明"
-    },
-    {
-     "title": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=1&sn=478c549c3277053997cc115dbce4d4fc",
-     "pubDate": "Fri, 27 Nov 2026 11:29:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸"
-    },
-    {
-     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-     "link": "https://huggingface.co/blog/video-trainium3",
-     "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
     }
    ]
   },
@@ -1745,12 +1745,44 @@
      "zh": "肯尼亚 M-Pesa 收款对接卡在验证，备货和退货怎么算？"
     },
     {
+     "title": "联想带来 ThinkBook 14 / 16 G10 IWC 笔电，采用第 3 代英特尔酷睿处理器",
+     "link": "https://www.ithome.com/1/034/057.htm",
+     "pubDate": "Sun, 29 Nov 2026 01:23:53 GMT",
+     "summary": "IT之家 11 月 29 日消息，据联想 (Lenovo) 官方 PSREF 网站更新，这家企业近期推出了采用第 3 代英特尔酷睿处理器 \" Wildcat Lake \" 的 ThinkBook 14 / 16 G10 IWC 商务笔记本电脑。 ▲ ThinkBook 14 G10 IWC 两款机型均提供 1 个 DDR5-5600 的 SO-DIMM 内存插槽、 1 个 PCIe Gen4 ×4 的 M.2 2280 盘位 ，提供 2 个 USB-C 20Gbps 全功能 、 2 个 USB-A 5Gbps 、HDMI 2.1 (TMDS)、3.5mm 二合一音频插孔、1GbE RJ-45、",
+     "source": "IT之家",
+     "zh": "联想带来 ThinkBook 14 / 16 G10 IWC 笔电，采用第 3 代英特尔酷睿处理器"
+    },
+    {
+     "title": "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力",
+     "link": "https://www.ithome.com/1/034/056.htm",
+     "pubDate": "Sun, 29 Nov 2026 01:23:07 GMT",
+     "summary": "IT之家 11 月 29 日消息，韩媒《电子新闻》今天（29 日）上午报道称，三星电子将于明年 1 月在美国拉斯维加斯举行的 CES 2027 上首次展示自主研发的人形机器人，这也是今年 7 月成立的 CEO 直属机器人体验（RX）业务推进室交出的首份成果。 三星不打算以炫目的机器人动作作为卖点，而是希望凭借机器人 在工厂执行实际作业的能力 ，迈出商业化的第一步。 26 日，三星电子董事会赴位于首尔牛眠洞的首尔研发园区，观看 RX 业务推进室的人形机器人演示，了解研发进展。演示重点展示了机器人的 全身控制能力 ，以及通过机械臂和机械手 完成物体抓取、操控等精细作业的能力 。机器人通过观察、模仿",
+     "source": "IT之家",
+     "zh": "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力"
+    },
+    {
+     "title": "华为乾崑智驾生活圈官宣将支持全国 40 万个停车场便捷缴费，预计今年年底实现",
+     "link": "https://www.ithome.com/1/034/055.htm",
+     "pubDate": "Sun, 29 Nov 2026 01:22:05 GMT",
+     "summary": "IT之家 11 月 29 日消息，华为智能汽车解决方案 BU 官方微博发布视频，回顾了华为智能汽车解决方案 BU CEO 在 2026 华为乾崑生态大会上的讲话。 靳玉志宣布，华为乾崑和生态伙伴打造的乾崑智驾生活圈预计今年年底， 将支持全国 40 万个停车场的便捷缴费 。 手机和车机都能支付，出停车场时不用到处找缴费码。 1 万家洗车店可以提前预约服务 ，不用排队，用车更轻松。 支持 230 万根充电桩，在出发前可以查看充电车位状态 ，还能提前绑定账号，到了车位就能充，充完自动扣费。 另据IT之家此前报道，华为公司高级副总裁、引望公司 CEO 靳玉志在华为乾崑生态大会上披露，截至 11 月 2",
+     "source": "IT之家",
+     "zh": "华为乾崑智驾生活圈官宣将支持全国 40 万个停车场便捷缴费，预计今年年底实现"
+    },
+    {
      "title": "差不多的生活，到底差多少？",
      "link": "https://www.huxiu.com/article/4909251.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 09:22:05 +0800",
      "summary": "本文来自微信公众号： 超谈ChaoTalks ，作者：超谈ChaoTalks “整体进展还不错。” “客户那边基本没什么意见。” “技术上应该没什么大问题。” “几个细节还需要再确认一下。” “顺利的话，下周应该可以上线。” 是不是听着特别耳熟？ 差不多先生主持了一场会议，差不多女士负责记录会议纪要。半个小时下来，大家对项目的进展都表示满意，至于究竟完成了多少、还有什么风险、下周哪天上线，倒也不必过于较真。 毕竟，下周还有周会。 一百多年前，胡适写下了《差不多先生传》。一百多年过去了，差不多先生不仅没有消失，似乎还掌握了一套颇为成熟的职场沟通技巧。 被省略的上下文 Erin Meyer在《Th",
      "source": "虎嗅",
      "zh": "差不多的生活，到底差多少？"
+    },
+    {
+     "title": "《GTA 6》现刷钱漏洞：几分钟可赚百万美元",
+     "link": "https://www.ithome.com/1/034/053.htm",
+     "pubDate": "Sun, 29 Nov 2026 01:21:20 GMT",
+     "summary": "IT之家 11 月 29 日消息，《GTA 6》出现刷钱漏洞本在预料之中，但此前流传的所谓刷钱办法其实算不上漏洞。那些热门方法大多是反复搜刮固定点位、刷出战利品，更像是游戏机制自带的小特性，并非程序 Bug。 而这次新发现的刷钱方式，明显不属于游戏的正常设计。Reddit 用户迈克尔奥萨姆（MichaelOrSum）最早发现了这个方法，几分钟就能赚到最高 100 万美元。这个办法不需要切换角色或者强制刷新战利品，只要处于第一章或第二章，找到销赃点就能操作；就算到了第三章，也有变通手段。 多数玩家建议找带绞盘的车辆，把 ATM 机拆下来刷，不过也可以沿用之前那个无限刷钱点位。核心是拿到装有赃物的",
+     "source": "IT之家",
+     "zh": "《GTA 6》现刷钱漏洞：几分钟可赚百万美元"
     },
     {
      "title": "卖OA 软件最后都成了包工头",
@@ -1785,14 +1817,6 @@
      "zh": "北美 SaaS 做 PLG，付费投放 CPA 冲到 180 美元正常吗？"
     },
     {
-     "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-     "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-     "pubDate": "Sun, 29 Nov 2026 00:57:07 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 11 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter"
-    },
-    {
      "title": "“此前没有人类接近过这个思路”:菲尔兹奖得主谈黎曼猜想证明",
      "link": "https://www.huxiu.com/article/4909249.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 08:52:45 +0800",
@@ -1809,28 +1833,12 @@
      "zh": "我国载人登月为何要发射两次火箭？"
     },
     {
-     "title": "R 星解读《GTA 6》道德机制：新增选择维度，预料部分玩家会排斥",
-     "link": "https://www.ithome.com/1/034/050.htm",
-     "pubDate": "Sun, 29 Nov 2026 00:50:49 GMT",
-     "summary": "IT之家 11 月 29 日消息，《GTA 6》里有一套完整的道德评价体系，和任务过程中造成的伤亡数量挂钩。 IT之家注意到，对于这套犯罪档案评价系统，玩家看法不一。R 星北方工作室联合负责人罗布 · 尼尔森（Rob Nelson）在近期接受 Video Games Chronicle 采访时表示，他原本很担心玩家对此的反响。尼尔森说，创作者 TGG 在早期试玩版本里发现这套机制时，他向对方说明：“它不会改变游戏的全部，只是拓宽了 GTA 可以呈现的样子。” 尼尔森认为，这套机制“为玩家打开了更多选择空间”，希望它能改变愿意体验这套玩法的玩家的游玩方式。他把它描述成一个附加系统，也预料到会有一",
-     "source": "IT之家",
-     "zh": "R 星解读《GTA 6》道德机制：新增选择维度，预料部分玩家会排斥"
-    },
-    {
      "title": "Edge AI Daily 早报（11月29日）",
      "link": "https://www.tmtpost.com/8221674.html",
      "pubDate": "Sun, 29 Nov 2026 08:44:14 +0800",
      "summary": "马斯克称谷歌拟增租SpaceX算力，高带宽集群租金上行；OpenAI反诉苹果，AI硬件入口与供应链竞争升级。iPhone Duo中国五周销量43.57万台，集邦预计2026年全球出货约500万部。三星因Maxell专利遭ITC有限排除令。Grok Bot拟公司化，智能体组织能力成门槛。Jev推动模型从生成转向决策；英伟达限制中国先进AI算力。",
      "source": "钛媒体",
      "zh": "Edge AI Daily 早报（11月29日）"
-    },
-    {
-     "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
-     "link": "https://www.ithome.com/1/034/049.htm",
-     "pubDate": "Sun, 29 Nov 2026 00:38:02 GMT",
-     "summary": "IT之家 11 月 29 日消息，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在 27 日其个人公众号“冯骥 Yocar”发表了一篇名为《 后 AI 时代最重要的问题 》的长文。文章发出后，引发全网热议。 冯骥在文中提到，当资本可以直接拿电费去批发智力，它向普通人购买工时的必要性，便从根子上动摇了。 无论我们如何论证 AI 给普通人赋能，人类智力的总稀缺性，都大大下降了 。 他认为，AI 会给文娱内容行业带来空前的撕裂与两极分化：一面是旧时代的超级 IP 将拥有更强的马太效应（赢家通吃），一面是腰部从业者的利润微薄化乃至消失。 而 AI 的加速进化，正在掀起一场“我是不是已经没用了”",
-     "source": "IT之家",
-     "zh": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降"
     },
     {
      "title": "打工人羡慕哭的新增小长假，把家长和老师都难住了",
@@ -1841,22 +1849,6 @@
      "zh": "打工人羡慕哭的新增小长假，把家长和老师都难住了"
     },
     {
-     "title": "欧盟将插混汽车排放评定规则调整推迟至 2030 年，车企获政策缓冲期",
-     "link": "https://www.ithome.com/1/034/047.htm",
-     "pubDate": "Sun, 29 Nov 2026 00:26:39 GMT",
-     "summary": "IT之家 11 月 29 日消息，据路透社报道，当地时间 28 日，欧盟委员会宣布，原定实施的部分插电式混合动力汽车排放评定规则调整将推迟至 2030 年 1 月 1 日，预计此举将受到欧盟车企的欢迎。 IT之家注：该系数代表官方设定的 车辆纯电行驶里程占比 。 由于插混汽车在实际使用中的纯电行驶里程占比低于官方设定值，欧盟委员会原本希望通过调整系数， 使排放评定结果更贴近实际情况 。造成实际排放量与官方数据存在差距的主要原因之一，是车主 没有像官方预期的那样频繁充电 。 欧盟委员会在声明中指出，拟议修正案将暂时为车企提供一定的政策灵活性，让车企有机会投入资金改进车型，同时鼓励发展纯电续航更长",
-     "source": "IT之家",
-     "zh": "欧盟将插混汽车排放评定规则调整推迟至 2030 年，车企获政策缓冲期"
-    },
-    {
-     "title": "上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖",
-     "link": "https://www.ithome.com/1/034/045.htm",
-     "pubDate": "Sun, 29 Nov 2026 00:17:48 GMT",
-     "summary": "IT之家 11 月 29 日消息，据华为无线网络公众号分享，在 2026 年非洲科技节（Africa Tech Festival）期间，华为与合作伙伴凭借“真 5G 微波回传”解决方案， 获得了“年度最佳联接解决方案（Connectivity Solution of the Year）”大奖 。 华为官方表示，长期以来，复杂地理环境、高昂部署成本及频谱资源紧缺等挑战，制约着非洲广大区域实现高效、经济的 5G 网络覆盖。为破解这一难题，华为联合当地运营商深入开展联合创新，基于 MAGICSwave 解决方案构建高带宽、极简部署的 5G 承载网，加速了非洲数字化包容进程。 IT之家附具体成果如下：",
-     "source": "IT之家",
-     "zh": "上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖"
-    },
-    {
      "title": "AI 的价值不在于提效",
      "link": "https://www.huxiu.com/article/4909244.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 08:16:53 +0800",
@@ -1865,28 +1857,12 @@
      "zh": "AI 的价值不在于提效"
     },
     {
-     "title": "Lua as a Query Language",
-     "link": "https://remy.wang/blog/lua-ql.html",
-     "pubDate": "Sun, 29 Nov 2026 00:09:06 +0000",
-     "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 8 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Lua as a Query Language"
-    },
-    {
      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
      "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 23:47:11 +0000",
      "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
      "source": "WIRED",
      "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
-    },
-    {
-     "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-     "link": "https://github.com/Zabaca/peat",
-     "pubDate": "Sat, 28 Nov 2026 22:39:20 +0000",
-     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 29 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
     },
     {
      "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
@@ -1903,30 +1879,6 @@
      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
      "source": "TechCrunch",
      "zh": "Iran reportedly used Starlink in military operations against U.S."
-    },
-    {
-     "title": "PocketBase has moved off GitHub",
-     "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "pubDate": "Sat, 28 Nov 2026 22:12:15 +0000",
-     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 146 # Comments: 53",
-     "source": "Hacker News",
-     "zh": "PocketBase has moved off GitHub"
-    },
-    {
-     "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-     "link": "https://trost.co/venndetta/",
-     "pubDate": "Sat, 28 Nov 2026 21:47:13 +0000",
-     "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC",
-     "source": "Hacker News",
-     "zh": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data"
-    },
-    {
-     "title": "The importance of understanding what the fuck is going on",
-     "link": "https://blog.jsbarretto.com/post/understanding",
-     "pubDate": "Sat, 28 Nov 2026 21:41:36 +0000",
-     "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 47 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "The importance of understanding what the fuck is going on"
     },
     {
      "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
@@ -1975,6 +1927,54 @@
      "summary": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash &nbsp; &mdash;&nbsp; Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run pro",
      "source": "Techmeme",
      "zh": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)"
+    },
+    {
+     "title": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
+     "link": "https://www.techmeme.com/261128/p8#a261128p8",
+     "pubDate": "Sat, 28 Nov 2026 12:25:00 -0500",
+     "summary": "Robin Respaut / Reuters : Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it &nbsp; &mdash;&nbsp; The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value overn",
+     "source": "Techmeme",
+     "zh": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)"
+    },
+    {
+     "title": "This new sports app is designed specifically for women’s sports",
+     "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+     "pubDate": "Sat, 28 Nov 2026 16:43:39 +0000",
+     "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+     "source": "TechCrunch",
+     "zh": "This new sports app is designed specifically for women’s sports"
+    },
+    {
+     "title": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+     "link": "https://www.techmeme.com/261128/p7#a261128p7",
+     "pubDate": "Sat, 28 Nov 2026 11:15:03 -0500",
+     "summary": "Christian Davies / Financial Times : The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom &nbsp; &mdash;&nbsp; Boeing and leading defence contractors wrestle with ballooning backlogs fuelled by a surge i",
+     "source": "Techmeme",
+     "zh": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)"
+    },
+    {
+     "title": "图书作者指控英伟达做种盗版电子书",
+     "link": "https://www.solidot.org/story?sid=86020",
+     "pubDate": "Sat, 28 Nov 2026 23:37:07 +0800",
+     "summary": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF 文件中提取 token 去构建差异化模型，它还将 PDF 提取功能整合进 NeMo 管线让客户能利用其 PDF 内容。",
+     "source": "Solidot",
+     "zh": "图书作者指控英伟达做种盗版电子书"
+    },
+    {
+     "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+     "link": "https://www.solidot.org/story?sid=86019",
+     "pubDate": "Sat, 28 Nov 2026 23:03:53 +0800",
+     "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻底改变，互联网所依赖的安全基础可能随之动摇。最坏的情况将是 P = NP 被证明",
+     "source": "Solidot",
+     "zh": "前沿 AI 实验室可能找到了 RSA 的弱点"
+    },
+    {
+     "title": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
+     "link": "https://www.techmeme.com/261128/p6#a261128p6",
+     "pubDate": "Sat, 28 Nov 2026 09:40:01 -0500",
+     "summary": "Joel Khalili / Wired : Q&A with Q.ANT CEO Michael F&ouml;rtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more &nbsp; &mdash;&nbsp; German company Q.ANT is trying to cut the amount of energy required to run AI models by us",
+     "source": "Techmeme",
+     "zh": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)"
     }
    ]
   },
@@ -1984,6 +1984,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "5 charging mistakes that could ruin your phone's battery life",
+     "link": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
+     "pubDate": "Sun, 29 Nov 2026 01:30:00 +0000",
+     "summary": "Avoid these habits to get the most out of your phone's battery.",
+     "source": "Engadget",
+     "zh": "5 charging mistakes that could ruin your phone's battery life"
+    },
     {
      "title": "The pros and cons of using mechanical vs. membrane keyboards",
      "link": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
@@ -2039,14 +2047,6 @@
      "summary": "The PlayStation 5 Pro isn't exactly cheap, so you may be wondering if building a comparable gaming PC would be cheaper. Let's find out.",
      "source": "Engadget",
      "zh": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro"
-    },
-    {
-     "title": "Why you should consider using your old phone as a smart home remote",
-     "link": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/",
-     "pubDate": "Sat, 28 Nov 2026 23:45:00 +0000",
-     "summary": "Sick of juggling multiple smart home apps and voice commands? Learn how to turn an old phone into a dedicated smart home remote, complete with camera feeds.",
-     "source": "Engadget",
-     "zh": "Why you should consider using your old phone as a smart home remote"
     },
     {
      "title": "BMW explains why it’s skipping CarPlay Ultra",
@@ -2233,6 +2233,14 @@
    "total": 13,
    "items": [
     {
+     "title": "理性看待“心动式消费”",
+     "link": "http://stock.eastmoney.com/news/11231,202611293942416111.html",
+     "pubDate": "Sun, 29 Nov 2026 09:28:06 +0800",
+     "summary": "短剧这阵风已经吹到了电商平台。近期， 京东 内测独立短剧产品“ 京东 追剧福利社 ”，不少人第一感觉是：短剧赛道热度不减，跨界玩家纷至沓来，电商平台不过是跟风蹭一波流量。事实果真如此吗？ 细看“ 京东 追剧福利社”的模式： 免费刷剧，看剧领券，剧中同款商品支持一键下单 ，由京东负责履约发货。在内容生产上，它走出了定制化的路子，从消费需求出发反向搭建故事框架。今年“618”期间，京东便联合快手推出定制短剧《来自星星的我们》，围绕夏季防暑 小家电 这类产品铺展科幻叙事，将产品功能嵌入情节主线，短剧由此不再局限于内容赛道，而是成为消费的起点。 长期以来，电商平台的主流交易模式是“ 人找货 ”：用户打",
+     "source": "东方财富股票",
+     "zh": "理性看待“心动式消费”"
+    },
+    {
      "title": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力",
      "link": "https://wallstreetcn.com/articles/3786923",
      "pubDate": "Sun, 29 Nov 2026 09:27:49 +0800",
@@ -2241,44 +2249,76 @@
      "zh": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力"
     },
     {
-     "title": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠NP证明或已不再遥远",
-     "link": "http://finance.eastmoney.com/news/1360,202611293942429865.html",
-     "pubDate": "Sun, 29 Nov 2026 09:13:49 +0800",
-     "summary": "美国理论 计算机 科学家斯科特·阿伦森11月25日和27日在个人博客发文称，OpenAI和 Anthropic 近期在数学及理论 计算机 科学领域取得一系列突破，包括证明矩阵乘法指数为9/4、证明VNP不等于VP，以及改进 傅里叶 变换线性电路复杂度界限。 他认为，AI正逐步攻克长期悬而未决的复杂性理论难题， 证明P≠NP可能已不再遥远 。 阿伦森还表示，根据多个可靠消息来源，他几乎可以确定，AI实验室目前掌握着一项或多项尚未公开的 重大密码分析突破 ，部分进展可能涉及对现有密码系统的威胁。 不过，他尚未掌握具体细节，也无法确认这些突破的性质，因此不愿传播未经核实的传闻。他强调，P≠NP本身并",
+     "title": "白银价格已暴跌近70%，2027年涨幅或超黄金",
+     "link": "http://finance.eastmoney.com/news/11233,202611293942431240.html",
+     "pubDate": "Sun, 29 Nov 2026 09:27:23 +0800",
+     "summary": "据央视财经报道，本周，国际 贵金属 价格经历大幅震荡， 黄金 期货 以及 白银 期货 主力合约价格均从年内高点显著回调。瑞银在给客户的最新报告中指出， 白银 价格已经出现过度下跌，2027年的反弹幅度可能将超过 黄金 。 11月27日，部分投资者赶在 贵金属 价格震荡回调之际逢低买入，推动国际金价和银价上涨。截至当天收盘，纽商所明年2月交割的 黄金 期货 价格报每盎司3668.50美元，涨幅为2.91%；明年3月交割的 白银 期价报每盎司43.702美元，涨幅为7.81%。 瑞银的最新报告指出，当前的白银价格较今年高点已 暴跌近70% ，这是数十年来最剧烈的抛售行情之一。 本周， 金银比一度升",
      "source": "东方财富股票",
-     "zh": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠NP证明或已不再遥远"
+     "zh": "白银价格已暴跌近70%，2027年涨幅或超黄金"
     },
     {
-     "title": "AI“命名地”停止招生数学博士，我们还要“学好数理化”吗？｜锋面评论",
-     "link": "http://finance.eastmoney.com/news/11362,202611293942429776.html",
-     "pubDate": "Sun, 29 Nov 2026 09:11:18 +0800",
-     "summary": "70年前，一群年轻人在大洋彼岸的达特茅斯学院开了个“暑期研讨会”。领头的叫约翰·麦卡锡，当时是数学系的助理教授。他们在提案里造了一个新词： Artificial Intelligence 。“ 人工智能 ”这四个字，就是从这座校园里第一次被念出来的。 70年后，依然是这所常春藤名校，主角还是数学系。可热搜却变成了—— 数学博士项目将暂停2027—2028学年新生招生 。这个项目每年通常招收7至9人。已经递交的申请材料和推荐信，校方不再审阅。 也就是说，当AI开始改变数学的研究方式，AI的“命名地”，却暂停了数学博士招生。 “关门”的理由冠冕堂皇：文理学院正在对数学系开展院系评估。一位不愿具名的",
+     "title": "乌克兰下一年度国防预算创纪录，俄称泽连斯基“不愿走和平解决的道路”",
+     "link": "http://finance.eastmoney.com/news/1352,202611293942431087.html",
+     "pubDate": "Sun, 29 Nov 2026 09:25:03 +0800",
+     "summary": "据参考消息援引塔斯社11月27日报道，乌克兰总理科列茨基27日宣布，在乌克兰下一年度预算草案中，军事开支将达到 5万亿格里夫纳（超过1110亿美元） ，创2022年以来的最高纪录。 报道称，他在自己的“电报”频道写道：“明年，仅乌克兰预算中用于安全和国防的资金就达到约5万亿格里夫纳。这是自战争爆发以来的最高水平， 占我国国内生产总值的43% 。” 乌克兰总理称，国家预算中的部分军事开支由欧盟资金覆盖。 乌克兰预算已连续数年出现创纪录的赤字，基辅试图通过西方伙伴提供的资金来弥补这一缺口。 另据新华社报道，在英国广播公司27日播出的采访中，乌克兰总统泽连斯基对美国总统特朗普称俄罗斯总统普京为“朋友",
      "source": "东方财富股票",
-     "zh": "AI“命名地”停止招生数学博士，我们还要“学好数理化”吗？｜锋面评论"
+     "zh": "乌克兰下一年度国防预算创纪录，俄称泽连斯基“不愿走和平解决的道路”"
     },
     {
-     "title": "汽车改装新规呼之欲出 车企怎样掘金万亿新赛道",
-     "link": "http://finance.eastmoney.com/news/11262,202611293942429660.html",
-     "pubDate": "Sun, 29 Nov 2026 09:10:30 +0800",
-     "summary": "本月，工信部等多部门就 《 汽车 改装管理办法（征求意见稿）》 公开征求意见，提出建立改装项目清单和 “一车一档”制度 。这是国家层面第一个系统性的 汽车 改装管理文件，把长期悬而未决的“什么能改、谁来改、改完算不算数”三个问题，一并给出答案。 当改装从“灰色地带”走向规范化，消费者的个性化需求怎么得到更充分的满足？ 汽车 消费的增长空间从买车延伸到用车、改车等全生命周期服务，车企又将怎样掘金？ 11月27日， 第24届广州车展 拉开帷幕。不少主机厂已经把个性化拓展、改装适配前置到了研发和生产环节，多款新车出厂就预留 原厂改装接口 ，适配露营、多成员家庭出行等场景。广汽传祺负责人李勇介绍，原厂",
-     "source": "东方财富股票",
-     "zh": "汽车改装新规呼之欲出 车企怎样掘金万亿新赛道"
+     "title": "市场频频过山车 韩国散户惊魂",
+     "link": "http://www.eeo.com.cn/2026/1129/1106948.shtml",
+     "pubDate": "Sun, 29 Nov 2026 09:25:00 +0800",
+     "summary": "在这轮大起大落中，股市中的投资者，无论是被动套牢，还是止损离场，曾经的账面财富都已如泡沫幻灭",
+     "source": "经济观察网",
+     "zh": "市场频频过山车 韩国散户惊魂"
     },
     {
-     "title": "一天挖走42名电工、开出三倍高薪：美国AI数据中心正引发“抢人大战”",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942429297.html",
-     "pubDate": "Sun, 29 Nov 2026 09:10:15 +0800",
-     "summary": "北京时间11月29日，据CNBC报道，美国得州阿比林市一家电气公司 单日流失了42名电工 ，这并非裁员，而是被隔壁的AI 数据中心 高薪挖走。 透露这一消息的是当地电工斯 科蒂 ·里斯滕（Scotty Wristen）。他的原话是 “我知道有一家公司一天之内没了42个人” ，并补充称 数据中心 开出的薪资 “至少是我能给的三倍” 。需要厘清的是，42人并非官方统计，而是受访者转述的另一家公司单日流失人数；“三倍”也是基于他自身报价的估算。CNBC记者为此专程飞赴阿比林做了实地探访。 放眼全美，用工缺口更为严峻。美国建筑承包商协会（ABC）今年1月用自有模型测算，2026年全美建筑业需净增 34",
+     "title": "全国微短剧累计用户规模突破8.5亿 市场迈入千亿量级",
+     "link": "http://finance.eastmoney.com/news/1355,202611293942430695.html",
+     "pubDate": "Sun, 29 Nov 2026 09:24:16 +0800",
+     "summary": "据央视财经，近年来，我国微短剧发展迅速。数据显示，全国微短剧 累计用户规模突破8.5亿 ，市场迈入 千亿量级 。与此同时，微短剧也正在成为地方文旅传播与吸引客流的轻量化载体。 数据显示，2026年国家广播电视总局“微短剧+”行动计划，两批共281部推荐剧目中，“跟着微短剧去旅行”文旅赛道共入选 131部 ，居各单元之首。 多地依托本土资源，把非遗、民俗、自然景观、茶文化等特色元素搬进短剧，通过线上优质内容引流，带动线下景区、商圈消费，让线上流量转化为实实在在的消费增量。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "一天挖走42名电工、开出三倍高薪：美国AI数据中心正引发“抢人大战”"
+     "zh": "全国微短剧累计用户规模突破8.5亿 市场迈入千亿量级"
+    },
+    {
+     "title": "瑞银：白银过度下跌，明年反弹幅度可能超黄金",
+     "link": "http://finance.eastmoney.com/news/11233,202611293942430743.html",
+     "pubDate": "Sun, 29 Nov 2026 09:23:41 +0800",
+     "summary": "据央视财经报道，本周，国际 贵金属 价格经历大幅震荡， 黄金 期货 以及 白银 期货 主力合约价格均从年内高点显著回调。瑞银在给客户的最新报告中指出， 白银 价格已经出现过度下跌，2027年的反弹幅度可能将超过 黄金 。 （文章来源：财闻）",
+     "source": "东方财富股票",
+     "zh": "瑞银：白银过度下跌，明年反弹幅度可能超黄金"
+    },
+    {
+     "title": "当“机器人成立作家协会”照进现实，文学期刊如何守住人文底色",
+     "link": "http://finance.eastmoney.com/news/1360,202611293942431185.html",
+     "pubDate": "Sun, 29 Nov 2026 09:22:24 +0800",
+     "summary": "“一年好景君须记，最是橙黄橘绿时”，这句话出现在“数智时代的中文与世界——第十届学术期刊文学编辑论坛”邀请函里。在与会者看来，这既是江南初冬的写照，也是一个隐喻：数字技术层林尽染，人文研究正处于收获与挑战同在的时节。 作家韩少功多年前曾写下《当 机器人 成立作家协会》，彼时的假想性讨论如今成为一道现实命题。当生成式AI进入人文研究领地，学术期刊该如何自处？人文研究的价值锚点又将落向何处？11月28日，由复旦大学国际文化交流学院主办的这场论坛展开了深度思辨。 距离的消失，“让人产生怅惘之情” 生成式AI深度介入文学生产与 出版 流程之后，文学期刊面临着远比流量焦虑、指标考核更为底层的价值抉择。《",
+     "source": "东方财富股票",
+     "zh": "当“机器人成立作家协会”照进现实，文学期刊如何守住人文底色"
+    },
+    {
+     "title": "China’s green energy trading revolution",
+     "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+     "pubDate": "Sun, 29 Nov 2026 01:16:40 GMT",
+     "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+     "source": "Financial Times",
+     "zh": "China’s green energy trading revolution"
     },
     {
      "title": "新一代通信网怎么建 专家详解",
      "link": "http://finance.eastmoney.com/news/1355,202611293942429396.html",
      "pubDate": "Sun, 29 Nov 2026 09:09:06 +0800",
      "summary": "到2030年，建成覆盖完善、性能领先的新一代 通信 网；适时开展6G网络建设，5G-A、万兆光网实现重点区域部署应用；低轨 卫星互联网 系统基本建成； 工业互联网 、车联网等融合网络实现规模化发展……经国务院同意，工业和信息化部等三部门日前印发 《新一代 通信 网建设实施方案》 ，明确路线图。 新一代 通信 网是以5G-A/6G、万兆光网、 卫星互联网 等为核心支撑，以 高速泛在、天地一体、云网融合、智能敏捷、绿色低碳、安全可控 为关键特征的智能化 综合 性数字信息基础设施。 相比传统通信网，新一代通信网主要“新”在哪？工业和信息化部信息通信发展司有关负责人将其概括为四个方面—— 一是新的连接",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "新一代通信网怎么建 专家详解"
+    },
+    {
+     "title": "115台首发新车创新高 这届广州车展看点换了！蔚小理零“无首发” 自主合资“忙推新”",
+     "link": "http://stock.eastmoney.com/news/11219,202611293942428896.html",
+     "pubDate": "Sun, 29 Nov 2026 09:03:11 +0800",
+     "summary": "11月底的广州琶洲，再度进入车展时刻。 11月27日，2026年广州车展正式开幕。 作为今年国内 汽车 市场的年度收官A级车展，本届广州车展共有 115台首发新车 亮相，较上届增加22台； 新能源 展车达到 707台 ，占全部1106台展车的 63.9% 。 新车数量增加的背后，却是持续承压的 汽车 市场。乘联分会数据显示，今年1至10月，全国 乘用车 市场累计零售1497.8万辆， 同比下降22.3% 。在年末销量冲刺阶段，车企之间的市场争夺依然激烈。 值得注意的是，今年广州车展的新车发布阵容出现明显变化。曾经频频抢占车展舞台的头部造车新势力，集体放缓了新品发布节奏；传统自主品牌与合资品牌则",
+     "source": "东方财富资讯",
+     "zh": "115台首发新车创新高 这届广州车展看点换了！蔚小理零“无首发” 自主合资“忙推新”"
     },
     {
      "title": "增量资金来了！A股重要调整明起实施",
@@ -2287,6 +2327,14 @@
      "summary": "此次调整，理论上可带来增量资金 近4000亿元 。 11月22日，经中国证监会批准，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例 由100%调低至80% ，相关规则调整自2026年11月30日起施行。 降低新增资金开仓成本，盘活融资合约存量资金，此次降低融资保证金比例理论上可带来增量资金 近4000亿元 。 今年1月，沪深北交易所根据当时的市场形势，将融资保证金比例由80%调高至100%，对于缓解杠杆风险顺周期累积、促进投资者理性交易起到了积极作用。 近期，融资交易活跃度明显下降，整体杠杆水平不高，根据法定的逆周期调节安排，适当降低融资保证金比例，有助于适度提高",
      "source": "东方财富资讯",
      "zh": "增量资金来了！A股重要调整明起实施"
+    },
+    {
+     "title": "月内股价翻倍后回落 华东重机回应：芯片设计及解决方案业务中期亏损203万元",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942428980.html",
+     "pubDate": "Sun, 29 Nov 2026 09:01:03 +0800",
+     "summary": "11月27日晚间， 华东重机 （002685）发布股价异动公告称，公司股票连续两个交易日（2026年11月26日、2026年11月27日）收盘价格跌幅偏离值累计超过20%，根据有关规定，属于股票交易异常波动的情况。公司芯片设计及解决方案业务整体规模较小，2026年上半年该业务营收占比约2.32%。 针对公司股票异常波动，公司董事会进行了核查，并通过问询方式对控股股东及实际控制人就相关事项进行了核实，公司已披露的经营情况及内外部经营环境未发生重大变化；公司、控股股东和实际控制人不存在关于公司的应披露而未披露的重大事项。 公司主营业务聚焦集装箱装卸设备业务，芯片设计及解决方案业务尚处于培育阶段，未",
+     "source": "东方财富资讯",
+     "zh": "月内股价翻倍后回落 华东重机回应：芯片设计及解决方案业务中期亏损203万元"
     },
     {
      "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
@@ -2335,22 +2383,6 @@
      "summary": "11月28日消息，刚刚过去的24小时内，加密货币市场全线跳水。截至发稿，比特币跌近4%，价格再度跌至60000美元下方； 以太坊 跌超4%，SOL跌超3%，HYPE跌近5%。 CoinGlass数据显示，最近24小时，共有100805人被爆仓，爆仓总金额为4.12亿美元，多单占比超80%。 近几周加密货币市场表现疲弱。11月27日，美国现货比特币ETF单日净流出3.89亿美元，连续第八个交易日遭遇资金流出；自11月17日起的八个交易日累计流出34.4亿美元，整个11月净流出总额达57.8亿美元。 据券商中国报道，比特币或将录得四年多来最差月度表现。11月迄今，比特币下跌约23%，原因是系列重大",
      "source": "东方财富资讯",
      "zh": "全线跳水 超10万人爆仓！比特币再度跌破60000美元"
-    },
-    {
-     "title": "A股忽悠式增持再现！证监局出手 要求完成增持",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942422655.html",
-     "pubDate": "Sun, 29 Nov 2026 07:34:23 +0800",
-     "summary": "随着A股增持变多，忽悠式增持的现象也开始受到关注。 上市公司 华达科技 公告称，股东将增持公司股票，金额位于1.5亿元到3亿元之间。结果期满后仅实际增持了不到7000万元。近日，江苏证监局出手了，要求其切实采取有效措施完成增持承诺。 上海久诚律师事务所资深律师许峰向券商中国记者表示：“对于违反增持承诺的行为，要不要按照信息披露违规来处理，目前还有争议，因为增持承诺的确有些特殊，比如后面财务状况发生变化之类。不过对于恶意违反增持承诺的，确实应该给予一定惩罚。” 证监局要求完成增持承诺 近日，江苏证监局发布了关于对张耀坤采取责令改正措施的决定。经查， 华达科技 于2026年4月16日披露《关于持股",
-     "source": "东方财富资讯",
-     "zh": "A股忽悠式增持再现！证监局出手 要求完成增持"
-    },
-    {
-     "title": "国常会重磅信号稳市！10位券商首席最新解读：资本市场战略定位提升 A股“政策底”已现",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942422993.html",
-     "pubDate": "Sun, 29 Nov 2026 07:34:13 +0800",
-     "summary": "国常会重磅信号稳市，为A股注入一剂强心针。 11月27日举行的国务院常务会议研究了持续深化资本市场投融资 综合 改革工作，释放鲜明稳市信号。 当日午后，A股主要指数涨幅扩大， 创业板指更是涨逾11% 。与此同时，市场交投情绪明显回暖。 数据显示，周五A股成交额超过2万亿元，较前一交易日放量近7000万元。 值得关注的是，11月27日的国常会新闻稿创下至少多个事关资本市场的 历史“首次” ——国常会史上首次在一个月内两次密集提及资本市场改革，首次明确使用“国家队”表述，发布时间首次前置至交易时段，首次作出“资本市场事关经济发展大局”的定位表述等等。 最新召开的国常会推出的系列稳市举措、投融资 综",
-     "source": "东方财富资讯",
-     "zh": "国常会重磅信号稳市！10位券商首席最新解读：资本市场战略定位提升 A股“政策底”已现"
     },
     {
      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
@@ -2439,38 +2471,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Insider Trades: Palantir, Walmart, Home Depot among notable names"
-    },
-    {
-     "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-     "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 16:00:00 GMT",
-     "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-     "source": "MarketWatch",
-     "zh": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance"
-    },
-    {
-     "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-     "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 15:30:00 GMT",
-     "summary": "“My wife stopped working outside the home in 1970.”",
-     "source": "MarketWatch",
-     "zh": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
-    },
-    {
-     "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-     "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-     "pubDate": "Sat, 28 Nov 2026 14:34:51 GMT",
-     "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-     "source": "CNBC",
-     "zh": "The Iran war could shatter rising expectations of surplus oil supply in coming months"
-    },
-    {
-     "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-     "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-     "pubDate": "Sat, 28 Nov 2026 14:06:43 GMT",
-     "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-     "source": "CNBC",
-     "zh": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls"
     }
    ]
   },

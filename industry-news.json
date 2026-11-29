@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 09:11:59",
+ "generated_at": "2026/11/29 09:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -145,28 +145,12 @@
      "zh": "具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽通境四个月融近亿"
     },
     {
-     "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
-     "link": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
-     "pubDate": "Fri, 27 Nov 2026 15:00:00 +0000",
-     "summary": "A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.",
-     "source": "KDnuggets",
-     "zh": "Blending Unsupervised Clustering Tasks with Scikit-LLM"
-    },
-    {
      "title": "颤抖吧剪辑师！你豆姐能直接操控剪映了！",
      "link": "https://zhidx.com/p/615139.html",
      "pubDate": "Fri, 27 Nov 2026 21:08:20 +0800",
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西11月27日报道，今天， 豆包工作宣布接入剪映官方插件 ，支持通过自然语言完成视频剪辑、多轮修改和多轨编辑。 用户只需要提供素材，再用一句话描述剪辑需求，豆包工作就能 调用剪映完成相关操作 ，还可以直接打开剪映草稿进行后续调整。 此外，此次接入还支持调用剪映Hub， 将文稿、代码、脚本或商品图转化为科普动画、知识短视频、短漫剧 等内容。 为了看看这套功能究竟好不好用，智东西准备了 口播、古风短视频、纪录片、二次元动漫和长视频 等不同类型的素材，让豆包工作直接完成剪辑。 一、实测一句话剪视频：口播表现最好，古风短视频",
      "source": "智东西",
      "zh": "颤抖吧剪辑师！你豆姐能直接操控剪映了！"
-    },
-    {
-     "title": "10 GitHub Repositories to Master AI Decision Models",
-     "link": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
-     "pubDate": "Fri, 27 Nov 2026 13:00:00 +0000",
-     "summary": "Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decisions.",
-     "source": "KDnuggets",
-     "zh": "10 GitHub Repositories to Master AI Decision Models"
     },
     {
      "title": "Hugging Face工程师新研究：20美元，让多智能体协同任务成功率大涨11倍",
@@ -247,6 +231,22 @@
      "summary": "你还记得高中地理课上的晨昏线吗？这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。如果这颗星球不是完美",
      "source": "新智元",
      "zh": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明"
+    },
+    {
+     "title": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=1&sn=478c549c3277053997cc115dbce4d4fc",
+     "pubDate": "Fri, 27 Nov 2026 11:29:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸"
+    },
+    {
+     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+     "link": "https://huggingface.co/blog/video-trainium3",
+     "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
     }
    ]
   },
@@ -1737,12 +1737,60 @@
    "total": 18,
    "items": [
     {
+     "title": "肯尼亚 M-Pesa 收款对接卡在验证，备货和退货怎么算？",
+     "link": "https://www.baijing.cn/question/639035",
+     "pubDate": "Sun, 29 Nov 2026 01:24:28 +0000",
+     "summary": "做手机配件，主攻肯尼亚，月出货约 800 单，客单价 25 美元左右。现在用 M-Pesa 的 STK Push 收款，对接了 Daraja 沙箱，但生产环境回调经常延迟 3-5 分钟，导致订单状态和库存对不上，退货率从 4% 涨到 9%。备货是广州仓压 2 个月库存，退货只能退回内罗毕第三方仓，单件处理成本约 3 美元。已经试过轮询查单和人工对账，但量一大就崩。卡在回调可靠性这一步。想问：在肯尼亚做 M-Pesa 收款，回调延迟和退货损耗哪个更该优先压？判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "肯尼亚 M-Pesa 收款对接卡在验证，备货和退货怎么算？"
+    },
+    {
+     "title": "差不多的生活，到底差多少？",
+     "link": "https://www.huxiu.com/article/4909251.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 09:22:05 +0800",
+     "summary": "本文来自微信公众号： 超谈ChaoTalks ，作者：超谈ChaoTalks “整体进展还不错。” “客户那边基本没什么意见。” “技术上应该没什么大问题。” “几个细节还需要再确认一下。” “顺利的话，下周应该可以上线。” 是不是听着特别耳熟？ 差不多先生主持了一场会议，差不多女士负责记录会议纪要。半个小时下来，大家对项目的进展都表示满意，至于究竟完成了多少、还有什么风险、下周哪天上线，倒也不必过于较真。 毕竟，下周还有周会。 一百多年前，胡适写下了《差不多先生传》。一百多年过去了，差不多先生不仅没有消失，似乎还掌握了一套颇为成熟的职场沟通技巧。 被省略的上下文 Erin Meyer在《Th",
+     "source": "虎嗅",
+     "zh": "差不多的生活，到底差多少？"
+    },
+    {
+     "title": "卖OA 软件最后都成了包工头",
+     "link": "https://www.huxiu.com/article/4909250.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 09:19:16 +0800",
+     "summary": "本文来自微信公众号： 王智远 ，作者：王智远 上过班的人，应该都跟OA打过交道。 请假、报销、盖个章，有时候想花公司的两百块钱，得先让五个人知道。 不过，我最近翻了翻做OA的两家上市公司的财报，发现这门生意还挺有意思。 2025年，泛微软件产品收入是7.85亿，致远是7.80亿，两家只差了500万。再往下看，泛微全年收入22.87亿，致远9.03亿。一个赚了近3亿，一个亏了不少。 光看软件产品收入，两家公司还挺像，一看整张财报，生意做得很不一样。 那做OA的公司，究竟靠什么挣钱呢？ …… 我在中国政府采购网上翻到一份采购单。 今年11月，西南石油大学采购OA系统，致远中标，64.9万元。清单就",
+     "source": "虎嗅",
+     "zh": "卖OA 软件最后都成了包工头"
+    },
+    {
+     "title": "PS5 版《GTA 6》更新翻车？玩家吐槽画质缩水",
+     "link": "https://www.ithome.com/1/034/052.htm",
+     "pubDate": "Sun, 29 Nov 2026 01:09:24 GMT",
+     "summary": "IT之家 11 月 29 日消息，《GTA 6》发售几天后就有传言，Xbox Series X 版本的表现优于 PS5 版本。依托可变刷新率技术，Xbox 版掉帧更少，流畅度更高，而 PS5 并不支持这项功能。R 星在发售数日后推送补丁，本意修复各类漏洞、闪退和小问题，但不少玩家发现 PS5 端的画面表现反而变差了。 有玩家认为，这次更新为了提升 PS5 的运行性能，牺牲了画质。不过这一说法目前还没有官方证实，需要谨慎看待。 即便如此，不少玩家十分肯定画面存在缩水。Reddit 上一名使用 PS5 Pro 的玩家表示，游戏的渲染距离有所下降，远景物体相比首发版本更加模糊。 IT之家注意到，R ",
+     "source": "IT之家",
+     "zh": "PS5 版《GTA 6》更新翻车？玩家吐槽画质缩水"
+    },
+    {
+     "title": "ENERMAX 推出 SPG I 850W ATX3.1 电源：标准 SFX 外形规格，金牌效率",
+     "link": "https://www.ithome.com/1/034/051.htm",
+     "pubDate": "Sun, 29 Nov 2026 01:00:28 GMT",
+     "summary": "IT之家 11 月 29 日消息，ENERMAX（保锐 / 安耐美）近日宣布推出 SPG I 850W ATX3.1 电源。其采用标准 SFX 外形规格， 配备全模组超软压纹线材 ，获得 80 PLUS 金牌转换效率认证。 IT之家了解到，这款电源符合 PCIe CEM 5.1 规范要求，提供 600W 12V-2×6 供电；选用工业级日系主电容；内置 92mm 尺寸 FDB 轴承风扇，负载＜50% 时噪声 16dB、 满载噪声 35dB 。 其具备 OCP、OVP、UVP、OPP、OTP、SCP 电路安全防护机制，最高工作温度 +40℃。",
+     "source": "IT之家",
+     "zh": "ENERMAX 推出 SPG I 850W ATX3.1 电源：标准 SFX 外形规格，金牌效率"
+    },
+    {
      "title": "北美 SaaS 做 PLG，付费投放 CPA 冲到 180 美元正常吗？",
      "link": "https://www.baijing.cn/question/639034",
      "pubDate": "Sun, 29 Nov 2026 00:58:08 +0000",
      "summary": "我们做面向北美中小团队的协作类 SaaS，产品已上线 8 个月，处于起量阶段，团队 6 人，月投放预算约 1.5 万美元。最近一个月在 LinkedIn 和 Google 搜索投自助注册，注册 CPA 从 60 美元涨到 180 美元，试用转付费只有 4%，免费版自然流量又起不来。已经试过换落地页文案、把 CTA 从 demo 改成免费试用、砍掉一部分宽泛关键词，但 CPA 没降。现在纠结是继续加预算压渠道，还是先把 PLG 的激活环节补上再投。想直接问：在北美做 PLG，付费渠道的 CPA 到多少就该停投转产品驱动？",
      "source": "白鲸出海",
      "zh": "北美 SaaS 做 PLG，付费投放 CPA 冲到 180 美元正常吗？"
+    },
+    {
+     "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+     "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+     "pubDate": "Sun, 29 Nov 2026 00:57:07 +0000",
+     "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 11 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter"
     },
     {
      "title": "“此前没有人类接近过这个思路”:菲尔兹奖得主谈黎曼猜想证明",
@@ -1759,6 +1807,14 @@
      "summary": "本文来自微信公众号： 返朴 ，作者：房广林，原文标题：《我国载人登月为何要发射两次火箭？｜视频》 近日，在第七届载人航天学术大会上，中国载人航天工程副总设计师、月球探测工程总设计师王翔在官方2023年公布过的登月规划的基础上进一步透露了我国载人登月将采用“两次发射、环月对接”的详细方案。 王翔在第七届载人航天学术大会上公布计划|图源：中国载人航天工程网 那么，我们为什么要选择用两枚火箭？如果把登月整套装备当作全部家当来看：能落脚驻留环月轨道的舱段，回家要用的上升发动机以及科研仪器、月面代步车、维持生命的全套物资，将它们打包到一起体量会极为庞大，总重已经达到了52吨左右。听到这个数字，很多人第一",
      "source": "虎嗅",
      "zh": "我国载人登月为何要发射两次火箭？"
+    },
+    {
+     "title": "R 星解读《GTA 6》道德机制：新增选择维度，预料部分玩家会排斥",
+     "link": "https://www.ithome.com/1/034/050.htm",
+     "pubDate": "Sun, 29 Nov 2026 00:50:49 GMT",
+     "summary": "IT之家 11 月 29 日消息，《GTA 6》里有一套完整的道德评价体系，和任务过程中造成的伤亡数量挂钩。 IT之家注意到，对于这套犯罪档案评价系统，玩家看法不一。R 星北方工作室联合负责人罗布 · 尼尔森（Rob Nelson）在近期接受 Video Games Chronicle 采访时表示，他原本很担心玩家对此的反响。尼尔森说，创作者 TGG 在早期试玩版本里发现这套机制时，他向对方说明：“它不会改变游戏的全部，只是拓宽了 GTA 可以呈现的样子。” 尼尔森认为，这套机制“为玩家打开了更多选择空间”，希望它能改变愿意体验这套玩法的玩家的游玩方式。他把它描述成一个附加系统，也预料到会有一",
+     "source": "IT之家",
+     "zh": "R 星解读《GTA 6》道德机制：新增选择维度，预料部分玩家会排斥"
     },
     {
      "title": "Edge AI Daily 早报（11月29日）",
@@ -1809,44 +1865,12 @@
      "zh": "AI 的价值不在于提效"
     },
     {
-     "title": "医疗大模型，频现超千万元订单",
-     "link": "https://www.huxiu.com/article/4909245.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 08:10:45 +0800",
-     "summary": "本文来自微信公众号： 动脉网 ，作者：张晓旭，原文标题：《医疗大模型，频现超千万元订单！》 医疗大模型快速发展以来，商业化一直是业界关注的焦点。 过去几年，大模型在招采市场上大多是附属品：项目标的是智算集群、服务器、大模型一体机或区域信息化总包，大模型只是打包在内的一个模块。相比之下，医院更愿意采购一套硬件。 2025年以来，这种情况开始发生变化。越来越多的医疗大模型作为独立的服务标的进入招采市场，采购内容涵盖垂类医学大模型、模型底座、专科智能体、数据标注以及应用开发服务，其中不含或极少包含硬件。 更重要的是，一批千万级订单在此过程中诞生。医疗大模型及应用体系的建设，已经可以不依附硬件而单独卖",
-     "source": "虎嗅",
-     "zh": "医疗大模型，频现超千万元订单"
-    },
-    {
      "title": "Lua as a Query Language",
      "link": "https://remy.wang/blog/lua-ql.html",
      "pubDate": "Sun, 29 Nov 2026 00:09:06 +0000",
-     "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 6 # Comments: 2",
+     "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 8 # Comments: 3",
      "source": "Hacker News",
      "zh": "Lua as a Query Language"
-    },
-    {
-     "title": "酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布",
-     "link": "https://www.ithome.com/1/034/044.htm",
-     "pubDate": "Sun, 29 Nov 2026 00:04:32 GMT",
-     "summary": "IT之家 11 月 29 日消息，酷态科 10 Ultra 充电器（型号 AD1204U）被曝存在安全隐患，官方在本月早些时候作出回应， 确认产品在极低概率下会出现协议芯片不响应问题 ，导致为耳机、键盘、鼠标等低压设备充电时可能输出异常电压并造成损坏，相关修复固件已通过 OTA 推送。 据多名用户 / 网友 / 博主反馈，酷态科已开启售后服务： ① 支持 18 个月内退货退款； ② 升级固件后可继续使用，支持联系客服申请补偿（提供 3 个小礼品可三选一，含挂绳线、磁吸短线、20W 快充头）。 参考IT之家此前报道，此次问题的公开化源于近期社交平台上集中出现的用户反馈。小红书用户反馈其 10 U",
-     "source": "IT之家",
-     "zh": "酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布"
-    },
-    {
-     "title": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高",
-     "link": "https://www.ithome.com/1/034/043.htm",
-     "pubDate": "Sun, 29 Nov 2026 00:02:32 GMT",
-     "summary": "IT之家 11 月 29 日消息，据路透社 28 日报道，Adobe Analytics 的数据显示，美国“黑色星期五”线上消费额增长 11%， 达到 131 亿美元 （IT之家注：现汇率约合 873.89 亿元人民币） ，高于预期并创下新高 。消费者争相购买热门玩具和搭载 AI 功能的电子设备，同时趁着促销囤积生活必需品，以应对通胀给节日消费预算带来的压力。 Adobe 此前预计当天的线上消费额约为 129 亿美元 （现汇率约合 860.55 亿元人民币） 。为吸引受到通胀和高油价困扰的美国消费者，零售商纷纷推出服装、家电等商品的折扣促销活动，带动消费额超出预期。 Adobe 在报告中指出，",
-     "source": "IT之家",
-     "zh": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高"
-    },
-    {
-     "title": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新",
-     "link": "https://www.ithome.com/1/034/042.htm",
-     "pubDate": "Sat, 28 Nov 2026 23:57:34 GMT",
-     "summary": "IT之家 11 月 29 日消息，如果你的 iPhone Duo 出现内屏开裂问题，需要留意，现阶段苹果会优先维修设备，不再直接更换整机。 这款机型刚出现该故障时，苹果会为受影响的用户直接更换整机。不过如今苹果直营店和苹果授权服务商已经可以订购 iPhone Duo 的维修配件，苹果也通知技术人员，遇到内屏开裂的设备，优先尝试维修，只有必要时才更换整机。 MacRumors 论坛和 Reddit 上已有不少用户提到了这项变动。苹果针对故障 iPhone Duo 的维修方案，一般会更换内屏、带铰链的内屏总成以及两块电池。 有用户提到，如果你的 iPhone Duo 购买了 AppleCare+ ",
-     "source": "IT之家",
-     "zh": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新"
     },
     {
      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
@@ -1857,28 +1881,12 @@
      "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
     },
     {
-     "title": "一代人有一代人的文化垃圾",
-     "link": "https://www.huxiu.com/article/4908688.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 07:00:02 +0800",
-     "summary": "出品 | 虎嗅青年文化组 作者 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那个NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 &ldquo;比起捕获猎物本身，人们更喜欢狩猎。&rdquo; &mdash;&mdash;帕斯卡《思想录&middot;消遣》 最近，有些中国家长心情不太好。 好不容易把孩子的手机收了，校门口的文具店又开始卖纸质版短剧。 一块钱一本，巴掌大小，拉开半米长，里面印着AI短剧的截图和对白。孩子倒是听话，确实没玩手机，正低头读《隐婚老公是大佬》。 孩子看多了会不会变傻？这玩意儿摆在小学门口，到底会不会毒害小青苗",
-     "source": "虎嗅",
-     "zh": "一代人有一代人的文化垃圾"
-    },
-    {
      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
      "link": "https://github.com/Zabaca/peat",
      "pubDate": "Sat, 28 Nov 2026 22:39:20 +0000",
-     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 22 # Comments: 5",
+     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 29 # Comments: 5",
      "source": "Hacker News",
      "zh": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
-    },
-    {
-     "title": "Leaked Rosstat data reveals 500k Russian war dead",
-     "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
-     "pubDate": "Sat, 28 Nov 2026 22:36:06 +0000",
-     "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 93 # Comments: 57",
-     "source": "Hacker News",
-     "zh": "Leaked Rosstat data reveals 500k Russian war dead"
     },
     {
      "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
@@ -1900,7 +1908,7 @@
      "title": "PocketBase has moved off GitHub",
      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
      "pubDate": "Sat, 28 Nov 2026 22:12:15 +0000",
-     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 130 # Comments: 53",
+     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 146 # Comments: 53",
      "source": "Hacker News",
      "zh": "PocketBase has moved off GitHub"
     },
@@ -1916,7 +1924,7 @@
      "title": "The importance of understanding what the fuck is going on",
      "link": "https://blog.jsbarretto.com/post/understanding",
      "pubDate": "Sat, 28 Nov 2026 21:41:36 +0000",
-     "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 34 # Comments: 4",
+     "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 47 # Comments: 7",
      "source": "Hacker News",
      "zh": "The importance of understanding what the fuck is going on"
     },
@@ -1967,14 +1975,6 @@
      "summary": "The Information : Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash &nbsp; &mdash;&nbsp; Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run pro",
      "source": "Techmeme",
      "zh": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)"
-    },
-    {
-     "title": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
-     "link": "https://www.techmeme.com/261128/p8#a261128p8",
-     "pubDate": "Sat, 28 Nov 2026 12:25:00 -0500",
-     "summary": "Robin Respaut / Reuters : Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it &nbsp; &mdash;&nbsp; The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value overn",
-     "source": "Techmeme",
-     "zh": "Trump-backed World Liberty&apos;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)"
     }
    ]
   },
@@ -2233,12 +2233,84 @@
    "total": 13,
    "items": [
     {
+     "title": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力",
+     "link": "https://wallstreetcn.com/articles/3786923",
+     "pubDate": "Sun, 29 Nov 2026 09:27:49 +0800",
+     "summary": "在单季净值暴跌65%、管理规模从约400亿美元高点急速缩水之后，25岁的Leopold Aschenbrenner没有写一封简短的道歉信，而是交出了一份167页的投资者信。据彭博和华尔街日报此前报道，其掌舵的Situational Awareness基金第三季度净值下跌65%，7月单月净跌67%。这封信没有回避亏损数字，但也没有下调任何预测——恰恰相反，基金越小，预测越大。 信中核心判断是： 超级智能将在2028年到来，AI实验室到明年年底的年化收入将超过1万亿美元，标普500中约400家成分股最终价值趋近于零，债券将崩盘，房地产将崩塌，黄金则因机器人开采小行星而在2030年代初失去稀缺性。 ",
+     "source": "华尔街见闻",
+     "zh": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力"
+    },
+    {
+     "title": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠NP证明或已不再遥远",
+     "link": "http://finance.eastmoney.com/news/1360,202611293942429865.html",
+     "pubDate": "Sun, 29 Nov 2026 09:13:49 +0800",
+     "summary": "美国理论 计算机 科学家斯科特·阿伦森11月25日和27日在个人博客发文称，OpenAI和 Anthropic 近期在数学及理论 计算机 科学领域取得一系列突破，包括证明矩阵乘法指数为9/4、证明VNP不等于VP，以及改进 傅里叶 变换线性电路复杂度界限。 他认为，AI正逐步攻克长期悬而未决的复杂性理论难题， 证明P≠NP可能已不再遥远 。 阿伦森还表示，根据多个可靠消息来源，他几乎可以确定，AI实验室目前掌握着一项或多项尚未公开的 重大密码分析突破 ，部分进展可能涉及对现有密码系统的威胁。 不过，他尚未掌握具体细节，也无法确认这些突破的性质，因此不愿传播未经核实的传闻。他强调，P≠NP本身并",
+     "source": "东方财富股票",
+     "zh": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠NP证明或已不再遥远"
+    },
+    {
+     "title": "AI“命名地”停止招生数学博士，我们还要“学好数理化”吗？｜锋面评论",
+     "link": "http://finance.eastmoney.com/news/11362,202611293942429776.html",
+     "pubDate": "Sun, 29 Nov 2026 09:11:18 +0800",
+     "summary": "70年前，一群年轻人在大洋彼岸的达特茅斯学院开了个“暑期研讨会”。领头的叫约翰·麦卡锡，当时是数学系的助理教授。他们在提案里造了一个新词： Artificial Intelligence 。“ 人工智能 ”这四个字，就是从这座校园里第一次被念出来的。 70年后，依然是这所常春藤名校，主角还是数学系。可热搜却变成了—— 数学博士项目将暂停2027—2028学年新生招生 。这个项目每年通常招收7至9人。已经递交的申请材料和推荐信，校方不再审阅。 也就是说，当AI开始改变数学的研究方式，AI的“命名地”，却暂停了数学博士招生。 “关门”的理由冠冕堂皇：文理学院正在对数学系开展院系评估。一位不愿具名的",
+     "source": "东方财富股票",
+     "zh": "AI“命名地”停止招生数学博士，我们还要“学好数理化”吗？｜锋面评论"
+    },
+    {
+     "title": "汽车改装新规呼之欲出 车企怎样掘金万亿新赛道",
+     "link": "http://finance.eastmoney.com/news/11262,202611293942429660.html",
+     "pubDate": "Sun, 29 Nov 2026 09:10:30 +0800",
+     "summary": "本月，工信部等多部门就 《 汽车 改装管理办法（征求意见稿）》 公开征求意见，提出建立改装项目清单和 “一车一档”制度 。这是国家层面第一个系统性的 汽车 改装管理文件，把长期悬而未决的“什么能改、谁来改、改完算不算数”三个问题，一并给出答案。 当改装从“灰色地带”走向规范化，消费者的个性化需求怎么得到更充分的满足？ 汽车 消费的增长空间从买车延伸到用车、改车等全生命周期服务，车企又将怎样掘金？ 11月27日， 第24届广州车展 拉开帷幕。不少主机厂已经把个性化拓展、改装适配前置到了研发和生产环节，多款新车出厂就预留 原厂改装接口 ，适配露营、多成员家庭出行等场景。广汽传祺负责人李勇介绍，原厂",
+     "source": "东方财富股票",
+     "zh": "汽车改装新规呼之欲出 车企怎样掘金万亿新赛道"
+    },
+    {
+     "title": "一天挖走42名电工、开出三倍高薪：美国AI数据中心正引发“抢人大战”",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942429297.html",
+     "pubDate": "Sun, 29 Nov 2026 09:10:15 +0800",
+     "summary": "北京时间11月29日，据CNBC报道，美国得州阿比林市一家电气公司 单日流失了42名电工 ，这并非裁员，而是被隔壁的AI 数据中心 高薪挖走。 透露这一消息的是当地电工斯 科蒂 ·里斯滕（Scotty Wristen）。他的原话是 “我知道有一家公司一天之内没了42个人” ，并补充称 数据中心 开出的薪资 “至少是我能给的三倍” 。需要厘清的是，42人并非官方统计，而是受访者转述的另一家公司单日流失人数；“三倍”也是基于他自身报价的估算。CNBC记者为此专程飞赴阿比林做了实地探访。 放眼全美，用工缺口更为严峻。美国建筑承包商协会（ABC）今年1月用自有模型测算，2026年全美建筑业需净增 34",
+     "source": "东方财富股票",
+     "zh": "一天挖走42名电工、开出三倍高薪：美国AI数据中心正引发“抢人大战”"
+    },
+    {
+     "title": "新一代通信网怎么建 专家详解",
+     "link": "http://finance.eastmoney.com/news/1355,202611293942429396.html",
+     "pubDate": "Sun, 29 Nov 2026 09:09:06 +0800",
+     "summary": "到2030年，建成覆盖完善、性能领先的新一代 通信 网；适时开展6G网络建设，5G-A、万兆光网实现重点区域部署应用；低轨 卫星互联网 系统基本建成； 工业互联网 、车联网等融合网络实现规模化发展……经国务院同意，工业和信息化部等三部门日前印发 《新一代 通信 网建设实施方案》 ，明确路线图。 新一代 通信 网是以5G-A/6G、万兆光网、 卫星互联网 等为核心支撑，以 高速泛在、天地一体、云网融合、智能敏捷、绿色低碳、安全可控 为关键特征的智能化 综合 性数字信息基础设施。 相比传统通信网，新一代通信网主要“新”在哪？工业和信息化部信息通信发展司有关负责人将其概括为四个方面—— 一是新的连接",
+     "source": "东方财富股票",
+     "zh": "新一代通信网怎么建 专家详解"
+    },
+    {
+     "title": "增量资金来了！A股重要调整明起实施",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942428740.html",
+     "pubDate": "Sun, 29 Nov 2026 09:01:24 +0800",
+     "summary": "此次调整，理论上可带来增量资金 近4000亿元 。 11月22日，经中国证监会批准，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例 由100%调低至80% ，相关规则调整自2026年11月30日起施行。 降低新增资金开仓成本，盘活融资合约存量资金，此次降低融资保证金比例理论上可带来增量资金 近4000亿元 。 今年1月，沪深北交易所根据当时的市场形势，将融资保证金比例由80%调高至100%，对于缓解杠杆风险顺周期累积、促进投资者理性交易起到了积极作用。 近期，融资交易活跃度明显下降，整体杠杆水平不高，根据法定的逆周期调节安排，适当降低融资保证金比例，有助于适度提高",
+     "source": "东方财富资讯",
+     "zh": "增量资金来了！A股重要调整明起实施"
+    },
+    {
      "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
      "link": "https://wallstreetcn.com/articles/3786921",
      "pubDate": "Sun, 29 Nov 2026 09:00:03 +0800",
      "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄仁勋与英伟达。 黄仁勋将出席参议院银行委员会听证，围绕“保护美国AI优势：监督出口管制”作证，此前先接受众议院闭门问询； 同周英伟达GTC华盛顿AI大会、亚马逊AWS re:Invent大会、硅谷人形机器人峰会同启，GTC主题演讲改由Ian",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会"
+    },
+    {
+     "title": "心理学真相：家里最爱指责、批评、抱怨的人，才是问题的根源",
+     "link": "http://www.eeo.com.cn/2026/1129/1104946.shtml",
+     "pubDate": "Sun, 29 Nov 2026 08:50:01 +0800",
+     "summary": "很多家庭，在教育孩子时，总是习惯批评和指责。 总觉得孩子不够好，孩子有问题，所以就更加管控，想要改造孩子。 结果就是，孩子要么变得沉默、退缩，把什么都憋在心里；要么孩子变得对抗、逆反，你说什么他都不听。 最终，亲子关系越来越远，家里的气氛越来越紧，问题不但没解决，反而越管越多。 ...",
+     "source": "经济观察网",
+     "zh": "心理学真相：家里最爱指责、批评、抱怨的人，才是问题的根源"
+    },
+    {
+     "title": "比亚迪海洋网发布第五大IP海鲸 30万级家用MPV赛道再添变量",
+     "link": "http://www.eeo.com.cn/2026/1129/1106896.shtml",
+     "pubDate": "Sun, 29 Nov 2026 08:41:14 +0800",
+     "summary": "对于海洋网而言，海鲸的战略意义在于将年销规模已逾800万辆的用户基盘向MPV品类延伸，并为9系序列确立旗舰而非走量的产品调性。",
+     "source": "经济观察网",
+     "zh": "比亚迪海洋网发布第五大IP海鲸 30万级家用MPV赛道再添变量"
     },
     {
      "title": "A股利好来了：重要调整明起实施 近4000亿增量资金即将进场",
@@ -2279,22 +2351,6 @@
      "summary": "国常会重磅信号稳市，为A股注入一剂强心针。 11月27日举行的国务院常务会议研究了持续深化资本市场投融资 综合 改革工作，释放鲜明稳市信号。 当日午后，A股主要指数涨幅扩大， 创业板指更是涨逾11% 。与此同时，市场交投情绪明显回暖。 数据显示，周五A股成交额超过2万亿元，较前一交易日放量近7000万元。 值得关注的是，11月27日的国常会新闻稿创下至少多个事关资本市场的 历史“首次” ——国常会史上首次在一个月内两次密集提及资本市场改革，首次明确使用“国家队”表述，发布时间首次前置至交易时段，首次作出“资本市场事关经济发展大局”的定位表述等等。 最新召开的国常会推出的系列稳市举措、投融资 综",
      "source": "东方财富资讯",
      "zh": "国常会重磅信号稳市！10位券商首席最新解读：资本市场战略定位提升 A股“政策底”已现"
-    },
-    {
-     "title": "大涨特涨！A股大反攻 如何在投资中“抢占先机”？",
-     "link": "http://finance.eastmoney.com/news/1353,202611293942423014.html",
-     "pubDate": "Sun, 29 Nov 2026 07:25:46 +0800",
-     "summary": "本周，沪指一度失守3500点，但周五受利好消息带动，上证指数大涨，再度收上3600点，创业板指更是大涨超11%，科创50指数大涨超15%。 投资其实是一个环环相扣的过程，上证指数在3500点意味着整体市盈率约15倍，股息率超过2.7%，它盘桓的时间越久意味着底部越扎实，投资者理应看到的是机会而不是恐惧。本周五监管的最新发声，就是对价值和方向的加倍确认。 为何轰轰烈烈的上涨会戛然而止？为何人人争相逃离的股市会创造系统性机会？如何在投资中占据先机？巴菲特曾引用冰球传奇韦恩?格雷茨基的名言——我滑向冰球将要去的地方，而不是它刚刚待过的地方。 理解周期——滑向冰球要去的地方 橡树资本联席创始人霍华德·",
-     "source": "东方财富资讯",
-     "zh": "大涨特涨！A股大反攻 如何在投资中“抢占先机”？"
-    },
-    {
-     "title": "中东冲突最新消息 伊朗海军司令：伊军事行动最终目标是将美国逐出西亚",
-     "link": "http://futures.eastmoney.com/news/11233,202611293942422293.html",
-     "pubDate": "Sun, 29 Nov 2026 07:24:47 +0800",
-     "summary": "伊朗海军司令：伊军事行动最终目标是将美国逐出西亚 据伊朗塔斯尼姆通讯社28日报道，伊朗海军司令伊拉尼日前表示，伊朗“不久后”将开展多项军事行动，“最终目标”是将美国逐出整个西亚地区。 伊拉尼27日接受伊朗媒体采访时说，伊朗最高领袖穆杰塔巴已向伊朗武装力量下达指示，取消军事行动的地理范围限制。 伊朗武装力量已接到相关任务指令，将于不久后执行。随着地理范围限制被取消，伊朗可以投入射程更远的武器装备。 伊拉尼表示，打破美国对伊朗实施的海上封锁并非伊朗军事行动的终点。伊朗武装力量已将美军阻挡在阿拉伯海和印度洋北部，未来将进一步迫使其后撤。 伊朗海军将以最高战备状态应对敌方行动。 他说，美军不仅必须撤出",
-     "source": "东方财富资讯",
-     "zh": "中东冲突最新消息 伊朗海军司令：伊军事行动最终目标是将美国逐出西亚"
     },
     {
      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
@@ -2415,62 +2471,6 @@
      "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
      "source": "CNBC",
      "zh": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls"
-    },
-    {
-     "title": "AI data center boom strains construction labor across the U.S.",
-     "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-     "pubDate": "Sat, 28 Nov 2026 14:00:01 GMT",
-     "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-     "source": "CNBC",
-     "zh": "AI data center boom strains construction labor across the U.S."
-    },
-    {
-     "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-     "link": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-     "pubDate": "Sat, 28 Nov 2026 13:00:02 GMT",
-     "summary": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
-     "source": "CNBC",
-     "zh": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment"
-    },
-    {
-     "title": "广汽传祺给油混加大电池，明年连推三款新车",
-     "link": "https://wallstreetcn.com/articles/3786918",
-     "pubDate": "Sat, 28 Nov 2026 19:58:20 +0800",
-     "summary": "不插电混动的产品竞争，开始延伸到停车后的用电体验。 11月27日，广汽传祺在广州车展发布星源超级双擎技术，计划2027年推出三款搭载5.4kWh电池的HEV+车型，并推出两款新能源车型。 其中，HEV+仍采用无需外接充电的混动路线。传祺希望通过增加电池容量和供电能力，让这类产品在节油之外，承担更多座舱及驻车用电需求。 按照公司公布的方案，新系统可在不启动发动机的情况下支持空调运行2至3小时，并支持离车后的哨兵模式、后台OTA及2.2kW对外放电。电池的作用由行驶中的动力辅助，进一步扩展至停车后的持续供电。 这也是此次技术更新与传统油混卖点的主要区别。 传统HEV主要通过发动机与电机配合、制动能",
-     "source": "华尔街见闻",
-     "zh": "广汽传祺给油混加大电池，明年连推三款新车"
-    },
-    {
-     "title": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票",
-     "link": "https://wallstreetcn.com/articles/3786916",
-     "pubDate": "Sat, 28 Nov 2026 19:53:08 +0800",
-     "summary": "全球规模最大的主权财富基金再度向马斯克的薪酬方案亮出红牌。 据彭博报道，挪威主权财富基金Norges Bank Investment Management（NBIM）周六披露投票意向， 宣布将在特斯拉12月3日召开的年度股东大会上，对马斯克2025年薪酬方案投下反对票。这已是该基金连续第二年就薪酬问题与马斯克正面交锋。该基金管理资产规模达2.2万亿美元。 NBIM在声明中表示， 投票反对的核心理由在于薪酬透明度不足，并指出\"董事会应确保所有福利具有明确的商业合理性\"。 此次表决属于不具约束力的\"薪酬咨询投票\"，针对的是马斯克2025年薪酬方案——该方案被广泛描述为史上规模最大的企业高管薪酬包，",
-     "source": "华尔街见闻",
-     "zh": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票"
-    },
-    {
-     "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？",
-     "link": "https://wallstreetcn.com/articles/3786914",
-     "pubDate": "Sat, 28 Nov 2026 19:31:31 +0800",
-     "summary": "野村证券警告 ，美联储当前缺乏转向鸽派的宏观依据，但一场由\"替罪羊\"引发的“小型金融冲击”，或将成为其政策转向的导火索——候选对象包括一家小型新云公司或科技投资基金的倒闭，而非超大规模科技巨头。 据追风交易台，野村证券首席策略师Naka Matsuzawa在11月27日发布的宏观策略周报中指出， 近期美国经济数据持续强劲，通胀与增长均未给美联储提供任何暂停加息的理由 。然而，科技板块信用利差持续走阔，市场已开始定价政策失误与衰退风险。他预计，在12月8日至9日美联储议息会议前的静默期内，市场与央行之间的经济评估分歧将成为主导主题。 Matsuzawa认为， 若上述小规模冲击成真，将是投资者转为",
-     "source": "华尔街见闻",
-     "zh": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？"
-    },
-    {
-     "title": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复",
-     "link": "https://wallstreetcn.com/articles/3786912",
-     "pubDate": "Sat, 28 Nov 2026 18:35:00 +0800",
-     "summary": "霍尔木兹海峡正陷入一场双向封锁的僵局。美国持续以海上封锁和制裁压制伊朗经济，伊朗则以愈发激进的袭船战术反制过往船只，两股力量的对峙正将这条全球最重要的能源航运通道推向长期失序的边缘。 据媒体报道，美国中央司令部于当地时间周五宣布，美军飞机于周四击中并瘫痪了一艘在阿曼湾试图突破美国海上封锁的帕劳籍散货船M/V Pacific Archer。该船从伊朗港口城市班达尔阿巴斯出发，在多次警告无效后遭到打击，船尾受损。 这是美军迄今第六次对拒绝服从警告的船只动用武力。 与此同时， 伊朗在过去两个月内对至少六艘船只实施了\"二次打击\"战术， 将同一艘船连续袭击两次乃至三次，以彻底瘫痪船只并干扰救援行动。航运",
-     "source": "华尔街见闻",
-     "zh": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复"
-    },
-    {
-     "title": "马斯克：算力租赁价格走向分化",
-     "link": "https://wallstreetcn.com/articles/3786911",
-     "pubDate": "Sat, 28 Nov 2026 18:25:42 +0800",
-     "summary": "AI算力租赁市场出现新的价格信号。马斯克最新透露称， 面向大规模、高带宽AI训练的GPU集群租金正在显著上涨，而小规模算力租赁价格反而下跌。 马斯克周六在社交平台X上表示， 谷歌有意向SpaceX租用更多算力资源 。这一表态源于市场对谷歌与Anthropic谁会成为SpaceX更大算力客户的讨论。马斯克回应称： “不确定谁会租得更多，但谷歌已经表达了向我们租用更多算力的意愿。” 除了透露潜在客户需求，马斯克还谈到了AI算力租赁市场正在发生的价格变化。 他表示， 针对大规模、高度互联、专门用于高带宽AI训练的算力集群，租赁价格正在上涨，有时涨幅相当显著。与之相反，规模较小的算力租赁价格正在下降，",
-     "source": "华尔街见闻",
-     "zh": "马斯克：算力租赁价格走向分化"
     }
    ]
   },

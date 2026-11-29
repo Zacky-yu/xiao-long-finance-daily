@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 00:31:54",
+ "generated_at": "2026/11/30 00:52:03",
  "recent_days": 7,
  "industries": [
   {
@@ -1314,20 +1314,20 @@ window.INDUSTRY_DATA = {
      "zh": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems"
     },
     {
-     "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
-     "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
-     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
-     "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
-     "source": "Space.com",
-     "zh": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more"
-    },
-    {
      "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
      "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
      "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
      "source": "Space.com",
      "zh": "Jupiter and the moon will look spectacular together before dawn Nov. 30"
+    },
+    {
+     "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
+     "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+     "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
+     "source": "Space.com",
+     "zh": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more"
     },
     {
      "title": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend",
@@ -1354,12 +1354,12 @@ window.INDUSTRY_DATA = {
      "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
     },
     {
-     "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
      "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
      "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
      "source": "Spaceflight Now",
-     "zh": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station"
+     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
     },
     {
      "title": "SpaceX scrubs launch for U.S. Space Force’s data network",
@@ -1738,6 +1738,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+     "link": "https://www.wired.com/live/cyber-monday-live-2026/",
+     "pubDate": "Sun, 29 Nov 2026 16:41:29 +0000",
+     "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
+     "source": "WIRED",
+     "zh": "Cyber Monday Deals, Curated Live By Our Experts (2026)"
+    },
+    {
+     "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+     "link": "https://bbenchoff.com/pages/Salesforce.html",
+     "pubDate": "Sun, 29 Nov 2026 16:32:52 +0000",
+     "summary": "Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 4 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Salesforce: Turning a Freescale Dev Board into a Macintosh"
+    },
+    {
      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
      "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
      "pubDate": "Sun, 29 Nov 2026 16:12:57 +0000",
@@ -1760,6 +1776,22 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分， 神舟二十三号载人飞船与空间站组合体成功分离 。 分离前，航天员在地面人员的配合下，完成了空间站组合体状态设置、实验数据整理下传、留轨物资清理转运等撤离前各项工作，并进行了工作交接和在轨工作经验交流。 后续， 神舟二十三号载人飞船返回舱将在地面指令控制下择机再入返回 ，航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里即将返回地球家园。 综合IT之家此前报道，11 月 28 日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。 根据任务计划安排，",
      "source": "IT之家",
      "zh": "神舟二十三号载人飞船顺利撤离空间站组合体"
+    },
+    {
+     "title": "A portable SCTP userland stack",
+     "link": "https://github.com/sctplab/usrsctp",
+     "pubDate": "Sun, 29 Nov 2026 15:51:41 +0000",
+     "summary": "Article URL: https://github.com/sctplab/usrsctp Comments URL: https://news.ycombinator.com/item?id=50689083 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "A portable SCTP userland stack"
+    },
+    {
+     "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+     "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+     "pubDate": "Sun, 29 Nov 2026 15:38:02 +0000",
+     "summary": "Article URL: https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias Comments URL: https://news.ycombinator.com/item?id=50688934 Points: 31 # Comments: 12",
+     "source": "Hacker News",
+     "zh": "Perplexity and Cloudflare Decision Models Carry China Bias"
     },
     {
      "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
@@ -1826,18 +1858,10 @@ window.INDUSTRY_DATA = {
      "zh": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs"
     },
     {
-     "title": "Show HN: A free online PDF editor that runs in the browser",
-     "link": "https://pdfbop.com/",
-     "pubDate": "Sun, 29 Nov 2026 14:06:26 +0000",
-     "summary": "Article URL: https://pdfbop.com/ Comments URL: https://news.ycombinator.com/item?id=50688015 Points: 21 # Comments: 14",
-     "source": "Hacker News",
-     "zh": "Show HN: A free online PDF editor that runs in the browser"
-    },
-    {
      "title": "Google account banned due to Gemini usage",
      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
      "pubDate": "Sun, 29 Nov 2026 14:01:07 +0000",
-     "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 306 # Comments: 181",
+     "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 363 # Comments: 222",
      "source": "Hacker News",
      "zh": "Google account banned due to Gemini usage"
     },
@@ -1845,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
      "link": "https://pequalnp.com/pnp",
      "pubDate": "Sun, 29 Nov 2026 13:43:04 +0000",
-     "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 69 # Comments: 64",
+     "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 78 # Comments: 70",
      "source": "Hacker News",
      "zh": "Crowdsourcing AI Agents to Solve P Equals NP"
     },
@@ -1869,25 +1893,9 @@ window.INDUSTRY_DATA = {
      "title": "Your family should have a shared two-factor authentication code",
      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
      "pubDate": "Sun, 29 Nov 2026 13:02:00 +0000",
-     "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 84 # Comments: 25",
+     "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 122 # Comments: 38",
      "source": "Hacker News",
      "zh": "Your family should have a shared two-factor authentication code"
-    },
-    {
-     "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
-     "link": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
-     "pubDate": "Sun, 29 Nov 2026 12:57:08 +0000",
-     "summary": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
-     "source": "WIRED",
-     "zh": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories"
-    },
-    {
-     "title": "Borland's DOS compilers, rebuilt from their own binaries",
-     "link": "https://github.com/abedegno/borland-reborn",
-     "pubDate": "Sun, 29 Nov 2026 12:51:39 +0000",
-     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 89 # Comments: 25",
-     "source": "Hacker News",
-     "zh": "Borland's DOS compilers, rebuilt from their own binaries"
     },
     {
      "title": "天文学家在月球表面下发现巨大隧道证据",
@@ -1912,14 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 ",
      "source": "Solidot",
      "zh": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持"
-    },
-    {
-     "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-     "link": "https://danilafe.com/blog/verifiable_language/",
-     "pubDate": "Sun, 29 Nov 2026 11:37:24 +0000",
-     "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 38 # Comments: 14",
-     "source": "Hacker News",
-     "zh": "So You Want to Build a Mainstream Formally Verifiable Language"
     },
     {
      "title": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？",
@@ -1986,6 +1986,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "You don't have to let TSA scan your face  — here's what happens if you refuse",
+     "link": "https://www.engadget.com/2326222/tsa-facial-recognition-scan-opt-out-what-happens/",
+     "pubDate": "Sun, 29 Nov 2026 16:30:00 +0000",
+     "summary": "A facial scan at the airport might seem inevitable, but that's far from the case. You can opt out, almost certainly without any major repercussions.",
+     "source": "Engadget",
+     "zh": "You don't have to let TSA scan your face  — here's what happens if you refuse"
+    },
+    {
      "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
      "link": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/",
      "pubDate": "Sun, 29 Nov 2026 16:27:12 +0000",
@@ -2040,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Google’s Pixel foldables may not be the most sought after foldable phones in the market, but they’re a good buy when discounted. The latest Pixel 11 Pro Fold is a premium foldable that offers an IP68 rating and has good screens inside and out. It’s currently also available with a massive discount of",
      "source": "GSMArena",
      "zh": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK"
-    },
-    {
-     "title": "7 things you should do first when you buy a new MacBook Pro",
-     "link": "https://www.engadget.com/2326100/new-macbook-pro-first-things-to-do/",
-     "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
-     "summary": "Before you dive headfirst into using your shiny new MacBook Pro, there are a few settings and features you should look at and get familiar with.",
-     "source": "Engadget",
-     "zh": "7 things you should do first when you buy a new MacBook Pro"
     },
     {
      "title": "What was your most memorable photo taken in 2026?",
@@ -2234,6 +2234,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "卫星图像显示沙特在波斯湾的石油装载量出现回升",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942537516.html",
+     "pubDate": "Mon, 30 Nov 2026 00:32:35 +0800",
+     "summary": "据外媒报道，三艘油轮出现在沙特位于波斯湾的主要出口设施处装载原油。这一迹象表明，此前处于近三个月来最低水平的装载活动，或许正开始复苏。本周末，一张可能存在延迟的卫星图像显示，三艘船出现在沙特拉斯塔努拉（Ras Tanura）设施附近，似乎正在装载原油。在此之前，自周一以来，欧盟“哨兵1号”和“哨兵2号”卫星拍摄的七张图像显示，整个五天内仅有两艘超大型原油运输船（VLCC）停靠在该设施。这类油轮每艘可装载约200万桶原油。按五日滚动统计，这是截至9月1日的统计周期以来观察到的最低数量。相比之下，截至11月22日的五日统计周期内，至少有八艘不同的船只出现。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "卫星图像显示沙特在波斯湾的石油装载量出现回升"
+    },
+    {
+     "title": "沙特联军发言人警告胡塞武装：亚丁是不可触碰的红线",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942536245.html",
+     "pubDate": "Mon, 30 Nov 2026 00:29:54 +0800",
+     "summary": "目前胡塞武装距离亚丁60公里。沙特领导的多国联军发言人表示，如果胡塞武装攻击临时首都亚丁，将犯下大错，因为亚丁在2015年是红线。马里布曾是联军的红线，亚丁现在仍是红线。他声称将不惜一切代价支持也门政府。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "沙特联军发言人警告胡塞武装：亚丁是不可触碰的红线"
+    },
+    {
+     "title": "瑞典中间党：执行委员会投票决定加入一个可能组建的中右翼政府",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942536393.html",
+     "pubDate": "Mon, 30 Nov 2026 00:26:05 +0800",
+     "summary": "瑞典中间党：执行委员会投票决定加入一个可能组建的中右翼政府。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "瑞典中间党：执行委员会投票决定加入一个可能组建的中右翼政府"
+    },
+    {
+     "title": "以生活配套赋能产业集聚 成都温江电子科大科创谷迎来首个集中商业配套",
+     "link": "http://finance.eastmoney.com/news/11790,202611303942535576.html",
+     "pubDate": "Mon, 30 Nov 2026 00:17:14 +0800",
+     "summary": "开业现场 图片来源：成都市温江区提供 11月27日，位于成都温江区 电子 科大科创谷（四川 通信 产业园）的首个集中式商业 综合 体——鼎悦荟购物中心正式开业，补齐了该区域无集中式商业配套的空白，为温江生活性服务业注入新活力。 据了解，该项目紧扣园区产业升级和片区民生配套需求，定位全业态家庭消费，打造集便民消费、亲子服务、休闲娱乐、社交聚餐、运动健康于一体的区域级家庭购物 综合 体。目前，多家人气品牌已入驻开业。 据介绍，温江区是成都高校资源较富集的区（市）县，“一核两城多园”大学产业园体系已初具规模。当地将永宁街道全域23.89平方公里统筹打造 电子 科大科创谷，采用“学校建校区、地方建园区",
+     "source": "东方财富股票",
+     "zh": "以生活配套赋能产业集聚 成都温江电子科大科创谷迎来首个集中商业配套"
+    },
+    {
+     "title": "玉米价格持续承压 美国农民推动E15汽油全年销售",
+     "link": "http://finance.eastmoney.com/news/1355,202611303942536062.html",
+     "pubDate": "Mon, 30 Nov 2026 00:15:29 +0800",
+     "summary": "美国玉米种植户正敦促国会扩大乙醇汽油的使用范围。 在玉米丰收导致 农产品 价格承压之际，种植户与炼油企业围绕美国燃料市场的争夺日趋激烈。 种植户呼吁立法者在年底前批准全年销售E15汽油。这种燃料含有15%的乙醇。 种植户认为，提高这种以玉米为原料的生物燃料消费量，或能为难以覆盖生产成本的农民提供一线生机。艾奥瓦州玉米种植者协会主席史蒂夫·库伊珀表示：“我们无法承受进一步拖延。国会必须紧迫行动，为所有美国人争取这一利好。” （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "玉米价格持续承压 美国农民推动E15汽油全年销售"
+    },
+    {
+     "title": "广州迎来秋季研学出行高峰  有旅行社已组织近1.5万名学生参与研学课程",
+     "link": "http://finance.eastmoney.com/news/1348,202611303942535251.html",
+     "pubDate": "Mon, 30 Nov 2026 00:12:40 +0800",
+     "summary": "10月至11月，广州迎来秋季研学出行高峰。据广之旅相关负责人介绍，该社已组织 近1.5万名学生 参与研学课程。受春秋假制度带动，研学市场热度持续走高。截至目前，广之旅研学板块累计服务人数较去年全年增幅超30%。 行走天府课堂融入校本德育 作为秋季研学活动的组成部分，11月25日至28日，广州实验中学高一年级约300名师生奔赴四川，开展文化研学活动。本次研学活动以“寻脉天府、拓展生命”为主线，串联古蜀文明探秘、生态保护科考、抗震救灾精神学习与前沿科技探究。 活动设置“初见—求知—守护—铸魂”四大板块，涵盖天府民俗、诗词文脉、航空精神、古蜀文明、川菜文化、大熊猫科考、生命 教育 、古水利智慧、高校",
+     "source": "东方财富股票",
+     "zh": "广州迎来秋季研学出行高峰  有旅行社已组织近1.5万名学生参与研学课程"
+    },
+    {
      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
      "pubDate": "Sun, 29 Nov 2026 16:01:00 GMT",
@@ -2242,60 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?"
     },
     {
-     "title": "伊朗外长：谈判方面没有新进展",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942534354.html",
-     "pubDate": "Sun, 29 Nov 2026 23:58:28 +0800",
-     "summary": "伊朗外长：谈判方面没有新进展。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗外长：谈判方面没有新进展"
-    },
-    {
-     "title": "伊朗外长：伊朗的两天方案仍在讨论中，该方案平衡兼顾，涵盖了我们的诉求与预期",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942534231.html",
-     "pubDate": "Sun, 29 Nov 2026 23:58:27 +0800",
-     "summary": "伊朗外长：伊朗的两天方案仍在讨论中，该方案平衡兼顾，涵盖了我们的诉求与预期。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗外长：伊朗的两天方案仍在讨论中，该方案平衡兼顾，涵盖了我们的诉求与预期"
-    },
-    {
-     "title": "伊朗外长：为期两天的谈判计划仍然有效",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942534198.html",
-     "pubDate": "Sun, 29 Nov 2026 23:56:07 +0800",
-     "summary": "伊朗外长：为期两天的谈判计划仍然有效。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗外长：为期两天的谈判计划仍然有效"
-    },
-    {
-     "title": "白宫国家经济委员会主任哈塞特：通货膨胀已经大幅下降",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942534028.html",
-     "pubDate": "Sun, 29 Nov 2026 23:56:06 +0800",
-     "summary": "白宫国家经济委员会主任哈塞特：通货膨胀已经大幅下降。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "白宫国家经济委员会主任哈塞特：通货膨胀已经大幅下降"
-    },
-    {
      "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
      "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
      "pubDate": "Sun, 29 Nov 2026 15:52:17 GMT",
      "summary": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
      "source": "Financial Times",
      "zh": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower"
-    },
-    {
-     "title": "白宫国家经济委员会主任哈塞特：经济数据中的“党派模式”值得调查",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942533966.html",
-     "pubDate": "Sun, 29 Nov 2026 23:51:01 +0800",
-     "summary": "白宫国家经济委员会主任哈塞特：经济数据中的“党派模式”值得调查。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "白宫国家经济委员会主任哈塞特：经济数据中的“党派模式”值得调查"
-    },
-    {
-     "title": "欧佩克+将继续磋商以决定产量水平",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942533841.html",
-     "pubDate": "Sun, 29 Nov 2026 23:51:01 +0800",
-     "summary": "欧佩克+将继续磋商以决定产量水平。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "欧佩克+将继续磋商以决定产量水平"
     },
     {
      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",

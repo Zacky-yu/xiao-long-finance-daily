@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/30 06:51:57",
+ "generated_at": "2026/11/30 07:11:51",
  "recent_days": 7,
  "industries": [
   {
@@ -361,22 +361,6 @@
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
-     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
-     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
-     "source": "Electronics Weekly",
-     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
-    },
-    {
-     "title": "Struggling Celerons",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
-     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Struggling Celerons"
-    },
-    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -391,38 +375,6 @@
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
-    },
-    {
-     "title": "Kontron KBox industrial computer platform targets robotics and AI",
-     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
-     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
-    },
-    {
-     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
-     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
-     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
-     "source": "Electronics Weekly",
-     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
-    },
-    {
-     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
-     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
-    },
-    {
-     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
-     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
-     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -495,6 +447,46 @@
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
+    },
+    {
+     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
+     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
+     "source": "Semiconductor Today",
+     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
+    },
+    {
+     "title": "Why AI Struggles To Reuse Chip Designs",
+     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
+     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Why AI Struggles To Reuse Chip Designs"
+    },
+    {
+     "title": "AI Vs. High-Level Synthesis",
+     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
+     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Vs. High-Level Synthesis"
+    },
+    {
+     "title": "AI Can Read The Code, But Can It Understand The Chip?",
+     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
+     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
+    },
+    {
+     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
+     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
+     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
+     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -841,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Airlines Sell Their Own Jets to Survive the Fuel Shock",
+     "link": "https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html",
+     "pubDate": "Sun, 29 Nov 2026 17:00:00 -0600",
+     "summary": "Oil prices have pulled back considerably from recent highs, with U.S. restraint from escalating military action in the Middle East after the midterm elections easing fears of wider conflict and helping unwind some geopolitical risk premiums. Brent crude was trading at $95.00 per barrel at 2:50 p.m. ",
+     "source": "OilPrice",
+     "zh": "Airlines Sell Their Own Jets to Survive the Fuel Shock"
+    },
+    {
      "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
      "link": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
      "pubDate": "Sun, 29 Nov 2026 16:00:00 -0600",
@@ -927,14 +927,6 @@
      "summary": "The U.S. power grids fail to keep up with surging electricity demand from AI and data centers, industry, and electrification. The grid bottleneck in power transmission is so extreme that it risks undermining America’s grid resilience and economy, and reducing competitiveness and energy affordability",
      "source": "OilPrice",
      "zh": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand"
-    },
-    {
-     "title": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
-     "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
-     "pubDate": "Sat, 28 Nov 2026 14:00:00 -0600",
-     "summary": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the environmental implications. This year, the Trump administration aucti",
-     "source": "OilPrice",
-     "zh": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle"
     },
     {
      "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
@@ -1737,6 +1729,62 @@
    "total": 18,
    "items": [
     {
+     "title": "三十年前的《极品飞车》在 Windows 上重生：支持 144 Hz 与当年被砍掉的月球赛道",
+     "link": "https://www.ithome.com/1/034/253.htm",
+     "pubDate": "Sun, 29 Nov 2026 23:06:47 GMT",
+     "summary": "IT之家 11 月 30 日消息，如果你手里还留着一份《极品飞车：特别版》（The Need for Speed Special Edition），也许是时候把它翻出来了。 一位名叫 Bytes &amp; Rust 的独立开发者重写了这款 1996 年赛车游戏的引擎。这个项目名为 Spirited Drive，本月早些时候率先登陆 macOS 平台，随后于 11 月 26 日发布了 Windows 版本。 它不依赖模拟器，而是在现代电脑上原生运行，沿用原版游戏中的车辆、赛道和其他素材。 玩家可以在三种模式中选择。Stock '96 保留原始的 4:3 画面，Restored '96 则支持宽",
+     "source": "IT之家",
+     "zh": "三十年前的《极品飞车》在 Windows 上重生：支持 144 Hz 与当年被砍掉的月球赛道"
+    },
+    {
+     "title": "Supermassive Games 招聘设计总监开发全新 2.5D 心理恐怖游戏，有望为《小小梦魇》续作",
+     "link": "https://www.ithome.com/1/034/252.htm",
+     "pubDate": "Sun, 29 Nov 2026 23:06:18 GMT",
+     "summary": "IT之家 11 月 30 日消息，《小小梦魇 3》开发商 Supermassive Games 在官网刊载公告，宣布招聘游戏设计总监，相应招聘信息中低调透露公司正在开发一款尚未公布的全新 2.5D 心理恐怖冒险游戏。 招聘信息称，该项目是一款尚未公布的恐怖冒险游戏，由 Supermassive Games 与一家全球大型发行商合作开发。考虑到其中提及的谜题和遭遇战，新作可能包含战斗及平台跳跃等玩法。 本作开发团队将以氛围、环境和玩家操作推动故事发展，所有设计决策都将服务于持续营造紧张与不安的体验。其中，本次招募的设计总监需要负责确立游戏的设计方向、组建并领导设计团队，同时确保每一项游戏机制、谜",
+     "source": "IT之家",
+     "zh": "Supermassive Games 招聘设计总监开发全新 2.5D 心理恐怖游戏，有望为《小小梦魇》续作"
+    },
+    {
+     "title": "PS5 版《GTA6》“错误代码 CE-108255-1”等崩溃情况持续发酵，索尼破例放宽游戏退款政策",
+     "link": "https://www.ithome.com/1/034/251.htm",
+     "pubDate": "Sun, 29 Nov 2026 22:59:16 GMT",
+     "summary": "IT之家 11 月 30 日消息，对于部分玩家而言，漫长等待《GTA 6》PS5 版发售的过程最终以失望告终。由于游戏持续崩溃，索尼 PlayStation Store 已开始为部分玩家办理退款。 与 Steam 不同，PlayStation Store 用户很少能够获得数字版游戏退款。Valve 允许玩家在购买游戏后游玩不超过 2 小时、购买时间不超过 14 天的情况下申请退款。 相比之下，索尼通常不允许玩家在数字版游戏开始下载后申请退款，不过即便如此， 此次索尼已开始破例处理针对 《GTA6》的故障，向提出申请的玩家发放退款 。 IT之家注意到，导致《GTA6》游戏崩溃的种种错误原因中，最",
+     "source": "IT之家",
+     "zh": "PS5 版《GTA6》“错误代码 CE-108255-1”等崩溃情况持续发酵，索尼破例放宽游戏退款政策"
+    },
+    {
+     "title": "Linux 7.4 内核安全漏洞报告流程文档完成改写：建议新手一开始只提交一份",
+     "link": "https://www.ithome.com/1/034/250.htm",
+     "pubDate": "Sun, 29 Nov 2026 22:55:45 GMT",
+     "summary": "IT之家 11 月 30 日消息，就在 Linux 7.4-rc5 版本即将于今天晚些时候发布之前，一份关于内核安全漏洞报告流程的文档刚刚完成了改写。 维利 · 塔罗（Willy Tarreau）重写了 security-bugs.rst 这份文档，内容说明什么情况算安全漏洞、如何为上流内核开发者准备安全漏洞报告、如何在找漏洞时负责任地使用 AI、如何确定应该联系哪位开发者或维护者，以及如何提交报告。文档还涉及漏洞披露与保密信息的处理，以及 CVE 编号的分配。 其中大部分主题在原有的安全漏洞文档中已经有所涵盖，但此次全面改写是为了让文档不那么容易混淆，读起来更清楚。 更新后的文档还建议首次提",
+     "source": "IT之家",
+     "zh": "Linux 7.4 内核安全漏洞报告流程文档完成改写：建议新手一开始只提交一份"
+    },
+    {
+     "title": "6折具身老股，没人接",
+     "link": "https://www.huxiu.com/article/4909288.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 06:55:19 +0800",
+     "summary": "本文来自微信公众号： 投中网 ，作者：黎曼，编辑：王庆武 具身智能经历了一场快速“滑铁卢”。 本文字数3697 手搓量丨98%AI含量丨2% “谈具身色变”正在成为近三个月市场对具身赛道的一种微妙情绪。比如我在工作中接触的一些企业PR，正在迅速删去公司材料里关于具身的表述，做“去具身化”处理。 这种情绪蔓延背后，是具身智能经历了一场快速“滑铁卢”。 二级市场，宇树股价震荡式起伏、梅卡曼德破发……资金如孩童变卦般撤出。 融资上，综合市场数据统计：2026年9月国内具身智能融资笔数、金额为60起、110.28亿元，6月则为55起、308.92亿元；事件数多了5起，融资额却减少约64%。单笔融资规模",
+     "source": "虎嗅",
+     "zh": "6折具身老股，没人接"
+    },
+    {
+     "title": "销量惨淡怪评测者：《心之眼》开发商 Build a Rocket Boy 起诉游戏博主要求其支付赔偿金",
+     "link": "https://www.ithome.com/1/034/249.htm",
+     "pubDate": "Sun, 29 Nov 2026 22:48:21 GMT",
+     "summary": "IT之家 11 月 30 日消息，由《GTA》系列前制作人 Leslie Benzies 和 Mark Gerhard 共同持有、负责开发《MindsEye（心之眼）》的工作室 Build a Rocket Boy（BARB）如今已进入破产管理程序。 然而，该公司始终认为游戏销量惨淡是各路评测者导致，因此试图起诉他们获取赔偿金。综合外媒 eurogamer 报道，Build a Rocket Boy 近期便起诉了英国 YouTube 博主 CyberBoi，指控其参与了一场旨在破坏《MindsEye》游戏声誉和商业表现的行动。 对此，CyberBoi 于当地时间 11 月 29 日发表声明，明",
+     "source": "IT之家",
+     "zh": "销量惨淡怪评测者：《心之眼》开发商 Build a Rocket Boy 起诉游戏博主要求其支付赔偿金"
+    },
+    {
+     "title": "沉浸体验的代价：实测玩《GTA 6》时 DualSense 手柄仅撑 4.5 小时，Edge 版更短",
+     "link": "https://www.ithome.com/1/034/248.htm",
+     "pubDate": "Sun, 29 Nov 2026 22:48:07 GMT",
+     "summary": "IT之家 11 月 30 日消息，如果你在 PS5 上玩 《GTA 6》 时觉得手柄电量掉得特别快，这并不是手柄出了毛病。真正的原因是 Rockstar Games 把 DualSense 手柄的各种功能用得太充分了，为的是让整体游戏体验更好。 在 Game Informer 近期做的测试中，一块充满电的标准版 DualSense 手柄在玩 《GTA 6》 时大约能撑四个半小时；价格更高的 DualSense Edge 表现更差，大约只有三小时四十分钟。报道提到，如果玩《影之刃零》等其他游戏，手柄的续航时间几乎是这两倍。 当然，这些数字会因玩家而异，取决于手柄的使用年限、电池状态，以及玩家在游",
+     "source": "IT之家",
+     "zh": "沉浸体验的代价：实测玩《GTA 6》时 DualSense 手柄仅撑 4.5 小时，Edge 版更短"
+    },
+    {
      "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&apos;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
      "link": "https://www.techmeme.com/261129/p15#a261129p15",
      "pubDate": "Sun, 29 Nov 2026 17:25:00 -0500",
@@ -1745,10 +1793,18 @@
      "zh": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&apos;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)"
     },
     {
+     "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
+     "link": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+     "pubDate": "Sun, 29 Nov 2026 22:06:00 +0000",
+     "summary": "Article URL: https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops Comments URL: https://news.ycombinator.com/item?id=50692780 Points: 16 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants"
+    },
+    {
      "title": "The End of Robot Learning and the Last Research Agenda",
      "link": "https://vedder.io/misc/end_of_robot_learning.html",
      "pubDate": "Sun, 29 Nov 2026 21:48:10 +0000",
-     "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html Comments URL: https://news.ycombinator.com/item?id=50692592 Points: 9 # Comments: 3",
+     "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html Comments URL: https://news.ycombinator.com/item?id=50692592 Points: 15 # Comments: 5",
      "source": "Hacker News",
      "zh": "The End of Robot Learning and the Last Research Agenda"
     },
@@ -1756,7 +1812,7 @@
      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
      "pubDate": "Sun, 29 Nov 2026 21:46:02 +0000",
-     "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 102 # Comments: 33",
+     "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 131 # Comments: 54",
      "source": "Hacker News",
      "zh": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
     },
@@ -1788,7 +1844,7 @@
      "title": "How the US Economy Works – an interactive map",
      "link": "https://economy.fogpier.com/",
      "pubDate": "Sun, 29 Nov 2026 20:16:21 +0000",
-     "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 91 # Comments: 30",
+     "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 98 # Comments: 34",
      "source": "Hacker News",
      "zh": "How the US Economy Works – an interactive map"
     },
@@ -1852,7 +1908,7 @@
      "title": "Why I can't sell you a €1 email inbox",
      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
      "pubDate": "Sun, 29 Nov 2026 18:35:02 +0000",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 537 # Comments: 272",
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 553 # Comments: 278",
      "source": "Hacker News",
      "zh": "Why I can't sell you a €1 email inbox"
     },
@@ -1860,7 +1916,7 @@
      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
      "pubDate": "Sun, 29 Nov 2026 18:28:11 +0000",
-     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 147 # Comments: 65",
+     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 157 # Comments: 67",
      "source": "Hacker News",
      "zh": "Four federal cases trace $974M in Nvidia chips and servers to China"
     },
@@ -1889,14 +1945,6 @@
      "zh": "Sources: Nvidia asks neoclouds for lists of their customers and each one&apos;s capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)"
     },
     {
-     "title": "Have You Tried Using Your Agent?",
-     "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
-     "pubDate": "Sun, 29 Nov 2026 18:04:50 +0000",
-     "summary": "Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/ Comments URL: https://news.ycombinator.com/item?id=50690417 Points: 29 # Comments: 18",
-     "source": "Hacker News",
-     "zh": "Have You Tried Using Your Agent?"
-    },
-    {
      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
      "pubDate": "Sun, 29 Nov 2026 18:00:00 +0000",
@@ -1919,62 +1967,6 @@
      "summary": "本文来自微信公众号： 旅经BOT ，作者：旅经 1997年，上海锦江乐园旁开出第一家锦江之星，国内经济型连锁酒店的大幕就此拉开。 背靠上海国资的锦江酒店集团（下称“锦江”），此后一路把维也纳、法国卢浮、铂涛等酒店集团收入麾下，门店从国内铺到了全球，早早坐稳了国内酒店数的头把交椅。 锦江酒店集团旗下品牌 八年后，季琦在昆山火车站对面开出第一家汉庭酒店。 谁曾想，从经济型赛道起步的华住集团（下称“华住”），能靠着汉庭把底盘扎稳，再把全季做成中档酒店的现象级招牌，光这两个品牌就开出近9000家店。 在中国旅游饭店业协会公布的2025年度榜单上，锦江和华住分列前两位，在营客房数均已突破120万间。 一",
      "source": "虎嗅",
      "zh": "华住和锦江，差距到底有多大？"
-    },
-    {
-     "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
-     "link": "https://www.wired.com/live/cyber-monday-live-2026/",
-     "pubDate": "Sun, 29 Nov 2026 16:41:29 +0000",
-     "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
-     "source": "WIRED",
-     "zh": "Cyber Monday Deals, Curated Live by Our Experts (2026)"
-    },
-    {
-     "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
-     "link": "https://www.wired.com/story/amazon-black-friday-deals-11-29-2026/",
-     "pubDate": "Sun, 29 Nov 2026 16:12:57 +0000",
-     "summary": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
-     "source": "WIRED",
-     "zh": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off"
-    },
-    {
-     "title": "2026，环保企业的5种活法",
-     "link": "https://www.huxiu.com/article/4909349.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 00:07:21 +0800",
-     "summary": "本文来自微信公众号： 青山产业评论 ，作者：青山研究院 今天，我想跟大家聊聊2026年的环保行业。 这一年，我觉得有很多事情值得我们认真琢磨。如果只看新闻，可能感觉行业还是老样子：这家公司出了问题，那家公司又拿了订单，某家企业被收购，另外一家企业宣布转型。 但如果把这些事情放到一起看，就会发现，今年的环保行业出现了一些非常有意思的反差。 有的上市公司已经走到了退市边缘，有的正在通过重整寻找出路；有的环保民企准备把经营多年的核心资产卖掉，另一边却有国资愿意花十几亿元接手。 还有一些企业更有意思，直接把名字里的“环保”两个字去掉了。 与此同时，资源化领域有的企业利润增长了两三倍，垃圾焚烧领域的一批",
-     "source": "虎嗅",
-     "zh": "2026，环保企业的5种活法"
-    },
-    {
-     "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
-     "link": "https://www.ithome.com/1/034/245.htm",
-     "pubDate": "Sun, 29 Nov 2026 16:02:26 GMT",
-     "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分， 神舟二十三号载人飞船与空间站组合体成功分离 。 分离前，航天员在地面人员的配合下，完成了空间站组合体状态设置、实验数据整理下传、留轨物资清理转运等撤离前各项工作，并进行了工作交接和在轨工作经验交流。 后续， 神舟二十三号载人飞船返回舱将在地面指令控制下择机再入返回 ，航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里即将返回地球家园。 综合IT之家此前报道，11 月 28 日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。 根据任务计划安排，",
-     "source": "IT之家",
-     "zh": "神舟二十三号载人飞船顺利撤离空间站组合体"
-    },
-    {
-     "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
-     "link": "https://www.ithome.com/1/034/244.htm",
-     "pubDate": "Sun, 29 Nov 2026 15:16:01 GMT",
-     "summary": "IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示， 他们对这款游戏的开发进展感到满意 。 IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。” 本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。 陶德补充道：“我们很早以前就已经确定，游戏的背景设定在落锤省，也确定了游戏的整体方向、主题和故事。我们始终从世",
-     "source": "IT之家",
-     "zh": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实"
-    },
-    {
-     "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
-     "link": "https://www.ithome.com/1/034/243.htm",
-     "pubDate": "Sun, 29 Nov 2026 15:03:27 GMT",
-     "summary": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。 你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象 ， 挨家挨户偷走内存 ，目标是提高 RAM Altman 每个季度的业绩。 据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。 这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。",
-     "source": "IT之家",
-     "zh": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存"
-    },
-    {
-     "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
-     "link": "https://www.ithome.com/1/034/242.htm",
-     "pubDate": "Sun, 29 Nov 2026 14:54:28 GMT",
-     "summary": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。 据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。 R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪。 除全局光照之外，该机的包围体层次结构（BVH）质量也比其他主机高出一个等级，这种数据结构能够加快光追",
-     "source": "IT之家",
-     "zh": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低"
     }
    ]
   },
@@ -1984,6 +1976,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Here's what you need to know before buying an Amazon Fire TV Stick",
+     "link": "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/",
+     "pubDate": "Sun, 29 Nov 2026 23:00:00 +0000",
+     "summary": "Amazon doesn't make it easy to know which Fire TV Stick is best for you.",
+     "source": "Engadget",
+     "zh": "Here's what you need to know before buying an Amazon Fire TV Stick"
+    },
     {
      "title": "Why does the iPhone Duo have two battery health values in Settings?",
      "link": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
@@ -2023,14 +2023,6 @@
      "summary": "Security cameras can through windows, but there reasons to avoid doing so. Recent cameras, which attach to windows, solve some, but not all of these issues.",
      "source": "Engadget",
      "zh": "Why you probably shouldn't put security cameras behind a window"
-    },
-    {
-     "title": "Don't ditch your old home audio system — modernize it instead",
-     "link": "https://www.engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead/",
-     "pubDate": "Sun, 29 Nov 2026 21:15:00 +0000",
-     "summary": "Bringing older speakers online is a great way to extend their life.",
-     "source": "Engadget",
-     "zh": "Don't ditch your old home audio system — modernize it instead"
     },
     {
      "title": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review",
@@ -2233,12 +2225,68 @@
    "total": 13,
    "items": [
     {
-     "title": "早读｜伊朗曾利用“星链”反击美军基地",
-     "link": "http://finance.eastmoney.com/news/1354,202611303942568732.html",
-     "pubDate": "Mon, 30 Nov 2026 06:37:01 +0800",
-     "summary": "§昨日今晨 圆满成功｜ 据中国载人 航天工程 办公室消息，北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。 76∶1｜ 中央机关及其直属机构2027年度考试录用公务员公共科目笔试29日在全国103494个考场同时举行，270.4万人参加考试，参考率约为88.6%，参加考试人数与录用计划数之比约为76∶1。本次国考在报名程序上增加了实名实人认证，矛头直指“公考围岗”。 催缴稳市｜ 财联社29日转引相关报道，韩国",
+     "title": "突发利空！4连板牛股 被立案调查",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942507543.html",
+     "pubDate": "Mon, 30 Nov 2026 07:03:05 +0800",
+     "summary": "11月29日， *ST瑞茂 （600180.SH，即瑞茂通）披露，公司收到中国证监会出具的《立案告知书》。因 涉嫌信息披露违法违规 ，中国证监会决定对公司正式立案调查。 在此次立案之前，这家大宗商品供应链企业已深陷困局。公司2025年财务报告被出具无法表示意见审计报告，同期财务报告内部控制被出具了否定意见的审计报告，股票已被实施退市风险警示并叠加其他风险警示。 此外，公司股票11月27日收盘价为0.74元/股，已连续12个交易日低于1元，面临交易类退市风险。此前，公司股票刚刚经历了 四连涨停 ，4个交易日涨幅达48%。 中国证监会决定对 *ST瑞茂 立案调查 面对监管立案， *ST瑞茂 在公告",
      "source": "东方财富股票",
-     "zh": "早读｜伊朗曾利用“星链”反击美军基地"
+     "zh": "突发利空！4连板牛股 被立案调查"
+    },
+    {
+     "title": "韩国10月工业产值同比增长16.1%，高于预期的16.6%",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942570337.html",
+     "pubDate": "Mon, 30 Nov 2026 07:00:32 +0800",
+     "summary": "韩国10月工业产值同比增长16.1%，高于预期的16.6%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "韩国10月工业产值同比增长16.1%，高于预期的16.6%"
+    },
+    {
+     "title": "韩国10月工业产值环比下降3.6%；预期下降0.9%",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942570267.html",
+     "pubDate": "Mon, 30 Nov 2026 07:00:31 +0800",
+     "summary": "韩国10月工业产值环比下降3.6%；预期下降0.9%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "韩国10月工业产值环比下降3.6%；预期下降0.9%"
+    },
+    {
+     "title": "欧洲天然气价格在本交易周开始时上涨4%",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942570194.html",
+     "pubDate": "Mon, 30 Nov 2026 07:00:31 +0800",
+     "summary": "欧洲 天然气 价格在本交易周开始时上涨4%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "欧洲天然气价格在本交易周开始时上涨4%"
+    },
+    {
+     "title": "Here are the major earnings before the open Monday",
+     "link": "https://seekingalpha.com/news/4677139-here-are-the-major-earnings-before-the-open-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 18:00:21 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "以下是周一开盘前的主要财报"
+    },
+    {
+     "title": "华尔街见闻早餐FM-Radio | 2026年11月30日",
+     "link": "https://wallstreetcn.com/articles/3786898",
+     "pubDate": "Mon, 30 Nov 2026 07:00:20 +0800",
+     "summary": "华见早安之声 要闻精选 中国 国常会 ： 加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能 。 证监会 ： 抓紧研究出台相关增量政策，壮大中长期资金入市力量 。 监管部门 ：全力维护资本市场平稳运行，严防“伪科技”借机上市、无真实业绩公司“注水”上市。 中国央行 发布新规， 贷款罚息利率不再设上下限 ，由金融机构与借款人协商确定。 中国10月规模以上工业企业利润 同比加速增长至20.1% ，AI算力需求驱动下，电子行业1-10月利润翻倍。 外卖大战降温 ， 美团 Q3营收同比增长21.6%超预期，营业利润连续两季盈利，核心业务扭亏为盈。 电话会 ：王兴复盘美团优选“重大错",
+     "source": "华尔街见闻",
+     "zh": "华尔街见闻早餐FM-Radio | 2026年11月30日"
+    },
+    {
+     "title": "西班牙人民党领袖费霍结束胜选演讲，未提及任何与极右翼政党Vox组建联盟的计划",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942569921.html",
+     "pubDate": "Mon, 30 Nov 2026 07:00:12 +0800",
+     "summary": "西班牙人民党领袖费霍结束胜选演讲，未提及任何与极右翼政党Vox组建联盟的计划。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "西班牙人民党领袖费霍结束胜选演讲，未提及任何与极右翼政党Vox组建联盟的计划"
+    },
+    {
+     "title": "西班牙保守派人民党领袖费霍：我们将毫不拖延地组建政府",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942569874.html",
+     "pubDate": "Mon, 30 Nov 2026 07:00:11 +0800",
+     "summary": "西班牙保守派人民党领袖费霍：我们将毫不拖延地组建政府。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "西班牙保守派人民党领袖费霍：我们将毫不拖延地组建政府"
     },
     {
      "title": "Rubrik Q3 2027 Earnings Preview",
@@ -2257,52 +2305,12 @@
      "zh": "Pyxis Tankers Q3 Earnings Preview"
     },
     {
-     "title": "分析机构估算《GTA6》首周销量约5300万份；《影之刃零》新增战斗辅助与视角调节｜游戏早参",
-     "link": "http://finance.eastmoney.com/news/1354,202611303942568441.html",
-     "pubDate": "Mon, 30 Nov 2026 06:31:47 +0800",
-     "summary": "｜2026年11月30日 星期一｜ NO.1 分析机构估算《GTA6》首周销量约5300万份，PS5平台占比超七成 近日，据市场分析机构Alinea Analytics估算，《GTA6》（《侠盗猎车手6》）开售首周全球销量约 5300万份 ，销售总收入约 47亿美元 。PS5平台是首周销量主力，占比达 75.7% ，折算约4010万份；Xbox Series X|S合计约售出1300万份，占比24.3%。 点评： 首周约47亿美元收入与5300万份销量，进一步体现了《GTA6》作为行业级产品的商业体量，对公司短期收入与利润兑现形成强力支撑。对游戏板块而言，头部产品的虹吸效应在推高行业天花板的同",
-     "source": "东方财富股票",
-     "zh": "分析机构估算《GTA6》首周销量约5300万份；《影之刃零》新增战斗辅助与视角调节｜游戏早参"
-    },
-    {
-     "title": "美国总统特朗普：乌克兰总统泽连斯基已准备好沿当前接触线接受停火",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942567952.html",
-     "pubDate": "Mon, 30 Nov 2026 06:30:32 +0800",
-     "summary": "美国总统特朗普：乌克兰总统泽连斯基已准备好沿当前接触线接受停火。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国总统特朗普：乌克兰总统泽连斯基已准备好沿当前接触线接受停火"
-    },
-    {
      "title": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
      "pubDate": "Sun, 29 Nov 2026 22:26:45 GMT",
      "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
      "source": "CNBC",
      "zh": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington"
-    },
-    {
-     "title": "避免恶劣天气影响投票 厄瓜多尔地方选举提前",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942567872.html",
-     "pubDate": "Mon, 30 Nov 2026 06:24:58 +0800",
-     "summary": "11月29日，厄瓜多尔副总统玛丽亚·何塞·平托在位于首都基多的厄全国选举委员会总部举行的地方选举启动仪式上致辞。新华社发（里卡多·兰德塔摄） 厄瓜多尔11月29日提前举行原定于2027年初的地方选举，选举将产生23名省长、222名市长及地方各级议会议员等，本次选举还将选出7名厄公民参与和社会监督委员会成员。选举结果将于当天投票结束后陆续公布。 据厄全国选举委员会通报，将有超1380万名选民参加此次投票，共选出5742名地方各级政府官员及议员。此外，本次选举涉及公民参与和社会监督委员会，该机构负责推进公共管理透明化，并任命总检察长、总审计长等厄国家核心公职人员。 受厄尔尼诺现象影响，厄全国选举委",
-     "source": "东方财富股票",
-     "zh": "避免恶劣天气影响投票 厄瓜多尔地方选举提前"
-    },
-    {
-     "title": "也门胡塞武装称对停火倡议作出“积极回应”",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942567777.html",
-     "pubDate": "Mon, 30 Nov 2026 06:24:32 +0800",
-     "summary": "萨那消息：也门胡塞武装“最高政治委员会”主席迈赫迪·马沙特29日通过该组织控制的马西拉电视台发表声明说，胡塞武装已对一份由阿曼斡旋的与沙特阿拉伯的和平倡议作出“积极回应”，但沙特方面尚未回应。 声明说，该倡议要求双方“在陆地、海上和空中全面停火”，“重新开放两国所有 机场 和 港口 ”，并承诺不对这些设施实施袭击或封锁。倡议还包括，确保也门石油出口不受阻碍、释放双方关押的所有被俘人员、取消对两国公民产生不利影响的措施。马沙特在声明中强调，“违反任何一项条款都意味着违反整个倡议”。 马沙特表示，如果无法达成协议，胡塞武装将坚持现有立场，直至沙特停止军事行动并解除对该组织的封锁。 马沙特没有说明这",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装称对停火倡议作出“积极回应”"
-    },
-    {
-     "title": "黄仁勋预计不会出席2026年英伟达华盛顿GTC大会的公开活动",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942567632.html",
-     "pubDate": "Mon, 30 Nov 2026 06:23:41 +0800",
-     "summary": "黄仁勋预计不会出席2026年 英伟达 华盛顿GTC大会的公开活动。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "黄仁勋预计不会出席2026年英伟达华盛顿GTC大会的公开活动"
     },
     {
      "title": "融资保证金比例降至80%今起施行 新老合约同步适用",
@@ -2319,6 +2327,14 @@
      "summary": "Conservative People’s Party and populist Vox on course to secure parliamentary majority in election that ends eight years of Socialist rule",
      "source": "Financial Times",
      "zh": "Far right wins chance to join Spanish government as Sánchez concedes defeat"
+    },
+    {
+     "title": "SpaceX否认伊朗使用“星链”对美军发动袭击",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942567375.html",
+     "pubDate": "Mon, 30 Nov 2026 06:14:37 +0800",
+     "summary": "当地时间11月29日，美国太空探索技术公司（ SpaceX ）公司否认伊朗军队曾利用其该公司旗下卫星 通信 系统“星链”对美军基地实施打击。 SpaceX 发表声明称，《华盛顿邮报》的这篇报道“完全失实”，称没有任何证据表明伊朗军队曾使用过“星链 ”，并要求撤回该报道。美国《华盛顿邮报》28日爆料，美国和以色列2月底对伊朗实施军事打击后，伊朗曾利用“星链”对美军基地实施打击。 （文章来源：央视新闻）",
+     "source": "东方财富资讯",
+     "zh": "SpaceX否认伊朗使用“星链”对美军发动袭击"
     },
     {
      "title": "11月30日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
@@ -2351,22 +2367,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Thames Water creditors propose government oversight in $13B rescue bid"
-    },
-    {
-     "title": "市场暖意骤增！这些深度破发的港股 能抄底吗？",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942526031.html",
-     "pubDate": "Mon, 30 Nov 2026 05:43:46 +0800",
-     "summary": "港股市场将于12月迎来新一轮限售股解禁高峰。数据显示，12月，港股将迎来 近50家上市公司限售股份解禁 ，其中有17家公司为上半年登陆港股的 次新股 。 解禁潮带来的潜在影响，向来是市场关注的焦点。多位接受上海证券报记者采访的人士认为，解禁不等同于减持，常规情形下解禁对个股的冲击以结构性扰动为主，不会改变市场中期趋势。 近日，市场情绪回暖，11月27日收盘，恒生指数涨2.11%；恒生科技指数涨6.45%；恒生国企指数涨2.01%。在此背景下，这批 次新股 解禁能否带来错杀后的布局机会，值得关注 17只 次新股 迎来基石解禁 2026年以来港股IPO活跃，硬科技公司扎堆上市。受市场流动性承压、投",
-     "source": "东方财富资讯",
-     "zh": "市场暖意骤增！这些深度破发的港股 能抄底吗？"
-    },
-    {
-     "title": "金价大幅回调引银行密集预警 黄金资产如何科学配置？",
-     "link": "http://stock.eastmoney.com/news/11219,202611293942506970.html",
-     "pubDate": "Mon, 30 Nov 2026 05:37:21 +0800",
-     "summary": "11月以来，国际金价剧烈震荡，出现大幅回调。 面对市场波动，11月25日， 中国银行 发布关于加强 贵金属 市场风险防范的提示。此前，上海 黄金 交易所及 工商银行 、 建设银行 、 招商银行 等多家 银行 同样发布 贵金属 投资 风险提示 ，提醒投资者审慎评估风险、合理控制仓位，避免盲目跟风操作。 《每日经济新闻》记者注意到，在短期风险集中释放的背景下，世界 黄金 协会在11月26日发布的报告中给出了 黄金 资产长期配置框架：建议根据所处经济周期，将黄金配置比例在 5%至28% 之间动态调整。 金价整体走势承压 自11月11日起，伦敦现货黄金一度跌破4000美元/盎司关口，随后接连下探，陆续",
-     "source": "东方财富资讯",
-     "zh": "金价大幅回调引银行密集预警 黄金资产如何科学配置？"
     },
     {
      "title": "SpaceX denies report linking Starlink to Iranian attacks on U.S. forces",
@@ -2417,14 +2417,6 @@
      "zh": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
     },
     {
-     "title": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist",
-     "link": "https://seekingalpha.com/news/4677144-nvidia-faces-congressional-scrutiny-as-huang-returns-china-chip-questions-persist?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 14:01:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist"
-    },
-    {
      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
      "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
      "pubDate": "Sun, 29 Nov 2026 19:00:00 GMT",
@@ -2433,44 +2425,44 @@
      "zh": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
     },
     {
-     "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-     "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 16:01:00 GMT",
-     "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
-     "source": "MarketWatch",
-     "zh": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?"
+     "title": "“T类份额”落地 基金投顾走向服务定价",
+     "link": "http://www.eeo.com.cn/2026/1130/1107747.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:34 +0800",
+     "summary": "日前，基金公司密集发布公告，自11月30日起对旗下部分基金增加针对基金投资顾问业务、为个人投资者设立的T类基金份额（专属于投顾业务的份额类别）。 在受访机构人士看来，“T类份额”落地带来的变化不仅是在收费结构层面，更意味着基金投顾将逐步跳出规模扩张、佣金导向的旧路径，转向比拼资产配置、账户陪伴与长期客户价值的新赛道，买方投顾的信义根基由此进一步夯实。 增设公告密集发布 11月初，中国证券...",
+     "source": "经济观察网",
+     "zh": "“T类份额”落地 基金投顾走向服务定价"
     },
     {
-     "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
-     "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 15:52:17 GMT",
-     "summary": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
-     "source": "Financial Times",
-     "zh": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower"
+     "title": "央企董事会建设持续做强做优",
+     "link": "http://www.eeo.com.cn/2026/1130/1107746.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:31 +0800",
+     "summary": "“定战略、作决策、防风险、强监督”——近日，国务院国资委举办中央企业董事会工作专题研讨班，对中央企业董事会更好发挥功能作用作出新部署。 作为完善中国特色现代企业制度的重要一环，董事会建设历来是国有企业改革的重要内容之一，其既要解决“有没有”的覆盖问题，更要回答“好不好”的实效问题。 《证券日报》记者从国务院国资委了解到，截至目前，中央企业集团层面已全面建立外部董事占多数的董事会，因企...",
+     "source": "经济观察网",
+     "zh": "央企董事会建设持续做强做优"
     },
     {
-     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 15:45:00 GMT",
-     "summary": "“Retirement is a financial status, not an age.”",
-     "source": "MarketWatch",
-     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
+     "title": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身",
+     "link": "http://www.eeo.com.cn/2026/1130/1107745.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:24 +0800",
+     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，泰信基金董事长李高峰围绕“技术平权与基金业的百花齐放”发表了主旨演讲。贯穿其发言的一条主线，正是技术平权如何改变公募基金行业的竞争基础。 在李高峰看来，近三年技术层面出现两大值得重视的趋势：人工智能与线上营销。二者看似分属不同领域，却指向同一个结果——技术平权。所谓技术平权，是指算力可以租、模型可以买、平台可以接入，技术手...",
+     "source": "经济观察网",
+     "zh": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身"
     },
     {
-     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-     "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 15:15:00 GMT",
-     "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-     "source": "MarketWatch",
-     "zh": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
+     "title": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本",
+     "link": "http://www.eeo.com.cn/2026/1130/1107744.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:22 +0800",
+     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，信达澳亚基金总经理方敬发表题为《让“长钱”成为“长资本”——金融机构如何做强耐心资本》的主旨演讲。 方敬认为，公募基金是连接居民财富与实体经济的重要桥梁，也是长期资金入市的重要载体。做强耐心资本，既是行业服务国家战略的责任所在，也是行业自身高质量发展的现实需要。展望未来，公募基金管理人可从五个方面持续探索。 一是优化...",
+     "source": "经济观察网",
+     "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
     },
     {
-     "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-     "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 14:37:00 GMT",
-     "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
-     "source": "MarketWatch",
-     "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
+     "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
+     "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
+     "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
+     "source": "经济观察网",
+     "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
     }
    ]
   },

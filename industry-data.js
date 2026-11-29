@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 01:32:02",
+ "generated_at": "2026/11/30 01:52:00",
  "recent_days": 7,
  "industries": [
   {
@@ -1322,20 +1322,20 @@ window.INDUSTRY_DATA = {
      "zh": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems"
     },
     {
-     "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
-     "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
-     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
-     "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
-     "source": "Space.com",
-     "zh": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more"
-    },
-    {
      "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
      "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
      "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
      "source": "Space.com",
      "zh": "Jupiter and the moon will look spectacular together before dawn Nov. 30"
+    },
+    {
+     "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
+     "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+     "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
+     "source": "Space.com",
+     "zh": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more"
     },
     {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -1738,6 +1738,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
+     "link": "https://www.techmeme.com/261129/p10#a261129p10",
+     "pubDate": "Sun, 29 Nov 2026 12:35:01 -0500",
+     "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more &nbsp; &mdash;&nbsp; Leopold Aschenbrenner's Q3 letter to investors, which was leaked on X, is roiling",
+     "source": "Techmeme",
+     "zh": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)"
+    },
+    {
+     "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+     "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+     "pubDate": "Sun, 29 Nov 2026 17:35:00 +0000",
+     "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+     "source": "TechCrunch",
+     "zh": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long"
+    },
+    {
+     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+     "link": "https://arxiv.org/abs/2611.27425",
+     "pubDate": "Sun, 29 Nov 2026 17:12:02 +0000",
+     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 63 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming"
+    },
+    {
+     "title": "If you want failover to work well, use it often",
+     "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+     "pubDate": "Sun, 29 Nov 2026 17:02:54 +0000",
+     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 24 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "If you want failover to work well, use it often"
+    },
+    {
      "title": "Substack&apos;s revenue growth is slowing and 2026 saw CFO, product lead, others depart; investor note: Beehiiv missed Q3 sales target and sign-ups were down 20%+ (Wall Street Journal)",
      "link": "https://www.techmeme.com/261129/p9#a261129p9",
      "pubDate": "Sun, 29 Nov 2026 12:00:13 -0500",
@@ -1765,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Spectral imaging through time – Elad Orbach",
      "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
      "pubDate": "Sun, 29 Nov 2026 16:37:15 +0000",
-     "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 5 # Comments: 0",
      "source": "Hacker News",
      "zh": "Spectral imaging through time – Elad Orbach"
     },
@@ -1773,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
      "link": "https://bbenchoff.com/pages/Salesforce.html",
      "pubDate": "Sun, 29 Nov 2026 16:32:52 +0000",
-     "summary": "Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 10 # Comments: 5",
+     "summary": "Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 17 # Comments: 10",
      "source": "Hacker News",
      "zh": "Salesforce: Turning a Freescale Dev Board into a Macintosh"
     },
@@ -1781,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
      "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
      "pubDate": "Sun, 29 Nov 2026 16:24:27 +0000",
-     "summary": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 28 # Comments: 1",
+     "summary": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 53 # Comments: 8",
      "source": "Hacker News",
      "zh": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege"
     },
@@ -1813,17 +1845,9 @@ window.INDUSTRY_DATA = {
      "title": "A portable SCTP userland stack",
      "link": "https://github.com/sctplab/usrsctp",
      "pubDate": "Sun, 29 Nov 2026 15:51:41 +0000",
-     "summary": "Article URL: https://github.com/sctplab/usrsctp Comments URL: https://news.ycombinator.com/item?id=50689083 Points: 9 # Comments: 4",
+     "summary": "Article URL: https://github.com/sctplab/usrsctp Comments URL: https://news.ycombinator.com/item?id=50689083 Points: 11 # Comments: 7",
      "source": "Hacker News",
      "zh": "A portable SCTP userland stack"
-    },
-    {
-     "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-     "link": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-     "pubDate": "Sun, 29 Nov 2026 15:38:02 +0000",
-     "summary": "Article URL: https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias Comments URL: https://news.ycombinator.com/item?id=50688934 Points: 51 # Comments: 38",
-     "source": "Hacker News",
-     "zh": "Perplexity and Cloudflare Decision Models Carry China Bias"
     },
     {
      "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
@@ -1890,14 +1914,6 @@ window.INDUSTRY_DATA = {
      "zh": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs"
     },
     {
-     "title": "Google account banned due to Gemini usage",
-     "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-     "pubDate": "Sun, 29 Nov 2026 14:01:07 +0000",
-     "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 441 # Comments: 263",
-     "source": "Hacker News",
-     "zh": "Google account banned due to Gemini usage"
-    },
-    {
      "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
      "link": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/",
      "pubDate": "Sun, 29 Nov 2026 13:15:04 +0000",
@@ -1960,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "做独立站家居品类，欧洲市场起量中，月GMV大概30万欧，团队8人。上个月接了本地支付方式后，支付成功率从61%提到74%，但回款周期从T+2变成T+7，同时海外仓发货到德国、法国平均时效5-8天，比之前直发慢了2天。现在现金流压了将近40万人民币在途，试过和支付服务商谈缩短结算周期、也试过调整物流分仓，都没明显改善。卡在既要保支付成功率又要控回款周期这一步，想问问大家判断该优先保转化还是保现金流，依据是什么？",
      "source": "白鲸出海",
      "zh": "欧洲本地支付回款周期拖到T+7，物流时效和现金流怎么平衡？"
-    },
-    {
-     "title": "苹果ATT后美区买量素材回收期拉长，素材迭代节奏该怎么重排？",
-     "link": "https://www.baijing.cn/question/639052",
-     "pubDate": "Sun, 29 Nov 2026 08:31:54 +0000",
-     "summary": "我们做美区休闲益智手游，团队8人，月投放预算约12万美元，主投Meta和TikTok，起量阶段。ATT之后素材衰减明显加快，一条视频素材平均3天CTR从1.8%掉到0.9%，CPI从2.1美元涨到3.4美元，回收周期从14天拉到近30天。现在每周产出15条素材，但测试预算被压缩，只能跑3条，很多方向没验证就砍了。也试过用激励视频换量摊薄成本，但留存掉得厉害。卡在素材迭代速度和测试预算的平衡上：是该集中预算押爆款素材，还是维持多方向小预算测试？判断素材该继续放量还是该停的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "苹果ATT后美区买量素材回收期拉长，素材迭代节奏该怎么重排？"
-    },
-    {
-     "title": "芒果台拿到了它的大芒果",
-     "link": "https://www.tmtpost.com/8221795.html",
-     "pubDate": "Sun, 29 Nov 2026 16:08:44 +0800",
-     "summary": "AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。",
-     "source": "钛媒体",
-     "zh": "芒果台拿到了它的大芒果"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "You can save and store your Snapchat memories for free – here's how",
+     "link": "https://www.engadget.com/2326372/save-and-store-snapchat-memories-for-free/",
+     "pubDate": "Sun, 29 Nov 2026 17:30:00 +0000",
+     "summary": "Learn how to download Snapchat Memories, save future Snaps to your phone and back up photos and videos before you exceed Snapchat's 5GB storage limit.",
+     "source": "Engadget",
+     "zh": "You can save and store your Snapchat memories for free – here's how"
+    },
     {
      "title": "Why your desktop PC keeps waking up by itself (and how to make it stop)",
      "link": "https://www.engadget.com/2326115/desktop-pc-keeps-waking-up-how-to-stop/",
@@ -2032,14 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple Wallet driver’s licenses keeps expanding to more US states, but two states recently indicated they won’t launch support anytime soon—if at all. more…",
      "source": "9to5Mac",
      "zh": "These US states recently said ‘no’ to Apple Wallet driver’s licenses"
-    },
-    {
-     "title": "The overlooked Samsung One UI setting that cleans up your screenshots",
-     "link": "https://www.engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots/",
-     "pubDate": "Sun, 29 Nov 2026 16:15:00 +0000",
-     "summary": "Learn how to hide the status and navigation bars in One UI screenshots on your Samsung Galaxy phone for cleaner images without manually cropping.",
-     "source": "Engadget",
-     "zh": "The overlooked Samsung One UI setting that cleans up your screenshots"
     },
     {
      "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK",
@@ -2234,12 +2234,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats",
+     "link": "https://seekingalpha.com/news/4677140-spacex-launches-northrop-grumman-cargo-ship-with-iss-supplies-holiday-treats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 12:42:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats"
+    },
+    {
+     "title": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942546696.html",
+     "pubDate": "Mon, 30 Nov 2026 01:29:31 +0800",
+     "summary": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会"
+    },
+    {
+     "title": "缅甸中部一客车侧翻坠入山谷 致22死14伤",
+     "link": "http://finance.eastmoney.com/news/11790,202611303942545248.html",
+     "pubDate": "Mon, 30 Nov 2026 01:22:30 +0800",
+     "summary": "缅甸消防部门29日晚发布消息称，当日19时50分曼德勒省彬乌伦镇路段发生一起长途客车侧翻坠入山谷事故，已造成22人死亡、14人受伤。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "缅甸中部一客车侧翻坠入山谷 致22死14伤"
+    },
+    {
      "title": "White House signals tighter chip controls as Nvidia faces congressional scrutiny",
      "link": "https://seekingalpha.com/news/4677138-white-house-signals-tighter-chip-controls-as-nvidia-faces-congressional-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 12:10:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "White House signals tighter chip controls as Nvidia faces congressional scrutiny"
+    },
+    {
+     "title": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实",
+     "link": "http://finance.eastmoney.com/news/1354,202611303942541950.html",
+     "pubDate": "Mon, 30 Nov 2026 01:08:53 +0800",
+     "summary": "SpaceX 回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实"
+    },
+    {
+     "title": "内塔尼亚胡与埃森科特面谈后，“双方将不再举行进一步会晤”",
+     "link": "http://global.eastmoney.com/news/11798,202611303942549965.html",
+     "pubDate": "Mon, 30 Nov 2026 01:08:47 +0800",
+     "summary": "据央视新闻报道，当地时间11月29日，以色列看守政府总理内塔尼亚胡与获以总统授权组阁的正直党领导人埃森科特在特拉维夫举行会面。会后，内塔尼亚胡领导的利库德集团和正直党发表联合声明称，此次会谈以安全简报开场，随后转入关于组建跨阵营大联合政府的讨论。 会谈在务实氛围中进行，双方均努力弥合彼此间存在的巨大分歧。 声明未再披露其他内容。 有消息称，埃森科特在会谈中向内塔尼亚胡表示，他目前更专注于同反对派阵营内的政治伙伴合作，他欢迎内塔尼亚胡领导的利库德集团在新政府正式成立后再加入。 他还表示，双方将不再举行进一步会晤。 另据新华社援引以色列媒体29日报道，内塔尼亚胡与艾森科特就组建“民族团结政府”举行",
+     "source": "东方财富股票",
+     "zh": "内塔尼亚胡与埃森科特面谈后，“双方将不再举行进一步会晤”"
     },
     {
      "title": "西班牙选举：内政部初步数据显示，截至下午6点，选民投票率为67.7%，而2023年为53.1%",
@@ -2258,44 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX就《华盛顿邮报》报道回应：我们几周前就告知《华盛顿邮报》，他们的报道不实"
     },
     {
-     "title": "SpaceX就《华盛顿邮报》报道回应：我们内部和五角大楼均无证据表明星链被伊朗军方使用",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942539719.html",
-     "pubDate": "Mon, 30 Nov 2026 01:06:26 +0800",
-     "summary": "SpaceX 就《华盛顿邮报》报道回应：我们内部和五角大楼均无证据表明星链被伊朗军方使用。因为此事从未发生。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "SpaceX就《华盛顿邮报》报道回应：我们内部和五角大楼均无证据表明星链被伊朗军方使用"
-    },
-    {
      "title": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook",
      "link": "https://seekingalpha.com/news/4677137-opec-delays-capacity-review-as-oil-quota-dispute-clouds-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 12:01:38 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook"
-    },
-    {
-     "title": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实",
-     "link": "http://finance.eastmoney.com/news/1354,202611303942541950.html",
-     "pubDate": "Mon, 30 Nov 2026 01:00:53 +0800",
-     "summary": "SpaceX 回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实"
-    },
-    {
-     "title": "SpaceX就《华盛顿邮报》报道伊朗在对美军袭击中使用星链一事表示：这篇“报道”纯属虚假",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942539077.html",
-     "pubDate": "Mon, 30 Nov 2026 00:59:56 +0800",
-     "summary": "SpaceX 就《华盛顿邮报》报道伊朗在对美军袭击中使用星链一事表示：这篇“报道”纯属虚假。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "SpaceX就《华盛顿邮报》报道伊朗在对美军袭击中使用星链一事表示：这篇“报道”纯属虚假"
-    },
-    {
-     "title": "睿远基金陈光明 罕见发声",
-     "link": "http://stock.eastmoney.com/news/11215,202611303942535939.html",
-     "pubDate": "Mon, 30 Nov 2026 00:59:00 +0800",
-     "summary": "11月29日，知名投资人、睿远基金创始人陈光明罕见撰文发声，旗帜鲜明地提出“ 配置低估优质中国资产正当时 ”。 坚定看好优质中国资产 陈光明在文章中表示，当前，中国企业的竞争力持续提升，资产价格却处于低位，这在全球主要市场的历史上较为罕见。 “过去近十年，中国经济总量和企业盈利持续增长，市场估值则逐步回落，盈利的增长尚未充分体现在股价中。经过多年消化，估值继续压缩的空间已非常有限。” 展望未来，陈光明认为，盈利增长有望更充分地转化为投资回报；若估值有所修复，回报还将更为可观。因此，从长期视角看，未来五到十年的市场整体回报值得期待。 不仅是市场间的估值比较，A股主要指数当前的盈利收益率更是明显高",
-     "source": "东方财富股票",
-     "zh": "睿远基金陈光明 罕见发声"
     },
     {
      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
@@ -2384,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "近日，多家媒体报道，番茄小说背后的影视主体番茄好故事（北京）影视有限公司（以下简称“番茄好故事”）11月份在海南、四川、浙江新设3家全资影视子公司。 公开信息显示，截至目前，番茄好故事旗下存续区域影视主体共6家，分布于江苏南京、湖北武汉、海南、上海、四川成都、浙江杭州，叠加北京总部，覆盖华北、长三角、华中、西南及海南自贸港，基本完成国内核心影视文创产业带布局。 值得一提的是，番茄好故事与...",
      "source": "经济观察网",
      "zh": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张"
-    },
-    {
-     "title": "AI’s drug discovery boom faces new test: Proving its medicines work",
-     "link": "https://seekingalpha.com/news/4677133-ai-s-drug-discovery-boom-faces-new-test-proving-its-medicines-work?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 09:13:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AI’s drug discovery boom faces new test: Proving its medicines work"
     },
     {
      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",

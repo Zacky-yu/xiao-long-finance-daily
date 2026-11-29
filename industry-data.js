@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 11:16:20",
+ "generated_at": "2026/11/29 11:31:46",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,12 +1738,68 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "谁是窃密者？OpenAI正面硬刚苹果，引爆AI主权暗战",
+     "link": "https://www.tmtpost.com/8221662.html",
+     "pubDate": "Sun, 29 Nov 2026 11:23:18 +0800",
+     "summary": "一个想守住入口，一个想重建入口，看似偶然的法律冲突，本质上是新旧权力碰撞的必然结果。",
+     "source": "钛媒体",
+     "zh": "谁是窃密者？OpenAI正面硬刚苹果，引爆AI主权暗战"
+    },
+    {
+     "title": "刚刚，A社否认“投毒AI研究”：恩…Claude会犯错",
+     "link": "https://www.huxiu.com/article/4909264.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 11:21:27 +0800",
+     "summary": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《刚刚，A社否认「投毒AI研究」：恩…Claude会犯错》 Claude蓄意破坏AI研究？A社回应了。 这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。 并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。 也是投上毒了😭。 面对愈演愈烈的声讨，Anthropic官方连发数帖紧急公关，表示绝对不是故意为之： Claude没有接受过任何破坏工作的训练。 是的，它有时会犯错，其他智能体可能会发现这些错误，",
+     "source": "虎嗅",
+     "zh": "刚刚，A社否认“投毒AI研究”：恩…Claude会犯错"
+    },
+    {
+     "title": "当秒回消息成为一种职场表演",
+     "link": "https://www.tmtpost.com/8221514.html",
+     "pubDate": "Sun, 29 Nov 2026 11:19:42 +0800",
+     "summary": "所有人都在演，但谁是观众？",
+     "source": "钛媒体",
+     "zh": "当秒回消息成为一种职场表演"
+    },
+    {
+     "title": "审稿人匿名的时代结束了，Claude一句话就能找出谁是谁",
+     "link": "https://www.huxiu.com/article/4909263.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 11:19:20 +0800",
+     "summary": "本文来自微信公众号： 量子位 ，作者：关注前沿科技，原文标题：《审稿人匿名的时代结束了！Claude一句话就能找出谁是谁》 匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。 15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名。 注意—— 研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」? 没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。 就这，它还真把人给认出来了？？ 不信邪，研究团队又换了398份来自不同学术会议的私人审稿意见。 结果，Claude又猜对了56%。 好家伙，匿名了，但没完全匿",
+     "source": "虎嗅",
+     "zh": "审稿人匿名的时代结束了，Claude一句话就能找出谁是谁"
+    },
+    {
+     "title": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划",
+     "link": "https://www.ithome.com/1/034/076.htm",
+     "pubDate": "Sun, 29 Nov 2026 03:11:25 GMT",
+     "summary": "IT之家 11 月 29 日消息，2026 开源鸿蒙技术大会昨日在南京举行。据爱玛电动车官方公众号消息，爱玛科技与全球智慧物联网联盟（GIIC）、华为终端，三方联合签署合作备忘录，正式加入“鸿图计划” ，启动开源鸿蒙在爱玛科技产品端的规模化搭载计划 。 ▲ 图源：爱玛电动车官方公众号 据介绍， 双方将围绕开源鸿蒙在两轮车整车智能化方向开展合作探索 。继安博会之后，爱玛黑翼旗舰新品在本次技术大会上再度公开亮相。其中，爱玛黑翼旗舰新品的部分版本， 搭载上海海思 AI 视觉芯片、拥有行业首个 AI 纯视觉辅助驾驶系统、并行业率先搭载 HUAWEI HiCar 互联 。 ▲ 图源：爱玛电动车官方公众号",
+     "source": "IT之家",
+     "zh": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划"
+    },
+    {
      "title": "印度短剧 App 单集完播率 38%，广告变现该先补内容还是先换聚合？",
      "link": "https://www.baijing.cn/question/639039",
      "pubDate": "Sun, 29 Nov 2026 03:10:41 +0000",
      "summary": "印度市场短剧 App 上线 4 个月，日活 6 万左右，团队 9 人，主要靠激励视频和插屏变现。最近一周 eCPM 从 0.9 美元掉到 0.55 美元，单集完播率只有 38%，第 3 集流失明显。已经试过接入两家聚合平台做瀑布流比价，也调整过前贴片位置，但收益没回来。现在卡在内容侧：印地语和泰米尔语剧集各占一半，采购和自制混着来，备货节奏跟不上投放，退货率（用户次日不回访）接近 70%。想先确认判断标准：这种完播和 eCPM 双降的情况，应该优先补内容库存还是先换变现聚合？",
      "source": "白鲸出海",
      "zh": "印度短剧 App 单集完播率 38%，广告变现该先补内容还是先换聚合？"
+    },
+    {
+     "title": "零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务",
+     "link": "https://www.ithome.com/1/034/074.htm",
+     "pubDate": "Sun, 29 Nov 2026 03:00:41 GMT",
+     "summary": "IT之家 11 月 29 日消息，零跑汽车官方微博今日宣布，零跑 D19 整装集结， 将执行神舟二十三返回搜救保障任务 。 据IT之家此前报道，零跑汽车旗下 D 系列首款车型 —— 零跑 D19 在今年 4 月 16 日正式上市并开启交付 ，官方指导价格区间为 21.98-26.98 万元。 作为品牌旗舰级产品，D19 基于 LEAP 4.0 技术架构打造，定位大型 SUV，提供 6 座与 7 座两种空间布局。整车尺寸为 5252/1995/1780mm，轴距达 3110mm，侧面采用纯平侧窗、隐藏式门把手及曲面车身设计，全系标配 21 英寸多规格轮圈。 零跑 D19 提供增程与纯电两种动力形",
+     "source": "IT之家",
+     "zh": "零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务"
+    },
+    {
+     "title": "南极海冰面积四周锐减 50 万平方英里，创历史新低",
+     "link": "https://www.ithome.com/1/034/073.htm",
+     "pubDate": "Sun, 29 Nov 2026 02:58:11 GMT",
+     "summary": "IT之家 11 月 29 日消息，11 月 27 日周五发布的一份报告显示，2026 年 10 月，南极海冰面积减少约 50 万平方英里，创下历史新低。 澳大利亚南极司（AAD）的数据显示，南极海冰在 9 月 11 日达到本年度冬季峰值，面积为 684 万平方英里，这是自 1979 年卫星观测启动以来第三低的冬季峰值。 在之后的四周里，南极海冰面积在 10 月接连刷新单日最低值 ，低于 2023 年 10 月的极端低值。当年糟糕的海冰环境，曾造成数千只帝企鹅幼雏死亡。 澳大利亚南极司海冰科学家罗布 · 马松（Rob Massom）在报告中说：“令人担忧的是，本该是海水结冰、海冰范围持续扩张的时",
+     "source": "IT之家",
+     "zh": "南极海冰面积四周锐减 50 万平方英里，创历史新低"
     },
     {
      "title": "6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源",
@@ -1794,18 +1850,10 @@ window.INDUSTRY_DATA = {
      "zh": "重返中国市场！《愤怒的小鸟：经典归来》上架苹果 App Store，预计 12 月 30 日推出"
     },
     {
-     "title": "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心",
-     "link": "https://www.ithome.com/1/034/069.htm",
-     "pubDate": "Sun, 29 Nov 2026 02:27:12 GMT",
-     "summary": "IT之家 11 月 29 日消息，据法新社报道，当地时间 28 日，谷歌宣布，因未取得符合要求的规划许可，公司按照比利时地方政府的要求 暂停当地一座数据中心的建设工程 。 谷歌发言人向法新社回应称：“我们按照地方政府的要求暂停施工，等待进一步指示。谷歌在比利时经营超过 15 年，始终致力于遵守当地法律。” 当地时间 26 日，比利时有关部门透露，谷歌的数据中心项目位于比利时南部沙勒罗瓦附近一处占地 50 公顷的原矿区。由于谷歌未取得规划许可，当局要求公司停工。 瓦隆大区政府发言人尼古拉 · 耶尔诺此前指出， 谷歌非法建造一座占地 3 公顷的建筑，属于 严重违法行为 。谷歌申请变更规划许可后，这",
-     "source": "IT之家",
-     "zh": "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心"
-    },
-    {
      "title": "Attention Kmart shoppers – music played over the store PA",
      "link": "https://www.attentionshoppers.net/",
      "pubDate": "Sun, 29 Nov 2026 02:24:23 +0000",
-     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 8 # Comments: 2",
+     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 15 # Comments: 2",
      "source": "Hacker News",
      "zh": "Attention Kmart shoppers – music played over the store PA"
     },
@@ -1834,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "TikTok Shop 美国站达人邀约，寄样加佣金单条成本涨到 60 美元正常吗？"
     },
     {
-     "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
-     "link": "https://www.ithome.com/1/034/067.htm",
-     "pubDate": "Sun, 29 Nov 2026 02:19:40 GMT",
-     "summary": "IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。 Anthropic 传播团队成员埃德温 · 阿布斯（Edwin Arbus）表示：“Claude 并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他 AI 智能体也可能识别出这些错误，但这不属于蓄意干扰。” IT之家注意到，相关投诉覆盖了多种使用场景。例如，创业公司创始人彼得罗 · 希拉诺（Pietro Schirano）的领英资料显示他同时承接 Anthropic 的外包项目，他提出：“如果你用 Claude 模型开展 AI 研究",
-     "source": "IT之家",
-     "zh": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰"
-    },
-    {
      "title": "第一批靠AI短剧发财的人，已经被裁员了",
      "link": "https://www.huxiu.com/article/4909254.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 10:16:02 +0800",
@@ -1864,14 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 果壳 ，作者：Margaret，编辑：李小葵 最近的大型悬疑综艺《后会友期》，嘉宾个个都像患上了健忘症。 厉娜一口咬定许飞没给她写过歌，但16年前，许飞不仅当面唱过一首为厉娜量身定制的歌，厉娜当时还在一旁回应：“马上三月份听到的就是厉娜的版本。” 之前在悬崖小屋，张萌提到，马天宇删除她的微信后没有向她本人道歉，反而向她老公表达了歉意。但马天宇完全不记得这件事。 这些对不上账的事情，究竟是综艺效果，还是双方都真心相信自己的记忆？ 是不是更悬疑了？接下来，我们把这份悬疑感转移到你自己身上。 1 《神探狄仁杰》中，狄仁杰经常说的一句话是“元芳你怎么看”，对吗？ 点击空白处查看答",
      "source": "虎嗅",
      "zh": "为什么厉娜记得许飞告密，却不记得许飞给她写过歌？"
-    },
-    {
-     "title": "现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距",
-     "link": "https://www.ithome.com/1/034/066.htm",
-     "pubDate": "Sun, 29 Nov 2026 02:10:07 GMT",
-     "summary": "IT之家 11 月 29 日消息，据韩媒《电子新闻》报道，现代汽车集团副会长张在勋提出，要在 3 年内 尽可能缩小与中国车企的成本差距 。 张在勋 27 日在 2026 广州国际车展上说：“据我们估算，与中国车企的 成本差距在 30% 左右 。未来 3 年内，我们必须尽可能缩小差距。从配置到标准， 不全面改变就无法取胜 ，我们一直抱着这样的决心开展工作。” 在本届广州车展上，现代汽车发布了面向中国市场开发的小型 SUV“艾尼氪水星”概念车。张在勋指出：“要了解中国、借力中国，进而在中国市场赢得竞争，绝非一朝一夕就能做到。我们为此努力了 3 年多。为了赢得消费者的青睐，我们推出了售价在 2,00",
-     "source": "IT之家",
-     "zh": "现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距"
     },
     {
      "title": "爆品+跨界是个伪命题：错不在“跨界”，在入口挂错了名字",
@@ -1906,14 +1938,6 @@ window.INDUSTRY_DATA = {
      "zh": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)"
     },
     {
-     "title": "价值判断：涨停板的投资机会和风险提示（11月27日）｜上市公司观察",
-     "link": "https://www.tmtpost.com/8221720.html",
-     "pubDate": "Sun, 29 Nov 2026 09:59:00 +0800",
-     "summary": "盘面上半导体、通信设备、CPO 与算力领涨，银行、煤炭与家电走弱。本期6只标的分为两端：3只首板折价，收在济安定价40%一线，分别落在通信设备、零售与存储芯片方向；3只连板溢价，克来机电6连板收在定价的2倍一线，利君股份、全筑股份同为4连板，分别落在约1.7倍。",
-     "source": "钛媒体",
-     "zh": "价值判断：涨停板的投资机会和风险提示（11月27日）｜上市公司观察"
-    },
-    {
      "title": "北美站广告只有一个人盯，ACOS 从 28% 涨到 47% 该先砍词还是先调结构？",
      "link": "https://www.baijing.cn/question/639036",
      "pubDate": "Sun, 29 Nov 2026 01:52:41 +0000",
@@ -1922,36 +1946,12 @@ window.INDUSTRY_DATA = {
      "zh": "北美站广告只有一个人盯，ACOS 从 28% 涨到 47% 该先砍词还是先调结构？"
     },
     {
-     "title": "Anthropic上市历险记 ——一场AI资产的公开定价实验",
-     "link": "https://www.tmtpost.com/8221701.html",
-     "pubDate": "Sun, 29 Nov 2026 09:49:03 +0800",
-     "summary": "这是第一家把账本摊在公开市场面前的前沿模型公司。",
-     "source": "钛媒体",
-     "zh": "Anthropic上市历险记 ——一场AI资产的公开定价实验"
-    },
-    {
-     "title": "你需要尽快培养一个自己的招牌技能",
-     "link": "https://www.huxiu.com/article/4909247.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 09:45:53 +0800",
-     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，题图来自：视觉中国 前段时间，有一位读者，在后台给我发了很长一段私信。 他说自己今年三十七岁，在一家不大不小的公司做运营。这些年，他一直是个很靠谱的员工。写文案，做活动，对供应商，偶尔帮老板改改汇报材料也行。按理说，是一个挺&ldquo;全面&rdquo;的职场人了。 但最近公司业务调整，他也出去看了几轮机会，陷入了一种前所未有的慌乱。 面试官问他：&ldquo;你觉得自己最核心的竞争力是什么？&rdquo; 他有点愣住了。他说，那一刻脑子里闪过了很多词，执行力强、配合度高、学习能力不错、什么都能挺快上手。话到嘴边，",
-     "source": "虎嗅",
-     "zh": "你需要尽快培养一个自己的招牌技能"
-    },
-    {
      "title": "肯尼亚 M-Pesa 收款对接卡在验证，备货和退货怎么算？",
      "link": "https://www.baijing.cn/question/639035",
      "pubDate": "Sun, 29 Nov 2026 01:24:28 +0000",
      "summary": "做手机配件，主攻肯尼亚，月出货约 800 单，客单价 25 美元左右。现在用 M-Pesa 的 STK Push 收款，对接了 Daraja 沙箱，但生产环境回调经常延迟 3-5 分钟，导致订单状态和库存对不上，退货率从 4% 涨到 9%。备货是广州仓压 2 个月库存，退货只能退回内罗毕第三方仓，单件处理成本约 3 美元。已经试过轮询查单和人工对账，但量一大就崩。卡在回调可靠性这一步。想问：在肯尼亚做 M-Pesa 收款，回调延迟和退货损耗哪个更该优先压？判断标准是什么？",
      "source": "白鲸出海",
      "zh": "肯尼亚 M-Pesa 收款对接卡在验证，备货和退货怎么算？"
-    },
-    {
-     "title": "差不多的生活，到底差多少？",
-     "link": "https://www.huxiu.com/article/4909251.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 09:22:05 +0800",
-     "summary": "本文来自微信公众号： 超谈ChaoTalks ，作者：超谈ChaoTalks “整体进展还不错。” “客户那边基本没什么意见。” “技术上应该没什么大问题。” “几个细节还需要再确认一下。” “顺利的话，下周应该可以上线。” 是不是听着特别耳熟？ 差不多先生主持了一场会议，差不多女士负责记录会议纪要。半个小时下来，大家对项目的进展都表示满意，至于究竟完成了多少、还有什么风险、下周哪天上线，倒也不必过于较真。 毕竟，下周还有周会。 一百多年前，胡适写下了《差不多先生传》。一百多年过去了，差不多先生不仅没有消失，似乎还掌握了一套颇为成熟的职场沟通技巧。 被省略的上下文 Erin Meyer在《Th",
-     "source": "虎嗅",
-     "zh": "差不多的生活，到底差多少？"
     },
     {
      "title": "北美 SaaS 做 PLG，付费投放 CPA 冲到 180 美元正常吗？",
@@ -1965,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
      "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
      "pubDate": "Sun, 29 Nov 2026 00:57:07 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 39 # Comments: 21",
+     "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 41 # Comments: 23",
      "source": "Hacker News",
      "zh": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter"
     },
@@ -1973,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Lua as a Query Language",
      "link": "https://remy.wang/blog/lua-ql.html",
      "pubDate": "Sun, 29 Nov 2026 00:09:06 +0000",
-     "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 37 # Comments: 9",
+     "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 39 # Comments: 11",
      "source": "Hacker News",
      "zh": "Lua as a Query Language"
     }
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Realme 17 Ultra's specs and image surface",
+     "link": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php",
+     "pubDate": "Sun, 29 Nov 2026 04:09:02 +0100",
+     "summary": "We recently heard about the Realme 17 Ultra, said to launch as the first Ultra smartphone in Realme's number series. It's tipped to have model code RMX5341, come with 12GB RAM and up to 512GB of storage, and have two color options: Ultra Silver and Ultra Red. Now, the same source has shared more det",
+     "source": "GSMArena",
+     "zh": "Realme 17 Ultra's specs and image surface"
+    },
     {
      "title": "5 charging mistakes that could ruin your phone's battery life",
      "link": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
@@ -2216,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "An Apple with a Pixel complex.",
      "source": "Android Authority",
      "zh": "As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro"
-    },
-    {
-     "title": "Deal: the Apple AirPods Pro 3 are 32% off for Amazon Germany's Black Friday week",
-     "link": "https://www.gsmarena.com/deal_the_apple_airpods_pro_3_are_32_off_for_amazon_germanys_black_friday_week-news-75668.php",
-     "pubDate": "Sat, 28 Nov 2026 10:06:03 +0100",
-     "summary": "The Apple AirPods Pro 3 were unveiled about a year ago with double the ANC performance, plus improved sound with a wider soundstage and deeper bass compared to the previous generation. Apple AirPods Pro 3 Battery life is 33% better than the Pro 2 buds to boot, lasting up to 8 hours with ANC enabled.",
-     "source": "GSMArena",
-     "zh": "Deal: the Apple AirPods Pro 3 are 32% off for Amazon Germany's Black Friday week"
     }
    ]
   },
@@ -2234,20 +2234,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "本周国内生猪均价环比上涨6.4% 后续或存承压回调风险",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942439219.html",
-     "pubDate": "Sun, 29 Nov 2026 10:57:17 +0800",
-     "summary": "据农业农村部监测，本周国内生猪价格呈先涨后降走势，周均价环比上涨。中国养猪网数据显示，11月27日生猪（外三元）价格为10元/公斤，较11月20日的9.36元/公斤上涨6.8%； 本周生猪均价为9.86元/公斤，环比上涨6.4% 。 大地 期货 认为，降温、腌腊启动消费边际回暖叠加惜售压栏情绪支撑当前现货表现。但现阶段存在供应后移，且年内 量重 及冻品压力仍在，后续腌腊、春节需求集中增量阶段亦是出栏兑现窗口，猪价或有承压回调风险。 行业亏损累积致现金流持续流出，当前现货低位磨底，产能去化大趋势尚在。 企业月出栏进度略快，出栏均重微降但仍处高位，至一季度理论出栏量偏充足，近端压力尚在。降温后需求",
-     "source": "东方财富股票",
-     "zh": "本周国内生猪均价环比上涨6.4% 后续或存承压回调风险"
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sun, 29 Nov 2026 11:21:50 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "2027见闻历，财经人的桌面必备“神历”"
     },
     {
-     "title": "??“Human省”论文一路过关，问题不只在作者",
-     "link": "http://finance.eastmoney.com/news/11790,202611293942439347.html",
-     "pubDate": "Sun, 29 Nov 2026 10:54:00 +0800",
-     "summary": "将“Hunan省”写成“Human省”，标尺1厘米刻度画出12个小格，邮编“410011”最后一个数字写成了小写字母“l”……一处处低级错误，让一起学术不端浮出水面。 近日，中南大学通报湘雅二 医院 、湘雅 医院 3篇论文存在学术不端行为，第一作者、通讯作者等相关责任人受到严肃处理。 充斥低级错误的论文出炉，固然是部分科研人员学术诚信失守，但普通网友都能发现离谱错漏的论文何以能够堂而皇之地登上行业内国际期刊，还获得多项国家、省级自然科学基金资助？ 一道道审核关口为何未发挥应有的作用？ 通讯作者对论文表述准确、数据真实、图表规范等负有首要把关责任，然而，“肿瘤外形好似虾滑、密度堪比花岗岩”这般违",
-     "source": "东方财富股票",
-     "zh": "??“Human省”论文一路过关，问题不只在作者"
+     "title": "重资产模式拖累业绩 伯镭科技出海换打法",
+     "link": "http://www.eeo.com.cn/2026/1129/1107054.shtml",
+     "pubDate": "Sun, 29 Nov 2026 11:13:49 +0800",
+     "summary": "面向海外市场，伯镭科技放弃重资产模式，通过搭建五方合作，以轻资产模式出海。几家合作伙伴可以分担资金压力，保障车辆交付、矿区运维、补能网络建设，避免在海外市场扩张时带来产能包袱。伯镭科技则对接海外矿主，并提供车辆、智驾系统、集群调度平台。",
+     "source": "经济观察网",
+     "zh": "重资产模式拖累业绩 伯镭科技出海换打法"
+    },
+    {
+     "title": "多项积极因素汇聚 下周A股持续回暖有支撑",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942439587.html",
+     "pubDate": "Sun, 29 Nov 2026 11:01:30 +0800",
+     "summary": "《每日经济新闻》记者获悉，11月27日，国务院总理李强主持召开国务院常务会议，听取推动高质量发展 综合 督查情况汇报，研究持续深化资本市场投融资 综合 改革工作。会议明确指出“ 资本市场事关经济发展大局 ”。 这是继11月6日国常会提出“完善资本市场稳市机制，增强股市内在稳定性”之后，一个月内国务院第二次专题部署资本市场工作。A股市场当天也给出积极市场回应。 三大指数高开高走，截至收盘 上证指数、深证成指、创业板指分别上涨3.73%、7.24%和11.61% ，科创50涨幅达到15.07%； 两市成交约2万亿元，较前一交易日放量超6800亿元 。 在市场人士看来，本次会议的意义不止短期稳预期，",
+     "source": "东方财富资讯",
+     "zh": "多项积极因素汇聚 下周A股持续回暖有支撑"
     },
     {
      "title": "谷歌被勒令停止在比利时建设数据中心",
@@ -2256,38 +2264,6 @@ window.INDUSTRY_DATA = {
      "summary": "中新经纬11月29日电 法新社28日消息，谷歌周六表示，由于比利时地方政府裁定其数据中心缺乏规划许可，该公司已停止在比利时建设数据中心。 谷歌发言人表示，已根据指示暂停施工，并等待进一步的指导。 比利时当局周五表示，他们已告知这家美国科技巨头停止进行施工，因为谷歌没有获得规划许可。 据报道，谷歌曾申请修改其规划许可条款，提议将风冷改成液冷系统，从附近河流抽取水源散热，并将小型数据中心合...",
      "source": "经济观察网",
      "zh": "谷歌被勒令停止在比利时建设数据中心"
-    },
-    {
-     "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
-     "link": "http://finance.eastmoney.com/news/11158,202611293942438995.html",
-     "pubDate": "Sun, 29 Nov 2026 10:50:01 +0800",
-     "summary": "OpenAI正式对 苹果 提起反诉。 当地时间11月27日，OpenAI在 苹果 今年7月提起的商业秘密诉讼中正式提出反诉，指控 苹果 通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。 81页的答辩及反诉文件 已提交至美国加州北区联邦地区法院圣何塞分院。 OpenAI Group PBC、硬件公司io Products及两名前苹果员工共提出 12项反诉主张 ，涉及侵害商业秘密、干预供应商合同、限制员工流动等。反诉方请求法院颁布禁令并判给损害赔偿，具体金额有待在审理中举证。 澎湃新闻此前曾报道，OpenAI在10月14日提交的补充文件中已披露，公",
-     "source": "东方财富股票",
-     "zh": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作"
-    },
-    {
-     "title": "赣江至赣南1000千伏交流输变电工程开工建设，总投资超72亿元",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942439189.html",
-     "pubDate": "Sun, 29 Nov 2026 10:47:55 +0800",
-     "summary": "江西新型电网建设重点项目—— 赣江至赣南1000千伏交流输变电工程 11月28日开工建设。作为“十五五”时期华中区域首个核准并开工的 特高压 交流线路工程，该工程是华中 特高压 交流“日”字形环网向南延伸的重要一纵，也是“目”字形环网升级的首个落地项目。工程项目核准总投资 72.18亿元 ，计划2028年底建成投运。 工程投运后，江西电网向赣州地区最大输电能力将 由现在的320万千瓦提升至650万千瓦 ，供电能力实现翻倍，有效支撑腾格里直流 电力 入赣消纳，拓宽赣南本地风电、光伏 电力 北送通道，进一步完善华中区域 特高压 交流网架，提升区域内省间 电力 互济能力。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "赣江至赣南1000千伏交流输变电工程开工建设，总投资超72亿元"
-    },
-    {
-     "title": "人民日报头版推出重点报道：“合作是深圳的力量之源”",
-     "link": "http://finance.eastmoney.com/news/1348,202611293942439442.html",
-     "pubDate": "Sun, 29 Nov 2026 10:47:06 +0800",
-     "summary": "“促进亚太共同繁荣，要搭建开放合作桥梁”“要拓展互利共赢路径”“以合作谋共享之福”“促进人文交流和民众相知相亲”……深圳APEC会议期间， 习近平 主席多次强调合作共赢。 “来了就是深圳人。”这座城市以宽广胸怀接纳四面八方的奋斗者，汇聚来自100多个国家和地区的国际化人才，成为中国同各方合作共赢的热土。 合作，是深圳拥抱世界的方式。深港协同、湾区融合、亚太合作……深圳的“鹏友圈”不断壮大。 行走在深圳，开放合作气息扑面而来。工厂车间里，创新成果落地转化，融入全球产业链；实验室里，中外科学家并肩攻关；商铺前，多语种终端一扫即付…… “合作是深圳的力量之源。”深圳这座高水平对外开放的城市，正以合作",
-     "source": "东方财富股票",
-     "zh": "人民日报头版推出重点报道：“合作是深圳的力量之源”"
-    },
-    {
-     "title": "马斯克：谷歌有意从SpaceX租用更多算力",
-     "link": "http://finance.eastmoney.com/news/1416,202611293942438884.html",
-     "pubDate": "Sun, 29 Nov 2026 10:45:40 +0800",
-     "summary": "据央视财经报道，马斯克周六在X平台发文表示， 谷歌已表达意向，计划从 SpaceX 租用更多算力资源 ，支撑Gemini大模型研发。X平台用户X Freeze发文推测，谷歌后续从 SpaceX 租用的算力规模或将超过 Anthropic 。马斯克回复该帖称：“不确定谁会租得更多，但谷歌已表示有兴趣从我们这里租用更多算力。” 据 SpaceX 此前披露的监管文件，SpaceX与谷歌、 Anthropic 签署的算力协议 总价值超700亿美元 。谷歌协议周期从今年10月至2029年6月，每月支付9.2亿美元，租用约11万块 英伟达 GPU以及CPU、内存等配套组件；市场测算显示， Anthropi",
-     "source": "东方财富股票",
-     "zh": "马斯克：谷歌有意从SpaceX租用更多算力"
     },
     {
      "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
@@ -2378,14 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "增量资金来了！A股重要调整明起实施"
     },
     {
-     "title": "月内股价翻倍后回落 华东重机回应：芯片设计及解决方案业务中期亏损203万元",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942428980.html",
-     "pubDate": "Sun, 29 Nov 2026 09:01:03 +0800",
-     "summary": "11月27日晚间， 华东重机 （002685）发布股价异动公告称，公司股票连续两个交易日（2026年11月26日、2026年11月27日）收盘价格跌幅偏离值累计超过20%，根据有关规定，属于股票交易异常波动的情况。公司芯片设计及解决方案业务整体规模较小，2026年上半年该业务营收占比约2.32%。 针对公司股票异常波动，公司董事会进行了核查，并通过问询方式对控股股东及实际控制人就相关事项进行了核实，公司已披露的经营情况及内外部经营环境未发生重大变化；公司、控股股东和实际控制人不存在关于公司的应披露而未披露的重大事项。 公司主营业务聚焦集装箱装卸设备业务，芯片设计及解决方案业务尚处于培育阶段，未",
-     "source": "东方财富资讯",
-     "zh": "月内股价翻倍后回落 华东重机回应：芯片设计及解决方案业务中期亏损203万元"
-    },
-    {
      "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
      "link": "https://wallstreetcn.com/articles/3786921",
      "pubDate": "Sun, 29 Nov 2026 09:00:03 +0800",
@@ -2472,6 +2440,38 @@ window.INDUSTRY_DATA = {
      "summary": "“Retirement is a financial status, not an age.”",
      "source": "MarketWatch",
      "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
+    },
+    {
+     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
+     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
+    },
+    {
+     "title": "Real estate stocks jump amid broader market optimism",
+     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Real estate stocks jump amid broader market optimism"
+    },
+    {
+     "title": "The Russian billionaire with a secret stake in Tether",
+     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
+     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+     "source": "Financial Times",
+     "zh": "The Russian billionaire with a secret stake in Tether"
+    },
+    {
+     "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
+     "link": "https://seekingalpha.com/news/4677103-insider-trades-palantir-walmart-home-depot-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 11:03:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Insider Trades: Palantir, Walmart, Home Depot among notable names"
     }
    ]
   },

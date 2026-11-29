@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 10:51:53",
+ "generated_at": "2026/11/29 11:08:14",
  "recent_days": 7,
  "industries": [
   {
@@ -330,6 +330,22 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
+     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
+     "source": "Electronics Weekly",
+     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
+    },
+    {
+     "title": "Struggling Celerons",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
+     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Struggling Celerons"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -352,6 +368,38 @@ window.INDUSTRY_DATA = {
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
+    },
+    {
+     "title": "Kontron KBox industrial computer platform targets robotics and AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
+     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
+    },
+    {
+     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
+     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
+     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
+     "source": "Electronics Weekly",
+     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
+    },
+    {
+     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
+     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
+    },
+    {
+     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
+     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
+     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
-    },
-    {
-     "title": "AI Can Read The Code, But Can It Understand The Chip?",
-     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
-     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
-    },
-    {
-     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
-     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
-     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
-     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1938,22 +1946,6 @@ window.INDUSTRY_DATA = {
      "zh": "北美 SaaS 做 PLG，付费投放 CPA 冲到 180 美元正常吗？"
     },
     {
-     "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-     "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
-     "pubDate": "Sun, 29 Nov 2026 00:57:07 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797 Comments URL: https://news.ycombinator.com/item?id=50683882 Points: 34 # Comments: 10",
-     "source": "Hacker News",
-     "zh": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter"
-    },
-    {
-     "title": "Lua as a Query Language",
-     "link": "https://remy.wang/blog/lua-ql.html",
-     "pubDate": "Sun, 29 Nov 2026 00:09:06 +0000",
-     "summary": "Article URL: https://remy.wang/blog/lua-ql.html Comments URL: https://news.ycombinator.com/item?id=50683565 Points: 27 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "Lua as a Query Language"
-    },
-    {
      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
      "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
      "pubDate": "Sat, 28 Nov 2026 23:47:11 +0000",
@@ -1962,12 +1954,28 @@ window.INDUSTRY_DATA = {
      "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
     },
     {
-     "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-     "link": "https://github.com/Zabaca/peat",
-     "pubDate": "Sat, 28 Nov 2026 22:39:20 +0000",
-     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 42 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
+     "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
+     "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 22:33:42 +0000",
+     "summary": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
+     "source": "WIRED",
+     "zh": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off"
+    },
+    {
+     "title": "Iran reportedly used Starlink in military operations against U.S.",
+     "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+     "pubDate": "Sat, 28 Nov 2026 22:28:01 +0000",
+     "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+     "source": "TechCrunch",
+     "zh": "Iran reportedly used Starlink in military operations against U.S."
+    },
+    {
+     "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
+     "link": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+     "pubDate": "Sat, 28 Nov 2026 21:30:00 +0000",
+     "summary": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes.",
+     "source": "WIRED",
+     "zh": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com"
     }
    ]
   },
@@ -2226,6 +2234,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "谷歌被勒令停止在比利时建设数据中心",
+     "link": "http://www.eeo.com.cn/2026/1129/1107034.shtml",
+     "pubDate": "Sun, 29 Nov 2026 10:52:11 +0800",
+     "summary": "中新经纬11月29日电 法新社28日消息，谷歌周六表示，由于比利时地方政府裁定其数据中心缺乏规划许可，该公司已停止在比利时建设数据中心。 谷歌发言人表示，已根据指示暂停施工，并等待进一步的指导。 比利时当局周五表示，他们已告知这家美国科技巨头停止进行施工，因为谷歌没有获得规划许可。 据报道，谷歌曾申请修改其规划许可条款，提议将风冷改成液冷系统，从附近河流抽取水源散热，并将小型数据中心合...",
+     "source": "经济观察网",
+     "zh": "谷歌被勒令停止在比利时建设数据中心"
+    },
+    {
      "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
      "link": "https://wallstreetcn.com/articles/3786925",
      "pubDate": "Sun, 29 Nov 2026 10:31:20 +0800",
@@ -2240,6 +2256,14 @@ window.INDUSTRY_DATA = {
      "summary": "上证报中国证券网讯（记者 罗茂林）11月27日，游戏科学创始人、CEO冯骥开通了个人微信公众号，并发布首篇文章《后AI时代最重要的问题》。文中他直言，此轮AI崛起的真正意义，在于令“智力在历史上第一次脱离肉身，从劳动要素变成了资本要素”。值得一提的是，作为国内知名游戏制作人，此次他也分享了自己对文化产业未来发展的观点。他以近期上线即爆火全球的游戏《GTA6》为例，坦言自己感受到了空前的“撕裂与两极分化”：一边是经...",
      "source": "经济观察网",
      "zh": "AI时代文娱走向两极分化？冯骥这样说！"
+    },
+    {
+     "title": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野",
+     "link": "http://finance.eastmoney.com/news/1350,202611293942434956.html",
+     "pubDate": "Sun, 29 Nov 2026 10:17:17 +0800",
+     "summary": "不到半个月，广东接连印发两份重要文件。 11月17日，广东省人民政府印发《数字广东建设\"十五五\"规划》（以下简称《数字规划》）；11月26日，省政务服务和数据管理局、省发展改革委联合印发《广东省算力发展\"十五五\"规划》（以下简称《算力规划》）。 记者注意到，两份文件一份定调全省数字化建设，一份专项部署算力产业，前者将\"词元（Token）交易\"写入省级规划文件，后者给出了智算规模从1000EFlops（FP16）到4000EFlops（FP16）的具体目标。 人工智能 分析师李云对记者表示，广东在半个月内连续部署数字建设与算力发展，一份着眼全局，一份聚焦基础设施，释放出较为明确的政策信号。规模目",
+     "source": "东方财富资讯",
+     "zh": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野"
     },
     {
      "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？",
@@ -2266,12 +2290,52 @@ window.INDUSTRY_DATA = {
      "zh": "市场频频过山车 韩国散户惊魂"
     },
     {
+     "title": "美国近两年规模最大银行破产案曝出！FDIC宣布关闭联合忠诚银行",
+     "link": "http://bank.eastmoney.com/news/1174,202611293942430260.html",
+     "pubDate": "Sun, 29 Nov 2026 09:20:52 +0800",
+     "summary": "美国联邦监管机构于当地时间周五（11月27日）晚间关闭了总部位于印第安纳州的联合忠诚 银行 （United Fidelity），这是自2024年4月以来 美国最大的 银行 倒闭事件 。 联邦存款保险公司（FDIC）宣布，第一公民 银行 （First Citizens）已同意接管联合忠诚银行全部的存款和资产。 不安全状态 对于这起最新的银行倒闭事件，FDIC官员表示，存有联合忠诚银行存款的客户将“保留所有资金”以及存款保险保障，现在这些客户已成为第一公民银行的客户。 官方还强调，周五晚间及整个周末期间，联合忠诚银行的储户仍可提取资金，包括通过支票、ATM取款以及使用借记卡等方式。 美国货币监理署",
+     "source": "东方财富资讯",
+     "zh": "美国近两年规模最大银行破产案曝出！FDIC宣布关闭联合忠诚银行"
+    },
+    {
      "title": "China’s green energy trading revolution",
      "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
      "pubDate": "Sun, 29 Nov 2026 01:16:40 GMT",
      "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
      "source": "Financial Times",
      "zh": "China’s green energy trading revolution"
+    },
+    {
+     "title": "新一代通信网怎么建 专家详解",
+     "link": "http://finance.eastmoney.com/news/1355,202611293942429396.html",
+     "pubDate": "Sun, 29 Nov 2026 09:09:06 +0800",
+     "summary": "到2030年，建成覆盖完善、性能领先的新一代 通信 网；适时开展6G网络建设，5G-A、万兆光网实现重点区域部署应用；低轨 卫星互联网 系统基本建成； 工业互联网 、车联网等融合网络实现规模化发展……经国务院同意，工业和信息化部等三部门日前印发 《新一代 通信 网建设实施方案》 ，明确路线图。 新一代 通信 网是以5G-A/6G、万兆光网、 卫星互联网 等为核心支撑，以 高速泛在、天地一体、云网融合、智能敏捷、绿色低碳、安全可控 为关键特征的智能化 综合 性数字信息基础设施。 相比传统通信网，新一代通信网主要“新”在哪？工业和信息化部信息通信发展司有关负责人将其概括为四个方面—— 一是新的连接",
+     "source": "东方财富资讯",
+     "zh": "新一代通信网怎么建 专家详解"
+    },
+    {
+     "title": "115台首发新车创新高 这届广州车展看点换了！蔚小理零“无首发” 自主合资“忙推新”",
+     "link": "http://stock.eastmoney.com/news/11219,202611293942428896.html",
+     "pubDate": "Sun, 29 Nov 2026 09:03:11 +0800",
+     "summary": "11月底的广州琶洲，再度进入车展时刻。 11月27日，2026年广州车展正式开幕。 作为今年国内 汽车 市场的年度收官A级车展，本届广州车展共有 115台首发新车 亮相，较上届增加22台； 新能源 展车达到 707台 ，占全部1106台展车的 63.9% 。 新车数量增加的背后，却是持续承压的 汽车 市场。乘联分会数据显示，今年1至10月，全国 乘用车 市场累计零售1497.8万辆， 同比下降22.3% 。在年末销量冲刺阶段，车企之间的市场争夺依然激烈。 值得注意的是，今年广州车展的新车发布阵容出现明显变化。曾经频频抢占车展舞台的头部造车新势力，集体放缓了新品发布节奏；传统自主品牌与合资品牌则",
+     "source": "东方财富资讯",
+     "zh": "115台首发新车创新高 这届广州车展看点换了！蔚小理零“无首发” 自主合资“忙推新”"
+    },
+    {
+     "title": "增量资金来了！A股重要调整明起实施",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942428740.html",
+     "pubDate": "Sun, 29 Nov 2026 09:01:24 +0800",
+     "summary": "此次调整，理论上可带来增量资金 近4000亿元 。 11月22日，经中国证监会批准，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例 由100%调低至80% ，相关规则调整自2026年11月30日起施行。 降低新增资金开仓成本，盘活融资合约存量资金，此次降低融资保证金比例理论上可带来增量资金 近4000亿元 。 今年1月，沪深北交易所根据当时的市场形势，将融资保证金比例由80%调高至100%，对于缓解杠杆风险顺周期累积、促进投资者理性交易起到了积极作用。 近期，融资交易活跃度明显下降，整体杠杆水平不高，根据法定的逆周期调节安排，适当降低融资保证金比例，有助于适度提高",
+     "source": "东方财富资讯",
+     "zh": "增量资金来了！A股重要调整明起实施"
+    },
+    {
+     "title": "月内股价翻倍后回落 华东重机回应：芯片设计及解决方案业务中期亏损203万元",
+     "link": "http://stock.eastmoney.com/news/11215,202611293942428980.html",
+     "pubDate": "Sun, 29 Nov 2026 09:01:03 +0800",
+     "summary": "11月27日晚间， 华东重机 （002685）发布股价异动公告称，公司股票连续两个交易日（2026年11月26日、2026年11月27日）收盘价格跌幅偏离值累计超过20%，根据有关规定，属于股票交易异常波动的情况。公司芯片设计及解决方案业务整体规模较小，2026年上半年该业务营收占比约2.32%。 针对公司股票异常波动，公司董事会进行了核查，并通过问询方式对控股股东及实际控制人就相关事项进行了核实，公司已披露的经营情况及内外部经营环境未发生重大变化；公司、控股股东和实际控制人不存在关于公司的应披露而未披露的重大事项。 公司主营业务聚焦集装箱装卸设备业务，芯片设计及解决方案业务尚处于培育阶段，未",
+     "source": "东方财富资讯",
+     "zh": "月内股价翻倍后回落 华东重机回应：芯片设计及解决方案业务中期亏损203万元"
     },
     {
      "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
@@ -2408,62 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "“My wife stopped working outside the home in 1970.”",
      "source": "MarketWatch",
      "zh": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
-    },
-    {
-     "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-     "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-     "pubDate": "Sat, 28 Nov 2026 14:34:51 GMT",
-     "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-     "source": "CNBC",
-     "zh": "The Iran war could shatter rising expectations of surplus oil supply in coming months"
-    },
-    {
-     "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-     "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-     "pubDate": "Sat, 28 Nov 2026 14:06:43 GMT",
-     "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-     "source": "CNBC",
-     "zh": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls"
-    },
-    {
-     "title": "AI data center boom strains construction labor across the U.S.",
-     "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-     "pubDate": "Sat, 28 Nov 2026 14:00:01 GMT",
-     "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-     "source": "CNBC",
-     "zh": "AI data center boom strains construction labor across the U.S."
-    },
-    {
-     "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-     "link": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-     "pubDate": "Sat, 28 Nov 2026 13:00:02 GMT",
-     "summary": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
-     "source": "CNBC",
-     "zh": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment"
-    },
-    {
-     "title": "广汽传祺给油混加大电池，明年连推三款新车",
-     "link": "https://wallstreetcn.com/articles/3786918",
-     "pubDate": "Sat, 28 Nov 2026 19:58:20 +0800",
-     "summary": "不插电混动的产品竞争，开始延伸到停车后的用电体验。 11月27日，广汽传祺在广州车展发布星源超级双擎技术，计划2027年推出三款搭载5.4kWh电池的HEV+车型，并推出两款新能源车型。 其中，HEV+仍采用无需外接充电的混动路线。传祺希望通过增加电池容量和供电能力，让这类产品在节油之外，承担更多座舱及驻车用电需求。 按照公司公布的方案，新系统可在不启动发动机的情况下支持空调运行2至3小时，并支持离车后的哨兵模式、后台OTA及2.2kW对外放电。电池的作用由行驶中的动力辅助，进一步扩展至停车后的持续供电。 这也是此次技术更新与传统油混卖点的主要区别。 传统HEV主要通过发动机与电机配合、制动能",
-     "source": "华尔街见闻",
-     "zh": "广汽传祺给油混加大电池，明年连推三款新车"
-    },
-    {
-     "title": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票",
-     "link": "https://wallstreetcn.com/articles/3786916",
-     "pubDate": "Sat, 28 Nov 2026 19:53:08 +0800",
-     "summary": "全球规模最大的主权财富基金再度向马斯克的薪酬方案亮出红牌。 据彭博报道，挪威主权财富基金Norges Bank Investment Management（NBIM）周六披露投票意向， 宣布将在特斯拉12月3日召开的年度股东大会上，对马斯克2025年薪酬方案投下反对票。这已是该基金连续第二年就薪酬问题与马斯克正面交锋。该基金管理资产规模达2.2万亿美元。 NBIM在声明中表示， 投票反对的核心理由在于薪酬透明度不足，并指出\"董事会应确保所有福利具有明确的商业合理性\"。 此次表决属于不具约束力的\"薪酬咨询投票\"，针对的是马斯克2025年薪酬方案——该方案被广泛描述为史上规模最大的企业高管薪酬包，",
-     "source": "华尔街见闻",
-     "zh": "对马斯克万亿美元薪酬“说不”，全球最大主权财富基金连续两年投下反对票"
-    },
-    {
-     "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-     "link": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 05:00:41 GMT",
-     "summary": "At least six vessels have been victims of ‘double tapping’ in the past two months",
-     "source": "Financial Times",
-     "zh": "Iran hitting same ships twice to deter traffic from Strait of Hormuz"
     }
    ]
   },

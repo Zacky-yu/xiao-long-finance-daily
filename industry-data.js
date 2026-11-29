@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 18:11:56",
+ "generated_at": "2026/11/29 18:31:53",
  "recent_days": 7,
  "industries": [
   {
@@ -330,6 +330,22 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
+     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
+     "source": "Electronics Weekly",
+     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
+    },
+    {
+     "title": "Struggling Celerons",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
+     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Struggling Celerons"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -352,6 +368,38 @@ window.INDUSTRY_DATA = {
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
+    },
+    {
+     "title": "Kontron KBox industrial computer platform targets robotics and AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
+     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
+    },
+    {
+     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
+     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
+     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
+     "source": "Electronics Weekly",
+     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
+    },
+    {
+     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
+     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
+    },
+    {
+     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
+     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
+     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
-    },
-    {
-     "title": "AI Can Read The Code, But Can It Understand The Chip?",
-     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
-     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
-    },
-    {
-     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
-     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
-     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
-     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1730,20 +1738,36 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "The 6 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+     "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
+     "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
+     "pubDate": "Sun, 29 Nov 2026 10:25:05 +0000",
+     "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
+     "source": "WIRED",
+     "zh": "The Best Black Friday MacBook Deals Take Up to $300 Off"
+    },
+    {
+     "title": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
+     "link": "https://www.ithome.com/1/034/195.htm",
+     "pubDate": "Sun, 29 Nov 2026 10:21:25 GMT",
+     "summary": "IT之家 11 月 29 日消息，据科技媒体 Wccftech 今天报道，随着台积电因芯片订单激增不堪重负，三星正成为亚马逊和谷歌下一代 ARM 服务器 CPU 的潜在供应商。 据报道，三星、谷歌都在为自家服务器定制处理器寻求供应链多元化。三星希望凭借自家的 2nm 工艺，争取 Graviton 6 和 Axion 3 两款芯片的代工订单。这两款处理器预计将在 2027 年下半年推出，三星正在加快 2nm 工艺的优化工作，尤其是针对高性能计算（IT之家注：HPC）负载进行调整。 从大规模量产时间来看，亚马逊和谷歌很可能会暂时依靠台积电完成首批订单。与现有的 Graviton 5 相比，Grav",
+     "source": "IT之家",
+     "zh": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单"
+    },
+    {
+     "title": "吉利星越 L PLUS 官宣 12 月 6 日上市，预售 15.77 万元起",
+     "link": "https://www.ithome.com/1/034/194.htm",
+     "pubDate": "Sun, 29 Nov 2026 10:17:21 GMT",
+     "summary": "IT之家 11 月 29 日消息，吉利汽车今日宣布，星越 L PLUS 将于 12 月 6 日在西安正式上市。 据IT之家此前报道，11 月 12 日， 星越 L PLUS 开启预售 ，共推出 5 款车型，预售价区间 16.77-20.97 万元，预售先享价 15.77-19.97 万元。 星越 L PLUS 的车身长度达到 4955mm， 轴距增至 2900mm ，整体规格相比现款星越 L 有明显提升。 智能化配置上，新车按车型梯度有所区分。次顶配揽晖至尊版与顶配大师典藏版搭载激光雷达，配备英伟达 Orin-Y 辅助驾驶芯片， 采用千里浩瀚 H5 高阶辅助驾驶方案 ，可实现城市领航辅助（CN",
+     "source": "IT之家",
+     "zh": "吉利星越 L PLUS 官宣 12 月 6 日上市，预售 15.77 万元起"
+    },
+    {
+     "title": "The 7 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
      "link": "https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/",
      "pubDate": "Sun, 29 Nov 2026 10:04:17 +0000",
      "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
      "source": "WIRED",
-     "zh": "The 6 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off"
-    },
-    {
-     "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
-     "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
-     "pubDate": "Sun, 29 Nov 2026 10:00:00 +0000",
-     "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
-     "source": "WIRED",
-     "zh": "The Best Black Friday MacBook Deals Take Up to $300 Off"
+     "zh": "The 7 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off"
     },
     {
      "title": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)",
@@ -1818,28 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "Claude 戒掉了99% 的破折号，人类却开始染上“AI 味”"
     },
     {
-     "title": "广汽埃安 Ray 7 开启首批车主交付：搭载华为 DriveONE 多合一电驱，限时价 11.47 万元起",
-     "link": "https://www.ithome.com/1/034/174.htm",
-     "pubDate": "Sun, 29 Nov 2026 09:43:02 GMT",
-     "summary": "IT之家 11 月 29 日消息，广汽埃安今日宣布，开启 Ray7 首批车主交付。 据IT之家此前报道，11 月 12 日， 广汽埃安 Ray 7 上市 ，定价 12.38 万元起，上市限时价 11.47 万元起： 车型版本 原价 上市限时价 530 后驱驾趣版 12.38 万元 11.47 万元 530 后驱激光版 13.38 万元 12.47 万元 702 后驱驾趣宁德版 13.38 万元 12.47 万元 702 后驱激光宁德版 14.38 万元 13.47 万元 702 后驱 EMB 激光宁德版 15.38 万元 14.47 万元 新车长宽高为 4960×1900×1455mm，轴距 ",
-     "source": "IT之家",
-     "zh": "广汽埃安 Ray 7 开启首批车主交付：搭载华为 DriveONE 多合一电驱，限时价 11.47 万元起"
-    },
-    {
      "title": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？",
      "link": "https://www.baijing.cn/question/639055",
      "pubDate": "Sun, 29 Nov 2026 09:39:18 +0000",
      "summary": "我们做南非独立站，主卖手机配件，团队6人，月投放预算约1.2万美元，Google和Meta都跑，最近CPA从90兰特涨到180兰特，转化率从2.1%掉到1.3%。排查下来发现约翰内斯堡和开普敦以外订单的签收时长普遍要9-12天，客户在结账页看到预计送达就直接跳出。已经试过换本地仓和改运费门槛，但本地仓只覆盖豪登省，其他区域还是慢。现在卡在是继续加预算压CPA，还是先砍掉偏远地区投放保时效口碑，这个取舍的判断标准是什么？",
      "source": "白鲸出海",
      "zh": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？"
-    },
-    {
-     "title": "奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，搭载 1000V 平台",
-     "link": "https://www.ithome.com/1/034/173.htm",
-     "pubDate": "Sun, 29 Nov 2026 09:26:14 GMT",
-     "summary": "IT之家 11 月 29 日消息，11 月 27 日，奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，与星途 ES7 组成性能豪华双子星。 据介绍， 星途 ES7 GT 定位跨界猎装轿跑 ，聚焦生活场景的拓展，以 Crossover 猎装姿态平衡运动操控与空间实用性，“荧光秘境”主题座舱可适配通勤、露营、长途旅行等多元场景，让用户不用在性能与生活之间做取舍。 星途 ES7 定位性能轿跑，搭载高阶底盘与高性能动力，集中展现星途轿车的技术高度。两款车型共享家族设计基因，又通过差异化定位覆盖不同圈层用户，让性能豪华跳出小众标签，覆盖更广泛的出行需求。 官方披露，星途 ES7 GT 拥有 1700k",
-     "source": "IT之家",
-     "zh": "奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，搭载 1000V 平台"
     },
     {
      "title": "ATT 弹窗后买量归因掉了一半，北美 6 人小团队该怎么排投放节奏？",
@@ -1888,6 +1896,22 @@ window.INDUSTRY_DATA = {
      "summary": "做独立站家居品类，欧洲市场起量中，月GMV大概30万欧，团队8人。上个月接了本地支付方式后，支付成功率从61%提到74%，但回款周期从T+2变成T+7，同时海外仓发货到德国、法国平均时效5-8天，比之前直发慢了2天。现在现金流压了将近40万人民币在途，试过和支付服务商谈缩短结算周期、也试过调整物流分仓，都没明显改善。卡在既要保支付成功率又要控回款周期这一步，想问问大家判断该优先保转化还是保现金流，依据是什么？",
      "source": "白鲸出海",
      "zh": "欧洲本地支付回款周期拖到T+7，物流时效和现金流怎么平衡？"
+    },
+    {
+     "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+     "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+     "pubDate": "Sun, 29 Nov 2026 08:41:43 +0000",
+     "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 17 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail"
+    },
+    {
+     "title": "Get a Cable Modem Go to Jail",
+     "link": "http://telecom.csail.mit.edu/judy-sammel.html",
+     "pubDate": "Sun, 29 Nov 2026 08:37:49 +0000",
+     "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 3 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Get a Cable Modem Go to Jail"
     },
     {
      "title": "苹果ATT后美区买量素材回收期拉长，素材迭代节奏该怎么重排？",
@@ -1949,25 +1973,9 @@ window.INDUSTRY_DATA = {
      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
      "link": "https://arxiv.org/abs/2609.37693",
      "pubDate": "Sun, 29 Nov 2026 06:58:25 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 60 # Comments: 17",
+     "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 63 # Comments: 21",
      "source": "Hacker News",
      "zh": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
-    },
-    {
-     "title": "当车企疯狂造大车，零跑却在小车上寻找增量",
-     "link": "https://www.tmtpost.com/8221679.html",
-     "pubDate": "Sun, 29 Nov 2026 14:54:40 +0800",
-     "summary": "从家庭用车到个性化消费，零跑试图通过Lafa5打开精品车市场。",
-     "source": "钛媒体",
-     "zh": "当车企疯狂造大车，零跑却在小车上寻找增量"
-    },
-    {
-     "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
-     "link": "https://www.techmeme.com/261129/p6#a261129p6",
-     "pubDate": "Sun, 29 Nov 2026 01:35:00 -0500",
-     "summary": "Financial Times : Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices &nbsp; &mdash;&nbsp; Investors seek assurance that firms will adapt to the technology with new billing practices&nbsp; &mda",
-     "source": "Techmeme",
-     "zh": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)"
     }
    ]
   },
@@ -2226,14 +2234,6 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "12月新规，一起来看",
-     "link": "http://www.eeo.com.cn/2026/1129/1107615.shtml",
-     "pubDate": "Sun, 29 Nov 2026 17:52:12 +0800",
-     "summary": "12月起，一批新规将施行，涉及食品安全、交通出行等多个领域，一起来看！ 记者：齐琪 海报制作：齐琪 新华社国内部出品 编辑...",
-     "source": "经济观察网",
-     "zh": "12月新规，一起来看"
-    },
-    {
      "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
      "pubDate": "Sun, 29 Nov 2026 09:49:53 GMT",
@@ -2242,12 +2242,20 @@ window.INDUSTRY_DATA = {
      "zh": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington"
     },
     {
-     "title": "聚焦智能体生态下知识产权协同治理 第四届“数字经济发展与知识产权民主湖论坛”举行",
-     "link": "http://www.eeo.com.cn/2026/1129/1107569.shtml",
-     "pubDate": "Sun, 29 Nov 2026 17:13:12 +0800",
-     "summary": "会议现场。第1...",
-     "source": "经济观察网",
-     "zh": "聚焦智能体生态下知识产权协同治理 第四届“数字经济发展与知识产权民主湖论坛”举行"
+     "title": "十大机构论市：大级别的反弹行情正在酝酿 市场风险偏好恢复",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942490060.html",
+     "pubDate": "Sun, 29 Nov 2026 17:33:05 +0800",
+     "summary": "本周沪指上涨2.06%，深证成指上涨5.44%，创业板指上涨10.48%。下周A股将如何运行？我们汇总了各大机构的最新投资策略，供投资者参考。 方正策略：大级别的反弹行情正在酝酿 本周市场触底反弹，周五中午国常会关于资本市场部署极大提振市场情绪，我们认为，大级别的反弹行情正在酝酿，跨年行情有望提前演绎。配置策略建议：超跌反弹开启，重点关注三方面配置机会，一是科技成长的超跌反弹，AI硬件筹码拥挤缓解，美股科技企稳预期增强，同时关注具备产业催化的 机器人 、 新能源 、 军工 、 AI应用 和医药；二是重视内需与顺周期板块的中期配置价值，包括地产基建链以及部分消费品，红利风格扩散至消费龙头；三是对",
+     "source": "东方财富资讯",
+     "zh": "十大机构论市：大级别的反弹行情正在酝酿 市场风险偏好恢复"
+    },
+    {
+     "title": "多国联军发动反击！这国宣布：派兵！",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942485012.html",
+     "pubDate": "Sun, 29 Nov 2026 17:05:40 +0800",
+     "summary": "中东局势传来多则消息！ 当地时间11月28日晚，沙特主导的多国联军发言人马利基表示，联军当晚对也门胡塞武装实施军事反击，摧毁了为其军事行动提供支持的多处重要目标。 马利基称，胡塞武装利用这些目标为其发射弹道导弹、出动 无人机 提供支持，袭击也门和沙特境内的平民及民用设施，并威胁红海南部和曼德海峡的航行自由。胡塞武装对此暂无回应。 据CCTV国际时讯，也门胡塞武装发言人叶海亚·萨雷亚当地时间11月28日晚发表声明称，该组织在过去48小时内对沙特境内目标发动5次军事打击。袭击目标包括利雅得的哈立德国王国际 机场 ，艾卜哈和海米斯穆谢特地区的两处雷达设施，吉赞炼油厂等。沙特阿拉伯主导的多国联军发言人",
+     "source": "东方财富资讯",
+     "zh": "多国联军发动反击！这国宣布：派兵！"
     },
     {
      "title": "通胀压力快速消退，分析警告：美联储12月若加息，就是把顽固伪装成信誉！",
@@ -2258,28 +2266,36 @@ window.INDUSTRY_DATA = {
      "zh": "通胀压力快速消退，分析警告：美联储12月若加息，就是把顽固伪装成信誉！"
     },
     {
-     "title": "“广货行天下”冬季行动启幕，21个地市特色年货齐亮相",
-     "link": "http://www.eeo.com.cn/2026/1129/1107488.shtml",
-     "pubDate": "Sun, 29 Nov 2026 16:26:12 +0800",
-     "summary": "“广货行天下”冬季行动启幕，21个地市特色年货齐亮相 。",
-     "source": "经济观察网",
-     "zh": "“广货行天下”冬季行动启幕，21个地市特色年货齐亮相"
+     "title": "泽连斯基：乌克兰愿意沿当前战线停火、启动外交谈判",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942469575.html",
+     "pubDate": "Sun, 29 Nov 2026 15:54:58 +0800",
+     "summary": "当地时间29日，乌克兰总统泽连斯基表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。 泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。 （文章来源：央视新闻）",
+     "source": "东方财富资讯",
+     "zh": "泽连斯基：乌克兰愿意沿当前战线停火、启动外交谈判"
     },
     {
-     "title": "专访国际劳工组织首席宏观经济学家恩斯特：全球就业结构在变化，应优先降低青年失业率",
-     "link": "http://www.eeo.com.cn/2026/1129/1107417.shtml",
-     "pubDate": "Sun, 29 Nov 2026 15:38:00 +0800",
-     "summary": "年轻人如果有六个月失业期，其影响在15年后仍然可以看到，包括影响他们的就业机会和工资水平。我认为，国家承受不起这样的损失，应该尽可能帮助年轻人顺利进入劳动力市场，并且不只是让他们进入外卖配送等灵活就业平台工作，更应帮助他们获得更稳定就业。",
-     "source": "经济观察网",
-     "zh": "专访国际劳工组织首席宏观经济学家恩斯特：全球就业结构在变化，应优先降低青年失业率"
+     "title": "金银反弹！贵金属市场剧烈震荡 机构最新研判来了",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942467935.html",
+     "pubDate": "Sun, 29 Nov 2026 15:35:44 +0800",
+     "summary": "国际 贵金属 市场上演剧烈震荡。 经历连续大幅回调后， 黄金 、 白银 价格在上周五迎来强势反弹，尤其是 白银 涨幅显著。沪银主力合约单日涨幅更是超过12%。 短期反弹能否持续？ 黄金 、 白银 后市又将如何演绎？对此，多家机构给出了最新研判。有机构认为，当前上涨更多是超跌后的阶段性修复，但也有机构看好白银中长期反弹空间，甚至预计其在2027年的表现可能超过 黄金 。 贵金属 迎来强势反弹 上周，国际 贵金属 市场经历了一轮剧烈调整。 11月25日，现货黄金价格一度跌破3500美元/盎司整数关口，创下2025年9月以来新低。现货白银也未能幸免，盘中最低触及38美元/盎司，创下2025年8月以来",
+     "source": "东方财富资讯",
+     "zh": "金银反弹！贵金属市场剧烈震荡 机构最新研判来了"
     },
     {
-     "title": "智联招聘报告：AI给员工带来的减负已现，增收未至",
-     "link": "http://www.eeo.com.cn/2026/1129/1107418.shtml",
-     "pubDate": "Sun, 29 Nov 2026 14:19:00 +0800",
-     "summary": "38.4%的职场人希望企业优先将AI提效收益用于提高员工薪酬、奖金或绩效奖励，占比最高。18.8%希望获得更多创新项目、晋升或内部创业机会，17.6%希望将节省的时间转化为更灵活的工作安排，12.5%希望企业将部分收益用于员工培训与职业发展。",
-     "source": "经济观察网",
-     "zh": "智联招聘报告：AI给员工带来的减负已现，增收未至"
+     "title": "AI硬科技股全线拉升！黄仁勋传出大消息！",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942467393.html",
+     "pubDate": "Sun, 29 Nov 2026 15:32:08 +0800",
+     "summary": "黄仁勋有新消息传出！ 今日（11月29日），AI硬科技股在暗盘市场中全线上涨。截至发稿， 英伟达 暗盘涨超1.5%， SK海力士 、 闪迪 涨超2%， 美光科技 、AMD、 迈威尔科技 、 英特尔 等均涨超1%。 消息面上， 英伟达 将于当地时间11月30日至12月3日在华盛顿举行GTC开发者大会，但首席执行官黄仁勋可能缺席。黄仁勋原定于12月1日发表主题演讲，介绍最新产品及AI产业方向；该演讲现已改由负责超大规模与高性能计算业务的副总裁伊恩·巴克（Ian Buck）代为发表。 英伟达 拒绝透露黄仁勋是否会出席大会。 缺席原因与国会日程直接相关：12月1日，黄仁勋须接受美国众议院三个委员会的闭",
+     "source": "东方财富资讯",
+     "zh": "AI硬科技股全线拉升！黄仁勋传出大消息！"
+    },
+    {
+     "title": "融资保证金比例降至80%明起施行 各证券公司已做好准备",
+     "link": "http://finance.eastmoney.com/news/1350,202611293942466055.html",
+     "pubDate": "Sun, 29 Nov 2026 15:19:36 +0800",
+     "summary": "此前，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例 由100%调低至80% ，相关规则调整明起正式施行。 记者了解到，目前各家证券公司已做好准备。 降低融资保证金比例，有助于适度提高杠杆比例、释放融资空间、提升市场流动性，促进市场长期稳定健康发展。 （文章来源：央视新闻）",
+     "source": "东方财富资讯",
+     "zh": "融资保证金比例降至80%明起施行 各证券公司已做好准备"
     },
     {
      "title": "K-beauty’s global boom draws investors — but can the growth last?",
@@ -2344,14 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
      "source": "Financial Times",
      "zh": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’"
-    },
-    {
-     "title": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶",
-     "link": "http://www.eeo.com.cn/2026/1129/1107136.shtml",
-     "pubDate": "Sun, 29 Nov 2026 12:13:13 +0800",
-     "summary": "建设现场。受访单位...",
-     "source": "经济观察网",
-     "zh": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶"
     },
     {
      "title": "高盛交易员：市场等着“沃什救市”",

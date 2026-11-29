@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 16:11:51",
+ "generated_at": "2026/11/29 16:31:46",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "腾讯AI赛马：WorkBuddy已立",
+     "link": "https://www.qbitai.com/2026/11/513721.html",
+     "pubDate": "Sun, 29 Nov 2026 06:48:54 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "腾讯AI赛马：WorkBuddy已立"
+    },
     {
      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
      "link": "https://www.qbitai.com/2026/11/513695.html",
@@ -58,6 +66,30 @@ window.INDUSTRY_DATA = {
      "zh": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错"
     },
     {
+     "title": "RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745684&idx=3&sn=f65929f5ef0371a5d28223b05ef530fa",
+     "pubDate": "Sun, 29 Nov 2026 10:05:00 +0800",
+     "summary": "密码学护城河，正被AI闲置算力填平",
+     "source": "新智元",
+     "zh": "RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数"
+    },
+    {
+     "title": "人均套现2.8亿美元！Anthropic七位联创被曝：IPO当天套现近20亿美元",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745684&idx=2&sn=b510453a94d2df05e94e1af828c62be3",
+     "pubDate": "Sun, 29 Nov 2026 10:05:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "人均套现2.8亿美元！Anthropic七位联创被曝：IPO当天套现近20亿美元"
+    },
+    {
+     "title": "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745684&idx=1&sn=fcf954f91ebc3b78892d1222b18075a6",
+     "pubDate": "Sun, 29 Nov 2026 10:05:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏"
+    },
+    {
      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
      "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
@@ -72,14 +104,6 @@ window.INDUSTRY_DATA = {
      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
      "source": "TechCrunch AI",
      "zh": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
-    },
-    {
-     "title": "200亿美元…史上最贵AI自媒体",
-     "link": "https://www.qbitai.com/2026/11/513577.html",
-     "pubDate": "Sat, 28 Nov 2026 14:38:56 +0000",
-     "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-     "source": "量子位",
-     "zh": "200亿美元…史上最贵AI自媒体"
     },
     {
      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -224,30 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 DeepSeek：些许风霜罢了。 智东西11月27日报道，昨晚，DeepSeek App推送了新版本，有用户发现，更新后的DeepSeek在对话结束后会有一个很小的标识， 点击后可以查看“本轮消耗额度” ，也即该轮免费对话按API定价计算的花费。 不过，这个额度查询右侧会显示“免费”，意思就是 给你看看免费对话如果要收费的话需要多少钱 。 这个新功能的出现，确实是很耐人寻味，因为近期 关于DeepSeek的额度和收费问题，在互联网上引起了巨大的争议 ，文游玩家、打击反代的正义人士、主张DS无罪的网友、常用API的开发者，",
      "source": "智东西",
      "zh": "DeepSeek的账本来了！聊天多少钱，一目了然"
-    },
-    {
-     "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
-     "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
-     "pubDate": "Fri, 27 Nov 2026 03:43:35 +0000",
-     "summary": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost .",
-     "source": "MarkTechPost",
-     "zh": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in"
-    },
-    {
-     "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
-     "link": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
-     "pubDate": "Fri, 27 Nov 2026 03:31:30 +0000",
-     "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%. The post Tencent Open-Sources DFly2: Speculative Decoding That Reuse",
-     "source": "MarkTechPost",
-     "zh": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache"
-    },
-    {
-     "title": "Anthropic拆穿AI假遗忘！46万神经元动几十个，黑客知识就复活",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745406&idx=3&sn=0f152507b1a02d3d897e4faf8a75467c",
-     "pubDate": "Fri, 27 Nov 2026 11:29:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "Anthropic拆穿AI假遗忘！46万神经元动几十个，黑客知识就复活"
     }
    ]
   },
@@ -1738,28 +1738,92 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
+     "link": "https://www.ithome.com/1/034/152.htm",
+     "pubDate": "Sun, 29 Nov 2026 08:19:49 GMT",
+     "summary": "IT之家 11 月 29 日消息，据共同社报道，日本政府日前敲定了《人工智能法》修正案的概要。 修正案的核心内容是对开发和运营高性能 AI 的企业， 强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则 ，此举旨在应对 AI 出现偏离预期的失控等威胁。 IT之家获悉， 处罚对象将是在日本国内拥有一定数量用户、提供可能引发重大事故的高性能 AI 服务的企业 。AI 使用者并不在处罚范围内，详细标准待后续敲定。 在具体的安全保障要求上，新法规定企业必须采取对策，使 AI 能够拒绝回答诸如网络攻击手法、生物武器制造等可能涉及恐怖活动的问题，同时防止 AI 出现意外入侵其他公司服务器等越界行",
+     "source": "IT之家",
+     "zh": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚"
+    },
+    {
+     "title": "便利店之王的补课：从卖烟到卖饭",
+     "link": "https://www.huxiu.com/article/4909260.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 16:16:32 +0800",
+     "summary": "出品｜虎嗅商业消费组 作者｜李佳琪 编辑｜苗正卿 题图｜美宜佳 上海浦东康安路，一个办公园区临街的位置，新开了一家不太像便利店的便利店。门头是白的，中间写着&ldquo;MINI-CO 小咖餐饮&rdquo;，旁边挂着美宜佳的红色招牌。 进去先看到咖啡：一台现磨咖啡机，海报上的数字是 3.9 元。靠墙一整排货架，码着康师傅、日清和几款越南、韩国方便面，货架前并排放着两台自助煮面机。另一侧是热食柜和蒸笼&hellip;105 平方米，三分之一的空间留给了堂食。 这是美宜佳今年最不像美宜佳的一家店。 只看这家店，故事很简单：便利店开始抢快餐店的饭碗。今年这样的故事并不新鲜，全家六代店开出&ldqu",
+     "source": "虎嗅",
+     "zh": "便利店之王的补课：从卖烟到卖饭"
+    },
+    {
+     "title": "中国汽车出口量明年预计达 1500 万辆，现代物流子公司格罗唯视加快扩充船队",
+     "link": "https://www.ithome.com/1/034/151.htm",
+     "pubDate": "Sun, 29 Nov 2026 08:10:53 GMT",
+     "summary": "IT之家 11 月 29 日消息，据韩联社报道，随着中国汽车出口量预计明年将达到 1500 万辆，韩国现代汽车集团物流子公司 —— 现代格罗唯视（现代物流有限公司）正加快大型汽车运输船扩充步伐， 船队规模增长速度远快于原定中长期计划 。 现代格罗唯视预计，中国汽车出口量将从 2021 年的约 200 万辆增至今年的最多 1200 万辆， 明年有望达到 1500 万辆 。相比之下，汽车运输船从中国运出的汽车量预计今年为 608 万辆，明年仅为 740 万辆。 IT之家获悉，在此背景下， 格罗唯视今年将引进 8 艘载运能力达 1.08 万辆的超大型汽车运输船，明年再引进 10 艘，2028 年追加",
+     "source": "IT之家",
+     "zh": "中国汽车出口量明年预计达 1500 万辆，现代物流子公司格罗唯视加快扩充船队"
+    },
+    {
+     "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
+     "link": "https://www.ithome.com/1/034/150.htm",
+     "pubDate": "Sun, 29 Nov 2026 08:09:35 GMT",
+     "summary": "IT之家 11 月 29 日消息，11 月 28 日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，AI 驱动的自主物理实验室正式官宣启动。 据官方介绍，该实验室将以重大基础物理问题为导向，通过人工智能持续提升大科学实验设计、运行、数据分析和未知信号识别能力，牵引可信、可解释、可迁移的人工智能方法创新， 实现物理规律与人工智能的深度融合 ，发展 AI 驱动的自主科学发现新范式。 实验室顾问委员会联席主任丁民丞在致辞中表示，人工智能正深刻改变基础科学的研究方式，将推动科研范式的整体变革。他期待该实验室能够立足重大科学需求，聚焦关键、注重原创，成为面向未来的人工智能科研基础设施",
+     "source": "IT之家",
+     "zh": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界"
+    },
+    {
+     "title": "芒果台拿到了它的大芒果",
+     "link": "https://www.tmtpost.com/8221795.html",
+     "pubDate": "Sun, 29 Nov 2026 16:08:44 +0800",
+     "summary": "AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。",
+     "source": "钛媒体",
+     "zh": "芒果台拿到了它的大芒果"
+    },
+    {
+     "title": "字节三个男人，盘出两张豆包脸",
+     "link": "https://www.tmtpost.com/8221798.html",
+     "pubDate": "Sun, 29 Nov 2026 16:08:43 +0800",
+     "summary": "既要严肃，又要活泼",
+     "source": "钛媒体",
+     "zh": "字节三个男人，盘出两张豆包脸"
+    },
+    {
+     "title": "具身智能的终局玩家，可能不是机器人公司",
+     "link": "https://www.tmtpost.com/8221832.html",
+     "pubDate": "Sun, 29 Nov 2026 16:08:39 +0800",
+     "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+     "source": "钛媒体",
+     "zh": "具身智能的终局玩家，可能不是机器人公司"
+    },
+    {
+     "title": "阿语短剧在沙特阿联酋上架，本地化配音和剧本改编到底该备多少量？",
+     "link": "https://www.baijing.cn/question/639051",
+     "pubDate": "Sun, 29 Nov 2026 08:08:38 +0000",
+     "summary": "我们做阿语短剧出海，团队12人，主攻沙特和阿联酋，目前刚起量，月投放预算约8万美元。上个月在TikTok和Snapchat投了3部阿语配音短剧，前两集完播率只有19%，付费转化0.8%，明显低于我们英语剧在东南亚的表现。已经试过找埃及和黎巴嫩配音团队做方言本地化、请本地编剧改剧本冲突点，但卡在备货节奏上：短剧不像实物能退货，可我们按“剧集+投放素材”当SKU备，第一批拍了20集，结果只有3集跑量，其余全砸手里，单集成本约2000美元。现在纠结的是，中东阿语短剧到底该按什么标准判断剧本值不值得先拍完，还是先拍前5集测投放再补拍？想问问有经验同行，你们备货和止损的取舍标准是什么？",
+     "source": "白鲸出海",
+     "zh": "阿语短剧在沙特阿联酋上架，本地化配音和剧本改编到底该备多少量？"
+    },
+    {
+     "title": "Linux Mint 考虑推出官方 KDE 或 GNOME 版本，暂无明确落地计划",
+     "link": "https://www.ithome.com/1/034/149.htm",
+     "pubDate": "Sun, 29 Nov 2026 08:05:12 GMT",
+     "summary": "IT之家 11 月 29 日消息，据科技媒体 XDA 今天报道，Linux Mint 发行版最大的优势在于 Cinnamon 桌面环境。它不仅提供类似 Windows 的使用体验，而且操作简单、资源占用较低。 如今 Linux Mint 开发团队表示，他们正在考虑推出基于 KDE 或 GNOME 的官方版本，但目前没有明确计划。 IT之家从原报道获悉，Linux Mint 创始人兼项目负责人 Clément Lefebvre 透露，他们曾使用不同桌面环境制作过 Linux Mint 27 原型。GNOME 和 KDE 表现都不错，相关测试也已经达到能确认项目可行的阶段。不过进入开发后期，这些项",
+     "source": "IT之家",
+     "zh": "Linux Mint 考虑推出官方 KDE 或 GNOME 版本，暂无明确落地计划"
+    },
+    {
+     "title": "曝华为 Pura X Max 阔折叠手机销量突破 125 万台，标准版领先典藏版近 10 万台",
+     "link": "https://www.ithome.com/1/034/147.htm",
+     "pubDate": "Sun, 29 Nov 2026 08:03:18 GMT",
+     "summary": "IT之家 11 月 29 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W46（IT之家注：11 月 9 日-11 月 15 日）， 华为 Pura X Max 约 68.3 万台、Pura X Max 典藏版约 58.7 万台 。 从数据来看， 华为 Pura X Max 系列大阔折叠手机的总销量约破 127 万台 。值得一提的是，普通版与典藏版拉开了约 10 万台的差距（典藏版的销量此前长期高于普通版，在 W40 时期，普通版完成反超）。 参考IT之家此前报道，行业首款横向阔折叠手机 —— 华为 Pura X Max 已于今年 4 ",
+     "source": "IT之家",
+     "zh": "曝华为 Pura X Max 阔折叠手机销量突破 125 万台，标准版领先典藏版近 10 万台"
+    },
+    {
      "title": "一汽大众王胜利称绝不造“速成车”，但在全体系能力提升上一直在加速奔跑",
      "link": "https://www.ithome.com/1/034/146.htm",
      "pubDate": "Sun, 29 Nov 2026 07:57:44 GMT",
      "summary": "IT之家 11 月 29 日消息，9 月 20 日，一汽-大众 ID. AURA T6 正式上市，包含四款车型，售价区间 12.99 万 - 16.69 万元。 据IT之家此前报道，11 月 27 日，一汽-大众宣布 ID. AURA T6 完成 20,000 台的交付里程碑 ，新爆款交付再度破纪录。 据第一财经报道，一汽-大众（商务）副总经理、销售公司总经理王胜利在广州车展上表示，“ ID.AURA T6 目前只是初战告捷，我们内部非常清醒。” 如果到明年 9 月，T6 的订单和交付仍能保持月销 1 万辆以上，才敢说这款车真正立住了 。 王胜利强调， 一汽-大众绝不造“速成车”，但在全体系能",
      "source": "IT之家",
      "zh": "一汽大众王胜利称绝不造“速成车”，但在全体系能力提升上一直在加速奔跑"
-    },
-    {
-     "title": "大众 12 亿美元关税案将奔驰、宝马拖下水，印度反驳称“具有误导性”",
-     "link": "https://www.ithome.com/1/034/145.htm",
-     "pubDate": "Sun, 29 Nov 2026 07:56:34 GMT",
-     "summary": "IT之家 11 月 29 日消息，据路透社 11 月 29 日报道，印度政府称大众汽车关于竞争对手同样以低关税进口零部件的说法“ 具有误导性 ”，所依据的数据“片面且不完整”。 印度税务部门在 2024 年指控大众将奥迪、斯柯达与大众品牌车型的数百个零部件分批运入印度，按 10% 的关税申报后在当地组装成整车，从而规避适用于整车散件的 30%-35% 关税。这是印度历史上金额最高的进口关税追缴要求， 总额 12 亿美元 （IT之家注：现汇率约合 80.1 亿元人民币） 。 大众否认全部指控，并将此案称为关乎其印度业务 “生死存亡” 的事件。该公司在印度乘用车市场的份额约为 2%。 据 IT 之",
-     "source": "IT之家",
-     "zh": "大众 12 亿美元关税案将奔驰、宝马拖下水，印度反驳称“具有误导性”"
-    },
-    {
-     "title": "数毛社：《GTA 6》在 XBOX One 上成功串流运行，是了不起的成就",
-     "link": "https://www.ithome.com/1/034/144.htm",
-     "pubDate": "Sun, 29 Nov 2026 07:45:46 GMT",
-     "summary": "IT之家 11 月 29 日消息，数毛社（Digital Foundry）最新发布的《GTA 6》性能评测认为，能够通过 XBOX One 串流游玩这款大作，是一项“了不起的成就”。 数毛社测试发现，XBOX One 实际上是通过串流技术 运行 XBOX Series S 版《GTA 6》 。测试结果显示，XBOX 有可能为这款游戏的串流服务提供了额外资源， 画质明显优于其他支持串流的游戏 。 数毛社编辑托马斯 · 摩根认为，这无疑是目前成本最低的《GTA 6》游玩方式。不过，这种体验是否足以让大多数玩家满意，仍是一个问题。“微软在这方面取得的成就确实令人惊叹。为了实现这一点，微软在服务器端搭",
-     "source": "IT之家",
-     "zh": "数毛社：《GTA 6》在 XBOX One 上成功串流运行，是了不起的成就"
     },
     {
      "title": "沙特 TikTok 直播红人合作排期总对不上，该压红人数量还是加人手？",
@@ -1776,30 +1840,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白 BBA在中国已经丢掉了不少销量，但这轮产品换代带来的变化还得经过市场检验。按各家披露的口径，今年前三季度，宝马品牌在中国的交付量同比下降21.2%，奔驰乘用车在中国的销量下降29%，奥迪品牌（包括字母AUDI）在中国（含香港）的交付量下降24.5%。这些数据出炉时，宝马新世代的两款国产车型都还没有开始交付，奔驰和奥迪的产品更新也还没有结束。现在要看的是这些新车型陆续进入市场以后，能不能跟新的对手竞争。 今年前9个月，乘联分会统计的国内狭义乘用车零售量同比少了21.7%。市场下行的同时，参与较高价位竞争的品牌也变多了。根据汽车之家研究院以开票价统",
      "source": "虎嗅",
      "zh": "BBA：慌啥子，慢慢来"
-    },
-    {
-     "title": "上市 14 个月，蔚来全新 ES8 完成第 17 万台新车交付",
-     "link": "https://www.ithome.com/1/034/143.htm",
-     "pubDate": "Sun, 29 Nov 2026 07:42:47 GMT",
-     "summary": "IT之家 11 月 29 日消息，蔚来今日在澳门蔚来中心完成了第 170,000 台全新 ES8 交付。 官方表示，蔚来全新 ES8 上市至今 14 个月，累计交付达成 170,000 台，月均交付量超过 10,000 台， 不断刷新中国乘用车市场 40 万级高端纯电车型的交付纪录 。 2026 年 1—10 月，全新 ES8 累计零售销量达 119,167 台，在大型 SUV 和 40 万级车型两大细分市场均位列第一。 据IT之家此前报道， 全新蔚来 ES8 于 2025 年 9 月 20 日上市 ，整车方案售价 40.68 万-44.68 万元、租电方案购买 29.88 万-33.88 万",
-     "source": "IT之家",
-     "zh": "上市 14 个月，蔚来全新 ES8 完成第 17 万台新车交付"
-    },
-    {
-     "title": "《三位一体》系列游戏 Steam 平台 1 折特卖，《三位一体 1》国区仅 4.8 元",
-     "link": "https://www.ithome.com/1/034/141.htm",
-     "pubDate": "Sun, 29 Nov 2026 07:39:31 GMT",
-     "summary": "IT之家 11 月 29 日消息，《三位一体》系列游戏现已在 Steam 平台开启 1 折特卖， 本次活动截至 12 月 13 日 。 IT之家附本次特卖的游戏如下： 《三位一体 1 增强版》：4.80 元（无官中）（商店页： https://store.steampowered.com/app/35700/Trine_Enchanted_Edition/ ） 《三位一体 2》：6.8 元，多两份副本的三人包 11.2 元（无官中）（商店页： https://store.steampowered.com/app/35720/Trine_2_Complete_Story/app/35720/Tr",
-     "source": "IT之家",
-     "zh": "《三位一体》系列游戏 Steam 平台 1 折特卖，《三位一体 1》国区仅 4.8 元"
-    },
-    {
-     "title": "大众高尔夫 GTI 1976 限量版全球首发：6 速手动、325 马力，明年欧洲上市",
-     "link": "https://www.ithome.com/1/034/140.htm",
-     "pubDate": "Sun, 29 Nov 2026 07:38:41 GMT",
-     "summary": "IT之家 11 月 29 日消息，大众 11 月 27 日在埃森车展发布高尔夫 GTI 1976 限量版车型，限量生产 1976 辆，计划 2027 年第一季度在欧洲上市。 据官方公布信息，该车在沃尔夫斯堡生产，每辆车的内饰均带有一块“ONE OF 1976”铭牌。 动力方面，官方介绍称，高尔夫 GTI 1976 的最大输出为 239 kW（325 PS） ，与高尔夫 GTI Edition 50 相同，比现款高尔夫 GTI Clubsport 高出 18 kW（24 PS），最大扭矩 380 Nm。 IT之家注意到，该车匹配 6 速手动变速箱， 是现款 GTI 产品线中唯一提供手动挡的车型 ",
-     "source": "IT之家",
-     "zh": "大众高尔夫 GTI 1976 限量版全球首发：6 速手动、325 马力，明年欧洲上市"
     },
     {
      "title": "澳新市场AI订阅工具CPA涨到38澳元，拒付率还压不住，该先砍投放还是先换支付通道？",
@@ -1853,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
      "link": "https://arxiv.org/abs/2609.37693",
      "pubDate": "Sun, 29 Nov 2026 06:58:25 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 16 # Comments: 3",
+     "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 26 # Comments: 3",
      "source": "Hacker News",
      "zh": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
     },
@@ -1872,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "TikTok Shop 日本站刚起量，团队 6 人，主营家居收纳小件，月投放预算约 3 万人民币。直播选品用的是国内爆款清单，素材直接翻译配音，结果日本直播间平均停留只有 40 秒，点击转化 1.2%，比韩国站同款低一半。后来换成日本素人出镜、日语原声讲解，停留涨到 1 分 20 秒，但下单转化没起来，退货咨询里反复出现“和想象中不一样”。现在卡在选品和素材的匹配上：国内卖点讲“省空间”“大容量”，日本用户更在意尺寸细节和使用场景，试过加字幕标注厘米数、拍收纳前后对比，效果都不稳定。想确认的是，日本站直播选品到底该按本地生活场景重新筛一遍，还是先在现有爆款里挑适合日语讲解的品类做深？",
      "source": "白鲸出海",
      "zh": "TikTok Shop 日本站直播选品，素材本地化后转化反而掉了怎么办？"
-    },
-    {
-     "title": "境外理财不香了，外贸商忙结汇",
-     "link": "https://www.huxiu.com/article/4909286.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 14:51:19 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：陈植 面对强势美元，人民币升值正让外贸企业重新算一笔账——将外币收入投入境外理财，还是及时结汇避免汇兑损失？ 11月24日，谢勇前往银行，递交了400万美元出口货款结汇的相关材料。 作为江浙地区一家智能终端产品出口企业的财务总监，谢勇长期负责企业的外贸资金结汇操作。 他说，这项决定是企业CEO（首席执行官）在11月23日临时做出的。原先，这笔钱打算留在境外，投资美元理财产品，但CEO发现人民币汇率升值所带来的结汇缩水金额，明显超过境外理财的利息收入。 马晖是一家股份制银行华东分行的对公部门业务主管，负责逾百家大中型外贸企业客户的跨境金融服务。他告诉经济",
-     "source": "虎嗅",
-     "zh": "境外理财不香了，外贸商忙结汇"
     },
     {
      "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
@@ -1941,41 +1973,9 @@ window.INDUSTRY_DATA = {
      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
      "pubDate": "Sun, 29 Nov 2026 05:43:28 +0000",
-     "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 34 # Comments: 6",
+     "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 41 # Comments: 8",
      "source": "Hacker News",
      "zh": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]"
-    },
-    {
-     "title": "TikTok Shop 马来站达人寄样，同一套素材为什么本地达人接受度差这么多？",
-     "link": "https://www.baijing.cn/question/639045",
-     "pubDate": "Sun, 29 Nov 2026 05:38:35 +0000",
-     "summary": "我们在马来西亚做家居收纳类目，TikTok Shop 马来站刚起量，本地团队 5 人，月寄样预算约 8000 马币。同一批寄样素材，给马来族达人用英文脚本加中文字幕，完播率只有 12%，评论区常问产品是不是中国直发；换成马来语口播、本地家庭场景拍摄后，完播率到 31%，但华人达人对马来语版本又反馈节奏太慢。现在卡在素材本地化标准上：寄样前是否要按达人族群拆分脚本版本，还是统一用英文加本地场景？判断素材该不该重拍的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop 马来站达人寄样，同一套素材为什么本地达人接受度差这么多？"
-    },
-    {
-     "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
-     "link": "https://www.tmtpost.com/8219944.html",
-     "pubDate": "Sun, 29 Nov 2026 13:15:30 +0800",
-     "summary": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
-     "source": "钛媒体",
-     "zh": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”"
-    },
-    {
-     "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
-     "link": "https://www.tmtpost.com/8221620.html",
-     "pubDate": "Sun, 29 Nov 2026 13:15:15 +0800",
-     "summary": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”",
-     "source": "钛媒体",
-     "zh": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点"
-    },
-    {
-     "title": "2026中美创投：狂热与冷酷",
-     "link": "https://www.tmtpost.com/8221624.html",
-     "pubDate": "Sun, 29 Nov 2026 13:14:53 +0800",
-     "summary": "钱到底流向了哪里，押在了什么人身上，押在了什么事上，而它们终将面对怎样的退出环境。",
-     "source": "钛媒体",
-     "zh": "2026中美创投：狂热与冷酷"
     }
    ]
   },
@@ -2234,6 +2234,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "【调研快报】康泰生物接待兴业证券等16家机构调研",
+     "link": "http://stock.eastmoney.com/news/11064,202611293942469415.html",
+     "pubDate": "Sun, 29 Nov 2026 15:55:15 +0800",
+     "summary": "康泰生物 11月29日公告称， 11月12日至11月26日 接待 兴业证券 等16家机构 调研。 接待人员包括董事会秘书 陶瑾,证券事务部经理 郭一多。 公司就以下问题进行了回复： 一、介绍行业及公司近况 公司就 疫苗 行业整体情况、2026 年前三季度经营业绩、研发管线短中长期布局、多联多价 疫苗 技术优势、国际化拓展进展等进行了介绍,随后与参与调研的机构投资者进行交流。 二、交流内容: 1、提问:公司目前上市产品结构及收入构成情况? 回复:公司已获批上市及紧... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播",
+     "source": "东方财富股票",
+     "zh": "【调研快报】康泰生物接待兴业证券等16家机构调研"
+    },
+    {
+     "title": "泽连斯基：乌克兰愿沿当前战线停火并启动谈判",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942469575.html",
+     "pubDate": "Sun, 29 Nov 2026 15:54:58 +0800",
+     "summary": "当地时间29日，乌克兰总统泽连斯基表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。 泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "泽连斯基：乌克兰愿沿当前战线停火并启动谈判"
+    },
+    {
+     "title": "华金证券：A股12月可能震荡反弹 建议配置科技成长、部分周期和消费",
+     "link": "http://finance.eastmoney.com/news/1370,202611293942469656.html",
+     "pubDate": "Sun, 29 Nov 2026 15:54:24 +0800",
+     "summary": "投资要点 复盘历史，影响12月A股市场走势的主要因素是政策和外部事件、流动性等。 （1）2010年以来12月A股表现偏震荡，其中2012、2015、2019当年上半年上涨，下半年出现回落，12月上证综指均上涨。（2）在上半年市场普遍上涨，下半年出现回落的年份里，政策和外部事件、流动性是影响12月走势的核心因素。一是政策和外部事件是驱动A股走强的核心因素。二是流动性对驱动A股走强也有重要影响。（3）在所有年份中，影响12月A股市场走势的主要因素是政策和外部事件、流动性、年底基金调仓等。一是政策和外部事件是影响12月走势的核心因素，尤其是在宏观与外部环境较差的年份中， 12月政治局会议对12月A股",
+     "source": "东方财富股票",
+     "zh": "华金证券：A股12月可能震荡反弹 建议配置科技成长、部分周期和消费"
+    },
+    {
+     "title": "MiniMax披露内部模型逆向评估结果：用Rust重写复杂闭源软件主要功能",
+     "link": "http://finance.eastmoney.com/news/11362,202611293942469333.html",
+     "pubDate": "Sun, 29 Nov 2026 15:51:46 +0800",
+     "summary": "11月28日，MiniMax 在技术博客中披露了最新内部模型的软件逆向评估结果，MiniMax 内部最智能的模型已具备 规模化逆向工程的实力 ：能自主编排多个智能体，对复杂闭源软件进行端到端的功能复刻（其工程规模与自动化程度远超单点人工分析）；在对抗层面，面对代码混淆、虚拟化保护（VMP）等深度防护手段，该模型的分析能力已超越人类专家水平。 在隔离环境中，该内部模型使用 Rust 等价重构了一款知名闭源二进制分析软件的大部分功能，重编译生成的核心共享库通过了与原版程序的二进制级接口兼容性测试。在另一项评估中，该模型在没有针对性人工提示的情况下，对一组商业级虚拟化保护样本的 综合 逻辑还原率超过",
+     "source": "东方财富股票",
+     "zh": "MiniMax披露内部模型逆向评估结果：用Rust重写复杂闭源软件主要功能"
+    },
+    {
+     "title": "申万宏源：市场风险偏好恢复 科技赛道长期性价比出清",
+     "link": "http://finance.eastmoney.com/news/1370,202611293942469266.html",
+     "pubDate": "Sun, 29 Nov 2026 15:51:46 +0800",
+     "summary": "一、国常会首提“国家队”和“类平准”。稳定资本市场预期统筹提级，后续融资有保障。短期资金供需平衡恢复，迎来有力保障。市场风险偏好恢复，市场基于性价比出清反弹。 11月27日，国常会强调，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能。我们认为，这为中短期资金供需平衡恢复，提供了有力保障。 1. 11月6日和11月27日连续两次国常会布局资本市场稳定。11月27日国常会通告稿午间发布，而非常态的晚间发布。叠加“资本市场事关经济发展大局”表述，突显管理层对资本市场的高度重视。 2. 国常会首提“类平准”和“国家队”。25年4月8日，中央汇金明确“国家队”“类平准”定位，26",
+     "source": "东方财富股票",
+     "zh": "申万宏源：市场风险偏好恢复 科技赛道长期性价比出清"
+    },
+    {
+     "title": "【调研快报】华利集团接待东莞证券等3家机构调研",
+     "link": "http://stock.eastmoney.com/news/11064,202611293942468928.html",
+     "pubDate": "Sun, 29 Nov 2026 15:50:11 +0800",
+     "summary": "华利集团 11月28日公告称， 11月27日 接待东莞证券 等3家机构 调研。 接待人员包括董事会秘书 郭毅航。 公司就以下问题进行了回复： 问:公司对明年的订单情况如何展望? 答:公司通常在 11 月底开始讨论明年的预算。公司持续推进客户多元化战略,动态调整客户结构及产能资源配置。公司的适度多元化客户结构,也增强了公司在宏观经济环境与消费市场不确定性增加时的业绩韧性。我们将持续关注全球经济形势以及各品牌的业绩情况,公司管理层对于明年的业... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无",
+     "source": "东方财富股票",
+     "zh": "【调研快报】华利集团接待东莞证券等3家机构调研"
+    },
+    {
      "title": "金银反弹！贵金属市场剧烈震荡 机构最新研判来了",
      "link": "http://finance.eastmoney.com/news/1345,202611293942467935.html",
      "pubDate": "Sun, 29 Nov 2026 15:35:44 +0800",
@@ -2424,54 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
-    },
-    {
-     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
-     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-     "source": "MarketWatch",
-     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
-    },
-    {
-     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
-     "summary": "“Retirement is a financial status, not an age.”",
-     "source": "MarketWatch",
-     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
-    },
-    {
-     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
-     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
-    },
-    {
-     "title": "Real estate stocks jump amid broader market optimism",
-     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Real estate stocks jump amid broader market optimism"
-    },
-    {
-     "title": "The Russian billionaire with a secret stake in Tether",
-     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
-     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-     "source": "Financial Times",
-     "zh": "The Russian billionaire with a secret stake in Tether"
-    },
-    {
-     "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
-     "link": "https://seekingalpha.com/news/4677103-insider-trades-palantir-walmart-home-depot-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 11:03:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Insider Trades: Palantir, Walmart, Home Depot among notable names"
     }
    ]
   },

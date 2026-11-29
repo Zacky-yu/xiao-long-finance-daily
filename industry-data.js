@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 01:52:00",
+ "generated_at": "2026/11/30 02:12:00",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
+     "pubDate": "Sun, 29 Nov 2026 18:00:57 +0000",
+     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) with next-generation processors and artificial intelligence accelerators. U.S. patent application US 2026/03",
+     "source": "SemiWiki",
+     "zh": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration"
+    },
+    {
+     "title": "CEO Interview with Hector Gonzalez of Sparxity",
+     "link": "https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/",
+     "pubDate": "Sun, 29 Nov 2026 18:00:31 +0000",
+     "summary": "Hector is co-founder and CEO of Sparxity, a deep-tech company providing brain-inspired microchips and systems for the new generation of sparse AI models. With a vision of disrupting computing via extreme scale, event-based communication, and programmable dynamics, Hector has contributed to positioni",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Hector Gonzalez of Sparxity"
+    },
+    {
      "title": "Intel Plans to Revive Its Tick-Tock Strategy",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/376946-intel-plans-to-revive-its-tick-tock-strategy/",
      "pubDate": "Sun, 29 Nov 2026 16:00:39 +0000",
@@ -370,14 +386,6 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield"
     },
     {
-     "title": "Intel Foundry: How Better Power Delivery Could Unlock More AI Performance",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/intel/376763-intel-foundry-how-better-power-delivery-could-unlock-more-ai-performance/",
-     "pubDate": "Fri, 27 Nov 2026 14:00:11 +0000",
-     "summary": "An AI accelerator can have more transistors, more memory bandwidth, and a faster interconnect, yet still leave performance on the table if its power delivery network cannot keep up. Intel Foundry’s white paper Driving Power Delivery Innovations for the AI Data Center Era makes an optimistic case for",
-     "source": "SemiWiki",
-     "zh": "Intel Foundry: How Better Power Delivery Could Unlock More AI Performance"
-    },
-    {
      "title": "NuVolta Technical Sharing: PCB Grounding Design and Return Path",
      "link": "https://www.eetimes.com/nuvolta-technical-sharing-pcb-grounding-design-and-return-path/",
      "pubDate": "Fri, 27 Nov 2026 14:00:00 +0000",
@@ -424,14 +432,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Shenzhen-based tech firm will provide details about its custom HBM design at ISSCC 2027 in San Francisco early next year. The post Huawei’s Next Big AI Move: HBM Workaround appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Huawei’s Next Big AI Move: HBM Workaround"
-    },
-    {
-     "title": "Four signoff assumptions that don’t survive the move to 3D ICs",
-     "link": "https://semiwiki.com/eda/siemens-eda/376688-four-signoff-assumptions-that-dont-survive-the-move-to-3d-ics/",
-     "pubDate": "Thu, 26 Nov 2026 18:00:15 +0000",
-     "summary": "Hybrid bonding and tight die stacking break habits that served planar design well. Here is where die-by-die thinking goes wrong in parasitic extraction, and what an assembly-aware flow does instead. Every design team carries assumptions inherited from planar design. Most of them are sound, and some ",
-     "source": "SemiWiki",
-     "zh": "Four signoff assumptions that don’t survive the move to 3D ICs"
     },
     {
      "title": "Siemens Adds SoC Verification and Software Debug with Two Planned Deals",
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+     "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+     "pubDate": "Sun, 29 Nov 2026 17:35:00 +0000",
+     "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+     "source": "TechCrunch Transport",
+     "zh": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long"
+    },
+    {
      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
      "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
      "pubDate": "Sun, 29 Nov 2026 17:06:00 +0000",
@@ -824,14 +832,6 @@ window.INDUSTRY_DATA = {
      "summary": "Uber and Nuro have started testing driverless Lucid Gravity SUVs on public streets in the San Francisco Bay Area.",
      "source": "TechCrunch Transport",
      "zh": "Uber and Nuro begin driverless testing of Lucid robotaxis ahead of 2027 launch"
-    },
-    {
-     "title": "Uber now lets you book rides that record the drive by default",
-     "link": "https://techcrunch.com/2026/11/23/uber-now-lets-you-book-rides-that-record-the-drive-by-default/",
-     "pubDate": "Mon, 23 Nov 2026 14:00:00 +0000",
-     "summary": "The option, which uses the front camera of the Uber driver's phone to record the entire drive, will show up as \"Recorded Rides\" in the app.",
-     "source": "TechCrunch Transport",
-     "zh": "Uber now lets you book rides that record the drive by default"
     }
    ]
   },
@@ -841,6 +841,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms",
+     "link": "https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html",
+     "pubDate": "Sun, 29 Nov 2026 12:00:00 -0600",
+     "summary": "Agriculture is a massive contributor to global warming on a global scale. About one-third of total anthropogenic greenhouse gas emissions come from agrifood systems alone, according to statistics from the United Nations Food and Agriculture Organization (FAO). But a new innovation from a German rese",
+     "source": "OilPrice",
+     "zh": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms"
+    },
     {
      "title": "EU’s Tesla Self-Driving Vote Postponed",
      "link": "https://cleantechnica.com/2026/11/29/eus-tesla-self-driving-vote-postponed/",
@@ -976,14 +984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Peru has 1,241 MW of installed PV capacity across 22 operational installations, with three southern regions accounting for 97.3% of the total. The post Peru hits 1.24 GW of installed solar capacity across 22 plants appeared first on pv magazine Global .",
      "source": "pv magazine",
      "zh": "Peru hits 1.24 GW of installed solar capacity across 22 plants"
-    },
-    {
-     "title": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
-     "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
-     "pubDate": "Fri, 27 Nov 2026 18:00:00 -0600",
-     "summary": "As the scale and reach of variable renewable energies expand around the world, more and more clean energy is being produced. However, more and more of that clean energy is also going to waste. In order to balance energy supply and demand, electric utilities rely on a process called curtailment, wher",
-     "source": "OilPrice",
-     "zh": "Wasted Wind and Solar Power Could Run Factories and Data Centers"
     },
     {
      "title": "Co-locating solar and storage integral to minimise ‘disruptive’ impacts on Central and Eastern European grids",
@@ -1322,20 +1322,20 @@ window.INDUSTRY_DATA = {
      "zh": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems"
     },
     {
-     "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
-     "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
-     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
-     "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
-     "source": "Space.com",
-     "zh": "Jupiter and the moon will look spectacular together before dawn Nov. 30"
-    },
-    {
      "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
      "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
      "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
      "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
      "source": "Space.com",
      "zh": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more"
+    },
+    {
+     "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+     "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
+     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+     "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
+     "source": "Space.com",
+     "zh": "Jupiter and the moon will look spectacular together before dawn Nov. 30"
     },
     {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -1738,6 +1738,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+     "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+     "pubDate": "Sun, 29 Nov 2026 18:00:00 +0000",
+     "summary": "At over $300, the QuietOn are a pricey purchase.",
+     "source": "TechCrunch",
+     "zh": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe"
+    },
+    {
+     "title": "Microplastics in Household Dust",
+     "link": "https://idw-online.de/en/news881452",
+     "pubDate": "Sun, 29 Nov 2026 17:48:42 +0000",
+     "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 5 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Microplastics in Household Dust"
+    },
+    {
      "title": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
      "link": "https://www.techmeme.com/261129/p10#a261129p10",
      "pubDate": "Sun, 29 Nov 2026 12:35:01 -0500",
@@ -1746,18 +1762,26 @@ window.INDUSTRY_DATA = {
      "zh": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)"
     },
     {
-     "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-     "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
-     "pubDate": "Sun, 29 Nov 2026 17:35:00 +0000",
-     "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
-     "source": "TechCrunch",
-     "zh": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long"
+     "title": "Nearly 2B credentials exposed in a publicly accessible database",
+     "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+     "pubDate": "Sun, 29 Nov 2026 17:26:09 +0000",
+     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 9 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Nearly 2B credentials exposed in a publicly accessible database"
+    },
+    {
+     "title": "Building an Unpopular World",
+     "link": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
+     "pubDate": "Sun, 29 Nov 2026 17:19:13 +0000",
+     "summary": "Article URL: https://www.writingruxandrabio.com/p/building-an-unpopular-world Comments URL: https://news.ycombinator.com/item?id=50689977 Points: 11 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "Building an Unpopular World"
     },
     {
      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
      "link": "https://arxiv.org/abs/2611.27425",
      "pubDate": "Sun, 29 Nov 2026 17:12:02 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 63 # Comments: 9",
+     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 76 # Comments: 16",
      "source": "Hacker News",
      "zh": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming"
     },
@@ -1765,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "If you want failover to work well, use it often",
      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
      "pubDate": "Sun, 29 Nov 2026 17:02:54 +0000",
-     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 24 # Comments: 3",
+     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 41 # Comments: 6",
      "source": "Hacker News",
      "zh": "If you want failover to work well, use it often"
     },
@@ -1797,25 +1821,9 @@ window.INDUSTRY_DATA = {
      "title": "Spectral imaging through time – Elad Orbach",
      "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
      "pubDate": "Sun, 29 Nov 2026 16:37:15 +0000",
-     "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "Spectral imaging through time – Elad Orbach"
-    },
-    {
-     "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-     "link": "https://bbenchoff.com/pages/Salesforce.html",
-     "pubDate": "Sun, 29 Nov 2026 16:32:52 +0000",
-     "summary": "Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 17 # Comments: 10",
-     "source": "Hacker News",
-     "zh": "Salesforce: Turning a Freescale Dev Board into a Macintosh"
-    },
-    {
-     "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-     "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-     "pubDate": "Sun, 29 Nov 2026 16:24:27 +0000",
-     "summary": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 53 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege"
     },
     {
      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
@@ -1840,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分， 神舟二十三号载人飞船与空间站组合体成功分离 。 分离前，航天员在地面人员的配合下，完成了空间站组合体状态设置、实验数据整理下传、留轨物资清理转运等撤离前各项工作，并进行了工作交接和在轨工作经验交流。 后续， 神舟二十三号载人飞船返回舱将在地面指令控制下择机再入返回 ，航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里即将返回地球家园。 综合IT之家此前报道，11 月 28 日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。 根据任务计划安排，",
      "source": "IT之家",
      "zh": "神舟二十三号载人飞船顺利撤离空间站组合体"
-    },
-    {
-     "title": "A portable SCTP userland stack",
-     "link": "https://github.com/sctplab/usrsctp",
-     "pubDate": "Sun, 29 Nov 2026 15:51:41 +0000",
-     "summary": "Article URL: https://github.com/sctplab/usrsctp Comments URL: https://news.ycombinator.com/item?id=50689083 Points: 11 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "A portable SCTP userland stack"
     },
     {
      "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
@@ -1986,6 +1986,38 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "What was the best phone of 2026? Vote for your favorites",
+     "link": "https://www.gsmarena.com/what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635.php",
+     "pubDate": "Sun, 29 Nov 2026 19:02:02 +0100",
+     "summary": "We handed out the GSMArena End-of-Year Awards – we selected the best phones in multiple categories based on our experiences while reviewing them and our expert panel of judges decided on the winners. Now it’s your turn – which phones do you think were the standouts this year? We picked out the most ",
+     "source": "GSMArena",
+     "zh": "What was the best phone of 2026? Vote for your favorites"
+    },
+    {
+     "title": "Which Amazon Kindle models are good for reading manga and comics?",
+     "link": "https://www.engadget.com/2326387/amazon-kindle-models-good-for-reading-magna-comics/",
+     "pubDate": "Sun, 29 Nov 2026 18:00:00 +0000",
+     "summary": "The rise of color E Ink screens has made reading comics on a Kindle better than ever.",
+     "source": "Engadget",
+     "zh": "Which Amazon Kindle models are good for reading manga and comics?"
+    },
+    {
+     "title": "How to tell if a USB-C port is damaged",
+     "link": "https://www.engadget.com/2326375/how-to-tell-usb-c-port-damaged/",
+     "pubDate": "Sun, 29 Nov 2026 17:45:00 +0000",
+     "summary": "Learn how to tell if your USB-C port is damaged, spot common warning signs and rule out cables and debris as the cause of charging and connection issues.",
+     "source": "Engadget",
+     "zh": "How to tell if a USB-C port is damaged"
+    },
+    {
+     "title": "Samsung will reportedly reveal its first humanoid robot at CES",
+     "link": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+     "pubDate": "Sun, 29 Nov 2026 17:43:03 +0000",
+     "summary": "The debut will follow up on the company's recently-created robotics division.",
+     "source": "Engadget",
+     "zh": "Samsung will reportedly reveal its first humanoid robot at CES"
+    },
+    {
      "title": "You can save and store your Snapchat memories for free – here's how",
      "link": "https://www.engadget.com/2326372/save-and-store-snapchat-memories-for-free/",
      "pubDate": "Sun, 29 Nov 2026 17:30:00 +0000",
@@ -2008,30 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "NFC tags offer tons of great uses around your house, whether that's in the kitchen, your bedroom or attached to appliances.",
      "source": "Engadget",
      "zh": "10 uses for NFC tags in and around your home"
-    },
-    {
-     "title": "How to block bad ads on your Android phone with an ad blocker",
-     "link": "https://www.engadget.com/2326110/how-to-block-bad-ads-android-phone/",
-     "pubDate": "Sun, 29 Nov 2026 17:00:00 +0000",
-     "summary": "Tired of ads on your Android phone? Learn how to cut down on them using browser settings, ad blockers and Private DNS, plus what to know before getting started.",
-     "source": "Engadget",
-     "zh": "How to block bad ads on your Android phone with an ad blocker"
-    },
-    {
-     "title": "Here's how much it would cost to build a PC similar to the standard PlayStation 5",
-     "link": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5/",
-     "pubDate": "Sun, 29 Nov 2026 16:45:00 +0000",
-     "summary": "Thinking about building a gaming PC to replace the PS5? Find out exactly how much it costs to match the console's performance using new and used parts.",
-     "source": "Engadget",
-     "zh": "Here's how much it would cost to build a PC similar to the standard PlayStation 5"
-    },
-    {
-     "title": "You don't have to let TSA scan your face  — here's what happens if you refuse",
-     "link": "https://www.engadget.com/2326222/tsa-facial-recognition-scan-opt-out-what-happens/",
-     "pubDate": "Sun, 29 Nov 2026 16:30:00 +0000",
-     "summary": "A facial scan at the airport might seem inevitable, but that's far from the case. You can opt out, almost certainly without any major repercussions.",
-     "source": "Engadget",
-     "zh": "You don't have to let TSA scan your face  — here's what happens if you refuse"
     },
     {
      "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
@@ -2178,14 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "Realme 17 Ultra's specs and image surface"
     },
     {
-     "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for",
-     "link": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
-     "pubDate": "Sun, 29 Nov 2026 01:09:02 +0100",
-     "summary": "According to a tipster from South Korea, Apple isn't planning the big upgrades for the iPhone Air 2 everyone is anticipating. Earlier rumors suggested that the company is planning to cram in a second speaker and make the phone even thinner, but the most recent report claims that none of these will a",
-     "source": "GSMArena",
-     "zh": "The iPhone Air 2 won't bring the upgrades everyone is hoping for"
-    },
-    {
      "title": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125",
      "link": "https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/",
      "pubDate": "Sun, 29 Nov 2026 00:05:55 +0000",
@@ -2234,6 +2234,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools",
+     "link": "https://seekingalpha.com/news/4677142-ge-healthcare-seeks-fda-clearance-for-expanded-brain-mri-analysis-tools?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 12:53:47 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools"
+    },
+    {
+     "title": "“T类份额”落地 基金投顾走向服务定价",
+     "link": "http://www.eeo.com.cn/2026/1130/1107747.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:34 +0800",
+     "summary": "日前，基金公司密集发布公告，自11月30日起对旗下部分基金增加针对基金投资顾问业务、为个人投资者设立的T类基金份额（专属于投顾业务的份额类别）。 在受访机构人士看来，“T类份额”落地带来的变化不仅是在收费结构层面，更意味着基金投顾将逐步跳出规模扩张、佣金导向的旧路径，转向比拼资产配置、账户陪伴与长期客户价值的新赛道，买方投顾的信义根基由此进一步夯实。 增设公告密集发布 11月初，中国证券...",
+     "source": "经济观察网",
+     "zh": "“T类份额”落地 基金投顾走向服务定价"
+    },
+    {
+     "title": "央企董事会建设持续做强做优",
+     "link": "http://www.eeo.com.cn/2026/1130/1107746.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:31 +0800",
+     "summary": "“定战略、作决策、防风险、强监督”——近日，国务院国资委举办中央企业董事会工作专题研讨班，对中央企业董事会更好发挥功能作用作出新部署。 作为完善中国特色现代企业制度的重要一环，董事会建设历来是国有企业改革的重要内容之一，其既要解决“有没有”的覆盖问题，更要回答“好不好”的实效问题。 《证券日报》记者从国务院国资委了解到，截至目前，中央企业集团层面已全面建立外部董事占多数的董事会，因企...",
+     "source": "经济观察网",
+     "zh": "央企董事会建设持续做强做优"
+    },
+    {
+     "title": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身",
+     "link": "http://www.eeo.com.cn/2026/1130/1107745.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:24 +0800",
+     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，泰信基金董事长李高峰围绕“技术平权与基金业的百花齐放”发表了主旨演讲。贯穿其发言的一条主线，正是技术平权如何改变公募基金行业的竞争基础。 在李高峰看来，近三年技术层面出现两大值得重视的趋势：人工智能与线上营销。二者看似分属不同领域，却指向同一个结果——技术平权。所谓技术平权，是指算力可以租、模型可以买、平台可以接入，技术手...",
+     "source": "经济观察网",
+     "zh": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身"
+    },
+    {
+     "title": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本",
+     "link": "http://www.eeo.com.cn/2026/1130/1107744.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:22 +0800",
+     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，信达澳亚基金总经理方敬发表题为《让“长钱”成为“长资本”——金融机构如何做强耐心资本》的主旨演讲。 方敬认为，公募基金是连接居民财富与实体经济的重要桥梁，也是长期资金入市的重要载体。做强耐心资本，既是行业服务国家战略的责任所在，也是行业自身高质量发展的现实需要。展望未来，公募基金管理人可从五个方面持续探索。 一是优化...",
+     "source": "经济观察网",
+     "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
+    },
+    {
+     "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
+     "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
+     "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
+     "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
+     "source": "经济观察网",
+     "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
+    },
+    {
      "title": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats",
      "link": "https://seekingalpha.com/news/4677140-spacex-launches-northrop-grumman-cargo-ship-with-iss-supplies-holiday-treats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 12:42:00 -0500",
@@ -2242,60 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats"
     },
     {
-     "title": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942546696.html",
-     "pubDate": "Mon, 30 Nov 2026 01:29:31 +0800",
-     "summary": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会"
-    },
-    {
-     "title": "缅甸中部一客车侧翻坠入山谷 致22死14伤",
-     "link": "http://finance.eastmoney.com/news/11790,202611303942545248.html",
-     "pubDate": "Mon, 30 Nov 2026 01:22:30 +0800",
-     "summary": "缅甸消防部门29日晚发布消息称，当日19时50分曼德勒省彬乌伦镇路段发生一起长途客车侧翻坠入山谷事故，已造成22人死亡、14人受伤。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "缅甸中部一客车侧翻坠入山谷 致22死14伤"
-    },
-    {
      "title": "White House signals tighter chip controls as Nvidia faces congressional scrutiny",
      "link": "https://seekingalpha.com/news/4677138-white-house-signals-tighter-chip-controls-as-nvidia-faces-congressional-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 12:10:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "White House signals tighter chip controls as Nvidia faces congressional scrutiny"
-    },
-    {
-     "title": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实",
-     "link": "http://finance.eastmoney.com/news/1354,202611303942541950.html",
-     "pubDate": "Mon, 30 Nov 2026 01:08:53 +0800",
-     "summary": "SpaceX 回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "SpaceX回应《华盛顿邮报》关于“伊朗部队使用星链”的报道：极其失实"
-    },
-    {
-     "title": "内塔尼亚胡与埃森科特面谈后，“双方将不再举行进一步会晤”",
-     "link": "http://global.eastmoney.com/news/11798,202611303942549965.html",
-     "pubDate": "Mon, 30 Nov 2026 01:08:47 +0800",
-     "summary": "据央视新闻报道，当地时间11月29日，以色列看守政府总理内塔尼亚胡与获以总统授权组阁的正直党领导人埃森科特在特拉维夫举行会面。会后，内塔尼亚胡领导的利库德集团和正直党发表联合声明称，此次会谈以安全简报开场，随后转入关于组建跨阵营大联合政府的讨论。 会谈在务实氛围中进行，双方均努力弥合彼此间存在的巨大分歧。 声明未再披露其他内容。 有消息称，埃森科特在会谈中向内塔尼亚胡表示，他目前更专注于同反对派阵营内的政治伙伴合作，他欢迎内塔尼亚胡领导的利库德集团在新政府正式成立后再加入。 他还表示，双方将不再举行进一步会晤。 另据新华社援引以色列媒体29日报道，内塔尼亚胡与艾森科特就组建“民族团结政府”举行",
-     "source": "东方财富股票",
-     "zh": "内塔尼亚胡与埃森科特面谈后，“双方将不再举行进一步会晤”"
-    },
-    {
-     "title": "西班牙选举：内政部初步数据显示，截至下午6点，选民投票率为67.7%，而2023年为53.1%",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942539952.html",
-     "pubDate": "Mon, 30 Nov 2026 01:06:27 +0800",
-     "summary": "西班牙选举：内政部初步数据显示，截至下午6点，选民投票率为67.7%，而2023年为53.1%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "西班牙选举：内政部初步数据显示，截至下午6点，选民投票率为67.7%，而2023年为53.1%"
-    },
-    {
-     "title": "SpaceX就《华盛顿邮报》报道回应：我们几周前就告知《华盛顿邮报》，他们的报道不实",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942539872.html",
-     "pubDate": "Mon, 30 Nov 2026 01:06:27 +0800",
-     "summary": "SpaceX 就《华盛顿邮报》报道回应：我们几周前就告知《华盛顿邮报》，他们的报道不实。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "SpaceX就《华盛顿邮报》报道回应：我们几周前就告知《华盛顿邮报》，他们的报道不实"
     },
     {
      "title": "OPEC+ delays capacity review as oil quota dispute clouds 2027 outlook",
@@ -2370,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
     },
     {
-     "title": "Global markets rise as AI stocks rebound",
-     "link": "https://seekingalpha.com/news/4677127-global-markets-rise-as-ai-stocks-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 09:35:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Global markets rise as AI stocks rebound"
-    },
-    {
      "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
      "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
      "pubDate": "Sun, 29 Nov 2026 14:28:45 GMT",
@@ -2434,14 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "Europe needs to learn to choose greed over fear"
     },
     {
-     "title": "第八届粤港澳大湾区金融发展论坛举办",
-     "link": "http://www.eeo.com.cn/2026/1129/1107728.shtml",
-     "pubDate": "Sun, 29 Nov 2026 20:52:11 +0800",
-     "summary": "本报讯 （记者李冰）2026年11月28日，第八届粤港澳大湾区金融发展论坛在广东佛山举办。论坛围绕“开创‘十五五’粤港澳大湾区金融高质量发展新局面”主题，多位与会专家发表观点。 中国人民银行原副行长李东荣表示，要推动大湾区金融向更高质量发展。一是金融为民，持续夯实湾区民生金融服务体系。二是赋能科创企业，不断构建适配湾区特征的科技金融支撑体系。三是以数字技术为支撑，提升跨境要素（如资金、信用、商贸等...",
-     "source": "经济观察网",
-     "zh": "第八届粤港澳大湾区金融发展论坛举办"
-    },
-    {
      "title": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连",
      "link": "https://wallstreetcn.com/articles/3786940",
      "pubDate": "Sun, 29 Nov 2026 20:38:21 +0800",
@@ -2472,6 +2456,22 @@ window.INDUSTRY_DATA = {
      "summary": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
      "source": "Financial Times",
      "zh": "Democrats to target tax loophole beloved by US tech billionaires"
+    },
+    {
+     "title": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元",
+     "link": "https://wallstreetcn.com/articles/3786939",
+     "pubDate": "Sun, 29 Nov 2026 19:56:21 +0800",
+     "summary": "随着韩国股市经历剧烈波动，韩国金融业正考虑大幅增加资金承诺， 韩国股市救市基金规模有望翻倍至约20万亿韩元（约合150亿美元） 。 据彭博社11月29日报道，韩联社援引行业消息人士报道， 韩国五大金融集团正考虑将各自对稳定基金的承诺出资额度提高至最高2万亿韩元 。加上其他贷款机构、保险公司和证券公司的资金承诺，这一举措将使该基金目前10.76万亿韩元的承诺资本规模接近翻倍。 这一救市举措的酝酿背景是韩国基准股指Kospi在2026年经历了罕见的暴涨与暴跌。在创纪录的 1540亿美元外资流出 的冲击下，该指数在抹去由全球人工智能交易热潮带来的大部分涨幅后，引发了市场对2027年前景的担忧。 韩国",
+     "source": "华尔街见闻",
+     "zh": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元"
+    },
+    {
+     "title": "11月29日晚间沪深上市公司重大事项公告最新快递",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942501211.html",
+     "pubDate": "Sun, 29 Nov 2026 19:32:23 +0800",
+     "summary": "沪深两市多家上市公司11月29日晚间发布公司公告，以下为重要公告汇总。 【品大事】 光弘科技 ：正积极评估在区内新设生产场地的可行性 有投资者在互动平台向 光弘科技 (300735)提问：据了解， 光弘科技 拟在广东惠州新添一个生产基地，未来可专门用于算力相关产品的生产，公司是否正在筹备这一事项，未来算力业务的增量是否巨大？对此，光弘科技11月29日回复，随着算力时代硬件需求的不断提升，尤其是国产算力产业链的发展，公司正大力推动算力相关业务的产能建设。公司已在惠州大亚湾和深圳坪山为相关业务预留了较大的空间，但可以预见，随着客户产品品类和订单量的增加，未来两到三年内，公司仍需更大的场地方可满足客",
+     "source": "东方财富资讯",
+     "zh": "11月29日晚间沪深上市公司重大事项公告最新快递"
     }
    ]
   },

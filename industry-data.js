@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 12:32:03",
+ "generated_at": "2026/11/29 12:51:45",
  "recent_days": 7,
  "industries": [
   {
@@ -258,52 +258,52 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production",
-     "link": "https://www.digitimes.com/news/a20261127PD209/lithium-production-cobalt-materials-gallium.html",
-     "pubDate": "Sat, 28 Nov 2026 07:20:57 GMT",
-     "summary": "Debate over critical minerals has centered on metals and metalloids such as lithium, cobalt, rare earths, graphite, gallium, and germanium, as if geopolitical rivalry played out only in battery electrodes and chip epitaxial materials. A less visible but equally fragile supply chain sits behind semic",
+     "title": "Huawei takes premium driving technology mainstream as ADAS competition intensifies",
+     "link": "https://www.digitimes.com/news/a20261127VL204/competition-huawei-automotive-adas-technology.html",
+     "pubDate": "Sun, 29 Nov 2026 04:28:27 GMT",
+     "summary": "As competition surrounding intelligent-driving systems intensifies following successive technological advances, China's automotive landscape is undergoing a substantive shift in how value is defined, with Level 2 (L2) assisted driving increasingly regarded as a standard automotive feature rather tha",
      "source": "DIGITIMES",
-     "zh": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production"
+     "zh": "Huawei takes premium driving technology mainstream as ADAS competition intensifies"
     },
     {
-     "title": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth",
-     "link": "https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html",
-     "pubDate": "Sat, 28 Nov 2026 07:20:38 GMT",
-     "summary": "The Global Electronics Association says shortages across the printed circuit board supply chain are intensifying, with companies in the automotive, industrial, medical, and telecommunications sectors reporting that surging AI demand is consuming limited capacity. The resulting extended lead times an",
+     "title": "WUS Printed Circuit eyes 50% AI revenue share by 2027",
+     "link": "https://www.digitimes.com/news/a20261127PD219/wus-2027-revenue-hpc-2026.html",
+     "pubDate": "Sun, 29 Nov 2026 04:28:12 GMT",
+     "summary": "WUS Printed Circuit expects AI and high-performance computing (HPC) to account for more than 50% of revenue by 2027 as its products expand from cloud AI into physical AI, including autonomous vehicles and humanoid robots. The company said the segment already represented 42% of revenue in the first t",
      "source": "DIGITIMES",
-     "zh": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth"
+     "zh": "WUS Printed Circuit eyes 50% AI revenue share by 2027"
     },
     {
-     "title": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
-     "link": "https://www.digitimes.com/news/a20261127VL214/ai-server-capacity-manufacturing-regulation-nvidia-taiwan.html",
-     "pubDate": "Sat, 28 Nov 2026 07:20:01 GMT",
-     "summary": "For Taiwan's AI-server manufacturers, Southeast Asia has long represented an industrial hedge against the geopolitical uncertainties surrounding US-China technological competition.",
+     "title": "WinWay says 2027 capacity doubling still won't meet AI demand",
+     "link": "https://www.digitimes.com/news/a20261127PD222/demand-capacity-2027-supplier-2026.html",
+     "pubDate": "Sun, 29 Nov 2026 04:27:58 GMT",
+     "summary": "Test interface supplier WinWay Technology said strong global semiconductor demand for AI, high-performance computing (HPC), and ASICs pushed its cumulative revenue for the first three quarters of 2026 past NT$10 billion ahead of schedule. However, capacity constraints have caused the company to miss",
      "source": "DIGITIMES",
-     "zh": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge"
+     "zh": "WinWay says 2027 capacity doubling still won't meet AI demand"
     },
     {
-     "title": "Samsung, SK Hynix pursue different DRAM designs",
-     "link": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
-     "pubDate": "Sat, 28 Nov 2026 07:19:27 GMT",
-     "summary": "Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminates the capacitor altogether.",
+     "title": "Analysis: Implementation of zero tariffs on US cars face hurdles in Taiwan",
+     "link": "https://www.digitimes.com/news/a20261127PD214/taiwan-investigation-2027-government-market.html",
+     "pubDate": "Sun, 29 Nov 2026 04:27:42 GMT",
+     "summary": "The US has released its Section 301 investigation report on structural overcapacity, proposing a 15% tariff for Taiwan without stacking on existing duties. Taiwan's vice premier Li-chun Cheng said on November 26 that relevant agencies, including the Ministry of Transportation and Communications (MOT",
      "source": "DIGITIMES",
-     "zh": "Samsung, SK Hynix pursue different DRAM designs"
+     "zh": "Analysis: Implementation of zero tariffs on US cars face hurdles in Taiwan"
     },
     {
-     "title": "Samsung hesitates to take on Nvidia in robot chips",
-     "link": "https://www.digitimes.com/news/a20261127VL217/samsung-robot-chips-nvidia-demand.html",
-     "pubDate": "Sat, 28 Nov 2026 07:19:12 GMT",
-     "summary": "South Korea asked Samsung Electronics in October to develop a domestic alternative to Nvidia's Jetson Thor robotics computing platform, but the chipmaker expressed reservations over market demand, South Korean broadcaster MTN reported, citing a government official.",
+     "title": "Column: Rare-earth magnets, roller screws top the list of robot supply chain bottlenecks outside China",
+     "link": "https://www.digitimes.com/news/a20261127PD208/robot-supply-chain-sensor-capacity-materials.html",
+     "pubDate": "Sun, 29 Nov 2026 04:26:06 GMT",
+     "summary": "Outside China, the hardest problems in the robot supply chain are not single components but a combination of high-precision machining and mass-production yields, electromechanical integration, sensor calibration, and customer certification. The most severe component shortages are in rare-earth perma",
      "source": "DIGITIMES",
-     "zh": "Samsung hesitates to take on Nvidia in robot chips"
+     "zh": "Column: Rare-earth magnets, roller screws top the list of robot supply chain bottlenecks outside China"
     },
     {
-     "title": "LG AI Research targets data and model bottlenecks in smart manufacturing",
-     "link": "https://www.digitimes.com/news/a20261126PD233/data-lg-adoption-manufacturing-materials.html",
-     "pubDate": "Sat, 28 Nov 2026 07:18:59 GMT",
-     "summary": "LG AI Research is automating data preparation, building expert foundation models, and setting up an autonomous laboratory to ease the burden on companies that want to deploy AI and keep using it, particularly in manufacturing.",
+     "title": "Silicon Valley's capital-tech mix holds an edge, leaving Taiwan startups behind",
+     "link": "https://www.digitimes.com/news/a20261127PD207/silicon-valley-taiwan-california-ipo-fundraising.html",
+     "pubDate": "Sun, 29 Nov 2026 04:25:27 GMT",
+     "summary": "California's Silicon Valley and the San Francisco Bay Area command a distinct structural advantage, having incubated or anchored the headquarters of the world's premier technology enterprises. This dominance is sustained by an ecosystem rich in risk-tolerant venture capital, elite artificial intelli",
      "source": "DIGITIMES",
-     "zh": "LG AI Research targets data and model bottlenecks in smart manufacturing"
+     "zh": "Silicon Valley's capital-tech mix holds an edge, leaving Taiwan startups behind"
     },
     {
      "title": "GTA: Grand Three Assumptions",
@@ -466,6 +466,22 @@ window.INDUSTRY_DATA = {
      "zh": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects"
     },
     {
+     "title": "Blog Review: Nov. 25",
+     "link": "https://semiengineering.com/blog-review-nov-25-3/",
+     "pubDate": "Wed, 25 Nov 2026 08:01:39 +0000",
+     "summary": "PCIe SVC; co-packaged optics; liquid-cooled data center model; LUT-GEMM; automotive traceability. The post Blog Review: Nov. 25 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Blog Review: Nov. 25"
+    },
+    {
+     "title": "Chip Industry Technical Paper Roundup: Nov. 25",
+     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/",
+     "pubDate": "Wed, 25 Nov 2026 08:01:01 +0000",
+     "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The post Chip Industry T",
+     "source": "Semiconductor Engineering",
+     "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
+    },
+    {
      "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
      "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
      "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
@@ -480,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
     }
    ]
   },
@@ -1730,12 +1738,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持",
+     "link": "https://www.ithome.com/1/034/087.htm",
+     "pubDate": "Sun, 29 Nov 2026 04:42:43 GMT",
+     "summary": "IT之家 11 月 29 日消息，据外媒 Wccftech 今天（29 日）凌晨报道，初代《寂静岭》刚推出支持光线追踪等现代渲染技术的原生 PC 移植版没几天，科乐美旗下经典生存恐怖系列的另一部作品《寂静岭 3》也迎来了玩家社区制作的大规模升级项目。 这项粉丝自制重制项目名叫《寂静岭 3：决定版》，针对 2003 年推出的 PC 版进行了 全面现代化改造 。项目采用静态重编译技术，搭配原生 64 位 DirectX 12 运行环境，并加入了多项现代图形技术。 项目开发者为 heather.masonn ，目标是在不要求玩家额外安装多个独立社区模组的情况下，解决《寂静岭 3》原版 PC 移植版的",
+     "source": "IT之家",
+     "zh": "玩家自制免费《寂静岭 3：决定版》问世：光追、DLSS、FSR、帧生成统统支持"
+    },
+    {
+     "title": "India&apos;s free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register)",
+     "link": "https://www.techmeme.com/261128/p13#a261128p13",
+     "pubDate": "Sat, 28 Nov 2026 23:35:00 -0500",
+     "summary": "Simon Sharwood / The Register : India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch &nbsp; &mdash;&nbsp; India's Digital Infrastructure for Governance Impact and Transformation tool can leak data&",
+     "source": "Techmeme",
+     "zh": "India&apos;s free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register)"
+    },
+    {
+     "title": "一箭四星：长征六号丙遥三运载火箭发射成功",
+     "link": "https://www.ithome.com/1/034/086.htm",
+     "pubDate": "Sun, 29 Nov 2026 04:34:35 GMT",
+     "summary": "IT之家 11 月 29 日消息，据央视新闻报道，北京时间 2026 年 11 月 29 日 11 时 53 分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，将天基云技术验证 01 星、02 星，中科卫星 12 星、13 星共 4 颗卫星送入预定轨道，飞行试验任务取得圆满成功。 此次任务是长征系列运载火箭的第 683 次飞行。",
+     "source": "IT之家",
+     "zh": "一箭四星：长征六号丙遥三运载火箭发射成功"
+    },
+    {
+     "title": "宝马重申不支持苹果 CarPlay Ultra：希望用户数据留在自家系统内保障安全",
+     "link": "https://www.ithome.com/1/034/084.htm",
+     "pubDate": "Sun, 29 Nov 2026 04:30:03 GMT",
+     "summary": "IT之家 11 月 29 日消息，宝马去年就明确表态，没有计划支持苹果的 CarPlay Ultra 平台，评价该平台“没有那么吸引人”。 本周在一次新采访中，这家车企重申该决定，称背后核心考量是将用户数据留在企业内部，以此实现更高的安全性。 2025 年 9 月的一场媒体活动上，宝马用户界面与用户体验开发高级副总裁斯特凡 · 杜拉赫（Stephan Durach）被问及 CarPlay Ultra 时说道：“就我目前看到的情况而言，它并没有那么亮眼。坦白说，我们拥有专属的屏幕硬件与显示方案，我坚信我们这套方案功能要强得多。” 苹果原本也没有把宝马列为 CarPlay Ultra 合作厂商，因",
+     "source": "IT之家",
+     "zh": "宝马重申不支持苹果 CarPlay Ultra：希望用户数据留在自家系统内保障安全"
+    },
+    {
      "title": "澳新用户订阅AI工具，Stripe回款周期压得慌，该换本地支付吗？",
      "link": "https://www.baijing.cn/question/639042",
      "pubDate": "Sun, 29 Nov 2026 04:26:34 +0000",
      "summary": "我们做AI写作助手独立站，主攻澳大利亚和新西兰，团队5人，月流水刚过1.2万澳元。目前用Stripe收款，澳洲本地卡成功率还行，但新西兰用户拒付率接近9%，而且Stripe回款要7个自然日，现金流很紧。试过加PayPal，转化没明显提升，反而多了一层跳失。现在纠结要不要接Afterpay或本地银行转账这类方式，但担心接入成本和订阅续费扣款不稳定。像我们这种订阅制AI工具，在澳新市场到底该优先保回款速度还是保支付覆盖率？",
      "source": "白鲸出海",
      "zh": "澳新用户订阅AI工具，Stripe回款周期压得慌，该换本地支付吗？"
+    },
+    {
+     "title": "张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的",
+     "link": "https://www.ithome.com/1/034/083.htm",
+     "pubDate": "Sun, 29 Nov 2026 04:22:44 GMT",
+     "summary": "IT之家 11 月 29 日消息，在 28 日的“2026 关注流舞蹈盛典”活动中，搜狐创始人、董事局主席兼 CEO 张朝阳回应了搜狐不做大模型的选择。他坦言，2022 年大模型取得新技术突破之后，所有企业都在进入， 庆幸当时没有进场 。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。 张朝阳进一步说道：“看到国内外大模型行业的巨额算力投入，我们看起来是有点后怕， 这个钱是烧不完的 。” 另一方面，张朝阳依然看好 AI 技术本身的前景，认为其能够 帮助人类解决诸多问题 。然而，至于投资是否过热及“淘金热”能否赚到钱，又是另一回事。“有人直接下场淘金，有人为淘金者提供铲子，还有",
+     "source": "IT之家",
+     "zh": "张朝阳：“有点庆幸”搜狐没做大模型，这个钱是烧不完的"
+    },
+    {
+     "title": "宝马 BMW 5 系曜影限量版新车官图发布，全国限量 2,000 台",
+     "link": "https://www.ithome.com/1/034/082.htm",
+     "pubDate": "Sun, 29 Nov 2026 04:19:47 GMT",
+     "summary": "IT之家 11 月 29 日消息，宝马中国官方微博今日放出了 BMW 5 系曜影限量版官图， 新车全国限量 2,000 台 。 BMW 国产车型中首次涂装个性化定制磨砂深灰色车漆，凸显车身线条力量感。 BMW 5 系长轴距版车型首次应用个性化定制 Merino 真皮内饰，天然细腻纹理与层次丰富的双色设计。 IT之家查询获悉，在 11 月 27 日开幕的 2026 广州车展上，宝马 5 系曜影限量版正式亮相。新车基于在售宝马 5 系打造，对外观和内饰进行了专属调整升级。动力方面， 新车与在售车型一致，依然搭载了 2.0T 汽油发动机 +48V 轻混系统 。 宝马 5 系曜影限量版基本延续在售车型",
+     "source": "IT之家",
+     "zh": "宝马 BMW 5 系曜影限量版新车官图发布，全国限量 2,000 台"
     },
     {
      "title": "微信输入法 iOS 版 TestFlight 更新 4.0.2 版本，支持语音免跳转模式输入",
@@ -1802,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "美团，画地为牢？"
     },
     {
-     "title": "彭博社记者施赖尔：《GTA 6》故事或地图扩展包有望随在线模式一同发布",
-     "link": "https://www.ithome.com/1/034/080.htm",
-     "pubDate": "Sun, 29 Nov 2026 04:07:06 GMT",
-     "summary": "IT之家 11 月 29 日消息，《GTA Online》推出续作似乎已是大势所趋。与此同时，彭博社记者杰森 · 施赖尔认为，《GTA 6》也有望 获得剧情扩展和地图扩展内容 。 施赖尔在 YouTube 播客《Pablo Torre Finds Out》中透露，R 星方面称，开发下一款《GTA》不必再耗费 8 年时间。由于大量技术可以沿用，《GTA 7》或许会比玩家预想的更早到来。与此同时，沿用现有技术也可能让《GTA 6》更快迎来新内容。 施赖尔将这种开发思路称为“横向扩展”， 即以更快的速度推出更多内容 。他认为，与 2001 年《GTA 3》之后的情况颇为相似：《GTA：罪恶都市》在不",
-     "source": "IT之家",
-     "zh": "彭博社记者施赖尔：《GTA 6》故事或地图扩展包有望随在线模式一同发布"
-    },
-    {
      "title": "Shopee 巴西站的葡语素材，为什么本地买家对「包邮时效」的接受度差这么多？",
      "link": "https://www.baijing.cn/question/639041",
      "pubDate": "Sun, 29 Nov 2026 04:04:26 +0000",
@@ -1818,28 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "Shopee 巴西站的葡语素材，为什么本地买家对「包邮时效」的接受度差这么多？"
     },
     {
-     "title": "主机硬件装入 3D 打印外壳，创作者将 Xbox 360 改装为掌机",
-     "link": "https://www.ithome.com/1/034/078.htm",
-     "pubDate": "Sun, 29 Nov 2026 03:53:29 GMT",
-     "summary": "IT之家 11 月 29 日消息，有人造出了一台 Xbox 360 掌机，而且并不是在现代便携设备上用模拟器运行 Xbox 360 游戏。 IT之家注意到，这个个头夸张的作品，搭载原汁原味的 Xbox 360 主机硬件，被重新封装在 3D 打印定制外壳里，自带屏幕、操控组件和供电模块。称它“便携”多少有点勉强，但能看到这样的作品诞生，实在让人眼前一亮。 知名 Youtube 创作者彼得 · 克内特（Peter Knetter）此前就改造过便携版 PS4、任天堂 64，还有《刺猬暗影》专属便携 GameCube。这次他把目标对准微软口碑出众的 Xbox 360，把它改造成了一台分量十足的便携设备",
-     "source": "IT之家",
-     "zh": "主机硬件装入 3D 打印外壳，创作者将 Xbox 360 改装为掌机"
-    },
-    {
      "title": "淘宝京东们，挡住了美国“穷鬼折扣店”入华收割",
      "link": "https://www.huxiu.com/article/4909268.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 11:53:22 +0800",
      "summary": "本文来自微信公众号： 木禾商业财经 ，作者：何文顾 CK衣服两折、拉夫劳伦衬衫三折、古驰围巾五折……今年8月，美国最大的“软折扣大牌零售商”TJX宣布将加速全球开店，目标是使存量+新增店铺达到7500家（目前5000多家），重点开拓欧洲、北美、澳洲，但计划里暂时没有折扣经济正迎来风口的中国。 原因之一被分析为，中国电商竞争太激烈，中国消费者已对“天天持续的打折”心生麻痹。 霉霉也爱来这里“捡垃圾” 无论是国内的小红书，还是海外的社交媒体，TJX集团旗下、知名度最高的软折扣零售店T.J.Maxx，是一个热门的购物打卡地。 这里集满轻奢手袋、服饰、家居大牌新品尾货或库存。据说国内时下被称为中产三宝",
      "source": "虎嗅",
      "zh": "淘宝京东们，挡住了美国“穷鬼折扣店”入华收割"
-    },
-    {
-     "title": "我国自主研制的新一代军用大型运输机运-20B 抵达珠海，将首次亮相中国航展",
-     "link": "https://www.ithome.com/1/034/077.htm",
-     "pubDate": "Sun, 29 Nov 2026 03:51:30 GMT",
-     "summary": "IT之家 11 月 29 日消息，第十六届中国国际航空航天博览会将于 12 月 7 日至 13 日在珠海举办。 据央视军事报道， 今天，运-20B 抵达珠海，将首次亮相中国航展 。运-20B 是我国自主研制的新一代军用大型运输机，在运-20A 基础上换装国产发动机，可执行各种物资和人员长距离空中战略投送任务。 空军采取“飞行展示 + 地面静态展示”相结合方式选派 33 型 60 余件装备参展 。 飞行展示方面，中国空军八一飞行表演队将与俄罗斯联邦空天军“勇士”飞行表演队、阿联酋空军“骑士”飞行表演队同场炫舞蓝天；歼-35A、歼-20A、歼-16、运-20B、运油-20A 等多型国产主战装备将分",
-     "source": "IT之家",
-     "zh": "我国自主研制的新一代军用大型运输机运-20B 抵达珠海，将首次亮相中国航展"
     },
     {
      "title": "AI进工厂，具体解决什么问题？",
@@ -1882,28 +1914,12 @@ window.INDUSTRY_DATA = {
      "zh": "审稿人匿名的时代结束了，Claude一句话就能找出谁是谁"
     },
     {
-     "title": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划",
-     "link": "https://www.ithome.com/1/034/076.htm",
-     "pubDate": "Sun, 29 Nov 2026 03:11:25 GMT",
-     "summary": "IT之家 11 月 29 日消息，2026 开源鸿蒙技术大会昨日在南京举行。据爱玛电动车官方公众号消息，爱玛科技与全球智慧物联网联盟（GIIC）、华为终端，三方联合签署合作备忘录，正式加入“鸿图计划” ，启动开源鸿蒙在爱玛科技产品端的规模化搭载计划 。 ▲ 图源：爱玛电动车官方公众号 据介绍， 双方将围绕开源鸿蒙在两轮车整车智能化方向开展合作探索 。继安博会之后，爱玛黑翼旗舰新品在本次技术大会上再度公开亮相。其中，爱玛黑翼旗舰新品的部分版本， 搭载上海海思 AI 视觉芯片、拥有行业首个 AI 纯视觉辅助驾驶系统、并行业率先搭载 HUAWEI HiCar 互联 。 ▲ 图源：爱玛电动车官方公众号",
-     "source": "IT之家",
-     "zh": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划"
-    },
-    {
      "title": "印度短剧 App 单集完播率 38%，广告变现该先补内容还是先换聚合？",
      "link": "https://www.baijing.cn/question/639039",
      "pubDate": "Sun, 29 Nov 2026 03:10:41 +0000",
      "summary": "印度市场短剧 App 上线 4 个月，日活 6 万左右，团队 9 人，主要靠激励视频和插屏变现。最近一周 eCPM 从 0.9 美元掉到 0.55 美元，单集完播率只有 38%，第 3 集流失明显。已经试过接入两家聚合平台做瀑布流比价，也调整过前贴片位置，但收益没回来。现在卡在内容侧：印地语和泰米尔语剧集各占一半，采购和自制混着来，备货节奏跟不上投放，退货率（用户次日不回访）接近 70%。想先确认判断标准：这种完播和 eCPM 双降的情况，应该优先补内容库存还是先换变现聚合？",
      "source": "白鲸出海",
      "zh": "印度短剧 App 单集完播率 38%，广告变现该先补内容还是先换聚合？"
-    },
-    {
-     "title": "零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务",
-     "link": "https://www.ithome.com/1/034/074.htm",
-     "pubDate": "Sun, 29 Nov 2026 03:00:41 GMT",
-     "summary": "IT之家 11 月 29 日消息，零跑汽车官方微博今日宣布，零跑 D19 整装集结， 将执行神舟二十三返回搜救保障任务 。 据IT之家此前报道，零跑汽车旗下 D 系列首款车型 —— 零跑 D19 在今年 4 月 16 日正式上市并开启交付 ，官方指导价格区间为 21.98-26.98 万元。 作为品牌旗舰级产品，D19 基于 LEAP 4.0 技术架构打造，定位大型 SUV，提供 6 座与 7 座两种空间布局。整车尺寸为 5252/1995/1780mm，轴距达 3110mm，侧面采用纯平侧窗、隐藏式门把手及曲面车身设计，全系标配 21 英寸多规格轮圈。 零跑 D19 提供增程与纯电两种动力形",
-     "source": "IT之家",
-     "zh": "零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务"
     },
     {
      "title": "非洲短剧本地化：同一剧本在尼日利亚和肯尼亚的素材接受度差在哪？",
@@ -1925,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Attention Kmart shoppers – music played over the store PA",
      "link": "https://www.attentionshoppers.net/",
      "pubDate": "Sun, 29 Nov 2026 02:24:23 +0000",
-     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 47 # Comments: 12",
+     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 69 # Comments: 15",
      "source": "Hacker News",
      "zh": "Attention Kmart shoppers – music played over the store PA"
     },
@@ -1957,17 +1973,9 @@ window.INDUSTRY_DATA = {
      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
      "pubDate": "Sun, 29 Nov 2026 01:14:32 +0000",
-     "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 17 # Comments: 0",
      "source": "Hacker News",
      "zh": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan"
-    },
-    {
-     "title": "Cryptography Incident Review Group",
-     "link": "https://cirg.org/",
-     "pubDate": "Sun, 29 Nov 2026 01:10:45 +0000",
-     "summary": "Article URL: https://cirg.org/ Comments URL: https://news.ycombinator.com/item?id=50683945 Points: 18 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Cryptography Incident Review Group"
     }
    ]
   },
@@ -2226,28 +2234,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "芯爱科技完成IPO辅导备案！比亚迪、OPPO系平台等产业资本在列",
+     "link": "http://finance.eastmoney.com/news/11219,202611293942443610.html",
+     "pubDate": "Sun, 29 Nov 2026 12:40:00 +0800",
+     "summary": "芯爱科技迈出对接资本市场的关键一步。 证监会网站显示，芯爱科技（南京）股份有限公司（简称“芯爱科技”）近日 完成IPO辅导备案 ，辅导机构为 国泰海通 证券。辅导备案报告显示，公司注册资本10.87亿元，注册地位于南京市浦口区，目前无控股股东。 芯爱科技是国内高阶IC封装基板供应商。天眼查信息显示，公司股东包括 比亚迪 、OPPO集团成员巡星投资（重庆）有限公司，以及 蓝思科技 创始人周群飞实际控制的长沙群欣投资咨询有限公司。近期公司宣布完成A2轮 近15亿元融资 ， 胜宏科技 、 瑞芯微 等产业战略投资方参与其中。 明星股东 云集 天眼查显示，芯爱科技背后站着一众重量级产业资本。在既有股东名",
+     "source": "东方财富股票",
+     "zh": "芯爱科技完成IPO辅导备案！比亚迪、OPPO系平台等产业资本在列"
+    },
+    {
+     "title": "以军和犹太定居者袭击约旦河西岸多地",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942445924.html",
+     "pubDate": "Sun, 29 Nov 2026 12:35:16 +0800",
+     "summary": "据巴勒斯坦方面11月28日消息，以色列军队和犹太定居者在巴勒斯坦约旦河西岸多地发动袭击，造成人员伤亡。据悉，在纳布卢斯附近一座村庄，袭击导致1人死亡、1人受伤。 在拉姆安拉附近一座村庄，犹太定居者在以军保护下发起袭击，造成2名巴勒斯坦人受伤。该村村委会负责人表示，犹太定居者企图强行清理土地以新建定居点。 此外，犹太定居者还在希伯伦、伯利恒等地附近的村庄发动袭击。（央视新闻） （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "以军和犹太定居者袭击约旦河西岸多地"
+    },
+    {
+     "title": "法国经济增长欧洲垫底，第三季度GDP 环比下降0.2% ，标普将法国主权信用评级展望下调至“负面”",
+     "link": "http://finance.eastmoney.com/news/1352,202611293942445633.html",
+     "pubDate": "Sun, 29 Nov 2026 12:32:37 +0800",
+     "summary": "法国官方机构当地时间11月27日发布的经济数据显示，法国经济表现低迷，今年第三季度经济环比下降0.2%。 中新社报道，根据法国国家统计与经济研究所（INSEE）当天公布的经济统计，法国第三季度国内生产总值（GDP） 环比下降0.2% ，与此前公布的初步数据相比下调0.1个百分点。法国经济今年前三个季度的环比统计均未能录得正增长，全年经济表现难言乐观。 相关统计数据显示，法国第三季度经济萎缩主要归因于投资下滑及出口下降。统计报告还提及当前法国财政压力，指出第三季度法国的公共支出增加37亿欧元，主要受到社会福利支出以及国债利息支出增加的推动。 法国BFM电视台分析称，法国官方若仍试图实现目前设定的",
+     "source": "东方财富股票",
+     "zh": "法国经济增长欧洲垫底，第三季度GDP 环比下降0.2% ，标普将法国主权信用评级展望下调至“负面”"
+    },
+    {
+     "title": "证券、基金公司积极运用互换便利工具 实际投放金额已超1/3",
+     "link": "http://finance.eastmoney.com/news/1350,202611293942443498.html",
+     "pubDate": "Sun, 29 Nov 2026 12:31:35 +0800",
+     "summary": "11月3日，中国人民 银行 、中国证监会联合启动了第三批互换便利操作，共31家证券基金公司参与，操作金额1000亿元，规模远超前两次操作。据了解，目前实际投放金额已超1/3，落地速度明显加快。相关资金在市场波动期间发挥了积极稳市作用。 （文章来源：新华财经）",
+     "source": "东方财富股票",
+     "zh": "证券、基金公司积极运用互换便利工具 实际投放金额已超1/3"
+    },
+    {
+     "title": "几十万黄金在车顶体验“兜风”……女子驾车开了一路，回家才猛然想起……",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942445811.html",
+     "pubDate": "Sun, 29 Nov 2026 12:30:38 +0800",
+     "summary": "11月19日晚9时许，杭州一女子将 价值约40万元的 黄金 饰品 放在车顶，竟忘拿便直接开车回家，直到停进小区才猛然想起！ 当事人原路返回无果后，报警求助。 接警后，民警李宏启迅速赶到现场。 结合行车路线，民辅警循线查找，终于在高架旁路面发现了散落的包裹。看着金灿灿的 饰品 散落在车流中，大家揪心不已。在做好安全防护后，民辅警连夜一点点将 约270克 黄金 全部找回 。 11月23日上午，当事人专程送来“人民卫士为民解难”锦旗，为连夜挽回损失的民辅警点赞。 来源：杭州日报 （文章来源：上观新闻）",
+     "source": "东方财富股票",
+     "zh": "几十万黄金在车顶体验“兜风”……女子驾车开了一路，回家才猛然想起……"
+    },
+    {
+     "title": "SK海力士员工，人均全年奖金或近400万元",
+     "link": "http://finance.eastmoney.com/news/1416,202611293942445446.html",
+     "pubDate": "Sun, 29 Nov 2026 12:30:00 +0800",
+     "summary": "存储芯片 行情持续火热， SK海力士 、三星 半导体 三季度盈利暴增，两家公司的员工也将收获丰厚奖金。 据韩国媒体ChosunBiz报道，据估算，仅今年第三季度， SK海力士 员工人均计提绩效奖金就达到2.3亿韩元（约合114.8万元人民币）。截至9月，员工累计人均计提奖金升至5.02亿韩元（约合250.5万元人民币）。若全年营业利润达到券商预测值， 人均奖金将增至约7.85亿韩元（约合391.7万元人民币） 。 报道称，由于 SK海力士 已计提将于明年初发放的奖金及各类薪酬，截至9月末，公司应付职工薪酬余额突破15万亿韩元（约合748.95亿元人民币）。 SK海力士和三星 电子 2026年第",
+     "source": "东方财富股票",
+     "zh": "SK海力士员工，人均全年奖金或近400万元"
+    },
+    {
      "title": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶",
      "link": "http://www.eeo.com.cn/2026/1129/1107136.shtml",
      "pubDate": "Sun, 29 Nov 2026 12:13:13 +0800",
      "summary": "建设现场。受访单位...",
      "source": "经济观察网",
      "zh": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶"
-    },
-    {
-     "title": "以媒：阿拉伯裔政党领导人“承认哈马斯是恐怖组织”",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942442628.html",
-     "pubDate": "Sun, 29 Nov 2026 11:53:17 +0800",
-     "summary": "以色列阿拉伯裔政党联合阿拉伯党领导人曼苏尔·阿巴斯28日晚在接受以色列第12频道电视台采访时，以间接方式认可了将巴勒斯坦伊斯兰抵抗运动（哈马斯）列为“恐怖组织”。 阿巴斯在采访中谈及他所在政党共同发起的一项法案，以调查2023年10月7日哈马斯袭击事件，该法案将哈马斯称为“恐怖组织”。以色列媒体普遍将这段问答解读为阿巴斯“亲口承认哈马斯是恐怖组织”。 以色列媒体称，阿巴斯此前拒绝将哈马斯定义为“恐怖组织”，这是以色列阿拉伯政党立场的一次重大转变，此举可能为他的政党加入联盟推翻看守总理内塔尼亚胡铺平道路。 获以色列总统授权组阁的正直党领导人艾森科特对其寻求组建的联合政府政党联盟提出了4项先决条件",
-     "source": "东方财富股票",
-     "zh": "以媒：阿拉伯裔政党领导人“承认哈马斯是恐怖组织”"
-    },
-    {
-     "title": "开机广告禁令落地 电视观众还会回来吗？",
-     "link": "http://hk.eastmoney.com/news/11362,202611293942442560.html",
-     "pubDate": "Sun, 29 Nov 2026 11:37:00 +0800",
-     "summary": "11月27日，国家广电总局第17号令、第18号令正式施行，明确有线电视和IPTV运营服务提供者 不得播放开机广告 。然而，新规实施首日，部分消费者发现，打开电视，熟悉的广告画面依然存在。 有媒体记者28日对长虹、海信、小米、三星等10个品牌的电视进行实测，发现只有小米电视开机后仍进入广告页面。对此，小米客服回应称，小米电视属于互联网OTT电视，与此次新规直接规范的有线电视、IPTV运营服务有所区别。 用户可以提供MAC地址申请关闭开机广告，通常24小时内协助处理，但目前没有推出新版本更新开机广告系统的计划。 一纸禁令，让电视开机广告再次成为焦点，也暴露出一个现实问题：对消费者来说，电视就是电视",
-     "source": "东方财富股票",
-     "zh": "开机广告禁令落地 电视观众还会回来吗？"
     },
     {
      "title": "高盛交易员：市场等着“沃什救市”",
@@ -2258,44 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "高盛交易员：市场等着“沃什救市”"
     },
     {
-     "title": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
-     "link": "http://finance.eastmoney.com/news/1355,202611293942442118.html",
-     "pubDate": "Sun, 29 Nov 2026 11:29:38 +0800",
-     "summary": "中新网海口11月29日电 (记者 王子谦)海南全岛封关运作即将满一年，有意“掘金”自贸港的市场主体关注开放机遇。中共海南省委深改办(自贸港工委办)副主任王奉利28日说，海南推动政策从制度文本走向产业场景、从单项优惠走向系统集成，让企业真正用得上、用得好。 “高标准建设海南 自由贸易港 ”(西安市)专场新闻发布会28日举行。会上介绍， 海南自贸 港建设以来，以“零关税、低税率”和“贸易、投资、跨境资金流动、人员进出、运输来往自由便利及 数据安全 有序流动”为主要特征的自贸港政策制度体系初步建立。封关运作后，海南放大自贸港政策作为高质量发展提质器和加速器的效应，加快将政策优势转化为产业发展动能。 ",
-     "source": "东方财富股票",
-     "zh": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”"
-    },
-    {
-     "title": "空军运-9抵达珠海 将参加航展地面静态展示",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942441066.html",
-     "pubDate": "Sun, 29 Nov 2026 11:27:49 +0800",
-     "summary": "今天上午10时许，一架空军运-9飞机抵达珠海金湾 机场 。据了解，这架运输机将参加第16届中国航展地面静态展示。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "空军运-9抵达珠海 将参加航展地面静态展示"
-    },
-    {
-     "title": "印尼中爪哇省发生洪灾 超千人受灾",
-     "link": "http://finance.eastmoney.com/news/11790,202611293942442490.html",
-     "pubDate": "Sun, 29 Nov 2026 11:26:41 +0800",
-     "summary": "印尼中爪哇省芝拉扎县水利局局长塔里奥当地时间11月28日表示，连日强降雨导致当地发生洪灾，数百户房屋被淹。截至28日12时，初步统计已有1530人受灾。 塔里奥表示，当地救援部门正对河流决堤处采取临时封堵措施，并协调有关部门开展堤坝永久性修复工作，同时调配应急沙袋、食品等物资，为受灾居民提供救助保障。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "印尼中爪哇省发生洪灾 超千人受灾"
-    },
-    {
      "title": "伊朗被曝使用“星链”协助对美军发动袭击",
      "link": "http://www.eeo.com.cn/2026/1129/1107073.shtml",
      "pubDate": "Sun, 29 Nov 2026 11:26:12 +0800",
      "summary": "据新华社报道，美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。 报道称，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星互联网服务遭到“两起未经授权的使用”。他的团队认为，伊朗当时“正在利用‘星链’，为其针对美军的军事行动提供支持”。 报道还说，今年3月1日伊朗无人机打击位于科威特的美军基地。根据...",
      "source": "经济观察网",
      "zh": "伊朗被曝使用“星链”协助对美军发动袭击"
-    },
-    {
-     "title": "谷歌，被勒令停止",
-     "link": "http://finance.eastmoney.com/news/1416,202611293942441381.html",
-     "pubDate": "Sun, 29 Nov 2026 11:25:13 +0800",
-     "summary": "法新社28日消息，谷歌周六表示，由于比利时地方政府裁定其 数据中心 缺乏规划许可，该公司已停止在比利时建设 数据中心 。 谷歌发言人表示，已根据指示暂停施工，并等待进一步的指导。 比利时当局周五表示，他们已告知这家美国科技巨头停止进行施工，因为谷歌没有获得规划许可。 据报道，谷歌曾申请修改其规划许可条款，提议将风冷改成液冷系统，从附近河流抽取水源散热，并将小型 数据中心 合并成大型设施。 由于当地居民持续抗议、担心缺水、环境污染、能源过度消耗等，这个庞大的项目已经陷入法律诉讼。 谷歌已就此提起诉讼，听证会定于2027年1月份举行。 （文章来源：中新经纬）",
-     "source": "东方财富股票",
-     "zh": "谷歌，被勒令停止"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2312,22 +2320,6 @@ window.INDUSTRY_DATA = {
      "summary": "面向海外市场，伯镭科技放弃重资产模式，通过搭建五方合作，以轻资产模式出海。几家合作伙伴可以分担资金压力，保障车辆交付、矿区运维、补能网络建设，避免在海外市场扩张时带来产能包袱。伯镭科技则对接海外矿主，并提供车辆、智驾系统、集群调度平台。",
      "source": "经济观察网",
      "zh": "重资产模式拖累业绩 伯镭科技出海换打法"
-    },
-    {
-     "title": "多项积极因素汇聚 下周A股持续回暖有支撑",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942439587.html",
-     "pubDate": "Sun, 29 Nov 2026 11:01:30 +0800",
-     "summary": "《每日经济新闻》记者获悉，11月27日，国务院总理李强主持召开国务院常务会议，听取推动高质量发展 综合 督查情况汇报，研究持续深化资本市场投融资 综合 改革工作。会议明确指出“ 资本市场事关经济发展大局 ”。 这是继11月6日国常会提出“完善资本市场稳市机制，增强股市内在稳定性”之后，一个月内国务院第二次专题部署资本市场工作。A股市场当天也给出积极市场回应。 三大指数高开高走，截至收盘 上证指数、深证成指、创业板指分别上涨3.73%、7.24%和11.61% ，科创50涨幅达到15.07%； 两市成交约2万亿元，较前一交易日放量超6800亿元 。 在市场人士看来，本次会议的意义不止短期稳预期，",
-     "source": "东方财富资讯",
-     "zh": "多项积极因素汇聚 下周A股持续回暖有支撑"
-    },
-    {
-     "title": "本轮厄尔尼诺即将进入巅峰 我国迎暖冬、最大考验在明夏汛期",
-     "link": "http://finance.eastmoney.com/news/1352,202611293942439970.html",
-     "pubDate": "Sun, 29 Nov 2026 10:59:55 +0800",
-     "summary": "根据中国国家气候中心预测，今年发生的厄尔尼诺，可能是 70多年有监测记录以来最强的一次 。而世界气象组织的研判显示，本轮厄尔尼诺事件持续增强，预计将在12月达到最强水平。 厄尔尼诺是赤道中东 太平洋 海水持续异常增暖的气候现象，和拉尼娜现象互为相反状态，平均每2至7年发生一次，单次事件通常持续9到12个月。 它会扰乱全球大气环流，导致不同区域出现反常天气，对全球农业、生态和民生都有显著影响。 根据预测，此次超强厄尔尼诺事件的 峰值强度约3.3～3.5℃ ，远超此前的最高纪录2.9℃。 据央视新闻报道，超强厄尔尼诺将带来全球大范围的气候反常：这段时间本来该下雨的地方，比如澳大利亚、印尼等，干旱少",
-     "source": "东方财富资讯",
-     "zh": "本轮厄尔尼诺即将进入巅峰 我国迎暖冬、最大考验在明夏汛期"
     },
     {
      "title": "谷歌被勒令停止在比利时建设数据中心",
@@ -2362,14 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "外贸企业忙结汇"
     },
     {
-     "title": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942434956.html",
-     "pubDate": "Sun, 29 Nov 2026 10:17:17 +0800",
-     "summary": "不到半个月，广东接连印发两份重要文件。 11月17日，广东省人民政府印发《数字广东建设\"十五五\"规划》（以下简称《数字规划》）；11月26日，省政务服务和数据管理局、省发展改革委联合印发《广东省算力发展\"十五五\"规划》（以下简称《算力规划》）。 记者注意到，两份文件一份定调全省数字化建设，一份专项部署算力产业，前者将\"词元（Token）交易\"写入省级规划文件，后者给出了智算规模从1000EFlops（FP16）到4000EFlops（FP16）的具体目标。 人工智能 分析师李云对记者表示，广东在半个月内连续部署数字建设与算力发展，一份着眼全局，一份聚焦基础设施，释放出较为明确的政策信号。规模目",
-     "source": "东方财富资讯",
-     "zh": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野"
-    },
-    {
      "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？",
      "link": "https://wallstreetcn.com/articles/3786924",
      "pubDate": "Sun, 29 Nov 2026 10:12:23 +0800",
@@ -2386,36 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力"
     },
     {
-     "title": "美国近两年规模最大银行破产案曝出！FDIC宣布关闭联合忠诚银行",
-     "link": "http://bank.eastmoney.com/news/1174,202611293942430260.html",
-     "pubDate": "Sun, 29 Nov 2026 09:20:52 +0800",
-     "summary": "美国联邦监管机构于当地时间周五（11月27日）晚间关闭了总部位于印第安纳州的联合忠诚 银行 （United Fidelity），这是自2024年4月以来 美国最大的 银行 倒闭事件 。 联邦存款保险公司（FDIC）宣布，第一公民 银行 （First Citizens）已同意接管联合忠诚银行全部的存款和资产。 不安全状态 对于这起最新的银行倒闭事件，FDIC官员表示，存有联合忠诚银行存款的客户将“保留所有资金”以及存款保险保障，现在这些客户已成为第一公民银行的客户。 官方还强调，周五晚间及整个周末期间，联合忠诚银行的储户仍可提取资金，包括通过支票、ATM取款以及使用借记卡等方式。 美国货币监理署",
-     "source": "东方财富资讯",
-     "zh": "美国近两年规模最大银行破产案曝出！FDIC宣布关闭联合忠诚银行"
-    },
-    {
      "title": "China’s green energy trading revolution",
      "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
      "pubDate": "Sun, 29 Nov 2026 01:16:40 GMT",
      "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
      "source": "Financial Times",
      "zh": "China’s green energy trading revolution"
-    },
-    {
-     "title": "新一代通信网怎么建 专家详解",
-     "link": "http://finance.eastmoney.com/news/1355,202611293942429396.html",
-     "pubDate": "Sun, 29 Nov 2026 09:09:06 +0800",
-     "summary": "到2030年，建成覆盖完善、性能领先的新一代 通信 网；适时开展6G网络建设，5G-A、万兆光网实现重点区域部署应用；低轨 卫星互联网 系统基本建成； 工业互联网 、车联网等融合网络实现规模化发展……经国务院同意，工业和信息化部等三部门日前印发 《新一代 通信 网建设实施方案》 ，明确路线图。 新一代 通信 网是以5G-A/6G、万兆光网、 卫星互联网 等为核心支撑，以 高速泛在、天地一体、云网融合、智能敏捷、绿色低碳、安全可控 为关键特征的智能化 综合 性数字信息基础设施。 相比传统通信网，新一代通信网主要“新”在哪？工业和信息化部信息通信发展司有关负责人将其概括为四个方面—— 一是新的连接",
-     "source": "东方财富资讯",
-     "zh": "新一代通信网怎么建 专家详解"
-    },
-    {
-     "title": "115台首发新车创新高 这届广州车展看点换了！蔚小理零“无首发” 自主合资“忙推新”",
-     "link": "http://stock.eastmoney.com/news/11219,202611293942428896.html",
-     "pubDate": "Sun, 29 Nov 2026 09:03:11 +0800",
-     "summary": "11月底的广州琶洲，再度进入车展时刻。 11月27日，2026年广州车展正式开幕。 作为今年国内 汽车 市场的年度收官A级车展，本届广州车展共有 115台首发新车 亮相，较上届增加22台； 新能源 展车达到 707台 ，占全部1106台展车的 63.9% 。 新车数量增加的背后，却是持续承压的 汽车 市场。乘联分会数据显示，今年1至10月，全国 乘用车 市场累计零售1497.8万辆， 同比下降22.3% 。在年末销量冲刺阶段，车企之间的市场争夺依然激烈。 值得注意的是，今年广州车展的新车发布阵容出现明显变化。曾经频频抢占车展舞台的头部造车新势力，集体放缓了新品发布节奏；传统自主品牌与合资品牌则",
-     "source": "东方财富资讯",
-     "zh": "115台首发新车创新高 这届广州车展看点换了！蔚小理零“无首发” 自主合资“忙推新”"
     },
     {
      "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
@@ -2464,6 +2424,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
+    },
+    {
+     "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
+     "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 13:27:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
+    },
+    {
+     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
+     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
+     "source": "MarketWatch",
+     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
+    },
+    {
+     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
+     "summary": "“Retirement is a financial status, not an age.”",
+     "source": "MarketWatch",
+     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
+    },
+    {
+     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
+     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
+    },
+    {
+     "title": "Real estate stocks jump amid broader market optimism",
+     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Real estate stocks jump amid broader market optimism"
+    },
+    {
+     "title": "The Russian billionaire with a secret stake in Tether",
+     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
+     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+     "source": "Financial Times",
+     "zh": "The Russian billionaire with a secret stake in Tether"
     }
    ]
   },

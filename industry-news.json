@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/30 06:12:10",
+ "generated_at": "2026/11/30 06:32:07",
  "recent_days": 7,
  "industries": [
   {
@@ -841,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises",
+     "link": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
+     "pubDate": "Sun, 29 Nov 2026 16:00:00 -0600",
+     "summary": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, be no fast-acting relief for that crunch—and this will drive demand destruction and a return to coal where possible. At the end of October, ",
+     "source": "OilPrice",
+     "zh": "Qatar’s LNG Recovery Falls Short as Winter Gas Demand Rises"
+    },
+    {
      "title": "Falklands Oil Boom Reignites Tensions Between Britain and Argentina",
      "link": "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
      "pubDate": "Sun, 29 Nov 2026 14:00:00 -0600",
@@ -927,14 +935,6 @@
      "summary": "Since coming into office, President Trump has pushed to develop the world’s first deep-sea mining project, despite pressure from the international community to hold off on seabed mining until there is a better understanding of the environmental implications. This year, the Trump administration aucti",
      "source": "OilPrice",
      "zh": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle"
-    },
-    {
-     "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
-     "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
-     "pubDate": "Sat, 28 Nov 2026 12:00:00 -0600",
-     "summary": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million po",
-     "source": "OilPrice",
-     "zh": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign"
     },
     {
      "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
@@ -1713,6 +1713,22 @@
    "total": 18,
    "items": [
     {
+     "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&apos;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+     "link": "https://www.techmeme.com/261129/p15#a261129p15",
+     "pubDate": "Sun, 29 Nov 2026 17:25:00 -0500",
+     "summary": "Greg Otto / CyberScoop : 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news &nbsp; &mdash;&nbsp; Cryptography Incident Review Group's launch follows online speculation about possible AI advances ",
+     "source": "Techmeme",
+     "zh": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&apos;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)"
+    },
+    {
+     "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+     "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+     "pubDate": "Sun, 29 Nov 2026 21:46:02 +0000",
+     "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 24 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
+    },
+    {
      "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $100",
      "link": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/",
      "pubDate": "Sun, 29 Nov 2026 21:44:34 +0000",
@@ -1724,7 +1740,7 @@
      "title": "Software Is Dead, Dying, or on Notice",
      "link": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
      "pubDate": "Sun, 29 Nov 2026 21:17:55 +0000",
-     "summary": "Article URL: https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html Comments URL: https://news.ycombinator.com/item?id=50692234 Points: 16 # Comments: 10",
+     "summary": "Article URL: https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html Comments URL: https://news.ycombinator.com/item?id=50692234 Points: 32 # Comments: 28",
      "source": "Hacker News",
      "zh": "Software Is Dead, Dying, or on Notice"
     },
@@ -1732,7 +1748,7 @@
      "title": "I Fucking Hate Snaps",
      "link": "https://ifuckinghatesnaps.com/",
      "pubDate": "Sun, 29 Nov 2026 20:53:05 +0000",
-     "summary": "Article URL: https://ifuckinghatesnaps.com/ Comments URL: https://news.ycombinator.com/item?id=50691994 Points: 56 # Comments: 31",
+     "summary": "Article URL: https://ifuckinghatesnaps.com/ Comments URL: https://news.ycombinator.com/item?id=50691994 Points: 90 # Comments: 51",
      "source": "Hacker News",
      "zh": "I Fucking Hate Snaps"
     },
@@ -1756,7 +1772,7 @@
      "title": "How the US Economy Works – an interactive map",
      "link": "https://economy.fogpier.com/",
      "pubDate": "Sun, 29 Nov 2026 20:16:21 +0000",
-     "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 55 # Comments: 23",
+     "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 68 # Comments: 24",
      "source": "Hacker News",
      "zh": "How the US Economy Works – an interactive map"
     },
@@ -1817,18 +1833,10 @@
      "zh": "Trump-backed crypto token takes another dive"
     },
     {
-     "title": "A curated selection of Arc-inspired browsers",
-     "link": "https://arclikes.com",
-     "pubDate": "Sun, 29 Nov 2026 18:35:45 +0000",
-     "summary": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 32 # Comments: 30",
-     "source": "Hacker News",
-     "zh": "A curated selection of Arc-inspired browsers"
-    },
-    {
      "title": "Why I can't sell you a €1 email inbox",
      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
      "pubDate": "Sun, 29 Nov 2026 18:35:02 +0000",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 474 # Comments: 232",
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 504 # Comments: 249",
      "source": "Hacker News",
      "zh": "Why I can't sell you a €1 email inbox"
     },
@@ -1836,7 +1844,7 @@
      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
      "pubDate": "Sun, 29 Nov 2026 18:28:11 +0000",
-     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 122 # Comments: 54",
+     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 129 # Comments: 59",
      "source": "Hacker News",
      "zh": "Four federal cases trace $974M in Nvidia chips and servers to China"
     },
@@ -1847,6 +1855,14 @@
      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
      "source": "Ars Technica",
      "zh": "Review: VisionQuest is a satisfying end to WandaVision trilogy"
+    },
+    {
+     "title": "中国客车出海的双雄，利润差距怎么这么大？",
+     "link": "https://www.huxiu.com/article/4909358.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 02:22:13 +0800",
+     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2025年，宇通客车营业收入414.26亿元，归母净利润55.54亿元；金龙汽车集团营业收入245.47亿元，归母净利润4.68亿元。两家公司的收入规模只差1.69倍，净利润却差出11.87倍。 如果扣除政府补助、资产处置等非经常性损益，宇通2025年的主营利润为45.80亿元，金龙只有1.99亿元，差距扩大到23倍。 进入2026年，这种分化没有因为行业周期变化而缩小，反而在最新披露的三季报里表现得更明显。 2026年前三季度，宇通客车实现营业收入258.16亿元，归母净利润31.84亿元，扣非净利润30.99亿元，同比增长18.45%",
+     "source": "虎嗅",
+     "zh": "中国客车出海的双雄，利润差距怎么这么大？"
     },
     {
      "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one&apos;s capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
@@ -1873,12 +1889,12 @@
      "zh": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)"
     },
     {
-     "title": "Substack&apos;s revenue growth is slowing and 2026 saw CFO, product lead, others depart; investor note: Beehiiv missed Q3 sales target and sign-ups were down 20%+ (Wall Street Journal)",
-     "link": "https://www.techmeme.com/261129/p9#a261129p9",
-     "pubDate": "Sun, 29 Nov 2026 12:00:13 -0500",
-     "summary": "Wall Street Journal : Substack's revenue growth is slowing and 2026 saw CFO, product lead, others depart; investor note: Beehiiv missed Q3 sales target and sign-ups were down 20%+ &nbsp; &mdash;&nbsp; Substack is losing executives and top talent, while upstart Beehiiv missed its third-quarter revenu",
-     "source": "Techmeme",
-     "zh": "Substack&apos;s revenue growth is slowing and 2026 saw CFO, product lead, others depart; investor note: Beehiiv missed Q3 sales target and sign-ups were down 20%+ (Wall Street Journal)"
+     "title": "华住和锦江，差距到底有多大？",
+     "link": "https://www.huxiu.com/article/4909351.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 00:56:13 +0800",
+     "summary": "本文来自微信公众号： 旅经BOT ，作者：旅经 1997年，上海锦江乐园旁开出第一家锦江之星，国内经济型连锁酒店的大幕就此拉开。 背靠上海国资的锦江酒店集团（下称“锦江”），此后一路把维也纳、法国卢浮、铂涛等酒店集团收入麾下，门店从国内铺到了全球，早早坐稳了国内酒店数的头把交椅。 锦江酒店集团旗下品牌 八年后，季琦在昆山火车站对面开出第一家汉庭酒店。 谁曾想，从经济型赛道起步的华住集团（下称“华住”），能靠着汉庭把底盘扎稳，再把全季做成中档酒店的现象级招牌，光这两个品牌就开出近9000家店。 在中国旅游饭店业协会公布的2025年度榜单上，锦江和华住分列前两位，在营客房数均已突破120万间。 一",
+     "source": "虎嗅",
+     "zh": "华住和锦江，差距到底有多大？"
     },
     {
      "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
@@ -1895,6 +1911,14 @@
      "summary": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
      "source": "WIRED",
      "zh": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off"
+    },
+    {
+     "title": "2026，环保企业的5种活法",
+     "link": "https://www.huxiu.com/article/4909349.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 00:07:21 +0800",
+     "summary": "本文来自微信公众号： 青山产业评论 ，作者：青山研究院 今天，我想跟大家聊聊2026年的环保行业。 这一年，我觉得有很多事情值得我们认真琢磨。如果只看新闻，可能感觉行业还是老样子：这家公司出了问题，那家公司又拿了订单，某家企业被收购，另外一家企业宣布转型。 但如果把这些事情放到一起看，就会发现，今年的环保行业出现了一些非常有意思的反差。 有的上市公司已经走到了退市边缘，有的正在通过重整寻找出路；有的环保民企准备把经营多年的核心资产卖掉，另一边却有国资愿意花十几亿元接手。 还有一些企业更有意思，直接把名字里的“环保”两个字去掉了。 与此同时，资源化领域有的企业利润增长了两三倍，垃圾焚烧领域的一批",
+     "source": "虎嗅",
+     "zh": "2026，环保企业的5种活法"
     },
     {
      "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
@@ -1927,30 +1951,6 @@
      "summary": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。 据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。 R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪。 除全局光照之外，该机的包围体层次结构（BVH）质量也比其他主机高出一个等级，这种数据结构能够加快光追",
      "source": "IT之家",
      "zh": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低"
-    },
-    {
-     "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
-     "link": "https://www.ithome.com/1/034/241.htm",
-     "pubDate": "Sun, 29 Nov 2026 14:48:38 GMT",
-     "summary": "IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后， Qoder 移动端现在也可以远程遥控 IDE 里的任务了 。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。 IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。 据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。 这次 V1.42 把移动端远程控制重新加回 Qoder IDE 。 把 Qoder IDE 升级到 V1.42、Qoder M",
-     "source": "IT之家",
-     "zh": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS"
-    },
-    {
-     "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
-     "link": "https://www.ithome.com/1/034/240.htm",
-     "pubDate": "Sun, 29 Nov 2026 14:27:27 GMT",
-     "summary": "IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风， 这种局面十分罕见 。 据报道，有观点认为，三星电机与该巨头在价格谈判中掌握主动权， 属公司成立以来首次 。三星电机内部认为，如果该公司不愿意提高采购价格，那么专门为其分配产能就没有实际意义。 此次谈判的导火索是内存价格大幅上涨带来的成本压力。随着内存成本上升，制造商面临的生产成本负担不断加重。如今各大 IT 企业普遍开始尝试压低非内存零部",
-     "source": "IT之家",
-     "zh": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码"
-    },
-    {
-     "title": "天文学家在月球表面下发现巨大隧道证据",
-     "link": "https://www.solidot.org/story?sid=86022",
-     "pubDate": "Sun, 29 Nov 2026 20:44:08 +0800",
-     "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；",
-     "source": "Solidot",
-     "zh": "天文学家在月球表面下发现巨大隧道证据"
     }
    ]
   },
@@ -1960,6 +1960,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Can you play GTA 6 on your Xbox One?",
+     "link": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6/",
+     "pubDate": "Sun, 29 Nov 2026 22:15:00 +0000",
+     "summary": "Grand Theft Auto 6 is here, but your Xbox One may not be invited. Find out if you can still play it and what it could cost you before you buy.",
+     "source": "Engadget",
+     "zh": "Can you play GTA 6 on your Xbox One?"
+    },
     {
      "title": "This important Apple Mail security setting makes you harder to track",
      "link": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
@@ -2007,14 +2015,6 @@
      "summary": "Plaud and Anker's latest earbuds double as recorders, and one doesn't even need a smartphone.",
      "source": "Engadget",
      "zh": "How do AI note-taking earbuds work?"
-    },
-    {
-     "title": "How to use Gemini on Apple's CarPlay",
-     "link": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
-     "pubDate": "Sun, 29 Nov 2026 20:45:00 +0000",
-     "summary": "Since iOS 27, Apple has been more willing to let other AI assistants in, both on devices and services like CarPlay.",
-     "source": "Engadget",
-     "zh": "How to use Gemini on Apple's CarPlay"
     },
     {
      "title": "What was the best phone of 2026? Vote for your favorites",
@@ -2209,6 +2209,22 @@
    "total": 13,
    "items": [
     {
+     "title": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+     "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+     "pubDate": "Sun, 29 Nov 2026 22:26:45 GMT",
+     "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+     "source": "CNBC",
+     "zh": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington"
+    },
+    {
+     "title": "Far right wins chance to join Spanish government as Sánchez concedes defeat",
+     "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+     "pubDate": "Sun, 29 Nov 2026 22:14:59 GMT",
+     "summary": "Conservative People’s Party and populist Vox on course to secure parliamentary majority in election that ends eight years of Socialist rule",
+     "source": "Financial Times",
+     "zh": "Far right wins chance to join Spanish government as Sánchez concedes defeat"
+    },
+    {
      "title": "AI赋能江苏“链”上升级",
      "link": "http://finance.eastmoney.com/news/11219,202611303942565486.html",
      "pubDate": "Mon, 30 Nov 2026 05:58:07 +0800",
@@ -2289,14 +2305,6 @@
      "zh": "当前是买入最佳时机！“AI股神”重磅押注！"
     },
     {
-     "title": "Far right wins chance to join Spanish government as Sánchez faces defeat",
-     "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 21:33:59 GMT",
-     "summary": "Conservative People’s Party and populist Vox set to begin coalition talks and oust leftwing prime minister",
-     "source": "Financial Times",
-     "zh": "Far right wins chance to join Spanish government as Sánchez faces defeat"
-    },
-    {
      "title": "11月份 险资开始积极布局成长股！",
      "link": "http://stock.eastmoney.com/news/11134,202611293942534796.html",
      "pubDate": "Mon, 30 Nov 2026 05:33:13 +0800",
@@ -2335,14 +2343,6 @@
      "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
      "source": "CNBC",
      "zh": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
-    },
-    {
-     "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
-     "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-     "pubDate": "Sun, 29 Nov 2026 20:05:52 GMT",
-     "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-     "source": "CNBC",
-     "zh": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington"
     },
     {
      "title": "&apos;Hunger Games&apos; feasts at lackluster Thanksgiving box office",

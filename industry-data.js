@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 17:34:29",
+ "generated_at": "2026/11/29 17:51:52",
  "recent_days": 7,
  "industries": [
   {
@@ -330,6 +330,22 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
+     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
+     "source": "Electronics Weekly",
+     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
+    },
+    {
+     "title": "Struggling Celerons",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
+     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Struggling Celerons"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -352,6 +368,38 @@ window.INDUSTRY_DATA = {
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
+    },
+    {
+     "title": "Kontron KBox industrial computer platform targets robotics and AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
+     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
+    },
+    {
+     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
+     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
+     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
+     "source": "Electronics Weekly",
+     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
+    },
+    {
+     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
+     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
+    },
+    {
+     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
+     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
+     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
-    },
-    {
-     "title": "AI Can Read The Code, But Can It Understand The Chip?",
-     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
-     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
-    },
-    {
-     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
-     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
-     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
-     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1730,6 +1738,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The Best Black Friday Deals of 2026: Deepest Discounts on Our Editor's Favorite Gadgets",
+     "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+     "pubDate": "Sun, 29 Nov 2026 09:46:47 +0000",
+     "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+     "source": "WIRED",
+     "zh": "The Best Black Friday Deals of 2026: Deepest Discounts on Our Editor's Favorite Gadgets"
+    },
+    {
+     "title": "Claude 戒掉了99% 的破折号，人类却开始染上“AI 味”",
+     "link": "https://www.huxiu.com/article/4909309.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 17:43:19 +0800",
+     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《Claude 戒掉了 99% 的破折号，人类却开始染上「AI 味」》 AI终于开始意识到，自己说话有点像AI了。 最近Artificial Analysis公布了一组有趣的数据，在相对写作能力的测试中，Claude Fable 5.2相比上一代，回答长度缩短了43%，英文长破折号（Em Dash）的使用量更是暴跌99%。 过去Claude平均每条回复会用上6.4个长破折号。现在，大约每20条回复才能看到一个。 那个喜欢用破折号补充解释、动不动就展开一大段的Claude，突然变得惜字如金。 一个越来越聪明的语言模型，开始学着少",
+     "source": "虎嗅",
+     "zh": "Claude 戒掉了99% 的破折号，人类却开始染上“AI 味”"
+    },
+    {
+     "title": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？",
+     "link": "https://www.baijing.cn/question/639055",
+     "pubDate": "Sun, 29 Nov 2026 09:39:18 +0000",
+     "summary": "我们做南非独立站，主卖手机配件，团队6人，月投放预算约1.2万美元，Google和Meta都跑，最近CPA从90兰特涨到180兰特，转化率从2.1%掉到1.3%。排查下来发现约翰内斯堡和开普敦以外订单的签收时长普遍要9-12天，客户在结账页看到预计送达就直接跳出。已经试过换本地仓和改运费门槛，但本地仓只覆盖豪登省，其他区域还是慢。现在卡在是继续加预算压CPA，还是先砍掉偏远地区投放保时效口碑，这个取舍的判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？"
+    },
+    {
      "title": "奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，搭载 1000V 平台",
      "link": "https://www.ithome.com/1/034/173.htm",
      "pubDate": "Sun, 29 Nov 2026 09:26:14 GMT",
@@ -1834,14 +1866,6 @@ window.INDUSTRY_DATA = {
      "zh": "欧洲本地支付回款周期拖到T+7，物流时效和现金流怎么平衡？"
     },
     {
-     "title": "《后会友期》带火纯稚，电竞圈争抢女粉",
-     "link": "https://www.huxiu.com/article/4908787.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 16:45:55 +0800",
-     "summary": "本文来自微信公众号： 娱乐资本论 ，作者：莉拉，题图来自：视觉中国 &ldquo;有生之年，我都没想到还能在比赛现场看到现学规则的观众。&rdquo; 《后会友期》爆火后，一位看完PEL巅峰挑战赛的男观众向小娱感慨，自己以前去现场看比赛，观众里本来就没多少男性，现在感觉男生更是寥寥，放眼望去几乎都是女孩。 更让他意外的是，现场还专门准备了观赛指南折页，从比赛规则、游戏机制到选手介绍都有，方便第一次来看比赛的观众快速入门。 同时，此前PEL赛场给女性观众的美甲服务、空投女性物资等操作再次出圈，吸引了大批本来还在看乐子嗑cp的女观众，走进线下赛场，高效率打通了变身&ldquo;竞小妹&rdquo;",
-     "source": "虎嗅",
-     "zh": "《后会友期》带火纯稚，电竞圈争抢女粉"
-    },
-    {
      "title": "苹果ATT后美区买量素材回收期拉长，素材迭代节奏该怎么重排？",
      "link": "https://www.baijing.cn/question/639052",
      "pubDate": "Sun, 29 Nov 2026 08:31:54 +0000",
@@ -1882,20 +1906,20 @@ window.INDUSTRY_DATA = {
      "zh": "阿语短剧在沙特阿联酋上架，本地化配音和剧本改编到底该备多少量？"
     },
     {
+     "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+     "link": "https://twitter.com/nixonist/status/2126542374914650114",
+     "pubDate": "Sun, 29 Nov 2026 08:00:29 +0000",
+     "summary": "Article URL: https://twitter.com/nixonist/status/2126542374914650114 Comments URL: https://news.ycombinator.com/item?id=50685907 Points: 16 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Evidence Claude silently degrades output, instructed to hide it from the user"
+    },
+    {
      "title": "沙特 TikTok 直播红人合作排期总对不上，该压红人数量还是加人手？",
      "link": "https://www.baijing.cn/question/639050",
      "pubDate": "Sun, 29 Nov 2026 07:44:32 +0000",
      "summary": "我们做中东饰品，沙特 TikTok 直播刚起量，3 个人盯红人对接和直播排期。上个月谈了 11 个本地红人，实际开播只成了 4 场，两场因为红人临时改时间跟我们的上新节奏撞了，一场话术没对齐，转化只有 0.6%。现在斋月后的排期表已经排到月底，人手明显不够，每场直播前的脚本确认和货盘核对都要拖两天。试过提前两周锁档期、也试过用固定话术模板，还是卡在红人配合度和我们自己的审核节奏上。这种情况是该先砍红人数量保执行，还是先加人？",
      "source": "白鲸出海",
      "zh": "沙特 TikTok 直播红人合作排期总对不上，该压红人数量还是加人手？"
-    },
-    {
-     "title": "澳新市场AI订阅工具CPA涨到38澳元，拒付率还压不住，该先砍投放还是先换支付通道？",
-     "link": "https://www.baijing.cn/question/639049",
-     "pubDate": "Sun, 29 Nov 2026 07:22:20 +0000",
-     "summary": "我们做AI写作助手订阅，澳新市场刚起量三个月，团队6个人，月投放预算大概1.2万澳元。前两个月Meta和Google合计CPA还在22澳元左右，这个月直接冲到38澳元，同期Stripe后台拒付率从0.6%涨到1.9%，主要集中在首次扣费那笔。已经试过把试用期从7天缩到3天、在落地页加本地支付方式说明，拒付没降多少，CPA也没回落。现在卡在预算分配上：是先把投放收紧保住现金流，还是先换支付服务商或加本地钱包通道把拒付压下来再谈量？想听听做过澳新订阅的同行判断标准是什么。",
-     "source": "白鲸出海",
-     "zh": "澳新市场AI订阅工具CPA涨到38澳元，拒付率还压不住，该先砍投放还是先换支付通道？"
     },
     {
      "title": "At Russia&apos;s AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people&apos;s lives\", but labor shortages and war undercut Russia&apos;s AI aims (Ivan Nechepurenko/New York Times)",
@@ -1909,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
      "link": "https://arxiv.org/abs/2609.37693",
      "pubDate": "Sun, 29 Nov 2026 06:58:25 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 48 # Comments: 8",
+     "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 58 # Comments: 15",
      "source": "Hacker News",
      "zh": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
     },
@@ -1952,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Times : Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions &nbsp; &mdash;&nbsp; &ldquo;Netflix viewers will be forced to pay the BBC licence fee even if they do not watch its programmes under ",
      "source": "Techmeme",
      "zh": "Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions (The Times)"
-    },
-    {
-     "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
-     "link": "https://www.techmeme.com/261129/p2#a261129p2",
-     "pubDate": "Sun, 29 Nov 2026 00:55:15 -0500",
-     "summary": "Stephen Morris / Financial Times : Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months &nbsp; &mdash;&nbsp; Kavukcuoglu tells the FT the success of its latest models has put the group back on ",
-     "source": "Techmeme",
-     "zh": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)"
-    },
-    {
-     "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-     "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-     "pubDate": "Sun, 29 Nov 2026 05:43:28 +0000",
-     "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 47 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]"
     }
    ]
   },
@@ -2226,22 +2234,6 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "一台机器人身上的万亿级大生意",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942487133.html",
-     "pubDate": "Sun, 29 Nov 2026 17:22:32 +0800",
-     "summary": "具身智能加快落地，市场先看到的是会骑车、会缝线、会聊天的 机器人 。但真正的产业机会，不在某一台“爆款” 机器人 ，而在让AI长出身体、进入真实场景后，被重新组织起来的整条产业链。国务院发展研究中心测算，中国具身智能市场规模2030年有望达到 4000亿元 、2035年突破 万亿元 。机会有多大？要看模型数据算力、核心零部件、整机集成、训练场和真实场景各自能跑出什么。 机会不在单点 而在整条链 具身智能不是人形 机器人 的独角戏。机械臂、轮臂式 机器人 、机器狗、 无人机 、无人车、无人船，都可以成为载体。形态多样，意味着需求分散、配套多元。 中国信通院2026年度产业图谱已收录超400家国内",
-     "source": "东方财富股票",
-     "zh": "一台机器人身上的万亿级大生意"
-    },
-    {
-     "title": "也门胡塞武装：将把吉达港及沙特所有红海沿岸港口列为打击目标",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942486825.html",
-     "pubDate": "Sun, 29 Nov 2026 17:18:22 +0800",
-     "summary": "也门胡塞武装表示，为回应沙特对也门拉斯伊萨港（Ras Isa Port）的袭击，将把吉达港及沙特所有红海沿岸 港口 列为打击目标。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装：将把吉达港及沙特所有红海沿岸港口列为打击目标"
-    },
-    {
      "title": "聚焦智能体生态下知识产权协同治理 第四届“数字经济发展与知识产权民主湖论坛”举行",
      "link": "http://www.eeo.com.cn/2026/1129/1107569.shtml",
      "pubDate": "Sun, 29 Nov 2026 17:13:12 +0800",
@@ -2250,44 +2242,12 @@ window.INDUSTRY_DATA = {
      "zh": "聚焦智能体生态下知识产权协同治理 第四届“数字经济发展与知识产权民主湖论坛”举行"
     },
     {
-     "title": "俄罗斯国防部：俄防空部队一夜之间在包括莫斯科在内的十多个地区击落1017架乌克兰无人机",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942485666.html",
-     "pubDate": "Sun, 29 Nov 2026 17:11:18 +0800",
-     "summary": "俄罗斯国防部：俄防空部队一夜之间在包括莫斯科在内的十多个地区击落1017架乌克兰 无人机 。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "俄罗斯国防部：俄防空部队一夜之间在包括莫斯科在内的十多个地区击落1017架乌克兰无人机"
-    },
-    {
-     "title": "多国联军发动反击！这国宣布：派兵！",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942485012.html",
-     "pubDate": "Sun, 29 Nov 2026 17:05:40 +0800",
-     "summary": "中东局势传来多则消息！ 当地时间11月28日晚，沙特主导的多国联军发言人马利基表示，联军当晚对也门胡塞武装实施军事反击，摧毁了为其军事行动提供支持的多处重要目标。 马利基称，胡塞武装利用这些目标为其发射弹道导弹、出动 无人机 提供支持，袭击也门和沙特境内的平民及民用设施，并威胁红海南部和曼德海峡的航行自由。胡塞武装对此暂无回应。 据CCTV国际时讯，也门胡塞武装发言人叶海亚·萨雷亚当地时间11月28日晚发表声明称，该组织在过去48小时内对沙特境内目标发动5次军事打击。袭击目标包括利雅得的哈立德国王国际 机场 ，艾卜哈和海米斯穆谢特地区的两处雷达设施，吉赞炼油厂等。沙特阿拉伯主导的多国联军发言人",
-     "source": "东方财富股票",
-     "zh": "多国联军发动反击！这国宣布：派兵！"
-    },
-    {
-     "title": "宜家计划在未来五年内将其在印度的产量提高一倍",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942484964.html",
-     "pubDate": "Sun, 29 Nov 2026 17:02:45 +0800",
-     "summary": "宜家计划在未来五年内将其在印度的产量提高一倍。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "宜家计划在未来五年内将其在印度的产量提高一倍"
-    },
-    {
      "title": "通胀压力快速消退，分析警告：美联储12月若加息，就是把顽固伪装成信誉！",
      "link": "https://wallstreetcn.com/articles/3786931",
      "pubDate": "Sun, 29 Nov 2026 17:01:27 +0800",
      "summary": "随着外部供给冲击快速消退，全球大宗商品价格与通胀预期正呈现显著回落态势。经济学家Daniel Lacalle指出，在通胀压力实质性降温的背景下， 美联储若在12月继续加息，将是把顽固伪装成信誉 。 市场数据显示，11月以来能源与农产品价格出现普跌， 布伦特原油当月跌幅约两成，零售汽油价格一个月内下跌约15% 。据彭博物价指数指向，11月美国消费者价格指数（CPI）环比或下降0.1%，若数据确认，将是自6月以来首次出现环比负值，凸显出价格压力的即时缓解。 尽管价格指标迅速降温，美联储的政策立场依然维持强硬。摩根大通鹰鸽指数目前已升至30上方，接近2022年的高位水平。花旗等华尔街机构警告称，当前",
      "source": "华尔街见闻",
      "zh": "通胀压力快速消退，分析警告：美联储12月若加息，就是把顽固伪装成信誉！"
-    },
-    {
-     "title": "我国首个核电设计“源头工具”发布 功能几何？",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942484084.html",
-     "pubDate": "Sun, 29 Nov 2026 16:53:39 +0800",
-     "summary": "我国核电领域首个自主可控的三维工厂设计软件—— “核枢龙宸” 今天（29日）正式发布。要知道，一座百万千瓦级核电机组背后，是上千人的研发设计团队，数据的一致性容不得半点差错。而有了这套软件，标志着我国拥有了核电站设计的 “源头工具” ，更在底层图形技术、专业设计效率、数据资产继承等多个维度实现关键突破。 厂房结构怎么定、设备安在哪、管道往哪走……核电站设计，首先要在这类软件里被定义。从“两弹一艇”到“华龙一号”，我国核工业一步步把主设备、控制系统握在自己手里，如今，设计源头也用上了 国产软件 ，这款软件究竟强在哪？ 中核工程核工程院智慧所副所长 徐思敏：设计核电站早已不像大家想象的，用手画图纸",
-     "source": "东方财富股票",
-     "zh": "我国首个核电设计“源头工具”发布 功能几何？"
     },
     {
      "title": "Voting begins in Spain’s election that could pull Madrid closer to Trump’s Washington",
@@ -2370,20 +2330,20 @@ window.INDUSTRY_DATA = {
      "zh": "Back when Big Tech was good"
     },
     {
-     "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
-     "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-     "pubDate": "Sun, 29 Nov 2026 05:00:11 GMT",
-     "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
-     "source": "Financial Times",
-     "zh": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’"
-    },
-    {
      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
      "pubDate": "Sun, 29 Nov 2026 05:00:11 GMT",
      "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
      "source": "Financial Times",
      "zh": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement"
+    },
+    {
+     "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+     "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+     "pubDate": "Sun, 29 Nov 2026 05:00:11 GMT",
+     "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+     "source": "Financial Times",
+     "zh": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’"
     },
     {
      "title": "重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶",
@@ -2464,6 +2424,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
+    },
+    {
+     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
+     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
+     "source": "MarketWatch",
+     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
+    },
+    {
+     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
+     "summary": "“Retirement is a financial status, not an age.”",
+     "source": "MarketWatch",
+     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
+    },
+    {
+     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
+     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
+    },
+    {
+     "title": "Real estate stocks jump amid broader market optimism",
+     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Real estate stocks jump amid broader market optimism"
+    },
+    {
+     "title": "The Russian billionaire with a secret stake in Tether",
+     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
+     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+     "source": "Financial Times",
+     "zh": "The Russian billionaire with a secret stake in Tether"
+    },
+    {
+     "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
+     "link": "https://seekingalpha.com/news/4677103-insider-trades-palantir-walmart-home-depot-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 11:03:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Insider Trades: Palantir, Walmart, Home Depot among notable names"
     }
    ]
   },

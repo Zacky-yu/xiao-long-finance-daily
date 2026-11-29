@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 07:11:51",
+ "generated_at": "2026/11/30 07:32:05",
  "recent_days": 7,
  "industries": [
   {
@@ -362,6 +362,22 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
+     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
+     "source": "Electronics Weekly",
+     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
+    },
+    {
+     "title": "Struggling Celerons",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
+     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Struggling Celerons"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -376,6 +392,38 @@ window.INDUSTRY_DATA = {
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
+    },
+    {
+     "title": "Kontron KBox industrial computer platform targets robotics and AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
+     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
+    },
+    {
+     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
+     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
+     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
+     "source": "Electronics Weekly",
+     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
+    },
+    {
+     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
+     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
+    },
+    {
+     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
+     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
+     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
-    },
-    {
-     "title": "AI Can Read The Code, But Can It Understand The Chip?",
-     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
-     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
-    },
-    {
-     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
-     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
-     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
-     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1730,6 +1738,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速",
+     "link": "https://www.tmtpost.com/8221967.html",
+     "pubDate": "Mon, 30 Nov 2026 07:20:00 +0800",
+     "summary": "娃哈哈下沙基地多条生产线暂停；OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作；国常会定调后，资本市场持续回暖有望获支撑；中国加快构建汽车行业智能制造标准体系；央行：研究建立在特定情景下向非银机构提供流动性的机制性安排，发挥好两项支持资本市场的货币政策工具作用；今年以来沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元；港股IPO全年募资料超4300亿港元，“A+H”与科技企业成主力；恒大汽车：联交所上市委员会已决定取消本公司的上市地位；崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
+     "source": "钛媒体",
+     "zh": "【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速"
+    },
+    {
+     "title": "哪有那么多弯道超车、营销制胜的奇迹",
+     "link": "https://www.huxiu.com/article/4909364.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 07:14:22 +0800",
+     "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “长期来讲，低成本是靠不住的，差异化最重要，专一是产生差异化的基本点....差异化是用户需要但其他竞争对手满足不了的某些东西，能够长期维持的差异化就是护城河。不是随便搞出一点不一样，那种不算差异化。” ——段永平 说起来也有趣，写完《长城跟格力做的都是同质化生意》后，有朋友“盛赞”了格力董总的战略能力，理由是董明珠还能给魏建军提很具体的建议（下图）：其一，长城有成熟的动力、底盘制造能力，可以考虑进军农业装备赛道，比如研发拖拉机；其二，在个性化产品上多做探索，发挥自身制造优势。” 硅谷有一句给科技创业者的话：“千万不要听那些接触你项目只有30分",
+     "source": "虎嗅",
+     "zh": "哪有那么多弯道超车、营销制胜的奇迹"
+    },
+    {
+     "title": "他们站在人类之外的另一个主体的角度来凝视人类",
+     "link": "https://www.huxiu.com/article/4909363.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 07:12:31 +0800",
+     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起，原文标题：《孙立平｜他们站在人类之外的另一个主体的角度来凝视人类》 重新回顾一下那一幕 2026年2月，美国旧金山一家很独特的独立AI研究实验室Midjourney创始人举办了一场特殊的私密聚会。 有人是这样描述的：房间的空气中弥漫着一种近乎宗教般的崇拜气息。一群三十岁上下的年轻人围拢过来，其中不乏OpenAI高管、新右翼理论家，还有马斯克的前女友Grimes，彼得・蒂尔同样现身会场。 这位被众人簇拥的，并非风头正盛的科技新贵，而是一位被主流学术界放逐长达三十年的英国哲学家尼克・兰德。 为什么突然扯出这个人来？有人说，在硅谷精英中，兰德文集",
+     "source": "虎嗅",
+     "zh": "他们站在人类之外的另一个主体的角度来凝视人类"
+    },
+    {
+     "title": "消息称现款宝马 7 系将持续生产至 2032 年，无二次中期改款",
+     "link": "https://www.ithome.com/1/034/254.htm",
+     "pubDate": "Sun, 29 Nov 2026 23:10:53 GMT",
+     "summary": "IT之家 11 月 30 日消息，据外媒 BMWBLOG 援引消息人士透露，现款宝马 7 系将持续生产至 2032 年，届时才会由全新一代车型接替。目前宝马没有为该车推出第二次中期改款的计划，这意味着 2027 款车型所采用的设计，基本就是现款 7 系在整个产品周期内的最终外观。 现款 G70 世代宝马 7 系于 2022 年 4 月发布，如果 2032 年推出换代车型，其生命周期将达到约 10 年。相比之下，此前三代 7 系车型的生命周期均在 7 年左右：E65 世代于 2001 年至 2008 年生产，F01 世代于 2008 年至 2015 年生产，G11 世代则于 2015 年至 20",
+     "source": "IT之家",
+     "zh": "消息称现款宝马 7 系将持续生产至 2032 年，无二次中期改款"
+    },
+    {
+     "title": "秦朔：从财富高增长到人生高质量",
+     "link": "https://www.huxiu.com/article/4909362.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 07:10:31 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：秦朔，原文标题：《秦朔：从财富高增长到人生高质量 || 大视野》 最近有两周时间我在耶鲁大学参加一个创新学者的课程，目的是在这个充满风险与不确定的时代，通过重拾通识学习，更清楚地认识世界，希望心定而致远。 虽然身在课堂，真要心定，并不容易。 由于美股、A股都在调整，有同学平均每天“不见”了上千万，两周下来就是一个多小目标，“不知道每天是怎么过来的”。 他说：“还好，我做长期投资，会回来的。但一个朋友加杠杆爆了仓，就直接亏掉了大几个亿。” 当然，也有同学视下跌为机遇，两倍做空英伟达，有一天的收益率就达到26%。 财富波动加剧，人心也在波动。有做海外资管、",
+     "source": "虎嗅",
+     "zh": "秦朔：从财富高增长到人生高质量"
+    },
+    {
+     "title": "米粉店月销30万，月底一算账，只赚6730元",
+     "link": "https://www.huxiu.com/article/4909361.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 07:07:11 +0800",
+     "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 9月初，有餐饮投资人晒出了一家炒米粉店的账单： 整个8月，店里卖出了8243单外卖，营业额297503元。线上成本中占比最大的，不是抽佣，是他们承担的各种活动补贴，总计140331元，这相当于营业额的47%。 客单价36元，其中包含约17元的各类促销补贴、4元配送费、9毛多的佣金，接近9毛钱的推广费。 扣除以上线上成本，炒米粉店近30万元的月营业额，只剩下108830元；再扣除线下成本（食材、工资、房租、水电等开支），这位老板最终剩下6730元。 平均每卖出一单炒米粉，他能赚8毛多钱。那外卖平台又能赚多少钱？ 11月27日，美团公布了2026年第三",
+     "source": "虎嗅",
+     "zh": "米粉店月销30万，月底一算账，只赚6730元"
+    },
+    {
      "title": "三十年前的《极品飞车》在 Windows 上重生：支持 144 Hz 与当年被砍掉的月球赛道",
      "link": "https://www.ithome.com/1/034/253.htm",
      "pubDate": "Sun, 29 Nov 2026 23:06:47 GMT",
@@ -1744,6 +1800,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 30 日消息，《小小梦魇 3》开发商 Supermassive Games 在官网刊载公告，宣布招聘游戏设计总监，相应招聘信息中低调透露公司正在开发一款尚未公布的全新 2.5D 心理恐怖冒险游戏。 招聘信息称，该项目是一款尚未公布的恐怖冒险游戏，由 Supermassive Games 与一家全球大型发行商合作开发。考虑到其中提及的谜题和遭遇战，新作可能包含战斗及平台跳跃等玩法。 本作开发团队将以氛围、环境和玩家操作推动故事发展，所有设计决策都将服务于持续营造紧张与不安的体验。其中，本次招募的设计总监需要负责确立游戏的设计方向、组建并领导设计团队，同时确保每一项游戏机制、谜",
      "source": "IT之家",
      "zh": "Supermassive Games 招聘设计总监开发全新 2.5D 心理恐怖游戏，有望为《小小梦魇》续作"
+    },
+    {
+     "title": "Banned from Google?",
+     "link": "https://bannedfromgoogle.com/",
+     "pubDate": "Sun, 29 Nov 2026 23:02:27 +0000",
+     "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 7 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Banned from Google?"
     },
     {
      "title": "PS5 版《GTA6》“错误代码 CE-108255-1”等崩溃情况持续发酵，索尼破例放宽游戏退款政策",
@@ -1765,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "6折具身老股，没人接",
      "link": "https://www.huxiu.com/article/4909288.html?f=rss",
      "pubDate": "Mon, 30 Nov 2026 06:55:19 +0800",
-     "summary": "本文来自微信公众号： 投中网 ，作者：黎曼，编辑：王庆武 具身智能经历了一场快速“滑铁卢”。 本文字数3697 手搓量丨98%AI含量丨2% “谈具身色变”正在成为近三个月市场对具身赛道的一种微妙情绪。比如我在工作中接触的一些企业PR，正在迅速删去公司材料里关于具身的表述，做“去具身化”处理。 这种情绪蔓延背后，是具身智能经历了一场快速“滑铁卢”。 二级市场，宇树股价震荡式起伏、梅卡曼德破发……资金如孩童变卦般撤出。 融资上，综合市场数据统计：2026年9月国内具身智能融资笔数、金额为60起、110.28亿元，6月则为55起、308.92亿元；事件数多了5起，融资额却减少约64%。单笔融资规模",
+     "summary": "本文来自微信公众号： 投中网 ，作者：黎曼，编辑：王庆武，题图来自：视觉中国 &ldquo;谈具身色变&rdquo;正在成为近三个月市场对具身赛道的一种微妙情绪。比如我在工作中接触的一些企业PR，正在迅速删去公司材料里关于具身的表述，做&ldquo;去具身化&rdquo;处理。 这种情绪蔓延背后，是具身智能经历了一场快速&ldquo;滑铁卢&rdquo;。 二级市场，宇树股价震荡式起伏、梅卡曼德破发&hellip;&hellip;资金如孩童变卦般撤出。 融资上，综合市场数据统计：2026年9月国内具身智能融资笔数、金额为60起、110.28亿元，6月则为55起、308.92亿元；事件数多了5起",
      "source": "虎嗅",
      "zh": "6折具身老股，没人接"
     },
@@ -1776,14 +1840,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 30 日消息，由《GTA》系列前制作人 Leslie Benzies 和 Mark Gerhard 共同持有、负责开发《MindsEye（心之眼）》的工作室 Build a Rocket Boy（BARB）如今已进入破产管理程序。 然而，该公司始终认为游戏销量惨淡是各路评测者导致，因此试图起诉他们获取赔偿金。综合外媒 eurogamer 报道，Build a Rocket Boy 近期便起诉了英国 YouTube 博主 CyberBoi，指控其参与了一场旨在破坏《MindsEye》游戏声誉和商业表现的行动。 对此，CyberBoi 于当地时间 11 月 29 日发表声明，明",
      "source": "IT之家",
      "zh": "销量惨淡怪评测者：《心之眼》开发商 Build a Rocket Boy 起诉游戏博主要求其支付赔偿金"
-    },
-    {
-     "title": "沉浸体验的代价：实测玩《GTA 6》时 DualSense 手柄仅撑 4.5 小时，Edge 版更短",
-     "link": "https://www.ithome.com/1/034/248.htm",
-     "pubDate": "Sun, 29 Nov 2026 22:48:07 GMT",
-     "summary": "IT之家 11 月 30 日消息，如果你在 PS5 上玩 《GTA 6》 时觉得手柄电量掉得特别快，这并不是手柄出了毛病。真正的原因是 Rockstar Games 把 DualSense 手柄的各种功能用得太充分了，为的是让整体游戏体验更好。 在 Game Informer 近期做的测试中，一块充满电的标准版 DualSense 手柄在玩 《GTA 6》 时大约能撑四个半小时；价格更高的 DualSense Edge 表现更差，大约只有三小时四十分钟。报道提到，如果玩《影之刃零》等其他游戏，手柄的续航时间几乎是这两倍。 当然，这些数字会因玩家而异，取决于手柄的使用年限、电池状态，以及玩家在游",
-     "source": "IT之家",
-     "zh": "沉浸体验的代价：实测玩《GTA 6》时 DualSense 手柄仅撑 4.5 小时，Edge 版更短"
     },
     {
      "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&apos;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
@@ -1797,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
      "link": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
      "pubDate": "Sun, 29 Nov 2026 22:06:00 +0000",
-     "summary": "Article URL: https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops Comments URL: https://news.ycombinator.com/item?id=50692780 Points: 16 # Comments: 2",
+     "summary": "Article URL: https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops Comments URL: https://news.ycombinator.com/item?id=50692780 Points: 45 # Comments: 7",
      "source": "Hacker News",
      "zh": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants"
     },
@@ -1805,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "The End of Robot Learning and the Last Research Agenda",
      "link": "https://vedder.io/misc/end_of_robot_learning.html",
      "pubDate": "Sun, 29 Nov 2026 21:48:10 +0000",
-     "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html Comments URL: https://news.ycombinator.com/item?id=50692592 Points: 15 # Comments: 5",
+     "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html Comments URL: https://news.ycombinator.com/item?id=50692592 Points: 16 # Comments: 8",
      "source": "Hacker News",
      "zh": "The End of Robot Learning and the Last Research Agenda"
     },
@@ -1813,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
      "pubDate": "Sun, 29 Nov 2026 21:46:02 +0000",
-     "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 131 # Comments: 54",
+     "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 Comments URL: https://news.ycombinator.com/item?id=50692564 Points: 164 # Comments: 70",
      "source": "Hacker News",
      "zh": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
     },
@@ -1845,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "How the US Economy Works – an interactive map",
      "link": "https://economy.fogpier.com/",
      "pubDate": "Sun, 29 Nov 2026 20:16:21 +0000",
-     "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 98 # Comments: 34",
+     "summary": "Article URL: https://economy.fogpier.com/ Comments URL: https://news.ycombinator.com/item?id=50691676 Points: 102 # Comments: 36",
      "source": "Hacker News",
      "zh": "How the US Economy Works – an interactive map"
     },
@@ -1909,17 +1965,9 @@ window.INDUSTRY_DATA = {
      "title": "Why I can't sell you a €1 email inbox",
      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
      "pubDate": "Sun, 29 Nov 2026 18:35:02 +0000",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 553 # Comments: 278",
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 571 # Comments: 279",
      "source": "Hacker News",
      "zh": "Why I can't sell you a €1 email inbox"
-    },
-    {
-     "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-     "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
-     "pubDate": "Sun, 29 Nov 2026 18:28:11 +0000",
-     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 157 # Comments: 67",
-     "source": "Hacker News",
-     "zh": "Four federal cases trace $974M in Nvidia chips and servers to China"
     },
     {
      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
@@ -1928,46 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
      "source": "Ars Technica",
      "zh": "Review: VisionQuest is a satisfying end to WandaVision trilogy"
-    },
-    {
-     "title": "中国客车出海的双雄，利润差距怎么这么大？",
-     "link": "https://www.huxiu.com/article/4909358.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 02:22:13 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2025年，宇通客车营业收入414.26亿元，归母净利润55.54亿元；金龙汽车集团营业收入245.47亿元，归母净利润4.68亿元。两家公司的收入规模只差1.69倍，净利润却差出11.87倍。 如果扣除政府补助、资产处置等非经常性损益，宇通2025年的主营利润为45.80亿元，金龙只有1.99亿元，差距扩大到23倍。 进入2026年，这种分化没有因为行业周期变化而缩小，反而在最新披露的三季报里表现得更明显。 2026年前三季度，宇通客车实现营业收入258.16亿元，归母净利润31.84亿元，扣非净利润30.99亿元，同比增长18.45%",
-     "source": "虎嗅",
-     "zh": "中国客车出海的双雄，利润差距怎么这么大？"
-    },
-    {
-     "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one&apos;s capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
-     "link": "https://www.techmeme.com/261129/p11#a261129p11",
-     "pubDate": "Sun, 29 Nov 2026 13:10:00 -0500",
-     "summary": "The Information : Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late &nbsp; &mdash;&nbsp; Good morning!&nbsp; Phoebe and Qianer here.&nbsp; As Nvidia CEO, Jensen Huang has always kept a clos",
-     "source": "Techmeme",
-     "zh": "Sources: Nvidia asks neoclouds for lists of their customers and each one&apos;s capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)"
-    },
-    {
-     "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-     "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:00 +0000",
-     "summary": "At over $300, the QuietOn are a pricey purchase.",
-     "source": "TechCrunch",
-     "zh": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe"
-    },
-    {
-     "title": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
-     "link": "https://www.techmeme.com/261129/p10#a261129p10",
-     "pubDate": "Sun, 29 Nov 2026 12:35:01 -0500",
-     "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more &nbsp; &mdash;&nbsp; Leopold Aschenbrenner's Q3 letter to investors, which was leaked on X, is roiling",
-     "source": "Techmeme",
-     "zh": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)"
-    },
-    {
-     "title": "华住和锦江，差距到底有多大？",
-     "link": "https://www.huxiu.com/article/4909351.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 00:56:13 +0800",
-     "summary": "本文来自微信公众号： 旅经BOT ，作者：旅经 1997年，上海锦江乐园旁开出第一家锦江之星，国内经济型连锁酒店的大幕就此拉开。 背靠上海国资的锦江酒店集团（下称“锦江”），此后一路把维也纳、法国卢浮、铂涛等酒店集团收入麾下，门店从国内铺到了全球，早早坐稳了国内酒店数的头把交椅。 锦江酒店集团旗下品牌 八年后，季琦在昆山火车站对面开出第一家汉庭酒店。 谁曾想，从经济型赛道起步的华住集团（下称“华住”），能靠着汉庭把底盘扎稳，再把全季做成中档酒店的现象级招牌，光这两个品牌就开出近9000家店。 在中国旅游饭店业协会公布的2025年度榜单上，锦江和华住分列前两位，在营客房数均已突破120万间。 一",
-     "source": "虎嗅",
-     "zh": "华住和锦江，差距到底有多大？"
     }
    ]
   },
@@ -2226,36 +2234,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "基金业内人士表示 长钱入市提速 看好A股投资价值",
+     "link": "http://finance.eastmoney.com/news/1350,202611303942576410.html",
+     "pubDate": "Mon, 30 Nov 2026 07:23:25 +0800",
+     "summary": "11月27日召开的国务院常务会议研究持续深化资本市场投融资 综合 改革工作。中国证监会同日传达学习国务院常务会议精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面提出落实举措。 “本次国务院常务会议释放明确信号，稳市机制转向制度化建设。”“坚定看好A股中长期投资价值。”日前，多家接受中国证券报记者采访的基金公司表示，稳市机制升级与市场估值处于低位、企业盈利改善等利好因素形成共振，A股中长期配置价值进一步凸显。 稳市机制升级 国务院常务会议指出，资本市场事关经济发展大局。要坚持目标导向、问题导向，坚持逆周期调节和改革攻坚两手抓，持续完善资本市场稳市机",
+     "source": "东方财富股票",
+     "zh": "基金业内人士表示 长钱入市提速 看好A股投资价值"
+    },
+    {
+     "title": "Spain’s far right wins chance to join government as PM Sánchez defeated",
+     "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+     "pubDate": "Sun, 29 Nov 2026 23:21:45 GMT",
+     "summary": "Conservative People’s Party and populist Vox secure parliamentary majority in election that ends eight years of Socialist rule",
+     "source": "Financial Times",
+     "zh": "Spain’s far right wins chance to join government as PM Sánchez defeated"
+    },
+    {
+     "title": "西班牙保守派宣布赢得大选",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942575321.html",
+     "pubDate": "Mon, 30 Nov 2026 07:20:11 +0800",
+     "summary": "西班牙人民党在X平台发帖宣布赢得大选。帖文称：“人民党将赢得选举，阿尔贝托·努涅斯·费约将出任西班牙首相。” （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "西班牙保守派宣布赢得大选"
+    },
+    {
+     "title": "纽约期金日内涨1%，现报3705.50美元/盎司",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942575238.html",
+     "pubDate": "Mon, 30 Nov 2026 07:20:10 +0800",
+     "summary": "纽约期金日内涨1%，现报3705.50美元/盎司。 （文章来源：哈富快讯）",
+     "source": "东方财富股票",
+     "zh": "纽约期金日内涨1%，现报3705.50美元/盎司"
+    },
+    {
+     "title": "全球供应增加，原油有望迎来6月以来的首次月度下跌",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942575027.html",
+     "pubDate": "Mon, 30 Nov 2026 07:20:10 +0800",
+     "summary": "随着中东地区的原油供应恢复至接近伊朗战争爆发前的水平，并增加了今年晚些时候出现供应过剩的可能性，原油价格正迎来6月以来的首次月度下跌。布伦特原油价格向每桶95美元回落，本月累计跌幅约20%，而西德克萨斯中质原油（WTI）价格则在每桶83美元附近。中东地区不断膨胀的供应量，加上俄罗斯维持高位水平的原油出口，促使越来越多的分析师预测全球原油市场将重返供应过剩状态，国际能源署（IEA）预计这一过剩局面最早将在本季度出现。在美国中期选举后对伊朗发动大规模打击的可能性降低，也耗尽了油价中的部分战争溢价，尽管该地区局势依然紧张。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "全球供应增加，原油有望迎来6月以来的首次月度下跌"
+    },
+    {
+     "title": "券商、基金公司集体发声：稳市正从阶段性托底转向制度性安排 市场政策底已明确",
+     "link": "http://finance.eastmoney.com/news/11215,202611303942575590.html",
+     "pubDate": "Mon, 30 Nov 2026 07:20:05 +0800",
+     "summary": "11月27日，国务院常务会议研究持续深化资本市场投融资 综合 改革工作，要求加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障，完善中长期资金入市支持引导政策。 这是一个月内国常会第二次部署资本市场，此次在交易时段盘中发布，托底意图明确。政策信号落地，多家券商、基金公司集体发声。 在他们看来，稳市正从阶段性托底转向制度性安排，市场的政策底部已经明确。 受访者还称，中长期资金入市配套正逐步完善，长钱长投生态加速成型。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "券商、基金公司集体发声：稳市正从阶段性托底转向制度性安排 市场政策底已明确"
+    },
+    {
+     "title": "金价深“V”反弹！黄金ETF规模回升",
+     "link": "http://finance.eastmoney.com/news/1361,202611303942575641.html",
+     "pubDate": "Mon, 30 Nov 2026 07:19:27 +0800",
+     "summary": "上周，国际金银价格上演深“V”反弹。现货 黄金 价格一度下探，随后迅速拉升。 金价剧烈波动之际，境内 黄金 ETF规模有所回升。不过，从申赎资金流向来看，近期 黄金 ETF仍呈现资金净流出态势，近三个月及近半年则保持资金净流入。 多家公募基金认为，近期黄金价格调整受到海外货币政策预期及全球市场流动性等因素影响，短期金价或仍面临波动，但黄金资产的中长期配置逻辑并未发生根本性变化。 黄金ETF规模回升 最近一周，国际金银价格上演深“V”反弹。11月25日，伦敦现货黄金、COMEX黄金 期货 价格盘中均一度跌逾3%，随后迅速拉升。此后，国际金价进一步修复。截至11月27日，现货黄金价格回升至3650",
+     "source": "东方财富股票",
+     "zh": "金价深“V”反弹！黄金ETF规模回升"
+    },
+    {
      "title": "突发利空！4连板牛股 被立案调查",
      "link": "http://stock.eastmoney.com/news/11215,202611293942507543.html",
      "pubDate": "Mon, 30 Nov 2026 07:03:05 +0800",
      "summary": "11月29日， *ST瑞茂 （600180.SH，即瑞茂通）披露，公司收到中国证监会出具的《立案告知书》。因 涉嫌信息披露违法违规 ，中国证监会决定对公司正式立案调查。 在此次立案之前，这家大宗商品供应链企业已深陷困局。公司2025年财务报告被出具无法表示意见审计报告，同期财务报告内部控制被出具了否定意见的审计报告，股票已被实施退市风险警示并叠加其他风险警示。 此外，公司股票11月27日收盘价为0.74元/股，已连续12个交易日低于1元，面临交易类退市风险。此前，公司股票刚刚经历了 四连涨停 ，4个交易日涨幅达48%。 中国证监会决定对 *ST瑞茂 立案调查 面对监管立案， *ST瑞茂 在公告",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "突发利空！4连板牛股 被立案调查"
-    },
-    {
-     "title": "韩国10月工业产值同比增长16.1%，高于预期的16.6%",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942570337.html",
-     "pubDate": "Mon, 30 Nov 2026 07:00:32 +0800",
-     "summary": "韩国10月工业产值同比增长16.1%，高于预期的16.6%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "韩国10月工业产值同比增长16.1%，高于预期的16.6%"
-    },
-    {
-     "title": "韩国10月工业产值环比下降3.6%；预期下降0.9%",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942570267.html",
-     "pubDate": "Mon, 30 Nov 2026 07:00:31 +0800",
-     "summary": "韩国10月工业产值环比下降3.6%；预期下降0.9%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "韩国10月工业产值环比下降3.6%；预期下降0.9%"
-    },
-    {
-     "title": "欧洲天然气价格在本交易周开始时上涨4%",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942570194.html",
-     "pubDate": "Mon, 30 Nov 2026 07:00:31 +0800",
-     "summary": "欧洲 天然气 价格在本交易周开始时上涨4%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "欧洲天然气价格在本交易周开始时上涨4%"
     },
     {
      "title": "Here are the major earnings before the open Monday",
@@ -2272,22 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "华见早安之声 要闻精选 中国 国常会 ： 加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能 。 证监会 ： 抓紧研究出台相关增量政策，壮大中长期资金入市力量 。 监管部门 ：全力维护资本市场平稳运行，严防“伪科技”借机上市、无真实业绩公司“注水”上市。 中国央行 发布新规， 贷款罚息利率不再设上下限 ，由金融机构与借款人协商确定。 中国10月规模以上工业企业利润 同比加速增长至20.1% ，AI算力需求驱动下，电子行业1-10月利润翻倍。 外卖大战降温 ， 美团 Q3营收同比增长21.6%超预期，营业利润连续两季盈利，核心业务扭亏为盈。 电话会 ：王兴复盘美团优选“重大错",
      "source": "华尔街见闻",
      "zh": "华尔街见闻早餐FM-Radio | 2026年11月30日"
-    },
-    {
-     "title": "西班牙人民党领袖费霍结束胜选演讲，未提及任何与极右翼政党Vox组建联盟的计划",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942569921.html",
-     "pubDate": "Mon, 30 Nov 2026 07:00:12 +0800",
-     "summary": "西班牙人民党领袖费霍结束胜选演讲，未提及任何与极右翼政党Vox组建联盟的计划。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "西班牙人民党领袖费霍结束胜选演讲，未提及任何与极右翼政党Vox组建联盟的计划"
-    },
-    {
-     "title": "西班牙保守派人民党领袖费霍：我们将毫不拖延地组建政府",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942569874.html",
-     "pubDate": "Mon, 30 Nov 2026 07:00:11 +0800",
-     "summary": "西班牙保守派人民党领袖费霍：我们将毫不拖延地组建政府。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "西班牙保守派人民党领袖费霍：我们将毫不拖延地组建政府"
     },
     {
      "title": "Rubrik Q3 2027 Earnings Preview",
@@ -2322,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "融资保证金比例降至80%今起施行 新老合约同步适用"
     },
     {
-     "title": "Far right wins chance to join Spanish government as Sánchez concedes defeat",
-     "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 22:14:59 GMT",
-     "summary": "Conservative People’s Party and populist Vox on course to secure parliamentary majority in election that ends eight years of Socialist rule",
-     "source": "Financial Times",
-     "zh": "Far right wins chance to join Spanish government as Sánchez concedes defeat"
-    },
-    {
      "title": "SpaceX否认伊朗使用“星链”对美军发动袭击",
      "link": "http://finance.eastmoney.com/news/1351,202611303942567375.html",
      "pubDate": "Mon, 30 Nov 2026 06:14:37 +0800",
@@ -2341,7 +2357,7 @@ window.INDUSTRY_DATA = {
      "title": "11月30日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
      "link": "http://finance.eastmoney.com/news/1621,202611303942535627.html",
      "pubDate": "Mon, 30 Nov 2026 06:03:02 +0800",
-     "summary": "11月30日(星期一)，今日报刊头条主要内容精华如下： 上海证券报 多项维护资本市场平稳运行政策举措将出台 11月27日召开的国务院常务会议研究持续深化资本市场投融资 综合 改革工作，围绕增量资金入市、深化投融资改革、强化监管链条等方面作出系统部署，并指出“加力发挥‘国家队’稳市作用，进一步优化中央汇金公司的类‘平准基金’功能，提供充足流动性保障”。 融资保证金比例降至80%今起施行 新老合约同步适用 11月22日，经中国证监会批准，沪深北交易所发布关于调整融资保证金比例等相关安排的通知，将融资保证金比例下限从100%降低至80%。调整将自2026年11月30日起实施，新开仓及存量未了结合约同",
+     "summary": "11月30日(星期一)，今日报刊头条主要内容精华如下： 中国证券报 持续完善稳市机制 A股韧性有望进一步增强 11月27日召开的国务院常务会议，研究持续深化资本市场投融资 综合 改革工作。稳市场政策接续落地信号明确：融资保证金比例下调于11月30日正式施行；首批场外股债恒定比例指数基金在本周由证监会组织上报。市场分析人士认为，稳市场政策效果有望逐步显现，全国规模以上工业企业利润回升，中长期资金和产业资本持续加码态势显现。政策面、基本面、资金面正在形成同向合力，A股的回暖因素不只是单点支撑，更是多重力量在共同托举。随着存量政策加快落地、增量政策择机出台，资本市场韧性和信心有望进一步增强。 基金业",
      "source": "东方财富资讯",
      "zh": "11月30日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
     },
@@ -2456,14 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，信达澳亚基金总经理方敬发表题为《让“长钱”成为“长资本”——金融机构如何做强耐心资本》的主旨演讲。 方敬认为，公募基金是连接居民财富与实体经济的重要桥梁，也是长期资金入市的重要载体。做强耐心资本，既是行业服务国家战略的责任所在，也是行业自身高质量发展的现实需要。展望未来，公募基金管理人可从五个方面持续探索。 一是优化...",
      "source": "经济观察网",
      "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
-    },
-    {
-     "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
-     "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
-     "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
-     "source": "经济观察网",
-     "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
     }
    ]
   },

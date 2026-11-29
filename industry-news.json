@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 07:52:03",
+ "generated_at": "2026/11/29 08:11:53",
  "recent_days": 7,
  "industries": [
   {
@@ -897,54 +897,6 @@
      "zh": "Europe’s Industrial Future Does Not Depend on Making Every Ton of Hydrogen"
     },
     {
-     "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
-     "link": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
-     "pubDate": "Sat, 28 Nov 2026 10:58:00 +0000",
-     "summary": "Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, water efficiency and rural livelihoods. Combined with battery energy storage, it can strengthen energy reliability, economic viability and climate",
-     "source": "pv magazine",
-     "zh": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa"
-    },
-    {
-     "title": "New model optimizes perovskite-silicon tandem solar cells for satellites",
-     "link": "https://www.pv-magazine.com/2026/11/28/new-model-optimizes-perovskite-silicon-tandem-solar-cells-for-satellites/",
-     "pubDate": "Sat, 28 Nov 2026 09:33:00 +0000",
-     "summary": "South Korean-led researchers have identified optimal perovskite absorber thicknesses and bandgaps for tandem solar cells operating in different satellite orbits. Their simulations indicate that bromide-rich perovskites offer superior current matching, greater thickness tolerance, and projected effic",
-     "source": "pv magazine",
-     "zh": "New model optimizes perovskite-silicon tandem solar cells for satellites"
-    },
-    {
-     "title": "Romanian solar and storage: What gets financed and built?",
-     "link": "https://www.pv-magazine.com/2026/11/28/romanian-solar-and-storage-what-gets-financed-and-built/",
-     "pubDate": "Sat, 28 Nov 2026 09:30:00 +0000",
-     "summary": "Romania’s growing solar and storage market offers significant investment opportunities, but ready-to-build status alone does not guarantee bankability. Investors must assess grid connection conditions, outstanding development obligations and revenue assumptions to determine which projects can secure",
-     "source": "pv magazine",
-     "zh": "Romanian solar and storage: What gets financed and built?"
-    },
-    {
-     "title": "Chinese inverter maker bundles DC-coupled storage for commercial sites",
-     "link": "https://www.pv-magazine.com/2026/11/28/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites/",
-     "pubDate": "Sat, 28 Nov 2026 08:50:00 +0000",
-     "summary": "GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commercial and industrial (C&I) sites just over 1 MWh of storage. The post Chinese inverter maker bundles DC-coupled storage for commercial sites appea",
-     "source": "pv magazine",
-     "zh": "Chinese inverter maker bundles DC-coupled storage for commercial sites"
-    },
-    {
-     "title": "Leading the energy transition: stereotypes, AI and what stays human",
-     "link": "https://www.pv-magazine.com/2026/11/28/leading-the-energy-transition-stereotypes-ai-and-what-stays-human/",
-     "pubDate": "Sat, 28 Nov 2026 08:45:00 +0000",
-     "summary": "This week, Women in Solar+ Europe (WiSEu) and Solar+ Leaders reflect on two workshops held in Madrid during Genera that examined how bias shapes everyday leadership decisions in the energy transition. The WiSEu breakfast workshop explored who gets heard in meetings, who receives credit for their wor",
-     "source": "pv magazine",
-     "zh": "Leading the energy transition: stereotypes, AI and what stays human"
-    },
-    {
-     "title": "Peru hits 1.24 GW of installed solar capacity across 22 plants",
-     "link": "https://www.pv-magazine.com/2026/11/28/peru-hits-1-24-gw-of-installed-solar-capacity-across-22-plants/",
-     "pubDate": "Sat, 28 Nov 2026 08:40:00 +0000",
-     "summary": "Peru has 1,241 MW of installed PV capacity across 22 operational installations, with three southern regions accounting for 97.3% of the total. The post Peru hits 1.24 GW of installed solar capacity across 22 plants appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "Peru hits 1.24 GW of installed solar capacity across 22 plants"
-    },
-    {
      "title": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
      "pubDate": "Fri, 27 Nov 2026 18:00:00 -0600",
@@ -1079,6 +1031,54 @@
      "summary": "IPP Zelestra and Norwegian state-owned power group Statkraft have agreed a BESS toll in Italy, a few days after the country’s second MACSE auction concluded.",
      "source": "Energy Storage News",
      "zh": "Zelestra and Statkraft agree 8-year Italy BESS toll as ‘bilateral market develops in parallel to MACSE’"
+    },
+    {
+     "title": "Energy Storage Awards 2026: Fluence, Quinbrook & NHOA win again, CMBlu & ContourGlobal among first-timers",
+     "link": "https://www.energy-storage.news/energy-storage-awards-2026-fluence-quinbrook-nhoa-win-again-cmblu-contourglobal-among-first-timers/",
+     "pubDate": "Thu, 26 Nov 2026 14:20:22 +0000",
+     "summary": "Last week’s Energy Storage Awards (ESAs) 2026 ceremony saw some repeat winners return, while plenty of newcomers took home trophies, too.",
+     "source": "Energy Storage News",
+     "zh": "Energy Storage Awards 2026: Fluence, Quinbrook & NHOA win again, CMBlu & ContourGlobal among first-timers"
+    },
+    {
+     "title": "What is holding back bidirectional EV charging as a grid resource?",
+     "link": "https://www.utilitydive.com/news/what-is-holding-back-bidirectional-ev-charging-as-a-grid-resource/875766/",
+     "pubDate": "Wed, 25 Nov 2026 11:12:22 -0500",
+     "summary": "Costs remain high and tech solutions are incomplete, but experts say careful utility program design and a new generation of vehicle charging solutions will bring value to both consumers and the grid.",
+     "source": "Utility Dive",
+     "zh": "What is holding back bidirectional EV charging as a grid resource?"
+    },
+    {
+     "title": "Bright Horizon utility lands Microsoft data center deals amid Wyoming buildout",
+     "link": "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
+     "pubDate": "Wed, 25 Nov 2026 10:00:39 -0500",
+     "summary": "Cheyenne Light &mdash; with a 439-MW peak load record &mdash; is working on a 3-GW near-term data center pipeline, with an additional 2.5 GW in emerging opportunities, per company officials.",
+     "source": "Utility Dive",
+     "zh": "Bright Horizon utility lands Microsoft data center deals amid Wyoming buildout"
+    },
+    {
+     "title": "2026 Q3 earnings roundup: Utilities seek to reassure investors amid election fallout",
+     "link": "https://www.utilitydive.com/news/2026-q3-roundup-utilities-seek-to-reassure-investors-amid-election-fallout/875726/",
+     "pubDate": "Wed, 25 Nov 2026 09:22:42 -0500",
+     "summary": "Executives went from touting data center pipelines to emphasizing the diversity of sources driving load growth, their shared concern over energy affordability and good relations with incoming officials.",
+     "source": "Utility Dive",
+     "zh": "2026 Q3 earnings roundup: Utilities seek to reassure investors amid election fallout"
+    },
+    {
+     "title": "These Maine heat-pump owners will get discounted power this winter",
+     "link": "https://www.canarymedia.com/articles/heat-pumps/maine-heat-pump-winter-discount",
+     "pubDate": "Wed, 25 Nov 2026 03:30:00 -0500",
+     "summary": "A discount electricity rate for heat pump owners in Maine seemed dead earlier this year. Now, it's been revived as regulators look for ways to encourage households to ditch increasingly pricey heating oil and make winter warming more affordable for those already using the electric systems. The Maine",
+     "source": "Canary Media",
+     "zh": "These Maine heat-pump owners will get discounted power this winter"
+    },
+    {
+     "title": "Uber drivers are flocking to EVs amid high gas prices",
+     "link": "https://www.canarymedia.com/articles/electric-vehicles/uber-drivers-flocking-to-evs",
+     "pubDate": "Wed, 25 Nov 2026 03:30:00 -0500",
+     "summary": "U.S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit. But sky-high gasoline prices are causing EV adoption to soar among one of the populations most exposed to fuel costs: Uber drivers. The ride-hailing company tracks EV adoption on its platform ",
+     "source": "Canary Media",
+     "zh": "Uber drivers are flocking to EVs amid high gas prices"
     }
    ]
   },
@@ -1745,6 +1745,38 @@
      "zh": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
     },
     {
+     "title": "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录",
+     "link": "https://www.ithome.com/1/034/037.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:37:25 GMT",
+     "summary": "IT之家 11 月 29 日消息，特斯拉目前已在得克萨斯州注册了超过 1000 辆 Cybercab。根据得州机动车管理局（Texas DMV）的数据，特斯拉做今年的感恩节单日注册了创纪录的 285 辆 Cybercab，使总数达到 1107 辆。 这是 Cybercab 注册量迄今最大的单日增幅，也是特斯拉首次跨过 1000 辆的门槛。 这些数字统计的是特斯拉在得州机动车管理局登记了多少辆 Cybercab，而不是此刻正在载客的数量。不过，它们仍能很好地反映车队扩张的速度。 IT之家注意到，上一次官方给出数字是在 10 月，当时特斯拉称有超过 300 辆 Cybercab 在奥斯汀运营。自那",
+     "source": "IT之家",
+     "zh": "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录"
+    },
+    {
+     "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
+     "link": "https://www.ithome.com/1/034/036.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:35:14 GMT",
+     "summary": "“IT早报”时间，大家好，现在是 2026 年 11 月 29 日星期日，今天的重要科技资讯有： 1. 实测电视开机仍有广告引热议：小米客服称可向其申请关闭，消息称海信商场展示机已无广告 11 月 27 日，国家广播电视总局第 17 号令与第 18 号令正式施行，有线电视与 IPTV 广告禁令正式生效。据大风新闻 28 日报道，记者走访商场，实测 10 个品牌的电视机，仅小米电视仍存在开机广告。小米客服对此表示，小米电视属于互联网电视（OTT），用户只能向客服申请关闭开机广告，申请提交后，会在 24 小时内协助关闭。>> 查看详情 2. 仅今年第三季度，SK 海力士员工人均绩效奖金预估可达 2",
+     "source": "IT之家",
+     "zh": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代..."
+    },
+    {
+     "title": "创历史新高！我国新疆油田天然气日产量首次突破 1700 万立方米",
+     "link": "https://www.ithome.com/1/034/035.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:28:46 GMT",
+     "summary": "IT之家 11 月 29 日消息，据央视新闻今天（29 日）早间报道，我国西部千万吨级大油田 —— 新疆油田天然气日产量首次突破 1700 万立方米，创下 投产以来历史最高水平 。 新疆油田地处准噶尔盆地，是国家重要油气生产基地。今年以来，多个区块一批新井陆续投入生产，同时深挖老井产气潜力。 根据中国石油新疆油田勘探事业部天山天然气项目经理部经理杜宗和介绍，通过钻井提速攻关，平均钻井周期 从 400 多天缩短到 210 天左右 ，呼图壁构造带已初步实现 150 天内完钻，超高压、压裂、试气、投产多项指标创造新纪录。 IT之家了解到，新疆油田主要的增产区域集中在天山北麓。此处天然气埋藏条件十分复",
+     "source": "IT之家",
+     "zh": "创历史新高！我国新疆油田天然气日产量首次突破 1700 万立方米"
+    },
+    {
+     "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
+     "link": "https://www.ithome.com/1/034/034.htm",
+     "pubDate": "Sat, 28 Nov 2026 23:27:11 GMT",
+     "summary": "IT之家 11 月 29 日消息，特斯拉正打算收购一家生产人形机器人相关设备的德国企业。据德国《商报》（Handelsblatt）报道，特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）的机床制造商。反垄断机构在周五列出了这笔交易，但没有提供更多细节。 Emag 生产的是用于批量制造金属零部件的机床和生产系统，其中就包括人形机器人所用的驱动系统。 特斯拉近期新设立了一家公司，名为 Tesla Machining Technologies Management SE。这家公司的负责人包括特斯拉德国的销售经理、一名美国机器人工程师，以及柏林超级工厂（",
+     "source": "IT之家",
+     "zh": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控"
+    },
+    {
      "title": "突破性能限制，玩家在越狱 PS5 Pro 上解锁《GTA 6》4K+120fps 游戏体验",
      "link": "https://www.ithome.com/1/034/033.htm",
      "pubDate": "Sat, 28 Nov 2026 23:20:00 GMT",
@@ -1761,22 +1793,6 @@
      "zh": "马斯克确认特斯拉 FSD v15 新功能一两周内到来：屏幕上点一下，车自己开过去"
     },
     {
-     "title": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
-     "link": "https://www.ithome.com/1/034/031.htm",
-     "pubDate": "Sat, 28 Nov 2026 23:08:44 GMT",
-     "summary": "IT之家 11 月 29 日消息，早在 Copilot+ PC 出现之前，微软和其合作伙伴就已经在推销可跑本地模型的“AI PC”了，只是那时搭载的神经网络处理器（NPU）性能更弱。到了 Copilot+ PC，微软的说法变成 AI 终于在你的电脑上落了地。戴尔此前也曾承诺带来“突破性的 AI 体验”，但当时这个承诺并没有兑现多少。2026 年 1 月，戴尔甚至表示会把重心放在游戏性能和做工上，因为消费者并不为笔记本的 AI 功能买单。 如今在 Ignite 2026 上，戴尔承认 AI PC 当年可能确实有点操之过急，但它依然认为企业应该买一台。 “几年前，AI PC 在当时可能确实早了一点",
-     "source": "IT之家",
-     "zh": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实"
-    },
-    {
-     "title": "华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.130 升级，新增远程 PC 功能",
-     "link": "https://www.ithome.com/1/034/030.htm",
-     "pubDate": "Sat, 28 Nov 2026 23:06:57 GMT",
-     "summary": "IT之家 11 月 29 日消息，据用户反馈，华为 MateBook 鸿蒙电脑已开启 HarmonyOS 7.0.0.130 版本升级，包体大小约 3.94GB。本次更新不但在主题、桌面等常用界面提供更多新颖的视效体验，同时新增置顶最近应用、支持设置打印缩放比例等实用功能。 ▲ IT之家图赏：华为 MateBook 14 鸿蒙版实拍 IT之家附华为 MateBook Pro 鸿蒙电脑本次版本更新内容如下： 主题 1.新增毛茸奇旅系列主题，以柔软梦幻的毛茸风格，再现环球景观。 2.支持更多在线主题等换肤内容（设置 > 桌面和个性化 > 更多主题 > 更多在线主题）。 桌面 新增“人像推荐”、“时",
-     "source": "IT之家",
-     "zh": "华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.130 升级，新增远程 PC 功能"
-    },
-    {
      "title": "一代人有一代人的文化垃圾",
      "link": "https://www.huxiu.com/article/4908688.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 07:00:02 +0800",
@@ -1785,26 +1801,10 @@
      "zh": "一代人有一代人的文化垃圾"
     },
     {
-     "title": "《GTA 6》Xbox Series S 采用 AMD FSR 超分，Series X 后续有望支持",
-     "link": "https://www.ithome.com/1/034/029.htm",
-     "pubDate": "Sat, 28 Nov 2026 22:56:43 GMT",
-     "summary": "IT之家 11 月 29 日消息，一份新报告显示，《GTA 6》在 Xbox Series S 上使用 AMD 的 FSR 超分技术，但性能更强的同系列主机 Xbox Series X 却没有采用这项技术。 Xbox Series X 版《GTA 6》依靠 Rockstar 自研的时间抗锯齿超分方案，将画面拉伸至 4K 分辨率，不过不少玩家更青睐 FSR 技术。Take-Two 与 Xbox 的发行合同里包含一项功能对等条款，玩家认为，这一条款或许能让 Rockstar 在后续更新中，为 Xbox Series X 版《GTA 6》加入 AMD FSR 超分功能。 IT之家注意到，推特账号“X",
-     "source": "IT之家",
-     "zh": "《GTA 6》Xbox Series S 采用 AMD FSR 超分，Series X 后续有望支持"
-    },
-    {
-     "title": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充",
-     "link": "https://www.ithome.com/1/034/028.htm",
-     "pubDate": "Sat, 28 Nov 2026 22:45:50 GMT",
-     "summary": "IT之家 11 月 29 日消息，小鹏汽车官方宣布，目前， 小鹏 X-Energy 兆瓦闪充已在中国香港投入运营 （根据此前消息，今年 9 月 15 日，小鹏集团全球首座 X-Energy 兆瓦闪充站正式落地香港并投入运营，该站由小鹏集团携手 Halo 共同建设，并面向全品牌车主开放。）。 另外，小鹏计划于三个月内在德国、澳大利亚开启部署， 建成欧洲首座、澳洲首座兆瓦闪充 ，进一步拓展欧洲、亚太市场的补能网络布局。 据IT之家此前报道，小鹏集团董事长、CEO 何小鹏此前在 MONA L03 发布会上提到，小鹏目标在欧洲 13 国建成超 1000 座自营超充站， 同时全新 X-Energy 兆瓦",
-     "source": "IT之家",
-     "zh": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充"
-    },
-    {
      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
      "link": "https://github.com/Zabaca/peat",
      "pubDate": "Sat, 28 Nov 2026 22:39:20 +0000",
-     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://github.com/Zabaca/peat Comments URL: https://news.ycombinator.com/item?id=50682897 Points: 10 # Comments: 0",
      "source": "Hacker News",
      "zh": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
     },
@@ -1812,7 +1812,7 @@
      "title": "Leaked Rosstat data reveals 500k Russian war dead",
      "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
      "pubDate": "Sat, 28 Nov 2026 22:36:06 +0000",
-     "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 18 # Comments: 2",
+     "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 38 # Comments: 8",
      "source": "Hacker News",
      "zh": "Leaked Rosstat data reveals 500k Russian war dead"
     },
@@ -1836,7 +1836,7 @@
      "title": "PocketBase has moved off GitHub",
      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
      "pubDate": "Sat, 28 Nov 2026 22:12:15 +0000",
-     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 64 # Comments: 29",
+     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 78 # Comments: 36",
      "source": "Hacker News",
      "zh": "PocketBase has moved off GitHub"
     },
@@ -1876,7 +1876,7 @@
      "title": "Connect to a livestream and make a robot toss balls",
      "link": "https://balltoss.comma.ai/",
      "pubDate": "Sat, 28 Nov 2026 21:07:14 +0000",
-     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 12 # Comments: 1",
+     "summary": "Article URL: https://balltoss.comma.ai/ Comments URL: https://news.ycombinator.com/item?id=50682041 Points: 14 # Comments: 2",
      "source": "Hacker News",
      "zh": "Connect to a livestream and make a robot toss balls"
     },
@@ -1985,6 +1985,30 @@
    "total": 7,
    "items": [
     {
+     "title": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125",
+     "link": "https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/",
+     "pubDate": "Sun, 29 Nov 2026 00:05:55 +0000",
+     "summary": "This Govee lights Black Friday deal is good all weekend, and it takes up to 37% off the Permanent Outdoor Lights I’ve been using for years. more…",
+     "source": "9to5Google",
+     "zh": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125"
+    },
+    {
+     "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
+     "link": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
+     "pubDate": "Sun, 29 Nov 2026 00:00:00 +0000",
+     "summary": "The PlayStation 5 Pro isn't exactly cheap, so you may be wondering if building a comparable gaming PC would be cheaper. Let's find out.",
+     "source": "Engadget",
+     "zh": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro"
+    },
+    {
+     "title": "Why you should consider using your old phone as a smart home remote",
+     "link": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/",
+     "pubDate": "Sat, 28 Nov 2026 23:45:00 +0000",
+     "summary": "Sick of juggling multiple smart home apps and voice commands? Learn how to turn an old phone into a dedicated smart home remote, complete with camera feeds.",
+     "source": "Engadget",
+     "zh": "Why you should consider using your old phone as a smart home remote"
+    },
+    {
      "title": "BMW explains why it’s skipping CarPlay Ultra: ‘We want to keep the data’",
      "link": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
      "pubDate": "Sat, 28 Nov 2026 23:42:46 +0000",
@@ -2031,22 +2055,6 @@
      "summary": "iOS 27 turns on automatic subtitles but you can switch them off in seconds. Learn how to disable captions and take control of your iPhone experience.",
      "source": "Engadget",
      "zh": "iOS 27 has automatic subtitles, but you can simply turn them off"
-    },
-    {
-     "title": "The important iCloud security settings you should be using",
-     "link": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use/",
-     "pubDate": "Sat, 28 Nov 2026 22:00:00 +0000",
-     "summary": "iCloud is the key to your digital life, if you're an Apple user. Here's how to make sure only you can use it.",
-     "source": "Engadget",
-     "zh": "The important iCloud security settings you should be using"
-    },
-    {
-     "title": "The risks of using alcohol wipes on your laptop screen",
-     "link": "https://www.engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks/",
-     "pubDate": "Sat, 28 Nov 2026 21:45:00 +0000",
-     "summary": "Fingerprints on your laptop screen are a pain to clean. Before you reach for an alcohol wipe, see what the top laptop makers recommend and what to avoid.",
-     "source": "Engadget",
-     "zh": "The risks of using alcohol wipes on your laptop screen"
     },
     {
      "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
@@ -2215,14 +2223,6 @@
      "summary": "Samsung recently launched the One UI 9.5 beta for the Galaxy S26 series. Today some strings in that software point to two new Camera app features in the works, called Vision mode and Auto portrait. Vision would be a new mode sitting alongside Photo, Video, and the rest. It appears to show an AI-writ",
      "source": "GSMArena",
      "zh": "Samsung is working on Vision mode and Auto portrait for its Camera app"
-    },
-    {
-     "title": "「黑五」值得买：不容错过的数码硬件优惠",
-     "link": "https://sspai.com/post/119651",
-     "pubDate": "Sat, 28 Nov 2026 11:30:00 +0800",
-     "summary": "除了软件服务，这个黑五还有这些硬件值得一看。 查看全文",
-     "source": "少数派",
-     "zh": "「黑五」值得买：不容错过的数码硬件优惠"
     }
    ]
   },
@@ -2233,52 +2233,76 @@
    "total": 13,
    "items": [
     {
-     "title": "伊朗国防部副部长：伊朗正在成为超级大国；美伊战争让伊朗导弹实力有所增强；过去数十年伊朗武器生产能力增长数十倍，质量则提升数百倍",
-     "link": "http://finance.eastmoney.com/news/11790,202611293942422881.html",
-     "pubDate": "Sun, 29 Nov 2026 07:37:13 +0800",
-     "summary": "据伊朗法尔斯通讯社当地时间28日报道，伊朗国防部副部长礼萨·塔莱伊-尼克准将称，伊朗“ 正走在成为超级大国的道路上 ”，并表示，自美以伊冲突爆发以来，伊朗反而在 导弹实力方面有所增强 。 塔莱伊-尼克表示，自1979年以来，伊朗国内的武器和军事装备生产“ 增长了数十倍 ”，而战略武器——尤其是导弹和 无人机 ——这些领域取得了实质性进展。 他进一步表示，在数十年的时间里，伊朗军事装备质量和相关能力水平更是提升了“ 数百倍 ”。 塔莱伊-尼克总结道，在伊朗高层的领导下，依靠武装部队的强大实力与科技进步，伊朗多年来一直在挫败世界上最强大的“邪恶势力”美国，尤其是在美以伊冲突期间。“这代表着伊朗迈向",
+     "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
+     "link": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 19:05:11 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days"
+    },
+    {
+     "title": "广东湛江市徐闻县海域附近发生3.8级左右地震",
+     "link": "http://finance.eastmoney.com/news/11790,202611293942423722.html",
+     "pubDate": "Sun, 29 Nov 2026 07:56:59 +0800",
+     "summary": "中国地震台网自动测定：11月29日07时53分在广东湛江市徐闻县海域附近（北纬20.41度，东经110.62度）发生3.8级左右地震，最终结果以正式速报为准。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "伊朗国防部副部长：伊朗正在成为超级大国；美伊战争让伊朗导弹实力有所增强；过去数十年伊朗武器生产能力增长数十倍，质量则提升数百倍"
+     "zh": "广东湛江市徐闻县海域附近发生3.8级左右地震"
+    },
+    {
+     "title": "英国、法国、澳大利亚、比利时、加拿大、卢森堡、挪威、波兰等八国发表联合声明，呼吁巴勒斯坦于2027年第一季度举行选举",
+     "link": "http://finance.eastmoney.com/news/1959,202611293942423691.html",
+     "pubDate": "Sun, 29 Nov 2026 07:56:23 +0800",
+     "summary": "新华社消息，法国、澳大利亚、比利时、加拿大、卢森堡、挪威、波兰和英国八国外交部长28日发表联合声明，呼吁巴勒斯坦民族权力机构在 2027年第一季度 举行立法委员会选举和总统选举。 八国外长在声明中表示，对巴勒斯坦总统阿巴斯推迟原定11月28日举行的立法委员会选举和原定2027年初举行的总统选举表示遗憾，呼吁各方采取必要措施，推动在整个被占领巴勒斯坦领土举行选举。 声明说， 距巴勒斯坦上一次全国性选举已过去20年 ，举行选举能使巴勒斯坦领导人更新其合法性，从而代表巴勒斯坦人民，对巴勒斯坦民族权力机构重返加沙、恢复其对整个巴勒斯坦领土的管辖权也尤为重要。 八国外长表示，将继续支持巴勒斯坦民族权力机",
+     "source": "东方财富股票",
+     "zh": "英国、法国、澳大利亚、比利时、加拿大、卢森堡、挪威、波兰等八国发表联合声明，呼吁巴勒斯坦于2027年第一季度举行选举"
+    },
+    {
+     "title": "全线跳水 超10万人爆仓！比特币再度跌破60000美元",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942423443.html",
+     "pubDate": "Sun, 29 Nov 2026 07:55:11 +0800",
+     "summary": "11月28日消息，刚刚过去的24小时内，加密货币市场全线跳水。截至发稿，比特币跌近4%，价格再度跌至60000美元下方； 以太坊 跌超4%，SOL跌超3%，HYPE跌近5%。 CoinGlass数据显示，最近24小时，共有100805人被爆仓，爆仓总金额为4.12亿美元，多单占比超80%。 近几周加密货币市场表现疲弱。11月27日，美国现货比特币ETF单日净流出3.89亿美元，连续第八个交易日遭遇资金流出；自11月17日起的八个交易日累计流出34.4亿美元，整个11月净流出总额达57.8亿美元。 据券商中国报道，比特币或将录得四年多来最差月度表现。11月迄今，比特币下跌约23%，原因是系列重大",
+     "source": "东方财富股票",
+     "zh": "全线跳水 超10万人爆仓！比特币再度跌破60000美元"
+    },
+    {
+     "title": "霍尔木兹海峡，传来大消息",
+     "link": "http://finance.eastmoney.com/news/11233,202611293942423591.html",
+     "pubDate": "Sun, 29 Nov 2026 07:54:34 +0800",
+     "summary": "来看最新消息。 伊朗海军司令：伊军事行动最终目标是将美国逐出西亚 据伊朗方面28日消息，伊朗海军司令伊拉尼表示，伊朗“不久后”将开展多项军事行动，“最终目标”是将美国逐出整个西亚地区。 伊拉尼27日接受伊朗媒体采访时说，伊朗最高领袖穆杰塔巴已向伊朗武装力量下达指示，取消军事行动的地理范围限制。伊朗武装力量已接到相关任务指令，将于不久后执行。 随着地理范围限制被取消，伊朗可以投入射程更远的武器装备。 伊拉尼表示，打破美国对伊朗实施的海上封锁并非伊朗军事行动的终点。伊朗武装力量已将美军阻挡在阿拉伯海和印度洋北部，未来将进一步迫使其后撤。伊朗海军将以最高战备状态应对敌方行动。 他说，美军不仅必须撤出",
+     "source": "东方财富股票",
+     "zh": "霍尔木兹海峡，传来大消息"
+    },
+    {
+     "title": "603893，端侧AI龙头，节后6个涨停！最新机构扎堆调研股揭秘",
+     "link": "http://finance.eastmoney.com/news/11134,202611293942423189.html",
+     "pubDate": "Sun, 29 Nov 2026 07:43:17 +0800",
+     "summary": "近一周（11月21日至27日），机构调研个股有120多只， 广信科技 调研机构数最多。 广信科技 有 77家机构调研 ，包括10家证券公司、36家基金、5家保险机构等。2026年1—9月公司实现营业收入7.51亿元，同比增长28.07%；归母净利润1.83亿元，同比增长21.76%，扣非归母净利润1.8亿元，同比增长22.19%。 调研纪要显示，公司募投项目“超/ 特高压 电气绝缘 新材料 产业园建设项目”由全资子公司邵阳 广信科技 有限公司实施，计划于2026年12月进入试生产阶段，2027年项目新增产能将有效释放。 另外，公司 海外业务 正按照计划推进，目前有东欧、美国等地区或国家的新客户",
+     "source": "东方财富股票",
+     "zh": "603893，端侧AI龙头，节后6个涨停！最新机构扎堆调研股揭秘"
+    },
+    {
+     "title": "内塔尼亚胡罕见让步：愿与对手轮流当总理，还让对方先当",
+     "link": "http://finance.eastmoney.com/news/1959,202611293942423294.html",
+     "pubDate": "Sun, 29 Nov 2026 07:42:00 +0800",
+     "summary": "内塔尼亚胡：愿让艾森科特先出任联合政府总理 以色列看守政府总理内塔尼亚胡28日晚发表声明表示，愿意与主要政治对手、获总统授权组阁的正直党领导人艾森科特在拟议的联合政府中轮流出任总理，且 由艾森科特先出任 。 内塔尼亚胡在声明中呼吁双方立即启动真诚、高效的谈判，并表示希望艾森科特也能有“类似的妥协和让步意愿”，以组建一个能够抵御危机、确保以色列安全和未来的联合政府。 以色列议会有120个席位。在10月27日的议会选举中，内塔尼亚胡阵营获53席，艾森科特阵营获48席， 均未达到单独组阁所需的61席门槛 ，不属于任何阵营但反对内塔尼亚胡政府的阿拉伯裔政党占19席。 以色列总统赫尔佐格8日正式授权艾森",
+     "source": "东方财富股票",
+     "zh": "内塔尼亚胡罕见让步：愿与对手轮流当总理，还让对方先当"
     },
     {
      "title": "A股忽悠式增持再现！证监局出手 要求完成增持",
      "link": "http://finance.eastmoney.com/news/1345,202611293942422655.html",
      "pubDate": "Sun, 29 Nov 2026 07:34:23 +0800",
      "summary": "随着A股增持变多，忽悠式增持的现象也开始受到关注。 上市公司 华达科技 公告称，股东将增持公司股票，金额位于1.5亿元到3亿元之间。结果期满后仅实际增持了不到7000万元。近日，江苏证监局出手了，要求其切实采取有效措施完成增持承诺。 上海久诚律师事务所资深律师许峰向券商中国记者表示：“对于违反增持承诺的行为，要不要按照信息披露违规来处理，目前还有争议，因为增持承诺的确有些特殊，比如后面财务状况发生变化之类。不过对于恶意违反增持承诺的，确实应该给予一定惩罚。” 证监局要求完成增持承诺 近日，江苏证监局发布了关于对张耀坤采取责令改正措施的决定。经查， 华达科技 于2026年4月16日披露《关于持股",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "A股忽悠式增持再现！证监局出手 要求完成增持"
     },
     {
-     "title": "中东冲突，最新消息",
-     "link": "http://finance.eastmoney.com/news/11233,202611293942422293.html",
-     "pubDate": "Sun, 29 Nov 2026 07:24:47 +0800",
-     "summary": "伊朗海军司令：伊军事行动最终目标是将美国逐出西亚 新华社德黑兰11月28日电（记者刁慧琳?沙达提）据伊朗塔斯尼姆通讯社28日报道，伊朗海军司令伊拉尼日前表示，伊朗“不久后”将开展多项军事行动，“最终目标”是将美国逐出整个西亚地区。 伊拉尼27日接受伊朗媒体采访时说，伊朗最高领袖穆杰塔巴已向伊朗武装力量下达指示，取消军事行动的地理范围限制。 伊朗武装力量已接到相关任务指令，将于不久后执行。随着地理范围限制被取消，伊朗可以投入射程更远的武器装备。 伊拉尼表示，打破美国对伊朗实施的海上封锁并非伊朗军事行动的终点。伊朗武装力量已将美军阻挡在阿拉伯海和印度洋北部，未来将进一步迫使其后撤。 伊朗海军将以最",
-     "source": "东方财富股票",
-     "zh": "中东冲突，最新消息"
-    },
-    {
-     "title": "伊朗海军司令：最终目标是将美国逐出西亚！内塔尼亚胡：愿与埃森科特轮流执政！骤然拉升，金银价格拐点来了？摩根大通，最新发声",
-     "link": "http://finance.eastmoney.com/news/11233,202611293942421771.html",
-     "pubDate": "Sun, 29 Nov 2026 07:21:00 +0800",
-     "summary": "早上好，来看一下最新消息。 伊朗海军司令：伊军事行动最终目标是将美国逐出西亚 据央视新闻报道，伊朗方面28日消息，伊朗海军司令伊拉尼日前表示，伊朗“不久后”将开展多项军事行动，最终目标是将美国逐出整个西亚地区。 伊拉尼27日接受伊朗媒体采访时说，伊朗最高领袖穆杰塔巴已向伊朗武装力量下达指示，取消军事行动的地理范围限制。 伊朗武装力量已接到相关任务指令，将于不久后执行。随着地理范围限制被取消，伊朗可以投入射程更远的武器装备。 伊拉尼表示，打破美国对伊朗实施的海上封锁并非伊朗军事行动的终点。伊朗武装力量已将美军阻挡在阿拉伯海和印度洋北部，未来将进一步迫使其后撤。伊朗海军将以最高战备状态应对敌方行动",
-     "source": "东方财富股票",
-     "zh": "伊朗海军司令：最终目标是将美国逐出西亚！内塔尼亚胡：愿与埃森科特轮流执政！骤然拉升，金银价格拐点来了？摩根大通，最新发声"
-    },
-    {
-     "title": "【大宗周刊】从寻源到结算，AI构建现货流转新链路",
-     "link": "http://finance.eastmoney.com/news/11219,202611293942421458.html",
-     "pubDate": "Sun, 29 Nov 2026 07:20:56 +0800",
-     "summary": "大宗商品现货流转是涵盖从寻源、调度、在库、交割到结算的连续过程。 人工智能 已嵌入大宗商品询价、采购、库存与履约的全流程决策环节，正为这个传统产业带来切实改变。 期货 日报记者梳理近期头部企业集中落地的 AI应用 案例，清晰勾勒出AI在各业务场景中释放的核心价值。 寻源与撮合 现货流转的起点在精准匹配货源与价格。作为国内头部产业AI服务平台，找钢网在钢材赛道链接约20万注册买家、1.5万家供应商，信息流速就是核心生产力。这家B2B电商龙头，依托企业微信与WorkBuddy联合打造的AI数字员工，累计完成 60余万次任务 ，等效承接约400名全职员工的工作量。2026年上半年，AI参与交易额突破",
-     "source": "东方财富股票",
-     "zh": "【大宗周刊】从寻源到结算，AI构建现货流转新链路"
-    },
-    {
-     "title": "联合国报告：厄尔尼诺现象影响全球多个地区粮食安全",
-     "link": "http://finance.eastmoney.com/news/1352,202611293942421996.html",
-     "pubDate": "Sun, 29 Nov 2026 07:20:32 +0800",
-     "summary": "联合国粮农组织与世界粮食计划署11月27日联合发布最新一期《饥饿热点》报告。报告称，受厄尔尼诺现象影响，非洲和中美洲部分地区被列入饥饿热点清单。预计在2026年12月至2027年5月期间，这些地区的严重粮食不安全状况将显著恶化。（央视新闻） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "联合国报告：厄尔尼诺现象影响全球多个地区粮食安全"
+     "title": "大涨特涨！A股大反攻 如何在投资中“抢占先机”？",
+     "link": "http://finance.eastmoney.com/news/1353,202611293942423014.html",
+     "pubDate": "Sun, 29 Nov 2026 07:25:46 +0800",
+     "summary": "本周，沪指一度失守3500点，但周五受利好消息带动，上证指数大涨，再度收上3600点，创业板指更是大涨超11%，科创50指数大涨超15%。 投资其实是一个环环相扣的过程，上证指数在3500点意味着整体市盈率约15倍，股息率超过2.7%，它盘桓的时间越久意味着底部越扎实，投资者理应看到的是机会而不是恐惧。本周五监管的最新发声，就是对价值和方向的加倍确认。 为何轰轰烈烈的上涨会戛然而止？为何人人争相逃离的股市会创造系统性机会？如何在投资中占据先机？巴菲特曾引用冰球传奇韦恩?格雷茨基的名言——我滑向冰球将要去的地方，而不是它刚刚待过的地方。 理解周期——滑向冰球要去的地方 橡树资本联席创始人霍华德·",
+     "source": "东方财富资讯",
+     "zh": "大涨特涨！A股大反攻 如何在投资中“抢占先机”？"
     },
     {
      "title": "经济日报金观平：稳资本市场就是稳发展大局",
@@ -2329,28 +2353,12 @@
      "zh": "环球下周看点：非农数据牵动加息预期 英伟达再迎关键考验"
     },
     {
-     "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
-     "link": "http://finance.eastmoney.com/news/1354,202611293942415376.html",
-     "pubDate": "Sun, 29 Nov 2026 04:30:00 +0800",
-     "summary": "多位顶尖专家认为，前沿 人工智能 （AI）公司可能已经在密码学领域取得尚未公开的 重大突破 ，而这些突破最快可能在几个月内动摇 银行 和政府机构的安全基石。 著名理论 计算机 科学家斯科特·阿伦森（Scott Aaronson）对媒体透露，有“得到多方可靠消息佐证的传闻”称，强大的AI模型已在一些存在数十年、涉及全球秘密信息加密方式的数学难题上取得 突破性进展 。 视具体研究成果而定，黑客及其他人士可能很快就能更加轻易地破解全球机密 通信 ，包括 银行 交易信息、外交电报和私人 电子 邮件等。 如果这种情况发生，情报机构、政府、 银行 和私营企业可能被迫在极短时间内更新其 通信 系统的底层安全",
-     "source": "东方财富资讯",
-     "zh": "AI或已在密码学领域取得重大突破 专家警告全球安全风险"
-    },
-    {
      "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
      "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
-    },
-    {
-     "title": "万亿资金“越跌越买” 路径高度集中 流向了哪里？",
-     "link": "http://stock.eastmoney.com/news/11215,202611283942402053.html",
-     "pubDate": "Sun, 29 Nov 2026 02:30:18 +0800",
-     "summary": "11月27日举行的国务院常务会议，听取推动高质量发展 综合 督查情况汇报，研究持续深化资本市场投融资 综合 改革工作等。据新华社报道，会议释放明确“资本市场事关经济发展大局”；“谋划出台增量政策”；“国家队”要加力；中长期资金怎么稳得到明确回应；“加强输入性风险防范应对”等五大鲜明信号。相关利好消息牵动市场神经，A股迎来大幅放量反弹。 今年7月以来，A股市场经历调整，审视ETF资金动向可见，7月以来各类机构及个人投资者净流入股票型ETF的金额已超过万亿元，“越跌越买”特征鲜明。 万亿资金“越跌越买” Wind数据显示，7月1日至11月27日，全部股票型ETF累计净流入 近1.2万亿元 。同期，",
-     "source": "东方财富资讯",
-     "zh": "万亿资金“越跌越买” 路径高度集中 流向了哪里？"
     },
     {
      "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
@@ -2415,14 +2423,6 @@
      "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
      "source": "MarketWatch",
      "zh": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance"
-    },
-    {
-     "title": "Black Friday online sales hit $13.1B, topping estimates: Adobe Analytics",
-     "link": "https://seekingalpha.com/news/4677120-black-friday-online-sales-hit-131b-topping-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 10:48:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Black Friday online sales hit $13.1B, topping estimates: Adobe Analytics"
     },
     {
      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",

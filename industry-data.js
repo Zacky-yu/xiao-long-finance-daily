@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 22:11:57",
+ "generated_at": "2026/11/29 22:31:55",
  "recent_days": 7,
  "industries": [
   {
@@ -1538,6 +1538,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+     "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+     "pubDate": "Sun, 29 Nov 2026 09:20:29 -0500",
+     "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+     "source": "BleepingComputer",
+     "zh": "Webz.io launches self-service dark web APIs with free monthly credits"
+    },
+    {
      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
      "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
      "pubDate": "Sun, 29 Nov 2026 08:30:58 +0000",
@@ -1608,14 +1616,6 @@ window.INDUSTRY_DATA = {
      "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
      "source": "Dark Reading",
      "zh": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks"
-    },
-    {
-     "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-     "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-     "pubDate": "Fri, 27 Nov 2026 10:09:40 -0500",
-     "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-     "source": "BleepingComputer",
-     "zh": "US Air Force cloud platform reportedly hacked in latest federal breach"
     },
     {
      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
@@ -1738,6 +1738,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
+     "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+     "pubDate": "Sun, 29 Nov 2026 14:16:10 +0000",
+     "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+     "source": "WIRED",
+     "zh": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs"
+    },
+    {
+     "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
+     "link": "https://www.ithome.com/1/034/228.htm",
+     "pubDate": "Sun, 29 Nov 2026 14:03:09 GMT",
+     "summary": "IT之家 11 月 29 日消息，HMD 现已在印度市场推出 Rise 智能手机。新机面向中低端市场，首发价格为 9,999 卢比 （IT之家注：现汇率约合 720.5 元人民币） 。 据介绍，这款手机搭载 6.5 英寸水滴屏，背部采用双色设计，拥有 1300 万像素后置主摄。 处理器为紫光展锐 SC9863A ，搭配 4GB 内存和 64GB 存储空间，支持 microSD 卡扩容。 同时，这款手机运行 Android 16 Go Edition 操作系统，官方承诺提供 2 年安全更新。机内拥有 Sarvam AI 合作开发的 Indus AI 助手， 支持 22 种印度语 ，服务器和数据均",
+     "source": "IT之家",
+     "zh": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语"
+    },
+    {
+     "title": "Google account banned due to Gemini usage",
+     "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+     "pubDate": "Sun, 29 Nov 2026 14:01:07 +0000",
+     "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 50 # Comments: 13",
+     "source": "Hacker News",
+     "zh": "Google account banned due to Gemini usage"
+    },
+    {
      "title": "LVG 二阶段 0-3 出局，中国战队告别《CS2》PGL Major 新加坡 2026",
      "link": "https://www.ithome.com/1/034/227.htm",
      "pubDate": "Sun, 29 Nov 2026 14:00:08 GMT",
@@ -1770,6 +1794,14 @@ window.INDUSTRY_DATA = {
      "zh": "运动户外品牌为什么集体给硬壳“消音”？"
     },
     {
+     "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+     "link": "https://pequalnp.com/pnp",
+     "pubDate": "Sun, 29 Nov 2026 13:43:04 +0000",
+     "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 22 # Comments: 13",
+     "source": "Hacker News",
+     "zh": "Crowdsourcing AI Agents to Solve P Equals NP"
+    },
+    {
      "title": "神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪",
      "link": "https://www.ithome.com/1/034/223.htm",
      "pubDate": "Sun, 29 Nov 2026 13:37:49 GMT",
@@ -1792,14 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 29 日消息，优派“VA1653-3”15.6 英寸便携显示器现已开售，标价 554 元， 政府补贴到手价 499 元 。 这款显示器搭载了一块 15.6 英寸 IPS 面板，分辨率 1920×1080，刷新率 60Hz，亮度 250 尼特，色域覆盖 45% NTSC；重约 0.7kg，采用三边窄边框设计，自带一体隐形支架设计，倾斜角度可在 30° - 63° 范围内调节。 这款显示器支持 Type-C 一线直连，配备 Mini HDMI（v1.4）、Type-C（PD 15W）以及独立 Type-C 电源接口；内置 0.8W ×2 扬声器。 IT之家附这款产品主要参数： ",
      "source": "IT之家",
      "zh": "优派“VA1653-3”15.6 英寸便携显示器开售：1080P 60Hz，554 元"
-    },
-    {
-     "title": "福瑞泰克：800 万像素摄像头模组 FVM85 规模化量产交付，获头部车企定点",
-     "link": "https://www.ithome.com/1/034/220.htm",
-     "pubDate": "Sun, 29 Nov 2026 13:20:29 GMT",
-     "summary": "IT之家 11 月 29 日消息，近日，福瑞泰克宣布 800 万像素单目前视摄像头模组 FVM85 实现规模化量产交付，进一步丰富了公司的高分辨率前视产品系列。 该产品已获国内头部自主品牌车企定点 ，将为其多款车型提供视觉感知支持。 据介绍，福瑞泰克已形成覆盖摄像头模组和毫米波雷达的感知产品矩阵。2025 年上海车展期间，公司发布了 AVC31 环视、SVM30 周视及 FVM83/84 双目前视摄像头模组，以及采用自研波导技术的 FVR50 前雷达和 CVR50 角雷达。加上 FVM85 单目前视模组和 FVR60 8T8R 边缘架构 4D 成像毫米波雷达，公司可为车企提供不同规格的 前视、",
-     "source": "IT之家",
-     "zh": "福瑞泰克：800 万像素摄像头模组 FVM85 规模化量产交付，获头部车企定点"
     },
     {
      "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
@@ -1837,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Borland's DOS compilers, rebuilt from their own binaries",
      "link": "https://github.com/abedegno/borland-reborn",
      "pubDate": "Sun, 29 Nov 2026 12:51:39 +0000",
-     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 22 # Comments: 0",
+     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 34 # Comments: 4",
      "source": "Hacker News",
      "zh": "Borland's DOS compilers, rebuilt from their own binaries"
     },
@@ -1909,23 +1933,15 @@ window.INDUSTRY_DATA = {
      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
      "link": "https://danilafe.com/blog/verifiable_language/",
      "pubDate": "Sun, 29 Nov 2026 11:37:24 +0000",
-     "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 13 # Comments: 1",
+     "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 19 # Comments: 1",
      "source": "Hacker News",
      "zh": "So You Want to Build a Mainstream Formally Verifiable Language"
-    },
-    {
-     "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
-     "link": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
-     "pubDate": "Sun, 29 Nov 2026 11:30:00 +0000",
-     "summary": "Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.",
-     "source": "WIRED",
-     "zh": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of"
     },
     {
      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
      "pubDate": "Sun, 29 Nov 2026 10:46:31 +0000",
-     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 213 # Comments: 76",
+     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 249 # Comments: 104",
      "source": "Hacker News",
      "zh": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
     },
@@ -1933,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Domes",
      "link": "https://www.shelterpub.com/domes",
      "pubDate": "Sun, 29 Nov 2026 10:27:46 +0000",
-     "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 19 # Comments: 6",
+     "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 22 # Comments: 6",
      "source": "Hacker News",
      "zh": "Domes"
     },
@@ -1960,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "做独立站家居品类，欧洲市场起量中，月GMV大概30万欧，团队8人。上个月接了本地支付方式后，支付成功率从61%提到74%，但回款周期从T+2变成T+7，同时海外仓发货到德国、法国平均时效5-8天，比之前直发慢了2天。现在现金流压了将近40万人民币在途，试过和支付服务商谈缩短结算周期、也试过调整物流分仓，都没明显改善。卡在既要保支付成功率又要控回款周期这一步，想问问大家判断该优先保转化还是保现金流，依据是什么？",
      "source": "白鲸出海",
      "zh": "欧洲本地支付回款周期拖到T+7，物流时效和现金流怎么平衡？"
-    },
-    {
-     "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-     "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-     "pubDate": "Sun, 29 Nov 2026 08:41:43 +0000",
-     "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 270 # Comments: 196",
-     "source": "Hacker News",
-     "zh": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail"
-    },
-    {
-     "title": "Get a Cable Modem Go to Jail (1999)",
-     "link": "http://telecom.csail.mit.edu/judy-sammel.html",
-     "pubDate": "Sun, 29 Nov 2026 08:37:49 +0000",
-     "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 75 # Comments: 32",
-     "source": "Hacker News",
-     "zh": "Get a Cable Modem Go to Jail (1999)"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "6 downsides of switching from Microsoft to Google",
+     "link": "https://www.engadget.com/2326084/downsides-switching-from-microsoft-to-google/",
+     "pubDate": "Sun, 29 Nov 2026 14:15:00 +0000",
+     "summary": "After Microsoft's outage, Google Workspace is on many shortlists. Before you switch, see six downsides that could affect how your team works every day.",
+     "source": "Engadget",
+     "zh": "6 downsides of switching from Microsoft to Google"
+    },
     {
      "title": "Monitoring your car's performance with CarPlay is easier than you think",
      "link": "https://www.engadget.com/2326083/how-to-monitor-car-performance-with-carplay/",
@@ -2138,14 +2146,6 @@ window.INDUSTRY_DATA = {
      "zh": "Realme 17 Ultra's specs and image surface"
     },
     {
-     "title": "5 charging mistakes that could ruin your phone's battery life",
-     "link": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
-     "pubDate": "Sun, 29 Nov 2026 01:30:00 +0000",
-     "summary": "Avoid these habits to get the most out of your phone's battery.",
-     "source": "Engadget",
-     "zh": "5 charging mistakes that could ruin your phone's battery life"
-    },
-    {
      "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for",
      "link": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
      "pubDate": "Sun, 29 Nov 2026 01:09:02 +0100",
@@ -2234,6 +2234,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+     "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+     "pubDate": "Sun, 29 Nov 2026 14:28:45 GMT",
+     "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
+     "source": "CNBC",
+     "zh": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports"
+    },
+    {
+     "title": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张",
+     "link": "http://www.eeo.com.cn/2026/1129/1107733.shtml",
+     "pubDate": "Sun, 29 Nov 2026 22:26:12 +0800",
+     "summary": "近日，多家媒体报道，番茄小说背后的影视主体番茄好故事（北京）影视有限公司（以下简称“番茄好故事”）11月份在海南、四川、浙江新设3家全资影视子公司。 公开信息显示，截至目前，番茄好故事旗下存续区域影视主体共6家，分布于江苏南京、湖北武汉、海南、上海、四川成都、浙江杭州，叠加北京总部，覆盖华北、长三角、华中、西南及海南自贸港，基本完成国内核心影视文创产业带布局。 值得一提的是，番茄好故事与...",
+     "source": "经济观察网",
+     "zh": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张"
+    },
+    {
+     "title": "AI’s drug discovery boom faces new test: Proving its medicines work",
+     "link": "https://seekingalpha.com/news/4677133-ai-s-drug-discovery-boom-faces-new-test-proving-its-medicines-work?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 09:13:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AI’s drug discovery boom faces new test: Proving its medicines work"
+    },
+    {
      "title": "Notable healthcare headlines for the week: Sanofi, Bayer, and Medtronic in focus",
      "link": "https://seekingalpha.com/news/4677089-notable-healthcare-headlines-for-the-week-sanofi-bayer-and-medtronic-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 09:05:36 -0500",
@@ -2296,14 +2320,6 @@ window.INDUSTRY_DATA = {
      "summary": "伊朗和伊拉克讨论防止从伊拉克领土发动袭击。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
      "zh": "伊朗和伊拉克讨论防止从伊拉克领土发动袭击"
-    },
-    {
-     "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-     "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-     "pubDate": "Sun, 29 Nov 2026 13:36:33 GMT",
-     "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
-     "source": "CNBC",
-     "zh": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports"
     },
     {
      "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
@@ -2442,14 +2458,6 @@ window.INDUSTRY_DATA = {
      "zh": "韩国股市剧烈震荡，救市基金规模或翻倍至20万亿韩元"
     },
     {
-     "title": "Go long the Mona Lisa and more bold AI predictions from Situational Awareness",
-     "link": "https://seekingalpha.com/news/4677130-go-long-the-mona-lisa-and-more-bold-ai-predictions-from-situational-awareness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 06:44:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Go long the Mona Lisa and more bold AI predictions from Situational Awareness"
-    },
-    {
      "title": "11月29日晚间沪深上市公司重大事项公告最新快递",
      "link": "http://finance.eastmoney.com/news/1345,202611293942501211.html",
      "pubDate": "Sun, 29 Nov 2026 19:32:23 +0800",
@@ -2464,14 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
      "source": "华尔街见闻",
      "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
-     "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
-     "link": "https://wallstreetcn.com/articles/3786937",
-     "pubDate": "Sun, 29 Nov 2026 19:09:43 +0800",
-     "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄仁勋与英伟达。 黄仁勋将出席参议院银行委员会听证，围绕“保护美国AI优势：监督出口管制”作证，此前先接受众议院闭门问询； 同周英伟达GTC华盛顿AI大会、亚马逊AWS re:Invent大会、硅谷人形机器人峰会同启，GTC主题演讲改由Ian",
-     "source": "华尔街见闻",
-     "zh": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会"
     }
    ]
   },

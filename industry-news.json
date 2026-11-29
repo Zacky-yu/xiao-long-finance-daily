@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/29 17:57:03",
+ "generated_at": "2026/11/29 18:11:56",
  "recent_days": 7,
  "industries": [
   {
@@ -177,6 +177,14 @@
      "zh": "具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽通境四个月融近亿"
     },
     {
+     "title": "刚刚，OpenAI把苹果告了",
+     "link": "https://zhidx.com/p/615237.html",
+     "pubDate": "Sat, 28 Nov 2026 09:10:30 +0800",
+     "summary": "智东西 编译 | 程茜 编辑 | 云鹏 时隔4个月，OpenAI正式反诉苹果。 智东西11月28日消息，今日凌晨，OpenAI在美国加利福尼亚北区联邦地区法院反诉苹果，指控 苹果窃取OpenAI的商业机密 ，并 阻挠硬件供应商与OpenAI在AI硬件制造方面合作 。这份文件共81页。 今年7月，苹果一纸诉状将OpenAI告上法庭，指控OpenAI有组织地获取苹果未发布产品的商业机密，以推进自有AI硬件研发，其指控前iPhone硬件工程师刘畅（Chang Liu）在入职OpenAI前下载了数十份苹果机密文件。 OpenAI此次提交的文件中承认了少量客观事实，包括员工曾经在苹果任职、曾在OpenA",
+     "source": "智东西",
+     "zh": "刚刚，OpenAI把苹果告了"
+    },
+    {
      "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
      "link": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
      "pubDate": "Fri, 27 Nov 2026 15:00:00 +0000",
@@ -239,14 +247,6 @@
      "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西11月27日报道，11月20日，“非凡2026”智能经济论坛在清华大学举行。现场，同道猎聘集团董事会主席兼CEO戴科彬宣布，猎聘招聘智能体Lily作为独立产品正式上线。论坛同时发布《AI转型与碳硅能力——“非凡2026”调研报告》。 “非凡2026”智能经济论坛由清华大学经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院和同道猎聘集团联合举办。 猎聘非凡雇主活动始于2015年，秉承“Work Different——因不同，而非凡”的理念，持续关注组织创新、人才价值与职场生态变化。“非凡2026”是猎聘与清华两家研究机构联合发起的“人工",
      "source": "智东西",
      "zh": "同道猎聘宣布招聘智能体Lily上线，联手清华发布AI组织研究报告"
-    },
-    {
-     "title": "DeepSeek的账本来了！聊天多少钱，一目了然",
-     "link": "https://zhidx.com/p/614968.html",
-     "pubDate": "Fri, 27 Nov 2026 14:18:17 +0800",
-     "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 DeepSeek：些许风霜罢了。 智东西11月27日报道，昨晚，DeepSeek App推送了新版本，有用户发现，更新后的DeepSeek在对话结束后会有一个很小的标识， 点击后可以查看“本轮消耗额度” ，也即该轮免费对话按API定价计算的花费。 不过，这个额度查询右侧会显示“免费”，意思就是 给你看看免费对话如果要收费的话需要多少钱 。 这个新功能的出现，确实是很耐人寻味，因为近期 关于DeepSeek的额度和收费问题，在互联网上引起了巨大的争议 ，文游玩家、打击反代的正义人士、主张DS无罪的网友、常用API的开发者，",
-     "source": "智东西",
-     "zh": "DeepSeek的账本来了！聊天多少钱，一目了然"
     }
    ]
   },
@@ -1729,6 +1729,78 @@
    "total": 18,
    "items": [
     {
+     "title": "The 6 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+     "link": "https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/",
+     "pubDate": "Sun, 29 Nov 2026 10:04:17 +0000",
+     "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+     "source": "WIRED",
+     "zh": "The 6 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off"
+    },
+    {
+     "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
+     "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
+     "pubDate": "Sun, 29 Nov 2026 10:00:00 +0000",
+     "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
+     "source": "WIRED",
+     "zh": "The Best Black Friday MacBook Deals Take Up to $300 Off"
+    },
+    {
+     "title": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)",
+     "link": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026/",
+     "pubDate": "Sun, 29 Nov 2026 10:00:00 +0000",
+     "summary": "A Nespresso under $100, $250 off a slim De’Longhi, and more deals on machines we’d make room for on our own counters.",
+     "source": "WIRED",
+     "zh": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)"
+    },
+    {
+     "title": "育碧确认《雷曼：传奇再叙》需首日补丁，安装后可离线游玩",
+     "link": "https://www.ithome.com/1/034/179.htm",
+     "pubDate": "Sun, 29 Nov 2026 09:55:19 GMT",
+     "summary": "IT之家 11 月 29 日消息，据游戏媒体 Twisted Voxel 昨天报道，育碧已确认《雷曼：传奇再叙》将在 2026 年 12 月 3 日发售， 玩家需要在发售首日下载更新补丁才能正常游玩 。 育碧表示，玩家下载首日补丁后就可以离线体验游戏的全部内容，游戏的在线竞技模式「试炼洞穴」需要联网。 同时育碧还确认，《雷曼：起源增强版》同样需要联网游玩，因为该游戏将通过附赠的下载兑换码提供。 IT之家了解到，《雷曼：传奇再叙》已在近日开启预购，本作是经典横版平台动作游戏《雷曼：传奇》的重制版，游戏在保留原作核心玩法与关卡设计的基础上，对画面表现和内容进行升级，支持 4K 超清画质，新增收藏品",
+     "source": "IT之家",
+     "zh": "育碧确认《雷曼：传奇再叙》需首日补丁，安装后可离线游玩"
+    },
+    {
+     "title": "大众安徽刘展术：明年 1 月与众 06、07 四驱高性能版将上市",
+     "link": "https://www.ithome.com/1/034/178.htm",
+     "pubDate": "Sun, 29 Nov 2026 09:54:36 GMT",
+     "summary": "IT之家 11 月 29 日消息，据新浪汽车，在 2026 广州车展上，大众安徽 CEO 刘展术透露， 明年 1 月与众 06、07 四驱高性能版将上市 ，售后网络将从今年的 180 家扩充至明年的 300 家。 此外，年后与众 09 将推出特殊版型和颜色，并对软件做较大升级。整体保持约每三个月一次全新、改款、沿袭或重大升级的产品事件，推动知名度向上。 售后服务方面，大众安徽提出五项措施： 网点从 180 家增至 300 家 ；2026 年 1 月 1 日起接管进口大众售后服务并授权大部分网络；与一汽-大众试点店中店服务；下沉市场独立授权；上门移动服务。落地后服务半径缩小至 50 公里以内，达",
+     "source": "IT之家",
+     "zh": "大众安徽刘展术：明年 1 月与众 06、07 四驱高性能版将上市"
+    },
+    {
+     "title": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg",
+     "link": "https://www.ithome.com/1/034/177.htm",
+     "pubDate": "Sun, 29 Nov 2026 09:54:18 GMT",
+     "summary": "IT之家 11 月 29 日消息，11 月 27 日，2026 广州国际汽车展览会开幕。长安汽车现场展出自研 金钟罩固态电池 ，以及搭载该电池的智能机器人。 据介绍，在技术体系上， 金钟罩固态电池搭载自研高克容材料体系 ，采用共晶外延三元正极、石榴颗粒硅负极，匹配快传输、不可燃固态电解质，并依托高压实一体化复合电极设计构建高稳定、低副反应界面，搭建起完整的固态电池核心技术底座。 现阶段，长安汽车已经完成固态电池全新材料体系开发，攻克电芯放大工艺可靠性难关，实现材料、电芯、工艺全栈核心技术自主可控。性能维度， 金钟罩固态电池能量密度≥350Wh/kg ，较当前主流液态电池提升 100% 以上，搭",
+     "source": "IT之家",
+     "zh": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg"
+    },
+    {
+     "title": "19 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
+     "link": "https://www.wired.com/story/black-friday-best-buy-deals-11-29-2026/",
+     "pubDate": "Sun, 29 Nov 2026 09:53:00 +0000",
+     "summary": "Score deals on WIRED-tested headphones, laptops, and soundbars.",
+     "source": "WIRED",
+     "zh": "19 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off"
+    },
+    {
+     "title": "短视是一种时差——拆得开流水线，拆不开人心：一代代工企业负责人的因果困境",
+     "link": "https://www.huxiu.com/article/4909310.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 17:50:48 +0800",
+     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业，原文标题：《短视是一种时差——拆得开流水线，拆不开人心：一代代工企业负责人的因果困境》 一、样品间里的三种时间 化妆品代工厂的样品间，通常同时摆着三样东西：一面墙的色卡，一沓客户改稿意见，一块写着出货排期的白板。 色卡按潘通号排，一年换两季，对应的是半年之后货架上的流行色。改稿意见是品牌方发来的，红笔标着\"膏体再稀一点\"\"盖子换哑光\"，对应的是下个月要交的打样。白板最诚实，按天擦写，对应的是今天下午装哪一柜。 三种时间挤在同一个房间里，会形成一种很特殊的注意力结构：越靠近交付的那一端，越确定；越确定，越占注意力。色卡可以拖，改稿可以商量，柜不能",
+     "source": "虎嗅",
+     "zh": "短视是一种时差——拆得开流水线，拆不开人心：一代代工企业负责人的因果困境"
+    },
+    {
+     "title": "盘活校园闲置资源：高校将废弃自行车改成共享单车免费骑",
+     "link": "https://www.ithome.com/1/034/175.htm",
+     "pubDate": "Sun, 29 Nov 2026 09:50:22 GMT",
+     "summary": "IT之家 11 月 29 日消息，据九派新闻 11 月 26 日报道，高校将毕业生废弃自行车改造成共享自行车，翻新后统一刷红，不上锁，全校师生可免费骑行。 中南财经政法大学保卫部交通科科长艾彪告诉记者， 每年毕业生遗留 700 多辆自行车 ，长期无人认领，“如果就这样处理掉的话，挺可惜的。我们就根据学校的相关管理规定，对一些具备改造条件的车辆进行改造。筛选检修后， 首批投放 306 辆 ，让资源在校园里流动起来。” 另据南方都市报报道，为避免侵犯物权，学校在改造共享单车时较好地遵循了程序正义： 给长期无人认领的自行车系上丝带 ，公示一个月以上，确定无人认领后才回收相应车辆。即便出于善意、是做好",
+     "source": "IT之家",
+     "zh": "盘活校园闲置资源：高校将废弃自行车改成共享单车免费骑"
+    },
+    {
      "title": "The Best Black Friday Deals of 2026: Deepest Discounts on Our Editor's Favorite Gadgets",
      "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
      "pubDate": "Sun, 29 Nov 2026 09:46:47 +0000",
@@ -1745,6 +1817,14 @@
      "zh": "Claude 戒掉了99% 的破折号，人类却开始染上“AI 味”"
     },
     {
+     "title": "广汽埃安 Ray 7 开启首批车主交付：搭载华为 DriveONE 多合一电驱，限时价 11.47 万元起",
+     "link": "https://www.ithome.com/1/034/174.htm",
+     "pubDate": "Sun, 29 Nov 2026 09:43:02 GMT",
+     "summary": "IT之家 11 月 29 日消息，广汽埃安今日宣布，开启 Ray7 首批车主交付。 据IT之家此前报道，11 月 12 日， 广汽埃安 Ray 7 上市 ，定价 12.38 万元起，上市限时价 11.47 万元起： 车型版本 原价 上市限时价 530 后驱驾趣版 12.38 万元 11.47 万元 530 后驱激光版 13.38 万元 12.47 万元 702 后驱驾趣宁德版 13.38 万元 12.47 万元 702 后驱激光宁德版 14.38 万元 13.47 万元 702 后驱 EMB 激光宁德版 15.38 万元 14.47 万元 新车长宽高为 4960×1900×1455mm，轴距 ",
+     "source": "IT之家",
+     "zh": "广汽埃安 Ray 7 开启首批车主交付：搭载华为 DriveONE 多合一电驱，限时价 11.47 万元起"
+    },
+    {
      "title": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？",
      "link": "https://www.baijing.cn/question/639055",
      "pubDate": "Sun, 29 Nov 2026 09:39:18 +0000",
@@ -1753,20 +1833,12 @@
      "zh": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？"
     },
     {
-     "title": "英国被曝拟向流媒体用户征收 BBC 牌照费，最早 2028 年生效",
-     "link": "https://www.ithome.com/1/034/171.htm",
-     "pubDate": "Sun, 29 Nov 2026 09:22:15 GMT",
-     "summary": "IT之家 11 月 29 日消息，据星期日泰晤士报爆料，英国文化大臣丽莎 · 南迪（Lisa Nandy）预计将在圣诞节前宣布对该国家广播公司资助模式的重大改革。 若改革通过，Netflix、亚马逊 Prime Video、Disney+ 等流媒体平台的用户除订阅费外，还需缴纳 BBC 牌照费，最早 2028 年生效。 报道指出，即使这些用户不观看 BBC 的节目，也可能被要求缴纳目前标准为每年 180 英镑 （IT之家注：现汇率约合 1,573 元人民币） 的牌照费。YouTube 等视频平台以及 Instagram 和 TikTok 等社交媒体网站预计不会受到该费用的影响。 一位英国政府消",
+     "title": "奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，搭载 1000V 平台",
+     "link": "https://www.ithome.com/1/034/173.htm",
+     "pubDate": "Sun, 29 Nov 2026 09:26:14 GMT",
+     "summary": "IT之家 11 月 29 日消息，11 月 27 日，奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，与星途 ES7 组成性能豪华双子星。 据介绍， 星途 ES7 GT 定位跨界猎装轿跑 ，聚焦生活场景的拓展，以 Crossover 猎装姿态平衡运动操控与空间实用性，“荧光秘境”主题座舱可适配通勤、露营、长途旅行等多元场景，让用户不用在性能与生活之间做取舍。 星途 ES7 定位性能轿跑，搭载高阶底盘与高性能动力，集中展现星途轿车的技术高度。两款车型共享家族设计基因，又通过差异化定位覆盖不同圈层用户，让性能豪华跳出小众标签，覆盖更广泛的出行需求。 官方披露，星途 ES7 GT 拥有 1700k",
      "source": "IT之家",
-     "zh": "英国被曝拟向流媒体用户征收 BBC 牌照费，最早 2028 年生效"
-    },
-    {
-     "title": "《影之刃零》游戏更新：降低内存占用、优化战斗自动锁定逻辑，修复大量错误",
-     "link": "https://www.ithome.com/1/034/170.htm",
-     "pubDate": "Sun, 29 Nov 2026 09:20:21 GMT",
-     "summary": "IT之家 11 月 29 日消息，灵游坊昨日为《影之刃零》游戏推送 1.0304629 补丁更新。本次更新在设置中新增了「战斗辅助」分组及「自动强视角辅助」选项。并为 PC 版新增「鼠标切换锁定目标灵敏度」选项，可用于调整使用鼠标切换锁定目标时的灵敏度。 官方表示， 本次更新可能导致部分第三方 Mod 不兼容 ，建议已安装 Mod 的玩家在更新前先将其移除。若 Steam 显示的下载量明显高于预期，或更新后遇到游戏异常，请检查是否仍有残留的第三方 Mod；移除后可重试更新或重启游戏。 此外如果更新后出现闪退或卡顿，可尝试清除着色器缓存。在 Steam 库中右键点击《影之刃零》，依次选择「管理」",
-     "source": "IT之家",
-     "zh": "《影之刃零》游戏更新：降低内存占用、优化战斗自动锁定逻辑，修复大量错误"
+     "zh": "奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，搭载 1000V 平台"
     },
     {
      "title": "ATT 弹窗后买量归因掉了一半，北美 6 人小团队该怎么排投放节奏？",
@@ -1809,52 +1881,12 @@
      "zh": "Mark to Swap：金融老登们的2008肌肉记忆又发作了"
     },
     {
-     "title": "奇瑞星途 EX6 广州车展全球首秀：搭载 1.5T 混动，支持城市 NOA",
-     "link": "https://www.ithome.com/1/034/169.htm",
-     "pubDate": "Sun, 29 Nov 2026 09:06:43 GMT",
-     "summary": "IT之家 11 月 29 日消息，11 月 27 日，星途 EX6 在 2026 第二十四届广州国际汽车展览会完成全球首秀，新车定位运动智混 SUV。 据官方公布信息，星途 EX6 的长宽高分别为 4830/1920/1680mm， 轴距为 2800mm ，属中型 SUV。官方称其采用长轴距、短前后悬的宽体布局，配溜背轮廓。外观上，该车以“X”为统一视觉原点，配备星际之门 X 型日行灯、星河之光璀璨矩阵大灯与星际巡航双层扰流板。官方称设计灵感取自海洋冰川。 座舱方面，星途 EX6 搭载 5nm 高通 8295P 芯片 与 Carmind Pro 大模型，支持模糊语义理解、多轮自然对话与一键规划",
-     "source": "IT之家",
-     "zh": "奇瑞星途 EX6 广州车展全球首秀：搭载 1.5T 混动，支持城市 NOA"
-    },
-    {
-     "title": "财富管理业务能改善银行负债吗？",
-     "link": "https://www.huxiu.com/article/4909300.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 17:04:50 +0800",
-     "summary": "本文来自微信公众号： 王剑的角度 ，作者：王剑的角度，原文标题：《【随笔】财富管理业务能改善银行负债吗？》 一、贷款派生的M2在退潮，“银行—财政”派生在涨潮 近几年，随着全行业信贷增速下降，银行贷款派生M2占全部新增M2的比例持续下降。同时，银行积极购买政府债券，财政再将资金投放至社会，也会派生M2（本质是银行通过刚才这一“中介”派生M2），而这部分派生M2占全部新增M2的比例上午。 而在银行资产负债表上，这就体现为银行业资产端贷款的占比下降，债券投资的占比上升。 假设银行初始状态为（此时假设全国就一家银行）： 然后银行投放90元贷款，并派生90元存款： 接着，政府发行5元国债，银行用准备金",
-     "source": "虎嗅",
-     "zh": "财富管理业务能改善银行负债吗？"
-    },
-    {
-     "title": "VAIO 更新 S13 和 Pro PG 笔记本：英特尔 Wildcat Lake 平台、重量不到 1kg",
-     "link": "https://www.ithome.com/1/034/162.htm",
-     "pubDate": "Sun, 29 Nov 2026 09:03:05 GMT",
-     "summary": "IT之家 11 月 29 日消息，VAIO 最近在日本市场更新 S13 和 Pro PG 系列笔记本电脑。新品均采用英特尔 Wildcat Lake 平台，配备 13.3 英寸屏幕， 重量不到 1kg 。 IT之家了解到，VAIO S13 提供酷睿 3 304、酷睿 5 320 和酷睿 7 350 处理器，最高可选配 32GB 板载 LPDDR5X 内存和 1TB SSD。面向商务市场的 Pro PG 采用酷睿 5 320 处理器、16GB 内存和 512GB SSD。 同时，这两款笔记本均搭载 13.3 英寸防眩光屏幕，分辨率为 1920*1200，最低重量仅 976g。据 JEITA 3.",
-     "source": "IT之家",
-     "zh": "VAIO 更新 S13 和 Pro PG 笔记本：英特尔 Wildcat Lake 平台、重量不到 1kg"
-    },
-    {
-     "title": "核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布",
-     "link": "https://www.ithome.com/1/034/161.htm",
-     "pubDate": "Sun, 29 Nov 2026 08:58:21 GMT",
-     "summary": "IT之家 11 月 29 日消息，据中央广播电视总台中国之声，我国核电领域首个自主可控的三维工厂设计软件 ——“核枢龙宸”今天（29 日）正式发布。 一座百万千瓦级核电机组背后，是上千人的研发设计团队，数据的一致性容不得半点差错。而有了这套软件， 标志着我国拥有了核电站设计的“源头工具” ，更在底层图形技术、专业设计效率、数据资产继承等多个维度实现关键突破。 据介绍，这次发布的三维工厂设计软件 打通了九大专业 （IT之家注：工艺管道、设备、建筑、结构、暖通、电气、仪控、通信、水工） 的全流程 ，过去靠图纸和人工反复核对，现在在电脑上就可以预先排查、把全流程先走一遍；软件生成的三维模型和设计数据",
-     "source": "IT之家",
-     "zh": "核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布"
-    },
-    {
      "title": "欧洲本地支付回款周期拖到T+7，物流时效和现金流怎么平衡？",
      "link": "https://www.baijing.cn/question/639053",
      "pubDate": "Sun, 29 Nov 2026 08:54:57 +0000",
      "summary": "做独立站家居品类，欧洲市场起量中，月GMV大概30万欧，团队8人。上个月接了本地支付方式后，支付成功率从61%提到74%，但回款周期从T+2变成T+7，同时海外仓发货到德国、法国平均时效5-8天，比之前直发慢了2天。现在现金流压了将近40万人民币在途，试过和支付服务商谈缩短结算周期、也试过调整物流分仓，都没明显改善。卡在既要保支付成功率又要控回款周期这一步，想问问大家判断该优先保转化还是保现金流，依据是什么？",
      "source": "白鲸出海",
      "zh": "欧洲本地支付回款周期拖到T+7，物流时效和现金流怎么平衡？"
-    },
-    {
-     "title": "水滴筹捐个款却被买 4 份保险，多位消费者遭遇诱导投保、不知情扣费",
-     "link": "https://www.ithome.com/1/034/159.htm",
-     "pubDate": "Sun, 29 Nov 2026 08:53:08 GMT",
-     "summary": "IT之家 11 月 29 日消息，据中央广播电视总台中国之声 11 月 29 日报道，有消费者通过水滴筹捐款后被开通多份保险并遭扣费。 据报道，吉林省吉林市的宋女士今年 9 月通过水滴筹为患病儿童捐款，捐款后页面频繁弹出窗口，其中出现“0 元投保”类提示。她误点后收到微信企业号发来的资料完善提醒， 次日水滴保从其银行卡扣走 195.7 元 。 宋女士查询后得知，名下共有 4 份保险，包括两份免费保单、一份一元保单，以及一份每期扣费 195.7 元的百万医疗险。 客服为她办理了百万医疗险退保，其余三份需她自行联系三家保险公司， 最终四份保险全部退掉 。她表示，自己未签署任何保险合同，也未授权开通",
-     "source": "IT之家",
-     "zh": "水滴筹捐个款却被买 4 份保险，多位消费者遭遇诱导投保、不知情扣费"
     },
     {
      "title": "苹果ATT后美区买量素材回收期拉长，素材迭代节奏该怎么重排？",
@@ -1913,6 +1945,14 @@
      "zh": "At Russia&apos;s AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people&apos;s lives\", but labor shortages and war undercut Russia&apos;s AI aims (Ivan Nechepurenko/New York Times)"
     },
     {
+     "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+     "link": "https://arxiv.org/abs/2609.37693",
+     "pubDate": "Sun, 29 Nov 2026 06:58:25 +0000",
+     "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 60 # Comments: 17",
+     "source": "Hacker News",
+     "zh": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
+    },
+    {
      "title": "当车企疯狂造大车，零跑却在小车上寻找增量",
      "link": "https://www.tmtpost.com/8221679.html",
      "pubDate": "Sun, 29 Nov 2026 14:54:40 +0800",
@@ -1927,46 +1967,6 @@
      "summary": "Financial Times : Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices &nbsp; &mdash;&nbsp; Investors seek assurance that firms will adapt to the technology with new billing practices&nbsp; &mda",
      "source": "Techmeme",
      "zh": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)"
-    },
-    {
-     "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
-     "link": "https://www.techmeme.com/261129/p5#a261129p5",
-     "pubDate": "Sun, 29 Nov 2026 01:30:00 -0500",
-     "summary": "Chong Ming Lee / South China Morning Post : A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed &ldquo;limited ability&rdquo; to self-replicate or deceive its creators &nbsp; &mdash;&nbsp; Chinese artificial intelligence start-up DeepSeek has commissio",
-     "source": "Techmeme",
-     "zh": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)"
-    },
-    {
-     "title": "Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year (Financial Times)",
-     "link": "https://www.techmeme.com/261129/p4#a261129p4",
-     "pubDate": "Sun, 29 Nov 2026 01:25:16 -0500",
-     "summary": "Financial Times : Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year &nbsp; &mdash;&nbsp; Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-     "source": "Techmeme",
-     "zh": "Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year (Financial Times)"
-    },
-    {
-     "title": "Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions (The Times)",
-     "link": "https://www.techmeme.com/261129/p3#a261129p3",
-     "pubDate": "Sun, 29 Nov 2026 01:10:17 -0500",
-     "summary": "The Times : Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions &nbsp; &mdash;&nbsp; &ldquo;Netflix viewers will be forced to pay the BBC licence fee even if they do not watch its programmes under ",
-     "source": "Techmeme",
-     "zh": "Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions (The Times)"
-    },
-    {
-     "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
-     "link": "https://www.techmeme.com/261129/p2#a261129p2",
-     "pubDate": "Sun, 29 Nov 2026 00:55:15 -0500",
-     "summary": "Stephen Morris / Financial Times : Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months &nbsp; &mdash;&nbsp; Kavukcuoglu tells the FT the success of its latest models has put the group back on ",
-     "source": "Techmeme",
-     "zh": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)"
-    },
-    {
-     "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
-     "link": "https://www.tmtpost.com/8219944.html",
-     "pubDate": "Sun, 29 Nov 2026 13:15:30 +0800",
-     "summary": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
-     "source": "钛媒体",
-     "zh": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”"
     }
    ]
   },
@@ -2225,6 +2225,14 @@
    "total": 13,
    "items": [
     {
+     "title": "12月新规，一起来看",
+     "link": "http://www.eeo.com.cn/2026/1129/1107615.shtml",
+     "pubDate": "Sun, 29 Nov 2026 17:52:12 +0800",
+     "summary": "12月起，一批新规将施行，涉及食品安全、交通出行等多个领域，一起来看！ 记者：齐琪 海报制作：齐琪 新华社国内部出品 编辑...",
+     "source": "经济观察网",
+     "zh": "12月新规，一起来看"
+    },
+    {
      "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
      "pubDate": "Sun, 29 Nov 2026 09:49:53 GMT",
@@ -2233,68 +2241,12 @@
      "zh": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington"
     },
     {
-     "title": "胡塞武装称沙特联军袭击也门荷台达省港口",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942488664.html",
-     "pubDate": "Sun, 29 Nov 2026 17:40:04 +0800",
-     "summary": "萨那消息：据也门胡塞武装控制的媒体29日报道，沙特阿拉伯主导的多国联军当天对也门荷台达省伊萨角港发动袭击。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "胡塞武装称沙特联军袭击也门荷台达省港口"
-    },
-    {
-     "title": "OPEC+代表：该联盟将在2027年第一季度维持产量配额不变",
-     "link": "http://finance.eastmoney.com/news/1356,202611293942488747.html",
-     "pubDate": "Sun, 29 Nov 2026 17:39:21 +0800",
-     "summary": "OPEC+代表表示，该联盟将在2027年第一季度维持产量配额不变。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "OPEC+代表：该联盟将在2027年第一季度维持产量配额不变"
-    },
-    {
-     "title": "价格跌超70%之后 白银供应转向过剩？摩根大通最新研判",
-     "link": "http://hk.eastmoney.com/news/11617,202611293942487430.html",
-     "pubDate": "Sun, 29 Nov 2026 17:28:39 +0800",
-     "summary": "价格跌幅超70%之后， 白银 现货市场竟然结束此前连续五年的供应短缺，转向过剩。 摩根大通 在最新发布的2027/2028年金属市场展望中预计，实物 白银 市场将结束此前连续五年的供应短缺，转为2026年约3000万盎司的供应过剩，并在2027年扩大至约5400万盎司。 从2022年至今的4年时间里，金银走出了一轮从史诗级狂飙到史诗级崩塌的极端行情。波动之剧烈，超乎预料。特别是 白银 价格从2022年初的4.8元/克，到今年1月底的32.0元/克，涨幅5.6倍，然后跌到现在的不足10元/克，跌超70%。 对于白银出现如此大跌幅的原因，分析人士表示，这意味着美联储12月加息几成定局，现货 贵金属",
-     "source": "东方财富股票",
-     "zh": "价格跌超70%之后 白银供应转向过剩？摩根大通最新研判"
-    },
-    {
-     "title": "一台机器人身上的万亿级大生意",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942487133.html",
-     "pubDate": "Sun, 29 Nov 2026 17:22:32 +0800",
-     "summary": "具身智能加快落地，市场先看到的是会骑车、会缝线、会聊天的 机器人 。但真正的产业机会，不在某一台“爆款” 机器人 ，而在让AI长出身体、进入真实场景后，被重新组织起来的整条产业链。国务院发展研究中心测算，中国具身智能市场规模2030年有望达到 4000亿元 、2035年突破 万亿元 。机会有多大？要看模型数据算力、核心零部件、整机集成、训练场和真实场景各自能跑出什么。 机会不在单点 而在整条链 具身智能不是人形 机器人 的独角戏。机械臂、轮臂式 机器人 、机器狗、 无人机 、无人车、无人船，都可以成为载体。形态多样，意味着需求分散、配套多元。 中国信通院2026年度产业图谱已收录超400家国内",
-     "source": "东方财富股票",
-     "zh": "一台机器人身上的万亿级大生意"
-    },
-    {
-     "title": "也门胡塞武装：将把吉达港及沙特所有红海沿岸港口列为打击目标",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942486825.html",
-     "pubDate": "Sun, 29 Nov 2026 17:18:22 +0800",
-     "summary": "也门胡塞武装表示，为回应沙特对也门拉斯伊萨港（Ras Isa Port）的袭击，将把吉达港及沙特所有红海沿岸 港口 列为打击目标。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装：将把吉达港及沙特所有红海沿岸港口列为打击目标"
-    },
-    {
      "title": "聚焦智能体生态下知识产权协同治理 第四届“数字经济发展与知识产权民主湖论坛”举行",
      "link": "http://www.eeo.com.cn/2026/1129/1107569.shtml",
      "pubDate": "Sun, 29 Nov 2026 17:13:12 +0800",
      "summary": "会议现场。第1...",
      "source": "经济观察网",
      "zh": "聚焦智能体生态下知识产权协同治理 第四届“数字经济发展与知识产权民主湖论坛”举行"
-    },
-    {
-     "title": "俄罗斯国防部：俄防空部队一夜之间在包括莫斯科在内的十多个地区击落1017架乌克兰无人机",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942485666.html",
-     "pubDate": "Sun, 29 Nov 2026 17:11:18 +0800",
-     "summary": "俄罗斯国防部：俄防空部队一夜之间在包括莫斯科在内的十多个地区击落1017架乌克兰 无人机 。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "俄罗斯国防部：俄防空部队一夜之间在包括莫斯科在内的十多个地区击落1017架乌克兰无人机"
-    },
-    {
-     "title": "多国联军发动反击！这国宣布：派兵！",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942485012.html",
-     "pubDate": "Sun, 29 Nov 2026 17:05:40 +0800",
-     "summary": "中东局势传来多则消息！ 当地时间11月28日晚，沙特主导的多国联军发言人马利基表示，联军当晚对也门胡塞武装实施军事反击，摧毁了为其军事行动提供支持的多处重要目标。 马利基称，胡塞武装利用这些目标为其发射弹道导弹、出动 无人机 提供支持，袭击也门和沙特境内的平民及民用设施，并威胁红海南部和曼德海峡的航行自由。胡塞武装对此暂无回应。 据CCTV国际时讯，也门胡塞武装发言人叶海亚·萨雷亚当地时间11月28日晚发表声明称，该组织在过去48小时内对沙特境内目标发动5次军事打击。袭击目标包括利雅得的哈立德国王国际 机场 ，艾卜哈和海米斯穆谢特地区的两处雷达设施，吉赞炼油厂等。沙特阿拉伯主导的多国联军发言人",
-     "source": "东方财富资讯",
-     "zh": "多国联军发动反击！这国宣布：派兵！"
     },
     {
      "title": "通胀压力快速消退，分析警告：美联储12月若加息，就是把顽固伪装成信誉！",
@@ -2313,52 +2265,12 @@
      "zh": "“广货行天下”冬季行动启幕，21个地市特色年货齐亮相"
     },
     {
-     "title": "泽连斯基：乌克兰愿意沿当前战线停火、启动外交谈判",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942469575.html",
-     "pubDate": "Sun, 29 Nov 2026 15:54:58 +0800",
-     "summary": "当地时间29日，乌克兰总统泽连斯基表示，乌克兰愿意沿当前战线停火、启动外交谈判，并称这一提议是乌方作出的“非常大的妥协”。 泽连斯基称，由于俄方拒绝从乌克兰领土撤军，基辅提议双方在现有阵地停止军事行动，通过外交途径解决冲突。他强调，沿当前战线停火并开启谈判，是乌克兰作出的重大让步。 （文章来源：央视新闻）",
-     "source": "东方财富资讯",
-     "zh": "泽连斯基：乌克兰愿意沿当前战线停火、启动外交谈判"
-    },
-    {
      "title": "专访国际劳工组织首席宏观经济学家恩斯特：全球就业结构在变化，应优先降低青年失业率",
      "link": "http://www.eeo.com.cn/2026/1129/1107417.shtml",
      "pubDate": "Sun, 29 Nov 2026 15:38:00 +0800",
      "summary": "年轻人如果有六个月失业期，其影响在15年后仍然可以看到，包括影响他们的就业机会和工资水平。我认为，国家承受不起这样的损失，应该尽可能帮助年轻人顺利进入劳动力市场，并且不只是让他们进入外卖配送等灵活就业平台工作，更应帮助他们获得更稳定就业。",
      "source": "经济观察网",
      "zh": "专访国际劳工组织首席宏观经济学家恩斯特：全球就业结构在变化，应优先降低青年失业率"
-    },
-    {
-     "title": "金银反弹！贵金属市场剧烈震荡 机构最新研判来了",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942467935.html",
-     "pubDate": "Sun, 29 Nov 2026 15:35:44 +0800",
-     "summary": "国际 贵金属 市场上演剧烈震荡。 经历连续大幅回调后， 黄金 、 白银 价格在上周五迎来强势反弹，尤其是 白银 涨幅显著。沪银主力合约单日涨幅更是超过12%。 短期反弹能否持续？ 黄金 、 白银 后市又将如何演绎？对此，多家机构给出了最新研判。有机构认为，当前上涨更多是超跌后的阶段性修复，但也有机构看好白银中长期反弹空间，甚至预计其在2027年的表现可能超过 黄金 。 贵金属 迎来强势反弹 上周，国际 贵金属 市场经历了一轮剧烈调整。 11月25日，现货黄金价格一度跌破3500美元/盎司整数关口，创下2025年9月以来新低。现货白银也未能幸免，盘中最低触及38美元/盎司，创下2025年8月以来",
-     "source": "东方财富资讯",
-     "zh": "金银反弹！贵金属市场剧烈震荡 机构最新研判来了"
-    },
-    {
-     "title": "AI硬科技股全线拉升！黄仁勋传出大消息！",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942467393.html",
-     "pubDate": "Sun, 29 Nov 2026 15:32:08 +0800",
-     "summary": "黄仁勋有新消息传出！ 今日（11月29日），AI硬科技股在暗盘市场中全线上涨。截至发稿， 英伟达 暗盘涨超1.5%， SK海力士 、 闪迪 涨超2%， 美光科技 、AMD、 迈威尔科技 、 英特尔 等均涨超1%。 消息面上， 英伟达 将于当地时间11月30日至12月3日在华盛顿举行GTC开发者大会，但首席执行官黄仁勋可能缺席。黄仁勋原定于12月1日发表主题演讲，介绍最新产品及AI产业方向；该演讲现已改由负责超大规模与高性能计算业务的副总裁伊恩·巴克（Ian Buck）代为发表。 英伟达 拒绝透露黄仁勋是否会出席大会。 缺席原因与国会日程直接相关：12月1日，黄仁勋须接受美国众议院三个委员会的闭",
-     "source": "东方财富资讯",
-     "zh": "AI硬科技股全线拉升！黄仁勋传出大消息！"
-    },
-    {
-     "title": "融资保证金比例降至80%明起施行 各证券公司已做好准备",
-     "link": "http://finance.eastmoney.com/news/1350,202611293942466055.html",
-     "pubDate": "Sun, 29 Nov 2026 15:19:36 +0800",
-     "summary": "此前，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例 由100%调低至80% ，相关规则调整明起正式施行。 记者了解到，目前各家证券公司已做好准备。 降低融资保证金比例，有助于适度提高杠杆比例、释放融资空间、提升市场流动性，促进市场长期稳定健康发展。 （文章来源：央视新闻）",
-     "source": "东方财富资讯",
-     "zh": "融资保证金比例降至80%明起施行 各证券公司已做好准备"
-    },
-    {
-     "title": "周末要闻汇总：国常会新部署释放明确稳市信号 资本市场战略定位提升",
-     "link": "http://finance.eastmoney.com/news/1345,202611293942464517.html",
-     "pubDate": "Sun, 29 Nov 2026 14:24:45 +0800",
-     "summary": "本周末影响市场的重要资讯有： 国务院常务会议解读，国常会新部署释放明确稳市信号；证监会：抓紧研究出台增量政策，完善资本市场稳市机制；10万元也能买，时隔十年，大额存单门槛再降；国资委明确央企专业化整合新路径，不再拼“块头”；美联储加息生变，交易员下调加息押注；美国近两年规模最大银行破产案曝出，FDIC宣布关闭联合忠诚银行；国际金价三周来首次周线上涨，重回3600美元；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速；A股重要调整明起实施，近4000亿增量资金即将进场；上交所调整多项指数样本，12月11日收市后生效；摩根大通最新发声，亚洲股市将迎上行周期年；苏州光通信产业基地二期启动项",
-     "source": "东方财富资讯",
-     "zh": "周末要闻汇总：国常会新部署释放明确稳市信号 资本市场战略定位提升"
     },
     {
      "title": "智联招聘报告：AI给员工带来的减负已现，增收未至",
@@ -2463,6 +2375,94 @@
      "summary": "美银在最新年度展望报告中警告，当前AI市场与1990年代末互联网泡沫的相似程度已从“有趣”升级为“惊人”，而历史上每一次重大技术浪潮最终都以大规模资产泡沫收场。 美银信贷团队指出， 超大规模云计算企业（hyperscaler）的自由现金流预计将在2026年接近于零，2027年转为负1310亿美元，外部融资需求迫在眉睫。 与此同时，约2150亿美元的数据中心表外项目融资债务已悄然积聚，风险最终将通过保险和养老基金传导回公共市场。美银的核心判断是： AI信贷风险本质上是一种股权风险 ——债券持有人的上行空间有限，而股票投资者已将多年AI增长预期计入价格，一旦增长落空，下跌空间远大于债券。 美银援引",
      "source": "华尔街见闻",
      "zh": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？"
+    },
+    {
+     "title": "China’s green energy trading revolution",
+     "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+     "pubDate": "Sun, 29 Nov 2026 01:16:40 GMT",
+     "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+     "source": "Financial Times",
+     "zh": "China’s green energy trading revolution"
+    },
+    {
+     "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
+     "link": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 19:05:11 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days"
+    },
+    {
+     "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+     "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 22:30:00 GMT",
+     "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
+     "source": "MarketWatch",
+     "zh": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?"
+    },
+    {
+     "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+     "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 22:15:00 GMT",
+     "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
+     "source": "MarketWatch",
+     "zh": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?"
+    },
+    {
+     "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
+     "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
+    },
+    {
+     "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
+     "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 13:27:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
+    },
+    {
+     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
+     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
+     "source": "MarketWatch",
+     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
+    },
+    {
+     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 18:03:00 GMT",
+     "summary": "“Retirement is a financial status, not an age.”",
+     "source": "MarketWatch",
+     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
+    },
+    {
+     "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
+     "link": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:22:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3"
+    },
+    {
+     "title": "Real estate stocks jump amid broader market optimism",
+     "link": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 28 Nov 2026 12:00:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Real estate stocks jump amid broader market optimism"
+    },
+    {
+     "title": "The Russian billionaire with a secret stake in Tether",
+     "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+     "pubDate": "Sat, 28 Nov 2026 17:00:05 GMT",
+     "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+     "source": "Financial Times",
+     "zh": "The Russian billionaire with a secret stake in Tether"
     }
    ]
   },
@@ -2472,6 +2472,14 @@
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Why does holding a magnet near a candle make the flame move?",
+     "link": "https://www.livescience.com/physics-mathematics/why-does-holding-a-magnet-near-a-candle-make-the-flame-move",
+     "pubDate": "Sun, 29 Nov 2026 10:00:00 +0000",
+     "summary": "How can a magnet influence a flame? It's less to do with chemistry and more the surrounding air.",
+     "source": "Live Science",
+     "zh": "Why does holding a magnet near a candle make the flame move?"
+    },
     {
      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
      "link": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
@@ -2567,14 +2575,6 @@
      "summary": "MIT researchers have found a way to make existing drug compounds safer for human cells, potentially making it easier to develop new antibiotics.",
      "source": "MIT News",
      "zh": "Engineering antibiotics could expand the pool of new drug candidates"
-    },
-    {
-     "title": "Oldest male orca on record may have been identified thanks to historical atomic bomb testing",
-     "link": "https://www.livescience.com/animals/orcas/oldest-male-orca-on-record-may-have-been-identified-thanks-to-historical-atomic-bomb-testing",
-     "pubDate": "Thu, 26 Nov 2026 18:20:31 +0000",
-     "summary": "Researchers might have identified the oldest male orca ever recorded after testing for radioactive traces of atomic bombs in the teeth of whales stranded in Scotland.",
-     "source": "Live Science",
-     "zh": "Oldest male orca on record may have been identified thanks to historical atomic bomb testing"
     },
     {
      "title": "Draining peatlands is responsible for a few percent of our global warming",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 19:11:52",
+ "generated_at": "2026/11/29 19:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,6 +1738,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "短剧到底有没有冲击游戏行业？",
+     "link": "https://www.huxiu.com/article/4909324.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 19:22:48 +0800",
+     "summary": "本文来自微信公众号： 互联网怪盗团 ，作者：怪盗团团长裴培 在网易的第三季报低于预期之后，分析师询问管理层，游戏业务收入同比下滑的原因何在？丁磊回答：“短剧对用户注意力的吸引很大，短期内对游戏是会有影响的……短剧在用户时长上会对游戏形成竞争。” 很快，“短剧冲击游戏行业”“AI短剧把游戏拉下吸金王座”等标题，充斥了各大财经媒体。至于丁磊后面的话，则被习惯性无视了：“从长期看，游戏和短剧满足的需求并不相同，游戏的核心乐趣来自反馈、控制和回应。”因为这样的新闻标题不容易传播，不如“短剧VS游戏”这种简单粗暴的两分法更通俗易懂。 我不喜欢看短剧，但最近我经常在睡前刷短剧，不仅刷红果，也刷抖音、B站乃",
+     "source": "虎嗅",
+     "zh": "短剧到底有没有冲击游戏行业？"
+    },
+    {
+     "title": "I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+     "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
+     "pubDate": "Sun, 29 Nov 2026 11:22:45 +0000",
+     "summary": "Why pay more? The best Black Friday tech deals offer deep discounts on great WIRED-tested gear.",
+     "source": "WIRED",
+     "zh": "I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)"
+    },
+    {
+     "title": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
+     "link": "https://www.ithome.com/1/034/200.htm",
+     "pubDate": "Sun, 29 Nov 2026 11:10:21 GMT",
+     "summary": "IT之家 11 月 29 日消息，据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑 ，赛事首次引入人形机器人担任领跑员 。荣耀人形机器人“闪电”在决胜组带领全国 80 余所高校千余名学子完成竞速；通用机器人元气仔也在现场与选手互动，并参与颁奖环节。 IT之家了解到，荣耀“闪电”机器人身高 169cm，有效腿长 0.95 米，搭载荣耀自研一体化关节模组，峰值扭矩可达 400 牛米，并配备了自研液冷散热系统。在 8 月 22 日开赛的第二届世界人形机器人运动会 400 米大型组田径项目中， “闪电”以 40.6 秒的成绩冲线，打破人类世界纪录 。",
+     "source": "IT之家",
+     "zh": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛"
+    },
+    {
+     "title": "闭店率31.8%，炸串品牌开始自救",
+     "link": "https://www.huxiu.com/article/4909322.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 19:09:52 +0800",
+     "summary": "本文来自微信公众号： 餐企老板内参 ，作者：内参君 头部炸串集体升级 向正餐“伸手” 相比今年炸鸡的热闹，炸串要安静得多。 没有新玩家的涌入，也少见头部品牌的造势，但这并不意味着赛道停下了脚步。恰恰相反，一些头部品牌正在悄悄调整经营方向。 近日，中国食品报《品见》工作室刊出一篇夸父炸串的专访，文中提到品牌正“跳出炸串只做下午茶和夜宵的局限，用十几元一份的‘主食+炸串’组合切入午晚正餐，将街边解馋小店升级为覆盖一日三餐的快餐店。” 这是夸父炸串正式将一日三餐加入品牌定位，但此前已经有所铺垫。2025年起，品牌就陆续上线了酸辣粉、拌饼、拌饭等，部分主食单品甚至单独跑出爆款。数据显示，夸父炸串目前全",
+     "source": "虎嗅",
+     "zh": "闭店率31.8%，炸串品牌开始自救"
+    },
+    {
      "title": "有一个事儿我一直没想好，想听听你们的意见",
      "link": "https://www.huxiu.com/article/4909313.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 19:00:34 +0800",
@@ -1850,38 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "育碧确认《雷曼：传奇再叙》需首日补丁，安装后可离线游玩"
     },
     {
-     "title": "大众安徽刘展术：明年 1 月与众 06、07 四驱高性能版将上市",
-     "link": "https://www.ithome.com/1/034/178.htm",
-     "pubDate": "Sun, 29 Nov 2026 09:54:36 GMT",
-     "summary": "IT之家 11 月 29 日消息，据新浪汽车，在 2026 广州车展上，大众安徽 CEO 刘展术透露， 明年 1 月与众 06、07 四驱高性能版将上市 ，售后网络将从今年的 180 家扩充至明年的 300 家。 此外，年后与众 09 将推出特殊版型和颜色，并对软件做较大升级。整体保持约每三个月一次全新、改款、沿袭或重大升级的产品事件，推动知名度向上。 售后服务方面，大众安徽提出五项措施： 网点从 180 家增至 300 家 ；2026 年 1 月 1 日起接管进口大众售后服务并授权大部分网络；与一汽-大众试点店中店服务；下沉市场独立授权；上门移动服务。落地后服务半径缩小至 50 公里以内，达",
-     "source": "IT之家",
-     "zh": "大众安徽刘展术：明年 1 月与众 06、07 四驱高性能版将上市"
-    },
-    {
-     "title": "19 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
-     "link": "https://www.wired.com/story/black-friday-best-buy-deals-11-29-2026/",
-     "pubDate": "Sun, 29 Nov 2026 09:53:00 +0000",
-     "summary": "Score deals on WIRED-tested headphones, laptops, and soundbars.",
-     "source": "WIRED",
-     "zh": "19 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off"
-    },
-    {
-     "title": "短视是一种时差——拆得开流水线，拆不开人心：一代代工企业负责人的因果困境",
-     "link": "https://www.huxiu.com/article/4909310.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 17:50:48 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业，原文标题：《短视是一种时差——拆得开流水线，拆不开人心：一代代工企业负责人的因果困境》 一、样品间里的三种时间 化妆品代工厂的样品间，通常同时摆着三样东西：一面墙的色卡，一沓客户改稿意见，一块写着出货排期的白板。 色卡按潘通号排，一年换两季，对应的是半年之后货架上的流行色。改稿意见是品牌方发来的，红笔标着\"膏体再稀一点\"\"盖子换哑光\"，对应的是下个月要交的打样。白板最诚实，按天擦写，对应的是今天下午装哪一柜。 三种时间挤在同一个房间里，会形成一种很特殊的注意力结构：越靠近交付的那一端，越确定；越确定，越占注意力。色卡可以拖，改稿可以商量，柜不能",
-     "source": "虎嗅",
-     "zh": "短视是一种时差——拆得开流水线，拆不开人心：一代代工企业负责人的因果困境"
-    },
-    {
-     "title": "Claude 戒掉了99% 的破折号，人类却开始染上“AI 味”",
-     "link": "https://www.huxiu.com/article/4909309.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 17:43:19 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《Claude 戒掉了 99% 的破折号，人类却开始染上「AI 味」》 AI终于开始意识到，自己说话有点像AI了。 最近Artificial Analysis公布了一组有趣的数据，在相对写作能力的测试中，Claude Fable 5.2相比上一代，回答长度缩短了43%，英文长破折号（Em Dash）的使用量更是暴跌99%。 过去Claude平均每条回复会用上6.4个长破折号。现在，大约每20条回复才能看到一个。 那个喜欢用破折号补充解释、动不动就展开一大段的Claude，突然变得惜字如金。 一个越来越聪明的语言模型，开始学着少",
-     "source": "虎嗅",
-     "zh": "Claude 戒掉了99% 的破折号，人类却开始染上“AI 味”"
-    },
-    {
      "title": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？",
      "link": "https://www.baijing.cn/question/639055",
      "pubDate": "Sun, 29 Nov 2026 09:39:18 +0000",
@@ -1909,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
      "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
      "pubDate": "Sun, 29 Nov 2026 08:41:43 +0000",
-     "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 73 # Comments: 29",
+     "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 98 # Comments: 45",
      "source": "Hacker News",
      "zh": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail"
     },
@@ -1917,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Get a Cable Modem Go to Jail (1999)",
      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
      "pubDate": "Sun, 29 Nov 2026 08:37:49 +0000",
-     "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 11 # Comments: 3",
+     "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 22 # Comments: 3",
      "source": "Hacker News",
      "zh": "Get a Cable Modem Go to Jail (1999)"
     },
@@ -2234,6 +2234,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sun, 29 Nov 2026 19:16:19 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "2027见闻历，财经人的桌面必备“神历”"
+    },
+    {
+     "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
+     "link": "https://wallstreetcn.com/articles/3786937",
+     "pubDate": "Sun, 29 Nov 2026 19:09:43 +0800",
+     "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄仁勋与英伟达。 黄仁勋将出席参议院银行委员会听证，围绕“保护美国AI优势：监督出口管制”作证，此前先接受众议院闭门问询； 同周英伟达GTC华盛顿AI大会、亚马逊AWS re:Invent大会、硅谷人形机器人峰会同启，GTC主题演讲改由Ian",
+     "source": "华尔街见闻",
+     "zh": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会"
+    },
+    {
      "title": "野村下调英伟达Rubin今年出货预期19%，SpaceX撑起明年增长",
      "link": "https://wallstreetcn.com/articles/3786932",
      "pubDate": "Sun, 29 Nov 2026 18:44:16 +0800",
@@ -2314,14 +2330,6 @@ window.INDUSTRY_DATA = {
      "zh": "K-beauty’s global boom draws investors — but can the growth last?"
     },
     {
-     "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-     "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
-     "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT",
-     "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
-     "source": "CNBC",
-     "zh": "AI is tackling one of healthcare’s least glamorous problems: The staff rota"
-    },
-    {
      "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
      "link": "https://wallstreetcn.com/articles/3786929",
      "pubDate": "Sun, 29 Nov 2026 13:42:12 +0800",
@@ -2368,22 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
      "source": "Financial Times",
      "zh": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’"
-    },
-    {
-     "title": "高盛交易员：市场等着“沃什救市”",
-     "link": "https://wallstreetcn.com/articles/3786926",
-     "pubDate": "Sun, 29 Nov 2026 11:34:07 +0800",
-     "summary": "高盛宏观策略团队在最新报告中指出， 市场正在“寻找一个锚”。 此前被视为足以止跌的三大支撑—— 估值大幅下修、对冲基金去杠杆、盈利强劲增长—— 均已到位，却仍未能托住市场，投资者正急切寻找宏观层面的支撑，即所谓的“沃什看跌期权”（Warsh Put）。 高盛宏观策略师Cosimo Codacci-Pisanelli与Rikin Shah在周五（11月27日）半日交易前发出的最新《宏观路线图》报告中写道， 始于10月的这轮下跌最初被解释为仓位与技术的调整、中期选举前的“健康回调”，如今已演变为对AI交易的更深层争论。 标普500远期市盈率年内已下修25%至16倍，三季度每股盈利同比增长超过30%",
-     "source": "华尔街见闻",
-     "zh": "高盛交易员：市场等着“沃什救市”"
-    },
-    {
-     "title": "2027见闻历，财经人的桌面必备“神历”",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Sun, 29 Nov 2026 11:21:50 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "2027见闻历，财经人的桌面必备“神历”"
     },
     {
      "title": "China’s green energy trading revolution",
@@ -2472,6 +2464,14 @@ window.INDUSTRY_DATA = {
      "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
      "source": "Financial Times",
      "zh": "The Russian billionaire with a secret stake in Tether"
+    },
+    {
+     "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+     "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+     "pubDate": "Sat, 28 Nov 2026 16:00:00 GMT",
+     "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
+     "source": "MarketWatch",
+     "zh": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance"
     }
    ]
   },

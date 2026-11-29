@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 20:51:45",
+ "generated_at": "2026/11/29 21:11:52",
  "recent_days": 7,
  "industries": [
   {
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+     "link": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
+     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+     "summary": "One Canadian legislator says that Tesla accounts for 90% of the country's Chinese EV imports since the quota launched earlier this year",
+     "source": "InsideEVs",
+     "zh": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota"
+    },
+    {
      "title": "Nio delivers 170,000th third-gen ES8 in Macau, latest 10,000 units take 37 days",
      "link": "https://cnevpost.com/2026/11/29/nio-delivers-170000th-third-gen-es8/",
      "pubDate": "Sun, 29 Nov 2026 08:01:43 +0000",
@@ -776,14 +784,6 @@ window.INDUSTRY_DATA = {
      "summary": "The startup’s home chargers are $120 off, while the external travel kitchen can be had for $210 less than usual.",
      "source": "InsideEVs",
      "zh": "Rivian's Winter Sale Is Live: Save on Chargers, Accessories, And More"
-    },
-    {
-     "title": "I Drove Volvo’s Long-Range Plug-In Hybrid XC60. It’s A Great Stepping Stone To An EV.",
-     "link": "https://insideevs.com/reviews/816942/2028-volvo-xc60-plug-in-hybrid-review/",
-     "pubDate": "Fri, 27 Nov 2026 08:00:00 +0000",
-     "summary": "The 2028 Volvo XC60 plug-in hybrid has 78 miles of electric range, more than any other PHEV sold in the U.S.",
-     "source": "InsideEVs",
-     "zh": "I Drove Volvo’s Long-Range Plug-In Hybrid XC60. It’s A Great Stepping Stone To An EV."
     },
     {
      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
@@ -1290,6 +1290,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
+     "link": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
+     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+     "summary": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
+     "source": "Space.com",
+     "zh": "Jupiter and the moon will look spectacular together before dawn Nov. 30"
+    },
+    {
+     "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
+     "link": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
+     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
+     "summary": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
+     "source": "Space.com",
+     "zh": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more"
+    },
+    {
      "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
      "pubDate": "Sun, 29 Nov 2026 11:00:00 +0000",
@@ -1344,22 +1360,6 @@ window.INDUSTRY_DATA = {
      "summary": "Space+ has launched its first members-only contest with two Dwarflab Dwarf Mini smart telescopes up for grabs. Get amazing photos of the night sky wherever you go!",
      "source": "Space.com",
      "zh": "Tired of spending all your money on Black Friday deals? Our free giveaway gives you the chance to win a Dwarf Mini smart telescope"
-    },
-    {
-     "title": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now",
-     "link": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
-     "pubDate": "Sat, 28 Nov 2026 15:52:43 +0000",
-     "summary": "Black Friday may be over but you can still snap up major drone savings before Cyber Monday hits. And with the U.S. drone import ban impacting stock levels, you'll want to grab these drone deals before they're gone.",
-     "source": "Space.com",
-     "zh": "A serious drone shortage is brewing. These are the six Black Friday drone deals you'll want to grab now"
-    },
-    {
-     "title": "How moon dust and recycled cardboard could help NASA build its lunar base",
-     "link": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
-     "pubDate": "Sat, 28 Nov 2026 15:00:00 +0000",
-     "summary": "The high cost of building on the moon has led to wide-ranging research on how to make use of the moon's most plentiful resource: the dusty regolith that covers its surface.",
-     "source": "Space.com",
-     "zh": "How moon dust and recycled cardboard could help NASA build its lunar base"
     },
     {
      "title": "SpaceX scrubs launch for U.S. Space Force’s data network",
@@ -1738,6 +1738,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
+     "link": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
+     "pubDate": "Sun, 29 Nov 2026 12:57:08 +0000",
+     "summary": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
+     "source": "WIRED",
+     "zh": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories"
+    },
+    {
+     "title": "明天起，两融新变化",
+     "link": "https://www.huxiu.com/article/4909334.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 20:56:52 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：王晨 同样是100万元保证金，明日起，投资者最多可以多融资买入25万元证券。 11月30日，沪深北交易所将融资保证金比例下限由100%调回80%，100万元可用保证金对应的最高融资买入额将从100万元增至125万元。目前，各家证券公司已做好准备，包括中信证券、广发证券、银河证券等已发布相关公告。 11月以来稳市政策接连出台，11月2日部署优化两项结构性货币政策工具，到6日国常会定调“完善稳市机制”，再到22日三大举措落地，27日国常会研究深化资本市场投融资综合改革，要求落实存量政策、谋划增量政策，加力发挥“国家队”稳市作用，优化中央汇金类“平准基金”功能，",
+     "source": "虎嗅",
+     "zh": "明天起，两融新变化"
+    },
+    {
+     "title": "天文学家在月球表面下发现巨大隧道证据",
+     "link": "https://www.solidot.org/story?sid=86022",
+     "pubDate": "Sun, 29 Nov 2026 20:44:08 +0800",
+     "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；",
+     "source": "Solidot",
+     "zh": "天文学家在月球表面下发现巨大隧道证据"
+    },
+    {
      "title": "Claude戒掉了99%的破折号，人类却开始染上“AI味”",
      "link": "https://www.huxiu.com/article/4909309.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 20:43:36 +0800",
@@ -1792,6 +1816,14 @@ window.INDUSTRY_DATA = {
      "summary": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs &nbsp; &mdash;&nbsp; Artificial intelligence is helping to drill wells faster and replacing workers in s",
      "source": "Techmeme",
      "zh": "The oil and gas industry&apos;s AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)"
+    },
+    {
+     "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+     "link": "https://www.solidot.org/story?sid=86021",
+     "pubDate": "Sun, 29 Nov 2026 20:00:22 +0800",
+     "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 ",
+     "source": "Solidot",
+     "zh": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持"
     },
     {
      "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
@@ -1866,14 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "闭店率31.8%，炸串品牌开始自救"
     },
     {
-     "title": "有一个事儿我一直没想好，想听听你们的意见",
-     "link": "https://www.huxiu.com/article/4909313.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 19:00:34 +0800",
-     "summary": "本文来自微信公众号： 蔡雅奇刑法 ，作者：蔡雅奇，题图来自：视觉中国 11月初，B站的老师给我发微信，让我谈一个2026年的年度案例，最好是那种能深刻改变或者影响中国人法律观的案件。该老师与我约定，在12月月末之前录制完成并推送即可 （我答应她在B站&ldquo;独家&rdquo;推送） 。 这事儿已经过去了20多天，我虽一直惦记着这个事儿，却一直不知该谈哪个案子。如果是去年，我可能会谈大同订婚强奸案，或者谈年末热议的吸毒是否应该入罪这个话题。 但今年，我该谈哪个案子呢？徽剑遇害案？清远16岁女儿诬告父亲性侵只因管教太严案？还是其他案子？ 我曾将这个事儿发在B站上 （11月13号） ，现在我摘",
-     "source": "虎嗅",
-     "zh": "有一个事儿我一直没想好，想听听你们的意见"
-    },
-    {
      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
      "link": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
      "pubDate": "Sun, 29 Nov 2026 11:00:00 +0000",
@@ -1885,23 +1909,15 @@ window.INDUSTRY_DATA = {
      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
      "pubDate": "Sun, 29 Nov 2026 10:46:31 +0000",
-     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 99 # Comments: 31",
+     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 144 # Comments: 48",
      "source": "Hacker News",
      "zh": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
-    },
-    {
-     "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
-     "link": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/",
-     "pubDate": "Sun, 29 Nov 2026 10:30:00 +0000",
-     "summary": "For two months I have been trying, with the help of Apple, to set up and test the new kid controls in iOS 27. It’s been an ordeal.",
-     "source": "WIRED",
-     "zh": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare"
     },
     {
      "title": "Domes",
      "link": "https://www.shelterpub.com/domes",
      "pubDate": "Sun, 29 Nov 2026 10:27:46 +0000",
-     "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 7 # Comments: 1",
+     "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 13 # Comments: 3",
      "source": "Hacker News",
      "zh": "Domes"
     },
@@ -1933,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
      "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
      "pubDate": "Sun, 29 Nov 2026 08:41:43 +0000",
-     "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 185 # Comments: 94",
+     "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 220 # Comments: 141",
      "source": "Hacker News",
      "zh": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail"
     },
@@ -1941,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Get a Cable Modem Go to Jail (1999)",
      "link": "http://telecom.csail.mit.edu/judy-sammel.html",
      "pubDate": "Sun, 29 Nov 2026 08:37:49 +0000",
-     "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 48 # Comments: 7",
+     "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 61 # Comments: 13",
      "source": "Hacker News",
      "zh": "Get a Cable Modem Go to Jail (1999)"
     },
@@ -1960,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。",
      "source": "钛媒体",
      "zh": "芒果台拿到了它的大芒果"
-    },
-    {
-     "title": "字节三个男人，盘出两张豆包脸",
-     "link": "https://www.tmtpost.com/8221798.html",
-     "pubDate": "Sun, 29 Nov 2026 16:08:43 +0800",
-     "summary": "既要严肃，又要活泼",
-     "source": "钛媒体",
-     "zh": "字节三个男人，盘出两张豆包脸"
-    },
-    {
-     "title": "具身智能的终局玩家，可能不是机器人公司",
-     "link": "https://www.tmtpost.com/8221832.html",
-     "pubDate": "Sun, 29 Nov 2026 16:08:39 +0800",
-     "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
-     "source": "钛媒体",
-     "zh": "具身智能的终局玩家，可能不是机器人公司"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Save 35% on the 512GB SanDisk Extreme microSD card",
+     "link": "https://www.androidauthority.com/sandisk-extreme-512gb-microsd-deal-3741057/",
+     "pubDate": "Sun, 29 Nov 2026 13:07:49 +0000",
+     "summary": "The 512GB SanDisk Extreme microSD card with 245MB/s read speeds is down to $119.99, $65 off and its best price in six months.",
+     "source": "Android Authority",
+     "zh": "Save 35% on the 512GB SanDisk Extreme microSD card"
+    },
     {
      "title": "Amazon’s Alexa Tablet 11 drops to a new low of $219.99",
      "link": "https://www.androidauthority.com/amazon-alexa-tablet-11-record-low-deal-3741041/",
@@ -2210,14 +2218,6 @@ window.INDUSTRY_DATA = {
      "zh": "I took two watches through a Spartan 10K, and now I understand the appeal of an ultralight smartwatch"
     },
     {
-     "title": "Save $420 on the Roomba Plus 415X Combo for Black Friday",
-     "link": "https://www.androidauthority.com/irobot-roomba-plus-415x-combo-deal-3740958/",
-     "pubDate": "Sat, 28 Nov 2026 15:33:43 +0000",
-     "summary": "iRobot's vacuum and mop with an AutoWash dock is 53% off, its lowest price yet on Amazon.",
-     "source": "Android Authority",
-     "zh": "Save $420 on the Roomba Plus 415X Combo for Black Friday"
-    },
-    {
      "title": "A UK macro and wildlife specialist makes the case for protecting native species",
      "link": "https://www.dpreview.com/articles/a-uk-macro-and-wildlife-specialist-makes-the-case-for-protecting-native-species/",
      "pubDate": "Sat, 28 Nov 2026 15:22:18 +0000",
@@ -2233,6 +2233,46 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Air Force cloud breach is said to disrupt systems, raise contractor risks",
+     "link": "https://seekingalpha.com/news/4677125-air-force-cloud-breach-is-said-to-disrupt-systems-raise-contractor-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 08:01:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Air Force cloud breach is said to disrupt systems, raise contractor risks"
+    },
+    {
+     "title": "Netflix&apos;s gaming strategy is maturing. Will it pay off?",
+     "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+     "pubDate": "Sun, 29 Nov 2026 13:00:01 GMT",
+     "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+     "source": "CNBC",
+     "zh": "Netflix&apos;s gaming strategy is maturing. Will it pay off?"
+    },
+    {
+     "title": "Europe needs to learn to choose greed over fear",
+     "link": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
+     "pubDate": "Sun, 29 Nov 2026 13:00:00 GMT",
+     "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
+     "source": "Financial Times",
+     "zh": "Europe needs to learn to choose greed over fear"
+    },
+    {
+     "title": "第八届粤港澳大湾区金融发展论坛举办",
+     "link": "http://www.eeo.com.cn/2026/1129/1107728.shtml",
+     "pubDate": "Sun, 29 Nov 2026 20:52:11 +0800",
+     "summary": "本报讯 （记者李冰）2026年11月28日，第八届粤港澳大湾区金融发展论坛在广东佛山举办。论坛围绕“开创‘十五五’粤港澳大湾区金融高质量发展新局面”主题，多位与会专家发表观点。 中国人民银行原副行长李东荣表示，要推动大湾区金融向更高质量发展。一是金融为民，持续夯实湾区民生金融服务体系。二是赋能科创企业，不断构建适配湾区特征的科技金融支撑体系。三是以数字技术为支撑，提升跨境要素（如资金、信用、商贸等...",
+     "source": "经济观察网",
+     "zh": "第八届粤港澳大湾区金融发展论坛举办"
+    },
+    {
+     "title": "内塔尼亚胡与埃森科特因存在重大分歧 已暂停谈判",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942506122.html",
+     "pubDate": "Sun, 29 Nov 2026 20:49:37 +0800",
+     "summary": "以色列看守政府总理内塔尼亚胡与受命组建新政府的正直党领导人埃森科特因存在重大分歧，已暂停谈判。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "内塔尼亚胡与埃森科特因存在重大分歧 已暂停谈判"
+    },
     {
      "title": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连",
      "link": "https://wallstreetcn.com/articles/3786940",
@@ -2373,7 +2413,7 @@ window.INDUSTRY_DATA = {
      "title": "韩国金融业拟启动10.76万亿韩元股市稳定基金",
      "link": "http://finance.eastmoney.com/news/1345,202611293942492457.html",
      "pubDate": "Sun, 29 Nov 2026 18:53:13 +0800",
-     "summary": "据报道，韩国金融业已就缴纳此前承诺的10.76万亿韩元股市稳定基金（证券市场稳定基金）出资款达成共识，并正加快基金启动准备工作。韩国股市稳定基金出资机构的投资管理委员会29日在首尔召开会议，决定对原定10.76万亿韩元的出资承诺启动资本催缴（Capital Call），要求相关机构实际缴纳资金。会议还讨论了调整基金启动条件。该基金此前在2020年新冠疫情期间制定的投资指引规定，韩国 综合 股价指数（KOSPI）跌破1500点时启动。由于目前KOSPI指数水平较当时明显提高，启动门槛也需要相应上调，具体调整方案尚未公开。 报道还称，韩国五大金融集团正在考虑将原有出资承诺额最多提高至两倍，使基金规",
+     "summary": "韩国金融机构紧急掏钱稳市！ 11月29日，据韩国联合通讯社报道，韩国金融业已就缴纳此前承诺的10.76万亿韩元证券市场稳定基金出资款达成共识，并正加快基金启动准备工作。 证券市场稳定基金的投资管理委员会29日在首尔举行会议，决定对原定10.76万亿韩元的出资承诺启动资本催缴，要求相关机构实际缴纳资金。约有20人参加了会议，其中包括韩国五大 金融控股 公司、未来资产证券以及三星生命保险的代表。会议还讨论了调整基金启动条件。 证券市场稳定基金是证券、 银行 等金融公司和相关机构为股价暴跌时稳定市场而投入资金所设立的基金。该基金采用必要时缴纳资金的资本催缴方式，实际资金并未处于已募集状态。出资约定机",
      "source": "东方财富资讯",
      "zh": "韩国金融业拟启动10.76万亿韩元股市稳定基金"
     },
@@ -2432,46 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
      "source": "CNBC",
      "zh": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington"
-    },
-    {
-     "title": "聚焦智能体生态下知识产权协同治理 第四届“数字经济发展与知识产权民主湖论坛”举行",
-     "link": "http://www.eeo.com.cn/2026/1129/1107569.shtml",
-     "pubDate": "Sun, 29 Nov 2026 17:13:12 +0800",
-     "summary": "会议现场。第1...",
-     "source": "经济观察网",
-     "zh": "聚焦智能体生态下知识产权协同治理 第四届“数字经济发展与知识产权民主湖论坛”举行"
-    },
-    {
-     "title": "“广货行天下”冬季行动启幕，21个地市特色年货齐亮相",
-     "link": "http://www.eeo.com.cn/2026/1129/1107488.shtml",
-     "pubDate": "Sun, 29 Nov 2026 16:26:12 +0800",
-     "summary": "“广货行天下”冬季行动启幕，21个地市特色年货齐亮相 。",
-     "source": "经济观察网",
-     "zh": "“广货行天下”冬季行动启幕，21个地市特色年货齐亮相"
-    },
-    {
-     "title": "专访国际劳工组织首席宏观经济学家恩斯特：全球就业结构在变化，应优先降低青年失业率",
-     "link": "http://www.eeo.com.cn/2026/1129/1107417.shtml",
-     "pubDate": "Sun, 29 Nov 2026 15:38:00 +0800",
-     "summary": "年轻人如果有六个月失业期，其影响在15年后仍然可以看到，包括影响他们的就业机会和工资水平。我认为，国家承受不起这样的损失，应该尽可能帮助年轻人顺利进入劳动力市场，并且不只是让他们进入外卖配送等灵活就业平台工作，更应帮助他们获得更稳定就业。",
-     "source": "经济观察网",
-     "zh": "专访国际劳工组织首席宏观经济学家恩斯特：全球就业结构在变化，应优先降低青年失业率"
-    },
-    {
-     "title": "K-beauty’s global boom draws investors — but can the growth last?",
-     "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-     "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT",
-     "summary": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
-     "source": "CNBC",
-     "zh": "K-beauty’s global boom draws investors — but can the growth last?"
-    },
-    {
-     "title": "AI disruption prompts US law firms to delay private equity deals",
-     "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 05:01:08 GMT",
-     "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
-     "source": "Financial Times",
-     "zh": "AI disruption prompts US law firms to delay private equity deals"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 22:51:54",
+ "generated_at": "2026/11/29 23:12:00",
  "recent_days": 7,
  "industries": [
   {
@@ -226,6 +226,14 @@ window.INDUSTRY_DATA = {
      "zh": "3万+付费商家！有赞龙虾干了5000万次任务，对话CEO白鸦"
     },
     {
+     "title": "又一国产3D模型来了！一键还原三星堆文物，复刻游戏角色",
+     "link": "https://zhidx.com/p/614947.html",
+     "pubDate": "Fri, 27 Nov 2026 19:34:14 +0800",
+     "summary": "智东西 作者 | 杨京丽 编辑 | 李水青 智东西11月27日消息，今日，腾讯混元发布最新3D大模型Hy3D 3.6。该模型面向 专业3D创作 ，重点优化了高模和PBR（基于物理的渲染）材质贴图的生成能力。 腾讯混元称，Hy3D 3.6生成的 几何表面整洁、结构清晰、高模刻画细腻 ，贴图质量也有所提升，可以为艺术家、建模师、技术美术和3D内容创作者提供高质量的3D资产。 腾讯内部组织的数百位专业3D美术与建模师盲测结果显示，Hy3D 3.6的 几何整体质量、纹理整体质量和可用性 优于业界同类模型。几何方面，Hy3D 3.6的 大形结构还原度和清晰度更高 ，形体表达更合理， 表面更平整 ，在表面",
+     "source": "智东西",
+     "zh": "又一国产3D模型来了！一键还原三星堆文物，复刻游戏角色"
+    },
+    {
      "title": "NeurIPS 2026｜基模告别重训！港科大、混元开源Rosetta：终结基模「学新忘旧」",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd",
      "pubDate": "Fri, 27 Nov 2026 17:00:00 +0800",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "一目科技战略升级：基于触觉感知，构建机器人灵巧操作生态",
      "source": "机器之心",
      "zh": "具身智能新一局，这家公司「出手」了"
-    },
-    {
-     "title": "同道猎聘宣布招聘智能体Lily上线，联手清华发布AI组织研究报告",
-     "link": "https://zhidx.com/p/614742.html",
-     "pubDate": "Fri, 27 Nov 2026 15:51:57 +0800",
-     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西11月27日报道，11月20日，“非凡2026”智能经济论坛在清华大学举行。现场，同道猎聘集团董事会主席兼CEO戴科彬宣布，猎聘招聘智能体Lily作为独立产品正式上线。论坛同时发布《AI转型与碳硅能力——“非凡2026”调研报告》。 “非凡2026”智能经济论坛由清华大学经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院和同道猎聘集团联合举办。 猎聘非凡雇主活动始于2015年，秉承“Work Different——因不同，而非凡”的理念，持续关注组织创新、人才价值与职场生态变化。“非凡2026”是猎聘与清华两家研究机构联合发起的“人工",
-     "source": "智东西",
-     "zh": "同道猎聘宣布招聘智能体Lily上线，联手清华发布AI组织研究报告"
     }
    ]
   },
@@ -834,6 +834,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Resato Had 35% of Europe’s Hydrogen Fuelling Market. Now Its Stations Face Closure Risk.",
+     "link": "https://cleantechnica.com/2026/11/29/resato-hydrogen-refuelling-stations-closure-risk/",
+     "pubDate": "Sun, 29 Nov 2026 14:58:06 +0000",
+     "summary": "Resato Hydrogen Technology was one of Europe’s largest hydrogen refuelling equipment suppliers. According to ITM Power’s November 27 announcement, it held about 35% of the European hydrogen fuelling market and had deployed more than 60 hydrogen systems across seven countries. That scale did not keep",
+     "source": "CleanTechnica",
+     "zh": "Resato Had 35% of Europe’s Hydrogen Fuelling Market. Now Its Stations Face Closure Risk."
+    },
+    {
      "title": "Gas Cars Suck. People Just Don’t Realize It Yet.",
      "link": "https://cleantechnica.com/2026/11/28/gas-cars-suck-people-just-dont-realize-it-yet/",
      "pubDate": "Sun, 29 Nov 2026 04:50:09 +0000",
@@ -960,14 +968,6 @@ window.INDUSTRY_DATA = {
      "summary": "As the scale and reach of variable renewable energies expand around the world, more and more clean energy is being produced. However, more and more of that clean energy is also going to waste. In order to balance energy supply and demand, electric utilities rely on a process called curtailment, wher",
      "source": "OilPrice",
      "zh": "Wasted Wind and Solar Power Could Run Factories and Data Centers"
-    },
-    {
-     "title": "Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter",
-     "link": "https://cleantechnica.com/2026/11/27/why-european-households-are-rushing-to-buy-solar-panels-ahead-of-a-dark-cold-winter/",
-     "pubDate": "Fri, 27 Nov 2026 22:35:21 +0000",
-     "summary": "Changes to solar incentives and long installation processes mean European homeowners could benefit from planning now. Winter is cold, dark, and grey. Yet for many Europeans, it’s a great time to switch to solar power. While many are focused on the holiday season, industry experts are urging homeowne",
-     "source": "CleanTechnica",
-     "zh": "Why European Households Are Rushing to Buy Solar Panels Ahead of a Dark, Cold Winter"
     },
     {
      "title": "Georgia Voters to Decide Fate of $17 Billion Data Center Megaproject",
@@ -1282,6 +1282,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
+     "link": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
+     "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
+     "summary": "From Alien and the Avengers through to Severance and Star Trek, these Black Friday streaming deals will protect you from next year's inevitable streaming price rises.",
+     "source": "Space.com",
+     "zh": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals"
+    },
+    {
      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
      "pubDate": "Sun, 29 Nov 2026 14:35:32 +0000",
@@ -1320,14 +1328,6 @@ window.INDUSTRY_DATA = {
      "summary": "Our expert thinks the Celestron StarSense Explorer DX 130AZ is the best budget telescope for galaxies, star clusters and other cosmic wonders. Now it's even cheaper with this Black Friday deal.",
      "source": "Space.com",
      "zh": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend"
-    },
-    {
-     "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
-     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
-     "pubDate": "Sun, 29 Nov 2026 11:00:00 +0000",
-     "summary": "A SpaceX Falcon 9 rocket will launch Northrop Grumman's robotic Cygnus XL to the International Space Station today (Nov. 29), and you can watch the action live.",
-     "source": "Space.com",
-     "zh": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live"
     },
     {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -1730,6 +1730,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The best gadgets to gift the readers in your life this holiday season",
+     "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+     "pubDate": "Sun, 29 Nov 2026 15:04:15 +0000",
+     "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+     "source": "TechCrunch",
+     "zh": "The best gadgets to gift the readers in your life this holiday season"
+    },
+    {
+     "title": "穿DeepSeek女仆装的唐飞虎要走了，Kimi还得抢开发者",
+     "link": "https://www.huxiu.com/article/4909344.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 23:01:04 +0800",
+     "summary": "出品｜虎嗅商业消费组 作者｜周月明 编辑｜苗正卿 题图｜公开照片 一顶银蓝色假发，一套蓝白女仆装。11月中旬的杭州云桥大会上，坐在技术圆桌的唐飞虎，以 Kimi 开发者关系负责人的身份登台，身上穿的却是 DeepSeek 的&ldquo;鲸鱼娘&rdquo;。这套装扮来自开发者和二次元社区对 DeepSeek 鲸鱼标识的拟人创作。Kimi的人穿着与DeepSeek相关的衣服登台，很快引发热议。唐飞虎后来对媒体解释称：&ldquo;当时因为Kimi的衣服还没做好。&rdquo;他还备了一套 Claude 的&ldquo;圣女服&rdquo;。 事件发酵后十几天，这位有辨识度的Kimi工程师就宣布",
+     "source": "虎嗅",
+     "zh": "穿DeepSeek女仆装的唐飞虎要走了，Kimi还得抢开发者"
+    },
+    {
+     "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
+     "link": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/",
+     "pubDate": "Sun, 29 Nov 2026 14:47:40 +0000",
+     "summary": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
+     "source": "WIRED",
+     "zh": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max"
+    },
+    {
      "title": "中国短剧，席卷海外市场",
      "link": "https://www.huxiu.com/article/4909346.html?f=rss",
      "pubDate": "Sun, 29 Nov 2026 22:47:01 +0800",
@@ -1770,6 +1794,14 @@ window.INDUSTRY_DATA = {
      "zh": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs"
     },
     {
+     "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
+     "link": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+     "pubDate": "Sun, 29 Nov 2026 14:14:59 +0000",
+     "summary": "Article URL: https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates Comments URL: https://news.ycombinator.com/item?id=50688088 Points: 10 # Comments: 8",
+     "source": "Hacker News",
+     "zh": "Netflix viewers to pay BBC license fee even if they don't watch BBC"
+    },
+    {
      "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
      "link": "https://www.ithome.com/1/034/230.htm",
      "pubDate": "Sun, 29 Nov 2026 14:06:02 GMT",
@@ -1794,6 +1826,14 @@ window.INDUSTRY_DATA = {
      "zh": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语"
     },
     {
+     "title": "Google account banned due to Gemini usage",
+     "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+     "pubDate": "Sun, 29 Nov 2026 14:01:07 +0000",
+     "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 118 # Comments: 64",
+     "source": "Hacker News",
+     "zh": "Google account banned due to Gemini usage"
+    },
+    {
      "title": "LVG 二阶段 0-3 出局，中国战队告别《CS2》PGL Major 新加坡 2026",
      "link": "https://www.ithome.com/1/034/227.htm",
      "pubDate": "Sun, 29 Nov 2026 14:00:08 GMT",
@@ -1808,6 +1848,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 懒熊体育 ，作者：王闪，原文标题：《运动户外品牌为什么集体给硬壳“消音”？| BrandBeat》 三四年前，没有人会把硬壳冲锋衣走起路来发出的唰唰声当成一个问题，如今抱怨这个声音的人多了起来，给硬壳降噪，居然也成了户外运动品牌争着讲的卖点。 硬壳的响声来自面料。它靠中间一层防水膜挡雨，膜的两侧各压着一层材料，外层要经得住磨，就得做得更厚更密，而厚和密本身，多少就意味着硬。这样一来，衣服一动，摩擦声也就跟着出来了。不使用防水膜的软壳没有这个问题，它不具备专业的户外防水功能，但因为柔软，不会产生声音。此前，部分消费者会习惯依靠响声来判断这件衣服够不够专业。 这两年，给自家产",
      "source": "虎嗅",
      "zh": "运动户外品牌为什么集体给硬壳“消音”？"
+    },
+    {
+     "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+     "link": "https://pequalnp.com/pnp",
+     "pubDate": "Sun, 29 Nov 2026 13:43:04 +0000",
+     "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 49 # Comments: 35",
+     "source": "Hacker News",
+     "zh": "Crowdsourcing AI Agents to Solve P Equals NP"
     },
     {
      "title": "当大家都在找狼，我们离真实更近了吗？",
@@ -1834,6 +1882,14 @@ window.INDUSTRY_DATA = {
      "zh": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys"
     },
     {
+     "title": "Your family should have a shared two-factor authentication code",
+     "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+     "pubDate": "Sun, 29 Nov 2026 13:02:00 +0000",
+     "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 9 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Your family should have a shared two-factor authentication code"
+    },
+    {
      "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
      "link": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
      "pubDate": "Sun, 29 Nov 2026 12:57:08 +0000",
@@ -1850,20 +1906,20 @@ window.INDUSTRY_DATA = {
      "zh": "明天起，两融新变化"
     },
     {
+     "title": "Borland's DOS compilers, rebuilt from their own binaries",
+     "link": "https://github.com/abedegno/borland-reborn",
+     "pubDate": "Sun, 29 Nov 2026 12:51:39 +0000",
+     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 50 # Comments: 10",
+     "source": "Hacker News",
+     "zh": "Borland's DOS compilers, rebuilt from their own binaries"
+    },
+    {
      "title": "天文学家在月球表面下发现巨大隧道证据",
      "link": "https://www.solidot.org/story?sid=86022",
      "pubDate": "Sun, 29 Nov 2026 20:44:08 +0800",
      "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；",
      "source": "Solidot",
      "zh": "天文学家在月球表面下发现巨大隧道证据"
-    },
-    {
-     "title": "Claude戒掉了99%的破折号，人类却开始染上“AI味”",
-     "link": "https://www.huxiu.com/article/4909309.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 20:43:36 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，题图来自：视觉中国 AI终于开始意识到，自己说话有点像AI了。 最近Artificial Analysis公布了一组有趣的数据，在相对写作能力的测试中，Claude Fable 5.2相比上一代，回答长度缩短了43%，英文长破折号 （Em Dash） 的使用量更是暴跌99%。 过去Claude平均每条回复会用上6.4个长破折号。现在，大约每20条回复才能看到一个。 那个喜欢用破折号补充解释、动不动就展开一大段的Claude，突然变得惜字如金。 一个越来越聪明的语言模型，开始学着少说一点话。 AI开始自己去&ldquo;AI化&rdquo",
-     "source": "虎嗅",
-     "zh": "Claude戒掉了99%的破折号，人类却开始染上“AI味”"
     },
     {
      "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
@@ -1890,12 +1946,12 @@ window.INDUSTRY_DATA = {
      "zh": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持"
     },
     {
-     "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
-     "link": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
-     "pubDate": "Sun, 29 Nov 2026 12:00:00 +0000",
-     "summary": "The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again.",
-     "source": "WIRED",
-     "zh": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac"
+     "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+     "link": "https://danilafe.com/blog/verifiable_language/",
+     "pubDate": "Sun, 29 Nov 2026 11:37:24 +0000",
+     "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 23 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "So You Want to Build a Mainstream Formally Verifiable Language"
     },
     {
      "title": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？",
@@ -1912,62 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们是一款在北美（美国 / 加拿大）上线的 SLG 手游，目前处于起量阶段，投放和运营一共 6 个人，其中专门盯买量的只有 2 人，月投放预算大概 15 万美元，主要跑 Meta 和 Google UAC，归因用 AppsFlyer。iOS 端 ATT 弹窗上线后，我们观察到归因回传的安装数比 SKAdNetwork 侧低了约 40%，两边对不上，导致优化师每天要花大量时间手动核对，原本计划的一周两次素材迭代也排不出来。我们试过在 ATT 弹窗前置加引导页、把预算往安卓倾斜，也试过让优化师只看 SKAN 的粗粒度回传，但安卓量级撑不起整体回收，SKAN 又看不到关键行为，卡在不知道该按哪套口径",
      "source": "白鲸出海",
      "zh": "ATT 弹窗后买量归因掉了一半，北美 6 人小团队该怎么排投放节奏？"
-    },
-    {
-     "title": "欧洲本地支付回款周期拖到T+7，物流时效和现金流怎么平衡？",
-     "link": "https://www.baijing.cn/question/639053",
-     "pubDate": "Sun, 29 Nov 2026 08:54:57 +0000",
-     "summary": "做独立站家居品类，欧洲市场起量中，月GMV大概30万欧，团队8人。上个月接了本地支付方式后，支付成功率从61%提到74%，但回款周期从T+2变成T+7，同时海外仓发货到德国、法国平均时效5-8天，比之前直发慢了2天。现在现金流压了将近40万人民币在途，试过和支付服务商谈缩短结算周期、也试过调整物流分仓，都没明显改善。卡在既要保支付成功率又要控回款周期这一步，想问问大家判断该优先保转化还是保现金流，依据是什么？",
-     "source": "白鲸出海",
-     "zh": "欧洲本地支付回款周期拖到T+7，物流时效和现金流怎么平衡？"
-    },
-    {
-     "title": "苹果ATT后美区买量素材回收期拉长，素材迭代节奏该怎么重排？",
-     "link": "https://www.baijing.cn/question/639052",
-     "pubDate": "Sun, 29 Nov 2026 08:31:54 +0000",
-     "summary": "我们做美区休闲益智手游，团队8人，月投放预算约12万美元，主投Meta和TikTok，起量阶段。ATT之后素材衰减明显加快，一条视频素材平均3天CTR从1.8%掉到0.9%，CPI从2.1美元涨到3.4美元，回收周期从14天拉到近30天。现在每周产出15条素材，但测试预算被压缩，只能跑3条，很多方向没验证就砍了。也试过用激励视频换量摊薄成本，但留存掉得厉害。卡在素材迭代速度和测试预算的平衡上：是该集中预算押爆款素材，还是维持多方向小预算测试？判断素材该继续放量还是该停的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "苹果ATT后美区买量素材回收期拉长，素材迭代节奏该怎么重排？"
-    },
-    {
-     "title": "芒果台拿到了它的大芒果",
-     "link": "https://www.tmtpost.com/8221795.html",
-     "pubDate": "Sun, 29 Nov 2026 16:08:44 +0800",
-     "summary": "AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。",
-     "source": "钛媒体",
-     "zh": "芒果台拿到了它的大芒果"
-    },
-    {
-     "title": "字节三个男人，盘出两张豆包脸",
-     "link": "https://www.tmtpost.com/8221798.html",
-     "pubDate": "Sun, 29 Nov 2026 16:08:43 +0800",
-     "summary": "既要严肃，又要活泼",
-     "source": "钛媒体",
-     "zh": "字节三个男人，盘出两张豆包脸"
-    },
-    {
-     "title": "具身智能的终局玩家，可能不是机器人公司",
-     "link": "https://www.tmtpost.com/8221832.html",
-     "pubDate": "Sun, 29 Nov 2026 16:08:39 +0800",
-     "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
-     "source": "钛媒体",
-     "zh": "具身智能的终局玩家，可能不是机器人公司"
-    },
-    {
-     "title": "阿语短剧在沙特阿联酋上架，本地化配音和剧本改编到底该备多少量？",
-     "link": "https://www.baijing.cn/question/639051",
-     "pubDate": "Sun, 29 Nov 2026 08:08:38 +0000",
-     "summary": "我们做阿语短剧出海，团队12人，主攻沙特和阿联酋，目前刚起量，月投放预算约8万美元。上个月在TikTok和Snapchat投了3部阿语配音短剧，前两集完播率只有19%，付费转化0.8%，明显低于我们英语剧在东南亚的表现。已经试过找埃及和黎巴嫩配音团队做方言本地化、请本地编剧改剧本冲突点，但卡在备货节奏上：短剧不像实物能退货，可我们按“剧集+投放素材”当SKU备，第一批拍了20集，结果只有3集跑量，其余全砸手里，单集成本约2000美元。现在纠结的是，中东阿语短剧到底该按什么标准判断剧本值不值得先拍完，还是先拍前5集测投放再补拍？想问问有经验同行，你们备货和止损的取舍标准是什么？",
-     "source": "白鲸出海",
-     "zh": "阿语短剧在沙特阿联酋上架，本地化配音和剧本改编到底该备多少量？"
-    },
-    {
-     "title": "沙特 TikTok 直播红人合作排期总对不上，该压红人数量还是加人手？",
-     "link": "https://www.baijing.cn/question/639050",
-     "pubDate": "Sun, 29 Nov 2026 07:44:32 +0000",
-     "summary": "我们做中东饰品，沙特 TikTok 直播刚起量，3 个人盯红人对接和直播排期。上个月谈了 11 个本地红人，实际开播只成了 4 场，两场因为红人临时改时间跟我们的上新节奏撞了，一场话术没对齐，转化只有 0.6%。现在斋月后的排期表已经排到月底，人手明显不够，每场直播前的脚本确认和货盘核对都要拖两天。试过提前两周锁档期、也试过用固定话术模板，还是卡在红人配合度和我们自己的审核节奏上。这种情况是该先砍红人数量保执行，还是先加人？",
-     "source": "白鲸出海",
-     "zh": "沙特 TikTok 直播红人合作排期总对不上，该压红人数量还是加人手？"
     }
    ]
   },
@@ -1977,6 +1977,38 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK",
+     "link": "https://www.gsmarena.com/deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683.php",
+     "pubDate": "Sun, 29 Nov 2026 16:03:02 +0100",
+     "summary": "Google’s Pixel foldables may not be the most sought after foldable phones in the market, but they’re a good buy when discounted. The latest Pixel 11 Pro Fold is a premium foldable that offers an IP68 rating and has good screens inside and out. It’s currently also available with a massive discount of",
+     "source": "GSMArena",
+     "zh": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK"
+    },
+    {
+     "title": "7 things you should do first when you buy a new MacBook Pro",
+     "link": "https://www.engadget.com/2326100/new-macbook-pro-first-things-to-do/",
+     "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
+     "summary": "Before you dive headfirst into using your shiny new MacBook Pro, there are a few settings and features you should look at and get familiar with.",
+     "source": "Engadget",
+     "zh": "7 things you should do first when you buy a new MacBook Pro"
+    },
+    {
+     "title": "What was your most memorable photo taken in 2026?",
+     "link": "https://www.dpreview.com/articles/what-was-your-most-memorable-photo-taken-in-2026/",
+     "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
+     "summary": "There are certain photos from others we remember for decades. Share one that inspired you this year, credit the photographer and tell us why it made an impression.",
+     "source": "DPReview",
+     "zh": "What was your most memorable photo taken in 2026?"
+    },
+    {
+     "title": "How to upgrade the graphics card in your PC",
+     "link": "https://www.engadget.com/2326095/how-to-upgrade-graphics-card-pc/",
+     "pubDate": "Sun, 29 Nov 2026 14:45:00 +0000",
+     "summary": "Assess your existing hardware to avoid potential bottlenecks.",
+     "source": "Engadget",
+     "zh": "How to upgrade the graphics card in your PC"
+    },
     {
      "title": "Roku’s first OLED TV is $400 off for Black Friday",
      "link": "https://www.androidauthority.com/roku-pro-series-oled-tv-deal-3740956/",
@@ -1992,6 +2024,14 @@ window.INDUSTRY_DATA = {
      "summary": "Update November 29, 2026 : Amazon has now updated its Cyber Monday sale with an even better deal on AirPods Max 2 – all five colors are now $150 off to match the lowest price ever. The AirPods Pro 3 deal at $100 off is still live. The massive main event Amazon Black Friday sale is now flying with so",
      "source": "9to5Mac",
      "zh": "These are the best AirPods deals for Black Friday"
+    },
+    {
+     "title": "Want to return your iPhone Duo? Here's what you should know",
+     "link": "https://www.engadget.com/2326087/iphone-duo-return-policy-what-to-know/",
+     "pubDate": "Sun, 29 Nov 2026 14:30:00 +0000",
+     "summary": "Thinking about returning your iPhone Duo? Where you bought it changes the rules, the timeline and what you might get back. Here's what to know.",
+     "source": "Engadget",
+     "zh": "Want to return your iPhone Duo? Here's what you should know"
     },
     {
      "title": "6 downsides of switching from Microsoft to Google",
@@ -2034,36 +2074,12 @@ window.INDUSTRY_DATA = {
      "zh": "Samsung’s 13.1-inch Galaxy Tab S10 FE Plus is $200 off until tomorrow"
     },
     {
-     "title": "What you should check if Gmail isn't working on your Android phone",
-     "link": "https://www.engadget.com/2326079/gmail-not-working-on-android-what-check/",
-     "pubDate": "Sun, 29 Nov 2026 13:30:00 +0000",
-     "summary": "Your inbox isn't ghosting you...probably.",
-     "source": "Engadget",
-     "zh": "What you should check if Gmail isn't working on your Android phone"
-    },
-    {
      "title": "Amazon’s Alexa Tablets are the biggest Android surprise of 2026, and the deals are phenomenal",
      "link": "https://9to5google.com/2026/11/29/amazon-alexa-tablet-black-friday-2026-deals/",
      "pubDate": "Sun, 29 Nov 2026 13:30:00 +0000",
      "summary": "Like most people, you probably wrote off Amazon’s Android-powered Fire Tablets years ago. Sure, they were as cheap as could be, but you really got what you paid for: poor hardware, sluggish software, and a total lack of Google apps, including the entire Play Store. This year, though, things are diff",
      "source": "9to5Google",
      "zh": "Amazon’s Alexa Tablets are the biggest Android surprise of 2026, and the deals are phenomenal"
-    },
-    {
-     "title": "9 ways to get Spotify Premium for free (or much cheaper)",
-     "link": "https://www.engadget.com/2324756/ways-get-spotify-premium-free-cheap/",
-     "pubDate": "Sun, 29 Nov 2026 13:15:00 +0000",
-     "summary": "Between free trials and special offers, you may have a route to get Spotify for less than asking price.",
-     "source": "Engadget",
-     "zh": "9 ways to get Spotify Premium for free (or much cheaper)"
-    },
-    {
-     "title": "How to free up space in your Microsoft OneDrive storage",
-     "link": "https://www.engadget.com/2326076/how-to-free-space-microsoft-onedrive-storage/",
-     "pubDate": "Sun, 29 Nov 2026 13:15:00 +0000",
-     "summary": "It's worth taking a look and making sure big files aren't cluttering up your OneDrive.",
-     "source": "Engadget",
-     "zh": "How to free up space in your Microsoft OneDrive storage"
     },
     {
      "title": "Save 35% on the 512GB SanDisk Extreme microSD card",
@@ -2178,14 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "Anker’s 10K MagGo 2 Pro with 25W MagSafe and kickstand is discounted for Black Friday"
     },
     {
-     "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
-     "link": "https://www.gsmarena.com/deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673.php",
-     "pubDate": "Sat, 28 Nov 2026 22:09:02 +0100",
-     "summary": "As part of our coverage of Amazon’s Black Friday week, we already looked at the Galaxy Z Fold8 Ultra and S26 Ultra and the Galaxy Z Fold8. Now we have to take another look at the two foldables since their discounts just increased. Originally, both Z Fold8 models (and the S26 Ultra) were $350 off. Sa",
-     "source": "GSMArena",
-     "zh": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra"
-    },
-    {
      "title": "Indie App Spotlight: ‘Misma’ is a gamified savings app that helps you reach your goals",
      "link": "https://9to5mac.com/2026/11/28/indie-app-spotlight-misma-is-a-gamified-savings-app-that-helps-you-reach-your-goals/",
      "pubDate": "Sat, 28 Nov 2026 20:30:00 +0000",
@@ -2208,14 +2216,6 @@ window.INDUSTRY_DATA = {
      "summary": "Beats 360, the long-awaited and customizable new Beats headphones from Apple, just received their first major discount since they released back in September. For Black Friday weekend, you can score a pair for just $249, a $100 discount from their $349 launch price. more…",
      "source": "9to5Mac",
      "zh": "Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend"
-    },
-    {
-     "title": "This $29 UGREEN 10,000mAh magnetic power bank is the biggest no-brainer deal today",
-     "link": "https://9to5google.com/2026/11/28/this-29-ugreen-10000mah-magnetic-power-bank-is-the-biggest-no-brainer-deal-today/",
-     "pubDate": "Sat, 28 Nov 2026 17:12:56 +0000",
-     "summary": "This power bank’s battery is twice the size of most phones, and it can even charge two devices at the same time for a lot less thanks to UGREEN’s Black Friday weekend sales. more…",
-     "source": "9to5Google",
-     "zh": "This $29 UGREEN 10,000mAh magnetic power bank is the biggest no-brainer deal today"
     }
    ]
   },
@@ -2226,28 +2226,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Trump-backed World Liberty blames Binance after crypto coin loses half its value",
+     "link": "https://seekingalpha.com/news/4677134-trump-backed-world-liberty-blames-binance-after-crypto-coin-loses-half-its-value?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 10:01:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump-backed World Liberty blames Binance after crypto coin loses half its value"
+    },
+    {
+     "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+     "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+     "pubDate": "Sun, 29 Nov 2026 15:00:00 GMT",
+     "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+     "source": "MarketWatch",
+     "zh": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
+    },
+    {
+     "title": "微软曾考虑收购Substack",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942528370.html",
+     "pubDate": "Sun, 29 Nov 2026 22:59:06 +0800",
+     "summary": "在过去一年中， 微软 与Substack进行了收购谈判，认为这家新闻通讯初创公司可能有助于推动其旗下领英（LinkedIn）平台的增长。但这些讨论最终无果而终，Substack转而选择进行新一轮融资。Substack及其主要竞争对手Beehiiv正面临发展的转折点：据报道，尽管这两家公司在2020年代初乘着 电子 邮件新闻通讯的热潮迅速崛起，但如今这些通讯的受关注度已大不如前，部分原因是 人工智能 改变了人们与收件箱的互动方式。Beehiiv未能实现第三季度的营收目标，同时其用户注册量下降了22%。此前有意收购Substack的还包括埃隆·马斯克，其旗下的 SpaceX 控制着原名为Twitt",
+     "source": "东方财富股票",
+     "zh": "微软曾考虑收购Substack"
+    },
+    {
+     "title": "当前是买入最佳时机！“AI股神”，重磅押注！",
+     "link": "http://stock.eastmoney.com/news/11230,202611293942528025.html",
+     "pubDate": "Sun, 29 Nov 2026 22:52:33 +0800",
+     "summary": "AI抛售行情，或许要变一变了。 近日，被誉为“AI股神”的利奥波德·阿申布伦纳致信投资者，反思其基金业绩的巨幅回撤，但同时坚持对AI产业的长期判断，称当前是基金成立以来“ 潜在回报最高的投资机会 ”。 据悉，阿申布伦纳管理的对冲基金Situational Awareness在今年上半年盈利高达 439% ，但在三季度猛烈回撤 65% ，截至9月底该基金年内仍盈利 88.5% 。 “AI股神”最新发声 据华尔街日报、金融时报等外媒报道，“AI股神”利奥波德·阿申布伦纳管理的对冲基金Situational Awareness今年三季度扣除费用后 亏损65% 。这只基金上半年曾因重仓AI基础设施 大",
+     "source": "东方财富股票",
+     "zh": "当前是买入最佳时机！“AI股神”，重磅押注！"
+    },
+    {
+     "title": "第十届中国金融科技学年会在深圳举行",
+     "link": "http://finance.eastmoney.com/news/1350,202611293942528643.html",
+     "pubDate": "Sun, 29 Nov 2026 22:48:00 +0800",
+     "summary": "11月29日，第十届中国金融科技学年会（2026）在深圳举行。会议由中国金融科技学年会理事会、中国人民大学、中央财经大学主办， 北京银行 股份有限公司深圳分行联合主办。 中国人民大学常务副校长朱信凯在致辞中表示，技术创新必须坚守金融服务实体经济本源，统筹发展和安全，这是金融科技行业面临的时代命题。中国人民大学始终服务国家战略需要，把金融科技作为交叉学科建设重要布局方向，依托深圳研究院持续深化校地合作和产学研协同创新，联合主办本届年会，正是立足深圳先行示范区、粤港澳大湾区，服务金融科技高质量发展的具体实践。学校将统筹推进金融科技基础理论、制度规则与应用场景研究，把学术、人才、智库优势转化为服务地",
+     "source": "东方财富股票",
+     "zh": "第十届中国金融科技学年会在深圳举行"
+    },
+    {
+     "title": "美国“黑色星期五”线上销售额突破130亿美元",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942527370.html",
+     "pubDate": "Sun, 29 Nov 2026 22:43:44 +0800",
+     "summary": "周五，美国消费者在各大网店豪掷131亿美元，创下 历史新高 ，而与此同时，实体店的购物热度正持续降温。这一数据超出了电商追踪机构Adobe Analytics的预期，同比增长11%。部分创纪录的销售额要归因于通货膨胀（物价上涨）。不过，Salesforce表示，“黑色星期五”的促销活动数量仍增长了5%。与此同时，行业研究公司Retail Next的数据显示，实体店客流量下降了2.9%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国“黑色星期五”线上销售额突破130亿美元"
+    },
+    {
+     "title": "厄尔尼诺影响全球多地粮食安全 非洲中美洲多地被列入饥饿热点清单",
+     "link": "http://finance.eastmoney.com/news/1352,202611293942524179.html",
+     "pubDate": "Sun, 29 Nov 2026 22:40:41 +0800",
+     "summary": "联合国粮农组织与世界粮食计划署27日联合发布最新一期《饥饿热点》报告：受厄尔尼诺现象影响，非洲和中美洲部分地区被列入饥饿热点清单。预计在2026年12月到2027年5月期间，这些地区的严重粮食不安全状况将显著恶化。 厄尔尼诺强度持续攀升。 受其影响，非洲南部高温干旱形势加剧，严重影响农作物种植。预计到2027年3月， 津巴布韦将有300万人、马拉维260万人、莫桑比克180万人 陷入严重粮食不安全状态。 在中美洲，预计今年10月到明年2月，危地马拉将有320万人面临粮食高度严重不足。而东非部分地区降雨增多则增加洪涝灾害风险。（央视财经） （文章来源：央视财经）",
+     "source": "东方财富股票",
+     "zh": "厄尔尼诺影响全球多地粮食安全 非洲中美洲多地被列入饥饿热点清单"
+    },
+    {
+     "title": "业绩增39%股价却较年内高点跌50%，万丰股份拟斥资2500万至5000万元回购股份",
+     "link": "http://finance.eastmoney.com/news/11215,202611293942527723.html",
+     "pubDate": "Sun, 29 Nov 2026 22:38:55 +0800",
+     "summary": "11月29日晚间， 万丰股份 （603172）公告，公司2026年11月28日董事会全票通过了《关于以集中竞价方式回购股份的预案》，同意公司拟以 2500万元（含）至5000万元（含） 的自有资金和自筹资金以集中竞价交易方式回购公司A股股票，回购价格为不超过人民币20.00元/股（含）。预计回购125万股至250万股，占总股本的0.94%~1.87%。 公告指出，本次回购由 万丰股份 实际控制人、董事长兼总经理俞杏英提议。回购股份将用于员工持股计划或 股权激励 ；用于维护公司价值及股东权益。 具体来看，在本次回购价格上限每股20.00元（含）条件下，用于员工持股计划或 股权激励 的资金在100",
+     "source": "东方财富股票",
+     "zh": "业绩增39%股价却较年内高点跌50%，万丰股份拟斥资2500万至5000万元回购股份"
+    },
+    {
      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
      "pubDate": "Sun, 29 Nov 2026 14:37:00 GMT",
      "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
      "source": "MarketWatch",
      "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
-    },
-    {
-     "title": "美国众议员麦考尔：特朗普对黄仁勋的干预构成安全风险",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942526470.html",
-     "pubDate": "Sun, 29 Nov 2026 22:36:43 +0800",
-     "summary": "美国众议员麦考尔：特朗普对黄仁勋的干预构成安全风险。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国众议员麦考尔：特朗普对黄仁勋的干预构成安全风险"
-    },
-    {
-     "title": "美国众议院麦考尔表示：不会接受恢复黄仁勋的CEO职务",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942526363.html",
-     "pubDate": "Sun, 29 Nov 2026 22:36:42 +0800",
-     "summary": "美国众议院麦考尔表示：不会接受恢复黄仁勋的CEO职务。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国众议院麦考尔表示：不会接受恢复黄仁勋的CEO职务"
     },
     {
      "title": "Global markets rise as AI stocks rebound",
@@ -2258,52 +2306,12 @@ window.INDUSTRY_DATA = {
      "zh": "Global markets rise as AI stocks rebound"
     },
     {
-     "title": "【中证十点半】GPU龙头，拟大手笔回购；镇洋发展12月4日起停牌",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942526198.html",
-     "pubDate": "Sun, 29 Nov 2026 22:32:42 +0800",
-     "summary": "（文章来源：中国证券报·中证金牛座）",
-     "source": "东方财富股票",
-     "zh": "【中证十点半】GPU龙头，拟大手笔回购；镇洋发展12月4日起停牌"
-    },
-    {
-     "title": "以媒：内塔尼亚胡与艾森科特就组建“民族团结政府”举行了“务实”的会谈，因“重大分歧”结束，未安排进一步谈判",
-     "link": "http://global.eastmoney.com/news/11798,202611293942526276.html",
-     "pubDate": "Sun, 29 Nov 2026 22:32:35 +0800",
-     "summary": "新华社耶路撒冷11月29日电 据以色列媒体29日报道，以看守政府总理内塔尼亚胡领导的利库德集团和加迪·艾森科特领导的正直党当天发表联合声明说，内塔尼亚胡与艾森科特就组建“民族团结政府”举行了“务实”的会谈。 以《国土报》称，会谈因“重大分歧”而结束。 联合声明说，双方会谈以安全简报开始，随后讨论了组建政府的可能性，双方“都在努力弥合彼此之间存在的巨大分歧”。 据以色列第12频道电视台报道，会谈持续约两个小时，双方仍存“巨大分歧”，并未安排进一步谈判。 报道称，艾森科特向内塔尼亚胡明确表示，他“忠于联盟中的伙伴”，欢迎利库德集团及其盟友在新政府组建后根据相关原则加入。 内塔尼亚胡28日晚发表声明",
-     "source": "东方财富股票",
-     "zh": "以媒：内塔尼亚胡与艾森科特就组建“民族团结政府”举行了“务实”的会谈，因“重大分歧”结束，未安排进一步谈判"
-    },
-    {
-     "title": "市场暖意骤增！这些深度破发的港股，能抄底吗？",
-     "link": "http://finance.eastmoney.com/news/11215,202611293942526031.html",
-     "pubDate": "Sun, 29 Nov 2026 22:31:25 +0800",
-     "summary": "港股市场将于12月迎来新一轮限售股解禁高峰。数据显示，12月，港股将迎来 近50家上市公司限售股份解禁 ，其中有17家公司为上半年登陆港股的 次新股 。 解禁潮带来的潜在影响，向来是市场关注的焦点。多位接受上海证券报记者采访的人士认为，解禁不等同于减持，常规情形下解禁对个股的冲击以结构性扰动为主，不会改变市场中期趋势。 近日，市场情绪回暖，11月27日收盘，恒生指数涨2.11%；恒生科技指数涨6.45%；恒生国企指数涨2.01%。在此背景下，这批 次新股 解禁能否带来错杀后的布局机会，值得关注。 17只 次新股 迎来基石解禁 2026年以来港股IPO活跃，硬科技公司扎堆上市。受市场流动性承压、",
-     "source": "东方财富股票",
-     "zh": "市场暖意骤增！这些深度破发的港股，能抄底吗？"
-    },
-    {
-     "title": "美国众议员吉姆·希姆斯：数周来一直试图让SpaceX回答乌克兰相关问题",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942525729.html",
-     "pubDate": "Sun, 29 Nov 2026 22:31:07 +0800",
-     "summary": "美国众议员吉姆·希姆斯：数周来一直试图让 SpaceX 回答乌克兰相关问题。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国众议员吉姆·希姆斯：数周来一直试图让SpaceX回答乌克兰相关问题"
-    },
-    {
      "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
      "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
      "pubDate": "Sun, 29 Nov 2026 14:28:45 GMT",
      "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
      "source": "CNBC",
      "zh": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports"
-    },
-    {
-     "title": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张",
-     "link": "http://www.eeo.com.cn/2026/1129/1107733.shtml",
-     "pubDate": "Sun, 29 Nov 2026 22:26:12 +0800",
-     "summary": "近日，多家媒体报道，番茄小说背后的影视主体番茄好故事（北京）影视有限公司（以下简称“番茄好故事”）11月份在海南、四川、浙江新设3家全资影视子公司。 公开信息显示，截至目前，番茄好故事旗下存续区域影视主体共6家，分布于江苏南京、湖北武汉、海南、上海、四川成都、浙江杭州，叠加北京总部，覆盖华北、长三角、华中、西南及海南自贸港，基本完成国内核心影视文创产业带布局。 值得一提的是，番茄好故事与...",
-     "source": "经济观察网",
-     "zh": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张"
     },
     {
      "title": "AI’s drug discovery boom faces new test: Proving its medicines work",
@@ -2386,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Europe needs to learn to choose greed over fear"
     },
     {
-     "title": "第八届粤港澳大湾区金融发展论坛举办",
-     "link": "http://www.eeo.com.cn/2026/1129/1107728.shtml",
-     "pubDate": "Sun, 29 Nov 2026 20:52:11 +0800",
-     "summary": "本报讯 （记者李冰）2026年11月28日，第八届粤港澳大湾区金融发展论坛在广东佛山举办。论坛围绕“开创‘十五五’粤港澳大湾区金融高质量发展新局面”主题，多位与会专家发表观点。 中国人民银行原副行长李东荣表示，要推动大湾区金融向更高质量发展。一是金融为民，持续夯实湾区民生金融服务体系。二是赋能科创企业，不断构建适配湾区特征的科技金融支撑体系。三是以数字技术为支撑，提升跨境要素（如资金、信用、商贸等...",
-     "source": "经济观察网",
-     "zh": "第八届粤港澳大湾区金融发展论坛举办"
-    },
-    {
      "title": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连",
      "link": "https://wallstreetcn.com/articles/3786940",
      "pubDate": "Sun, 29 Nov 2026 20:38:21 +0800",
@@ -2408,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
      "source": "MarketWatch",
      "zh": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images"
-    },
-    {
-     "title": "Coinbase says AI poses no immediate threat to crypto security",
-     "link": "https://seekingalpha.com/news/4677132-coinbase-says-ai-poses-no-immediate-threat-to-crypto-security?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 07:34:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Coinbase says AI poses no immediate threat to crypto security"
     },
     {
      "title": "明日起 两融账户融资空间多出25% 投资者该如何用好“稳市组合拳”？",
@@ -2464,6 +2456,14 @@ window.INDUSTRY_DATA = {
      "summary": "沪深两市多家上市公司11月29日晚间发布公司公告，以下为重要公告汇总。 【品大事】 光弘科技 ：正积极评估在区内新设生产场地的可行性 有投资者在互动平台向 光弘科技 (300735)提问：据了解， 光弘科技 拟在广东惠州新添一个生产基地，未来可专门用于算力相关产品的生产，公司是否正在筹备这一事项，未来算力业务的增量是否巨大？对此，光弘科技11月29日回复，随着算力时代硬件需求的不断提升，尤其是国产算力产业链的发展，公司正大力推动算力相关业务的产能建设。公司已在惠州大亚湾和深圳坪山为相关业务预留了较大的空间，但可以预见，随着客户产品品类和订单量的增加，未来两到三年内，公司仍需更大的场地方可满足客",
      "source": "东方财富资讯",
      "zh": "11月29日晚间沪深上市公司重大事项公告最新快递"
+    },
+    {
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sun, 29 Nov 2026 19:16:19 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "2027见闻历，财经人的桌面必备“神历”"
     }
    ]
   },

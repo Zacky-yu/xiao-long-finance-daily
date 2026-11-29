@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 23:32:05",
+ "generated_at": "2026/11/29 23:51:54",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+     "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+     "pubDate": "Sun, 29 Nov 2026 15:36:00 +0000",
+     "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+     "source": "TechCrunch AI",
+     "zh": "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+    },
     {
      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
      "link": "https://www.qbitai.com/2026/11/513767.html",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "只要在已有基模上「长新能力」，都可以用这套通解。",
      "source": "机器之心",
      "zh": "NeurIPS 2026｜基模告别重训！港科大、混元开源Rosetta：终结基模「学新忘旧」"
-    },
-    {
-     "title": "具身智能新一局，这家公司「出手」了",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=1&sn=ef2ebbb2d6ecb322cf51296ebcd3d0c4",
-     "pubDate": "Fri, 27 Nov 2026 17:00:00 +0800",
-     "summary": "一目科技战略升级：基于触觉感知，构建机器人灵巧操作生态",
-     "source": "机器之心",
-     "zh": "具身智能新一局，这家公司「出手」了"
     }
    ]
   },
@@ -338,22 +338,6 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
-     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
-     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
-     "source": "Electronics Weekly",
-     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
-    },
-    {
-     "title": "Struggling Celerons",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
-     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Struggling Celerons"
-    },
-    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -376,38 +360,6 @@ window.INDUSTRY_DATA = {
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
-    },
-    {
-     "title": "Kontron KBox industrial computer platform targets robotics and AI",
-     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
-     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
-    },
-    {
-     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
-     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
-     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
-     "source": "Electronics Weekly",
-     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
-    },
-    {
-     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
-     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
-    },
-    {
-     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
-     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
-     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -496,6 +448,46 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
+    },
+    {
+     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
+     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
+     "source": "Semiconductor Today",
+     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
+    },
+    {
+     "title": "Why AI Struggles To Reuse Chip Designs",
+     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
+     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Why AI Struggles To Reuse Chip Designs"
+    },
+    {
+     "title": "AI Vs. High-Level Synthesis",
+     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
+     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Vs. High-Level Synthesis"
+    },
+    {
+     "title": "AI Can Read The Code, But Can It Understand The Chip?",
+     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
+     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
+    },
+    {
+     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
+     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
+     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
+     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -505,6 +497,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "OpenAI files patent application for earbuds that could enable silent communication with AI",
+     "link": "https://roboticsandautomationnews.com/2026/11/29/openai-files-patent-application-for-earbuds-that-could-enable-silent-communication-with-ai/107837/",
+     "pubDate": "Sun, 29 Nov 2026 15:47:02 +0000",
+     "summary": "OpenAI has filed a patent application for an ear-worn device that could enable users to communicate with artificial intelligence systems without typing or speaking aloud. The technology is designed to detect small physical movements inside the ear canal as a person silently forms words, converting t",
+     "source": "Robotics & Automation",
+     "zh": "OpenAI files patent application for earbuds that could enable silent communication with AI"
+    },
     {
      "title": "The ‘Iron’ age: XPeng prepares for mass production of its humanoid robot",
      "link": "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/",
@@ -544,14 +544,6 @@ window.INDUSTRY_DATA = {
      "summary": "Most small shops I walk into have a robot arm, a CNC cell, or a sensor array doing real work, and a bookkeeper in the back office still retyping job numbers into a paper invoice at 6 p.m. Two halves of the same business that never speak to each other. That gap costs you more […]",
      "source": "Robotics & Automation",
      "zh": "Why Automated Billing Belongs on the Factory Floor, Not Just in the Front Office"
-    },
-    {
-     "title": "Keeping digital signage reliable in automated manufacturing environments",
-     "link": "https://roboticsandautomationnews.com/2026/11/27/keeping-digital-signage-reliable-in-automated-manufacturing-environments/107813/",
-     "pubDate": "Fri, 27 Nov 2026 14:41:21 +0000",
-     "summary": "A robotic packing line can continue operating even if a separate digital display showing its output stops updating. The machinery remains productive, but supervisors may lose access to the information they use to coordinate packing, pallet collection and dispatch. That makes the computer behind the ",
-     "source": "Robotics & Automation",
-     "zh": "Keeping digital signage reliable in automated manufacturing environments"
     },
     {
      "title": "GXO doubling down on robotics in 2027",
@@ -1738,6 +1730,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "A Clear Case of Treason",
+     "link": "https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink",
+     "pubDate": "Sun, 29 Nov 2026 15:23:22 +0000",
+     "summary": "Article URL: https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink Comments URL: https://news.ycombinator.com/item?id=50688802 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "A Clear Case of Treason"
+    },
+    {
+     "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
+     "link": "https://www.ithome.com/1/034/244.htm",
+     "pubDate": "Sun, 29 Nov 2026 15:16:01 GMT",
+     "summary": "IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示， 他们对这款游戏的开发进展感到满意 。 IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。” 本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。 陶德补充道：“我们很早以前就已经确定，游戏的背景设定在落锤省，也确定了游戏的整体方向、主题和故事。我们始终从世",
+     "source": "IT之家",
+     "zh": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实"
+    },
+    {
      "title": "The best gadgets to gift the readers in your life this holiday season",
      "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
      "pubDate": "Sun, 29 Nov 2026 15:04:15 +0000",
@@ -1829,23 +1837,15 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: A free online PDF editor that runs in the browser",
      "link": "https://pdfbop.com/",
      "pubDate": "Sun, 29 Nov 2026 14:06:26 +0000",
-     "summary": "Article URL: https://pdfbop.com/ Comments URL: https://news.ycombinator.com/item?id=50688015 Points: 12 # Comments: 4",
+     "summary": "Article URL: https://pdfbop.com/ Comments URL: https://news.ycombinator.com/item?id=50688015 Points: 15 # Comments: 6",
      "source": "Hacker News",
      "zh": "Show HN: A free online PDF editor that runs in the browser"
-    },
-    {
-     "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
-     "link": "https://www.ithome.com/1/034/230.htm",
-     "pubDate": "Sun, 29 Nov 2026 14:06:02 GMT",
-     "summary": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列 ：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18 ：无背屏无防窥的小米 18 Pro 华为 nova 17 系列 ：麒麟 8 系 + 200MP 超大底影像 荣耀 X90 Pro Max ：90W + 13300mAh 额定，电池容量再创新高 星芒 OSTA O1 ：7 英寸 1.5K 四微曲，麒麟 9020 系 OPPO A7 Ultra ：12000mAh 级别大电池 一加 Turbo 7",
-     "source": "IT之家",
-     "zh": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等"
     },
     {
      "title": "Google account banned due to Gemini usage",
      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
      "pubDate": "Sun, 29 Nov 2026 14:01:07 +0000",
-     "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 197 # Comments: 124",
+     "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 234 # Comments: 141",
      "source": "Hacker News",
      "zh": "Google account banned due to Gemini usage"
     },
@@ -1861,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
      "link": "https://pequalnp.com/pnp",
      "pubDate": "Sun, 29 Nov 2026 13:43:04 +0000",
-     "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 59 # Comments: 52",
+     "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 62 # Comments: 55",
      "source": "Hacker News",
      "zh": "Crowdsourcing AI Agents to Solve P Equals NP"
     },
@@ -1893,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Your family should have a shared two-factor authentication code",
      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
      "pubDate": "Sun, 29 Nov 2026 13:02:00 +0000",
-     "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 33 # Comments: 10",
+     "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 55 # Comments: 14",
      "source": "Hacker News",
      "zh": "Your family should have a shared two-factor authentication code"
     },
@@ -1917,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Borland's DOS compilers, rebuilt from their own binaries",
      "link": "https://github.com/abedegno/borland-reborn",
      "pubDate": "Sun, 29 Nov 2026 12:51:39 +0000",
-     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 62 # Comments: 15",
+     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 74 # Comments: 18",
      "source": "Hacker News",
      "zh": "Borland's DOS compilers, rebuilt from their own binaries"
     },
@@ -1952,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 ",
      "source": "Solidot",
      "zh": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持"
-    },
-    {
-     "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-     "link": "https://danilafe.com/blog/verifiable_language/",
-     "pubDate": "Sun, 29 Nov 2026 11:37:24 +0000",
-     "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 30 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "So You Want to Build a Mainstream Formally Verifiable Language"
     },
     {
      "title": "南非独立站投放CPA涨到180兰特，物流时效拖累转化该怎么取舍？",
@@ -2234,20 +2226,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "欧佩克+将产能审查延长至2027年",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942530370.html",
-     "pubDate": "Sun, 29 Nov 2026 23:19:09 +0800",
-     "summary": "欧佩克+将产能审查延长至2027年。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "欧佩克+将产能审查延长至2027年"
+     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+     "pubDate": "Sun, 29 Nov 2026 15:45:00 GMT",
+     "summary": "“Retirement is a financial status, not an age.”",
+     "source": "MarketWatch",
+     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
     },
     {
-     "title": "002445，筹划重大资产重组",
-     "link": "http://finance.eastmoney.com/news/11134,202611293942530513.html",
-     "pubDate": "Sun, 29 Nov 2026 23:18:48 +0800",
-     "summary": "今日看点 ▼聚焦一： 中南文化 （002445）：筹划重大资产重组 中南文化 公告，2026年11月27日，公司及全资子公司中南投资与 大众公用 、大众燃投、林克文、林磊渊、赵文碧及其他各方签署《收购框架协议》， 中南文化 拟以支付现金的方式购买上海儒驭100%股权、上海慧冉100%股权；中南投资拟以支付现金的方式收购林磊渊、赵文碧合计所持江阴升宏达2%出资份额并成为江阴升宏达的普通合伙人暨执行事务合伙人。本次交易完成后，公司及全资子公司中南投资通过控制上海儒驭、上海慧冉、江阴升宏达实现控制江阴天力燃气有限公司（以下简称“江阴天力”） 52.5%股权 暨取得江阴天力控股权。 本次收购完成后，江",
+     "title": "波斯湾沙特原油装船作业在短暂停滞后回升",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942532196.html",
+     "pubDate": "Sun, 29 Nov 2026 23:43:41 +0800",
+     "summary": "卫星影像显示，三艘油轮出现在沙特波斯湾核心原油出口设施开展装油作业，标志着原油装运活动有望从近三个月最清淡的一周中回暖。这批船舶是周末在延迟更新的卫星影像中捕捉到的拉斯坦努拉港区画面。在此之前，欧盟哨兵一号、哨兵二号卫星自周一以来的7组影像显示，五天周期内仅有两艘超大型原油轮停靠。每艘超大型原油轮可装载约200万桶原油。五天滚动统计下，这是自9月1日结束的统计周期以来的最低值；而11月22日之前的周期内，港区至少有8艘不同油轮停靠。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "002445，筹划重大资产重组"
+     "zh": "波斯湾沙特原油装船作业在短暂停滞后回升"
+    },
+    {
+     "title": "也门政府军：过去数小时内，对胡塞武装据点实施了723次打击",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942532071.html",
+     "pubDate": "Sun, 29 Nov 2026 23:43:40 +0800",
+     "summary": "也门政府军：过去数小时内，对胡塞武装据点实施了723次打击。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "也门政府军：过去数小时内，对胡塞武装据点实施了723次打击"
+    },
+    {
+     "title": "俄罗斯副总理诺瓦克表示，欧佩克+最大产能将在6月获批",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942531943.html",
+     "pubDate": "Sun, 29 Nov 2026 23:43:39 +0800",
+     "summary": "俄罗斯副总理诺瓦克表示，欧佩克+最大产能将在6月获批。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "俄罗斯副总理诺瓦克表示，欧佩克+最大产能将在6月获批"
+    },
+    {
+     "title": "沙特阿拉伯10月份净外国资产为1.592万亿沙特里亚尔（约合28200亿元人民币）",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942531560.html",
+     "pubDate": "Sun, 29 Nov 2026 23:38:22 +0800",
+     "summary": "沙特阿拉伯10月份净外国资产为1.592万亿沙特里亚尔（约合28200亿元人民币）。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "沙特阿拉伯10月份净外国资产为1.592万亿沙特里亚尔（约合28200亿元人民币）"
+    },
+    {
+     "title": "California’s incoming insurance chief proposes public wildfire coverage",
+     "link": "https://seekingalpha.com/news/4677135-california-s-incoming-insurance-chief-proposes-public-wildfire-coverage?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 29 Nov 2026 10:34:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "California’s incoming insurance chief proposes public wildfire coverage"
+    },
+    {
+     "title": "世界首富摧残最贫困儿童？马斯克怒怼《纽约时报》",
+     "link": "http://finance.eastmoney.com/news/1354,202611293942531113.html",
+     "pubDate": "Sun, 29 Nov 2026 23:32:00 +0800",
+     "summary": "美国企业家马斯克于美东时间11月28日早至29日凌晨在社交媒体滚动转发10余条帖文，猛批已被关闭的美国国际开发署为 “骗局” ，指称该机构“应对其政权更迭行动造成的大量死亡负责，尤其是在乌克兰”。 马斯克此举被视为是对美国《 纽约时报 》28日一篇评论文章的回应。该文章批评马斯克主导的美国国际开发署裁撤行动是“一场灾难”，导致美国对外援助项目中断，是 “世界首富对世界最贫困儿童的摧残” 。 《 纽约时报 》社论版长期支持民主党候选人，气候、医保、劳工、民权等议题偏好与蓝色阵营高度重合。其读者群高学历高收入，自由派占多数。 而即将于明年初接管国会两院的民主党众议员正谋划对马斯克展开多项调查，重点",
+     "source": "东方财富股票",
+     "zh": "世界首富摧残最贫困儿童？马斯克怒怼《纽约时报》"
+    },
+    {
+     "title": "刚果（金）本轮埃博拉疫情死亡病例超6000例",
+     "link": "http://finance.eastmoney.com/news/1351,202611293942530941.html",
+     "pubDate": "Sun, 29 Nov 2026 23:26:38 +0800",
+     "summary": "刚果（金）卫生部门当地时间11月29日公布的最新数据显示，该国本轮埃博拉疫情已累计报告确诊病例12254例，其中6025人死亡，疫情已蔓延至8个省份。 数据显示，本轮疫情病死率仍接近49%。由于资金短缺、当地安全局势恶化等，疫情防控面临多重挑战。部分患者因就医较晚或未能及时接受治疗而死亡，超过六成死亡病例发生在医疗机构之外，增加了社区传播风险。 刚果（金）5月15日宣布暴发埃博拉疫情。本轮埃博拉疫情由本迪布焦型埃博拉病毒引发，尚无针对该型病毒的获批 疫苗 或特异性疗法。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "刚果（金）本轮埃博拉疫情死亡病例超6000例"
     },
     {
      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
@@ -2256,38 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
      "source": "MarketWatch",
      "zh": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
-    },
-    {
-     "title": "日媒民调：高市内阁不支持率创新高",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942529892.html",
-     "pubDate": "Sun, 29 Nov 2026 23:10:51 +0800",
-     "summary": "日本《每日新闻》29日公布的最新民调结果显示，高市早苗内阁支持率降至41%，追平该报自高市内阁成立以来历次调查的最低纪录；不支持率升至45%，创下新高。 此次调查于28日至29日进行。结果显示，高市内阁支持率较上月调查下降4个百分点，不支持率较上次调查上升4个百分点，超过支持率。 近期，日本文部科学大臣关芳弘因邀请政府部门工作人员出席政治筹款活动等问题持续受到质疑，多个在野党要求关芳弘辞职，并向参议院共同提交针对他的问责决议案。首相高市早苗等自民党高层始终对其留任持支持立场，该问责决议案最终也于27日在参议院被否决。 此次调查中，63%的受访者认为关芳弘“应该辞职”，只有15%的受访者认为其“",
-     "source": "东方财富股票",
-     "zh": "日媒民调：高市内阁不支持率创新高"
-    },
-    {
-     "title": "也门政府军：以炮击和无人机袭击了马里卜省各战线上的胡塞武装集结地",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942529281.html",
-     "pubDate": "Sun, 29 Nov 2026 23:06:55 +0800",
-     "summary": "也门政府军：以炮击和 无人机 袭击了马里卜省各战线上的胡塞武装集结地。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "也门政府军：以炮击和无人机袭击了马里卜省各战线上的胡塞武装集结地"
-    },
-    {
-     "title": "以色列正直党领导人艾森科特与贝内特结束会晤，表示双方团队继续谈判以敲定联合协议",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942529144.html",
-     "pubDate": "Sun, 29 Nov 2026 23:06:54 +0800",
-     "summary": "以色列正直党领导人艾森科特与贝内特结束会晤，表示双方团队继续谈判以敲定联合协议。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "以色列正直党领导人艾森科特与贝内特结束会晤，表示双方团队继续谈判以敲定联合协议"
-    },
-    {
-     "title": "也门胡塞武装：对沙特目标实施了五次军事行动",
-     "link": "http://finance.eastmoney.com/news/1351,202611293942529043.html",
-     "pubDate": "Sun, 29 Nov 2026 23:06:53 +0800",
-     "summary": "也门胡塞武装：对沙特目标实施了五次军事行动。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装：对沙特目标实施了五次军事行动"
     },
     {
      "title": "Trump-backed World Liberty blames Binance after crypto coin loses half its value",
@@ -2394,14 +2402,6 @@ window.INDUSTRY_DATA = {
      "zh": "美联储加息大消息！重大节点即将来袭！"
     },
     {
-     "title": "Air Force cloud breach is said to disrupt systems, raise contractor risks",
-     "link": "https://seekingalpha.com/news/4677125-air-force-cloud-breach-is-said-to-disrupt-systems-raise-contractor-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 08:01:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Air Force cloud breach is said to disrupt systems, raise contractor risks"
-    },
-    {
      "title": "Netflix&apos;s gaming strategy is maturing. Will it pay off?",
      "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
      "pubDate": "Sun, 29 Nov 2026 13:00:01 GMT",
@@ -2432,14 +2432,6 @@ window.INDUSTRY_DATA = {
      "summary": "德国软件巨头SAP证实遭遇网络安全事件，黑客利用窃取的员工凭证入侵其GitHub开发环境，复制并篡改源代码。SAP在其企业资料中称，全球最大的100家企业中有99家运行其软件，此次事件波及范围之广引发高度关注。 SAP在上周五（11月27日）发给BleepingComputer的声明中表示， “根据我们迄今为止的调查，我们未发现客户业务数据遭到未经授权访问的证据” ，并称公司已检测到可疑活动，并采取紧急措施保护客户。但SAP发言人拒绝透露哪些系统受到波及，也未说明从其GitHub代码库拉取代码的客户是否需要采取任何行动。 据德国《明镜》周刊（Der Spiegel）援引内部备忘录及公司内部人士",
      "source": "华尔街见闻",
      "zh": "SAP确认遭网络攻击：黑客入侵GitHub并复制、修改源代码，全球百强企业中的99家或受牵连"
-    },
-    {
-     "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
-     "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 12:36:00 GMT",
-     "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
-     "source": "MarketWatch",
-     "zh": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images"
     },
     {
      "title": "明日起 两融账户融资空间多出25% 投资者该如何用好“稳市组合拳”？",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/29 15:31:50",
+ "generated_at": "2026/11/29 15:51:45",
  "recent_days": 7,
  "industries": [
   {
@@ -330,14 +330,6 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
-     "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
-     "link": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
-     "pubDate": "Fri, 27 Nov 2026 15:54:59 GMT",
-     "summary": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
-     "source": "SemiAnalysis",
-     "zh": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive"
-    },
-    {
      "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
      "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
      "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
@@ -466,14 +458,6 @@ window.INDUSTRY_DATA = {
      "zh": "A Defect Is Not Yet a Scrap Decision"
     },
     {
-     "title": "Evaluating Recent Model Releases on GDPx",
-     "link": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
-     "pubDate": "Thu, 26 Nov 2026 00:05:35 GMT",
-     "summary": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
-     "source": "SemiAnalysis",
-     "zh": "Evaluating Recent Model Releases on GDPx"
-    },
-    {
      "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
      "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
      "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
@@ -496,6 +480,22 @@ window.INDUSTRY_DATA = {
      "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The post Chip Industry T",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
+    },
+    {
+     "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
+     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, is expanding its GaN laser product roadmap into surface-emitting lasers, adding a potential new product platform that complements its established edge-emitting laser bu",
+     "source": "Semiconductor Today",
+     "zh": "BluGlass expands GaN laser product roadmap to surface-emitting lasers"
+    },
+    {
+     "title": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aoi-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 13:27:04 GMT",
+     "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
+     "source": "Semiconductor Today",
+     "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
     }
    ]
   },
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
     },
     {
+     "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
+     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo… The post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission"
+    },
+    {
      "title": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
      "link": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
      "pubDate": "Sat, 28 Nov 2026 20:00:00 +0000",
@@ -1394,6 +1402,14 @@ window.INDUSTRY_DATA = {
      "zh": "Artemis III Astronaut Andre Douglas Visits VAB"
     },
     {
+     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
+     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
+    },
+    {
      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
      "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
      "pubDate": "Fri, 27 Nov 2026 14:22:00 +0000",
@@ -1424,6 +1440,14 @@ window.INDUSTRY_DATA = {
      "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
      "source": "NASA",
      "zh": "Shivelyuch Socked In"
+    },
+    {
+     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
+     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
+     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
+     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
     },
     {
      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
@@ -1458,6 +1482,30 @@ window.INDUSTRY_DATA = {
      "zh": "Cerberus to Acquire Airbus US Space & Defense"
     },
     {
+     "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
+     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
+     "pubDate": "Wed, 25 Nov 2026 01:06:02 +0000",
+     "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions"
+    },
+    {
+     "title": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch",
+     "link": "https://www.nasaspaceflight.com/2026/11/bepicolombo-moi/",
+     "pubDate": "Tue, 24 Nov 2026 20:38:54 +0000",
+     "summary": "At 18:24 UTC on Saturday, Nov. 21, the European Space Agency (ESA) and the Japanese… The post BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch"
+    },
+    {
+     "title": "Tiangong Space Station welcomes first international visitor",
+     "link": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
+     "pubDate": "Tue, 24 Nov 2026 16:26:52 +0000",
+     "summary": "China has launched the Shenzhou-24 crewed spacecraft to the Tiangong (“heavenly palace”) space station. The… The post Tiangong Space Station welcomes first international visitor appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Tiangong Space Station welcomes first international visitor"
+    },
+    {
      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
      "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
      "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
@@ -1480,30 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "The report’s top recommendation to Congress is to designate space-based systems as the 17th critical infrastructure sector. The post Report Urges Congress to Designate Space as Critical Infrastructure appeared first on Payload .",
      "source": "Payload",
      "zh": "Report Urges Congress to Designate Space as Critical Infrastructure"
-    },
-    {
-     "title": "SpaceX launches classified payload for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
-     "pubDate": "Mon, 23 Nov 2026 22:21:32 +0000",
-     "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches classified payload for the U.S. Space Force"
-    },
-    {
-     "title": "Arianespace launches 36 Amazon Leo sats amid rocket crunch",
-     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
-     "pubDate": "Mon, 23 Nov 2026 22:14:49 +0000",
-     "summary": "The Leo Europe 4 mission is the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana happened at 8:14 a.m. Kourou Time (6:14 a.m. EST / 1114 UTC) at the end of the launch window.",
-     "source": "Spaceflight Now",
-     "zh": "Arianespace launches 36 Amazon Leo sats amid rocket crunch"
-    },
-    {
-     "title": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027",
-     "link": "https://payloadspace.com/exclusive-verde-technologies-will-test-perovskite-solar-cells-on-the-iss-in-2027/",
-     "pubDate": "Mon, 23 Nov 2026 14:00:00 +0000",
-     "summary": "Solar cell manufacturer Verde Technologies signed a contract to send its lightweight, ultra-thin perovskite solar cells to the ISS. The post Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027 appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027"
     }
    ]
   },
@@ -1714,6 +1738,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "沙特 TikTok 直播红人合作排期总对不上，该压红人数量还是加人手？",
+     "link": "https://www.baijing.cn/question/639050",
+     "pubDate": "Sun, 29 Nov 2026 07:44:32 +0000",
+     "summary": "我们做中东饰品，沙特 TikTok 直播刚起量，3 个人盯红人对接和直播排期。上个月谈了 11 个本地红人，实际开播只成了 4 场，两场因为红人临时改时间跟我们的上新节奏撞了，一场话术没对齐，转化只有 0.6%。现在斋月后的排期表已经排到月底，人手明显不够，每场直播前的脚本确认和货盘核对都要拖两天。试过提前两周锁档期、也试过用固定话术模板，还是卡在红人配合度和我们自己的审核节奏上。这种情况是该先砍红人数量保执行，还是先加人？",
+     "source": "白鲸出海",
+     "zh": "沙特 TikTok 直播红人合作排期总对不上，该压红人数量还是加人手？"
+    },
+    {
+     "title": "BBA：慌啥子，慢慢来",
+     "link": "https://www.huxiu.com/article/4909292.html?f=rss",
+     "pubDate": "Sun, 29 Nov 2026 15:43:01 +0800",
+     "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白 BBA在中国已经丢掉了不少销量，但这轮产品换代带来的变化还得经过市场检验。按各家披露的口径，今年前三季度，宝马品牌在中国的交付量同比下降21.2%，奔驰乘用车在中国的销量下降29%，奥迪品牌（包括字母AUDI）在中国（含香港）的交付量下降24.5%。这些数据出炉时，宝马新世代的两款国产车型都还没有开始交付，奔驰和奥迪的产品更新也还没有结束。现在要看的是这些新车型陆续进入市场以后，能不能跟新的对手竞争。 今年前9个月，乘联分会统计的国内狭义乘用车零售量同比少了21.7%。市场下行的同时，参与较高价位竞争的品牌也变多了。根据汽车之家研究院以开票价统",
+     "source": "虎嗅",
+     "zh": "BBA：慌啥子，慢慢来"
+    },
+    {
      "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
      "link": "https://www.ithome.com/1/034/132.htm",
      "pubDate": "Sun, 29 Nov 2026 07:23:45 GMT",
@@ -1810,6 +1850,14 @@ window.INDUSTRY_DATA = {
      "zh": "At Russia&apos;s AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people&apos;s lives\", but labor shortages and war undercut Russia&apos;s AI aims (Ivan Nechepurenko/New York Times)"
     },
     {
+     "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+     "link": "https://arxiv.org/abs/2609.37693",
+     "pubDate": "Sun, 29 Nov 2026 06:58:25 +0000",
+     "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 7 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have"
+    },
+    {
      "title": "当车企疯狂造大车，零跑却在小车上寻找增量",
      "link": "https://www.tmtpost.com/8221679.html",
      "pubDate": "Sun, 29 Nov 2026 14:54:40 +0800",
@@ -1832,14 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 经济观察报 ，作者：陈植 面对强势美元，人民币升值正让外贸企业重新算一笔账——将外币收入投入境外理财，还是及时结汇避免汇兑损失？ 11月24日，谢勇前往银行，递交了400万美元出口货款结汇的相关材料。 作为江浙地区一家智能终端产品出口企业的财务总监，谢勇长期负责企业的外贸资金结汇操作。 他说，这项决定是企业CEO（首席执行官）在11月23日临时做出的。原先，这笔钱打算留在境外，投资美元理财产品，但CEO发现人民币汇率升值所带来的结汇缩水金额，明显超过境外理财的利息收入。 马晖是一家股份制银行华东分行的对公部门业务主管，负责逾百家大中型外贸企业客户的跨境金融服务。他告诉经济",
      "source": "虎嗅",
      "zh": "境外理财不香了，外贸商忙结汇"
-    },
-    {
-     "title": "汽车出海撞上“专利墙”：比亚迪被告外观侵权，Ti7在欧盟27国遭临时禁售",
-     "link": "https://www.huxiu.com/article/4909285.html?f=rss",
-     "pubDate": "Sun, 29 Nov 2026 14:51:08 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：周菊 对所有中国车企来说，这不失为一次警醒：原创设计很重要，但在海外市场，让原创设计可举证、可确权，更为重要。 中国车企出海进程再次遇到法律关卡。11月20日，荷兰海牙地区法院发布临时禁令，禁止比亚迪Ti7（方程豹钛7海外版）在欧盟27国进口、生产、销售和交付，并规定在案件了结前禁止其在匈牙利新工厂生产。法院初步认定，Ti7的多项外观特征组合落入捷豹路虎（JLR）为现款卫士注册的欧盟外观设计保护范围。 “比亚迪对该判决持有强烈异议，并将依法提起上诉。Ti7车型系比亚迪自主独立设计成果，未侵犯捷豹路虎的任何权利。比亚迪将通过相关法律途径，坚决维护自身合法",
-     "source": "虎嗅",
-     "zh": "汽车出海撞上“专利墙”：比亚迪被告外观侵权，Ti7在欧盟27国遭临时禁售"
     },
     {
      "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
@@ -1901,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
      "pubDate": "Sun, 29 Nov 2026 05:43:28 +0000",
-     "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 25 # Comments: 5",
+     "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 29 # Comments: 5",
      "source": "Hacker News",
      "zh": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]"
     },
@@ -1936,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "钱到底流向了哪里，押在了什么人身上，押在了什么事上，而它们终将面对怎样的退出环境。",
      "source": "钛媒体",
      "zh": "2026中美创投：狂热与冷酷"
-    },
-    {
-     "title": "越南短剧上线两周完播率跌到18%，本地化素材到底该怎么改？",
-     "link": "https://www.baijing.cn/question/639044",
-     "pubDate": "Sun, 29 Nov 2026 05:11:16 +0000",
-     "summary": "我们做竖屏短剧出海，越南是我们进东南亚的第一站，团队8个人，内容加投放各一半。上线前两周买量跑得还行，第三周开始完播率从35%掉到18%，付费转化也跟着腰斩。复盘发现越南用户对霸总复仇这类开场接受度明显低于印尼，评论区有人说“太吵”“看不懂人物关系”。我们试过把字幕从机器翻译换成越南本地兼职校对，也调整了前3秒的冲突镜头，但数据没回来。卡在不知道是题材本身不吃，还是配音、节奏、封面素材的本地化没做到位。想直接问：判断越南短剧素材能不能跑，你们一般看哪几个前置指标？",
-     "source": "白鲸出海",
-     "zh": "越南短剧上线两周完播率跌到18%，本地化素材到底该怎么改？"
-    },
-    {
-     "title": "An Update from Lapham's Quarterly",
-     "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
-     "pubDate": "Sun, 29 Nov 2026 05:08:56 +0000",
-     "summary": "Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next Comments URL: https://news.ycombinator.com/item?id=50685172 Points: 26 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "An Update from Lapham's Quarterly"
     }
    ]
   },
@@ -2210,6 +2234,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "【调研快报】斯菱智驱接待富国基金等4家机构调研",
+     "link": "http://stock.eastmoney.com/news/11064,202611293942468412.html",
+     "pubDate": "Sun, 29 Nov 2026 15:43:14 +0800",
+     "summary": "斯菱智驱 11月28日公告称， 11月24日至11月26日 接待富国基金 等4家机构 调研。 接待人员包括董事长 姜岭,董事会秘书 安娜,证券事务代表 蔡航丽。 公司就以下问题进行了回复： 风险提示 : 本次调研涉及公司未来发展展望、销售目标等均不构成本公司的实质承诺,投资者及相关人士等均应对此保持足够的风险认识。 1、贵公司收购银球科技对于公司主业发展有哪些加成? 答:公司主要从事 汽车 轴承的研发、制造和销售,主要产品应用于制动系统、动力系统和传动系统,包括轮毂轴承单元... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此",
+     "source": "东方财富股票",
+     "zh": "【调研快报】斯菱智驱接待富国基金等4家机构调研"
+    },
+    {
+     "title": "国联民生：国常会释放重磅稳市信号 两轮产业主线超跌反弹的历史经验",
+     "link": "http://finance.eastmoney.com/news/1370,202611293942468542.html",
+     "pubDate": "Sun, 29 Nov 2026 15:40:45 +0800",
+     "summary": "一、两轮产业主线超跌反弹的历史经验：时间、空间、反弹结构 国常会释放重磅稳市信号，市场随之开启反弹。本次反弹最核心的特征，即前期产业主线深度调整后，由流动性预期修复、风险偏好改善驱动的“超跌反弹”行情。 我们复盘了2015年末“互联网+”、2022年年中 新能源 两轮产业主线修复行情。彼时行情反弹的 驱动力 也并非源于新增产业逻辑，而是典型的由外生政策加码、风险偏好改善驱动的估值修复。 对于反弹的时间和空间，以创业板指为观察对象： 2015年：前期主线回调持续71个交易日，创业板指区间跌幅-55%；超跌反弹持续46个交易日、创业板指区间涨幅61%。 2022年：前期回调持续98个交易日，创业板",
+     "source": "东方财富股票",
+     "zh": "国联民生：国常会释放重磅稳市信号 两轮产业主线超跌反弹的历史经验"
+    },
+    {
+     "title": "方正策略：大级别的反弹行情正在酝酿",
+     "link": "http://finance.eastmoney.com/news/1370,202611293942468243.html",
+     "pubDate": "Sun, 29 Nov 2026 15:38:07 +0800",
+     "summary": "核心观点 1、市场回顾：本周（2026/11/23-2026/11/27），市场先扬后抑再反攻，万得全A全周收涨4.4%，上证指数+2.1%，创业板指+10.5%，全市场周度日均成交额放大1761亿至1.6万亿元左右。行业方面， 通信 、 电子 、 机械设备 领涨，涨幅分别为17.52%、9.97%、8.31%， 石油石化 、 煤炭 、 银行 领跌，跌幅分别为1.87%、1.41%、1.39%，题材方面，光电路交换机、 物理AI 、VNA仪器等概念较活跃。具体来看，周一市场低开高走，市场在周末稳市场政策、韩国拟研究部署稳定基金的带动下开启反攻，AI服务器订单提价、贝森特对于黄仁勋回归的表态提振",
+     "source": "东方财富股票",
+     "zh": "方正策略：大级别的反弹行情正在酝酿"
+    },
+    {
+     "title": "内塔尼亚胡将与埃森科特直接谈判",
+     "link": "http://finance.eastmoney.com/news/1356,202611293942468389.html",
+     "pubDate": "Sun, 29 Nov 2026 15:37:51 +0800",
+     "summary": "据以色列媒体11月28日报道，以色列看守政府总理内塔尼亚胡和获以色列总统授权组阁的正直党领导人埃森科特计划于当地时间29日上午会面，就组建联合政府进行直接谈判。内塔尼亚胡28日表示，愿与埃森科特轮流担任总理，且由埃森科特先出任。 埃森科特28日晚回应内塔尼亚胡的轮值提议，邀请内塔尼亚胡及团队于当晚会面，就内塔尼亚胡此前未回应的问题进行谈判。埃森科特表示，近三周来利库德集团多次拒绝和回避谈判，他将在接下来的24小时内评估其诚意。 （文章来源：CCTV国际时讯）",
+     "source": "东方财富股票",
+     "zh": "内塔尼亚胡将与埃森科特直接谈判"
+    },
+    {
+     "title": "【调研快报】中科江南接待国金证券等4家机构调研",
+     "link": "http://stock.eastmoney.com/news/11064,202611293942467790.html",
+     "pubDate": "Sun, 29 Nov 2026 15:36:16 +0800",
+     "summary": "中科江南 11月28日公告称， 11月27日 接待 国金证券 等4家机构 调研。 接待人员包括董事长 罗攀峰。 公司就以下问题进行了回复： 1、公司情况简介 答: 中科江南 成立于 2011 年,公司以支付 电子 化为核心业务,长期服务各级财政部门、行政事业单位和金融机构,深度参与国家财政资金运转体系建设。公司业务覆盖财政部及 32 个省及下辖市县,已形成较为完整的业务布局、稳定的客户基础与扎实的行业信任,是政府资金流转基础设施的代表性企... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无",
+     "source": "东方财富股票",
+     "zh": "【调研快报】中科江南接待国金证券等4家机构调研"
+    },
+    {
+     "title": "金银反弹！贵金属市场剧烈震荡 机构最新研判来了",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942467935.html",
+     "pubDate": "Sun, 29 Nov 2026 15:35:44 +0800",
+     "summary": "国际 贵金属 市场上演剧烈震荡。 经历连续大幅回调后， 黄金 、 白银 价格在上周五迎来强势反弹，尤其是 白银 涨幅显著。沪银主力合约单日涨幅更是超过12%。 短期反弹能否持续？ 黄金 、 白银 后市又将如何演绎？对此，多家机构给出了最新研判。有机构认为，当前上涨更多是超跌后的阶段性修复，但也有机构看好白银中长期反弹空间，甚至预计其在2027年的表现可能超过 黄金 。 贵金属 迎来强势反弹 上周，国际 贵金属 市场经历了一轮剧烈调整。 11月25日，现货黄金价格一度跌破3500美元/盎司整数关口，创下2025年9月以来新低。现货白银也未能幸免，盘中最低触及38美元/盎司，创下2025年8月以来",
+     "source": "东方财富股票",
+     "zh": "金银反弹！贵金属市场剧烈震荡 机构最新研判来了"
+    },
+    {
+     "title": "AI硬科技股全线拉升！黄仁勋传出大消息！",
+     "link": "http://finance.eastmoney.com/news/1345,202611293942467393.html",
+     "pubDate": "Sun, 29 Nov 2026 15:32:08 +0800",
+     "summary": "黄仁勋有新消息传出！ 今日（11月29日），AI硬科技股在暗盘市场中全线上涨。截至发稿， 英伟达 暗盘涨超1.5%， SK海力士 、 闪迪 涨超2%， 美光科技 、AMD、 迈威尔科技 、 英特尔 等均涨超1%。 消息面上， 英伟达 将于当地时间11月30日至12月3日在华盛顿举行GTC开发者大会，但首席执行官黄仁勋可能缺席。黄仁勋原定于12月1日发表主题演讲，介绍最新产品及AI产业方向；该演讲现已改由负责超大规模与高性能计算业务的副总裁伊恩·巴克（Ian Buck）代为发表。 英伟达 拒绝透露黄仁勋是否会出席大会。 缺席原因与国会日程直接相关：12月1日，黄仁勋须接受美国众议院三个委员会的闭",
+     "source": "东方财富资讯",
+     "zh": "AI硬科技股全线拉升！黄仁勋传出大消息！"
+    },
+    {
      "title": "周末要闻汇总：国常会新部署释放明确稳市信号 资本市场战略定位提升",
      "link": "http://finance.eastmoney.com/news/1345,202611293942464517.html",
      "pubDate": "Sun, 29 Nov 2026 14:24:45 +0800",
@@ -2224,6 +2304,22 @@ window.INDUSTRY_DATA = {
      "summary": "据中新经纬11月29日报道， 存储芯片 行情持续火热， SK海力士 、三星 半导体 三季度盈利暴增，两家公司的员工也将收获丰厚奖金。据韩国媒体ChosunBiz报道，据估算，仅今年第三季度， SK海力士 员工人均计提绩效奖金就达到2.3亿韩元（约合114.8万元人民币）。截至9月，员工累计人均计提奖金升至5.02亿韩元（约合250.5万元人民币）。若全年营业利润达到券商预测值，人均奖金将增至约7.85亿韩元（约合391.7万元人民币）。 报道称，由于 SK海力士 已计提将于明年初发放的奖金及各类薪酬，截至9月末，公司应付职工薪酬余额突破15万亿韩元（约合748.95亿元人民币）。SK海力士和三",
      "source": "东方财富资讯",
      "zh": "SK海力士员工人均全年奖金或近400万元！韩国总理敦促三星、SK海力士扩大招聘"
+    },
+    {
+     "title": "K-beauty’s global boom draws investors — but can the growth last?",
+     "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+     "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT",
+     "summary": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+     "source": "CNBC",
+     "zh": "K-beauty’s global boom draws investors — but can the growth last?"
+    },
+    {
+     "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+     "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+     "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT",
+     "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+     "source": "CNBC",
+     "zh": "AI is tackling one of healthcare’s least glamorous problems: The staff rota"
     },
     {
      "title": "下周这些重磅事件落地！A股反弹能否延续？",
@@ -2256,22 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国中期选举次日，AI股大涨，理由是监管收紧将放缓AI扩张步伐，利好行业；隔天同一批股票暴跌，理由是监管收紧将伤害AI，利空行业。美银（BofA）股票衍生品团队用这48小时内的戏剧性翻转，为2026年的市场画了一幅精准素描—— 在当今市场，驱动价格的不是基本面，而是叙事与注意力。 美银在其2027年展望报告《注意力是你拥有的一切（Attention Is All You Have）》中明确指出， 基本面越来越难以解释短期价格走势 ，市场已进入一个由“叙事物理学”主导的时代： 一旦某个叙事获得足够关注，投资者便从价格行为中反推基本面，形成自我强化的反身性循环，直至仓位极度集中、系统趋于脆弱，最终",
      "source": "华尔街见闻",
      "zh": "美银“撕报告”后总结：“基本面”还重要吗？叙事为先！"
-    },
-    {
-     "title": "市场情绪大幅回升 A股明天又要数涨停板？",
-     "link": "http://stock.eastmoney.com/news/11215,202611293942453098.html",
-     "pubDate": "Sun, 29 Nov 2026 13:18:04 +0800",
-     "summary": "“行情总在狂热中见顶，在低沉处反转”，这一内在规律在今年6月与最新都一一清晰上演。11月27日，市场突然大涨，主要指数走出了3%~14%不等的超级行情，当天， 超5300只个股上涨，多达439只个股涨停 。 连续超跌之后，大反攻已经来了。 市场情绪大幅回升 11月27日，指数、板块与个股集体爆发，涨停股显著增多之后，连涨股与连板股数量也在大幅增加。 截至11月27日， 连涨天数在3天及以上的个股数量则达到了150家 ，行业分布在科技、建筑、消费、化工等多个主线（见表1）。 科技中的硬件设备最为“抢镜”。 11月27日市场整体大涨背后，连涨股的板块联动效应大幅增加，硬件设备是典型之一，其背后是 ",
-     "source": "东方财富资讯",
-     "zh": "市场情绪大幅回升 A股明天又要数涨停板？"
-    },
-    {
-     "title": "本周交易员下调加息押注！美联储加息生变？",
-     "link": "http://futures.eastmoney.com/news/11233,202611293942453831.html",
-     "pubDate": "Sun, 29 Nov 2026 13:08:00 +0800",
-     "summary": "本周，交易员下调对美联储加息的押注。 根据芝商所FedWatch工具，交易员目前预计美联储 到明年3月加息两次的概率为100% ， 到明年年中第三次加息的概率接近90% 。与两周前相比，市场对加息的押注有所降温，并开始预期美联储将在明年晚些时候转向宽松。两周前，交易员预期美联储会在明年9月前加息三次，第四次加息的概率为35%。 目前，一些交易员预计，随着加息影响显现以及股市下跌，美联储可能在明年晚些时候转向宽松。 近日，前 高盛 首席外汇策略师Robin Brooks警告称，在油价下跌的背景下，美联储收紧政策正推动实际利率大幅攀升；如果市场在12月8日至9日FOMC会议前先行崩跌， 可能迫使美",
-     "source": "东方财富资讯",
-     "zh": "本周交易员下调加息押注！美联储加息生变？"
     },
     {
      "title": "AI disruption prompts US law firms to delay private equity deals",
@@ -2392,62 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
      "source": "Financial Times",
      "zh": "China’s green energy trading revolution"
-    },
-    {
-     "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
-     "link": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 19:05:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days"
-    },
-    {
-     "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-     "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 22:30:00 GMT",
-     "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
-     "source": "MarketWatch",
-     "zh": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?"
-    },
-    {
-     "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-     "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 22:15:00 GMT",
-     "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
-     "source": "MarketWatch",
-     "zh": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?"
-    },
-    {
-     "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-     "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-     "pubDate": "Sat, 28 Nov 2026 21:25:53 GMT",
-     "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
-     "source": "CNBC",
-     "zh": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"
-    },
-    {
-     "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
-     "link": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 14:39:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role"
-    },
-    {
-     "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
-     "link": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 28 Nov 2026 13:27:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "American Airlines planes clip wings at Reagan Airport before takeoff"
-    },
-    {
-     "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-     "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 28 Nov 2026 18:15:00 GMT",
-     "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-     "source": "MarketWatch",
-     "zh": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?"
     }
    ]
   },

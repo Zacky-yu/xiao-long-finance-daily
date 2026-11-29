@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 03:11:57",
+ "generated_at": "2026/11/30 03:31:55",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Tesla Self-Driving Visualization Now GTA 6 Live",
+     "link": "https://cleantechnica.com/2026/11/29/tesla-self-driving-visualization-now-gta-6-live/",
+     "pubDate": "Sun, 29 Nov 2026 19:13:42 +0000",
+     "summary": "Tesla has rolled out a huge update to its self-driving visualization. It now essentially looks like you are driving in GTA 6*, and one would not blame some grandmas and grandpas for thinking the visualization is a live view of the real world from a drone. Even for those of ... [continued] The post T",
+     "source": "CleanTechnica",
+     "zh": "Tesla Self-Driving Visualization Now GTA 6 Live"
+    },
+    {
      "title": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms",
      "link": "https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html",
      "pubDate": "Sun, 29 Nov 2026 12:00:00 -0600",
@@ -920,14 +928,6 @@ window.INDUSTRY_DATA = {
      "summary": "The United States just got one step closer to its long-term goal of becoming completely independent when it comes to nuclear fuel. The largest conventional uranium mill in the country is gearing up to launch a major uranium processing campaign next month, pushing to process a whopping one million po",
      "source": "OilPrice",
      "zh": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign"
-    },
-    {
-     "title": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road?",
-     "link": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
-     "pubDate": "Sat, 28 Nov 2026 16:00:35 +0000",
-     "summary": "Anyone who spends a lot of time road-tripping, camping, or traveling with pets knows how fast dirt, sand, and crumbs take over a vehicle cabin, a tent, or the inside of a travel trailer. Dragging a full-size shop vac out to the driveway works fine at home, but when you’re ... [continued] The post Fi",
-     "source": "CleanTechnica",
-     "zh": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road?"
     },
     {
      "title": "New York Bets $228 Million on the Future of Offshore Wind",
@@ -1762,12 +1762,36 @@ window.INDUSTRY_DATA = {
      "zh": "Trump-backed crypto token takes another dive"
     },
     {
+     "title": "A curated selection of Arc-inspired browsers",
+     "link": "https://arclikes.com",
+     "pubDate": "Sun, 29 Nov 2026 18:35:45 +0000",
+     "summary": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "A curated selection of Arc-inspired browsers"
+    },
+    {
+     "title": "Show HN: Flat fee inference limited by speed, not tokens",
+     "link": "https://wideband.dev/app?promo=HACKERNEWS",
+     "pubDate": "Sun, 29 Nov 2026 18:35:17 +0000",
+     "summary": "I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an 'intelligence from a tap'-solution. But for that to happen you can't be reselling Claude tokens as you'll just be crushed by heavy users. Th",
+     "source": "Hacker News",
+     "zh": "Show HN: Flat fee inference limited by speed, not tokens"
+    },
+    {
      "title": "Why I can't sell you a €1 email inbox",
      "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
      "pubDate": "Sun, 29 Nov 2026 18:35:02 +0000",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 18 # Comments: 0",
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 68 # Comments: 7",
      "source": "Hacker News",
      "zh": "Why I can't sell you a €1 email inbox"
+    },
+    {
+     "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+     "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+     "pubDate": "Sun, 29 Nov 2026 18:28:11 +0000",
+     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 12 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Four federal cases trace $974M in Nvidia chips and servers to China"
     },
     {
      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
@@ -1794,6 +1818,22 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: Nvidia asks neoclouds for lists of their customers and each one&apos;s capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)"
     },
     {
+     "title": "Have You Tried Using Your Agent?",
+     "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+     "pubDate": "Sun, 29 Nov 2026 18:04:50 +0000",
+     "summary": "Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/ Comments URL: https://news.ycombinator.com/item?id=50690417 Points: 5 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Have You Tried Using Your Agent?"
+    },
+    {
+     "title": "Underrated reasons to be thankful VI",
+     "link": "https://dynomight.net/thanks-6/",
+     "pubDate": "Sun, 29 Nov 2026 18:03:47 +0000",
+     "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Underrated reasons to be thankful VI"
+    },
+    {
      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
      "pubDate": "Sun, 29 Nov 2026 18:00:00 +0000",
@@ -1802,44 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe"
     },
     {
-     "title": "Microplastics in Household Dust",
-     "link": "https://idw-online.de/en/news881452",
-     "pubDate": "Sun, 29 Nov 2026 17:48:42 +0000",
-     "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 47 # Comments: 54",
-     "source": "Hacker News",
-     "zh": "Microplastics in Household Dust"
-    },
-    {
      "title": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
      "link": "https://www.techmeme.com/261129/p10#a261129p10",
      "pubDate": "Sun, 29 Nov 2026 12:35:01 -0500",
      "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more &nbsp; &mdash;&nbsp; Leopold Aschenbrenner's Q3 letter to investors, which was leaked on X, is roiling",
      "source": "Techmeme",
      "zh": "Leopold Aschenbrenner&apos;s leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)"
-    },
-    {
-     "title": "Nearly 2B credentials exposed in a publicly accessible database",
-     "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-     "pubDate": "Sun, 29 Nov 2026 17:26:09 +0000",
-     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 61 # Comments: 24",
-     "source": "Hacker News",
-     "zh": "Nearly 2B credentials exposed in a publicly accessible database"
-    },
-    {
-     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-     "link": "https://arxiv.org/abs/2611.27425",
-     "pubDate": "Sun, 29 Nov 2026 17:12:02 +0000",
-     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 111 # Comments: 44",
-     "source": "Hacker News",
-     "zh": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming"
-    },
-    {
-     "title": "If you want failover to work well, use it often",
-     "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-     "pubDate": "Sun, 29 Nov 2026 17:02:54 +0000",
-     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 100 # Comments: 26",
-     "source": "Hacker News",
-     "zh": "If you want failover to work well, use it often"
     },
     {
      "title": "Substack&apos;s revenue growth is slowing and 2026 saw CFO, product lead, others depart; investor note: Beehiiv missed Q3 sales target and sign-ups were down 20%+ (Wall Street Journal)",
@@ -1864,14 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
      "source": "WIRED",
      "zh": "Cyber Monday Deals, Curated Live By Our Experts (2026)"
-    },
-    {
-     "title": "Spectral imaging through time – Elad Orbach",
-     "link": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
-     "pubDate": "Sun, 29 Nov 2026 16:37:15 +0000",
-     "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 10 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Spectral imaging through time – Elad Orbach"
     },
     {
      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
@@ -2234,6 +2234,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+     "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+     "pubDate": "Sun, 29 Nov 2026 19:15:00 GMT",
+     "summary": "“My wife stopped working outside the home in 1970.”",
+     "source": "MarketWatch",
+     "zh": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
+    },
+    {
      "title": "Nvidia faces congressional scrutiny as Huang returns, China chip questions persist",
      "link": "https://seekingalpha.com/news/4677144-nvidia-faces-congressional-scrutiny-as-huang-returns-china-chip-questions-persist?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 14:01:35 -0500",
@@ -2258,12 +2266,28 @@ window.INDUSTRY_DATA = {
      "zh": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
     },
     {
+     "title": "多维发力更好吸引外资来华投资创新",
+     "link": "http://finance.eastmoney.com/news/1352,202611303942550624.html",
+     "pubDate": "Mon, 30 Nov 2026 02:24:00 +0800",
+     "summary": "外资对华投资正呈现清晰的结构性新变化。商务部新闻发言人近日表示，高技术产业吸收外资持续增长、占比稳步提升，体现了外国投资者更加看重中国创新生态、产业链优势和长期发展机遇。随着中国新质生产力的不断发展， 到中国创新、去中国研发 已成为外资企业投资中国的新趋势。 商务部日前披露的前10个月外资运行数据显示，从行业上看， 高技术产业实际使用外资同比增长31.3%，占全国实际使用外资的41.7% 。这为市场观察外资在华布局偏好提供了新视角。中国丰富的应用场景、完整的制造业体系和快速成长的AI产业生态，正吸引越来越多的外资加码本土研发、技术共创，部分本土科创企业也得以依托联合创新，加速推动自研技术走向全",
+     "source": "东方财富股票",
+     "zh": "多维发力更好吸引外资来华投资创新"
+    },
+    {
      "title": "Newsletter platforms face growth test as AI, competition intensify",
      "link": "https://seekingalpha.com/news/4677143-newsletter-platforms-face-growth-test-as-ai-competition-intensify?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 29 Nov 2026 13:15:55 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Newsletter platforms face growth test as AI, competition intensify"
+    },
+    {
+     "title": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举",
+     "link": "http://finance.eastmoney.com/news/11790,202611303942556959.html",
+     "pubDate": "Mon, 30 Nov 2026 02:04:17 +0800",
+     "summary": "厄瓜多尔29日提前举行原定于明年初的地方选举，选举将产生23名省长、222名市长及地方各级议会议员等，本次选举还将选出7名厄公民参与和社会监督委员会成员。选举结果将于当天投票结束后陆续公布。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "受厄尔尼诺现象影响 厄瓜多尔提前举行地方选举"
     },
     {
      "title": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools",
@@ -2274,44 +2298,20 @@ window.INDUSTRY_DATA = {
      "zh": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools"
     },
     {
-     "title": "“T类份额”落地 基金投顾走向服务定价",
-     "link": "http://www.eeo.com.cn/2026/1130/1107747.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:34 +0800",
-     "summary": "日前，基金公司密集发布公告，自11月30日起对旗下部分基金增加针对基金投资顾问业务、为个人投资者设立的T类基金份额（专属于投顾业务的份额类别）。 在受访机构人士看来，“T类份额”落地带来的变化不仅是在收费结构层面，更意味着基金投顾将逐步跳出规模扩张、佣金导向的旧路径，转向比拼资产配置、账户陪伴与长期客户价值的新赛道，买方投顾的信义根基由此进一步夯实。 增设公告密集发布 11月初，中国证券...",
-     "source": "经济观察网",
-     "zh": "“T类份额”落地 基金投顾走向服务定价"
+     "title": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%",
+     "link": "http://finance.eastmoney.com/news/1438,202611303942553630.html",
+     "pubDate": "Mon, 30 Nov 2026 01:52:21 +0800",
+     "summary": "西班牙内政部初步数据显示，截至下午6点，西班牙大选投票率为67.7%，而2023年同期为53.1%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "西班牙内政部初步数据显示：截至下午6点 西班牙大选投票率为67.7%"
     },
     {
-     "title": "央企董事会建设持续做强做优",
-     "link": "http://www.eeo.com.cn/2026/1130/1107746.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:31 +0800",
-     "summary": "“定战略、作决策、防风险、强监督”——近日，国务院国资委举办中央企业董事会工作专题研讨班，对中央企业董事会更好发挥功能作用作出新部署。 作为完善中国特色现代企业制度的重要一环，董事会建设历来是国有企业改革的重要内容之一，其既要解决“有没有”的覆盖问题，更要回答“好不好”的实效问题。 《证券日报》记者从国务院国资委了解到，截至目前，中央企业集团层面已全面建立外部董事占多数的董事会，因企...",
-     "source": "经济观察网",
-     "zh": "央企董事会建设持续做强做优"
-    },
-    {
-     "title": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身",
-     "link": "http://www.eeo.com.cn/2026/1130/1107745.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:24 +0800",
-     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，泰信基金董事长李高峰围绕“技术平权与基金业的百花齐放”发表了主旨演讲。贯穿其发言的一条主线，正是技术平权如何改变公募基金行业的竞争基础。 在李高峰看来，近三年技术层面出现两大值得重视的趋势：人工智能与线上营销。二者看似分属不同领域，却指向同一个结果——技术平权。所谓技术平权，是指算力可以租、模型可以买、平台可以接入，技术手...",
-     "source": "经济观察网",
-     "zh": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身"
-    },
-    {
-     "title": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本",
-     "link": "http://www.eeo.com.cn/2026/1130/1107744.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:22 +0800",
-     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，信达澳亚基金总经理方敬发表题为《让“长钱”成为“长资本”——金融机构如何做强耐心资本》的主旨演讲。 方敬认为，公募基金是连接居民财富与实体经济的重要桥梁，也是长期资金入市的重要载体。做强耐心资本，既是行业服务国家战略的责任所在，也是行业自身高质量发展的现实需要。展望未来，公募基金管理人可从五个方面持续探索。 一是优化...",
-     "source": "经济观察网",
-     "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
-    },
-    {
-     "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
-     "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
-     "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
-     "source": "经济观察网",
-     "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
+     "title": "厦门航空开通至埃塞俄比亚航线",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942551032.html",
+     "pubDate": "Mon, 30 Nov 2026 01:42:14 +0800",
+     "summary": "由厦门航空执飞的MF807航班28日自厦门高崎国际 机场 起飞，于29日凌晨降落在埃塞俄比亚首都亚的斯亚贝巴。这是厦航开辟的首条非洲航线，架起联通中非的“空中丝路”新通道。 航班落地后，亚的斯亚贝巴博莱国际 机场 以“水门仪式”迎接飞机，欢迎旅客的到来。 厦门是21世纪海上丝绸之路重要支点城市，厦门－亚的斯亚贝巴航线的开通，是共建“ 一带一路 ”互联互通的又一新举措。该航线将赋能中非人员和经贸往来，助力中国东南沿海地区优势产业开拓非洲市场，推动非洲特色产品便捷进入中国大市场，为双方投资合作、项目落地、产业链对接提供坚实支撑。 据介绍，厦航厦门－亚的斯亚贝巴航线采用 波音 787梦想飞机执飞，每",
+     "source": "东方财富股票",
+     "zh": "厦门航空开通至埃塞俄比亚航线"
     },
     {
      "title": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats",
@@ -2320,6 +2320,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats"
+    },
+    {
+     "title": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942546696.html",
+     "pubDate": "Mon, 30 Nov 2026 01:29:31 +0800",
+     "summary": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "以色列安全内阁目前正在开会，讨论加沙问题并推进美国总统特朗普的计划以及和平委员会"
+    },
+    {
+     "title": "缅甸中部一客车侧翻坠入山谷 致22死14伤",
+     "link": "http://finance.eastmoney.com/news/11790,202611303942545248.html",
+     "pubDate": "Mon, 30 Nov 2026 01:22:30 +0800",
+     "summary": "缅甸消防部门29日晚发布消息称，当日19时50分曼德勒省彬乌伦镇路段发生一起长途客车侧翻坠入山谷事故，已造成22人死亡、14人受伤。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "缅甸中部一客车侧翻坠入山谷 致22死14伤"
     },
     {
      "title": "White House signals tighter chip controls as Nvidia faces congressional scrutiny",
@@ -2376,22 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
      "source": "MarketWatch",
      "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
-    },
-    {
-     "title": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张",
-     "link": "http://www.eeo.com.cn/2026/1129/1107733.shtml",
-     "pubDate": "Sun, 29 Nov 2026 22:26:12 +0800",
-     "summary": "近日，多家媒体报道，番茄小说背后的影视主体番茄好故事（北京）影视有限公司（以下简称“番茄好故事”）11月份在海南、四川、浙江新设3家全资影视子公司。 公开信息显示，截至目前，番茄好故事旗下存续区域影视主体共6家，分布于江苏南京、湖北武汉、海南、上海、四川成都、浙江杭州，叠加北京总部，覆盖华北、长三角、华中、西南及海南自贸港，基本完成国内核心影视文创产业带布局。 值得一提的是，番茄好故事与...",
-     "source": "经济观察网",
-     "zh": "番茄小说新增3家影视公司 影视版图从红果短剧向大屏扩张"
-    },
-    {
-     "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-     "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 14:00:00 GMT",
-     "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
-     "source": "MarketWatch",
-     "zh": "A stock-market bottom could be forming — but the Fed remains a wild card"
     },
     {
      "title": "A股现7亿元物理AI算力大单 具身智能算力需求开始放量？",

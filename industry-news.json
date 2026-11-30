@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/1 06:32:14",
+ "generated_at": "2026/12/1 06:46:45",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "State of Open Source on Hugging Face: Fall 2026",
+     "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "pubDate": "Mon, 30 Nov 2026 22:15:02 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "State of Open Source on Hugging Face: Fall 2026"
+    },
     {
      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
@@ -239,14 +247,6 @@
      "summary": "无须传统仿真器或真机，练好后直接部署",
      "source": "量子位",
      "zh": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场"
-    },
-    {
-     "title": "科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=3&sn=736dea3b8723e2efcdbf6d87ac3872a3",
-     "pubDate": "Mon, 30 Nov 2026 12:39:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研"
     }
    ]
   },
@@ -281,14 +281,6 @@
      "zh": "Scaling Physical AI Requires More Memory Bandwidth"
     },
     {
-     "title": "VCSEL market to grow at 8.7% CAGR from $1.17bn in 2026 to $2.28bn by 2034",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/polaris-301126.shtml",
-     "pubDate": "Mon, 30 Nov 2026 18:58:44 GMT",
-     "summary": "The vertical cavity surface emitting laser (VCSEL) market will increase at a compound annual growth rate CAGR of 8.7% from $1.17bn in 2026 to $2.28bn by 2034, forecasts Polaris Market Research in its report ‘VCSEL Market Share, Size, Trends, & Industry Analysis Report By Type (Single Mode, Multimode",
-     "source": "Semiconductor Today",
-     "zh": "VCSEL market to grow at 8.7% CAGR from $1.17bn in 2026 to $2.28bn by 2034"
-    },
-    {
      "title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
      "link": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/",
      "pubDate": "Mon, 30 Nov 2026 18:03:47 +0000",
@@ -321,28 +313,12 @@
      "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
     },
     {
-     "title": "TI, AI and IA – deciphering 70 years of TI in Europe",
-     "link": "https://www.electronicsweekly.com/news/products/sensors-products/ti-ai-and-ia-deciphering-70-years-of-ti-in-europe-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 17:25:58 +0000",
-     "summary": "An interview with Robert Berghoff, president TI EMEA on 70 years and how industrial automation and artificial intelligence will shape the future. It is a busy year for TI EMEA. […] The post TI, AI and IA – deciphering 70 years of TI in Europe appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "TI, AI and IA – deciphering 70 years of TI in Europe"
-    },
-    {
      "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
      "link": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
      "pubDate": "Mon, 30 Nov 2026 17:15:07 +0000",
      "summary": "Researchers at imec published “ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory.” Abstract Excerpt “Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents dra",
      "source": "Semiconductor Engineering",
      "zh": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)"
-    },
-    {
-     "title": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme",
-     "link": "https://www.electronicsweekly.com/news/electronica/electronica-video-interview-weebit-nano-launches-weebit-matrix-imc-research-programme-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 16:34:55 +0000",
-     "summary": "At Electronica 2026 we caught up with Eran Briman – VP Marketing & Business Development at Weebit Nano – as part of our promotional coverage for the event. He discusses […] The post Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme"
     },
     {
      "title": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP",
@@ -353,28 +329,12 @@
      "zh": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP"
     },
     {
-     "title": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/onsemi-301126.shtml",
-     "pubDate": "Mon, 30 Nov 2026 15:13:27 GMT",
-     "summary": "Intelligent power and sensing technology firm onsemi of Scottsdale, AZ, USA says that Japan-based Nidec Mobility Corp has selected its EliteSiC JFET technology for converters to be used in hybrid electric vehicles (HEVs). The technology improves power-conversion efficiency while reducing system size",
-     "source": "Semiconductor Today",
-     "zh": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems"
-    },
-    {
      "title": "UL-217 Smoke Detector Module with Nuisance Detection",
      "link": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
      "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
      "summary": "Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fi",
      "source": "EE Times",
      "zh": "UL-217 Smoke Detector Module with Nuisance Detection"
-    },
-    {
-     "title": "A Chummy Old World",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/a-chummy-old-world-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 14:15:16 +0000",
-     "summary": "When Elon Musk got permission to launch a million orbiting datacentres last week, he said he had already pre-sold compute capacity from the constellation, called Starmind, to Anthropic and Google […] The post A Chummy Old World appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "A Chummy Old World"
     },
     {
      "title": "Inference-Aware Fine Tuning for LLMs. Innovation in Verification",
@@ -393,36 +353,12 @@
      "zh": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes"
     },
     {
-     "title": "COM Express Basic Type 7 module runs on Intel Atom P6900",
-     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 11:14:05 +0000",
-     "summary": "Advantech will be using Intel Atom P6900 processors in a COM Express Basic Type 7 module due in 2027, the SOM-5994. The embedded computing and edge AI specialist says the […] The post COM Express Basic Type 7 module runs on Intel Atom P6900 appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "COM Express Basic Type 7 module runs on Intel Atom P6900"
-    },
-    {
-     "title": "Siemens combines AI agents with physics-based simulation",
-     "link": "https://www.electronicsweekly.com/news/products/software-products/siemens-combines-ai-agents-with-physics-based-simulation-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 10:46:36 +0000",
-     "summary": "The HyperLynx Agentic toolkit combines domain-specific AI agents and physics-based physics-based signal and power integrity simulation to accelerate system verification, says Siemens. As designs increase in speed from 112G and […] The post Siemens combines AI agents with physics-based simulation app",
-     "source": "Electronics Weekly",
-     "zh": "Siemens combines AI agents with physics-based simulation"
-    },
-    {
      "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
      "link": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html",
      "pubDate": "Mon, 30 Nov 2026 10:19:28 GMT",
      "summary": "SK Hynix is aiming to begin construction of a DRAM fab at Intel's semiconductor campus in New Albany, Ohio, by the end of 2026 to take advantage of US investment tax incentives, South Korea's Maeil Business Newspaper reported on November 30, citing industry sources.",
      "source": "DIGITIMES",
      "zh": "SK Hynix eyes year-end start for Ohio DRAM fab"
-    },
-    {
-     "title": "Iridium launches D2D satellite connectivity via NB-IoT chipsets",
-     "link": "https://www.electronicsweekly.com/news/business/iridium-launches-d2d-satellite-connectivity-via-nb-iot-chipsets-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 10:07:45 +0000",
-     "summary": "Iridium, the mobile satellite network operator, is claiming a world’s first for a 3GPP standards-based NB-IoT (Narrowband Internet of Things) and D2D (device-to-device) service with global coverage. Using the company’s […] The post Iridium launches D2D satellite connectivity via NB-IoT chipsets appe",
-     "source": "Electronics Weekly",
-     "zh": "Iridium launches D2D satellite connectivity via NB-IoT chipsets"
     },
     {
      "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
@@ -439,14 +375,6 @@
      "summary": "Samsung Electronics is reportedly considering launching a paid \"Galaxy AI Premium\" subscription for mobile devices such as smartphones, with the service priced initially at US$5 per month and US$48 for a full-year subscription. Subscribers would receive four times the usage allowance of the free ver",
      "source": "DIGITIMES",
      "zh": "Samsung reportedly plans Galaxy AI subscription as paid mobile AI nears"
-    },
-    {
-     "title": "Latest issue of Semiconductor Today now available",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/semiconductor-today-291126.shtml",
-     "pubDate": "Mon, 30 Nov 2026 09:23:08 GMT",
-     "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
-     "source": "Semiconductor Today",
-     "zh": "Latest issue of Semiconductor Today now available"
     },
     {
      "title": "Compal partners with SemiAnalysis to expand B300 air-cooled deployment opportunities",
@@ -495,6 +423,22 @@
      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) with next-generation processors and artificial intelligence accelerators. U.S. patent application US 2026/03",
      "source": "SemiWiki",
      "zh": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration"
+    },
+    {
+     "title": "CEO Interview with Hector Gonzalez of Sparxity",
+     "link": "https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/",
+     "pubDate": "Sun, 29 Nov 2026 18:00:31 +0000",
+     "summary": "Hector is co-founder and CEO of Sparxity, a deep-tech company providing brain-inspired microchips and systems for the new generation of sparse AI models. With a vision of disrupting computing via extreme scale, event-based communication, and programmable dynamics, Hector has contributed to positioni",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Hector Gonzalez of Sparxity"
+    },
+    {
+     "title": "GTA: Grand Three Assumptions",
+     "link": "https://www.eetimes.com/gta-grand-three-assumptions/",
+     "pubDate": "Sat, 28 Nov 2026 02:00:00 +0000",
+     "summary": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "GTA: Grand Three Assumptions"
     }
    ]
   },
@@ -640,6 +584,14 @@
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "Hyundai Revealed A Battery-Swapping EV, But You Can’t Have It",
+     "link": "https://insideevs.com/news/817279/battery-swap-hyundai-mercury-concept/",
+     "pubDate": "Mon, 30 Nov 2026 22:28:08 +0000",
+     "summary": "The Hyundai Mercury Concept is made for China and features the ability to swap batteries thanks to CATL.",
+     "source": "InsideEVs",
+     "zh": "Hyundai Revealed A Battery-Swapping EV, But You Can’t Have It"
+    },
     {
      "title": "The Kia EV3 or Chevy Equinox EV — which offers more range for less?",
      "link": "https://electrek.co/2026/11/30/kia-ev3-or-chevy-equinox-ev-which-offers-more-range-for-less/",
@@ -793,14 +745,6 @@
      "zh": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf"
     },
     {
-     "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
-     "link": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
-     "pubDate": "Sun, 29 Nov 2026 13:00:00 +0000",
-     "summary": "One Canadian legislator says that Tesla accounts for 90% of the country's Chinese EV imports since the quota launched earlier this year",
-     "source": "InsideEVs",
-     "zh": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota"
-    },
-    {
      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
      "link": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
      "pubDate": "Wed, 25 Nov 2026 19:54:32 +0000",
@@ -840,6 +784,14 @@
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Duke Doubles Down on Coal and Wants Hoosiers to Cover the Costs",
+     "link": "https://cleantechnica.com/2026/11/30/duke-doubles-down-on-coal-and-wants-hoosiers-to-cover-the-costs/",
+     "pubDate": "Mon, 30 Nov 2026 22:37:17 +0000",
+     "summary": "Duke Energy’s residential rate increase of 13 percent is largely attributed to coal INDIANA — Duke Energy has filed at the Indiana Utility Regulatory Commission (IURC) for an increase of 13 percent for residential electric bills, stating that its “primary driver” for Hoosiers paying more is Duke’s “",
+     "source": "CleanTechnica",
+     "zh": "Duke Doubles Down on Coal and Wants Hoosiers to Cover the Costs"
+    },
     {
      "title": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
      "link": "https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html",
@@ -1071,14 +1023,6 @@
      "summary": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
      "source": "Utility Dive",
      "zh": "From pipeline to power: What will determine which data center projects get built?"
-    },
-    {
-     "title": "2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia",
-     "link": "https://www.energy-storage.news/2-5gwh-kerang-bess-leads-week-of-storage-backed-epbc-act-referrals-in-australia/",
-     "pubDate": "Mon, 30 Nov 2026 09:53:48 +0000",
-     "summary": "Seven renewable energy projects, each including BESS, entered Australia's EPBC Act process over the past week.",
-     "source": "Energy Storage News",
-     "zh": "2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia"
     }
    ]
   },
@@ -1737,12 +1681,36 @@
    "total": 18,
    "items": [
     {
-     "title": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos",
+     "title": "Nine European gadgets worth gifting this holiday season",
+     "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+     "pubDate": "Mon, 30 Nov 2026 22:40:40 +0000",
+     "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+     "source": "TechCrunch",
+     "zh": "Nine European gadgets worth gifting this holiday season"
+    },
+    {
+     "title": "Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
+     "link": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
+     "pubDate": "Mon, 30 Nov 2026 22:36:23 +0000",
+     "summary": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
+     "source": "WIRED",
+     "zh": "Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More"
+    },
+    {
+     "title": "Filings show nearly a dozen ties between the Trump family and Nvidia, including investments in companies that partner with Nvidia and Trump&apos;s own Nvidia stock (Eric Lipton/New York Times)",
+     "link": "https://www.techmeme.com/261130/p48#a261130p48",
+     "pubDate": "Mon, 30 Nov 2026 17:30:00 -0500",
+     "summary": "Eric Lipton / New York Times : Filings show nearly a dozen ties between the Trump family and Nvidia, including investments in companies that partner with Nvidia and Trump's own Nvidia stock &nbsp; &mdash;&nbsp; The Trump family is invested in data center and artificial intelligence firms that have p",
+     "source": "Techmeme",
+     "zh": "Filings show nearly a dozen ties between the Trump family and Nvidia, including investments in companies that partner with Nvidia and Trump&apos;s own Nvidia stock (Eric Lipton/New York Times)"
+    },
+    {
+     "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
      "pubDate": "Mon, 30 Nov 2026 22:19:21 +0000",
      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
      "source": "Ars Technica",
-     "zh": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos"
+     "zh": "February's Steam Next Fest is canceled as Valve is swamped by AI slop"
     },
     {
      "title": "China’s new export rules may block US access to robotics hardware",
@@ -1796,7 +1764,7 @@
      "title": "Writing a paper is no longer a signal",
      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
      "pubDate": "Mon, 30 Nov 2026 21:27:13 +0000",
-     "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 18 # Comments: 10",
+     "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 45 # Comments: 27",
      "source": "Hacker News",
      "zh": "Writing a paper is no longer a signal"
     },
@@ -1812,7 +1780,7 @@
      "title": "Usb2shell: Root on Linux from a USB Plug-In",
      "link": "https://usb2shell.com/",
      "pubDate": "Mon, 30 Nov 2026 21:26:04 +0000",
-     "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 16 # Comments: 1",
+     "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 22 # Comments: 2",
      "source": "Hacker News",
      "zh": "Usb2shell: Root on Linux from a USB Plug-In"
     },
@@ -1868,17 +1836,9 @@
      "title": "Behringer shuts down its German development center after 37 Years",
      "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
      "pubDate": "Mon, 30 Nov 2026 20:35:08 +0000",
-     "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 150 # Comments: 69",
+     "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 166 # Comments: 79",
      "source": "Hacker News",
      "zh": "Behringer shuts down its German development center after 37 Years"
-    },
-    {
-     "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor&apos;s agent harness and third-party models (Grok)",
-     "link": "https://www.techmeme.com/261130/p42#a261130p42",
-     "pubDate": "Mon, 30 Nov 2026 15:15:03 -0500",
-     "summary": "Grok : SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and third-party models &nbsp; &mdash;&nbsp; SpaceXSI's and Cursor's coding products come together under the Grok Build brand.&nbsp; &mdash;&nbsp; Get Grok Buil",
-     "source": "Techmeme",
-     "zh": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor&apos;s agent harness and third-party models (Grok)"
     },
     {
      "title": "Amazon takes another shot at productivity software, this time with AI agents",
@@ -1889,18 +1849,10 @@
      "zh": "Amazon takes another shot at productivity software, this time with AI agents"
     },
     {
-     "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
-     "link": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
-     "pubDate": "Mon, 30 Nov 2026 19:51:31 +0000",
-     "summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
-     "source": "WIRED",
-     "zh": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear"
-    },
-    {
      "title": "CrowdGPT – A Collaboratively Trained AI",
      "link": "https://www.crowdgpt.net/",
      "pubDate": "Mon, 30 Nov 2026 19:48:01 +0000",
-     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 133 # Comments: 52",
+     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 158 # Comments: 68",
      "source": "Hacker News",
      "zh": "CrowdGPT – A Collaboratively Trained AI"
     },
@@ -1924,7 +1876,7 @@
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "link": "https://scottaaronson.blog/?p=10405",
      "pubDate": "Mon, 30 Nov 2026 19:38:04 +0000",
-     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 87 # Comments: 18",
+     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 93 # Comments: 25",
      "source": "Hacker News",
      "zh": "Quantum Quasi-polynomial algorithms for lattice problems"
     },
@@ -1932,7 +1884,7 @@
      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
      "link": "https://devicedaw.github.io/",
      "pubDate": "Mon, 30 Nov 2026 19:18:14 +0000",
-     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 39 # Comments: 14",
+     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 44 # Comments: 15",
      "source": "Hacker News",
      "zh": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
     },
@@ -1967,14 +1919,6 @@
      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
      "source": "TechCrunch",
      "zh": "UK says cyberattack on pensions department was ‘AI-enabled’"
-    },
-    {
-     "title": "大算力智驾芯片的价值被高估了？",
-     "link": "https://www.huxiu.com/article/4909714.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 00:57:00 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 11月25日的小鹏科技日上，何小鹏披露了一个数据：通过模型蒸馏，搭载单颗图灵芯片的MONA L05 Max版，保留了双芯片高配版90%以上的智驾能力。 算力砍半，能力只折损不到一成。 这几乎成了今年智驾行业的缩影。一边是华为乾崑ADS SE用基础算力平台把城区辅助驾驶打进20万以内，另一边是比亚迪靠低算力纯视觉方案将高阶智驾下放至10万元级走量市场。 过去几年，汽车行业习惯了用算力数字证明技术肌肉。几百TOPS成了标配，上千TOPS开始往十几万的车上塞。在这个剧本里，芯片厂拿到了订单，车企拿到了卖点，资本市场拿到了单车芯片价值量持续走高的",
-     "source": "虎嗅",
-     "zh": "大算力智驾芯片的价值被高估了？"
     }
    ]
   },
@@ -1984,6 +1928,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3",
+     "link": "https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3/",
+     "pubDate": "Mon, 30 Nov 2026 22:39:33 +0000",
+     "summary": "With today’s release of iOS 27.3 beta 3 and audioOS 27.3 beta 3, Apple has finally enabled Siri AI support on the HomePod mini 2, just over a month after the device hit stores. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3"
+    },
     {
      "title": "Nothing teases ‘Essential’ app launching soon with its new earbuds – here’s what it can do",
      "link": "https://9to5google.com/2026/11/30/nothing-essential-app/",
@@ -2137,14 +2089,6 @@
      "zh": "Google is adding a new way to opt out of its AI training programs"
     },
     {
-     "title": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store",
-     "link": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
-     "pubDate": "Mon, 30 Nov 2026 20:45:27 +0000",
-     "summary": "404 Media reports that Apple has removed an app from the App Store after security researchers discovered that it contained spyware capable of recording ambient audio, tracking users’ locations, and more. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store"
-    },
-    {
      "title": "Paramount+ Premium's Cyber Monday deal drops its monthly fee to $2.99 for two months",
      "link": "https://www.engadget.com/2331475/paramount-plus-premium-cyber-monday-savings-2026/",
      "pubDate": "Mon, 30 Nov 2026 20:40:00 +0000",
@@ -2233,28 +2177,180 @@
    "total": 13,
    "items": [
     {
-     "title": "Los Andes Copper to issue common shares to pay off interest on convertible debentures",
-     "link": "https://seekingalpha.com/news/4677562-los-andes-copper-to-issue-common-shares-to-pay-off-interest-on-convertible-debentures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 17:24:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Los Andes Copper to issue common shares to pay off interest on convertible debentures"
+     "title": "美国再现区域银行倒闭：59亿美元资产银行被接管，公寓贷款风险浮出水面",
+     "link": "https://wallstreetcn.com/articles/3787012",
+     "pubDate": "Tue, 01 Dec 2026 06:43:07 +0800",
+     "summary": "美国地区银行的系统性风险仍未消散。印第安纳州联合信托银行（United Fidelity Bank）被联邦监管机构关闭，成为2024年4月以来规模最大的银行倒闭事件，再次引发市场对商业地产贷款风险的关注。 此次倒闭的直接原因是多户住宅类商业地产贷款大规模恶化。 联合信托银行第三季度监管文件显示，其不良贷款比率在短短三个月内从0.47%升至逾70%，资产质量急剧恶化的速度超出市场预期，也暴露出地区银行信贷风险集中释放的可能性。 First Citizens Bank已介入，以较账面价值低26亿美元的价格收购该行绝大部分资产。美国联邦存款保险公司（FDIC）预计，此次倒闭将给存款保险基金造成约18",
+     "source": "华尔街见闻",
+     "zh": "美国再现区域银行倒闭：59亿美元资产银行被接管，公寓贷款风险浮出水面"
     },
     {
-     "title": "Hyper Bit Technologies to change name to Hyperscale Technologies",
-     "link": "https://seekingalpha.com/news/4677561-hyper-bit-technologies-to-change-name-to-hyperscale-technologies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 17:14:07 -0500",
+     "title": "Sikorsky Aircraft secures $1.8B U.S. Navy contract",
+     "link": "https://seekingalpha.com/news/4677568-sikorsky-aircraft-secures-18b-us-navy-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:38:42 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Hyper Bit Technologies to change name to Hyperscale Technologies"
+     "zh": "Sikorsky Aircraft secures $1.8B U.S. Navy contract"
     },
     {
-     "title": "Grupo Aeroportuario del Sureste to merge with Inversiones y Técnicas Aeroportuarias",
-     "link": "https://seekingalpha.com/news/4677558-grupo-aeroportuario-del-sureste-to-merge-with-inversiones-y-tecnicas-aeroportuarias?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 17:08:08 -0500",
+     "title": "COSCIENS Biopharma issues additional 15% unsecured convertible debentures",
+     "link": "https://seekingalpha.com/news/4677563-cosciens-biopharma-issues-additional-15-percent-unsecured-convertible-debentures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:36:13 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Grupo Aeroportuario del Sureste to merge with Inversiones y Técnicas Aeroportuarias"
+     "zh": "COSCIENS Biopharma issues additional 15% unsecured convertible debentures"
+    },
+    {
+     "title": "nCino Q3 2027 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4677493-ncino-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:35:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "nCino Q3 2027 Earnings Preview"
+    },
+    {
+     "title": "Trip.com Q3 2026 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4677490-trip-com-q3-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:35:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trip.com Q3 2026 Earnings Preview"
+    },
+    {
+     "title": "GitLab Q3 2027 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4677486-gitlab-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:35:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GitLab Q3 2027 Earnings Preview"
+    },
+    {
+     "title": "Cerence Q4 2026 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4677487-cerence-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:35:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cerence Q4 2026 Earnings Preview"
+    },
+    {
+     "title": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
+     "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+     "pubDate": "Mon, 30 Nov 2026 22:34:10 GMT",
+     "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+     "source": "CNBC",
+     "zh": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview"
+    },
+    {
+     "title": "能源早新闻丨伊朗重申：针对核问题的立场十分明确，目前尚未达到可以就此展开谈判的阶段，且浓缩核材料绝不会转移至其他国家",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943390621.html",
+     "pubDate": "Tue, 01 Dec 2026 06:33:57 +0800",
+     "summary": "新闻聚焦 ?国家能源局发布《“ 人工智能 +”能源试点项目清单》。11月30日，国家能源局发布《“ 人工智能 +”能源试点项目清单》，“变电主设备检修决策智能体构建与示范应用”等 93个项目列为“ 人工智能 +”能源试点项目 。 国内新闻 ?国开行 绿色贷款余额超过3.5万亿元 。据新华社11月30日报道，从国家开发 银行 获悉，截至今年10月底，国开行 绿色贷款余额超过3.5万亿元 ，绿色贷款在全部信贷资产中的占比进一步提升，重点支持了绿色基础设施、清洁能源、生态保护和污染防治等领域。 ? 交通运输 部：1—10月 新能源 重卡市场渗透率达39.8% 。据央视新闻11月30日报道，从 交通运",
+     "source": "东方财富股票",
+     "zh": "能源早新闻丨伊朗重申：针对核问题的立场十分明确，目前尚未达到可以就此展开谈判的阶段，且浓缩核材料绝不会转移至其他国家"
+    },
+    {
+     "title": "加州地震扰乱炼油生产！雪佛龙两大核心装置关停 11.8万桶日产能受影响",
+     "link": "http://stock.eastmoney.com/news/1611,202612013943391083.html",
+     "pubDate": "Tue, 01 Dec 2026 06:32:27 +0800",
+     "summary": "美国南加州一场5.0级地震，意外冲击当地炼油生产。 雪佛龙 位于埃尔塞贡多（El Segundo）的炼油厂在地震后触发安全系统，多个加工装置关停并出现大规模火炬燃烧。 Wood Mackenzie报告显示，该厂日产能7.3万桶的催化裂化装置和日产能4.5万桶的加氢裂化装置均已停运，合计涉及11.8万桶/日的加工能力。 此次地震发生在11月28日，震中位于洛杉矶附近。美国地质调查局（USGS）记录到主震及多次余震，其中包括曼哈顿海滩附近一次初步测定为4.5级的地震。地震发生后，埃尔塞贡多炼油厂启动安全火炬放空程序，厂区上空出现明显火焰和烟雾。 雪佛龙 表示，地震触发了炼油厂的安全系统，并启动火炬",
+     "source": "东方财富股票",
+     "zh": "加州地震扰乱炼油生产！雪佛龙两大核心装置关停 11.8万桶日产能受影响"
+    },
+    {
+     "title": "IMF估算人工智能循环融资规模已超1万亿美元，约三分之二由债务支撑",
+     "link": "https://wallstreetcn.com/articles/3787027",
+     "pubDate": "Tue, 01 Dec 2026 06:32:04 +0800",
+     "summary": "人工智能热潮背后积累的金融风险正迅速浮出水面。超过一万亿美元的循环融资、急剧攀升的企业债务发行，以及首批高调违约事件的出现，正在将AI行业从增长叙事推向信用压力测试的前沿。 据国际货币基金组织估算，AI领域循环融资规模已超过1万亿美元，其中约三分之二以债务支撑。 独立市场机构的追踪数据与此相近，估计私募投资者之间形成的多年期循环采购承诺与股权闭环规模在8000亿至9000亿美元之间。 这种人为堆砌收入、重复计算利润的结构，一旦信用市场开始收紧，解绑过程将尤为剧烈。 市场已出现初步裂痕。2026年11月初，马斯克在X平台上指称软银在数据中心燃气轮机订单上出现违约，软银随后否认违约，据《华尔街日报",
+     "source": "华尔街见闻",
+     "zh": "IMF估算人工智能循环融资规模已超1万亿美元，约三分之二由债务支撑"
+    },
+    {
+     "title": "加州地震扰乱炼油生产！雪佛龙两大核心装置关停，11.8万桶日产能受影响",
+     "link": "https://wallstreetcn.com/articles/3787024",
+     "pubDate": "Tue, 01 Dec 2026 06:31:57 +0800",
+     "summary": "美国南加州一场5.0级地震，意外冲击当地炼油生产。雪佛龙位于埃尔塞贡多（El Segundo）的炼油厂在地震后触发安全系统，多个加工装置关停并出现大规模火炬燃烧。 Wood Mackenzie报告显示，该厂日产能7.3万桶的催化裂化装置和日产能4.5万桶的加氢裂化装置均已停运，合计涉及11.8万桶/日的加工能力。 此次地震发生在11月28日，震中位于洛杉矶附近。美国地质调查局（USGS）记录到主震及多次余震，其中包括曼哈顿海滩附近一次初步测定为4.5级的地震。地震发生后，埃尔塞贡多炼油厂启动安全火炬放空程序，厂区上空出现明显火焰和烟雾。 雪佛龙表示，地震触发了炼油厂的安全系统，并启动火炬放空程",
+     "source": "华尔街见闻",
+     "zh": "加州地震扰乱炼油生产！雪佛龙两大核心装置关停，11.8万桶日产能受影响"
+    },
+    {
+     "title": "11月份205款国产游戏获批；米哈游《原神》私服侵权案二审维持原判，4人被判赔230万元｜游戏早参",
+     "link": "http://finance.eastmoney.com/news/11219,202612013943389337.html",
+     "pubDate": "Tue, 01 Dec 2026 06:30:39 +0800",
+     "summary": "｜2026年12月1日 星期二｜ NO.1 11月份205款国产网络游戏获批 11月30日，国家新闻 出版 署公布11月份网络游戏审批信息，共 205款国产游戏、7款进口网络游戏获批 。其中获批的重点国产游戏包括： 网易 《雾海之下》、 三七互娱 《合合小世界》、 哔哩哔哩 《三国火凤燎原》、四三九九《团团大作战》、大梦龙途《大梦小镇》等；进口游戏版号包括 世纪华通 《彩虹岛：经典》、 哔哩哔哩 《坎哩坎哩农场》、成都牧雅辰《纪念碑谷3》等。 点评： 11月版号发放数量维持高位，国产与进口版号同步落地，有助于稳定市场对游戏供给端持续扩容的预期。对游戏板块而言，版号节奏稳定有利于改善行业增长能见",
+     "source": "东方财富股票",
+     "zh": "11月份205款国产游戏获批；米哈游《原神》私服侵权案二审维持原判，4人被判赔230万元｜游戏早参"
+    },
+    {
+     "title": "逐际动力启动X-World全球伙伴计划；字节跳动发布音频创作模型Seed Audio 1.5｜未来商业早参",
+     "link": "http://finance.eastmoney.com/news/11219,202612013943389226.html",
+     "pubDate": "Tue, 01 Dec 2026 06:30:39 +0800",
+     "summary": "｜2026年12月1日 星期二｜ NO.1 字节跳动发布音频创作模型Seed Audio 1.5 11月30日，字节跳动推出新一代音频创作模型Seed Audio 1.5，面向专业音频创作场景实现多项能力升级。据介绍，该模型新增视频参考、音轨拆分能力，单次音频生成时长由2分钟提升至6分钟，同时支持30个语种视频翻配，可保留原人声的音色、情绪、呼吸等细节，适配出海内容生产需求。目前Seed Audio 1.5已接入即梦、剪映等应用，API（应用程序编程接口）即将登陆火山引擎。 点评： Seed Audio 1.5以视频参考和音轨拆分切入影视配声与出海翻配，本质是把音频能力嵌入剪映、即梦的生产流，",
+     "source": "东方财富股票",
+     "zh": "逐际动力启动X-World全球伙伴计划；字节跳动发布音频创作模型Seed Audio 1.5｜未来商业早参"
+    },
+    {
+     "title": "与谷歌相关的能源预付债券项目规模缩减10亿美元",
+     "link": "http://stock.eastmoney.com/news/1611,202612013943390584.html",
+     "pubDate": "Tue, 01 Dec 2026 06:30:13 +0800",
+     "summary": "谷歌母公司字母表的一笔市政能源预付债券发行规模下调10亿美元。不到两周前，投资者需求疲软叠加市场波动，这笔原定30亿美元的债券被迫推迟。周一披露的债券初步文件显示，东南能源管理局将发行三只债券，合计规模20亿美元，资金承接方为字母表，由 高盛 负责承销。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "与谷歌相关的能源预付债券项目规模缩减10亿美元"
+    },
+    {
+     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:30:00 GMT",
+     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+     "source": "MarketWatch",
+     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
+    },
+    {
+     "title": "消息称委内瑞拉代表将任欧佩克理事会主席",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943388568.html",
+     "pubDate": "Tue, 01 Dec 2026 06:29:14 +0800",
+     "summary": "据委内瑞拉方面11月30日消息，该国代表将于2027年1月1日起担任石油输出国组织（欧佩克）理事会主席。 据委内瑞拉石油部消息，委石油部副部长、委驻欧佩克理事拉达梅斯·戈麦斯被任命为欧佩克理事会新一任主席，任期一年。这一任命决定在11月29日举行的欧佩克大会第194次会议上作出。 欧佩克由伊拉克、伊朗、科威特、沙特阿拉伯、委内瑞拉五国于1960年9月在伊拉克首都巴格达发起成立，组织结构分成大会、理事会和秘书处。 欧佩克理事会负责管理欧佩克的日常事务、执行大会决议、起草年度预算报告、审议由秘书长向大会提交的日常事务报告等。理事会主席由大会任命。 美国方面27日援引消息人士的话称，委内瑞拉正在考虑",
+     "source": "东方财富股票",
+     "zh": "消息称委内瑞拉代表将任欧佩克理事会主席"
+    },
+    {
+     "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+     "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:29:00 GMT",
+     "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+     "source": "MarketWatch",
+     "zh": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq."
+    },
+    {
+     "title": "青岛啤酒拟用不超152亿元闲置资金理财及证券投资",
+     "link": "http://stock.eastmoney.com/news/11219,202611303943225618.html",
+     "pubDate": "Tue, 01 Dec 2026 06:28:33 +0800",
+     "summary": "青岛啤酒 拟使用不超152亿元闲置自有资金进行委托理财及证券投资。 11月30日晚间， 青岛啤酒股份 有限公司（ 青岛啤酒 ，600600.SH）公告，公司及全资子公司 青岛啤酒 财务有限责任公司（下称“财务公司”）拟使用闲置自有资金进行委托理财及证券投资。在期限内任一时点，交易金额的上限（含投资收益进行再投资的相关金额） 不超过152亿元 ，且本公司的交易金额上限不超过130亿元，财务公司的交易金额上限不超过43亿元且不超过财务公司资本净额的70%。 其中，本公司拟开展委托理财业务，用于购买安全性高、流动性好、低风险的理财产品（含结构性存款）。财务公司拟开展证券投资业务，用于购买固定收益类有",
+     "source": "东方财富资讯",
+     "zh": "青岛啤酒拟用不超152亿元闲置资金理财及证券投资"
+    },
+    {
+     "title": "外资机构展望2027年中国股市：盈利驱动上行 均衡配置成共识",
+     "link": "http://stock.eastmoney.com/news/11215,202612013943334153.html",
+     "pubDate": "Tue, 01 Dec 2026 06:16:00 +0800",
+     "summary": "近日， 高盛 、 摩根大通 、瑞银、 摩根士丹利 等外资机构陆续发布2027年中国股票市场策略展望。展望来年，外资机构普遍认为，中国资产风险回报不断改善，企业盈利增长以及更合理的估值有望支撑市场结构性机会。与此同时，经历大幅调整的AI科技板块被认为已具备较高安全边际，而“ 均衡配置 ”与“杠铃策略”成为外资机构不约而同的关注点。 盈利增长驱动指数上行 大势研判方面，外资机构预计，盈利增长是2027年中国资本市场主要股指上涨最重要的推动力之一。 其中， 高盛 的整体判断最为乐观。 高盛 首席中国股票策略师刘劲津表示， MSCI中国 指数2027年底的目标价为85点，较当前水平存在 超过20%的上",
+     "source": "东方财富资讯",
+     "zh": "外资机构展望2027年中国股市：盈利驱动上行 均衡配置成共识"
+    },
+    {
+     "title": "全球市场：美股三大指数收涨 纳指涨超1% Anthropic大涨15.86%",
+     "link": "http://stock.eastmoney.com/news/11784,202612013943370442.html",
+     "pubDate": "Tue, 01 Dec 2026 06:15:37 +0800",
+     "summary": "美股市场： 美股三大指数11月30日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨48.79点，收于50823.73点，涨幅为0.1%； 标准普尔 500种股票指数上涨47.24点，收于7344.73点，涨幅为0.65%； 纳斯达克 综合 指数上涨349.71点，收于24479.21点，涨幅为1.45%。11月，纳指累跌3.77%，标普500指数累跌3.10%，道指累跌1.83%，纳指月线2连跌， 标普500指数 月线3连跌 。 “科技七巨头”整体上涨，内部走势分化。 谷歌-A 涨7.35%， 特斯拉 涨3.43%， 亚马逊 涨1.82%， 英伟达 涨1.37%，Meta涨0.72",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数收涨 纳指涨超1% Anthropic大涨15.86%"
+    },
+    {
+     "title": "“AI股神”激进预言 马斯克回应：超级智能将超越人类 但投资时机至关重要",
+     "link": "http://simujigou.eastmoney.com/news/11065,202611303943073893.html",
+     "pubDate": "Tue, 01 Dec 2026 06:13:40 +0800",
+     "summary": "马斯克围绕AI发展方向及投资决策连续发表评论。 当地时间11月29日， 特斯拉 CEO埃隆·马斯克围绕投资机构“态势感知”（Situational Awareness LP，简称SALP）及其创始人利奥波德·阿申布伦纳（Leopold Aschenbrenner）发表多条评论。这场讨论涉及该基金 第三季度的巨额亏损 、阿申布伦纳对AI发展的激进预测，以及 超级智能可能给传统企业带来的冲击 。 公开信息显示，阿申布伦纳曾任职OpenAI，2024年创立SALP，因激进的超级智能预判被称作 “AI股神”，该基金主打AI多空交易。 马斯克起初回应了一位X用户于11月28日发布的一条帖子。该用户提到，",
+     "source": "东方财富资讯",
+     "zh": "“AI股神”激进预言 马斯克回应：超级智能将超越人类 但投资时机至关重要"
     },
     {
      "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
@@ -2265,20 +2361,28 @@
      "zh": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda"
     },
     {
+     "title": "12月1日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "http://finance.eastmoney.com/news/1621,202612013943320111.html",
+     "pubDate": "Tue, 01 Dec 2026 06:03:48 +0800",
+     "summary": "12月1日(星期二)，今日报刊头条主要内容精华如下： 上海证券报 优化类“平准基金”功能 持续增强“国家队”稳市底气 11月27日召开的国务院常务会议提出，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量。在业内人士看来，国常会提出“‘国家队’稳市作用”“类‘平准基金’功能”等，表明相关稳市机制从应急性举措转向常态化、制度化安排，并释放出存量与增量政策协同发力、稳市工具箱持续充实的积极信号，增强“国家队”稳市底气。 外资机构展望2027年中国股市：盈利驱动上行 均衡配置成",
+     "source": "东方财富资讯",
+     "zh": "12月1日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
+     "title": "同业活期存款利率将下调约15BP 影响几何？",
+     "link": "http://bank.eastmoney.com/news/1174,202611303943235962.html",
+     "pubDate": "Tue, 01 Dec 2026 06:03:27 +0800",
+     "summary": "《每日经济新闻》记者（以下简称每经记者）从 银行 人士处获悉，根据市场利率定价自律机制相关要求，自12月1日起， 同业活期存款利率将由1.4%左右下调至1.25%左右 ， 下调幅度约15个基点 。 据 国联民生 证券研究所测算，2026年三季度末， 银行 体系同业存款规模约42万亿元，其中上市 银行 约34.6万亿元，据此估算 同业活期存款规模约19.5万亿元 。 同业存款体量庞大，是银行与 非银金融 机构之间资金往来的重要载体。此番同业活期利率为何调整？定价变动将如何影响银行负债结构？又会对非银机构的资金配置行为带来哪些影响？ 为何调整？政策利率“换锚”后的顺势而为 2024年11月，市场利",
+     "source": "东方财富资讯",
+     "zh": "同业活期存款利率将下调约15BP 影响几何？"
+    },
+    {
      "title": "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses",
      "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
      "pubDate": "Mon, 30 Nov 2026 22:02:52 GMT",
      "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
      "source": "CNBC",
      "zh": "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses"
-    },
-    {
-     "title": "Cango Inc. GAAP EPS of $0.03 beats by $0.30, revenue of $27.12M misses by $4.91M",
-     "link": "https://seekingalpha.com/news/4677559-cango-inc-gaap-eps-of-0_03-beats-by-0_30-revenue-of-27_12m-misses-by-4_91m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 17:02:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cango Inc. GAAP EPS of $0.03 beats by $0.30, revenue of $27.12M misses by $4.91M"
     },
     {
      "title": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties",
@@ -2297,30 +2401,6 @@
      "zh": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
     },
     {
-     "title": "Atlantic American to appeal Nasdaq's delisting decision over filing delays",
-     "link": "https://seekingalpha.com/news/4677557-atlantic-american-to-appeal-nasdaq-delisiting-decision-over-filing-delays?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:59:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Atlantic American to appeal Nasdaq's delisting decision over filing delays"
-    },
-    {
-     "title": "欧佩克+内部分歧难解 国际油价料录得6月以来首次月度下跌",
-     "link": "http://futures.eastmoney.com/news/11233,202611303943224363.html",
-     "pubDate": "Tue, 01 Dec 2026 05:58:30 +0800",
-     "summary": "国际油价录得6月以来首次月度下跌。此前，欧佩克+未能在周末举行的会议上就关键问题达成一致。 欧佩克+是由石油输出国组织（欧佩克）与俄罗斯等非欧佩克产油国组成的联盟，其原油产量约占全球原油总产量的四成。 截至发稿，布伦特原油2月 期货 价格下跌1.20%，至每桶90.68美元；美国西得克萨斯中质原油（WTI）1月 期货 价格下跌0.61%，至每桶82.57美元。 布伦特原油和WTI原油11月累计跌幅预计分别为18%和19% ，均录得6月以来首次月度下跌。 由于中东石油出口恢复，国际油价本月大幅下跌。不过，霍尔木兹海峡发生油轮遇袭事件，以及沙特阿拉伯能源设施和 港口 遭到袭击，限制了油价跌幅。 这",
-     "source": "东方财富资讯",
-     "zh": "欧佩克+内部分歧难解 国际油价料录得6月以来首次月度下跌"
-    },
-    {
-     "title": "Trump Media completes repurchase of $883.5M in outstanding convertible notes",
-     "link": "https://seekingalpha.com/news/4677543-trump-media-completes-repurchase-of-8835m-in-outstanding-convertible-notes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:58:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump Media completes repurchase of $883.5M in outstanding convertible notes"
-    },
-    {
      "title": "These were the worst-performing stocks during a November marked by market mood swings",
      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 21:56:00 GMT",
@@ -2329,148 +2409,12 @@
      "zh": "These were the worst-performing stocks during a November marked by market mood swings"
     },
     {
-     "title": "美股见底信号+1？11月内部人士买卖比创18个月新高",
-     "link": "http://stock.eastmoney.com/news/11228,202611303943279431.html",
-     "pubDate": "Tue, 01 Dec 2026 05:52:09 +0800",
-     "summary": "就在美股多头旗帜 摩根士丹利 高喊“新一轮上涨行情正在启动”之际，又有新的利好信号闪烁：在标普500指数一度跌入回调区间的11月，上市公司 内部人士正在以近18个月未见的程度买入自家股票 。 据媒体援引Washington&nbsp;Service汇编的数据显示，11月至今，约585家公司出现内部人士买入自家股票的交易，推动 买卖比升至0.56 。上一次出现如此高的水平是在2025年5月，当时美股刚刚经历关税风波的混乱，引发标普500指数急跌后反弹。 作为背景，在美股的内部人士交易中，卖方数量通常多于买方，因为高管通常需要减持股票“补贴家用”。因此，这些最了解公司业务的人自掏腰包买入，可以被视",
-     "source": "东方财富资讯",
-     "zh": "美股见底信号+1？11月内部人士买卖比创18个月新高"
-    },
-    {
      "title": "US tech stocks rise at end of bruising month",
      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
      "pubDate": "Mon, 30 Nov 2026 21:51:01 GMT",
      "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
      "source": "Financial Times",
      "zh": "US tech stocks rise at end of bruising month"
-    },
-    {
-     "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-     "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:50:00 GMT",
-     "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
-     "source": "MarketWatch",
-     "zh": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear."
-    },
-    {
-     "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
-     "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:48:00 GMT",
-     "summary": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
-     "source": "MarketWatch",
-     "zh": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it."
-    },
-    {
-     "title": "四部门重磅发布！《生物制造产业发展“十五五”规划》及解读来了",
-     "link": "http://finance.eastmoney.com/news/1350,202611303943348766.html",
-     "pubDate": "Tue, 01 Dec 2026 05:42:57 +0800",
-     "summary": "工业和信息化部等四部门11月30日对外发布《生物制造产业发展“十五五”规划》。《规划》提出，到2030年，我国生物制造产值规模力争 较“十四五”末翻一番 ，产业体系完整性、先进性进一步提升，成为重要生产方式。重点生产企业研发投入强度达5%，形成一批在全球率先产业化并实现10亿元产值的创新型产品。培育形成10个年营业收入超500亿元、20个年营业收入超百亿元的特色产业集聚区。新产品上市周期明显加快，制修订20项以上基础通用标准、100项以上产品标准，培育一批知名品牌。 生物制造是利用微生物、细胞、酶等生命体或生物活性成分制造目标物质的生产方式，可广泛用于食品、制药、 化妆品 、 新材料 等领域，",
-     "source": "东方财富资讯",
-     "zh": "四部门重磅发布！《生物制造产业发展“十五五”规划》及解读来了"
-    },
-    {
-     "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
-     "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:36:00 GMT",
-     "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
-     "source": "MarketWatch",
-     "zh": "Micron’s stock took a beating in November. Here’s how December could change its fortunes."
-    },
-    {
-     "title": "12月1日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "http://finance.eastmoney.com/news/1621,202612013943320111.html",
-     "pubDate": "Tue, 01 Dec 2026 05:30:48 +0800",
-     "summary": "12月1日(星期二)，今日报刊头条主要内容精华如下： 上海证券报 优化类“平准基金”功能 持续增强“国家队”稳市底气 11月27日召开的国务院常务会议提出，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量。在业内人士看来，国常会提出“‘国家队’稳市作用”“类‘平准基金’功能”等，表明相关稳市机制从应急性举措转向常态化、制度化安排，并释放出存量与增量政策协同发力、稳市工具箱持续充实的积极信号，增强“国家队”稳市底气。 外资机构展望2027年中国股市：盈利驱动上行 均衡配置成",
-     "source": "东方财富资讯",
-     "zh": "12月1日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
-     "title": "Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响",
-     "link": "https://wallstreetcn.com/articles/3787017",
-     "pubDate": "Tue, 01 Dec 2026 05:24:43 +0800",
-     "summary": "Anthropic即将宣布一项重大密码学突破——其AI系统发现了破解ML-KEM加密算法的方法，而该标准正是美国政府为抵御量子计算威胁而力推的新一代加密基石。与此同时，Anthropic还宣布推迟下一代模型的训练计划，以提升安全标准。 据媒体报道，Anthropic预计将正式公布这一与后量子加密安全相关的发现。ML-KEM由美国国家标准与技术研究院（NIST）推广采用，广泛应用于从Signal到亚马逊、再到美国国家安全局在内的众多云服务商、VPN及通讯平台。 此次漏洞的曝光，意味着上述机构将不得不寻找替代方案以保障数据安全。 值得注意的是，这一突破的即时威胁有限——Anthropic发现的是一",
-     "source": "华尔街见闻",
-     "zh": "Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响"
-    },
-    {
-     "title": "11月大宗商品全线下挫：油价6月以来首次月度下跌，铜价创十五年最差月度表现",
-     "link": "https://wallstreetcn.com/articles/3787025",
-     "pubDate": "Tue, 01 Dec 2026 05:19:02 +0800",
-     "summary": "11月全球大宗商品市场遭遇显著抛售，能源与基本金属板块普遍承压，创下年内最差月度表现之一。 原油市场出现6月以来的首次月度下跌，WTI原油期货主力合约单月累计下跌18.2%，报82.74美元/桶，布伦特原油单月跌幅亦达到18%。 中东原油出口的持续恢复及全球供应过剩预期，正在逐步抵消地缘冲突带来的风险溢价。 周一基本金属板块同步走弱，其中伦铜（LME期铜）收跌156美元，报12094美元/吨，11月累计下跌14%，创下2011年9月以来的最大单月跌幅。 市场对人工智能（AI）资本开支热潮的重新评估，叠加美元指数走强，成为拖累工业金属的核心因素。 供应过剩预期升温，国际油价终结五个月连涨 尽管中",
-     "source": "华尔街见闻",
-     "zh": "11月大宗商品全线下挫：油价6月以来首次月度下跌，铜价创十五年最差月度表现"
-    },
-    {
-     "title": "东方财富财经早餐 12月1日周二",
-     "link": "http://finance.eastmoney.com/news/1344,202611303943214321.html",
-     "pubDate": "Tue, 01 Dec 2026 05:17:12 +0800",
-     "summary": "每日精选 部分腿式 机器人 相关物项实施出口管制： 商务部、海关总署公告2026年第63号， 公布对部分腿式 机器人 相关物项实施出口管制的决定 。公告自2026年12月29日起正式实施。出口经营者出口上述物项应当依照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》的相关规定向国务院商务主管部门申请许可。 生物制造产业发展“十五五”规划 ： 工信部等四部门11月30日对外发布《生物制造产业发展“十五五”规划》。规划提出，到2030年， 我国生物制造产值规模力争较“十四五”末翻一番，产业体系完整性、先进性进一步提升 ，成为重要生产方式。重点生产企业研发投入强度达5%，形成一批在",
-     "source": "东方财富资讯",
-     "zh": "东方财富财经早餐 12月1日周二"
-    },
-    {
-     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-     "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-     "pubDate": "Mon, 30 Nov 2026 21:16:20 GMT",
-     "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
-     "source": "CNBC",
-     "zh": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs"
-    },
-    {
-     "title": "全球市场：美股三大指数收涨 纳指涨超1% Anthropic大涨15.86%",
-     "link": "http://stock.eastmoney.com/news/11784,202612013943370442.html",
-     "pubDate": "Tue, 01 Dec 2026 05:15:37 +0800",
-     "summary": "美股市场： 美股三大指数11月30日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨48.79点，收于50823.73点，涨幅为0.1%； 标准普尔 500种股票指数上涨47.24点，收于7344.73点，涨幅为0.65%； 纳斯达克 综合 指数上涨349.71点，收于24479.21点，涨幅为1.45%。11月，纳指累跌3.77%，标普500指数累跌3.10%，道指累跌1.83%，纳指月线2连跌， 标普500指数 月线3连跌 。 “科技七巨头”整体上涨，内部走势分化。 谷歌-A 涨7.35%， 特斯拉 涨3.43%， 亚马逊 涨1.82%， 英伟达 涨1.37%，Meta涨0.72",
-     "source": "东方财富资讯",
-     "zh": "全球市场：美股三大指数收涨 纳指涨超1% Anthropic大涨15.86%"
-    },
-    {
-     "title": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
-     "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-     "pubDate": "Mon, 30 Nov 2026 21:11:33 GMT",
-     "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
-     "source": "CNBC",
-     "zh": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview"
-    },
-    {
-     "title": "Bloom Energy暴涨！SpaceX拟采用其燃料电池，总容量达4.3吉瓦",
-     "link": "https://wallstreetcn.com/articles/3787026",
-     "pubDate": "Tue, 01 Dec 2026 05:09:25 +0800",
-     "summary": "SpaceX计划在其德克萨斯州星际基地（Starbase）的超算设施引入Bloom Energy Corp.的燃料电池系统，总装机容量相当于逾四座传统核电站，这一尚未公开披露的合作关系由此首次浮出水面。 据彭博， SpaceX于11月13日向德克萨斯州环境质量委员会提交的空气质量许可申请显示，该设施Bloom Energy燃料电池的装机容量约为4.3吉瓦，相当于四座传统核反应堆的发电能力。 SpaceX在申请中披露，该数据中心的用途是为其计划中的Starmind轨道数据中心卫星网络训练人工智能模型。 上周，美国联邦通信委员会（FCC）已批准SpaceX为Starmind项目发射100万颗卫星。",
-     "source": "华尔街见闻",
-     "zh": "Bloom Energy暴涨！SpaceX拟采用其燃料电池，总容量达4.3吉瓦"
-    },
-    {
-     "title": "Netflix taps seasoned WBD execs for new film label",
-     "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-     "pubDate": "Mon, 30 Nov 2026 20:58:36 GMT",
-     "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
-     "source": "CNBC",
-     "zh": "Netflix taps seasoned WBD execs for new film label"
-    },
-    {
-     "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-     "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-     "pubDate": "Mon, 30 Nov 2026 19:55:38 GMT",
-     "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
-     "source": "CNBC",
-     "zh": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving"
-    },
-    {
-     "title": "OpenAI提议为超级智能设定能力上限，要求保障措施先行",
-     "link": "https://wallstreetcn.com/articles/3787023",
-     "pubDate": "Tue, 01 Dec 2026 03:51:09 +0800",
-     "summary": "OpenAI联合创始人Sam Altman与Greg Brockman提出对AI的超级智能水平设定上限，并要求在突破每一个能力阈值之前，必须证明已具备充分的保障措施。 11月30日，OpenAI联合创始人Sam Altman与Greg Brockman联合发文《People must remain in control of the future》，提出 应对超级智能的能力相对于人类的程度设定不断演进的限制，并要求AI开发商在突破特定能力阈值前提供充分保障措施证明。 根据这份声明，OpenAI认为， 即便是经过完美对齐的AI系统，一旦其能力远超人类理解范围，也可能超出人类控制。 公司明确表示：",
-     "source": "华尔街见闻",
-     "zh": "OpenAI提议为超级智能设定能力上限，要求保障措施先行"
-    },
-    {
-     "title": "伊拉克否认考虑退出欧佩克，称产能评估分歧不构成与沙特的争端",
-     "link": "https://wallstreetcn.com/articles/3787022",
-     "pubDate": "Tue, 01 Dec 2026 02:58:47 +0800",
-     "summary": "伊拉克与沙特阿拉伯围绕石油产能评估的分歧，将欧佩克+联盟内部的深层矛盾推至台前。 周一，路透社消息人士披露伊拉克正考虑暂停乃至退出欧佩克成员资格后， 伊拉克石油部随即发表声明予以否认，称相关报道\"不能反映欧佩克近期部长级会议的实际情况和结果\"，并强调其在产能评估问题上的立场\"纯属技术性\"，不构成与沙特的争端。 这场风波源于周日欧佩克+会议上的僵局——由于伊拉克阻止通过产能评估，各方未能就2027年产出政策达成共识。 伊拉克副总理Mohsen al-Mandalawi周一表示， 该国正寻求将石油生产配额提升至每日590万桶。伊拉克方面认为，欧佩克对其产能的初步评估值——每日490万桶——过低，并",
-     "source": "华尔街见闻",
-     "zh": "伊拉克否认考虑退出欧佩克，称产能评估分歧不构成与沙特的争端"
     }
    ]
   },

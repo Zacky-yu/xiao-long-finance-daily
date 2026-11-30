@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 04:12:15",
+ "generated_at": "2026/12/1 04:32:08",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+     "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+     "pubDate": "Mon, 30 Nov 2026 20:09:28 +0000",
+     "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+     "source": "TechCrunch AI",
+     "zh": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future."
+    },
     {
      "title": "Bringing climate risk into focus with GenFocal",
      "link": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
@@ -90,12 +98,12 @@ window.INDUSTRY_DATA = {
      "zh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
     },
     {
-     "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-     "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-     "pubDate": "Mon, 30 Nov 2026 15:05:53 +0000",
-     "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-     "source": "TechCrunch AI",
-     "zh": "Apple strikes deals with news publishers to make Siri AI more useful"
+     "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
+     "link": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
+     "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+     "summary": "Data scientist is still one of tech’s most sought-after roles, but the job description of 2026 looks very different from what it did even two years ago. Here’s how to build toward it.",
+     "source": "KDnuggets",
+     "zh": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)"
     },
     {
      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
@@ -120,6 +128,14 @@ window.INDUSTRY_DATA = {
      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
      "source": "MIT Tech Review AI",
      "zh": "Greater Zurich: A frontier lab for physical AI"
+    },
+    {
+     "title": "5 Useful Python Scripts for Building Your First AI Agent",
+     "link": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
+     "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
+     "summary": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
+     "source": "KDnuggets",
+     "zh": "5 Useful Python Scripts for Building Your First AI Agent"
     },
     {
      "title": "实测腾讯AI原生语音助手：说得乱七八糟，写得明明白白",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研"
-    },
-    {
-     "title": "悬案告破！HungerG真身曝光：阶跃Step 5",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=2&sn=1bc55009c5868d106d62df6a709f4f48",
-     "pubDate": "Mon, 30 Nov 2026 12:39:00 +0800",
-     "summary": "全网猜了一周的「AI 圈最大悬案」，今天，终于破案了。",
-     "source": "新智元",
-     "zh": "悬案告破！HungerG真身曝光：阶跃Step 5"
-    },
-    {
-     "title": "打穿谷歌Genie 4！成立4个月的中国黑马亮出「真」物理世界模拟器",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=1&sn=a09a0bef749416bd94dc4f618ff7d4b8",
-     "pubDate": "Mon, 30 Nov 2026 12:39:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "打穿谷歌Genie 4！成立4个月的中国黑马亮出「真」物理世界模拟器"
     }
    ]
   },
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Macfox EL-X7 E-Bike Is Way Cool For School",
+     "link": "https://cleantechnica.com/2026/11/30/macfox-el-x7-e-bike-is-way-cool-for-school/",
+     "pubDate": "Mon, 30 Nov 2026 20:02:13 +0000",
+     "summary": "This is a sponsored post. From time to time, those of us who toil away inside CleanTechnica’s global headquarters get a chance to test various products supplied by our sponsors. One that came my way recently was the Macfox EL-X7, a moped-style beast with meaty 20 inch Macfox branded tires ... [conti",
+     "source": "CleanTechnica",
+     "zh": "Macfox EL-X7 E-Bike Is Way Cool For School"
+    },
+    {
      "title": "How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It",
      "link": "https://oilprice.com/Energy/Crude-Oil/How-Baghdad-Just-Killed-Kurdistans-Oil-Dream-And-Why-Trump-Allowed-It.html",
      "pubDate": "Mon, 30 Nov 2026 14:00:00 -0600",
@@ -1072,14 +1080,6 @@ window.INDUSTRY_DATA = {
      "summary": "Seven renewable energy projects, each including BESS, entered Australia's EPBC Act process over the past week.",
      "source": "Energy Storage News",
      "zh": "2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia"
-    },
-    {
-     "title": "The best battery site in Spain already has a solar plant on it",
-     "link": "https://www.energy-storage.news/the-best-battery-site-in-spain-already-has-a-solar-plant-on-it/",
-     "pubDate": "Mon, 30 Nov 2026 09:40:49 +0000",
-     "summary": "Already-connected solar PV plants are a great opportunity for deploying BESS in Spain, writes Ignacio López Martín from developer Capflex Energía.",
-     "source": "Energy Storage News",
-     "zh": "The best battery site in Spain already has a solar plant on it"
     }
    ]
   },
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
+     "link": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday",
+     "pubDate": "Mon, 30 Nov 2026 20:21:57 +0000",
+     "summary": "The OG Canon EOS R5 is, insanely, $899 cheaper at Amazon this Cyber Monday and it's absolutely perfect for astrophotography and general shooting.",
+     "source": "Space.com",
+     "zh": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday"
+    },
+    {
      "title": "Could there be life on icy moons in our solar system like Europa?",
      "link": "https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa",
      "pubDate": "Mon, 30 Nov 2026 20:00:00 +0000",
@@ -1328,14 +1336,6 @@ window.INDUSTRY_DATA = {
      "summary": "Our best smart telescope for versatility is great for beginners thanks to sharp autofocus, automatic tracking and easy astrophotography of a wide range of night sky objects. It's now discounted for Cyber Monday.",
      "source": "Space.com",
      "zh": "Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday"
-    },
-    {
-     "title": "'Star Wars: Starfighter' gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights",
-     "link": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
-     "pubDate": "Mon, 30 Nov 2026 18:11:28 +0000",
-     "summary": "After \"The Mandalorian & Grogu\" failed to impress, Star Wars is plotting a return to the big screen that’s leaving familiar territory behind.",
-     "source": "Space.com",
-     "zh": "'Star Wars: Starfighter' gets its 1st teaser trailer, showing off Ryan Gosling in high-speed dogfights"
     },
     {
      "title": "Hubble Studies Galaxy Similar to Milky Way",
@@ -1538,6 +1538,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+     "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+     "pubDate": "Mon, 30 Nov 2026 15:18:59 -0500",
+     "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+     "source": "BleepingComputer",
+     "zh": "German drugstore dm discloses Bazaarvoice customer data breach"
+    },
+    {
      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
      "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
      "pubDate": "Mon, 30 Nov 2026 19:15:23 GMT",
@@ -1674,14 +1682,6 @@ window.INDUSTRY_DATA = {
      "zh": "Com group leader gets 14.5 years for blackmailing young girls"
     },
     {
-     "title": "RuneScape dev discloses breach, warns players to change passwords",
-     "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-     "pubDate": "Mon, 30 Nov 2026 05:10:14 -0500",
-     "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-     "source": "BleepingComputer",
-     "zh": "RuneScape dev discloses breach, warns players to change passwords"
-    },
-    {
      "title": "Boston Scientific Data Breach Exposes 177,000 People",
      "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
      "pubDate": "Mon, 30 Nov 2026 10:02:45 +0000",
@@ -1738,12 +1738,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-     "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-     "pubDate": "Mon, 30 Nov 2026 20:09:28 +0000",
-     "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-     "source": "TechCrunch",
-     "zh": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future."
+     "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor&apos;s agent harness and third-party models (Grok)",
+     "link": "https://www.techmeme.com/261130/p42#a261130p42",
+     "pubDate": "Mon, 30 Nov 2026 15:15:03 -0500",
+     "summary": "Grok : SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor's agent harness and third-party models &nbsp; &mdash;&nbsp; SpaceXSI's and Cursor's coding products come together under the Grok Build brand.&nbsp; &mdash;&nbsp; Get Grok Buil",
+     "source": "Techmeme",
+     "zh": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor&apos;s agent harness and third-party models (Grok)"
+    },
+    {
+     "title": "Amazon takes another shot at productivity software, this time with AI agents",
+     "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+     "pubDate": "Mon, 30 Nov 2026 20:13:36 +0000",
+     "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+     "source": "Ars Technica",
+     "zh": "Amazon takes another shot at productivity software, this time with AI agents"
+    },
+    {
+     "title": "Sources: House GOP excluded the Intelligence Committee from Tuesday&apos;s closed-door Jensen Huang briefing, limiting it to Foreign Affairs and China Select panels (Axios)",
+     "link": "https://www.techmeme.com/261130/p41#a261130p41",
+     "pubDate": "Mon, 30 Nov 2026 15:10:02 -0500",
+     "summary": "Axios : Sources: House GOP excluded the Intelligence Committee from Tuesday's closed-door Jensen Huang briefing, limiting it to Foreign Affairs and China Select panels &nbsp; &mdash;&nbsp; House Republicans have excised the Intelligence Committee from Tuesday's closed-door briefing with recently re-",
+     "source": "Techmeme",
+     "zh": "Sources: House GOP excluded the Intelligence Committee from Tuesday&apos;s closed-door Jensen Huang briefing, limiting it to Foreign Affairs and China Select panels (Axios)"
     },
     {
      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
@@ -1752,6 +1768,14 @@ window.INDUSTRY_DATA = {
      "summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
      "source": "WIRED",
      "zh": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear"
+    },
+    {
+     "title": "CrowdGPT – A Collaboratively Trained AI",
+     "link": "https://www.crowdgpt.net/",
+     "pubDate": "Mon, 30 Nov 2026 19:48:01 +0000",
+     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "CrowdGPT – A Collaboratively Trained AI"
     },
     {
      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
@@ -1773,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "link": "https://scottaaronson.blog/?p=10405",
      "pubDate": "Mon, 30 Nov 2026 19:38:04 +0000",
-     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 10 # Comments: 1",
      "source": "Hacker News",
      "zh": "Quantum Quasi-polynomial algorithms for lattice problems"
     },
@@ -1789,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
      "link": "https://devicedaw.github.io/",
      "pubDate": "Mon, 30 Nov 2026 19:18:14 +0000",
-     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 5 # Comments: 1",
+     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 8 # Comments: 1",
      "source": "Hacker News",
      "zh": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
     },
@@ -1797,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
      "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
      "pubDate": "Mon, 30 Nov 2026 19:15:22 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 70 # Comments: 13",
+     "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 100 # Comments: 24",
      "source": "Hacker News",
      "zh": "Philip Emanuel Weidmann, developer of Heretic, found dead"
     },
@@ -1821,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
      "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
      "pubDate": "Mon, 30 Nov 2026 18:56:37 +0000",
-     "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 26 # Comments: 8",
+     "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 37 # Comments: 19",
      "source": "Hacker News",
      "zh": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"
     },
@@ -1869,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "A 5090 has more transistors than existed on the planet in 1972",
      "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
      "pubDate": "Mon, 30 Nov 2026 18:28:15 +0000",
-     "summary": "Article URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 160 # Comments: 58",
+     "summary": "Article URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 174 # Comments: 66",
      "source": "Hacker News",
      "zh": "A 5090 has more transistors than existed on the planet in 1972"
     },
@@ -1888,30 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
      "source": "Ars Technica",
      "zh": "The Star Wars: Starfighter teaser is finally here"
-    },
-    {
-     "title": "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030 (Associated Press)",
-     "link": "https://www.techmeme.com/261130/p36#a261130p36",
-     "pubDate": "Mon, 30 Nov 2026 13:15:00 -0500",
-     "summary": "Associated Press : Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030 &nbsp; &mdash;&nbsp; Nvidia on Monday announced a &ldquo;massive&rdquo; build-out of its artificial intelligence infrastructure ",
-     "source": "Techmeme",
-     "zh": "Nvidia announces an AI infrastructure buildout in Israel, working with Crusoe, Highrise AI, Nebius, and SDS AI to deploy 200,000+ advanced chips by 2030 (Associated Press)"
-    },
-    {
-     "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
-     "link": "https://twitter.com/andrewjscott/status/2127358922671497266",
-     "pubDate": "Mon, 30 Nov 2026 18:13:02 +0000",
-     "summary": "Article URL: https://twitter.com/andrewjscott/status/2127358922671497266 Comments URL: https://news.ycombinator.com/item?id=50703573 Points: 100 # Comments: 42",
-     "source": "Hacker News",
-     "zh": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago"
-    },
-    {
-     "title": "Researchers: UltraMob, a government spyware tool developed by Italy&apos;s Robco remained on Apple&apos;s App Store for six months, disguised as a network utility app (Lorenzo Franceschi-Bicchierai/404 Media)",
-     "link": "https://www.techmeme.com/261130/p35#a261130p35",
-     "pubDate": "Mon, 30 Nov 2026 13:05:03 -0500",
-     "summary": "Lorenzo Franceschi-Bicchierai / 404 Media : Researchers: UltraMob, a government spyware tool developed by Italy's Robco remained on Apple's App Store for six months, disguised as a network utility app &nbsp; &mdash;&nbsp; Researchers found what they call &ldquo;UltraMob,&rdquo; a piece of government",
-     "source": "Techmeme",
-     "zh": "Researchers: UltraMob, a government spyware tool developed by Italy&apos;s Robco remained on Apple&apos;s App Store for six months, disguised as a network utility app (Lorenzo Franceschi-Bicchierai/404 Media)"
     },
     {
      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
@@ -1954,14 +1954,6 @@ window.INDUSTRY_DATA = {
      "zh": "UK says cyberattack on pensions department was ‘AI-enabled’"
     },
     {
-     "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-     "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-     "pubDate": "Mon, 30 Nov 2026 17:22:08 +0000",
-     "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-     "source": "Ars Technica",
-     "zh": "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
-    },
-    {
      "title": "大算力智驾芯片的价值被高估了？",
      "link": "https://www.huxiu.com/article/4909714.html?f=rss",
      "pubDate": "Tue, 01 Dec 2026 00:57:00 +0800",
@@ -1976,6 +1968,14 @@ window.INDUSTRY_DATA = {
      "summary": "Always wanted a Sonos speaker but scared off by the price? Cyber Monday is one of the best times to shop the brand.",
      "source": "WIRED",
      "zh": "The Best Cyber Monday Sonos Deals (2026): Up to 34% Off"
+    },
+    {
+     "title": "最先被AI 淘汰的，可能正是最早用AI 跑通生意的人",
+     "link": "https://www.huxiu.com/article/4909713.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 00:29:08 +0800",
+     "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust，原文标题：《最先被 AI 淘汰的，可能正是最早用 AI 跑通生意的人｜不懂经网站》 这两年最流行的一句鸡汤，大概是：“淘汰你的不是AI，是比你更会用AI的人。” 这句话听上去既清醒又励志，让无数人连夜买课、学提示词、研究各种工具组合。但如果落到现实的商业层面，我发现有一个悖论：最先被AI淘汰的，可能恰恰是最早、最会用AI跑通生意的那批人。 这两年，我们身边越来越多人在用AI搞副业、做内容、搭“一人公司”。大家隐隐都有一种兴奋感，觉得生产力终于彻底平权了，个体终于可以靠AI绕开大公司、绕开大平台，一个人就能活成一支队伍，自己当老板。 但",
+     "source": "虎嗅",
+     "zh": "最先被AI 淘汰的，可能正是最早用AI 跑通生意的人"
     }
    ]
   },
@@ -1985,6 +1985,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Soundcore Space A40 noise canceling earbuds are 35% off on Amazon",
+     "link": "https://www.androidauthority.com/soundcore-space-a40-deal-3741439/",
+     "pubDate": "Mon, 30 Nov 2026 20:23:38 +0000",
+     "summary": "Anker's Soundcore Space A40 earbuds with adaptive ANC and LDAC are $28 off on Amazon, down to $51.99.",
+     "source": "Android Authority",
+     "zh": "Soundcore Space A40 noise canceling earbuds are 35% off on Amazon"
+    },
+    {
+     "title": "Our favorite headphones are down $112 for Cyber Monday",
+     "link": "https://www.engadget.com/2331420/sony-wh-1000xm6-cyber-monday-headphone-deal/",
+     "pubDate": "Mon, 30 Nov 2026 20:08:08 +0000",
+     "summary": "Cyber Monday has our favorite Sony noise-canceling headphones at a lower price than usual.",
+     "source": "Engadget",
+     "zh": "Our favorite headphones are down $112 for Cyber Monday"
+    },
     {
      "title": "Deals: here are the top smartphone offers from Amazon's Cyber Monday",
      "link": "https://www.gsmarena.com/deals_here_are_the_top_smartphone_offers_from_amazons_cyber_monday-news-75700.php",
@@ -2090,14 +2106,6 @@ window.INDUSTRY_DATA = {
      "zh": "Samsung Galaxy S27 and S27 Plus could launch in Black, Blue, Light Pink, and White colors"
     },
     {
-     "title": "Samsung Galaxy phones could start warning you to back up data when they get wet",
-     "link": "https://www.androidauthority.com/samsung-water-backups-3741370/",
-     "pubDate": "Mon, 30 Nov 2026 19:22:37 +0000",
-     "summary": "Your phone may be water-resistant, but that's not the same as waterproof.",
-     "source": "Android Authority",
-     "zh": "Samsung Galaxy phones could start warning you to back up data when they get wet"
-    },
-    {
      "title": "Giant collection of Android games and apps on sale for Cyber Monday",
      "link": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
      "pubDate": "Mon, 30 Nov 2026 19:21:44 +0000",
@@ -2120,14 +2128,6 @@ window.INDUSTRY_DATA = {
      "summary": "Fraimic is an E Ink display that works surprisingly well for artwork, but stick to the masterpieces.",
      "source": "Engadget",
      "zh": "Fraimic review: A compelling AI art frame that doesn't need a subscription"
-    },
-    {
-     "title": "Five useful features you will only find on Apple devices",
-     "link": "https://www.engadget.com/2328000/apple-devices-exclusive-features/",
-     "pubDate": "Mon, 30 Nov 2026 19:00:00 +0000",
-     "summary": "One of Apple's biggest strengths is how well all its products work with each other.",
-     "source": "Engadget",
-     "zh": "Five useful features you will only find on Apple devices"
     },
     {
      "title": "9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay",
@@ -2234,6 +2234,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "House intelligence panel leadership dropped from Huang interview",
+     "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+     "pubDate": "Mon, 30 Nov 2026 20:27:54 GMT",
+     "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+     "source": "CNBC",
+     "zh": "House intelligence panel leadership dropped from Huang interview"
+    },
+    {
+     "title": "Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响",
+     "link": "https://wallstreetcn.com/articles/3787017",
+     "pubDate": "Tue, 01 Dec 2026 04:10:35 +0800",
+     "summary": "Anthropic即将宣布一项重大密码学突破——其AI系统发现了破解ML-KEM加密算法的方法，而该标准正是美国政府为抵御量子计算威胁而力推的新一代加密基石。与此同时，Anthropic还宣布推迟下一代模型的训练计划，以提升安全标准。 据媒体报道，Anthropic预计将正式公布这一与后量子加密安全相关的发现。ML-KEM由美国国家标准与技术研究院（NIST）推广采用，广泛应用于从Signal到亚马逊、再到美国国家安全局在内的众多云服务商、VPN及通讯平台。 此次漏洞的曝光，意味着上述机构将不得不寻找替代方案以保障数据安全。 值得注意的是，这一突破的即时威胁有限——Anthropic发现的是一",
+     "source": "华尔街见闻",
+     "zh": "Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响"
+    },
+    {
      "title": "Bond traders are betting on more Fed rate hikes beyond December",
      "link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 20:03:00 GMT",
@@ -2250,20 +2266,20 @@ window.INDUSTRY_DATA = {
      "zh": "Petrobras cut to Neutral at J.P. Morgan on weaker cash return outlook"
     },
     {
+     "title": "厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943359457.html",
+     "pubDate": "Tue, 01 Dec 2026 03:57:41 +0800",
+     "summary": "厄瓜多尔公共卫生部11月30日公布的流行病学报告显示，截至11月21日，厄瓜多尔今年累计报告登革热病例50261例，较去年同期增长38.7%，其中累计死亡病例55例，重症病例380例。 报告称，登革热是当前厄瓜多尔主要的媒介传播传染病之一。今年以来，病例数量已超去年全年水平，波及厄全国24个省中的14个省，主要集中在沿海的瓜亚斯省、马纳维省和洛斯里奥斯省。 当地媒体称，登革热等媒介传播疾病的显著增加与今年厄尔尼诺现象引发的强降雨密切相关。持续降雨和洪涝造成大量积水，为传播相关病毒的伊蚊提供适宜孳生环境，进一步增加病毒传播风险。 厄瓜多尔流行病学家里卡多·卡尼萨雷斯指出，气候变化、城市化进程以及",
+     "source": "东方财富股票",
+     "zh": "厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关"
+    },
+    {
      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
      "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
      "pubDate": "Mon, 30 Nov 2026 19:55:38 GMT",
      "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
      "source": "CNBC",
      "zh": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving"
-    },
-    {
-     "title": "House intelligence panel leadership dropped from Huang interview",
-     "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-     "pubDate": "Mon, 30 Nov 2026 19:54:08 GMT",
-     "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
-     "source": "CNBC",
-     "zh": "House intelligence panel leadership dropped from Huang interview"
     },
     {
      "title": "SpaceX, Booz Allen, Firefly are said to be cut from Golden Dome interceptor contest",
@@ -2290,6 +2306,14 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI提议为超级智能设定能力上限，要求保障措施先行"
     },
     {
+     "title": "黄仁勋国会听证前突生变数：众院情报委员会被移出问询名单",
+     "link": "http://stock.eastmoney.com/news/1611,202612013943359592.html",
+     "pubDate": "Tue, 01 Dec 2026 03:50:25 +0800",
+     "summary": "英伟达 CEO黄仁勋赴国会作证前夕，听证安排突然生变，众议院共和党人缩小了直接询问黄仁勋的议员范围。 据美东时间11月30日周一的多家媒体报道，众议院共和党人决定，将众议院情报委员会的两党领导层从黄仁勋次日的闭门问询名单中移除。这意味着，原本参与问询的三个委员会缩减为两个，能够直接向黄仁勋提问、并知悉相关闭门听证内容的议员范围随之收窄。 根据众议院外交事务委员会11月30日发布的最新通知，黄仁勋将于12月1日接受该委员会及众议院另一特别委员会的闭门转录访谈。情报委员会主席Rick Crawford和民主党首席议员Jim Himes不再列入当天的问询名单。不过，情报委员会表示，已要求通过未来的机",
+     "source": "东方财富股票",
+     "zh": "黄仁勋国会听证前突生变数：众院情报委员会被移出问询名单"
+    },
+    {
      "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
      "link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 19:47:00 GMT",
@@ -2314,12 +2338,36 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI co-founders call for 'evolving limits' on controlling AI"
     },
     {
+     "title": "内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943356189.html",
+     "pubDate": "Tue, 01 Dec 2026 03:38:39 +0800",
+     "summary": "当地时间11月30日，以色列看守政府总理内塔尼亚胡通过社交媒体发表声明说，以色列已批准并签署加沙地带国际稳定部队地位协议，致力于在美国总统特朗普提出有关加沙的全面计划基础上，与所谓加沙“和平委员会”进行合作。 内塔尼亚胡强调，巴勒斯坦伊斯兰抵抗运动（哈马斯）必须立即全面解除武装，否则加沙地带没有未来。他还对联合国方面人士当天在安理会批评以军针对哈马斯的军事行动作出回应，称以方采取行动完全是为了维护以色列安全。 目前，哈马斯方面对此尚未做出回应。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议"
+    },
+    {
+     "title": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943355559.html",
+     "pubDate": "Tue, 01 Dec 2026 03:33:01 +0800",
+     "summary": "WTI原油 期货 结算价报每桶82.4美元，跌幅0.82%.",
+     "source": "东方财富股票",
+     "zh": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%"
+    },
+    {
      "title": "Rio Tinto raised to Buy at UBS after AI-driven selloff",
      "link": "https://seekingalpha.com/news/4677489-rio-tinto-raised-to-buy-at-ubs-after-ai-driven-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 30 Nov 2026 14:33:00 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Rio Tinto raised to Buy at UBS after AI-driven selloff"
+    },
+    {
+     "title": "WTI原油期货结算价报每桶82.4美元，跌幅0.82%",
+     "link": "http://finance.eastmoney.com/news/11233,202612013943356625.html",
+     "pubDate": "Tue, 01 Dec 2026 03:31:49 +0800",
+     "summary": "WTI原油 期货 结算价报每桶82.4美元，跌幅0.82%. （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "WTI原油期货结算价报每桶82.4美元，跌幅0.82%"
     },
     {
      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
@@ -2354,6 +2402,14 @@ window.INDUSTRY_DATA = {
      "zh": "The domestic box office is on track to top $10B for the first time since 2019"
     },
     {
+     "title": "利好来了！万亿级大市场！四部门重要部署→",
+     "link": "http://finance.eastmoney.com/news/1352,202612013943355621.html",
+     "pubDate": "Tue, 01 Dec 2026 03:17:40 +0800",
+     "summary": "记者11月30日获悉，为推动生物制造产业高质量发展，工业和信息化部、国家发展改革委、 教育 部、中国科学院四部门近日印发《生物制造产业发展“十五五”规划》（以下简称《规划》）。专家介绍，近年来我国生物制造产业产值规模已突破 1.1万亿元 。下一步，要从强化战略规划引领、分类提升创新能力等方面推动产业发展。 生物制造是利用微生物、细胞、酶等生命体或生物活性成分制造目标物质的生产方式。可广泛用于食品、制药、 化妆品 、 新材料 等领域，与传统物理、化学等生产方式具有根本性区别，能够大幅拓展工业生产的产品种类，同时极大提升效率、降低成本、减少石油等化石原料依赖，将对未来物质生产形成变革性影响。 发展",
+     "source": "东方财富股票",
+     "zh": "利好来了！万亿级大市场！四部门重要部署→"
+    },
+    {
      "title": "This biotech’s stock rocketed 86% after lung-cancer drug outperforms Merck’s Keytruda",
      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 19:05:00 GMT",
@@ -2365,7 +2421,7 @@ window.INDUSTRY_DATA = {
      "title": "美股三大指数集体上涨 纳指涨超1% 存储板块走强",
      "link": "http://finance.eastmoney.com/news/1345,202611303943215634.html",
      "pubDate": "Tue, 01 Dec 2026 03:02:29 +0800",
-     "summary": "美东时间周一，美股三大指数上涨，截至发稿，道琼斯指数涨0.29%，标普500指数涨0.74%， 纳斯达克 综合 指数涨1.32%。 存储板块走强，截至发稿， 西部数据 涨9.99%， 希捷科技 涨8.69%， SK海力士 涨8.68%， 美光科技 涨8.19%， 闪迪 涨4.86%。 美元指数涨0.39%，报104.44，盘中指数创近19个月以来新高。 全球要闻 俄副外长：俄将在军事规划中考虑爱沙尼亚敌对行动 据俄新社11月30日报道，俄罗斯外交部副部长格鲁什科在接受该媒体采访时说，俄罗斯将在军事规划中考虑爱沙尼亚此前的敌对行动。格鲁什科表示，俄方一直警告，将采取军事措施，对所有敌对行动进行反",
+     "summary": "美东时间周一，美股三大指数上涨，截至发稿，道琼斯指数涨0.27%，标普500指数涨0.64%， 纳斯达克 综合 指数涨1.18%。 存储板块走强，截至发稿， 西部数据 涨9.99%， 希捷科技 涨8.69%， SK海力士 涨8.68%， 美光科技 涨8.19%， 闪迪 涨4.86%。 美元指数涨0.39%，报104.44，盘中指数创近19个月以来新高。 全球要闻 俄副外长：俄将在军事规划中考虑爱沙尼亚敌对行动 据俄新社11月30日报道，俄罗斯外交部副部长格鲁什科在接受该媒体采访时说，俄罗斯将在军事规划中考虑爱沙尼亚此前的敌对行动。格鲁什科表示，俄方一直警告，将采取军事措施，对所有敌对行动进行反",
      "source": "东方财富资讯",
      "zh": "美股三大指数集体上涨 纳指涨超1% 存储板块走强"
     },
@@ -2416,62 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "在国内新能源乘用车渗透率达到67.5%、合资份额跌破30%的背景下，ID.AURA T6的成绩被业界视为合资阵营少见的一场“翻身仗”。",
      "source": "经济观察网",
      "zh": "王胜利拆解ID.AURA T6热销：一年后还能稳定过万才算“立住”"
-    },
-    {
-     "title": "US tech stocks rise at end of bruising month",
-     "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-     "pubDate": "Mon, 30 Nov 2026 17:38:06 GMT",
-     "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
-     "source": "Financial Times",
-     "zh": "US tech stocks rise at end of bruising month"
-    },
-    {
-     "title": "Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管",
-     "link": "https://wallstreetcn.com/articles/3787010",
-     "pubDate": "Tue, 01 Dec 2026 01:32:07 +0800",
-     "summary": "在全球人工智能公司竞相推进模型迭代之际，Anthropic正在主动放慢部分前沿AI研发进程，以加强安全和网络防护。 当地时间周一， Anthropic首席执行官达里奥·阿莫代伊（Dario Amodei）在一篇最新文章中披露，公司已经推迟多项重要研发项目。 其中， 下一代AI模型的训练计划至少推迟六周，从原定的11月延后至明年1月；部分前沿模型的发布也将暂缓，直至建立更严格的滥用防护措施。 他还呼吁国会强制要求AI开发商在使用最新模型训练下一代版本前等待60至90天，以防止技术自我迭代失控。 消息公布后，纳指100指数期货涨幅一度收窄，Anthropic美股盘前涨幅收窄至3.8%。开盘后美股科",
-     "source": "华尔街见闻",
-     "zh": "Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管"
-    },
-    {
-     "title": "11月份我国制造业运行整体平稳",
-     "link": "http://www.eeo.com.cn/2026/1201/1108401.shtml",
-     "pubDate": "Tue, 01 Dec 2026 01:26:34 +0800",
-     "summary": "11月30日，国家统计局服务业调查中心和中国物流与采购联合会发布数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比10月份上升0.1个百分点；非制造业商务活动指数为49.7%，与10月份持平；综合PMI产出指数为50.0%，比10月份上升0.3个百分点。 中国物流信息中心分析师文韬对《证券日报》记者表示，11月份，我国制造业运行整体平稳，部分基础原材料细分行业虽因季节性因素转入淡季，但消费旺季带动了部分高技术制造业...",
-     "source": "经济观察网",
-     "zh": "11月份我国制造业运行整体平稳"
-    },
-    {
-     "title": "资管信托新规施行在即 银行理财非标投资模式生变",
-     "link": "http://www.eeo.com.cn/2026/1201/1108400.shtml",
-     "pubDate": "Tue, 01 Dec 2026 01:26:23 +0800",
-     "summary": "距离《资产管理信托管理办法》（以下简称《办法》）正式施行还有一个月时间，银行理财投资非标资产的传统模式正迎来调整。 为贯彻落实中央金融工作会议精神，规范信托公司资产管理业务发展，今年10月份，国家金融监督管理总局制定了《办法》，自2027年1月1日起施行。 广银理财相关部门负责人对《证券日报》记者表示，《办法》中有两条规定对银行理财影响最直接：一是单家理财子投资单只非标信托不得超过50%，非标信...",
-     "source": "经济观察网",
-     "zh": "资管信托新规施行在即 银行理财非标投资模式生变"
-    },
-    {
-     "title": "现金流承压算力布局向“准”而行",
-     "link": "http://www.eeo.com.cn/2026/1201/1108399.shtml",
-     "pubDate": "Tue, 01 Dec 2026 01:26:16 +0800",
-     "summary": "■袁传玺 从已披露的三季报来看，港股头部互联网企业资本开支集体攀升至高位。腾讯第三季度现金口径资本开支651亿元，同比增长225%；阿里同期资本开支504.77亿元，同比增长60%，而其2025年公布的三年超3800亿元AI（人工智能）与云基础设施建设计划，规模将超过其过去十年在AI与云基础设施上的投入总和；投入节奏相对审慎的百度，第二季度资本开支也曾达到约114亿元，同比增长约200%，第三季度回落至约73亿元。 资本...",
-     "source": "经济观察网",
-     "zh": "现金流承压算力布局向“准”而行"
-    },
-    {
-     "title": "Nvidia launches new measures to better comply with US export controls",
-     "link": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1",
-     "pubDate": "Mon, 30 Nov 2026 17:14:49 GMT",
-     "summary": "The tech giant has created three senior roles to improve its image in Washington and fend off scrutiny of its export practices",
-     "source": "Financial Times",
-     "zh": "Nvidia launches new measures to better comply with US export controls"
-    },
-    {
-     "title": "The US financial system needs updating for the AI revolution",
-     "link": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
-     "pubDate": "Mon, 30 Nov 2026 17:04:52 GMT",
-     "summary": "It is increasingly clear that we need to devise new checks and balances to provide safety while protecting innovation",
-     "source": "Financial Times",
-     "zh": "The US financial system needs updating for the AI revolution"
     }
    ]
   },

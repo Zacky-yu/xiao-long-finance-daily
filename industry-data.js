@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 20:51:51",
+ "generated_at": "2026/11/30 21:11:51",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,22 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Greater Zurich: A frontier lab for physical AI",
+     "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+     "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
+     "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
+     "source": "MIT Tech Review AI",
+     "zh": "Greater Zurich: A frontier lab for physical AI"
+    },
+    {
+     "title": "5 Useful Python Scripts for Building Your First AI Agent",
+     "link": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
+     "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
+     "summary": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
+     "source": "KDnuggets",
+     "zh": "5 Useful Python Scripts for Building Your First AI Agent"
+    },
     {
      "title": "实测腾讯AI原生语音助手：说得乱七八糟，写得明明白白",
      "link": "https://zhidx.com/p/615370.html",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏"
-    },
-    {
-     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-     "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
-     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-     "source": "TechCrunch AI",
-     "zh": "Anthropic denies that Claude is ‘trained to sabotage work’"
-    },
-    {
-     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-     "pubDate": "Sat, 28 Nov 2026 17:46:47 +0000",
-     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-     "source": "TechCrunch AI",
-     "zh": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
+     "link": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
+     "pubDate": "Mon, 30 Nov 2026 13:05:00 +0000",
+     "summary": "AI is bringing custom chips closer to the user, Heronic CEO Alex Montgomerie-Corcoran told EE Times. The post Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes"
+    },
     {
      "title": "COM Express Basic Type 7 module runs on Intel Atom P6900",
      "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
@@ -464,14 +472,6 @@ window.INDUSTRY_DATA = {
      "summary": "The proposed MATCH Act exposes a strategic vulnerability extending beyond ASML to the technologies that determine manufacturing productivity and yield. The post Beyond Lithography: The Battle for Semiconductor Manufacturing Yield appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield"
-    },
-    {
-     "title": "NuVolta Technical Sharing: PCB Grounding Design and Return Path",
-     "link": "https://www.eetimes.com/nuvolta-technical-sharing-pcb-grounding-design-and-return-path/",
-     "pubDate": "Fri, 27 Nov 2026 14:00:00 +0000",
-     "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
-     "source": "EE Times",
-     "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
     },
     {
      "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage",
+     "link": "https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage/",
+     "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
+     "summary": "Portugal has launched a competitive auction for up to 300 MVA of grid injection capacity for renewable energy projects paired with battery storage, requiring batteries with at least four hours of storage duration and power equal to at least 20% of the awarded capacity. The post Portugal auctions 300",
+     "source": "pv magazine",
+     "zh": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage"
+    },
+    {
      "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
      "pubDate": "Mon, 30 Nov 2026 06:30:00 -0600",
@@ -1002,14 +1010,6 @@ window.INDUSTRY_DATA = {
      "zh": "Learning from circular economy failures: Recycling tyres in South Africa and clothes in Europe"
     },
     {
-     "title": "European power suppliers call for lower taxes on electricity bills",
-     "link": "https://www.pv-magazine.com/2026/11/30/european-power-suppliers-call-for-lower-taxes-on-electricity-bills/",
-     "pubDate": "Mon, 30 Nov 2026 09:30:00 +0000",
-     "summary": "European governments should strip non-energy costs from electricity bills and focus support on energy-poor households instead of intervening broadly in power markets, says Brussels-based industry association Eurelectric. The post European power suppliers call for lower taxes on electricity bills app",
-     "source": "pv magazine",
-     "zh": "European power suppliers call for lower taxes on electricity bills"
-    },
-    {
      "title": "Maharashtra approves tariffs for 2GW/4GWh BESS procurement",
      "link": "https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement/",
      "pubDate": "Mon, 30 Nov 2026 08:30:00 +0000",
@@ -1090,6 +1090,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+     "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+     "pubDate": "Mon, 30 Nov 2026 13:05:02 +0000",
+     "summary": "Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda for the first time in a head-to-head lung cancer study conducted outside of China.",
+     "source": "STAT News",
+     "zh": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial"
+    },
+    {
      "title": "How Structure Therapeutics plans to break into the obesity pill market",
      "link": "https://endpoints.news/how-structure-therapeutics-plans-to-break-into-the-obesity-pill-market/",
      "pubDate": "Mon, 30 Nov 2026 11:00:09 +0000",
@@ -1136,14 +1144,6 @@ window.INDUSTRY_DATA = {
      "summary": "The FDA is extending its assessment of Vertex's investigational kidney drug, as the company faces questions about potential safety concerns.",
      "source": "STAT News",
      "zh": "STAT+: FDA extends assessment of experimental Vertex kidney drug"
-    },
-    {
-     "title": "The stories we’re grateful for this year",
-     "link": "https://www.statnews.com/2026/11/27/favorite-stat-stories-health-news-morning-rounds/?utm_campaign=rss",
-     "pubDate": "Fri, 27 Nov 2026 15:49:05 +0000",
-     "summary": "STAT staffers have put together a list of the stories we’re thankful for this year — check out our favorites.",
-     "source": "STAT News",
-     "zh": "The stories we’re grateful for this year"
     },
     {
      "title": "Engineered Medical Gloves Cut Bacterial Transmission by Up to 99%",
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
+     "link": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
+     "pubDate": "Mon, 30 Nov 2026 13:00:54 +0000",
+     "summary": "LISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.",
+     "source": "Space.com",
+     "zh": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds"
+    },
+    {
      "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
      "link": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
      "pubDate": "Mon, 30 Nov 2026 12:22:24 +0000",
@@ -1360,14 +1368,6 @@ window.INDUSTRY_DATA = {
      "summary": "Could Avengers: Doomsday give us live-action Marvel Zombies? I'm hoping against hope and with this $4.99 Disney+ / Hulu Black Friday deal you can explore a whole multiverse of MCU weirdness.",
      "source": "Space.com",
      "zh": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday"
-    },
-    {
-     "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
-     "link": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
-     "pubDate": "Sun, 29 Nov 2026 15:00:00 +0000",
-     "summary": "From Alien and the Avengers through to Severance and Star Trek, these Black Friday streaming deals will protect you from next year's inevitable streaming price rises.",
-     "source": "Space.com",
-     "zh": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals"
     },
     {
      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -1714,12 +1714,52 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
+     "link": "https://www.wired.com/live/cyber-monday-live-2026/",
+     "pubDate": "Mon, 30 Nov 2026 12:50:49 +0000",
+     "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
+     "source": "WIRED",
+     "zh": "Cyber Monday Deals, Curated Live by Our Experts (2026)"
+    },
+    {
+     "title": "零跑汽车声明：警惕冒充“召回通知”的诈骗短信",
+     "link": "https://www.ithome.com/1/034/713.htm",
+     "pubDate": "Mon, 30 Nov 2026 12:50:31 GMT",
+     "summary": "IT之家 11 月 30 日消息，零跑汽车今晚发布《关于防范冒充“召回通知”实施诈骗的声明》。 关于防范冒充“召回通知”实施诈骗的声明 近日，有用户收到不法分子冒用零跑名义发送的诈骗短信及伪造的《召回通知》，谎称车主可领取“每辆车 4800 元的召回补偿”，并以“取消质保”等话术，诱导用户点击所附网址或联系所谓“在线客服”登记信息。 为澄清事实、保护广大用户合法权益，零跑郑重声明： 一、上述短信及《召回通知》均非零跑官方发布，所附网址并非零跑官方网站，相关印章系伪造。上述通知所称“每辆车 4800 元补偿”及“线上理赔”均不属实。 二、如需核实车辆召回信息，请通过国家市场监督管理总局缺陷产品召",
+     "source": "IT之家",
+     "zh": "零跑汽车声明：警惕冒充“召回通知”的诈骗短信"
+    },
+    {
+     "title": "商超调改退潮：只有20%的企业，真正实现了营收利润双增长",
+     "link": "https://www.huxiu.com/article/4909660.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 20:45:56 +0800",
+     "summary": "本文来自微信公众号： 灵兽 ，作者：楚勿留香 商超调改两年多了，门店变新了、客流来了，销售额涨了，但投入能不能收回来，利润能不能持续增长，才是真正的考验。 “58%的受访企业调改过了，只有20%的账算了过来，出现营收和利润双提升。” 这是灵兽传媒11月26日发布的《2026中国区域零售企业经营与转型观察报告》中的一组调研数据。 报告有效样本50份，七成受访者是区域零售企业的主要负责人或副总裁级以上管理者。 其中，28%的受访企业表示，“有所改善但幅度有限”，8%承认营收上去了利润没动，另有16%受访企业还在试点或计划推进。 同期另一个数字更值得琢磨：40%的受访企业营收下滑，36%利润下滑。这",
+     "source": "虎嗅",
+     "zh": "商超调改退潮：只有20%的企业，真正实现了营收利润双增长"
+    },
+    {
+     "title": "我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则",
+     "link": "https://www.ithome.com/1/034/712.htm",
+     "pubDate": "Mon, 30 Nov 2026 12:45:20 GMT",
+     "summary": "IT之家 11 月 30 日消息，科技部今日发布《智能机器人研发伦理指引》，旨在促进和保障智能机器人研发领域的负责任创新和健康有序发展，防范智能机器人在研发过程中的科技伦理风险。 《指引》将智能机器人界定为具备集成感知、决策、规划与控制能力等具身智能特征，在非结构化或动态环境中自主感知、智能决策并灵活执行任务的机器人。文件明确，智能机器人的自主程度因系统设计而异，应作为风险分级和人类监督强度的重要依据。 具身智能是指人工智能与物理实体相结合 ，通过对真实环境及自身状态的感知、信息处理、决策与行动，实现与环境交互并执行相应任务的技术范式。其核心特征在于智能系统与物理载体的协同，以实现感知、决策和",
+     "source": "IT之家",
+     "zh": "我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则"
+    },
+    {
      "title": "A UK court sentences Beau-Jack Mensforth, a leader of cybercrime group The Com, to 14.5 years after he pled guilty to blackmail, sharing CSAM, and more (Sergiu Gatlan/BleepingComputer)",
      "link": "https://www.techmeme.com/261130/p17#a261130p17",
      "pubDate": "Mon, 30 Nov 2026 07:45:05 -0500",
      "summary": "Sergiu Gatlan / BleepingComputer : A UK court sentences Beau-Jack Mensforth, a leader of cybercrime group The Com, to 14.5 years after he pled guilty to blackmail, sharing CSAM, and more &nbsp; &mdash;&nbsp; One of the leaders of &ldquo;The Com,&rdquo; an online cybercrime collective that targets ch",
      "source": "Techmeme",
      "zh": "A UK court sentences Beau-Jack Mensforth, a leader of cybercrime group The Com, to 14.5 years after he pled guilty to blackmail, sharing CSAM, and more (Sergiu Gatlan/BleepingComputer)"
+    },
+    {
+     "title": "游戏《影之刃零》上线整一个月：制作人梁其伟发文致谢，新的玩法正在研发中",
+     "link": "https://www.ithome.com/1/034/710.htm",
+     "pubDate": "Mon, 30 Nov 2026 12:37:05 GMT",
+     "summary": "IT之家 11 月 30 日消息，今天是游戏《影之刃零》上线整一个月的时间，《影之刃零》制作人梁其伟发布题为《让所有玩家都有 VIP 票》的文章致谢。 梁其伟在文中提到，《影之刃零》在 Steam 的全语言评论数已经超过 25 万条，好评从最初的 79% 升至如今的 95%，PS5 的评论则稳定在 4.77。Steam 最高同时在线从第一天的 71 万，涨到 73 万，78 万，81 万，最终达到了 83 万，在一个月后的今天，还能保持 10 万以上的每日峰值玩家数。除此之外， 全平台中已经有接近 50% 的玩家通关了游戏 。 梁其伟表示，《影之刃零》会持续地优化和打磨， 新的玩法正在研发中 ",
+     "source": "IT之家",
+     "zh": "游戏《影之刃零》上线整一个月：制作人梁其伟发文致谢，新的玩法正在研发中"
     },
     {
      "title": "科创半导体ETF华夏，半月内数次“举牌”",
@@ -1754,12 +1794,36 @@ window.INDUSTRY_DATA = {
      "zh": "牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态"
     },
     {
+     "title": "205 款游戏获批，国家新闻出版署公布 11 月国产网络游戏审批名单",
+     "link": "https://www.ithome.com/1/034/709.htm",
+     "pubDate": "Mon, 30 Nov 2026 12:26:58 GMT",
+     "summary": "IT之家 11 月 30 日消息，今日，国家新闻出版署公布 2026 年 11 月份国产网络游戏审批信息，共 205 款游戏获批。本次过审游戏涵盖移动、客户端及网页等多平台，包括网易《雾海之下》、电竞题材《美职篮冠军传说》等作品，完整名单可查看正文。 IT之家附 2026 年 11 月份国产网络游戏审批信息如下： 序号 名称 申报类别 出版单位 运营单位 批复文号 出版物号 批准时间 1 傲剑至尊 移动 吉林音像出版社有限责任公司 深圳君娱网络科技有限公司 国新出审〔2026〕2796 号 ISBN 978-7-498-17975-3 2026 年 11 月 30 日 2 白色幻想 移动 广东",
+     "source": "IT之家",
+     "zh": "205 款游戏获批，国家新闻出版署公布 11 月国产网络游戏审批名单"
+    },
+    {
      "title": "Jensen Huang is set to testify about Alice Huang and Nvidia&apos;s China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday (Financial Times)",
      "link": "https://www.techmeme.com/261130/p16#a261130p16",
      "pubDate": "Mon, 30 Nov 2026 07:25:01 -0500",
      "summary": "Financial Times : Jensen Huang is set to testify about Alice Huang and Nvidia's China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday &nbsp; &mdash;&nbsp; Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining comp",
      "source": "Techmeme",
      "zh": "Jensen Huang is set to testify about Alice Huang and Nvidia&apos;s China sales at closed-door House hearings on Tuesday and a public Senate hearing on Thursday (Financial Times)"
+    },
+    {
+     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+     "link": "https://github.com/QuixiAI/nvdriver",
+     "pubDate": "Mon, 30 Nov 2026 12:24:47 +0000",
+     "summary": "Article URL: https://github.com/QuixiAI/nvdriver Comments URL: https://news.ycombinator.com/item?id=50698903 Points: 15 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs"
+    },
+    {
+     "title": "市场监管总局：17.7 万名外卖骑手加入食品安全监督员队伍",
+     "link": "https://www.ithome.com/1/034/708.htm",
+     "pubDate": "Mon, 30 Nov 2026 12:23:53 GMT",
+     "summary": "IT之家 11 月 30 日消息，国家市场监督管理总局官方账号“市说新语”今日发文，今年 6 月以来， 全国有 17.7 万名外卖骑手加入食品安全监督员队伍 ，用“随手拍”的形式，把取餐间隙发现的“后厨脏乱差”“疑似使用不安全原材料”“厨师操作不规范”等问题线索上报给外卖平台。 IT之家获悉，据统计，共治活动开展以来， 各地市场监管部门共核查处置外卖骑手举报问题线索 8.4 万个 。 据介绍，为提升外卖骑手“发现问题”的能力，各地市场监管部门通过印发“明白纸”、开设“小哥课堂”等方式，帮助骑手快速掌握识别后厨环境卫生、门店违规经营等常见问题的基本方法，做到“ 会看、会报、会配合 ”。 下一步，",
+     "source": "IT之家",
+     "zh": "市场监管总局：17.7 万名外卖骑手加入食品安全监督员队伍"
     },
     {
      "title": "临床CRO：风何时来？",
@@ -1794,6 +1858,14 @@ window.INDUSTRY_DATA = {
      "zh": "小米米家冰箱巨能装 Pro 508L 系列预售：十字门 / 法式门可选，2799 元起"
     },
     {
+     "title": "Roc version 0.1.0, eight years in the making",
+     "link": "https://rtfeldman.com/roc-0.1.0",
+     "pubDate": "Mon, 30 Nov 2026 12:15:41 +0000",
+     "summary": "Article URL: https://rtfeldman.com/roc-0.1.0 Comments URL: https://news.ycombinator.com/item?id=50698834 Points: 22 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Roc version 0.1.0, eight years in the making"
+    },
+    {
      "title": "稳市的国家队，都买了什么？",
      "link": "https://www.huxiu.com/article/4909653.html?f=rss",
      "pubDate": "Mon, 30 Nov 2026 20:12:52 +0800",
@@ -1808,14 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "从固态电池到换电生态，北汽的技术布局折射出整车企业对产业主导权的争夺。",
      "source": "钛媒体",
      "zh": "从固态电池到换电生态，北汽在下一轮技术竞争中押注什么？"
-    },
-    {
-     "title": "消息称三星电子明年智能手机生产目标暂定为约 2.5 亿台，较今年出货量增加近 10%",
-     "link": "https://www.ithome.com/1/034/705.htm",
-     "pubDate": "Mon, 30 Nov 2026 12:10:26 GMT",
-     "summary": "IT之家 11 月 30 日消息，据韩媒 ETNews 今日报道，业界消息透露， 三星电子近期将 2027 年度智能手机生产计划暂定为约 2.5 亿台规模 ，并分享给了供应商。 业界预计， 三星电子今年的年度智能手机出货量为 2.3 亿台左右 。根据三星电子告知供应商的计划，明年的出货规模将在此基础上增加近 10%（8.7%）。不过，这未能达到去年底三星电子设定的 2026 年生产目标值（2.6 亿台）。 三星电子比去年设定的今年目标值小幅下调了预期，使其更贴合实际。但业界认为，尽管存在全球智能手机市场增长放缓、存储芯片等零部件价格上升等外部不确定性， 三星设定的目标依然高于市场预期 。 三星",
-     "source": "IT之家",
-     "zh": "消息称三星电子明年智能手机生产目标暂定为约 2.5 亿台，较今年出货量增加近 10%"
     },
     {
      "title": "A cryptographer says he \"obtained a copy of the cryptanalytic result that Anthropic plans to publish this week\" and \"the result does not concern RSA\" (Nadim Kobeissi/@kaepora)",
@@ -1837,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "People report Claude sabotages any ML-related projects/tasks",
      "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
      "pubDate": "Mon, 30 Nov 2026 12:09:28 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ Comments URL: https://news.ycombinator.com/item?id=50698797 Points: 64 # Comments: 20",
+     "summary": "Article URL: https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/ Comments URL: https://news.ycombinator.com/item?id=50698797 Points: 117 # Comments: 42",
      "source": "Hacker News",
      "zh": "People report Claude sabotages any ML-related projects/tasks"
     },
@@ -1850,12 +1914,12 @@ window.INDUSTRY_DATA = {
      "zh": "核药争夺战：先通医药的8家劲敌，诺华、礼来、东诚、恒瑞……"
     },
     {
-     "title": "二胎末年随感",
-     "link": "https://www.huxiu.com/article/4909564.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 20:05:04 +0800",
-     "summary": "本文来自微信公众号： 随水文存 ，作者：随水，题图来自：随水 看到这个标题，聪明的读者应该就已经能猜到&mdash;&mdash;难道你们真要三胎了？ 是的，你们猜得没错，我们家的第三胎已经在路上，所以今年是最后一年&ldquo;二胎&rdquo;，下次再看到这个系列，将会是&ldquo;三胎N年随感&rdquo;。 看到我亲口确认这个消息，很多读者一定会觉得&mdash;&mdash;我靠！随水一定是疯了！ 是的，我一开始也觉得自己疯了&mdash;&mdash;确切地说是&ldquo;我们疯了&rdquo;，因为我不可能独立做出这个决定，生孩子得是两个人的共识才行。 其实我早在《二胎一年随",
-     "source": "虎嗅",
-     "zh": "二胎末年随感"
+     "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+     "link": "https://github.com/0xSufi/fieldforge",
+     "pubDate": "Mon, 30 Nov 2026 12:05:44 +0000",
+     "summary": "Article URL: https://github.com/0xSufi/fieldforge Comments URL: https://news.ycombinator.com/item?id=50698780 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Open-source, GPU-first EM simulation and automated meshing for KiCad"
     },
     {
      "title": "Memo: Marco Rubio tells US diplomats to push back against foreign concerns over the 2018 CLOUD Act, which lets the US seek info from US-based companies abroad (Raphael Satter/Reuters)",
@@ -1874,22 +1938,6 @@ window.INDUSTRY_DATA = {
      "zh": "After 15 months with GrapheneOS, I won't go back to stock Android"
     },
     {
-     "title": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
-     "link": "https://www.ithome.com/1/034/703.htm",
-     "pubDate": "Mon, 30 Nov 2026 11:49:01 GMT",
-     "summary": "IT之家 11 月 30 日消息，DeepSeek 官网招聘信息显示，该公司正在为办公 Agent 和 Computer Use Agent 团队招聘实习 / 全职员工，工作地点位于浙江杭州或北京。 IT之家查询 DeepSeek 官网获悉，该岗位的工作职责包括识别 Agent 能力短板、构建多维度评测体系，以及建设高质量数据等。 通用要求方面， 两个岗位均要求应聘者拥有主流 Agent 产品的深度使用经验 ，对模型产出有清晰的判断标准与内在追求，对“好”有明确的界定能力。 同时，这些岗位要求应聘者理解模型训练与优化的基本原理、 精通 Prompt Engineering （提示词工程）和 V",
-     "source": "IT之家",
-     "zh": "DeepSeek 招聘新岗位，加码 AI 智能体开发"
-    },
-    {
-     "title": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
-     "link": "https://www.ithome.com/1/034/702.htm",
-     "pubDate": "Mon, 30 Nov 2026 11:46:58 GMT",
-     "summary": "IT之家 11 月 30 日消息，大众集团与埃森哲（Accenture）11 月 30 日宣布达成协议，将德国工程服务公司 IAV 转型为 AI 驱动的工程服务与解决方案提供商。 根据协议，埃森哲将收购 IAV 70% 多数股权并主导这家合资公司，大众集团保留 30% 少数股权。IAV 成立于 1983 年，总部位于柏林， 为汽车行业及系统供应商提供工程开发服务 ，大众汽车股份公司目前是其最大股东。 新公司将把 IAV 四十余年的产品工程经验，与埃森哲在 AI 和数据、软件定义产品（SDP）及软件定义汽车（SDV）开发方面的能力、全球交付体系结合，借助埃森哲的客户网络扩大 IAV 的客户群。 ",
-     "source": "IT之家",
-     "zh": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元"
-    },
-    {
      "title": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)",
      "link": "https://www.techmeme.com/261130/p13#a261130p13",
      "pubDate": "Mon, 30 Nov 2026 06:40:01 -0500",
@@ -1898,60 +1946,12 @@ window.INDUSTRY_DATA = {
      "zh": "Belfort Labs launches Bel-0, the first LLM powered by fully homomorphic encryption to enable E2EE queries, in research preview, running at two words per second (Andy Greenberg/Wired)"
     },
     {
-     "title": "R 星为《GTA6》游戏推送 01.003.000 更新，修复大量 Bug",
-     "link": "https://www.ithome.com/1/034/701.htm",
-     "pubDate": "Mon, 30 Nov 2026 11:38:07 GMT",
-     "summary": "IT之家 11 月 30 日消息，RockstarGames 现已为《GTA6》游戏推送 01.003.000 更新，PS5 版体积 1.178GB，XBOX Series X|S 版约 2.6GB。 本次更新修复了大量 Bug ，涉及玩家行为、搭档行为、NPC AI、商店与服装系统，以及警方和通缉系统等。同时修复多个可能导致支线任务和主线任务无法继续推进的问题。 IT之家附本次更新详情如下： 主要修复内容 修复了所有章节中大量阻碍游戏进度的问题。 修复了可能导致支线任务进度卡住或无法继续推进的问题。 修复了多个导致主线任务无法触发的问题。 优化了游戏重启机制。此前，名为「Catering T",
-     "source": "IT之家",
-     "zh": "R 星为《GTA6》游戏推送 01.003.000 更新，修复大量 Bug"
-    },
-    {
      "title": "Meta agrees to overhaul its reporting and appeals systems on Facebook and Instagram in the EU, avoiding DSA fines; the EU calls the changes \"faster and clearer\" (Foo Yun Chee/Reuters)",
      "link": "https://www.techmeme.com/261130/p12#a261130p12",
      "pubDate": "Mon, 30 Nov 2026 06:30:00 -0500",
      "summary": "Foo Yun Chee / Reuters : Meta agrees to overhaul its reporting and appeals systems on Facebook and Instagram in the EU, avoiding DSA fines; the EU calls the changes &ldquo;faster and clearer&rdquo; &nbsp; &mdash;&nbsp; Meta Platforms (META.O) will make it easier for Facebook and Instagram users to r",
      "source": "Techmeme",
      "zh": "Meta agrees to overhaul its reporting and appeals systems on Facebook and Instagram in the EU, avoiding DSA fines; the EU calls the changes \"faster and clearer\" (Foo Yun Chee/Reuters)"
-    },
-    {
-     "title": "博主多次使用贬损意味称谓代指小鹏汽车，公开致歉",
-     "link": "https://www.ithome.com/1/034/698.htm",
-     "pubDate": "Mon, 30 Nov 2026 11:29:30 GMT",
-     "summary": "IT之家 11 月 30 日消息，今日下午，博主“HouYin 才会赢”公开发布致歉信，称“本人此前在该微博账号发布的部分微博及评论内容，向广东小鹏汽车科技集团有限公司郑重道歉。” 致歉信称，其在过往多条微博中使用 带有贬损意味的称谓指代小鹏汽车 ，这种表述属于不恰当的侮辱性表述，并非理性客观的行业讨论，也超出正常产品评论的合理边界，客观上对小鹏汽车的品牌形象造成了不良影响。 信中同时更正并道歉称，此前关于小鹏汽车公司的部分陈述存在不实。例如在 2025 年 3 月发布的微博中，关于小鹏汽车“专利技术最少”、小鹏 X9 中保研（C-IASI）碰撞测评成绩以及“抄袭特斯拉”等说法， 均没有事实依",
-     "source": "IT之家",
-     "zh": "博主多次使用贬损意味称谓代指小鹏汽车，公开致歉"
-    },
-    {
-     "title": "Best Cyber Monday Nintendo Switch 2 Deals (2026): Up to $50 Off",
-     "link": "https://www.wired.com/story/best-cyber-monday-nintendo-switch-deals-11-30-2026/",
-     "pubDate": "Mon, 30 Nov 2026 11:26:32 +0000",
-     "summary": "Get your game on for less with these Cyber Monday deals on official Nintendo Switch 2 bundles and games.",
-     "source": "WIRED",
-     "zh": "Best Cyber Monday Nintendo Switch 2 Deals (2026): Up to $50 Off"
-    },
-    {
-     "title": "新百伦日本逾 370 万客户信息泄露",
-     "link": "https://www.solidot.org/story?sid=86030",
-     "pubDate": "Mon, 30 Nov 2026 19:14:09 +0800",
-     "summary": "新百伦日本公司使用的第三方服务 KARTE 发生数据泄露事故，导致 374 万客户信息泄露。KARTE 是 PLAID 开发的客户分析与营销平台。泄露的数据包括客户号码、性别、出生日期、所购商品名称以及哈希处理过的电邮地址。新百伦称哈希数据无法解密，但未披露使用的哈希算法。它将直接通过电子邮件联系受影响的客户，并提醒客户：公司绝不会通过电话、电子邮件、短信等通讯方式索要银行账户信息、信用卡信息、PIN 码、验证码、密码或此类敏感信息。它建议客户警惕冒充新百伦的钓鱼邮件。KARTE 的安全事故影响了日本的 570 家企业。",
-     "source": "Solidot",
-     "zh": "新百伦日本逾 370 万客户信息泄露"
-    },
-    {
-     "title": "I Found the Best Cyber Monday Phone Deals (2026): Up to 50% Off",
-     "link": "https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26/",
-     "pubDate": "Mon, 30 Nov 2026 11:13:17 +0000",
-     "summary": "If you're due for an upgrade, you need to check out these tempting Cyber Monday phone deals.",
-     "source": "WIRED",
-     "zh": "I Found the Best Cyber Monday Phone Deals (2026): Up to 50% Off"
-    },
-    {
-     "title": "Trump Media Is in a World of Trouble",
-     "link": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/",
-     "pubDate": "Mon, 30 Nov 2026 11:00:00 +0000",
-     "summary": "The company behind Truth Social faces a plummeting stock price, multiple investigations, and nearly $900 million of debt that could come due as soon as Monday. And that’s just for starters.",
-     "source": "WIRED",
-     "zh": "Trump Media Is in a World of Trouble"
     }
    ]
   },
@@ -1961,6 +1961,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung drops free Galaxy Z screen protector replacements in US",
+     "link": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php",
+     "pubDate": "Mon, 30 Nov 2026 14:01:02 +0100",
+     "summary": "Seemingly out of nowhere, Samsung has quietly altered its free inner screen protector replacement program for Galaxy Z series foldables in the US. According to Samsung’s official support page, starting tomorrow (December 1), all screen protector replacements will now cost $39.99 plus tax. Samsung US",
+     "source": "GSMArena",
+     "zh": "Samsung drops free Galaxy Z screen protector replacements in US"
+    },
+    {
+     "title": "UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
+     "link": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
+     "pubDate": "Mon, 30 Nov 2026 12:54:34 +0000",
+     "summary": "The UK government is considering calls to ban the use of smart glasses with cameras like Meta Ray-Ban after growing concern about abuse of the ability to film people without their knowledge. A growing number of organizations around the world have already banned the use of the devices, but it’s uncle",
+     "source": "9to5Mac",
+     "zh": "UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch"
+    },
     {
      "title": "Belkin’s slim Qi2 magnetic power bank drops to a record-low $54.99",
      "link": "https://www.androidauthority.com/belkin-qi2-slim-magnetic-power-bank-deal-3741032/",
@@ -2146,14 +2162,6 @@ window.INDUSTRY_DATA = {
      "zh": "10 cool 3D printer projects that could upgrade your home"
     },
     {
-     "title": "Samsung Galaxy S25 series faces a sales ban in the US",
-     "link": "https://www.gsmarena.com/samsung_galaxy_s25_series_faces_a_sales_ban_in_the_us-news-75689.php",
-     "pubDate": "Mon, 30 Nov 2026 01:02:02 +0100",
-     "summary": "According to a recent ruling by the International Trade Commission (ITC), Samsung's Galaxy S25 series could potentially face a sales ban. The ban, of course, exempts units that serve as replacements under warranty. The ruling comes after Samsung was found guilty of infringing one of Maxell's patents",
-     "source": "GSMArena",
-     "zh": "Samsung Galaxy S25 series faces a sales ban in the US"
-    },
-    {
      "title": "How to clean your Xbox Series X without damaging it",
      "link": "https://www.engadget.com/2327044/how-to-clean-xbox-series-x/",
      "pubDate": "Mon, 30 Nov 2026 00:00:00 +0000",
@@ -2192,14 +2200,6 @@ window.INDUSTRY_DATA = {
      "summary": "Update November 29, 2026 : Amazon has now updated its Cyber Monday sale with an even better deal on AirPods Max 2 – all five colors are now $150 off to match the lowest price ever. The AirPods Pro 3 deal at $100 off is still live. The massive main event Amazon Black Friday sale is now flying with so",
      "source": "9to5Mac",
      "zh": "These are the best AirPods deals for Black Friday"
-    },
-    {
-     "title": "Android phones just can’t stop copying iOS as Motorola is the latest to succumb",
-     "link": "https://9to5google.com/2026/11/29/android-ios-copy-motorola/",
-     "pubDate": "Sun, 29 Nov 2026 14:00:00 +0000",
-     "summary": "Android and iPhone are two distinct experiences, but 2026 has had a frustrating trend where, more than ever, it feels like every Android phone just wants to copy iOS. The latest culprit? Motorola. 9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice",
-     "source": "9to5Google",
-     "zh": "Android phones just can’t stop copying iOS as Motorola is the latest to succumb"
     }
    ]
   },
@@ -2210,100 +2210,116 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Gilat consortium selected for $303M satellite-based tsunami warning project in Chile",
-     "link": "https://seekingalpha.com/news/4677275-gilat-consortium-selected-for-303m-satellite-based-tsunami-warning-project-in-chile?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 07:48:36 -0500",
+     "title": "Global X Ethereum Covered Call ETF declares $0.1296 dividend",
+     "link": "https://seekingalpha.com/news/4677287-global-x-ethereum-covered-call-etf-declares-0_1296-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 08:05:08 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Gilat consortium selected for $303M satellite-based tsunami warning project in Chile"
+     "zh": "Global X Ethereum Covered Call ETF declares $0.1296 dividend"
     },
     {
-     "title": "Lotus Tech announces $5 million share repurchase program",
-     "link": "https://seekingalpha.com/news/4677272-lotus-tech-announces-5-million-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 07:45:22 -0500",
+     "title": "Global X Bitcoin Covered Call ETF declares $0.06 dividend",
+     "link": "https://seekingalpha.com/news/4677286-global-x-bitcoin-covered-call-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 08:04:48 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Lotus Tech announces $5 million share repurchase program"
+     "zh": "Global X Bitcoin Covered Call ETF declares $0.06 dividend"
     },
     {
-     "title": "Barclays ETN+ Select MLP ETN declares $0.406 dividend",
-     "link": "https://seekingalpha.com/news/4677274-barclays-etn-select-mlp-etn-declares-0_406-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 07:45:06 -0500",
+     "title": "10天8板全筑股份：10个交易日累计涨幅97.73% 12月1日起停牌核查",
+     "link": "http://finance.eastmoney.com/news/1345,202611303943129690.html",
+     "pubDate": "Mon, 30 Nov 2026 21:02:40 +0800",
+     "summary": "全筑股份 (603030.SH)公告称，公司股价自2026年11月17日以来，10个交易日内累计8个涨停，累计涨幅约97.73%，触及3次涨幅异动。公司股票于11月26日、27日和30日连续三个交易日内日收盘价格涨幅偏离值累计达20%，截至11月30日已连续五个交易日涨停。为维护投资者利益，公司股票将于12月1日开市起停牌，自披露核查公告后复牌。公司前期设立子公司华芯全筑智源（上海）科技有限公司，该子公司不涉及 光刻机 业务，尚未开展业务，也未有实质性的技术和资源储备。公司前期设立子公司云阙智算（苏州）物联科技有限公司，该子公司不涉及算力 租赁 业务，主要提供系统运维服务，截至2026年9月3",
+     "source": "东方财富股票",
+     "zh": "10天8板全筑股份：10个交易日累计涨幅97.73% 12月1日起停牌核查"
+    },
+    {
+     "title": "加拿大至11月27日全国经济信心指数 51.2，前值51.5",
+     "link": "http://finance.eastmoney.com/news/1351,202611303943130762.html",
+     "pubDate": "Mon, 30 Nov 2026 21:02:37 +0800",
+     "summary": "加拿大至11月27日全国经济信心指数 51.2，前值51.5。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "加拿大至11月27日全国经济信心指数 51.2，前值51.5"
+    },
+    {
+     "title": "Oportun issues $372M in asset-backed notes at 6.33% average coupon",
+     "link": "https://seekingalpha.com/news/4677283-oportun-issues-372m-in-asset-backed-notes-at-633-average-coupon?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 08:02:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Barclays ETN+ Select MLP ETN declares $0.406 dividend"
+     "zh": "Oportun issues $372M in asset-backed notes at 6.33% average coupon"
     },
     {
-     "title": "Arrow Reserve Capital Management ETF declares $0.2794 dividend",
-     "link": "https://seekingalpha.com/news/4677273-arrow-reserve-capital-management-etf-declares-0_2794-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 07:43:51 -0500",
+     "title": "Liftoff announces launch of secondary offering of common stock and concurrent share repurchase",
+     "link": "https://seekingalpha.com/news/4677284-liftoff-announces-launch-of-secondary-offering-of-common-stock-and-concurrent-share-repurchase?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 08:01:47 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Arrow Reserve Capital Management ETF declares $0.2794 dividend"
+     "zh": "Liftoff announces launch of secondary offering of common stock and concurrent share repurchase"
     },
     {
-     "title": "NetApp in focus as Wedbush expects 'another beat and raise'",
-     "link": "https://seekingalpha.com/news/4677253-netapp-in-focus-as-wedbush-expects-another-beat-and-raise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 07:43:50 -0500",
+     "title": "【调研快报】兆驰股份接待华孚控股有限公司等2家机构调研",
+     "link": "http://stock.eastmoney.com/news/11064,202611303943128783.html",
+     "pubDate": "Mon, 30 Nov 2026 21:01:26 +0800",
+     "summary": "兆驰股份 11月30日公告称， 11月30日 接待华孚控股有限公司 等2家机构 调研。 接待人员包括副总经理、董事会秘书 单华锦。 公司就以下问题进行了回复： 一、介绍行业及公司近况; 二、交流内容: (一)Mini COB 直显在市场拓展、产能出货上取得了哪些成果? 现阶段,COB 赛道正经历结构性扩张,在会议办公、家庭影院等高端场景的渗透率逐步提高,同时持续拓宽高端电视、电竞显示器等消费级市场。 公司Mini COB 直显业务市场份额领先。目前,M... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，",
+     "source": "东方财富股票",
+     "zh": "【调研快报】兆驰股份接待华孚控股有限公司等2家机构调研"
+    },
+    {
+     "title": "特斯拉涨幅扩大至4%",
+     "link": "http://finance.eastmoney.com/news/1351,202611303943129473.html",
+     "pubDate": "Mon, 30 Nov 2026 21:01:26 +0800",
+     "summary": "特斯拉 股价盘前延续涨势，涨幅扩大至4%。",
+     "source": "东方财富股票",
+     "zh": "特斯拉涨幅扩大至4%"
+    },
+    {
+     "title": "源杰科技：全资子公司拟不超过12亿元投建光电半导体研发和制造项目",
+     "link": "http://finance.eastmoney.com/news/11134,202611303943131848.html",
+     "pubDate": "Mon, 30 Nov 2026 21:01:22 +0800",
+     "summary": "11月30日晚间，源杰科技发布公告，公司全资子公司源杰半导体科技（苏州）有限责任公司拟投资新建“源杰科技（苏州）光电半导体研发和制造项目”。项目拟租赁厂房、配套相关设施，建设半导体激光器芯片生产线。项目投资总额不超过12亿元，资金来源为自有资金、银行贷款或其他自筹资金。 公司表示，项目旨在通过优化产能布局与生产工艺，持续响应市场需求变化，提升公司在全球半导体激光器芯片领域的市场份额与综合竞争力。项目建成后，将有助于公司把握市场增长机遇，满足客户在数据中心建设等领域持续提升的产品需求，增强订单交付的稳定性与响应速度。 （文章来源：中国证券报·中证金牛座）",
+     "source": "东方财富股票",
+     "zh": "源杰科技：全资子公司拟不超过12亿元投建光电半导体研发和制造项目"
+    },
+    {
+     "title": "Accenture to acquire 70% stake in Volkswagen-backed IAV",
+     "link": "https://seekingalpha.com/news/4677233-accenture-to-acquire-70-percent-stake-in-volkswagen-backed-iav?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 08:01:14 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "NetApp in focus as Wedbush expects 'another beat and raise'"
+     "zh": "Accenture to acquire 70% stake in Volkswagen-backed IAV"
     },
     {
-     "title": "Kensington Hedged Premium Income ETF declares $0.1866 dividend",
-     "link": "https://seekingalpha.com/news/4677271-kensington-hedged-premium-income-etf-declares-0_1866-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 07:43:25 -0500",
+     "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+     "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+     "pubDate": "Mon, 30 Nov 2026 13:01:13 GMT",
+     "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+     "source": "CNBC",
+     "zh": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing"
+    },
+    {
+     "title": "德国11月欧盟调和CPI初值同比增长2.7%",
+     "link": "http://finance.eastmoney.com/news/1352,202611303943131057.html",
+     "pubDate": "Mon, 30 Nov 2026 21:01:06 +0800",
+     "summary": "德国11月欧盟调和CPI初值同比增长2.7%，符合市场预期。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "德国11月欧盟调和CPI初值同比增长2.7%"
+    },
+    {
+     "title": "BofA downgrades Coca-Cola Femsa to Neutral, sees limited upside after rally",
+     "link": "https://seekingalpha.com/news/4677240-bofa-downgrades-coca-cola-femsa-to-neutral-sees-limited-upside-after-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 07:59:08 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Kensington Hedged Premium Income ETF declares $0.1866 dividend"
+     "zh": "BofA downgrades Coca-Cola Femsa to Neutral, sees limited upside after rally"
     },
     {
-     "title": "克里姆林宫：俄罗斯总统普京与亚美尼亚总理帕希尼扬进行了电话交谈",
-     "link": "http://finance.eastmoney.com/news/1351,202611303943104752.html",
-     "pubDate": "Mon, 30 Nov 2026 20:39:11 +0800",
-     "summary": "克里姆林宫：俄罗斯总统普京与亚美尼亚总理帕希尼扬进行了电话交谈。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "克里姆林宫：俄罗斯总统普京与亚美尼亚总理帕希尼扬进行了电话交谈"
-    },
-    {
-     "title": "Coreweave(CRWV.O)推出43亿美元GPU融资贷款，投资者电话会议定于11月30日举行",
-     "link": "http://stock.eastmoney.com/news/1611,202611303943104980.html",
-     "pubDate": "Mon, 30 Nov 2026 20:39:11 +0800",
-     "summary": "Coreweave(CRWV.O)推出43亿美元GPU融资贷款，投资者电话会议定于11月30日举行。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "Coreweave(CRWV.O)推出43亿美元GPU融资贷款，投资者电话会议定于11月30日举行"
-    },
-    {
-     "title": "CoreWeave启动43亿美元定期贷款用于GPU融资",
-     "link": "http://finance.eastmoney.com/news/11228,202611303943104890.html",
-     "pubDate": "Mon, 30 Nov 2026 20:38:45 +0800",
-     "summary": "CoreWeave启动43亿美元定期贷款（TLB）用于GPU融资。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "CoreWeave启动43亿美元定期贷款用于GPU融资"
-    },
-    {
-     "title": "中东供应回升，俄罗斯销往印度的原油折价创四个多月新高",
-     "link": "http://finance.eastmoney.com/news/1351,202611303943101555.html",
-     "pubDate": "Mon, 30 Nov 2026 20:37:11 +0800",
-     "summary": "随着中东原油供应增加，俄罗斯销往印度的原油面临更大竞争，其价格较国际基准的折价幅度达到四个多月来的最高水平。阿格斯数据显示，周四和周五，经油轮从俄罗斯西部 港口 运往印度西海岸的乌拉尔混合原油，成交价均较即期布伦特原油基准价低每桶5.60美元，折价幅度为7月23日以来最大。波斯湾原油出口回升，为印度提供了更多替代货源，折价扩大是印度对俄罗斯原油需求减弱的最新迹象。市场情报公司Kpler的数据显示，印度本月从俄罗斯进口的原油预计平均约为每日170万桶，为2月以来最低水平。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "中东供应回升，俄罗斯销往印度的原油折价创四个多月新高"
-    },
-    {
-     "title": "爱沙尼亚总理：若安全局势持续，爱沙尼亚“可能”也会关闭与俄罗斯的跨境铁路运输",
-     "link": "http://finance.eastmoney.com/news/1351,202611303943101286.html",
-     "pubDate": "Mon, 30 Nov 2026 20:37:11 +0800",
-     "summary": "爱沙尼亚总理：若安全局势持续，爱沙尼亚“可能”也会关闭与俄罗斯的跨境 铁路运输 。普京未表现出放弃“侵略”的迹象。我无法想象安全形势会好转。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "爱沙尼亚总理：若安全局势持续，爱沙尼亚“可能”也会关闭与俄罗斯的跨境铁路运输"
-    },
-    {
-     "title": "DeepSeek招聘AI Agent方向实习生及全职员工",
-     "link": "http://finance.eastmoney.com/news/1416,202611303943105015.html",
-     "pubDate": "Mon, 30 Nov 2026 20:37:02 +0800",
-     "summary": "11月30日，DeepSeek官网招聘信息显示，面向办公Agent与Computer Use Agent团队招聘实习及全职人员，工作地点为杭州或北京。岗位要求应聘者具备主流AI Agent深度使用经验，精通Prompt Engineering与Vibe Coding，理解模型训练原理，并对AI Agent领域有持续热情。办公Agent岗侧重知识创造、信息表达与设计美学；Computer Use Agent岗聚焦CUA能力优化、评估标准构建及典型软件工作流实践。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "DeepSeek招聘AI Agent方向实习生及全职员工"
+     "title": "沃福百瑞亮相2026年香港国际中医药大会",
+     "link": "http://www.eeo.com.cn/2026/1130/1108331.shtml",
+     "pubDate": "Mon, 30 Nov 2026 20:46:50 +0800",
+     "summary": "本报讯 （记者李立平）近日，2026年香港国际中医药大会在香港会议展览中心盛大召开，大会以“药香无界・港通全球”为主题，搭建中医药传承创新、产业协作、国际对话的高层次平台，助力内地药食同源产业打通国际化发展通道，推动中华传统养生文化与全球大健康市场深度交融。 宁夏沃福百瑞枸杞产业股份有限公司（以下简称“沃福百瑞”）作为宁夏枸杞企业代表参展亮相，沃福百瑞董事长潘泰安出席研讨会并作主旨报告。 ...",
+     "source": "经济观察网",
+     "zh": "沃福百瑞亮相2026年香港国际中医药大会"
     },
     {
      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
@@ -2322,20 +2338,20 @@ window.INDUSTRY_DATA = {
      "zh": "11月30日晚间上市公司利好消息一览(附名单)"
     },
     {
+     "title": "Europe’s far right will not revive fascism",
+     "link": "https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1",
+     "pubDate": "Mon, 30 Nov 2026 12:30:23 GMT",
+     "summary": "Vox, the AfD and the RN won’t take the continent back to the 1930s — but they pose other economic and social dangers",
+     "source": "Financial Times",
+     "zh": "Europe’s far right will not revive fascism"
+    },
+    {
      "title": "今夜全线拉升！大资金抄底 AI硬件股集体走高",
      "link": "http://finance.eastmoney.com/news/1345,202611303943087497.html",
      "pubDate": "Mon, 30 Nov 2026 20:26:39 +0800",
      "summary": "AI硬件股集体走高！ 北京时间30日晚间，美股盘前AI硬件股集体走强，存储、光 通信 等板块领涨。截至发稿， 闪迪 涨超7%， SK海力士 涨超6%， 希捷科技 、Coherent涨超5%， 美光科技 、Lumentum、 西部数据 、 迈威尔科技 涨超4%。 当天，A股存储 芯片概念 股也集体大涨， 兆易创新 、 德明利 、 通富微电 等涨停， 长鑫科技 、 江波龙 、大普微等纷纷走高。全天，A股 存储芯片 板块获主力资金净流入超100亿元；其中， 长鑫科技 、 兆易创新 分别净流入13.06亿元、10.19亿元，位列两市第一、第二。 摩根大通 全球新兴市场股票策略联席负责人兼亚洲主管Raj",
      "source": "东方财富资讯",
      "zh": "今夜全线拉升！大资金抄底 AI硬件股集体走高"
-    },
-    {
-     "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
-     "link": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 12:26:00 GMT",
-     "summary": "Jensen Huang heads to Capitol Hill, Salesforce reports earnings and Friday’s jobs report lands ahead of the Fed’s December decision. Plus, why holiday shoppers shouldn’t count on a 10% credit-card interest rate.",
-     "source": "MarketWatch",
-     "zh": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday."
     },
     {
      "title": "张俊杰卸任！尹登峰出任霸王茶姬全球CEO，三季度净收入增长25%",
@@ -2360,14 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "亚马逊正把自研AI芯片从“自用”推向“外卖”，试图在英伟达主导的AI算力市场撕开一道口子。 这是一场以数十亿美元计的豪赌，成败取决于它能否说服外部客户相信，Trainium不只是“便宜替代品”。 亚马逊CEO Andy Jassy在上月的财报电话会上首次明确表态， 公司将启动一项数十亿美元规模的业务，向其他企业出售自研AI芯片。 此前，高管们对这一计划只是暗示。亚马逊创始人Jeff Bezos认为，这项新业务有望成为亚马逊的 “第四大支柱” ，与Prime会员、在线商城和AWS并列。 负责芯片与AI模型业务的Peter DeSantis在媒体采访中表示， Bezos“可能只是把我们一直低调在说",
      "source": "华尔街见闻",
      "zh": "亚马逊自研芯片的野心：在英伟达的地盘上分一杯羹"
-    },
-    {
-     "title": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
-     "link": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 12:09:00 GMT",
-     "summary": "The founding partner and chief executive of the Situational Awareness AI hedge fund predicts superhuman AI researchers by end 2027 and full-on superintelligence by 2028. Investors are in danger of underestimating the growth in AI, rather than its opposite.",
-     "source": "MarketWatch",
-     "zh": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom"
     },
     {
      "title": "IPO前引入战投漱玉平民 新石器深入医药无人配送赛道",
@@ -2410,28 +2418,12 @@ window.INDUSTRY_DATA = {
      "zh": "高能时代：截至11月30日公司尚未实施回购"
     },
     {
-     "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
-     "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 11:51:00 GMT",
-     "summary": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
-     "source": "MarketWatch",
-     "zh": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson."
-    },
-    {
      "title": "中东供应恢复、全球过剩预期升温，油价或迎六月以来首个月度下跌",
      "link": "https://wallstreetcn.com/articles/3786997",
      "pubDate": "Mon, 30 Nov 2026 19:48:34 +0800",
      "summary": "中东原油出口恢复与OPEC+产量政策分歧交织，全球石油供应过剩预期升温，国际油价11月或迎来6月以来首次月度下跌。 随着中东出口逐步恢复，市场对供应宽松和库存累积的担忧重新升温，油价本月累计跌幅已接近20%。 尽管地缘冲突仍对供应构成扰动，但市场定价逻辑正从供应中断风险转向供应过剩预期。 与此同时，OPEC+内部的产量分歧进一步增加了中期供应政策的不确定性。周日举行的会议未能就明年产量目标的关键依据达成协议。伊拉克对一项生产能力评估结果提出质疑，而该评估将直接影响成员国未来的产量基准。沙特、俄罗斯及其他成员国表示，将继续磋商并评估市场形势，暂未敲定新的产量安排。 OPEC+称，新的产量基准将在",
      "source": "华尔街见闻",
      "zh": "中东供应恢复、全球过剩预期升温，油价或迎六月以来首个月度下跌"
-    },
-    {
-     "title": "半月内数次触及举牌线！科创半导体ETF华夏增持多家科创板公司 被动资金重塑硬科技流通筹码格局",
-     "link": "http://stock.eastmoney.com/news/11622,202611303943056869.html",
-     "pubDate": "Mon, 30 Nov 2026 19:45:00 +0800",
-     "summary": "11月的科创板 半导体 板块，出现了一个值得注意的资金动向——同一只ETF在半个月里连续 举牌 三家科创板 半导体 公司。 具体来看，11月11日，华夏基金旗下科创 半导体 ETF华夏（588170）通过集中竞价增持 安集科技 79.92万股，持股比例由4.65%升至5.00%， 触及 举牌 线 ；紧接着11月16日至11月18日再度增持253.72万股，比例推高至6.11%。 11月20日，该基金增持 芯源微 10.63万股，持股由4.95%升至5.00%；11月26日，该基金又买入 中科飞测 105.55万股，持股占该公司总股本比例从4.70%跨至5.00%。至此，年内ETF首次 举牌 A",
-     "source": "东方财富资讯",
-     "zh": "半月内数次触及举牌线！科创半导体ETF华夏增持多家科创板公司 被动资金重塑硬科技流通筹码格局"
     },
     {
      "title": "大摩Wilson：投资者对美联储加息担忧过头了，应立即抄底美股",
@@ -2448,6 +2440,14 @@ window.INDUSTRY_DATA = {
      "summary": "从问界全系车型同台亮相，到问界新M7车展首秀，再到整车一体L3架构分享会，赛力斯向外界展示其高端产品体系与技术创新，释放向高端市场持续冲击的信心。",
      "source": "经济观察网",
      "zh": "问界新M7、整车一体L3架构亮相广州车展"
+    },
+    {
+     "title": "特朗普：以色列组建新政府前不应袭击伊朗",
+     "link": "https://wallstreetcn.com/articles/3786993",
+     "pubDate": "Mon, 30 Nov 2026 19:19:08 +0800",
+     "summary": "中东局势再现新变数，后续走向仍存不确定性。据 新华社 援引美国媒体11月30日报道， 美国总统特朗普认为，以色列在组建新政府之前不应对伊朗发动新的打击 据报道，特朗普上周日晚间接受媒体采访时表示，以色列应先明确由谁组建政府，再考虑对伊朗采取军事行动。这一表态与以色列总理内塔尼亚胡推动恢复对伊打击的诉求存在分歧，也使其面临的政治压力进一步增加。 目前，内塔尼亚胡领导的是看守政府，其执政地位仍存在不确定性。特朗普此前也多次表示，计划在新年之后再决定对伊朗问题的下一步行动。短期内，以色列政府组建进展及美国政策取向，将成为影响局势的重要变量。 特朗普要求以色列先组建新政府，再考虑对伊打击 特朗普在接受",
+     "source": "华尔街见闻",
+     "zh": "特朗普：以色列组建新政府前不应袭击伊朗"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 10:11:54",
+ "generated_at": "2026/11/30 10:17:05",
  "recent_days": 7,
  "industries": [
   {
@@ -370,6 +370,14 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+     "link": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+     "pubDate": "Fri, 27 Nov 2026 15:54:59 GMT",
+     "summary": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
+     "source": "SemiAnalysis",
+     "zh": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive"
+    },
+    {
      "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
      "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
      "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
@@ -458,6 +466,14 @@ window.INDUSTRY_DATA = {
      "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
     },
     {
+     "title": "Evaluating Recent Model Releases on GDPx",
+     "link": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
+     "pubDate": "Thu, 26 Nov 2026 00:05:35 GMT",
+     "summary": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
+     "source": "SemiAnalysis",
+     "zh": "Evaluating Recent Model Releases on GDPx"
+    },
+    {
      "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
      "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
      "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
@@ -480,22 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The post Chip Industry T",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
-    },
-    {
-     "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, is expanding its GaN laser product roadmap into surface-emitting lasers, adding a potential new product platform that complements its established edge-emitting laser bu",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass expands GaN laser product roadmap to surface-emitting lasers"
-    },
-    {
-     "title": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aoi-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 13:27:04 GMT",
-     "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
-     "source": "Semiconductor Today",
-     "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
     }
    ]
   },
@@ -1354,14 +1354,6 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
     },
     {
-     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
-     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
-    },
-    {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
      "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
@@ -1410,14 +1402,6 @@ window.INDUSTRY_DATA = {
      "zh": "Artemis III Astronaut Andre Douglas Visits VAB"
     },
     {
-     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
-     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
-    },
-    {
      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
      "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
      "pubDate": "Fri, 27 Nov 2026 14:22:00 +0000",
@@ -1440,14 +1424,6 @@ window.INDUSTRY_DATA = {
      "summary": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
      "source": "NASA",
      "zh": "APOD: 2026 November 27 – The Moon Watchers"
-    },
-    {
-     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
-     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
     },
     {
      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
@@ -1482,30 +1458,6 @@ window.INDUSTRY_DATA = {
      "zh": "Cerberus to Acquire Airbus US Space & Defense"
     },
     {
-     "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-     "pubDate": "Wed, 25 Nov 2026 01:06:02 +0000",
-     "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions"
-    },
-    {
-     "title": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch",
-     "link": "https://www.nasaspaceflight.com/2026/11/bepicolombo-moi/",
-     "pubDate": "Tue, 24 Nov 2026 20:38:54 +0000",
-     "summary": "At 18:24 UTC on Saturday, Nov. 21, the European Space Agency (ESA) and the Japanese… The post BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch"
-    },
-    {
-     "title": "Tiangong Space Station welcomes first international visitor",
-     "link": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
-     "pubDate": "Tue, 24 Nov 2026 16:26:52 +0000",
-     "summary": "China has launched the Shenzhou-24 crewed spacecraft to the Tiangong (“heavenly palace”) space station. The… The post Tiangong Space Station welcomes first international visitor appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Tiangong Space Station welcomes first international visitor"
-    },
-    {
      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
      "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
      "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
@@ -1528,6 +1480,30 @@ window.INDUSTRY_DATA = {
      "summary": "The report’s top recommendation to Congress is to designate space-based systems as the 17th critical infrastructure sector. The post Report Urges Congress to Designate Space as Critical Infrastructure appeared first on Payload .",
      "source": "Payload",
      "zh": "Report Urges Congress to Designate Space as Critical Infrastructure"
+    },
+    {
+     "title": "SpaceX launches classified payload for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
+     "pubDate": "Mon, 23 Nov 2026 22:21:32 +0000",
+     "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches classified payload for the U.S. Space Force"
+    },
+    {
+     "title": "Arianespace launches 36 Amazon Leo sats amid rocket crunch",
+     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
+     "pubDate": "Mon, 23 Nov 2026 22:14:49 +0000",
+     "summary": "The Leo Europe 4 mission is the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana happened at 8:14 a.m. Kourou Time (6:14 a.m. EST / 1114 UTC) at the end of the launch window.",
+     "source": "Spaceflight Now",
+     "zh": "Arianespace launches 36 Amazon Leo sats amid rocket crunch"
+    },
+    {
+     "title": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027",
+     "link": "https://payloadspace.com/exclusive-verde-technologies-will-test-perovskite-solar-cells-on-the-iss-in-2027/",
+     "pubDate": "Mon, 23 Nov 2026 14:00:00 +0000",
+     "summary": "Solar cell manufacturer Verde Technologies signed a contract to send its lightweight, ultra-thin perovskite solar cells to the ISS. The post Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027 appeared first on Payload .",
+     "source": "Payload",
+     "zh": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027"
     }
    ]
   },
@@ -1738,6 +1714,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "短剧到底有没有冲击游戏行业？",
+     "link": "https://www.tmtpost.com/8222259.html",
+     "pubDate": "Mon, 30 Nov 2026 10:06:00 +0800",
+     "summary": "在内容产业，内容是第一位的，怎么分析都不能绕过内容本身。",
+     "source": "钛媒体",
+     "zh": "短剧到底有没有冲击游戏行业？"
+    },
+    {
+     "title": "马斯克又赢了？SpaceX正在从火箭公司变身算力房东",
+     "link": "https://www.tmtpost.com/8222257.html",
+     "pubDate": "Mon, 30 Nov 2026 10:01:00 +0800",
+     "summary": "最赚钱的不是火箭，而是当AI算力房东？",
+     "source": "钛媒体",
+     "zh": "马斯克又赢了？SpaceX正在从火箭公司变身算力房东"
+    },
+    {
+     "title": "蹦迪的于东来",
+     "link": "https://www.tmtpost.com/8222255.html",
+     "pubDate": "Mon, 30 Nov 2026 09:55:00 +0800",
+     "summary": "退下来，才有自己的生活。",
+     "source": "钛媒体",
+     "zh": "蹦迪的于东来"
+    },
+    {
      "title": "尼日利亚站素材本地化后转化反而跌了，是内容方向错了还是渠道不匹配？",
      "link": "https://www.baijing.cn/question/639058",
      "pubDate": "Mon, 30 Nov 2026 01:51:25 +0000",
@@ -1752,6 +1752,22 @@ window.INDUSTRY_DATA = {
      "summary": "IaaS的尺子，量不了AI云的新账本。",
      "source": "钛媒体",
      "zh": "Token经济时代，中国云厂商开始分道扬镳"
+    },
+    {
+     "title": "联想旗下 FCNT 发布为老年人打造的 Rakuraku F-53G 手机：5.4 英寸 OLED 屏 + 卫星通信 + 健康传感器",
+     "link": "https://www.ithome.com/1/034/300.htm",
+     "pubDate": "Mon, 30 Nov 2026 01:48:56 GMT",
+     "summary": "IT之家 11 月 30 日消息，联想旗下的 FCNT 在日本发布了 Rakuraku Smartphone F-53G，这款面向老年人的紧凑型安卓手机配备 5.4 英寸 OLED 屏幕，支持卫星通信，并且带有专用健康传感器，内置诈骗检测功能。 据IT之家了解，Rakuraku Smartphone F-53G 是 2025 年 1 月亮相的 F-53E 的继任者。FCNT 表示，Rakuraku 手机系列至今累计销量已超过 950 万部。 与此前不久发布的夏普 Simple Smartphone 8 （采用 6.1 英寸 HD+ 屏幕）相比，F-53G 的 5.4 英寸 OLED 屏幕更小，",
+     "source": "IT之家",
+     "zh": "联想旗下 FCNT 发布为老年人打造的 Rakuraku F-53G 手机：5.4 英寸 OLED 屏 + 卫星通信 + 健康传感器"
+    },
+    {
+     "title": "AOC“24B45X”23.8 英寸显示器发售：1080P 144Hz，489 元",
+     "link": "https://www.ithome.com/1/034/299.htm",
+     "pubDate": "Mon, 30 Nov 2026 01:47:55 GMT",
+     "summary": "IT之家 11 月 30 日消息，AOC 旗下型号为“24B45X”的 23.8 英寸显示器现已在京东发售，该机主打 1080P 144Hz， 定价为 489 元 。 京东 AOC 24B45X 显示器 489 元 直达链接 该机配备一块 1920x1080 分辨率 144Hz IPS 面板，显示器 MPRT 响应速度 0.5ms，亮度 250 尼特，显示器支持 8-Bit 色彩。显示器支持 VESA 100x100mm 壁挂，提供 HDMI 和 VGA 接口，匹配固定支架。",
+     "source": "IT之家",
+     "zh": "AOC“24B45X”23.8 英寸显示器发售：1080P 144Hz，489 元"
     },
     {
      "title": "新规之后，理想把“踩刹车”放到明面上",
@@ -1826,44 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "荣耀 X90 Pro Max 新机入网：消息称采用大屏 + 超大电池组合，12 月下旬发布"
     },
     {
-     "title": "R 星解释《GTA 6》为何移除电锯等武器：写实画面下冲击力太强",
-     "link": "https://www.ithome.com/1/034/293.htm",
-     "pubDate": "Mon, 30 Nov 2026 01:33:12 GMT",
-     "summary": "IT之家 11 月 30 日消息，虽然没人会说《GTA 6》内容不足，但系列前作里出现过的一些武器这次没能保留。现在 R 星对外说明了部分武器最终没有放进《GTA 6》的原因。 长久以来，GTA 系列提供种类繁多的武器，供玩家在游戏世界里使用。武器设计也一直在迭代升级，《GTA 6》的武器支持丰富的改装，给玩家带来前所未有的自定义空间。 IT之家注意到，R 星联合工作室负责人罗布 · 尼尔森（Rob Nelson）近期接受 VGC 采访，谈到了电锯这类在前作登场、暴力程度偏高的武器为何缺席。“至于电锯，我认为以本作的画面精度，再搭配这两个主角的人设，它的冲击力太强了。这和资源性能无关。” 采访",
-     "source": "IT之家",
-     "zh": "R 星解释《GTA 6》为何移除电锯等武器：写实画面下冲击力太强"
-    },
-    {
-     "title": "小米米家窗帘伴侣卷帘版开启众筹：单次续航 4 个月，259 元",
-     "link": "https://www.ithome.com/1/034/292.htm",
-     "pubDate": "Mon, 30 Nov 2026 01:28:42 GMT",
-     "summary": "IT之家 11 月 30 日消息，小米米家窗帘伴侣卷帘版现已在有品开启众筹，首发价 259 元起（ 点击前往 ）。 该产品尺寸为 45.5×36.5×169.5mm，正面设有控制按键与指示灯 。机身采用双向可取结构便于充电，支持倾斜安装、珠链松紧调节及夜间关闭指示灯的勿扰模式 。 官方强调，无需布线、不改电路，通过带动卷帘拉珠实现电动升降。该产品兼容斑马帘、全面料卷帘、香格里拉帘、百叶帘、蜂巢帘与罗马帘。产品提供单件与两件套两种规格，双开卷帘需按两件选购。 电机部分，官方称其最大可驱动 4kg 卷帘重量，移动速度为 7cm/s，可平稳带动主流加厚遮光布帘、柔纱帘与香格里拉帘。 机身内置 460",
-     "source": "IT之家",
-     "zh": "小米米家窗帘伴侣卷帘版开启众筹：单次续航 4 个月，259 元"
-    },
-    {
-     "title": "有钱有闲的银发族，正在成为景区主力",
-     "link": "https://www.tmtpost.com/8222028.html",
-     "pubDate": "Mon, 30 Nov 2026 09:28:00 +0800",
-     "summary": "人口结构变迁与消费理念升级，正在重塑文旅行业的发展逻辑。",
-     "source": "钛媒体",
-     "zh": "有钱有闲的银发族，正在成为景区主力"
-    },
-    {
      "title": "墨西哥清关要 RFC 税号，三个人小团队怎么排期才扛得住？",
      "link": "https://www.baijing.cn/question/639057",
      "pubDate": "Mon, 30 Nov 2026 01:23:17 +0000",
      "summary": "我们做汽配类目，墨西哥站刚起量，月出三四十票，团队就三个人：一个运营、一个客服、我自己兼供应链。上周货代通知，墨西哥海关清关必须提供 RFC 税号，进口商还得和税号主体一致，否则卡在曼萨尼约港。我试过找货代代办 RFC，报价和周期都含糊；也问过本地会计，说要先有墨西哥税局认可的地址证明。现在卡在 RFC 注册和进口商备案这条线上，运营还要盯投放，根本排不出人手跑流程。像我们这种小团队，是先停一票等 RFC 下来，还是先走保税仓过渡？判断标准是什么？",
      "source": "白鲸出海",
      "zh": "墨西哥清关要 RFC 税号，三个人小团队怎么排期才扛得住？"
-    },
-    {
-     "title": "中国客车出海的双雄，利润差距怎么这么大？",
-     "link": "https://www.tmtpost.com/8222045.html",
-     "pubDate": "Mon, 30 Nov 2026 09:22:00 +0800",
-     "summary": "一半以上的利润差距，是在国内市场拉开的。",
-     "source": "钛媒体",
-     "zh": "中国客车出海的双雄，利润差距怎么这么大？"
     },
     {
      "title": "孙志洋赴任武汉，中国车谷的新机会",
@@ -1890,14 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "良品铺子解冻清零 3.65亿债待解"
     },
     {
-     "title": "星巴克消费落座一个月，酒店的空间生意浮出水面",
-     "link": "https://www.tmtpost.com/8222026.html",
-     "pubDate": "Mon, 30 Nov 2026 09:08:00 +0800",
-     "summary": "第三空间的接力棒，交到酒店手里了。",
-     "source": "钛媒体",
-     "zh": "星巴克消费落座一个月，酒店的空间生意浮出水面"
-    },
-    {
      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
      "pubDate": "Mon, 30 Nov 2026 00:58:10 +0000",
@@ -1917,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
      "pubDate": "Mon, 30 Nov 2026 00:53:27 +0000",
-     "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 18 # Comments: 1",
+     "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 26 # Comments: 2",
      "source": "Hacker News",
      "zh": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4"
     },
@@ -1928,14 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "Jagmeet Singh / TechCrunch : Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies &nbsp; &mdash;&nbsp; Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit i",
      "source": "Techmeme",
      "zh": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO&apos;s illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch)"
-    },
-    {
-     "title": "Eve's Revenge: What If AI Breaks RSA?",
-     "link": "https://niyikiza.com/posts/eves-revenge/",
-     "pubDate": "Mon, 30 Nov 2026 00:23:09 +0000",
-     "summary": "Article URL: https://niyikiza.com/posts/eves-revenge/ Comments URL: https://news.ycombinator.com/item?id=50694072 Points: 12 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Eve's Revenge: What If AI Breaks RSA?"
     },
     {
      "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
@@ -1957,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
      "link": "https://ache.one/notes/the-us-lock-of-the-web",
      "pubDate": "Sun, 29 Nov 2026 23:54:57 +0000",
-     "summary": "Article URL: https://ache.one/notes/the-us-lock-of-the-web Comments URL: https://news.ycombinator.com/item?id=50693812 Points: 43 # Comments: 21",
+     "summary": "Article URL: https://ache.one/notes/the-us-lock-of-the-web Comments URL: https://news.ycombinator.com/item?id=50693812 Points: 55 # Comments: 30",
      "source": "Hacker News",
      "zh": "The US Lock of the Web: Let's Talk about Let's Encrypt"
     },
@@ -1965,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Claude and I found a dwarf planet candidate",
      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
      "pubDate": "Sun, 29 Nov 2026 23:39:37 +0000",
-     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 121 # Comments: 54",
+     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 135 # Comments: 61",
      "source": "Hacker News",
      "zh": "Claude and I found a dwarf planet candidate"
     },
@@ -1976,6 +1944,14 @@ window.INDUSTRY_DATA = {
      "summary": "Article URL: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/ Comments URL: https://news.ycombinator.com/item?id=50693631 Points: 15 # Comments: 1",
      "source": "Hacker News",
      "zh": "Porting Old Llamasoft Games to iOS"
+    },
+    {
+     "title": "Cyanobacterium can adapt to simulated Martian conditions",
+     "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+     "pubDate": "Sun, 29 Nov 2026 23:36:54 +0000",
+     "summary": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ Comments URL: https://news.ycombinator.com/item?id=50693623 Points: 46 # Comments: 8",
+     "source": "Hacker News",
+     "zh": "Cyanobacterium can adapt to simulated Martian conditions"
     }
    ]
   },
@@ -2234,6 +2210,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "AI时代，企业管理的五个方面如何协同进化？",
+     "link": "http://www.eeo.com.cn/2026/1130/1107819.shtml",
+     "pubDate": "Mon, 30 Nov 2026 10:10:04 +0800",
+     "summary": "很多企业发现，AI系统各自优化了某个方面，但整体却越来越乱——计划跑得快了，文化却淡了；流程顺了，组织却僵了。这篇文章，我们从“五项管理”理论出发，聊聊AI时代这五个方面如何协同进化。",
+     "source": "经济观察网",
+     "zh": "AI时代，企业管理的五个方面如何协同进化？"
+    },
+    {
+     "title": "主体性成长指南｜02 大多数焦虑源于一把错用的标尺",
+     "link": "http://www.eeo.com.cn/2026/1130/1107818.shtml",
+     "pubDate": "Mon, 30 Nov 2026 10:08:36 +0800",
+     "summary": "庄子的本意，从来不是分出高下，而是讲通透一个真相：不同的生命，拥有完全不同的生存尺度与评价体系。大鹏的人生坐标系，是天地万里、云海苍穹；小鸟的人生坐标系，是枝繁叶茂、安稳栖息。二者无优劣、无对错、无高低，只是赛道不同、目标不同、活法不同。现实里绝大多数无意义的内耗、争论、焦虑，本质都是一场跨维度的标准绑架。",
+     "source": "经济观察网",
+     "zh": "主体性成长指南｜02 大多数焦虑源于一把错用的标尺"
+    },
+    {
+     "title": "A股三大股指早盘震荡上涨，创业板跌2%之后急拉转涨，半导体再爆发，恒科指高开低走翻绿，AI硬件侧走强",
+     "link": "https://wallstreetcn.com/articles/3786957",
+     "pubDate": "Mon, 30 Nov 2026 10:06:56 +0800",
+     "summary": "11月30日，A股早盘震荡上涨，三大股指盘初一度下滑，创业板跌2%，随后快速拉升翻红，三大股指集体上涨，半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股拉升，HBM、光模块等算力硬件走强。银行、油气、贵金属等板块陷入调整。 港股高开之后回落，恒指、恒科指早盘双双收窄涨幅，权重科网股分化，阿里、快手、哔哩哔哩等跌超1%，芯片、光纤、光模块等科技股再度上涨，兆易创新、澜起科技均涨超6%。债市方面，国债期货集体大涨。商品方面，国内商品期货同样普涨。核心市场走势： A股 ：截至发稿，沪指涨0.31%，深成指涨0.71%，创业板指涨0.68%。 港股 ：截至发稿，恒指涨0.16%，恒",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指早盘震荡上涨，创业板跌2%之后急拉转涨，半导体再爆发，恒科指高开低走翻绿，AI硬件侧走强"
+    },
+    {
+     "title": "原生编码：治水社会与αβγδ动力结构的初始稳态",
+     "link": "http://www.eeo.com.cn/2026/1130/1107811.shtml",
+     "pubDate": "Mon, 30 Nov 2026 10:05:51 +0800",
+     "summary": "本文系“中华文明的αβγδ动力结构解码”系列之一，运用αβγδ社会动力模型，剖析中国早期治水社会的“原生编码”机制。黄河流域生存危机激活α动力，推动血缘组织向地缘共同体演变；治水需求导致β动力超常规发育，形成早熟畸强的国家治理机制；γ动力因巫政合一蛰伏，技术变革停滞。α强、β畸强、γ弱耦合出“生存型低水平稳态”的δ效应。该编码植入重农抑商、大一统等路径依赖基因，虽保障文明存续，却压抑创新。在碳硅共生时代，须警惕算法治理（新β）吞噬γ，坚守“γ不可塌陷”红线以实现跃迁。",
+     "source": "经济观察网",
+     "zh": "原生编码：治水社会与αβγδ动力结构的初始稳态"
+    },
+    {
+     "title": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件",
+     "link": "https://wallstreetcn.com/articles/3786946",
+     "pubDate": "Mon, 30 Nov 2026 10:04:39 +0800",
+     "summary": "摩根大通在最新发布的96页《2027全球股市展望》报告中认为，市场低估了AI需求，在当前恶劣的宏观环境下， 买入暴跌后的AI资产 。但是若要实现标普500指数2027年底8200点的目标位，需要同时满足三个条件。 该行全球市场策略主管Dubravko Lakos-Bujas等在报告中称，尽管当前市场面临美联储加息、经济增长放缓、信用利差扩大以及AI溢价被大幅抹平的逆风，摩根大通仍将 2027年底标普500指数的目标价设定为8200点 （较周二收盘价有约13%的上涨空间），预期每股收益（EPS）将增长17%至430美元，估值倍数将从约17倍重新扩张至约19倍。 其核心逻辑在于， 市场严重低估了A",
+     "source": "华尔街见闻",
+     "zh": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件"
+    },
+    {
      "title": "日本央行行长植田和男：消费者支出总体上具有韧性",
      "link": "http://finance.eastmoney.com/news/1351,202611303942629854.html",
      "pubDate": "Mon, 30 Nov 2026 09:57:50 +0800",
@@ -2298,6 +2314,14 @@ window.INDUSTRY_DATA = {
      "zh": "亚洲货币涨跌互现，投资者聚焦本周美国非农数据"
     },
     {
+     "title": "开箱即开工 优必选发布Walker S3 人形机器人“进厂”全面提速(附股)",
+     "link": "http://finance.eastmoney.com/news/11822,202611303942625865.html",
+     "pubDate": "Mon, 30 Nov 2026 09:47:22 +0800",
+     "summary": "优必选 发布全新一代工业人形 机器人 Walker S3， 供应链全链条国产化率超93% ；小鹏IRON量产版也将于明年面世。有机构指出，主机厂量产竞速开启，人形 机器人 有望加速迈向规模化商业落地。 优必选 发布新 机器人 Walker S3 11月29日， 优必选 发布全新一代工业 人形机器人 Walker S3，主打“更轻、更快、更强壮、更聪明”。 据公司披露，Walker S3身高174厘米、重59.3公斤，较上一代减重14.29%；全身拥有51个自由度，最高行走速度达每秒2米；单次作业最长可达8小时，双 电池 支持30秒热插拔补能；整机支持零代码部署，单人即可完成开箱部署， 部署效率",
+     "source": "东方财富资讯",
+     "zh": "开箱即开工 优必选发布Walker S3 人形机器人“进厂”全面提速(附股)"
+    },
+    {
      "title": "China&apos;s factory activity expectedly contracts for a second month in November",
      "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
      "pubDate": "Mon, 30 Nov 2026 01:40:44 GMT",
@@ -2322,12 +2346,52 @@ window.INDUSTRY_DATA = {
      "zh": "中国11月官方制造业PMI升至49.4，高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50"
     },
     {
+     "title": "国家统计局：11月官方制造业PMI为49.4% 比上月上升0.1个百分点",
+     "link": "http://finance.eastmoney.com/news/1345,202611303942616943.html",
+     "pubDate": "Mon, 30 Nov 2026 09:30:16 +0800",
+     "summary": "一、中国制造业采购经理指数运行情况 11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。 从企业规模看，大型企业PMI为49.6%，比上月下降0.6个百分点；中、小型企业PMI分别为49.8%和47.8%，比上月上升1.4个和0.3个百分点。 从分类指数看，构成制造业PMI的5个分类指数中，生产指数、供应商配送时间指数均高于临界点；新订单指数、原材料库存指数和从业人员指数均低于临界点。 生产指数为50.5%，比上月上升0.7个百分点，表明制造业生产活动较上月扩张。 新订单指数为49.4%，与上月持平，表明制造业市场需求景气度不变。 原材料库存指",
+     "source": "东方财富资讯",
+     "zh": "国家统计局：11月官方制造业PMI为49.4% 比上月上升0.1个百分点"
+    },
+    {
      "title": "过了这一年龄，就该给孩子零花钱了，很多父母都给晚了",
      "link": "http://www.eeo.com.cn/2026/1130/1098346.shtml",
      "pubDate": "Mon, 30 Nov 2026 09:30:01 +0800",
      "summary": "零花钱的本质是让孩子理解钱，练习“怎么支配钱、存钱”，是财务演练的工具，而非奖惩手段。",
      "source": "经济观察网",
      "zh": "过了这一年龄，就该给孩子零花钱了，很多父母都给晚了"
+    },
+    {
+     "title": "11月30日集合竞价：全筑股份5连板 证通电子4连板",
+     "link": "http://stock.eastmoney.com/news/11752,202611303942615332.html",
+     "pubDate": "Mon, 30 Nov 2026 09:27:11 +0800",
+     "summary": "11月30日，三大指数开盘涨跌互现，上证指数低开0.16%，深证成指高开0.36%，创业板指低开0.06%。板块方面， 半导体 设备领涨， 三佳科技 涨10.01%，其他 专业服务 、 胶黏剂及胶带 等开盘涨幅居前。 个股方面，19股竞价涨停，其中 全筑股份 5连板、 证通电子 4连板、 常山北明 3连板、 中嘉博创 3连板、 拓维信息 3连板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料",
+     "source": "东方财富资讯",
+     "zh": "11月30日集合竞价：全筑股份5连板 证通电子4连板"
+    },
+    {
+     "title": "全球大洗牌！智库预测：八年后新兴经济体GDP将超越发达经济体",
+     "link": "http://finance.eastmoney.com/news/1352,202611303942616557.html",
+     "pubDate": "Mon, 30 Nov 2026 09:21:47 +0800",
+     "summary": "一项业内最新的长期预测显示， 新兴经济体占全球经济产出的比重将在未来十年内突破半数 ，这同时也标志着全球经济重心正加速脱离发达经济体，并向亚洲转移。 智库BRICS+ Thinking发布的预测报告称，由巴西、俄罗斯、印度、中国、南非及其他新成员国组成的BRICS+联盟，占全球GDP的比重将从目前的28%上升至2050年的40%。 报告指出，伴随生产率差距收窄与本币升值，新兴经济体整体占全球GDP的比重预计将从39%扩大至53%，并在2034年越过50%的关键分水岭。 报告作者认为，这一格局演变将对各国政策制定者带来深远影响。 曾首创了“金砖四国”(BRIC)一词的“金砖之父”、前 高盛 首席",
+     "source": "东方财富资讯",
+     "zh": "全球大洗牌！智库预测：八年后新兴经济体GDP将超越发达经济体"
+    },
+    {
+     "title": "今年券商科创债发行为何降热度了？三个变化值得关注",
+     "link": "http://stock.eastmoney.com/news/11219,202611303942615947.html",
+     "pubDate": "Mon, 30 Nov 2026 09:21:00 +0800",
+     "summary": "Wind数据显示，截至目前，年内已有22家券商发行36只科创债，合计募资 574.1亿元 ，较2025年同期的48家发行70只科创债，合计募资749.7亿元相比明显回落。 缩量背后，几个变化更值得关注。一是头部座次重排， 中信证券 以160亿元跃居榜首 ， 中金公司 、 申万宏源 证券发行规模大幅跃升；二是发行结构改善，利率中枢下移约14个基点，单笔规模与发行期限同步拉长；三是年内多家券商科创债获批，后续至少有 730亿元 获批额度待落地，四季度批文明显提速。 券商今年发行科创债的情况与排名 Wind数据显示，截至目前，年内已有22家券商发行科创债，募资规模合计574.1亿元。2025年同期则",
+     "source": "东方财富资讯",
+     "zh": "今年券商科创债发行为何降热度了？三个变化值得关注"
+    },
+    {
+     "title": "SpaceX被卷入美伊冲突？马斯克辟谣 国会民主党将加大审查",
+     "link": "http://stock.eastmoney.com/news/1416,202611303942603238.html",
+     "pubDate": "Mon, 30 Nov 2026 09:15:00 +0800",
+     "summary": "在美国《华盛顿邮报》报道称，伊朗军方曾利用 SpaceX 的星链（Starlink）卫星 互联网服务 袭击美军后，美东时间周日， SpaceX 公开驳斥了该篇报道，要求《华盛顿邮报》撤稿并致歉。 SpaceX 否认伊朗使用“星链”袭击美军 目前，星链并未获得在伊朗运营的许可。不过据《华盛顿邮报》周六援引四名知情人士消息称，伊朗曾借助星链，配合其针对美军的军事行动。报道还提到，马斯克早在3月就知晓这一未经授权的使用情况。 该报还称，今年夏天一份提交给美国国防部长赫格塞思的美国中央司令部机密报告，已经记录了伊朗军方对这项技术的使用。 对此，SpaceX在X平台发文表示，这篇报道“显然不实”： “无",
+     "source": "东方财富资讯",
+     "zh": "SpaceX被卷入美伊冲突？马斯克辟谣 国会民主党将加大审查"
     },
     {
      "title": "11月不再淡！秋假打开文旅消费“新窗口”",
@@ -2346,14 +2410,6 @@ window.INDUSTRY_DATA = {
      "zh": "美股AI存储板块上周五集体大涨，美光科技涨7.60%丨美股复盘"
     },
     {
-     "title": "金银油开盘全线拉升！黄金直线涨破3700美元，国际油价拉升",
-     "link": "http://www.eeo.com.cn/2026/1130/1107776.shtml",
-     "pubDate": "Mon, 30 Nov 2026 08:52:09 +0800",
-     "summary": "11月30日，金银油开盘全线拉升！ 国际油价冲高，截至北京时间7:40，美油涨0.34%，报83.34美元/桶；布油跌0.06%，报90.78美元/桶；黄金白银开盘继续反弹走高，现货黄金站上3700美元/盎司，为近两周以来首次，日内涨超1%，现报3693.67美元/盎司；现货白银涨1.4%，报44.33美元/盎司。国际原油暗盘、金价暗盘全线拉升。 加密货币主要币种多数上涨，比特币直线涨超0.7%，仍失守6万美元大关，今年内跌幅超30%，过去24小时...",
-     "source": "经济观察网",
-     "zh": "金银油开盘全线拉升！黄金直线涨破3700美元，国际油价拉升"
-    },
-    {
      "title": "2027见闻历企业定制火热招募中！",
      "link": "https://wallstreetcn.com/articles/3786394",
      "pubDate": "Mon, 30 Nov 2026 08:48:06 +0800",
@@ -2370,44 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "Spain’s far right wins chance to govern as Sánchez defeated"
     },
     {
-     "title": "AI或已攻破人类密码学基石？马斯克称“有所耳闻”，全球金融与政府加密防线面临大考",
-     "link": "https://wallstreetcn.com/articles/3786944",
-     "pubDate": "Mon, 30 Nov 2026 08:42:46 +0800",
-     "summary": "AI在基础数学领域的惊人进展正引发全球金融与安全体系的重新评估，市场日益担忧顶尖AI实验室可能已攻破互联网公钥加密技术，这一潜在的黑天鹅事件将直接动摇现代商业与金融系统的信任基石。 多位国际顶尖计算机科学家与数学家近期接连发出警告，OpenAI和Anthropic等前沿AI企业可能已掌握能够在“多项式时间”内破解RSA加密的颠覆性算法。 马斯克随后在社交媒体上证实，他已从多个渠道听闻关于AI破解2048位RSA加密的传言。 这一未经验证的技术突破对投资者和市场构成了直接的系统性风险，其潜在波及范围涵盖全球银行资金流转记录、加密货币钱包资产以及政府机密通信。英国央行行长Andrew Bailey",
-     "source": "华尔街见闻",
-     "zh": "AI或已攻破人类密码学基石？马斯克称“有所耳闻”，全球金融与政府加密防线面临大考"
-    },
-    {
-     "title": "今日看点｜中国11月PMI将公布",
-     "link": "http://www.eeo.com.cn/2026/1130/1107773.shtml",
-     "pubDate": "Mon, 30 Nov 2026 08:32:31 +0800",
-     "summary": "11月30日，国家统计局将公布11月中国采购经理指数（PMI）运行情况。",
-     "source": "经济观察网",
-     "zh": "今日看点｜中国11月PMI将公布"
-    },
-    {
-     "title": "“马斯克帝国”成型！特斯拉与SpaceX接近年底前合并，细节逐步流出",
-     "link": "https://wallstreetcn.com/articles/3786945",
-     "pubDate": "Mon, 30 Nov 2026 08:17:38 +0800",
-     "summary": "SpaceX与特斯拉正接近达成一项全股票合并协议，这笔交易若落地，将以约3.4万亿美元的规模刷新史上最大企业并购纪录，同时将马斯克旗下最核心的两大商业帝国整合为一体。 据知情人士向《华尔街日报》透露，双方最快可在2026年底前达成协议，但谈判也有可能延续更长时间。双方已分别成立独立董事特别委员会，并聘请高盛、摩根士丹利、Evercore等顶级投行参与谈判，核心争议在于换股比例与特斯拉股东溢价水平。 马斯克本人认为两家公司的业务正面临越来越多的交叉，尤其在人工智能模型、芯片设计、数据中心及AI消费产品等领域存在深度协同空间。 消息传出当日，SpaceX股价单日涨幅达4.83%，特斯拉涨幅达5.2",
-     "source": "华尔街见闻",
-     "zh": "“马斯克帝国”成型！特斯拉与SpaceX接近年底前合并，细节逐步流出"
-    },
-    {
      "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
      "link": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
      "pubDate": "Mon, 30 Nov 2026 00:14:52 GMT",
      "summary": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU",
      "source": "Financial Times",
      "zh": "Spanish rightward shift sets tone for Europe’s election supercycle"
-    },
-    {
-     "title": "Briqs raises €1.5m to let payment companies offer financing under their own brand",
-     "link": "https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Mon, 30 Nov 2026 00:01:00 GMT",
-     "summary": "Briqs, a startup founded by former Adyen staffers to help payment companies offer financing under their own brands, has raised €1.5 million in pre-seed funding.",
-     "source": "Finextra",
-     "zh": "Briqs raises €1.5m to let payment companies offer financing under their own brand"
     },
     {
      "title": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
@@ -2424,54 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
      "source": "CNBC",
      "zh": "China-U.S. AI gap could widen as Washington cracks down on chip access"
-    },
-    {
-     "title": "Here are the major earnings before the open Monday",
-     "link": "https://seekingalpha.com/news/4677139-here-are-the-major-earnings-before-the-open-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 18:00:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "以下是周一开盘前的主要财报"
-    },
-    {
-     "title": "Rubrik Q3 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4677020-rubrik-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 17:35:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Rubrik Q3 2027 Earnings Preview"
-    },
-    {
-     "title": "Pyxis Tankers Q3 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4677021-pyxis-tankers-q3-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 17:35:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Pyxis Tankers Q3 Earnings Preview"
-    },
-    {
-     "title": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-     "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-     "pubDate": "Sun, 29 Nov 2026 22:26:45 GMT",
-     "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-     "source": "CNBC",
-     "zh": "Spain&apos;s Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington"
-    },
-    {
-     "title": "Thames Water creditors propose government oversight in $13B rescue bid",
-     "link": "https://seekingalpha.com/news/4677147-thames-water-creditors-propose-government-oversight-in-13b-rescue-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 16:47:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Thames Water creditors propose government oversight in $13B rescue bid"
-    },
-    {
-     "title": "SpaceX denies report linking Starlink to Iranian attacks on U.S. forces",
-     "link": "https://seekingalpha.com/news/4677146-spacex-denies-report-linking-starlink-to-iranian-attacks-on-u-s-forces?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 16:20:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SpaceX denies report linking Starlink to Iranian attacks on U.S. forces"
     }
    ]
   },

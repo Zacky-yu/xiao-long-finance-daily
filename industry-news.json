@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/11/30 08:11:57",
+ "generated_at": "2026/11/30 08:34:52",
  "recent_days": 7,
  "industries": [
   {
@@ -361,22 +361,6 @@
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
-     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
-     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
-     "source": "Electronics Weekly",
-     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
-    },
-    {
-     "title": "Struggling Celerons",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
-     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Struggling Celerons"
-    },
-    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -391,38 +375,6 @@
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
-    },
-    {
-     "title": "Kontron KBox industrial computer platform targets robotics and AI",
-     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
-     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
-    },
-    {
-     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
-     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
-     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
-     "source": "Electronics Weekly",
-     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
-    },
-    {
-     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
-     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
-    },
-    {
-     "title": "Kioxia and Nvidia extend GPU to petabyte scale",
-     "link": "https://www.electronicsweekly.com/news/business/kioxia-and-nvidia-extend-gpu-to-petabyte-scale-2026-11/",
-     "pubDate": "Fri, 27 Nov 2026 09:30:19 +0000",
-     "summary": "Kioxia and Nvidia have demonstrated the potential to extend effective GPU memory capacity to petabyte scale using Nvidia SCADA software harnessing the performance of Kioxia SSDs in support of Nvidia’s […] The post Kioxia and Nvidia extend GPU to petabyte scale appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Kioxia and Nvidia extend GPU to petabyte scale"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -495,6 +447,46 @@
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
+    },
+    {
+     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
+     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
+     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
+     "source": "Semiconductor Today",
+     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
+    },
+    {
+     "title": "Why AI Struggles To Reuse Chip Designs",
+     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
+     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Why AI Struggles To Reuse Chip Designs"
+    },
+    {
+     "title": "AI Vs. High-Level Synthesis",
+     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
+     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Vs. High-Level Synthesis"
+    },
+    {
+     "title": "AI Can Read The Code, But Can It Understand The Chip?",
+     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
+     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
+     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
+    },
+    {
+     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
+     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
+     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
+     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -841,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "China’s Geely To Build Electric Vehicles At Ford Factory In Spain",
+     "link": "https://cleantechnica.com/2026/11/29/chinas-geely-to-build-electric-vehicles-at-ford-factory-in-spain/",
+     "pubDate": "Mon, 30 Nov 2026 00:03:05 +0000",
+     "summary": "The European Union has not made it particularly compelling for Chinese companies to import pure electric vehicles and sell them there. The EU slapped big tariffs on such EVs. There have been a few results from this. One is that these companies have shifted more to importing and selling plugin ... [c",
+     "source": "CleanTechnica",
+     "zh": "China’s Geely To Build Electric Vehicles At Ford Factory In Spain"
+    },
+    {
      "title": "Azerbaijan’s Oil Decline Is Changing Europe’s Favourite Barrel",
      "link": "https://oilprice.com/Energy/Crude-Oil/Azerbaijans-Oil-Decline-Is-Changing-Europes-Favourite-Barrel.html",
      "pubDate": "Sun, 29 Nov 2026 18:00:00 -0600",
@@ -927,14 +927,6 @@
      "summary": "Professor Ray Willis, Raphael Wellmann, and Peter Newman had a very interesting article a few days ago on EV adoption trends in different countries and how full electrics (BEVs) eventually take over markets while plug-in hybrids (PHEVs) tend to have their moment somewhere along the growth curve but ",
      "source": "CleanTechnica",
      "zh": "Gas Cars Suck. People Just Don’t Realize It Yet."
-    },
-    {
-     "title": "BYD’s Sales Abroad Up 103% in October",
-     "link": "https://cleantechnica.com/2026/11/28/byds-sales-abroad-up-103-in-october/",
-     "pubDate": "Sun, 29 Nov 2026 01:57:40 +0000",
-     "summary": "I covered BYD’s October sales a few weeks ago — the company’s fully electric passenger vehicle sales were up 40.6% year over year, its overall passenger vehicle sales were up 11.8% (because its plug-in hybrid sales dropped), and its commercial electric vehicle sales rose 68.3%. However, I left somet",
-     "source": "CleanTechnica",
-     "zh": "BYD’s Sales Abroad Up 103% in October"
     },
     {
      "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
@@ -1737,6 +1729,86 @@
    "total": 18,
    "items": [
     {
+     "title": "诺奖得主亚吉：拥抱AI，关乎美国科研的存亡",
+     "link": "https://www.huxiu.com/article/4909383.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 08:27:45 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：AI研究组 今年7月3日， 清华大学校长李路明把一份聘书递给了奥马尔·亚吉。 九个月前，亚吉刚拿到诺贝尔化学奖。 获奖的成果叫金属有机框架（MOF），一种布满微孔的材料，一克的内表面积能有一个足球场那么大，可以从沙漠空气里抓水，从烟气里抓二氧化碳。 拿完奖，他离开了工作十多年的加州大学伯克利分校， 全职加入清华，领衔新成立的AI材料化学研究院。 研究院的英文名叫AIMATRY，意思是AI×材料×化学。 他在一次采访里讲过离开的理由。 一个是美国的科研经费在收缩，这个大家都想得到。 另一个是：他认为AI正在改变科学的生产方式，美国的研究者拥抱AI",
+     "source": "虎嗅",
+     "zh": "诺奖得主亚吉：拥抱AI，关乎美国科研的存亡"
+    },
+    {
+     "title": "存储芯片2026：暴利时代下的博弈、重构与反噬",
+     "link": "https://www.tmtpost.com/8221807.html",
+     "pubDate": "Mon, 30 Nov 2026 08:26:08 +0800",
+     "summary": "2026，最好和最坏同时围绕存储芯片发生。对一些人来说，这是历史上从未有过的最好的时代：存储产品价格一年翻数倍，利润连续创纪录，客户带着现金上门排队签长约；对另一些人来说，这是最坏的时代：下游智能终端出货量创下有记录以来的最大跌幅，杠杆资金被腰斩再腰斩，市场一边看着报表上创纪录的利润，一边眼看股价跌去七成。这一年，存储产业二十年来的\"甲乙方\"秩序就此被彻底改写，繁荣与危机同时降临........",
+     "source": "钛媒体",
+     "zh": "存储芯片2026：暴利时代下的博弈、重构与反噬"
+    },
+    {
+     "title": "冯仑：别把关系当钱花",
+     "link": "https://www.huxiu.com/article/4909382.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 08:24:58 +0800",
+     "summary": "本文来自微信公众号： 冯仑风马牛 ，作者：冯仑 问： 又要到年尾了，最近我收到好几条消息，开头都是「在吗」，一看发送人，全是不知道在哪里加的微信好友，一点印象也没有，还得翻翻聊天记录想想对方是谁。 冯叔，您认识的人多，肯定也经常遇到半生不熟的人找您办事吧？您觉得人际交往中，这种「无事不登三宝殿」的做法合适吗？ 冯仑： 你的困惑，其实对应着人际关系里两种不同的交往逻辑，一种可以叫生人社会，一种叫熟人社会，或者是人情社会。 生人社会是有事联系，没事不联系。 熟人社会是反的，没事要多联系，有事了打个电话、发个消息，甚至不用联系都行，人家知道了，愿意伸手的自然会伸手。 两种逻辑都合理，关键在于你怎么区",
+     "source": "虎嗅",
+     "zh": "冯仑：别把关系当钱花"
+    },
+    {
+     "title": "吃掉同类就能继承其记忆？哈佛团队重启一桩60多年的研究悬案",
+     "link": "https://www.huxiu.com/article/4909379.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 08:19:45 +0800",
+     "summary": "本文来自微信公众号： 返朴 ，作者：木木 20世纪60年代，密歇根大学心理学家詹姆斯·麦康奈尔发布了一项研究报告：没受过训练的涡虫吃下受过训练的同类后，在随后的训练中会表现得更好。这一“吃下记忆”的实验，一时引发热潮。据Quanta杂志报道，当时至少有36个实验室报告了涡虫的条件学习结果。但在记忆转移实验的复现中，失败的案例更为引人注目，甚至诺贝尔奖得主、生物化学家梅尔文·卡尔文试图重复这项实验，也失败了。 在2026年发表的一项复现研究中，一支哈佛团队重做实验，却首先卡在了训练环节。在其他动物身上，关于传递学习影响的探索仍在继续。这些曲折的尝试，追问的是记忆究竟以什么形式存在，以及它能否离开",
+     "source": "虎嗅",
+     "zh": "吃掉同类就能继承其记忆？哈佛团队重启一桩60多年的研究悬案"
+    },
+    {
+     "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
+     "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
+     "pubDate": "Mon, 30 Nov 2026 00:17:24 +0000",
+     "summary": "It's not too late to shop the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+     "source": "WIRED",
+     "zh": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear"
+    },
+    {
+     "title": "擅自进山，救援费自担，明年生效",
+     "link": "https://www.huxiu.com/article/4909378.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 08:16:07 +0800",
+     "summary": "本文来自微信公众号： 徒步中国 ，作者：阿瑶，原文标题：《擅自进山，救援费自担，明年生效！》 2026年10月16日，新乡市第十四届人民代表大会常务委员会公告第23号发布，公告显示《新乡市南太行山区旅游发展促进条例》已批准通过，自2027年1月1日起施行。 《新乡市南太行山区旅游发展促进条例》第四十八条显示，任何组织和个人不得擅自进入自然保护区、地质灾害危险区等禁止或者限制进入的区域开展徒步、露营、穿越、探险等活动。擅自进入发生意外事故的，活动组织者和被救助人应当承担实际产生的救援费用。 “夺命”南太行 到底有什么不一样？ 南太行，从广义上说指的是太行山南段，核心区域位于河南北部与山西东南部交",
+     "source": "虎嗅",
+     "zh": "擅自进山，救援费自担，明年生效"
+    },
+    {
+     "title": "寻求自主决策，欧洲在科技与产业变局中艰难寻路",
+     "link": "https://www.huxiu.com/article/4909377.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 08:12:35 +0800",
+     "summary": "本文来自微信公众号： TechSugar ，作者：谈芯 过去，欧洲似乎一直扮演着一个追随者的角色，但在地缘博弈持续重塑全球技术与贸易规则的当下，它正试图跳出被动跟随的框架，想要按照自身的利益与判断制定产业和贸易政策。从荷兰公开反对美国进一步加码半导体设备管制，到欧盟酝酿数百亿规模的科技主权基金布局AI与量子赛道，近期欧洲的这些动作都展现出欧洲想要推进战略自主的决心。但这份转向的背后，制造业承压、资本短板、跨大西洋关系博弈等多重现实难题，同样摆在欧洲各国面前。 光刻机博弈 近期，美国国会正推动《多边硬件技术管制协调法案》。这项法案获得了美国两党支持，计划捆绑进年度国防支出法案，施压荷兰、日本等盟",
+     "source": "虎嗅",
+     "zh": "寻求自主决策，欧洲在科技与产业变局中艰难寻路"
+    },
+    {
+     "title": "一次交易，多款管线，生物类似药BD换了一套玩法",
+     "link": "https://www.huxiu.com/article/4909376.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 08:10:18 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：王路泰 一次谈判一揽子管线，生物类似药BD换了一套玩法。 生物药专利悬崖正在加速到来。 未来数年内，一大批重磅单抗、双抗、ADC药物将陆续迎来专利到期，庞大的生物类似药市场窗口随之打开。 过去，海外仿制药巨头买入生物类似药资产，大多采用一单一谈的单品授权。但2026年以来，山德士、费森尤斯、STADA、Teva接连落地多管线框架选择权长约，交易逻辑正在发生变化。 2026年落地的生物类似药多管线、框架式协议 （资料来源：动脉网整理） 与传统的“一个资产、一次谈定”的单品合作不同，框架选择权类协议会预先锁定一整套早期候选管线池。买方保留项目评估与行权选择权，",
+     "source": "虎嗅",
+     "zh": "一次交易，多款管线，生物类似药BD换了一套玩法"
+    },
+    {
+     "title": "创新科技 Creative BlasterX B5 桌面蓝牙音箱发售：4 发声单元 + 双导管设计，368 元",
+     "link": "https://www.ithome.com/1/034/275.htm",
+     "pubDate": "Mon, 30 Nov 2026 00:09:34 GMT",
+     "summary": "IT之家 11 月 30 日消息，Creative（创新科技）旗下桌面条形音箱新品 BlasterX B5 现已在京东上架发售，定价为 368 元。 BlasterX B5 尺寸为 420 x 87.4 x 87 mm，提供旋钮、触控 2 种操控方式，提供 RGB 动态灯效。其基于山景 DSP 芯片，采用 4 发声单元 + 双导管设计，支持蓝牙 6.0 无线连接。音箱配备 2 个 40mm 高音单元、2 个 58mm 低音单元，峰值功率 40W，具备 4 种专属 EQ 预设；集成 18.5Whr 锂电池，无线续航 10hr；内置降噪麦克风； IT之家附产品参数： 京东 创新 B5 音箱 368",
+     "source": "IT之家",
+     "zh": "创新科技 Creative BlasterX B5 桌面蓝牙音箱发售：4 发声单元 + 双导管设计，368 元"
+    },
+    {
+     "title": "非官方《GTA 6》PC 移植项目瞄准老显卡：GTX 1650 峰值帧率飙到 16FPS",
+     "link": "https://www.ithome.com/1/034/274.htm",
+     "pubDate": "Mon, 30 Nov 2026 00:08:59 GMT",
+     "summary": "IT之家 11 月 30 日消息，据外媒 VideoCardz 报道，非官方《GTA 6》 PC 移植项目的开发者，开始尝试让游戏 在更老的显卡上运行 。 维护 VIctory Xbox Series 转译项目独立分支的开发者 Vix0ekidd 近日发布了一次更新，进一步改善了游戏的光照效果和运行性能。据其透露，GeForce GTX 1650 运行游戏时的 峰值帧率已达到 16FPS 。 GeForce GTX 16 系列 并不具备专用的光线追踪核心 。英伟达于 2019 年推出 GTX 1650，配备 4GB 显存，采用不含 RT 核心和 Tensor 核心的图灵架构 GPU。在当年，这",
+     "source": "IT之家",
+     "zh": "非官方《GTA 6》PC 移植项目瞄准老显卡：GTX 1650 峰值帧率飙到 16FPS"
+    },
+    {
      "title": "育碧在加勒比海埋下价值 50 万美元宝箱，开启现实寻宝活动",
      "link": "https://www.ithome.com/1/034/273.htm",
      "pubDate": "Mon, 30 Nov 2026 00:05:16 GMT",
@@ -1769,14 +1841,6 @@
      "zh": "斗战者锋 7000 锐龙版整机上市：9700X + NVIDIA 显卡，到手 8329.15 元起"
     },
     {
-     "title": "车企造机器人，鸿沟比想象的大",
-     "link": "https://www.huxiu.com/article/4909368.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 07:57:33 +0800",
-     "summary": "本文来自微信公众号： 锦缎 ，作者：海星 11月23日那天，人形机器人概念板块涨超5%，减速器概念涨7.7%，多只个股封20cm涨停。 催化剂仍然来自T链链主马斯克。他在视频访谈中说，Optimus有望在12到18个月内独立完成倒垃圾、洗碗、把碗碟收进橱柜这类多步骤家务，并计划在未来一到两个月放出无脚本、非预设场景的真实演示。 不止特斯拉，国内汽车厂为了寻求第二增长曲线，转型做人形机器人诉求甚至比马斯克更迫切，加入“造人”的车企名单越来越长：小鹏、小米、广汽、奇瑞、比亚迪、上汽、蔚来、理想……明确入局的整车企业已有十余家。 从造车到造机器人，逻辑听上去很顺：汽车是最复杂的民用工业品之一，供应链",
-     "source": "虎嗅",
-     "zh": "车企造机器人，鸿沟比想象的大"
-    },
-    {
      "title": "欧盟拟延长现行插混车型排放量计算方法至 2029 年底，宝马等公司成核心受益车企",
      "link": "https://www.ithome.com/1/034/270.htm",
      "pubDate": "Sun, 29 Nov 2026 23:57:11 GMT",
@@ -1785,42 +1849,10 @@
      "zh": "欧盟拟延长现行插混车型排放量计算方法至 2029 年底，宝马等公司成核心受益车企"
     },
     {
-     "title": "近 20 亿条登录凭证泄露：含谷歌亚马逊等平台数据，双重验证也未必安全",
-     "link": "https://www.ithome.com/1/034/269.htm",
-     "pubDate": "Sun, 29 Nov 2026 23:56:05 GMT",
-     "summary": "IT之家 11 月 30 日消息，又一起令人警觉的网络安全事件：安全研究员杰里迈亚 · 福勒（Jeremiah Fowler）发现了一个可公开访问的巨型数据库，里面存有近 20 亿条凭证记录，包括用户名、电子邮件地址和密码，涉及全球最热门的一批在线服务。更令人担心的是，这个数据库还包含身份认证数据，即便在双重身份认证（2FA）已开启的情况下，这些数据也可能让网络犯罪分子劫持账户。 根据福勒的研究，这个数据库包含 8471 个存放敏感信息的文件夹，是他迄今为止发现的最大规模凭证泄露事件。其中较值得注意的估算记录数包括：Gmail 6.0848 亿条，谷歌各项服务 1.1428 亿条，Facebo",
-     "source": "IT之家",
-     "zh": "近 20 亿条登录凭证泄露：含谷歌亚马逊等平台数据，双重验证也未必安全"
-    },
-    {
-     "title": "消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车",
-     "link": "https://www.ithome.com/1/034/268.htm",
-     "pubDate": "Sun, 29 Nov 2026 23:53:43 GMT",
-     "summary": "IT之家 11 月 30 日消息，11 月 29 日，据财联社援引知情人士消息称，奕境汽车将与宇树科技展开战略合作，双方最快周一（IT之家注：11 月 30 日，今天）完成签约。 据悉，合作内容覆盖 “研产供销服”全生态链条 ，将分阶段落地终端场景融合、产品研发共创、智慧工厂改造三个板块。 宇树机器人将进驻奕境门店展厅，在门店场景下承担迎宾、导购、互动陪伴等职能，并同步定制开发专属导购功能模块； 产品研发共创，双方研发团队将 围绕汽车与机器人产品深度联合开发 ，推动车-机器人一体化产品落地； 双方将共同推进智慧工厂建设改造。 本月初公布的数据显示，奕境 X9 自 10 月 18 日批量交付起，",
-     "source": "IT之家",
-     "zh": "消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车"
-    },
-    {
-     "title": "上汽集团“断舍离”：一个时代正在退场",
-     "link": "https://www.huxiu.com/article/4909366.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 07:45:59 +0800",
-     "summary": "本文来自微信公众号： 财报纪 ，作者：专注财报分析的 今年8月，上汽与通用把合资期限延长到2047年，被市场视为一种押注合资的信号。但实际上，续约时，上汽的销量结构已经变了。 前三季度，上汽销售整车314.7万辆，其中自主品牌销售230.3万辆，同比增长12.6%，占集团销量的73.2%。同期，上汽大众和上汽通用的销量都在下降。 今年前三季度，上汽实现营业收入4496.2亿元，同比下降2.5%，归母净利润56.4亿元，同比下降30.4%。自主品牌和海外市场的增长缓解了集团的销量压力，合营企业和联营企业的投资收益却在第三季度由盈转亏。 一边是旧引擎在减速，一边是新引擎在补位，利润表夹在中间，出现",
-     "source": "虎嗅",
-     "zh": "上汽集团“断舍离”：一个时代正在退场"
-    },
-    {
-     "title": "2026—2027，七大消费行为趋势",
-     "link": "https://www.huxiu.com/article/4909365.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 07:41:14 +0800",
-     "summary": "本文来自微信公众号： 感性城市SCity ，编辑：SCityTeam，作者：拯救上班卒 ◎消费本身，或许是最直接的生活解题思路之一，付款收获，至少有一瞬间我们得到过什么。 今年“双十一”几乎是不存在的一个话题，没有什么爆单也没有谁说囤货抢购，线上线下安静得像个普通周二。 另一方面呢，即使不在节假日和周末，今年的朋友圈慢慢不再纯公司广告了，牛马学会了分组，老板们学会了活人感。 周末的演唱会、马拉松、短途游，带娃体验，遛狗撸猫，这些更日常的内容开始出现，即使仍在经营人设，我们也能感到，时代需要的人设更立体更不同了。 钱还在花，只是流向变了，2026年的最后一个月，浅谈一下2026-2027，七大消",
-     "source": "虎嗅",
-     "zh": "2026—2027，七大消费行为趋势"
-    },
-    {
      "title": "Claude and I Found a Dwarf Planet Candidate",
      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
      "pubDate": "Sun, 29 Nov 2026 23:39:37 +0000",
-     "summary": "Article URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 12 # Comments: 2",
+     "summary": "Article URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 22 # Comments: 11",
      "source": "Hacker News",
      "zh": "Claude and I Found a Dwarf Planet Candidate"
     },
@@ -1828,7 +1860,7 @@
      "title": "Porting Old Llamasoft Games to iOS",
      "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
      "pubDate": "Sun, 29 Nov 2026 23:37:49 +0000",
-     "summary": "Article URL: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/ Comments URL: https://news.ycombinator.com/item?id=50693631 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/ Comments URL: https://news.ycombinator.com/item?id=50693631 Points: 4 # Comments: 0",
      "source": "Hacker News",
      "zh": "Porting Old Llamasoft Games to iOS"
     },
@@ -1836,7 +1868,7 @@
      "title": "Cyanobacterium can adapt to simulated Martian conditions",
      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
      "pubDate": "Sun, 29 Nov 2026 23:36:54 +0000",
-     "summary": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ Comments URL: https://news.ycombinator.com/item?id=50693623 Points: 16 # Comments: 1",
+     "summary": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ Comments URL: https://news.ycombinator.com/item?id=50693623 Points: 19 # Comments: 1",
      "source": "Hacker News",
      "zh": "Cyanobacterium can adapt to simulated Martian conditions"
     },
@@ -1844,7 +1876,7 @@
      "title": "Self-hosted software development factory",
      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
      "pubDate": "Sun, 29 Nov 2026 23:36:19 +0000",
-     "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 9 # Comments: 3",
+     "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 14 # Comments: 5",
      "source": "Hacker News",
      "zh": "Self-hosted software development factory"
     },
@@ -1852,7 +1884,7 @@
      "title": "Increased Capacity Amplifies Direction",
      "link": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
      "pubDate": "Sun, 29 Nov 2026 23:32:07 +0000",
-     "summary": "Article URL: https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html Comments URL: https://news.ycombinator.com/item?id=50693574 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html Comments URL: https://news.ycombinator.com/item?id=50693574 Points: 12 # Comments: 3",
      "source": "Hacker News",
      "zh": "Increased Capacity Amplifies Direction"
     },
@@ -1860,7 +1892,7 @@
      "title": "Post-Quantum Encryption Adoption",
      "link": "https://radar.cloudflare.com/post-quantum",
      "pubDate": "Sun, 29 Nov 2026 23:31:48 +0000",
-     "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "Post-Quantum Encryption Adoption"
     },
@@ -1871,30 +1903,6 @@
      "summary": "娃哈哈下沙基地多条生产线暂停；OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作；国常会定调后，资本市场持续回暖有望获支撑；中国加快构建汽车行业智能制造标准体系；央行：研究建立在特定情景下向非银机构提供流动性的机制性安排，发挥好两项支持资本市场的货币政策工具作用；今年以来沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元；港股IPO全年募资料超4300亿港元，“A+H”与科技企业成主力；恒大汽车：联交所上市委员会已决定取消本公司的上市地位；崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
      "source": "钛媒体",
      "zh": "【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速"
-    },
-    {
-     "title": "哪有那么多弯道超车、营销制胜的奇迹",
-     "link": "https://www.huxiu.com/article/4909364.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 07:14:22 +0800",
-     "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “长期来讲，低成本是靠不住的，差异化最重要，专一是产生差异化的基本点....差异化是用户需要但其他竞争对手满足不了的某些东西，能够长期维持的差异化就是护城河。不是随便搞出一点不一样，那种不算差异化。” ——段永平 说起来也有趣，写完《长城跟格力做的都是同质化生意》后，有朋友“盛赞”了格力董总的战略能力，理由是董明珠还能给魏建军提很具体的建议（下图）：其一，长城有成熟的动力、底盘制造能力，可以考虑进军农业装备赛道，比如研发拖拉机；其二，在个性化产品上多做探索，发挥自身制造优势。” 硅谷有一句给科技创业者的话：“千万不要听那些接触你项目只有30分",
-     "source": "虎嗅",
-     "zh": "哪有那么多弯道超车、营销制胜的奇迹"
-    },
-    {
-     "title": "他们站在人类之外的另一个主体的角度来凝视人类",
-     "link": "https://www.huxiu.com/article/4909363.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 07:12:31 +0800",
-     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起，原文标题：《孙立平｜他们站在人类之外的另一个主体的角度来凝视人类》 重新回顾一下那一幕 2026年2月，美国旧金山一家很独特的独立AI研究实验室Midjourney创始人举办了一场特殊的私密聚会。 有人是这样描述的：房间的空气中弥漫着一种近乎宗教般的崇拜气息。一群三十岁上下的年轻人围拢过来，其中不乏OpenAI高管、新右翼理论家，还有马斯克的前女友Grimes，彼得・蒂尔同样现身会场。 这位被众人簇拥的，并非风头正盛的科技新贵，而是一位被主流学术界放逐长达三十年的英国哲学家尼克・兰德。 为什么突然扯出这个人来？有人说，在硅谷精英中，兰德文集",
-     "source": "虎嗅",
-     "zh": "他们站在人类之外的另一个主体的角度来凝视人类"
-    },
-    {
-     "title": "秦朔：从财富高增长到人生高质量",
-     "link": "https://www.huxiu.com/article/4909362.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 07:10:32 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：秦朔，题图来自：AI生成 最近有两周时间我在耶鲁大学参加一个创新学者的课程，目的是在这个充满风险与不确定的时代，通过重拾通识学习，更清楚地认识世界，希望心定而致远。 虽然身在课堂，真要心定，并不容易。 由于美股、A股都在调整，有同学平均每天&ldquo;不见&rdquo;了上千万，两周下来就是一个多小目标，&ldquo;不知道每天是怎么过来的&rdquo;。 他说：&ldquo;还好，我做长期投资，会回来的。但一个朋友加杠杆爆了仓，就直接亏掉了大几个亿。&rdquo; 当然，也有同学视下跌为机遇，两倍做空英伟达，有一天的收益率就达到26%。 财富波动加",
-     "source": "虎嗅",
-     "zh": "秦朔：从财富高增长到人生高质量"
     },
     {
      "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&apos;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
@@ -1911,14 +1919,6 @@
      "summary": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini.",
      "source": "WIRED",
      "zh": "Last Call for Black Friday iPad Deals (2026): Save Up to $100"
-    },
-    {
-     "title": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs",
-     "link": "https://www.wired.com/story/best-black-friday-deals-11-29-2026/",
-     "pubDate": "Sun, 29 Nov 2026 20:35:24 +0000",
-     "summary": "Here are the best Black Friday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
-     "source": "WIRED",
-     "zh": "197 Best Black Friday Deals (2026): Discounts on Our Editors’ Favs"
     },
     {
      "title": "Is the newsletter business slowing down?",
@@ -1967,14 +1967,6 @@
      "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern &ldquo;interpersonal challenges&rdquo;, and relationship advice can inflame user emotions &nbsp; &mdash;&nbsp; Kyle wanted to meet the woman he could spend the rest of his life with.&nb",
      "source": "Techmeme",
      "zh": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)"
-    },
-    {
-     "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-     "link": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
-     "pubDate": "Sun, 29 Nov 2026 18:40:00 +0000",
-     "summary": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
-     "source": "WIRED",
-     "zh": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)"
     }
    ]
   },
@@ -1991,6 +1983,14 @@
      "summary": "According to a recent ruling by the International Trade Commission (ITC), Samsung's Galaxy S25 series could potentially face a sales ban. The ban, of course, exempts units that serve as replacements under warranty. The ruling comes after Samsung was found guilty of infringing one of Maxell's patents",
      "source": "GSMArena",
      "zh": "Samsung Galaxy S25 series faces a sales ban in the US"
+    },
+    {
+     "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+     "link": "https://sspai.com/post/119766",
+     "pubDate": "Mon, 30 Nov 2026 07:29:35 +0800",
+     "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+     "source": "少数派",
+     "zh": "派早报：Anthropic 否认 Claude 故意破坏行为"
     },
     {
      "title": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review",
@@ -2215,14 +2215,6 @@
      "summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ... 查看全文",
      "source": "少数派",
      "zh": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限"
-    },
-    {
-     "title": "Black Friday 2026: photo gear and software deals that are actually worth checking out",
-     "link": "https://www.dpreview.com/news/black-friday-2026-photo-gear-and-software-deals-that-are-actually-worth-checking-out/",
-     "pubDate": "Fri, 27 Nov 2026 18:44:24 +0000",
-     "summary": "Some Black Friday deals started early, and some aren't as good as they look. Here are the ones worth buying, checked against past prices.",
-     "source": "DPReview",
-     "zh": "Black Friday 2026: photo gear and software deals that are actually worth checking out"
     }
    ]
   },
@@ -2233,12 +2225,76 @@
    "total": 13,
    "items": [
     {
+     "title": "“马斯克帝国”成型！特斯拉与SpaceX接近年底前合并，细节逐步流出",
+     "link": "https://wallstreetcn.com/articles/3786945",
+     "pubDate": "Mon, 30 Nov 2026 08:17:38 +0800",
+     "summary": "SpaceX与特斯拉正接近达成一项全股票合并协议，这笔交易若落地，将以约3.4万亿美元的规模刷新史上最大企业并购纪录，同时将马斯克旗下最核心的两大商业帝国整合为一体。 据知情人士向《华尔街日报》透露，双方最快可在2026年底前达成协议，但谈判也有可能延续更长时间。双方已分别成立独立董事特别委员会，并聘请高盛、摩根士丹利、Evercore等顶级投行参与谈判，核心争议在于换股比例与特斯拉股东溢价水平。 马斯克本人认为两家公司的业务正面临越来越多的交叉，尤其在人工智能模型、芯片设计、数据中心及AI消费产品等领域存在深度协同空间。 消息传出当日，SpaceX股价单日涨幅达4.83%，特斯拉涨幅达5.2",
+     "source": "华尔街见闻",
+     "zh": "“马斯克帝国”成型！特斯拉与SpaceX接近年底前合并，细节逐步流出"
+    },
+    {
+     "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
+     "link": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
+     "pubDate": "Mon, 30 Nov 2026 00:14:52 GMT",
+     "summary": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU",
+     "source": "Financial Times",
+     "zh": "Spanish rightward shift sets tone for Europe’s election supercycle"
+    },
+    {
+     "title": "Briqs raises €1.5m to let payment companies offer financing under their own brand",
+     "link": "https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Mon, 30 Nov 2026 00:01:00 GMT",
+     "summary": "Briqs, a startup founded by former Adyen staffers to help payment companies offer financing under their own brands, has raised €1.5 million in pre-seed funding.",
+     "source": "Finextra",
+     "zh": "Briqs raises €1.5m to let payment companies offer financing under their own brand"
+    },
+    {
      "title": "国常会定调资本市场 罕见多个“破例” 券商最新解读",
      "link": "http://finance.eastmoney.com/news/1344,202611303942582228.html",
      "pubDate": "Mon, 30 Nov 2026 07:56:41 +0800",
      "summary": "11月27日，国常会专题研究资本市场投融资 综合 改革，明确“资本市场事关经济发展大局”，围绕稳市机制、分红回购、中长期资金入市、输入性风险防范等作出系统部署。 综合 财联社观察及采访情况来看，这次国常会罕见多个“破例”，成为最受关注的一点。 这次国常会首次将资本市场定性为“事关经济发展大局”，并首次在官方通稿中点明“国家队”稳市作用，明确“进一步优化中央汇金公司的类‘平准基金’功能”。此外，资本市场投融资 综合 改革首次以专题形式单列为国常会议题，通稿较往常提前至中午发布，盘中即提振市场；这也是国常会首次一个月内两次提及资本市场，今年11月6日，国常会已提及过一次资本市场。 多个“首次”叠加",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "国常会定调资本市场 罕见多个“破例” 券商最新解读"
+    },
+    {
+     "title": "挑战英伟达 亚马逊拟向其他企业出售自研 AI 芯片",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942582135.html",
+     "pubDate": "Mon, 30 Nov 2026 07:56:19 +0800",
+     "summary": "11 月 30 日消息 ， 据彭博社今天（30 日）早间报道 ， 上个月 ， 亚马逊 财报电话会议开始仅约 10 分钟 ， CEO 安迪 · 贾西就把一件此前管理层一直含蓄透露的事情挑明了： 亚马逊 准备 大举进军自研 AI 芯片销售市场 ， 向其他企业出售自家芯片 ， 打造一项规模达数十亿美元的业务。 亚马逊 创始人杰夫 · 贝索斯对这项业务寄予厚望 ， 认为它很可能成为亚马逊的 第四大支柱 ， 与 Prime 会员服务、在线商城和 AWS 并列。这几项业务都拥有足够强大的实力 ， 能够各自形成独立的业务中心。 负责亚马逊芯片和 AI 模型业务的 50 岁工程师彼得 · 德桑蒂斯以直言不讳著",
+     "source": "东方财富股票",
+     "zh": "挑战英伟达 亚马逊拟向其他企业出售自研 AI 芯片"
+    },
+    {
+     "title": "日本10月库存月率-1.4%，前值2.8%",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942581665.html",
+     "pubDate": "Mon, 30 Nov 2026 07:54:49 +0800",
+     "summary": "日本10月库存月率-1.4%，前值2.8%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "日本10月库存月率-1.4%，前值2.8%"
+    },
+    {
+     "title": "微芯科技：拟分拆数据中心解决方案业务部门成立独立公司",
+     "link": "http://finance.eastmoney.com/news/11228,202611303942581537.html",
+     "pubDate": "Mon, 30 Nov 2026 07:52:53 +0800",
+     "summary": "当地时间11月29日， 微芯科技 （Microchip Technology Incorporated）宣布，计划将其 数据中心 解决方案业务部门（DCS）分拆为一个独立的业务实体。 新公司将命名为PMC Solutions Inc.（PMCS），预计将于2027年4月1日开始独立运营， 微芯科技 将继续为其提供支持。 微芯科技 表示，计划在未来12至18个月内，视股市行情而定，推动PMCS普通股进行首次公开募股（IPO），并计划在IPO后保留PMCS至少80%的股权。 此外，微芯科技还宣布上调其截至2026年12月31日的第三财季净销售额预期。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "微芯科技：拟分拆数据中心解决方案业务部门成立独立公司"
+    },
+    {
+     "title": "日本10月零售销售13.52万亿日元，前值12.87万亿日元",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942582036.html",
+     "pubDate": "Mon, 30 Nov 2026 07:52:48 +0800",
+     "summary": "日本10月零售销售13.52万亿日元，前值12.87万亿日元。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "日本10月零售销售13.52万亿日元，前值12.87万亿日元"
+    },
+    {
+     "title": "日本10月工业产出年率初值-1.1%，前值1.70%",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942581992.html",
+     "pubDate": "Mon, 30 Nov 2026 07:52:48 +0800",
+     "summary": "日本10月工业产出年率初值-1.1%，前值1.70%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "日本10月工业产出年率初值-1.1%，前值1.70%"
     },
     {
      "title": "本周IPO新动向！半导体封装测试硬件商上会",
@@ -2361,14 +2417,6 @@
      "zh": "SpaceX denies report linking Starlink to Iranian attacks on U.S. forces"
     },
     {
-     "title": "British official’s consultancy worked with fake C4 supplier",
-     "link": "https://www.ft.com/content/6169cbc6-654f-42d5-b5a8-df132586abda?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 21:00:03 GMT",
-     "summary": "FT investigation found the UK continued to buy explosives after testing detected no RDX, the key chemical ingredient in C4",
-     "source": "Financial Times",
-     "zh": "British official’s consultancy worked with fake C4 supplier"
-    },
-    {
      "title": "&apos;Hunger Games&apos; feasts at lackluster Thanksgiving box office",
      "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
      "pubDate": "Sun, 29 Nov 2026 19:55:37 GMT",
@@ -2415,62 +2463,6 @@
      "summary": "“定战略、作决策、防风险、强监督”——近日，国务院国资委举办中央企业董事会工作专题研讨班，对中央企业董事会更好发挥功能作用作出新部署。 作为完善中国特色现代企业制度的重要一环，董事会建设历来是国有企业改革的重要内容之一，其既要解决“有没有”的覆盖问题，更要回答“好不好”的实效问题。 《证券日报》记者从国务院国资委了解到，截至目前，中央企业集团层面已全面建立外部董事占多数的董事会，因企...",
      "source": "经济观察网",
      "zh": "央企董事会建设持续做强做优"
-    },
-    {
-     "title": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身",
-     "link": "http://www.eeo.com.cn/2026/1130/1107745.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:24 +0800",
-     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，泰信基金董事长李高峰围绕“技术平权与基金业的百花齐放”发表了主旨演讲。贯穿其发言的一条主线，正是技术平权如何改变公募基金行业的竞争基础。 在李高峰看来，近三年技术层面出现两大值得重视的趋势：人工智能与线上营销。二者看似分属不同领域，却指向同一个结果——技术平权。所谓技术平权，是指算力可以租、模型可以买、平台可以接入，技术手...",
-     "source": "经济观察网",
-     "zh": "泰信基金董事长李高峰：技术平权让基金业竞争回归能力本身"
-    },
-    {
-     "title": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本",
-     "link": "http://www.eeo.com.cn/2026/1130/1107744.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:22 +0800",
-     "summary": "11月27日，在《证券日报》社有限责任公司主办的“2026证券市场年会”上，信达澳亚基金总经理方敬发表题为《让“长钱”成为“长资本”——金融机构如何做强耐心资本》的主旨演讲。 方敬认为，公募基金是连接居民财富与实体经济的重要桥梁，也是长期资金入市的重要载体。做强耐心资本，既是行业服务国家战略的责任所在，也是行业自身高质量发展的现实需要。展望未来，公募基金管理人可从五个方面持续探索。 一是优化...",
-     "source": "经济观察网",
-     "zh": "信达澳亚基金总经理方敬：公募基金五方面入手做强耐心资本"
-    },
-    {
-     "title": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路",
-     "link": "http://www.eeo.com.cn/2026/1130/1107743.shtml",
-     "pubDate": "Mon, 30 Nov 2026 01:52:16 +0800",
-     "summary": "11月27日，中国期货业协会副会长巫伟斐在“2026证券市场年会”上表示，期货和衍生品是市场经济发展到一定阶段的产物，其本质是为实体经济的价格发现、风险管理和资源配置需求提供专业化服务。近些年，期货行业推动期货和衍生品市场建设取得积极成效。 一是品种体系不断健全。目前，我国期货市场已上市170多个期货期权品种，广泛覆盖能源化工、农副产品、黑色金属、有色金属、金融等国民经济主要领域。我国已成为除美国以...",
-     "source": "经济观察网",
-     "zh": "中国期货业协会副会长巫伟斐：推动期货行业走专业化精细化发展之路"
-    },
-    {
-     "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-     "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 16:01:00 GMT",
-     "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
-     "source": "MarketWatch",
-     "zh": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?"
-    },
-    {
-     "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
-     "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
-     "pubDate": "Sun, 29 Nov 2026 15:52:17 GMT",
-     "summary": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
-     "source": "Financial Times",
-     "zh": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower"
-    },
-    {
-     "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-     "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 15:45:00 GMT",
-     "summary": "“Retirement is a financial status, not an age.”",
-     "source": "MarketWatch",
-     "zh": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?"
-    },
-    {
-     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-     "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-     "pubDate": "Sun, 29 Nov 2026 15:15:00 GMT",
-     "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-     "source": "MarketWatch",
-     "zh": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
     }
    ]
   },

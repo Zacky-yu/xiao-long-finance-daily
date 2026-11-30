@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 10:31:44",
+ "generated_at": "2026/11/30 10:41:35",
  "recent_days": 7,
  "industries": [
   {
@@ -306,6 +306,14 @@ window.INDUSTRY_DATA = {
      "zh": "AUO sells Huaya plant in Taiwan to SPIL for NT$19.7 billion"
     },
     {
+     "title": "Ed Looks For Wriggle-Room",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-looks-for-wriggle-room-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 01:01:41 +0000",
+     "summary": "The Prime Minister puts me on the spot at this week’s Cabinet, looking across the table at me saying “Secretary of State for Commerce, what benefits would there be for […] The post Ed Looks For Wriggle-Room appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Ed Looks For Wriggle-Room"
+    },
+    {
      "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
      "pubDate": "Sun, 29 Nov 2026 18:00:57 +0000",
@@ -362,6 +370,22 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/siglent-sdm4075a-precision-digital-multimeter-samples-2-msa-s-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 15:48:39 +0000",
+     "summary": "Siglent is expanding its SDM4000A series with a new 7½-digit precision digital multimeter, the SDM4075A. Key technical highlights include a DC basic accuracy of 16 ppm, measurement rates of up […] The post Siglent SDM4075A precision digital multimeter samples 2 MSa/s appeared first on Electronics We",
+     "source": "Electronics Weekly",
+     "zh": "Siglent SDM4075A precision digital multimeter samples 2 MSa/s"
+    },
+    {
+     "title": "Struggling Celerons",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/struggling-celerons-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 14:27:24 +0000",
+     "summary": "1According to analysts at the PC Technology Forum in Nune 1996, Intel is struggling to compete in the sub-$1,000 PC market, with its Celeron microprocessor taking flak because of its […] The post Struggling Celerons appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Struggling Celerons"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -376,6 +400,30 @@ window.INDUSTRY_DATA = {
      "summary": "Many PCB design guidelines reduce grounding to a few rules: These rules are not wrong, but they are incomplete. They do not answer a fundamental question: where does the current return? If a ground plane is split and a signal crosses the gap, its return current may be forced to detour. The result ca",
      "source": "EE Times",
      "zh": "NuVolta Technical Sharing: PCB Grounding Design and Return Path"
+    },
+    {
+     "title": "Kontron KBox industrial computer platform targets robotics and AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/kontron-kbox-industrial-computer-platform-targets-robotics-and-ai-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 11:29:35 +0000",
+     "summary": "Intel Core Ultra 5 and 7 Series processors power Kontron’s KBox industrial robotics platform. The KBox A-151-PTL-ROBO delivers up to 180 TOPS of AI performance, highlights the company. Specifically, options […] The post Kontron KBox industrial computer platform targets robotics and AI appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Kontron KBox industrial computer platform targets robotics and AI"
+    },
+    {
+     "title": "LeoLabs buys FishEye to deliver missile tracking radars",
+     "link": "https://www.electronicsweekly.com/news/business/leolabs-buys-fisheye-to-deliver-missile-tracking-radars-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:54:46 +0000",
+     "summary": "LeoLabs, a Space Situational Awareness specialist, is buying FishEye Software, an engineering services company specialising in mission-critical U.S. Government defence systems. This includes field testing government owned-and-operated radars for space […] The post LeoLabs buys FishEye to deliver mis",
+     "source": "Electronics Weekly",
+     "zh": "LeoLabs buys FishEye to deliver missile tracking radars"
+    },
+    {
+     "title": "Most Read – ASML battle, Haas at Arm, USPTO access",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-asml-battle-haas-at-arm-uspto-access-2026-11/",
+     "pubDate": "Fri, 27 Nov 2026 10:05:11 +0000",
+     "summary": "The most popular articles on the site cover a research boost for FDSOI and RF-SOI, Rene Haas signing a contract to stay at Arm till 2033, and the Netherlands possibly resisting US over ASML exports. The post Most Read – ASML battle, Haas at Arm, USPTO access appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – ASML battle, Haas at Arm, USPTO access"
     },
     {
      "title": "Huawei’s Next Big AI Move: HBM Workaround",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
      "source": "Semiconductor Today",
      "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aixtron-nokia-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 12:33:40 GMT",
-     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany says that Finland-based telecom equipment maker Nokia Corp has placed several repeat orders for G10-AsP metal-organic chemical vapor deposition (MOCVD) systems, with deliveries scheduled throughout 2027...",
-     "source": "Semiconductor Today",
-     "zh": "Aixtron and Nokia expand collaboration to scale InP photonics for AI infrastructure"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
-    },
-    {
-     "title": "AI Can Read The Code, But Can It Understand The Chip?",
-     "link": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:31 +0000",
-     "summary": "Frontier models are improving design automation, but layouts, waveforms, and other semiconductor-specific data presents challenges that general-purpose AI has yet to fully overcome. The post AI Can Read The Code, But Can It Understand The Chip? appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Can Read The Code, But Can It Understand The Chip?"
-    },
-    {
-     "title": "Hope Is Not A Strategy: What First-Silicon Success Really Takes",
-     "link": "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/",
-     "pubDate": "Tue, 24 Nov 2026 08:08:01 +0000",
-     "summary": "Most re-spins are caused by logic and functional flaws, not hard-to-predict physical effects. The post Hope Is Not A Strategy: What First-Silicon Success Really Takes appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Hope Is Not A Strategy: What First-Silicon Success Really Takes"
     }
    ]
   },
@@ -1730,6 +1738,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "马斯克再现大手笔收购，把德国百年机床厂买了",
+     "link": "https://www.huxiu.com/article/4909420.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 10:27:54 +0800",
+     "summary": "本文来自微信公众号： 超电实验室 ，作者：秦章勇 当人形机器人玩家还在扎堆更新Demo视频、比拼大模型接入能力时，特斯拉悄悄完成了一笔看似“跨界”的产业布局。 据德国联邦卡特尔局11月下旬公示信息，特斯拉已正式提交反垄断申报，计划收购德国精密机床制造商埃马克（EMAG）的核心机床业务资产。 这笔交易没有召开发布会，也没有配套技术宣讲，却巧妙地押在了当前人形机器人产业最薄弱的环节。 对很多人来说，EMAG可能是个陌生的名字。但这家已经走过159年历史的德国老牌企业，是全球精密齿轮加工领域的隐形冠军，它的机床设备，正是量产人形机器人关节核心部件的关键底座。 01 159年的德国工业沉淀 EMAG的",
+     "source": "虎嗅",
+     "zh": "马斯克再现大手笔收购，把德国百年机床厂买了"
+    },
+    {
      "title": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)",
      "link": "https://www.techmeme.com/261129/p17#a261129p17",
      "pubDate": "Sun, 29 Nov 2026 21:25:00 -0500",
@@ -1786,6 +1802,14 @@ window.INDUSTRY_DATA = {
      "zh": "The Best Cyber Monday MacBook Deals Take Up to $300 Off"
     },
     {
+     "title": "虽有辟谣然风声不止：传联发科技天玑 9700 芯片将复用 9600 Pro 的 SoC Die",
+     "link": "https://www.ithome.com/1/034/310.htm",
+     "pubDate": "Mon, 30 Nov 2026 02:13:05 GMT",
+     "summary": "IT之家 11 月 30 日消息，联发科技 (MediaTek) 上周五通过台媒《电子时报》(DIGITIMES) 表示， 天玑系列的旗舰手机 SoC 新品开发未中断 ，2027 年仍会照原定计划推出旗舰手机 SoC。 然而，有关天玑 9000 系列明年无法按此前规律迭代的风声并未就此停歇：另一家台媒《工商时报》今日援引晶圆代工业者消息报道称， 拟议的天玑 9700 芯片将沿用天玑 9600 Pro 的 SoC Die 设计 。 IT之家注意到，天玑 9600 Pro 是联发科技首款 2nm 手机 SoC，也是联发科技首款支持 LPDDR6 内存的手机 SoC，成本较高，早期机型相对较少。 另",
+     "source": "IT之家",
+     "zh": "虽有辟谣然风声不止：传联发科技天玑 9700 芯片将复用 9600 Pro 的 SoC Die"
+    },
+    {
      "title": "创新药半年BD千亿，器械只能一台台卖：两套不相交的估值坐标系",
      "link": "https://www.tmtpost.com/8221833.html",
      "pubDate": "Mon, 30 Nov 2026 10:12:00 +0800",
@@ -1810,12 +1834,28 @@ window.INDUSTRY_DATA = {
      "zh": "当股市遭遇流动性危机，后面会有哪些现象？"
     },
     {
+     "title": "教育部：将学生 AI 素养纳入教育质量评估体系和学生综合素质评价体系",
+     "link": "https://www.ithome.com/1/034/309.htm",
+     "pubDate": "Mon, 30 Nov 2026 02:06:19 GMT",
+     "summary": "IT之家 11 月 30 日消息，据央视新闻报道，今天（30 日），教育部办公厅印发《中小学生人工智能素养框架（2026 年版）》（以下简称《素养框架》）， 构建面向智能时代的人工智能素养培育体系，更好提升中小学生人工智能素养 。 IT之家从报道中获悉，《素养框架》坚持育人为本、安全向善，以“人机协同中的人类主导”为核心理念，构建了包含价值观、知识、技能、思维四个维度、共 12 项指标的素养体系，旨在引导学生 正确认识、合理使用人工智能 ，在学习和实践中培养 独立思考、解决问题和创新创造 能力，形成适应智能时代发展的必备品格和关键能力。 《素养框架》遵循学生成长规律，针对小学、初中、高中三个不",
+     "source": "IT之家",
+     "zh": "教育部：将学生 AI 素养纳入教育质量评估体系和学生综合素质评价体系"
+    },
+    {
      "title": "短剧到底有没有冲击游戏行业？",
      "link": "https://www.tmtpost.com/8222259.html",
      "pubDate": "Mon, 30 Nov 2026 10:06:00 +0800",
      "summary": "在内容产业，内容是第一位的，怎么分析都不能绕过内容本身。",
      "source": "钛媒体",
      "zh": "短剧到底有没有冲击游戏行业？"
+    },
+    {
+     "title": "神舟二十三号载人飞行任务取得圆满成功，央视公开返回全记录视频",
+     "link": "https://www.ithome.com/1/034/308.htm",
+     "pubDate": "Mon, 30 Nov 2026 02:04:58 GMT",
+     "summary": "IT之家 11 月 30 日消息，北京时间 2026 年 11 月 30 日 5 时 21 分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。 央视财经今日公开了神舟二十三号返回全记录视频 。3 名航天员健康状态良好，首飞之旅圆满结束。 据IT之家今日早些时候报道，神舟二十三号载人飞船于 2026 年 5 月 24 日从酒泉卫星发射中心发射升空，随后成功对接于空间站天和核心舱径向端口形成组合体。航天员张志远、黎家盈在轨驻留 189 天。神舟二十三号航天员乘组在轨驻留期间进行了 1 次出舱活动，开展了多次货物进出舱任务，并在地面科研人员",
+     "source": "IT之家",
+     "zh": "神舟二十三号载人飞行任务取得圆满成功，央视公开返回全记录视频"
     },
     {
      "title": "2026 年 12 月科技事件日历一览表",
@@ -1842,36 +1882,12 @@ window.INDUSTRY_DATA = {
      "zh": "“完全影像怪物”：曝 vivo X500 Ultra 手机定版超级长焦 200Mp 1/1.12\" 85mm 镜头"
     },
     {
-     "title": "奥地利将从 2027 年夏季学期开始禁止在学校佩戴智能眼镜",
-     "link": "https://www.ithome.com/1/034/303.htm",
-     "pubDate": "Mon, 30 Nov 2026 01:55:41 GMT",
-     "summary": "IT之家 11 月 30 日消息，据奥地利当地媒体 OÖNachrichten、Kronen Zeitung 本月 28 日报道，奥地利教育部长 Christoph Wiederkehr 表示，该国将从 2027 年夏季学期开始 禁止在学校佩戴智能眼镜 。 Christoph Wiederkehr 表示，“ 智能眼镜在我们的学校里没有立足之地 ”，“学校必须是一个受保护的地方，让儿童、青少年和教师都能感到安全”，“智能眼镜可以进行隐蔽录音，因此严重侵犯了隐私”。 图源：Pexels IT之家了解到，奥地利此番禁令的起因是该国一名学龄未成年人违规佩戴智能眼镜上学，学校多次停学后将其开除，但联邦行",
-     "source": "IT之家",
-     "zh": "奥地利将从 2027 年夏季学期开始禁止在学校佩戴智能眼镜"
-    },
-    {
-     "title": "泰坦军团“G34E9T”34 英寸带鱼屏显示器发售：1440P 360Hz QD-OLED 配双扬，国补后 5499 元",
-     "link": "https://www.ithome.com/1/034/302.htm",
-     "pubDate": "Mon, 30 Nov 2026 01:54:58 GMT",
-     "summary": "IT之家 11 月 30 日消息，泰坦军团旗下型号为“G34E9T”的 34 英寸带鱼屏显示器现已在京东发售，该机主打 1440P 360Hz， 定价为 6110 元，部分地区国补后低至 5471.5 元 。 京东 泰坦军团“G34E9T”显示器 国补后 5499 元 直达链接 该机采用一块 3440x1440 分辨率 360Hz 三星五代 QD-OLED 五层串联面板，曲率 1800R，匹配抗反射技术，显示器 GtG 响应速度 0.03ms，峰值亮度 1300 尼特，提供 150 万:1 静态对比度，显示器支持原生 10-Bit 色彩，覆盖 99% DCI-P3 色域。 该机支架支持倾斜 /",
-     "source": "IT之家",
-     "zh": "泰坦军团“G34E9T”34 英寸带鱼屏显示器发售：1440P 360Hz QD-OLED 配双扬，国补后 5499 元"
-    },
-    {
      "title": "尼日利亚站素材本地化后转化反而跌了，是内容方向错了还是渠道不匹配？",
      "link": "https://www.baijing.cn/question/639058",
      "pubDate": "Mon, 30 Nov 2026 01:51:25 +0000",
      "summary": "尼日利亚站上线四个月，主推家居收纳类目，客单价 18 美元左右，团队 6 人，月投放预算约 1.2 万美元。上个月把主图和外模从欧美面孔换成本地模特、文案加了尼日利亚英语口语表达，结果 Meta 素材点击率从 2.1% 掉到 1.3%，落地页加购率反而没变。支付上接了 Paystack 和 Flutterwave，货到付款占七成，拒收率一直压在 22% 下不来。已经试过换素材脚本、加本地用户评价截图、把价格改成奈拉显示，都没起色。现在卡在判断到底是素材本地化方向做过头、还是尼日利亚用户对这类内容本来就不买账。这种接受度差异该用什么标准来验证？",
      "source": "白鲸出海",
      "zh": "尼日利亚站素材本地化后转化反而跌了，是内容方向错了还是渠道不匹配？"
-    },
-    {
-     "title": "联想旗下 FCNT 发布为老年人打造的 Rakuraku F-53G 手机：5.4 英寸 OLED 屏 + 卫星通信 + 健康传感器",
-     "link": "https://www.ithome.com/1/034/300.htm",
-     "pubDate": "Mon, 30 Nov 2026 01:48:56 GMT",
-     "summary": "IT之家 11 月 30 日消息，联想旗下的 FCNT 在日本发布了 Rakuraku Smartphone F-53G，这款面向老年人的紧凑型安卓手机配备 5.4 英寸 OLED 屏幕，支持卫星通信，并且带有专用健康传感器，内置诈骗检测功能。 据IT之家了解，Rakuraku Smartphone F-53G 是 2025 年 1 月亮相的 F-53E 的继任者。FCNT 表示，Rakuraku 手机系列至今累计销量已超过 950 万部。 与此前不久发布的夏普 Simple Smartphone 8 （采用 6.1 英寸 HD+ 屏幕）相比，F-53G 的 5.4 英寸 OLED 屏幕更小，",
-     "source": "IT之家",
-     "zh": "联想旗下 FCNT 发布为老年人打造的 Rakuraku F-53G 手机：5.4 英寸 OLED 屏 + 卫星通信 + 健康传感器"
     },
     {
      "title": "新规之后，理想把“踩刹车”放到明面上",
@@ -1904,14 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们做汽配类目，墨西哥站刚起量，月出三四十票，团队就三个人：一个运营、一个客服、我自己兼供应链。上周货代通知，墨西哥海关清关必须提供 RFC 税号，进口商还得和税号主体一致，否则卡在曼萨尼约港。我试过找货代代办 RFC，报价和周期都含糊；也问过本地会计，说要先有墨西哥税局认可的地址证明。现在卡在 RFC 注册和进口商备案这条线上，运营还要盯投放，根本排不出人手跑流程。像我们这种小团队，是先停一票等 RFC 下来，还是先走保税仓过渡？判断标准是什么？",
      "source": "白鲸出海",
      "zh": "墨西哥清关要 RFC 税号，三个人小团队怎么排期才扛得住？"
-    },
-    {
-     "title": "孙志洋赴任武汉，中国车谷的新机会",
-     "link": "https://www.huxiu.com/article/4909401.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 09:21:21 +0800",
-     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2026年11月29日，孙志洋在告别广州的信中写道：“铁打的营盘流水的兵。根据组织安排，我今日将奔赴武汉工作，在此同大家告别！” 这封落款为“孙志洋于广州白云”的告别信中，还有一句话值得汽车行业关注：“我将把广州的好经验、好做法带到新的工作岗位，也加强江城与花城的交流合作。” 可以确认的是，52岁的孙志洋出任武汉市委书记。 52天前，他还在广州见证中国汽车工业近年来一项重要的资本合作。 10月8日，中国第一汽车股份有限公司、丰田汽车公司与广州汽车集团股份有限公司签署战略合作框架协议。按照此前披露的交易方案，一汽拟以持有",
-     "source": "虎嗅",
-     "zh": "孙志洋赴任武汉，中国车谷的新机会"
     },
     {
      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
@@ -2226,20 +2234,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+     "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+     "pubDate": "Mon, 30 Nov 2026 02:34:00 GMT",
+     "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+     "source": "CNBC",
+     "zh": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims"
+    },
+    {
+     "title": "11月30日10点半快评：市场早盘震荡分化，三大指数涨跌不一",
+     "link": "http://stock.eastmoney.com/news/11759,202611303942655365.html",
+     "pubDate": "Mon, 30 Nov 2026 10:33:23 +0800",
+     "summary": "市场早盘震荡分化，三大指数涨跌不一，其中，上证指数上涨0.24%，深证成指上涨0.11%，创业板指下跌0.58%，两市成交量较前一交易日同期放量4845.61亿元。 华为欧拉 、 高带宽内存 、 华为昇腾 、 机器人 执行器、 财税数字化 等概念活跃，金属 钴 、 科创板做市商 、 券商概念 等方向调整。",
+     "source": "东方财富股票",
+     "zh": "11月30日10点半快评：市场早盘震荡分化，三大指数涨跌不一"
+    },
+    {
+     "title": "赤峰黄金增资至约22.11亿",
+     "link": "http://finance.eastmoney.com/news/11219,202611303942656039.html",
+     "pubDate": "Mon, 30 Nov 2026 10:33:05 +0800",
+     "summary": "天眼查App显示，近日，赤峰吉隆 黄金 矿业集团股份有限公司发生工商变更，王建华卸任法定代表人，由吴冠斌接任，谢雄辉任董事长，同时，注册资本由约19亿元人民币增至约22.11亿元人民币。 该公司成立于1998年6月，经营范围为 有色金属 采选、购销，对采矿业及其他国家允许投资的行业的投资与管理，货物或技术进出口，由HKSCC NOMINEES LIMITED、李金阳、香港中央结算有限公司等共同持股。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "赤峰黄金增资至约22.11亿"
+    },
+    {
+     "title": "港股重型机械股盘中上行，三一重工(06031.HK)、三一国际(00631.HK)涨近5%",
+     "link": "http://hk.eastmoney.com/news/1535,202611303942655286.html",
+     "pubDate": "Mon, 30 Nov 2026 10:32:15 +0800",
+     "summary": "港股重型机械股盘中上行， 三一重工 (06031.HK)、 三一国际 (00631.HK)涨近5%， 博雷顿 (01333.HK)、 中联重科 (01157.HK)等跟涨。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "港股重型机械股盘中上行，三一重工(06031.HK)、三一国际(00631.HK)涨近5%"
+    },
+    {
+     "title": "物理AI概念震荡回升 凡拓数创涨超10%",
+     "link": "http://stock.eastmoney.com/news/11440,202611303942655125.html",
+     "pubDate": "Mon, 30 Nov 2026 10:32:13 +0800",
+     "summary": "物理AI 概念日内震荡回升， 凡拓数创 涨超10% ， 众诚科技 、 索辰科技 、 智微智能 、 龙软科技 、奥比中光涨超5%。 消息面上，2026年11月28日，在南京举行的2026开源鸿蒙技术大会上，开源鸿蒙社区正式发布具身智能操作系统 RoboOH 2.0 Release版本 ，这是国内首个由开源鸿蒙社区主导打造的具身智能商业化级操作系统，旨在为多形态 机器人 提供统一系统底座。",
+     "source": "东方财富股票",
+     "zh": "物理AI概念震荡回升 凡拓数创涨超10%"
+    },
+    {
+     "title": "韩国已故“满分学霸”涉嫌AI作弊 警方扣押手机展开调查",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942653946.html",
+     "pubDate": "Mon, 30 Nov 2026 10:29:44 +0800",
+     "summary": "据韩联社29日报道，韩国一名涉嫌利用 人工智能 (AI)作弊获得满分的考生死亡后，警方正在对此案展开调查。目前，警方已扣押其手机等个人物品，以查明其是否作弊以及是否有同伙。 据报道，涉案考生名为李真祐(音译)，他 2013学年度 高考成绩欠佳，后来再参加 2018学年度 高考时“国语”科目获得第7等级，成绩依然较差。但 2024学年度 高考成绩优越，他被高丽大学政治外交系录取。在 2026学年度 高考中更是获得全科目第1等级，并被首尔大学录取。 今年参加法学资格考试并获得满分后，李真祐又于9月发行了介绍取得高分秘诀的畅销书，备受韩国国内关注。 11月18日，两家律师事务所举报李真祐涉嫌作弊，警",
+     "source": "东方财富股票",
+     "zh": "韩国已故“满分学霸”涉嫌AI作弊 警方扣押手机展开调查"
+    },
+    {
+     "title": "半导体领涨带动科创50走强，科创50ETF华泰柏瑞涨超2.11%",
+     "link": "http://finance.eastmoney.com/news/1353,202611303942654723.html",
+     "pubDate": "Mon, 30 Nov 2026 10:29:24 +0800",
+     "summary": "今日市场震荡分化，半导体板块以5.25%的涨幅领涨全市场，科创50指数排名第8/43，处于中上游位置。截至今日09:58，科创50ETF华泰柏瑞（588090）强势上涨2.11%，跟踪的科创50指数同步走强。消息面上，国产GPU量产落地与生态适配获得更明确时间表，叠加英伟达暂停向部分东南亚国家发运搭载其芯片的服务器，堵截第三国数据中心迂回供算路径，国产算力采购必要性被强化。行业权重分布为电子82.82%、医药生物4.91%、计算机3.53%、机械设备2.49%、电力设备2.11%、国防军工1.90%，电子占比超八成，直接受益于本轮半导体景气上行。 中信证券认为，A股估值呈现杠铃中段洼地，对比中",
+     "source": "东方财富股票",
+     "zh": "半导体领涨带动科创50走强，科创50ETF华泰柏瑞涨超2.11%"
+    },
+    {
      "title": "全面推行河长制10年来累计清理河湖库“四乱”问题31.5万个",
      "link": "http://www.eeo.com.cn/2026/1130/1107828.shtml",
      "pubDate": "Mon, 30 Nov 2026 10:25:26 +0800",
      "summary": "全面推行河长制10年来，我国纵深推进河湖库“清四乱”常态化规范化，累计清理整治乱占、乱采、乱堆、乱建问题31.5万个，清除阻水围堤2.1万公里，清理垃圾超1亿吨。",
      "source": "经济观察网",
      "zh": "全面推行河长制10年来累计清理河湖库“四乱”问题31.5万个"
-    },
-    {
-     "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-     "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-     "pubDate": "Mon, 30 Nov 2026 02:24:51 GMT",
-     "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-     "source": "CNBC",
-     "zh": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims"
     },
     {
      "title": "Trump, Meloni hail Sánchez defeat as Spain&apos;s conservative party wins election",
@@ -2306,30 +2362,6 @@ window.INDUSTRY_DATA = {
      "zh": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件"
     },
     {
-     "title": "日本央行行长植田和男：消费者支出总体上具有韧性",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942629854.html",
-     "pubDate": "Mon, 30 Nov 2026 09:57:50 +0800",
-     "summary": "日本央行行长植田和男：消费者支出总体上具有韧性。将继续监测消费者支出。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "日本央行行长植田和男：消费者支出总体上具有韧性"
-    },
-    {
-     "title": "韩国金融监管机构：韩国金融机构将从周一起加大融资力度",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942629631.html",
-     "pubDate": "Mon, 30 Nov 2026 09:57:50 +0800",
-     "summary": "韩国金融监管机构：韩国金融机构将从周一起加大融资力度。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "韩国金融监管机构：韩国金融机构将从周一起加大融资力度"
-    },
-    {
-     "title": "网络安全概念震荡走高 三未信安20cm涨停",
-     "link": "http://stock.eastmoney.com/news/11440,202611303942629595.html",
-     "pubDate": "Mon, 30 Nov 2026 09:56:59 +0800",
-     "summary": "早盘 网络安全 概念震荡走高， 三未信安 20cm涨停，此前 格尔软件 涨停， 绿盟科技 、 电科网安 、 安恒信息 、 中新赛克 跟涨。消息面上，据媒体报道，多位顶尖专家认为，前沿AI公司可能已经在密码学领域取得尚未公开的重大突破，最快或在几个月内冲击现有加密体系。",
-     "source": "东方财富股票",
-     "zh": "网络安全概念震荡走高 三未信安20cm涨停"
-    },
-    {
      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
      "pubDate": "Mon, 30 Nov 2026 01:56:07 GMT",
@@ -2344,30 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "近日，谷歌DeepMind新任CEO Koray Kavukcuoglu在接受英国《金融时报》采访时明确驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。 他表示：“AI可能是我们这个时代最重要的技术……处于前沿是零号优先级，谷歌正在执行，公司的关注点一直是前沿，这里从未有过任何犹豫。” Kavukcuoglu同时也承认，实现通用人工智能（AGI）仍是整个实验室的“北极星”。 今年8月，联合创始人Demis Hassabis卸任DeepMind负责人，出任董事长兼Alphabet首席科学家，同时运营AI药物研发公司Isomorphic Labs。Koray Kavukcuoglu由此接棒，成为这家全",
      "source": "华尔街见闻",
      "zh": "谷歌DeepMind新帅：争夺AI前沿是“第一优先级”，AGI仍是“北极星”"
-    },
-    {
-     "title": "韩国金融监管机构：将扩大证券市场稳定基金规模",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942631051.html",
-     "pubDate": "Mon, 30 Nov 2026 09:55:22 +0800",
-     "summary": "韩国金融监管机构：将扩大证券市场稳定基金规模。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "韩国金融监管机构：将扩大证券市场稳定基金规模"
-    },
-    {
-     "title": "韩国金融监管机构：韩国金融机构将从周一开始筹集资金",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942630859.html",
-     "pubDate": "Mon, 30 Nov 2026 09:55:22 +0800",
-     "summary": "韩国金融监管机构：韩国金融机构将从周一开始筹集资金。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "韩国金融监管机构：韩国金融机构将从周一开始筹集资金"
-    },
-    {
-     "title": "亚洲货币涨跌互现，投资者聚焦本周美国非农数据",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942630181.html",
-     "pubDate": "Mon, 30 Nov 2026 09:55:22 +0800",
-     "summary": "亚洲货币早盘走势分化。德国商业 银行 研究部分析师在一份报告中表示，本周市场关注的焦点将是定于周五公布的美国11月非农就业数据。分析师补充称，就业和工资增长放缓不太可能改变市场对美联储12月加息的预期，但可能降低市场对美联储2027年进一步收紧货币政策的预期。美元兑日元盘中下跌0.1%，报159.41日元；美元兑韩元上涨0.7%，报1342.90韩元。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "亚洲货币涨跌互现，投资者聚焦本周美国非农数据"
     },
     {
      "title": "开箱即开工 优必选发布Walker S3 人形机器人“进厂”全面提速(附股)",

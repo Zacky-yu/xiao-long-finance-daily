@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/1 04:52:14",
+ "generated_at": "2026/12/1 05:12:31",
  "recent_days": 7,
  "industries": [
   {
@@ -305,14 +305,6 @@
      "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
     },
     {
-     "title": "TI, AI and IA – deciphering 70 years of TI in Europe",
-     "link": "https://www.electronicsweekly.com/news/products/sensors-products/ti-ai-and-ia-deciphering-70-years-of-ti-in-europe-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 17:25:58 +0000",
-     "summary": "An interview with Robert Berghoff, president TI EMEA on 70 years and how industrial automation and artificial intelligence will shape the future. It is a busy year for TI EMEA. […] The post TI, AI and IA – deciphering 70 years of TI in Europe appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "TI, AI and IA – deciphering 70 years of TI in Europe"
-    },
-    {
      "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
      "link": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
      "pubDate": "Mon, 30 Nov 2026 17:15:07 +0000",
@@ -327,14 +319,6 @@
      "summary": "Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM sub",
      "source": "Semiconductor Engineering",
      "zh": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)"
-    },
-    {
-     "title": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme",
-     "link": "https://www.electronicsweekly.com/news/electronica/electronica-video-interview-weebit-nano-launches-weebit-matrix-imc-research-programme-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 16:34:55 +0000",
-     "summary": "At Electronica 2026 we caught up with Eran Briman – VP Marketing & Business Development at Weebit Nano – as part of our promotional coverage for the event. He discusses […] The post Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme"
     },
     {
      "title": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP",
@@ -361,14 +345,6 @@
      "zh": "UL-217 Smoke Detector Module with Nuisance Detection"
     },
     {
-     "title": "A Chummy Old World",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/a-chummy-old-world-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 14:15:16 +0000",
-     "summary": "When Elon Musk got permission to launch a million orbiting datacentres last week, he said he had already pre-sold compute capacity from the constellation, called Starmind, to Anthropic and Google […] The post A Chummy Old World appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "A Chummy Old World"
-    },
-    {
      "title": "Inference-Aware Fine Tuning for LLMs. Innovation in Verification",
      "link": "https://semiwiki.com/eda/cadence/376940-inference-aware-fine-tuning-for-llms-innovation-in-verification/",
      "pubDate": "Mon, 30 Nov 2026 14:00:05 +0000",
@@ -385,36 +361,12 @@
      "zh": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes"
     },
     {
-     "title": "COM Express Basic Type 7 module runs on Intel Atom P6900",
-     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 11:14:05 +0000",
-     "summary": "Advantech will be using Intel Atom P6900 processors in a COM Express Basic Type 7 module due in 2027, the SOM-5994. The embedded computing and edge AI specialist says the […] The post COM Express Basic Type 7 module runs on Intel Atom P6900 appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "COM Express Basic Type 7 module runs on Intel Atom P6900"
-    },
-    {
-     "title": "Siemens combines AI agents with physics-based simulation",
-     "link": "https://www.electronicsweekly.com/news/products/software-products/siemens-combines-ai-agents-with-physics-based-simulation-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 10:46:36 +0000",
-     "summary": "The HyperLynx Agentic toolkit combines domain-specific AI agents and physics-based physics-based signal and power integrity simulation to accelerate system verification, says Siemens. As designs increase in speed from 112G and […] The post Siemens combines AI agents with physics-based simulation app",
-     "source": "Electronics Weekly",
-     "zh": "Siemens combines AI agents with physics-based simulation"
-    },
-    {
      "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
      "link": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html",
      "pubDate": "Mon, 30 Nov 2026 10:19:28 GMT",
      "summary": "SK Hynix is aiming to begin construction of a DRAM fab at Intel's semiconductor campus in New Albany, Ohio, by the end of 2026 to take advantage of US investment tax incentives, South Korea's Maeil Business Newspaper reported on November 30, citing industry sources.",
      "source": "DIGITIMES",
      "zh": "SK Hynix eyes year-end start for Ohio DRAM fab"
-    },
-    {
-     "title": "Iridium launches D2D satellite connectivity via NB-IoT chipsets",
-     "link": "https://www.electronicsweekly.com/news/business/iridium-launches-d2d-satellite-connectivity-via-nb-iot-chipsets-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 10:07:45 +0000",
-     "summary": "Iridium, the mobile satellite network operator, is claiming a world’s first for a 3GPP standards-based NB-IoT (Narrowband Internet of Things) and D2D (device-to-device) service with global coverage. Using the company’s […] The post Iridium launches D2D satellite connectivity via NB-IoT chipsets appe",
-     "source": "Electronics Weekly",
-     "zh": "Iridium launches D2D satellite connectivity via NB-IoT chipsets"
     },
     {
      "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
@@ -495,6 +447,46 @@
      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) with next-generation processors and artificial intelligence accelerators. U.S. patent application US 2026/03",
      "source": "SemiWiki",
      "zh": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration"
+    },
+    {
+     "title": "CEO Interview with Hector Gonzalez of Sparxity",
+     "link": "https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/",
+     "pubDate": "Sun, 29 Nov 2026 18:00:31 +0000",
+     "summary": "Hector is co-founder and CEO of Sparxity, a deep-tech company providing brain-inspired microchips and systems for the new generation of sparse AI models. With a vision of disrupting computing via extreme scale, event-based communication, and programmable dynamics, Hector has contributed to positioni",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Hector Gonzalez of Sparxity"
+    },
+    {
+     "title": "GTA: Grand Three Assumptions",
+     "link": "https://www.eetimes.com/gta-grand-three-assumptions/",
+     "pubDate": "Sat, 28 Nov 2026 02:00:00 +0000",
+     "summary": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "GTA: Grand Three Assumptions"
+    },
+    {
+     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
+     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
+     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
+     "source": "Semiconductor Today",
+     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
+    },
+    {
+     "title": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/californiadreams-261126.shtml",
+     "pubDate": "Thu, 26 Nov 2026 14:02:14 GMT",
+     "summary": "California DREAMS (Defense Ready Electronics and Microdevices Superhub) and the California Pacific Northwest AI Hardware Hub are consolidating their organizations into a single, expanded superhub that will provide startups, defense contractors, commercial companies, innovators, and government partne",
+     "source": "Semiconductor Today",
+     "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
+    },
+    {
+     "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
+     "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
+     "summary": "Avicena Tech Corp of Sunnyvale, CA, USA, which is developing micro-LED-based optical interconnects, has raised over $100m in Series C funding to accelerate commercialization of its LightBundle platform for AI infrastructure. The round included new and existing investors InterVest, Tiger Global, Cerb",
+     "source": "Semiconductor Today",
+     "zh": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects"
     }
    ]
   },
@@ -641,6 +633,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Kia is overhauling the EV5 with a new style and high-tech interior [Video]",
+     "link": "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/",
+     "pubDate": "Mon, 30 Nov 2026 20:53:30 +0000",
+     "summary": "Kia is updating its Sportage-sized electric SUV with a sleek new design, tech-loaded interior, and more power. The EV5 GT Line was spotted for the first time, revealing a sneak peek at a few of the changes. more…",
+     "source": "Electrek",
+     "zh": "Kia is overhauling the EV5 with a new style and high-tech interior [Video]"
+    },
+    {
      "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
      "link": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/",
      "pubDate": "Mon, 30 Nov 2026 20:04:41 +0000",
@@ -703,14 +703,6 @@
      "summary": "The Slate Truck delivers on its core promise. But will that be enough?",
      "source": "InsideEVs",
      "zh": "I Liked Driving The Slate Truck. But It Didn't Answer My Biggest Question"
-    },
-    {
-     "title": "EGO 16-inch cordless Line IQ + POWERLOAD string trimmer $199 low, Greenworks and Worx tools up to 49% off, Mammotion, more",
-     "link": "https://electrek.co/2026/11/30/ego-16-inch-cordless-line-iq-powerload-string-trimmer-greenworks-worx-tools-more/",
-     "pubDate": "Mon, 30 Nov 2026 16:17:26 +0000",
-     "summary": "Amazon’s Cyber Monday Sale is in full swing, giving us a mix of new and ongoing tool Green Deals that won’t be lasting much longer – and we’ve got these and so much more together in our Cyber Monday Green Deals hub here . To start, there’s the EGO 16-inch Cordless Carbon Fiber Line IQ and POWERLOAD ",
-     "source": "Electrek",
-     "zh": "EGO 16-inch cordless Line IQ + POWERLOAD string trimmer $199 low, Greenworks and Worx tools up to 49% off, Mammotion, more"
     },
     {
      "title": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
@@ -841,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
+     "link": "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html",
+     "pubDate": "Mon, 30 Nov 2026 15:00:00 -0600",
+     "summary": "The renewed Houthi ballistic missile and drone assaults on Saudi cities and territory have been raging for months, resulting in significant loss of blood and treasure for the Saudis, also as the Riyadh-backed government in Yemen struggles to maintain ground. On Monday a Houthi spokesman confirmed to",
+     "source": "OilPrice",
+     "zh": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman"
+    },
+    {
      "title": "Macfox EL-X7 E-Bike Is Way Cool For School",
      "link": "https://cleantechnica.com/2026/11/30/macfox-el-x7-e-bike-is-way-cool-for-school/",
      "pubDate": "Mon, 30 Nov 2026 20:02:13 +0000",
@@ -895,14 +895,6 @@
      "summary": "Reuters cites several unnamed officials on Monday to say that Iraq is considering suspending its OPEC membership, or even mulling an exit from the group altogether, triggered by a fresh clash with Saudi Arabia over a production capacity review. Iraq wants its quota immediately revised higher, despit",
      "source": "OilPrice",
      "zh": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas"
-    },
-    {
-     "title": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
-     "pubDate": "Mon, 30 Nov 2026 11:30:00 -0600",
-     "summary": "Niger will strip China National Petroleum Corporation of undeveloped oil fields in the Agadem block and penalize two of its subsidiaries, which the military government accuses of failing to return more than $5 billion in oil export earnings to Nigerien banks. Foreign Minister Bakary Yaou Sangaré tol",
-     "source": "OilPrice",
-     "zh": "Niger Strips China’s CNPC of Undeveloped Oil Fields"
     },
     {
      "title": "RE-Alliance — The Power of Friends",
@@ -1737,12 +1729,44 @@
    "total": 18,
    "items": [
     {
+     "title": "Cyber Monday Mattress Deals: Get Up to 55% Off (2026)",
+     "link": "https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/",
+     "pubDate": "Mon, 30 Nov 2026 21:02:11 +0000",
+     "summary": "I’ve found great deals on our favorite WIRED-tested mattresses and sleep accessories.",
+     "source": "WIRED",
+     "zh": "Cyber Monday Mattress Deals: Get Up to 55% Off (2026)"
+    },
+    {
+     "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+     "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+     "pubDate": "Mon, 30 Nov 2026 20:59:55 +0000",
+     "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+     "source": "TechCrunch",
+     "zh": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis"
+    },
+    {
+     "title": "Sources: Blackstone and Alphabet&apos;s neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B (Bloomberg)",
+     "link": "https://www.techmeme.com/261130/p44#a261130p44",
+     "pubDate": "Mon, 30 Nov 2026 15:55:08 -0500",
+     "summary": "Bloomberg : Sources: Blackstone and Alphabet's neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B &nbsp; &mdash;&nbsp; Blackstone Inc. and Alphabet Inc.-backed cloud venture Crux AI is asking banks to increase the size of a lo",
+     "source": "Techmeme",
+     "zh": "Sources: Blackstone and Alphabet&apos;s neocloud Crux AI, which buys chips to lease compute, has approached banks about boosting an existing $22B loan to up to $29B (Bloomberg)"
+    },
+    {
      "title": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access (The Information)",
      "link": "https://www.techmeme.com/261130/p43#a261130p43",
      "pubDate": "Mon, 30 Nov 2026 15:40:00 -0500",
      "summary": "The Information : Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access &nbsp; &mdash;&nbsp; For the past few years, the assumption of insatiable demand for Nvidia's advanced chips&mdash;and the c",
      "source": "Techmeme",
      "zh": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access (The Information)"
+    },
+    {
+     "title": "Behringer shuts down its German development center after 37 Years",
+     "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+     "pubDate": "Mon, 30 Nov 2026 20:35:08 +0000",
+     "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 15 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Behringer shuts down its German development center after 37 Years"
     },
     {
      "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor&apos;s agent harness and third-party models (Grok)",
@@ -1780,7 +1804,7 @@
      "title": "CrowdGPT – A Collaboratively Trained AI",
      "link": "https://www.crowdgpt.net/",
      "pubDate": "Mon, 30 Nov 2026 19:48:01 +0000",
-     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 21 # Comments: 4",
+     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 30 # Comments: 10",
      "source": "Hacker News",
      "zh": "CrowdGPT – A Collaboratively Trained AI"
     },
@@ -1796,7 +1820,7 @@
      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
      "link": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
      "pubDate": "Mon, 30 Nov 2026 19:40:15 +0000",
-     "summary": "Article URL: https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal Comments URL: https://news.ycombinator.com/item?id=50704996 Points: 26 # Comments: 6",
+     "summary": "Article URL: https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal Comments URL: https://news.ycombinator.com/item?id=50704996 Points: 59 # Comments: 13",
      "source": "Hacker News",
      "zh": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal"
     },
@@ -1812,7 +1836,7 @@
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "link": "https://scottaaronson.blog/?p=10405",
      "pubDate": "Mon, 30 Nov 2026 19:38:04 +0000",
-     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 31 # Comments: 8",
+     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 43 # Comments: 8",
      "source": "Hacker News",
      "zh": "Quantum Quasi-polynomial algorithms for lattice problems"
     },
@@ -1828,7 +1852,7 @@
      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
      "link": "https://devicedaw.github.io/",
      "pubDate": "Mon, 30 Nov 2026 19:18:14 +0000",
-     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 15 # Comments: 3",
+     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 20 # Comments: 4",
      "source": "Hacker News",
      "zh": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
     },
@@ -1836,7 +1860,7 @@
      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
      "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
      "pubDate": "Mon, 30 Nov 2026 19:15:22 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 151 # Comments: 51",
+     "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 170 # Comments: 54",
      "source": "Hacker News",
      "zh": "Philip Emanuel Weidmann, developer of Heretic, found dead"
     },
@@ -1857,14 +1881,6 @@
      "zh": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards (OpenAI)"
     },
     {
-     "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-     "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-     "pubDate": "Mon, 30 Nov 2026 18:56:37 +0000",
-     "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 60 # Comments: 23",
-     "source": "Hacker News",
-     "zh": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"
-    },
-    {
      "title": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
      "link": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
      "pubDate": "Mon, 30 Nov 2026 18:56:34 +0000",
@@ -1879,14 +1895,6 @@
      "summary": "George Hotz / the singularity is nearer : George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI &ldquo;that's clearly smarter than me&rdquo; in a year or two &nbsp; &mdash;&nbsp; Astra 6.2 is the first where I saw it exceed me on programming micro",
      "source": "Techmeme",
      "zh": "George Hotz says Astra 6.2, Gemini Neon, and Fable 5.2 outperformed him at some tasks and expects local AI \"that&apos;s clearly smarter than me\" in a year or two (George Hotz/the singularity is nearer)"
-    },
-    {
-     "title": "Nvidia says three new oversight roles, including compliance chief, will report to Jensen Huang, after previously saying the chief would report to a committee (Reuters)",
-     "link": "https://www.techmeme.com/261130/p38#a261130p38",
-     "pubDate": "Mon, 30 Nov 2026 13:50:01 -0500",
-     "summary": "Reuters : Nvidia says three new oversight roles, including compliance chief, will report to Jensen Huang, after previously saying the chief would report to a committee &nbsp; &mdash;&nbsp; Nvidia's new compliance chief will report to CEO Jensen Huang and the board, it said on Monday, updating a prio",
-     "source": "Techmeme",
-     "zh": "Nvidia says three new oversight roles, including compliance chief, will report to Jensen Huang, after previously saying the chief would report to a committee (Reuters)"
     },
     {
      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
@@ -1959,22 +1967,6 @@
      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 11月25日的小鹏科技日上，何小鹏披露了一个数据：通过模型蒸馏，搭载单颗图灵芯片的MONA L05 Max版，保留了双芯片高配版90%以上的智驾能力。 算力砍半，能力只折损不到一成。 这几乎成了今年智驾行业的缩影。一边是华为乾崑ADS SE用基础算力平台把城区辅助驾驶打进20万以内，另一边是比亚迪靠低算力纯视觉方案将高阶智驾下放至10万元级走量市场。 过去几年，汽车行业习惯了用算力数字证明技术肌肉。几百TOPS成了标配，上千TOPS开始往十几万的车上塞。在这个剧本里，芯片厂拿到了订单，车企拿到了卖点，资本市场拿到了单车芯片价值量持续走高的",
      "source": "虎嗅",
      "zh": "大算力智驾芯片的价值被高估了？"
-    },
-    {
-     "title": "The Best Cyber Monday Sonos Deals (2026): Up to 34% Off",
-     "link": "https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/",
-     "pubDate": "Mon, 30 Nov 2026 16:41:11 +0000",
-     "summary": "Always wanted a Sonos speaker but scared off by the price? Cyber Monday is one of the best times to shop the brand.",
-     "source": "WIRED",
-     "zh": "The Best Cyber Monday Sonos Deals (2026): Up to 34% Off"
-    },
-    {
-     "title": "最先被AI 淘汰的，可能正是最早用AI 跑通生意的人",
-     "link": "https://www.huxiu.com/article/4909713.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 00:29:08 +0800",
-     "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust，原文标题：《最先被 AI 淘汰的，可能正是最早用 AI 跑通生意的人｜不懂经网站》 这两年最流行的一句鸡汤，大概是：“淘汰你的不是AI，是比你更会用AI的人。” 这句话听上去既清醒又励志，让无数人连夜买课、学提示词、研究各种工具组合。但如果落到现实的商业层面，我发现有一个悖论：最先被AI淘汰的，可能恰恰是最早、最会用AI跑通生意的那批人。 这两年，我们身边越来越多人在用AI搞副业、做内容、搭“一人公司”。大家隐隐都有一种兴奋感，觉得生产力终于彻底平权了，个体终于可以靠AI绕开大公司、绕开大平台，一个人就能活成一支队伍，自己当老板。 但",
-     "source": "虎嗅",
-     "zh": "最先被AI 淘汰的，可能正是最早用AI 跑通生意的人"
     }
    ]
   },
@@ -1985,12 +1977,52 @@
    "total": 7,
    "items": [
     {
+     "title": "Apple Calendar users are getting two new features with iOS 27.3",
+     "link": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+     "pubDate": "Mon, 30 Nov 2026 21:00:00 +0000",
+     "summary": "The update moves Calendar's main buttons and expands what Siri AI can do with it.",
+     "source": "Engadget",
+     "zh": "Apple Calendar users are getting two new features with iOS 27.3"
+    },
+    {
+     "title": "Google is adding a new way to opt out of its AI training programs",
+     "link": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+     "pubDate": "Mon, 30 Nov 2026 20:57:05 +0000",
+     "summary": "Keep your search history without giving Google yet more data.",
+     "source": "Engadget",
+     "zh": "Google is adding a new way to opt out of its AI training programs"
+    },
+    {
+     "title": "JMGO’s N1S 4K triple laser projector hits a record-low $629",
+     "link": "https://www.androidauthority.com/jmgo-n1s-projector-deal-3741434/",
+     "pubDate": "Mon, 30 Nov 2026 20:56:39 +0000",
+     "summary": "JMGO's 4K triple laser N1S projector with Google TV is $200 off on Amazon, its lowest price yet.",
+     "source": "Android Authority",
+     "zh": "JMGO’s N1S 4K triple laser projector hits a record-low $629"
+    },
+    {
+     "title": "Samsung Cloud backups are getting ready to support upcoming Android laptops",
+     "link": "https://www.androidauthority.com/samsung-cloud-backups-laptops-3741452/",
+     "pubDate": "Mon, 30 Nov 2026 20:56:23 +0000",
+     "summary": "Samsung seems to be preparing to extend Cloud backups to rumored \"Origin\" laptops.",
+     "source": "Android Authority",
+     "zh": "Samsung Cloud backups are getting ready to support upcoming Android laptops"
+    },
+    {
      "title": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store",
      "link": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
      "pubDate": "Mon, 30 Nov 2026 20:45:27 +0000",
      "summary": "404 Media reports that Apple has removed an app from the App Store after security researchers discovered that it contained spyware capable of recording ambient audio, tracking users’ locations, and more. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store"
+    },
+    {
+     "title": "Paramount+ Premium's Cyber Monday deal drops its monthly fee to $2.99 for two months",
+     "link": "https://www.engadget.com/2331475/paramount-plus-premium-cyber-monday-savings-2026/",
+     "pubDate": "Mon, 30 Nov 2026 20:40:00 +0000",
+     "summary": "Paramount+ is offering a steep Cyber Monday discount, but it ends today. Here's what to know before you sign up and a few codes worth trying.",
+     "source": "Engadget",
+     "zh": "Paramount+ Premium's Cyber Monday deal drops its monthly fee to $2.99 for two months"
     },
     {
      "title": "Samsung’s Galaxy Tab S10 FE drops to $349.99, S Pen included",
@@ -2057,36 +2089,12 @@
      "zh": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse"
     },
     {
-     "title": "Garmin’s Venu 3S smartwatch is $151 off for Cyber Monday",
-     "link": "https://www.androidauthority.com/garmin-venu-3s-cyber-monday-deal-3741431/",
-     "pubDate": "Mon, 30 Nov 2026 19:33:07 +0000",
-     "summary": "The compact 41mm Garmin Venu 3S drops to $299 on Amazon, saving you $151 on Garmin's AMOLED fitness smartwatch.",
-     "source": "Android Authority",
-     "zh": "Garmin’s Venu 3S smartwatch is $151 off for Cyber Monday"
-    },
-    {
-     "title": "Some Kindle users can’t download books, and massive libraries may be to blame",
-     "link": "https://www.androidauthority.com/kindle-download-issue-3741395/",
-     "pubDate": "Mon, 30 Nov 2026 19:31:33 +0000",
-     "summary": "Factory resets and replacement devices haven't solved the problem.",
-     "source": "Android Authority",
-     "zh": "Some Kindle users can’t download books, and massive libraries may be to blame"
-    },
-    {
      "title": "Wine gets native Apple Silicon support for all of your Windows emulation needs",
      "link": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
      "pubDate": "Mon, 30 Nov 2026 19:31:06 +0000",
      "summary": "This should improve performance, as it will no longer require Rosetta 2.",
      "source": "Engadget",
      "zh": "Wine gets native Apple Silicon support for all of your Windows emulation needs"
-    },
-    {
-     "title": "DDR6 RAM is coming, and it won't look like what's in your PC right now",
-     "link": "https://www.engadget.com/2328072/ddr6-ram-coming-wont-look-like-whats-in-your-pc/",
-     "pubDate": "Mon, 30 Nov 2026 19:30:00 +0000",
-     "summary": "The latest RAM technology is still a few years out, though.",
-     "source": "Engadget",
-     "zh": "DDR6 RAM is coming, and it won't look like what's in your PC right now"
     },
     {
      "title": "MagSafe Monday: Anker’s MagStand puts three chargers into a stand that’s the size of a Coke can",
@@ -2119,22 +2127,6 @@
      "summary": "We are well into the Pixel 11 Pro, Pixel 11 Pro XL, this wild $200 price drop on Pixel Watch 5 , $100 off the brand new Echo Time , and the regularly $120 Echo Dot Max at just $50 while you’re at it. more…",
      "source": "9to5Google",
      "zh": "Giant collection of Android games and apps on sale for Cyber Monday"
-    },
-    {
-     "title": "RuneScape developer tells players to change their passwords after a data breach",
-     "link": "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/",
-     "pubDate": "Mon, 30 Nov 2026 19:03:23 +0000",
-     "summary": "Jagex temporarily took login servers offline after it detected unauthorized access to some systems.",
-     "source": "Engadget",
-     "zh": "RuneScape developer tells players to change their passwords after a data breach"
-    },
-    {
-     "title": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
-     "link": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
-     "pubDate": "Mon, 30 Nov 2026 19:00:00 +0000",
-     "summary": "Fraimic is an E Ink display that works surprisingly well for artwork, but stick to the masterpieces.",
-     "source": "Engadget",
-     "zh": "Fraimic review: A compelling AI art frame that doesn't need a subscription"
     },
     {
      "title": "9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay",
@@ -2233,92 +2225,132 @@
    "total": 13,
    "items": [
     {
-     "title": "Bloom Energy bounces after four-week 18% plunge; UBS reiterates Buy rating",
-     "link": "https://seekingalpha.com/news/4677502-bloom-energy-bounces-after-four-week-18-percent-plunge-ubs-reiterates-buy-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 15:44:59 -0500",
+     "title": "United States 12 Month Oil Fund LP ETF reports for the month ended October 31,  results",
+     "link": "https://seekingalpha.com/news/4677520-united-states-12-month-oil-fund-lp-etf-reports-for-the-month-ended-october-31-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:05:49 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Bloom Energy bounces after four-week 18% plunge; UBS reiterates Buy rating"
+     "zh": "United States 12 Month Oil Fund LP ETF reports for the month ended October 31,  results"
     },
     {
-     "title": "Vail Resorts says proxy adviser Glass Lewis backs it in proxy battle",
-     "link": "https://seekingalpha.com/news/4677476-vail-resorts-says-proxy-adviser-glass-lewis-backs-it-in-proxy-battle?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 15:42:55 -0500",
+     "title": "3 things investors will look out for on Tuesday",
+     "link": "https://seekingalpha.com/news/4677503-3-things-investors-will-look-out-for-on-tuesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:04:18 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Vail Resorts says proxy adviser Glass Lewis backs it in proxy battle"
+     "zh": "3 things investors will look out for on Tuesday"
     },
     {
-     "title": "巴西副总统：地缘政治紧张形势下巴中应继续深化合作",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943364124.html",
-     "pubDate": "Tue, 01 Dec 2026 04:37:46 +0800",
-     "summary": "巴西副总统阿尔克明11月30日表示，在当前地缘冲突频发、保护主义不断抬头的国际形势下，巴西和中国应进一步深化合作，推动互利共赢。 阿尔克明当天在圣保罗举行的巴中企业家委员会2026年年会上发表视频致辞。他表示，巴中建交以来，双方合作始终坚持相互尊重、追求务实成果，建立牢固的战略合作关系，在经贸、科技等领域取得丰硕的合作成果。 阿尔克明指出，随着中国对巴西投资持续增长，投资领域也日益多元化，特别是在能源、工业和矿业等领域的投资，为巴西创造新的发展机遇。他强调：“我们需要共同努力，让这些投资带动附加值提升、创造就业并推动技术发展。” 他表示，当前国际形势面临地缘政治紧张持续、保护主义抬头等挑战，而",
-     "source": "东方财富股票",
-     "zh": "巴西副总统：地缘政治紧张形势下巴中应继续深化合作"
-    },
-    {
-     "title": "CFTC：截至2026年11月24日当周 投机者削减CBOT美国2年期国债期货净空头头寸35847份合约",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943364022.html",
-     "pubDate": "Tue, 01 Dec 2026 04:37:45 +0800",
-     "summary": "据美国商品 期货 交易委员会（CFTC）：截至2026年11月24日当周，投机者削减CBOT美国2年期国债 期货 净空头头寸35847份合约，至947772份。投机者增加CBOT美国5年期国债 期货 净空头头寸4424份合约，至1293474份。投机者增加CBOT美国10年期国债期货净空头头寸47683份合约，至1096582份。投机者增加CBOT美国超长期国债期货净空头头寸17113份合约，至386756份。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "CFTC：截至2026年11月24日当周 投机者削减CBOT美国2年期国债期货净空头头寸35847份合约"
-    },
-    {
-     "title": "American Airlines had its busiest operational day since 2019 on Sunday",
-     "link": "https://seekingalpha.com/news/4677505-american-airlines-had-it-busiest-operational-day-since-2019-on-sunday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 15:36:59 -0500",
+     "title": "QYOU Media reports Q3 results",
+     "link": "https://seekingalpha.com/news/4677519-qyou-media-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:03:49 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "American Airlines had its busiest operational day since 2019 on Sunday"
+     "zh": "QYOU Media reports Q3 results"
     },
     {
-     "title": "美元指数30日上涨",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943363977.html",
-     "pubDate": "Tue, 01 Dec 2026 04:36:10 +0800",
-     "summary": "美元指数30日上涨。 衡量美元对六种主要货币的美元指数当天上涨0.34%，在汇市尾市收于104.389。 截至纽约汇市尾市，1欧元兑换1.0889美元，低于前一交易日的1.0936美元；1英镑兑换1.3042美元，低于前一交易日的1.3097美元。 1美元兑换159.49日元，低于前一交易日的159.56日元；1美元兑换0.8414瑞士法郎，高于前一交易日的0.8362瑞士法郎；1美元兑换1.4278加元，高于前一交易日的1.4249加元；1美元兑换10.2899瑞典克朗，高于前一交易日的10.2615瑞典克朗。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "美元指数30日上涨"
-    },
-    {
-     "title": "国际油价30日涨跌不一",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943363481.html",
-     "pubDate": "Tue, 01 Dec 2026 04:35:02 +0800",
-     "summary": "国际油价30日涨跌不一。 截至当天收盘，纽约商品交易所1月交货的轻质原油 期货 价格下跌68美分，收于每桶82.40美元，跌幅为0.82%；1月交货的伦敦布伦特原油 期货 价格上涨22美分，收于每桶95.66美元，涨幅为0.23%。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "国际油价30日涨跌不一"
-    },
-    {
-     "title": "CFTC：截至11月24日当周 COMEX黄金投机者净多头头寸减少3746份合约",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943363031.html",
-     "pubDate": "Tue, 01 Dec 2026 04:34:38 +0800",
-     "summary": "据美国商品 期货 交易委员会（CFTC），截至11月24日当周，COMEX 黄金 投机者净多头头寸减少3746份合约，至100524份。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "CFTC：截至11月24日当周 COMEX黄金投机者净多头头寸减少3746份合约"
-    },
-    {
-     "title": "CFTC：截至11月24日当周 原油投机者将WTI原油净多头头寸削减4127份合约",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943362553.html",
-     "pubDate": "Tue, 01 Dec 2026 04:34:14 +0800",
-     "summary": "据美国商品 期货 交易委员会（CFTC），截至11月24日当周，原油投机者将WTI原油净多头头寸削减4127份合约，至65090份。NYMEX和ICE四大市场的 天然气 投机者净空头头寸增加34406份合约，至249929份。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "CFTC：截至11月24日当周 原油投机者将WTI原油净多头头寸削减4127份合约"
-    },
-    {
-     "title": "Phathom rises on mid-stage data for Voquezna in eosinophilic esophagitis",
-     "link": "https://seekingalpha.com/news/4677501-phathom-rises-mid-stage-data-voquezna-eosinophilic-esophagitis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 15:33:51 -0500",
+     "title": "United States Natural Gas Fund LP ETF reports for the month ended October 31,  results",
+     "link": "https://seekingalpha.com/news/4677517-united-states-natural-gas-fund-lp-etf-reports-for-the-month-ended-october-31-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:02:43 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Phathom rises on mid-stage data for Voquezna in eosinophilic esophagitis"
+     "zh": "United States Natural Gas Fund LP ETF reports for the month ended October 31,  results"
     },
     {
-     "title": "House intelligence panel leadership dropped from Huang interview",
+     "title": "Mobilicom Limited reports Q3 results",
+     "link": "https://seekingalpha.com/news/4677518-mobilicom-limited-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:02:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mobilicom Limited reports Q3 results"
+    },
+    {
+     "title": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-     "pubDate": "Mon, 30 Nov 2026 20:27:54 GMT",
+     "pubDate": "Mon, 30 Nov 2026 21:01:27 GMT",
      "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
      "source": "CNBC",
-     "zh": "House intelligence panel leadership dropped from Huang interview"
+     "zh": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview"
+    },
+    {
+     "title": "BE尾盘短线爆拉16%",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943367143.html",
+     "pubDate": "Tue, 01 Dec 2026 05:00:30 +0800",
+     "summary": "BE尾盘短线爆拉16%，消息面上， SpaceX 计划在德克萨斯州的一个大型 数据中心 使用Bloom Energy的系统，该项目将使用约4.3吉瓦的燃料 电池 。 （文章来源：哈富快讯）",
+     "source": "东方财富股票",
+     "zh": "BE尾盘短线爆拉16%"
+    },
+    {
+     "title": "U.S. issues warning to American companies operating in China",
+     "link": "https://seekingalpha.com/news/4677507-us-issues-warning-to-american-companies-operating-in-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:00:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. issues warning to American companies operating in China"
+    },
+    {
+     "title": "法国总统马克龙：（对美国总统特朗普表示）不要“干预”法国选举",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943368058.html",
+     "pubDate": "Tue, 01 Dec 2026 05:00:14 +0800",
+     "summary": "法国总统马克龙：（对美国总统特朗普表示）不要“干预”法国选举。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "法国总统马克龙：（对美国总统特朗普表示）不要“干预”法国选举"
+    },
+    {
+     "title": "俄罗斯石油公司前9个月净利润达4730亿卢布 同比增长70.8%",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943366544.html",
+     "pubDate": "Tue, 01 Dec 2026 04:59:03 +0800",
+     "summary": "俄罗斯石油公司前9个月净利润达4730亿卢布，同比增长70.8%。由于炼油厂计划外维护和 物流 限制，9个月石油加工量降至4970万吨。前9个月息税折旧摊销前利润为2.26万亿卢布，同比增长38%。前9个月营收达6.7万亿卢布，同比增长6.9%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "俄罗斯石油公司前9个月净利润达4730亿卢布 同比增长70.8%"
+    },
+    {
+     "title": "Netflix taps seasoned WBD execs for new film label",
+     "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+     "pubDate": "Mon, 30 Nov 2026 20:58:36 GMT",
+     "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+     "source": "CNBC",
+     "zh": "Netflix taps seasoned WBD execs for new film label"
+    },
+    {
+     "title": "美国9月石油总需求同比下降1.23%，或减少25.6万桶/日，至2061.2万桶/日",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943367918.html",
+     "pubDate": "Tue, 01 Dec 2026 04:58:14 +0800",
+     "summary": "美国9月石油总需求同比下降1.23%，或减少25.6万桶/日，至2061.2万桶/日。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国9月石油总需求同比下降1.23%，或减少25.6万桶/日，至2061.2万桶/日"
+    },
+    {
+     "title": "美国银行：随着全球石油库存的回补，预计2027年石油溢价将达为10-20美元",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943367817.html",
+     "pubDate": "Tue, 01 Dec 2026 04:58:14 +0800",
+     "summary": "美国银行 ：随着全球石油库存的回补，预计2027年石油溢价将达为10-20美元。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国银行：随着全球石油库存的回补，预计2027年石油溢价将达为10-20美元"
+    },
+    {
+     "title": "美国9月馏分油需求同比下降3.34%，或减少13.2万桶/日，至382万桶/日",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943367790.html",
+     "pubDate": "Tue, 01 Dec 2026 04:58:14 +0800",
+     "summary": "美国9月馏分油需求同比下降3.34%，或减少13.2万桶/日，至382万桶/日。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国9月馏分油需求同比下降3.34%，或减少13.2万桶/日，至382万桶/日"
+    },
+    {
+     "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
+     "link": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 20:57:00 GMT",
+     "summary": "Some seniors would be auto-enrolled in Medicare Advantage under Trump administration plan",
+     "source": "MarketWatch",
+     "zh": "New proposal ‘would fundamentally change Medicare as we now know it’"
+    },
+    {
+     "title": "Launch of ‘GTA 6’ was so big it kept people from going to the gym",
+     "link": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 20:55:00 GMT",
+     "summary": "Shares of Take-Two Interactive, the parent company of ‘Grand Theft Auto VI’ maker Rockstar Games, are on pace for their best month since 2017",
+     "source": "MarketWatch",
+     "zh": "Launch of ‘GTA 6’ was so big it kept people from going to the gym"
     },
     {
      "title": "美股三大指数集体上涨 纳指涨超1% 存储板块走强",
@@ -2345,28 +2377,12 @@
      "zh": "Bond traders are betting on more Fed rate hikes beyond December"
     },
     {
-     "title": "Petrobras cut to Neutral at J.P. Morgan on weaker cash return outlook",
-     "link": "https://seekingalpha.com/news/4677499-petrobras-cut-to-neutral-at-jp-morgan-on-weaker-cash-return-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 14:59:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Petrobras cut to Neutral at J.P. Morgan on weaker cash return outlook"
-    },
-    {
      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
      "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
      "pubDate": "Mon, 30 Nov 2026 19:55:38 GMT",
      "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
      "source": "CNBC",
      "zh": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving"
-    },
-    {
-     "title": "SpaceX, Booz Allen, Firefly are said to be cut from Golden Dome interceptor contest",
-     "link": "https://seekingalpha.com/news/4677500-spacex-booz-allen-firefly-are-said-to-be-cut-from-golden-dome-interceptor-contest?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 14:52:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SpaceX, Booz Allen, Firefly are said to be cut from Golden Dome interceptor contest"
     },
     {
      "title": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties",
@@ -2393,28 +2409,12 @@
      "zh": "A SpaceX-Tesla merger would finally give Musk the control he seeks"
     },
     {
-     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-     "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-     "pubDate": "Mon, 30 Nov 2026 19:31:33 GMT",
-     "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
-     "source": "CNBC",
-     "zh": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs"
-    },
-    {
      "title": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?",
      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 19:30:00 GMT",
      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
      "source": "MarketWatch",
      "zh": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
-     "link": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 19:19:00 GMT",
-     "summary": "Some seniors would be auto-enrolled in Medicare Advantage under Trump administration plan",
-     "source": "MarketWatch",
-     "zh": "New proposal ‘would fundamentally change Medicare as we now know it’"
     },
     {
      "title": "This biotech’s stock rocketed 86% after lung-cancer drug outperforms Merck’s Keytruda",
@@ -2449,28 +2449,20 @@
      "zh": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride"
     },
     {
-     "title": "Netflix taps seasoned WBD execs for new film label",
-     "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-     "pubDate": "Mon, 30 Nov 2026 18:42:50 GMT",
-     "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
-     "source": "CNBC",
-     "zh": "Netflix taps seasoned WBD execs for new film label"
-    },
-    {
-     "title": "Bloom Energy’s stock could more than double from here, this analyst says",
-     "link": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 18:24:00 GMT",
-     "summary": "More regulation is not necessarily a negative for Bloom, according to UBS.",
-     "source": "MarketWatch",
-     "zh": "Bloom Energy’s stock could more than double from here, this analyst says"
-    },
-    {
      "title": "王胜利拆解ID.AURA T6热销：一年后还能稳定过万才算“立住”",
      "link": "http://www.eeo.com.cn/2026/1201/1108402.shtml",
      "pubDate": "Tue, 01 Dec 2026 02:10:18 +0800",
      "summary": "在国内新能源乘用车渗透率达到67.5%、合资份额跌破30%的背景下，ID.AURA T6的成绩被业界视为合资阵营少见的一场“翻身仗”。",
      "source": "经济观察网",
      "zh": "王胜利拆解ID.AURA T6热销：一年后还能稳定过万才算“立住”"
+    },
+    {
+     "title": "US tech stocks rise at end of bruising month",
+     "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+     "pubDate": "Mon, 30 Nov 2026 17:38:06 GMT",
+     "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
+     "source": "Financial Times",
+     "zh": "US tech stocks rise at end of bruising month"
     }
    ]
   },

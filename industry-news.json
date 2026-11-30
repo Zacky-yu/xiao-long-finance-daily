@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/1 01:12:15",
+ "generated_at": "2026/12/1 01:32:19",
  "recent_days": 7,
  "industries": [
   {
@@ -81,6 +81,14 @@
      "zh": "Apple strikes deals with news publishers to make Siri AI more useful"
     },
     {
+     "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
+     "link": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
+     "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+     "summary": "Data scientist is still one of tech’s most sought-after roles, but the job description of 2026 looks very different from what it did even two years ago. Here’s how to build toward it.",
+     "source": "KDnuggets",
+     "zh": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)"
+    },
+    {
      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
      "link": "https://www.qbitai.com/2026/11/513962.html",
      "pubDate": "Mon, 30 Nov 2026 14:43:33 +0000",
@@ -103,6 +111,14 @@
      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
      "source": "MIT Tech Review AI",
      "zh": "Greater Zurich: A frontier lab for physical AI"
+    },
+    {
+     "title": "5 Useful Python Scripts for Building Your First AI Agent",
+     "link": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
+     "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
+     "summary": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
+     "source": "KDnuggets",
+     "zh": "5 Useful Python Scripts for Building Your First AI Agent"
     },
     {
      "title": "实测腾讯AI原生语音助手：说得乱七八糟，写得明明白白",
@@ -231,22 +247,6 @@
      "summary": "一个面向Delta规则循环状态的时空联合后训练量化框架",
      "source": "机器之心",
      "zh": "线性注意力大「瘦身」！循环状态无损压到6-bit"
-    },
-    {
-     "title": "不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077091&idx=1&sn=e0ac6ecfb1a4fae9cd0c88b8ab21065c",
-     "pubDate": "Mon, 30 Nov 2026 12:05:00 +0800",
-     "summary": "元模型为世界模型重新设计网络架构，进一步挖掘模型潜力。",
-     "source": "机器之心",
-     "zh": "不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构"
-    },
-    {
-     "title": "新国立开源ForceHarness，让大模型用上机械臂的力",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076952&idx=3&sn=1e119fcc11a8b03b3a04e9b02d6d5d8f",
-     "pubDate": "Sun, 29 Nov 2026 16:36:00 +0800",
-     "summary": "希望为通用模型接入接触力提供一个可复现、可对比的起点！",
-     "source": "机器之心",
-     "zh": "新国立开源ForceHarness，让大模型用上机械臂的力"
     }
    ]
   },
@@ -256,6 +256,14 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
+     "link": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
+     "pubDate": "Mon, 30 Nov 2026 17:15:07 +0000",
+     "summary": "Researchers at imec published “ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory.” Abstract Excerpt “Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents dra",
+     "source": "Semiconductor Engineering",
+     "zh": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)"
+    },
     {
      "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
      "link": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/",
@@ -487,14 +495,6 @@
      "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
      "source": "Semiconductor Today",
      "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
-    },
-    {
-     "title": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/californiadreams-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 14:02:14 GMT",
-     "summary": "California DREAMS (Defense Ready Electronics and Microdevices Superhub) and the California Pacific Northwest AI Hardware Hub are consolidating their organizations into a single, expanded superhub that will provide startups, defense contractors, commercial companies, innovators, and government partne",
-     "source": "Semiconductor Today",
-     "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
     }
    ]
   },
@@ -1017,6 +1017,14 @@
      "zh": "‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026"
     },
     {
+     "title": "From pipeline to power: What will determine which data center projects get built?",
+     "link": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
+     "pubDate": "Mon, 30 Nov 2026 05:00:00 -0500",
+     "summary": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
+     "source": "Utility Dive",
+     "zh": "From pipeline to power: What will determine which data center projects get built?"
+    },
+    {
      "title": "Why FERC Order 1920 demands a common language for transmission planning",
      "link": "https://www.utilitydive.com/spons/why-ferc-order-1920-demands-a-common-language-for-transmission-planning/874842/",
      "pubDate": "Mon, 30 Nov 2026 05:00:00 -0500",
@@ -1031,14 +1039,6 @@
      "summary": "Your MRO RFP isn't a pricing problem. It's a process problem. Here's how to fix it.",
      "source": "Utility Dive",
      "zh": "Why most MRO RFPs miss the point"
-    },
-    {
-     "title": "From pipeline to power: What will determine which data center projects get built?",
-     "link": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
-     "pubDate": "Mon, 30 Nov 2026 05:00:00 -0500",
-     "summary": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
-     "source": "Utility Dive",
-     "zh": "From pipeline to power: What will determine which data center projects get built?"
     },
     {
      "title": "2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia",
@@ -1088,6 +1088,22 @@
    "accent": "#ec4899",
    "total": 7,
    "items": [
+    {
+     "title": "Summit shares rebound with frontline lung cancer data",
+     "link": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+     "pubDate": "Mon, 30 Nov 2026 12:22:00 -0500",
+     "summary": "A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question.",
+     "source": "BioPharma Dive",
+     "zh": "Summit shares rebound with frontline lung cancer data"
+    },
+    {
+     "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
+     "link": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
+     "pubDate": "Mon, 30 Nov 2026 12:05:00 -0500",
+     "summary": "The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales.",
+     "source": "BioPharma Dive",
+     "zh": "Novartis pill posts mixed results against tough-to-treat skin disease"
+    },
     {
      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
      "link": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
@@ -1263,22 +1279,6 @@
      "summary": "Wall Street analysts say a price of nearly $1 million a year should drive blockbuster sales for a medicine that helped patients walk and breathe better.",
      "source": "BioPharma Dive",
      "zh": "FDA approves BridgeBio muscular dystrophy drug"
-    },
-    {
-     "title": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer",
-     "link": "https://www.biopharmadive.com/news/fda-roche-wilserdly-breast-cancer-approval-early-stage/875563/",
-     "pubDate": "Tue, 24 Nov 2026 10:36:00 -0500",
-     "summary": "The latest approval represents a large market opportunity for a drug Roche has touted to become a top-selling, multibillion-dollar product.",
-     "source": "BioPharma Dive",
-     "zh": "FDA clears Roche’s oral SERD as treatment in early-stage breast cancer"
-    },
-    {
-     "title": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition",
-     "link": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
-     "pubDate": "Tue, 24 Nov 2026 08:50:59 -0500",
-     "summary": "Pointing to Insmed&rsquo;s pipeline and two commercial drugs, Sanofi said the deal will be &ldquo;transformative&rdquo; as well as complementary to its immunology and rare disease products.",
-     "source": "BioPharma Dive",
-     "zh": "Sanofi, with $41B Insmed buy, inks year’s biggest biopharma acquisition"
     }
    ]
   },
@@ -1737,6 +1737,30 @@
    "total": 18,
    "items": [
     {
+     "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
+     "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+     "pubDate": "Mon, 30 Nov 2026 17:28:24 +0000",
+     "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+     "source": "TechCrunch",
+     "zh": "UK says cyberattack on welfare department was ‘AI-enabled’"
+    },
+    {
+     "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+     "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+     "pubDate": "Mon, 30 Nov 2026 17:22:08 +0000",
+     "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+     "source": "Ars Technica",
+     "zh": "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
+    },
+    {
+     "title": "OpenRouter says users spent more on Google models than on Anthropic&apos;s on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend (@openrouter)",
+     "link": "https://www.techmeme.com/261130/p32#a261130p32",
+     "pubDate": "Mon, 30 Nov 2026 12:15:01 -0500",
+     "summary": "@openrouter : OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend &nbsp; &mdash;&nbsp; Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 20",
+     "source": "Techmeme",
+     "zh": "OpenRouter says users spent more on Google models than on Anthropic&apos;s on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend (@openrouter)"
+    },
+    {
      "title": "大算力智驾芯片的价值被高估了？",
      "link": "https://www.huxiu.com/article/4909714.html?f=rss",
      "pubDate": "Tue, 01 Dec 2026 00:57:00 +0800",
@@ -1769,6 +1793,14 @@
      "zh": "Sources: as part of publisher deals, Apple will pay them based on how much of their content is used in Siri AI answers, out of a pool of money it has set aside (The Information)"
     },
     {
+     "title": "Tech Lost Its Dream Job Status",
+     "link": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
+     "pubDate": "Mon, 30 Nov 2026 16:37:44 +0000",
+     "summary": "Article URL: https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct Comments URL: https://news.ycombinator.com/item?id=50702056 Points: 26 # Comments: 23",
+     "source": "Hacker News",
+     "zh": "Tech Lost Its Dream Job Status"
+    },
+    {
      "title": "Dario Amodei says Anthropic is working \"to replace as many third-party dependencies as we can\" with internally built software (Rebecca Bellan/TechCrunch)",
      "link": "https://www.techmeme.com/261130/p29#a261130p29",
      "pubDate": "Mon, 30 Nov 2026 11:35:00 -0500",
@@ -1783,14 +1815,6 @@
      "summary": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
      "source": "Ars Technica",
      "zh": "F1 in Qatar: You can tell this track was made for motorbikes"
-    },
-    {
-     "title": "Americans Don't Like Being Told What to Think",
-     "link": "https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what",
-     "pubDate": "Mon, 30 Nov 2026 16:30:39 +0000",
-     "summary": "Article URL: https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what Comments URL: https://news.ycombinator.com/item?id=50701963 Points: 17 # Comments: 18",
-     "source": "Hacker News",
-     "zh": "Americans Don't Like Being Told What to Think"
     },
     {
      "title": "最先被AI 淘汰的，可能正是最早用AI 跑通生意的人",
@@ -1812,7 +1836,7 @@
      "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
      "link": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
      "pubDate": "Mon, 30 Nov 2026 16:15:09 +0000",
-     "summary": "Article URL: https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill Comments URL: https://news.ycombinator.com/item?id=50701732 Points: 18 # Comments: 11",
+     "summary": "Article URL: https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill Comments URL: https://news.ycombinator.com/item?id=50701732 Points: 32 # Comments: 33",
      "source": "Hacker News",
      "zh": "Six questions Jensen Huang will be grilled on by Congress tomorrow"
     },
@@ -1881,14 +1905,6 @@
      "zh": "Private vulnerability reporting is reshaping open source security on GitHub"
     },
     {
-     "title": "Most adults would rather quit social media than comply with digital ID age checks",
-     "link": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
-     "pubDate": "Mon, 30 Nov 2026 15:57:46 +0000",
-     "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules.",
-     "source": "TechCrunch",
-     "zh": "Most adults would rather quit social media than comply with digital ID age checks"
-    },
-    {
      "title": "The Best Cyber Monday Streaming Deals (2026): Up to 62% Off Disney, HBO, and More",
      "link": "https://www.wired.com/story/cyber-monday-streaming-deals-11-30-2026/",
      "pubDate": "Mon, 30 Nov 2026 15:57:18 +0000",
@@ -1900,7 +1916,7 @@
      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
      "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
      "pubDate": "Mon, 30 Nov 2026 15:52:05 +0000",
-     "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Points: 15 # Comments: 4",
+     "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Points: 25 # Comments: 18",
      "source": "Hacker News",
      "zh": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud"
     },
@@ -1916,23 +1932,15 @@
      "title": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M",
      "link": "https://twitter.com/refsrc/status/2127426272737612080",
      "pubDate": "Mon, 30 Nov 2026 15:36:53 +0000",
-     "summary": "Article URL: https://twitter.com/refsrc/status/2127426272737612080 Comments URL: https://news.ycombinator.com/item?id=50701168 Points: 64 # Comments: 54",
+     "summary": "Article URL: https://twitter.com/refsrc/status/2127426272737612080 Comments URL: https://news.ycombinator.com/item?id=50701168 Points: 80 # Comments: 78",
      "source": "Hacker News",
      "zh": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M"
-    },
-    {
-     "title": "UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months (Reuters)",
-     "link": "https://www.techmeme.com/261130/p26#a261130p26",
-     "pubDate": "Mon, 30 Nov 2026 10:35:01 -0500",
-     "summary": "Reuters : UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months &nbsp; &mdash;&nbsp; British Prime Minister Andy Burnham warned on Monday that AI capabilities could advance faster than humans' ab",
-     "source": "Techmeme",
-     "zh": "UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months (Reuters)"
     },
     {
      "title": "Self-improving software is inevitable",
      "link": "https://boristane.com/blog/self-improving-software-is-inevitable/",
      "pubDate": "Mon, 30 Nov 2026 15:33:41 +0000",
-     "summary": "Article URL: https://boristane.com/blog/self-improving-software-is-inevitable/ Comments URL: https://news.ycombinator.com/item?id=50701110 Points: 33 # Comments: 25",
+     "summary": "Article URL: https://boristane.com/blog/self-improving-software-is-inevitable/ Comments URL: https://news.ycombinator.com/item?id=50701110 Points: 53 # Comments: 45",
      "source": "Hacker News",
      "zh": "Self-improving software is inevitable"
     },
@@ -1940,7 +1948,7 @@
      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
      "link": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
      "pubDate": "Mon, 30 Nov 2026 15:30:16 +0000",
-     "summary": "Article URL: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html Comments URL: https://news.ycombinator.com/item?id=50701050 Points: 47 # Comments: 16",
+     "summary": "Article URL: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html Comments URL: https://news.ycombinator.com/item?id=50701050 Points: 78 # Comments: 26",
      "source": "Hacker News",
      "zh": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system"
     },
@@ -1967,14 +1975,6 @@
      "summary": "Glazed donut skin days are ahead. Save on select LED masks and devices through December 8.",
      "source": "WIRED",
      "zh": "Best CurrentBody Cyber Monday: Save 20 Percent Sitewide (2026)"
-    },
-    {
-     "title": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元",
-     "link": "https://www.ithome.com/1/034/733.htm",
-     "pubDate": "Mon, 30 Nov 2026 15:20:16 GMT",
-     "summary": "IT之家 11 月 30 日消息，新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元 （IT之家注：现汇率约合 13.33 亿元人民币） 资金，估值来到 22 亿美元 （现汇率约合 146.61 亿元人民币） 。 Nuvacore 表示，此次融资得到的资金将用于招聘员工、组建团队，负责芯片知识产权和设计工作，未来将开发面向 AI 数据中心的新型 CPU。 该公司首席执行官 Gerard Williams 在接受路透社采访时表示，他们将在两年内完成芯片设计并实现制造。 Nuvacore 计划首先开发一款基于 Arm 架构的芯片，采用最先进的半导体制造工艺，目前考虑的",
-     "source": "IT之家",
-     "zh": "新一代 CPU 初创公司 Nuvacore 完成超 2 亿美元融资，估值达 22 亿美元"
     }
    ]
   },
@@ -1984,6 +1984,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple Music Replay '26 is here, along with your all-time listening stats",
+     "link": "https://www.engadget.com/2331057/apple-music-replay-26-is-here-along-with-all-time-listening-stats/",
+     "pubDate": "Mon, 30 Nov 2026 17:16:55 +0000",
+     "summary": "Apple Podcasts Replay is available for the first time as well.",
+     "source": "Engadget",
+     "zh": "Apple Music Replay '26 is here, along with your all-time listening stats"
+    },
+    {
+     "title": "How NASA still talks to Voyager 1 even though it's one light-day away",
+     "link": "https://www.engadget.com/2327925/how-nasa-communicates-voyager-1-light-day-away/",
+     "pubDate": "Mon, 30 Nov 2026 17:15:00 +0000",
+     "summary": "A radio message to Voyager 1 takes more than 24 hours to arrive. Here's how NASA stays connected with a spacecraft that is nearly 50 years old.",
+     "source": "Engadget",
+     "zh": "How NASA still talks to Voyager 1 even though it's one light-day away"
+    },
+    {
+     "title": "All four Rebuild of Evangelion movies are coming to Netflix on December 18",
+     "link": "https://www.engadget.com/2331047/all-four-rebuild-of-evangelion-movies-are-coming-to-netflix-on-december-18/",
+     "pubDate": "Mon, 30 Nov 2026 17:09:44 +0000",
+     "summary": "This means the entire franchise will be available on the platform.",
+     "source": "Engadget",
+     "zh": "All four Rebuild of Evangelion movies are coming to Netflix on December 18"
+    },
     {
      "title": "Galaxy S27 Ultra tipped to feature both raised and recessed rear cameras",
      "link": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-camera-bump-leak-3741331/",
@@ -1996,7 +2020,7 @@
      "title": "Cyber Monday deals: S26 Ultra $500+ off, new metal Kindle all-time low, Surface Laptops $600 off, more",
      "link": "https://9to5google.com/2026/11/30/cyber-monday-deals-s26-ultra-kindle-surface-laptops-pixel/",
      "pubDate": "Mon, 30 Nov 2026 16:59:57 +0000",
-     "summary": "We have moved into the final day of the biggest deal season of the year with Amazon’s massive Cyber Monday sale now in full swing alongside Best Buy’s giant sale event . Joining the $450+ off Galaxy Z Fold 8 , we also spotted this 512GB Samsung Galaxy S26 Ultra at a massive $508 off the list price i",
+     "summary": "Update: This Pixel Watch 5 model just plummeted in price and is now $200 off at Amazon. We have moved into the final day of the biggest deal season of the year with Amazon’s massive Cyber Monday sale now in full swing alongside Best Buy’s giant sale event . Joining the $450+ off Galaxy Z Fold 8 , we",
      "source": "9to5Google",
      "zh": "Cyber Monday deals: S26 Ultra $500+ off, new metal Kindle all-time low, Surface Laptops $600 off, more"
     },
@@ -2113,28 +2137,12 @@
      "zh": "Cyber Monday: AirPods Pro 3 for $149 (selling out quickly!), AirPods Max, more"
     },
     {
-     "title": "Meta avoids a hefty EU fine by making it easier to report illegal content",
-     "link": "https://www.engadget.com/2330892/meta-avoids-a-hefty-eu-fine-by-making-it-easier-to-report-illegal-content/",
-     "pubDate": "Mon, 30 Nov 2026 15:56:47 +0000",
-     "summary": "The company has four months to make the changes to Facebook and Instagram.",
-     "source": "Engadget",
-     "zh": "Meta avoids a hefty EU fine by making it easier to report illegal content"
-    },
-    {
      "title": "Apple Music Replay 2026 now available: Highlight Reel, new data, more",
      "link": "https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel/",
      "pubDate": "Mon, 30 Nov 2026 15:50:00 +0000",
      "summary": "The full-year Apple Music Replay 2026 recap is now available . Starting today, you can view a Highlight Reel recapping your top artists, songs, albums, and more for 2026. You can view it on the Apple Music website and in the “Home” tab of the Music app. more…",
      "source": "9to5Mac",
      "zh": "Apple Music Replay 2026 now available: Highlight Reel, new data, more"
-    },
-    {
-     "title": "How to find and recover your deleted or unsaved Word documents",
-     "link": "https://www.engadget.com/2327918/how-to-find-and-recover-your-deleted-or-unsaved-word-documents/",
-     "pubDate": "Mon, 30 Nov 2026 15:45:00 +0000",
-     "summary": "All is not necessarily lost if your PC crashes while you're writing a paper or some killer fanfic.",
-     "source": "Engadget",
-     "zh": "How to find and recover your deleted or unsaved Word documents"
     },
     {
      "title": "YouTube on mobile adds glassy pill navigation buttons",
@@ -2151,14 +2159,6 @@
      "summary": "You have just a few more hours to take advantage of Apple’s Black Friday Event . You can score an Apple Gift Card of up to $300 when you buy an eligible Apple device. The event kicked off on Friday, and it wraps up tonight at 11:59 p.m. PT. Apple’s promo, of course, comes as the Apple deals with cas",
      "source": "9to5Mac",
      "zh": "PSA: Apple’s Black Friday Shopping Event ends tonight"
-    },
-    {
-     "title": "After several years on hiatus, Apple revisits (RED) collection",
-     "link": "https://www.engadget.com/2330814/after-several-years-on-hiatus-apple-revisits-red-collection/",
-     "pubDate": "Mon, 30 Nov 2026 15:27:42 +0000",
-     "summary": "The AirPods Max 2, HomePod mini 2 and others get new colorways.",
-     "source": "Engadget",
-     "zh": "After several years on hiatus, Apple revisits (RED) collection"
     },
     {
      "title": "Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date",
@@ -2233,100 +2233,164 @@
    "total": 13,
    "items": [
     {
-     "title": "Roundhill AVGO WeeklyPay ETF declares $0.1465 dividend",
-     "link": "https://seekingalpha.com/news/4677433-roundhill-avgo-weeklypay-etf-declares-0_1465-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:05:59 -0500",
+     "title": "11月份我国制造业运行整体平稳",
+     "link": "http://www.eeo.com.cn/2026/1201/1108401.shtml",
+     "pubDate": "Tue, 01 Dec 2026 01:26:34 +0800",
+     "summary": "11月30日，国家统计局服务业调查中心和中国物流与采购联合会发布数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比10月份上升0.1个百分点；非制造业商务活动指数为49.7%，与10月份持平；综合PMI产出指数为50.0%，比10月份上升0.3个百分点。 中国物流信息中心分析师文韬对《证券日报》记者表示，11月份，我国制造业运行整体平稳，部分基础原材料细分行业虽因季节性因素转入淡季，但消费旺季带动了部分高技术制造业...",
+     "source": "经济观察网",
+     "zh": "11月份我国制造业运行整体平稳"
+    },
+    {
+     "title": "资管信托新规施行在即 银行理财非标投资模式生变",
+     "link": "http://www.eeo.com.cn/2026/1201/1108400.shtml",
+     "pubDate": "Tue, 01 Dec 2026 01:26:23 +0800",
+     "summary": "距离《资产管理信托管理办法》（以下简称《办法》）正式施行还有一个月时间，银行理财投资非标资产的传统模式正迎来调整。 为贯彻落实中央金融工作会议精神，规范信托公司资产管理业务发展，今年10月份，国家金融监督管理总局制定了《办法》，自2027年1月1日起施行。 广银理财相关部门负责人对《证券日报》记者表示，《办法》中有两条规定对银行理财影响最直接：一是单家理财子投资单只非标信托不得超过50%，非标信...",
+     "source": "经济观察网",
+     "zh": "资管信托新规施行在即 银行理财非标投资模式生变"
+    },
+    {
+     "title": "现金流承压算力布局向“准”而行",
+     "link": "http://www.eeo.com.cn/2026/1201/1108399.shtml",
+     "pubDate": "Tue, 01 Dec 2026 01:26:16 +0800",
+     "summary": "■袁传玺 从已披露的三季报来看，港股头部互联网企业资本开支集体攀升至高位。腾讯第三季度现金口径资本开支651亿元，同比增长225%；阿里同期资本开支504.77亿元，同比增长60%，而其2025年公布的三年超3800亿元AI（人工智能）与云基础设施建设计划，规模将超过其过去十年在AI与云基础设施上的投入总和；投入节奏相对审慎的百度，第二季度资本开支也曾达到约114亿元，同比增长约200%，第三季度回落至约73亿元。 资本...",
+     "source": "经济观察网",
+     "zh": "现金流承压算力布局向“准”而行"
+    },
+    {
+     "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
+     "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 17:26:00 GMT",
+     "summary": "Marvell and Credo have made very different bets on chip connectivity within data centers.",
+     "source": "MarketWatch",
+     "zh": "How copper cables became a multibillion-dollar battleground for the future of AI"
+    },
+    {
+     "title": "Questor Technology GAAP EPS of -C$0.16 misses by C$0.13, revenue of C$0.21M misses by $0.09M",
+     "link": "https://seekingalpha.com/news/4677458-questor-technology-gaap-eps-of-c016-misses-by-c013-revenue-of-c021m-misses-by-009m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:25:32 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Roundhill AVGO WeeklyPay ETF declares $0.1465 dividend"
+     "zh": "Questor Technology GAAP EPS of -C$0.16 misses by C$0.13, revenue of C$0.21M misses by $0.09M"
     },
     {
-     "title": "Roundhill BABA WeeklyPay ETF declares $0.0403 dividend",
-     "link": "https://seekingalpha.com/news/4677431-roundhill-baba-weeklypay-etf-declares-0_0403-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:05:06 -0500",
+     "title": "Roundhill PLTR WeeklyPay ETF declares $0.0861 dividend",
+     "link": "https://seekingalpha.com/news/4677457-roundhill-pltr-weeklypay-etf-declares-0_0861-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:22:21 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Roundhill BABA WeeklyPay ETF declares $0.0403 dividend"
+     "zh": "Roundhill PLTR WeeklyPay ETF declares $0.0861 dividend"
     },
     {
-     "title": "Roundhill ARM WeeklyPay ETF declares $0.1306 dividend",
-     "link": "https://seekingalpha.com/news/4677428-roundhill-arm-weeklypay-etf-declares-0_1306-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:04:32 -0500",
+     "title": "LATAM Airlines lands a bull call from BofA",
+     "link": "https://seekingalpha.com/news/4677444-latam-airlines-lands-a-bull-call-from-bofa?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:22:18 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Roundhill ARM WeeklyPay ETF declares $0.1306 dividend"
+     "zh": "LATAM Airlines lands a bull call from BofA"
     },
     {
-     "title": "Gentex declares $0.12 dividend",
-     "link": "https://seekingalpha.com/news/4677427-gentex-declares-0_12-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:04:24 -0500",
+     "title": "Innocan Pharma reports Q3 results",
+     "link": "https://seekingalpha.com/news/4677456-innocan-pharma-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:22:07 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Gentex declares $0.12 dividend"
+     "zh": "Innocan Pharma reports Q3 results"
     },
     {
-     "title": "Google's Gemini Neon ranks among top tier of AI frontier models: Jefferies",
-     "link": "https://seekingalpha.com/news/4677413-googles-gemini-neon-ranks-among-top-tier-of-ai-frontier-models-jefferies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:04:14 -0500",
+     "title": "Roundhill UNH WeeklyPayTM ETF declares $0.0976 dividend",
+     "link": "https://seekingalpha.com/news/4677455-roundhill-unh-weeklypaytm-etf-declares-0_0976-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:21:20 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Google's Gemini Neon ranks among top tier of AI frontier models: Jefferies"
+     "zh": "Roundhill UNH WeeklyPayTM ETF declares $0.0976 dividend"
     },
     {
-     "title": "Roundhill AMZN WeeklyPay ETF declares $0.1528 dividend",
-     "link": "https://seekingalpha.com/news/4677426-roundhill-amzn-weeklypay-etf-declares-0_1528-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:03:36 -0500",
+     "title": "Credo Technology Q2 2027 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4677423-credo-technology-q2-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:20:43 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Roundhill AMZN WeeklyPay ETF declares $0.1528 dividend"
+     "zh": "Credo Technology Q2 2027 Earnings Preview"
     },
     {
-     "title": "报道：CoreWeave启动与Meta挂钩的43亿美元贷款出售",
-     "link": "http://stock.eastmoney.com/news/1611,202612013943325938.html",
-     "pubDate": "Tue, 01 Dec 2026 00:59:44 +0800",
-     "summary": "摩根士丹利 和三菱UFJ金融集团（MUFG）正在为CoreWeave Inc.银团分销一笔43亿美元的贷款，旨在帮助该公司在避免高昂收益率的同时筹集现金。这笔为期六年的担保贷款由根据与Meta Platforms Inc.的合同部署的 人工智能 （AI）芯片提供支撑，预计将获得投资级评级。该贷款将为美国佐治亚州道尔顿（Dalton）一座 数据中心 的 英伟达 GPU提供资金，并预计在贷款存续期内逐步偿还。 （文章来源：新浪财经快讯）",
+     "title": "高盛：对冲基金一个月来首次净买入美股",
+     "link": "http://stock.eastmoney.com/news/11791,202612013943328698.html",
+     "pubDate": "Tue, 01 Dec 2026 01:16:16 +0800",
+     "summary": "上周市场大幅反弹之际，对冲基金一个月来首次成为美股买家。标普500指数上周创2025年4月以来最佳单周表现。 高盛 集团大宗经纪业务部门的报告显示，截至11月26日当周，基金经理净买入美股，买入力度较过去一年平均水平高出0.7个标准差。这一转变主要由指数和ETF产品推动，这类产品连续第五周获净买入，个股也出现温和净买入。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "报道：CoreWeave启动与Meta挂钩的43亿美元贷款出售"
+     "zh": "高盛：对冲基金一个月来首次净买入美股"
     },
     {
-     "title": "英伟达股价转涨 抹去此前一度达到2.4%的跌幅",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943324798.html",
-     "pubDate": "Tue, 01 Dec 2026 00:57:39 +0800",
-     "summary": "英伟达 股价转涨，抹去此前一度达到2.4%的跌幅。 （文章来源：财联社）",
+     "title": "欧盟向美国发出警告：旨在限制阿斯麦出口的法案将损害经济",
+     "link": "http://stock.eastmoney.com/news/1611,202612013943329158.html",
+     "pubDate": "Tue, 01 Dec 2026 01:15:41 +0800",
+     "summary": "欧盟正加大力度，试图阻止一项美国法案。该法案旨在阻挠 阿斯麦 （ASML）等企业出口关键技术。欧盟向美国贸易代表格里尔发出警告，称此举将造成经济损害。周一，在格里尔参与的一场贸易部长会议上，多个欧盟国家表达了各自的关切。这项被称为《硬件技术控制多边协同法案》（MATCH法案）的措施，将大幅收紧针对欧洲企业的出口管制。荷兰贸易大臣舍尔德斯马表示，该法案“将对欧洲和美国经济产生严重影响”。他补充道：“解决这一问题符合我们双方的共同利益。” （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "英伟达股价转涨 抹去此前一度达到2.4%的跌幅"
+     "zh": "欧盟向美国发出警告：旨在限制阿斯麦出口的法案将损害经济"
     },
     {
-     "title": "美国能源信息署（EIA）数据显示，9月份美国原油产量增加2万桶/日",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943325867.html",
-     "pubDate": "Tue, 01 Dec 2026 00:57:13 +0800",
-     "summary": "美国能源信息署（EIA）数据显示，9月份美国原油产量增加2万桶/日，达到1399.1万桶/日，8月份数据经修正后增加6000桶/日，达到1397.1万桶/日。 （文章来源：金十数据快讯）",
+     "title": "Anthropic(ANT.O)盘中涨幅扩大至11%",
+     "link": "http://stock.eastmoney.com/news/1611,202612013943328933.html",
+     "pubDate": "Tue, 01 Dec 2026 01:15:41 +0800",
+     "summary": "Anthropic (ANT.O)盘中涨幅扩大至11%。 （文章来源：哈富快讯）",
      "source": "东方财富股票",
-     "zh": "美国能源信息署（EIA）数据显示，9月份美国原油产量增加2万桶/日"
+     "zh": "Anthropic(ANT.O)盘中涨幅扩大至11%"
     },
     {
-     "title": "王兴兴：未来几年，机器人在家庭场景的落地空间和发展速度，可能会超过其他行业",
-     "link": "http://finance.eastmoney.com/news/11134,202612013943325410.html",
-     "pubDate": "Tue, 01 Dec 2026 00:56:48 +0800",
-     "summary": "11月30日，第九届中国企业论坛在京举行。宇树科技创始人兼CEO（首席执行官）王兴兴在主论坛演讲时表示，未来几年， 机器人 在家庭场景的落地空间和发展速度，可能会超过其他行业。 王兴兴称， 泛化能力不足 ，是当前真正困扰 机器人 大规模推广的问题。理想状态是 机器人 进入任意家庭，无需提前训练就能直接工作，这一能力目前还没有完全实现，碰到新场景仍需要训练。但技术已经非常接近临界点，明后年很有希望做到：把一台 机器人 放到80%左右的陌生场景里，靠语音指令就能完成80%的任务。 王兴兴在演讲。每经记者 张宏 摄 “目前，为什么没有实现？最大的问题是AI（ 人工智能 ）模型最后的几个毫米问题没有很",
+     "title": "美国能源信息署（EIA）：美国9月原油出口升至409.8万桶/日（8月为399.2万桶/日）",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943329014.html",
+     "pubDate": "Tue, 01 Dec 2026 01:13:41 +0800",
+     "summary": "美国能源信息署（EIA）：美国9月原油出口升至409.8万桶/日（8月为399.2万桶/日）。美国9月成品油出口总量降至368.7万桶/日（8月为389.2万桶/日）。美国9月份汽油出口量降至81.8万桶/日（8月份为84.5万桶/日）。美国9月份美国馏分燃料出口量降至152.9万桶/日（8月份为173.3万桶/日）。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "王兴兴：未来几年，机器人在家庭场景的落地空间和发展速度，可能会超过其他行业"
+     "zh": "美国能源信息署（EIA）：美国9月原油出口升至409.8万桶/日（8月为399.2万桶/日）"
     },
     {
-     "title": "美国能源信息署：9 月美国原油日产量增加 2 万桶，至 1399.1 万桶 / 日",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943325776.html",
-     "pubDate": "Tue, 01 Dec 2026 00:55:01 +0800",
-     "summary": "美国能源信息署：9 月美国原油日产量增加 2 万桶，至 1399.1 万桶 / 日，8 月修正值为 1397.1 万桶 / 日。 （文章来源：新浪财经快讯）",
+     "title": "Anthropic股价涨幅扩大至10%",
+     "link": "http://finance.eastmoney.com/news/1354,202612013943328488.html",
+     "pubDate": "Tue, 01 Dec 2026 01:12:21 +0800",
+     "summary": "Anthropic 股价涨幅扩大至10%，触及盘中高点。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "美国能源信息署：9 月美国原油日产量增加 2 万桶，至 1399.1 万桶 / 日"
+     "zh": "Anthropic股价涨幅扩大至10%"
     },
     {
-     "title": "美国能源信息署：美国8月石油产量修正为增加6000桶/日至1397.1万桶/日",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943325670.html",
-     "pubDate": "Tue, 01 Dec 2026 00:54:48 +0800",
-     "summary": "美国能源信息署：美国8月石油产量修正为增加6000桶/日至1397.1万桶/日。 （文章来源：新浪财经快讯）",
+     "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
+     "link": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 17:11:00 GMT",
+     "summary": "Palantir is among the most notable AI gainers, with its shares vastly outperforming the S&P 500 in the years since ChatGPT burst onto the scene.",
+     "source": "MarketWatch",
+     "zh": "These AI stocks have risen the most since ChatGPT’s launch four years ago"
+    },
+    {
+     "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+     "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+     "pubDate": "Mon, 30 Nov 2026 17:10:57 GMT",
+     "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+     "source": "CNBC",
+     "zh": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post"
+    },
+    {
+     "title": "Anthropic股价涨幅扩大至10%，创盘中新高",
+     "link": "http://stock.eastmoney.com/news/1611,202612013943328393.html",
+     "pubDate": "Tue, 01 Dec 2026 01:09:54 +0800",
+     "summary": "Anthropic 股价涨幅扩大至10%，创盘中新高。 （文章来源：哈富快讯）",
      "source": "东方财富股票",
-     "zh": "美国能源信息署：美国8月石油产量修正为增加6000桶/日至1397.1万桶/日"
+     "zh": "Anthropic股价涨幅扩大至10%，创盘中新高"
+    },
+    {
+     "title": "The US financial system needs updating for the AI revolution",
+     "link": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+     "pubDate": "Mon, 30 Nov 2026 17:04:52 GMT",
+     "summary": "It is increasingly clear that we need to devise new checks and balances to provide safety while protecting innovation",
+     "source": "Financial Times",
+     "zh": "The US financial system needs updating for the AI revolution"
+    },
+    {
+     "title": "These were the worst-performing stocks during a November marked by market mood swings",
+     "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 17:00:00 GMT",
+     "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 81% gain.",
+     "source": "MarketWatch",
+     "zh": "These were the worst-performing stocks during a November marked by market mood swings"
     },
     {
      "title": "美股三大指数涨跌不一 存储板块走强",
@@ -2345,12 +2409,36 @@
      "zh": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving"
     },
     {
+     "title": "This is how the AI boom could end badly",
+     "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 16:44:00 GMT",
+     "summary": "As investors become risk averse and seek to recoup losses, higher funding costs affect economic activity, reducing demand and expanding into a credit contraction.",
+     "source": "MarketWatch",
+     "zh": "This is how the AI boom could end badly"
+    },
+    {
+     "title": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 16:30:00 GMT",
+     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+     "source": "MarketWatch",
+     "zh": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?"
+    },
+    {
      "title": "UAE-based fintech Ziina raises $52m",
      "link": "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Mon, 30 Nov 2026 16:03:00 GMT",
      "summary": "UAE-based fintech Ziina has raised $52 million in Series B funding co-led by Altos Ventures and Spice Expeditions.",
      "source": "Finextra",
      "zh": "UAE-based fintech Ziina raises $52m"
+    },
+    {
+     "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+     "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 16:02:00 GMT",
+     "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
+     "source": "MarketWatch",
+     "zh": "Most Americans believe their finances will get better next year. Here’s how to make that happen."
     },
     {
      "title": "US tech stocks rise at end of bruising month",
@@ -2369,14 +2457,6 @@
      "zh": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress"
     },
     {
-     "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
-     "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-     "pubDate": "Mon, 30 Nov 2026 15:32:44 GMT",
-     "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
-     "source": "CNBC",
-     "zh": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post"
-    },
-    {
      "title": "Ghana limits bank withdrawals after 'agent swarm' cyber-attacks on banks",
      "link": "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Mon, 30 Nov 2026 15:29:00 GMT",
@@ -2391,86 +2471,6 @@
      "summary": "CoreWeave正在探索一条绕开垃圾级债务高息压力的融资路径——将芯片资产打包进独立实体，利用Meta合同背书获取投资级评级，从而显著压低借贷成本。 据彭博援引知情人士，摩根士丹利与三菱日联金融集团（MUFG）正在 为CoreWeave牵头安排一笔43亿美元的杠杆贷款 ，用于为其在佐治亚州Dalton的数据中心采购英伟达GPU。 这笔融资的核心设计逻辑在于将GPU资产与CoreWeave母公司资产负债表隔离。 该贷款通过独立实体发行，以CoreWeave部署在Meta合同下的AI芯片作为抵押——Meta的高信用评级为底层现金流提供背书，使这笔结构性债务得以规避垃圾级公司应付的高额融资溢价。 ",
      "source": "华尔街见闻",
      "zh": "CoreWeave启动43亿美元芯片贷款发行，以Meta合同作支撑降低融资成本"
-    },
-    {
-     "title": "极氪放慢改款，新能源车重算“一年一改”的账",
-     "link": "https://wallstreetcn.com/articles/3787015",
-     "pubDate": "Mon, 30 Nov 2026 23:27:05 +0800",
-     "summary": "作者 | 周智宇 极氪接下来的新车迭代速度，将明显放慢。 极氪品牌公关传播总经理沈方俊在广州车展期间的媒体沟通会中透露，下一代7X不会很快推出。“我们确实在主动拉长车型更新换代的周期。” 几年前，新能源车企最怕改得慢。车企抢这几个月，有一笔很实在的账。一个还在犹豫要不要换电车的家庭，如果发现跑长途时吃顿饭的工夫就能把电补上，就有理由把纯电车列入备选。谁先解决这个问题，谁就有机会先拿到订单。 如今，同价位的几款车都能快充，再省几分钟当然有价值，却未必能让买家换个品牌。极氪市场部总监余定向华尔街见闻表示，“当前市场不缺大尺寸、高配置、低价格的车型”。车企每年都能列出一张升级清单，足以改变消费者选择",
-     "source": "华尔街见闻",
-     "zh": "极氪放慢改款，新能源车重算“一年一改”的账"
-    },
-    {
-     "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-     "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-     "pubDate": "Mon, 30 Nov 2026 15:26:52 GMT",
-     "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
-     "source": "CNBC",
-     "zh": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing"
-    },
-    {
-     "title": "豪车换购，轮到传统品牌争回流客了",
-     "link": "https://wallstreetcn.com/articles/3787014",
-     "pubDate": "Mon, 30 Nov 2026 23:26:48 +0800",
-     "summary": "作者 | 周智宇 临近年底，车企又到了盘点销量的时候。广州车展上，林肯中国总裁贾鸣镝被问到的最后一个问题也与销量有关：前三个季度过去，不少车企下调了年初的目标，林肯怎么打算？ 贾鸣镝没报数。他向华尔街见闻数了三件“相对成功”的事。林肯的市场份额稳住了，经销商盈利在传统豪华品牌里排第一，旗下每款车的保值率都排在前三。 贾鸣镝惦记着一批早年买进口林肯的人。谈到接下来的置换政策，他说这些人“基本都到了换车的时段”。对经销商来说，这是最有机会再做一次的生意。只是等到他们再买车，同样的预算，已经有了和当年很不一样的选择。 国金证券据交强险数据统计，今年上半年，国内四十万元以上的乘用车零售同比增长29.2",
-     "source": "华尔街见闻",
-     "zh": "豪车换购，轮到传统品牌争回流客了"
-    },
-    {
-     "title": "四部门联合发布《生物制造产业发展“十五五”规划》",
-     "link": "http://www.eeo.com.cn/2026/1130/1108381.shtml",
-     "pubDate": "Mon, 30 Nov 2026 23:26:12 +0800",
-     "summary": "11月30日，工业和信息化部等四部门对外发布《生物制造产业发展“十五五”规划》。规划提出，到2030年，我国生物制造产值规模力争较“十四五”末翻一番，产业体系完整性、先进性进一步提升，成为重要生产方式；重点生产企业研发投入强度达5%，形成一批在全球率先产业化并实现10亿元产值的创新型产品；培育形成10个年营业收入超500亿元、20个年营业收入超百亿元的特色产业集聚区。",
-     "source": "经济观察网",
-     "zh": "四部门联合发布《生物制造产业发展“十五五”规划》"
-    },
-    {
-     "title": "Anthropic delays next model launch to improve safety",
-     "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
-     "pubDate": "Mon, 30 Nov 2026 15:02:53 GMT",
-     "summary": "Chief executive Dario Amodei says work will be pushed back ‘at least’ six weeks",
-     "source": "Financial Times",
-     "zh": "Anthropic delays next model launch to improve safety"
-    },
-    {
-     "title": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
-     "link": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Mon, 30 Nov 2026 14:38:00 GMT",
-     "summary": "Deutsche Bank has chosen cryptocurrency and blockchain surveillance and analytics specialist Elliptic to support on-chain risk management for its digital asset custody service.",
-     "source": "Finextra",
-     "zh": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls"
-    },
-    {
-     "title": "AI investment startup Supertake raises $20m",
-     "link": "https://www.finextra.com/newsarticle/48832/ai-investment-startup-supertake-raises-20m?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Mon, 30 Nov 2026 14:04:00 GMT",
-     "summary": "Supertake, an investing startup that uses AI to turn users' 'takes' into portfolios, has raised $20 million in a seed funding round.",
-     "source": "Finextra",
-     "zh": "AI investment startup Supertake raises $20m"
-    },
-    {
-     "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
-     "link": "https://wallstreetcn.com/articles/3787008",
-     "pubDate": "Mon, 30 Nov 2026 21:46:36 +0800",
-     "summary": "土耳其正再度陷入外汇危机。央行净外汇资产跌破零，被迫通过技术手段实施变相加息，而此前四个月累计降息400基点的政策操作，如今看来代价高昂。 上周四， 土耳其央行（TCMB）悄然暂停一周期回购拍卖，将银行融资渠道推向利率走廊上限的隔夜窗口，实际融资成本从36%跳升至39%，相当于变相加息300基点。 整个过程没有会议，没有投票，没有声明。 原本押注12月10日央行降息100基点的交易员，已几乎全面撤回相关押注。 高盛土耳其经济学家Clemens Grafe在研究报告中指出，TCMB净外汇资产（扣除掉期后）已于11月25日跌破零，而今年1月29日这一数字还高达821亿美元， 至上周三已变为负7亿美",
-     "source": "华尔街见闻",
-     "zh": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注"
-    },
-    {
-     "title": "Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管",
-     "link": "https://wallstreetcn.com/articles/3787010",
-     "pubDate": "Mon, 30 Nov 2026 21:43:32 +0800",
-     "summary": "在全球人工智能公司竞相推进模型迭代之际，Anthropic正在主动放慢部分前沿AI研发进程，以加强安全和网络防护。 当地时间周一， Anthropic首席执行官达里奥·阿莫代伊（Dario Amodei）在一篇最新文章中披露，公司已经推迟多项重要研发项目。 其中， 下一代AI模型的训练计划至少推迟六周，从原定的11月延后至明年1月；部分前沿模型的发布也将暂缓，直至建立更严格的滥用防护措施。 消息公布后，纳指100指数期货涨幅快速收窄，Anthropic美股盘前涨幅收窄至3.8%。 阿莫代伊同时披露，Anthropic已经发现并修复了超过1.8万个内部安全问题，并计划在新训练完成的前沿模型投入使",
-     "source": "华尔街见闻",
-     "zh": "Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管"
-    },
-    {
-     "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-     "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-     "pubDate": "Mon, 30 Nov 2026 13:39:19 GMT",
-     "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
-     "source": "CNBC",
-     "zh": "Bill Ackman sees a ‘bull run’ to end 2026"
     }
    ]
   },

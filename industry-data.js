@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 09:13:00",
+ "generated_at": "2026/11/30 09:31:49",
  "recent_days": 7,
  "industries": [
   {
@@ -9,14 +9,6 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
-    {
-     "title": "3年20倍，自动驾驶卡车开始收「复利」",
-     "link": "https://www.qbitai.com/2026/11/513789.html",
-     "pubDate": "Mon, 30 Nov 2026 00:41:41 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "3年20倍，自动驾驶卡车开始收「复利」"
-    },
     {
      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
@@ -88,6 +80,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "量子位",
      "zh": "机器人也有“三折叠”了！明年量产进家庭"
+    },
+    {
+     "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+     "link": "https://www.qbitai.com/2026/11/513642.html",
+     "pubDate": "Sun, 29 Nov 2026 04:23:23 +0000",
+     "summary": "让安全训练持续获得新的挑战与反馈",
+     "source": "量子位",
+     "zh": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26"
     },
     {
      "title": "RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数",
@@ -1738,6 +1738,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "墨西哥清关要 RFC 税号，三个人小团队怎么排期才扛得住？",
+     "link": "https://www.baijing.cn/question/639057",
+     "pubDate": "Mon, 30 Nov 2026 01:23:17 +0000",
+     "summary": "我们做汽配类目，墨西哥站刚起量，月出三四十票，团队就三个人：一个运营、一个客服、我自己兼供应链。上周货代通知，墨西哥海关清关必须提供 RFC 税号，进口商还得和税号主体一致，否则卡在曼萨尼约港。我试过找货代代办 RFC，报价和周期都含糊；也问过本地会计，说要先有墨西哥税局认可的地址证明。现在卡在 RFC 注册和进口商备案这条线上，运营还要盯投放，根本排不出人手跑流程。像我们这种小团队，是先停一票等 RFC 下来，还是先走保税仓过渡？判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "墨西哥清关要 RFC 税号，三个人小团队怎么排期才扛得住？"
+    },
+    {
+     "title": "中国客车出海的双雄，利润差距怎么这么大？",
+     "link": "https://www.tmtpost.com/8222045.html",
+     "pubDate": "Mon, 30 Nov 2026 09:22:00 +0800",
+     "summary": "一半以上的利润差距，是在国内市场拉开的。",
+     "source": "钛媒体",
+     "zh": "中国客车出海的双雄，利润差距怎么这么大？"
+    },
+    {
+     "title": "良品铺子解冻清零 3.65亿债待解",
+     "link": "https://www.huxiu.com/article/4909395.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 09:15:17 +0800",
+     "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清，原文标题：《良品铺子解冻清零 3.65亿债待解》 这是一次程序性的解冻，不是债务的了结。广州轻工诉讼的财产保全清零后，宁波汉意名下的7,590万股质押仍在，3.65亿元逾期债也没有公告清偿。上市公司这边，2026年前三季度账面扭亏，但第三季度单季扣非转负，门店缩到1,910家。真正的考验在质押、分红和门店现金流。 良品铺子控股股东宁波汉意所持的最后209.06万股股份，在2026年11月25日解除了司法冻结。 至此，宁波汉意及其一致行动人良品投资累计被冻结的股份数量归零。 同日披露的另一份公告里，良品铺子第三届董事会任期届满。 因为换届工作还在筹备",
+     "source": "虎嗅",
+     "zh": "良品铺子解冻清零 3.65亿债待解"
+    },
+    {
+     "title": "R 星技术总监：《GTA 6》每类载具都重写了模拟系统，开起来更真实",
+     "link": "https://www.ithome.com/1/034/286.htm",
+     "pubDate": "Mon, 30 Nov 2026 01:10:25 GMT",
+     "summary": "IT之家 11 月 30 日消息，11 月 29 日，据外媒 GamesRadar+ 报道，《GTA 6》对真实感的追求有时甚至有些夸张：角色跳舞时会大汗淋漓，主角双手拿满东西时也会表现出符合实际的动作。游戏的载具系统同样经历了全面升级。R 星透露，几乎所有载具模拟系统都是 从零开始重新打造的 。 《GTA 5》本身就有着出色的表现。2013 年游戏发售时，其驾驶体验已经胜过不少赛车游戏，射击手感也超过了部分同期第三人称射击游戏，而游戏中随时可能发生的混乱场面，更是其他作品难以企及的。《GTA 6》也延续了这一特点。 R 星技术总监本 · 莱昂斯透露：“在《GTA 6》中，我们针对每一种载具类",
+     "source": "IT之家",
+     "zh": "R 星技术总监：《GTA 6》每类载具都重写了模拟系统，开起来更真实"
+    },
+    {
+     "title": "白玫：人工智能如何改变信用识别与信贷配置？",
+     "link": "https://www.huxiu.com/article/4909394.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 09:10:16 +0800",
+     "summary": "本文来自微信公众号： 北大汇丰PFR ，作者：白玫 信贷决策始终面临一个基本难题，即银行如何在信息不完全的情况下判断企业的偿债能力和信用风险。传统授信主要依赖财务报表、征信记录、抵押担保和客户经理调查，对经营历史较短、抵押物不足的企业，风险识别往往受到信息约束。人工智能将交易、现金流和经营状态等动态信息纳入信用识别，提高了银行识别企业风险的及时性和精细程度。 中国社会科学院工业经济研究所研究员白玫在《北大金融评论》发文指出，人工智能信贷治理需要兼顾风险识别质量、授信责任和金融稳定。金融机构应利用数据和算法降低信息不对称，同时保留专业判断并承担最终授信责任；监管需要关注风险评估方法趋同和授信行为",
+     "source": "虎嗅",
+     "zh": "白玫：人工智能如何改变信用识别与信贷配置？"
+    },
+    {
+     "title": "星巴克消费落座一个月，酒店的空间生意浮出水面",
+     "link": "https://www.tmtpost.com/8222026.html",
+     "pubDate": "Mon, 30 Nov 2026 09:08:00 +0800",
+     "summary": "第三空间的接力棒，交到酒店手里了。",
+     "source": "钛媒体",
+     "zh": "星巴克消费落座一个月，酒店的空间生意浮出水面"
+    },
+    {
+     "title": "那个把张裕葡萄酒带出困境的人，走了",
+     "link": "https://www.tmtpost.com/8221995.html",
+     "pubDate": "Mon, 30 Nov 2026 09:01:00 +0800",
+     "summary": "他在张裕留下的改革经历、经营实践和企业发展成果，已成为这家百年企业历史的一部分。",
+     "source": "钛媒体",
+     "zh": "那个把张裕葡萄酒带出困境的人，走了"
+    },
+    {
      "title": "我为什么不看好东南亚市场（对新进入的中小企业）",
      "link": "https://www.huxiu.com/article/4909380.html?f=rss",
      "pubDate": "Mon, 30 Nov 2026 09:01:00 +0800",
@@ -1776,6 +1832,22 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 30 日消息，小米创办人、董事长兼 CEO 雷军刚刚分享数据，称小米持续加大研发投入：今年第三季度研发投入 92 亿元； 前 9 个月累计已达 274 亿元，同比增加 17% 。 据IT之家此前报道，今年 9 月，新华社报道了小米玄戒三芯、小米澎程系列新车的发布，称底层技术自研打开科技创新空间。小米创办人、董事长兼 CEO 雷军随后发文回应： 感谢认可！技术为本，这是小米永不更改的铁律。在硬核科技上，我们会持续加大研发投入。 未来 5 年，我们计划投入 2000 亿元研发费用 。 此外，在 8 月 24 日的小米玄戒芯片技术沟通会后，雷军透露，SoC 和基带双线突破的背后，",
      "source": "IT之家",
      "zh": "雷军：小米今年第三季度研发投入 92 亿元；前 9 个月累计已达 274 亿元"
+    },
+    {
+     "title": "一件软壳衣，被不搞户外的普通人买爆了",
+     "link": "https://www.tmtpost.com/8221974.html",
+     "pubDate": "Mon, 30 Nov 2026 08:57:38 +0800",
+     "summary": "到底是谁在穿软壳衣？",
+     "source": "钛媒体",
+     "zh": "一件软壳衣，被不搞户外的普通人买爆了"
+    },
+    {
+     "title": "行业在喊数据不够，但 80% 的数据可能死于“只奖励走通”",
+     "link": "https://www.tmtpost.com/8221834.html",
+     "pubDate": "Mon, 30 Nov 2026 08:57:24 +0800",
+     "summary": "具身智能的瓶颈不是数据太少，而是训练目标只奖励任务走通、不奖励提炼物理规律，导致模型记场景、泛化差；不改目标函数和数据飞轮，只会把项目制外包再烧一遍。",
+     "source": "钛媒体",
+     "zh": "行业在喊数据不够，但 80% 的数据可能死于“只奖励走通”"
     },
     {
      "title": "ICE为什么会拘捕普林斯顿博士生谢翌",
@@ -1818,44 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "Token经济时代，中国云厂商开始分道扬镳"
     },
     {
-     "title": "董明珠骂员工：为什么总有人替情绪不稳定的老板开脱？",
-     "link": "https://www.huxiu.com/article/4909387.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 08:48:15 +0800",
-     "summary": "本文来自微信公众号： 有意思教练 ，作者：高琳 这两天，董明珠又因为当众训斥员工上了热搜。 她带着长城汽车董事长魏建军参观格力，体验自助咖啡亭。结果员工提前准备好了咖啡，董明珠气得爆粗口。 后来在车上，她让后面的员工拿手机，结果动作慢了点，又被大声催促。 可怜的老魏，平时气场强大，在董明珠面前也只能尴尬地搓手，挠头，战略性喝水...... 我猜魏总一定很迷茫，参观胖东来，领导骂人要罚款； 参观格力，领导该骂就骂。我到底该学习谁呢? 评论区果然也分成了两派。 有人说：“指令本来就不清楚，员工做也不对，不做也不对。” 也有人替董明珠说话： “她就是直率，没有恶意。” “她那个年代的老板都这样，把员",
-     "source": "虎嗅",
-     "zh": "董明珠骂员工：为什么总有人替情绪不稳定的老板开脱？"
-    },
-    {
      "title": "马尔芙大小姐下架，华纳又一次向哈迷出手了",
      "link": "https://www.tmtpost.com/8222011.html",
      "pubDate": "Mon, 30 Nov 2026 08:46:16 +0800",
      "summary": "昔日的盗猎者，也有了地主的烦恼。",
      "source": "钛媒体",
      "zh": "马尔芙大小姐下架，华纳又一次向哈迷出手了"
-    },
-    {
-     "title": "理性时代的尽头",
-     "link": "https://www.huxiu.com/article/4909373.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 08:45:07 +0800",
-     "summary": "本文来自微信公众号： 青野有枯荣 ，作者：青野Tsingyeh，题图来自：视觉中国 我相信，对于热爱研究和理解世界的人，&ldquo;理性&rdquo;是一种通用行动准则。 我们不必深究理性是什么，在哲学上，这是个充满争议的话题；但对于现代人来说，它是一种遗产、常识、美德。在政治上，我们叫它赛先生；在经济上，我们叫它利益最大化假设；在街头巷尾的辩论中，我们至少会叫它&ldquo;理中客&rdquo;&hellip;&hellip;总之，它是我们认为注意力和思维摆放的更优方式，也是宏大文明进步的象征。我们因而认为：借由理性，我们更接近人类历史堆叠的前沿认知，更接近世界的真相。并且能做出更好的决策",
-     "source": "虎嗅",
-     "zh": "理性时代的尽头"
-    },
-    {
-     "title": "菲尔兹奖得主James Maynard：AI攻克黎曼猜想之后，人类最稀缺的能力变成了什么？",
-     "link": "https://www.tmtpost.com/8221989.html",
-     "pubDate": "Mon, 30 Nov 2026 08:37:19 +0800",
-     "summary": "AI创造知识的速度，正在逼近甚至超越人类理解知识的速度。",
-     "source": "钛媒体",
-     "zh": "菲尔兹奖得主James Maynard：AI攻克黎曼猜想之后，人类最稀缺的能力变成了什么？"
-    },
-    {
-     "title": "Edge AI Daily 早报（11月30日）",
-     "link": "https://www.tmtpost.com/8222068.html",
-     "pubDate": "Mon, 30 Nov 2026 08:30:52 +0800",
-     "summary": "OpenAI与Anthropic在代数复杂性等理论获进展，P≠NP证明或不再遥远；谷歌比利时数据中心因规划许可暂停，AI基建约束扩至土地、能源、水资源；SpaceX算力租赁面临谷歌增租与Anthropic续约不定，竞争转向客户锁定与集群利用率；Claude可推断匿名审稿人身份，Anthropic否认模型蓄意破坏研究；SK海力士HBM存储红利推高奖金。",
-     "source": "钛媒体",
-     "zh": "Edge AI Daily 早报（11月30日）"
     },
     {
      "title": "《碧蓝幻想 Relink》等 6 款作品在列，索尼公布 12 月 PS Plus 下架游戏名单",
@@ -1872,22 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 11 月 30 日消息，韩国外设品牌 Pulsar（派世）即将于今日 09:00 发售鼠标新品 X2 CrazyLight 2。该型号 拥有低矮而宽大的对称式外壳 ， 适配抓握与指握姿势 。 X2 CrazyLight 2 鼠标 包含 2 种尺寸版本 ： Mini 款三维 115.6 × 61 × 36.6 (mm)，起始质量 38±2g； Medium 款三维 120.4 × 63 × 38 (mm)，起始质量 41±2g。 其 采用 XS-2 光学传感器 ，支持 42K cpi / DPI 分辨率；具备 8KHz 轮询率，提供 20K fps 帧率的 Turbo 模式；配备点击寿",
      "source": "IT之家",
      "zh": "Pulsar X2 CrazyLight 2 鼠标国行上市：标准版 849 元，另有 PRX 联名版"
-    },
-    {
-     "title": "存储芯片2026：暴利时代下的博弈、重构与反噬",
-     "link": "https://www.tmtpost.com/8221807.html",
-     "pubDate": "Mon, 30 Nov 2026 08:26:08 +0800",
-     "summary": "2026，最好和最坏同时围绕存储芯片发生。对一些人来说，这是历史上从未有过的最好的时代：存储产品价格一年翻数倍，利润连续创纪录，客户带着现金上门排队签长约；对另一些人来说，这是最坏的时代：下游智能终端出货量创下有记录以来的最大跌幅，杠杆资金被腰斩再腰斩，市场一边看着报表上创纪录的利润，一边眼看股价跌去七成。这一年，存储产业二十年来的\"甲乙方\"秩序就此被彻底改写，繁荣与危机同时降临........",
-     "source": "钛媒体",
-     "zh": "存储芯片2026：暴利时代下的博弈、重构与反噬"
-    },
-    {
-     "title": "非官方《GTA 6》PC 移植项目 ScarlettPort 更新：RTX3060 帧率最高提升 71%，新增 FSR3",
-     "link": "https://www.ithome.com/1/034/279.htm",
-     "pubDate": "Mon, 30 Nov 2026 00:21:41 GMT",
-     "summary": "IT之家 11 月 30 日消息，《GTA 6》主机版发售还不到两周，把它搬上 PC 的非官方努力正在加快节奏。ScarlettPort 已经从英伟达的 GeForce RTX 3060 上压榨出了可观的额外性能，如今又加上了实验性的 AMD FSR 3 帧生成。 IT之家注意到，在 11 月 27 日记录于 GitHub 的三组对比测试中，帧率分别从 7.9 FPS 升到 13.5 FPS，从 7.4 FPS 升到 12.2 FPS，从 8.1 FPS 升到 13.6 FPS。 约 65% 到 71% 的提升，来自在关闭光追结构构建器时消除了用于为光线追踪准备几何体的不必要的 GPU 计算。",
-     "source": "IT之家",
-     "zh": "非官方《GTA 6》PC 移植项目 ScarlettPort 更新：RTX3060 帧率最高提升 71%，新增 FSR3"
     },
     {
      "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
@@ -1909,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "The US Lock of the Web: Let's Talk about Let's Encrypt",
      "link": "https://ache.one/notes/the-us-lock-of-the-web",
      "pubDate": "Sun, 29 Nov 2026 23:54:57 +0000",
-     "summary": "Article URL: https://ache.one/notes/the-us-lock-of-the-web Comments URL: https://news.ycombinator.com/item?id=50693812 Points: 24 # Comments: 5",
+     "summary": "Article URL: https://ache.one/notes/the-us-lock-of-the-web Comments URL: https://news.ycombinator.com/item?id=50693812 Points: 33 # Comments: 15",
      "source": "Hacker News",
      "zh": "The US Lock of the Web: Let's Talk about Let's Encrypt"
     },
@@ -1917,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Claude and I found a dwarf planet candidate",
      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
      "pubDate": "Sun, 29 Nov 2026 23:39:37 +0000",
-     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 66 # Comments: 40",
+     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 83 # Comments: 43",
      "source": "Hacker News",
      "zh": "Claude and I found a dwarf planet candidate"
     },
@@ -1925,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Porting Old Llamasoft Games to iOS",
      "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
      "pubDate": "Sun, 29 Nov 2026 23:37:49 +0000",
-     "summary": "Article URL: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/ Comments URL: https://news.ycombinator.com/item?id=50693631 Points: 12 # Comments: 1",
+     "summary": "Article URL: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/ Comments URL: https://news.ycombinator.com/item?id=50693631 Points: 14 # Comments: 1",
      "source": "Hacker News",
      "zh": "Porting Old Llamasoft Games to iOS"
     },
@@ -1933,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Cyanobacterium can adapt to simulated Martian conditions",
      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
      "pubDate": "Sun, 29 Nov 2026 23:36:54 +0000",
-     "summary": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ Comments URL: https://news.ycombinator.com/item?id=50693623 Points: 33 # Comments: 3",
+     "summary": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ Comments URL: https://news.ycombinator.com/item?id=50693623 Points: 35 # Comments: 3",
      "source": "Hacker News",
      "zh": "Cyanobacterium can adapt to simulated Martian conditions"
     },
@@ -1949,33 +1973,9 @@ window.INDUSTRY_DATA = {
      "title": "Increased Capacity Amplifies Direction",
      "link": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
      "pubDate": "Sun, 29 Nov 2026 23:32:07 +0000",
-     "summary": "Article URL: https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html Comments URL: https://news.ycombinator.com/item?id=50693574 Points: 14 # Comments: 7",
+     "summary": "Article URL: https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html Comments URL: https://news.ycombinator.com/item?id=50693574 Points: 15 # Comments: 7",
      "source": "Hacker News",
      "zh": "Increased Capacity Amplifies Direction"
-    },
-    {
-     "title": "【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速",
-     "link": "https://www.tmtpost.com/8221967.html",
-     "pubDate": "Mon, 30 Nov 2026 07:20:00 +0800",
-     "summary": "娃哈哈下沙基地多条生产线暂停；OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作；国常会定调后，资本市场持续回暖有望获支撑；中国加快构建汽车行业智能制造标准体系；央行：研究建立在特定情景下向非银机构提供流动性的机制性安排，发挥好两项支持资本市场的货币政策工具作用；今年以来沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元；港股IPO全年募资料超4300亿港元，“A+H”与科技企业成主力；恒大汽车：联交所上市委员会已决定取消本公司的上市地位；崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
-     "source": "钛媒体",
-     "zh": "【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速"
-    },
-    {
-     "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&apos;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
-     "link": "https://www.techmeme.com/261129/p15#a261129p15",
-     "pubDate": "Sun, 29 Nov 2026 17:25:00 -0500",
-     "summary": "Greg Otto / CyberScoop : 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news &nbsp; &mdash;&nbsp; Cryptography Incident Review Group's launch follows online speculation about possible AI advances ",
-     "source": "Techmeme",
-     "zh": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&apos;s Steve Weis was among the first to share the news (Greg Otto/CyberScoop)"
-    },
-    {
-     "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $100",
-     "link": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/",
-     "pubDate": "Sun, 29 Nov 2026 21:44:34 +0000",
-     "summary": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini.",
-     "source": "WIRED",
-     "zh": "Last Call for Black Friday iPad Deals (2026): Save Up to $100"
     }
    ]
   },
@@ -2234,44 +2234,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "三星电子剧透首款人形机器人 手部复用折叠屏技术 计划2027年1月亮相",
-     "link": "http://finance.eastmoney.com/news/1351,202611303942605611.html",
-     "pubDate": "Mon, 30 Nov 2026 09:02:41 +0800",
-     "summary": "当地时间11月29日，据路透社报道，知情人士透露，三星 电子 已向公司董事会展示首款人形 机器人 原型，并 计划于 明年1月 在美国拉斯维加斯举行的 消费电子 展上首次公开该 机器人 。 据韩联社报道，11月26日，三星 电子 在首尔的 机器人 研发中心举行演示活动，主要展示 机器人 的全身运动控制及手部操作能力。 据韩国《朝鲜日报》报道，三星 电子 将生产折叠屏手机铰链时积累的精密加工和组装技术，应用于 机器人 手部研发 ，目标是使 机器人 能够完成智能手机零部件的装配工作。目前，三星电子正通过模仿学习和虚拟环境训练提升机器人的操作能力。 不过，手部操作仍是 人形机器人 应用于工业生产面临的",
+     "title": "恒指开盘涨0.5%，恒科指涨1.14%",
+     "link": "http://hk.eastmoney.com/news/1797,202611303942611951.html",
+     "pubDate": "Mon, 30 Nov 2026 09:20:22 +0800",
+     "summary": "恒指开盘涨0.5%，恒科指涨1.14%。科指成分股中， 天数智芯 涨4.58%， MINIMAX-W 涨4.45%， 联想集团 涨3.83%， 智谱 涨3.4%， 美团-W 涨2.43%。 （文章来源：哈富快讯）",
      "source": "东方财富股票",
-     "zh": "三星电子剧透首款人形机器人 手部复用折叠屏技术 计划2027年1月亮相"
+     "zh": "恒指开盘涨0.5%，恒科指涨1.14%"
+    },
+    {
+     "title": "韩国交易所称申报系统遭黑客攻击",
+     "link": "http://stock.eastmoney.com/news/1439,202611303942612114.html",
+     "pubDate": "Mon, 30 Nov 2026 09:20:18 +0800",
+     "summary": "韩国交易所称申报系统遭黑客攻击，导致138人数据泄露。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "韩国交易所称申报系统遭黑客攻击"
+    },
+    {
+     "title": "汇绿生态：光通信是公司重点投入的战略方向",
+     "link": "http://finance.eastmoney.com/news/1349,202611303942611270.html",
+     "pubDate": "Mon, 30 Nov 2026 09:19:54 +0800",
+     "summary": "有投资者在互动平台向 汇绿生态 （001267.SZ） 提问，公司通过并购钧恒科技转型到了光 电子 器件领域，虽然400G、800G光模块产品已批量出货，但产能及体量仍然偏小，在行业里头属第三梯队。请问：在光 通信 赛道方面，公司有没有争创晋升第一梯队的打算或规划？有没有考虑继续外延并购一两个有潜力的光 电子 器件公司？ 11月30日，公司回答表示，尊敬的投资者您好，光 通信 是公司重点投入的战略方向，公司将通过研发投入与产能建设提升产品竞争力和交付能力。公司相关事项如达到披露标准将及时履行信息披露义务，相关事宜请以定期报告及临时公告为准。 （文章来源：财闻）",
+     "source": "东方财富股票",
+     "zh": "汇绿生态：光通信是公司重点投入的战略方向"
+    },
+    {
+     "title": "【调研快报】开勒股份接待国联民生证券股份有限公司等4家机构调研",
+     "link": "http://stock.eastmoney.com/news/11064,202611303942610617.html",
+     "pubDate": "Mon, 30 Nov 2026 09:19:17 +0800",
+     "summary": "开勒股份 11月30日公告称， 11月27日 接待 国联民生 证券股份有限公司 等4家机构 调研。 接待人员包括 开勒股份 董事会秘书 魏翼丰。 公司就以下问题进行了回复： 一、公司收购福建威泰思光电有限公司已经正式落地,请就威泰思光电的业务前景作简要介绍。 福建威泰思光电有限公司专注于精密光学元器件的研发、生产与销售,为客户提供高精度光学 元件 、高精度光学镜头、高功率激光 元件 的\"研发-设计-制造-检测\"一站式解决方案,产品广泛应用于光 通信 、 半导体 、 机器视觉 、工业激光、生... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 ",
+     "source": "东方财富股票",
+     "zh": "【调研快报】开勒股份接待国联民生证券股份有限公司等4家机构调研"
+    },
+    {
+     "title": "华侨银行：除非就业数据降温，否则美元料将获得支撑",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942612261.html",
+     "pubDate": "Mon, 30 Nov 2026 09:17:30 +0800",
+     "summary": "华侨 银行 外汇策略师Sim Moh Siong在一份报告中表示，美国招聘活动温和放缓不太可能促使美联储放弃进一步收紧货币政策的立场。Sim表示，周五公布的美国11月就业报告若显示非农就业人数增幅强于预期，将增加美联储采取更激进紧缩措施的风险，并为美元提供支撑。失业率下降或工资增长加快也会加剧这一风险。金融环境若持续收紧，最终可能降低美联储进一步加息的必要性，但目前尚未出现这种情况。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "华侨银行：除非就业数据降温，否则美元料将获得支撑"
+    },
+    {
+     "title": "日本央行行长植田和男：近期，企业对企业交易中的价格上行压力已明显向消费者价格传导",
+     "link": "http://finance.eastmoney.com/news/1351,202611303942610545.html",
+     "pubDate": "Mon, 30 Nov 2026 09:15:29 +0800",
+     "summary": "日本央行行长植田和男：近期，企业对企业交易中的价格上行压力已明显向消费者价格传导。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "日本央行行长植田和男：近期，企业对企业交易中的价格上行压力已明显向消费者价格传导"
+    },
+    {
+     "title": "11月不再淡！秋假打开文旅消费“新窗口”",
+     "link": "http://www.eeo.com.cn/2026/1130/1107789.shtml",
+     "pubDate": "Mon, 30 Nov 2026 09:13:19 +0800",
+     "summary": "16省百余城联动，机票酒店景区研学全面升温 11月25日清晨，广州南站，广州实验中学约300名师生登上开往四川的高铁，开启为期4天的“寻脉天府”研学之旅。最近，佛山站候车大厅里，放秋假的学生和家长挤满通道…… 随着本周最后一波城市秋假结束，全国首次大范围的“秋假实验”落下帷幕。16省百余城市放秋假，搅动了原本平淡的11月文旅市场，也在悄悄改变各地文旅消费格局。 12岁以下旅客 机票预订量增...",
+     "source": "经济观察网",
+     "zh": "11月不再淡！秋假打开文旅消费“新窗口”"
     },
     {
      "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
      "link": "http://finance.eastmoney.com/news/1345,202611303942605257.html",
      "pubDate": "Mon, 30 Nov 2026 09:01:01 +0800",
      "summary": "中共中央对外联络部发言人宣布：应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。 （文章来源：新华社）",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "朝鲜劳动党总书记、国务委员长金正恩将访华"
-    },
-    {
-     "title": "富时中国A50指数期货开盘涨0.34%",
-     "link": "http://stock.eastmoney.com/news/11440,202611303942605337.html",
-     "pubDate": "Mon, 30 Nov 2026 09:00:34 +0800",
-     "summary": "富时中国A50指数 期货 在上一交易日夜盘收跌0.09%的基础上高开，现涨0.34%。",
-     "source": "东方财富股票",
-     "zh": "富时中国A50指数期货开盘涨0.34%"
-    },
-    {
-     "title": "融资余额增加86.73亿，杠杆资金最新动态曝光",
-     "link": "http://stock.eastmoney.com/news/11754,202611303942605058.html",
-     "pubDate": "Mon, 30 Nov 2026 09:00:24 +0800",
-     "summary": "11月27日A股三大指数 集体收涨， 杠杆资金 呈净买入之势，当天融资余额2.11万亿，较上一交易日增加86.73亿。 新易盛 为当日融资净买入最多个股，为4.87亿， 生益科技 融资净买入3.72亿， 胜宏科技 3.11亿。 中际旭创 为当日融资净卖出最多个股，为4.14亿， 药明康德 融资净卖出1.92亿， 工业富联 1.72亿。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内",
-     "source": "东方财富股票",
-     "zh": "融资余额增加86.73亿，杠杆资金最新动态曝光"
-    },
-    {
-     "title": "安领科生物完成超7000万美元B轮融资",
-     "link": "http://finance.eastmoney.com/news/1416,202611303942605479.html",
-     "pubDate": "Mon, 30 Nov 2026 08:59:50 +0800",
-     "summary": "11月30日，上海安领科生物医药有限公司宣布完成超7000万美元B轮融资。本轮融资由国投创合领投，新进投资方包括华盖资本、天津泰达、合肥产投、领航合瑞、闵金投及达风投资，高榕 创投 、美团龙珠、蓝驰 创投 、幂方健康基金及君联资本等现有投资方持续加注。 据公司介绍，本轮募集资金将主要用于：持续推进两项核心产品的临床开发，加快高质量临床数据积累；推动更多差异化项目进入临床阶段；围绕“加速核心管线临床价值验证”与“提升早研平台持续创新能力”两大战略重点，进一步加强管理团队建设，增强公司整体研发能力。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "安领科生物完成超7000万美元B轮融资"
     },
     {
      "title": "美股AI存储板块上周五集体大涨，美光科技涨7.60%丨美股复盘",
@@ -2448,30 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Thames Water creditors propose government oversight in $13B rescue bid"
-    },
-    {
-     "title": "SpaceX denies report linking Starlink to Iranian attacks on U.S. forces",
-     "link": "https://seekingalpha.com/news/4677146-spacex-denies-report-linking-starlink-to-iranian-attacks-on-u-s-forces?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 16:20:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SpaceX denies report linking Starlink to Iranian attacks on U.S. forces"
-    },
-    {
-     "title": "&apos;Hunger Games&apos; feasts at lackluster Thanksgiving box office",
-     "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-     "pubDate": "Sun, 29 Nov 2026 19:55:37 GMT",
-     "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
-     "source": "CNBC",
-     "zh": "&apos;Hunger Games&apos; feasts at lackluster Thanksgiving box office"
-    },
-    {
-     "title": "‘Hunger Games’ leads Thanksgiving box office as holiday ticket sales fall 25%",
-     "link": "https://seekingalpha.com/news/4677145-hunger-games-leads-thanksgiving-box-office-as-holiday-ticket-sales-fall-25-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 29 Nov 2026 14:39:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "‘Hunger Games’ leads Thanksgiving box office as holiday ticket sales fall 25%"
     }
    ]
   },

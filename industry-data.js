@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 05:32:15",
+ "generated_at": "2026/12/1 05:52:16",
  "recent_days": 7,
  "industries": [
   {
@@ -122,14 +122,6 @@ window.INDUSTRY_DATA = {
      "zh": "AutoFA: Towards Targeted AI Improvement"
     },
     {
-     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-     "link": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-     "pubDate": "Mon, 30 Nov 2026 13:31:36 GMT",
-     "summary": "What else reaches back in time besides AI?",
-     "source": "Import AI",
-     "zh": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method"
-    },
-    {
      "title": "Greater Zurich: A frontier lab for physical AI",
      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
      "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
@@ -248,6 +240,14 @@ window.INDUSTRY_DATA = {
      "summary": "无须传统仿真器或真机，练好后直接部署",
      "source": "量子位",
      "zh": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场"
+    },
+    {
+     "title": "科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=3&sn=736dea3b8723e2efcdbf6d87ac3872a3",
+     "pubDate": "Mon, 30 Nov 2026 12:39:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+     "link": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/",
+     "pubDate": "Mon, 30 Nov 2026 21:40:51 +0000",
+     "summary": "Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and id",
+     "source": "Semiconductor Engineering",
+     "zh": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography"
+    },
     {
      "title": "Scaling Physical AI Requires More Memory Bandwidth",
      "link": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
@@ -378,14 +386,6 @@ window.INDUSTRY_DATA = {
      "zh": "Inference-Aware Fine Tuning for LLMs. Innovation in Verification"
     },
     {
-     "title": "Cybersecurity Monday: The COVID Moment Is Here",
-     "link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
-     "pubDate": "Mon, 30 Nov 2026 13:22:31 GMT",
-     "summary": "Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Upgrades, and Implications",
-     "source": "SemiAnalysis",
-     "zh": "Cybersecurity Monday: The COVID Moment Is Here"
-    },
-    {
      "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
      "link": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
      "pubDate": "Mon, 30 Nov 2026 13:05:00 +0000",
@@ -490,12 +490,12 @@ window.INDUSTRY_DATA = {
      "zh": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT"
     },
     {
-     "title": "Strategic Challenges And Options For Nvidia",
-     "link": "https://semiengineering.com/strategic-challenges-and-options-for-nvidia/",
-     "pubDate": "Mon, 30 Nov 2026 08:01:48 +0000",
-     "summary": "Jensen is back. Now what? The post Strategic Challenges And Options For Nvidia appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Strategic Challenges And Options For Nvidia"
+     "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
+     "pubDate": "Sun, 29 Nov 2026 18:00:57 +0000",
+     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) with next-generation processors and artificial intelligence accelerators. U.S. patent application US 2026/03",
+     "source": "SemiWiki",
+     "zh": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration"
     }
    ]
   },
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+     "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+     "pubDate": "Mon, 30 Nov 2026 21:27:48 +0000",
+     "summary": "The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits. The post MassRobotics, AWS, NVIDIA seeking physical AI startups appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "MassRobotics, AWS, NVIDIA seeking physical AI startups"
+    },
     {
      "title": "China imposes export controls on robotics",
      "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
@@ -610,14 +618,6 @@ window.INDUSTRY_DATA = {
      "zh": "How Vention is cutting factory programming from weeks to minutes"
     },
     {
-     "title": "FCC should focus on robot security, not country of origin",
-     "link": "https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin/",
-     "pubDate": "Wed, 25 Nov 2026 17:00:07 +0000",
-     "summary": "Where a robot was assembled tells you little about who controls it once it's deployed, writes Brain Corp CEO David Pinn. The post FCC should focus on robot security, not country of origin appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "FCC should focus on robot security, not country of origin"
-    },
-    {
      "title": "Space robotics: notes from an IROS 2026 plenary session",
      "link": "https://robohub.org/space-robotics-notes-from-an-iros-2026-plenary-session/",
      "pubDate": "Wed, 25 Nov 2026 16:36:36 +0000",
@@ -632,14 +632,6 @@ window.INDUSTRY_DATA = {
      "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado and a nighttime strike on a ",
      "source": "IEEE Spectrum 机器人",
      "zh": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage"
-    },
-    {
-     "title": "Robotics Summit 2027 opens call for speakers",
-     "link": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
-     "pubDate": "Tue, 24 Nov 2026 18:03:37 +0000",
-     "summary": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more. The post Robotics Summit 2027 opens call for speakers appeared first on The Robot Report .",
-     "source": "Robotics Business Review",
-     "zh": "Robotics Summit 2027 opens call for speakers"
     }
    ]
   },
@@ -649,6 +641,14 @@ window.INDUSTRY_DATA = {
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "BYD's Price War Has Arrived In Europe",
+     "link": "https://insideevs.com/news/817276/byd-price-war-europe-50/",
+     "pubDate": "Mon, 30 Nov 2026 21:34:07 +0000",
+     "summary": "BYD turned November into a giant Black Friday sale, discounting cars sold in Europe by up to 50%.",
+     "source": "InsideEVs",
+     "zh": "BYD's Price War Has Arrived In Europe"
+    },
     {
      "title": "Kia is overhauling the EV5 with a new style and high-tech interior [Video]",
      "link": "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/",
@@ -800,14 +800,6 @@ window.INDUSTRY_DATA = {
      "summary": "One Canadian legislator says that Tesla accounts for 90% of the country's Chinese EV imports since the quota launched earlier this year",
      "source": "InsideEVs",
      "zh": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota"
-    },
-    {
-     "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
-     "link": "https://insideevs.com/news/816662/ford-fathom-lfp-prismatic-battery/",
-     "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
-     "summary": "The battery chemistry helps keep costs low. The prismatic cell takes the advantages far beyond that.",
-     "source": "InsideEVs",
-     "zh": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible"
     },
     {
      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
@@ -1298,6 +1290,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals",
+     "link": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
+     "pubDate": "Mon, 30 Nov 2026 21:30:00 +0000",
+     "summary": "Cyber Monday binocular deals are now as low as under $30 on the models we've tested and rate highly.",
+     "source": "Space.com",
+     "zh": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals"
+    },
+    {
+     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
+     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
+    },
+    {
      "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
      "link": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday",
      "pubDate": "Mon, 30 Nov 2026 20:21:57 +0000",
@@ -1338,14 +1346,6 @@ window.INDUSTRY_DATA = {
      "zh": "'Ace Combat 8' offers a grim warning about space warfare and surrendering our future to corporations"
     },
     {
-     "title": "Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday",
-     "link": "https://www.space.com/stargazing/skywatching-kit/our-best-smart-telescope-for-versatility-is-great-for-beginners-now-at-its-lowest-price-since-2024-on-cyber-monday",
-     "pubDate": "Mon, 30 Nov 2026 18:30:00 +0000",
-     "summary": "Our best smart telescope for versatility is great for beginners thanks to sharp autofocus, automatic tracking and easy astrophotography of a wide range of night sky objects. It's now discounted for Cyber Monday.",
-     "source": "Space.com",
-     "zh": "Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday"
-    },
-    {
      "title": "Hubble Studies Galaxy Similar to Milky Way",
      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
      "pubDate": "Mon, 30 Nov 2026 16:16:57 +0000",
@@ -1368,6 +1368,14 @@ window.INDUSTRY_DATA = {
      "summary": "ORBITInsure and sovereign AI platform Sector88 are building a black box for space insurance—an independent record of when a satellite or ground station goes down and when it comes back. The post Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance appeared first on Payloa",
      "source": "Payload",
      "zh": "Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance"
+    },
+    {
+     "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
+     "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+     "pubDate": "Mon, 30 Nov 2026 13:04:28 +0000",
+     "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy"
     },
     {
      "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
@@ -1410,6 +1418,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
     },
     {
+     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
+     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
+     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
+    },
+    {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
      "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
@@ -1450,12 +1466,28 @@ window.INDUSTRY_DATA = {
      "zh": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates"
     },
     {
+     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
+     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
+    },
+    {
      "title": "Q&A With Aerospacelab CEO Benoît Deper",
      "link": "https://payloadspace.com/qa-with-aerospacelab-ceo-benoit-deper/",
      "pubDate": "Fri, 27 Nov 2026 07:30:00 +0000",
      "summary": "Payload spoke with Aerospacelab CEO Benoît Deper about what its new factory means for Aerospacelab, and Europe’s space sector as a whole. The post Q&A With Aerospacelab CEO Benoît Deper appeared first on Payload .",
      "source": "Payload",
      "zh": "Q&A With Aerospacelab CEO Benoît Deper"
+    },
+    {
+     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
+     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
+     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
+     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
     },
     {
      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
@@ -1490,36 +1522,12 @@ window.INDUSTRY_DATA = {
      "zh": "Cerberus to Acquire Airbus US Space & Defense"
     },
     {
-     "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
-     "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
-     "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
-     "summary": "Bremen, 18 November 2026 – Simera Sense, Spacemanic, Zaitra and World from Space have signed a Memorandum of Understanding in Bremen to cooperate on a complete mission solution built around […] The post Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Missi",
-     "source": "SpaceNews",
-     "zh": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution"
-    },
-    {
-     "title": "Quantum Space Goes Public as SPACs Return",
-     "link": "https://payloadspace.com/quantum-space-goes-public-as-spacs-return/",
-     "pubDate": "Tue, 24 Nov 2026 13:55:00 +0000",
-     "summary": "Quantum Space is the latest space company to go public this year, closing its merger with SPAC Inflection Point on Monday. The post Quantum Space Goes Public as SPACs Return appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Quantum Space Goes Public as SPACs Return"
-    },
-    {
-     "title": "SpaceX launches classified payload for the U.S. Space Force",
-     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
-     "pubDate": "Mon, 23 Nov 2026 22:21:32 +0000",
-     "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches classified payload for the U.S. Space Force"
-    },
-    {
-     "title": "Arianespace launches 36 Amazon Leo sats amid rocket crunch",
-     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
-     "pubDate": "Mon, 23 Nov 2026 22:14:49 +0000",
-     "summary": "The Leo Europe 4 mission is the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana happened at 8:14 a.m. Kourou Time (6:14 a.m. EST / 1114 UTC) at the end of the launch window.",
-     "source": "Spaceflight Now",
-     "zh": "Arianespace launches 36 Amazon Leo sats amid rocket crunch"
+     "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
+     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
+     "pubDate": "Wed, 25 Nov 2026 01:06:02 +0000",
+     "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions"
     }
    ]
   },
@@ -1730,12 +1738,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Best Amazon Device Cyber Monday Deals I’ve Found (2026): Kindles, Echo Speakers",
+     "link": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
+     "pubDate": "Mon, 30 Nov 2026 21:38:56 +0000",
+     "summary": "From a brand-new metallic Kindle to Alexa-powered smart speakers, these are the Amazon device Cyber Monday sales you won’t want to miss.",
+     "source": "WIRED",
+     "zh": "Best Amazon Device Cyber Monday Deals I’ve Found (2026): Kindles, Echo Speakers"
+    },
+    {
      "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
      "link": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
      "pubDate": "Mon, 30 Nov 2026 21:27:32 +0000",
      "summary": "I know you said you were done shopping, but hear me out.",
      "source": "WIRED",
      "zh": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)"
+    },
+    {
+     "title": "Apple launches its first (RED) products in three years",
+     "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+     "pubDate": "Mon, 30 Nov 2026 21:27:12 +0000",
+     "summary": "(RED) Apple products return for World AIDS day.",
+     "source": "Ars Technica",
+     "zh": "Apple launches its first (RED) products in three years"
     },
     {
      "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
@@ -1789,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Behringer shuts down its German development center after 37 Years",
      "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
      "pubDate": "Mon, 30 Nov 2026 20:35:08 +0000",
-     "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 40 # Comments: 10",
+     "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 109 # Comments: 40",
      "source": "Hacker News",
      "zh": "Behringer shuts down its German development center after 37 Years"
     },
@@ -1829,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "CrowdGPT – A Collaboratively Trained AI",
      "link": "https://www.crowdgpt.net/",
      "pubDate": "Mon, 30 Nov 2026 19:48:01 +0000",
-     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 46 # Comments: 20",
+     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 88 # Comments: 37",
      "source": "Hacker News",
      "zh": "CrowdGPT – A Collaboratively Trained AI"
     },
@@ -1853,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "link": "https://scottaaronson.blog/?p=10405",
      "pubDate": "Mon, 30 Nov 2026 19:38:04 +0000",
-     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 52 # Comments: 8",
+     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 68 # Comments: 12",
      "source": "Hacker News",
      "zh": "Quantum Quasi-polynomial algorithms for lattice problems"
     },
@@ -1869,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
      "link": "https://devicedaw.github.io/",
      "pubDate": "Mon, 30 Nov 2026 19:18:14 +0000",
-     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 25 # Comments: 4",
+     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 34 # Comments: 7",
      "source": "Hacker News",
      "zh": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
     },
@@ -1877,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
      "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
      "pubDate": "Mon, 30 Nov 2026 19:15:22 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 188 # Comments: 59",
+     "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 228 # Comments: 72",
      "source": "Hacker News",
      "zh": "Philip Emanuel Weidmann, developer of Heretic, found dead"
     },
@@ -1901,17 +1925,9 @@ window.INDUSTRY_DATA = {
      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
      "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
      "pubDate": "Mon, 30 Nov 2026 18:56:37 +0000",
-     "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 74 # Comments: 33",
+     "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 86 # Comments: 44",
      "source": "Hacker News",
      "zh": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"
-    },
-    {
-     "title": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-     "link": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
-     "pubDate": "Mon, 30 Nov 2026 18:56:34 +0000",
-     "summary": "Bag some gifts for your kids or unleash your inner child with the best Cyber Monday toy deals on Lego, STEM toys, and board games.",
-     "source": "WIRED",
-     "zh": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys"
     },
     {
      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
@@ -1936,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 太空可达 ，作者：SpaceCodex 美东时间11月22日，英伟达董事会一致表决恢复黄仁勋的总裁、CEO和董事职务，即刻生效。23日，公司对外公告称，董事会“听取了美国政府高层的意见，并据此确信，黄仁勋复职不构成国家安全风险”。同一天，特朗普对CNBC说：“这事是我谈成的。” 也是在23日，美国商务部公开了一份规则，把新加坡数据中心公司Megaspeed等7家实体列入实体清单，向它们出口受美国出口管制的物项须申请许可，按“推定拒绝”审查，原则上不批。美方正在调查Megaspeed是否违规把芯片转运至中国，这家公司与这场风波有关。 黄仁勋重回岗位后，外界对政策走向的判断并",
      "source": "虎嗅",
      "zh": "华盛顿的芯片路线之争：放行靠许可，收紧靠规则"
-    },
-    {
-     "title": "Google announces expansion of SMS verification to unlock suspended accounts",
-     "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
-     "pubDate": "Mon, 30 Nov 2026 17:39:34 +0000",
-     "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
-     "source": "Ars Technica",
-     "zh": "Google announces expansion of SMS verification to unlock suspended accounts"
     },
     {
      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
@@ -1977,6 +1985,38 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out",
+     "link": "https://9to5mac.com/2026/11/30/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/",
+     "pubDate": "Mon, 30 Nov 2026 21:41:38 +0000",
+     "summary": "In addition to releasing the third developer betas across multiple OS 27.3 platforms, Apple is rolling out the third developer RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out"
+    },
+    {
+     "title": "Apple releases iOS 27.3 beta 3 for iPhone",
+     "link": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/",
+     "pubDate": "Mon, 30 Nov 2026 21:33:48 +0000",
+     "summary": "Apple has released iOS 27.3 beta 3 for developers. The upcoming iPhone software update brings a redesigned Health app, expanded Siri AI capabilities, new features for iPhone Duo, and more. more…",
+     "source": "9to5Mac",
+     "zh": "Apple releases iOS 27.3 beta 3 for iPhone"
+    },
+    {
+     "title": "Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more",
+     "link": "https://9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more/",
+     "pubDate": "Mon, 30 Nov 2026 21:33:47 +0000",
+     "summary": "Apple has just released new beta software for developers, with iPadOS 27.3 beta 3 and more rolling out now for testing. more…",
+     "source": "9to5Mac",
+     "zh": "Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more"
+    },
+    {
+     "title": "Apple responds to UK's authorities over opening its NFC payments to other competitors",
+     "link": "https://www.gsmarena.com/apple_responds_to_uks_authorities_over_opening_its_nfc_payments_to_other_competitors-news-75703.php",
+     "pubDate": "Mon, 30 Nov 2026 22:31:02 +0100",
+     "summary": "After the EU forced Apple to open up its NFC payment system to third-party banking apps, the UK's Competition and Markets Authority (CMA) is trying to do the same. And unsurprisingly, Apple is trying the same exact argument against these demands as it did with the European Commission. The CMA argues",
+     "source": "GSMArena",
+     "zh": "Apple responds to UK's authorities over opening its NFC payments to other competitors"
+    },
     {
      "title": "Motorola’s Razr Ultra 2025 is half price at a record-low $649.99",
      "link": "https://www.androidauthority.com/motorola-razr-ultra-2025-deal-cyber-monday-3741428/",
@@ -2106,14 +2146,6 @@ window.INDUSTRY_DATA = {
      "zh": "Wine gets native Apple Silicon support for all of your Windows emulation needs"
     },
     {
-     "title": "MagSafe Monday: Anker’s MagStand puts three chargers into a stand that’s the size of a Coke can",
-     "link": "https://9to5mac.com/2026/11/30/anker-magstand/",
-     "pubDate": "Mon, 30 Nov 2026 19:30:00 +0000",
-     "summary": "Getting everything charged on your nightstand can be tricky without having a bunch of cables dangling around. The Anker MagStand Charging Station puts all of it into one stand about the size of a Coke can, with a Qi2.2 MagSave pad on top, a retractable USB-C cable, and a hidden USB-C port on the bac",
-     "source": "9to5Mac",
-     "zh": "MagSafe Monday: Anker’s MagStand puts three chargers into a stand that’s the size of a Coke can"
-    },
-    {
      "title": "This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]",
      "link": "https://9to5google.com/2026/11/30/journey-loc8-android-find-hub-wallet-pixel/",
      "pubDate": "Mon, 30 Nov 2026 19:30:00 +0000",
@@ -2122,28 +2154,20 @@ window.INDUSTRY_DATA = {
      "zh": "This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]"
     },
     {
+     "title": "Xiaomi’s camera app leaves me spoiled for choice, and a little confused",
+     "link": "https://www.dpreview.com/opinion/xiaomis-camera-app-leaves-me-spoiled-for-choice-and-a-little-confused/",
+     "pubDate": "Mon, 30 Nov 2026 19:27:01 +0000",
+     "summary": "Filters, Styles, AI modes and custom looks give plenty of creative control, but they don't feel like they were designed together.",
+     "source": "DPReview",
+     "zh": "Xiaomi’s camera app leaves me spoiled for choice, and a little confused"
+    },
+    {
      "title": "Giant collection of Android games and apps on sale for Cyber Monday",
      "link": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
      "pubDate": "Mon, 30 Nov 2026 19:21:44 +0000",
      "summary": "We are well into the Pixel 11 Pro, Pixel 11 Pro XL, this wild $200 price drop on Pixel Watch 5 , $100 off the brand new Echo Time , and the regularly $120 Echo Dot Max at just $50 while you’re at it. more…",
      "source": "9to5Google",
      "zh": "Giant collection of Android games and apps on sale for Cyber Monday"
-    },
-    {
-     "title": "9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay",
-     "link": "https://9to5mac.com/2026/11/30/daily-november-30-2026/",
-     "pubDate": "Mon, 30 Nov 2026 18:58:20 +0000",
-     "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with co",
-     "source": "9to5Mac",
-     "zh": "9to5Mac Daily: November 30, 2026 – Apple vs OpenAI update, Apple Music Replay"
-    },
-    {
-     "title": "SpaceX gives Cursor a new name and faster interface",
-     "link": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
-     "pubDate": "Mon, 30 Nov 2026 18:56:06 +0000",
-     "summary": "SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand. The change also comes with a faster desktop interface and an updated terminal app. more…",
-     "source": "9to5Mac",
-     "zh": "SpaceX gives Cursor a new name and faster interface"
     },
     {
      "title": "The LTE Pixel Watch 5 just dropped another $100, and it still comes with 2 years of free data",
@@ -2194,28 +2218,12 @@ window.INDUSTRY_DATA = {
      "zh": "Deals: Amazon's Black Friday deals are ending, but you still have time to pick up a new phone"
     },
     {
-     "title": "YouTube on mobile adds glassy pill navigation buttons",
-     "link": "https://9to5google.com/2026/11/30/youtube-on-mobile-adds-glassy-pill-navigation-buttons/",
-     "pubDate": "Mon, 30 Nov 2026 15:42:53 +0000",
-     "summary": "The ever-evolving YouTube on mobile is getting more changes, with a glassy pill UI element in the latest set of interface alterations to the streaming service. more…",
-     "source": "9to5Google",
-     "zh": "YouTube on mobile adds glassy pill navigation buttons"
-    },
-    {
-     "title": "New leak says vivo X500 Ultra will use a 1/1.12-inch telephoto sensor",
-     "link": "https://www.gsmarena.com/new_leak_says_vivo_x500_ultra_will_use_a_1_112inch_telephoto_sensor-news-75696.php",
-     "pubDate": "Mon, 30 Nov 2026 16:03:02 +0100",
-     "summary": "The vivo X500 Ultra has been rumored to feature a triple rear camera setup with upgraded sensors. A recent leak suggested that the phone would use a 200MP 1/1.2-inch sensor for its telephoto camera. However, a new leak now claims that vivo could use an even larger sensor. According to tipster Digita",
-     "source": "GSMArena",
-     "zh": "New leak says vivo X500 Ultra will use a 1/1.12-inch telephoto sensor"
-    },
-    {
-     "title": "Deals: Black Friday Week is ending, here's your last shot at Amazon's best smartphone deals",
-     "link": "https://www.gsmarena.com/deals_black_friday_week_is_ending_heres_your_last_shot_at_amazons_best_smartphone_deals-news-75697.php",
-     "pubDate": "Mon, 30 Nov 2026 15:01:02 +0100",
-     "summary": "Amazon Germany has kept the Black Friday Week sales going on Monday too, but this really is the last call – there is a timer ticking down the last few hours of this sales campaign. And for some models, the week is already over – we’ve had to delete several offers since the start as Amazon ran out of",
-     "source": "GSMArena",
-     "zh": "Deals: Black Friday Week is ending, here's your last shot at Amazon's best smartphone deals"
+     "title": "Panasonic 40mm F2 earns Best Prime Lens Honorable Mention in the 2026 DPReview Annual Awards",
+     "link": "https://www.dpreview.com/news/panasonic-40mm-f2-earns-best-prime-lens-honorable-mention-in-the-2026-dpreview-annual-awards/",
+     "pubDate": "Mon, 30 Nov 2026 16:00:00 +0000",
+     "summary": "DPReview's 2026 Annual Awards are underway. Here are the prime lenses that made this year's shortlist.",
+     "source": "DPReview",
+     "zh": "Panasonic 40mm F2 earns Best Prime Lens Honorable Mention in the 2026 DPReview Annual Awards"
     }
    ]
   },
@@ -2226,28 +2234,116 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Bioceres GAAP EPS of -$0.14, revenue of $53.94M",
-     "link": "https://seekingalpha.com/news/4677542-bioceres-gaap-eps-of-0_14-revenue-of-53_94m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:25:40 -0500",
+     "title": "Reformation announces secondary offering of 6M shares of its common stock",
+     "link": "https://seekingalpha.com/news/4677546-reformation-announces-secondary-offering-of-6m-shares-of-its-common-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:48:13 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Bioceres GAAP EPS of -$0.14, revenue of $53.94M"
+     "zh": "Reformation announces secondary offering of 6M shares of its common stock"
     },
     {
-     "title": "TruGolf Thanksgiving sales triple as \"Susan\" drives up APOGEE sales",
-     "link": "https://seekingalpha.com/news/4677521-trugolf-thanksgiving-sales-triple-as-susan-drives-up-apogee-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:24:49 -0500",
+     "title": "Tenaris plans to spend $580M to expand Bay City seamless pipe facility",
+     "link": "https://seekingalpha.com/news/4677547-tenaris-plans-to-spend-580m-to-expand-bay-city-seamless-pipe-facility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:47:08 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "TruGolf Thanksgiving sales triple as \"Susan\" drives up APOGEE sales"
+     "zh": "Tenaris plans to spend $580M to expand Bay City seamless pipe facility"
     },
     {
-     "title": "Cybeats Technologies reports Q3 results",
-     "link": "https://seekingalpha.com/news/4677541-cybeats-technologies-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:24:45 -0500",
+     "title": "四部门重磅发布！《生物制造产业发展“十五五”规划》及解读来了",
+     "link": "http://finance.eastmoney.com/news/1350,202611303943348766.html",
+     "pubDate": "Tue, 01 Dec 2026 05:42:57 +0800",
+     "summary": "工业和信息化部等四部门11月30日对外发布《生物制造产业发展“十五五”规划》。《规划》提出，到2030年，我国生物制造产值规模力争 较“十四五”末翻一番 ，产业体系完整性、先进性进一步提升，成为重要生产方式。重点生产企业研发投入强度达5%，形成一批在全球率先产业化并实现10亿元产值的创新型产品。培育形成10个年营业收入超500亿元、20个年营业收入超百亿元的特色产业集聚区。新产品上市周期明显加快，制修订20项以上基础通用标准、100项以上产品标准，培育一批知名品牌。 生物制造是利用微生物、细胞、酶等生命体或生物活性成分制造目标物质的生产方式，可广泛用于食品、制药、 化妆品 、 新材料 等领域，",
+     "source": "东方财富股票",
+     "zh": "四部门重磅发布！《生物制造产业发展“十五五”规划》及解读来了"
+    },
+    {
+     "title": "Westgate Energy reports Q3 results",
+     "link": "https://seekingalpha.com/news/4677553-westgate-energy-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:41:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Cybeats Technologies reports Q3 results"
+     "zh": "Westgate Energy reports Q3 results"
+    },
+    {
+     "title": "新兴市场股票指数连续第三个月下跌 创2024年以来最长月连跌记录",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943374514.html",
+     "pubDate": "Tue, 01 Dec 2026 05:38:55 +0800",
+     "summary": "新兴市场股票指数连续第三个月下跌，创2024年以来最长月连跌记录。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "新兴市场股票指数连续第三个月下跌 创2024年以来最长月连跌记录"
+    },
+    {
+     "title": "Majestic Gold GAAP EPS of $0.00, revenue of $85.2M",
+     "link": "https://seekingalpha.com/news/4677552-majestic-gold-gaap-eps-of-0_00-revenue-of-85_2m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:38:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Majestic Gold GAAP EPS of $0.00, revenue of $85.2M"
+    },
+    {
+     "title": "SM Energy declares $0.22 dividend",
+     "link": "https://seekingalpha.com/news/4677550-sm-energy-declares-0_22-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:37:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SM Energy declares $0.22 dividend"
+    },
+    {
+     "title": "Triumph Bancorp, Inc. 7.125 DP SH PF C declares $0.4452 dividend",
+     "link": "https://seekingalpha.com/news/4677549-triumph-bancorp-inc-7_125-dp-sh-pf-c-declares-0_4452-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:36:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Triumph Bancorp, Inc. 7.125 DP SH PF C declares $0.4452 dividend"
+    },
+    {
+     "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+     "link": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 21:36:00 GMT",
+     "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
+     "source": "MarketWatch",
+     "zh": "Micron’s stock took a beating in November. Here’s how December could change its fortunes."
+    },
+    {
+     "title": "也门胡塞武装称袭击沙特一天然气站",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943374217.html",
+     "pubDate": "Tue, 01 Dec 2026 05:34:54 +0800",
+     "summary": "当地时间11月30日晚，也门胡塞武装发表声明称，胡塞武装对沙特海米斯穆谢特一处 天然气 站实施袭击，目标遭到精确直接打击，并引发大规模火灾。胡塞武装还表示，此次袭击是对沙特持续袭击也门 天然气 站及民用设施的回应。 当晚，沙特主导的多国联军发言人表示，也门胡塞武装发射 无人机 ，企图袭击位于沙特南部城市海米斯穆谢特的国家 天然气 站。发言人称，现场发生小规模火灾，天然气站的运营未受影响，未造成平民伤亡。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装称袭击沙特一天然气站"
+    },
+    {
+     "title": "国际油价11月30日涨跌不一",
+     "link": "http://finance.eastmoney.com/news/11233,202612013943373837.html",
+     "pubDate": "Tue, 01 Dec 2026 05:33:24 +0800",
+     "summary": "国际油价11月30日涨跌不一，截至当天收盘，纽约商品交易所1月交货的轻质原油 期货 价格下跌68美分，收于每桶82.40美元，跌幅为0.82%；1月交货的伦敦布伦特原油 期货 价格上涨22美分，收于每桶95.66美元，涨幅为0.23%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "国际油价11月30日涨跌不一"
+    },
+    {
+     "title": "欧洲三大股指收盘小幅下跌，德国DAX指数跌0.27%",
+     "link": "http://finance.eastmoney.com/news/1438,202612013943373933.html",
+     "pubDate": "Tue, 01 Dec 2026 05:33:23 +0800",
+     "summary": "当地时间11月30日，欧洲三大股指收盘小幅下跌，德国DAX指数跌0.27%报25373.68点，法国CAC40指数跌0.07%报8150.11点，英国富时100指数跌0.03%报10695.16点。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "欧洲三大股指收盘小幅下跌，德国DAX指数跌0.27%"
+    },
+    {
+     "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+     "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 21:30:00 GMT",
+     "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
+     "source": "MarketWatch",
+     "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
+    },
+    {
+     "title": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond",
+     "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 21:27:00 GMT",
+     "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+     "source": "MarketWatch",
+     "zh": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond"
     },
     {
      "title": "Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响",
@@ -2256,30 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "Anthropic即将宣布一项重大密码学突破——其AI系统发现了破解ML-KEM加密算法的方法，而该标准正是美国政府为抵御量子计算威胁而力推的新一代加密基石。与此同时，Anthropic还宣布推迟下一代模型的训练计划，以提升安全标准。 据媒体报道，Anthropic预计将正式公布这一与后量子加密安全相关的发现。ML-KEM由美国国家标准与技术研究院（NIST）推广采用，广泛应用于从Signal到亚马逊、再到美国国家安全局在内的众多云服务商、VPN及通讯平台。 此次漏洞的曝光，意味着上述机构将不得不寻找替代方案以保障数据安全。 值得注意的是，这一突破的即时威胁有限——Anthropic发现的是一",
      "source": "华尔街见闻",
      "zh": "Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响"
-    },
-    {
-     "title": "Rubrik falls despite stronger-than-expected Q3 results and full-year guidance raise",
-     "link": "https://seekingalpha.com/news/4677504-rubrik-falls-despite-stronger-than-expected-q3-results-and-full-year-guidance-raise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:24:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Rubrik falls despite stronger-than-expected Q3 results and full-year guidance raise"
-    },
-    {
-     "title": "BTC Digital gets minimum bid price deficiency notice from Nasdaq",
-     "link": "https://seekingalpha.com/news/4677527-btc-digital-gets-minimum-bid-price-deficiency-notice-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:23:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BTC Digital gets minimum bid price deficiency notice from Nasdaq"
-    },
-    {
-     "title": "United States Brent Oil Fund LP ETF reports monthly account statement for the month ended October 31  results",
-     "link": "https://seekingalpha.com/news/4677540-united-states-brent-oil-fund-lp-etf-reports-monthly-account-statement-for-the-month-ended-october-31-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:23:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "United States Brent Oil Fund LP ETF reports monthly account statement for the month ended October 31  results"
     },
     {
      "title": "11月大宗商品全线下挫：油价6月以来首次月度下跌，铜价创十五年最差月度表现",
@@ -2298,36 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks"
     },
     {
-     "title": "美国财长贝森特：很高兴今天在唐宁街与英国财政大臣会面",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943371044.html",
-     "pubDate": "Tue, 01 Dec 2026 05:18:37 +0800",
-     "summary": "美国财长贝森特：很高兴今天在唐宁街与英国财政大臣会面。我们重申了美英经济关系的稳固，并讨论了英国担任二十国集团（G20）主席国期间的优先事项。期待我们继续开展合作。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国财长贝森特：很高兴今天在唐宁街与英国财政大臣会面"
-    },
-    {
-     "title": "市场消息：美国证券交易所期权市场正在排查上报的技术故障，纽交所称将尽快补充更多信息",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943370984.html",
-     "pubDate": "Tue, 01 Dec 2026 05:18:37 +0800",
-     "summary": "市场消息：美国证券交易所期权市场正在排查上报的技术故障，纽交所称将尽快补充更多信息。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "市场消息：美国证券交易所期权市场正在排查上报的技术故障，纽交所称将尽快补充更多信息"
-    },
-    {
      "title": "Bloom Energy’s stock could more than double from here, this analyst says",
      "link": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 21:17:00 GMT",
      "summary": "More regulation is not necessarily a negative for Bloom, according to UBS.",
      "source": "MarketWatch",
      "zh": "Bloom Energy’s stock could more than double from here, this analyst says"
-    },
-    {
-     "title": "马克龙向特朗普放话：不要干涉法国选举",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943370840.html",
-     "pubDate": "Tue, 01 Dec 2026 05:16:37 +0800",
-     "summary": "据Politico报道，法国总统马克龙周一表示，美国总统特朗普应避免介入法国总统选举，他在采访中指出，外国领导人不应“干涉”他国政治。过去，特朗普一直公开支持极右翼法国总统候选人玛丽娜·勒庞。马克龙称：“我从未干涉过美国的政治，我认为这是彼此尊重、尊重人民的一部分，因此我觉得最好不要干涉他人的选举。” （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "马克龙向特朗普放话：不要干涉法国选举"
     },
     {
      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
@@ -2338,28 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs"
     },
     {
-     "title": "美银：2027年油价将出现10至20美元的溢价",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943370742.html",
-     "pubDate": "Tue, 01 Dec 2026 05:15:48 +0800",
-     "summary": "美国银行 认为，随着全球补充储备，2027年油价将出现10至20美元的溢价。该行全球大宗商品和衍生品研究主管弗朗 西斯科 ·布兰奇表示，2027年各国将向储备中每日注入约100万桶原油，以补充因抵消美伊冲突造成的供应损失而消耗的库存，这一补库行为将占明年原油总需求预期300万桶反弹的三分之一。 美国银行 表示，假设美伊达成和平协议，使通过霍尔木兹海峡的原油运输恢复到战前水平，国际基准 期货 2027年均价预计为每桶70美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美银：2027年油价将出现10至20美元的溢价"
-    },
-    {
      "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 21:15:00 GMT",
      "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
      "source": "MarketWatch",
      "zh": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?"
-    },
-    {
-     "title": "巴西与委内瑞拉同意推动对话，以解决未偿债务问题",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943370573.html",
-     "pubDate": "Tue, 01 Dec 2026 05:13:12 +0800",
-     "summary": "巴西与委内瑞拉同意推动对话，以解决未偿债务问题。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "巴西与委内瑞拉同意推动对话，以解决未偿债务问题"
     },
     {
      "title": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
@@ -2370,20 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview"
     },
     {
-     "title": "巴西与委内瑞拉同意探讨在石油、天然气、电力和可再生能源领域的合作机会",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943370322.html",
-     "pubDate": "Tue, 01 Dec 2026 05:11:11 +0800",
-     "summary": "巴西与委内瑞拉同意探讨在石油、 天然气 、 电力 和可再生能源领域的合作机会。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "巴西与委内瑞拉同意探讨在石油、天然气、电力和可再生能源领域的合作机会"
-    },
-    {
-     "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-     "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:10:00 GMT",
-     "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
-     "source": "MarketWatch",
-     "zh": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda"
+     "title": "Bloom Energy暴涨！SpaceX拟采用其燃料电池，总容量达4.3吉瓦",
+     "link": "https://wallstreetcn.com/articles/3787026",
+     "pubDate": "Tue, 01 Dec 2026 05:09:25 +0800",
+     "summary": "SpaceX计划在其德克萨斯州星际基地（Starbase）的超算设施引入Bloom Energy Corp.的燃料电池系统，总装机容量相当于逾四座传统核电站，这一尚未公开披露的合作关系由此首次浮出水面。 据彭博， SpaceX于11月13日向德克萨斯州环境质量委员会提交的空气质量许可申请显示，该设施Bloom Energy燃料电池的装机容量约为4.3吉瓦，相当于四座传统核反应堆的发电能力。 SpaceX在申请中披露，该数据中心的用途是为其计划中的Starmind轨道数据中心卫星网络训练人工智能模型。 上周，美国联邦通信委员会（FCC）已批准SpaceX为Starmind项目发射100万颗卫星。",
+     "source": "华尔街见闻",
+     "zh": "Bloom Energy暴涨！SpaceX拟采用其燃料电池，总容量达4.3吉瓦"
     },
     {
      "title": "美股三大指数集体收涨 英伟达11月累跌超25%、苹果月线五连涨",
@@ -2402,20 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "Netflix taps seasoned WBD execs for new film label"
     },
     {
-     "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
-     "link": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 20:57:00 GMT",
-     "summary": "Some seniors would be auto-enrolled in Medicare Advantage under Trump administration plan",
-     "source": "MarketWatch",
-     "zh": "New proposal ‘would fundamentally change Medicare as we now know it’"
-    },
-    {
-     "title": "Launch of ‘GTA 6’ was so big it kept people from going to the gym",
-     "link": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 20:55:00 GMT",
-     "summary": "Shares of Take-Two Interactive, the parent company of ‘Grand Theft Auto VI’ maker Rockstar Games, are on pace for their best month since 2017",
-     "source": "MarketWatch",
-     "zh": "Launch of ‘GTA 6’ was so big it kept people from going to the gym"
+     "title": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片",
+     "link": "http://stock.eastmoney.com/news/1416,202612013943369896.html",
+     "pubDate": "Tue, 01 Dec 2026 04:46:55 +0800",
+     "summary": "英伟达 当地时间周一表示，未来四年将向以色列AI 数据中心 供应 超过20万颗 人工智能 (AI)芯片 ，帮助该国扩充本土算力资源，以满足训练和运行AI模型的需求。 根据这项基础设施建设计划，四家AI云服务及 数据中心 基础设施企业——Crusoe、Highrise AI、Nebius和SDS AI——已采购 英伟达 芯片，以及配套网络设备和软件，并计划分阶段在以色列当地 数据中心 部署相关设备，整个项目预计于 2030年前完成 。 英伟达 并未披露此次交易的具体金额，但整个基础设施建设项目预计耗资数十亿美元。 随着 AI应用 迅速普及，训练和运行大型AI模型所需的算力规模不断扩大，而以色列目",
+     "source": "东方财富资讯",
+     "zh": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片"
     },
     {
      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
@@ -2456,14 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "美股11月遭遇罕见重挫，但至少有一类投资者选择逆势加仓——上市公司高管。内部人士买入与卖出的比率升至2025年5月以来最高水平，市场将其解读为对企业基本面的信心投票，但分析师对这一信号能否预示市场触底仍存在分歧。 据华盛顿服务公司数据，本月迄今已有至少585家公司的内部人士买入本公司股票，买卖比率升至0.56。这是自特朗普关税政策引发市场剧烈震荡以来的最高值。 与此同时，标普500指数本月跌幅一度逼近2008年以来最差11月表现，科技巨头股价短暂跌入熊市区间。 此番抄底潮与机构和散户投资者的行为形成鲜明反差。 来自Vanda Research的数据显示，散户对个股（剔除英伟达和Anthropi",
      "source": "华尔街见闻",
      "zh": "美股暴跌之际，企业高管逆势抄底，内部人买入比例创18个月新高"
-    },
-    {
-     "title": "王胜利拆解ID.AURA T6热销：一年后还能稳定过万才算“立住”",
-     "link": "http://www.eeo.com.cn/2026/1201/1108402.shtml",
-     "pubDate": "Tue, 01 Dec 2026 02:10:18 +0800",
-     "summary": "在国内新能源乘用车渗透率达到67.5%、合资份额跌破30%的背景下，ID.AURA T6的成绩被业界视为合资阵营少见的一场“翻身仗”。",
-     "source": "经济观察网",
-     "zh": "王胜利拆解ID.AURA T6热销：一年后还能稳定过万才算“立住”"
     }
    ]
   },

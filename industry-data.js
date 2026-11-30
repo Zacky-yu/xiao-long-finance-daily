@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 05:52:16",
+ "generated_at": "2026/12/1 06:12:07",
  "recent_days": 7,
  "industries": [
   {
@@ -258,14 +258,6 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
-     "link": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/",
-     "pubDate": "Mon, 30 Nov 2026 21:40:51 +0000",
-     "summary": "Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Excerpt “We investigate nitride-based BEUV optics to control kinetic roughness during gas-reactive deposition and id",
-     "source": "Semiconductor Engineering",
-     "zh": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography"
-    },
-    {
      "title": "Scaling Physical AI Requires More Memory Bandwidth",
      "link": "https://www.eetimes.com/scaling-physical-ai-requires-more-memory-bandwidth/",
      "pubDate": "Mon, 30 Nov 2026 19:44:05 +0000",
@@ -282,14 +274,6 @@ window.INDUSTRY_DATA = {
      "zh": "VCSEL market to grow at 8.7% CAGR from $1.17bn in 2026 to $2.28bn by 2034"
     },
     {
-     "title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
-     "link": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/",
-     "pubDate": "Mon, 30 Nov 2026 18:03:47 +0000",
-     "summary": "Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang University, Sungkyunkwan University et al. published “Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS2 for Reservoir Computing.” Abstract Excerpt “Neuromorphic optoelectronic hard",
-     "source": "Semiconductor Engineering",
-     "zh": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control"
-    },
-    {
      "title": "JESD264 and Silicon Photonics: When Does Reliability Evidence Become Product Qualification?",
      "link": "https://semiwiki.com/photonics/376767-jesd264-and-silicon-photonics-when-does-reliability-evidence-become-product-qualification/",
      "pubDate": "Mon, 30 Nov 2026 18:00:18 +0000",
@@ -298,44 +282,12 @@ window.INDUSTRY_DATA = {
      "zh": "JESD264 and Silicon Photonics: When Does Reliability Evidence Become Product Qualification?"
     },
     {
-     "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
-     "link": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/",
-     "pubDate": "Mon, 30 Nov 2026 17:48:31 +0000",
-     "summary": "Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co",
-     "source": "Semiconductor Engineering",
-     "zh": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)"
-    },
-    {
-     "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
-     "link": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
-     "pubDate": "Mon, 30 Nov 2026 17:31:09 +0000",
-     "summary": "Researchers at the Max Planck Institute of Microstructure Physics published “Integration of Mott neurons and spintronic memories for event-driven spiking neural networks.” Abstract Excerpt “Spiking neural networks provide energy-efficient, event-driven computing, but separating volatile neuronal dyn",
-     "source": "Semiconductor Engineering",
-     "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
-    },
-    {
      "title": "TI, AI and IA – deciphering 70 years of TI in Europe",
      "link": "https://www.electronicsweekly.com/news/products/sensors-products/ti-ai-and-ia-deciphering-70-years-of-ti-in-europe-2026-11/",
      "pubDate": "Mon, 30 Nov 2026 17:25:58 +0000",
      "summary": "An interview with Robert Berghoff, president TI EMEA on 70 years and how industrial automation and artificial intelligence will shape the future. It is a busy year for TI EMEA. […] The post TI, AI and IA – deciphering 70 years of TI in Europe appeared first on Electronics Weekly .",
      "source": "Electronics Weekly",
      "zh": "TI, AI and IA – deciphering 70 years of TI in Europe"
-    },
-    {
-     "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
-     "link": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
-     "pubDate": "Mon, 30 Nov 2026 17:15:07 +0000",
-     "summary": "Researchers at imec published “ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory.” Abstract Excerpt “Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents dra",
-     "source": "Semiconductor Engineering",
-     "zh": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)"
-    },
-    {
-     "title": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)",
-     "link": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/",
-     "pubDate": "Mon, 30 Nov 2026 17:06:39 +0000",
-     "summary": "Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt “Rowhammer has been threatening system security for more than a decade. Designing secure mitigations requires understanding how susceptible the underlying DRAM sub",
-     "source": "Semiconductor Engineering",
-     "zh": "Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)"
     },
     {
      "title": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme",
@@ -496,6 +448,46 @@ window.INDUSTRY_DATA = {
      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) with next-generation processors and artificial intelligence accelerators. U.S. patent application US 2026/03",
      "source": "SemiWiki",
      "zh": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration"
+    },
+    {
+     "title": "CEO Interview with Hector Gonzalez of Sparxity",
+     "link": "https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/",
+     "pubDate": "Sun, 29 Nov 2026 18:00:31 +0000",
+     "summary": "Hector is co-founder and CEO of Sparxity, a deep-tech company providing brain-inspired microchips and systems for the new generation of sparse AI models. With a vision of disrupting computing via extreme scale, event-based communication, and programmable dynamics, Hector has contributed to positioni",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Hector Gonzalez of Sparxity"
+    },
+    {
+     "title": "GTA: Grand Three Assumptions",
+     "link": "https://www.eetimes.com/gta-grand-three-assumptions/",
+     "pubDate": "Sat, 28 Nov 2026 02:00:00 +0000",
+     "summary": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "GTA: Grand Three Assumptions"
+    },
+    {
+     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
+     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
+     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
+     "source": "Semiconductor Today",
+     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
+    },
+    {
+     "title": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/californiadreams-261126.shtml",
+     "pubDate": "Thu, 26 Nov 2026 14:02:14 GMT",
+     "summary": "California DREAMS (Defense Ready Electronics and Microdevices Superhub) and the California Pacific Northwest AI Hardware Hub are consolidating their organizations into a single, expanded superhub that will provide startups, defense contractors, commercial companies, innovators, and government partne",
+     "source": "Semiconductor Today",
+     "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
+    },
+    {
+     "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
+     "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
+     "summary": "Avicena Tech Corp of Sunnyvale, CA, USA, which is developing micro-LED-based optical interconnects, has raised over $100m in Series C funding to accelerate commercialization of its LightBundle platform for AI infrastructure. The round included new and existing investors InterVest, Tiger Global, Cerb",
+     "source": "Semiconductor Today",
+     "zh": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects"
     }
    ]
   },
@@ -842,6 +834,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
+     "link": "https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html",
+     "pubDate": "Mon, 30 Nov 2026 16:00:00 -0600",
+     "summary": "The never-ending tug-of-war between U.S. corn farmers and small oil refiners over ethanol blending in fuels has intensified in recent weeks as the agricultural industry is pushing Congress to approve by the end of 2026 year-round sales of the E-15 fuel blend. Farmers seek greater utilization of thei",
+     "source": "OilPrice",
+     "zh": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It"
+    },
+    {
      "title": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
      "link": "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html",
      "pubDate": "Mon, 30 Nov 2026 15:00:00 -0600",
@@ -896,14 +896,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon and Walmart could save approximately $335 million by replacing aging hydrogen forklift power systems with lithium iron phosphate batteries instead of buying another generation of fuel cells. That is the headline result of my illustrative 20,000-unit model, comparing initial capital expenditur",
      "source": "CleanTechnica",
      "zh": "Amazon and Walmart Could Save $335 Million Switching Hydrogen Forklifts to Batteries"
-    },
-    {
-     "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
-     "link": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
-     "pubDate": "Mon, 30 Nov 2026 12:00:00 -0600",
-     "summary": "Reuters cites several unnamed officials on Monday to say that Iraq is considering suspending its OPEC membership, or even mulling an exit from the group altogether, triggered by a fresh clash with Saudi Arabia over a production capacity review. Iraq wants its quota immediately revised higher, despit",
-     "source": "OilPrice",
-     "zh": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas"
     },
     {
      "title": "RE-Alliance — The Power of Friends",
@@ -1290,6 +1282,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
+     "link": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why",
+     "pubDate": "Mon, 30 Nov 2026 22:00:00 +0000",
+     "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
+     "source": "Space.com",
+     "zh": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why"
+    },
+    {
      "title": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals",
      "link": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals",
      "pubDate": "Mon, 30 Nov 2026 21:30:00 +0000",
@@ -1336,14 +1336,6 @@ window.INDUSTRY_DATA = {
      "summary": "This Dwarflab Dwarf 3 smart telescope is £100 off in the UK this Cyber Monday and as a budding astrophotographer, I'm counting on it cutting through light pollution and letting me capture stunning hi-res images.",
      "source": "Space.com",
      "zh": "I thought I'd missed this Cyber Monday smart telescope deal, but I'm kicking off my astrophotography journey by saving three figures now!"
-    },
-    {
-     "title": "'Ace Combat 8' offers a grim warning about space warfare and surrendering our future to corporations",
-     "link": "https://www.space.com/entertainment/space-games/ace-combat-8-offers-a-grim-warning-about-space-warfare-and-surrendering-our-future-to-corporations",
-     "pubDate": "Mon, 30 Nov 2026 19:00:00 +0000",
-     "summary": "The latest \"Ace Combat\" is as over-the-top as you'd expect, but its central conflicts take a prescient look to the stars.",
-     "source": "Space.com",
-     "zh": "'Ace Combat 8' offers a grim warning about space warfare and surrendering our future to corporations"
     },
     {
      "title": "Hubble Studies Galaxy Similar to Milky Way",
@@ -1738,6 +1730,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "China’s new export rules may block US access to robotics hardware",
+     "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+     "pubDate": "Mon, 30 Nov 2026 22:07:30 +0000",
+     "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+     "source": "Ars Technica",
+     "zh": "China’s new export rules may block US access to robotics hardware"
+    },
+    {
+     "title": "The 8 Best Cyber Monday Deals on Expert-Tested Laptops (2026): Up to $800 Off",
+     "link": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
+     "pubDate": "Mon, 30 Nov 2026 22:04:09 +0000",
+     "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Cyber Monday.",
+     "source": "WIRED",
+     "zh": "The 8 Best Cyber Monday Deals on Expert-Tested Laptops (2026): Up to $800 Off"
+    },
+    {
+     "title": "Amazon&apos;s Eero debuts Eero Enterprise, a cloud-managed Wi-Fi and networking system for medium and large businesses, and new hardware including its first switches (Todd Bishop/GeekWire)",
+     "link": "https://www.techmeme.com/261130/p47#a261130p47",
+     "pubDate": "Mon, 30 Nov 2026 17:00:01 -0500",
+     "summary": "Todd Bishop / GeekWire : Amazon's Eero debuts Eero Enterprise, a cloud-managed Wi-Fi and networking system for medium and large businesses, and new hardware including its first switches &nbsp; &mdash;&nbsp; Eero got its start in 2014 in Nick Weaver's San Francisco apartment, with an idea to fix the ",
+     "source": "Techmeme",
+     "zh": "Amazon&apos;s Eero debuts Eero Enterprise, a cloud-managed Wi-Fi and networking system for medium and large businesses, and new hardware including its first switches (Todd Bishop/GeekWire)"
+    },
+    {
+     "title": "Iran says Starlink devices that made their way into Iran were \"lawful spoils\" of war, without confirming or denying use of the devices to attack US bases (Washington Post)",
+     "link": "https://www.techmeme.com/261130/p46#a261130p46",
+     "pubDate": "Mon, 30 Nov 2026 16:55:00 -0500",
+     "summary": "Washington Post : Iran says Starlink devices that made their way into Iran were &ldquo;lawful spoils&rdquo; of war, without confirming or denying use of the devices to attack US bases &nbsp; &mdash;&nbsp; Responding to a Post report on the country's use of Starlink internet to attack U.S. forces, Ir",
+     "source": "Techmeme",
+     "zh": "Iran says Starlink devices that made their way into Iran were \"lawful spoils\" of war, without confirming or denying use of the devices to attack US bases (Washington Post)"
+    },
+    {
      "title": "Best Amazon Device Cyber Monday Deals I’ve Found (2026): Kindles, Echo Speakers",
      "link": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
      "pubDate": "Mon, 30 Nov 2026 21:38:56 +0000",
@@ -1754,12 +1778,28 @@ window.INDUSTRY_DATA = {
      "zh": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)"
     },
     {
+     "title": "Writing a paper is no longer a signal",
+     "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+     "pubDate": "Mon, 30 Nov 2026 21:27:13 +0000",
+     "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Writing a paper is no longer a signal"
+    },
+    {
      "title": "Apple launches its first (RED) products in three years",
      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
      "pubDate": "Mon, 30 Nov 2026 21:27:12 +0000",
      "summary": "(RED) Apple products return for World AIDS day.",
      "source": "Ars Technica",
      "zh": "Apple launches its first (RED) products in three years"
+    },
+    {
+     "title": "Usb2shell: Root on Linux from a USB Plug-In",
+     "link": "https://usb2shell.com/",
+     "pubDate": "Mon, 30 Nov 2026 21:26:04 +0000",
+     "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Usb2shell: Root on Linux from a USB Plug-In"
     },
     {
      "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
@@ -1813,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Behringer shuts down its German development center after 37 Years",
      "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
      "pubDate": "Mon, 30 Nov 2026 20:35:08 +0000",
-     "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 109 # Comments: 40",
+     "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 134 # Comments: 51",
      "source": "Hacker News",
      "zh": "Behringer shuts down its German development center after 37 Years"
     },
@@ -1834,14 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "Amazon takes another shot at productivity software, this time with AI agents"
     },
     {
-     "title": "Sources: House GOP excluded the Intelligence Committee from Tuesday&apos;s closed-door Jensen Huang briefing, limiting it to Foreign Affairs and China Select panels (Axios)",
-     "link": "https://www.techmeme.com/261130/p41#a261130p41",
-     "pubDate": "Mon, 30 Nov 2026 15:10:02 -0500",
-     "summary": "Axios : Sources: House GOP excluded the Intelligence Committee from Tuesday's closed-door Jensen Huang briefing, limiting it to Foreign Affairs and China Select panels &nbsp; &mdash;&nbsp; House Republicans have excised the Intelligence Committee from Tuesday's closed-door briefing with recently re-",
-     "source": "Techmeme",
-     "zh": "Sources: House GOP excluded the Intelligence Committee from Tuesday&apos;s closed-door Jensen Huang briefing, limiting it to Foreign Affairs and China Select panels (Axios)"
-    },
-    {
      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
      "link": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
      "pubDate": "Mon, 30 Nov 2026 19:51:31 +0000",
@@ -1853,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "CrowdGPT – A Collaboratively Trained AI",
      "link": "https://www.crowdgpt.net/",
      "pubDate": "Mon, 30 Nov 2026 19:48:01 +0000",
-     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 88 # Comments: 37",
+     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 105 # Comments: 43",
      "source": "Hacker News",
      "zh": "CrowdGPT – A Collaboratively Trained AI"
     },
@@ -1877,33 +1909,17 @@ window.INDUSTRY_DATA = {
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "link": "https://scottaaronson.blog/?p=10405",
      "pubDate": "Mon, 30 Nov 2026 19:38:04 +0000",
-     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 68 # Comments: 12",
+     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 75 # Comments: 19",
      "source": "Hacker News",
      "zh": "Quantum Quasi-polynomial algorithms for lattice problems"
-    },
-    {
-     "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
-     "link": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/",
-     "pubDate": "Mon, 30 Nov 2026 19:30:00 +0000",
-     "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale for Cyber Monday, including great discounts on the MacBook Air and MacBook Neo.",
-     "source": "WIRED",
-     "zh": "The Best Cyber Monday MacBook Deals Take Up to $300 Off"
     },
     {
      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
      "link": "https://devicedaw.github.io/",
      "pubDate": "Mon, 30 Nov 2026 19:18:14 +0000",
-     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 34 # Comments: 7",
+     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 35 # Comments: 12",
      "source": "Hacker News",
      "zh": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
-    },
-    {
-     "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
-     "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-     "pubDate": "Mon, 30 Nov 2026 19:15:22 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 228 # Comments: 72",
-     "source": "Hacker News",
-     "zh": "Philip Emanuel Weidmann, developer of Heretic, found dead"
     },
     {
      "title": "Automattic’s troubles continue with more layoffs, sources say",
@@ -1914,36 +1930,12 @@ window.INDUSTRY_DATA = {
      "zh": "Automattic’s troubles continue with more layoffs, sources say"
     },
     {
-     "title": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards (OpenAI)",
-     "link": "https://www.techmeme.com/261130/p40#a261130p40",
-     "pubDate": "Mon, 30 Nov 2026 14:10:03 -0500",
-     "summary": "OpenAI : OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards &nbsp; &mdash;&nbsp; Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the fut",
-     "source": "Techmeme",
-     "zh": "OpenAI proposes principles to keep human control of superintelligence: evolving limits on how smart it can get relative to people and shared safety standards (OpenAI)"
-    },
-    {
-     "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-     "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-     "pubDate": "Mon, 30 Nov 2026 18:56:37 +0000",
-     "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 86 # Comments: 44",
-     "source": "Hacker News",
-     "zh": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"
-    },
-    {
      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
      "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
      "pubDate": "Mon, 30 Nov 2026 18:28:09 +0000",
      "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
      "source": "Ars Technica",
      "zh": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang"
-    },
-    {
-     "title": "The Star Wars: Starfighter teaser is finally here",
-     "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
-     "pubDate": "Mon, 30 Nov 2026 18:18:28 +0000",
-     "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
-     "source": "Ars Technica",
-     "zh": "The Star Wars: Starfighter teaser is finally here"
     },
     {
      "title": "华盛顿的芯片路线之争：放行靠许可，收紧靠规则",
@@ -1985,6 +1977,46 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Ask YouTube now lets you catch up on live streams you join late",
+     "link": "https://www.androidauthority.com/ask-youtube-live-streams-3741466/",
+     "pubDate": "Mon, 30 Nov 2026 22:05:44 +0000",
+     "summary": "A win for both viewers and streamers.",
+     "source": "Android Authority",
+     "zh": "Ask YouTube now lets you catch up on live streams you join late"
+    },
+    {
+     "title": "Cursor has been officially Grok-ified",
+     "link": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+     "pubDate": "Mon, 30 Nov 2026 22:01:43 +0000",
+     "summary": "Cursor is now Grok Build, but retains the agent harness that made it popular.",
+     "source": "Engadget",
+     "zh": "Cursor has been officially Grok-ified"
+    },
+    {
+     "title": "These 8 Black Friday deals are still available, and I vouch for all of them",
+     "link": "https://9to5google.com/2026/11/30/these-8-black-friday-deals-are-still-available-and-i-vouch-for-all-of-them/",
+     "pubDate": "Mon, 30 Nov 2026 21:55:37 +0000",
+     "summary": "Black Friday has come and gone, and you’ve likely looked at all the recommendation lists and gift guides and ordered a couple things. So here’s another such list, made up of a few gadgets that have really made me happy, or improved my life in some way, over the past year. more…",
+     "source": "9to5Google",
+     "zh": "These 8 Black Friday deals are still available, and I vouch for all of them"
+    },
+    {
+     "title": "macOS 27.3 beta 3 now available, here’s what’s coming",
+     "link": "https://9to5mac.com/2026/11/30/macos-27-3-beta-3-now-available-heres-whats-coming/",
+     "pubDate": "Mon, 30 Nov 2026 21:51:10 +0000",
+     "summary": "Apple is rolling out the third developer beta for macOS 27.3, ahead of next month’s official release. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "macOS 27.3 beta 3 now available, here’s what’s coming"
+    },
+    {
+     "title": "A spyware app was reportedly on the App Store for six months",
+     "link": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+     "pubDate": "Mon, 30 Nov 2026 21:42:31 +0000",
+     "summary": "UltraMob could access an iPhone's mic, photos, videos and even WhatsApp chats.",
+     "source": "Engadget",
+     "zh": "A spyware app was reportedly on the App Store for six months"
+    },
     {
      "title": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out",
      "link": "https://9to5mac.com/2026/11/30/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/",
@@ -2082,14 +2114,6 @@ window.INDUSTRY_DATA = {
      "zh": "Google is adding a new way to opt out of its AI training programs"
     },
     {
-     "title": "JMGO’s N1S 4K triple laser projector hits a record-low $629",
-     "link": "https://www.androidauthority.com/jmgo-n1s-projector-deal-3741434/",
-     "pubDate": "Mon, 30 Nov 2026 20:56:39 +0000",
-     "summary": "JMGO's 4K triple laser N1S projector with Google TV is $200 off on Amazon, its lowest price yet.",
-     "source": "Android Authority",
-     "zh": "JMGO’s N1S 4K triple laser projector hits a record-low $629"
-    },
-    {
      "title": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store",
      "link": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
      "pubDate": "Mon, 30 Nov 2026 20:45:27 +0000",
@@ -2120,30 +2144,6 @@ window.INDUSTRY_DATA = {
      "summary": "Black Friday Week lasted a lot longer than a week and sales aren’t over yet – Amazon has switched to Cyber Monday offers. Some of the prices are better than they were for Black Friday, so have another look. Most models are still in stock – the only notable loss is the Galaxy S26 FE, which was down t",
      "source": "GSMArena",
      "zh": "Deals: here are the top smartphone offers from Amazon's Cyber Monday"
-    },
-    {
-     "title": "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays",
-     "link": "https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/",
-     "pubDate": "Mon, 30 Nov 2026 19:58:44 +0000",
-     "summary": "With replacement parts now available to service providers, Apple is reportedly prioritizing repairs over whole-unit replacements for iPhone Duo devices affected by the inner display cracking issue. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays"
-    },
-    {
-     "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
-     "link": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
-     "pubDate": "Mon, 30 Nov 2026 19:33:48 +0000",
-     "summary": "The legal action revolves around the effectiveness of Comet's Browsing History Access Setting toggle.",
-     "source": "Engadget",
-     "zh": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse"
-    },
-    {
-     "title": "Wine gets native Apple Silicon support for all of your Windows emulation needs",
-     "link": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
-     "pubDate": "Mon, 30 Nov 2026 19:31:06 +0000",
-     "summary": "This should improve performance, as it will no longer require Rosetta 2.",
-     "source": "Engadget",
-     "zh": "Wine gets native Apple Silicon support for all of your Windows emulation needs"
     },
     {
      "title": "This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]",
@@ -2216,14 +2216,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon’s Black Friday Week lasted a lot longer than a week – not that we’re complaining. But now the sales are winding down and this is the final day. We have already had to delete several offers below as stock ran out (e.g. there are no more Oppo Find X10 Pro Max or Samsung Galaxy S26 Ultra units).",
      "source": "GSMArena",
      "zh": "Deals: Amazon's Black Friday deals are ending, but you still have time to pick up a new phone"
-    },
-    {
-     "title": "Panasonic 40mm F2 earns Best Prime Lens Honorable Mention in the 2026 DPReview Annual Awards",
-     "link": "https://www.dpreview.com/news/panasonic-40mm-f2-earns-best-prime-lens-honorable-mention-in-the-2026-dpreview-annual-awards/",
-     "pubDate": "Mon, 30 Nov 2026 16:00:00 +0000",
-     "summary": "DPReview's 2026 Annual Awards are underway. Here are the prime lenses that made this year's shortlist.",
-     "source": "DPReview",
-     "zh": "Panasonic 40mm F2 earns Best Prime Lens Honorable Mention in the 2026 DPReview Annual Awards"
     }
    ]
   },
@@ -2234,68 +2226,180 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Reformation announces secondary offering of 6M shares of its common stock",
-     "link": "https://seekingalpha.com/news/4677546-reformation-announces-secondary-offering-of-6m-shares-of-its-common-stock?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:48:13 -0500",
+     "title": "Grupo Aeroportuario del Sureste to merge with Inversiones y Técnicas Aeroportuarias",
+     "link": "https://seekingalpha.com/news/4677558-grupo-aeroportuario-del-sureste-to-merge-with-inversiones-y-tecnicas-aeroportuarias?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:08:08 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Reformation announces secondary offering of 6M shares of its common stock"
+     "zh": "Grupo Aeroportuario del Sureste to merge with Inversiones y Técnicas Aeroportuarias"
     },
     {
-     "title": "Tenaris plans to spend $580M to expand Bay City seamless pipe facility",
-     "link": "https://seekingalpha.com/news/4677547-tenaris-plans-to-spend-580m-to-expand-bay-city-seamless-pipe-facility?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:47:08 -0500",
+     "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+     "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:08:00 GMT",
+     "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+     "source": "MarketWatch",
+     "zh": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda"
+    },
+    {
+     "title": "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses",
+     "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+     "pubDate": "Mon, 30 Nov 2026 22:02:52 GMT",
+     "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+     "source": "CNBC",
+     "zh": "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses"
+    },
+    {
+     "title": "Cango Inc. GAAP EPS of $0.03 beats by $0.30, revenue of $27.12M misses by $4.91M",
+     "link": "https://seekingalpha.com/news/4677559-cango-inc-gaap-eps-of-0_03-beats-by-0_30-revenue-of-27_12m-misses-by-4_91m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:02:39 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Tenaris plans to spend $580M to expand Bay City seamless pipe facility"
+     "zh": "Cango Inc. GAAP EPS of $0.03 beats by $0.30, revenue of $27.12M misses by $4.91M"
+    },
+    {
+     "title": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties",
+     "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+     "pubDate": "Mon, 30 Nov 2026 22:00:35 GMT",
+     "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+     "source": "CNBC",
+     "zh": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties"
+    },
+    {
+     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+     "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:00:00 GMT",
+     "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+     "source": "MarketWatch",
+     "zh": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
+    },
+    {
+     "title": "Atlantic American to appeal Nasdaq's delisting decision over filing delays",
+     "link": "https://seekingalpha.com/news/4677557-atlantic-american-to-appeal-nasdaq-delisiting-decision-over-filing-delays?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:59:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Atlantic American to appeal Nasdaq's delisting decision over filing delays"
+    },
+    {
+     "title": "欧佩克+内部分歧难解 国际油价料录得6月以来首次月度下跌",
+     "link": "http://futures.eastmoney.com/news/11233,202611303943224363.html",
+     "pubDate": "Tue, 01 Dec 2026 05:58:30 +0800",
+     "summary": "国际油价录得6月以来首次月度下跌。此前，欧佩克+未能在周末举行的会议上就关键问题达成一致。 欧佩克+是由石油输出国组织（欧佩克）与俄罗斯等非欧佩克产油国组成的联盟，其原油产量约占全球原油总产量的四成。 截至发稿，布伦特原油2月 期货 价格下跌1.20%，至每桶90.68美元；美国西得克萨斯中质原油（WTI）1月 期货 价格下跌0.61%，至每桶82.57美元。 布伦特原油和WTI原油11月累计跌幅预计分别为18%和19% ，均录得6月以来首次月度下跌。 由于中东石油出口恢复，国际油价本月大幅下跌。不过，霍尔木兹海峡发生油轮遇袭事件，以及沙特阿拉伯能源设施和 港口 遭到袭击，限制了油价跌幅。 这",
+     "source": "东方财富资讯",
+     "zh": "欧佩克+内部分歧难解 国际油价料录得6月以来首次月度下跌"
+    },
+    {
+     "title": "Trump Media completes repurchase of $883.5M in outstanding convertible notes",
+     "link": "https://seekingalpha.com/news/4677543-trump-media-completes-repurchase-of-8835m-in-outstanding-convertible-notes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:58:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump Media completes repurchase of $883.5M in outstanding convertible notes"
+    },
+    {
+     "title": "Coherus surges as FDA approves US Loqtorzi manufacturing",
+     "link": "https://seekingalpha.com/news/4677551-coherus-surges-fda-approves-us-loqtorzi-manufacturing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:58:11 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Coherus surges as FDA approves US Loqtorzi manufacturing"
+    },
+    {
+     "title": "These were the worst-performing stocks during a November marked by market mood swings",
+     "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 21:56:00 GMT",
+     "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
+     "source": "MarketWatch",
+     "zh": "These were the worst-performing stocks during a November marked by market mood swings"
+    },
+    {
+     "title": "黄仁勋复职风波冲击董事会？英伟达据称考虑撤换董事",
+     "link": "http://stock.eastmoney.com/news/1768,202612013943376717.html",
+     "pubDate": "Tue, 01 Dec 2026 05:54:56 +0800",
+     "summary": "英伟达 考虑扩大董事会规模或撤换董事的消息传出后，该司股价转涨。后另一媒体称董事会未计划全面调整。黄仁勋11月离职11天后又复职令 英伟达 董事会被质疑缺乏对CEO实质性监督。本周一媒体指出，该司董事会成员结构老化，缺乏科技高管和资深CEO。 黄仁勋重新执掌 英伟达 CEO仅一周，围绕其闪电式离职与复职引发的公司治理争议，开始进一步波及董事会本身。 据Semafor报道，英伟达董事会正在考虑扩大董事会规模，或撤换部分现有董事，以此回应外界对其缺乏实质性监督能力的批评，目前该公司尚未启动正式程序，相关安排仍可能发生变化。此次潜在调整正值黄仁勋本周将赴美国国会作证，英伟达正面临来自美国两党的政策审",
+     "source": "东方财富股票",
+     "zh": "黄仁勋复职风波冲击董事会？英伟达据称考虑撤换董事"
+    },
+    {
+     "title": "补上新就业形态劳动者权益保障缺口",
+     "link": "http://finance.eastmoney.com/news/11362,202612013943377131.html",
+     "pubDate": "Tue, 01 Dec 2026 05:54:13 +0800",
+     "summary": "把新就业形态劳动者权益保障纳入法治化轨道，意味着劳动保障制度不仅要覆盖传统雇佣关系，还要适配平台经济催生的新型用工形态。人力资源社会保障部近期发布《新就业形态劳动者权益保障办法（征求意见稿）》，围绕算法劳动规则、用工主体责任、基本劳动权益等重点领域，提出系统性的制度安排。这一部署抓住了平台经济规范健康发展的关键环节，对于保障千万平台从业者基本权益、推动劳动法律法规与时俱进具有重要意义。 当前， 数字经济 深入发展，平台就业规模持续扩大，外卖骑手、 网约车 司机、网络主播等新就业形态劳动者已成为城市运转不可或缺的力量。与此同时，算法时效困局、用工归属不明、权益保障缺位、维权举证困难等问题日益凸显",
+     "source": "东方财富股票",
+     "zh": "补上新就业形态劳动者权益保障缺口"
+    },
+    {
+     "title": "智能工厂拓宽制造业版图",
+     "link": "http://finance.eastmoney.com/news/11219,202612013943377071.html",
+     "pubDate": "Tue, 01 Dec 2026 05:54:12 +0800",
+     "summary": "工业和信息化部等6部门日前公布新一批34家领航级智能工厂培育名单。至此，我国已累计培育 49家领航级智能工厂 ，覆盖装备制造、原材料、 电子 信息、消费品等重点行业，集中展现了新一代信息技术与先进制造技术深度融合的成果。 智能工厂是制造业数字化转型、智能化升级的主战场。自2024年起，我国把智能工厂分为基础级、先进级、卓越级和领航级4个层级开展梯度培育。作为这一体系的最高层级，领航级智能工厂通过验证前沿技术路径、探索未来制造模式、引领行业创新变革，肩负起推动新一代智能制造发展的重要使命。 它不仅是技术迭代的试验场，更是培育新质生产力、建设制造强国的重要抓手。 人工智能 技术是领航级智能工厂探索",
+     "source": "东方财富股票",
+     "zh": "智能工厂拓宽制造业版图"
+    },
+    {
+     "title": "AI不只让家居家电“更聪明”",
+     "link": "http://finance.eastmoney.com/news/1354,202612013943376987.html",
+     "pubDate": "Tue, 01 Dec 2026 05:54:12 +0800",
+     "summary": "不久前，国家 人工智能 应用中试基地（家居家电方向）在山东青岛启动建设。该基地推动家居家电行业的AI创新从过去的“单打独斗”走向全行业“联合攻坚”，将我国丰富的家庭场景优势转化为技术与标准优势。 人工智能 赋能家居家电产业，不仅有助于重构生产方式、产品形态和消费模式，也是顺应全球AI竞争从模型比拼转向场景落地的重要抓手。 从我国产业实践看， 人工智能 的赋能，不仅让家居家电“更聪明”，还呈现出一些鲜明特征。技术形态上，产业从单品智能迈向全屋主动智能；价值形态上，从卖硬件转向“卖硬件+算法+服务”；产业形态上，从少数龙头领跑转向全行业协同赋能，加速互联互通标准落地。 这些变化正在重塑产业链价值，",
+     "source": "东方财富股票",
+     "zh": "AI不只让家居家电“更聪明”"
+    },
+    {
+     "title": "智联东盟 共享福祉     \r\n\t                             广西积极推动中国—东盟人工智能务实合作",
+     "link": "http://finance.eastmoney.com/news/11219,202612013943377214.html",
+     "pubDate": "Tue, 01 Dec 2026 05:54:10 +0800",
+     "summary": "人工智能 是引领新一轮科技革命和产业变革的战略性技术，也是增进人类共同福祉的重要力量。近年来，我国在发展 人工智能 过程中，始终坚持以人为本、向上向善、普惠包容，高度重视与各国共享 人工智能 发展福祉。在2026世界人工智能大会暨人工智能全球治理高级别会议上我国提出，中国愿以更加开放的姿态、更加务实的行动、更加长远的目光，同各方一道把握和应对人工智能发展的机遇和挑战，携手共创人类社会更加美好的未来。 广西与东盟陆海相邻，是我国面向东盟开放合作的前沿和窗口。自治区党委、政府把面向东盟的人工智能合作作为服务国家周边外交、服务构建中国—东盟命运共同体的重要抓手，坚持高标准建设中国—东盟国家人工智能应",
+     "source": "东方财富股票",
+     "zh": "智联东盟 共享福祉     \r\n\t                             广西积极推动中国—东盟人工智能务实合作"
+    },
+    {
+     "title": "Postmedia Network Canada Corp. reports Q4 results",
+     "link": "https://seekingalpha.com/news/4677556-postmedia-network-canada-corp-reports-q4-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 16:53:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Postmedia Network Canada Corp. reports Q4 results"
+    },
+    {
+     "title": "美股见底信号+1？11月内部人士买卖比创18个月新高",
+     "link": "http://stock.eastmoney.com/news/11228,202611303943279431.html",
+     "pubDate": "Tue, 01 Dec 2026 05:52:09 +0800",
+     "summary": "就在美股多头旗帜 摩根士丹利 高喊“新一轮上涨行情正在启动”之际，又有新的利好信号闪烁：在标普500指数一度跌入回调区间的11月，上市公司 内部人士正在以近18个月未见的程度买入自家股票 。 据媒体援引Washington&nbsp;Service汇编的数据显示，11月至今，约585家公司出现内部人士买入自家股票的交易，推动 买卖比升至0.56 。上一次出现如此高的水平是在2025年5月，当时美股刚刚经历关税风波的混乱，引发标普500指数急跌后反弹。 作为背景，在美股的内部人士交易中，卖方数量通常多于买方，因为高管通常需要减持股票“补贴家用”。因此，这些最了解公司业务的人自掏腰包买入，可以被视",
+     "source": "东方财富股票",
+     "zh": "美股见底信号+1？11月内部人士买卖比创18个月新高"
+    },
+    {
+     "title": "US tech stocks rise at end of bruising month",
+     "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+     "pubDate": "Mon, 30 Nov 2026 21:51:01 GMT",
+     "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
+     "source": "Financial Times",
+     "zh": "US tech stocks rise at end of bruising month"
+    },
+    {
+     "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+     "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 21:50:00 GMT",
+     "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
+     "source": "MarketWatch",
+     "zh": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear."
+    },
+    {
+     "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
+     "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 21:48:00 GMT",
+     "summary": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
+     "source": "MarketWatch",
+     "zh": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it."
     },
     {
      "title": "四部门重磅发布！《生物制造产业发展“十五五”规划》及解读来了",
      "link": "http://finance.eastmoney.com/news/1350,202611303943348766.html",
      "pubDate": "Tue, 01 Dec 2026 05:42:57 +0800",
      "summary": "工业和信息化部等四部门11月30日对外发布《生物制造产业发展“十五五”规划》。《规划》提出，到2030年，我国生物制造产值规模力争 较“十四五”末翻一番 ，产业体系完整性、先进性进一步提升，成为重要生产方式。重点生产企业研发投入强度达5%，形成一批在全球率先产业化并实现10亿元产值的创新型产品。培育形成10个年营业收入超500亿元、20个年营业收入超百亿元的特色产业集聚区。新产品上市周期明显加快，制修订20项以上基础通用标准、100项以上产品标准，培育一批知名品牌。 生物制造是利用微生物、细胞、酶等生命体或生物活性成分制造目标物质的生产方式，可广泛用于食品、制药、 化妆品 、 新材料 等领域，",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "四部门重磅发布！《生物制造产业发展“十五五”规划》及解读来了"
-    },
-    {
-     "title": "Westgate Energy reports Q3 results",
-     "link": "https://seekingalpha.com/news/4677553-westgate-energy-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:41:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Westgate Energy reports Q3 results"
-    },
-    {
-     "title": "新兴市场股票指数连续第三个月下跌 创2024年以来最长月连跌记录",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943374514.html",
-     "pubDate": "Tue, 01 Dec 2026 05:38:55 +0800",
-     "summary": "新兴市场股票指数连续第三个月下跌，创2024年以来最长月连跌记录。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "新兴市场股票指数连续第三个月下跌 创2024年以来最长月连跌记录"
-    },
-    {
-     "title": "Majestic Gold GAAP EPS of $0.00, revenue of $85.2M",
-     "link": "https://seekingalpha.com/news/4677552-majestic-gold-gaap-eps-of-0_00-revenue-of-85_2m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:38:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Majestic Gold GAAP EPS of $0.00, revenue of $85.2M"
-    },
-    {
-     "title": "SM Energy declares $0.22 dividend",
-     "link": "https://seekingalpha.com/news/4677550-sm-energy-declares-0_22-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:37:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SM Energy declares $0.22 dividend"
-    },
-    {
-     "title": "Triumph Bancorp, Inc. 7.125 DP SH PF C declares $0.4452 dividend",
-     "link": "https://seekingalpha.com/news/4677549-triumph-bancorp-inc-7_125-dp-sh-pf-c-declares-0_4452-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 16:36:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Triumph Bancorp, Inc. 7.125 DP SH PF C declares $0.4452 dividend"
     },
     {
      "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
@@ -2306,44 +2410,12 @@ window.INDUSTRY_DATA = {
      "zh": "Micron’s stock took a beating in November. Here’s how December could change its fortunes."
     },
     {
-     "title": "也门胡塞武装称袭击沙特一天然气站",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943374217.html",
-     "pubDate": "Tue, 01 Dec 2026 05:34:54 +0800",
-     "summary": "当地时间11月30日晚，也门胡塞武装发表声明称，胡塞武装对沙特海米斯穆谢特一处 天然气 站实施袭击，目标遭到精确直接打击，并引发大规模火灾。胡塞武装还表示，此次袭击是对沙特持续袭击也门 天然气 站及民用设施的回应。 当晚，沙特主导的多国联军发言人表示，也门胡塞武装发射 无人机 ，企图袭击位于沙特南部城市海米斯穆谢特的国家 天然气 站。发言人称，现场发生小规模火灾，天然气站的运营未受影响，未造成平民伤亡。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装称袭击沙特一天然气站"
-    },
-    {
-     "title": "国际油价11月30日涨跌不一",
-     "link": "http://finance.eastmoney.com/news/11233,202612013943373837.html",
-     "pubDate": "Tue, 01 Dec 2026 05:33:24 +0800",
-     "summary": "国际油价11月30日涨跌不一，截至当天收盘，纽约商品交易所1月交货的轻质原油 期货 价格下跌68美分，收于每桶82.40美元，跌幅为0.82%；1月交货的伦敦布伦特原油 期货 价格上涨22美分，收于每桶95.66美元，涨幅为0.23%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "国际油价11月30日涨跌不一"
-    },
-    {
-     "title": "欧洲三大股指收盘小幅下跌，德国DAX指数跌0.27%",
-     "link": "http://finance.eastmoney.com/news/1438,202612013943373933.html",
-     "pubDate": "Tue, 01 Dec 2026 05:33:23 +0800",
-     "summary": "当地时间11月30日，欧洲三大股指收盘小幅下跌，德国DAX指数跌0.27%报25373.68点，法国CAC40指数跌0.07%报8150.11点，英国富时100指数跌0.03%报10695.16点。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "欧洲三大股指收盘小幅下跌，德国DAX指数跌0.27%"
-    },
-    {
-     "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-     "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:30:00 GMT",
-     "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
-     "source": "MarketWatch",
-     "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
-    },
-    {
-     "title": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond",
-     "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:27:00 GMT",
-     "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
-     "source": "MarketWatch",
-     "zh": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond"
+     "title": "12月1日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "http://finance.eastmoney.com/news/1621,202612013943320111.html",
+     "pubDate": "Tue, 01 Dec 2026 05:30:48 +0800",
+     "summary": "12月1日(星期二)，今日报刊头条主要内容精华如下： 上海证券报 优化类“平准基金”功能 持续增强“国家队”稳市底气 11月27日召开的国务院常务会议提出，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量。在业内人士看来，国常会提出“‘国家队’稳市作用”“类‘平准基金’功能”等，表明相关稳市机制从应急性举措转向常态化、制度化安排，并释放出存量与增量政策协同发力、稳市工具箱持续充实的积极信号，增强“国家队”稳市底气。 外资机构展望2027年中国股市：盈利驱动上行 均衡配置成",
+     "source": "东方财富资讯",
+     "zh": "12月1日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
     },
     {
      "title": "Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响",
@@ -2362,20 +2434,12 @@ window.INDUSTRY_DATA = {
      "zh": "11月大宗商品全线下挫：油价6月以来首次月度下跌，铜价创十五年最差月度表现"
     },
     {
-     "title": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
-     "link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:19:00 GMT",
-     "summary": "Elon Musk doesn’t have majority voting control of Tesla, but he likely would gain control over a combined entity, analysts say.",
-     "source": "MarketWatch",
-     "zh": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks"
-    },
-    {
-     "title": "Bloom Energy’s stock could more than double from here, this analyst says",
-     "link": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:17:00 GMT",
-     "summary": "More regulation is not necessarily a negative for Bloom, according to UBS.",
-     "source": "MarketWatch",
-     "zh": "Bloom Energy’s stock could more than double from here, this analyst says"
+     "title": "东方财富财经早餐 12月1日周二",
+     "link": "http://finance.eastmoney.com/news/1344,202611303943214321.html",
+     "pubDate": "Tue, 01 Dec 2026 05:17:12 +0800",
+     "summary": "每日精选 部分腿式 机器人 相关物项实施出口管制： 商务部、海关总署公告2026年第63号， 公布对部分腿式 机器人 相关物项实施出口管制的决定 。公告自2026年12月29日起正式实施。出口经营者出口上述物项应当依照《中华人民共和国出口管制法》《中华人民共和国两用物项出口管制条例》的相关规定向国务院商务主管部门申请许可。 生物制造产业发展“十五五”规划 ： 工信部等四部门11月30日对外发布《生物制造产业发展“十五五”规划》。规划提出，到2030年， 我国生物制造产值规模力争较“十四五”末翻一番，产业体系完整性、先进性进一步提升 ，成为重要生产方式。重点生产企业研发投入强度达5%，形成一批在",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 12月1日周二"
     },
     {
      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
@@ -2386,12 +2450,12 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs"
     },
     {
-     "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:15:00 GMT",
-     "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-     "source": "MarketWatch",
-     "zh": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?"
+     "title": "全球市场：美股三大指数收涨 纳指涨超1% Anthropic大涨15.86%",
+     "link": "http://stock.eastmoney.com/news/11784,202612013943370442.html",
+     "pubDate": "Tue, 01 Dec 2026 05:15:37 +0800",
+     "summary": "美股市场： 美股三大指数11月30日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨48.79点，收于50823.73点，涨幅为0.1%； 标准普尔 500种股票指数上涨47.24点，收于7344.73点，涨幅为0.65%； 纳斯达克 综合 指数上涨349.71点，收于24479.21点，涨幅为1.45%。11月，纳指累跌3.77%，标普500指数累跌3.10%，道指累跌1.83%，纳指、标普500指数月线2连跌。 “科技七巨头”整体上涨，内部走势分化。 谷歌-A 涨7.35%， 特斯拉 涨3.43%， 亚马逊 涨1.82%， 英伟达 涨1.37%，Meta涨0.72%， 微软 跌1",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数收涨 纳指涨超1% Anthropic大涨15.86%"
     },
     {
      "title": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
@@ -2400,78 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
      "source": "CNBC",
      "zh": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview"
-    },
-    {
-     "title": "Bloom Energy暴涨！SpaceX拟采用其燃料电池，总容量达4.3吉瓦",
-     "link": "https://wallstreetcn.com/articles/3787026",
-     "pubDate": "Tue, 01 Dec 2026 05:09:25 +0800",
-     "summary": "SpaceX计划在其德克萨斯州星际基地（Starbase）的超算设施引入Bloom Energy Corp.的燃料电池系统，总装机容量相当于逾四座传统核电站，这一尚未公开披露的合作关系由此首次浮出水面。 据彭博， SpaceX于11月13日向德克萨斯州环境质量委员会提交的空气质量许可申请显示，该设施Bloom Energy燃料电池的装机容量约为4.3吉瓦，相当于四座传统核反应堆的发电能力。 SpaceX在申请中披露，该数据中心的用途是为其计划中的Starmind轨道数据中心卫星网络训练人工智能模型。 上周，美国联邦通信委员会（FCC）已批准SpaceX为Starmind项目发射100万颗卫星。",
-     "source": "华尔街见闻",
-     "zh": "Bloom Energy暴涨！SpaceX拟采用其燃料电池，总容量达4.3吉瓦"
-    },
-    {
-     "title": "美股三大指数集体收涨 英伟达11月累跌超25%、苹果月线五连涨",
-     "link": "http://finance.eastmoney.com/news/1345,202611303943215634.html",
-     "pubDate": "Tue, 01 Dec 2026 05:00:29 +0800",
-     "summary": "美东时间周一，美股三大指数上涨，截至收盘，纳指涨1.45%，11月累跌3.77%；标普500指数涨0.64%，11月累跌3.11%；道指涨0.09%，11月累跌1.83%。其中，纳指、标普500指数月线2连跌。 英伟达 涨超1%，11月累跌超25%，创2022年4月以来最大单月跌幅。 苹果 跌超1%，11月累涨超2%，月线五连涨。 存储芯片 股持续走强，但11月仍是以大跌为主。 西部数据 涨超10%，11月累跌12.15%； 希捷科技 涨超10%，11月累跌12.56%； 美光科技 涨超6%，11月累跌21.96%； SK海力士 涨超6%，11月累跌14.58%； 闪迪 涨超5%，11月累跌3",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体收涨 英伟达11月累跌超25%、苹果月线五连涨"
-    },
-    {
-     "title": "Netflix taps seasoned WBD execs for new film label",
-     "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-     "pubDate": "Mon, 30 Nov 2026 20:58:36 GMT",
-     "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
-     "source": "CNBC",
-     "zh": "Netflix taps seasoned WBD execs for new film label"
-    },
-    {
-     "title": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片",
-     "link": "http://stock.eastmoney.com/news/1416,202612013943369896.html",
-     "pubDate": "Tue, 01 Dec 2026 04:46:55 +0800",
-     "summary": "英伟达 当地时间周一表示，未来四年将向以色列AI 数据中心 供应 超过20万颗 人工智能 (AI)芯片 ，帮助该国扩充本土算力资源，以满足训练和运行AI模型的需求。 根据这项基础设施建设计划，四家AI云服务及 数据中心 基础设施企业——Crusoe、Highrise AI、Nebius和SDS AI——已采购 英伟达 芯片，以及配套网络设备和软件，并计划分阶段在以色列当地 数据中心 部署相关设备，整个项目预计于 2030年前完成 。 英伟达 并未披露此次交易的具体金额，但整个基础设施建设项目预计耗资数十亿美元。 随着 AI应用 迅速普及，训练和运行大型AI模型所需的算力规模不断扩大，而以色列目",
-     "source": "东方财富资讯",
-     "zh": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片"
-    },
-    {
-     "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-     "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-     "pubDate": "Mon, 30 Nov 2026 19:55:38 GMT",
-     "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
-     "source": "CNBC",
-     "zh": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving"
-    },
-    {
-     "title": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties",
-     "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-     "pubDate": "Mon, 30 Nov 2026 19:51:29 GMT",
-     "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
-     "source": "CNBC",
-     "zh": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties"
-    },
-    {
-     "title": "OpenAI提议为超级智能设定能力上限，要求保障措施先行",
-     "link": "https://wallstreetcn.com/articles/3787023",
-     "pubDate": "Tue, 01 Dec 2026 03:51:09 +0800",
-     "summary": "OpenAI联合创始人Sam Altman与Greg Brockman提出对AI的超级智能水平设定上限，并要求在突破每一个能力阈值之前，必须证明已具备充分的保障措施。 11月30日，OpenAI联合创始人Sam Altman与Greg Brockman联合发文《People must remain in control of the future》，提出 应对超级智能的能力相对于人类的程度设定不断演进的限制，并要求AI开发商在突破特定能力阈值前提供充分保障措施证明。 根据这份声明，OpenAI认为， 即便是经过完美对齐的AI系统，一旦其能力远超人类理解范围，也可能超出人类控制。 公司明确表示：",
-     "source": "华尔街见闻",
-     "zh": "OpenAI提议为超级智能设定能力上限，要求保障措施先行"
-    },
-    {
-     "title": "伊拉克否认考虑退出欧佩克，称产能评估分歧不构成与沙特的争端",
-     "link": "https://wallstreetcn.com/articles/3787022",
-     "pubDate": "Tue, 01 Dec 2026 02:58:47 +0800",
-     "summary": "伊拉克与沙特阿拉伯围绕石油产能评估的分歧，将欧佩克+联盟内部的深层矛盾推至台前。 周一，路透社消息人士披露伊拉克正考虑暂停乃至退出欧佩克成员资格后， 伊拉克石油部随即发表声明予以否认，称相关报道\"不能反映欧佩克近期部长级会议的实际情况和结果\"，并强调其在产能评估问题上的立场\"纯属技术性\"，不构成与沙特的争端。 这场风波源于周日欧佩克+会议上的僵局——由于伊拉克阻止通过产能评估，各方未能就2027年产出政策达成共识。 伊拉克副总理Mohsen al-Mandalawi周一表示， 该国正寻求将石油生产配额提升至每日590万桶。伊拉克方面认为，欧佩克对其产能的初步评估值——每日490万桶——过低，并",
-     "source": "华尔街见闻",
-     "zh": "伊拉克否认考虑退出欧佩克，称产能评估分歧不构成与沙特的争端"
-    },
-    {
-     "title": "美股暴跌之际，企业高管逆势抄底，内部人买入比例创18个月新高",
-     "link": "https://wallstreetcn.com/articles/3787018",
-     "pubDate": "Tue, 01 Dec 2026 02:58:35 +0800",
-     "summary": "美股11月遭遇罕见重挫，但至少有一类投资者选择逆势加仓——上市公司高管。内部人士买入与卖出的比率升至2025年5月以来最高水平，市场将其解读为对企业基本面的信心投票，但分析师对这一信号能否预示市场触底仍存在分歧。 据华盛顿服务公司数据，本月迄今已有至少585家公司的内部人士买入本公司股票，买卖比率升至0.56。这是自特朗普关税政策引发市场剧烈震荡以来的最高值。 与此同时，标普500指数本月跌幅一度逼近2008年以来最差11月表现，科技巨头股价短暂跌入熊市区间。 此番抄底潮与机构和散户投资者的行为形成鲜明反差。 来自Vanda Research的数据显示，散户对个股（剔除英伟达和Anthropi",
-     "source": "华尔街见闻",
-     "zh": "美股暴跌之际，企业高管逆势抄底，内部人买入比例创18个月新高"
     }
    ]
   },

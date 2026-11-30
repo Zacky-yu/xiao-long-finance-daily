@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 21:25:44",
+ "generated_at": "2026/11/30 21:31:47",
  "recent_days": 7,
  "industries": [
   {
@@ -266,12 +266,36 @@ window.INDUSTRY_DATA = {
      "zh": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes"
     },
     {
+     "title": "COM Express Basic Type 7 module runs on Intel Atom P6900",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 11:14:05 +0000",
+     "summary": "Advantech will be using Intel Atom P6900 processors in a COM Express Basic Type 7 module due in 2027, the SOM-5994. The embedded computing and edge AI specialist says the […] The post COM Express Basic Type 7 module runs on Intel Atom P6900 appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "COM Express Basic Type 7 module runs on Intel Atom P6900"
+    },
+    {
+     "title": "Siemens combines AI agents with physics-based simulation",
+     "link": "https://www.electronicsweekly.com/news/products/software-products/siemens-combines-ai-agents-with-physics-based-simulation-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 10:46:36 +0000",
+     "summary": "The HyperLynx Agentic toolkit combines domain-specific AI agents and physics-based physics-based signal and power integrity simulation to accelerate system verification, says Siemens. As designs increase in speed from 112G and […] The post Siemens combines AI agents with physics-based simulation app",
+     "source": "Electronics Weekly",
+     "zh": "Siemens combines AI agents with physics-based simulation"
+    },
+    {
      "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
      "link": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html",
      "pubDate": "Mon, 30 Nov 2026 10:19:28 GMT",
      "summary": "SK Hynix is aiming to begin construction of a DRAM fab at Intel's semiconductor campus in New Albany, Ohio, by the end of 2026 to take advantage of US investment tax incentives, South Korea's Maeil Business Newspaper reported on November 30, citing industry sources.",
      "source": "DIGITIMES",
      "zh": "SK Hynix eyes year-end start for Ohio DRAM fab"
+    },
+    {
+     "title": "Iridium launches D2D satellite connectivity via NB-IoT chipsets",
+     "link": "https://www.electronicsweekly.com/news/business/iridium-launches-d2d-satellite-connectivity-via-nb-iot-chipsets-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 10:07:45 +0000",
+     "summary": "Iridium, the mobile satellite network operator, is claiming a world’s first for a 3GPP standards-based NB-IoT (Narrowband Internet of Things) and D2D (device-to-device) service with global coverage. Using the company’s […] The post Iridium launches D2D satellite connectivity via NB-IoT chipsets appe",
+     "source": "Electronics Weekly",
+     "zh": "Iridium launches D2D satellite connectivity via NB-IoT chipsets"
     },
     {
      "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
@@ -352,6 +376,30 @@ window.INDUSTRY_DATA = {
      "summary": "Unique instructions promise differentiation, but rigid kernels and fragmented toolchains can trap users. The post Balancing Customization And Standardization In RISC-V Designs appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Balancing Customization And Standardization In RISC-V Designs"
+    },
+    {
+     "title": "Samsung to launch humanoid robot at CES",
+     "link": "https://www.electronicsweekly.com/news/business/samsung-tolaunch-humanoid-robot-at-ces-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 06:15:04 +0000",
+     "summary": "Last Thursday, Samsung had a board presentation of its humanoid robot, which it intends to launch at CES in January. Samsung co-CEO TM Roh attended the demo, which showed off […] The post Samsung to launch humanoid robot at CES appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Samsung to launch humanoid robot at CES"
+    },
+    {
+     "title": "DRAM demand may weaken",
+     "link": "https://www.electronicsweekly.com/news/business/dram-demand-weakening-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 06:10:24 +0000",
+     "summary": "TrendForce sees “a slight slowdown in overall DRAM procurement momentum”. Issues affecting a possible slowdown are: concerns that the outcome of the US midterms could affect the pace of future […] The post DRAM demand may weaken appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM demand may weaken"
+    },
+    {
+     "title": "Farnell adds Pickering reed relays",
+     "link": "https://www.electronicsweekly.com/news/business/distribution/farnell-adds-pickering-reed-relays-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 06:08:42 +0000",
+     "summary": "Farnell has added Pickering Electronics’ Series 125 ultra-high-density reed relay family to its product portfolio, giving engineers access to compact switching solutions designed for demanding test and measurement applications. The […] The post Farnell adds Pickering reed relays appeared first on El",
+     "source": "Electronics Weekly",
+     "zh": "Farnell adds Pickering reed relays"
     },
     {
      "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "PCIe SVC; co-packaged optics; liquid-cooled data center model; LUT-GEMM; automotive traceability. The post Blog Review: Nov. 25 appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Blog Review: Nov. 25"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Nov. 25",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/",
-     "pubDate": "Wed, 25 Nov 2026 08:01:01 +0000",
-     "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The post Chip Industry T",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
-    },
-    {
-     "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, is expanding its GaN laser product roadmap into surface-emitting lasers, adding a potential new product platform that complements its established edge-emitting laser bu",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass expands GaN laser product roadmap to surface-emitting lasers"
-    },
-    {
-     "title": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aoi-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 13:27:04 GMT",
-     "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
-     "source": "Semiconductor Today",
-     "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
     }
    ]
   },
@@ -634,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Cyber Monday 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more",
+     "link": "https://electrek.co/2026/11/30/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/",
+     "pubDate": "Mon, 30 Nov 2026 13:25:20 +0000",
+     "summary": "We’re at the end of the month, and Amazon’s Cyber Monday Sale is going strong, which means you’ve got a short while longer to jump on November’s collection of the best Green Deal prices of the year before the savings train is far out of reach. Many of the Black Friday deals we’ve collected are conti",
+     "source": "Electrek",
+     "zh": "Cyber Monday 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more"
+    },
+    {
      "title": "802 kWh battery, 447 mile range, and 20 more on order – Scania R45 rolls on",
      "link": "https://electrek.co/2026/11/30/802-kwh-battery-447-mile-range-and-20-more-on-order-scania-r45-rolls-on/",
      "pubDate": "Mon, 30 Nov 2026 12:38:58 +0000",
@@ -744,14 +760,6 @@ window.INDUSTRY_DATA = {
      "summary": "SANY became the latest heavy equipment manufacturer to set its sights on Moon-based mining this week at bauma China 2026, where the company outlined an ambitious vision for robotic equipment assets designed especially for its extraterrestrial exploits. more…",
      "source": "Electrek",
      "zh": "Moon mission: SANY the latest equipment brand to announce lunar ambitions"
-    },
-    {
-     "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
-     "link": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/",
-     "pubDate": "Sun, 29 Nov 2026 15:28:49 +0000",
-     "summary": "I’ve tested a lot of weird and wonderful cycling accessories over the years . Some are genuinely useful innovations, while others are solutions desperately searching for a problem. When I first heard about TriEye sunglasses, which feature tiny integrated rearview mirrors that let cyclists see what’s",
-     "source": "Electrek",
-     "zh": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them"
     },
     {
      "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
@@ -1314,36 +1322,12 @@ window.INDUSTRY_DATA = {
      "zh": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune"
     },
     {
-     "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-     "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-     "pubDate": "Mon, 30 Nov 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 November 30 – Supermoon Before Star Cluster"
-    },
-    {
-     "title": "Alpenglow Bathes Himalayas in Gold",
-     "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-     "pubDate": "Mon, 30 Nov 2026 05:01:00 +0000",
-     "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-     "source": "NASA",
-     "zh": "Alpenglow Bathes Himalayas in Gold"
-    },
-    {
      "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
      "link": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
      "pubDate": "Sun, 29 Nov 2026 22:40:57 +0000",
      "summary": "Pakistan's Muhammad Zeeshan Ali, the first international astronaut ever to visit China's Tiangong space station, returned to Earth today (Nov. 29), along with two Chinese colleagues.",
      "source": "Space.com",
      "zh": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)"
-    },
-    {
-     "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-     "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-     "pubDate": "Sun, 29 Nov 2026 20:17:39 +0000",
-     "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carry",
-     "source": "NASA",
-     "zh": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25"
     },
     {
      "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
@@ -1368,14 +1352,6 @@ window.INDUSTRY_DATA = {
      "summary": "Could Avengers: Doomsday give us live-action Marvel Zombies? I'm hoping against hope and with this $4.99 Disney+ / Hulu Black Friday deal you can explore a whole multiverse of MCU weirdness.",
      "source": "Space.com",
      "zh": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday"
-    },
-    {
-     "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-     "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-     "pubDate": "Sun, 29 Nov 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
     },
     {
      "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
@@ -1410,28 +1386,12 @@ window.INDUSTRY_DATA = {
      "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
     },
     {
-     "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-     "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-     "pubDate": "Sat, 28 Nov 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph"
-    },
-    {
      "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
      "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
      "pubDate": "Fri, 27 Nov 2026 15:35:22 +0000",
      "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting […] The post Governments Invest $71.8B in Space Defense as Militarization of Space Accel",
      "source": "SpaceNews",
      "zh": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates"
-    },
-    {
-     "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-     "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-     "pubDate": "Fri, 27 Nov 2026 15:01:00 +0000",
-     "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System",
-     "source": "NASA",
-     "zh": "Artemis III Astronaut Andre Douglas Visits VAB"
     },
     {
      "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
@@ -1520,6 +1480,30 @@ window.INDUSTRY_DATA = {
      "summary": "Quantum Space is the latest space company to go public this year, closing its merger with SPAC Inflection Point on Monday. The post Quantum Space Goes Public as SPACs Return appeared first on Payload .",
      "source": "Payload",
      "zh": "Quantum Space Goes Public as SPACs Return"
+    },
+    {
+     "title": "Report Urges Congress to Designate Space as Critical Infrastructure",
+     "link": "https://payloadspace.com/report-urges-congress-to-designate-space-as-critical-infrastructure/",
+     "pubDate": "Tue, 24 Nov 2026 13:08:12 +0000",
+     "summary": "The report’s top recommendation to Congress is to designate space-based systems as the 17th critical infrastructure sector. The post Report Urges Congress to Designate Space as Critical Infrastructure appeared first on Payload .",
+     "source": "Payload",
+     "zh": "Report Urges Congress to Designate Space as Critical Infrastructure"
+    },
+    {
+     "title": "SpaceX launches classified payload for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
+     "pubDate": "Mon, 23 Nov 2026 22:21:32 +0000",
+     "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches classified payload for the U.S. Space Force"
+    },
+    {
+     "title": "Arianespace launches 36 Amazon Leo sats amid rocket crunch",
+     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
+     "pubDate": "Mon, 23 Nov 2026 22:14:49 +0000",
+     "summary": "The Leo Europe 4 mission is the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana happened at 8:14 a.m. Kourou Time (6:14 a.m. EST / 1114 UTC) at the end of the launch window.",
+     "source": "Spaceflight Now",
+     "zh": "Arianespace launches 36 Amazon Leo sats amid rocket crunch"
     }
    ]
   },
@@ -1773,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "苹果推出全新（RED）系列产品：含 AirPods Max 2、Apple Watch Series 12 等",
      "link": "https://www.ithome.com/1/034/715.htm",
      "pubDate": "Mon, 30 Nov 2026 13:11:55 GMT",
-     "summary": "IT之家 11 月 30 日消息，苹果发布新闻稿，宣布推出全新（RED）系列产品，包括 AirPods Max 2、Apple Watch Series 12、HomePod mini 2、AirPods Pro 3 配腕带，以及配红色精织斜纹钥匙扣的 AirTag。 AirPods Max 2：国行售价 3999 元 HomePod mini 2：国行售价 1099 元 Apple Watch Series 12 AirPods Pro 3 配腕带：国行售价 2049 元 配红色精织斜纹钥匙扣的 AirTag：国行售价 499 元",
+     "summary": "IT之家 11 月 30 日消息，苹果发布新闻稿，宣布推出全新（RED）系列产品，包括 AirPods Max 2、Apple Watch Series 12、HomePod mini 2、配腕带的 AirPods Pro 3，以及配红色精织斜纹钥匙扣的 AirTag。 IT之家附产品介绍与价格： AirPods Max 2（银色）：国行售价 3999 元 HomePod mini 2（红色）：国行售价 1099 元 Apple Watch Series 12 配运动型表带（RED）：国行未上架该表带 配腕带的 AirPods Pro 3：国行售价 2049 元 配红色精织斜纹钥匙扣的 Air",
      "source": "IT之家",
      "zh": "苹果推出全新（RED）系列产品：含 AirPods Max 2、Apple Watch Series 12 等"
     },
@@ -1978,10 +1962,18 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Fairphone 6 and 6 Plus get Android 17 update, Fairphone 5 to skip Android 16",
+     "link": "https://www.androidauthority.com/fairphone-6-6-plus-android-17-update-3741264/",
+     "pubDate": "Mon, 30 Nov 2026 13:24:32 +0000",
+     "summary": "Fairphone delivers its fastest major Android upgrade yet.",
+     "source": "Android Authority",
+     "zh": "Fairphone 6 and 6 Plus get Android 17 update, Fairphone 5 to skip Android 16"
+    },
+    {
      "title": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more",
      "link": "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/",
      "pubDate": "Mon, 30 Nov 2026 13:19:06 +0000",
-     "summary": "As expected, Apple has today officially released its new lineup of (RED) products, combining striking looks with fundraising for the global effort to end AIDS. The star of the show is an extremely vivid red HomePod mini 2, with a color-matched woven power cord to go with the mesh fabric … more…",
+     "summary": "As expected, Apple has today officially released its new lineup of (RED) products, combining striking looks with fundraising for the global effort to end AIDS. It follows two earlier reports , one of which had an accurate photo of the box for the new HomePod mini. The star of the show is that extrem",
      "source": "9to5Mac",
      "zh": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more"
     },
@@ -2064,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "Save $320 on Roborock's 2026 robot vacuum and mop with 18,500Pa suction and hot-water mop washing.",
      "source": "Android Authority",
      "zh": "Roborock Qrevo S Pro robot vacuum drops to a record-low $379.99"
-    },
-    {
-     "title": "Soundcore Liberty Buds 2 get their first discount on Amazon",
-     "link": "https://www.androidauthority.com/soundcore-liberty-buds-2-deal-3741000/",
-     "pubDate": "Mon, 30 Nov 2026 11:22:20 +0000",
-     "summary": "Anker's compact noise canceling earbuds with LDAC and 46 hours of battery are $20 off for the first time.",
-     "source": "Android Authority",
-     "zh": "Soundcore Liberty Buds 2 get their first discount on Amazon"
     },
     {
      "title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship",
@@ -2226,6 +2210,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Amerigo to buy back up to 14M shares",
+     "link": "https://seekingalpha.com/news/4677285-amerigo-to-buy-back-up-to-14m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 08:22:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Amerigo to buy back up to 14M shares"
+    },
+    {
+     "title": "Quanome surges 25% on XDT's $202M AI computing deal with InferClear",
+     "link": "https://seekingalpha.com/news/4677292-quanome-surges-25-on-xdts-202m-ai-computing-deal-with-inferclear?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 08:21:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Quanome surges 25% on XDT's $202M AI computing deal with InferClear"
+    },
+    {
      "title": "Food phenomenon: Uncrustables is a billion-dollar brand and still growing",
      "link": "https://seekingalpha.com/news/4677239-food-phenomenon-uncrustables-is-a-billion-dollar-brand-and-still-growing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 30 Nov 2026 08:18:56 -0500",
@@ -2242,14 +2242,6 @@ window.INDUSTRY_DATA = {
      "zh": "三星计划明年1月公开展示首款人形机器人"
     },
     {
-     "title": "名家汇：截至11月20日最新股东户数2.30万户，较上期减少4.17%",
-     "link": "http://stock.eastmoney.com/news/11111,202611303943143077.html",
-     "pubDate": "Mon, 30 Nov 2026 21:16:31 +0800",
-     "summary": "名家汇 最新披露数据显示，截至11月20日公司股东户数为2.30万户，较上期(2026年11月10日) 减少1000户，降幅为4.17% 。户均持有流通股数量 由上期的3.17万股上升至3.31万股， 户均持股金额 由上期的10.78万元减少至9.26万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
-     "source": "东方财富股票",
-     "zh": "名家汇：截至11月20日最新股东户数2.30万户，较上期减少4.17%"
-    },
-    {
      "title": "AI驱动黑客攻击激增！网络安全公司应接不暇、已无力接收新客户",
      "link": "https://wallstreetcn.com/articles/3787005",
      "pubDate": "Mon, 30 Nov 2026 21:16:23 +0800",
@@ -2258,12 +2250,20 @@ window.INDUSTRY_DATA = {
      "zh": "AI驱动黑客攻击激增！网络安全公司应接不暇、已无力接收新客户"
     },
     {
-     "title": "国投智能：截至11月30日最新股东户数4.17万户，较上期减少0.40%",
-     "link": "http://stock.eastmoney.com/news/11111,202611303943142181.html",
-     "pubDate": "Mon, 30 Nov 2026 21:14:31 +0800",
-     "summary": "国投智能 最新披露数据显示，截至11月30日公司股东户数为4.17万户，较上期(2026年11月20日) 减少167户，降幅为0.40% 。户均持有流通股数量 由上期的2.04万股上升至2.05万股， 户均持股金额 由上期的18.96万元增加至20.67万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
-     "source": "东方财富股票",
-     "zh": "国投智能：截至11月30日最新股东户数4.17万户，较上期减少0.40%"
+     "title": "意定监护实践报告：484个意定监护登记高度集中在北京、上海",
+     "link": "http://www.eeo.com.cn/2026/1130/1108335.shtml",
+     "pubDate": "Mon, 30 Nov 2026 21:14:45 +0800",
+     "summary": "2020年至2026年11月，中华遗嘱库遗嘱登记数量约29万份，而意定监护登记仅为484个，二者比例约为600:1。不过，意定监护登记数量总体呈波动上升趋势。在地域分布上，北京（241个，占50%）与上海（208个，占43%）两地合计占比约93%，呈现出高度集中的特点。",
+     "source": "经济观察网",
+     "zh": "意定监护实践报告：484个意定监护登记高度集中在北京、上海"
+    },
+    {
+     "title": "盯紧“看门人”",
+     "link": "http://www.eeo.com.cn/2026/1130/1108334.shtml",
+     "pubDate": "Mon, 30 Nov 2026 21:14:05 +0800",
+     "summary": "财政部将继续开展财会监督质效提升三年行动（2026—2028年），加大对会计师事务所、资产评估机构等中介机构执业质量监督力度，重点查处伪造审计证据、串通舞弊、抄表式审计、出具虚假报告等问题，有效净化执业环境。",
+     "source": "经济观察网",
+     "zh": "盯紧“看门人”"
     },
     {
      "title": "IncomeSTKd 1x US Stocks & 1x Bitcoin Premium ETF declares $0.026 dividend",
@@ -2290,52 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF declares $0.014 dividend"
     },
     {
-     "title": "Magellan Copper and Gold to buy 50% stake in Royal Copper",
-     "link": "https://seekingalpha.com/news/4677254-magellan-copper-and-gold-to-buy-50-stake-in-royal-copper?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 08:12:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Magellan Copper and Gold to buy 50% stake in Royal Copper"
-    },
-    {
-     "title": "Coinbase upgraded to Buy at Jefferies as it shifts to an 'everything exchange'",
-     "link": "https://seekingalpha.com/news/4677276-coinbase-upgraded-to-buy-at-jefferies-as-it-shifts-to-an-everything-exchange?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 08:12:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Coinbase upgraded to Buy at Jefferies as it shifts to an 'everything exchange'"
-    },
-    {
      "title": "上交所向全筑股份下发监管工作函",
      "link": "http://finance.eastmoney.com/news/1345,202611303943142038.html",
      "pubDate": "Mon, 30 Nov 2026 21:12:09 +0800",
      "summary": "上交所向 全筑股份 下发关于上海全筑控股集团股份有限公司有关股价波动事项的监管工作函。该函涉及对象为上市公司、董事、高级管理人员、控股股东及实际控制人，处理事由为关于上海全筑控股集团股份有限公司有关股价波动事项的监管工作函。 （文章来源：财联社）",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "上交所向全筑股份下发监管工作函"
-    },
-    {
-     "title": "德国11月通胀放缓至2.7%，仍高于欧洲央行目标",
-     "link": "http://finance.eastmoney.com/news/1351,202611303943144298.html",
-     "pubDate": "Mon, 30 Nov 2026 21:12:01 +0800",
-     "summary": "德国11月通胀放缓，但仍明显高于欧洲央行2%的目标，为欧洲央行本月再次加息提供了依据。德国11月消费者价格同比上涨2.7%，低于10月的2.9%，为6月以来最小涨幅。这一数据符合机构调查的预期中值，并远低于法国、意大利和西班牙的通胀率。周二将公布的欧元区整体通胀数据预计也会小幅回落，从4%降至3.8%。机构经济研究的马丁·阿德默表示，德国通胀率未来几个月可能出现波动。居民 天然气 价格飙升，加上临时燃油税减免措施到期，将推动整体通胀率在2027年初升至明显高于3%的水平，随后因统计因素于3月再次回落。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "德国11月通胀放缓至2.7%，仍高于欧洲央行目标"
-    },
-    {
-     "title": "长春集团高端电子材料项目签约",
-     "link": "http://finance.eastmoney.com/news/1355,202611303943143380.html",
-     "pubDate": "Mon, 30 Nov 2026 21:11:00 +0800",
-     "summary": "据“苏州发布”消息，11月30日，总投资60亿元的长春集团高端 电子 材料项目签约落户常熟。根据协议，项目将锚定高附加值 电子 新材料 发展方向，形成高纯 电子 材料与高端 铜 箔协同配套的产业格局，推动长春常熟基地向 综合 性高端电子材料基地跃升。项目全面达产后，预计新增年产值超百亿元。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "长春集团高端电子材料项目签约"
-    },
-    {
-     "title": "国泰海通：黄金调整 何时休？",
-     "link": "http://finance.eastmoney.com/news/1351,202611303943142298.html",
-     "pubDate": "Mon, 30 Nov 2026 21:10:32 +0800",
-     "summary": "国泰海通 发布研报称，今年以来， 黄金 持续调整，自高位下跌超30%。尤其是近期受美股科技风暴影响，冲击较大。该行认为，美联储货币政策转向带来的流动性收紧，是 黄金 持续调整的核心原因。而美股科技的风暴则是阶段性的流动性挤兑冲击。如果美股市场企稳，美国经济和就业有保障，美联储加息次数或更多， 黄金 调整风险仍未消除。如果美股科技继续调整，短期流动性挤兑依然会冲击黄金；但流动性压力若传染到全球，包括美联储在内的全球央行有望态度转变，黄金新行情或将开启。 国泰海通 主要观点如下： 1)黄金：大幅调整。 截至11月27日，黄金价格自高点回落至3653.5美元/盎司，为2025年9月以来低点。相较今年",
-     "source": "东方财富股票",
-     "zh": "国泰海通：黄金调整 何时休？"
     },
     {
      "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
@@ -2376,6 +2336,14 @@ window.INDUSTRY_DATA = {
      "summary": "国际指数编制公司MSCI最新指数季度调整于11月30日收盘后正式生效。 其中， MSCI中国 指数新纳入 华电新能 （600726.SH）、 云南锗业 （002428.SZ）、 中际旭创 （03083.HK） 3只个股。 另有 38只个股被剔除 ，包括： 安琪酵母 （600298.SH）、 北新建材 （000786.SZ）、 中银证券 （601696.SH）、 长城证券 （002939.SZ）、 中伟新材 （300919.SZ）、 阿特斯 （688472.SH）、 大中矿业 （001203.SZ）、 科沃斯 （603486.SH）、 国博电子 （688375.SH）、 国元证券 （000728",
      "source": "东方财富资讯",
      "zh": "MSCI中国指数季度调整生效 新纳入华电新能、云南锗业、中际旭创"
+    },
+    {
+     "title": "沃福百瑞亮相2026年香港国际中医药大会",
+     "link": "http://www.eeo.com.cn/2026/1130/1108331.shtml",
+     "pubDate": "Mon, 30 Nov 2026 20:46:50 +0800",
+     "summary": "本报讯 （记者李立平）近日，2026年香港国际中医药大会在香港会议展览中心盛大召开，大会以“药香无界・港通全球”为主题，搭建中医药传承创新、产业协作、国际对话的高层次平台，助力内地药食同源产业打通国际化发展通道，推动中华传统养生文化与全球大健康市场深度交融。 宁夏沃福百瑞枸杞产业股份有限公司（以下简称“沃福百瑞”）作为宁夏枸杞企业代表参展亮相，沃福百瑞董事长潘泰安出席研讨会并作主旨报告。 ...",
+     "source": "经济观察网",
+     "zh": "沃福百瑞亮相2026年香港国际中医药大会"
     },
     {
      "title": "小车卖出规模之后，萤火虫寻找利润空间",
@@ -2426,6 +2394,14 @@ window.INDUSTRY_DATA = {
      "zh": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday."
     },
     {
+     "title": "张俊杰卸任！尹登峰出任霸王茶姬全球CEO，三季度净收入增长25%",
+     "link": "http://www.eeo.com.cn/2026/1130/1108316.shtml",
+     "pubDate": "Mon, 30 Nov 2026 20:23:43 +0800",
+     "summary": "本文来源：时代财经 11月30日，霸王茶姬控股有限公司公布2026年第三季度业绩，期内公司实现净收入40.13亿人民币，同比增长25.1%；营业利润6.06亿元，同比增长33.3%；总GMV为88.78亿元，同比增长12.0%。 门店方面，截至9月30日，霸王茶姬全球门店达7702家，同比增长5.0%。其中第三季度，大中华区每家茶馆平均月GMV为383,411元，环比增长13.3%；大中华区同店GMV同比增长2.1%，扭转此前多个季度负增长的趋势，为今年...",
+     "source": "经济观察网",
+     "zh": "张俊杰卸任！尹登峰出任霸王茶姬全球CEO，三季度净收入增长25%"
+    },
+    {
      "title": "亚马逊自研芯片的野心：在英伟达的地盘上分一杯羹",
      "link": "https://wallstreetcn.com/articles/3786999",
      "pubDate": "Mon, 30 Nov 2026 20:10:03 +0800",
@@ -2442,6 +2418,22 @@ window.INDUSTRY_DATA = {
      "zh": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom"
     },
     {
+     "title": "IPO前引入战投漱玉平民 新石器深入医药无人配送赛道",
+     "link": "http://www.eeo.com.cn/2026/1130/1108311.shtml",
+     "pubDate": "Mon, 30 Nov 2026 20:03:49 +0800",
+     "summary": "据经济观察报了解，不同于市场常见的产业资本大额注资，本次漱玉平民对新石器的投资金额较小，入股侧重双方后续业务协同，并非重金财务投资。",
+     "source": "经济观察网",
+     "zh": "IPO前引入战投漱玉平民 新石器深入医药无人配送赛道"
+    },
+    {
+     "title": "围海股份：关于工程项目中标的公告",
+     "link": "http://www.eeo.com.cn/2026/1130/1108309.shtml",
+     "pubDate": "Mon, 30 Nov 2026 20:00:15 +0800",
+     "summary": "证券日报网讯11月30日，围海股份发布公告称，公司于近日收到《中标通知书》，已确定公司为“宁波高新区XCL02-02-02b地块住宅项目（施工）”的中标单位，项目中标金额为246,893,796.72元（具体合同金额以双方最终签订的合同为准）。中标金额占公司2025年经审计营业总收入的11.80%。若最终签订合同，将对公司未来期间的营业收入及净利润产生积极的影响。 （编辑 赵思卓）",
+     "source": "经济观察网",
+     "zh": "围海股份：关于工程项目中标的公告"
+    },
+    {
      "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
      "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 11:51:00 GMT",
@@ -2456,14 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "中东原油出口恢复与OPEC+产量政策分歧交织，全球石油供应过剩预期升温，国际油价11月或迎来6月以来首次月度下跌。 随着中东出口逐步恢复，市场对供应宽松和库存累积的担忧重新升温，油价本月累计跌幅已接近20%。 尽管地缘冲突仍对供应构成扰动，但市场定价逻辑正从供应中断风险转向供应过剩预期。 与此同时，OPEC+内部的产量分歧进一步增加了中期供应政策的不确定性。周日举行的会议未能就明年产量目标的关键依据达成协议。伊拉克对一项生产能力评估结果提出质疑，而该评估将直接影响成员国未来的产量基准。沙特、俄罗斯及其他成员国表示，将继续磋商并评估市场形势，暂未敲定新的产量安排。 OPEC+称，新的产量基准将在",
      "source": "华尔街见闻",
      "zh": "中东供应恢复、全球过剩预期升温，油价或迎六月以来首个月度下跌"
-    },
-    {
-     "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
-     "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
-     "pubDate": "Mon, 30 Nov 2026 11:00:01 GMT",
-     "summary": "A $38.7 billion hemp industry faces extinction as marijuana and alcohol giants battle hemp businesses for influence in Trump's Washington.",
-     "source": "CNBC",
-     "zh": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry"
     }
    ]
   },

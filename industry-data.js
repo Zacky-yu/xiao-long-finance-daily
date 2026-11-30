@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 01:32:19",
+ "generated_at": "2026/12/1 01:52:16",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,30 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
+     "link": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/",
+     "pubDate": "Mon, 30 Nov 2026 17:48:31 +0000",
+     "summary": "Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co",
+     "source": "Semiconductor Engineering",
+     "zh": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)"
+    },
+    {
+     "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
+     "link": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
+     "pubDate": "Mon, 30 Nov 2026 17:31:09 +0000",
+     "summary": "Researchers at the Max Planck Institute of Microstructure Physics published “Integration of Mott neurons and spintronic memories for event-driven spiking neural networks.” Abstract Excerpt “Spiking neural networks provide energy-efficient, event-driven computing, but separating volatile neuronal dyn",
+     "source": "Semiconductor Engineering",
+     "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
+    },
+    {
+     "title": "TI, AI and IA – deciphering 70 years of TI in Europe",
+     "link": "https://www.electronicsweekly.com/news/products/sensors-products/ti-ai-and-ia-deciphering-70-years-of-ti-in-europe-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 17:25:58 +0000",
+     "summary": "An interview with Robert Berghoff, president TI EMEA on 70 years and how industrial automation and artificial intelligence will shape the future. It is a busy year for TI EMEA. […] The post TI, AI and IA – deciphering 70 years of TI in Europe appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "TI, AI and IA – deciphering 70 years of TI in Europe"
+    },
+    {
      "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
      "link": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
      "pubDate": "Mon, 30 Nov 2026 17:15:07 +0000",
@@ -442,14 +466,6 @@ window.INDUSTRY_DATA = {
      "zh": "Balancing Customization And Standardization In RISC-V Designs"
     },
     {
-     "title": "Samsung to launch humanoid robot at CES",
-     "link": "https://www.electronicsweekly.com/news/business/samsung-tolaunch-humanoid-robot-at-ces-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 06:15:04 +0000",
-     "summary": "Last Thursday, Samsung had a board presentation of its humanoid robot, which it intends to launch at CES in January. Samsung co-CEO TM Roh attended the demo, which showed off […] The post Samsung to launch humanoid robot at CES appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Samsung to launch humanoid robot at CES"
-    },
-    {
      "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
      "pubDate": "Sun, 29 Nov 2026 18:00:57 +0000",
@@ -480,22 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times .",
      "source": "EE Times",
      "zh": "GTA: Grand Three Assumptions"
-    },
-    {
-     "title": "Penguin Revives Retired DDR4 for AI Servers",
-     "link": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
-     "pubDate": "Fri, 27 Nov 2026 19:17:00 +0000",
-     "summary": "Hyperscalers are already reclaiming older DRAM, but enterprises have been slower to reuse DDR4 to meet their memory expansion demands. The post Penguin Revives Retired DDR4 for AI Servers appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Penguin Revives Retired DDR4 for AI Servers"
-    },
-    {
-     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
-     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
-     "source": "Semiconductor Today",
-     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
     }
    ]
   },
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe",
+     "link": "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/",
+     "pubDate": "Mon, 30 Nov 2026 17:33:32 +0000",
+     "summary": "Half off an electric vehicle for Black Friday? BYD took advantage of the opportunity, offering up to nearly 50% off vehicles in Germany. more…",
+     "source": "Electrek",
+     "zh": "BYD turns up the heat for Black Friday, cutting prices by nearly 50% in the heart of Europe"
+    },
+    {
      "title": "Tesla Model Y Maintenance Guide: What Needs Servicing And What Doesn't",
      "link": "https://insideevs.com/news/816475/tesla-model-y-maintenance-guide-schedule/",
      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
@@ -696,14 +704,6 @@ window.INDUSTRY_DATA = {
      "summary": "We’re at the end of the month, and Amazon’s Cyber Monday Sale is going strong, which means you’ve got a short while longer to jump on November’s collection of the best Green Deal prices of the year before the savings train is far out of reach. Many of the Black Friday deals we’ve collected are conti",
      "source": "Electrek",
      "zh": "Cyber Monday 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more"
-    },
-    {
-     "title": "802 kWh battery, 447 mile range, and 20 more on order – Scania R45 rolls on",
-     "link": "https://electrek.co/2026/11/30/802-kwh-battery-447-mile-range-and-20-more-on-order-scania-r45-rolls-on/",
-     "pubDate": "Mon, 30 Nov 2026 12:38:58 +0000",
-     "summary": "With nearly 200 km more range than the Euro-spec Tesla Semi , it’s no wonder Swedish shippers EcoLink and Jula Logistics are doubling down on the Scania R45. The two companies are adding another 20 of the 720 km-range electric semis to their existing orders as they look to insulate their long-haul o",
-     "source": "Electrek",
-     "zh": "802 kWh battery, 447 mile range, and 20 more on order – Scania R45 rolls on"
     },
     {
      "title": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
@@ -842,6 +842,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
+     "pubDate": "Mon, 30 Nov 2026 11:30:00 -0600",
+     "summary": "Niger will strip China National Petroleum Corporation of undeveloped oil fields in the Agadem block and penalize two of its subsidiaries, which the military government accuses of failing to return more than $5 billion in oil export earnings to Nigerien banks. Foreign Minister Bakary Yaou Sangaré tol",
+     "source": "OilPrice",
+     "zh": "Niger Strips China’s CNPC of Undeveloped Oil Fields"
+    },
+    {
+     "title": "RE-Alliance — The Power of Friends",
+     "link": "https://cleantechnica.com/2026/11/30/re-alliance-the-power-of-friends/",
+     "pubDate": "Mon, 30 Nov 2026 17:26:41 +0000",
+     "summary": "RE-Alliance was set up to listen to the voices of the landowners hosting renewable energy projects and to advocate for fairness. Many of the communities hosting renewable energy projects in Australia’s regions fear that their voices are not being heard. For the past fourteen years, the Renewable Ene",
+     "source": "CleanTechnica",
+     "zh": "RE-Alliance — The Power of Friends"
+    },
+    {
      "title": "BloombergNEF: Global solar market entered ‘unprecedented slump’ in 2026",
      "link": "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/",
      "pubDate": "Mon, 30 Nov 2026 17:01:46 +0000",
@@ -938,14 +954,6 @@ window.INDUSTRY_DATA = {
      "zh": "CIP reaches financial close on Mexico’s largest solar-plus-storage cluster"
     },
     {
-     "title": "Dangote Refinery IPO Raises $2 Billion Amid Strong Interest",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html",
-     "pubDate": "Mon, 30 Nov 2026 08:30:00 -0600",
-     "summary": "Dangote Petroleum Refinery and Petrochemicals will start trading on the Nigeria stock exchange on Tuesday after raising $2 billion in Africa’s biggest IPO The Dangote refinery on Monday announced it had increased the share sale by 30%, exercising the so-called greenshoe option, due to the strong int",
-     "source": "OilPrice",
-     "zh": "Dangote Refinery IPO Raises $2 Billion Amid Strong Interest"
-    },
-    {
      "title": "US battery fleet grows 49% with 18.2 GW added in 12 months, says EIA",
      "link": "https://www.pv-magazine.com/2026/11/30/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia/",
      "pubDate": "Mon, 30 Nov 2026 13:45:00 +0000",
@@ -1018,14 +1026,6 @@ window.INDUSTRY_DATA = {
      "zh": "‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026"
     },
     {
-     "title": "From pipeline to power: What will determine which data center projects get built?",
-     "link": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
-     "pubDate": "Mon, 30 Nov 2026 05:00:00 -0500",
-     "summary": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
-     "source": "Utility Dive",
-     "zh": "From pipeline to power: What will determine which data center projects get built?"
-    },
-    {
      "title": "Why FERC Order 1920 demands a common language for transmission planning",
      "link": "https://www.utilitydive.com/spons/why-ferc-order-1920-demands-a-common-language-for-transmission-planning/874842/",
      "pubDate": "Mon, 30 Nov 2026 05:00:00 -0500",
@@ -1040,6 +1040,14 @@ window.INDUSTRY_DATA = {
      "summary": "Your MRO RFP isn't a pricing problem. It's a process problem. Here's how to fix it.",
      "source": "Utility Dive",
      "zh": "Why most MRO RFPs miss the point"
+    },
+    {
+     "title": "From pipeline to power: What will determine which data center projects get built?",
+     "link": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
+     "pubDate": "Mon, 30 Nov 2026 05:00:00 -0500",
+     "summary": "Proposed capacity is only part of the picture. Understand which projects can secure power and what that means for utilities and large-load consumers.",
+     "source": "Utility Dive",
+     "zh": "From pipeline to power: What will determine which data center projects get built?"
     },
     {
      "title": "2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia",
@@ -1072,14 +1080,6 @@ window.INDUSTRY_DATA = {
      "summary": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.",
      "source": "Energy Storage News",
      "zh": "Maharashtra approves tariffs for 2GW/4GWh BESS procurement"
-    },
-    {
-     "title": "Americans are mad at utilities, but public-power measures keep failing",
-     "link": "https://www.canarymedia.com/articles/utilities/public-power-ballot-measures-challenges",
-     "pubDate": "Mon, 30 Nov 2026 03:30:00 -0500",
-     "summary": "This story was originally published by Grist . Sign up for Grist’s weekly newsletter here . Climate activists around the country saw this month’s midterm elections as a win. From congressional seats to governors’ mansions to local offices, progressive candidates leveraged voters’ frustration with th",
-     "source": "Canary Media",
-     "zh": "Americans are mad at utilities, but public-power measures keep failing"
     }
    ]
   },
@@ -1538,6 +1538,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+     "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+     "pubDate": "Mon, 30 Nov 2026 22:08:52 +0530",
+     "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platform",
+     "source": "The Hacker News",
+     "zh": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
+    },
+    {
      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
      "pubDate": "Mon, 30 Nov 2026 11:20:14 -0500",
@@ -1650,14 +1658,6 @@ window.INDUSTRY_DATA = {
      "zh": "Boston Scientific Data Breach Exposes 177,000 People"
     },
     {
-     "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-     "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-     "pubDate": "Mon, 30 Nov 2026 14:21:11 +0530",
-     "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exp",
-     "source": "The Hacker News",
-     "zh": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money"
-    },
-    {
      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
      "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
      "pubDate": "Mon, 30 Nov 2026 08:22:53 +0000",
@@ -1738,12 +1738,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+     "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+     "pubDate": "Mon, 30 Nov 2026 17:39:34 +0000",
+     "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+     "source": "Ars Technica",
+     "zh": "Google announces expansion of SMS verification to unlock suspended accounts"
+    },
+    {
+     "title": "During a meeting with US Trade Representative Jamieson Greer, EU countries expressed concerns about the Match Act, warning the measure would cause economic harm (Bloomberg)",
+     "link": "https://www.techmeme.com/261130/p33#a261130p33",
+     "pubDate": "Mon, 30 Nov 2026 12:35:02 -0500",
+     "summary": "Bloomberg : During a meeting with US Trade Representative Jamieson Greer, EU countries expressed concerns about the Match Act, warning the measure would cause economic harm &nbsp; &mdash;&nbsp; The European Union upped its campaign to kill a US law that would block key tech exports to China from fir",
+     "source": "Techmeme",
+     "zh": "During a meeting with US Trade Representative Jamieson Greer, EU countries expressed concerns about the Match Act, warning the measure would cause economic harm (Bloomberg)"
+    },
+    {
+     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+     "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+     "pubDate": "Mon, 30 Nov 2026 17:30:00 +0000",
+     "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+     "source": "GitHub Blog",
+     "zh": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+    },
+    {
      "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
      "pubDate": "Mon, 30 Nov 2026 17:28:24 +0000",
      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
      "source": "TechCrunch",
      "zh": "UK says cyberattack on welfare department was ‘AI-enabled’"
+    },
+    {
+     "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+     "link": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+     "pubDate": "Mon, 30 Nov 2026 17:23:22 +0000",
+     "summary": "Article URL: https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns Comments URL: https://news.ycombinator.com/item?id=50702803 Points: 22 # Comments: 15",
+     "source": "Hacker News",
+     "zh": "Anthropic is pausing the release of advanced AI models to improve safety"
     },
     {
      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
@@ -1797,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Tech Lost Its Dream Job Status",
      "link": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
      "pubDate": "Mon, 30 Nov 2026 16:37:44 +0000",
-     "summary": "Article URL: https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct Comments URL: https://news.ycombinator.com/item?id=50702056 Points: 26 # Comments: 23",
+     "summary": "Article URL: https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct Comments URL: https://news.ycombinator.com/item?id=50702056 Points: 52 # Comments: 45",
      "source": "Hacker News",
      "zh": "Tech Lost Its Dream Job Status"
     },
@@ -1832,14 +1864,6 @@ window.INDUSTRY_DATA = {
      "summary": "Don’t wait any longer to save on AirPods. Shop these Cyber Monday AirPods deals for the flagship earbuds or AirPods Max 2.",
      "source": "WIRED",
      "zh": "Best Cyber Monday AirPods Deals (2026): Up to $150 Off"
-    },
-    {
-     "title": "Six questions Jensen Huang will be grilled on by Congress tomorrow",
-     "link": "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill",
-     "pubDate": "Mon, 30 Nov 2026 16:15:09 +0000",
-     "summary": "Article URL: https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill Comments URL: https://news.ycombinator.com/item?id=50701732 Points: 32 # Comments: 33",
-     "source": "Hacker News",
-     "zh": "Six questions Jensen Huang will be grilled on by Congress tomorrow"
     },
     {
      "title": "Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism about its handling of Huang&apos;s ouster and affair (Rohan Goswami/@rogoswami)",
@@ -1917,31 +1941,15 @@ window.INDUSTRY_DATA = {
      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
      "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
      "pubDate": "Mon, 30 Nov 2026 15:52:05 +0000",
-     "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Points: 25 # Comments: 18",
+     "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Points: 36 # Comments: 24",
      "source": "Hacker News",
      "zh": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud"
-    },
-    {
-     "title": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the sand\" on AI control (Financial Times)",
-     "link": "https://www.techmeme.com/261130/p27#a261130p27",
-     "pubDate": "Mon, 30 Nov 2026 10:40:01 -0500",
-     "summary": "Financial Times : UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was &ldquo;AI-enabled&rdquo; and he is &ldquo;drawing a line in the sand&rdquo; on AI control &nbsp; &mdash;&nbsp; Prime minister warns development of the technology without human controls pose",
-     "source": "Techmeme",
-     "zh": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the sand\" on AI control (Financial Times)"
-    },
-    {
-     "title": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M",
-     "link": "https://twitter.com/refsrc/status/2127426272737612080",
-     "pubDate": "Mon, 30 Nov 2026 15:36:53 +0000",
-     "summary": "Article URL: https://twitter.com/refsrc/status/2127426272737612080 Comments URL: https://news.ycombinator.com/item?id=50701168 Points: 80 # Comments: 78",
-     "source": "Hacker News",
-     "zh": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M"
     },
     {
      "title": "Self-improving software is inevitable",
      "link": "https://boristane.com/blog/self-improving-software-is-inevitable/",
      "pubDate": "Mon, 30 Nov 2026 15:33:41 +0000",
-     "summary": "Article URL: https://boristane.com/blog/self-improving-software-is-inevitable/ Comments URL: https://news.ycombinator.com/item?id=50701110 Points: 53 # Comments: 45",
+     "summary": "Article URL: https://boristane.com/blog/self-improving-software-is-inevitable/ Comments URL: https://news.ycombinator.com/item?id=50701110 Points: 60 # Comments: 47",
      "source": "Hacker News",
      "zh": "Self-improving software is inevitable"
     },
@@ -1949,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
      "link": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
      "pubDate": "Mon, 30 Nov 2026 15:30:16 +0000",
-     "summary": "Article URL: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html Comments URL: https://news.ycombinator.com/item?id=50701050 Points: 78 # Comments: 26",
+     "summary": "Article URL: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html Comments URL: https://news.ycombinator.com/item?id=50701050 Points: 95 # Comments: 37",
      "source": "Hacker News",
      "zh": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system"
     },
@@ -1968,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "越来越多的智能手机内置了 AI 助手，如 Google 的 Gemini 和苹果的 Siri，它们能读取屏幕上显示的所有内容，将获取的任何信息存储起来，至于最终存储在本地数据库还是远程服务器，则取决于操作系统智能体（OS agent）。对于注重隐私的即时通讯应用 Signal 而言，它只能利用有限的手段、竭尽所能限制 AI 助手读取屏幕内容。在 Android 上，Signal 采取的应对措施是当 AI 助手首次尝试读取 Signal 屏幕内容时，自动开启屏幕安全（Screen security）功能。由于 Android 生态差异，不是所有 Android 手机能获得防屏幕读取保护。此外用户",
      "source": "Solidot",
      "zh": "Signal 将阻止 AI 助手通过屏幕读取消息"
-    },
-    {
-     "title": "Best CurrentBody Cyber Monday: Save 20 Percent Sitewide (2026)",
-     "link": "https://www.wired.com/story/currentbody-cyber-monday-deals-11-30-2026/",
-     "pubDate": "Mon, 30 Nov 2026 15:20:19 +0000",
-     "summary": "Glazed donut skin days are ahead. Save on select LED masks and devices through December 8.",
-     "source": "WIRED",
-     "zh": "Best CurrentBody Cyber Monday: Save 20 Percent Sitewide (2026)"
     }
    ]
   },
@@ -1985,6 +1985,54 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Bowers & Wilkins Px8 S2 headphones drop to a record-low $679",
+     "link": "https://www.androidauthority.com/bowers-wilkins-px8-s2-deal-3741379/",
+     "pubDate": "Mon, 30 Nov 2026 17:45:30 +0000",
+     "summary": "Bowers & Wilkins' flagship Px8 S2 headphones are $120 off on Amazon, the lowest price they've sold for.",
+     "source": "Android Authority",
+     "zh": "Bowers & Wilkins Px8 S2 headphones drop to a record-low $679"
+    },
+    {
+     "title": "Motorola Razr Flex photos offer our first real look at the wide foldable",
+     "link": "https://www.androidauthority.com/motorola-razr-flex-leaked-photos-3741345/",
+     "pubDate": "Mon, 30 Nov 2026 17:39:31 +0000",
+     "summary": "The wide foldable race is heating up.",
+     "source": "Android Authority",
+     "zh": "Motorola Razr Flex photos offer our first real look at the wide foldable"
+    },
+    {
+     "title": "Lexar’s 256GB Play Pro microSD Express card is 46% off",
+     "link": "https://www.androidauthority.com/lexar-play-pro-256gb-microsd-express-deal-3741382/",
+     "pubDate": "Mon, 30 Nov 2026 17:36:35 +0000",
+     "summary": "Lexar's fast 256GB microSD Express card for the Switch 2 is $60 off on Amazon, its lowest price since July.",
+     "source": "Android Authority",
+     "zh": "Lexar’s 256GB Play Pro microSD Express card is 46% off"
+    },
+    {
+     "title": "Amazon's AI workspace launches docs, sheets and slides apps",
+     "link": "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/",
+     "pubDate": "Mon, 30 Nov 2026 17:36:00 +0000",
+     "summary": "AWS' Quick Docs will be available in December, with Quick Sheets and Quick Slides coming a month later.",
+     "source": "Engadget",
+     "zh": "Amazon's AI workspace launches docs, sheets and slides apps"
+    },
+    {
+     "title": "Apple introduces new Product (Red) device lineup",
+     "link": "https://www.gsmarena.com/apple_introduces_new_product_red_device_lineup_-news-75702.php",
+     "pubDate": "Mon, 30 Nov 2026 18:33:02 +0100",
+     "summary": "Apple introduced its new Product (Red) collection today, which includes versions of the Watch Series 12, AirPods Max 2, AirPods Pro 3, HomePod mini 2 and AirTag FineWoven Key Ring. The new device lineup commemorates 20 years of partnership between Apple and (Red) and launches a day ahead of World AI",
+     "source": "GSMArena",
+     "zh": "Apple introduces new Product (Red) device lineup"
+    },
+    {
+     "title": "Galaxy S26 Ultra 512GB in White drops to a record-low $1,092",
+     "link": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-white-deal-3741383/",
+     "pubDate": "Mon, 30 Nov 2026 17:30:49 +0000",
+     "summary": "The 512GB Galaxy S26 Ultra in White is $508 off on Amazon, its lowest price yet and cheaper than other colors.",
+     "source": "Android Authority",
+     "zh": "Galaxy S26 Ultra 512GB in White drops to a record-low $1,092"
+    },
     {
      "title": "Apple Music Replay '26 is here, along with your all-time listening stats",
      "link": "https://www.engadget.com/2331057/apple-music-replay-26-is-here-along-with-all-time-listening-stats/",
@@ -2034,22 +2082,6 @@ window.INDUSTRY_DATA = {
      "zh": "Sennheiser Momentum 4 headphones are now half price, a new low"
     },
     {
-     "title": "Cellular Apple Watch Series 12 drops $99 to a record low",
-     "link": "https://www.androidauthority.com/apple-watch-series-12-cellular-deal-3741322/",
-     "pubDate": "Mon, 30 Nov 2026 16:50:05 +0000",
-     "summary": "The 42mm Apple Watch Series 12 with cellular is 20% off, its lowest price yet on Amazon.",
-     "source": "Android Authority",
-     "zh": "Cellular Apple Watch Series 12 drops $99 to a record low"
-    },
-    {
-     "title": "Spotify kicks off Wrapped 2026 hype with new teaser",
-     "link": "https://www.androidauthority.com/spotify-wrapped-2026-teaser-3741335/",
-     "pubDate": "Mon, 30 Nov 2026 16:46:42 +0000",
-     "summary": "Spotify Wrapped 2026 is just around the corner.",
-     "source": "Android Authority",
-     "zh": "Spotify kicks off Wrapped 2026 hype with new teaser"
-    },
-    {
      "title": "3 Google Photos settings you might want to change",
      "link": "https://www.engadget.com/2327922/google-photos-settings-might-want-to-change/",
      "pubDate": "Mon, 30 Nov 2026 16:45:00 +0000",
@@ -2066,28 +2098,12 @@ window.INDUSTRY_DATA = {
      "zh": "iOS 27.3 adds two-factor authentication redesign, here’s what’s new"
     },
     {
-     "title": "Marshall’s Emberton III speaker is half price, now under $90",
-     "link": "https://www.androidauthority.com/marshall-emberton-iii-deal-3741323/",
-     "pubDate": "Mon, 30 Nov 2026 16:32:08 +0000",
-     "summary": "Marshall's waterproof portable speaker is 50% off in Black/Silver, the lowest price it has ever sold for.",
-     "source": "Android Authority",
-     "zh": "Marshall’s Emberton III speaker is half price, now under $90"
-    },
-    {
      "title": "Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more",
      "link": "https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more/",
      "pubDate": "Mon, 30 Nov 2026 16:31:06 +0000",
      "summary": "The 2026 main event Amazon Cyber Monday sale is now in full swing, and with just 24 hours left on the biggest deal event of the year, we are taking a closer look at the all-time low Apple Watch deals . Not only do we have Apple Watch Series 12 sitting at the lowest prices ever at $100 off list, the ",
      "source": "9to5Mac",
      "zh": "Apple Watch Cyber Monday Deals: $150 off Ultra 4, $100 off Series 12, more"
-    },
-    {
-     "title": "Some Pixel phones are refusing to show Gmail notifications, and users aren’t happy",
-     "link": "https://www.androidauthority.com/google-pixel-gmail-notifications-missing-3741328/",
-     "pubDate": "Mon, 30 Nov 2026 16:30:15 +0000",
-     "summary": "Google's own phone is fumbling over Google's own email app.",
-     "source": "Android Authority",
-     "zh": "Some Pixel phones are refusing to show Gmail notifications, and users aren’t happy"
     },
     {
      "title": "Apple Podcasts launches Replay 2026, its first-ever listening recap",
@@ -2104,14 +2120,6 @@ window.INDUSTRY_DATA = {
      "summary": "The role was originally intended to answer to a board committee.",
      "source": "Engadget",
      "zh": "NVIDIA's new chief compliance officer will report directly to Jensen Huang"
-    },
-    {
-     "title": "How to set up a dedicated email address for your Muse",
-     "link": "https://www.engadget.com/2327920/how-to-set-up-a-dedicated-email-address-for-your-muse/",
-     "pubDate": "Mon, 30 Nov 2026 16:15:00 +0000",
-     "summary": "You can give your agent specific messages without handing over your entire inbox.",
-     "source": "Engadget",
-     "zh": "How to set up a dedicated email address for your Muse"
     },
     {
      "title": "Deals: Amazon's Black Friday deals are ending, but you still have time to pick up a new phone",
@@ -2216,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon Germany has kept the Black Friday Week sales going on Monday too, but this really is the last call – there is a timer ticking down the last few hours of this sales campaign. And for some models, the week is already over – we’ve had to delete several offers since the start as Amazon ran out of",
      "source": "GSMArena",
      "zh": "Deals: Black Friday Week is ending, here's your last shot at Amazon's best smartphone deals"
-    },
-    {
-     "title": "It’s Awards Week at DPReview",
-     "link": "https://www.dpreview.com/articles/dpreview-awards-week-2026/",
-     "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
-     "summary": "This year, we're revealing our Annual Awards one day at a time, building to the 2026 DPReview Product of the Year. Here's how it works.",
-     "source": "DPReview",
-     "zh": "It’s Awards Week at DPReview"
     }
    ]
   },
@@ -2233,6 +2233,126 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "POSCO Holdings GAAP EPS of $3150.00, revenue of $19.41M",
+     "link": "https://seekingalpha.com/news/4677469-posco-holdings-gaap-eps-of-3150_00-revenue-of-19_41m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:47:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "POSCO Holdings GAAP EPS of $3150.00, revenue of $19.41M"
+    },
+    {
+     "title": "First America Resources Corporation reports Q3 results",
+     "link": "https://seekingalpha.com/news/4677468-first-america-resources-corporation-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:46:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "First America Resources Corporation reports Q3 results"
+    },
+    {
+     "title": "Greenway Greenhouse Cannabis reports Q2 results",
+     "link": "https://seekingalpha.com/news/4677467-greenway-greenhouse-cannabis-reports-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:43:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Greenway Greenhouse Cannabis reports Q2 results"
+    },
+    {
+     "title": "Holiday air travel remains resilient despite flight disruptions, weather, and high fares",
+     "link": "https://seekingalpha.com/news/4677420-holiday-air-travel-remains-resilient-despite-flight-disruptions-weather-and-high-fares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:43:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Holiday air travel remains resilient despite flight disruptions, weather, and high fares"
+    },
+    {
+     "title": "Lupaka Gold Corp. GAAP EPS of C$1.25",
+     "link": "https://seekingalpha.com/news/4677466-lupaka-gold-corp-gaap-eps-of-c125?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:41:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lupaka Gold Corp. GAAP EPS of C$1.25"
+    },
+    {
+     "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
+     "link": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 17:40:00 GMT",
+     "summary": "“Last year, our joint income was $188,000 from Social Security, investments and a small business.”",
+     "source": "MarketWatch",
+     "zh": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?"
+    },
+    {
+     "title": "PharmaCielo Ltd. GAAP EPS of C$0.00, revenue of C$1.58M",
+     "link": "https://seekingalpha.com/news/4677465-pharmacielo-ltd-gaap-eps-of-c000-revenue-of-c158m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 12:39:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "PharmaCielo Ltd. GAAP EPS of C$0.00, revenue of C$1.58M"
+    },
+    {
+     "title": "欧洲央行：（就意大利银行税草案表示）净利润下降会减少留存收益",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943338445.html",
+     "pubDate": "Tue, 01 Dec 2026 01:38:38 +0800",
+     "summary": "欧洲央行：（就意大利 银行 税草案表示）净利润下降会减少留存收益。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "欧洲央行：（就意大利银行税草案表示）净利润下降会减少留存收益"
+    },
+    {
+     "title": "黄仁勋听证会范围缩小，美国众议院情报委员会退出",
+     "link": "http://stock.eastmoney.com/news/1611,202612013943338020.html",
+     "pubDate": "Tue, 01 Dec 2026 01:32:39 +0800",
+     "summary": "据Politico，五位知情人士透露，美国众议院情报委员会的领导层将不再参与周二举行的一场闭门听证会，该听证会原定由多位议员向 英伟达 (NVDA.O)首席执行官黄仁勋进行质询。随着众议院情报委员会的退出，该委员会的民主党高层吉姆·海姆斯（Jim Himes）和共和党主席里克·克劳福德（Rick Crawford）将不再参与此次听证，能够直接向黄仁勋提问的议员范围也随之缩小。众议院情报委员会的一位共和党发言人表示：“为了最有效地利用与黄仁勋及 英伟达 总法律顾问蒂姆·泰特（Tim Teter）交流的有限时间，众议院外交事务委员会将在这些非机密、有记录的访谈中主导提问。”众议院共和党人占据多数席",
+     "source": "东方财富股票",
+     "zh": "黄仁勋听证会范围缩小，美国众议院情报委员会退出"
+    },
+    {
+     "title": "伊拉克石油部否认“考虑退出欧佩克”",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943333410.html",
+     "pubDate": "Tue, 01 Dec 2026 01:32:11 +0800",
+     "summary": "当地时间30日，伊拉克石油部发表声明，否认有意暂停其欧佩克成员国资格或退出该组织，并表示与欧佩克的讨论“积极且富有建设性”。 早些时候，有知情人士称，因伊拉克与沙特阿拉伯就产能评估发生分歧，伊方正在考虑暂停欧佩克成员国资格，或彻底退出该组织。 伊拉克主管能源事务的副总理穆赫辛·曼达拉维11月30日说，伊拉克正与石油输出国组织（欧佩克）磋商，寻求将2027年的原油日均产量配额提高至590万桶。 据悉，伊拉克对一项产能评估的初步结果提出异议，这项评估认定伊拉克原油日均产量配额为490万桶。鉴于伊拉克多年来持续投资扩大石油生产能力，伊方认为，这一数字过低，应当获得更高配额。 这项评估由欧佩克与俄罗斯",
+     "source": "东方财富股票",
+     "zh": "伊拉克石油部否认“考虑退出欧佩克”"
+    },
+    {
+     "title": "美国能源信息署（EIA）：美国9月天然气凝液产量增加11.1万桶/日",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943336979.html",
+     "pubDate": "Tue, 01 Dec 2026 01:32:10 +0800",
+     "summary": "美国能源信息署（EIA）：美国9月 天然气 凝液产量增加11.1万桶/日，至817万桶/日（8月为805.9万桶/日）。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国能源信息署（EIA）：美国9月天然气凝液产量增加11.1万桶/日"
+    },
+    {
+     "title": "巴西劳工部表示，10月份正式就业岗位净增3271个（路透调查预期为增加7.75万个）",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943336857.html",
+     "pubDate": "Tue, 01 Dec 2026 01:32:10 +0800",
+     "summary": "巴西劳工部表示，10月份正式就业岗位净增3271个（路透调查预期为增加7.75万个）。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "巴西劳工部表示，10月份正式就业岗位净增3271个（路透调查预期为增加7.75万个）"
+    },
+    {
+     "title": "Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管",
+     "link": "https://wallstreetcn.com/articles/3787010",
+     "pubDate": "Tue, 01 Dec 2026 01:32:07 +0800",
+     "summary": "在全球人工智能公司竞相推进模型迭代之际，Anthropic正在主动放慢部分前沿AI研发进程，以加强安全和网络防护。 当地时间周一， Anthropic首席执行官达里奥·阿莫代伊（Dario Amodei）在一篇最新文章中披露，公司已经推迟多项重要研发项目。 其中， 下一代AI模型的训练计划至少推迟六周，从原定的11月延后至明年1月；部分前沿模型的发布也将暂缓，直至建立更严格的滥用防护措施。 他还呼吁国会强制要求AI开发商在使用最新模型训练下一代版本前等待60至90天，以防止技术自我迭代失控。 消息公布后，纳指100指数期货涨幅一度收窄，Anthropic美股盘前涨幅收窄至3.8%。开盘后美股科",
+     "source": "华尔街见闻",
+     "zh": "Anthropic下一代模型训练至少推迟6周，CEO呼吁加强监管"
+    },
+    {
+     "title": "巴西劳工部称10月正式就业岗位净增3271个（调查预期为净增7.75万个）",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943338257.html",
+     "pubDate": "Tue, 01 Dec 2026 01:31:49 +0800",
+     "summary": "巴西劳工部称10月正式就业岗位净增3271个（调查预期为净增7.75万个）。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "巴西劳工部称10月正式就业岗位净增3271个（调查预期为净增7.75万个）"
+    },
+    {
+     "title": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?",
+     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 17:30:00 GMT",
+     "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+     "source": "MarketWatch",
+     "zh": "My wealthy brother and I split a $6,000 bill to host our parents for Christmas 50/50. Is that fair?"
+    },
     {
      "title": "11月份我国制造业运行整体平稳",
      "link": "http://www.eeo.com.cn/2026/1201/1108401.shtml",
@@ -2266,94 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "How copper cables became a multibillion-dollar battleground for the future of AI"
     },
     {
-     "title": "Questor Technology GAAP EPS of -C$0.16 misses by C$0.13, revenue of C$0.21M misses by $0.09M",
-     "link": "https://seekingalpha.com/news/4677458-questor-technology-gaap-eps-of-c016-misses-by-c013-revenue-of-c021m-misses-by-009m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:25:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Questor Technology GAAP EPS of -C$0.16 misses by C$0.13, revenue of C$0.21M misses by $0.09M"
-    },
-    {
-     "title": "Roundhill PLTR WeeklyPay ETF declares $0.0861 dividend",
-     "link": "https://seekingalpha.com/news/4677457-roundhill-pltr-weeklypay-etf-declares-0_0861-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:22:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Roundhill PLTR WeeklyPay ETF declares $0.0861 dividend"
-    },
-    {
-     "title": "LATAM Airlines lands a bull call from BofA",
-     "link": "https://seekingalpha.com/news/4677444-latam-airlines-lands-a-bull-call-from-bofa?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:22:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "LATAM Airlines lands a bull call from BofA"
-    },
-    {
-     "title": "Innocan Pharma reports Q3 results",
-     "link": "https://seekingalpha.com/news/4677456-innocan-pharma-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:22:07 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Innocan Pharma reports Q3 results"
-    },
-    {
-     "title": "Roundhill UNH WeeklyPayTM ETF declares $0.0976 dividend",
-     "link": "https://seekingalpha.com/news/4677455-roundhill-unh-weeklypaytm-etf-declares-0_0976-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:21:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Roundhill UNH WeeklyPayTM ETF declares $0.0976 dividend"
-    },
-    {
-     "title": "Credo Technology Q2 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4677423-credo-technology-q2-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 12:20:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Credo Technology Q2 2027 Earnings Preview"
-    },
-    {
-     "title": "高盛：对冲基金一个月来首次净买入美股",
-     "link": "http://stock.eastmoney.com/news/11791,202612013943328698.html",
-     "pubDate": "Tue, 01 Dec 2026 01:16:16 +0800",
-     "summary": "上周市场大幅反弹之际，对冲基金一个月来首次成为美股买家。标普500指数上周创2025年4月以来最佳单周表现。 高盛 集团大宗经纪业务部门的报告显示，截至11月26日当周，基金经理净买入美股，买入力度较过去一年平均水平高出0.7个标准差。这一转变主要由指数和ETF产品推动，这类产品连续第五周获净买入，个股也出现温和净买入。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "高盛：对冲基金一个月来首次净买入美股"
-    },
-    {
-     "title": "欧盟向美国发出警告：旨在限制阿斯麦出口的法案将损害经济",
-     "link": "http://stock.eastmoney.com/news/1611,202612013943329158.html",
-     "pubDate": "Tue, 01 Dec 2026 01:15:41 +0800",
-     "summary": "欧盟正加大力度，试图阻止一项美国法案。该法案旨在阻挠 阿斯麦 （ASML）等企业出口关键技术。欧盟向美国贸易代表格里尔发出警告，称此举将造成经济损害。周一，在格里尔参与的一场贸易部长会议上，多个欧盟国家表达了各自的关切。这项被称为《硬件技术控制多边协同法案》（MATCH法案）的措施，将大幅收紧针对欧洲企业的出口管制。荷兰贸易大臣舍尔德斯马表示，该法案“将对欧洲和美国经济产生严重影响”。他补充道：“解决这一问题符合我们双方的共同利益。” （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "欧盟向美国发出警告：旨在限制阿斯麦出口的法案将损害经济"
-    },
-    {
-     "title": "Anthropic(ANT.O)盘中涨幅扩大至11%",
-     "link": "http://stock.eastmoney.com/news/1611,202612013943328933.html",
-     "pubDate": "Tue, 01 Dec 2026 01:15:41 +0800",
-     "summary": "Anthropic (ANT.O)盘中涨幅扩大至11%。 （文章来源：哈富快讯）",
-     "source": "东方财富股票",
-     "zh": "Anthropic(ANT.O)盘中涨幅扩大至11%"
-    },
-    {
-     "title": "美国能源信息署（EIA）：美国9月原油出口升至409.8万桶/日（8月为399.2万桶/日）",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943329014.html",
-     "pubDate": "Tue, 01 Dec 2026 01:13:41 +0800",
-     "summary": "美国能源信息署（EIA）：美国9月原油出口升至409.8万桶/日（8月为399.2万桶/日）。美国9月成品油出口总量降至368.7万桶/日（8月为389.2万桶/日）。美国9月份汽油出口量降至81.8万桶/日（8月份为84.5万桶/日）。美国9月份美国馏分燃料出口量降至152.9万桶/日（8月份为173.3万桶/日）。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国能源信息署（EIA）：美国9月原油出口升至409.8万桶/日（8月为399.2万桶/日）"
-    },
-    {
-     "title": "Anthropic股价涨幅扩大至10%",
-     "link": "http://finance.eastmoney.com/news/1354,202612013943328488.html",
-     "pubDate": "Tue, 01 Dec 2026 01:12:21 +0800",
-     "summary": "Anthropic 股价涨幅扩大至10%，触及盘中高点。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "Anthropic股价涨幅扩大至10%"
-    },
-    {
      "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
      "link": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 17:11:00 GMT",
@@ -2368,14 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
      "source": "CNBC",
      "zh": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post"
-    },
-    {
-     "title": "Anthropic股价涨幅扩大至10%，创盘中新高",
-     "link": "http://stock.eastmoney.com/news/1611,202612013943328393.html",
-     "pubDate": "Tue, 01 Dec 2026 01:09:54 +0800",
-     "summary": "Anthropic 股价涨幅扩大至10%，创盘中新高。 （文章来源：哈富快讯）",
-     "source": "东方财富股票",
-     "zh": "Anthropic股价涨幅扩大至10%，创盘中新高"
     },
     {
      "title": "The US financial system needs updating for the AI revolution",
@@ -2418,28 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "This is how the AI boom could end badly"
     },
     {
-     "title": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 16:30:00 GMT",
-     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-     "source": "MarketWatch",
-     "zh": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
      "title": "UAE-based fintech Ziina raises $52m",
      "link": "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Mon, 30 Nov 2026 16:03:00 GMT",
      "summary": "UAE-based fintech Ziina has raised $52 million in Series B funding co-led by Altos Ventures and Spice Expeditions.",
      "source": "Finextra",
      "zh": "UAE-based fintech Ziina raises $52m"
-    },
-    {
-     "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
-     "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 16:02:00 GMT",
-     "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
-     "source": "MarketWatch",
-     "zh": "Most Americans believe their finances will get better next year. Here’s how to make that happen."
     },
     {
      "title": "US tech stocks rise at end of bruising month",
@@ -2458,20 +2466,12 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress"
     },
     {
-     "title": "Ghana limits bank withdrawals after 'agent swarm' cyber-attacks on banks",
-     "link": "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Mon, 30 Nov 2026 15:29:00 GMT",
-     "summary": "The Bank of Ghana has put a temporary limit on how much money customers can withdraw from bank accounts and mobile wallets in response to cyber-attacks on local financial institutions over the weekend.",
-     "source": "Finextra",
-     "zh": "Ghana limits bank withdrawals after 'agent swarm' cyber-attacks on banks"
-    },
-    {
-     "title": "CoreWeave启动43亿美元芯片贷款发行，以Meta合同作支撑降低融资成本",
-     "link": "https://wallstreetcn.com/articles/3787011",
-     "pubDate": "Mon, 30 Nov 2026 23:27:10 +0800",
-     "summary": "CoreWeave正在探索一条绕开垃圾级债务高息压力的融资路径——将芯片资产打包进独立实体，利用Meta合同背书获取投资级评级，从而显著压低借贷成本。 据彭博援引知情人士，摩根士丹利与三菱日联金融集团（MUFG）正在 为CoreWeave牵头安排一笔43亿美元的杠杆贷款 ，用于为其在佐治亚州Dalton的数据中心采购英伟达GPU。 这笔融资的核心设计逻辑在于将GPU资产与CoreWeave母公司资产负债表隔离。 该贷款通过独立实体发行，以CoreWeave部署在Meta合同下的AI芯片作为抵押——Meta的高信用评级为底层现金流提供背书，使这笔结构性债务得以规避垃圾级公司应付的高额融资溢价。 ",
+     "title": "Anthropic拟宣布后量子加密安全进展，密码学家称比特币不受影响",
+     "link": "https://wallstreetcn.com/articles/3787017",
+     "pubDate": "Mon, 30 Nov 2026 23:43:08 +0800",
+     "summary": "Anthropic计划就后量子加密安全问题发布重要声明，消息传出后引发市场广泛关注。 若相关发现涉及实际可利用的漏洞，将对全球企业和政府正在推进的量子安全升级部署构成直接冲击。此次事件再度将后量子密码学的脆弱性推至聚光灯下，也令网络安全领域的投资逻辑面临重新审视。 据路透社报道，三名知情人士透露，Anthropic已计划就后量子加密安全发布公告，外界此前数日已对此多有猜测，认为该公司在现代网络安全体系所依赖的某种加密算法中发现了重大漏洞。 知情人士指出，此次发现的实际影响在很大程度上取决于所涉安全问题的性质——究竟仅停留于理论层面，还是已具备被改造为实际攻击手段的可能。正式公告预计将于近期发布",
      "source": "华尔街见闻",
-     "zh": "CoreWeave启动43亿美元芯片贷款发行，以Meta合同作支撑降低融资成本"
+     "zh": "Anthropic拟宣布后量子加密安全进展，密码学家称比特币不受影响"
     }
    ]
   },

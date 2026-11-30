@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/1 04:32:08",
+ "generated_at": "2026/12/1 04:52:14",
  "recent_days": 7,
  "industries": [
   {
@@ -1545,6 +1545,14 @@
      "zh": "German drugstore dm discloses Bazaarvoice customer data breach"
     },
     {
+     "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+     "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+     "pubDate": "Mon, 30 Nov 2026 19:36:32 GMT",
+     "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+     "source": "Dark Reading",
+     "zh": "'React2Keys' Campaign Plunders Org Credentials via React2Shell"
+    },
+    {
      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
      "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
      "pubDate": "Mon, 30 Nov 2026 19:15:23 GMT",
@@ -1705,14 +1713,6 @@
      "zh": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks"
     },
     {
-     "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-     "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-     "pubDate": "Fri, 27 Nov 2026 14:00:00 GMT",
-     "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-     "source": "Dark Reading",
-     "zh": "'God Mode' Flaws Could Wreak Border-Control Havoc"
-    },
-    {
      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
@@ -1736,6 +1736,14 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access (The Information)",
+     "link": "https://www.techmeme.com/261130/p43#a261130p43",
+     "pubDate": "Mon, 30 Nov 2026 15:40:00 -0500",
+     "summary": "The Information : Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access &nbsp; &mdash;&nbsp; For the past few years, the assumption of insatiable demand for Nvidia's advanced chips&mdash;and the c",
+     "source": "Techmeme",
+     "zh": "Sources: GPU server sellers offer faster delivery and discounts, and some multiyear Nvidia GPU rental rates fell 20%+, amid US curbs on Chinese remote access (The Information)"
+    },
     {
      "title": "SpaceXSI renames the Cursor desktop app as Grok Build; the Grok Build TUI becomes its terminal companion, with Cursor&apos;s agent harness and third-party models (Grok)",
      "link": "https://www.techmeme.com/261130/p42#a261130p42",
@@ -1772,7 +1780,7 @@
      "title": "CrowdGPT – A Collaboratively Trained AI",
      "link": "https://www.crowdgpt.net/",
      "pubDate": "Mon, 30 Nov 2026 19:48:01 +0000",
-     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 21 # Comments: 4",
      "source": "Hacker News",
      "zh": "CrowdGPT – A Collaboratively Trained AI"
     },
@@ -1783,6 +1791,14 @@
      "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
      "source": "Ars Technica",
      "zh": "The best Black Friday deals Ars could find, updated for Cyber Monday"
+    },
+    {
+     "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+     "link": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+     "pubDate": "Mon, 30 Nov 2026 19:40:15 +0000",
+     "summary": "Article URL: https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal Comments URL: https://news.ycombinator.com/item?id=50704996 Points: 26 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal"
     },
     {
      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
@@ -1796,7 +1812,7 @@
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "link": "https://scottaaronson.blog/?p=10405",
      "pubDate": "Mon, 30 Nov 2026 19:38:04 +0000",
-     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 10 # Comments: 1",
+     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 31 # Comments: 8",
      "source": "Hacker News",
      "zh": "Quantum Quasi-polynomial algorithms for lattice problems"
     },
@@ -1812,7 +1828,7 @@
      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
      "link": "https://devicedaw.github.io/",
      "pubDate": "Mon, 30 Nov 2026 19:18:14 +0000",
-     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 8 # Comments: 1",
+     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 15 # Comments: 3",
      "source": "Hacker News",
      "zh": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
     },
@@ -1820,7 +1836,7 @@
      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
      "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
      "pubDate": "Mon, 30 Nov 2026 19:15:22 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 100 # Comments: 24",
+     "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 151 # Comments: 51",
      "source": "Hacker News",
      "zh": "Philip Emanuel Weidmann, developer of Heretic, found dead"
     },
@@ -1844,7 +1860,7 @@
      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
      "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
      "pubDate": "Mon, 30 Nov 2026 18:56:37 +0000",
-     "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 37 # Comments: 19",
+     "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 60 # Comments: 23",
      "source": "Hacker News",
      "zh": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"
     },
@@ -1873,28 +1889,12 @@
      "zh": "Nvidia says three new oversight roles, including compliance chief, will report to Jensen Huang, after previously saying the chief would report to a committee (Reuters)"
     },
     {
-     "title": "Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism that it doesn&apos;t have substantial oversight (Rohan Goswami/Semafor)",
-     "link": "https://www.techmeme.com/261130/p37#a261130p37",
-     "pubDate": "Mon, 30 Nov 2026 13:35:00 -0500",
-     "summary": "Rohan Goswami / Semafor : Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism that it doesn't have substantial oversight &nbsp; &mdash;&nbsp; The Scoop&nbsp; &mdash;&nbsp; Nvidia's directors are mulling changes to its board, which has face",
-     "source": "Techmeme",
-     "zh": "Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism that it doesn&apos;t have substantial oversight (Rohan Goswami/Semafor)"
-    },
-    {
      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/",
      "pubDate": "Mon, 30 Nov 2026 18:30:00 +0000",
      "summary": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday.",
      "source": "WIRED",
      "zh": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More"
-    },
-    {
-     "title": "A 5090 has more transistors than existed on the planet in 1972",
-     "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-     "pubDate": "Mon, 30 Nov 2026 18:28:15 +0000",
-     "summary": "Article URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 174 # Comments: 66",
-     "source": "Hacker News",
-     "zh": "A 5090 has more transistors than existed on the planet in 1972"
     },
     {
      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
@@ -1984,6 +1984,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store",
+     "link": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
+     "pubDate": "Mon, 30 Nov 2026 20:45:27 +0000",
+     "summary": "404 Media reports that Apple has removed an app from the App Store after security researchers discovered that it contained spyware capable of recording ambient audio, tracking users’ locations, and more. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store"
+    },
+    {
+     "title": "Samsung’s Galaxy Tab S10 FE drops to $349.99, S Pen included",
+     "link": "https://www.androidauthority.com/galaxy-tab-s10-fe-cyber-monday-deal-3741432/",
+     "pubDate": "Mon, 30 Nov 2026 20:34:11 +0000",
+     "summary": "Samsung's IP68-rated Galaxy Tab S10 FE is $200 off on Amazon, its lowest price in almost a year.",
+     "source": "Android Authority",
+     "zh": "Samsung’s Galaxy Tab S10 FE drops to $349.99, S Pen included"
+    },
     {
      "title": "Soundcore Space A40 noise canceling earbuds are 35% off on Amazon",
      "link": "https://www.androidauthority.com/soundcore-space-a40-deal-3741439/",
@@ -2097,14 +2113,6 @@
      "zh": "Xiaomi’s camera app leaves me spoiled for choice, and a little confused"
     },
     {
-     "title": "Samsung Galaxy S27 and S27 Plus could launch in Black, Blue, Light Pink, and White colors",
-     "link": "https://www.androidauthority.com/samsung-galaxy-s27-s27-plus-colors-leak-3741390/",
-     "pubDate": "Mon, 30 Nov 2026 19:25:15 +0000",
-     "summary": "A familiar palette.",
-     "source": "Android Authority",
-     "zh": "Samsung Galaxy S27 and S27 Plus could launch in Black, Blue, Light Pink, and White colors"
-    },
-    {
      "title": "Giant collection of Android games and apps on sale for Cyber Monday",
      "link": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
      "pubDate": "Mon, 30 Nov 2026 19:21:44 +0000",
@@ -2159,14 +2167,6 @@
      "summary": "Grab this Google Pixel Watch 5 LTE Cyber Monday deal for just $299 and get 2 years of free Google Fi data included with it. more…",
      "source": "9to5Google",
      "zh": "The LTE Pixel Watch 5 just dropped another $100, and it still comes with 2 years of free data"
-    },
-    {
-     "title": "At $999, the M5 MacBook Air is hands-down the best value in Macs [Video]",
-     "link": "https://9to5mac.com/2026/11/30/999-macbook-air-best-value-mac-versus-neo/",
-     "pubDate": "Mon, 30 Nov 2026 18:39:13 +0000",
-     "summary": "When the M4 Mac mini launched two years ago, I called it the best value in Mac computers. Not only because it could be had for just $599 at the time, but also because it featured upgradable storage capability for those brave enough to crack open its case. Times have most certainly changed since then",
-     "source": "9to5Mac",
-     "zh": "At $999, the M5 MacBook Air is hands-down the best value in Macs [Video]"
     },
     {
      "title": "Fairphone 6 and 6+ Android 17 rollout starts, Fairphone 5 will skip Android 16",
@@ -2233,12 +2233,100 @@
    "total": 13,
    "items": [
     {
+     "title": "Bloom Energy bounces after four-week 18% plunge; UBS reiterates Buy rating",
+     "link": "https://seekingalpha.com/news/4677502-bloom-energy-bounces-after-four-week-18-percent-plunge-ubs-reiterates-buy-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 15:44:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bloom Energy bounces after four-week 18% plunge; UBS reiterates Buy rating"
+    },
+    {
+     "title": "Vail Resorts says proxy adviser Glass Lewis backs it in proxy battle",
+     "link": "https://seekingalpha.com/news/4677476-vail-resorts-says-proxy-adviser-glass-lewis-backs-it-in-proxy-battle?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 15:42:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Vail Resorts says proxy adviser Glass Lewis backs it in proxy battle"
+    },
+    {
+     "title": "巴西副总统：地缘政治紧张形势下巴中应继续深化合作",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943364124.html",
+     "pubDate": "Tue, 01 Dec 2026 04:37:46 +0800",
+     "summary": "巴西副总统阿尔克明11月30日表示，在当前地缘冲突频发、保护主义不断抬头的国际形势下，巴西和中国应进一步深化合作，推动互利共赢。 阿尔克明当天在圣保罗举行的巴中企业家委员会2026年年会上发表视频致辞。他表示，巴中建交以来，双方合作始终坚持相互尊重、追求务实成果，建立牢固的战略合作关系，在经贸、科技等领域取得丰硕的合作成果。 阿尔克明指出，随着中国对巴西投资持续增长，投资领域也日益多元化，特别是在能源、工业和矿业等领域的投资，为巴西创造新的发展机遇。他强调：“我们需要共同努力，让这些投资带动附加值提升、创造就业并推动技术发展。” 他表示，当前国际形势面临地缘政治紧张持续、保护主义抬头等挑战，而",
+     "source": "东方财富股票",
+     "zh": "巴西副总统：地缘政治紧张形势下巴中应继续深化合作"
+    },
+    {
+     "title": "CFTC：截至2026年11月24日当周 投机者削减CBOT美国2年期国债期货净空头头寸35847份合约",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943364022.html",
+     "pubDate": "Tue, 01 Dec 2026 04:37:45 +0800",
+     "summary": "据美国商品 期货 交易委员会（CFTC）：截至2026年11月24日当周，投机者削减CBOT美国2年期国债 期货 净空头头寸35847份合约，至947772份。投机者增加CBOT美国5年期国债 期货 净空头头寸4424份合约，至1293474份。投机者增加CBOT美国10年期国债期货净空头头寸47683份合约，至1096582份。投机者增加CBOT美国超长期国债期货净空头头寸17113份合约，至386756份。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "CFTC：截至2026年11月24日当周 投机者削减CBOT美国2年期国债期货净空头头寸35847份合约"
+    },
+    {
+     "title": "American Airlines had its busiest operational day since 2019 on Sunday",
+     "link": "https://seekingalpha.com/news/4677505-american-airlines-had-it-busiest-operational-day-since-2019-on-sunday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 15:36:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "American Airlines had its busiest operational day since 2019 on Sunday"
+    },
+    {
+     "title": "美元指数30日上涨",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943363977.html",
+     "pubDate": "Tue, 01 Dec 2026 04:36:10 +0800",
+     "summary": "美元指数30日上涨。 衡量美元对六种主要货币的美元指数当天上涨0.34%，在汇市尾市收于104.389。 截至纽约汇市尾市，1欧元兑换1.0889美元，低于前一交易日的1.0936美元；1英镑兑换1.3042美元，低于前一交易日的1.3097美元。 1美元兑换159.49日元，低于前一交易日的159.56日元；1美元兑换0.8414瑞士法郎，高于前一交易日的0.8362瑞士法郎；1美元兑换1.4278加元，高于前一交易日的1.4249加元；1美元兑换10.2899瑞典克朗，高于前一交易日的10.2615瑞典克朗。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "美元指数30日上涨"
+    },
+    {
+     "title": "国际油价30日涨跌不一",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943363481.html",
+     "pubDate": "Tue, 01 Dec 2026 04:35:02 +0800",
+     "summary": "国际油价30日涨跌不一。 截至当天收盘，纽约商品交易所1月交货的轻质原油 期货 价格下跌68美分，收于每桶82.40美元，跌幅为0.82%；1月交货的伦敦布伦特原油 期货 价格上涨22美分，收于每桶95.66美元，涨幅为0.23%。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "国际油价30日涨跌不一"
+    },
+    {
+     "title": "CFTC：截至11月24日当周 COMEX黄金投机者净多头头寸减少3746份合约",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943363031.html",
+     "pubDate": "Tue, 01 Dec 2026 04:34:38 +0800",
+     "summary": "据美国商品 期货 交易委员会（CFTC），截至11月24日当周，COMEX 黄金 投机者净多头头寸减少3746份合约，至100524份。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "CFTC：截至11月24日当周 COMEX黄金投机者净多头头寸减少3746份合约"
+    },
+    {
+     "title": "CFTC：截至11月24日当周 原油投机者将WTI原油净多头头寸削减4127份合约",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943362553.html",
+     "pubDate": "Tue, 01 Dec 2026 04:34:14 +0800",
+     "summary": "据美国商品 期货 交易委员会（CFTC），截至11月24日当周，原油投机者将WTI原油净多头头寸削减4127份合约，至65090份。NYMEX和ICE四大市场的 天然气 投机者净空头头寸增加34406份合约，至249929份。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "CFTC：截至11月24日当周 原油投机者将WTI原油净多头头寸削减4127份合约"
+    },
+    {
+     "title": "Phathom rises on mid-stage data for Voquezna in eosinophilic esophagitis",
+     "link": "https://seekingalpha.com/news/4677501-phathom-rises-mid-stage-data-voquezna-eosinophilic-esophagitis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 15:33:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Phathom rises on mid-stage data for Voquezna in eosinophilic esophagitis"
+    },
+    {
      "title": "House intelligence panel leadership dropped from Huang interview",
      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
      "pubDate": "Mon, 30 Nov 2026 20:27:54 GMT",
      "summary": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
      "source": "CNBC",
      "zh": "House intelligence panel leadership dropped from Huang interview"
+    },
+    {
+     "title": "美股三大指数集体上涨 纳指涨超1% 存储板块走强",
+     "link": "http://finance.eastmoney.com/news/1345,202611303943215634.html",
+     "pubDate": "Tue, 01 Dec 2026 04:14:29 +0800",
+     "summary": "美东时间周一，美股三大指数上涨，截至发稿，道琼斯指数涨0.27%，标普500指数涨0.64%， 纳斯达克 综合 指数涨1.18%。 存储板块走强，截至发稿， 西部数据 涨9.99%， 希捷科技 涨8.69%， SK海力士 涨8.68%， 美光科技 涨8.19%， 闪迪 涨4.86%。 美元指数涨0.39%，报104.44，盘中指数创近19个月以来新高。 全球要闻 俄副外长：俄将在军事规划中考虑爱沙尼亚敌对行动 据俄新社11月30日报道，俄罗斯外交部副部长格鲁什科在接受该媒体采访时说，俄罗斯将在军事规划中考虑爱沙尼亚此前的敌对行动。格鲁什科表示，俄方一直警告，将采取军事措施，对所有敌对行动进行反",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体上涨 纳指涨超1% 存储板块走强"
     },
     {
      "title": "Anthropic将宣布破解抗量子加密算法，密码学家称比特币不受影响",
@@ -2263,14 +2351,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Petrobras cut to Neutral at J.P. Morgan on weaker cash return outlook"
-    },
-    {
-     "title": "厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943359457.html",
-     "pubDate": "Tue, 01 Dec 2026 03:57:41 +0800",
-     "summary": "厄瓜多尔公共卫生部11月30日公布的流行病学报告显示，截至11月21日，厄瓜多尔今年累计报告登革热病例50261例，较去年同期增长38.7%，其中累计死亡病例55例，重症病例380例。 报告称，登革热是当前厄瓜多尔主要的媒介传播传染病之一。今年以来，病例数量已超去年全年水平，波及厄全国24个省中的14个省，主要集中在沿海的瓜亚斯省、马纳维省和洛斯里奥斯省。 当地媒体称，登革热等媒介传播疾病的显著增加与今年厄尔尼诺现象引发的强降雨密切相关。持续降雨和洪涝造成大量积水，为传播相关病毒的伊蚊提供适宜孳生环境，进一步增加病毒传播风险。 厄瓜多尔流行病学家里卡多·卡尼萨雷斯指出，气候变化、城市化进程以及",
-     "source": "东方财富股票",
-     "zh": "厄瓜多尔今年登革热病例同比增多 或与厄尔尼诺相关"
     },
     {
      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
@@ -2305,68 +2385,12 @@
      "zh": "OpenAI提议为超级智能设定能力上限，要求保障措施先行"
     },
     {
-     "title": "黄仁勋国会听证前突生变数：众院情报委员会被移出问询名单",
-     "link": "http://stock.eastmoney.com/news/1611,202612013943359592.html",
-     "pubDate": "Tue, 01 Dec 2026 03:50:25 +0800",
-     "summary": "英伟达 CEO黄仁勋赴国会作证前夕，听证安排突然生变，众议院共和党人缩小了直接询问黄仁勋的议员范围。 据美东时间11月30日周一的多家媒体报道，众议院共和党人决定，将众议院情报委员会的两党领导层从黄仁勋次日的闭门问询名单中移除。这意味着，原本参与问询的三个委员会缩减为两个，能够直接向黄仁勋提问、并知悉相关闭门听证内容的议员范围随之收窄。 根据众议院外交事务委员会11月30日发布的最新通知，黄仁勋将于12月1日接受该委员会及众议院另一特别委员会的闭门转录访谈。情报委员会主席Rick Crawford和民主党首席议员Jim Himes不再列入当天的问询名单。不过，情报委员会表示，已要求通过未来的机",
-     "source": "东方财富股票",
-     "zh": "黄仁勋国会听证前突生变数：众院情报委员会被移出问询名单"
-    },
-    {
      "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
      "link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 19:47:00 GMT",
      "summary": "Elon Musk doesn’t have majority voting control of Tesla, but he likely would gain control over a combined entity, analysts say.",
      "source": "MarketWatch",
      "zh": "A SpaceX-Tesla merger would finally give Musk the control he seeks"
-    },
-    {
-     "title": "Goldman Sachs hires Morgan Stanley's Kelly for tech, power industries coverage - report",
-     "link": "https://seekingalpha.com/news/4677498-goldman-sachs-hires-morgan-stanleys-kelly-for-tech-power-industries-coverage---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 14:41:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Goldman Sachs hires Morgan Stanley's Kelly for tech, power industries coverage - report"
-    },
-    {
-     "title": "OpenAI co-founders call for 'evolving limits' on controlling AI",
-     "link": "https://seekingalpha.com/news/4677496-openai-co-founders-call-for-evolving-limits-on-controlling-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 14:40:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "OpenAI co-founders call for 'evolving limits' on controlling AI"
-    },
-    {
-     "title": "内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943356189.html",
-     "pubDate": "Tue, 01 Dec 2026 03:38:39 +0800",
-     "summary": "当地时间11月30日，以色列看守政府总理内塔尼亚胡通过社交媒体发表声明说，以色列已批准并签署加沙地带国际稳定部队地位协议，致力于在美国总统特朗普提出有关加沙的全面计划基础上，与所谓加沙“和平委员会”进行合作。 内塔尼亚胡强调，巴勒斯坦伊斯兰抵抗运动（哈马斯）必须立即全面解除武装，否则加沙地带没有未来。他还对联合国方面人士当天在安理会批评以军针对哈马斯的军事行动作出回应，称以方采取行动完全是为了维护以色列安全。 目前，哈马斯方面对此尚未做出回应。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "内塔尼亚胡称以色列已签署加沙国际稳定部队地位协议"
-    },
-    {
-     "title": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943355559.html",
-     "pubDate": "Tue, 01 Dec 2026 03:33:01 +0800",
-     "summary": "WTI原油 期货 结算价报每桶82.4美元，跌幅0.82%.",
-     "source": "东方财富股票",
-     "zh": "WTI原油期货结算价报每桶82.4美元 跌幅0.82%"
-    },
-    {
-     "title": "Rio Tinto raised to Buy at UBS after AI-driven selloff",
-     "link": "https://seekingalpha.com/news/4677489-rio-tinto-raised-to-buy-at-ubs-after-ai-driven-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 14:33:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Rio Tinto raised to Buy at UBS after AI-driven selloff"
-    },
-    {
-     "title": "WTI原油期货结算价报每桶82.4美元，跌幅0.82%",
-     "link": "http://finance.eastmoney.com/news/11233,202612013943356625.html",
-     "pubDate": "Tue, 01 Dec 2026 03:31:49 +0800",
-     "summary": "WTI原油 期货 结算价报每桶82.4美元，跌幅0.82%. （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "WTI原油期货结算价报每桶82.4美元，跌幅0.82%"
     },
     {
      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
@@ -2393,36 +2417,12 @@
      "zh": "New proposal ‘would fundamentally change Medicare as we now know it’"
     },
     {
-     "title": "The domestic box office is on track to top $10B for the first time since 2019",
-     "link": "https://seekingalpha.com/news/4677482-the-domestic-box-office-is-on-track-to-top-10b-for-the-first-time-since-2019?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 14:18:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "The domestic box office is on track to top $10B for the first time since 2019"
-    },
-    {
-     "title": "利好来了！万亿级大市场！四部门重要部署→",
-     "link": "http://finance.eastmoney.com/news/1352,202612013943355621.html",
-     "pubDate": "Tue, 01 Dec 2026 03:17:40 +0800",
-     "summary": "记者11月30日获悉，为推动生物制造产业高质量发展，工业和信息化部、国家发展改革委、 教育 部、中国科学院四部门近日印发《生物制造产业发展“十五五”规划》（以下简称《规划》）。专家介绍，近年来我国生物制造产业产值规模已突破 1.1万亿元 。下一步，要从强化战略规划引领、分类提升创新能力等方面推动产业发展。 生物制造是利用微生物、细胞、酶等生命体或生物活性成分制造目标物质的生产方式。可广泛用于食品、制药、 化妆品 、 新材料 等领域，与传统物理、化学等生产方式具有根本性区别，能够大幅拓展工业生产的产品种类，同时极大提升效率、降低成本、减少石油等化石原料依赖，将对未来物质生产形成变革性影响。 发展",
-     "source": "东方财富股票",
-     "zh": "利好来了！万亿级大市场！四部门重要部署→"
-    },
-    {
      "title": "This biotech’s stock rocketed 86% after lung-cancer drug outperforms Merck’s Keytruda",
      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 19:05:00 GMT",
      "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
      "source": "MarketWatch",
      "zh": "This biotech’s stock rocketed 86% after lung-cancer drug outperforms Merck’s Keytruda"
-    },
-    {
-     "title": "美股三大指数集体上涨 纳指涨超1% 存储板块走强",
-     "link": "http://finance.eastmoney.com/news/1345,202611303943215634.html",
-     "pubDate": "Tue, 01 Dec 2026 03:02:29 +0800",
-     "summary": "美东时间周一，美股三大指数上涨，截至发稿，道琼斯指数涨0.27%，标普500指数涨0.64%， 纳斯达克 综合 指数涨1.18%。 存储板块走强，截至发稿， 西部数据 涨9.99%， 希捷科技 涨8.69%， SK海力士 涨8.68%， 美光科技 涨8.19%， 闪迪 涨4.86%。 美元指数涨0.39%，报104.44，盘中指数创近19个月以来新高。 全球要闻 俄副外长：俄将在军事规划中考虑爱沙尼亚敌对行动 据俄新社11月30日报道，俄罗斯外交部副部长格鲁什科在接受该媒体采访时说，俄罗斯将在军事规划中考虑爱沙尼亚此前的敌对行动。格鲁什科表示，俄方一直警告，将采取军事措施，对所有敌对行动进行反",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体上涨 纳指涨超1% 存储板块走强"
     },
     {
      "title": "伊拉克否认考虑退出欧佩克，称产能评估分歧不构成与沙特的争端",

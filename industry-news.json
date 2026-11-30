@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/1 06:46:45",
+ "generated_at": "2026/12/1 06:52:02",
  "recent_days": 7,
  "industries": [
   {
@@ -129,6 +129,14 @@
      "zh": "AutoFA: Towards Targeted AI Improvement"
     },
     {
+     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+     "link": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+     "pubDate": "Mon, 30 Nov 2026 13:31:36 GMT",
+     "summary": "What else reaches back in time besides AI?",
+     "source": "Import AI",
+     "zh": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method"
+    },
+    {
      "title": "Greater Zurich: A frontier lab for physical AI",
      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
      "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
@@ -239,14 +247,6 @@
      "summary": "加速布局国产化推理服务新赛道",
      "source": "量子位",
      "zh": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座"
-    },
-    {
-     "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-     "link": "https://www.qbitai.com/2026/11/513865.html",
-     "pubDate": "Mon, 30 Nov 2026 06:34:16 +0000",
-     "summary": "无须传统仿真器或真机，练好后直接部署",
-     "source": "量子位",
-     "zh": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场"
     }
    ]
   },
@@ -281,6 +281,14 @@
      "zh": "Scaling Physical AI Requires More Memory Bandwidth"
     },
     {
+     "title": "VCSEL market to grow at 8.7% CAGR from $1.17bn in 2026 to $2.28bn by 2034",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/polaris-301126.shtml",
+     "pubDate": "Mon, 30 Nov 2026 18:58:44 GMT",
+     "summary": "The vertical cavity surface emitting laser (VCSEL) market will increase at a compound annual growth rate CAGR of 8.7% from $1.17bn in 2026 to $2.28bn by 2034, forecasts Polaris Market Research in its report ‘VCSEL Market Share, Size, Trends, & Industry Analysis Report By Type (Single Mode, Multimode",
+     "source": "Semiconductor Today",
+     "zh": "VCSEL market to grow at 8.7% CAGR from $1.17bn in 2026 to $2.28bn by 2034"
+    },
+    {
      "title": "Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control",
      "link": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/",
      "pubDate": "Mon, 30 Nov 2026 18:03:47 +0000",
@@ -313,12 +321,28 @@
      "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
     },
     {
+     "title": "TI, AI and IA – deciphering 70 years of TI in Europe",
+     "link": "https://www.electronicsweekly.com/news/products/sensors-products/ti-ai-and-ia-deciphering-70-years-of-ti-in-europe-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 17:25:58 +0000",
+     "summary": "An interview with Robert Berghoff, president TI EMEA on 70 years and how industrial automation and artificial intelligence will shape the future. It is a busy year for TI EMEA. […] The post TI, AI and IA – deciphering 70 years of TI in Europe appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "TI, AI and IA – deciphering 70 years of TI in Europe"
+    },
+    {
      "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
      "link": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
      "pubDate": "Mon, 30 Nov 2026 17:15:07 +0000",
      "summary": "Researchers at imec published “ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory.” Abstract Excerpt “Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents dra",
      "source": "Semiconductor Engineering",
      "zh": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)"
+    },
+    {
+     "title": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme",
+     "link": "https://www.electronicsweekly.com/news/electronica/electronica-video-interview-weebit-nano-launches-weebit-matrix-imc-research-programme-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 16:34:55 +0000",
+     "summary": "At Electronica 2026 we caught up with Eran Briman – VP Marketing & Business Development at Weebit Nano – as part of our promotional coverage for the event. He discusses […] The post Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme"
     },
     {
      "title": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP",
@@ -329,12 +353,28 @@
      "zh": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP"
     },
     {
+     "title": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/onsemi-301126.shtml",
+     "pubDate": "Mon, 30 Nov 2026 15:13:27 GMT",
+     "summary": "Intelligent power and sensing technology firm onsemi of Scottsdale, AZ, USA says that Japan-based Nidec Mobility Corp has selected its EliteSiC JFET technology for converters to be used in hybrid electric vehicles (HEVs). The technology improves power-conversion efficiency while reducing system size",
+     "source": "Semiconductor Today",
+     "zh": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems"
+    },
+    {
      "title": "UL-217 Smoke Detector Module with Nuisance Detection",
      "link": "https://www.eetimes.com/ul-217-smoke-detector-module-with-nuisance-detection/",
      "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
      "summary": "Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fi",
      "source": "EE Times",
      "zh": "UL-217 Smoke Detector Module with Nuisance Detection"
+    },
+    {
+     "title": "A Chummy Old World",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/a-chummy-old-world-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 14:15:16 +0000",
+     "summary": "When Elon Musk got permission to launch a million orbiting datacentres last week, he said he had already pre-sold compute capacity from the constellation, called Starmind, to Anthropic and Google […] The post A Chummy Old World appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "A Chummy Old World"
     },
     {
      "title": "Inference-Aware Fine Tuning for LLMs. Innovation in Verification",
@@ -345,6 +385,14 @@
      "zh": "Inference-Aware Fine Tuning for LLMs. Innovation in Verification"
     },
     {
+     "title": "Cybersecurity Monday: The COVID Moment Is Here",
+     "link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+     "pubDate": "Mon, 30 Nov 2026 13:22:31 GMT",
+     "summary": "Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Upgrades, and Implications",
+     "source": "SemiAnalysis",
+     "zh": "Cybersecurity Monday: The COVID Moment Is Here"
+    },
+    {
      "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
      "link": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
      "pubDate": "Mon, 30 Nov 2026 13:05:00 +0000",
@@ -353,12 +401,36 @@
      "zh": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes"
     },
     {
+     "title": "COM Express Basic Type 7 module runs on Intel Atom P6900",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 11:14:05 +0000",
+     "summary": "Advantech will be using Intel Atom P6900 processors in a COM Express Basic Type 7 module due in 2027, the SOM-5994. The embedded computing and edge AI specialist says the […] The post COM Express Basic Type 7 module runs on Intel Atom P6900 appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "COM Express Basic Type 7 module runs on Intel Atom P6900"
+    },
+    {
+     "title": "Siemens combines AI agents with physics-based simulation",
+     "link": "https://www.electronicsweekly.com/news/products/software-products/siemens-combines-ai-agents-with-physics-based-simulation-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 10:46:36 +0000",
+     "summary": "The HyperLynx Agentic toolkit combines domain-specific AI agents and physics-based physics-based signal and power integrity simulation to accelerate system verification, says Siemens. As designs increase in speed from 112G and […] The post Siemens combines AI agents with physics-based simulation app",
+     "source": "Electronics Weekly",
+     "zh": "Siemens combines AI agents with physics-based simulation"
+    },
+    {
      "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
      "link": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html",
      "pubDate": "Mon, 30 Nov 2026 10:19:28 GMT",
      "summary": "SK Hynix is aiming to begin construction of a DRAM fab at Intel's semiconductor campus in New Albany, Ohio, by the end of 2026 to take advantage of US investment tax incentives, South Korea's Maeil Business Newspaper reported on November 30, citing industry sources.",
      "source": "DIGITIMES",
      "zh": "SK Hynix eyes year-end start for Ohio DRAM fab"
+    },
+    {
+     "title": "Iridium launches D2D satellite connectivity via NB-IoT chipsets",
+     "link": "https://www.electronicsweekly.com/news/business/iridium-launches-d2d-satellite-connectivity-via-nb-iot-chipsets-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 10:07:45 +0000",
+     "summary": "Iridium, the mobile satellite network operator, is claiming a world’s first for a 3GPP standards-based NB-IoT (Narrowband Internet of Things) and D2D (device-to-device) service with global coverage. Using the company’s […] The post Iridium launches D2D satellite connectivity via NB-IoT chipsets appe",
+     "source": "Electronics Weekly",
+     "zh": "Iridium launches D2D satellite connectivity via NB-IoT chipsets"
     },
     {
      "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
@@ -375,6 +447,14 @@
      "summary": "Samsung Electronics is reportedly considering launching a paid \"Galaxy AI Premium\" subscription for mobile devices such as smartphones, with the service priced initially at US$5 per month and US$48 for a full-year subscription. Subscribers would receive four times the usage allowance of the free ver",
      "source": "DIGITIMES",
      "zh": "Samsung reportedly plans Galaxy AI subscription as paid mobile AI nears"
+    },
+    {
+     "title": "Latest issue of Semiconductor Today now available",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/semiconductor-today-291126.shtml",
+     "pubDate": "Mon, 30 Nov 2026 09:23:08 GMT",
+     "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
+     "source": "Semiconductor Today",
+     "zh": "Latest issue of Semiconductor Today now available"
     },
     {
      "title": "Compal partners with SemiAnalysis to expand B300 air-cooled deployment opportunities",
@@ -415,30 +495,6 @@
      "summary": "With 150 million connected devices, LoRaWAN is expanding across cities seeking low-cost IoT networks and greater data sovereignty. The post LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT appeared first on EE Times .",
      "source": "EE Times",
      "zh": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT"
-    },
-    {
-     "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:57 +0000",
-     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) with next-generation processors and artificial intelligence accelerators. U.S. patent application US 2026/03",
-     "source": "SemiWiki",
-     "zh": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration"
-    },
-    {
-     "title": "CEO Interview with Hector Gonzalez of Sparxity",
-     "link": "https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:31 +0000",
-     "summary": "Hector is co-founder and CEO of Sparxity, a deep-tech company providing brain-inspired microchips and systems for the new generation of sparse AI models. With a vision of disrupting computing via extreme scale, event-based communication, and programmable dynamics, Hector has contributed to positioni",
-     "source": "SemiWiki",
-     "zh": "CEO Interview with Hector Gonzalez of Sparxity"
-    },
-    {
-     "title": "GTA: Grand Three Assumptions",
-     "link": "https://www.eetimes.com/gta-grand-three-assumptions/",
-     "pubDate": "Sat, 28 Nov 2026 02:00:00 +0000",
-     "summary": "GTA 6 broke sales records, but consoles running it rest on assumptions that failed: cheaper hardware, commodity memory, frozen platforms. The post GTA: Grand Three Assumptions appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "GTA: Grand Three Assumptions"
     }
    ]
   },
@@ -1249,14 +1305,6 @@
      "zh": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals"
     },
     {
-     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
-     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
-    },
-    {
      "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
      "link": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday",
      "pubDate": "Mon, 30 Nov 2026 20:21:57 +0000",
@@ -1313,14 +1361,6 @@
      "zh": "Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance"
     },
     {
-     "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-     "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-     "pubDate": "Mon, 30 Nov 2026 13:04:28 +0000",
-     "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy"
-    },
-    {
      "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
      "link": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
      "pubDate": "Mon, 30 Nov 2026 12:22:24 +0000",
@@ -1359,14 +1399,6 @@
      "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
      "source": "NASA",
      "zh": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
-    },
-    {
-     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
-     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
     },
     {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
@@ -1409,28 +1441,12 @@
      "zh": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates"
     },
     {
-     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
-     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
-    },
-    {
      "title": "Q&A With Aerospacelab CEO Benoît Deper",
      "link": "https://payloadspace.com/qa-with-aerospacelab-ceo-benoit-deper/",
      "pubDate": "Fri, 27 Nov 2026 07:30:00 +0000",
      "summary": "Payload spoke with Aerospacelab CEO Benoît Deper about what its new factory means for Aerospacelab, and Europe’s space sector as a whole. The post Q&A With Aerospacelab CEO Benoît Deper appeared first on Payload .",
      "source": "Payload",
      "zh": "Q&A With Aerospacelab CEO Benoît Deper"
-    },
-    {
-     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
-     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
     },
     {
      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
@@ -1465,12 +1481,20 @@
      "zh": "Cerberus to Acquire Airbus US Space & Defense"
     },
     {
-     "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-     "pubDate": "Wed, 25 Nov 2026 01:06:02 +0000",
-     "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions"
+     "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
+     "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
+     "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
+     "summary": "Bremen, 18 November 2026 – Simera Sense, Spacemanic, Zaitra and World from Space have signed a Memorandum of Understanding in Bremen to cooperate on a complete mission solution built around […] The post Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Missi",
+     "source": "SpaceNews",
+     "zh": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution"
+    },
+    {
+     "title": "Quantum Space Goes Public as SPACs Return",
+     "link": "https://payloadspace.com/quantum-space-goes-public-as-spacs-return/",
+     "pubDate": "Tue, 24 Nov 2026 13:55:00 +0000",
+     "summary": "Quantum Space is the latest space company to go public this year, closing its merger with SPAC Inflection Point on Monday. The post Quantum Space Goes Public as SPACs Return appeared first on Payload .",
+     "source": "Payload",
+     "zh": "Quantum Space Goes Public as SPACs Return"
     }
    ]
   },
@@ -1764,7 +1788,7 @@
      "title": "Writing a paper is no longer a signal",
      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
      "pubDate": "Mon, 30 Nov 2026 21:27:13 +0000",
-     "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 45 # Comments: 27",
+     "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Points: 79 # Comments: 59",
      "source": "Hacker News",
      "zh": "Writing a paper is no longer a signal"
     },
@@ -1780,7 +1804,7 @@
      "title": "Usb2shell: Root on Linux from a USB Plug-In",
      "link": "https://usb2shell.com/",
      "pubDate": "Mon, 30 Nov 2026 21:26:04 +0000",
-     "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 22 # Comments: 2",
+     "summary": "Article URL: https://usb2shell.com/ Comments URL: https://news.ycombinator.com/item?id=50706614 Points: 40 # Comments: 4",
      "source": "Hacker News",
      "zh": "Usb2shell: Root on Linux from a USB Plug-In"
     },
@@ -1836,7 +1860,7 @@
      "title": "Behringer shuts down its German development center after 37 Years",
      "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
      "pubDate": "Mon, 30 Nov 2026 20:35:08 +0000",
-     "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 166 # Comments: 79",
+     "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombinator.com/item?id=50705876 Points: 176 # Comments: 86",
      "source": "Hacker News",
      "zh": "Behringer shuts down its German development center after 37 Years"
     },
@@ -1852,7 +1876,7 @@
      "title": "CrowdGPT – A Collaboratively Trained AI",
      "link": "https://www.crowdgpt.net/",
      "pubDate": "Mon, 30 Nov 2026 19:48:01 +0000",
-     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 158 # Comments: 68",
+     "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 183 # Comments: 75",
      "source": "Hacker News",
      "zh": "CrowdGPT – A Collaboratively Trained AI"
     },
@@ -1876,7 +1900,7 @@
      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
      "link": "https://scottaaronson.blog/?p=10405",
      "pubDate": "Mon, 30 Nov 2026 19:38:04 +0000",
-     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 93 # Comments: 25",
+     "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 107 # Comments: 32",
      "source": "Hacker News",
      "zh": "Quantum Quasi-polynomial algorithms for lattice problems"
     },
@@ -1884,7 +1908,7 @@
      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
      "link": "https://devicedaw.github.io/",
      "pubDate": "Mon, 30 Nov 2026 19:18:14 +0000",
-     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 44 # Comments: 15",
+     "summary": "Article URL: https://devicedaw.github.io/ Comments URL: https://news.ycombinator.com/item?id=50704595 Points: 49 # Comments: 17",
      "source": "Hacker News",
      "zh": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
     },
@@ -2177,12 +2201,68 @@
    "total": 13,
    "items": [
     {
+     "title": "BrandPilot AI Inc. reports Q2 results",
+     "link": "https://seekingalpha.com/news/4677572-brandpilot-ai-inc-reports-q2-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:47:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BrandPilot AI Inc. reports Q2 results"
+    },
+    {
+     "title": "右派赢得西班牙大选，高盛：财政整顿前景趋于乐观，股债有望重新定价",
+     "link": "https://wallstreetcn.com/articles/3787009",
+     "pubDate": "Tue, 01 Dec 2026 06:45:39 +0800",
+     "summary": "西班牙大选结果落定，社会党执政时代宣告终结。保守派人民党与极右翼Vox党合计获得议会多数席位，为右翼联合执政铺平道路。市场预期新政府将推动财政整合、调整政策方向，但分析人士认为，短期经济走势难以出现明显变化。 西班牙首相佩德罗·桑切斯（Pedro Sánchez）在社会党选举失利后宣布辞去党总书记职务。保守派人民党与极右翼Vox党合计赢得186个席位，超过众议院176席的多数门槛，人民党领袖Alberto Núñez Feijóo预计将出任新首相。 高盛高级欧洲经济学家Filippo Taddei预计， 新政府有望推动西班牙通过自2023年以来首份新年度预算，时间可能在明年2月，同时维持财政克",
+     "source": "华尔街见闻",
+     "zh": "右派赢得西班牙大选，高盛：财政整顿前景趋于乐观，股债有望重新定价"
+    },
+    {
+     "title": "GoodRx downgraded at Wells Fargo on flat revenue going forward",
+     "link": "https://seekingalpha.com/news/4677566-goodrx-downgraded-wells-fargo-flat-revenue-going-forward?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:44:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GoodRx downgraded at Wells Fargo on flat revenue going forward"
+    },
+    {
+     "title": "Tribe Property Technologies Inc. GAAP EPS of -C$0.01, revenue of C$8.3M",
+     "link": "https://seekingalpha.com/news/4677571-tribe-property-technologies-inc-gaap-eps-of-c001-revenue-of-c83m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:44:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tribe Property Technologies Inc. GAAP EPS of -C$0.01, revenue of C$8.3M"
+    },
+    {
      "title": "美国再现区域银行倒闭：59亿美元资产银行被接管，公寓贷款风险浮出水面",
      "link": "https://wallstreetcn.com/articles/3787012",
      "pubDate": "Tue, 01 Dec 2026 06:43:07 +0800",
      "summary": "美国地区银行的系统性风险仍未消散。印第安纳州联合信托银行（United Fidelity Bank）被联邦监管机构关闭，成为2024年4月以来规模最大的银行倒闭事件，再次引发市场对商业地产贷款风险的关注。 此次倒闭的直接原因是多户住宅类商业地产贷款大规模恶化。 联合信托银行第三季度监管文件显示，其不良贷款比率在短短三个月内从0.47%升至逾70%，资产质量急剧恶化的速度超出市场预期，也暴露出地区银行信贷风险集中释放的可能性。 First Citizens Bank已介入，以较账面价值低26亿美元的价格收购该行绝大部分资产。美国联邦存款保险公司（FDIC）预计，此次倒闭将给存款保险基金造成约18",
      "source": "华尔街见闻",
      "zh": "美国再现区域银行倒闭：59亿美元资产银行被接管，公寓贷款风险浮出水面"
+    },
+    {
+     "title": "Rakovina Therapeutics reports Q3 results",
+     "link": "https://seekingalpha.com/news/4677570-rakovina-therapeutics-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 17:42:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Rakovina Therapeutics reports Q3 results"
+    },
+    {
+     "title": "千亿龙头再扩产 加码光芯片产能",
+     "link": "http://stock.eastmoney.com/news/11134,202611303943153281.html",
+     "pubDate": "Tue, 01 Dec 2026 06:41:10 +0800",
+     "summary": "11月30日晚， 源杰科技 公告，全资子公司源杰 半导体 科技（苏州）有限责任公司拟投资不超过 12亿元 ，新建“ 源杰科技 （苏州）光电 半导体 研发和制造项目”。项目拟 租赁 厂房建设 半导体 激光器芯片生产线，建设期12个月，旨在提升公司在全球半导体激光器芯片领域的市场份额与 综合 竞争力。值得注意的是，这是年内 源杰科技 的第三次扩产。 密集扩产 公告显示，此次源杰科技投资的项目产品为半导体激光器芯片，产品方向与下游 数据中心 领域技术迭代方向相契合。公司持续推进生产升级和制造工艺优化，可为项目建设提供技术、人才和管理保障。 同时，公司拥有坚实的客户基础，为后续新客户开拓及新订单获取提",
+     "source": "东方财富资讯",
+     "zh": "千亿龙头再扩产 加码光芯片产能"
+    },
+    {
+     "title": "韩国江原道江陵市发生山林火灾 李在明指示全力灭火",
+     "link": "http://stock.eastmoney.com/news/1768,202612013943390881.html",
+     "pubDate": "Tue, 01 Dec 2026 06:39:10 +0800",
+     "summary": "当地时间12月1日获悉，韩国江原道江陵市当天凌晨发生山林火灾，韩国消防部门下达“国家动员令”全力灭火。韩国总统李在明下达指示，要求尽全力展开灭火工作，尽快扑灭山火。 目前，该事故造成的财产损失和人员伤亡情况未知。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "韩国江原道江陵市发生山林火灾 李在明指示全力灭火"
     },
     {
      "title": "Sikorsky Aircraft secures $1.8B U.S. Navy contract",
@@ -2201,38 +2281,6 @@
      "zh": "COSCIENS Biopharma issues additional 15% unsecured convertible debentures"
     },
     {
-     "title": "nCino Q3 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4677493-ncino-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 17:35:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "nCino Q3 2027 Earnings Preview"
-    },
-    {
-     "title": "Trip.com Q3 2026 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4677490-trip-com-q3-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 17:35:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trip.com Q3 2026 Earnings Preview"
-    },
-    {
-     "title": "GitLab Q3 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4677486-gitlab-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 17:35:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "GitLab Q3 2027 Earnings Preview"
-    },
-    {
-     "title": "Cerence Q4 2026 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4677487-cerence-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 17:35:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cerence Q4 2026 Earnings Preview"
-    },
-    {
      "title": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
      "pubDate": "Mon, 30 Nov 2026 22:34:10 GMT",
@@ -2247,6 +2295,22 @@
      "summary": "新闻聚焦 ?国家能源局发布《“ 人工智能 +”能源试点项目清单》。11月30日，国家能源局发布《“ 人工智能 +”能源试点项目清单》，“变电主设备检修决策智能体构建与示范应用”等 93个项目列为“ 人工智能 +”能源试点项目 。 国内新闻 ?国开行 绿色贷款余额超过3.5万亿元 。据新华社11月30日报道，从国家开发 银行 获悉，截至今年10月底，国开行 绿色贷款余额超过3.5万亿元 ，绿色贷款在全部信贷资产中的占比进一步提升，重点支持了绿色基础设施、清洁能源、生态保护和污染防治等领域。 ? 交通运输 部：1—10月 新能源 重卡市场渗透率达39.8% 。据央视新闻11月30日报道，从 交通运",
      "source": "东方财富股票",
      "zh": "能源早新闻丨伊朗重申：针对核问题的立场十分明确，目前尚未达到可以就此展开谈判的阶段，且浓缩核材料绝不会转移至其他国家"
+    },
+    {
+     "title": "美股收盘：三大指数集体上涨，纳指涨1.45%；存储芯片、光通信飙涨，希捷科技涨超10%，Coherent涨超8%；大型科技股多数上涨，谷歌涨超7%",
+     "link": "http://finance.eastmoney.com/news/11228,202612013943390725.html",
+     "pubDate": "Tue, 01 Dec 2026 06:33:00 +0800",
+     "summary": "美东时间周一(11月30日)，美股三大指数集体上涨。截至收盘， 道指涨0.1%报50823.73点，纳指涨1.45%报24479.21点，标普500指数涨0.65%报7344.73点 。11月份，道指累跌1.83%，纳指累跌3.77%，标普500指数累跌3.1%。 盘面上，大型科技股多数收涨， 谷歌A涨7.35% ， 特斯拉 涨3.43%， 亚马逊 涨1.82%， 英伟达 涨1.37%，Meta涨0.72%， 微软 跌1.15%， 苹果 跌1.27%。 存储芯片 股集体上扬， 希捷科技 、 西部数据 涨超10% ， 美光科技 、 SK海力士 涨超6%， 闪迪 涨超5%。 光 通信 股普涨， C",
+     "source": "东方财富股票",
+     "zh": "美股收盘：三大指数集体上涨，纳指涨1.45%；存储芯片、光通信飙涨，希捷科技涨超10%，Coherent涨超8%；大型科技股多数上涨，谷歌涨超7%"
+    },
+    {
+     "title": "IMF估算人工智能循环融资规模已超1万亿美元 约三分之二由债务支撑",
+     "link": "http://stock.eastmoney.com/news/1611,202612013943391268.html",
+     "pubDate": "Tue, 01 Dec 2026 06:32:28 +0800",
+     "summary": "人工智能 热潮背后积累的金融风险正迅速浮出水面。超过一万亿美元的循环融资、急剧攀升的企业债务发行，以及首批高调违约事件的出现，正在将AI行业从增长叙事推向信用压力测试的前沿。 据国际货币基金组织估算，AI领域循环融资规模已超过1万亿美元，其中约三分之二以债务支撑。 独立市场机构的追踪数据与此相近，估计私募投资者之间形成的多年期循环采购承诺与股权闭环规模在8000亿至9000亿美元之间。 这种人为堆砌收入、重复计算利润的结构，一旦信用市场开始收紧，解绑过程将尤为剧烈。 市场已出现初步裂痕。2026年11月初，马斯克在X平台上指称软银在 数据中心 燃气轮机订单上出现违约，软银随后否认违约，据《华尔",
+     "source": "东方财富股票",
+     "zh": "IMF估算人工智能循环融资规模已超1万亿美元 约三分之二由债务支撑"
     },
     {
      "title": "加州地震扰乱炼油生产！雪佛龙两大核心装置关停 11.8万桶日产能受影响",
@@ -2273,28 +2337,12 @@
      "zh": "加州地震扰乱炼油生产！雪佛龙两大核心装置关停，11.8万桶日产能受影响"
     },
     {
-     "title": "11月份205款国产游戏获批；米哈游《原神》私服侵权案二审维持原判，4人被判赔230万元｜游戏早参",
-     "link": "http://finance.eastmoney.com/news/11219,202612013943389337.html",
-     "pubDate": "Tue, 01 Dec 2026 06:30:39 +0800",
-     "summary": "｜2026年12月1日 星期二｜ NO.1 11月份205款国产网络游戏获批 11月30日，国家新闻 出版 署公布11月份网络游戏审批信息，共 205款国产游戏、7款进口网络游戏获批 。其中获批的重点国产游戏包括： 网易 《雾海之下》、 三七互娱 《合合小世界》、 哔哩哔哩 《三国火凤燎原》、四三九九《团团大作战》、大梦龙途《大梦小镇》等；进口游戏版号包括 世纪华通 《彩虹岛：经典》、 哔哩哔哩 《坎哩坎哩农场》、成都牧雅辰《纪念碑谷3》等。 点评： 11月版号发放数量维持高位，国产与进口版号同步落地，有助于稳定市场对游戏供给端持续扩容的预期。对游戏板块而言，版号节奏稳定有利于改善行业增长能见",
+     "title": "联想控股附属拟向联泓新科出售国科(山东)新材料60%股权",
+     "link": "http://hk.eastmoney.com/news/1535,202612013943391112.html",
+     "pubDate": "Tue, 01 Dec 2026 06:31:38 +0800",
+     "summary": "联想控股 (03396)发布公告，于2026年11月30日，联泓集团(本公司全资附属公司，作为转让方)与 联泓新科 (本公司关连附属公司，作为受让方)订立 股权转让 协议，联泓集团同意出售，而 联泓新科 同意收购目标公司国科(山东) 新材料 60%股权，现金对价为人民币3061.89万元。于 股权转让 完成后，本公司间接持有目标公司的股权比例将自 60.00%(透过联泓集团)下降至29.26%(透过 联泓新科 )，目标公司仍为本公司的间接附属公司。 目标公司的主要业务是通过积累在 新材料 领域的研发资源与创新能力，以化工 新材料 为主要方向，进行新材料领域关键与核心科技成果的转化。联泓集团及滕",
      "source": "东方财富股票",
-     "zh": "11月份205款国产游戏获批；米哈游《原神》私服侵权案二审维持原判，4人被判赔230万元｜游戏早参"
-    },
-    {
-     "title": "逐际动力启动X-World全球伙伴计划；字节跳动发布音频创作模型Seed Audio 1.5｜未来商业早参",
-     "link": "http://finance.eastmoney.com/news/11219,202612013943389226.html",
-     "pubDate": "Tue, 01 Dec 2026 06:30:39 +0800",
-     "summary": "｜2026年12月1日 星期二｜ NO.1 字节跳动发布音频创作模型Seed Audio 1.5 11月30日，字节跳动推出新一代音频创作模型Seed Audio 1.5，面向专业音频创作场景实现多项能力升级。据介绍，该模型新增视频参考、音轨拆分能力，单次音频生成时长由2分钟提升至6分钟，同时支持30个语种视频翻配，可保留原人声的音色、情绪、呼吸等细节，适配出海内容生产需求。目前Seed Audio 1.5已接入即梦、剪映等应用，API（应用程序编程接口）即将登陆火山引擎。 点评： Seed Audio 1.5以视频参考和音轨拆分切入影视配声与出海翻配，本质是把音频能力嵌入剪映、即梦的生产流，",
-     "source": "东方财富股票",
-     "zh": "逐际动力启动X-World全球伙伴计划；字节跳动发布音频创作模型Seed Audio 1.5｜未来商业早参"
-    },
-    {
-     "title": "与谷歌相关的能源预付债券项目规模缩减10亿美元",
-     "link": "http://stock.eastmoney.com/news/1611,202612013943390584.html",
-     "pubDate": "Tue, 01 Dec 2026 06:30:13 +0800",
-     "summary": "谷歌母公司字母表的一笔市政能源预付债券发行规模下调10亿美元。不到两周前，投资者需求疲软叠加市场波动，这笔原定30亿美元的债券被迫推迟。周一披露的债券初步文件显示，东南能源管理局将发行三只债券，合计规模20亿美元，资金承接方为字母表，由 高盛 负责承销。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "与谷歌相关的能源预付债券项目规模缩减10亿美元"
+     "zh": "联想控股附属拟向联泓新科出售国科(山东)新材料60%股权"
     },
     {
      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
@@ -2303,14 +2351,6 @@
      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
      "source": "MarketWatch",
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "消息称委内瑞拉代表将任欧佩克理事会主席",
-     "link": "http://finance.eastmoney.com/news/1351,202612013943388568.html",
-     "pubDate": "Tue, 01 Dec 2026 06:29:14 +0800",
-     "summary": "据委内瑞拉方面11月30日消息，该国代表将于2027年1月1日起担任石油输出国组织（欧佩克）理事会主席。 据委内瑞拉石油部消息，委石油部副部长、委驻欧佩克理事拉达梅斯·戈麦斯被任命为欧佩克理事会新一任主席，任期一年。这一任命决定在11月29日举行的欧佩克大会第194次会议上作出。 欧佩克由伊拉克、伊朗、科威特、沙特阿拉伯、委内瑞拉五国于1960年9月在伊拉克首都巴格达发起成立，组织结构分成大会、理事会和秘书处。 欧佩克理事会负责管理欧佩克的日常事务、执行大会决议、起草年度预算报告、审议由秘书长向大会提交的日常事务报告等。理事会主席由大会任命。 美国方面27日援引消息人士的话称，委内瑞拉正在考虑",
-     "source": "东方财富股票",
-     "zh": "消息称委内瑞拉代表将任欧佩克理事会主席"
     },
     {
      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
@@ -2361,14 +2401,6 @@
      "zh": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda"
     },
     {
-     "title": "12月1日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "http://finance.eastmoney.com/news/1621,202612013943320111.html",
-     "pubDate": "Tue, 01 Dec 2026 06:03:48 +0800",
-     "summary": "12月1日(星期二)，今日报刊头条主要内容精华如下： 上海证券报 优化类“平准基金”功能 持续增强“国家队”稳市底气 11月27日召开的国务院常务会议提出，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量。在业内人士看来，国常会提出“‘国家队’稳市作用”“类‘平准基金’功能”等，表明相关稳市机制从应急性举措转向常态化、制度化安排，并释放出存量与增量政策协同发力、稳市工具箱持续充实的积极信号，增强“国家队”稳市底气。 外资机构展望2027年中国股市：盈利驱动上行 均衡配置成",
-     "source": "东方财富资讯",
-     "zh": "12月1日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
      "title": "同业活期存款利率将下调约15BP 影响几何？",
      "link": "http://bank.eastmoney.com/news/1174,202611303943235962.html",
      "pubDate": "Tue, 01 Dec 2026 06:03:27 +0800",
@@ -2407,14 +2439,6 @@
      "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
      "source": "MarketWatch",
      "zh": "These were the worst-performing stocks during a November marked by market mood swings"
-    },
-    {
-     "title": "US tech stocks rise at end of bruising month",
-     "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-     "pubDate": "Mon, 30 Nov 2026 21:51:01 GMT",
-     "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
-     "source": "Financial Times",
-     "zh": "US tech stocks rise at end of bruising month"
     }
    ]
   },

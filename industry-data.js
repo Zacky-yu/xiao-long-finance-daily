@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/11/30 18:11:49",
+ "generated_at": "2026/11/30 18:20:42",
  "recent_days": 7,
  "industries": [
   {
@@ -16,6 +16,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西11月30日报道，11月27日，在位于北京中关村的AGI Bar里，联想举办了一场“天禧AI生态局·AGI Bar特调站”，邀请AI圈的核心玩家与众多天禧生态开发者共聚一堂，在微醺的氛围中，为全线发布仅一个月的天禧AI 4.5收集真实的使用反馈与痛点，也一同探讨Agent生态的现在与未来。 联想这一次借助“酒局+游戏”的互动方式，让天禧AI以更松弛、更亲近的姿态与用户重新相遇。这场“生态局”没有正襟危坐的发布会，也没有冗长的PPT，取而代之的，是以“token自由”“prompt微醺”“算力拉满”命名的特调、“拳凭超能力”“寻宝淘金”等趣味游戏",
      "source": "智东西",
      "zh": "联想请开发者喝AI特调，聆听关于天禧AI的真实声音"
+    },
+    {
+     "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+     "link": "https://www.qbitai.com/2026/11/513919.html",
+     "pubDate": "Mon, 30 Nov 2026 08:52:41 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时"
     },
     {
      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
@@ -96,14 +104,6 @@ window.INDUSTRY_DATA = {
      "summary": "元模型为世界模型重新设计网络架构，进一步挖掘模型潜力。",
      "source": "机器之心",
      "zh": "不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构"
-    },
-    {
-     "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-     "link": "https://www.qbitai.com/2026/11/513824.html",
-     "pubDate": "Mon, 30 Nov 2026 03:49:14 +0000",
-     "summary": "AI在数学领域开无双了……",
-     "source": "量子位",
-     "zh": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果"
     },
     {
      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -346,6 +346,54 @@ window.INDUSTRY_DATA = {
      "zh": "Balancing Customization And Standardization In RISC-V Designs"
     },
     {
+     "title": "Samsung to launch humanoid robot at CES",
+     "link": "https://www.electronicsweekly.com/news/business/samsung-tolaunch-humanoid-robot-at-ces-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 06:15:04 +0000",
+     "summary": "Last Thursday, Samsung had a board presentation of its humanoid robot which it intends to launch at CES in January. Samsung co-CEO TM Roh attended the demo which showed off […] The post Samsung to launch humanoid robot at CES appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Samsung to launch humanoid robot at CES"
+    },
+    {
+     "title": "DRAM demand may weaken",
+     "link": "https://www.electronicsweekly.com/news/business/dram-demand-weakening-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 06:10:24 +0000",
+     "summary": "TrendForce sees “a slight slowdown in overall DRAM procurement momentum.” Issues affecting a possible slowdown are: concerns that the outcome of the US midterms could affect the pace of future […] The post DRAM demand may weaken appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM demand may weaken"
+    },
+    {
+     "title": "Farnell adds Pickering reed relays",
+     "link": "https://www.electronicsweekly.com/news/business/distribution/farnell-adds-pickering-reed-relays-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 06:08:42 +0000",
+     "summary": "Farnell has added Pickering Electronics’ Series 125 ultra-high-density reed relay family to its product portfolio, giving engineers access to compact switching solutions designed for demanding test and measurement applications. The […] The post Farnell adds Pickering reed relays appeared first on El",
+     "source": "Electronics Weekly",
+     "zh": "Farnell adds Pickering reed relays"
+    },
+    {
+     "title": "NEVs grow 7.6% YoY in Q3",
+     "link": "https://www.electronicsweekly.com/news/business/q2new-energy-ev-units-grow-7-6-yoy-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 06:06:19 +0000",
+     "summary": "Q3 sales of NEVs (New Energy Vehicles), including BEVs, PHEVs, and FCVs, were up 7.6% YoY to 5.79 million units, says TrendForce. When HEVs (Hybrid self-charge) are also included, the […] The post NEVs grow 7.6% YoY in Q3 appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "NEVs grow 7.6% YoY in Q3"
+    },
+    {
+     "title": "Optimising 100 V GaN Power Designs",
+     "link": "https://www.electronicsweekly.com/news/products/power-supplies/optimising-100-v-gan-power-designs-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 06:03:53 +0000",
+     "summary": "Efficient Power Conversion (EPC), the enhancement-mode gallium nitride (eGaN) power device specialist, has put out a new white paper, “Transitioning to EPC2361 and EPC2367: Optimizing 100 V GaN Power Designs,” […] The post Optimising 100 V GaN Power Designs appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Optimising 100 V GaN Power Designs"
+    },
+    {
+     "title": "Ed Looks For Wriggle-Room",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-looks-for-wriggle-room-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 01:01:41 +0000",
+     "summary": "The Prime Minister puts me on the spot at this week’s Cabinet, looking across the table at me saying “Secretary of State for Commerce, what benefits would there be for […] The post Ed Looks For Wriggle-Room appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Ed Looks For Wriggle-Room"
+    },
+    {
      "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
      "pubDate": "Sun, 29 Nov 2026 18:00:57 +0000",
@@ -402,6 +450,14 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC Reveals Details of A14 Manufacturing Compared to N2P"
     },
     {
+     "title": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+     "link": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+     "pubDate": "Fri, 27 Nov 2026 15:54:59 GMT",
+     "summary": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
+     "source": "SemiAnalysis",
+     "zh": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive"
+    },
+    {
      "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
      "link": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/",
      "pubDate": "Fri, 27 Nov 2026 14:22:45 +0000",
@@ -434,60 +490,12 @@ window.INDUSTRY_DATA = {
      "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
     },
     {
-     "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
-     "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
-     "summary": "Avicena Tech Corp of Sunnyvale, CA, USA, which is developing micro-LED-based optical interconnects, has raised over $100m in Series C funding to accelerate commercialization of its LightBundle platform for AI infrastructure. The round included new and existing investors InterVest, Tiger Global, Cerb",
-     "source": "Semiconductor Today",
-     "zh": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects"
-    },
-    {
-     "title": "Blog Review: Nov. 25",
-     "link": "https://semiengineering.com/blog-review-nov-25-3/",
-     "pubDate": "Wed, 25 Nov 2026 08:01:39 +0000",
-     "summary": "PCIe SVC; co-packaged optics; liquid-cooled data center model; LUT-GEMM; automotive traceability. The post Blog Review: Nov. 25 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Blog Review: Nov. 25"
-    },
-    {
-     "title": "Chip Industry Technical Paper Roundup: Nov. 25",
-     "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/",
-     "pubDate": "Wed, 25 Nov 2026 08:01:01 +0000",
-     "summary": "Hybrid-bonded 3D NAND analog IMC; defect-aware chiplet matching for HI yield; HBF latency reduction for GPU systems; backside clock meshes for BSPDN; LLM-agent verification for post-quantum HW; self-supervised CMP virtual metrology; e-beam stitching losses in SOI waveguides. The post Chip Industry T",
-     "source": "Semiconductor Engineering",
-     "zh": "Chip Industry Technical Paper Roundup: Nov. 25"
-    },
-    {
-     "title": "BluGlass expands GaN laser product roadmap to surface-emitting lasers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/bluglass-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 21:22:57 GMT",
-     "summary": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, is expanding its GaN laser product roadmap into surface-emitting lasers, adding a potential new product platform that complements its established edge-emitting laser bu",
-     "source": "Semiconductor Today",
-     "zh": "BluGlass expands GaN laser product roadmap to surface-emitting lasers"
-    },
-    {
-     "title": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/aoi-241126.shtml",
-     "pubDate": "Tue, 24 Nov 2026 13:27:04 GMT",
-     "summary": "Applied Optoelectronics Inc (AOI) of Sugar Land, TX, USA (a designer and manufacturer of optical and hybrid fibre-coaxial networking products for AI data centers, cable TV and broadband fiber access networks) has signed a multi-year long-term agreement (LTA) with an existing tier-1 hyperscale data-c",
-     "source": "Semiconductor Today",
-     "zh": "AOI announces multi-year long-term agreement with tier-1 hyperscale data-center customer"
-    },
-    {
-     "title": "Why AI Struggles To Reuse Chip Designs",
-     "link": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:47 +0000",
-     "summary": "AI can accelerate derivative designs, but physical constraints and incomplete data limit how much can be automated. The post Why AI Struggles To Reuse Chip Designs appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Why AI Struggles To Reuse Chip Designs"
-    },
-    {
-     "title": "AI Vs. High-Level Synthesis",
-     "link": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-     "pubDate": "Tue, 24 Nov 2026 08:11:34 +0000",
-     "summary": "AI promises to automate chip design from spec to implementation, but can it match HLS in productivity, verification, and quality of results? The post AI Vs. High-Level Synthesis appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "AI Vs. High-Level Synthesis"
+     "title": "Evaluating Recent Model Releases on GDPx",
+     "link": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
+     "pubDate": "Thu, 26 Nov 2026 00:05:35 GMT",
+     "summary": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
+     "source": "SemiAnalysis",
+     "zh": "Evaluating Recent Model Releases on GDPx"
     }
    ]
   },
@@ -497,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Sereact, MS Direct and Bestsecret begin live operations of dual-arm robots for fashion returns",
+     "link": "https://roboticsandautomationnews.com/2026/11/30/sereact-ms-direct-and-bestsecret-begin-live-operations-of-dual-arm-robots-for-fashion-returns/107844/",
+     "pubDate": "Mon, 30 Nov 2026 10:17:46 +0000",
+     "summary": "Sereact, MS Direct and Bestsecret have begun live operations of an AI-powered dual-arm robotic system for processing fashion returns at MS Direct’s logistics facility in St. Gallen, Switzerland. The initiative marks the first stage of a planned 25-station rollout designed to automate fashion returns",
+     "source": "Robotics & Automation",
+     "zh": "Sereact, MS Direct and Bestsecret begin live operations of dual-arm robots for fashion returns"
+    },
     {
      "title": "Why do some robots feel creepy? We deliberately built one to find out",
      "link": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
@@ -544,14 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "Moving an ordinary household is one thing. Moving a home library, hundreds of vinyl records, artwork, vintage cameras, or years of hobby equipment is a different kind of job. These aren’t just boxes of belongings. They’re collections you’ve spent time, money, and plenty of patience putting together.",
      "source": "Robotics & Automation",
      "zh": "How to Move a Large Collection Without Losing Track of What You Own"
-    },
-    {
-     "title": "Why Automated Billing Belongs on the Factory Floor, Not Just in the Front Office",
-     "link": "https://roboticsandautomationnews.com/2026/11/27/why-automated-billing-belongs-on-the-factory-floor-not-just-in-the-front-office/107816/",
-     "pubDate": "Fri, 27 Nov 2026 16:56:17 +0000",
-     "summary": "Most small shops I walk into have a robot arm, a CNC cell, or a sensor array doing real work, and a bookkeeper in the back office still retyping job numbers into a paper invoice at 6 p.m. Two halves of the same business that never speak to each other. That gap costs you more […]",
-     "source": "Robotics & Automation",
-     "zh": "Why Automated Billing Belongs on the Factory Floor, Not Just in the Front Office"
     },
     {
      "title": "GXO doubling down on robotics in 2027",
@@ -842,6 +850,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale",
+     "link": "https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale/",
+     "pubDate": "Mon, 30 Nov 2026 10:15:00 +0000",
+     "summary": "Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects. The post Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale appeared first on pv mag",
+     "source": "pv magazine",
+     "zh": "Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale"
+    },
+    {
+     "title": "Romania targets 70% smart meter coverage by 2028",
+     "link": "https://www.pv-magazine.com/2026/11/30/romania-targets-70-smart-meter-coverage-by-2028/",
+     "pubDate": "Mon, 30 Nov 2026 10:13:20 +0000",
+     "summary": "Romania's distribution operators plan to integrate more than 3.35 million additional consumption points into smart metering systems over the next two years, according to the country's energy regulator. The post Romania targets 70% smart meter coverage by 2028 appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "Romania targets 70% smart meter coverage by 2028"
+    },
+    {
      "title": "From pipeline to power: What will determine which data center projects get built?",
      "link": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
      "pubDate": "Mon, 30 Nov 2026 05:00:00 -0500",
@@ -960,22 +984,6 @@ window.INDUSTRY_DATA = {
      "summary": "PetroChina, the state-controlled oil and gas major, plans to invest the equivalent of $6.3 billion in two ethylene plants, targeting completion by 2030, Reuters has reported, citing company officials. The plants will use ethane and propane as feedstock to produce ethylene, a key building block for p",
      "source": "OilPrice",
      "zh": "PetroChina Bets $6.3 Billion on Ethylene Despite Global Supply Glut"
-    },
-    {
-     "title": "IPVF, Voltec Solar commission pilot production line for perovskite-silicon tandem modules",
-     "link": "https://www.pv-magazine.com/2026/11/30/ipvf-voltec-solar-commission-pilot-production-line-for-perovskite-silicon-tandem-modules/",
-     "pubDate": "Mon, 30 Nov 2026 07:45:48 +0000",
-     "summary": "The €30 million ($32.7 million) project aims to validate manufacturing processes ahead of a potential transition to commercial production in Alsace. Further research will focus on optimizing perovskite formulations, with a rooftop demonstrator planned for mid-2027. The post IPVF, Voltec Solar commis",
-     "source": "pv magazine",
-     "zh": "IPVF, Voltec Solar commission pilot production line for perovskite-silicon tandem modules"
-    },
-    {
-     "title": "Key takeaways from Genera in Madrid",
-     "link": "https://www.pv-magazine.com/2026/11/30/key-takeaways-from-genera-in-madrid/",
-     "pubDate": "Mon, 30 Nov 2026 07:30:42 +0000",
-     "summary": "Spain’s Genera 2026 trade show attracted 60,000 visitors despite a decline in exhibitor numbers, with energy storage emerging as a key focus alongside solar PV. Commercial and industrial battery storage, application-specific solutions and mounting price pressure in the solar tracker segment were amo",
-     "source": "pv magazine",
-     "zh": "Key takeaways from Genera in Madrid"
     },
     {
      "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
@@ -1370,14 +1378,6 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud"
     },
     {
-     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
-     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
-    },
-    {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
      "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
@@ -1426,28 +1426,12 @@ window.INDUSTRY_DATA = {
      "zh": "Artemis III Astronaut Andre Douglas Visits VAB"
     },
     {
-     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
-     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
-    },
-    {
      "title": "Q&A With Aerospacelab CEO Benoît Deper",
      "link": "https://payloadspace.com/qa-with-aerospacelab-ceo-benoit-deper/",
      "pubDate": "Fri, 27 Nov 2026 07:30:00 +0000",
      "summary": "Payload spoke with Aerospacelab CEO Benoît Deper about what its new factory means for Aerospacelab, and Europe’s space sector as a whole. The post Q&A With Aerospacelab CEO Benoît Deper appeared first on Payload .",
      "source": "Payload",
      "zh": "Q&A With Aerospacelab CEO Benoît Deper"
-    },
-    {
-     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
-     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
     },
     {
      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
@@ -1482,30 +1466,6 @@ window.INDUSTRY_DATA = {
      "zh": "Cerberus to Acquire Airbus US Space & Defense"
     },
     {
-     "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-     "pubDate": "Wed, 25 Nov 2026 01:06:02 +0000",
-     "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions"
-    },
-    {
-     "title": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch",
-     "link": "https://www.nasaspaceflight.com/2026/11/bepicolombo-moi/",
-     "pubDate": "Tue, 24 Nov 2026 20:38:54 +0000",
-     "summary": "At 18:24 UTC on Saturday, Nov. 21, the European Space Agency (ESA) and the Japanese… The post BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch"
-    },
-    {
-     "title": "Tiangong Space Station welcomes first international visitor",
-     "link": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
-     "pubDate": "Tue, 24 Nov 2026 16:26:52 +0000",
-     "summary": "China has launched the Shenzhou-24 crewed spacecraft to the Tiangong (“heavenly palace”) space station. The… The post Tiangong Space Station welcomes first international visitor appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Tiangong Space Station welcomes first international visitor"
-    },
-    {
      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
      "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
      "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
@@ -1528,6 +1488,30 @@ window.INDUSTRY_DATA = {
      "summary": "The report’s top recommendation to Congress is to designate space-based systems as the 17th critical infrastructure sector. The post Report Urges Congress to Designate Space as Critical Infrastructure appeared first on Payload .",
      "source": "Payload",
      "zh": "Report Urges Congress to Designate Space as Critical Infrastructure"
+    },
+    {
+     "title": "SpaceX launches classified payload for the U.S. Space Force",
+     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
+     "pubDate": "Mon, 23 Nov 2026 22:21:32 +0000",
+     "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches classified payload for the U.S. Space Force"
+    },
+    {
+     "title": "Arianespace launches 36 Amazon Leo sats amid rocket crunch",
+     "link": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
+     "pubDate": "Mon, 23 Nov 2026 22:14:49 +0000",
+     "summary": "The Leo Europe 4 mission is the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana happened at 8:14 a.m. Kourou Time (6:14 a.m. EST / 1114 UTC) at the end of the launch window.",
+     "source": "Spaceflight Now",
+     "zh": "Arianespace launches 36 Amazon Leo sats amid rocket crunch"
+    },
+    {
+     "title": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027",
+     "link": "https://payloadspace.com/exclusive-verde-technologies-will-test-perovskite-solar-cells-on-the-iss-in-2027/",
+     "pubDate": "Mon, 23 Nov 2026 14:00:00 +0000",
+     "summary": "Solar cell manufacturer Verde Technologies signed a contract to send its lightweight, ultra-thin perovskite solar cells to the ISS. The post Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027 appeared first on Payload .",
+     "source": "Payload",
+     "zh": "Exclusive: Verde Technologies Will Test Perovskite Solar Cells on the ISS in 2027"
     }
    ]
   },
@@ -1538,10 +1522,18 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "RuneScape dev discloses breach, warns players to change passwords",
+     "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+     "pubDate": "Mon, 30 Nov 2026 05:10:14 -0500",
+     "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+     "source": "BleepingComputer",
+     "zh": "RuneScape dev discloses breach, warns players to change passwords"
+    },
+    {
      "title": "Boston Scientific Data Breach Exposes 177,000 People",
      "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
      "pubDate": "Mon, 30 Nov 2026 10:02:45 +0000",
-     "summary": "Medical technology company Boston Scientific is notifying more than 177,000 people that their personal and health-related information was stolen in a data breach. Headquartered in Marlborough, Massachusetts, Boston Scientific is a biotechnology and biomedical engineering firm that develops medical d",
+     "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
      "source": "SecurityWeek",
      "zh": "Boston Scientific Data Breach Exposes 177,000 People"
     },
@@ -1624,14 +1616,6 @@ window.INDUSTRY_DATA = {
      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo",
      "source": "The Hacker News",
      "zh": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts"
-    },
-    {
-     "title": "pCloud confirms password manager hack after suspicious login alerts",
-     "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-     "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500",
-     "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-     "source": "BleepingComputer",
-     "zh": "pCloud confirms password manager hack after suspicious login alerts"
     },
     {
      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
@@ -1738,6 +1722,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+     "link": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
+     "pubDate": "Mon, 30 Nov 2026 10:11:44 +0000",
+     "summary": "Bag some gifts for your kids or unleash your inner child with the best Cyber Monday toy deals on Lego, STEM toys, and board games.",
+     "source": "WIRED",
+     "zh": "Best Cyber Monday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys"
+    },
+    {
+     "title": "北交所一日5股30cm涨停，北证50为何暴涨",
+     "link": "https://www.huxiu.com/article/4909595.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 18:09:18 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：晓熹、宋政 两个交易日，北证50暴涨18.9%，五只个股封住30厘米涨停。 11月30日，北交所357只个股中有354只上涨、仅3只下跌；沪深京A股全市场则有近5000只个股收涨，上涨家数达到4958只。普涨行情之下，北交所的弹性进一步放大。这轮暴涨之前，北证50刚在11月26日下探743.25点；到11月30日收盘894.69点，区间反弹约20%。 01 30厘米背后的分化 截至收盘，北交所封住30cm涨停的共有五只：恒进感应（920870）、汉鑫科技（920092）、朗信电气（920220）、凯达重工（920025）、鼎智科技（920593），其中汉鑫科",
+     "source": "虎嗅",
+     "zh": "北交所一日5股30cm涨停，北证50为何暴涨"
+    },
+    {
+     "title": "别让孩子陷入“目标焦虑”，寻求意义感是一个过程而非答案",
+     "link": "https://www.huxiu.com/article/4909594.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 18:09:12 +0800",
+     "summary": "本文来自微信公众号： EnsightEdu ，编译：临渊，作者：看教育编辑部 【编辑推荐】不少年轻人并不缺少努力，却在“寻找人生目标”这件事上感到焦虑。一项针对Z世代的调查显示，约45%的受访者认为自己的生活缺乏意义或目标。当教育被理解为一条需要提前设计好的路径，“找到目标”也变成了必须按期完成的任务，而这种紧迫感反而可能阻碍目标感的形成。目标焦虑从何而来？它和家长的规划方式有什么关系？ “目标焦虑”（purpose anxiety）不是一个正式的心理学诊断名词，但它描述的状态正变得越来越普遍。最近，《纽约时报》健康栏目记者克里斯蒂娜·卡隆（Christina Caron）在一篇报道中讨论了这",
+     "source": "虎嗅",
+     "zh": "别让孩子陷入“目标焦虑”，寻求意义感是一个过程而非答案"
+    },
+    {
+     "title": "2人确诊狂犬病死亡，幼犬不可轻视",
+     "link": "https://www.huxiu.com/article/4909592.html?f=rss",
+     "pubDate": "Mon, 30 Nov 2026 18:08:44 +0800",
+     "summary": "本文来自微信公众号： 医学界 ，责编：汪航，作者：科学·专业·善良，原文标题：《2人确诊狂犬病死亡，幼犬不可轻视！》 近期，武汉市金银潭医院重症医学科连续收治两例狂犬病确诊患者，两例病例有相似特点：致伤犬均系出生不久的幼犬，伤口微小，部分甚至肉眼看不出明显创口。 “医学界”请教了北京佑安医院感染科专家李侗曾，解析狂犬病暴露风险判断与规范处置要点。 一人曾被幼犬抓伤手指，另一人的手部伤口曾被幼犬舔舐，两人均确诊狂犬病后死亡。 11月6日，武汉市金银潭医院微信公众号在一篇科普文章中介绍了这两例病例。两名患者都曾接触出生不久的幼犬，事后均未接受规范的狂犬病暴露后处置。其中一名患者今年7月被幼犬舔到手",
+     "source": "虎嗅",
+     "zh": "2人确诊狂犬病死亡，幼犬不可轻视"
+    },
+    {
      "title": "资本“猪圈消耗战”，肉已经比菜便宜了？",
      "link": "https://www.huxiu.com/article/4908943.html?f=rss",
      "pubDate": "Mon, 30 Nov 2026 18:00:00 +0800",
@@ -1810,22 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "“HUAWEI”回归！麦芒 50 新机海报曝光，搭载麒麟 8020 芯片 + HarmonyOS 系统"
     },
     {
-     "title": "咖啡店都开始卷时间了",
-     "link": "https://www.huxiu.com/article/4909581.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 17:47:09 +0800",
-     "summary": "本文来自微信公众号： 品牌棱镜BrandPrism ，作者：李昕羽，编辑：田甜 卖凌晨5点的早咖，是一门怎样的生意？ ” 上海市文化创意产业促进会联合多家机构及平台发布的《2026中国城市咖啡发展报告》显示，2025年咖啡产业规模达3549亿元，全国人均咖啡消费从2023年的16.74杯增长至28.57杯，两年涨幅约71%，其中一二线城市贡献了约72%的消费总额。 当一杯咖啡逐渐成为高线级城市用户的消费日常，卷完价格，咖啡店开始卷时间了。 部分新锐品牌以极早营业的早咖模式切入市场；星巴克、瑞幸等咖啡连锁有不少门店提前至早上7点营业；古茗、茶百道等茶饮品牌也陆续推出咖啡产品线，甚至推出24小时营",
-     "source": "虎嗅",
-     "zh": "咖啡店都开始卷时间了"
-    },
-    {
-     "title": "央企旗下公司也扛不住，债务危机逼走总裁，引动地产江湖",
-     "link": "https://www.huxiu.com/article/4909584.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 17:47:07 +0800",
-     "summary": "本文来自微信公众号： 风财讯 ，作者：风财讯 近日，中国国际海运集装箱(集团)股份有限公司一则“关于履行担保责任的进展公告”引发广泛关注。 中集集团作为招商局旗下A+H上市公司，主营物流、能源，也涉足金融和房地产。其中房地产板块公司为“中集产城”，主要发展产业园。 据中集集团公告，10月-11月中集产城一笔本息合计9542.63万元的中国银行银团贷款、一笔本息合计1.65亿元的农业银行银团贷款，到期未能足额偿还。 作为央企旗下公司，为避免中集产城坐实公开违约，中集集团按51.07%比例就三笔债务进行了代偿(合计金额2.22亿元)。 与此同时，中集产城紧急招聘新总裁。此前，担任中集产城总裁长达2",
-     "source": "虎嗅",
-     "zh": "央企旗下公司也扛不住，债务危机逼走总裁，引动地产江湖"
-    },
-    {
      "title": "A look at Amazon&apos;s decade-long push to develop and rent out its AI chips, as it prepares to sell them directly by 2027 in a business that could reach $100B (Matt Day/Bloomberg)",
      "link": "https://www.techmeme.com/261130/p7#a261130p7",
      "pubDate": "Mon, 30 Nov 2026 04:45:01 -0500",
@@ -1840,14 +1840,6 @@ window.INDUSTRY_DATA = {
      "summary": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products until the end of today.",
      "source": "WIRED",
      "zh": "The 31+ Very Best Amazon Cyber Monday Deals (2026): Up to 50% Off"
-    },
-    {
-     "title": "联合国前高官：中国的一项“副产品”，如何彻底改变了世界",
-     "link": "https://www.huxiu.com/article/4909579.html?f=rss",
-     "pubDate": "Mon, 30 Nov 2026 17:40:52 +0800",
-     "summary": "本文来自微信公众号： 中国日报中国观察智库 ，作者：索尔海姆，责编：杜娟栾瑞英，编辑：张钊 导读 欧洲设想的全球气候治理体系强调为各国制定统一规则，而中国等发展中国家倡导的“亚洲模式”将气候行动与国家发展相结合，通过发展风电光伏等产业，改变了全球能源和经济格局。在“绿水青山就是金山银山”和“美丽中国”理念推动下，中国从环保“跟跑者”变为“领跑者”。其他“全球南方”国家也积极行动，从规则遵循者转变为规则塑造者。中国用实践证明，绿色转型与经济发展并不矛盾。 点击文末“阅读原文”可查看英文版。 (Erik Solheim) 欧盟亚洲中心主席 联合国前副秘书长兼环境规划署执行主任 十五年前，我曾担任过",
-     "source": "虎嗅",
-     "zh": "联合国前高官：中国的一项“副产品”，如何彻底改变了世界"
     },
     {
      "title": "12 月 5 日起国内航线燃油附加费变更：800 公里以上涨 10 元，800 公里及以下不变",
@@ -1888,6 +1880,14 @@ window.INDUSTRY_DATA = {
      "summary": "雷柏 MT760 鼠标于 2023 年 12 月上市，支持蓝牙、2.4G、有线三模连接，可配对 5 台设备，支持 M + 跨屏传输，首发价 199 元。 今日京东秒杀直降至 139.9 元，支持 1 年官方质保： 京东 雷柏 MT760 无线办公鼠标 大手版 秒杀 139.7 元 直达链接 本次还有“星闪版”可选，折后 275 元： 京东 雷柏 MT760NL 无线办公鼠标 支持星闪 国补后 275 元 直达链接 此款重量约 101 克，机身尺寸为 125*81*47mm， 适配大手手型 。 MT760 鼠标采用弓背型人体工学设计，贴合手型，便捷商务办公，合理分布按键以及滚轮。 鼠标侧边设有侧",
      "source": "IT之家",
      "zh": "139.9 元办公平替：雷柏 MT760 人体工学大手鼠标秒杀，支持 M + 跨屏传输"
+    },
+    {
+     "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+     "link": "https://news.ycombinator.com/item?id=50697631",
+     "pubDate": "Mon, 30 Nov 2026 09:28:41 +0000",
+     "summary": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Fed",
+     "source": "Hacker News",
+     "zh": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond"
     },
     {
      "title": "A profile of Neuralink, which raised a reported $1.3B and implanted ~30 people, with 40K pending applications, as it aims to develop general-purpose implants (Ashlee Vance/LIFE Magazine)",
@@ -1933,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "AWS Launches Quick Docs, Sheets and Slides",
      "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
      "pubDate": "Mon, 30 Nov 2026 09:02:38 +0000",
-     "summary": "Article URL: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work Comments URL: https://news.ycombinator.com/item?id=50697450 Points: 14 # Comments: 3",
+     "summary": "Article URL: https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work Comments URL: https://news.ycombinator.com/item?id=50697450 Points: 19 # Comments: 4",
      "source": "Hacker News",
      "zh": "AWS Launches Quick Docs, Sheets and Slides"
     },
@@ -1960,22 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。传统 Telnet 会话所传输的数据并未加密，账号和密码等敏感数据容易会被窃听，因此很多服务器都会屏蔽 Telnet 服务。Telnet 已被 PowerShell 和 PuTTY 等工具所取代。微软 Windows 从 Vista 起不再默认安装 Telnet 客户端，而是作为一种可选组件提供给用户。微软未说明何时将 Telnet 客户端从 Windows 中彻底移除，它只是表示将在未来的 Windows 版本中移除 telnet.exe。",
      "source": "Solidot",
      "zh": "微软将弃用其 Telnet 应用"
-    },
-    {
-     "title": "Best Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off",
-     "link": "https://www.wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026/",
-     "pubDate": "Mon, 30 Nov 2026 08:30:40 +0000",
-     "summary": "Whether you’re shopping for a new Kindle or looking to break free from Amazon’s ecosystem, Cyber Monday is your last chance to shop some of the best e-reader deals.",
-     "source": "WIRED",
-     "zh": "Best Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off"
-    },
-    {
-     "title": "The New Amazon Kindle is On Sale for Cyber Monday (2026)",
-     "link": "https://www.wired.com/story/amazon-kindle-2026-cyber-monday-sale/",
-     "pubDate": "Mon, 30 Nov 2026 08:29:22 +0000",
-     "summary": "The 2026 Kindle and Kindle Aluminum get their first-ever deal event discount for Cyber Monday.",
-     "source": "WIRED",
-     "zh": "The New Amazon Kindle is On Sale for Cyber Monday (2026)"
     }
    ]
   },
@@ -2234,6 +2218,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 10:15:00 GMT",
+     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+     "source": "MarketWatch",
+     "zh": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?"
+    },
+    {
+     "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+     "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+     "pubDate": "Mon, 30 Nov 2026 10:12:49 GMT",
+     "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+     "source": "CNBC",
+     "zh": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting"
+    },
+    {
+     "title": "瑞银看涨白银至65美元：一旦美联储暂停加息，买家将重新入场",
+     "link": "https://wallstreetcn.com/articles/3786986",
+     "pubDate": "Mon, 30 Nov 2026 18:08:00 +0800",
+     "summary": "白银的下一轮上涨，未必需要一场真正的供应危机。随着市场重新评估美联储货币政策路径，投资需求能否回暖，正成为影响银价走势的重要变量。 瑞银（UBS）报告认为，即便白银实物市场没有出现供应短缺，银价仍有望迎来大幅反弹。 其核心判断是，一旦美联储加息周期见顶，投资者将重新回到白银市场。瑞银给出的2027年9月目标价为每盎司65美元，较11月25日的39美元高出约三分之二。 这一乐观预期并非没有争议。瑞银预计，2026年白银实物市场可能以供应过剩收尾，而白银协会（Silver Institute）则预测全年将出现约3500万盎司的供应缺口。两者最大的分歧，在于银条和银币需求能否继续保持强劲。 资金市场",
+     "source": "华尔街见闻",
+     "zh": "瑞银看涨白银至65美元：一旦美联储暂停加息，买家将重新入场"
+    },
+    {
+     "title": "Amazon takes aim at Microsoft Office, Google Workspace with AWS Quick expansion",
+     "link": "https://seekingalpha.com/news/4677201-amazon-takes-aim-at-microsoft-office-google-workspace-with-aws-quick-expansion?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 05:06:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Amazon takes aim at Microsoft Office, Google Workspace with AWS Quick expansion"
+    },
+    {
      "title": "Miley Cyrus got married in Frank Sinatra’s former Palm Springs home, and it’s a vacation rental",
      "link": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories",
      "pubDate": "Mon, 30 Nov 2026 10:02:00 GMT",
@@ -2378,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Asseco Poland S.A. reports results for the first nine months of 2026"
     },
     {
-     "title": "AI has a $120B math problem, Zandi warns",
-     "link": "https://seekingalpha.com/news/4677195-ai-has-a-120b-math-problem-zandi-warns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 04:40:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AI has a $120B math problem, Zandi warns"
-    },
-    {
      "title": "不再“以亏损换叙事” 国产科技的定价锚变了",
      "link": "http://finance.eastmoney.com/news/1345,202611303942939518.html",
      "pubDate": "Mon, 30 Nov 2026 17:39:40 +0800",
@@ -2400,6 +2408,14 @@ window.INDUSTRY_DATA = {
      "summary": "Anthropic 凤凰网科技讯 北京时间11月30日，据路透社报道，澳大利亚昆士兰州政府已推迟对一个拟建的大型数据中心项目的评估。该项目拟将Anthropic作为其主要租户，但遭到了当地居民的压倒性反对。 <...",
      "source": "经济观察网",
      "zh": "Anthropic首个澳洲数据中心遇阻：居民强烈反对，昆士兰州推迟审批"
+    },
+    {
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Mon, 30 Nov 2026 17:35:18 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "2027见闻历，财经人的桌面必备“神历”"
     },
     {
      "title": "超六万亿现金管理类理财产品迎新规：监管已设定每季度发行数量上限",
@@ -2426,14 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "iPhone Duo不再免费换新？苹果更改售后政策 优先维修而非更换"
     },
     {
-     "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-     "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-     "pubDate": "Mon, 30 Nov 2026 09:24:57 GMT",
-     "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-     "source": "CNBC",
-     "zh": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting"
-    },
-    {
      "title": "红旗9系一年内全面新能源化 智能方面深化与华为乾崑合作",
      "link": "http://www.eeo.com.cn/2026/1130/1108196.shtml",
      "pubDate": "Mon, 30 Nov 2026 17:20:08 +0800",
@@ -2448,30 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "当行业从普惠式增长转向结构性增长，本土品牌如何在需求分化、竞争加剧和渠道红利消退的情况下，基于自身的品牌基础与核心能力，选择适合自己的战略生态位，并构建与之相匹配的商业模式和组织体系？",
      "source": "经济观察网",
      "zh": "羽绒服企业的增长策略：越卖越贵，还是越做越轻？"
-    },
-    {
-     "title": "高利率之下，全球新云巨头谁更抗压？",
-     "link": "https://wallstreetcn.com/articles/3786976",
-     "pubDate": "Mon, 30 Nov 2026 17:17:39 +0800",
-     "summary": "利率上行正在重新给全球GPU算力服务商定价。谁对利率更敏感，主要取决于浮息债务规模、尚未覆盖的融资缺口和债务到期安排三件事。同样的AI订单，落到资产负债表结构不同的公司手里，抗压能力并不相同。 长江证券11月30日发布的《全球重点Neocloud比较研究》给出的判断是， 看好已有头部客户订单、交付计划清晰、剩余融资缺口较小的新云 。截至2026年11月1日，全球重点AI集群IT容量约15.08GW，年内新增约8.29GW，已超过2025年全年增量约74%，其中美国贡献约82.6%。 长江证券认为， IREN部分GPU项目资金覆盖较高，2027财年后续扩建仍计划落实约60亿美元；Oracle新增",
-     "source": "华尔街见闻",
-     "zh": "高利率之下，全球新云巨头谁更抗压？"
-    },
-    {
-     "title": "创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨",
-     "link": "https://wallstreetcn.com/articles/3786957",
-     "pubDate": "Mon, 30 Nov 2026 16:51:47 +0800",
-     "summary": "11月30日，A股全天震荡上涨，午后进一步扩大早盘涨势，三大股指持续拉升，创业板涨超4%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。 华尔街见闻文章 写道，中韩半导体ETF华泰柏瑞连续两个交易日触及涨停，成为近期市场资金关注的焦点。11月30日，该ETF全天成交额达到433亿元，刷新自身成交额纪录，跨境半导体投资热度持续升温。此外，国内半导体设备ETF国泰涨10.10%，半导体ETF国联安涨10.05%，芯片ETF华夏涨10.05%，专精特新ETF富国涨10.04%，芯片ETF国泰",
-     "source": "华尔街见闻",
-     "zh": "创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨"
-    },
-    {
-     "title": "抄底良机已至？美银金融“极端压力”警报触发：历史16次有15次指向市场底部",
-     "link": "https://wallstreetcn.com/articles/3786975",
-     "pubDate": "Mon, 30 Nov 2026 16:36:12 +0800",
-     "summary": "市场恐慌信号再度亮起，但这一次，华尔街看到的或许不是风险，而是股市触底的机会。 美银全球股票衍生品研究团队在11月26日的报告中指出，全球金融压力指数（GFSI）的“关键压力信号”（CSS）于11月25日触发“风险偏好下降”状态。历史上， 2013年以来该信号16次触发中有15次出现在全球股市低点5%以内，美银认为，本轮调整很可能再次构成反向买入信号。 本轮信号由美股看跌成交量和股票偏斜（Skew）主导，41个子指标中仅有11个在10天内上升超过0.5个标准差，是近年来触发范围最窄的一次。与此同时，标普500自2025年4月以来首次出现10%回撤，上一次CSS触发也恰好出现在当轮市场低点附近。",
-     "source": "华尔街见闻",
-     "zh": "抄底良机已至？美银金融“极端压力”警报触发：历史16次有15次指向市场底部"
     }
    ]
   },

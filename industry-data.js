@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 06:12:24",
+ "generated_at": "2026/12/2 06:32:18",
  "recent_days": 7,
  "industries": [
   {
@@ -346,6 +346,14 @@ window.INDUSTRY_DATA = {
      "zh": "VinFast to acquire Nissan-Mercedes plant in Mexico for US$370 million"
     },
     {
+     "title": "US Response To Cost Of Living",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/us-response-to-cost-of-living-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 14:22:05 +0000",
+     "summary": "Nearly half of Americans have adjusted their spending habits over the past 12 months in response to the rising cost of living, according to survey data from Statista Consumer […] The post US Response To Cost Of Living appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "US Response To Cost Of Living"
+    },
+    {
      "title": "From Power Traces to Engineering Decisions: Using AI to Analyze Power Measurements During EDVT (Electrical Design Validation Testing) post-silicon validation",
      "link": "https://semiwiki.com/eda/376832-from-power-traces-to-engineering-decisions-using-ai-to-analyze-power-measurements-during-edvt-electrical-design-validation-testing-post-silicon-validation/",
      "pubDate": "Tue, 01 Dec 2026 14:00:13 +0000",
@@ -394,6 +402,30 @@ window.INDUSTRY_DATA = {
      "zh": "Formosa Petrochemical expects strong diesel margins despite rising refinery competition"
     },
     {
+     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 11:48:02 +0000",
+     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
+    },
+    {
+     "title": "Antenova’s Garbei SRCI114 is high efficiency loop antenna",
+     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/antenovas-garbei-srci114-is-high-efficiency-loop-antenna-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 10:47:55 +0000",
+     "summary": "Antenova’s Garbei SRCI114 is a compact embedded ceramic loop antenna designed for 868/915 MHz ISM, Sigfox, LoRa, and LPWA passive bands. Suggested applications include IoT and smart devices, industrial automation, and […] The post Antenova’s Garbei SRCI114 is high efficiency loop antenna appeared fi",
+     "source": "Electronics Weekly",
+     "zh": "Antenova’s Garbei SRCI114 is high efficiency loop antenna"
+    },
+    {
+     "title": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
+     "link": "https://www.electronicsweekly.com/news/sponsored-content-the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 10:15:39 +0000",
+     "summary": "There are over 1.6 billion motor vehicles on the road worldwide, including around 1.3 billion passenger cars. On average, five people share one vehicle, and this figure is rising. Mobility […] The post Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern aut",
+     "source": "Electronics Weekly",
+     "zh": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology"
+    },
+    {
      "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
      "link": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
      "pubDate": "Tue, 01 Dec 2026 09:26:18 +0000",
@@ -408,6 +440,22 @@ window.INDUSTRY_DATA = {
      "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Dec. 1"
+    },
+    {
+     "title": "Arm-backed Nuvacore raises $200m at $2.2bn valuation",
+     "link": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:15:53 +0000",
+     "summary": "Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of CPU technology […] The post Arm-backed Nuvacore raises $200m at $2.2bn valuation appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Arm-backed Nuvacore raises $200m at $2.2bn valuation"
+    },
+    {
+     "title": "Cambridge quantum startup Riverlane raises $140m",
+     "link": "https://www.electronicsweekly.com/news/business/cambridge-quantum-startup-riverlane-raises-140m-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:14:30 +0000",
+     "summary": "Riverlane, the Cambridge quantum computing startup, has raised $140 million at a valuation of $1.2 billion in a Series D funding round. Planet First Partners led the round with participation […] The post Cambridge quantum startup Riverlane raises $140m appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Cambridge quantum startup Riverlane raises $140m"
     },
     {
      "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Silicon photonics is entering a more demanding phase of industrialization. Optical devices that were once evaluated primarily as individual components are becoming elements of heterogeneous optical engines, advanced semiconductor packages, and high-bandwidth AI infrastructure. The publication of JED",
      "source": "SemiWiki",
      "zh": "JESD264 and Silicon Photonics: When Does Reliability Evidence Become Product Qualification?"
-    },
-    {
-     "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
-     "link": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/",
-     "pubDate": "Mon, 30 Nov 2026 17:48:31 +0000",
-     "summary": "Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co",
-     "source": "Semiconductor Engineering",
-     "zh": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)"
-    },
-    {
-     "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
-     "link": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
-     "pubDate": "Mon, 30 Nov 2026 17:31:09 +0000",
-     "summary": "Researchers at the Max Planck Institute of Microstructure Physics published “Integration of Mott neurons and spintronic memories for event-driven spiking neural networks.” Abstract Excerpt “Spiking neural networks provide energy-efficient, event-driven computing, but separating volatile neuronal dyn",
-     "source": "Semiconductor Engineering",
-     "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
-    },
-    {
-     "title": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP",
-     "link": "https://semiwiki.com/ip/agile-analog/376814-agile-analog-powers-aspeeds-pqc-ready-security-platform-with-ip/",
-     "pubDate": "Mon, 30 Nov 2026 16:00:48 +0000",
-     "summary": "ASPEED Technology has integrated six Agile Analog circuit blocks into its AST1080, a second-generation Platform Root of Trust (PRoT) system-on-chip for servers and data center accelerators. The chip brings post-quantum cryptography (PQC), firmware resiliency, and physical tamper monitoring into a 9 ",
-     "source": "SemiWiki",
-     "zh": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP"
-    },
-    {
-     "title": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/onsemi-301126.shtml",
-     "pubDate": "Mon, 30 Nov 2026 15:13:27 GMT",
-     "summary": "Intelligent power and sensing technology firm onsemi of Scottsdale, AZ, USA says that Japan-based Nidec Mobility Corp has selected its EliteSiC JFET technology for converters to be used in hybrid electric vehicles (HEVs). The technology improves power-conversion efficiency while reducing system size",
-     "source": "Semiconductor Today",
-     "zh": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems"
-    },
-    {
-     "title": "Latest issue of Semiconductor Today now available",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/semiconductor-today-291126.shtml",
-     "pubDate": "Mon, 30 Nov 2026 09:23:08 GMT",
-     "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
-     "source": "Semiconductor Today",
-     "zh": "Latest issue of Semiconductor Today now available"
-    },
-    {
-     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
-     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
-     "source": "Semiconductor Today",
-     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
     }
    ]
   },
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
+     "link": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
+     "pubDate": "Tue, 01 Dec 2026 22:21:17 +0000",
+     "summary": "The Lucid Gravity drove over 623 miles (1,002 km) without stopping to charge, setting a new Guinness World Record for “the longest journey by an electric SUV on a single charge.” more…",
+     "source": "Electrek",
+     "zh": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record"
+    },
+    {
      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
      "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
      "pubDate": "Tue, 01 Dec 2026 21:34:28 +0000",
@@ -712,14 +720,6 @@ window.INDUSTRY_DATA = {
      "summary": "After another record month in November, Kia is on track for its fourth consecutive annual US sales record in 2026. more…",
      "source": "Electrek",
      "zh": "Kia notches its seventh straight month of US sales growth, thanks to electrified models"
-    },
-    {
-     "title": "Ford scraps the Explorer EV as it ends nearly 100 years of car production in Germany",
-     "link": "https://electrek.co/2026/12/01/ford-scraps-explorer-ev-ends-nearly-100-years-car-production-germany/",
-     "pubDate": "Tue, 01 Dec 2026 15:09:40 +0000",
-     "summary": "With “no viable path to profitable vehicle manufacturing,” Ford will end vehicle production at its Cologne plant in Germany, where the Explorer and Capri EVs are built. more…",
-     "source": "Electrek",
-     "zh": "Ford scraps the Explorer EV as it ends nearly 100 years of car production in Germany"
     },
     {
      "title": "Roundup: November 2026 deliveries by major automakers in China",
@@ -885,7 +885,7 @@ window.INDUSTRY_DATA = {
      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
      "link": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
      "pubDate": "Tue, 01 Dec 2026 13:30:34 -0500",
-     "summary": "&nbsp;Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
+     "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
      "source": "Utility Dive",
      "zh": "SEIA ups 5-year US energy storage forecast amid industry tailwinds"
     },
@@ -898,12 +898,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI Is Upending Mathematics And Physics. What Could Possibly Go Wrong?"
     },
     {
-     "title": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos.",
+     "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.",
      "link": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
      "pubDate": "Tue, 01 Dec 2026 13:00:00 -0500",
      "summary": "PJM&rsquo;s proposal will slow new generation deployment and customer interconnections across the region, writes&nbsp;John Miller, the director of transmission policy at the Corporate Energy Buyers Association.",
      "source": "Utility Dive",
-     "zh": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos."
+     "zh": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos."
     },
     {
      "title": "Duke Indiana requests $431M rate hike for coal plants, grid upgrades",
@@ -1730,6 +1730,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)",
+     "link": "https://www.techmeme.com/261201/p52#a261201p52",
+     "pubDate": "Tue, 01 Dec 2026 17:20:00 -0500",
+     "summary": "Paul Sawers / The New Stack : AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs &nbsp; &mdash;&nbsp; Amazon's cloud computing subsidiary has announced a major overhaul of its analytics portf",
+     "source": "Techmeme",
+     "zh": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)"
+    },
+    {
      "title": "Marvell reports Q3 revenue up 52% YoY to $3.16B, in line with estimates, and forecasts Q4 revenue above the average estimate but below the highest (Dina Bass/Bloomberg)",
      "link": "https://www.techmeme.com/261201/p51#a261201p51",
      "pubDate": "Tue, 01 Dec 2026 17:05:01 -0500",
@@ -1778,6 +1786,30 @@ window.INDUSTRY_DATA = {
      "zh": "German company sets its sights on super heavy rocket after historic launch"
     },
     {
+     "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+     "link": "https://caveman.so/news/introducing-caveling-2-mini",
+     "pubDate": "Tue, 01 Dec 2026 21:20:01 +0000",
+     "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 9 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)"
+    },
+    {
+     "title": "Jovial J73 Compiler",
+     "link": "https://github.com/Zaneham/jovial-compiler",
+     "pubDate": "Tue, 01 Dec 2026 21:15:48 +0000",
+     "summary": "Article URL: https://github.com/Zaneham/jovial-compiler Comments URL: https://news.ycombinator.com/item?id=50721114 Points: 10 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Jovial J73 Compiler"
+    },
+    {
+     "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
+     "link": "https://www.sltrib.com/annual-report-2026/",
+     "pubDate": "Tue, 01 Dec 2026 21:14:21 +0000",
+     "summary": "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 15 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "We detail the cost of a story, and how it's gone since we removed the paywall"
+    },
+    {
      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
      "pubDate": "Tue, 01 Dec 2026 21:10:04 +0000",
@@ -1810,12 +1842,20 @@ window.INDUSTRY_DATA = {
      "zh": "Making cement in seconds just needs a really big microwave"
     },
     {
-     "title": "Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation (J.D. Capelouto/Semafor)",
-     "link": "https://www.techmeme.com/261201/p46#a261201p46",
-     "pubDate": "Tue, 01 Dec 2026 15:55:01 -0500",
-     "summary": "J.D. Capelouto / Semafor : Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation &nbsp; &mdash;&nbsp; AI startup Kernel, which makes cloud-based browsers for AI agents to navigate websites and comp",
-     "source": "Techmeme",
-     "zh": "Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation (J.D. Capelouto/Semafor)"
+     "title": "GTA 6 and the Weaponization of Copyright",
+     "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+     "pubDate": "Tue, 01 Dec 2026 21:01:18 +0000",
+     "summary": "Article URL: https://blog.dera.page/posts/gta-6-weaponization-of-copyright/ Comments URL: https://news.ycombinator.com/item?id=50720975 Points: 92 # Comments: 76",
+     "source": "Hacker News",
+     "zh": "GTA 6 and the Weaponization of Copyright"
+    },
+    {
+     "title": "Unnatural Maths",
+     "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+     "pubDate": "Tue, 01 Dec 2026 21:00:51 +0000",
+     "summary": "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 18 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Unnatural Maths"
     },
     {
      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
@@ -1824,6 +1864,14 @@ window.INDUSTRY_DATA = {
      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
      "source": "WIRED",
      "zh": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race"
+    },
+    {
+     "title": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers",
+     "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+     "pubDate": "Tue, 01 Dec 2026 20:39:45 +0000",
+     "summary": "Article URL: https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 28 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers"
     },
     {
      "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
@@ -1920,54 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《今年结束前最值得做的 7 件事》 十二月到了。 每年到了这个时候，我观察，身边很多人会不约而同地陷入两种状态。 第一种，是“来不及了”。 年初写了一串计划，要读二十本书、要瘦十斤、开始做副业……大部分，都还停在开头。于是心里涌上一阵慌张，只剩三十天了，现在做什么都晚了吧？ 另一种状态，是明年再说。 既然今年已经这样了，那干脆明年再说。反正1月1号一到，一切都可以重启，到时候再好好开始。 这两种状态背后，其实藏着同一个念头，也就是把十二月，当成了“垃圾时间”。 如果你也有类似的感受，不必责怪自己，这几乎是每",
      "source": "虎嗅",
      "zh": "今年结束前最值得做的7件事"
-    },
-    {
-     "title": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱",
-     "link": "https://www.ithome.com/1/035/374.htm",
-     "pubDate": "Tue, 01 Dec 2026 15:39:35 GMT",
-     "summary": "IT之家 12 月 1 日消息，今日，长安启源 NEVO X 概念车在泰国车展迎来全球首秀。 该车定位 L4 级智能座舱概念产品，核心看点集中在“天枢未来座舱”的可折叠方向盘、可旋转零重力座椅和无 B 柱设计。 座舱布局方面，NEVO X 采用 4+2 灵活布局，通过座椅旋转和姿态变化，可在 4 座与 6 座模式间自由切换。长安启源表示，现有产品座舱布局相对固定，难以实现灵活调整，NEVO X 试图在这一层面做出突破。 在 L4 级自动驾驶场景下，NEVO X 配备可收缩方向盘和脚踏板，方向盘收起后座舱可转为休息或社交空间。IT之家注意到，其座舱内还集成数字显示天幕、环绕式氛围灯、光疗系统、环",
-     "source": "IT之家",
-     "zh": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱"
-    },
-    {
-     "title": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
-     "link": "https://www.ithome.com/1/035/373.htm",
-     "pubDate": "Tue, 01 Dec 2026 15:08:47 GMT",
-     "summary": "IT之家 12 月 1 日消息，据科技媒体 Linuxiac 今天报道，OpenSSL 4.1.1 现已发布，共计修复 16 项安全漏洞，其中 3 项为中危漏洞，另外 13 项为低危漏洞， 建议所有用户尽快更新 。 据介绍，其中一项比较严重的漏洞（IT之家注：CVE-2026-120665）影响了启用加密客户端问候（ECH）时的服务器名称验证机制，攻击者可能利用该漏洞冒充服务器。 另一项漏洞（CVE-2026-120667）涉及在对超大 ASN.1 对象重新编码时发生的堆缓冲区溢出，可能导致拒绝服务攻击。 第三项中危漏洞（CVE-2026-123780）与 TLS 和 DTLS 握手期间缺乏内",
-     "source": "IT之家",
-     "zh": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞"
-    },
-    {
-     "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-     "link": "https://www.ithome.com/1/035/372.htm",
-     "pubDate": "Tue, 01 Dec 2026 14:56:23 GMT",
-     "summary": "IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。 JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址， 不涉及财务信息 。 JERA 强调，此次事故并没有影响其发电设施及电力供应业务。 IT之家注：JERA 成立于 2015 年 4 月，是中部电力和东京电力共同设立的合资企业，由两家公司全资持有。该公司装机发电容量约为 67GW，发电量约占日本全国电力供应总量的三分之一。 今年以来，日本多家知名企业接连遭受网络攻击。受影响的企业包括日本麦当",
-     "source": "IT之家",
-     "zh": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取"
-    },
-    {
-     "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-     "link": "https://www.ithome.com/1/035/371.htm",
-     "pubDate": "Tue, 01 Dec 2026 14:56:22 GMT",
-     "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。 黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。 在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐",
-     "source": "IT之家",
-     "zh": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片"
-    },
-    {
-     "title": "室内环境富含微塑料和纳米塑料",
-     "link": "https://www.solidot.org/story?sid=86045",
-     "pubDate": "Tue, 01 Dec 2026 22:45:44 +0800",
-     "summary": "一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料。负责分析了 208 份灰尘样本的微塑料专家 Barbara Scholz-Böttcher 博士表示，每个人都不可避免会接触室内灰尘中的微塑料颗粒。我们每天有 90% 的时间是在室内度过，许多人完全没有意识到，他们在自家中所接触到的塑料颗粒含量如此之高。既是塑料瓶常见成分，也广泛应用于纺织纤维的 PET（聚对苯二甲酸乙二醇酯）存在于 99.5% 的灰尘样本中，占所检测到的塑料总质量的 80%。分析显示，平均每天每平方米灰尘中会沉降 35 微克的微塑料颗粒，部分情况下会超过 500 ",
-     "source": "Solidot",
-     "zh": "室内环境富含微塑料和纳米塑料"
-    },
-    {
-     "title": "任天堂 Switch 2 新作《星之卡比：跃然世界》定档，2027 年 3 月 4 日发售",
-     "link": "https://www.ithome.com/1/035/365.htm",
-     "pubDate": "Tue, 01 Dec 2026 14:38:39 GMT",
-     "summary": "IT之家 12 月 1 日消息，任天堂今日宣布， 《星之卡比：跃然世界》游戏将于 2027 年 3 月 4 日正式发售 ，登陆 Switch 2 平台，数字版售价 69.99 美元 （IT之家注：现汇率约合 466.7 元人民币） /8,980 日元 （现汇率约合 374.8 元人民币） 。 IT之家了解到，《星之卡比：跃然世界》是《星之卡比》系列最新作，也是一款全新 3D 动作游戏。玩家可以在游戏内自由探索，利用卡比的复制能力和各种动作展开冒险。 游戏中，卡比与一名神秘少女「塞蕾西亚」相遇，得知自己一直生活的、原以和平安宁的「噗噗噗之国」，实际上被一道巨大的墙壁包围。墙壁之外是一片荒废的世界",
-     "source": "IT之家",
-     "zh": "任天堂 Switch 2 新作《星之卡比：跃然世界》定档，2027 年 3 月 4 日发售"
     }
    ]
   },
@@ -1977,6 +1977,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]",
+     "link": "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new/",
+     "pubDate": "Tue, 01 Dec 2026 22:19:56 +0000",
+     "summary": "After a quiet release last month, Android 17 QPR3 Beta 5 is here as a slightly more substantial update. more…",
+     "source": "9to5Google",
+     "zh": "Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]"
+    },
     {
      "title": "Samsung Galaxy Tab S9 FE and Tab S9 FE+ receive One UI 9 update",
      "link": "https://www.gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php",
@@ -2186,14 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "December's Android Drop brings Tap to Share and ASL transcription to more devices"
     },
     {
-     "title": "Looks like inflation is hitting Google Play Points, too",
-     "link": "https://9to5google.com/2026/12/01/looks-like-inflation-is-hitting-the-google-play-store-too/",
-     "pubDate": "Tue, 01 Dec 2026 19:01:13 +0000",
-     "summary": "Everything is more expensive these days, and it looks like it’s going to cost you 50% more Play Points to redeem rewards, too. more…",
-     "source": "9to5Google",
-     "zh": "Looks like inflation is hitting Google Play Points, too"
-    },
-    {
      "title": "iPhone 18e dummy unit shows updated front design",
      "link": "https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php",
      "pubDate": "Tue, 01 Dec 2026 18:48:02 +0100",
@@ -2226,76 +2226,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "PIMCO Corporate & Income Strategy Fund declares $0.1125 dividend",
-     "link": "https://seekingalpha.com/news/4678403-pimco-corporate-and-income-strategy-fund-declares-0_1125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:08:59 -0500",
+     "title": "Eaton Vance Senior Income Trust declares $0.031 dividend",
+     "link": "https://seekingalpha.com/news/4678422-eaton-vance-senior-income-trust-declares-0_031-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 17:28:59 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "PIMCO Corporate & Income Strategy Fund declares $0.1125 dividend"
+     "zh": "Eaton Vance Senior Income Trust declares $0.031 dividend"
     },
     {
-     "title": "PIMCO Dynamic Income Opportunities Fund declares $0.1279 dividend",
-     "link": "https://seekingalpha.com/news/4678402-pimco-dynamic-income-opportunities-fund-declares-0_1279-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:08:51 -0500",
+     "title": "Eaton Vance Municipal Income Trust declares $0.0513 dividend",
+     "link": "https://seekingalpha.com/news/4678421-eaton-vance-municipal-income-trust-declares-0_0513-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 17:28:44 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "PIMCO Dynamic Income Opportunities Fund declares $0.1279 dividend"
+     "zh": "Eaton Vance Municipal Income Trust declares $0.0513 dividend"
     },
     {
-     "title": "PIMCO High Income Fund declares $0.048 dividend",
-     "link": "https://seekingalpha.com/news/4678401-pimco-high-income-fund-declares-0_048-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:08:31 -0500",
+     "title": "Eaton Vance California Municipal Income Trust declares $0.05 dividend",
+     "link": "https://seekingalpha.com/news/4678420-eaton-vance-california-municipal-income-trust-declares-0_05-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 17:28:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "PIMCO High Income Fund declares $0.048 dividend"
+     "zh": "Eaton Vance California Municipal Income Trust declares $0.05 dividend"
     },
     {
-     "title": "PIMCO Dynamic Income Strategy Fund declares $0.153 dividend",
-     "link": "https://seekingalpha.com/news/4678400-pimco-dynamic-income-strategy-fund-declares-0_153-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:07:57 -0500",
+     "title": "Eaton Vance Tax-Managed Global Dvsfd Eqty Inc Fund declares $0.0738 dividend",
+     "link": "https://seekingalpha.com/news/4678419-eaton-vance-tax-managed-global-dvsfd-eqty-inc-fund-declares-0_0738-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 17:27:30 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "PIMCO Dynamic Income Strategy Fund declares $0.153 dividend"
+     "zh": "Eaton Vance Tax-Managed Global Dvsfd Eqty Inc Fund declares $0.0738 dividend"
     },
     {
-     "title": "PIMCO California Municipal Income Fund declares $0.036 dividend",
-     "link": "https://seekingalpha.com/news/4678399-pimco-california-municipal-income-fund-declares-0_036-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:07:51 -0500",
+     "title": "Eaton Vance Risk-Mngd Dvrsfd Eqty Inc Fd declares $0.0651 dividend",
+     "link": "https://seekingalpha.com/news/4678418-eaton-vance-risk-mngd-dvrsfd-eqty-inc-fd-declares-0_0651-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 17:27:09 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "PIMCO California Municipal Income Fund declares $0.036 dividend"
+     "zh": "Eaton Vance Risk-Mngd Dvrsfd Eqty Inc Fd declares $0.0651 dividend"
     },
     {
-     "title": "PIMCO Dynamic Income Fund declares $0.2205 dividend",
-     "link": "https://seekingalpha.com/news/4678398-pimco-dynamic-income-fund-declares-0_2205-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:07:47 -0500",
+     "title": "Eaton Vance Tax-Advantaged Dividend Income Fund declares $0.1899 dividend",
+     "link": "https://seekingalpha.com/news/4678417-eaton-vance-tax-advantaged-dividend-income-fund-declares-0_1899-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 17:26:52 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "PIMCO Dynamic Income Fund declares $0.2205 dividend"
+     "zh": "Eaton Vance Tax-Advantaged Dividend Income Fund declares $0.1899 dividend"
     },
     {
-     "title": "美国利率未平仓合约显示：交易员押注美联储最快于2027年底降息",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944628591.html",
-     "pubDate": "Wed, 02 Dec 2026 05:54:52 +0800",
-     "summary": "期权市场正在建立一笔巨额头寸，如果美联储最快在一年后（即2027年底）转向降息，该头寸将获得丰厚回报，尽管交易员们目前也在锁定对未来几个月加息的预期。这些大量交易集中在与担保隔夜融资利率（SOFR）挂钩的衍生品上，该利率紧密追踪央行的政策前景。相关头寸已激增至27万份期权合约，对应的权利金（即合约价格）约为4000万美元。这笔头寸是通过SOFR中期曲线看涨价差建立的，目标锁定在 期货 曲线2028年6月合约区域。如果2028年6月标的SOFR 期货 价格飙升至96.75，该头寸的利润可能超过1亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国利率未平仓合约显示：交易员押注美联储最快于2027年底降息"
+     "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+     "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 22:22:00 GMT",
+     "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+     "source": "MarketWatch",
+     "zh": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy"
+    },
+    {
+     "title": "Trump Account &apos;Invest America Fund&apos; will allow donors to pool funds",
+     "link": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
+     "pubDate": "Tue, 01 Dec 2026 22:14:18 GMT",
+     "summary": "A new \"Invest America Fund\" will let donors pledge smaller amounts, which will be pooled and distributed to eligible Trump Account holders.",
+     "source": "CNBC",
+     "zh": "Trump Account &apos;Invest America Fund&apos; will allow donors to pool funds"
+    },
+    {
+     "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+     "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 22:03:00 GMT",
+     "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China"
+    },
+    {
+     "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+     "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 21:58:00 GMT",
+     "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
+     "source": "MarketWatch",
+     "zh": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space"
     },
     {
      "title": "深夜暴涨超28%！重大合作刚刚公布！涉及英伟达",
      "link": "http://stock.eastmoney.com/news/11228,202612013944498621.html",
      "pubDate": "Wed, 02 Dec 2026 05:52:07 +0800",
      "summary": "英伟达 再度成为市场焦点。 12月1日晚间，美股三大股指集体高开，AI推理芯片厂商Cerebras Systems 大幅高开，盘中一度涨超28%，此前该公司已与 英伟达 达成合作协议。 英伟达 同步上涨，涨幅超3%，迎来连续第三个交易日收涨；AMD、SK 海力士 ADR、 西部数据 、 希捷科技 等 AI 硬件板块个股同步走强。 当地时间12月1日，英伟达在GTC华盛顿大会期间，密集发布15篇公告及技术博客，内容覆盖AI推理、太空计算、开源模型、 机器人 、能源、医疗、量子计算、美国本土制造等多个方向。 另据外媒报道，多名白宫高级官员及顾问透露，特朗普在持续支持黄仁勋重返英伟达的同时，正提出由",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "深夜暴涨超28%！重大合作刚刚公布！涉及英伟达"
-    },
-    {
-     "title": "特朗普：已无意与伊达成协议；道指六连涨 油价飙升；中方对49国单方面免签延期；DeepSeek+昇腾 大消息；“中餐”申遗成功丨每经早参",
-     "link": "http://finance.eastmoney.com/news/1350,202612023944628973.html",
-     "pubDate": "Wed, 02 Dec 2026 05:50:45 +0800",
-     "summary": "1 隔夜市场 当地时间12月1日， 美股三大指数集体收涨，纳指涨1.31%，标普500指数涨0.82%，道指涨0.22%。其中，道指日线六连涨，纳指、标普500指数三连涨 。 费城 半导体 指数涨超4% 。 存储芯片 、光 通信 股大涨，Coherent涨超9%， 康宁 、AMD涨逾8% ，超威电脑、Ciena涨超7%， 迈威尔科技 涨逾6%， 美光科技 、Lumentum、 英特尔 、 希捷科技 、 SK海力士 涨超5%，ARM、 西部数据 、 闪迪 涨超4%。 英伟达 涨2.78%。 Anthropic 涨超4%，连涨四天，再创收盘新高。 中概股涨跌不一， 纳斯达克 中国金龙指数跌0.03",
-     "source": "东方财富股票",
-     "zh": "特朗普：已无意与伊达成协议；道指六连涨 油价飙升；中方对49国单方面免签延期；DeepSeek+昇腾 大消息；“中餐”申遗成功丨每经早参"
     },
     {
      "title": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引超预期｜财报见闻",
@@ -2306,28 +2322,20 @@ window.INDUSTRY_DATA = {
      "zh": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引超预期｜财报见闻"
     },
     {
-     "title": "新西兰10月营建许可年率 -10.3%，前值-4.7%",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944628127.html",
-     "pubDate": "Wed, 02 Dec 2026 05:49:10 +0800",
-     "summary": "新西兰10月营建许可年率-10.3%，前值-4.7%。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "新西兰10月营建许可年率 -10.3%，前值-4.7%"
+     "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
+     "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 21:47:00 GMT",
+     "summary": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
+     "source": "MarketWatch",
+     "zh": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings"
     },
     {
-     "title": "国内商品期货夜盘收盘，原油主力合约涨3.59%",
-     "link": "http://finance.eastmoney.com/news/11233,202612023944628247.html",
-     "pubDate": "Wed, 02 Dec 2026 05:48:48 +0800",
-     "summary": "每经AI快讯，12月2日，国内商品 期货 夜盘收盘，原油主力合约上涨3.59%报618.2元/桶； 贵金属 方面，沪金主力合约下跌0.5%报774.42元/克，沪银主力合约下跌0.18%报10212元/千克。 每日经济新闻 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "国内商品期货夜盘收盘，原油主力合约涨3.59%"
-    },
-    {
-     "title": "美国11月轻型车总销量升至1571万辆，低于市场预期的1579万辆",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944628836.html",
-     "pubDate": "Wed, 02 Dec 2026 05:47:41 +0800",
-     "summary": "美国11月轻型车总销量升至1571万辆，低于市场预期的1579万辆。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国11月轻型车总销量升至1571万辆，低于市场预期的1579万辆"
+     "title": "Cerebras’s stock posts big gains following Nvidia partnership",
+     "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 21:44:00 GMT",
+     "summary": "Shares of the chip maker remain well below their IPO price.",
+     "source": "MarketWatch",
+     "zh": "Cerebras’s stock posts big gains following Nvidia partnership"
     },
     {
      "title": "BAAJA permitting bill speeds towards Trump&apos;s desk after crucial House vote",
@@ -2346,12 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍"
     },
     {
-     "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-     "link": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-     "pubDate": "Tue, 01 Dec 2026 21:33:05 GMT",
-     "summary": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
-     "source": "CNBC",
-     "zh": "Okta sinks 8% as Q3 earnings beat but guidance comes in light"
+     "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 21:30:00 GMT",
+     "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+     "source": "MarketWatch",
+     "zh": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?"
     },
     {
      "title": "12月2日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
@@ -2365,7 +2373,7 @@ window.INDUSTRY_DATA = {
      "title": "东方财富财经早餐 12月2日周三",
      "link": "http://finance.eastmoney.com/news/1344,202612013944481113.html",
      "pubDate": "Wed, 02 Dec 2026 05:16:52 +0800",
-     "summary": "每日精选 英伟达 密集披露 ： 据报道， 特朗普正认真考虑让白宫（美国政府）入股 英伟达 ，但特朗普尚未向 英伟达 提出这一想法。此外英伟达表示，公司计划与 台积电 、富士康、纬创、 康宁 、Lumentum、Coherent及Amkor等合作伙伴， 在美国生产价值最高5000亿美元的AI基础设施 。另外公司与 SpaceX 合作推出基于72颗RubinGPU和36颗Vera CPU的太空计算平台，并与多家美国科技企业推进 AI智能体 加速及安全应用。 DeepSeek开源生产级昇腾推理代码 ： DeepSeek12月1日正式开源DeepInfer在 华为昇腾 平台上的生产级推理代码 。本次开",
+     "summary": "每日精选 英伟达 密集披露 ： 据报道， 特朗普正认真考虑让白宫（美国政府）入股 英伟达 ，但特朗普尚未向 英伟达 提出这一想法。此外英伟达表示，公司计划与 台积电 、富士康、纬创、 康宁 、Lumentum、Coherent及Amkor等合作伙伴， 在美国生产价值最高5000亿美元的AI基础设施 。另外公司与 SpaceX 合作推出基于72颗RubinGPU和36颗Vera CPU的太空计算平台，并与多家美国科技企业推进 AI智能体 加速及安全应用。 微短剧治理 ： 国家广播电视总局12月1日召开微短剧专项治理推进会，会议强调，要统筹微短剧繁荣发展和规范管理， 加快制定《微短剧发展管理办法》",
      "source": "东方财富资讯",
      "zh": "东方财富财经早餐 12月2日周三"
     },
@@ -2410,6 +2418,14 @@ window.INDUSTRY_DATA = {
      "zh": "Token价格暴跌施压新型云服务商，半导体股恐受抛售波及"
     },
     {
+     "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+     "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+     "pubDate": "Tue, 01 Dec 2026 16:00:52 -0500",
+     "summary": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley &amp; Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+     "source": "SEC",
+     "zh": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations"
+    },
+    {
      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
      "pubDate": "Tue, 1 Dec 2026 21:00:00 GMT",
@@ -2448,22 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Disney shares are breaking out to four-year highs.",
      "source": "CNBC",
      "zh": "Disney shares are nearing a once-improbable milestone"
-    },
-    {
-     "title": "亚马逊加码AI“软硬件”布局！开放权重模型Ergo与新一代芯片同步亮相",
-     "link": "http://stock.eastmoney.com/news/11228,202612023944607522.html",
-     "pubDate": "Wed, 02 Dec 2026 02:43:30 +0800",
-     "summary": "亚马逊 正加快布局开放权重 人工智能 (AI)模型和自研 AI芯片 ，试图在竞争日趋激烈的企业级AI市场中扩大优势。 当地时间周二， 亚马逊 在拉斯维加斯举行的年度 云计算 大会上发布了名为“ Ergo ”的开放权重AI模型，同时推出专为AI推理任务设计的新型芯片 Trainium3SR 。此举不仅进一步丰富了 亚马逊 的AI产品线，也反映出这家科技巨头正试图通过软硬件协同，强化其在企业级AI基础设施市场的竞争力。 亚马逊表示，Ergo主要面向智能体编程及专业办公任务开发，企业可以通过其云平台Amazon&nbsp;Bedrock调用该模型。该模型运行在亚马逊自研的Trainium3处理器上，",
-     "source": "东方财富资讯",
-     "zh": "亚马逊加码AI“软硬件”布局！开放权重模型Ergo与新一代芯片同步亮相"
-    },
-    {
-     "title": "UK regulator tells Visa and Mastercard to provide detailed financial reports",
-     "link": "https://www.finextra.com/newsarticle/48840/uk-regulator-tells-visa-and-mastercard-to-provide-detailed-financial-reports?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 01 Dec 2026 18:40:00 GMT",
-     "summary": "Following a review into processing fees, the Payment Systems Regulator has told Visa and Mastercard that they will be required to provide detailed financial reporting on their UK card operations.",
-     "source": "Finextra",
-     "zh": "UK regulator tells Visa and Mastercard to provide detailed financial reports"
     }
    ]
   },

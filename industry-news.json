@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/2 07:07:05",
+ "generated_at": "2026/12/2 07:12:12",
  "recent_days": 7,
  "industries": [
   {
@@ -1745,12 +1745,28 @@
      "zh": "The Best Samsung Phones of 2026: Ultra, Fold, Budget"
     },
     {
-     "title": "US plan to fix root cause of air traffic ground stop misses need for oversight",
+     "title": "英伟达发布 Kyber Galaxy 太空计算系统，SpaceX 轨道数据中心每年芯片投入预计达 190 亿美元",
+     "link": "https://www.ithome.com/1/035/387.htm",
+     "pubDate": "Tue, 01 Dec 2026 22:58:30 GMT",
+     "summary": "IT之家 12 月 2 日消息，SpaceX 正在搭建配套供应链与基础设施，其最多部署 100 万颗轨道数据中心卫星的宏大蓝图逐渐清晰。 英伟达今日发布了和 SpaceX 联合设计、面向太空环境的全新计算系统，命名为 Nvidia Kyber Galaxy。这套系统替代了此前备受关注、但一直没有正式发布的 Vera Rubin Space-1 芯片，黄仁勋今年春天曾对外披露过这款芯片方案。 Kyber Galaxy 搭载 72 颗 Vera Rubin GPU 与 36 颗 Vera CPU，对标地面 NVL72 机架，但是做了紧凑化设计，额外增加辐射屏蔽与故障容错能力。方案深度贴合 Spac",
+     "source": "IT之家",
+     "zh": "英伟达发布 Kyber Galaxy 太空计算系统，SpaceX 轨道数据中心每年芯片投入预计达 190 亿美元"
+    },
+    {
+     "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
      "pubDate": "Tue, 01 Dec 2026 22:51:08 +0000",
      "summary": "The FAA head flagged a tech issue without committing to a better process.",
      "source": "Ars Technica",
-     "zh": "US plan to fix root cause of air traffic ground stop misses need for oversight"
+     "zh": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem"
+    },
+    {
+     "title": "涵盖 i3 至 i9 共 10 款：英特尔 14 代非 K 盒装处理器换装超大号 RH3/RM3 散热器",
+     "link": "https://www.ithome.com/1/035/386.htm",
+     "pubDate": "Tue, 01 Dec 2026 22:46:08 GMT",
+     "summary": "IT之家 12 月 2 日消息，科技媒体 tweaktown 今天（12 月 2 日）发布博文，报道称英特尔已于 11 月 30 日发布产品变更通知，将为部分第 14 代非 K 系列桌面处理器更换原装散热器。 RH3 将会取代原有的 RH1 和 RH2 散热器，而 RM3 将会取代 RM2。 在发货时间方面，新散热器计划于 2027 年 1 月 2 日开始供货，首批搭载新散热器的盒装处理器有望于 1 月 22 日上市。 此次调整覆盖 10 款处理器，共计 21 个订购代码，具体包括： 酷睿 i9-14900 酷睿 i9-14900F 酷睿 i7-14700 酷睿 i7-14700F 酷睿 i5",
+     "source": "IT之家",
+     "zh": "涵盖 i3 至 i9 共 10 款：英特尔 14 代非 K 盒装处理器换装超大号 RH3/RM3 散热器"
     },
     {
      "title": "Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console (Sarah Perez/TechCrunch)",
@@ -1833,6 +1849,30 @@
      "zh": "German company sets its sights on super heavy rocket after historic launch"
     },
     {
+     "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+     "link": "https://caveman.so/news/introducing-caveling-2-mini",
+     "pubDate": "Tue, 01 Dec 2026 21:20:01 +0000",
+     "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 28 # Comments: 7",
+     "source": "Hacker News",
+     "zh": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)"
+    },
+    {
+     "title": "Jovial J73 Compiler",
+     "link": "https://github.com/Zaneham/jovial-compiler",
+     "pubDate": "Tue, 01 Dec 2026 21:15:48 +0000",
+     "summary": "Article URL: https://github.com/Zaneham/jovial-compiler Comments URL: https://news.ycombinator.com/item?id=50721114 Points: 12 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Jovial J73 Compiler"
+    },
+    {
+     "title": "The cost of a story, and how it’s gone since we removed the paywall",
+     "link": "https://www.sltrib.com/annual-report-2026/",
+     "pubDate": "Tue, 01 Dec 2026 21:14:21 +0000",
+     "summary": "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 34 # Comments: 11",
+     "source": "Hacker News",
+     "zh": "The cost of a story, and how it’s gone since we removed the paywall"
+    },
+    {
      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
      "pubDate": "Tue, 01 Dec 2026 21:10:04 +0000",
@@ -1857,12 +1897,36 @@
      "zh": "Making cement in seconds just needs a really big microwave"
     },
     {
+     "title": "GTA 6 and the weaponization of copyright",
+     "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+     "pubDate": "Tue, 01 Dec 2026 21:01:18 +0000",
+     "summary": "Article URL: https://blog.dera.page/posts/gta-6-weaponization-of-copyright/ Comments URL: https://news.ycombinator.com/item?id=50720975 Points: 115 # Comments: 102",
+     "source": "Hacker News",
+     "zh": "GTA 6 and the weaponization of copyright"
+    },
+    {
+     "title": "Unnatural Maths",
+     "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+     "pubDate": "Tue, 01 Dec 2026 21:00:51 +0000",
+     "summary": "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 35 # Comments: 10",
+     "source": "Hacker News",
+     "zh": "Unnatural Maths"
+    },
+    {
      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
      "pubDate": "Tue, 01 Dec 2026 20:42:45 +0000",
      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
      "source": "WIRED",
      "zh": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race"
+    },
+    {
+     "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+     "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+     "pubDate": "Tue, 01 Dec 2026 20:39:45 +0000",
+     "summary": "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 55 # Comments: 15",
+     "source": "Hacker News",
+     "zh": "Bacteria linked to inflammatory bowel disease identified with help from gamers"
     },
     {
      "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
@@ -1903,70 +1967,6 @@
      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月1日，余承东和于东来同桌聚餐的照片在网上流传，并登上热搜。 一周前，魏建军刚离开许昌。他在胖东来转了梦之城、天使城、物流中心和中央厨房，还和于东来一起骑了辆张雪机车820RR。 再往前推两个月，于东来发过一段骑这辆摩托兜风的视频。车企老板张雪此前专门去看过胖东来的三家门店。 重庆的张雪，保定的魏建军，深圳的余承东。 三个身处不同周期、生意模式完全不同的车企大佬，在同一年走进了同一个河南超市老板的视野，这位河南超市老板俨然成了汽车圈的“白月光”。 为什么在中国汽车工业竞争最激烈的时候，于东来成了车企老板们的座上宾？在于东来身上，他们究",
      "source": "虎嗅",
      "zh": "于东来，终究成了车企老板们的“白月光”"
-    },
-    {
-     "title": "从商户撤柜到龙头企业停收，千亿槟榔产业的“黑户”困局",
-     "link": "https://www.huxiu.com/article/4910058.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 01:37:58 +0800",
-     "summary": "本文来自微信公众号： 高恒说 ，作者：高恒说 千亿槟榔产业再起波澜。 从零售商户撤柜、暂停进货，到头部槟榔企业暂停原果收购，一个困扰槟榔产业多年的监管难题再次浮出水面。 自2020年被移出食品生产许可目录以来，槟榔迟迟未能获得新的专门监管身份，甚至被专家形容为法律上的“黑户”。然而，过去几年，海南的槟榔种植规模非但没有收缩，反而迅速扩大。 一边是早已得到科学确认的致癌风险，一边是千亿产业背后的经济利益与民生需求。如何管住槟榔，又如何保障以此为生的农户及相关从业者的生计，成为这场产业变局中绕不开的问题。 PART.01 商户撤柜，龙头停收 北京一些便利店里，槟榔正在从最显眼的货柜上消失。 近期，",
-     "source": "虎嗅",
-     "zh": "从商户撤柜到龙头企业停收，千亿槟榔产业的“黑户”困局"
-    },
-    {
-     "title": "美国总人口，今年或迎史上首次下降",
-     "link": "https://www.huxiu.com/article/4910056.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 00:28:26 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：李莹 历经南北战争和大萧条仍持续增长的美国人口，今年或将迎来有统计以来的首次下降，比此前预期提前了半个多世纪。特朗普移民收紧政策推动移民净流出，是这一拐点提前到来的主要原因。 据媒体当地时间12月1日报道，美国智库美国企业研究所（AEI）与布鲁金斯学会联合发布的分析显示，美国今年移民预计将净流出约61.5万人。 由于出生人数超过死亡人数的部分不足以抵消这一缺口，美国总人口到年底将减少，从而打破自1790年开始统计以来逐年增长的纪录。美国人口普查局2023年曾预计，这一拐点要到2081年才会出现。 这份分析由AEI高级研究员Stan Veuger与布鲁金斯学",
-     "source": "虎嗅",
-     "zh": "美国总人口，今年或迎史上首次下降"
-    },
-    {
-     "title": "假如我是蔡磊",
-     "link": "https://www.huxiu.com/article/4910055.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 00:11:19 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：梁云风 11月26日上午，#蔡磊已进入渐冻症终末期#登上热搜第一。 中午，他在微博上回应了这件事。他说，终末期不是这两天突然恶化，“是从去年就已经发生的事实”；他说，家人因为他的病情经常情绪失控，“我很理解，也很抱歉让她们承受这些”；他说，希望大家不要过于关注他的身体—— “个人的身体乃至生死在人类研究和攻克绝症的历程中，只是一件小事。” 读到这句话，我沉默了很久。 一个全身只剩眼球能动、语言功能丧失一年多、靠眼控仪一分钟敲出六十个字的人，把“个人的生死”这四个字，归到了“小事”。 我想写这篇文章，不是为了再感动一次。热搜和感动都是暂时的，互联网的记忆",
-     "source": "虎嗅",
-     "zh": "假如我是蔡磊"
-    },
-    {
-     "title": "今年结束前最值得做的7件事",
-     "link": "https://www.huxiu.com/article/4910054.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 00:08:25 +0800",
-     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《今年结束前最值得做的 7 件事》 十二月到了。 每年到了这个时候，我观察，身边很多人会不约而同地陷入两种状态。 第一种，是“来不及了”。 年初写了一串计划，要读二十本书、要瘦十斤、开始做副业……大部分，都还停在开头。于是心里涌上一阵慌张，只剩三十天了，现在做什么都晚了吧？ 另一种状态，是明年再说。 既然今年已经这样了，那干脆明年再说。反正1月1号一到，一切都可以重启，到时候再好好开始。 这两种状态背后，其实藏着同一个念头，也就是把十二月，当成了“垃圾时间”。 如果你也有类似的感受，不必责怪自己，这几乎是每",
-     "source": "虎嗅",
-     "zh": "今年结束前最值得做的7件事"
-    },
-    {
-     "title": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱",
-     "link": "https://www.ithome.com/1/035/374.htm",
-     "pubDate": "Tue, 01 Dec 2026 15:39:35 GMT",
-     "summary": "IT之家 12 月 1 日消息，今日，长安启源 NEVO X 概念车在泰国车展迎来全球首秀。 该车定位 L4 级智能座舱概念产品，核心看点集中在“天枢未来座舱”的可折叠方向盘、可旋转零重力座椅和无 B 柱设计。 座舱布局方面，NEVO X 采用 4+2 灵活布局，通过座椅旋转和姿态变化，可在 4 座与 6 座模式间自由切换。长安启源表示，现有产品座舱布局相对固定，难以实现灵活调整，NEVO X 试图在这一层面做出突破。 在 L4 级自动驾驶场景下，NEVO X 配备可收缩方向盘和脚踏板，方向盘收起后座舱可转为休息或社交空间。IT之家注意到，其座舱内还集成数字显示天幕、环绕式氛围灯、光疗系统、环",
-     "source": "IT之家",
-     "zh": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱"
-    },
-    {
-     "title": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
-     "link": "https://www.ithome.com/1/035/373.htm",
-     "pubDate": "Tue, 01 Dec 2026 15:08:47 GMT",
-     "summary": "IT之家 12 月 1 日消息，据科技媒体 Linuxiac 今天报道，OpenSSL 4.1.1 现已发布，共计修复 16 项安全漏洞，其中 3 项为中危漏洞，另外 13 项为低危漏洞， 建议所有用户尽快更新 。 据介绍，其中一项比较严重的漏洞（IT之家注：CVE-2026-120665）影响了启用加密客户端问候（ECH）时的服务器名称验证机制，攻击者可能利用该漏洞冒充服务器。 另一项漏洞（CVE-2026-120667）涉及在对超大 ASN.1 对象重新编码时发生的堆缓冲区溢出，可能导致拒绝服务攻击。 第三项中危漏洞（CVE-2026-123780）与 TLS 和 DTLS 握手期间缺乏内",
-     "source": "IT之家",
-     "zh": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞"
-    },
-    {
-     "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-     "link": "https://www.ithome.com/1/035/372.htm",
-     "pubDate": "Tue, 01 Dec 2026 14:56:23 GMT",
-     "summary": "IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。 JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址， 不涉及财务信息 。 JERA 强调，此次事故并没有影响其发电设施及电力供应业务。 IT之家注：JERA 成立于 2015 年 4 月，是中部电力和东京电力共同设立的合资企业，由两家公司全资持有。该公司装机发电容量约为 67GW，发电量约占日本全国电力供应总量的三分之一。 今年以来，日本多家知名企业接连遭受网络攻击。受影响的企业包括日本麦当",
-     "source": "IT之家",
-     "zh": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取"
-    },
-    {
-     "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-     "link": "https://www.ithome.com/1/035/371.htm",
-     "pubDate": "Tue, 01 Dec 2026 14:56:22 GMT",
-     "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。 黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。 在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐",
-     "source": "IT之家",
-     "zh": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片"
     }
    ]
   },
@@ -2227,18 +2227,98 @@
     {
      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-     "pubDate": "Tue, 01 Dec 2026 23:01:49 GMT",
+     "pubDate": "Tue, 01 Dec 2026 23:07:56 GMT",
      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
      "source": "CNBC",
      "zh": "Warren Buffett, the billionaire sage of investing, dies at age 96"
+    },
+    {
+     "title": "日元跌破160关口、创7月以来新低，日本汇市干预警报再度拉响",
+     "link": "https://wallstreetcn.com/articles/3787133",
+     "pubDate": "Wed, 02 Dec 2026 07:06:46 +0800",
+     "summary": "日元兑美元汇率周二跌破160这一关键关口，盘中一度跌至160.90，创7月下旬以来最低水平。美元走强叠加日美利差持续，令日元承压，日本当局可能再次出手干预汇市的警报随之拉响。 日元周二盘中最大跌幅达到0.8%，跌至160.90日元兑1美元。上一次日元跌至类似水平是在今年7月下旬，当时日美曾罕见联手干预外汇市场，以支撑日元。 美元走强成为日元此轮下跌的重要推手。美国最新经济数据表现强劲，进一步强化了市场对美联储12月会议加息的预期，而日本央行虽然释放出可能加息的信号，但日美之间巨大的利差仍在压制日元。 市场开始重新评估日本当局的干预底线。外汇交易员指出，160关口不仅是重要的心理价位，也曾是日本",
+     "source": "华尔街见闻",
+     "zh": "日元跌破160关口、创7月以来新低，日本汇市干预警报再度拉响"
+    },
+    {
+     "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+     "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+     "pubDate": "Tue, 01 Dec 2026 23:04:20 GMT",
+     "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
+     "source": "CNBC",
+     "zh": "House passes BAAJA permitting bill sought by energy, tech sectors"
+    },
+    {
+     "title": "U.S. crude stockpiles fell 1.2M barrels last week, API says",
+     "link": "https://seekingalpha.com/news/4678431-u-s-crude-stockpiles-fell-1_2m-barrels-last-week-api-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 18:02:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. crude stockpiles fell 1.2M barrels last week, API says"
+    },
+    {
+     "title": "轮胎企业集中调价 部分产品涨幅达10%",
+     "link": "http://stock.eastmoney.com/news/11219,202612013944576060.html",
+     "pubDate": "Wed, 02 Dec 2026 07:02:10 +0800",
+     "summary": "12月1日起，十余家轮胎企业的涨价通知陆续生效。 三角轮胎 股份有限公司、山东 玲珑轮胎 股份有限公司、赛轮集团股份有限公司、 中策橡胶 集团股份有限公司等企业集中上调部分产品售价， 主流涨幅区间为2%至5% ，部分矿用胎等特种轮胎 最高涨幅可达10% ，本轮调价主要面向替换市场。 这是今年以来轮胎行业多轮集中提价的延续。据行业机构统计，9月份以来，已有60余家轮胎企业发布70余份涨价通知，涉及全钢胎、半钢胎、工程胎等多个品类，调价执行时间延续至12月份，不同品类之间涨幅分化明显。 原材料涨价 轮胎生产成本受原材料价格影响较大， 原材料占生产成本的比重超过70% ，其价格走势直接影响制造企业的",
+     "source": "东方财富股票",
+     "zh": "轮胎企业集中调价 部分产品涨幅达10%"
+    },
+    {
+     "title": "SEC settles security-based swap reporting violation charges with Morgan Stanley",
+     "link": "https://seekingalpha.com/news/4678433-sec-settles-security-based-swap-reporting-violations-charges-with-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 18:01:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SEC settles security-based swap reporting violation charges with Morgan Stanley"
+    },
+    {
+     "title": "俄总统新闻秘书：欧洲尚未提出对俄谈判代表人选",
+     "link": "http://finance.eastmoney.com/news/1351,202612023944644995.html",
+     "pubDate": "Wed, 02 Dec 2026 07:01:18 +0800",
+     "summary": "当地时间12月1日，俄罗斯总统新闻秘书佩斯科夫表示，俄方一段时间以来一直期待与欧洲方面对话，希望弄清欧洲准备以何种方式参与乌克兰问题调解，但目前尚未完全理解这一立场。 佩斯科夫同时表示，俄方不知道欧洲方面谁将作为与俄方对话的谈判人选，目前还没有人提出统一方案。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "俄总统新闻秘书：欧洲尚未提出对俄谈判代表人选"
+    },
+    {
+     "title": "Here are the major earnings before the open Wednesday",
+     "link": "https://seekingalpha.com/news/4677961-here-are-the-major-earnings-before-the-open-wednesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 18:00:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Here are the major earnings before the open Wednesday"
     },
     {
      "title": "成本与供给双重推动 三元前驱体价格反弹",
      "link": "http://finance.eastmoney.com/news/1355,202612013944580574.html",
      "pubDate": "Wed, 02 Dec 2026 07:00:29 +0800",
      "summary": "11月份以来， 三元前驱体价格迎来明显反弹 。百川盈孚数据显示，11月30日，其监测的三元前驱体价格为 8.1万元/吨 ，较上个交易日上涨5000元/吨，较10月末上涨 10.66% 。 “本轮三元前驱体价格反弹，主要受到 成本上升与供给收缩的双重推动 。”巨丰投顾高级投资顾问丁臻宇对《证券日报》记者表示，一方面，受刚果（金）暂停 钴 出口等因素影响， 钴 价明显上涨，直接抬升三元前驱体生产成本并向中下游传导；另一方面，三元前驱体前期价格持续下行导致企业盈利承压，部分企业主动降低开工负荷。 行业数据显示，10月份三元前驱体产量环比下降，11月份预计继续下滑，供给收缩进一步推动价格上涨。 三元前",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "成本与供给双重推动 三元前驱体价格反弹"
+    },
+    {
+     "title": "市场消息：厄瓜多尔政治家玛丽亚·费尔南达·埃斯皮诺萨退出联合国秘书长竞选",
+     "link": "http://finance.eastmoney.com/news/1351,202612023944645297.html",
+     "pubDate": "Wed, 02 Dec 2026 06:59:59 +0800",
+     "summary": "市场消息：厄瓜多尔政治家玛丽亚·费尔南达·埃斯皮诺萨退出联合国秘书长竞选。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "市场消息：厄瓜多尔政治家玛丽亚·费尔南达·埃斯皮诺萨退出联合国秘书长竞选"
+    },
+    {
+     "title": "英伟达(NVDA.O)：我们与合作伙伴正将5,000亿美元的美国投资转化为美国就业岗位",
+     "link": "http://stock.eastmoney.com/news/1611,202612023944645367.html",
+     "pubDate": "Wed, 02 Dec 2026 06:59:59 +0800",
+     "summary": "英伟达 (NVDA.O)：我们与合作伙伴正将5,000亿美元的美国投资转化为美国就业岗位。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达(NVDA.O)：我们与合作伙伴正将5,000亿美元的美国投资转化为美国就业岗位"
+    },
+    {
+     "title": "特朗普重申不再寻求与伊朗达成协议 日元汇率跌至7月底以来最低水平 | 环球市场",
+     "link": "http://finance.eastmoney.com/news/11142,202612023944644828.html",
+     "pubDate": "Wed, 02 Dec 2026 06:58:23 +0800",
+     "summary": "隔夜股市 美东时间周二，美股三大指数集体收涨，纳指涨1.31%，标普500指数涨0.82%，道指涨0.22%。其中， 道指日线六连涨 ，纳指、标普500指数三连涨。 英伟达 股价上涨近3%，此前有报道称，美国总统特朗普曾提出由美国政府入股这家芯片制造商的想法。 Baird投资策略师Ross Mayfield指出，无论黄仁勋此次国会之行表现如何， 英伟达 及整个AI产业生态仍将面临“重大”阻力。其中包括：随着民主党籍州长上任，以及民主党控制国会，明年开始可能陆续出台的地方监管措施；以及进一步扩大的芯片出口管制。 他认为，考虑到这些不利因素以及立场偏鹰派的美联储，即便股市可能已经在短期内反弹，市场",
+     "source": "东方财富股票",
+     "zh": "特朗普重申不再寻求与伊朗达成协议 日元汇率跌至7月底以来最低水平 | 环球市场"
     },
     {
      "title": "Rocket Companies to join S&P 500",
@@ -2265,54 +2345,6 @@
      "zh": "OpenAI adds agentic insurance operation platform Strada to its Partner Network"
     },
     {
-     "title": "国际贵金属期货普遍收跌",
-     "link": "http://finance.eastmoney.com/news/11233,202612023944644049.html",
-     "pubDate": "Wed, 02 Dec 2026 06:50:28 +0800",
-     "summary": "国际 贵金属 期货 普遍收跌，COMEX 黄金 期货 跌0.92%，报3632.00美元/盎司；COMEX 白银 期货 跌0.09%，报43.38美元/盎司。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "国际贵金属期货普遍收跌"
-    },
-    {
-     "title": "美股收盘：三大指数集体收涨、道指日线六连涨，存储芯片、光通信股大涨",
-     "link": "http://finance.eastmoney.com/news/11228,202612023944643912.html",
-     "pubDate": "Wed, 02 Dec 2026 06:49:26 +0800",
-     "summary": "美股三大指数集体收涨，纳指涨1.31%，标普500指数涨0.81%，道指涨0.22%。其中， 道指日线六连涨 ，纳指、标普500指数三连涨。费城 半导体 指数涨超4%。 存储芯片 、光 通信 股大涨 ，Coherent涨超9%， 康宁 、AMD涨逾8%，超威电脑、Ciena涨超7%， 迈威尔科技 涨逾6%， 美光科技 、Lumentum、 英特尔 、 希捷科技 、 SK海力士 涨超5%，ARM、 西部数据 、 闪迪 涨超4%。 英伟达 涨2.78%，公司发布多项AI领域合作和研究进展。 Anthropic 涨超4%，连涨四天，再创收盘新高。 Bloom Energy涨超18% ，最近三个交易日",
-     "source": "东方财富股票",
-     "zh": "美股收盘：三大指数集体收涨、道指日线六连涨，存储芯片、光通信股大涨"
-    },
-    {
-     "title": "墨西哥总统辛鲍姆更新 PACIC 物价计划，覆盖 24 种商品",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944644295.html",
-     "pubDate": "Wed, 02 Dec 2026 06:49:04 +0800",
-     "summary": "墨西哥总统辛鲍姆更新PACIC物价计划，覆盖24种商品。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "墨西哥总统辛鲍姆更新 PACIC 物价计划，覆盖 24 种商品"
-    },
-    {
-     "title": "美国众议院获得足够票数通过具有里程碑意义的能源基础设施许可法案，投票仍在继续",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944642985.html",
-     "pubDate": "Wed, 02 Dec 2026 06:49:02 +0800",
-     "summary": "美国众议院获得足够票数通过具有里程碑意义的能源基础设施许可法案，投票仍在继续。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国众议院获得足够票数通过具有里程碑意义的能源基础设施许可法案，投票仍在继续"
-    },
-    {
-     "title": "核心区项目走出“独立行情”  广深楼市逐步转向缩量稳价",
-     "link": "http://stock.eastmoney.com/news/11219,202612023944603526.html",
-     "pubDate": "Wed, 02 Dec 2026 06:48:00 +0800",
-     "summary": "临近年末，广深楼市 核心城区、优质项目和实景现房项目 走出“独立行情”，成为观察市场变化的重要窗口。 上海证券报记者近日从广州、深圳两地的多家机构和业内人士处获悉，随着政策效应释放、置换链条延 长和 年末置业需求集中入市，广深两地 房地产 市场呈现“ 核心区回升，外围区域分化 ”的特征，成交量有所修复，市场正 从以价换量逐步转向缩量稳价 。 近期，广州花都区部分楼盘出现久违的热销场面：保利臻悦示范区开放首日来访超过1300组，首开200余套房源登记突破700组；同区域花都城投·潮启云筑首推206套，当天认购超过190套， 去化率超过90% ，创下花都区近三年开盘销售最高纪录。 业内人士分析称，",
-     "source": "东方财富股票",
-     "zh": "核心区项目走出“独立行情”  广深楼市逐步转向缩量稳价"
-    },
-    {
-     "title": "欧洲主要股指集体收涨，德国DAX30指数涨0.8%",
-     "link": "http://finance.eastmoney.com/news/1438,202612023944643039.html",
-     "pubDate": "Wed, 02 Dec 2026 06:47:47 +0800",
-     "summary": "欧洲主要股指集体收涨，英国富时100指数涨0.84%，法国CAC40指数涨0.83%，德国DAX30指数涨0.80%，富时意大利MIB指数涨1.30%。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "欧洲主要股指集体收涨，德国DAX30指数涨0.8%"
-    },
-    {
      "title": "World’s major miners lose half-trillion dollars in value in four months as AI boom fades - FT",
      "link": "https://seekingalpha.com/news/4678385-worlds-major-miners-lose-half-trillion-dollars-in-value-in-four-months-as-ai-boom-fades---ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 17:45:50 -0500",
@@ -2321,28 +2353,20 @@
      "zh": "World’s major miners lose half-trillion dollars in value in four months as AI boom fades - FT"
     },
     {
-     "title": "BAAJA permitting bill speeds toward Trump&apos;s desk after crucial House vote",
-     "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-     "pubDate": "Tue, 01 Dec 2026 22:39:30 GMT",
-     "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
-     "source": "CNBC",
-     "zh": "BAAJA permitting bill speeds toward Trump&apos;s desk after crucial House vote"
+     "title": "英伟达GTC前连发15条公告！算力链再迎催化 13股获资金加仓(名单)",
+     "link": "http://finance.eastmoney.com/news/1349,202612023944642777.html",
+     "pubDate": "Wed, 02 Dec 2026 06:44:19 +0800",
+     "summary": "美东时间12月1日， 英伟达 在GTC大会前集中披露15项合作与产品进展，引爆算力链。 其中与 SpaceX 的太空算力系统、5000亿美元本土制造计划尤为引人关注。 GTC大会前连发15条公告，太空算力与本土制造成亮点 英伟达 在GTC华盛顿站专题演讲开播前，提前在官网集中披露了 15项合作与产品进展 ，覆盖太空轨道计算、加速AI推理、模块化AI工厂，以及算电协同、 机器人 、量子计算和医疗科研等领域。 受此带动，美东时间周二收盘， 英伟达 涨超2%， 美光科技 、Lumentum涨超5%， 康宁 涨超8%，AI推理芯片生产商Cerebras涨超17%。 太空算力是最受关注的一环 。英伟达宣",
+     "source": "东方财富资讯",
+     "zh": "英伟达GTC前连发15条公告！算力链再迎催化 13股获资金加仓(名单)"
     },
     {
-     "title": "Breeze Acquisition gets Nasdaq notice about delay in filing Form 10-Q",
-     "link": "https://seekingalpha.com/news/4678429-breeze-acquisition-gets-nasdaq-notice-about-delay-in-filing-form-10-q?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:39:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Breeze Acquisition gets Nasdaq notice about delay in filing Form 10-Q"
-    },
-    {
-     "title": "特朗普拟入股英伟达，AI股回补，标普500重回200日均线，美债收益率重返5%",
+     "title": "美国政府拟入股英伟达，科技股力撑标普三连涨，10年期美债收益率大涨重返5%，原油大涨",
      "link": "https://wallstreetcn.com/articles/3787069",
      "pubDate": "Wed, 02 Dec 2026 06:38:01 +0800",
      "summary": "特朗普政府考虑入股英伟达的报道提振AI交易，美股连续第三个交易日上涨，英伟达等科技股领涨。 与此同时，强劲的经济数据与油价飙升强化了加息预期，推动10年期美债收益率升破5%，美元指数升至约18个月高位，现货黄金在日内冲高后转跌。 周二，标普500指数上涨0.83%，纳斯达克综合指数上涨1.33%，以科技股为主的纳斯达克100指数上涨1.7%。道琼斯工业平均指数上涨0.25%，连续第六日收高。芯片指数涨4.7%。 英伟达首席执行官黄仁勋在国会听证会前表示，不认为自己提供过\"敏感或机密信息\"。首席财务官Colette Kress则在一个会议上表示，尽管美国出台新的出口管制且公司近期经历领导层动荡，",
      "source": "华尔街见闻",
-     "zh": "特朗普拟入股英伟达，AI股回补，标普500重回200日均线，美债收益率重返5%"
+     "zh": "美国政府拟入股英伟达，科技股力撑标普三连涨，10年期美债收益率大涨重返5%，原油大涨"
     },
     {
      "title": "Cerebras“化敌为友”、联手英伟达加速AI智能体推理，股价大涨17%",
@@ -2367,22 +2391,6 @@
      "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
      "source": "CNBC",
      "zh": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia"
-    },
-    {
-     "title": "C3.ai Q2 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4678070-c3-ai-q2-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:35:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "C3.ai Q2 2027 Earnings Preview"
-    },
-    {
-     "title": "American Eagle Outfitters Q3 2026 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4678073-american-eagle-outfitters-q3-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:35:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "American Eagle Outfitters Q3 2026 Earnings Preview"
     },
     {
      "title": "被炒SOFC概念 先导基电3连板 公司：还没有订单！",
@@ -2417,28 +2425,12 @@
      "zh": "全球市场：美股收涨 道指日线6连涨 纳指涨超1% 存储芯片、光通信板块走强"
     },
     {
-     "title": "12月2日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "http://finance.eastmoney.com/news/1344,202612023944593058.html",
-     "pubDate": "Wed, 02 Dec 2026 06:03:25 +0800",
-     "summary": "12月2日(星期三)，今日报刊头条主要内容精华如下： 上海证券报 北京前11个月二手房成交量达近10年同期次高 据北京市住建委数据及市场机构统计，今年前11个月，北京二手房成交量超过16.5万套，同比增长近5%。上海证券报记者梳理发现，这是自2017年以来，北京前11个月二手房成交量的第二高位。11月，北京二手房成交近1.5万套，同比增长约3.5%、环比增长14.2%。但是，11月北京新房成交量不足4000套，环比10月明显回落。这意味着，新房在一波集中交易释放后，与二手房成交分化态势在延续。 “东方证券+上海证券”合并重组正式落地 12月1日晚间， 东方证券 公告称，公司发行股份及支付现金购",
-     "source": "东方财富资讯",
-     "zh": "12月2日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
      "pubDate": "Tue, 01 Dec 2026 22:03:00 GMT",
      "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
      "source": "MarketWatch",
      "zh": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China"
-    },
-    {
-     "title": "东方财富财经早餐 12月2日周三",
-     "link": "http://finance.eastmoney.com/news/1344,202612013944481113.html",
-     "pubDate": "Wed, 02 Dec 2026 06:00:52 +0800",
-     "summary": "每日精选 英伟达 密集披露 ： 据报道， 特朗普正认真考虑让白宫（美国政府）入股 英伟达 ，但特朗普尚未向 英伟达 提出这一想法。此外英伟达表示，公司计划与 台积电 、富士康、纬创、 康宁 、Lumentum、Coherent及Amkor等合作伙伴， 在美国生产价值最高5000亿美元的AI基础设施 。另外公司与 SpaceX 合作推出基于72颗RubinGPU和36颗Vera CPU的太空计算平台，并与多家美国科技企业推进 AI智能体 加速及安全应用。 微短剧治理 ： 国家广播电视总局12月1日召开微短剧专项治理推进会，会议强调，要统筹微短剧繁荣发展和规范管理， 加快制定《微短剧发展管理办法》",
-     "source": "东方财富资讯",
-     "zh": "东方财富财经早餐 12月2日周三"
     },
     {
      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
@@ -2463,6 +2455,14 @@
      "summary": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
      "source": "MarketWatch",
      "zh": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings"
+    },
+    {
+     "title": "Cerebras’s stock posts big gains following Nvidia partnership",
+     "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 21:44:00 GMT",
+     "summary": "Shares of the chip maker remain well below their IPO price.",
+     "source": "MarketWatch",
+     "zh": "Cerebras’s stock posts big gains following Nvidia partnership"
     }
    ]
   },

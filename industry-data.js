@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 07:12:12",
+ "generated_at": "2026/12/2 07:32:04",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "You can now use Claude by talking to your Apple Watch",
+     "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+     "pubDate": "Tue, 01 Dec 2026 23:25:16 +0000",
+     "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+     "source": "TechCrunch AI",
+     "zh": "You can now use Claude by talking to your Apple Watch"
+    },
     {
      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
@@ -48,14 +56,6 @@ window.INDUSTRY_DATA = {
      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
      "source": "TechCrunch AI",
      "zh": "Meta’s Muse Charm is officially on sale"
-    },
-    {
-     "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-     "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-     "pubDate": "Tue, 01 Dec 2026 18:59:25 +0000",
-     "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-     "source": "TechCrunch AI",
-     "zh": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find"
     },
     {
      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -354,14 +354,6 @@ window.INDUSTRY_DATA = {
      "zh": "VinFast to acquire Nissan-Mercedes plant in Mexico for US$370 million"
     },
     {
-     "title": "US Response To Cost Of Living",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/us-response-to-cost-of-living-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 14:22:05 +0000",
-     "summary": "Nearly half of Americans have adjusted their spending habits over the past 12 months in response to the rising cost of living, according to survey data from Statista Consumer […] The post US Response To Cost Of Living appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "US Response To Cost Of Living"
-    },
-    {
      "title": "From Power Traces to Engineering Decisions: Using AI to Analyze Power Measurements During EDVT (Electrical Design Validation Testing) post-silicon validation",
      "link": "https://semiwiki.com/eda/376832-from-power-traces-to-engineering-decisions-using-ai-to-analyze-power-measurements-during-edvt-electrical-design-validation-testing-post-silicon-validation/",
      "pubDate": "Tue, 01 Dec 2026 14:00:13 +0000",
@@ -410,52 +402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Formosa Petrochemical expects strong diesel margins despite rising refinery competition"
     },
     {
-     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 11:48:02 +0000",
-     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
-    },
-    {
-     "title": "Antenova’s Garbei SRCI114 is high efficiency loop antenna",
-     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/antenovas-garbei-srci114-is-high-efficiency-loop-antenna-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 10:47:55 +0000",
-     "summary": "Antenova’s Garbei SRCI114 is a compact embedded ceramic loop antenna designed for 868/915 MHz ISM, Sigfox, LoRa, and LPWA passive bands. Suggested applications include IoT and smart devices, industrial automation, and […] The post Antenova’s Garbei SRCI114 is high efficiency loop antenna appeared fi",
-     "source": "Electronics Weekly",
-     "zh": "Antenova’s Garbei SRCI114 is high efficiency loop antenna"
-    },
-    {
-     "title": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
-     "link": "https://www.electronicsweekly.com/news/sponsored-content-the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 10:15:39 +0000",
-     "summary": "There are over 1.6 billion motor vehicles on the road worldwide, including around 1.3 billion passenger cars. On average, five people share one vehicle, and this figure is rising. Mobility […] The post Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern aut",
-     "source": "Electronics Weekly",
-     "zh": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology"
-    },
-    {
      "title": "Chip Industry Technical Paper Roundup: Dec. 1",
      "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
      "pubDate": "Tue, 01 Dec 2026 08:01:06 +0000",
      "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Dec. 1"
-    },
-    {
-     "title": "Arm-backed Nuvacore raises $200m at $2.2bn valuation",
-     "link": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 06:15:53 +0000",
-     "summary": "Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of CPU technology […] The post Arm-backed Nuvacore raises $200m at $2.2bn valuation appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Arm-backed Nuvacore raises $200m at $2.2bn valuation"
-    },
-    {
-     "title": "Cambridge quantum startup Riverlane raises $140m",
-     "link": "https://www.electronicsweekly.com/news/business/cambridge-quantum-startup-riverlane-raises-140m-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 06:14:30 +0000",
-     "summary": "Riverlane, the Cambridge quantum computing startup, has raised $140 million at a valuation of $1.2 billion in a Series D funding round. Planet First Partners led the round with participation […] The post Cambridge quantum startup Riverlane raises $140m appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Cambridge quantum startup Riverlane raises $140m"
     },
     {
      "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Silicon photonics is entering a more demanding phase of industrialization. Optical devices that were once evaluated primarily as individual components are becoming elements of heterogeneous optical engines, advanced semiconductor packages, and high-bandwidth AI infrastructure. The publication of JED",
      "source": "SemiWiki",
      "zh": "JESD264 and Silicon Photonics: When Does Reliability Evidence Become Product Qualification?"
+    },
+    {
+     "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
+     "link": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/",
+     "pubDate": "Mon, 30 Nov 2026 17:48:31 +0000",
+     "summary": "Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co",
+     "source": "Semiconductor Engineering",
+     "zh": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)"
+    },
+    {
+     "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
+     "link": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
+     "pubDate": "Mon, 30 Nov 2026 17:31:09 +0000",
+     "summary": "Researchers at the Max Planck Institute of Microstructure Physics published “Integration of Mott neurons and spintronic memories for event-driven spiking neural networks.” Abstract Excerpt “Spiking neural networks provide energy-efficient, event-driven computing, but separating volatile neuronal dyn",
+     "source": "Semiconductor Engineering",
+     "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
+    },
+    {
+     "title": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP",
+     "link": "https://semiwiki.com/ip/agile-analog/376814-agile-analog-powers-aspeeds-pqc-ready-security-platform-with-ip/",
+     "pubDate": "Mon, 30 Nov 2026 16:00:48 +0000",
+     "summary": "ASPEED Technology has integrated six Agile Analog circuit blocks into its AST1080, a second-generation Platform Root of Trust (PRoT) system-on-chip for servers and data center accelerators. The chip brings post-quantum cryptography (PQC), firmware resiliency, and physical tamper monitoring into a 9 ",
+     "source": "SemiWiki",
+     "zh": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP"
+    },
+    {
+     "title": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/onsemi-301126.shtml",
+     "pubDate": "Mon, 30 Nov 2026 15:13:27 GMT",
+     "summary": "Intelligent power and sensing technology firm onsemi of Scottsdale, AZ, USA says that Japan-based Nidec Mobility Corp has selected its EliteSiC JFET technology for converters to be used in hybrid electric vehicles (HEVs). The technology improves power-conversion efficiency while reducing system size",
+     "source": "Semiconductor Today",
+     "zh": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems"
+    },
+    {
+     "title": "Latest issue of Semiconductor Today now available",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/semiconductor-today-291126.shtml",
+     "pubDate": "Mon, 30 Nov 2026 09:23:08 GMT",
+     "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
+     "source": "Semiconductor Today",
+     "zh": "Latest issue of Semiconductor Today now available"
+    },
+    {
+     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
+     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
+     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
+     "source": "Semiconductor Today",
+     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
     }
    ]
   },
@@ -1082,6 +1082,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
+     "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
+     "pubDate": "Tue, 01 Dec 2026 18:15:00 -0500",
+     "summary": "New study results suggest Icotyde, a pill J&amp;J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition.",
+     "source": "BioPharma Dive",
+     "zh": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease"
+    },
+    {
      "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
      "link": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
      "pubDate": "Tue, 01 Dec 2026 22:31:54 +0000",
@@ -1264,14 +1272,6 @@ window.INDUSTRY_DATA = {
      "summary": "A closely watched global trial showed an ivonescimab-chemotherapy combination delayed disease progression compared with Keytruda and chemo, though a survival benefit still remains in question.",
      "source": "BioPharma Dive",
      "zh": "Summit shares rebound with frontline lung cancer data"
-    },
-    {
-     "title": "Novartis pill posts mixed results against tough-to-treat skin disease",
-     "link": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
-     "pubDate": "Mon, 30 Nov 2026 12:05:00 -0500",
-     "summary": "The findings fueled doubt about a possible approval in hidradenitis suppurativa for Rhapsido, a drug Novartis sees eventually generating $4 billion in peak yearly sales.",
-     "source": "BioPharma Dive",
-     "zh": "Novartis pill posts mixed results against tough-to-treat skin disease"
     }
    ]
   },
@@ -1730,6 +1730,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "MongoDB reports Q3 revenue up 24% YoY to $781.7M, vs. $762M est., slowing from 30% growth in Q2, and raises its FY 2027 guidance; MDB drops 9%+ after hours (Janet H. Cho/Barron&apos;s Online)",
+     "link": "https://www.techmeme.com/261201/p54#a261201p54",
+     "pubDate": "Tue, 01 Dec 2026 18:20:01 -0500",
+     "summary": "Janet H. Cho / Barron's Online : MongoDB reports Q3 revenue up 24% YoY to $781.7M, vs. $762M est., slowing from 30% growth in Q2, and raises its FY 2027 guidance; MDB drops 9%+ after hours &nbsp; &mdash;&nbsp; Choose Barron's as a preferred source of financial news&nbsp; &mdash;&nbsp; Key Points&nbs",
+     "source": "Techmeme",
+     "zh": "MongoDB reports Q3 revenue up 24% YoY to $781.7M, vs. $762M est., slowing from 30% growth in Q2, and raises its FY 2027 guidance; MDB drops 9%+ after hours (Janet H. Cho/Barron&apos;s Online)"
+    },
+    {
+     "title": "【钛晨报】英伟达连发15篇文章，加码AI推理、太空算力与美国本土制造等；车企11月新能源交付量陆续揭晓；曝腾讯为买芯片将砍掉亏损业务",
+     "link": "https://www.tmtpost.com/8224734.html",
+     "pubDate": "Wed, 02 Dec 2026 07:20:00 +0800",
+     "summary": "DeepSeek开源生产级昇腾推理代码；追觅回应“停摆”传闻；智元完成新一轮融资，估值突破600亿；证通电子：未与华为就昇腾、欧拉业务领域开展合作；迈信林解除与行云科技8.9亿元采购合同；中方将对49国单方面免签政策延期至2028年底；外交部：坚决反对美方抹黑中国营商环境；“中餐”申遗成功。",
+     "source": "钛媒体",
+     "zh": "【钛晨报】英伟达连发15篇文章，加码AI推理、太空算力与美国本土制造等；车企11月新能源交付量陆续揭晓；曝腾讯为买芯片将砍掉亏损业务"
+    },
+    {
+     "title": "越来越逼近的现实风险",
+     "link": "https://www.huxiu.com/article/4910065.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 07:09:20 +0800",
+     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起，原文标题：《孙立平｜越来越逼近的现实风险》 大约在两个月前，我写了平生第一篇小说《所罗门之钥》，而且还是科幻小说。其实，我哪里会写什么小说，只不过是想用一种形象一点的办法提示我们可能甚至正在面临的一种危机：在人工智能时代，作为支撑着我们整个社会生活基础设施的加密秩序可能会面临一种巨大风险。 所罗门之钥的隐喻：攻防经济学被改写 《所罗门之钥》的核心设定并不复杂：一段3MB的极简代码，一台普通家用笔记本，十分钟破解世间所有加密。这个设定之所以有力，不在于它预言了某种具体技术，而在于它把一种结构性焦虑推到了极端：现代文明把信任大规模外包给了数学，",
+     "source": "虎嗅",
+     "zh": "越来越逼近的现实风险"
+    },
+    {
+     "title": "Warren Buffett has Died",
+     "link": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+     "pubDate": "Tue, 01 Dec 2026 23:09:16 +0000",
+     "summary": "Article URL: https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676 Comments URL: https://news.ycombinator.com/item?id=50722372 Points: 120 # Comments: 11",
+     "source": "Hacker News",
+     "zh": "Warren Buffett has Died"
+    },
+    {
+     "title": "三星 AI 电视商标 TVi 申请曝光，参考手机品类划分 Core / Pro / Ultra 档位",
+     "link": "https://www.ithome.com/1/035/388.htm",
+     "pubDate": "Tue, 01 Dec 2026 23:03:18 GMT",
+     "summary": "IT之家 12 月 2 日消息，科技媒体 sammyguru 昨日（12 月 1 日）发布博文， 报道称三星已在英国提交“TVi Core”、“TVi Pro”和“TVi Ultra”三项商标申请，涉及电视所属的第 9 类商品，目前均处于待审状态。 IT之家附上相关图片如下： 该媒体解读指出 TVi 商标应该是整合了 TV 和 AI 两个元素，考虑到三星近年来持续在电视产品中引入人工智能能力，该名称或意在突出其下一代电视的智能化特征。但现阶段而言，商标申请并不等同于产品确定上市，具体功能、配置及发布时间仍有待三星官方进一步确认。 功能体验方面，此前有韩国媒体报道称，三星正在开发一款暂定名为“T",
+     "source": "IT之家",
+     "zh": "三星 AI 电视商标 TVi 申请曝光，参考手机品类划分 Core / Pro / Ultra 档位"
+    },
+    {
      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
      "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
      "pubDate": "Tue, 01 Dec 2026 23:00:00 +0000",
@@ -1794,6 +1834,14 @@ window.INDUSTRY_DATA = {
      "zh": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)"
     },
     {
+     "title": "The Moat Is Sinking",
+     "link": "https://sharamp.com/personal/moat/",
+     "pubDate": "Tue, 01 Dec 2026 22:15:36 +0000",
+     "summary": "Article URL: https://sharamp.com/personal/moat/ Comments URL: https://news.ycombinator.com/item?id=50721809 Points: 7 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "The Moat Is Sinking"
+    },
+    {
      "title": "携程集团 2026 财年第三财季归母净利润 48.24 亿元，同比下降 75.75%",
      "link": "https://www.ithome.com/1/035/383.htm",
      "pubDate": "Tue, 01 Dec 2026 22:13:22 GMT",
@@ -1818,6 +1866,14 @@ window.INDUSTRY_DATA = {
      "zh": "7 Best Android Phones of 2026, Tested and Reviewed"
     },
     {
+     "title": "Writing a primitive Forth in JavaScript (2024)",
+     "link": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/",
+     "pubDate": "Tue, 01 Dec 2026 21:47:38 +0000",
+     "summary": "Article URL: https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/ Comments URL: https://news.ycombinator.com/item?id=50721507 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Writing a primitive Forth in JavaScript (2024)"
+    },
+    {
      "title": "Sources: Nvidia VP of Healthcare Kimberly Powell, who reportedly had an affair with Jensen Huang, is on leave and hasn&apos;t been active on Slack in recent weeks (Bloomberg)",
      "link": "https://www.techmeme.com/261201/p50#a261201p50",
      "pubDate": "Tue, 01 Dec 2026 16:45:01 -0500",
@@ -1834,14 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "Cerebras stock closes up 17.29% on Tuesday after the AI chipmaker announced a multiyear deal with Nvidia to speed up agentic work within AI systems (Caleigh Keating/CNBC)"
     },
     {
-     "title": "Okta reports Q3 revenue up 12% YoY to $834M, above $816M est., and net income up 181% to $121M, but issues underwhelming guidance; OKTA falls 9%+ after hours (Samantha Subin/CNBC)",
-     "link": "https://www.techmeme.com/261201/p48#a261201p48",
-     "pubDate": "Tue, 01 Dec 2026 16:25:01 -0500",
-     "summary": "Samantha Subin / CNBC : Okta reports Q3 revenue up 12% YoY to $834M, above $816M est., and net income up 181% to $121M, but issues underwhelming guidance; OKTA falls 9%+ after hours &nbsp; &mdash;&nbsp; - Okta's third-quarter fiscal 2027 topped analyst estimates, but the company issued underwhelming",
-     "source": "Techmeme",
-     "zh": "Okta reports Q3 revenue up 12% YoY to $834M, above $816M est., and net income up 181% to $121M, but issues underwhelming guidance; OKTA falls 9%+ after hours (Samantha Subin/CNBC)"
-    },
-    {
      "title": "German company sets its sights on super heavy rocket after historic launch",
      "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
      "pubDate": "Tue, 01 Dec 2026 21:21:33 +0000",
@@ -1853,23 +1901,15 @@ window.INDUSTRY_DATA = {
      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
      "link": "https://caveman.so/news/introducing-caveling-2-mini",
      "pubDate": "Tue, 01 Dec 2026 21:20:01 +0000",
-     "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 28 # Comments: 7",
+     "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 36 # Comments: 8",
      "source": "Hacker News",
      "zh": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)"
-    },
-    {
-     "title": "Jovial J73 Compiler",
-     "link": "https://github.com/Zaneham/jovial-compiler",
-     "pubDate": "Tue, 01 Dec 2026 21:15:48 +0000",
-     "summary": "Article URL: https://github.com/Zaneham/jovial-compiler Comments URL: https://news.ycombinator.com/item?id=50721114 Points: 12 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Jovial J73 Compiler"
     },
     {
      "title": "The cost of a story, and how it’s gone since we removed the paywall",
      "link": "https://www.sltrib.com/annual-report-2026/",
      "pubDate": "Tue, 01 Dec 2026 21:14:21 +0000",
-     "summary": "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 34 # Comments: 11",
+     "summary": "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 37 # Comments: 13",
      "source": "Hacker News",
      "zh": "The cost of a story, and how it’s gone since we removed the paywall"
     },
@@ -1901,17 +1941,9 @@ window.INDUSTRY_DATA = {
      "title": "GTA 6 and the weaponization of copyright",
      "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
      "pubDate": "Tue, 01 Dec 2026 21:01:18 +0000",
-     "summary": "Article URL: https://blog.dera.page/posts/gta-6-weaponization-of-copyright/ Comments URL: https://news.ycombinator.com/item?id=50720975 Points: 115 # Comments: 102",
+     "summary": "Article URL: https://blog.dera.page/posts/gta-6-weaponization-of-copyright/ Comments URL: https://news.ycombinator.com/item?id=50720975 Points: 125 # Comments: 108",
      "source": "Hacker News",
      "zh": "GTA 6 and the weaponization of copyright"
-    },
-    {
-     "title": "Unnatural Maths",
-     "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-     "pubDate": "Tue, 01 Dec 2026 21:00:51 +0000",
-     "summary": "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 35 # Comments: 10",
-     "source": "Hacker News",
-     "zh": "Unnatural Maths"
     },
     {
      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
@@ -1920,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
      "source": "WIRED",
      "zh": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race"
-    },
-    {
-     "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-     "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "pubDate": "Tue, 01 Dec 2026 20:39:45 +0000",
-     "summary": "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 55 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Bacteria linked to inflammatory bowel disease identified with help from gamers"
     },
     {
      "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
@@ -1944,30 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 爱中 谭 2026年6月，上海交通大学上海高级金融学院发布了一份跟踪报告：截至2026年4月30日，A股5000多家上市公司里，有136家披露了数据资源入表事项，涉及金额37.86亿元。 数字不大，但趋势很清楚：数据正在从“费用”变成“资产”，从利润表挪到资产负债表。 另一边，数据交易所的数据更冷。据行业统计，数据交易所里约90%的挂牌产品零成交；全国数据流通中，场内交易只占约5%，超过95%仍然是企业之间的点对点合作。 一边是入表金额稳步增长，一边是挂牌产品大量无人问津。 这不是矛盾，这是数据资产的第一课：能被记进报表的数据，和能被卖出去的数据，不是同一批数据。 更麻烦",
      "source": "虎嗅",
      "zh": "数据资产正在过期"
-    },
-    {
-     "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-     "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-     "pubDate": "Tue, 01 Dec 2026 19:17:08 +0000",
-     "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-     "source": "Ars Technica",
-     "zh": "Forget the hyperbole. Here's what Anthropic's encryption paper really means."
-    },
-    {
-     "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-     "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
-     "pubDate": "Tue, 01 Dec 2026 19:00:41 +0000",
-     "summary": "New features are rolling out on Android starting today.",
-     "source": "Ars Technica",
-     "zh": "New Android drop makes it easier to multitask, share photos, and keep up with email"
-    },
-    {
-     "title": "于东来，终究成了车企老板们的“白月光”",
-     "link": "https://www.huxiu.com/article/4910060.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 02:22:55 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月1日，余承东和于东来同桌聚餐的照片在网上流传，并登上热搜。 一周前，魏建军刚离开许昌。他在胖东来转了梦之城、天使城、物流中心和中央厨房，还和于东来一起骑了辆张雪机车820RR。 再往前推两个月，于东来发过一段骑这辆摩托兜风的视频。车企老板张雪此前专门去看过胖东来的三家门店。 重庆的张雪，保定的魏建军，深圳的余承东。 三个身处不同周期、生意模式完全不同的车企大佬，在同一年走进了同一个河南超市老板的视野，这位河南超市老板俨然成了汽车圈的“白月光”。 为什么在中国汽车工业竞争最激烈的时候，于东来成了车企老板们的座上宾？在于东来身上，他们究",
-     "source": "虎嗅",
-     "zh": "于东来，终究成了车企老板们的“白月光”"
     }
    ]
   },
@@ -1984,6 +1984,14 @@ window.INDUSTRY_DATA = {
      "summary": "Even Steam is working — kind of.",
      "source": "Android Authority",
      "zh": "That LineageOS 24 PC port is already getting a ton of fixes, and Linux app support is taking off"
+    },
+    {
+     "title": "What the blinking white light means on your Apple TV 4K",
+     "link": "https://www.engadget.com/2329614/apple-tv-4k-blinking-white-light-meaning/",
+     "pubDate": "Tue, 01 Dec 2026 23:00:00 +0000",
+     "summary": "A blinking white light on your Apple TV 4K can be harmless or a sign of trouble. Here's how to read it and what to try when your box stalls.",
+     "source": "Engadget",
+     "zh": "What the blinking white light means on your Apple TV 4K"
     },
     {
      "title": "Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3",
@@ -2186,14 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "Insta360 Ace Pro 3 arrives with a bigger sensor and swappable lenses"
     },
     {
-     "title": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
-     "link": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
-     "pubDate": "Tue, 01 Dec 2026 19:08:38 +0000",
-     "summary": "The latest Android 17 updates include lock-screen and Gemini controls for hearing aids.",
-     "source": "Engadget",
-     "zh": "December's Android Drop brings Tap to Share and ASL transcription to more devices"
-    },
-    {
      "title": "iPhone 18e dummy unit shows updated front design",
      "link": "https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php",
      "pubDate": "Tue, 01 Dec 2026 18:48:02 +0100",
@@ -2226,12 +2226,100 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "近千份港股IPO申请背后：谁在坚守、谁在撤退？",
+     "link": "http://stock.eastmoney.com/news/11134,202612023944599949.html",
+     "pubDate": "Wed, 02 Dec 2026 07:26:00 +0800",
+     "summary": "11月30日，港交所发布最新一期首次公开募股（IPO）申请、除牌及停牌月度报告，一组接近千份的存量申请数据，勾勒出2026年末港股IPO市场的复杂图景：2026年以来，港交所合计处理公司类上市申请 940宗 ，但已失效或被退回的申请也达到 152宗 之多。 在今年这一轮庞大的港股IPO申请队列背后，市场呈现出鲜明的分裂特征：一边是大量企业持续递交材料、排队等候聆讯；另一边则是部分项目出现失效或撤回，不少已经走到招股阶段的公司甚至主动按下暂停键，等待更好的发行窗口。 千份申请真实画像： 队伍庞大节奏放缓 根据港交所披露的月报统计，2026年初结转加上年内新受理，港交所目前合计处理IPO相关申请 ",
+     "source": "东方财富股票",
+     "zh": "近千份港股IPO申请背后：谁在坚守、谁在撤退？"
+    },
+    {
+     "title": "数据中心应用扩容 固态变压器产业化前景可期",
+     "link": "http://stock.eastmoney.com/news/11215,202612023944602722.html",
+     "pubDate": "Wed, 02 Dec 2026 07:24:00 +0800",
+     "summary": "AI算力需求飙涨之下，固态变压器（SST）被推到聚光灯下。 12月1日，彭博 新能源 财经2026年上海峰会举行。与会专家表示，固态变压器实现高压直流直供，具备体积小、效率高等优势。尽管固态变压器面临初期成本高与标准缺失等诸多挑战，但随着800V直流架构普及，业内预判， 未来五年该产品将主导 数据中心 市场 ，并延伸至电动重卡等其他领域。 海内外企业密集入局 “过去五年，初创公司为这项技术投入了大量资金；过去一年，大部分主要的 数据中心 供应商都推出了固态变压器产品。”彭博 新能源 财经 数据中心 与新兴技术高级分析师Caitilin McManus表示。 固态变压器在体积、效率和响应速度等方",
+     "source": "东方财富股票",
+     "zh": "数据中心应用扩容 固态变压器产业化前景可期"
+    },
+    {
+     "title": "华尔街见闻早餐FM-Radio | 2026年12月2日",
+     "link": "https://wallstreetcn.com/articles/3787131",
+     "pubDate": "Wed, 02 Dec 2026 07:22:26 +0800",
+     "summary": "华见早安之声 要闻精选 中国 商务部新闻发言人就美国发布中国商业风险提示答记者问。 广电总局部署微短剧专项治理，切实解决低俗化等问题。 中国11月RatingDog制造业PMI为51.6，连续12个月处于扩张区间，企业信心升至七个月高点。 任正非：感谢特朗普！中国芯片超越美国，只是时间问题！徐直军：昇腾950DT训练表现“非常不错”，算力先满足国内需求，明年初规模供货。 DeepSeek开源生产级昇腾推理代码：国产算力换挡提速。 蔚来Q3营收增长56%，净亏损收窄99%，三品牌协同推动盈利能力改善。 海外 伯克希尔、哈撒韦公司宣布，公司名誉董事长巴菲特已于今日平静离世，享年96岁。 报道：特朗",
+     "source": "华尔街见闻",
+     "zh": "华尔街见闻早餐FM-Radio | 2026年12月2日"
+    },
+    {
+     "title": "算力金属赛道景气度向好  产能扩张动作频频",
+     "link": "http://stock.eastmoney.com/news/11219,202612023944603027.html",
+     "pubDate": "Wed, 02 Dec 2026 07:22:00 +0800",
+     "summary": "国家统计局最新数据显示，1月至10月， 有色金属 冶炼和压延加工业 利润同比增长71.7% ，总额及增速全行业领先。在 有色金属 行业中，与AI算力、高端制造强相关的金属 新材料 成为需求确定性最强的主线之一。 赛道高景气之下，近期A股多家“算力金属”公司动作频频：有企业抛出新的 扩产计划 、锁定海外头部客户 意向订单 ，走进口替代与海外市场扩张路线；有企业上调存量项目投资额、加快产线调试，加速存量项目落地节奏。不过，下游需求兑现节奏、 意向订单 落地进度与AI算力资本开支节奏，仍是后续需要持续跟踪的变量。 新增产能密集上马 AI算力基础设施、高速光互连需求持续扩容，带动上游 有色金属 新材料",
+     "source": "东方财富股票",
+     "zh": "算力金属赛道景气度向好  产能扩张动作频频"
+    },
+    {
+     "title": "BP granted license to explore for gas offshore Venezuela",
+     "link": "https://seekingalpha.com/news/4678434-bp-granted-license-to-explore-for-gas-offshore-venezuela?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 18:21:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BP granted license to explore for gas offshore Venezuela"
+    },
+    {
+     "title": "今年前10个月 北京离境退税申请单同比增长近四倍",
+     "link": "http://finance.eastmoney.com/news/1350,202612023944655177.html",
+     "pubDate": "Wed, 02 Dec 2026 07:21:03 +0800",
+     "summary": "据北京海关统计，今年前10个月，北京首都国际 机场 、大兴国际 机场 进出境航班超10万架次，进出口货运量超100万吨，同比增长7.7%。同时，两大航空口岸离境退税业务保持高位增长，离境退税申请单超21万票，申请退税商品总金额超15亿元，同比分别增长399.89%、43.21%，入境消费活力不断释放。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "今年前10个月 北京离境退税申请单同比增长近四倍"
+    },
+    {
+     "title": "从“数控”到“智控” 工业母机行业发展新空间打开",
+     "link": "http://stock.eastmoney.com/news/11134,202612023944603160.html",
+     "pubDate": "Wed, 02 Dec 2026 07:21:00 +0800",
+     "summary": "随着 人工智能 技术加快向制造业核心环节渗透， 工业母机 的控制方式、生产组织方式及应用场景正在发生新的变化。 近日，在中国 机床工具 工业协会铣床分会交流会上， 华中数控 、精雕科技集团股份有限公司（简称“精雕科技”）、 拓璞数控 等企业相关负责人表示， 人工智能 不仅有望突破传统制造业在加工效率、工艺优化、人才供给等方面的瓶颈，还将推动 工业母机 产业竞争由单一设备性能比拼，向硬件、软件、工艺知识及数据等 综合 能力竞争演进。 上海证券报记者梳理发现， 人工智能 正在从供需两端为 工业母机 产业注入新的增长动力。 人工智能与数控系统、工业软件加速融合，推动工业母机产品迭代和应用场景拓展；同",
+     "source": "东方财富股票",
+     "zh": "从“数控”到“智控” 工业母机行业发展新空间打开"
+    },
+    {
+     "title": "巴菲特去世",
+     "link": "http://finance.eastmoney.com/news/1416,202612023944653088.html",
+     "pubDate": "Wed, 02 Dec 2026 07:20:19 +0800",
+     "summary": "央视新闻消息，当地时间12月1日，据美国方面消息，伯克希尔·哈撒韦公司前董事长兼首席执行官沃伦·巴菲特去世，终年96岁。 巴菲特是全球最富有、最受尊敬的投资者之一，也是一位知名慈善家。他积累了 约1600亿美元 的个人财富。 他与已故搭档查理·芒格的投资遍及航空、 银行 、保险、铁路、 房地产 和科技等领域，投资对象包括 美国运通 和 可口可乐 。 （文章来源：政事儿）",
+     "source": "东方财富股票",
+     "zh": "巴菲特去世"
+    },
+    {
      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-     "pubDate": "Tue, 01 Dec 2026 23:07:56 GMT",
+     "pubDate": "Tue, 01 Dec 2026 23:17:42 GMT",
      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
      "source": "CNBC",
      "zh": "Warren Buffett, the billionaire sage of investing, dies at age 96"
+    },
+    {
+     "title": "Warren Buffett dies at 96, leaving legacy of investing and philanthropy",
+     "link": "https://seekingalpha.com/news/4678435-warren-buffett-dies-at-96-leaving-legacy-of-investing-and-philanthropy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 18:16:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Warren Buffett dies at 96, leaving legacy of investing and philanthropy"
+    },
+    {
+     "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+     "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 23:16:00 GMT",
+     "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96"
+    },
+    {
+     "title": "巴菲特逝世，享年96岁",
+     "link": "https://wallstreetcn.com/articles/3787134",
+     "pubDate": "Wed, 02 Dec 2026 07:12:20 +0800",
+     "summary": "美东时间12月1日，伯克希尔·哈撒韦公司宣布， 公司名誉董事长沃伦·E·巴菲特（Warren E. Buffett）已于今日平静离世，享年96岁。 公告表示： 我们谨代表伯克希尔董事会及整个领导团队，向巴菲特家族全体成员、沃伦在世界各地的众多朋友与同仁，以及他所激励和启发的数百万人，致以最深切的哀悼 巴菲特生前已为伯克希尔平稳完成权力交接。 他于2025年底卸任首席执行官一职，由原非保险业务副董事长Greg Abel接任；今年9月，他又卸任董事长并转任名誉董事长，其子Howard Buffett正式接任董事长，公司治理结构保持延续。 现任董事会主席Howard Buffett在声明中强调，父亲",
+     "source": "华尔街见闻",
+     "zh": "巴菲特逝世，享年96岁"
     },
     {
      "title": "日元跌破160关口、创7月以来新低，日本汇市干预警报再度拉响",
@@ -2240,6 +2328,14 @@ window.INDUSTRY_DATA = {
      "summary": "日元兑美元汇率周二跌破160这一关键关口，盘中一度跌至160.90，创7月下旬以来最低水平。美元走强叠加日美利差持续，令日元承压，日本当局可能再次出手干预汇市的警报随之拉响。 日元周二盘中最大跌幅达到0.8%，跌至160.90日元兑1美元。上一次日元跌至类似水平是在今年7月下旬，当时日美曾罕见联手干预外汇市场，以支撑日元。 美元走强成为日元此轮下跌的重要推手。美国最新经济数据表现强劲，进一步强化了市场对美联储12月会议加息的预期，而日本央行虽然释放出可能加息的信号，但日美之间巨大的利差仍在压制日元。 市场开始重新评估日本当局的干预底线。外汇交易员指出，160关口不仅是重要的心理价位，也曾是日本",
      "source": "华尔街见闻",
      "zh": "日元跌破160关口、创7月以来新低，日本汇市干预警报再度拉响"
+    },
+    {
+     "title": "沃伦·巴菲特去世 享年96岁",
+     "link": "http://finance.eastmoney.com/news/1345,202612023944645762.html",
+     "pubDate": "Wed, 02 Dec 2026 07:06:14 +0800",
+     "summary": "伯克希尔·哈撒韦公司当地时间12月1日发布讣告称，公司名誉董事长沃伦·巴菲特当日去世，享年96岁。声明称，公司及巴菲特家族将在下一届伯克希尔·哈撒韦年度股东大会上纪念沃伦·巴菲特的一生。 （文章来源：界面新闻）",
+     "source": "东方财富资讯",
+     "zh": "沃伦·巴菲特去世 享年96岁"
     },
     {
      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
@@ -2262,7 +2358,7 @@ window.INDUSTRY_DATA = {
      "link": "http://stock.eastmoney.com/news/11219,202612013944576060.html",
      "pubDate": "Wed, 02 Dec 2026 07:02:10 +0800",
      "summary": "12月1日起，十余家轮胎企业的涨价通知陆续生效。 三角轮胎 股份有限公司、山东 玲珑轮胎 股份有限公司、赛轮集团股份有限公司、 中策橡胶 集团股份有限公司等企业集中上调部分产品售价， 主流涨幅区间为2%至5% ，部分矿用胎等特种轮胎 最高涨幅可达10% ，本轮调价主要面向替换市场。 这是今年以来轮胎行业多轮集中提价的延续。据行业机构统计，9月份以来，已有60余家轮胎企业发布70余份涨价通知，涉及全钢胎、半钢胎、工程胎等多个品类，调价执行时间延续至12月份，不同品类之间涨幅分化明显。 原材料涨价 轮胎生产成本受原材料价格影响较大， 原材料占生产成本的比重超过70% ，其价格走势直接影响制造企业的",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "轮胎企业集中调价 部分产品涨幅达10%"
     },
     {
@@ -2272,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SEC settles security-based swap reporting violation charges with Morgan Stanley"
-    },
-    {
-     "title": "俄总统新闻秘书：欧洲尚未提出对俄谈判代表人选",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944644995.html",
-     "pubDate": "Wed, 02 Dec 2026 07:01:18 +0800",
-     "summary": "当地时间12月1日，俄罗斯总统新闻秘书佩斯科夫表示，俄方一段时间以来一直期待与欧洲方面对话，希望弄清欧洲准备以何种方式参与乌克兰问题调解，但目前尚未完全理解这一立场。 佩斯科夫同时表示，俄方不知道欧洲方面谁将作为与俄方对话的谈判人选，目前还没有人提出统一方案。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "俄总统新闻秘书：欧洲尚未提出对俄谈判代表人选"
     },
     {
      "title": "Here are the major earnings before the open Wednesday",
@@ -2294,32 +2382,8 @@ window.INDUSTRY_DATA = {
      "link": "http://finance.eastmoney.com/news/1355,202612013944580574.html",
      "pubDate": "Wed, 02 Dec 2026 07:00:29 +0800",
      "summary": "11月份以来， 三元前驱体价格迎来明显反弹 。百川盈孚数据显示，11月30日，其监测的三元前驱体价格为 8.1万元/吨 ，较上个交易日上涨5000元/吨，较10月末上涨 10.66% 。 “本轮三元前驱体价格反弹，主要受到 成本上升与供给收缩的双重推动 。”巨丰投顾高级投资顾问丁臻宇对《证券日报》记者表示，一方面，受刚果（金）暂停 钴 出口等因素影响， 钴 价明显上涨，直接抬升三元前驱体生产成本并向中下游传导；另一方面，三元前驱体前期价格持续下行导致企业盈利承压，部分企业主动降低开工负荷。 行业数据显示，10月份三元前驱体产量环比下降，11月份预计继续下滑，供给收缩进一步推动价格上涨。 三元前",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "成本与供给双重推动 三元前驱体价格反弹"
-    },
-    {
-     "title": "市场消息：厄瓜多尔政治家玛丽亚·费尔南达·埃斯皮诺萨退出联合国秘书长竞选",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944645297.html",
-     "pubDate": "Wed, 02 Dec 2026 06:59:59 +0800",
-     "summary": "市场消息：厄瓜多尔政治家玛丽亚·费尔南达·埃斯皮诺萨退出联合国秘书长竞选。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "市场消息：厄瓜多尔政治家玛丽亚·费尔南达·埃斯皮诺萨退出联合国秘书长竞选"
-    },
-    {
-     "title": "英伟达(NVDA.O)：我们与合作伙伴正将5,000亿美元的美国投资转化为美国就业岗位",
-     "link": "http://stock.eastmoney.com/news/1611,202612023944645367.html",
-     "pubDate": "Wed, 02 Dec 2026 06:59:59 +0800",
-     "summary": "英伟达 (NVDA.O)：我们与合作伙伴正将5,000亿美元的美国投资转化为美国就业岗位。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "英伟达(NVDA.O)：我们与合作伙伴正将5,000亿美元的美国投资转化为美国就业岗位"
-    },
-    {
-     "title": "特朗普重申不再寻求与伊朗达成协议 日元汇率跌至7月底以来最低水平 | 环球市场",
-     "link": "http://finance.eastmoney.com/news/11142,202612023944644828.html",
-     "pubDate": "Wed, 02 Dec 2026 06:58:23 +0800",
-     "summary": "隔夜股市 美东时间周二，美股三大指数集体收涨，纳指涨1.31%，标普500指数涨0.82%，道指涨0.22%。其中， 道指日线六连涨 ，纳指、标普500指数三连涨。 英伟达 股价上涨近3%，此前有报道称，美国总统特朗普曾提出由美国政府入股这家芯片制造商的想法。 Baird投资策略师Ross Mayfield指出，无论黄仁勋此次国会之行表现如何， 英伟达 及整个AI产业生态仍将面临“重大”阻力。其中包括：随着民主党籍州长上任，以及民主党控制国会，明年开始可能陆续出台的地方监管措施；以及进一步扩大的芯片出口管制。 他认为，考虑到这些不利因素以及立场偏鹰派的美联储，即便股市可能已经在短期内反弹，市场",
-     "source": "东方财富股票",
-     "zh": "特朗普重申不再寻求与伊朗达成协议 日元汇率跌至7月底以来最低水平 | 环球市场"
     },
     {
      "title": "Rocket Companies to join S&P 500",
@@ -2336,22 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
      "source": "MarketWatch",
      "zh": "All I want for Christmas is cash. How can I ask for money without sounding greedy?"
-    },
-    {
-     "title": "OpenAI adds agentic insurance operation platform Strada to its Partner Network",
-     "link": "https://seekingalpha.com/news/4678430-openai-adds-agentic-insurance-operation-platform-strada-to-its-partner-network?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:54:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "OpenAI adds agentic insurance operation platform Strada to its Partner Network"
-    },
-    {
-     "title": "World’s major miners lose half-trillion dollars in value in four months as AI boom fades - FT",
-     "link": "https://seekingalpha.com/news/4678385-worlds-major-miners-lose-half-trillion-dollars-in-value-in-four-months-as-ai-boom-fades---ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:45:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "World’s major miners lose half-trillion dollars in value in four months as AI boom fades - FT"
     },
     {
      "title": "英伟达GTC前连发15条公告！算力链再迎催化 13股获资金加仓(名单)",
@@ -2416,54 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
      "source": "MarketWatch",
      "zh": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy"
-    },
-    {
-     "title": "全球市场：美股收涨 道指日线6连涨 纳指涨超1% 存储芯片、光通信板块走强",
-     "link": "http://stock.eastmoney.com/news/11784,202612023944620756.html",
-     "pubDate": "Wed, 02 Dec 2026 06:15:27 +0800",
-     "summary": "美股市场： 美股三大指数12月01日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨111.6点，收于50935.33点，涨幅为0.22%； 标准普尔 500种股票指数上涨59.47点，收于7404.2点，涨幅为0.81%； 纳斯达克 综合 指数上涨320.84点，收于24800.05点，涨幅为1.31%。其中，道指日线六连涨，纳指、标普500指数三连涨。 “科技七巨头”整体上涨、内部走势分化加剧， 英伟达 涨2.70%， 特斯拉 涨2.59%，Meta涨2.29%， 谷歌-A 涨1.63%， 亚马逊 涨1.45%， 苹果 跌0.79%， 微软 跌2.41%。消息面上， 英伟达 在华",
-     "source": "东方财富资讯",
-     "zh": "全球市场：美股收涨 道指日线6连涨 纳指涨超1% 存储芯片、光通信板块走强"
-    },
-    {
-     "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-     "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 22:03:00 GMT",
-     "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China"
-    },
-    {
-     "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-     "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 21:58:00 GMT",
-     "summary": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
-     "source": "MarketWatch",
-     "zh": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space"
-    },
-    {
-     "title": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引低于分析师最高预期｜财报见闻",
-     "link": "https://wallstreetcn.com/articles/3787127",
-     "pubDate": "Wed, 02 Dec 2026 05:50:33 +0800",
-     "summary": "美国芯片制造商Marvell Technology公布2027财年第三财季业绩， 营收同比增长52%至31.55亿美元，创历史新高，其中数据中心业务营收同比增长75%，成为推动业绩增长的核心动力。 公司同时给出了强劲的第四财季业绩指引，预计营收达到39亿美元，上下浮动5%，高于分析师平均预期的37.5亿美元，但低于分析师最高预期的39.3亿美元。 公司预计，第四财季数据中心业务营收将同比增长一倍以上，AI相关订单需求依然强劲。 Marvell CEO Matt Murphy表示，来自全球大型云服务商的AI产品需求持续旺盛，公司预计整体营收增长将在第四财季进一步加速。受益于数据中心业务表现，公司",
-     "source": "华尔街见闻",
-     "zh": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引低于分析师最高预期｜财报见闻"
-    },
-    {
-     "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
-     "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 21:47:00 GMT",
-     "summary": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
-     "source": "MarketWatch",
-     "zh": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings"
-    },
-    {
-     "title": "Cerebras’s stock posts big gains following Nvidia partnership",
-     "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 21:44:00 GMT",
-     "summary": "Shares of the chip maker remain well below their IPO price.",
-     "source": "MarketWatch",
-     "zh": "Cerebras’s stock posts big gains following Nvidia partnership"
     }
    ]
   },

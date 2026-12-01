@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 17:11:54",
+ "generated_at": "2026/12/1 17:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+     "link": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
+     "pubDate": "Tue, 01 Dec 2026 09:26:18 +0000",
+     "summary": "QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it. The post Before Quantum Computers Scale, Someone Has to Test the Chips appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Before Quantum Computers Scale, Someone Has to Test the Chips"
+    },
+    {
      "title": "Taiwan server makers turn back to China as costs rise",
      "link": "https://www.digitimes.com/news/a20261201VL222/taiwan-manufacturing-production-2026-hardware.html",
      "pubDate": "Tue, 1 Dec 2026 08:55:00 GMT",
@@ -466,6 +474,14 @@ window.INDUSTRY_DATA = {
      "zh": "Inference-Aware Fine Tuning for LLMs. Innovation in Verification"
     },
     {
+     "title": "Cybersecurity Monday: The COVID Moment Is Here",
+     "link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+     "pubDate": "Mon, 30 Nov 2026 13:22:31 GMT",
+     "summary": "Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Upgrades, and Implications",
+     "source": "SemiAnalysis",
+     "zh": "Cybersecurity Monday: The COVID Moment Is Here"
+    },
+    {
      "title": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes",
      "link": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
      "pubDate": "Mon, 30 Nov 2026 13:05:00 +0000",
@@ -480,22 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Actions Technology set an industry benchmark as the first company to bring CIM technology to commercial deployment. The post CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI appeared first on EE Times .",
      "source": "EE Times",
      "zh": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI"
-    },
-    {
-     "title": "Latest issue of Semiconductor Today now available",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/semiconductor-today-291126.shtml",
-     "pubDate": "Mon, 30 Nov 2026 09:23:08 GMT",
-     "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
-     "source": "Semiconductor Today",
-     "zh": "Latest issue of Semiconductor Today now available"
-    },
-    {
-     "title": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT",
-     "link": "https://www.eetimes.com/lorawan-reaches-150-million-connected-devices-with-low-power-iot/",
-     "pubDate": "Mon, 30 Nov 2026 08:30:00 +0000",
-     "summary": "With 150 million connected devices, LoRaWAN is expanding across cities seeking low-cost IoT networks and greater data sovereignty. The post LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT"
     }
    ]
   },
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
+     "link": "https://cnevpost.com/2026/12/01/geely-auto-sales-nov-2026/",
+     "pubDate": "Tue, 01 Dec 2026 09:17:33 +0000",
+     "summary": "Geely Auto sold 312,237 vehicles in November, with NEV sales and their share of total sales both hitting record highs. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units"
+    },
+    {
      "title": "BMW Hands Over The First i3 EVs To Customers, And The U.S. Is Next",
      "link": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
      "pubDate": "Tue, 01 Dec 2026 09:03:24 +0000",
@@ -704,14 +712,6 @@ window.INDUSTRY_DATA = {
      "summary": "Firefly delivered 10,430 vehicles in November, setting a record for the third consecutive month and surpassing the Onvo brand for the first time. For details, please visit CnEVPost (cnev.co).",
      "source": "CnEVPost",
      "zh": "Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time"
-    },
-    {
-     "title": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
-     "link": "https://cnevpost.com/2026/12/01/li-auto-deliveries-nov-2026/",
-     "pubDate": "Tue, 01 Dec 2026 04:14:04 +0000",
-     "summary": "The 2026 Li i6 electric SUV delivered over 20,000 units in its first full month of deliveries. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years"
     },
     {
      "title": "Hyundai Revealed A Battery-Swapping EV, But You Can’t Have It",
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Philippines looks to lower rooftop solar installations costs",
+     "link": "https://www.pv-magazine.com/2026/12/01/philippines-looks-to-lower-rooftop-solar-installations-costs/",
+     "pubDate": "Tue, 01 Dec 2026 09:10:21 +0000",
+     "summary": "The Philippine government is looking to reduce upfront costs and bureaucratic barriers for households installing rooftop solar, with state-owned institutions exploring new financing options. The post Philippines looks to lower rooftop solar installations costs appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "Philippines looks to lower rooftop solar installations costs"
+    },
+    {
      "title": "Researchers propose module-integrated batteries to curb grid expansion",
      "link": "https://www.pv-magazine.com/2026/12/01/researchers-propose-module-integrated-batteries-to-curb-grid-expansion/",
      "pubDate": "Tue, 01 Dec 2026 08:45:00 +0000",
@@ -912,14 +920,6 @@ window.INDUSTRY_DATA = {
      "summary": "FS Energy has issued a call for expressions of interest targeting PV projects with a minimum capacity of 20 MW. Eligible installations must be located within 10 km of designated electrical substations and be operational by June 30, 2028. The post Italian railway operator seeks to acquire solar plant",
      "source": "pv magazine",
      "zh": "Italian railway operator seeks to acquire solar plants to power its substations"
-    },
-    {
-     "title": "Flexible perovskite-CIGS tandem solar cell achieves 28.21% efficiency",
-     "link": "https://www.pv-magazine.com/2026/12/01/flexible-perovskite-cigs-tandem-solar-cell-achieves-28-21-efficiency/",
-     "pubDate": "Tue, 01 Dec 2026 06:28:15 +0000",
-     "summary": "An international research team has developed a flexible perovskite-CIGS tandem solar cell based on a novel molecular interlayer that improves charge extraction and reduces recombination losses. The device achieved a certified efficiency of 27.58% and retained 94.2% of its initial efficiency after 5,",
-     "source": "pv magazine",
-     "zh": "Flexible perovskite-CIGS tandem solar cell achieves 28.21% efficiency"
     },
     {
      "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
@@ -1330,14 +1330,6 @@ window.INDUSTRY_DATA = {
      "zh": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals"
     },
     {
-     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
-     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
-    },
-    {
      "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
      "link": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday",
      "pubDate": "Mon, 30 Nov 2026 20:21:57 +0000",
@@ -1386,14 +1378,6 @@ window.INDUSTRY_DATA = {
      "zh": "Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance"
     },
     {
-     "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-     "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-     "pubDate": "Mon, 30 Nov 2026 13:04:28 +0000",
-     "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy"
-    },
-    {
      "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
      "link": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
      "pubDate": "Mon, 30 Nov 2026 12:22:24 +0000",
@@ -1424,14 +1408,6 @@ window.INDUSTRY_DATA = {
      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carry",
      "source": "NASA",
      "zh": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25"
-    },
-    {
-     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
-     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
     },
     {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
@@ -1466,28 +1442,12 @@ window.INDUSTRY_DATA = {
      "zh": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates"
     },
     {
-     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
-     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
-    },
-    {
      "title": "Q&A With Aerospacelab CEO Benoît Deper",
      "link": "https://payloadspace.com/qa-with-aerospacelab-ceo-benoit-deper/",
      "pubDate": "Fri, 27 Nov 2026 07:30:00 +0000",
      "summary": "Payload spoke with Aerospacelab CEO Benoît Deper about what its new factory means for Aerospacelab, and Europe’s space sector as a whole. The post Q&A With Aerospacelab CEO Benoît Deper appeared first on Payload .",
      "source": "Payload",
      "zh": "Q&A With Aerospacelab CEO Benoît Deper"
-    },
-    {
-     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
-     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
     },
     {
      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
@@ -1522,12 +1482,20 @@ window.INDUSTRY_DATA = {
      "zh": "Cerberus to Acquire Airbus US Space & Defense"
     },
     {
-     "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-     "pubDate": "Wed, 25 Nov 2026 01:06:02 +0000",
-     "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions"
+     "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
+     "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
+     "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
+     "summary": "Bremen, 18 November 2026 – Simera Sense, Spacemanic, Zaitra and World from Space have signed a Memorandum of Understanding in Bremen to cooperate on a complete mission solution built around […] The post Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Missi",
+     "source": "SpaceNews",
+     "zh": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution"
+    },
+    {
+     "title": "Quantum Space Goes Public as SPACs Return",
+     "link": "https://payloadspace.com/quantum-space-goes-public-as-spacs-return/",
+     "pubDate": "Tue, 24 Nov 2026 13:55:00 +0000",
+     "summary": "Quantum Space is the latest space company to go public this year, closing its merger with SPAC Inflection Point on Monday. The post Quantum Space Goes Public as SPACs Return appeared first on Payload .",
+     "source": "Payload",
+     "zh": "Quantum Space Goes Public as SPACs Return"
     }
    ]
   },
@@ -1738,12 +1706,68 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "从1953到2030：雅诗兰黛与复利增长的三个“旋钮”",
-     "link": "https://www.huxiu.com/article/4909920.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 17:01:43 +0800",
-     "summary": "本文来自微信公众号： 品牌猿创 ，作者：品牌猿 这是一个简单的事实，企业早已懂得把内部运营当成一套完整系统来管理。但从需求萌发，到最终转化为经济利润的完整链路，依旧被拆成碎片，分段管控。 打通这条完整链路，正是下一代管理思想的核心。 我（埃里希·约阿希姆斯塔勒博士）对雅诗兰黛一直怀有一份特殊的情感。西班牙语里有个词叫cariño，糅合了亲近、暖意与由衷的欣赏，很难找到一个精准的中文对应词。 也正因这份情怀，当雅诗兰黛在11月4日于上海发布2030财年的战略规划时，我通读了全部公开材料，包括新闻稿以及同步向SEC提交的十份PPT。规划做得严谨全面，背后是管理团队大量细致的工作。但遗憾的是，和绝大",
+     "title": "AI办公，谁是第一？",
+     "link": "https://www.huxiu.com/article/4909931.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 17:23:10 +0800",
+     "summary": "本文来自微信公众号： 版面之外 ，作者：画画 AI办公赛道的第一名，最近有点忙。 7月，腾讯旗下WorkBuddy在QuestMobile的PC端办公Agent榜单上排在首位；到了9月，同一家机构的多端月活榜单里，排第一的也是WorkBuddy。 仅仅过了一个月，10月数据出炉，阿里千问办公反超WorkBuddy，坐上了头把交椅。 同一时间，在另一份办公智能体实战测评里，字节跳动的豆包工作也拿下了第一。 短短四个月，几份报告，三家大厂轮流当上了第一。 AI办公市场还没分出胜负，关于谁是第一的争论，提前热闹起来了。 翻开这些报告的细则就会发现，排名频繁更迭，背后既有产品本身的快速迭代，也受到统计",
      "source": "虎嗅",
-     "zh": "从1953到2030：雅诗兰黛与复利增长的三个“旋钮”"
+     "zh": "AI办公，谁是第一？"
+    },
+    {
+     "title": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia (John Reynolds/Tech.eu)",
+     "link": "https://www.techmeme.com/261201/p8#a261201p8",
+     "pubDate": "Tue, 01 Dec 2026 04:15:00 -0500",
+     "summary": "John Reynolds / Tech.eu : Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a &euro;40M+ Series B led by Lazard Elaia &nbsp; &mdash;&nbsp; Reonic's platform is geared for installers so teams can spend less time on administration and ",
+     "source": "Techmeme",
+     "zh": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia (John Reynolds/Tech.eu)"
+    },
+    {
+     "title": "这个让全球药企翻车的靶点，还剩几条命？",
+     "link": "https://www.huxiu.com/article/4909929.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 17:14:50 +0800",
+     "summary": "本文来自微信公众号： 同写意Biotech ，作者：写意君 2015年，全球第一个CD73单抗MEDI9447进入临床阶段，至此，肿瘤靶点界一颗新星闪闪发光。但是十年过去了，这颗“新星”仍未真正落地。 截至目前，全球范围内尚无任何一款CD73靶点药物成功实现商业化，反而是临床阶段接连失利的管线名单越拉越长。 就在近期，美国生物制药公司Arcus Biosciences宣布，终止其小分子CD73抑制剂Quemliclustat治疗转移性胰腺癌的III期研究，原因是中期分析显示未达到预设生存期疗效边界。 这一失利，让本就充满争议的CD73靶点开发前景，再添一层厚重的阴影。 过去数年间，礼来、BMS",
+     "source": "虎嗅",
+     "zh": "这个让全球药企翻车的靶点，还剩几条命？"
+    },
+    {
+     "title": "特斯拉拟收购德国机床企业EMAG：特斯拉的人形机器人雄心",
+     "link": "https://www.huxiu.com/article/4909928.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 17:14:45 +0800",
+     "summary": "本文来自微信公众号： MIR睿工业 ，作者：MIR 王紫东 01 EMAG交易情况简报 德国联邦卡特尔局（Bundeskartellamt）在11月27日（周五）更新的待审并购清单中，列出了一条新案： 案号B5-132/26｜Tesla/EMAG-Gruppe（Vermögenserwerb）｜申报日期2026年11月23日 Vermögenserwerb意为\"资产收购\"。按德国并购法，资产收购指购买另一家公司全部或大部分资产，而非收购其股份。清单同时写明，标的所属产品领域为\"精密金属零件生产及电化学加工的成套设备与机床，包括激光加工\"。 路透社在11月27日报道了这一条目，德国《商报》（Ha",
+     "source": "虎嗅",
+     "zh": "特斯拉拟收购德国机床企业EMAG：特斯拉的人形机器人雄心"
+    },
+    {
+     "title": "梁文锋开始招聘具身",
+     "link": "https://www.huxiu.com/article/4909927.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 17:14:06 +0800",
+     "summary": "本文来自微信公众号： 投资界 ，作者：冯雨晨，原文标题：《独家| 梁文锋开始招聘具身》 新风向。 报道/投资界PEdaily 都想被梁文锋纳入麾下。 一位猎头朋友向我们透露，团队正在为DeepSeek招聘具身方向人才，“我了解到的信息是，除了模型，也有本体层面的岗位。” 但在官网投递通道暂未见DeepSeek具身岗位的招聘，“目前并未大范围推进”。对方交流一圈下来，不少具身方向在读博士或应届博士兴趣颇高。 今年8月，自现身宇树IPO战略配售名单后，DeepSeek在具身赛道身影愈发密集，先是传出梁文锋密集接触创业者交流学习，后又流出DeepSeek投资了两家具身创业公司的消息。 物理AI是通往",
+     "source": "虎嗅",
+     "zh": "梁文锋开始招聘具身"
+    },
+    {
+     "title": "博登智能完成数亿元B轮融资：物理AI的数据基建，不能只看产能",
+     "link": "https://www.huxiu.com/article/4909924.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 17:12:43 +0800",
+     "summary": "本文来自微信公众号： 科技C位 ，作者：东木褚 2026年11月，博登智能宣布完成数亿元B轮融资，金雨茂物、甬元基金、粤科创投、招商致远资本、招证投资及宁波高新区科创基金共同参与。 资金将用于评测验证生态、全模态采集体系和数据生产平台升级。与单纯扩建数据产能相比，“评测验证”被放到更靠前的位置，透露出公司的下一步意图： 让客户在每一次模型迭代中持续购买数据和验证服务。 博登智能不造机器人本体，主要为自动驾驶、大模型和具身智能企业提供数据与工具链。 它所处的物理AI赛道，正在把AI从识别图像、生成内容，推向抓取、插接、搬运等真实操作。 模型必须接触物体、接受反馈，也要面对摩擦、遮挡、偏差和失败。",
+     "source": "虎嗅",
+     "zh": "博登智能完成数亿元B轮融资：物理AI的数据基建，不能只看产能"
+    },
+    {
+     "title": "孙誉绮：海贼旗下的债政困局：法国抗议背后的政治经济学",
+     "link": "https://www.huxiu.com/article/4909925.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 17:10:14 +0800",
+     "summary": "本文来自微信公众号： 读书杂志 ，作者：孙誉绮，原文标题：《孙誉绮：海贼旗下的债政困局：法国抗议背后的政治经济学 |《读书》特稿》 编者按 2026年秋天，法国各地爆发抗议行动，作者正在巴黎学习，身边法国师友对此事多有讨论，引发了作者在四个层面的思考与追问：全球南方的符号如何嵌入法国国内政治？左翼的文化多元主义如何激发右翼的主权主义与秩序话语？公共债务和外部利率冲击如何把财政困境转化为社会愤怒？骚乱如何加深公众对马克龙执政能力的怀疑，并为勒庞的上升提供阶梯？这篇特稿从街头抗议写到2027年预算案，剖析法国的债政困局。 海贼旗下的债政困局： 自九月中旬爆发以来，法国抗议浪潮迅速从校园扩展至全国街",
+     "source": "虎嗅",
+     "zh": "孙誉绮：海贼旗下的债政困局：法国抗议背后的政治经济学"
+    },
+    {
+     "title": "摩尔线程张建中：预计年内推出基于“花港”架构的全功能 GPU 产品",
+     "link": "https://www.ithome.com/1/035/164.htm",
+     "pubDate": "Tue, 01 Dec 2026 09:04:45 GMT",
+     "summary": "IT之家 12 月 1 日消息，据《科创板日报》报道，摩尔线程董事长、总经理张建中今日在业绩会上表示， 预计年内推出基于“花港”架构的全功能 GPU 产品 ，公司坚定看好中国本土半导体产业链的发展前景，从 2023 年就已开始布局供应链国产化。 据IT之家此前报道 ，摩尔线程在去年的 MUSA 开发者大会发布全新“花港”架构，主打高性能图形渲染场景，得益于花港架构的新一代指令集，算力密度提升 50%，能效提升 10 倍，内置第一代 AI 生成式渲染架构（AGR）、第二代光追硬件加速引擎，完美支持 DirectX 12 Ultimate。 值得注意的是，花港架构还配备全新设计的光线追踪硬件加速引",
+     "source": "IT之家",
+     "zh": "摩尔线程张建中：预计年内推出基于“花港”架构的全功能 GPU 产品"
     },
     {
      "title": "France-based Quandela, which builds quantum computers using particles of light to encode information, raised €130M led by ALC Capital, Firgun, and Equans (Leo Marchandon/Reuters)",
@@ -1754,28 +1778,20 @@ window.INDUSTRY_DATA = {
      "zh": "France-based Quandela, which builds quantum computers using particles of light to encode information, raised €130M led by ALC Capital, Firgun, and Equans (Leo Marchandon/Reuters)"
     },
     {
+     "title": "低过连续包年：QQ 音乐豪华绿钻 144 元 / 年、12 元 / 月官方再返场",
+     "link": "https://www.ithome.com/1/035/161.htm",
+     "pubDate": "Tue, 01 Dec 2026 09:00:53 GMT",
+     "summary": "QQ 音乐豪华绿钻会员年卡官方售价为 240 元，日常连续包年大促价 158 元（第二年自动续费价 180 元）。 今日下单到手仅需 144 元，折合 12 元 / 月： 天猫 QQ 音乐 豪华绿钻年卡 折合 12 元 / 月 折后 144 元 直达链接 充值需填写 QQ 号或提前绑定 QQ 音乐账号的手机号，不支持直接填写微信号和第三方账号充值。 * 微信与 QQ 为不同登录端口，权益不互通。 ** 充值仅支持填写 QQ 号及 QQ 音乐 App 内绑定的手机号。 会员权益如下： 天猫 QQ 音乐 豪华绿钻年卡 折合 12 元 / 月 折后 144 元 直达链接",
+     "source": "IT之家",
+     "zh": "低过连续包年：QQ 音乐豪华绿钻 144 元 / 年、12 元 / 月官方再返场"
+    },
+    {
      "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
      "link": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
      "pubDate": "Tue, 01 Dec 2026 09:00:00 +0000",
      "summary": "The flippable, dimmable (yes, dimmable), 20-watt Kulturell can stand up or lie down and is designed to be stared at.",
      "source": "WIRED",
      "zh": "Ikea Flips Out With a New $71 Kulturell Speaker"
-    },
-    {
-     "title": "近50元一杯的酸奶，卖不动了⋯",
-     "link": "https://www.huxiu.com/article/4908267.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 17:00:00 +0800",
-     "summary": "近50元一杯的酸奶，被称作&ldquo;酸奶界的爱马仕&rdquo;的Blueglass，最近卖不动了。门店一年从214家锐减到148家，曾经的排队盛况不再。 门店租金高企，健康光环褪色，蓝玻璃开始玩AI智能戒指，但究竟能否重回巅峰，谁也说不准。",
-     "source": "虎嗅",
-     "zh": "近50元一杯的酸奶，卖不动了⋯"
-    },
-    {
-     "title": "Claude连发4篇密码学论文，揭秘“互联网差点熔化”的48小时",
-     "link": "https://www.huxiu.com/article/4909818.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 16:58:19 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者： APPSO，题图来自：AI生成 密码学不存在了？ 当 AI 开始具备解决前沿数学难题的能力，我们今天依赖的互联网安全体系还能维持多久？ 过去两天，整个科技圈都在担心一件事：AI 是不是已经破解了互联网的加密系统？就连马斯克都在线吃瓜，在爆料帖子下面留言评论&ldquo;我从几个人那里听说过这件事&rdquo;。 从银行转账、手机支付，到我们每天发送的私人消息，现代互联网的安全，很大程度上就是建立在一些极难求解的密码学或者说数学问题上。而 AI 最近恰恰越来越擅长解决这些问题。 过去几天，关于 OpenAI 和 Anthropic 在密码学领域取得重大",
-     "source": "虎嗅",
-     "zh": "Claude连发4篇密码学论文，揭秘“互联网差点熔化”的48小时"
     },
     {
      "title": "鸿蒙智行问界新 M7 旗舰 SUV 官宣“12 月 15 日见”",
@@ -1794,6 +1810,14 @@ window.INDUSTRY_DATA = {
      "zh": "泰坦军团公布 UG27QM 显示器：27\" QHD 345Hz，HDR1000"
     },
     {
+     "title": "Hetzner Inference API",
+     "link": "https://www.hetzner.com/ai/inference-api/",
+     "pubDate": "Tue, 01 Dec 2026 08:51:47 +0000",
+     "summary": "Article URL: https://www.hetzner.com/ai/inference-api/ Comments URL: https://news.ycombinator.com/item?id=50712416 Points: 16 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Hetzner Inference API"
+    },
+    {
      "title": "The MSCI metals and mining index is down ~25% from its August peak, shedding $500B, as investors worry about data center demand for metals amid a fading AI boom (Daniel Thomas/Financial Times)",
      "link": "https://www.techmeme.com/261201/p6#a261201p6",
      "pubDate": "Tue, 01 Dec 2026 03:50:28 -0500",
@@ -1810,28 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "赛力斯集团 11 月销量 27017 辆，同比下降 53.51%"
     },
     {
-     "title": "联想小新 14 元气版预热：灰橙黄绿青蓝紫 7 色可选",
-     "link": "https://www.ithome.com/1/035/126.htm",
-     "pubDate": "Tue, 01 Dec 2026 08:49:17 GMT",
-     "summary": "IT之家 12 月 1 日消息，联想官方宣布小新 14/15 元气版即将登场，但具体发布时间仍未确认。 根据官方预热海报，联想小新 14 元气版将提供足足 7 种颜色可选，包括： 元气灰 心动橙 锦鲤黄 松弛绿 放空青 平静蓝 美梦紫 联想在今年 9 月在 IFA 2026 上发布了两款色彩缤纷的新硬件，分别是 7 色可选的 IdeaPad Vibe 笔记本电脑、6 色可选的 IdeaCentre AIO i (11) 一体机。 其中，IdeaPad Vibe 就提供了 14 英寸和 15 英寸两款型号可选，重量分别为 1.3kg、1.5kg 起。 IdeaPad Vibe 搭载高通骁龙 X ",
-     "source": "IT之家",
-     "zh": "联想小新 14 元气版预热：灰橙黄绿青蓝紫 7 色可选"
-    },
-    {
-     "title": "华为 Pura X Max 阔折叠手机全球版发布会定档 12 月 10 日",
-     "link": "https://www.ithome.com/1/035/121.htm",
-     "pubDate": "Tue, 01 Dec 2026 08:48:19 GMT",
-     "summary": "IT之家 12 月 1 日消息，华为官方昨天在 X 平台公布，公司将于 12 月 10 日在土耳其伊斯坦布尔举办发布会，主题为「Widen the Wow」。从这些暗示我们可以预计， Pura X Max 阔折叠手机的全球版将在此次活动发布 。 IT之家了解到，华为 Pura X Max 阔折叠手机发布于今年 4 月，全系搭载麒麟 9030 Pro 旗舰处理器，定价 10999 元起。 华为 Pura X Max 横向阔折叠手机内外屏均采用了≈√2:1 的类纸比例设计，外屏尺寸为 5.4 英寸，内屏尺寸 7.7 英寸。该机后置 5000 万像素超光变主摄、5000 万像素超大光圈潜望式长焦、第",
-     "source": "IT之家",
-     "zh": "华为 Pura X Max 阔折叠手机全球版发布会定档 12 月 10 日"
-    },
-    {
-     "title": "个人智能体，究竟是一门好生意吗？",
-     "link": "https://www.huxiu.com/article/4909149.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 16:30:00 +0800",
-     "summary": "当整个硅谷都在押注&ldquo;智能体即应用&rdquo;（The Agent Is the App），我们想讨论的是：这个故事如何真正成立？下一代价值百亿美元的智能体公司，究竟会诞生在哪里？",
-     "source": "虎嗅",
-     "zh": "个人智能体，究竟是一门好生意吗？"
+     "title": "Bob's Company",
+     "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
+     "pubDate": "Tue, 01 Dec 2026 08:46:34 +0000",
+     "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 10 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Bob's Company"
     },
     {
      "title": "GPSR 上线后德国站广告 CPA 涨了四成，是合规标签拖累了转化吗？",
@@ -1853,17 +1861,9 @@ window.INDUSTRY_DATA = {
      "title": "C++ Needs to Catch Up, and Fast",
      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
      "pubDate": "Tue, 01 Dec 2026 08:18:00 +0000",
-     "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 24 # Comments: 10",
+     "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 34 # Comments: 15",
      "source": "Hacker News",
      "zh": "C++ Needs to Catch Up, and Fast"
-    },
-    {
-     "title": "《后会友期》带动电竞联赛PEL大破圈",
-     "link": "https://www.huxiu.com/article/4909910.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 16:17:08 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：李浩霆 11月26日至12月13日，2026和平精英全球总决赛激战正酣，成都AG、北京WBG、杭州LGD三支中国战队出征，向16个总决赛席位发起冲击。 作为《和平精英》官方最高级别的职业赛事，和平精英职业联赛（简称PEL）是国内战术竞技品类电竞的核心头部联赛，由腾讯游戏主办，全年分设多个赛季阶段，年度积分靠前的战队将代表赛区征战和平精英全球总决赛。 颇具戏剧性的是，当下为联赛带来最大破圈流量的两位选手青稚与白小纯，却不在此次出征名单之列。 两人的出圈源自芒果TV推出的友情纪实综艺《后会友期》。作为国内首档旧友重逢类节目，该节目邀请多组曾有隔阂的旧友共同旅",
-     "source": "虎嗅",
-     "zh": "《后会友期》带动电竞联赛PEL大破圈"
     },
     {
      "title": "养老院在退场，大厂在进场",
@@ -1872,14 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "“9073”养老模式背后的商机与挑战",
      "source": "钛媒体",
      "zh": "养老院在退场，大厂在进场"
-    },
-    {
-     "title": "AI时代，宁德时代会被平替吗?",
-     "link": "https://www.huxiu.com/article/4909907.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 16:12:28 +0800",
-     "summary": "本文来自微信公众号： 亿邦动力 ，作者：杨谭 AI for Science后，宁王如何应对AI对电池技术的冲击？ 截至2026年11月，宁德时代A股和港股股价较今年5月的高点同时回撤了超过五成，市值蒸发均超万亿。一家上半年净利润同比增长超过40%、国内动力电池市占率回升至46.7%的公司，为何在资本市场上遭遇如此剧烈的重新定价？ 答案藏在两个字里：平替。 过去，“去宁德化”还只是一个被反复讨论却始终雷声大雨点小的事情，比如二线电池厂在低端走量车型上分走一些订单，而宁德时代在高端车型和三元路线上的统治力依然纹丝不动。但2026年彻底发生了变化，理想的主力车型全系切换电芯供应商，小米的新车型连入场",
-     "source": "虎嗅",
-     "zh": "AI时代，宁德时代会被平替吗?"
     },
     {
      "title": "白酒生意，“卷”向女性",
@@ -1952,30 +1944,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国站品牌备案刚通过，紧接着触发二审，提交营业执照和法人身份证后一直显示审核中。我们做家居收纳，团队5人，刚起量阶段，月广告预算约8000美元，收款走的是第三方支付机构的美国账户。现在后台放款从原来的7天变成14天以上，部分订单回款周期已经拖到21天，现金流很紧。已经重新提交过一次地址证明，也联系过支付机构确认账户正常，但卡在审核状态没有明确回复。想直接问：品牌备案后触发二审，放款周期被拉长到多少天属于正常范围，超过多久就该换收款方案？",
      "source": "白鲸出海",
      "zh": "美国站品牌备案过了，二审卡在收款账户，回款周期被拖到多久算正常？"
-    },
-    {
-     "title": "不让转轮盘抽奖，老外这次一定提现不了了",
-     "link": "https://www.tmtpost.com/8223258.html",
-     "pubDate": "Tue, 01 Dec 2026 15:05:49 +0800",
-     "summary": "禁止家人们帮砍一刀，欧盟坏事做尽",
-     "source": "钛媒体",
-     "zh": "不让转轮盘抽奖，老外这次一定提现不了了"
-    },
-    {
-     "title": "AI留给密码学的时间不多了",
-     "link": "https://www.tmtpost.com/8223349.html",
-     "pubDate": "Tue, 01 Dec 2026 15:05:47 +0800",
-     "summary": "密码学家防了量子计算机这么多年，AI先赶上来了",
-     "source": "钛媒体",
-     "zh": "AI留给密码学的时间不多了"
-    },
-    {
-     "title": "韩国直播带货平台怎么选？Naver Shopping Live 和 Coupang Live 的投放成本差这么多正常吗？",
-     "link": "https://www.baijing.cn/question/639095",
-     "pubDate": "Tue, 01 Dec 2026 07:03:30 +0000",
-     "summary": "我们做韩妆护肤，团队8个人，今年3月刚开始在韩国起量，月投放预算大概1500万韩元。先在Coupang Live上试了两场，单场观看1.2万，但CPA算下来接近3.8万韩元，转化率只有0.9%；同期在Naver Shopping Live投了一场，CPA压到2.1万韩元，但观看量只有Coupang的一半。现在卡在预算分配上：Coupang流量大但成本高，Naver便宜但起量慢，Kakao Shopping Live还没敢碰。想请教从投放成本角度判断，这两个平台在起量阶段应该怎么分配预算，还是说先把单平台跑通再扩？",
-     "source": "白鲸出海",
-     "zh": "韩国直播带货平台怎么选？Naver Shopping Live 和 Coupang Live 的投放成本差这么多正常吗？"
     }
    ]
   },
@@ -1985,6 +1953,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google confirms the upcoming OnePlus Pad Go 2r and Pad Go 2r Lite Edition",
+     "link": "https://www.gsmarena.com/google_confirms_the_upcoming_oneplus_pad_go_2r_and_pad_go_2r_lite_edition-news-75707.php",
+     "pubDate": "Tue, 01 Dec 2026 10:11:02 +0100",
+     "summary": "The OnePlus Pad Go 2 launched in December of last year, and just a couple of days ago we heard that the OnePlus Pad Go 2r is apparently launching in India on December 9. Today a tipster on X has spotted it in the Google Play supported devices list, and interestingly there's a second model in there t",
+     "source": "GSMArena",
+     "zh": "Google confirms the upcoming OnePlus Pad Go 2r and Pad Go 2r Lite Edition"
+    },
     {
      "title": "Anthropic has delayed its next Claude model by at least six weeks",
      "link": "https://www.androidauthority.com/anthropic-claude-model-delay-six-weeks-3741590/",
@@ -2122,14 +2098,6 @@ window.INDUSTRY_DATA = {
      "zh": "If you use Google Authenticator on iPhone or iPad, skip the latest update [U: Fixed]"
     },
     {
-     "title": "Apple signs deals with news publishers to improve Siri AI answers",
-     "link": "https://www.gsmarena.com/apple_signs_deals_with_news_publishers_to_improve_siri_ai_answers-news-75705.php",
-     "pubDate": "Tue, 01 Dec 2026 03:02:02 +0100",
-     "summary": "Apple unveiled Siri AI back in June, and one of its main tricks is going out to the web to answer questions using what the company calls \"broad world knowledge\". Today Apple has announced commercial partnerships with a range of news publishers, which will feed both past and real-time reporting into ",
-     "source": "GSMArena",
-     "zh": "Apple signs deals with news publishers to improve Siri AI answers"
-    },
-    {
      "title": "What’s new in Android’s November 2026 Google System Updates [U]",
      "link": "https://9to5google.com/2026/11/30/november-2026-google-system-updates/",
      "pubDate": "Tue, 01 Dec 2026 01:55:00 +0000",
@@ -2234,20 +2202,116 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Schwab 1-5 Year Corporate Bond ETF declares monthly distribution of $0.0917",
-     "link": "https://seekingalpha.com/news/4677755-schwab-1-5-year-corporate-bond-etf-declares-monthly-distribution-of-00917?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 04:05:40 -0500",
+     "title": "Schwab Short-Term U.S. Treasury ETF declares monthly distribution of $0.0765",
+     "link": "https://seekingalpha.com/news/4677762-schwab-short-term-us-treasury-etf-declares-monthly-distribution-of-00765?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 04:25:31 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Schwab 1-5 Year Corporate Bond ETF declares monthly distribution of $0.0917"
+     "zh": "Schwab Short-Term U.S. Treasury ETF declares monthly distribution of $0.0765"
     },
     {
-     "title": "Stock futures rise as Wall Street looks to open December on a strong footing",
-     "link": "https://seekingalpha.com/news/4677752-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 04:04:08 -0500",
+     "title": "华明装备：截至11月30日最新股东户数5.52万户，较上期减少2.29%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013944109748.html",
+     "pubDate": "Tue, 01 Dec 2026 17:20:14 +0800",
+     "summary": "华明装备 最新披露数据显示，截至11月30日公司股东户数为5.52万户，较上期(2026年11月20日) 减少1293户，降幅为2.29% 。户均持有流通股数量 由上期的1.59万股上升至1.62万股， 户均持股金额 由上期的28.49万元增加至31.75万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作",
+     "source": "东方财富股票",
+     "zh": "华明装备：截至11月30日最新股东户数5.52万户，较上期减少2.29%"
+    },
+    {
+     "title": "晋控电力：截至11月20日最新股东户数18.73万户，较上期减少1.54%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013944109116.html",
+     "pubDate": "Tue, 01 Dec 2026 17:19:27 +0800",
+     "summary": "晋控电力 最新披露数据显示，截至11月20日公司股东户数为18.73万户，较上期(2026年11月10日) 减少2938户，降幅为1.54% 。户均持有流通股数量 由上期的1.53万股上升至1.56万股， 户均持股金额 由上期的4.59万元减少至4.28万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "晋控电力：截至11月20日最新股东户数18.73万户，较上期减少1.54%"
+    },
+    {
+     "title": "宏桥控股：截至11月30日最新股东户数6.28万户，较上期减少0.57%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013944109073.html",
+     "pubDate": "Tue, 01 Dec 2026 17:19:27 +0800",
+     "summary": "宏桥控股 最新披露数据显示，截至11月30日公司股东户数为6.28万户，较上期(2026年11月20日) 减少359户，降幅为0.57% 。户均持有流通股数量 由上期的1.80万股上升至1.81万股， 户均持股金额 由上期的22.76万元增加至24.45万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "宏桥控股：截至11月30日最新股东户数6.28万户，较上期减少0.57%"
+    },
+    {
+     "title": "【调研快报】博迁新材接待投资者调研",
+     "link": "http://stock.eastmoney.com/news/11064,202612013944108976.html",
+     "pubDate": "Tue, 01 Dec 2026 17:19:27 +0800",
+     "summary": "博迁新材 12月1日公告称， 12月1日 接待投资者 调研。 接待人员包括董事、总经理 裘欧特,独立董事 冷军,董事、董事会秘书 蒋颖,财务总监 李景厅。 公司就以下问题进行了回复： 问题 1、请问,公司 PVD 法制粉的产能扩张一直比较克制,基本按订单来排。想请教一下,目前几个基地的产能利用率和扩产节奏是怎么安排的,明年有没有新增产线的计划。另外想了解,新增产线投资者关系 的投资强度和达产周期大概是什么水平,会不会摊薄短期毛利。 公司回复:尊敬的投资者,您好!公司将根据 ML... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发",
+     "source": "东方财富股票",
+     "zh": "【调研快报】博迁新材接待投资者调研"
+    },
+    {
+     "title": "富临运业：截至11月20日最新股东户数1.55万户，较上期减少2.22%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013944108828.html",
+     "pubDate": "Tue, 01 Dec 2026 17:19:18 +0800",
+     "summary": "富临运业 最新披露数据显示，截至11月20日公司股东户数为1.55万户，较上期(2026年11月10日) 减少352户，降幅为2.22% 。户均持有流通股数量 由上期的1.98万股上升至2.02万股， 户均持股金额 由上期的22.54万元减少至18.57万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "富临运业：截至11月20日最新股东户数1.55万户，较上期减少2.22%"
+    },
+    {
+     "title": "奥尼电子：截至11月20日最新股东户数1.46万户，较上期增加5.63%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013944108767.html",
+     "pubDate": "Tue, 01 Dec 2026 17:19:18 +0800",
+     "summary": "奥尼电子 最新披露数据显示，截至11月20日公司股东户数为1.46万户，较上期(2026年11月10日) 增加779户，增幅为5.63% 。户均持有流通股数量 由上期的1.15万股下降至1.08万股， 户均持股金额 由上期的59.46万元减少至38.31万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "奥尼电子：截至11月20日最新股东户数1.46万户，较上期增加5.63%"
+    },
+    {
+     "title": "MasTec prices $1.5B debt offering",
+     "link": "https://seekingalpha.com/news/4677759-mastec-prices-15b-debt-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 04:18:19 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Stock futures rise as Wall Street looks to open December on a strong footing"
+     "zh": "MasTec prices $1.5B debt offering"
+    },
+    {
+     "title": "奥迪Q9来了，传统豪华品牌加入“9系”车型大混战",
+     "link": "http://www.eeo.com.cn/2026/1201/1109363.shtml",
+     "pubDate": "Tue, 01 Dec 2026 17:16:18 +0800",
+     "summary": "奥迪Q9正是在这一背景下出现的，它补齐了奥迪产品序列中对位宝马X7和奔驰GLS的空白。一汽奥迪销售有限责任公司总经理魏思朗（Daniel Weissland）在车展上表示，奥迪Q9是奥迪品牌的全新旗舰之作，将进一步提升四环品牌的豪华定位。",
+     "source": "经济观察网",
+     "zh": "奥迪Q9来了，传统豪华品牌加入“9系”车型大混战"
+    },
+    {
+     "title": "上汽大通练朝春：无人物流车已具备盈利能力，海外拿到数万台订单",
+     "link": "http://www.eeo.com.cn/2026/1201/1109361.shtml",
+     "pubDate": "Tue, 01 Dec 2026 17:15:59 +0800",
+     "summary": "在无人物流车赛道，车企入局的价值被上汽大通副总经理练朝春总结为“更可靠、更稳定的产品”和“更高的运营效率”。他告诉经济观察报等媒体，大拿RoboVAN项目从去年启动，今年5月开始小批量交付，“开发速度在国内是领先的”。",
+     "source": "经济观察网",
+     "zh": "上汽大通练朝春：无人物流车已具备盈利能力，海外拿到数万台订单"
+    },
+    {
+     "title": "Schwab U.S. Aggregate Bond ETF declares monthly distribution of $0.0799",
+     "link": "https://seekingalpha.com/news/4677758-schwab-us-aggregate-bond-etf-declares-monthly-distribution-of-00799?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 04:15:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Schwab U.S. Aggregate Bond ETF declares monthly distribution of $0.0799"
+    },
+    {
+     "title": "Lagarde to take WEF helm as board prepares rule change: report",
+     "link": "https://seekingalpha.com/news/4677753-lagarde-to-take-wef-helm-as-board-prepares-rule-change-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 04:12:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lagarde to take WEF helm as board prepares rule change: report"
+    },
+    {
+     "title": "Insiders go bargain hunting at fastest clip since May 2025",
+     "link": "https://seekingalpha.com/news/4677754-insiders-go-bargain-hunting-at-fastest-clip-since-may-2025?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 04:07:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Insiders go bargain hunting at fastest clip since May 2025"
+    },
+    {
+     "title": "Schwab U.S. TIPS ETF declares monthly distribution of $0.1290",
+     "link": "https://seekingalpha.com/news/4677757-schwab-us-tips-etf-declares-monthly-distribution-of-01290?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 04:07:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Schwab U.S. TIPS ETF declares monthly distribution of $0.1290"
     },
     {
      "title": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略",
@@ -2282,44 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "Treasury yields inch higher as investors await jobs data"
     },
     {
-     "title": "European stocks extend recovery; Eurozone inflation print in focus",
-     "link": "https://seekingalpha.com/news/4677667-european-stocks-extend-recovery-eurozone-inflation-print-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 03:54:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "European stocks extend recovery; Eurozone inflation print in focus"
-    },
-    {
-     "title": "Iraq rejects report of potential OPEC exit, denies clash with Saudi Arabia",
-     "link": "https://seekingalpha.com/news/4677681-iraq-rejects-report-of-potential-opec-exit-denies-clash-with-saudi-arabia?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 03:53:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Iraq rejects report of potential OPEC exit, denies clash with Saudi Arabia"
-    },
-    {
      "title": "尾盘多只宽基ETF显著放量 中韩半导体ETF华泰柏瑞成交额超410亿元",
      "link": "http://finance.eastmoney.com/news/1345,202612013944078367.html",
      "pubDate": "Tue, 01 Dec 2026 16:50:24 +0800",
      "summary": "12月1日尾盘，多只宽基ETF显著放量，包括中证1000ETF南方、沪深300ETF华泰柏瑞、科创50ETF易方达。 截至收盘，全市场共有4只股票型ETF成交金额超百亿元。 中韩 半导体 ETF华泰柏瑞连续3天出现天量成交，今日成交额高达410.16亿元。 科创 半导体 ETF华夏单日成交额达131.59亿元，当日跌4.19%；创业板ETF易方达成交额为129.39亿元，当日跌2.78%；科创50ETF华夏成交额为119.01亿元，当日跌3.2%。 此外，中证1000ETF南方、沪深300ETF华泰柏瑞等成交额超70亿元。 （文章来源：中国基金报）",
      "source": "东方财富资讯",
      "zh": "尾盘多只宽基ETF显著放量 中韩半导体ETF华泰柏瑞成交额超410亿元"
-    },
-    {
-     "title": "General Electric secures $25.6M army contract for T700 engine support",
-     "link": "https://seekingalpha.com/news/4677601-general-electric-secures-256m-army-contract-for-t700-engine-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 03:45:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "General Electric secures $25.6M army contract for T700 engine support"
-    },
-    {
-     "title": "Neuberger Energy Infrastructure and Income Fund declares $0.07008 dividend",
-     "link": "https://seekingalpha.com/news/4677711-neuberger-berman-energy-infrastructure-and-income-fund-declares-0_07-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 03:37:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Neuberger Energy Infrastructure and Income Fund declares $0.07008 dividend"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2408,70 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "暴涨两天之后，今天市场出现了回调，一起看看怎么回事。 12月1日，市场全天低开调整，三大指数集体下挫。截至收盘，沪指跌0.58%，深成指跌1.37%，创业板指跌2.88%，科创50指数跌超3%。 市场共1533只个股上涨，72只个股涨停，3904只个股下跌。 虽然市场整体下跌，但尾盘依旧有大资金进场托市，多只宽基ETF显著放量。 稀土永磁 板块午后爆发， 北方稀土 、 中国稀土 、 盛和资源 、 中稀有色 等多股涨停。 MLCC 概念股表现活跃， 双星新材 涨停， 昀冢科技 涨超10%。 房地产 板块盘中拉升， 万科A 涨停。 下跌方面，AI漫剧概念股下挫。 高位人气股盘中大面积下挫， 九阳股",
      "source": "东方财富资讯",
      "zh": "A股突变！为何今天出现调整？原因找到了"
-    },
-    {
-     "title": "对比“药王”的海外试验获新进展，康方生物涨超30%",
-     "link": "http://www.eeo.com.cn/2026/1201/1109257.shtml",
-     "pubDate": "Tue, 01 Dec 2026 16:03:01 +0800",
-     "summary": "康方生物本次大涨，受益于11月30日公布的依沃西海外试验阳性结果，这项名为HARMONi-3的试验也是一项与“K药”联合化疗头对头对比的试验。",
-     "source": "经济观察网",
-     "zh": "对比“药王”的海外试验获新进展，康方生物涨超30%"
-    },
-    {
-     "title": "AI加速网络攻击，FBI启动全美防御行动",
-     "link": "https://wallstreetcn.com/articles/3787073",
-     "pubDate": "Tue, 01 Dec 2026 15:55:22 +0800",
-     "summary": "AI正在改变网络攻击的速度和规模，传统网络安全防御体系面临新的压力。 据报道， 美国联邦调查局（FBI）近日启动名为“Countershift”的全国性网络防御专项行动，联合多家联邦机构，帮助企业、地方政府及公用事业机构应对AI驱动的网络攻击，将防御关口从事后调查进一步前移至事前预防。 FBI局长Kash Patel表示，“Countershift”是一项为期90天的网络防御与韧性建设行动，旨在帮助各类机构识别不断演变的网络威胁，并采取切实可行的防护措施。行动覆盖FBI全部55个地区办公室，自启动之日起持续至明年3月1日。 AI工具正在降低网络攻击的技术门槛，同时显著提升攻击效率。 攻击者能够",
-     "source": "华尔街见闻",
-     "zh": "AI加速网络攻击，FBI启动全美防御行动"
-    },
-    {
-     "title": "苹果调整iPhone Duo内屏开裂售后政策",
-     "link": "http://www.eeo.com.cn/2026/1201/1109244.shtml",
-     "pubDate": "Tue, 01 Dec 2026 15:52:15 +0800",
-     "summary": "据蓝鲸新闻报道，近日，有消息称，针对iPhone Duo出现内屏开裂问题，现阶段苹果会优先维修设备，不再直接更换整机。12月1日，记者致电苹果官方客服，工作人员表示，iPhone Duo若出现内屏破裂等问题，需要店里工程师诊断后给出维修方案，可以维修就维修，不可以维修才会进行整机更换。购机1年内有保修服务，因为质量问题可以保修。iPhone Duo作为苹果上市的第一款折叠屏手机，发售不久小范围出现内屏开裂、黑屏等问题。苹果最初...",
-     "source": "经济观察网",
-     "zh": "苹果调整iPhone Duo内屏开裂售后政策"
-    },
-    {
-     "title": "How AI became the biggest threat to global finance",
-     "link": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
-     "pubDate": "Tue, 01 Dec 2026 07:26:53 GMT",
-     "summary": "The technology could cause bank runs, market meltdowns and major security breaches. Do regulators need to do more?",
-     "source": "Financial Times",
-     "zh": "How AI became the biggest threat to global finance"
-    },
-    {
-     "title": "The mysterious downfall of Shanghai’s party boss",
-     "link": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1",
-     "pubDate": "Tue, 01 Dec 2026 07:08:47 GMT",
-     "summary": "Chen Jining was a model technocrat on track for the highest echelons of China’s leadership",
-     "source": "Financial Times",
-     "zh": "The mysterious downfall of Shanghai’s party boss"
-    },
-    {
-     "title": "赚到利润不等于创造价值：谁是2025年度A股股东价值创造强者",
-     "link": "http://www.eeo.com.cn/2026/1201/1109153.shtml",
-     "pubDate": "Tue, 01 Dec 2026 14:54:58 +0800",
-     "summary": "在2025年度榜单中，研究团队还将筹资活动现金流量中列报的应收账款保理、应收票据贴现（含自开自贴票据收款）、支付票据款（归还到期票据融资款）和开具银行承兑汇票及信用证等所需保证金相关的现金流量调入经营活动现金流量之中，以反映企业真实的经营活动净现流量创造情况，并据此对2016—2024年度的榜单进行了修订（本榜单报告附录A中的历年榜单为修订后的榜单）。",
-     "source": "经济观察网",
-     "zh": "赚到利润不等于创造价值：谁是2025年度A股股东价值创造强者"
-    },
-    {
-     "title": "LVMH集团换帅：贝特朗出任路易威登CEO，贝卡里留任董事长",
-     "link": "http://www.eeo.com.cn/2026/1201/1109147.shtml",
-     "pubDate": "Tue, 01 Dec 2026 14:52:47 +0800",
-     "summary": "本文来源：时代财经 当地时间11月30日，LVMH集团宣布，任命达米安・贝特朗（Damien Bertrand）为路易威登首席执行官，自2027年1月1日起生效。贝特朗2025年6月起任路易威登副CEO，与皮耶尔・贝卡里（Pietro Beccari）共事18个月；其此前曾任Loro Piana董事长兼CEO、迪奥高级时装业务负责人，毕业于巴黎高等商学院，现为LVMH执行委员会成员。 皮耶尔・贝卡里卸任路易威登CEO，将继续留任路易威登董事长，并专注于其...",
-     "source": "经济观察网",
-     "zh": "LVMH集团换帅：贝特朗出任路易威登CEO，贝卡里留任董事长"
-    },
-    {
-     "title": "2027年度“北京普惠健康保”参保2026年12月底截止",
-     "link": "http://www.eeo.com.cn/2026/1201/1109145.shtml",
-     "pubDate": "Tue, 01 Dec 2026 14:52:25 +0800",
-     "summary": "本报讯 （记者 苏向杲） 12月1日，记者从“北京普惠健康保”项目组获悉，2027年度“北京普惠健康保”参保截止时间为2026年12月31日。“北京普惠健康保”对基本医保之外高额医疗费用的补充保障作用持续显现。项目组提醒，2027年度产品为参保人新增免费癌症早筛服务，参保人可在保障生效后及时领取。 项目组表示，2027年度“北京普惠健康保”新增三项健康服务，癌症早筛是其中之一，覆盖肺癌、结直肠癌、胃癌、乳腺癌...",
-     "source": "经济观察网",
-     "zh": "2027年度“北京普惠健康保”参保2026年12月底截止"
     }
    ]
   },

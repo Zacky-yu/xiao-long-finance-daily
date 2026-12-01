@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 06:52:02",
+ "generated_at": "2026/12/2 07:07:05",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Embedded Embraces AI Agents For Development",
+     "link": "https://www.eetimes.com/embedded-embraces-ai-agents-for-development/",
+     "pubDate": "Tue, 01 Dec 2026 23:00:00 +0000",
+     "summary": "AI agents are reshaping embedded design, from part selection to code migration, while engineers stay in control. The post Embedded Embraces AI Agents For Development appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Embedded Embraces AI Agents For Development"
+    },
+    {
      "title": "Aehr receives First FOX-XP production wafer-level burn-in order from OpenLight Photonics",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/aehr-openlight-011226.shtml",
      "pubDate": "Tue, 1 Dec 2026 20:56:06 GMT",
@@ -424,14 +432,6 @@ window.INDUSTRY_DATA = {
      "summary": "There are over 1.6 billion motor vehicles on the road worldwide, including around 1.3 billion passenger cars. On average, five people share one vehicle, and this figure is rising. Mobility […] The post Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern aut",
      "source": "Electronics Weekly",
      "zh": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology"
-    },
-    {
-     "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
-     "link": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
-     "pubDate": "Tue, 01 Dec 2026 09:26:18 +0000",
-     "summary": "QuantaMap and OrangeQS are tackling complementary problems: measuring qubit performance and finding the physical defects that might explain it. The post Before Quantum Computers Scale, Someone Has to Test the Chips appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Before Quantum Computers Scale, Someone Has to Test the Chips"
     },
     {
      "title": "Chip Industry Technical Paper Roundup: Dec. 1",
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "EV And Energy Storage Battery Prices Shot Up For The First Time In Years. Here’s Why That’s Good News",
+     "link": "https://insideevs.com/news/817428/ev-battery-prices-increase-bnef-report/",
+     "pubDate": "Tue, 01 Dec 2026 23:02:18 +0000",
+     "summary": "The cost of batteries has been falling for more than a decade. Now analysts say the market is looking healthier.",
+     "source": "InsideEVs",
+     "zh": "EV And Energy Storage Battery Prices Shot Up For The First Time In Years. Here’s Why That’s Good News"
+    },
+    {
      "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
      "link": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
      "pubDate": "Tue, 01 Dec 2026 22:21:17 +0000",
@@ -794,14 +802,6 @@ window.INDUSTRY_DATA = {
      "zh": "Tesla Superchargers Set A Thanksgiving Record, Yet Drivers Waited Less Than Ever"
     },
     {
-     "title": "Forget Tesla’s Megacharger. This Mining Company Is Using 6-MW Chargers",
-     "link": "https://insideevs.com/news/816998/mining-dump-truck-6-mw-charger-fortescue-australia/",
-     "pubDate": "Tue, 01 Dec 2026 06:07:54 +0000",
-     "summary": "Fortescue’s mine chargers use two MCS connectors at once to deliver a truly impressive amount of power to its huge electric rigs.",
-     "source": "InsideEVs",
-     "zh": "Forget Tesla’s Megacharger. This Mining Company Is Using 6-MW Chargers"
-    },
-    {
      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
      "pubDate": "Sun, 29 Nov 2026 17:35:00 +0000",
@@ -833,6 +833,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Ford to End German Carmaking: “The Most Expensive Place to Build a Car”",
+     "link": "https://oilprice.com/Energy/Energy-General/Ford-to-End-German-Carmaking-The-Most-Expensive-Place-to-Build-a-Car.html",
+     "pubDate": "Tue, 01 Dec 2026 17:00:00 -0600",
+     "summary": "Ford Motor Company (NYSE: F) is ending nearly a century of car manufacturing in Germany, dealing another blow to Europe's largest economy as its automotive industry struggles with soaring production costs, intensifying Chinese competition, and a costly transition to electric vehicles. The U.S. autom",
+     "source": "OilPrice",
+     "zh": "Ford to End German Carmaking: “The Most Expensive Place to Build a Car”"
+    },
     {
      "title": "Big Tech's Fusion Bet Gets a Reality Check From a Swiss Plasma Model",
      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Big-Techs-Fusion-Bet-Gets-a-Reality-Check-From-a-Swiss-Plasma-Model.html",
@@ -872,14 +880,6 @@ window.INDUSTRY_DATA = {
      "summary": "One of Russia's biggest oil customers in Turkey has stopped buying Russian crude, and Turkey didn't have to ban a single barrel to make it happen. The European Union's restrictions on fuels made from Russian oil appear to have provided enough incentive. SOCAR's STAR refinery, which the company descr",
      "source": "OilPrice",
      "zh": "Russia Loses Major Turkish Oil Buyer"
-    },
-    {
-     "title": "Armenia’s Constitutional Battle Threatens Landmark Peace Deal With Azerbaijan",
-     "link": "https://oilprice.com/Geopolitics/Asia/Armenias-Constitutional-Battle-Threatens-Landmark-Peace-Deal-With-Azerbaijan.html",
-     "pubDate": "Tue, 01 Dec 2026 13:00:00 -0600",
-     "summary": "A bitter ratification battle is brewing in Armenia over Prime Minister Nikol Pashinyan’s efforts to adopt a new constitution and finalize a peace deal with Azerbaijan. Pashinyan published a draft of a new constitution on November 23. Since then, the document has faced a barrage of criticism from opp",
-     "source": "OilPrice",
-     "zh": "Armenia’s Constitutional Battle Threatens Landmark Peace Deal With Azerbaijan"
     },
     {
      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
@@ -1730,6 +1730,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+     "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+     "pubDate": "Tue, 01 Dec 2026 23:00:00 +0000",
+     "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+     "source": "TechCrunch",
+     "zh": "Tariffs and taxes push battery prices up, but maybe not for long"
+    },
+    {
+     "title": "The Best Samsung Phones of 2026: Ultra, Fold, Budget",
+     "link": "https://www.wired.com/gallery/best-samsung-phones/",
+     "pubDate": "Tue, 01 Dec 2026 23:00:00 +0000",
+     "summary": "From flagship and budget to flipping and folding, Samsung’s Galaxy range spans the breadth of the smartphone cosmos. WIRED’s here to help you choose.",
+     "source": "WIRED",
+     "zh": "The Best Samsung Phones of 2026: Ultra, Fold, Budget"
+    },
+    {
+     "title": "US plan to fix root cause of air traffic ground stop misses need for oversight",
+     "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+     "pubDate": "Tue, 01 Dec 2026 22:51:08 +0000",
+     "summary": "The FAA head flagged a tech issue without committing to a better process.",
+     "source": "Ars Technica",
+     "zh": "US plan to fix root cause of air traffic ground stop misses need for oversight"
+    },
+    {
      "title": "Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console (Sarah Perez/TechCrunch)",
      "link": "https://www.techmeme.com/261201/p53#a261201p53",
      "pubDate": "Tue, 01 Dec 2026 17:35:01 -0500",
@@ -1744,14 +1768,6 @@ window.INDUSTRY_DATA = {
      "summary": "Let us help you choose the right Pixel phone. Plus, check out our Pixel accessory recommendations and smart software tricks to try.",
      "source": "WIRED",
      "zh": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories"
-    },
-    {
-     "title": "How to Dehumanize AI Chatbots",
-     "link": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
-     "pubDate": "Tue, 01 Dec 2026 22:23:17 +0000",
-     "summary": "Article URL: https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots Comments URL: https://news.ycombinator.com/item?id=50721908 Points: 4 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "How to Dehumanize AI Chatbots"
     },
     {
      "title": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)",
@@ -1818,30 +1834,6 @@ window.INDUSTRY_DATA = {
      "zh": "German company sets its sights on super heavy rocket after historic launch"
     },
     {
-     "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-     "link": "https://caveman.so/news/introducing-caveling-2-mini",
-     "pubDate": "Tue, 01 Dec 2026 21:20:01 +0000",
-     "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 14 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)"
-    },
-    {
-     "title": "Jovial J73 Compiler",
-     "link": "https://github.com/Zaneham/jovial-compiler",
-     "pubDate": "Tue, 01 Dec 2026 21:15:48 +0000",
-     "summary": "Article URL: https://github.com/Zaneham/jovial-compiler Comments URL: https://news.ycombinator.com/item?id=50721114 Points: 11 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Jovial J73 Compiler"
-    },
-    {
-     "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
-     "link": "https://www.sltrib.com/annual-report-2026/",
-     "pubDate": "Tue, 01 Dec 2026 21:14:21 +0000",
-     "summary": "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 20 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "We detail the cost of a story, and how it's gone since we removed the paywall"
-    },
-    {
      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
      "pubDate": "Tue, 01 Dec 2026 21:10:04 +0000",
@@ -1866,28 +1858,12 @@ window.INDUSTRY_DATA = {
      "zh": "Making cement in seconds just needs a really big microwave"
     },
     {
-     "title": "Unnatural Maths",
-     "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-     "pubDate": "Tue, 01 Dec 2026 21:00:51 +0000",
-     "summary": "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 25 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Unnatural Maths"
-    },
-    {
      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
      "pubDate": "Tue, 01 Dec 2026 20:42:45 +0000",
      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
      "source": "WIRED",
      "zh": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race"
-    },
-    {
-     "title": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers",
-     "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-     "pubDate": "Tue, 01 Dec 2026 20:39:45 +0000",
-     "summary": "Article URL: https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 36 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers"
     },
     {
      "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
@@ -1922,22 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "New Android drop makes it easier to multitask, share photos, and keep up with email"
     },
     {
-     "title": "Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)",
-     "link": "https://www.wired.com/story/travel-tuesday-deals-2026/",
-     "pubDate": "Tue, 01 Dec 2026 18:45:02 +0000",
-     "summary": "The carry-ons, compression cubes, and travel adapters WIRED writers and editors use for their own trips are on sale.",
-     "source": "WIRED",
-     "zh": "Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)"
-    },
-    {
-     "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-     "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-     "pubDate": "Tue, 01 Dec 2026 18:40:54 +0000",
-     "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-     "source": "Ars Technica",
-     "zh": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang"
-    },
-    {
      "title": "于东来，终究成了车企老板们的“白月光”",
      "link": "https://www.huxiu.com/article/4910060.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 02:22:55 +0800",
@@ -1968,6 +1928,46 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：梁云风 11月26日上午，#蔡磊已进入渐冻症终末期#登上热搜第一。 中午，他在微博上回应了这件事。他说，终末期不是这两天突然恶化，“是从去年就已经发生的事实”；他说，家人因为他的病情经常情绪失控，“我很理解，也很抱歉让她们承受这些”；他说，希望大家不要过于关注他的身体—— “个人的身体乃至生死在人类研究和攻克绝症的历程中，只是一件小事。” 读到这句话，我沉默了很久。 一个全身只剩眼球能动、语言功能丧失一年多、靠眼控仪一分钟敲出六十个字的人，把“个人的生死”这四个字，归到了“小事”。 我想写这篇文章，不是为了再感动一次。热搜和感动都是暂时的，互联网的记忆",
      "source": "虎嗅",
      "zh": "假如我是蔡磊"
+    },
+    {
+     "title": "今年结束前最值得做的7件事",
+     "link": "https://www.huxiu.com/article/4910054.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 00:08:25 +0800",
+     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《今年结束前最值得做的 7 件事》 十二月到了。 每年到了这个时候，我观察，身边很多人会不约而同地陷入两种状态。 第一种，是“来不及了”。 年初写了一串计划，要读二十本书、要瘦十斤、开始做副业……大部分，都还停在开头。于是心里涌上一阵慌张，只剩三十天了，现在做什么都晚了吧？ 另一种状态，是明年再说。 既然今年已经这样了，那干脆明年再说。反正1月1号一到，一切都可以重启，到时候再好好开始。 这两种状态背后，其实藏着同一个念头，也就是把十二月，当成了“垃圾时间”。 如果你也有类似的感受，不必责怪自己，这几乎是每",
+     "source": "虎嗅",
+     "zh": "今年结束前最值得做的7件事"
+    },
+    {
+     "title": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱",
+     "link": "https://www.ithome.com/1/035/374.htm",
+     "pubDate": "Tue, 01 Dec 2026 15:39:35 GMT",
+     "summary": "IT之家 12 月 1 日消息，今日，长安启源 NEVO X 概念车在泰国车展迎来全球首秀。 该车定位 L4 级智能座舱概念产品，核心看点集中在“天枢未来座舱”的可折叠方向盘、可旋转零重力座椅和无 B 柱设计。 座舱布局方面，NEVO X 采用 4+2 灵活布局，通过座椅旋转和姿态变化，可在 4 座与 6 座模式间自由切换。长安启源表示，现有产品座舱布局相对固定，难以实现灵活调整，NEVO X 试图在这一层面做出突破。 在 L4 级自动驾驶场景下，NEVO X 配备可收缩方向盘和脚踏板，方向盘收起后座舱可转为休息或社交空间。IT之家注意到，其座舱内还集成数字显示天幕、环绕式氛围灯、光疗系统、环",
+     "source": "IT之家",
+     "zh": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱"
+    },
+    {
+     "title": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
+     "link": "https://www.ithome.com/1/035/373.htm",
+     "pubDate": "Tue, 01 Dec 2026 15:08:47 GMT",
+     "summary": "IT之家 12 月 1 日消息，据科技媒体 Linuxiac 今天报道，OpenSSL 4.1.1 现已发布，共计修复 16 项安全漏洞，其中 3 项为中危漏洞，另外 13 项为低危漏洞， 建议所有用户尽快更新 。 据介绍，其中一项比较严重的漏洞（IT之家注：CVE-2026-120665）影响了启用加密客户端问候（ECH）时的服务器名称验证机制，攻击者可能利用该漏洞冒充服务器。 另一项漏洞（CVE-2026-120667）涉及在对超大 ASN.1 对象重新编码时发生的堆缓冲区溢出，可能导致拒绝服务攻击。 第三项中危漏洞（CVE-2026-123780）与 TLS 和 DTLS 握手期间缺乏内",
+     "source": "IT之家",
+     "zh": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞"
+    },
+    {
+     "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
+     "link": "https://www.ithome.com/1/035/372.htm",
+     "pubDate": "Tue, 01 Dec 2026 14:56:23 GMT",
+     "summary": "IT之家 12 月 1 日消息，日本最大电力生产企业 JERA 上周末发布声明，称公司遭遇数据泄露，黑客成功入侵其内部系统并窃取数据。 JERA 表示，黑客在此次攻击中窃取了 400 多项数据，被盗数据包括商业合作伙伴信息以及部分尚未具体披露的电子邮箱地址， 不涉及财务信息 。 JERA 强调，此次事故并没有影响其发电设施及电力供应业务。 IT之家注：JERA 成立于 2015 年 4 月，是中部电力和东京电力共同设立的合资企业，由两家公司全资持有。该公司装机发电容量约为 67GW，发电量约占日本全国电力供应总量的三分之一。 今年以来，日本多家知名企业接连遭受网络攻击。受影响的企业包括日本麦当",
+     "source": "IT之家",
+     "zh": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取"
+    },
+    {
+     "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
+     "link": "https://www.ithome.com/1/035/371.htm",
+     "pubDate": "Tue, 01 Dec 2026 14:56:22 GMT",
+     "summary": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。 黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。 在这份长达 5 页的声明中，黄仁勋还回顾了自己的成长经历、英伟达的发展历程，并阐",
+     "source": "IT之家",
+     "zh": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片"
     }
    ]
   },
@@ -1977,6 +1977,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "That LineageOS 24 PC port is already getting a ton of fixes, and Linux app support is taking off",
+     "link": "https://www.androidauthority.com/lineageos-pc-port-updates-3741950/",
+     "pubDate": "Tue, 01 Dec 2026 23:01:17 +0000",
+     "summary": "Even Steam is working — kind of.",
+     "source": "Android Authority",
+     "zh": "That LineageOS 24 PC port is already getting a ton of fixes, and Linux app support is taking off"
+    },
     {
      "title": "Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3",
      "link": "https://9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications/",
@@ -2154,14 +2162,6 @@ window.INDUSTRY_DATA = {
      "zh": "I just found a hidden Meta Glasses sale that starts at $224"
     },
     {
-     "title": "Disney Plus and Hulu have officially merged into a single app",
-     "link": "https://www.androidauthority.com/disney-plus-and-hulu-officially-merge-3741894/",
-     "pubDate": "Tue, 01 Dec 2026 19:39:10 +0000",
-     "summary": "Hulu plus Live TV subscribers can now watch their channels directly in Disney Plus.",
-     "source": "Android Authority",
-     "zh": "Disney Plus and Hulu have officially merged into a single app"
-    },
-    {
      "title": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
      "link": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
      "pubDate": "Tue, 01 Dec 2026 19:37:44 +0000",
@@ -2226,28 +2226,100 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+     "pubDate": "Tue, 01 Dec 2026 23:01:49 GMT",
+     "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+     "source": "CNBC",
+     "zh": "Warren Buffett, the billionaire sage of investing, dies at age 96"
+    },
+    {
+     "title": "成本与供给双重推动 三元前驱体价格反弹",
+     "link": "http://finance.eastmoney.com/news/1355,202612013944580574.html",
+     "pubDate": "Wed, 02 Dec 2026 07:00:29 +0800",
+     "summary": "11月份以来， 三元前驱体价格迎来明显反弹 。百川盈孚数据显示，11月30日，其监测的三元前驱体价格为 8.1万元/吨 ，较上个交易日上涨5000元/吨，较10月末上涨 10.66% 。 “本轮三元前驱体价格反弹，主要受到 成本上升与供给收缩的双重推动 。”巨丰投顾高级投资顾问丁臻宇对《证券日报》记者表示，一方面，受刚果（金）暂停 钴 出口等因素影响， 钴 价明显上涨，直接抬升三元前驱体生产成本并向中下游传导；另一方面，三元前驱体前期价格持续下行导致企业盈利承压，部分企业主动降低开工负荷。 行业数据显示，10月份三元前驱体产量环比下降，11月份预计继续下滑，供给收缩进一步推动价格上涨。 三元前",
+     "source": "东方财富资讯",
+     "zh": "成本与供给双重推动 三元前驱体价格反弹"
+    },
+    {
+     "title": "Rocket Companies to join S&P 500",
+     "link": "https://seekingalpha.com/news/4678432-rocket-companies-to-join-s-and-p-500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 17:56:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Rocket Companies to join S&P 500"
+    },
+    {
+     "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
+     "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 22:55:00 GMT",
+     "summary": "‘No one knows what I want more than me, and what I want depends on so many variables.’",
+     "source": "MarketWatch",
+     "zh": "All I want for Christmas is cash. How can I ask for money without sounding greedy?"
+    },
+    {
+     "title": "OpenAI adds agentic insurance operation platform Strada to its Partner Network",
+     "link": "https://seekingalpha.com/news/4678430-openai-adds-agentic-insurance-operation-platform-strada-to-its-partner-network?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 17:54:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "OpenAI adds agentic insurance operation platform Strada to its Partner Network"
+    },
+    {
+     "title": "国际贵金属期货普遍收跌",
+     "link": "http://finance.eastmoney.com/news/11233,202612023944644049.html",
+     "pubDate": "Wed, 02 Dec 2026 06:50:28 +0800",
+     "summary": "国际 贵金属 期货 普遍收跌，COMEX 黄金 期货 跌0.92%，报3632.00美元/盎司；COMEX 白银 期货 跌0.09%，报43.38美元/盎司。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "国际贵金属期货普遍收跌"
+    },
+    {
+     "title": "美股收盘：三大指数集体收涨、道指日线六连涨，存储芯片、光通信股大涨",
+     "link": "http://finance.eastmoney.com/news/11228,202612023944643912.html",
+     "pubDate": "Wed, 02 Dec 2026 06:49:26 +0800",
+     "summary": "美股三大指数集体收涨，纳指涨1.31%，标普500指数涨0.81%，道指涨0.22%。其中， 道指日线六连涨 ，纳指、标普500指数三连涨。费城 半导体 指数涨超4%。 存储芯片 、光 通信 股大涨 ，Coherent涨超9%， 康宁 、AMD涨逾8%，超威电脑、Ciena涨超7%， 迈威尔科技 涨逾6%， 美光科技 、Lumentum、 英特尔 、 希捷科技 、 SK海力士 涨超5%，ARM、 西部数据 、 闪迪 涨超4%。 英伟达 涨2.78%，公司发布多项AI领域合作和研究进展。 Anthropic 涨超4%，连涨四天，再创收盘新高。 Bloom Energy涨超18% ，最近三个交易日",
+     "source": "东方财富股票",
+     "zh": "美股收盘：三大指数集体收涨、道指日线六连涨，存储芯片、光通信股大涨"
+    },
+    {
+     "title": "墨西哥总统辛鲍姆更新 PACIC 物价计划，覆盖 24 种商品",
+     "link": "http://finance.eastmoney.com/news/1351,202612023944644295.html",
+     "pubDate": "Wed, 02 Dec 2026 06:49:04 +0800",
+     "summary": "墨西哥总统辛鲍姆更新PACIC物价计划，覆盖24种商品。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "墨西哥总统辛鲍姆更新 PACIC 物价计划，覆盖 24 种商品"
+    },
+    {
+     "title": "美国众议院获得足够票数通过具有里程碑意义的能源基础设施许可法案，投票仍在继续",
+     "link": "http://finance.eastmoney.com/news/1351,202612023944642985.html",
+     "pubDate": "Wed, 02 Dec 2026 06:49:02 +0800",
+     "summary": "美国众议院获得足够票数通过具有里程碑意义的能源基础设施许可法案，投票仍在继续。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国众议院获得足够票数通过具有里程碑意义的能源基础设施许可法案，投票仍在继续"
+    },
+    {
+     "title": "核心区项目走出“独立行情”  广深楼市逐步转向缩量稳价",
+     "link": "http://stock.eastmoney.com/news/11219,202612023944603526.html",
+     "pubDate": "Wed, 02 Dec 2026 06:48:00 +0800",
+     "summary": "临近年末，广深楼市 核心城区、优质项目和实景现房项目 走出“独立行情”，成为观察市场变化的重要窗口。 上海证券报记者近日从广州、深圳两地的多家机构和业内人士处获悉，随着政策效应释放、置换链条延 长和 年末置业需求集中入市，广深两地 房地产 市场呈现“ 核心区回升，外围区域分化 ”的特征，成交量有所修复，市场正 从以价换量逐步转向缩量稳价 。 近期，广州花都区部分楼盘出现久违的热销场面：保利臻悦示范区开放首日来访超过1300组，首开200余套房源登记突破700组；同区域花都城投·潮启云筑首推206套，当天认购超过190套， 去化率超过90% ，创下花都区近三年开盘销售最高纪录。 业内人士分析称，",
+     "source": "东方财富股票",
+     "zh": "核心区项目走出“独立行情”  广深楼市逐步转向缩量稳价"
+    },
+    {
+     "title": "欧洲主要股指集体收涨，德国DAX30指数涨0.8%",
+     "link": "http://finance.eastmoney.com/news/1438,202612023944643039.html",
+     "pubDate": "Wed, 02 Dec 2026 06:47:47 +0800",
+     "summary": "欧洲主要股指集体收涨，英国富时100指数涨0.84%，法国CAC40指数涨0.83%，德国DAX30指数涨0.80%，富时意大利MIB指数涨1.30%。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "欧洲主要股指集体收涨，德国DAX30指数涨0.8%"
+    },
+    {
      "title": "World’s major miners lose half-trillion dollars in value in four months as AI boom fades - FT",
      "link": "https://seekingalpha.com/news/4678385-worlds-major-miners-lose-half-trillion-dollars-in-value-in-four-months-as-ai-boom-fades---ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 17:45:50 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "World’s major miners lose half-trillion dollars in value in four months as AI boom fades - FT"
-    },
-    {
-     "title": "普京与巴基斯坦总理夏巴兹会谈并发表联合声明",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944641858.html",
-     "pubDate": "Wed, 02 Dec 2026 06:40:34 +0800",
-     "summary": "俄罗斯克里姆林宫12月1日发布消息说，俄总统普京当天在克宫与到访的巴基斯坦总理夏巴兹举行会谈。会谈后双方发表联合声明，重申支持联合国在国际事务中发挥重要作用，并表示将继续加强在上海合作组织框架内的协调合作。 声明说，两国领导人一致认为应遵循《联合国宪章》宗旨和原则，和平解决争端，并在协商一致和成员国主导的基础上推进联合国改革。此外，双方就阿富汗局势交换意见，一致谴责一切形式的恐怖主义，呼吁立即采取实际措施，防止恐怖组织利用阿富汗领土威胁其邻国乃至地区以外国家的安全。 声明还说，双方对巴勒斯坦被占领土局势表示关切，强调各方应切实遵守停火，保障人道主义援助“安全、快速、畅通地”进入加沙地带，并呼吁",
-     "source": "东方财富股票",
-     "zh": "普京与巴基斯坦总理夏巴兹会谈并发表联合声明"
-    },
-    {
-     "title": "黎多地爆发抗议 反对将涉真主党案移交司法委员会",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944641790.html",
-     "pubDate": "Wed, 02 Dec 2026 06:39:54 +0800",
-     "summary": "据黎巴嫩国家通讯社12月1日报道，黎巴嫩内阁当天决定将一起涉及黎真主党的爆炸物运输案移交司法委员会审理，此举引发真主党支持者抗议。黎首都贝鲁特及黎南部、东部多地当天发生集会活动，贝鲁特部分道路被封锁，交通一度中断。 据报道，当天下午，真主党支持者在贝鲁特南郊及黎南部城市奈拜提耶举行静坐抗议，反对将爆炸物运输一案移交司法委员会，并要求释放涉案被捕人员。抗议活动在当天傍晚进一步扩大。贝鲁特多条主要道路遭到封锁，部分抗议者用卡车向道路倾倒碎石，并焚烧轮胎，导致交通严重受阻。黎军方随后增派兵力和 工程机械 ，清理道路障碍，恢复交通。 黎议会真主党议员侯赛因·哈吉·哈桑在一场抗议活动中称这一决定缺乏法律",
-     "source": "东方财富股票",
-     "zh": "黎多地爆发抗议 反对将涉真主党案移交司法委员会"
     },
     {
      "title": "BAAJA permitting bill speeds toward Trump&apos;s desk after crucial House vote",
@@ -2264,22 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Breeze Acquisition gets Nasdaq notice about delay in filing Form 10-Q"
-    },
-    {
-     "title": "Cerebras“化敌为友”、联手英伟达加速AI智能体推理 股价大涨17%",
-     "link": "http://stock.eastmoney.com/news/1611,202612023944641696.html",
-     "pubDate": "Wed, 02 Dec 2026 06:38:35 +0800",
-     "summary": "AI芯片 巨头 英伟达 与对手Cerebras Systems宣布达成多年战略合作，将 英伟达 GPU与Cerebras晶圆级芯片整合，用于加速 AI智能体 推理。消息公布后，Cerebras股价1日周二大幅收涨逾17%，显示市场将这项合作视为对其技术路线和商业化前景的重要认可。 这项合作颇具看点：Cerebras长期被视为 英伟达 在AI计算领域的挑战者之一，如今双方却选择将各自擅长的硬件结合起来。英伟达GPU负责处理提示词，Cerebras系统负责高速生成输出Token，再由英伟达的Dynamo软件协调整个推理流程。 据Cerebras和英伟达12月1日发布的公告，双方将开展多年期战略合作",
-     "source": "东方财富股票",
-     "zh": "Cerebras“化敌为友”、联手英伟达加速AI智能体推理 股价大涨17%"
-    },
-    {
-     "title": "Credo Q2财报超预期并上调指引 但毛利率预期逊色 股价盘后重挫｜财报见闻",
-     "link": "http://stock.eastmoney.com/news/1611,202612023944641524.html",
-     "pubDate": "Wed, 02 Dec 2026 06:38:35 +0800",
-     "summary": "Credo Technology第二财季业绩超预期并给出高于市场预期的收入指引，但毛利率展望不及预期，令股价在财报公布后承压。 周二美股盘后，AI 数据中心 连接设备厂商Credo Technology公布截至10月31日的第二财季业绩报告，调整后每股收益为1.36美元，营收5.402亿美元。 FactSet调查的分析师此前预期每股收益1.29美元、营收5.318亿美元。去年同期，公司调整后每股收益为67美分，营收2.68亿美元。 公司预计第三财季营收为6.45亿至6.55亿美元，区间中值6.50亿美元，高于分析师预期的6.458亿美元。但 公司预计第三财季调整后毛利率为65%至67%，低于分",
-     "source": "东方财富股票",
-     "zh": "Credo Q2财报超预期并上调指引 但毛利率预期逊色 股价盘后重挫｜财报见闻"
     },
     {
      "title": "特朗普拟入股英伟达，AI股回补，标普500重回200日均线，美债收益率重返5%",
@@ -2306,6 +2362,14 @@ window.INDUSTRY_DATA = {
      "zh": "Credo Q2财报超预期并上调指引，但毛利率预期逊色，股价盘后重挫｜财报见闻"
     },
     {
+     "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
+     "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+     "pubDate": "Tue, 01 Dec 2026 22:36:10 GMT",
+     "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+     "source": "CNBC",
+     "zh": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia"
+    },
+    {
      "title": "C3.ai Q2 2027 Earnings Preview",
      "link": "https://seekingalpha.com/news/4678070-c3-ai-q2-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 17:35:59 -0500",
@@ -2320,38 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "American Eagle Outfitters Q3 2026 Earnings Preview"
-    },
-    {
-     "title": "Tilly's Q3 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4678137-tillys-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:35:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Tilly's Q3 2027 Earnings Preview"
-    },
-    {
-     "title": "Phreesia Q3 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4678140-phreesia-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 17:35:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Phreesia Q3 2027 Earnings Preview"
-    },
-    {
-     "title": "千亿龙头 拟募资不超50亿元投建算力等项目",
-     "link": "http://finance.eastmoney.com/news/11134,202612023944641148.html",
-     "pubDate": "Wed, 02 Dec 2026 06:35:45 +0800",
-     "summary": "重要新闻提示 多家公司发布回购相关公告，其中，截至12月1日， 美的集团 完成121.06亿元回购，回购方案实施完毕，回购股份将用于依法注销减少注册资本 华勤技术 ：拟定增募资不超50亿元，投建面向大规模AI集群的算力基础设施等项目 今日提示 北交所新股 邦泽创科 （申购代码：920113）今日申购，发行价为32.52元/股 科创板新股 傲拓科技 （股票代码：688845）今日上市 2026年上海国际 汽车 零配件、维修检测诊断设备及服务用品展览会12月2日至5日举行 字节跳动旗下的XR硬件与服务平台PICO今日举行PICO Space Pro新品发布会 财经新闻 1. 中国人民 银行 12月",
-     "source": "东方财富股票",
-     "zh": "千亿龙头 拟募资不超50亿元投建算力等项目"
-    },
-    {
-     "title": "ROCKET COS股价盘后跃升8%",
-     "link": "http://stock.eastmoney.com/news/11228,202612023944641062.html",
-     "pubDate": "Wed, 02 Dec 2026 06:34:20 +0800",
-     "summary": "当地时间12月1日，ROCKET COS股价盘后跃升8%，预计将纳入标普500指数。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "ROCKET COS股价盘后跃升8%"
     },
     {
      "title": "被炒SOFC概念 先导基电3连板 公司：还没有订单！",
@@ -2386,14 +2418,6 @@ window.INDUSTRY_DATA = {
      "zh": "全球市场：美股收涨 道指日线6连涨 纳指涨超1% 存储芯片、光通信板块走强"
     },
     {
-     "title": "Trump Account &apos;Invest America Fund&apos; will allow donors to pool funds",
-     "link": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
-     "pubDate": "Tue, 01 Dec 2026 22:14:18 GMT",
-     "summary": "A new \"Invest America Fund\" will let donors pledge smaller amounts, which will be pooled and distributed to eligible Trump Account holders.",
-     "source": "CNBC",
-     "zh": "Trump Account &apos;Invest America Fund&apos; will allow donors to pool funds"
-    },
-    {
      "title": "12月2日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
      "link": "http://finance.eastmoney.com/news/1344,202612023944593058.html",
      "pubDate": "Wed, 02 Dec 2026 06:03:25 +0800",
@@ -2426,14 +2450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space"
     },
     {
-     "title": "深夜暴涨超28%！重大合作刚刚公布！涉及英伟达",
-     "link": "http://stock.eastmoney.com/news/11228,202612013944498621.html",
-     "pubDate": "Wed, 02 Dec 2026 05:52:07 +0800",
-     "summary": "英伟达 再度成为市场焦点。 12月1日晚间，美股三大股指集体高开，AI推理芯片厂商Cerebras Systems 大幅高开，盘中一度涨超28%，此前该公司已与 英伟达 达成合作协议。 英伟达 同步上涨，涨幅超3%，迎来连续第三个交易日收涨；AMD、SK 海力士 ADR、 西部数据 、 希捷科技 等 AI 硬件板块个股同步走强。 当地时间12月1日，英伟达在GTC华盛顿大会期间，密集发布15篇公告及技术博客，内容覆盖AI推理、太空计算、开源模型、 机器人 、能源、医疗、量子计算、美国本土制造等多个方向。 另据外媒报道，多名白宫高级官员及顾问透露，特朗普在持续支持黄仁勋重返英伟达的同时，正提出由",
-     "source": "东方财富资讯",
-     "zh": "深夜暴涨超28%！重大合作刚刚公布！涉及英伟达"
-    },
-    {
      "title": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引低于分析师最高预期｜财报见闻",
      "link": "https://wallstreetcn.com/articles/3787127",
      "pubDate": "Wed, 02 Dec 2026 05:50:33 +0800",
@@ -2448,22 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
      "source": "MarketWatch",
      "zh": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings"
-    },
-    {
-     "title": "Cerebras’s stock posts big gains following Nvidia partnership",
-     "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 21:44:00 GMT",
-     "summary": "Shares of the chip maker remain well below their IPO price.",
-     "source": "MarketWatch",
-     "zh": "Cerebras’s stock posts big gains following Nvidia partnership"
-    },
-    {
-     "title": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍",
-     "link": "https://wallstreetcn.com/articles/3787118",
-     "pubDate": "Wed, 02 Dec 2026 05:33:35 +0800",
-     "summary": "亚马逊正在加速构建自主AI技术体系，从基础模型到底层芯片同步发力。在年度大会上，亚马逊发布开放权重AI模型Ergo，并推出专为推理任务设计的新型芯片Trainium3SR，试图在AI模型、算力基础设施和企业应用市场建立更完整的竞争优势。 其中， Trainium3SR通过增加芯片内部存储能力，提升AI模型生成响应的速度。亚马逊称，新系统在特定模型上的Token生成速度较传统芯片配置快5倍。 新模型Ergo瞄准编程和专业办公场景，可在Hugging Face免费下载权重并在免费许可下商用，也可经Amazon Bedrock调用，定价为每百万输入词元1美元、每百万输出词元3美元，标志着亚马逊开始改",
-     "source": "华尔街见闻",
-     "zh": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍"
     }
    ]
   },

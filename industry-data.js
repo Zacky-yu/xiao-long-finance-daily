@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 09:31:58",
+ "generated_at": "2026/12/1 09:51:55",
  "recent_days": 7,
  "industries": [
   {
@@ -130,6 +130,14 @@ window.INDUSTRY_DATA = {
      "zh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
     },
     {
+     "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
+     "link": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
+     "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+     "summary": "Data scientist is still one of tech’s most sought-after roles, but the job description of 2026 looks very different from what it did even two years ago. Here’s how to build toward it.",
+     "source": "KDnuggets",
+     "zh": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)"
+    },
+    {
      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
      "link": "https://www.qbitai.com/2026/11/513962.html",
      "pubDate": "Mon, 30 Nov 2026 14:43:33 +0000",
@@ -152,6 +160,14 @@ window.INDUSTRY_DATA = {
      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
      "source": "MIT Tech Review AI",
      "zh": "Greater Zurich: A frontier lab for physical AI"
+    },
+    {
+     "title": "5 Useful Python Scripts for Building Your First AI Agent",
+     "link": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
+     "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
+     "summary": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
+     "source": "KDnuggets",
+     "zh": "5 Useful Python Scripts for Building Your First AI Agent"
     },
     {
      "title": "实测腾讯AI原生语音助手：说得乱七八糟，写得明明白白",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
      "source": "OpenAI",
      "zh": "Netomi unlocks the agentic web for the enterprise"
-    },
-    {
-     "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-     "link": "https://www.qbitai.com/2026/11/513878.html",
-     "pubDate": "Mon, 30 Nov 2026 07:57:12 +0000",
-     "summary": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-     "source": "量子位",
-     "zh": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径"
-    },
-    {
-     "title": "科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746005&idx=3&sn=736dea3b8723e2efcdbf6d87ac3872a3",
-     "pubDate": "Mon, 30 Nov 2026 12:39:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "科研的「珍妮纺纱机」RSI时刻！社区级Agent网络科研"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Elated Russkies",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/elated-russkies-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 01:10:40 +0000",
+     "summary": "SPACE scientists from throughout the , including Russia, gathered recently in Florence for the annual meeting of COSPAR and a four-day symposium. So, 65 years ago, started a story in […] The post Elated Russkies appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Elated Russkies"
+    },
     {
      "title": "Samsung retakes India smartphone lead as net profit falls nearly 90%",
      "link": "https://www.digitimes.com/news/a20261201PD201/samsung-profit-2026-market-share-sales.html",
@@ -464,14 +472,6 @@ window.INDUSTRY_DATA = {
      "summary": "The HyperLynx Agentic toolkit combines domain-specific AI agents and physics-based physics-based signal and power integrity simulation to accelerate system verification, says Siemens. As designs increase in speed from 112G and […] The post Siemens combines AI agents with physics-based simulation app",
      "source": "Electronics Weekly",
      "zh": "Siemens combines AI agents with physics-based simulation"
-    },
-    {
-     "title": "Iridium launches D2D satellite connectivity via NB-IoT chipsets",
-     "link": "https://www.electronicsweekly.com/news/business/iridium-launches-d2d-satellite-connectivity-via-nb-iot-chipsets-2026-11/",
-     "pubDate": "Mon, 30 Nov 2026 10:07:45 +0000",
-     "summary": "Iridium, the mobile satellite network operator, is claiming a world’s first for a 3GPP standards-based NB-IoT (Narrowband Internet of Things) and D2D (device-to-device) service with global coverage. Using the company’s […] The post Iridium launches D2D satellite connectivity via NB-IoT chipsets appe",
-     "source": "Electronics Weekly",
-     "zh": "Iridium launches D2D satellite connectivity via NB-IoT chipsets"
     },
     {
      "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
@@ -1738,6 +1738,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "阿联酋独立站COD，阿语素材转化率比英语低一半，是文案问题还是本地审美没对上？",
+     "link": "https://www.baijing.cn/question/639081",
+     "pubDate": "Tue, 01 Dec 2026 01:45:28 +0000",
+     "summary": "阿联酋独立站做家居收纳，COD 模式，起量阶段，团队 5 人，月投放预算 3 万美元左右，主要走 Meta 和 TikTok。同一个产品页，英语素材的 COD 下单转化率稳定在 2.8%，换成我们找本地译者翻的阿拉伯语素材后掉到 1.3%，视频完播率也低了三成。试过把阿语素材的字幕改小、配乐换成当地流行的，还把模特从欧美面孔换成穿 abaya 的本地演员，转化只回到 1.7%。现在卡在不知道该继续打磨阿语文案，还是干脆放弃阿语素材只投英语。想问的是：阿联酋 COD 独立站上，阿语素材的接受度到底受哪些本地化元素影响最大，判断一套素材值不值得继续投入的标准是什么？",
+     "source": "白鲸出海",
+     "zh": "阿联酋独立站COD，阿语素材转化率比英语低一半，是文案问题还是本地审美没对上？"
+    },
+    {
+     "title": "爱奇艺一年跌超70%：“中国奈飞”故事为何难以为继",
+     "link": "https://www.tmtpost.com/8222608.html",
+     "pubDate": "Tue, 01 Dec 2026 09:41:56 +0800",
+     "summary": "爱奇艺股价暴跌陷困境，长视频旧商业模式遇危机",
+     "source": "钛媒体",
+     "zh": "爱奇艺一年跌超70%：“中国奈飞”故事为何难以为继"
+    },
+    {
+     "title": "这可能是分析西雅图创新区最透彻的一篇文章……",
+     "link": "https://www.huxiu.com/article/4909730.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 09:35:00 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：创新区研究组 西雅图现在有三个诺贝尔奖得主、一台自己印钱的专利永动机、一个把细胞变成录音机的数据工厂，和一个从失败的公园项目里长出来的创新区。 这四件事， 没有一件是规划出来的。 这栋楼有五层 我们通常讲西雅图，讲的三件事的重叠： 顶级云计算+顶级蛋白质设计+顶级癌症中心， 而且挤在同一个通勤圈。 这个说法不能算错，但它太粗了，就好比说一个人的成功秘诀是\"努力+运气+贵人相助\"——听着都对，用不上。 那咱们就往细了拆。 我们构建了一栋五层楼的模型，其中关键信息是谁出的钱(follow the money)，见下图。 五层，从地基到整个楼体，五个",
+     "source": "虎嗅",
+     "zh": "这可能是分析西雅图创新区最透彻的一篇文章……"
+    },
+    {
+     "title": "首颗 1.4nm 芯片重大进展、能效大增 50%，台积电 A14 制程的 PDK 0.9 版本就绪",
+     "link": "https://www.ithome.com/1/034/807.htm",
+     "pubDate": "Tue, 01 Dec 2026 01:27:27 GMT",
+     "summary": "IT之家 12 月 1 日消息，据 Tom's Hardware 上周报道，台积电在 2026 年欧洲 OIP 生态系统研讨会上宣布，其 A14（1.4nm 级）制造技术已准备好用于客户设计， 其工艺设计套件（PDK）0.9 版本也已就绪 。 台积电还详细介绍了 Boost Cell， 即新节点能够比 N2P 提升 14% 的性能 ，以及客户未来如何将设计迁移至 A13。 此外，Cadence 和 Synopsys 都已完成对 Arm Cortex-A725 CPU 核心的完整设计流程认证，为芯片设计师提供了两条经过验证的工具链来构建其 14A 芯片。 台积电发言人在 2026 年欧洲 OIP",
+     "source": "IT之家",
+     "zh": "首颗 1.4nm 芯片重大进展、能效大增 50%，台积电 A14 制程的 PDK 0.9 版本就绪"
+    },
+    {
+     "title": "一加 Nord N7 Pro 手机曝光：天玑 7100 芯片、9000mAh 电池、120Hz 屏幕",
+     "link": "https://www.ithome.com/1/034/806.htm",
+     "pubDate": "Tue, 01 Dec 2026 01:26:37 GMT",
+     "summary": "IT之家 12 月 1 日消息，科技媒体 91Mobile 于 11 月 27 日发布博文，分享了一张真机图片， 展示了一加 Nord N7 Pro 背面设计，并透露了这款手机的核心规格。 定位方面，该手机主要面向中低端市场，介于入门级 N 系列与中端 Nord 系列之间，预估 2027 年 2 月或者 3 月发布，最终名称也可能名为一加 N7 Pro，起售价可能高于 24,999 卢比 （IT之家注：现汇率约合 1,789 元人民币） 。 外观方面，一加 Nord N7 Pro 采用亮黑色后盖、圆润边角和扁平边框，左上角配备浅色方形摄像头模组，内部呈现 2×2 排列的四个圆形开孔。不过，该图",
+     "source": "IT之家",
+     "zh": "一加 Nord N7 Pro 手机曝光：天玑 7100 芯片、9000mAh 电池、120Hz 屏幕"
+    },
+    {
+     "title": "间谍软件 MySupport 潜伏苹果 App Store 半年，可窃取位置、录音并读取 WhatsApp 聊天记录",
+     "link": "https://www.ithome.com/1/034/805.htm",
+     "pubDate": "Tue, 01 Dec 2026 01:24:59 GMT",
+     "summary": "IT之家 12 月 1 日消息，据 404 Media 报道，一款监控恶意软件曾隐藏在一款 App Store 应用中长达六个月。该恶意软件由意大利间谍软件厂商罗布科（Robco）开发，这家厂商据称面向政府客户售卖相关产品。其可以开启 iPhone 麦克风、追踪位置、读取照片和视频，在部分设备上还能获取 WhatsApp 聊天内容。 这款名为“MySupport”的应用针对意大利用户，由意大利数字权利组织无人观察站（Osservatorio Nessuno）的研究人员发现，研究人员将这套间谍软件命名为“UltraMob”。MySupport 对外宣称功能是“检测通话质量”，以及测速、评估网络稳",
+     "source": "IT之家",
+     "zh": "间谍软件 MySupport 潜伏苹果 App Store 半年，可窃取位置、录音并读取 WhatsApp 聊天记录"
+    },
+    {
      "title": "加拿大站尾程派送变慢后，备货和退货该怎么调？",
      "link": "https://www.baijing.cn/question/639080",
      "pubDate": "Tue, 01 Dec 2026 01:20:07 +0000",
@@ -1786,14 +1834,6 @@ window.INDUSTRY_DATA = {
      "zh": "超市疯狂卷自营，谁赢麻了？"
     },
     {
-     "title": "前英特尔产品首席执行官 Michelle Holthaus 出任戴尔客户端解决方案集团总裁",
-     "link": "https://www.ithome.com/1/034/801.htm",
-     "pubDate": "Tue, 01 Dec 2026 01:12:06 GMT",
-     "summary": "IT之家 12 月 1 日消息，Dell（戴尔）官方当地时间今日宣布， Michelle Johnston Holthaus 出任该公司客户端解决方案集团 (CSG) 总裁 ，向副董事长兼首席运营官 Jeff Clarke 汇报工作。 Jeff Clarke 表示： Michelle 拥有 30 多年的技术领导经验，最近担任英特尔产品 CEO，在销售、市场营销和产品领域拥有深厚的专业知识。她对个人电脑生态系统、我们的客户以及合作伙伴的深刻理解，使她成为带领 CSG 迈入新篇章的理想人选。 IT之家注意到，Michelle Johnston Holthaus 此前累计在 Intel（英特尔）履职",
-     "source": "IT之家",
-     "zh": "前英特尔产品首席执行官 Michelle Holthaus 出任戴尔客户端解决方案集团总裁"
-    },
-    {
      "title": "万亿美妆淘汰赛：哪些企业会出局？“先做爆款还是先做品牌”的答案已经变了",
      "link": "https://www.huxiu.com/article/4909744.html?f=rss",
      "pubDate": "Tue, 01 Dec 2026 09:09:11 +0800",
@@ -1802,28 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "万亿美妆淘汰赛：哪些企业会出局？“先做爆款还是先做品牌”的答案已经变了"
     },
     {
-     "title": "2026 年 11 月汽车销量 / 交付汇总（持续更新）：小鹏首破 6 万辆，小米突破 5 万辆",
+     "title": "2026 年 11 月汽车销量 / 交付汇总（持续更新）",
      "link": "https://www.ithome.com/1/034/800.htm",
      "pubDate": "Tue, 01 Dec 2026 01:07:38 GMT",
      "summary": "IT之家 12 月 1 日消息，各大车企今日起陆续交出了 2026 年 11 月份销量、交付量的成绩单，IT之家为大家实时更新和汇总如下。",
      "source": "IT之家",
-     "zh": "2026 年 11 月汽车销量 / 交付汇总（持续更新）：小鹏首破 6 万辆，小米突破 5 万辆"
-    },
-    {
-     "title": "上汽 MG 品牌 11 月全球新能源销量突破 8.4 万辆",
-     "link": "https://www.ithome.com/1/034/799.htm",
-     "pubDate": "Tue, 01 Dec 2026 01:06:53 GMT",
-     "summary": "IT之家 12 月 1 日消息，上汽 MG 今日发布 2026 年 11 月销量数据， MG 品牌 11 月全球新能源销量突破 8.4 万辆，国内新能源销量超 3.1 万辆 ，连续 3 个月国内新能源销量超 3 万辆。 据IT之家此前报道， 上汽 MG 于 11 月 27 日官宣 ， 自 2027 年 1 月 1 日起，面向中国大陆市场停产燃油车 。对既有燃油汽车用户，MG 将继续提供完善的维保服务与全周期零部件供给，保障用户正常用车与售后权益。 上汽 MG 品牌事业部总经理陈萃在接受媒体采访时表示 ，MG 在中国市场停产纯燃油车、全面聚焦新能源， 但不代表会停止内燃机研发 ，因为在欧洲的混动",
-     "source": "IT之家",
-     "zh": "上汽 MG 品牌 11 月全球新能源销量突破 8.4 万辆"
-    },
-    {
-     "title": "小米汽车：2026 年 11 月交付量超过 5 万台",
-     "link": "https://www.ithome.com/1/034/798.htm",
-     "pubDate": "Tue, 01 Dec 2026 01:04:45 GMT",
-     "summary": "IT之家 12 月 1 日消息，今天（1 日）上午，小米汽车宣布，2026 年 11 月，小米汽车交付量超过 50000 台。 据IT之家了解，今年第三季度，小米新能源汽车及 AI 等创新业务收入 239 亿元，季度内完成纯电、增程双系列布局。 小米澎程系列上市后首销月锁单突破 70000 台，10 月小米汽车在中国大陆 20 万元以上新能源汽车零售销量榜中四款车型全部进入前十。",
-     "source": "IT之家",
-     "zh": "小米汽车：2026 年 11 月交付量超过 5 万台"
+     "zh": "2026 年 11 月汽车销量 / 交付汇总（持续更新）"
     },
     {
      "title": "制造中国焦虑的印度手机厂商，为啥会被自己人锤爆？",
@@ -1850,14 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "Flipkart 主图用本地模特后转化反而降了，素材本地化到底该按什么标准做？"
     },
     {
-     "title": "中国创新药击败老药王",
-     "link": "https://www.huxiu.com/article/4909743.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 08:57:04 +0800",
-     "summary": "本文来自微信公众号： 一个生物狗的科普小园 ，作者：Y博的科普园 2014年9月4日，PD-1抗体药帕博利珠单抗拿下了第一个FDA批准。接下来的是一段12年的传奇。这个被称为K药的抗癌药突破了一个又一个过去被认为无法超越的障碍。 2015年，美国前总统卡特确诊晚期黑素瘤，已经出现肝转移和脑转移——这应该是等于判了死刑。但卡特用了K药后，癌症被清除了，包括转移到脑部的癌细胞，也消失了。卡特又活了9年，2024年，100岁时才去世。 2023年，K药成了全球最畅销的药物，全年销售额250亿美元，2025年，这个数字上升到320亿。这背后是44个FDA批准的适应症，横跨19种癌症。 毫无疑问，K药是",
-     "source": "虎嗅",
-     "zh": "中国创新药击败老药王"
-    },
-    {
      "title": "Edge AI Daily 早报（12月1日）",
      "link": "https://www.tmtpost.com/8223682.html",
      "pubDate": "Tue, 01 Dec 2026 08:35:20 +0800",
@@ -1882,12 +1898,20 @@ window.INDUSTRY_DATA = {
      "zh": "Internal message: OpenAI&apos;s Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"melt the internet\" (The Information)"
     },
     {
-     "title": "The Cryptography Incident Review Group (CIRG) says Anthropic&apos;s attack needs far more computation than known attacks on NIST&apos;s PQC standards, urges alternatives (Cryptography Incident Review Group)",
+     "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+     "link": "https://retrocomputing.stackexchange.com/questions/15611",
+     "pubDate": "Tue, 01 Dec 2026 00:27:51 +0000",
+     "summary": "Article URL: https://retrocomputing.stackexchange.com/questions/15611 Comments URL: https://news.ycombinator.com/item?id=50708988 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Why is the keyboard and telephone numbers in a different order? (2020)"
+    },
+    {
+     "title": "The Cryptography Incident Review Group (CIRG) says Anthropic&apos;s attack needs far more computation than known attacks on NIST&apos;s structured-lattice PQC standards (Cryptography Incident Review Group)",
      "link": "https://www.techmeme.com/261130/p51#a261130p51",
      "pubDate": "Mon, 30 Nov 2026 19:15:03 -0500",
-     "summary": "Cryptography Incident Review Group : The Cryptography Incident Review Group (CIRG) says Anthropic's attack needs far more computation than known attacks on NIST's PQC standards, urges alternatives &nbsp; &mdash;&nbsp; By the Cryptography Incident Review Group (cirg.org)&nbsp; &mdash;&nbsp; On Novemb",
+     "summary": "Cryptography Incident Review Group : The Cryptography Incident Review Group (CIRG) says Anthropic's attack needs far more computation than known attacks on NIST's structured-lattice PQC standards &nbsp; &mdash;&nbsp; By the Cryptography Incident Review Group (cirg.org)&nbsp; &mdash;&nbsp; On Novembe",
      "source": "Techmeme",
-     "zh": "The Cryptography Incident Review Group (CIRG) says Anthropic&apos;s attack needs far more computation than known attacks on NIST&apos;s PQC standards, urges alternatives (Cryptography Incident Review Group)"
+     "zh": "The Cryptography Incident Review Group (CIRG) says Anthropic&apos;s attack needs far more computation than known attacks on NIST&apos;s structured-lattice PQC standards (Cryptography Incident Review Group)"
     },
     {
      "title": "Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials",
@@ -1901,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
      "link": "https://adventofpuzzles.io/",
      "pubDate": "Tue, 01 Dec 2026 00:01:11 +0000",
-     "summary": "Article URL: https://adventofpuzzles.io/ Comments URL: https://news.ycombinator.com/item?id=50708657 Points: 28 # Comments: 9",
+     "summary": "Article URL: https://adventofpuzzles.io/ Comments URL: https://news.ycombinator.com/item?id=50708657 Points: 33 # Comments: 10",
      "source": "Hacker News",
      "zh": "Advent of Puzzles – An advent calendar with 25 logic puzzles"
     },
@@ -1949,33 +1973,9 @@ window.INDUSTRY_DATA = {
      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
      "pubDate": "Mon, 30 Nov 2026 23:00:42 +0000",
-     "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 142 # Comments: 57",
+     "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf Comments URL: https://news.ycombinator.com/item?id=50707904 Points: 149 # Comments: 60",
      "source": "Hacker News",
      "zh": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]"
-    },
-    {
-     "title": "Best Buy will officially sell physical media in stores again",
-     "link": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-     "pubDate": "Mon, 30 Nov 2026 22:58:26 +0000",
-     "summary": "Article URL: https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 117 # Comments: 61",
-     "source": "Hacker News",
-     "zh": "Best Buy will officially sell physical media in stores again"
-    },
-    {
-     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-     "link": "https://cirg.org/statements/1/?dedupe",
-     "pubDate": "Mon, 30 Nov 2026 22:55:32 +0000",
-     "summary": "Article URL: https://cirg.org/statements/1/?dedupe Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 270 # Comments: 173",
-     "source": "Hacker News",
-     "zh": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)"
-    },
-    {
-     "title": "Opus 5.5 is the most condescending model",
-     "link": "https://micjm.com/blog/opus-5.5-most-condescending/",
-     "pubDate": "Mon, 30 Nov 2026 22:54:47 +0000",
-     "summary": "Article URL: https://micjm.com/blog/opus-5.5-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=50707829 Points: 57 # Comments: 56",
-     "source": "Hacker News",
-     "zh": "Opus 5.5 is the most condescending model"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "You could add hours to your MacBook's battery life with a browser switch",
+     "link": "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/",
+     "pubDate": "Tue, 01 Dec 2026 01:30:00 +0000",
+     "summary": "Apple has claimed Safari is kinder to your battery than Chrome for years now.",
+     "source": "Engadget",
+     "zh": "You could add hours to your MacBook's battery life with a browser switch"
+    },
     {
      "title": "WhatsApp drops support for older iOS and iPadOS versions starting today",
      "link": "https://9to5mac.com/2026/11/30/whatsapp-drops-support-for-older-ios-and-ipados-versions-starting-today/",
@@ -2114,14 +2122,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ask YouTube now lets you catch up on live streams you join late"
     },
     {
-     "title": "Cursor has been officially Grok-ified",
-     "link": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
-     "pubDate": "Mon, 30 Nov 2026 22:01:43 +0000",
-     "summary": "Cursor is now Grok Build, but retains the agent harness that made it popular.",
-     "source": "Engadget",
-     "zh": "Cursor has been officially Grok-ified"
-    },
-    {
      "title": "These 8 Black Friday deals are still available, and I vouch for all of them",
      "link": "https://9to5google.com/2026/11/30/these-8-black-friday-deals-are-still-available-and-i-vouch-for-all-of-them/",
      "pubDate": "Mon, 30 Nov 2026 21:55:37 +0000",
@@ -2234,6 +2234,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "《交通运输部关于修改〈民用航空产品和零部件合格审定规定〉的决定》政策解读",
+     "link": "http://www.eeo.com.cn/2026/1201/1108537.shtml",
+     "pubDate": "Tue, 01 Dec 2026 09:46:53 +0800",
+     "summary": "随着国内民用航空的发展和适航管理工作的深入，为了进一步加强适航证持续监督管理，有必要明确生产许可证申请人的主体资格和基本生产条件，调整适航证有效期和延续要求，完善拒不配合适航检查等情形的法律责任。",
+     "source": "经济观察网",
+     "zh": "《交通运输部关于修改〈民用航空产品和零部件合格审定规定〉的决定》政策解读"
+    },
+    {
+     "title": "康方生物股价飙升领衔医药股 依沃西再次战胜K药 花旗称临床数据好于预期",
+     "link": "http://hk.eastmoney.com/news/1797,202612013943854281.html",
+     "pubDate": "Tue, 01 Dec 2026 09:41:56 +0800",
+     "summary": "康方生物 (09926.HK) 盘初劲升逾35%领衔港股医药股， 三生制药 (01530.HK) 大涨逾18%， 荣昌生物 (09995.HK) 涨超12%， 云顶新耀 (01952.HK) 、 科伦博泰生物 (06990.HK) 等多股跟涨。 11月30日， Summit Therapeutics (SMMT.US) 宣布依沃西单抗的HARMONi-3研究取得了积极结果。依沃西单抗联合化疗一线治疗肺鳞癌，相比帕博利珠单抗联合化疗，无进展生存期（PFS）取得具有统计学意义且具备临床价值的显著获益，疾病进展或死亡风险降低30%，中位无进展生存期可延长4.0个月。 花旗发布研报称， 康方生物 海外",
+     "source": "东方财富股票",
+     "zh": "康方生物股价飙升领衔医药股 依沃西再次战胜K药 花旗称临床数据好于预期"
+    },
+    {
+     "title": "皖能电力：截至10月9日最新股东户数6.69万户，较上期减少1.03%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013943851953.html",
+     "pubDate": "Tue, 01 Dec 2026 09:40:18 +0800",
+     "summary": "皖能电力 最新披露数据显示，截至10月9日公司股东户数为6.69万户，较上期(2026年9月30日) 减少696户，降幅为1.03% 。户均持有流通股数量 由上期的3.35万股上升至3.39万股， 户均持股金额 由上期的23.96万元增加至24.99万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "皖能电力：截至10月9日最新股东户数6.69万户，较上期减少1.03%"
+    },
+    {
+     "title": "盛弘股份：截至11月20日最新股东户数4.01万户，较上期减少2.15%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013943851876.html",
+     "pubDate": "Tue, 01 Dec 2026 09:40:10 +0800",
+     "summary": "盛弘股份 最新披露数据显示，截至11月20日公司股东户数为4.01万户，较上期(2026年11月10日) 减少880户，降幅为2.15% 。户均持有流通股数量 由上期的6579股上升至6723股， 户均持股金额 由上期的21.44万元减少至18.90万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "盛弘股份：截至11月20日最新股东户数4.01万户，较上期减少2.15%"
+    },
+    {
+     "title": "美联储重大宣布！华尔街迎来重磅“利好”！",
+     "link": "http://finance.eastmoney.com/news/1344,202612013943852143.html",
+     "pubDate": "Tue, 01 Dec 2026 09:39:37 +0800",
+     "summary": "华尔街迎来重磅“利好”！ 北京时间12月1日消息，美联储负责监管的副主席米歇尔·鲍曼表示，美联储正准备为大型华尔街 银行 敲定拖延已久的资本规则。这标志着美国在重新调整 银行 业监管方面迈出了重要一步。 根据美联储官网最新发布的内容，在为众议院金融服务委员会听证会准备的讲话中，鲍曼表示，美联储预计将很快完成巴塞尔III终局方案提案和全球系统重要性 银行 附加资本框架的修订。 即将出台的规则对大型金融机构而言是一个关键催化剂。这些机构此前曾大力游说，反对2023年早些时候提出的一版方案，因为该方案会大幅提高资本缓冲要求。监管机构在3月公布的一揽子修订方案，预计将使部分银行的资本要求适度下降，从而",
+     "source": "东方财富股票",
+     "zh": "美联储重大宣布！华尔街迎来重磅“利好”！"
+    },
+    {
+     "title": "科锐国际：截至11月20日最新股东户数1.42万户，较上期减少3.27%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013943851777.html",
+     "pubDate": "Tue, 01 Dec 2026 09:39:16 +0800",
+     "summary": "科锐国际 最新披露数据显示，截至11月20日公司股东户数为1.42万户，较上期(2026年11月10日) 减少482户，降幅为3.27% 。户均持有流通股数量 由上期的1.33万股上升至1.38万股， 户均持股金额 由上期的29.24万元减少至26.76万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "科锐国际：截至11月20日最新股东户数1.42万户，较上期减少3.27%"
+    },
+    {
+     "title": "爱克股份：截至11月20日最新股东户数1.22万户，较上期减少4.65%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013943851675.html",
+     "pubDate": "Tue, 01 Dec 2026 09:39:08 +0800",
+     "summary": "爱克股份 最新披露数据显示，截至11月20日公司股东户数为1.22万户，较上期(2026年11月10日) 减少595户，降幅为4.65% 。户均持有流通股数量 由上期的1.17万股上升至1.23万股， 户均持股金额 由上期的20.75万元减少至17.20万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "爱克股份：截至11月20日最新股东户数1.22万户，较上期减少4.65%"
+    },
+    {
+     "title": "Australia approves Saipem-Subsea 7 merger; EU clearance still to be determined",
+     "link": "https://seekingalpha.com/news/4677583-australia-approves-saipem-subsea-7-merger-eu-clearance-still-to-be-determined?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 20:36:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Australia approves Saipem-Subsea 7 merger; EU clearance still to be determined"
+    },
+    {
      "title": "5天涨30%！Anthropic股价急涨背后：ARR超预期还是加密技术突破？",
      "link": "https://wallstreetcn.com/articles/3787041",
      "pubDate": "Tue, 01 Dec 2026 09:21:40 +0800",
@@ -2248,6 +2312,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold Reserve submits new $12.1B bid for Citgo, asks court to void Elliott sale"
+    },
+    {
+     "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
+     "link": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
+     "pubDate": "Tue, 01 Dec 2026 01:19:41 GMT",
+     "summary": "Managing partner David Gross says technology has helped expand potential buyout targets for private equity firms",
+     "source": "Financial Times",
+     "zh": "AI hacking is pushing up costs for companies, warns Bain Capital boss"
     },
     {
      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
@@ -2304,14 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "以色列对伊朗发动新一轮打击的前景遭到美国明确阻拦，内塔尼亚胡政府陷入内外交困的双重压力之中。 据 新华社 援引美国媒体11月30日报道， 美国总统特朗普认为，以色列在组建新政府之前不应对伊朗发动新的打击。 与此同时， 内塔尼亚胡当天与有望接任总理职位的Gadi Eisenkot进行了两小时会面，试图争取其支持对伊动武，但遭到拒绝。 以色列官员随后向媒体透露， 近期发动打击的可能性已大幅降低。 据报道援引以方官员的话称： 我们在等待特朗普。 华尔街见闻提及 ，特朗普周日晚间接受采访时明确表示，以色列应在组建新政府之后再考虑对伊朗动武。特朗普说： 你必须先弄清楚政府是谁，然后才能对伊朗发动打击。 ",
      "source": "华尔街见闻",
      "zh": "内塔尼亚胡对伊动武算盘落空：特朗普急踩刹车，以总理“接班人”亦拒其打击游说"
-    },
-    {
-     "title": "OpenAI要求研究人员避开密码破解类数学问题",
-     "link": "http://www.eeo.com.cn/2026/1201/1108456.shtml",
-     "pubDate": "Tue, 01 Dec 2026 08:52:14 +0800",
-     "summary": "据财联社12月1日报道，OpenAI首席研究官Mark Chen近日告诉公司研究人员停止利用公司的AI技术来解决可能破坏密码学的数学或算法问题。Mark Chen提醒员工，公司需要“谨慎行事”。 他表示，一旦在加密技术领域取得突破，其造成的冲击可能比近期多个网站紧急修复的安全漏洞所带来的影响更加严重，甚至可能“让整个互联网陷入瘫痪”。 （来源：财联社）",
-     "source": "经济观察网",
-     "zh": "OpenAI要求研究人员避开密码破解类数学问题"
     },
     {
      "title": "U.S. crude oil ends with largest monthly loss since March 2020",
@@ -2386,12 +2450,12 @@ window.INDUSTRY_DATA = {
      "zh": "ONE Gas guides FY 2027 earnings above consensus, lifts long-term EPS growth target"
     },
     {
-     "title": "NeoTerrex announces $1.18M private placement",
-     "link": "https://seekingalpha.com/news/4677575-neoterrex-announces-118m-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 30 Nov 2026 18:09:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "NeoTerrex announces $1.18M private placement"
+     "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
+     "link": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
+     "pubDate": "Mon, 30 Nov 2026 23:19:00 GMT",
+     "summary": "Trump Media & Technology Group sells cryptocurrency assets and takes on new obligations to repay sum",
+     "source": "Financial Times",
+     "zh": "Trump media group dumps bitcoin to fund $1bn debt pay-off"
     },
     {
      "title": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
@@ -2408,70 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
      "source": "MarketWatch",
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-     "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 22:29:00 GMT",
-     "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
-     "source": "MarketWatch",
-     "zh": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq."
-    },
-    {
-     "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-     "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 22:08:00 GMT",
-     "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
-     "source": "MarketWatch",
-     "zh": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda"
-    },
-    {
-     "title": "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses",
-     "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-     "pubDate": "Mon, 30 Nov 2026 22:02:52 GMT",
-     "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
-     "source": "CNBC",
-     "zh": "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses"
-    },
-    {
-     "title": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties",
-     "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-     "pubDate": "Mon, 30 Nov 2026 22:00:35 GMT",
-     "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
-     "source": "CNBC",
-     "zh": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties"
-    },
-    {
-     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-     "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 22:00:00 GMT",
-     "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
-     "source": "MarketWatch",
-     "zh": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
-    },
-    {
-     "title": "These were the worst-performing stocks during a November marked by market mood swings",
-     "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:56:00 GMT",
-     "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
-     "source": "MarketWatch",
-     "zh": "These were the worst-performing stocks during a November marked by market mood swings"
-    },
-    {
-     "title": "US tech stocks rise at end of bruising month",
-     "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-     "pubDate": "Mon, 30 Nov 2026 21:51:01 GMT",
-     "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
-     "source": "Financial Times",
-     "zh": "US tech stocks rise at end of bruising month"
-    },
-    {
-     "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-     "link": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
-     "pubDate": "Mon, 30 Nov 2026 21:50:00 GMT",
-     "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
-     "source": "MarketWatch",
-     "zh": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear."
     }
    ]
   },

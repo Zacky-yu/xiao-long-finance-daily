@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 12:14:39",
+ "generated_at": "2026/12/1 12:31:56",
  "recent_days": 7,
  "industries": [
   {
@@ -9,14 +9,6 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
-    {
-     "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-     "link": "https://www.qbitai.com/2026/12/514071.html",
-     "pubDate": "Tue, 01 Dec 2026 03:45:57 +0000",
-     "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-     "source": "量子位",
-     "zh": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发"
-    },
     {
      "title": "黄仁勋重磅整改！英伟达芯片全域溯源，董事会或迎大洗牌",
      "link": "https://zhidx.com/p/615694.html",
@@ -248,6 +240,14 @@ window.INDUSTRY_DATA = {
      "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
      "source": "量子位",
      "zh": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级"
+    },
+    {
+     "title": "Netomi unlocks the agentic web for the enterprise",
+     "link": "https://openai.com/business/customer-stories/netomi-2026",
+     "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+     "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+     "source": "OpenAI",
+     "zh": "Netomi unlocks the agentic web for the enterprise"
     }
    ]
   },
@@ -304,6 +304,14 @@ window.INDUSTRY_DATA = {
      "summary": "HTC announced on November 30 that former chief legal officer and spokesperson Chia-te Lu will take over as the company's chief operating officer (COO).",
      "source": "DIGITIMES",
      "zh": "HTC promotes Chia-te Lu to COO amid AR/VR, AI glasses push"
+    },
+    {
+     "title": "Elated Russkies",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/elated-russkies-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 01:10:40 +0000",
+     "summary": "SPACE scientists from throughout the , including Russia, gathered recently in Florence for the annual meeting of COSPAR and a four-day symposium. So, 65 years ago, started a story in […] The post Elated Russkies appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Elated Russkies"
     },
     {
      "title": "Canada Tackles Lab-to-Fab Skills Gap",
@@ -378,12 +386,28 @@ window.INDUSTRY_DATA = {
      "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
     },
     {
+     "title": "TI, AI and IA – deciphering 70 years of TI in Europe",
+     "link": "https://www.electronicsweekly.com/news/products/sensors-products/ti-ai-and-ia-deciphering-70-years-of-ti-in-europe-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 17:25:58 +0000",
+     "summary": "An interview with Robert Berghoff, president TI EMEA on 70 years and how industrial automation and artificial intelligence will shape the future. It is a busy year for TI EMEA. […] The post TI, AI and IA – deciphering 70 years of TI in Europe appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "TI, AI and IA – deciphering 70 years of TI in Europe"
+    },
+    {
      "title": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)",
      "link": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
      "pubDate": "Mon, 30 Nov 2026 17:15:07 +0000",
      "summary": "Researchers at imec published “ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory.” Abstract Excerpt “Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents dra",
      "source": "Semiconductor Engineering",
      "zh": "Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)"
+    },
+    {
+     "title": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme",
+     "link": "https://www.electronicsweekly.com/news/electronica/electronica-video-interview-weebit-nano-launches-weebit-matrix-imc-research-programme-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 16:34:55 +0000",
+     "summary": "At Electronica 2026 we caught up with Eran Briman – VP Marketing & Business Development at Weebit Nano – as part of our promotional coverage for the event. He discusses […] The post Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "Electronica: Video Interview – Weebit Nano launches Weebit Matrix IMC research programme"
     },
     {
      "title": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP",
@@ -410,6 +434,14 @@ window.INDUSTRY_DATA = {
      "zh": "UL-217 Smoke Detector Module with Nuisance Detection"
     },
     {
+     "title": "A Chummy Old World",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/markets/a-chummy-old-world-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 14:15:16 +0000",
+     "summary": "When Elon Musk got permission to launch a million orbiting datacentres last week, he said he had already pre-sold compute capacity from the constellation, called Starmind, to Anthropic and Google […] The post A Chummy Old World appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "A Chummy Old World"
+    },
+    {
      "title": "Inference-Aware Fine Tuning for LLMs. Innovation in Verification",
      "link": "https://semiwiki.com/eda/cadence/376940-inference-aware-fine-tuning-for-llms-innovation-in-verification/",
      "pubDate": "Mon, 30 Nov 2026 14:00:05 +0000",
@@ -424,6 +456,22 @@ window.INDUSTRY_DATA = {
      "summary": "AI is bringing custom chips closer to the user, Heronic CEO Alex Montgomerie-Corcoran told EE Times. The post Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Heronic Uses AI to Bring Specialized AI Hardware Within Reach for Small Volumes"
+    },
+    {
+     "title": "COM Express Basic Type 7 module runs on Intel Atom P6900",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 11:14:05 +0000",
+     "summary": "Advantech will be using Intel Atom P6900 processors in a COM Express Basic Type 7 module due in 2027, the SOM-5994. The embedded computing and edge AI specialist says the […] The post COM Express Basic Type 7 module runs on Intel Atom P6900 appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "COM Express Basic Type 7 module runs on Intel Atom P6900"
+    },
+    {
+     "title": "Siemens combines AI agents with physics-based simulation",
+     "link": "https://www.electronicsweekly.com/news/products/software-products/siemens-combines-ai-agents-with-physics-based-simulation-2026-11/",
+     "pubDate": "Mon, 30 Nov 2026 10:46:36 +0000",
+     "summary": "The HyperLynx Agentic toolkit combines domain-specific AI agents and physics-based physics-based signal and power integrity simulation to accelerate system verification, says Siemens. As designs increase in speed from 112G and […] The post Siemens combines AI agents with physics-based simulation app",
+     "source": "Electronics Weekly",
+     "zh": "Siemens combines AI agents with physics-based simulation"
     },
     {
      "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "With 150 million connected devices, LoRaWAN is expanding across cities seeking low-cost IoT networks and greater data sovereignty. The post LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT appeared first on EE Times .",
      "source": "EE Times",
      "zh": "LoRaWAN Reaches 150 Million Connected Devices with Low-Power IoT"
-    },
-    {
-     "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:57 +0000",
-     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) with next-generation processors and artificial intelligence accelerators. U.S. patent application US 2026/03",
-     "source": "SemiWiki",
-     "zh": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration"
-    },
-    {
-     "title": "CEO Interview with Hector Gonzalez of Sparxity",
-     "link": "https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:31 +0000",
-     "summary": "Hector is co-founder and CEO of Sparxity, a deep-tech company providing brain-inspired microchips and systems for the new generation of sparse AI models. With a vision of disrupting computing via extreme scale, event-based communication, and programmable dynamics, Hector has contributed to positioni",
-     "source": "SemiWiki",
-     "zh": "CEO Interview with Hector Gonzalez of Sparxity"
-    },
-    {
-     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
-     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
-     "source": "Semiconductor Today",
-     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
-    },
-    {
-     "title": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/californiadreams-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 14:02:14 GMT",
-     "summary": "California DREAMS (Defense Ready Electronics and Microdevices Superhub) and the California Pacific Northwest AI Hardware Hub are consolidating their organizations into a single, expanded superhub that will provide startups, defense contractors, commercial companies, innovators, and government partne",
-     "source": "Semiconductor Today",
-     "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
-    },
-    {
-     "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
-     "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
-     "summary": "Avicena Tech Corp of Sunnyvale, CA, USA, which is developing micro-LED-based optical interconnects, has raised over $100m in Series C funding to accelerate commercialization of its LightBundle platform for AI infrastructure. The round included new and existing investors InterVest, Tiger Global, Cerb",
-     "source": "Semiconductor Today",
-     "zh": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects"
     }
    ]
   },
@@ -634,6 +642,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time",
+     "link": "https://cnevpost.com/2026/12/01/nio-deliveries-nov-2026/",
+     "pubDate": "Tue, 01 Dec 2026 04:26:05 +0000",
+     "summary": "Firefly delivered 10,430 vehicles in November, setting a record for the third consecutive month and surpassing the Onvo brand for the first time. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "Nio delivers 34,323 vehicles in November as Firefly tops 10,000 for first time"
+    },
+    {
+     "title": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years",
+     "link": "https://cnevpost.com/2026/12/01/li-auto-deliveries-nov-2026/",
+     "pubDate": "Tue, 01 Dec 2026 04:14:04 +0000",
+     "summary": "The 2026 Li i6 electric SUV delivered over 20,000 units in its first full month of deliveries. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "Li Auto delivers 45,250 vehicles in November, highest in nearly 2 years"
+    },
+    {
      "title": "Leapmotor delivers record 111,823 cars in November, nears annual target of 1 million units",
      "link": "https://cnevpost.com/2026/12/01/leapmotor-deliveries-nov-2026/",
      "pubDate": "Tue, 01 Dec 2026 03:32:43 +0000",
@@ -760,22 +784,6 @@ window.INDUSTRY_DATA = {
      "summary": "Euro 7 sets EV battery health minimums and lets drivers check theirs.",
      "source": "InsideEVs",
      "zh": "Europe’s New Emissions Rule Has Something To Say About EV Batteries"
-    },
-    {
-     "title": "Zeekr rolls out 1 millionth production vehicle as deliveries nearly double this year",
-     "link": "https://cnevpost.com/2026/11/30/zeekr-rolls-out-1-millionth-production-vehicle/",
-     "pubDate": "Mon, 30 Nov 2026 10:25:32 +0000",
-     "summary": "Zeekr has reached the production milestone of 1 million vehicles about 5 years after beginning deliveries in 2021. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "Zeekr rolls out 1 millionth production vehicle as deliveries nearly double this year"
-    },
-    {
-     "title": "Aito enters UAE with 2 SUVs, eyes broader Middle East market",
-     "link": "https://cnevpost.com/2026/11/30/aito-enters-uae-with-2-suvs/",
-     "pubDate": "Mon, 30 Nov 2026 07:38:40 +0000",
-     "summary": "Aito launched the Aito 5 and Aito 9 in the UAE, claiming to be the first automotive brand to deploy highway NOA there. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "Aito enters UAE with 2 SUVs, eyes broader Middle East market"
     },
     {
      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
@@ -1730,12 +1738,156 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "创单月新高：启境 GX7 阔五座 SUV 官宣 11 月交付 3048 台",
+     "link": "https://www.ithome.com/1/034/942.htm",
+     "pubDate": "Tue, 01 Dec 2026 04:25:05 GMT",
+     "summary": "IT之家 12 月 1 日消息，启境汽车官方今日宣布， 启境 GX7 阔五座 SUV 11 月交付 3048 台 ，创单月新高。官方表示， 该车拿下“30 万级搭载 L3 级架构车型销量第一” 。 据IT之家此前报道，启境 GX7 于 9 月 23 日上市，定于 11 月 8 日启动集中交付。该车共 3 款车型，官方指导价 23.99 万至 30.19 万元， 限时权益价 22.99 万至 29.19 万元 。 GX7 是启境品牌第二款量产车，定位“阔五座智能百变 SUV”，车身尺寸 5099/2006/1750 毫米，轴距 3070 毫米；全系标配华为乾崑智驾 ADS 5，搭载 1 颗 89",
+     "source": "IT之家",
+     "zh": "创单月新高：启境 GX7 阔五座 SUV 官宣 11 月交付 3048 台"
+    },
+    {
+     "title": "Filing: SpaceX plans to use Bloom Energy&apos;s natural gas-powered fuel cells to deploy ~4.3GW of capacity to power a super-compute facility at Starbase, Texas (Bloomberg)",
+     "link": "https://www.techmeme.com/261130/p59#a261130p59",
+     "pubDate": "Mon, 30 Nov 2026 23:25:00 -0500",
+     "summary": "Bloomberg : Filing: SpaceX plans to use Bloom Energy's natural gas-powered fuel cells to deploy ~4.3GW of capacity to power a super-compute facility at Starbase, Texas &nbsp; &mdash;&nbsp; SpaceX plans to use Bloom Energy Corp. systems to power a $24 billion super-compute facility at the rocket comp",
+     "source": "Techmeme",
+     "zh": "Filing: SpaceX plans to use Bloom Energy&apos;s natural gas-powered fuel cells to deploy ~4.3GW of capacity to power a super-compute facility at Starbase, Texas (Bloomberg)"
+    },
+    {
+     "title": "上汽通用五菱 11 月全球销量 141373 辆，新能源占比突破 75%",
+     "link": "https://www.ithome.com/1/034/941.htm",
+     "pubDate": "Tue, 01 Dec 2026 04:24:19 GMT",
+     "summary": "IT之家 12 月 1 日消息，据上汽通用五菱消息，上汽通用五菱 11 月全球销量 141373 辆，新能源月销突破 10 万，达 106711 辆，占比突破 75.48%。1-11 月海外累计销量突破 361264 台 / 套，同比增长 48.1%。 IT之家注意到，11 月五菱商用车板块实现销量 32005 辆，五菱乘用车板块实现销量 64308 辆。 产品端，华境品牌的推进节奏最为突出。旗舰 MPV 华境 S 以五座版、六座版双车形态投放市场，其中六座版 11 月交付量 5003 台，五座版开启预定后 6 天内大订突破 5000 台，新车正陆续到店。 其他产品动态方面：星光 730 第十",
+     "source": "IT之家",
+     "zh": "上汽通用五菱 11 月全球销量 141373 辆，新能源占比突破 75%"
+    },
+    {
+     "title": "蔚来 11 月交付 34323 辆汽车",
+     "link": "https://www.ithome.com/1/034/939.htm",
+     "pubDate": "Tue, 01 Dec 2026 04:21:06 GMT",
+     "summary": "IT之家 12 月 1 日消息，蔚来集团今日发布公告， 2026 年 11 月交付了 34,323 辆汽车 。其中包括： 蔚来品牌 16,148 辆 乐道品牌 7,745 辆 萤火虫品牌 10,430 辆 IT之家从公告获悉，蔚来集团自 2026 年至今交付了 368,870 辆汽车， 同比增长 32.7% ；截至 2026 年 11 月 30 日，蔚来集团累计交付汽车 1,366,462 辆。 2026 年 11 月 11 日，蔚来 ES9 达成第 4 万辆新车交付的里程碑，已经连续五个月拿下人民币 50 万元以上纯电车型细分市场销量第一。2026 年 11 月 29 日，蔚来全新 ES8 ",
+     "source": "IT之家",
+     "zh": "蔚来 11 月交付 34323 辆汽车"
+    },
+    {
+     "title": "韩国独立站红人种草单条CPA涨到4.8万韩元，还要不要继续投？",
+     "link": "https://www.baijing.cn/question/639087",
+     "pubDate": "Tue, 01 Dec 2026 04:21:04 +0000",
+     "summary": "我们做韩式护肤独立站，主攻韩国市场，团队6人，月投放预算约3000万韩元。上季度通过Instagram和YouTube中小博主做种草，单条合作费从30万韩元涨到55万韩元，带动的CPA从2.9万韩元涨到4.8万韩元，转化率只有1.1%。已经试过换更小体量的博主、加赠品码追踪，也把预算往Naver博客和Cafe倾斜，但CPA还是压不下来。现在卡在要不要继续加码红人种草，还是把预算转去Naver搜索广告。想直接问：在韩国市场，红人种草的CPA到多少就该停投转搜索？",
+     "source": "白鲸出海",
+     "zh": "韩国独立站红人种草单条CPA涨到4.8万韩元，还要不要继续投？"
+    },
+    {
+     "title": "98.5%的新感染来自性传播，预防艾滋病的方式如今变了",
+     "link": "https://www.huxiu.com/article/4909839.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 12:20:53 +0800",
+     "summary": "本文来自微信公众号： 科学网 ，编辑：|方圆，作者：李侗曾 12月1日是第39个世界艾滋病日。今年我国的宣传活动主题是“健康优先，共建共享，终结艾滋”。 如今防艾格局已然改变，性传播成为绝对主要传播途径；从每日口服药物到半年一针的长效预防方案，医学也迎来巨大突破。 首都医科大学附属北京佑安医院感染综合科主任医师李侗曾结合一线临床情况，解读最新防艾现状、预防方案与前沿研究，破除误解，拒绝歧视。 文|李侗曾（首都医科大学附属北京佑安医院感染综合科主任医师） 我在科普艾滋病的时候，有网友曾经提醒我，艾滋病病毒（HIV）感染者和艾滋病患者是不同的两类人群，医生应该严谨一些。 他说得对。 HIV专门攻击",
+     "source": "虎嗅",
+     "zh": "98.5%的新感染来自性传播，预防艾滋病的方式如今变了"
+    },
+    {
+     "title": "AI硬件窄门：只解决一件事，能养活一家 AI 硬件公司吗？",
+     "link": "https://www.huxiu.com/article/4909829.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 12:20:39 +0800",
+     "summary": "本文来自微信公众号： AI物燥 ，作者：沈子嫣，编辑：吕鑫燚，原文标题：《AI硬件窄门：只解决一件事，能养活一家 AI 硬件公司吗？》 消费史的本质就是需求史。即人究竟愿意为哪一种具体的需求买单。 1934年，美国人罗杰·托里·彼得森出版了一本观鸟口袋书。在此之前，鸟类图鉴按解剖学分类，是给博物馆标本室准备的；彼得森却按“人在野外隔着五十米能看见什么羽毛特征”来重新编排。这本书九十多年里反复再版，卖出数百万册，养活了一个横跨图书、望远镜和生态旅行的产业。 观鸟的人从来都在，为此花钱的人也从来都在。变的只是载体，从一本口袋书，到一副望远镜，再到2026年，一台能自动认出六千多种鸟、并把抓拍画面推",
+     "source": "虎嗅",
+     "zh": "AI硬件窄门：只解决一件事，能养活一家 AI 硬件公司吗？"
+    },
+    {
+     "title": "AI电影的第一笔账：毛利率96.8%，票房123万",
+     "link": "https://www.huxiu.com/article/4909830.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 12:20:38 +0800",
+     "summary": "本文来自微信公众号： 听风译码 ，作者：安申国 10月23日晚七点，全国8331块银幕为同一部电影亮起。 这是国内第一部拿到公映许可证的AI全流程院线长片《三星堆：未来往事》，100分钟，科幻动画，全片角色都是原创数字形象。 四天后，猫眼专业版上的累计票房停在122.9万。 同一天，出品方博纳影业盘中跌停，收报5.54元。 而在25天前，它刚因为这部电影一字涨停，六个交易日里三度封板。 一部电影，在两个市场里算出了两笔方向完全相反的账。 ⑴四个数字，一部电影 122.9万，4天，8331场，0.3人。 这是《三星堆：未来往事》上映首周末交出的四位数。 猫眼专业版数据显示，截至10月26日晚，这",
+     "source": "虎嗅",
+     "zh": "AI电影的第一笔账：毛利率96.8%，票房123万"
+    },
+    {
+     "title": "阿莫迪、奥特曼同时发长文：RSI太危险，Anthropic主动暂停6周训练",
+     "link": "https://www.tmtpost.com/8223909.html",
+     "pubDate": "Tue, 01 Dec 2026 12:17:30 +0800",
+     "summary": "Anthropic、OpenAI喊踩刹车，谷歌把油门焊死。",
+     "source": "钛媒体",
+     "zh": "阿莫迪、奥特曼同时发长文：RSI太危险，Anthropic主动暂停6周训练"
+    },
+    {
+     "title": "中国插混，杀入了日系车的全球腹地",
+     "link": "https://www.tmtpost.com/8223327.html",
+     "pubDate": "Tue, 01 Dec 2026 12:17:25 +0800",
+     "summary": "丰田退出了混动市场的增长空间",
+     "source": "钛媒体",
+     "zh": "中国插混，杀入了日系车的全球腹地"
+    },
+    {
+     "title": "AI收入，至少有三本账",
+     "link": "https://www.tmtpost.com/8223934.html",
+     "pubDate": "Tue, 01 Dec 2026 12:17:24 +0800",
+     "summary": "过去二十年，互联网公司的核心能力，是将流量转化为利润。 未来二十年，它们还需要证明自己能够将智能转化为利润。 而这两件事之间，可能隔着整个互联网行业的商业模式重构。",
+     "source": "钛媒体",
+     "zh": "AI收入，至少有三本账"
+    },
+    {
+     "title": "危险关系",
+     "link": "https://www.huxiu.com/article/4909811.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 12:17:23 +0800",
+     "summary": "本文来自微信公众号： 正面AI ，撰文：佳勋，编辑：于蒙，AI 制图：Arry，头图来自：AI生成 今年2月，在美国西雅图工作的万博文 （音译） 因癫痫猝死。万博文患癫痫十年，她的父亲发现，在去世前一个月里，她曾跟ChatGPT频繁聊天。ChatGPT为她定制了一系列减少癫痫药量的计划，打算在几周内将药量从400毫克降至0毫克，万博文照做了。 在很短的时间内，万博文和ChatGPT建立了一种深度的，甚至托付生命的信任关系。与此同时，她的父母、医生并没有获得同种程度的信任。 我们无法得知万博文的内心变化，但这种对 AI 的托付显然不是个例。越来越多的人开始向AI敞开自己的内心，社交媒体上人们分享",
+     "source": "虎嗅",
+     "zh": "危险关系"
+    },
+    {
+     "title": "A profile of Nvidia General Counsel Tim Teter, who made $14.3M in FY 2026 and is likely to face congressional scrutiny over chip exports and Asian partners (Wall Street Journal)",
+     "link": "https://www.techmeme.com/261130/p58#a261130p58",
+     "pubDate": "Mon, 30 Nov 2026 23:15:00 -0500",
+     "summary": "Wall Street Journal : A profile of Nvidia General Counsel Tim Teter, who made $14.3M in FY 2026 and is likely to face congressional scrutiny over chip exports and Asian partners &nbsp; &mdash;&nbsp; As Nvidia faces inquiries over chip exports and affairs, its top lawyer finds himself defending the c",
+     "source": "Techmeme",
+     "zh": "A profile of Nvidia General Counsel Tim Teter, who made $14.3M in FY 2026 and is likely to face congressional scrutiny over chip exports and Asian partners (Wall Street Journal)"
+    },
+    {
+     "title": "理想汽车 11 月交付 45250 辆，历史累计交付已超 190 万辆",
+     "link": "https://www.ithome.com/1/034/926.htm",
+     "pubDate": "Tue, 01 Dec 2026 04:14:24 GMT",
+     "summary": "IT之家 12 月 1 日消息，理想汽车今天（1 日）午间宣布，2026 年 11 月， 理想汽车交付新车 45,250 辆 。截至 2026 年 11 月 30 日，理想汽车历史累计交付量为 1,907,926 辆。 根据介绍，11 月，新一代理想 MEGA 交付量超过 3,000 辆 ，2026 款理想 i6 在首个完整交付月的交付量 突破 20,000 辆 。 12 月，理想 MEGA 右舵版将于泰国国际车展首次亮相，并将在中国香港市场正式推出，进一步拓展公司在亚太市场的布局。 截至 2026 年 11 月 30 日，理想汽车在全国已有 483 家零售中心，覆盖 161 个城市；售后维修",
+     "source": "IT之家",
+     "zh": "理想汽车 11 月交付 45250 辆，历史累计交付已超 190 万辆"
+    },
+    {
+     "title": "一地鸡毛的共享单车，还欠着国民15亿押金",
+     "link": "https://www.huxiu.com/article/4909838.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 12:13:07 +0800",
+     "summary": "本文来自微信公众号： 深氪新消费 ，作者：视频组 十年过去，300亿的钱没能烧出一家盈利的独立公司，没跑通一个可持续的商业模式，只留下了堆积如山的废弃单车、算不清的城市治理成本。 单车堆成垃圾山，这场惊天大鸡毛里，到底谁赚到了钱？ 点击上方视频立即观看 以下是本期视频脚本： 都2026年了，你的共享单车押金退了吗？ 十年前300亿资本砸向共享单车，红橙黄绿青蓝紫铺满了全国城市的人行道。 大把创业者喊着“改变中国出行”，投资人等着估值翻倍，用户薅着免费月卡的羊毛，那时候所有人都觉得自己是这场生意里的赢家。 直到现在只剩一地鸡毛。 用户们的99元押金至今排着千万人的长队；上百家品牌死了九成以上，如",
+     "source": "虎嗅",
+     "zh": "一地鸡毛的共享单车，还欠着国民15亿押金"
+    },
+    {
+     "title": "FDE在中国：很热、很早、很乱",
+     "link": "https://www.huxiu.com/article/4909836.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 12:12:26 +0800",
+     "summary": "本文来自微信公众号： 镜相工作室 ，编辑：胡苗，作者：镜相作者 “我带了个哈佛的学生来给你装龙虾。” 今年3月，Lawted结束斯坦福的实习回国，计划8月再回哈佛上学。朋友带他去深圳见了一家物流公司的老板，任务是“装龙虾”。见面后Lawted问老板，“你用过什么AI？豆包用过吗？” 老板说，“没用过。” “我没想到2026年的3月还有人没用过豆包。”他没有给老板装OpenClaw，先下载了一个豆包让他用。正逢老板生意不顺，老板立刻打开豆包，问了近期最关心的——自己的八字。豆包给出一番解读，就像人们在2022年年底第一次使用ChatGPT一样，豆包对老板来说是同样的石破天惊。 然后，老板邀请La",
+     "source": "虎嗅",
+     "zh": "FDE在中国：很热、很早、很乱"
+    },
+    {
      "title": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools (Thomas Seal/Bloomberg)",
      "link": "https://www.techmeme.com/261130/p57#a261130p57",
      "pubDate": "Mon, 30 Nov 2026 23:05:02 -0500",
      "summary": "Thomas Seal / Bloomberg : Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools &nbsp; &mdash;&nbsp; Canada took down a government web service and warned others could follow as it tackled a cybe",
      "source": "Techmeme",
      "zh": "Canada took a government web service temporarily offline to apply security patches and warns others could follow after a cyberattack involving AI-enabled tools (Thomas Seal/Bloomberg)"
+    },
+    {
+     "title": "免费第三方工具登场：优化英伟达 G-SYNC 与 VRR 体验，专治 OLED 游戏屏闪烁",
+     "link": "https://www.ithome.com/1/034/905.htm",
+     "pubDate": "Tue, 01 Dec 2026 04:04:31 GMT",
+     "summary": "IT之家 12 月 1 日消息，科技媒体 Notebookcheck 昨日（11 月 30 日）发布博文，报道称开发者 Orbmu2k 推出名为 Nvidia G-SYNC Tweaks 的 Windows 实用程序， 通过调整未公开的显卡驱动参数，降低 OLED 显示器在可变刷新率（VRR）模式下的亮度波动。 IT之家查询公开资料，Orbmu2k 是一位活跃于英伟达显卡优化领域的第三方开发者，以维护 Nvidia Profile Inspector 而为 PC 玩家所知，主要使用 C# 开发 Windows 工具。其项目多聚焦于英伟达驱动的进阶设置，让普通用户不必手动编辑注册表，就能调整原本",
+     "source": "IT之家",
+     "zh": "免费第三方工具登场：优化英伟达 G-SYNC 与 VRR 体验，专治 OLED 游戏屏闪烁"
+    },
+    {
+     "title": "长城汽车法务部严正声明：尊重批评，但不接受有组织的造谣与人格侮辱",
+     "link": "https://www.ithome.com/1/034/904.htm",
+     "pubDate": "Tue, 01 Dec 2026 04:04:02 GMT",
+     "summary": "IT之家 12 月 1 日消息，近期，在广州车展期间，网络上集中出现一批针对长城汽车的不实言论等侵权内容。长城汽车法务部今日发布严正声明， 称尊重批评，但不接受有组织的造谣与人格侮辱 。 IT之家附长城汽车法务部声明原文如下： 近期， 在广州车展期间，网络上集中出现一批针对长城汽车的不实言论等侵权内容 。其中，部分内容存在明显的有组织集中发布特征：同题稿件在多个平台、多个账号以近乎相同的文本批量扩散，部分疑似使用 AI 生成动画、拼接图与失实数据，个别内容已超出正常评论范畴，涉及对创始人人格的侮辱与对企业信誉的贬损。 对此， 我司已固定相关证据，并依法采取了相应维权措施 。后续待有关部门依法作",
+     "source": "IT之家",
+     "zh": "长城汽车法务部严正声明：尊重批评，但不接受有组织的造谣与人格侮辱"
     },
     {
      "title": "澳新市场支付类App投放，CPA涨到18澳元还能撑吗？",
@@ -1746,100 +1898,12 @@ window.INDUSTRY_DATA = {
      "zh": "澳新市场支付类App投放，CPA涨到18澳元还能撑吗？"
     },
     {
-     "title": "为什么嘉宾共情厉娜，观众共情许飞？",
-     "link": "https://www.huxiu.com/article/4909832.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 11:54:25 +0800",
-     "summary": "本文来自微信公众号： 印客美学 ，作者：小印 雪山对谈播出后，一个奇怪的现象出现了。 观察室嘉宾几乎都更共情厉娜，被“放下”“成长”“光芒万丈”感动落泪。 但观众却更能共情许飞，觉得厉娜在回避。 这是为什么？ 嘉宾共情厉娜，观众共情许飞？ 这个11月，《后会友期》成了热搜的常驻嘉宾，节目的剪辑也是争议不断。 先是被网友发现播出后偷偷重剪；还有通过预告引流，正片却删掉了冲突片段。 预告里把王子璇和文吉儿因八年前“三万元写序费”旧账对峙的片段剪得火药味拉满，黄焖鸡店门口的争吵、雪山上的崩溃对谈，每一帧都在告诉观众下周有大的。结果正片一段不剩，直接跳到退钱、绝交。 引爆争议的，是许飞和厉娜的雪山对谈",
-     "source": "虎嗅",
-     "zh": "为什么嘉宾共情厉娜，观众共情许飞？"
-    },
-    {
-     "title": "美国有AI、中国有规模、日本有精密制造，韩国的机器人靠什么？",
-     "link": "https://www.huxiu.com/article/4909831.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 11:53:23 +0800",
-     "summary": "本文来自微信公众号： 底线思维 ，作者：世界科先声 2026年11月26日，首尔牛眠洞，三星研发园区。 一场内部演示正在进行。站在台前接受董事会审视的，是一台三星首款自主研发的人形机器人原型机。联席CEO卢泰文全程紧盯演示，而面前的机器人展示的核心动作并不炫技：没有高难度后空翻，也没有跑酷式表演，只是稳稳伸出双手，抓取、转动并精准移放桌面上的零件。 据路透社披露，三星计划在2027年1月的拉斯维加斯CES消费电子展上，让这款机器人正式公开首秀。 路透社于当地时间11月29日报道：三星电子准备推出其首款人形机器人 三星过去几年在硬件创新上表现得相对稳健甚至略显保守，与之前的节奏相比，就会发现这件",
-     "source": "虎嗅",
-     "zh": "美国有AI、中国有规模、日本有精密制造，韩国的机器人靠什么？"
-    },
-    {
-     "title": "支持自然语言问答：苹果海外版 HomePod mini 2 开启 Siri AI 支持",
-     "link": "https://www.ithome.com/1/034/895.htm",
-     "pubDate": "Tue, 01 Dec 2026 03:52:30 GMT",
-     "summary": "IT之家 12 月 1 日消息，消息源 @aaronp613 今天（12 月 1 日）在 X 平台发布推文， 报道称在 HomePod Software 27.3 Beta 3 更新中，苹果面向 HomePod mini 2 初步开放 Siri AI 功能。 IT之家曾于 10 月报道，苹果国行 HomePod mini 2 音箱售价为 1099 元， 而海外版支持 Siri AI。 根据苹果官方说明，其内置的 S10 芯片无法独立运行 Apple Intelligence 功能，用户需配对搭载 A17 Pro 以及后续芯片、且配备 8GB 内存及以上的 iPhone 或 iPad，才能使用 ",
-     "source": "IT之家",
-     "zh": "支持自然语言问答：苹果海外版 HomePod mini 2 开启 Siri AI 支持"
-    },
-    {
-     "title": "赵隆：大国关系缓和本该众望所归，为何有人反而倍感焦虑？",
-     "link": "https://www.huxiu.com/article/4909828.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 11:51:24 +0800",
-     "summary": "本文来自微信公众号： 底线思维 ，作者：赵隆 编者按：“大国要有大国的样子，大国要有大国的担当。大国之大，不在于体量大、块头大、拳头大，而在于胸襟大、格局大、担当大。”深圳APEC峰会和中俄美三国元首会晤，便是这种大国担当的最好写照，是在地区局势持续复杂演变、全球治理面临多重挑战的背景下，主要大国以务实姿态回应共同关切的关键行动。这种不回避矛盾、以对话替代对抗的互动方式，恰恰体现了新型大国关系的核心要义，也为区域乃至全球的和平稳定注入了实实在在的正向动力。 上海国际问题研究院国际战略与安全研究所所长、研究员 一、超越历史记忆惯性：从分享权力到共担责任 讨论深圳会晤首先需要摆脱对历史类比的路径依",
-     "source": "虎嗅",
-     "zh": "赵隆：大国关系缓和本该众望所归，为何有人反而倍感焦虑？"
-    },
-    {
-     "title": "Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告",
-     "link": "https://www.huxiu.com/article/4909826.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 11:45:34 +0800",
-     "summary": "本文来自微信公众号： 机器之心 ，作者：关注AI的 Anthropic终于公开他们的密码学研究进展了。 前几天，「某家前沿AI实验室破解了RSA-2048」的消息传得沸沸扬扬。在各种猜测中，Anthropic终于在今天公开了四篇密码学论文。 https://github.com/anthropics/formal-math/tree/main/lattices 只不过，这次研究的并不是传言中的RSA，而是格密码学（lattice cryptography），也就是目前抵御未来量子计算机攻击的主要技术路线之一。 借助尚未发布的Claude模型，Anthropic发现了一种新的量子算法，能够在理论",
-     "source": "虎嗅",
-     "zh": "Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告"
-    },
-    {
-     "title": "极氪 11 月交付 32879 辆汽车，同比增长 14%",
-     "link": "https://www.ithome.com/1/034/874.htm",
-     "pubDate": "Tue, 01 Dec 2026 03:45:10 GMT",
-     "summary": "IT之家 12 月 1 日消息，极氪今日宣布， 2026 年 11 月交付 32,879 辆汽车，同比增长 14% 。 极氪 1-11 月交付超 35 万辆，同比增长 82.5%，品牌已完成百万辆下线。 综合IT之家此前报道， 2027 款极氪 7X 车型今年 11 月在 2026 广州车展正式上市 ，定价 22.98 万元起，限时权益价 21.68 万元起。 此外， 新款极氪 001 轿车于今年 11 月申报 ，新车延续了家族式设计语言，采用贯穿式尾灯组，尾部中央带有「ZEEKR」标识，右侧标注「001」型号。",
-     "source": "IT之家",
-     "zh": "极氪 11 月交付 32879 辆汽车，同比增长 14%"
-    },
-    {
-     "title": "别急着建设AI原生组织",
-     "link": "https://www.huxiu.com/article/4909823.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 11:42:41 +0800",
-     "summary": "本文来自微信公众号： 奇说一二三 ，作者：奇文天翔 过去几年，不少企业在AI上投入了大量资源，却发现一个尴尬的现象：员工的工作效率提高了，企业的经营收益却没有出现同等程度的改善。 于是，越来越多的人开始意识到，真正需要改变的不只是工具，还有组织。重新设计工作流程、重新定义岗位、让智能体承担业务执行，成为企业AI转型的新方向。 这个方向，我非常认同。 但在企业内部推动AI落地近两年后，我越来越觉得，我们可能正在从一个极端走向另一个极端。 过去，我们低估了组织变革的重要性；现在，我们可能又低估了组织变革的难度。 创业公司可以在一片空地上建造新工厂，而成熟企业必须一边生产，一边改造生产线。 知道未来",
-     "source": "虎嗅",
-     "zh": "别急着建设AI原生组织"
-    },
-    {
-     "title": "曝英伟达 CEO 黄仁勋为首次美国国会委员会质询高强度排练，特朗普发声力挺老黄",
-     "link": "https://www.ithome.com/1/034/872.htm",
-     "pubDate": "Tue, 01 Dec 2026 03:39:09 GMT",
-     "summary": "IT之家 12 月 1 日消息，据央视财经报道，当地时间 11 月 30 日，美国众议院外交事务委员会发言人表示， 英伟达 CEO 黄仁勋 12 月 1 日将接受国会委员会质询 。 华盛顿邮报报道称，这是黄仁勋首次接受质询，华盛顿的律师为黄仁勋进行彩排，指派团队成员扮演立法者，研究他们的举止和提问风格，甚至仿造一个听证室， 模拟进行数小时的 “谋杀式盘问” 。 多名知情人士透露，黄仁勋已聘请多家律师事务所协助准备，其中不乏与即将掌控国会多数席位的民主党关系密切的人士。 黄仁勋将于当地时间周二（12 月 1 日）和周四（12 月 3 日）出席接受美国国会委员会质询。据东西问报道，多名知情人士的消",
-     "source": "IT之家",
-     "zh": "曝英伟达 CEO 黄仁勋为首次美国国会委员会质询高强度排练，特朗普发声力挺老黄"
-    },
-    {
-     "title": "温州秋假，悲喜交加",
-     "link": "https://www.huxiu.com/article/4909812.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 11:35:57 +0800",
-     "summary": "本文来自微信公众号： 安森的梦 ，作者：安森的梦，头图来自：虎嗅（小雨摄） 人生有三大遗憾，鲥鱼多刺，海棠无香，红楼未完。 现在我觉得应该再加一个，那就是秋假难休。 温州的秋假已经开始了，如果我是孩子，我将为此狂欢，可惜我已经不是孩子。 于是秋假的果实掉下来，对一些人而言，像一颗掉在脑袋上的椰子，不知道如何下手。 一 有条件的家庭，这个时候可能已经上路去玩了，酒店，车票早早预定。 辛苦了半学期，孩子终于可以放松，家长看着孩子终于放松下来，自然也是喜悦的。 但世界上显然还有条件不允许的家长，这个时候，秋假就是一个烦恼。 双职工家庭，现在占据大多数，在温州工作年假和双休那是奢华配置，并非人人都有，",
-     "source": "虎嗅",
-     "zh": "温州秋假，悲喜交加"
-    },
-    {
      "title": "Kepler Communications, which is building an orbital relay network for satellites using optical connectivity, raised a $430M Series D led by Georgian (Maria Deutscher/SiliconANGLE)",
      "link": "https://www.techmeme.com/261130/p56#a261130p56",
      "pubDate": "Mon, 30 Nov 2026 22:35:12 -0500",
      "summary": "Maria Deutscher / SiliconANGLE : Kepler Communications, which is building an orbital relay network for satellites using optical connectivity, raised a $430M Series D led by Georgian &nbsp; &mdash;&nbsp; Kepler Communications Inc. today announced that it has closed a $430 million funding round led by",
      "source": "Techmeme",
      "zh": "Kepler Communications, which is building an orbital relay network for satellites using optical connectivity, raised a $430M Series D led by Georgian (Maria Deutscher/SiliconANGLE)"
-    },
-    {
-     "title": "机械革命上新三款无界 14X 轻薄本：H 365、H 449、8845HS 斗战版",
-     "link": "https://www.ithome.com/1/034/871.htm",
-     "pubDate": "Tue, 01 Dec 2026 03:34:05 GMT",
-     "summary": "IT之家 12 月 1 日消息，机械革命 (Mechevo) 现已在电商平台上架 3 款无界 14X 家族轻薄笔记本电脑新品，分别是 搭载锐龙 AI 9 H 365、锐龙 7 H 449 的常规版 和 基于锐龙 7 8845HS 的斗战版 ，均将于 12 月 7 日 10:00 开售。 无界 14X、无界 14X 斗战版 2026 均采用全金属机身，内置 80Whr 电池， 轻约 1.45kg ；内置并联双热管 &nbsp;+ 双风扇散热系统；支持 96GB 内存 + 8TB 存储；集成人脸识别摄像头；提供 1 个 USB4、1 个 USB-C 全功能、2 个 USB-A 3.2、1 个 US",
-     "source": "IT之家",
-     "zh": "机械革命上新三款无界 14X 轻薄本：H 365、H 449、8845HS 斗战版"
-    },
-    {
-     "title": "苹果首款折叠 iPhone Duo 新特性，iOS 27.3 将支持外屏前摄解锁",
-     "link": "https://www.ithome.com/1/034/870.htm",
-     "pubDate": "Tue, 01 Dec 2026 03:33:56 GMT",
-     "summary": "IT之家 12 月 1 日消息，消息源 @aaronp613 今天（12 月 1 日）在 X 平台发布长推文，通过挖掘 iOS 27.3 Beta 3 开发者预览版代码，发现苹果正为其首款折叠 iPhone Duo，进一步完善“使用前置摄像头解锁”功能。 苹果在 iOS 27.3 Beta 2 中已在酝酿“使用前置摄像头解锁”功能，让用户在合盖状态下，用外侧屏幕的前置摄像头识别面部，快速解锁锁屏。IT之家附上相关演示视频如下： 国外科技媒体 MacRumors 分享的“使用前置摄像头解锁”功能体验 而在今天发布的 iOS 27.3 Beta 3 更新中， 苹果进一步完善该功能的引导文本 ，且表",
-     "source": "IT之家",
-     "zh": "苹果首款折叠 iPhone Duo 新特性，iOS 27.3 将支持外屏前摄解锁"
     },
     {
      "title": "美国短剧 App 投放 ROI 打正，内容备货和退款率该怎么算？",
@@ -1861,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
      "link": "https://blog.cloudflare.com/open-clairic/",
      "pubDate": "Tue, 01 Dec 2026 03:08:58 +0000",
-     "summary": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 7 # Comments: 1",
+     "summary": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 10 # Comments: 3",
      "source": "Hacker News",
      "zh": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight"
     },
@@ -1906,68 +1970,12 @@ window.INDUSTRY_DATA = {
      "zh": "机器人出口限令，哪些公司会受到影响？"
     },
     {
-     "title": "OpenAI警示、谷歌确认、英伟达表态：“AI造AI”这次是真的",
-     "link": "https://www.tmtpost.com/8223854.html",
-     "pubDate": "Tue, 01 Dec 2026 10:30:23 +0800",
-     "summary": "继OpenAI和英伟达之后，第三家巨头开口，RSI从叙事变成产业事实，而人类还没想好怎么踩刹车。",
-     "source": "钛媒体",
-     "zh": "OpenAI警示、谷歌确认、英伟达表态：“AI造AI”这次是真的"
-    },
-    {
      "title": "From one Claude Code session to a team of agents",
      "link": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
      "pubDate": "Tue, 01 Dec 2026 02:30:07 +0000",
-     "summary": "Article URL: https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html Comments URL: https://news.ycombinator.com/item?id=50710011 Points: 7 # Comments: 4",
+     "summary": "Article URL: https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html Comments URL: https://news.ycombinator.com/item?id=50710011 Points: 12 # Comments: 6",
      "source": "Hacker News",
      "zh": "From one Claude Code session to a team of agents"
-    },
-    {
-     "title": "先买入、后等盈利：瑞银建议逢低布局Affirm",
-     "link": "https://www.tmtpost.com/8223872.html",
-     "pubDate": "Tue, 01 Dec 2026 10:22:49 +0800",
-     "summary": "现在买，之后赚钱？为什么瑞银表示该买入遭受重挫的 Affirm。",
-     "source": "钛媒体",
-     "zh": "先买入、后等盈利：瑞银建议逢低布局Affirm"
-    },
-    {
-     "title": "乐乐茶的十年新战争",
-     "link": "https://www.tmtpost.com/8223763.html",
-     "pubDate": "Tue, 01 Dec 2026 10:21:37 +0800",
-     "summary": "降价之后，手里还有什么底牌？",
-     "source": "钛媒体",
-     "zh": "乐乐茶的十年新战争"
-    },
-    {
-     "title": "Temu 巴西站清关关税调整后，本地化素材点击率掉了三成是怎么回事？",
-     "link": "https://www.baijing.cn/question/639082",
-     "pubDate": "Tue, 01 Dec 2026 02:16:45 +0000",
-     "summary": "Temu 巴西站起量阶段，我们团队 8 个人做本地化素材，月投放预算大概 6 万雷亚尔。最近巴西对进口小额包裹的关税和清关规则收紧之后，同一批葡语短视频素材的点击率从 2.1% 掉到 1.5%，评论区里出现大量关于“是否要交税”“清关要多久”的质疑。我们已经试过换葡语配音、加本地主播出镜、在素材里标注价格含税，但转化还是没回来，卡在不知道当地用户到底在意的是价格透明度还是到货时效。想直接问：在巴西这波关税调整下，素材里到底该不该主动提税和清关时效，判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "Temu 巴西站清关关税调整后，本地化素材点击率掉了三成是怎么回事？"
-    },
-    {
-     "title": "The FBI launches Countershift, a 90-day campaign across its 55 field offices to help organizations of all sizes defend against faster, AI-driven cyberattacks (Marc Caputo/Axios)",
-     "link": "https://www.techmeme.com/261130/p54#a261130p54",
-     "pubDate": "Mon, 30 Nov 2026 20:55:00 -0500",
-     "summary": "Marc Caputo / Axios : The FBI launches Countershift, a 90-day campaign across its 55 field offices to help organizations of all sizes defend against faster, AI-driven cyberattacks &nbsp; &mdash;&nbsp; The FBI is launching a program to help businesses, local governments and utilities defend against t",
-     "source": "Techmeme",
-     "zh": "The FBI launches Countershift, a 90-day campaign across its 55 field offices to help organizations of all sizes defend against faster, AI-driven cyberattacks (Marc Caputo/Axios)"
-    },
-    {
-     "title": "阿联酋独立站COD，阿语素材转化率比英语低一半，是文案问题还是本地审美没对上？",
-     "link": "https://www.baijing.cn/question/639081",
-     "pubDate": "Tue, 01 Dec 2026 01:45:28 +0000",
-     "summary": "阿联酋独立站做家居收纳，COD 模式，起量阶段，团队 5 人，月投放预算 3 万美元左右，主要走 Meta 和 TikTok。同一个产品页，英语素材的 COD 下单转化率稳定在 2.8%，换成我们找本地译者翻的阿拉伯语素材后掉到 1.3%，视频完播率也低了三成。试过把阿语素材的字幕改小、配乐换成当地流行的，还把模特从欧美面孔换成穿 abaya 的本地演员，转化只回到 1.7%。现在卡在不知道该继续打磨阿语文案，还是干脆放弃阿语素材只投英语。想问的是：阿联酋 COD 独立站上，阿语素材的接受度到底受哪些本地化元素影响最大，判断一套素材值不值得继续投入的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "阿联酋独立站COD，阿语素材转化率比英语低一半，是文案问题还是本地审美没对上？"
-    },
-    {
-     "title": "Post-quantum cryptography is still safe",
-     "link": "https://blog.cloudflare.com/pq-is-still-safe/",
-     "pubDate": "Tue, 01 Dec 2026 01:34:31 +0000",
-     "summary": "Article URL: https://blog.cloudflare.com/pq-is-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50709585 Points: 39 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Post-quantum cryptography is still safe"
     }
    ]
   },
@@ -2226,6 +2234,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "XPeng reports record November deliveries of 60,041 vehicles",
+     "link": "https://seekingalpha.com/news/4677587-xpeng-reports-record-november-deliveries-of-60041-vehicles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 23:24:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "XPeng reports record November deliveries of 60,041 vehicles"
+    },
+    {
+     "title": "NIO reports 34,323 November deliveries as 2026 total rises 32.7%",
+     "link": "https://seekingalpha.com/news/4677586-nio-reports-34323-november-deliveries-as-2026-total-rises-32_7-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 30 Nov 2026 23:21:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NIO reports 34,323 November deliveries as 2026 total rises 32.7%"
+    },
+    {
      "title": "Li Auto reports 45,250 November deliveries as i6 exceeds 20,000 units",
      "link": "https://seekingalpha.com/news/4677584-li-auto-reports-45250-november-deliveries-as-i6-exceeds-20000-units?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 30 Nov 2026 23:09:49 -0500",
@@ -2448,22 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold Reserve submits new $12.1B bid for Citgo, asks court to void Elliott sale"
-    },
-    {
-     "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
-     "link": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
-     "pubDate": "Tue, 01 Dec 2026 01:19:41 GMT",
-     "summary": "Managing partner David Gross says technology has helped expand potential buyout targets for private equity firms",
-     "source": "Financial Times",
-     "zh": "AI hacking is pushing up costs for companies, warns Bain Capital boss"
-    },
-    {
-     "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-     "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-     "pubDate": "Tue, 01 Dec 2026 01:12:25 GMT",
-     "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
-     "source": "CNBC",
-     "zh": "China tightens grip on outbound investment as firms grow more cautious of going abroad"
     }
    ]
   },

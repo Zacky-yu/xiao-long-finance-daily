@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/1 20:11:56",
+ "generated_at": "2026/12/1 20:31:53",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Raising the stakes for enterprise networks with AI modernization",
+     "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+     "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+     "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
+     "source": "MIT Tech Review AI",
+     "zh": "Raising the stakes for enterprise networks with AI modernization"
+    },
     {
      "title": "智能体风暴来袭，存储也要分层定制了！海光率先交卷，亮出全场景方案",
      "link": "https://zhidx.com/p/615344.html",
@@ -239,14 +247,6 @@
      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres",
      "source": "MIT Tech Review AI",
      "zh": "AI has helped crack the No. 1 problem in math. What now?"
-    },
-    {
-     "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-     "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-     "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
-     "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-     "source": "TechCrunch AI",
-     "zh": "New AI-driven chemistry discovery points the way to ‘alien science’"
     }
    ]
   },
@@ -841,6 +841,38 @@
    "total": 9,
    "items": [
     {
+     "title": "Tokyo utility partners to roll out film-type perovskite solar on roofs",
+     "link": "https://www.pv-magazine.com/2026/12/01/tokyo-utility-partners-to-roll-out-film-type-perovskite-solar-on-roofs/",
+     "pubDate": "Tue, 01 Dec 2026 12:15:00 +0000",
+     "summary": "A Japanese perovskite manufacturer and Tokyo's main power utility group have agreed to standardize installation and train contractors for film-type perovskite solar cells, aiming to cut deployment costs for municipal and corporate customers ahead of mass production starting in fiscal 2027. The post ",
+     "source": "pv magazine",
+     "zh": "Tokyo utility partners to roll out film-type perovskite solar on roofs"
+    },
+    {
+     "title": "VinFast Brings Second Generation VF 8 to the Philippines",
+     "link": "https://cleantechnica.com/2026/12/01/vinfast-brings-second-generation-vf-8-to-the-philippines/",
+     "pubDate": "Tue, 01 Dec 2026 12:12:44 +0000",
+     "summary": "VINFAST Philippines has introduced an extensively reengineered version of its VF 8 electric sport utility vehicle (SUV) to the market giving the Vietnamese automaker a new contender in the midsize electric SUV segment as competition intensifies in the country’s expanding EV market. The five-seat, D-",
+     "source": "CleanTechnica",
+     "zh": "VinFast Brings Second Generation VF 8 to the Philippines"
+    },
+    {
+     "title": "India added 7.1GW/39GW solar cell and module nameplate in Q3 2026",
+     "link": "https://www.pv-tech.org/india-7-1gw-solar-cell-nameplate-capacity-q3-2026/",
+     "pubDate": "Tue, 01 Dec 2026 12:11:11 +0000",
+     "summary": "India’s solar cell annual nameplate capacity has increased by 7.1GW in the third quarter of 2026, according to research firm JMK Research.",
+     "source": "PV Tech",
+     "zh": "India added 7.1GW/39GW solar cell and module nameplate in Q3 2026"
+    },
+    {
+     "title": "South Africa sets new rules for rooftop solar registration",
+     "link": "https://www.pv-magazine.com/2026/12/01/south-africa-sets-new-rules-for-rooftop-solar-registration/",
+     "pubDate": "Tue, 01 Dec 2026 12:10:25 +0000",
+     "summary": "South Africa’s energy regulator now requires electricity distributors to maintain a register of all embedded generation facilities of 100 kW or less. The post South Africa sets new rules for rooftop solar registration appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "South Africa sets new rules for rooftop solar registration"
+    },
+    {
      "title": "The importance of solar module recycling; not shredding, offshoring or landfilling",
      "link": "https://www.pv-tech.org/importance-solar-module-recycling-not-shredding-offshoring-landfilling/",
      "pubDate": "Tue, 01 Dec 2026 11:53:30 +0000",
@@ -919,22 +951,6 @@
      "summary": "The EU Batteries Regulation gives battery energy storage owners and anyone acting for them the right to read state-of-health data.",
      "source": "Energy Storage News",
      "zh": "EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue"
-    },
-    {
-     "title": "Philippines looks to lower rooftop solar installations costs",
-     "link": "https://www.pv-magazine.com/2026/12/01/philippines-looks-to-lower-rooftop-solar-installations-costs/",
-     "pubDate": "Tue, 01 Dec 2026 09:10:21 +0000",
-     "summary": "The Philippine government is looking to reduce upfront costs and bureaucratic barriers for households installing rooftop solar, with state-owned institutions exploring new financing options. The post Philippines looks to lower rooftop solar installations costs appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "Philippines looks to lower rooftop solar installations costs"
-    },
-    {
-     "title": "Researchers propose module-integrated batteries to curb grid expansion",
-     "link": "https://www.pv-magazine.com/2026/12/01/researchers-propose-module-integrated-batteries-to-curb-grid-expansion/",
-     "pubDate": "Tue, 01 Dec 2026 08:45:00 +0000",
-     "summary": "Storage should grow with solar and sit wherever panels are installed, ideally inside the modules themselves, to stop grid reinforcement from becoming the main brake on PV expansion, say researchers at Forschungszentrum Jülich and Technical University of Berlin. The post Researchers propose module-in",
-     "source": "pv magazine",
-     "zh": "Researchers propose module-integrated batteries to curb grid expansion"
     },
     {
      "title": "Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
@@ -1057,28 +1073,12 @@
      "zh": "Commission Undercuts EU Car Talks with Plug-in-Hybrid Greenwashing Loophole"
     },
     {
-     "title": "Sierra Club Responds: Washington Becomes First State to Adopt Air Conditioner-to-Heat Pump Residential Energy Code",
-     "link": "https://cleantechnica.com/2026/11/30/sierra-club-responds-washington-becomes-first-state-to-adopt-air-conditioner-to-heat-pump-residential-energy-code/",
-     "pubDate": "Mon, 30 Nov 2026 22:49:41 +0000",
-     "summary": "Code update unlocks opportunities for long-term energy affordability OLYMPIA, Washington — Today, the Washington State Building Code Council (SBCC) voted to adopt the 2024 Washington State Energy Code (WSEC) for residential construction, making Washington the first state in the nation to incorporate",
-     "source": "CleanTechnica",
-     "zh": "Sierra Club Responds: Washington Becomes First State to Adopt Air Conditioner-to-Heat Pump Residential Energy Code"
-    },
-    {
      "title": "BloombergNEF: Global solar market entered ‘unprecedented slump’ in 2026",
      "link": "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/",
      "pubDate": "Mon, 30 Nov 2026 17:01:46 +0000",
      "summary": "The global solar PV market is entering “uncharted territory” and an “unprecedented slump” because of global market saturation and a huge downturn in Chinese PV deployments, according to Bloomberg New Energy Finance (BloombergNEF).",
      "source": "PV Tech",
      "zh": "BloombergNEF: Global solar market entered ‘unprecedented slump’ in 2026"
-    },
-    {
-     "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
-     "link": "https://www.utilitydive.com/news/dominion-nextera-make-final-pitch-merger-virginia-scc/875885/",
-     "pubDate": "Mon, 30 Nov 2026 11:37:21 -0500",
-     "summary": "Dominion CEO Bob Blue said the companies have agreed to 50 out of 57 of the conditions proposed by SCC staff, but reject a majority-independent board. That &ldquo;overshoots the mark,&rdquo; he said.",
-     "source": "Utility Dive",
-     "zh": "Dominion and NextEra make final pitch on merger to Virginia regulators"
     }
    ]
   },
@@ -1737,6 +1737,62 @@
    "total": 18,
    "items": [
     {
+     "title": "国际货币霸权的五层结构",
+     "link": "https://www.huxiu.com/article/4910013.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 20:24:09 +0800",
+     "summary": "本文来自微信公众号： 爱中 谭 2026年7月，IMF公布了一组让“去美元化”叙事很尴尬的数据。 2026年第一季度，美元在全球外汇储备中的占比是57.13%，比2025年第四季度的56.42%还高。 与此同时，另一条新闻在中文互联网上流传：黄金超过美国国债，成为全球官方储备中最大的单一资产。2025年末，黄金占官方储备约27%，美国国债约22%，欧元约15%。 一边是“黄金超过美债”，一边是“美元储备份额上升”。 两件事同时成立。这里要说明一个口径差异：IMF COFER的美元份额，是“外汇储备”内部占比，不含黄金；黄金27%是“官方储备总额（含黄金）”里的占比。两组数不能直接相加，也不能用",
+     "source": "虎嗅",
+     "zh": "国际货币霸权的五层结构"
+    },
+    {
+     "title": "错乱了，冬天30度高温，到底是谁造成的？",
+     "link": "https://www.huxiu.com/article/4910014.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 20:23:08 +0800",
+     "summary": "本文来自微信公众号： 地球知识局 ，作者：地球知识局 12月，最高气温超过30度，这俩不知道怎么组合到一起的。 11月30日至12月1日、12月4日至5日，南方将出现两次气温高点，不少地方最高气温将突破或挑战历史同期极值。其中一些地方能达到30度。 作为对比，这些地方今年6月6到10号的气温，竟然和这波回暖后的差不多。福州6月9号最高温只有22度，比这次还凉快不少。 虽说6月这几天是有一波强降水降了温，但12月的气温竟然可以和6月打个平手，这四季已经乱成一锅粥了。 而上海从大清同治十一年（1872）有连续气象记录到现在，12月上旬的最高温也只有23.7度。但现在的预报，已经给出了二十六七度。 ",
+     "source": "虎嗅",
+     "zh": "错乱了，冬天30度高温，到底是谁造成的？"
+    },
+    {
+     "title": "读段永平：我们不做的那些事",
+     "link": "https://www.huxiu.com/article/4910011.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 20:22:59 +0800",
+     "summary": "本文来自微信公众号： 智动精灵Sports ，作者：勇者传承 2020年有人翻出一段旧视频：2005年步步高十周年晚会上，段永平说公司能走到今天，不是因为有多优秀，而是因为犯的错比对手少。提问的人想知道，投资是不是也这样。他说是的，又补了一句容易被漏掉的话：少犯错“不是通过什么都不敢做实现的，那叫裹足不前”，而是靠“发现是错的事情就马上停止，不管多大的代价都会是最小的代价”¹。 这一篇写他怎么做企业。他谈管理的话很多，翻来覆去其实是一个意思：一家公司成为什么样子，很大程度上取决于它不做哪些事。 一、对的事情，是靠不做错事做出来的 段永平最出名的一句管理话是“做对的事情，把事情做对”。前半句听起",
+     "source": "虎嗅",
+     "zh": "读段永平：我们不做的那些事"
+    },
+    {
+     "title": "汽车智能化的下半场，需要重新理解生态",
+     "link": "https://www.tmtpost.com/8224505.html",
+     "pubDate": "Tue, 01 Dec 2026 20:15:07 +0800",
+     "summary": "汽车智能化走到今天，比拼的已经不是谁的车更聪明，而是谁能把这份聪明，真正安放进人的日常。",
+     "source": "钛媒体",
+     "zh": "汽车智能化的下半场，需要重新理解生态"
+    },
+    {
+     "title": "Valve cancels Steam Next Fest in February 2027 due to \"the recent substantial increase in games\"; the October 2026 event had 7,240 free demos, up 65% from June (Kyle Orland/Ars Technica)",
+     "link": "https://www.techmeme.com/261201/p18#a261201p18",
+     "pubDate": "Tue, 01 Dec 2026 07:15:03 -0500",
+     "summary": "Kyle Orland / Ars Technica : Valve cancels Steam Next Fest in February 2027 due to &ldquo;the recent substantial increase in games&rdquo;; the October 2026 event had 7,240 free demos, up 65% from June &nbsp; &mdash;&nbsp; In recent weeks, many indie developers have complained that Valve's routine St",
+     "source": "Techmeme",
+     "zh": "Valve cancels Steam Next Fest in February 2027 due to \"the recent substantial increase in games\"; the October 2026 event had 7,240 free demos, up 65% from June (Kyle Orland/Ars Technica)"
+    },
+    {
+     "title": "腾讯要让全员用混元",
+     "link": "https://www.huxiu.com/article/4910007.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 20:10:53 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：李佳怡 市场消息称，腾讯拟自12月1日起大面积推广混元HY4，非技术岗位外部大模型额度传压至总额度的10%，2027年起全体员工默认使用混元模型，调用外部模型须额外申请。 《科创板日报》记者已向腾讯方面寻求置评，截至发稿暂未获得回复。 值得关注的是，腾讯并非孤例。此前，阿里因安全风险提示要求员工禁用Anthropic全系产品并转向自研Qoder；字节则对L4级代码仓库和飞书文档实施外部AI访问限制，Seed部分场景除外。 从“放开用”到“内部优先”，大厂正在重新划定员工使用外部AI的边界。 ▌从“放开用”到“内部优先”，大厂内部AI策略风向已变 有市场",
+     "source": "虎嗅",
+     "zh": "腾讯要让全员用混元"
+    },
+    {
+     "title": "比亚迪 11 月各品牌销量公布：共售 500,170 辆汽车，海外乘用车及皮卡超 17 万辆",
+     "link": "https://www.ithome.com/1/035/308.htm",
+     "pubDate": "Tue, 01 Dec 2026 12:02:23 GMT",
+     "summary": "IT之家 12 月 1 日消息，比亚迪汽车官方刚刚公布了 11 月的销量情况： 比亚迪 11 月份销售 500,170 辆 海外乘用车及皮卡销售超 17 万辆 2026 年 1-11 月累计销售 4,121,914 辆 新能源汽车累计销售超 1,920 万辆 比亚迪汽车宣传海报显示，11 月各品牌销量如下： 王朝 | 海洋：427,512 辆 方程豹：50,258 辆 腾势：15,044 辆 仰望：273 辆 参考IT之家今日早些时候报道，比亚迪 2026 年 11 月产销快报数据显示，比亚迪 2026 年 11 月新能源汽车产量 500,229 辆，去年同期 474,175 辆；销量 500",
+     "source": "IT之家",
+     "zh": "比亚迪 11 月各品牌销量公布：共售 500,170 辆汽车，海外乘用车及皮卡超 17 万辆"
+    },
+    {
      "title": "追觅回应“停摆”传闻称消息不实、主营业务稳定，停服 App 与公司无关",
      "link": "https://www.ithome.com/1/035/307.htm",
      "pubDate": "Tue, 01 Dec 2026 11:59:32 GMT",
@@ -1756,7 +1812,7 @@
      "title": "Baggins End",
      "link": "https://www.bagginsend.net/",
      "pubDate": "Tue, 01 Dec 2026 11:48:09 +0000",
-     "summary": "Article URL: https://www.bagginsend.net/ Comments URL: https://news.ycombinator.com/item?id=50713737 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://www.bagginsend.net/ Comments URL: https://news.ycombinator.com/item?id=50713737 Points: 9 # Comments: 3",
      "source": "Hacker News",
      "zh": "Baggins End"
     },
@@ -1809,22 +1865,6 @@
      "zh": "比亚迪股份：2026 年 11 月新能源汽车销量 500,170 辆"
     },
     {
-     "title": "中餐申遗成功了，但不要给中国烹饪协会协发贺电",
-     "link": "https://www.huxiu.com/article/4909991.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 19:31:05 +0800",
-     "summary": "本文来自微信公众号： 食味艺文志 ，作者：魏水华 12月1日，福建厦门，联合国教科文组织第21届非遗大会落槌定音：“中餐——中国人关于食物烹饪及享用的知识和实践”正式列入人类非物质文化遗产代表作名录。 这是中餐继2011年和2015年第三次申遗。前两次失败的原因，是因牵头单位中国烹饪协会，把申遗理解成了亮肌肉、秀绝活：你看我八大菜系多牛，看我满汉全席多奢华。 这次申遗能成功的原因也很简单，换了主导单位：中国烹饪协会靠边站，直接由国家文旅部统筹、江苏省牵头协调，邀请了一群民俗学、历史学、人类学的跨学科专家重新破题。 没有中国人做不成的事，只有找了不对的人。 01. 这是中国日报网、中华文化英文知",
-     "source": "虎嗅",
-     "zh": "中餐申遗成功了，但不要给中国烹饪协会协发贺电"
-    },
-    {
-     "title": "字节钻进ChatGPT",
-     "link": "https://www.huxiu.com/article/4909990.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 19:30:11 +0800",
-     "summary": "本文来自微信公众号： 字母榜 ，作者：思博 ChatGPT迎来四周岁生日这天，OpenAI联合创始人兼总裁布罗克曼（Greg Brockman）给美国网友送上了一份特别的“生日礼物”。 他在X上转发了CapCut官方的一段演示视频，确认字节跳动旗下的海外版剪映（CapCut）视频插件正式向美国的ChatGPT和Codex用户开放。 此前，相关工作流已在美国以外的部分地区提供。从10月24日洛杉矶创作者大会首次预告算起，一个多月后，这项合作赶在11月的最后一天在美国落地。 两款国民级产品通进一步打通，本身还挺有想象空间。按OpenAI今年10月的公开口径，ChatGPT周活已达12亿。硅谷风投a",
-     "source": "虎嗅",
-     "zh": "字节钻进ChatGPT"
-    },
-    {
      "title": "If You Only Read One Book About Shitty Men, Make It This",
      "link": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
      "pubDate": "Tue, 01 Dec 2026 11:30:00 +0000",
@@ -1836,7 +1876,7 @@
      "title": "Show HN: A GUI for polishing the text your coding agent writes",
      "link": "https://draftmux.raine.dev/",
      "pubDate": "Tue, 01 Dec 2026 11:29:50 +0000",
-     "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 19 # Comments: 6",
      "source": "Hacker News",
      "zh": "Show HN: A GUI for polishing the text your coding agent writes"
     },
@@ -1847,30 +1887,6 @@
      "summary": "IT之家 12 月 1 日消息，新盟 (XINGMENG) 即将于今晚 20:00 发售磁轴键盘新品 A75 HE。这一型号拥有阳极氧化铝合金上盖，按键配备上下双灯位，支持三模连接， 回报率可达 1kHz 。 新盟 A75 HE 键盘可选银珀 / 粉晶 / 黑曜 3 种外观方案， 首发价均为 349 元 。 IT之家了解到，该键盘 支持 0.01mm Rapid Trigger 精度 ，延迟 1ms；侧面集成流光灯带；内部拥有 5 层阻尼填充，搭配 FR4 定位板、1.6mm 不开槽 PCB；选用全透光壳体 + 双导光柱“双玉磁轴”、雾透效果原厂 (CHERRY) 高度正刻键帽。 其内置一对 ",
      "source": "IT之家",
      "zh": "新盟带来 A75 HE 三模磁轴键盘：1kHz 回报率，铝合金上盖，上下双灯位，首发价 349 元"
-    },
-    {
-     "title": "三星 Galaxy 机型新功能曝光：检测到手机进水时，提醒用户及时备份文件",
-     "link": "https://www.ithome.com/1/035/298.htm",
-     "pubDate": "Tue, 01 Dec 2026 11:22:45 GMT",
-     "summary": "IT之家 12 月 1 日消息，据科技媒体 SammyGuru 今天报道，此前曾有传闻称三星正在为 Galaxy 系列手机开发新功能，当手机跌落时自动向用户推荐 Samsung Care+ 服务。如今三星似乎又在为进水场景准备类似功能，但这次的重点不是推销，而是保护手机内的数据。 据报道，三星云（Samsung Cloud）应用程序近期多出了 Risk Alert（IT之家注：风险提醒）相关代码。其中包含一些警告信息， 可提醒用户的手机内部存在水分 ， 建议用户立刻备份数据 。 其中一条提示信息写道：「检测到设备内有水分，请立即备份数据。」另一条提示则解释称，用户应该及时保存文件，以防设备无法",
-     "source": "IT之家",
-     "zh": "三星 Galaxy 机型新功能曝光：检测到手机进水时，提醒用户及时备份文件"
-    },
-    {
-     "title": "中国SAF逼出欧盟反倾销，“地沟油”为何被盯上",
-     "link": "https://www.huxiu.com/article/4909987.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 19:21:34 +0800",
-     "summary": "本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心 摘要： 从陆路燃料向航空燃料延伸，标志着中欧生物燃料贸易摩擦进入新阶段。 →这是《环球零碳》的第2225篇原创 欧盟对华贸易壁垒再次升级，继电动车、生物柴油之后，中国的可持续航空燃料（SAF）也被盯上了。 当地时间11月27日，欧盟委员会发布公告，正式启动对原产于中国和新加坡的可持续航空燃料（SAF）反倾销调查。调查内容包括：这两个国家的进口产品是否向欧盟市场倾销，以及是否对欧盟国内产业造成损害。 此次调查由欧洲生物柴油委员会（EBB）于10月15日代表欧盟SAF产业提交投诉，调查范围涵盖所有生产路径的SAF，包括纯品及掺混",
-     "source": "虎嗅",
-     "zh": "中国SAF逼出欧盟反倾销，“地沟油”为何被盯上"
-    },
-    {
-     "title": "动力电池开始清场：11家企业消失，二线阵营崛起",
-     "link": "https://www.huxiu.com/article/4909986.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 19:20:55 +0800",
-     "summary": "本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心 动力电池领域曾经风光的企业，突然消失了，总体格局还在调整，一线龙头并不是那么稳固，二线阵营正在崛起。 日前，中国汽车动力电池产业创新联盟发布数据显示，2026年1-10月，国内动力电池装车量675.6GWh，同比增长16.9%。其中三元电池累计装车量110.6GWh，占总装车量16.4%，；磷酸铁锂电池累计装车量563.5GWh，占总装车量83.4%。 总量虽然还在增长，三元和磷酸铁锂的“二八格局”仍然在强化，但企业端却发生了三个重要变化。 其一，“蛋糕”在变大，“吃蛋糕的人”在变少。 今年1-10月，41家动力电池企业实现",
-     "source": "虎嗅",
-     "zh": "动力电池开始清场：11家企业消失，二线阵营崛起"
     },
     {
      "title": "Samsung Heavy Industries is nearing completion on the basic design of a Texas-based floating data center with two 50MW units, targeting a US hyperscaler client (Hyunbin Kim/Bloomberg)",
@@ -1903,6 +1919,14 @@
      "summary": "Kif Leswing / CNBC : Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning &nbsp; &mdash;&nbsp; Nvidia on Tuesday announced new open-weight artificial intelligence models, including Nemotron 4, i",
      "source": "Techmeme",
      "zh": "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning (Kif Leswing/CNBC)"
+    },
+    {
+     "title": "Goals don't work. Rely on your values",
+     "link": "https://adam.ci/train/goals-do-not-work/",
+     "pubDate": "Tue, 01 Dec 2026 11:00:09 +0000",
+     "summary": "Article URL: https://adam.ci/train/goals-do-not-work/ Comments URL: https://news.ycombinator.com/item?id=50713342 Points: 17 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Goals don't work. Rely on your values"
     },
     {
      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
@@ -1945,36 +1969,12 @@
      "zh": "Investigation: Nvidia favored business as usual over US rules to limit China; $800M+ of chips went to Megaspeed after Nvidia added it to a \"block list\" in 2025 (New York Times)"
     },
     {
-     "title": "Malaysia asks the US to list the companies importing Nvidia&apos;s AI chips, saying it lacks the basic information needed to enforce the US&apos; tighter restrictions (Kok Leong Chan/Bloomberg)",
-     "link": "https://www.techmeme.com/261201/p12#a261201p12",
-     "pubDate": "Tue, 01 Dec 2026 05:45:02 -0500",
-     "summary": "Kok Leong Chan / Bloomberg : Malaysia asks the US to list the companies importing Nvidia's AI chips, saying it lacks the basic information needed to enforce the US' tighter restrictions &nbsp; &mdash;&nbsp; Malaysia has asked the US to list the companies importing Nvidia Corp.'s AI chips, saying the",
-     "source": "Techmeme",
-     "zh": "Malaysia asks the US to list the companies importing Nvidia&apos;s AI chips, saying it lacks the basic information needed to enforce the US&apos; tighter restrictions (Kok Leong Chan/Bloomberg)"
-    },
-    {
      "title": "这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点",
      "link": "https://www.tmtpost.com/8223971.html",
      "pubDate": "Tue, 01 Dec 2026 18:39:00 +0800",
      "summary": "太仓用三十三年，把“放心”做成了别人拿不走的东西。接下来的问题，已经不是怎么让更多人放心了。当所有人都放心了，谁来决定这里下一步做什么。",
      "source": "钛媒体",
      "zh": "这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点"
-    },
-    {
-     "title": "蚂蚁灵波掉下来的85%",
-     "link": "https://www.tmtpost.com/8216474.html",
-     "pubDate": "Tue, 01 Dec 2026 18:38:56 +0800",
-     "summary": "大语言模型走完百模大战用了一年多时间，具身智能的收敛只会更慢、更贵。",
-     "source": "钛媒体",
-     "zh": "蚂蚁灵波掉下来的85%"
-    },
-    {
-     "title": "中国药王的诞生，还差最后一步",
-     "link": "https://www.tmtpost.com/8223941.html",
-     "pubDate": "Tue, 01 Dec 2026 18:38:44 +0800",
-     "summary": "这一步，我们2027年上半年见分晓。",
-     "source": "钛媒体",
-     "zh": "中国药王的诞生，还差最后一步"
     }
    ]
   },
@@ -1984,6 +1984,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Leaker claims iPhone 18e will have a Dynamic Island, but reports differ",
+     "link": "https://9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ/",
+     "pubDate": "Tue, 01 Dec 2026 12:24:06 +0000",
+     "summary": "We’re expecting an iPhone 18e to launch early next year and to have a very similar spec and design to the existing 17e . However, a leaker claims that the new model will swap out the notch for a Dynamic Island . He also shows photos of a very crude dummy model, which conflicts with an earlier report",
+     "source": "9to5Mac",
+     "zh": "Leaker claims iPhone 18e will have a Dynamic Island, but reports differ"
+    },
+    {
+     "title": "Leak reveals the camera specs of the vivo X500s",
+     "link": "https://www.gsmarena.com/leak_reveals_the_camera_specs_of_the_vivo_x500s-news-75715.php",
+     "pubDate": "Tue, 01 Dec 2026 13:19:02 +0100",
+     "summary": "The first details about the vivo X500s began surfacing online in October, with a more recent leak suggesting that the phone will be powered by the Dimensity 9600 Pro chipset. Now, a new rumor has shed light on its camera specifications. Well-known tipster Digital Chat Station shared the details on W",
+     "source": "GSMArena",
+     "zh": "Leak reveals the camera specs of the vivo X500s"
+    },
     {
      "title": "Ikea’s Kulturell is a funky Bluetooth speaker with lighting to fit Billy and Kallax cubes",
      "link": "https://9to5mac.com/2026/12/01/ikeas-kulturell-is-a-funky-bluetooth-speaker-with-lighting-to-fit-billy-and-kallax-cubes/",
@@ -2137,14 +2153,6 @@
      "zh": "Samsung Home Up update fixes DIY Home layout and widget sizing issues"
     },
     {
-     "title": "vivo X500 E listed online, complete specs and design revealed",
-     "link": "https://www.gsmarena.com/vivo_x500_e_listed_online_complete_specs_and_design_revealed-news-75708.php",
-     "pubDate": "Tue, 01 Dec 2026 07:00:03 +0100",
-     "summary": "Recently, third-party cases for the rumored vivo X500 E appeared on Amazon Italy, suggesting that the phone could be a rebranded vivo V80. That has now been confirmed, as the X500 E has been listed on vivo’s official Russian website with the same design and specs as the V80. The vivo X500 E is liste",
-     "source": "GSMArena",
-     "zh": "vivo X500 E listed online, complete specs and design revealed"
-    },
-    {
      "title": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces’",
      "link": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
      "pubDate": "Tue, 01 Dec 2026 04:30:00 +0000",
@@ -2215,14 +2223,6 @@
      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文",
      "source": "少数派",
      "zh": "派早报：英伟达扩大国家安全与出口管制合规措施等"
-    },
-    {
-     "title": "OpenAI’s dots are everything Siri AI should (and could) be",
-     "link": "https://9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be/",
-     "pubDate": "Tue, 01 Dec 2026 00:18:04 +0000",
-     "summary": "9to5Mac is brought to you by Memoket : Memoket Gem is a 0.4 oz AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. 20-hour battery. Available now from memoket.ai and Amazon. Save 10% with code 9to5MemoBF. I am in ",
-     "source": "9to5Mac",
-     "zh": "OpenAI’s dots are everything Siri AI should (and could) be"
     }
    ]
   },
@@ -2233,52 +2233,76 @@
    "total": 13,
    "items": [
     {
-     "title": "iShares BB Rated Corporate Bond ETF declares monthly distribution of $0.2373",
-     "link": "https://seekingalpha.com/news/4677832-ishares-bb-rated-corporate-bond-etf-declares-monthly-distribution-of-02373?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:05:47 -0500",
+     "title": "Tesla’s November sales diverge across key European markets",
+     "link": "https://seekingalpha.com/news/4677836-teslas-november-sales-diverge-across-key-european-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:27:54 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares BB Rated Corporate Bond ETF declares monthly distribution of $0.2373"
+     "zh": "Tesla’s November sales diverge across key European markets"
     },
     {
-     "title": "iShares High Yield Muni Active ETF declares monthly distribution of $0.1962",
-     "link": "https://seekingalpha.com/news/4677830-ishares-high-yield-muni-active-etf-declares-monthly-distribution-of-01962?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:05:21 -0500",
+     "title": "Cypherpunk buys 15 MW data center in Tennessee",
+     "link": "https://seekingalpha.com/news/4677841-cypherpunk-buys-15-mw-data-center-in-tennessee?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:27:22 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares High Yield Muni Active ETF declares monthly distribution of $0.1962"
+     "zh": "Cypherpunk buys 15 MW data center in Tennessee"
     },
     {
-     "title": "iShares Intermediate Government/Credit Bond ETF declares monthly distribution of $0.3372",
-     "link": "https://seekingalpha.com/news/4677829-ishares-intermediate-governmentcredit-bond-etf-declares-monthly-distribution-of-03372?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:04:49 -0500",
+     "title": "QuickLogic expands FPGA chiplet program to ~$2.65M on follow-on order",
+     "link": "https://seekingalpha.com/news/4677840-quicklogic-expands-fpga-chiplet-program-to-265m-on-follow-on-order?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:24:29 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares Intermediate Government/Credit Bond ETF declares monthly distribution of $0.3372"
+     "zh": "QuickLogic expands FPGA chiplet program to ~$2.65M on follow-on order"
     },
     {
-     "title": "iShares 25+ Year Treasury STRIPS Bond ETF declares monthly distribution of $0.1496",
-     "link": "https://seekingalpha.com/news/4677826-ishares-25-year-treasury-strips-bond-etf-declares-monthly-distribution-of-01496?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:04:11 -0500",
+     "title": "Stantec buys Triton Environmental Consultants",
+     "link": "https://seekingalpha.com/news/4677838-stantec-buys-triton-environmental-consultants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:21:30 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares 25+ Year Treasury STRIPS Bond ETF declares monthly distribution of $0.1496"
+     "zh": "Stantec buys Triton Environmental Consultants"
     },
     {
-     "title": "iShares U.S. Treasury Bond ETF declares monthly distribution of $0.0765",
-     "link": "https://seekingalpha.com/news/4677825-ishares-us-treasury-bond-etf-declares-monthly-distribution-of-00765?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:03:39 -0500",
+     "title": "Citi Trends scraps $100M shelf registration, plans to resume share buybacks",
+     "link": "https://seekingalpha.com/news/4677665-citi-trends-scraps-100m-shelf-registration-plans-to-resume-share-buybacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:20:43 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares U.S. Treasury Bond ETF declares monthly distribution of $0.0765"
+     "zh": "Citi Trends scraps $100M shelf registration, plans to resume share buybacks"
     },
     {
-     "title": "iShares GNMA Bond ETF declares monthly distribution of $0.1642",
-     "link": "https://seekingalpha.com/news/4677824-ishares-gnma-bond-etf-declares-monthly-distribution-of-01642?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 07:03:00 -0500",
+     "title": "Core Scientific names Brittany Miller as chief operating officer",
+     "link": "https://seekingalpha.com/news/4677839-core-scientific-names-brittany-miller-as-chief-operating-officer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 07:18:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "iShares GNMA Bond ETF declares monthly distribution of $0.1642"
+     "zh": "Core Scientific names Brittany Miller as chief operating officer"
+    },
+    {
+     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 12:15:00 GMT",
+     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+     "source": "MarketWatch",
+     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
+    },
+    {
+     "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
+     "link": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 12:15:00 GMT",
+     "summary": "On the heels of a rough November, investors might be hoping for a better month to round off the year.",
+     "source": "MarketWatch",
+     "zh": "The S&P 500 has fallen in two Decembers in a row. A third would make history."
+    },
+    {
+     "title": "美股泡沫或藏在“盈利”里：分析师不断上修预期，市场却开始转向防御",
+     "link": "https://wallstreetcn.com/articles/3787091",
+     "pubDate": "Tue, 01 Dec 2026 20:14:31 +0800",
+     "summary": "华尔街期待已久的盈利放缓迟迟没有出现。全球主要股市的远期盈利预期仍在不断刷新历史高位，但市场情绪已悄然转变：投资者开始从周期股撤向防御股，为经济增长动能减弱提前布局。 分析师仍在上调盈利预期，投资者却开始质疑这轮增长能否持续。 法国兴业银行预计，标普500指数2027年和2028年每股盈利增速均为11%，显著低于市场一致预期的18%和17%，其中半导体行业的预测分歧尤为突出。 AI投资也可能从盈利增长的推动力转为新的成本压力。 高盛测算，超大规模云计算厂商的资本开支今年为标普500每股盈利增长贡献12个百分点，到2028年却可能转为5个百分点的拖累。随着GPU和数据中心投资逐步转化为折旧成本，",
+     "source": "华尔街见闻",
+     "zh": "美股泡沫或藏在“盈利”里：分析师不断上修预期，市场却开始转向防御"
     },
     {
      "title": "S&P 500 bear market, AI defeats inflation? A fund manager&apos;s most &apos;outrageous&apos; 2027 predictions",
@@ -2393,14 +2417,6 @@
      "zh": "“冲存款”被叫停！银行内部存款考核写进“罚单”"
     },
     {
-     "title": "汇丰中国调整内地网点：加码财富管理旗舰行，网点总数两年减少近三成",
-     "link": "https://wallstreetcn.com/articles/3787088",
-     "pubDate": "Tue, 01 Dec 2026 18:54:54 +0800",
-     "summary": "12月1日，汇丰中国宣布在上海开设第三家财富管理旗舰网点。 新设的上海黄浦支行位于新天地东台里，首次设立面向高净值客户的“卓越理财·尊尚”服务专区，配备一对一服务团队。 汇丰中国示，自2024年1月首家财富管理旗舰行在上海开业以来，这类网点已增至16家，覆盖内地11个城市。未来三年，旗舰网点总数有望翻倍。 旗舰行的扩张，一部分来自原有网点的升级。 2025年，汇丰中国在杭州、广州、深圳、大连、北京和南京完成六家旗舰型支行改造。在上海，首家升级的徐家汇中心支行调低了柜台等交易区域的面积占比，留出独立空间，供客户与家人、理财经理共同讨论资产配置。 据悉，汇丰中国财富管理旗舰网点平均面积约1800平",
-     "source": "华尔街见闻",
-     "zh": "汇丰中国调整内地网点：加码财富管理旗舰行，网点总数两年减少近三成"
-    },
-    {
      "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
      "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
      "pubDate": "Tue, 01 Dec 2026 10:50:00 GMT",
@@ -2423,22 +2439,6 @@
      "summary": "继国常会提到要实施好存量政策，谋划出台增量政策后，深交所随之做出改革动作。11月22日，深交所发布创业板做市细则，意味着创业板做市商制度即将开启。创业板也成为A股继科创板、北交所之后，第三个引入股票做市商机制的板块。 制度开闸在即，市场最关心的问题随之而来：哪些券商有资格入场？做市业务究竟能带来多大增量？收入预期背后，又要哪些充足的准备？结合公开制度要求，以及财联社采访的情况来看，目前共有 20家券商具备创业板做市申请资格 。相较科创板、北交所，创业板成交更活跃、标的更密集，做市业务有望成为券商新的收入增长点，但重资本投入与刚性考核门槛同样不容小觑。 谁能入场？20家券商概率大 创业板做市细则",
      "source": "东方财富资讯",
      "zh": "创业板做市开闸在即 谁能入场？如何改变当下投资生态？"
-    },
-    {
-     "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 10:15:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it."
-    },
-    {
-     "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
-     "link": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 10:03:00 GMT",
-     "summary": "Actor Hugh Jackman has sold the New York City apartment he once shared with his ex-wife, Deborra-Lee Furness—months after they put the property back on the market with a trimmed price tag.",
-     "source": "MarketWatch",
-     "zh": "Hugh Jackman finds a buyer for New York apartment listed for $29 million"
     },
     {
      "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
@@ -2480,6 +2480,14 @@
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Mexican hairy dwarf porcupines glow bright colors under UV light, and scientists have captured it on camera for the first time",
+     "link": "https://www.livescience.com/animals/land-mammals/mexican-hairy-dwarf-porcupines-glow-bright-colors-under-uv-light-and-scientists-have-captured-it-on-camera-for-the-first-time",
+     "pubDate": "Tue, 01 Dec 2026 12:15:15 +0000",
+     "summary": "Mexico's tree-dwelling porcupines glow bright green, yellow and blue under UV light, helping researchers catch them in the dark.",
+     "source": "Live Science",
+     "zh": "Mexican hairy dwarf porcupines glow bright colors under UV light, and scientists have captured it on camera for the first time"
+    },
     {
      "title": "Ajax was a legendary Trojan war hero — have archaeologists found his tomb?",
      "link": "https://www.livescience.com/archaeology/ajax-was-a-legendary-trojan-war-hero-have-archaeologists-found-his-tomb",
@@ -2615,14 +2623,6 @@
      "summary": "Debut images from ESA's Hera mission show a stadium-size crater and hundreds of new boulders in orbit around asteroid Dimorphos, which NASA attacked with its DART spacecraft in 2022.",
      "source": "Live Science",
      "zh": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission"
-    },
-    {
-     "title": "Why does holding a magnet near a candle make the flame move?",
-     "link": "https://www.livescience.com/physics-mathematics/why-does-holding-a-magnet-near-a-candle-make-the-flame-move",
-     "pubDate": "Sun, 29 Nov 2026 10:00:00 +0000",
-     "summary": "How can a magnet influence a flame? It's less to do with chemistry and more the surrounding air.",
-     "source": "Live Science",
-     "zh": "Why does holding a magnet near a candle make the flame move?"
     },
     {
      "title": "Engineering antibiotics could expand the pool of new drug candidates",

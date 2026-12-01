@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/2 04:12:20",
+ "generated_at": "2026/12/2 04:32:15",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,22 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+     "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+     "pubDate": "Tue, 01 Dec 2026 20:16:23 +0000",
+     "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+     "source": "TechCrunch AI",
+     "zh": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations"
+    },
+    {
+     "title": "Meta’s Muse Charm is officially on sale",
+     "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+     "pubDate": "Tue, 01 Dec 2026 20:11:18 +0000",
+     "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+     "source": "TechCrunch AI",
+     "zh": "Meta’s Muse Charm is officially on sale"
+    },
     {
      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
@@ -89,14 +105,6 @@
      "zh": "Harness Engineering Through Configuration: What VAKRA Taught CUGA"
     },
     {
-     "title": "Huang defends China chip strategy, denies national security violations",
-     "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-     "pubDate": "Tue, 01 Dec 2026 15:10:22 +0000",
-     "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-     "source": "TechCrunch AI",
-     "zh": "Huang defends China chip strategy, denies national security violations"
-    },
-    {
      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
      "link": "https://www.qbitai.com/2026/12/514312.html",
      "pubDate": "Tue, 01 Dec 2026 15:03:19 +0000",
@@ -119,14 +127,6 @@
      "summary": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
      "source": "KDnuggets",
      "zh": "Frameworks That Will Define Agentic AI Development in 2027"
-    },
-    {
-     "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-     "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-     "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
-     "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-     "source": "TechCrunch AI",
-     "zh": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome"
     },
     {
      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
@@ -337,6 +337,14 @@
      "zh": "VinFast to acquire Nissan-Mercedes plant in Mexico for US$370 million"
     },
     {
+     "title": "US Response To Cost Of Living",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/us-response-to-cost-of-living-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 14:22:05 +0000",
+     "summary": "Nearly half of Americans have adjusted their spending habits over the past 12 months in response to the rising cost of living, according to survey data from Statista Consumer […] The post US Response To Cost Of Living appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "US Response To Cost Of Living"
+    },
+    {
      "title": "From Power Traces to Engineering Decisions: Using AI to Analyze Power Measurements During EDVT (Electrical Design Validation Testing) post-silicon validation",
      "link": "https://semiwiki.com/eda/376832-from-power-traces-to-engineering-decisions-using-ai-to-analyze-power-measurements-during-edvt-electrical-design-validation-testing-post-silicon-validation/",
      "pubDate": "Tue, 01 Dec 2026 14:00:13 +0000",
@@ -385,6 +393,30 @@
      "zh": "Formosa Petrochemical expects strong diesel margins despite rising refinery competition"
     },
     {
+     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 11:48:02 +0000",
+     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
+    },
+    {
+     "title": "Antenova’s Garbei SRCI114 is high efficiency loop antenna",
+     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/antenovas-garbei-srci114-is-high-efficiency-loop-antenna-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 10:47:55 +0000",
+     "summary": "Antenova’s Garbei SRCI114 is a compact embedded ceramic loop antenna designed for 868/915 MHz ISM, Sigfox, LoRa, and LPWA passive bands. Suggested applications include IoT and smart devices, industrial automation, and […] The post Antenova’s Garbei SRCI114 is high efficiency loop antenna appeared fi",
+     "source": "Electronics Weekly",
+     "zh": "Antenova’s Garbei SRCI114 is high efficiency loop antenna"
+    },
+    {
+     "title": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
+     "link": "https://www.electronicsweekly.com/news/sponsored-content-the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 10:15:39 +0000",
+     "summary": "There are over 1.6 billion motor vehicles on the road worldwide, including around 1.3 billion passenger cars. On average, five people share one vehicle, and this figure is rising. Mobility […] The post Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern aut",
+     "source": "Electronics Weekly",
+     "zh": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology"
+    },
+    {
      "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
      "link": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
      "pubDate": "Tue, 01 Dec 2026 09:26:18 +0000",
@@ -399,6 +431,22 @@
      "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Dec. 1"
+    },
+    {
+     "title": "Arm-backed Nuvacore raises $200m at $2.2bn valuation",
+     "link": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:15:53 +0000",
+     "summary": "Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of CPU technology […] The post Arm-backed Nuvacore raises $200m at $2.2bn valuation appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Arm-backed Nuvacore raises $200m at $2.2bn valuation"
+    },
+    {
+     "title": "Cambridge quantum startup Riverlane raises $140m",
+     "link": "https://www.electronicsweekly.com/news/business/cambridge-quantum-startup-riverlane-raises-140m-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:14:30 +0000",
+     "summary": "Riverlane, the Cambridge quantum computing startup, has raised $140 million at a valuation of $1.2 billion in a Series D funding round. Planet First Partners led the round with participation […] The post Cambridge quantum startup Riverlane raises $140m appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Cambridge quantum startup Riverlane raises $140m"
     },
     {
      "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
@@ -447,54 +495,6 @@
      "summary": "Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co",
      "source": "Semiconductor Engineering",
      "zh": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)"
-    },
-    {
-     "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
-     "link": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
-     "pubDate": "Mon, 30 Nov 2026 17:31:09 +0000",
-     "summary": "Researchers at the Max Planck Institute of Microstructure Physics published “Integration of Mott neurons and spintronic memories for event-driven spiking neural networks.” Abstract Excerpt “Spiking neural networks provide energy-efficient, event-driven computing, but separating volatile neuronal dyn",
-     "source": "Semiconductor Engineering",
-     "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
-    },
-    {
-     "title": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP",
-     "link": "https://semiwiki.com/ip/agile-analog/376814-agile-analog-powers-aspeeds-pqc-ready-security-platform-with-ip/",
-     "pubDate": "Mon, 30 Nov 2026 16:00:48 +0000",
-     "summary": "ASPEED Technology has integrated six Agile Analog circuit blocks into its AST1080, a second-generation Platform Root of Trust (PRoT) system-on-chip for servers and data center accelerators. The chip brings post-quantum cryptography (PQC), firmware resiliency, and physical tamper monitoring into a 9 ",
-     "source": "SemiWiki",
-     "zh": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP"
-    },
-    {
-     "title": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/onsemi-301126.shtml",
-     "pubDate": "Mon, 30 Nov 2026 15:13:27 GMT",
-     "summary": "Intelligent power and sensing technology firm onsemi of Scottsdale, AZ, USA says that Japan-based Nidec Mobility Corp has selected its EliteSiC JFET technology for converters to be used in hybrid electric vehicles (HEVs). The technology improves power-conversion efficiency while reducing system size",
-     "source": "Semiconductor Today",
-     "zh": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems"
-    },
-    {
-     "title": "Latest issue of Semiconductor Today now available",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/semiconductor-today-291126.shtml",
-     "pubDate": "Mon, 30 Nov 2026 09:23:08 GMT",
-     "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
-     "source": "Semiconductor Today",
-     "zh": "Latest issue of Semiconductor Today now available"
-    },
-    {
-     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
-     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
-     "source": "Semiconductor Today",
-     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
-    },
-    {
-     "title": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/californiadreams-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 14:02:14 GMT",
-     "summary": "California DREAMS (Defense Ready Electronics and Microdevices Superhub) and the California Pacific Northwest AI Hardware Hub are consolidating their organizations into a single, expanded superhub that will provide startups, defense contractors, commercial companies, innovators, and government partne",
-     "source": "Semiconductor Today",
-     "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
     }
    ]
   },
@@ -504,6 +504,14 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Top 10 robotics stories of November 2026",
+     "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+     "pubDate": "Tue, 01 Dec 2026 19:59:21 +0000",
+     "summary": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Top 10 robotics stories of November 2026"
+    },
     {
      "title": "Proception takes hands-first approach with Pro-1 robot",
      "link": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
@@ -599,14 +607,6 @@
      "summary": "Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control. The post Why humanoids need more than position feedback appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "Why humanoids need more than position feedback"
-    },
-    {
-     "title": "Can robots help America build nuclear reactors faster?",
-     "link": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
-     "pubDate": "Mon, 30 Nov 2026 17:35:20 +0000",
-     "summary": "The U.S. is struggling to build nuclear reactors as quickly as China, but Everstar believes robotics could help close the gap. The post Can robots help America build nuclear reactors faster? appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "Can robots help America build nuclear reactors faster?"
     },
     {
      "title": "Why do some robots feel creepy? We deliberately built one to find out",
@@ -860,7 +860,7 @@
      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
      "link": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
      "pubDate": "Tue, 01 Dec 2026 13:30:34 -0500",
-     "summary": "&nbsp;Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
+     "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
      "source": "Utility Dive",
      "zh": "SEIA ups 5-year US energy storage forecast amid industry tailwinds"
     },
@@ -881,12 +881,12 @@
      "zh": "AI Is Upending Mathematics And Physics. What Could Possibly Go Wrong?"
     },
     {
-     "title": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos.",
+     "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.",
      "link": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
      "pubDate": "Tue, 01 Dec 2026 13:00:00 -0500",
      "summary": "PJM&rsquo;s proposal will slow new generation deployment and customer interconnections across the region, writes&nbsp;John Miller, the director of transmission policy at the Corporate Energy Buyers Association.",
      "source": "Utility Dive",
-     "zh": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos."
+     "zh": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos."
     },
     {
      "title": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
@@ -1804,7 +1804,7 @@
      "title": "ATProto's private data protocol is now in beta",
      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
      "pubDate": "Tue, 01 Dec 2026 19:07:37 +0000",
-     "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 37 # Comments: 8",
+     "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 52 # Comments: 13",
      "source": "Hacker News",
      "zh": "ATProto's private data protocol is now in beta"
     },
@@ -1868,7 +1868,7 @@
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "link": "https://www.aboutamazon.com/amazon-ergo",
      "pubDate": "Tue, 01 Dec 2026 17:52:30 +0000",
-     "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=50718402 Points: 192 # Comments: 108",
+     "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=50718402 Points: 242 # Comments: 129",
      "source": "Hacker News",
      "zh": "Amazon Ergo: A fast, cost-effective open-weights model"
     },
@@ -1897,26 +1897,18 @@
      "zh": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner"
     },
     {
-     "title": "Meta’s next social app, IRL, is designed to get people offline",
-     "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
-     "pubDate": "Tue, 01 Dec 2026 17:15:28 +0000",
-     "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
-     "source": "TechCrunch",
-     "zh": "Meta’s next social app, IRL, is designed to get people offline"
-    },
-    {
-     "title": "Backblaze Sending the Names of Files on B2 to an Ad Tracker – Again",
-     "link": "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/",
+     "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+     "link": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
      "pubDate": "Tue, 01 Dec 2026 17:14:13 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/ Comments URL: https://news.ycombinator.com/item?id=50717723 Points: 115 # Comments: 18",
+     "summary": "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaz... Comments URL: https://news.ycombinator.com/item?id=50717723 Points: 136 # Comments: 21",
      "source": "Hacker News",
-     "zh": "Backblaze Sending the Names of Files on B2 to an Ad Tracker – Again"
+     "zh": "Backblaze sending the names of files on B2 to an ad tracker again"
     },
     {
      "title": "Michael Caine has died",
      "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
      "pubDate": "Tue, 01 Dec 2026 17:09:12 +0000",
-     "summary": "https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a... https://www.nytimes.com/2026/12/01/movies/michael-caine-dead... , https://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50717648 Points: 93 # Comments: 78",
+     "summary": "https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a... https://www.nytimes.com/2026/12/01/movies/michael-caine-dead... , https://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50717648 Points: 123 # Comments: 86",
      "source": "Hacker News",
      "zh": "Michael Caine has died"
     },
@@ -1924,7 +1916,7 @@
      "title": "Ty 1.0: Fast Python type checker and language server",
      "link": "https://astral.sh/blog/ty-1.0",
      "pubDate": "Tue, 01 Dec 2026 16:55:20 +0000",
-     "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 200 # Comments: 44",
+     "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 218 # Comments: 48",
      "source": "Hacker News",
      "zh": "Ty 1.0: Fast Python type checker and language server"
     },
@@ -1935,14 +1927,6 @@
      "summary": "本文来自微信公众号： 财联社 ，作者：李莹 历经南北战争和大萧条仍持续增长的美国人口，今年或将迎来有统计以来的首次下降，比此前预期提前了半个多世纪。特朗普移民收紧政策推动移民净流出，是这一拐点提前到来的主要原因。 据媒体当地时间12月1日报道，美国智库美国企业研究所（AEI）与布鲁金斯学会联合发布的分析显示，美国今年移民预计将净流出约61.5万人。 由于出生人数超过死亡人数的部分不足以抵消这一缺口，美国总人口到年底将减少，从而打破自1790年开始统计以来逐年增长的纪录。美国人口普查局2023年曾预计，这一拐点要到2081年才会出现。 这份分析由AEI高级研究员Stan Veuger与布鲁金斯学",
      "source": "虎嗅",
      "zh": "美国总人口，今年或迎史上首次下降"
-    },
-    {
-     "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
-     "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
-     "pubDate": "Tue, 01 Dec 2026 16:15:38 +0000",
-     "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
-     "source": "TechCrunch",
-     "zh": "Google fixes Authenticator bug that locked iPhone users out of their accounts"
     },
     {
      "title": "假如我是蔡磊",
@@ -1967,6 +1951,22 @@
      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《今年结束前最值得做的 7 件事》 十二月到了。 每年到了这个时候，我观察，身边很多人会不约而同地陷入两种状态。 第一种，是“来不及了”。 年初写了一串计划，要读二十本书、要瘦十斤、开始做副业……大部分，都还停在开头。于是心里涌上一阵慌张，只剩三十天了，现在做什么都晚了吧？ 另一种状态，是明年再说。 既然今年已经这样了，那干脆明年再说。反正1月1号一到，一切都可以重启，到时候再好好开始。 这两种状态背后，其实藏着同一个念头，也就是把十二月，当成了“垃圾时间”。 如果你也有类似的感受，不必责怪自己，这几乎是每",
      "source": "虎嗅",
      "zh": "今年结束前最值得做的7件事"
+    },
+    {
+     "title": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱",
+     "link": "https://www.ithome.com/1/035/374.htm",
+     "pubDate": "Tue, 01 Dec 2026 15:39:35 GMT",
+     "summary": "IT之家 12 月 1 日消息，今日，长安启源 NEVO X 概念车在泰国车展迎来全球首秀。 该车定位 L4 级智能座舱概念产品，核心看点集中在“天枢未来座舱”的可折叠方向盘、可旋转零重力座椅和无 B 柱设计。 座舱布局方面，NEVO X 采用 4+2 灵活布局，通过座椅旋转和姿态变化，可在 4 座与 6 座模式间自由切换。长安启源表示，现有产品座舱布局相对固定，难以实现灵活调整，NEVO X 试图在这一层面做出突破。 在 L4 级自动驾驶场景下，NEVO X 配备可收缩方向盘和脚踏板，方向盘收起后座舱可转为休息或社交空间。IT之家注意到，其座舱内还集成数字显示天幕、环绕式氛围灯、光疗系统、环",
+     "source": "IT之家",
+     "zh": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱"
+    },
+    {
+     "title": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
+     "link": "https://www.ithome.com/1/035/373.htm",
+     "pubDate": "Tue, 01 Dec 2026 15:08:47 GMT",
+     "summary": "IT之家 12 月 1 日消息，据科技媒体 Linuxiac 今天报道，OpenSSL 4.1.1 现已发布，共计修复 16 项安全漏洞，其中 3 项为中危漏洞，另外 13 项为低危漏洞， 建议所有用户尽快更新 。 据介绍，其中一项比较严重的漏洞（IT之家注：CVE-2026-120665）影响了启用加密客户端问候（ECH）时的服务器名称验证机制，攻击者可能利用该漏洞冒充服务器。 另一项漏洞（CVE-2026-120667）涉及在对超大 ASN.1 对象重新编码时发生的堆缓冲区溢出，可能导致拒绝服务攻击。 第三项中危漏洞（CVE-2026-123780）与 TLS 和 DTLS 握手期间缺乏内",
+     "source": "IT之家",
+     "zh": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞"
     }
    ]
   },
@@ -1976,6 +1976,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "IKEA’s latest Bluetooth speaker doubles as a piece of art",
+     "link": "https://www.androidauthority.com/ikea-kulturell-bluetooth-speaker-3741884/",
+     "pubDate": "Tue, 01 Dec 2026 20:23:35 +0000",
+     "summary": "IKEA is challenging what a speaker should look like.",
+     "source": "Android Authority",
+     "zh": "IKEA’s latest Bluetooth speaker doubles as a piece of art"
+    },
+    {
+     "title": "‘Glasses app from Google’ companion released on Android and iOS",
+     "link": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
+     "pubDate": "Tue, 01 Dec 2026 20:21:12 +0000",
+     "summary": "Ahead of the Android XR launch on December 10, Google has released the “Glasses” companion app on the Play Store and Apple App Store . more…",
+     "source": "9to5Google",
+     "zh": "‘Glasses app from Google’ companion released on Android and iOS"
+    },
+    {
+     "title": "T-Mobile customers receive surprise $108 in second payment from data breach lawsuit",
+     "link": "https://www.androidauthority.com/t-mobile-data-breach-settlement-second-payout-3741921/",
+     "pubDate": "Tue, 01 Dec 2026 20:11:51 +0000",
+     "summary": "The money is from what was left in the settlement fund after the first round of distribution.",
+     "source": "Android Authority",
+     "zh": "T-Mobile customers receive surprise $108 in second payment from data breach lawsuit"
+    },
     {
      "title": "Apple loses bid to appeal class certification in Apple Pay antitrust case",
      "link": "https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/",
@@ -2097,22 +2121,6 @@
      "zh": "Google expands tap to share with Photos support and new phone compatibility"
     },
     {
-     "title": "Google expands Gboard’s sign language interpreter to new Pixel, Samsung, and Motorola phones",
-     "link": "https://www.androidauthority.com/gboard-sign-to-text-expand-3741829/",
-     "pubDate": "Tue, 01 Dec 2026 19:00:54 +0000",
-     "summary": "December Android Drop lets more phones use Google's sign-to-text interpreter.",
-     "source": "Android Authority",
-     "zh": "Google expands Gboard’s sign language interpreter to new Pixel, Samsung, and Motorola phones"
-    },
-    {
-     "title": "Android 17 makes hearing aid adjustments faster with new lock screen controls",
-     "link": "https://www.androidauthority.com/android-17-lock-screen-hearing-aid-controls-3741846/",
-     "pubDate": "Tue, 01 Dec 2026 19:00:44 +0000",
-     "summary": "The update puts hearing aid controls right on your lock screen.",
-     "source": "Android Authority",
-     "zh": "Android 17 makes hearing aid adjustments faster with new lock screen controls"
-    },
-    {
      "title": "Why Gen Z is willing to pay good money for an old iPhone 5c",
      "link": "https://www.engadget.com/2329588/why-gen-z-is-willing-to-pay-good-money-for-an-old-iphone-5c/",
      "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
@@ -2151,14 +2159,6 @@
      "summary": "The Tamagotchi-like AI device comes with a year of free cellular service.",
      "source": "Engadget",
      "zh": "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one"
-    },
-    {
-     "title": "Wear OS 7.1 December update rolling out to Pixel Watch 5, 4, & 3",
-     "link": "https://9to5google.com/2026/12/01/wear-os-7-1-pixel-watch-update/",
-     "pubDate": "Tue, 01 Dec 2026 18:40:17 +0000",
-     "summary": "As previewed with the November 2026 Pixel Drop , Google is now rolling out Wear OS 7.1 to the Pixel Watch 3, 4, and 5. more…",
-     "source": "9to5Google",
-     "zh": "Wear OS 7.1 December update rolling out to Pixel Watch 5, 4, & 3"
     },
     {
      "title": "Paramount is coming to Movies Anywhere soon",
@@ -2225,12 +2225,60 @@
    "total": 13,
    "items": [
     {
+     "title": "Royce Global Value Trust declares $3.63 dividend",
+     "link": "https://seekingalpha.com/news/4678302-royce-global-value-trust-declares-3_63-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 15:25:16 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Royce Global Value Trust declares $3.63 dividend"
+    },
+    {
+     "title": "Royce Small-Cap Trust Inc declares $1.254 dividend",
+     "link": "https://seekingalpha.com/news/4678301-royce-small-cap-trust-inc-declares-1_254-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 15:23:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Royce Small-Cap Trust Inc declares $1.254 dividend"
+    },
+    {
+     "title": "US Metro Bank declares $0.04 dividend",
+     "link": "https://seekingalpha.com/news/4678300-us-metro-bank-declares-0_04-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 15:19:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "US Metro Bank declares $0.04 dividend"
+    },
+    {
+     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 20:15:00 GMT",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "source": "MarketWatch",
+     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
+    },
+    {
+     "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+     "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 20:11:00 GMT",
+     "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
+     "source": "MarketWatch",
+     "zh": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market"
+    },
+    {
      "title": "Agility Robotics has a workhorse humanoid robot coming to the market",
      "link": "https://seekingalpha.com/news/4677899-agility-robotics-has-a-workhorse-humanoid-robot-coming-to-the-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 15:05:53 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Agility Robotics has a workhorse humanoid robot coming to the market"
+    },
+    {
+     "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+     "link": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html",
+     "pubDate": "Tue, 01 Dec 2026 20:00:22 GMT",
+     "summary": "The crypto market, despite its seeming maturation, still remains vulnerable to volatility and financial risks that have long plagued the sector.",
+     "source": "CNBC",
+     "zh": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains"
     },
     {
      "title": "特朗普：土耳其将放弃俄S-400以换取美F-35",
@@ -2279,30 +2327,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "VC investments in humanoids have doubled from 2025"
-    },
-    {
-     "title": "'Trump put' and 'vol crush' fueling AI rebound - Nomura",
-     "link": "https://seekingalpha.com/news/4678293-trump-put-and-vol-crush-fueling-ai-rebound---nomura?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 14:47:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "'Trump put' and 'vol crush' fueling AI rebound - Nomura"
-    },
-    {
-     "title": "TRX Gold outlines fiscal 2027 output of 27,500-32,500 oz while targeting $40M-$45M in capex",
-     "link": "https://seekingalpha.com/news/4678296-trx-gold-outlines-fiscal-2027-output-of-27500minus-32500-oz-while-targeting-40m-45m-in-capex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 14:44:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "TRX Gold outlines fiscal 2027 output of 27,500-32,500 oz while targeting $40M-$45M in capex"
-    },
-    {
-     "title": "Novo laying off workers at product strategy arm in Denmark",
-     "link": "https://seekingalpha.com/news/4678295-novo-cutting-jobs-product-strategy-arm-denmark?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 14:43:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Novo laying off workers at product strategy arm in Denmark"
     },
     {
      "title": "也门萨那传出巨大爆炸声",
@@ -2356,7 +2380,7 @@
      "title": "美股三大指数震荡走强 纳指涨逾1% 芯片股多数上涨 国际油价涨超4%",
      "link": "http://finance.eastmoney.com/news/1345,202612013944444896.html",
      "pubDate": "Wed, 02 Dec 2026 03:15:53 +0800",
-     "summary": "美东时间周二，美股三大指数震荡上涨， 截至发稿， 道琼斯指数涨0.36%，标普500指数涨0.83%， 纳斯达克 综合 指数涨1.22%。 芯片股多数上涨， 截至发稿， 今日发布多项AI领域合作和研究进展的 英伟达 涨2.45%；Cerebras大涨16.36%，公司与 英伟达 合作加速 AI智能体 推理；AMD涨6.97%，ARM涨5.28%， SK海力士 涨4.42%， 拉姆研究 涨3.15%。 商品市场方面，国际油价持续走强。截至发稿，WTI原油 期货 价格涨4.28%，报85.93美元/桶；布伦特原油 期货 价格涨4.25%，报94.28美元/桶。 全球要闻 欧元区11月通胀率降至3.",
+     "summary": "美东时间周二，美股三大指数震荡上涨， 截至发稿， 道琼斯指数涨0.23%，标普500指数涨0.85%， 纳斯达克 综合 指数涨1.31%。 芯片股多数上涨， 截至发稿， 今日发布多项AI领域合作和研究进展的 英伟达 涨2.45%；Cerebras大涨16.36%，公司与 英伟达 合作加速 AI智能体 推理；AMD涨6.97%，ARM涨5.28%， SK海力士 涨4.42%， 拉姆研究 涨3.15%。 商品市场方面，国际油价持续走强。截至发稿，WTI原油 期货 价格涨4.28%，报85.93美元/桶；布伦特原油 期货 价格涨4.25%，报94.28美元/桶。 全球要闻 欧元区11月通胀率降至3.",
      "source": "东方财富资讯",
      "zh": "美股三大指数震荡走强 纳指涨逾1% 芯片股多数上涨 国际油价涨超4%"
     },
@@ -2439,30 +2463,6 @@
      "summary": "Ukraine has shown that Putin’s brandishing of his atomic arsenal will not stop conventional attacks on Russian territory",
      "source": "Financial Times",
      "zh": "Nuclear threats are not deterring anyone anymore"
-    },
-    {
-     "title": "英伟达CFO：增长路线未受管理层风波影响，下财年营收指引不变，企业AI支出未见顶",
-     "link": "https://wallstreetcn.com/articles/3787115",
-     "pubDate": "Wed, 02 Dec 2026 01:22:14 +0800",
-     "summary": "英伟达首席财务官（CFO）Colette Kress在最新讲话中强调，公司增长势头和产品路线图均未受到近期管理层风波影响，AI算力需求依然超过供应，下财年营收增长预期保持不变。 当地时间12月1日周二，Kress在瑞银全球科技与AI大会上接受投资者提问。她表示，英伟达的增长计划“完全没有改变”，大型科技公司的AI资本开支暂时看不到在2027年或2028年见顶的迹象。她还透露，主要云服务商相关协议金额已经超过2.5万亿美元，较此前约2万亿美元进一步增加。 Kress讲话传出后，英伟达股价在周二美股早盘涨幅扩大，一度接近4.9%。市场关注的焦点不仅是她重申了强劲的增长指引，也包括她对供应链成本、下",
-     "source": "华尔街见闻",
-     "zh": "英伟达CFO：增长路线未受管理层风波影响，下财年营收指引不变，企业AI支出未见顶"
-    },
-    {
-     "title": "Huang says he did not give sensitive information to suspected Chinese spy",
-     "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
-     "pubDate": "Tue, 01 Dec 2026 17:20:27 GMT",
-     "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
-     "source": "Financial Times",
-     "zh": "Huang says he did not give sensitive information to suspected Chinese spy"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 17:15:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     }
    ]
   },

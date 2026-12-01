@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/1 19:11:54",
+ "generated_at": "2026/12/1 19:19:01",
  "recent_days": 7,
  "industries": [
   {
@@ -273,6 +273,14 @@
      "zh": "WSTS sees chip market more than doubling to US$1.8 trillion in 2026 as memory sales soar"
     },
     {
+     "title": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
+     "link": "https://www.electronicsweekly.com/news/sponsored-content-the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 10:15:39 +0000",
+     "summary": "There are over 1.6 billion motor vehicles on the road worldwide, including around 1.3 billion passenger cars. On average, five people share one vehicle, and this figure is rising. Mobility […] The post Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern aut",
+     "source": "Electronics Weekly",
+     "zh": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology"
+    },
+    {
      "title": "BAE Systems wins US$6 billion NATO vehicle deal as Europe boosts defense spending",
      "link": "https://www.digitimes.com/news/a20261201PD235/vehicle-equipment-finland-ukraine-training.html",
      "pubDate": "Tue, 1 Dec 2026 09:56:30 GMT",
@@ -319,6 +327,46 @@
      "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Dec. 1"
+    },
+    {
+     "title": "Arm-backed Nuvacore  raises $200m at $2.2bn valuation",
+     "link": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:15:53 +0000",
+     "summary": "Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of CPU technology […] The post Arm-backed Nuvacore raises $200m at $2.2bn valuation appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Arm-backed Nuvacore  raises $200m at $2.2bn valuation"
+    },
+    {
+     "title": "Cambridge quantum startup Riverlane raises $140m",
+     "link": "https://www.electronicsweekly.com/news/business/cambridge-quantum-startup-riverlane-raises-140m-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:14:30 +0000",
+     "summary": "Riverlane, the Cambridge quantum computing startup, has raised $140 million at a valuation of $1.2 billion in a Series D funding round. Planet First Partners led the round with participation […] The post Cambridge quantum startup Riverlane raises $140m appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Cambridge quantum startup Riverlane raises $140m"
+    },
+    {
+     "title": "Anglia signs Zynalog Semiconductor",
+     "link": "https://www.electronicsweekly.com/news/business/anglia-signs-zynalog-semiconductor-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:11:39 +0000",
+     "summary": "Anglia Components has signed a pan-European franchise agreement with Zynalog Semiconductor, the mixed-signal IC specialist. “Our customers are sick and tired of being dictated to by the large players which […] The post Anglia signs Zynalog Semiconductor appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Anglia signs Zynalog Semiconductor"
+    },
+    {
+     "title": "Toshiba adds 80V-rated eFuse IC for systems operating up to 54V",
+     "link": "https://www.electronicsweekly.com/news/products/digital-integrated-circuits/toshiba-adds-80v-rated-efuse-ic-for-systems-operating-up-to-54v-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:06:00 +0000",
+     "summary": "Toshiba has added an 80V-rated electronic fuse (eFuse IC) to its lineup built-in power line protection functions for systems operating up to 54V. The TCKE1401NM is housed in a VQFN24D […] The post Toshiba adds 80V-rated eFuse IC for systems operating up to 54V appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Toshiba adds 80V-rated eFuse IC for systems operating up to 54V"
+    },
+    {
+     "title": "400V and 650V fast recovery rectifiers",
+     "link": "https://www.electronicsweekly.com/news/products/discretes/400v-and-650v-fast-recovery-rectifiers-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:05:48 +0000",
+     "summary": "Nexperia has brought out a new series of 400V and 650V fast recovery rectifier, expanding its portfolio for automotive and industrial power conversion applications. Housed in DPAK (TO-252) Real-2-Pin (R2P) […] The post 400V and 650V fast recovery rectifiers appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "400V and 650V fast recovery rectifiers"
     },
     {
      "title": "Canada Tackles Lab-to-Fab Skills Gap",
@@ -447,46 +495,6 @@
      "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
      "source": "Semiconductor Today",
      "zh": "Latest issue of Semiconductor Today now available"
-    },
-    {
-     "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:57 +0000",
-     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) with next-generation processors and artificial intelligence accelerators. U.S. patent application US 2026/03",
-     "source": "SemiWiki",
-     "zh": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration"
-    },
-    {
-     "title": "CEO Interview with Hector Gonzalez of Sparxity",
-     "link": "https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:31 +0000",
-     "summary": "Hector is co-founder and CEO of Sparxity, a deep-tech company providing brain-inspired microchips and systems for the new generation of sparse AI models. With a vision of disrupting computing via extreme scale, event-based communication, and programmable dynamics, Hector has contributed to positioni",
-     "source": "SemiWiki",
-     "zh": "CEO Interview with Hector Gonzalez of Sparxity"
-    },
-    {
-     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
-     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
-     "source": "Semiconductor Today",
-     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
-    },
-    {
-     "title": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/californiadreams-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 14:02:14 GMT",
-     "summary": "California DREAMS (Defense Ready Electronics and Microdevices Superhub) and the California Pacific Northwest AI Hardware Hub are consolidating their organizations into a single, expanded superhub that will provide startups, defense contractors, commercial companies, innovators, and government partne",
-     "source": "Semiconductor Today",
-     "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
-    },
-    {
-     "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
-     "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
-     "summary": "Avicena Tech Corp of Sunnyvale, CA, USA, which is developing micro-LED-based optical interconnects, has raised over $100m in Series C funding to accelerate commercialization of its LightBundle platform for AI infrastructure. The round included new and existing investors InterVest, Tiger Global, Cerb",
-     "source": "Semiconductor Today",
-     "zh": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects"
     }
    ]
   },
@@ -833,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Central-Bank-Rolls-Back-Special-Dollar-Support-for-Oil-Refiners.html",
+     "pubDate": "Tue, 01 Dec 2026 05:15:00 -0600",
+     "summary": "The Reserve Bank of India (RBI) has asked Indian state-owned refiners to resume buying half of their U.S. dollar needs on the foreign exchange market, instead of relying on a special dollar supply window that the central bank of the world’s third-largest crude oil importer has created, Reuters repor",
+     "source": "OilPrice",
+     "zh": "India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners"
+    },
+    {
      "title": "Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America",
      "link": "https://www.energy-storage.news/grenergy-copenhagen-infrastructure-partners-advance-gwh-scale-solar-plus-storage-developments-in-latin-america/",
      "pubDate": "Tue, 01 Dec 2026 11:03:53 +0000",
@@ -1023,14 +1039,6 @@
      "summary": "Fluence will supply a 408MWh battery energy storage system (BESS) to be retrofitted to an operating solar PV plant in Victoria, Australia.",
      "source": "Energy Storage News",
      "zh": "Fluence to retrofit 408MWh AC-coupled BESS at Victoria’s Glenrowan solar PV plant in Australia"
-    },
-    {
-     "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
-     "link": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
-     "pubDate": "Mon, 30 Nov 2026 18:00:00 -0600",
-     "summary": "Meteorological winter in the Northern Hemisphere begins Tuesday, and the good news is that an El Niño pattern is forecast to keep temperatures in parts of the US above their 30-year seasonal averages through the first half of December. The warmer outlook sent US natural gas futures for January deliv",
-     "source": "OilPrice",
-     "zh": "El Niño Is Spoiling the Party for Natural Gas Bulls"
     },
     {
      "title": "Commission Undercuts EU Car Talks with Plug-in-Hybrid Greenwashing Loophole",
@@ -1529,6 +1537,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+     "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+     "pubDate": "Tue, 01 Dec 2026 11:11:46 +0000",
+     "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline"
+    },
+    {
      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
      "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
      "pubDate": "Tue, 01 Dec 2026 10:59:57 +0000",
@@ -1695,14 +1711,6 @@
      "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
      "source": "SecurityWeek",
      "zh": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks"
-    },
-    {
-     "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-     "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-     "pubDate": "Mon, 30 Nov 2026 18:27:07 +0000",
-     "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "SAT Administrator College Board Breached in AI-Assisted Attack"
     },
     {
      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
@@ -1977,14 +1985,6 @@
    "total": 7,
    "items": [
     {
-     "title": "Apple @ Work Podcast: Mount Thor wants to build the Apple cloud",
-     "link": "https://9to5mac.com/2026/12/01/mount-thor-wants-to-build-the-apple-cloud/",
-     "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
-     "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organiza",
-     "source": "9to5Mac",
-     "zh": "Apple @ Work Podcast: Mount Thor wants to build the Apple cloud"
-    },
-    {
      "title": "Apple claims in court filing that OpenAI stole 481 trade secrets",
      "link": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
      "pubDate": "Tue, 01 Dec 2026 10:37:21 +0000",
@@ -2215,6 +2215,14 @@
      "summary": "Apple’s Mac lineup is stronger than ever this year, largely thanks to the new MacBook Neo. If you’re deciding between the MacBook Neo and the MacBook Air this holiday season, here’s everything you need to know. MacBook Neo 256GB: $599 (Reg. $699) MacBook Neo 512GB with Touch ID: $699 (Reg. $799) 13-",
      "source": "9to5Mac",
      "zh": "MacBook Neo vs MacBook Air: Which should you buy right now?"
+    },
+    {
+     "title": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion",
+     "link": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
+     "pubDate": "Mon, 30 Nov 2026 23:33:41 +0000",
+     "summary": "Users in the US looking to expand their digital movie and TV show collections can now take advantage of this year’s holiday promotion in the Apple TV app, with a different deal every day for the next 18 days. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion"
     }
    ]
   },
@@ -2225,6 +2233,86 @@
    "total": 13,
    "items": [
     {
+     "title": "iShares BBB-B CLO Active ETF declares monthly distribution of $0.2653",
+     "link": "https://seekingalpha.com/news/4677789-ishares-bbb-b-clo-active-etf-declares-monthly-distribution-of-02653?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 06:13:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares BBB-B CLO Active ETF declares monthly distribution of $0.2653"
+    },
+    {
+     "title": "Burning Rock Biotech GAAP EPS of -$0.01, revenue of $22.14M",
+     "link": "https://seekingalpha.com/news/4677788-burning-rock-biotech-gaap-eps-of-0_01-revenue-of-22_14m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 06:13:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Burning Rock Biotech GAAP EPS of -$0.01, revenue of $22.14M"
+    },
+    {
+     "title": "iShares Agency Bond ETF declares monthly distribution of $0.3326",
+     "link": "https://seekingalpha.com/news/4677787-ishares-agency-bond-etf-declares-monthly-distribution-of-03326?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 06:13:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Agency Bond ETF declares monthly distribution of $0.3326"
+    },
+    {
+     "title": "【调研快报】久其软件接待国信证券股份有限公司等4家机构调研",
+     "link": "http://stock.eastmoney.com/news/11064,202612013944207255.html",
+     "pubDate": "Tue, 01 Dec 2026 19:12:19 +0800",
+     "summary": "久其软件 12月1日公告称， 12月1日 接待 国信证券 股份有限公司 等4家机构 调研。 接待人员包括高级副总裁、董事会秘书 王海霞,证券事务代表 邱晶。 公司就以下问题进行了回复： (一)展厅参观 来访人员参观公司展厅,了解公司发展历程、主要业务、核心客户、企业文化等内容。 (二) 公司介绍 公司向本次活动参与对象介绍了公司的经营概览、核心能力、业务发展等内容。 (三) 会议交流内容纪要 1、 公司数字传播业务模式是什么?代理商级别如何?与同行业相... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，",
+     "source": "东方财富股票",
+     "zh": "【调研快报】久其软件接待国信证券股份有限公司等4家机构调研"
+    },
+    {
+     "title": "Pennon Group Plc Non-GAAP EPS of 23.00p, revenue of £713.9M",
+     "link": "https://seekingalpha.com/news/4677786-pennon-group-plc-non-gaap-eps-of-2300p-revenue-of-7139m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 06:11:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Pennon Group Plc Non-GAAP EPS of 23.00p, revenue of £713.9M"
+    },
+    {
+     "title": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+     "link": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 11:11:00 GMT",
+     "summary": "Saxo Bank included JD Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.",
+     "source": "MarketWatch",
+     "zh": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving"
+    },
+    {
+     "title": "Amber International Holding Limited Non-GAAP EPADS of $0.03, revenue of $13.8M",
+     "link": "https://seekingalpha.com/news/4677785-amber-international-holding-limited-non-gaap-epads-of-003-revenue-of-138m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 06:10:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Amber International Holding Limited Non-GAAP EPADS of $0.03, revenue of $13.8M"
+    },
+    {
+     "title": "东阳光：控股股东一致行动人拟增持5亿至10亿元股份",
+     "link": "http://finance.eastmoney.com/news/11215,202612013944206322.html",
+     "pubDate": "Tue, 01 Dec 2026 19:09:23 +0800",
+     "summary": "东阳光 (600673.SH)公告称，公司控股股东深圳 东阳光 实业的一致行动人宜昌药业股份拟自公告披露之日起6个月内，通过集中竞价、大宗交易等方式增持公司A股股份， 增持金额不低于5亿元且不高于10亿元 。增持基于对公司未来发展信心及AI战略转型成效的认可，旨在维护全体股东利益。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "东阳光：控股股东一致行动人拟增持5亿至10亿元股份"
+    },
+    {
+     "title": "AI交易反弹动能减弱，美股盘前纳指反弹、英伟达涨超3.7%，油价与美债收益率同步走高",
+     "link": "https://wallstreetcn.com/articles/3787069",
+     "pubDate": "Tue, 01 Dec 2026 19:09:03 +0800",
+     "summary": "人工智能概念股的反弹正在失去动能，对AI投资回报的疑虑、持续走高的债券收益率与地缘政治风险三者叠加，令投资者在12月的首个交易日转向谨慎。全球股市涨幅明显收窄，美债延续跌势，原油在11月重挫后强劲反弹逾2%。 截至周二，美股期货回吐早盘全部涨幅，纳斯达克100指数期货基本持平，标普500指数期货涨幅收缩至0.2%，显示华尔街周一的乐观情绪正在消退。Anthropic美股盘前跌超3%，现报102.49美元。亚洲股市涨幅由盘中高点1.2%收窄至0.5%，韩国等AI交易的关键风向标市场均从盘中高位回落。 市场同时等待两项关键事件：英伟达首席执行官Jensen Huang在国会作证，以及周五公布的美国",
+     "source": "华尔街见闻",
+     "zh": "AI交易反弹动能减弱，美股盘前纳指反弹、英伟达涨超3.7%，油价与美债收益率同步走高"
+    },
+    {
+     "title": "乌克兰基辅市长：基辅共有32人受伤",
+     "link": "http://finance.eastmoney.com/news/1351,202612013944207084.html",
+     "pubDate": "Tue, 01 Dec 2026 19:08:40 +0800",
+     "summary": "乌克兰基辅市长：基辅共有32人受伤。目前有12名伤者在 医院 住院治疗，其中1人伤势危重。敌方袭击造成4人死亡。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "乌克兰基辅市长：基辅共有32人受伤"
+    },
+    {
      "title": "Victrex Non-GAAP EPS of 41.50p, revenue of £314.8M; gives FY2027 outlook",
      "link": "https://seekingalpha.com/news/4677784-victrex-non-gaap-eps-of-4150p-revenue-of-3148m-gives-fy2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 06:07:06 -0500",
@@ -2233,12 +2321,28 @@
      "zh": "Victrex Non-GAAP EPS of 41.50p, revenue of £314.8M; gives FY2027 outlook"
     },
     {
-     "title": "AM Markets Need to Know: Burry bets, Claude flags crypto risks, and more",
-     "link": "https://seekingalpha.com/news/4677783-am-markets-need-to-know-burry-bets-claude-flags-crypto-risks-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 06:02:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AM Markets Need to Know: Burry bets, Claude flags crypto risks, and more"
+     "title": "长城汽车：11月汽车销量同比增长2.15%",
+     "link": "http://stock.eastmoney.com/news/11219,202612013944205754.html",
+     "pubDate": "Tue, 01 Dec 2026 19:06:42 +0800",
+     "summary": "长城汽车 12月1日公告，2026年11月，公司 汽车 销量136,084台，同比增长2.15%；产量136,494台，同比增长1.71%。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "长城汽车：11月汽车销量同比增长2.15%"
+    },
+    {
+     "title": "大洋电机：截至11月30日最新股东户数20.27万户，较上期减少24.06%",
+     "link": "http://stock.eastmoney.com/news/11111,202612013944203169.html",
+     "pubDate": "Tue, 01 Dec 2026 19:06:18 +0800",
+     "summary": "大洋电机 最新披露数据显示，截至11月30日公司股东户数为20.27万户，较上期(2026年10月31日) 减少6.42万户，降幅为24.06% 。户均持有流通股数量 由上期的7013股上升至9199股， 户均持股金额 由上期的5.17万元增加至6.32万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "大洋电机：截至11月30日最新股东户数20.27万户，较上期减少24.06%"
+    },
+    {
+     "title": "连SpaceX都被评表现不佳？美国“金穹”天基拦截网络传出新消息",
+     "link": "http://stock.eastmoney.com/news/1768,202612013944203017.html",
+     "pubDate": "Tue, 01 Dec 2026 19:05:28 +0800",
+     "summary": "自诞生之初就被打上巨大问号的美国“金色穹顶”天基导弹防御网络传出新消息：被视为太空技术强者的 SpaceX ，竟然在一项关键技术竞争中早早败下阵来。 据当地媒体周一援引知情人士报道， 美国国防部已将 SpaceX 、加州初创企业Turion Space，以及 通用动力 旗下的 通用动力 任务系统公司，从开发武装卫星网络控制软件的竞赛中剔除。 知情人士称，这些企业在项目首个里程碑阶段的表现不够理想。与此同时，国防科技企业安杜里尔、传统 军工 巨头洛克希德·马丁，以及科罗拉多州初创企业True Anomaly目前仍在这项竞赛中。 据悉， 美军为该项目设立了一种以奖励为导向的竞争机制 ，让各公司相互",
+     "source": "东方财富股票",
+     "zh": "连SpaceX都被评表现不佳？美国“金穹”天基拦截网络传出新消息"
     },
     {
      "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
@@ -2249,14 +2353,6 @@
      "zh": "Jensen Huang faces a tightrope walk before Congress amid spy scandal"
     },
     {
-     "title": "Ford to end vehicle production at Cologne Niehl in June 2028 amid cost pressures, cutting ~2,300 roles",
-     "link": "https://seekingalpha.com/news/4677782-ford-to-end-vehicle-production-at-cologne-niehl-in-june-2028-amid-cost-pressures-cutting-2300-roles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 05:58:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ford to end vehicle production at Cologne Niehl in June 2028 amid cost pressures, cutting ~2,300 roles"
-    },
-    {
      "title": "“冲存款”被叫停！银行内部存款考核写进“罚单”",
      "link": "https://wallstreetcn.com/articles/3787089",
      "pubDate": "Tue, 01 Dec 2026 18:58:31 +0800",
@@ -2265,68 +2361,12 @@
      "zh": "“冲存款”被叫停！银行内部存款考核写进“罚单”"
     },
     {
-     "title": "Nvidia shares gain on AI partnerships at Washington event",
-     "link": "https://seekingalpha.com/news/4677776-nvidia-shares-gain-on-ai-partnerships-at-washington-event?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 05:56:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nvidia shares gain on AI partnerships at Washington event"
-    },
-    {
-     "title": "【调研快报】宁波精达接待财通资管等7家机构调研",
-     "link": "http://stock.eastmoney.com/news/11064,202612013944196036.html",
-     "pubDate": "Tue, 01 Dec 2026 18:56:19 +0800",
-     "summary": "宁波精达 12月1日公告称， 11月19日至11月27日 接待财通资管 等7家机构 调研。 接待人员包括董事会秘书 蒋良波,证券事务代表 胡珂楠。 公司就以下问题进行了回复： 一、公司介绍 蒋良波介绍了公司三大业务板块,四大主要产品(换热器装备/高速精密压力机/微通道装备/模具)的行业细分市场核心地位及下游应用,三季度公司和瑞士企业奥斯瓦尔德战略合作SOFC 和 SOEC 固体氧化物燃料 电池 装备、粉末冶金伺服装备及零部件等领域,同时公司继续贯彻装备出海和新技术新装备... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容",
-     "source": "东方财富股票",
-     "zh": "【调研快报】宁波精达接待财通资管等7家机构调研"
-    },
-    {
      "title": "汇丰中国调整内地网点：加码财富管理旗舰行，网点总数两年减少近三成",
      "link": "https://wallstreetcn.com/articles/3787088",
      "pubDate": "Tue, 01 Dec 2026 18:54:54 +0800",
      "summary": "12月1日，汇丰中国宣布在上海开设第三家财富管理旗舰网点。 新设的上海黄浦支行位于新天地东台里，首次设立面向高净值客户的“卓越理财·尊尚”服务专区，配备一对一服务团队。 汇丰中国示，自2024年1月首家财富管理旗舰行在上海开业以来，这类网点已增至16家，覆盖内地11个城市。未来三年，旗舰网点总数有望翻倍。 旗舰行的扩张，一部分来自原有网点的升级。 2025年，汇丰中国在杭州、广州、深圳、大连、北京和南京完成六家旗舰型支行改造。在上海，首家升级的徐家汇中心支行调低了柜台等交易区域的面积占比，留出独立空间，供客户与家人、理财经理共同讨论资产配置。 据悉，汇丰中国财富管理旗舰网点平均面积约1800平",
      "source": "华尔街见闻",
      "zh": "汇丰中国调整内地网点：加码财富管理旗舰行，网点总数两年减少近三成"
-    },
-    {
-     "title": "格科微：0.5微米2亿像素图像传感器产品实现量产出货",
-     "link": "http://finance.eastmoney.com/news/11134,202612013944196296.html",
-     "pubDate": "Tue, 01 Dec 2026 18:53:43 +0800",
-     "summary": "格科微 (688728.SH)公告称，近日，公司 0.5微米2亿像素图像 传感器 产品实现量产出货 。 截至公告发布日，公司5,000万像素图像 传感器 产品已累计实现出货超2亿颗，其中包含0.61微米、0.64微米、0.7微米、0.8微米、1.0微米等多个规格，被广泛应用于多个品牌客户海量机型的前后主摄。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "格科微：0.5微米2亿像素图像传感器产品实现量产出货"
-    },
-    {
-     "title": "陕天然气：拟1.88亿元收购铜川天然气51%股权",
-     "link": "http://finance.eastmoney.com/news/11219,202612013944200210.html",
-     "pubDate": "Tue, 01 Dec 2026 18:53:10 +0800",
-     "summary": "陕天然气 (002267.SZ)公告称，公司拟以现金方式收购控股股东陕西燃气集团所持 铜 川市 天然气 有限公司51%股权，交易价格为1.88亿元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "陕天然气：拟1.88亿元收购铜川天然气51%股权"
-    },
-    {
-     "title": "双杰电气：国家电网恢复公司投标资格",
-     "link": "http://finance.eastmoney.com/news/11215,202612013944195811.html",
-     "pubDate": "Tue, 01 Dec 2026 18:53:06 +0800",
-     "summary": "双杰电气 (300444.SZ)公告称，公司近日获悉，根据国家电网调整后的《供应商关系管理办法》，国家电网自2026年12月1日起恢复公司在系统内全部品类的投标资格(山东省内箱式变电站品类除外)。此前公司于2026年5月被暂停中标一年，后扩大处理至全部采购品类。本次调整后，公司可正常参与国家电网相关项目招标。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "双杰电气：国家电网恢复公司投标资格"
-    },
-    {
-     "title": "William O'Neil给予瑞芯微买进的初始评级",
-     "link": "http://finance.eastmoney.com/news/11219,202612013944195980.html",
-     "pubDate": "Tue, 01 Dec 2026 18:52:23 +0800",
-     "summary": "William O'Neil给予 瑞芯微 买进的初始评级。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "William O'Neil给予瑞芯微买进的初始评级"
-    },
-    {
-     "title": "晚报丨“多空对决”，特朗普考虑白宫入股英伟达；英伟达及合作伙伴拟在美生产最高5000亿美元AI基础设施；芯片租赁价据悉暴跌40%，“大空头”伯里：英伟达恐怕还要跌！黄仁勋即将参加问询",
-     "link": "http://hk.eastmoney.com/news/11617,202612013944199026.html",
-     "pubDate": "Tue, 01 Dec 2026 18:52:19 +0800",
-     "summary": "全球市场 港股市场： 12月1日，港股三大指数今日全线下跌，科网股、 半导体 硬件股走低形成拖累，尤其是恒生科技指数大幅收跌2.31%报3587点，恒生指数跌0.44%报22800点，国企指数跌0.42%报7676点。 具体盘面上，大型科网股走弱，美团跌4.2%，小米跌近4%， 京东 跌3.39%，腾讯跌2.56%， 阿里巴巴 跌1.85%；日前领衔大市上涨的存储 半导体 股、光 通信 概念股、 PCB 概念股等硬件股跌幅明显，其中， 东山精密 大跌超10%， 天数智芯 跌超6%， 中芯国际 、 华虹宏力 、 兆易创新 、 胜宏科技 皆有跌幅； AI应用 软件板块同样跌幅较大，其中， 中国软件",
-     "source": "东方财富股票",
-     "zh": "晚报丨“多空对决”，特朗普考虑白宫入股英伟达；英伟达及合作伙伴拟在美生产最高5000亿美元AI基础设施；芯片租赁价据悉暴跌40%，“大空头”伯里：英伟达恐怕还要跌！黄仁勋即将参加问询"
     },
     {
      "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
@@ -2345,20 +2385,12 @@
      "zh": "美的集团领衔！券商12月金股出炉 这些股最受青睐"
     },
     {
-     "title": "Earnings Snapshot: NIO Q3 revenue jumps 56% Y/Y to beat forecasts, Q4 revenue forecast falls short of consensus",
-     "link": "https://seekingalpha.com/news/4677591-earnings-snapshot-nio-q3-revenue-jumps-60-yy-to-beat-forecasts-q4-revenue-forecast-falls-short-of-consensus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 05:40:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Earnings Snapshot: NIO Q3 revenue jumps 56% Y/Y to beat forecasts, Q4 revenue forecast falls short of consensus"
-    },
-    {
-     "title": "FAA moves to restrict Airbus A220 takeoffs in freezing fog over engine risk",
-     "link": "https://seekingalpha.com/news/4677781-faa-moves-to-restrict-airbus-a220-takeoffs-in-freezing-fog-over-engine-risk?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 05:40:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FAA moves to restrict Airbus A220 takeoffs in freezing fog over engine risk"
+     "title": "“新汽车”提前冲刺：鸿蒙智行销量回暖 雷军官宣小米涨价",
+     "link": "http://stock.eastmoney.com/news/11219,202612013944197060.html",
+     "pubDate": "Tue, 01 Dec 2026 18:43:44 +0800",
+     "summary": "财联社12月1日讯（记者 张屹鹏） 国内车市整体持续承压背景下，“金九银十”成色不足，“ 铜 十一”则呈现出显著结构性分化。 由传统车企及ICT企业孵化、打造而生的造车“新品牌”12月1日相继交出11月成绩单，其中， 小米汽车 、鸿蒙智行及 极氪 等六个品牌单月交付达成3万辆以上 。 12月1日， 小米汽车 率先公布11月销量数据—— 单月交付量再次超过5万辆 ，并连续八个月月销超过3万辆，今年前十个月累计交付约39万辆。 同日， 小米汽车 宣布12月购车权益升级，并将小米YU7 GT售价上调至40.99万元起。“计划入手小米YU7 GT的朋友，请留意：2026年12月31日24点前下定，仍可",
+     "source": "东方财富资讯",
+     "zh": "“新汽车”提前冲刺：鸿蒙智行销量回暖 雷军官宣小米涨价"
     },
     {
      "title": "头部厂商涨价声不断！MLCC概念逆市走强",
@@ -2433,36 +2465,12 @@
      "zh": "Hugh Jackman finds a buyer for New York apartment listed for $29 million"
     },
     {
-     "title": "英伟达及合作伙伴计划在美国生产最高5000亿美元AI基础设施",
-     "link": "http://stock.eastmoney.com/news/11228,202612013944158848.html",
-     "pubDate": "Tue, 01 Dec 2026 18:02:21 +0800",
-     "summary": "英伟达 表示，公司计划与 台积电 、富士康、纬创、 康宁 、Lumentum、Coherent及Amkor等合作伙伴，在美国生产价值最高5000亿美元的AI基础设施。相关布局涵盖 半导体 制造、 先进封装 、服务器组装及AI 数据中心 建设。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "英伟达及合作伙伴计划在美国生产最高5000亿美元AI基础设施"
-    },
-    {
      "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
      "link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
      "pubDate": "Tue, 01 Dec 2026 10:00:01 GMT",
      "summary": "The announcement reinforces Nvidia's role as the biggest corporate backer of open-weight models.",
      "source": "CNBC",
      "zh": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm"
-    },
-    {
-     "title": "三座大山压顶，铜价可能尚未见底！",
-     "link": "https://wallstreetcn.com/articles/3787080",
-     "pubDate": "Tue, 01 Dec 2026 17:42:18 +0800",
-     "summary": "铜价反弹尚未扭转基本面压力，宏观政策不确定性、AI资本开支增速放缓与精炼铜供需过剩，正成为压制铜价的三重因素。 申万宏源近日发布的报告认为， 当前铜价反弹更接近技术性修复，尚不具备确认趋势性底部的条件。 尽管矿端供应偏紧能够为价格提供支撑，但需求边际拉动减弱、精炼铜过剩格局可能扩大，意味着铜价上行仍面临阻力。 报告指出，过去几年AI基础设施投资扩张显著抬升了铜价中枢，但这一轮需求拉动可能在2026年底迎来拐点。与此同时，美国关税政策尚未完全明朗，前期集中流入美国的铜库存也开始出现外流迹象，全球供应分布可能重新调整。 更重要的是，铜精矿紧张并不意味着精炼铜短缺。 废铜和湿法炼铜仍在补充供应，报告",
-     "source": "华尔街见闻",
-     "zh": "三座大山压顶，铜价可能尚未见底！"
-    },
-    {
-     "title": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略",
-     "link": "https://wallstreetcn.com/articles/3787070",
-     "pubDate": "Tue, 01 Dec 2026 17:03:58 +0800",
-     "summary": "AI投资的赢家标准正在改变。随着单纯追逐股价动量的策略遭遇重挫，盈利兑现、估值水平和研发能力正成为量化选股的新重点。 摩根士丹利量化团队在最新发布的报告中，对10月动量因子崩塌进行了复盘，并据此重构选股模型。 其核心思路是保留动量，但剥离容易受到资金流和市场情绪干扰的价格信号，将选股重心转向盈利修正、低估值和研发投入。 10月，标普500指数仅下跌0.9%，但市场内部经历了剧烈的风格切换：美国动量因子重挫13.4%，成长因子下跌14.8%，长期表现落后的低波因子则逆势上涨16.9%。这场调整同步波及美国、欧洲和日本，暴露出指数平静表象下高度集中的持仓结构。 这场冲击延续至11月。高盛高贝塔动量",
-     "source": "华尔街见闻",
-     "zh": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略"
     }
    ]
   },

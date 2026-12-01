@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 03:52:09",
+ "generated_at": "2026/12/2 04:00:40",
  "recent_days": 7,
  "industries": [
   {
@@ -114,6 +114,14 @@ window.INDUSTRY_DATA = {
      "zh": "Building the next cognitive network"
     },
     {
+     "title": "Frameworks That Will Define Agentic AI Development in 2027",
+     "link": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
+     "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
+     "summary": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
+     "source": "KDnuggets",
+     "zh": "Frameworks That Will Define Agentic AI Development in 2027"
+    },
+    {
      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
@@ -130,12 +138,36 @@ window.INDUSTRY_DATA = {
      "zh": "让怪兽在游戏中跳“闪身步”，总共分几步？"
     },
     {
+     "title": "The Only Free Course You Need To Become a Professional Data Engineer",
+     "link": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+     "pubDate": "Tue, 01 Dec 2026 13:00:48 +0000",
+     "summary": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops.",
+     "source": "KDnuggets",
+     "zh": "The Only Free Course You Need To Become a Professional Data Engineer"
+    },
+    {
+     "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
+     "link": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
+     "pubDate": "Tue, 01 Dec 2026 13:00:14 +0000",
+     "summary": "Explore five free hands-on workshops covering data engineering, machine learning, MLOps, LLMs, AI agents, and AI development through practical lessons, homework, projects, and community-based learning.",
+     "source": "KDnuggets",
+     "zh": "5 Free Zoomcamps From Data Pipelines to AI Agents"
+    },
+    {
      "title": "Securing the enterprise with AI detection and response",
      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
      "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000",
      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
      "source": "MIT Tech Review AI",
      "zh": "Securing the enterprise with AI detection and response"
+    },
+    {
+     "title": "7 Best Rust Packages for Building AI Agents in 2026",
+     "link": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
+     "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000",
+     "summary": "Explore 7 popular Rust libraries for building AI agents, with LLM integrations, MCP tools, multi-agent systems, RAG, memory, and efficient production workflows.",
+     "source": "KDnuggets",
+     "zh": "7 Best Rust Packages for Building AI Agents in 2026"
     },
     {
      "title": "Raising the stakes for enterprise networks with AI modernization",
@@ -216,38 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. The post DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
      "source": "MarkTechPost",
      "zh": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway"
-    },
-    {
-     "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
-     "link": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
-     "pubDate": "Tue, 01 Dec 2026 06:15:49 +0000",
-     "summary": "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed HackerOne reports. The post Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bund",
-     "source": "MarkTechPost",
-     "zh": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code"
-    },
-    {
-     "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-     "link": "https://www.qbitai.com/2026/12/514127.html",
-     "pubDate": "Tue, 01 Dec 2026 05:02:59 +0000",
-     "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-     "source": "量子位",
-     "zh": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者"
-    },
-    {
-     "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-     "link": "https://arxiv.org/abs/2611.35062",
-     "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requir",
-     "source": "arXiv cs.AI",
-     "zh": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds"
-    },
-    {
-     "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-     "link": "https://arxiv.org/abs/2611.35069",
-     "pubDate": "Tue, 01 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period ",
-     "source": "arXiv cs.AI",
-     "zh": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner"
     }
    ]
   },
@@ -853,7 +853,7 @@ window.INDUSTRY_DATA = {
      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
      "link": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
      "pubDate": "Tue, 01 Dec 2026 13:30:34 -0500",
-     "summary": "&nbsp;Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
+     "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
      "source": "Utility Dive",
      "zh": "SEIA ups 5-year US energy storage forecast amid industry tailwinds"
     },
@@ -874,12 +874,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI Is Upending Mathematics And Physics. What Could Possibly Go Wrong?"
     },
     {
-     "title": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos.",
+     "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.",
      "link": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
      "pubDate": "Tue, 01 Dec 2026 13:00:00 -0500",
      "summary": "PJM&rsquo;s proposal will slow new generation deployment and customer interconnections across the region, writes&nbsp;John Miller, the director of transmission policy at the Corporate Energy Buyers Association.",
      "source": "Utility Dive",
-     "zh": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos."
+     "zh": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos."
     },
     {
      "title": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
@@ -1730,6 +1730,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "TerraFirma, which retrofits construction machines to make them semi-autonomous, raised a $290M Series B at a $2.9B valuation, months after a $100M Series A (Anna Tong/Forbes)",
+     "link": "https://www.techmeme.com/261201/p44#a261201p44",
+     "pubDate": "Tue, 01 Dec 2026 14:55:01 -0500",
+     "summary": "Anna Tong / Forbes : TerraFirma, which retrofits construction machines to make them semi-autonomous, raised a $290M Series B at a $2.9B valuation, months after a $100M Series A &nbsp; &mdash;&nbsp; TerraFirma, founded by two former SpaceX engineers, hires champion gamers to run robotic earthmovers.",
+     "source": "Techmeme",
+     "zh": "TerraFirma, which retrofits construction machines to make them semi-autonomous, raised a $290M Series B at a $2.9B valuation, months after a $100M Series A (Anna Tong/Forbes)"
+    },
+    {
      "title": "AI data startup Eon raises $250M at $7B valuation",
      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
      "pubDate": "Tue, 01 Dec 2026 19:38:52 +0000",
@@ -1848,14 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
      "source": "Ars Technica",
      "zh": "Behold, the trailer for Amazon MGM's live-action Voltron"
-    },
-    {
-     "title": "Amazon unveils Trainium3SR, pairing Trainium3 with a new output chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview (Ina Fried/Axios)",
-     "link": "https://www.techmeme.com/261201/p38#a261201p38",
-     "pubDate": "Tue, 01 Dec 2026 13:06:24 -0500",
-     "summary": "Ina Fried / Axios : Amazon unveils Trainium3SR, pairing Trainium3 with a new output chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview &nbsp; &mdash;&nbsp; Amazon on Tuesday joined the race to offer far cheaper AI to businesses, introducing a new &ldquo;op",
-     "source": "Techmeme",
-     "zh": "Amazon unveils Trainium3SR, pairing Trainium3 with a new output chip, which lets a version of its Ergo model hit up to 2,200 tokens/second, in limited preview (Ina Fried/Axios)"
     },
     {
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -1977,6 +1977,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more",
+     "link": "https://9to5mac.com/2026/12/01/daily-december-1-2026/",
+     "pubDate": "Tue, 01 Dec 2026 19:54:03 +0000",
+     "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with co",
+     "source": "9to5Mac",
+     "zh": "9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more"
+    },
+    {
+     "title": "I just found a hidden Meta Glasses sale that starts at $224",
+     "link": "https://9to5google.com/2026/12/01/i-just-found-a-hidden-meta-glasses-sale-that-starts-at-224/",
+     "pubDate": "Tue, 01 Dec 2026 19:49:50 +0000",
+     "summary": "Three of Meta’s own-branded AI glasses are surprisingly cheap right now, and even a few Ray-Ban and Oakley models are on discount. more…",
+     "source": "9to5Google",
+     "zh": "I just found a hidden Meta Glasses sale that starts at $224"
+    },
     {
      "title": "Google Photos upgrades ‘Video maker’ with music sync, updated templates, more [Video]",
      "link": "https://9to5google.com/2026/12/01/google-photos-video-maker-upgrades/",
@@ -2154,14 +2170,6 @@ window.INDUSTRY_DATA = {
      "zh": "macOS 27.3 public beta 3 now available, here’s what to expect"
     },
     {
-     "title": "iPadOS 27.3, watchOS 27.3, and more available in public beta 3",
-     "link": "https://9to5mac.com/2026/12/01/ipados-27-3-watchos-27-3-and-more-available-in-public-beta-3/",
-     "pubDate": "Tue, 01 Dec 2026 18:05:12 +0000",
-     "summary": "Apple has a new wave of public beta 3 software updates rolling out now, including iPadOS 27.3, watchOS 27.3, and more. more…",
-     "source": "9to5Mac",
-     "zh": "iPadOS 27.3, watchOS 27.3, and more available in public beta 3"
-    },
-    {
      "title": "Here's the first trailer for the live-action Voltron movie, coming to Prime Video May 5",
      "link": "https://www.engadget.com/2332495/heres-the-first-trailer-for-the-live-action-voltron-movie-coming-to-prime-video-may-5/",
      "pubDate": "Tue, 01 Dec 2026 18:02:24 +0000",
@@ -2176,14 +2184,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple is expected to launch three iPhone models come springtime with the iPhone 18, iPhone 18e and iPhone Air. We’ve already seen plenty of leaks regarding the trio and the latest addition is a case mold for the 18e shared by Sonny Dickson on X. The CNC-machined metal case mold shows the phone’s sha",
      "source": "GSMArena",
      "zh": "iPhone 18e dummy unit shows updated front design"
-    },
-    {
-     "title": "Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits",
-     "link": "https://9to5google.com/2026/12/01/google-family-link-chatbot/",
-     "pubDate": "Tue, 01 Dec 2026 17:46:41 +0000",
-     "summary": "When it comes to parenting, there’s no easy answer on screen time. Some parents opt for a device-free experience, while others look to strike a happy medium using tools like Google’s Family Link. Now, Google is hoping to enhance Family Link with the launch of a new Gemini-powered chatbot. more…",
-     "source": "9to5Google",
-     "zh": "Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits"
     },
     {
      "title": "7 Photographers on the Lengths They Went to for One Shot, From a Giant Wave at Jaws to Everest",
@@ -2225,6 +2225,22 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+     "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+     "pubDate": "Tue, 01 Dec 2026 19:57:38 GMT",
+     "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+     "source": "CNBC",
+     "zh": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says"
+    },
+    {
+     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+     "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+     "pubDate": "Tue, 01 Dec 2026 19:51:17 GMT",
+     "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
+     "source": "CNBC",
+     "zh": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy"
+    },
     {
      "title": "VC investments in humanoids have doubled from 2025",
      "link": "https://seekingalpha.com/news/4678297-vc-investments-in-humanoids-have-doubled-from-2025?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2298,14 +2314,6 @@ window.INDUSTRY_DATA = {
      "zh": "Avista cut to Sell equivalent at Barclays on range of regulatory, operational risks"
     },
     {
-     "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-     "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-     "pubDate": "Tue, 01 Dec 2026 19:24:52 GMT",
-     "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-     "source": "CNBC",
-     "zh": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says"
-    },
-    {
      "title": "Hertz meets $200M debt bill, but debt wall still looms",
      "link": "https://seekingalpha.com/news/4678285-hertz-meets-200m-debt-bill-but-debt-wall-still-looms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 14:24:19 -0500",
@@ -2352,14 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "Shares of Take-Two Interactive, the parent company of ‘Grand Theft Auto VI’ maker Rockstar Games, just put up their best month since 2011.",
      "source": "MarketWatch",
      "zh": "Launch of ‘GTA 6’ was so big it kept people from going to the gym"
-    },
-    {
-     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-     "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-     "pubDate": "Tue, 01 Dec 2026 19:11:13 GMT",
-     "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-     "source": "CNBC",
-     "zh": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy"
     },
     {
      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",

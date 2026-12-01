@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 18:11:55",
+ "generated_at": "2026/12/1 18:31:57",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,22 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+     "link": "https://www.qbitai.com/2026/12/514193.html",
+     "pubDate": "Tue, 01 Dec 2026 09:39:13 +0000",
+     "summary": "用更少的Token，兑现更强的智能。",
+     "source": "量子位",
+     "zh": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片"
+    },
+    {
+     "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+     "link": "https://www.qbitai.com/2026/12/514133.html",
+     "pubDate": "Tue, 01 Dec 2026 09:25:58 +0000",
+     "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+     "source": "量子位",
+     "zh": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了"
+    },
     {
      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
@@ -98,12 +114,12 @@ window.INDUSTRY_DATA = {
      "zh": "ForecastBench-Sim: Forecasting Simulated Worlds"
     },
     {
-     "title": "马斯克，把Cursor“干没了”",
+     "title": "马斯克，把“Cursor”干没了",
      "link": "https://zhidx.com/p/615734.html",
      "pubDate": "Tue, 01 Dec 2026 12:20:06 +0800",
      "summary": "智东西 编译 | 孙小雯 编辑 | 云鹏 智东西12月1日消息，昨日，SpaceX宣布将旗下AI编程工具 Cursor更名为Grok Build Desktop ，与原有终端编程工具Grok Build TUI统一至Grok Build编程产品线。 此次整合后，SpaceX重写了桌面应用的智能体窗口，称其加载更快、内存占用更低，响应速度 达到原来的3倍 ，并为桌面应用增加团队协作功能。配套终端工具Grok Build TUI则采用Cursor的Agent运行框架，支持调用第三方模型。 Cursor此前曾风靡全球。根据软件开发商JetBrain今年8月对超过1.5万名开发者的调查， 75% 的受",
      "source": "智东西",
-     "zh": "马斯克，把Cursor“干没了”"
+     "zh": "马斯克，把“Cursor”干没了"
     },
     {
      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
@@ -160,14 +176,6 @@ window.INDUSTRY_DATA = {
      "summary": "不必从头训模型",
      "source": "量子位",
      "zh": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…"
-    },
-    {
-     "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-     "link": "https://www.qbitai.com/2026/12/514008.html",
-     "pubDate": "Tue, 01 Dec 2026 00:33:12 +0000",
-     "summary": "全球AI前沿研究，又盯上了游戏",
-     "source": "量子位",
-     "zh": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向"
     },
     {
      "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Hugging Face",
      "zh": "Introducing Olmicro: Small, efficient hybrid models built in the open"
-    },
-    {
-     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-     "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-     "pubDate": "Mon, 30 Nov 2026 15:10:01 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "WSTS sees chip market more than doubling to US$1.8 trillion in 2026 as memory sales soar",
+     "link": "https://www.digitimes.com/news/a20261201VL223/market-2026-wsts-sales-forecast.html",
+     "pubDate": "Tue, 1 Dec 2026 10:19:54 GMT",
+     "summary": "The global semiconductor market is projected to grow 127% to US$1.8 trillion in 2026, driven by a surge in memory sales, according to the Autumn 2026 forecast from World Semiconductor Trade Statistics (WSTS). The industry group expects the market to grow a further 44.1% to about US$2.6 trillion in 2",
+     "source": "DIGITIMES",
+     "zh": "WSTS sees chip market more than doubling to US$1.8 trillion in 2026 as memory sales soar"
+    },
     {
      "title": "BAE Systems wins US$6 billion NATO vehicle deal as Europe boosts defense spending",
      "link": "https://www.digitimes.com/news/a20261201PD235/vehicle-equipment-finland-ukraine-training.html",
@@ -306,20 +314,60 @@ window.INDUSTRY_DATA = {
      "zh": "EVA Air launches Taipei&ndash;Delhi route to target business, transit markets"
     },
     {
-     "title": "Taiwan server makers turn back to China as costs rise",
-     "link": "https://www.digitimes.com/news/a20261201VL222/taiwan-manufacturing-production-2026-hardware.html",
-     "pubDate": "Tue, 1 Dec 2026 08:55:00 GMT",
-     "summary": "Taiwanese server manufacturers are turning back to suppliers in China even as they expand production in the US, as rising hardware prices, customer demands for cost cuts and power constraints complicate efforts to diversify supply chains.",
-     "source": "DIGITIMES",
-     "zh": "Taiwan server makers turn back to China as costs rise"
-    },
-    {
      "title": "Chip Industry Technical Paper Roundup: Dec. 1",
      "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
      "pubDate": "Tue, 01 Dec 2026 08:01:06 +0000",
      "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Dec. 1"
+    },
+    {
+     "title": "Arm-backed Nuvacore  raises $200m at $2.2bn valuation",
+     "link": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:15:53 +0000",
+     "summary": "Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of CPU technology […] The post Arm-backed Nuvacore raises $200m at $2.2bn valuation appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Arm-backed Nuvacore  raises $200m at $2.2bn valuation"
+    },
+    {
+     "title": "Cambridge quantum startup Riverlane raises $140m",
+     "link": "https://www.electronicsweekly.com/news/business/cambridge-quantum-startup-riverlane-raises-140m-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:14:30 +0000",
+     "summary": "Riverlane, the Cambridge quantum computing startup, has raised $140 million at a valuation of $1.2 billion in a Series D funding round. Planet First Partners led the round with participation […] The post Cambridge quantum startup Riverlane raises $140m appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Cambridge quantum startup Riverlane raises $140m"
+    },
+    {
+     "title": "Anglia signs Zynalog Semiconductor",
+     "link": "https://www.electronicsweekly.com/news/business/anglia-signs-zynalog-semiconductor-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:11:39 +0000",
+     "summary": "Anglia Components has signed a pan-European franchise agreement with Zynalog Semiconductor, the mixed-signal IC specialist. “Our customers are sick and tired of being dictated to by the large players which […] The post Anglia signs Zynalog Semiconductor appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Anglia signs Zynalog Semiconductor"
+    },
+    {
+     "title": "Toshiba adds 80V-rated eFuse IC for systems operating up to 54V",
+     "link": "https://www.electronicsweekly.com/news/products/digital-integrated-circuits/toshiba-adds-80v-rated-efuse-ic-for-systems-operating-up-to-54v-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:06:00 +0000",
+     "summary": "Toshiba has added an 80V-rated electronic fuse (eFuse IC) to its lineup built-in power line protection functions for systems operating up to 54V. The TCKE1401NM is housed in a VQFN24D […] The post Toshiba adds 80V-rated eFuse IC for systems operating up to 54V appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Toshiba adds 80V-rated eFuse IC for systems operating up to 54V"
+    },
+    {
+     "title": "400V and 650V fast recovery rectifiers",
+     "link": "https://www.electronicsweekly.com/news/products/discretes/400v-and-650v-fast-recovery-rectifiers-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 06:05:48 +0000",
+     "summary": "Nexperia has brought out a new series of 400V and 650V fast recovery rectifier, expanding its portfolio for automotive and industrial power conversion applications. Housed in DPAK (TO-252) Real-2-Pin (R2P) […] The post 400V and 650V fast recovery rectifiers appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "400V and 650V fast recovery rectifiers"
+    },
+    {
+     "title": "Elated Russkies",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/elated-russkies-2026-12/",
+     "pubDate": "Tue, 01 Dec 2026 01:10:40 +0000",
+     "summary": "SPACE scientists from throughout the , including Russia, gathered recently in Florence for the annual meeting of COSPAR and a four-day symposium. So, 65 years ago, started a story in […] The post Elated Russkies appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Elated Russkies"
     },
     {
      "title": "Canada Tackles Lab-to-Fab Skills Gap",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
      "source": "Semiconductor Today",
      "zh": "Latest issue of Semiconductor Today now available"
-    },
-    {
-     "title": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:57 +0000",
-     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) with next-generation processors and artificial intelligence accelerators. U.S. patent application US 2026/03",
-     "source": "SemiWiki",
-     "zh": "TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration"
-    },
-    {
-     "title": "CEO Interview with Hector Gonzalez of Sparxity",
-     "link": "https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/",
-     "pubDate": "Sun, 29 Nov 2026 18:00:31 +0000",
-     "summary": "Hector is co-founder and CEO of Sparxity, a deep-tech company providing brain-inspired microchips and systems for the new generation of sparse AI models. With a vision of disrupting computing via extreme scale, event-based communication, and programmable dynamics, Hector has contributed to positioni",
-     "source": "SemiWiki",
-     "zh": "CEO Interview with Hector Gonzalez of Sparxity"
-    },
-    {
-     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
-     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
-     "source": "Semiconductor Today",
-     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
-    },
-    {
-     "title": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/californiadreams-261126.shtml",
-     "pubDate": "Thu, 26 Nov 2026 14:02:14 GMT",
-     "summary": "California DREAMS (Defense Ready Electronics and Microdevices Superhub) and the California Pacific Northwest AI Hardware Hub are consolidating their organizations into a single, expanded superhub that will provide startups, defense contractors, commercial companies, innovators, and government partne",
-     "source": "Semiconductor Today",
-     "zh": "California DREAMS and Paciic Northwest AI Hub unite to form expanded Microelectronics Commons Hub"
-    },
-    {
-     "title": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/nov/avicena-251126.shtml",
-     "pubDate": "Wed, 25 Nov 2026 13:13:24 GMT",
-     "summary": "Avicena Tech Corp of Sunnyvale, CA, USA, which is developing micro-LED-based optical interconnects, has raised over $100m in Series C funding to accelerate commercialization of its LightBundle platform for AI infrastructure. The round included new and existing investors InterVest, Tiger Global, Cerb",
-     "source": "Semiconductor Today",
-     "zh": "Avicena raises $100m in Series C funding to accelerate commercialization of micro-LED optical interconnects"
     }
    ]
   },
@@ -834,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "TNB, Google explore new renewable capacity, AI-powered grid operations in Malaysia",
+     "link": "https://www.pv-magazine.com/2026/12/01/tnb-google-explore-new-renewable-capacity-ai-powered-grid-operations-in-malaysia/",
+     "pubDate": "Tue, 01 Dec 2026 10:26:00 +0000",
+     "summary": "The agreement between the Malaysian utility and Google will also assess additional off-site renewable energy generation, round-the-clock clean electricity and on-site power solutions for Google's future data centers in Malaysia. The post TNB, Google explore new renewable capacity, AI-powered grid op",
+     "source": "pv magazine",
+     "zh": "TNB, Google explore new renewable capacity, AI-powered grid operations in Malaysia"
+    },
+    {
      "title": "Huawei BESS gets TÜV SÜD’s first L4 grid-forming certification and passes 80-hour sub-array fire test",
      "link": "https://www.energy-storage.news/huawei-bess-tuv-sud-l4-grid-forming-certification-fire-test/",
      "pubDate": "Tue, 01 Dec 2026 10:00:59 +0000",
@@ -928,14 +944,6 @@ window.INDUSTRY_DATA = {
      "summary": "Iraq has made no plans to leave OPEC, the country’s oil ministry said, following reports that OPEC’s second-largest producer was considering going it alone, like the UAE, which left OPEC in May this year. These reports, the oil ministry in Baghdad said, “do not reflect the actual nature or outcome”,",
      "source": "OilPrice",
      "zh": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas"
-    },
-    {
-     "title": "Samsung SDI announces breakthrough in extending sodium-ion battery lifespan",
-     "link": "https://www.pv-magazine.com/2026/12/01/samsung-sdi-announces-breakthrough-in-extending-sodium-ion-battery-lifespan/",
-     "pubDate": "Tue, 01 Dec 2026 07:18:01 +0000",
-     "summary": "Samsung SDI has developed an anode-free sodium metal battery that retained 95.02% of its initial capacity after 500 cycles at 0.5 C. The 2.3 Ah cell achieved an initial coulombic efficiency of 93.1%, demonstrating the technology’s potential for scalable production, according to the manufacturer. The",
-     "source": "pv magazine",
-     "zh": "Samsung SDI announces breakthrough in extending sodium-ion battery lifespan"
     },
     {
      "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
@@ -1730,6 +1738,94 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "财务造假被罚，光伏残局谁来收场？",
+     "link": "https://www.huxiu.com/article/4909955.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 18:26:20 +0800",
+     "summary": "本文来自微信公众号： 北极星太阳能光伏网 ，作者：燕七 2026年11月23日，*ST天宜因2023年、2024年年报存在虚假记载，被叠加实施其他风险警示，当日股价却迅速拉升至涨停，收于3.55元；11月24日开盘报4.24元，高开19.44%。 罚单落地，股价反涨。但股价短时的波动，改变不了*ST天宜的光伏困局。 一张罚单，落在坩埚上 这张罚单的落点并不在公司本部的轨交主业。 北京证监局〔2026〕22号《行政处罚事先告知书》显示，2023年至2024年，全资子公司江苏新毅阳高新材料有限公司在石英坩埚销售中，通过虚假验收、虚假退货等方式，虚增2023年收入、利润，虚减2024年收入、利润——",
+     "source": "虎嗅",
+     "zh": "财务造假被罚，光伏残局谁来收场？"
+    },
+    {
+     "title": "全国首例，携带HIV的肾被移植进他的体内",
+     "link": "https://www.huxiu.com/article/4909958.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 18:24:03 +0800",
+     "summary": "本文来自微信公众号： 医学界 ，责编：汪航，作者：科学·专业·善良，原文标题：《全国首例！携带HIV的肾被移植进他的体内》 12月1日，是世界艾滋病日。 前不久，广西壮族自治区人民医院完成国内首例HIV阳性供者至HIV阳性受者的肾移植。这既是移植技术上的重要突破，也推动着移植供体评估理念的更新。 对此，“医学界”专访该院移植科主任赖彦华，带来深度解读。 艾滋病早已从“绝症”变成可防可控的慢性病，但活下来之后，如何活得更好成为新问题。 王先生（化名）感染HIV十多年，经规范治疗，病毒控制良好，能正常工作和生活。然而，HIV相关肾病逐渐损害了他的肾功能，最终发展为尿毒症，不得不靠透析维持。 在经历",
+     "source": "虎嗅",
+     "zh": "全国首例，携带HIV的肾被移植进他的体内"
+    },
+    {
+     "title": "同一度电，有人算出 1 美元，有人算出 1000 美元",
+     "link": "https://www.tmtpost.com/8223576.html",
+     "pubDate": "Tue, 01 Dec 2026 18:17:51 +0800",
+     "summary": "一度电能干什么？烧开几壶水，让灯泡亮一整晚。可同一度电，送进数据中心的机柜，有人算出来的收入是 10 美元，还敢往 1000 美元上推。",
+     "source": "钛媒体",
+     "zh": "同一度电，有人算出 1 美元，有人算出 1000 美元"
+    },
+    {
+     "title": "7万店之后，零食赛道是“印钞机”还是“绞肉机”？",
+     "link": "https://www.tmtpost.com/8223660.html",
+     "pubDate": "Tue, 01 Dec 2026 18:17:49 +0800",
+     "summary": "便宜到极致之后，零食生意还能怎么赚钱？",
+     "source": "钛媒体",
+     "zh": "7万店之后，零食赛道是“印钞机”还是“绞肉机”？"
+    },
+    {
+     "title": "百度开始分红了，工程师还在出走",
+     "link": "https://www.tmtpost.com/8223836.html",
+     "pubDate": "Tue, 01 Dec 2026 18:17:46 +0800",
+     "summary": "分红是答案，还是止痛药？",
+     "source": "钛媒体",
+     "zh": "百度开始分红了，工程师还在出走"
+    },
+    {
+     "title": "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 32 Vera CPUs into a compact box, set to launch via SpaceX in 2027 (Kif Leswing/CNBC)",
+     "link": "https://www.techmeme.com/261201/p10#a261201p10",
+     "pubDate": "Tue, 01 Dec 2026 05:15:02 -0500",
+     "summary": "Kif Leswing / CNBC : Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 32 Vera CPUs into a compact box, set to launch via SpaceX in 2027 &nbsp; &mdash;&nbsp; Nvidia announced Tuesday that it has developed an artificial intelligence system that's designed to be laun",
+     "source": "Techmeme",
+     "zh": "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 32 Vera CPUs into a compact box, set to launch via SpaceX in 2027 (Kif Leswing/CNBC)"
+    },
+    {
+     "title": "百度计划首次现金分红背后：手握净现金1300多亿元，股价较年内高点大幅回撤",
+     "link": "https://www.huxiu.com/article/4909952.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 18:13:18 +0800",
+     "summary": "本文来自微信公众号： 时代周报 ，编辑：郭儒逸，作者：杨静菩 持续多年依靠股票回购回馈股东的百度，将首次现金分红。 11月30日，百度（09888.HK）在港交所公告，董事会正考虑宣派及派付本公司首次现金股息，以进一步提升股东回报。若董事会决定进行，宣派股息将于12月10日以董事会决议案方式批准。 本次派息安排并非临时起意。百度此前第三季度财报电话会就宣布，预计年底前宣布首次派息，但仍需董事会批准并视市场情况而定。 截至第三季度末，百度净现金约为1330亿元；当季经营现金流为28亿元，已连续五个季度为正，百度AI业务收入已连续三个季度占比过半。 百度盈利能力还需提升，Non-GAAP（非通用会",
+     "source": "虎嗅",
+     "zh": "百度计划首次现金分红背后：手握净现金1300多亿元，股价较年内高点大幅回撤"
+    },
+    {
+     "title": "蔡磊兄，你已经战胜了渐冻症",
+     "link": "https://www.huxiu.com/article/4909951.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 18:11:08 +0800",
+     "summary": "本文来自微信公众号： 胡说成理 ，作者：胡喆 这几天，蔡磊兄因为一条“病况进入终末期”的消息而上了热搜，我也因此看到了许多情真意切的文章。虽然随后蔡磊兄已经做了回应，但我还想多写几句。 首先，我想说一句不是宽心话的宽心话，那就是“病况危急就能上热搜”这件事本身，其实是符合蔡磊兄的一贯意愿和追求的。 他一直在追求做一个有影响力的公众人物，因为这符合他的根本目标——他希望自己能有足够的关注度，能够团结和吸引更多的人参与到关心和战胜渐冻症的进程中来。 说到这件事，值得谈点往事。 其实，与渐冻症战斗到2026年底还未停歇，已经超出了蔡磊最早的预期。 蔡磊是2019年夏天确诊的，我和他首次见面，则是在京",
+     "source": "虎嗅",
+     "zh": "蔡磊兄，你已经战胜了渐冻症"
+    },
+    {
+     "title": "At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more (Bloomberg)",
+     "link": "https://www.techmeme.com/261201/p9#a261201p9",
+     "pubDate": "Tue, 01 Dec 2026 05:10:02 -0500",
+     "summary": "Bloomberg : At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more &nbsp; &mdash;&nbsp; Nvidia Corp. is set to unveil a raft of artificial intelligence advances, including data center computers desig",
+     "source": "Techmeme",
+     "zh": "At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more (Bloomberg)"
+    },
+    {
+     "title": "一边缺货，一边降价：存储芯片的分化，已经开始了",
+     "link": "https://www.huxiu.com/article/4909946.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 18:07:08 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：和讯财经研究 2026年，存储芯片市场经历了一轮罕见的涨价行情。 AI服务器建设持续扩张，HBM和服务器DRAM需求不断增加，推动存储芯片价格大幅上涨，三星、SK海力士、美光等原厂盈利能力明显改善。 但到了2026年11月，市场开始出现一个不同寻常的信号。这轮持续一年多的涨价周期里出现了一些“杂音”。 TrendForce数据显示，512Gb TLC NAND晶圆现货均价从10月5日当周的18.833美元降至11月24日的13.786美元，累计下跌约26.8%。与之形成对照的是，HBM和服务器DRAM市场的供应仍然偏紧，部分产品下一年度的的供应甚至已经售罄或",
+     "source": "虎嗅",
+     "zh": "一边缺货，一边降价：存储芯片的分化，已经开始了"
+    },
+    {
+     "title": "HALI BUTTONS 宣布完成近千万美元天使轮融资",
+     "link": "https://www.tmtpost.com/8224096.html",
+     "pubDate": "Tue, 01 Dec 2026 18:05:20 +0800",
+     "summary": "本轮由源一资本、真知创投和 MULAN VENTURES 三家机构领投",
+     "source": "钛媒体",
+     "zh": "HALI BUTTONS 宣布完成近千万美元天使轮融资"
+    },
+    {
      "title": "工信部：2026 年 1—10 月我国软件业务收入 132,352 亿元，同比增长 8.1%",
      "link": "https://www.ithome.com/1/035/206.htm",
      "pubDate": "Tue, 01 Dec 2026 10:05:16 GMT",
@@ -1738,12 +1834,28 @@ window.INDUSTRY_DATA = {
      "zh": "工信部：2026 年 1—10 月我国软件业务收入 132,352 亿元，同比增长 8.1%"
     },
     {
+     "title": "国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法",
+     "link": "https://www.tmtpost.com/8223860.html",
+     "pubDate": "Tue, 01 Dec 2026 18:04:50 +0800",
+     "summary": "国产算力的下一站：生态与调优。",
+     "source": "钛媒体",
+     "zh": "国产算力2026：告别“堆卡”，国产算力在焦虑中换了一套算法"
+    },
+    {
      "title": "中餐申遗成功！我国人类非物质文化遗产代表作名录项目数量稳居世界第一",
      "link": "https://www.ithome.com/1/035/204.htm",
      "pubDate": "Tue, 01 Dec 2026 10:01:39 GMT",
      "summary": "IT之家 12 月 1 日消息，据央视新闻报道，今天，“中餐 —— 中国人关于食物烹饪及享用的知识和实践”， 正式列入联合国教科文组织人类非物质文化遗产代表作名录 。 这是继“春节”申遗成功后，我国再次新增申报成功项目。IT之家了解到，至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册， 总数持续位居世界第一 ！ 公开资料显示， “中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践 。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。 中餐食材选择应时应季，烹饪技法丰富， 荤",
      "source": "IT之家",
      "zh": "中餐申遗成功！我国人类非物质文化遗产代表作名录项目数量稳居世界第一"
+    },
+    {
+     "title": "10家公司才拿到12亿，脑机企业如何活到下一个融资节点？",
+     "link": "https://www.tmtpost.com/8223545.html",
+     "pubDate": "Tue, 01 Dec 2026 18:01:08 +0800",
+     "summary": "又掀一波融资热潮",
+     "source": "钛媒体",
+     "zh": "10家公司才拿到12亿，脑机企业如何活到下一个融资节点？"
     },
     {
      "title": "CHERRY XTRFY 鼠标新品 M42V2 PRO 预热：支持 8kHz 回报率 UWB 连接",
@@ -1786,54 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "英伟达下一代 GeForce RTX 60“Rubin”显卡初现曙光，涉及 GR202~206 芯片"
     },
     {
-     "title": "从卖机酒到造演出，音乐旅行的生意逻辑变了",
-     "link": "https://www.huxiu.com/article/4909941.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 17:48:23 +0800",
-     "summary": "本文来自微信公众号： 音乐先声 ，作者：范志辉 演唱会带动的生意，正在从现场延伸到乐迷的整个旅程。 11月20日，Netflix宣布，爆款动画电影《KPop猎魔女团》（KPop Demon Hunters）将开启全球巡演“Golden World Tour”。该巡演由Netflix与AEG Presents联合打造，将于2027年6月从北美启程，计划在2027年至2028年间登陆全球近50座城市，带来超过150场演出。 值得关注的是，携程旗下国际旅游平台Trip.com成为此次全球巡演的官方旅行合作伙伴，不仅将通过App提供门票预售权益，还将推出门票与旅行套餐，满足全球粉丝的跨城、跨国观演需求",
-     "source": "虎嗅",
-     "zh": "从卖机酒到造演出，音乐旅行的生意逻辑变了"
-    },
-    {
-     "title": "7700家店之后，霸王茶姬告别草莽英雄时代",
-     "link": "https://www.huxiu.com/article/4909939.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 17:45:54 +0800",
-     "summary": "本文来自微信公众号： 转场 NextScene ，作者：转场编辑部 11月30日，霸王茶姬交出了一份久违的增长成绩单。 2026年第三季度，霸王茶姬净收入达到40.13亿元，同比增长25.1%；营业利润达到6.06亿元，同比增长33.3%；净利润达到4.85亿元，同比增长21.9%。更重要的是，连续近两年下滑的同店GMV，终于以1.9%的同比增幅重回增长轨道。 也就在这一天，31岁的霸王茶姬创始人张俊杰宣布卸任全球CEO，由50岁的全球首席运营官尹登峰接任。张俊杰继续担任董事长，将更多精力放在长期战略、组织发展和公司治理上。 从2017年在云南昆明开出第一家门店，到2025年带领公司登陆纳斯达",
-     "source": "虎嗅",
-     "zh": "7700家店之后，霸王茶姬告别草莽英雄时代"
-    },
-    {
-     "title": "张俊杰退后一步，霸王茶姬开始补课",
-     "link": "https://www.huxiu.com/article/4909937.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 17:44:42 +0800",
-     "summary": "本文来自微信公众号： 奇点湃 ，作者：王雪然 11月30日，霸王茶姬发布三季度财报，同时把全球CEO交给了尹登峰。 创始人张俊杰继续担任董事长，负责长期战略、组织发展与公司治理。尹登峰全面负责业务与经营。一个管公司往哪里走，一个对眼前的收入、利润和门店负责。 这份人事任命来得颇有底气。三季度，霸王茶姬净收入同比增长25.1%，GAAP净利润同比增长21.9%，全球同店GMV增长1.9%，结束了连续多个季度的下滑。 张俊杰在电话会上把成绩直接记在尹登峰名下。2026年1月1日，尹登峰开始全面负责大中华区经营，此后推动组织调整进入门店和区域。张俊杰称，他的运营能力和2026年的成绩获得了董事会充分",
-     "source": "虎嗅",
-     "zh": "张俊杰退后一步，霸王茶姬开始补课"
-    },
-    {
-     "title": "万豪积分又悄悄贬值？",
-     "link": "https://www.huxiu.com/article/4909938.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 17:42:08 +0800",
-     "summary": "本文来自微信公众号： 闻旅 ，作者：Kylin，编辑：Sette 年底了，万豪酒店集团常旅客们的心情有些复杂。 11月中旬，有网友发现，万豪旗下酒店兑换客房所需的积分又悄悄涨价了。 一位入坑万豪一年多的会员吐槽，短短半年时间，眼看着同一家酒店的积分兑换价格从6000分涨到8000分，如今再看，已经要10000分了。 在一些万豪会员的体感里，算上今年7月、8月积分兑换价格的上涨，这已经是今年第三次明显感受到积分贬值了。 眼下正值年底，本是酒店常旅客冲房晚、保会籍的关键时期，积分接连贬值，多少有些打击大家的积极性。 事实上，在外资酒店集团的常旅客圈子里，积分贬值早已不是什么新鲜事。这几年，无论是万",
-     "source": "虎嗅",
-     "zh": "万豪积分又悄悄贬值？"
-    },
-    {
-     "title": "深挖美国科技投资人“木头姐”",
-     "link": "https://www.huxiu.com/article/4909919.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 17:41:46 +0800",
-     "summary": "本文来自微信公众号： 周掌柜科技专栏 ，作者：周掌柜，题图来自：视觉中国 &ldquo;木头姐&rdquo;是国内科技投资圈几乎人人知晓的美国投资名人，也确实是一位谜一样的大姐。 2026年11月，华尔街再次上演了颇具戏剧性的一幕。据近期交易报道，在英伟达股价大幅下挫之际，被中国投资者称为&ldquo;木头姐&rdquo;的凯茜&middot;伍德 （Cathie Wood） 选择减持英伟达，同时增持Anthropic。然而，短短几个交易日之后，英伟达迎来强劲反弹，Anthropic却持续暴跌。尽管短期股价表现尚不足以判定一笔长期投资的成败，这一幕仍然让人想起2023年：就在生成式人工智能革命",
-     "source": "虎嗅",
-     "zh": "深挖美国科技投资人“木头姐”"
-    },
-    {
-     "title": "民生健康拟控股英珞维，持续多元布局押注儿童营养谋第二曲线",
-     "link": "https://www.tmtpost.com/8224199.html",
-     "pubDate": "Tue, 01 Dec 2026 17:29:37 +0800",
-     "summary": "民生健康拟控股英珞维，拓展儿童营养业务。",
-     "source": "钛媒体",
-     "zh": "民生健康拟控股英珞维，持续多元布局押注儿童营养谋第二曲线"
-    },
-    {
      "title": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia (John Reynolds/Tech.eu)",
      "link": "https://www.techmeme.com/261201/p8#a261201p8",
      "pubDate": "Tue, 01 Dec 2026 04:15:00 -0500",
@@ -1866,18 +1930,10 @@ window.INDUSTRY_DATA = {
      "zh": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软"
     },
     {
-     "title": "It seems a Gemini ban might not be limited to just Gemini",
-     "link": "https://flaviocopes.com/google-ai-account-bans/",
-     "pubDate": "Tue, 01 Dec 2026 08:57:09 +0000",
-     "summary": "Article URL: https://flaviocopes.com/google-ai-account-bans/ Comments URL: https://news.ycombinator.com/item?id=50712458 Points: 19 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "It seems a Gemini ban might not be limited to just Gemini"
-    },
-    {
      "title": "Hetzner Inference API",
      "link": "https://www.hetzner.com/ai/inference-api/",
      "pubDate": "Tue, 01 Dec 2026 08:51:47 +0000",
-     "summary": "Article URL: https://www.hetzner.com/ai/inference-api/ Comments URL: https://news.ycombinator.com/item?id=50712416 Points: 98 # Comments: 26",
+     "summary": "Article URL: https://www.hetzner.com/ai/inference-api/ Comments URL: https://news.ycombinator.com/item?id=50712416 Points: 114 # Comments: 32",
      "source": "Hacker News",
      "zh": "Hetzner Inference API"
     },
@@ -1893,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Bob's Company",
      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
      "pubDate": "Tue, 01 Dec 2026 08:46:34 +0000",
-     "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 26 # Comments: 7",
+     "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 30 # Comments: 7",
      "source": "Hacker News",
      "zh": "Bob's Company"
     },
@@ -1917,57 +1973,9 @@ window.INDUSTRY_DATA = {
      "title": "C++ Needs to Catch Up, and Fast",
      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
      "pubDate": "Tue, 01 Dec 2026 08:18:00 +0000",
-     "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 82 # Comments: 52",
+     "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 89 # Comments: 60",
      "source": "Hacker News",
      "zh": "C++ Needs to Catch Up, and Fast"
-    },
-    {
-     "title": "养老院在退场，大厂在进场",
-     "link": "https://www.tmtpost.com/8223525.html",
-     "pubDate": "Tue, 01 Dec 2026 16:14:40 +0800",
-     "summary": "“9073”养老模式背后的商机与挑战",
-     "source": "钛媒体",
-     "zh": "养老院在退场，大厂在进场"
-    },
-    {
-     "title": "白酒生意，“卷”向女性",
-     "link": "https://www.tmtpost.com/8223467.html",
-     "pubDate": "Tue, 01 Dec 2026 16:10:53 +0800",
-     "summary": "“争夺”女性，正在成为酒企竞争的一个新战场。",
-     "source": "钛媒体",
-     "zh": "白酒生意，“卷”向女性"
-    },
-    {
-     "title": "AI杀入小红书：不出门、花9块6，“AI探店博主”是怎么悄悄起号赚钱的？",
-     "link": "https://www.tmtpost.com/8223342.html",
-     "pubDate": "Tue, 01 Dec 2026 16:10:48 +0800",
-     "summary": "探店到底要不要真实？",
-     "source": "钛媒体",
-     "zh": "AI杀入小红书：不出门、花9块6，“AI探店博主”是怎么悄悄起号赚钱的？"
-    },
-    {
-     "title": "5:4:1落定，外卖大战进入“非餐时间”",
-     "link": "https://www.tmtpost.com/8223319.html",
-     "pubDate": "Tue, 01 Dec 2026 16:10:46 +0800",
-     "summary": "此次外卖大战将以“补贴”开启，以“非餐增长”收尾。",
-     "source": "钛媒体",
-     "zh": "5:4:1落定，外卖大战进入“非餐时间”"
-    },
-    {
-     "title": "同一套素材在尼日利亚和肯尼亚效果差三倍，非洲投放素材本地化到底该按什么标准拆？",
-     "link": "https://www.baijing.cn/question/639098",
-     "pubDate": "Tue, 01 Dec 2026 08:09:58 +0000",
-     "summary": "我们做的是轻量工具类 App，团队 12 人，目前起量阶段，月投放预算大概 3 万美元，主投尼日利亚、肯尼亚、南非三个市场，用的是 Meta 和 Google UAC。上个月把国内跑得最好的一套真人出镜素材直接翻译字幕投过去，尼日利亚 CPI 0.18 美元还能跑，肯尼亚直接涨到 0.55 美元，南非更差，点击率只有 0.6%。后来换成当地演员重拍，肯尼亚降到 0.3 美元但留存没起来，南非还是不动。现在卡在不知道素材差异到底是语言、演员肤色、场景还是节奏的问题，预算不敢继续加。想直接问：非洲这几个市场做素材本地化，你们是按语言拆、按城市拆还是按人群拆，判断素材能不能复用的具体标准是什么？",
-     "source": "白鲸出海",
-     "zh": "同一套素材在尼日利亚和肯尼亚效果差三倍，非洲投放素材本地化到底该按什么标准拆？"
-    },
-    {
-     "title": "London-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General Catalyst (Yazhou Sun/Bloomberg)",
-     "link": "https://www.techmeme.com/261201/p5#a261201p5",
-     "pubDate": "Tue, 01 Dec 2026 03:00:14 -0500",
-     "summary": "Yazhou Sun / Bloomberg : London-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General Catalyst &nbsp; &mdash;&nbsp; Aries Global, a business that buys up enterprise software firms and enhances them with artificial intellig",
-     "source": "Techmeme",
-     "zh": "London-based Aries Global, which acquires established enterprise software companies and modernizes them with AI, raised $500M from General Catalyst (Yazhou Sun/Bloomberg)"
     }
    ]
   },
@@ -1977,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung Galaxy S27 and S27+ color options leak",
+     "link": "https://www.gsmarena.com/samsung_galaxy_s27_and_s27_color_options_leak-news-75710.php",
+     "pubDate": "Tue, 01 Dec 2026 11:13:02 +0100",
+     "summary": "Back in early October, a tipster claimed the Galaxy S27 Ultra would come in Black, Blue, Light Pink, and White, plus a special Violet shade. Today, customs trade records have outed the color options for the Galaxy S27 and the Galaxy S27+ too. According to the trade data, the S27 will come in at leas",
+     "source": "GSMArena",
+     "zh": "Samsung Galaxy S27 and S27+ color options leak"
+    },
     {
      "title": "Oxford's shortlist for word of the year is as bleak as you'd expect",
      "link": "https://www.engadget.com/2331893/oxfords-shortlist-for-word-of-the-year-is-as-bleak-as-youd-expect/",
@@ -2114,14 +2130,6 @@ window.INDUSTRY_DATA = {
      "zh": "Google Authenticator update crashes on iOS, while new Translate icon rolls out"
     },
     {
-     "title": "Samsung Galaxy A18 5G certification reveals its charging speed",
-     "link": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certification_reveals_its_charging_speed-news-75704.php",
-     "pubDate": "Tue, 01 Dec 2026 04:31:02 +0100",
-     "summary": "Samsung launched the Galaxy A18 4G back in September, and its 5G sibling has been in the works for a while now. Today the Galaxy A18 5G has been spotted on a TÜV Rheinland certificate, and this one reveals how fast it will charge. The certificate lists the SM-A186B, SM-A186B/DS, SM-A1860, SM-A186U, ",
-     "source": "GSMArena",
-     "zh": "Samsung Galaxy A18 5G certification reveals its charging speed"
-    },
-    {
      "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
      "link": "https://sspai.com/post/119006",
      "pubDate": "Tue, 01 Dec 2026 10:58:45 +0800",
@@ -2226,6 +2234,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "iShares iBonds Dec 2028 Term Corporate ETF declares monthly distribution of $0.0937",
+     "link": "https://seekingalpha.com/news/4677779-ishares-ibonds-dec-2028-term-corporate-etf-declares-monthly-distribution-of-00937?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 05:24:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBonds Dec 2028 Term Corporate ETF declares monthly distribution of $0.0937"
+    },
+    {
+     "title": "iShares iBonds Dec 2027 Term Corporate ETF declares monthly distribution of $0.0859",
+     "link": "https://seekingalpha.com/news/4677778-ishares-ibonds-dec-2027-term-corporate-etf-declares-monthly-distribution-of-00859?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 05:20:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBonds Dec 2027 Term Corporate ETF declares monthly distribution of $0.0859"
+    },
+    {
+     "title": "NIO beats top-line and bottom-line estimates; give Q4 outlook",
+     "link": "https://seekingalpha.com/news/4677777-nio-beats-top-line-and-bottom-line-estimates-give-q4-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 05:19:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NIO beats top-line and bottom-line estimates; give Q4 outlook"
+    },
+    {
+     "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 10:15:00 GMT",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "source": "MarketWatch",
+     "zh": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it."
+    },
+    {
+     "title": "Nvidia launches Vera Rubin space computing platform with SpaceX",
+     "link": "https://seekingalpha.com/news/4677775-nvidia-launches-vera-rubin-space-computing-platform-with-spacex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 05:13:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nvidia launches Vera Rubin space computing platform with SpaceX"
+    },
+    {
+     "title": "Trump serious about Nvidia stake: Semafor",
+     "link": "https://seekingalpha.com/news/4677774-trump-serious-about-nvidia-stake-semafor?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 05:10:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump serious about Nvidia stake: Semafor"
+    },
+    {
      "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
      "link": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
      "pubDate": "Tue, 01 Dec 2026 10:03:00 GMT",
@@ -2240,14 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Eurozone inflation slows to 3.7% in November, below forecast"
-    },
-    {
-     "title": "Biggest stock movers Tuesday: VICR, MPT, and more",
-     "link": "https://seekingalpha.com/news/4677760-biggest-stock-movers-tuesday-vicr-mpt-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 05:01:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Biggest stock movers Tuesday: VICR, MPT, and more"
     },
     {
      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
@@ -2282,14 +2330,6 @@ window.INDUSTRY_DATA = {
      "zh": "金能科技：截至11月30日最新股东户数3.56万户，较上期减少0.15%"
     },
     {
-     "title": "Nvidia faces new test as unsold servers rise, rental rates slide: report",
-     "link": "https://seekingalpha.com/news/4677589-nvidia-faces-new-test-as-unsold-servers-rise-rental-rates-slide-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 04:57:46 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nvidia faces new test as unsold servers rise, rental rates slide: report"
-    },
-    {
      "title": "【调研快报】东尼电子接待天风证券调研",
      "link": "http://stock.eastmoney.com/news/11064,202612013944150855.html",
      "pubDate": "Tue, 01 Dec 2026 17:56:17 +0800",
@@ -2314,36 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "西藏天路：截至11月30日最新股东户数14.97万户，较上期增加0.01%"
     },
     {
-     "title": "Super Micro starts high-volume rollout of expanded AI data center portfolio",
-     "link": "https://seekingalpha.com/news/4677773-super-micro-starts-high-volume-rollout-of-expanded-ai-data-center-portfolio?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 04:50:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Super Micro starts high-volume rollout of expanded AI data center portfolio"
-    },
-    {
-     "title": "CACI International subsidiary wins $77.2M U.S. Air Force task order for medical readiness support",
-     "link": "https://seekingalpha.com/news/4677603-caci-international-subsidiary-wins-772m-us-air-force-task-order-for-medical-readiness-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 04:50:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "CACI International subsidiary wins $77.2M U.S. Air Force task order for medical readiness support"
-    },
-    {
      "title": "三座大山压顶，铜价可能尚未见底！",
      "link": "https://wallstreetcn.com/articles/3787080",
      "pubDate": "Tue, 01 Dec 2026 17:42:18 +0800",
      "summary": "铜价反弹尚未扭转基本面压力，宏观政策不确定性、AI资本开支增速放缓与精炼铜供需过剩，正成为压制铜价的三重因素。 申万宏源近日发布的报告认为， 当前铜价反弹更接近技术性修复，尚不具备确认趋势性底部的条件。 尽管矿端供应偏紧能够为价格提供支撑，但需求边际拉动减弱、精炼铜过剩格局可能扩大，意味着铜价上行仍面临阻力。 报告指出，过去几年AI基础设施投资扩张显著抬升了铜价中枢，但这一轮需求拉动可能在2026年底迎来拐点。与此同时，美国关税政策尚未完全明朗，前期集中流入美国的铜库存也开始出现外流迹象，全球供应分布可能重新调整。 更重要的是，铜精矿紧张并不意味着精炼铜短缺。 废铜和湿法炼铜仍在补充供应，报告",
      "source": "华尔街见闻",
      "zh": "三座大山压顶，铜价可能尚未见底！"
-    },
-    {
-     "title": "iShares Core U.S. Aggregate Bond ETF declares monthly distribution of $0.3410",
-     "link": "https://seekingalpha.com/news/4677772-ishares-core-us-aggregate-bond-etf-declares-monthly-distribution-of-03410?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 04:40:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Core U.S. Aggregate Bond ETF declares monthly distribution of $0.3410"
     },
     {
      "title": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略",
@@ -2456,14 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target",
      "source": "Financial Times",
      "zh": "OpenAI investor doubts grow over valuation and cash needs"
-    },
-    {
-     "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-     "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
-     "pubDate": "Tue, 01 Dec 2026 04:06:48 GMT",
-     "summary": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
-     "source": "CNBC",
-     "zh": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates"
     }
    ]
   },

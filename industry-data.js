@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 04:00:40",
+ "generated_at": "2026/12/2 04:12:20",
  "recent_days": 7,
  "industries": [
   {
@@ -834,6 +834,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks",
+     "link": "https://oilprice.com/Energy/Crude-Oil/Why-Venezuelas-New-Oil-Output-Target-Isnt-As-Achievable-As-It-Looks.html",
+     "pubDate": "Tue, 01 Dec 2026 14:00:00 -0600",
+     "summary": "The Venezuelan Economy and Finance Ministry's announcement last week that the country expects to increase its oil production to 2.9 million barrels per day (bpd) over the next 10 years will have come as an aspirational opening bid of U.S. President Donald Trump’s three-bloc vision of the world, as l",
+     "source": "OilPrice",
+     "zh": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks"
+    },
+    {
      "title": "Russia Loses Major Turkish Oil Buyer",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Loses-Major-Turkish-Oil-Buyer.html",
      "pubDate": "Tue, 01 Dec 2026 13:30:00 -0600",
@@ -853,7 +861,7 @@ window.INDUSTRY_DATA = {
      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
      "link": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
      "pubDate": "Tue, 01 Dec 2026 13:30:34 -0500",
-     "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
+     "summary": "&nbsp;Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
      "source": "Utility Dive",
      "zh": "SEIA ups 5-year US energy storage forecast amid industry tailwinds"
     },
@@ -874,12 +882,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI Is Upending Mathematics And Physics. What Could Possibly Go Wrong?"
     },
     {
-     "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.",
+     "title": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos.",
      "link": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
      "pubDate": "Tue, 01 Dec 2026 13:00:00 -0500",
      "summary": "PJM&rsquo;s proposal will slow new generation deployment and customer interconnections across the region, writes&nbsp;John Miller, the director of transmission policy at the Corporate Energy Buyers Association.",
      "source": "Utility Dive",
-     "zh": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos."
+     "zh": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos."
     },
     {
      "title": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
@@ -896,14 +904,6 @@ window.INDUSTRY_DATA = {
      "summary": "Iraq wants foreign oil companies to help it pump more crude, and it's promising to clear the obstacles standing in their way. But there's a problem Baghdad can't clear with a ministerial directive: OPEC disagrees with Iraq about how much crude it can produce. Deputy Prime Minister for Energy Affairs",
      "source": "OilPrice",
      "zh": "Iraq Asks Oil Majors For More Despite OPEC Fight"
-    },
-    {
-     "title": "Russia Targets Ukraine’s Energy Grid as Ceasefire Diplomacy Continues",
-     "link": "https://oilprice.com/Geopolitics/Europe/Russia-Targets-Ukraines-Energy-Grid-as-Ceasefire-Diplomacy-Continues.html",
-     "pubDate": "Tue, 01 Dec 2026 11:00:00 -0600",
-     "summary": "Russia struck energy facilities across Ukraine early on November 30, just hours after US President Donald Trump described President Volodymyr Zelenskyy's willingness to halt fighting along the current front line as \"progress.\" Speaking to reporters on the South Lawn of the White House on November 29",
-     "source": "OilPrice",
-     "zh": "Russia Targets Ukraine’s Energy Grid as Ceasefire Diplomacy Continues"
     },
     {
      "title": "Duke Indiana requests $431M rate hike for coal plants, grid upgrades",
@@ -1082,6 +1082,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Opinion: Our new research shows there is a path out of distrust in public health",
+     "link": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+     "pubDate": "Tue, 01 Dec 2026 20:00:00 +0000",
+     "summary": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
+     "source": "STAT News",
+     "zh": "Opinion: Our new research shows there is a path out of distrust in public health"
+    },
+    {
      "title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
      "link": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
      "pubDate": "Tue, 01 Dec 2026 19:44:05 +0000",
@@ -1218,14 +1226,6 @@ window.INDUSTRY_DATA = {
      "zh": "Biopharma layoffs are easing, but will it last?"
     },
     {
-     "title": "Opinion: Doctors in training have to get out of the classroom and into the living room",
-     "link": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
-     "pubDate": "Tue, 01 Dec 2026 09:30:00 +0000",
-     "summary": "“‘Community-engaged medical education’ is the way to train, and forge, a new kind of 21st-century doctor,” writes medical school dean Jeffrey Boscamp.",
-     "source": "STAT News",
-     "zh": "Opinion: Doctors in training have to get out of the classroom and into the living room"
-    },
-    {
      "title": "Drug-Antidote Strategy Could Expand Antibiotic Discovery by Making Toxic Drugs Safer",
      "link": "https://www.genengnews.com/topics/infectious-diseases/drug-antidote-strategy-could-expand-antibiotic-discovery-by-making-toxic-drugs-safer/",
      "pubDate": "Mon, 30 Nov 2026 19:08:47 +0000",
@@ -1281,6 +1281,14 @@ window.INDUSTRY_DATA = {
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
+     "pubDate": "Tue, 01 Dec 2026 20:00:00 +0000",
+     "summary": "The German company Isar Aerospace announced on Nov. 30 that it's developing a partially reusable heavy-lift rocket called Spectrum Super Heavy, which it expects to start flying within five years.",
+     "source": "Space.com",
+     "zh": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket"
+    },
     {
      "title": "On this day in space! Dec. 1, 2013: China launches its 1st moon rover Yutu on Chang'e-3 lunar landing mission",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-1-2026",
@@ -1418,14 +1426,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nor’easter Churns Atlantic Waters"
     },
     {
-     "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
-     "link": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
-     "pubDate": "Mon, 30 Nov 2026 23:00:00 +0000",
-     "summary": "Northrop Grumman's robotic Cygnus XL freighter arrived at the International Space Station early Tuesday morning (Dec. 1), two days after it launched atop a SpaceX rocket.",
-     "source": "Space.com",
-     "zh": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station"
-    },
-    {
      "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
      "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
      "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
@@ -1530,6 +1530,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "UK probes suspected AI-powered cyberattack on pensions department",
+     "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+     "pubDate": "Tue, 01 Dec 2026 14:59:41 -0500",
+     "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+     "source": "BleepingComputer",
+     "zh": "UK probes suspected AI-powered cyberattack on pensions department"
+    },
+    {
      "title": "Canada says AI-driven attack breached its export permit system",
      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
      "pubDate": "Tue, 01 Dec 2026 13:07:57 -0500",
@@ -1624,14 +1632,6 @@ window.INDUSTRY_DATA = {
      "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
      "source": "SecurityWeek",
      "zh": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC"
-    },
-    {
-     "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-     "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-     "pubDate": "Tue, 01 Dec 2026 08:08:08 -0500",
-     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-     "source": "BleepingComputer",
-     "zh": "CISA orders federal agencies to patch HFS servers by Thursday"
     },
     {
      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
@@ -1730,6 +1730,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Secretary of State Marco Rubio says the possibility that Nvidia chips were diverted to China is a national security concern that should be investigated (Magdalena Del Valle/Bloomberg)",
+     "link": "https://www.techmeme.com/261201/p45#a261201p45",
+     "pubDate": "Tue, 01 Dec 2026 15:00:56 -0500",
+     "summary": "Magdalena Del Valle / Bloomberg : Secretary of State Marco Rubio says the possibility that Nvidia chips were diverted to China is a national security concern that should be investigated &nbsp; &mdash;&nbsp; The possibility that high-end chips from Nvidia Corp. were diverted to China is a national se",
+     "source": "Techmeme",
+     "zh": "Secretary of State Marco Rubio says the possibility that Nvidia chips were diverted to China is a national security concern that should be investigated (Magdalena Del Valle/Bloomberg)"
+    },
+    {
+     "title": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
+     "link": "https://www.wired.com/story/best-cyber-monday-deals-12-1-2026/",
+     "pubDate": "Tue, 01 Dec 2026 20:00:15 +0000",
+     "summary": "It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.",
+     "source": "WIRED",
+     "zh": "110 Best Cyber Monday Deals (2026) to Shop Before They Disappear"
+    },
+    {
      "title": "TerraFirma, which retrofits construction machines to make them semi-autonomous, raised a $290M Series B at a $2.9B valuation, months after a $100M Series A (Anna Tong/Forbes)",
      "link": "https://www.techmeme.com/261201/p44#a261201p44",
      "pubDate": "Tue, 01 Dec 2026 14:55:01 -0500",
@@ -1789,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "ATProto's private data protocol is now in beta",
      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
      "pubDate": "Tue, 01 Dec 2026 19:07:37 +0000",
-     "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 22 # Comments: 2",
+     "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 37 # Comments: 8",
      "source": "Hacker News",
      "zh": "ATProto's private data protocol is now in beta"
     },
@@ -1842,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "于东来，终究成了车企老板们的“白月光”"
     },
     {
-     "title": "Amazon releases Ergo, a 1.1T-parameter open-weight MoE model it says ranks first or second among open models in coding, at $1/1M input and $3/1M output tokens (Will Knight/Wired)",
-     "link": "https://www.techmeme.com/261201/p39#a261201p39",
-     "pubDate": "Tue, 01 Dec 2026 13:10:01 -0500",
-     "summary": "Will Knight / Wired : Amazon releases Ergo, a 1.1T-parameter open-weight MoE model it says ranks first or second among open models in coding, at $1/1M input and $3/1M output tokens &nbsp; &mdash;&nbsp; Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs",
-     "source": "Techmeme",
-     "zh": "Amazon releases Ergo, a 1.1T-parameter open-weight MoE model it says ranks first or second among open models in coding, at $1/1M input and $3/1M output tokens (Will Knight/Wired)"
-    },
-    {
      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
      "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
      "pubDate": "Tue, 01 Dec 2026 18:07:21 +0000",
@@ -1861,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "link": "https://www.aboutamazon.com/amazon-ergo",
      "pubDate": "Tue, 01 Dec 2026 17:52:30 +0000",
-     "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=50718402 Points: 147 # Comments: 94",
+     "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=50718402 Points: 192 # Comments: 108",
      "source": "Hacker News",
      "zh": "Amazon Ergo: A fast, cost-effective open-weights model"
     },
@@ -1901,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Backblaze Sending the Names of Files on B2 to an Ad Tracker – Again",
      "link": "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/",
      "pubDate": "Tue, 01 Dec 2026 17:14:13 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/ Comments URL: https://news.ycombinator.com/item?id=50717723 Points: 101 # Comments: 17",
+     "summary": "Article URL: https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/ Comments URL: https://news.ycombinator.com/item?id=50717723 Points: 115 # Comments: 18",
      "source": "Hacker News",
      "zh": "Backblaze Sending the Names of Files on B2 to an Ad Tracker – Again"
     },
@@ -1909,17 +1917,17 @@ window.INDUSTRY_DATA = {
      "title": "Michael Caine has died",
      "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
      "pubDate": "Tue, 01 Dec 2026 17:09:12 +0000",
-     "summary": "https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a... https://www.nytimes.com/2026/12/01/movies/michael-caine-dead... , https://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50717648 Points: 55 # Comments: 71",
+     "summary": "https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a... https://www.nytimes.com/2026/12/01/movies/michael-caine-dead... , https://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50717648 Points: 93 # Comments: 78",
      "source": "Hacker News",
      "zh": "Michael Caine has died"
     },
     {
-     "title": "Ty 1.0: an extremely fast Python type checker and language server",
+     "title": "Ty 1.0: Fast Python type checker and language server",
      "link": "https://astral.sh/blog/ty-1.0",
      "pubDate": "Tue, 01 Dec 2026 16:55:20 +0000",
-     "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 183 # Comments: 37",
+     "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 200 # Comments: 44",
      "source": "Hacker News",
-     "zh": "Ty 1.0: an extremely fast Python type checker and language server"
+     "zh": "Ty 1.0: Fast Python type checker and language server"
     },
     {
      "title": "美国总人口，今年或迎史上首次下降",
@@ -1960,14 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《今年结束前最值得做的 7 件事》 十二月到了。 每年到了这个时候，我观察，身边很多人会不约而同地陷入两种状态。 第一种，是“来不及了”。 年初写了一串计划，要读二十本书、要瘦十斤、开始做副业……大部分，都还停在开头。于是心里涌上一阵慌张，只剩三十天了，现在做什么都晚了吧？ 另一种状态，是明年再说。 既然今年已经这样了，那干脆明年再说。反正1月1号一到，一切都可以重启，到时候再好好开始。 这两种状态背后，其实藏着同一个念头，也就是把十二月，当成了“垃圾时间”。 如果你也有类似的感受，不必责怪自己，这几乎是每",
      "source": "虎嗅",
      "zh": "今年结束前最值得做的7件事"
-    },
-    {
-     "title": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱",
-     "link": "https://www.ithome.com/1/035/374.htm",
-     "pubDate": "Tue, 01 Dec 2026 15:39:35 GMT",
-     "summary": "IT之家 12 月 1 日消息，今日，长安启源 NEVO X 概念车在泰国车展迎来全球首秀。 该车定位 L4 级智能座舱概念产品，核心看点集中在“天枢未来座舱”的可折叠方向盘、可旋转零重力座椅和无 B 柱设计。 座舱布局方面，NEVO X 采用 4+2 灵活布局，通过座椅旋转和姿态变化，可在 4 座与 6 座模式间自由切换。长安启源表示，现有产品座舱布局相对固定，难以实现灵活调整，NEVO X 试图在这一层面做出突破。 在 L4 级自动驾驶场景下，NEVO X 配备可收缩方向盘和脚踏板，方向盘收起后座舱可转为休息或社交空间。IT之家注意到，其座舱内还集成数字显示天幕、环绕式氛围灯、光疗系统、环",
-     "source": "IT之家",
-     "zh": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱"
     }
    ]
   },
@@ -1978,12 +1978,28 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Apple loses bid to appeal class certification in Apple Pay antitrust case",
+     "link": "https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/",
+     "pubDate": "Tue, 01 Dec 2026 20:00:18 +0000",
+     "summary": "The US Court of Appeals for the Ninth Circuit has denied Apple’s request to appeal the class certification of a multibillion-dollar antitrust lawsuit accusing Apple of stifling competition in the contactless mobile wallet market on iOS and charging financial institutions inflated transaction fees fo",
+     "source": "9to5Mac",
+     "zh": "Apple loses bid to appeal class certification in Apple Pay antitrust case"
+    },
+    {
      "title": "9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more",
      "link": "https://9to5mac.com/2026/12/01/daily-december-1-2026/",
      "pubDate": "Tue, 01 Dec 2026 19:54:03 +0000",
      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with co",
      "source": "9to5Mac",
      "zh": "9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more"
+    },
+    {
+     "title": "Hackers breached a Canadian government permit system",
+     "link": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
+     "pubDate": "Tue, 01 Dec 2026 19:53:51 +0000",
+     "summary": "The Global Affairs Canada platform handles permissions for military goods and tech.",
+     "source": "Engadget",
+     "zh": "Hackers breached a Canadian government permit system"
     },
     {
      "title": "I just found a hidden Meta Glasses sale that starts at $224",
@@ -2162,22 +2178,6 @@ window.INDUSTRY_DATA = {
      "zh": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out [U]"
     },
     {
-     "title": "macOS 27.3 public beta 3 now available, here’s what to expect",
-     "link": "https://9to5mac.com/2026/12/01/macos-27-3-beta-3-public-beta-now-available-heres-what-to-expect/",
-     "pubDate": "Tue, 01 Dec 2026 18:07:31 +0000",
-     "summary": "Following yesterday’s release of the developer beta, Apple is now rolling out the third public beta of macOS 27.3 ahead of this month’s release. Here’s what to expect. more…",
-     "source": "9to5Mac",
-     "zh": "macOS 27.3 public beta 3 now available, here’s what to expect"
-    },
-    {
-     "title": "Here's the first trailer for the live-action Voltron movie, coming to Prime Video May 5",
-     "link": "https://www.engadget.com/2332495/heres-the-first-trailer-for-the-live-action-voltron-movie-coming-to-prime-video-may-5/",
-     "pubDate": "Tue, 01 Dec 2026 18:02:24 +0000",
-     "summary": "This is an adaptation of the iconic anime that goes all the way back to the early 1980s.",
-     "source": "Engadget",
-     "zh": "Here's the first trailer for the live-action Voltron movie, coming to Prime Video May 5"
-    },
-    {
      "title": "iPhone 18e dummy unit shows updated front design",
      "link": "https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php",
      "pubDate": "Tue, 01 Dec 2026 18:48:02 +0100",
@@ -2186,12 +2186,12 @@ window.INDUSTRY_DATA = {
      "zh": "iPhone 18e dummy unit shows updated front design"
     },
     {
-     "title": "7 Photographers on the Lengths They Went to for One Shot, From a Giant Wave at Jaws to Everest",
+     "title": "From big-wave surfing at Jaws to Everest: 7 photographers on the effort behind one shot",
      "link": "https://www.dpreview.com/articles/readers-hardest-won-photos-from-a-giza-eclipse-to-a-47-foot-print/",
      "pubDate": "Tue, 01 Dec 2026 16:35:19 +0000",
      "summary": "Great photos often hide the work behind them. Seven photographers share the patience, planning and improvisation it took, including one perfectly timed dinner reservation.",
      "source": "DPReview",
-     "zh": "7 Photographers on the Lengths They Went to for One Shot, From a Giant Wave at Jaws to Everest"
+     "zh": "From big-wave surfing at Jaws to Everest: 7 photographers on the effort behind one shot"
     },
     {
      "title": "A new Redmi Note 17 may be on the way",
@@ -2226,12 +2226,44 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Agility Robotics has a workhorse humanoid robot coming to the market",
+     "link": "https://seekingalpha.com/news/4677899-agility-robotics-has-a-workhorse-humanoid-robot-coming-to-the-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 15:05:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Agility Robotics has a workhorse humanoid robot coming to the market"
+    },
+    {
+     "title": "特朗普：土耳其将放弃俄S-400以换取美F-35",
+     "link": "http://finance.eastmoney.com/news/1351,202612023944612287.html",
+     "pubDate": "Wed, 02 Dec 2026 03:58:20 +0800",
+     "summary": "美国总统特朗普12月1日表示，土耳其已同意放弃俄制S-400防空系统，美国将向土耳其提供F-35战机。 特朗普当天在白宫会见来访的阿塞拜疆总统阿利耶夫时对媒体说，土耳其希望大量采购F-35战机，但如果土耳其拥有S-400防空系统，美方无法进行这项交易。他说，土耳其“已同意处理掉S-400防空系统”，美方随后会向土耳其提供F-35战机。 美国防部长赫格塞思表示，他11月30日在五角大楼会见土耳其国防部长亚沙尔·居莱尔，土方表示正在寻求将S-400防空系统转移到其他地方。至于转移到何处，赫格塞思没提，也没回答媒体关于该系统是否会转移到阿塞拜疆和沙特阿拉伯的提问。 另据美国《华尔街日报》报道，自7月",
+     "source": "东方财富股票",
+     "zh": "特朗普：土耳其将放弃俄S-400以换取美F-35"
+    },
+    {
      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
      "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
      "pubDate": "Tue, 01 Dec 2026 19:57:38 GMT",
      "summary": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
      "source": "CNBC",
      "zh": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says"
+    },
+    {
+     "title": "公募加大逆周期布局力度 权益类基金密集“上新”",
+     "link": "http://stock.eastmoney.com/news/11215,202612023944604316.html",
+     "pubDate": "Wed, 02 Dec 2026 03:57:00 +0800",
+     "summary": "距离年终仅有1个月时间，基金公司新发产品显著提速。从产品类型看， 权益类基金成为供给主力 ，显示公募正加大逆周期布局力度的意图。机构普遍认为，多重积极因素持续累积，A股中长期配置价值显现。 权益类基金受青睐 公募产品端加速“上新”。Choice数据显示，截至12月1日， 180只基金正在发行 。另有26只基金发布了基金份额发售公告，即将开始发行。 从新发基金类型来看，权益类基金占比极高。正在发行的180只基金中， 权益类基金多达110只 。其中，权益类指数基金有78只。 从权益类指数基金的投向来看，主要聚焦科技、 新能源 、有色、红利等方向。 从科技主题指数基金来看， 半导体 板块热度较高。截",
+     "source": "东方财富股票",
+     "zh": "公募加大逆周期布局力度 权益类基金密集“上新”"
+    },
+    {
+     "title": "YPF raised to Buy at UBS as attractive entry point emerges after stock's downturn",
+     "link": "https://seekingalpha.com/news/4678294-ypf-raised-to-buy-at-ubs-as-attractive-entry-point-emerges-after-stocks-downturn?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 14:56:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "YPF raised to Buy at UBS as attractive entry point emerges after stock's downturn"
     },
     {
      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
@@ -2306,22 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "Disney shares are nearing a once-improbable milestone"
     },
     {
-     "title": "Avista cut to Sell equivalent at Barclays on range of regulatory, operational risks",
-     "link": "https://seekingalpha.com/news/4678291-avista-cut-to-sell-equivalent-at-barclays-on-range-of-regulatory-operational-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 14:27:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Avista cut to Sell equivalent at Barclays on range of regulatory, operational risks"
-    },
-    {
-     "title": "Hertz meets $200M debt bill, but debt wall still looms",
-     "link": "https://seekingalpha.com/news/4678285-hertz-meets-200m-debt-bill-but-debt-wall-still-looms?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 14:24:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hertz meets $200M debt bill, but debt wall still looms"
-    },
-    {
      "title": "费城半导体指数日内涨5%",
      "link": "http://finance.eastmoney.com/news/1351,202612023944609939.html",
      "pubDate": "Wed, 02 Dec 2026 03:22:24 +0800",
@@ -2342,16 +2358,8 @@ window.INDUSTRY_DATA = {
      "link": "http://finance.eastmoney.com/news/1345,202612013944444896.html",
      "pubDate": "Wed, 02 Dec 2026 03:15:53 +0800",
      "summary": "美东时间周二，美股三大指数震荡上涨， 截至发稿， 道琼斯指数涨0.36%，标普500指数涨0.83%， 纳斯达克 综合 指数涨1.22%。 芯片股多数上涨， 截至发稿， 今日发布多项AI领域合作和研究进展的 英伟达 涨2.45%；Cerebras大涨16.36%，公司与 英伟达 合作加速 AI智能体 推理；AMD涨6.97%，ARM涨5.28%， SK海力士 涨4.42%， 拉姆研究 涨3.15%。 商品市场方面，国际油价持续走强。截至发稿，WTI原油 期货 价格涨4.28%，报85.93美元/桶；布伦特原油 期货 价格涨4.25%，报94.28美元/桶。 全球要闻 欧元区11月通胀率降至3.",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "美股三大指数震荡走强 纳指涨逾1% 芯片股多数上涨 国际油价涨超4%"
-    },
-    {
-     "title": "涉及1300多万人！美国洛杉矶市，进入紧急状态",
-     "link": "http://finance.eastmoney.com/news/1959,202612023944609774.html",
-     "pubDate": "Wed, 02 Dec 2026 03:15:52 +0800",
-     "summary": "一场强冬季风暴预计将于近日袭击美国加州南部，可能给当地带来山洪和泥石流。当地时间11月30日，美国国家气象局发布了暴雨高风险预警，覆盖洛杉矶及周边区域， 涉及1300多万人口 。 洛杉矶市已进入紧急状态 ，并发布强制撤离令。 11月30日，美国国家气象局向加州南部长滩以及洛杉矶县大部分地区发布洪水预警，预警时段覆盖12月1日大部分时间。除降雨外，洛杉矶县还可能出现强雷暴天气，并伴有短时龙卷风。 洛杉矶市市长巴斯已宣布该市进入地方紧急状态。 市长办公室11月30日对此前受山火影响地区的 约215处房屋发布强制撤离令 。警方正逐户通知相关居民，三处避难所同步开放。 此外，部分高校将在12月1日停课",
-     "source": "东方财富股票",
-     "zh": "涉及1300多万人！美国洛杉矶市，进入紧急状态"
     },
     {
      "title": "Launch of ‘GTA 6’ was so big it kept people from going to the gym",
@@ -2456,14 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
      "source": "MarketWatch",
      "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "Job openings rose in October to highest level in more than two years",
-     "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-     "pubDate": "Tue, 01 Dec 2026 17:01:17 GMT",
-     "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-     "source": "CNBC",
-     "zh": "Job openings rose in October to highest level in more than two years"
     }
    ]
   },

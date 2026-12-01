@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/1 22:32:01",
+ "generated_at": "2026/12/1 22:40:03",
  "recent_days": 7,
  "industries": [
   {
@@ -9,20 +9,20 @@
    "total": 16,
    "items": [
     {
-     "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-     "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-     "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
-     "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-     "source": "TechCrunch AI",
-     "zh": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome"
-    },
-    {
      "title": "AWS is making Anthropic Claude available on-premises for the first time",
      "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
      "source": "TechCrunch AI",
      "zh": "AWS is making Anthropic Claude available on-premises for the first time"
+    },
+    {
+     "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+     "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+     "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+     "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+     "source": "TechCrunch AI",
+     "zh": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome"
     },
     {
      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
@@ -39,6 +39,14 @@
      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
      "source": "MIT Tech Review AI",
      "zh": "Securing the enterprise with AI detection and response"
+    },
+    {
+     "title": "7 Best Rust Packages for Building AI Agents in 2026",
+     "link": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
+     "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000",
+     "summary": "Explore 7 popular Rust libraries for building AI agents, with LLM integrations, MCP tools, multi-agent systems, RAG, memory, and efficient production workflows.",
+     "source": "KDnuggets",
+     "zh": "7 Best Rust Packages for Building AI Agents in 2026"
     },
     {
      "title": "Raising the stakes for enterprise networks with AI modernization",
@@ -239,14 +247,6 @@
      "summary": "智东西 编译 | 王涵 编辑 | 李水青 智东西12月1日报道，今日，英伟达发布公告，宣布 扩大国家安全与出口管制合规计划 。 在公告中，英伟达宣布将要求美国以外的Neocloud（新云）服务商启用 安全工具Fleet Intelligence ， 以追踪芯片位置信息。同时英伟达公司内部将新设首席合规官、首席安全官以及全球情报/国家安全副总裁（GINS）等合规与安全高管职位。 ▲英伟达公告推文（来源：X） 公告具体内容如下： 1、支持“美国优先、美国最优”的供应 英伟达始终支持 美国及盟国客户获得美国领先芯片的优先和最佳渠道 。他们认为，美国国会与政府合作能够建立适当的限制——包括哪些芯片可出",
      "source": "智东西",
      "zh": "黄仁勋重磅整改！英伟达芯片全域溯源，董事会或迎大洗牌"
-    },
-    {
-     "title": "State of Open Source on Hugging Face: Fall 2026",
-     "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-     "pubDate": "Mon, 30 Nov 2026 22:15:02 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "State of Open Source on Hugging Face: Fall 2026"
     }
    ]
   },
@@ -271,6 +271,14 @@
      "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacki",
      "source": "IEEE Spectrum 半导体",
      "zh": "Glenn Zorpette: The Editor Who Went to See for Himself"
+    },
+    {
+     "title": "Understanding Accuracy and Resolution for Magnetic Angle Sensors",
+     "link": "https://www.eetimes.com/understanding-accuracy-and-resolution-for-magnetic-angle-sensors/",
+     "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+     "summary": "Learn how magnetic angle sensor accuracy and resolution affect position measurement, and explore key factors for precise, reliable sensing applications. The post Understanding Accuracy and Resolution for Magnetic Angle Sensors appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Understanding Accuracy and Resolution for Magnetic Angle Sensors"
     },
     {
      "title": "Golden Dome cuts SpaceX and four rivals from first software bidding round",
@@ -487,14 +495,6 @@
      "summary": "Modern smoke alarms must detect multiple fire types quickly while avoiding false alarms caused by everyday activities such as cooking. This paper explains a practical photoelectric reference design that uses dual-wavelength optical sensing and a tested detection algorithm to distinguish smoke and fi",
      "source": "EE Times",
      "zh": "UL-217 Smoke Detector Module with Nuisance Detection"
-    },
-    {
-     "title": "Inference-Aware Fine Tuning for LLMs. Innovation in Verification",
-     "link": "https://semiwiki.com/eda/cadence/376940-inference-aware-fine-tuning-for-llms-innovation-in-verification/",
-     "pubDate": "Mon, 30 Nov 2026 14:00:05 +0000",
-     "summary": "Inference accuracy can be improved by sampling for a best response over multiple attempts, potentially expensive unless mitigated by fine-tuning LLM weights in direct support of this strategy. Paul Cunningham (GM, Verification at Cadence), Raúl Camposano (Silicon Catalyst, entrepreneur, former Synop",
-     "source": "SemiWiki",
-     "zh": "Inference-Aware Fine Tuning for LLMs. Innovation in Verification"
     }
    ]
   },
@@ -841,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Iran Boosts Gas Supply with New Projects",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Boosts-Gas-Supply-with-New-Projects.html",
+     "pubDate": "Tue, 01 Dec 2026 08:30:00 -0600",
+     "summary": "Iran is raising its natural gas supply thanks to 10 strategic oil and gas projects it has recently launched, Iranian media report. The ten oil and gas projects, worth an estimated $350 million, add a total of 32 million cubic meters per day (mcm/d) to the country’s gas production capacity. The proje",
+     "source": "OilPrice",
+     "zh": "Iran Boosts Gas Supply with New Projects"
+    },
+    {
      "title": "US imported PV module prices spiked before tariff deadline",
      "link": "https://www.pv-magazine.com/2026/12/01/us-imported-pv-module-prices-spiked-before-tariff-deadline/",
      "pubDate": "Tue, 01 Dec 2026 13:59:57 +0000",
@@ -1025,14 +1033,6 @@
      "zh": "Big-building decarbonization laws are producing results"
     },
     {
-     "title": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Rules-Out-OPEC-Exit-Despite-Dispute-Over-Oil-Production-Quotas.html",
-     "pubDate": "Tue, 01 Dec 2026 01:30:00 -0600",
-     "summary": "Iraq has made no plans to leave OPEC, the country’s oil ministry said, following reports that OPEC’s second-largest producer was considering going it alone, like the UAE, which left OPEC in May this year. These reports, the oil ministry in Baghdad said, “do not reflect the actual nature or outcome”,",
-     "source": "OilPrice",
-     "zh": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas"
-    },
-    {
      "title": "First Drive of the Volvo XC60 Long Range Plug-In Hybrid",
      "link": "https://cleantechnica.com/2026/12/01/first-drive-of-the-volvo-xc60-long-range-plug-in-hybrid/",
      "pubDate": "Tue, 01 Dec 2026 05:10:54 +0000",
@@ -1088,6 +1088,14 @@
    "accent": "#ec4899",
    "total": 7,
    "items": [
+    {
+     "title": "STAT+: At Epic, Judy Faulkner is firmly in control",
+     "link": "https://www.statnews.com/2026/12/01/epic-judy-faulkner-is-firmly-in-control-health-tech/?utm_campaign=rss",
+     "pubDate": "Tue, 01 Dec 2026 14:29:28 +0000",
+     "summary": "In this edition of STAT Health Tech: A profile of Epic CEO, Judy Faulkner, DEA finalizes telemedicine rule, and updates from RSNA 2026.",
+     "source": "STAT News",
+     "zh": "STAT+: At Epic, Judy Faulkner is firmly in control"
+    },
     {
      "title": "STAT+: Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
      "link": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/?utm_campaign=rss",
@@ -1191,14 +1199,6 @@
      "summary": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them the closure they needed.",
      "source": "STAT News",
      "zh": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them closure"
-    },
-    {
-     "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
-     "link": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
-     "pubDate": "Tue, 01 Dec 2026 00:37:14 +0000",
-     "summary": "Sara Brenner has been appointed as acting head of the Food and Drug Administration, health secretary Robert F. Kennedy Jr. announced Monday night",
-     "source": "STAT News",
-     "zh": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA"
     },
     {
      "title": "Drug-Antidote Strategy Could Expand Antibiotic Discovery by Making Toxic Drugs Safer",
@@ -1737,12 +1737,52 @@
    "total": 18,
    "items": [
     {
+     "title": "2026 年 11 月汽车销量 / 交付榜出炉：比亚迪重回 50 万辆稳居榜首，小米月销继续保持 5 万辆",
+     "link": "https://www.ithome.com/1/035/353.htm",
+     "pubDate": "Tue, 01 Dec 2026 14:29:02 GMT",
+     "summary": "IT之家 12 月 1 日消息，2026 年 11 月汽车销量 / 交付数据现已陆续公布。比亚迪单月销量重回 50 万辆， 以 500,170 辆的成绩继续稳坐头把交椅 ；上汽集团凭 439,097 辆的销量位居亚军；吉利汽车控股则以 312,237 辆拿下第三。 值得一提的是，零跑汽车实现了 连续 5 个月月销超 10 万辆 （11 月销量为 111,823 辆）的战果。小米汽车交付量延续上月势头， 继续保持超 50,000 辆的水平 。 另外，“蔚小理”11 月分别交出 34,323 辆、60,041 辆、45,250 辆成绩。其中， 小鹏创单月新高 ，同比猛增 63%。鸿蒙智行交付新车 ",
+     "source": "IT之家",
+     "zh": "2026 年 11 月汽车销量 / 交付榜出炉：比亚迪重回 50 万辆稳居榜首，小米月销继续保持 5 万辆"
+    },
+    {
+     "title": "上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降",
+     "link": "https://www.ithome.com/1/035/352.htm",
+     "pubDate": "Tue, 01 Dec 2026 14:28:56 GMT",
+     "summary": "科沃斯 2025 年 4 月发布了科沃斯地宝 mini 2，水箱版定价 2199 元，上下水版定价 2999 元。 今日上下水版按下方步骤下单，仅需 799 元入手好价。 先领 9 折券： 点此领券 点击下方卡片加购物车 1 件 进入 “京东购物”微信小程序 购物车实付 899 元 小红书晒单返 100 元津贴后，低至 799 元： 京东 科沃斯 mini 2 扫地机器人 上下水版 加购物车 1 件 直达链接 跟正常尺寸扫拖机器人相比，此款体积较小，所以相同面积扫起来比较慢（例如 80m² 房子可清扫面积约 40m²，此机器人一般需 70~80 分钟能扫拖一次）。 另外此机器人电池也比正常机器",
+     "source": "IT之家",
+     "zh": "上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降"
+    },
+    {
+     "title": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
+     "link": "https://www.ithome.com/1/035/348.htm",
+     "pubDate": "Tue, 01 Dec 2026 14:27:20 GMT",
+     "summary": "IT之家 12 月 1 日消息，梅赛德斯-奔驰今日宣布与 Meta 达成战略合作，将 AI 眼镜体验整合至奔驰汽车。 IT之家了解到，奔驰和 Meta 将实现奔驰汽车与 Meta AI 眼镜之间的音频内容无缝传输， 使导航提示和电话通话可直接通过眼镜播放 ， 而媒体内容仍通过车内音响播放 。 奔驰表示，公司将成为首家将 Meta AI 眼镜直接整合至汽车数字化体验的汽车制造商。此次合作将依托奔驰 MB.OS 操作系统推进。 此外，奔驰与 Meta 的合作关系可以追溯至 2025 年梅赛德斯一级方程式车队。",
+     "source": "IT之家",
+     "zh": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验"
+    },
+    {
+     "title": "安克推出 160W 六合一胶囊桌面充电站：4C + 2A、屏幕提供时钟功能，559 元",
+     "link": "https://www.ithome.com/1/035/347.htm",
+     "pubDate": "Tue, 01 Dec 2026 14:23:14 GMT",
+     "summary": "IT之家 12 月 1 日消息，安克现已在京东上架一款 Anker 胶囊桌面充电站，该产品是一款总输出为 160W 的六合一桌面供电设备，定价为 559 元。 京东 ANKER 安克 160W 胶囊桌面充电站 559 元 直达链接 该产品采用圆润胶囊造型，提供黑、白两种配色，表面触感细腻。产品含底座尺寸为 128×102.46×54.26mm，净重 653g。正面配备 2 英寸仰角设计彩屏，可实时显示各口功率，同时提供时钟样式、自定义屏保、日程提醒与每日首次唤醒随机动画功能。 该机侧面配备一根 0.7 米 100W USB-C 线缆及一根 1 米 100W USB-C 线缆，背面提供 1 个 ",
+     "source": "IT之家",
+     "zh": "安克推出 160W 六合一胶囊桌面充电站：4C + 2A、屏幕提供时钟功能，559 元"
+    },
+    {
      "title": "Pure raises $13 million to build a modern market for precious metals",
      "link": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
      "pubDate": "Tue, 01 Dec 2026 14:21:59 +0000",
      "summary": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
      "source": "TechCrunch",
      "zh": "Pure raises $13 million to build a modern market for precious metals"
+    },
+    {
+     "title": "小米多款产品调价：REDMI Turbo 5 标准版累计已从 1999 元涨至 3299 元起",
+     "link": "https://www.ithome.com/1/035/346.htm",
+     "pubDate": "Tue, 01 Dec 2026 14:21:36 GMT",
+     "summary": "IT之家 12 月 1 日消息，经用户反馈，小米 REDMI Turbo 5 系列今日开启新一轮价格调整。 其中 Turbo 5 标准版： 12GB+256GB 版本由首发价 1999 元升至 3299 元， 16GB+256GB 由 2299 元升至 3599 元， 12GB+512GB 由 2299 元升至 3799 元， 16GB+512GB 由 2599 元升至 4099 元。 相比 2026 年 1 月发布时的定价，四个版本累计上涨 1300 元至 1500 元。 京东 小米（MI）小米 REDMI Turbo 5 天玑 8500-Ultra 1.5K 阳光屏 6.59\" 黄金尺寸 ",
+     "source": "IT之家",
+     "zh": "小米多款产品调价：REDMI Turbo 5 标准版累计已从 1999 元涨至 3299 元起"
     },
     {
      "title": "Khosla Ventures files to raise more than $6B across three new funds",
@@ -1753,12 +1793,36 @@
      "zh": "Khosla Ventures files to raise more than $6B across three new funds"
     },
     {
+     "title": "《纽约时报》要求旗下摄影师不要用 Photoshop 2027，担忧 AI 功能影响新闻照片真实性",
+     "link": "https://www.ithome.com/1/035/345.htm",
+     "pubDate": "Tue, 01 Dec 2026 14:18:58 GMT",
+     "summary": "IT之家 12 月 1 日消息，据科技媒体 The Verge 报道，《纽约时报》近日提醒旗下自由摄影师不要使用 Adobe Photoshop 2027，因为这款软件的部分功能会以用户无法察觉的方式，使用生成式 AI。 过去几年，Adobe 一直在 Photoshop 及其他套件内加入大量 AI 工具。《纽约时报》在发给摄影师的邮件中提到，Photoshop 11 月更新新增了多项 AI 功能。 真正的问题在于，Photoshop 2027 内的部分工具对生成式 AI 的标记非常混乱，例如早就有的自动选区工具，如今被归入 AI 工具范畴。 如果摄影师使用了这些工具 ， 就可能导致照片元数据打",
+     "source": "IT之家",
+     "zh": "《纽约时报》要求旗下摄影师不要用 Photoshop 2027，担忧 AI 功能影响新闻照片真实性"
+    },
+    {
+     "title": "猛禽能猎杀重达 20 公斤的成年狒狒",
+     "link": "https://www.solidot.org/story?sid=86044",
+     "pubDate": "Tue, 01 Dec 2026 22:17:12 +0800",
+     "summary": "科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒，其体重通常超过 20 公斤。此前已知被猛禽捕杀的最重灵长类动物，体重不足 13 公斤。科学家估计，他们发现的八具狒狒骨骼遗骸，其个体平均体重约为 22 公斤。2026 年 6 月研究团队发现了一只更大的有猛禽抓取痕迹的狒狒遗骸，其体重估计有 26.2 公斤。",
+     "source": "Solidot",
+     "zh": "猛禽能猎杀重达 20 公斤的成年狒狒"
+    },
+    {
      "title": "Earth just spent a full week above 2° C of warming for the first time",
      "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
      "pubDate": "Tue, 01 Dec 2026 14:15:12 +0000",
      "summary": "A warming planet crosses a troubling new temperature milestone.",
      "source": "Ars Technica",
      "zh": "Earth just spent a full week above 2° C of warming for the first time"
+    },
+    {
+     "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+     "link": "https://hugo0.com/micromorts",
+     "pubDate": "Tue, 01 Dec 2026 14:13:59 +0000",
+     "summary": "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Micromorts – visualizing your chances of dying doing everyday activities"
     },
     {
      "title": "YouTube rolls out its 2026 Recap globally, with a \"scrapbook\" timeline of users&apos; viewing since 2020 and new stats on podcasts, movie genres, and Shorts topics (Jess Weatherbed/The Verge)",
@@ -1801,22 +1865,6 @@
      "zh": "Prepared remarks: Jensen Huang says Nvidia complied with all US export controls and \"Megaspeed did not divert chips to China, to the best of my knowledge\" (Punchbowl News)"
     },
     {
-     "title": "加拿大笨贼偷 Meta 雷朋联名智能眼镜，误触录像功能上传自拍照及整个盗窃过程",
-     "link": "https://www.ithome.com/1/035/338.htm",
-     "pubDate": "Tue, 01 Dec 2026 13:57:12 GMT",
-     "summary": "IT之家 12 月 1 日消息，据外媒 The Guardian 报道，加拿大一名窃贼近日在商店盗窃 Meta 雷朋联名智能眼镜时，疑似因不熟悉设备操作，意外触发了眼镜的录像功能，不仅将整个盗窃过程以第一人称视角记录下来，还拍下了自己的清晰正面影像，反而为警方调查提供了关键证据。 IT之家参考报道获悉，加拿大南辛科警局（South Simcoe Police Service）于 11 月 27 日发布公开通缉信息。警方称，11 月 11 日晚 7 时 30 分左右，一名嫌疑人进入当地一家眼镜店，向店员表示希望试戴一副 Meta 雷朋联名智能眼镜。 在试戴过程中，嫌疑人通过转移店员注意力的方式实",
-     "source": "IT之家",
-     "zh": "加拿大笨贼偷 Meta 雷朋联名智能眼镜，误触录像功能上传自拍照及整个盗窃过程"
-    },
-    {
-     "title": "蔚来李斌：2027 年部分核心产品将全新升级，乐道品牌将推全新战略性车型",
-     "link": "https://www.ithome.com/1/035/337.htm",
-     "pubDate": "Tue, 01 Dec 2026 13:55:24 GMT",
-     "summary": "IT之家 12 月 1 日消息，据人民财讯报道，蔚来创始人、董事长、CEO 李斌在 2026 年三季度财报电话会上表示，2027 年蔚来品牌 ET5T、ES6 等核心产品将迎来全新升级， 乐道品牌将推出全新战略性车型 。 在此基础上，将加强销售服务网络和换电网络的覆盖，推动三品牌继续实现高质量增长，巩固并扩大高端市场领先优势；在技术与产品创新方面，将持续投入下一代智能电动汽车核心技术研发，并加快开发面向国际市场的产品；在组织能力方面，将继续推进体系能力建设与全员经营组织变革，持续提升运营效率和经营质量。 李斌表示， 汽车产业正进入品牌竞争与体系竞争的全新阶段 ，过去两年的市场表现证明了蔚来的品",
-     "source": "IT之家",
-     "zh": "蔚来李斌：2027 年部分核心产品将全新升级，乐道品牌将推全新战略性车型"
-    },
-    {
      "title": "Prepared remarks: Jensen Huang says he did not give sensitive information to alleged Chinese spy Alice Huang, as he appears before a closed-door House hearing (Demetri Sevastopulo/Financial Times)",
      "link": "https://www.techmeme.com/261201/p21#a261201p21",
      "pubDate": "Tue, 01 Dec 2026 08:53:26 -0500",
@@ -1825,28 +1873,12 @@
      "zh": "Prepared remarks: Jensen Huang says he did not give sensitive information to alleged Chinese spy Alice Huang, as he appears before a closed-door House hearing (Demetri Sevastopulo/Financial Times)"
     },
     {
-     "title": "华为 HarmonyOS 7 系统 AI 快捷栏折叠屏、平板适配效果抢先看，默认位于桌面底部区域右侧",
-     "link": "https://www.ithome.com/1/035/336.htm",
-     "pubDate": "Tue, 01 Dec 2026 13:51:12 GMT",
-     "summary": "IT之家 12 月 1 日消息，华为今年 9 月预告的 AI 快捷栏功能将于本月开启大规模推送。根据规划，8GB 内存手机、折叠屏、平板均在支持范围内。 目前，华为 Mate 90 系列手机、Pura X View、Pura 90 Plus 已率先开启鸿蒙 HarmonyOS 7.0.0.115 版本升级，实装了这一功能，具体桌面效果如上。 IT之家注意到，华为官网现已公开折叠屏手机和平板设备的适配效果。画面显示， 为了在宽屏设备上使用该功能，AI 快捷栏默认处于桌面底部区域右侧 。 一般情况下，AI 快捷栏不额外占用桌面空间，也不会遮挡应用图标。如设备桌面原有 4 个图标，则没有影响，图标位",
-     "source": "IT之家",
-     "zh": "华为 HarmonyOS 7 系统 AI 快捷栏折叠屏、平板适配效果抢先看，默认位于桌面底部区域右侧"
-    },
-    {
      "title": "Advent of Code 2026",
      "link": "https://adventofcode.com/2026",
      "pubDate": "Tue, 01 Dec 2026 13:47:57 +0000",
-     "summary": "Article URL: https://adventofcode.com/2026 Comments URL: https://news.ycombinator.com/item?id=50714945 Points: 83 # Comments: 29",
+     "summary": "Article URL: https://adventofcode.com/2026 Comments URL: https://news.ycombinator.com/item?id=50714945 Points: 132 # Comments: 59",
      "source": "Hacker News",
      "zh": "Advent of Code 2026"
-    },
-    {
-     "title": "2099 元，富士 instax mini Evo2 拍立得相机国行开售",
-     "link": "https://www.ithome.com/1/035/335.htm",
-     "pubDate": "Tue, 01 Dec 2026 13:43:23 GMT",
-     "summary": "IT之家 12 月 1 日消息，富士 instax mini Evo2 拍立得相机国行版现已在京东开售。新机采用数字成像，采用 1600 万像素 CMOS， 售价 2099 元 。 据介绍，instax mini Evo 2 背面配备 4.5 英寸触控屏，分辨率为 123 万像素。用户可以在这块屏幕上预览拍摄的照片，再决定是否打印，还能够选择 20 种滤镜、裁切照片。 同时，这款相机搭载 1/2.77 英寸 1600 万像素 CMOS 传感器，搭配 21mm f/2.0 广角镜头。相机支持自动设置快门速度、ISO，允许用户手动调整曝光补偿，还可拍摄视频，分辨率为 992 × 560。 此外，这",
-     "source": "IT之家",
-     "zh": "2099 元，富士 instax mini Evo2 拍立得相机国行开售"
     },
     {
      "title": "东北大省，打出一张能“撬动世界”的牌",
@@ -1860,7 +1892,7 @@
      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
      "link": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
      "pubDate": "Tue, 01 Dec 2026 13:36:15 +0000",
-     "summary": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/ Comments URL: https://news.ycombinator.com/item?id=50714812 Points: 44 # Comments: 13",
+     "summary": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/ Comments URL: https://news.ycombinator.com/item?id=50714812 Points: 71 # Comments: 24",
      "source": "Hacker News",
      "zh": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad"
     },
@@ -1871,22 +1903,6 @@
      "summary": "New York Times : Silent speech startup Tacit, which raised $68.5M in June and $20M in 2024, unveils test headphones that use radio waves and AI to turn mouthed words into text &nbsp; &mdash;&nbsp; Visuals by Camille Cohen&nbsp; &mdash;&nbsp; Every day from 6 a.m. to 10 p.m., roughly two dozen people",
      "source": "Techmeme",
      "zh": "Silent speech startup Tacit, which raised $68.5M in June and $20M in 2024, unveils test headphones that use radio waves and AI to turn mouthed words into text (New York Times)"
-    },
-    {
-     "title": "OPPO 笔记升级计划公布：覆盖 Pad 5 Pro、一加平板 3 Pro 等，本月中旬开推",
-     "link": "https://www.ithome.com/1/035/333.htm",
-     "pubDate": "Tue, 01 Dec 2026 13:32:54 GMT",
-     "summary": "IT之家 12 月 1 日消息，OPPO（含一加、真我）智能终端设备操作系统官方微博今日宣布，在 OPPO Pad Air6 上的 OPPO 笔记，即将登陆更多平板，含 OPPO Pad 5 Pro、一加平板 3 Pro 等， 本月中旬起陆续开启推送 。 IT之家附升级计划如下： 据IT之家昨日报道，OPPO 官方已公布 ColorOS 17 系统 2026 年 12 月升级适配计划，覆盖 OPPO、一加、真我三个品牌共 30 款机型。 OPPO：Find X6 Pro、Find X6、Reno13 Pro、Reno13、K13 Turbo Pro、K13 Turbo、K12s、Pad Air",
-     "source": "IT之家",
-     "zh": "OPPO 笔记升级计划公布：覆盖 Pad 5 Pro、一加平板 3 Pro 等，本月中旬开推"
-    },
-    {
-     "title": "英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常",
-     "link": "https://www.ithome.com/1/035/328.htm",
-     "pubDate": "Tue, 01 Dec 2026 13:18:45 GMT",
-     "summary": "IT之家 12 月 1 日消息，NVIDIA（英伟达）今日发布 GeForce &amp; RTX Spark Game Ready 621.47 版显卡驱动。官方表示，该驱动为近期多款支持 DLSS 与 RTX 技术的新游戏提供优化，旨在提供更佳的游戏体验。 新游戏支持与性能优化 针对《 流放之路 2 》《雷曼：传奇再叙》《神力科莎 EVO》等近期新作或更新提供 Game Ready 优化，相关作品支持 DLSS 与 RTX 技术。 问题修复 游戏修复：《仁王 3》在升级至 620 版本驱动后，游玩过程中可能出现颜色显示不正确的问题 [Bug 编号 7100570]。 通用修复：部分笔记本在",
-     "source": "IT之家",
-     "zh": "英伟达发布 Game Ready 621.47 驱动：支持《流放之路 2》，修复《仁王 3》色彩异常"
     },
     {
      "title": "中国SaaS 圈的氛围真的是恶臭",
@@ -1959,22 +1975,6 @@
      "summary": "本文来自微信公众号： 扬帆出海 ，作者：以南，编辑：火狐狸 回顾2026年过去的11个月，AI社交依然是App出海赛道中竞争最激烈、迭代最快的细分领域之一。 事实上，近年来绝大多数入局者的押注方向高度趋同：以“角色扮演、互动故事”为核心，围绕AI角色的人设吸引力、对话尺度、附加玩法等方向精耕细作，让用户为了情绪和体验掏出真金白银。 但在近期的AI社交赛道中，我们也发现了另一类更偏向于“AI版模拟人生”的产品，跑出了相当突出的商业化表现。 这款名为Enjoy-AI Town的产品并非今年新出现的面孔。它早在2024年初便已登陆App Store，并于今年4月正式上线Google Play美区。在",
      "source": "虎嗅",
      "zh": "月入300万美金的“AI版模拟人生”，抢了AI社交产品的饭碗？"
-    },
-    {
-     "title": "三年之后，白鸦终于把有赞“拆”了",
-     "link": "https://www.tmtpost.com/8224369.html",
-     "pubDate": "Tue, 01 Dec 2026 20:32:07 +0800",
-     "summary": "一家SaaS公司亲手拆掉自己的品类身份，换一张进入更大牌桌的门票。",
-     "source": "钛媒体",
-     "zh": "三年之后，白鸦终于把有赞“拆”了"
-    },
-    {
-     "title": "汽车智能化的下半场，需要重新理解生态",
-     "link": "https://www.tmtpost.com/8224505.html",
-     "pubDate": "Tue, 01 Dec 2026 20:15:07 +0800",
-     "summary": "汽车智能化走到今天，比拼的已经不是谁的车更聪明，而是谁能把这份聪明，真正安放进人的日常。",
-     "source": "钛媒体",
-     "zh": "汽车智能化的下半场，需要重新理解生态"
     }
    ]
   },
@@ -2233,6 +2233,54 @@
    "total": 13,
    "items": [
     {
+     "title": "Nvidia CEO says company complied with all laws; did not know mistress was alleged spy",
+     "link": "https://seekingalpha.com/news/4677924-nvidia-ceo-says-company-complied-with-all-laws-did-not-know-mistress-was-alleged-spy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 09:33:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nvidia CEO says company complied with all laws; did not know mistress was alleged spy"
+    },
+    {
+     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+     "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+     "pubDate": "Tue, 01 Dec 2026 14:32:54 GMT",
+     "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+     "source": "CNBC",
+     "zh": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat"
+    },
+    {
+     "title": "iShares BBB Rate Corporate Bond ETF declares monthly distribution of $0.3493",
+     "link": "https://seekingalpha.com/news/4677954-ishares-bbb-rate-corporate-bond-etf-declares-monthly-distribution-of-03493?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 09:32:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares BBB Rate Corporate Bond ETF declares monthly distribution of $0.3493"
+    },
+    {
+     "title": "Wall Street rises as it looks to start December on a strong footing",
+     "link": "https://seekingalpha.com/news/4677752-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 09:31:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Wall Street rises as it looks to start December on a strong footing"
+    },
+    {
+     "title": "iShares iBoxx $ Investment Grade Corporate Bond ETF declares monthly distribution of $0.4392",
+     "link": "https://seekingalpha.com/news/4677953-ishares-iboxx-investment-grade-corporate-bond-etf-declares-monthly-distribution-of-04392?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 09:30:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBoxx $ Investment Grade Corporate Bond ETF declares monthly distribution of $0.4392"
+    },
+    {
+     "title": "Morgan Stanley ties constructive growth view to AI and $21T wealth gain",
+     "link": "https://seekingalpha.com/news/4677948-morgan-stanley-ties-constructive-growth-view-to-ai-and-21t-wealth-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 09:29:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Morgan Stanley ties constructive growth view to AI and $21T wealth gain"
+    },
+    {
      "title": "油车仍达到百万，吉利出海含金量几何？",
      "link": "https://wallstreetcn.com/articles/3787109",
      "pubDate": "Tue, 01 Dec 2026 22:28:57 +0800",
@@ -2263,6 +2311,22 @@
      "summary": "作者 | 周智宇 2024年初，仰望U9第一次在汉南机场试极速，跑到了时速309公里。三年后，U9X在阿布扎比跑出了时速503.17公里，创下吉尼斯认证的量产车单向极速世界纪录。 花三年跑出一项纪录，销量却未必跟着涨，这笔投入值不值？在近日广州车展的一场小范围媒体交流中，仰望汽车总经理胡晓庆向华尔街见闻坦言：“如果用金钱衡量，我们的回报远没有达到投入。” 2026年的生意尤其难做。国内百万级以上汽车市场大幅下滑，仰望难逃周期。不过据比亚迪公布的数据，仰望前十个月的销量仍高于去年同期。 胡晓庆说，这笔钱还会接着投。U9X跑到极限时，电池怎么散热、车身怎么稳住，试出来的经验，工程师还要用到仰望其他",
      "source": "华尔街见闻",
      "zh": "对话仰望胡晓庆：世界顶级豪车之中，中国品牌必有一席之地"
+    },
+    {
+     "title": "Jensen Huang tells lawmakers Nvidia didn’t believe it was selling chips that would go to China — and he says the government didn’t warn him about potential spy",
+     "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 14:28:00 GMT",
+     "summary": "Nvidia CEO Jensen Huang was facing scrutiny Tuesday from four House lawmakers in a much-anticipated closed-door interview.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang tells lawmakers Nvidia didn’t believe it was selling chips that would go to China — and he says the government didn’t warn him about potential spy"
+    },
+    {
+     "title": "Veolia to buy 90% stake in Chinese membrane maker N-Tech in $218M deal",
+     "link": "https://seekingalpha.com/news/4677933-veolia-to-buy-90-percent-stake-in-chinese-membrane-maker-n-tech-in-218m-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 09:27:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Veolia to buy 90% stake in Chinese membrane maker N-Tech in $218M deal"
     },
     {
      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
@@ -2305,44 +2369,12 @@
      "zh": "李斌预判明年四季度新能源渗透率有望突破80%"
     },
     {
-     "title": "iShares Core Total USD Bond Market ETF declares monthly distribution of $0.1702",
-     "link": "https://seekingalpha.com/news/4677947-ishares-core-total-usd-bond-market-etf-declares-monthly-distribution-of-01702?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 09:23:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Core Total USD Bond Market ETF declares monthly distribution of $0.1702"
-    },
-    {
-     "title": "DoubleLine Yield Opportunities Fund declares $0.1167 dividend",
-     "link": "https://seekingalpha.com/news/4677946-doubleline-yield-opportunities-fund-declares-0_1167-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 09:23:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "DoubleLine Yield Opportunities Fund declares $0.1167 dividend"
-    },
-    {
      "title": "远大健科：使用募集资金置换预先已投入募投项目及已支付发行费用的自筹资金",
      "link": "http://www.eeo.com.cn/2026/1201/1109684.shtml",
      "pubDate": "Tue, 01 Dec 2026 22:23:22 +0800",
      "summary": "证券日报网讯12月1日，远大健科发布公告称，公司于2026年11月27日召开第一届董事会审计委员会2026年第八次会议、于2026年12月1日召开第一届董事会第二十三次会议，审议通过《关于使用募集资金置换预先已投入募投项目及已支付发行费用的自筹资金的议案》，同意公司使用募集资金置换预先已投入募投项目及已支付发行费用的自筹资金。 （编辑 赵思卓）",
      "source": "经济观察网",
      "zh": "远大健科：使用募集资金置换预先已投入募投项目及已支付发行费用的自筹资金"
-    },
-    {
-     "title": "DoubleLine Income Solutions declares $0.11 dividend",
-     "link": "https://seekingalpha.com/news/4677945-doubleline-income-solutions-declares-0_11-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 09:23:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "DoubleLine Income Solutions declares $0.11 dividend"
-    },
-    {
-     "title": "FlexShares ESG & Climate Investment Grade Corporate Core Index Fund declares monthly distribution of $0.1696",
-     "link": "https://seekingalpha.com/news/4677941-flexshares-esg-climate-investment-grade-corporate-core-index-fund-declares-monthly-distribution-of-01696?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 09:21:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FlexShares ESG & Climate Investment Grade Corporate Core Index Fund declares monthly distribution of $0.1696"
     },
     {
      "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
@@ -2353,28 +2385,12 @@
      "zh": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner"
     },
     {
-     "title": "Fed Risks 2011-style error by hiking on backward-looking inflation data, Apollo says",
-     "link": "https://seekingalpha.com/news/4677939-fed-risks-2011-style-error-by-hiking-on-backward-looking-inflation-data-apollo-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 09:19:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Fed Risks 2011-style error by hiking on backward-looking inflation data, Apollo says"
-    },
-    {
      "title": "湖南省卫健部门对“非法开展辅助生殖技术”者处以7336万元罚款",
      "link": "http://www.eeo.com.cn/2026/1201/1109681.shtml",
      "pubDate": "Tue, 01 Dec 2026 22:15:00 +0800",
      "summary": "38岁的罗优群，此前广为人知的身份是中国内地已公开身份的第三例试管婴儿，也是“中国首例供胚移植试管婴儿”，此番他因为“开展非法应用人类辅助生殖技术（取卵、胚胎培养、移植）活动”（即俗称的“非法代孕”），被湖南卫健部门重罚7336余万元。",
      "source": "经济观察网",
      "zh": "湖南省卫健部门对“非法开展辅助生殖技术”者处以7336万元罚款"
-    },
-    {
-     "title": "Monzo expands multi-currency account offering",
-     "link": "https://www.finextra.com/newsarticle/48837/monzo-expands-multi-currency-account-offering?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 01 Dec 2026 14:13:00 GMT",
-     "summary": "UK digital bank Monzo has expanded its multi-currency account, allowing personal and business customers to hold, convert, send and spend eight foreign currencies directly.",
-     "source": "Finextra",
-     "zh": "Monzo expands multi-currency account offering"
     },
     {
      "title": "I’ve been married for 58 years and we’ve shared every penny. Why do so many couples keep their finances separate?",
@@ -2455,22 +2471,6 @@
      "summary": "证券日报网讯12月1日，苏交数智发布公告称，公司将于2026年12月17日召开2026年第四次临时股东会。 （编辑 任世碧）",
      "source": "经济观察网",
      "zh": "苏交数智：关于召开2026年第四次临时股东会的通知"
-    },
-    {
-     "title": "英伟达CEO黄仁勋：欢迎有机会与国会开展建设性合作",
-     "link": "http://stock.eastmoney.com/news/1611,202612013944397735.html",
-     "pubDate": "Tue, 01 Dec 2026 21:52:04 +0800",
-     "summary": "英伟达 CEO黄仁勋：欢迎有机会与国会开展建设性合作。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "英伟达CEO黄仁勋：欢迎有机会与国会开展建设性合作"
-    },
-    {
-     "title": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
-     "link": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 13:47:00 GMT",
-     "summary": "Longtime investor Felix Zulauf sees a big melt-up for stocks coming , before a bigger crash. A slowdown in AI earnings is part of this.",
-     "source": "MarketWatch",
-     "zh": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead."
     }
    ]
   },

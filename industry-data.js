@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 10:12:12",
+ "generated_at": "2026/12/1 10:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,6 +1738,102 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "乐乐茶的十年新战争",
+     "link": "https://www.tmtpost.com/8223763.html",
+     "pubDate": "Tue, 01 Dec 2026 10:21:37 +0800",
+     "summary": "降价之后，手里还有什么底牌？",
+     "source": "钛媒体",
+     "zh": "乐乐茶的十年新战争"
+    },
+    {
+     "title": "中国锌锭出口激增近6倍，全球锌供应格局变了吗？",
+     "link": "https://www.tmtpost.com/8223242.html",
+     "pubDate": "Tue, 01 Dec 2026 10:21:36 +0800",
+     "summary": "中国正在成为全球锌市场重要的边际供应调节者。",
+     "source": "钛媒体",
+     "zh": "中国锌锭出口激增近6倍，全球锌供应格局变了吗？"
+    },
+    {
+     "title": "21 人，8 张 Crypto 熟面孔，Anthropic 工程师揭开了怎样一份名单？",
+     "link": "https://www.tmtpost.com/8223159.html",
+     "pubDate": "Tue, 01 Dec 2026 10:21:34 +0800",
+     "summary": "这 21 人里，有人参与设计了你熟悉的加密技术。",
+     "source": "钛媒体",
+     "zh": "21 人，8 张 Crypto 熟面孔，Anthropic 工程师揭开了怎样一份名单？"
+    },
+    {
+     "title": "没想到，二手电动自行车被打工人抢着买",
+     "link": "https://www.tmtpost.com/8223155.html",
+     "pubDate": "Tue, 01 Dec 2026 10:21:32 +0800",
+     "summary": "“过日子”严选。",
+     "source": "钛媒体",
+     "zh": "没想到，二手电动自行车被打工人抢着买"
+    },
+    {
+     "title": "锂电的又一次大轮回",
+     "link": "https://www.tmtpost.com/8223803.html",
+     "pubDate": "Tue, 01 Dec 2026 10:21:30 +0800",
+     "summary": "每一轮剧本都不一样。",
+     "source": "钛媒体",
+     "zh": "锂电的又一次大轮回"
+    },
+    {
+     "title": "AI股大涨，恐逼出更多加息？",
+     "link": "https://www.huxiu.com/article/4909777.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 10:21:02 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘 随着上周五美国科技股的涨势延续至本周一，交易员也正再度大举押注美联储将进一步加息。 在此之前，感恩节前一场惨烈的科技股重挫，曾一度导致美股三大指数集体陷入至少10%的回调区间；那场抛售曾短暂将华尔街的视线引向经济衰退风险——暂时掩盖了顽固通胀以及美联储为遏制物价所需采取的加息行动。避险情绪随即也推动美债迎来一波反弹，压低了收益率。 然而，随着Anthropic等AI概念股与半导体板块在周一重振旗鼓、领涨大盘，市场的恐慌情绪已显著缓解。人们的焦点也再次转回宏观基本面：面对目前同比增速接近4%的通胀，美联储究竟如何才能将其重新压回2%的政策目标内？ 宏利",
+     "source": "虎嗅",
+     "zh": "AI股大涨，恐逼出更多加息？"
+    },
+    {
+     "title": "Temu 巴西站清关关税调整后，本地化素材点击率掉了三成是怎么回事？",
+     "link": "https://www.baijing.cn/question/639082",
+     "pubDate": "Tue, 01 Dec 2026 02:16:45 +0000",
+     "summary": "Temu 巴西站起量阶段，我们团队 8 个人做本地化素材，月投放预算大概 6 万雷亚尔。最近巴西对进口小额包裹的关税和清关规则收紧之后，同一批葡语短视频素材的点击率从 2.1% 掉到 1.5%，评论区里出现大量关于“是否要交税”“清关要多久”的质疑。我们已经试过换葡语配音、加本地主播出镜、在素材里标注价格含税，但转化还是没回来，卡在不知道当地用户到底在意的是价格透明度还是到货时效。想直接问：在巴西这波关税调整下，素材里到底该不该主动提税和清关时效，判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "Temu 巴西站清关关税调整后，本地化素材点击率掉了三成是怎么回事？"
+    },
+    {
+     "title": "模型溢出之年，OceanBase抢滩AI数据底座：先发身位还能守多久？",
+     "link": "https://www.tmtpost.com/8223834.html",
+     "pubDate": "Tue, 01 Dec 2026 10:10:44 +0800",
+     "summary": "瓶颈不再是模型聪明与否，而是底下这套数据底座跟不跟得上。",
+     "source": "钛媒体",
+     "zh": "模型溢出之年，OceanBase抢滩AI数据底座：先发身位还能守多久？"
+    },
+    {
+     "title": "R 星确认《GTA6》地图面向长期更新设计，预留扩展空间",
+     "link": "https://www.ithome.com/1/034/826.htm",
+     "pubDate": "Tue, 01 Dec 2026 02:09:49 GMT",
+     "summary": "IT之家 12 月 1 日消息，Rockstar Games 表示，在设计《GTA 6》时就已经考虑到游戏的长期生命周期。 IT之家注意到，Rockstar 设计副总裁斯蒂芬 · 唐金（Stephen Donkin）在接受 Kotaku 采访时透露，开发团队制作《GTA 6》地图时采用了可拓展的架构，后续如果有需要，就能对地图进行扩容。不过他也提到，这套设计并不是围绕一套非常明确的长期规划打造的，更多是为后续更新留出选择空间。 “这张地图是按照长期使用来打造的，设计时考量了诸多因素，”唐金说，“地图里预留了一些区域，未来如果有玩法或者剧情上的需求，我们就可以利用这些地方。” 而《GTA 5》的",
+     "source": "IT之家",
+     "zh": "R 星确认《GTA6》地图面向长期更新设计，预留扩展空间"
+    },
+    {
+     "title": "GPD WIN Mini Ultra 掌机国行预售启动：锐炫 G3 Extreme，到手价 9899 元",
+     "link": "https://www.ithome.com/1/034/825.htm",
+     "pubDate": "Tue, 01 Dec 2026 02:09:20 GMT",
+     "summary": "IT之家 12 月 1 日消息，GPD（中软赢科）现已启动 &nbsp;WIN Mini Ultra 掌机国行预售。其 基于英特尔锐炫 G3 Extreme 处理器 ，配备 32GB 内存、1TB 存储，本体到手价 9,899 元。 GPD 计划 2026 年 12 月中旬启动 WIN Mini Ultra 的量产。本次定金交付窗口持续到 2027 年 1 月 4 日 10:00，尾款支付时间为 1 月 4~7 日， 最晚 1 月 30 日发货 。 挡位 预售价 零售价 本体 9,899 元 12,999 元 本体 + GPD G2 显卡坞（有电源无卡） 11,699 元 15,199 元 天",
+     "source": "IT之家",
+     "zh": "GPD WIN Mini Ultra 掌机国行预售启动：锐炫 G3 Extreme，到手价 9899 元"
+    },
+    {
+     "title": "湘财股份吸并大智慧终止，老股东账面止损",
+     "link": "https://www.huxiu.com/article/4909769.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 10:05:43 +0800",
+     "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清 历时20个月，湘财股份换股吸收合并大智慧的重组交易结束，双方董事会决定撤回申请并获上交所终止审核。按独立财务顾问报告的备考财务数据与撤回前市价看，这笔交易伴随177.21亿元新增商誉、每股收益摊薄和定价倒挂。主动撤回对湘财股份老股东构成账面止损。 这起并购重组的终结源于交易双方主动撤回，并非监管部门否决。 换股吸收合并，简单说，就是湘财发行新股换取大智慧股东的股份，交易完成后大智慧退市。 湘财股份与大智慧各自召开董事会，审议通过撤回换股吸收合并并募集配套资金申请的议案，同时签署了解除协议。 上交所随后依据重大资产重组审核规则，作出了终止审核的决定，",
+     "source": "虎嗅",
+     "zh": "湘财股份吸并大智慧终止，老股东账面止损"
+    },
+    {
+     "title": "微软联合创始人比尔 · 盖茨警告：AI 编程能力已超越人类",
+     "link": "https://www.ithome.com/1/034/823.htm",
+     "pubDate": "Tue, 01 Dec 2026 02:04:25 GMT",
+     "summary": "IT之家 12 月 1 日消息，科技媒体 Windows Latest 于 11 月 29 日发布博文， 报道称微软联合创始人比尔 · 盖茨（Bill Gates）近日警告，人工智能（AI）编程能力已达到“超越任何人类”的水平 ，可能被用于发现银行、医院和电网等关键系统中的软件漏洞，从而引发网络攻击急剧增加。 IT之家附上相关视频如下： 11 月 4 日在《金融时报》人工智能未来峰会上，盖茨表示自 2025 年年底开始，以 Claude Code 为代表的编程 AI 能力，已开始超越任何人类。他认为这项 AI 进展是把双刃剑，一方面极大提速软件开发，也能用于发现网络安全漏洞，但另一方面也带来不",
+     "source": "IT之家",
+     "zh": "微软联合创始人比尔 · 盖茨警告：AI 编程能力已超越人类"
+    },
+    {
      "title": "769亿市值，1200亿儿子：快手被可灵“倒挂”",
      "link": "https://www.huxiu.com/article/4909771.html?f=rss",
      "pubDate": "Tue, 01 Dec 2026 10:02:41 +0800",
@@ -1746,12 +1842,28 @@ window.INDUSTRY_DATA = {
      "zh": "769亿市值，1200亿儿子：快手被可灵“倒挂”"
     },
     {
+     "title": "MOVA 旗下“逛 TA App”宣布停服：因公司业务调整",
+     "link": "https://www.ithome.com/1/034/822.htm",
+     "pubDate": "Tue, 01 Dec 2026 02:02:20 GMT",
+     "summary": "IT之家 12 月 1 日消息，MOVA 旗下“ 逛 TA App ”发布停服公告。 公告显示，因公司业务调整，该 App 将于 2026 年 12 月 30 日 10:00（北京时间）正式停止运营， 届时全部服务将停止提供 。 IT之家查询公开资料获悉，MOVA 是 2024 年创立的高端智能家电品牌，主打扫地机器人、洗地机等智能清洁产品。 2026 年 3 月，界面新闻报道称， 前金立集团全球副总裁俞雷正式加盟 MOVA 并负责手机与 AI 硬件业务。",
+     "source": "IT之家",
+     "zh": "MOVA 旗下“逛 TA App”宣布停服：因公司业务调整"
+    },
+    {
      "title": "红利消退！头部旅行集团核心指标首次下跌",
      "link": "https://www.huxiu.com/article/4909765.html?f=rss",
      "pubDate": "Tue, 01 Dec 2026 10:00:29 +0800",
      "summary": "本文来自微信公众号： 旅经BOT ，作者：旅经，原文标题：《红利消退！头部旅行集团核心指标首次下跌》 11月24日，同程旅行披露三季度财报。 数据显示，其三季度总营收达58亿元，同比稳步增长5.3%；但用户侧却释放出调整信号，平均月付费用户（MPU）同比下滑5%至4530万。 年付费用户（APU）更是录得2.5亿，较去年同期净减270万。这是近14个季度以来，该指标首次出现同比负增长。 据管理层透露，火车票销量的下滑拖累了整体付费用户规模。不过，营收端并未因此失速，涵盖酒店管理与广告在内的「其他业务」单季增长近3亿元，成为拉动业绩的新引擎。 昔日的流量抓手承压，同程旅行的增长逻辑正悄然切换。 ",
      "source": "虎嗅",
      "zh": "红利消退！头部旅行集团核心指标首次下跌"
+    },
+    {
+     "title": "AMD Radeon 940M / 960M 核显现身测试，全新锐龙 AIR 产品线曝光",
+     "link": "https://www.ithome.com/1/034/821.htm",
+     "pubDate": "Tue, 01 Dec 2026 01:59:48 GMT",
+     "summary": "IT之家 12 月 1 日消息，昨夜今晨网络上出现了一批有关 AMD 下代移动端处理器 \"Medusa Point\" 的新消息，IT之家整理如下： Radeon 940M / 960M 核显现身测试 X 平台数据挖掘者 188号 (@momomo_us) 注意到， Radeon 940M / 960M GPU 多次现身各项测试 。从 AMD 的命名习惯和其它信息来看， 这是 \"Medusa Point\" 的核显 。 在一次 11 月 20 日的 FurMark (VK) 测试中，一颗产品代号为 100-000002152 的 AMD 工程样品配备了 Radeon 940M 核显。其 GPU 最",
+     "source": "IT之家",
+     "zh": "AMD Radeon 940M / 960M 核显现身测试，全新锐龙 AIR 产品线曝光"
     },
     {
      "title": "人类对豆包的开发不足1%?几句话就能实现AI自动量化?",
@@ -1778,76 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "从第一到第九：魏建军的道德叙事，与长城的销量困局"
     },
     {
-     "title": "《柳叶刀》：年轻人远离的只是性吗？",
-     "link": "https://www.huxiu.com/article/4909759.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 09:52:19 +0800",
-     "summary": "本文来自微信公众号： 西直门外汉 ，作者：老孙去也 11月24日，《柳叶刀》发表了一组关于英国人私生活的研究。 过去十多年间，英国16—24岁女性中，从未有过性行为的比例从18.9%升至37.7%；同龄男性则从18.2%升至28.4%。 与此同时，英国16—44岁人群过去四周的性生活次数中位数，从1990年的4次降至2010—2012年的3次，再降至2022—2024年的2次。 34年，少了一半。 大洋彼岸的中国，也出现了类似的信号。 今年11月，《三联生活周刊》报道了北京大学和复旦大学学者联合开展的第二次中国私生活质量调查。其中一个发现颇有意思：即便已经拥有伴侣，00后的性活跃度仍低于80后",
-     "source": "虎嗅",
-     "zh": "《柳叶刀》：年轻人远离的只是性吗？"
-    },
-    {
-     "title": "超原定目标：鸿蒙智行享界 G9 汽车 11 月 ToC 交付破 6000 台，成交均价破 50 万元",
-     "link": "https://www.ithome.com/1/034/815.htm",
-     "pubDate": "Tue, 01 Dec 2026 01:51:54 GMT",
-     "summary": "IT之家 12 月 1 日消息，华为智选车产品总监（享界系列）彭磊今日发文，宣布鸿蒙智行享界 G9 在 11 月的 ToC 交付数据达到了 6084 辆 ，超过了月初制定的交付 5000 辆目标， 成交均价超过 50 万元 。 据IT之家此前报道， 鸿蒙智行首款科技豪华硬派 SUV 享界 G9 已于今年 8 月上市发布 。该车首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自适应牙嵌式差速锁等硬核配置，去露营还能升起电动顶帐、打开尾门厨房，售价 42.98 万元起。 11 月初，彭磊表示，随着享界超级工厂生产爬坡上量，享界 G9 在 11 月第一周完成 ToC 交付 1435 辆",
-     "source": "IT之家",
-     "zh": "超原定目标：鸿蒙智行享界 G9 汽车 11 月 ToC 交付破 6000 台，成交均价破 50 万元"
-    },
-    {
-     "title": "消息称明年某款阔直板新机屏幕、自研芯、影像都是“真旗舰”，预计为小米旗下",
-     "link": "https://www.ithome.com/1/034/814.htm",
-     "pubDate": "Tue, 01 Dec 2026 01:50:56 GMT",
-     "summary": "IT之家 12 月 1 日消息，博主 @数码闲聊站 今天（1 日）上午发文爆料，正在“积极打磨中”的明年的某款阔直板手机 定位更高 ，并拥有“ 真旗舰屏 + 真旗舰自研芯 + 真旗舰影像 ”。 该博主的配图是华为 Pura X View 手机，不过结合其以往爆料习惯及此次评论区的讨论，预计新机属于小米旗下。 据IT之家此前报道， 小米阔直板手机此前被曝已开屏 ，目前早期方案是 6.3-6.4 英寸 ±，屏幕比例 16:9，采用 1mm± 极窄四等边设计，支持 BT.2020 色域并配备高规格阔屏。不过产品形态最终命名存疑，需待官方最终确认。作为参考， 小米 18 Fold 外观形态的定义为“中",
-     "source": "IT之家",
-     "zh": "消息称明年某款阔直板新机屏幕、自研芯、影像都是“真旗舰”，预计为小米旗下"
-    },
-    {
-     "title": "AI投资风向变了，六位投资人看到了什么？",
-     "link": "https://www.huxiu.com/article/4909758.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 09:47:46 +0800",
-     "summary": "本文来自微信公众号： 定焦One ，作者：定焦One团队 六位投资人复盘AI投资的矛与盾。 定焦One（dingjiaoone）原创 11月25日，“向新而行”人工智能场景推介及供需对接会暨中关村AI新场景产业创新活动在中关村国家自主创新示范区展示中心举办，活动由北京市科学技术委员会、中关村科技园区管理委员会和中关村科学城管理委员会主办，天使成长营、北京前沿国际人工智能研究院、定焦One承办。在本次活动上，多位资深投资人分享了自己的前沿感知，开启了一场《技术为矛，场景为盾：AI投资的双重逻辑》圆桌论坛。 这场圆桌由水木校友基金管理合伙人王学辉主持，明势资本合伙人焦腾、康煦投资创始人张思坚、沸点",
-     "source": "虎嗅",
-     "zh": "AI投资风向变了，六位投资人看到了什么？"
-    },
-    {
-     "title": "歼 10 双座外贸版战斗机首次亮相中国航展，命名歼-10CSE",
-     "link": "https://www.ithome.com/1/034/813.htm",
-     "pubDate": "Tue, 01 Dec 2026 01:47:42 GMT",
-     "summary": "IT之家 12 月 1 日消息，据央视军事今日报道，歼 10 双座外贸版战斗机首次亮相中国航展。 歼-10CSE 战斗机模型 将亮相本届中国航展。这款战机是歼-10 双座外贸版，相比歼-10C，该机机背高高隆起空间变大，机腹挂点也明显增多。 IT之家查询获悉，歼 10 单座外贸版 —— 歼-10CE 于 2024 年首次亮相中国航展， 是我国自主研制的全天候、单发、单座、多用途战斗机 ，具有强大的体系协同作战、强电磁对抗环境下先进的超视距多目标攻击、多模式对地精确打击等能力，以及优良的中低空机动格斗、超音速飞行、短距起降、大作战半径、长航程及空中受油能力。此外，这型战斗机还装备了先进的综合化航",
-     "source": "IT之家",
-     "zh": "歼 10 双座外贸版战斗机首次亮相中国航展，命名歼-10CSE"
-    },
-    {
      "title": "阿联酋独立站COD，阿语素材转化率比英语低一半，是文案问题还是本地审美没对上？",
      "link": "https://www.baijing.cn/question/639081",
      "pubDate": "Tue, 01 Dec 2026 01:45:28 +0000",
      "summary": "阿联酋独立站做家居收纳，COD 模式，起量阶段，团队 5 人，月投放预算 3 万美元左右，主要走 Meta 和 TikTok。同一个产品页，英语素材的 COD 下单转化率稳定在 2.8%，换成我们找本地译者翻的阿拉伯语素材后掉到 1.3%，视频完播率也低了三成。试过把阿语素材的字幕改小、配乐换成当地流行的，还把模特从欧美面孔换成穿 abaya 的本地演员，转化只回到 1.7%。现在卡在不知道该继续打磨阿语文案，还是干脆放弃阿语素材只投英语。想问的是：阿联酋 COD 独立站上，阿语素材的接受度到底受哪些本地化元素影响最大，判断一套素材值不值得继续投入的标准是什么？",
      "source": "白鲸出海",
      "zh": "阿联酋独立站COD，阿语素材转化率比英语低一半，是文案问题还是本地审美没对上？"
-    },
-    {
-     "title": "苹果升级对 OpenAI 的诉讼，指控前高管唐坦离职前拷贝了数万份机密文件",
-     "link": "https://www.ithome.com/1/034/811.htm",
-     "pubDate": "Tue, 01 Dec 2026 01:43:21 GMT",
-     "summary": "IT之家 12 月 1 日消息，苹果正在升级和 OpenAI 的法律纠纷，于当地时间周一提交了修改诉状草案。 苹果在文件中指控，OpenAI 硬件负责人唐坦（Tang Tan）在 2024 年离职前不久，借助迁移助理工具， 把数万份机密文件以及他在苹果的全部工作邮箱内容复制到了一台个人 MacBook Air 上 。 苹果称，法院下令开展的证据开示，帮助取证专家查到唐坦离职之后还访问过数百份机密文件。 唐坦曾在苹果任职 24 年，担任 iPhone 与 Apple Watch 产品设计副总裁。苹果在这份新诉状里写道，唐坦于 2024 年 1 月，也就是正式离岗不到两周前，把工作 Mac 的内容",
-     "source": "IT之家",
-     "zh": "苹果升级对 OpenAI 的诉讼，指控前高管唐坦离职前拷贝了数万份机密文件"
-    },
-    {
-     "title": "爱奇艺一年跌超70%：“中国奈飞”故事为何难以为继",
-     "link": "https://www.tmtpost.com/8222608.html",
-     "pubDate": "Tue, 01 Dec 2026 09:41:56 +0800",
-     "summary": "爱奇艺股价暴跌陷困境，长视频旧商业模式遇危机",
-     "source": "钛媒体",
-     "zh": "爱奇艺一年跌超70%：“中国奈飞”故事为何难以为继"
-    },
-    {
-     "title": "消息称《传送门 2》游戏完整源代码泄露，含《半衰期 2：第三章》相关线索",
-     "link": "https://www.ithome.com/1/034/809.htm",
-     "pubDate": "Tue, 01 Dec 2026 01:40:08 GMT",
-     "summary": "IT之家 12 月 1 日消息，科技媒体 TechPowerUp 今天（12 月 1 日）发布博文， 报道称《传送门 2》（Portal 2）游戏完整源代码近日在网络泄露，已由数据挖掘者 Gabe Follower 发现，部分代码副本已被上传至 GitHub。 IT之家曾于今年 8 月报道， 一份容量约 12TB 的 Steam2 存档泄露 ，文件时间跨度从 2003 年至 2013 年，包含《传送门 2》、《求生之路》及《CSGO》的早期版本，此外还有《半衰期 2：第三章》相关线索资料。 而本次泄露的是《传送门 2》完整源代码，目前没有证据表明它们来自同一批泄露文件。泄露文件中出现了名为“e",
-     "source": "IT之家",
-     "zh": "消息称《传送门 2》游戏完整源代码泄露，含《半衰期 2：第三章》相关线索"
     },
     {
      "title": "加拿大站尾程派送变慢后，备货和退货该怎么调？",
@@ -1882,12 +1930,12 @@ window.INDUSTRY_DATA = {
      "zh": "Flipkart 主图用本地模特后转化反而降了，素材本地化到底该按什么标准做？"
     },
     {
-     "title": "Edge AI Daily 早报（12月1日）",
-     "link": "https://www.tmtpost.com/8223682.html",
-     "pubDate": "Tue, 01 Dec 2026 08:35:20 +0800",
-     "summary": "OpenAI回应Anthropic提出的前沿AI发展节奏与立法方案，主张以能力阈值、可监测性和共享安全标准推进，跨实验室验证、公共授权与违规执行仍待解。Anthropic将下一代模型预训练从11月推迟至少六周至1月，调动超过100名技术员工投入对齐、安全、监控与防护，安全评估成为研发权限与迭代资格门槛。",
-     "source": "钛媒体",
-     "zh": "Edge AI Daily 早报（12月1日）"
+     "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+     "link": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+     "pubDate": "Tue, 01 Dec 2026 00:50:51 +0000",
+     "summary": "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 9 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)"
     },
     {
      "title": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm",
@@ -1906,12 +1954,20 @@ window.INDUSTRY_DATA = {
      "zh": "Internal message: OpenAI&apos;s Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could \"melt the internet\" (The Information)"
     },
     {
-     "title": "The Cryptography Incident Review Group (CIRG) says Anthropic&apos;s attack on NIST PQC standards needs far more computation than known ones, but urges alternatives (Cryptography Incident Review Group)",
+     "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+     "link": "https://retrocomputing.stackexchange.com/questions/15611",
+     "pubDate": "Tue, 01 Dec 2026 00:27:51 +0000",
+     "summary": "Article URL: https://retrocomputing.stackexchange.com/questions/15611 Comments URL: https://news.ycombinator.com/item?id=50708988 Points: 14 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Why is the keyboard and telephone numbers in a different order? (2020)"
+    },
+    {
+     "title": "The Cryptography Incident Review Group (CIRG) says Anthropic&apos;s attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives (Cryptography Incident Review Group)",
      "link": "https://www.techmeme.com/261130/p51#a261130p51",
      "pubDate": "Mon, 30 Nov 2026 19:15:03 -0500",
-     "summary": "Cryptography Incident Review Group : The Cryptography Incident Review Group (CIRG) says Anthropic's attack on NIST PQC standards needs far more computation than known ones, but urges alternatives &nbsp; &mdash;&nbsp; By the Cryptography Incident Review Group (cirg.org)&nbsp; &mdash;&nbsp; On Novembe",
+     "summary": "Cryptography Incident Review Group : The Cryptography Incident Review Group (CIRG) says Anthropic's attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives &nbsp; &mdash;&nbsp; By the Cryptography Incident Review Group (cirg.org)&nbsp; &mdash;&nbsp; On Novembe",
      "source": "Techmeme",
-     "zh": "The Cryptography Incident Review Group (CIRG) says Anthropic&apos;s attack on NIST PQC standards needs far more computation than known ones, but urges alternatives (Cryptography Incident Review Group)"
+     "zh": "The Cryptography Incident Review Group (CIRG) says Anthropic&apos;s attack on NIST PQC standards needs far more computation than prior ones, but urges alternatives (Cryptography Incident Review Group)"
     },
     {
      "title": "Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials",
@@ -1920,62 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Grab the carry-ons, toiletry bags, and packing cubes WIRED writers and editors bring on their own trips.",
      "source": "WIRED",
      "zh": "Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials"
-    },
-    {
-     "title": "Anthropic&apos;s breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes (Peter Hall/Scientific American)",
-     "link": "https://www.techmeme.com/261130/p50#a261130p50",
-     "pubDate": "Mon, 30 Nov 2026 18:40:00 -0500",
-     "summary": "Peter Hall / Scientific American : Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes &nbsp; &mdash;&nbsp; After days of speculation about AI breaking encryption, Anthropic has revealed a br",
-     "source": "Techmeme",
-     "zh": "Anthropic&apos;s breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes (Peter Hall/Scientific American)"
-    },
-    {
-     "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-     "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-     "pubDate": "Mon, 30 Nov 2026 23:29:26 +0000",
-     "summary": "\"We made our accounting folks extremely ecstatic.\"",
-     "source": "Ars Technica",
-     "zh": "VMware migration reduces Romanoff Renovations IT costs by 40 percent"
-    },
-    {
-     "title": "Allstate’s tech outage enters second week as some systems come back online",
-     "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-     "pubDate": "Mon, 30 Nov 2026 23:27:25 +0000",
-     "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-     "source": "TechCrunch",
-     "zh": "Allstate’s tech outage enters second week as some systems come back online"
-    },
-    {
-     "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)",
-     "link": "https://www.techmeme.com/261130/p49#a261130p49",
-     "pubDate": "Mon, 30 Nov 2026 18:24:48 -0500",
-     "summary": "@anthropicai : Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences &nbsp; &mdash;&nbsp; Today, we released a set of theoretical papers on lattice cryptography&mdash;a method of protecting dat",
-     "source": "Techmeme",
-     "zh": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences (@anthropicai)"
-    },
-    {
-     "title": "【钛晨报】中国发布伦理指引规范智能机器人研发；中国对部分腿式机器人相关物项实施出口管制；大摩最新发声：新一轮上涨行情开启，应提高周期股以及高风险股票配置比例",
-     "link": "https://www.tmtpost.com/8223572.html",
-     "pubDate": "Tue, 01 Dec 2026 07:20:00 +0800",
-     "summary": "生物制造产业发展“十五五”规划发布；品胜旗舰店已下架全部充电宝；奈雪的茶回应网传创始人资不抵税：为不实信息；腾讯混元研究员谭旭加入智元机器人？智元：目前没有更多信息透露；DeepSeek招聘AI Agent方向实习生及全职员工；特朗普透露英伟达将推出两款全新芯片；Anthropic首席执行官：已将下一代模型的预训练推迟了至少六周；“2026中国企业500强”发布，千亿级企业扩容；12月5日起国内航线燃油附加费调整",
-     "source": "钛媒体",
-     "zh": "【钛晨报】中国发布伦理指引规范智能机器人研发；中国对部分腿式机器人相关物项实施出口管制；大摩最新发声：新一轮上涨行情开启，应提高周期股以及高风险股票配置比例"
-    },
-    {
-     "title": "Nine European gadgets worth gifting this holiday season",
-     "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
-     "pubDate": "Mon, 30 Nov 2026 22:40:40 +0000",
-     "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
-     "source": "TechCrunch",
-     "zh": "Nine European gadgets worth gifting this holiday season"
-    },
-    {
-     "title": "Last Call for Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
-     "link": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
-     "pubDate": "Mon, 30 Nov 2026 22:36:23 +0000",
-     "summary": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
-     "source": "WIRED",
-     "zh": "Last Call for Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More"
     }
    ]
   },
@@ -2234,44 +2234,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "天津博物馆：民间宝藏撑起百年博物馆",
-     "link": "http://www.eeo.com.cn/2026/1201/1108561.shtml",
-     "pubDate": "Tue, 01 Dec 2026 10:01:12 +0800",
-     "summary": "天津博物馆的馆藏，很多来自明清以来天津本地收藏家的捐赠。",
-     "source": "经济观察网",
-     "zh": "天津博物馆：民间宝藏撑起百年博物馆"
+     "title": "“惯用话术”再现！野村预判：除非股市崩盘，日本12月将再次加息",
+     "link": "https://wallstreetcn.com/articles/3787045",
+     "pubDate": "Tue, 01 Dec 2026 10:14:19 +0800",
+     "summary": "日本央行行长植田和男再度祭出“惯用话术”，向市场发出加息信号。野村证券依据其讲话内容，预判日本央行将在12月货币政策会议上再次加息，前提是金融市场不出现剧烈波动。这一逻辑与植田去年同期的操作如出一辙，令市场对年内第三次加息的预期迅速升温。 华尔街见闻文章 写道，11月30日，植田和男在名古屋发表演讲，表示日本央行将“充分分析经济活动、物价及金融状况的动态，并在包括下次会议在内的每次货币政策会议上作出适当的政策决定”。 据追风交易台消息，野村在11月30日发布的研报中认为，这一表述虽不及植田去年12月“讨论加息利弊并作出适当决定”那般直接，但已清楚传递出日本央行正将12月加息列入议程的意图。演讲",
+     "source": "华尔街见闻",
+     "zh": "“惯用话术”再现！野村预判：除非股市崩盘，日本12月将再次加息"
     },
     {
-     "title": "主体性成长指南｜03　区分事实还是自己的解读",
-     "link": "http://www.eeo.com.cn/2026/1201/1108559.shtml",
-     "pubDate": "Tue, 01 Dec 2026 10:00:26 +0800",
-     "summary": "已经发生的客观事实无法更改，这部分只能接受；但解读事实的字幕，决定权在你手上。你可以继续播放那句老旧台词：“我果然不行”；但某个情绪翻涌的夜晚，你也可以按下暂停，亲手敲下一行新文字：“我汇报卡壳了两次。但最后，我完整讲完了。”",
-     "source": "经济观察网",
-     "zh": "主体性成长指南｜03　区分事实还是自己的解读"
+     "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+     "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+     "pubDate": "Tue, 01 Dec 2026 02:05:39 GMT",
+     "summary": "AI start-up’s announcement sparks security concerns from global cryptographers",
+     "source": "Financial Times",
+     "zh": "Anthropic discovers theoretical way to solve complex maths used in encryption"
     },
     {
-     "title": "国际海事组织海上环境保护委员会会议开幕",
-     "link": "http://www.eeo.com.cn/2026/1201/1108554.shtml",
-     "pubDate": "Tue, 01 Dec 2026 09:58:32 +0800",
-     "summary": "会议将围绕与全球航运业相关的温室气体排放、压载水管理、船舶造成的污染、船舶能效、海洋塑料垃圾、水下辐射噪声、海事数字化等议题展开磋商。",
-     "source": "经济观察网",
-     "zh": "国际海事组织海上环境保护委员会会议开幕"
+     "title": "人形机器人板块短线走低 汇洲智能触及跌停",
+     "link": "http://finance.eastmoney.com/news/11215,202612013943868365.html",
+     "pubDate": "Tue, 01 Dec 2026 09:55:48 +0800",
+     "summary": "人形 机器人 板块短线走低， 汇洲智能 触及跌停， 朗信电气 、 艾芬达 、 宁波方正 、 安培龙 跌超10%，宇树科技、 大业股份 、 福莱新材 、 华是科技 、 鼎智科技 等跟跌。",
+     "source": "东方财富股票",
+     "zh": "人形机器人板块短线走低 汇洲智能触及跌停"
     },
     {
-     "title": "新版《对外投资管理办法》今天起施行",
-     "link": "http://www.eeo.com.cn/2026/1201/1108542.shtml",
-     "pubDate": "Tue, 01 Dec 2026 09:51:28 +0800",
-     "summary": "新办法规定投资者包括境内企业、其他组织和居民个人，将进一步促进对外投资高质量发展，保护投资者及其对外投资合法权益，维护国家主权、安全、发展利益。",
-     "source": "经济观察网",
-     "zh": "新版《对外投资管理办法》今天起施行"
+     "title": "三只人气龙头，集体跌停",
+     "link": "http://finance.eastmoney.com/news/1354,202612013943868189.html",
+     "pubDate": "Tue, 01 Dec 2026 09:55:39 +0800",
+     "summary": "12月1日，A股三只人气龙头 九阳股份 、 克来机电 、 真视通 开盘跌停。 九阳股份 9月28日以来，区间累计上涨近400%。 克来机电 11月20日以来，区间累计上涨近90%。 真视通 11月17日以来，区间累计上涨超过100%。 （文章来源：大河财立方）",
+     "source": "东方财富股票",
+     "zh": "三只人气龙头，集体跌停"
     },
     {
-     "title": "《交通运输部关于修改〈民用航空产品和零部件合格审定规定〉的决定》政策解读",
-     "link": "http://www.eeo.com.cn/2026/1201/1108537.shtml",
-     "pubDate": "Tue, 01 Dec 2026 09:46:53 +0800",
-     "summary": "随着国内民用航空的发展和适航管理工作的深入，为了进一步加强适航证持续监督管理，有必要明确生产许可证申请人的主体资格和基本生产条件，调整适航证有效期和延续要求，完善拒不配合适航检查等情形的法律责任。",
-     "source": "经济观察网",
-     "zh": "《交通运输部关于修改〈民用航空产品和零部件合格审定规定〉的决定》政策解读"
+     "title": "港股航空股盘中回暖，中国南方航空股份(01055.HK)涨超2%",
+     "link": "http://hk.eastmoney.com/news/1535,202612013943867413.html",
+     "pubDate": "Tue, 01 Dec 2026 09:54:47 +0800",
+     "summary": "港股航空股盘中回暖， 中国南方航空股份 (01055.HK)涨超2%， 中国飞机租赁 (01848.HK)、 国泰航空 (00293.HK)均涨近2%， 中国东方航空股份 (00670.HK)涨超1.5%， 中国国航 (00753.HK)等跟涨。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "港股航空股盘中回暖，中国南方航空股份(01055.HK)涨超2%"
+    },
+    {
+     "title": "港股锂电池股集体上涨，星源材质(0067.HK)涨超6%",
+     "link": "http://hk.eastmoney.com/news/1535,202612013943867171.html",
+     "pubDate": "Tue, 01 Dec 2026 09:54:46 +0800",
+     "summary": "港股 锂 电池 股集体上涨， 星源材质 (0067.HK)涨超6%， 龙蟠科技 (02465.HK)、 宁德时代 (03750.HK)涨近3%， 赣锋锂业 (01772.HK)涨2.2%， 中创新航 (03931.HK)、 天齐锂业 (09696.HK)等跟涨。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "港股锂电池股集体上涨，星源材质(0067.HK)涨超6%"
+    },
+    {
+     "title": "恒生科技指数盘中跌逾2%，科网股普跌，美团跌逾4%",
+     "link": "http://hk.eastmoney.com/news/1797,202612013943864654.html",
+     "pubDate": "Tue, 01 Dec 2026 09:53:37 +0800",
+     "summary": "恒生科技指数盘中跌逾2%，科网股普跌， 美团-W 跌逾4%，小米、 京东 、 携程 、 哔哩哔哩 跌逾3%。 （文章来源：哈富快讯）",
+     "source": "东方财富股票",
+     "zh": "恒生科技指数盘中跌逾2%，科网股普跌，美团跌逾4%"
+    },
+    {
+     "title": "印尼能源部：将12月上半月热值为4100千卡/公斤的煤炭基准价定为每吨75.52美元",
+     "link": "http://finance.eastmoney.com/news/1351,202612013943866185.html",
+     "pubDate": "Tue, 01 Dec 2026 09:52:47 +0800",
+     "summary": "印尼能源部：将12月上半月热值为4100千卡/公斤的 煤炭 基准价定为每吨75.52美元。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "印尼能源部：将12月上半月热值为4100千卡/公斤的煤炭基准价定为每吨75.52美元"
     },
     {
      "title": "中国11月RatingDog制造业PMI为51.6，连续12个月站上荣枯线，企业信心创七个月新高",
@@ -2290,36 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "A股三大指数集体低开，创业板跌1%，网络安全爆发，物理AI集体调整，恒科指跌近2%，康方生物暴涨30%"
     },
     {
-     "title": "个税专项附加扣除信息确认今天开始！操作教程来了",
-     "link": "http://finance.eastmoney.com/news/1345,202612013943855183.html",
-     "pubDate": "Tue, 01 Dec 2026 09:41:23 +0800",
-     "summary": "2027年度个人所得税专项附加扣除信息确认从今天开始到本月31日结束。个税专项附加扣除包含哪些项目？如何进行确认操作？ 总台央视记者 王雷：我们每个月的工资收入超过5000元的部分是需要缴纳个人所得税的，但是有多种情况是可以享受个税减免的。 这次就是让我们提前确认一下，明年都能享受到哪些可以用来减免个税的项目。把这些信息确认好了，就能省下不少个人所得税！ 个税专项附加扣除都有哪些项目呢？这里面包括 子女 教育 、继续 教育 、大病医疗、住房贷款利息、住房租金、赡养老人、3岁以下婴幼儿照护 ，总共七项。 像3岁以下婴幼儿照护和子女 教育 ，每个孩子每月能扣2000元。赡养老人每个月能扣3000元",
-     "source": "东方财富资讯",
-     "zh": "个税专项附加扣除信息确认今天开始！操作教程来了"
-    },
-    {
-     "title": "美联储重大宣布！华尔街迎来重磅“利好”！",
-     "link": "http://finance.eastmoney.com/news/1344,202612013943852143.html",
-     "pubDate": "Tue, 01 Dec 2026 09:39:37 +0800",
-     "summary": "华尔街迎来重磅“利好”！ 北京时间12月1日消息，美联储负责监管的副主席米歇尔·鲍曼表示，美联储正准备为大型华尔街 银行 敲定拖延已久的资本规则。这标志着美国在重新调整 银行 业监管方面迈出了重要一步。 根据美联储官网最新发布的内容，在为众议院金融服务委员会听证会准备的讲话中，鲍曼表示，美联储预计将很快完成巴塞尔III终局方案提案和全球系统重要性 银行 附加资本框架的修订。 即将出台的规则对大型金融机构而言是一个关键催化剂。这些机构此前曾大力游说，反对2023年早些时候提出的一版方案，因为该方案会大幅提高资本缓冲要求。监管机构在3月公布的一揽子修订方案，预计将使部分银行的资本要求适度下降，从而",
-     "source": "东方财富资讯",
-     "zh": "美联储重大宣布！华尔街迎来重磅“利好”！"
-    },
-    {
      "title": "Australia approves Saipem-Subsea 7 merger; EU clearance still to be determined",
      "link": "https://seekingalpha.com/news/4677583-australia-approves-saipem-subsea-7-merger-eu-clearance-still-to-be-determined?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 30 Nov 2026 20:36:35 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Australia approves Saipem-Subsea 7 merger; EU clearance still to be determined"
-    },
-    {
-     "title": "12月1日集合竞价：证通电子5连板 常山北明4连板",
-     "link": "http://stock.eastmoney.com/news/11752,202612013943842530.html",
-     "pubDate": "Tue, 01 Dec 2026 09:26:07 +0800",
-     "summary": "12月1日，三大指数集体低开，上证指数低开0.82%，深证成指低开1.07%，创业板指低开1.87%。板块方面， 医美耗材 领涨， 锦波生物 涨3.97%，其他 生物制品 、 生物制品 等开盘涨幅居前。 个股方面，12股竞价涨停，其中 证通电子 5连板、 常山北明 4连板、 拓维信息 4连板、 安邦护卫 4连板、 通化金马 3连板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容",
-     "source": "东方财富资讯",
-     "zh": "12月1日集合竞价：证通电子5连板 常山北明4连板"
     },
     {
      "title": "5天涨30%！Anthropic股价急涨背后：ARR超预期还是加密技术突破？",
@@ -2346,44 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI hacking is pushing up costs for companies, warns Bain Capital boss"
     },
     {
-     "title": "超强厄尔尼诺影响加强！多部门部署应对 农产品新一轮上行周期将启？(附股)",
-     "link": "http://finance.eastmoney.com/news/11822,202612013943819386.html",
-     "pubDate": "Tue, 01 Dec 2026 09:18:32 +0800",
-     "summary": "有监测记录以来最强厄尔尼诺事件已形成 ，近期农业农村部、应急管理部等多部门部署针对性措施。机构认为，本轮厄尔尼诺有望开启 农产品 新一轮上行周期。 “史上最强”厄尔尼诺来袭 世界气象组织近日发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年。 据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。 国家气候中心副主任高荣介绍，预计2026年末至2027年初这个冬季，全国气温总体偏高，但寒潮频次略偏多，气温冷暖起伏大，北方强降温降雪、南方阶段性低温雨雪冰冻风险突出。 农业农村部已印发《应对超强厄尔尼诺强",
-     "source": "东方财富资讯",
-     "zh": "超强厄尔尼诺影响加强！多部门部署应对 农产品新一轮上行周期将启？(附股)"
-    },
-    {
-     "title": "AI大涨恐逼出更多加息？华尔街提醒：小心“美联储看涨期权”！",
-     "link": "http://finance.eastmoney.com/news/1344,202612013943805061.html",
-     "pubDate": "Tue, 01 Dec 2026 09:16:09 +0800",
-     "summary": "随着上周五美国科技股的涨势延续至本周一，交易员也正再度大举押注美联储将进一步加息。 在此之前，感恩节前一场惨烈的科技股重挫，曾一度导致美股三大指数集体陷入至少10%的回调区间；那场抛售曾短暂将华尔街的视线引向经济衰退风险——暂时掩盖了顽固通胀以及美联储为遏制物价所需采取的加息行动。避险情绪随即也推动美债迎来一波反弹，压低了收益率。 然而， 随着 Anthropic 等AI概念股与 半导体 板块在周一重振旗鼓、领涨大盘，市场的恐慌情绪已显著缓解。人们的焦点也再次转回宏观基本面：面对目前同比增速接近4%的通胀，美联储究竟如何才能将其重新压回2%的政策目标内？ 宏利投资管理美国利率与抵押贷款交易主管",
-     "source": "东方财富资讯",
-     "zh": "AI大涨恐逼出更多加息？华尔街提醒：小心“美联储看涨期权”！"
-    },
-    {
      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
      "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
      "pubDate": "Tue, 01 Dec 2026 01:12:25 GMT",
      "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
      "source": "CNBC",
      "zh": "China tightens grip on outbound investment as firms grow more cautious of going abroad"
-    },
-    {
-     "title": "“话多”和“话少”的孩子，长大后差距明显，父母别不重视",
-     "link": "http://www.eeo.com.cn/2026/1201/1100396.shtml",
-     "pubDate": "Tue, 01 Dec 2026 09:02:01 +0800",
-     "summary": "父母要做孩子的‘安全基地’——不嘲讽、不催促、不贴标签，把话语权还给孩子，让孩子能主动、自由的表达自己的想法，哪怕说的不对、不好，那是专属孩子的学习过程。",
-     "source": "经济观察网",
-     "zh": "“话多”和“话少”的孩子，长大后差距明显，父母别不重视"
-    },
-    {
-     "title": "华尔街大佬：美股将“牛”到年底 美联储12月料鸽派加息",
-     "link": "http://finance.eastmoney.com/news/1344,202612013943694690.html",
-     "pubDate": "Tue, 01 Dec 2026 08:58:18 +0800",
-     "summary": "美东时间周一，华尔街大佬、对冲基金潘兴广场创始人比尔阿克曼发表乐观观点，看好美股年底迎来一轮上涨行情。 阿克曼在X平台发帖表示，美股对冲基金当前仓位已经降低，待美联储12月议息会议尘埃落定后，或将重新买入股票。 “一旦沃什释放明确信号，基金将转为买方。我认为我们正处在一轮年末牛市行情的窗口期。” 当前美股市场波动加剧，标普500指数本季度累计回撤4.6%。阿克曼预计，美联储将于12月9日加息25个基点，但美联储主席凯文沃什的表态不会偏向鹰派；因为近期油价下跌和金融条件收紧，正在缓解通胀压力，“这很可能是年底前最后一则真正的金融新闻”。 他分析，技术面上，近期对冲基金一直在抛售股票、大幅降杠杆，",
-     "source": "东方财富资讯",
-     "zh": "华尔街大佬：美股将“牛”到年底 美联储12月料鸽派加息"
     },
     {
      "title": "内塔尼亚胡对伊动武算盘落空：特朗普急踩刹车，以总理“接班人”亦拒其打击游说",
@@ -2408,14 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场， 部分多年期租赁合同的报价在数周内骤降30%至40% 。 据科技媒体The Information 11月30日报道， 美国出口新规于11月19日正式生效，要求所有境外数据中心在向特定客户提供超过一定规模算力服务前，须事先获得美国政府批准。 新规的覆盖门槛为：持有超过700块H200芯片或超过300块英伟达Blackwell芯片的数据中心均受约束。规则还具有追溯效力，已签约但尚未启用的合同同样受到约束，令相关各方在短期内陷",
      "source": "华尔街见闻",
      "zh": "出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%"
-    },
-    {
-     "title": "AI能力逼近密码学红线，OpenAI与Anthropic划出安全边界",
-     "link": "https://wallstreetcn.com/articles/3787037",
-     "pubDate": "Tue, 01 Dec 2026 08:36:22 +0800",
-     "summary": "人工智能在数学领域的持续突破，正将其与密码学安全的潜在冲突推至台前。 据The Information报道，11月下旬，OpenAI首席研究官Mark Chen向公司研究人员发出一封内部邮件， 要求他们立即停止使用公司AI——包括仅供内部使用、尚未对外发布的模型——来研究可能攻破加密体系的数学和算法问题 。 Mark Chen在邮件中写道，公司需要“谨慎行事”，因为一旦在加密领域取得突破，其影响将远超此前让众多网站手忙脚乱的安全漏洞，严重程度足以“熔断整个互联网”。他列出了需要避开的具体研究方向：整数分解、离散对数、格问题，以及布尔可满足性（SAT）。 这些领域构成现代加密算法的数学基础，也是",
-     "source": "华尔街见闻",
-     "zh": "AI能力逼近密码学红线，OpenAI与Anthropic划出安全边界"
     },
     {
      "title": "Tharisa outlines first ore in mill in Q4 2027 backed by $300M Karo bond funding",
@@ -2450,14 +2410,6 @@ window.INDUSTRY_DATA = {
      "zh": "ONE Gas guides FY 2027 earnings above consensus, lifts long-term EPS growth target"
     },
     {
-     "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
-     "link": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1",
-     "pubDate": "Mon, 30 Nov 2026 23:19:00 GMT",
-     "summary": "Trump Media & Technology Group sells cryptocurrency assets and takes on new obligations to repay sum",
-     "source": "Financial Times",
-     "zh": "Trump media group dumps bitcoin to fund $1bn debt pay-off"
-    },
-    {
      "title": "Democrats slam House intelligence panel leadership&apos;s exclusion from Huang interview",
      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
      "pubDate": "Mon, 30 Nov 2026 22:34:10 GMT",
@@ -2472,6 +2424,54 @@ window.INDUSTRY_DATA = {
      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
      "source": "MarketWatch",
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
+    },
+    {
+     "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+     "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:29:00 GMT",
+     "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+     "source": "MarketWatch",
+     "zh": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq."
+    },
+    {
+     "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+     "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:08:00 GMT",
+     "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+     "source": "MarketWatch",
+     "zh": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda"
+    },
+    {
+     "title": "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses",
+     "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+     "pubDate": "Mon, 30 Nov 2026 22:02:52 GMT",
+     "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+     "source": "CNBC",
+     "zh": "U.S. warns new Chinese rules pose &apos;heightened risks&apos; for businesses"
+    },
+    {
+     "title": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties",
+     "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+     "pubDate": "Mon, 30 Nov 2026 22:00:35 GMT",
+     "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+     "source": "CNBC",
+     "zh": "Law firm that beat Trump&apos;s &apos;liberation day&apos; tariffs weighs suit against new proposed duties"
+    },
+    {
+     "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+     "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 22:00:00 GMT",
+     "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+     "source": "MarketWatch",
+     "zh": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?"
+    },
+    {
+     "title": "These were the worst-performing stocks during a November marked by market mood swings",
+     "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+     "pubDate": "Mon, 30 Nov 2026 21:56:00 GMT",
+     "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
+     "source": "MarketWatch",
+     "zh": "These were the worst-performing stocks during a November marked by market mood swings"
     }
    ]
   },

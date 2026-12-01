@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/2 05:12:13",
+ "generated_at": "2026/12/2 05:32:14",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+     "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+     "pubDate": "Tue, 01 Dec 2026 21:21:29 +0000",
+     "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+     "source": "TechCrunch AI",
+     "zh": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder"
+    },
     {
      "title": "There’s a lot of open-source robotics data all of a sudden",
      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
@@ -47,14 +55,6 @@
      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
      "source": "TechCrunch AI",
      "zh": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
-    },
-    {
-     "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-     "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-     "pubDate": "Tue, 01 Dec 2026 17:15:52 +0000",
-     "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-     "source": "TechCrunch AI",
-     "zh": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court"
     },
     {
      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -1521,6 +1521,14 @@
    "total": 5,
    "items": [
     {
+     "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+     "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+     "pubDate": "Tue, 01 Dec 2026 21:09:18 GMT",
+     "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+     "source": "Dark Reading",
+     "zh": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool"
+    },
+    {
      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
      "pubDate": "Tue, 01 Dec 2026 15:35:25 -0500",
@@ -1703,14 +1711,6 @@
      "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
      "source": "Dark Reading",
      "zh": "'React2Keys' Campaign Plunders Org Credentials via React2Shell"
-    },
-    {
-     "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
-     "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
-     "pubDate": "Mon, 30 Nov 2026 19:15:23 GMT",
-     "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
-     "source": "Dark Reading",
-     "zh": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights"
     }
    ]
   },
@@ -1720,6 +1720,38 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Okta reports Q3 revenue up 12% YoY to $834M, above $816M est., and net income up 181% to $121M, but issues underwhelming guidance; OKTA falls 9%+ after hours (Samantha Subin/CNBC)",
+     "link": "https://www.techmeme.com/261201/p48#a261201p48",
+     "pubDate": "Tue, 01 Dec 2026 16:25:01 -0500",
+     "summary": "Samantha Subin / CNBC : Okta reports Q3 revenue up 12% YoY to $834M, above $816M est., and net income up 181% to $121M, but issues underwhelming guidance; OKTA falls 9%+ after hours &nbsp; &mdash;&nbsp; - Okta's third-quarter fiscal 2027 topped analyst estimates, but the company issued underwhelming",
+     "source": "Techmeme",
+     "zh": "Okta reports Q3 revenue up 12% YoY to $834M, above $816M est., and net income up 181% to $121M, but issues underwhelming guidance; OKTA falls 9%+ after hours (Samantha Subin/CNBC)"
+    },
+    {
+     "title": "Germany's Isar Aerospace unveils plan for Europe's first super heavy rocket",
+     "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+     "pubDate": "Tue, 01 Dec 2026 21:21:33 +0000",
+     "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+     "source": "Ars Technica",
+     "zh": "Germany's Isar Aerospace unveils plan for Europe's first super heavy rocket"
+    },
+    {
+     "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+     "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+     "pubDate": "Tue, 01 Dec 2026 21:10:04 +0000",
+     "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+     "source": "Ars Technica",
+     "zh": "Xerox printers’ QR codes send UK users to Chinese porn"
+    },
+    {
+     "title": "AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents&apos; actions that break them, in preview (Mark Sullivan/Fast Company)",
+     "link": "https://www.techmeme.com/261201/p47#a261201p47",
+     "pubDate": "Tue, 01 Dec 2026 16:10:00 -0500",
+     "summary": "Mark Sullivan / Fast Company : AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview &nbsp; &mdash;&nbsp; With AWS Greenlight, Amazon is betting that mathematical proofs can give businesses the co",
+     "source": "Techmeme",
+     "zh": "AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents&apos; actions that break them, in preview (Mark Sullivan/Fast Company)"
+    },
     {
      "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
      "link": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
@@ -1756,7 +1788,7 @@
      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
      "link": "https://spectrum.ieee.org/sram-memory-z2ram",
      "pubDate": "Tue, 01 Dec 2026 20:30:45 +0000",
-     "summary": "Article URL: https://spectrum.ieee.org/sram-memory-z2ram Comments URL: https://news.ycombinator.com/item?id=50720630 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://spectrum.ieee.org/sram-memory-z2ram Comments URL: https://news.ycombinator.com/item?id=50720630 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density"
     },
@@ -1809,14 +1841,6 @@
      "zh": "数据资产正在过期"
     },
     {
-     "title": "How Anthropic&apos;s chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn&apos;t show up at MIT to explain, and published two weeks later (Chris Stokel-Walker/Fast Company)",
-     "link": "https://www.techmeme.com/261201/p42#a261201p42",
-     "pubDate": "Tue, 01 Dec 2026 14:20:02 -0500",
-     "summary": "Chris Stokel-Walker / Fast Company : How Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later &nbsp; &mdash;&nbsp; The AI findings that gave the world's cryptographers conniptions and stoked a multida",
-     "source": "Techmeme",
-     "zh": "How Anthropic&apos;s chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn&apos;t show up at MIT to explain, and published two weeks later (Chris Stokel-Walker/Fast Company)"
-    },
-    {
      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
      "pubDate": "Tue, 01 Dec 2026 19:17:08 +0000",
@@ -1825,18 +1849,10 @@
      "zh": "Forget the hyperbole. Here's what Anthropic's encryption paper really means."
     },
     {
-     "title": "Trump praises Jensen Huang&apos;s testimony, says \"he&apos;ll be questioned for a few days\" and \"assuming everything&apos;s OK\" he should be allowed to \"get back to business\" (Bloomberg)",
-     "link": "https://www.techmeme.com/261201/p41#a261201p41",
-     "pubDate": "Tue, 01 Dec 2026 14:15:07 -0500",
-     "summary": "Bloomberg : Trump praises Jensen Huang's testimony, says &ldquo;he'll be questioned for a few days&rdquo; and &ldquo;assuming everything's OK&rdquo; he should be allowed to &ldquo;get back to business&rdquo; &nbsp; &mdash;&nbsp; President Donald Trump praised Jensen Huang's closed-door testimony to ",
-     "source": "Techmeme",
-     "zh": "Trump praises Jensen Huang&apos;s testimony, says \"he&apos;ll be questioned for a few days\" and \"assuming everything&apos;s OK\" he should be allowed to \"get back to business\" (Bloomberg)"
-    },
-    {
      "title": "ATProto's private data protocol is now in beta",
      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
      "pubDate": "Tue, 01 Dec 2026 19:07:37 +0000",
-     "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 88 # Comments: 33",
+     "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 103 # Comments: 36",
      "source": "Hacker News",
      "zh": "ATProto's private data protocol is now in beta"
     },
@@ -1865,14 +1881,6 @@
      "zh": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang"
     },
     {
-     "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-     "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
-     "pubDate": "Tue, 01 Dec 2026 18:30:04 +0000",
-     "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
-     "source": "Ars Technica",
-     "zh": "Best Buy confirms Blu-ray discs are returning to most of its stores"
-    },
-    {
      "title": "于东来，终究成了车企老板们的“白月光”",
      "link": "https://www.huxiu.com/article/4910060.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 02:22:55 +0800",
@@ -1881,18 +1889,10 @@
      "zh": "于东来，终究成了车企老板们的“白月光”"
     },
     {
-     "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
-     "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
-     "pubDate": "Tue, 01 Dec 2026 18:07:21 +0000",
-     "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
-     "source": "Ars Technica",
-     "zh": "Behold, the trailer for Amazon MGM's live-action Voltron"
-    },
-    {
      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
      "link": "https://www.aboutamazon.com/amazon-ergo",
      "pubDate": "Tue, 01 Dec 2026 17:52:30 +0000",
-     "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=50718402 Points: 391 # Comments: 180",
+     "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=50718402 Points: 441 # Comments: 198",
      "source": "Hacker News",
      "zh": "Amazon Ergo: A fast, cost-effective open-weights model"
     },
@@ -1916,7 +1916,7 @@
      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
      "link": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
      "pubDate": "Tue, 01 Dec 2026 17:14:13 +0000",
-     "summary": "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaz... Comments URL: https://news.ycombinator.com/item?id=50717723 Points: 184 # Comments: 28",
+     "summary": "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaz... Comments URL: https://news.ycombinator.com/item?id=50717723 Points: 194 # Comments: 30",
      "source": "Hacker News",
      "zh": "Backblaze sending the names of files on B2 to an ad tracker again"
     },
@@ -1924,7 +1924,7 @@
      "title": "Michael Caine has died",
      "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
      "pubDate": "Tue, 01 Dec 2026 17:09:12 +0000",
-     "summary": "https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a... https://www.nytimes.com/2026/12/01/movies/michael-caine-dead... , https://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50717648 Points: 231 # Comments: 112",
+     "summary": "https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a... https://www.nytimes.com/2026/12/01/movies/michael-caine-dead... , https://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50717648 Points: 278 # Comments: 120",
      "source": "Hacker News",
      "zh": "Michael Caine has died"
     },
@@ -1968,6 +1968,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple One keeps getting better, here’s what’s new and coming next",
+     "link": "https://9to5mac.com/2026/12/01/apple-one-keeps-getting-better-heres-whats-new-and-coming-next/",
+     "pubDate": "Tue, 01 Dec 2026 21:27:51 +0000",
+     "summary": "Apple One bundles together iCloud+, Apple TV, Apple Music, and more at a discount. And Apple is always making its various services better with new features, here’s what’s new and coming next for Apple One. more…",
+     "source": "9to5Mac",
+     "zh": "Apple One keeps getting better, here’s what’s new and coming next"
+    },
+    {
+     "title": "Report: iPhone Duo outsold Samsung’s flagship foldables by 37% in its third week",
+     "link": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/",
+     "pubDate": "Tue, 01 Dec 2026 21:22:35 +0000",
+     "summary": "Counterpoint Research says that while the iPhone Duo lagged behind the Galaxy Z Fold8 and Z Fold8 Ultra combined in sales during their respective first two weeks of availability, Apple’s foldable took the lead in weekly sales in its third week. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Report: iPhone Duo outsold Samsung’s flagship foldables by 37% in its third week"
+    },
     {
      "title": "3 unexpected devices you can run off a 10,000mAh power bank",
      "link": "https://www.engadget.com/2329592/unexpected-devices-run-off-10000-mah-power-bank/",
@@ -2153,28 +2169,12 @@
      "zh": "December Android Drop: Tap to Share expands (with Google Photos), Gmail comes to Gemini on Auto, more"
     },
     {
-     "title": "Apple TV just added lots of free classic movies, here’s everything new",
-     "link": "https://9to5mac.com/2026/12/01/apple-tv-just-added-lots-of-free-classic-movies-heres-everything-new/",
-     "pubDate": "Tue, 01 Dec 2026 18:55:33 +0000",
-     "summary": "Apple TV has a fresh batch of classic movies now available for subscribers to stream for free, including popular titles like The Great Gatsby, Friends with Benefits, Titanic, and a lot more. Here’s everything new. more…",
-     "source": "9to5Mac",
-     "zh": "Apple TV just added lots of free classic movies, here’s everything new"
-    },
-    {
      "title": "Today’s Android app deals and freebies: Exolotl Zian, Northgard, The Fall 3, more",
      "link": "https://9to5toys.com/2026/12/01/todays-highlight-google-play-deals-55/",
      "pubDate": "Tue, 01 Dec 2026 18:54:27 +0000",
      "summary": "Today’s best Google Play app and game deals are ready, including Exolotl : Zian, Northgard, The Fall 3: Zombie Survival, BloomGuard TD: Tower Defense, Axis & Allies 1942 Online, Dungeon Princess 4!, and more. Alongside the now live Best Buy Cyber Week Deals sale, the official Google Black Friday dea",
      "source": "9to5Google",
      "zh": "Today’s Android app deals and freebies: Exolotl Zian, Northgard, The Fall 3, more"
-    },
-    {
-     "title": "Paramount is coming to Movies Anywhere soon",
-     "link": "https://9to5mac.com/2026/12/01/paramount-is-coming-to-movies-anywhere-soon/",
-     "pubDate": "Tue, 01 Dec 2026 18:30:16 +0000",
-     "summary": "Movies Anywhere lets you buy movies once on Apple TV, Prime Video, and more, and access them digitally across all services. Most major studios have supported the service for years, but now a key holdout—Paramount—is officially joining too. more…",
-     "source": "9to5Mac",
-     "zh": "Paramount is coming to Movies Anywhere soon"
     },
     {
      "title": "iPhone 18e dummy unit shows updated front design",
@@ -2217,6 +2217,166 @@
    "total": 13,
    "items": [
     {
+     "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
+     "link": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 21:27:00 GMT",
+     "summary": "A potential team-up may amount to around $15 billion in sales for Bloom, analysts say.",
+     "source": "MarketWatch",
+     "zh": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal"
+    },
+    {
+     "title": "Summit Hotel stocks drop after launching 24M share public offering",
+     "link": "https://seekingalpha.com/news/4678319-summit-hotel-stocks-drop-after-launching-24m-share-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 16:24:01 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Summit Hotel stocks drop after launching 24M share public offering"
+    },
+    {
+     "title": "John Marshall Bancorp, Eagle Financial get last regulatory approval for merger",
+     "link": "https://seekingalpha.com/news/4678333-john-marshall-bancorp-eagle-financial-get-last-regulatory-approval-for-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 16:23:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "John Marshall Bancorp, Eagle Financial get last regulatory approval for merger"
+    },
+    {
+     "title": "图解财报：迈威尔科技三季报盈利10.36亿美元，同比减少54.46%",
+     "link": "http://stock.eastmoney.com/news/11836,202612023944621636.html",
+     "pubDate": "Wed, 02 Dec 2026 05:23:25 +0800",
+     "summary": "迈威尔科技 12月1日发布 三季报 业绩，截至2026年10月31日的 9 个月内，该公司营业收入83.12亿美元，同比 增长39.10%； 公司权益持有人应占溢利（归母净利润）10.36亿美元， 同比减少54.46% 。 迈威尔科技 三季报 分红方案为 不分配不转增， 上年同期为 不分配不转增 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人",
+     "source": "东方财富股票",
+     "zh": "图解财报：迈威尔科技三季报盈利10.36亿美元，同比减少54.46%"
+    },
+    {
+     "title": "Stewart Information declares $0.55 dividend",
+     "link": "https://seekingalpha.com/news/4678345-stewart-information-declares-0_55-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 16:23:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Stewart Information declares $0.55 dividend"
+    },
+    {
+     "title": "Verde Clean Fuels declares $0.54 dividend",
+     "link": "https://seekingalpha.com/news/4678344-verde-clean-fuels-declares-0_54-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 16:22:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Verde Clean Fuels declares $0.54 dividend"
+    },
+    {
+     "title": "Global Self Storage declares $0.0725 dividend",
+     "link": "https://seekingalpha.com/news/4678342-global-self-storage-declares-0_0725-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 16:22:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Global Self Storage declares $0.0725 dividend"
+    },
+    {
+     "title": "Centurion Acquisition gets Nasdaq non-compliance notice",
+     "link": "https://seekingalpha.com/news/4678337-centurion-acquisition-gets-nasdaq-non-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 16:22:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Centurion Acquisition gets Nasdaq non-compliance notice"
+    },
+    {
+     "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
+     "link": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 21:20:00 GMT",
+     "summary": "Amazon plans to raise as much as $15 billion through the issuance of convertible notes.",
+     "source": "MarketWatch",
+     "zh": "Amazon turns to a dot-com-era financing move to fund its AI push"
+    },
+    {
+     "title": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
+     "link": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 21:18:00 GMT",
+     "summary": "There is increasing optimism on Wall Street about the prospects of the AI lab.",
+     "source": "MarketWatch",
+     "zh": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’"
+    },
+    {
+     "title": "特斯拉11月欧洲注册量普遍上涨 挪威逆势下跌30%",
+     "link": "http://stock.eastmoney.com/news/1611,202612023944621421.html",
+     "pubDate": "Wed, 02 Dec 2026 05:17:35 +0800",
+     "summary": "特斯拉 11月在欧洲多数已公布数据的市场实现销量增长，法国和西班牙表现尤为强劲，但挪威注册量下跌30%，成为区域内唯一明显例外。这意味着， 特斯拉 在欧洲的复苏势头仍在延续，不过各市场的表现分化明显，挪威市场是一个例外。 法国 汽车 行业协会PFA公布的数据显示， 特斯拉 11月法国注册量同比大增479%，达到9211辆。西班牙工业集团ANFAC的数据显示，西班牙注册量增长110%至3193辆；葡萄牙 汽车 工业协会ACAP的数据显示，葡萄牙注册量同比增长168%至1140辆。 意大利交通部数据显示，特斯拉上月在该国售出1832辆 汽车 ，同比增长43%。北欧方面，丹麦注册量增长40%至750",
+     "source": "东方财富股票",
+     "zh": "特斯拉11月欧洲注册量普遍上涨 挪威逆势下跌30%"
+    },
+    {
+     "title": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍",
+     "link": "https://wallstreetcn.com/articles/3787120",
+     "pubDate": "Wed, 02 Dec 2026 05:16:44 +0800",
+     "summary": "亚马逊正在加速构建自主AI技术体系，从基础模型到底层芯片同步发力。在年度大会上，亚马逊发布开放权重AI模型Ergo，并推出专为推理任务设计的新型芯片Trainium3SR，试图在AI模型、算力基础设施和企业应用市场建立更完整的竞争优势。 其中， Trainium3SR通过增加芯片内部存储能力，提升AI模型生成响应的速度。亚马逊称，新系统在特定模型上的Token生成速度较传统芯片配置快5倍。新模型Ergo瞄准编程和专业办公场景，标志着亚马逊开始改变此前以封闭模型为主的产品策略。 两项发布也反映出AI产业竞争重心的进一步变化：随着模型训练逐渐成熟，推理效率、响应速度和运行成本正成为云服务商争夺企业",
+     "source": "华尔街见闻",
+     "zh": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍"
+    },
+    {
+     "title": "特斯拉11月欧洲注册量普遍上涨，挪威逆势下跌30%",
+     "link": "https://wallstreetcn.com/articles/3787128",
+     "pubDate": "Wed, 02 Dec 2026 05:16:34 +0800",
+     "summary": "特斯拉11月在欧洲多数已公布数据的市场实现销量增长，法国和西班牙表现尤为强劲，但挪威注册量下跌30%，成为区域内唯一明显例外。这意味着，特斯拉在欧洲的复苏势头仍在延续，不过各市场的表现分化明显，挪威市场是一个例外。 法国汽车行业协会PFA公布的数据显示，特斯拉11月法国注册量同比大增479%，达到9211辆。西班牙工业集团ANFAC的数据显示，西班牙注册量增长110%至3193辆；葡萄牙汽车工业协会ACAP的数据显示，葡萄牙注册量同比增长168%至1140辆。 意大利交通部数据显示，特斯拉上月在该国售出1832辆汽车，同比增长43%。北欧方面，丹麦注册量增长40%至750辆，瑞典增长25%至7",
+     "source": "华尔街见闻",
+     "zh": "特斯拉11月欧洲注册量普遍上涨，挪威逆势下跌30%"
+    },
+    {
+     "title": "美国“网络周”购物人数创纪录，2.2亿人参与，远超预期",
+     "link": "https://wallstreetcn.com/articles/3787126",
+     "pubDate": "Wed, 02 Dec 2026 05:16:24 +0800",
+     "summary": "美国年末购物季迎来强劲开局。美国全国零售联合会（NRF）数据显示， 2026年感恩节至网络星期一（Cyber Monday）的五天购物期内，约2.197亿美国消费者参与购物，创下历史新高，较去年同期增长约8.3%。 这一数字不仅超过去年同期的约2.029亿人，也显著高于NRF此前预计的1.827亿人。美国消费者在通胀压力和经济不确定性仍存的背景下，依然积极参与年末促销活动。 消费支出同样表现强劲。 NRF数据显示，消费者在这一期间的人均节日购物支出达到346.73美元，为2019年以来最高水平，其中礼品支出平均为252.42美元。 从购物渠道来看，线上与线下消费均保持活跃。五天购物期内，约1.",
+     "source": "华尔街见闻",
+     "zh": "美国“网络周”购物人数创纪录，2.2亿人参与，远超预期"
+    },
+    {
+     "title": "NetAPP第二财季净营收23亿美元",
+     "link": "http://finance.eastmoney.com/news/11228,202612023944621166.html",
+     "pubDate": "Wed, 02 Dec 2026 05:15:47 +0800",
+     "summary": "NetAPP第二财季净营收23亿美元，分析师预期21.1亿美元。 每日经济新闻 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "NetAPP第二财季净营收23亿美元"
+    },
+    {
+     "title": "据报道 苹果正探索通过AI聊天机器人销售其产品",
+     "link": "http://finance.eastmoney.com/news/1351,202612023944620632.html",
+     "pubDate": "Wed, 02 Dec 2026 05:15:04 +0800",
+     "summary": "据报道， 苹果 正探索通过AI聊天 机器人 销售其产品。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "据报道 苹果正探索通过AI聊天机器人销售其产品"
+    },
+    {
+     "title": "迈威尔科技2027财年Q3营收31.55亿美元 上年同期20.74亿美元",
+     "link": "http://stock.eastmoney.com/news/1611,202612023944621037.html",
+     "pubDate": "Wed, 02 Dec 2026 05:13:46 +0800",
+     "summary": "迈威尔科技 (MRVL.O)2027财年Q3营收31.55亿美元，上年同期20.74亿美元，市场预期31.57亿美元。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "迈威尔科技2027财年Q3营收31.55亿美元 上年同期20.74亿美元"
+    },
+    {
+     "title": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
+     "link": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 21:13:00 GMT",
+     "summary": "Here’s why the closely watched legislation matters to investors.",
+     "source": "MarketWatch",
+     "zh": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers"
+    },
+    {
+     "title": "据AXIOS：苹果(AAPL.O)正探索通过AI聊天机器人销售其产品",
+     "link": "http://stock.eastmoney.com/news/1611,202612023944620585.html",
+     "pubDate": "Wed, 02 Dec 2026 05:11:46 +0800",
+     "summary": "据AXIOS： 苹果 (AAPL.O)正探索通过AI聊天 机器人 销售其产品。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据AXIOS：苹果(AAPL.O)正探索通过AI聊天机器人销售其产品"
+    },
+    {
+     "title": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
+     "link": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+     "pubDate": "Tue, 01 Dec 2026 21:09:31 GMT",
+     "summary": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
+     "source": "CNBC",
+     "zh": "Okta sinks 10% as Q3 earnings beat but guidance comes in light"
+    },
+    {
      "title": "微软评估墨西哥能源投资机会，为数据中心扩张寻求电力",
      "link": "https://wallstreetcn.com/articles/3787125",
      "pubDate": "Wed, 02 Dec 2026 05:06:58 +0800",
@@ -2233,68 +2393,12 @@
      "zh": "Token价格暴跌施压新型云服务商，半导体股恐受抛售波及"
     },
     {
-     "title": "NetApp beats Q2 street views, raises guidance",
-     "link": "https://seekingalpha.com/news/4678316-netapp-beats-q2-street-views-raises-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 16:05:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "NetApp beats Q2 street views, raises guidance"
-    },
-    {
-     "title": "Okta Q3 non-GAAP EPS of $1.04 beats by $0.11, and revenue of $834M beats by $17.83M",
-     "link": "https://seekingalpha.com/news/4678320-okta-q3-non-gaap-eps-of-104-beats-by-011-revenue-of-834m-beats-by-1783m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 16:05:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Okta Q3 non-GAAP EPS of $1.04 beats by $0.11, and revenue of $834M beats by $17.83M"
-    },
-    {
-     "title": "3 things investors will look out for on Wednesday",
-     "link": "https://seekingalpha.com/news/4678305-3-things-investors-will-look-out-for-on-wednesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 16:04:02 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "3 things investors will look out for on Wednesday"
-    },
-    {
-     "title": "HealthEquity Non-GAAP EPS of $1.28 beats by $0.13, revenue of $350.2M beats by $2.96M",
-     "link": "https://seekingalpha.com/news/4678315-healthequity-non-gaap-eps-of-1_28-beats-by-0_13-revenue-of-350_2m-beats-by-2_96m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 16:04:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "HealthEquity Non-GAAP EPS of $1.28 beats by $0.13, revenue of $350.2M beats by $2.96M"
-    },
-    {
-     "title": "FFW declares $0.33 dividend",
-     "link": "https://seekingalpha.com/news/4678314-ffw-declares-0_33-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 16:01:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FFW declares $0.33 dividend"
-    },
-    {
-     "title": "特朗普：美国已无意与伊朗达成协议以结束冲突",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944618046.html",
-     "pubDate": "Wed, 02 Dec 2026 05:00:58 +0800",
-     "summary": "美国总统特朗普12月1日表示，美国已无意与伊朗达成协议以结束冲突。 特朗普当天在白宫会见来访的阿塞拜疆总统阿利耶夫，双方签署了一项旨在扩大两国能源、关键矿产、 网络安全 和 人工智能 等多个领域合作的协议。特朗普在签字仪式上对媒体说，美方不打算同伊朗达成任何形式的协议，“我们认为已经不再需要什么协议了，他们（伊朗）并没有履行他们本应承担的义务”。 被问及为何要等到明年1月份才对伊朗问题作出决定时，特朗普称伊朗现在的状况非常糟糕，“我们将看看会发生什么”，并称“我们随时都可以结束这一切，但我们追求的是长期的终结，而非短期的了结”。 特朗普还说，他已同获以色列总统授权组阁的正直党领导人艾森科特进行",
-     "source": "东方财富股票",
-     "zh": "特朗普：美国已无意与伊朗达成协议以结束冲突"
-    },
-    {
-     "title": "美股收盘：道指日线六连涨 存储芯片、光通信股大涨",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944617916.html",
-     "pubDate": "Wed, 02 Dec 2026 05:00:47 +0800",
-     "summary": "美股三大指数集体收涨，纳指涨1.31%，标普500指数涨0.82%，道指涨0.22%。其中，道指日线六连涨，纳指、标普500指数三连涨。费城 半导体 指数涨超4%。 存储芯片 、光 通信 股大涨，Coherent涨超9%， 康宁 、AMD涨逾8%，超威电脑、Ciena涨超7%， 迈威尔科技 涨逾6%， 美光科技 、Lumentum、 英特尔 、 希捷科技 、 SK海力士 涨超5%，ARM、 西部数据 、 闪迪 涨超4%。",
-     "source": "东方财富股票",
-     "zh": "美股收盘：道指日线六连涨 存储芯片、光通信股大涨"
-    },
-    {
-     "title": "波黑议会代表院选举产生新一届主席团",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944617865.html",
-     "pubDate": "Wed, 02 Dec 2026 05:00:24 +0800",
-     "summary": "波黑议会代表院12月1日选举产生新一届主席团，波黑克罗地亚民主联盟成员马林科·查瓦拉当选代表院主席。 选举还产生另外两名副主席，分别为波黑民主行动党成员米尔萨德·扎伊莫维奇和独立社会民主人士联盟成员萨尼娅·武利奇。 查瓦拉曾于2015年至2023年担任波黑联邦总统，2022年12月起担任波黑议会代表院议员。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "波黑议会代表院选举产生新一届主席团"
+     "title": "三大指数集体收涨、道指日线六连涨 存储芯片、光通信股大涨",
+     "link": "http://finance.eastmoney.com/news/1345,202612013944444896.html",
+     "pubDate": "Wed, 02 Dec 2026 05:00:53 +0800",
+     "summary": "美东时间周二，美股三大指数震荡上涨，截至收盘，纳指涨1.31%，标普500指数涨0.82%，道指涨0.22%。其中，道指日线六连涨，纳指、标普500指数三连涨。 费城 半导体 指数涨超4%。 存储芯片 、光 通信 股大涨，Coherent涨超9%， 康宁 、AMD涨逾8%，超威电脑、Ciena涨超7%， 迈威尔科技 涨逾6%， 美光科技 、Lumentum、 英特尔 、 希捷科技 、 SK海力士 涨超5%，ARM、 西部数据 、 闪迪 涨超4%。 英伟达 涨2.78%，公司今日发布多项AI领域合作和研究进展。 Anthropic 涨超4%，连涨四天，再创收盘新高。Bloom Energy涨超1",
+     "source": "东方财富资讯",
+     "zh": "三大指数集体收涨、道指日线六连涨 存储芯片、光通信股大涨"
     },
     {
      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -2305,44 +2409,12 @@
      "zh": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure"
     },
     {
-     "title": "Stocks set for 2027 re-rating as Fed hawkishness nears peak - SocGen",
-     "link": "https://seekingalpha.com/news/4678312-stocks-set-for-2027-re-rating-as-fed-hawkishness-nears-peak-socgen?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 15:59:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Stocks set for 2027 re-rating as Fed hawkishness nears peak - SocGen"
-    },
-    {
-     "title": "国际油价1日显著上涨",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944617560.html",
-     "pubDate": "Wed, 02 Dec 2026 04:56:36 +0800",
-     "summary": "国际油价1日显著上涨。 截至当天收盘，纽约商品交易所1月交货的轻质原油 期货 价格上涨4.01美元，收于每桶86.41美元，涨幅为4.87%；2月交货的伦敦布伦特原油 期货 价格上涨4.35美元，收于每桶94.79美元，涨幅为4.81%。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "国际油价1日显著上涨"
-    },
-    {
-     "title": "赎回冲击或接近尾声 债市延续回暖势头",
-     "link": "http://stock.eastmoney.com/news/11219,202612023944604275.html",
-     "pubDate": "Wed, 02 Dec 2026 04:56:00 +0800",
-     "summary": "12月首个交易日，债市延续11月末以来的回暖势头。此前走势分化的利率债与信用债同步修复： 10年期国债收益率盘中再创历史新低 ，前期承压的信用债也有所回暖，科创债、城投债等多只债券ETF收涨。 这轮行情背后，债市买卖两端都出现了变化：同业活期存款利率下调，提升了短期债券的吸引力；同时，11月末股市回暖、信用债止跌，减轻了部分基金和理财产品卖债应对赎回的压力。 业内人士表示，本轮赎回冲击最为剧烈的阶段或已接近尾声，但信用债修复能否持续，还要看前期折价成交的个券能否逐步稳住价格。 10年期国债收益率探新低 回看11月，避险资金流入长期国债，推动收益率下行。同期，部分发债主体的偿债风险引发担忧，叠加",
-     "source": "东方财富股票",
-     "zh": "赎回冲击或接近尾声 债市延续回暖势头"
-    },
-    {
-     "title": "美元指数1日上涨",
-     "link": "http://finance.eastmoney.com/news/1351,202612023944617383.html",
-     "pubDate": "Wed, 02 Dec 2026 04:55:04 +0800",
-     "summary": "美元指数1日上涨。 衡量美元对六种主要货币的美元指数当天上涨0.32%，在汇市尾市收于104.719。 截至纽约汇市尾市，1欧元兑换1.0860美元，低于前一交易日的1.0889美元；1英镑兑换1.3014美元，低于前一交易日的1.3042美元。 1美元兑换160.84日元，高于前一交易日的159.49日元；1美元兑换0.8469瑞士法郎，高于前一交易日的0.8414瑞士法郎；1美元兑换1.4275加元，低于前一交易日的1.4278加元；1美元兑换10.3129瑞典克朗，高于前一交易日的10.2899瑞典克朗。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "美元指数1日上涨"
-    },
-    {
-     "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
-     "link": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 20:38:00 GMT",
-     "summary": "Amazon plans to raise as much as $15 billion through the issuance of convertible notes.",
-     "source": "MarketWatch",
-     "zh": "Amazon turns to a dot-com-era financing move to fund its AI push"
+     "title": "Veridox raises $6.5m to help insurers take on AI fraud",
+     "link": "https://www.finextra.com/newsarticle/48842/veridox-raises-65m-to-help-insurers-take-on-ai-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Tue, 01 Dec 2026 20:46:00 GMT",
+     "summary": "UK startup Veridox has raised $6.5 million in seed funding for its AI platform that helps organisations such as banks and insurers detect fraud and investigate suspicious evidence.",
+     "source": "Finextra",
+     "zh": "Veridox raises $6.5m to help insurers take on AI fraud"
     },
     {
      "title": "OpenAI今年现金消耗预计将达450亿美元，明年营收有望飙升至1050亿美元",
@@ -2351,14 +2423,6 @@
      "summary": "12月1日，据美科技媒体The Information报道， 由于在人工智能领域与Anthropic等竞争对手展开激烈角逐，OpenAI今年的现金消耗预计将达到450亿美元。 在巨额支出的同时，OpenAI的销售增长势头正在重燃， 公司预计2027年营收大约1050亿美元，那将较2026年增长两倍。 与此同时 华尔街见闻提及 ，这家ChatGPT开发商新一轮融资遇冷， 目前正寻求以1.25万亿美元的估值筹集200亿美元资金，较此前设定的目标明显缩水。 持续攀升的资本开支与下调后的融资估值，凸显出前沿人工智能军备竞赛对企业财务表现与一级市场定价的直接冲击。对于上述消息，OpenAI方面拒绝置评。",
      "source": "华尔街见闻",
      "zh": "OpenAI今年现金消耗预计将达450亿美元，明年营收有望飙升至1050亿美元"
-    },
-    {
-     "title": "美股三大指数震荡走强 纳指涨逾1% 芯片股多数上涨 国际油价涨超4%",
-     "link": "http://finance.eastmoney.com/news/1345,202612013944444896.html",
-     "pubDate": "Wed, 02 Dec 2026 04:21:53 +0800",
-     "summary": "美东时间周二，美股三大指数震荡上涨， 截至发稿， 道琼斯指数涨0.23%，标普500指数涨0.85%， 纳斯达克 综合 指数涨1.31%。 芯片股多数上涨， 截至发稿， 今日发布多项AI领域合作和研究进展的 英伟达 涨2.45%；Cerebras大涨16.36%，公司与 英伟达 合作加速 AI智能体 推理；AMD涨6.97%，ARM涨5.28%， SK海力士 涨4.42%， 拉姆研究 涨3.15%。 商品市场方面，国际油价持续走强。截至发稿，WTI原油 期货 价格涨4.28%，报85.93美元/桶；布伦特原油 期货 价格涨4.25%，报94.28美元/桶。 全球要闻 欧元区11月通胀率降至3.",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数震荡走强 纳指涨逾1% 芯片股多数上涨 国际油价涨超4%"
     },
     {
      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
@@ -2377,14 +2441,6 @@
      "zh": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market"
     },
     {
-     "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
-     "link": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html",
-     "pubDate": "Tue, 01 Dec 2026 20:00:22 GMT",
-     "summary": "The crypto market, despite its seeming maturation, still remains vulnerable to volatility and financial risks that have long plagued the sector.",
-     "source": "CNBC",
-     "zh": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains"
-    },
-    {
      "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
      "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
      "pubDate": "Tue, 01 Dec 2026 19:57:38 GMT",
@@ -2399,62 +2455,6 @@
      "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
      "source": "CNBC",
      "zh": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy"
-    },
-    {
-     "title": "Disney shares are nearing a once-improbable milestone",
-     "link": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
-     "pubDate": "Tue, 01 Dec 2026 19:27:27 GMT",
-     "summary": "Disney shares are breaking out to four-year highs.",
-     "source": "CNBC",
-     "zh": "Disney shares are nearing a once-improbable milestone"
-    },
-    {
-     "title": "Salesforce options are doing something unusual ahead of earnings",
-     "link": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
-     "pubDate": "Tue, 01 Dec 2026 19:15:14 GMT",
-     "summary": "Options prices are implying an unusually large move on Wednesday's earnings",
-     "source": "CNBC",
-     "zh": "Salesforce options are doing something unusual ahead of earnings"
-    },
-    {
-     "title": "Launch of ‘GTA 6’ was so big it kept people from going to the gym",
-     "link": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 19:13:00 GMT",
-     "summary": "Shares of Take-Two Interactive, the parent company of ‘Grand Theft Auto VI’ maker Rockstar Games, just put up their best month since 2011.",
-     "source": "MarketWatch",
-     "zh": "Launch of ‘GTA 6’ was so big it kept people from going to the gym"
-    },
-    {
-     "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-     "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 19:00:00 GMT",
-     "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-     "source": "MarketWatch",
-     "zh": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?"
-    },
-    {
-     "title": "美国数据中心建设支出首破1000亿美元，AI投资撑起建筑业增长",
-     "link": "https://wallstreetcn.com/articles/3787119",
-     "pubDate": "Wed, 02 Dec 2026 02:46:17 +0800",
-     "summary": "美国AI基础设施投资继续为经济增长提供强劲支撑。最新数据显示， 美国数据中心建设支出10月首次突破1000亿美元年化规模，达到1052亿美元，环比增长8%，同比大增93.9%，凸显AI热潮对美国实体经济投资的拉动作用。 美国人口普查局周二公布的数据显示，10月美国数据中心建设支出较9月显著增加，延续了近年来的快速扩张势头。随着大型科技公司持续加码AI算力基础设施，数据中心已成为美国建筑投资中增长最为突出的领域之一。 但这轮投资热潮并未惠及整个建筑行业。彭博汇编的数据显示， 剔除数据中心建设后，美国10月建筑支出环比仅增长1.4%，同比下降3.5%， 与数据中心接近翻倍的增速形成鲜明对比。 彭博",
-     "source": "华尔街见闻",
-     "zh": "美国数据中心建设支出首破1000亿美元，AI投资撑起建筑业增长"
-    },
-    {
-     "title": "黄仁勋被“拷问”、特朗普喊话国会：快让他回归工作，干预英伟达“阻止了市场崩盘”",
-     "link": "https://wallstreetcn.com/articles/3787117",
-     "pubDate": "Wed, 02 Dec 2026 02:46:03 +0800",
-     "summary": "美国总统特朗普在英伟达CEO黄仁勋出席国会闭门听证期间再次为其公开背书，敦促国会完成审查后让黄仁勋尽快回归业务，并称自己此前介入英伟达管理层风波“阻止了一场市场崩盘”。 特朗普的表态将英伟达管理层风波与美国AI产业竞争力、资本市场稳定联系起来。他不仅强调黄仁勋对英伟达的重要性，还再次提及公司即将推出的两款新芯片，称其性能将大幅领先Blackwell架构。 据报道，特朗普于美东时间12月1日周二表示：“我们必须让黄仁勋回去开展业务。”他还为自己此前推动黄仁勋复职的决定辩护，称相关干预“阻止了一场市场崩盘”。 特朗普发声时，黄仁勋正在华盛顿接受众议院相关委员会闭门问询。这一时间点颇为微妙：一边是国",
-     "source": "华尔街见闻",
-     "zh": "黄仁勋被“拷问”、特朗普喊话国会：快让他回归工作，干预英伟达“阻止了市场崩盘”"
-    },
-    {
-     "title": "UK regulator tells Visa and Mastercard to provide detailed financial reports",
-     "link": "https://www.finextra.com/newsarticle/48840/uk-regulator-tells-visa-and-mastercard-to-provide-detailed-financial-reports?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 01 Dec 2026 18:40:00 GMT",
-     "summary": "Following a review into processing fees, the Payment Systems Regulator has told Visa and Mastercard that they will be required to provide detailed financial reporting on their UK card operations.",
-     "source": "Finextra",
-     "zh": "UK regulator tells Visa and Mastercard to provide detailed financial reports"
     }
    ]
   },
@@ -2464,6 +2464,14 @@
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "New tumor-freezing procedure may be as effective as surgery for early breast cancer",
+     "link": "https://www.livescience.com/health/cancer/new-tumor-freezing-procedure-may-be-as-effective-as-surgery-for-early-breast-cancer",
+     "pubDate": "Tue, 01 Dec 2026 21:20:00 +0000",
+     "summary": "A late-stage trial is still underway, but early results suggest that a procedure called cryoablation can help some breast-cancer patients avoid surgery.",
+     "source": "Live Science",
+     "zh": "New tumor-freezing procedure may be as effective as surgery for early breast cancer"
+    },
     {
      "title": "An unexpected player in the response to low oxygen",
      "link": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
@@ -2567,14 +2575,6 @@
      "summary": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with statins may enhance this effect, with medical records revealing promising links to i",
      "source": "ScienceDaily",
      "zh": "Scientists discover how Viagra may help stop cancer from spreading"
-    },
-    {
-     "title": "Weird optical illusion transforms snow-covered Grand Canyon into a towering ridge",
-     "link": "https://www.livescience.com/planet-earth/weird-optical-illusion-transforms-snow-covered-grand-canyon-into-a-towering-ridge-earth-from-space",
-     "pubDate": "Tue, 01 Dec 2026 08:00:00 +0000",
-     "summary": "An astronaut photo captured earlier this year shows a heavy dusting of snow surrounding the Grand Canyon in Arizona. The frozen powder enhances an optical illusion that makes the gigantic depression look like an elevated mountain ridge.",
-     "source": "Live Science",
-     "zh": "Weird optical illusion transforms snow-covered Grand Canyon into a towering ridge"
     },
     {
      "title": "New study improves error correction in quantum systems",

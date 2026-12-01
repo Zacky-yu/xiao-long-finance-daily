@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/1 18:51:55",
+ "generated_at": "2026/12/1 19:11:54",
  "recent_days": 7,
  "industries": [
   {
@@ -32,6 +32,14 @@ window.INDUSTRY_DATA = {
      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
      "source": "量子位",
      "zh": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了"
+    },
+    {
+     "title": "实测音频版Seedance！6分钟影视级声景直出，已上线即梦",
+     "link": "https://zhidx.com/p/615952.html",
+     "pubDate": "Tue, 01 Dec 2026 17:19:03 +0800",
+     "summary": "智东西 作者 | 江宇 编辑 | 漠影 一个小丑蹦蹦跳跳地走进地铁站，刷卡过闸、转圈、跳进车厢，配上一段轻快的音乐，俨然是一部令人心情愉悦的喜剧短片。 ▲小丑地铁视频原片 但如果把背景音乐换成走调的八音盒旋律，再加入刺耳的弦乐和逐渐加快的心跳声呢？每一帧画面都没有改变，整个故事却突然有了悬疑电影的味道。 ▲即梦Seed Audio 1.5重配音后的版本 声音对于影视作品的影响，有时甚至超乎我们的想象。在电影《侏罗纪公园》中，恐龙的吼叫声融合了大象、老虎等动物的叫声；《星球大战》中光剑标志性的嗡鸣声，则来自电影放映机电机的运转声与电视机产生的干扰声。 从角色的台词声、环境音，到推动剧情走向高潮的",
+     "source": "智东西",
+     "zh": "实测音频版Seedance！6分钟影视级声景直出，已上线即梦"
     },
     {
      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
      "source": "TechCrunch AI",
      "zh": "Google backtracks on controversial AI training policy"
-    },
-    {
-     "title": "Here’s what you need to know about AI’s potential threat to encryption",
-     "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-     "pubDate": "Mon, 30 Nov 2026 16:40:30 +0000",
-     "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far",
-     "source": "MIT Tech Review AI",
-     "zh": "Here’s what you need to know about AI’s potential threat to encryption"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "SpaceX eyes Anterix's 900 MHz spectrum in mobile communications push",
+     "link": "https://www.digitimes.com/news/a20261201PD234/spacex-communications-mobile-starlink-2026.html",
+     "pubDate": "Tue, 1 Dec 2026 10:55:00 GMT",
+     "summary": "SpaceX is considering Anterix's 900 MHz spectrum as it expands Starlink into a broader mobile communications business in the United States, according to Bloomberg . The potential move comes as low-band spectrum remains scarce and the next official US spectrum auction is not expected until spring 202",
+     "source": "DIGITIMES",
+     "zh": "SpaceX eyes Anterix's 900 MHz spectrum in mobile communications push"
+    },
     {
      "title": "WSTS sees chip market more than doubling to US$1.8 trillion in 2026 as memory sales soar",
      "link": "https://www.digitimes.com/news/a20261201VL223/market-2026-wsts-sales-forecast.html",
@@ -304,14 +312,6 @@ window.INDUSTRY_DATA = {
      "summary": "Chitose, Japan, is working to build a semiconductor cluster as Rapidus and related companies establish operations in the city, with an enterprise exchange mechanism emerging as key to attracting investment. The Chitose municipal government held a Taiwan-Japan semiconductor industry exchange meeting ",
      "source": "DIGITIMES",
      "zh": "Rapidus drives Chitose's semiconductor cluster ambitions"
-    },
-    {
-     "title": "EVA Air launches Taipei&ndash;Delhi route to target business, transit markets",
-     "link": "https://www.digitimes.com/news/a20261201PD232/industrial-taiwan-business-north-america-market.html",
-     "pubDate": "Tue, 1 Dec 2026 09:01:31 GMT",
-     "summary": "Seeing opportunities in growing industrial cooperation and tourism exchanges between Taiwan and India, EVA Air officially launched its Taoyuan&ndash;Delhi route on December 1, becoming the only one of Taiwan's national carriers to offer direct flights to India and adding a key South Asian gateway to",
-     "source": "DIGITIMES",
-     "zh": "EVA Air launches Taipei&ndash;Delhi route to target business, transit markets"
     },
     {
      "title": "Chip Industry Technical Paper Roundup: Dec. 1",
@@ -834,6 +834,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America",
+     "link": "https://www.energy-storage.news/grenergy-copenhagen-infrastructure-partners-advance-gwh-scale-solar-plus-storage-developments-in-latin-america/",
+     "pubDate": "Tue, 01 Dec 2026 11:03:53 +0000",
+     "summary": "CIP has closed financing on a gigawatt-hour-scale solar-plus-storage project in Mexico, while Grenergy has launched a hybrid solar development platform in Peru.",
+     "source": "Energy Storage News",
+     "zh": "Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America"
+    },
+    {
      "title": "First Nations group could take majority stake in Canadian solar factory",
      "link": "https://www.pv-magazine.com/2026/12/01/first-nations-group-could-take-majority-stake-in-canadian-solar-factory/",
      "pubDate": "Tue, 01 Dec 2026 10:45:00 +0000",
@@ -1058,14 +1066,6 @@ window.INDUSTRY_DATA = {
      "zh": "Dominion and NextEra make final pitch on merger to Virginia regulators"
     },
     {
-     "title": "‘Too much, too fast’ or a ‘landmark’ scheme?: UK BESS firms debate LDES cap-and-floor",
-     "link": "https://www.energy-storage.news/too-much-too-fast-or-a-landmark-scheme-uk-bess-firms-debate-ldes-cap-and-floor/",
-     "pubDate": "Mon, 30 Nov 2026 15:57:40 +0000",
-     "summary": "UK BESS owner-operators Field, Zenobē and Gore Street Capital LDES discussed the government’s LDES cap-and-floor at a recent panel discussion.",
-     "source": "Energy Storage News",
-     "zh": "‘Too much, too fast’ or a ‘landmark’ scheme?: UK BESS firms debate LDES cap-and-floor"
-    },
-    {
      "title": "ib vogt sells 4GW Australian solar/BESS business to HSBC",
      "link": "https://www.pv-tech.org/ib-vogt-sells-4gw-australian-solar-bess-business-to-hsbc/",
      "pubDate": "Mon, 30 Nov 2026 15:27:27 +0000",
@@ -1106,12 +1106,12 @@ window.INDUSTRY_DATA = {
      "zh": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them closure"
     },
     {
-     "title": "Trump admin health official Sara Brenner named acting head of FDA",
+     "title": "Trump administration health official Sara Brenner named acting head of FDA",
      "link": "https://endpoints.news/trump-admin-health-official-sara-brenner-named-acting-head-of-fda/",
      "pubDate": "Tue, 01 Dec 2026 00:37:28 +0000",
      "summary": "Sara Brenner, who has held multiple health posts in the Trump administration, will take over as acting commissioner of the FDA, HHS Secretary Robert F. Kennedy Jr. announced on Monday. Jeff ...",
      "source": "Endpoints News",
-     "zh": "Trump admin health official Sara Brenner named acting head of FDA"
+     "zh": "Trump administration health official Sara Brenner named acting head of FDA"
     },
     {
      "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
@@ -1281,6 +1281,14 @@ window.INDUSTRY_DATA = {
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+     "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+     "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+     "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonom",
+     "source": "SpaceNews",
+     "zh": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering"
+    },
     {
      "title": "Verra Space Raises $3M Pre-Seed for Physics AI",
      "link": "https://payloadspace.com/verra-space-raises-3m-pre-seed-for-physics-ai/",
@@ -1512,14 +1520,6 @@ window.INDUSTRY_DATA = {
      "summary": "BlackSky ($BKSY) announced its acquisition of geospatial data science firm EpochGeo yesterday, which will merge EpochGeo’s AI/ML capabilities with BlackSky’s existing constellation and analytics tools. The post BlackSky Acquires Data Science Firm EpochGeo appeared first on Payload .",
      "source": "Payload",
      "zh": "BlackSky Acquires Data Science Firm EpochGeo"
-    },
-    {
-     "title": "Cerberus to Acquire Airbus US Space & Defense",
-     "link": "https://payloadspace.com/cerberus-to-acquire-airbus-us-space-defense/",
-     "pubDate": "Wed, 25 Nov 2026 13:16:37 +0000",
-     "summary": "Cerberus Capital Management is acquiring the US space systems business of Airbus US Space & Defense, the investment firm announced Tuesday. The post Cerberus to Acquire Airbus US Space & Defense appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Cerberus to Acquire Airbus US Space & Defense"
     }
    ]
   },
@@ -1529,6 +1529,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+     "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+     "pubDate": "Tue, 01 Dec 2026 10:59:57 +0000",
+     "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching"
+    },
     {
      "title": "CISA warns of hackers using AI tools to target federal agencies",
      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
@@ -1712,14 +1720,6 @@ window.INDUSTRY_DATA = {
      "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
      "source": "Dark Reading",
      "zh": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos"
-    },
-    {
-     "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-     "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-     "pubDate": "Mon, 30 Nov 2026 12:00:00 +0000",
-     "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask"
     }
    ]
   },
@@ -1729,6 +1729,86 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Bengaluru-based Soket AI, which released Eka-1, a 26.3B-parameter open model optimized for 22 Indian languages, raised a $27M seed led by the Indian government (Jagmeet Singh/TechCrunch)",
+     "link": "https://www.techmeme.com/261201/p15#a261201p15",
+     "pubDate": "Tue, 01 Dec 2026 06:05:43 -0500",
+     "summary": "Jagmeet Singh / TechCrunch : Bengaluru-based Soket AI, which released Eka-1, a 26.3B-parameter open model optimized for 22 Indian languages, raised a $27M seed led by the Indian government &nbsp; &mdash;&nbsp; As countries race to build their own artificial intelligence models and reduce reliance on",
+     "source": "Techmeme",
+     "zh": "Bengaluru-based Soket AI, which released Eka-1, a 26.3B-parameter open model optimized for 22 Indian languages, raised a $27M seed led by the Indian government (Jagmeet Singh/TechCrunch)"
+    },
+    {
+     "title": "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning (Kif Leswing/CNBC)",
+     "link": "https://www.techmeme.com/261201/p14#a261201p14",
+     "pubDate": "Tue, 01 Dec 2026 06:01:20 -0500",
+     "summary": "Kif Leswing / CNBC : Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning &nbsp; &mdash;&nbsp; Nvidia on Tuesday announced new open-weight artificial intelligence models, including Nemotron 4, i",
+     "source": "Techmeme",
+     "zh": "Nvidia unveils Nemotron 4, its new open-weight frontier models, and a decision model; Nemotron 4 Super launches in early 2027, followed by Ultra and Lightning (Kif Leswing/CNBC)"
+    },
+    {
+     "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+     "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+     "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+     "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+     "source": "WIRED",
+     "zh": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo"
+    },
+    {
+     "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+     "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+     "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+     "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+     "source": "WIRED",
+     "zh": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds"
+    },
+    {
+     "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+     "link": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+     "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+     "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+     "source": "Stratechery",
+     "zh": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption"
+    },
+    {
+     "title": "AI客服说了不算，承诺千元赠品，人工客服只给十元音箱",
+     "link": "https://www.huxiu.com/article/4909980.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 18:58:42 +0800",
+     "summary": "本文来自微信公众号： IT时报 ，作者：贾天荣，原文标题：《AI客服说了不算！承诺千元赠品，人工客服只给十元音箱》 AI客服信任危机！商家和平台都称“它说了不算”|图AI生成 作者／IT时报贾天荣 编辑／郝俊慧孙妍 AI客服“承诺”赠送价值1000多元的摄影配件，商家最终提出的补偿，却是一个价值约10元的蓝牙音箱。 这是今年“双11”期间，消费者张先生在抖音电商平台购物时遭遇的一场售后纠纷。让他难以理解的是，明明是在同一个店铺、同一个客服窗口咨询订单，AI客服反复强调有赠品，人工客服却告诉他，AI说了不算。 今年“双11”，AI在电商消费场景中的存在感越来越强。然而，随着“双11”落下帷幕，A",
+     "source": "虎嗅",
+     "zh": "AI客服说了不算，承诺千元赠品，人工客服只给十元音箱"
+    },
+    {
+     "title": "救命电话，不该因欠费被“挂断”",
+     "link": "https://www.huxiu.com/article/4909979.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 18:57:27 +0800",
+     "summary": "本文来自微信公众号： IT时报 ，作者：郝俊慧 一辆汽车可以因为欠费不能听歌、不能看视频，但能不能因为欠费，连求救电话都打不出去？ 据第一财经近日报道，有车主在轮胎突然失压的紧急关头按下车内SOS按钮，却被告知号码欠费，续缴话费后才能使用。 有媒体记者调查发现，汽车里面的一套通信设备T-Box（车载通信盒）成本大约在百元左右，虽然单看不贵，但在汽车厂商效益普遍不景气、新能源汽车连连亏损的背景下，如果一辆车省一套，一年也能省下大几千万甚至上亿元。 因此，部分车企将事故紧急呼叫与车载娱乐系统共用通信链路，却没有设置欠费豁免机制。还有车企将紧急呼叫与道路救援等服务打包出售，免费期结束后，消费者需要自",
+     "source": "虎嗅",
+     "zh": "救命电话，不该因欠费被“挂断”"
+    },
+    {
+     "title": "发行价八倍于市价，江西银行37亿定增引关注",
+     "link": "https://www.huxiu.com/article/4909977.html?f=rss",
+     "pubDate": "Tue, 01 Dec 2026 18:54:49 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：曾令俊 近日，江西银行（01916.HK）正式披露定向增发定价结果，这笔该行上市以来规模最大的股权融资方案终于揭开面纱。 根据公告，本次定增内资股发行价格定为每股4元人民币，H股按定价当日港元兑人民币汇率中间价折算为每股4.67港元；合计发行规模不超过9.3亿股，按上限计算募集资金总额约37亿元，扣除发行费用后将全部用于补充核心一级资本。 真正将这笔融资推向焦点的，是其定价呈现出的双向反差：一面是相对于账面净资产的深度折价，另一面是相对于二级市场价格的超高溢价。 华辉创富投资总经理袁华明对界面新闻记者说，这种融资方式是阶段性常态，但是不应该成为长期现象，",
+     "source": "虎嗅",
+     "zh": "发行价八倍于市价，江西银行37亿定增引关注"
+    },
+    {
+     "title": "具身智能挤了一年泡沫，还剩什么？",
+     "link": "https://www.tmtpost.com/8224024.html",
+     "pubDate": "Tue, 01 Dec 2026 18:51:44 +0800",
+     "summary": "已有30家公司倒下，接下来只会更多。",
+     "source": "钛媒体",
+     "zh": "具身智能挤了一年泡沫，还剩什么？"
+    },
+    {
+     "title": "Investigation: Nvidia favored business as usual over US rules to limit China; $800M+ of chips went to Megaspeed after Nvidia added it to a \"block list\" in 2025 (New York Times)",
+     "link": "https://www.techmeme.com/261201/p13#a261201p13",
+     "pubDate": "Tue, 01 Dec 2026 05:50:43 -0500",
+     "summary": "New York Times : Investigation: Nvidia favored business as usual over US rules to limit China; $800M+ of chips went to Megaspeed after Nvidia added it to a &ldquo;block list&rdquo; in 2025 &nbsp; &mdash;&nbsp; The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed t",
+     "source": "Techmeme",
+     "zh": "Investigation: Nvidia favored business as usual over US rules to limit China; $800M+ of chips went to Megaspeed after Nvidia added it to a \"block list\" in 2025 (New York Times)"
+    },
     {
      "title": "PICO Space Pro 头显渲染图与规格曝光：采用独立计算单元设计、搭骁龙 8 Elite Gen 5 处理器",
      "link": "https://www.ithome.com/1/035/287.htm",
@@ -1810,36 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "电网每分钟被“攻击”一下，他们顺着电线抓到了“凶手”"
     },
     {
-     "title": "告别“连接政府”，走向“智能体政府”",
-     "link": "https://www.huxiu.com/article/4909968.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 18:37:02 +0800",
-     "summary": "本文来自微信公众号： 数旗智酷 ，作者：唐鹏 十年前，“互联网+政务”兴起之时，整个数字世界仍然沉浸在一种开放、自由、平等、共享的乐观想象之中。互联网被理解为平权的媒介，网络被认为能够削弱层级、打破垄断，可以为普通人发声降低表达的门槛。Web2.0所许诺的，不只是信息传输效率的提高，更是参与主体的扩张：人人可以发布，人人可以连接，人人可以在公共空间中留下声音。“网络民主”、“草根平等”、“开放政府”共享着同一种时代情绪——只要连接足够广泛，信息足够透明，权力就会受到更多监督，社会也会变得更平等。 这种想象并非全然虚假。移动互联网、社交媒体平台以及智能手机的普及，为“互联网+政务”的体验、价值以",
-     "source": "虎嗅",
-     "zh": "告别“连接政府”，走向“智能体政府”"
-    },
-    {
      "title": "上海交警启用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，部分车主称被罚 200 元、扣 3 分",
      "link": "https://www.ithome.com/1/035/247.htm",
      "pubDate": "Tue, 01 Dec 2026 10:35:44 GMT",
      "summary": "IT之家 12 月 1 日消息，近期有不少网友称上海交警开始利用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，例如一位网友称自己被罚款 200 元、扣 3 分，交警向其“当面提供了龙门架摄像头拍摄的照片证据”。 IT之家注意到，此前最高法发布指导性案例，明确车载辅助驾驶系统不能代替驾驶人成为驾驶主体，驾驶人激活车载辅助驾驶功能后，仍是实际执行驾驶任务的人，负有确保行车安全的责任。开车时使用“智驾”，仍需驾驶人全程保持专注，时刻留意路况车况，不能分心、疲劳驾驶。 相关阅读： 《 辅助驾驶≠自动驾驶：高速上方向盘脱手用“智驾”男子被处罚 》",
      "source": "IT之家",
      "zh": "上海交警启用摄像头查处“使用辅助驾驶时双手脱离方向盘”行为，部分车主称被罚 200 元、扣 3 分"
-    },
-    {
-     "title": "中餐申遗成功，我们的四季三餐，凭什么成了人类非遗？",
-     "link": "https://www.huxiu.com/article/4909964.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 18:34:04 +0800",
-     "summary": "本文来自微信公众号： 地道风物 ，图片编辑：=G，作者：风物君，原文标题：《中餐申遗成功！我们的四季三餐，凭什么成了人类非遗？》 在中国，仿佛一切都和吃有关。 受欢迎叫吃香，嫉妒叫吃醋，占便宜叫吃豆腐，谋生叫混口饭吃，有本事的人吃得开，惹了祸的人吃不了兜着走。见面有接风，送别要饯行，出生有满月酒，毕业有散伙饭，就连对待仇人都可以摆下一桌鸿门宴。 如今，中国人吃饭这件事，真成了人类非物质文化遗产了。 今天的联合国教科文组织第21届非遗大会上，中国申报的“中餐”项目正式列入人类非物质文化遗产代表作名录。 翻开申报文件，你可以看到北京烤鸭、柳州螺蛳粉、过桥米线、金华火腿等菜品小吃的制作技艺，也可以看",
-     "source": "虎嗅",
-     "zh": "中餐申遗成功，我们的四季三餐，凭什么成了人类非遗？"
-    },
-    {
-     "title": "“宫斗”开始了，黄仁勋连发两记大招",
-     "link": "https://www.huxiu.com/article/4909894.html?f=rss",
-     "pubDate": "Tue, 01 Dec 2026 18:32:13 +0800",
-     "summary": "本文来自微信公众号： 字母AI ，作者：小金牙，编辑：王靖，题图来自：AI生成 黄仁勋刚&ldquo;回宫&rdquo;七天，英伟达内部的权力变化已初见端倪。 黄仁勋身陷丑闻后，英伟达专门设了一个首席合规官的岗位，原定向董事会的提名与公司治理委员会汇报。11月30日，公司改了说法，这个人今后要向董事会和黄仁勋汇报。原本向软件工程高级副总裁汇报的首席安全官，也改为直接向黄仁勋汇报。 另一边，英伟达董事会可能要换人的消息，也不出意外地传来了。 黄仁勋在自己创办的公司当了33年CEO，一出事，几天之内就被切割了出去。如今&ldquo;熹妃回宫&rdquo;，他要是想让自己坐得更稳一点，免得下次再遇上",
-     "source": "虎嗅",
-     "zh": "“宫斗”开始了，黄仁勋连发两记大招"
     },
     {
      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
@@ -1882,14 +1938,6 @@ window.INDUSTRY_DATA = {
      "zh": "7万店之后，零食赛道是“印钞机”还是“绞肉机”？"
     },
     {
-     "title": "百度开始分红了，工程师还在出走",
-     "link": "https://www.tmtpost.com/8223836.html",
-     "pubDate": "Tue, 01 Dec 2026 18:17:46 +0800",
-     "summary": "分红是答案，还是止痛药？",
-     "source": "钛媒体",
-     "zh": "百度开始分红了，工程师还在出走"
-    },
-    {
      "title": "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027 (Kif Leswing/CNBC)",
      "link": "https://www.techmeme.com/261201/p10#a261201p10",
      "pubDate": "Tue, 01 Dec 2026 05:15:02 -0500",
@@ -1898,36 +1946,12 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027 (Kif Leswing/CNBC)"
     },
     {
-     "title": "At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more (Bloomberg)",
-     "link": "https://www.techmeme.com/261201/p9#a261201p9",
-     "pubDate": "Tue, 01 Dec 2026 05:10:02 -0500",
-     "summary": "Bloomberg : At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more &nbsp; &mdash;&nbsp; Nvidia Corp. is set to unveil a raft of artificial intelligence advances, including data center computers desig",
-     "source": "Techmeme",
-     "zh": "At GTC in Washington, Nvidia touts new AI servers designed for space, a deal to have Foxconn make some systems in Houston, new AI safety software, and more (Bloomberg)"
-    },
-    {
      "title": "英伟达发现 Groq 3 LPX 意外适合量子计算：量子纠错解码性能接近提升 14 倍、准确率提升 5 倍",
      "link": "https://www.ithome.com/1/035/214.htm",
      "pubDate": "Tue, 01 Dec 2026 10:07:09 GMT",
      "summary": "IT之家 12 月 1 日消息，英伟达在 GTC 华盛顿峰会上宣布，其 Groq 3 LPX 系统在量子纠错解码领域取得大幅突破。 据介绍，该方案在运行量子纠错解码算法时，准确率最高提升 5 倍，性能接近提升 14 倍。英伟达称，这些算法是构建实用化量子超级计算机所需的关键技术之一。 目前，业界预计，具备容错能力的量子计算机需要使用数万至数百万个存在噪声的物理量子比特。量子纠错技术需要通过解码算法识别并处理错误，而如何同时实现高准确率和低延迟，一直是相关技术发展的瓶颈。 英伟达表示，Groq 3 LPX 最初面向推理任务设计，此次研究发现其也适用于量子纠错解码。使用该系统进行解码，可使运行具有",
      "source": "IT之家",
      "zh": "英伟达发现 Groq 3 LPX 意外适合量子计算：量子纠错解码性能接近提升 14 倍、准确率提升 5 倍"
-    },
-    {
-     "title": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia (John Reynolds/Tech.eu)",
-     "link": "https://www.techmeme.com/261201/p8#a261201p8",
-     "pubDate": "Tue, 01 Dec 2026 04:15:00 -0500",
-     "summary": "John Reynolds / Tech.eu : Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a &euro;40M+ Series B led by Lazard Elaia &nbsp; &mdash;&nbsp; Reonic's platform is geared for installers so teams can spend less time on administration and ",
-     "source": "Techmeme",
-     "zh": "Berlin-based Reonic, which uses AI to help solar and heat pump installers quote, design, and manage projects, raised a €40M+ Series B led by Lazard Elaia (John Reynolds/Tech.eu)"
-    },
-    {
-     "title": "France-based Quandela, which builds quantum computers using particles of light to encode information, raised €130M led by ALC Capital, Firgun, and Equans (Leo Marchandon/Reuters)",
-     "link": "https://www.techmeme.com/261201/p7#a261201p7",
-     "pubDate": "Tue, 01 Dec 2026 04:01:39 -0500",
-     "summary": "Leo Marchandon / Reuters : France-based Quandela, which builds quantum computers using particles of light to encode information, raised &euro;130M led by ALC Capital, Firgun, and Equans &nbsp; &mdash;&nbsp; French quantum computing company Quandela has raised &euro;130 million ($143 million) to expa",
-     "source": "Techmeme",
-     "zh": "France-based Quandela, which builds quantum computers using particles of light to encode information, raised €130M led by ALC Capital, Firgun, and Equans (Leo Marchandon/Reuters)"
     },
     {
      "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
@@ -1944,30 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 透露这些应用是在 AI 智能体帮助下开发的。它们将提供在线版本，计划针对惠普设备推出原生版本。亚马逊与惠普合作在 AI PC 上本地运行较低需求的任务，将更复杂的请求发送至云端以降低运营成本。企业能为员工部署这些新应用，无需额外付费，但员工必须订阅 AWS ",
      "source": "Solidot",
      "zh": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软"
-    },
-    {
-     "title": "Hetzner Inference API",
-     "link": "https://www.hetzner.com/ai/inference-api/",
-     "pubDate": "Tue, 01 Dec 2026 08:51:47 +0000",
-     "summary": "Article URL: https://www.hetzner.com/ai/inference-api/ Comments URL: https://news.ycombinator.com/item?id=50712416 Points: 133 # Comments: 45",
-     "source": "Hacker News",
-     "zh": "Hetzner Inference API"
-    },
-    {
-     "title": "Bob's Company",
-     "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
-     "pubDate": "Tue, 01 Dec 2026 08:46:34 +0000",
-     "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 38 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "Bob's Company"
-    },
-    {
-     "title": "GPSR 上线后德国站广告 CPA 涨了四成，是合规标签拖累了转化吗？",
-     "link": "https://www.baijing.cn/question/639100",
-     "pubDate": "Tue, 01 Dec 2026 08:29:16 +0000",
-     "summary": "我们做欧洲户外照明，SKU 六十多个，团队八个人，主投德国和法国站，月广告预算大概 1.8 万欧元，Google Shopping 和 Meta 都在跑。GPSR 生效后按要求补了欧盟责任人信息、贴了合规标签，德国站 CPA 从 12 欧左右涨到 17 欧，转化率掉了将近三成，法国站反而没这么明显。已经试过换主图、加合规说明文案、把责任人信息放到详情页显眼位置，也调整过受众和出价，效果都不大。现在卡在不确定是合规信息影响了点击后的信任感，还是审核变严导致展示位置变差。想问问做德国站的同行，你们 GPSR 之后 CPA 有没有类似变化，判断问题出在合规层面还是投放层面的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "GPSR 上线后德国站广告 CPA 涨了四成，是合规标签拖累了转化吗？"
     }
    ]
   },
@@ -1977,6 +1977,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple @ Work Podcast: Mount Thor wants to build the Apple cloud",
+     "link": "https://9to5mac.com/2026/12/01/mount-thor-wants-to-build-the-apple-cloud/",
+     "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+     "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organiza",
+     "source": "9to5Mac",
+     "zh": "Apple @ Work Podcast: Mount Thor wants to build the Apple cloud"
+    },
     {
      "title": "Apple claims in court filing that OpenAI stole 481 trade secrets",
      "link": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
@@ -2208,14 +2216,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple’s Mac lineup is stronger than ever this year, largely thanks to the new MacBook Neo. If you’re deciding between the MacBook Neo and the MacBook Air this holiday season, here’s everything you need to know. MacBook Neo 256GB: $599 (Reg. $699) MacBook Neo 512GB with Touch ID: $699 (Reg. $799) 13-",
      "source": "9to5Mac",
      "zh": "MacBook Neo vs MacBook Air: Which should you buy right now?"
-    },
-    {
-     "title": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion",
-     "link": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
-     "pubDate": "Mon, 30 Nov 2026 23:33:41 +0000",
-     "summary": "Users in the US looking to expand their digital movie and TV show collections can now take advantage of this year’s holiday promotion in the Apple TV app, with a different deal every day for the next 18 days. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion"
     }
    ]
   },
@@ -2225,6 +2225,126 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Victrex Non-GAAP EPS of 41.50p, revenue of £314.8M; gives FY2027 outlook",
+     "link": "https://seekingalpha.com/news/4677784-victrex-non-gaap-eps-of-4150p-revenue-of-3148m-gives-fy2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 06:07:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Victrex Non-GAAP EPS of 41.50p, revenue of £314.8M; gives FY2027 outlook"
+    },
+    {
+     "title": "AM Markets Need to Know: Burry bets, Claude flags crypto risks, and more",
+     "link": "https://seekingalpha.com/news/4677783-am-markets-need-to-know-burry-bets-claude-flags-crypto-risks-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 06:02:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AM Markets Need to Know: Burry bets, Claude flags crypto risks, and more"
+    },
+    {
+     "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+     "link": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html",
+     "pubDate": "Tue, 01 Dec 2026 11:00:01 GMT",
+     "summary": "Lawmakers worry an affair the Nvidia CEO had may have jeopardized U.S. national security and artificial intelligence dominance.",
+     "source": "CNBC",
+     "zh": "Jensen Huang faces a tightrope walk before Congress amid spy scandal"
+    },
+    {
+     "title": "Ford to end vehicle production at Cologne Niehl in June 2028 amid cost pressures, cutting ~2,300 roles",
+     "link": "https://seekingalpha.com/news/4677782-ford-to-end-vehicle-production-at-cologne-niehl-in-june-2028-amid-cost-pressures-cutting-2300-roles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 05:58:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ford to end vehicle production at Cologne Niehl in June 2028 amid cost pressures, cutting ~2,300 roles"
+    },
+    {
+     "title": "“冲存款”被叫停！银行内部存款考核写进“罚单”",
+     "link": "https://wallstreetcn.com/articles/3787089",
+     "pubDate": "Tue, 01 Dec 2026 18:58:31 +0800",
+     "summary": "一家银行的存款增长了，通常被视为经营向好的信号。 但如果这笔钱从未真正“进来”过呢？ 客户存入，拿存单质押贷款，贷款再存入，循环几次，存贷两端同步放大——每一步单独看都是真实交易，但资金始终在银行体系内转圈，没有一分钱流向实体经济。这不是个别员工的小动作，背后往往有一张层层下达的考核表。 2026年，监管的罚单直接指向了考核，指向了这个业界痼疾。 “违规下达考核指标” 今年1月，金监总局大连监管局对农业银行大连市分行及金州支行开出合计60万元“罚单”，金额不算大，但违规认定里有一句话值得注意：“在绩效考核体系外制定考核办法并设立存款时点性考评指标”。 5月6日，福建沙县农商行和大田县农信联社因",
+     "source": "华尔街见闻",
+     "zh": "“冲存款”被叫停！银行内部存款考核写进“罚单”"
+    },
+    {
+     "title": "Nvidia shares gain on AI partnerships at Washington event",
+     "link": "https://seekingalpha.com/news/4677776-nvidia-shares-gain-on-ai-partnerships-at-washington-event?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 05:56:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nvidia shares gain on AI partnerships at Washington event"
+    },
+    {
+     "title": "【调研快报】宁波精达接待财通资管等7家机构调研",
+     "link": "http://stock.eastmoney.com/news/11064,202612013944196036.html",
+     "pubDate": "Tue, 01 Dec 2026 18:56:19 +0800",
+     "summary": "宁波精达 12月1日公告称， 11月19日至11月27日 接待财通资管 等7家机构 调研。 接待人员包括董事会秘书 蒋良波,证券事务代表 胡珂楠。 公司就以下问题进行了回复： 一、公司介绍 蒋良波介绍了公司三大业务板块,四大主要产品(换热器装备/高速精密压力机/微通道装备/模具)的行业细分市场核心地位及下游应用,三季度公司和瑞士企业奥斯瓦尔德战略合作SOFC 和 SOEC 固体氧化物燃料 电池 装备、粉末冶金伺服装备及零部件等领域,同时公司继续贯彻装备出海和新技术新装备... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容",
+     "source": "东方财富股票",
+     "zh": "【调研快报】宁波精达接待财通资管等7家机构调研"
+    },
+    {
+     "title": "汇丰中国调整内地网点：加码财富管理旗舰行，网点总数两年减少近三成",
+     "link": "https://wallstreetcn.com/articles/3787088",
+     "pubDate": "Tue, 01 Dec 2026 18:54:54 +0800",
+     "summary": "12月1日，汇丰中国宣布在上海开设第三家财富管理旗舰网点。 新设的上海黄浦支行位于新天地东台里，首次设立面向高净值客户的“卓越理财·尊尚”服务专区，配备一对一服务团队。 汇丰中国示，自2024年1月首家财富管理旗舰行在上海开业以来，这类网点已增至16家，覆盖内地11个城市。未来三年，旗舰网点总数有望翻倍。 旗舰行的扩张，一部分来自原有网点的升级。 2025年，汇丰中国在杭州、广州、深圳、大连、北京和南京完成六家旗舰型支行改造。在上海，首家升级的徐家汇中心支行调低了柜台等交易区域的面积占比，留出独立空间，供客户与家人、理财经理共同讨论资产配置。 据悉，汇丰中国财富管理旗舰网点平均面积约1800平",
+     "source": "华尔街见闻",
+     "zh": "汇丰中国调整内地网点：加码财富管理旗舰行，网点总数两年减少近三成"
+    },
+    {
+     "title": "格科微：0.5微米2亿像素图像传感器产品实现量产出货",
+     "link": "http://finance.eastmoney.com/news/11134,202612013944196296.html",
+     "pubDate": "Tue, 01 Dec 2026 18:53:43 +0800",
+     "summary": "格科微 (688728.SH)公告称，近日，公司 0.5微米2亿像素图像 传感器 产品实现量产出货 。 截至公告发布日，公司5,000万像素图像 传感器 产品已累计实现出货超2亿颗，其中包含0.61微米、0.64微米、0.7微米、0.8微米、1.0微米等多个规格，被广泛应用于多个品牌客户海量机型的前后主摄。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "格科微：0.5微米2亿像素图像传感器产品实现量产出货"
+    },
+    {
+     "title": "陕天然气：拟1.88亿元收购铜川天然气51%股权",
+     "link": "http://finance.eastmoney.com/news/11219,202612013944200210.html",
+     "pubDate": "Tue, 01 Dec 2026 18:53:10 +0800",
+     "summary": "陕天然气 (002267.SZ)公告称，公司拟以现金方式收购控股股东陕西燃气集团所持 铜 川市 天然气 有限公司51%股权，交易价格为1.88亿元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "陕天然气：拟1.88亿元收购铜川天然气51%股权"
+    },
+    {
+     "title": "双杰电气：国家电网恢复公司投标资格",
+     "link": "http://finance.eastmoney.com/news/11215,202612013944195811.html",
+     "pubDate": "Tue, 01 Dec 2026 18:53:06 +0800",
+     "summary": "双杰电气 (300444.SZ)公告称，公司近日获悉，根据国家电网调整后的《供应商关系管理办法》，国家电网自2026年12月1日起恢复公司在系统内全部品类的投标资格(山东省内箱式变电站品类除外)。此前公司于2026年5月被暂停中标一年，后扩大处理至全部采购品类。本次调整后，公司可正常参与国家电网相关项目招标。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "双杰电气：国家电网恢复公司投标资格"
+    },
+    {
+     "title": "William O'Neil给予瑞芯微买进的初始评级",
+     "link": "http://finance.eastmoney.com/news/11219,202612013944195980.html",
+     "pubDate": "Tue, 01 Dec 2026 18:52:23 +0800",
+     "summary": "William O'Neil给予 瑞芯微 买进的初始评级。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "William O'Neil给予瑞芯微买进的初始评级"
+    },
+    {
+     "title": "晚报丨“多空对决”，特朗普考虑白宫入股英伟达；英伟达及合作伙伴拟在美生产最高5000亿美元AI基础设施；芯片租赁价据悉暴跌40%，“大空头”伯里：英伟达恐怕还要跌！黄仁勋即将参加问询",
+     "link": "http://hk.eastmoney.com/news/11617,202612013944199026.html",
+     "pubDate": "Tue, 01 Dec 2026 18:52:19 +0800",
+     "summary": "全球市场 港股市场： 12月1日，港股三大指数今日全线下跌，科网股、 半导体 硬件股走低形成拖累，尤其是恒生科技指数大幅收跌2.31%报3587点，恒生指数跌0.44%报22800点，国企指数跌0.42%报7676点。 具体盘面上，大型科网股走弱，美团跌4.2%，小米跌近4%， 京东 跌3.39%，腾讯跌2.56%， 阿里巴巴 跌1.85%；日前领衔大市上涨的存储 半导体 股、光 通信 概念股、 PCB 概念股等硬件股跌幅明显，其中， 东山精密 大跌超10%， 天数智芯 跌超6%， 中芯国际 、 华虹宏力 、 兆易创新 、 胜宏科技 皆有跌幅； AI应用 软件板块同样跌幅较大，其中， 中国软件",
+     "source": "东方财富股票",
+     "zh": "晚报丨“多空对决”，特朗普考虑白宫入股英伟达；英伟达及合作伙伴拟在美生产最高5000亿美元AI基础设施；芯片租赁价据悉暴跌40%，“大空头”伯里：英伟达恐怕还要跌！黄仁勋即将参加问询"
+    },
+    {
+     "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+     "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+     "pubDate": "Tue, 01 Dec 2026 10:50:00 GMT",
+     "summary": "As the market rallies, the central bank is more likely to prioritize its inflation problem",
+     "source": "MarketWatch",
+     "zh": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500."
+    },
+    {
+     "title": "美的集团领衔！券商12月金股出炉 这些股最受青睐",
+     "link": "http://finance.eastmoney.com/news/11137,202612013944195292.html",
+     "pubDate": "Tue, 01 Dec 2026 18:49:53 +0800",
+     "summary": "券商12月份的策略报告近日陆续披露，科技股被推荐的数量有所回升，行业配置整体趋于均衡。据不完全统计，目前已有 超170只标的 入围了当月的券商“金股”名单，获2家及以上券商推荐的金股共计25只。 推荐数量上， 美的集团 最受青睐，获5家券商推荐 ； 平高电气 、 药明康德 、 中航沈飞 、 贵州茅台 紧随其后，均获4家券商推荐。 赤峰黄金 、 科伦博泰生物 推荐数居前，均获3家券商推荐。行业分布上，上述个股分属 家用电器 、 电力 设备、 医药生物 、国防 军工 、 食品饮料 、 有色金属 等不同行业。 获2家券商推荐的标的共计18只，覆盖 通信 、 电子 、 农林牧渔 、 煤炭 、 计算机 ",
+     "source": "东方财富资讯",
+     "zh": "美的集团领衔！券商12月金股出炉 这些股最受青睐"
+    },
     {
      "title": "Earnings Snapshot: NIO Q3 revenue jumps 56% Y/Y to beat forecasts, Q4 revenue forecast falls short of consensus",
      "link": "https://seekingalpha.com/news/4677591-earnings-snapshot-nio-q3-revenue-jumps-60-yy-to-beat-forecasts-q4-revenue-forecast-falls-short-of-consensus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2242,84 +2362,20 @@ window.INDUSTRY_DATA = {
      "zh": "FAA moves to restrict Airbus A220 takeoffs in freezing fog over engine risk"
     },
     {
-     "title": "Toys are costlier this holiday season as oil shock weighs",
-     "link": "https://seekingalpha.com/news/4677683-toys-are-costlier-this-holiday-season-as-oil-shock-weighs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 05:38:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Toys are costlier this holiday season as oil shock weighs"
-    },
-    {
-     "title": "【调研快报】三友联众接待粤大基金等4家机构调研",
-     "link": "http://stock.eastmoney.com/news/11064,202612013944181938.html",
-     "pubDate": "Tue, 01 Dec 2026 18:36:22 +0800",
-     "summary": "三友联众 12月1日公告称， 12月1日 接待粤大基金 等4家机构 调研。 接待人员包括董事会秘书 邝美艳,投资者关系经理 赵升恒。 公司就以下问题进行了回复： 1.简单介绍公司的基本情况。 回复:公司是一家专业的集继电器及互感器研发、制造、销售为一体的高新技术企业、中国 电子 元件 百强企业,据中国 电子 元件 行业协会调研数据显示,公司在国内继电器领域的销售额排名前列。历经多年发展,公司已形成集技术研发、模具开发制造、设备开发制造、生产制造、售后服务为一体的全流程服... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容",
-     "source": "东方财富股票",
-     "zh": "【调研快报】三友联众接待粤大基金等4家机构调研"
-    },
-    {
-     "title": "艾比森：拟1亿元至2亿元回购公司股份",
-     "link": "http://finance.eastmoney.com/news/11215,202612013944182049.html",
-     "pubDate": "Tue, 01 Dec 2026 18:34:46 +0800",
-     "summary": "艾比森 (300389.SZ)公告称，公司董事会审议通过回购方案，拟以自有资金及/或自筹资金通过集中竞价方式回购部分A股股份，回购资金总额不低于1亿元且不超过2亿元，回购价格不超过15.37元/股。回购股份将用于维护公司价值及股东权益、员工持股计划或 股权激励 。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "艾比森：拟1亿元至2亿元回购公司股份"
-    },
-    {
-     "title": "通用电梯：拟2.31亿元收购凡贤电子60%股权",
-     "link": "http://finance.eastmoney.com/news/11215,202612013944182169.html",
-     "pubDate": "Tue, 01 Dec 2026 18:34:09 +0800",
-     "summary": "通用电梯 (300931.SZ)公告称，公司拟以现金2.31亿元收购苏州凡贤 电子 科技有限公司60%股权，交易对价为23,100万元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "通用电梯：拟2.31亿元收购凡贤电子60%股权"
-    },
-    {
-     "title": "民德电子：海外客户验证工作已完成 自今年9月起恢复批量出货",
-     "link": "http://finance.eastmoney.com/news/11215,202612013944183514.html",
-     "pubDate": "Tue, 01 Dec 2026 18:34:00 +0800",
-     "summary": "民德电子 在投资者关系活动中表示，作为公司现金奶牛业务，近年来AiDC业务保持稳健发展。目前，海外客户验证工作已完成，自今年9月起恢复批量出货。 未来，公司AiDC业务将保持相对稳健发展，维持较好的毛利率水平，为公司持续贡献稳定经营性现金流。此外，公司近期发布了新一代AI工业读码器及配套自研视觉工具平台VisionMate，可用于3C 电子 、 锂 电与 新能源 等行业的产线，有望为公司AiDC业务带来新的增长空间。 （文章来源：南方财经网）",
-     "source": "东方财富股票",
-     "zh": "民德电子：海外客户验证工作已完成 自今年9月起恢复批量出货"
+     "title": "头部厂商涨价声不断！MLCC概念逆市走强",
+     "link": "http://finance.eastmoney.com/news/11137,202612013944183826.html",
+     "pubDate": "Tue, 01 Dec 2026 18:35:02 +0800",
+     "summary": "MLCC （片式多层陶瓷电容）概念12月1日继续走强，板块中 双星新材 涨停； 昀冢科技 涨超10%； 厦门钨业 、 鸿远电子 、 宏达电子 、 深圳华强 等跟涨。至此， MLCC 板块指数实现3连阳，累计上涨21.5% 。 消息面上，国际 MLCC 大厂三星电机拒绝 苹果 希望降价的要求，成为市场关注的焦点。据财联社报道， 三星电机历史上首次坚持价格立场，拒绝了 苹果 希望MLCC降价的要求 。三星电机认为，除非 苹果 同意提高单价，否则为苹果分配专用产能几乎没有经济效益。 市场人士表示，三星电机拒绝苹果的降价要求，既反映了其对苹果收入依赖度降低，也反映了电容器市场格局的转变。 MLCC素有",
+     "source": "东方财富资讯",
+     "zh": "头部厂商涨价声不断！MLCC概念逆市走强"
     },
     {
      "title": "中材国际破净+股息率超6%！22只破净+高股息央企股揭秘",
      "link": "http://finance.eastmoney.com/news/1345,202612013944180939.html",
      "pubDate": "Tue, 01 Dec 2026 18:33:09 +0800",
      "summary": "建筑央企重估可期。 11月27日，国务院国资委党委委员、副主任李镇在中央企业专业化整合推进会上表示，中央企业要及时关注存在同质化竞争的情况，对业务重叠、产能过剩、低价竞争的板块，坚决合并精简。 国信证券 表示，国资委首次提出“坚决合并精简”，央企专业化整合有望提速，建筑、 钢铁 、 水泥 等地产链行业的同质化竞争有望缓解。建筑行业由 中字头 央企主导，产值利润率已从2015年的3.6%降至2025年的2.4%、八大建筑央企毛利率仅11%，“反内卷”的紧迫性最强； 钢铁 、 水泥 行业头部央企占据主导地位，并购与整合节奏有望加快。 国盛证券 直言，整合提效打开想象空间，建筑央企重估可期。该机构指",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "中材国际破净+股息率超6%！22只破净+高股息央企股揭秘"
-    },
-    {
-     "title": "Britain sets out defense finance plan to unlock private investment",
-     "link": "https://seekingalpha.com/news/4677780-britain-sets-out-defense-finance-plan-to-unlock-private-investment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 05:30:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Britain sets out defense finance plan to unlock private investment"
-    },
-    {
-     "title": "博隆技术：截至11月30日最新股东户数8625户，较上期减少1.64%",
-     "link": "http://stock.eastmoney.com/news/11111,202612013944179510.html",
-     "pubDate": "Tue, 01 Dec 2026 18:30:21 +0800",
-     "summary": "博隆技术 最新披露数据显示，截至11月30日公司股东户数为8625户，较上期(2026年11月20日) 减少144户，降幅为1.64% 。户均持有流通股数量 由上期的3898股上升至3963股， 户均持股金额 由上期的19.76万元减少至18.73万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
-     "source": "东方财富股票",
-     "zh": "博隆技术：截至11月30日最新股东户数8625户，较上期减少1.64%"
-    },
-    {
-     "title": "iShares iBonds Dec 2028 Term Corporate ETF declares monthly distribution of $0.0937",
-     "link": "https://seekingalpha.com/news/4677779-ishares-ibonds-dec-2028-term-corporate-etf-declares-monthly-distribution-of-00937?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 05:24:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares iBonds Dec 2028 Term Corporate ETF declares monthly distribution of $0.0937"
-    },
-    {
-     "title": "iShares iBonds Dec 2027 Term Corporate ETF declares monthly distribution of $0.0859",
-     "link": "https://seekingalpha.com/news/4677778-ishares-ibonds-dec-2027-term-corporate-etf-declares-monthly-distribution-of-00859?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 05:20:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares iBonds Dec 2027 Term Corporate ETF declares monthly distribution of $0.0859"
     },
     {
      "title": "S&P 500 bear market, AI defeats inflation? A fund manager&apos;s most &apos;outrageous&apos; 2027 predictions",
@@ -2338,12 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it."
     },
     {
-     "title": "英伟达一口气连发15篇公告，加码AI推理、太空算力与美国本土制造......",
-     "link": "https://wallstreetcn.com/articles/3787083",
-     "pubDate": "Tue, 01 Dec 2026 18:09:33 +0800",
-     "summary": "英伟达正将AI算力版图从地面延伸至太空，同时加快美国本土AI基础设施产业链布局。从轨道计算平台到芯片、服务器及数据中心配套设备，公司正推动AI基础设施向更广泛的产业环节延伸。 12月1日， 英伟达在华盛顿GTC大会期间密集发布6篇官方新闻稿及9篇技术与产业博客，涉及AI推理、开源模型、太空计算、机器人、能源、医疗和量子计算等领域。 其中，公司宣布与Cerebras达成多年战略合作，加速AI智能体推理；与SpaceX合作开发太空计算平台，推出面向太空数据中心的Vera Rubin NVL72计算平台；新一代Nemotron 4开源模型则预计于2027年初亮相。 在美国本土制造方面，英伟达也公布了",
-     "source": "华尔街见闻",
-     "zh": "英伟达一口气连发15篇公告，加码AI推理、太空算力与美国本土制造......"
+     "title": "英伟达最新人事安排引关注：新设首席合规官 要向黄仁勋汇报",
+     "link": "http://stock.eastmoney.com/news/11228,202612013944177083.html",
+     "pubDate": "Tue, 01 Dec 2026 18:07:48 +0800",
+     "summary": "美东时间周一， 英伟达 新设 首席合规官 一职，该岗位负责监管出口管制相关事务，人选确定后将向刚刚复职的CEO黄仁勋汇报。 眼下，黄仁勋即将接受美国国会就公司 海外业务 展开的质询。在公司治理问题正受到外界严格审视的当下，这一最新岗位的设立可能会引发有关公司治理独立性的争议，并受到国会议员和公司股东的更多关注。 英伟达 新设“首席合规官”岗位 美东时间周一， 英伟达 宣布新设首席合规官一职，负责统筹全公司合规事务，涵盖出口管制及贸易合规工作， 该岗位直接向CEO黄仁勋及董事会汇报 ——这与英伟达此前对该岗位的规划不同。 eToro亚太及中东首席分析师乔希·吉尔伯特评价称，这种汇报架构本身并非反",
+     "source": "东方财富资讯",
+     "zh": "英伟达最新人事安排引关注：新设首席合规官 要向黄仁勋汇报"
     },
     {
      "title": "免开模3D打印进产线，新品验证从1个月压至5天内",
@@ -2386,36 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "英伟达及合作伙伴计划在美国生产最高5000亿美元AI基础设施"
     },
     {
-     "title": "特朗普正认真考虑让美国政府入股英伟达",
-     "link": "http://finance.eastmoney.com/news/1345,202612013944153878.html",
-     "pubDate": "Tue, 01 Dec 2026 18:00:30 +0800",
-     "summary": "据报道，特朗普正认真考虑让白宫（美国政府）入股 英伟达 。 英伟达 盘前拉升，现涨2%。 相关报道 英伟达 及合作伙伴计划在美国生产最高5000亿美元AI基础设施 英伟达表示，公司计划与 台积电 、富士康、纬创、 康宁 、Lumentum、Coherent及Amkor等合作伙伴，在美国生产价值最高5000亿美元的AI基础设施。相关布局涵盖 半导体 制造、 先进封装 、服务器组装及AI 数据中心 建设。 英伟达与 SpaceX 合作 将Vera Rubin NVL72计算平台引入太空 英伟达宣布与 SpaceX 合作，将基于英伟达Vera Rubin NVL72系统开发太空计算平台，用于 Spa",
-     "source": "东方财富资讯",
-     "zh": "特朗普正认真考虑让美国政府入股英伟达"
-    },
-    {
-     "title": "12月1日龙虎榜复盘：福晶科技净买额居首",
-     "link": "http://stock.eastmoney.com/news/11783,202612013944153781.html",
-     "pubDate": "Tue, 01 Dec 2026 18:00:27 +0800",
-     "summary": "12月1日共有90只个股上榜龙虎榜，总上榜成交额193.30亿元。上榜个股中净买入额最高的是 福晶科技 ，三天累计净买入金额为6.37亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富资讯",
-     "zh": "12月1日龙虎榜复盘：福晶科技净买额居首"
-    },
-    {
      "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
      "link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
      "pubDate": "Tue, 01 Dec 2026 10:00:01 GMT",
      "summary": "The announcement reinforces Nvidia's role as the biggest corporate backer of open-weight models.",
      "source": "CNBC",
      "zh": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm"
-    },
-    {
-     "title": "最大城商行股价历史新高！市净率排名入围板块前五 当前板块估值什么水平？",
-     "link": "http://stock.eastmoney.com/news/11215,202612013944159026.html",
-     "pubDate": "Tue, 01 Dec 2026 17:52:03 +0800",
-     "summary": "今日（12月1日），城商行板块“市值一哥” 江苏银行 股价再度拉升，截至收盘，其收涨1.55%，盘中一度涨至13.80元，创 历史新高 。当前，其市净率达0.9倍，在 银行 板块中位居第五。 注： 江苏银行 近期股价持续走高（截至12月1日收盘） 股价再度创下新高，融资余额近日回升 近日， 银行 板块有所回撤，截至今日收盘，42只 银行 股近3日平均下跌1.62%，中位数跌幅达1.42%，88%的银行股收跌，仅有 青岛银行 、 常熟银行 、 青农商行 、 江苏银行 实现上涨， 苏农银行 获平盘。12月首日，江苏银行表现活跃，成为板块内首只在集体新高节奏暂歇后，再度刷出新高的银行股。 从资金面来",
-     "source": "东方财富资讯",
-     "zh": "最大城商行股价历史新高！市净率排名入围板块前五 当前板块估值什么水平？"
     },
     {
      "title": "三座大山压顶，铜价可能尚未见底！",
@@ -2432,38 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI投资的赢家标准正在改变。随着单纯追逐股价动量的策略遭遇重挫，盈利兑现、估值水平和研发能力正成为量化选股的新重点。 摩根士丹利量化团队在最新发布的报告中，对10月动量因子崩塌进行了复盘，并据此重构选股模型。 其核心思路是保留动量，但剥离容易受到资金流和市场情绪干扰的价格信号，将选股重心转向盈利修正、低估值和研发投入。 10月，标普500指数仅下跌0.9%，但市场内部经历了剧烈的风格切换：美国动量因子重挫13.4%，成长因子下跌14.8%，长期表现落后的低波因子则逆势上涨16.9%。这场调整同步波及美国、欧洲和日本，暴露出指数平静表象下高度集中的持仓结构。 这场冲击延续至11月。高盛高贝塔动量",
      "source": "华尔街见闻",
      "zh": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略"
-    },
-    {
-     "title": "极狐月销逼近4万辆，新车放量之后考验盈利",
-     "link": "https://wallstreetcn.com/articles/3787079",
-     "pubDate": "Tue, 01 Dec 2026 17:03:38 +0800",
-     "summary": "极狐的销量正在迈上新台阶，经营上的考验也随之变化。 12月1日，极狐公布11月销量为38504辆，同比增长51.63%，创品牌单月销量新高。其中，阿尔法T7销量为10321辆，首次突破万辆。 此前10月，极狐销量为26325辆。今年前10个月，其累计销量达到16.18万辆，同比增长45.51%。新车开始成为推动规模增长的重要力量。 这轮增长背后，是极狐产品覆盖面的扩大。 过去，极狐主要依靠少数纯电车型参与竞争，如今正通过不同尺寸、价格和补能方式的产品，争取更多家庭用户。今年以来，S3、问道V9、阿尔法T7等车型陆续投放，产品扩张从轿车延伸至SUV和MPV。 其中，阿尔法T7的意义不仅在于增加一",
-     "source": "华尔街见闻",
-     "zh": "极狐月销逼近4万辆，新车放量之后考验盈利"
-    },
-    {
-     "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
-     "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
-     "pubDate": "Tue, 01 Dec 2026 08:36:20 GMT",
-     "summary": "AI start-up’s announcement sparks security concerns from global cryptographers",
-     "source": "Financial Times",
-     "zh": "Anthropic discovers theoretical way to solve complex maths used in encryption"
-    },
-    {
-     "title": "Jaguar owner Tata Sons&apos; board backs IPO plan, setting up clash with majority shareholder",
-     "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-     "pubDate": "Tue, 01 Dec 2026 08:33:20 GMT",
-     "summary": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
-     "source": "CNBC",
-     "zh": "Jaguar owner Tata Sons&apos; board backs IPO plan, setting up clash with majority shareholder"
-    },
-    {
-     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-     "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-     "pubDate": "Tue, 01 Dec 2026 08:30:14 GMT",
-     "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
-     "source": "CNBC",
-     "zh": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat"
     }
    ]
   },

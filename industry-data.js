@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 16:51:53",
+ "generated_at": "2026/12/2 17:14:58",
  "recent_days": 7,
  "industries": [
   {
@@ -266,6 +266,14 @@ window.INDUSTRY_DATA = {
      "zh": "HiPEAC 2027 Sees Surge in Research Papers and Corporate Workshops"
     },
     {
+     "title": "Micron says it is largely out of mobile NAND as it bets on data center SSDs",
+     "link": "https://www.digitimes.com/news/a20261202VL231/micron-mobile-nand-dram-ssd.html",
+     "pubDate": "Wed, 2 Dec 2026 08:35:58 GMT",
+     "summary": "Micron Technology has all but exited the mobile NAND flash business, chairman and CEO Sanjay Mehrotra said on December 1, 2026. The move shows how the US memory maker is pulling capacity and engineering resources away from smartphone storage and putting them into the AI data center products where, i",
+     "source": "DIGITIMES",
+     "zh": "Micron says it is largely out of mobile NAND as it bets on data center SSDs"
+    },
+    {
      "title": "Prepared For The Quantum Age",
      "link": "https://semiengineering.com/prepared-for-the-quantum-age/",
      "pubDate": "Wed, 02 Dec 2026 08:03:17 +0000",
@@ -354,14 +362,6 @@ window.INDUSTRY_DATA = {
      "zh": "Marvell raises FY28 guidance to over US$22 billion, accelerates AI scale-up and Lumentum integration strategy"
     },
     {
-     "title": "US House passes BAAJA to speed AI data center power buildout",
-     "link": "https://www.digitimes.com/news/a20261202PD228/data-transmission-technology-fuel-demand.html",
-     "pubDate": "Wed, 2 Dec 2026 07:19:00 GMT",
-     "summary": "The US House of Representatives has passed the Bipartisan American Affordability and Jobs Act (BAAJA), a bill that would significantly streamline federal environmental reviews and accelerate interstate transmission construction, raising high expectations among energy companies and major technology f",
-     "source": "DIGITIMES",
-     "zh": "US House passes BAAJA to speed AI data center power buildout"
-    },
-    {
      "title": "Thales and Cisco to build European orbital datacentres",
      "link": "https://www.electronicsweekly.com/news/business/thales-and-cisco-to-build-european-orbital-datacentres-2026-12/",
      "pubDate": "Wed, 02 Dec 2026 07:00:46 +0000",
@@ -381,7 +381,7 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia announces orbiting datacentre",
      "link": "https://www.electronicsweekly.com/news/business/nvidia-announces-orbiting-data-centre-2026-12/",
      "pubDate": "Wed, 02 Dec 2026 06:13:37 +0000",
-     "summary": "Nvidia has announced Nvidia Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital datacentres. The platform helps expand computing capacity to orbit and turn […] The post Nvidia announces orbiting datacentre appeared first on Electro",
+     "summary": "NVIDIA has announced NVIDIA Space Computing, a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers. The platform helps expand computing capacity to orbit and […] The post Nvidia announces orbiting datacentre appeared first on Electronics",
      "source": "Electronics Weekly",
      "zh": "Nvidia announces orbiting datacentre"
     },
@@ -1298,22 +1298,6 @@ window.INDUSTRY_DATA = {
      "zh": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today"
     },
     {
-     "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-     "pubDate": "Wed, 02 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wr",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 2 – The Curious Case of Abell 35"
-    },
-    {
-     "title": "Shades of Autumn and Winter in Japan",
-     "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-     "pubDate": "Wed, 02 Dec 2026 05:01:00 +0000",
-     "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
-     "source": "NASA",
-     "zh": "Shades of Autumn and Winter in Japan"
-    },
-    {
      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
      "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
      "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
@@ -1336,14 +1320,6 @@ window.INDUSTRY_DATA = {
      "summary": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
      "source": "Space.com",
      "zh": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites"
-    },
-    {
-     "title": "NASA Launches Foundation Model to Support Medical Research",
-     "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-     "pubDate": "Tue, 01 Dec 2026 20:00:48 +0000",
-     "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-     "source": "NASA",
-     "zh": "NASA Launches Foundation Model to Support Medical Research"
     },
     {
      "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
@@ -1376,22 +1352,6 @@ window.INDUSTRY_DATA = {
      "summary": "Orbital data centers are one step closer to becoming a reality, clearing a major policy hurdle that opens the doors to millions of data centers in space. The post FCC OKs SpaceX Data Center Plan appeared first on Payload .",
      "source": "Payload",
      "zh": "FCC OKs SpaceX Data Center Plan"
-    },
-    {
-     "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-     "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-     "pubDate": "Tue, 01 Dec 2026 17:00:05 +0000",
-     "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers light",
-     "source": "NASA",
-     "zh": "What’s Up: December 2026 Skywatching Tips from NASA"
-    },
-    {
-     "title": "Hubble Spots Sea of Stars",
-     "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-     "pubDate": "Tue, 01 Dec 2026 16:13:32 +0000",
-     "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These H",
-     "source": "NASA",
-     "zh": "Hubble Spots Sea of Stars"
     },
     {
      "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
@@ -1448,14 +1408,6 @@ window.INDUSTRY_DATA = {
      "summary": "London-based Verra Space on Monday announced a $3M pre-seed led by Caffeinated Capital, with participation from Seedcamp. The post Verra Space Raises $3M Pre-Seed for Physics AI appeared first on Payload .",
      "source": "Payload",
      "zh": "Verra Space Raises $3M Pre-Seed for Physics AI"
-    },
-    {
-     "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-     "pubDate": "Tue, 01 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact"
     },
     {
      "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
@@ -1520,6 +1472,46 @@ window.INDUSTRY_DATA = {
      "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
      "source": "Spaceflight Now",
      "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
+    },
+    {
+     "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
+     "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
+     "pubDate": "Fri, 27 Nov 2026 15:35:22 +0000",
+     "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting […] The post Governments Invest $71.8B in Space Defense as Militarization of Space Accel",
+     "source": "SpaceNews",
+     "zh": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates"
+    },
+    {
+     "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
+     "link": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+     "pubDate": "Fri, 27 Nov 2026 14:52:40 +0000",
+     "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut"
+    },
+    {
+     "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
+     "link": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
+     "pubDate": "Thu, 26 Nov 2026 22:40:55 +0000",
+     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1… The post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040"
+    },
+    {
+     "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
+     "link": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
+     "pubDate": "Thu, 26 Nov 2026 17:53:00 +0000",
+     "summary": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United […] The post The ‘bare-knuckled’ future of life in space with Tim Marshall appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The ‘bare-knuckled’ future of life in space with Tim Marshall"
+    },
+    {
+     "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
+     "link": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
+     "pubDate": "Thu, 26 Nov 2026 01:27:58 +0000",
+     "summary": "The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040.",
+     "source": "Spaceflight Now",
+     "zh": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites"
     }
    ]
   },
@@ -1529,6 +1521,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Google upgrades Android security and scam protection features",
+     "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+     "pubDate": "Wed, 02 Dec 2026 03:54:02 -0500",
+     "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+     "source": "BleepingComputer",
+     "zh": "Google upgrades Android security and scam protection features"
+    },
     {
      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
      "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
@@ -1624,14 +1624,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine o",
      "source": "The Hacker News",
      "zh": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
-    },
-    {
-     "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-     "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-     "pubDate": "Tue, 01 Dec 2026 11:10:33 -0500",
-     "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-     "source": "BleepingComputer",
-     "zh": "Google lets users opt out of AI training on Search activity without disabling Search history"
     },
     {
      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
@@ -1730,6 +1722,86 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "广西洞穴，藏着未知古人类",
+     "link": "https://www.huxiu.com/article/4910276.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 17:09:26 +0800",
+     "summary": "本文来自微信公众号： 世界科学 ，作者：编译 昆仑蒂落 运用先进的古蛋白质组学、同位素分析、测年等技术，科学家只需区区几颗牙齿化石，就能还原出信息量巨大的古人类故事。 近期，有两组研究、三篇《自然》(Nature)论文揭示了曾活跃于我国岭南地区的一批古人类：32.4万~18.4万年前的直立人以及或许是丹尼索瓦人的神秘群体；10.5万~4.3万年前的丹尼索瓦人以及不晚于10.1万年前的未知人属成员。 8颗直立人牙齿+1颗神秘古人类牙齿 如果说智人代表人类演化史上“最高的山”，那么直立人(Homo erectus)无疑是“最长的河”。 大约200万年前，直立人从非洲起源；到170万年前，他们扩散至",
+     "source": "虎嗅",
+     "zh": "广西洞穴，藏着未知古人类"
+    },
+    {
+     "title": "百亿补贴打了个寂寞，京东外卖为何溃败？",
+     "link": "https://www.huxiu.com/article/4909549.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 17:00:00 +0800",
+     "summary": "据说现在京东内部，谁再在东哥面前提外卖，东哥就diao谁。 传言准不准确不好讲，但至少有两个事实是确定的。 一个是京东外卖的核心操盘手，京东本地生活业务负责人郭庆确认离职。 另一个是，现在京东外卖日均稳定在630-640万单，在三家合计的订单份额只有5%（美团7300万单，淘宝闪购4800万单。），已经跌回了去年4月初外卖大战开打前的水平。 一场烧掉了百亿现金的大战，居然是这么个结果收尾，搁谁身上都会难受。 这期视频，我们来聊聊东哥当时为何要开启一场错误的战争，京东又是如何从外卖大战脱身的。",
+     "source": "虎嗅",
+     "zh": "百亿补贴打了个寂寞，京东外卖为何溃败？"
+    },
+    {
+     "title": "赴大湾区置业改善居住，香港人首选这7个城市",
+     "link": "https://www.tmtpost.com/8225615.html",
+     "pubDate": "Wed, 02 Dec 2026 16:54:13 +0800",
+     "summary": "贝壳加码交易安全保障，支撑港澳客户需求。",
+     "source": "钛媒体",
+     "zh": "赴大湾区置业改善居住，香港人首选这7个城市"
+    },
+    {
+     "title": "巴菲特的10次关键出手",
+     "link": "https://www.huxiu.com/article/4910267.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 16:51:07 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：史正丞，题图来自：AI生成 一场往油罐里灌水的骗局，把美国运通送到了巴菲特面前。 一家糖果公司开价3000万美元，他坚持只付2500万美元，险些错过后来数十亿美元的利润。 一家他研究了几十年的保险公司，第一次买入赚了小钱，却因为卖得太早，看着大钱从眼前溜走。二十多年后，他等到了第二次机会。 巴菲特的投资生涯，远比&ldquo;买好公司，长期持有&rdquo;这八个字曲折。 2026年12月1日，96岁的巴菲特走完一生。留下的除了伯克希尔，还有一个值得反复研究的问题：他究竟靠哪些决定，把一家衰落的纺织厂，变成了万亿美元商业帝国？ 他自己曾给出过一个简朴的答案",
+     "source": "虎嗅",
+     "zh": "巴菲特的10次关键出手"
+    },
+    {
+     "title": "Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY (New York Times)",
+     "link": "https://www.techmeme.com/261202/p5#a261202p5",
+     "pubDate": "Wed, 02 Dec 2026 03:50:00 -0500",
+     "summary": "New York Times : Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY &nbsp; &mdash;&nbsp; A.I. agents bought about $20 million of items for their human owners over the busiest shopping week o",
+     "source": "Techmeme",
+     "zh": "Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday; Shopify says orders involving AI-assisted product discovery rose 560% YoY (New York Times)"
+    },
+    {
+     "title": "把字节的AI模型卖出“白菜价”，这家公司身价超210亿",
+     "link": "https://www.huxiu.com/article/4910265.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 16:45:15 +0800",
+     "summary": "本文来自微信公众号： 金角财经 ，作者：田羽 同样是用字节的AI模型生成视频，找字节官方要花1块钱一秒，换个平台，曾经最低只要3毛5。 靠着这样的打法，一款今年3月才上线的AI短剧制作工具，成了资本市场的宠儿。 据《晚点》报道，Liblib母公司演语科技近日又拿到近2亿美元融资，投后估值达到32亿美元，折合人民币超过210亿元。 就在今年6月，这家公司才刚完成由Granite Asia（原GGV纪源资本亚洲业务）、腾讯和顺为资本领投的3亿美元B+轮融资，当时的估值还是20.5亿美元。 不到半年，估值涨超50%，身价多了70多亿元。 资本看中的，很大程度上是演语科技旗下的AI视频制作工具LibT",
+     "source": "虎嗅",
+     "zh": "把字节的AI模型卖出“白菜价”，这家公司身价超210亿"
+    },
+    {
+     "title": "Keychron 推出游戏《KAZ》联名款 F6 Ultra SE 键盘，仅有 5 按键 1 旋钮",
+     "link": "https://www.ithome.com/1/035/781.htm",
+     "pubDate": "Wed, 02 Dec 2026 08:44:35 GMT",
+     "summary": "IT之家 12 月 2 日消息，《KAZ》是一款今年 7 月发行的街机风格 Roguelike 游戏， 仅需 4 个按键就能完成游戏操作 ，整体节奏明快，拥有迷幻霓虹的美术风格。 《KAZ》官方昨日正式宣布，其与 Keychron 合作打造的联名款 F6 Ultra SE 机械键盘开放订购。F6 Ultra SE 只配备了上下左右 4 个方向键、1 个空格键、1 个音量旋钮 。这也是 Keychron 继 F4 HE 8K 后的又一款“少键”键盘。 这一联名款 F6 Ultra SE 键盘支持三模连接， 搭载 Keychron Apex 线性红轴 ，支持机械触点轴体热插拔，拥有《KAZ》游戏风",
+     "source": "IT之家",
+     "zh": "Keychron 推出游戏《KAZ》联名款 F6 Ultra SE 键盘，仅有 5 按键 1 旋钮"
+    },
+    {
+     "title": "买家受够了AI商品图，卖家却用它提效95%",
+     "link": "https://www.huxiu.com/article/4910266.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 16:43:28 +0800",
+     "summary": "本文来自微信公众号： 亿邦动力 ，编辑：黄俊峰，作者：李金津 连买家秀都用AI造假了。 网购这么多年，消费者已经学会一套辨别“照骗”的办法。主图太漂亮，就去看详情页；详情页修得太过，就去翻评论区；卖家秀不可信，还有买家秀可参考。 但现在，最后一道防线也失效了。 双11前后，不少用户在小红书晒出自己的电商页面，商品图的模特五官精致、皮肤光滑，衣着没有一丝褶皱，甚至评论区里的“买家”也带着明显的AI感。 “从商品详情到评论都是AI图，这构成诈骗吗？”有人不禁发问。 不止于此，近日，多名博主指控服装品牌FPA官号盗用个人照片或商业作品，再通过AI“换衣”，将服装替换成自家商品。FPA随后致歉，称某部",
+     "source": "虎嗅",
+     "zh": "买家受够了AI商品图，卖家却用它提效95%"
+    },
+    {
+     "title": "DeepMind's Model for Cancer Therapies",
+     "link": "https://deepmind.google/models/gemma/cellgemma/",
+     "pubDate": "Wed, 02 Dec 2026 08:41:23 +0000",
+     "summary": "Article URL: https://deepmind.google/models/gemma/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50726701 Points: 26 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "DeepMind's Model for Cancer Therapies"
+    },
+    {
+     "title": "15999 元：PICO Space Pro 头显发布，头戴仅重 264g、双眼 8K 级 Micro-OLED 屏幕",
+     "link": "https://www.ithome.com/1/035/779.htm",
+     "pubDate": "Wed, 02 Dec 2026 08:40:18 GMT",
+     "summary": "IT之家 12 月 2 日消息，PICO 今日正式发布 Space Pro 头显。该产品主打轻量化设计，头戴仅重 264g，拥有双眼 8K 级 Micro-OLED 屏幕， 16GB+256GB 版本售价 15999 元 。 据介绍，这款头显的头戴部分仅重 264g，相比 PICO 4 Ultra 减重一半。机身采用镁铝合金一体化中框、碳纤维前盖 + 凯夫拉结构件，号称支持“舒适佩戴 2 小时”。 规格方面，该头显搭载双眼 8K 级 Micro-OLED 屏幕，单眼分辨率 3840*3552，PPI 可达 3875，覆盖 95% P3 广色域，刷新率 90Hz，峰值亮度 9000nits。支持",
+     "source": "IT之家",
+     "zh": "15999 元：PICO Space Pro 头显发布，头戴仅重 264g、双眼 8K 级 Micro-OLED 屏幕"
+    },
+    {
      "title": "AI变现的收银台不在对话框里，在对话框下面",
      "link": "https://www.tmtpost.com/8225917.html",
      "pubDate": "Wed, 02 Dec 2026 16:40:00 +0800",
@@ -1786,52 +1858,12 @@ window.INDUSTRY_DATA = {
      "zh": "首款车型上市三年半，吉利银河品牌全球累计销量突破 300 万台"
     },
     {
-     "title": "10档AI综艺集体押注，这车非上不可吗？",
-     "link": "https://www.tmtpost.com/8225915.html",
-     "pubDate": "Wed, 02 Dec 2026 16:33:00 +0800",
-     "summary": "与其盲目追风，不如寻找结合点。",
-     "source": "钛媒体",
-     "zh": "10档AI综艺集体押注，这车非上不可吗？"
-    },
-    {
      "title": "时代发展并不是持续向上的",
      "link": "https://www.huxiu.com/article/4907454.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 16:30:00 +0800",
      "summary": "时代不是线性向上发展的，而是充满波动的。",
      "source": "虎嗅",
      "zh": "时代发展并不是持续向上的"
-    },
-    {
-     "title": "马斯克最新访谈：人类文明将何去何从？",
-     "link": "https://www.huxiu.com/article/4910247.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 16:29:50 +0800",
-     "summary": "这篇对话编译自访谈节目《编码上帝》的首期内容。在近一小时的交流中，马斯克罕见地绕开了具体的财报与产品参数，而是从工程师的视角，系统阐述了他的世界观：人类意识的本质、宇宙模拟假说、与谷歌创始人拉里&middot;佩奇的理念决裂，以及当算力远超生物极限的数字智能出现后，人类文明将何去何从。本期内容来自 Tablet 杂志《编码上帝》播客，2026 年 12 月 1 日播出，原视频时长 59 分钟。 本文来自微信公众号： AGI 2050 ，编译：AGI 2050，原文标题：《马斯克最新访谈：人类或许只是超级 AI 的启动程序，但我仍站在&ldquo;人类队&rdquo;》，头图来自：AI生成 以下",
-     "source": "虎嗅",
-     "zh": "马斯克最新访谈：人类文明将何去何从？"
-    },
-    {
-     "title": "巴菲特的可乐与番茄酱",
-     "link": "https://www.huxiu.com/article/4910258.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 16:25:10 +0800",
-     "summary": "本文来自微信公众号： 涌流商业 ，作者：Priscilla 巴菲特去世前一周，格雷格·阿贝尔（Greg Abel）还和他一起吃着DQ雪糕，谈论生意。 六年前，2020年8月30日，巴菲特90岁生日当天，两人也是坐在奥马哈的办公室里，喝樱桃味可口可乐，吃冰淇淋，准备公布对日本五大商社的投资。 12月1日，伯克希尔宣布巴菲特去世，享年96岁。这些细节来自伯克希尔现任CEO阿贝尔悼念巴菲特的文章。可口可乐和DQ都是巴菲特喜欢的产品，也是为公司积累财富的生意。 1936年，幼年巴菲特从祖父的杂货铺里，用25美分的价格买来六瓶可口可乐，以每瓶5美分的价格卖给邻居，能赚5美分。 52年后，他大量买入可口可",
-     "source": "虎嗅",
-     "zh": "巴菲特的可乐与番茄酱"
-    },
-    {
-     "title": "“股神”巴菲特逝世，享年96岁：留下3774亿美元现金、6.1万倍收益，还有5笔失败投资的教训",
-     "link": "https://www.huxiu.com/article/4910256.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 16:20:57 +0800",
-     "summary": "本文来自微信公众号： 每经头条 ，编辑：金冥羽肖勇高涵易启江，作者：每经记者 当地时间12月1日，伯克希尔·哈撒韦（以下简称“伯克希尔”）发布公告，传奇投资者沃伦·巴菲特平静离世，享年96岁。 在伯克希尔首席执行官格雷格·阿贝尔的悼文中，有这样一幕：每年春天，数万名投资者涌向奥马哈，有人带着孩子，有人为拥有一只伯克希尔股票攒了很久的钱，而巴菲特似乎从不厌倦回答他们的问题。 这位被称为“奥马哈先知”的投资大师，留下了一份难以复刻的成绩单。伯克希尔2025年年报显示，1965年至2025年，公司每股市场价值复合年均增长率为19.7%，同期标普500指数（含股息）为10.5%；以1964年末为基数，",
-     "source": "虎嗅",
-     "zh": "“股神”巴菲特逝世，享年96岁：留下3774亿美元现金、6.1万倍收益，还有5笔失败投资的教训"
-    },
-    {
-     "title": "巴菲特，你学不会",
-     "link": "https://www.huxiu.com/article/4910255.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 16:20:56 +0800",
-     "summary": "本文来自微信公众号： 中国企业家杂志 ，作者：陈浩 那些同金钱、时间、错误，以及和他人相处的方式，或许是他更有价值的“遗产”。 当地时间12月1日，投资集团伯克希尔·哈撒韦宣布，沃伦·巴菲特离世，享年96岁。公司CEO格雷格·阿贝尔在悼文里写了一个很小的细节：就在前一周，两人还一边吃冰淇淋，一边谈生意。一个被全世界叫作“股神”的人，生命最后留下的公开场景，仍是一件工作。 悼念从世界各地涌来。 微软创始人比尔·盖茨说：“沃伦的离世令我心碎。他是我生命中最重要的人之一——既是挚友、良师，也是如父亲般的存在。” 苹果执行董事长库克写道：“沃伦・巴菲特是独一无二的。当别人还不看好苹果时，他却坚定地相信",
-     "source": "虎嗅",
-     "zh": "巴菲特，你学不会"
     },
     {
      "title": "TrendForce 数据：五大上市 NAND 闪存制造商 2026Q3 相关营收环比增长 25.2%",
@@ -1850,36 +1882,20 @@ window.INDUSTRY_DATA = {
      "zh": "9 部门：到 2030 年建成一批“AI + 城市治理”标志性创新工程"
     },
     {
-     "title": "国内卷不动了，中国航司开始去非洲寻找增量",
-     "link": "https://www.huxiu.com/article/4910254.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 16:18:07 +0800",
-     "summary": "本文来自微信公众号： 停机坪 ，作者：停机坪大表哥 11月28日下午，厦航MF807航班搭载214名旅客，从厦门高崎机场起飞，经过约11个半小时的飞行，抵达埃塞俄比亚首都亚的斯亚贝巴。 这是厦航成立以来开通的第一条非洲航线，也是福建第一条直飞非洲的定期客运航线。 就在一个月前，南航也开通了广州经长沙飞往亚的斯亚贝巴的航线，每周两班。 这两年，中国航空公司的航线版图不断向外延伸。尤其是在国内市场增长放缓、竞争日趋激烈的背景下，越来越多的航空公司开始把目光投向更远的地方。 中国民航下一轮增长的空间，究竟在哪里？ 1、 11月21日，民航局公布了今年10月份的主要生产指标。 其中有两组有意思的数据。",
-     "source": "虎嗅",
-     "zh": "国内卷不动了，中国航司开始去非洲寻找增量"
-    },
-    {
-     "title": "沃尔沃汽车 2026 年 9-11 月全球销量 150,919 辆，同比下降 17%",
-     "link": "https://www.ithome.com/1/035/768.htm",
-     "pubDate": "Wed, 02 Dec 2026 08:15:34 GMT",
-     "summary": "IT之家 12 月 2 日消息，沃尔沃汽车于当地时间 12 月 2 日宣布，2026 年 9 月至 11 月期间，其全球销量为 150,919 辆， 同比下降 17% 。 其中，纯电动车销量同比增长 28%，占总销量的 37%；插电式混动汽车占比则为 19%， 电动化车型合计贡献了 56% 的总销量 。 IT之家注意到，沃尔沃汽车首席商务官埃里克 · 塞弗林森（Erik Severinson）表示，面对充满挑战的市场环境，沃尔沃正因地制宜地调整各地销售策略。 在中国，与零售商合作，在两款中国专属车型推出前稳定业务 在美国，进一步转向将盈利能力置于销量之上，专注于基础业务健康的地区 在欧洲，利用",
-     "source": "IT之家",
-     "zh": "沃尔沃汽车 2026 年 9-11 月全球销量 150,919 辆，同比下降 17%"
-    },
-    {
-     "title": "任天堂推出星之卡比主题 Joy-Con 2 手柄控制器：与游戏一同在 2027 年 3 月 4 日发售，售价 10980 日元",
-     "link": "https://www.ithome.com/1/035/767.htm",
-     "pubDate": "Wed, 02 Dec 2026 08:13:19 GMT",
-     "summary": "IT之家 12 月 2 日消息，任天堂昨晚公布了《星之卡比》系列新作《星之卡比：跃然世界》，一同还推出了《星之卡比》主题 Joy-Con 2 手柄，均将于 2027 年 3 月 4 日正式发售。 这款 Joy-Con 2 手柄定价 10,980 日元 （IT之家注：现汇率约合 457.2 元人民币） ，适配 Nintendo Switch 2 主机，整体采用粉色外观，左右 Joy-Con 均印有星星图案，左侧手柄下方还加入了卡比形象，配套的两条腕带也采用特别设计。套装包含 Joy-Con 2 左右手柄各一个，以及专属腕带两条。 根据任天堂日本官网公告，《星之卡比：跃然世界》将登陆 Ninten",
-     "source": "IT之家",
-     "zh": "任天堂推出星之卡比主题 Joy-Con 2 手柄控制器：与游戏一同在 2027 年 3 月 4 日发售，售价 10980 日元"
-    },
-    {
      "title": "Documents detail how malfunctioning Waymos strain city resources in Austin, Phoenix, and San Francisco, with police and other city officials bearing the burden (Rebecca Heilweil/Fast Company)",
      "link": "https://www.techmeme.com/261202/p4#a261202p4",
      "pubDate": "Wed, 02 Dec 2026 02:25:01 -0500",
      "summary": "Rebecca Heilweil / Fast Company : Documents detail how malfunctioning Waymos strain city resources in Austin, Phoenix, and San Francisco, with police and other city officials bearing the burden &nbsp; &mdash;&nbsp; One early Saturday afternoon last December, a fire erupted at a neglected substation ",
      "source": "Techmeme",
      "zh": "Documents detail how malfunctioning Waymos strain city resources in Austin, Phoenix, and San Francisco, with police and other city officials bearing the burden (Rebecca Heilweil/Fast Company)"
+    },
+    {
+     "title": "Minimal dark mode styles for Hacker News",
+     "link": "https://antonz.org/hn-dark-mode/",
+     "pubDate": "Wed, 02 Dec 2026 07:16:12 +0000",
+     "summary": "Article URL: https://antonz.org/hn-dark-mode/ Comments URL: https://news.ycombinator.com/item?id=50726147 Points: 20 # Comments: 7",
+     "source": "Hacker News",
+     "zh": "Minimal dark mode styles for Hacker News"
     },
     {
      "title": "亚马逊发布其首个开放权重模型 Ergo",
@@ -1944,30 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们做印度市场短剧 App，团队 8 人，刚起量，日投放预算 800 美元左右，主要走 Meta 和 Google UAC。同一批剧，用国内剪辑的都市情感素材跑 CPI 约 0.35 美元，换成印度本地演员、印地语配音的素材反而涨到 0.6 美元，完播率也从 28% 掉到 15%。试过换配音、加本地节日元素、把前 3 秒改成家庭冲突开场，都没拉回来。现在卡在到底是素材文化接受度问题，还是投放定向和素材不匹配。想直接问：印度短剧素材的本地化，优先改剧情冲突点还是改演员和语言？",
      "source": "白鲸出海",
      "zh": "印度短剧 App 起量期，本地化素材转化差一半该怎么调？"
-    },
-    {
-     "title": "多语言客服SaaS在德国法国投Google Ads，CPA 62欧还能怎么降？",
-     "link": "https://www.baijing.cn/question/639117",
-     "pubDate": "Wed, 02 Dec 2026 06:16:57 +0000",
-     "summary": "我们做的是面向中小电商的多语言客服SaaS，德语、法语、西语界面都上了，团队8个人，刚进欧洲起量阶段，主投德国和法国，Google Ads加LinkedIn，月预算大概1.2万欧元。现在德国站注册CPA稳定在62欧左右，法国更高到75欧，试用转付费只有9%，比英国站低了快一半。试过把西语素材直接翻成德语投，点击率掉了四成；也试过收窄到电商垂直词，量太小撑不起预算。卡在本地化素材和落地页到底该按国家重做，还是按行业统一做，取舍拿不准。想直接问：德国法国这种CPA结构下，你们是先砍词还是先改落地页？",
-     "source": "白鲸出海",
-     "zh": "多语言客服SaaS在德国法国投Google Ads，CPA 62欧还能怎么降？"
-    },
-    {
-     "title": "Sources: Nvidia&apos;s supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments (Nikkei Asia)",
-     "link": "https://www.techmeme.com/261202/p3#a261202p3",
-     "pubDate": "Wed, 02 Dec 2026 01:15:03 -0500",
-     "summary": "Nikkei Asia : Sources: Nvidia's supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments &nbsp; &mdash;&nbsp; TAIPEI - An Nvidia supply chain already under severe financial pressure is suffering worse-than-expected dis",
-     "source": "Techmeme",
-     "zh": "Sources: Nvidia&apos;s supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments (Nikkei Asia)"
-    },
-    {
-     "title": "Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China (Isabel Vincent/CBS News)",
-     "link": "https://www.techmeme.com/261202/p2#a261202p2",
-     "pubDate": "Wed, 02 Dec 2026 01:00:12 -0500",
-     "summary": "Isabel Vincent / CBS News : Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China &nbsp; &mdash;&nbsp; A top Nvidia executive helped run a nearly $10.5 million lobbying effort aimed at urging fe",
-     "source": "Techmeme",
-     "zh": "Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China (Isabel Vincent/CBS News)"
     }
    ]
   },
@@ -1977,6 +1969,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Lego is finally letting people buy extra Smart Bricks for $30 each",
+     "link": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
+     "pubDate": "Wed, 02 Dec 2026 09:00:00 +0000",
+     "summary": "There's also a new $40 All-in-One Activator set that's not tied to Lego's existing Star Wars and Pokemon collabs.",
+     "source": "Engadget",
+     "zh": "Lego is finally letting people buy extra Smart Bricks for $30 each"
+    },
     {
      "title": "Global Oppo Reno17 and OnePlus Pad Go 2r appear on Geekbench",
      "link": "https://www.gsmarena.com/global_oppo_reno17_and_oneplus_pad_go_2r_appear_on_geekbench-news-75728.php",
@@ -2208,14 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple Wallet car keys keep expanding to new vehicle brands, and per evidence discovered by leaker Aaron Perris , Honda looks set to launch support soon. more…",
      "source": "9to5Mac",
      "zh": "Car Keys in Apple Wallet coming to major new vehicle brand soon"
-    },
-    {
-     "title": "Android 17 QPR3 Beta 5 rolling out for Pixel",
-     "link": "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-pixel/",
-     "pubDate": "Tue, 01 Dec 2026 21:41:03 +0000",
-     "summary": "Google is rolling out Android 17 QPR3 Beta 5 for Pixel devices today. more…",
-     "source": "9to5Google",
-     "zh": "Android 17 QPR3 Beta 5 rolling out for Pixel"
     }
    ]
   },
@@ -2226,52 +2218,148 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "【调研快报】中电环保接待杭州瀚石私募基金管理有限公司调研",
-     "link": "http://stock.eastmoney.com/news/11064,202612023945391528.html",
-     "pubDate": "Wed, 02 Dec 2026 16:42:09 +0800",
-     "summary": "中电环保 12月2日公告称， 12月2日 接待杭州瀚石私募基金管理有限公司 调研。 接待人员包括董事会秘书 许瑞青,证券专员 崔俊蝶。 公司就以下问题进行了回复： 一、董事会秘书介绍公司基本情况 二、互动交流 1、问:公司工程与运营服务业务如何统筹,未来业务结构优化方向如何? 答:公司业务涵盖工程与运营服务两大类,形成了 EP、EPC、BOT、EPCO、智慧化运维、高端 环保 装备定制等多元化、立体化商业模式,依托成熟的商业运营体系,打造了 环保 治理系统解决方案... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传",
-     "source": "东方财富股票",
-     "zh": "【调研快报】中电环保接待杭州瀚石私募基金管理有限公司调研"
+     "title": "黄仁勋听证风波逆转AI交易，美股盘前科技股走低，闪迪跌超5%，金油齐涨",
+     "link": "https://wallstreetcn.com/articles/3787163",
+     "pubDate": "Wed, 02 Dec 2026 17:09:20 +0800",
+     "summary": "黄仁勋国会作证后的争议表态令英伟达承压，全球股市自感恩节前的反弹势头转为回落；美债收益率突破5%，油价因地缘冲突连续第二日上涨。 美国国会议员就英伟达首席执行官黄仁勋的闭门作证发表措辞严厉的评论，质疑人工智能板块的修复基础，此前由AI交易重燃热情推动的全球股市涨势随即开始动摇。 美股盘前，科技股多数走低，英伟达跌超2%，Anthropic、美光科技跌近3%，英特尔跌超3%。迈威尔科技跌超8%，此前公布2027财年Q4指引低于分析师最高预期。 与此同时，布伦特原油日内涨幅达1.0%，报95.75美元/桶，波斯湾油轮再度遇袭加剧了市场对供应中断的担忧。 日经225指数收盘上涨0.5%，报60,63",
+     "source": "华尔街见闻",
+     "zh": "黄仁勋听证风波逆转AI交易，美股盘前科技股走低，闪迪跌超5%，金油齐涨"
     },
     {
-     "title": "英国2年期国债收益率升至4.970%，创两周新高",
-     "link": "http://finance.eastmoney.com/news/1351,202612023945392312.html",
-     "pubDate": "Wed, 02 Dec 2026 16:41:15 +0800",
-     "summary": "英国2年期国债收益率升至4.970%，创两周新高。 （文章来源：金十数据快讯）",
+     "title": "新宁物流：截至11月30日最新股东户数1.89万户，较上期增加0.79%",
+     "link": "http://stock.eastmoney.com/news/11111,202612023945408514.html",
+     "pubDate": "Wed, 02 Dec 2026 17:06:13 +0800",
+     "summary": "新宁物流 最新披露数据显示，截至11月30日公司股东户数为1.89万户，较上期(2026年11月20日) 增加149户，增幅为0.79% 。户均持有流通股数量 由上期的2.97万股下降至2.95万股， 户均持股金额 由上期的9.72万元增加至9.74万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
      "source": "东方财富股票",
-     "zh": "英国2年期国债收益率升至4.970%，创两周新高"
+     "zh": "新宁物流：截至11月30日最新股东户数1.89万户，较上期增加0.79%"
     },
     {
-     "title": "鼎熔岩：截至11月30日最新股东户数1.61万户，较上期增加3.21%",
-     "link": "http://stock.eastmoney.com/news/11111,202612023945390552.html",
-     "pubDate": "Wed, 02 Dec 2026 16:41:09 +0800",
-     "summary": "鼎熔岩 最新披露数据显示，截至11月30日公司股东户数为1.61万户，较上期(2026年11月20日) 增加500户，增幅为3.21% 。户均持有流通股数量 由上期的1.61万股下降至1.56万股， 户均持股金额 由上期的14.65万元增加至15.49万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
+     "title": "泓淋电力：截至11月30日最新股东户数2.27万户，较上期增加0.02%",
+     "link": "http://stock.eastmoney.com/news/11111,202612023945408459.html",
+     "pubDate": "Wed, 02 Dec 2026 17:06:13 +0800",
+     "summary": "泓淋电力 最新披露数据显示，截至11月30日公司股东户数为2.27万户，较上期(2026年11月20日) 增加5户，增幅为0.02% 。户均持有流通股数量 由上期的8061股下降至8060股， 户均持股金额 由上期的9.13万元增加至9.79万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保",
      "source": "东方财富股票",
-     "zh": "鼎熔岩：截至11月30日最新股东户数1.61万户，较上期增加3.21%"
+     "zh": "泓淋电力：截至11月30日最新股东户数2.27万户，较上期增加0.02%"
     },
     {
-     "title": "英伟达+SpaceX押注太空AI！太空算力或成航天新主线→",
-     "link": "http://finance.eastmoney.com/news/11215,202612023945392554.html",
-     "pubDate": "Wed, 02 Dec 2026 16:40:16 +0800",
-     "summary": "12月2日，A股再现震荡行情，科技领域分化明显， 商业航天 板块逆势走强。 截至收盘，板块中明智达“20cm”涨停， 天润科技 、 顺灏股份 、 通宇通讯 等多只概念股封死涨停板。 天润科技 日K线图 消息面上，12月1日， 英伟达 宣布推出专为太空环境打造的 Kyber Galaxy 人工智能 计算平台 ，并将与 SpaceX 合作，计划明年发射入轨。上月初，马斯克在巴伦投资大会上透露，与 英伟达 联合研发的首批Starmind预计2027年三季度启动发射，2028年达到可观体量，2029年进入大规模部署阶段。 从机构观点来看， 太空算力 概念被普遍看好。华福证券认为， 本轮航天板块的行情主",
+     "title": "上峰材料：截至11月30日最新股东户数3.55万户，较上期减少2.00%",
+     "link": "http://stock.eastmoney.com/news/11111,202612023945407872.html",
+     "pubDate": "Wed, 02 Dec 2026 17:06:05 +0800",
+     "summary": "上峰材料 最新披露数据显示，截至11月30日公司股东户数为3.55万户，较上期(2026年10月31日) 减少723户，降幅为2.00% 。户均持有流通股数量 由上期的2.68万股上升至2.73万股， 户均持股金额 由上期的34.33万元增加至35.00万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
      "source": "东方财富股票",
-     "zh": "英伟达+SpaceX押注太空AI！太空算力或成航天新主线→"
+     "zh": "上峰材料：截至11月30日最新股东户数3.55万户，较上期减少2.00%"
     },
     {
-     "title": "【调研快报】三佳科技接待边军等4家机构调研",
-     "link": "http://stock.eastmoney.com/news/11064,202612023945389932.html",
-     "pubDate": "Wed, 02 Dec 2026 16:40:07 +0800",
-     "summary": "三佳科技 12月2日公告称， 12月1日 接待边军 等4家机构 调研。 接待人员包括董事会秘书 夏军,证券事务代表 毕静,信息披露专员 王如梦。 公司就以下问题进行了回复： 首先公司董事会秘书夏军向来访人员简单介绍了公司的一些基本情况。公司成立于2000年4月,公司前身是原 电子 工业部所属4150、4963、4524三个 军工 厂,2002年1月在上交所主板上市,被誉为“中华模具第一股”。2025年1月,合肥产投集团旗下合肥市创新科技风险投资有限公司通过股权收购形式成为公司控... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发",
-     "source": "东方财富股票",
-     "zh": "【调研快报】三佳科技接待边军等4家机构调研"
+     "title": "赛力斯销量连续两月腰斩",
+     "link": "https://wallstreetcn.com/articles/3787175",
+     "pubDate": "Wed, 02 Dec 2026 17:04:22 +0800",
+     "summary": "赛力斯今年10月和11月合计卖出5.41万辆车，还不及去年11月一个月的5.81万辆。赛力斯12月2日公告产销快报显示，集团11月销售汽车27017辆，同比下降53.51%。此前10月销量为27037辆，同比下降50.29%。 集团11月同比少卖31096辆。其中，列在新能源汽车项下的“赛力斯汽车”销量从去年同期的51677辆降至21326辆，少卖30351辆，占集团当月同比减量的97.6%。 快报没有披露问界各款车11月的销量。从此前四个月的零售数据看，问界多了一款畅销的M6，最大的缺口却在M8。 按中国汽车工程学会车型销量榜的零售口径，今年7月至10月，M6从月销5428辆升至9130辆，",
+     "source": "华尔街见闻",
+     "zh": "赛力斯销量连续两月腰斩"
     },
     {
-     "title": "长飞光纤：股价近期波动较大 提示投资风险",
-     "link": "http://finance.eastmoney.com/news/11215,202612023945392763.html",
-     "pubDate": "Wed, 02 Dec 2026 16:39:21 +0800",
-     "summary": "每经AI快讯，12月2日， 长飞光纤 公告称，公司A股股票于2026年11月27日至12月1日连续三个交易日收盘价格涨幅偏离值累计超20%，属于股票交易异常波动情形，12月2日以涨停价收盘。截至2026年12月2日，公司A股滚动市盈率约38倍，自11月26日收盘以来累计涨幅约40.5%。经自查，公司主营业务、日常生产经营及经营环境未发生重大变化，不存在应披露而未披露的重大事项。当前 数据中心 建设仍处发展阶段，其未来资本开支及对公司主要产品的需求存在不确定性，可能对公司未来经营业绩产生影响，敬请广大投资者注意投资风险，理性决策，审慎投资。 （文章来源：每日经济新闻）",
+     "title": "时隔17个月再落子,建发摘得北京新宫槐房地块",
+     "link": "http://finance.eastmoney.com/news/11261,202612023945410925.html",
+     "pubDate": "Wed, 02 Dec 2026 17:03:11 +0800",
+     "summary": "时隔17个月，建发在新宫板块再度落子，观宸三期预期随之升温。12月2日，北京土地市场迎来12月首场出让，丰台区城乡一体化槐房村和新宫村旧村改造项目NY—030（北区）地块（以下简称“槐房030地块”）截至竞价环节结束，仅收到建发一家房企报名，该地块由 建发摘得 。 北京商报记者梳理发现，建发上一次在新宫拿地为2025年6月，当时其联合 中国金茂 摘得槐房02地块。加上本次成交地块，建发已在新宫板块累计斩获3宗地块，先后落地观宸一期、二期。市场普遍预期，槐房030地块将延续观宸项目的“基因”，打造观宸三期。业内人士分析，建发持续加码新宫，既是对区域发展前景与地块价值的认可，也依托于观宸、璟院项目",
      "source": "东方财富股票",
-     "zh": "长飞光纤：股价近期波动较大 提示投资风险"
+     "zh": "时隔17个月再落子,建发摘得北京新宫槐房地块"
+    },
+    {
+     "title": "意大利10月失业率 6.5%，预期6.3%，前值6.30%",
+     "link": "http://finance.eastmoney.com/news/1351,202612023945407654.html",
+     "pubDate": "Wed, 02 Dec 2026 17:02:31 +0800",
+     "summary": "意大利10月失业率 6.5%，预期6.3%，前值6.30%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "意大利10月失业率 6.5%，预期6.3%，前值6.30%"
+    },
+    {
+     "title": "迈威尔科技盘前跌超8%，此前公布2027财年Q4指引低于分析师最高预期",
+     "link": "http://stock.eastmoney.com/news/1611,202612023945407588.html",
+     "pubDate": "Wed, 02 Dec 2026 17:02:31 +0800",
+     "summary": "迈威尔科技 盘前跌超8%，此前公布2027财年Q4指引低于分析师最高预期。 （文章来源：哈富快讯）",
+     "source": "东方财富股票",
+     "zh": "迈威尔科技盘前跌超8%，此前公布2027财年Q4指引低于分析师最高预期"
+    },
+    {
+     "title": "iShares Government Money Market ETF declares monthly distribution of $0.0733",
+     "link": "https://seekingalpha.com/news/4678513-ishares-government-money-market-etf-declares-monthly-distribution-of-00733?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:59:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Government Money Market ETF declares monthly distribution of $0.0733"
+    },
+    {
+     "title": "iShares Enhanced Short-Term Bond Active ETF declares monthly distribution of $0.4036",
+     "link": "https://seekingalpha.com/news/4678509-ishares-enhanced-short-term-bond-active-etf-declares-monthly-distribution-of-04036?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:59:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Enhanced Short-Term Bond Active ETF declares monthly distribution of $0.4036"
+    },
+    {
+     "title": "AI下半程，“AI 转型链主”下沉到区域",
+     "link": "http://www.eeo.com.cn/2026/1202/1110645.shtml",
+     "pubDate": "Wed, 02 Dec 2026 16:57:45 +0800",
+     "summary": "放眼行业内外的既有探索，接入各类大模型、派驻工程师为客户构建业务“本体”的技术路径，已被美国数据分析公司Palantir用于服务大型商业与公共机构，并验证商业闭环的可行性；而通过地方国资参与、政府平台场景牵引与属地化服务布局，则进一步探索了产业AI转型的落地路径，推动大模型能力与区域产业需求相结合。",
+     "source": "经济观察网",
+     "zh": "AI下半程，“AI 转型链主”下沉到区域"
+    },
+    {
+     "title": "iShares 20+ Year Treasury Bond BuyWrite Strategy ETF declares monthly distribution of $0.1903",
+     "link": "https://seekingalpha.com/news/4678502-ishares-20-year-treasury-bond-buywrite-strategy-etf-declares-monthly-distribution-of-01903?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:55:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares 20+ Year Treasury Bond BuyWrite Strategy ETF declares monthly distribution of $0.1903"
+    },
+    {
+     "title": "iShares Investment Grade Corporate Bond BuyWrite Strategy ETF declares monthly distribution of $0.218887",
+     "link": "https://seekingalpha.com/news/4678501-ishares-investment-grade-corporate-bond-buywrite-strategy-etf-declares-monthly-distribution-of-0218887?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:55:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Investment Grade Corporate Bond BuyWrite Strategy ETF declares monthly distribution of $0.218887"
+    },
+    {
+     "title": "iShares Inflation Hedged Corporate Bond ETF declares monthly distribution of $0.1019",
+     "link": "https://seekingalpha.com/news/4678500-ishares-inflation-hedged-corporate-bond-etf-declares-monthly-distribution-of-01019?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:53:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Inflation Hedged Corporate Bond ETF declares monthly distribution of $0.1019"
+    },
+    {
+     "title": "TotalEnergies to buy Enerparc solar assets in Germany",
+     "link": "https://seekingalpha.com/news/4678499-totalenergies-to-buy-enerparc-solar-assets-in-germany?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:51:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "TotalEnergies to buy Enerparc solar assets in Germany"
+    },
+    {
+     "title": "光迅科技境外子公司将签最高3亿美元大单，股价连续四个交易日涨停",
+     "link": "http://www.eeo.com.cn/2026/1202/1110626.shtml",
+     "pubDate": "Wed, 02 Dec 2026 16:47:51 +0800",
+     "summary": "ALMAE出售的不是光模块，不是光芯片——它卖的是知识产权许可，即“使用技术的权利”。",
+     "source": "经济观察网",
+     "zh": "光迅科技境外子公司将签最高3亿美元大单，股价连续四个交易日涨停"
+    },
+    {
+     "title": "宁德时代、五菱押注百万辆级换电",
+     "link": "https://wallstreetcn.com/articles/3787178",
+     "pubDate": "Wed, 02 Dec 2026 16:40:43 +0800",
+     "summary": "12月1日，宁德时代与上汽通用五菱敲定换电合作，瞄准百万辆级规模。五菱先从送货车做起，跑城配的扬光L换电版计划明年初上市，华境品牌的首款家用换电车型计划在同年二季度亮相。 半个多月前，北汽极狐的两款换电车刚刚上市。宁德时代接着找五菱，看中的是另一批车主。五菱在签约当天公布的《2026宏光指数》显示，在其调研样本中，全年出车300天以上的车主占比从36.38%升至50.53%。 宁德时代正打算把站网往县乡铺，这些常年出车的司机，有机会成为新站开张后的第一批常客。 宁德时代过去是看有多少车，再决定建多少站。这样建站，开业就有车来，但站点稀疏，车主担心没地方换电，车企对开发换电车型也有顾虑。2024",
+     "source": "华尔街见闻",
+     "zh": "宁德时代、五菱押注百万辆级换电"
+    },
+    {
+     "title": "沐曦杨建：国产GPU最终只能活下来三家公司，竞争早已不止于单卡性能",
+     "link": "https://wallstreetcn.com/articles/3787174",
+     "pubDate": "Wed, 02 Dec 2026 16:36:36 +0800",
+     "summary": "国产GPU行业正在从芯片性能的单点竞争，转向算力、软件生态、集群能力和商业化交付的综合较量。 沐曦股份联合创始人、首席技术官兼首席软件架构师杨建在接受《福布斯中国》专访时给出了一个颇为直接的判断： 国产GPU最终可能只能容纳三家大型厂商，未进入前三的企业将很难继续参与核心市场竞争。 在他看来，随着英伟达将产品迭代周期压缩至约16至17个月，国产GPU厂商面临的研发投入和生态门槛同步抬升。未来竞争不再只是单卡性能的比拼，还包括推理响应速度、软件适配、集群建设和规模化交付能力。 技术进程方面， 杨建预计，国产GPU将在2026年进一步补齐大模型Decoding能力，2027年实现推理能力闭环，并在",
+     "source": "华尔街见闻",
+     "zh": "沐曦杨建：国产GPU最终只能活下来三家公司，竞争早已不止于单卡性能"
     },
     {
      "title": "机构调研丨半导体+CPO概念 这家公司正加快推进全球基地扩产 部分核心产品已获客户批量订单",
@@ -2282,52 +2370,20 @@ window.INDUSTRY_DATA = {
      "zh": "机构调研丨半导体+CPO概念 这家公司正加快推进全球基地扩产 部分核心产品已获客户批量订单"
     },
     {
-     "title": "iShares Interest Rate Hedged Corporate Bond ETF declares monthly distribution of $0.4177",
-     "link": "https://seekingalpha.com/news/4678498-ishares-interest-rate-hedged-corporate-bond-etf-declares-monthly-distribution-of-04177?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 03:28:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Interest Rate Hedged Corporate Bond ETF declares monthly distribution of $0.4177"
+     "title": "华为乾崑拿下了汉兰达",
+     "link": "https://wallstreetcn.com/articles/3787177",
+     "pubDate": "Wed, 02 Dec 2026 16:30:46 +0800",
+     "summary": "丰田的首款增程车，将是一辆用上华为乾崑智驾的汉兰达。 华尔街见闻12月2日从知情人士处获悉，广汽丰田汉兰达9X将搭载乾崑智驾、鸿蒙座舱、智能车云等华为智能汽车解决方案。就在11月27日，广汽丰田在广州车展上公布，第五代汉兰达定名为汉兰达9X，计划于2027年一季度全球首发。 这项合作意味着华为乾崑的合作车型，从铂智纯电轿车延伸到丰田在华经营多年的主力车系。汉兰达2009年引入国产，广汽丰田执行副总经理黄坚在车展上透露，其在华累计销量已超过150万辆。 华为此前已进入广汽丰田的供应商名单。今年3月上市的纯电轿车铂智7全系标配鸿蒙座舱，激光雷达版的辅助驾驶采用Momenta方案。换到汉兰达9X，华",
+     "source": "华尔街见闻",
+     "zh": "华为乾崑拿下了汉兰达"
     },
     {
-     "title": "iShares iBonds 1-5 Year Treasury Ladder ETF declares monthly distribution of $0.0809",
-     "link": "https://seekingalpha.com/news/4678497-ishares-ibonds-1-5-year-treasury-ladder-etf-declares-monthly-distribution-of-00809?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 03:27:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares iBonds 1-5 Year Treasury Ladder ETF declares monthly distribution of $0.0809"
-    },
-    {
-     "title": "iShares iBonds 1-5 Year High Yield and Income Ladder ETF declares monthly distribution of $0.1231",
-     "link": "https://seekingalpha.com/news/4678496-ishares-ibonds-1-5-year-high-yield-and-income-ladder-etf-declares-monthly-distribution-of-01231?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 03:27:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares iBonds 1-5 Year High Yield and Income Ladder ETF declares monthly distribution of $0.1231"
-    },
-    {
-     "title": "iShares iBonds 1-5 Year Corporate Ladder ETF declares monthly distribution of $0.0958",
-     "link": "https://seekingalpha.com/news/4678495-ishares-ibonds-1-5-year-corporate-ladder-etf-declares-monthly-distribution-of-00958?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 03:26:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares iBonds 1-5 Year Corporate Ladder ETF declares monthly distribution of $0.0958"
-    },
-    {
-     "title": "iShares Morningstar Multi-Asset Income ETF declares monthly distribution of $0.0723",
-     "link": "https://seekingalpha.com/news/4678494-ishares-morningstar-multi-asset-income-etf-declares-monthly-distribution-of-00723?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 03:26:07 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Morningstar Multi-Asset Income ETF declares monthly distribution of $0.0723"
-    },
-    {
-     "title": "iShares Russell 2000 BuyWrite ETF declares monthly distribution of $0.582874",
-     "link": "https://seekingalpha.com/news/4678493-ishares-russell-2000-buywrite-etf-declares-monthly-distribution-of-0582874?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 03:25:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "iShares Russell 2000 BuyWrite ETF declares monthly distribution of $0.582874"
+     "title": "伟伟道来｜谁将成为下一届美国大选的参选人",
+     "link": "http://www.eeo.com.cn/2026/1202/1110611.shtml",
+     "pubDate": "Wed, 02 Dec 2026 16:30:00 +0800",
+     "summary": "如果2028年的美国大选，是奥索夫与万斯代表两党参选，那将是两位80后的对决。",
+     "source": "经济观察网",
+     "zh": "伟伟道来｜谁将成为下一届美国大选的参选人"
     },
     {
      "title": "科创50午后拉升涨近2%，算力芯片爆发，“宁王”跌超3%，恒科指跌超1%，新能源汽车股集体调整",
@@ -2378,46 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "市场监管总局将强化重点领域反垄断监管执法"
     },
     {
-     "title": "SpaceX拟扩大自备电力！4.3GW燃料电池规划，折射北美AI缺电焦虑",
-     "link": "https://wallstreetcn.com/articles/3787168",
-     "pubDate": "Wed, 02 Dec 2026 16:00:22 +0800",
-     "summary": "SpaceX拟为德克萨斯州Starbase附近的AI数据中心配置约4.3GW的Bloom Energy燃料电池发电容量，这一规划不仅可能成为Bloom Energy迄今最大单一客户订单之一，更折射出北美AI基础设施建设中日趋紧迫的供电瓶颈。 据 华尔街见闻此前文章 ，该数据中心及配套发电设施的初期投资计划约为240亿美元。国联民生证券分析师樊程安吉在最新报告中认为，SpaceX转向燃料电池路线，核心驱动因素在于两点： 一是本地环境监管趋严，低排放方案竞争优势凸显；二是AI卫星业务加速推进，地面算力基础设施需要尽快就绪。 若上述规划最终落地，Bloom Energy在手公开合作框架将从现有的5.",
-     "source": "华尔街见闻",
-     "zh": "SpaceX拟扩大自备电力！4.3GW燃料电池规划，折射北美AI缺电焦虑"
-    },
-    {
-     "title": "DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距",
-     "link": "https://wallstreetcn.com/articles/3787173",
-     "pubDate": "Wed, 02 Dec 2026 16:00:19 +0800",
-     "summary": "12月2日，A股三大指数集体飘红， 华为昇腾概念成为盘面最大亮点 ，常山北明5连板，拓维信息、荣联科技、恒为科技等多股涨停，国产算力产业链集体走强。 板块走强背后，DeepSeek开源昇腾平台生产级推理代码成为重要催化剂。 12月1日，DeepSeek更新开源推理框架DeepInfer，首次披露昇腾950DT在DeepSeek V4.1 Flash线上真实流量下的运行数据与性能表现，表明国产算力已开始承接头部模型的实际推理需求。 华泰证券12月2日发布动态点评认为， 此次更新为国产算力生产部署提供了公开验证，也为评估昇腾在真实业务场景中的推理能力提供了重要依据。 不过，分口径测算显示，昇腾在低",
-     "source": "华尔街见闻",
-     "zh": "DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距"
-    },
-    {
-     "title": "ChatGPT四周年：44万亿美元市值与1.3万亿美元账单",
-     "link": "https://wallstreetcn.com/articles/3787169",
-     "pubDate": "Wed, 02 Dec 2026 15:54:52 +0800",
-     "summary": "ChatGPT上线四周年，美银Haim Israel团队发布题为“四年前的今天，世界变了”的主题报告，以60条数据和一张“转型图谱”勾勒出这场技术变革的经济代价。四年间， 全球股票市值增加44万亿美元 ，但支撑这一切的美国超大规模云厂商 资本开支到2027年将逼近1.3万亿美元 ，超过瑞士全年GDP。美银认为， 2022至2026年相当于把几十年压缩进了四年 。 美银这份由Haim Israel领衔、资金流分析师Michael Hartnett参与撰写的报告，用一组对比量化了变化的速度：2023年AI行业每180天才增加10亿美元累计收入，如今不到两天就能做到。生成式AI在美国用四年达到60%",
-     "source": "华尔街见闻",
-     "zh": "ChatGPT四周年：44万亿美元市值与1.3万亿美元账单"
-    },
-    {
-     "title": "京东个人智能体JoyAI App公测，履约网络如何带来差异化体验",
-     "link": "https://wallstreetcn.com/articles/3787172",
-     "pubDate": "Wed, 02 Dec 2026 15:44:16 +0800",
-     "summary": "12月1日，京东集团（ 09618.HK ）宣布旗下个人AI智能体JoyAI App开启邀请制公测，公测期间用户凭邀请码体验，也可使用网页版。安卓版已上架应用市场，iOS版仍在审核中。 京东介绍，这款产品的定位是“能办事的AI分身”，具备四类能力。 代下单覆盖购物、外卖、机票酒店等场景，智能体完成商品搜索和凑单后由用户确认购买；代打电话可完成订座、预约、传话并反馈结果；数字分身之间可以互相传话、确认时间；产品同时记录用户习惯和偏好，提供个性化提醒。 官方称，JoyAI已接入京东零售、物流、健康、外卖、家政、酒旅、养车等业务场景，外部接入滴滴、瑞幸咖啡、麦当劳、微信读书等第三方服务，底层为京东自",
-     "source": "华尔街见闻",
-     "zh": "京东个人智能体JoyAI App公测，履约网络如何带来差异化体验"
-    },
-    {
-     "title": "“别人贪婪我恐惧”，巴菲特的投资哲学，为何在今天更显珍贵？",
-     "link": "https://wallstreetcn.com/articles/3787165",
-     "pubDate": "Wed, 02 Dec 2026 15:37:57 +0800",
-     "summary": "沃伦· 巴菲特12月1日去世 ，享年96岁。这位在内布拉斯加州奥马哈生活了一辈子、把一家濒临倒闭的纺织厂做成市值逾万亿美元的伯克希尔-哈撒韦的老人，留下的不只是1580亿美元个人财富和480多亿美元慈善捐赠，更是一套与当下市场节奏格格不入的投资方法。 在零日期权、按小时交易、手机上下注选举和体育比赛已成日常的今天，在全球市场被算法和人工智能加速到以季度甚至以分钟计价的今天，这套方法看似过时，却在多个维度上比以往任何时候都更值得拿出来重读。《华尔街日报》12月1日的报道给出的判断是： 巴菲特的投资课不仅仍然适用，而且可能比以往更加必要。 去年12月，英国《卫报》在一篇报道中从巴菲特历年致股东信中",
-     "source": "华尔街见闻",
-     "zh": "“别人贪婪我恐惧”，巴菲特的投资哲学，为何在今天更显珍贵？"
-    },
-    {
      "title": "The six deals that shaped Warren Buffett’s career",
      "link": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1",
      "pubDate": "Wed, 02 Dec 2026 07:33:28 GMT",
@@ -2440,30 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "本报讯 （记者 袁传玺）天眼查App显示，近日，珠海稀宇极智科技有限公司成立，注册资本500万元，经营范围包括人工智能应用软件开发、人工智能基础软件开发、人工智能理论与算法软件开发等，由MiniMax关联公司上海稀宇极智科技有限公司全资持股。 （编辑 汪世军）",
      "source": "经济观察网",
      "zh": "珠海稀宇极智科技有限公司成立"
-    },
-    {
-     "title": "广州百度健康科技有限公司成立",
-     "link": "http://www.eeo.com.cn/2026/1202/1110450.shtml",
-     "pubDate": "Wed, 02 Dec 2026 15:26:15 +0800",
-     "summary": "本报讯 （记者 袁传玺）天眼查App显示，近日，广州百度健康科技有限公司成立，法定代表人为王俊峰，注册资本2000万元，经营范围含软件开发、医学研究和试验发展、健康咨询服务等。股东信息显示，该公司由北京百度网讯 科技有限公司全资持股。 （编辑 汪世军）",
-     "source": "经济观察网",
-     "zh": "广州百度健康科技有限公司成立"
-    },
-    {
-     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-     "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-     "pubDate": "Wed, 02 Dec 2026 06:43:32 GMT",
-     "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
-     "source": "CNBC",
-     "zh": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade"
-    },
-    {
-     "title": "Death of a law firm",
-     "link": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1",
-     "pubDate": "Wed, 02 Dec 2026 05:00:03 GMT",
-     "summary": "How a Wall Street legal empire imploded",
-     "source": "Financial Times",
-     "zh": "Death of a law firm"
     }
    ]
   },
@@ -2473,6 +2465,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Gaia has now spotted 26 hidden black holes by tracking stars",
+     "link": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+     "pubDate": "Wed, 02 Dec 2026 09:00:00 +0000",
+     "summary": "Dormant black holes are nearly impossible to spot. Europe’s Gaia observatory has just revealed 23 of the hidden beasts.",
+     "source": "Science News",
+     "zh": "Gaia has now spotted 26 hidden black holes by tracking stars"
+    },
     {
      "title": "3,600-year-old skeleton with arrowhead lodged in ribs is a 'highly remarkable and rare' Bronze Age burial, archaeologists say",
      "link": "https://www.livescience.com/archaeology/3-600-year-old-skeleton-with-arrowhead-lodged-in-ribs-is-a-highly-remarkable-and-rare-bronze-age-burial-archaeologists-say",
@@ -2696,14 +2696,6 @@ window.INDUSTRY_DATA = {
      "summary": "In early November, astronomers caught a nearby supernova. They soon realized it was something special and started scrambling to study it.",
      "source": "Science News",
      "zh": "A cosmically close supernova may spill the stellar explosion’s secrets"
-    },
-    {
-     "title": "Australia’s legless geckos evolved like snakes did",
-     "link": "https://www.sciencenews.org/article/legless-geckos-evolved-like-snakes",
-     "pubDate": "Wed, 25 Nov 2026 15:00:00 +0000",
-     "summary": "Pygopods — Australia’s limbless geckos — have taken an evolutionary path more like that of snakes than of other legless lizards.",
-     "source": "Science News",
-     "zh": "Australia’s legless geckos evolved like snakes did"
     },
     {
      "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",

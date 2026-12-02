@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/3 04:52:15",
+ "generated_at": "2026/12/3 05:12:22",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
+     "link": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
+     "pubDate": "Wed, 02 Dec 2026 20:58:04 +0000",
+     "summary": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses. The post Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions"
+    },
+    {
+     "title": "Guerrilla RF announces proposed public offering",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/guerrillarf-021226.shtml",
+     "pubDate": "Wed, 2 Dec 2026 20:51:08 GMT",
+     "summary": "Guerrilla RF Inc (GRF) of Greensboro, NC, USA — which provides radio-frequency integrated circuits (RFICs) and monolithic microwave integrated circuits (MMICs) for wireless applications — says that it intends to offer and sell 2,500,000 shares of its common stock, par value $0.0001 per share, in an ",
+     "source": "Semiconductor Today",
+     "zh": "Guerrilla RF announces proposed public offering"
+    },
+    {
      "title": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers",
      "link": "https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
      "pubDate": "Wed, 02 Dec 2026 20:46:00 +0000",
@@ -343,14 +359,6 @@
      "summary": "Explore how Nordic combines silicon, software, cloud, security and edge AI into a chip-to-cloud wireless IoT platform. The post How Nordic Semiconductor is Building the Complete Wireless IoT Solution appeared first on EE Times .",
      "source": "EE Times",
      "zh": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution"
-    },
-    {
-     "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
-     "link": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
-     "pubDate": "Wed, 02 Dec 2026 14:19:20 +0000",
-     "summary": "Explore BIWIN’s enterprise SSD lineup for AI throughput, dense capacity, OCP management, and resilient data-center storage. Watch the interview. The post BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience"
     },
     {
      "title": "Aixtron to acquire ALD firm ISAC Research",
@@ -487,14 +495,6 @@
      "summary": "Aehr Test Systems of Fremont, CA, USA — which provides solutions for testing, burning-in and stabilizing semiconductor devices in wafer-level, singulated die, and packaged-part form —has announced its first order from photonic application-specific integrated circuit (PASIC) chip designer and manufac",
      "source": "Semiconductor Today",
      "zh": "Aehr receives First FOX-XP production wafer-level burn-in order from OpenLight Photonics"
-    },
-    {
-     "title": "CTO Interview with Ashok Mehta of Avestra",
-     "link": "https://semiwiki.com/semiconductor-services/tuple-technologies/376884-cto-interview-with-ashok-mehta-of-avestra/",
-     "pubDate": "Tue, 01 Dec 2026 18:00:49 +0000",
-     "summary": "Ashok Mehta is the Founder of Avestra, developer of a multi-agent AI system that generates sign-off-quality SystemVerilog Assertions and coverage from design specifications and RTL. He holds 22 granted US patents, has written widely used books on SystemVerilog, Assertions, and Functional Coverage, a",
-     "source": "SemiWiki",
-     "zh": "CTO Interview with Ashok Mehta of Avestra"
     }
    ]
   },
@@ -633,6 +633,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Another Volkswagen Group EV is on its way out in the US",
+     "link": "https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/",
+     "pubDate": "Wed, 02 Dec 2026 20:51:07 +0000",
+     "summary": "The Q4 e-tron , Audi’s most affordable electric SUV, has been discontinued for the 2027 model year. more…",
+     "source": "Electrek",
+     "zh": "Another Volkswagen Group EV is on its way out in the US"
+    },
+    {
      "title": "Honda Axed Its Wild-Looking 0-Series SUV In The U.S. Now It’s On Sale In India",
      "link": "https://insideevs.com/news/817563/honda-india-alpha-launch-ev/",
      "pubDate": "Wed, 02 Dec 2026 20:30:17 +0000",
@@ -665,12 +673,12 @@
      "zh": "Europe Just Reached An EV Milestone The U.S. Is Years Away From"
     },
     {
-     "title": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month",
-     "link": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-ends-next-month/",
+     "title": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources say",
+     "link": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/",
      "pubDate": "Wed, 02 Dec 2026 18:48:38 +0000",
      "summary": "General Motors will reportedly end production of its most affordable electric car, the Chevy Bolt EV , next month after a disappointing return. more…",
      "source": "Electrek",
-     "zh": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month"
+     "zh": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources say"
     },
     {
      "title": "Congress passes energy permitting reform and it’s (probably?) a good thing",
@@ -687,14 +695,6 @@
      "summary": "Honda launched the Alpha, its first 100% electric SUV produced in India. It will be exported and sold in global markets, but not the US. more…",
      "source": "Electrek",
      "zh": "Honda’s new Alpha SUV is the $20,000 EV we want, but can’t have"
-    },
-    {
-     "title": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US",
-     "link": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/",
-     "pubDate": "Wed, 02 Dec 2026 15:25:24 +0000",
-     "summary": "Toyota’s electric Highlander will be its first vehicle equipped with EV batteries produced in the US. The 2028 Toyota Highlander EV will go on sale next year with an estimated range of up to 315 miles. more…",
-     "source": "Electrek",
-     "zh": "Toyota’s electric Highlander will deliver 315 miles of range using EV batteries built in the US"
     },
     {
      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
@@ -817,6 +817,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Gulf Oil Exports Plunge as Glut Talk Grows",
+     "link": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
+     "pubDate": "Wed, 02 Dec 2026 15:00:00 -0600",
+     "summary": "Earlier this week, Rystad Energy predicted a glut of 5 million barrels of crude daily, saying OPEC may need to start cutting production. OPEC, meanwhile, is debating whether to increase production, with some members unhappy with their quotas. While this goes on, so does the war. And oil flows just d",
+     "source": "OilPrice",
+     "zh": "Gulf Oil Exports Plunge as Glut Talk Grows"
+    },
+    {
      "title": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
      "link": "https://oilprice.com/Energy/Energy-General/ExxonMobil-Unleashes-Its-Next-Wave-of-Oil-Production-Growth.html",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 -0600",
@@ -871,14 +879,6 @@
      "summary": "While hybrid EVs continue to dominate the EU auto market, interest in BEVs is climbing sharply while gas-powered cars continue to lose their share of new vehicle registrations. The post BEV Sales In EU Eclipse Gasmobiles, Though Hybrids Hold Firm appeared first on CleanTechnica .",
      "source": "CleanTechnica",
      "zh": "BEV Sales In EU Eclipse Gasmobiles, Though Hybrids Hold Firm"
-    },
-    {
-     "title": "Iran War Energy Shock Threatens to Force Another UK Rate Hike",
-     "link": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html",
-     "pubDate": "Wed, 02 Dec 2026 11:00:00 -0600",
-     "summary": "The Bank of England’s deputy governor has warned that the central bank may have to raise interest rates for a second time later this month, despite the inflationary impact of the Iran war being “weaker than expected”. Sarah Breeden told a conference in London that a further move to tighten monetary ",
-     "source": "OilPrice",
-     "zh": "Iran War Energy Shock Threatens to Force Another UK Rate Hike"
     },
     {
      "title": "Baywa r.e to rebrand to neo r.e and split from current shareholders",
@@ -1065,6 +1065,14 @@
    "total": 7,
    "items": [
     {
+     "title": "How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s",
+     "link": "https://www.genengnews.com/topics/translational-medicine/how-dopamine-modulates-body-movement-in-mice-may-provide-insights-into-parkinsons/",
+     "pubDate": "Wed, 02 Dec 2026 20:59:04 +0000",
+     "summary": "A study in mice found that dopamine can adjust the speed of movement in response to changing circumstances, providing insights that could help better understand movement disorders such as Parkinson’s disease, where changes in dopamine activity can lead to either too much or too little movement. The ",
+     "source": "GEN",
+     "zh": "How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s"
+    },
+    {
      "title": "5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner",
      "link": "https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner/",
      "pubDate": "Wed, 02 Dec 2026 20:35:33 +0000",
@@ -1129,14 +1137,6 @@
      "zh": "China’s Cell Therapy Speed Has a Catch"
     },
     {
-     "title": "Integration and Automation Key for Personalized Med Makers",
-     "link": "https://www.genengnews.com/topics/bioprocessing/integration-and-automation-key-for-personalized-med-makers/",
-     "pubDate": "Wed, 02 Dec 2026 17:00:12 +0000",
-     "summary": "Cost control is challenging to achieve at small scale, according to tech firm and Moderna partner VERDOT, which says automation, combining unit operations, and process simplification are key to making the economics make sense. The post Integration and Automation Key for Personalized Med Makers appea",
-     "source": "GEN",
-     "zh": "Integration and Automation Key for Personalized Med Makers"
-    },
-    {
      "title": "BBOT's stock sinks on KRAS info; Boehringer, Gates Ventures lead new consortium",
      "link": "https://endpoints.news/bbots-stock-sinks-on-kras-info-boehringer-gates-ventures-lead-new-consortium/",
      "pubDate": "Wed, 02 Dec 2026 16:37:35 +0000",
@@ -1172,7 +1172,7 @@
      "title": "Cancer specialist CatalYm reloads with $153M",
      "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
      "pubDate": "Wed, 02 Dec 2026 09:14:00 -0500",
-     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
+     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia.",
      "source": "BioPharma Dive",
      "zh": "Cancer specialist CatalYm reloads with $153M"
     },
@@ -1265,8 +1265,16 @@
    "total": 6,
    "items": [
     {
+     "title": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
+     "link": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
+     "pubDate": "Wed, 02 Dec 2026 21:00:00 +0000",
+     "summary": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
+     "source": "Space.com",
+     "zh": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)"
+    },
+    {
      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-     "link": "https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+     "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
      "pubDate": "Wed, 02 Dec 2026 20:22:56 +0000",
      "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and",
      "source": "NASA",
@@ -1359,14 +1367,6 @@
      "summary": "While everyone’s focused on getting more satellites into orbit, the DoD is funding capabilities to help spacecraft do a lane change. The post KMI Space Wins $34M STRATFI to Relocate Sats appeared first on Payload .",
      "source": "Payload",
      "zh": "KMI Space Wins $34M STRATFI to Relocate Sats"
-    },
-    {
-     "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
-     "link": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
-     "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
-     "summary": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
-     "source": "Space.com",
-     "zh": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission"
     },
     {
      "title": "Meridian Space UK Wins its First ESA Contract",
@@ -1513,6 +1513,30 @@
    "total": 5,
    "items": [
     {
+     "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+     "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+     "pubDate": "Wed, 02 Dec 2026 16:06:22 -0500",
+     "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+     "source": "BleepingComputer",
+     "zh": "Autonomous AI attack targeted Perplexity to steal cloud credentials"
+    },
+    {
+     "title": "New TZRat Android malware silently livestreams victims’ screens",
+     "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+     "pubDate": "Wed, 02 Dec 2026 15:57:23 -0500",
+     "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+     "source": "BleepingComputer",
+     "zh": "New TZRat Android malware silently livestreams victims’ screens"
+    },
+    {
+     "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+     "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+     "pubDate": "Wed, 02 Dec 2026 20:53:15 GMT",
+     "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
+     "source": "Dark Reading",
+     "zh": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP"
+    },
+    {
      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
      "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
      "pubDate": "Wed, 02 Dec 2026 14:30:57 -0500",
@@ -1625,28 +1649,12 @@
      "zh": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million"
     },
     {
-     "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-     "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-     "pubDate": "Wed, 02 Dec 2026 08:05:42 -0500",
-     "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-     "source": "BleepingComputer",
-     "zh": "WhatsApp blocks logins on iPhones running older iOS versions"
-    },
-    {
      "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
      "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
      "pubDate": "Wed, 02 Dec 2026 11:50:57 +0000",
      "summary": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .",
      "source": "SecurityWeek",
      "zh": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones"
-    },
-    {
-     "title": "HPE warns of hardcoded credentials in Networking COP platform",
-     "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-     "pubDate": "Wed, 02 Dec 2026 06:31:04 -0500",
-     "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
-     "source": "BleepingComputer",
-     "zh": "HPE warns of hardcoded credentials in Networking COP platform"
     },
     {
      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
@@ -1703,14 +1711,6 @@
      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
      "source": "Dark Reading",
      "zh": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems"
-    },
-    {
-     "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-     "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-     "pubDate": "Mon, 30 Nov 2026 23:02:20 GMT",
-     "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
-     "source": "Dark Reading",
-     "zh": "Proofpoint's Varonis Bet Hinges on Taming AI Agents"
     }
    ]
   },
@@ -1720,6 +1720,30 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Google plans to invest $17B in a new data center campus in Columbia County, Georgia, with ~450 long-term jobs, a month after unveiling a $17B Wyoming project (Reuters)",
+     "link": "https://www.techmeme.com/261202/p37#a261202p37",
+     "pubDate": "Wed, 02 Dec 2026 16:00:13 -0500",
+     "summary": "Reuters : Google plans to invest $17B in a new data center campus in Columbia County, Georgia, with ~450 long-term jobs, a month after unveiling a $17B Wyoming project &nbsp; &mdash;&nbsp; Alphabet's Google (GOOGL.O) said on Wednesday it plans to invest $17 billion to develop a new data center campu",
+     "source": "Techmeme",
+     "zh": "Google plans to invest $17B in a new data center campus in Columbia County, Georgia, with ~450 long-term jobs, a month after unveiling a $17B Wyoming project (Reuters)"
+    },
+    {
+     "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+     "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+     "pubDate": "Wed, 02 Dec 2026 20:53:33 +0000",
+     "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
+     "source": "TechCrunch",
+     "zh": "Someone made a website to help you find your Spotify Wrapped Audio Twin"
+    },
+    {
+     "title": "Sources: Apple stores face shortages of iPhone Duo screens and other repair parts as cracked units keep coming in; supply of new units for purchase has improved (Mark Gurman/Bloomberg)",
+     "link": "https://www.techmeme.com/261202/p36#a261202p36",
+     "pubDate": "Wed, 02 Dec 2026 15:50:31 -0500",
+     "summary": "Mark Gurman / Bloomberg : Sources: Apple stores face shortages of iPhone Duo screens and other repair parts as cracked units keep coming in; supply of new units for purchase has improved &nbsp; &mdash;&nbsp; Apple Inc. retail stores are facing shortages of replacement screens and other parts for the",
+     "source": "Techmeme",
+     "zh": "Sources: Apple stores face shortages of iPhone Duo screens and other repair parts as cracked units keep coming in; supply of new units for purchase has improved (Mark Gurman/Bloomberg)"
+    },
     {
      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
      "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
@@ -1740,7 +1764,7 @@
      "title": "How we secure Figma's multiplayer agent platform",
      "link": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
      "pubDate": "Wed, 02 Dec 2026 20:11:39 +0000",
-     "summary": "Article URL: https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/ Comments URL: https://news.ycombinator.com/item?id=50735274 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/ Comments URL: https://news.ycombinator.com/item?id=50735274 Points: 6 # Comments: 1",
      "source": "Hacker News",
      "zh": "How we secure Figma's multiplayer agent platform"
     },
@@ -1751,6 +1775,14 @@
      "summary": "本文来自微信公众号： 魏城看天下 ，作者：英格兰湖区 巴菲特是在12月1日去世的，享年96岁。关于他身后到底留下了多少钱，各家估得略有出入：福布斯算的是1575亿美元，《财富》引用彭博的数据，说接近1600亿。不管是哪个数，绝大部分都是伯克希尔·哈撒韦的股票。 这么大一笔钱，三个孩子并不继承。按照他生前定下的规矩，股票几乎要全部捐出去，经由四家家族基金会，最后期限卡死在2034年12月31日。也就是说，孩子们接过手的不是钱，是这笔钱的支配权，外加一个八年的倒计时。 生前已捐750亿 在死后这笔账之前，巴菲特生前其实已经捐出了超过750亿美元。按福布斯的统计，这是有史以来个人捐款最多的纪录。把洛",
      "source": "虎嗅",
      "zh": "巴菲特留下的钱，将如何分割？"
+    },
+    {
+     "title": "A counterexample to the invariant subspace problem [pdf]",
+     "link": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+     "pubDate": "Wed, 02 Dec 2026 19:42:49 +0000",
+     "summary": "Article URL: https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50734752 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "A counterexample to the invariant subspace problem [pdf]"
     },
     {
      "title": "Sources: Meta nears deals, each potentially worth tens of billions, to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and for Google Cloud capacity (Bloomberg)",
@@ -1788,7 +1820,7 @@
      "title": "What to Make of the NSA Advisory",
      "link": "https://words.filippo.io/nsa-advisory/",
      "pubDate": "Wed, 02 Dec 2026 19:24:41 +0000",
-     "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 57 # Comments: 14",
+     "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 116 # Comments: 26",
      "source": "Hacker News",
      "zh": "What to Make of the NSA Advisory"
     },
@@ -1852,7 +1884,7 @@
      "title": "Truss: A programming language optimized for agent-written software",
      "link": "https://github.com/finiteloop/truss",
      "pubDate": "Wed, 02 Dec 2026 18:51:35 +0000",
-     "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 48 # Comments: 22",
+     "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 56 # Comments: 24",
      "source": "Hacker News",
      "zh": "Truss: A programming language optimized for agent-written software"
     },
@@ -1860,7 +1892,7 @@
      "title": "NPM crossed 1T monthly downloads in September",
      "link": "https://jonchurch.com/npm-global-trend/",
      "pubDate": "Wed, 02 Dec 2026 18:45:29 +0000",
-     "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 27 # Comments: 8",
+     "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 28 # Comments: 14",
      "source": "Hacker News",
      "zh": "NPM crossed 1T monthly downloads in September"
     },
@@ -1868,25 +1900,9 @@
      "title": "Zig gets improved float parser/formatter",
      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
      "pubDate": "Wed, 02 Dec 2026 18:42:21 +0000",
-     "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 78 # Comments: 10",
+     "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 85 # Comments: 10",
      "source": "Hacker News",
      "zh": "Zig gets improved float parser/formatter"
-    },
-    {
-     "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-     "link": "https://8e9f.github.io/amber_eye/",
-     "pubDate": "Wed, 02 Dec 2026 18:38:35 +0000",
-     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 89 # Comments: 43",
-     "source": "Hacker News",
-     "zh": "Amber Eye: a Slay the Spire engine approaching top-level play"
-    },
-    {
-     "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
-     "link": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-     "pubDate": "Wed, 02 Dec 2026 18:35:45 +0000",
-     "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-     "source": "TechCrunch",
-     "zh": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm"
     },
     {
      "title": "How do you build securely when AI is writing more of the code?",
@@ -1911,22 +1927,6 @@
      "summary": "A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the Trump administration’s recent surge in recruits.",
      "source": "WIRED",
      "zh": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway"
-    },
-    {
-     "title": "Email: Flock plans to lay off ~28% of its staff, potentially impacting 350+ employees, and consolidates its drone team into its broader tech products team (Dan Primack/Axios)",
-     "link": "https://www.techmeme.com/261202/p31#a261202p31",
-     "pubDate": "Wed, 02 Dec 2026 12:50:20 -0500",
-     "summary": "Dan Primack / Axios : Email: Flock plans to lay off ~28% of its staff, potentially impacting 350+ employees, and consolidates its drone team into its broader tech products team &nbsp; &mdash;&nbsp; Flock Safety on Wednesday informed employees that it plans to lay off around 28% of its staff.",
-     "source": "Techmeme",
-     "zh": "Email: Flock plans to lay off ~28% of its staff, potentially impacting 350+ employees, and consolidates its drone team into its broader tech products team (Dan Primack/Axios)"
-    },
-    {
-     "title": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)",
-     "link": "https://www.techmeme.com/261202/p30#a261202p30",
-     "pubDate": "Wed, 02 Dec 2026 12:25:01 -0500",
-     "summary": "Google : Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half &nbsp; &mdash;&nbsp; Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with pro",
-     "source": "Techmeme",
-     "zh": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)"
     },
     {
      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
@@ -1968,6 +1968,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "iOS 27.2 adds new age verification feature using selfie",
+     "link": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/",
+     "pubDate": "Wed, 02 Dec 2026 21:03:38 +0000",
+     "summary": "iOS 27.2 rolled out this fall with a new feature for age verification using a selfie. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "iOS 27.2 adds new age verification feature using selfie"
+    },
+    {
+     "title": "iPhone Duo repairs slowed by supply shortages of displays and more, per report",
+     "link": "https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/",
+     "pubDate": "Wed, 02 Dec 2026 20:56:54 +0000",
+     "summary": "The supply shortages impacting iPhone Duo continue, with Apple Stores now facing constraints on replacement screens and other components for the foldable device. According to a new Bloomberg report , Apple notified retail employees of the supply shortages in a memo this week. The company said the co",
+     "source": "9to5Mac",
+     "zh": "iPhone Duo repairs slowed by supply shortages of displays and more, per report"
+    },
     {
      "title": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation",
      "link": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/",
@@ -2065,14 +2081,6 @@
      "zh": "New Android malware uses fake low-battery warnings to steal financial data"
     },
     {
-     "title": "iOS 27 gives Apple Mail a convenient upgrade with this new setting",
-     "link": "https://9to5mac.com/2026/12/02/ios-27-gives-apple-mail-a-convenient-upgrade-with-this-new-setting/",
-     "pubDate": "Wed, 02 Dec 2026 19:19:03 +0000",
-     "summary": "iOS 27 adds a variety of new features and fixes for Apple Mail, including a powerful Smart Reply upgrade enabled by a new setting. more…",
-     "source": "9to5Mac",
-     "zh": "iOS 27 gives Apple Mail a convenient upgrade with this new setting"
-    },
-    {
      "title": "TOZO HT3 noise canceling headphones are 32% off on Amazon",
      "link": "https://www.androidauthority.com/tozo-ht3-deal-3742284/",
      "pubDate": "Wed, 02 Dec 2026 19:14:01 +0000",
@@ -2103,14 +2111,6 @@
      "summary": "In May last year, the UK Court of Appeal ordered Apple to pay patent holder Optis $502 million plus interest for a worldwide license to its standard-essential 4G patents, covering the period from 2013 to 2027. That was a big jump from the $56.43 million that the High Court had set in 2023. Today the",
      "source": "GSMArena",
      "zh": "Apple wins its appeal against a $502 million patent award"
-    },
-    {
-     "title": "Apple’s HomeView just got a new software update to version 27.2.2",
-     "link": "https://9to5mac.com/2026/12/02/apples-homeview-just-got-a-new-software-update-to-version-27-2-2/",
-     "pubDate": "Wed, 02 Dec 2026 18:44:42 +0000",
-     "summary": "Apple has released a new software update for HomeView users, with version 27.2.2 available now. Here’s how to install it. more…",
-     "source": "9to5Mac",
-     "zh": "Apple’s HomeView just got a new software update to version 27.2.2"
     },
     {
      "title": "Sony has integrated newfangled Walkman tech into its latest external DAC",
@@ -2217,20 +2217,148 @@
    "total": 13,
    "items": [
     {
-     "title": "November's REITs by short interest: PEB leads at 18.13%, AMT ranks lowest",
-     "link": "https://seekingalpha.com/news/4678618-novembers-reits-by-short-interest-peb-leads-at-1813-amt-ranks-lowest?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 15:45:30 -0500",
+     "title": "Snowflake Non-GAAP EPS of $0.57 misses by $0.03, revenue of $1.74B beats by $90M",
+     "link": "https://seekingalpha.com/news/4678878-snowflake-non-gaap-eps-of-0_57-misses-by-0_03-revenue-of-1_74b-beats-by-90m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 16:07:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "November's REITs by short interest: PEB leads at 18.13%, AMT ranks lowest"
+     "zh": "Snowflake Non-GAAP EPS of $0.57 misses by $0.03, revenue of $1.74B beats by $90M"
     },
     {
-     "title": "CFRA sees manageable reaction to Buffett's death on Berkshire's B shares, maintains Hold rating",
-     "link": "https://seekingalpha.com/news/4678861-cfra-sees-manageable-reaction-to-buffetts-death-on-berkshires-b-shares-maintains-hold-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 15:43:48 -0500",
+     "title": "3 things to look out for on Thursday",
+     "link": "https://seekingalpha.com/news/4678871-3-things-to-look-out-for-on-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 16:06:08 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "CFRA sees manageable reaction to Buffett's death on Berkshire's B shares, maintains Hold rating"
+     "zh": "3 things to look out for on Thursday"
+    },
+    {
+     "title": "RTX widens gains to seventh straight session",
+     "link": "https://seekingalpha.com/news/4678872-rtx-widens-gains-to-seventh-straight-session?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 16:06:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "RTX widens gains to seventh straight session"
+    },
+    {
+     "title": "The Trade Desk shares fell after six consecutive sessions of gains",
+     "link": "https://seekingalpha.com/news/4678859-the-trade-desk-shares-advanced-for-seven-consecutive-sessions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 16:05:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "The Trade Desk shares fell after six consecutive sessions of gains"
+    },
+    {
+     "title": "Amazon&apos;s Twitch CEO plans to leave livestreaming site after nearly four years",
+     "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+     "pubDate": "Wed, 02 Dec 2026 21:05:01 GMT",
+     "summary": "Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.",
+     "source": "CNBC",
+     "zh": "Amazon&apos;s Twitch CEO plans to leave livestreaming site after nearly four years"
+    },
+    {
+     "title": "Lowe's Companies shares snapped seven-session winning streak",
+     "link": "https://seekingalpha.com/news/4678863-lowes-companies-shares-snapped-seven-session-winning-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 16:05:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lowe's Companies shares snapped seven-session winning streak"
+    },
+    {
+     "title": "Halliburton snaps six straight sessions of gains",
+     "link": "https://seekingalpha.com/news/4678818-halliburton-snaps-six-straight-session-of-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 16:04:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Halliburton snaps six straight sessions of gains"
+    },
+    {
+     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+     "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+     "pubDate": "Wed, 02 Dec 2026 21:04:02 GMT",
+     "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+     "source": "CNBC",
+     "zh": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’"
+    },
+    {
+     "title": "韩国11月外汇储备4492.6亿美元 前值4431.6亿美元",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945830618.html",
+     "pubDate": "Thu, 03 Dec 2026 05:02:27 +0800",
+     "summary": "韩国11月外汇储备4492.6亿美元，前值4431.6亿美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "韩国11月外汇储备4492.6亿美元 前值4431.6亿美元"
+    },
+    {
+     "title": "纳斯达克中国金龙指数收涨0.69%",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945830828.html",
+     "pubDate": "Thu, 03 Dec 2026 05:02:17 +0800",
+     "summary": "MAAS涨26.35%， 新氧 涨12.44%， 霸王茶姬 涨8.85%， 爱奇艺 涨5.62%， 叮咚买菜 涨5.48%。 （文章来源：哈富快讯）",
+     "source": "东方财富股票",
+     "zh": "纳斯达克中国金龙指数收涨0.69%"
+    },
+    {
+     "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
+     "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 21:01:18 GMT",
+     "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy",
+     "source": "Financial Times",
+     "zh": "Huang vows to ‘keep national security in mind’ after Washington grilling"
+    },
+    {
+     "title": "美股收盘：道指日线七连涨 Anthropic再创收盘新高",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945830598.html",
+     "pubDate": "Thu, 03 Dec 2026 05:01:15 +0800",
+     "summary": "美股三大指数收盘涨跌不一，道指涨0.63%，标普500指数跌0.04%，纳指跌0.45%。其中，道指日线七连涨。 Anthropic 涨近1%，连涨五天，再创收盘新高。 英伟达 跌3%，结束三连涨。",
+     "source": "东方财富股票",
+     "zh": "美股收盘：道指日线七连涨 Anthropic再创收盘新高"
+    },
+    {
+     "title": "乌克兰首都基辅遭袭已致9死59伤",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945830223.html",
+     "pubDate": "Thu, 03 Dec 2026 04:58:12 +0800",
+     "summary": "当地时间12月2日，基辅市长克利奇科表示，乌克兰首都基辅当天遭到袭击，造成9人死亡、59人受伤，死伤者中包括未成年人。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "乌克兰首都基辅遭袭已致9死59伤"
+    },
+    {
+     "title": "美财政部明年或发行万亿美元短债，华尔街警告供需失衡将推高融资成本",
+     "link": "https://wallstreetcn.com/articles/3787219",
+     "pubDate": "Thu, 03 Dec 2026 04:57:37 +0800",
+     "summary": "12月2日，据彭博报道， 美国财政部明年可能通过发行逾1万亿美元短期国库券筹资 。华尔街策略师警告，市场对短债供应的承接能力正在受到考验，融资成本上升的风险随之加大。 若融资成本持续上升，美国政府的借款负担将进一步加重，短端市场重新定价也可能波及更广泛的融资市场，尤其是在财政部明年晚些时候需要迅速补充现金储备时。 美国银行全球利率联席主管Mark Cabana表示， 短期国库券将不得不承担更重的融资任务，发行规模可能达到令市场开始显现供应过剩迹象的水平。 短债占比升至高位，财政部对滚续融资依赖加深 在贝森特及其前任耶伦任内，美国财政部逐渐增加短期国库券发行。多年间，货币市场基金持续获得资金流入",
+     "source": "华尔街见闻",
+     "zh": "美财政部明年或发行万亿美元短债，华尔街警告供需失衡将推高融资成本"
+    },
+    {
+     "title": "Meta拟签数百亿美元AI芯片租约，外部算力成为AI投入新路径",
+     "link": "https://wallstreetcn.com/articles/3787220",
+     "pubDate": "Thu, 03 Dec 2026 04:57:33 +0800",
+     "summary": "Meta将通过长期租赁获取大规模AI算力，这标志着大型科技公司在AI基础设施投入上，正从单纯自建扩张转向更灵活的外部容量安排。 12月2日，据彭博援引知情人士报道， Meta接近与Crux AI达成一项租赁人工智能芯片的协议，交易价值预计达数百亿美元,约375兆瓦算力容量。 Crux AI由黑石集团和谷歌联合支持成立，是一家“新云”（neocloud）AI 算力基础设施公司，主营业务是采购AI芯片并向客户出租算力。 Meta还接近与谷歌云敲定另一项独立算力协议，规模同样可能达到数百亿美元。 据报道，Meta正在讨论一份为期五年的谷歌TPU芯片租赁协议。 两项交易条款仍在谈判中，最终内容仍可能变",
+     "source": "华尔街见闻",
+     "zh": "Meta拟签数百亿美元AI芯片租约，外部算力成为AI投入新路径"
+    },
+    {
+     "title": "俄柴油油轮放弃驶往纽约，特朗普借俄燃料缓解能源紧张的计划受挫",
+     "link": "https://wallstreetcn.com/articles/3787218",
+     "pubDate": "Thu, 03 Dec 2026 04:57:29 +0800",
+     "summary": "一艘装载俄罗斯柴油的油轮在纽约以东国际水域徘徊数周后，突然加速驶离美国海岸。这标志着特朗普试图借助俄罗斯炼油能力为美国市场补充燃料的努力，仍未让任何一桶俄柴油进入美国。 这艘马耳他籍油轮“Agioi Fanendes”号10月底装载近30万桶柴油离开俄罗斯芬兰湾港口时，曾申报的目的地为纽约。但据Vortexa Ltd.数据，数周后该船似乎放弃了这一目的地，转而漂在大西洋一侧距美国东海岸约一天航程的开放海域。 据彭博汇编的船舶追踪数据，周二该船加速到约11节的巡航速度，而在整整一个月里，它的航速很少超过4节。目前该船朝东南方向航行，与美国海岸越来越远，申报目的地改为“等候指令”，表明船员正等待进",
+     "source": "华尔街见闻",
+     "zh": "俄柴油油轮放弃驶往纽约，特朗普借俄燃料缓解能源紧张的计划受挫"
+    },
+    {
+     "title": "据纽约时报：美国和伊朗在霍尔木兹海峡的冲突已达到夏季以来的最高强度",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945830333.html",
+     "pubDate": "Thu, 03 Dec 2026 04:53:09 +0800",
+     "summary": "据 纽约时报 ：据直接了解冲突情况的美国官员称，美国和伊朗在霍尔木兹海峡的冲突已达到夏季以来的最高强度，美军遭受的损失比五角大楼公布的要大。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据纽约时报：美国和伊朗在霍尔木兹海峡的冲突已达到夏季以来的最高强度"
+    },
+    {
+     "title": "据知情人士透露 贝莱德联合WTW（韦莱韬悦）设立超级基金 布局英国养老金市场",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945829254.html",
+     "pubDate": "Thu, 03 Dec 2026 04:52:15 +0800",
+     "summary": "据知情人士透露， 贝莱德 联合WTW（韦莱韬悦）设立超级基金，布局英国 养老金 市场。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "据知情人士透露 贝莱德联合WTW（韦莱韬悦）设立超级基金 布局英国养老金市场"
     },
     {
      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
@@ -2241,38 +2369,6 @@
      "zh": "NSA urges faster encryption upgrades as AI discovery raises security risks"
     },
     {
-     "title": "亚马逊(AMZN.O)：西雅图港卫星工厂预计2028年投入运营",
-     "link": "http://stock.eastmoney.com/news/1611,202612033945828137.html",
-     "pubDate": "Thu, 03 Dec 2026 04:36:15 +0800",
-     "summary": "亚马逊 (AMZN.O)：西雅图港卫星工厂预计2028年投入运营。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "亚马逊(AMZN.O)：西雅图港卫星工厂预计2028年投入运营"
-    },
-    {
-     "title": "亚马逊(AMZN.O)：亚马逊LEO将在普吉特海湾投资近20亿美元",
-     "link": "http://stock.eastmoney.com/news/1611,202612033945828062.html",
-     "pubDate": "Thu, 03 Dec 2026 04:36:14 +0800",
-     "summary": "亚马逊 (AMZN.O)： 亚马逊 LEO将在普吉特海湾投资近20亿美元，支持超过1400个岗位。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "亚马逊(AMZN.O)：亚马逊LEO将在普吉特海湾投资近20亿美元"
-    },
-    {
-     "title": "Phillips 66 hiked to Buy, Marathon cut at Goldman while still long-term positive on refining",
-     "link": "https://seekingalpha.com/news/4678855-phillips-66-hiked-to-buy-marathon-cut-at-goldman-while-still-long-term-positive-on-refining?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 15:35:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Phillips 66 hiked to Buy, Marathon cut at Goldman while still long-term positive on refining"
-    },
-    {
-     "title": "亚马逊：西雅图港卫星工厂预计2028年投入运营",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945827339.html",
-     "pubDate": "Thu, 03 Dec 2026 04:34:38 +0800",
-     "summary": "亚马逊 称， 亚马逊 LEO将在普吉特海湾投资近20亿美元，支持超过1400个岗位；西雅图港卫星工厂预计2028年投入运营。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "亚马逊：西雅图港卫星工厂预计2028年投入运营"
-    },
-    {
      "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
      "link": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
      "pubDate": "Wed, 02 Dec 2026 20:33:00 GMT",
@@ -2281,36 +2377,12 @@
      "zh": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday"
     },
     {
-     "title": "伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945827931.html",
-     "pubDate": "Thu, 03 Dec 2026 04:32:14 +0800",
-     "summary": "伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力"
-    },
-    {
      "title": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行",
      "link": "http://finance.eastmoney.com/news/1345,202612023945721681.html",
      "pubDate": "Thu, 03 Dec 2026 04:32:14 +0800",
      "summary": "美东时间周三，美股三大指数走势分化，截至发稿，道琼斯指数涨0.81%，标普500指数涨0.15%， 纳斯达克 综合 指数跌0.2%。 AI硬件板块探底回升，截至发稿，费城 半导体 指数跌1.73%。个股方面， 闪迪 跌3.62%， 应用材料 跌2.83%， 英伟达 跌2.52%， 拉姆研究 跌2.33%， 英特尔 跌2.24%，ARM跌2.13%。 伯克希尔哈撒韦-B 涨0.07%，报574.115美元，总市值约1.22万亿美元。巴菲特离世之后，资金持续评估伯克希尔投资组合、现金配置以及管理层交接带来的长期影响。 商品市场方面，国际金银价格同步上行、原油价格震荡调整，截至发稿，布伦特原油涨0.",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行"
-    },
-    {
-     "title": "伊拉克总理办公室：伊拉克总理与伊朗总统在电话中讨论了该地区的事态发展以及加强稳定的努力",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945828326.html",
-     "pubDate": "Thu, 03 Dec 2026 04:31:50 +0800",
-     "summary": "伊拉克总理办公室：伊拉克总理与伊朗总统在电话中讨论了该地区的事态发展以及加强稳定的努力。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊拉克总理办公室：伊拉克总理与伊朗总统在电话中讨论了该地区的事态发展以及加强稳定的努力"
-    },
-    {
-     "title": "Medical Properties Trust tops November's most-shorted REITs up to $2B",
-     "link": "https://seekingalpha.com/news/4678620-medical-properties-trust-tops-novembers-most-shorted-reits-up-to-2b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 15:30:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Medical Properties Trust tops November's most-shorted REITs up to $2B"
     },
     {
      "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
@@ -2319,22 +2391,6 @@
      "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
      "source": "MarketWatch",
      "zh": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died"
-    },
-    {
-     "title": "Amazon&apos;s Twitch CEO plans to leave livestreaming site after nearly four years",
-     "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
-     "pubDate": "Wed, 02 Dec 2026 20:26:52 GMT",
-     "summary": "Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.",
-     "source": "CNBC",
-     "zh": "Amazon&apos;s Twitch CEO plans to leave livestreaming site after nearly four years"
-    },
-    {
-     "title": "Marathon Petroleum downgraded by Goldman Sachs",
-     "link": "https://seekingalpha.com/news/4678858-marathon-petroleum-downgraded-by-goldman-sachs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 15:25:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Marathon Petroleum downgraded by Goldman Sachs"
     },
     {
      "title": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.",
@@ -2353,28 +2409,12 @@
      "zh": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales"
     },
     {
-     "title": "General Dynamics declares $1.59 dividend",
-     "link": "https://seekingalpha.com/news/4678857-general-dynamics-declares-1_59-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 15:07:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "General Dynamics declares $1.59 dividend"
-    },
-    {
      "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
      "pubDate": "Wed, 02 Dec 2026 20:05:24 GMT",
      "summary": "Commerce Secretary Howard Lutnick will sit for a sworn Senate interview Dec. 17 on Nvidia chip exports and potential diversion to China.",
      "source": "CNBC",
      "zh": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17"
-    },
-    {
-     "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
-     "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
-     "pubDate": "Wed, 02 Dec 2026 19:50:58 GMT",
-     "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy",
-     "source": "Financial Times",
-     "zh": "Huang vows to ‘keep national security in mind’ after Washington grilling"
     },
     {
      "title": "谷歌170亿美元加码佐治亚数据中心，无视政治逆风",
@@ -2415,46 +2455,6 @@
      "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
      "source": "MarketWatch",
      "zh": "What Warren Buffett can teach families about estate planning"
-    },
-    {
-     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-     "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-     "pubDate": "Wed, 02 Dec 2026 19:06:14 GMT",
-     "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
-     "source": "CNBC",
-     "zh": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’"
-    },
-    {
-     "title": "巴菲特生前多次将AI比做核武器：“向善与向恶的潜力同样巨大”",
-     "link": "https://wallstreetcn.com/articles/3787216",
-     "pubDate": "Thu, 03 Dec 2026 02:25:17 +0800",
-     "summary": "巴菲特已经去世，但他对人工智能的警惕正在成为市场现实。这位投资者生前多次将AI比作核武器，认为其\"向善与向恶的潜力同样巨大\"，而人类尚不清楚结局如何。如今，前沿实验室的掌门人也在呼吁放缓开发节奏，行业正在如他预言般分裂为两个方向。 据路透社报道，巴菲特于周二去世。他曾在2024年伯克希尔年度股东大会上对股东表示，自己\"对这项技术一窍不通\"，但确信其\"巨大的向善潜力和巨大的伤害潜力\"，并直言\"不知道这最终会如何演变\"。 这一警告的现实指向已经清晰：伯克希尔曾被迫澄清AI生成的深度伪造内容正在冒充巴菲特。今年5月的股东大会问答环节，开场播放的正是一段伪造的巴菲特影像，成为AI网络安全风险的现场演示",
-     "source": "华尔街见闻",
-     "zh": "巴菲特生前多次将AI比做核武器：“向善与向恶的潜力同样巨大”"
-    },
-    {
-     "title": "巴菲特最经典的25句箴言",
-     "link": "https://wallstreetcn.com/articles/3787215",
-     "pubDate": "Thu, 03 Dec 2026 02:25:08 +0800",
-     "summary": "伯克希尔·哈撒韦周二宣布， 沃伦·巴菲特逝世 ，享年96岁。这位被称为“奥马哈先知”的传奇投资者，用60余年时间把一家濒临倒闭的新英格兰纺织公司打造成市值万亿美元的综合企业集团，也把价值投资变成了一代人的共同语言。 每当巴菲特开口，人们总会认真倾听。 通过股东信、文章、专栏评论以及电视访谈，巴菲特分享了许多朴实、幽默而直白的建议，内容涵盖投资、管理、人生以及其他方方面面。 以下是从股东大会文字记录、股东信及访谈中整理出的巴菲特25句最经典的投资箴言、人生建议和智慧格言。 1. 投资那些你真正看好的公司 “以合理的价格买入一家优秀的公司，远胜于以极低的价格买入一家平庸的公司。” ——1989年致",
-     "source": "华尔街见闻",
-     "zh": "巴菲特最经典的25句箴言"
-    },
-    {
-     "title": "‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes",
-     "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
-     "pubDate": "Wed, 02 Dec 2026 18:22:28 GMT",
-     "summary": "America’s most influential business and political leaders reflect on the investor’s legacy",
-     "source": "Financial Times",
-     "zh": "‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes"
-    },
-    {
-     "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-     "pubDate": "Wed, 02 Dec 2026 13:15:00 -0500",
-     "summary": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
-     "source": "SEC",
-     "zh": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers"
     }
    ]
   },

@@ -50,6 +50,14 @@ window.INDUSTRY_DATA = {
      "zh": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You"
     },
     {
+     "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
+     "link": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
+     "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
+     "summary": "A practical, distribution-free way to make any model report its own uncertainty.",
+     "source": "KDnuggets",
+     "zh": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction"
+    },
+    {
      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
      "pubDate": "Wed, 02 Dec 2026 14:35:00 +0000",
@@ -96,6 +104,14 @@ window.INDUSTRY_DATA = {
      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
      "source": "TechCrunch AI",
      "zh": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture"
+    },
+    {
+     "title": "10 GitHub Repositories to Master SQL for Data Science",
+     "link": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
+     "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
+     "summary": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, query performance tuning, and production analytics with dbt.",
+     "source": "KDnuggets",
+     "zh": "10 GitHub Repositories to Master SQL for Data Science"
     },
     {
      "title": "实测Qoder新功能：多个Bot互相挑刺，代码有问题直接打回重做",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "DeepMind",
      "zh": "CellGemma: Predicting cell responses to help accelerate cancer research"
-    },
-    {
-     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
-     "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-     "source": "DeepMind",
-     "zh": "Accurate scientific data curation and citation verification with Google Antigravity"
-    },
-    {
-     "title": "OpenAI and AWS expand partnership at re:Invent",
-     "link": "https://openai.com/index/openai-aws-reinvent-2026",
-     "pubDate": "Tue, 01 Dec 2026 16:30:00 GMT",
-     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-     "source": "OpenAI",
-     "zh": "OpenAI and AWS expand partnership at re:Invent"
     }
    ]
   },
@@ -1157,7 +1157,7 @@ window.INDUSTRY_DATA = {
      "title": "Cancer specialist CatalYm reloads with $153M",
      "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
      "pubDate": "Wed, 02 Dec 2026 09:14:00 -0500",
-     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
+     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia.",
      "source": "BioPharma Dive",
      "zh": "Cancer specialist CatalYm reloads with $153M"
     },

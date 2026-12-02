@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/3 04:32:06",
+ "generated_at": "2026/12/3 04:52:15",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+     "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+     "pubDate": "Wed, 02 Dec 2026 20:46:53 +0000",
+     "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+     "source": "TechCrunch AI",
+     "zh": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
+    },
     {
      "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
      "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
@@ -85,7 +93,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
      "pubDate": "Wed, 02 Dec 2026 14:35:00 +0000",
-     "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+     "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
      "source": "TechCrunch AI",
      "zh": "OpenAI rolls out Dots agent to ChatGPT Plus"
     },
@@ -96,14 +104,6 @@ window.INDUSTRY_DATA = {
      "summary": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda. You can check Live GPU pricing: GPU Leaderboard · Chrome extension: GPU Leaderboard: Deploy I",
      "source": "MarkTechPost",
      "zh": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost"
-    },
-    {
-     "title": "AWS is making Anthropic Claude available on-premises for the first time",
-     "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
-     "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-     "source": "TechCrunch AI",
-     "zh": "AWS is making Anthropic Claude available on-premises for the first time"
     },
     {
      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
@@ -258,6 +258,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers",
+     "link": "https://www.eetimes.com/how-flytronics-is-expanding-sourcing-options-for-electronics-manufacturers/",
+     "pubDate": "Wed, 02 Dec 2026 20:46:00 +0000",
+     "summary": "See how Flytronics blends local teams, authorized lines, and digital sourcing to help electronics makers ease shortages and cost pressure. The post How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "How Flytronics Is Expanding Sourcing Options for Electronics Manufacturers"
+    },
+    {
+     "title": "Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich",
+     "link": "https://www.eetimes.com/beyond-distribution-explore-smart-core-clouds-booth-highlights-at-electronica-2026-munich/",
+     "pubDate": "Wed, 02 Dec 2026 20:31:36 +0000",
+     "summary": "Explore Smart-core Cloud at electronica 2026: 300+ authorized brands, labs, global sourcing, vision PCBA, and low-light imaging. The post Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Beyond Distribution: Explore Smart-core Cloud’s Booth Highlights at electronica 2026, Munich"
+    },
+    {
      "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
      "link": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
      "pubDate": "Wed, 02 Dec 2026 19:31:29 +0000",
@@ -352,22 +368,6 @@ window.INDUSTRY_DATA = {
      "summary": "NSING Technologies has shipped more than 250 million Bluetooth chips incorporating Ceva’s Bluetooth Low Energy intellectual property, according to a November 5 announcement. The milestone reflects a longstanding collaboration that pairs Ceva’s wireless connectivity technology with NSING’s radio freq",
      "source": "SemiWiki",
      "zh": "Small Chips, Broad Reach, CEVA’s Bluetooth Business Hits a Milestone"
-    },
-    {
-     "title": "Can AI Master the Art of Analog Design?",
-     "link": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
-     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
-     "summary": "Discover how physics-aware AI models accelerate analog circuit design, automate simulation and verification, and help engineers achieve faster design closure. The post Can AI Master the Art of Analog Design? appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Can AI Master the Art of Analog Design?"
-    },
-    {
-     "title": "How ADI Technology Powers Dexterous Manipulation in Humanoid Robots",
-     "link": "https://www.eetimes.com/how-adi-technology-powers-dexterous-manipulation-in-humanoid-robots/",
-     "pubDate": "Wed, 02 Dec 2026 13:56:36 +0000",
-     "summary": "See how ADI sensing, motor control, and edge intelligence enable humanoid robot hands to grasp and manipulate objects with precision. The post How ADI Technology Powers Dexterous Manipulation in Humanoid Robots appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "How ADI Technology Powers Dexterous Manipulation in Humanoid Robots"
     },
     {
      "title": "Tech Forum 2027: Telecos turn to AI to unlock revenue growth ahead of 6G investment cycle",
@@ -634,6 +634,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Honda Axed Its Wild-Looking 0-Series SUV In The U.S. Now It’s On Sale In India",
+     "link": "https://insideevs.com/news/817563/honda-india-alpha-launch-ev/",
+     "pubDate": "Wed, 02 Dec 2026 20:30:17 +0000",
+     "summary": "Honda's EV is designed for India and can cost as little as $12,000 if you opt for a battery-as-a-service rental program.",
+     "source": "InsideEVs",
+     "zh": "Honda Axed Its Wild-Looking 0-Series SUV In The U.S. Now It’s On Sale In India"
+    },
+    {
      "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
      "link": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
      "pubDate": "Wed, 02 Dec 2026 20:11:09 +0000",
@@ -768,14 +776,6 @@ window.INDUSTRY_DATA = {
      "summary": "The right-hand-drive Li Mega will officially launch in Hong Kong on December 9, with deliveries in Thailand expected to begin in the first quarter of 2027. For details, please visit CnEVPost (cnev.co).",
      "source": "CnEVPost",
      "zh": "Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027"
-    },
-    {
-     "title": "The 2027 Volvo EX90 Ditches The Single-Motor Version",
-     "link": "https://insideevs.com/news/817471/2027-volvo-ex90-ditches-single-motor/",
-     "pubDate": "Wed, 02 Dec 2026 09:26:40 +0000",
-     "summary": "The rear-wheel-drive EX90 survived for just one model year.",
-     "source": "InsideEVs",
-     "zh": "The 2027 Volvo EX90 Ditches The Single-Motor Version"
     },
     {
      "title": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
@@ -1066,6 +1066,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner",
+     "link": "https://www.genengnews.com/topics/drug-discovery/5-signs-the-life-sciences-real-estate-market-is-starting-to-turn-the-corner/",
+     "pubDate": "Wed, 02 Dec 2026 20:35:33 +0000",
+     "summary": "Companies were actively seeking approximately 13.3 million square feet of lab/R&D space across the nation’s top 13 life sciences clusters by the end of Q3, representing a nearly 2.8 million-square-foot increase from the prior quarter. The post 5 Signs the Life Sciences Real Estate Market Is Starting",
+     "source": "GEN",
+     "zh": "5 Signs the Life Sciences Real Estate Market Is Starting to Turn the Corner"
+    },
+    {
      "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
      "link": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
      "pubDate": "Wed, 02 Dec 2026 20:23:44 +0000",
@@ -1165,7 +1173,7 @@ window.INDUSTRY_DATA = {
      "title": "Cancer specialist CatalYm reloads with $153M",
      "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
      "pubDate": "Wed, 02 Dec 2026 09:14:00 -0500",
-     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia.",
+     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
      "source": "BioPharma Dive",
      "zh": "Cancer specialist CatalYm reloads with $153M"
     },
@@ -1226,14 +1234,6 @@ window.INDUSTRY_DATA = {
      "zh": "Argenx reports Phase 3 empasiprubart data in multifocal motor neuropathy"
     },
     {
-     "title": "AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors",
-     "link": "https://www.genengnews.com/topics/cancer/ai-uses-whole-genome-sequencing-to-predict-dna-repair-defects-in-tumors/",
-     "pubDate": "Tue, 01 Dec 2026 23:33:55 +0000",
-     "summary": "By combining four types of genomic changes, HRD-Fuse captures relationships that conventional tools can miss, offering researchers a broader view of tumor biology and platinum-treatment response. The post AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors appeared first on GEN -",
-     "source": "GEN",
-     "zh": "AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors"
-    },
-    {
      "title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
      "link": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
      "pubDate": "Tue, 01 Dec 2026 18:15:00 -0500",
@@ -1265,6 +1265,14 @@ window.INDUSTRY_DATA = {
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+     "link": "https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+     "pubDate": "Wed, 02 Dec 2026 20:22:56 +0000",
+     "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and",
+     "source": "NASA",
+     "zh": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth"
+    },
     {
      "title": "Dark energy may emerge from the same force that holds the universe together",
      "link": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
@@ -1392,14 +1400,6 @@ window.INDUSTRY_DATA = {
      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
      "source": "SpaceNews",
      "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "NASA Launches Foundation Model to Support Medical Research",
-     "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-     "pubDate": "Tue, 01 Dec 2026 20:00:48 +0000",
-     "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-     "source": "NASA",
-     "zh": "NASA Launches Foundation Model to Support Medical Research"
     },
     {
      "title": "FCC OKs SpaceX Data Center Plan",
@@ -1722,12 +1722,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+     "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+     "pubDate": "Wed, 02 Dec 2026 20:35:19 +0000",
+     "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+     "source": "Ars Technica",
+     "zh": "Court forces Kalshi to stop offering underage sports gambling in New York"
+    },
+    {
      "title": "与世行前副行长Basu的访谈：逆全球化，AI消灭劳动价值，全民基本股权",
      "link": "https://www.huxiu.com/article/4910431.html?f=rss",
      "pubDate": "Thu, 03 Dec 2026 04:19:39 +0800",
      "summary": "本文来自微信公众号： 培风客 ，作者：Odysseus 在差不多两个月前的外滩年会上，感谢CF40研究播客团队的邀请，我有幸去采访前任世界银行副行长和首席经济学家Kaushik Basu，并把它做成一个播客。 首先想说的是，我真的很喜欢Basu教授，他是一个理想主义者，他在2012年接任林毅夫教授担任世行的首席经济学家，在那之前他是印度政府的首席顾问，而他没有太多从政的经验，他一直以来致力于抗击贫困，在我们的访谈里面，他提到了Universal Basic Share的概念，就是他觉得给每个人平均收入其实已经不够了，未来劳动的价值会被AI消灭大部分。应该给每个人平均的股份。其实和马斯克做的事情",
      "source": "虎嗅",
      "zh": "与世行前副行长Basu的访谈：逆全球化，AI消灭劳动价值，全民基本股权"
+    },
+    {
+     "title": "How we secure Figma's multiplayer agent platform",
+     "link": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+     "pubDate": "Wed, 02 Dec 2026 20:11:39 +0000",
+     "summary": "Article URL: https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/ Comments URL: https://news.ycombinator.com/item?id=50735274 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "How we secure Figma's multiplayer agent platform"
     },
     {
      "title": "巴菲特留下的钱，将如何分割？",
@@ -1773,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "What to Make of the NSA Advisory",
      "link": "https://words.filippo.io/nsa-advisory/",
      "pubDate": "Wed, 02 Dec 2026 19:24:41 +0000",
-     "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 28 # Comments: 5",
+     "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 57 # Comments: 14",
      "source": "Hacker News",
      "zh": "What to Make of the NSA Advisory"
     },
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Truss: A programming language optimized for agent-written software",
      "link": "https://github.com/finiteloop/truss",
      "pubDate": "Wed, 02 Dec 2026 18:51:35 +0000",
-     "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 44 # Comments: 18",
+     "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 48 # Comments: 22",
      "source": "Hacker News",
      "zh": "Truss: A programming language optimized for agent-written software"
     },
@@ -1845,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "NPM crossed 1T monthly downloads in September",
      "link": "https://jonchurch.com/npm-global-trend/",
      "pubDate": "Wed, 02 Dec 2026 18:45:29 +0000",
-     "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 23 # Comments: 6",
+     "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 27 # Comments: 8",
      "source": "Hacker News",
      "zh": "NPM crossed 1T monthly downloads in September"
     },
@@ -1853,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Zig gets improved float parser/formatter",
      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
      "pubDate": "Wed, 02 Dec 2026 18:42:21 +0000",
-     "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 67 # Comments: 7",
+     "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 78 # Comments: 10",
      "source": "Hacker News",
      "zh": "Zig gets improved float parser/formatter"
     },
@@ -1861,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
      "link": "https://8e9f.github.io/amber_eye/",
      "pubDate": "Wed, 02 Dec 2026 18:38:35 +0000",
-     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 79 # Comments: 29",
+     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 89 # Comments: 43",
      "source": "Hacker News",
      "zh": "Amber Eye: a Slay the Spire engine approaching top-level play"
     },
@@ -1872,14 +1888,6 @@ window.INDUSTRY_DATA = {
      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
      "source": "TechCrunch",
      "zh": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm"
-    },
-    {
-     "title": "A Counterexample to the Invariant Subspace Problem on ℓ²",
-     "link": "https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample",
-     "pubDate": "Wed, 02 Dec 2026 18:35:01 +0000",
-     "summary": "Article URL: https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample Comments URL: https://news.ycombinator.com/item?id=50733470 Points: 11 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "A Counterexample to the Invariant Subspace Problem on ℓ²"
     },
     {
      "title": "How do you build securely when AI is writing more of the code?",
@@ -1952,14 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
      "source": "WIRED",
      "zh": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban"
-    },
-    {
-     "title": "玩家在 Steam 上减少原价购买游戏",
-     "link": "https://www.solidot.org/story?sid=86058",
-     "pubDate": "Thu, 03 Dec 2026 00:49:38 +0800",
-     "summary": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 Steam 以外的平台。36% 的用户看重第三方平台允许玩家交易、转售或赠送闲置激活码的灵活性。在仍选择通过 Steam 购买游戏的 31% 用户中，其中 57% 是出于便利性，45% 是为了避免遭遇诈骗或购买到假激活码。近半数用户表示，如果其它平台能提供更低的价格，他们愿意考虑转向",
-     "source": "Solidot",
-     "zh": "玩家在 Steam 上减少原价购买游戏"
     }
    ]
   },
@@ -1969,6 +1969,38 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation",
+     "link": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/",
+     "pubDate": "Wed, 02 Dec 2026 20:46:25 +0000",
+     "summary": "After security researcher Hussein Saleh published an investigation detailing how fake Meta Ads Manager apps had slipped past App Review, Apple removed all 19 from the App Store, including two that had appeared as paid advertisements above Meta’s official apps in search results. Here are the details.",
+     "source": "9to5Mac",
+     "zh": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation"
+    },
+    {
+     "title": "Kindle Scribe gets a big update with multitasking, voice search, and new PDF tools",
+     "link": "https://www.androidauthority.com/amazon-kindle-scribe-update-3742360/",
+     "pubDate": "Wed, 02 Dec 2026 20:45:27 +0000",
+     "summary": "Most of the features are available now for the 2025 Kindle Scribe.",
+     "source": "Android Authority",
+     "zh": "Kindle Scribe gets a big update with multitasking, voice search, and new PDF tools"
+    },
+    {
+     "title": "New York wins court order blocking Kalshi for users under 21",
+     "link": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/",
+     "pubDate": "Wed, 02 Dec 2026 20:38:48 +0000",
+     "summary": "The state's attorney general is pursuing a permanent injunction against the prediction market with a lawsuit filed in July.",
+     "source": "Engadget",
+     "zh": "New York wins court order blocking Kalshi for users under 21"
+    },
+    {
+     "title": "OpenAI expands its Dots agents to ChatGPT Plus users worldwide",
+     "link": "https://www.gsmarena.com/openai_expands_its_dots_agents_to_chatgpt_plus_users_worldwide-news-75744.php",
+     "pubDate": "Wed, 02 Dec 2026 21:31:02 +0100",
+     "summary": "OpenAI introduced Dots in ChatGPT back in late September, calling them proactive personal assistants that can take on ongoing responsibilities. Today, the company is expanding them to ChatGPT Plus subscribers worldwide, and thus it's also making them available on more plans in the European Economic ",
+     "source": "GSMArena",
+     "zh": "OpenAI expands its Dots agents to ChatGPT Plus users worldwide"
+    },
     {
      "title": "Your second iPhone case is free during OtterBox’s Cyber Week BOGO sale",
      "link": "https://9to5mac.com/2026/12/02/your-second-phone-case-is-free-during-otterboxs-cyber-week-bogo-sale/",
@@ -2114,14 +2146,6 @@ window.INDUSTRY_DATA = {
      "zh": "Google confirms list of Android phones with Tap to Share, no Samsung devices yet"
     },
     {
-     "title": "Google Wallet order tracking may soon let you manually mark packages as delivered",
-     "link": "https://www.androidauthority.com/google-wallet-order-tracking-manual-3742248/",
-     "pubDate": "Wed, 02 Dec 2026 17:46:24 +0000",
-     "summary": "You could fix package tracking yourself when carriers get it wrong.",
-     "source": "Android Authority",
-     "zh": "Google Wallet order tracking may soon let you manually mark packages as delivered"
-    },
-    {
      "title": "BIS battery listing hints at upcoming Nothing Phone (5) models",
      "link": "https://www.gsmarena.com/bis_battery_listing_hints_at_upcoming_nothing_phone_5_models-news-75737.php",
      "pubDate": "Wed, 02 Dec 2026 18:34:02 +0100",
@@ -2170,14 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "Sony expands Camera Verify beyond newsrooms, with a subscription"
     },
     {
-     "title": "Apple exploring ways to sell its products through AI agents, per report",
-     "link": "https://9to5mac.com/2026/12/02/apple-exploring-ways-to-sell-its-products-through-ai-agents-per-report/",
-     "pubDate": "Wed, 02 Dec 2026 16:35:34 +0000",
-     "summary": "A new report from Axios this week says Apple is “exploring ways to let consumers buy its hardware products directly through AI chat interfaces.” The report, which cites recent Apple job postings, says Apple is looking for various “agentic experience” and “platform integration” roles focused on the A",
-     "source": "9to5Mac",
-     "zh": "Apple exploring ways to sell its products through AI agents, per report"
-    },
-    {
      "title": "Gemini could soon work offline, build skills on its own, and reply in a chat bubble",
      "link": "https://www.gsmarena.com/gemini_could_soon_work_offline_build_skills_on_its_own_and_reply_in_a_chat_bubble-news-75736.php",
      "pubDate": "Wed, 02 Dec 2026 17:17:02 +0100",
@@ -2192,22 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.",
      "source": "Engadget",
      "zh": "Meta will start penalizing accounts that don't label 'realistic' AI content"
-    },
-    {
-     "title": "Google’s December Android Drop introduces seven new features",
-     "link": "https://www.gsmarena.com/googles_december_android_drop_introduces_seven_new_features-news-75733.php",
-     "pubDate": "Wed, 02 Dec 2026 16:02:02 +0100",
-     "summary": "Google has announced its latest December Android Drop, bringing seven new features to Android devices. It follows the September Android Drop, which introduced Motion Assist, Guided Vision, and more. The December drop brings an updated Tap to Share feature, which now supports photos and videos in add",
-     "source": "GSMArena",
-     "zh": "Google’s December Android Drop introduces seven new features"
-    },
-    {
-     "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
-     "link": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
-     "pubDate": "Wed, 02 Dec 2026 14:30:00 +0000",
-     "summary": "Pro and Plus users can also start using the company's redesigned mobile app.",
-     "source": "Engadget",
-     "zh": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier"
     }
    ]
   },
@@ -2218,6 +2218,110 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "November's REITs by short interest: PEB leads at 18.13%, AMT ranks lowest",
+     "link": "https://seekingalpha.com/news/4678618-novembers-reits-by-short-interest-peb-leads-at-1813-amt-ranks-lowest?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 15:45:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "November's REITs by short interest: PEB leads at 18.13%, AMT ranks lowest"
+    },
+    {
+     "title": "CFRA sees manageable reaction to Buffett's death on Berkshire's B shares, maintains Hold rating",
+     "link": "https://seekingalpha.com/news/4678861-cfra-sees-manageable-reaction-to-buffetts-death-on-berkshires-b-shares-maintains-hold-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 15:43:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "CFRA sees manageable reaction to Buffett's death on Berkshire's B shares, maintains Hold rating"
+    },
+    {
+     "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+     "link": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+     "pubDate": "Wed, 02 Dec 2026 20:37:27 GMT",
+     "summary": "NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security",
+     "source": "CNBC",
+     "zh": "NSA urges faster encryption upgrades as AI discovery raises security risks"
+    },
+    {
+     "title": "亚马逊(AMZN.O)：西雅图港卫星工厂预计2028年投入运营",
+     "link": "http://stock.eastmoney.com/news/1611,202612033945828137.html",
+     "pubDate": "Thu, 03 Dec 2026 04:36:15 +0800",
+     "summary": "亚马逊 (AMZN.O)：西雅图港卫星工厂预计2028年投入运营。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "亚马逊(AMZN.O)：西雅图港卫星工厂预计2028年投入运营"
+    },
+    {
+     "title": "亚马逊(AMZN.O)：亚马逊LEO将在普吉特海湾投资近20亿美元",
+     "link": "http://stock.eastmoney.com/news/1611,202612033945828062.html",
+     "pubDate": "Thu, 03 Dec 2026 04:36:14 +0800",
+     "summary": "亚马逊 (AMZN.O)： 亚马逊 LEO将在普吉特海湾投资近20亿美元，支持超过1400个岗位。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "亚马逊(AMZN.O)：亚马逊LEO将在普吉特海湾投资近20亿美元"
+    },
+    {
+     "title": "Phillips 66 hiked to Buy, Marathon cut at Goldman while still long-term positive on refining",
+     "link": "https://seekingalpha.com/news/4678855-phillips-66-hiked-to-buy-marathon-cut-at-goldman-while-still-long-term-positive-on-refining?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 15:35:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Phillips 66 hiked to Buy, Marathon cut at Goldman while still long-term positive on refining"
+    },
+    {
+     "title": "亚马逊：西雅图港卫星工厂预计2028年投入运营",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945827339.html",
+     "pubDate": "Thu, 03 Dec 2026 04:34:38 +0800",
+     "summary": "亚马逊 称， 亚马逊 LEO将在普吉特海湾投资近20亿美元，支持超过1400个岗位；西雅图港卫星工厂预计2028年投入运营。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "亚马逊：西雅图港卫星工厂预计2028年投入运营"
+    },
+    {
+     "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+     "link": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 20:33:00 GMT",
+     "summary": "Rules around access to advanced U.S. chips have been debated for years, and Huang’s testimony could drive momentum to implement more, experts say.",
+     "source": "MarketWatch",
+     "zh": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday"
+    },
+    {
+     "title": "伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945827931.html",
+     "pubDate": "Thu, 03 Dec 2026 04:32:14 +0800",
+     "summary": "伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "伊拉克总理与伊朗总统通电话，讨论地区事态发展及加强稳定的努力"
+    },
+    {
+     "title": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行",
+     "link": "http://finance.eastmoney.com/news/1345,202612023945721681.html",
+     "pubDate": "Thu, 03 Dec 2026 04:32:14 +0800",
+     "summary": "美东时间周三，美股三大指数走势分化，截至发稿，道琼斯指数涨0.81%，标普500指数涨0.15%， 纳斯达克 综合 指数跌0.2%。 AI硬件板块探底回升，截至发稿，费城 半导体 指数跌1.73%。个股方面， 闪迪 跌3.62%， 应用材料 跌2.83%， 英伟达 跌2.52%， 拉姆研究 跌2.33%， 英特尔 跌2.24%，ARM跌2.13%。 伯克希尔哈撒韦-B 涨0.07%，报574.115美元，总市值约1.22万亿美元。巴菲特离世之后，资金持续评估伯克希尔投资组合、现金配置以及管理层交接带来的长期影响。 商品市场方面，国际金银价格同步上行、原油价格震荡调整，截至发稿，布伦特原油涨0.",
+     "source": "东方财富股票",
+     "zh": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行"
+    },
+    {
+     "title": "伊拉克总理办公室：伊拉克总理与伊朗总统在电话中讨论了该地区的事态发展以及加强稳定的努力",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945828326.html",
+     "pubDate": "Thu, 03 Dec 2026 04:31:50 +0800",
+     "summary": "伊拉克总理办公室：伊拉克总理与伊朗总统在电话中讨论了该地区的事态发展以及加强稳定的努力。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊拉克总理办公室：伊拉克总理与伊朗总统在电话中讨论了该地区的事态发展以及加强稳定的努力"
+    },
+    {
+     "title": "Medical Properties Trust tops November's most-shorted REITs up to $2B",
+     "link": "https://seekingalpha.com/news/4678620-medical-properties-trust-tops-novembers-most-shorted-reits-up-to-2b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 15:30:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Medical Properties Trust tops November's most-shorted REITs up to $2B"
+    },
+    {
+     "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+     "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 20:27:00 GMT",
+     "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+     "source": "MarketWatch",
+     "zh": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died"
+    },
+    {
      "title": "Amazon&apos;s Twitch CEO plans to leave livestreaming site after nearly four years",
      "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
      "pubDate": "Wed, 02 Dec 2026 20:26:52 GMT",
@@ -2226,20 +2330,20 @@ window.INDUSTRY_DATA = {
      "zh": "Amazon&apos;s Twitch CEO plans to leave livestreaming site after nearly four years"
     },
     {
-     "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-     "link": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
-     "pubDate": "Wed, 02 Dec 2026 20:25:32 GMT",
-     "summary": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
-     "source": "CNBC",
-     "zh": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform"
-    },
-    {
      "title": "Marathon Petroleum downgraded by Goldman Sachs",
      "link": "https://seekingalpha.com/news/4678858-marathon-petroleum-downgraded-by-goldman-sachs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 02 Dec 2026 15:25:24 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Marathon Petroleum downgraded by Goldman Sachs"
+    },
+    {
+     "title": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.",
+     "link": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 20:09:00 GMT",
+     "summary": "Berkshire’s biggest post-Buffett shift could be paying a dividend.",
+     "source": "MarketWatch",
+     "zh": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided."
     },
     {
      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
@@ -2258,68 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "General Dynamics declares $1.59 dividend"
     },
     {
-     "title": "Friedman declares $0.04 dividend",
-     "link": "https://seekingalpha.com/news/4678856-friedman-declares-0_04-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 15:06:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Friedman declares $0.04 dividend"
-    },
-    {
      "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
      "pubDate": "Wed, 02 Dec 2026 20:05:24 GMT",
      "summary": "Commerce Secretary Howard Lutnick will sit for a sworn Senate interview Dec. 17 on Nvidia chip exports and potential diversion to China.",
      "source": "CNBC",
      "zh": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17"
-    },
-    {
-     "title": "Apollo-backed Brightspeed weighing possible bankruptcy - Bloomberg",
-     "link": "https://seekingalpha.com/news/4678848-apollo-backed-brightspeed-weighing-possible-bankruptcy-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 15:02:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Apollo-backed Brightspeed weighing possible bankruptcy - Bloomberg"
-    },
-    {
-     "title": "黄仁勋参加GTC华盛顿大会的代理安全小组讨论",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945824881.html",
-     "pubDate": "Thu, 03 Dec 2026 03:57:59 +0800",
-     "summary": "黄仁勋参加GTC华盛顿大会的代理安全小组讨论。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "黄仁勋参加GTC华盛顿大会的代理安全小组讨论"
-    },
-    {
-     "title": "Cemex raised at RBC as stock price down but prospects up",
-     "link": "https://seekingalpha.com/news/4678853-cemex-raised-at-rbc-as-stock-price-down-but-prospects-up?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 14:56:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cemex raised at RBC as stock price down but prospects up"
-    },
-    {
-     "title": "鲁比奥警告俄乌冲突有向欧洲蔓延之势 俄罗斯周边国家收紧边境管控",
-     "link": "http://finance.eastmoney.com/news/1438,202612033945824738.html",
-     "pubDate": "Thu, 03 Dec 2026 03:55:08 +0800",
-     "summary": "据媒体报道，美国国务卿鲁比奥当地时间周三警告称，近几周以来， 俄乌冲突外溢至其他国家的风险正在上升 。 与此同时，北约各国外长正齐聚布鲁塞尔，讨论联盟当前面临的安全挑战。 鲁比奥当天与北约秘书长吕特共同会见记者时表示：“比当前战争本身更糟糕的事情，就是战火蔓延至其他国家。” 他指出：“我们看到，越来越多的导弹、 无人机 以及袭击事件波及其他国家的领土，其中甚至包括北约成员国。这种情况非常令人担忧。” “过去几周乃至几个月，我们看到俄乌冲突进一步向其他国家蔓延的风险明显上升，这一趋势令人警惕，必须得到应对。” 鲁比奥重申，特朗普政府将“尽一切努力”推动相关进程，争取以一种持久且各方能够接受的方式",
-     "source": "东方财富股票",
-     "zh": "鲁比奥警告俄乌冲突有向欧洲蔓延之势 俄罗斯周边国家收紧边境管控"
-    },
-    {
-     "title": "Meta plans to rent capacity from Crux AI in multi-billion dollar deal: report",
-     "link": "https://seekingalpha.com/news/4678852-meta-plans-to-rent-capacity-from-crux-ai-in-multi-billion-dollar-deal-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 14:54:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Meta plans to rent capacity from Crux AI in multi-billion dollar deal: report"
-    },
-    {
-     "title": "早知天下事 | 特朗普拒与伊朗达成协议；伊威胁摧毁地区能源；鲁比奥警告俄乌战火外溢；巴菲特逝世",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945824679.html",
-     "pubDate": "Thu, 03 Dec 2026 03:52:20 +0800",
-     "summary": "美国总统特朗普12月1日表示，美国已无意与伊朗达成协议以结束冲突。特朗普表示，美方不打算同伊朗达成任何形式的协议，“我们认为已经不再需要什么协议了，他们（伊朗）并没有履行他们本应承担的义务”。 特朗普还在1日表示，美国正在“在太空中测试武器”。他说：“我们在太空方面处于领先地位，因为我们拥有太空军……我们正在太空中进行大量测试。” 数千名以色列右翼支持者1日晚在看守政府总理内塔尼亚胡动员下聚集在议会大厦外示威抗议，要求不得组建一个依赖阿拉伯裔政党支持的政府。 按《以色列时报》说法，这是内塔尼亚胡为阻止正直党主席艾森科特组阁而动员支持者“最后一搏”。正直党发表声明，谴责内塔尼亚胡“煽风点火”可能",
-     "source": "东方财富股票",
-     "zh": "早知天下事 | 特朗普拒与伊朗达成协议；伊威胁摧毁地区能源；鲁比奥警告俄乌战火外溢；巴菲特逝世"
     },
     {
      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
@@ -2330,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "Huang vows to ‘keep national security in mind’ after Washington grilling"
     },
     {
-     "title": "谷歌170亿美元加码佐治亚数据中心 无视政治逆风",
-     "link": "http://stock.eastmoney.com/news/1611,202612033945824524.html",
-     "pubDate": "Thu, 03 Dec 2026 03:46:18 +0800",
-     "summary": "Alphabet旗下谷歌宣布在佐治亚州奥古斯塔附近投资170亿美元建设新 数据中心 园区 ，这是科技巨头为支撑 人工智能 而掀起的基础设施竞赛的最新一役，也让这家公司正面迎上当地日益升温的 数据中心 反对声浪。 谷歌周三表示，该项目位于哥伦比亚县，预计将在建设期间创造数千个就业岗位，并带来450个长期职位。消息公布后，佐治亚州最大 电力 公司Southern Co.股价当日上涨约2%。 这笔投资凸显出 数据中心 建设热潮正同时推高 电力 需求、引发用户电费担忧，并在佐治亚形成新的政治风险点： 候任民主党州长Keisha Lance Bottoms将于明年1月接替共和党人Brian Kemp，她",
-     "source": "东方财富股票",
-     "zh": "谷歌170亿美元加码佐治亚数据中心 无视政治逆风"
-    },
-    {
      "title": "谷歌170亿美元加码佐治亚数据中心，无视政治逆风",
      "link": "https://wallstreetcn.com/articles/3787217",
      "pubDate": "Thu, 03 Dec 2026 03:44:22 +0800",
@@ -2346,28 +2386,36 @@ window.INDUSTRY_DATA = {
      "zh": "谷歌170亿美元加码佐治亚数据中心，无视政治逆风"
     },
     {
-     "title": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行",
-     "link": "http://finance.eastmoney.com/news/1345,202612023945721681.html",
-     "pubDate": "Thu, 03 Dec 2026 03:40:14 +0800",
-     "summary": "美东时间周三，美股三大指数走势分化，截至发稿，道琼斯指数涨0.76%，标普500指数涨0.13%， 纳斯达克 综合 指数跌0.27%。 AI硬件板块探底回升，截至发稿，费城 半导体 指数跌1.73%。个股方面， 闪迪 跌3.62%， 应用材料 跌2.83%， 英伟达 跌2.52%， 拉姆研究 跌2.33%， 英特尔 跌2.24%，ARM跌2.13%。 伯克希尔哈撒韦-B 涨0.07%，报574.115美元，总市值约1.22万亿美元。巴菲特离世之后，资金持续评估伯克希尔投资组合、现金配置以及管理层交接带来的长期影响。 商品市场方面，国际金银价格同步上行、原油价格震荡调整，截至发稿，布伦特原油涨0",
-     "source": "东方财富股票",
-     "zh": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行"
-    },
-    {
-     "title": "特朗普称 1.5万亿美元的军费需求不能削减",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945824372.html",
-     "pubDate": "Thu, 03 Dec 2026 03:37:23 +0800",
-     "summary": "特朗普称，1.5万亿美元的军费需求不能削减。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "特朗普称 1.5万亿美元的军费需求不能削减"
-    },
-    {
      "title": "Anthropic gives the encryption industry a scare. What investors need to know",
      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
      "pubDate": "Wed, 02 Dec 2026 19:35:11 GMT",
      "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
      "source": "CNBC",
      "zh": "Anthropic gives the encryption industry a scare. What investors need to know"
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 19:30:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
+     "link": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 19:19:00 GMT",
+     "summary": "Amazon’s Zoox and Google’s Waymo also operate in Miami.",
+     "source": "MarketWatch",
+     "zh": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami"
+    },
+    {
+     "title": "What Warren Buffett can teach families about estate planning",
+     "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 19:18:00 GMT",
+     "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
+     "source": "MarketWatch",
+     "zh": "What Warren Buffett can teach families about estate planning"
     },
     {
      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
@@ -2408,54 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
      "source": "SEC",
      "zh": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers"
-    },
-    {
-     "title": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts",
-     "link": "https://www.finextra.com/newsarticle/48847/uk-government-backs-ofcom-plan-to-hold-big-tech-accountable-for-scam-adverts?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Wed, 02 Dec 2026 16:15:00 GMT",
-     "summary": "The UK government has given its backing to new rules requiring tech companies to improve their detection and prevention of financial scams on their social media platforms.",
-     "source": "Finextra",
-     "zh": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts"
-    },
-    {
-     "title": "Bank of Ireland partners Gimi to make learning about money fun for kids",
-     "link": "https://www.finextra.com/newsarticle/48846/bank-of-ireland-partners-gimi-to-make-learning-about-money-fun-for-kids?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Wed, 02 Dec 2026 15:47:00 GMT",
-     "summary": "Bank of Ireland is making the Gimi financial education and money management app available free to all Smart Start customers, giving children new ways to build practical money skills through saving, spending, games and quizzes.",
-     "source": "Finextra",
-     "zh": "Bank of Ireland partners Gimi to make learning about money fun for kids"
-    },
-    {
-     "title": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化",
-     "link": "https://wallstreetcn.com/articles/3787211",
-     "pubDate": "Wed, 02 Dec 2026 23:45:55 +0800",
-     "summary": "英伟达正式加入智能体安全运营中心联盟（Agentic SOC Alliance），成为该行业联盟的最新成员。这一动作表明，在自主AI智能体承担越来越多安全防御任务的背景下，AI安全正从附加功能变为安全架构的基础部分。 联盟于12月2日宣布了这一消息。 英伟达将与Armadin、CrowdStrike、LangChain、ReversingLabs等创始成员合作，共同定义开放、可互操作的AI驱动安全运营架构，重点聚焦智能体安全。 对市场而言，这意味着安全软件与AI基础设施两条赛道的结合正在加速。企业客户在选择安全平台与AI模型时需要一套可验证的治理规则，而联盟试图提供这类标准的统一参照。 目前，",
-     "source": "华尔街见闻",
-     "zh": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化"
-    },
-    {
-     "title": "欧洲天然气库存创十年最快消耗速度！高盛警告：气价恐飙破100欧元大关",
-     "link": "https://wallstreetcn.com/articles/3787209",
-     "pubDate": "Wed, 02 Dec 2026 23:45:45 +0800",
-     "summary": "欧洲天然气市场正面临库存与供应的双重压力：冬季尚未过半，储气水平已显著低于往年同期，全球LNG供应中断又进一步加剧了欧洲争夺现货资源的压力，TTF天然气价格面临新一轮上涨风险。 据彭博汇编的Gas Infrastructure Europe数据， 欧盟天然气库存自10月下旬峰值以来已下降10.5个百分点，目前仅约64.5%，远低于同期十年均值85.5%，库存消耗速度创十年来最快。 Wood Mackenzie能源专家David Lewis表示，当前库存水平在这一时点已“危险地偏低”，如果寒潮持续且海湾地区供应受限，TTF价格可能进一步上涨，以避免实际短缺。周二早间，欧洲基准TTF天然气价格约为",
-     "source": "华尔街见闻",
-     "zh": "欧洲天然气库存创十年最快消耗速度！高盛警告：气价恐飙破100欧元大关"
-    },
-    {
-     "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
-     "link": "https://www.finextra.com/newsarticle/48845/moneysupermarket-brings-financial-services-to-dots-in-chatgpt-for-uk-launch?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Wed, 02 Dec 2026 15:22:00 GMT",
-     "summary": "OpenAI is rolling out its dots personal AI agents to ChatGPT Plus users in the UK, with comparison site MoneySuperMarket onboard as its financial services launch partner.",
-     "source": "Finextra",
-     "zh": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch"
-    },
-    {
-     "title": "Banco do Brasil partners Wise Platform on multi-currency accounts and international payments",
-     "link": "https://www.finextra.com/newsarticle/48844/banco-do-brasil-partners-wise-platform-on-multi-currency-accounts-and-international-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Wed, 02 Dec 2026 14:59:00 GMT",
-     "summary": "Banco do Brasil has enlisted Wise Platform for a global multi-currency account, initially targeting the high-income segment.",
-     "source": "Finextra",
-     "zh": "Banco do Brasil partners Wise Platform on multi-currency accounts and international payments"
     }
    ]
   },

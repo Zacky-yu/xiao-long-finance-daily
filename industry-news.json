@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/2 12:51:52",
+ "generated_at": "2026/12/2 13:11:54",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+     "link": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+     "pubDate": "Wed, 02 Dec 2026 01:00:00 -0800",
+     "summary": "We took 48 published CS papers, deleted each one&apos;s key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper &middot; Leaderboard &middot; Cod",
+     "source": "BAIR Blog",
+     "zh": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2"
+    },
     {
      "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked",
      "link": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
@@ -239,14 +247,6 @@
      "summary": "智东西 编译 | 杨京丽 编辑 | 李水青 智东西12月1日消息，今日，百度发布并开源轻量级 矢量图生成模型文心Unlimited SVG 。该模型能够依据参考图片，重新绘制原图，生成可无限缩放、高度可编辑的SVG矢量图。 根据模型技术博客，文心Unlimited SVG 基于DeepSeek-OCR 构建，其 激活参数量约0.5B ，采用 混合专家（MoE）架构 ，支持本地部署。与扩散模型常见的图像生成方式不同，文心Unlimited SVG 通过语言模型直接生成SVG代码 ，用坐标、线条、形状和颜色等数值还原原图视觉信息。 模型发布后，智东西第一时间进行了体验。整体来看，文心Unlimit",
      "source": "智东西",
      "zh": "0.5B激活参数！百度开源新模型，图片一键变可编辑矢量图"
-    },
-    {
-     "title": "虚惊一场？Anthropic揭晓AI密码学研究，主攻后量子，现行加密没“破防”",
-     "link": "https://zhidx.com/p/615905.html",
-     "pubDate": "Tue, 01 Dec 2026 19:04:59 +0800",
-     "summary": "智东西 编译 | 孙小雯 编辑 | 云鹏 智东西12月1日消息，今天，Anthropic公布 四篇格密码学 理论论文，涉及后量子密码。其中第一篇找到了结构化格密码潜在的 安全弱点 ，后三篇则完善了非结构化格密码的安全性证明。Anthropic称，这些成果目前不会对现实安全系统产生实际影响。 ▲Anthropic官方公告（图源：X） 此前许多AI密码学研究主要针对 现有互联网公钥体系 ，例如RSA，这些算法的安全性依赖特定数学问题难以求解。但是当未来量子计算机足够强大时，这些数学问题可能被专门的量子算法“暴力破解”。 而格密码则是面向 下一代密码系统 的体系，它利用高维格中寻找足够短的非零向量等",
-     "source": "智东西",
-     "zh": "虚惊一场？Anthropic揭晓AI密码学研究，主攻后量子，现行加密没“破防”"
     }
    ]
   },
@@ -256,6 +256,22 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "US praises Singapore for blocking chip rerouting, seeks trusted AI data centers",
+     "link": "https://www.digitimes.com/news/a20261202PD202/singapore-data-center-chips-shipments-usa.html",
+     "pubDate": "Wed, 2 Dec 2026 04:47:46 GMT",
+     "summary": "US State Department Deputy Secretary for Economic Affairs Jacob Helberg said the US hopes Singapore will set a benchmark for trusted AI data centers, adding that Singapore's cooperation has impressed Washington.",
+     "source": "DIGITIMES",
+     "zh": "US praises Singapore for blocking chip rerouting, seeks trusted AI data centers"
+    },
+    {
+     "title": "Aspeed secures OSAT capacity as BMC demand rises",
+     "link": "https://www.digitimes.com/news/a20261202PD200/aspeed-bmc-capacity-testing-demand.html",
+     "pubDate": "Wed, 2 Dec 2026 04:10:40 GMT",
+     "summary": "Aspeed, a global leading supplier of baseboard management controller (BMC) chips for remote server management, said expanding AI applications will drive server shipments as data center demand grows. To ensure stable supply, the company is strengthening cooperation with supply chain partners by expan",
+     "source": "DIGITIMES",
+     "zh": "Aspeed secures OSAT capacity as BMC demand rises"
+    },
     {
      "title": "Japan's NGK to invest US$1.3B to expand semiconductor component production capacity by 70%",
      "link": "https://www.digitimes.com/news/a20261202VL212/manufacturing-production-capacity-demand-investment-production.html",
@@ -287,22 +303,6 @@
      "summary": "The smart home market is poised for continued growth in 2027 as standardized controls and Matter certification lower development costs, driving a wave of more affordable devices.",
      "source": "DIGITIMES",
      "zh": "Tech Forum 2027: Smart home market to expand in 2027, with pricing, energy and subscriptions in focus"
-    },
-    {
-     "title": "Bellwether Electronic builds NPI line for next-generation EBO optics",
-     "link": "https://www.digitimes.com/news/a20261202PD214/bellwether-optics-supplier-injection-molding-demand.html",
-     "pubDate": "Wed, 2 Dec 2026 03:16:48 GMT",
-     "summary": "Bellwether Electronic, a supplier of connectors, cable harnesses, circuit board assemblies, metal injection molding (MIM) parts, and busbars, has seen profits rise in recent years in conjunction with growing demand for AI infrastructure, which has in turn driven demand for higher-specification high-",
-     "source": "DIGITIMES",
-     "zh": "Bellwether Electronic builds NPI line for next-generation EBO optics"
-    },
-    {
-     "title": "Tech Forum 2027: Edge AI shifts to local computing, with 40 TOPS as market threshold",
-     "link": "https://www.digitimes.com/news/a20261202PD209/edge-ai-ai-applications-cost-industrial-demand.html",
-     "pubDate": "Wed, 2 Dec 2026 03:10:41 GMT",
-     "summary": "As generative AI applications expand rapidly, demand for AI computing is shifting from the cloud to end devices and enterprise infrastructure and is expected to drive a new growth phase for the edge AI market. DIGITIMES senior analyst Zouhao Shen said cost efficiency is likely to make 40 TOPS a key ",
-     "source": "DIGITIMES",
-     "zh": "Tech Forum 2027: Edge AI shifts to local computing, with 40 TOPS as market threshold"
     },
     {
      "title": "Top Ten (less 5) PC vendors in Q3",
@@ -649,6 +649,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+     "link": "https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026/",
+     "pubDate": "Wed, 02 Dec 2026 04:55:36 +0000",
+     "summary": "The 7 Chinese companies in the top 10 held a combined 73.6% share of the global EV battery market, up 3.2 percentage points year-on-year. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%"
+    },
+    {
      "title": "Nio plunges 10% in Hong Kong as weak Q4 guidance and cost pressures weigh",
      "link": "https://cnevpost.com/2026/12/02/nio-plunges-hk-weak-q4-guidance-cost-pressures/",
      "pubDate": "Wed, 02 Dec 2026 02:45:40 +0000",
@@ -775,14 +783,6 @@
      "summary": "Nio is confident that the ET5 Touring and ES6 can return to their previous steady monthly sales levels of over 10,000 to 15,000 units, or even surpass those levels. For details, please visit CnEVPost (cnev.co).",
      "source": "CnEVPost",
      "zh": "Nio Q3 2026 earnings call: Live updates"
-    },
-    {
-     "title": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-     "link": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/",
-     "pubDate": "Tue, 01 Dec 2026 12:03:44 +0000",
-     "summary": "Overseas markets continued to support BYD's overall sales growth, while the year-on-year decline in its domestic sales narrowed further. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record"
     },
     {
      "title": "A Major Automotive Supplier Wants You To Forget About Parking And Charging Your EV",
@@ -932,7 +932,7 @@
      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
      "link": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
      "pubDate": "Tue, 01 Dec 2026 13:30:34 -0500",
-     "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
+     "summary": "&nbsp;Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
      "source": "Utility Dive",
      "zh": "SEIA ups 5-year US energy storage forecast amid industry tailwinds"
     },
@@ -945,12 +945,12 @@
      "zh": "AI Is Upending Mathematics And Physics. What Could Possibly Go Wrong?"
     },
     {
-     "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.",
+     "title": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos.",
      "link": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
      "pubDate": "Tue, 01 Dec 2026 13:00:00 -0500",
      "summary": "PJM&rsquo;s proposal will slow new generation deployment and customer interconnections across the region, writes&nbsp;John Miller, the director of transmission policy at the Corporate Energy Buyers Association.",
      "source": "Utility Dive",
-     "zh": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos."
+     "zh": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos."
     },
     {
      "title": "Duke Indiana requests $431M rate hike for coal plants, grid upgrades",
@@ -1281,6 +1281,14 @@
    "total": 6,
    "items": [
     {
+     "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+     "link": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+     "pubDate": "Wed, 02 Dec 2026 05:05:00 +0000",
+     "summary": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+     "source": "Space.com",
+     "zh": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today"
+    },
+    {
      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
      "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
      "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
@@ -1351,14 +1359,6 @@
      "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers light",
      "source": "NASA",
      "zh": "What’s Up: December 2026 Skywatching Tips from NASA"
-    },
-    {
-     "title": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
-     "link": "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics",
-     "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
-     "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
-     "source": "Space.com",
-     "zh": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?"
     },
     {
      "title": "Hubble Spots Sea of Stars",
@@ -1729,12 +1729,68 @@
    "total": 18,
    "items": [
     {
+     "title": "印度Google Play审核卡了11天，3人小团队要不要为过审专门排一个人？",
+     "link": "https://www.baijing.cn/question/639111",
+     "pubDate": "Wed, 02 Dec 2026 05:01:10 +0000",
+     "summary": "我们做的是工具类App（文件清理方向），刚上线两个月，团队3个人，其中1个兼职负责上架和合规。上周三提交Google Play印度区新版本，被以「数据安全表单信息不一致」打回，改完再提交又卡了11天没动静，巴基斯坦和孟加拉两个站点的包还排着没敢提。现在我一个人既盯发版又盯投放，每轮审核来回至少占掉3天排期，版本节奏已经拖了两周。试过按Play Console的提示逐项核对表单、也发过两次申诉邮件，都只收到模板回复，卡在不知道印度审核到底卡的是表单字段还是隐私政策链接这一层。想问问有在南亚上架经验的同行：这种反复打回的情况，是值得专门抽半个人手长期跟进，还是先砍掉印巴孟三站的发版频率保主线？",
+     "source": "白鲸出海",
+     "zh": "印度Google Play审核卡了11天，3人小团队要不要为过审专门排一个人？"
+    },
+    {
+     "title": "蔚小理不发新车、劳斯莱斯集体撤展：2026广州车展，车企都在重算一笔账",
+     "link": "https://www.tmtpost.com/8223606.html",
+     "pubDate": "Wed, 02 Dec 2026 12:57:00 +0800",
+     "summary": "这届广州车展，最贵的不是哪台新车，而是“清醒”。 劳斯莱斯们撤了展台，蔚小理零按下了新车首发键。热闹背后，其实是全行业都在重算一笔账：当利润被压到极限，每一块钱到底该花在哪？ 从抢声量到算细账，下半场的胜负手，早就在汽车之外了。",
+     "source": "钛媒体",
+     "zh": "蔚小理不发新车、劳斯莱斯集体撤展：2026广州车展，车企都在重算一笔账"
+    },
+    {
+     "title": "东风日产回应启辰销售公司将注销：正常经营管理举措，启辰品牌本身不注销",
+     "link": "https://www.ithome.com/1/035/629.htm",
+     "pubDate": "Wed, 02 Dec 2026 04:53:43 GMT",
+     "summary": "IT之家 12 月 2 日消息，据蓝鲸新闻今日报道，就东风启辰汽车销售有限公司被曝进入注销流程，东风日产方面回应称， 此次注销是东风启辰业务整合、优化组织架构的正常经营管理举措，启辰品牌本身不注销，将持续开展经营 。 东风日产方面表示，目前，东风启辰已纳入东风日产管理体系， 其售后服务、车辆质保等消费者权益均由东风日产体系全面承接保障 ，不受任何影响。 IT之家查询公开资料获悉，启辰最初是东风日产在 2010 年 9 月推出的合资自主品牌，2017 年 2 月成立独立的东风启辰汽车公司，但 2020 年 12 月又重新纳入东风日产管理体系。",
+     "source": "IT之家",
+     "zh": "东风日产回应启辰销售公司将注销：正常经营管理举措，启辰品牌本身不注销"
+    },
+    {
+     "title": "在《GTA 6》里找到撞脸 Turtle Beach 标的棕榈树，就能赢 25000 美元现金",
+     "link": "https://www.ithome.com/1/035/628.htm",
+     "pubDate": "Wed, 02 Dec 2026 04:53:37 GMT",
+     "summary": "IT之家 12 月 2 日消息，美国游戏音频设备品牌乌龟海滩（Turtle Beach）的棕榈树搜寻活动正在进行，这是一场全球性赛事，会为一名幸运的《GTA 6》玩家颁发 25,000 美元 （IT之家注：现汇率约合 16.7 万元人民币） 现金大奖。 Turtle Beach Logo 游戏里以佛罗里达、迈阿密为原型打造的莱昂尼达和罪城遍布棕榈树，本次活动的核心，就是在游戏里找到一棵外形最像乌龟海滩品牌 Logo 的棕榈树并截图。 据IT之家了解，活动从现在持续到 12 月 10 日。玩家找到符合特征的棕榈树并截图后，可以前往乌龟海滩棕榈树搜寻活动页面上传图片参赛。符合参赛要求的截图会自动打",
+     "source": "IT之家",
+     "zh": "在《GTA 6》里找到撞脸 Turtle Beach 标的棕榈树，就能赢 25000 美元现金"
+    },
+    {
+     "title": "当 AI 帮人下单，货架开放权该由谁掌握？",
+     "link": "https://www.tmtpost.com/8225387.html",
+     "pubDate": "Wed, 02 Dec 2026 12:53:00 +0800",
+     "summary": "AI购物Agent来袭，亚马逊与Meta Muse都不想放手。",
+     "source": "钛媒体",
+     "zh": "当 AI 帮人下单，货架开放权该由谁掌握？"
+    },
+    {
+     "title": "腾讯阿里字节，又在新赛道卷打起来了",
+     "link": "https://www.huxiu.com/article/4910184.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 12:50:45 +0800",
+     "summary": "本文来自微信公众号： 人人都是产品经理 ，作者：怪哥 AI办公还没普及呢，AI大厂们又开始卷Personal Agent了？？？ 11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0。 今天，阿里旗下AI编程产品Qoder又推出了一个新的AI助理「QBot」。 短短9天，腾讯、阿里、字节接连在Personal Agent（个人智能体）赛道上有了新动作。加上此前已经亮相的产品，这几家大厂布局的个人智能体至少有8款。 01阿里又推出了一个AI助理 阿里这次推出的QBot，官",
+     "source": "虎嗅",
+     "zh": "腾讯阿里字节，又在新赛道卷打起来了"
+    },
+    {
      "title": "House lawmakers were unsatisfied with Nvidia CEO Jensen Huang&apos;s answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment (Ayah Ali-Ahmad/The Washington Sun)",
      "link": "https://www.techmeme.com/261201/p64#a261201p64",
      "pubDate": "Tue, 01 Dec 2026 23:45:00 -0500",
-     "summary": "Ayah Ali-Ahmad / The Washington Sun : House lawmakers were unsatisfied with Nvidia CEO Jensen Huang's answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment &nbsp; &mdash;&nbsp; Nvidia CEO Jensen Huang claimed to not recall details about the Singapore company at ",
+     "summary": "Ayah Ali-Ahmad / The Washington Sun : House lawmakers were unsatisfied with Nvidia CEO Jensen Huang's answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment &nbsp; &mdash;&nbsp; Nvidia CEO Jensen Huang showed &ldquo;a willful blindness to the crossroads of nation",
      "source": "Techmeme",
      "zh": "House lawmakers were unsatisfied with Nvidia CEO Jensen Huang&apos;s answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment (Ayah Ali-Ahmad/The Washington Sun)"
+    },
+    {
+     "title": "可口可乐最有名的投资人，走了",
+     "link": "https://www.tmtpost.com/8225382.html",
+     "pubDate": "Wed, 02 Dec 2026 12:43:00 +0800",
+     "summary": "一生与时间为友。",
+     "source": "钛媒体",
+     "zh": "可口可乐最有名的投资人，走了"
     },
     {
      "title": "Rep. Greg Meeks says Nvidia CEO Jensen Huang admitted under oath before Congress that some Nvidia AI chips were diverted to China, reversing years of denials (Vlad Savov/Bloomberg)",
@@ -1801,14 +1857,6 @@
      "zh": "蔚来能源与浙江高速签署产业合作框架协议，首座高速枢纽换电站完成交付"
     },
     {
-     "title": "“百利天恒以后要自己扛了”",
-     "link": "https://www.tmtpost.com/8225367.html",
-     "pubDate": "Wed, 02 Dec 2026 12:23:00 +0800",
-     "summary": "一场从“卖资产”到“建体系”的豪赌。",
-     "source": "钛媒体",
-     "zh": "“百利天恒以后要自己扛了”"
-    },
-    {
      "title": "商超渠道这次可能踢到了“硬骨头”",
      "link": "https://www.huxiu.com/article/4910181.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 12:21:20 +0800",
@@ -1833,22 +1881,6 @@
      "zh": "消息称《半衰期 3》早期画面泄露，项目仍在推进"
     },
     {
-     "title": "巴菲特留给中国汽车业的最后一道考题",
-     "link": "https://www.tmtpost.com/8225357.html",
-     "pubDate": "Wed, 02 Dec 2026 12:19:44 +0800",
-     "summary": "巴菲特已经用自己的投资经历，给出了属于他的答案。",
-     "source": "钛媒体",
-     "zh": "巴菲特留给中国汽车业的最后一道考题"
-    },
-    {
-     "title": "人形整机厂，快要“撑”不住了？",
-     "link": "https://www.tmtpost.com/8225119.html",
-     "pubDate": "Wed, 02 Dec 2026 12:19:39 +0800",
-     "summary": "29家企业批量退场，整机寒冬正在向上游传导。",
-     "source": "钛媒体",
-     "zh": "人形整机厂，快要“撑”不住了？"
-    },
-    {
      "title": "张楠退场，字节“换血”抗焦虑",
      "link": "https://www.huxiu.com/article/4910180.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 12:17:16 +0800",
@@ -1863,14 +1895,6 @@
      "summary": "本文来自微信公众号： 有马体育 ，作者：阿美 美国东部时间12月1日晚上7点，美国职棒大联盟MLB总裁Rob Manfred发表了公开信，宣布MLB将于美东时间12月2日凌晨12:01正式启动“停摆”。 Rob Manfred在公开信里说：“经过与美国职棒大联盟球员工会（MLBPA）长达数月的谈判，尽管30支球队已提出多项能让大联盟球员大幅获益的方案，但我们的劳资协议仍将于今晚到期，且双方未能达成新协议。我们今天进行了最新一轮谈判，目前今晚暂无后续会议安排。”因此，MLB停摆。 只要不是谈钱的问题，一切都不是问题。 从今年5月开始，双方已经举行了24次谈判，始终没有在最核心的问题（钱）上取得突",
      "source": "虎嗅",
      "zh": "MLB停摆：钱越多，矛盾越深，跟婚姻一样"
-    },
-    {
-     "title": "未来快快来，巴菲特慢慢走",
-     "link": "https://www.huxiu.com/article/4910178.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 12:13:50 +0800",
-     "summary": "本文来自微信公众号： 动察Beating ，作者：Sleepy 巴菲特去世了，享年96岁。 他的名字早就变成了一种象征，巴菲特这三个字里，装着好几代人的信念。人们相信耐心可以致富，理性可以穿透喧嚣，哪怕只是个住在小地方的普通人，也能在华尔街的牌桌上坚持到最后。 人们叫他股神，叫他奥马哈先知，与他吃一顿午饭的机会都能被拿去拍卖。他的语录被印在无数投资书的扉页上，也被剪进短视频，配上激昂的背景音乐。 象征当然有用，它让一段复杂的人生变得容易流传。只是一个活生生的人，最后被压缩成了几个干巴巴的词。 巴菲特花了一辈子提醒人们分清价格与价值，他常常引用老师格雷厄姆的那句话，「价格是你付出的，价值是你得到",
-     "source": "虎嗅",
-     "zh": "未来快快来，巴菲特慢慢走"
     },
     {
      "title": "披着双重身份验证器、AI 图像编辑器的外皮，多款恶意应用一度现身微软商店",
@@ -1889,26 +1913,10 @@
      "zh": "亚马逊波兰仓配布局，南亚团队人手不够该怎么排期？"
     },
     {
-     "title": "比亚迪发文悼念巴菲特：2008 年选择投资比亚迪，给予了坚守技术创新、深耕产业发展的信心与动力",
-     "link": "https://www.ithome.com/1/035/621.htm",
-     "pubDate": "Wed, 02 Dec 2026 04:05:55 GMT",
-     "summary": "IT之家 12 月 2 日消息，比亚迪股份有限公司今日发文，悼念美国伯克希尔 · 哈撒韦公司名誉董事长沃伦 · 巴菲特。 沃伦 · 巴菲特先生逝世，我们深表哀悼。 巴菲特先生是享誉全球的传奇投资家，也是价值投资理念的重要代表人物 。他以卓越的投资智慧、长远的战略眼光和坚定的长期主义精神，深刻影响了全球资本市场与一代代企业经营者，其思想与智慧也将持续启迪后来者。 2008 年，在查理 · 芒格先生的推荐下，巴菲特先生领导的伯克希尔 · 哈撒韦公司选择投资比亚迪。在新能源汽车产业尚处于发展早期的阶段， 这份来自国际顶级投资者的信任，成为比亚迪发展历程中值得铭记的重要时刻 ，也给予了我们坚守技术创新",
-     "source": "IT之家",
-     "zh": "比亚迪发文悼念巴菲特：2008 年选择投资比亚迪，给予了坚守技术创新、深耕产业发展的信心与动力"
-    },
-    {
-     "title": "R 星设计副总裁谈《GTA 6》：地图几乎无边无际，每一次互动都精心雕琢",
-     "link": "https://www.ithome.com/1/035/602.htm",
-     "pubDate": "Wed, 02 Dec 2026 03:59:29 GMT",
-     "summary": "IT之家 12 月 2 日消息，据 GamesRadar 报道，很多玩家在《GTA 6》里最喜欢的玩法，就是沿着莱昂尼达一路直行，惊叹地看着地图在眼前不断铺展开，仿佛没有尽头。这张地图虽然确实存在边界，但如果不是刻意去找，在正常游玩的过程里基本不会碰到。和以往任何一款开放世界游戏相比，《GTA 6》给人的感觉真正接近于无边无际。 IT之家注意到，《GTA 6》真正的魅力在于把这么广阔的地图做得内容饱满、生机勃勃，处处都能交互。每一次和路人 NPC 互动的体验都不一样；那些你原本以为只是布景的普通楼房，大多可以进去好好探索；就连你开着在城里横冲直撞的载具，损坏细节也精细到离谱。 R 星设计副总裁",
-     "source": "IT之家",
-     "zh": "R 星设计副总裁谈《GTA 6》：地图几乎无边无际，每一次互动都精心雕琢"
-    },
-    {
      "title": "TinyGo 0.45.0 Released",
      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
      "pubDate": "Wed, 02 Dec 2026 03:49:59 +0000",
-     "summary": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 23 # Comments: 1",
      "source": "Hacker News",
      "zh": "TinyGo 0.45.0 Released"
     },
@@ -1919,14 +1927,6 @@
      "summary": "越南本土店资料提交后第18天还在审核中，后台只显示“待验证”，问客服也只让等。我们做家居收纳，5人小团队，本来按审核7天过的节奏准备了首批2000万越南盾的广告预算，现在店铺没下来，只能先在TikTok越南投短视频引流到独立站，CPA已经跑到约12万越南盾一单，比预期高出一倍。继续烧这个渠道等Shopee店，还是先停投把预算留着等审核通过再集中打？想听听有越南本土店审核经验的朋友，你们当时是怎么判断该等还是该换渠道的。",
      "source": "白鲸出海",
      "zh": "Shopee越南本土店审核卡了18天，投流预算还要不要继续压？"
-    },
-    {
-     "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
-     "link": "https://compunity.ai/",
-     "pubDate": "Wed, 02 Dec 2026 03:31:00 +0000",
-     "summary": "Hey, you dont like the windows search like i do? Use Compunity. Its small local AI that puts all your files into vectordb and lets you ask in natural language. Where is my file x? What did x do last summer? Is any human reading this or am i lost in the dead internet theory? Cheers, Massi. Comments U",
-     "source": "Hacker News",
-     "zh": "Show HN: Compunity – Windows Search on Steroids (Local AI)"
     },
     {
      "title": "Rep. Ro Khanna: Jensen Huang told lawmakers during his 12-hour Tuesday testimony that JD Vance called Nvidia&apos;s board to convince them to reinstate Huang (Avery Lotz/Axios)",
@@ -1956,7 +1956,7 @@
      "title": "OpenMono: The open-source mono font",
      "link": "https://openmono.com/",
      "pubDate": "Wed, 02 Dec 2026 02:50:06 +0000",
-     "summary": "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 31 # Comments: 10",
+     "summary": "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 50 # Comments: 16",
      "source": "Hacker News",
      "zh": "OpenMono: The open-source mono font"
     },
@@ -2225,60 +2225,36 @@
    "total": 13,
    "items": [
     {
+     "title": "Blackstone Digital Infrastructure Trust plans ~$720M CMBS offering for Amazon-leased data centers",
+     "link": "https://seekingalpha.com/news/4678451-blackstone-digital-infrastructure-trust-plans-720m-cmbs-offering-for-amazon-leased-data-centers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 00:05:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Blackstone Digital Infrastructure Trust plans ~$720M CMBS offering for Amazon-leased data centers"
+    },
+    {
+     "title": "Lutnick to testify after refusal amid Nvidia China chip probe: report",
+     "link": "https://seekingalpha.com/news/4678453-lutnick-to-testify-after-refusal-amid-nvidia-china-chip-probe-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 00:03:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lutnick to testify after refusal amid Nvidia China chip probe: report"
+    },
+    {
+     "title": "Ooma forecasts FY2027 revenue $336.7M-$337.3M as TELUS reseller deal targets six-figure AirDial lines",
+     "link": "https://seekingalpha.com/news/4678454-ooma-forecasts-fy2027-revenue-336_7m-337_3m-as-telus-reseller-deal-targets-six-figure-airdial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 23:52:47 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ooma forecasts FY2027 revenue $336.7M-$337.3M as TELUS reseller deal targets six-figure AirDial lines"
+    },
+    {
      "title": "WuXi Biologics to buy Hangzhou site in capacity expansion",
      "link": "https://seekingalpha.com/news/4678450-wuxi-biologics-to-buy-hangzhou-site-in-capacity-expansion?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 23:40:05 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "WuXi Biologics to buy Hangzhou site in capacity expansion"
-    },
-    {
-     "title": "12月2日午间涨停复盘：54股涨停 荣联科技9天6板",
-     "link": "http://stock.eastmoney.com/news/11781,202612023945219298.html",
-     "pubDate": "Wed, 02 Dec 2026 12:39:07 +0800",
-     "summary": "今日午盘沪指 涨 0.25%，深成指 涨 0.41%，创业板指 涨 0.58%，今日午盘大盘成交额1.10万亿，较上个交易日缩量1353.16亿。 涨停个股数量方面，今日午盘共计54股涨停，另有36只个股盘中一度触及涨停，封板率60.0%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "12月2日午间涨停复盘：54股涨停 荣联科技9天6板"
-    },
-    {
-     "title": "华年基金：已就相关谣言向公安机关报案",
-     "link": "http://stock.eastmoney.com/news/11246,202612023945219052.html",
-     "pubDate": "Wed, 02 Dec 2026 12:36:23 +0800",
-     "summary": "12月2日，华年基金发布声明：近期关于我司负责人的不实谣言纯属捏造，相关谣言持续在网络上恶意传播，已对我司及负责人的声誉造成严重负面影响。我司已收集相关证据，并向公安机关报案，同时已正式请求公安机关依法调查处理。我司保留对相关造谣者、传谣者依法追究民事责任及其他法律责任的全部权利。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "华年基金：已就相关谣言向公安机关报案"
-    },
-    {
-     "title": "否认泄密！黄仁勋，最新发声",
-     "link": "http://finance.eastmoney.com/news/11228,202612023945218858.html",
-     "pubDate": "Wed, 02 Dec 2026 12:34:03 +0800",
-     "summary": "当地时间12月1日， 英伟达 首席执行官黄仁勋接受美国国会闭门质询。黄仁勋事先公布了一份长达5页的开场陈述，回顾自己实现“美国梦”的创业经历，阐述对 人工智能 发展的看法，并再次就个人生活问题道歉。 黄仁勋否认了 英伟达 对美国国家安全构成威胁，他表示 英伟达 遵守所有适用的出口管制和国家安全法律，没有向任何认为正在或将会将芯片转移的客户出售受限芯片。 黄仁勋表示，他也不相信自己曾泄露过英伟达或任何其他事项的敏感或机密信息。 随后，黄仁勋再次谈及自己的婚外情。“我在个人生活中犯下了严重错误。我对妻子不忠。” 黄仁勋表示，自己的行为伤害了妻子、孩子和家人。他希望家人能够从伤痛中恢复，也明白这需要",
-     "source": "东方财富股票",
-     "zh": "否认泄密！黄仁勋，最新发声"
-    },
-    {
-     "title": "复盘巴菲特与中国的缘分：两大交易成就经典，价投理念跨洋传响",
-     "link": "http://finance.eastmoney.com/news/11219,202612023945218950.html",
-     "pubDate": "Wed, 02 Dec 2026 12:33:41 +0800",
-     "summary": "财联社12月2日讯 当地时间周二（1日），伯克希尔?哈撒韦官方公告，一代投资大师沃伦?巴菲特离世，享年96岁。 回顾巴菲特跨越七十余年的投资生涯里，中国与巴菲特的联结甚深。 除却两次大手笔投资中国企业的经典操作外，巴菲特本人的投资价值理念，也持续影响着一代又一代中国投资者，留给国内资本市场长久的思考。 两笔投资中国的经典操作 在巴菲特的过往投资中，中国市场虽然并非其股票投资的主战场，但他却仍然在中国市场上留下过两笔载入史册的经典操作： 重仓买入 中国石油 和 比亚迪 的港股。 这两笔交易分别代表巴菲特对于中国传统能源与 新能源 两大时代主线的押注，买入和卖出的时机堪称教科书级别。 第一笔是 中",
-     "source": "东方财富股票",
-     "zh": "复盘巴菲特与中国的缘分：两大交易成就经典，价投理念跨洋传响"
-    },
-    {
-     "title": "无线传媒：截至11月30日最新股东户数3.20万户，较上期减少1.92%",
-     "link": "http://stock.eastmoney.com/news/11111,202612023945217561.html",
-     "pubDate": "Wed, 02 Dec 2026 12:33:05 +0800",
-     "summary": "无线传媒 最新披露数据显示，截至11月30日公司股东户数为3.20万户，较上期(2026年11月20日) 减少627户，降幅为1.92% 。户均持有流通股数量 由上期的4736股上升至4829股， 户均持股金额 由上期的10.09万元增加至11.33万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
-     "source": "东方财富股票",
-     "zh": "无线传媒：截至11月30日最新股东户数3.20万户，较上期减少1.92%"
-    },
-    {
-     "title": "体育总局：积极发展职业体育 推动具备条件的项目走职业化发展道路",
-     "link": "http://finance.eastmoney.com/news/1355,202612023945218597.html",
-     "pubDate": "Wed, 02 Dec 2026 12:33:00 +0800",
-     "summary": "体育总局印发《关于改革完善竞技体育管理体制和运行机制的意见》，其中提出，积极发展职业体育。 推动具备条件的项目走职业化发展道路。 加快建立符合中国国情的职业体育管理制度。 加强职业联赛 综合 治理，加快职业体育俱乐部现代企业制度建设，开展股权多元化改革，完善准入和退出机制。 积极引入专业化经营主体参与职业体育俱乐部管理和职业体育赛事运营。 规范职业体育经纪行为，加强职业运动员转会和薪酬管理。 加快培育形成若干具有国际影响力的职业体育赛事品牌。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "体育总局：积极发展职业体育 推动具备条件的项目走职业化发展道路"
     },
     {
      "title": "Amazon prices $13B convertible notes offering",
@@ -2353,6 +2329,14 @@
      "zh": "A股三大股指午盘集体翻红，太空算力、AI安全爆发，恒科指、恒指均跌超1%，科网股走低"
     },
     {
+     "title": "海内外利好共振！卫星互联网集体拉升 融资客最新抢筹这些股",
+     "link": "http://finance.eastmoney.com/news/11139,202612023945207232.html",
+     "pubDate": "Wed, 02 Dec 2026 12:01:01 +0800",
+     "summary": "卫星互联网 板块12月2日早盘表现强势，板块中 创意信息 、 通宇通讯 、 直真科技 、 兴森科技 涨停 ； 航宇微 、 乾照光电 大涨超10%； 盛邦安全 、 信维通信 、 航天环宇 等跟涨。 国内 商业航天 密集利好 消息面上，北京时间2026年12月1日9时49分，我国太原卫星发射中心在广东阳江附近海域使用 力箭一号遥十七运载火箭 ，成功将天罡系统01组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。此次任务是力箭一号运载火箭的第17次飞行。 此外，据河北日报报道，12月1日，蓝箭鸿擎（雄安）空间科技有限公司在 雄安新区 正式发布“京雄科创号”一箭十星任务。京雄两地共同研制十颗",
+     "source": "东方财富资讯",
+     "zh": "海内外利好共振！卫星互联网集体拉升 融资客最新抢筹这些股"
+    },
+    {
      "title": "腾讯拟于明年起全员默认使用混元，知情人士：进一步优化AI生产资源配置",
      "link": "http://www.eeo.com.cn/2026/1202/1110060.shtml",
      "pubDate": "Wed, 02 Dec 2026 11:52:23 +0800",
@@ -2369,12 +2353,52 @@
      "zh": "Credo Q2财季营收翻倍并上调指引，但毛利率预期逊色，股价盘后重挫｜财报见闻"
     },
     {
+     "title": "黄仁勋结束近12小时闭门质询 据称经常回答“我不记得”",
+     "link": "http://stock.eastmoney.com/news/11228,202612023945205949.html",
+     "pubDate": "Wed, 02 Dec 2026 11:48:34 +0800",
+     "summary": "据财联社消息，美国众议院对 英伟达 首席执行官黄仁勋的质询历时 近12小时 后结束。 英伟达 公司在其CEO黄仁勋国会闭门问询后发布声明称，公司将继续和新一届国会开展充分、建设性沟通，配合相关问询与监管审查。 这场质询从美国东部时间上午9时（北京时间12月1日晚10时）开始，时间持续近12个小时。结束后，黄仁勋在安保人员护送中离开，面对记者追问一言不发。 据悉，美国众议院外交委员会主席马斯特（Brian Mast）表示，黄仁勋经常回答：“ 我不记得 。” 根据公布的5页声明显示，在声明第四页，黄仁勋称 英伟达 “ 一直在遵守所有适用的出口管制及国家安全相关法律 ”，“未曾向任何其认为会转售或将",
+     "source": "东方财富资讯",
+     "zh": "黄仁勋结束近12小时闭门质询 据称经常回答“我不记得”"
+    },
+    {
+     "title": "000158百万封单，五连板！DeepSeek重磅官宣，华为算力概念火了（附名单）",
+     "link": "http://stock.eastmoney.com/news/11134,202612023945204462.html",
+     "pubDate": "Wed, 02 Dec 2026 11:43:29 +0800",
+     "summary": "国产算力实用性和商业价值获得验证。 华为 算力概念 掀起涨停潮 12月2日上午， 华为 算力概念 继续大幅飙涨 。截至发稿，概念指数大涨超6%，高居涨幅榜第一。 个股方面， 天润科技 “30cm”涨停， 创意信息 、 中威电子 、 智明达 “20cm”涨停， 安恒信息 、 众诚科技 、 先进数通 等个股大涨超10%， 佳都科技 、 直真科技 、 启明星辰 等众多个股涨停。 值得一提的是， 常山北明 （000158）此前已经连续4个涨停板，今天上午涨停板封单依然超过 百万手 。 天润科技 半年报显示，公司地理信息多模态大模型应用平台通过 华为昇腾 认证，完成国内知名大模型本地化混合调度，显著增强",
+     "source": "东方财富资讯",
+     "zh": "000158百万封单，五连板！DeepSeek重磅官宣，华为算力概念火了（附名单）"
+    },
+    {
+     "title": "3秒钟 直线涨停！黄仁勋重磅表态！算力赛道集体爆发",
+     "link": "http://stock.eastmoney.com/news/11134,202612023945204332.html",
+     "pubDate": "Wed, 02 Dec 2026 11:43:10 +0800",
+     "summary": "算力产业链走高！ 今日盘中，A股 算力概念 股集体异动， 云计算 、 东数西算 、华为算力等方向领涨。个股方面，开盘仅 3秒钟 ， 神州数码 就被多笔大单直线拉升至涨停板。 随后， 创意信息 、 南凌科技 、 佳都科技 、 山石网科 、 光迅科技 、 城地香江 等股票也火速涨停。 市场分析人士指出，上述 算力概念 股上涨，与 英伟达 大规模算力基建计划密切相关。当地时间12月1日， 英伟达 宣布，计划与合作伙伴在美国生产价值最高达 5000亿美元 的先进计算基础设施。 英伟达 的上述计划虽落地美国，但对A股 算力概念 股同样构成利好： 一是5000亿美元级投资强化全球AI算力资本开支扩张预期，",
+     "source": "东方财富资讯",
+     "zh": "3秒钟 直线涨停！黄仁勋重磅表态！算力赛道集体爆发"
+    },
+    {
+     "title": "内外共振！商业航天迎密集催化 机构称产业加速元年将至(附股)",
+     "link": "http://finance.eastmoney.com/news/11822,202612023945199111.html",
+     "pubDate": "Wed, 02 Dec 2026 11:41:00 +0800",
+     "summary": "12月2日早盘， 商业航天 概念板块逆势活跃： 天润科技 30cm封板， 顺灏股份 、 鹿山新材 、 通宇通讯 、 创意信息 等纷纷涨停， 乾照光电 、 天力复合 、 智明达 、 泛亚微透 等跟涨； 卫星ETF富国盘中涨超6% 。 政策定调、海外绑定、工程落地三线共振 12月1日，国家航天局局长单忠德在《求是》杂志发表《推动 商业航天 健康有序发展》一文。 其中提出，要把握商业 航天发展 规律，发挥新型举国体制优势，聚力关键核心技术攻关，加强应用市场培育，强化法规制度及标准供给，完善全链条安全监管体系，统筹推进 商业航天 高质量安全发展。 文章还提到，要强化技术创新，“构建中型、重型等重复使用",
+     "source": "东方财富资讯",
+     "zh": "内外共振！商业航天迎密集催化 机构称产业加速元年将至(附股)"
+    },
+    {
      "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
      "pubDate": "Wed, 02 Dec 2026 03:32:08 GMT",
      "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
      "source": "CNBC",
      "zh": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says"
+    },
+    {
+     "title": "科创50指数上涨1.3% 华为算力概念持续走高 稀土永磁板块回落",
+     "link": "http://finance.eastmoney.com/news/1345,202612023945196919.html",
+     "pubDate": "Wed, 02 Dec 2026 11:30:04 +0800",
+     "summary": "A股三大指数小幅上涨，科创50指数涨逾1%。盘面上， VPN 、 华为欧拉 、 华为昇腾 、 IPV6、时空 大数据 、 华为鲲鹏 、 数据安全 、 网络安全 涨幅居前，金属 钴 、 稀土永磁 、 商用车 、 房地产服务 、 贵金属 、 汽车整车 表现不佳，领跌市场。 截至午间收盘，沪指上涨0.25%，报3662.45点；深成指上涨0.41%，报11046.94点；创业板指上涨0.58%，报2483.49点；科创50指数上涨1.30%，报1389.50点；北证50指数上涨2.46%，报879.44点。全市场上涨个股有3450家，下跌个股有1935家，54只股涨停。两市半日合计成交10991亿。",
+     "source": "东方财富资讯",
+     "zh": "科创50指数上涨1.3% 华为算力概念持续走高 稀土永磁板块回落"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2417,36 +2441,12 @@
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
     },
     {
-     "title": "两市融资余额增加155.32亿元",
-     "link": "http://www.eeo.com.cn/2026/1202/1109971.shtml",
-     "pubDate": "Wed, 02 Dec 2026 11:13:11 +0800",
-     "summary": "【两市融资余额增加155.32亿元】截至12月1日，上交所融资余额报11433.36亿元，较前一交易日增加75.38亿元；深交所融资余额报10362.9亿元，较前一交易日增加79.94亿元；两市合计21796.26亿元，较前一交易日增加155.32亿元。（中新经纬APP）",
-     "source": "经济观察网",
-     "zh": "两市融资余额增加155.32亿元"
-    },
-    {
      "title": "科技股回暖，韩股连续第五天上涨，日股涨1.6%，铠侠大涨7%领涨存储股",
      "link": "https://wallstreetcn.com/articles/3787150",
      "pubDate": "Wed, 02 Dec 2026 11:09:01 +0800",
      "summary": "在人工智能（AI）板块重获买盘支撑的推动下，亚太股市连续第五个交易日走高，但美国国债收益率攀升以及大宗商品价格飙升引发的政策收紧预期，令市场情绪在乐观中保持克制。 周三早盘，日本日经225指数与韩国首尔综指双双显著走高。日经225指数涨1.6%，东证指数涨0.8%；韩国首尔综指涨幅一度扩大至3%，为连续第五个交易日上涨。 科技股是此轮上涨的核心。三星电子上涨2.3%，SK海力士上涨4.5%，二者合计占Kospi约六成权重，存储芯片需求回升构成直接驱动。日本半导体股铠侠涨7%，亦在区域指数中领涨。 与此同时，日元汇率在逼近161关口后低位企稳，引发日本官方再度发出汇市干预警告。日本财务大臣片山皋",
      "source": "华尔街见闻",
      "zh": "科技股回暖，韩股连续第五天上涨，日股涨1.6%，铠侠大涨7%领涨存储股"
-    },
-    {
-     "title": "Marvell projects fiscal 2028 revenue over $22B as it targets closing Lumentum deal by end of calendar 2027",
-     "link": "https://seekingalpha.com/news/4678446-marvell-projects-fiscal-2028-revenue-over-22b-as-it-targets-closing-lumentum-deal-by-end-of?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 22:02:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Marvell projects fiscal 2028 revenue over $22B as it targets closing Lumentum deal by end of calendar 2027"
-    },
-    {
-     "title": "Box anticipates FY 2027 revenue of approximately $1.3B as Enterprise Advanced momentum continues",
-     "link": "https://seekingalpha.com/news/4678445-box-anticipates-fy-2027-revenue-of-approximately-1_3b-as-enterprise-advanced-momentum?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 21:42:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Box anticipates FY 2027 revenue of approximately $1.3B as Enterprise Advanced momentum continues"
     },
     {
      "title": "Industry titans from Jamie Dimon to Bill Gates remember Buffett",
@@ -2457,12 +2457,12 @@
      "zh": "Industry titans from Jamie Dimon to Bill Gates remember Buffett"
     },
     {
-     "title": "Credo signals Q3 revenue $645M-$655M as it targets >85% FY27 growth and $1B OmniConnect run rate in FY28",
-     "link": "https://seekingalpha.com/news/4678444-credo-signals-q3-revenue-645m-655m-as-it-targets-85-percent-fy27-growth-and-1b-omniconnect?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 21:02:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Credo signals Q3 revenue $645M-$655M as it targets >85% FY27 growth and $1B OmniConnect run rate in FY28"
+     "title": "Buffett in his own words",
+     "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 01:58:41 GMT",
+     "summary": "World’s most famous investor distilled insights into often witty aphorisms on investment, life and politics",
+     "source": "Financial Times",
+     "zh": "Buffett in his own words"
     }
    ]
   },

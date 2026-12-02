@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 22:12:04",
+ "generated_at": "2026/12/2 22:32:02",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
+     "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
+     "pubDate": "Wed, 02 Dec 2026 14:24:20 +0000",
+     "summary": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda. You can check Live GPU pricing: GPU Leaderboard · Chrome extension: GPU Leaderboard: Deploy I",
+     "source": "MarkTechPost",
+     "zh": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost"
+    },
     {
      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
      "link": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
@@ -130,14 +138,6 @@ window.INDUSTRY_DATA = {
      "zh": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型"
     },
     {
-     "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, nexos.ai and 5 More Ranked",
-     "link": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
-     "pubDate": "Wed, 02 Dec 2026 04:34:56 +0000",
-     "summary": "Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment. The post 10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, nexos.ai and 5 Mor",
-     "source": "MarkTechPost",
-     "zh": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, nexos.ai and 5 More Ranked"
-    },
-    {
      "title": "刚刚，Claude上手表了，Apple Watch直接开聊",
      "link": "https://zhidx.com/p/616345.html",
      "pubDate": "Wed, 02 Dec 2026 11:39:37 +0800",
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
+     "link": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
+     "pubDate": "Wed, 02 Dec 2026 14:19:20 +0000",
+     "summary": "Explore BIWIN’s enterprise SSD lineup for AI throughput, dense capacity, OCP management, and resilient data-center storage. Watch the interview. The post BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience"
+    },
     {
      "title": "Aixtron to acquire ALD firm ISAC Research",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/aixtron-021226.shtml",
@@ -458,14 +466,6 @@ window.INDUSTRY_DATA = {
      "zh": "Analog Bits joins EuroCDP"
     },
     {
-     "title": "Embedded Embraces AI Agents For Development",
-     "link": "https://www.eetimes.com/embedded-embraces-ai-agents-for-development/",
-     "pubDate": "Tue, 01 Dec 2026 23:00:00 +0000",
-     "summary": "AI agents are reshaping embedded design, from part selection to code migration, while engineers stay in control. The post Embedded Embraces AI Agents For Development appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Embedded Embraces AI Agents For Development"
-    },
-    {
      "title": "Aehr receives First FOX-XP production wafer-level burn-in order from OpenLight Photonics",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/aehr-openlight-011226.shtml",
      "pubDate": "Tue, 1 Dec 2026 20:56:06 GMT",
@@ -650,6 +650,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get",
+     "link": "https://insideevs.com/news/817531/bmw-i3l-base-lfp-china/",
+     "pubDate": "Wed, 02 Dec 2026 14:22:22 +0000",
+     "summary": "The i3 30L starts at $37,300 in China and claims 440 miles of range on the local test cycle from its 77-kWh LFP battery.",
+     "source": "InsideEVs",
+     "zh": "BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get"
+    },
+    {
+     "title": "Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo",
+     "link": "https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/",
+     "pubDate": "Wed, 02 Dec 2026 14:17:49 +0000",
+     "summary": "Motional has removed the safety driver from its Hyundai Ioniq 5 robotaxis on Uber in Las Vegas. Starting today, Uber riders in the city can be matched with a Motional vehicle that has nobody behind the wheel. It’s a real comeback for a company that was on life support two years ago. And it lands jus",
+     "source": "Electrek",
+     "zh": "Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo"
+    },
+    {
      "title": "CPCA estimates China November NEV wholesale sales at 1.85 million as exports support growth",
      "link": "https://cnevpost.com/2026/12/02/cpca-estimates-china-nov-2026-nev-wholesale-1-85-million/",
      "pubDate": "Wed, 02 Dec 2026 14:04:23 +0000",
@@ -754,14 +770,6 @@ window.INDUSTRY_DATA = {
      "zh": "Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price"
     },
     {
-     "title": "Audi Has Scrapped Its Cheapest EV In The U.S.",
-     "link": "https://insideevs.com/news/817431/audi-scrapped-cheapest-ev-us-q4-e-tron/",
-     "pubDate": "Wed, 02 Dec 2026 00:35:17 +0000",
-     "summary": "The Q4 E-Tron and Q4 E-Tron Sportback won't be sold after the 2026 model year, Audi confirmed to Car and Driver.",
-     "source": "InsideEVs",
-     "zh": "Audi Has Scrapped Its Cheapest EV In The U.S."
-    },
-    {
      "title": "Coming to America: Janus battery-swap electric semi gets to work in the US",
      "link": "https://electrek.co/2026/12/01/coming-to-america-first-janus-electric-semi-gets-to-work-in-the-us/",
      "pubDate": "Wed, 02 Dec 2026 00:30:19 +0000",
@@ -792,14 +800,6 @@ window.INDUSTRY_DATA = {
      "summary": "Factorial Energy (NASDAQ: FAC) has now entered into agreements with 6 of the top 10 global automakers to advance its all-solid-state EV battery platform. Its solid-state battery tech is designed for a potential energy density of up to 450 Wh/kg and has been proven in the real world, achieving over 7",
      "source": "Electrek",
      "zh": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker"
-    },
-    {
-     "title": "EcoFlow launches RIVER 260 + 520 Gen4 power stations at up to $260 off, Greenworks snow shovels and blowers from $178, more",
-     "link": "https://electrek.co/2026/12/01/ecoflow-river-260-river-520-gen4-power-stations-greenworks-snow-shovel-blowers-more/",
-     "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
-     "summary": "Black Friday and Cyber Monday are officially over, but we’re still seeing tons of extended Green Deals for the rest of the week, which we will be keeping track of in our updated Cyber Week Green Deals hub . Headlining this edition, however, are the new launch deals for EcoFlow’s RIVER 260 Gen4 and R",
-     "source": "Electrek",
-     "zh": "EcoFlow launches RIVER 260 + 520 Gen4 power stations at up to $260 off, Greenworks snow shovels and blowers from $178, more"
     },
     {
      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
@@ -833,6 +833,22 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "US House approves BAAJA permitting reform bill",
+     "link": "https://www.pv-tech.org/us-house-approves-baaja-permitting-reform-bill/",
+     "pubDate": "Wed, 02 Dec 2026 14:18:31 +0000",
+     "summary": "The US House of Representatives has approved key infrastructure permitting legislation, which will now move to the desk of president Trump.",
+     "source": "PV Tech",
+     "zh": "US House approves BAAJA permitting reform bill"
+    },
+    {
+     "title": "A Busier Electric Barge Can Displace 2.8 Times the Diesel for €200,000 More",
+     "link": "https://cleantechnica.com/2026/12/02/a-busier-electric-barge-can-displace-2-8-times-the-diesel-for-e200000-more/",
+     "pubDate": "Wed, 02 Dec 2026 14:03:58 +0000",
+     "summary": "The easiest inland freight vessel to electrify may be the wrong one to start with. A short port shuttle returns to familiar terminals, consumes relatively little energy and needs modest charging arrangements. A barge working between major ports needs larger batteries and more careful coordination. Y",
+     "source": "CleanTechnica",
+     "zh": "A Busier Electric Barge Can Displace 2.8 Times the Diesel for €200,000 More"
+    },
     {
      "title": "OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays",
      "link": "https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays/",
@@ -986,14 +1002,6 @@ window.INDUSTRY_DATA = {
      "zh": "US solar sector braces for sweeping Section 232 tariffs"
     },
     {
-     "title": "Section 232 explained: Is the US solar sector ready?",
-     "link": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready/",
-     "pubDate": "Wed, 02 Dec 2026 10:37:54 +0000",
-     "summary": "America’s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet. The first of a two-part PV Tech explainer examines what the new rules mean and how the market has been gearing up.",
-     "source": "PV Tech",
-     "zh": "Section 232 explained: Is the US solar sector ready?"
-    },
-    {
      "title": "The EU’s Russian LNG Import Bill Hits $11 Billion Ahead of Ban",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/The-EUs-Russian-LNG-Import-Bill-Hits-11-Billion-Ahead-of-Ban.html",
      "pubDate": "Wed, 02 Dec 2026 04:25:00 -0600",
@@ -1064,14 +1072,6 @@ window.INDUSTRY_DATA = {
      "summary": "GM pitches leafcutter bees and habitat restoration as part of a marketing plan for its new LMR EV battery, to be introduced in model year 2028. The post GM Plays The Bee Card To Boost New LMR EV Battery appeared first on CleanTechnica .",
      "source": "CleanTechnica",
      "zh": "GM Plays The Bee Card To Boost New LMR EV Battery"
-    },
-    {
-     "title": "Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids",
-     "link": "https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids/",
-     "pubDate": "Wed, 02 Dec 2026 04:14:38 +0000",
-     "summary": "Seven solar-plus-storage projects with a combined 6.5GWh of battery capacity have been successful in Tender 9 of Australia's Capacity Investment Scheme (CIS).",
-     "source": "Energy Storage News",
-     "zh": "Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids"
     }
    ]
   },
@@ -1081,6 +1081,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ec4899",
    "total": 7,
    "items": [
+    {
+     "title": "STAT+: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more",
+     "link": "https://www.statnews.com/pharmalot/2026/12/02/abbvie-psychedelic-mixed-results-capricor-challenges-fda/?utm_campaign=rss",
+     "pubDate": "Wed, 02 Dec 2026 14:14:49 +0000",
+     "summary": "AbbVie reported mixed efficacy signals from a mid-stage study of its experimental psychedelic depression drug bretisilocin",
+     "source": "STAT News",
+     "zh": "STAT+: Pharmalittle: We’re reading about mixed results for an AbbVie drug, Capricor challenging the FDA, and more"
+    },
     {
      "title": "Q&A: Chronicle Bio CEO Fidji Simo on tackling POTS, ME/CFS, long Covid",
      "link": "https://endpoints.news/qa-chronicle-bio-ceo-fidji-simo-on-tackling-pots-me-cfs-long-covid/",
@@ -1160,14 +1168,6 @@ window.INDUSTRY_DATA = {
      "summary": "“Rather than being empowered to reimagine the scientific system, we were taught to endure it,” three Ph.D.s write.",
      "source": "STAT News",
      "zh": "Opinion: What the White House gets right about fixing American science"
-    },
-    {
-     "title": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?",
-     "link": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/?utm_campaign=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:30:00 +0000",
-     "summary": "Pushing tighter vaccine mandates could further sow distrust and serve as a recruiting tool for the anti-vaccine movement.",
-     "source": "STAT News",
-     "zh": "Narrowing vaccine exemptions is an obvious answer to the measles surge. Or would it provoke a backlash?"
     },
     {
      "title": "AI Uses Whole-Genome Sequencing to Predict DNA Repair Defects in Tumors",
@@ -1434,14 +1434,6 @@ window.INDUSTRY_DATA = {
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
-    },
-    {
      "title": "Exclusive: General Galactic Launches First In-Space Mission",
      "link": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
      "pubDate": "Tue, 01 Dec 2026 13:18:01 +0000",
@@ -1474,36 +1466,12 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact"
     },
     {
-     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
-     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
-    },
-    {
      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
      "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
      "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […] The post OSSIE: From In-House Technology to Orbital Operations. UARX Space",
      "source": "SpaceNews",
      "zh": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight"
-    },
-    {
-     "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-     "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-     "pubDate": "Mon, 30 Nov 2026 13:04:28 +0000",
-     "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy"
-    },
-    {
-     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
-     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
     },
     {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
@@ -1520,6 +1488,30 @@ window.INDUSTRY_DATA = {
      "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
+    },
+    {
+     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
+     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
+     "source": "Spaceflight Now",
+     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
+    },
+    {
+     "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
+     "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
+     "pubDate": "Fri, 27 Nov 2026 15:35:22 +0000",
+     "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting […] The post Governments Invest $71.8B in Space Defense as Militarization of Space Accel",
+     "source": "SpaceNews",
+     "zh": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates"
+    },
+    {
+     "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
+     "link": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
+     "pubDate": "Thu, 26 Nov 2026 01:27:58 +0000",
+     "summary": "The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040.",
+     "source": "Spaceflight Now",
+     "zh": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites"
     }
    ]
   },
@@ -1529,6 +1521,22 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+     "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+     "pubDate": "Wed, 02 Dec 2026 14:24:38 +0000",
+     "summary": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Mint Security Emerges From Stealth With $35 Million in Funding"
+    },
+    {
+     "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+     "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+     "summary": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "2026 CISO Salary Report: Company Size Matters More Than AI"
+    },
     {
      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
      "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
@@ -1584,22 +1592,6 @@ window.INDUSTRY_DATA = {
      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thin",
      "source": "The Hacker News",
      "zh": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI"
-    },
-    {
-     "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-     "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-     "pubDate": "Wed, 02 Dec 2026 10:55:11 +0000",
-     "summary": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance"
-    },
-    {
-     "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-     "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-     "pubDate": "Wed, 02 Dec 2026 10:47:13 +0000",
-     "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round"
     },
     {
      "title": "FBI warns of scammers impersonating European venture capitalists",
@@ -1730,6 +1722,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Metalcasting startup Rangeview, which uses robotic automation and 3D-prints molds to bypass steel dies and cut lead times, raised a $43M Series A led by Sequoia (Morgan Chittum/Fortune)",
+     "link": "https://www.techmeme.com/261202/p21#a261202p21",
+     "pubDate": "Wed, 02 Dec 2026 09:25:00 -0500",
+     "summary": "Morgan Chittum / Fortune : Metalcasting startup Rangeview, which uses robotic automation and 3D-prints molds to bypass steel dies and cut lead times, raised a $43M Series A led by Sequoia &nbsp; &mdash;&nbsp; Morgan Chittum here.&nbsp; Rangeview founder Cameron Schiller is, for lack of a better phra",
+     "source": "Techmeme",
+     "zh": "Metalcasting startup Rangeview, which uses robotic automation and 3D-prints molds to bypass steel dies and cut lead times, raised a $43M Series A led by Sequoia (Morgan Chittum/Fortune)"
+    },
+    {
+     "title": "流量快，翻车更快？《后会友期》品牌营销众生相全复盘",
+     "link": "https://www.huxiu.com/article/4910402.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 22:20:43 +0800",
+     "summary": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队 《后会友期》持续热播，除了看热闹、写分析的网友，最忙的还有各大品牌市场部。 一边是谷雨签约青稚，24小时销售额破千万；喜茶一条与许飞合作的预热微博点赞近四万；马天宇代言的喜马拉雅同款羽绒服登上白鹅绒羽绒服热卖榜榜首...... 另一边，是赞助商寻影在首期节目便已出现，却在大热舆论场中未激起丝毫水花；奈雪的茶、瑞幸、相宜本草、别克及麦当劳等十余家与厉娜合作的品牌因最新一期内容遭遇“上头”观众抵制；鸡柳大人因蹭cp流量遭粉丝围攻...... 尽管综艺中的西藏行只过了8天，节目仅播至中途。但节目外，大爆的《后会友期》成了近期品牌内容营销的最大抓",
+     "source": "虎嗅",
+     "zh": "流量快，翻车更快？《后会友期》品牌营销众生相全复盘"
+    },
+    {
+     "title": "Sources: SpaceX and Tesla are operating Terafab as an Austin-based JV targeting 100M square feet of chip fabrication space, ahead of a potential merger in 2026 (The Information)",
+     "link": "https://www.techmeme.com/261202/p20#a261202p20",
+     "pubDate": "Wed, 02 Dec 2026 09:10:02 -0500",
+     "summary": "The Information : Sources: SpaceX and Tesla are operating Terafab as an Austin-based JV targeting 100M square feet of chip fabrication space, ahead of a potential merger in 2026 &nbsp; &mdash;&nbsp; Elon Musk's long-held plan to combine his two business empires, SpaceX and Tesla, into one could soon",
+     "source": "Techmeme",
+     "zh": "Sources: SpaceX and Tesla are operating Terafab as an Austin-based JV targeting 100M square feet of chip fabrication space, ahead of a potential merger in 2026 (The Information)"
+    },
+    {
+     "title": "麦芒 50 官宣 12 月 3 日发布：8800mAh 电池、HarmonyOS 系统，“HUAWEI”回归",
+     "link": "https://www.ithome.com/1/036/005.htm",
+     "pubDate": "Wed, 02 Dec 2026 14:08:20 GMT",
+     "summary": "IT之家 12 月 2 日消息，天翼终端已开启麦芒 50 手机的预热工作。根据官方最新消息， 麦芒 50 将内置 8800mAh 电池、预装 HarmonyOS 系统 ，同时“HUAWEI”标确认回归。 IT之家了解到， 麦芒 50 还将搭载麒麟 8020 处理器 ，支持星辰防诈功能。预热图显示，该机将拥有黑、白、红等配色。",
+     "source": "IT之家",
+     "zh": "麦芒 50 官宣 12 月 3 日发布：8800mAh 电池、HarmonyOS 系统，“HUAWEI”回归"
+    },
+    {
+     "title": "移除摄像头，奢侈品制造商 Lischyna 推出 Stealth 特别版 iPhone 18 Pro 系列、iPhone Duo",
+     "link": "https://www.ithome.com/1/036/004.htm",
+     "pubDate": "Wed, 02 Dec 2026 14:06:04 GMT",
+     "summary": "IT之家 12 月 2 日消息，奢侈品制造商 Lischyna 近日宣布推出 Stealth 特别版 iPhone 18 Pro (Max)、iPhone Duo 和 iPhone Air，主打隐私保护设计，最大的特点是完全移除摄像头， 起售价为 4,200 美元 （IT之家注：现汇率约合 28,045 元人民币） 。 据介绍，这些特别版机型的所有摄像头都将被移除，不仅是后置摄像头，还包括前置摄像头和面容 ID，用户解锁手机时需要手动输入密码。 麦克风也经过隔离处理 ，虽然还留在机身上， 但无法录制任何声音 ，用户只能使用耳机通话。 同时，这款手机还带有一个实体按键，可控制 GPS 模块开 /",
+     "source": "IT之家",
+     "zh": "移除摄像头，奢侈品制造商 Lischyna 推出 Stealth 特别版 iPhone 18 Pro 系列、iPhone Duo"
+    },
+    {
      "title": "Prepared remarks: Bernie Sanders declares AI a national emergency, citing existential risks and calling for immediate action; he plans an AI moratorium in 2027 (Maria Curi/Axios)",
      "link": "https://www.techmeme.com/261202/p19#a261202p19",
      "pubDate": "Wed, 02 Dec 2026 09:01:43 -0500",
@@ -1802,14 +1834,6 @@ window.INDUSTRY_DATA = {
      "zh": "“巴菲特每天喝5罐可乐”上热搜"
     },
     {
-     "title": "英特尔 Iron Rapids 至强处理器曝光：陈立武新成立团队开发，预计 2029 年推出",
-     "link": "https://www.ithome.com/1/035/999.htm",
-     "pubDate": "Wed, 02 Dec 2026 13:46:21 GMT",
-     "summary": "IT之家 12 月 2 日消息，当地时间 12 月 1 日，英特尔 CFO 戴夫・津斯纳（Dave Zinsner）在 UBS 全球科技与 AI 大会上透露，公司正在组建一支相对独立于现有内部团队的新团队，负责参与下一代 Iron Rapids 处理器架构开发。 津斯纳表示，Coral Rapids 是陈立武开始直接影响英特尔产品规划的早期项目之一，而 Iron Rapids 将更多由其推动的新团队参与设计。Iron Rapids 将接替 Coral Rapids，预计于 2029 年推出。 津斯纳还介绍了英特尔服务器处理器的后续规划。目前，Granite Rapids 是英特尔至强产品线的重",
-     "source": "IT之家",
-     "zh": "英特尔 Iron Rapids 至强处理器曝光：陈立武新成立团队开发，预计 2029 年推出"
-    },
-    {
      "title": "Groq names former Google Cloud and Cisco executive Sachin Gupta as its CEO; Nvidia licensed its chip tech and hired most of its staff for $20B in December 2025 (Giacomo Tognini/Forbes)",
      "link": "https://www.techmeme.com/261202/p17#a261202p17",
      "pubDate": "Wed, 02 Dec 2026 08:45:07 -0500",
@@ -1818,18 +1842,10 @@ window.INDUSTRY_DATA = {
      "zh": "Groq names former Google Cloud and Cisco executive Sachin Gupta as its CEO; Nvidia licensed its chip tech and hired most of its staff for $20B in December 2025 (Giacomo Tognini/Forbes)"
     },
     {
-     "title": "OPPO 海外推出 Pad 6 F 平板：12.6 英寸 90Hz LCD 屏幕，支持 4G 网络",
-     "link": "https://www.ithome.com/1/035/998.htm",
-     "pubDate": "Wed, 02 Dec 2026 13:37:24 GMT",
-     "summary": "IT之家 12 月 2 日消息，OPPO 现已在海外市场推出 Pad 6 F 平板电脑，采用 12.6 英寸屏幕，支持 4G 网络，售价暂未公布。 据IT之家了解， 这款平板配备一块 12.6 英寸 LCD 屏幕 ，分辨率为 2400*1600， 支持 90Hz 刷新率 ，峰值亮度 720nits。 规格方面， 该平板搭载联发科 Helio G200-Ultra 芯片 ，配备 6GB LPDDR4X 内存和 256GB UFS 2.2 存储空间。 影像方面，OPPO Pad 6 F 前置 500 万像素摄像头，后置 800 万像素摄像头。其内置一块 11000mAh 电池，支持最高 45W 有",
-     "source": "IT之家",
-     "zh": "OPPO 海外推出 Pad 6 F 平板：12.6 英寸 90Hz LCD 屏幕，支持 4G 网络"
-    },
-    {
      "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
      "link": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
      "pubDate": "Wed, 02 Dec 2026 13:30:34 +0000",
-     "summary": "Article URL: https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking Comments URL: https://news.ycombinator.com/item?id=50728799 Points: 8 # Comments: 1",
+     "summary": "Article URL: https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking Comments URL: https://news.ycombinator.com/item?id=50728799 Points: 21 # Comments: 5",
      "source": "Hacker News",
      "zh": "Economist finds locking up students' phones adds 1–2 weeks of learning a year"
     },
@@ -1858,14 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "广州车展走访：车企都在吹智驾，客户却在挑大沙发"
     },
     {
-     "title": "Uber and Hyundai-owned Motional launch their first fully driverless commercial taxi service in Las Vegas using Hyundai Ioniq 5 EVs available via the Uber app (Jack Ewing/New York Times)",
-     "link": "https://www.techmeme.com/261202/p15#a261202p15",
-     "pubDate": "Wed, 02 Dec 2026 08:15:01 -0500",
-     "summary": "Jack Ewing / New York Times : Uber and Hyundai-owned Motional launch their first fully driverless commercial taxi service in Las Vegas using Hyundai Ioniq 5 EVs available via the Uber app &nbsp; &mdash;&nbsp; Autonomous transportation is becoming commonplace, at least in cities that don't have sever",
-     "source": "Techmeme",
-     "zh": "Uber and Hyundai-owned Motional launch their first fully driverless commercial taxi service in Las Vegas using Hyundai Ioniq 5 EVs available via the Uber app (Jack Ewing/New York Times)"
-    },
-    {
      "title": "抄 Profound 的 BP，是中国 GEO 创业公司最危险的动作",
      "link": "https://www.huxiu.com/article/4910390.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 21:14:34 +0800",
@@ -1880,22 +1888,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 懒熊体育 ，作者：谢晨慧 曾经，体育教育培训公司登陆资本市场，对于行业而言还是一件试图努力实现的梦想，尤其是在中国市场。 只是时至今日，真正以体育培训为核心业务并成功上市的企业仍然屈指可数。 但就在2025年，两家体育教育培训的亚洲企业——来自新加坡的Fitness Champs和来自日本的LEIFRAS分别于9月和10月先后登陆纳斯达克。 上市一年后，再看两家公司的资本市场表现，一个面临股权和上市合规压力，另一个虽然经营规模和利润仍在增长，但市值也经历了明显回落。 体育教培市场真的没有需求吗？如果需求存在，企业也能盈利，为什么体育教培公司依然很难获得资本市场的青睐？ 新",
      "source": "虎嗅",
      "zh": "那些登陆纳斯达克的体育教培公司，上市一年后怎么样了？"
-    },
-    {
-     "title": "虎嗅求变，AI扒了13年旧账",
-     "link": "https://www.huxiu.com/article/4910388.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 21:12:13 +0800",
-     "summary": "5000人大会，百人筹备，虎嗅用AI办会，哪怕搞砸一次。",
-     "source": "虎嗅",
-     "zh": "虎嗅求变，AI扒了13年旧账"
-    },
-    {
-     "title": "Spotify rolls out Wrapped 2026, adding specialized versions for artists, creators, and others, Audio Twins, Time Machine, artist \"trading cards\", and more (Sarah Perez/TechCrunch)",
-     "link": "https://www.techmeme.com/261202/p14#a261202p14",
-     "pubDate": "Wed, 02 Dec 2026 08:10:00 -0500",
-     "summary": "Sarah Perez / TechCrunch : Spotify rolls out Wrapped 2026, adding specialized versions for artists, creators, and others, Audio Twins, Time Machine, artist &ldquo;trading cards&rdquo;, and more &nbsp; &mdash;&nbsp; Spotify Wrapped, the annual music review that turns listeners' streaming data into a ",
-     "source": "Techmeme",
-     "zh": "Spotify rolls out Wrapped 2026, adding specialized versions for artists, creators, and others, Audio Twins, Time Machine, artist \"trading cards\", and more (Sarah Perez/TechCrunch)"
     },
     {
      "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
@@ -1933,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Don't Trust People Who Talk Like This",
      "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
      "pubDate": "Wed, 02 Dec 2026 12:37:23 +0000",
-     "summary": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 137 # Comments: 56",
+     "summary": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 189 # Comments: 87",
      "source": "Hacker News",
      "zh": "Don't Trust People Who Talk Like This"
     },
@@ -1965,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "The Bitter Lesson Ate Your AI Factory",
      "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
      "pubDate": "Wed, 02 Dec 2026 11:52:13 +0000",
-     "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 111 # Comments: 103",
+     "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 130 # Comments: 117",
      "source": "Hacker News",
      "zh": "The Bitter Lesson Ate Your AI Factory"
     }
@@ -1978,12 +1970,36 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Facebook adds Messenger support to CarPlay",
+     "link": "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
+     "pubDate": "Wed, 02 Dec 2026 14:13:02 +0000",
+     "summary": "Meta just boosted your CarPlay communications options with the addition of Facebook Messenger.",
+     "source": "Engadget",
+     "zh": "Facebook adds Messenger support to CarPlay"
+    },
+    {
+     "title": "iPhone Duo is outselling Samsung’s Galaxy Z Fold 8 – it was always going to",
+     "link": "https://9to5google.com/2026/12/02/iphone-duo-is-outselling-samsungs-galaxy-z-fold-8-it-was-always-going-to/",
+     "pubDate": "Wed, 02 Dec 2026 14:10:00 +0000",
+     "summary": "A few weeks after its launch, Samsung’s Galaxy Z Fold 8 is now starting to be outsold by Apple’s iPhone Duo. more…",
+     "source": "9to5Google",
+     "zh": "iPhone Duo is outselling Samsung’s Galaxy Z Fold 8 – it was always going to"
+    },
+    {
      "title": "Samsung Galaxy S26 series receives second One UI 9.5 beta update",
      "link": "https://www.gsmarena.com/samsung_galaxy_s26_series_one_ui_9_5_beta_2_update-news-75731.php",
      "pubDate": "Wed, 02 Dec 2026 15:03:02 +0100",
      "summary": "The Samsung Galaxy S26 series is now receiving its second One UI 9.5 beta update, following last month's first beta update. [#InlinePriceWidget,14320,1#] The One UI 9.5 Beta 2 update is rolling out for the Galaxy S26, Galaxy S26+, and Galaxy S26 Ultra in Germany, India, Poland, South Korea, the UK, ",
      "source": "GSMArena",
      "zh": "Samsung Galaxy S26 series receives second One UI 9.5 beta update"
+    },
+    {
+     "title": "The Kindle Scribe is getting gesture navigation and a task switcher",
+     "link": "https://www.engadget.com/2332993/the-kindle-scribe-is-getting-gesture-navigation-and-task-switcher/",
+     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+     "summary": "Amazon says the E Ink tablet will also support voice-dictated notes in 2027",
+     "source": "Engadget",
+     "zh": "The Kindle Scribe is getting gesture navigation and a task switcher"
     },
     {
      "title": "Share your favorite Pixel 11 Camera Look recipes here [Gallery]",
@@ -2002,12 +2018,12 @@ window.INDUSTRY_DATA = {
      "zh": "2026 DPReview Awards: the EOS R6 V wins Best Video Camera"
     },
     {
-     "title": "Spotify Wrapped 2026 now available: Listening Place, Audio Twin, Time Machine, more",
+     "title": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
      "link": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
      "pubDate": "Wed, 02 Dec 2026 13:33:58 +0000",
      "summary": "Following the launch of Apple Music Replay on Tuesday, Spotify today officially launched Spotify Wrapped 2026. As always, Spotify Wrapped allows you to view your top songs, artists, albums, and more for the year in an easily shareable format. This year, Spotify has also debuted a bunch of new featur",
      "source": "9to5Mac",
-     "zh": "Spotify Wrapped 2026 now available: Listening Place, Audio Twin, Time Machine, more"
+     "zh": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more"
     },
     {
      "title": "2026 Subaru Trailseeker Review: Everything's better as a wagon",
@@ -2170,14 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框"
     },
     {
-     "title": "Lego is finally letting people buy extra Smart Bricks for $30 each",
-     "link": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
-     "pubDate": "Wed, 02 Dec 2026 09:00:00 +0000",
-     "summary": "There's also a new $40 All-in-One Activator set that's not tied to Lego's existing Star Wars and Pokemon collabs.",
-     "source": "Engadget",
-     "zh": "Lego is finally letting people buy extra Smart Bricks for $30 each"
-    },
-    {
      "title": "Global Oppo Reno17 and OnePlus Pad Go 2r appear on Geekbench",
      "link": "https://www.gsmarena.com/global_oppo_reno17_and_oneplus_pad_go_2r_appear_on_geekbench-news-75728.php",
      "pubDate": "Wed, 02 Dec 2026 09:43:02 +0100",
@@ -2200,22 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Samsung Galaxy Fit4, the successor to the Galaxy Fit3 launched in 2024, is rumored to arrive this year. There's no word from Samsung about it, but thanks to leaks, we know what it will look like. Now, a new piece of information from reliable leakster Evan Blass reveals the Fit4 will be lighter t",
      "source": "GSMArena",
      "zh": "Samsung Galaxy Fit4 to be lighter than the Fit3, feature a bigger screen"
-    },
-    {
-     "title": "入门到精通：从今天开始成为感冒专家",
-     "link": "https://sspai.com/post/84574",
-     "pubDate": "Wed, 02 Dec 2026 14:55:00 +0800",
-     "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
-     "source": "少数派",
-     "zh": "入门到精通：从今天开始成为感冒专家"
-    },
-    {
-     "title": "How to hide the new macOS 27.3 menu bar indicator [U]",
-     "link": "https://9to5mac.com/2026/12/01/how-to-hide-the-new-macos-27-3-menu-bar-indicator/",
-     "pubDate": "Wed, 02 Dec 2026 05:42:52 +0000",
-     "summary": "Updated for macOS 27.3 beta 3 below. macOS 27.3 beta adds a blue menu bar indicator for apps using System & App Protection Override. Apple describes it as a transparency indicator that appears when one app is controlling another. If you regularly use trusted automation tools and utilities, that can ",
-     "source": "9to5Mac",
-     "zh": "How to hide the new macOS 27.3 menu bar indicator [U]"
     }
    ]
   },
@@ -2226,60 +2218,100 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Central Plains Bancshares & Pathway Bank enter into a purchase and assumption agreement",
-     "link": "https://seekingalpha.com/news/4678672-central-plains-bancshares-pathway-bank-enter-into-a-purchase-and-assumption-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 09:07:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Central Plains Bancshares & Pathway Bank enter into a purchase and assumption agreement"
+     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+     "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+     "pubDate": "Wed, 02 Dec 2026 14:27:38 GMT",
+     "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
+     "source": "CNBC",
+     "zh": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal"
     },
     {
-     "title": "4 stocks to watch on Wednesday:  F, SNOW, SMMT, and PFE",
-     "link": "https://seekingalpha.com/news/4678627-4-stocks-to-watch-on-wednesday-f-snow-smmt-and-pfe?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 09:05:51 -0500",
+     "title": "Lands' End Q3 2027 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4678698-lands-end-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 09:26:24 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "4 stocks to watch on Wednesday:  F, SNOW, SMMT, and PFE"
+     "zh": "Lands' End Q3 2027 Earnings Preview"
     },
     {
-     "title": "Kurv SpaceX Enhanced Income ETF declares $0.40 dividend",
-     "link": "https://seekingalpha.com/news/4678683-kurv-spacex-enhanced-income-etf-declares-0_40-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 09:03:11 -0500",
+     "title": "Bilibili named a new long at Hedgeye",
+     "link": "https://seekingalpha.com/news/4678690-bilibili-named-a-new-long-at-hedgeye?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 09:25:56 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Kurv SpaceX Enhanced Income ETF declares $0.40 dividend"
+     "zh": "Bilibili named a new long at Hedgeye"
     },
     {
-     "title": "SeaStar Medical appoints Michael Messinger as CFO",
-     "link": "https://seekingalpha.com/news/4678678-seastar-medical-appoints-michael-messinger-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 09:02:47 -0500",
+     "title": "Cerebras Systems' inference deal with Nvidia opens up greater opportunity: Wedbush",
+     "link": "https://seekingalpha.com/news/4678617-cerebras-systems-inference-deal-with-nvidia-opens-up-greater-opportunity-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 09:22:35 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "SeaStar Medical appoints Michael Messinger as CFO"
+     "zh": "Cerebras Systems' inference deal with Nvidia opens up greater opportunity: Wedbush"
     },
     {
-     "title": "Kurv Yield Premium Strategy Tesla TSLA ETF declares $0.32 dividend",
-     "link": "https://seekingalpha.com/news/4678682-kurv-yield-premium-strategy-tesla-tsla-etf-declares-0_32-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 09:02:04 -0500",
+     "title": "Cracker Barrel declares $0.25 dividend",
+     "link": "https://seekingalpha.com/news/4678695-cracker-barrel-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 09:21:14 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Kurv Yield Premium Strategy Tesla TSLA ETF declares $0.32 dividend"
+     "zh": "Cracker Barrel declares $0.25 dividend"
     },
     {
-     "title": "Cracker Barrel raises annual outlook as restaurant and retail sales top estimates",
-     "link": "https://seekingalpha.com/news/4678606-cracker-barrel-raises-annual-outlook-as-restaurant-and-retail-sales-top-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 09:00:50 -0500",
+     "title": "Lilly to restrict Mounjaro supplies in Japan to counter improper use: Nikkei",
+     "link": "https://seekingalpha.com/news/4678691-lilly-to-restrict-mounjaro-supplies-japan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 09:20:21 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Cracker Barrel raises annual outlook as restaurant and retail sales top estimates"
+     "zh": "Lilly to restrict Mounjaro supplies in Japan to counter improper use: Nikkei"
     },
     {
-     "title": "联合国粮农组织：全球农业生产率增速降至60年来最低水平",
-     "link": "http://finance.eastmoney.com/news/1351,202612023945671028.html",
-     "pubDate": "Wed, 02 Dec 2026 21:54:18 +0800",
-     "summary": "当地时间12月2日，联合国粮农组织在罗马发布《2026年粮食及农业状况》报告。报告指出，全球农业生产率年增长率已降至0.5%以下，为60年来最低水平， 主要受到气候变化、新出现的病虫害及公共科研资金减少等因素影响 。 报告显示，2000年至2024年，全球农业产出增长62%，土地使用量减少2%。同期，粮食和农业贸易规模扩大至约2万亿美元。 报告警告，农业粮食供应链对关键运输通道、 物流 枢纽和加工中心的依赖，可能使局部中断演变为全球价格和供应冲击。2026年霍尔木兹海峡运输受阻限制了能源和化肥流通，推高了其他地区的农业生产成本。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "联合国粮农组织：全球农业生产率增速降至60年来最低水平"
+     "title": "South Korea takes measures to counter the flood of Chinese EVs",
+     "link": "https://seekingalpha.com/news/4678664-south-korea-takes-measures-to-counter-flood-of-chinese-evs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 09:19:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "South Korea takes measures to counter the flood of Chinese EVs"
+    },
+    {
+     "title": "福特将结束德国整车生产，借力雷诺、吉利重整欧洲业务",
+     "link": "https://wallstreetcn.com/articles/3787207",
+     "pubDate": "Wed, 02 Dec 2026 22:15:57 +0800",
+     "summary": "福特正在重新安排欧洲的生产版图。 当地时间12月1日，福特宣布，将于2028年6月停止德国科隆Niehl工厂的整车生产，涉及约2300个岗位，主要集中在车辆装配及相关行政部门。该厂的零部件生产将继续，当地工程开发、零部件配送和销售业务也将保留。 福特欧洲总裁Jim Baumbick在公告中表示，公司欧洲乘用车业务已亏损超过十年。福特经评估认为，无法在科隆Niehl工厂实现整车生产盈利。 公告同时指出，生产成本与市场竞争共同影响了此次决定。高昂的人工、能源、材料及监管合规成本，增加了在德国制造汽车的负担，来自中国车企的竞争也在加剧。 这一决定意味着，福特此前对科隆工厂的电动化改造，最终未能换来预",
+     "source": "华尔街见闻",
+     "zh": "福特将结束德国整车生产，借力雷诺、吉利重整欧洲业务"
+    },
+    {
+     "title": "沃尔沃9—11月全球销量降17%，纯电增长难抵整体下滑",
+     "link": "https://wallstreetcn.com/articles/3787206",
+     "pubDate": "Wed, 02 Dec 2026 22:15:46 +0800",
+     "summary": "沃尔沃的纯电销量继续增长，整体销售却仍在下滑。 12月2日，沃尔沃汽车公布，2026年9—11月全球销量为150919辆，同比下降17%。 同期，纯电车型销量增长28%，占总销量的37%；插混车型销量下降36%，占比19%。沃尔沃此次披露采用滚动三个月口径。 纯电车型的增长，尚不足以填补其他动力车型留下的缺口。对沃尔沃而言，电动化产品占比提升与整体规模恢复，仍是两件需要同时推进的事。 压力在不同市场呈现出不同形态。 在中国，沃尔沃面临本土品牌竞争和需求偏弱的双重影响。公司首席商务官Erik Severinson表示，将与经销商合作稳定业务，为两款针对中国市场开发的新车上市做准备。 按照沃尔沃此",
+     "source": "华尔街见闻",
+     "zh": "沃尔沃9—11月全球销量降17%，纯电增长难抵整体下滑"
+    },
+    {
+     "title": "美股反弹背后的隐忧：三大指数逼近强阻力，债市与信用市场却“拒绝庆祝”",
+     "link": "https://wallstreetcn.com/articles/3787205",
+     "pubDate": "Wed, 02 Dec 2026 22:15:40 +0800",
+     "summary": "美股此轮暴力反弹正遭遇新的考验：三大指数逼近关键阻力，债券收益率持续走高，信用市场却迟迟没有跟上，跨资产信号的分化令反弹前景蒙上阴影。 据BTIG技术策略师Jonathan Krinsky观察， 标普500指数7477至7500点区间是重要阻力位，既对应61.8%的回撤位，也与9月低点重合。若指数持续突破，将挑战他此前对本轮行情属于逆势反弹的判断。 在他看来，7500点附近的风险回报，已明显不同于7000点时。 尽管波动率头寸的大规模逆转为股市提供了支撑，但美国10年期国债收益率重新站上5%，美元逼近21个月高位，多家大型科技公司的信用违约互换（CDS）利差也几乎没有变化。股票市场的乐观情绪，",
+     "source": "华尔街见闻",
+     "zh": "美股反弹背后的隐忧：三大指数逼近强阻力，债市与信用市场却“拒绝庆祝”"
+    },
+    {
+     "title": "九号公司：截至12月2日公司累计回购存托凭证7335708份",
+     "link": "http://www.eeo.com.cn/2026/1202/1111007.shtml",
+     "pubDate": "Wed, 02 Dec 2026 22:01:48 +0800",
+     "summary": "证券日报网讯12月2日，九号公司发布公告称，截至2026年12月2日，公司通过上海证券交易所交易系统以集中竞价交易方式累计回购公司存托凭证7,335,708份，占公司存托凭证总数的比例为1.00%，成交的最高价为41.80元/份，最低价为31.02元/份，已支付的总金额为人民币273,039,591.42元（不含印花税、交易佣金等交易费用）。 （编辑 吴越）",
+     "source": "经济观察网",
+     "zh": "九号公司：截至12月2日公司累计回购存托凭证7335708份"
+    },
+    {
+     "title": "天圣制药：2026年第一次临时股东会决议公告",
+     "link": "http://www.eeo.com.cn/2026/1202/1111006.shtml",
+     "pubDate": "Wed, 02 Dec 2026 22:01:21 +0800",
+     "summary": "证券日报网讯12月2日，天圣制药发布公告称，公司于2026年12月2日召开2026年第一次临时股东会，审议通过《关于为参股公司提供财务资助暨关联交易的议案》《关于拟变更会计师事务所的议案》。 （编辑 赵思卓）",
+     "source": "经济观察网",
+     "zh": "天圣制药：2026年第一次临时股东会决议公告"
     },
     {
      "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -2288,14 +2320,6 @@ window.INDUSTRY_DATA = {
      "summary": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
      "source": "CNBC",
      "zh": "Private companies added 76,000 jobs in November, close to expectations"
-    },
-    {
-     "title": "美股即将通宵 纳斯达克交易所延长交易时间",
-     "link": "http://finance.eastmoney.com/news/1354,202612023945670942.html",
-     "pubDate": "Wed, 02 Dec 2026 21:53:39 +0800",
-     "summary": "纳斯达克 交易所此前宣布，自美东时间12月6日（周日）晚上9点起，交易所将把股票及相关交易产品的交易时长从每天16小时延长至23小时，每周仍保持5个交易日。具体来说，每周交易将从美东时间周日晚上9点开始，到下周五的晚8点结束。相较于现有机制，将新增一个从每个交易日晚9点至次日凌晨4点的全球交易时段，该时段交易被归为次日的交易，冬令时下该时段对应北京时间上午10点至下午5点。据悉，这是 纳斯达克 交易所自1971年成立以来，交易制度层面的一次重大变革。 （文章来源：央视财经）",
-     "source": "东方财富股票",
-     "zh": "美股即将通宵 纳斯达克交易所延长交易时间"
     },
     {
      "title": "乐心股份：关于与专业投资机构共同投资的公告",
@@ -2312,38 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "证券日报网讯12月2日，乐心股份发布公告称，公司于2026年12月2日召开第五届董事会第二十一次会议，审议通过《关于与专业投资机构共同投资的议案》。 （编辑 吴越）",
      "source": "经济观察网",
      "zh": "乐心股份：第五届董事会第二十一次会议决议公告"
-    },
-    {
-     "title": "巴基斯坦西北部爆炸事件已致3人死亡",
-     "link": "http://finance.eastmoney.com/news/11790,202612023945670114.html",
-     "pubDate": "Wed, 02 Dec 2026 21:52:38 +0800",
-     "summary": "新华财经伊斯兰堡12月2日电（记者杨恺） 巴基斯坦安全部门消息人士2日说，该国西北部开伯尔－普什图省当天发生爆炸，造成至少3人死亡、14人受伤。 该消息人士说，爆炸发生在开伯尔－普什图省本努地区一所学校附近。当天下午2时左右，一辆安全部队车辆经过一辆装满炸药的车辆时，车上简易爆炸装置被遥控引爆。 消息人士说，爆炸发生在学生放学回家时间段，死者包括2名儿童，伤者包括9名儿童和4名安全人员。伤者已被送往附近 医院 ，警方封锁了事发区域并展开调查。 目前，尚无任何组织宣称制造了此次爆炸事件。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "巴基斯坦西北部爆炸事件已致3人死亡"
-    },
-    {
-     "title": "泸天化全资子公司因进口申报不实被罚43.15万元",
-     "link": "http://finance.eastmoney.com/news/11215,202612023945669578.html",
-     "pubDate": "Wed, 02 Dec 2026 21:52:34 +0800",
-     "summary": "12月2日晚间，四川 泸天化 股份有限公司（简称“ 泸天化 ”，000912.SZ）公告称，公司全资子公司四川 泸天化 油脂化学有限公司（简称“泸天化油脂”）于12月1日收到上海吴淞海关出具的《行政处罚决定书》，因两起进口货物价格及原产国申报不实行为， 合计被罚43.15万元 。 根据公告披露的违法事实，泸天化油脂涉及两起申报不实事项。第一起为2026年3月24日申报进口4台反应泵，申报价格为CIF（成本加保险费加运费）85.20万瑞士法郎，经其主动报明，实际价格为CIF213.00万瑞士法郎，对应货物核定价值为1906.39万元（人民币，下同）， 漏缴税款148.70万元 ，被处罚款43.0",
-     "source": "东方财富股票",
-     "zh": "泸天化全资子公司因进口申报不实被罚43.15万元"
-    },
-    {
-     "title": "虚增利润1.5亿元 天山股份及2名责任人合计拟被罚450万元",
-     "link": "http://finance.eastmoney.com/news/11215,202612023945669474.html",
-     "pubDate": "Wed, 02 Dec 2026 21:52:32 +0800",
-     "summary": "12月2日晚间，天山材料股份有限公司（简称“ 天山股份 ”，000877.SZ）公告称，公司当日收到新疆证监局下发的《行政处罚事先告知书》，因2024年年度报告存在虚假记载，公司及2名责任人合计拟被罚450万元。公司股票交易将被实施其他风险警示，自12月3日开市起停牌1天，12月4日开市起复牌，简称由“ 天山股份 ”变更为“ST天山”。 根据查明的事实，2024年， 天山股份 在相关资产控制权未实际转移的情况下确认了资产处置损益，且未按规定计提资产减值损失，由此 虚增利润总额1.50亿元 ，占2024年年度报告披露利润总额的 148.26% 。新疆证监局拟对公司给予警告并罚款200万元，对公司",
-     "source": "东方财富股票",
-     "zh": "虚增利润1.5亿元 天山股份及2名责任人合计拟被罚450万元"
-    },
-    {
-     "title": "昆工科技因涉嫌信披违法违规被证监会立案",
-     "link": "http://finance.eastmoney.com/news/11215,202612023945669374.html",
-     "pubDate": "Wed, 02 Dec 2026 21:52:32 +0800",
-     "summary": "12月2日晚间，昆明理工恒达科技股份有限公司（简称“ 昆工科技 ”，920152.BJ）公告称，公司当日收到中国证监会下发的《立案告知书》，因 涉嫌信息披露违法违规 ，证监会决定对公司立案。公司表示，立案调查期间将积极配合调查工作，并严格按照相关法律法规要求履行信息披露义务。 此次立案并非 昆工科技 首次因信披问题进入监管视野。2026年4月29日，公司披露收到云南证监局下发的《行政监管措施决定书》，公司被采取责令改正的行政监管措施并记入证券 期货 市场诚信档案。 云南证监局查明两项违规事实：其一，公司未将新设立子公司纳入财务报表，导致2024年及2025年一季度、半年度、三季度财务报表存在错",
-     "source": "东方财富股票",
-     "zh": "昆工科技因涉嫌信披违法违规被证监会立案"
     },
     {
      "title": "中老铁路开通运营五年 “黄金大通道”辐射带动效应日益显现",
@@ -2384,14 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "证券日报网讯12月2日，绝味食品发布公告称，公司于2026年12月2日召开第六届董事会第十五次会议，审议通过《关于增加2026年度日常关联交易额度的议案》，拟增加与江苏满贯食品有限公司及其下属子公司、长沙市拿云餐饮管理有限公司及其下属子公司、浏阳市蒸浏记蒸菜文化有限公司及其下属子公司的日常关联交易额度分别为2500万元、1000万元、500万元，合计增加2026年度日常关联交易额度4000万元。增加后公司2026年度日常关联交易额...",
      "source": "经济观察网",
      "zh": "绝味食品：关于增加2026年度日常关联交易额度的公告"
-    },
-    {
-     "title": "绝味食品：关于收购参股公司股权暨部分构成关联交易的公告",
-     "link": "http://www.eeo.com.cn/2026/1202/1110997.shtml",
-     "pubDate": "Wed, 02 Dec 2026 21:46:35 +0800",
-     "summary": "证券日报网讯12月2日，绝味食品发布公告称，公司拟以自有资金及自筹资金方式购买上海鼓钟钦钦企业发展合伙企业（有限合伙）、廖钦弘、廖钦勇合计持有的四川廖记投资有限公司39.30%的股权、四川省高信投资管理有限公司39.30%的股权，交易金额共计22119.62万元。本次交易完成后，公司将持有廖记投资51.04%的股权、高信投资51.06%的股权。 （编辑 袁冠琳）",
-     "source": "经济观察网",
-     "zh": "绝味食品：关于收购参股公司股权暨部分构成关联交易的公告"
     },
     {
      "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
@@ -2461,9 +2445,17 @@ window.INDUSTRY_DATA = {
      "title": "美国11月ADP就业人数增加7.6万人 不及市场预期",
      "link": "http://finance.eastmoney.com/news/1345,202612023945616457.html",
      "pubDate": "Wed, 02 Dec 2026 21:15:04 +0800",
-     "summary": "美国11月ADP就业人数增加7.6万人，预估为增加8万人，前值为增加8.6万人。 （文章来源：财联社）",
+     "summary": "美国11月ADP就业人数增加7.6万人，预估为增加8万人，前值为增加8.6万人。 分析解读 美联储加息预期强化新变量！ 新公布的就业报告数据，进一步强化了美联储12月加息的预期。 12月2日，美国 自动数据处理 公司（ADP）发布的就业报告显示，11月美国私营部门新增就业岗位7.6万个，数据与华尔街市场预期的8万个基本接近。 本次就业增量中， 教育 与 医疗服务 业岗位增长领跑，新增了4万个就业岗位；休闲和 酒店 业新增18000个，金融业紧随其后，新增13000个，建筑业新增12000个，是吸纳新增就业的主力行业。 薪资方面，基础薪资与总薪资较前期数据小幅上行，薪资保持温和抬升态势。 “就业",
      "source": "东方财富资讯",
      "zh": "美国11月ADP就业人数增加7.6万人 不及市场预期"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband and I agreed to retire to a condo by the ocean. Now he’s changed his mind",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 13:15:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband and I agreed to retire to a condo by the ocean. Now he’s changed his mind"
     }
    ]
   },

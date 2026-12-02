@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 08:52:02",
+ "generated_at": "2026/12/2 09:12:02",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+     "link": "https://www.qbitai.com/2026/12/514331.html",
+     "pubDate": "Wed, 02 Dec 2026 00:05:16 +0000",
+     "summary": "明年要把72颗Rubin送进太空",
+     "source": "量子位",
+     "zh": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent"
+    },
     {
      "title": "The unfolding Jensen Huang scandal: a timeline",
      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 江宇 编辑 | 漠影 一个小丑蹦蹦跳跳地走进地铁站，刷卡过闸、转圈、跳进车厢，配上一段轻快的音乐，俨然是一部令人心情愉悦的喜剧短片。 ▲小丑地铁视频原片 但如果把背景音乐换成走调的八音盒旋律，再加入刺耳的弦乐和逐渐加快的心跳声呢？每一帧画面都没有改变，整个故事却突然有了悬疑电影的味道。 ▲即梦Seed Audio 1.5重配音后的版本 声音对于影视作品的影响，有时甚至超乎我们的想象。在电影《侏罗纪公园》中，恐龙的吼叫声融合了大象、老虎等动物的叫声；《星球大战》中光剑标志性的嗡鸣声，则来自电影放映机电机的运转声与电视机产生的干扰声。 从角色的台词声、环境音，到推动剧情走向高潮的",
      "source": "智东西",
      "zh": "实测音频版Seedance！6分钟影视级声景直出，已上线即梦"
-    },
-    {
-     "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
-     "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
-     "pubDate": "Tue, 01 Dec 2026 07:23:55 +0000",
-     "summary": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. The post DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
-     "source": "MarkTechPost",
-     "zh": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway"
     }
    ]
   },
@@ -257,6 +257,22 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Zhen Ding Technology tops out new Taoyuan headquarters",
+     "link": "https://www.digitimes.com/news/a20261201PD240/zhen-ding-technology-industrial-medical-equipment.html",
+     "pubDate": "Wed, 2 Dec 2026 00:49:34 GMT",
+     "summary": "Printed circuit board manufacturer Zhen Ding Technology Holding (ZDT) held the topping-out ceremony for the Zhen Ding Times Building headquarters in front of Taoyuan's Qingpu high-speed rail (HSR) station on December 1. The company acquired the 2,384-ping (approx. 7,881 square meters) plot of land i",
+     "source": "DIGITIMES",
+     "zh": "Zhen Ding Technology tops out new Taoyuan headquarters"
+    },
+    {
+     "title": "Marvell sees AI demand accelerating as data center business drives outlook",
+     "link": "https://www.digitimes.com/news/a20261202VL204/marvell-demand-outlook-data-center-revenue.html",
+     "pubDate": "Wed, 2 Dec 2026 00:43:14 GMT",
+     "summary": "Marvell Technology expects demand from the largest cloud computing companies to accelerate further, signaling that spending on AI infrastructure continues to translate into orders for the semiconductor supplier. Its latest results point to growing demand across its data center portfolio, while its r",
+     "source": "DIGITIMES",
+     "zh": "Marvell sees AI demand accelerating as data center business drives outlook"
+    },
     {
      "title": "Fujifilm opens Hsinchu plant; TSMC VP believes having R&D nearby can accelerate mass production",
      "link": "https://www.digitimes.com/news/a20261201PD231/fujifilm-plant-materials-tsmc-taiwan.html",
@@ -288,22 +304,6 @@ window.INDUSTRY_DATA = {
      "summary": "Chinese humanoid robot makers are moving from product upgrades to commercial deployment. On November 29, Ubtech unveiled the Walker S3, a next-generation industrial humanoid built for continuous operation, task coordination, and on-site maintenance in factories.",
      "source": "DIGITIMES",
      "zh": "Built to be fixed: Ubtech's Walker S3 shows China's humanoid race now turns on repair time, repeat orders"
-    },
-    {
-     "title": "Chinese laser chipmaker Yuanjie bets US$1 billion on owning the AI optics bottleneck",
-     "link": "https://www.digitimes.com/news/a20261201VL218/laser-optics-2026-capacity-chips.html",
-     "pubDate": "Wed, 2 Dec 2026 00:22:36 GMT",
-     "summary": "Yuanjie Semiconductor, one of China's leading optical chip makers, announced its third capacity expansion of 2026 on November 30. Its wholly owned Suzhou subsidiary, registered on November 27 with CNY250 million (approx. US$38 million) in capital, will invest up to CNY1.2 billion in a laser chip lin",
-     "source": "DIGITIMES",
-     "zh": "Chinese laser chipmaker Yuanjie bets US$1 billion on owning the AI optics bottleneck"
-    },
-    {
-     "title": "Apple expands OpenAI trade secrets claim to 481, targets hardware chief Tang Tan",
-     "link": "https://www.digitimes.com/news/a20261201VL214/apple-openai-hardware-legal-iphone.html",
-     "pubDate": "Wed, 2 Dec 2026 00:22:22 GMT",
-     "summary": "Apple's legal fight with OpenAI has widened from a dispute over two former employees into a two-way battle over the people, files, and suppliers behind the next generation of consumer devices. Apple now says at least 481 of its trade secrets were taken, days after OpenAI countersued, accusing the iP",
-     "source": "DIGITIMES",
-     "zh": "Apple expands OpenAI trade secrets claim to 481, targets hardware chief Tang Tan"
     },
     {
      "title": "Embedded Embraces AI Agents For Development",
@@ -370,14 +370,6 @@ window.INDUSTRY_DATA = {
      "zh": "Accelerating LLM Inference for Physical AI with Speculative Decoding"
     },
     {
-     "title": "US Response To Cost Of Living",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/us-response-to-cost-of-living-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 14:22:05 +0000",
-     "summary": "Nearly half of Americans have adjusted their spending habits over the past 12 months in response to the rising cost of living, according to survey data from Statista Consumer […] The post US Response To Cost Of Living appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "US Response To Cost Of Living"
-    },
-    {
      "title": "From Power Traces to Engineering Decisions: Using AI to Analyze Power Measurements During EDVT (Electrical Design Validation Testing) post-silicon validation",
      "link": "https://semiwiki.com/eda/376832-from-power-traces-to-engineering-decisions-using-ai-to-analyze-power-measurements-during-edvt-electrical-design-validation-testing-post-silicon-validation/",
      "pubDate": "Tue, 01 Dec 2026 14:00:13 +0000",
@@ -410,52 +402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Photon Design’s new AI agent helps engineers to drive its simulation tools efficiently, with greater accessibility"
     },
     {
-     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 11:48:02 +0000",
-     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
-    },
-    {
-     "title": "Antenova’s Garbei SRCI114 is high efficiency loop antenna",
-     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/antenovas-garbei-srci114-is-high-efficiency-loop-antenna-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 10:47:55 +0000",
-     "summary": "Antenova’s Garbei SRCI114 is a compact embedded ceramic loop antenna designed for 868/915 MHz ISM, Sigfox, LoRa, and LPWA passive bands. Suggested applications include IoT and smart devices, industrial automation, and […] The post Antenova’s Garbei SRCI114 is high efficiency loop antenna appeared fi",
-     "source": "Electronics Weekly",
-     "zh": "Antenova’s Garbei SRCI114 is high efficiency loop antenna"
-    },
-    {
-     "title": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
-     "link": "https://www.electronicsweekly.com/news/sponsored-content-the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 10:15:39 +0000",
-     "summary": "There are over 1.6 billion motor vehicles on the road worldwide, including around 1.3 billion passenger cars. On average, five people share one vehicle, and this figure is rising. Mobility […] The post Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern aut",
-     "source": "Electronics Weekly",
-     "zh": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology"
-    },
-    {
      "title": "Chip Industry Technical Paper Roundup: Dec. 1",
      "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
      "pubDate": "Tue, 01 Dec 2026 08:01:06 +0000",
      "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Dec. 1"
-    },
-    {
-     "title": "Arm-backed Nuvacore raises $200m at $2.2bn valuation",
-     "link": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 06:15:53 +0000",
-     "summary": "Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of CPU technology […] The post Arm-backed Nuvacore raises $200m at $2.2bn valuation appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Arm-backed Nuvacore raises $200m at $2.2bn valuation"
-    },
-    {
-     "title": "Cambridge quantum startup Riverlane raises $140m",
-     "link": "https://www.electronicsweekly.com/news/business/cambridge-quantum-startup-riverlane-raises-140m-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 06:14:30 +0000",
-     "summary": "Riverlane, the Cambridge quantum computing startup, has raised $140 million at a valuation of $1.2 billion in a Series D funding round. Planet First Partners led the round with participation […] The post Cambridge quantum startup Riverlane raises $140m appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Cambridge quantum startup Riverlane raises $140m"
     },
     {
      "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Silicon photonics is entering a more demanding phase of industrialization. Optical devices that were once evaluated primarily as individual components are becoming elements of heterogeneous optical engines, advanced semiconductor packages, and high-bandwidth AI infrastructure. The publication of JED",
      "source": "SemiWiki",
      "zh": "JESD264 and Silicon Photonics: When Does Reliability Evidence Become Product Qualification?"
+    },
+    {
+     "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
+     "link": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/",
+     "pubDate": "Mon, 30 Nov 2026 17:48:31 +0000",
+     "summary": "Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co",
+     "source": "Semiconductor Engineering",
+     "zh": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)"
+    },
+    {
+     "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
+     "link": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
+     "pubDate": "Mon, 30 Nov 2026 17:31:09 +0000",
+     "summary": "Researchers at the Max Planck Institute of Microstructure Physics published “Integration of Mott neurons and spintronic memories for event-driven spiking neural networks.” Abstract Excerpt “Spiking neural networks provide energy-efficient, event-driven computing, but separating volatile neuronal dyn",
+     "source": "Semiconductor Engineering",
+     "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
+    },
+    {
+     "title": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP",
+     "link": "https://semiwiki.com/ip/agile-analog/376814-agile-analog-powers-aspeeds-pqc-ready-security-platform-with-ip/",
+     "pubDate": "Mon, 30 Nov 2026 16:00:48 +0000",
+     "summary": "ASPEED Technology has integrated six Agile Analog circuit blocks into its AST1080, a second-generation Platform Root of Trust (PRoT) system-on-chip for servers and data center accelerators. The chip brings post-quantum cryptography (PQC), firmware resiliency, and physical tamper monitoring into a 9 ",
+     "source": "SemiWiki",
+     "zh": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP"
+    },
+    {
+     "title": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/onsemi-301126.shtml",
+     "pubDate": "Mon, 30 Nov 2026 15:13:27 GMT",
+     "summary": "Intelligent power and sensing technology firm onsemi of Scottsdale, AZ, USA says that Japan-based Nidec Mobility Corp has selected its EliteSiC JFET technology for converters to be used in hybrid electric vehicles (HEVs). The technology improves power-conversion efficiency while reducing system size",
+     "source": "Semiconductor Today",
+     "zh": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems"
+    },
+    {
+     "title": "Latest issue of Semiconductor Today now available",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/semiconductor-today-291126.shtml",
+     "pubDate": "Mon, 30 Nov 2026 09:23:08 GMT",
+     "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
+     "source": "Semiconductor Today",
+     "zh": "Latest issue of Semiconductor Today now available"
+    },
+    {
+     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
+     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
+     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
+     "source": "Semiconductor Today",
+     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
     }
    ]
   },
@@ -834,6 +834,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
+     "link": "https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html",
+     "pubDate": "Tue, 01 Dec 2026 19:00:00 -0600",
+     "summary": "Argentina’s YPF this week announced a decision to move forward with a liquefied natural gas export project that would cost over $50 billion and produce 12 million tons of LNG annually. The decision comes amid a continuing squeeze in global liquefied gas supply caused by the war in the Persian Gulf. ",
+     "source": "OilPrice",
+     "zh": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand"
+    },
+    {
      "title": "Australia, Get Ready — Charge Your Cars!",
      "link": "https://cleantechnica.com/2026/12/01/australia-get-ready-charge-your-cars/",
      "pubDate": "Wed, 02 Dec 2026 00:27:23 +0000",
@@ -890,18 +898,10 @@ window.INDUSTRY_DATA = {
      "zh": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins"
     },
     {
-     "title": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks",
-     "link": "https://oilprice.com/Energy/Crude-Oil/Why-Venezuelas-New-Oil-Output-Target-Isnt-As-Achievable-As-It-Looks.html",
-     "pubDate": "Tue, 01 Dec 2026 14:00:00 -0600",
-     "summary": "The Venezuelan Economy and Finance Ministry's announcement last week that the country expects to increase its oil production to 2.9 million barrels per day (bpd) over the next 10 years will have come as an aspirational opening bid of U.S. President Donald Trump’s three-bloc vision of the world, as l",
-     "source": "OilPrice",
-     "zh": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks"
-    },
-    {
      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
      "link": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
      "pubDate": "Tue, 01 Dec 2026 13:30:34 -0500",
-     "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
+     "summary": "&nbsp;Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
      "source": "Utility Dive",
      "zh": "SEIA ups 5-year US energy storage forecast amid industry tailwinds"
     },
@@ -914,12 +914,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI Is Upending Mathematics And Physics. What Could Possibly Go Wrong?"
     },
     {
-     "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.",
+     "title": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos.",
      "link": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
      "pubDate": "Tue, 01 Dec 2026 13:00:00 -0500",
      "summary": "PJM&rsquo;s proposal will slow new generation deployment and customer interconnections across the region, writes&nbsp;John Miller, the director of transmission policy at the Corporate Energy Buyers Association.",
      "source": "Utility Dive",
-     "zh": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos."
+     "zh": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos."
     },
     {
      "title": "Duke Indiana requests $431M rate hike for coal plants, grid upgrades",
@@ -1730,6 +1730,94 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "美光率先出样基于 1γ 工艺的 64GB DDR5 CSODIMM / CUDIMM 内存模组",
+     "link": "https://www.ithome.com/1/035/417.htm",
+     "pubDate": "Wed, 02 Dec 2026 00:59:06 GMT",
+     "summary": "IT之家 12 月 2 日消息，Micron（美光）当地时间本月 1 日宣布，已在业界率先向客户提供基于 1γ（IT之家注：1-gamma，第 6 代 10nm 级）DRAM 技术的 64GB CSODIMM / CUDIMM 内存模组样品。 美光的 1γ DRAM 在发布伊始即支持 DDR5-8000，后续还将计划推出 8800MT/s 和 9200MT/s 的产品，这意味着基于 1γ 的 64GB DDR5 内存模组 可相较上代 1β 产品提供至多额外 28% 的理论带宽 。 此外，根据美光内部测试，64GB 32Gb 1γ DDR5-8000 CSODIMM 相较此前的 64GB 32G",
+     "source": "IT之家",
+     "zh": "美光率先出样基于 1γ 工艺的 64GB DDR5 CSODIMM / CUDIMM 内存模组"
+    },
+    {
+     "title": "兰博基尼 CEO 温克尔曼确认第四条产品线：高底盘双门四座插混 GT 跑车",
+     "link": "https://www.ithome.com/1/035/416.htm",
+     "pubDate": "Wed, 02 Dec 2026 00:58:26 GMT",
+     "summary": "IT之家 12 月 2 日消息，洛杉矶发布会推出 920 马力的 Temerario Spyder 仅几天后，兰博基尼 CEO 史蒂芬 · 温克尔曼便公布了第四条产品线的规划：一款 底盘较高、采用双门 2+2 座布局 的插混 GT 跑车。 当地时间 11 月 30 日，在接受外媒《Car and Driver》采访时，温克尔曼确认了新 GT 车型的计划：将与 Temerario、Revuelto 两款超跑和 Urus 超级 SUV 并列，构成兰博基尼的 第四大产品支柱 。 新车将拥有 比传统轿跑车更高的离地高度 ，并提供四座布局。据IT之家了解，2023 年发布的纯电 Lanzador 概念车",
+     "source": "IT之家",
+     "zh": "兰博基尼 CEO 温克尔曼确认第四条产品线：高底盘双门四座插混 GT 跑车"
+    },
+    {
+     "title": "德语区短剧素材本地化后付费转化反而跌了，问题出在哪？",
+     "link": "https://www.baijing.cn/question/639101",
+     "pubDate": "Wed, 02 Dec 2026 00:58:05 +0000",
+     "summary": "我们做欧洲短剧出海，德国、法国、英国、西班牙四个市场同步起量，团队12人，订阅制月卡4.99欧。同一部剧的德语配音版和法语字幕版投放，Meta上德语区CTR 1.8%、法语区1.2%，但德语区首集完播后订阅转化只有0.6%，法语区反而1.4%。试过换本地演员重拍前30秒钩子、把德语文案从直译改成当地编剧改写，转化还是没起来，卡在不知道是配音腔调、剧情节奏还是付费墙出现时机的问题。这种素材接受度差异该怎么拆解定位？",
+     "source": "白鲸出海",
+     "zh": "德语区短剧素材本地化后付费转化反而跌了，问题出在哪？"
+    },
+    {
+     "title": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)",
+     "link": "https://www.techmeme.com/261201/p58#a261201p58",
+     "pubDate": "Tue, 01 Dec 2026 19:55:01 -0500",
+     "summary": "Christopher Nardi / National Post : Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach &nbsp; &mdash;&nbsp; OTTAWA &mdash; Hackers managed to steal at least 125,000 files from an export permit sy",
+     "source": "Techmeme",
+     "zh": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)"
+    },
+    {
+     "title": "Edge AI Daily 早报（12月2日）",
+     "link": "https://www.tmtpost.com/8224868.html",
+     "pubDate": "Wed, 02 Dec 2026 08:55:01 +0800",
+     "summary": "前沿模型公司进入资本审慎期：OpenAI新一轮融资目标与估值双双下调，Anthropic将下一代模型预训练推迟至少六周并倡议为前沿AI设速度限制，显示市场从追逐模型能力转向审查现金消耗与安全治理权。英伟达以基建与合规双线扩张：联合Cerebras重构异构推理，在以色列部署超20万块GPU，新设首席合规官并将出口管制嵌入GPU身份与位置验证，穆迪预计六大巨头2027年资本支出合计超1万亿美元。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月2日）"
+    },
+    {
+     "title": "再无奥马哈先知：沃伦·巴菲特谢幕，与一个价值投资时代的终结",
+     "link": "https://www.huxiu.com/article/4910083.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 08:51:21 +0800",
+     "summary": "本文来自微信公众号： 高恒说 ，作者：高恒说 直到生命的最后一周，巴菲特还在和伯克希尔·哈撒韦首席执行官格雷格·阿贝尔一边吃冰淇淋，一边谈论生意。 当地时间2026年12月1日，伯克希尔·哈撒韦发布公告，沃伦·巴菲特安详离世，享年96岁。 从大萧条到人工智能时代，从美国中西部的杂货铺到万亿美元商业帝国，巴菲特的一生，几乎贯穿了现代资本主义最波澜壮阔的一个世纪。 在这个不断发明新的财富故事、重新定义成功的时代，他始终留在奥马哈，阅读财务报表，研究企业，等待机会。 人们称他为“奥马哈先知”。然而，这位被世人赋予先知之名的人，终其一生所信奉的，却是一些最朴素的商业常识。 PART.01 大萧条的孩子",
+     "source": "虎嗅",
+     "zh": "再无奥马哈先知：沃伦·巴菲特谢幕，与一个价值投资时代的终结"
+    },
+    {
+     "title": "英特尔正式确认第四代酷睿 Ultra 处理器 \"Nova Lake\" 即将推出",
+     "link": "https://www.ithome.com/1/035/415.htm",
+     "pubDate": "Wed, 02 Dec 2026 00:51:16 GMT",
+     "summary": "IT之家 12 月 2 日消息，Intel（英特尔）于北京时间今日凌晨正式确认， 代号 \"Nova Lake\" 的第四代酷睿 Ultra 处理器“即将推出”(arriving soon) 。 英特尔预计于明年 1 月初的 CES 2027 上发布该系列处理器 。主板制造商微星 (MSI) 已于北京时间昨日 启动了新品预热 。 另据消息人士 @jaykihn0 爆料，所有单计算模块（芯粒）设计的未锁频版 \"Nova Lake S\" 桌面处理器均具备 250W 的 PL1、PL2 功耗限制，持平上代酷睿 Ultra 9 处理器 285K。 参考 https://x.com/IntelTech/st",
+     "source": "IT之家",
+     "zh": "英特尔正式确认第四代酷睿 Ultra 处理器 \"Nova Lake\" 即将推出"
+    },
+    {
+     "title": "三星 Galaxy S27 系列手机影像规格曝光：自拍更清晰、录像更专业",
+     "link": "https://www.ithome.com/1/035/414.htm",
+     "pubDate": "Wed, 02 Dec 2026 00:44:54 GMT",
+     "summary": "IT之家 12 月 2 日消息，科技媒体 SamMobile 昨日（12 月 1 日）发布博文，通过挖掘 One UI 9.5 代码， 发现了三星 Galaxy S27、Galaxy S27+、Galaxy S27 Pro 以及 Galaxy S27 Ultra 四款机型的更多影像规格信息。 IT之家援引博文介绍，附上上述 4 款机型的影像预估规格如下： 影像规格 Galaxy S27 Galaxy S27+ Galaxy S27 Pro Galaxy S27 Ultra 主摄 5,000 万像素，传感器来自索尼或三星 5,000 万像素，传感器来自索尼或三星 2 亿像素三星 ISOCELL ",
+     "source": "IT之家",
+     "zh": "三星 Galaxy S27 系列手机影像规格曝光：自拍更清晰、录像更专业"
+    },
+    {
+     "title": "Prompt和Skill之后，我们可能都得学一点“AI管理学”",
+     "link": "https://www.huxiu.com/article/4910072.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 08:44:20 +0800",
+     "summary": "本文来自微信公众号： 数字生命卡兹克 ，作者：数字生命卡兹克，题图来自：AI生成 前几天，我写了一篇文章，分享了一下我是怎么让Claude、GPT和Gemini协同工作的。 那篇文章最后，我随口提了一句，我觉得未来我们每个人，可能都得学一点全新的AI管理学。 没想到，很多人对这个AI管理学特别感兴趣。 这几天我也一直在思考这个事，我们现在已经可以指挥1个Agent帮自己干活了，强一点的，3个、5个也没啥问题，甚至可以同时指挥十几个Agent帮自己干活。 那如果有一天，神兵天降，现在，你有3000个Agent了，你可以同时指挥3000个Agent去干活了。 坦率的讲，我发现，以我现在的能力，我根",
+     "source": "虎嗅",
+     "zh": "Prompt和Skill之后，我们可能都得学一点“AI管理学”"
+    },
+    {
+     "title": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家",
+     "link": "https://www.ithome.com/1/035/412.htm",
+     "pubDate": "Wed, 02 Dec 2026 00:42:33 GMT",
+     "summary": "IT之家 12 月 2 日消息，据央视新闻今天（2 日）上午报道，从正在北京举行的“人工智能 +”产业生态大会上了解到，“人工智能 + 制造”专项行动实施以来，我国人工智能产业规模迈上新台阶，智能产品形成新增量。 目前， 我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家 。IT之家从报道中获悉，工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，前瞻布局类脑智能、世界模型等前沿技术，聚焦原材料、装备制造等重点行业，推广一批高价值场景和典型应用，发挥国家人工智能基金引导作用，带动社会资本加大投入。 工业和信息化部科技司司长魏巍表示，深入实施“人工智能 + 制造”",
+     "source": "IT之家",
+     "zh": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家"
+    },
+    {
+     "title": "豆瓣8.6，十年来最炸裂的诈骗电影谁看谁迷糊",
+     "link": "https://www.huxiu.com/article/4910082.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 08:42:01 +0800",
+     "summary": "本文来自微信公众号： 新周刊 ，作者：朴珍珠，编辑：陆一鸣 临近年末，长达三小时的美国纪录片《一切如你所见》成为全球范围内“年度最佳影片”的有力竞争者，让观众们给出豆瓣8.6、烂番茄新鲜度97%评价的，并非简单的“好看”，而是一种伴随着困惑的“好奇”。 在如今这个公共讨论日益情绪化、AI与真人秀不断模糊真实边界的时代，一个早已被揭穿的女骗子的故事，依然有着近乎无限的解读空间。 你很难不被镜头里这个叫伊丽莎白·霍姆斯（Elizabeth Holmes）的美国女人吸引，尤其是那双大得惊人的蓝眼睛。 她面色泛红，很少眨眼，直到眼里噙满泪水，鼻涕流出来。她说，自己从来没有撒过谎。她依然相信自己重复过一",
+     "source": "虎嗅",
+     "zh": "豆瓣8.6，十年来最炸裂的诈骗电影谁看谁迷糊"
+    },
+    {
      "title": "独家｜内存被AI公司大扫货，车企押上五年订单，产能排到2028",
      "link": "https://www.huxiu.com/article/4910080.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 08:32:53 +0800",
@@ -1746,36 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国家长把谷歌告上法庭，要求禁止 Gemini 强制进入课堂"
     },
     {
-     "title": "扎克伯格宣布 Meta AI 硬件 Muse Charm 本周发售，消息称售价 299 美元",
-     "link": "https://www.ithome.com/1/035/410.htm",
-     "pubDate": "Wed, 02 Dec 2026 00:28:20 GMT",
-     "summary": "IT之家 12 月 2 日消息，Meta 全新的拓麻歌子风格 AI 硬件 Muse Charm 本周正式开售，Meta 首席执行官马克 · 扎克伯格周二在 Threads 发文宣布，这款设备已经开放订购。 Charm 外形、大小近似秒表，需要搭配 Meta 今年早些时候推出的面向普通用户的 AI 系统 Muse 使用。据彭博社消息，该产品售价 299 美元 （IT之家注：现汇率约合 1,997 元人民币） ，最早当地时间周四起在 Meta 线下门店上架；用户也可以直接对 Muse 助手下达指令，通过 Muse App 下单购买。 Muse 是个人 AI 助手，自带可爱卡通形象，支持用户自定义。",
-     "source": "IT之家",
-     "zh": "扎克伯格宣布 Meta AI 硬件 Muse Charm 本周发售，消息称售价 299 美元"
-    },
-    {
      "title": "大厂“模型自由”终结：一场用组织换数据的静默交易",
      "link": "https://www.huxiu.com/article/4910077.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 08:21:02 +0800",
      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 市场流传的一份腾讯内部通知，把互联网大厂的AI使用规则推到台前：自12月1日起，非技术岗位员工外部大模型额度被压缩至总额度10%，剩余90%强制调用混元HY4；到2027年1月1日，全体员工默认使用混元，调用外部模型需要额外申请。 需要立刻厘清事实边界：截至目前，上述比例与时间节点均属于市场爆料口径。腾讯方面仅向媒体回应，这是“内部AI生产资源配置的进一步优化”，并未确认10%额度限制，也没有承认2027年全员默认混元的安排。阿里、字节的动作则有更明确的落地痕迹：阿里因安全风险提示，要求全员卸载禁用Anthropic全系产品，切换自研Qod",
      "source": "虎嗅",
      "zh": "大厂“模型自由”终结：一场用组织换数据的静默交易"
-    },
-    {
-     "title": "微软联合创始人比尔 · 盖茨发文悼念巴菲特：我生命中最重要的人之一",
-     "link": "https://www.ithome.com/1/035/409.htm",
-     "pubDate": "Wed, 02 Dec 2026 00:20:33 GMT",
-     "summary": "IT之家 12 月 2 日消息，北京时间今天（2 日）上午，微软联合创始人比尔 · 盖茨在 X 平台发文悼念巴菲特： 他是我生命中最重要的人之一 。 沃伦的离世让我心碎。他是我生命中最重要的人之一，一位我无比珍视的朋友、导师，也是一位如父亲般的长辈。 沃伦对成功的定义很简单：你所爱的人，也爱你吗？按照这个标准，沃伦无疑是极其成功的。我会无比想念他。 据IT之家此前报道，当地时间 12 月 1 日，伯克希尔 · 哈撒韦公司名誉董事长 沃伦 · 巴菲特去世 ，享年 96 岁。 延伸阅读 盖茨与巴菲特于 1991 年相识，据称由盖茨的母亲等人促成，当时巴菲特约 60 岁、盖茨约 35 岁，两人相差 ",
-     "source": "IT之家",
-     "zh": "微软联合创始人比尔 · 盖茨发文悼念巴菲特：我生命中最重要的人之一"
-    },
-    {
-     "title": "SpaceX 得州 Starmind 数据中心靠燃料电池供电，排污认定卡监管红线",
-     "link": "https://www.ithome.com/1/035/408.htm",
-     "pubDate": "Wed, 02 Dec 2026 00:20:30 GMT",
-     "summary": "IT之家 12 月 2 日消息，SpaceX 得州 Starmind 地面数据中心计划采用总装机 4.3 吉瓦的 Bloom 燃料电池供电，其提交的空气污染许可申请，核心取决于对联邦空气污染法规条文的精细解读。 据IT之家了解，这座规划位于得州博卡奇卡的地面数据中心，将部署 SpaceX 为轨道数据中心自研的专用芯片。这座地面版 Starmind 的作用是训练 AI 模型，这些模型后续会跑在卫星上的同型号芯片里。 Bloom 这家拥有 25 年历史的燃料电池企业近期拿下了多个大型项目，部分原因是其已经实现该技术的规模化量产。 Bloom 高级副总裁比尔 · 塞耶在今年 TechCrunch D",
-     "source": "IT之家",
-     "zh": "SpaceX 得州 Starmind 数据中心靠燃料电池供电，排污认定卡监管红线"
     },
     {
      "title": "谁拿走了意大利的\"Made in Italy\"？答案是温州人",
@@ -1786,44 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "谁拿走了意大利的\"Made in Italy\"？答案是温州人"
     },
     {
-     "title": "全球都在争抢GPU，但财富会流向哪里？",
-     "link": "https://www.huxiu.com/article/4910074.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 08:17:22 +0800",
-     "summary": "本文来自微信公众号： 反熵 ，作者：司马大大 全球都在争抢AI算力，但据研究机构Epoch AI估算，今年上半年，全球新增AI芯片所对应的算力约78%流向了美国。 11月30日，英伟达宣布联合四家合作伙伴，到2030年在以色列分阶段部署超过20万颗GPU。而在沙特，当地企业新规划的一项先进算力项目，超过一半的容量将服务于一家美国客户。 未来，算力将在沙特运行，AI技术成果却可能留在美国。 在经济全球化进程中，资本追逐利润，产业寻找成本洼地，生产要素的跨境流动不断重塑世界经济版图。 当算力成为一种新的生产要素，它还能自由地流向需求最旺盛、投资回报最高的地方吗？ 01算力的新地图 在AI产业，算力",
-     "source": "虎嗅",
-     "zh": "全球都在争抢GPU，但财富会流向哪里？"
-    },
-    {
-     "title": "今年结束前最值得做的7件事",
-     "link": "https://www.huxiu.com/article/4910054.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 08:13:44 +0800",
-     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，题图来自：视觉中国 十二月到了。 每年到了这个时候，我观察，身边很多人会不约而同地陷入两种状态。 第一种，是&ldquo;来不及了&rdquo;。 年初写了一串计划，要读二十本书、要瘦十斤、开始做副业&hellip;&hellip;大部分，都还停在开头。于是心里涌上一阵慌张，只剩三十天了，现在做什么都晚了吧？ 另一种状态，是明年再说。 既然今年已经这样了，那干脆明年再说。反正1月1号一到，一切都可以重启，到时候再好好开始。 这两种状态背后，其实藏着同一个念头，也就是把十二月，当成了&ldquo;垃圾时间&rdquo;",
-     "source": "虎嗅",
-     "zh": "今年结束前最值得做的7件事"
-    },
-    {
-     "title": "MNC交出重磅药品中国销售权",
-     "link": "https://www.huxiu.com/article/4910073.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 08:13:31 +0800",
-     "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 刚刚进入12月，诺华旗下的泰菲乐与迈吉宁迎来一项重大变化。 自12月1日起，百济神州负责诺华两款药在中国内地（不含港澳台）的独家进口、商业推广和分销。2021年，双方就五款已获批抗肿瘤药物达成“广阔市场（中国境内指定地区）”合作。此次协议进一步扩大了两款产品的合作范围，由“广阔市场”拓展至中国内地市场。 值得一提的是，诺华交出的并非传统意义上的包袱。截至2025年，两款药的全球净销售额达到22.15亿美元，同比增长8%，且四项在华适应症均已纳入医保。百济神州代理国内部分地区销售已有五年，此次则为2021年五药合作的升级，范围从县域扩大至中国内地市场。",
-     "source": "虎嗅",
-     "zh": "MNC交出重磅药品中国销售权"
-    },
-    {
      "title": "Warren Buffett, who long shunned tech stocks before approving a $1B Apple bet in 2016 that Berkshire built into a stake worth $175B+ by late 2023, dies at 96 (Jason Zweig/Wall Street Journal)",
      "link": "https://www.techmeme.com/261201/p57#a261201p57",
      "pubDate": "Tue, 01 Dec 2026 19:10:00 -0500",
      "summary": "Jason Zweig / Wall Street Journal : Warren Buffett, who long shunned tech stocks before approving a $1B Apple bet in 2016 that Berkshire built into a stake worth $175B+ by late 2023, dies at 96 &nbsp; &mdash;&nbsp; Over a career that spanned decades, the legendary investor made himself into a &lsquo",
      "source": "Techmeme",
      "zh": "Warren Buffett, who long shunned tech stocks before approving a $1B Apple bet in 2016 that Berkshire built into a stake worth $175B+ by late 2023, dies at 96 (Jason Zweig/Wall Street Journal)"
-    },
-    {
-     "title": "Steam 2026 年 11 月软硬件调查报告发布：8GB 显存占比大涨、Win11 份额突破 73%",
-     "link": "https://www.ithome.com/1/035/406.htm",
-     "pubDate": "Wed, 02 Dec 2026 00:01:55 GMT",
-     "summary": "IT之家 12 月 2 日消息，Valve 公布了 2026 年 11 月 Steam 硬件和软件调查结果。整体来看，Windows 平台依旧占据绝对主导地位，英伟达在显卡阵营保持领先，Windows 11 份额持续扩大，8 核处理器成为主流核心配置，显存容量分布出现明显迁移，VR 头显市场中 Valve Steam Frame 实现显著增长。 最常用操作系统为 Windows 11 64 bit（73.17%，+0.66%） 最常用系统内存为 16 GB（41.39%，-0.03%） 最常用物理 CPU 为 8 cpus（29.00%，+0.32%） 最常用单款显卡为英伟达 GeForce ",
-     "source": "IT之家",
-     "zh": "Steam 2026 年 11 月软硬件调查报告发布：8GB 显存占比大涨、Win11 份额突破 73%"
     },
     {
      "title": "Republican Sen. John Kennedy says Howard Lutnick is \"no longer willing to appear\" before the Senate Banking Committee next week to discuss US chip exports (Joey Garrison/USA Today)",
@@ -1840,14 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "New York Times : The US House passes BAAJA, a permitting overhaul that would speed up energy projects and make data centers pay more for grid power; Trump said he would sign it &nbsp; &mdash;&nbsp; The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of in",
      "source": "Techmeme",
      "zh": "The US House passes BAAJA, a permitting overhaul that would speed up energy projects and make data centers pay more for grid power; Trump said he would sign it (New York Times)"
-    },
-    {
-     "title": "告别手敲代码！英伟达高管预言：开源 AI 正掀起一场软件界的“工业革命”",
-     "link": "https://www.ithome.com/1/035/393.htm",
-     "pubDate": "Tue, 01 Dec 2026 23:21:21 GMT",
-     "summary": "IT之家 12 月 2 日消息，在华盛顿特区 GTC 大会期间，美国东部时间 12 月 1 日 15 点 40 分召开的《掌握你的智能：从开放模型到智能体》主题演讲中，英伟达开放模型与软件副总裁卡里 · 布里斯基（Kari Briski）围绕开放模型如何推动软件开发方式转变、企业如何定制专属智能，以及如何构建安全、可用的智能体展开演讲。 她认为开放模型正在推动软件开发与构建方式的根本性转变，AI 软件正从执行固定指令， 逐步转向具备推理、思考并围绕目标采取行动的能力，企业也因此需要重新思考“软件背后的智能由谁掌握”。 布里斯基介绍，在 Hugging Face 平台上下载量最高的 2,000 ",
-     "source": "IT之家",
-     "zh": "告别手敲代码！英伟达高管预言：开源 AI 正掀起一场软件界的“工业革命”"
     },
     {
      "title": "MongoDB reports Q3 revenue up 24% YoY to $781.7M, vs. $762M est., slowing from 30% growth in Q2, and raises its FY 2027 guidance; MDB drops 9%+ after hours (Janet H. Cho/Barron&apos;s Online)",
@@ -1869,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Warren Buffett has died",
      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
      "pubDate": "Tue, 01 Dec 2026 23:04:12 +0000",
-     "summary": "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 729 # Comments: 271",
+     "summary": "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 815 # Comments: 311",
      "source": "Hacker News",
      "zh": "Warren Buffett has died"
     },
@@ -1914,22 +1938,6 @@ window.INDUSTRY_DATA = {
      "zh": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories"
     },
     {
-     "title": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)",
-     "link": "https://www.techmeme.com/261201/p52#a261201p52",
-     "pubDate": "Tue, 01 Dec 2026 17:20:00 -0500",
-     "summary": "Paul Sawers / The New Stack : AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs &nbsp; &mdash;&nbsp; Amazon's cloud computing subsidiary has announced a major overhaul of its analytics portf",
-     "source": "Techmeme",
-     "zh": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)"
-    },
-    {
-     "title": "The Moat Is Sinking",
-     "link": "https://sharamp.com/personal/moat/",
-     "pubDate": "Tue, 01 Dec 2026 22:15:36 +0000",
-     "summary": "Article URL: https://sharamp.com/personal/moat/ Comments URL: https://news.ycombinator.com/item?id=50721809 Points: 59 # Comments: 58",
-     "source": "Hacker News",
-     "zh": "The Moat Is Sinking"
-    },
-    {
      "title": "7 Best Android Phones of 2026, Tested and Reviewed",
      "link": "https://www.wired.com/gallery/best-android-phones/",
      "pubDate": "Tue, 01 Dec 2026 22:00:00 +0000",
@@ -1949,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
      "link": "https://caveman.so/news/introducing-caveling-2-mini",
      "pubDate": "Tue, 01 Dec 2026 21:20:01 +0000",
-     "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 63 # Comments: 10",
+     "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 68 # Comments: 10",
      "source": "Hacker News",
      "zh": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)"
     },
@@ -1957,17 +1965,9 @@ window.INDUSTRY_DATA = {
      "title": "Jovial J73 Compiler",
      "link": "https://github.com/Zaneham/jovial-compiler",
      "pubDate": "Tue, 01 Dec 2026 21:15:48 +0000",
-     "summary": "Article URL: https://github.com/Zaneham/jovial-compiler Comments URL: https://news.ycombinator.com/item?id=50721114 Points: 22 # Comments: 8",
+     "summary": "Article URL: https://github.com/Zaneham/jovial-compiler Comments URL: https://news.ycombinator.com/item?id=50721114 Points: 23 # Comments: 9",
      "source": "Hacker News",
      "zh": "Jovial J73 Compiler"
-    },
-    {
-     "title": "The cost of a story, and how it’s gone since we removed the paywall",
-     "link": "https://www.sltrib.com/annual-report-2026/",
-     "pubDate": "Tue, 01 Dec 2026 21:14:21 +0000",
-     "summary": "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 54 # Comments: 24",
-     "source": "Hacker News",
-     "zh": "The cost of a story, and how it’s gone since we removed the paywall"
     }
    ]
   },
@@ -1977,6 +1977,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Honor Power3 will take the battery capacity game to the next level",
+     "link": "https://www.gsmarena.com/honor_power3_will_take_the_battery_capacity_game_to_the_next_level-news-75721.php",
+     "pubDate": "Wed, 02 Dec 2026 02:02:02 +0100",
+     "summary": "Honor's first Power launched in April 2025 with an 8,000 mAh battery, followed by the Power2 this January with a 10,080 mAh battery. Next up, the Honor Power3, naturally - and it's now rumored to be coming with an insane battery capacity of 13,000 mAh to 14,000 mAh. The upcoming device also sports a",
+     "source": "GSMArena",
+     "zh": "Honor Power3 will take the battery capacity game to the next level"
+    },
     {
      "title": "Here's what you should look for before buying a used Anker power station",
      "link": "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/",
@@ -2208,14 +2216,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple is expected to launch three iPhone models come springtime with the iPhone 18, iPhone 18e and iPhone Air. We’ve already seen plenty of leaks regarding the trio and the latest addition is a case mold for the 18e shared by Sonny Dickson on X. The CNC-machined metal case mold shows the phone’s sha",
      "source": "GSMArena",
      "zh": "iPhone 18e dummy unit shows updated front design"
-    },
-    {
-     "title": "From big-wave surfing at Jaws to Everest: 7 photographers on the effort behind one shot",
-     "link": "https://www.dpreview.com/articles/readers-hardest-won-photos-from-a-giza-eclipse-to-a-47-foot-print/",
-     "pubDate": "Tue, 01 Dec 2026 16:35:19 +0000",
-     "summary": "Great photos often hide the work behind them. Seven photographers share the patience, planning and improvisation it took, including one perfectly timed dinner reservation.",
-     "source": "DPReview",
-     "zh": "From big-wave surfing at Jaws to Everest: 7 photographers on the effort behind one shot"
     }
    ]
   },
@@ -2226,12 +2226,100 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+     "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 01:07:00 GMT",
+     "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96"
+    },
+    {
+     "title": "Exxon plans to boost oil production by ~10% to 5M bbl/day next year",
+     "link": "https://seekingalpha.com/news/4678439-exxon-plans-to-boost-oil-production-by-10-to-5m-bblday-next-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 20:06:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Exxon plans to boost oil production by ~10% to 5M bbl/day next year"
+    },
+    {
+     "title": "Asana forecasts FY 2027 revenue of $862M-$864M while targeting Q4 revenue of $221M-$223M",
+     "link": "https://seekingalpha.com/news/4678440-asana-forecasts-fy-2027-revenue-of-862m-864m-while-targeting-q4-revenue-of-221m-223m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 20:02:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Asana forecasts FY 2027 revenue of $862M-$864M while targeting Q4 revenue of $221M-$223M"
+    },
+    {
+     "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+     "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+     "pubDate": "Wed, 02 Dec 2026 01:01:56 GMT",
+     "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+     "source": "CNBC",
+     "zh": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out"
+    },
+    {
+     "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+     "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 01:00:00 GMT",
+     "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
+     "source": "MarketWatch",
+     "zh": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market"
+    },
+    {
+     "title": "影响一切！高盛周末电话会：“Token支出”增长在过去6周“趋于停滞”，这让市场对资本支出感到担忧",
+     "link": "https://wallstreetcn.com/articles/3787139",
+     "pubDate": "Wed, 02 Dec 2026 08:54:40 +0800",
+     "summary": "AI算力需求持续复利增长的核心假设正面临严峻考验，高盛高管指出底层Token支出增速已出现停滞，这不仅动摇了科技巨头的资本支出预期，更成为左右美联储货币政策与大类资产定价的关键变量。 高盛FICC业务联席主管Anshul Sehgal在周末宏观电话会上表示， 过去六周，此前保持约10%月度增速的Token支出已“趋于停滞” 。这一变化直接引发市场对AI资本支出前景的担忧，进而拖累2027年经济增长预期。 Anshul Sehgal强调， AI资本支出浪潮已成为当前最大的不确定性，将在中期内主导美联储政策路径与美股估值体系。 据高盛周一晨报披露， 卖方分析师已将2027年AI资本支出预测下调约1",
+     "source": "华尔街见闻",
+     "zh": "影响一切！高盛周末电话会：“Token支出”增长在过去6周“趋于停滞”，这让市场对资本支出感到担忧"
+    },
+    {
+     "title": "A股热点前瞻丨虚拟电厂入市指引印发；SemiAnalysis警示网络安全“新冠时刻”",
+     "link": "http://finance.eastmoney.com/news/11874,202612023944915244.html",
+     "pubDate": "Wed, 02 Dec 2026 08:53:21 +0800",
+     "summary": "① 虚拟电厂 入市指引印发，调节资源变现渠道打通； ②对49国单方面免签延长，入境游复苏动能有望增强； ③PICO Space Pro即将发布，XR产业链迎催化； ④上海保障房与住房品质新政落地，地产链预期修复； ⑤ 英伟达 联手 SpaceX 布局太空算力，产业迈向工程化阶段； ⑥SemiAnalysis警示AI漏洞激增，企业修复能力承压。 盘面回顾 12月1日， 沪指跌0.58%报3653.22点 ，深成指跌1.37%，创业板指跌2.88%，沪深京三市成交约1.92万亿元。 稀土永磁 、 房地产 、 煤炭 等板块领涨， 影视院线 、 通信服务 、 半导体 等板块调整。 两部门印发 虚拟电厂",
+     "source": "东方财富资讯",
+     "zh": "A股热点前瞻丨虚拟电厂入市指引印发；SemiAnalysis警示网络安全“新冠时刻”"
+    },
+    {
+     "title": "美股AI存储板块集体上涨，美光科技涨5.96%丨美股复盘",
+     "link": "http://www.eeo.com.cn/2026/1202/1109771.shtml",
+     "pubDate": "Wed, 02 Dec 2026 08:52:12 +0800",
+     "summary": "美东时间12月1日，美股AI存储板块集体上涨。存储芯片股集体上扬，费城半导体指数涨超4%。 截至收盘，美光科技收于731.58美元，涨5.96%；SK海力士收报133.98美元，涨5.12%。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/7...",
+     "source": "经济观察网",
+     "zh": "美股AI存储板块集体上涨，美光科技涨5.96%丨美股复盘"
+    },
+    {
+     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+     "pubDate": "Wed, 02 Dec 2026 00:51:35 GMT",
+     "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+     "source": "CNBC",
+     "zh": "Warren Buffett, the billionaire sage of investing, dies at age 96"
+    },
+    {
      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
      "pubDate": "Wed, 02 Dec 2026 00:45:00 GMT",
      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
      "source": "MarketWatch",
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
+    },
+    {
+     "title": "巴菲特十大投资箴言：只有退潮时 你才知道谁在裸泳",
+     "link": "http://finance.eastmoney.com/news/1354,202612023944897495.html",
+     "pubDate": "Wed, 02 Dec 2026 08:41:30 +0800",
+     "summary": "当地时间12月1日，伯克希尔?哈撒韦公司（Berkshire Hathaway Inc.）宣布，公司名誉董事长 沃伦?E?巴菲特 （Warren E. Buffett）当日安详离世， 享年96岁 。 伯克希尔表示：“我们谨代表伯克希尔董事会及管理团队，向巴菲特全家、沃伦在世界各地的众多朋友与同事，以及他激励和影响过的数百万人，致以最深切的哀悼。” 一代投资传奇谢幕，以下是澎湃新闻整理的 巴菲特十大经典语录 ： 1. 别人贪婪时恐惧，别人恐惧时贪婪。 2. 只有退潮时，你才知道谁在裸泳。 3. 第一条规则：永远不要亏钱。第二条规则：永远不要忘记第一条。 4. 如果你不愿意拥有一只股票十年，那就不",
+     "source": "东方财富资讯",
+     "zh": "巴菲特十大投资箴言：只有退潮时 你才知道谁在裸泳"
+    },
+    {
+     "title": "亚马逊加码AI全栈布局：推出开放权重模型、预告更强芯片 深化与OpenAI合作",
+     "link": "http://stock.eastmoney.com/news/11228,202612023944896767.html",
+     "pubDate": "Wed, 02 Dec 2026 08:40:32 +0800",
+     "summary": "随着AI（ 人工智能 ）竞争从模型能力持续延伸至智能体效率和企业落地， 亚马逊 进行全栈上新。 当地时间12月1日，在美国拉斯维加斯举行的AWS re:Invent 2026大会上， 亚马逊 云科技（AWS）集中发布开放权重模型 Amazon Ergo 、新型推理芯片组合 Trainium3SR ，并更新下一代 Trainium4 的性能指标。 与此同时，AWS宣布与OpenAI扩大合作，将合作范围从模型接入扩展至 网络安全 和企业 AI应用 部署。OpenAI CEO萨姆·奥尔特曼（Sam Altman）也作为惊喜嘉宾，在大会舞台上亮相。 从模型、芯片到企业服务，AWS试图进一步打通AI基础",
+     "source": "东方财富资讯",
+     "zh": "亚马逊加码AI全栈布局：推出开放权重模型、预告更强芯片 深化与OpenAI合作"
     },
     {
      "title": "Crude climbs nearly 5% as Iran threatens oil infrastructure across Persian Gulf",
@@ -2250,60 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "Huang says he did not give sensitive information to suspected Chinese spy"
     },
     {
-     "title": "美股三大指数全线上涨，科技股大涨",
-     "link": "http://finance.eastmoney.com/news/11228,202612023944894390.html",
-     "pubDate": "Wed, 02 Dec 2026 08:38:41 +0800",
-     "summary": "当地时间12月1日收盘，美股三大指数全线上涨， 纳指涨1.31%，标普500指数涨0.81%，道指涨0.22% 。其中，道指日线六连涨，标普500指数和纳指均三连涨。 大型科技股多数上涨，Wind美国科技七巨头指数上涨0.68%， 英伟达 上涨2.7%， 特斯拉 上涨2.59%，META上涨2.29% ， 谷歌-C 上涨1.65%， 亚马逊 上涨1.45%， 苹果 下跌0.79%， 微软 下跌2.41%。 美股芯片股走强， 费城 半导体 指数上涨4.71% 。 热门中概股涨跌不一， 纳斯达克 中国金龙指数下跌0.03%。 据CME“美联储观察”： 美联储12月加息25个基点的概率为88.9% ",
-     "source": "东方财富股票",
-     "zh": "美股三大指数全线上涨，科技股大涨"
-    },
-    {
-     "title": "永清环保联合中标1.09亿元青海省投桥头铝电脱硫EPC项目",
-     "link": "http://finance.eastmoney.com/news/11219,202612023944894591.html",
-     "pubDate": "Wed, 02 Dec 2026 08:38:00 +0800",
-     "summary": "据 永清环保 消息，近日，由 永清环保 牵头，与山东正泰工业设备安装有限公司组成的联合体，成功中标青海省投桥头 铝 电600kA绿电 铝 50万吨产能置换转型升级技改项目脱硫系统EPC总承包工程，中标金额1.09亿元。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "永清环保联合中标1.09亿元青海省投桥头铝电脱硫EPC项目"
-    },
-    {
      "title": "今日看点｜国台办将举行新闻发布会，发言人就近期两岸热点问题回答记者提问",
      "link": "http://www.eeo.com.cn/2026/1202/1109765.shtml",
      "pubDate": "Wed, 02 Dec 2026 08:37:54 +0800",
      "summary": "12月2日上午10时，国台办将举行例行新闻发布会，发言人就近期两岸热点问题回答记者提问。",
      "source": "经济观察网",
      "zh": "今日看点｜国台办将举行新闻发布会，发言人就近期两岸热点问题回答记者提问"
-    },
-    {
-     "title": "【调研快报】苏试试验接待金融街证券等117家机构调研",
-     "link": "http://stock.eastmoney.com/news/11064,202612023944892697.html",
-     "pubDate": "Wed, 02 Dec 2026 08:37:41 +0800",
-     "summary": "苏试试验 12月2日公告称， 12月1日 接待 金融街 证券 等117家机构 调研。 接待人员包括总经理 黄晓光,副总经理、董事会秘书 骆星烁,苏试宜特常务副总经理 黄志国,投资者关系总监 向雪莹,证券事务代表 汪雨欣。 公司就以下问题进行了回复： 一、苏试宜特基本情况介绍 苏试宜特总经理就公司实验室能力建设、基本经营情况及未来发展布局作基本介绍。 二、互动交流 1、苏试宜特的技术竞争力情况? 答:公司业务以 FA、MA、RA 三大专业能力为核心,覆盖芯片研发验证与量产环节,其中 FA、RA 的技术深度具备相对优势,同时... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任",
-     "source": "东方财富股票",
-     "zh": "【调研快报】苏试试验接待金融街证券等117家机构调研"
-    },
-    {
-     "title": "美国家长把谷歌告上法庭 要求禁止 Gemini 强制进入课堂",
-     "link": "http://finance.eastmoney.com/news/1611,202612023944892898.html",
-     "pubDate": "Wed, 02 Dec 2026 08:37:39 +0800",
-     "summary": "12 月 2 日消息，据路透社报道，当地时间 1 日，一群家长将谷歌告上法庭，指控谷歌通过针对学校课堂产品的政策， 迫使学生使用 AI 聊天 机器人 Gemini ，以便在 AI 竞争中为自己争取优势。 诉状指出，Gemini 让学生更容易作弊 ，损害了批判性思维能力。另一方面，谷歌也清楚自己的 AI 产品正在造成这些负面影响。 这起诉讼是在得克萨斯州联邦法院提起的。此前，谷歌因将 Gemini 整合进学生使用的搜索工具而受到外界反对。 家长没有要求金钱赔偿，而是希望法院责令谷歌 从学校产品套件中移除 Gemini ，或者 允许家长自行决定 是否让孩子在学校使用 Gemini。 根据诉状，谷歌",
-     "source": "东方财富股票",
-     "zh": "美国家长把谷歌告上法庭 要求禁止 Gemini 强制进入课堂"
-    },
-    {
-     "title": "药明生物拟收购杭州萧山一原液及制剂一体化生物药生产基地",
-     "link": "http://finance.eastmoney.com/news/11223,202612023944893234.html",
-     "pubDate": "Wed, 02 Dec 2026 08:37:11 +0800",
-     "summary": "12月2日， 药明生物 宣布，公司拟收购杭州萧山一原液及制剂一体化生物药生产基地。交易预计于本月完成交割，基地首个临床原液设施及两条无菌制剂生产线计划于2027年投产。 该基地规划建设三个生物药原液生产设施，总产能约9万升，并配备三条无菌制剂生产线，覆盖卡式瓶、预充针和液体及冻干西林瓶等多种剂型。新基地投产后， 药明生物 原液规划总产能将提升 约20%超60万升 ，制剂生产厂增至21个。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "药明生物拟收购杭州萧山一原液及制剂一体化生物药生产基地"
-    },
-    {
-     "title": "“中餐” 申遗成功 值得传承的远不止一口味道",
-     "link": "http://finance.eastmoney.com/news/1373,202612013944506173.html",
-     "pubDate": "Wed, 02 Dec 2026 08:36:00 +0800",
-     "summary": "12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表作名录。作为京菜发源地和老字号集聚地，北京汇聚中轴线上的老字号 餐饮 、地方风味与国际美食，成为中餐文化的重要承载地。申遗成功是对中餐完整文化生态与传承体系的国际认可，也为传承人扶持、人才培育、日常科普落地以及推动中外文明交流互鉴提出了新的传承课题。 申遗成功，“中餐”更是文化传承载体 12月1日，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”在福建厦门召开的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。",
-     "source": "东方财富股票",
-     "zh": "“中餐” 申遗成功 值得传承的远不止一口味道"
     },
     {
      "title": "英伟达CFO：增长路线未受管理层风波影响，下财年营收指引不变，企业AI支出未见顶",
@@ -2338,6 +2378,30 @@ window.INDUSTRY_DATA = {
      "zh": "剑指“流量至上”！微短剧迎来强监管，内容、算法、商业模式全面收紧"
     },
     {
+     "title": "学习时报刊文：资本市场事关经济发展大局",
+     "link": "http://finance.eastmoney.com/news/1344,202612023944885437.html",
+     "pubDate": "Wed, 02 Dec 2026 08:23:43 +0800",
+     "summary": "11月27日召开的国务院常务会议，研究持续深化资本市场投融资 综合 改革工作，明确提出“资本市场事关经济发展大局”。这一判断是将资本市场放在经济发展大局中来谋划。从“十四五”规划纲要强调“增强多层次资本市场融资功能”，到“十五五”规划纲要提出“健全投资和融资相协调的资本市场功能”，再到此次会议提出“资本市场事关经济发展大局”，资本市场的战略定位进一步提升。准确理解这一新的判断，对于凝聚共识、稳定预期、推动资本市场平稳健康发展，具有十分重要的意义。 资本市场之所以“事关大局”，是因为它具有“牵一发而动全身”的枢纽功能。 资本市场一头连着企业融资、产业升级，一头连着居民资产、财产性收入，是金融体系",
+     "source": "东方财富资讯",
+     "zh": "学习时报刊文：资本市场事关经济发展大局"
+    },
+    {
+     "title": "追记“股神”巴菲特：从11岁买入第一只股票 到执掌万亿美元商业王国 两笔经典投资与中国结缘",
+     "link": "http://stock.eastmoney.com/news/11228,202612023944884872.html",
+     "pubDate": "Wed, 02 Dec 2026 08:21:49 +0800",
+     "summary": "当地时间12月1日，伯克希尔·哈撒韦公司宣布，美国著名投资人沃伦·巴菲特逝世，终年96岁。 从11岁买入人生第一只股票，到执掌市值逾万亿美元的商业集团，巴菲特的投资生涯 横跨80余年 。 从114.75美元到万亿美元商业帝国 1930年，巴菲特出生于美国内布拉斯加州奥马哈市。少年时代，他便通过卖报纸等方式赚钱。11岁时，他拿出积攒的全部 114.75美元 ，买入了3股股票。 后来，巴菲特进入哥伦比亚大学学习，师从价值投资理论的重要奠基人本杰明·格雷厄姆。 他终生信奉价值投资理念，是长期投资的代表人物。 1965年，巴菲特取得经营陷入困境的纺织企业伯克希尔·哈撒韦的控制权。此后，他与长期商业伙伴",
+     "source": "东方财富资讯",
+     "zh": "追记“股神”巴菲特：从11岁买入第一只股票 到执掌万亿美元商业王国 两笔经典投资与中国结缘"
+    },
+    {
+     "title": "券商最新调研奔向哪些产业？工业机械、电子持续受关注",
+     "link": "http://stock.eastmoney.com/news/11134,202612023944888354.html",
+     "pubDate": "Wed, 02 Dec 2026 08:21:00 +0800",
+     "summary": "11月以来，券商研究所对上市公司的调研仍保持较高活跃度。从机构调研方向来看，工业机械、 电子 元件 、电气部件与设备、 通信设备 以及医药等产业链成为券商研究机构关注的重点。 值得关注的是，在行业整体关注方向趋同的同时，不同券商研究所的调研布局也呈现出一定差异。头部券商调研覆盖面相对广泛，中小券商则在部分细分产业、成长型企业及北交所公司中寻找研究切入点。券商研究业务的竞争，正在从单纯的调研覆盖向产业链深度跟踪和细分领域研究能力延伸。 工业机械、 电子 产业链成为调研重点 Wind数据显示，11月以来共有2152家上市公司获得机构调研，其中证券公司参与调研的次数合计为5270次。 从券商参与调研",
+     "source": "东方财富资讯",
+     "zh": "券商最新调研奔向哪些产业？工业机械、电子持续受关注"
+    },
+    {
      "title": "Warren Buffett, investor and philanthropist, 1930-2026",
      "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
      "pubDate": "Wed, 02 Dec 2026 00:13:22 GMT",
@@ -2360,14 +2424,6 @@ window.INDUSTRY_DATA = {
      "summary": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway",
      "source": "Financial Times",
      "zh": "Warren Buffett, America’s legendary investor, dies at 96"
-    },
-    {
-     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-     "pubDate": "Wed, 02 Dec 2026 00:04:27 GMT",
-     "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-     "source": "CNBC",
-     "zh": "Warren Buffett, the billionaire sage of investing, dies at age 96"
     },
     {
      "title": "Mastercard and Krungthai team on agentic commerce bank account payments",
@@ -2394,14 +2450,6 @@ window.INDUSTRY_DATA = {
      "zh": "科技股大抛售后，“全球最大资管”转向看涨美股"
     },
     {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 23:45:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
      "title": "Lockheed Martin eyes decade-long F-35 deal as missile ramp offers growth",
      "link": "https://seekingalpha.com/news/4678436-lockheed-martin-eyes-decade-long-fminus-35-deal-as-missile-ramp-offers-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 18:43:07 -0500",
@@ -2410,60 +2458,12 @@ window.INDUSTRY_DATA = {
      "zh": "Lockheed Martin eyes decade-long F-35 deal as missile ramp offers growth"
     },
     {
-     "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-     "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-     "pubDate": "Tue, 01 Dec 2026 23:37:00 GMT",
-     "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96"
-    },
-    {
      "title": "网安龙头未达高期望：Okta上季盈利超预期增27%但本季指引逊色，盘后跳水｜财报见闻",
      "link": "https://wallstreetcn.com/articles/3787135",
      "pubDate": "Wed, 02 Dec 2026 07:35:14 +0800",
      "summary": "网络安全龙头Okta的第三财季营收和盈利均超出市场预期，盈利能力继续改善，但投资者并不买账。公司股价周二常规交易时段已收跌约4.6%，财报公布后盘后跌幅进一步扩大，一度达到11%，显示市场对其未来增长和盈利表现有着更高期待。 美东时间12月1日周二盘后，Okta公布，截至2026年10月31日的公司2027财年第三财季，营收同比增长12%，较华尔街预期高2.2%，调整后每股收益（EPS）同比增长27%，较市场预期高近12%。不过，第四财季调整后每股收益指引低于华尔街预期，成为市场关注的焦点。 营收增长12%，营业利润率升至27% 从具体业绩看，Okta第三财季营收同比增长12%至8.34亿美元",
      "source": "华尔街见闻",
      "zh": "网安龙头未达高期望：Okta上季盈利超预期增27%但本季指引逊色，盘后跳水｜财报见闻"
-    },
-    {
-     "title": "中国首部罕见病地方立法，为何在山东",
-     "link": "http://www.eeo.com.cn/2026/1202/1109751.shtml",
-     "pubDate": "Wed, 02 Dec 2026 07:22:59 +0800",
-     "summary": "韩金祥希望这项立法能在全国起到抛砖引玉的作用，为其他省市提供立法的参考方向，从而促进中国罕见病防治法的出台。",
-     "source": "经济观察网",
-     "zh": "中国首部罕见病地方立法，为何在山东"
-    },
-    {
-     "title": "华尔街见闻早餐FM-Radio | 2026年12月2日",
-     "link": "https://wallstreetcn.com/articles/3787131",
-     "pubDate": "Wed, 02 Dec 2026 07:22:26 +0800",
-     "summary": "华见早安之声 要闻精选 中国 商务部新闻发言人 就美国发布中国商业风险提示答记者问。 广电总局 部署微短剧专项治理 ，切实解决低俗化等问题。 中国11月RatingDog制造业PMI 为51.6， 连续12个月处于扩张区间，企业信心升至七个月高点。 任正非 ：感谢特朗普！ 中国芯片超越美国，只是时间问题 ！ 徐直军 ：昇腾950DT训练表现“非常不错”，算力先满足国内需求，明年初规模供货。 DeepSeek 开源生产级昇腾推理代码 ：国产算力换挡提速。 蔚来 Q3营收增长56%，净亏损收窄99% ，三品牌协同推动盈利能力改善。 海外 伯克希尔、哈撒韦 公司宣布，公司名誉董事长 巴菲特 已于今日",
-     "source": "华尔街见闻",
-     "zh": "华尔街见闻早餐FM-Radio | 2026年12月2日"
-    },
-    {
-     "title": "BP granted license to explore for gas offshore Venezuela",
-     "link": "https://seekingalpha.com/news/4678434-bp-granted-license-to-explore-for-gas-offshore-venezuela?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 18:21:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BP granted license to explore for gas offshore Venezuela"
-    },
-    {
-     "title": "Warren Buffett dies at 96, leaving legacy of investing and philanthropy",
-     "link": "https://seekingalpha.com/news/4678435-warren-buffett-dies-at-96-leaving-legacy-of-investing-and-philanthropy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 18:16:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Warren Buffett dies at 96, leaving legacy of investing and philanthropy"
-    },
-    {
-     "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-     "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-     "pubDate": "Tue, 01 Dec 2026 23:04:20 GMT",
-     "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
-     "source": "CNBC",
-     "zh": "House passes BAAJA permitting bill sought by energy, tech sectors"
     }
    ]
   },

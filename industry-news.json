@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/2 10:12:09",
+ "generated_at": "2026/12/2 10:32:23",
  "recent_days": 7,
  "industries": [
   {
@@ -649,6 +649,14 @@
    "total": 5,
    "items": [
     {
+     "title": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem",
+     "link": "https://cnevpost.com/2026/12/02/catl-saic-gm-wuling-battery-swap-deal-1-million-vehicle-ecosystem/",
+     "pubDate": "Wed, 02 Dec 2026 02:10:32 +0000",
+     "summary": "The battery swap version of the Wuling Yangguang L will launch in early 2027, while the Huajing brand's first swap-enabled model is set to debut in the second quarter of 2027. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "CATL, SAIC-GM-Wuling strike battery swap deal to build 1-million-vehicle ecosystem"
+    },
+    {
      "title": "Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price",
      "link": "https://electrek.co/2026/12/01/made-in-china-mercedes-newest-c-class-ev-debuts-with-68-kwh-battery/",
      "pubDate": "Wed, 02 Dec 2026 01:54:06 +0000",
@@ -785,14 +793,6 @@
      "zh": "Nio posts record adjusted net profit in Q3 as GAAP net loss narrows sharply"
     },
     {
-     "title": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units",
-     "link": "https://cnevpost.com/2026/12/01/geely-auto-sales-nov-2026/",
-     "pubDate": "Tue, 01 Dec 2026 09:17:33 +0000",
-     "summary": "Geely Auto sold 312,237 vehicles in November, with NEV sales and their share of total sales both hitting record highs. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "Geely Auto posts record sales in November, year-to-date exports surpass 1 million units"
-    },
-    {
      "title": "BMW i3 Deliveries Started In Germany, Kicking Off An Electric Era For The 3-Series Sedan",
      "link": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
      "pubDate": "Tue, 01 Dec 2026 09:03:24 +0000",
@@ -924,7 +924,7 @@
      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
      "link": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
      "pubDate": "Tue, 01 Dec 2026 13:30:34 -0500",
-     "summary": "&nbsp;Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
+     "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however.",
      "source": "Utility Dive",
      "zh": "SEIA ups 5-year US energy storage forecast amid industry tailwinds"
     },
@@ -937,12 +937,12 @@
      "zh": "AI Is Upending Mathematics And Physics. What Could Possibly Go Wrong?"
     },
     {
-     "title": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos.",
+     "title": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos.",
      "link": "https://www.utilitydive.com/news/the-mid-atlantic-needs-energy-solutions-pjms-proposed-mega-queue-would-in/875835/",
      "pubDate": "Tue, 01 Dec 2026 13:00:00 -0500",
      "summary": "PJM&rsquo;s proposal will slow new generation deployment and customer interconnections across the region, writes&nbsp;John Miller, the director of transmission policy at the Corporate Energy Buyers Association.",
      "source": "Utility Dive",
-     "zh": "The Mid-Atlantic needs energy solutions. PJM’s proposed mega queue would inject chaos."
+     "zh": "The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos."
     },
     {
      "title": "Duke Indiana requests $431M rate hike for coal plants, grid upgrades",
@@ -1729,6 +1729,110 @@
    "total": 18,
    "items": [
     {
+     "title": "179.85万注册资本对应十亿级估值：红杉中国重注金粒门，零食资本告别纯低价",
+     "link": "https://www.huxiu.com/article/4910127.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 10:28:41 +0800",
+     "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的 2026年年初，由红杉中国担任最大外部机构股东的下沉市场量贩零食企业鸣鸣很忙刚刚在港交所挂牌上市；近日，这家投资机构在长沙再次出手，转而重金投资定位一二线城市核心购物中心的短保现制零食品牌金粒门。 在低价量贩零食已覆盖全国数万家社区门店的背景下，红杉中国为何调转方向，重注供应链更重的现制零食业态？ 三个月内的密集资本铺垫 国家企业信用信息公示系统显示，2026年11月末，金粒门运营主体湖南探索者品牌管理有限公司完成工商变更，红杉中国旗下境外投资实体HongShan Growth VII Holdco C,Ltd.正式成为新进股东。 具体",
+     "source": "虎嗅",
+     "zh": "179.85万注册资本对应十亿级估值：红杉中国重注金粒门，零食资本告别纯低价"
+    },
+    {
+     "title": "出口管制之下，中国机器人的两条出海路",
+     "link": "https://www.tmtpost.com/8224953.html",
+     "pubDate": "Wed, 02 Dec 2026 10:28:03 +0800",
+     "summary": "对于同一家中国机器人企业来说，通过海外经销商销售机器人，与向海外合作伙伴提供开发机器人所需要的技术，可能需要作出不同的经营安排。",
+     "source": "钛媒体",
+     "zh": "出口管制之下，中国机器人的两条出海路"
+    },
+    {
+     "title": "魏牌CEO，为什么总拿不到大结果？",
+     "link": "https://www.tmtpost.com/8224517.html",
+     "pubDate": "Wed, 02 Dec 2026 10:26:32 +0800",
+     "summary": "换不完的CEO，补不完的短板。",
+     "source": "钛媒体",
+     "zh": "魏牌CEO，为什么总拿不到大结果？"
+    },
+    {
+     "title": "北美独立站同一套素材，美加用户反应差这么多正常吗？",
+     "link": "https://www.baijing.cn/question/639105",
+     "pubDate": "Wed, 02 Dec 2026 02:26:27 +0000",
+     "summary": "做户外储能配件的独立站，Shopify建站，团队5人，月投放预算约1.2万美元，主投Meta和Google。同一批产品图加英文文案，美国站加购率3.1%，加拿大只有1.6%，退货理由里加拿大用户反复提到“图片看不出尺寸对比”和“文案像直接翻译的”。我们试过给加拿大单独换加币标价、加了本地配送时效说明，加购率只回升到1.9%。现在卡在不知道是该给加拿大重拍带本地场景的素材，还是先改文案口吻。这种美加素材接受度差异，你们判断要不要分站做两套内容？",
+     "source": "白鲸出海",
+     "zh": "北美独立站同一套素材，美加用户反应差这么多正常吗？"
+    },
+    {
+     "title": "宁可退定金也要连夜停产，春节备货窗口告急，代工厂为何拒接百万箱贴牌年货？",
+     "link": "https://www.huxiu.com/article/4910126.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 10:25:37 +0800",
+     "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的，原文标题：《宁可退定金也要连夜停产！春节备货窗口告急，代工厂为何拒接百万箱贴牌年货？》 距离2027年春节只剩两个多月，扣除春节前物流停运与下沉市场提前铺货周期，留给年货礼盒生产发货的有效窗口期已不足一个半月。然而，各地经销商提前印好的上百万箱礼盒纸箱已经送到厂区门口，代工厂老板却宁可违约退还定金，也不冒险开机生产。 本该在年底冲刺利润的代工厂，为什么把送上门的订单推了？ 赚加工费，却要赌上身家 春节前两三个月，原本是中小食品代工厂全年最忙、最赚钱的黄金档期。然而，在2026年11月下旬的最后一周，河北、山东和安徽的食品代工产业带却接连",
+     "source": "虎嗅",
+     "zh": "宁可退定金也要连夜停产，春节备货窗口告急，代工厂为何拒接百万箱贴牌年货？"
+    },
+    {
+     "title": "Filing: OpenAI Foundation held rights to $26.8B in OpenAI shares and $140.2B in for-profit equity at end of 2025, making it the largest US charity at ~$167B (Theodore Schleifer/New York Times)",
+     "link": "https://www.techmeme.com/261201/p59#a261201p59",
+     "pubDate": "Tue, 01 Dec 2026 21:25:00 -0500",
+     "summary": "Theodore Schleifer / New York Times : Filing: OpenAI Foundation held rights to $26.8B in OpenAI shares and $140.2B in for-profit equity at end of 2025, making it the largest US charity at ~$167B &nbsp; &mdash;&nbsp; A tax filing revealed the most recent value of the OpenAI Foundation's assets, inclu",
+     "source": "Techmeme",
+     "zh": "Filing: OpenAI Foundation held rights to $26.8B in OpenAI shares and $140.2B in for-profit equity at end of 2025, making it the largest US charity at ~$167B (Theodore Schleifer/New York Times)"
+    },
+    {
+     "title": "中餐申遗成功，为什么中国名菜这么多，申遗却不能报菜名？",
+     "link": "https://www.huxiu.com/article/4910125.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 10:24:17 +0800",
+     "summary": "本文来自微信公众号： 果壳 ，作者：李小葵，原文标题：《中餐申遗成功！为什么中国名菜这么多，申遗却不能报菜名？》 昨天，中餐申遗成功了！ 到底是哪道菜这么厉害？烤鸭、麻婆豆腐、红烧肉？还是川菜、粤菜、东北菜？ 但这次申遗成功的，却并不是某道菜或某个菜系，而是“中餐——中国人关于食物烹饪及享用的知识和实践”。这个文绉绉的名字，说的其实是中国人从挑选食材、加工烹饪，到搭配饭菜、安排一餐、分享食物的整套知识和做法。 等等，可中国好吃的菜这么多，选几道最有代表性的不是更直接吗？ 什么才能代表中餐？ 中餐申遗，已经努力了很多年。 早在2011年，中国就尝试以“传统烹饪技艺”为主题申遗。 中餐的烹饪技艺确",
+     "source": "虎嗅",
+     "zh": "中餐申遗成功，为什么中国名菜这么多，申遗却不能报菜名？"
+    },
+    {
+     "title": "全球电解铝供应2027年或转向过剩，氧化铝能否迎来转机？",
+     "link": "https://www.tmtpost.com/8224751.html",
+     "pubDate": "Wed, 02 Dec 2026 10:20:10 +0800",
+     "summary": "上下游产能释放的时间差，或将重塑铝产业链的利润分配格局。",
+     "source": "钛媒体",
+     "zh": "全球电解铝供应2027年或转向过剩，氧化铝能否迎来转机？"
+    },
+    {
+     "title": "乡村小学的尽头是养老院？",
+     "link": "https://www.tmtpost.com/8224518.html",
+     "pubDate": "Wed, 02 Dec 2026 10:20:04 +0800",
+     "summary": "小学改养老院，缺的不仅是房子。",
+     "source": "钛媒体",
+     "zh": "乡村小学的尽头是养老院？"
+    },
+    {
+     "title": "联泓新科3062万收购工艺包",
+     "link": "https://www.huxiu.com/article/4910119.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 10:17:18 +0800",
+     "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清 联泓新科拿出3061.89万元现金，向控股股东联泓集团买下国科山东60%股权。这笔关联交易买下的不是成熟产能，联泓新科实际承接的是两项尚未工业化的工艺包。本次对价低于联泓集团原出资，零贬值重估把转化风险转给了上市公司。 2026年12月初披露的交易方案，很快在市场上引来疑问。 国科山东定位为化工新材料中试平台，过去两年多营业收入一直为零，账面持续亏损。 公告显示，本次交易按评估值作价，标的整体评估增值率达到45.12%。 不少市场快讯顺着表面数字，把焦点放在“溢价买亏损关联资产”上。这些报道只停留在总对价和亏损表象。 它们没有翻开港交所关连交易公告",
+     "source": "虎嗅",
+     "zh": "联泓新科3062万收购工艺包"
+    },
+    {
+     "title": "老师称禁不完，纸质短剧成校园爆品",
+     "link": "https://www.huxiu.com/article/4909866.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 10:17:18 +0800",
+     "summary": "校园里，1元一本的纸质短剧小册子成了小学生的新宠，零花钱秒清。学校严禁手机，这些连环画式&ldquo;掌心书&rdquo;成了孩子们的课间精神粮。但热度过去或监管加严，这波纸质短剧也会像萝卜刀一样迅速凉凉，注定只是校园小卖部的短命爆品。",
+     "source": "虎嗅",
+     "zh": "老师称禁不完，纸质短剧成校园爆品"
+    },
+    {
+     "title": "中国新能源车企，正在分成两种公司",
+     "link": "https://www.huxiu.com/article/4910117.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 10:16:45 +0800",
+     "summary": "本文来自微信公众号： 奇帆商业 ，编辑：陆垚，制图：奇帆商业，作者：钱喆 12月1日，零跑公布11月交付数据：11.18万辆，同比增长59%，连续五个月超过10万辆。蔚来交付3.43万辆，同比下降5.4%。 同一天，蔚来发布第三季度财报，营收339.55亿元，同比增长55.8%，经调整净利润8.38亿元。 两周前公布财报的零跑，第三季度交付超过31万辆，营收317亿元，归母净利润从第二季度的6亿元降至4000万元。 零跑卖出了接近蔚来三倍的汽车，季度营收反而少了22亿元。 销量榜之外，中国新能源车企的分化正在利润表上显现。 01 两种公司的账本 2025年，零跑卖出了59.66万辆汽车，营收6",
+     "source": "虎嗅",
+     "zh": "中国新能源车企，正在分成两种公司"
+    },
+    {
+     "title": "vivo拆分GTM部门，程刚和胡柏山“产销分离”",
+     "link": "https://www.tmtpost.com/8224519.html",
+     "pubDate": "Wed, 02 Dec 2026 10:11:00 +0800",
+     "summary": "旗舰要慢炖，中端要爆炒。",
+     "source": "钛媒体",
+     "zh": "vivo拆分GTM部门，程刚和胡柏山“产销分离”"
+    },
+    {
      "title": "欧洲短剧订阅付费转化卡在支付失败率上，该怎么排查？",
      "link": "https://www.baijing.cn/question/639104",
      "pubDate": "Wed, 02 Dec 2026 02:06:21 +0000",
@@ -1737,12 +1841,20 @@
      "zh": "欧洲短剧订阅付费转化卡在支付失败率上，该怎么排查？"
     },
     {
-     "title": "“股神”巴菲特去世，享年96岁：他用一生证明了长期主义",
-     "link": "https://www.huxiu.com/article/4910106.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:56:19 +0800",
-     "summary": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义》 当地时间2026年12月1日，伯克希尔·哈撒韦发布公告，宣布公司董事长名誉主席沃伦·巴菲特（Warren Buffett）去世，享年96岁。 从一家经营困难的纺织厂起步，他用60年时间，将伯克希尔·哈撒韦打造成市值超过1万亿美元的商业集团，也让价值投资影响了几代人。 消息传出后，苹果现任执行董事长、前CEO Tim Cook在社交平台X上发文悼念： 沃伦·巴菲特是一位独一无二的人物。在别人不看好苹果时，他始终相信我们。他拥有非凡的智慧、善良的心和正直的品",
-     "source": "虎嗅",
-     "zh": "“股神”巴菲特去世，享年96岁：他用一生证明了长期主义"
+     "title": "消费正进入抢生意的时代",
+     "link": "https://www.tmtpost.com/8224750.html",
+     "pubDate": "Wed, 02 Dec 2026 10:06:00 +0800",
+     "summary": "野蛮人来到门口了吗？",
+     "source": "钛媒体",
+     "zh": "消费正进入抢生意的时代"
+    },
+    {
+     "title": "福特告别在德百年整车制造历史，科隆 Niehl 工厂 2028 年 6 月停止整车生产",
+     "link": "https://www.ithome.com/1/035/441.htm",
+     "pubDate": "Wed, 02 Dec 2026 02:01:12 GMT",
+     "summary": "IT之家 12 月 2 日消息，Ford（福特）当地时间昨日宣布， 计划于 2028 年 6 月停止在德国科隆 Niehl 工厂生产整车 ，约有 2300 个工作岗位将受到影响。在那之后，该工厂仍将制造汽车零部件。 福特在德国的整车制造最早可追溯到 1925~1926 年。随着上述决定， 福特也将结束这段百年历史。 福特表示，这一艰难决定的背后是其欧洲乘用车业务持续亏损。在德国整体成本高昂、中国制造商竞争激烈、排放监管过快推进等因素的综合作用下， Niehl 工厂已不可能在整车制造业务上实现盈利 。 随着 Niehl 工厂结束整车生产，福特德国总部将迁移至科隆 Merkenich，这里承担着乘",
+     "source": "IT之家",
+     "zh": "福特告别在德百年整车制造历史，科隆 Niehl 工厂 2028 年 6 月停止整车生产"
     },
     {
      "title": "富士 X-T6 无反相机爆料：电子取景器亮度提升约 370%",
@@ -1759,14 +1871,6 @@
      "summary": "IT之家 12 月 2 日消息，博主 @数码闲聊站 今日发布了一则超前瞻爆料： 某厂 2027 年度旗舰评估「微阔屏」，新开屏尺寸更大， 有 3D 人脸识别 。 从博主的暗示表情及评论区讨论来看， 这款新机预计归属华为品牌 。而目前，华为搭载 3D 人脸识别技术的手机均为 Mate 序列， 因此博主所爆料的新机有望来自 Mate 100 系列 。 有网友认为：“16.5:9 做到 6.4，宽度已经到手机的极限了，再大就只有做 18:9 的屏幕了。”博主表示：“是的，还是得兼顾实际体验。” 由此来看，这款新机有望屏幕比例为 18:9 。 目前，阔直板手机已成为行业“新贵”。最新数据显示， 全球首",
      "source": "IT之家",
      "zh": "补齐解锁遗憾：曝某 2027 年度旗舰机评估「微阔屏」，支持 3D 人脸，预计归属华为 Mate 100 系列"
-    },
-    {
-     "title": "作业帮的海外“男友工厂”",
-     "link": "https://www.tmtpost.com/8224521.html",
-     "pubDate": "Wed, 02 Dec 2026 09:54:00 +0800",
-     "summary": "从搜题到造梦，作业帮的AI新副本。",
-     "source": "钛媒体",
-     "zh": "作业帮的海外“男友工厂”"
     },
     {
      "title": "Meta 拟推线下社交应用 IRL，主打本地活动发现与好友邀约",
@@ -1801,94 +1905,6 @@
      "zh": "孟加拉支付通道接入前，备货和退货成本该怎么算进定价？"
     },
     {
-     "title": "芒果超媒只有爆款还不够",
-     "link": "https://www.tmtpost.com/8224349.html",
-     "pubDate": "Wed, 02 Dec 2026 09:44:39 +0800",
-     "summary": "长视频平台压力日增。",
-     "source": "钛媒体",
-     "zh": "芒果超媒只有爆款还不够"
-    },
-    {
-     "title": "插电式混合动力及增程式车型，一个月以后雪上加霜",
-     "link": "https://www.tmtpost.com/8224375.html",
-     "pubDate": "Wed, 02 Dec 2026 09:44:10 +0800",
-     "summary": "“过渡”已近尾声。",
-     "source": "钛媒体",
-     "zh": "插电式混合动力及增程式车型，一个月以后雪上加霜"
-    },
-    {
-     "title": "巴菲特去世，我才看懂A股“股神”最致命的谎言",
-     "link": "https://www.huxiu.com/article/4910103.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:43:11 +0800",
-     "summary": "本文来自微信公众号： 评论员毕舸 ，作者：毕舸 巴菲特去世的消息传来，享年96岁。伯克希尔董事会发布的声明里，他的儿子霍华德说，父亲在家人和朋友之后，最爱的是伯克希尔。这份热爱持续了六十年，从1965年接手一家濒临倒闭的纺织厂开始，到把它变成市值超过万亿美元的庞大集团。 1965年至2024年，伯克希尔年化复合收益率19.9%，同期标普500指数含股息回报是10.4%。 六十年下来，总收益率是550万倍左右。 以上数字被引用过太多次，几乎成了一种背景噪音。这位被誉为“奥马哈先知”的投资巨擘，留给世界的不仅是约1600亿美元的个人财富，更有一套穿越牛熊的投资哲学。 ◆◆◆ 巴菲特持有可口可乐的时",
-     "source": "虎嗅",
-     "zh": "巴菲特去世，我才看懂A股“股神”最致命的谎言"
-    },
-    {
-     "title": "巴菲特留给中国汽车业的最后一道考题",
-     "link": "https://www.huxiu.com/article/4910100.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:41:36 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 当地时间12月1日，伯克希尔·哈撒韦宣布，沃伦·巴菲特去世，享年96岁。 中国汽车行业对于巴菲特的记忆，大多停留在2008年的那笔投资。当年，他用2.3亿美元买入比亚迪的股票，陪伴这家中国企业走过了汽车工业历史上最激动人心的一段时间。 七年后，巴菲特在美国做了另一笔汽车生意。他花了41亿美元，买下一家拥有81家经销店的汽车零售集团Van Tuyl。 2025年，伯克希尔结束了对比亚迪长达17年的投资，那80多家汽车经销店，却一直留在伯克希尔的财务报表里。 今年前三季度，这些经销店的新车和二手车零售收入下降了0.7%，税前利润反而增长了0.",
-     "source": "虎嗅",
-     "zh": "巴菲特留给中国汽车业的最后一道考题"
-    },
-    {
-     "title": "B站不受短剧影响？这波“赢麻了”是错觉",
-     "link": "https://www.tmtpost.com/8224629.html",
-     "pubDate": "Wed, 02 Dec 2026 09:37:48 +0800",
-     "summary": "内部防线早就松了，AI短剧已经悄悄摸到了二次元基本盘。",
-     "source": "钛媒体",
-     "zh": "B站不受短剧影响？这波“赢麻了”是错觉"
-    },
-    {
-     "title": "21年后，不再迷茫的中国足球少年",
-     "link": "https://www.huxiu.com/article/4910099.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:37:48 +0800",
-     "summary": "本文来自微信公众号： 西北望看台 ，作者：瑟夫 2-4，中国U17男足以这样一个比分结束了世界杯的征程。 32强，这是中国足球在阔别世界大赛21年后，重新交出的一份崭新答卷。 与塞尔维亚的淘汰赛，4个丢球说明了我们与欧洲强队之间的巨大差距；但2个打破对手不丢球金身的破门，还是让我们对这群小伙子们的未来，保留了一丝幻想。 可以说，一场许久未见的世界级大赛，让中国足球的进步有了具像化的体现——2-2憾平摩洛哥是需要继续保持的目标，0-5西班牙和2-4塞尔维亚则是不容有失的底线。 哨声响起后，这支取得了重大突破的球队结束了历史使命，所有人的脸上都没有庆祝的笑容，只有面对未来的平静。 昨天过后，邝兆镭",
-     "source": "虎嗅",
-     "zh": "21年后，不再迷茫的中国足球少年"
-    },
-    {
-     "title": "远场·近场·现场：未来销售格局的三层重构与“同款同售”的死局",
-     "link": "https://www.huxiu.com/article/4910097.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:36:06 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 先给一个判断，可能不太讨喜：未来两三年，最危险的不是没有线上渠道的品牌，也不是没有线下门店的品牌，而是那些在线上线下卖“一模一样东西”的品牌。 渠道融合喊了很多年，多数讨论还停留在“线上占多少、线下占多少”的配比问题上。但真正在发生的不是配比调整，是渠道本身的定义在瓦解。线上不再是一个“卖货的地方”，线下也不再是另一个“卖货的地方”。它们正在变成同一套用户旅程里功能不同的触点。当一个品牌把同一件商品、同一个型号、同一种权益同时铺到所有触点上，它不是在做全渠道，是在让自己的渠道互相拆台。 这个拆台机制，值得从头拆一遍。 一、渠道三分法的真正含义：",
-     "source": "虎嗅",
-     "zh": "远场·近场·现场：未来销售格局的三层重构与“同款同售”的死局"
-    },
-    {
-     "title": "我与ChatGPT 同窗的四年",
-     "link": "https://www.huxiu.com/article/4910096.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:30:24 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《我与 ChatGPT 同窗的四年》 四年前，ChatGPT正式上线，我刚刚步入大学校园。那会APPSO发布了一篇推文，标题是《本文作者ChatGPT》。 我没有点开直接刷走了，感觉跟我没有半毛钱关系，大学里也鲜有人讨论AI，应该有更多有意思的事在等着我，对吧。 结果后来的事大家都知道了，2026届毕业生被称为第一代「AI原住民」，或者最近更流行的说法——模型一代。 等到今年交毕业设计，甚至演变成了「我用AI改稿，导师用AI写批注，我再把导师的批注丢给AI翻译」。 很多媒体说我们这代年轻人有AI Native思维，能比「老登」",
-     "source": "虎嗅",
-     "zh": "我与ChatGPT 同窗的四年"
-    },
-    {
-     "title": "黄仁勋的红果剧本，只是大模型路线之争的预告片",
-     "link": "https://www.tmtpost.com/8224622.html",
-     "pubDate": "Wed, 02 Dec 2026 09:28:23 +0800",
-     "summary": "开源与闭源势同水火。",
-     "source": "钛媒体",
-     "zh": "黄仁勋的红果剧本，只是大模型路线之争的预告片"
-    },
-    {
-     "title": "卖飞英伟达，追高Anthropic，“女版巴菲特”投资神话破碎？",
-     "link": "https://www.tmtpost.com/8224633.html",
-     "pubDate": "Wed, 02 Dec 2026 09:22:06 +0800",
-     "summary": "五年跑输标普500，“木头姐”经历投资大考。",
-     "source": "钛媒体",
-     "zh": "卖飞英伟达，追高Anthropic，“女版巴菲特”投资神话破碎？"
-    },
-    {
-     "title": "机器人上岗倒计时：英伟达物理 AI 新进展，看 5 次示范就能上手、成功率高达 95%",
-     "link": "https://www.ithome.com/1/035/426.htm",
-     "pubDate": "Wed, 02 Dec 2026 01:21:38 GMT",
-     "summary": "IT之家 12 月 2 日消息，美国东部时间 12 月 1 日在华盛顿特区举行的 GTC 大会上，英伟达物理人工智能仿真副总裁雷夫 · 勒巴雷迪安（Rev Lebaredian）表示，过去几波技术浪潮以数字化为主， 下一波浪潮将是物理化的。 勒巴雷迪安表示，超级智能的运行离不开能源，大规模生产也需要大规模的基础设施作支撑。过去一年，美国在相关基础设施领域的投资已超过 6,000 亿美元 （IT之家注：现汇率约合 4.01 万亿元人民币） ，相当于 2025 年美国 GDP 增长的四分之一，预计将创造 550 万个新增就业岗位。 他介绍，半导体制造厂、系统组装工厂，以及负责设计和运营这两类工厂的",
-     "source": "IT之家",
-     "zh": "机器人上岗倒计时：英伟达物理 AI 新进展，看 5 次示范就能上手、成功率高达 95%"
-    },
-    {
      "title": "Noon 沙特站入驻后回款周期多久，COD 占比高会不会拖垮现金流？",
      "link": "https://www.baijing.cn/question/639102",
      "pubDate": "Wed, 02 Dec 2026 01:20:24 +0000",
@@ -1921,6 +1937,14 @@
      "zh": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)"
     },
     {
+     "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+     "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+     "pubDate": "Wed, 02 Dec 2026 00:52:21 +0000",
+     "summary": "Article URL: https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/ Comments URL: https://news.ycombinator.com/item?id=50723511 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Can we stop with the vulnerability fear, uncertainty and doubt, please"
+    },
+    {
      "title": "Warren Buffett, who long shunned tech stocks before approving a $1B Apple bet in 2016 that Berkshire built into a stake worth $175B+ by late 2023, dies at 96 (Jason Zweig/Wall Street Journal)",
      "link": "https://www.techmeme.com/261201/p57#a261201p57",
      "pubDate": "Tue, 01 Dec 2026 19:10:00 -0500",
@@ -1943,30 +1967,6 @@
      "summary": "New York Times : The US House passes BAAJA, a permitting overhaul that would speed up energy projects and make data centers pay more for grid power; Trump said he would sign it &nbsp; &mdash;&nbsp; The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of in",
      "source": "Techmeme",
      "zh": "The US House passes BAAJA, a permitting overhaul that would speed up energy projects and make data centers pay more for grid power; Trump said he would sign it (New York Times)"
-    },
-    {
-     "title": "MongoDB reports Q3 revenue up 24% YoY to $781.7M, vs. $762M est., slowing from 30% growth in Q2, and raises its FY 2027 guidance; MDB drops 9%+ after hours (Janet H. Cho/Barron&apos;s Online)",
-     "link": "https://www.techmeme.com/261201/p54#a261201p54",
-     "pubDate": "Tue, 01 Dec 2026 18:20:01 -0500",
-     "summary": "Janet H. Cho / Barron's Online : MongoDB reports Q3 revenue up 24% YoY to $781.7M, vs. $762M est., slowing from 30% growth in Q2, and raises its FY 2027 guidance; MDB drops 9%+ after hours &nbsp; &mdash;&nbsp; Choose Barron's as a preferred source of financial news&nbsp; &mdash;&nbsp; Key Points&nbs",
-     "source": "Techmeme",
-     "zh": "MongoDB reports Q3 revenue up 24% YoY to $781.7M, vs. $762M est., slowing from 30% growth in Q2, and raises its FY 2027 guidance; MDB drops 9%+ after hours (Janet H. Cho/Barron&apos;s Online)"
-    },
-    {
-     "title": "Warren Buffett has died",
-     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-     "pubDate": "Tue, 01 Dec 2026 23:04:12 +0000",
-     "summary": "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 1056 # Comments: 406",
-     "source": "Hacker News",
-     "zh": "Warren Buffett has died"
-    },
-    {
-     "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-     "link": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-     "pubDate": "Tue, 01 Dec 2026 23:00:00 +0000",
-     "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-     "source": "TechCrunch",
-     "zh": "Tariffs and taxes push battery prices up, but maybe not for long"
     }
    ]
   },
@@ -2225,6 +2225,22 @@
    "total": 13,
    "items": [
     {
+     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+     "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+     "pubDate": "Wed, 02 Dec 2026 02:29:00 GMT",
+     "summary": "",
+     "source": "CNBC",
+     "zh": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says"
+    },
+    {
+     "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+     "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+     "pubDate": "Wed, 02 Dec 2026 02:28:42 GMT",
+     "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+     "source": "CNBC",
+     "zh": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out"
+    },
+    {
      "title": "Credo signals Q3 revenue $645M-$655M as it targets >85% FY27 growth and $1B OmniConnect run rate in FY28",
      "link": "https://seekingalpha.com/news/4678444-credo-signals-q3-revenue-645m-655m-as-it-targets-85-percent-fy27-growth-and-1b-omniconnect?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 21:02:11 -0500",
@@ -2241,58 +2257,18 @@
      "zh": "Capricor CEO challenges FDA rejection as company plans job cuts"
     },
     {
-     "title": "长鑫科技、东莞信托等成立创投基金",
-     "link": "http://finance.eastmoney.com/news/11134,202612023945134430.html",
-     "pubDate": "Wed, 02 Dec 2026 09:59:44 +0800",
-     "summary": "企查查APP显示，近日，鑫智未来（浙江）创业投资基金合伙企业（有限合伙）成立，经营范围包含：创业投资（限投资未上市企业）。企查查股权穿透显示，该企业由 长鑫科技 全资子公司长鑫芯越产业投资（安徽）有限公司、东莞 信托 有限公司等共同出资。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "长鑫科技、东莞信托等成立创投基金"
-    },
-    {
-     "title": "科创200指数早盘上涨，科创200ETF东财跟踪该指数上涨2.05%",
-     "link": "http://finance.eastmoney.com/news/1353,202612023945132279.html",
-     "pubDate": "Wed, 02 Dec 2026 09:58:58 +0800",
-     "summary": "截至今日9:45，科创200指数报1226.13点，涨2.79%。科创200ETF东财（589330）跟踪科创200指数，截至发稿，报价0.698元，盘中上涨2.05%。 科创200指数今日以1205.61点开盘，开盘15分钟成交额105.5亿元，200只成分股中188只上涨、10只下跌。以昨收1192.82点计算，指数5个交易日累计涨幅已扩大至20.03%。 上涨主要来自外围市场传导：昨日A股高位科技股集中兑现，科创50跌3.54%、科创200跌2.61%；隔夜费城半导体指数涨4.71%，AMD涨8.40%、美光涨5.96%、博通涨5.41%、英伟达涨2.70%，费半成份股中存储与光通信涨幅",
-     "source": "东方财富股票",
-     "zh": "科创200指数早盘上涨，科创200ETF东财跟踪该指数上涨2.05%"
-    },
-    {
-     "title": "黄仁勋国会听证会结束 共持续约12小时",
-     "link": "http://finance.eastmoney.com/news/1351,202612023945131172.html",
-     "pubDate": "Wed, 02 Dec 2026 09:57:27 +0800",
-     "summary": "12月2日，黄仁勋在美国国会的闭门听证会结束，该听证会于北京时间1日晚10点左右开始，共持续约12小时。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "黄仁勋国会听证会结束 共持续约12小时"
-    },
-    {
-     "title": "恒生科技指数下跌1%",
-     "link": "http://hk.eastmoney.com/news/11792,202612023945134391.html",
-     "pubDate": "Wed, 02 Dec 2026 09:57:12 +0800",
-     "summary": "恒生科技指数下跌1%至3,550.91点。",
-     "source": "东方财富股票",
-     "zh": "恒生科技指数下跌1%"
-    },
-    {
-     "title": "科创芯片设计ETF鹏华(589170)标的指数涨超2.3%，中国存算一体芯片完成“系统级”验证",
-     "link": "http://stock.eastmoney.com/news/11622,202612023945132642.html",
-     "pubDate": "Wed, 02 Dec 2026 09:55:56 +0800",
-     "summary": "消息面上， 后摩智能存算一体芯片论文入选ISSCC 2027 ，完成80亿参数大模型实测。据后摩智能消息，公司牵头、联合东南大学及北京大学完成的存算一体 AI芯片 研究成果入选国际固态电路会议（ISSCC）2027。该研究围绕一颗 256 TOPS存算一体系统级芯片 展开，针对模型容量、供电稳定性及测试修复提出优化方案。在Qwen3-8B模型实测中，预填充和解码吞吐率分别达到602.9 tokens/s和12.86 tokens/s。公司同时披露，承接相关技术成果的旗舰芯片后摩漫界M50已获得170余个产品定点。 开源证券指出， 英伟达 近期加强了对美国境外云服务提供商的出口限制，要求提供产品",
-     "source": "东方财富股票",
-     "zh": "科创芯片设计ETF鹏华(589170)标的指数涨超2.3%，中国存算一体芯片完成“系统级”验证"
-    },
-    {
-     "title": "创业板增强ETF富国(159676)跟踪指数已处近1年估值低位",
-     "link": "http://stock.eastmoney.com/news/11622,202612023945132522.html",
-     "pubDate": "Wed, 02 Dec 2026 09:55:47 +0800",
-     "summary": "截至2026年12月2日 09:50，创业板指数(399006)强势上涨1.79%，成分股 网宿科技 上涨8.44%， 信维通信 上涨8.22%， 深信服 上涨8.08%， 光库科技 ， 珂玛科技 等个股跟涨。（以上所列股票仅为指数成份股，无特定推荐之意） 从估值层面来看，创业板增强ETF富国(159676)跟踪的创业板指数最新市盈率（PE-TTM）仅27.78倍， 处于近1年6.23%的分位 ，即估值低于近1年93.77%以上的时间， 处于历史低位 。 创业板增强ETF富国(159676)紧密跟踪创业板指数，创业板指由创业板中市值大、流动性好的100只股票组成，反映创业板市场的运行情况。 数",
-     "source": "东方财富股票",
-     "zh": "创业板增强ETF富国(159676)跟踪指数已处近1年估值低位"
+     "title": "Warren Buffett in his own words",
+     "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 01:58:41 GMT",
+     "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
+     "source": "Financial Times",
+     "zh": "Warren Buffett in his own words"
     },
     {
      "title": "哀悼巴菲特！华尔街致敬“怎么赢”，科技界怀念“无价善良”",
      "link": "https://wallstreetcn.com/articles/3787145",
      "pubDate": "Wed, 02 Dec 2026 09:47:13 +0800",
-     "summary": "伯克希尔·哈撒韦周二宣布， 沃伦·巴菲特逝世 ，享年96岁。这位被称为“奥马哈先知”的传奇投资者，用60余年时间把一家濒临倒闭的新英格兰纺织公司打造成市值万亿美元的综合企业集团，也把价值投资变成了一代人的共同语言。消息公布后，从摩根大通、美国银行、高盛到苹果、微软，从比尔·盖茨到迈克尔·伯里，美国商界与科技界几乎同时发声悼念。 接任者格雷格·阿贝尔在致敬辞中给出了最凝练的评价：“历史将把沃伦载入史册，称他为有史以来最伟大的投资者。” 他补充说，那些曾与他直接接触、或通过他的信件了解他的人，会记住一种更难得的品质——一个从未停止学习和教导他人的人。“他的故事，是一个地道的美国故事。” 悼念的广度",
+     "summary": "伯克希尔·哈撒韦周二宣布， 沃伦·巴菲特逝世 ，享年96岁。这位被称为“奥马哈先知”的传奇投资者，用60余年时间把一家濒临倒闭的新英格兰纺织公司打造成市值万亿美元的综合企业集团，也把价值投资变成了一代人的共同语言。消息公布后，从摩根大通、美国银行、高盛到苹果、微软，从比尔·盖茨到迈克尔·伯里，美国商界与科技界几乎同时发声悼念。 接任者格雷格·阿贝尔在致敬辞中的评价尤为深刻： “历史将把沃伦载入史册，称他为有史以来最伟大的投资者。” 他补充说，那些曾与他直接接触、或通过他的信件了解他的人，会记住一种更难得的品质—— 一个从未停止学习和教导他人的人 。“他的故事，是一个地道的美国故事。” 华尔街、",
      "source": "华尔街见闻",
      "zh": "哀悼巴菲特！华尔街致敬“怎么赢”，科技界怀念“无价善良”"
     },
@@ -2313,14 +2289,6 @@
      "zh": "Healthequity outlines fiscal 2027 revenue of $1.418B-$1.425B as it expands next-gen app rollout"
     },
     {
-     "title": "宇宙级合作！英伟达+SpaceX布局太空算力 产业竞赛正全面提速(附股)",
-     "link": "http://finance.eastmoney.com/news/11822,202612023945111382.html",
-     "pubDate": "Wed, 02 Dec 2026 09:31:19 +0800",
-     "summary": "两大巨头合作，太空算力再落重子，计划 明年 发射入轨。 英伟达 与 SpaceX 合作推出太空计算平台 12月1日， 英伟达 宣布推出专为太空环境打造的 Kyber Galaxy 人工智能 计算平台 ，并将与 SpaceX 合作，计划 明年 发射入轨。 据介绍，Kyber Galaxy基于Vera Rubin NVL72架构，通过NVLink技术互联，组成统一的加速计算系统。针对太空发射与在轨工况，该系统升级抗辐射能力、单粒子翻转恢复能力，通过紧凑型无缆线设计，使其以三分之一的体积实现与地面系统同等的计算密度。 值得一提的是，就在上周，美国联邦 通信 委员会（FCC）授权 SpaceX 部署最",
-     "source": "东方财富资讯",
-     "zh": "宇宙级合作！英伟达+SpaceX布局太空算力 产业竞赛正全面提速(附股)"
-    },
-    {
      "title": "California sues Berkshire-owned Pilot Travel Centers for alleged price gouging",
      "link": "https://seekingalpha.com/news/4678441-california-sues-berkshire-owned-pilot-travel-centers-for-alleged-price-gouging?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 01 Dec 2026 20:28:24 -0500",
@@ -2329,28 +2297,12 @@
      "zh": "California sues Berkshire-owned Pilot Travel Centers for alleged price gouging"
     },
     {
-     "title": "12月2日集合竞价：常山北明5连板 天创股份4连板",
-     "link": "http://stock.eastmoney.com/news/11752,202612023945109197.html",
-     "pubDate": "Wed, 02 Dec 2026 09:26:07 +0800",
-     "summary": "12月2日，三大指数集体高开，上证指数高开0.06%，深证成指高开0.41%，创业板指高开0.68%。板块方面， 餐饮 领涨， 西安饮食 涨9.96%， 涂料 、 酒店餐饮 等开盘涨幅居前。 个股方面，8股竞价涨停，其中 常山北明 5连板、 天创股份 4连板、 黑芝麻 3连板、 信隆健康 2连板、 山东威达 首板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任",
-     "source": "东方财富资讯",
-     "zh": "12月2日集合竞价：常山北明5连板 天创股份4连板"
-    },
-    {
      "title": "各大媒体的“巴菲特悼词”：历史上最伟大投资者",
      "link": "https://wallstreetcn.com/articles/3787143",
      "pubDate": "Wed, 02 Dec 2026 09:25:28 +0800",
      "summary": "当地时间12月1日，伯克希尔·哈撒韦宣布，公司名誉董事长沃伦·巴菲特安详离世，终年96岁。伯克希尔CEO格雷格·阿贝尔在随公告发布的悼文中写道： 历史会记住沃伦是有史以来最伟大的投资者。 从BBC、《金融时报》、《华尔街日报》、《纽约时报》到彭博等多家媒体用不同称呼概括巴菲特： 全世界最伟大的投资者、美国传奇投资者、奥马哈先知、现代弥达斯，以及全球选股者的民间英雄。 这些称呼分别指向他的长期回报、投资方法、商业操守、公众影响力和慈善承诺。 BBC：“全世界最伟大的投资者”，也是捐出财富的慈善家 （ 图片来源：BBC ） BBC在标题中直接称巴菲特为“全世界最伟大的投资者”，同时强调他承诺捐出财",
      "source": "华尔街见闻",
      "zh": "各大媒体的“巴菲特悼词”：历史上最伟大投资者"
-    },
-    {
-     "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-     "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-     "pubDate": "Wed, 02 Dec 2026 01:25:07 GMT",
-     "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
-     "source": "CNBC",
-     "zh": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out"
     },
     {
      "title": "“股神”巴菲特谢幕 从11岁买股票到万亿美元商业帝国",
@@ -2409,22 +2361,6 @@
      "zh": "Exxon plans to boost oil production by ~10% to 5M bbl/day next year"
     },
     {
-     "title": "瑞银又砍黄金目标价 直言今年是“令人失望的一年”",
-     "link": "http://gold.eastmoney.com/news/11253,202612023945042050.html",
-     "pubDate": "Wed, 02 Dec 2026 09:04:11 +0800",
-     "summary": "自今年2月份以来， 黄金 持续表现不佳，促使瑞银下调了短期金价预测， 直言这一下调反映出 黄金 “令人失望的一年” 。 瑞银将2026年底 黄金 目标价从每盎司4500美元下调至4250美元，下调幅度约为5.5%，并将2027年黄金年均价格预测从每盎司4800美元下调至4600美元，下调幅度约为4%。 上个月，瑞银曾因第三季度金价表现疲弱，将2026年底黄金目标价下调至每盎司4500美元。 不过，长线来看，黄金前景明显好转。 瑞银维持2027年年底黄金价格目标不变，仍为每盎司5000美元，同时将2027年下半年黄金均价预测上调4%，2028年均价预测上调11%，2029年上调13% 。 瑞银策",
-     "source": "东方财富资讯",
-     "zh": "瑞银又砍黄金目标价 直言今年是“令人失望的一年”"
-    },
-    {
-     "title": "美联储加息预期全面引爆！10年期美债收益率重新升破5%",
-     "link": "http://stock.eastmoney.com/news/11722,202612023944997082.html",
-     "pubDate": "Wed, 02 Dec 2026 09:03:37 +0800",
-     "summary": "美国国债市场周二遭遇抛售，基准 10年期美债收益率再度升破5%关口 。当天，受美股走强、国际油价攀升以及强劲的美国就业指标提振，市场对美联储重启加息的预期进一步升温。 行情数据显示，这轮抛售导致各期限美债收益率隔夜普遍上涨7至12个基点，幅度颇为巨大。 截至纽约时段尾盘，2年期美债收益率涨8.75个基点报4.847%，5年期美债收益率涨12.35个基点报4.901%， 10年期美债收益率涨10.87个基点报5.062% ，30年期美债收益率涨7.91个基点报5.412%。 尤其是在超预期的美国10月职位空缺数据公布后，收益率触及日内高位，进一步放大了因股市走高和油价回升而早已展开的上行行情。 ",
-     "source": "东方财富资讯",
-     "zh": "美联储加息预期全面引爆！10年期美债收益率重新升破5%"
-    },
-    {
      "title": "Sometimes 8% growth is better than 10%",
      "link": "https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e?syn-25a6b1a6=1",
      "pubDate": "Wed, 02 Dec 2026 01:00:09 GMT",
@@ -2441,14 +2377,6 @@
      "zh": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market"
     },
     {
-     "title": "风波之下稳信心！英伟达CFO：出口管制和人事动荡无碍公司增长计划",
-     "link": "http://stock.eastmoney.com/news/11228,202612023944989058.html",
-     "pubDate": "Wed, 02 Dec 2026 08:57:00 +0800",
-     "summary": "美东时间周二，在 英伟达 CEO赴国会山接受众议院议员闭门问询的同时， 英伟达 首席财务官科莱特·克雷斯也公开发声，试图安抚投资者情绪。 英伟达 增长计划保持不变 在瑞银全球科技与AI大会上，克雷斯发表公开讲话。她表示， 尽管美国出台新的出口管制规定，叠加近期管理层风波，但公司的增长计划保持不变 ；目前芯片依旧供不应求，没有迹象显示大型科技企业的AI资本开支会在明年或是2028年见顶。 这是黄仁勋上周复职CEO之后，克雷斯首次公开发声。此前，黄仁勋辞职不久后又重返岗位。在黄仁勋离岗期间，克雷斯担任英伟达临时CEO，并主持了英伟达最新一季财报会。 克雷斯称，即便芯片面临更严格的出口管制，但公司受",
-     "source": "东方财富资讯",
-     "zh": "风波之下稳信心！英伟达CFO：出口管制和人事动荡无碍公司增长计划"
-    },
-    {
      "title": "影响一切！高盛周末电话会：“Token支出”增长在过去6周“趋于停滞”，这让市场对资本支出感到担忧",
      "link": "https://wallstreetcn.com/articles/3787139",
      "pubDate": "Wed, 02 Dec 2026 08:54:40 +0800",
@@ -2457,12 +2385,84 @@
      "zh": "影响一切！高盛周末电话会：“Token支出”增长在过去6周“趋于停滞”，这让市场对资本支出感到担忧"
     },
     {
-     "title": "A股热点前瞻丨虚拟电厂入市指引印发；SemiAnalysis警示网络安全“新冠时刻”",
-     "link": "http://finance.eastmoney.com/news/11874,202612023944915244.html",
-     "pubDate": "Wed, 02 Dec 2026 08:53:21 +0800",
-     "summary": "① 虚拟电厂 入市指引印发，调节资源变现渠道打通； ②对49国单方面免签延长，入境游复苏动能有望增强； ③PICO Space Pro即将发布，XR产业链迎催化； ④上海保障房与住房品质新政落地，地产链预期修复； ⑤ 英伟达 联手 SpaceX 布局太空算力，产业迈向工程化阶段； ⑥SemiAnalysis警示AI漏洞激增，企业修复能力承压。 盘面回顾 12月1日， 沪指跌0.58%报3653.22点 ，深成指跌1.37%，创业板指跌2.88%，沪深京三市成交约1.92万亿元。 稀土永磁 、 房地产 、 煤炭 等板块领涨， 影视院线 、 通信服务 、 半导体 等板块调整。 两部门印发 虚拟电厂",
-     "source": "东方财富资讯",
-     "zh": "A股热点前瞻丨虚拟电厂入市指引印发；SemiAnalysis警示网络安全“新冠时刻”"
+     "title": "美股AI存储板块集体上涨，美光科技涨5.96%丨美股复盘",
+     "link": "http://www.eeo.com.cn/2026/1202/1109771.shtml",
+     "pubDate": "Wed, 02 Dec 2026 08:52:12 +0800",
+     "summary": "美东时间12月1日，美股AI存储板块集体上涨。存储芯片股集体上扬，费城半导体指数涨超4%。 截至收盘，美光科技收于731.58美元，涨5.96%；SK海力士收报133.98美元，涨5.12%。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/7...",
+     "source": "经济观察网",
+     "zh": "美股AI存储板块集体上涨，美光科技涨5.96%丨美股复盘"
+    },
+    {
+     "title": "股神巴菲特逝世",
+     "link": "http://www.eeo.com.cn/2026/1202/1109791.shtml",
+     "pubDate": "Wed, 02 Dec 2026 08:52:00 +0800",
+     "summary": "巴菲特在最后一次感恩节留言中只强调了一个词，善意，并写道善意“能够复利，而且回报率超过查理和我买过的任何东西”。",
+     "source": "经济观察网",
+     "zh": "股神巴菲特逝世"
+    },
+    {
+     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 00:45:00 GMT",
+     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+     "source": "MarketWatch",
+     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
+    },
+    {
+     "title": "英伟达CFO：需求仍大于供给，客户计划不变，目前没有数据指向资本开支见顶",
+     "link": "https://wallstreetcn.com/articles/3787115",
+     "pubDate": "Wed, 02 Dec 2026 08:33:04 +0800",
+     "summary": "英伟达首席财务官（CFO）Colette Kress在最新讲话中强调，公司增长势头和产品路线图均未受到近期管理层风波影响，AI算力需求依然超过供应，下财年营收增长预期保持不变。 当地时间周二上午，Kress在亚利桑那州斯科茨代尔举行的瑞银全球科技与AI大会上接受瑞银半导体分析师Tim Arcuri提问，对话持续约半小时。她表示， 英伟达的增长计划“完全没有改变” ，大型科技公司的AI资本开支暂时看不到在2027年或2028年见顶的迹象。她还透露，主要云服务商相关协议金额已经超过2.5万亿美元，较此前约2万亿美元进一步增加。 Kress讲话传出后，英伟达股价在周二美股早盘涨幅扩大， 盘中一度触及",
+     "source": "华尔街见闻",
+     "zh": "英伟达CFO：需求仍大于供给，客户计划不变，目前没有数据指向资本开支见顶"
+    },
+    {
+     "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 00:30:00 GMT",
+     "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+     "source": "MarketWatch",
+     "zh": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?"
+    },
+    {
+     "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+     "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 00:30:00 GMT",
+     "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+     "source": "MarketWatch",
+     "zh": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy"
+    },
+    {
+     "title": "剑指“流量至上”！微短剧迎来强监管，内容、算法、商业模式全面收紧",
+     "link": "https://wallstreetcn.com/articles/3787142",
+     "pubDate": "Wed, 02 Dec 2026 08:24:03 +0800",
+     "summary": "监管重拳出击，迅速扩张的微短剧行业迎来一轮系统性整顿。 据新华社报道 ，12月1日，国家广播电视总局在京召开微短剧专项治理推进会，部署八项重点举措对微短剧行业实施系统性治理，从内容供给、算法推荐到商业模式全面收紧。 监管明确要求年底前全量取消“看剧送现金”功能，加大休息提醒频次，并大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比，落实“凡播必审”“全量人审”。 会议披露的数据显示，今年以来全网已下线有害低俗微短剧19.5万部次，清理同质化作品28万部次，清理“盗脸”“偷声”类内容4.2万部次。 从参会阵容看，治理覆盖面已延伸至短剧之外的内容与电商生态： 除抖音、红果短剧、腾讯、快手、",
+     "source": "华尔街见闻",
+     "zh": "剑指“流量至上”！微短剧迎来强监管，内容、算法、商业模式全面收紧"
+    },
+    {
+     "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+     "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 00:13:22 GMT",
+     "summary": "Singular force in the US economy and markets became a hero to followers around the world",
+     "source": "Financial Times",
+     "zh": "Warren Buffett, investor and philanthropist, 1930-2026"
+    },
+    {
+     "title": "加快电网、数据中心建设！美国国会通过改革法案，减少能源项目繁琐审批",
+     "link": "https://wallstreetcn.com/articles/3787138",
+     "pubDate": "Wed, 02 Dec 2026 08:09:38 +0800",
+     "summary": "美国众议院通过了一项旨在加快能源项目审批的全面立法，为持续数年的联邦许可制度改革画上句点，也为美国总统特朗普签署成法扫清了最后障碍。 12月1日， 美国众议院以249票对176票通过这项被称为《美国两党可负担性与就业法案》的里程碑式议案。 众议院议员的投票为加速建设输电线、管道等现代化电网和数据中心所需的基础设施铺平道路。 特朗普表示支持该法案，参议院已于上月通过。 该法案有望缩短环境审查周期 ，并对《国家环境政策法》规定的审查设定截止期限，同时限制州级官员动用《清洁水法》阻挠管道项目的能力。 法案还要求数据中心开发商为高压输电线路、发电和配电成本承担数十亿美元的费用，并要求数据中心向美国能源",
+     "source": "华尔街见闻",
+     "zh": "加快电网、数据中心建设！美国国会通过改革法案，减少能源项目繁琐审批"
+    },
+    {
+     "title": "Warren Buffett, America’s legendary investor, dies at 96",
+     "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 00:05:58 GMT",
+     "summary": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway",
+     "source": "Financial Times",
+     "zh": "Warren Buffett, America’s legendary investor, dies at 96"
     }
    ]
   },

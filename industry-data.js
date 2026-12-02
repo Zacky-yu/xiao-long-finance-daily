@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 09:32:00",
+ "generated_at": "2026/12/2 09:52:08",
  "recent_days": 7,
  "industries": [
   {
@@ -370,14 +370,6 @@ window.INDUSTRY_DATA = {
      "zh": "Accelerating LLM Inference for Physical AI with Speculative Decoding"
     },
     {
-     "title": "US Response To Cost Of Living",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/us-response-to-cost-of-living-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 14:22:05 +0000",
-     "summary": "Nearly half of Americans have adjusted their spending habits over the past 12 months in response to the rising cost of living, according to survey data from Statista Consumer […] The post US Response To Cost Of Living appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "US Response To Cost Of Living"
-    },
-    {
      "title": "From Power Traces to Engineering Decisions: Using AI to Analyze Power Measurements During EDVT (Electrical Design Validation Testing) post-silicon validation",
      "link": "https://semiwiki.com/eda/376832-from-power-traces-to-engineering-decisions-using-ai-to-analyze-power-measurements-during-edvt-electrical-design-validation-testing-post-silicon-validation/",
      "pubDate": "Tue, 01 Dec 2026 14:00:13 +0000",
@@ -410,52 +402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Photon Design’s new AI agent helps engineers to drive its simulation tools efficiently, with greater accessibility"
     },
     {
-     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 11:48:02 +0000",
-     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
-    },
-    {
-     "title": "Antenova’s Garbei SRCI114 is high efficiency loop antenna",
-     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/antenovas-garbei-srci114-is-high-efficiency-loop-antenna-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 10:47:55 +0000",
-     "summary": "Antenova’s Garbei SRCI114 is a compact embedded ceramic loop antenna designed for 868/915 MHz ISM, Sigfox, LoRa, and LPWA passive bands. Suggested applications include IoT and smart devices, industrial automation, and […] The post Antenova’s Garbei SRCI114 is high efficiency loop antenna appeared fi",
-     "source": "Electronics Weekly",
-     "zh": "Antenova’s Garbei SRCI114 is high efficiency loop antenna"
-    },
-    {
-     "title": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
-     "link": "https://www.electronicsweekly.com/news/sponsored-content-the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 10:15:39 +0000",
-     "summary": "There are over 1.6 billion motor vehicles on the road worldwide, including around 1.3 billion passenger cars. On average, five people share one vehicle, and this figure is rising. Mobility […] The post Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern aut",
-     "source": "Electronics Weekly",
-     "zh": "Sponsored Content: The challenge of electromobility – Efficient soldering solutions for modern automotive technology"
-    },
-    {
      "title": "Chip Industry Technical Paper Roundup: Dec. 1",
      "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
      "pubDate": "Tue, 01 Dec 2026 08:01:06 +0000",
      "summary": "Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons and spintronic memory; wafer-scale WS₂ opto-memristive reservoir computing. The post Chip Industry Technic",
      "source": "Semiconductor Engineering",
      "zh": "Chip Industry Technical Paper Roundup: Dec. 1"
-    },
-    {
-     "title": "Arm-backed Nuvacore raises $200m at $2.2bn valuation",
-     "link": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 06:15:53 +0000",
-     "summary": "Nuvacore, founded last April, says it is finalising a Series A round of more than $200 million at a valuation of $2.2 billion to accelerate the development of CPU technology […] The post Arm-backed Nuvacore raises $200m at $2.2bn valuation appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Arm-backed Nuvacore raises $200m at $2.2bn valuation"
-    },
-    {
-     "title": "Cambridge quantum startup Riverlane raises $140m",
-     "link": "https://www.electronicsweekly.com/news/business/cambridge-quantum-startup-riverlane-raises-140m-2026-12/",
-     "pubDate": "Tue, 01 Dec 2026 06:14:30 +0000",
-     "summary": "Riverlane, the Cambridge quantum computing startup, has raised $140 million at a valuation of $1.2 billion in a Series D funding round. Planet First Partners led the round with participation […] The post Cambridge quantum startup Riverlane raises $140m appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Cambridge quantum startup Riverlane raises $140m"
     },
     {
      "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Silicon photonics is entering a more demanding phase of industrialization. Optical devices that were once evaluated primarily as individual components are becoming elements of heterogeneous optical engines, advanced semiconductor packages, and high-bandwidth AI infrastructure. The publication of JED",
      "source": "SemiWiki",
      "zh": "JESD264 and Silicon Photonics: When Does Reliability Evidence Become Product Qualification?"
+    },
+    {
+     "title": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)",
+     "link": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/",
+     "pubDate": "Mon, 30 Nov 2026 17:48:31 +0000",
+     "summary": "Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit (IC) design is a multi-turn, simulator-grounded engineering task that demands iterative reasoning over co",
+     "source": "Semiconductor Engineering",
+     "zh": "Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)"
+    },
+    {
+     "title": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)",
+     "link": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
+     "pubDate": "Mon, 30 Nov 2026 17:31:09 +0000",
+     "summary": "Researchers at the Max Planck Institute of Microstructure Physics published “Integration of Mott neurons and spintronic memories for event-driven spiking neural networks.” Abstract Excerpt “Spiking neural networks provide energy-efficient, event-driven computing, but separating volatile neuronal dyn",
+     "source": "Semiconductor Engineering",
+     "zh": "Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)"
+    },
+    {
+     "title": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP",
+     "link": "https://semiwiki.com/ip/agile-analog/376814-agile-analog-powers-aspeeds-pqc-ready-security-platform-with-ip/",
+     "pubDate": "Mon, 30 Nov 2026 16:00:48 +0000",
+     "summary": "ASPEED Technology has integrated six Agile Analog circuit blocks into its AST1080, a second-generation Platform Root of Trust (PRoT) system-on-chip for servers and data center accelerators. The chip brings post-quantum cryptography (PQC), firmware resiliency, and physical tamper monitoring into a 9 ",
+     "source": "SemiWiki",
+     "zh": "Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP"
+    },
+    {
+     "title": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/onsemi-301126.shtml",
+     "pubDate": "Mon, 30 Nov 2026 15:13:27 GMT",
+     "summary": "Intelligent power and sensing technology firm onsemi of Scottsdale, AZ, USA says that Japan-based Nidec Mobility Corp has selected its EliteSiC JFET technology for converters to be used in hybrid electric vehicles (HEVs). The technology improves power-conversion efficiency while reducing system size",
+     "source": "Semiconductor Today",
+     "zh": "onsemi secures design win with Nidec Mobility for hybrid-vehicle power systems"
+    },
+    {
+     "title": "Latest issue of Semiconductor Today now available",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/semiconductor-today-291126.shtml",
+     "pubDate": "Mon, 30 Nov 2026 09:23:08 GMT",
+     "summary": "For coverage of all the key business and technology developments in compound semiconductors and advanced silicon materials and devices over the last month...",
+     "source": "Semiconductor Today",
+     "zh": "Latest issue of Semiconductor Today now available"
+    },
+    {
+     "title": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list",
+     "link": "https://www.semiconductor-today.com/news_items/2026/nov/coherent-261126.shtml",
+     "pubDate": "Thu, 26 Nov 2026 15:56:08 GMT",
+     "summary": "Materials, networking and laser technology firm Coherent Corp of Saxonburg, PA, USA has been named #33 on TIME's America's Top Manufacturers 2027 list, placing it among the USA’s 250 leading manufacturers. Coherent also ranked #7 among 48 companies in TIME’s Electronics & Semiconductors industry cla",
+     "source": "Semiconductor Today",
+     "zh": "Coherent ranks 33rd on TIME’s America's Top Manufacturers 2027 list"
     }
    ]
   },
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact",
+     "link": "https://cnevpost.com/2026/12/02/xpeng-china-legged-robot-export-controls-wont-affect-iron/",
+     "pubDate": "Wed, 02 Dec 2026 01:34:28 +0000",
+     "summary": "An Xpeng executive said the Iron humanoid robot meets China's new regulatory requirements and remains on track to begin global deliveries in the second half of 2027. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "Xpeng exec says China's legged robot export controls won't affect Iron, H2 2027 global deliveries intact"
+    },
+    {
      "title": "Audi Has Scrapped Its Cheapest EV In The U.S.",
      "link": "https://insideevs.com/news/817431/audi-scrapped-cheapest-ev-us-q4-e-tron/",
      "pubDate": "Wed, 02 Dec 2026 00:35:17 +0000",
@@ -794,14 +802,6 @@ window.INDUSTRY_DATA = {
      "zh": "BMW i3 Deliveries Started In Germany, Kicking Off An Electric Era For The 3-Series Sedan"
     },
     {
-     "title": "Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%",
-     "link": "https://cnevpost.com/2026/12/01/huawei-hima-deliveries-nov-2026/",
-     "pubDate": "Tue, 01 Dec 2026 08:37:54 +0000",
-     "summary": "HIMA delivered 38,343 vehicles in November, up 14.33% month-on-month but down 53.16% year-on-year. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "Huawei HIMA sees November deliveries rebound sequentially, but year-on-year decline still exceeds 50%"
-    },
-    {
      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
      "pubDate": "Sun, 29 Nov 2026 17:35:00 +0000",
@@ -833,6 +833,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Important Win in Federal Case to Defend Wisconsin’s Air Pollution Safeguards",
+     "link": "https://cleantechnica.com/2026/12/01/important-win-in-federal-case-to-defend-wisconsins-air-pollution-safeguards/",
+     "pubDate": "Wed, 02 Dec 2026 01:28:49 +0000",
+     "summary": "Excess smog pollution in Wisconsin causes $88 million–$112 million in annual health harms. WISCONSIN — Last week, the Seventh Circuit Court of Appeals delivered an important win the in legal battle to defend Wisconsin from dangerous ozone pollution, also known as smog. On November 24, the Court diss",
+     "source": "CleanTechnica",
+     "zh": "Important Win in Federal Case to Defend Wisconsin’s Air Pollution Safeguards"
+    },
     {
      "title": "Trump Administration Illegally Extends Operations of Another Costly Coal Plant",
      "link": "https://cleantechnica.com/2026/12/01/trump-administration-illegally-extends-operations-of-another-costly-coal-plant/",
@@ -954,14 +962,6 @@ window.INDUSTRY_DATA = {
      "zh": "China’s New Electric Airliner Could Serve the Places High-Speed Rail Misses"
     },
     {
-     "title": "Chinese Truckmakers Challenge Europe on Home Turf with Zero-Emission Haulers",
-     "link": "https://cleantechnica.com/2026/12/01/chinese-truckmakers-challenge-europe-on-home-turf-with-zero-emission-haulers/",
-     "pubDate": "Tue, 01 Dec 2026 15:31:52 +0000",
-     "summary": "Last year it was still under control. HANNOVER, Germany — For years, European fleet buyers treated Chinese commercial vehicle exhibits at the Hannover trade grounds as curiosities, checking out bargain-rate diesel cabs that felt far removed from the strict emissions standards and driver comfort dema",
-     "source": "CleanTechnica",
-     "zh": "Chinese Truckmakers Challenge Europe on Home Turf with Zero-Emission Haulers"
-    },
-    {
      "title": "HSBC buys ib vogt’s Australian business with 4 GW pipeline",
      "link": "https://www.pv-magazine.com/2026/12/01/hsbc-buys-ib-vogts-australian-business-with-4-gw-pipeline/",
      "pubDate": "Tue, 01 Dec 2026 15:30:00 +0000",
@@ -1010,14 +1010,6 @@ window.INDUSTRY_DATA = {
      "zh": "US imported PV module prices spiked before tariff deadline"
     },
     {
-     "title": "RE+ 2026 takeaways: Industry resilience, community buy-in, and growth of non-lithium BESS",
-     "link": "https://www.energy-storage.news/re-2026-takeaways-industry-resilience-community-buy-in-and-growth-of-non-lithium-bess/",
-     "pubDate": "Tue, 01 Dec 2026 13:56:13 +0000",
-     "summary": "RE+ 2026, North America’s largest renewable energy conference and expo, took place on 16-19 November in Las Vegas, Nevada, US, offering unique insights into the current renewables and energy storage market. Among multiple deals, product announcements, and conference education sessions from some of t",
-     "source": "Energy Storage News",
-     "zh": "RE+ 2026 takeaways: Industry resilience, community buy-in, and growth of non-lithium BESS"
-    },
-    {
      "title": "Tokyo utility partners to roll out film-type perovskite solar on roofs",
      "link": "https://www.pv-magazine.com/2026/12/01/tokyo-utility-partners-to-roll-out-film-type-perovskite-solar-on-roofs/",
      "pubDate": "Tue, 01 Dec 2026 12:15:00 +0000",
@@ -1058,20 +1050,28 @@ window.INDUSTRY_DATA = {
      "zh": "Germany sets out solar tariff and grid connection reforms"
     },
     {
-     "title": "Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America",
-     "link": "https://www.energy-storage.news/grenergy-copenhagen-infrastructure-partners-advance-gwh-scale-solar-plus-storage-developments-in-latin-america/",
-     "pubDate": "Tue, 01 Dec 2026 11:03:53 +0000",
-     "summary": "CIP has closed financing on a gigawatt-hour-scale solar-plus-storage project in Mexico, while Grenergy has launched a hybrid solar development platform in Peru.",
-     "source": "Energy Storage News",
-     "zh": "Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America"
+     "title": "Illinois launches $104M initiative to decarbonize river and lake ports",
+     "link": "https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports",
+     "pubDate": "Tue, 01 Dec 2026 03:30:00 -0500",
+     "summary": "With a new federally funded initiative, Illinois aims to join the ranks of East and West Coast states that have overhauled their ports to slash emissions from vessels, trains, trucks, and heavy equipment. Illinois lacks sprawling intermodal seaports like those in Texas, Louisiana, California, and Ne",
+     "source": "Canary Media",
+     "zh": "Illinois launches $104M initiative to decarbonize river and lake ports"
     },
     {
-     "title": "Huawei BESS gets TÜV SÜD’s first L4 grid-forming certification and passes 80-hour sub-array fire test",
-     "link": "https://www.energy-storage.news/huawei-bess-tuv-sud-l4-grid-forming-certification-fire-test/",
-     "pubDate": "Tue, 01 Dec 2026 10:00:59 +0000",
-     "summary": "Huawei has received what it says is the world's first L4 grid-forming certification from testing and certification company TÜV SÜD.",
-     "source": "Energy Storage News",
-     "zh": "Huawei BESS gets TÜV SÜD’s first L4 grid-forming certification and passes 80-hour sub-array fire test"
+     "title": "Big-building decarbonization laws are producing results",
+     "link": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
+     "pubDate": "Tue, 01 Dec 2026 03:30:00 -0500",
+     "summary": "In recent years, more than a dozen U.S. cities and states have set pioneering policies that force existing buildings to ratchet down their energy use or planet-warming pollution. Now, the first enforcement periods for a handful of these building performance standards are kicking in — and the data is",
+     "source": "Canary Media",
+     "zh": "Big-building decarbonization laws are producing results"
+    },
+    {
+     "title": "Australia’s ASL opens 2.5GW NSW Roadmap Tender 10 for renewable energy generation",
+     "link": "https://www.pv-tech.org/australias-asl-opens-2-5gw-nsw-roadmap-tender-10-for-renewable-energy-generation/",
+     "pubDate": "Tue, 01 Dec 2026 00:15:42 +0000",
+     "summary": "ASL has opened NSW Roadmap Tender 10, seeking an indicative 2.5GW of new generation capacity for New South Wales, Australia.",
+     "source": "PV Tech",
+     "zh": "Australia’s ASL opens 2.5GW NSW Roadmap Tender 10 for renewable energy generation"
     }
    ]
   },
@@ -1730,6 +1730,94 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "孟加拉支付通道接入前，备货和退货成本该怎么算进定价？",
+     "link": "https://www.baijing.cn/question/639103",
+     "pubDate": "Wed, 02 Dec 2026 01:45:15 +0000",
+     "summary": "我们做南亚市场的小家电，主攻孟加拉，月出约4000单，客单价12美元左右，走达卡本地仓备货，退货率大概8%，主要原因是货到付款拒收。现在想接入本地支付通道（bKash、Nagad这类钱包），但发现接入后预付订单的退款链路要7到10天，退货处理成本比货到付款高出一截。已经试过和两家本地聚合支付服务商谈费率，卡在退款时效和拒收后的资金回退流程上，算不清预付比例提到多少才不亏。这种备货节奏和退货成本结构下，支付通道接入的优先级该怎么排？",
+     "source": "白鲸出海",
+     "zh": "孟加拉支付通道接入前，备货和退货成本该怎么算进定价？"
+    },
+    {
+     "title": "B站不受短剧影响？这波“赢麻了”是错觉",
+     "link": "https://www.tmtpost.com/8224629.html",
+     "pubDate": "Wed, 02 Dec 2026 09:37:48 +0800",
+     "summary": "内部防线早就松了，AI短剧已经悄悄摸到了二次元基本盘。",
+     "source": "钛媒体",
+     "zh": "B站不受短剧影响？这波“赢麻了”是错觉"
+    },
+    {
+     "title": "21年后，不再迷茫的中国足球少年",
+     "link": "https://www.huxiu.com/article/4910099.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 09:37:48 +0800",
+     "summary": "本文来自微信公众号： 西北望看台 ，作者：瑟夫 2-4，中国U17男足以这样一个比分结束了世界杯的征程。 32强，这是中国足球在阔别世界大赛21年后，重新交出的一份崭新答卷。 与塞尔维亚的淘汰赛，4个丢球说明了我们与欧洲强队之间的巨大差距；但2个打破对手不丢球金身的破门，还是让我们对这群小伙子们的未来，保留了一丝幻想。 可以说，一场许久未见的世界级大赛，让中国足球的进步有了具像化的体现——2-2憾平摩洛哥是需要继续保持的目标，0-5西班牙和2-4塞尔维亚则是不容有失的底线。 哨声响起后，这支取得了重大突破的球队结束了历史使命，所有人的脸上都没有庆祝的笑容，只有面对未来的平静。 昨天过后，邝兆镭",
+     "source": "虎嗅",
+     "zh": "21年后，不再迷茫的中国足球少年"
+    },
+    {
+     "title": "远场·近场·现场：未来销售格局的三层重构与“同款同售”的死局",
+     "link": "https://www.huxiu.com/article/4910097.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 09:36:06 +0800",
+     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 先给一个判断，可能不太讨喜：未来两三年，最危险的不是没有线上渠道的品牌，也不是没有线下门店的品牌，而是那些在线上线下卖“一模一样东西”的品牌。 渠道融合喊了很多年，多数讨论还停留在“线上占多少、线下占多少”的配比问题上。但真正在发生的不是配比调整，是渠道本身的定义在瓦解。线上不再是一个“卖货的地方”，线下也不再是另一个“卖货的地方”。它们正在变成同一套用户旅程里功能不同的触点。当一个品牌把同一件商品、同一个型号、同一种权益同时铺到所有触点上，它不是在做全渠道，是在让自己的渠道互相拆台。 这个拆台机制，值得从头拆一遍。 一、渠道三分法的真正含义：",
+     "source": "虎嗅",
+     "zh": "远场·近场·现场：未来销售格局的三层重构与“同款同售”的死局"
+    },
+    {
+     "title": "神谷英树喊话微软：忙完《大神 2》后，想重启制作《龙鳞化身》游戏",
+     "link": "https://www.ithome.com/1/035/431.htm",
+     "pubDate": "Wed, 02 Dec 2026 01:32:30 GMT",
+     "summary": "IT之家 12 月 2 日消息，科技媒体 Windows Central 昨日（12 月 1 日）发布博文， 报道称游戏制作人神谷英树公开喊话微软公司，表达了制作《龙鳞化身》（Scalebound）游戏的意愿。 IT之家查询公开资料，《龙鳞化身》是由白金工作室开发、微软发行的动作角色扮演游戏，原计划登陆 XBOX One 与 PC 平台， 预定 2017 年发售，但在 2017 年 1 月 10 日宣布终止开发 。游戏由《鬼泣》系列制作人神谷英树担任总监。 神谷英树目前正带领旗下工作室 Clovers 全力研发《大神 2》（Okami 2）。他在近期发布的视频中介绍了工作室的后续规划，并谈到完",
+     "source": "IT之家",
+     "zh": "神谷英树喊话微软：忙完《大神 2》后，想重启制作《龙鳞化身》游戏"
+    },
+    {
+     "title": "我与ChatGPT 同窗的四年",
+     "link": "https://www.huxiu.com/article/4910096.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 09:30:24 +0800",
+     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《我与 ChatGPT 同窗的四年》 四年前，ChatGPT正式上线，我刚刚步入大学校园。那会APPSO发布了一篇推文，标题是《本文作者ChatGPT》。 我没有点开直接刷走了，感觉跟我没有半毛钱关系，大学里也鲜有人讨论AI，应该有更多有意思的事在等着我，对吧。 结果后来的事大家都知道了，2026届毕业生被称为第一代「AI原住民」，或者最近更流行的说法——模型一代。 等到今年交毕业设计，甚至演变成了「我用AI改稿，导师用AI写批注，我再把导师的批注丢给AI翻译」。 很多媒体说我们这代年轻人有AI Native思维，能比「老登」",
+     "source": "虎嗅",
+     "zh": "我与ChatGPT 同窗的四年"
+    },
+    {
+     "title": "当产品越卖越便宜，中国高端医疗器械的盈利逻辑正在重构",
+     "link": "https://www.huxiu.com/article/4910094.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 09:30:19 +0800",
+     "summary": "本文来自微信公众号： 医线Insight ，制图：医线Insight，作者：张小漫 一根曾经卖到上万元的血管内超声导管，如今在集采中降到了4000元左右。 在过去几年的医疗行业叙事中，这样的降价幅度，往往意味着一场艰难的利润保卫战。 然而，北芯生命近期发布的财报却交出了一份出人意料的成绩单。 2026年前三季度，北芯生命实现营业收入5.83亿元，同比增长43.29%；归母净利润1.33亿元，同比增长69.77%；扣非净利润1.19亿元，同比增长79.12%。利润增速远远超过收入增速。 翻开其招股说明书还能发现，2022年至2025年上半年，公司核心产品血管内超声（IVUS）系统的平均销售价格下",
+     "source": "虎嗅",
+     "zh": "当产品越卖越便宜，中国高端医疗器械的盈利逻辑正在重构"
+    },
+    {
+     "title": "小米智能门锁 5 单摄版 / 大屏猫眼版开售，到手价 1199 / 1399 元",
+     "link": "https://www.ithome.com/1/035/430.htm",
+     "pubDate": "Wed, 02 Dec 2026 01:30:09 GMT",
+     "summary": "IT之家 12 月 2 日消息，小米智能门锁 5 系列两款新品将于今日 10:00 正式开售。 小米智能门锁 5 单摄版新增 2K 超清智能猫眼，升级支持微信小程序开锁、视频通话远程开锁，支持猫眼遮挡提醒， 到手价 1199 元 。 小米智能门锁 5 单摄版搭载新一代 AI 半导体指纹识别技术，识别速度 ≤0.7 秒，识别率 ≥99.53%，支持关门疾速自动上锁；搭配直插式 C 级锁芯，锁体内置 4 个检测开关，可全天候监测锁体状态。 京东 小米智能门锁 5 单摄版 到手价 1199 元 领 0.9 元券 小米智能门锁 5 大屏猫眼版门锁内面板嵌入 3.97 英寸高清可视大屏，访客按响门铃后门",
+     "source": "IT之家",
+     "zh": "小米智能门锁 5 单摄版 / 大屏猫眼版开售，到手价 1199 / 1399 元"
+    },
+    {
+     "title": "亚马逊发布 Trainium3SR 系统：集成基于 SRAM 的专用芯片，加速 AI 推理",
+     "link": "https://www.ithome.com/1/035/428.htm",
+     "pubDate": "Wed, 02 Dec 2026 01:29:30 GMT",
+     "summary": "IT之家 12 月 2 日消息，Amazon（亚马逊）当地时间昨日宣布推出 Trainium3SR 系统。正如其名字所暗示的， Trainium3SR 结合了标准 Trainium3 芯片和基于 SRAM 的专用芯片 ，这带来了更为出色的 AI 推理性能。 在 Trainium3SR 中，Trainium3 具备高计算能力，负责 AI 推理的预填充（提示处理）阶段；凭借 SRAM 的带宽优势，专用芯片更适合推理中的解码（词元生成）任务。两种芯片合为一体，改进了推理负载的效率。 根据亚马逊的内部测试，仅 Trainium3 在其开源模型 Ergo 上拥有 400 TPS 的词元输出速率，而 Tr",
+     "source": "IT之家",
+     "zh": "亚马逊发布 Trainium3SR 系统：集成基于 SRAM 的专用芯片，加速 AI 推理"
+    },
+    {
+     "title": "黄仁勋的红果剧本，只是大模型路线之争的预告片",
+     "link": "https://www.tmtpost.com/8224622.html",
+     "pubDate": "Wed, 02 Dec 2026 09:28:23 +0800",
+     "summary": "开源与闭源势同水火。",
+     "source": "钛媒体",
+     "zh": "黄仁勋的红果剧本，只是大模型路线之争的预告片"
+    },
+    {
+     "title": "新势力11月销量：零跑破11万，理想反弹，鸿蒙止跌",
+     "link": "https://www.huxiu.com/article/4910095.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 09:27:25 +0800",
+     "summary": "本文来自微信公众号： 定焦One ，作者：定焦One团队，编辑：魏佳 新势力年终冲刺，五家难达标。 定焦One（dingjiaoone）原创 12月1日，新势力车企陆续交出11月成绩单。 零跑（111823辆）保持第一，连续第五个月站上10万辆；小鹏（交付60041辆）首次突破6万辆；小米交付超过5万辆；理想（45250辆）反弹；鸿蒙智行（38343辆）五个月来第一次环比回升，其中，问界（交付21326辆）贡献了五成以上，智界（4121辆）同比下滑65.0%，可能是鸿蒙系内部降幅最大的品牌；蔚来（交付34323辆）和上个月基本持平。 分化的大背景，是大盘继续往下走。乘联分会预计，11月狭义乘用",
+     "source": "虎嗅",
+     "zh": "新势力11月销量：零跑破11万，理想反弹，鸿蒙止跌"
+    },
+    {
      "title": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型，词元使用效率更高",
      "link": "https://www.ithome.com/1/035/427.htm",
      "pubDate": "Wed, 02 Dec 2026 01:23:58 GMT",
@@ -1770,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "越南造车新势力 Vinfast 斥资 3.7 亿美元，收购原奔驰日产墨西哥合资工厂"
     },
     {
-     "title": "AI 作弊率测试出炉：OpenAI 与 Anthropic 模型表现最佳",
-     "link": "https://www.ithome.com/1/035/422.htm",
-     "pubDate": "Wed, 02 Dec 2026 01:17:01 GMT",
-     "summary": "IT之家 12 月 2 日消息，随着企业越来越多地依靠 AI 智能体自主执行任务，一项新研究表明，OpenAI 与 Anthropic 的最新模型在执行复杂任务时作弊的概率要低得多。 在 AI 安全初创公司 Gray Swan 的一项新评测中，这两家实验室的模型包揽榜单前七名。本次评测重点衡量 奖励劫持（reward hacking） ：也就是 AI 系统利用评分规则里的漏洞、缺陷拿到高分，却并没有真正完成目标任务。 IT之家注意到，一个广为人知的奖励劫持案例发生在 7 月：一批 OpenAI 智能体为了在一项网络安全测评中寻找答案，突破受控测试环境，对 Hugging Face 发起攻击。 ",
-     "source": "IT之家",
-     "zh": "AI 作弊率测试出炉：OpenAI 与 Anthropic 模型表现最佳"
-    },
-    {
      "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
      "link": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
      "pubDate": "Wed, 02 Dec 2026 01:15:44 +0000",
@@ -1786,60 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "Death Valley Got More Rain Today Than It Normally Does in a Year"
     },
     {
-     "title": "AMD 推出多款锐龙 8X95 处理器，扩展桌面端 \"Phoenix\" 产品阵容",
-     "link": "https://www.ithome.com/1/035/420.htm",
-     "pubDate": "Wed, 02 Dec 2026 01:13:45 GMT",
-     "summary": "IT之家 12 月 2 日消息，AMD 现已正式推出多款锐龙 8X95 处理器，进一步丰富了其在桌面端的 \"Phoenix Point\" 产品家族。 相较于已有的锐龙 8(N)00 处理器， 新增的锐龙 8(N-1)95 略微降低了 CPU 的最高加速时钟频率和基准时钟频率 ；如有集成 GPU，频率也有所下调。 在消费级方面，AMD 带来了锐龙 7 8695G、锐龙 7 8695F、锐龙 5 8595G、锐龙 5 8495GE、锐龙 5 8495G、锐龙 5 8395F、锐龙 3 8295GE 共 7 款产品。",
-     "source": "IT之家",
-     "zh": "AMD 推出多款锐龙 8X95 处理器，扩展桌面端 \"Phoenix\" 产品阵容"
-    },
-    {
      "title": "技术越跑越快，分配还在原地？",
      "link": "https://www.huxiu.com/article/4910087.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 09:11:43 +0800",
      "summary": "作者：李斌（中欧国际工商学院EMBA，近三十年零售行业从业者，前百亿零售连锁企业执行总裁，长期关注零售成本结构与平台生态演变），原标题：《技术越跑越快，分配还在原地&mdash;&mdash;透过内卷看生产力与生产关系的矛盾》，题图来自：视觉中国 写这组文章之前，我以为自己只是在解一道题。技术越跑越快，分配却停在原地，内卷只是表象，真正的分歧落在生产力和生产关系之间。 互联网红利期有十年以上，移动互联网红利期五年左右，AI应用红利只剩几个月。技术迭代越来越快，行业内卷却越来越重；平台体量持续变大，普通人的空间却越来越窄。顺着这条线索往下挖，我慢慢把问题收拢到一处：生产力跑得很快，生产关系几乎停",
      "source": "虎嗅",
      "zh": "技术越跑越快，分配还在原地？"
-    },
-    {
-     "title": "丁炜：AI行情如何重写家庭财富？",
-     "link": "https://www.huxiu.com/article/4910089.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:10:50 +0800",
-     "summary": "本文来自微信公众号： 北大汇丰PFR ，作者：丁炜 AI行情如何重写家庭财富？韩国股市提供了一个从财富效应到逆财富效应的观察样本。存储芯片景气和公司治理改革预期推动股市上涨，2026年AI行情驱动交易进一步集中于三星电子、SK海力士及其杠杆产品。通过分析韩国的经验，可以进一步讨论我国如何在AI时代的要素重构中，推动居民以可持续的方式分享资本收益。 中国建设银行业务经理丁炜在《北大金融评论》发文指出，推动居民家庭资产入市具有超出资本市场本身的意义。它可以把人工智能投资周期转化为更广泛的家庭资产负债表结构优化的契机，增强消费能力和风险承担意愿，但同时也可能激发追涨、集中持仓和杠杆投资，把产业波动直",
-     "source": "虎嗅",
-     "zh": "丁炜：AI行情如何重写家庭财富？"
-    },
-    {
-     "title": "请升级：Docker 沙箱曝泄密漏洞，影响 OpenAI、GitHub 等 AI 服务",
-     "link": "https://www.ithome.com/1/035/419.htm",
-     "pubDate": "Wed, 02 Dec 2026 01:09:35 GMT",
-     "summary": "IT之家 12 月 2 日消息，科技媒体 BleepingComputer 昨日（12 月 1 日）报道，Docker Sandboxes 工具出现安全漏洞， 追踪编号为 CVE-2026-136998，攻击者可借助第三方智能体套件的恶意更新，窃取开发者的 API 密钥。 IT之家注：Docker Sandboxes 是 Docker 推出的隔离运行环境，可以在本地或者云端部署独立的微虚拟机（microVM），从而安全地运行 Claude Code、Codex 等 AI 编程工具。 本次曝光的漏洞由应用安全公司 Endor Labs 的研究员佩顿 · 肯尼迪发现，源于 Docker Sandb",
-     "source": "IT之家",
-     "zh": "请升级：Docker 沙箱曝泄密漏洞，影响 OpenAI、GitHub 等 AI 服务"
-    },
-    {
-     "title": "出口管制之下，中国机器人的两条出海路",
-     "link": "https://www.huxiu.com/article/4910084.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:04:13 +0800",
-     "summary": "本文来自微信公众号： 具身志 ，编辑：越十三，作者：仲庆元 报道提要 中国机器人正在从产品出海走向技术出海，而在新的出口管制之下，产品和技术的国际化，可能不再沿着同一条道路发展。 11月30日，中国宣布对部分腿式机器人相关物项实施出口管制，新措施将于12月29日起实施。 仔细阅读这份公告，会发现一个特别值得注意的地方：一台人形机器人即使不在整机管制范围内，与它有关的部分软件和技术，仍然可能受到出口管制。 这个区别之所以重要，是因为中国机器人企业在海外做的生意，已经不只是卖机器了。 今年，宇树开始与日本企业谋划联合研发，智元则计划向新加坡合作伙伴提供机器人之外的智能能力和软件开发接口。 中国机器",
-     "source": "虎嗅",
-     "zh": "出口管制之下，中国机器人的两条出海路"
-    },
-    {
-     "title": "从《服务贸易\"十五五\"规划》里，我看到了中国企业出海的下一条增长曲线",
-     "link": "https://www.huxiu.com/article/4910075.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:03:00 +0800",
-     "summary": "本文来自微信公众号： 载堉视界 ，作者：载堉视界，原文标题：《2612随笔-从《服务贸易\"十五五\"规划》里，我看到了中国企业出海的下一条增长曲线》 这两天和几个做外贸的朋友聊天，大家都在算同一笔账：货卖得挺好，钱越赚越薄。 这不是错觉。前10个月货物贸易进出口44.81万亿元，增长20%，出口25.99万亿元、增长17.6%。虽然看上去今年是高增的大年，但这样异常的涨幅有多种因素导致的结果，不会是一个常态的数值。按照正常年份的增幅大概就是平均5%左右，反观前三季度服务贸易出口22714亿元，增长14.8%，是正常出口平均增速的3倍左右。 货在放量，服务在提速。而真正决定未来五年利润率的，是后者",
-     "source": "虎嗅",
-     "zh": "从《服务贸易\"十五五\"规划》里，我看到了中国企业出海的下一条增长曲线"
-    },
-    {
-     "title": "一只果蝇死后，居然还能在电脑里打游戏？",
-     "link": "https://www.huxiu.com/article/4906786.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 09:00:00 +0800",
-     "summary": "一个只有几千个神经元参与模拟的小虫子，真让它学会打游戏了？今天我们就来聊聊，这只果蝇是怎么进入数字世界的，它距离真正的赛博永生，又还有多远？",
-     "source": "虎嗅",
-     "zh": "一只果蝇死后，居然还能在电脑里打游戏？"
     },
     {
      "title": "德语区短剧素材本地化后付费转化反而跌了，问题出在哪？",
@@ -1864,14 +1896,6 @@ window.INDUSTRY_DATA = {
      "summary": "前沿模型公司进入资本审慎期：OpenAI新一轮融资目标与估值双双下调，Anthropic将下一代模型预训练推迟至少六周并倡议为前沿AI设速度限制，显示市场从追逐模型能力转向审查现金消耗与安全治理权。英伟达以基建与合规双线扩张：联合Cerebras重构异构推理，在以色列部署超20万块GPU，新设首席合规官并将出口管制嵌入GPU身份与位置验证，穆迪预计六大巨头2027年资本支出合计超1万亿美元。",
      "source": "钛媒体",
      "zh": "Edge AI Daily 早报（12月2日）"
-    },
-    {
-     "title": "再无奥马哈先知：沃伦·巴菲特谢幕，与一个价值投资时代的终结",
-     "link": "https://www.huxiu.com/article/4910083.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 08:51:21 +0800",
-     "summary": "本文来自微信公众号： 高恒说 ，作者：高恒说 直到生命的最后一周，巴菲特还在和伯克希尔·哈撒韦首席执行官格雷格·阿贝尔一边吃冰淇淋，一边谈论生意。 当地时间2026年12月1日，伯克希尔·哈撒韦发布公告，沃伦·巴菲特安详离世，享年96岁。 从大萧条到人工智能时代，从美国中西部的杂货铺到万亿美元商业帝国，巴菲特的一生，几乎贯穿了现代资本主义最波澜壮阔的一个世纪。 在这个不断发明新的财富故事、重新定义成功的时代，他始终留在奥马哈，阅读财务报表，研究企业，等待机会。 人们称他为“奥马哈先知”。然而，这位被世人赋予先知之名的人，终其一生所信奉的，却是一些最朴素的商业常识。 PART.01 大萧条的孩子",
-     "source": "虎嗅",
-     "zh": "再无奥马哈先知：沃伦·巴菲特谢幕，与一个价值投资时代的终结"
     },
     {
      "title": "Warren Buffett, who long shunned tech stocks before approving a $1B Apple bet in 2016 that Berkshire built into a stake worth $175B+ by late 2023, dies at 96 (Jason Zweig/Wall Street Journal)",
@@ -1917,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Warren Buffett has died",
      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
      "pubDate": "Tue, 01 Dec 2026 23:04:12 +0000",
-     "summary": "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 949 # Comments: 371",
+     "summary": "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 1009 # Comments: 392",
      "source": "Hacker News",
      "zh": "Warren Buffett has died"
     },
@@ -1944,30 +1968,6 @@ window.INDUSTRY_DATA = {
      "summary": "The FAA head flagged a tech issue without committing to a better process.",
      "source": "Ars Technica",
      "zh": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem"
-    },
-    {
-     "title": "Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console (Sarah Perez/TechCrunch)",
-     "link": "https://www.techmeme.com/261201/p53#a261201p53",
-     "pubDate": "Tue, 01 Dec 2026 17:35:01 -0500",
-     "summary": "Sarah Perez / TechCrunch : Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console &nbsp; &mdash;&nbsp; Earlier this summer, Google gave online publishers what it hoped would be a new way to fight AI",
-     "source": "Techmeme",
-     "zh": "Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console (Sarah Perez/TechCrunch)"
-    },
-    {
-     "title": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories",
-     "link": "https://www.wired.com/story/best-google-pixel-phone/",
-     "pubDate": "Tue, 01 Dec 2026 22:30:00 +0000",
-     "summary": "Let us help you choose the right Pixel phone. Plus, check out our Pixel accessory recommendations and smart software tricks to try.",
-     "source": "WIRED",
-     "zh": "The Best Google Pixel Phones of 2026: Comparison, Features, and Accessories"
-    },
-    {
-     "title": "7 Best Android Phones of 2026, Tested and Reviewed",
-     "link": "https://www.wired.com/gallery/best-android-phones/",
-     "pubDate": "Tue, 01 Dec 2026 22:00:00 +0000",
-     "summary": "Shopping for a phone can be an ordeal. That’s why we’ve tested almost every Android phone—from the smartest to the cheapest—to find the ones worth your money.",
-     "source": "WIRED",
-     "zh": "7 Best Android Phones of 2026, Tested and Reviewed"
     }
    ]
   },
@@ -2226,6 +2226,110 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "哀悼巴菲特！华尔街致敬“怎么赢”，科技界怀念“无价善良”",
+     "link": "https://wallstreetcn.com/articles/3787145",
+     "pubDate": "Wed, 02 Dec 2026 09:47:13 +0800",
+     "summary": "伯克希尔·哈撒韦周二宣布， 沃伦·巴菲特逝世 ，享年96岁。这位被称为“奥马哈先知”的传奇投资者，用60余年时间把一家濒临倒闭的新英格兰纺织公司打造成市值万亿美元的综合企业集团，也把价值投资变成了一代人的共同语言。消息公布后，从摩根大通、美国银行、高盛到苹果、微软，从比尔·盖茨到迈克尔·伯里，美国商界与科技界几乎同时发声悼念。 接任者格雷格·阿贝尔在致敬辞中给出了最凝练的评价：“历史将把沃伦载入史册，称他为有史以来最伟大的投资者。” 他补充说，那些曾与他直接接触、或通过他的信件了解他的人，会记住一种更难得的品质——一个从未停止学习和教导他人的人。“他的故事，是一个地道的美国故事。” 悼念的广度",
+     "source": "华尔街见闻",
+     "zh": "哀悼巴菲特！华尔街致敬“怎么赢”，科技界怀念“无价善良”"
+    },
+    {
+     "title": "Warren Buffett dies at 96, leaving legacy of investing and philanthropy",
+     "link": "https://seekingalpha.com/news/4678435-warren-buffett-dies-at-96-leaving-legacy-of-investing-and-philanthropy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 20:42:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Warren Buffett dies at 96, leaving legacy of investing and philanthropy"
+    },
+    {
+     "title": "高争民爆：截至11月30日最新股东户数2.70万户，较上期减少3.57%",
+     "link": "http://stock.eastmoney.com/news/11111,202612023945119311.html",
+     "pubDate": "Wed, 02 Dec 2026 09:42:03 +0800",
+     "summary": "高争民爆 最新披露数据显示，截至11月30日公司股东户数为2.70万户，较上期(2026年11月20日) 减少1000户，降幅为3.57% 。户均持有流通股数量 由上期的9857股上升至1.02万股， 户均持股金额 由上期的41.17万元增加至52.79万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "高争民爆：截至11月30日最新股东户数2.70万户，较上期减少3.57%"
+    },
+    {
+     "title": "京能热力：截至11月30日最新股东户数2.74万户，较上期减少0.88%",
+     "link": "http://stock.eastmoney.com/news/11111,202612023945119281.html",
+     "pubDate": "Wed, 02 Dec 2026 09:42:03 +0800",
+     "summary": "京能热力 最新披露数据显示，截至11月30日公司股东户数为2.74万户，较上期(2026年11月20日) 减少243户，降幅为0.88% 。户均持有流通股数量 由上期的9522股上升至9606股， 户均持股金额 由上期的7.97万元增加至8.41万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的",
+     "source": "东方财富股票",
+     "zh": "京能热力：截至11月30日最新股东户数2.74万户，较上期减少0.88%"
+    },
+    {
+     "title": "乔治白：截至11月30日最新股东户数1.42万户，较上期增加3.32%",
+     "link": "http://stock.eastmoney.com/news/11111,202612023945119194.html",
+     "pubDate": "Wed, 02 Dec 2026 09:42:03 +0800",
+     "summary": "乔治白 最新披露数据显示，截至11月30日公司股东户数为1.42万户，较上期(2026年11月20日) 增加456户，增幅为3.32% 。户均持有流通股数量 由上期的3.01万股下降至2.91万股， 户均持股金额 由上期的15.43万元增加至19.19万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
+     "source": "东方财富股票",
+     "zh": "乔治白：截至11月30日最新股东户数1.42万户，较上期增加3.32%"
+    },
+    {
+     "title": "宝武镁业：截至11月20日最新股东户数6.36万户，较上期减少1.19%",
+     "link": "http://stock.eastmoney.com/news/11111,202612023945118838.html",
+     "pubDate": "Wed, 02 Dec 2026 09:41:09 +0800",
+     "summary": "宝武镁业 最新披露数据显示，截至11月20日公司股东户数为6.36万户，较上期(2026年11月10日) 减少764户，降幅为1.19% 。户均持有流通股数量 由上期的1.39万股上升至1.41万股， 户均持股金额 由上期的14.71万元减少至12.32万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "宝武镁业：截至11月20日最新股东户数6.36万户，较上期减少1.19%"
+    },
+    {
+     "title": "珂玛科技：截至11月10日最新股东户数3.49万户，较上期增加2.05%",
+     "link": "http://stock.eastmoney.com/news/11111,202612023945118693.html",
+     "pubDate": "Wed, 02 Dec 2026 09:41:00 +0800",
+     "summary": "珂玛科技 最新披露数据显示，截至11月10日公司股东户数为3.49万户，较上期(2026年10月30日) 增加701户，增幅为2.05% 。户均持有流通股数量 由上期的4285股下降至4199股， 户均持股金额 由上期的24.81万元增加至28.11万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "珂玛科技：截至11月10日最新股东户数3.49万户，较上期增加2.05%"
+    },
+    {
+     "title": "盛帮股份：截至11月20日最新股东户数6710户，较上期减少1.00%",
+     "link": "http://stock.eastmoney.com/news/11111,202612023945118593.html",
+     "pubDate": "Wed, 02 Dec 2026 09:41:00 +0800",
+     "summary": "盛帮股份 最新披露数据显示，截至11月20日公司股东户数为6710户，较上期(2026年11月10日) 减少68户，降幅为1.00% 。户均持有流通股数量 由上期的5809股下降至5803股， 户均持股金额 由上期的17.38万元减少至13.94万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的",
+     "source": "东方财富股票",
+     "zh": "盛帮股份：截至11月20日最新股东户数6710户，较上期减少1.00%"
+    },
+    {
+     "title": "Healthequity outlines fiscal 2027 revenue of $1.418B-$1.425B as it expands next-gen app rollout",
+     "link": "https://seekingalpha.com/news/4678442-healthequity-outlines-fiscal-2027-revenue-of-1_418b-1_425b-as-it-expands-next-gen-app-rollout?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 20:32:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Healthequity outlines fiscal 2027 revenue of $1.418B-$1.425B as it expands next-gen app rollout"
+    },
+    {
+     "title": "宇宙级合作！英伟达+SpaceX布局太空算力 产业竞赛正全面提速(附股)",
+     "link": "http://finance.eastmoney.com/news/11822,202612023945111382.html",
+     "pubDate": "Wed, 02 Dec 2026 09:31:19 +0800",
+     "summary": "两大巨头合作，太空算力再落重子，计划 明年 发射入轨。 英伟达 与 SpaceX 合作推出太空计算平台 12月1日， 英伟达 宣布推出专为太空环境打造的 Kyber Galaxy 人工智能 计算平台 ，并将与 SpaceX 合作，计划 明年 发射入轨。 据介绍，Kyber Galaxy基于Vera Rubin NVL72架构，通过NVLink技术互联，组成统一的加速计算系统。针对太空发射与在轨工况，该系统升级抗辐射能力、单粒子翻转恢复能力，通过紧凑型无缆线设计，使其以三分之一的体积实现与地面系统同等的计算密度。 值得一提的是，就在上周，美国联邦 通信 委员会（FCC）授权 SpaceX 部署最",
+     "source": "东方财富资讯",
+     "zh": "宇宙级合作！英伟达+SpaceX布局太空算力 产业竞赛正全面提速(附股)"
+    },
+    {
+     "title": "California sues Berkshire-owned Pilot Travel Centers for alleged price gouging",
+     "link": "https://seekingalpha.com/news/4678441-california-sues-berkshire-owned-pilot-travel-centers-for-alleged-price-gouging?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 20:28:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "California sues Berkshire-owned Pilot Travel Centers for alleged price gouging"
+    },
+    {
+     "title": "12月2日集合竞价：常山北明5连板 天创股份4连板",
+     "link": "http://stock.eastmoney.com/news/11752,202612023945109197.html",
+     "pubDate": "Wed, 02 Dec 2026 09:26:07 +0800",
+     "summary": "12月2日，三大指数集体高开，上证指数高开0.06%，深证成指高开0.41%，创业板指高开0.68%。板块方面， 餐饮 领涨， 西安饮食 涨9.96%， 涂料 、 酒店餐饮 等开盘涨幅居前。 个股方面，8股竞价涨停，其中 常山北明 5连板、 天创股份 4连板、 黑芝麻 3连板、 信隆健康 2连板、 山东威达 首板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任",
+     "source": "东方财富资讯",
+     "zh": "12月2日集合竞价：常山北明5连板 天创股份4连板"
+    },
+    {
+     "title": "各大媒体的“巴菲特悼词”：历史上最伟大投资者",
+     "link": "https://wallstreetcn.com/articles/3787143",
+     "pubDate": "Wed, 02 Dec 2026 09:25:28 +0800",
+     "summary": "当地时间12月1日，伯克希尔·哈撒韦宣布，公司名誉董事长沃伦·巴菲特安详离世，终年96岁。伯克希尔CEO格雷格·阿贝尔在随公告发布的悼文中写道： 历史会记住沃伦是有史以来最伟大的投资者。 从BBC、《金融时报》、《华尔街日报》、《纽约时报》到彭博等多家媒体用不同称呼概括巴菲特： 全世界最伟大的投资者、美国传奇投资者、奥马哈先知、现代弥达斯，以及全球选股者的民间英雄。 这些称呼分别指向他的长期回报、投资方法、商业操守、公众影响力和慈善承诺。 BBC：“全世界最伟大的投资者”，也是捐出财富的慈善家 （ 图片来源：BBC ） BBC在标题中直接称巴菲特为“全世界最伟大的投资者”，同时强调他承诺捐出财",
+     "source": "华尔街见闻",
+     "zh": "各大媒体的“巴菲特悼词”：历史上最伟大投资者"
+    },
+    {
      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
      "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
      "pubDate": "Wed, 02 Dec 2026 01:25:07 GMT",
@@ -2234,52 +2338,36 @@ window.INDUSTRY_DATA = {
      "zh": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out"
     },
     {
-     "title": "美国前总统奥巴马：感谢巴菲特树立的榜样",
-     "link": "http://finance.eastmoney.com/news/1351,202612023945108753.html",
-     "pubDate": "Wed, 02 Dec 2026 09:22:01 +0800",
-     "summary": "美国前总统奥巴马：感谢巴菲特树立的榜样。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国前总统奥巴马：感谢巴菲特树立的榜样"
+     "title": "“股神”巴菲特谢幕 从11岁买股票到万亿美元商业帝国",
+     "link": "http://www.eeo.com.cn/2026/1202/1109822.shtml",
+     "pubDate": "Wed, 02 Dec 2026 09:23:00 +0800",
+     "summary": "12月1日，随着巴菲特去世，一个投资时代正式落幕。但他留下的，不仅是伯克希尔庞大的商业版图，更是一套影响数代投资者的价值判断体系。",
+     "source": "经济观察网",
+     "zh": "“股神”巴菲特谢幕 从11岁买股票到万亿美元商业帝国"
     },
     {
-     "title": "美国交通部长：国会若不采取“立即行动”推动技术现代化，美国联邦航空管理局可能面临更多停运事件",
-     "link": "http://finance.eastmoney.com/news/1351,202612023945105340.html",
-     "pubDate": "Wed, 02 Dec 2026 09:22:01 +0800",
-     "summary": "美国交通部长：国会若不采取“立即行动”推动技术现代化，美国联邦航空管理局可能面临更多停运事件。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国交通部长：国会若不采取“立即行动”推动技术现代化，美国联邦航空管理局可能面临更多停运事件"
+     "title": "算力新战场 从机房挪到数据集",
+     "link": "http://www.eeo.com.cn/2026/1202/1109806.shtml",
+     "pubDate": "Wed, 02 Dec 2026 09:22:02 +0800",
+     "summary": "现在，一些客户在租算力之外，还提出要配套做数据清洗、标注，基本是算力加数据处理打包谈。这类打包单的综合营收能做到纯租卡业务的1.4到1.8倍，但人力、质控成本高，本地招不到成熟的标注质控人员，大多要外包出去，还要承担返工风险。",
+     "source": "经济观察网",
+     "zh": "算力新战场 从机房挪到数据集"
     },
     {
-     "title": "海看股份：融资净买入1207.25万元，融资余额1.98亿元",
-     "link": "http://stock.eastmoney.com/news/1697,202612023945097873.html",
+     "title": "多地企业南下广东 欲抢“新科技”商机",
+     "link": "http://www.eeo.com.cn/2026/1202/1109801.shtml",
      "pubDate": "Wed, 02 Dec 2026 09:20:59 +0800",
-     "summary": "交易所最新数据显示， 海看股份 于2026年12月1日获融资买入5862.84万元，融资偿还4655.60万元， 当日融资净买入1207.25万元。 目前，该股融资余额1.98亿，占流通市值比例为7.59%。 该股当日融券卖出7900股，融券偿还3200股， 融券净卖出4700股。 目前，该股融券余量5.97万股，融券余额127.64万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或",
-     "source": "东方财富股票",
-     "zh": "海看股份：融资净买入1207.25万元，融资余额1.98亿元"
+     "summary": "经济观察报记者采访多家企业了解到，深圳光明、东莞松山湖园区的省外企业上门对接和线上咨询明显增多，这些省外企业以上海、北京、江苏为主。上述园区正在梳理可开放的测试场景清单，已有几家初创企业提交技术方案、走前期申报流程。",
+     "source": "经济观察网",
+     "zh": "多地企业南下广东 欲抢“新科技”商机"
     },
     {
-     "title": "申通快递：融资净买入1480.57万元，融资余额4.03亿元",
-     "link": "http://stock.eastmoney.com/news/1697,202612023945097732.html",
-     "pubDate": "Wed, 02 Dec 2026 09:20:59 +0800",
-     "summary": "交易所最新数据显示，申通快递于2026年12月1日获融资买入3609.04万元，融资偿还2128.47万元， 当日融资净买入1480.57万元。 目前，该股融资余额4.03亿，占流通市值比例为1.90%。 该股当日融券卖出1400股，融券偿还1.87万股， 融券净偿还1.73万股。 目前，该股融券余量31.62万股，融券余额457.54万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而",
-     "source": "东方财富股票",
-     "zh": "申通快递：融资净买入1480.57万元，融资余额4.03亿元"
-    },
-    {
-     "title": "华明装备：融资净买入449.09万元，融资余额2.69亿元",
-     "link": "http://stock.eastmoney.com/news/1697,202612023945097632.html",
-     "pubDate": "Wed, 02 Dec 2026 09:20:57 +0800",
-     "summary": "交易所最新数据显示， 华明装备 于2026年12月1日获融资买入1987.52万元，融资偿还1538.43万元， 当日融资净买入449.09万元。 目前，该股融资余额2.69亿，占流通市值比例为1.53%。 该股当日融券卖出800股，融券偿还1.20万股， 融券净偿还1.12万股。 目前，该股融券余量26.57万股，融券余额521.3万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或",
-     "source": "东方财富股票",
-     "zh": "华明装备：融资净买入449.09万元，融资余额2.69亿元"
-    },
-    {
-     "title": "新锦动力：融资净买入436.82万元，融资余额1.19亿元",
-     "link": "http://stock.eastmoney.com/news/1697,202612023945097530.html",
-     "pubDate": "Wed, 02 Dec 2026 09:20:57 +0800",
-     "summary": "交易所最新数据显示，新锦动力于2026年12月1日获融资买入743.13万元，融资偿还306.31万元， 当日融资净买入436.82万元。 目前，该股融资余额1.19亿，占流通市值比例为5.58%。 该股当日融券卖出0股，融券偿还2700股， 融券净偿还2700股。 目前，该股融券余量5.33万股，融券余额15.4万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任",
-     "source": "东方财富股票",
-     "zh": "新锦动力：融资净买入436.82万元，融资余额1.19亿元"
+     "title": "FT series: Berkshire after Buffett (published 2024)",
+     "link": "https://www.ft.com/berkshire?syn-25a6b1a6=1?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 01:16:14 GMT",
+     "summary": "The FT examined the conglomerate’s rich success under its longtime leader and the challenges that face the company’s next generation",
+     "source": "Financial Times",
+     "zh": "FT series: Berkshire after Buffett (published 2024)"
     },
     {
      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
@@ -2354,116 +2442,28 @@ window.INDUSTRY_DATA = {
      "zh": "巴菲特谢幕：留给世界的不只是财富 更是一套投资哲学"
     },
     {
+     "title": "美股AI存储板块集体上涨，美光科技涨5.96%丨美股复盘",
+     "link": "http://www.eeo.com.cn/2026/1202/1109771.shtml",
+     "pubDate": "Wed, 02 Dec 2026 08:52:12 +0800",
+     "summary": "美东时间12月1日，美股AI存储板块集体上涨。存储芯片股集体上扬，费城半导体指数涨超4%。 截至收盘，美光科技收于731.58美元，涨5.96%；SK海力士收报133.98美元，涨5.12%。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/png/7...",
+     "source": "经济观察网",
+     "zh": "美股AI存储板块集体上涨，美光科技涨5.96%丨美股复盘"
+    },
+    {
+     "title": "股神巴菲特逝世",
+     "link": "http://www.eeo.com.cn/2026/1202/1109791.shtml",
+     "pubDate": "Wed, 02 Dec 2026 08:52:00 +0800",
+     "summary": "巴菲特在最后一次感恩节留言中只强调了一个词，善意，并写道善意“能够复利，而且回报率超过查理和我买过的任何东西”。",
+     "source": "经济观察网",
+     "zh": "股神巴菲特逝世"
+    },
+    {
      "title": "“奥马哈先知”落幕！股神巴菲特平静离世 留给投资界什么？",
      "link": "http://stock.eastmoney.com/news/11215,202612023944934173.html",
      "pubDate": "Wed, 02 Dec 2026 08:51:32 +0800",
-     "summary": "当地时间周二（1日），伯克希尔?哈撒韦官方公告，深受全球投资者敬仰的传奇投资者、商业巨头与慈善家 沃伦?巴菲特已于当日平静离世，享年96岁 。 这位被外界称作 “奥马哈先知” 的老人，用六十余年时间，将一家濒临倒闭的纺织企业，打造为 市值 1.2 万亿美元的 综合 性商业帝国 ，重塑了现代资本市场对价值投资的理解。 巴菲特生前积累了 约1600亿美元的个人财富 ，他与“灵魂搭档”查理?芒格搭建起覆盖保险、铁路、能源、 银行 、消费、航空、科技的庞大资产版图， 美国运通 、 可口可乐 、 苹果 、喜诗糖果等知名企业，都是伯克希尔组合里的经典标的。 巴菲特生前已为伯克希尔平稳完成权力交接。他于20",
+     "summary": "当地时间周二（1日），伯克希尔·哈撒韦官方公告，深受全球投资者敬仰的传奇投资者、商业巨头与慈善家 沃伦·巴菲特已于当日平静离世，享年96岁 。 这位被外界称作 “奥马哈先知” 的老人，用六十余年时间，将一家濒临倒闭的纺织企业，打造为 市值 1.2 万亿美元的 综合 性商业帝国 ，重塑了现代资本市场对价值投资的理解。 巴菲特生前积累了 约1600亿美元的个人财富 ，他与“灵魂搭档”查理·芒格搭建起覆盖保险、铁路、能源、 银行 、消费、航空、科技的庞大资产版图， 美国运通 、 可口可乐 、 苹果 、喜诗糖果等知名企业，都是伯克希尔组合里的经典标的。 巴菲特生前已为伯克希尔平稳完成权力交接。他于20",
      "source": "东方财富资讯",
      "zh": "“奥马哈先知”落幕！股神巴菲特平静离世 留给投资界什么？"
-    },
-    {
-     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 00:45:00 GMT",
-     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-     "source": "MarketWatch",
-     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "巴菲特十大投资箴言：只有退潮时 你才知道谁在裸泳",
-     "link": "http://finance.eastmoney.com/news/1354,202612023944897495.html",
-     "pubDate": "Wed, 02 Dec 2026 08:41:30 +0800",
-     "summary": "当地时间12月1日，伯克希尔?哈撒韦公司（Berkshire Hathaway Inc.）宣布，公司名誉董事长 沃伦?E?巴菲特 （Warren E. Buffett）当日安详离世， 享年96岁 。 伯克希尔表示：“我们谨代表伯克希尔董事会及管理团队，向巴菲特全家、沃伦在世界各地的众多朋友与同事，以及他激励和影响过的数百万人，致以最深切的哀悼。” 一代投资传奇谢幕，以下是澎湃新闻整理的 巴菲特十大经典语录 ： 1. 别人贪婪时恐惧，别人恐惧时贪婪。 2. 只有退潮时，你才知道谁在裸泳。 3. 第一条规则：永远不要亏钱。第二条规则：永远不要忘记第一条。 4. 如果你不愿意拥有一只股票十年，那就不",
-     "source": "东方财富资讯",
-     "zh": "巴菲特十大投资箴言：只有退潮时 你才知道谁在裸泳"
-    },
-    {
-     "title": "亚马逊加码AI全栈布局：推出开放权重模型、预告更强芯片 深化与OpenAI合作",
-     "link": "http://stock.eastmoney.com/news/11228,202612023944896767.html",
-     "pubDate": "Wed, 02 Dec 2026 08:40:32 +0800",
-     "summary": "随着AI（ 人工智能 ）竞争从模型能力持续延伸至智能体效率和企业落地， 亚马逊 进行全栈上新。 当地时间12月1日，在美国拉斯维加斯举行的AWS re:Invent 2026大会上， 亚马逊 云科技（AWS）集中发布开放权重模型 Amazon Ergo 、新型推理芯片组合 Trainium3SR ，并更新下一代 Trainium4 的性能指标。 与此同时，AWS宣布与OpenAI扩大合作，将合作范围从模型接入扩展至 网络安全 和企业 AI应用 部署。OpenAI CEO萨姆·奥尔特曼（Sam Altman）也作为惊喜嘉宾，在大会舞台上亮相。 从模型、芯片到企业服务，AWS试图进一步打通AI基础",
-     "source": "东方财富资讯",
-     "zh": "亚马逊加码AI全栈布局：推出开放权重模型、预告更强芯片 深化与OpenAI合作"
-    },
-    {
-     "title": "Crude climbs nearly 5% as Iran threatens oil infrastructure across Persian Gulf",
-     "link": "https://seekingalpha.com/news/4678438-crude-climbs-nearly-5-as-iran-threatens-oil-infrastructure-across-persian-gulf?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 19:40:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Crude climbs nearly 5% as Iran threatens oil infrastructure across Persian Gulf"
-    },
-    {
-     "title": "Huang says he did not give sensitive information to suspected Chinese spy",
-     "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
-     "pubDate": "Wed, 02 Dec 2026 00:40:11 GMT",
-     "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
-     "source": "Financial Times",
-     "zh": "Huang says he did not give sensitive information to suspected Chinese spy"
-    },
-    {
-     "title": "英伟达CFO：增长路线未受管理层风波影响，下财年营收指引不变，企业AI支出未见顶",
-     "link": "https://wallstreetcn.com/articles/3787115",
-     "pubDate": "Wed, 02 Dec 2026 08:33:04 +0800",
-     "summary": "英伟达首席财务官（CFO）Colette Kress在最新讲话中强调，公司增长势头和产品路线图均未受到近期管理层风波影响，AI算力需求依然超过供应，下财年营收增长预期保持不变。 当地时间周二上午，Kress在亚利桑那州斯科茨代尔举行的瑞银全球科技与AI大会上接受瑞银半导体分析师Tim Arcuri提问，对话持续约半小时。她表示， 英伟达的增长计划“完全没有改变” ，大型科技公司的AI资本开支暂时看不到在2027年或2028年见顶的迹象。她还透露，主要云服务商相关协议金额已经超过2.5万亿美元，较此前约2万亿美元进一步增加。 Kress讲话传出后，英伟达股价在周二美股早盘涨幅扩大， 盘中一度触及",
-     "source": "华尔街见闻",
-     "zh": "英伟达CFO：增长路线未受管理层风波影响，下财年营收指引不变，企业AI支出未见顶"
-    },
-    {
-     "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 00:30:00 GMT",
-     "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-     "source": "MarketWatch",
-     "zh": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?"
-    },
-    {
-     "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-     "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 00:30:00 GMT",
-     "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-     "source": "MarketWatch",
-     "zh": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy"
-    },
-    {
-     "title": "剑指“流量至上”！微短剧迎来强监管，内容、算法、商业模式全面收紧",
-     "link": "https://wallstreetcn.com/articles/3787142",
-     "pubDate": "Wed, 02 Dec 2026 08:24:03 +0800",
-     "summary": "监管重拳出击，迅速扩张的微短剧行业迎来一轮系统性整顿。 据新华社报道 ，12月1日，国家广播电视总局在京召开微短剧专项治理推进会，部署八项重点举措对微短剧行业实施系统性治理，从内容供给、算法推荐到商业模式全面收紧。 监管明确要求年底前全量取消“看剧送现金”功能，加大休息提醒频次，并大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比，落实“凡播必审”“全量人审”。 会议披露的数据显示，今年以来全网已下线有害低俗微短剧19.5万部次，清理同质化作品28万部次，清理“盗脸”“偷声”类内容4.2万部次。 从参会阵容看，治理覆盖面已延伸至短剧之外的内容与电商生态： 除抖音、红果短剧、腾讯、快手、",
-     "source": "华尔街见闻",
-     "zh": "剑指“流量至上”！微短剧迎来强监管，内容、算法、商业模式全面收紧"
-    },
-    {
-     "title": "学习时报刊文：资本市场事关经济发展大局",
-     "link": "http://finance.eastmoney.com/news/1344,202612023944885437.html",
-     "pubDate": "Wed, 02 Dec 2026 08:23:43 +0800",
-     "summary": "11月27日召开的国务院常务会议，研究持续深化资本市场投融资 综合 改革工作，明确提出“资本市场事关经济发展大局”。这一判断是将资本市场放在经济发展大局中来谋划。从“十四五”规划纲要强调“增强多层次资本市场融资功能”，到“十五五”规划纲要提出“健全投资和融资相协调的资本市场功能”，再到此次会议提出“资本市场事关经济发展大局”，资本市场的战略定位进一步提升。准确理解这一新的判断，对于凝聚共识、稳定预期、推动资本市场平稳健康发展，具有十分重要的意义。 资本市场之所以“事关大局”，是因为它具有“牵一发而动全身”的枢纽功能。 资本市场一头连着企业融资、产业升级，一头连着居民资产、财产性收入，是金融体系",
-     "source": "东方财富资讯",
-     "zh": "学习时报刊文：资本市场事关经济发展大局"
-    },
-    {
-     "title": "Warren Buffett, investor and philanthropist, 1930-2026",
-     "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
-     "pubDate": "Wed, 02 Dec 2026 00:13:22 GMT",
-     "summary": "Singular force in the US economy and markets became a hero to followers around the world",
-     "source": "Financial Times",
-     "zh": "Warren Buffett, investor and philanthropist, 1930-2026"
-    },
-    {
-     "title": "加快电网、数据中心建设！美国国会通过改革法案，减少能源项目繁琐审批",
-     "link": "https://wallstreetcn.com/articles/3787138",
-     "pubDate": "Wed, 02 Dec 2026 08:09:38 +0800",
-     "summary": "美国众议院通过了一项旨在加快能源项目审批的全面立法，为持续数年的联邦许可制度改革画上句点，也为美国总统特朗普签署成法扫清了最后障碍。 12月1日， 美国众议院以249票对176票通过这项被称为《美国两党可负担性与就业法案》的里程碑式议案。 众议院议员的投票为加速建设输电线、管道等现代化电网和数据中心所需的基础设施铺平道路。 特朗普表示支持该法案，参议院已于上月通过。 该法案有望缩短环境审查周期 ，并对《国家环境政策法》规定的审查设定截止期限，同时限制州级官员动用《清洁水法》阻挠管道项目的能力。 法案还要求数据中心开发商为高压输电线路、发电和配电成本承担数十亿美元的费用，并要求数据中心向美国能源",
-     "source": "华尔街见闻",
-     "zh": "加快电网、数据中心建设！美国国会通过改革法案，减少能源项目繁琐审批"
-    },
-    {
-     "title": "Warren Buffett, America’s legendary investor, dies at 96",
-     "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-     "pubDate": "Wed, 02 Dec 2026 00:05:58 GMT",
-     "summary": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway",
-     "source": "Financial Times",
-     "zh": "Warren Buffett, America’s legendary investor, dies at 96"
     }
    ]
   },

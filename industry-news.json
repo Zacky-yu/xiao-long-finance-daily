@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/3 02:52:15",
+ "generated_at": "2026/12/3 03:12:10",
  "recent_days": 7,
  "industries": [
   {
@@ -20,7 +20,7 @@
      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
      "pubDate": "Wed, 02 Dec 2026 16:55:23 +0000",
-     "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+     "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
      "source": "TechCrunch AI",
      "zh": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
     },
@@ -47,14 +47,6 @@
      "summary": "",
      "source": "Hugging Face",
      "zh": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You"
-    },
-    {
-     "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
-     "link": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
-     "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
-     "summary": "A practical, distribution-free way to make any model report its own uncertainty.",
-     "source": "KDnuggets",
-     "zh": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction"
     },
     {
      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
@@ -103,14 +95,6 @@
      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
      "source": "TechCrunch AI",
      "zh": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture"
-    },
-    {
-     "title": "10 GitHub Repositories to Master SQL for Data Science",
-     "link": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
-     "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
-     "summary": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, query performance tuning, and production analytics with dbt.",
-     "source": "KDnuggets",
-     "zh": "10 GitHub Repositories to Master SQL for Data Science"
     },
     {
      "title": "实测Qoder新功能：多个Bot互相挑刺，代码有问题直接打回重做",
@@ -247,6 +231,22 @@
      "summary": "",
      "source": "DeepMind",
      "zh": "CellGemma: Predicting cell responses to help accelerate cancer research"
+    },
+    {
+     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "pubDate": "Tue, 01 Dec 2026 16:58:29 +0000",
+     "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+     "source": "DeepMind",
+     "zh": "Accurate scientific data curation and citation verification with Google Antigravity"
+    },
+    {
+     "title": "OpenAI and AWS expand partnership at re:Invent",
+     "link": "https://openai.com/index/openai-aws-reinvent-2026",
+     "pubDate": "Tue, 01 Dec 2026 16:30:00 GMT",
+     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+     "source": "OpenAI",
+     "zh": "OpenAI and AWS expand partnership at re:Invent"
     }
    ]
   },
@@ -633,6 +633,22 @@
    "total": 5,
    "items": [
     {
+     "title": "Anker Cyber Week E10 whole-home backup system sale from exclusive $3,799, Hiboy DK1 electric kids dirt bike $300 low, more",
+     "link": "https://electrek.co/2026/12/02/anker-cyber-week-e10-whole-home-backup-system-hiboy-dk1-electric-kids-dirt-bike-more/",
+     "pubDate": "Wed, 02 Dec 2026 19:00:00 +0000",
+     "summary": "We’ve got Anker leading our GDs today, with its SOLIX Cyber Week Sale on the E10 Whole-Home Backup System units starting from an exclusive $3,799 , which is the next-best price behind Black Friday. There’s also the kid-ready Hiboy DK1 Electric Dirt Bike at a $300 low , the compact Greenworks 1,900 P",
+     "source": "Electrek",
+     "zh": "Anker Cyber Week E10 whole-home backup system sale from exclusive $3,799, Hiboy DK1 electric kids dirt bike $300 low, more"
+    },
+    {
+     "title": "Europe Just Reached An EV Milestone The U.S. Is Years Away From",
+     "link": "https://insideevs.com/news/817558/evs-outsell-gas-cars-europe/",
+     "pubDate": "Wed, 02 Dec 2026 18:56:40 +0000",
+     "summary": "Across the Atlantic, electric cars outsold gas vehicles over a full year for the first time ever.",
+     "source": "InsideEVs",
+     "zh": "Europe Just Reached An EV Milestone The U.S. Is Years Away From"
+    },
+    {
      "title": "The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month",
      "link": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-ends-next-month/",
      "pubDate": "Wed, 02 Dec 2026 18:48:38 +0000",
@@ -689,14 +705,6 @@
      "zh": "BMW’s Cheapest i3 In China Has A Battery Europe Doesn’t Get"
     },
     {
-     "title": "Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo",
-     "link": "https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/",
-     "pubDate": "Wed, 02 Dec 2026 14:17:49 +0000",
-     "summary": "Motional has removed the safety driver from its Hyundai Ioniq 5 robotaxis on Uber in Las Vegas. Starting today, Uber riders in the city can be matched with a Motional vehicle that has nobody behind the wheel. It’s a real comeback for a company that was on life support two years ago. And it lands jus",
-     "source": "Electrek",
-     "zh": "Hyundai’s Motional robotaxis go driverless on Uber in Vegas as Waymo goes solo"
-    },
-    {
      "title": "CPCA estimates China November NEV wholesale sales at 1.85 million as exports support growth",
      "link": "https://cnevpost.com/2026/12/02/cpca-estimates-china-nov-2026-nev-wholesale-1-85-million/",
      "pubDate": "Wed, 02 Dec 2026 14:04:23 +0000",
@@ -713,12 +721,12 @@
      "zh": "EV Drivers In Texas Can Charge For Free At Home. Here's How."
     },
     {
-     "title": "Used EVs Were More Likely To Have Problems. Gas Cars Had Worse Ones",
+     "title": "Used Gas Cars Have More Major Issues Than Used EVs: Study",
      "link": "https://insideevs.com/news/817517/uk-survey-gas-vs-ev/",
      "pubDate": "Wed, 02 Dec 2026 13:29:01 +0000",
-     "summary": "Gas cars had a slight edge in a UK owner survey. The ranking flipped when owners were asked how the faults affected driving.",
+     "summary": "According to a new study out of the UK, used EVs have more problems than used gas vehicles. But the gas cars see more severe issues.",
      "source": "InsideEVs",
-     "zh": "Used EVs Were More Likely To Have Problems. Gas Cars Had Worse Ones"
+     "zh": "Used Gas Cars Have More Major Issues Than Used EVs: Study"
     },
     {
      "title": "Tesla China November wholesale sales edge down 1.12% YoY to 85,729 as 11-month total tops full-year 2025",
@@ -769,14 +777,6 @@
      "zh": "The 2027 Volvo EX90 Ditches The Single-Motor Version"
     },
     {
-     "title": "The Lucid Gravity Just Went Over 600 Miles On One Charge. (By Driving Very Slowly)",
-     "link": "https://insideevs.com/news/817456/lucid-gravity-range-record/",
-     "pubDate": "Wed, 02 Dec 2026 08:11:06 +0000",
-     "summary": "The American electric SUV snatched the Guinness World Record from the Polestar 3, going over 600 miles on a single charge.",
-     "source": "InsideEVs",
-     "zh": "The Lucid Gravity Just Went Over 600 Miles On One Charge. (By Driving Very Slowly)"
-    },
-    {
      "title": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
      "link": "https://cnevpost.com/2026/12/02/chery-group-sales-nov-2026/",
      "pubDate": "Wed, 02 Dec 2026 07:46:29 +0000",
@@ -824,6 +824,14 @@
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "New Canadian Pipeline Would Export LNG from the Beaufort Sea",
+     "link": "https://oilprice.com/Energy/Natural-Gas/New-Canadian-Pipeline-Would-Export-LNG-from-the-Beaufort-Sea.html",
+     "pubDate": "Wed, 02 Dec 2026 13:00:00 -0600",
+     "summary": "The dream of a natural gas pipeline running across the Canadian Northwest Territories is being resurrected by an Alberta company, but critics say the project faces many obstacles before it turns into reality. Northern Dancer Energy is proposing a 1,430-kilometer high-pressure natural dry gas line th",
+     "source": "OilPrice",
+     "zh": "New Canadian Pipeline Would Export LNG from the Beaufort Sea"
+    },
     {
      "title": "Germany Moves to Give Offshore Wind Developers a Way Out of Costly Leases",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Moves-to-Give-Offshore-Wind-Developers-a-Way-Out-of-Costly-Leases.html",
@@ -889,12 +897,12 @@
      "zh": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes"
     },
     {
-     "title": "Oil Prices Climb Despite Crude Inventory Build",
-     "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Climb-Despite-Crude-Inventory-Build.html",
-     "pubDate": "Wed, 02 Dec 2026 09:39:00 -0600",
-     "summary": "Crude oil inventories in the United States saw an increase of 3.3 million barrels during the week ending November 27, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings commercial stockpiles to 422.2 million barrels, according to go",
-     "source": "OilPrice",
-     "zh": "Oil Prices Climb Despite Crude Inventory Build"
+     "title": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms",
+     "link": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/",
+     "pubDate": "Wed, 02 Dec 2026 10:46:32 -0500",
+     "summary": "&ldquo;The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,&rdquo;&nbsp;Rep. Josh Harder, D-Calif., told Utility Dive.",
+     "source": "Utility Dive",
+     "zh": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms"
     },
     {
      "title": "US module prices reach over $0.40/W after Section 232 rules",
@@ -911,6 +919,14 @@
      "summary": "They are building in the North but explored South Luzon sites first VIETNAMESE conglomerate Vingroup, the parent company of electric vehicle maker VinFast, considered several locations in Luzon, including Batangas and established automotive manufacturing areas in Calabarzon, before signing a prelimi",
      "source": "CleanTechnica",
      "zh": "VinFast Will Build a Factory in the Philippines"
+    },
+    {
+     "title": "IPPs see power supply hedging, load management as keys to affordability",
+     "link": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/",
+     "pubDate": "Wed, 02 Dec 2026 10:13:51 -0500",
+     "summary": "Independent power producers can offer utilities electricity at &ldquo;a small fraction of new-build costs,&rdquo;&nbsp;but are not seeing great interest&nbsp;because utilities &ldquo;don't earn a return on securing a good contract,&rdquo; the CEO of Constellation said.",
+     "source": "Utility Dive",
+     "zh": "IPPs see power supply hedging, load management as keys to affordability"
     },
     {
      "title": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
@@ -1047,22 +1063,6 @@
      "summary": "Delafield Energy has secured US$50 million to advance its 3GW solar and battery storage pipeline across PJM and Carolinas.",
      "source": "PV Tech",
      "zh": "Delafield Energy raises US$50 million for 3GW solar-plus-storage pipeline"
-    },
-    {
-     "title": "MN8 expands US renewable and storage portfolio to 6.2GW with Greenbacker acquisition",
-     "link": "https://www.pv-tech.org/mn8-expands-us-renewable-and-storage-portfolio-to-6-2gw-with-greenbacker-acquisition/",
-     "pubDate": "Wed, 02 Dec 2026 11:17:31 +0000",
-     "summary": "MN8 Energy has completed its acquisition of independent power producer Greenbacker in a cash-and-equity deal worth up to US$375 million.",
-     "source": "PV Tech",
-     "zh": "MN8 expands US renewable and storage portfolio to 6.2GW with Greenbacker acquisition"
-    },
-    {
-     "title": "‘No compromise on safety’: Saft to supply 40MWh BESS for Europe’s Spaceport in French Guiana",
-     "link": "https://www.energy-storage.news/no-compromise-on-safety-saft-to-supply-40mwh-bess-for-europes-spaceport-in-french-guiana/",
-     "pubDate": "Wed, 02 Dec 2026 09:21:29 +0000",
-     "summary": "TotalEnergies subsidiary Saft will supply an 18MW/40MWh battery energy storage system (BESS) for the Guiana Space Centre, Europe's Spaceport in Kourou, French Guiana.",
-     "source": "Energy Storage News",
-     "zh": "‘No compromise on safety’: Saft to supply 40MWh BESS for Europe’s Spaceport in French Guiana"
     }
    ]
   },
@@ -1156,7 +1156,7 @@
      "title": "Cancer specialist CatalYm reloads with $153M",
      "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
      "pubDate": "Wed, 02 Dec 2026 09:14:00 -0500",
-     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia.",
+     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
      "source": "BioPharma Dive",
      "zh": "Cancer specialist CatalYm reloads with $153M"
     },
@@ -1433,14 +1433,6 @@
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
-    },
-    {
      "title": "Exclusive: General Galactic Launches First In-Space Mission",
      "link": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
      "pubDate": "Tue, 01 Dec 2026 13:18:01 +0000",
@@ -1465,36 +1457,12 @@
      "zh": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering"
     },
     {
-     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
-     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
-    },
-    {
      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
      "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
      "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […] The post OSSIE: From In-House Technology to Orbital Operations. UARX Space",
      "source": "SpaceNews",
      "zh": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight"
-    },
-    {
-     "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-     "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-     "pubDate": "Mon, 30 Nov 2026 13:04:28 +0000",
-     "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy"
-    },
-    {
-     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
-     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
     },
     {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
@@ -1511,6 +1479,30 @@
      "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
+    },
+    {
+     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
+     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
+     "source": "Spaceflight Now",
+     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
+    },
+    {
+     "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
+     "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
+     "pubDate": "Fri, 27 Nov 2026 15:35:22 +0000",
+     "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting […] The post Governments Invest $71.8B in Space Defense as Militarization of Space Accel",
+     "source": "SpaceNews",
+     "zh": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates"
+    },
+    {
+     "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
+     "link": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
+     "pubDate": "Thu, 26 Nov 2026 01:27:58 +0000",
+     "summary": "The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040.",
+     "source": "Spaceflight Now",
+     "zh": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites"
     }
    ]
   },
@@ -1729,6 +1721,30 @@
    "total": 18,
    "items": [
     {
+     "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+     "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+     "pubDate": "Wed, 02 Dec 2026 19:08:06 +0000",
+     "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+     "source": "TechCrunch",
+     "zh": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients"
+    },
+    {
+     "title": "NSA, CISA, and ONCD say US AI companies disclosed discoveries that impact some cryptography in use, but those do not pose \"an immediate and widespread threat\" (The Record)",
+     "link": "https://www.techmeme.com/261202/p33#a261202p33",
+     "pubDate": "Wed, 02 Dec 2026 14:00:42 -0500",
+     "summary": "The Record : NSA, CISA, and ONCD say US AI companies disclosed discoveries that impact some cryptography in use, but those do not pose &ldquo;an immediate and widespread threat&rdquo; &nbsp; &mdash;&nbsp; U.S. cybersecurity officials warned Wednesday that artificial intelligence companies had disclo",
+     "source": "Techmeme",
+     "zh": "NSA, CISA, and ONCD say US AI companies disclosed discoveries that impact some cryptography in use, but those do not pose \"an immediate and widespread threat\" (The Record)"
+    },
+    {
+     "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+     "link": "https://8e9f.github.io/amber_eye/",
+     "pubDate": "Wed, 02 Dec 2026 18:38:35 +0000",
+     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 20 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Amber Eye: a Slay the Spire engine approaching top-level play"
+    },
+    {
      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
      "link": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
      "pubDate": "Wed, 02 Dec 2026 18:35:45 +0000",
@@ -1740,7 +1756,7 @@
      "title": "Kagi Us-East4 Outage",
      "link": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
      "pubDate": "Wed, 02 Dec 2026 18:17:12 +0000",
-     "summary": "Article URL: https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95 Comments URL: https://news.ycombinator.com/item?id=50733106 Points: 23 # Comments: 2",
+     "summary": "Article URL: https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95 Comments URL: https://news.ycombinator.com/item?id=50733106 Points: 42 # Comments: 2",
      "source": "Hacker News",
      "zh": "Kagi Us-East4 Outage"
     },
@@ -1748,7 +1764,7 @@
      "title": "Laravel Go",
      "link": "https://github.com/laravel/go",
      "pubDate": "Wed, 02 Dec 2026 18:16:11 +0000",
-     "summary": "Article URL: https://github.com/laravel/go Comments URL: https://news.ycombinator.com/item?id=50733083 Points: 32 # Comments: 19",
+     "summary": "Article URL: https://github.com/laravel/go Comments URL: https://news.ycombinator.com/item?id=50733083 Points: 65 # Comments: 61",
      "source": "Hacker News",
      "zh": "Laravel Go"
     },
@@ -1756,7 +1772,7 @@
      "title": "The end of freelance web development",
      "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
      "pubDate": "Wed, 02 Dec 2026 18:00:41 +0000",
-     "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 65 # Comments: 36",
      "source": "Hacker News",
      "zh": "The end of freelance web development"
     },
@@ -1772,7 +1788,7 @@
      "title": "Subminute CI",
      "link": "https://engineering.moab.com/posts/subminute-ci/",
      "pubDate": "Wed, 02 Dec 2026 17:54:06 +0000",
-     "summary": "Article URL: https://engineering.moab.com/posts/subminute-ci/ Comments URL: https://news.ycombinator.com/item?id=50732761 Points: 48 # Comments: 13",
+     "summary": "Article URL: https://engineering.moab.com/posts/subminute-ci/ Comments URL: https://news.ycombinator.com/item?id=50732761 Points: 68 # Comments: 19",
      "source": "Hacker News",
      "zh": "Subminute CI"
     },
@@ -1796,7 +1812,7 @@
      "title": "Fortnite is now available on Linux through Proton",
      "link": "https://twitter.com/FortniteStatus/status/2128130519758234032",
      "pubDate": "Wed, 02 Dec 2026 17:42:25 +0000",
-     "summary": "Article URL: https://twitter.com/FortniteStatus/status/2128130519758234032 Comments URL: https://news.ycombinator.com/item?id=50732593 Points: 25 # Comments: 4",
+     "summary": "Article URL: https://twitter.com/FortniteStatus/status/2128130519758234032 Comments URL: https://news.ycombinator.com/item?id=50732593 Points: 41 # Comments: 10",
      "source": "Hacker News",
      "zh": "Fortnite is now available on Linux through Proton"
     },
@@ -1807,14 +1823,6 @@
      "summary": "Google : Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half &nbsp; &mdash;&nbsp; Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with pro",
      "source": "Techmeme",
      "zh": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)"
-    },
-    {
-     "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
-     "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
-     "pubDate": "Wed, 02 Dec 2026 17:24:35 +0000",
-     "summary": "Article URL: https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8 Comments URL: https://news.ycombinator.com/item?id=50732321 Points: 48 # Comments: 33",
-     "source": "Hacker News",
-     "zh": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning"
     },
     {
      "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
@@ -1889,14 +1897,6 @@
      "zh": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines"
     },
     {
-     "title": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from appearing in recommendations (Jess Weatherbed/The Verge)",
-     "link": "https://www.techmeme.com/261202/p27#a261202p27",
-     "pubDate": "Wed, 02 Dec 2026 11:25:01 -0500",
-     "summary": "Jess Weatherbed / The Verge : Meta expands AI labeling requirements to include AI-generated photorealistic images and bans &ldquo;unlabeled realistic AI content&rdquo; from appearing in recommendations &nbsp; &mdash;&nbsp; But can Meta detect unlabeled AI fakery well enough to actually remove it fro",
-     "source": "Techmeme",
-     "zh": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from appearing in recommendations (Jess Weatherbed/The Verge)"
-    },
-    {
      "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
      "link": "https://www.ithome.com/1/036/049.htm",
      "pubDate": "Wed, 02 Dec 2026 16:15:43 GMT",
@@ -1959,14 +1959,6 @@
      "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅导工具 Khanmigo Lite，禁用 AI 功能的网络搜索引擎的帮助。人类教师和 AI 辅导工具均被要求不得直接给出答案，而是引导学生自行思考解决问题。结果显示，使用 AI 的学生投入的精力明显多于在人类教师指导下的学生；依赖网络搜索的学生则感到压力更大，尝试解答的题目数量也",
      "source": "Solidot",
      "zh": "教师在帮助学生解难题上优于 AI"
-    },
-    {
-     "title": "France’s Last Orcas Are Still Waiting to Be Rescued",
-     "link": "https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/",
-     "pubDate": "Wed, 02 Dec 2026 14:45:08 +0000",
-     "summary": "Wikie and Keijo have been caught in a shifting battle over where to relocate them. As their aquarium deteriorates, covert drone operators are watching from above.",
-     "source": "WIRED",
-     "zh": "France’s Last Orcas Are Still Waiting to Be Rescued"
     }
    ]
   },
@@ -1977,10 +1969,26 @@
    "total": 7,
    "items": [
     {
+     "title": "Google Calculator 10.0 starts rolling out currency & unit conversions on Android",
+     "link": "https://9to5google.com/2026/12/02/google-calculator-10-0-convert/",
+     "pubDate": "Wed, 02 Dec 2026 19:03:54 +0000",
+     "summary": "As part of the November 2026 Pixel Drop , Google Calculator 10.0 is starting to roll out with built-in unit and currency conversions. more…",
+     "source": "9to5Google",
+     "zh": "Google Calculator 10.0 starts rolling out currency & unit conversions on Android"
+    },
+    {
+     "title": "Apple wins its appeal against a $502 million patent award",
+     "link": "https://www.gsmarena.com/apple_wins_its_appeal_against_a_502_million_patent_award-news-75743.php",
+     "pubDate": "Wed, 02 Dec 2026 20:01:02 +0100",
+     "summary": "In May last year, the UK Court of Appeal ordered Apple to pay patent holder Optis $502 million plus interest for a worldwide license to its standard-essential 4G patents, covering the period from 2013 to 2027. That was a big jump from the $56.43 million that the High Court had set in 2023. Today the",
+     "source": "GSMArena",
+     "zh": "Apple wins its appeal against a $502 million patent award"
+    },
+    {
      "title": "Apple’s HomeView just got a new software update to version 27.2.2",
      "link": "https://9to5mac.com/2026/12/02/apples-homeview-just-got-a-new-software-update-to-version-27-2-2/",
      "pubDate": "Wed, 02 Dec 2026 18:44:42 +0000",
-     "summary": "Apple has released a new software update for HomeView users, with version 27.2.2 available now. more…",
+     "summary": "Apple has released a new software update for HomeView users, with version 27.2.2 available now. Here’s how to install it. more…",
      "source": "9to5Mac",
      "zh": "Apple’s HomeView just got a new software update to version 27.2.2"
     },
@@ -2185,14 +2193,6 @@
      "zh": "Meta will start penalizing accounts that don't label 'realistic' AI content"
     },
     {
-     "title": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive",
-     "link": "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/",
-     "pubDate": "Wed, 02 Dec 2026 15:50:00 +0000",
-     "summary": "OpenAI is today expanding its Dots AI agent to ChatGPT users in Europe, the UK, and Switzerland. more…",
-     "source": "9to5Google",
-     "zh": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive"
-    },
-    {
      "title": "Google’s December Android Drop introduces seven new features",
      "link": "https://www.gsmarena.com/googles_december_android_drop_introduces_seven_new_features-news-75733.php",
      "pubDate": "Wed, 02 Dec 2026 16:02:02 +0100",
@@ -2207,14 +2207,6 @@
      "summary": "Pro and Plus users can also start using the company's redesigned mobile app.",
      "source": "Engadget",
      "zh": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier"
-    },
-    {
-     "title": "Facebook adds Messenger support to CarPlay",
-     "link": "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
-     "pubDate": "Wed, 02 Dec 2026 14:13:02 +0000",
-     "summary": "Meta just boosted your CarPlay communications options with the addition of Facebook Messenger.",
-     "source": "Engadget",
-     "zh": "Facebook adds Messenger support to CarPlay"
     }
    ]
   },
@@ -2225,12 +2217,108 @@
    "total": 13,
    "items": [
     {
+     "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+     "link": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+     "pubDate": "Wed, 02 Dec 2026 19:07:10 GMT",
+     "summary": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
+     "source": "CNBC",
+     "zh": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform"
+    },
+    {
      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-     "pubDate": "Wed, 02 Dec 2026 18:48:41 GMT",
+     "pubDate": "Wed, 02 Dec 2026 19:06:14 GMT",
      "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
      "source": "CNBC",
      "zh": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’"
+    },
+    {
+     "title": "Macy's slides after warning on softness with lower-income consumer spending",
+     "link": "https://seekingalpha.com/news/4678846-macys-slides-after-warning-on-softness-with-lower-income-consumer-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:06:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Macy's slides after warning on softness with lower-income consumer spending"
+    },
+    {
+     "title": "Nano Nuclear Energy cancels from UBS conference",
+     "link": "https://seekingalpha.com/news/4678822-nano-nuclear-energy-cancels-from-ubs-conference?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:02:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nano Nuclear Energy cancels from UBS conference"
+    },
+    {
+     "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
+     "link": "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 19:02:00 GMT",
+     "summary": "“I was gone for a couple of weeks. Sorry about that,” the Nvidia CEO said in his first public appearance since becoming embroiled in a scandal.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence"
+    },
+    {
+     "title": "Deere raises quarterly dividend by 4.9% to $1.70/share",
+     "link": "https://seekingalpha.com/news/4678845-deere-raises-quarterly-dividend-by-49-to-170share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:01:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Deere raises quarterly dividend by 4.9% to $1.70/share"
+    },
+    {
+     "title": "AST SpaceMobile tops communications services stocks in short interest; Alphabet sees the lowest exposure",
+     "link": "https://seekingalpha.com/news/4678711-ast-spacemobile-tops-communications-services-stocks-in-short-interest-alphabet-sees-the?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:00:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AST SpaceMobile tops communications services stocks in short interest; Alphabet sees the lowest exposure"
+    },
+    {
+     "title": "10 utilities stocks that fell the most in November 2026",
+     "link": "https://seekingalpha.com/news/4678843-10-utilities-stocks-that-fell-the-most-in-november-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:00:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "10 utilities stocks that fell the most in November 2026"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 19:00:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
+    {
+     "title": "Sanofi reportedly eyeing  $35B bond sale to replace Insmed bridge loan",
+     "link": "https://seekingalpha.com/news/4678841-sanofi-eyeing-35b-bond-sale-fund-insmed-loan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 13:58:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Sanofi reportedly eyeing  $35B bond sale to replace Insmed bridge loan"
+    },
+    {
+     "title": "美国天然气期货日内涨超3%",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945823450.html",
+     "pubDate": "Thu, 03 Dec 2026 02:52:09 +0800",
+     "summary": "美国 天然气 期货 日内涨超3%，现报3.59美元/百万英热。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国天然气期货日内涨超3%"
+    },
+    {
+     "title": "How I’m saving $1,300 on my health insurance next year",
+     "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 18:50:00 GMT",
+     "summary": "Doing your homework during open enrollment can help you get some of your paycheck back each month. Plus, savvy ways to use your FSA.",
+     "source": "MarketWatch",
+     "zh": "How I’m saving $1,300 on my health insurance next year"
+    },
+    {
+     "title": "英称驻乌大使官邸遭俄袭击受损 俄称不会将民用设施作为打击目标",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945823316.html",
+     "pubDate": "Thu, 03 Dec 2026 02:47:14 +0800",
+     "summary": "就英国方面称英国驻乌克兰大使官邸在俄军袭击中受损，俄罗斯外交部发言人扎哈罗娃12月2日表示，至今无人出示官邸受损的证据。俄罗斯不会将民用设施作为打击目标。相关损害可能是乌克兰防空系统所致，而非俄罗斯蓄意实施打击。俄方不应对乌克兰防空和 电子 战系统造成的后果承担责任。 扎哈罗娃还敦促英国及其他国家从乌克兰撤离外交人员。 英国首相伯纳姆12月1日称，英国驻乌克兰大使官邸当天在俄军袭击中被弹片击中。英国已就此召见俄驻英使馆临时代办。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "英称驻乌大使官邸遭俄袭击受损 俄称不会将民用设施作为打击目标"
     },
     {
      "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
@@ -2241,20 +2329,20 @@
      "zh": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally"
     },
     {
+     "title": "国会“拷问”未完 黄仁勋意外现身GTC：打趣缺席英伟达两周 力推太空数据中心与美国制造",
+     "link": "http://stock.eastmoney.com/news/1768,202612033945823234.html",
+     "pubDate": "Thu, 03 Dec 2026 02:42:56 +0800",
+     "summary": "黄仁勋未发表完整主题演讲，短暂参与现场讨论、介绍新技术，向员工和合作伙伴致意，称与美国政府合作越来越重要、AI技术越发展越有机会强化安全。他亲临 英伟达 与 SpaceX 共同设计的太空计算系统Kyber Galaxy展台，畅想“把工厂和 数据中心 送上太空”。他强调 英伟达 正推动AI 数据中心 更快部署，从“几个月”缩短到“几天”，还强调正在让制造业回归美国。领衔本周二众议院听证的议员Meeks称，国会明年将举行更多 英伟达 听证。 国会听证的压力尚未散去，英伟达CEO黄仁勋已重新出现在公司的技术舞台。 美东时间12月2日周三，在经历前一日近12小时的众议院闭门听证后，黄仁勋意外现身在华盛",
+     "source": "东方财富股票",
+     "zh": "国会“拷问”未完 黄仁勋意外现身GTC：打趣缺席英伟达两周 力推太空数据中心与美国制造"
+    },
+    {
      "title": "沙特主导的多国联军称在也门摧毁一弹道导弹发射平台",
      "link": "http://finance.eastmoney.com/news/1351,202612033945822839.html",
      "pubDate": "Thu, 03 Dec 2026 02:38:34 +0800",
      "summary": "当地时间12月2日晚，沙特主导的多国联军发言人马利基表示，联军在也门哈杰省摧毁了一处弹道导弹发射平台。他说，也门胡塞武装当天曾试图利用该平台袭击沙特西南部吉赞地区。 当天早些时候，联军通报称，防空部队拦截并摧毁了胡塞武装向吉赞地区发射的一枚弹道导弹。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "沙特主导的多国联军称在也门摧毁一弹道导弹发射平台"
-    },
-    {
-     "title": "Hovnanian Q4 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4678835-hovnanian-q4-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 13:36:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hovnanian Q4 Earnings Preview"
     },
     {
      "title": "谷歌官宣投资170亿美元建设佐治亚州数据中心 此前已承诺自担供电成本缓解居民电价顾虑",
@@ -2265,68 +2353,12 @@
      "zh": "谷歌官宣投资170亿美元建设佐治亚州数据中心 此前已承诺自担供电成本缓解居民电价顾虑"
     },
     {
-     "title": "Science Applications Q3 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4678834-science-applications-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 13:35:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Science Applications Q3 2027 Earnings Preview"
-    },
-    {
-     "title": "California latest to sue Kalshi over illegal sports gambling platform operation",
-     "link": "https://seekingalpha.com/news/4678826-california-latest-to-sue-kalshi-over-illegal-sports-gambling-platform-operation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 13:35:16 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "California latest to sue Kalshi over illegal sports gambling platform operation"
-    },
-    {
-     "title": "Build-A-Bear Workshop Q3 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4678833-build-a-bear-workshop-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 13:34:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Build-A-Bear Workshop Q3 2027 Earnings Preview"
-    },
-    {
-     "title": "PVH Corp Q3 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4678832-pvh-corp-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 13:32:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "PVH Corp Q3 2027 Earnings Preview"
-    },
-    {
-     "title": "Enbridge may participate in Canada’s Pacific Link pipeline if numbers work, CEO says",
-     "link": "https://seekingalpha.com/news/4678827-enbridge-may-participate-in-canadas-pacific-link-pipeline-if-numbers-work-ceo-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 13:31:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Enbridge may participate in Canada’s Pacific Link pipeline if numbers work, CEO says"
-    },
-    {
      "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
      "pubDate": "Wed, 02 Dec 2026 18:29:44 GMT",
      "summary": "Commerce Secretary Howard Lutnick will sit for a sworn Senate interview Dec. 17 on Nvidia chip exports and potential diversion to China.",
      "source": "CNBC",
      "zh": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17"
-    },
-    {
-     "title": "新央企来了 中国特种化工集团组建 “落子”两家A股公司",
-     "link": "http://stock.eastmoney.com/news/11215,202612033945822611.html",
-     "pubDate": "Thu, 03 Dec 2026 02:27:17 +0800",
-     "summary": "12月2日，国务院国资委公告组建中国特种化工集团有限公司。当晚，这家新央企便启动资本运作，两家A股上市公司同步披露实际控制人变更进展。 国务院国资委12月2日发布公告称，经国务院批准，组建中国特种化工集团有限公司，由国务院国有资产监督管理委员会代表国务院履行出资人职责，列入国务院国有资产监督管理委员会履行出资人职责的企业名单。该新央企组建后，国务院国资委监管的中央企业增至101家，在当日更新的央企名录中，中国特种化工集团列第10位。 新央企的主业轮廓尚待揭晓，资本运作已先行落子。兵器工业集团旗下上市公司 江南化工 和 北化股份 同日公告称，中国特种化工集团（简称“中国特化集团”）将通过先托管、",
-     "source": "东方财富股票",
-     "zh": "新央企来了 中国特种化工集团组建 “落子”两家A股公司"
-    },
-    {
-     "title": "巴菲特生前多次将AI比作核武器：“向善与向恶的潜力同样巨大”",
-     "link": "http://stock.eastmoney.com/news/1611,202612033945823020.html",
-     "pubDate": "Thu, 03 Dec 2026 02:26:59 +0800",
-     "summary": "巴菲特已经去世，但他对 人工智能 的警惕正在成为市场现实。这位投资者生前多次将AI比作核武器，认为其\"向善与向恶的潜力同样巨大\"，而人类尚不清楚结局如何。如今，前沿实验室的掌门人也在呼吁放缓开发节奏，行业正在如他预言般分裂为两个方向。 据路透社报道，巴菲特于周二去世。他曾在2024年伯克希尔年度股东大会上对股东表示，自己\"对这项技术一窍不通\"，但确信其\"巨大的向善潜力和巨大的伤害潜力\"，并直言\"不知道这最终会如何演变\"。 这一警告的现实指向已经清晰：伯克希尔曾被迫澄清AI生成的深度伪造内容正在冒充巴菲特。今年5月的股东大会问答环节，开场播放的正是一段伪造的巴菲特影像，成为AI 网络安全 风险的",
-     "source": "东方财富股票",
-     "zh": "巴菲特生前多次将AI比作核武器：“向善与向恶的潜力同样巨大”"
     },
     {
      "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
@@ -2393,12 +2425,12 @@
      "zh": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers"
     },
     {
-     "title": "Mike Khouw: This pandemic darling looks poised for a comeback.",
-     "link": "https://www.cnbc.com/2026/12/02/mike-khouw-this-pandemic-darling-looks-poised-for-a-comeback.html",
-     "pubDate": "Wed, 02 Dec 2026 18:05:59 GMT",
-     "summary": "Greater engagement and AI could power shares of PayPal, says Mike Khouw",
+     "title": "The &apos;VIX&apos; just did something it hasn&apos;t done in 40 years",
+     "link": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+     "pubDate": "Wed, 02 Dec 2026 18:09:20 GMT",
+     "summary": "The VIX just has an historic decline. Here's what the market has done under previous collapses",
      "source": "CNBC",
-     "zh": "Mike Khouw: This pandemic darling looks poised for a comeback."
+     "zh": "The &apos;VIX&apos; just did something it hasn&apos;t done in 40 years"
     },
     {
      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
@@ -2417,52 +2449,12 @@
      "zh": "券商人才队伍需适配自身业务特色"
     },
     {
-     "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
-     "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 17:47:00 GMT",
-     "summary": "In his testimony, the Nvidia CEO often said, “I don’t know, I do not recall,” according to one House committee chair.",
-     "source": "MarketWatch",
-     "zh": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer."
-    },
-    {
-     "title": "Macy&apos;s stock drops 15% as guidance underwhelms Wall Street",
-     "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-     "pubDate": "Wed, 02 Dec 2026 17:39:37 GMT",
-     "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-     "source": "CNBC",
-     "zh": "Macy&apos;s stock drops 15% as guidance underwhelms Wall Street"
-    },
-    {
-     "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
-     "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 17:29:00 GMT",
-     "summary": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
-     "source": "MarketWatch",
-     "zh": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died"
-    },
-    {
-     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 16:15:00 GMT",
-     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-     "source": "MarketWatch",
-     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
-    },
-    {
-     "title": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts",
-     "link": "https://www.finextra.com/newsarticle/48847/uk-government-backs-ofcom-plan-to-hold-big-tech-accountable-for-scam-adverts?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Wed, 02 Dec 2026 16:15:00 GMT",
-     "summary": "The UK government has given its backing to new rules requiring tech companies to improve their detection and prevention of financial scams on their social media platforms.",
-     "source": "Finextra",
-     "zh": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts"
-    },
-    {
-     "title": "Bank of Ireland partners Gimi to make learning about money fun for kids",
-     "link": "https://www.finextra.com/newsarticle/48846/bank-of-ireland-partners-gimi-to-make-learning-about-money-fun-for-kids?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Wed, 02 Dec 2026 15:47:00 GMT",
-     "summary": "Bank of Ireland is making the Gimi financial education and money management app available free to all Smart Start customers, giving children new ways to build practical money skills through saving, spending, games and quizzes.",
-     "source": "Finextra",
-     "zh": "Bank of Ireland partners Gimi to make learning about money fun for kids"
+     "title": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化",
+     "link": "https://wallstreetcn.com/articles/3787211",
+     "pubDate": "Wed, 02 Dec 2026 23:45:55 +0800",
+     "summary": "英伟达正式加入智能体安全运营中心联盟（Agentic SOC Alliance），成为该行业联盟的最新成员。这一动作表明，在自主AI智能体承担越来越多安全防御任务的背景下，AI安全正从附加功能变为安全架构的基础部分。 联盟于12月2日宣布了这一消息。 英伟达将与Armadin、CrowdStrike、LangChain、ReversingLabs等创始成员合作，共同定义开放、可互操作的AI驱动安全运营架构，重点聚焦智能体安全。 对市场而言，这意味着安全软件与AI基础设施两条赛道的结合正在加速。企业客户在选择安全平台与AI模型时需要一套可验证的治理规则，而联盟试图提供这类标准的统一参照。 目前，",
+     "source": "华尔街见闻",
+     "zh": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化"
     }
    ]
   },
@@ -2472,6 +2464,22 @@
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
+     "link": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
+     "pubDate": "Wed, 02 Dec 2026 14:00:00 -0500",
+     "summary": "A new formulation improves the viability of therapeutic bacteria that could restore balance to the vaginal microbiome, reducing the risk of STIs and preterm birth.",
+     "source": "MIT News",
+     "zh": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally"
+    },
+    {
+     "title": "Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes",
+     "link": "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before",
+     "pubDate": "Wed, 02 Dec 2026 18:59:43 +0000",
+     "summary": "The European Space Agency's Gaia spacecraft is changing our view of the Milky Way. Its latest data release, charting 2.8 billion stars, is its greatest work yet.",
+     "source": "Live Science",
+     "zh": "Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes"
+    },
     {
      "title": "Starting HPV shots earlier could protect more kids from cancer",
      "link": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
@@ -2543,14 +2551,6 @@
      "summary": "A new study has found that humans are killing off other lifeforms on the planet at a faster rate than all but one mass extinction.",
      "source": "Live Science",
      "zh": "Only the dinosaur-killing asteroid has destroyed Earth's biosphere faster than humans have, study finds"
-    },
-    {
-     "title": "2,200-year-old coin of 'evil' king's war elephant discovered in Israel‪ —‬ and it has a connection to the first Hanukkah",
-     "link": "https://www.livescience.com/archaeology/middle-east/2-200-year-old-coin-of-evil-kings-war-elephant-discovered-in-israel-and-it-has-a-connection-to-the-first-hanukkah",
-     "pubDate": "Wed, 02 Dec 2026 09:44:14 +0000",
-     "summary": "Archaeologists unexpectedly discovered a coin that was made just before the Maccabean revolt that led to the first Hanukkah, and features the name of a Seleucid king known by his enemies as \"The Evil One.\"",
-     "source": "Live Science",
-     "zh": "2,200-year-old coin of 'evil' king's war elephant discovered in Israel‪ —‬ and it has a connection to the first Hanukkah"
     },
     {
      "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
@@ -2695,14 +2695,6 @@
      "summary": "When used alongside lifestyle changes, the key ingredient in Ozempic and Wegovy lowered the BMIs of kids with obesity in a two-year clinical trial.",
      "source": "Science News",
      "zh": "Semaglutide could help manage obesity in young children"
-    },
-    {
-     "title": "A new model helps AI and humans team up effectively",
-     "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-     "pubDate": "Mon, 30 Nov 2026 00:00:00 -0500",
-     "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-     "source": "MIT News",
-     "zh": "A new model helps AI and humans team up effectively"
     },
     {
      "title": "Draining peatlands is responsible for a few percent of our global warming",

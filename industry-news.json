@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/2 10:52:08",
+ "generated_at": "2026/12/2 11:11:55",
  "recent_days": 7,
  "industries": [
   {
@@ -257,52 +257,52 @@
    "total": 9,
    "items": [
     {
-     "title": "Foxconn registers Model A+ electric SUV design in India",
-     "link": "https://www.digitimes.com/news/a20261202VL206/foxconn-design-automotive-2026-manufacturing.html",
-     "pubDate": "Wed, 2 Dec 2026 01:50:15 GMT",
-     "summary": "Foxconn has registered the design of its Model A+ electric SUV in India, putting one of its newest reference vehicles on record in a market where its automotive activities have so far centered on components and chips. The registration was made in the name of Hon Hai Precision Industry on October 14,",
+     "title": "Adani says it will build an AI data center with Microsoft at Dholera",
+     "link": "https://www.digitimes.com/news/a20261202VL210/adani-microsoft-data-center-chairman-investment.html",
+     "pubDate": "Wed, 2 Dec 2026 02:58:28 GMT",
+     "summary": "Adani Group chairman Gautam Adani has said the conglomerate is undertaking a new artificial intelligence (AI) data center project with Microsoft at Dholera in Gujarat, adding another site to the group's widening set of hyperscale partnerships in India.",
      "source": "DIGITIMES",
-     "zh": "Foxconn registers Model A+ electric SUV design in India"
+     "zh": "Adani says it will build an AI data center with Microsoft at Dholera"
     },
     {
-     "title": "Tech Forum 2027: AI agents to drive token demand and reshape computing strategies, analyst says",
-     "link": "https://www.digitimes.com/news/a20261202PD208/ai-agent-digitimes-data-demand-2027.html",
-     "pubDate": "Wed, 2 Dec 2026 01:42:23 GMT",
-     "summary": "AI agents could account for nearly 60% of token usage in 2027 and more than 80% in 2030 as multistep tasks replace one-off exchanges, according to DIGITIMES senior analyst Wing Huang. The shift is expected to put greater emphasis on task completion, costs, and output quality.",
+     "title": "Vietnam steers foreign chip investment toward design, packaging, data centers",
+     "link": "https://www.digitimes.com/news/a20261202VL209/design-packaging-data-investment-testing.html",
+     "pubDate": "Wed, 2 Dec 2026 02:41:41 GMT",
+     "summary": "Vietnam has spelled out where it wants the next wave of foreign semiconductor capital to go, directing investors toward chip design, advanced packaging, and the materials, data, and computing infrastructure around them, as it tries to move its chip industry beyond the assembly and testing work that ",
      "source": "DIGITIMES",
-     "zh": "Tech Forum 2027: AI agents to drive token demand and reshape computing strategies, analyst says"
+     "zh": "Vietnam steers foreign chip investment toward design, packaging, data centers"
     },
     {
-     "title": "Nvidia, partners target US$500 billion in US AI infrastructure production",
-     "link": "https://www.digitimes.com/news/a20261202VL211/nvidia-infrastructure-manufacturing-production-capacity.html",
-     "pubDate": "Wed, 2 Dec 2026 01:36:58 GMT",
-     "summary": "Nvidia is expanding its US manufacturing footprint through a network of Taiwanese and international suppliers, with plans to produce up to US$500 billion worth of advanced AI infrastructure in the country, as demand for AI computing capacity drives investment across the semiconductor and data center",
+     "title": "Google to assemble rack-scale AI systems in southern India state",
+     "link": "https://www.digitimes.com/news/a20261202VL208/google-logistics-manufacturing-powertech-equipment.html",
+     "pubDate": "Wed, 2 Dec 2026 02:27:16 GMT",
+     "summary": "Google will set up a facility in Visakhapatnam to assemble complete AI computing systems and add a nearby logistics hub, the Andhra Pradesh government and the company announced on December 1, 2026, extending the state's ties with Google beyond the planned AI hub in the port city.",
      "source": "DIGITIMES",
-     "zh": "Nvidia, partners target US$500 billion in US AI infrastructure production"
+     "zh": "Google to assemble rack-scale AI systems in southern India state"
     },
     {
-     "title": "Taiwan expands smart vehicle testing facilities as Foxtron, Elan begin trials",
-     "link": "https://www.digitimes.com/news/a20261201PD241/testing-vehicle-taiwan-foxtron-development.html",
-     "pubDate": "Wed, 2 Dec 2026 01:30:44 GMT",
-     "summary": "The T-City AI smart vehicle research and testing facility, built by the Automotive Research and Testing Center (ARTC) with support from Taiwan's Ministry of Economic Affairs' (MOEA) technology development programs, officially opened its suburban connected vehicle testing zone in Taiwan on December 1",
+     "title": "Tech Forum 2027: Memory costs shrink smartphone shipments to 926 million, but Apple's foldable bucks the slump",
+     "link": "https://www.digitimes.com/news/a20261202PD210/apple-foldable-smartphone-shipments-2027.html",
+     "pubDate": "Wed, 2 Dec 2026 02:24:24 GMT",
+     "summary": "The global smartphone market is heading for a second straight year of contraction. Soaring memory prices have forced brands to raise retail prices, and 2026 shipments are expected to fall more than 15% from 2025. Memory price volatility will remain the main swing factor for sales in 2027. Wider 5G r",
      "source": "DIGITIMES",
-     "zh": "Taiwan expands smart vehicle testing facilities as Foxtron, Elan begin trials"
+     "zh": "Tech Forum 2027: Memory costs shrink smartphone shipments to 926 million, but Apple's foldable bucks the slump"
     },
     {
-     "title": "Europe seeks US military tech alternatives as Poland buys Palantir AI system",
-     "link": "https://www.digitimes.com/news/a20261202PD201/military-poland-russia-technology-data.html",
-     "pubDate": "Wed, 2 Dec 2026 01:21:50 GMT",
-     "summary": "Amid the threat from Russia, Poland is accelerating military modernization and expanding defense technology cooperation with the US by signing a five-year, approximately US$300 million contract with Palantir Technologies. The deal will introduce an AI military system to help the armed forces analyze",
+     "title": "Tech Forum 2027: Huawei ships more homegrown server CPUs overseas",
+     "link": "https://www.digitimes.com/news/a20261201VL224/huawei-shipments-digitimes-2025-software.html",
+     "pubDate": "Wed, 2 Dec 2026 02:17:00 GMT",
+     "summary": "Huawei's homegrown server processors are making inroads into overseas markets, even as exports of its Ascend artificial intelligence (AI) accelerators remain limited.",
      "source": "DIGITIMES",
-     "zh": "Europe seeks US military tech alternatives as Poland buys Palantir AI system"
+     "zh": "Tech Forum 2027: Huawei ships more homegrown server CPUs overseas"
     },
     {
-     "title": "Aiotek targets PCIe Gen6 opportunities in high-speed server-side connectors",
-     "link": "https://www.digitimes.com/news/a20261201PD207/pcie-transmission-market-manufacturing-supplier.html",
-     "pubDate": "Wed, 2 Dec 2026 01:20:00 GMT",
-     "summary": "AI high-speed transmission supplier Aiotek is expanding its product layout into high-speed interconnects for AI servers, high-frequency testing, and system integration, leveraging its expertise in precision connector manufacturing to enter the market for AI infrastructure. Citing market analysis tha",
+     "title": "How TSMC, Wistron and Foxconn anchor Nvidia's US$500 billion 'Made in America' bet",
+     "link": "https://www.digitimes.com/news/a20261202VL205/nvidia-foxconn-wistron-manufacturing-gtc.html",
+     "pubDate": "Wed, 2 Dec 2026 02:14:28 GMT",
+     "summary": "Nvidia set out its blueprint for American manufacturing at GTC Washington, D.C., on December 1 without its CEO. Jensen Huang spent the day on Capitol Hill, answering national-security questions from House lawmakers behind closed doors.",
      "source": "DIGITIMES",
-     "zh": "Aiotek targets PCIe Gen6 opportunities in high-speed server-side connectors"
+     "zh": "How TSMC, Wistron and Foxconn anchor Nvidia's US$500 billion 'Made in America' bet"
     },
     {
      "title": "Top Ten (less 5) PC vendors in Q3",
@@ -1009,6 +1009,14 @@
      "zh": "US imported PV module prices spiked before tariff deadline"
     },
     {
+     "title": "RE+ 2026 takeaways: Industry resilience, community buy-in, and growth of non-lithium BESS",
+     "link": "https://www.energy-storage.news/re-2026-takeaways-industry-resilience-community-buy-in-and-growth-of-non-lithium-bess/",
+     "pubDate": "Tue, 01 Dec 2026 13:56:13 +0000",
+     "summary": "RE+ 2026, North America’s largest renewable energy conference and expo, took place on 16-19 November in Las Vegas, Nevada, US, offering unique insights into the current renewables and energy storage market. Among multiple deals, product announcements, and conference education sessions from some of t",
+     "source": "Energy Storage News",
+     "zh": "RE+ 2026 takeaways: Industry resilience, community buy-in, and growth of non-lithium BESS"
+    },
+    {
      "title": "Tokyo utility partners to roll out film-type perovskite solar on roofs",
      "link": "https://www.pv-magazine.com/2026/12/01/tokyo-utility-partners-to-roll-out-film-type-perovskite-solar-on-roofs/",
      "pubDate": "Tue, 01 Dec 2026 12:15:00 +0000",
@@ -1049,28 +1057,20 @@
      "zh": "Germany sets out solar tariff and grid connection reforms"
     },
     {
-     "title": "Illinois launches $104M initiative to decarbonize river and lake ports",
-     "link": "https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports",
-     "pubDate": "Tue, 01 Dec 2026 03:30:00 -0500",
-     "summary": "With a new federally funded initiative, Illinois aims to join the ranks of East and West Coast states that have overhauled their ports to slash emissions from vessels, trains, trucks, and heavy equipment. Illinois lacks sprawling intermodal seaports like those in Texas, Louisiana, California, and Ne",
-     "source": "Canary Media",
-     "zh": "Illinois launches $104M initiative to decarbonize river and lake ports"
+     "title": "Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America",
+     "link": "https://www.energy-storage.news/grenergy-copenhagen-infrastructure-partners-advance-gwh-scale-solar-plus-storage-developments-in-latin-america/",
+     "pubDate": "Tue, 01 Dec 2026 11:03:53 +0000",
+     "summary": "CIP has closed financing on a gigawatt-hour-scale solar-plus-storage project in Mexico, while Grenergy has launched a hybrid solar development platform in Peru.",
+     "source": "Energy Storage News",
+     "zh": "Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America"
     },
     {
-     "title": "Big-building decarbonization laws are producing results",
-     "link": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
-     "pubDate": "Tue, 01 Dec 2026 03:30:00 -0500",
-     "summary": "In recent years, more than a dozen U.S. cities and states have set pioneering policies that force existing buildings to ratchet down their energy use or planet-warming pollution. Now, the first enforcement periods for a handful of these building performance standards are kicking in — and the data is",
-     "source": "Canary Media",
-     "zh": "Big-building decarbonization laws are producing results"
-    },
-    {
-     "title": "Australia’s ASL opens 2.5GW NSW Roadmap Tender 10 for renewable energy generation",
-     "link": "https://www.pv-tech.org/australias-asl-opens-2-5gw-nsw-roadmap-tender-10-for-renewable-energy-generation/",
-     "pubDate": "Tue, 01 Dec 2026 00:15:42 +0000",
-     "summary": "ASL has opened NSW Roadmap Tender 10, seeking an indicative 2.5GW of new generation capacity for New South Wales, Australia.",
-     "source": "PV Tech",
-     "zh": "Australia’s ASL opens 2.5GW NSW Roadmap Tender 10 for renewable energy generation"
+     "title": "Huawei BESS gets TÜV SÜD’s first L4 grid-forming certification and passes 80-hour sub-array fire test",
+     "link": "https://www.energy-storage.news/huawei-bess-tuv-sud-l4-grid-forming-certification-fire-test/",
+     "pubDate": "Tue, 01 Dec 2026 10:00:59 +0000",
+     "summary": "Huawei has received what it says is the world's first L4 grid-forming certification from testing and certification company TÜV SÜD.",
+     "source": "Energy Storage News",
+     "zh": "Huawei BESS gets TÜV SÜD’s first L4 grid-forming certification and passes 80-hour sub-array fire test"
     }
    ]
   },
@@ -1729,6 +1729,102 @@
    "total": 18,
    "items": [
     {
+     "title": "近万人联手叫板世界首富：当地居民抵制马斯克 AI 数据中心 Colossus 3 落地",
+     "link": "https://www.ithome.com/1/035/465.htm",
+     "pubDate": "Wed, 02 Dec 2026 02:59:28 GMT",
+     "summary": "IT之家 12 月 2 日消息，科技媒体 Wccftech 昨日（12 月 1 日）发布博文，报道称 SpaceX 位于美国亚利桑那州科奇斯县的“巨像 3 号”（Colossus 3）数据中心项目遭遇强烈反对。 目前已有 9,365 名当地居民和业主在 iPetitions 平台签署请愿书，要求叫停该项目。 Colossus 3 数据中心项目总投资 500 亿美元 （现汇率约合 3,338.7 亿元人民币） ，占地 747 英亩（IT之家注：约 302.3 万平方米），装机容量 6 吉瓦（1.5 匹空调按约 1.5 千瓦算，可以同时带 400 万台），由 Tombstone Resources",
+     "source": "IT之家",
+     "zh": "近万人联手叫板世界首富：当地居民抵制马斯克 AI 数据中心 Colossus 3 落地"
+    },
+    {
+     "title": "全球都在争抢GPU，但财富会流向哪里？",
+     "link": "https://www.tmtpost.com/8224927.html",
+     "pubDate": "Wed, 02 Dec 2026 10:56:08 +0800",
+     "summary": "拥有更多先进芯片，就能占据AI产业的价值高地吗？",
+     "source": "钛媒体",
+     "zh": "全球都在争抢GPU，但财富会流向哪里？"
+    },
+    {
+     "title": "【IT之家实拍】特斯拉 Cybercab 无人驾驶电动车：金色轿跑造型，无方向盘、无踏板",
+     "link": "https://www.ithome.com/1/035/464.htm",
+     "pubDate": "Wed, 02 Dec 2026 02:56:07 GMT",
+     "summary": "IT之家 12 月 2 日消息，今年 9 月，特斯拉 Cybercab（赛博无人驾驶电动车）正式开启中国内地巡展，先后在北京、上海等城市公开亮相。如今，这款没有方向盘、没有油门和刹车踏板的无人驾驶电动车也来到了青岛，与消费者近距离见面。 作为特斯拉专为无人驾驶出行场景打造的车型，Cybercab 采用了双门双座布局，拥有金色车身、贯穿式灯组、蝴蝶门以及极简座舱设计，从外观到内饰均有别于传统汽车。 IT之家也在青岛巡展现场拍摄到了这款车型，接下来就为大家带来静态实拍。 外观方面，特斯拉 Cybercab 采用浅金色车身，延续了特斯拉一贯的极简设计风格。整个车头低矮且向下俯冲，采用封闭式前脸设计，",
+     "source": "IT之家",
+     "zh": "【IT之家实拍】特斯拉 Cybercab 无人驾驶电动车：金色轿跑造型，无方向盘、无踏板"
+    },
+    {
+     "title": "于东来，终究成了车企老板们的“白月光”",
+     "link": "https://www.tmtpost.com/8224846.html",
+     "pubDate": "Wed, 02 Dec 2026 10:56:03 +0800",
+     "summary": "于东来的松弛感，车企学不来。",
+     "source": "钛媒体",
+     "zh": "于东来，终究成了车企老板们的“白月光”"
+    },
+    {
+     "title": "从商户撤柜到龙头企业停收，千亿槟榔产业的“黑户”困局",
+     "link": "https://www.tmtpost.com/8224842.html",
+     "pubDate": "Wed, 02 Dec 2026 10:55:58 +0800",
+     "summary": "千亿产业，如何转身？",
+     "source": "钛媒体",
+     "zh": "从商户撤柜到龙头企业停收，千亿槟榔产业的“黑户”困局"
+    },
+    {
+     "title": "北美 AI 应用订阅定价用加元还是美元？回款周期差了 11 天该怎么定？",
+     "link": "https://www.baijing.cn/question/639106",
+     "pubDate": "Wed, 02 Dec 2026 02:52:38 +0000",
+     "summary": "我们做一款面向北美用户的 AI 写作助手，刚上线 3 个月，团队 6 人，月投放预算约 1.5 万美元。目前订阅定价只挂了美元，通过 Stripe 收款，美国用户回款 T+2，加拿大用户走跨境结算经常 T+7 到 T+13，退款和对账也慢一拍。试过给加拿大单独开 CAD 定价，结果同一档位换算后比美元贵约 8%，加拿大试用转付费从 4.1% 掉到 3.2%；改回统一美元又出现本地卡拒付率上升。现在卡在是按区域分币种定价、承担汇率和回款周期，还是统一美元吃转化损失，这个取舍的判断标准到底该看 LTV 还是现金流周转？",
+     "source": "白鲸出海",
+     "zh": "北美 AI 应用订阅定价用加元还是美元？回款周期差了 11 天该怎么定？"
+    },
+    {
+     "title": "Waymo 为其自动驾驶汽车平台选用 x86 CPU 等 AMD 嵌入式技术",
+     "link": "https://www.ithome.com/1/035/462.htm",
+     "pubDate": "Wed, 02 Dec 2026 02:50:58 GMT",
+     "summary": "IT之家 12 月 2 日消息，AMD 与 Waymo 双方当地时间本月 1 日宣布达成一项多年战略合作伙伴关系。 Waymo 计划在其自动驾驶汽车平台上配备包括 x86 CPU 在内的 AMD 系列嵌入式技术 。 Waymo 表示，AMD 的嵌入式产品线可提供高性能、高能效的实时表现。该企业将利用这些技术在其自有软件栈上运行感知、规划、实时车辆控制等工作负载，扩展网约车服务范围。 Waymo 工程副总裁 Satish Jeyachandran 表示： 车载计算是 Waymo Driver 不可或缺的一部分，与行业领先的合作伙伴携手，有助于推动我们整个技术栈的持续创新。 与 AMD 这样世界一",
+     "source": "IT之家",
+     "zh": "Waymo 为其自动驾驶汽车平台选用 x86 CPU 等 AMD 嵌入式技术"
+    },
+    {
+     "title": "他不想训练大模型了",
+     "link": "https://www.tmtpost.com/8224898.html",
+     "pubDate": "Wed, 02 Dec 2026 10:48:12 +0800",
+     "summary": "minimax的核心研究员为何要逃离大模型？",
+     "source": "钛媒体",
+     "zh": "他不想训练大模型了"
+    },
+    {
+     "title": "血亏6000万美元后，华尔街大佬重返一级市场",
+     "link": "https://www.tmtpost.com/8224644.html",
+     "pubDate": "Wed, 02 Dec 2026 10:48:07 +0800",
+     "summary": "踩雷FTX、押中Anthropic，华尔街投资人重返一级市场。",
+     "source": "钛媒体",
+     "zh": "血亏6000万美元后，华尔街大佬重返一级市场"
+    },
+    {
+     "title": "巴菲特走了，世界少了一位相信时间的人",
+     "link": "https://www.huxiu.com/article/4910140.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 10:46:40 +0800",
+     "summary": "本文摘编自：《滚雪球》，题图来自：视觉中国 美东时间12月1日，伯克希尔&middot;哈撒韦公司发布公告，沃伦&middot;巴菲特平静离世，享年96岁。 在过去几十年里，每逢金融危机、股市暴跌，或是某种新兴资产掀起投资狂热，人们总会习惯性地去看看奥马哈的那位老人正在做什么。他买了什么？卖了什么？为什么持有那么多现金？为什么迟迟不肯出手？ 有时候，他什么也没做。但仅仅是知道世界上还有这样一个人，在所有人都急于行动的时候，依然能够坐在办公室里读财报、喝可乐，似乎就足以给人们带来某种安慰。 巴菲特经历过经济大萧条、战争、石油危机、互联网泡沫和金融危机。他见过太多人一夜暴富，也见过太多财富在一夜之",
+     "source": "虎嗅",
+     "zh": "巴菲特走了，世界少了一位相信时间的人"
+    },
+    {
+     "title": "AI云的账：增长、利润与定价权",
+     "link": "https://www.huxiu.com/article/4910091.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 10:45:55 +0800",
+     "summary": "本文来自微信公众号： 科技祥子 ，作者：科技祥子，题图来自：视觉中国 2026 年，国内云计算继续加速。7 至 9 月，阿里云外部客户收入同比增长 64%，其中外部经常性收入增长 67%；腾讯云服务收入同比增长 35%，比二季度高出 14 个百分点；据 IDC，火山引擎上半年大模型收入约 48 亿元，同比增长近 10 倍。投入加码更快：腾讯三季度资本开支 814.33 亿元，同比增长 527%；阿里巴巴同期资本开支 504.77 亿元，同比增长 60%。 图1｜阿里、火山、腾讯：AI 拉动云收入增长，也推高资本开支 这些增长需要拆开看。阿里是国内少数芯片、模型、云三者都已商用的集团：平头哥芯片",
+     "source": "虎嗅",
+     "zh": "AI云的账：增长、利润与定价权"
+    },
+    {
+     "title": "工信部：2026 年 1—10 月我国互联网企业业务收入同比增长 8.8%，利润总额增 19.9%",
+     "link": "https://www.ithome.com/1/035/461.htm",
+     "pubDate": "Wed, 02 Dec 2026 02:45:22 GMT",
+     "summary": "IT之家 12 月 2 日消息，工信部今日发布《2026 年 1—10 月互联网和相关服务业运行情况》，1—10 月，互联网业务收入保持平稳增长，利润总额增速加快，研发经费投入增速放缓。 一、总体运行情况 互联网业务收入保持平稳增长。1—10 月，我国规模以上互联网和相关服务企业（以下简称互联网企业）互联网业务收入同比增长 8.8% ，增速较前三季度回落 1.9 个百分点。 分领域看，信息服务领域企业互联网业务收入同比增长 2.8%，生活服务领域企业互联网业务收入同比下降 0.5%。 利润总额增速加快。1—10 月，我国规模以上互联网企业利润总额同比增长 19.9% ，增速较前三季度提高 2.",
+     "source": "IT之家",
+     "zh": "工信部：2026 年 1—10 月我国互联网企业业务收入同比增长 8.8%，利润总额增 19.9%"
+    },
+    {
      "title": "House Foreign Affairs Chairman Rep. Brian Mast accused Jensen Huang of \"willful blindness\" on US national security and Nvidia chips during his Tuesday testimony (Dan Mangan/CNBC)",
      "link": "https://www.techmeme.com/261201/p61#a261201p61",
      "pubDate": "Tue, 01 Dec 2026 21:45:01 -0500",
@@ -1737,20 +1833,36 @@
      "zh": "House Foreign Affairs Chairman Rep. Brian Mast accused Jensen Huang of \"willful blindness\" on US national security and Nvidia chips during his Tuesday testimony (Dan Mangan/CNBC)"
     },
     {
-     "title": "巴菲特走了，他带走的是敢承认算不过账的勇气",
-     "link": "https://www.tmtpost.com/8224937.html",
-     "pubDate": "Wed, 02 Dec 2026 10:41:29 +0800",
-     "summary": "巴菲特，伯克希尔·哈撒韦，资本配置，AI资本开支，一美元检验，组织惯性，自由现金流，新国九条。",
+     "title": "零跑没有销冠余荫",
+     "link": "https://www.tmtpost.com/8224438.html",
+     "pubDate": "Wed, 02 Dec 2026 10:44:32 +0800",
+     "summary": "量大不管饱的规模效应。",
      "source": "钛媒体",
-     "zh": "巴菲特走了，他带走的是敢承认算不过账的勇气"
+     "zh": "零跑没有销冠余荫"
     },
     {
-     "title": "半年吸金超20亿，大疆元老创业，影石刘靖康投了",
-     "link": "https://www.tmtpost.com/8224476.html",
-     "pubDate": "Wed, 02 Dec 2026 10:39:39 +0800",
-     "summary": "影微创新完成超10亿元C轮融资。",
-     "source": "钛媒体",
-     "zh": "半年吸金超20亿，大疆元老创业，影石刘靖康投了"
+     "title": "彭博社记者：R 星已为 GTA6 游戏打好“地基”，单人 DLC 有戏",
+     "link": "https://www.ithome.com/1/035/460.htm",
+     "pubDate": "Wed, 02 Dec 2026 02:43:42 GMT",
+     "summary": "IT之家 12 月 2 日消息，在最新一期 Pablo Torres Finds Out 播客节目中，彭博社记者杰森 · 施赖尔（Jason Schreier）表示，在《侠盗猎车手 VI》（GTA6）游戏发行后， Rockstar Games 正在酝酿大量新内容，其中不排除单人模式扩展包（DLC）。 施赖尔透露，他曾向工作室方面询问，是否打算再用八年时间打造下一部作品，得到的答复是否定的。对方称，经过多年积累，工作室已拥有成熟的技术底座、稳定的团队和完善的制作流程，能够以“横向扩展”的方式，更快速地推出更多内容。 施赖尔以历史经验作为佐证：《侠盗猎车手 3》于 2001 年问世，开发周期长达数",
+     "source": "IT之家",
+     "zh": "彭博社记者：R 星已为 GTA6 游戏打好“地基”，单人 DLC 有戏"
+    },
+    {
+     "title": "库克称他独一无二，比尔·盖茨心碎：巴菲特的一生，为何总在错过科技？",
+     "link": "https://www.huxiu.com/article/4910135.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 10:41:51 +0800",
+     "summary": "本文来自微信公众号： 凤凰网科技 ，作者：凤凰网科技，编辑：董雨晴 摘要： 这套原则让他在1999年显得笨拙，在2000年显得英明；让他躲过泡沫，也让他错过时代最华丽的一些涨幅。 巴菲特去世前一周，还在谈生意。 伯克希尔首席执行官格雷格·阿贝尔在悼文中回忆，两人一边吃着冰雪皇后的Dilly Bar冰淇淋，一边聊公司。2026年12月1日，伯克希尔发布公告，宣布沃伦·巴菲特当日平静离世，享年96岁。 在他留下的最后一份季度持仓报告中，苹果仍是伯克希尔第一大美股持仓；Alphabet两类股票合计市值约364亿美元。那个曾经站在科技门外的人，最终把两家科技公司放进了投资组合最显眼的位置。 但这不是一",
+     "source": "虎嗅",
+     "zh": "库克称他独一无二，比尔·盖茨心碎：巴菲特的一生，为何总在错过科技？"
+    },
+    {
+     "title": "特斯拉 FSD v15 泊车功能将升级，有望支持自选车位",
+     "link": "https://www.ithome.com/1/035/459.htm",
+     "pubDate": "Wed, 02 Dec 2026 02:41:23 GMT",
+     "summary": "IT之家 12 月 2 日消息，FSD v15 的泊车能力即将迎来优化。特斯拉 FSD 工程师 Phil Duan 当地时间 12 月 1 日在 X 平台确认：“下一版更新会带来更多泊车相关改进。” IT之家注意到，Duan 是在一条演示视频下回复的。视频里，FSD v15 检测到一辆车驶离车位，随即立刻驶入该空位。他没有透露具体会有哪些优化项。 FSD v15 在几周前开始推送，外界关注度大多集中在实景视图（Reality View）和坑洼避让上，但泊车其实是本次版本的一大升级。抵达目的地后，实景视图会在屏幕上高亮停车场和路边车位，点击其中一处，就可以告诉 FSD 在此停车，现在它甚至能驶入",
+     "source": "IT之家",
+     "zh": "特斯拉 FSD v15 泊车功能将升级，有望支持自选车位"
     },
     {
      "title": "A White House official says Howard Lutnick will testify on Nvidia before the Senate Banking Committee after Chair Tim Scott threatened to \"compel\" him to appear (Politico)",
@@ -1759,22 +1871,6 @@
      "summary": "Politico : A White House official says Howard Lutnick will testify on Nvidia before the Senate Banking Committee after Chair Tim Scott threatened to &ldquo;compel&rdquo; him to appear &nbsp; &mdash;&nbsp; A White House official said late Tuesday that Commerce Secretary Howard Lutnick will testify be",
      "source": "Techmeme",
      "zh": "A White House official says Howard Lutnick will testify on Nvidia before the Senate Banking Committee after Chair Tim Scott threatened to \"compel\" him to appear (Politico)"
-    },
-    {
-     "title": "靠“寄生”开出万店后，挪瓦咖啡想成为“咖啡界的可口可乐”",
-     "link": "https://www.tmtpost.com/8224353.html",
-     "pubDate": "Wed, 02 Dec 2026 10:34:23 +0800",
-     "summary": "挪瓦万店“操盘手”离场，扩张速度能否持续？",
-     "source": "钛媒体",
-     "zh": "靠“寄生”开出万店后，挪瓦咖啡想成为“咖啡界的可口可乐”"
-    },
-    {
-     "title": "96年的雪球停了：巴菲特谢幕，最后一封信写的是“善意的复利”",
-     "link": "https://www.tmtpost.com/8225163.html",
-     "pubDate": "Wed, 02 Dec 2026 10:33:42 +0800",
-     "summary": "市场早已消化了“巴菲特溢价”，这是他留给资本市场的最后一课。",
-     "source": "钛媒体",
-     "zh": "96年的雪球停了：巴菲特谢幕，最后一封信写的是“善意的复利”"
     },
     {
      "title": "AI管家的战争，字节没有主场",
@@ -1791,30 +1887,6 @@
      "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的 2026年年初，由红杉中国担任最大外部机构股东的下沉市场量贩零食企业鸣鸣很忙刚刚在港交所挂牌上市；近日，这家投资机构在长沙再次出手，转而重金投资定位一二线城市核心购物中心的短保现制零食品牌金粒门。 在低价量贩零食已覆盖全国数万家社区门店的背景下，红杉中国为何调转方向，重注供应链更重的现制零食业态？ 三个月内的密集资本铺垫 国家企业信用信息公示系统显示，2026年11月末，金粒门运营主体湖南探索者品牌管理有限公司完成工商变更，红杉中国旗下境外投资实体HongShan Growth VII Holdco C,Ltd.正式成为新进股东。 具体",
      "source": "虎嗅",
      "zh": "179.85万注册资本对应十亿级估值：红杉中国重注金粒门，零食资本告别纯低价"
-    },
-    {
-     "title": "出口管制之下，中国机器人的两条出海路",
-     "link": "https://www.tmtpost.com/8224953.html",
-     "pubDate": "Wed, 02 Dec 2026 10:28:03 +0800",
-     "summary": "对于同一家中国机器人企业来说，通过海外经销商销售机器人，与向海外合作伙伴提供开发机器人所需要的技术，可能需要作出不同的经营安排。",
-     "source": "钛媒体",
-     "zh": "出口管制之下，中国机器人的两条出海路"
-    },
-    {
-     "title": "特斯拉弗里蒙特工厂下线第 400 万辆整车，占品牌总产量约四成",
-     "link": "https://www.ithome.com/1/035/452.htm",
-     "pubDate": "Wed, 02 Dec 2026 02:27:55 GMT",
-     "summary": "IT之家 12 月 2 日消息，特斯拉弗里蒙特工厂迎来又一个里程碑。特斯拉制造官方账号当地时间 12 月 1 日在 X 平台发文：“祝贺弗里蒙特工厂团队，下线第 400 万辆整车！” 特斯拉在今年 7 月完成了集团累计第 1000 万辆整车的生产，那台里程碑车辆同样产自弗里蒙特。弗里蒙特累计产出 400 万辆，约占特斯拉全部历史总产量的 40%。 弗里蒙特是特斯拉第一座整车工厂，多个重要产量里程碑都诞生于此：2020 年的第 100 万辆，以及后续的第 600 万、700 万、1000 万辆。 如今这座工厂生产 Model 3 与 Model Y，规划年产能超过 50 万辆。这里此前也生产 M",
-     "source": "IT之家",
-     "zh": "特斯拉弗里蒙特工厂下线第 400 万辆整车，占品牌总产量约四成"
-    },
-    {
-     "title": "魏牌CEO，为什么总拿不到大结果？",
-     "link": "https://www.tmtpost.com/8224517.html",
-     "pubDate": "Wed, 02 Dec 2026 10:26:32 +0800",
-     "summary": "换不完的CEO，补不完的短板。",
-     "source": "钛媒体",
-     "zh": "魏牌CEO，为什么总拿不到大结果？"
     },
     {
      "title": "北美独立站同一套素材，美加用户反应差这么多正常吗？",
@@ -1841,70 +1913,6 @@
      "zh": "Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity (Theodore Schleifer/New York Times)"
     },
     {
-     "title": "《GTA 6》发售首周，占据全美 PS5、全球 XBOX Series X/S 四成游戏时长",
-     "link": "https://www.ithome.com/1/035/451.htm",
-     "pubDate": "Wed, 02 Dec 2026 02:24:48 GMT",
-     "summary": "IT之家 12 月 2 日消息，《GTA 6》发售后销量一路飙升，据 R 星统计，销量已超过 3250 万份。不过，其创造的纪录不止于销售成绩。大量玩家甚至放下手头的其他事情，全身心投入游戏，在玩家参与度方面也创下了惊人纪录。 11 月 30 日晚间，Circana 行业分析师马特 · 皮斯卡特拉（Mat Piscatella）在 Bluesky 平台指出，在截至 11 月 21 日的发售周，《GTA 6》占据了 美国 PS5 和全球 XBOX Series X/S 平台超过 40% 的总游戏时长 。 也就是说，那一周这两大平台上 每 100 小时的游戏时间，就有 40 多个小时花在《GTA ",
-     "source": "IT之家",
-     "zh": "《GTA 6》发售首周，占据全美 PS5、全球 XBOX Series X/S 四成游戏时长"
-    },
-    {
-     "title": "中餐申遗成功，为什么中国名菜这么多，申遗却不能报菜名？",
-     "link": "https://www.huxiu.com/article/4910125.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 10:24:17 +0800",
-     "summary": "本文来自微信公众号： 果壳 ，作者：李小葵，原文标题：《中餐申遗成功！为什么中国名菜这么多，申遗却不能报菜名？》 昨天，中餐申遗成功了！ 到底是哪道菜这么厉害？烤鸭、麻婆豆腐、红烧肉？还是川菜、粤菜、东北菜？ 但这次申遗成功的，却并不是某道菜或某个菜系，而是“中餐——中国人关于食物烹饪及享用的知识和实践”。这个文绉绉的名字，说的其实是中国人从挑选食材、加工烹饪，到搭配饭菜、安排一餐、分享食物的整套知识和做法。 等等，可中国好吃的菜这么多，选几道最有代表性的不是更直接吗？ 什么才能代表中餐？ 中餐申遗，已经努力了很多年。 早在2011年，中国就尝试以“传统烹饪技艺”为主题申遗。 中餐的烹饪技艺确",
-     "source": "虎嗅",
-     "zh": "中餐申遗成功，为什么中国名菜这么多，申遗却不能报菜名？"
-    },
-    {
-     "title": "华为 MatePad Mini / Pro Max 等平板率先推送 HarmonyOS 7.0.0.130 版本，实装 AI 快捷栏功能",
-     "link": "https://www.ithome.com/1/035/450.htm",
-     "pubDate": "Wed, 02 Dec 2026 02:21:24 GMT",
-     "summary": "IT之家 12 月 2 日消息，据用户反馈，华为 MatePad Edge / Mini / Pro Max 等平板率先推送了鸿蒙 HarmonyOS 7.0.0.130 版本升级，实装了 AI 快捷栏功能，同时还带来了多屏协同解锁能力。 IT之家附华为平板本次更新内容如下： 亮点功能 桌面 1. 桌面新增 AI 快捷栏 ，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面和个性化 > 桌面设置 > AI 快捷栏）。 2.在桌面不同区域下滑，您可快速打开通知中心、控制中心或小艺搜索，提升操作效率，从桌面上方区域下滑进入小艺搜索，左下方区域下滑进入通知中心，右下方区域下滑进入",
-     "source": "IT之家",
-     "zh": "华为 MatePad Mini / Pro Max 等平板率先推送 HarmonyOS 7.0.0.130 版本，实装 AI 快捷栏功能"
-    },
-    {
-     "title": "曝英特尔单 Tile 解锁版 Nova Lake-S 处理器 PL1 和 PL2 均为 250W",
-     "link": "https://www.ithome.com/1/035/449.htm",
-     "pubDate": "Wed, 02 Dec 2026 02:21:16 GMT",
-     "summary": "IT之家 12 月 2 日消息，消息源 @jaykihn0 今天（12 月 2 日）在 X 平台发布推文，爆料称英特尔即将推出的 Nova Lake-S 处理器平台将采用新的功耗限制， 所有单 Tile 型号的解锁版 PL1 和 PL2 均采用 250W 功耗限制。 IT之家注：单 Tile 型号（single-tile SKUs）指只用一个计算 Tile 的 Nova Lake-S 桌面处理器。根据目前爆料信息，单 Tile 型号最多有 28 个核心，由 8 个 P 核、16 个 E 核和 4 个 LPE 核组成。解锁版（包括带 BFC 缓存的版本）的 PL1 和 PL2 都是 250W。 ",
-     "source": "IT之家",
-     "zh": "曝英特尔单 Tile 解锁版 Nova Lake-S 处理器 PL1 和 PL2 均为 250W"
-    },
-    {
-     "title": "威刚 XPG 发布 ARMAX AWAKEN RGB DDR5 内存模组，应用纳米压印工艺",
-     "link": "https://www.ithome.com/1/035/447.htm",
-     "pubDate": "Wed, 02 Dec 2026 02:17:42 GMT",
-     "summary": "IT之家 12 月 2 日消息，威刚 (ADATA) 旗下 XPG 昨日发布了全新 UDIMM 内存模组 ARMAX AWAKEN RGB DDR5。其 将纳米压印 (NIL) 工艺用于马甲装饰 ，为导光条融入 XPG 标志性的三角几何图纹。 当关闭 RGB 时，ARMAX AWAKEN RGB DDR5 可展现鲜明的几何线条与细致的金属质感；而当灯效亮起时，缤纷流动的色彩进一步凸显几何图纹与 XPG 品牌标志。此外其散热片 50% 为回收铝材、导光条 50% 为消费后回收塑料。 威刚 XPG ARMAX AWAKEN RGB DDR5 提供 16GB / 32GB 两种单条容量 ， 可选 5",
-     "source": "IT之家",
-     "zh": "威刚 XPG 发布 ARMAX AWAKEN RGB DDR5 内存模组，应用纳米压印工艺"
-    },
-    {
-     "title": "长安汽车 11 月销量 24.22 万辆，海外销量连续 10 个月同比大幅增长",
-     "link": "https://www.ithome.com/1/035/446.htm",
-     "pubDate": "Wed, 02 Dec 2026 02:17:27 GMT",
-     "summary": "IT之家 12 月 2 日消息，长安汽车今日宣布，11 月销量 24.22 万辆，其中新能源销量 14.48 万辆，同比增长 14.8%。11 月海外销量 9.34 万辆，同比增长 68.2%。 IT之家注意到，长安汽车海外销量已连续 10 个月实现同比大幅增长。 作为长安汽车新能源战略的核心载体，长安启源 11 月销量达 63,853 辆。旗下主力车型长安启源 Q06 表现尤为亮眼，11 月销量 10,398 辆，实现上市后连续两月销量破万。此外，长安启源近日还荣获“中央企业品牌引领行动第二批创建成果”优秀产品品牌称号。 深蓝汽车 11 月销量 30,088 辆，连续 3 个月实现月销超 3",
-     "source": "IT之家",
-     "zh": "长安汽车 11 月销量 24.22 万辆，海外销量连续 10 个月同比大幅增长"
-    },
-    {
-     "title": "联泓新科3062万收购工艺包",
-     "link": "https://www.huxiu.com/article/4910119.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 10:17:18 +0800",
-     "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清 联泓新科拿出3061.89万元现金，向控股股东联泓集团买下国科山东60%股权。这笔关联交易买下的不是成熟产能，联泓新科实际承接的是两项尚未工业化的工艺包。本次对价低于联泓集团原出资，零贬值重估把转化风险转给了上市公司。 2026年12月初披露的交易方案，很快在市场上引来疑问。 国科山东定位为化工新材料中试平台，过去两年多营业收入一直为零，账面持续亏损。 公告显示，本次交易按评估值作价，标的整体评估增值率达到45.12%。 不少市场快讯顺着表面数字，把焦点放在“溢价买亏损关联资产”上。这些报道只停留在总对价和亏损表象。 它们没有翻开港交所关连交易公告",
-     "source": "虎嗅",
-     "zh": "联泓新科3062万收购工艺包"
-    },
-    {
-     "title": "老师称禁不完，纸质短剧成校园爆品",
-     "link": "https://www.huxiu.com/article/4909866.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 10:17:18 +0800",
-     "summary": "校园里，1元一本的纸质短剧小册子成了小学生的新宠，零花钱秒清。学校严禁手机，这些连环画式&ldquo;掌心书&rdquo;成了孩子们的课间精神粮。但热度过去或监管加严，这波纸质短剧也会像萝卜刀一样迅速凉凉，注定只是校园小卖部的短命爆品。",
-     "source": "虎嗅",
-     "zh": "老师称禁不完，纸质短剧成校园爆品"
-    },
-    {
      "title": "欧洲短剧订阅付费转化卡在支付失败率上，该怎么排查？",
      "link": "https://www.baijing.cn/question/639104",
      "pubDate": "Wed, 02 Dec 2026 02:06:21 +0000",
@@ -1916,7 +1924,7 @@
      "title": "Code-driven AI illustrations are more useful than images from image models",
      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
      "pubDate": "Wed, 02 Dec 2026 01:56:11 +0000",
-     "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 5 # Comments: 1",
+     "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 9 # Comments: 1",
      "source": "Hacker News",
      "zh": "Code-driven AI illustrations are more useful than images from image models"
     },
@@ -1959,14 +1967,6 @@
      "summary": "Christopher Nardi / National Post : Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach &nbsp; &mdash;&nbsp; OTTAWA &mdash; Hackers managed to steal at least 125,000 files from an export permit sy",
      "source": "Techmeme",
      "zh": "Canadian Foreign Affairs Minister Anita Anand says hackers stole 125K+ files from a military export permit system, as part of a suspected AI-enabled breach (Christopher Nardi/National Post)"
-    },
-    {
-     "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-     "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-     "pubDate": "Wed, 02 Dec 2026 00:52:21 +0000",
-     "summary": "Article URL: https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/ Comments URL: https://news.ycombinator.com/item?id=50723511 Points: 27 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Can we stop with the vulnerability fear, uncertainty and doubt, please"
     }
    ]
   },
@@ -1976,6 +1976,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google is making Android safer during calls with these latest updates",
+     "link": "https://www.androidauthority.com/google-december-android-call-security-updates-3741975/",
+     "pubDate": "Wed, 02 Dec 2026 02:51:32 +0000",
+     "summary": "Android's December security update brings new call protections and smarter spam detection.",
+     "source": "Android Authority",
+     "zh": "Google is making Android safer during calls with these latest updates"
+    },
     {
      "title": "Redmi Pad 3 gets certified on its way to launch",
      "link": "https://www.gsmarena.com/redmi_pad_3_gets_certified_on_its_way_to_launch-news-75724.php",
@@ -2207,14 +2215,6 @@
      "summary": "Ahead of the Android XR launch on December 10, Google has released the “Glasses” companion app on the Play Store and Apple App Store . more…",
      "source": "9to5Google",
      "zh": "‘Glasses app from Google’ companion released on Android and iOS"
-    },
-    {
-     "title": "T-Mobile customers receive surprise $108 in second payment from data breach lawsuit",
-     "link": "https://www.androidauthority.com/t-mobile-data-breach-settlement-second-payout-3741921/",
-     "pubDate": "Tue, 01 Dec 2026 20:11:51 +0000",
-     "summary": "The money is from what was left in the settlement fund after the first round of distribution.",
-     "source": "Android Authority",
-     "zh": "T-Mobile customers receive surprise $108 in second payment from data breach lawsuit"
     }
    ]
   },
@@ -2225,12 +2225,92 @@
    "total": 13,
    "items": [
     {
+     "title": "Marvell projects fiscal 2028 revenue over $22B as it targets closing Lumentum deal by end of calendar 2027",
+     "link": "https://seekingalpha.com/news/4678446-marvell-projects-fiscal-2028-revenue-over-22b-as-it-targets-closing-lumentum-deal-by-end-of?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 01 Dec 2026 22:02:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Marvell projects fiscal 2028 revenue over $22B as it targets closing Lumentum deal by end of calendar 2027"
+    },
+    {
      "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-     "pubDate": "Wed, 02 Dec 2026 02:42:56 GMT",
-     "summary": "",
+     "pubDate": "Wed, 02 Dec 2026 03:00:55 GMT",
+     "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
      "source": "CNBC",
      "zh": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says"
+    },
+    {
+     "title": "字节剪映系换帅：支颖出任负责人，张楠卸任",
+     "link": "http://finance.eastmoney.com/news/1416,202612023945178234.html",
+     "pubDate": "Wed, 02 Dec 2026 11:00:45 +0800",
+     "summary": "据多个独立信源消息，近期剪映系完成了一次整体的组织调整：包括剪映、CapCut、即梦、Dreamina、醒图在内的剪映系业务，将整体交由TikTok产品与运营负责人 支颖 负责。其中，支持即梦的模型算法团队汇报给曾妍，曾妍接管即梦的模型技术，这也显示，字节正在进一步聚焦AI战略，加快业务和模型的融合。 原剪映业务负责人 张楠（Kelly） 会正式转为内部顾问，参与公司文化和管理工作。这是继2026年10月小云雀并入即梦这个小调整后，剪映系的再一轮大调整。 （文章来源： 36氪 ）",
+     "source": "东方财富股票",
+     "zh": "字节剪映系换帅：支颖出任负责人，张楠卸任"
+    },
+    {
+     "title": "黄仁勋听证会后，英伟达发表声明：将继续与新一届国会保持全面沟通",
+     "link": "http://stock.eastmoney.com/news/1611,202612023945177727.html",
+     "pubDate": "Wed, 02 Dec 2026 11:00:07 +0800",
+     "summary": "英伟达 首席执行官黄仁勋结束了在美国众议院外交事务委员会和中国问题特别委员会近12个小时的问询后， 英伟达 发表了一份声明。这家 AI芯片 制造商将黄仁勋此次出席国会问询视为公司持续与美国政府合作的一部分。 英伟达 表示：“黄仁勋今天出席国会问询，是英伟达持续致力于提高透明度、与政府保持公开沟通的一部分。我们感谢此次分享公司观点和事实的机会，并承诺将继续就英伟达在维护美国国家安全、保持美国全球科技领先地位方面所发挥的作用展开对话。”英伟达还提到了公司总法律顾问蒂姆·泰特定于周三接受国会议员问询，以及黄仁勋将于周四出席参议院 银行 委员会听证会，并将这两项安排视为公司配合国会工作的进一步体现。 ",
+     "source": "东方财富股票",
+     "zh": "黄仁勋听证会后，英伟达发表声明：将继续与新一届国会保持全面沟通"
+    },
+    {
+     "title": "拓维信息、三六零走强！网安与华为链双驱动，软件板块上涨",
+     "link": "http://finance.eastmoney.com/news/1353,202612023945177879.html",
+     "pubDate": "Wed, 02 Dec 2026 10:58:28 +0800",
+     "summary": "12月2日，软件ETF招商（159899）标的指数涨近3%，盘中成交额超4668万，盘中现溢价。从板块内部细分结构来看，网络安全概念涨近4%，启明星辰10cm涨停，深信服、天融信涨超7%，东方国信、三六零跟涨。华为昇腾、华为算力与鸿蒙方向亦明显活跃，拓维信息、润和软件同步走强。 【网络安全重要催化：AI研究触及密码学底层】 网络安全走强的直接线索来自Anthropic近期公开的理论密码学研究。相关成果提出针对部分结构化格问题的量子攻击算法，涉及后量子密码标准ML-KEM、ML-DSA所依赖的数学基础，因而引发市场对密码体系升级的关注。 山西证券研报指出，现有加密体系受现实影响可控，但相关研究已",
+     "source": "东方财富股票",
+     "zh": "拓维信息、三六零走强！网安与华为链双驱动，软件板块上涨"
+    },
+    {
+     "title": "南向资金净买入额达40亿港元",
+     "link": "http://hk.eastmoney.com/news/11792,202612023945177577.html",
+     "pubDate": "Wed, 02 Dec 2026 10:58:11 +0800",
+     "summary": "截至目前，南向资金净买入额达40亿港元。",
+     "source": "东方财富股票",
+     "zh": "南向资金净买入额达40亿港元"
+    },
+    {
+     "title": "美联储12月加息25个基点的概率为88.9%",
+     "link": "http://www.eeo.com.cn/2026/1202/1109949.shtml",
+     "pubDate": "Wed, 02 Dec 2026 10:56:11 +0800",
+     "summary": "据CME“美联储观察”：美联储12月加息25个基点的概率为88.9%，加息50个基点的概率为11.1%。",
+     "source": "经济观察网",
+     "zh": "美联储12月加息25个基点的概率为88.9%"
+    },
+    {
+     "title": "港股AI次新股盘中快速跳水，德适(02526.HK)跌超15%",
+     "link": "http://hk.eastmoney.com/news/1535,202612023945176911.html",
+     "pubDate": "Wed, 02 Dec 2026 10:56:07 +0800",
+     "summary": "港股AI 次新股 盘中快速跳水，德适(02526.HK)跌超15%， 智谱 (02513.HK)跌超11%，此前一度涨近5%， 小马智行-W (02026.HK)跌超5%， 天数智芯 (09903.HK)、 MINIMAX-W (00100.HK)、 中科闻歌 (01956.HK)均跌超4%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "港股AI次新股盘中快速跳水，德适(02526.HK)跌超15%"
+    },
+    {
+     "title": "宁德时代港股跌幅扩大至6.4%",
+     "link": "http://finance.eastmoney.com/news/11219,202612023945177311.html",
+     "pubDate": "Wed, 02 Dec 2026 10:55:51 +0800",
+     "summary": "宁德时代 港股跌幅扩大至6.4%。",
+     "source": "东方财富股票",
+     "zh": "宁德时代港股跌幅扩大至6.4%"
+    },
+    {
+     "title": "广告收入预期下调至27亿美元，Netflix为何又把目光投向游戏？",
+     "link": "http://www.eeo.com.cn/2026/1202/1109939.shtml",
+     "pubDate": "Wed, 02 Dec 2026 10:49:52 +0800",
+     "summary": "消费者之所以愿意付费订阅，首先是为了获得优质的娱乐体验，而不是观看更多广告。",
+     "source": "经济观察网",
+     "zh": "广告收入预期下调至27亿美元，Netflix为何又把目光投向游戏？"
+    },
+    {
+     "title": "《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书发布",
+     "link": "http://www.eeo.com.cn/2026/1202/1109937.shtml",
+     "pubDate": "Wed, 02 Dec 2026 10:49:39 +0800",
+     "summary": "白皮书数据显示，截至2025年底，全国城乡持证残疾人就业人数为891.5万人。",
+     "source": "经济观察网",
+     "zh": "《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书发布"
     },
     {
      "title": "Box anticipates FY 2027 revenue of approximately $1.3B as Enterprise Advanced momentum continues",
@@ -2239,54 +2319,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Box anticipates FY 2027 revenue of approximately $1.3B as Enterprise Advanced momentum continues"
-    },
-    {
-     "title": "华为算力概念持续走高 恒为科技等十余股涨停",
-     "link": "http://finance.eastmoney.com/news/11215,202612023945171568.html",
-     "pubDate": "Wed, 02 Dec 2026 10:40:06 +0800",
-     "summary": "华为 算力概念 盘中持续走高， 恒为科技 、 深圳华强 走出4天3板，此前 常山北明 、 神州数码 、 荣联科技 、 四川长虹 、 直真科技 等多股涨停， 智明达 、 润和软件 、 拓维信息 、 软通动力 等纷纷跟涨。",
-     "source": "东方财富股票",
-     "zh": "华为算力概念持续走高 恒为科技等十余股涨停"
-    },
-    {
-     "title": "端侧AI工作站系列技术规范第二次研讨会顺利召开",
-     "link": "http://finance.eastmoney.com/news/1360,202612023945171651.html",
-     "pubDate": "Wed, 02 Dec 2026 10:40:00 +0800",
-     "summary": "近日，端侧AI工作站系列技术规范第二次研讨会成功举办。本次会议由中国 人工智能 产业联盟（AIIA）端侧智能工作组举办，来自中国信息 通信 研究院、AMD、华为、联想、摩尔线程、 百度 、海光、海思、小米、 惠普 、紫光展锐、 科大讯飞 、曙光信息、此芯科技、以太之心、 浪潮信息 、浪潮云州、中电信数智科技、可达智灵、深圳机密计算科技、 格尔软件 等30余家的行业专家与企业代表参加会议，围绕《端侧AI工作站 第1部分：总体技术要求》《端侧AI工作站 第2部分：个人级AI工作站技术要求》及《端侧AI工作站 第3部分：团队级AI工作站技术要求》编制开展深入研讨。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "端侧AI工作站系列技术规范第二次研讨会顺利召开"
-    },
-    {
-     "title": "工程机械板块走低 徐工机械跌超4%",
-     "link": "http://finance.eastmoney.com/news/11219,202612023945170611.html",
-     "pubDate": "Wed, 02 Dec 2026 10:37:00 +0800",
-     "summary": "工程机械 板块走低， 徐工机械 跌超4%， 中联重科 、 山推股份 等跟跌。",
-     "source": "东方财富股票",
-     "zh": "工程机械板块走低 徐工机械跌超4%"
-    },
-    {
-     "title": "华曙高科：部分新增品类已通过客户验证并进入小批量生产阶段，逐步签订首批订单",
-     "link": "http://finance.eastmoney.com/news/11134,202612023945170587.html",
-     "pubDate": "Wed, 02 Dec 2026 10:36:00 +0800",
-     "summary": "华曙高科 在2026年第三季度业绩说明会上表示，公司 3D打印 设备大部分零部件都已国产化，核心零部件包含激光器、振镜等存在进口和国产两种方案可供客户选择。目前国产激光器、振镜经过多年的攻关优化与应用验证，已经可以满足设备运行的要求，并具备根据设备应用要求进行持续优化调整的能力，公司目前可提供国产/进口零部件方案，由客户根据自身需求进行选择。 此外，公司部分新增品类已通过客户验证并进入小批量生产阶段，逐步签订首批订单。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "华曙高科：部分新增品类已通过客户验证并进入小批量生产阶段，逐步签订首批订单"
-    },
-    {
-     "title": "韩国Kospi指数涨幅收窄；最新上涨1.3%，报5354.52点",
-     "link": "http://finance.eastmoney.com/news/1351,202612023945170413.html",
-     "pubDate": "Wed, 02 Dec 2026 10:34:52 +0800",
-     "summary": "韩国Kospi指数涨幅收窄；最新上涨1.3%，报5354.52点。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "韩国Kospi指数涨幅收窄；最新上涨1.3%，报5354.52点"
-    },
-    {
-     "title": "特朗普：黄仁勋的陈述听起来非常诚实，假如没问题就该让他回去工作",
-     "link": "http://finance.eastmoney.com/news/1354,202612023945166344.html",
-     "pubDate": "Wed, 02 Dec 2026 10:34:52 +0800",
-     "summary": "当地时间12月1日， 英伟达 首席执行官黄仁勋来到美国国会，接受众议院两个委员会长达约8小时的闭门质询。同日，特朗普再次公开力挺黄仁勋。 据彭博社报道，当天，特朗普在白宫被记者问及此事时表示：“我读了他的陈述，虽然很长，但我读了。在我听来，那是一份非常诚实的陈述。” 特朗普再次将黄仁勋比作美国棒球传奇人物贝比·鲁斯，称自己不希望其他国家得到这样的人才。 特朗普表示，自己能够理解黄仁勋的观点。 他还表示，黄仁勋将接受几天质询，假如一切没有问题，就应该让他回去工作。 （文章来源：国是直通车）",
-     "source": "东方财富股票",
-     "zh": "特朗普：黄仁勋的陈述听起来非常诚实，假如没问题就该让他回去工作"
     },
     {
      "title": "我国规模最大高丰度镱-176同位素生产基地建成",
@@ -2305,14 +2337,6 @@
      "zh": "最高溢价超40%拿地，区域民企在算一笔什么账"
     },
     {
-     "title": "中一签最多赚3万元 A股再现“肉签”",
-     "link": "http://stock.eastmoney.com/news/11134,202612023945163122.html",
-     "pubDate": "Wed, 02 Dec 2026 10:28:55 +0800",
-     "summary": "今日， 傲拓科技登陆上交所科创板 。该股大幅高开，随后维持震荡走势。截至发稿，该股报 69.44元/股 ，涨幅收窄至 281.96% 。 该股发行价为18.18元/股，若按盘中最高价82元/股计算， 中一签（500股）浮盈超31910元。 傲拓科技是一家专注于可编程逻辑控制器（PLC）研发、生产和销售的国家级 专精特新 “小巨人”企业， 核心产品中大型PLC是工业领域的关键工业控制器。PLC与CAD/CAM、 机器人 并称为现代工业自动化的三大支柱，是工业自动化体系的底层关键基础设备。公司产品先后落地三峡水电站机组自主可控改造、南水北调东线江都四站改造、胜利油田生产信息化、青岛地铁四号线BAS",
-     "source": "东方财富资讯",
-     "zh": "中一签最多赚3万元 A股再现“肉签”"
-    },
-    {
      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
      "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
      "pubDate": "Wed, 02 Dec 2026 02:28:42 GMT",
@@ -2329,14 +2353,6 @@
      "zh": "腾讯的AI补课，光靠砸钱还不够"
     },
     {
-     "title": "A股又现肉签，“小巨人”上市首日股价大涨340.04%，中一签赚约3万元",
-     "link": "http://www.eeo.com.cn/2026/1202/1109878.shtml",
-     "pubDate": "Wed, 02 Dec 2026 10:26:20 +0800",
-     "summary": "中新经纬12月2日电 2日，傲拓科技正式在上交所科创板上市。该股发行价格为18.18元/股，开盘上涨340.04%，股价报80元/股，投资者中一签(500股)浮盈30910元。 傲拓科技本次发行预计募集资金总额为6.86亿元，扣除7747.72万元(不含增值税)的发行费用后，预计募集资金净额为6.09亿元。 傲拓...",
-     "source": "经济观察网",
-     "zh": "A股又现肉签，“小巨人”上市首日股价大涨340.04%，中一签赚约3万元"
-    },
-    {
      "title": "A股三大股指震荡回落，创业板早盘涨超1%后翻绿，太空算力、AI安全爆发，恒科指、恒指均跌超1%，科网股走低",
      "link": "https://wallstreetcn.com/articles/3787149",
      "pubDate": "Wed, 02 Dec 2026 10:25:23 +0800",
@@ -2345,52 +2361,12 @@
      "zh": "A股三大股指震荡回落，创业板早盘涨超1%后翻绿，太空算力、AI安全爆发，恒科指、恒指均跌超1%，科网股走低"
     },
     {
-     "title": "最高法发布破产审判领域典型案例",
-     "link": "http://www.eeo.com.cn/2026/1202/1109876.shtml",
-     "pubDate": "Wed, 02 Dec 2026 10:24:54 +0800",
-     "summary": "最高人民法院今天发布9件破产审判领域典型案例，涵盖重整、和解、清算、实质合并、执转破、无产可破、衍生诉讼等多元类型，涉及房地产、科创、大型炼化、珠宝消费、文旅生态、中小微企业等多个领域。",
-     "source": "经济观察网",
-     "zh": "最高法发布破产审判领域典型案例"
-    },
-    {
-     "title": "OpenAI“烧钱”猛如虎：今年现金消耗料达450亿美元 明年营收有望增两倍",
-     "link": "http://stock.eastmoney.com/news/1416,202612023945155920.html",
-     "pubDate": "Wed, 02 Dec 2026 10:17:39 +0800",
-     "summary": "受基础设施大手笔投入、以及来自 Anthropic 的竞争加剧影响，OpenAI 2026年预计“烧钱” 450亿美元 ，远高于年初预期，现金流压力持续上升。 尽管这家ChatGPT开发商预计明年营收将增至当前三倍，但支出增速飙升，令其正在推进的私募融资受阻，也考验着投资者的承接意愿。 OpenAI今年“烧钱”速度大超年初预期 据报道，OpenAI今年现金消耗预计将达到 450亿美元 ，较今年2月时预计的250亿美元 高出了80% ，2027年预计还将消耗约400亿美元。 总体而言，公司在今年第一季度现金消耗尚且可控，为37亿美元，但 下半年支出急剧攀升， 尤其是第三季度包含股权薪酬在内的经营",
-     "source": "东方财富资讯",
-     "zh": "OpenAI“烧钱”猛如虎：今年现金消耗料达450亿美元 明年营收有望增两倍"
-    },
-    {
      "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
      "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
      "pubDate": "Wed, 02 Dec 2026 02:17:14 GMT",
      "summary": "America’s most influential business leaders reflect on the investor’s legacy",
      "source": "Financial Times",
      "zh": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett"
-    },
-    {
-     "title": "英伟达GTC大会移师华盛顿 黄仁勋首日缺席 SpaceX太空超算等合作落地",
-     "link": "http://stock.eastmoney.com/news/11228,202612023945154339.html",
-     "pubDate": "Wed, 02 Dec 2026 10:13:00 +0800",
-     "summary": "这场本应由黄仁勋亲自坐镇的大会，第一次在他缺席的情况下召开。而数街区之外的国会山，黄仁勋将在众议院进行闭门作证，并于周四参加参议院 银行 委员会的公开听证会。 12月2日，华盛顿宾夕法尼亚大道的冬日寒风中， 英伟达 （NVDA.US） 2026年度GTC大会仍在进行中。 截至发稿时（美东时间12月1日晚间），大会已顺利完成首日主会场核心发布，剩余两天议程仍在推进。 与以往不同的是，这场本应由黄仁勋亲自坐镇的大会，第一次在他缺席的情况下召开。而数个街区之外的国会山，黄仁勋将在众议院进行闭门作证，并于周四参加参议院 银行 委员会的公开听证会。 01 黄仁勋缺席，众高管集体坐镇 据 英伟达 官方日程",
-     "source": "东方财富资讯",
-     "zh": "英伟达GTC大会移师华盛顿 黄仁勋首日缺席 SpaceX太空超算等合作落地"
-    },
-    {
-     "title": "英伟达：将继续和新一届国会开展充分、建设性沟通 配合相关问询与监管审查",
-     "link": "http://stock.eastmoney.com/news/1611,202612023945147673.html",
-     "pubDate": "Wed, 02 Dec 2026 10:09:32 +0800",
-     "summary": "英伟达 公司在其CEO黄仁勋国会闭门问询后发布声明称，公司将继续和新一届国会开展充分、建设性沟通，配合相关问询与监管审查。 相关报道 黄仁勋最新声明 当地时间12月1日， 英伟达 首席执行官黄仁勋 赴美国国会参加众议院相关委员会闭门听证会 。美国多家媒体披露了他为听证会准备的书面开场声明。 黄仁勋首先回顾了 英伟达 从游戏图形芯片起家，逐步拓展至高性能计算、 人工智能 赛道的发展历程，将英伟达塑造为美国本土科技企业的成功案例。 之后，黄仁勋分享了对全球AI竞争与技术管制的观点。他认为国家安全应当为技术出口划定边界，但在边界之内，应当鼓励美国企业参与市场竞争；他警示 过度限制美方芯片供应 ，或将",
-     "source": "东方财富资讯",
-     "zh": "英伟达：将继续和新一届国会开展充分、建设性沟通 配合相关问询与监管审查"
-    },
-    {
-     "title": "特朗普再谈黄仁勋回归：我避免了一场市场崩盘！",
-     "link": "http://stock.eastmoney.com/news/1416,202612023945153274.html",
-     "pubDate": "Wed, 02 Dec 2026 10:09:29 +0800",
-     "summary": "周二，美国总统特朗普再次力挺短暂去职的 英伟达 CEO黄仁勋，并表示， 其推动黄仁勋重返 英伟达 避免了一场“市场崩盘” 。 特朗普指出，黄仁勋回归后市场近期有所上涨，并再次将这位 英伟达 联合创始人比作棒球传奇人物贝比·鲁斯（Babe Ruth）。 “我说的不只是英伟达。我是说，我所做的事情 阻止了一场市场崩盘 。”特朗普在与阿塞拜疆总统伊利哈姆·阿利耶夫于椭圆形办公室会晤时对记者表示。 “选举结果出来后，我们损失了数万亿美元，”特朗普谈到民主党在上个月中期选举中的压倒性胜利时称。“我们正在努力恢复，但这无疑对市场造成了巨大的打击。” 他还表示，黄仁勋一复职，市场就反弹了。 “他们让他复职，",
-     "source": "东方财富资讯",
-     "zh": "特朗普再谈黄仁勋回归：我避免了一场市场崩盘！"
     },
     {
      "title": "Credo signals Q3 revenue $645M-$655M as it targets >85% FY27 growth and $1B OmniConnect run rate in FY28",
@@ -2417,14 +2393,6 @@
      "zh": "Warren Buffett in his own words"
     },
     {
-     "title": "特朗普政府考虑入股英伟达 业内人士怎么看？",
-     "link": "http://stock.eastmoney.com/news/11228,202612023945136782.html",
-     "pubDate": "Wed, 02 Dec 2026 09:54:28 +0800",
-     "summary": "最新报道称，美国总统特朗普提出了由美国政府入股 英伟达 的大胆构想。此举可能进一步打破美国往届政府的常规，凸显出本届白宫团队正全力推动入股私营企业这一激进转向。 据新兴媒体公司Semafor周二最先披露，特朗普正权衡政府是否应直接购入 英伟达 的股份。作为先进制程芯片巨头， 英伟达 在本轮 人工智能 浪潮中占据着咽喉地位。 而此项潜在入股如果成真，也意味着紧随白宫此前在黄仁勋风波一事中扮演关键斡旋角色之后，双方关系的进一步“交织”。 白宫在置评时转引了特朗普于11月23日接受采访时的一番表态。当时特朗普就曾坦言自己“非常愿意”让美国政府获得英伟达的部分股权，但也担心法律问题，例如这是否会使政府",
-     "source": "东方财富资讯",
-     "zh": "特朗普政府考虑入股英伟达 业内人士怎么看？"
-    },
-    {
      "title": "哀悼巴菲特！华尔街致敬“怎么赢”，科技界怀念“无价善良”",
      "link": "https://wallstreetcn.com/articles/3787145",
      "pubDate": "Wed, 02 Dec 2026 09:47:13 +0800",
@@ -2449,20 +2417,52 @@
      "zh": "Healthequity outlines fiscal 2027 revenue of $1.418B-$1.425B as it expands next-gen app rollout"
     },
     {
-     "title": "California sues Berkshire-owned Pilot Travel Centers for alleged price gouging",
-     "link": "https://seekingalpha.com/news/4678441-california-sues-berkshire-owned-pilot-travel-centers-for-alleged-price-gouging?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 01 Dec 2026 20:28:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "California sues Berkshire-owned Pilot Travel Centers for alleged price gouging"
-    },
-    {
      "title": "各大媒体的“巴菲特悼词”：历史上最伟大投资者",
      "link": "https://wallstreetcn.com/articles/3787143",
      "pubDate": "Wed, 02 Dec 2026 09:25:28 +0800",
      "summary": "当地时间12月1日，伯克希尔·哈撒韦宣布，公司名誉董事长沃伦·巴菲特安详离世，终年96岁。伯克希尔CEO格雷格·阿贝尔在随公告发布的悼文中写道： 历史会记住沃伦是有史以来最伟大的投资者。 从BBC、《金融时报》、《华尔街日报》、《纽约时报》到彭博等多家媒体用不同称呼概括巴菲特： 全世界最伟大的投资者、美国传奇投资者、奥马哈先知、现代弥达斯，以及全球选股者的民间英雄。 这些称呼分别指向他的长期回报、投资方法、商业操守、公众影响力和慈善承诺。 BBC：“全世界最伟大的投资者”，也是捐出财富的慈善家 （ 图片来源：BBC ） BBC在标题中直接称巴菲特为“全世界最伟大的投资者”，同时强调他承诺捐出财",
      "source": "华尔街见闻",
      "zh": "各大媒体的“巴菲特悼词”：历史上最伟大投资者"
+    },
+    {
+     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+     "pubDate": "Wed, 02 Dec 2026 01:10:27 GMT",
+     "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+     "source": "CNBC",
+     "zh": "Warren Buffett, the billionaire sage of investing, dies at age 96"
+    },
+    {
+     "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+     "link": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 01:07:00 GMT",
+     "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96"
+    },
+    {
+     "title": "Sometimes 8% growth is better than 10%",
+     "link": "https://www.ft.com/content/2513416e-404e-42f3-9ccf-d6c49611fb1e?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 01:00:09 GMT",
+     "summary": "Vietnam is developing fast, but the quality of growth matters, not just the quantity",
+     "source": "Financial Times",
+     "zh": "Sometimes 8% growth is better than 10%"
+    },
+    {
+     "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+     "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+     "pubDate": "Wed, 02 Dec 2026 01:00:00 GMT",
+     "summary": "Executives bought stocks in their own companies in November at the highest rate in three years",
+     "source": "MarketWatch",
+     "zh": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market"
+    },
+    {
+     "title": "影响一切！高盛周末电话会：“Token支出”增长在过去6周“趋于停滞”，这让市场对资本支出感到担忧",
+     "link": "https://wallstreetcn.com/articles/3787139",
+     "pubDate": "Wed, 02 Dec 2026 08:54:40 +0800",
+     "summary": "AI算力需求持续复利增长的核心假设正面临严峻考验，高盛高管指出底层Token支出增速已出现停滞，这不仅动摇了科技巨头的资本支出预期，更成为左右美联储货币政策与大类资产定价的关键变量。 高盛FICC业务联席主管Anshul Sehgal在周末宏观电话会上表示， 过去六周，此前保持约10%月度增速的Token支出已“趋于停滞” 。这一变化直接引发市场对AI资本支出前景的担忧，进而拖累2027年经济增长预期。 Anshul Sehgal强调， AI资本支出浪潮已成为当前最大的不确定性，将在中期内主导美联储政策路径与美股估值体系。 据高盛周一晨报披露， 卖方分析师已将2027年AI资本支出预测下调约1",
+     "source": "华尔街见闻",
+     "zh": "影响一切！高盛周末电话会：“Token支出”增长在过去6周“趋于停滞”，这让市场对资本支出感到担忧"
     }
    ]
   },

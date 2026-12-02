@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/3 00:12:16",
+ "generated_at": "2026/12/3 00:18:02",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "How to handle speed differences between a filler and a case packer",
+     "link": "https://roboticsandautomationnews.com/2026/12/02/how-to-handle-speed-differences-between-a-filler-and-a-case-packer/107955/",
+     "pubDate": "Wed, 02 Dec 2026 16:14:13 +0000",
+     "summary": "Robotic case packers need containers to arrive with predictable spacing and orientation. When a filler keeps running through a short packer stop, product can back up; when the packer restarts, a sudden surge can disrupt its infeed. Conveying and controls manage motion, spacing and orientation, while",
+     "source": "Robotics & Automation",
+     "zh": "How to handle speed differences between a filler and a case packer"
+    },
+    {
      "title": "What Front-Office Automation Looks Like for a Small Plumbing Company",
      "link": "https://roboticsandautomationnews.com/2026/12/02/front-office-automation-small-plumbing-company/107946/",
      "pubDate": "Wed, 02 Dec 2026 15:24:46 +0000",
@@ -552,14 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ecommerce landing pages have to do more than look polished. They need to communicate an offer clearly, work smoothly across devices, connect with the rest of the ecommerce stack, and give teams enough flexibility to test and improve the experience over time. AI is increasingly becoming part of that ",
      "source": "Robotics & Automation",
      "zh": "Top AI Tools for Building and Optimizing Ecommerce Landing Pages in 2027"
-    },
-    {
-     "title": "How AI Helps J&T Express Keep Millions of Parcels Moving",
-     "link": "https://roboticsandautomationnews.com/2026/12/02/how-ai-helps-jt-express-keep-millions-of-parcels-moving/107918/",
-     "pubDate": "Wed, 02 Dec 2026 12:16:29 +0000",
-     "summary": "The global courier company is implementing AI monitoring solutions to stop a single stuck package from disrupting hundreds of shipping times. What can disrupt a sorting centre designed to handle more than six million parcels a day? A single stuck parcel. Across J&T Express’s facilities in 13 countri",
-     "source": "Robotics & Automation",
-     "zh": "How AI Helps J&T Express Keep Millions of Parcels Moving"
     },
     {
      "title": "Top 10 robotics stories of November 2026",
@@ -746,12 +746,12 @@ window.INDUSTRY_DATA = {
      "zh": "The 2027 Volvo EX90 Ditches The Single-Motor Version"
     },
     {
-     "title": "The Lucid Gravity Just Set A New EV Range Record",
+     "title": "The Lucid Gravity Just Went Over 600 Miles On One Charge. (By Driving Very Slowly)",
      "link": "https://insideevs.com/news/817456/lucid-gravity-range-record/",
      "pubDate": "Wed, 02 Dec 2026 08:11:06 +0000",
      "summary": "The American electric SUV snatched the Guinness World Record from the Polestar 3, going over 600 miles on a single charge.",
      "source": "InsideEVs",
-     "zh": "The Lucid Gravity Just Set A New EV Range Record"
+     "zh": "The Lucid Gravity Just Went Over 600 Miles On One Charge. (By Driving Very Slowly)"
     },
     {
      "title": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
@@ -825,6 +825,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
+     "pubDate": "Wed, 02 Dec 2026 10:12:47 -0600",
+     "summary": "Brent crude traded at $96.20 per barrel at 10:23 a.m. ET on Wednesday, up 1.49% on the day, after Iran's Revolutionary Guards said two more tankers had struck mines in the Strait of Hormuz late Tuesday. West Texas Intermediate rose 1.79% to $87.96. The physical price for Murban stood at $91.36, up 4",
+     "source": "OilPrice",
+     "zh": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes"
+    },
     {
      "title": "Oil Prices Climb Despite Crude Inventory Build",
      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Climb-Despite-Crude-Inventory-Build.html",
@@ -960,14 +968,6 @@ window.INDUSTRY_DATA = {
      "summary": "BayWa r.e. will rebrand as Neo r.e. on March 1, 2027, as part of its planned transition to independence. The company will retain its focus on wind, solar and battery storage project development, while its solar and energy trading businesses will continue to operate under the BayWa r.e. brand. The po",
      "source": "pv magazine",
      "zh": "BayWa r.e. to become independent company, rebrand as Neo r.e."
-    },
-    {
-     "title": "Iran Is Beating the U.S. Blockade With Trucks, LPG and Ship Swaps",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Is-Beating-the-US-Blockade-With-Trucks-LPG-and-Ship-Swaps.html",
-     "pubDate": "Wed, 02 Dec 2026 06:30:00 -0600",
-     "summary": "While the U.S. blockade in the Gulf of Oman prevents Iran from exporting its crude oil on large tankers, the Islamic Republic is still slipping fuels and petrochemicals via land and sea routes bypassing the blockade, the Wall Street Journal reports, quoting ship-tracking data and Middle East officia",
-     "source": "OilPrice",
-     "zh": "Iran Is Beating the U.S. Blockade With Trucks, LPG and Ship Swaps"
     },
     {
      "title": "Allegro unveils 800 kWh microemulsion flow battery",
@@ -1730,6 +1730,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "美国人笑完了“姐姐”，中国家庭却笑不出来",
+     "link": "https://www.huxiu.com/article/4910416.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 00:09:58 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：毛大庆 美国喜综《周六夜现场》（Saturday Night Live，简称SNL）最近播了一个小品，竟然在全美引发了一场关于家庭照护的社会讨论。 小品的情节并不复杂。一个男人站出来介绍一种免费的老年护理服务，名字叫“姐姐”。他一本正经地告诉观众，你的姐姐可以全天候照顾年迈的父母，而且完全免费。 接下来，剧情开始展示这项服务的具体功能：姐姐辞掉工作，退掉租约，从美国的一头搬到另一头，接管父亲的生活。哥哥则待在远处，偶尔发来一条短信：“爸爸摔倒了。” 所有人都笑了。 笑过之后，很多人发现，他们其实是在笑自己的生活。 这段小品在美国社交平台上的观看次数已经",
+     "source": "虎嗅",
+     "zh": "美国人笑完了“姐姐”，中国家庭却笑不出来"
+    },
+    {
+     "title": "AI 'Prepping' for the Medium Term",
+     "link": "https://anil.recoil.org/notes/ai-prepping",
+     "pubDate": "Wed, 02 Dec 2026 16:04:33 +0000",
+     "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping Comments URL: https://news.ycombinator.com/item?id=50730923 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "AI 'Prepping' for the Medium Term"
+    },
+    {
      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
      "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
@@ -1741,9 +1757,17 @@ window.INDUSTRY_DATA = {
      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
      "link": "https://www.ithome.com/1/036/048.htm",
      "pubDate": "Wed, 02 Dec 2026 15:55:58 GMT",
-     "summary": "IT之家 12 月 2 日消息，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。 据韩联社今日报道，这名 40 多岁的男子于 11 月 24 日与 Claude 对话时，由于不满 Claude 给出的答案，宣称自己将炸毁 Anthropic 公司总部，甚至还给出了自己关于运送炸药的计划。 后续，Anthropic 将相关聊天内容及用户信息转交美国联邦调查局（FBI），随后 FBI 请求韩国警方协助调查。 再然后，韩国警方根据 IP 地址等信息追踪到男子位于南杨州市的住所，并于 12 月 2 日上午约 11 时上门调查。根据通报，警方在屋内没有发现爆",
+     "summary": "IT之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。 这名 40 多岁的男子于 11 月 24 日与 Claude 对话时，由于不满 Claude 给出的答案，宣称自己将炸毁 Anthropic 公司总部，甚至还给出了自己关于运送炸药的计划。 后续，Anthropic 将相关聊天内容及用户信息转交美国联邦调查局（FBI），随后 FBI 请求韩国警方协助调查。 再然后，韩国警方根据 IP 地址等信息追踪到男子位于南杨州市的住所，并于 12 月 2 日上午约 11 时上门调查。根据通报，警方在屋内没有发现爆",
      "source": "IT之家",
      "zh": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动"
+    },
+    {
+     "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+     "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "pubDate": "Wed, 02 Dec 2026 15:52:27 +0000",
+     "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 89 # Comments: 33",
+     "source": "Hacker News",
+     "zh": "NSA Advises Immediate Transition to Post-Quantum Cryptography"
     },
     {
      "title": "Jensen Huang makes a surprise appearance at Nvidia&apos;s GTC conference in Washington DC; he was absent on its first day as he testified on Capitol Hill (Kif Leswing/CNBC)",
@@ -1781,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时",
      "link": "https://www.ithome.com/1/036/045.htm",
      "pubDate": "Wed, 02 Dec 2026 15:26:01 GMT",
-     "summary": "IT之家 12 月 2 日消息，《地铁 2039》确认开发完成，进入压盘阶段。IGN 今日公布了一段长达 18 分钟的《地铁 2039》独家实机演示（等待视频上传）。 这段视频由 PC 版本录制，首次展示游戏用户界面，内容来自仍在开发中的测试版本，画面和表现效果不代表最终成品。 IGN 表示，这段 18 分钟的演示仅截取自游戏中的一个关卡片段，并通过切换不同场景展示多种玩法。完整关卡预计需要 3 至 4 小时才能完成。为避免剧透，视频还删去了大部分过场动画，并缩短了部分过场内容。 IGN 表示，计划在 12 月持续推出《地铁 2039》相关内容，包括采访《地铁》小说系列作者德米特里 · 格鲁霍",
+     "summary": "IT之家 12 月 2 日消息，《地铁 2039》确认开发完成，进入压盘阶段。IGN 今日公布了一段长达 18 分钟的《地铁 2039》独家实机演示。 这段视频由 PC 版本录制，首次展示游戏用户界面，内容来自仍在开发中的测试版本，画面和表现效果不代表最终成品。 IGN 表示，这段 18 分钟的演示仅截取自游戏中的一个关卡片段，并通过切换不同场景展示多种玩法。完整关卡预计需要 3 至 4 小时才能完成。为避免剧透，视频还删去了大部分过场动画，并缩短了部分过场内容。 IGN 表示，计划在 12 月持续推出《地铁 2039》相关内容，包括采访《地铁》小说系列作者德米特里 · 格鲁霍夫斯基（Dmit",
      "source": "IT之家",
      "zh": "《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时"
     },
@@ -1829,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
      "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
      "pubDate": "Wed, 02 Dec 2026 14:48:05 +0000",
-     "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 69 # Comments: 45",
+     "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 91 # Comments: 67",
      "source": "Hacker News",
      "zh": "GameMaker adopts Godot's AI policy, hoping to establish consistency"
     },
@@ -1853,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Objections to \"AI\"",
      "link": "https://eugenrochko.com/robots",
      "pubDate": "Wed, 02 Dec 2026 14:34:39 +0000",
-     "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 255 # Comments: 317",
+     "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 295 # Comments: 389",
      "source": "Hacker News",
      "zh": "Objections to \"AI\""
     },
@@ -1885,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
      "link": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
      "pubDate": "Wed, 02 Dec 2026 13:30:34 +0000",
-     "summary": "Article URL: https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking Comments URL: https://news.ycombinator.com/item?id=50728799 Points: 83 # Comments: 36",
+     "summary": "Article URL: https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking Comments URL: https://news.ycombinator.com/item?id=50728799 Points: 99 # Comments: 46",
      "source": "Hacker News",
      "zh": "Economist finds locking up students' phones adds 1–2 weeks of learning a year"
     },
@@ -1917,17 +1941,9 @@ window.INDUSTRY_DATA = {
      "title": "Don't Trust People Who Talk Like This",
      "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
      "pubDate": "Wed, 02 Dec 2026 12:37:23 +0000",
-     "summary": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 440 # Comments: 191",
+     "summary": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 486 # Comments: 208",
      "source": "Hacker News",
      "zh": "Don't Trust People Who Talk Like This"
-    },
-    {
-     "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-     "link": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-     "pubDate": "Wed, 02 Dec 2026 12:00:58 +0000",
-     "summary": "Article URL: https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244 Comments URL: https://news.ycombinator.com/item?id=50727977 Points: 0 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor"
     },
     {
      "title": "Do adults need a measles booster vaccine? It's complicated.",
@@ -1946,28 +1962,12 @@ window.INDUSTRY_DATA = {
      "zh": "Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates"
     },
     {
-     "title": "The Bitter Lesson Ate Your AI Factory",
-     "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-     "pubDate": "Wed, 02 Dec 2026 11:52:13 +0000",
-     "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 222 # Comments: 197",
-     "source": "Hacker News",
-     "zh": "The Bitter Lesson Ate Your AI Factory"
-    },
-    {
      "title": "Ember Mug 3 Review (2026): Bigger Than Ever",
      "link": "https://www.wired.com/review/review-ember-mug-3/",
      "pubDate": "Wed, 02 Dec 2026 11:33:00 +0000",
      "summary": "The Mug 3 holds more coffee and stays hotter longer than its predecessors.",
      "source": "WIRED",
      "zh": "Ember Mug 3 Review (2026): Bigger Than Ever"
-    },
-    {
-     "title": "The Best Movies to See in Theaters Right Now",
-     "link": "https://www.wired.com/story/the-best-movies-to-see-in-theaters-right-now/",
-     "pubDate": "Wed, 02 Dec 2026 11:30:00 +0000",
-     "summary": "Catch all these movies on the big screen before Doctor Doom ruins everyone’s holiday.",
-     "source": "WIRED",
-     "zh": "The Best Movies to See in Theaters Right Now"
     }
    ]
   },
@@ -1977,6 +1977,30 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google Nest Doorbell rolls out seasonal Winter ringtones – what’s new this year [Gallery]",
+     "link": "https://9to5google.com/2026/12/02/google-nest-doorbell-winter-christmas-ringtones/",
+     "pubDate": "Wed, 02 Dec 2026 16:15:00 +0000",
+     "summary": "Google has launched its seasonal Winter ringtones for Nest Doorbell, with some key changes this year. more…",
+     "source": "9to5Google",
+     "zh": "Google Nest Doorbell rolls out seasonal Winter ringtones – what’s new this year [Gallery]"
+    },
+    {
+     "title": "Here’s everything new Apple has coming in December",
+     "link": "https://9to5mac.com/2026/12/02/heres-everything-new-apple-has-coming-in-december/",
+     "pubDate": "Wed, 02 Dec 2026 16:09:46 +0000",
+     "summary": "Apple’s fall has been packed with new releases, both on the hardware and software side. But the company’s year isn’t over yet. Here’s everything new to expect from Apple in December. more…",
+     "source": "9to5Mac",
+     "zh": "Here’s everything new Apple has coming in December"
+    },
+    {
+     "title": "Samsung’s HW-B400F soundbar is half price on Amazon",
+     "link": "https://www.androidauthority.com/samsung-hw-b400f-soundbar-deal-3742232/",
+     "pubDate": "Wed, 02 Dec 2026 16:08:06 +0000",
+     "summary": "Save $70 on Samsung's compact HW-B400F soundbar, an easy TV sound upgrade with a built-in woofer and Bluetooth.",
+     "source": "Android Authority",
+     "zh": "Samsung’s HW-B400F soundbar is half price on Amazon"
+    },
     {
      "title": "Siri AI vs Classic Siri on HomePod mini 2: It’s not even close [Video]",
      "link": "https://9to5mac.com/2026/12/02/siri-ai-vs-classic-siri-homepod-mini-2-review-example-follow-up-questions-personal-context-broad-world-knowledge-ios-27-3-beta-3/",
@@ -2138,14 +2162,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026 DPReview Awards: the EOS R6 V wins Best Video Camera"
     },
     {
-     "title": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
-     "link": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
-     "pubDate": "Wed, 02 Dec 2026 13:33:58 +0000",
-     "summary": "Following the launch of Apple Music Replay on Tuesday, Spotify today officially launched Spotify Wrapped 2026. As always, Spotify Wrapped allows you to view your top songs, artists, albums, and more for the year in an easily shareable format. This year, Spotify has also debuted a bunch of new featur",
-     "source": "9to5Mac",
-     "zh": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more"
-    },
-    {
      "title": "2026 Subaru Trailseeker Review: Everything's better as a wagon",
      "link": "https://www.engadget.com/2333331/2026-subaru-trailseeker-ev-review/",
      "pubDate": "Wed, 02 Dec 2026 13:30:00 +0000",
@@ -2170,14 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "Oura is making fertility tracking more accurate and Readiness Scores more actionable"
     },
     {
-     "title": "Your Spotify Wrapped 2026 is now out with a host of new features and returning favorites",
-     "link": "https://www.androidauthority.com/spotify-wrapped-2026-release-features-availability-3742062/",
-     "pubDate": "Wed, 02 Dec 2026 13:00:53 +0000",
-     "summary": "Wrapped 2026 brings several new and old ways to look back at your listening habits.",
-     "source": "Android Authority",
-     "zh": "Your Spotify Wrapped 2026 is now out with a host of new features and returning favorites"
-    },
-    {
      "title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes",
      "link": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
      "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
@@ -2192,14 +2200,6 @@ window.INDUSTRY_DATA = {
      "summary": "Fuijfilm has finally launched the X-T6 mirrorless camera four years after the debut of its popular X-T5.",
      "source": "Engadget",
      "zh": "Fujifilm's X-T6 camera finally arrives with faster autofocus and 8K video"
-    },
-    {
-     "title": "Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more",
-     "link": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/",
-     "pubDate": "Wed, 02 Dec 2026 12:30:00 +0000",
-     "summary": "Google is bringing a new feature for Gemini on Android Auto, giving users the ability to triage their inbox, reschedule appointments, and more, all without taking their eyes off of the road. more…",
-     "source": "9to5Google",
-     "zh": "Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more"
     },
     {
      "title": "iQOO 16s' full specs revealed as pre-orders begin",
@@ -2225,6 +2225,22 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "BofA updates its list of Global Contenders after November market rotation",
+     "link": "https://seekingalpha.com/news/4678765-bofa-updates-its-list-of-global-contenders-after-november-market-rotation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 11:09:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BofA updates its list of Global Contenders after November market rotation"
+    },
+    {
+     "title": "GitLab ramps up revenue and ARR growth in Q3, while analysts await sustainability",
+     "link": "https://seekingalpha.com/news/4678756-gitlab-ramps-up-revenue-and-arr-growth-in-q3-while-analysts-await-sustainability?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 11:09:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GitLab ramps up revenue and ARR growth in Q3, while analysts await sustainability"
+    },
     {
      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
@@ -2264,22 +2280,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Joe Rogan's show leads Spotify's podcast charts again; Bad Bunny tops music"
-    },
-    {
-     "title": "Kroger Q3 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4678766-kroger-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 11:03:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Kroger Q3 2027 Earnings Preview"
-    },
-    {
-     "title": "Portfolio check: The biggest SA Quant downgrades over the past week",
-     "link": "https://seekingalpha.com/news/4678760-portfolio-check-the-biggest-sa-quant-downgrades-over-the-past-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 11:03:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Portfolio check: The biggest SA Quant downgrades over the past week"
     },
     {
      "title": "Here&apos;s why apartment rents heated up during the slowest month of the year",
@@ -2378,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "欧洲天然气库存创十年最快消耗速度！高盛警告：气价恐飙破100欧元大关"
     },
     {
-     "title": "美股三大指数走势分化 费城半导体指数跌超3% 国际原油、金银价格同步上行",
-     "link": "http://finance.eastmoney.com/news/1345,202612023945721681.html",
-     "pubDate": "Wed, 02 Dec 2026 23:30:24 +0800",
-     "summary": "美东时间周三，美股三大指数走势分化，截至发稿，道琼斯指数涨0.77%，标普500指数涨0.06%， 纳斯达克 综合 指数跌0.48%。 AI硬件板块遭资金抛售，截至发稿，费城 半导体 指数跌超3%。个股方面， 闪迪 跌5.55%， 英特尔 跌4.37%， 应用材料 跌4.34%， 英伟达 跌4.27%， 拉姆研究 跌3.75%，ARM跌2.98%。 伯克希尔哈撒韦-B 涨0.06%，报574.04美元，总市值约1.22万亿美元。巴菲特离世之后，资金持续评估伯克希尔投资组合、现金配置以及管理层交接带来的长期影响。 商品市场方面，国际原油、金银价格同步上行，截至发稿， 布伦特原油涨1.48% ，现",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数走势分化 费城半导体指数跌超3% 国际原油、金银价格同步上行"
-    },
-    {
      "title": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
      "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
      "pubDate": "Wed, 02 Dec 2026 15:30:00 GMT",
@@ -2464,6 +2456,14 @@ window.INDUSTRY_DATA = {
      "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
      "source": "CNBC",
      "zh": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders"
+    },
+    {
+     "title": "There will not be another Warren Buffett",
+     "link": "https://www.ft.com/content/ddffc468-18e6-4aa9-823c-3d0db64bb97a?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 14:38:04 GMT",
+     "summary": "The Omaha investor shared his ideas openly, but only he had the skills to grasp a historic opportunity",
+     "source": "Financial Times",
+     "zh": "There will not be another Warren Buffett"
     }
    ]
   },

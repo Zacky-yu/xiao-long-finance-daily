@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/3 03:32:10",
+ "generated_at": "2026/12/3 03:52:30",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+     "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "pubDate": "Wed, 02 Dec 2026 19:29:16 +0000",
+     "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+     "source": "TechCrunch AI",
+     "zh": "Perplexity caught an autonomous AI hacker trying to steal tokens"
+    },
     {
      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
@@ -95,14 +103,6 @@
      "summary": "IBM released Granite Docling V2, 2 Apache 2.0 vision-language models (2B and 500M) that convert page images into structured DocLang in one pass. The 2B scores 95.8 across 20,502 pages; the 500M runs 18.5 pages/s on 1 H100. The post Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models tha",
      "source": "MarkTechPost",
      "zh": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang"
-    },
-    {
-     "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-     "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-     "pubDate": "Wed, 02 Dec 2026 13:01:50 +0000",
-     "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-     "source": "TechCrunch AI",
-     "zh": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture"
     },
     {
      "title": "10 GitHub Repositories to Master SQL for Data Science",
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
+     "link": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
+     "pubDate": "Wed, 02 Dec 2026 19:31:29 +0000",
+     "summary": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chips beyond AWS. The post The Secret Sauce: Why Amazon Is Paying $7.5B for Decart appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart"
+    },
+    {
      "title": "CTO Interview with Ilan Sever of Weebit Nano",
      "link": "https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/",
      "pubDate": "Wed, 02 Dec 2026 18:00:16 +0000",
@@ -359,14 +367,6 @@
      "summary": "See how ADI sensing, motor control, and edge intelligence enable humanoid robot hands to grasp and manipulate objects with precision. The post How ADI Technology Powers Dexterous Manipulation in Humanoid Robots appeared first on EE Times .",
      "source": "EE Times",
      "zh": "How ADI Technology Powers Dexterous Manipulation in Humanoid Robots"
-    },
-    {
-     "title": "Inside the Search for New Chip Materials",
-     "link": "https://www.eetimes.com/inside-the-search-for-new-chip-materials/",
-     "pubDate": "Wed, 02 Dec 2026 13:44:38 +0000",
-     "summary": "AI startups are racing to discover new chip materials, but turning simulations into manufacturable materials remains the real test. The post Inside the Search for New Chip Materials appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Inside the Search for New Chip Materials"
     },
     {
      "title": "Tech Forum 2027: Telecos turn to AI to unlock revenue growth ahead of 6G investment cycle",
@@ -1521,6 +1521,14 @@
    "total": 5,
    "items": [
     {
+     "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+     "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+     "pubDate": "Wed, 02 Dec 2026 14:30:57 -0500",
+     "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+     "source": "BleepingComputer",
+     "zh": "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
+    },
+    {
      "title": "Foxconn confirms security breach after hackers demand $15 million",
      "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
      "pubDate": "Wed, 02 Dec 2026 14:28:48 -0500",
@@ -1657,14 +1665,6 @@
      "zh": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI"
     },
     {
-     "title": "FBI warns of scammers impersonating European venture capitalists",
-     "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-     "pubDate": "Wed, 02 Dec 2026 05:16:28 -0500",
-     "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-     "source": "BleepingComputer",
-     "zh": "FBI warns of scammers impersonating European venture capitalists"
-    },
-    {
      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
      "pubDate": "Wed, 02 Dec 2026 14:56:17 +0530",
@@ -1729,12 +1729,36 @@
    "total": 18,
    "items": [
     {
-     "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-     "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-     "pubDate": "Wed, 02 Dec 2026 19:29:16 +0000",
-     "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+     "title": "Sources: Meta nears deals to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and to buy Google Cloud capacity, each potentially worth tens of billions (Bloomberg)",
+     "link": "https://www.techmeme.com/261202/p35#a261202p35",
+     "pubDate": "Wed, 02 Dec 2026 14:40:01 -0500",
+     "summary": "Bloomberg : Sources: Meta nears deals to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and to buy Google Cloud capacity, each potentially worth tens of billions &nbsp; &mdash;&nbsp; Meta Platforms Inc. is nearing a deal to rent artificial intelligence chips from Crux AI, the computing compa",
+     "source": "Techmeme",
+     "zh": "Sources: Meta nears deals to lease ~375MW of TPUs from Google-Blackstone JV Crux AI and to buy Google Cloud capacity, each potentially worth tens of billions (Bloomberg)"
+    },
+    {
+     "title": "Flock to lay off 28% of its staff",
+     "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+     "pubDate": "Wed, 02 Dec 2026 19:39:10 +0000",
+     "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
      "source": "TechCrunch",
-     "zh": "Perplexity caught an autonomous AI hacker trying to steal tokens"
+     "zh": "Flock to lay off 28% of its staff"
+    },
+    {
+     "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+     "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+     "pubDate": "Wed, 02 Dec 2026 19:38:13 +0000",
+     "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+     "source": "WIRED",
+     "zh": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)"
+    },
+    {
+     "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
+     "link": "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
+     "pubDate": "Wed, 02 Dec 2026 19:33:33 +0000",
+     "summary": "The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.",
+     "source": "WIRED",
+     "zh": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers"
     },
     {
      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
@@ -1796,7 +1820,7 @@
      "title": "Truss: A programming language optimized for agent-written software",
      "link": "https://github.com/finiteloop/truss",
      "pubDate": "Wed, 02 Dec 2026 18:51:35 +0000",
-     "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 11 # Comments: 2",
+     "summary": "Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 17 # Comments: 7",
      "source": "Hacker News",
      "zh": "Truss: A programming language optimized for agent-written software"
     },
@@ -1804,7 +1828,7 @@
      "title": "NPM crossed 1T monthly downloads in September",
      "link": "https://jonchurch.com/npm-global-trend/",
      "pubDate": "Wed, 02 Dec 2026 18:45:29 +0000",
-     "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 8 # Comments: 1",
+     "summary": "Article URL: https://jonchurch.com/npm-global-trend/ Comments URL: https://news.ycombinator.com/item?id=50733695 Points: 13 # Comments: 1",
      "source": "Hacker News",
      "zh": "NPM crossed 1T monthly downloads in September"
     },
@@ -1812,7 +1836,7 @@
      "title": "Zig gets improved float parser/formatter",
      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
      "pubDate": "Wed, 02 Dec 2026 18:42:21 +0000",
-     "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 19 # Comments: 0",
+     "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 40 # Comments: 1",
      "source": "Hacker News",
      "zh": "Zig gets improved float parser/formatter"
     },
@@ -1820,7 +1844,7 @@
      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
      "link": "https://8e9f.github.io/amber_eye/",
      "pubDate": "Wed, 02 Dec 2026 18:38:35 +0000",
-     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 39 # Comments: 7",
+     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 50 # Comments: 14",
      "source": "Hacker News",
      "zh": "Amber Eye: a Slay the Spire engine approaching top-level play"
     },
@@ -1844,7 +1868,7 @@
      "title": "OverTheWire War Games",
      "link": "https://overthewire.org/wargames/",
      "pubDate": "Wed, 02 Dec 2026 18:23:48 +0000",
-     "summary": "Article URL: https://overthewire.org/wargames/ Comments URL: https://news.ycombinator.com/item?id=50733228 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://overthewire.org/wargames/ Comments URL: https://news.ycombinator.com/item?id=50733228 Points: 7 # Comments: 1",
      "source": "Hacker News",
      "zh": "OverTheWire War Games"
     },
@@ -1852,7 +1876,7 @@
      "title": "AI Adoption Is an Org Design Problem",
      "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
      "pubDate": "Wed, 02 Dec 2026 18:22:32 +0000",
-     "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 11 # Comments: 3",
      "source": "Hacker News",
      "zh": "AI Adoption Is an Org Design Problem"
     },
@@ -1897,28 +1921,12 @@
      "zh": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音"
     },
     {
-     "title": "The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 (Luke Fountain/CNBC)",
-     "link": "https://www.techmeme.com/261202/p29#a261202p29",
-     "pubDate": "Wed, 02 Dec 2026 12:05:29 -0500",
-     "summary": "Luke Fountain / CNBC : The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 &nbsp; &mdash;&nbsp; Commerce Secretary Howard Lutnick has agreed to appear under oath before the Senate Banking Committee on Dec. 17, ",
-     "source": "Techmeme",
-     "zh": "The US Senate Banking Committee says Commerce Secretary Howard Lutnick will testify behind closed doors on Nvidia chip exports on December 17 (Luke Fountain/CNBC)"
-    },
-    {
      "title": "How new materials can beat copper for internal chip wiring",
      "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
      "pubDate": "Wed, 02 Dec 2026 17:05:18 +0000",
      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
      "source": "Ars Technica",
      "zh": "How new materials can beat copper for internal chip wiring"
-    },
-    {
-     "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
-     "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
-     "pubDate": "Wed, 02 Dec 2026 17:00:02 +0000",
-     "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
-     "source": "TechCrunch",
-     "zh": "Android’s new voice broadcasting feature could make noisy places more accessible"
     },
     {
      "title": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
@@ -1959,14 +1967,6 @@
      "summary": "IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频。 在视频简介和片尾， 华为面向海外正式官宣 HarmonyOS 终端设备数突破 1 亿 。 据IT之家早些时候报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话。他表示， 鸿蒙要走向世界，成为源自中国的全球性操作系统生态 。 最新数据显示，鸿蒙生态物联网设备规模现已突破 14.8 亿，搭载 HarmonyOS 5/6/7 的手机、平板和电脑设备数量突破 1.03 亿（截至 2026 年 12 月 2 日）。",
      "source": "IT之家",
      "zh": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿"
-    },
-    {
-     "title": "美国人笑完了“姐姐”，中国家庭却笑不出来",
-     "link": "https://www.huxiu.com/article/4910416.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 00:09:58 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：毛大庆 美国喜综《周六夜现场》（Saturday Night Live，简称SNL）最近播了一个小品，竟然在全美引发了一场关于家庭照护的社会讨论。 小品的情节并不复杂。一个男人站出来介绍一种免费的老年护理服务，名字叫“姐姐”。他一本正经地告诉观众，你的姐姐可以全天候照顾年迈的父母，而且完全免费。 接下来，剧情开始展示这项服务的具体功能：姐姐辞掉工作，退掉租约，从美国的一头搬到另一头，接管父亲的生活。哥哥则待在远处，偶尔发来一条短信：“爸爸摔倒了。” 所有人都笑了。 笑过之后，很多人发现，他们其实是在笑自己的生活。 这段小品在美国社交平台上的观看次数已经",
-     "source": "虎嗅",
-     "zh": "美国人笑完了“姐姐”，中国家庭却笑不出来"
     }
    ]
   },
@@ -1976,6 +1976,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Mid-week Android app deals and freebies: Don’t Starve Shipwrecked, Barnard’s Star, Dungeon Merge!, more",
+     "link": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+     "pubDate": "Wed, 02 Dec 2026 19:43:39 +0000",
+     "summary": "Alongside the Best Buy Cyber Week sale and the final day of the official Walmart Cyber Monday event , we are also still tracking Pixel Watch 5 starting from $285 and the latest Google Pixelsnap Ring Stand at $24 . However, we also have your mid-week collection of the best Google Play app and game de",
+     "source": "9to5Google",
+     "zh": "Mid-week Android app deals and freebies: Don’t Starve Shipwrecked, Barnard’s Star, Dungeon Merge!, more"
+    },
     {
      "title": "Grok Bot joins ChatGPT and Claude in targeting small business owners",
      "link": "https://9to5mac.com/2026/12/02/grok-bot-joins-chatgpt-and-claude-in-targeting-small-business-owners/",
@@ -2153,14 +2161,6 @@
      "zh": "Sony expands Camera Verify beyond newsrooms, with a subscription"
     },
     {
-     "title": "Roblox is now playable through Google Chrome in beta with no installs needed",
-     "link": "https://9to5google.com/2026/12/02/roblox-web-google-chrome-public-beta/",
-     "pubDate": "Wed, 02 Dec 2026 16:40:00 +0000",
-     "summary": "Roblox, one of the world’s most popular games, is now playable through Google Chrome on desktop and Android devices with no app installations needed. more…",
-     "source": "9to5Google",
-     "zh": "Roblox is now playable through Google Chrome in beta with no installs needed"
-    },
-    {
      "title": "Apple exploring ways to sell its products through AI agents, per report",
      "link": "https://9to5mac.com/2026/12/02/apple-exploring-ways-to-sell-its-products-through-ai-agents-per-report/",
      "pubDate": "Wed, 02 Dec 2026 16:35:34 +0000",
@@ -2225,12 +2225,108 @@
    "total": 13,
    "items": [
     {
+     "title": "LifeStance Health has reportedly come under cyberattack",
+     "link": "https://seekingalpha.com/news/4678854-lifestance-health-comes-under-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:45:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "LifeStance Health has reportedly come under cyberattack"
+    },
+    {
+     "title": "谷歌170亿美元加码佐治亚数据中心，无视政治逆风",
+     "link": "https://wallstreetcn.com/articles/3787217",
+     "pubDate": "Thu, 03 Dec 2026 03:44:22 +0800",
+     "summary": "Alphabet旗下谷歌宣布在佐治亚州奥古斯塔附近投资170亿美元建设新数据中心园区 ，这是科技巨头为支撑人工智能而掀起的基础设施竞赛的最新一役，也让这家公司正面迎上当地日益升温的数据中心反对声浪。 谷歌周三表示，该项目位于哥伦比亚县，预计将在建设期间创造数千个就业岗位，并带来450个长期职位。消息公布后，佐治亚州最大电力公司Southern Co.股价当日上涨约2%。 这笔投资凸显出数据中心建设热潮正同时推高电力需求、引发用户电费担忧，并在佐治亚形成新的政治风险点： 候任民主党州长Keisha Lance Bottoms将于明年1月接替共和党人Brian Kemp，她已提出暂停新建数据中心的",
+     "source": "华尔街见闻",
+     "zh": "谷歌170亿美元加码佐治亚数据中心，无视政治逆风"
+    },
+    {
+     "title": "The Supreme Court weighs AR-15 bans in a case that could affect 11 states",
+     "link": "https://seekingalpha.com/news/4678851-the-supreme-court-weighs-ar-15-bans-in-a-case-that-could-affect-11-states?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:41:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "The Supreme Court weighs AR-15 bans in a case that could affect 11 states"
+    },
+    {
+     "title": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行",
+     "link": "http://finance.eastmoney.com/news/1345,202612023945721681.html",
+     "pubDate": "Thu, 03 Dec 2026 03:40:14 +0800",
+     "summary": "美东时间周三，美股三大指数走势分化，截至发稿，道琼斯指数涨0.76%，标普500指数涨0.13%， 纳斯达克 综合 指数跌0.27%。 AI硬件板块探底回升，截至发稿，费城 半导体 指数跌1.73%。个股方面， 闪迪 跌3.62%， 应用材料 跌2.83%， 英伟达 跌2.52%， 拉姆研究 跌2.33%， 英特尔 跌2.24%，ARM跌2.13%。 伯克希尔哈撒韦-B 涨0.07%，报574.115美元，总市值约1.22万亿美元。巴菲特离世之后，资金持续评估伯克希尔投资组合、现金配置以及管理层交接带来的长期影响。 商品市场方面，国际金银价格同步上行、原油价格震荡调整，截至发稿，布伦特原油涨0",
+     "source": "东方财富股票",
+     "zh": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行"
+    },
+    {
+     "title": "特朗普称 1.5万亿美元的军费需求不能削减",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945824372.html",
+     "pubDate": "Thu, 03 Dec 2026 03:37:23 +0800",
+     "summary": "特朗普称，1.5万亿美元的军费需求不能削减。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "特朗普称 1.5万亿美元的军费需求不能削减"
+    },
+    {
+     "title": "NFL ratings climb in 2026 as record Thanksgiving audiences lift viewership",
+     "link": "https://seekingalpha.com/news/4678790-nfl-ratings-climb-in-2026-as-record-thanksgiving-audiences-lift-viewership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:35:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NFL ratings climb in 2026 as record Thanksgiving audiences lift viewership"
+    },
+    {
      "title": "Anthropic gives the encryption industry a scare. What investors need to know",
      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-     "pubDate": "Wed, 02 Dec 2026 19:24:28 GMT",
+     "pubDate": "Wed, 02 Dec 2026 19:35:11 GMT",
      "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
      "source": "CNBC",
      "zh": "Anthropic gives the encryption industry a scare. What investors need to know"
+    },
+    {
+     "title": "Eagle Materials cut to Sell equivalent at RBC with housing trough seen continuing",
+     "link": "https://seekingalpha.com/news/4678849-eagle-materials-cut-to-sell-equivalent-at-rbc-with-housing-trough-seen-continuing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:34:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Eagle Materials cut to Sell equivalent at RBC with housing trough seen continuing"
+    },
+    {
+     "title": "国际原油期货结算价收涨 WTI原油期货1月合约结算价报86.99美元/桶",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945824271.html",
+     "pubDate": "Thu, 03 Dec 2026 03:34:04 +0800",
+     "summary": "国际原油 期货 结算价收涨，WTI原油 期货 1月合约结算价报86.99美元/桶，涨幅0.67%。",
+     "source": "东方财富股票",
+     "zh": "国际原油期货结算价收涨 WTI原油期货1月合约结算价报86.99美元/桶"
+    },
+    {
+     "title": "国际原油期货结算价收涨，WTI原油期货1月合约结算价报86.99美元/桶，涨幅0.67%",
+     "link": "http://finance.eastmoney.com/news/11233,202612033945824430.html",
+     "pubDate": "Thu, 03 Dec 2026 03:31:42 +0800",
+     "summary": "国际原油 期货 结算价收涨，WTI原油 期货 1月合约结算价报86.99美元/桶，涨幅0.67%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "国际原油期货结算价收涨，WTI原油期货1月合约结算价报86.99美元/桶，涨幅0.67%"
+    },
+    {
+     "title": "黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945824081.html",
+     "pubDate": "Thu, 03 Dec 2026 03:28:58 +0800",
+     "summary": "黄仁勋当地时间周三(12月2日)意外现身 英伟达 在美国华盛顿举行的GTC开发者大会。黄仁勋强调，AI技术需要加快发展，同时必须重视安全问题，并与政府开展合作，确保技术进步能够惠及更广泛的人群。此外，黄仁勋在讨论中再次强调开放AI模型的重要性，并提出，加快AI技术开发有助于提升AI安全性。开放模型能够让更多研究人员和开发者参与模型测试、评估和改进，从而帮助发现潜在风险。这也与 英伟达 近年来积极推动开放权重模型的战略相呼应。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展"
+    },
+    {
+     "title": "消息人士：以情报部门长官反对由以方单独打击伊朗",
+     "link": "http://finance.eastmoney.com/news/1351,202612033945823996.html",
+     "pubDate": "Thu, 03 Dec 2026 03:28:06 +0800",
+     "summary": "有多名消息人士透露，在以色列看守政府总理内塔尼亚胡据称正密集游说重启对伊朗军事行动之际，以色列情报和特勤局（摩萨德）局长戈夫曼在近期的内部安全讨论中表示，以色列不应在没有美国参与的情况下单独打击伊朗。 消息称，戈夫曼虽然认为伊朗构成的威胁严重且迫在眉睫，但仍主张这一局势不足以支撑以色列单方面采取军事行动。他认为，在缺乏美方参与的情况下发动打击，所带来的战略损害将超过军事行动可能取得的潜在收益。此前，以色列国防军总参谋长扎米尔一直被外界视为唯一反对立即对伊朗动武的以方高级安全官员，戈夫曼的表态表明两人在“对伊动武必须与美方充分协调”这一立场上趋于一致。 消息还提及，两名中东国家官员11月30日透",
+     "source": "东方财富股票",
+     "zh": "消息人士：以情报部门长官反对由以方单独打击伊朗"
+    },
+    {
+     "title": "China’s space weapon test highlights growing military competition in orbit",
+     "link": "https://seekingalpha.com/news/4678850-china-s-space-weapon-test-highlights-growing-military-competition-in-orbit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 14:25:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "China’s space weapon test highlights growing military competition in orbit"
     },
     {
      "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
@@ -2241,76 +2337,12 @@
      "zh": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform"
     },
     {
-     "title": "在岸人民币兑美元较周二夜盘收盘涨25点",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945823788.html",
-     "pubDate": "Thu, 03 Dec 2026 03:20:20 +0800",
-     "summary": "在岸人民币兑美元（CNY）北京时间03:00收报6.6607元，较周二夜盘收盘涨25点。成交量472.56亿美元。",
-     "source": "东方财富股票",
-     "zh": "在岸人民币兑美元较周二夜盘收盘涨25点"
-    },
-    {
-     "title": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
-     "link": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 19:19:00 GMT",
-     "summary": "Amazon’s Zoox and Google’s Waymo also operate in Miami.",
-     "source": "MarketWatch",
-     "zh": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami"
-    },
-    {
-     "title": "What Warren Buffett can teach families about estate planning",
-     "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 19:18:00 GMT",
-     "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
-     "source": "MarketWatch",
-     "zh": "What Warren Buffett can teach families about estate planning"
-    },
-    {
-     "title": "月起薪达1.8万元！这类人才 急缺→",
-     "link": "http://finance.eastmoney.com/news/1348,202612033945823836.html",
-     "pubDate": "Thu, 03 Dec 2026 03:17:10 +0800",
-     "summary": "今年的秋招目前接近尾声，人社部数据显示，针对高校毕业生，26.4万家用人单位提供了551.5万个岗位，各地也结合毕业生实际需求，通过职业体验、岗位介绍和针对性培训，提高他们的就业能力。 北京： AI人才缺口大实训+竞赛促上岗 在北京的一个AI人才实训基地，培训老师徐米奇告诉记者，今年，北京不少 机器人 、具身智能企业的岗位缺口都不小，对此，基地开设了工业 机器人 系统运维等课程。“公司目前招了近2000人，希望培养他们成为入职就能上手的技能型人才。” 除了培训，相关部门还“以赛促训”，强化学员们的实战能力。 数据显示，今年三季度，新质生产力相关岗位呈现招聘、求职双活跃的态势， 人工智能 、工业",
-     "source": "东方财富股票",
-     "zh": "月起薪达1.8万元！这类人才 急缺→"
-    },
-    {
      "title": "Most and least shorted communications services stocks with up to $2B market cap as of end-November",
      "link": "https://seekingalpha.com/news/4678699-most-and-least-shorted-communications-services-stocks-with-up-to-2b-market-cap-as-of-end?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 02 Dec 2026 14:15:04 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Most and least shorted communications services stocks with up to $2B market cap as of end-November"
-    },
-    {
-     "title": "Facebook Dating adds Instagram integration for fuller dating profile",
-     "link": "https://seekingalpha.com/news/4678831-facebook-dating-adds-instagram-integration-for-fuller-dating-profile?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 14:09:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Facebook Dating adds Instagram integration for fuller dating profile"
-    },
-    {
-     "title": "Lineage, Iron Mountain among November's worst-performing real estate stocks",
-     "link": "https://seekingalpha.com/news/4678847-lineage-iron-mountain-among-novembers-worst-performing-real-estate-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 14:09:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lineage, Iron Mountain among November's worst-performing real estate stocks"
-    },
-    {
-     "title": "META接近与Crux AI达成数十亿美元芯片租赁协议 同时接近与谷歌云敲定算力协议",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945823627.html",
-     "pubDate": "Thu, 03 Dec 2026 03:08:14 +0800",
-     "summary": "META接近与Crux AI达成数十亿美元芯片 租赁 协议，同时接近与谷歌云敲定算力协议。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "META接近与Crux AI达成数十亿美元芯片租赁协议 同时接近与谷歌云敲定算力协议"
-    },
-    {
-     "title": "META接近与Crux AI达成数十亿美元芯片租赁协议",
-     "link": "http://finance.eastmoney.com/news/1416,202612033945823526.html",
-     "pubDate": "Thu, 03 Dec 2026 03:07:25 +0800",
-     "summary": "META接近与Crux AI达成数十亿美元芯片 租赁 协议。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "META接近与Crux AI达成数十亿美元芯片租赁协议"
     },
     {
      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
@@ -2321,84 +2353,12 @@
      "zh": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’"
     },
     {
-     "title": "Macy's slides after warning on softness with lower-income consumer spending",
-     "link": "https://seekingalpha.com/news/4678846-macys-slides-after-warning-on-softness-with-lower-income-consumer-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 14:06:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Macy's slides after warning on softness with lower-income consumer spending"
-    },
-    {
-     "title": "Nano Nuclear Energy cancels from UBS conference",
-     "link": "https://seekingalpha.com/news/4678822-nano-nuclear-energy-cancels-from-ubs-conference?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 14:02:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nano Nuclear Energy cancels from UBS conference"
-    },
-    {
-     "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
-     "link": "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 19:02:00 GMT",
-     "summary": "“I was gone for a couple of weeks. Sorry about that,” the Nvidia CEO said in his first public appearance since becoming embroiled in a scandal.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence"
-    },
-    {
-     "title": "Deere raises quarterly dividend by 4.9% to $1.70/share",
-     "link": "https://seekingalpha.com/news/4678845-deere-raises-quarterly-dividend-by-49-to-170share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 14:01:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Deere raises quarterly dividend by 4.9% to $1.70/share"
-    },
-    {
-     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 19:00:00 GMT",
-     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-     "source": "MarketWatch",
-     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
-    },
-    {
      "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
      "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
      "pubDate": "Wed, 02 Dec 2026 18:57:56 GMT",
      "summary": "Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.",
      "source": "CNBC",
      "zh": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales"
-    },
-    {
-     "title": "美国天然气期货日内涨超3%",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945823450.html",
-     "pubDate": "Thu, 03 Dec 2026 02:52:09 +0800",
-     "summary": "美国 天然气 期货 日内涨超3%，现报3.59美元/百万英热。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国天然气期货日内涨超3%"
-    },
-    {
-     "title": "How I’m saving $1,300 on my health insurance next year",
-     "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 18:50:00 GMT",
-     "summary": "Doing your homework during open enrollment can help you get some of your paycheck back each month. Plus, savvy ways to use your FSA.",
-     "source": "MarketWatch",
-     "zh": "How I’m saving $1,300 on my health insurance next year"
-    },
-    {
-     "title": "英称驻乌大使官邸遭俄袭击受损 俄称不会将民用设施作为打击目标",
-     "link": "http://finance.eastmoney.com/news/1351,202612033945823316.html",
-     "pubDate": "Thu, 03 Dec 2026 02:47:14 +0800",
-     "summary": "就英国方面称英国驻乌克兰大使官邸在俄军袭击中受损，俄罗斯外交部发言人扎哈罗娃12月2日表示，至今无人出示官邸受损的证据。俄罗斯不会将民用设施作为打击目标。相关损害可能是乌克兰防空系统所致，而非俄罗斯蓄意实施打击。俄方不应对乌克兰防空和 电子 战系统造成的后果承担责任。 扎哈罗娃还敦促英国及其他国家从乌克兰撤离外交人员。 英国首相伯纳姆12月1日称，英国驻乌克兰大使官邸当天在俄军袭击中被弹片击中。英国已就此召见俄驻英使馆临时代办。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "英称驻乌大使官邸遭俄袭击受损 俄称不会将民用设施作为打击目标"
-    },
-    {
-     "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
-     "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
-     "pubDate": "Wed, 02 Dec 2026 18:44:00 GMT",
-     "summary": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
-     "source": "MarketWatch",
-     "zh": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally"
     },
     {
      "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
@@ -2433,14 +2393,6 @@
      "zh": "巴菲特最经典的25句箴言"
     },
     {
-     "title": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行",
-     "link": "http://finance.eastmoney.com/news/1345,202612023945721681.html",
-     "pubDate": "Thu, 03 Dec 2026 02:24:14 +0800",
-     "summary": "美东时间周三，美股三大指数走势分化，截至发稿，道琼斯指数涨0.80%，标普500指数涨0.22%， 纳斯达克 综合 指数跌0.25%。 AI硬件板块探底回升，截至发稿，费城 半导体 指数跌1.62%。个股方面， 闪迪 跌4.76%， 应用材料 跌2.83%， 英伟达 跌2.52%， 拉姆研究 跌2.33%， 英特尔 跌2.24%，ARM跌2.13%。 伯克希尔哈撒韦-B 涨0.07%，报574.115美元，总市值约1.22万亿美元。巴菲特离世之后，资金持续评估伯克希尔投资组合、现金配置以及管理层交接带来的长期影响。 商品市场方面，国际金银价格同步上行、原油价格震荡调整，截至发稿，布伦特原油涨0",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数走势分化 AI硬件板块探底回升 国际金银价格同步上行"
-    },
-    {
      "title": "‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes",
      "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
      "pubDate": "Wed, 02 Dec 2026 18:22:28 GMT",
@@ -2463,6 +2415,54 @@
      "summary": "■周尚伃 证券行业打造一流投行，离不开与之匹配的人才队伍。近年来，头部券商做优做强，中小券商走特色化、差异化发展之路，整体来看，不同券商在战略定位、客户结构、业务重心与能力边界上早已各有侧重，但人才选拔、评价与培养机制，却仍大体沿用同一套标准。 券商业务重心及战略定位已经分化，但选人用人标准却依然趋同，这一结构性错配若不能破解，券商差异化转型就可能难以真正落到实处。 这一问题也在...",
      "source": "经济观察网",
      "zh": "券商人才队伍需适配自身业务特色"
+    },
+    {
+     "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
+     "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+     "pubDate": "Wed, 02 Dec 2026 17:24:23 GMT",
+     "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy",
+     "source": "Financial Times",
+     "zh": "Huang vows to ‘keep national security in mind’ after Washington grilling"
+    },
+    {
+     "title": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts",
+     "link": "https://www.finextra.com/newsarticle/48847/uk-government-backs-ofcom-plan-to-hold-big-tech-accountable-for-scam-adverts?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Wed, 02 Dec 2026 16:15:00 GMT",
+     "summary": "The UK government has given its backing to new rules requiring tech companies to improve their detection and prevention of financial scams on their social media platforms.",
+     "source": "Finextra",
+     "zh": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts"
+    },
+    {
+     "title": "Bank of Ireland partners Gimi to make learning about money fun for kids",
+     "link": "https://www.finextra.com/newsarticle/48846/bank-of-ireland-partners-gimi-to-make-learning-about-money-fun-for-kids?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Wed, 02 Dec 2026 15:47:00 GMT",
+     "summary": "Bank of Ireland is making the Gimi financial education and money management app available free to all Smart Start customers, giving children new ways to build practical money skills through saving, spending, games and quizzes.",
+     "source": "Finextra",
+     "zh": "Bank of Ireland partners Gimi to make learning about money fun for kids"
+    },
+    {
+     "title": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化",
+     "link": "https://wallstreetcn.com/articles/3787211",
+     "pubDate": "Wed, 02 Dec 2026 23:45:55 +0800",
+     "summary": "英伟达正式加入智能体安全运营中心联盟（Agentic SOC Alliance），成为该行业联盟的最新成员。这一动作表明，在自主AI智能体承担越来越多安全防御任务的背景下，AI安全正从附加功能变为安全架构的基础部分。 联盟于12月2日宣布了这一消息。 英伟达将与Armadin、CrowdStrike、LangChain、ReversingLabs等创始成员合作，共同定义开放、可互操作的AI驱动安全运营架构，重点聚焦智能体安全。 对市场而言，这意味着安全软件与AI基础设施两条赛道的结合正在加速。企业客户在选择安全平台与AI模型时需要一套可验证的治理规则，而联盟试图提供这类标准的统一参照。 目前，",
+     "source": "华尔街见闻",
+     "zh": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化"
+    },
+    {
+     "title": "欧洲天然气库存创十年最快消耗速度！高盛警告：气价恐飙破100欧元大关",
+     "link": "https://wallstreetcn.com/articles/3787209",
+     "pubDate": "Wed, 02 Dec 2026 23:45:45 +0800",
+     "summary": "欧洲天然气市场正面临库存与供应的双重压力：冬季尚未过半，储气水平已显著低于往年同期，全球LNG供应中断又进一步加剧了欧洲争夺现货资源的压力，TTF天然气价格面临新一轮上涨风险。 据彭博汇编的Gas Infrastructure Europe数据， 欧盟天然气库存自10月下旬峰值以来已下降10.5个百分点，目前仅约64.5%，远低于同期十年均值85.5%，库存消耗速度创十年来最快。 Wood Mackenzie能源专家David Lewis表示，当前库存水平在这一时点已“危险地偏低”，如果寒潮持续且海湾地区供应受限，TTF价格可能进一步上涨，以避免实际短缺。周二早间，欧洲基准TTF天然气价格约为",
+     "source": "华尔街见闻",
+     "zh": "欧洲天然气库存创十年最快消耗速度！高盛警告：气价恐飙破100欧元大关"
+    },
+    {
+     "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
+     "link": "https://www.finextra.com/newsarticle/48845/moneysupermarket-brings-financial-services-to-dots-in-chatgpt-for-uk-launch?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Wed, 02 Dec 2026 15:22:00 GMT",
+     "summary": "OpenAI is rolling out its dots personal AI agents to ChatGPT Plus users in the UK, with comparison site MoneySuperMarket onboard as its financial services launch partner.",
+     "source": "Finextra",
+     "zh": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch"
     }
    ]
   },

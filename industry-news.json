@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/2 14:11:56",
+ "generated_at": "2026/12/2 14:31:58",
  "recent_days": 7,
  "industries": [
   {
@@ -15,6 +15,22 @@
      "summary": "We took 48 published CS papers, deleted each one&apos;s key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper &middot; Leaderboard &middot; Cod",
      "source": "BAIR Blog",
      "zh": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2"
+    },
+    {
+     "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+     "link": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+     "pubDate": "Wed, 02 Dec 2026 06:25:46 +0000",
+     "summary": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74.2% on DeepSWE and runs on Bedrock or self-hosted vLLM and SGLang. The post Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding appear",
+     "source": "MarkTechPost",
+     "zh": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding"
+    },
+    {
+     "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked",
+     "link": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
+     "pubDate": "Wed, 02 Dec 2026 04:34:56 +0000",
+     "summary": "Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment. The post 10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 Mor",
+     "source": "MarkTechPost",
+     "zh": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked"
     },
     {
      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
@@ -129,6 +145,14 @@
      "zh": "OpenAI and AWS expand partnership at re:Invent"
     },
     {
+     "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+     "link": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+     "pubDate": "Tue, 01 Dec 2026 16:09:13 +0000",
+     "summary": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval. The post Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder a",
+     "source": "MarkTechPost",
+     "zh": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder"
+    },
+    {
      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
      "pubDate": "Tue, 01 Dec 2026 15:56:55 GMT",
@@ -223,30 +247,6 @@
      "summary": "智东西 作者 | 程茜 编辑 | 漠影 我们正走入智能体自主读写数据的时代。 OpenRouter的最新数据显示，今年10月，智能体的token消耗量达到约599.6万亿，占OpenRouter总token消耗量的76%，是人类token消耗量的7倍之多。 智能体工作闭环中，大模型与存储各司其职，模型完成推理与决策，存储承载长期记忆、中间状态与任务历史。Token暴涨，对应的正是智能体催生的海量的读写与状态存储压力， 数据存储的重要性与日俱增 。 在本系列的 上一篇文章 中，我们以海光面向智能体时代的产品组合为样本，探讨下一代基础设施需要如何重构。本篇正是该系列文章的第二篇，聚焦智能体整条任务",
      "source": "智东西",
      "zh": "智能体风暴来袭，存储也要分层定制了！海光率先交卷，亮出全场景方案"
-    },
-    {
-     "title": "0.5B激活参数！百度开源新模型，图片一键变可编辑矢量图",
-     "link": "https://zhidx.com/p/615894.html",
-     "pubDate": "Tue, 01 Dec 2026 19:25:55 +0800",
-     "summary": "智东西 编译 | 杨京丽 编辑 | 李水青 智东西12月1日消息，今日，百度发布并开源轻量级 矢量图生成模型文心Unlimited SVG 。该模型能够依据参考图片，重新绘制原图，生成可无限缩放、高度可编辑的SVG矢量图。 根据模型技术博客，文心Unlimited SVG 基于DeepSeek-OCR 构建，其 激活参数量约0.5B ，采用 混合专家（MoE）架构 ，支持本地部署。与扩散模型常见的图像生成方式不同，文心Unlimited SVG 通过语言模型直接生成SVG代码 ，用坐标、线条、形状和颜色等数值还原原图视觉信息。 模型发布后，智东西第一时间进行了体验。整体来看，文心Unlimit",
-     "source": "智东西",
-     "zh": "0.5B激活参数！百度开源新模型，图片一键变可编辑矢量图"
-    },
-    {
-     "title": "虚惊一场？Anthropic揭晓AI密码学研究，主攻后量子，现行加密没“破防”",
-     "link": "https://zhidx.com/p/615905.html",
-     "pubDate": "Tue, 01 Dec 2026 19:04:59 +0800",
-     "summary": "智东西 编译 | 孙小雯 编辑 | 云鹏 智东西12月1日消息，今天，Anthropic公布 四篇格密码学 理论论文，涉及后量子密码。其中第一篇找到了结构化格密码潜在的 安全弱点 ，后三篇则完善了非结构化格密码的安全性证明。Anthropic称，这些成果目前不会对现实安全系统产生实际影响。 ▲Anthropic官方公告（图源：X） 此前许多AI密码学研究主要针对 现有互联网公钥体系 ，例如RSA，这些算法的安全性依赖特定数学问题难以求解。但是当未来量子计算机足够强大时，这些数学问题可能被专门的量子算法“暴力破解”。 而格密码则是面向 下一代密码系统 的体系，它利用高维格中寻找足够短的非零向量等",
-     "source": "智东西",
-     "zh": "虚惊一场？Anthropic揭晓AI密码学研究，主攻后量子，现行加密没“破防”"
-    },
-    {
-     "title": "超40亿！中国数据库最大融资要来了",
-     "link": "https://zhidx.com/p/616024.html",
-     "pubDate": "Tue, 01 Dec 2026 19:00:56 +0800",
-     "summary": "智东西 作者 | 陈骏达 编辑 | 李水青 刚刚，蚂蚁集团旗下数据库公司OceanBase的独立融资，又有新进展。 智东西12月1日报道，今日，智东西获悉，OceanBase首轮融资已接近尾声，融资目标超额完成，总额有望超过 40亿元 ，并刷新 中国数据库行业单轮融资规模新纪录 。本轮融资分为A1、A2两个轮次推进，全部完成后，OceanBase投后估值 或将超过240亿元。 此次融资由君联资本、鼎晖投资、深创投领投，恒生电子、北京信息产业发展投资基金、北京市人工智能产业投资基金、中电信人工智能基金、联想创投、中信证券、银河源汇、招融资本等 逾 20家知名机构共同参与 ，蚂蚁集团继续参投。 同",
-     "source": "智东西",
-     "zh": "超40亿！中国数据库最大融资要来了"
     }
    ]
   },
@@ -1409,6 +1409,14 @@
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
+     "title": "Starship V3 build and test timelines point toward rapid cadence",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
+     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship V3 build and test timelines point toward rapid cadence"
+    },
+    {
      "title": "Exclusive: General Galactic Launches First In-Space Mission",
      "link": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
      "pubDate": "Tue, 01 Dec 2026 13:18:01 +0000",
@@ -1449,6 +1457,14 @@
      "zh": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact"
     },
     {
+     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
+     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
+    },
+    {
      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
      "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
@@ -1463,6 +1479,22 @@
      "summary": "ORBITInsure and sovereign AI platform Sector88 are building a black box for space insurance—an independent record of when a satellite or ground station goes down and when it comes back. The post Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance appeared first on Payloa",
      "source": "Payload",
      "zh": "Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance"
+    },
+    {
+     "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
+     "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+     "pubDate": "Mon, 30 Nov 2026 13:04:28 +0000",
+     "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy"
+    },
+    {
+     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
+     "link": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+     "pubDate": "Sat, 28 Nov 2026 21:44:33 +0000",
+     "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission"
     },
     {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
@@ -1487,30 +1519,6 @@
      "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
      "source": "Spaceflight Now",
      "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
-    },
-    {
-     "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-     "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-     "pubDate": "Fri, 27 Nov 2026 15:35:22 +0000",
-     "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting […] The post Governments Invest $71.8B in Space Defense as Militarization of Space Accel",
-     "source": "SpaceNews",
-     "zh": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates"
-    },
-    {
-     "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
-     "link": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
-     "pubDate": "Thu, 26 Nov 2026 17:53:00 +0000",
-     "summary": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United […] The post The ‘bare-knuckled’ future of life in space with Tim Marshall appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The ‘bare-knuckled’ future of life in space with Tim Marshall"
-    },
-    {
-     "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
-     "link": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
-     "pubDate": "Thu, 26 Nov 2026 01:27:58 +0000",
-     "summary": "The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040.",
-     "source": "Spaceflight Now",
-     "zh": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites"
     }
    ]
   },
@@ -1721,12 +1729,76 @@
    "total": 18,
    "items": [
     {
+     "title": "印度短剧 App 起量期，本地化素材转化差一半该怎么调？",
+     "link": "https://www.baijing.cn/question/639118",
+     "pubDate": "Wed, 02 Dec 2026 06:21:57 +0000",
+     "summary": "我们做印度市场短剧 App，团队 8 人，刚起量，日投放预算 800 美元左右，主要走 Meta 和 Google UAC。同一批剧，用国内剪辑的都市情感素材跑 CPI 约 0.35 美元，换成印度本地演员、印地语配音的素材反而涨到 0.6 美元，完播率也从 28% 掉到 15%。试过换配音、加本地节日元素、把前 3 秒改成家庭冲突开场，都没拉回来。现在卡在到底是素材文化接受度问题，还是投放定向和素材不匹配。想直接问：印度短剧素材的本地化，优先改剧情冲突点还是改演员和语言？",
+     "source": "白鲸出海",
+     "zh": "印度短剧 App 起量期，本地化素材转化差一半该怎么调？"
+    },
+    {
+     "title": "多语言客服SaaS在德国法国投Google Ads，CPA 62欧还能怎么降？",
+     "link": "https://www.baijing.cn/question/639117",
+     "pubDate": "Wed, 02 Dec 2026 06:16:57 +0000",
+     "summary": "我们做的是面向中小电商的多语言客服SaaS，德语、法语、西语界面都上了，团队8个人，刚进欧洲起量阶段，主投德国和法国，Google Ads加LinkedIn，月预算大概1.2万欧元。现在德国站注册CPA稳定在62欧左右，法国更高到75欧，试用转付费只有9%，比英国站低了快一半。试过把西语素材直接翻成德语投，点击率掉了四成；也试过收窄到电商垂直词，量太小撑不起预算。卡在本地化素材和落地页到底该按国家重做，还是按行业统一做，取舍拿不准。想直接问：德国法国这种CPA结构下，你们是先砍词还是先改落地页？",
+     "source": "白鲸出海",
+     "zh": "多语言客服SaaS在德国法国投Google Ads，CPA 62欧还能怎么降？"
+    },
+    {
+     "title": "Sources: Nvidia&apos;s supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments (Nikkei Asia)",
+     "link": "https://www.techmeme.com/261202/p3#a261202p3",
+     "pubDate": "Wed, 02 Dec 2026 01:15:03 -0500",
+     "summary": "Nikkei Asia : Sources: Nvidia's supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments &nbsp; &mdash;&nbsp; TAIPEI - An Nvidia supply chain already under severe financial pressure is suffering worse-than-expected dis",
+     "source": "Techmeme",
+     "zh": "Sources: Nvidia&apos;s supply chain faces worse-than-expected disruption from new US export controls, as checks for China-bound chips and servers stall shipments (Nikkei Asia)"
+    },
+    {
+     "title": "微软 Excel 推出实体函数：“升维”数据呈现，可打包呈现复杂对象",
+     "link": "https://www.ithome.com/1/035/639.htm",
+     "pubDate": "Wed, 02 Dec 2026 06:13:20 GMT",
+     "summary": "IT之家 12 月 2 日消息，美国当地时间 11 月 30 日至 12 月 2 日在拉斯维加斯 HyperX 竞技场举行的“微软 Excel 世界锦标赛”上，微软公布 Excel 下一阶段升级计划， 围绕“增强表格软件能力”与“拓展 Copilot 协同能力”两大方向推进产品创新。 微软在官方博文中指出，为了帮助用户更高效地建模、分析、协作和展示数据，将逐步邀请 Insider 预览用户和稳定版用户体验新功能。 在表格能力方面，微软推出“实体函数”（entity）和“点函数”（dot）等 11 项新功能。实体函数可将产品、项目、食谱等复杂对象整合为单一数值，并携带供应商、产区、海拔、认证等相",
+     "source": "IT之家",
+     "zh": "微软 Excel 推出实体函数：“升维”数据呈现，可打包呈现复杂对象"
+    },
+    {
+     "title": "丹麦最新研究：只靠一张面部照片，AI 就有望帮患者预测死亡风险",
+     "link": "https://www.ithome.com/1/035/638.htm",
+     "pubDate": "Wed, 02 Dec 2026 06:13:08 GMT",
+     "summary": "IT之家 12 月 2 日消息，一张面部照片竟然能透露多少健康信息？当地时间 11 月 30 日，据外媒 Medical Xpress 报道，丹麦一项发表于《自然 · 通讯》的新研究发现，仅凭患者的一张面部照片，AI 就能预测死亡风险， 甚至估算其可能的死亡时间 。 哥本哈根大学研究人员开发了一种 AI 模型，能够通过患者入院时拍摄的照片评估死亡风险。模型的训练数据来自海莱乌医院急诊科，包含近 28000 张患者照片。在评估患者病情危重程度方面，该模型的表现 超过了医护人员目前使用的方法 。 哥本哈根大学细胞与分子医学系副教授、论文资深作者莫滕 · 谢比耶-克努森解释说：“经验丰富的医生往往一",
+     "source": "IT之家",
+     "zh": "丹麦最新研究：只靠一张面部照片，AI 就有望帮患者预测死亡风险"
+    },
+    {
+     "title": "AI是个坏东西？",
+     "link": "https://www.huxiu.com/article/4910206.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 14:07:07 +0800",
+     "summary": "本文来自微信公众号： 未来图灵 ，作者：张凤静 “所谓黄渤接不到戏也就你们信。” 12月1日，针对此前所谓“现在黄渤等顶级演员也接不到戏了”冲上热搜，编剧汪海林发文驳斥称：“行业很艰难，但头部的演员基本不受影响，可能角色不合适，可能自己需要休息，他们有资格休息，大多数演员是不想休息却不得不休息。” 一个月前，黄渤在《热浪之外》访谈中曾表示：“今年到现在，我几乎没戏可拍。”但他紧接着澄清过：不是没有邀约，每周还有四五个本子递过来，九成看两眼就放下了，接了也不兴奋。传到热搜上，“接不到好戏”变成了“接不到戏”，“每周拒绝四五个剧本”的前置条件被整个吞掉了。汪海林那一句“也就你们信”，戳破的不是黄渤",
+     "source": "虎嗅",
+     "zh": "AI是个坏东西？"
+    },
+    {
      "title": "东南亚海外仓退货率8%，备货节奏该怎么跟着退换货数据调？",
      "link": "https://www.baijing.cn/question/639116",
      "pubDate": "Wed, 02 Dec 2026 06:05:57 +0000",
      "summary": "做小家电出海东南亚，主攻印尼和泰国，团队5个人，月订单约3000单。用Shopee官方仓加雅加达第三方海外仓，最近发现退货率到8%，主要是电风扇和榨汁机，退货原因集中在电压不匹配和配件缺失。现在备货靠经验拍脑袋，经常出现爆款断货、滞销款堆在仓里吃仓储费。试过按周看退货明细调整补货，但退货数据滞后两周，等看到问题货已经到仓了。卡在怎么把退货原因和备货计划打通，是应该按退货率给每个SKU设安全库存红线，还是先砍掉退货率高的长尾款集中备爆款？",
      "source": "白鲸出海",
      "zh": "东南亚海外仓退货率8%，备货节奏该怎么跟着退换货数据调？"
+    },
+    {
+     "title": "AI“魔法对轰”下，越来越难毕业的大学生",
+     "link": "https://www.huxiu.com/article/4910200.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 14:05:20 +0800",
+     "summary": "本文来自微信公众号： 温度纪 ，作者：温度纪，编辑：路子甲 当代大学生心中的至暗时刻，已经不再是挂科、点名、记录进总成绩的随堂小测。 而是老师抽查你的作业时，从里面随机挑出一段，让你上前来给大家讲一下思路。 面对屏幕里的作业，明明是一份产出于自己电脑、实验结果正确、排版精美的成果，但里面的内容却新鲜得仿佛是第一次见。 自从AI工具广泛普及开始，在大学校园里，AI不仅仅是很多学生用来提高效率的法宝。学校内作业的标准，也随之迎来了一轮版本大更新。 不希望学生用AI的老师，致力于寻找作业中的AI痕迹；主张和时代接轨的老师对学生作业的要求也在水涨船高，开始期待学生借助AI，交出一些超脱于学生能做出来的",
+     "source": "虎嗅",
+     "zh": "AI“魔法对轰”下，越来越难毕业的大学生"
+    },
+    {
+     "title": "“曝豆瓣要实名了”引热议，官方回应称目前账号实名制要求没有变化",
+     "link": "https://www.ithome.com/1/035/637.htm",
+     "pubDate": "Wed, 02 Dec 2026 06:03:32 GMT",
+     "summary": "IT之家 12 月 2 日消息，一条“曝豆瓣要实名了”话题日前冲上热搜，网传消息称豆瓣要后台实名了，而且捆绑的账号不能超过三个。 IT之家注意到，豆瓣官方今日（12 月 2 日）午间发布回应消息： 自实名制相关法律规定实施以来，豆瓣始终严格依法执行相关要求。 原则上，我们仅需用户进行基于中国大陆手机号码的实名制认证 ，在用户为豆瓣小组组长等特殊情形中，才需要用户进行基于法定有效身份证件的实名制认证。 目前豆瓣账号实名制要求没有变化 。",
+     "source": "IT之家",
+     "zh": "“曝豆瓣要实名了”引热议，官方回应称目前账号实名制要求没有变化"
     },
     {
      "title": "Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China (Isabel Vincent/CBS News)",
@@ -1783,14 +1855,6 @@
      "summary": "我们在墨西哥做汽配供应链，近岸外包客户今年多了不少，团队8个人，主要用Mercado Pago和本地银行转账收款，物流走的是墨西哥城仓加北部工业区专线。最近发现一个怪现象：客户下单频率上来了，但回款周期从原来平均7天拉长到18天左右，北部工业区专线时效也从3天掉到6天，有几笔单子货到了款还没到，现金流开始吃紧。已经试过让客户改预付30%、换过一家本地清关行、也在考虑用本地保理，但卡在不知道该优先压物流时效还是先解决回款账期，怕两边一起动成本兜不住。想直接问：在墨西哥做近岸外包供应链的，回款周期和履约时效一般压到多少算健康？",
      "source": "白鲸出海",
      "zh": "墨西哥近岸外包订单增加后，跨境回款周期从几天变成几周正常吗？"
-    },
-    {
-     "title": "AI“魔法对轰”下，越来越难毕业的大学生",
-     "link": "https://www.huxiu.com/article/4910200.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 13:54:36 +0800",
-     "summary": "本文来自微信公众号： 温度纪 ，作者：温度纪，编辑：路子甲 当代大学生心中的至暗时刻，已经不再是挂科、点名、记录进总成绩的随堂小测。 而是老师抽查你的作业时，从里面随机挑出一段，让你上前来给大家讲一下思路。 面对屏幕里的作业，明明是一份产出于自己电脑、实验结果正确、排版精美的成果，但里面的内容却新鲜得仿佛是第一次见。 自从AI工具广泛普及开始，在大学校园里，AI不仅仅是很多学生用来提高效率的法宝。学校内作业的标准，也随之迎来了一轮版本大更新。 不希望学生用AI的老师，致力于寻找作业中的AI痕迹；主张和时代接轨的老师对学生作业的要求也在水涨船高，开始期待学生借助AI，交出一些超脱于学生能做出来的",
-     "source": "虎嗅",
-     "zh": "AI“魔法对轰”下，越来越难毕业的大学生"
     },
     {
      "title": "多邻国、麦当劳等多款互联网服务接连出现故障，全球用户登录受阻",
@@ -1865,36 +1929,12 @@
      "zh": "世界第一大国，人口也要负增长了"
     },
     {
-     "title": "微软宣布 Copilot AI 可单独购买，不再必须订阅 Microsoft 365",
-     "link": "https://www.ithome.com/1/035/632.htm",
-     "pubDate": "Wed, 02 Dec 2026 05:36:46 GMT",
-     "summary": "IT之家 12 月 2 日消息，微软最新发布博文，为了降低企业使用 AI 办公助手的门槛，让其能够按实际需求选择产品，宣布自昨日（12 月 1 日）开始， 企业用户可单独订阅购买 Copilot，无需再同时购买 Microsoft 365 许可证。 收费方式上，企业客户按用户、按月或按年订阅付费，具体价格以授权合作伙伴或企业销售报价为准。 功能方面，独立销售的 Copilot 将保留原有核心能力，包括由 OpenAI、Anthropic 等机构提供的模型，并可在 Copilot 中使用 Excel、PowerPoint 和 Word 功能。 用户还可使用聊天、Copilot Cowork、Co",
-     "source": "IT之家",
-     "zh": "微软宣布 Copilot AI 可单独购买，不再必须订阅 Microsoft 365"
-    },
-    {
      "title": "手机、PC、汽车之后，开源鸿蒙迎来两轮电动的新考题",
      "link": "https://www.tmtpost.com/8224838.html",
      "pubDate": "Wed, 02 Dec 2026 13:27:20 +0800",
      "summary": "谁先把操作系统装进车里，谁就定义电动两轮车的智能化下半场。",
      "source": "钛媒体",
      "zh": "手机、PC、汽车之后，开源鸿蒙迎来两轮电动的新考题"
-    },
-    {
-     "title": "沙特买量素材阿拉伯语配音转化率差一半，是文化梗没对上吗？",
-     "link": "https://www.baijing.cn/question/639112",
-     "pubDate": "Wed, 02 Dec 2026 05:26:19 +0000",
-     "summary": "刚上线三个月的中度SLG手游，团队8人，主投沙特和阿联酋，Meta加TikTok月预算约12万美元。同一套素材，英语版CPI 1.9美元，换成阿拉伯语配音、本地服饰角色后，沙特CPI反而涨到3.4美元，TikTok上3秒完播率只有21%。已经试过换海湾本地配音演员、加斋月元素、把女性角色改成黑袍，效果都不稳。现在卡在判断不了是素材叙事不合当地审美，还是投放结构本身有问题。你们评估中东素材本地化到位的判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "沙特买量素材阿拉伯语配音转化率差一半，是文化梗没对上吗？"
-    },
-    {
-     "title": "巴菲特1500亿遗产，三个子女怎么捐？",
-     "link": "https://www.huxiu.com/article/4910193.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 13:14:52 +0800",
-     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：董静 96岁的沃伦·巴菲特离世，留下高达1500亿美元的巨额财富与一项史无前例的慈善挑战。这笔庞大资产的最终命运，将完全交由他的三个子女共同决定。 据彭博今年10月的一篇报道，这一交接格局源于今年7月巴菲特遗产规划的重大调整。他出人意料地将财富的主要管理权移交给子女苏西（Susie）、霍华德（Howard）和彼得（Peter）。 此举实质上终止了巴菲特长期以来对盖茨基金会的资金倾斜，而这一转变的导火索是比尔·盖茨的离婚事件及其与Jeffrey Epstein的关联。 对于投资者与慈善界而言，目前的焦点在于巴菲特名下188,290股伯克希尔·哈撒韦A类股",
-     "source": "虎嗅",
-     "zh": "巴菲特1500亿遗产，三个子女怎么捐？"
     },
     {
      "title": "巨头集体抢滩之后，生活方式酒店怎么玩转下一个十年？",
@@ -1913,14 +1953,6 @@
      "zh": "大时代结束了，小时代谁能活得更好？"
     },
     {
-     "title": "印度Google Play审核卡了11天，3人小团队要不要为过审专门排一个人？",
-     "link": "https://www.baijing.cn/question/639111",
-     "pubDate": "Wed, 02 Dec 2026 05:01:10 +0000",
-     "summary": "我们做的是工具类App（文件清理方向），刚上线两个月，团队3个人，其中1个兼职负责上架和合规。上周三提交Google Play印度区新版本，被以「数据安全表单信息不一致」打回，改完再提交又卡了11天没动静，巴基斯坦和孟加拉两个站点的包还排着没敢提。现在我一个人既盯发版又盯投放，每轮审核来回至少占掉3天排期，版本节奏已经拖了两周。试过按Play Console的提示逐项核对表单、也发过两次申诉邮件，都只收到模板回复，卡在不知道印度审核到底卡的是表单字段还是隐私政策链接这一层。想问问有在南亚上架经验的同行：这种反复打回的情况，是值得专门抽半个人手长期跟进，还是先砍掉印巴孟三站的发版频率保主线？",
-     "source": "白鲸出海",
-     "zh": "印度Google Play审核卡了11天，3人小团队要不要为过审专门排一个人？"
-    },
-    {
      "title": "蔚小理不发新车、劳斯莱斯集体撤展：2026广州车展，车企都在重算一笔账",
      "link": "https://www.tmtpost.com/8223606.html",
      "pubDate": "Wed, 02 Dec 2026 12:57:00 +0800",
@@ -1929,36 +1961,12 @@
      "zh": "蔚小理不发新车、劳斯莱斯集体撤展：2026广州车展，车企都在重算一笔账"
     },
     {
-     "title": "东风日产回应启辰销售公司将注销：正常经营管理举措，启辰品牌本身不注销",
-     "link": "https://www.ithome.com/1/035/629.htm",
-     "pubDate": "Wed, 02 Dec 2026 04:53:43 GMT",
-     "summary": "IT之家 12 月 2 日消息，据蓝鲸新闻今日报道，就东风启辰汽车销售有限公司被曝进入注销流程，东风日产方面回应称， 此次注销是东风启辰业务整合、优化组织架构的正常经营管理举措，启辰品牌本身不注销，将持续开展经营 。 东风日产方面表示，目前，东风启辰已纳入东风日产管理体系， 其售后服务、车辆质保等消费者权益均由东风日产体系全面承接保障 ，不受任何影响。 IT之家查询公开资料获悉，启辰最初是东风日产在 2010 年 9 月推出的合资自主品牌，2017 年 2 月成立独立的东风启辰汽车公司，但 2020 年 12 月又重新纳入东风日产管理体系。",
-     "source": "IT之家",
-     "zh": "东风日产回应启辰销售公司将注销：正常经营管理举措，启辰品牌本身不注销"
-    },
-    {
-     "title": "在《GTA 6》里找到撞脸 Turtle Beach 标的棕榈树，就能赢 25000 美元现金",
-     "link": "https://www.ithome.com/1/035/628.htm",
-     "pubDate": "Wed, 02 Dec 2026 04:53:37 GMT",
-     "summary": "IT之家 12 月 2 日消息，美国游戏音频设备品牌乌龟海滩（Turtle Beach）的棕榈树搜寻活动正在进行，这是一场全球性赛事，会为一名幸运的《GTA 6》玩家颁发 25,000 美元 （IT之家注：现汇率约合 16.7 万元人民币） 现金大奖。 Turtle Beach Logo 游戏里以佛罗里达、迈阿密为原型打造的莱昂尼达和罪城遍布棕榈树，本次活动的核心，就是在游戏里找到一棵外形最像乌龟海滩品牌 Logo 的棕榈树并截图。 据IT之家了解，活动从现在持续到 12 月 10 日。玩家找到符合特征的棕榈树并截图后，可以前往乌龟海滩棕榈树搜寻活动页面上传图片参赛。符合参赛要求的截图会自动打",
-     "source": "IT之家",
-     "zh": "在《GTA 6》里找到撞脸 Turtle Beach 标的棕榈树，就能赢 25000 美元现金"
-    },
-    {
      "title": "当 AI 帮人下单，货架开放权该由谁掌握？",
      "link": "https://www.tmtpost.com/8225387.html",
      "pubDate": "Wed, 02 Dec 2026 12:53:00 +0800",
      "summary": "AI购物Agent来袭，亚马逊与Meta Muse都不想放手。",
      "source": "钛媒体",
      "zh": "当 AI 帮人下单，货架开放权该由谁掌握？"
-    },
-    {
-     "title": "House lawmakers were unsatisfied with Nvidia CEO Jensen Huang&apos;s answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment (Ayah Ali-Ahmad/The Washington Sun)",
-     "link": "https://www.techmeme.com/261201/p64#a261201p64",
-     "pubDate": "Tue, 01 Dec 2026 23:45:00 -0500",
-     "summary": "Ayah Ali-Ahmad / The Washington Sun : House lawmakers were unsatisfied with Nvidia CEO Jensen Huang's answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment &nbsp; &mdash;&nbsp; Nvidia CEO Jensen Huang showed &ldquo;a willful blindness to the crossroads of nation",
-     "source": "Techmeme",
-     "zh": "House lawmakers were unsatisfied with Nvidia CEO Jensen Huang&apos;s answers after 11+ hours of questioning under oath; Huang did not invoke the Fifth Amendment (Ayah Ali-Ahmad/The Washington Sun)"
     }
    ]
   },
@@ -1968,6 +1976,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "iPhone Duo outsells Galaxy Z Fold8 series by 37% in third week, says report",
+     "link": "https://www.gsmarena.com/iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729.php",
+     "pubDate": "Wed, 02 Dec 2026 07:20:02 +0100",
+     "summary": "According to a new report by Counterpoint Research, the Samsung Galaxy Z Fold8 series outsold the iPhone Duo during the first three weeks of sales. However, the third week saw Apple's foldable take the lead, outselling Samsung's lineup by a significant margin. The report states that the iPhone Duo o",
+     "source": "GSMArena",
+     "zh": "iPhone Duo outsells Galaxy Z Fold8 series by 37% in third week, says report"
+    },
+    {
+     "title": "Android 17 QPR3 Beta 5 gives the Pixel Launcher a new way to move app icons",
+     "link": "https://www.androidauthority.com/pixel-launcher-move-option-android-17-qpr3-beta-5-3742024/",
+     "pubDate": "Wed, 02 Dec 2026 06:19:56 +0000",
+     "summary": "Google is also reshuffling the long-press menu so Bubble and App lock fit alongside app shortcuts.",
+     "source": "Android Authority",
+     "zh": "Android 17 QPR3 Beta 5 gives the Pixel Launcher a new way to move app icons"
+    },
     {
      "title": "How to hide the new macOS 27.3 menu bar indicator [U]",
      "link": "https://9to5mac.com/2026/12/01/how-to-hide-the-new-macos-27-3-menu-bar-indicator/",
@@ -2161,22 +2185,6 @@
      "zh": "Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]"
     },
     {
-     "title": "Samsung Galaxy Tab S9 FE and Tab S9 FE+ receive One UI 9 update",
-     "link": "https://www.gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php",
-     "pubDate": "Tue, 01 Dec 2026 22:59:02 +0100",
-     "summary": "Samsung has released the Android 17-based stable One UI 9 update for the Galaxy Tab S9 FE and Galaxy Tab S9 FE+. The One UI 9 stable update for these tablets was first released in South Korea, followed by a rollout in Europe. In addition to releasing One UI 9 for the Galaxy Tab S9 FE and FE+, Samsun",
-     "source": "GSMArena",
-     "zh": "Samsung Galaxy Tab S9 FE and Tab S9 FE+ receive One UI 9 update"
-    },
-    {
-     "title": "Google releases Android 17 QPR3 Beta 5 with all the latest bug fixes",
-     "link": "https://www.androidauthority.com/android-17-qpr3-beta-5-3741956/",
-     "pubDate": "Tue, 01 Dec 2026 21:53:29 +0000",
-     "summary": "Hot on the heels of today's big December Android Drop, Google's latest testing build is now available to install.",
-     "source": "Android Authority",
-     "zh": "Google releases Android 17 QPR3 Beta 5 with all the latest bug fixes"
-    },
-    {
      "title": "Car Keys in Apple Wallet coming to major new vehicle brand soon",
      "link": "https://9to5mac.com/2026/12/01/car-keys-in-apple-wallet-coming-to-major-new-vehicle-brand-soon/",
      "pubDate": "Tue, 01 Dec 2026 21:41:31 +0000",
@@ -2216,6 +2224,22 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Liftoff Mobile announces pricing of $164.5M secondary offering and concurrent $20M share repurchase",
+     "link": "https://seekingalpha.com/news/4678452-liftoff-mobile-announces-pricing-of-1645m-secondary-offering-and-concurrent-20m-share-repurchase?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 01:27:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Liftoff Mobile announces pricing of $164.5M secondary offering and concurrent $20M share repurchase"
+    },
+    {
+     "title": "Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures",
+     "link": "https://seekingalpha.com/news/4678456-asian-equities-advance-on-us-tech-strength-as-investors-await-china-pmi-and-us-jobs-figures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 01:07:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures"
+    },
     {
      "title": "GitLab outlines Q4 FY 2027 revenue of $312M-$314M as Flex shifts about $7M beyond the quarter",
      "link": "https://seekingalpha.com/news/4678462-gitlab-outlines-q4-fy-2027-revenue-of-312m-314m-as-flex-shifts-about-7m-beyond-the-quarter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2313,14 +2337,6 @@
      "zh": "消息称腾讯、阿里、字节将英伟达预算转向国内芯片"
     },
     {
-     "title": "Australian economy grows below-forecast 0.3% in Q3; November industry index weakens",
-     "link": "https://seekingalpha.com/news/4678455-australian-economy-grows-below-forecast-03-in-q3-november-industry-index-weakens?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 00:44:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Australian economy grows below-forecast 0.3% in Q3; November industry index weakens"
-    },
-    {
      "title": "野村APP流量追踪：字节系份额升至42.8%，腾讯系下滑，小红书DAU首次同比转跌",
      "link": "https://wallstreetcn.com/articles/3787160",
      "pubDate": "Wed, 02 Dec 2026 13:43:00 +0800",
@@ -2337,20 +2353,20 @@
      "zh": "好消息！杭州新一批演唱会官宣定档"
     },
     {
+     "title": "AI交易重燃，约470亿美元潜在买盘待入场，野村看好圣诞行情",
+     "link": "https://wallstreetcn.com/articles/3787161",
+     "pubDate": "Wed, 02 Dec 2026 13:39:10 +0800",
+     "summary": "经历剧烈波动与去杠杆冲击后，华尔街投资者正迅速重返AI交易。随着市场波动率大幅收缩，系统性基金预计将释放数百亿美元的机械性买盘，为美股年底的“圣诞行情”铺平道路。 在近期的交易日中，市场情绪已从恐慌性对冲果断转向追逐上涨空间。据野村证券（Nomura）追踪的数据显示，其“AI赋能者”篮子在四个交易日内大涨近12%，表明资金对超大盘科技股和半导体板块的风险偏好出现强劲复苏。 野村策略师Charlie McElligott指出，期权市场正在经历一场“波动率的绝对暴跌”。随着历史上的大幅波动日逐渐移出计算窗口， 波动率控制基金和商品交易顾问（CTA）即将从卖家转变为庞大的买家群体，这将为股市提供显著",
+     "source": "华尔街见闻",
+     "zh": "AI交易重燃，约470亿美元潜在买盘待入场，野村看好圣诞行情"
+    },
+    {
      "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
      "link": "http://finance.eastmoney.com/news/1345,202612023945234784.html",
      "pubDate": "Wed, 02 Dec 2026 13:29:32 +0800",
      "summary": "12月2日，国务院总理李强在厦门同主要国际经济组织负责人举行“1+10”对话会。新开行行长罗塞芙、世行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃、世贸组织总干事伊维拉、联合国贸发会议代理秘书长马雷诺、国际劳工组织助理总干事汤普森、经合组织秘书长科尔曼、国际清算 银行 总经理德科斯、金融稳定理事会主席贝利、亚投行行长邹加怡出席。 李强表示，回望过去一年，世界经济发展跌宕起伏，可谓动荡中展现着韧性、韧性中潜伏着脆弱。正如习近平主席指出，如何推动世界经济走上强劲和可持续增长之路，是国际社会面临的重大课题。深入分析，世界经济中的一些深层次矛盾和问题值得重点关注。一是结构改革缓慢拖累经济增长。需要拿出",
      "source": "东方财富资讯",
      "zh": "李强同主要国际经济组织负责人举行“1+10”对话会"
-    },
-    {
-     "title": "Microsoft Outlook outage seen costing up to $500M",
-     "link": "https://seekingalpha.com/news/4678459-microsoft-outlook-outage-seen-costing-up-to-500m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 00:24:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Microsoft Outlook outage seen costing up to $500M"
     },
     {
      "title": "复盘巴菲特与中国的缘分：两大交易成就经典 价投理念跨洋传响",
@@ -2447,14 +2463,6 @@
      "summary": "据财联社消息，美国众议院对 英伟达 首席执行官黄仁勋的质询历时 近12小时 后结束。 英伟达 公司在其CEO黄仁勋国会闭门问询后发布声明称，公司将继续和新一届国会开展充分、建设性沟通，配合相关问询与监管审查。 这场质询从美国东部时间上午9时（北京时间12月1日晚10时）开始，时间持续近12个小时。结束后，黄仁勋在安保人员护送中离开，面对记者追问一言不发。 据悉，美国众议院外交委员会主席马斯特（Brian Mast）表示，黄仁勋经常回答：“ 我不记得 。” 根据公布的5页声明显示，在声明第四页，黄仁勋称 英伟达 “ 一直在遵守所有适用的出口管制及国家安全相关法律 ”，“未曾向任何其认为会转售或将",
      "source": "东方财富资讯",
      "zh": "黄仁勋结束近12小时闭门质询 据称经常回答“我不记得”"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-     "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-     "pubDate": "Wed, 02 Dec 2026 03:32:08 GMT",
-     "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
-     "source": "CNBC",
-     "zh": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says"
     }
    ]
   },

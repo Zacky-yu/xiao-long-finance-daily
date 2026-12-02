@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/2 16:11:51",
+ "generated_at": "2026/12/2 16:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "The Lucid Gravity Just Set A New EV Range Record",
+     "link": "https://insideevs.com/news/817456/lucid-gravity-range-record/",
+     "pubDate": "Wed, 02 Dec 2026 08:11:06 +0000",
+     "summary": "The American electric SUV snatched the Guinness World Record from the Polestar 3, going over 600 miles on a single charge.",
+     "source": "InsideEVs",
+     "zh": "The Lucid Gravity Just Set A New EV Range Record"
+    },
+    {
      "title": "Chery Group November sales edge up 0.85%, NEV sales top 100,000 for eighth straight month",
      "link": "https://cnevpost.com/2026/12/02/chery-group-sales-nov-2026/",
      "pubDate": "Wed, 02 Dec 2026 07:46:29 +0000",
@@ -794,14 +802,6 @@ window.INDUSTRY_DATA = {
      "zh": "A Major Automotive Supplier Wants You To Forget About Parking And Charging Your EV"
     },
     {
-     "title": "BMW i3 Deliveries Started In Germany, Kicking Off An Electric Era For The 3-Series Sedan",
-     "link": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
-     "pubDate": "Tue, 01 Dec 2026 09:03:24 +0000",
-     "summary": "The first two customers have taken delivery of their electric sedans right on the factory floor at BMW’s historic plant in Munich.",
-     "source": "InsideEVs",
-     "zh": "BMW i3 Deliveries Started In Germany, Kicking Off An Electric Era For The 3-Series Sedan"
-    },
-    {
      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
      "pubDate": "Sun, 29 Nov 2026 17:35:00 +0000",
@@ -833,6 +833,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "India’s Exovolt Energy acquires majority stake in Austria’s my-PV",
+     "link": "https://www.pv-magazine.com/2026/12/02/exovolt-energy-acquires-majority-stake-in-austrian-pv-heating-firm-my-pv/",
+     "pubDate": "Wed, 02 Dec 2026 08:27:57 +0000",
+     "summary": "Indian battery energy storage specialist Exovolt Energy has acquired a majority stake in Austrian photovoltaic heating specialist my-PV, marking its first acquisition as it seeks to expand across Europe. The post India’s Exovolt Energy acquires majority stake in Austria’s my-PV appeared first on pv ",
+     "source": "pv magazine",
+     "zh": "India’s Exovolt Energy acquires majority stake in Austria’s my-PV"
+    },
     {
      "title": "IP risks that can undermine a deal",
      "link": "https://www.pv-magazine.com/2026/12/02/ip-risks-that-can-undermine-a-deal/",
@@ -1040,14 +1048,6 @@ window.INDUSTRY_DATA = {
      "summary": "RE+ 2026, North America’s largest renewable energy conference and expo, took place on 16-19 November in Las Vegas, Nevada, US, offering unique insights into the current renewables and energy storage market. Among multiple deals, product announcements, and conference education sessions from some of t",
      "source": "Energy Storage News",
      "zh": "RE+ 2026 takeaways: Industry resilience, community buy-in, and growth of non-lithium BESS"
-    },
-    {
-     "title": "Tokyo utility partners to roll out film-type perovskite solar on roofs",
-     "link": "https://www.pv-magazine.com/2026/12/01/tokyo-utility-partners-to-roll-out-film-type-perovskite-solar-on-roofs/",
-     "pubDate": "Tue, 01 Dec 2026 12:15:00 +0000",
-     "summary": "A Japanese perovskite manufacturer and Tokyo's main power utility group have agreed to standardize installation and train contractors for film-type perovskite solar cells, aiming to cut deployment costs for municipal and corporate customers ahead of mass production starting in fiscal 2027. The post ",
-     "source": "pv magazine",
-     "zh": "Tokyo utility partners to roll out film-type perovskite solar on roofs"
     },
     {
      "title": "India added 7.1GW/39GW solar cell and module nameplate in Q3 2026",
@@ -1530,6 +1530,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+     "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+     "pubDate": "Wed, 02 Dec 2026 08:15:56 +0000",
+     "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Osaic Wealth Data Breach Affects 3.3 Million Individuals"
+    },
+    {
      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
      "pubDate": "Wed, 02 Dec 2026 07:00:00 GMT",
@@ -1698,14 +1706,6 @@ window.INDUSTRY_DATA = {
      "zh": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline"
     },
     {
-     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-     "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-     "pubDate": "Tue, 01 Dec 2026 10:59:57 +0000",
-     "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching"
-    },
-    {
      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
      "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
      "pubDate": "Mon, 30 Nov 2026 23:02:20 GMT",
@@ -1730,6 +1730,110 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "一次交易，多款管线，生物类似药BD换了一套玩法",
+     "link": "https://www.tmtpost.com/8225897.html",
+     "pubDate": "Wed, 02 Dec 2026 16:28:00 +0800",
+     "summary": "两种BD交易结构，到底差在哪？",
+     "source": "钛媒体",
+     "zh": "一次交易，多款管线，生物类似药BD换了一套玩法"
+    },
+    {
+     "title": "巴菲特，此生为何从未重仓医疗投资",
+     "link": "https://www.tmtpost.com/8225890.html",
+     "pubDate": "Wed, 02 Dec 2026 16:22:00 +0800",
+     "summary": "一向擅长寻找长期竞争优势的巴菲特，为何对医疗投资格外谨慎？",
+     "source": "钛媒体",
+     "zh": "巴菲特，此生为何从未重仓医疗投资"
+    },
+    {
+     "title": "国内卷不动了，中国航司开始去非洲寻找增量",
+     "link": "https://www.huxiu.com/article/4910254.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 16:18:07 +0800",
+     "summary": "本文来自微信公众号： 停机坪 ，作者：停机坪大表哥 11月28日下午，厦航MF807航班搭载214名旅客，从厦门高崎机场起飞，经过约11个半小时的飞行，抵达埃塞俄比亚首都亚的斯亚贝巴。 这是厦航成立以来开通的第一条非洲航线，也是福建第一条直飞非洲的定期客运航线。 就在一个月前，南航也开通了广州经长沙飞往亚的斯亚贝巴的航线，每周两班。 这两年，中国航空公司的航线版图不断向外延伸。尤其是在国内市场增长放缓、竞争日趋激烈的背景下，越来越多的航空公司开始把目光投向更远的地方。 中国民航下一轮增长的空间，究竟在哪里？ 1、 11月21日，民航局公布了今年10月份的主要生产指标。 其中有两组有意思的数据。",
+     "source": "虎嗅",
+     "zh": "国内卷不动了，中国航司开始去非洲寻找增量"
+    },
+    {
+     "title": "实测豆包小豆：背靠抖音和飞书，能替用户办多少事？",
+     "link": "https://www.tmtpost.com/8225870.html",
+     "pubDate": "Wed, 02 Dec 2026 16:18:00 +0800",
+     "summary": "会主动办事，但事不一定办成。",
+     "source": "钛媒体",
+     "zh": "实测豆包小豆：背靠抖音和飞书，能替用户办多少事？"
+    },
+    {
+     "title": "2026中国泛互联网出海洞察及2027趋势展望",
+     "link": "https://www.tmtpost.com/8225797.html",
+     "pubDate": "Wed, 02 Dec 2026 16:14:50 +0800",
+     "summary": "AI正全面重塑泛互联传统赛道——在社交娱乐中催化AI陪伴与智能匹配机制，在内容娱乐中颠覆短剧与音视频生产模式，在游戏出海中重构研发链路与小程序发行逻辑",
+     "source": "钛媒体",
+     "zh": "2026中国泛互联网出海洞察及2027趋势展望"
+    },
+    {
+     "title": "AI平台开始为内容付费，答案会不会也被买走？",
+     "link": "https://www.tmtpost.com/8225825.html",
+     "pubDate": "Wed, 02 Dec 2026 16:14:47 +0800",
+     "summary": "AI平台开始为内容付费，但内容授权不等于购买推荐权。当企业预算、内容价格和商业合作进入信息筛选过程，你以为中立的AI答案，会不会悄悄改变判断依据？真正受到考验的，是平台赖以生存的用户信任。",
+     "source": "钛媒体",
+     "zh": "AI平台开始为内容付费，答案会不会也被买走？"
+    },
+    {
+     "title": "智元融资了",
+     "link": "https://www.huxiu.com/article/4910253.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 16:13:47 +0800",
+     "summary": "本文来自微信公众号： 投中网 ，作者：蒲凡 K型分化才是具身赛道更准确的描述。 编辑张楠 本文字数3641 手搓量丨90%AI含量丨10% 投中网获悉，智元已经于近期完成了新一轮融资，融资规模达数十亿元，最新估值超过600亿元。 这一轮投资方包括国家人工智能大基金、国泰海通、黄浦江资本、天壹资本、Optimas、NH Capital、厚为资本、正大机器人、华天、鱼跃医疗、复星、厦门海翼、山东发展、弘信电子、艾迪精密、中泰股份、永达汽车等。 对此，投中网向智元方面确认消息的真实性，智元暂无回应。不过，咱们中国人有个古老的智慧，叫“凡大事事以密成”，不知道能不能代入这个传闻里。我也挺希望能代入到这",
+     "source": "虎嗅",
+     "zh": "智元融资了"
+    },
+    {
+     "title": "任天堂推出星之卡比主题 Joy-Con 2 手柄控制器：与游戏一同在 2027 年 3 月 4 日发售，售价 10980 日元",
+     "link": "https://www.ithome.com/1/035/767.htm",
+     "pubDate": "Wed, 02 Dec 2026 08:13:19 GMT",
+     "summary": "IT之家 12 月 2 日消息，任天堂昨晚公布了《星之卡比》系列新作《星之卡比：跃然世界》，一同还推出了《星之卡比》主题 Joy-Con 2 手柄，均将于 2027 年 3 月 4 日正式发售。 这款 Joy-Con 2 手柄定价 10,980 日元 （IT之家注：现汇率约合 457.2 元人民币） ，适配 Nintendo Switch 2 主机，整体采用粉色外观，左右 Joy-Con 均印有星星图案，左侧手柄下方还加入了卡比形象，配套的两条腕带也采用特别设计。套装包含 Joy-Con 2 左右手柄各一个，以及专属腕带两条。 根据任天堂日本官网公告，《星之卡比：跃然世界》将登陆 Ninten",
+     "source": "IT之家",
+     "zh": "任天堂推出星之卡比主题 Joy-Con 2 手柄控制器：与游戏一同在 2027 年 3 月 4 日发售，售价 10980 日元"
+    },
+    {
+     "title": "MNC交出重磅药品中国销售权",
+     "link": "https://www.tmtpost.com/8225896.html",
+     "pubDate": "Wed, 02 Dec 2026 16:11:33 +0800",
+     "summary": "药还在，卖药的人换了。",
+     "source": "钛媒体",
+     "zh": "MNC交出重磅药品中国销售权"
+    },
+    {
+     "title": "46岁方力申破吉尼斯纪录，我现在开始练来得及吗？",
+     "link": "https://www.huxiu.com/article/4910252.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 16:11:08 +0800",
+     "summary": "本文来自微信公众号： 果壳 ，作者：代天医 11月21日，46岁的香港艺人方力申，刷新了“香港至澳门游泳最短用时（男性）吉尼斯纪录”。 当天清晨，他从香港大屿山跃入大海，经过35公里的横渡，在8小时37分24秒后登上澳门黑沙海滩。上岸后，他又赶往慈善活动现场，为儿童体育培训募款。 这次横渡究竟有多难呢？游完35公里是基础，相当于在50米泳池游上700趟。更难的是，中途不能触碰船只休息、吃东西喝水时只能在海里踩水或仰浮、在低温海水中只能穿普通泳裤，以及对抗迎面大浪和横流等等。 方力申46岁破吉尼斯纪录丨微博@Alex方力申 方力申能扛下这一切，与专业游泳运动员出身有关。20岁时，他曾在2000年",
+     "source": "虎嗅",
+     "zh": "46岁方力申破吉尼斯纪录，我现在开始练来得及吗？"
+    },
+    {
+     "title": "谷歌升级媒体工具，新增 AI 搜索流量分析功能",
+     "link": "https://www.ithome.com/1/035/766.htm",
+     "pubDate": "Wed, 02 Dec 2026 08:10:11 GMT",
+     "summary": "IT之家 12 月 2 日消息，据科技媒体 TechCrunch 昨天报道，随着 AI 持续改变用户获取信息方式，网络媒体、出版商正面临越来越严重的流量下滑问题。谷歌近日宣布扩大媒体工具支持，将此前推出的“首选来源”更名为“收藏”，并扩展至谷歌搜索、AI 概览、AI 模式、Discover 等更多场景。 IT之家从原报道获悉，新功能将整合用户在谷歌搜索中设置的首选媒体来源，以及在 Google Discover 中关注的出版商，让用户在不同服务中更容易看到自己感兴趣的新闻内容。 谷歌声称，该功能今年的使用量增长了 7 倍以上，将网站设为首选来源后，用户点击访问的可能性也会提高一倍。 与此同时，",
+     "source": "IT之家",
+     "zh": "谷歌升级媒体工具，新增 AI 搜索流量分析功能"
+    },
+    {
+     "title": "小屏 + LCD 党全满足：DOOGEE 官宣三款高刷阔直板新机，覆盖 5.26 / 6.18 / 6.38 三种英寸",
+     "link": "https://www.ithome.com/1/035/764.htm",
+     "pubDate": "Wed, 02 Dec 2026 08:09:25 GMT",
+     "summary": "IT之家 12 月 2 日消息，DOOGEE 宣布，在 2026 年 12 月 8 日至 11 日期间，将以“DOOGEE AI, Connect Beyond Limits”为主题亮相 GITEX GLOBAL 2026（迪拜展览中心，Expo City Dubai）H42-A10 展位。 IT之家从 DOOGEE 官方推文中了解到，DOOGEE 将一次性带来三款阔屏手机 —— Wide Core、Wide Lite、Wide Mini， 覆盖 6.38 / 6.18 / 5.26 三种英寸 。同时，新机还选用的了 LCD 屏幕，一把满足了小屏党和 LCD 党用户。 DOOGEE 官方介绍如",
+     "source": "IT之家",
+     "zh": "小屏 + LCD 党全满足：DOOGEE 官宣三款高刷阔直板新机，覆盖 5.26 / 6.18 / 6.38 三种英寸"
+    },
+    {
+     "title": "总得有人替黄仁勋穿皮夹克上台",
+     "link": "https://www.huxiu.com/article/4910208.html?f=rss",
+     "pubDate": "Wed, 02 Dec 2026 16:07:21 +0800",
+     "summary": "出品 | 虎嗅科技组 作者 | 梁卡尔 编辑 | 苗正卿 头图 | 视觉中国 北京时间12月2日凌晨，CrowdStrike首席执行官乔治&middot;库尔茨（ George Kurtz ）走上英伟达在华盛顿GTC的舞台，身上是一件橙黑拼色的皮夹克。与英伟达CEO黄仁勋总穿的黑色皮衣不一样，Kurtz这件多了橙灰两色。 皮夹克出现时，相距约两公里的国会山上，黄仁勋正在接受闭门问询。问询涉及英伟达对Megaspeed的芯片销售、出口管制与国家安全风险，也涉及黄仁勋与曾在Megaspeed任职的黄乐（ Alice Huang ）之间的关系及相关报道。他缺席了2026年最后一场GTC活动。 把乔治",
+     "source": "虎嗅",
+     "zh": "总得有人替黄仁勋穿皮夹克上台"
+    },
+    {
      "title": "英伟达 CEO 黄仁勋出席美众议院闭门听证会，再度呼吁支持发展开源 AI 模型",
      "link": "https://www.ithome.com/1/035/738.htm",
      "pubDate": "Wed, 02 Dec 2026 07:57:55 GMT",
@@ -1746,44 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "微星确认现有处理器散热器已为英特尔 LGA 1954 平台做好准备，无需新安装套件"
     },
     {
-     "title": "人民日报评论：“速成车”可以警示问题，但不能用来“扣帽子”",
-     "link": "https://www.ithome.com/1/035/716.htm",
-     "pubDate": "Wed, 02 Dec 2026 07:53:54 GMT",
-     "summary": "IT之家 12 月 2 日消息，在近日举行的 2026 广州车展上，“速成车”又成为了舆论焦点，不少车企负责人纷纷与“速成车”划清界限。蔚来创始人、董事长、CEO 李斌更直言， 这三个字是对中国智能电动汽车产业多年创新的污名化 。 IT之家注意到，公众号“人民日报评论”昨晚发布了“人民锐评”文章《“速成车”可以警示问题，但不能用来“扣帽子”》，深度剖析了这一话题。 文章提到，“速成车”反映出的真实问题，必须正视、坚决纠治。但舆论中也存在一类倾向，即将“速成车”作为一顶“帽子”扣在国产新能源汽车头上， 动辄给企业乃至整个行业贴上“浮躁”“冒进”“劣质”的标签，这是不恰当、不客观的 。 文章还称，",
-     "source": "IT之家",
-     "zh": "人民日报评论：“速成车”可以警示问题，但不能用来“扣帽子”"
-    },
-    {
-     "title": "韩国“全民 AI”服务 12 月 15 日上线，性能号称达到海外付费 AI 的 90%",
-     "link": "https://www.ithome.com/1/035/722.htm",
-     "pubDate": "Wed, 02 Dec 2026 07:50:55 GMT",
-     "summary": "IT之家 12 月 2 日消息，据韩联社昨天报道，韩国副总理裴庆勋宣布，韩国政府面向全体国民推出的人工智能服务“全民 AI”，计划于 12 月 15 日正式上线。 IT之家从原报道获悉，韩国政府希望通过“全民 AI”，让全体国民能以轻松、低成本的方式，使用基于韩国本土 AI 模型打造的服务和项目。 韩国科学技术信息通信部于今年 8 月选定 SK 电讯、KT、Kakao 三大财团，作为该项目的承建方。目前技术人员正在开展测试，为上线做最后准备。 裴庆勋强调， “全民 AI”的性能已达到海外付费 AI 的 90% 。他认为韩国民众无需付款，就能享受到接近付费版本的服务。 同时，韩国政府还会将“全民",
-     "source": "IT之家",
-     "zh": "韩国“全民 AI”服务 12 月 15 日上线，性能号称达到海外付费 AI 的 90%"
-    },
-    {
      "title": "心智不全的孩子，千万别送出去留学害人害己",
      "link": "https://www.huxiu.com/article/4910245.html?f=rss",
      "pubDate": "Wed, 02 Dec 2026 15:50:38 +0800",
      "summary": "本文来自微信公众号： 建设性意见 ，作者：项栋梁 20岁的中国留学生张雨轩，在日本一座地铁站里将无辜的19岁女孩推下站台，犯下骇人听闻的随机杀人罪行。 更令人不安的消息是，张雨轩在被捕后供述，他随机杀人的动机是“只要犯罪了，母亲就会到日本看他”。之前只在“海龟汤”游戏里听说过的变态杀人动机，居然在现实里出现了。 当然，这一杀人动机是他的真实想法还是为了逃脱制裁而编造出来的精神错乱发言，目前还不能确定，有待日本警方后续侦查。 但有一点是可以确定的： 张雨轩这种心智发育不全的人，根本就不应该被送出去独自留学。 请注意，我所做的判断是他心智发育不健全，或者用另一个表达叫作社会化程度较低，这和一个人精",
      "source": "虎嗅",
      "zh": "心智不全的孩子，千万别送出去留学害人害己"
-    },
-    {
-     "title": "黄仁勋复任英伟达 CEO 后，婚外情当事人之一的金伯莉 · 鲍威尔被曝已休假",
-     "link": "https://www.ithome.com/1/035/719.htm",
-     "pubDate": "Wed, 02 Dec 2026 07:50:09 GMT",
-     "summary": "IT之家 12 月 2 日消息，据彭博社今日报道，黄仁勋婚外情事件当事人之一的、英伟达医疗保健业务副总裁金伯莉 · 鲍威尔（Kimberly Powell）目前正在休假。 两名知情人士透露，自她与英伟达首席执行官黄仁勋的关系曝光后，公司员工便再也没有在办公室见过她，近几周她也很少在英伟达内部 Slack 频道中发言。 根据活动网站的存档页面，鲍威尔原定于本周在华盛顿举行的一场英伟达会议上发表演讲，但随后被移出演讲嘉宾名单，而且上个月也退出了米尔肯研究所一场活动的演讲安排。 鲍威尔和英伟达均未立即回应置评请求。截至报道发布时，英伟达尚未公开说明鲍威尔休假的具体原因及后续安排。 在此之前，黄仁勋于",
-     "source": "IT之家",
-     "zh": "黄仁勋复任英伟达 CEO 后，婚外情当事人之一的金伯莉 · 鲍威尔被曝已休假"
-    },
-    {
-     "title": "蔚来李斌：目标在 2028 年将全部电池包切换为大圆柱方案",
-     "link": "https://www.ithome.com/1/035/713.htm",
-     "pubDate": "Wed, 02 Dec 2026 07:48:36 GMT",
-     "summary": "IT之家 12 月 2 日消息，据财联社报道，蔚来创始人、董事长、CEO 李斌在 2026 年三季度财报电话会上表示，从长期电池战略来看，蔚来将使用外采、自研加代工并行的模式。 李斌表示，蔚来正与核心电池合作伙伴宁德时代紧密协作，推进大圆柱电芯产品尽快量产， 该系列产品预计自明年四季度起陆续投产，目标在 2028 年将全部电池包切换为大圆柱方案 。 在 2023 年 12 月底的 NIO Day 上，蔚来曾公布大圆柱电池的信息。蔚来官网显示，这款 46105 大圆柱电芯能量密度达到 292Wh/kg，支持 5C 快充，5 分钟可补能 255km。 据IT之家此前报道，蔚来 2026 年第三季度",
-     "source": "IT之家",
-     "zh": "蔚来李斌：目标在 2028 年将全部电池包切换为大圆柱方案"
     },
     {
      "title": "再传换帅，魏牌成立十年或迎来第十任CEO",
@@ -1794,92 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "再传换帅，魏牌成立十年或迎来第十任CEO"
     },
     {
-     "title": "96岁的巴菲特走了，给AI时代的普通人留下了一笔最清醒的财富",
-     "link": "https://www.tmtpost.com/8225746.html",
-     "pubDate": "Wed, 02 Dec 2026 15:43:00 +0800",
-     "summary": "巴菲特走了，但他留下了一套反潮流、可落地和经得住时间检验的判断框架，以及一套间接拥抱AI红利，严守商业本质的投资实践。",
-     "source": "钛媒体",
-     "zh": "96岁的巴菲特走了，给AI时代的普通人留下了一笔最清醒的财富"
-    },
-    {
-     "title": "消失的1700万学生，教育资源重新流向哪里？",
-     "link": "https://www.huxiu.com/article/4910242.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 15:42:46 +0800",
-     "summary": "本文来自微信公众号： 黑板洞察 ，作者：耳东 2026年11月10日，国家发展改革委在新闻发布会上披露，“十四五”时期，我国幼儿园、小学、初中在校生减少将近1700万人。与此同时，高中和高等教育学龄人口仍在持续增长。对于部分富余的学前和义务教育资源，相关部门提出跨地区、跨学校统筹调配，并支持普通高中扩容。 这组变化勾勒出中国教育正在面对的现实：部分学校的教室逐渐宽裕，另一些学校仍需要增加学位。过去教育资源配置的重要任务是不断扩大供给，如今则要回答更复杂的问题——已建成的校舍如何使用，教师和资金如何调整，围绕新增学校形成的产业需求又将走向哪里？ 01 一场不同步的学龄人口变化 学生减少，首先要看",
-     "source": "虎嗅",
-     "zh": "消失的1700万学生，教育资源重新流向哪里？"
-    },
-    {
-     "title": "独家对话亚马逊CTO Werner Vogels：全球最大云计算巨头，如何建造下一个AI时代？",
-     "link": "https://www.huxiu.com/article/4910122.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 15:40:00 +0800",
-     "summary": "过去几年，全球科技巨头投入数千亿美元，争夺AI时代的算力主导权。亚马逊预计2026年全年的资本开支将达到2200亿美元，并与Anthropic进一步深化算力合作。然而，巨额投入能否换来长期的商业回报？当所有人都在追逐更强的模型、更快的芯片，全球最大的云计算巨头，又有着怎样的战略考量？",
-     "source": "虎嗅",
-     "zh": "独家对话亚马逊CTO Werner Vogels：全球最大云计算巨头，如何建造下一个AI时代？"
-    },
-    {
-     "title": "五矿拟划转6.97亿股，中钨高新左手战略资源，右手AI算力",
-     "link": "https://www.tmtpost.com/8225712.html",
-     "pubDate": "Wed, 02 Dec 2026 15:39:00 +0800",
-     "summary": "钨业龙头迎来价值重估，资源整合叠加AI需求。",
-     "source": "钛媒体",
-     "zh": "五矿拟划转6.97亿股，中钨高新左手战略资源，右手AI算力"
-    },
-    {
-     "title": "认为汽车生意太难的巴菲特，为何持有比亚迪17年？",
-     "link": "https://www.huxiu.com/article/4910239.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 15:38:49 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：刘泽然 当地时间12月1日，伯克希尔·哈撒韦宣布，名誉董事长沃伦·巴菲特去世，享年96岁。 12月2日，比亚迪发文悼念巴菲特。比亚迪表示，在新能源汽车产业尚处于发展早期的阶段，这份来自国际顶级投资者的信任，成为公司发展历程中值得铭记的重要时刻，也给予了比亚迪坚守技术创新、深耕产业发展的信心与动力。 在巴菲特数十年的投资生涯中，中国企业在其投资组合中占据的比重并不大，但来自中国汽车制造商比亚迪的一笔投资，至今仍被视为伯克希尔最成功的投资案例之一。 从2008年达成入股协议，到去年悉数出售所持股份，这笔初始成本约为2.32亿美元的投资持续了近17年。2021",
-     "source": "虎嗅",
-     "zh": "认为汽车生意太难的巴菲特，为何持有比亚迪17年？"
-    },
-    {
-     "title": "亚马逊憋了四个月，突然放大招",
-     "link": "https://www.tmtpost.com/8225729.html",
-     "pubDate": "Wed, 02 Dec 2026 15:33:00 +0800",
-     "summary": "亚马逊也想当英伟达。",
-     "source": "钛媒体",
-     "zh": "亚马逊憋了四个月，突然放大招"
-    },
-    {
-     "title": "一个越来越快的世界，失去了最有耐心的人",
-     "link": "https://www.tmtpost.com/8225716.html",
-     "pubDate": "Wed, 02 Dec 2026 15:28:00 +0800",
-     "summary": "再见，沃伦·巴菲特。",
-     "source": "钛媒体",
-     "zh": "一个越来越快的世界，失去了最有耐心的人"
-    },
-    {
-     "title": "告别巴菲特：一个“读报表的人”和他穿越的美国世纪",
-     "link": "https://www.huxiu.com/article/4910231.html?f=rss",
-     "pubDate": "Wed, 02 Dec 2026 15:26:46 +0800",
-     "summary": "题图来自：AI生成 2026年，人们对沃伦&middot;巴菲特的告别是分两步完成的。1月1日，格雷格&middot;阿贝尔正式接任伯克希尔&middot;哈撒韦CEO；9月18日，巴菲特转任名誉董事长，长子霍华德&middot;巴菲特接过董事长一职。到今天，这位96岁的老人真正合上了自己的账本。 资本市场习惯用宏大的数字为他立传。从1965年到2025年，伯克希尔每股市值的年复合增长率达到19.7%，同期标普500含股息收益为10.5%；拉长到61年，两者的总收益分别是6,099,294%与46,061%。单看终值，这像一个毫无瑕疵的神话。 可如果把年报逐页翻开，我们会发现巴菲特神话也曾有过",
-     "source": "虎嗅",
-     "zh": "告别巴菲特：一个“读报表的人”和他穿越的美国世纪"
-    },
-    {
      "title": "Documents detail how malfunctioning Waymos strain city resources in Austin, Phoenix, and San Francisco, with police and other city officials bearing the burden (Rebecca Heilweil/Fast Company)",
      "link": "https://www.techmeme.com/261202/p4#a261202p4",
      "pubDate": "Wed, 02 Dec 2026 02:25:01 -0500",
      "summary": "Rebecca Heilweil / Fast Company : Documents detail how malfunctioning Waymos strain city resources in Austin, Phoenix, and San Francisco, with police and other city officials bearing the burden &nbsp; &mdash;&nbsp; One early Saturday afternoon last December, a fire erupted at a neglected substation ",
      "source": "Techmeme",
      "zh": "Documents detail how malfunctioning Waymos strain city resources in Austin, Phoenix, and San Francisco, with police and other city officials bearing the burden (Rebecca Heilweil/Fast Company)"
-    },
-    {
-     "title": "12月金股大洗牌，科技股强势回归，A股跨年行情蓄势",
-     "link": "https://www.tmtpost.com/8225710.html",
-     "pubDate": "Wed, 02 Dec 2026 15:22:00 +0800",
-     "summary": "32家券商圈定252只金股，科技重获青睐，跨年行情迎来新变局。",
-     "source": "钛媒体",
-     "zh": "12月金股大洗牌，科技股强势回归，A股跨年行情蓄势"
-    },
-    {
-     "title": "中电建、中能建、大唐纷纷入局，央企扎堆阿塞拜疆，争夺一带一路欧洲绿电走廊",
-     "link": "https://www.tmtpost.com/8225668.html",
-     "pubDate": "Wed, 02 Dec 2026 15:14:00 +0800",
-     "summary": "三家电力央企扎堆阿塞拜疆，争夺从电站订单转向绿电通道规划权。",
-     "source": "钛媒体",
-     "zh": "中电建、中能建、大唐纷纷入局，央企扎堆阿塞拜疆，争夺一带一路欧洲绿电走廊"
     },
     {
      "title": "亚马逊发布其首个开放权重模型 Ergo",
@@ -1968,6 +1960,14 @@ window.INDUSTRY_DATA = {
      "summary": "Isabel Vincent / CBS News : Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China &nbsp; &mdash;&nbsp; A top Nvidia executive helped run a nearly $10.5 million lobbying effort aimed at urging fe",
      "source": "Techmeme",
      "zh": "Sources: Nvidia general counsel and SIA board member Tim Teter, due before Congress Wednesday, helped direct a ~$10.5M lobbying push for US chip sales to China (Isabel Vincent/CBS News)"
+    },
+    {
+     "title": "TurboTax Full Service Coupons This December 2026",
+     "link": "https://www.wired.com/story/turbotax-coupon/",
+     "pubDate": "Wed, 02 Dec 2026 06:00:00 +0000",
+     "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+     "source": "WIRED",
+     "zh": "TurboTax Full Service Coupons This December 2026"
     }
    ]
   },
@@ -2226,12 +2226,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Allegiant to roll out Amazon Leo Wi-Fi from early 2028",
-     "link": "https://seekingalpha.com/news/4678482-allegiant-to-roll-out-amazon-leo-wi-fi-from-early-2028?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 03:02:38 -0500",
+     "title": "iShares Interest Rate Hedged Corporate Bond ETF declares monthly distribution of $0.4177",
+     "link": "https://seekingalpha.com/news/4678498-ishares-interest-rate-hedged-corporate-bond-etf-declares-monthly-distribution-of-04177?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:28:26 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Allegiant to roll out Amazon Leo Wi-Fi from early 2028"
+     "zh": "iShares Interest Rate Hedged Corporate Bond ETF declares monthly distribution of $0.4177"
+    },
+    {
+     "title": "iShares iBonds 1-5 Year Treasury Ladder ETF declares monthly distribution of $0.0809",
+     "link": "https://seekingalpha.com/news/4678497-ishares-ibonds-1-5-year-treasury-ladder-etf-declares-monthly-distribution-of-00809?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:27:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBonds 1-5 Year Treasury Ladder ETF declares monthly distribution of $0.0809"
+    },
+    {
+     "title": "iShares iBonds 1-5 Year High Yield and Income Ladder ETF declares monthly distribution of $0.1231",
+     "link": "https://seekingalpha.com/news/4678496-ishares-ibonds-1-5-year-high-yield-and-income-ladder-etf-declares-monthly-distribution-of-01231?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:27:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBonds 1-5 Year High Yield and Income Ladder ETF declares monthly distribution of $0.1231"
+    },
+    {
+     "title": "iShares iBonds 1-5 Year Corporate Ladder ETF declares monthly distribution of $0.0958",
+     "link": "https://seekingalpha.com/news/4678495-ishares-ibonds-1-5-year-corporate-ladder-etf-declares-monthly-distribution-of-00958?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:26:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares iBonds 1-5 Year Corporate Ladder ETF declares monthly distribution of $0.0958"
+    },
+    {
+     "title": "iShares Morningstar Multi-Asset Income ETF declares monthly distribution of $0.0723",
+     "link": "https://seekingalpha.com/news/4678494-ishares-morningstar-multi-asset-income-etf-declares-monthly-distribution-of-00723?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:26:07 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Morningstar Multi-Asset Income ETF declares monthly distribution of $0.0723"
+    },
+    {
+     "title": "iShares Russell 2000 BuyWrite ETF declares monthly distribution of $0.582874",
+     "link": "https://seekingalpha.com/news/4678493-ishares-russell-2000-buywrite-etf-declares-monthly-distribution-of-0582874?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 02 Dec 2026 03:25:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "iShares Russell 2000 BuyWrite ETF declares monthly distribution of $0.582874"
+    },
+    {
+     "title": "科创50午后拉升涨近2%，算力芯片爆发，“宁王”跌超3%，恒科指跌超1%，新能源汽车股集体调整",
+     "link": "https://wallstreetcn.com/articles/3787149",
+     "pubDate": "Wed, 02 Dec 2026 16:20:52 +0800",
+     "summary": "今天午后，算力芯片爆发，燧原科技20CM涨停，沐曦股份、寒武纪等涨幅居前，消息称，腾讯、阿里、字节将英伟达预算转向国内芯片。这也带动了光通信、光模块、电路板等算力硬件产业链概念股的拉升。 12月2日，A股全天宽幅震荡，三大指数早盘冲高、盘中跳水、午盘拉升，午后维持震荡上涨势头，收盘集体收涨。科创综指、科创50大幅拉升，其中科创50自11月低点反弹逾20%，迈向技术性牛市。算力芯片爆发，太空算力、AI安全、卫星互联网等概念股集体大涨，贵金属、稀土、医药、煤炭等陷入调整。创业板权重股宁德时代跌超3%，拖累创业板走势。 港股全天维持弱势震荡，恒指、恒科指双双下跌，恒科指盘中跌近2%，权重科网股局部走",
+     "source": "华尔街见闻",
+     "zh": "科创50午后拉升涨近2%，算力芯片爆发，“宁王”跌超3%，恒科指跌超1%，新能源汽车股集体调整"
+    },
+    {
+     "title": "DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距",
+     "link": "https://wallstreetcn.com/articles/3787173",
+     "pubDate": "Wed, 02 Dec 2026 16:00:19 +0800",
+     "summary": "12月2日，A股三大指数集体飘红， 华为昇腾概念成为盘面最大亮点 ，常山北明5连板，拓维信息、荣联科技、恒为科技等多股涨停，国产算力产业链集体走强。 板块走强背后，DeepSeek开源昇腾平台生产级推理代码成为重要催化剂。 12月1日，DeepSeek更新开源推理框架DeepInfer，首次披露昇腾950DT在DeepSeek V4.1 Flash线上真实流量下的运行数据与性能表现，表明国产算力已开始承接头部模型的实际推理需求。 华泰证券12月2日发布动态点评认为， 此次更新为国产算力生产部署提供了公开验证，也为评估昇腾在真实业务场景中的推理能力提供了重要依据。 不过，分口径测算显示，昇腾在低",
+     "source": "华尔街见闻",
+     "zh": "DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距"
     },
     {
      "title": "广州港：截至11月30日最新股东户数5.94万户，较上期减少0.07%",
@@ -2282,20 +2338,20 @@ window.INDUSTRY_DATA = {
      "zh": "【调研快报】中国汽研接待广发证券等34家机构调研"
     },
     {
+     "title": "ChatGPT四周年：44万亿美元市值与1.3万亿美元账单",
+     "link": "https://wallstreetcn.com/articles/3787169",
+     "pubDate": "Wed, 02 Dec 2026 15:54:52 +0800",
+     "summary": "ChatGPT上线四周年，美银Haim Israel团队发布题为“四年前的今天，世界变了”的主题报告，以60条数据和一张“转型图谱”勾勒出这场技术变革的经济代价。四年间， 全球股票市值增加44万亿美元 ，但支撑这一切的美国超大规模云厂商 资本开支到2027年将逼近1.3万亿美元 ，超过瑞士全年GDP。美银认为， 2022至2026年相当于把几十年压缩进了四年 。 美银这份由Haim Israel领衔、资金流分析师Michael Hartnett参与撰写的报告，用一组对比量化了变化的速度：2023年AI行业每180天才增加10亿美元累计收入，如今不到两天就能做到。生成式AI在美国用四年达到60%",
+     "source": "华尔街见闻",
+     "zh": "ChatGPT四周年：44万亿美元市值与1.3万亿美元账单"
+    },
+    {
      "title": "尾盘异动 两度拉升！大量资金涌入创业板ETF易方达",
      "link": "http://finance.eastmoney.com/news/1345,202612023945340523.html",
      "pubDate": "Wed, 02 Dec 2026 15:54:02 +0800",
      "summary": "12月2日，上午收盘前和下午收盘前，创业板ETF易方达、中证1000ETF南方等宽基ETF均出现异常拉升。 值得注意的是，11月27日—12月1日，中证1000ETF南方、创业板ETF易方达涨幅均超12%，依然获得大量资金涌入，资金维稳意图明显。 尾盘两度放量 从盘中走势看，从11:22开始，大量资金涌入创业板ETF易方达，短短八分钟内，该ETF从下跌0.72%至上涨0.56%。从成交额看，最后八分钟成交额20.05亿元，上午共成交83.4亿元。下午收盘前15分钟，又有大量资金涌入。 中证1000ETF南方同样吸引大量资金买入，从下图可以看出，上午收盘前和下午收盘前，均出现异动拉升。 沪深30",
      "source": "东方财富资讯",
      "zh": "尾盘异动 两度拉升！大量资金涌入创业板ETF易方达"
-    },
-    {
-     "title": "NetApp raises FY2027 outlook to $8.925B-$9.175B revenue and $11.10-$11.40 EPS as Novus expands AI market reach",
-     "link": "https://seekingalpha.com/news/4678481-netapp-raises-fy2027-outlook-to-8_925b-9_175b-revenue-and-11_10-11_40-eps-as-novus-expands-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 02:52:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "NetApp raises FY2027 outlook to $8.925B-$9.175B revenue and $11.10-$11.40 EPS as Novus expands AI market reach"
     },
     {
      "title": "芯片股创下近三十年来12月开局最佳表现！分析师担忧新政策风险",
@@ -2370,22 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI一年顶过去三五年！投出OpenAI、Cursor的大佬：多数AI公司未来12-18个月该卖掉了"
     },
     {
-     "title": "Apple eyes AI chatbots as a new channel to sell its products - report",
-     "link": "https://seekingalpha.com/news/4678463-apple-eyes-ai-chatbots-as-a-new-channel-to-sell-its-products---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 02:11:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Apple eyes AI chatbots as a new channel to sell its products - report"
-    },
-    {
-     "title": "China tech giants Tencent, Alibaba & ByteDance shift 2027 Nvidia budgets to domestic chips - Reuters",
-     "link": "https://seekingalpha.com/news/4678472-china-tech-giants-tencent-alibaba-bytedance-shift-2027-nvidia-budgets-to-domestic-chips---reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 02:10:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "China tech giants Tencent, Alibaba & ByteDance shift 2027 Nvidia budgets to domestic chips - Reuters"
-    },
-    {
      "title": "【风口研报】大厂预算转向国产芯片+昇腾生态共振   国产算力主题有望步入加速期",
      "link": "http://stock.eastmoney.com/news/1405,202612023945309952.html",
      "pubDate": "Wed, 02 Dec 2026 15:10:00 +0800",
@@ -2402,22 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "今年证券从业者违规炒股罚了30单 亏损也不免罚 已罚没2616万"
     },
     {
-     "title": "Grafta Nanotech Corp. GAAP EPS of -C$0.02, revenue of C$0.01M",
-     "link": "https://seekingalpha.com/news/4678477-grafta-nanotech-corp-gaap-eps-of-c002-revenue-of-c001m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 02:08:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Grafta Nanotech Corp. GAAP EPS of -C$0.02, revenue of C$0.01M"
-    },
-    {
-     "title": "Greenbriar Sustainable Living GAAP EPS of C$0.00",
-     "link": "https://seekingalpha.com/news/4678476-greenbriar-sustainable-living-gaap-eps-of-c000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 02:06:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Greenbriar Sustainable Living GAAP EPS of C$0.00"
-    },
-    {
      "title": "国务院国资委：组建中国特种化工集团有限公司",
      "link": "http://finance.eastmoney.com/news/1345,202612023945304750.html",
      "pubDate": "Wed, 02 Dec 2026 15:05:08 +0800",
@@ -2426,36 +2450,12 @@ window.INDUSTRY_DATA = {
      "zh": "国务院国资委：组建中国特种化工集团有限公司"
     },
     {
-     "title": "黄仁勋听证风波逆转AI交易，全球股市涨势熄火，油价续涨，美债收益率破5%，黄金回落",
-     "link": "https://wallstreetcn.com/articles/3787163",
-     "pubDate": "Wed, 02 Dec 2026 14:49:22 +0800",
-     "summary": "黄仁勋国会作证后的争议表态令英伟达承压，全球股市自感恩节前的反弹势头转为回落；美债收益率突破5%，油价因地缘冲突连续第二日上涨。 美国国会议员就英伟达首席执行官黄仁勋的闭门作证发表措辞严厉的评论，质疑人工智能板块的修复基础，此前由AI交易重燃热情推动的全球股市涨势随即开始动摇。纳斯达克100指数期货下跌1%，标普500指数期货跌0.4%，基准指数面临四个交易日以来的首次下跌。英伟达股价在另类交易平台Blue Ocean上回吐涨幅。 亚洲市场同步走弱。日经225指数收盘上涨0.5%，报60,632.73点。日本东证指数收盘上涨0.3%，报3,917.10点。韩国KOSPI指数收盘上涨1.22%，",
-     "source": "华尔街见闻",
-     "zh": "黄仁勋听证风波逆转AI交易，全球股市涨势熄火，油价续涨，美债收益率破5%，黄金回落"
-    },
-    {
      "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
      "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
      "pubDate": "Wed, 02 Dec 2026 06:43:32 GMT",
      "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
      "source": "CNBC",
      "zh": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade"
-    },
-    {
-     "title": "科创50午后拉升涨超2%进入技术性牛市，算力硬件再大涨，“宁王”跌超3%，恒科指跌超1%，科网股走低",
-     "link": "https://wallstreetcn.com/articles/3787149",
-     "pubDate": "Wed, 02 Dec 2026 14:28:38 +0800",
-     "summary": "12月2日，三大指数午后维持震荡上涨势头，创业板指涨0.7%，科创综指、科创50大幅拉升，其中科创50自11月低点反弹逾20%，迈向技术性牛市。太空算力、AI安全、卫星互联网等概念股集体大涨，航天军工、通信设备、半导体等板块走高，贵金属、稀土、医药、煤炭等陷入调整。创业板权重股宁德时代跌超3%，一定程度拖累创业板走势。 港股低开低走，恒指、恒科指盘初双双跌超1%，恒科指跌近2%，权重科网股普遍走低，美团、小米、京东、腾讯、阿里等跌幅居前。光模块、芯片、光纤等科技股局部反弹。宁德时代港股跟随港股新能源汽车股同样下挫， 比亚迪、蔚来分别创10个月和3个月来最大盘中跌幅 ，宁德时代H股跌3%。 债市",
-     "source": "华尔街见闻",
-     "zh": "科创50午后拉升涨超2%进入技术性牛市，算力硬件再大涨，“宁王”跌超3%，恒科指跌超1%，科网股走低"
-    },
-    {
-     "title": "流动性跌至临界值！彭博策略师：美国衰退信号一触即发",
-     "link": "https://wallstreetcn.com/articles/3787159",
-     "pubDate": "Wed, 02 Dec 2026 13:55:54 +0800",
-     "summary": "彭博宏观策略师Simon White提出新的流动性分析框架，认为美国经济距离衰退的距离比市场普遍预期更近。 他判断，超额流动性已逼近一个历史性的临界阈值，只要再出现小幅下降，而美联储仍处于加息或鹰派立场，衰退信号即将触发。 White指出，过去六七个月超额流动性持续回落，已经提前预示了近期股市的下跌和收益率曲线的走平。他警告，当前流动性收缩的幅度意味着，随之而来的资产组合调整规模将相当可观。 这一调整的核心是风险资产与债券之间的重新定价。在美联储难以转向宽松的环境下，股票估值将被迫下修，并可能通过市场与实体经济的负反馈循环，最终演变为衰退。 Apollo的Torsten Slok此前也发出类似",
-     "source": "华尔街见闻",
-     "zh": "流动性跌至临界值！彭博策略师：美国衰退信号一触即发"
     },
     {
      "title": "Death of a law firm",

@@ -74,6 +74,8 @@ details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:#58a6ff;font
     <div id="a-sells"></div>
     <div style="font-size:13px;font-weight:600;color:#adbac7;margin:14px 0 4px">当前持仓</div>
     <div id="a-pos"></div>
+    <div style="font-size:13px;font-weight:600;color:#adbac7;margin:14px 0 4px">最近平仓（可恢复）</div>
+    <div id="a-closed"></div>
     <details id="manual-box">
       <summary>手动补录持仓</summary>
       <div class="formline">
@@ -91,6 +93,7 @@ details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:#58a6ff;font
     <h2><span class="tag tag-b">BTC 现货</span> <span class="sub" id="b-status"></span></h2>
     <div class="grid" id="b-grid"></div>
     <div id="b-body"></div>
+    <div id="b-closed"></div>
   </div>
 
   <div class="card">
@@ -272,7 +275,7 @@ async function refreshQueueCount(){
 async function refresh(){
   try{
     DATA = await fetchState();
-    renderAshare(DATA.ashare); renderBtc(DATA.btc);
+    renderAshare(DATA.ashare); renderBtc(DATA.btc); renderClosedA(DATA.ashare.closed||[]); renderClosedB(DATA.btc.closed||[]);
     $('sub').textContent = '同步于 ' + DATA.generated_at;
     if(DATA.remote_results && DATA.remote_results.length){
       $('remote-log').innerHTML = '最近指令：<br>' + DATA.remote_results.map(r=>`${r.ts} ${r.ok?'✅':'❌'} ${r.msg}`).join('<br>');
@@ -288,7 +291,7 @@ async function unlock(pass){
     DATA = d;
     localStorage.setItem('quant_pass', pass);
     $('gate').style.display='none'; $('app').style.display='block';
-    renderAshare(d.ashare); renderBtc(d.btc);
+    renderAshare(d.ashare); renderBtc(d.btc); renderClosedA(d.ashare.closed||[]); renderClosedB(d.btc.closed||[]);
     $('sub').textContent = '同步于 ' + d.generated_at;
     if(d.remote_results && d.remote_results.length){
       $('remote-log').innerHTML = '最近指令：<br>' + d.remote_results.map(r=>`${r.ts} ${r.ok?'✅':'❌'} ${r.msg}`).join('<br>');
@@ -297,6 +300,27 @@ async function unlock(pass){
   }catch(e){ $('err').textContent = '口令错误，或数据还没同步'; }
 }
 function logout(){ localStorage.removeItem('quant_pass'); PASS=''; $('gate').style.display='block'; $('app').style.display='none'; $('pass').value=''; }
+
+function renderClosedA(closed){
+  const el = document.getElementById('a-closed'); if(!el) return;
+  el.innerHTML = closed.length ? closed.slice().reverse().slice(0,5).map(x=>`
+    <div class="row" style="opacity:.85">
+      <div><div class="n">${x.name||x.code} <span class="sub">${x.code}</span></div>
+        <div class="m">${fmt(x.shares,0)} 股 · 成本 ${fmt(x.entry_price,3)} · 止损 ${fmt(x.hard_stop,3)}<br>${x.closed_at||''} ${x.reason||''}</div></div>
+      <div><button class="btn" onclick="restorePos('${x.code}')">恢复</button></div>
+    </div>`).join('') : '<div class="empty">暂无</div>';
+}
+function restorePos(code){ submitCmd('ashare_restore', {code}); }
+function renderClosedB(closed){
+  const el = document.getElementById('b-closed'); if(!el) return;
+  el.innerHTML = closed.length ? '<div class="sub" style="margin-top:8px">最近平仓</div>' + closed.slice().reverse().slice(0,3).map(x=>`
+    <div class="row" style="opacity:.85">
+      <div><div class="n">${fmt(x.qty,4)} BTC</div>
+        <div class="m">成本 ${fmt(x.entry_price)} · 止损 ${fmt(x.hard_stop)}<br>${x.closed_at||''}</div></div>
+      <div><button class="btn" onclick="restoreBtc()">恢复</button></div>
+    </div>`).join('') : '';
+}
+function restoreBtc(){ submitCmd('btc_restore', {}); }
 
 function editPos(code){
   const p = POS[code]; if(!p) return;
@@ -322,14 +346,14 @@ function saveBtcEdit(){
 
 function fill(code){ const v = parseFloat($('buy-'+code).value); if(!v) return toast('请填成交价'); submitCmd('ashare_fill', {code, price:v}); }
 function sell(code){ if(!confirm('确认已卖出 '+code+' ？')) return; submitCmd('ashare_sell', {code}); }
-function closePos(code){ if(!confirm('平仓 '+code+' ？')) return; submitCmd('ashare_close', {code}); }
+function closePos(code){ if(!confirm('平仓 '+code+' ？\n误触可在下方「最近平仓」恢复')) return; submitCmd('ashare_close', {code}); }
 function submitManual(){
   const code=$('m-code').value.trim(), name=$('m-name').value.trim(), price=parseFloat($('m-price').value), shares=parseInt($('m-shares').value,10), atr=parseFloat($('m-atr').value)||0;
   if(!code||!price||!shares) return toast('代码/价格/股数必填');
   submitCmd('ashare_manual', {code, name, price, shares, atr14:atr});
 }
 function btcBuy(){ const price=parseFloat($('btc-price').value), qty=parseFloat($('btc-qty').value); if(!price||!qty) return toast('价格和数量必填'); submitCmd('btc_buy', {price, qty}); }
-function btcClose(){ if(!confirm('清仓重置 BTC？')) return; submitCmd('btc_close', {}); }
+function btcClose(){ if(!confirm('清仓重置 BTC？\n误触可在下方「最近平仓」恢复')) return; submitCmd('btc_close', {}); }
 
 $('go').onclick = () => unlock($('pass').value);
 $('pass').addEventListener('keydown', e => { if(e.key==='Enter') $('go').click(); });

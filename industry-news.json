@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 04:52:11",
+ "generated_at": "2026/12/4 05:12:14",
  "recent_days": 7,
  "industries": [
   {
@@ -89,14 +89,6 @@
      "zh": "手机市场，即将跌掉一个“小米”"
     },
     {
-     "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
-     "link": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
-     "pubDate": "Thu, 03 Dec 2026 15:00:00 +0000",
-     "summary": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
-     "source": "KDnuggets",
-     "zh": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU"
-    },
-    {
      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
      "link": "https://openai.com/business/customer-stories/intuit",
      "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
@@ -119,14 +111,6 @@
      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
      "source": "MIT Tech Review AI",
      "zh": "Building for two complementary modes of AI work"
-    },
-    {
-     "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
-     "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-     "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
-     "summary": "Your favorite coding agent can do so much more with these 10 tools.",
-     "source": "KDnuggets",
-     "zh": "10 AI DevTools You’ll Wish You Discovered Earlier"
     },
     {
      "title": "云计算大厂物理AI布局公开！自研AI芯片被世界模型用上，超百万台机器人部署经验开放",
@@ -247,6 +231,22 @@
      "summary": "",
      "source": "新智元",
      "zh": "比LoRA快100倍！世界快照模型统一上千个视觉任务"
+    },
+    {
+     "title": "中国网友集结AI军团，正式挑战哥德巴赫猜想！进度条已过半",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746647&idx=2&sn=5f7ee6c4fdc5e0a4d6170088937f5863",
+     "pubDate": "Thu, 03 Dec 2026 10:15:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "中国网友集结AI军团，正式挑战哥德巴赫猜想！进度条已过半"
+    },
+    {
+     "title": "全球前七，唯一中国面孔！神秘「扫地僧」模型终结美系AI半年垄断",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746647&idx=1&sn=edb52f15878b161a894b671fd907456b",
+     "pubDate": "Thu, 03 Dec 2026 10:15:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "全球前七，唯一中国面孔！神秘「扫地僧」模型终结美系AI半年垄断"
     }
    ]
   },
@@ -833,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion",
+     "link": "https://oilprice.com/Energy/Energy-General/AIs-Thirst-for-Water-Is-Becoming-a-Threat-to-Its-Expansion.html",
+     "pubDate": "Thu, 03 Dec 2026 15:00:00 -0600",
+     "summary": "The AI boom depends on land availability and electricity and water supply so much that it has become an election issue amid community resistance against massive data centers. Access to the grid to power computers and water to cool systems has become a key constraint of breakneck data center developm",
+     "source": "OilPrice",
+     "zh": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion"
+    },
+    {
      "title": "Renewables Really Do Lower Electricity Prices. The Bill Is Hiding It",
      "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Renewables-Really-Do-Lower-Electricity-Prices-The-Bill-Is-Hiding-It.html",
      "pubDate": "Thu, 03 Dec 2026 14:00:00 -0600",
@@ -895,14 +903,6 @@
      "summary": "COLUMBUS, Ohio — Sierra Club released the following statement in response to the Ohio State Legislature’s passage of Senate Bill 151, which was amended to include the language of House Bill 1041. The legislation will undermine Ohio’s constitution and contract law in support of one utility’s inadequa",
      "source": "CleanTechnica",
      "zh": "Sierra Club Statement on Ohio Senate Bill 151"
-    },
-    {
-     "title": "BP Sets Aside $6.1 Billion for Deepwater Horizon",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/BP-Sets-Aside-61-Billion-for-Deepwater-Horizon.html",
-     "pubDate": "Thu, 03 Dec 2026 11:30:00 -0600",
-     "summary": "BP has established a $6.1 billion trust to pay its remaining Deepwater Horizon liabilities, using some of its Iran-war oil windfall to get roughly $1 billion in annual spill payments out of its future cash flow. The British oil giant said Thursday that about $5.1 billion of the fund will be invested",
-     "source": "OilPrice",
-     "zh": "BP Sets Aside $6.1 Billion for Deepwater Horizon"
     },
     {
      "title": "First Drive of the Volvo XC90 Long-Range Plug-In Hybrid",
@@ -1281,6 +1281,22 @@
    "total": 6,
    "items": [
     {
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+    },
+    {
+     "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
+     "pubDate": "Thu, 03 Dec 2026 20:54:01 +0000",
+     "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
+     "source": "Space.com",
+     "zh": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth"
+    },
+    {
      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
      "pubDate": "Thu, 03 Dec 2026 20:00:00 +0000",
@@ -1383,14 +1399,6 @@
      "summary": "AI can do a lot these days, from building a shopping list to designing a super low cost Hall-effect thruster for your satellite. The post Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse appeared first on Payload .",
      "source": "Payload",
      "zh": "Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse"
-    },
-    {
-     "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
-     "link": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement",
-     "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
-     "summary": "\"This is a very clear statement that they don't want to play anymore.\"",
-     "source": "Space.com",
-     "zh": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement"
     },
     {
      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
@@ -1511,14 +1519,6 @@
      "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
-    },
-    {
-     "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-     "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-     "pubDate": "Mon, 30 Nov 2026 13:04:28 +0000",
-     "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy"
     }
    ]
   },
@@ -1528,6 +1528,14 @@
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+     "pubDate": "Thu, 03 Dec 2026 16:04:26 -0500",
+     "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+     "source": "BleepingComputer",
+     "zh": "Critical vBulletin flaw lets attackers run commands without logging in"
+    },
     {
      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
@@ -1665,14 +1673,6 @@
      "zh": "UK announces ransomware payment ban for public sector orgs"
     },
     {
-     "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-     "pubDate": "Thu, 03 Dec 2026 05:20:08 -0500",
-     "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-     "source": "BleepingComputer",
-     "zh": "Microsoft: November Windows updates break Autodesk cloud sync"
-    },
-    {
      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
      "pubDate": "Thu, 03 Dec 2026 09:00:00 GMT",
@@ -1737,6 +1737,22 @@
    "total": 18,
    "items": [
     {
+     "title": "Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders (Bloomberg)",
+     "link": "https://www.techmeme.com/261203/p60#a261203p60",
+     "pubDate": "Thu, 03 Dec 2026 16:05:01 -0500",
+     "summary": "Bloomberg : Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders &nbsp; &mdash;&nbsp; CoreWeave Inc. is seizing on strong investor demand to lower borrowing costs on a $4.3 billion investment-",
+     "source": "Techmeme",
+     "zh": "Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders (Bloomberg)"
+    },
+    {
+     "title": "Walmart-owned Flipkart names former BlackRock executive Rohit Bhagat as CEO; Kalyan Krishnamurthy is leaving amid reported rifts with Walmart over IPO plans (Priyanka Salve/CNBC)",
+     "link": "https://www.techmeme.com/261203/p59#a261203p59",
+     "pubDate": "Thu, 03 Dec 2026 15:55:07 -0500",
+     "summary": "Priyanka Salve / CNBC : Walmart-owned Flipkart names former BlackRock executive Rohit Bhagat as CEO; Kalyan Krishnamurthy is leaving amid reported rifts with Walmart over IPO plans &nbsp; &mdash;&nbsp; Walmart-owned Flipkart on Thursday named BlackRock's former chairman of Asia Pacific, Rohit Bhagat",
+     "source": "Techmeme",
+     "zh": "Walmart-owned Flipkart names former BlackRock executive Rohit Bhagat as CEO; Kalyan Krishnamurthy is leaving amid reported rifts with Walmart over IPO plans (Priyanka Salve/CNBC)"
+    },
+    {
      "title": "Sources: OpenAI and Anthropic breakthroughs, not Anthropic&apos;s published papers, prompted the NSA&apos;s encryption alert; the findings did not compromise RSA-2048 (Financial Times)",
      "link": "https://www.techmeme.com/261203/p58#a261203p58",
      "pubDate": "Thu, 03 Dec 2026 15:35:01 -0500",
@@ -1753,12 +1769,12 @@
      "zh": "Two intact royal tombs discovered in Guatemalan jungle"
     },
     {
-     "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
-     "link": "https://github.com/veniallc/cell-llm",
-     "pubDate": "Thu, 03 Dec 2026 20:25:15 +0000",
-     "summary": "Article URL: https://github.com/veniallc/cell-llm Comments URL: https://news.ycombinator.com/item?id=50751895 Points: 6 # Comments: 1",
+     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+     "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+     "pubDate": "Thu, 03 Dec 2026 20:30:54 +0000",
+     "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 14 # Comments: 4",
      "source": "Hacker News",
-     "zh": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)"
+     "zh": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
     },
     {
      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
@@ -1772,7 +1788,7 @@
      "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency",
      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
      "pubDate": "Thu, 03 Dec 2026 20:15:19 +0000",
-     "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 38 # Comments: 6",
      "source": "Hacker News",
      "zh": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency"
     },
@@ -1817,12 +1833,12 @@
      "zh": "NSA advises immediate transition to quantum-safe crypto. What you should know."
     },
     {
-     "title": "NixOS 26.11 Released",
+     "title": "NixOS 26.11",
      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
      "pubDate": "Thu, 03 Dec 2026 19:24:34 +0000",
-     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 99 # Comments: 20",
+     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 143 # Comments: 54",
      "source": "Hacker News",
-     "zh": "NixOS 26.11 Released"
+     "zh": "NixOS 26.11"
     },
     {
      "title": "Filing: YouTube is paying $415M for 2029-2033 Oscars rights, or ~$83M/year, vs. Disney&apos;s ~$149M in 2028; YouTube can sell commercials but not sponsorships (Ben Fritz/Wall Street Journal)",
@@ -1857,14 +1873,6 @@
      "zh": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings"
     },
     {
-     "title": "Cognition raised $3B+ at a $78B valuation, up from $26B in May and $48B in September, and says its revenue run rate jumped from $900M in September to $1.4B+ (Rachel Metz/Bloomberg)",
-     "link": "https://www.techmeme.com/261203/p54#a261203p54",
-     "pubDate": "Thu, 03 Dec 2026 14:00:49 -0500",
-     "summary": "Rachel Metz / Bloomberg : Cognition raised $3B+ at a $78B valuation, up from $26B in May and $48B in September, and says its revenue run rate jumped from $900M in September to $1.4B+ &nbsp; &mdash;&nbsp; Cognition AI Inc. has raised more than $3 billion in funding at a $78 billion valuation, propell",
-     "source": "Techmeme",
-     "zh": "Cognition raised $3B+ at a $78B valuation, up from $26B in May and $48B in September, and says its revenue run rate jumped from $900M in September to $1.4B+ (Rachel Metz/Bloomberg)"
-    },
-    {
      "title": "2027年吉利车型正式入网，蔚来换电终于迎来第一个外部大客户",
      "link": "https://www.huxiu.com/article/4910771.html?f=rss",
      "pubDate": "Fri, 04 Dec 2026 02:59:49 +0800",
@@ -1873,18 +1881,10 @@
      "zh": "2027年吉利车型正式入网，蔚来换电终于迎来第一个外部大客户"
     },
     {
-     "title": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes (Google)",
-     "link": "https://www.techmeme.com/261203/p53#a261203p53",
-     "pubDate": "Thu, 03 Dec 2026 13:45:01 -0500",
-     "summary": "Google : Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes &nbsp; &mdash;&nbsp; Developers can now use MedGemma 2 to build adaptable clinical tools that clinicians can use to query patient his",
-     "source": "Techmeme",
-     "zh": "Google releases MedGemma 2, an open model for health AI developers, built on Gemma 4 with native medical tool calling and grounding, in 26B MoE and E4B sizes (Google)"
-    },
-    {
      "title": "Flux 3.1 Image",
      "link": "https://bfl.ai/blog/flux-3-1",
      "pubDate": "Thu, 03 Dec 2026 18:30:20 +0000",
-     "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 20 # Comments: 4",
+     "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 37 # Comments: 5",
      "source": "Hacker News",
      "zh": "Flux 3.1 Image"
     },
@@ -1892,7 +1892,7 @@
      "title": "Post-quantum key exchange in Tailscale v1.106",
      "link": "https://tailscale.com/blog/pqc-key-exchange",
      "pubDate": "Thu, 03 Dec 2026 18:29:02 +0000",
-     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 126 # Comments: 23",
+     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 149 # Comments: 26",
      "source": "Hacker News",
      "zh": "Post-quantum key exchange in Tailscale v1.106"
     },
@@ -1921,12 +1921,12 @@
      "zh": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin"
     },
     {
-     "title": "Rex is now publicly available",
-     "link": "https://www.superlogical.com/rex",
-     "pubDate": "Thu, 03 Dec 2026 17:37:30 +0000",
-     "summary": "Article URL: https://www.superlogical.com/rex Comments URL: https://news.ycombinator.com/item?id=50749455 Points: 53 # Comments: 5",
+     "title": "Prelude 9B open European model",
+     "link": "https://openeurollm.eu/blog/prelude-announcement",
+     "pubDate": "Thu, 03 Dec 2026 17:32:51 +0000",
+     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 487 # Comments: 115",
      "source": "Hacker News",
-     "zh": "Rex is now publicly available"
+     "zh": "Prelude 9B open European model"
     },
     {
      "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
@@ -1984,6 +1984,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Leakster: the Galaxy S27 Pro and S27 Ultra will have different versions of Privacy Display",
+     "link": "https://www.gsmarena.com/leakster_the_galaxy_s27_pro_and_s27_ultra_will_have_different_versions_of_privacy_display-news-75753.php",
+     "pubDate": "Thu, 03 Dec 2026 22:03:02 +0100",
+     "summary": "Samsung will reportedly introduce a second generation Privacy Display feature next year. However, it will be exclusive to the Galaxy S27 Ultra, claims leakster Lanzuk on the Korean forum Naver. The Samsung Galaxy S27 Pro will also have a Privacy Display, as a report from November indicated, but it w",
+     "source": "GSMArena",
+     "zh": "Leakster: the Galaxy S27 Pro and S27 Ultra will have different versions of Privacy Display"
+    },
+    {
+     "title": "Motorola's wide foldable appears in new official-looking renders",
+     "link": "https://www.gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php",
+     "pubDate": "Thu, 03 Dec 2026 22:02:02 +0100",
+     "summary": "Late last month, the first renders of Motorola’s wide foldable surfaced online, showing the device in two color options. Live images of the handset leaked shortly afterward. Now, more official-looking renders of the Motorola Razr Flex 27 have emerged. Although we’ve been referring to it as the Razr ",
+     "source": "GSMArena",
+     "zh": "Motorola's wide foldable appears in new official-looking renders"
+    },
     {
      "title": "Apple accuses Jon Prosser of withholding evidence as leaker seeks one-year trial delay",
      "link": "https://9to5mac.com/2026/12/03/apple-accuses-jon-prosser-of-withholding-evidence-as-leaker-seeks-one-year-trial-delay/",
@@ -2201,28 +2217,12 @@
      "zh": "Realme 17 Ultra surfaces on Geekbench with 12GB of RAM and a disappointing choice of chipset"
     },
     {
-     "title": "Apple faces iPhone Duo screen and repair parts shortages, says Gurman",
-     "link": "https://www.gsmarena.com/apple_faces_iphone_duo_screen_and_repair_parts_shortages_says_gurman-news-75752.php",
-     "pubDate": "Thu, 03 Dec 2026 15:41:02 +0100",
-     "summary": "According to a new report by Bloomberg's Mark Gurman, Apple retail stores are facing shortages of repair parts for the iPhone Duo, including replacement screens. Since its launch, several iPhone Duo customers have faced issues with the display cracking. Citing people familiar with the matter, the re",
-     "source": "GSMArena",
-     "zh": "Apple faces iPhone Duo screen and repair parts shortages, says Gurman"
-    },
-    {
      "title": "2026 DPReview Awards: Sigma 20-60mm F2.8-4 DC earns Honorable Mention for Best Zoom Lens",
      "link": "https://www.dpreview.com/news/2026-dpreview-awards-sigma-20-60mm-f2-8-4-dc-earns-honorable-mention-for-best-zoom-lens/",
      "pubDate": "Thu, 03 Dec 2026 14:30:00 +0000",
      "summary": "A flexible and practical standard zoom upgrade for every full-frame camera that's allowed it.",
      "source": "DPReview",
      "zh": "2026 DPReview Awards: Sigma 20-60mm F2.8-4 DC earns Honorable Mention for Best Zoom Lens"
-    },
-    {
-     "title": "2026 DPReview Awards: OM System PEN wins Best Entry-Level Camera",
-     "link": "https://www.dpreview.com/news/2026-dpreview-awards-om-system-pen-wins-best-entry-level-camera/",
-     "pubDate": "Thu, 03 Dec 2026 14:11:03 +0000",
-     "summary": "A stylish comeback for a classic name takes our top entry-level honor.",
-     "source": "DPReview",
-     "zh": "2026 DPReview Awards: OM System PEN wins Best Entry-Level Camera"
     }
    ]
   },
@@ -2233,6 +2233,94 @@
    "total": 13,
    "items": [
     {
+     "title": "SA analyst: Higher-for-longer rates will separate winners from losers",
+     "link": "https://seekingalpha.com/news/4679302-sa-analyst-higher-for-longer-rates-will-separate-winners-from-losers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:05:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SA analyst: Higher-for-longer rates will separate winners from losers"
+    },
+    {
+     "title": "Caleres projects full-year adjusted EPS of $1.40-$1.50 while accelerating Famous closures to 50 stores",
+     "link": "https://seekingalpha.com/news/4679308-caleres-projects-full-year-adjusted-eps-of-1_40-1_50-while-accelerating-famous-closures-to-50?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:05:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Caleres projects full-year adjusted EPS of $1.40-$1.50 while accelerating Famous closures to 50 stores"
+    },
+    {
+     "title": "Dollar General expects fiscal 2026 EPS of $7.90 to $8.00 while planning more than 4,700 real estate projects in 2027",
+     "link": "https://seekingalpha.com/news/4679306-dollar-general-expects-fiscal-2026-eps-of-7_90-to-8_00-while-planning-more-than-4700-real?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:03:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Dollar General expects fiscal 2026 EPS of $7.90 to $8.00 while planning more than 4,700 real estate projects in 2027"
+    },
+    {
+     "title": "SAIC outlines ~$7.375B FY 2027 sales and ~2% FY 2028 organic growth as it targets 11% adjusted EBITDA margin in fiscal 2030",
+     "link": "https://seekingalpha.com/news/4679305-saic-outlines-7_375b-fy-2027-sales-and-2-percent-fy-2028-organic-growth-as-it-targets-11?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:02:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SAIC outlines ~$7.375B FY 2027 sales and ~2% FY 2028 organic growth as it targets 11% adjusted EBITDA margin in fiscal 2030"
+    },
+    {
+     "title": "Rex targets 200 million gallons per year at One Earth while awaiting final Class 6 permits",
+     "link": "https://seekingalpha.com/news/4679304-rex-targets-200-million-gallons-per-year-at-one-earth-while-awaiting-final-class-6-permits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:02:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Rex targets 200 million gallons per year at One Earth while awaiting final Class 6 permits"
+    },
+    {
+     "title": "美股三大指数收盘涨跌不一 量子计算、存储板块大涨",
+     "link": "http://finance.eastmoney.com/news/1351,202612043946969459.html",
+     "pubDate": "Fri, 04 Dec 2026 05:00:20 +0800",
+     "summary": "美股三大指数收盘涨跌不一，纳指涨0.34%，标普500指数涨0.06%，道指跌0.2%。量子计算、网安股全线走强，Quantum X Labs涨超108%，Arqit Quantum涨超39%。存储板块大涨， 闪迪 涨超12%。",
+     "source": "东方财富股票",
+     "zh": "美股三大指数收盘涨跌不一 量子计算、存储板块大涨"
+    },
+    {
+     "title": "Armada Hoffler Properties 6.75% Series A Prfd Stk declares $0.4219 dividend",
+     "link": "https://seekingalpha.com/news/4679303-armada-hoffler-properties-6_75-percent-series-a-prfd-stk-declares-0_4219-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:00:07 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Armada Hoffler Properties 6.75% Series A Prfd Stk declares $0.4219 dividend"
+    },
+    {
+     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+     "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+     "pubDate": "Thu, 03 Dec 2026 20:59:41 GMT",
+     "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
+     "source": "CNBC",
+     "zh": "Trump signs permit reform law to speed energy projects, streamline environmental reviews"
+    },
+    {
+     "title": "特朗普签署能源审批改革法案",
+     "link": "http://finance.eastmoney.com/news/11790,202612043946969584.html",
+     "pubDate": "Fri, 04 Dec 2026 04:58:24 +0800",
+     "summary": "美国能源基础设施建设迎来重大政策调整。当地时间周四，美国总统特朗普正式签署《两党美国可负担性与就业法案》(BAAJA)，通过压缩联邦审批时间、简化环境审查程序以及限制项目许可被撤销的情形，为能源和基础设施项目建设扫清障碍。这项法案获得共和党和部分民主党议员支持，旨在解决长期困扰美国能源行业的审批效率低、诉讼周期长等问题。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "特朗普签署能源审批改革法案"
+    },
+    {
+     "title": "特朗普签署能源审批改革法案 美国重大基建项目有望告别漫长审批",
+     "link": "http://finance.eastmoney.com/news/1355,202612043946969336.html",
+     "pubDate": "Fri, 04 Dec 2026 04:57:44 +0800",
+     "summary": "财联社12月4日讯 美国能源基础设施建设迎来重大政策调整。当地时间周四，美国总统特朗普正式签署 《两党美国可负担性与就业法案》(BAAJA) ，通过压缩联邦审批时间、简化环境审查程序以及限制项目许可被撤销的情形，为能源和基础设施项目建设扫清障碍。 这项法案获得共和党和部分民主党议员支持，旨在解决长期困扰美国能源行业的审批效率低、诉讼周期长等问题。 特朗普在签署仪式上表示，美国长期受到繁琐监管和无休止诉讼的掣肘，新法案将推动更多投资和基础设施项目落地。 此次改革的一大重点，是大幅缩短重大项目的环境审查周期。 根据法案，联邦机构需要在规定期限内完成相关审批，将重大项目环境审查的目标周期 压缩至两年",
+     "source": "东方财富股票",
+     "zh": "特朗普签署能源审批改革法案 美国重大基建项目有望告别漫长审批"
+    },
+    {
+     "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+     "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+     "pubDate": "Thu, 03 Dec 2026 20:55:47 GMT",
+     "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+     "source": "CNBC",
+     "zh": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch"
+    },
+    {
      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;",
      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
      "pubDate": "Thu, 03 Dec 2026 20:49:14 GMT",
@@ -2241,20 +2329,12 @@
      "zh": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;"
     },
     {
-     "title": "Cadiz heads most-shorted utilities under $2B market cap",
-     "link": "https://seekingalpha.com/news/4679249-cadiz-heads-most-shorted-utilities-under-2b-market-cap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 15:45:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cadiz heads most-shorted utilities under $2B market cap"
-    },
-    {
-     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-     "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-     "pubDate": "Thu, 03 Dec 2026 20:41:09 GMT",
-     "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
-     "source": "CNBC",
-     "zh": "Trump signs permit reform law to speed energy projects, streamline environmental reviews"
+     "title": "阿联酋迪拜航空恢复迪拜直飞特拉维夫航班",
+     "link": "http://finance.eastmoney.com/news/1959,202612043946969076.html",
+     "pubDate": "Fri, 04 Dec 2026 04:47:14 +0800",
+     "summary": "阿联酋迪拜航空公司发言人当地时间12月3日表示，在获得相关部门批准后，迪拜航空于12月3日起恢复迪拜与特拉维夫之间的直飞航班。今年9月30日，载有以色列乘客的迪拜航空FZ1073航班从阿联酋迪拜飞往以色列特拉维夫途中发生安全事件。迪拜航空自当天起暂停飞往以色列的航班。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "阿联酋迪拜航空恢复迪拜直飞特拉维夫航班"
     },
     {
      "title": "How Warren Buffett’s stock-selection strategy can live forever",
@@ -2273,14 +2353,6 @@
      "zh": "美国证券交易委员会（SEC）警告称：财务报告领域过度依赖人工智能存在风险"
     },
     {
-     "title": "Intel CFO says some foundry clients considering equity investment",
-     "link": "https://seekingalpha.com/news/4679289-intel-cfo-says-some-foundry-clients-considering-equity-investment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 15:32:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Intel CFO says some foundry clients considering equity investment"
-    },
-    {
      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
      "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
      "pubDate": "Thu, 03 Dec 2026 20:32:00 GMT",
@@ -2289,76 +2361,12 @@
      "zh": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know."
     },
     {
-     "title": "Waymo in talks for $140B valuation in tender offer  - Bloomberg",
-     "link": "https://seekingalpha.com/news/4679290-waymo-in-talks-for-140b-valuation-in-tender-offer-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 15:30:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Waymo in talks for $140B valuation in tender offer  - Bloomberg"
-    },
-    {
-     "title": "Oklo tops most-shorted utilities over $2B market cap",
-     "link": "https://seekingalpha.com/news/4679241-oklo-tops-most-shorted-utilities-over-2b-market-cap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 15:30:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Oklo tops most-shorted utilities over $2B market cap"
-    },
-    {
      "title": "前十月我国服务进出口总额同比增长8.7%",
      "link": "http://finance.eastmoney.com/news/1352,202612043946968160.html",
      "pubDate": "Fri, 04 Dec 2026 04:29:53 +0800",
      "summary": "12月3日，商务部发布的数据显示，今年1至10月，我国服务进出口总额 63993.9亿元 ，同比增长 8.7% 。其中，出口25217.7亿元，增长14%；进口38776.2亿元，增长5.5%。服务贸易逆差13558.5亿元，同比缩小1086.6亿元。 在总量稳步增长的同时，我国服务进出口结构也出现新的变化。其中， 运输服务成为我国服务进出口规模第二大领域 。商务部服贸司负责人表示，1至10月，运输服务进出口14531.1亿元，增长36.9%，超过其他商业服务成为我国服务进出口规模第二大领域，仅次于旅行服务。运输服务出口5419.3亿元，增长31.5%；运输服务进口9111.8亿元，增长40.",
      "source": "东方财富股票",
      "zh": "前十月我国服务进出口总额同比增长8.7%"
-    },
-    {
-     "title": "新基建工程需求旺盛 超大规模智算集群等成投资重点",
-     "link": "http://finance.eastmoney.com/news/11219,202612043946968586.html",
-     "pubDate": "Fri, 04 Dec 2026 04:29:49 +0800",
-     "summary": "近期，运营商、互联网企业、算力服务商等协同发力，围绕智算集群、超节点等领域加大投资和创新布局力度。分析认为，智能经济加速发展，带动国内AI训练与推理需求不断释放，叠加政策规划的引导支撑， 超大规模智算集群、算电协同等新基建工程需求有望保持高景气 。 位于云南省昆明市的 中国电信 “两亚”智算中心机房内，4000架机柜整齐列阵，12万台服务器高速运转。这座总投资数亿元、建筑面积达1.6万平方米的智算中心，为云南建设面向南亚和东南亚的数字枢纽筑牢根基。 “‘两亚’智算中心对内可连接全国几大算力中心，实现互通；对外可辐射南亚和东南亚地区，提供网络存储基地和算力基地。” 中国电信 云南公司云网发展部总",
-     "source": "东方财富股票",
-     "zh": "新基建工程需求旺盛 超大规模智算集群等成投资重点"
-    },
-    {
-     "title": "国家发改委向民企公开推介投资项目 涉及基础设施等领域",
-     "link": "http://finance.eastmoney.com/news/1352,202612043946967960.html",
-     "pubDate": "Fri, 04 Dec 2026 04:29:48 +0800",
-     "summary": "记者12月3日获悉，为持续激发民间投资活力，国家发展改革委民营局近日召开有关民营企业和行业协会座谈会，围绕民营企业投资意向，集中推介一批农业、基础设施等领域投资项目，积极吸引民营企业参与。 记者了解到，本次共推介项目46个，涉及农业、水利、市政设施、 交通运输 、能源等类型，预计总投资901亿元，计划引入民间资本88亿元，支持民营企业通过独资、控股、参股、债权、特许经营等多种方式参与。 据悉，下一步，国家发展改革委将建立项目“储备—推介—调度—服务—落地”闭环工作机制，根据民营企业投资意向动态调整推介项目类别，不断完善、优化推介项目形式，定期跟进已推介项目情况，点面结合及时推动解决项目推进过程",
-     "source": "东方财富股票",
-     "zh": "国家发改委向民企公开推介投资项目 涉及基础设施等领域"
-    },
-    {
-     "title": "资本涌向具身智能 杭州何以站上产业C位",
-     "link": "http://finance.eastmoney.com/news/11134,202612043946968767.html",
-     "pubDate": "Fri, 04 Dec 2026 04:29:47 +0800",
-     "summary": "资本正加速涌向钱塘江畔的具身智能赛道。2026年11月，西湖 机器人 宣布完成A2轮融资。这家扎根西湖边的企业，四个月内斩获三轮融资，全年累计落地六轮。 几乎同时，聚焦具身大脑的原力无限获得数千万元Pre-B轮融资；自8月起，该公司接连完成四轮融资，相关产品已落地全国30余座城市、近百个应用场景。 一边是资本密集下注，一边是 机器人 踏踏实实干起了活。杭州具身智能产业正在完成从“舞台惊艳”到“产业扎根”的关键一跃。 数据给出注脚：今年1至10月，杭州具身智能 机器人 及其他智能终端产业集群累计实现规上工业产值 950.2亿元 ， 同比增长15.7% 。目前，杭州集聚 机器人 产业相关企业700",
-     "source": "东方财富股票",
-     "zh": "资本涌向具身智能 杭州何以站上产业C位"
-    },
-    {
-     "title": "向新江淮 蓄势未来 ——安徽前瞻布局未来产业实践观察",
-     "link": "http://finance.eastmoney.com/news/11219,202612043946968821.html",
-     "pubDate": "Fri, 04 Dec 2026 04:29:45 +0800",
-     "summary": "在全球科技革命与产业变革的赛道上，前沿阵地正加速向未来产业领域延伸。依托长三角一体化发展、中部地区崛起等多重国家战略叠加优势，安徽前瞻布局未来产业，在 量子科技 、核聚变能等赛道实现从跟跑、并跑到领跑的突破，走出了一条从基础研究到产业落地的全链条培育路径，未来产业正从“规划图”变为“实景图”。 谋局：立足禀赋错位部署 近日， 合锻智能 承制的第四套紧凑型聚变能实验装置（BEST）真空室在合肥完成交付，这一被誉为“人造太阳心脏”的核心部件，多项工艺跻身国际先进行列。作为全球聚变装置最集中的地区，安徽在核聚变能赛道的研发能力稳居世界第一梯队，这正是该省前瞻布局未来产业的一个生动缩影。 “十五五”时",
-     "source": "东方财富股票",
-     "zh": "向新江淮 蓄势未来 ——安徽前瞻布局未来产业实践观察"
-    },
-    {
-     "title": "Sector rally lifts SEALSQ by 25%",
-     "link": "https://seekingalpha.com/news/4679287-sector-rally-lifts-sealsq-by-25?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 15:23:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Sector rally lifts SEALSQ by 25%"
-    },
-    {
-     "title": "Nebius Group climbs 11%, renewing its recent rebound",
-     "link": "https://seekingalpha.com/news/4679285-nebius-group-climbs-11-renewing-its-recent-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 15:15:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nebius Group climbs 11%, renewing its recent rebound"
     },
     {
      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
@@ -2455,14 +2463,6 @@
      "summary": "日本财务大臣片山皋月与美国财政部长贝森特于周四举行25分钟线上会谈， 双方同意就外汇市场保持密切协调与高度警惕。 此举凸显东京对日元兑美元汇率再度下滑的担忧，也表明日美在汇率政策上的沟通机制仍在高频运转。 周二片山会后对记者表示， 她再次向贝森特表明，东京“将毫不犹豫地采取坚决果断的行动，并继续密切协作”。 她称，这一立场已体现在日美7月底联合干预后各自发布的声明中， 此次会谈“重申并进一步加强了双方的共识”，两国领导人均认同“日元被低估是不可取的”。 片山还表示，如果日本议会日程允许，其将亲自参与达沃斯论坛。 美国财政部在声明中称， 贝森特与片山“讨论了日元前景及外汇市场动态”，并强调健全经",
      "source": "华尔街见闻",
      "zh": "日元跌破160关口后，日美财长重申汇率合作，联合干预预期升温"
-    },
-    {
-     "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-     "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-     "pubDate": "Thu, 03 Dec 2026 19:11:22 GMT",
-     "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
-     "source": "CNBC",
-     "zh": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch"
     },
     {
      "title": "Regulator wants to rein in prediction markets&apos; incentive programs, marketing practices",

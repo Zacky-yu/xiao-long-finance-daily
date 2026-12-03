@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 02:12:07",
+ "generated_at": "2026/12/4 02:20:56",
  "recent_days": 7,
  "industries": [
   {
@@ -81,6 +81,14 @@
      "zh": "手机市场，即将跌掉一个“小米”"
     },
     {
+     "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+     "link": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+     "pubDate": "Thu, 03 Dec 2026 15:00:00 +0000",
+     "summary": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
+     "source": "KDnuggets",
+     "zh": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU"
+    },
+    {
      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
      "pubDate": "Thu, 03 Dec 2026 14:20:33 +0000",
@@ -113,12 +121,60 @@
      "zh": "Building for two complementary modes of AI work"
     },
     {
+     "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+     "link": "https://www.qbitai.com/2026/12/514860.html",
+     "pubDate": "Thu, 03 Dec 2026 13:41:53 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破"
+    },
+    {
+     "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+     "link": "https://www.qbitai.com/2026/12/514845.html",
+     "pubDate": "Thu, 03 Dec 2026 13:39:44 +0000",
+     "summary": "奇点真的存在",
+     "source": "量子位",
+     "zh": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄"
+    },
+    {
+     "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+     "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+     "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
+     "summary": "Your favorite coding agent can do so much more with these 10 tools.",
+     "source": "KDnuggets",
+     "zh": "10 AI DevTools You’ll Wish You Discovered Earlier"
+    },
+    {
+     "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+     "link": "https://www.qbitai.com/2026/12/514773.html",
+     "pubDate": "Thu, 03 Dec 2026 12:28:22 +0000",
+     "summary": "小鹏图灵世界模型完成重要升级",
+     "source": "量子位",
+     "zh": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆"
+    },
+    {
      "title": "云计算大厂物理AI布局公开！自研AI芯片被世界模型用上，超百万台机器人部署经验开放",
      "link": "https://zhidx.com/p/617206.html",
      "pubDate": "Thu, 03 Dec 2026 20:01:50 +0800",
      "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西拉斯维加斯12月2日报道，在年度云计算大会AWS re:Invent期间，亚马逊云科技（AWS）Frontier AI科学与工程团队总监Sri Elaprolu与智东西等媒体进行交流，分享了这家全球最大云计算巨头在物理AI领域的技术布局、最新进展与产业观察。 他告诉智东西，AWS云服务可提供多项物理AI需要的核心能力：一是构建模型或采用现有模型，并对其进行调优；二是对模型进行仿真和测试，这需要大量计算资源；三是模型经过充分测试后，需要通过量化缩小模型，以将其部署到设备上；四是机器人集群编排。 AWS的基础设施和服务正在帮助自主系统，在现实世界中",
      "source": "智东西",
      "zh": "云计算大厂物理AI布局公开！自研AI芯片被世界模型用上，超百万台机器人部署经验开放"
+    },
+    {
+     "title": "How we measure alignment",
+     "link": "https://openai.com/index/how-we-measure-alignment",
+     "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT",
+     "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+     "source": "OpenAI",
+     "zh": "How we measure alignment"
+    },
+    {
+     "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
+     "link": "https://www.qbitai.com/2026/12/514731.html",
+     "pubDate": "Thu, 03 Dec 2026 11:41:19 +0000",
+     "summary": "配乐、音效、对话全拿捏",
+     "source": "量子位",
+     "zh": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…"
     },
     {
      "title": "钱比恨长久！阿尔特曼和马斯克握手言和，网友：一切为了算力？",
@@ -145,6 +201,22 @@
      "zh": "有记忆还会打电话！京东掏出AI管家，靠它安排一日三餐靠谱吗？"
     },
     {
+     "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
+     "link": "https://www.qbitai.com/2026/12/514618.html",
+     "pubDate": "Thu, 03 Dec 2026 07:58:57 +0000",
+     "summary": "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官",
+     "source": "量子位",
+     "zh": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻"
+    },
+    {
+     "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+     "link": "https://www.qbitai.com/2026/12/514561.html",
+     "pubDate": "Thu, 03 Dec 2026 07:43:33 +0000",
+     "summary": "投后总估值有望超240亿元",
+     "source": "量子位",
+     "zh": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」"
+    },
+    {
      "title": "AI逼近密码防线，惊动美国政府，OpenAI、Anthropic等8巨头紧急发声！",
      "link": "https://zhidx.com/p/616773.html",
      "pubDate": "Thu, 03 Dec 2026 15:19:23 +0800",
@@ -161,22 +233,6 @@
      "zh": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL"
     },
     {
-     "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-     "link": "https://www.qbitai.com/2026/12/514545.html",
-     "pubDate": "Thu, 03 Dec 2026 06:41:33 +0000",
-     "summary": "AI数据行业的游戏规则变了",
-     "source": "量子位",
-     "zh": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”"
-    },
-    {
-     "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-     "link": "https://www.qbitai.com/2026/12/514540.html",
-     "pubDate": "Thu, 03 Dec 2026 06:05:26 +0000",
-     "summary": "魏牌迈向全动力布局",
-     "source": "量子位",
-     "zh": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km"
-    },
-    {
      "title": "国产AI萌宠卖爆近40万台，开闯全球市场，还找到一个出海好搭子",
      "link": "https://zhidx.com/p/616985.html",
      "pubDate": "Thu, 03 Dec 2026 14:03:03 +0800",
@@ -191,62 +247,6 @@
      "summary": "",
      "source": "Hugging Face",
      "zh": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
-    },
-    {
-     "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-     "link": "https://www.qbitai.com/2026/12/514531.html",
-     "pubDate": "Thu, 03 Dec 2026 04:59:37 +0000",
-     "summary": "跻身300B量级第一梯队",
-     "source": "量子位",
-     "zh": "上海创智学院：一群学生，从零训出千亿级开源基模"
-    },
-    {
-     "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-     "link": "https://www.qbitai.com/2026/12/514527.html",
-     "pubDate": "Thu, 03 Dec 2026 02:25:05 +0000",
-     "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
-     "source": "量子位",
-     "zh": "太初元碁与北航杭研院共建异构智能计算联合实验室"
-    },
-    {
-     "title": "比LoRA快100倍！世界快照模型统一上千个视觉任务",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746647&idx=3&sn=fad1bcda417b9d73a0fca79b8793c9e0",
-     "pubDate": "Thu, 03 Dec 2026 10:15:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "比LoRA快100倍！世界快照模型统一上千个视觉任务"
-    },
-    {
-     "title": "中国网友集结AI军团，正式挑战哥德巴赫猜想！进度条已过半",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746647&idx=2&sn=5f7ee6c4fdc5e0a4d6170088937f5863",
-     "pubDate": "Thu, 03 Dec 2026 10:15:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "中国网友集结AI军团，正式挑战哥德巴赫猜想！进度条已过半"
-    },
-    {
-     "title": "全球前七，唯一中国面孔！神秘「扫地僧」模型终结美系AI半年垄断",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746647&idx=1&sn=edb52f15878b161a894b671fd907456b",
-     "pubDate": "Thu, 03 Dec 2026 10:15:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "全球前七，唯一中国面孔！神秘「扫地僧」模型终结美系AI半年垄断"
-    },
-    {
-     "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
-     "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
-     "pubDate": "Wed, 02 Dec 2026 20:27:53 +0000",
-     "summary": "The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in production, and Yandex SONA lifted Active Users +4.53% in A/B. The post The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement ",
-     "source": "MarkTechPost",
-     "zh": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving"
-    },
-    {
-     "title": "The demand for frontier intelligence",
-     "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-     "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT",
-     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-     "source": "OpenAI",
-     "zh": "The demand for frontier intelligence"
     }
    ]
   },
@@ -321,14 +321,6 @@
      "zh": "Tech Forum 2027: US, Chinese robotaxi leaders adopt four strategies to accelerate expansion across the Middle East, Europe and Asia"
     },
     {
-     "title": "MPD springs into action with pogo pins for test probe tips",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/mpd-springs-into-action-with-pogo-pins-for-test-probe-tips-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 16:20:49 +0000",
-     "summary": "Memory Protection Devices (MPD) has introduced spring-loaded contact probes for PCB testing and ATE use. The PTP-2L series of contact probes comprise a plunger, a spring and a barrel. The […] The post MPD springs into action with pogo pins for test probe tips appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "MPD springs into action with pogo pins for test probe tips"
-    },
-    {
      "title": "AMD's new chief scientist says AI must learn to see, act; will be used in war",
      "link": "https://www.digitimes.com/news/a20261203VL227/amd-military.html",
      "pubDate": "Thu, 3 Dec 2026 16:15:00 GMT",
@@ -343,38 +335,6 @@
      "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
      "source": "SemiWiki",
      "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
-    },
-    {
-     "title": "Satellite Applications Catapult targets BEECORE robotics test on ISS",
-     "link": "https://www.electronicsweekly.com/news/satellite-applications-catapult-targets-beecore-robotics-test-on-iss-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 15:44:07 +0000",
-     "summary": "The UK’s Satellite Applications Catapult is organising a test of autonomous robotics for the International Space Station (ISS). Specifically, it will investigate whether an AI model can guide a free-flying […] The post Satellite Applications Catapult targets BEECORE robotics test on ISS appeared fir",
-     "source": "Electronics Weekly",
-     "zh": "Satellite Applications Catapult targets BEECORE robotics test on ISS"
-    },
-    {
-     "title": "ECE extends miniature relay portfolio",
-     "link": "https://www.electronicsweekly.com/news/products/passives/ece-extends-miniature-relay-portfolio-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 15:30:01 +0000",
-     "summary": "Miniature relays and high power relays are available from Excel Cell Electric (ECE). The Tawainese company provides switches, relays, terminal packs, connectors and fuses for home appliances, industrial control, AI […] The post ECE extends miniature relay portfolio appeared first on Electronics Week",
-     "source": "Electronics Weekly",
-     "zh": "ECE extends miniature relay portfolio"
-    },
-    {
-     "title": "Fable: The Outlaw CEO",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-outlaw-ceo-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 14:30:22 +0000",
-     "summary": "That was once a part of a software industry who founded a company which he later sold. After the sale he moved to Belize where he was named a person […] The post Fable: The Outlaw CEO appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Fable: The Outlaw CEO"
-    },
-    {
-     "title": "News from the Taiwan Pavillion at electronica",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/news-from-the-taiwan-pavillion-at-electronica-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 14:18:05 +0000",
-     "summary": "Nuvoton launches its AI-enabled MCU family, the M55M1 and Aethertek tells Electronics Weekly about the scale of its PCB services. The M55M1 MCU is based on the Arm Cortex-M55 CPU […] The post News from the Taiwan Pavillion at electronica appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "News from the Taiwan Pavillion at electronica"
     },
     {
      "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
@@ -415,14 +375,6 @@
      "summary": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock. The post Waldom Electronics Expands Its Distributor-to-Distributor Model appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Waldom Electronics Expands Its Distributor-to-Distributor Model"
-    },
-    {
-     "title": "Samtec single-row Tiger Eye connectors rise up to the rugged challenge",
-     "link": "https://www.electronicsweekly.com/news/products/connectors/samtec-single-row-tiger-eye-connectors-rise-up-to-the-rugged-challenge-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 11:35:41 +0000",
-     "summary": "Samtec is releasing single-row, 2.00 mm (.0787″) pitch wire-to-board and board-to-board Tiger Eye interconnects. These are for rugged environments. The single-row options add to the company’s existing line of double-row, […] The post Samtec single-row Tiger Eye connectors rise up to the rugged chall",
-     "source": "Electronics Weekly",
-     "zh": "Samtec single-row Tiger Eye connectors rise up to the rugged challenge"
     },
     {
      "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
@@ -495,6 +447,54 @@
      "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems"
+    },
+    {
+     "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
+     "link": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
+     "pubDate": "Wed, 02 Dec 2026 21:10:51 +0000",
+     "summary": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents. The post Unikey Electronics: Simplifying Online Electronic Component Purchasing appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Unikey Electronics: Simplifying Online Electronic Component Purchasing"
+    },
+    {
+     "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
+     "link": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
+     "pubDate": "Wed, 02 Dec 2026 20:58:04 +0000",
+     "summary": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses. The post Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions"
+    },
+    {
+     "title": "Guerrilla RF announces proposed public offering",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/guerrillarf-021226.shtml",
+     "pubDate": "Wed, 2 Dec 2026 20:51:08 GMT",
+     "summary": "Guerrilla RF Inc (GRF) of Greensboro, NC, USA — which provides radio-frequency integrated circuits (RFICs) and monolithic microwave integrated circuits (MMICs) for wireless applications — says that it intends to offer and sell 2,500,000 shares of its common stock, par value $0.0001 per share, in an ",
+     "source": "Semiconductor Today",
+     "zh": "Guerrilla RF announces proposed public offering"
+    },
+    {
+     "title": "CTO Interview with Ilan Sever of Weebit Nano",
+     "link": "https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/",
+     "pubDate": "Wed, 02 Dec 2026 18:00:16 +0000",
+     "summary": "As Chief Memory Architect, Ilan has over 30 years of design & project-management expertise in the field of Non-Volatile-Memory, Semiconductor IP and SOC design. Prior to joining Weebit-Nano, Ilan served as the Memory-Group CTO and Subsidiary GM at Dolphin-Design, leading the development of numerous ",
+     "source": "SemiWiki",
+     "zh": "CTO Interview with Ilan Sever of Weebit Nano"
+    },
+    {
+     "title": "Z2RAM Targets Near-SRAM Speeds at Five Times the Density",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/376734-z2ram-targets-near-sram-speeds-at-five-times-the-density/",
+     "pubDate": "Wed, 02 Dec 2026 16:00:23 +0000",
+     "summary": "Startup Nagare Labs sees a role for its vertically stacked memory in data center accelerators and robots that process sensor data in real time. Nagare Labs is developing a memory that could give AI accelerators more fast storage without consuming more area on the processor’s logic layer. The Georgia",
+     "source": "SemiWiki",
+     "zh": "Z2RAM Targets Near-SRAM Speeds at Five Times the Density"
+    },
+    {
+     "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+     "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
+     "pubDate": "Tue, 01 Dec 2026 14:00:01 +0000",
+     "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacki",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Glenn Zorpette: The Editor Who Went to See for Himself"
     }
    ]
   },
@@ -633,6 +633,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months",
+     "link": "https://insideevs.com/news/817680/waymo-eggs-denver-colorado-police/",
+     "pubDate": "Thu, 03 Dec 2026 18:12:52 +0000",
+     "summary": "Police say they aren't sure that they can actually charge the serial egger with a crime.",
+     "source": "InsideEVs",
+     "zh": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months"
+    },
+    {
      "title": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
      "link": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/",
      "pubDate": "Thu, 03 Dec 2026 17:51:27 +0000",
@@ -647,6 +655,14 @@
      "summary": "Owners of older EVs say they still get close to the range they remember from new.",
      "source": "InsideEVs",
      "zh": "How Much Range Does A 7-Year-Old EV Lose? Here’s What Owners Say"
+    },
+    {
+     "title": "Cyber Week 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more [Updated]",
+     "link": "https://electrek.co/2026/12/03/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/",
+     "pubDate": "Thu, 03 Dec 2026 17:32:36 +0000",
+     "summary": "Officially, Black Friday and Cyber Monday have ended, but that doesn’t mean there isn’t a ton of extended Green Deals from the last week that are offering a prolonged opportunity to save on various EVs, power stations, tools, and more. The savings train is nowhere ready to leave the station, with se",
+     "source": "Electrek",
+     "zh": "Cyber Week 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more [Updated]"
     },
     {
      "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
@@ -721,14 +737,6 @@
      "zh": "The Slate Truck Is Getting An Optional Solar Tonneau Cover"
     },
     {
-     "title": "This utility will pay GM EV drivers to let it schedule their charging",
-     "link": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/",
-     "pubDate": "Thu, 03 Dec 2026 12:00:00 +0000",
-     "summary": "If you drive a GM EV and get your electricity from Baltimore Gas and Electric (BGE), you could earn up to $120 a year in bill credits by letting the utility schedule when your EV charges at home. more…",
-     "source": "Electrek",
-     "zh": "This utility will pay GM EV drivers to let it schedule their charging"
-    },
-    {
      "title": "BMW And Mini Bring Native Apple Music Integration To Two Million Vehicles",
      "link": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/",
      "pubDate": "Thu, 03 Dec 2026 11:54:16 +0000",
@@ -751,14 +759,6 @@
      "summary": "The all-electric shooting brake enters the Australian market as the Zeekr 7GT, starting at AUD 55,900 ($37,030). For details, please visit CnEVPost (cnev.co).",
      "source": "CnEVPost",
      "zh": "Zeekr 007 GT goes on sale in Australia, expanding overseas footprint to 18 countries"
-    },
-    {
-     "title": "Hyundai's New $2 Billion EV Factory Can Build 200,000 Cars Per Year",
-     "link": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output/",
-     "pubDate": "Thu, 03 Dec 2026 09:40:28 +0000",
-     "summary": "It’s the company’s first new factory in South Korea in three decades, and the first Genesis GV90 SUVs have already rolled off the line.",
-     "source": "InsideEVs",
-     "zh": "Hyundai's New $2 Billion EV Factory Can Build 200,000 Cars Per Year"
     },
     {
      "title": "Xpeng begins construction on $149 million phase 2 tech park, targeting 2030 completion",
@@ -1281,6 +1281,14 @@
    "total": 6,
    "items": [
     {
+     "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+     "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+     "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
+     "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launc",
+     "source": "NASA",
+     "zh": "First Portion of NASA Hybrid Jet Engine Project Yields Successes"
+    },
+    {
      "title": "Winter stars seem brighter — but not for the reason you might think",
      "link": "https://www.space.com/stargazing/winter-stars-seem-brighter-but-not-for-the-reason-you-might-think",
      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
@@ -1383,14 +1391,6 @@
      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wr",
      "source": "NASA",
      "zh": "APOD: 2026 December 3 – The Dragon’s Egg"
-    },
-    {
-     "title": "America’s First Homestead Claim",
-     "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-     "pubDate": "Thu, 03 Dec 2026 05:01:00 +0000",
-     "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-     "source": "NASA",
-     "zh": "America’s First Homestead Claim"
     },
     {
      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
@@ -1737,14 +1737,6 @@
    "total": 18,
    "items": [
     {
-     "title": "Ask HN: What would happen if AI companys monetize their math research?",
-     "link": "https://news.ycombinator.com/item?id=50749677",
-     "pubDate": "Thu, 03 Dec 2026 17:50:40 +0000",
-     "summary": "Would they push to make math illegal? Comments URL: https://news.ycombinator.com/item?id=50749677 Points: 6 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Ask HN: What would happen if AI companys monetize their math research?"
-    },
-    {
      "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
      "link": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
      "pubDate": "Thu, 03 Dec 2026 17:43:34 +0000",
@@ -1780,7 +1772,7 @@
      "title": "Prelude 9B open European model",
      "link": "https://openeurollm.eu/blog/prelude-announcement",
      "pubDate": "Thu, 03 Dec 2026 17:32:51 +0000",
-     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 46 # Comments: 2",
+     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 106 # Comments: 5",
      "source": "Hacker News",
      "zh": "Prelude 9B open European model"
     },
@@ -1812,7 +1804,7 @@
      "title": "Rex is now available to everyone",
      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
      "pubDate": "Thu, 03 Dec 2026 17:20:53 +0000",
-     "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 49 # Comments: 13",
+     "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 72 # Comments: 29",
      "source": "Hacker News",
      "zh": "Rex is now available to everyone"
     },
@@ -1844,7 +1836,7 @@
      "title": "Laravel for COBOL",
      "link": "https://github.com/pihedy/laravel-cobol",
      "pubDate": "Thu, 03 Dec 2026 16:37:44 +0000",
-     "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 145 # Comments: 48",
+     "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 175 # Comments: 61",
      "source": "Hacker News",
      "zh": "Laravel for COBOL"
     },
@@ -1852,7 +1844,7 @@
      "title": "How Far Behind Are Open-Weight Models?",
      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
      "pubDate": "Thu, 03 Dec 2026 16:22:57 +0000",
-     "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 131 # Comments: 91",
+     "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 152 # Comments: 123",
      "source": "Hacker News",
      "zh": "How Far Behind Are Open-Weight Models?"
     },
@@ -1892,7 +1884,7 @@
      "title": "Introducing MiniMax M4",
      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
      "pubDate": "Thu, 03 Dec 2026 15:52:34 +0000",
-     "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 170 # Comments: 47",
+     "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 188 # Comments: 56",
      "source": "Hacker News",
      "zh": "Introducing MiniMax M4"
     },
@@ -1911,6 +1903,14 @@
      "summary": "IT之家 12 月 3 日消息，当地时间 1 日，Lucid 宣布旗下 Gravity Grand Touring 纯电 SUV 单次充电行驶 1002.98 公里，拿下了一项吉尼斯世界纪录 —— 单次充电行驶里程最长的电动 SUV 。 Lucid 公布纪录的时间，恰逢公司计划于 2027 年进入法国市场之际，为证明车辆能够应对法国道路环境，挑战路线特意安排在一年中 最不利于续航表现 的月份。 2026 年 11 月 21 日至 23 日，该车横穿法国完成挑战。曾获得多项吉尼斯世界纪录的企业家乌米特 · 萨班哲与团队驾驶 Gravity Grand Touring， 连续行驶了 27 小时 6",
      "source": "IT之家",
      "zh": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录"
+    },
+    {
+     "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+     "link": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+     "pubDate": "Thu, 03 Dec 2026 15:40:23 +0000",
+     "summary": "Article URL: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778 Comments URL: https://news.ycombinator.com/item?id=50747415 Points: 131 # Comments: 78",
+     "source": "Hacker News",
+     "zh": "Adobe Acrobat Pro 2020 perpetual license no longer supported"
     },
     {
      "title": "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里",
@@ -1961,20 +1961,20 @@
      "zh": "Cheaper, better, more efficient? Ford’s next hands-free assist."
     },
     {
-     "title": "Motorola Signature 27 Review: Daring and Decadent",
-     "link": "https://www.wired.com/review/motorola-signature-27/",
-     "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
-     "summary": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
-     "source": "WIRED",
-     "zh": "Motorola Signature 27 Review: Daring and Decadent"
-    },
-    {
      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
      "source": "WIRED",
      "zh": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt"
+    },
+    {
+     "title": "Motorola Signature 27 Review: Daring and Decadent",
+     "link": "https://www.wired.com/review/motorola-signature-27/",
+     "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+     "summary": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
+     "source": "WIRED",
+     "zh": "Motorola Signature 27 Review: Daring and Decadent"
     }
    ]
   },
@@ -2233,6 +2233,14 @@
    "total": 13,
    "items": [
     {
+     "title": "BTIG sees limited upside for stocks as yields climb",
+     "link": "https://seekingalpha.com/news/4679263-btig-sees-limited-upside-for-stocks-as-yields-climb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 13:10:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BTIG sees limited upside for stocks as yields climb"
+    },
+    {
      "title": "Beta Bionics gains as FDA clears insulin dosing algorithm",
      "link": "https://seekingalpha.com/news/4679262-beta-bionics-wins-fda-nod-insulin-dosing-algorithm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 13:07:30 -0500",
@@ -2287,14 +2295,6 @@
      "summary": "Anthropic has called cybersecurity “one of our most important near-term opportunities.”",
      "source": "MarketWatch",
      "zh": "Anthropic shares reach a new high as cybersecurity fears spike"
-    },
-    {
-     "title": "Edgewell, Simply Good Foods lead most-shorted small-cap consumer staples stocks",
-     "link": "https://seekingalpha.com/news/4678541-edgewell-simply-good-foods-lead-most-shorted-small-cap-consumer-staples-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 13:00:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Edgewell, Simply Good Foods lead most-shorted small-cap consumer staples stocks"
     },
     {
      "title": "原油市场有所回暖 部分能化商品止跌走强",
@@ -2385,6 +2385,14 @@
      "zh": "Stocks are bouncing — but bonds are still stressed out about the AI trade"
     },
     {
+     "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+     "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+     "pubDate": "Thu, 03 Dec 2026 17:46:49 GMT",
+     "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+     "source": "CNBC",
+     "zh": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch"
+    },
+    {
      "title": "What it’s like to study abroad — 40 years after graduating from college",
      "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
      "pubDate": "Thu, 03 Dec 2026 17:43:00 GMT",
@@ -2401,18 +2409,10 @@
      "zh": "What Warren Buffett can teach families about estate planning"
     },
     {
-     "title": "Bitcoin drops 10% as quantum security worries grow",
-     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-     "pubDate": "Thu, 03 Dec 2026 17:35:53 GMT",
-     "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-     "source": "CNBC",
-     "zh": "Bitcoin drops 10% as quantum security worries grow"
-    },
-    {
      "title": "美股三大指数震荡回升 量子计算、网络安全板块走强 加密货币概念股下挫",
      "link": "http://finance.eastmoney.com/news/1345,202612033946886931.html",
      "pubDate": "Fri, 04 Dec 2026 01:15:32 +0800",
-     "summary": "美东时间周四，美股三大指数低开高走，截至发稿，道琼斯指数跌0.34%，标普500指数涨0.14%，纳斯达克综合指数涨0.59%。 加密货币概念股大幅下挫， 截至发稿， Strategy跌12.82%，Circle跌8.18%，Coinbase跌7.72%。量子计算、 网络安全 板块走强，IonQ涨18.65%，Cloudflare涨17.69%， 派拓网络 涨16.84%，D-Wave Quantum涨13.91%。 存储板块走强，截至发稿，费城 半导体 指数涨超4%。个股方面， 闪迪 涨12.54%， SK海力士 涨7.28%， 美光科技 涨6.94%； 英伟达 涨0.28%。 美元指数持续",
+     "summary": "美东时间周四，美股三大指数低开高走，截至发稿，道琼斯指数跌0.25%，标普500指数涨0.15%，纳斯达克综合指数涨0.45%。 加密货币概念股大幅下挫， 截至发稿， Strategy跌15.51%，Coinbase跌9.41%，Circle跌8.49%。量子计算、 网络安全 板块走强，IonQ涨17.45%， 派拓网络 涨16.29%，Cloudflare涨16.06%，D-Wave Quantum涨13.22%。 存储板块走强，截至发稿，费城 半导体 指数涨超3%。个股方面， 闪迪 涨13.22%， SK海力士 涨6.82%， 美光科技 涨6.50%； 英伟达 跌0.88%。 美元指数持续",
      "source": "东方财富资讯",
      "zh": "美股三大指数震荡回升 量子计算、网络安全板块走强 加密货币概念股下挫"
     },
@@ -2441,14 +2441,6 @@
      "zh": "Jensen Huang admits affair with Nvidia employee in fiery Senate hearing"
     },
     {
-     "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-     "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-     "pubDate": "Thu, 03 Dec 2026 16:33:16 GMT",
-     "summary": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
-     "source": "CNBC",
-     "zh": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud"
-    },
-    {
      "title": "黄仁勋出席美国参议院听证会",
      "link": "http://finance.eastmoney.com/news/1351,202612043946946725.html",
      "pubDate": "Fri, 04 Dec 2026 00:29:05 +0800",
@@ -2471,6 +2463,14 @@
      "summary": "存储行业涨价周期仍在延续，但NAND已经率先出现价格松动，基本面与DRAM的差距正在拉大。 12月3日，伯恩斯坦（Bernstein）全球存储团队发布月度价格追踪报告指出，2026年第四季度常规DRAM与NAND混合合约价格预计仍将环比上涨约10%，但两类产品的供需状况正在分化。DRAM合约价保持上涨，NAND晶圆合约价则在11月数月来首次下跌。 从需求端看，服务器和AI基础设施仍为存储市场提供支撑，但不同应用领域的采购意愿已经出现分化。 PC和服务器DRAM价格保持强势，NAND则面临模组厂采购疲软、现货价格下跌以及手机厂商压缩订单等压力。 伯恩斯坦认为，DRAM的价格韧性将明显强于NAND",
      "source": "华尔街见闻",
      "zh": "NAND基本面要崩了吗?"
+    },
+    {
+     "title": "美国11月ISM服务业创九个月最快增速：订单创近五年最强增长，价格压力缓解",
+     "link": "https://wallstreetcn.com/articles/3787309",
+     "pubDate": "Thu, 03 Dec 2026 23:46:08 +0800",
+     "summary": "美国服务业11月扩张速度意外加快，需求端表现强劲，投入成本压力则有所缓和。ISM服务业指数升至九个月高位，新订单增长创近五年最快，显示在企业成本仍处高位的情况下，美国服务业需求依然保持韧性。 美国供应管理协会（ISM）周四公布的数据显示，11月服务业指数升至55.8，较10月的54.5上升1.3点，不仅高于市场预期，也创下今年2月以来最高水平。 需求指标进一步走强。新订单增长加速至近五年来最快水平，商业活动指数升至三个月高位。与此同时，ISM支付价格指数降至6月以来最低水平，显示燃料价格回落正在缓解企业部分成本压力。 不过，企业招聘仍显谨慎，服务业就业分项上月出现收缩。另一项调查也显示增长势头",
+     "source": "华尔街见闻",
+     "zh": "美国11月ISM服务业创九个月最快增速：订单创近五年最强增长，价格压力缓解"
     }
    ]
   },

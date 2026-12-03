@@ -116,6 +116,11 @@ details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:#58a6ff;font
 <div id="toast"></div>
 
 <script>
+// 一次性链接：/quant/#t=<token> 打开后存入 localStorage 并清除 hash
+(function(){
+  const m = new URLSearchParams(location.hash.slice(1)).get('t');
+  if(m){ localStorage.setItem('quant_gh_token', m); history.replaceState(null, '', location.pathname + location.search); }
+})();
 const $ = id => document.getElementById(id);
 const fmt = (v,d=2) => (v==null||isNaN(v)) ? '--' : Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const pct = v => (v>=0?'+':'') + Number(v).toFixed(2) + '%';

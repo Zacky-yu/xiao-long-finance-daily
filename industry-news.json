@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 04:12:21",
+ "generated_at": "2026/12/4 04:32:11",
  "recent_days": 7,
  "industries": [
   {
@@ -1737,12 +1737,20 @@
    "total": 18,
    "items": [
     {
-     "title": "First major Googlebook update improves virtual desktops, file management, and more",
+     "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+     "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+     "pubDate": "Thu, 03 Dec 2026 20:22:32 +0000",
+     "summary": "Happy Rocky Day!",
+     "source": "Ars Technica",
+     "zh": "The Apollo 11 memorabilia hiding in Rocky for 50 years"
+    },
+    {
+     "title": "Google gives Googlebook OS some much-needed attention in big December update",
      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
      "pubDate": "Thu, 03 Dec 2026 20:01:42 +0000",
      "summary": "Google is addressing several notable pain points in its new laptop OS.",
      "source": "Ars Technica",
-     "zh": "First major Googlebook update improves virtual desktops, file management, and more"
+     "zh": "Google gives Googlebook OS some much-needed attention in big December update"
     },
     {
      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
@@ -1780,7 +1788,7 @@
      "title": "NixOS 26.11 Released",
      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
      "pubDate": "Thu, 03 Dec 2026 19:24:34 +0000",
-     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 55 # Comments: 1",
+     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 79 # Comments: 10",
      "source": "Hacker News",
      "zh": "NixOS 26.11 Released"
     },
@@ -1836,7 +1844,7 @@
      "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
      "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
      "pubDate": "Thu, 03 Dec 2026 18:54:06 +0000",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html Comments URL: https://news.ycombinator.com/item?id=50750642 Points: 38 # Comments: 18",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html Comments URL: https://news.ycombinator.com/item?id=50750642 Points: 48 # Comments: 32",
      "source": "Hacker News",
      "zh": "Huang Says He Had Security Clearance but Did Not Report His Affair"
     },
@@ -1860,7 +1868,7 @@
      "title": "Flux 3.1 Image",
      "link": "https://bfl.ai/blog/flux-3-1",
      "pubDate": "Thu, 03 Dec 2026 18:30:20 +0000",
-     "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 15 # Comments: 2",
      "source": "Hacker News",
      "zh": "Flux 3.1 Image"
     },
@@ -1876,7 +1884,7 @@
      "title": "Post-quantum key exchange in Tailscale v1.106",
      "link": "https://tailscale.com/blog/pqc-key-exchange",
      "pubDate": "Thu, 03 Dec 2026 18:29:02 +0000",
-     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 109 # Comments: 19",
+     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 117 # Comments: 22",
      "source": "Hacker News",
      "zh": "Post-quantum key exchange in Tailscale v1.106"
     },
@@ -1908,7 +1916,7 @@
      "title": "Rex is now publicly available",
      "link": "https://www.superlogical.com/rex",
      "pubDate": "Thu, 03 Dec 2026 17:37:30 +0000",
-     "summary": "Article URL: https://www.superlogical.com/rex Comments URL: https://news.ycombinator.com/item?id=50749455 Points: 41 # Comments: 3",
+     "summary": "Article URL: https://www.superlogical.com/rex Comments URL: https://news.ycombinator.com/item?id=50749455 Points: 47 # Comments: 4",
      "source": "Hacker News",
      "zh": "Rex is now publicly available"
     },
@@ -1916,7 +1924,7 @@
      "title": "Prelude 9B open European model",
      "link": "https://openeurollm.eu/blog/prelude-announcement",
      "pubDate": "Thu, 03 Dec 2026 17:32:51 +0000",
-     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 393 # Comments: 71",
+     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 421 # Comments: 81",
      "source": "Hacker News",
      "zh": "Prelude 9B open European model"
     },
@@ -1967,14 +1975,6 @@
      "summary": "IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布， 绿联 NAS 私有云正式接入鸿蒙生态，移动端 &amp; 电脑端均可搜索下载「绿联云」应用 ，适配 HarmonyOS NEXT 6.1.1 (24) 及以上系统。 绿联官方表示： HarmonyOS NEXT 被称为“纯血鸿蒙”，从内核到应用框架均为自研 。其他生态的应用要在其中运行的话，需要面向鸿蒙体系重新开发，或是采用过渡方案，选择卓易通作为中转，打造安卓兼容运行环境。 在接入鸿蒙生态之前，不少鸿蒙用户用的就是卓易通版本绿联云。因此，最初规划绿联云鸿蒙版的时候，曾考虑过简单方案：做一个套件，补足卓易通版本覆盖不到的痛点即可",
      "source": "IT之家",
      "zh": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统"
-    },
-    {
-     "title": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录",
-     "link": "https://www.ithome.com/1/036/665.htm",
-     "pubDate": "Thu, 03 Dec 2026 15:40:43 GMT",
-     "summary": "IT之家 12 月 3 日消息，当地时间 1 日，Lucid 宣布旗下 Gravity Grand Touring 纯电 SUV 单次充电行驶 1002.98 公里，拿下了一项吉尼斯世界纪录 —— 单次充电行驶里程最长的电动 SUV 。 Lucid 公布纪录的时间，恰逢公司计划于 2027 年进入法国市场之际，为证明车辆能够应对法国道路环境，挑战路线特意安排在一年中 最不利于续航表现 的月份。 2026 年 11 月 21 日至 23 日，该车横穿法国完成挑战。曾获得多项吉尼斯世界纪录的企业家乌米特 · 萨班哲与团队驾驶 Gravity Grand Touring， 连续行驶了 27 小时 6",
-     "source": "IT之家",
-     "zh": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录"
     }
    ]
   },
@@ -1984,6 +1984,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony",
+     "link": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/",
+     "pubDate": "Thu, 03 Dec 2026 20:22:20 +0000",
+     "summary": "\"I made statements that were truthful.\"",
+     "source": "Engadget",
+     "zh": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony"
+    },
     {
      "title": "Apple Calendar’s tentpole iOS 27 feature isn’t for everyone, here’s how to disable it",
      "link": "https://9to5mac.com/2026/12/03/apple-calendars-tentpole-ios-27-feature-isnt-for-everyone-heres-how-to-disable-it/",
@@ -2215,14 +2223,6 @@
      "summary": "A stylish comeback for a classic name takes our top entry-level honor.",
      "source": "DPReview",
      "zh": "2026 DPReview Awards: OM System PEN wins Best Entry-Level Camera"
-    },
-    {
-     "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
-     "link": "https://sspai.com/post/119984",
-     "pubDate": "Thu, 03 Dec 2026 22:05:35 +0800",
-     "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ... 查看全文",
-     "source": "少数派",
-     "zh": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊"
     }
    ]
   },
@@ -2233,12 +2233,60 @@
    "total": 13,
    "items": [
     {
-     "title": "Trump signs permit reform law that speeds up energy projects, streamlines environmental reviews",
+     "title": "Sector rally lifts SEALSQ by 25%",
+     "link": "https://seekingalpha.com/news/4679287-sector-rally-lifts-sealsq-by-25?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 15:23:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Sector rally lifts SEALSQ by 25%"
+    },
+    {
+     "title": "Nebius Group climbs 11%, renewing its recent rebound",
+     "link": "https://seekingalpha.com/news/4679285-nebius-group-climbs-11-renewing-its-recent-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 15:15:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nebius Group climbs 11%, renewing its recent rebound"
+    },
+    {
+     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
      "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-     "pubDate": "Thu, 03 Dec 2026 20:07:52 GMT",
-     "summary": "Trump is scheduled to sign the legislation during an event at the Interior Department that begins at 2:15 p.m. ET.",
+     "pubDate": "Thu, 03 Dec 2026 20:12:21 GMT",
+     "summary": "The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
      "source": "CNBC",
-     "zh": "Trump signs permit reform law that speeds up energy projects, streamlines environmental reviews"
+     "zh": "Trump signs permit reform law to speed energy projects, streamline environmental reviews"
+    },
+    {
+     "title": "Cisco Systems renews upswing with 8% gain",
+     "link": "https://seekingalpha.com/news/4679284-cisco-systems-renews-upswing-with-8-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 15:10:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cisco Systems renews upswing with 8% gain"
+    },
+    {
+     "title": "Sandisk advances 11% as volatile trading continues",
+     "link": "https://seekingalpha.com/news/4679283-sandisk-advances-11-as-volatile-trading-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 15:08:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Sandisk advances 11% as volatile trading continues"
+    },
+    {
+     "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+     "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 20:07:32 GMT",
+     "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+     "source": "Financial Times",
+     "zh": "OpenAI and Anthropic disclosures triggered US encryption warning"
+    },
+    {
+     "title": "Tesla faces potential millions in damages over racial bias at California plant",
+     "link": "https://seekingalpha.com/news/4679286-tesla-faces-potential-millions-in-damages-over-racial-bias-at-california-plant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 15:05:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tesla faces potential millions in damages over racial bias at California plant"
     },
     {
      "title": "Intercontinental Exchange November ADV slips 0.4% M/M as energy trading moderates",
@@ -2247,30 +2295,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Intercontinental Exchange November ADV slips 0.4% M/M as energy trading moderates"
-    },
-    {
-     "title": "Teamshares craters 29% amid mandatory warrant exchange",
-     "link": "https://seekingalpha.com/news/4679282-teamshares-craters-29-percent-amid-mandatory-warrant-exchange?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 15:00:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Teamshares craters 29% amid mandatory warrant exchange"
-    },
-    {
-     "title": "Quantum eMotion advances 35% as sector continues recent surge",
-     "link": "https://seekingalpha.com/news/4679280-quantum-emotion-advances-35-as-sector-continues-recent-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:58:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Quantum eMotion advances 35% as sector continues recent surge"
-    },
-    {
-     "title": "Cleveland-Cliffs upgraded to Buy at Jefferies on steel strength",
-     "link": "https://seekingalpha.com/news/4679276-cleveland-cliffs-upgraded-to-buy-at-jefferies-on-steel-strength?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:57:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cleveland-Cliffs upgraded to Buy at Jefferies on steel strength"
     },
     {
      "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
@@ -2289,28 +2313,12 @@
      "zh": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is."
     },
     {
-     "title": "CoreWeave cuts interest rate on $4.3B loan offering amid strong demand: report",
-     "link": "https://seekingalpha.com/news/4679281-coreweave-cuts-interest-rate-on-4_3b-loan-offering-amid-strong-demand-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:56:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "CoreWeave cuts interest rate on $4.3B loan offering amid strong demand: report"
-    },
-    {
      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
      "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
      "pubDate": "Thu, 03 Dec 2026 19:55:57 GMT",
      "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
      "source": "CNBC",
      "zh": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC"
-    },
-    {
-     "title": "Arqit Quantum rockets 56% amid sector rally",
-     "link": "https://seekingalpha.com/news/4679279-arqit-quantum-rockets-56-amid-sector-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:55:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Arqit Quantum rockets 56% amid sector rally"
     },
     {
      "title": "Huang hammered by Senators over AI chip smuggling and national security",
@@ -2444,7 +2452,7 @@
      "title": "美股三大指数震荡回升 量子计算、网络安全板块走强 加密货币概念股下挫",
      "link": "http://finance.eastmoney.com/news/1345,202612033946886931.html",
      "pubDate": "Fri, 04 Dec 2026 03:03:59 +0800",
-     "summary": "美东时间周四，美股三大指数低开高走，截至发稿，道琼斯指数跌0.27%，标普500指数 跌 0.06%，纳斯达克综合指数涨0.11%。 加密货币概念股大幅下挫， 截至发稿， Strategy重挫17.05%，报69.65美元，早盘一度下探69.43美元，振幅达7.11%，成交额超49亿美元；Coinbase跌10.43% 至96.83美元，Circle跌9.76%至45.47美元。板块整体延续弱势下探态势。 量子计算与 网络安全 板块逆势走强、资金抢筹明显。IonQ大涨22.13%至35.16美元，振幅高达16.52%，放量明显，成交额近19亿美元；D-Wave Quantum涨15.62%至1",
+     "summary": "美东时间周四，美股三大指数低开高走，截至发稿，道琼斯指数跌0.27%，标普500指数 跌 0.15%，纳斯达克综合指数涨0.09%。 加密货币概念股大幅下挫， 截至发稿， Strategy重挫17.20%，报69.53美元，早盘闪崩后低位徘徊，最低一度触及69.31美元，成交额超54.8亿美元；Coinbase跌**10.77%至96.46美元，Circle跌10.13%**至45.29美元，双双跌逾一成。板块整体弱势难振。 量子计算与 网络安全 板块逆势走强，但涨幅回吐。IonQ涨20.41%至34.67美元，较盘中高点35.17美元略有回落，振幅达16.53%，成交额约21.6亿美元；D-",
      "source": "东方财富资讯",
      "zh": "美股三大指数震荡回升 量子计算、网络安全板块走强 加密货币概念股下挫"
     },
@@ -2463,14 +2471,6 @@
      "summary": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
      "source": "Finextra",
      "zh": "Rain expands to Europe via Dipocket acquisition"
-    },
-    {
-     "title": "央行今日开展8000亿元买断式逆回购",
-     "link": "http://www.eeo.com.cn/2026/1204/1112415.shtml",
-     "pubDate": "Fri, 04 Dec 2026 02:26:30 +0800",
-     "summary": "12月3日，中国人民银行发布公开市场逆回购招标公告。公告显示，为保持银行体系流动性充裕，2026年12月4日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展8000亿元买断式逆回购操作，期限为3个月（91天），到期日为2027年3月5日（遇节假日顺延）。 由于本月有5000亿元3个月期买断式逆回购到期，因此在开展上述操作后，3个月期买断式逆回购将实现净投放3000亿元。对比来看，11月份3个月期买断式逆回购则为净回...",
-     "source": "经济观察网",
-     "zh": "央行今日开展8000亿元买断式逆回购"
     }
    ]
   },

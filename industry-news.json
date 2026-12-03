@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/3 18:12:02",
+ "generated_at": "2026/12/3 18:32:03",
  "recent_days": 7,
  "industries": [
   {
@@ -825,6 +825,14 @@
    "total": 9,
    "items": [
     {
+     "title": "BlackRock-led consortium completes US$10.7 billion AES acquisition",
+     "link": "https://www.pv-tech.org/blackrock-led-consortium-completes-us10-7-billion-aes-acquisition/",
+     "pubDate": "Thu, 03 Dec 2026 10:14:18 +0000",
+     "summary": "A consortium led by BlackRock’s GIP and EQT Infrastructure VI has completed a US$10.7 billion equity acquisition of AES.",
+     "source": "PV Tech",
+     "zh": "BlackRock-led consortium completes US$10.7 billion AES acquisition"
+    },
+    {
      "title": "Hithium presents energy storage solutions for AIDC and other markets at RE+ 26",
      "link": "https://www.pv-magazine.com/2026/12/03/hithium-presents-energy-storage-solutions-for-aidc-and-other-markets-at-re-26/",
      "pubDate": "Thu, 03 Dec 2026 10:00:00 +0000",
@@ -1055,14 +1063,6 @@
      "summary": "Independent power producers can offer utilities electricity at &ldquo;a small fraction of new-build costs,&rdquo;&nbsp;but are not seeing great interest&nbsp;because utilities &ldquo;don't earn a return on securing a good contract,&rdquo; the CEO of Constellation said.",
      "source": "Utility Dive",
      "zh": "IPPs see power supply hedging, load management as keys to affordability"
-    },
-    {
-     "title": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
-     "link": "https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129/",
-     "pubDate": "Wed, 02 Dec 2026 10:05:31 -0500",
-     "summary": "The initiative will tap the province&rsquo;s growing distributed energy portfolio alongside a separate, related effort to plan for long-range grid flexibility investments.",
-     "source": "Utility Dive",
-     "zh": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’"
     }
    ]
   },
@@ -1521,6 +1521,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+     "pubDate": "Thu, 03 Dec 2026 05:20:08 -0500",
+     "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+     "source": "BleepingComputer",
+     "zh": "Microsoft: November Windows updates break Autodesk cloud sync"
+    },
+    {
      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
      "pubDate": "Thu, 03 Dec 2026 15:03:45 +0530",
@@ -1633,14 +1641,6 @@
      "zh": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP"
     },
     {
-     "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-     "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-     "pubDate": "Wed, 02 Dec 2026 14:30:57 -0500",
-     "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
-     "source": "BleepingComputer",
-     "zh": "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
-    },
-    {
      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
      "pubDate": "Wed, 02 Dec 2026 21:00:43 +0530",
@@ -1729,6 +1729,70 @@
    "total": 18,
    "items": [
     {
+     "title": "比特币大跌！今日已有 13 个分别内含 50 枚 BTC 的沉寂约 17 年的地址被激活",
+     "link": "https://www.ithome.com/1/036/535.htm",
+     "pubDate": "Thu, 03 Dec 2026 10:20:04 GMT",
+     "summary": "IT之家 12 月 3 日消息，据界面新闻报道，Whale Alert 监测，1 个沉寂约 17 年的地址刚刚被激活，内含 50 枚 BTC。过去 15 分钟， 共有 7 个沉寂约 17 年的地址被激活，均内含 50 枚 BTC 。 加上此前的链上异动， 今日已共有 13 个分别内含 50 枚 BTC 的沉寂约 17 年的地址被激活 ，且一个内含 799 枚 BTC 的沉寂 10.7 年的地址被激活。 据IT之家今日早些时候报道，Anthropic 官网于当地时间 12 月 2 日发布公告， 亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 共",
+     "source": "IT之家",
+     "zh": "比特币大跌！今日已有 13 个分别内含 50 枚 BTC 的沉寂约 17 年的地址被激活"
+    },
+    {
+     "title": "汽车公司排队找宁德时代做换电",
+     "link": "https://www.huxiu.com/article/4910678.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 18:18:55 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：葛成 不到一周，宁德时代的换电合作名单新增了四个汽车品牌。 11月26日，东风汽车与华为联合打造的奕境宣布接入宁德时代巧克力换电，首款车型将于明年发布。次日，东风奕派EP7在广州车展首发，成为品牌首款巧克力换电车型；北京现代与宁德时代签署本土化战略合作协议，合作内容包括换电生态共建。12月1日，上汽通用五菱与宁德时代签约，旗下华境首款换电车型计划于2027年第二季度亮相。 宁德时代此前已经联合一汽、长安、北汽、奇瑞和广汽等集团开发换电车型。其中，埃安RT super、极狐贝塔S3先后在今年4月和5月进入市场；9月，江铃旗下羿驰05巧克力版启动批量交付；1",
+     "source": "虎嗅",
+     "zh": "汽车公司排队找宁德时代做换电"
+    },
+    {
+     "title": "Crypto markets tumble after post-quantum cryptography warnings from the NSA and tech companies; bitcoin falls 6%+ to ~$55K and ether falls 6%+ to ~$1,500 (Reuters)",
+     "link": "https://www.techmeme.com/261203/p11#a261203p11",
+     "pubDate": "Thu, 03 Dec 2026 05:15:03 -0500",
+     "summary": "Reuters : Crypto markets tumble after post-quantum cryptography warnings from the NSA and tech companies; bitcoin falls 6%+ to ~$55K and ether falls 6%+ to ~$1,500 &nbsp; &mdash;&nbsp; Cryptocurrency prices slumped, sending bitcoin to the verge of a two-year low on Thursday, after US tech firms made",
+     "source": "Techmeme",
+     "zh": "Crypto markets tumble after post-quantum cryptography warnings from the NSA and tech companies; bitcoin falls 6%+ to ~$55K and ether falls 6%+ to ~$1,500 (Reuters)"
+    },
+    {
+     "title": "潘功胜点到的AI暗雷，究竟是如何运作的？",
+     "link": "https://www.huxiu.com/article/4910676.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 18:13:27 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：michael 摘要：12月3日，央行行长潘功胜点破了一个危险信号：一些大型AI企业正变成“类金融企业”。而在大洋彼岸，博通420亿美元“只能交房租”的贷款、英伟达上千亿美元的客户担保，正在硅谷织成一张闭环账本，像极了26年前朗讯崩盘前夕。这种交易到底怎么玩？真正的风险又藏在哪里？ 12月3日，中国人民银行行长潘功胜在上海出席“人工智能、货币政策和金融稳定”高级别会议时，一段讲话引发了金融圈的广泛关注： “有些国家人工智能投资高度依赖高风险借贷和影子银行，一些大型人工智能企业债务融资规模快速扩张，并为相关中小企业提供融资，实际上变成类金融企业。全球人工智能产",
+     "source": "虎嗅",
+     "zh": "潘功胜点到的AI暗雷，究竟是如何运作的？"
+    },
+    {
+     "title": "东风本田 2027 款英仕派定档 12 月 6 日，现款终端价已降至 12.88 万元起",
+     "link": "https://www.ithome.com/1/036/514.htm",
+     "pubDate": "Thu, 03 Dec 2026 10:12:12 GMT",
+     "summary": "IT之家 12 月 3 日消息，东风本田今日宣布，2027 款英仕派将于 12 月 6 日 17:00-18:00 正式上市。 官方将本次焕新的核心概括为“全能守护，三省无忧”，指向安全防护、用车成本与省心体验三个层面的优化。 作为年度改款，2027 款英仕派在外观上不会进行大幅调整。结合预告信息，新车前脸延续现款设计，进气格栅保留竖直辐条修饰，并且继续提供五辐轮辋。 配置是本次调整的重点。公开报道显示，2027 款英仕派将把部分现有高配车型上的舒适与安全功能下放至中低配版本，以提升入门车型的产品力。 内饰方面，新车可能换装全新的大尺寸悬浮式中控屏，车机系统随之迎来更新，但物理按键等布局预计保",
+     "source": "IT之家",
+     "zh": "东风本田 2027 款英仕派定档 12 月 6 日，现款终端价已降至 12.88 万元起"
+    },
+    {
+     "title": "国际新生连续暴跌：政策收紧冲击美国高校，留学格局正在改写",
+     "link": "https://www.huxiu.com/article/4910673.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 18:09:50 +0800",
+     "summary": "本文来自微信公众号： EnsightEdu ，编译：临渊，作者：看教育编辑部 【编辑推荐】连续两年，美国大学的国际新生人数都在明显下滑。签证政策、就业前景的不确定性，以及移民管控的收紧，让不少原本计划赴美的学生开始重新权衡去处。对许多依赖国际生学费的高校来说，这不仅是招生数据的变化，更直接牵动预算、项目和岗位。国际生源持续减少，究竟给美国高校带来了多大冲击？学生和校方又各自在担心什么？文章将通过最新调研和数据，呈现这一变化背后的现实。 连续第二年，特朗普政府出台的各项政策似乎都在吓退大量国际学生，那些在经费上依赖国际生源的美国高校，财政运转因此受到冲击。 今年秋季，美国大学新入学的国际学生数量",
+     "source": "虎嗅",
+     "zh": "国际新生连续暴跌：政策收紧冲击美国高校，留学格局正在改写"
+    },
+    {
+     "title": "单部成本千元，监管收紧，一人短剧对普通人来说是门好生意吗",
+     "link": "https://www.huxiu.com/article/4910670.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 18:06:50 +0800",
+     "summary": "本文来自微信公众号： 叁拾代 ，作者：叁拾代 一个人独立完成一部短剧所需要的技术能力、成本预算在不断降低，市场也以日均千部的上新量，制造着AI短剧供给的狂热。在这股浪潮里，创作者独自坐在电脑前，在有限的时间和成本里，完成个人剧组搭建与作品产出，等待下一部爆款从自己作品里诞生的机会。 今年3月，创作者@人工智商不太高在做研学老师的间隙，开始了第一部AI短剧的创作，到11月，他已经独立完成20多部作品，一部40多分钟的剧，成本可以压缩至800元左右。 创作者@妞仔麻麻的第一部作品《攻略对象，又被我骂爽了》有110集、时长约108分钟，从写原创小说到制作、上传短剧，经历了大半年的时间，花费一万多元，",
+     "source": "虎嗅",
+     "zh": "单部成本千元，监管收紧，一人短剧对普通人来说是门好生意吗"
+    },
+    {
+     "title": "国内支持融合快充手机出货量占比达 60%，300 余款产品符合标准规范要求",
+     "link": "https://www.ithome.com/1/036/513.htm",
+     "pubDate": "Thu, 03 Dec 2026 10:06:42 GMT",
+     "summary": "IT之家 12 月 3 日消息，据新华社今日报道，记者从日前举行的移动终端融合快速充电行业标准宣贯会上获悉，工业和信息化部持续推动移动终端融合快充实现跨品牌互通。目前，已有近 50 家企业的 300 余款产品符合标准规范要求， 国内支持融合快充的手机出货量占比达 60% 。 报道提到，充电作为移动终端使用的基础和高频环节，其便捷程度直接关系用户体验。但长期以来，跨品牌充电效率偏低、充电器配件不通用、充电功率虚标等问题仍然存在，用户往往需要重复购置、多头配备，造成资源浪费，企业则需针对不同产品形态和技术协议反复投入适配研发，抬高了产业整体成本。 报道还提到，为破解行业困局， 中国信息通信研究院联",
+     "source": "IT之家",
+     "zh": "国内支持融合快充手机出货量占比达 60%，300 余款产品符合标准规范要求"
+    },
+    {
      "title": "英特尔 CFO：AI 智能体推动 CPU 需求增长、2027 下半年增长更明显，计划将 Granite Rapids 产能翻倍",
      "link": "https://www.ithome.com/1/036/510.htm",
      "pubDate": "Thu, 03 Dec 2026 10:03:46 GMT",
@@ -1753,14 +1817,6 @@
      "zh": "599 元：动力火车推出 GE360 一体式水冷，自带 4 英寸磁吸屏幕"
     },
     {
-     "title": "鹰角网络 × ATK 2027 新春联名限定礼盒预售：含鼠标等周边，359 元",
-     "link": "https://www.ithome.com/1/036/501.htm",
-     "pubDate": "Thu, 03 Dec 2026 10:00:02 GMT",
-     "summary": "IT之家 12 月 3 日消息，鹰角网络、ATK 共同打造的 2027 新春限定礼盒即将于今晚 20:00 启动预售。该产品定价 359 元， 将于 2027 年分两批交付 ，预计发货时间为春节前、4 月。 该礼盒的核心是 ATK 蜻蜓 A9 Ultra Max 2.0 鼠标的鹰角网络联名版，另有包含 4 颗定制键帽的键盘按键解压玩具挂件、额外 4 颗增幅 IP 键帽、鼠标垫、明信片、5 个红包、一份年红套装， 融入鹰角网络游戏作品元素 。 ATK 蜻蜓 A9 Ultra Max 2.0 鼠标采用面向中大手的对称通用模具，配备 Nordic nRF54L15 主控、原相 PAW3950 传感器",
-     "source": "IT之家",
-     "zh": "鹰角网络 × ATK 2027 新春联名限定礼盒预售：含鼠标等周边，359 元"
-    },
-    {
      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
      "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
      "pubDate": "Thu, 03 Dec 2026 10:00:00 +0000",
@@ -1777,36 +1833,12 @@
      "zh": "智能时代，正在抛弃老人"
     },
     {
-     "title": "世界气象组织：本轮厄尔尼诺为 1950 年以来最强，将持续至 2027 年 3 月后",
-     "link": "https://www.ithome.com/1/036/500.htm",
-     "pubDate": "Thu, 03 Dec 2026 09:55:11 GMT",
-     "summary": "IT之家 12 月 3 日消息，2026 年 12 月 3 日，瑞士日内瓦，世界气象组织（WMO）最新一期《厄尔尼诺 / 拉尼娜最新通报》指出，破纪录的厄尔尼诺已对世界许多地区的天气和气候产生重大影响， 该事件将持续至 2027 年 。目前厄尔尼诺正接近峰值，但即便在其强度减弱后，仍将继续影响温度、降雨及海洋生态系统。 WMO 全球季节预测制作中心的最新预报显示， 厄尔尼诺状况持续至 2027 年 3 月的可能性接近 100% 。2 月至 4 月这三个月期间的概率仍为 90%，2027 年 3 月至 5 月为 80%。 “有记录以来最强的厄尔尼诺现象正在把本已过热的世界变成一个巨大的高压锅。即",
-     "source": "IT之家",
-     "zh": "世界气象组织：本轮厄尔尼诺为 1950 年以来最强，将持续至 2027 年 3 月后"
-    },
-    {
      "title": "短剧行业大浪淘沙时代来临，接下来怎么办？",
      "link": "https://www.huxiu.com/article/4910639.html?f=rss",
      "pubDate": "Thu, 03 Dec 2026 17:52:01 +0800",
      "summary": "本文来自微信公众号： 骨朵 ，作者：GuDuo骨朵编辑部 年关将近，短剧行业变天了。 12月1日，国家广播电视总局召开微短剧专项治理推进会，部署八个方面重点举措，直指流量至上、过度娱乐化、内容低俗化同质化、格调不高等问题。 行业群里处处流传“每日审核配额降至500部”“12月集中下架约15万部存量剧”等说法。截至目前，这些具体数字与时间口径尚未得到官方或平台正式确认，从业者们仍在等待更明确的具体规则。 这轮调整并非只针对红果一家，“凡播必审”“全量人审”、存量内容整治、平台播出合规核查等要求，对所有短剧平台一视同仁。 红果之所以成为舆论焦点，很大程度上是因为它是当前体量最大、日活最高的免费短剧",
      "source": "虎嗅",
      "zh": "短剧行业大浪淘沙时代来临，接下来怎么办？"
-    },
-    {
-     "title": "肚里藏 16 架自杀式无人机！中国六轮全地形无人战车亮相航展，还支持人车分离作战模式",
-     "link": "https://www.ithome.com/1/036/499.htm",
-     "pubDate": "Thu, 03 Dec 2026 09:51:49 GMT",
-     "summary": "IT之家 12 月 3 日消息，据央视新闻今日报道，中国航展筹备现场，有两台非常特殊的全地形无人车， 采用六轮底盘设计 ，越野性能很强。 更值得关注的是它的内藏玄机， 每一辆全地形无人车的内部有 16 架小型的自杀式无人机，战斗部具备反装甲功能 。搭载蜂群无人机体系的全地形无人战车，是在战场上可以控制大面积区域的地面作战、智能作战的利器。 IT之家注意到，通过远程操控系统， 这台全地形无人车还可以实现人车分离的作战模式，而且多架无人机可以同时升空 ，针对广阔区域进行侦察，各自锁定目标，进行同时打击。不仅提升了作战效能，也可以让智能化的搭载蜂群体系的无人车针对大面积的任务环境进行有效侦察、控制；",
-     "source": "IT之家",
-     "zh": "肚里藏 16 架自杀式无人机！中国六轮全地形无人战车亮相航展，还支持人车分离作战模式"
-    },
-    {
-     "title": "千辛万苦等待了十几年，当我终于潜入马里亚纳海沟，却迎来了一个天崩开局",
-     "link": "https://www.huxiu.com/article/4910661.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 17:46:45 +0800",
-     "summary": "本文来自微信公众号： 格致论道讲坛 ，作者：赵维殳，原文标题：《千辛万苦等待了十几年，当我终于潜入马里亚纳海沟，却迎来了一个天崩开局 | 赵维殳》 深渊， 其实是一座全新的资源宝库。 赵维殳·上海交通大学生命科学技术学院教授 格致论道×外滩大会|2026年9月10日上海 大家好，我是赵维殳，“殳”读作shū。经常有人问我这个名字怎么读，其次问我是什么意思。 这个名字从我出生起就属于我，跟着我已经三十多年了。我在《新华字典》上查到，“殳”是古代的一种竹制兵器，但我一直不知道它长什么样子，只知道是种兵器。直到有一天，我看到一篇科普，才发现就在越王勾践剑的旁边就有“殳”的实物。它看起来像一个四棱军刺",
-     "source": "虎嗅",
-     "zh": "千辛万苦等待了十几年，当我终于潜入马里亚纳海沟，却迎来了一个天崩开局"
     },
     {
      "title": "基金市场概况与资产配置观点（11.23—11.29）",
@@ -1825,22 +1857,6 @@
      "zh": "上市公司TOP5济安评估 （11月23日至11月29日）"
     },
     {
-     "title": "无人知晓真面目的比特币创始人",
-     "link": "https://www.huxiu.com/article/4910660.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 17:41:39 +0800",
-     "summary": "本文来自微信公众号： 经观书评 ，作者：隗延章 “财经周四”栏目于每周四推送一篇财经书评，为读者朋友推介前沿、经典并具有现实意义的财经著作或理论。 17年前，中本聪创造了比特币。17年过去了，公众依然不知道他是谁。直到今天，所有关于中本聪真实身份的推测，都基于间接证据。如果有人能够使用中本聪当年使用的私钥，对一段新的消息进行数字签名，或者转移相应的比特币，那么，这将是迄今证明他就是中本聪的最有力证据。然而，被认为属于中本聪的这笔巨额财富，绝大部分至今未被动用。 无人知晓真面目的比特币创始人 110万枚。这是根据区块链数据推算的、中本聪可能持有的比特币数量。按照2025年比特币价格最高点12.6",
-     "source": "虎嗅",
-     "zh": "无人知晓真面目的比特币创始人"
-    },
-    {
-     "title": "人工智能会接管世界吗？",
-     "link": "https://www.huxiu.com/article/4910657.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 17:38:46 +0800",
-     "summary": "本文来自微信公众号： 数字经济发展评论 ，作者：数字经济发展评论，原文标题：《芝加哥全球事务学会：人工智能会接管世界吗？》 导语 随着AI加速融入社会生活，围绕这项技术的担忧也在不断增加。从AI投资是否存在泡沫，到美国民众反对在社区建设大型数据中心，再到技术失控与全球治理问题，AI发展带来的现实风险逐渐显现。面对这些问题，人们有必要担忧AI接管世界吗？ 2026年11月18日，芝加哥全球事务学会技术与治理高级非驻会研究员马洛里·诺德尔（Mallory Knodel）与克里斯蒂娜·科隆（Christina Colón）展开对谈，回顾AI一路走来的历程，并探讨环境、美国经济与美中竞争所面临的真实风",
-     "source": "虎嗅",
-     "zh": "人工智能会接管世界吗？"
-    },
-    {
      "title": "净资产增速与PB估值方向\"背离\"带来的Alpha机会——基于济安金信三级行业分类与MRQ账面净资产的实证扫描",
      "link": "https://www.tmtpost.com/8227576.html",
      "pubDate": "Thu, 03 Dec 2026 17:37:09 +0800",
@@ -1855,14 +1871,6 @@
      "summary": "Anthropic : Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools &nbsp; &mdash;&nbsp; Logic bugs occur when software behaves in conflict with the implicit rules that govern how it should work (i.",
      "source": "Techmeme",
      "zh": "Anthropic details methods for using LLMs to identify logic bugs, saying agentic code reviews work best and LLMs can find bugs without human guidance or tools (Anthropic)"
-    },
-    {
-     "title": "湖南GDP被安徽超越，怎么看？",
-     "link": "https://www.huxiu.com/article/4910633.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 17:35:40 +0800",
-     "summary": "本文来自微信公众号： 元淦恭说 ，作者：元淦恭，题图来自：视觉中国 2026年已经到了最后一个月。未来在盘点这一年中国经济版图的时候，一个引人注意的变化可能是，安徽的GDP超过湖南跻身全国前十，而湖南由此跌出GDP前十省份之列。 我一向不太关心以季度为单位的省份、城市排名短期变动。但最近一段时期以来，湖南和安徽围绕GDP第十的竞争已呈现出明显的趋势性特征。从2020年到2025年的六年时间里，湖南GDP增速仅在2022年高于安徽，另外五年都低于安徽，2023年到2025年安徽每年的增速都在5.5%及以上，而湖南在这三年里增速最高也没有超过4.8%。 到了今年，这种变化更加明显。一季度湖南GDP",
-     "source": "虎嗅",
-     "zh": "湖南GDP被安徽超越，怎么看？"
     },
     {
      "title": "Sources: syndication of a $3.1B Nvidia-backed loan for Indonesia&apos;s Zankore to buy Nvidia GPUs has stalled, with the terms of Nvidia&apos;s backstop not yet finalized (Bloomberg)",
@@ -1932,7 +1940,7 @@
      "title": "Anatomy of an AI Kill Chain",
      "link": "https://ai-killchain.airwars.org",
      "pubDate": "Thu, 03 Dec 2026 08:18:38 +0000",
-     "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 71 # Comments: 19",
+     "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 90 # Comments: 36",
      "source": "Hacker News",
      "zh": "Anatomy of an AI Kill Chain"
     },
@@ -1940,7 +1948,7 @@
      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
      "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
      "pubDate": "Thu, 03 Dec 2026 08:07:51 +0000",
-     "summary": "Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main Comments URL: https://news.ycombinator.com/item?id=50742379 Points: 17 # Comments: 0",
+     "summary": "Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main Comments URL: https://news.ycombinator.com/item?id=50742379 Points: 22 # Comments: 1",
      "source": "Hacker News",
      "zh": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios"
     },
@@ -1959,14 +1967,6 @@
      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年初只有约 1400 万美元。今年 OpenAI 基金会扩大了员工规模，明确了其资助重点，其中包括疾病研究以及减轻 AI 发展所带来的负面影响。文件显示，去年 OpenAI 基金会向 200 多个机构提",
      "source": "Solidot",
      "zh": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构"
-    },
-    {
-     "title": "尼日利亚红人联盟佣金给到 15% 还是 20%，CPA 才能压到 8 美元以内？",
-     "link": "https://www.baijing.cn/question/639143",
-     "pubDate": "Thu, 03 Dec 2026 07:47:00 +0000",
-     "summary": "独立站刚上线三个月，卖的是手机配件，客单价 35 美元左右，主投尼日利亚和肯尼亚。上个月试了本地红人联盟，佣金定 15%，结果联盟带来的订单 CPA 算下来 11 美元，比 Meta 投放还贵。红人视频播放量不低，但转化率只有 0.6%，很多人点进独立站加购后不付款。已经换了两次佣金结构，从固定 15% 改成 10% 加阶梯奖励，CPA 只降到 9.5 美元，还是没到 8 美元以内。现在卡在佣金比例和结算周期上，本地红人更接受即时结算，但即时结算又拉高了现金流压力。想问的是：在尼日利亚和肯尼亚这种市场，联盟佣金到底给到多少比例，CPA 才有可能压到 8 美元以内，还是说这个品类根本不该走联盟？",
-     "source": "白鲸出海",
-     "zh": "尼日利亚红人联盟佣金给到 15% 还是 20%，CPA 才能压到 8 美元以内？"
     }
    ]
   },
@@ -1976,6 +1976,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video",
+     "link": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
+     "pubDate": "Thu, 03 Dec 2026 10:15:29 +0000",
+     "summary": "Nikon has unveiled the Z70, its new flagship APS-C mirrorless camera with a 41-megapixel sensor.",
+     "source": "Engadget",
+     "zh": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video"
+    },
     {
      "title": "I tested the Snapdragon 8 Elite Gen 6 and Extreme, and cooling matters more than ever",
      "link": "https://www.androidauthority.com/snapdragon-8-elite-gen-6-vs-extreme-benchmarks-3737723/",
@@ -2207,14 +2215,6 @@
      "summary": "Following last month’s expansion to six countries, Google is making Gemini Tasks available for free “across 190 countries and territories.” more…",
      "source": "9to5Google",
      "zh": "Google rolling out free access to Gemini Tasks around the world"
-    },
-    {
-     "title": "Mid-week Android app deals and freebies: Don’t Starve Shipwrecked, Barnard’s Star, Dungeon Merge!, more",
-     "link": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
-     "pubDate": "Wed, 02 Dec 2026 19:43:39 +0000",
-     "summary": "Alongside the Best Buy Cyber Week sale and the final day of the official Walmart Cyber Monday event , we are also still tracking Pixel Watch 5 starting from $285 and the latest Google Pixelsnap Ring Stand at $24 . However, we also have your mid-week collection of the best Google Play app and game de",
-     "source": "9to5Google",
-     "zh": "Mid-week Android app deals and freebies: Don’t Starve Shipwrecked, Barnard’s Star, Dungeon Merge!, more"
     }
    ]
   },
@@ -2224,6 +2224,54 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "ChatGPT问世四年: 付费用户破亿比肩苹果微软，季度狂揽100亿美元",
+     "link": "https://wallstreetcn.com/articles/3787272",
+     "pubDate": "Thu, 03 Dec 2026 18:24:29 +0800",
+     "summary": "问世仅四年，ChatGPT便跻身苹果、谷歌和微软等拥有庞大订阅用户群的科技巨头行列，AI产品的商业化速度正在改写科技行业的竞争格局。 据Business Insider近日报道， OpenAI付费用户规模已突破1亿，涵盖消费者与企业订阅。 这一数字由公司在介绍Dots AI智能体产品扩容的新闻发布会上披露。OpenAI同时宣布，将Dots向更低一档的Plus付费计划开放，所有企业客户及欧洲用户也将首次获得使用权限。 ChatGPT目前整体周活跃用户已超过12亿。 OpenAI首席财务官Sarah Friar还表示，公司季度营收达到100亿美元，显示其已建立起规模可观的商业收入。 不过，如何进一",
+     "source": "华尔街见闻",
+     "zh": "ChatGPT问世四年: 付费用户破亿比肩苹果微软，季度狂揽100亿美元"
+    },
+    {
+     "title": "758亿抢60亿额度——美债回购申报量创历史新高，92%被退回",
+     "link": "https://wallstreetcn.com/articles/3787283",
+     "pubDate": "Thu, 03 Dec 2026 18:24:05 +0800",
+     "summary": "美国国债市场正在释放一个值得警惕的信号：年末融资压力上升之际，交易商正急于将手中的长期国债换成现金，而财政部的回购计划成为集中承接这批债券的重要出口。 本周三，美国财政部一场上限仅60亿美元的国债买回操作，收到了757.75亿美元申报。 交易商在短短20分钟内，报出2037年至2046年到期的长期国债，申报金额达到财政部购买上限的12.6倍，创下美国国债买回操作有史以来的最高纪录。 据报道， 财政部最终仅从42只合格券种中的2只买入60亿美元，其余约698亿美元、即92%的申报未获接受。 这一申报规模较上月同期限操作增加约360亿美元，比此前该期限段的纪录高出63%，也超过去年2月创下的690",
+     "source": "华尔街见闻",
+     "zh": "758亿抢60亿额度——美债回购申报量创历史新高，92%被退回"
+    },
+    {
+     "title": "Bitcoin plunges 10% as quantum security worries grow",
+     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+     "pubDate": "Thu, 03 Dec 2026 10:23:56 GMT",
+     "summary": "",
+     "source": "CNBC",
+     "zh": "Bitcoin plunges 10% as quantum security worries grow"
+    },
+    {
+     "title": "Tech firms and US warn of urgent encryption threat",
+     "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 10:16:12 GMT",
+     "summary": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems",
+     "source": "Financial Times",
+     "zh": "Tech firms and US warn of urgent encryption threat"
+    },
+    {
+     "title": "AI安全恐慌席卷币圈！比特币重挫11%创两年新低，多头遭遇“集体屠杀”",
+     "link": "https://wallstreetcn.com/articles/3787285",
+     "pubDate": "Thu, 03 Dec 2026 18:15:10 +0800",
+     "summary": "人工智能正在触及数字世界最底层的安全规则，曾被视为可靠基础设施的传统密码体系，正面临新一轮技术挑战，而加密货币可能成为最敏感的风险承受者。 据报道， 美国国家安全局（NSA）周三警告称，美国AI公司私下披露了一些可能影响现有密码系统安全性的发现，并要求运营敏感政府网络的机构加快转向抗量子技术，消息引发市场对加密资产底层安全的担忧。 周四，比特币价格一度下跌11.6%，跌破52300美元，创2024年8月以来盘中最低水平。 据CoinGlass的清算数据， 在短短四个小时内，超过5亿美元的加密货币多头头寸被清除。 多种加密货币同步下挫，数据显示， 过去24小时，全网超20.86万人爆仓，爆仓金额",
+     "source": "华尔街见闻",
+     "zh": "AI安全恐慌席卷币圈！比特币重挫11%创两年新低，多头遭遇“集体屠杀”"
+    },
+    {
+     "title": "Kraft Heinz CEO warns against broad ultra-processed food definition",
+     "link": "https://seekingalpha.com/news/4678992-kraft-heinz-ceo-warns-against-broad-ultra-processed-food-definition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 05:12:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kraft Heinz CEO warns against broad ultra-processed food definition"
+    },
     {
      "title": "黄仁勋再赴国会作证前，纳指期货下跌，AI颠覆密码学恐慌，量子计算盘前普涨，比特币暴跌11%带崩加密货币板块，黄金再上3700美元",
      "link": "https://wallstreetcn.com/articles/3787263",
@@ -2241,12 +2289,12 @@
      "zh": "Schwab sees volatile year ahead for U.S. stocks as AI growth cools"
     },
     {
-     "title": "Biggest stock movers Thursday: Crypto stocks, SNOW, and more",
+     "title": "Biggest stock movers Thursday: Cybersecurity, quantum computing, and crypto stocks",
      "link": "https://seekingalpha.com/news/4679030-biggest-stock-movers-thursday-crypto-stocks-snow-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 05:01:54 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Biggest stock movers Thursday: Crypto stocks, SNOW, and more"
+     "zh": "Biggest stock movers Thursday: Cybersecurity, quantum computing, and crypto stocks"
     },
     {
      "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
@@ -2263,54 +2311,6 @@
      "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
      "source": "CNBC",
      "zh": "&apos;Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning"
-    },
-    {
-     "title": "12月3日龙虎榜复盘：常山北明净买额居首",
-     "link": "http://stock.eastmoney.com/news/11783,202612033946624797.html",
-     "pubDate": "Thu, 03 Dec 2026 18:00:06 +0800",
-     "summary": "12月3日共有76只个股 （含1只可转债） 上榜龙虎榜，总上榜成交额178.04亿元。上榜个股中净买入额最高的是 常山北明 ， 金额为 5.74亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "12月3日龙虎榜复盘：常山北明净买额居首"
-    },
-    {
-     "title": "【概念速递】箭牌家居新增“鸿蒙概念”",
-     "link": "http://stock.eastmoney.com/news/11669,202612033946624623.html",
-     "pubDate": "Thu, 03 Dec 2026 18:00:01 +0800",
-     "summary": "2026年12月3日，箭牌家居新增“鸿蒙概念 ”。 入选理由：2026年9月14日投资者关系管理信息显示，鸿蒙智选合作是公司智能化战略的重要组成部分，作为卫浴行业鸿蒙智选首批生态合作伙伴，公司已成功推出鸿蒙智选智能花洒“智雨精灵”与智能浴霸“雷达浴霸”。公司正持续深化鸿蒙智选生态融入，推动从单一智能单品向跨设备联动的整体智慧卫浴空间延伸。 公司涉及的其他概念：粤港自贸、华为概念、节能环保、智能家居。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市",
-     "source": "东方财富股票",
-     "zh": "【概念速递】箭牌家居新增“鸿蒙概念”"
-    },
-    {
-     "title": "【概念速递】奇安信新增“华为昇腾”概念",
-     "link": "http://stock.eastmoney.com/news/11669,202612033946624523.html",
-     "pubDate": "Thu, 03 Dec 2026 18:00:01 +0800",
-     "summary": "2026年12月3日，奇安信新增“华为昇腾 ”概念。 入选理由：2026年11月5日投资者关系活动记录表显示，在2026年9月的华为全联接大会上，奇安信作为本次大会唯一受邀参与联合方案发布的安全厂商，携手华为昇腾正式发布智能体安全联合解决方案，为政企客户提供AI安全底座。 公司涉及的其他概念：华为鲲鹏、数字水印、AI应用、数字货币、DeepSeek概念、信创、数据安全、车联网(车路云)、物联网、云计算、军工、国产软件、大数据、网络安全、人工智能。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保",
-     "source": "东方财富股票",
-     "zh": "【概念速递】奇安信新增“华为昇腾”概念"
-    },
-    {
-     "title": "【概念速递】三旺通信新增“6G概念”",
-     "link": "http://stock.eastmoney.com/news/11669,202612033946624415.html",
-     "pubDate": "Thu, 03 Dec 2026 18:00:01 +0800",
-     "summary": "2026年12月3日， 三旺通信 新增“ 6G概念 ”。 入选理由：2026年12月3日投资者关系活动记录显示，公司目前处于技术储备与系统验证阶段，已完成6G确定性CPE样机研制，通过TSNover5G预研网关打通5G空口与工业TSN有线网的端到端确定性传输及全链路授时同步。 公司涉及的其他概念： 半导体概念 、 机器人 概念、 人工智能 、车联网(车路云)、 新型工业化 、 边缘计算 、 深圳特区 、 国产软件 、 工业互联网 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据",
-     "source": "东方财富股票",
-     "zh": "【概念速递】三旺通信新增“6G概念”"
-    },
-    {
-     "title": "【概念速递】泛微网络新增“信创”概念",
-     "link": "http://stock.eastmoney.com/news/11669,202612033946624322.html",
-     "pubDate": "Thu, 03 Dec 2026 18:00:01 +0800",
-     "summary": "2026年12月3日，泛微网络新增“信创 ”概念。 入选理由：2026年半年报显示，报告期内，公司信创业绩持续增长，客户主要涵盖党政机关、事业单位、央国企、高校及金融机构。 公司涉及的其他概念：鸿蒙概念、华为概念、AI智能体、华为昇腾、DeepSeek概念、AI应用、腾讯概念、国产软件。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东",
-     "source": "东方财富股票",
-     "zh": "【概念速递】泛微网络新增“信创”概念"
-    },
-    {
-     "title": "【概念速递】泛微网络新增“鸿蒙概念”",
-     "link": "http://stock.eastmoney.com/news/11669,202612033946624237.html",
-     "pubDate": "Thu, 03 Dec 2026 18:00:01 +0800",
-     "summary": "2026年12月3日， 泛微网络 新增“ 鸿蒙概念 ”。 入选理由：2026年半年报显示，公司基于 Harmony NEXT 研发并推出了泛微易秒办鸿蒙原生应用基线版本，可实现跨设备联动、媒体播控、应用接续、跨设备拖拽、跨设备剪贴板等跨终端无感流转体验，优化组织内部协作办公全场景一致性体验。 公司涉及的其他概念： 信创 、 华为概念 、 AI智能体 、 华为昇腾 、 DeepSeek概念 、 AI应用 、 腾讯概念 、 国产软件 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据",
-     "source": "东方财富股票",
-     "zh": "【概念速递】泛微网络新增“鸿蒙概念”"
     },
     {
      "title": "涉嫌违规披露、不披露重要信息罪，微创光电董事兼总经理陈军被刑拘",
@@ -2337,6 +2337,14 @@
      "zh": "STMicroelectronics to buy photonics firm PICadvanced"
     },
     {
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Thu, 03 Dec 2026 17:35:23 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "2027见闻历，财经人的桌面必备“神历”"
+    },
+    {
      "title": "出货规模滑向十五年来最低点，手机厂商激战“阔直屏”",
      "link": "http://www.eeo.com.cn/2026/1203/1112097.shtml",
      "pubDate": "Thu, 03 Dec 2026 17:33:33 +0800",
@@ -2361,68 +2369,12 @@
      "zh": "Schwab sees growth holding up in 2027 despite inflation and Fed risks"
     },
     {
-     "title": "Tecsys raises dividend by 5.6% to CAD 0.095 a share",
-     "link": "https://seekingalpha.com/news/4679017-tecsys-raises-dividend-by-56-to-cad-0095-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 04:28:02 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Tecsys raises dividend by 5.6% to CAD 0.095 a share"
-    },
-    {
-     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-     "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-     "pubDate": "Thu, 03 Dec 2026 09:16:06 GMT",
-     "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-     "source": "CNBC",
-     "zh": "Salesforce stock sinks 10% on weak earnings and revenue forecast"
-    },
-    {
-     "title": "闪迪CEO：NAND现货价下跌不代表需求，大客户不走现货、数据中心才是真正买家",
-     "link": "https://wallstreetcn.com/articles/3787275",
-     "pubDate": "Thu, 03 Dec 2026 16:46:28 +0800",
-     "summary": "AI基础设施投资正在重塑NAND闪存市场的需求结构，数据中心逐渐取代消费电子，成为决定行业增长和定价走势的关键力量。 闪迪董事长兼CEO David Goeckeler周三在UBS全球科技与AI大会上表示，数据中心目前已占全球NAND市场销售额约50%，预计一到两年内将升至60%。 他强调，大型云服务商采购企业级SSD主要依靠长期协议，而非现货市场，因此不能简单用现货价格判断真实需求。 这一表态回应了近期存储市场的悲观情绪。尽管PC和智能手机需求疲软、NAND现货价格承压，但Goeckeler认为，AI模型规模扩大、智能体应用增加以及上下文窗口延长，正在持续推高数据中心的存储需求。 数据中心已",
+     "title": "休闲卤味龙头加码佐餐赛道，绝味拟2.64亿元控股廖记棒棒鸡",
+     "link": "https://wallstreetcn.com/articles/3787282",
+     "pubDate": "Thu, 03 Dec 2026 17:03:24 +0800",
+     "summary": "绝味食品要买一家连亏三年的卤味品牌。 12月2日晚，绝味食品公告拟出资约2.64亿元，控股廖记棒棒鸡。 这是休闲卤味龙头从参股走向控股、切入家庭餐桌的一步。卤味存量竞争时代，行业整合也在加速。 交易分两部分。2.21亿元收购廖记投资、高信投资各39.30%股权，4327.88万元受让基金份额。 此前，绝味已通过子公司持有两家平台部分股权。交割后，持股均超51%，廖记食品纳入合并报表。 两家平台的原股东上海鼓钟钦钦由金箍棒基金控制，该基金是绝味联营企业，网聚原持71.67%份额。本次再受让两名新希望系有限合伙人各7.34%份额。 交易后，绝味及网聚合计持有该基金86.35%。公告称，这有助于增强",
      "source": "华尔街见闻",
-     "zh": "闪迪CEO：NAND现货价下跌不代表需求，大客户不走现货、数据中心才是真正买家"
-    },
-    {
-     "title": "AI的“达摩克利斯之剑”高悬，加密体系转向后量子密码刻不容缓？",
-     "link": "https://wallstreetcn.com/articles/3787271",
-     "pubDate": "Thu, 03 Dec 2026 16:41:57 +0800",
-     "summary": "“别忽视这件事，也别低估它。” 北京时间12月3日，Cloudflare联合创始人兼CEO马修·普林斯（Matthew Prince）在X上转发一份科技公司联合声明时写下了这句话。他说公司听取了一场简报，事情重大，细节暂时无法全部公开。但他强调， 将加密系统迁移到后量子密码标准已是当务之急。 在他看来，这些标准或许还有一个更贴切的名字——“后AI”密码标准。 有人追问：“所以，你们真的破解了RSA-2048？”普林斯只回了一句： “还有比这更糟的事。” 这种紧迫感并非孤例。 就在同一天， Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、Op",
-     "source": "华尔街见闻",
-     "zh": "AI的“达摩克利斯之剑”高悬，加密体系转向后量子密码刻不容缓？"
-    },
-    {
-     "title": "市盈率崩了30%后，法兴认为美股“史诗级杀估值”接近尾声",
-     "link": "https://wallstreetcn.com/articles/3787268",
-     "pubDate": "Thu, 03 Dec 2026 16:31:34 +0800",
-     "summary": "法国兴业银行在最新研报中作出判断：标普500指数自高点回落12%，其前瞻市盈率从23.5倍跌至16.5倍， 估值已较此前便宜30%， 下杀接近尾声。 据追风交易台消息，该行美国股票策略主管Manish Kabra在《美联储逆转史诗级杀估值》报告中指出，12%的指数回调并不罕见，真正罕见的是7个百分点的市盈率压缩，这是 标普500有记录以来任何一个12个月周期内最大幅度的估值下杀 。 Kabra认为，这场杀估值的主因是 美联储紧缩，而非盈利崩塌 。他将当前与2000年互联网泡沫顶部分开对比：当年科技板块相对标普500享有110%的估值溢价，如今反而是10%的折价。他给出的2027年基准情景点位区",
-     "source": "华尔街见闻",
-     "zh": "市盈率崩了30%后，法兴认为美股“史诗级杀估值”接近尾声"
-    },
-    {
-     "title": "“比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻",
-     "link": "https://wallstreetcn.com/articles/3787269",
-     "pubDate": "Thu, 03 Dec 2026 16:03:07 +0800",
-     "summary": "科技巨头针对传统加密算法安全性的联合警告引发市场对加密资产风险的担忧，比特币价格持续下跌。马斯克在社交平台X上发文称，比特币在当前AI能力下“暂时”安全，但加密技术的升级已迫在眉睫。 恐慌情绪源于OpenAI、苹果等八家科技公司发布的联合声明，呼吁尽快迁移至后量子密码学标准。Cloudflare首席执行官Matthew Prince明确警告，应假定所有使用RSA或椭圆曲线密码的系统均面临风险，而这正是比特币等加密资产签名算法的底层技术。 对此，马斯克公开转发旗下AI模型Grok的评估结论，强调目前的高端AI无法破解比特币，配文称 比特币是安全的，但括号“暂时”，句尾还加了一个哭笑的表情 。美国",
-     "source": "华尔街见闻",
-     "zh": "“比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻"
-    },
-    {
-     "title": "AI攻破密码、挖掘漏洞能力跃升，网络安全有望成为大模型落地新场景",
-     "link": "https://wallstreetcn.com/articles/3787266",
-     "pubDate": "Thu, 03 Dec 2026 15:50:40 +0800",
-     "summary": "AI正在重塑网络安全攻防格局：模型攻破密码、挖掘漏洞的能力持续跃升，企业面临的安全风险也随之增加，网络安全有望成为大模型落地的重要应用场景。 东方证券12月3日发布的报告认为， 网络安全与编程场景类似，具有任务边界相对清晰、结果可验证、运行频率高等特点，有望成为大模型率先实现规模化落地的企业级场景之一。 AI在密码分析和漏洞攻防领域的能力正在快速提升。国内厂商的内部模型已将多项过去停留在理论阶段的攻击推进至秒级，并首次实际攻破多个NIST候选算法；在国际挑战赛中，相关模型还批量恢复了此前没有公开解的私钥。 海外模型厂商也在加快布局。Anthropic的Claude Mythos系列在CVE漏洞",
-     "source": "华尔街见闻",
-     "zh": "AI攻破密码、挖掘漏洞能力跃升，网络安全有望成为大模型落地新场景"
-    },
-    {
-     "title": "Tech firms and US warn of urgent encryption threat",
-     "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
-     "pubDate": "Thu, 03 Dec 2026 07:08:11 GMT",
-     "summary": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems",
-     "source": "Financial Times",
-     "zh": "Tech firms and US warn of urgent encryption threat"
+     "zh": "休闲卤味龙头加码佐餐赛道，绝味拟2.64亿元控股廖记棒棒鸡"
     },
     {
      "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
@@ -2463,6 +2415,54 @@
      "summary": "Legendary investor left four charities shares in Berkshire Hathaway worth $163bn",
      "source": "Financial Times",
      "zh": "Buffett family foundations face $8bn annual giveaway"
+    },
+    {
+     "title": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
+     "link": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 05:00:14 GMT",
+     "summary": "Rene Haas’s package at chip group could make him among highest-paid bosses in US",
+     "source": "Financial Times",
+     "zh": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures"
+    },
+    {
+     "title": "The unlikely policemen of Wall Street’s new money machine",
+     "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 05:00:05 GMT",
+     "summary": "Private capital has come for insurers. Insurance regulators are trying to keep up",
+     "source": "Financial Times",
+     "zh": "The unlikely policemen of Wall Street’s new money machine"
+    },
+    {
+     "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 04:36:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence"
+    },
+    {
+     "title": "&apos;I did not believe Megaspeed was diverting chips to China,&apos; Jensen Huang says ahead of public hearing",
+     "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+     "pubDate": "Thu, 03 Dec 2026 03:51:36 GMT",
+     "summary": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang.",
+     "source": "CNBC",
+     "zh": "&apos;I did not believe Megaspeed was diverting chips to China,&apos; Jensen Huang says ahead of public hearing"
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 03:45:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 03:30:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
     }
    ]
   },

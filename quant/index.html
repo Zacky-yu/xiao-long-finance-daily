@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>双市场看板 · 只读</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px 12px 40px}
+h1{font-size:19px;margin:0}
+.sub{font-size:12px;color:#7d8590}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.card{background:#161b22;border:1px solid #21262d;border-radius:14px;padding:14px 16px;margin-top:12px}
+.card h2{font-size:15px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.tag{font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px}
+.tag-a{background:rgba(88,166,255,.15);color:#58a6ff}
+.tag-b{background:rgba(210,153,34,.15);color:#d29922}
+.row{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #21262d;border-radius:11px;margin-bottom:8px;background:#12171e}
+.row.red{border-color:rgba(248,81,73,.35);background:rgba(248,81,73,.07)}
+.row.green{border-color:rgba(63,185,80,.35);background:rgba(63,185,80,.07)}
+.row .n{font-weight:700;font-size:14px}
+.row .m{font-size:12px;color:#adbac7;line-height:1.7;margin-top:3px}
+table{width:100%;border-collapse:collapse}
+th{font-size:11px;color:#7d8590;font-weight:600;text-align:right;padding:6px 4px;border-bottom:1px solid #21262d}
+th:first-child,td:first-child{text-align:left}
+td{font-size:13px;padding:9px 4px;border-bottom:1px solid #1c2128;text-align:right}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:6px 0 10px}
+.kv{background:#12171e;border-radius:11px;padding:10px 12px;border:1px solid #21262d}
+.kv .k{font-size:11px;color:#7d8590}
+.kv .v{font-size:17px;font-weight:700;margin-top:3px}
+.empty{color:#7d8590;font-size:13px;padding:4px 2px}
+.up{color:#f85149}.down{color:#3fb950}
+.gate{max-width:360px;margin:14vh auto;background:#161b22;border:1px solid #21262d;border-radius:14px;padding:26px;text-align:center}
+.gate h2{font-size:16px;margin:0 0 6px}
+.gate p{color:#7d8590;font-size:12px;margin:0 0 16px;line-height:1.6}
+.gate input{width:100%;padding:11px 12px;border-radius:9px;border:1px solid #30363d;background:#0d1117;color:#e6edf3;font-size:16px;text-align:center;letter-spacing:6px}
+.gate button{margin-top:12px;width:100%;padding:11px;border:0;border-radius:9px;background:#238636;color:#fff;font-size:14px;cursor:pointer}
+.gate .err{color:#f85149;font-size:12px;margin-top:10px;min-height:16px}
+.foot{text-align:center;font-size:11px;color:#484f58;margin-top:18px;line-height:1.8}
+.logout{font-size:12px;color:#7d8590;cursor:pointer;border:1px solid #30363d;border-radius:8px;padding:4px 10px;background:none}
+</style>
+</head>
+<body>
+<div id="gate" class="gate">
+  <h2>双市场看板</h2>
+  <p>只读镜像 · 请输入口令<br>A股 ETF + BTC 现货</p>
+  <input id="pass" type="password" inputmode="numeric" maxlength="12" placeholder="••••••">
+  <button id="go">查看</button>
+  <div class="err" id="err"></div>
+</div>
+
+<div class="wrap" id="app" style="display:none">
+  <div class="top">
+    <div><h1>双市场看板</h1><div class="sub" id="sub"></div></div>
+    <button class="logout" onclick="logout()">退出</button>
+  </div>
+
+  <div class="card">
+    <h2><span class="tag tag-a">A股 ETF</span> 八模块 <span class="sub" id="a-date"></span></h2>
+    <div id="a-buys"></div>
+    <div id="a-sells"></div>
+    <div style="font-size:13px;font-weight:600;color:#adbac7;margin:14px 0 4px">当前持仓</div>
+    <div id="a-pos"></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="tag tag-b">BTC 现货</span> <span class="sub" id="b-status"></span></h2>
+    <div class="grid" id="b-grid"></div>
+    <div id="b-body"></div>
+  </div>
+
+  <div class="foot">
+    只读镜像 · 成交录入请在本机控制台（127.0.0.1:8765）操作<br>
+    数据每次收盘/早盘推送后自动同步 · 仅供研究，不构成投资建议
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const fmt = (v,d=2) => (v==null||isNaN(v)) ? '--' : Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct = v => (v>=0?'+':'') + Number(v).toFixed(2) + '%';
+const b64ToBytes = b64 => Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+const enc = new TextEncoder();
+
+async function deriveKey(pass, salt, iter) {
+  const base = await crypto.subtle.importKey('raw', enc.encode(pass), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name:'PBKDF2', salt, iterations:iter, hash:'SHA-256' }, base, { name:'AES-GCM', length:256 }, false, ['decrypt']);
+}
+
+async function fetchDecrypt(pass) {
+  const r = await fetch('state.enc.json?_=' + Date.now());
+  if (!r.ok) throw new Error('no data');
+  const p = await r.json();
+  const key = await deriveKey(pass, b64ToBytes(p.salt), p.iter);
+  const pt = await crypto.subtle.decrypt({ name:'AES-GCM', iv: b64ToBytes(p.iv) }, key, b64ToBytes(p.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+
+function renderAshare(a) {
+  $('a-date').textContent = '信号日 ' + (a.signal_date || '--');
+  const buys = a.pending_buys || [], sells = a.pending_sells || [], pos = a.positions || {};
+  $('a-buys').innerHTML = buys.length ? buys.map(x => `
+    <div class="row red">
+      <div><div class="n">买入 ${x.name} <span class="sub">${x.code}</span></div>
+        <div class="m">${x.shares} 股 · 限价 ${fmt(x.limit_price,3)} · 止损 ${fmt(x.hard_stop,3)}<br>
+        参考收盘 ${fmt(x.ref_close,3)} · MA44 ${fmt(x.ma44,3)} · 偏离 ${pct(x.dev)} · ${x.reason}</div></div>
+    </div>`).join('') : '<div class="empty">今日无待买信号</div>';
+
+  $('a-sells').innerHTML = sells.length ? sells.map(x => `
+    <div class="row green">
+      <div><div class="n">卖出 ${x.name} <span class="sub">${x.code}</span></div>
+        <div class="m">${x.shares} 股 · 收盘 ${fmt(x.close,3)} · ${x.reason}<br>MA44 ${fmt(x.ma44,3)} · 硬止损 ${fmt(x.hard_stop,3)}</div></div>
+    </div>`).join('') : '';
+
+  const codes = Object.keys(pos);
+  $('a-pos').innerHTML = codes.length ? `<table><tr><th>模块</th><th>股数</th><th>成本</th><th>硬止损</th><th>市值</th></tr>` +
+    codes.map(c => { const p = pos[c]; return `<tr>
+      <td>${p.name||c}<div class="sub">${c}</div></td>
+      <td>${fmt(p.shares,0)}</td>
+      <td>${fmt(p.entry_price,3)}</td>
+      <td class="down">${fmt(p.hard_stop,3)}</td>
+      <td>${fmt((p.entry_price||0)*(p.shares||0),0)}</td></tr>`; }).join('') + '</table>'
+    : '<div class="empty">当前空仓</div>';
+}
+
+function renderBtc(b) {
+  const dist = b.latest_ma44 ? ((b.latest_close - b.latest_ma44)/b.latest_ma44*100) : null;
+  $('b-status').textContent = b.in_position ? '持仓中' : '空仓';
+  $('b-grid').innerHTML = `
+    <div class="kv"><div class="k">最新收盘</div><div class="v">${fmt(b.latest_close)}</div></div>
+    <div class="kv"><div class="k">MA44</div><div class="v">${fmt(b.latest_ma44)}</div></div>
+    <div class="kv"><div class="k">偏离 MA44</div><div class="v ${dist>=0?'up':'down'}">${dist==null?'--':pct(dist)}</div></div>
+    <div class="kv"><div class="k">ATR14</div><div class="v">${fmt(b.latest_atr14)}</div></div>
+    <div class="kv"><div class="k">信号日</div><div class="v" style="font-size:14px">${b.signal_date||'--'}</div></div>`;
+  if (b.in_position) {
+    $('b-body').innerHTML = `<div class="row">
+      <div><div class="n">持仓 ${fmt(b.qty,4)} BTC</div>
+      <div class="m">成本 ${fmt(b.entry_price)} · 硬止损 ${fmt(b.hard_stop)}<br>入场 ${b.entry_date||'--'}</div></div></div>`;
+  } else if (b.pending_buy) {
+    const p = b.pending_buy;
+    $('b-body').innerHTML = `<div class="row red">
+      <div><div class="n">突破待买</div>
+      <div class="m">参考 ${fmt(p.ref_price)} · 建议 ${fmt(p.qty,4)} BTC · 预设止损 ${fmt(p.hard_stop)}</div></div></div>`;
+  } else {
+    $('b-body').innerHTML = '<div class="empty">无待买信号</div>';
+  }
+}
+
+async function unlock(pass, remember) {
+  try {
+    const d = await fetchDecrypt(pass);
+    renderAshare(d.ashare); renderBtc(d.btc);
+    $('sub').textContent = '同步于 ' + d.generated_at;
+    $('gate').style.display = 'none'; $('app').style.display = 'block';
+    if (remember) localStorage.setItem('quant_pass', pass);
+  } catch (e) {
+    $('err').textContent = '口令错误，或数据还没同步';
+  }
+}
+function logout(){ localStorage.removeItem('quant_pass'); $('gate').style.display='block'; $('app').style.display='none'; $('pass').value=''; }
+$('go').onclick = () => unlock($('pass').value, true);
+$('pass').addEventListener('keydown', e => { if (e.key === 'Enter') $('go').click(); });
+(async () => { const s = localStorage.getItem('quant_pass'); if (s) await unlock(s, true); })();
+</script>
+</body>
+</html>

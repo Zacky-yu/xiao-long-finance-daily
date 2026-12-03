@@ -257,7 +257,8 @@ function renderBtc(b){
 
 async function refreshQueueCount(){
   const q = await fetchQueue();
-  const n = (q.commands||[]).length;
+  const applied = new Set((DATA && DATA.applied_ids) || []);
+  const n = (q.commands||[]).filter(c => !applied.has(c.id)).length;
   $('qcount').textContent = n ? `待应用 ${n} 条` : '';
 }
 

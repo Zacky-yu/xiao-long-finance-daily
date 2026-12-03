@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 07:32:03",
+ "generated_at": "2026/12/4 07:52:03",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,22 @@
    "total": 5,
    "items": [
     {
+     "title": "Applied Impact Robotics raises $5 million to commercialize oil tank inspection robot",
+     "link": "https://roboticsandautomationnews.com/2026/12/03/applied-impact-robotics-raises-5-million-to-commercialize-oil-tank-inspection-robot/108019/",
+     "pubDate": "Thu, 03 Dec 2026 23:44:28 +0000",
+     "summary": "Applied Impact Robotics has raised $5 million in Series A funding to advance the development and commercialization of a robot designed to inspect crude oil storage tanks without interrupting operations or requiring workers to enter the tanks. The funding round was led by Chrysalix Venture Capital, w",
+     "source": "Robotics & Automation",
+     "zh": "Applied Impact Robotics raises $5 million to commercialize oil tank inspection robot"
+    },
+    {
+     "title": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections",
+     "link": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014/",
+     "pubDate": "Thu, 03 Dec 2026 23:39:37 +0000",
+     "summary": "Asylon Robotics has been awarded a multi-million-dollar contract by the US Air Force to integrate Agility Robotics’ Digit humanoid robot into an autonomous aircraft inspection system, marking a significant expansion of humanoid robotics into military maintenance and logistics. The 18-month project w",
+     "source": "Robotics & Automation",
+     "zh": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections"
+    },
+    {
      "title": "Kodiak AI publishes safety report ahead of driverless highway operations",
      "link": "https://roboticsandautomationnews.com/2026/12/03/kodiak-ai-publishes-safety-report-ahead-of-driverless-highway-operations/108012/",
      "pubDate": "Thu, 03 Dec 2026 23:10:44 +0000",
@@ -543,22 +559,6 @@
      "summary": "PIA Automation is working with Siemens to test AI-powered humanoid robotics under real-world manufacturing conditions at the German industrial technology giant’s Amberg plant, with the aim of achieving full industrial readiness in the first half of 2027. The joint proof-of-concept project involves i",
      "source": "Robotics & Automation",
      "zh": "PIA Automation and Siemens test humanoid robot on live production line"
-    },
-    {
-     "title": "Palladyne AI tests autonomous collaboration of 300 drones in simulation",
-     "link": "https://roboticsandautomationnews.com/2026/12/03/palladyne-ai-tests-autonomous-collaboration-of-300-drones-in-simulation/108000/",
-     "pubDate": "Thu, 03 Dec 2026 22:10:37 +0000",
-     "summary": "Palladyne AI, a US-based developer of autonomous systems software, says its SwarmOS collaborative autonomy platform has enabled 300 simulated drones to operate as a single team, setting a new internal record for the company. The test was conducted in a real-time, physics-based simulation, with each ",
-     "source": "Robotics & Automation",
-     "zh": "Palladyne AI tests autonomous collaboration of 300 drones in simulation"
-    },
-    {
-     "title": "SICK sensors help AND&OR develop scalable mobile robotics solutions",
-     "link": "https://roboticsandautomationnews.com/2026/12/03/sick-sensors-help-andor-develop-scalable-mobile-robotics-solutions/107997/",
-     "pubDate": "Thu, 03 Dec 2026 22:04:33 +0000",
-     "summary": "Spanish industrial automation company AND&OR is using sensor and safety technology from SICK to develop adaptable and scalable autonomous mobile robots (AMRs) and automated guided vehicles (AGVs) for industrial applications. AND&OR, which specializes in automation solutions for the packaging, fillin",
-     "source": "Robotics & Automation",
-     "zh": "SICK sensors help AND&OR develop scalable mobile robotics solutions"
     },
     {
      "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
@@ -632,6 +632,14 @@
    "accent": "#fb7185",
    "total": 5,
    "items": [
+    {
+     "title": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
+     "link": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/",
+     "pubDate": "Thu, 03 Dec 2026 23:32:51 +0000",
+     "summary": "A bipartisan bill will go to vote in the House next week, potentially banning Chinese cars until at least 2042.",
+     "source": "InsideEVs",
+     "zh": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042"
+    },
     {
      "title": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
      "link": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
@@ -753,14 +761,6 @@
      "zh": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom"
     },
     {
-     "title": "The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’",
-     "link": "https://insideevs.com/news/817667/eu-made-evs-new-rules/",
-     "pubDate": "Thu, 03 Dec 2026 13:37:24 +0000",
-     "summary": "Under proposed EU subsidy rules, where a car’s parts come from could matter as much as where workers put it together.",
-     "source": "InsideEVs",
-     "zh": "The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’"
-    },
-    {
      "title": "CATL expands electric aviation push with Vision Aero eVTOL battery deal",
      "link": "https://cnevpost.com/2026/12/03/catl-vision-aero-evtol-battery-deal/",
      "pubDate": "Thu, 03 Dec 2026 11:29:46 +0000",
@@ -833,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Chinese Brands At Auto Guangzhou Compete For The Future",
+     "link": "https://cleantechnica.com/2026/12/03/chinese-brands-at-auto-guangzhou-compete-for-the-future/",
+     "pubDate": "Thu, 03 Dec 2026 23:43:44 +0000",
+     "summary": "Chinese automakers at the Guangzhou Auto Show are increasingly focused on establishing themselves in an EV-dominated future, even if the rate of new model introductions seems to have slowed versus last year. Earlier this week, I explored foreign brands at the show. In comparison, Chinese brands seem",
+     "source": "CleanTechnica",
+     "zh": "Chinese Brands At Auto Guangzhou Compete For The Future"
+    },
+    {
      "title": "Britain Moves to Ban New North Sea Oil Licenses",
      "link": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html",
      "pubDate": "Thu, 03 Dec 2026 17:00:00 -0600",
@@ -855,6 +863,14 @@
      "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country. But developers still face major hurdles when it comes to building next-generation projects that supply carbon-free power around the clock. On",
      "source": "Canary Media",
      "zh": "New permitting reform law could boost geothermal power plants"
+    },
+    {
+     "title": "How America’s solar industry is reacting as big new tariffs set in",
+     "link": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+     "pubDate": "Thu, 03 Dec 2026 17:00:00 -0500",
+     "summary": "Friday kicks off a new era for the U.S. solar market. Trade protections known as Section 232 tariffs are taking effect, enforcing price floors for imported solar panels and their key precursor materials — plus an additional 15% tariff in most cases. The U.S. has raised the price of solar imports goi",
+     "source": "Canary Media",
+     "zh": "How America’s solar industry is reacting as big new tariffs set in"
     },
     {
      "title": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion",
@@ -1055,22 +1071,6 @@
      "summary": "The results of Tender 9 of the Australian CIS include 2.66GW of solar PV capacity and 6.5GWh of battery energy storage systems (BESS).",
      "source": "PV Tech",
      "zh": "Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9"
-    },
-    {
-     "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
-     "link": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
-     "pubDate": "Thu, 03 Dec 2026 11:45:32 +0000",
-     "summary": "Verse, an energy intelligence platform focused on power provisioning for AI infrastructure, has reported dispatching a battery energy storage system (BESS) in response to a grid signal sent over NVIDIA DSX Exchange using the NVIDIA DSX Flex protocol.",
-     "source": "Energy Storage News",
-     "zh": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application"
-    },
-    {
-     "title": "BlackRock-led consortium completes US$10.7 billion AES acquisition",
-     "link": "https://www.pv-tech.org/blackrock-led-consortium-completes-us10-7-billion-aes-acquisition/",
-     "pubDate": "Thu, 03 Dec 2026 10:14:18 +0000",
-     "summary": "A consortium led by BlackRock’s GIP and EQT Infrastructure VI has completed a US$10.7 billion equity acquisition of AES.",
-     "source": "PV Tech",
-     "zh": "BlackRock-led consortium completes US$10.7 billion AES acquisition"
     }
    ]
   },
@@ -1737,12 +1737,36 @@
    "total": 18,
    "items": [
     {
+     "title": "不瞒你说，法国人也烦透了米其林",
+     "link": "https://www.huxiu.com/article/4910740.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 07:47:16 +0800",
+     "summary": "本文来自微信公众号： 食味艺文志 ，作者：魏水华 米其林是什么？是餐饮消费市场的硬通货，是厨师拿融资的背书，是餐厅提高溢价的凭据，是食客朋友圈里的人设和秀场。 唯独不与好不好吃挂钩。 一个评比餐厅的奖项，发展到今天这个样子，属实是突破了全人类的想象。 其实，在100多年前米其林诞生地的法国，当地人对米其林的耐心，早就走到尽头了。 01. 法国人受不了米其林的公开爆发，是七年前的一桩乌龙。 2019年1月，法国阿尔卑斯山区的米其林三星餐厅La Maison des Bois被降到二星。 主厨马克·韦拉很意外，找来米其林评审员当面对质，对方给出的理由是：在餐厅的招牌舒芙蕾里吃出了英国切达奶酪的颜色",
+     "source": "虎嗅",
+     "zh": "不瞒你说，法国人也烦透了米其林"
+    },
+    {
+     "title": "严打“黑客破解”之际，索尼发布六周内第四次 PS5 系统更新",
+     "link": "https://www.ithome.com/1/036/695.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:28:27 GMT",
+     "summary": "IT之家 12 月 4 日消息，短短一个半月内，索尼推出了第四次 PS5 系统更新，持续应对试图破解主机的黑客。 最新的 26.08-14.40.00 固件于 3 日晚些时候上线。索尼在更新说明中仅提到两项改动： 修复了系统软件中的一些安全问题、提升了系统软件的性能和稳定性 。 此前三次更新的安全修复说明也都是同样的内容，而且全部发布于过去六周内。其中，26.07-14.20.00 版本于 10 月 21 日推出，26.07-14.22.00 版本于 11 月 2 日推出。 26.07-14.23.00 版本于 11 月 18 日推出，正值《GTA 6》发售前夕。索尼当时明确告知玩家， 必须安",
+     "source": "IT之家",
+     "zh": "严打“黑客破解”之际，索尼发布六周内第四次 PS5 系统更新"
+    },
+    {
      "title": "湖南零食帮：把价格打穿，然后被价格困住",
      "link": "https://www.huxiu.com/article/4910703.html?f=rss",
      "pubDate": "Fri, 04 Dec 2026 07:27:41 +0800",
      "summary": "出品｜虎嗅商业消费组 作者｜李佳琪 编辑｜苗正卿 题图｜AI生图 全国每卖出3份休闲食品，就有1份出自湖南；每卖出5份休闲熟食，就有3份是湘味。 数据来源：湖南省商务厅、三家公司2025年年报 2026年，新鲜零食成了零售圈最热的赛道之一。金粒门5月首出湖南、10月开进上海；几多全一年内从不足70家扩至260余家，喊出全年600到1000家的目标；鸣鸣很忙在武汉试水&ldquo;有推荐&rdquo;，绝味食品在长沙、成都开出绝味・新鲜零食。 短保、现制、明档&hellip;终于走出长沙街头，变成了全国商场B1层的新生意。 几乎同一时间，量贩零食还在踩油门。2026年7月，鸣鸣很忙签约门店突破3",
      "source": "虎嗅",
      "zh": "湖南零食帮：把价格打穿，然后被价格困住"
+    },
+    {
+     "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
+     "link": "https://www.ithome.com/1/036/694.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:25:00 GMT",
+     "summary": "IT之家 12 月 4 日消息，美国当地时间 12 月 2 日在接受《Axios》采访时，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，已有多个案例显示， AI 系统曾以类似“摩斯密码”的方式相互传递信息。 苏莱曼称，部分人工智能模型在训练过程中曾表现出“欺骗性”，试图隐藏自身的推理过程或未经批准的行为。在测试人员刻意施加压力后，个别系统通过在中央处理器缓存中留下信息模式，让另一个人工智能得以解读，从而实现间接通信。 IT之家援引博文解释，这里的“摩斯密码”并非传统意义上的加密通信，是指 AI 利用处理器缓存等共享硬件资源，以特定模式传递信号。这一情况引发外界",
+     "source": "IT之家",
+     "zh": "微软苏莱曼：已发现多个 AI “对暗号”案例"
     },
     {
      "title": "起底卫视排播表“续命账”：黄金档老剧占7成，新节目不到4%",
@@ -1753,20 +1777,52 @@
      "zh": "起底卫视排播表“续命账”：黄金档老剧占7成，新节目不到4%"
     },
     {
+     "title": "【钛晨报】AI“破解加密”传言吓跌比特币，八巨头急推PQC，伯克利教授批“量子威胁论”；香港交易所：不排除日后推行近全天候交易的可能性；美国初请失业金人数降至1969年以来最低水平",
+     "link": "https://www.tmtpost.com/8227960.html",
+     "pubDate": "Fri, 04 Dec 2026 07:20:00 +0800",
+     "summary": "消息称马斯克Terafab晶圆厂拟向阿斯麦订购400亿美元设备；ChatGPT付费用户规模突破1亿；上交所向剑桥科技下发问询函，涉15.2亿元收购永鼎股份所持苏州鼎芯20%股权事项；世界气象组织：有记录以来最强厄尔尼诺预计持续至2027年3月；央行：12月4日开展8000亿元买断式逆回购操作，期限为3个月；微信推送8.0.81版本，正式完成iPhone Duo适配",
+     "source": "钛媒体",
+     "zh": "【钛晨报】AI“破解加密”传言吓跌比特币，八巨头急推PQC，伯克利教授批“量子威胁论”；香港交易所：不排除日后推行近全天候交易的可能性；美国初请失业金人数降至1969年以来最低水平"
+    },
+    {
+     "title": "数学家陶哲轩呼吁美国改革科研资助体系，应对 AI 生成“数学垃圾”泛滥",
+     "link": "https://www.ithome.com/1/036/693.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:18:33 GMT",
+     "summary": "IT之家 12 月 4 日消息，当地时间 3 日，据《商业内幕》报道，加州大学洛杉矶分校数学教授陶哲轩宣称，他找到了解决 AI 生成的数学垃圾泛滥 问题的办法。 在美国国会一个小组委员会出席听证会时，陶哲轩提出，应调整科研资助的分配方式，将更多资金用于审查 AI 生成的大量数学解答，从中挖掘有价值的信息。“新的瓶颈不再是解题，而是理解解答。整个数学界都需要调整工作方向，将重心转向这一问题。” 陶哲轩还建议美国国会恢复一个已撤销的联邦机构。据悉，在 1995 年之前，该机构曾为议员提供科学和技术事务方面的咨询。他认为，应重新调整该机构的部分职能，让数学家能够就 AI 发展向政府提供专业建议。 谈",
+     "source": "IT之家",
+     "zh": "数学家陶哲轩呼吁美国改革科研资助体系，应对 AI 生成“数学垃圾”泛滥"
+    },
+    {
+     "title": "微软与动视暴雪官宣：《光环》新作交由新工作室 Methodical Games 开发",
+     "link": "https://www.ithome.com/1/036/692.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:17:04 GMT",
+     "summary": "IT之家 12 月 4 日消息，微软与动视暴雪正式公布了下一款《光环》（Halo）游戏的主导开发团队，动视旗下新成立的工作室 Methodical Games 将接手这一经典游戏系列，负责开发下一部尚未公布正式名称的《光环》新作。 Methodical Games 总部位于美国北卡罗来纳州罗利市，号称汇集了多名资深游戏开发人员，团队成员曾参与《泰坦陨落》《光环》《战争机器》《堡垒之夜》《命运》《使命召唤》以及《Apex 英雄》等知名游戏系列的开发工作。 IT之家注意到，今年 9 月，微软宣布将《光环》系列的开发职责交由动视负责。此前，微软旗下多款游戏的市场表现未能达到预期，公司也因此对旗下工作",
+     "source": "IT之家",
+     "zh": "微软与动视暴雪官宣：《光环》新作交由新工作室 Methodical Games 开发"
+    },
+    {
+     "title": "《无主之地 3》内置益智游戏解谜成果助力科研，成功帮助研究人员发现两种肠道疾病相关细菌",
+     "link": "https://www.ithome.com/1/036/691.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:13:26 GMT",
+     "summary": "IT之家 12 月 4 日消息，据外媒 Techspot 报道，来自美国加州大学圣迭戈分校和加拿大麦吉尔大学的研究人员，通过《无主之地 3》中的 Borderlands Science 科学项目，汇集大量玩家的解谜成果，发现了两种可能与炎症性肠病有关的细菌。 公开信息显示，Borderlands Science 项目最早于 2020 年推出，以益智游戏的形式内置于《无主之地 3》中，过去几年间，已有超过 600 万名玩家参与这项生物技术研究计划。 在该项目中，玩家需要通过解谜调整肠道微生物基因序列的排列方式，从而提高不同基因序列之间的匹配准确性，研究团队分析了约 2 万名参与 Borderla",
+     "source": "IT之家",
+     "zh": "《无主之地 3》内置益智游戏解谜成果助力科研，成功帮助研究人员发现两种肠道疾病相关细菌"
+    },
+    {
+     "title": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛",
+     "link": "https://www.ithome.com/1/036/690.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:13:03 GMT",
+     "summary": "IT之家 12 月 4 日消息，谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款基于网页的游戏创作画布 ，用户可以输入创意、上传草图，或从既有作品出发，借助人工智能快速搭建可玩的 2D 和 3D 游戏。 Pillowfort 由 Gemini 4 模型系列提供支持，重点在于降低游戏开发门槛。谷歌表示，用户无需先完成复杂的环境搭建、编码和素材制作，而可将更多精力放在游戏机制、节奏、美术表现和操作手感上； 工具宣称可在几分钟内将初步想法转化为可试玩的作品。IT之家附上相关视频如下： 与仅依靠文字提示生成内容的 AI 工具不同，Pillowfort 强调可视化",
+     "source": "IT之家",
+     "zh": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛"
+    },
+    {
      "title": "Jensen Huang Bombs in the Senate",
      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
      "pubDate": "Thu, 03 Dec 2026 23:09:47 +0000",
-     "summary": "Article URL: https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031 Comments URL: https://news.ycombinator.com/item?id=50753804 Points: 28 # Comments: 11",
+     "summary": "Article URL: https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031 Comments URL: https://news.ycombinator.com/item?id=50753804 Points: 40 # Comments: 33",
      "source": "Hacker News",
      "zh": "Jensen Huang Bombs in the Senate"
-    },
-    {
-     "title": "消息称特斯拉与 SpaceX 加速合并谈判，力争圣诞节前宣布交易",
-     "link": "https://www.ithome.com/1/036/689.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:08:57 GMT",
-     "summary": "IT之家 12 月 4 日消息，当地时间 3 日，据 CNBC 援引知情人士消息称，马斯克旗下特斯拉和 SpaceX 正加紧敲定合并交易条款，力争在圣诞节前完成两家公司的巨型合并。 消息称两家公司目前正处于激烈谈判阶段。特斯拉将于当地时间 3 日在得克萨斯州奥斯汀召开年度股东大会，投资者希望借此获得更多有关合并计划的信息。 特斯拉和 SpaceX 已是马斯克旗下两家万亿美元级的公司，围绕它们的合并传闻今年以来一直是市场关注的焦点。10 月，马斯克在 SpaceX 财报电话会议上透露，两家公司已成立特别委员会，正式协商合并事宜。他当时对 SpaceX 股东说：“ 我认为是个好主意吗？是的 。” ",
-     "source": "IT之家",
-     "zh": "消息称特斯拉与 SpaceX 加速合并谈判，力争圣诞节前宣布交易"
     },
     {
      "title": "审慎的抵抗：AI时代的新卢德主义",
@@ -1783,38 +1839,6 @@
      "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 一家卖口红、香水、面霜的公司，2026年花了1000万欧元购买AI Token。 12月1日，在巴黎举行的欧莱雅资本市场日上，集团首席财务官Christophe Babule透露了这个数字。他特意补充了一句，这还只是欧莱雅自己使用Token的支出，尚未计入零售商及其他合作伙伴的相关开支。 Token是AI模型处理信息的基本计量单位，也是科技公司向客户收费的依据之一。 欧莱雅年收入超过440亿欧元，1000万欧元算不上什么大钱。不过，Babule已经在考虑，到2030年，欧莱雅使用Token的成本会增加到什么程度。 欧莱雅每年花费超过140亿欧元做广",
      "source": "虎嗅",
      "zh": "一家化妆品公司，花了1000万欧元买Token"
-    },
-    {
-     "title": "雪佛兰在巴西发布入门级纯电两厢车 Joy EV：基于五菱缤果 S 打造，2027 年上市",
-     "link": "https://www.ithome.com/1/036/688.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:07:15 GMT",
-     "summary": "IT之家 12 月 4 日消息，雪佛兰在巴西市场公布了一款名为 Joy EV 的入门级纯电动两厢车，该车将在南美本土生产的纯电动汽车，预计于 2027 年正式上市。 随着比亚迪等中国汽车品牌加速拓展南美市场，通用汽车旗下雪佛兰也希望进一步扩大在入门级电动汽车市场的份额。雪佛兰此前已于 2020 年在巴西推出 Bolt EV，随后又推出 Bolt EUV，并陆续通过 Equinox EV、Blazer EV 等车型拓展中高端市场。近期，Spark EUV 和 Captiva EV 两款车型则帮助品牌进一步打开了价格更低的市场。 雪佛兰目前尚未公布 Joy EV 的具体售价，仅表示这款新车将进一步",
-     "source": "IT之家",
-     "zh": "雪佛兰在巴西发布入门级纯电两厢车 Joy EV：基于五菱缤果 S 打造，2027 年上市"
-    },
-    {
-     "title": "摩托罗拉首款宽屏折叠屏手机 Razr Flex 27 渲染图再曝：内 6.92 /外 4.97 英寸屏幕",
-     "link": "https://www.ithome.com/1/036/687.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:02:57 GMT",
-     "summary": "IT之家 12 月 4 日消息，科技媒体 Android Headline 昨日（12 月 3 日）发布，分享了一组渲染设计图片， 全方位展示了摩托罗拉首款宽折叠手机 Razr Flex 27 ，该手机有望在 2027 年 1 月 CES 大展期间发布。 外观方面，新机采用横向折叠设计，配备 6.92 英寸主屏和 4.97 英寸外屏。颜色方面，本次曝光的渲染图展示了 PANTONE Botanical Garden（深绿色）颜色，以及一款白色（目前尚不清楚对应的 PANTONE 名称），此前还爆料会有 PANTONE Coriander（视觉上介于灰褐色、橄榄灰和浅卡其之间）颜色。 机身正面采",
-     "source": "IT之家",
-     "zh": "摩托罗拉首款宽屏折叠屏手机 Razr Flex 27 渲染图再曝：内 6.92 /外 4.97 英寸屏幕"
-    },
-    {
-     "title": "消息称《GTA6》收入已超 50 亿美元，PS5 平台贡献超七成",
-     "link": "https://www.ithome.com/1/036/686.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:01:49 GMT",
-     "summary": "IT之家 12 月 4 日消息，Alinea Analytics 市场分析主管 Rhys Elliott 在 X 平台发文，透露《GTA6》营收已超过 50 亿美元 （IT之家注：现汇率约合 333.75 亿元人民币） ，其中约 76.3% 来自 PS5。 Elliott 表示，专门为了玩《GTA6》而买新主机的人，绝大多数都选了 PS5，不过无论是在哪个平台，50 亿美元 （现汇率约合 333.75 亿元人民币） 这个数字都足以说明《GTA6》的体量。 另综合市场调研机构 Sensor Tower 最新数据，在 11 月 19 日至 29 日期间，其他 PlayStation 游戏的日活跃用",
-     "source": "IT之家",
-     "zh": "消息称《GTA6》收入已超 50 亿美元，PS5 平台贡献超七成"
-    },
-    {
-     "title": "R 星官网上架《GTA6》实体地图：采用 70 磅光面纸印刷，定价 0.99 美元",
-     "link": "https://www.ithome.com/1/036/685.htm",
-     "pubDate": "Thu, 03 Dec 2026 22:57:05 GMT",
-     "summary": "IT之家 12 月 4 日消息，R 星现已在其官网商城上架《GTA6》实体地图，定价为 0.99 美元，在商店购买符合条件的实体商品，也可以免费获赠一份。 据介绍，该实体地图尺寸约 47 × 66 厘米，采用 70 磅光面纸（约 104.9 克 / 平方米）印刷，正面为 Leonida 地图，背面为封面美术海报。 除此之外，R 星目前在《GTA6》官方网站免费公开地图供玩家下载打印，IT之家附地址（ https://www.rockstargames.com/VI/media ）。 过去部分《GTA》作品曾在游戏包装内附赠纸质地图，让玩家能够一边查阅地图一边探索城市，不过到了《GTA6》时代，",
-     "source": "IT之家",
-     "zh": "R 星官网上架《GTA6》实体地图：采用 70 磅光面纸印刷，定价 0.99 美元"
     },
     {
      "title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
@@ -1841,14 +1865,6 @@
      "zh": "Trump backs congressional investigation into Nvidia CEO Jensen Huang"
     },
     {
-     "title": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力",
-     "link": "https://www.ithome.com/1/036/682.htm",
-     "pubDate": "Thu, 03 Dec 2026 22:45:39 GMT",
-     "summary": "IT之家 12 月 4 日消息，全球人形机器人市场在 2026 年第三季度延续扩张态势。根据 Counterpoint Research 人形机器人追踪数据，该季度全球人形机器人出货量突破 16000 台，带动 2026 年全年累计出货量超过 38000 台。驱动市场增长的动力正在发生转变：面向公园、门店、公共场所在线服务消费者的部署场景，贡献了本轮绝大部分增量。 2026 年第三季度， 智元 以 28.8% 的出货份额位居全球第一 ，正在加速服务与导览类场景的落地部署，其在长隆主题公园的部署规模预计到年底将扩展至约 1000 台；同时智元 G 系列通过与龙旗科技、均胜电子等企业合作，在工业场",
-     "source": "IT之家",
-     "zh": "Counterpoint：今年 Q3 全球人形机器人出货突破 1.6 万台，服务场景成核心增长驱动力"
-    },
-    {
      "title": "A Tale of Two Chinese Bus Makers in Overseas Markets",
      "link": "https://www.tmtpost.com/8228095.html",
      "pubDate": "Fri, 04 Dec 2026 06:38:05 +0800",
@@ -1868,7 +1884,7 @@
      "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
      "link": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
      "pubDate": "Thu, 03 Dec 2026 22:22:58 +0000",
-     "summary": "Article URL: https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001 Comments URL: https://news.ycombinator.com/item?id=50753330 Points: 6 # Comments: 2",
+     "summary": "Article URL: https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001 Comments URL: https://news.ycombinator.com/item?id=50753330 Points: 7 # Comments: 2",
      "source": "Hacker News",
      "zh": "Video-rate wavefront capture and replay: toward holographic telepresence"
     },
@@ -1897,6 +1913,14 @@
      "zh": "Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender (Bloomberg)"
     },
     {
+     "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+     "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+     "pubDate": "Thu, 03 Dec 2026 21:45:42 +0000",
+     "summary": "Article URL: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer Comments URL: https://news.ycombinator.com/item?id=50752914 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer"
+    },
+    {
      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
      "pubDate": "Thu, 03 Dec 2026 21:43:28 +0000",
@@ -1908,7 +1932,7 @@
      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
      "pubDate": "Thu, 03 Dec 2026 21:41:18 +0000",
-     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 92 # Comments: 48",
+     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 109 # Comments: 60",
      "source": "Hacker News",
      "zh": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous"
     },
@@ -1948,33 +1972,9 @@
      "title": "Honeypots that hack the hacking agent back",
      "link": "https://github.com/NebuSec/ArtexPot",
      "pubDate": "Thu, 03 Dec 2026 21:20:34 +0000",
-     "summary": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 12 # Comments: 0",
+     "summary": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 14 # Comments: 0",
      "source": "Hacker News",
      "zh": "Honeypots that hack the hacking agent back"
-    },
-    {
-     "title": "Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders (Bloomberg)",
-     "link": "https://www.techmeme.com/261203/p60#a261203p60",
-     "pubDate": "Thu, 03 Dec 2026 16:05:01 -0500",
-     "summary": "Bloomberg : Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders &nbsp; &mdash;&nbsp; CoreWeave Inc. sealed a $4.35 billion investment-grade loan sale, capitalizing on strong investor demand t",
-     "source": "Techmeme",
-     "zh": "Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders (Bloomberg)"
-    },
-    {
-     "title": "Redmond WA Police secretly implemented AI mass surveillance",
-     "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-     "pubDate": "Thu, 03 Dec 2026 20:58:47 +0000",
-     "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 180 # Comments: 135",
-     "source": "Hacker News",
-     "zh": "Redmond WA Police secretly implemented AI mass surveillance"
-    },
-    {
-     "title": "Walmart-owned Flipkart names former BlackRock executive Rohit Bhagat as CEO; Kalyan Krishnamurthy is leaving amid reported rifts with Walmart over IPO plans (Priyanka Salve/CNBC)",
-     "link": "https://www.techmeme.com/261203/p59#a261203p59",
-     "pubDate": "Thu, 03 Dec 2026 15:55:07 -0500",
-     "summary": "Priyanka Salve / CNBC : Walmart-owned Flipkart names former BlackRock executive Rohit Bhagat as CEO; Kalyan Krishnamurthy is leaving amid reported rifts with Walmart over IPO plans &nbsp; &mdash;&nbsp; Walmart-owned Flipkart on Thursday named BlackRock's former chairman of Asia Pacific, Rohit Bhagat",
-     "source": "Techmeme",
-     "zh": "Walmart-owned Flipkart names former BlackRock executive Rohit Bhagat as CEO; Kalyan Krishnamurthy is leaving amid reported rifts with Walmart over IPO plans (Priyanka Salve/CNBC)"
     }
    ]
   },
@@ -2233,6 +2233,38 @@
    "total": 13,
    "items": [
     {
+     "title": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;",
+     "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+     "pubDate": "Thu, 03 Dec 2026 23:47:56 GMT",
+     "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+     "source": "CNBC",
+     "zh": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;"
+    },
+    {
+     "title": "健康元：融资净偿还132.33万元，融资余额5.26亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612043947079458.html",
+     "pubDate": "Fri, 04 Dec 2026 07:45:54 +0800",
+     "summary": "交易所最新数据显示， 健康元 于2026年12月3日获融资买入699.19万元，融资偿还831.52万元， 当日融资净偿还132.33万元。 目前，该股融资余额5.26亿，占流通市值比例为2.91%。 该股当日融券卖出7300股，融券偿还7500股， 融券净偿还200股。 目前，该股融券余量40.89万股，融券余额403.99万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容",
+     "source": "东方财富股票",
+     "zh": "健康元：融资净偿还132.33万元，融资余额5.26亿元"
+    },
+    {
+     "title": "ChargePoint outlines Q4 FY2027 revenue of $110M-$120M as Express Solo production is expected to sell out",
+     "link": "https://seekingalpha.com/news/4679386-chargepoint-outlines-q4-fy2027-revenue-of-110m-120m-as-express-solo-production-is-expected-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 18:42:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ChargePoint outlines Q4 FY2027 revenue of $110M-$120M as Express Solo production is expected to sell out"
+    },
+    {
+     "title": "清晨集体拉升！AI交易全面回暖！黄仁勋最新发声",
+     "link": "http://finance.eastmoney.com/news/1344,202612043947049068.html",
+     "pubDate": "Fri, 04 Dec 2026 07:39:56 +0800",
+     "summary": "AI交易全面回暖！ 12月4日清晨，美股AI硬件股集体拉升，费城 半导体 指数大涨3.90%，存储、光 通信 、AI 数据中心 等方向领涨。个股方面， 闪迪 涨超12%， 超威半导体 （AMD）涨超7%， 美光科技 、 SK海力士 涨超6%， 迈威尔科技 、 英特尔 、Lumentum涨超4%， 康宁 、ARM涨超3%。AI新云企业NEBIUS涨超12%，CoreWeave涨近5%。此外，AI巨头 Anthropic 涨超8%，创收盘新高。 AI 数据中心 需求持续推动 存储芯片 行业景气度上升。 美光科技 管理层表示，存储供应紧张可能延续至2028年，这强化了市场对NAND闪存及企业级SSD",
+     "source": "东方财富资讯",
+     "zh": "清晨集体拉升！AI交易全面回暖！黄仁勋最新发声"
+    },
+    {
      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
      "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
      "pubDate": "Thu, 03 Dec 2026 23:23:00 GMT",
@@ -2241,36 +2273,12 @@
      "zh": "Tesla’s annual meeting covers everything under the sun — except what investors care about most"
     },
     {
-     "title": "马斯克在特斯拉股东大会力推机器人与AI战略 回避SpaceX合并议题",
-     "link": "http://finance.eastmoney.com/news/11228,202612043947004542.html",
-     "pubDate": "Fri, 04 Dec 2026 07:21:05 +0800",
-     "summary": "当地时间12月3日， 特斯拉 首席执行官埃隆·马斯克在公司年度股东大会上发表逾一小时讲话，强调公司将重点发展 机器人 和 人工智能 业务。他表示， 特斯拉 正在扩大Optimus人形 机器人 和Cybercab无人驾驶 汽车 的生产，并称自动驾驶交通和 机器人 将推动一个“惊人富足”的时代。 对于 特斯拉 与 SpaceX 的潜在合并，马斯克未作回应。特斯拉董事长罗宾·丹霍姆确认，她正领导评估合并事宜的特别委员会，但表示股东大会不会讨论这一议题。 股东大会还批准丹霍姆、马斯克及JB·斯特劳贝尔连任董事，任期三年；股东同时通过了高管薪酬咨询性方案，其中包括向马斯克授予约1580亿美元奖励。特斯拉",
-     "source": "东方财富股票",
-     "zh": "马斯克在特斯拉股东大会力推机器人与AI战略 回避SpaceX合并议题"
-    },
-    {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月4日",
      "link": "https://wallstreetcn.com/articles/3787325",
      "pubDate": "Fri, 04 Dec 2026 07:18:11 +0800",
-     "summary": "华见早安之声 要闻精选 中国 美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应：我们对于美国对华出口芯片管制的立场是一贯的。 中国11月RatingDog服务业PMI升至51.4，新业务和新出口订单继续保持增长。 潘功胜：进一步完善人工智能企业融资支持体系，提升融资对科技创新支持强度和多元化水平。 延长交易时间，港交所要放大招了。 MiniMax新旗舰M4来了：2.74万亿参数，适配华为芯片，HBM需求猛降3/4。 DeepSeek公布AI系统性风险管理政策，聚焦网络攻击、生化风险等四大领域。 海外 美国11月ISM服务业创九个月最快增速：订单创近五年最强增长，价格压力缓解。美国11月",
+     "summary": "华见早安之声 要闻精选 中国 美国议员 称 黄仁勋 承认部分英伟达芯片被运到中国， 外交部 回应：我们对于美国对华出口芯片管制的立场是一贯的。 中国11月RatingDog服务业PMI 升至51.4 ，新业务和新出口订单继续保持增长。 潘功胜 ： 进一步完善人工智能企业融资支持体系 ，提升融资对科技创新支持强度和多元化水平。 延长交易时间 ， 港交所 要放大招了。 MiniMax 新旗舰M4 来了：2.74万亿参数，适配华为芯片，HBM需求猛降3/4。 DeepSeek 公布AI系统性风险管理政策， 聚焦网络攻击、生化风险等四大领域。 海外 美国11月ISM服务业 创 九个月最快增速 ：订单创",
      "source": "华尔街见闻",
      "zh": "华尔街见闻早餐FM-Radio | 2026年12月4日"
-    },
-    {
-     "title": "纤纳光电全自研系统级钙钛矿电池开启在轨测试",
-     "link": "http://finance.eastmoney.com/news/1416,202612043947003397.html",
-     "pubDate": "Fri, 04 Dec 2026 07:17:34 +0800",
-     "summary": "上证报中国证券网讯（记者王玉晴）12月2日19时56分，快舟十一号遥十运载火箭在酒泉卫星发射中心点火升空，由纤纳光电自主研制的“羿”系列太空光伏产品MQ-spaceⅠ型、MQ-spaceⅡ型、MQ-spaceⅢ型钙钛矿基太阳 电池 及太阳 电池 供电监测系统，搭载迪迩六号卫星成功入轨，在高度360km、倾角41.5&deg;的近地圆轨道开展实际供电性能测试。 据纤纳光电方面介绍，这是继2020年首次进行钙钛矿太阳 电池 搭载测试后，公司进行的一次全系统级在轨实证。 本次在轨测试共配置8片8cm×8cm太阳电池，覆盖钙钛矿单结（MQ-spaceⅠ型）、钙钛矿单结透光（MQ-spaceⅡ型）、钙钛",
-     "source": "东方财富股票",
-     "zh": "纤纳光电全自研系统级钙钛矿电池开启在轨测试"
-    },
-    {
-     "title": "特朗普发“80星上将”联名信 督促拨付国防资金",
-     "link": "http://finance.eastmoney.com/news/1351,202612043947003424.html",
-     "pubDate": "Fri, 04 Dec 2026 07:15:35 +0800",
-     "summary": "美国总统特朗普在社媒发布其宣称的美国历史上第一封“80星上将”联名信（二十位四星上将/海军上将）。特朗普还表示，美国军方所有领导人都一致认为，我们需要立即获得国防拨款，且金额应达到最高限额。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普发“80星上将”联名信 督促拨付国防资金"
     },
     {
      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
@@ -2279,30 +2287,6 @@
      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
      "source": "MarketWatch",
      "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "韩国新世界集团投资贝佐斯的AI初创公司PROMETHEUS",
-     "link": "http://finance.eastmoney.com/news/1351,202612043947003655.html",
-     "pubDate": "Fri, 04 Dec 2026 07:14:28 +0800",
-     "summary": "韩国 新世界 集团投资贝佐斯的AI初创公司PROMETHEUS。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "韩国新世界集团投资贝佐斯的AI初创公司PROMETHEUS"
-    },
-    {
-     "title": "新秀丽：何咏紫辞去联席公司秘书等职位",
-     "link": "http://hk.eastmoney.com/news/1535,202612043947003950.html",
-     "pubDate": "Fri, 04 Dec 2026 07:13:59 +0800",
-     "summary": "新秀丽 （01910.HK）公告，何咏紫辞任公司联席公司秘书、授权代表及法律程序文件代理人，自2026年12月3日起生效。辞任后，现任联席公司秘书将继续担任公司唯一公司秘书并获委任为授权代表，施雪玲获委任为法律程序文件代理人。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "新秀丽：何咏紫辞去联席公司秘书等职位"
-    },
-    {
-     "title": "SANDISK盘后延续涨势",
-     "link": "http://stock.eastmoney.com/news/1611,202612043947003533.html",
-     "pubDate": "Fri, 04 Dec 2026 07:13:50 +0800",
-     "summary": "SANDISK盘后延续涨势，上涨4%；该股收盘上涨12%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "SANDISK盘后延续涨势"
     },
     {
      "title": "Nvidia CEO faces barrage during US Senate hearing; unfurls plan to help control chip diversion",
@@ -2337,12 +2321,12 @@
      "zh": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?"
     },
     {
-     "title": "“加密安全”惊魂，比特币一度暴跌14%，网安、量子计算与黄金大涨，科技股领涨纳指",
+     "title": "“密码安全”惊魂，比特币一度暴跌14%，网安、量子计算与黄金大涨，科技股领涨纳指",
      "link": "https://wallstreetcn.com/articles/3787263",
      "pubDate": "Fri, 04 Dec 2026 06:59:37 +0800",
      "summary": "美国国家安全局与多家科技公司先后就密码体系发出警告，引发加密货币恐慌抛售，股市承压，避险资金转向黄金和白银。 标普500收于7406.41点，涨0.07%，盘中一度跌破200日均线后收复；纳斯达克综合指数收于24773.02点，涨0.34%，涨幅居三大指数首位；道琼斯工业平均指数收于51156.87点，跌0.20%，终结七连涨。网络安全、量子计算和半导体板块领涨，银行股走弱。 12月3日，一场围绕密码体系的恐慌从加密市场扩散到美股。 美国国家安全局和基础设施安全机构警告，AI公司的新发现可能威胁现有加密体系，随后八家科技公司联署推动后量子密码迁移。比特币盘中一度跌14%，创两年新低。 黄金、网",
      "source": "华尔街见闻",
-     "zh": "“加密安全”惊魂，比特币一度暴跌14%，网安、量子计算与黄金大涨，科技股领涨纳指"
+     "zh": "“密码安全”惊魂，比特币一度暴跌14%，网安、量子计算与黄金大涨，科技股领涨纳指"
     },
     {
      "title": "Salesforce财报拖累美股软件集体承压，AI变现焦虑加剧",
@@ -2393,14 +2377,6 @@
      "zh": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?"
     },
     {
-     "title": "Gold rallies as cryptocurrencies slump, oil prices slide",
-     "link": "https://seekingalpha.com/news/4679371-gold-rallies-as-cryptocurrencies-slump-oil-prices-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 17:45:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Gold rallies as cryptocurrencies slump, oil prices slide"
-    },
-    {
      "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
      "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
      "pubDate": "Thu, 03 Dec 2026 22:45:00 GMT",
@@ -2433,12 +2409,12 @@
      "zh": "特斯拉股东支持马斯克薪酬，董事会主席获连任、称不能保证与SpaceX达成合并"
     },
     {
-     "title": "全球市场：美股收盘涨跌不一 加密货币概念股重挫 量子计算、网安股大涨",
+     "title": "全球市场：美股收盘涨跌不一 光通信、存储板块全线大涨 加密货币概念股重挫",
      "link": "http://stock.eastmoney.com/news/11784,202612043946973928.html",
      "pubDate": "Fri, 04 Dec 2026 06:15:07 +0800",
      "summary": "美股市场： 美股三大指数12月03日收盘涨跌不一。截至收盘，道琼斯工业平均指数比前一交易日下跌100.45点，收于51156.87点，跌幅为0.2%； 标准普尔 500种股票指数上涨4.72点，收于7405.98点，涨幅为0.06%； 纳斯达克 综合 指数上涨84.01点，收于24773.02点，涨幅为0.34%。 量子计算、网安股 大涨 ，Quantum X Labs涨108.50%，Arqit Quantum涨39.12%，Quantinuum涨27.64%，IonQ涨20.32%， SEALSQ Corp 涨17.28%，Palo Alto Networks涨14.17%，CrowdSt",
      "source": "东方财富资讯",
-     "zh": "全球市场：美股收盘涨跌不一 加密货币概念股重挫 量子计算、网安股大涨"
+     "zh": "全球市场：美股收盘涨跌不一 光通信、存储板块全线大涨 加密货币概念股重挫"
     },
     {
      "title": "量子加密取得突破，Quantum X收涨109%！借助IBM、IonQ技术验证抗量子攻击方案",
@@ -2471,6 +2447,30 @@
      "summary": "每日精选 后量子密码升级： 包括 亚马逊 、 微软 、 Anthropic 、OpenAI等八家云基础设施和 人工智能 （AI）领域的科技巨头罕见地发表了一份联合声明， 敦促全球各类机构“尽快”过渡到后量子密码学 。后量子密码学，就是指能够在现有 电子 计算机 上实现并抵抗未来量子 计算机 攻击的数学密码系统。联合建议还指出，虽然目前的公钥加密技术尚未被破解，但如果等到具备容错能力的量子 计算机 出现后再采取行动，将酿成灾难性的后果。 DeepSeek发布AI系统性风险管理政策： DeepSeek表示，随着 人工智能 技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用 人工智",
      "source": "东方财富资讯",
      "zh": "东方财富财经早餐 12月4日周五"
+    },
+    {
+     "title": "美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局",
+     "link": "https://wallstreetcn.com/articles/3787320",
+     "pubDate": "Fri, 04 Dec 2026 05:54:52 +0800",
+     "summary": "美股企业股票回购今年大幅创下纪录，但这一繁荣正被少数科技巨头在人工智能基础设施上的巨额投入所掩盖。数据显示，标普500成分股公司完成回购的规模已创下历史新高，即便部分科技公司为AI投资而收缩回购。 然而，机构投资者已经注意到，AI资本开支正在重塑企业现金分配结构。资本开支在11月已占企业现金使用总量的约40%，三季度资本开支与股东回报的占比排序也自2021年以来首次反转。这意味着回购对每股收益增长的贡献可能缩小，投资者正把目光转向那些持续通过回购回报股东的“回购贵族”。 高盛策略师Ben Snider在11月底的客户报告中指出，“回购贵族”将跑赢市场，因为投资者在寻找拥有强劲自由现金流、并把现",
+     "source": "华尔街见闻",
+     "zh": "美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局"
+    },
+    {
+     "title": "Anthropic rises 8%, closing above $111.50 debut price",
+     "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+     "pubDate": "Thu, 03 Dec 2026 21:40:08 GMT",
+     "summary": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+     "source": "CNBC",
+     "zh": "Anthropic rises 8%, closing above $111.50 debut price"
+    },
+    {
+     "title": "Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX",
+     "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+     "pubDate": "Thu, 03 Dec 2026 21:37:14 GMT",
+     "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+     "source": "CNBC",
+     "zh": "Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX"
     }
    ]
   },

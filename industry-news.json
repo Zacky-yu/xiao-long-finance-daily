@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 02:20:56",
+ "generated_at": "2026/12/4 02:32:06",
  "recent_days": 7,
  "industries": [
   {
@@ -321,6 +321,14 @@
      "zh": "Tech Forum 2027: US, Chinese robotaxi leaders adopt four strategies to accelerate expansion across the Middle East, Europe and Asia"
     },
     {
+     "title": "MPD springs into action with pogo pins for test probe tips",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/mpd-springs-into-action-with-pogo-pins-for-test-probe-tips-2026-12/",
+     "pubDate": "Thu, 03 Dec 2026 16:20:49 +0000",
+     "summary": "Memory Protection Devices (MPD) has introduced spring-loaded contact probes for PCB testing and ATE use. The PTP-2L series of contact probes comprise a plunger, a spring and a barrel. The […] The post MPD springs into action with pogo pins for test probe tips appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "MPD springs into action with pogo pins for test probe tips"
+    },
+    {
      "title": "AMD's new chief scientist says AI must learn to see, act; will be used in war",
      "link": "https://www.digitimes.com/news/a20261203VL227/amd-military.html",
      "pubDate": "Thu, 3 Dec 2026 16:15:00 GMT",
@@ -335,6 +343,38 @@
      "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
      "source": "SemiWiki",
      "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
+    },
+    {
+     "title": "Satellite Applications Catapult targets BEECORE robotics test on ISS",
+     "link": "https://www.electronicsweekly.com/news/satellite-applications-catapult-targets-beecore-robotics-test-on-iss-2026-12/",
+     "pubDate": "Thu, 03 Dec 2026 15:44:07 +0000",
+     "summary": "The UK’s Satellite Applications Catapult is organising a test of autonomous robotics for the International Space Station (ISS). Specifically, it will investigate whether an AI model can guide a free-flying […] The post Satellite Applications Catapult targets BEECORE robotics test on ISS appeared fir",
+     "source": "Electronics Weekly",
+     "zh": "Satellite Applications Catapult targets BEECORE robotics test on ISS"
+    },
+    {
+     "title": "ECE extends miniature relay portfolio",
+     "link": "https://www.electronicsweekly.com/news/products/passives/ece-extends-miniature-relay-portfolio-2026-12/",
+     "pubDate": "Thu, 03 Dec 2026 15:30:01 +0000",
+     "summary": "Miniature relays and high power relays are available from Excel Cell Electric (ECE). The Tawainese company provides switches, relays, terminal packs, connectors and fuses for home appliances, industrial control, AI […] The post ECE extends miniature relay portfolio appeared first on Electronics Week",
+     "source": "Electronics Weekly",
+     "zh": "ECE extends miniature relay portfolio"
+    },
+    {
+     "title": "Fable: The Outlaw CEO",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-outlaw-ceo-2026-12/",
+     "pubDate": "Thu, 03 Dec 2026 14:30:22 +0000",
+     "summary": "That was once a part of a software industry who founded a company which he later sold. After the sale he moved to Belize where he was named a person […] The post Fable: The Outlaw CEO appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Fable: The Outlaw CEO"
+    },
+    {
+     "title": "News from the Taiwan Pavillion at electronica",
+     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/news-from-the-taiwan-pavillion-at-electronica-2026-12/",
+     "pubDate": "Thu, 03 Dec 2026 14:18:05 +0000",
+     "summary": "Nuvoton launches its AI-enabled MCU family, the M55M1 and Aethertek tells Electronics Weekly about the scale of its PCB services. The M55M1 MCU is based on the Arm Cortex-M55 CPU […] The post News from the Taiwan Pavillion at electronica appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "News from the Taiwan Pavillion at electronica"
     },
     {
      "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
@@ -375,6 +415,14 @@
      "summary": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock. The post Waldom Electronics Expands Its Distributor-to-Distributor Model appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Waldom Electronics Expands Its Distributor-to-Distributor Model"
+    },
+    {
+     "title": "Samtec single-row Tiger Eye connectors rise up to the rugged challenge",
+     "link": "https://www.electronicsweekly.com/news/products/connectors/samtec-single-row-tiger-eye-connectors-rise-up-to-the-rugged-challenge-2026-12/",
+     "pubDate": "Thu, 03 Dec 2026 11:35:41 +0000",
+     "summary": "Samtec is releasing single-row, 2.00 mm (.0787″) pitch wire-to-board and board-to-board Tiger Eye interconnects. These are for rugged environments. The single-row options add to the company’s existing line of double-row, […] The post Samtec single-row Tiger Eye connectors rise up to the rugged chall",
+     "source": "Electronics Weekly",
+     "zh": "Samtec single-row Tiger Eye connectors rise up to the rugged challenge"
     },
     {
      "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
@@ -447,54 +495,6 @@
      "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems"
-    },
-    {
-     "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
-     "link": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
-     "pubDate": "Wed, 02 Dec 2026 21:10:51 +0000",
-     "summary": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents. The post Unikey Electronics: Simplifying Online Electronic Component Purchasing appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Unikey Electronics: Simplifying Online Electronic Component Purchasing"
-    },
-    {
-     "title": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions",
-     "link": "https://www.eetimes.com/southchip-at-electronica-munich-automotive-cockpit-adas-powertrain-solutions/",
-     "pubDate": "Wed, 02 Dec 2026 20:58:04 +0000",
-     "summary": "Explore Southchip’s electronica 2026 automotive chips for cockpits, ADAS, and powertrains, from 240W USB to ASIL D PMICs and eFuses. The post Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Southchip at Electronica Munich: Automotive Cockpit, ADAS & Powertrain Solutions"
-    },
-    {
-     "title": "Guerrilla RF announces proposed public offering",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/guerrillarf-021226.shtml",
-     "pubDate": "Wed, 2 Dec 2026 20:51:08 GMT",
-     "summary": "Guerrilla RF Inc (GRF) of Greensboro, NC, USA — which provides radio-frequency integrated circuits (RFICs) and monolithic microwave integrated circuits (MMICs) for wireless applications — says that it intends to offer and sell 2,500,000 shares of its common stock, par value $0.0001 per share, in an ",
-     "source": "Semiconductor Today",
-     "zh": "Guerrilla RF announces proposed public offering"
-    },
-    {
-     "title": "CTO Interview with Ilan Sever of Weebit Nano",
-     "link": "https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/",
-     "pubDate": "Wed, 02 Dec 2026 18:00:16 +0000",
-     "summary": "As Chief Memory Architect, Ilan has over 30 years of design & project-management expertise in the field of Non-Volatile-Memory, Semiconductor IP and SOC design. Prior to joining Weebit-Nano, Ilan served as the Memory-Group CTO and Subsidiary GM at Dolphin-Design, leading the development of numerous ",
-     "source": "SemiWiki",
-     "zh": "CTO Interview with Ilan Sever of Weebit Nano"
-    },
-    {
-     "title": "Z2RAM Targets Near-SRAM Speeds at Five Times the Density",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/376734-z2ram-targets-near-sram-speeds-at-five-times-the-density/",
-     "pubDate": "Wed, 02 Dec 2026 16:00:23 +0000",
-     "summary": "Startup Nagare Labs sees a role for its vertically stacked memory in data center accelerators and robots that process sensor data in real time. Nagare Labs is developing a memory that could give AI accelerators more fast storage without consuming more area on the processor’s logic layer. The Georgia",
-     "source": "SemiWiki",
-     "zh": "Z2RAM Targets Near-SRAM Speeds at Five Times the Density"
-    },
-    {
-     "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
-     "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
-     "pubDate": "Tue, 01 Dec 2026 14:00:01 +0000",
-     "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacki",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Glenn Zorpette: The Editor Who Went to See for Himself"
     }
    ]
   },
@@ -876,7 +876,7 @@
      "title": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?",
      "link": "https://cleantechnica.com/2026/12/03/more-ev-charging-avoids-grid-stress-gm-gridweave/",
      "pubDate": "Thu, 03 Dec 2026 16:34:39 +0000",
-     "summary": "GM is adding to its roster of grid services through an EV charging program managed by the US startup GridWeave, aimed at avoiding excess stress when grids are saturated with EVs. The post What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once? appeared first on CleanTec",
+     "summary": "GM is adding to its roster of grid services through an EV charging program managed by the US startup WeaveGrid, aimed at avoiding excess stress when grids are saturated with EVs. The post What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once? appeared first on CleanTec",
      "source": "CleanTechnica",
      "zh": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?"
     },
@@ -924,7 +924,7 @@
      "title": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO",
      "link": "https://www.utilitydive.com/news/ge-vernova-smr-nuclear-constellation-vistra/876154/",
      "pubDate": "Thu, 03 Dec 2026 10:29:19 -0500",
-     "summary": "CEO Scott Strazik said so far, only about 10% of the costs of the company&rsquo;s 1.2-GW SMR project near Toronto, Canada, are from factory production. If manufacturers can get that to 50%, &ldquo;You're going to create an industry.&rdquo;",
+     "summary": "But with the overall increase in infrastructure costs, &ldquo;it&rsquo;s hard to imagine it's going to get a whole lot cheaper to build [conventional] nuclear,&rdquo; Constellation Energy&rsquo;s Joseph Dominguez said.",
      "source": "Utility Dive",
      "zh": "GE Vernova sees 5-10 year window for getting SMR costs down: CEO"
     },
@@ -959,22 +959,6 @@
      "summary": "Golden Solar, an early HJT pioneer, has signed a RMB248 million computing contract in its latest move to remake itself as an AI infrastructure player.",
      "source": "PV Tech",
      "zh": "Golden Solar’s AI computing pivot continues as PV business losses mount"
-    },
-    {
-     "title": "ISO-NE aims at market reforms that enable power plant investment",
-     "link": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/",
-     "pubDate": "Thu, 03 Dec 2026 09:16:51 -0500",
-     "summary": "New England is &ldquo;a really tough place&rdquo; to invest, but it&rsquo;s&nbsp;unlikely the region will build new gas-fired power plants, so the value of the existing generating fleet will eventually rise, said Energy Capital Partners&rsquo; Andrew Gilbert.",
-     "source": "Utility Dive",
-     "zh": "ISO-NE aims at market reforms that enable power plant investment"
-    },
-    {
-     "title": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
-     "link": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
-     "pubDate": "Thu, 03 Dec 2026 08:50:29 -0500",
-     "summary": "With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial durability of demand, writes NextEra&rsquo;s&nbsp;Oladolapo Bello.",
-     "source": "Utility Dive",
-     "zh": "Not every planned data center is a reliable infrastructure investment: NextEra business manager"
     },
     {
      "title": "Marstek pushes plug-in batteries into three-phase whole-home systems with new Smartbox",
@@ -1071,6 +1055,22 @@
      "summary": "Part 2 of our solar Section 232 explainer explores how the regime will affect project economics and achieve its key objective of boosting US PV manufacturing.",
      "source": "PV Tech",
      "zh": "Section 232 explained: Will it boost US PV manufacturing?"
+    },
+    {
+     "title": "VIDEO: Choosing and negotiating with your BESS optimiser",
+     "link": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
+     "pubDate": "Thu, 03 Dec 2026 07:48:51 +0000",
+     "summary": "Energy-Storage.news proudly presents our sponsored webinar with Clean Horizon, 'Choosing and Negotiating with your BESS Optimiser'.",
+     "source": "Energy Storage News",
+     "zh": "VIDEO: Choosing and negotiating with your BESS optimiser"
+    },
+    {
+     "title": "Hawaii Imports Fuel to Supplement Its Lone Oil Refinery",
+     "link": "https://cleantechnica.com/2026/12/02/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery/",
+     "pubDate": "Thu, 03 Dec 2026 04:35:05 +0000",
+     "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren’t just critical for supplying the state—they also move transportation fuels between islands",
+     "source": "CleanTechnica",
+     "zh": "Hawaii Imports Fuel to Supplement Its Lone Oil Refinery"
     }
    ]
   },
@@ -1281,6 +1281,14 @@
    "total": 6,
    "items": [
     {
+     "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+     "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+     "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
+     "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeare",
+     "source": "SpaceNews",
+     "zh": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware"
+    },
+    {
      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
      "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
      "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
@@ -1401,22 +1409,6 @@
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
-     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
-     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
-    },
-    {
-     "title": "Latitude advances Zephyr second stage from factory to test stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
-     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Latitude advances Zephyr second stage from factory to test stand"
-    },
-    {
      "title": "Apple TV's 'Fraggle Rock: A Holiday Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
      "link": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
      "pubDate": "Wed, 02 Dec 2026 21:00:00 +0000",
@@ -1489,36 +1481,28 @@
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
+     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
+     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
     },
     {
-     "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-     "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
-     "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
-     "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonom",
-     "source": "SpaceNews",
-     "zh": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering"
+     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
+     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
     },
     {
-     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
-     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
-    },
-    {
-     "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-     "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-     "pubDate": "Mon, 30 Nov 2026 13:04:28 +0000",
-     "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy"
+     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
+     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
+     "source": "Spaceflight Now",
+     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
     }
    ]
   },
@@ -1737,6 +1721,22 @@
    "total": 18,
    "items": [
     {
+     "title": "Jensen Huang blames a \"complicated supply chain\" for Nvidia chips reaching China, says \"leakages\" happen \"down the road from our customers&apos; customer&apos;s customer\" (Rashi Shrivastava/Forbes)",
+     "link": "https://www.techmeme.com/261203/p51#a261203p51",
+     "pubDate": "Thu, 03 Dec 2026 13:25:01 -0500",
+     "summary": "Rashi Shrivastava / Forbes : Jensen Huang blames a &ldquo;complicated supply chain&rdquo; for Nvidia chips reaching China, says &ldquo;leakages&rdquo; happen &ldquo;down the road from our customers' customer's customer&rdquo; &nbsp; &mdash;&nbsp; Huang has long denied and downplayed that its top-tie",
+     "source": "Techmeme",
+     "zh": "Jensen Huang blames a \"complicated supply chain\" for Nvidia chips reaching China, says \"leakages\" happen \"down the road from our customers&apos; customer&apos;s customer\" (Rashi Shrivastava/Forbes)"
+    },
+    {
+     "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+     "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+     "pubDate": "Thu, 03 Dec 2026 18:00:00 +0000",
+     "summary": "Pillowfort will be available users aged 18 and above at launch",
+     "source": "TechCrunch",
+     "zh": "Google’s newest app is a collaborative game builder, Pillowfort"
+    },
+    {
      "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
      "link": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
      "pubDate": "Thu, 03 Dec 2026 17:43:34 +0000",
@@ -1815,14 +1815,6 @@
      "summary": "Mark Gurman / Bloomberg : An interview with Meta CTO Andrew Bosworth and designer Alan Dye, who joined from Apple, on Meta's &ldquo;thawing&rdquo; relationship with Apple, AI transition, and more &nbsp; &mdash;&nbsp; Meta Platforms Inc.'s historically contentious relationship with Apple Inc. is &ldq",
      "source": "Techmeme",
      "zh": "An interview with Meta CTO Andrew Bosworth and designer Alan Dye, who joined from Apple, on Meta&apos;s \"thawing\" relationship with Apple, AI transition, and more (Mark Gurman/Bloomberg)"
-    },
-    {
-     "title": "Jensen Huang says Nvidia&apos;s Tim Teter placed Megaspeed on a no-ship list in 2025 after it refused to let Nvidia inspect boxed servers during a site visit (Brody Ford/Bloomberg)",
-     "link": "https://www.techmeme.com/261203/p45#a261203p45",
-     "pubDate": "Thu, 03 Dec 2026 12:15:05 -0500",
-     "summary": "Brody Ford / Bloomberg : Jensen Huang says Nvidia's Tim Teter placed Megaspeed on a no-ship list in 2025 after it refused to let Nvidia inspect boxed servers during a site visit &nbsp; &mdash;&nbsp; Nvidia Corp. Chief Executive Officer Jensen Huang offered new details about how the company became su",
-     "source": "Techmeme",
-     "zh": "Jensen Huang says Nvidia&apos;s Tim Teter placed Megaspeed on a no-ship list in 2025 after it refused to let Nvidia inspect boxed servers during a site visit (Brody Ford/Bloomberg)"
     },
     {
      "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
@@ -1967,14 +1959,6 @@
      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
      "source": "WIRED",
      "zh": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt"
-    },
-    {
-     "title": "Motorola Signature 27 Review: Daring and Decadent",
-     "link": "https://www.wired.com/review/motorola-signature-27/",
-     "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
-     "summary": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
-     "source": "WIRED",
-     "zh": "Motorola Signature 27 Review: Daring and Decadent"
     }
    ]
   },
@@ -1984,6 +1968,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works",
+     "link": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
+     "pubDate": "Thu, 03 Dec 2026 18:25:11 +0000",
+     "summary": "iOS 27.2 introduced two main changes for Apple Photos , including a new feature that adds an invisible watermark when you use certain editing tools. Here’s how it works. more…",
+     "source": "9to5Mac",
+     "zh": "iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works"
+    },
     {
      "title": "Motorola Signature 27 in for review",
      "link": "https://www.gsmarena.com/motorola_signature_27_in_for_review-news-75758.php",
@@ -2161,14 +2153,6 @@
      "zh": "Apple announces The Morning Show season 5 release date"
     },
     {
-     "title": "M7 chip release date: Here’s the rumored timing and first products",
-     "link": "https://9to5mac.com/2026/12/03/m7-chip-release-date-heres-the-rumored-timing-and-first-products/",
-     "pubDate": "Thu, 03 Dec 2026 15:00:49 +0000",
-     "summary": "Apple just launched its first M6 products this fall, but reporting indicates the next-generation M7 chip will launch on an accelerated timeline. Here’s the expected M7 launch timing and first products. more…",
-     "source": "9to5Mac",
-     "zh": "M7 chip release date: Here’s the rumored timing and first products"
-    },
-    {
      "title": "Apple faces iPhone Duo screen and repair parts shortages, says Gurman",
      "link": "https://www.gsmarena.com/apple_faces_iphone_duo_screen_and_repair_parts_shortages_says_gurman-news-75752.php",
      "pubDate": "Thu, 03 Dec 2026 15:41:02 +0100",
@@ -2233,6 +2217,46 @@
    "total": 13,
    "items": [
     {
+     "title": "These 20 S&P 500 stocks performed best since October's peak",
+     "link": "https://seekingalpha.com/news/4679267-these-20-sp-500-stocks-performed-best-since-octobers-peak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 13:28:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "These 20 S&P 500 stocks performed best since October's peak"
+    },
+    {
+     "title": "Warren accuses Nvidia's Huang of lying to American people and investors",
+     "link": "https://seekingalpha.com/news/4679189-warren-accuses-nvidias-huang-of-lying-to-american-people-and-investors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 13:18:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Warren accuses Nvidia's Huang of lying to American people and investors"
+    },
+    {
+     "title": "Conagra and Kraft Heinz lead most-shorted consumer staples stocks above $2B",
+     "link": "https://seekingalpha.com/news/4678542-conagra-and-kraft-heinz-lead-most-shorted-consumer-staples-stocks-above-2b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 13:15:16 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Conagra and Kraft Heinz lead most-shorted consumer staples stocks above $2B"
+    },
+    {
+     "title": "Several US stock exchanges are set to start 23/5 trading on Dec. 6",
+     "link": "https://seekingalpha.com/news/4679224-several-us-stock-exchanges-are-set-to-start-235-trading-on-dec-6?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 13:15:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Several US stock exchanges are set to start 23/5 trading on Dec. 6"
+    },
+    {
+     "title": "Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing",
+     "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 18:12:57 GMT",
+     "summary": "CEO faces questions over relationship with suspected Chinese spy in Senate testimony",
+     "source": "Financial Times",
+     "zh": "Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing"
+    },
+    {
      "title": "BTIG sees limited upside for stocks as yields climb",
      "link": "https://seekingalpha.com/news/4679263-btig-sees-limited-upside-for-stocks-as-yields-climb?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 13:10:52 -0500",
@@ -2247,38 +2271,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Beta Bionics gains as FDA clears insulin dosing algorithm"
-    },
-    {
-     "title": "BlackBerry's latest advance marks the eighth consecutive day of gains",
-     "link": "https://seekingalpha.com/news/4679248-blackberrys-latest-advance-marks-the-eighth-consecutive-day-of-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 13:05:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BlackBerry's latest advance marks the eighth consecutive day of gains"
-    },
-    {
-     "title": "Victoria's Secret forecasts Q4 net sales of $2.39B-$2.43B while winding down Adore Me",
-     "link": "https://seekingalpha.com/news/4679261-victorias-secret-forecasts-q4-net-sales-of-2_39b-2_43b-while-winding-down-adore-me?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 13:02:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Victoria's Secret forecasts Q4 net sales of $2.39B-$2.43B while winding down Adore Me"
-    },
-    {
-     "title": "Build-A-Bear outlines $475M-$490M FY2026 revenue range as direct-to-consumer trends stay weak into Q4",
-     "link": "https://seekingalpha.com/news/4679260-build-a-bear-outlines-475m-490m-fy2026-revenue-range-as-direct-to-consumer-trends-stay-weak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 13:02:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Build-A-Bear outlines $475M-$490M FY2026 revenue range as direct-to-consumer trends stay weak into Q4"
-    },
-    {
-     "title": "Amazon banning AI toys that discuss dangerous and inappropriate topics with children",
-     "link": "https://seekingalpha.com/news/4679247-amazon-banning-ai-toys-that-discuss-dangerous-and-inappropriate-topics-with-children?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 13:02:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Amazon banning AI toys that discuss dangerous and inappropriate topics with children"
     },
     {
      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
@@ -2425,22 +2417,6 @@
      "zh": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S."
     },
     {
-     "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
-     "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
-     "pubDate": "Thu, 03 Dec 2026 17:08:20 GMT",
-     "summary": "Circle, Coinbase and Strategy slump on threat to digital asset infrastructure",
-     "source": "Financial Times",
-     "zh": "Bitcoin tumbles as NSA warning sparks crypto security fears"
-    },
-    {
-     "title": "Jensen Huang admits affair with Nvidia employee in fiery Senate hearing",
-     "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?syn-25a6b1a6=1",
-     "pubDate": "Thu, 03 Dec 2026 16:59:53 GMT",
-     "summary": "CEO faces questions over alleged affair with suspected Chinese spy in Senate testimony",
-     "source": "Financial Times",
-     "zh": "Jensen Huang admits affair with Nvidia employee in fiery Senate hearing"
-    },
-    {
      "title": "黄仁勋出席美国参议院听证会",
      "link": "http://finance.eastmoney.com/news/1351,202612043946946725.html",
      "pubDate": "Fri, 04 Dec 2026 00:29:05 +0800",
@@ -2471,6 +2447,14 @@
      "summary": "美国服务业11月扩张速度意外加快，需求端表现强劲，投入成本压力则有所缓和。ISM服务业指数升至九个月高位，新订单增长创近五年最快，显示在企业成本仍处高位的情况下，美国服务业需求依然保持韧性。 美国供应管理协会（ISM）周四公布的数据显示，11月服务业指数升至55.8，较10月的54.5上升1.3点，不仅高于市场预期，也创下今年2月以来最高水平。 需求指标进一步走强。新订单增长加速至近五年来最快水平，商业活动指数升至三个月高位。与此同时，ISM支付价格指数降至6月以来最低水平，显示燃料价格回落正在缓解企业部分成本压力。 不过，企业招聘仍显谨慎，服务业就业分项上月出现收缩。另一项调查也显示增长势头",
      "source": "华尔街见闻",
      "zh": "美国11月ISM服务业创九个月最快增速：订单创近五年最强增长，价格压力缓解"
+    },
+    {
+     "title": "Stripe launches managed stablecoin card programme",
+     "link": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Thu, 03 Dec 2026 15:25:00 GMT",
+     "summary": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance.",
+     "source": "Finextra",
+     "zh": "Stripe launches managed stablecoin card programme"
     }
    ]
   },

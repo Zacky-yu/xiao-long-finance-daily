@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-03T12:29:19.215Z",
+  "generatedAt": "2026-12-03T12:49:17.901Z",
   "count": 40,
   "items": [
+    {
+      "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
+      "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+      "pubDate": "Thu, 03 Dec 2026 12:40:00 GMT",
+      "content": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+      "source": "FED",
+      "category": "美联储"
+    },
+    {
+      "title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
+      "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
+      "pubDate": "Thu, 03 Dec 2026 12:28:00 GMT",
+      "content": "Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
+      "source": "US",
+      "category": "半导体"
+    },
     {
       "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
       "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
@@ -65,22 +81,6 @@
       "content": "“I’ve read that this strategy is not always as successful as it sounds.”",
       "source": "US",
       "category": "全球综合"
-    },
-    {
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "pubDate": "Thu, 03 Dec 2026 03:30:00 GMT",
-      "content": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-      "source": "US",
-      "category": "全球综合"
-    },
-    {
-      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-      "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-      "pubDate": "Thu, 03 Dec 2026 01:05:00 GMT",
-      "content": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-      "source": "US",
-      "category": "美股市场"
     },
     {
       "title": "Jobless claims fall to lowest level since mid-May",

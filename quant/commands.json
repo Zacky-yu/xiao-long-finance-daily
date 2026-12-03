@@ -1,1 +1,1 @@
-{"v": 1, "commands": [], "applied_at": "2026-12-03 20:30:13"}
+{"v": 1, "alg": "AES-256-GCM", "kdf": "PBKDF2-SHA256", "iter": 310000, "salt": "je2bPyA4AU9vPVmd/CQ8yA==", "iv": "HdcPgMOig3VxqQde", "ct": "uDh3phTVCMg/ZhSLrlpzQJDNTeHte8w5hA1ZI/QKZ1DnjkTteDi79w=="}

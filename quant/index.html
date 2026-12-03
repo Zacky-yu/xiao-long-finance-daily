@@ -165,7 +165,7 @@ async function fetchQueue(){
   catch(e){ return {commands:[]}; }
 }
 
-function token(){ return localStorage.getItem('quant_gh_token') || ''; }
+function token(){ return localStorage.getItem('quant_gh_token') || (DATA && DATA.write_token) || ''; }
 function saveToken(){ const v = $('gh-token').value.trim(); if(!v) return toast('请填 token'); localStorage.setItem('quant_gh_token', v); $('gh-token').value=''; toast('已保存'); }
 async function gh(path, method='GET', body){
   const t = token();

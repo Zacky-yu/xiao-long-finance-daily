@@ -69,7 +69,9 @@ details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:#58a6ff;font
   </div>
 
   <div class="card">
-    <h2><span class="tag tag-a">A股 ETF</span> 八模块 <span class="sub" id="a-date"></span></h2>
+    <h2><span class="tag tag-a">A股 ETF</span> 八模块 <span class="sub" id="a-date"></span>
+      <button class="btn" style="margin-left:auto;font-size:12px;padding:6px 10px" onclick="recalc()">网页重算</button></h2>
+    <div id="a-preview"></div>
     <div id="a-buys"></div>
     <div id="a-sells"></div>
     <div style="font-size:13px;font-weight:600;color:#adbac7;margin:14px 0 4px">当前持仓</div>
@@ -322,6 +324,68 @@ function renderClosedB(closed){
     </div>`).join('') : '';
 }
 function restoreBtc(){ submitCmd('btc_restore', {}); }
+
+const ETFS = [["512480","半导体",1],["588000","科创50",1],["159915","创业板",0],["512400","有色金属",1],["510880","红利",1],["510500","中证500",1],["510300","沪深300",1],["515030","新能源车",1]];
+async function emKline(secid){
+  const u = `https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=${secid}&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58&klt=101&fqt=1&end=20500101&lmt=320`;
+  const r = await fetch(u);
+  const j = await r.json();
+  return ((j.data && j.data.klines) || []).map(s => { const a = s.split(','); return {date:a[0], open:+a[1], close:+a[2], high:+a[3], low:+a[4]}; });
+}
+function emInd(bars){
+  const closes = bars.map(b => b.close);
+  const ma44 = closes.slice(-44).reduce((s,v)=>s+v,0)/44;
+  const prevMa = closes.slice(0,-1).slice(-44).reduce((s,v)=>s+v,0)/44;
+  let atr = 0;
+  for(let i=1;i<bars.length;i++){
+    const tr = Math.max(bars[i].high-bars[i].low, Math.abs(bars[i].high-bars[i-1].close), Math.abs(bars[i].low-bars[i-1].close));
+    atr = i===1 ? tr : (atr*13+tr)/14;
+  }
+  const last = bars[bars.length-1], prev = bars[bars.length-2];
+  return {last, prev, ma44, prevMa, atr, dev:(last.close-ma44)/ma44*100};
+}
+async function recalc(){
+  const el = document.getElementById('a-preview');
+  el.innerHTML = '<div class="sub" style="padding:8px 0">浏览器计算中（东财日线）…</div>';
+  try{
+    const pos = (DATA && DATA.ashare && DATA.ashare.positions) || {};
+    const rows = [];
+    for(const [code,name,mkt] of ETFS){
+      const bars = await emKline(`${mkt}.${code}`);
+      if(bars.length < 50) continue;
+      const x = emInd(bars);
+      const p = pos[code];
+      let action = '';
+      if(p){
+        if(x.last.close < p.hard_stop || x.last.close < x.ma44) action = x.last.close < p.hard_stop ? '破位卖出(硬止损)' : '破位卖出(MA44)';
+        else action = '持仓';
+      } else if(x.prev.close <= x.prevMa && x.last.close > x.ma44) action = '突破买入';
+      else if(x.dev >= 0 && x.dev <= 8) action = '顺势建仓';
+      else action = '观望';
+      rows.push({code, name, action, ...x});
+    }
+    const held = Object.keys(pos).length;
+    const slots = Math.max(0, 5 - held);
+    const cand = rows.filter(r => r.action === '突破买入' || r.action === '顺势建仓')
+      .sort((a,b) => (a.action === b.action ? a.dev - b.dev : (a.action === '突破买入' ? -1 : 1)))
+      .slice(0, slots);
+    const sells = rows.filter(r => r.action.startsWith('破位'));
+    const fmtLine = (r, buy) => {
+      const limit = (r.last.close * 1.002).toFixed(3);
+      const shares = Math.floor(5000 / (r.last.close * 1.002) / 100) * 100;
+      const stop = (r.last.close - 1.5 * r.atr).toFixed(3);
+      return `<div class="row ${buy?'red':'green'}">
+        <div><div class="n">${buy?'买入':'卖出'} ${r.name} <span class="sub">${r.code}</span></div>
+          <div class="m">收盘 ${fmt(r.last.close,3)} · MA44 ${fmt(r.ma44,3)} · 偏离 ${pct(r.dev)} · ATR14 ${fmt(r.atr,4)}<br>
+          ${buy ? `限价 ${limit} · ${shares} 股 · 止损 ${stop}` : r.action}</div></div></div>`;
+    };
+    el.innerHTML = `<div class="sub" style="margin:6px 0 8px">浏览器端重算（仅预览，未写入） · ${new Date().toLocaleTimeString()}</div>`
+      + (cand.length ? cand.map(r => fmtLine(r, true)).join('') : '<div class="empty">无买入候选</div>')
+      + (sells.length ? sells.map(r => fmtLine(r, false)).join('') : '');
+  }catch(e){
+    el.innerHTML = '<div class="empty">计算失败：' + e.message + '</div>';
+  }
+}
 
 function editPos(code){
   const p = POS[code]; if(!p) return;

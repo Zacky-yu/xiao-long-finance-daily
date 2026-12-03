@@ -151,6 +151,16 @@ async function fetchState(){
   return decryptJSON(await r.json(), PASS);
 }
 async function fetchQueue(){
+  // 优先走 GitHub API（不受 Pages CDN 缓存影响）
+  try{
+    if(token()){
+      const info = await gh('quant/commands.json');
+      if(info && info.content){
+        const raw = atob(String(info.content).replace(/\s/g,''));
+        return await decryptJSON(JSON.parse(raw), PASS);
+      }
+    }
+  }catch(e){ /* 404 或权限不足，回退 Pages */ }
   try{ const r = await fetch('commands.json?_=' + Date.now(), {cache:'no-store'}); if(!r.ok) return {commands:[]}; return await decryptJSON(await r.json(), PASS); }
   catch(e){ return {commands:[]}; }
 }

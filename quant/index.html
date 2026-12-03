@@ -201,9 +201,11 @@ async function submitCmd(type, payload){
   }catch(e){ toast('提交失败：' + e.message); if(String(e.message).includes('Token')) $('token-box').open = true; }
 }
 
+let POS = {};
 function renderAshare(a){
   $('a-date').textContent = '信号日 ' + (a.signal_date || '--');
   const buys = a.pending_buys || [], sells = a.pending_sells || [], pos = a.positions || {};
+  POS = pos;
   $('a-buys').innerHTML = buys.length ? buys.map(x => `
     <div class="row red">
       <div><div class="n">买入 ${x.name} <span class="sub">${x.code}</span></div>
@@ -222,12 +224,12 @@ function renderAshare(a){
 
   const codes = Object.keys(pos);
   $('a-pos').innerHTML = codes.length ? `<table><tr><th>模块</th><th>股数</th><th>成本</th><th>硬止损</th><th></th></tr>` +
-    codes.map(c => { const p = pos[c]; return `<tr>
+    codes.map(c => { const p = pos[c]; return `<tr data-code="${c}">
       <td>${p.name||c}<div class="sub">${c}</div></td>
       <td>${fmt(p.shares,0)}</td>
       <td>${fmt(p.entry_price,3)}</td>
       <td class="down">${fmt(p.hard_stop,3)}</td>
-      <td><button class="btn" onclick="closePos('${c}')">平仓</button></td></tr>`; }).join('') + '</table>'
+      <td><button class="btn" onclick="editPos('${c}')">编辑</button> <button class="btn" onclick="closePos('${c}')">平仓</button></td></tr>`; }).join('') + '</table>'
     : '<div class="empty">当前空仓</div>';
 }
 
@@ -243,9 +245,9 @@ function renderBtc(b){
 
   if (b.in_position) {
     $('b-body').innerHTML = `<div class="row">
-      <div><div class="n">持仓 ${fmt(b.qty,4)} BTC</div>
-      <div class="m">成本 ${fmt(b.entry_price)} · 硬止损 ${fmt(b.hard_stop)}<br>入场 ${b.entry_date||'--'}</div></div>
-      <div><button class="btn" onclick="btcClose()">清仓重置</button></div></div>`;
+      <div><div class="n">持仓 <input class="num" id="be-qty" type="number" step="0.0001" value="${b.qty}"> BTC</div>
+      <div class="m">成本 <input class="num" id="be-price" type="number" step="0.01" value="${b.entry_price}"> · 硬止损 <input class="num" id="be-stop" type="number" step="0.01" value="${b.hard_stop}"><br>入场 ${b.entry_date||'--'}</div></div>
+      <div><button class="btn btn-green" onclick="saveBtcEdit()">保存修改</button> <button class="btn" onclick="btcClose()">清仓</button></div></div>`;
   } else {
     const p = b.pending_buy;
     const ref = p ? p.ref_price : (b.latest_close||0);
@@ -295,6 +297,28 @@ async function unlock(pass){
   }catch(e){ $('err').textContent = '口令错误，或数据还没同步'; }
 }
 function logout(){ localStorage.removeItem('quant_pass'); PASS=''; $('gate').style.display='block'; $('app').style.display='none'; $('pass').value=''; }
+
+function editPos(code){
+  const p = POS[code]; if(!p) return;
+  const tr = document.querySelector(`tr[data-code="${code}"]`); if(!tr) return;
+  tr.innerHTML = `<td>${p.name||code}<div class="sub">${code}</div></td>
+    <td><input class="num" id="e-shares-${code}" type="number" step="100" value="${p.shares}"></td>
+    <td><input class="num" id="e-price-${code}" type="number" step="0.001" value="${p.entry_price}"></td>
+    <td><input class="num" id="e-stop-${code}" type="number" step="0.001" value="${p.hard_stop}"></td>
+    <td><button class="btn btn-green" onclick="savePos('${code}')">保存</button> <button class="btn" onclick="refresh()">取消</button></td>`;
+}
+function savePos(code){
+  const shares = parseFloat(document.getElementById('e-shares-'+code).value) || 0;
+  const price = parseFloat(document.getElementById('e-price-'+code).value) || 0;
+  const hard_stop = parseFloat(document.getElementById('e-stop-'+code).value) || 0;
+  submitCmd('ashare_edit', {code, shares, price, hard_stop});
+}
+function saveBtcEdit(){
+  const entry_price = parseFloat(document.getElementById('be-price').value) || 0;
+  const qty = parseFloat(document.getElementById('be-qty').value) || 0;
+  const hard_stop = parseFloat(document.getElementById('be-stop').value) || 0;
+  submitCmd('btc_edit', {entry_price, qty, hard_stop});
+}
 
 function fill(code){ const v = parseFloat($('buy-'+code).value); if(!v) return toast('请填成交价'); submitCmd('ashare_fill', {code, price:v}); }
 function sell(code){ if(!confirm('确认已卖出 '+code+' ？')) return; submitCmd('ashare_sell', {code}); }

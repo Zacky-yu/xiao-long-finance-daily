@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/4 06:12:14",
+ "generated_at": "2026/12/4 06:32:21",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+     "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+     "pubDate": "Thu, 03 Dec 2026 22:22:38 +0000",
+     "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+     "source": "TechCrunch AI",
+     "zh": "Vibe-coding startups look to advertising for growth, but spam risks loom"
+    },
     {
      "title": "The most important indicator in AI hasn’t turned red yet",
      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
@@ -72,14 +80,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Hugging Face",
      "zh": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
-    },
-    {
-     "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-     "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-     "pubDate": "Thu, 03 Dec 2026 15:48:02 +0000",
-     "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-     "source": "TechCrunch AI",
-     "zh": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
     },
     {
      "title": "手机市场，即将跌掉一个“小米”",
@@ -506,6 +506,30 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "MassRobotics opens applications for 2027 Physical AI Fellowship",
+     "link": "https://roboticsandautomationnews.com/2026/12/03/massrobotics-opens-applications-for-2027-physical-ai-fellowship/108006/",
+     "pubDate": "Thu, 03 Dec 2026 22:28:49 +0000",
+     "summary": "MassRobotics, in collaboration with Amazon Web Services (AWS) and Nvidia Inception, has opened applications for the third cohort of its Physical AI Fellowship, a program designed to accelerate the development and commercialization of robotics and physical AI technologies. The virtual program will ru",
+     "source": "Robotics & Automation",
+     "zh": "MassRobotics opens applications for 2027 Physical AI Fellowship"
+    },
+    {
+     "title": "PIA Automation and Siemens test humanoid robot on live production line",
+     "link": "https://roboticsandautomationnews.com/2026/12/03/pia-automation-and-siemens-test-humanoid-robot-on-live-production-line/108003/",
+     "pubDate": "Thu, 03 Dec 2026 22:21:17 +0000",
+     "summary": "PIA Automation is working with Siemens to test AI-powered humanoid robotics under real-world manufacturing conditions at the German industrial technology giant’s Amberg plant, with the aim of achieving full industrial readiness in the first half of 2027. The joint proof-of-concept project involves i",
+     "source": "Robotics & Automation",
+     "zh": "PIA Automation and Siemens test humanoid robot on live production line"
+    },
+    {
+     "title": "Palladyne AI tests autonomous collaboration of 300 drones in simulation",
+     "link": "https://roboticsandautomationnews.com/2026/12/03/palladyne-ai-tests-autonomous-collaboration-of-300-drones-in-simulation/108000/",
+     "pubDate": "Thu, 03 Dec 2026 22:10:37 +0000",
+     "summary": "Palladyne AI, a US-based developer of autonomous systems software, says its SwarmOS collaborative autonomy platform has enabled 300 simulated drones to operate as a single team, setting a new internal record for the company. The test was conducted in a real-time, physics-based simulation, with each ",
+     "source": "Robotics & Automation",
+     "zh": "Palladyne AI tests autonomous collaboration of 300 drones in simulation"
+    },
+    {
      "title": "SICK sensors help AND&OR develop scalable mobile robotics solutions",
      "link": "https://roboticsandautomationnews.com/2026/12/03/sick-sensors-help-andor-develop-scalable-mobile-robotics-solutions/107997/",
      "pubDate": "Thu, 03 Dec 2026 22:04:33 +0000",
@@ -536,30 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "Boston Dynamics says its Stretch warehouse robots have autonomously unloaded more than 50 million boxes across commercial customer sites, marking a major milestone in the adoption of logistics automation. The company’s global fleet of Stretch robots is now unloading approximately 800,000 cases a wee",
      "source": "Robotics & Automation",
      "zh": "Boston Dynamics says its Stretch robots have autonomously unloaded 50 million boxes"
-    },
-    {
-     "title": "PlusAI and T2 partner to bring Level 4 autonomous trucks to Japan",
-     "link": "https://roboticsandautomationnews.com/2026/12/03/plusai-and-t2-partner-to-bring-level-4-autonomous-trucks-to-japan/107988/",
-     "pubDate": "Thu, 03 Dec 2026 19:07:17 +0000",
-     "summary": "Autonomous driving technology company PlusAI has signed a major commercial agreement with Japanese autonomous trucking company T2 to bring Level 4 self-driving trucks to Japan’s highways and establish one of the country’s largest autonomous trucking networks. Under the agreement, T2, which is backed",
-     "source": "Robotics & Automation",
-     "zh": "PlusAI and T2 partner to bring Level 4 autonomous trucks to Japan"
-    },
-    {
-     "title": "LG to unveil bipedal humanoid robot CLOiD at CES 2027",
-     "link": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985/",
-     "pubDate": "Thu, 03 Dec 2026 17:29:09 +0000",
-     "summary": "LG Electronics is set to unveil a bipedal version of its CLOiD humanoid robot at CES 2027 in Las Vegas, as the South Korean electronics giant expands its ambitions in robotics and physical artificial intelligence. The company will introduce the robot during its LG World Premiere press conference on ",
-     "source": "Robotics & Automation",
-     "zh": "LG to unveil bipedal humanoid robot CLOiD at CES 2027"
-    },
-    {
-     "title": "All3 unveils Mantis construction robot ahead of commercial launch in Germany",
-     "link": "https://roboticsandautomationnews.com/2026/12/03/all3-unveils-mantis-construction-robot-ahead-of-commercial-launch-in-germany/107976/",
-     "pubDate": "Thu, 03 Dec 2026 11:29:14 +0000",
-     "summary": "British robotics and physical AI company All3 is planning to introduce its autonomous construction robot, Mantis, to commercial building sites in Germany in 2027, marking a significant step towards the automation of on-site building assembly. The company showcased the robot at a launch event in Lond",
-     "source": "Robotics & Automation",
-     "zh": "All3 unveils Mantis construction robot ahead of commercial launch in Germany"
     },
     {
      "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
@@ -634,6 +634,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Capital One is offering 25% back on an Electrify America charge",
+     "link": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/",
+     "pubDate": "Thu, 03 Dec 2026 22:22:04 +0000",
+     "summary": "If you carry a Capital One credit card, your next Electrify America fast-charging stop could cost a little less. Eligible cardholders can get 25% back on one charging session through February 28, 2027. On a $30 charge, that’s $7.50 back as a statement credit. more…",
+     "source": "Electrek",
+     "zh": "Capital One is offering 25% back on an Electrify America charge"
+    },
+    {
      "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
      "link": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/",
      "pubDate": "Thu, 03 Dec 2026 21:59:06 +0000",
@@ -688,14 +696,6 @@ window.INDUSTRY_DATA = {
      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
      "source": "TechCrunch Transport",
      "zh": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain"
-    },
-    {
-     "title": "EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more",
-     "link": "https://electrek.co/2026/12/03/ecoflow-cyber-week-sale-titan-5000-station-anker-s4-4-cam-kit-display-ego-more/",
-     "pubDate": "Thu, 03 Dec 2026 19:00:00 +0000",
-     "summary": "EcoFlow is leading the Green Deals pack today, with its Cyber Week Power Station Sale front and center, complete with FREE gifts and bonus extra savings on purchases. Among the lineup, you can find the new TITAN 5000 Whole-Home Power Station down at a $3,039 low , and plenty more options starting fr",
-     "source": "Electrek",
-     "zh": "EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more"
     },
     {
      "title": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
@@ -1306,6 +1306,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years"
     },
     {
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+    },
+    {
      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
      "pubDate": "Thu, 03 Dec 2026 20:54:01 +0000",
@@ -1434,6 +1442,22 @@ window.INDUSTRY_DATA = {
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
+    },
+    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1482,28 +1506,20 @@ window.INDUSTRY_DATA = {
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
-     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
+     "title": "Starship V3 build and test timelines point toward rapid cadence",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
+     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     },
     {
-     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
-     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
-    },
-    {
-     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
-     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
-     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
-     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
-     "source": "Spaceflight Now",
-     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
+     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
+     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
     }
    ]
   },
@@ -1513,6 +1529,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+     "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+     "pubDate": "Thu, 03 Dec 2026 17:14:03 -0500",
+     "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+     "source": "BleepingComputer",
+     "zh": "Fake Meta Ads Manager apps in App Store stole Facebook accounts"
+    },
     {
      "title": "American Bar Association battles AI-powered cyberattack",
      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
@@ -1594,6 +1618,22 @@ window.INDUSTRY_DATA = {
      "zh": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware"
     },
     {
+     "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+     "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+     "pubDate": "Thu, 03 Dec 2026 16:51:28 +0000",
+     "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt"
+    },
+    {
+     "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+     "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+     "pubDate": "Thu, 03 Dec 2026 16:04:12 +0000",
+     "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "GitHub History Exposes Two Years of Chinese Espionage Orders"
+    },
+    {
      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
      "pubDate": "Thu, 03 Dec 2026 10:01:11 -0500",
@@ -1618,12 +1658,36 @@ window.INDUSTRY_DATA = {
      "zh": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension"
     },
     {
-     "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-     "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-     "pubDate": "Thu, 03 Dec 2026 08:30:00 -0500",
-     "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-     "source": "BleepingComputer",
-     "zh": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft"
+     "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+     "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+     "pubDate": "Thu, 03 Dec 2026 13:51:00 +0000",
+     "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography"
+    },
+    {
+     "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+     "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+     "pubDate": "Thu, 03 Dec 2026 12:23:15 +0000",
+     "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO"
+    },
+    {
+     "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+     "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+     "pubDate": "Thu, 03 Dec 2026 12:13:50 +0000",
+     "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Django Patches ‘Django4Shell’ Flaw Leading to RCE"
+    },
+    {
+     "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+     "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+     "pubDate": "Thu, 03 Dec 2026 12:01:49 +0000",
+     "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Accenture Responds to INC Ransomware Group’s Data Theft Claims"
     },
     {
      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
@@ -1674,6 +1738,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Jensen Huang’s Story Keeps Changing",
+     "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+     "pubDate": "Thu, 03 Dec 2026 22:13:08 +0000",
+     "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+     "source": "WIRED",
+     "zh": "Jensen Huang’s Story Keeps Changing"
+    },
+    {
+     "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+     "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+     "pubDate": "Thu, 03 Dec 2026 22:10:01 +0000",
+     "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+     "source": "TechCrunch",
+     "zh": "US banks are sharing Social Security numbers with advertising giants Reddit and X"
+    },
+    {
      "title": "Sources: Waymo is in talks for a ~$500M employee tender offer at a ~$140B valuation, up from $126B in February; Blackstone and Sequoia may co-lead the tender (Bloomberg)",
      "link": "https://www.techmeme.com/261203/p63#a261203p63",
      "pubDate": "Thu, 03 Dec 2026 17:05:01 -0500",
@@ -1688,6 +1768,14 @@ window.INDUSTRY_DATA = {
      "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
      "source": "TechCrunch",
      "zh": "Cognition reaches $78B valuation just 3 months after hitting $48B"
+    },
+    {
+     "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+     "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+     "pubDate": "Thu, 03 Dec 2026 21:41:18 +0000",
+     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 24 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous"
     },
     {
      "title": "Sources: Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6M loan the robot soldier startup made to Pathak (Hugh Son/CNBC)",
@@ -1717,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives (Cecilia D&apos;Anastasio/Bloomberg)",
      "link": "https://www.techmeme.com/261203/p61#a261203p61",
      "pubDate": "Thu, 03 Dec 2026 16:30:04 -0500",
-     "summary": "Cecilia D'Anastasio / Bloomberg : Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives &nbsp; &mdash;&nbsp; Amazon.com Inc.'s Twitch announced its new chief executive officer will be Stephen Gillett, a tech-ind",
+     "summary": "Cecilia D'Anastasio / Bloomberg : Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives &nbsp; &mdash;&nbsp; Amazon.com Inc.'s Twitch named Stephen Gillett, a tech-industry veteran with an interest in video game",
      "source": "Techmeme",
      "zh": "Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives (Cecilia D&apos;Anastasio/Bloomberg)"
     },
@@ -1733,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Redmond WA Police secretly implemented AI mass surveillance",
      "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
      "pubDate": "Thu, 03 Dec 2026 20:58:47 +0000",
-     "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 53 # Comments: 18",
+     "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 119 # Comments: 71",
      "source": "Hacker News",
      "zh": "Redmond WA Police secretly implemented AI mass surveillance"
     },
@@ -1765,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
      "pubDate": "Thu, 03 Dec 2026 20:30:54 +0000",
-     "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 38 # Comments: 11",
+     "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 65 # Comments: 14",
      "source": "Hacker News",
      "zh": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
     },
@@ -1781,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Vitalik Buterin: How to hard-fork to save most funds in a quantum emergency (2024)",
      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
      "pubDate": "Thu, 03 Dec 2026 20:15:19 +0000",
-     "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 71 # Comments: 16",
+     "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 84 # Comments: 20",
      "source": "Hacker News",
      "zh": "Vitalik Buterin: How to hard-fork to save most funds in a quantum emergency (2024)"
     },
@@ -1789,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
      "pubDate": "Thu, 03 Dec 2026 20:12:29 +0000",
-     "summary": "Article URL: https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/ Comments URL: https://news.ycombinator.com/item?id=50751730 Points: 31 # Comments: 8",
+     "summary": "Article URL: https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/ Comments URL: https://news.ycombinator.com/item?id=50751730 Points: 43 # Comments: 11",
      "source": "Hacker News",
      "zh": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules"
     },
@@ -1821,17 +1909,9 @@ window.INDUSTRY_DATA = {
      "title": "NixOS 26.11",
      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
      "pubDate": "Thu, 03 Dec 2026 19:24:34 +0000",
-     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 214 # Comments: 82",
+     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 242 # Comments: 99",
      "source": "Hacker News",
      "zh": "NixOS 26.11"
-    },
-    {
-     "title": "YouTube TV’s base plan price is increasing by $7",
-     "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-     "pubDate": "Thu, 03 Dec 2026 19:10:41 +0000",
-     "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
-     "source": "TechCrunch",
-     "zh": "YouTube TV’s base plan price is increasing by $7"
     },
     {
      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
@@ -1848,14 +1928,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 距离吉利和蔚来正式敲定充换电合作，刚好过去两个月。 12月1日的蔚来三季报电话会上，李斌给这笔交易补上了最关键的一块拼图：按当前开发进度，吉利预计在2027年推出兼容蔚来换电网络的个人消费车型。 往前推两个月，9月28日，吉利控股集团与蔚来正式敲定充换电合作。吉利拿出旗下易易互联100%股权，外加6.4亿元现金，认购蔚来能源30%股权，将后者投后估值定在约160亿元。 另一边，蔚来中国出资认购吉利旗下浩瀚能源10%股权，浩瀚能源再以这笔资金买下蔚来部分充电资产。 此前两年，蔚来与多家车企签过换电框架协议，资本市场大多反应平淡。缺少股权绑定",
      "source": "虎嗅",
      "zh": "2027年吉利车型正式入网，蔚来换电终于迎来第一个外部大客户"
-    },
-    {
-     "title": "Flux 3.1 Image",
-     "link": "https://bfl.ai/blog/flux-3-1",
-     "pubDate": "Thu, 03 Dec 2026 18:30:20 +0000",
-     "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 54 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "Flux 3.1 Image"
     },
     {
      "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
@@ -1904,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 3 日消息，英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 Arc Pro B65 核心配置的基础上，提高了图形频率和功耗上限，以提供更高的图形及 AI 推理性能。 英特尔 Arc Pro B65 Super 最高速频率达 2.75GHz，高于标准版 Arc Pro B65 的 2.4GHz；功耗上限（TBP）则从 200W 提升至 260W。 核心硬件方面，该显卡配备 20 个 X e 2 核心和 32GB GDDR6 显存，显存带宽最高可达 608GB/s，与标准版 Arc Pro B65 保持一致。 英特尔表示，提高图形频率后，",
      "source": "IT之家",
      "zh": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz"
-    },
-    {
-     "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
-     "link": "https://www.ithome.com/1/036/668.htm",
-     "pubDate": "Thu, 03 Dec 2026 15:45:56 GMT",
-     "summary": "IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布， 绿联 NAS 私有云正式接入鸿蒙生态，移动端 &amp; 电脑端均可搜索下载「绿联云」应用 ，适配 HarmonyOS NEXT 6.1.1 (24) 及以上系统。 绿联官方表示： HarmonyOS NEXT 被称为“纯血鸿蒙”，从内核到应用框架均为自研 。其他生态的应用要在其中运行的话，需要面向鸿蒙体系重新开发，或是采用过渡方案，选择卓易通作为中转，打造安卓兼容运行环境。 在接入鸿蒙生态之前，不少鸿蒙用户用的就是卓易通版本绿联云。因此，最初规划绿联云鸿蒙版的时候，曾考虑过简单方案：做一个套件，补足卓易通版本覆盖不到的痛点即可",
-     "source": "IT之家",
-     "zh": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统"
     }
    ]
   },
@@ -1922,12 +1986,36 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Spotify is working on 14 custom app icons, and some could change with the sun",
+     "link": "https://www.androidauthority.com/spotify-custom-icons-3742817/",
+     "pubDate": "Thu, 03 Dec 2026 22:07:51 +0000",
+     "summary": "Unfortunately, these might be restricted to Premium subscribers.",
+     "source": "Android Authority",
+     "zh": "Spotify is working on 14 custom app icons, and some could change with the sun"
+    },
+    {
      "title": "Finalist: A paper-inspired daily planner that combines tasks, calendar, habits, more",
      "link": "https://9to5mac.com/2026/12/03/finalist-a-paper-inspired-daily-planner-that-combines-tasks-calendar-habits-more/",
      "pubDate": "Thu, 03 Dec 2026 22:00:55 +0000",
      "summary": "Finalist has everything a paper planner offers, and adds everything that paper can’t do. And with version 4.3, available now on the App Store, the app introduces more powerful habit tracking, new planning layouts, and smarter scheduling features. Here’s a closer look. more…",
      "source": "9to5Mac",
      "zh": "Finalist: A paper-inspired daily planner that combines tasks, calendar, habits, more"
+    },
+    {
+     "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
+     "link": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/",
+     "pubDate": "Thu, 03 Dec 2026 21:58:26 +0000",
+     "summary": "If only the real ones were this easy to make.",
+     "source": "Engadget",
+     "zh": "Dune 3 is getting an IMAX projector-shaped popcorn bucket"
+    },
+    {
+     "title": "Apple Music Replay, iOS 27.3 beta 3, Ask9to5Mac",
+     "link": "https://9to5mac.com/2026/12/03/happy-hour-619/",
+     "pubDate": "Thu, 03 Dec 2026 21:57:00 +0000",
+     "summary": "Benjamin and Chance talk about the latest incarnation of Apple Music Replay, the new Apple Podcasts Replay, and the launch of the not-really-red PRODUCT(RED) range. Also, iOS 27.3 beta 3 is out and Apple announces news publication partnerships to improve Siri AI. Finally, we do some Ask9to5Mac quest",
+     "source": "9to5Mac",
+     "zh": "Apple Music Replay, iOS 27.3 beta 3, Ask9to5Mac"
     },
     {
      "title": "Meta’s Muse Charm is so popular, it’s reportedly reviving the company’s smartphone and smartwatch plans",
@@ -2066,14 +2154,6 @@ window.INDUSTRY_DATA = {
      "zh": "How this photographer shoots Italy’s Romanesque churches"
     },
     {
-     "title": "Meta says Muse could expand to watches, home devices, and a phone-like device",
-     "link": "https://www.androidauthority.com/meta-open-to-phone-like-device-muse-3742776/",
-     "pubDate": "Thu, 03 Dec 2026 18:44:33 +0000",
-     "summary": "The new Muse Charm gives the AI agent a small screen, but Meta's CTO is open to a larger device.",
-     "source": "Android Authority",
-     "zh": "Meta says Muse could expand to watches, home devices, and a phone-like device"
-    },
-    {
      "title": "Meta won't rule out a phone-like device for Muse AI",
      "link": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
      "pubDate": "Thu, 03 Dec 2026 18:40:11 +0000",
@@ -2088,14 +2168,6 @@ window.INDUSTRY_DATA = {
      "summary": "Today’s best Google Play app and game deals are ready, including Artika: Pixel Survival RPG, Elemental Dungeon: Roguelike, Stop Santa: Tower Defense, Digline: Cozy Mining, Slime Craft, Perfect RTS Game, and more. On your way down, scope out the ongoing deals on the Pixel 11 lineup at up to $400 off ",
      "source": "9to5Google",
      "zh": "Today’s Android app deals and freebies: Artika, Elemental Dungeon, Stop Santa, more"
-    },
-    {
-     "title": "iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works",
-     "link": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
-     "pubDate": "Thu, 03 Dec 2026 18:25:11 +0000",
-     "summary": "iOS 27.2 introduced two main changes for Apple Photos , including a new feature that adds an invisible watermark when you use certain editing tools. Here’s how it works. more…",
-     "source": "9to5Mac",
-     "zh": "iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works"
     },
     {
      "title": "Motorola Signature 27 in for review",
@@ -2152,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "Last week, we heard that the Realme 17 Ultra will have two memory configurations: 12/256GB and 12/512GB. Realme’s previous flagship, the GT 8 Pro, had 16GB options for both the 256GB and 512GB variants. However, RAM prices being what they are, most smartphone companies are cutting their 16GB offerin",
      "source": "GSMArena",
      "zh": "Realme 17 Ultra surfaces on Geekbench with 12GB of RAM and a disappointing choice of chipset"
-    },
-    {
-     "title": "2026 DPReview Awards: Sigma 20-60mm F2.8-4 DC earns Honorable Mention for Best Zoom Lens",
-     "link": "https://www.dpreview.com/news/2026-dpreview-awards-sigma-20-60mm-f2-8-4-dc-earns-honorable-mention-for-best-zoom-lens/",
-     "pubDate": "Thu, 03 Dec 2026 14:30:00 +0000",
-     "summary": "A flexible and practical standard zoom upgrade for every full-frame camera that's allowed it.",
-     "source": "DPReview",
-     "zh": "2026 DPReview Awards: Sigma 20-60mm F2.8-4 DC earns Honorable Mention for Best Zoom Lens"
     }
    ]
   },
@@ -2170,6 +2234,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Peace Acquisition to merge with Lumivance Technologies",
+     "link": "https://seekingalpha.com/news/4679378-peace-acquisition-to-merge-with-lumivance-technologies?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 17:24:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Peace Acquisition to merge with Lumivance Technologies"
+    },
+    {
+     "title": "特斯拉股东支持马斯克薪酬，董事会主席获连任、称不能保证与SpaceX达成合并",
+     "link": "https://wallstreetcn.com/articles/3787323",
+     "pubDate": "Fri, 04 Dec 2026 06:17:22 +0800",
+     "summary": "美东时间12月3日周四的年度股东大会上，特斯拉股东批准了2025年高管薪酬方案的咨询性议案，并重选埃隆·马斯克、董事会主席罗宾·登霍尔姆（Robyn Denholm）及JB·斯特劳贝尔（JB Straubel）进入董事会。 与此同时，登霍尔姆就特斯拉与SpaceX潜在合并作出最新表态。她称，双方正在推进谈判，但尚未达成协议，最终能否完成交易仍不确定。 此次股东大会召开之际，市场对两家公司合并的预期持续升温。美媒周四稍早的报道称，特斯拉与SpaceX正加快推进合并谈判，目标是在今年圣诞节前宣布交易。 不过，登霍尔姆的最新表态显示，尽管谈判有所进展，交易仍面临复杂问题，距离正式达成协议尚有距离。 ",
+     "source": "华尔街见闻",
+     "zh": "特斯拉股东支持马斯克薪酬，董事会主席获连任、称不能保证与SpaceX达成合并"
+    },
+    {
+     "title": "Torrid shares crater as weight-loss drugs weigh on plus-size sales",
+     "link": "https://seekingalpha.com/news/4679369-torrid-shares-crater-as-weight-loss-drugs-weigh-on-plus-size-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 17:14:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Torrid shares crater as weight-loss drugs weigh on plus-size sales"
+    },
+    {
+     "title": "量子加密取得突破，Quantum X收涨109%！借助IBM、IonQ技术验证抗量子攻击方案",
+     "link": "https://wallstreetcn.com/articles/3787304",
+     "pubDate": "Fri, 04 Dec 2026 06:14:19 +0800",
+     "summary": "美股市场又出现量子科技概念股异动。 Quantum X Labs宣布其量子网络安全业务QuantumQ Security在量子原生加密技术上取得里程碑式进展，从数学上确定了单一密钥可加密的相位编码量子消息副本数量上限，为“先存后解”这一长期威胁提供了一条区别于后量子密码算法的技术路径。 该成果已在IBM Heron r2量子处理器上获得实验验证，并借助IonQ Aria-2量子计算机的噪声模型完成最坏情形压力测试。公司同时表示，已就相关技术提交美国专利申请。 此次披露恰逢产业界集体加码量子安全。12月2日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文",
+     "source": "华尔街见闻",
+     "zh": "量子加密取得突破，Quantum X收涨109%！借助IBM、IonQ技术验证抗量子攻击方案"
+    },
+    {
+     "title": "Ulta Beauty named NFL's first official beauty retail partner",
+     "link": "https://seekingalpha.com/news/4679376-ulta-beauty-named-nfls-first-official-beauty-retail-partner?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 17:12:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ulta Beauty named NFL's first official beauty retail partner"
+    },
+    {
      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
      "pubDate": "Thu, 03 Dec 2026 22:08:09 GMT",
@@ -2178,28 +2282,28 @@ window.INDUSTRY_DATA = {
      "zh": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing"
     },
     {
+     "title": "Major Drilling Group International GAAP EPS of C$0.31, revenue of C$309.6M",
+     "link": "https://seekingalpha.com/news/4679377-major-drilling-group-international-gaap-eps-of-c031-revenue-of-c3096m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 17:07:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Major Drilling Group International GAAP EPS of C$0.31, revenue of C$309.6M"
+    },
+    {
+     "title": "Hubbell appoints Greg Gumbs as COO",
+     "link": "https://seekingalpha.com/news/4679374-hubbell-appoints-greg-gumbs-as-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 17:06:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Hubbell appoints Greg Gumbs as COO"
+    },
+    {
      "title": "LexinFintech GAAP EPS of -$0.27, revenue of $339.49M",
      "link": "https://seekingalpha.com/news/4679375-lexinfintech-gaap-eps-of-0_27-revenue-of-339_49m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 17:05:44 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "LexinFintech GAAP EPS of -$0.27, revenue of $339.49M"
-    },
-    {
-     "title": "Farmland Partners starts a strategic review; could include sale of the company",
-     "link": "https://seekingalpha.com/news/4679372-farmland-partners-starts-a-strategic-review-could-include-sale-of-the-company?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 17:04:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Farmland Partners starts a strategic review; could include sale of the company"
-    },
-    {
-     "title": "Ocean Power Technologies announces 1-for-6.6 reverse stock split",
-     "link": "https://seekingalpha.com/news/4679370-ocean-power-technologies-announces-1-forminus-6_6-reverse-stock-split?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 17:01:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ocean Power Technologies announces 1-for-6.6 reverse stock split"
     },
     {
      "title": "最新税收数据显示 前10月长江中游城市群发展向好",
@@ -2250,14 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "干部下沉理顺“三资”账本"
     },
     {
-     "title": "Labrador Resources announces private placement of units",
-     "link": "https://seekingalpha.com/news/4679368-labrador-resources-announces-private-placement-of-units?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 16:55:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Labrador Resources announces private placement of units"
-    },
-    {
      "title": "美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局",
      "link": "https://wallstreetcn.com/articles/3787320",
      "pubDate": "Fri, 04 Dec 2026 05:54:52 +0800",
@@ -2266,36 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局"
     },
     {
-     "title": "MDU's WBI Energy files FERC application for Bakken East pipeline",
-     "link": "https://seekingalpha.com/news/4679359-mdus-wbi-energy-files-ferc-application-for-bakken-east-pipeline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 16:53:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "MDU's WBI Energy files FERC application for Bakken East pipeline"
-    },
-    {
-     "title": "DoorDash/Instacart deal appears anticompetitive, senators say",
-     "link": "https://seekingalpha.com/news/4679360-doordashinstacart-deal-appears-anticompetitive-senators-say?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 16:53:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "DoorDash/Instacart deal appears anticompetitive, senators say"
-    },
-    {
      "title": "Anthropic rises 8%, closing above $111.50 debut price",
      "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
      "pubDate": "Thu, 03 Dec 2026 21:40:08 GMT",
      "summary": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
      "source": "CNBC",
      "zh": "Anthropic rises 8%, closing above $111.50 debut price"
-    },
-    {
-     "title": "Anthropic shares reach a new high as cybersecurity fears spike",
-     "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 21:39:00 GMT",
-     "summary": "Anthropic has called cybersecurity “one of our most important near-term opportunities.”",
-     "source": "MarketWatch",
-     "zh": "Anthropic shares reach a new high as cybersecurity fears spike"
     },
     {
      "title": "Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX",
@@ -2314,36 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI、Anthropic技术突破触发美国加密安全预警，但RSA-2048尚未失守，比特币短线拉升"
     },
     {
-     "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
-     "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 21:33:00 GMT",
-     "summary": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
-     "source": "MarketWatch",
-     "zh": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector"
-    },
-    {
-     "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
-     "link": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 21:29:00 GMT",
-     "summary": "Investor overconfidence may signal the top of a bull market",
-     "source": "MarketWatch",
-     "zh": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks."
-    },
-    {
      "title": "The big November jobs report will be released Friday. Here&apos;s what to expect",
      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
      "pubDate": "Thu, 03 Dec 2026 21:28:10 GMT",
      "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
      "source": "CNBC",
      "zh": "The big November jobs report will be released Friday. Here&apos;s what to expect"
-    },
-    {
-     "title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
-     "link": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 21:26:00 GMT",
-     "summary": "Several senators who questioned Nvidia CEO Jensen Huang Thursday have called for more questioning and subpoenas.",
-     "source": "MarketWatch",
-     "zh": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning."
     },
     {
      "title": "Huang hammered by senators over AI chip smuggling and national security",
@@ -2386,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX与特斯拉力争圣诞节前敲定合并，极端估值落差引发“买贵”担忧"
     },
     {
-     "title": "Meta或面临巨额罚款：欧盟指控其未能有效打击诈骗广告",
-     "link": "https://wallstreetcn.com/articles/3787319",
-     "pubDate": "Fri, 04 Dec 2026 05:11:53 +0800",
-     "summary": "欧盟委员会周四公布初步调查结果，指控Meta未能采取充分措施，打击Facebook和Instagram平台上的诈骗广告及虚假账户，涉嫌违反欧盟《数字服务法》（DSA）。 如果最终认定违规，Meta最高可能面临相当于其全球年度营业额6%的罚款。 此次指控源于欧盟委员会2024年4月启动的一项调查。 欧盟监管机构认为，Meta没有充分评估和应对平台诈骗广告带来的风险，尤其是利用人工智能生成或篡改内容、冒充公众人物并宣称能够通过投资获利的欺诈性广告。 欧盟委员会还指出，Meta未能有效处理大量发布诈骗广告的虚假账户，也没有向用户提供足够便利的举报工具。监管机构要求Meta采取进一步措施，包括加强广告",
-     "source": "华尔街见闻",
-     "zh": "Meta或面临巨额罚款：欧盟指控其未能有效打击诈骗广告"
-    },
-    {
      "title": "特朗普签署能源审批改革法案 美国重大基建项目有望告别漫长审批",
      "link": "http://finance.eastmoney.com/news/1355,202612043946969336.html",
      "pubDate": "Fri, 04 Dec 2026 04:57:44 +0800",
@@ -2408,6 +2448,30 @@ window.INDUSTRY_DATA = {
      "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
      "source": "CNBC",
      "zh": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;"
+    },
+    {
+     "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+     "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 20:07:32 GMT",
+     "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+     "source": "Financial Times",
+     "zh": "OpenAI and Anthropic disclosures triggered US encryption warning"
+    },
+    {
+     "title": "特斯拉据悉与SpaceX加速合并谈判 目标圣诞节前宣布交易",
+     "link": "http://stock.eastmoney.com/news/11228,202612043946965763.html",
+     "pubDate": "Fri, 04 Dec 2026 03:20:33 +0800",
+     "summary": "特斯拉 与 SpaceX 之间的合并谈判正显著提速。据媒体援引知情人士消息报道，马斯克旗下这两家公司正加紧敲定合并条款， 目标是在圣诞节前宣布交易 。 知情人士透露，双方目前正进行“激烈谈判”。不过，交易能否最终达成，以及估值和换股比例等关键细节，仍有待明确。 这场潜在合并已酝酿多时。今年10月，马斯克在 SpaceX 财报电话会议上透露，两家公司已经分别成立特别委员会，正式就潜在交易展开谈判。马斯克当时表示，自己认为合并是一个“好主意”，但由于存在利益冲突，不会直接参与谈判。 周四举行的 特斯拉 年度股东大会也因此受到市场关注。尽管合并议题并未列入正式会议议程，但投资者普遍期待马斯克提供更多",
+     "source": "东方财富资讯",
+     "zh": "特斯拉据悉与SpaceX加速合并谈判 目标圣诞节前宣布交易"
+    },
+    {
+     "title": "Rain expands to Europe via Dipocket acquisition",
+     "link": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Thu, 03 Dec 2026 18:32:00 GMT",
+     "summary": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
+     "source": "Finextra",
+     "zh": "Rain expands to Europe via Dipocket acquisition"
     }
    ]
   },
@@ -2417,6 +2481,22 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "'An episode of immense violence': Nearly 400 human skulls found under ancient Roman amphitheater in Spain may be from Punic Wars",
+     "link": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars",
+     "pubDate": "Thu, 03 Dec 2026 22:18:39 +0000",
+     "summary": "Casualties of a possible Second Punic War battle between Rome and Carthage were discovered under an amphitheater in Spain and include the remains of 390 young men and 22 horses.",
+     "source": "Live Science",
+     "zh": "'An episode of immense violence': Nearly 400 human skulls found under ancient Roman amphitheater in Spain may be from Punic Wars"
+    },
+    {
+     "title": "How working toward climate goals might affect housing affordability",
+     "link": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
+     "pubDate": "Thu, 03 Dec 2026 17:10:00 -0500",
+     "summary": "A new study suggests that while building energy codes help reduce carbon emissions, the financial burden falls disproportionately on low-income communities.",
+     "source": "MIT News",
+     "zh": "How working toward climate goals might affect housing affordability"
+    },
     {
      "title": "Could AI be used to predict pregnancy complications?",
      "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
@@ -2472,14 +2552,6 @@ window.INDUSTRY_DATA = {
      "summary": "A rare greater one-horned rhino has been born at Chester Zoo in England. Meet the zoo's newest arrival and discover why every birth is an important milestone for this species.",
      "source": "Live Science",
      "zh": "Cute alert! Check out this adorable rhino calf being born and taking its first steps"
-    },
-    {
-     "title": "Is post-quantum cryptography still 'unhackable'?",
-     "link": "https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable",
-     "pubDate": "Thu, 03 Dec 2026 16:11:40 +0000",
-     "summary": "When quantum computers become commonplace, current cryptographic systems will become obsolete. Scientists are racing to get ahead of the problem and keep our data secure.",
-     "source": "Live Science",
-     "zh": "Is post-quantum cryptography still 'unhackable'?"
     },
     {
      "title": "An old weapon against malaria might work again",
@@ -2600,14 +2672,6 @@ window.INDUSTRY_DATA = {
      "summary": "Approach can also recycle material from ground-up concrete.",
      "source": "Ars Technica Science",
      "zh": "Making cement in seconds just needs a really big microwave"
-    },
-    {
-     "title": "An unexpected player in the response to low oxygen",
-     "link": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
-     "pubDate": "Tue, 01 Dec 2026 16:00:00 -0500",
-     "summary": "To cope with low levels of oxygen, cells call on a quality-control system for RNA, new research finds.",
-     "source": "MIT News",
-     "zh": "An unexpected player in the response to low oxygen"
     },
     {
      "title": "A newfound compound may slow the rampage of a brain-eating amoeba",

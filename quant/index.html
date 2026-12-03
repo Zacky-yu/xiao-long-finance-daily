@@ -232,7 +232,7 @@ function renderAshare(a){
       <td>${fmt(p.shares,0)}</td>
       <td>${fmt(p.entry_price,3)}</td>
       <td class="down">${fmt(p.hard_stop,3)}</td>
-      <td><button class="btn" onclick="editPos('${c}')">编辑</button> <button class="btn" onclick="closePos('${c}')">平仓</button></td></tr>`; }).join('') + '</table>'
+      <td><button class="btn" onclick="editPos('${c}')">编辑</button> <button class="btn" onclick="voidBuy('${c}')">撤回</button> <button class="btn" onclick="closePos('${c}')">平仓</button></td></tr>`; }).join('') + '</table>'
     : '<div class="empty">当前空仓</div>';
 }
 
@@ -311,6 +311,7 @@ function renderClosedA(closed){
     </div>`).join('') : '<div class="empty">暂无</div>';
 }
 function restorePos(code){ submitCmd('ashare_restore', {code}); }
+function voidBuy(code){ if(!confirm('撤回 '+code+' 的买入录入？\n将回到待买列表')) return; submitCmd('ashare_void', {code}); }
 function renderClosedB(closed){
   const el = document.getElementById('b-closed'); if(!el) return;
   el.innerHTML = closed.length ? '<div class="sub" style="margin-top:8px">最近平仓</div>' + closed.slice().reverse().slice(0,3).map(x=>`

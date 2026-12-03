@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/3 20:12:07",
+ "generated_at": "2026/12/3 20:31:58",
  "recent_days": 7,
  "industries": [
   {
@@ -825,6 +825,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Floating solar could generate 6% more power in Central and South America",
+     "link": "https://www.pv-magazine.com/2026/12/03/floating-solar-could-generate-6-more-power-in-central-and-south-america/",
+     "pubDate": "Thu, 03 Dec 2026 12:15:00 +0000",
+     "summary": "A study of floating PV projects in Nicaragua, Honduras and Guyana finds that they could produce 5.6% to 6% more electricity than comparable land-based systems, with hydropower integration reducing investment costs in the Honduran case. The post Floating solar could generate 6% more power in Central ",
+     "source": "pv magazine",
+     "zh": "Floating solar could generate 6% more power in Central and South America"
+    },
+    {
      "title": "EU agriPV potential could reach 9.1TWdc, far exceeding 2030 target, JRC study finds",
      "link": "https://www.pv-tech.org/eu-agripv-potential-9-twdc-exceeding-2030-solar-target-jrc/",
      "pubDate": "Thu, 03 Dec 2026 12:02:17 +0000",
@@ -927,14 +935,6 @@
      "summary": "The Chinese manufacturer has unveiled an 810 W back-contact solar module with a power conversion efficiency of 26.1% and a bifaciality factor of 80%. Based on 210 mm wafers, the panel is designed for utility-scale solar installations, including desert and offshore PV projects. The post TCL Solar unv",
      "source": "pv magazine",
      "zh": "TCL Solar unveils 810 W back-contact solar module with 26.1% efficiency"
-    },
-    {
-     "title": "Peru inaugurates 94.2 MW solar plant at 403.5 MW hybrid complex",
-     "link": "https://www.pv-magazine.com/2026/12/03/peru-inaugurates-94-2-mw-solar-plant-at-403-5-mw-hybrid-complex/",
-     "pubDate": "Thu, 03 Dec 2026 08:30:00 +0000",
-     "summary": "Orygen has commissioned the 94.22 MW Wayra Solar plant in Peru’s Ica region, completing a 403.52 MW wind and solar complex, with plans to add a 40 MW battery energy storage system (BESS). The post Peru inaugurates 94.2 MW solar plant at 403.5 MW hybrid complex appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "Peru inaugurates 94.2 MW solar plant at 403.5 MW hybrid complex"
     },
     {
      "title": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban",
@@ -1220,7 +1220,7 @@
      "title": "Cancer specialist CatalYm reloads with $153M",
      "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
      "pubDate": "Wed, 02 Dec 2026 09:14:00 -0500",
-     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
+     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia.",
      "source": "BioPharma Dive",
      "zh": "Cancer specialist CatalYm reloads with $153M"
     },
@@ -1521,6 +1521,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+     "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+     "pubDate": "Thu, 03 Dec 2026 12:13:50 +0000",
+     "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "Django Patches ‘Django4Shell’ Flaw Leading to RCE"
+    },
+    {
      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
      "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
      "pubDate": "Thu, 03 Dec 2026 12:01:49 +0000",
@@ -1697,14 +1705,6 @@
      "zh": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model"
     },
     {
-     "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-     "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-     "pubDate": "Wed, 02 Dec 2026 14:24:38 +0000",
-     "summary": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "Mint Security Emerges From Stealth With $35 Million in Funding"
-    },
-    {
      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
      "pubDate": "Wed, 02 Dec 2026 07:00:00 GMT",
@@ -1729,12 +1729,76 @@
    "total": 18,
    "items": [
     {
+     "title": "Sources: Rene Haas&apos; new Arm CEO deal is worth hundreds of millions at Arm&apos;s current share price; Haas negotiated it over a weekend, leveraging Nvidia&apos;s interest (Financial Times)",
+     "link": "https://www.techmeme.com/261203/p22#a261203p22",
+     "pubDate": "Thu, 03 Dec 2026 07:21:05 -0500",
+     "summary": "Financial Times : Sources: Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price; Haas negotiated it over a weekend, leveraging Nvidia's interest &nbsp; &mdash;&nbsp; Rene Haas's package at chip group could make him among highest-paid bosses in US&nbsp; &mdash;&nbsp;",
+     "source": "Techmeme",
+     "zh": "Sources: Rene Haas&apos; new Arm CEO deal is worth hundreds of millions at Arm&apos;s current share price; Haas negotiated it over a weekend, leveraging Nvidia&apos;s interest (Financial Times)"
+    },
+    {
+     "title": "AI正在改变保险业的赚钱逻辑",
+     "link": "https://www.huxiu.com/article/4910683.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 20:19:57 +0800",
+     "summary": "出品 | 妙投APP 作者 | 刘国辉 编辑 | 丁萍 头图 | AI生成 保险行业到了向AI要效益的时刻。 业内人士表示，当下代理人渠道面临人海战术终结、向高素质代理人方向转型的大趋势，客户也在用AI对比产品、测算收益、解读条款，信息差在缩小。同时低利率时代利差持续压缩，保险公司也迫切需要将盈利来源从依赖利差转向利差、死差、费差&ldquo;三差&rdquo;平衡。 这些都让保险公司对于AI的重视度越来越高。从目前的应用情况来看，AI已经进入保险销售、核保、理赔等多个业务环节。但不同场景的应用成熟度存在较大差异，其对保险公司经营效率和盈利能力的影响，还需要进一步分析。 金融行业中，都正在经历",
+     "source": "虎嗅",
+     "zh": "AI正在改变保险业的赚钱逻辑"
+    },
+    {
+     "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+     "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+     "pubDate": "Thu, 03 Dec 2026 12:15:38 +0000",
+     "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+     "source": "Ars Technica",
+     "zh": "AMD gives Ryzen 8000 lineup a second run with 7 new variants"
+    },
+    {
+     "title": "AI detection startup Pangram, which claims a 1 in 10,000 false positive rate for texts of 50+ words, raised a $50M Series A led by a16z, after its July $9M seed (Micah Barkley/Bloomberg)",
+     "link": "https://www.techmeme.com/261203/p21#a261203p21",
+     "pubDate": "Thu, 03 Dec 2026 07:15:01 -0500",
+     "summary": "Micah Barkley / Bloomberg : AI detection startup Pangram, which claims a 1 in 10,000 false positive rate for texts of 50+ words, raised a $50M Series A led by a16z, after its July $9M seed &nbsp; &mdash;&nbsp; Pangram Labs Inc., a startup that develops artificial intelligence content detection techn",
+     "source": "Techmeme",
+     "zh": "AI detection startup Pangram, which claims a 1 in 10,000 false positive rate for texts of 50+ words, raised a $50M Series A led by a16z, after its July $9M seed (Micah Barkley/Bloomberg)"
+    },
+    {
+     "title": "Anthropic 和OpenAI 是怎么做Robotics 的？",
+     "link": "https://www.huxiu.com/article/4910718.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 20:13:11 +0800",
+     "summary": "本文来自微信公众号： 海外独角兽 ，编辑：Siqi，作者：Haozhen、Siqi，原文标题：《Anthropic 和 OpenAI 是怎么做 Robotics 的？》 LLM is eating everything。新一代通用模型已经在robotics、bio等过去高度依赖专用模型的领域展现出很强的任务输出能力，Anthropic、OpenAI等基模厂商也都明确围绕physical intelligence持续投入。最先受冲击的就是机器人领域，机器人社区也已经开始有“LLM降临派”的情绪弥散。 头部frontier AI labs在做什么，始终是理解下一阶段模型能力演进的重要参考系，对于创",
+     "source": "虎嗅",
+     "zh": "Anthropic 和OpenAI 是怎么做Robotics 的？"
+    },
+    {
+     "title": "Whale Alert: four Satoshi-era Bitcoin wallets dormant since around 2010 moved 50 bitcoin each, worth ~$11M, to modern P2WSH SegWit addresses after the NSA alert (Omkar Godbole/CoinDesk)",
+     "link": "https://www.techmeme.com/261203/p20#a261203p20",
+     "pubDate": "Thu, 03 Dec 2026 07:10:02 -0500",
+     "summary": "Omkar Godbole / CoinDesk : Whale Alert: four Satoshi-era Bitcoin wallets dormant since around 2010 moved 50 bitcoin each, worth ~$11M, to modern P2WSH SegWit addresses after the NSA alert &nbsp; &mdash;&nbsp; Four bitcoin wallets that had been inactive since the network's first year each moved 50 BT",
+     "source": "Techmeme",
+     "zh": "Whale Alert: four Satoshi-era Bitcoin wallets dormant since around 2010 moved 50 bitcoin each, worth ~$11M, to modern P2WSH SegWit addresses after the NSA alert (Omkar Godbole/CoinDesk)"
+    },
+    {
+     "title": "AI霸权主义与奥本海默情结",
+     "link": "https://www.huxiu.com/article/4910717.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 20:07:01 +0800",
+     "summary": "本文来自微信公众号： Odaily ，作者：星球小花 真正的恐惧面前，比特币归零不值一提。 最近几天，“密码学不存在了”成了热点话题。 11月底，Anthropic关于密码学研究取得重大突破的消息引发恐慌，传言称AI已经攻破了现代密码学体系，人类互联网世界的安全基石即将崩塌，比特币也在量子攻击的叙事恐慌中短线下跌。 11月30日，Anthropic正式公布了四篇关于格密码学的研究论文。但最终公布的研成果只是在理论层面取得了新的突破，其实际攻击所需要的计算资源远远超出了现实条件，也并不直接威胁比特币目前所使用的密码学体系。 本文，我并不是想讨论比特币这一“小小资产”的波动，而是这一事件缩影背后的",
+     "source": "虎嗅",
+     "zh": "AI霸权主义与奥本海默情结"
+    },
+    {
      "title": "Filing: Trump Media & Technology Group secured $450M in Bitcoin-collateralized loans, with $250M from Coinbase and $200M from Blockchain.com, to repay investors (New York Times)",
      "link": "https://www.techmeme.com/261203/p19#a261203p19",
      "pubDate": "Thu, 03 Dec 2026 07:06:04 -0500",
      "summary": "New York Times : Filing: Trump Media & Technology Group secured $450M in Bitcoin-collateralized loans, with $250M from Coinbase and $200M from Blockchain.com, to repay investors &nbsp; &mdash;&nbsp; Truth Social's parent company said it had taken out $450 million in loans from Coinbase and Blockchai",
      "source": "Techmeme",
      "zh": "Filing: Trump Media & Technology Group secured $450M in Bitcoin-collateralized loans, with $250M from Coinbase and $200M from Blockchain.com, to repay investors (New York Times)"
+    },
+    {
+     "title": "全自动无人驾驶地铁加速普及：全国 25 城累计开通 71 条，总里程超 2000 公里",
+     "link": "https://www.ithome.com/1/036/590.htm",
+     "pubDate": "Thu, 03 Dec 2026 12:04:21 GMT",
+     "summary": "IT之家 12 月 3 日消息，据新华社今日报道，随着天津地铁 8 号线及延伸线于 11 月 28 日正式开通初期运营，成为天津首条采用 GoA4 级全自动无人驾驶技术的地铁线路，我国已经有越来越多城市应用全自动无人驾驶地铁。 中国城市轨道交通协会数据显示，截至 2026 年 6 月 30 日，中国内地已有北京、上海、深圳等 25 个城市累计开通全自动运行城轨交通线路 71 条，已投入运营的全自动运行线路总长度达到 2073.80 公里，占已投运城轨交通线路总里程的 15.63%。 其中，按照 GoA4 级运行的线路长度达到 1925.20 公里，占全自动运行线路总长度的 92.83%。这意味",
+     "source": "IT之家",
+     "zh": "全自动无人驾驶地铁加速普及：全国 25 城累计开通 71 条，总里程超 2000 公里"
     },
     {
      "title": "Peloton Tread+ Vision Review: Is It Worth It?",
@@ -1769,12 +1833,12 @@
      "zh": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury"
     },
     {
-     "title": "OpenAI and Anthropic Among Those To Sound Big Alarm Over Global Cyber-Security",
+     "title": "Big Tech Says the Internet’s Encryption Upgrade Can't Wait",
      "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
      "pubDate": "Thu, 03 Dec 2026 12:00:00 +0000",
-     "summary": "Amid fresh AI security jitters, Microsoft, Cloudflare and Google are also among the companies urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+     "summary": "Amid fresh AI security jitters, Anthropic, OpenAI and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
      "source": "WIRED",
-     "zh": "OpenAI and Anthropic Among Those To Sound Big Alarm Over Global Cyber-Security"
+     "zh": "Big Tech Says the Internet’s Encryption Upgrade Can't Wait"
     },
     {
      "title": "圣诞节还没到，会说话的AI玩具先被撤下货架",
@@ -1785,6 +1849,14 @@
      "zh": "圣诞节还没到，会说话的AI玩具先被撤下货架"
     },
     {
+     "title": "咪咕否认“话费支付切割”：话费及第三方支付渠道均正常，中国移动产品下线系常规业务优化",
+     "link": "https://www.ithome.com/1/036/589.htm",
+     "pubDate": "Thu, 03 Dec 2026 11:55:02 GMT",
+     "summary": "IT之家 12 月 3 日消息，有用户发现，中国移动部分省市公司近期陆续发布公告称，将下线一批涉及咪咕业务的互联网资费产品。部分用户担心后续咪咕视频、咪咕音乐等产品将无法通过话费支付，IT之家就此联系咪咕公司核实。 咪咕表示，此次下线的产品是上线时间较早的老旧资费产品，属常规业务优化。咪咕视频、咪咕音乐、咪咕悦看、咪咕游戏等内容服务均在正常运营，用户可通过话费支付、第三方支付渠道正常订购和使用。 咪咕表示，咪咕作为中国移动全资子公司，是中国移动智能服务领域的重要阵地，业务优化是为了集中优质版权资源和系统能力、提升现有用户的服务体验。 中国移动公告显示，本次调整仅涉及公告清单里的业务资费，不影响",
+     "source": "IT之家",
+     "zh": "咪咕否认“话费支付切割”：话费及第三方支付渠道均正常，中国移动产品下线系常规业务优化"
+    },
+    {
      "title": "Amazon buys an additional 120 Blue Origin New Glenn launches to deploy 5,000+ next-gen Leo satellites beginning in 2029; the deal includes a dedicated launchpad (Bloomberg)",
      "link": "https://www.techmeme.com/261203/p18#a261203p18",
      "pubDate": "Thu, 03 Dec 2026 06:55:01 -0500",
@@ -1793,12 +1865,12 @@
      "zh": "Amazon buys an additional 120 Blue Origin New Glenn launches to deploy 5,000+ next-gen Leo satellites beginning in 2029; the deal includes a dedicated launchpad (Bloomberg)"
     },
     {
-     "title": "无人知晓真面目的比特币创始人",
-     "link": "https://www.huxiu.com/article/4910660.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 19:53:57 +0800",
-     "summary": "本文来自微信公众号： 经观书评 ，作者：隗延章，题图来自：AI生成 110万枚。这是根据区块链数据推算的、中本聪可能持有的比特币数量。按照2025年比特币价格最高点12.6万美元计算，这些比特币价值约1390亿美元，接近1万亿元人民币。 如果中本聪是一个人，而非几个人，并且他还活着，仍然掌握着这些比特币的私钥，那么，他的峰值财富处于怎样的位置？以比特币创下价格高点当日的《福布斯》全球实时富豪榜为参照，这笔财富足以使他位列全球第12名，约为张一鸣、马化腾各自财富的两倍，比马云、雷军、黄峥三个人的财富加在一起还要多。 17年前，中本聪创造了比特币。17年过去了，公众依然不知道他是谁。 直到今天，所",
-     "source": "虎嗅",
-     "zh": "无人知晓真面目的比特币创始人"
+     "title": "主动隐私视图技术兴起，预计 2026 年 APV OLED 显示器面板出货量达 1,650 万片",
+     "link": "https://www.ithome.com/1/036/588.htm",
+     "pubDate": "Thu, 03 Dec 2026 11:54:09 GMT",
+     "summary": "IT之家 12 月 3 日消息，12 月 3 日，Omdia 发布预测称，到 2033 年，配备主动隐私视图（Active Privacy View，APV）技术的 OLED 显示面板全球出货量将达到 9170 万片，约占 OLED 显示总出货量的 6.6%。 据 Omdia 公布的信息，受传统智能手机和笔记本电脑初步采用该技术的推动，预计 2026 年配备 APV 技术的 OLED 显示面板出货量将达到 1650 万片。 IT之家注意到，目前已有多款旗舰设备搭载该技术：三星电子 2026 年第一季度发布的 Galaxy S26 Ultra 采用三星显示的 APV 技术；华为第三季度发布的 M",
+     "source": "IT之家",
+     "zh": "主动隐私视图技术兴起，预计 2026 年 APV OLED 显示器面板出货量达 1,650 万片"
     },
     {
      "title": "米哈游法务部：“绝区零撤资”网络水军案全链条告破",
@@ -1825,38 +1897,6 @@
      "zh": "Palantir CEO Alex Karp is facing political scrutiny in Liechtenstein for benefiting from a \"lump sum\" tax regime; just 33 taxpayers fell under it in 2025 (Financial Times)"
     },
     {
-     "title": "硅谷流传出一个恐怖概念",
-     "link": "https://www.huxiu.com/article/4910710.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 19:49:42 +0800",
-     "summary": "本文来自微信公众号： 格隆 ，作者：城北徐公 数据支持|勾股大数据（www.gogudata.com） 不久前，《纽约时报》发了一篇客座文章，作者Jasmine Sun采访了大量硅谷的工程师、AI研究员或创业者。 无论政治倾向偏左还是偏右，在关掉录音笔的时候，大家对未来都极度悲观。 “在私下对话中对AI的就业影响表达了更极端的担忧，但一旦我打开麦克风，他们突然就变成了乐观主义者。” 他们在担忧什么？ 文章引入了一个正在流行的词汇，permanent underclass，永久下层阶级。 这个词最早出现在60年代的美国，用来描述被战后自动化抛下的工厂工人。 现在的新定义是：人工智能将在某个时间点",
-     "source": "虎嗅",
-     "zh": "硅谷流传出一个恐怖概念"
-    },
-    {
-     "title": "日本书法在中国申遗成功，是抄袭中国么？",
-     "link": "https://www.huxiu.com/article/4910709.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 19:45:38 +0800",
-     "summary": "本文来自微信公众号： 地球知识局 ，作者：地球知识局，原文标题：《刚刚，日本书法在中国申遗成功，是抄袭中国么？》 不知道大家有没有看到厦门非遗大会的新闻，这次入选名录的，宣传最多的当然是中餐，但还有一个，就是日本书道。 非遗名录是这样定义“书道”的——使用笔、墨、砚等工具，通过传统的运笔方式和技法，手写汉字和假名的书法形式，也包括在石头上刻字的篆刻。 这种级别的新闻，对日本是一件大事。消息一出，高市早苗发表贺词，称书道是日本宝贵的传统文化，早已融入日本人生活的方方面面，希望借此机会将书道的魅力传播到全世界。 但很多人第一反应，日本书道不就是中国书法吗？ 虽然日本人写书法也算广为人知，但写的毕竟",
-     "source": "虎嗅",
-     "zh": "日本书法在中国申遗成功，是抄袭中国么？"
-    },
-    {
-     "title": "The EU Commission issues a preliminary DSA ruling warning Meta to overhaul its safeguards for deceptive AI scam ads on Facebook and Instagram or face penalties (Ryan Mac/New York Times)",
-     "link": "https://www.techmeme.com/261203/p16#a261203p16",
-     "pubDate": "Thu, 03 Dec 2026 06:45:03 -0500",
-     "summary": "Ryan Mac / New York Times : The EU Commission issues a preliminary DSA ruling warning Meta to overhaul its safeguards for deceptive AI scam ads on Facebook and Instagram or face penalties &nbsp; &mdash;&nbsp; European Union officials said the tech giant was not properly addressing deceptive ads crea",
-     "source": "Techmeme",
-     "zh": "The EU Commission issues a preliminary DSA ruling warning Meta to overhaul its safeguards for deceptive AI scam ads on Facebook and Instagram or face penalties (Ryan Mac/New York Times)"
-    },
-    {
-     "title": "GPTZero analysis of 10M+ LinkedIn posts: ~40% from May to October were entirely AI-generated, higher than Facebook and X, despite LinkedIn&apos;s \"slop\" crackdown (Jacob Reid/Bloomberg)",
-     "link": "https://www.techmeme.com/261203/p15#a261203p15",
-     "pubDate": "Thu, 03 Dec 2026 06:40:02 -0500",
-     "summary": "Jacob Reid / Bloomberg : GPTZero analysis of 10M+ LinkedIn posts: ~40% from May to October were entirely AI-generated, higher than Facebook and X, despite LinkedIn's &ldquo;slop&rdquo; crackdown &nbsp; &mdash;&nbsp; For James Noll, scrolling through LinkedIn with an AI-detection tool installed is li",
-     "source": "Techmeme",
-     "zh": "GPTZero analysis of 10M+ LinkedIn posts: ~40% from May to October were entirely AI-generated, higher than Facebook and X, despite LinkedIn&apos;s \"slop\" crackdown (Jacob Reid/Bloomberg)"
-    },
-    {
      "title": "“蹭饭”攻略失效：12306 高铁商务座计费改为 100km 起步，12 月 28 日起施行",
      "link": "https://www.ithome.com/1/036/585.htm",
      "pubDate": "Thu, 03 Dec 2026 11:35:09 GMT",
@@ -1881,30 +1921,6 @@
      "zh": "17 Best White Elephant Gifts, Plus a Prank Box to Put Them In (2026)"
     },
     {
-     "title": "中国质量协会：2026 年燃油汽车用户满意度 81 分持平，智能化故障占比过半",
-     "link": "https://www.ithome.com/1/036/583.htm",
-     "pubDate": "Thu, 03 Dec 2026 11:32:47 GMT",
-     "summary": "IT之家 12 月 3 日消息，12 月 3 日，中国质量协会发布 2026 年中国燃油汽车行业用户满意度指数（CACSI）测评结果，该调查面向国内已购车的燃油汽车用户开展。 据官方公布信息，2026 年燃油汽车行业用户满意度指数为 81 分（IT之家注：满分 100 分），与上年持平，保持历史最高水平。用户忠诚度得分为 79 分，与上年持平；抱怨率为 13%，较上年上升 4 个百分点。用户预期质量得分仍高于感知质量。 产品质量方面，2026 年质量可靠性满意度得分为 81.1 分，较上年提高 0.6 分；性能设计满意度得分为 81.9 分，提高 0.9 分。 百辆新车故障（问题）次数降至 1",
-     "source": "IT之家",
-     "zh": "中国质量协会：2026 年燃油汽车用户满意度 81 分持平，智能化故障占比过半"
-    },
-    {
-     "title": "An observational study of ~2,000 Claude users: 80% report net-positive views toward AI, with participants&apos; life satisfaction levels matching the general public (Anthropic)",
-     "link": "https://www.techmeme.com/261203/p14#a261203p14",
-     "pubDate": "Thu, 03 Dec 2026 06:30:02 -0500",
-     "summary": "Anthropic : An observational study of ~2,000 Claude users: 80% report net-positive views toward AI, with participants' life satisfaction levels matching the general public &nbsp; &mdash;&nbsp; Is AI good for the people who use it?&nbsp; Similar questions have been asked of technologies like smartpho",
-     "source": "Techmeme",
-     "zh": "An observational study of ~2,000 Claude users: 80% report net-positive views toward AI, with participants&apos; life satisfaction levels matching the general public (Anthropic)"
-    },
-    {
-     "title": "微信出手，打击部分直播间虚构商品热销、限时抢购等违规行为",
-     "link": "https://www.ithome.com/1/036/582.htm",
-     "pubDate": "Thu, 03 Dec 2026 11:24:53 GMT",
-     "summary": "IT之家 12 月 3 日消息，微信视频创作安全中心今日发文称，近期，平台在日常巡查及用户反馈中发现，部分直播间在画面中自行添加压字或贴图，伪造平台官方标识或功能提示，虚构商品热销、限时抢购等氛围，制造官方背书的假象。 此类行为容易使观众误判真实销售情况与直播状态，影响下单决策，既误导消费者，也损害直播内容的真实性与公平性， 违反《微信视频号运营规范》《微信视频号直播行为规范》的相关规定 。 微信表示，平台将依据国家相关法律法规及违规情节轻重，对存在上述行为的账号予以相应处罚， 处罚措施包括但不限于：弹窗提醒、减少推荐、中断直播、禁播、封禁账号 。 IT之家附典型违规案例如下： 1、在直播画面",
-     "source": "IT之家",
-     "zh": "微信出手，打击部分直播间虚构商品热销、限时抢购等违规行为"
-    },
-    {
      "title": "芒果综艺的“剪刀差”生意",
      "link": "https://www.tmtpost.com/8227258.html",
      "pubDate": "Thu, 03 Dec 2026 19:24:37 +0800",
@@ -1919,14 +1935,6 @@
      "summary": "硬件不能停，是执念还是焦虑？",
      "source": "钛媒体",
      "zh": "字节，放不下硬件"
-    },
-    {
-     "title": "微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务",
-     "link": "https://www.ithome.com/1/036/580.htm",
-     "pubDate": "Thu, 03 Dec 2026 11:17:01 GMT",
-     "summary": "IT之家 12 月 3 日消息，据科技媒体 Windows Latest 今天报道，微软 CEO 萨提亚 · 纳德拉近日在 Sources 播客节目表示，如今 Copilot 终于能够在 Excel 中构建复杂的多工作表商业模型，并允许用户进一步询问、分析和修改模型。这是因为微软有了足够强大的 AI 模型，能够胜任这些工作。 纳德拉表示，Copilot 过去一年企业付费订阅用户数已经超过 3000 万， 增长速度甚至超过了 Teams 。 不过他承认，Copilot 此前在 Excel 中的能力不足以处理复杂的业务模型，但商业客户还是得每个月为此支付了 30 美元 （IT之家注：现汇率约合 2",
-     "source": "IT之家",
-     "zh": "微软 CEO 纳德拉承认 Copilot 此前模型性能不足，难以胜任复杂 Excel 任务"
     },
     {
      "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
@@ -1959,14 +1967,6 @@
      "summary": "2026年，注定是Robotruck的转折之年。",
      "source": "钛媒体",
      "zh": "司机即服务，Robotruck的印钞机"
-    },
-    {
-     "title": "实测豆包购物：会推荐商品，但还不太会陪人逛街",
-     "link": "https://www.tmtpost.com/8227217.html",
-     "pubDate": "Thu, 03 Dec 2026 18:48:35 +0800",
-     "summary": "把商城装进AI，好用吗？",
-     "source": "钛媒体",
-     "zh": "实测豆包购物：会推荐商品，但还不太会陪人逛街"
     }
    ]
   },
@@ -1976,6 +1976,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Verizon expands 5G coverage to key New York City subway tunnels",
+     "link": "https://www.androidauthority.com/verizon-5g-nyc-subway-tunnels-3742558/",
+     "pubDate": "Thu, 03 Dec 2026 12:10:30 +0000",
+     "summary": "The deployment spans three New York City boroughs.",
+     "source": "Android Authority",
+     "zh": "Verizon expands 5G coverage to key New York City subway tunnels"
+    },
     {
      "title": "I replaced Google Assistant with Gemini across my smart home, and here’s how it went",
      "link": "https://www.androidauthority.com/google-assistant-to-gemini-upgrade-3741873/",
@@ -2047,14 +2055,6 @@
      "summary": "nubia has unveiled a new sub-$200 5G smartphone called the nubia S3. The nubia S3 is powered by the Unisoc T8300 SoC, paired with 4GB of RAM. It runs Android 16 out of the box and has 128GB of onboard storage, expandable by up to 1TB via a microSD card. The nubia S3 is built around a 6.8\" HD+ TFT di",
      "source": "GSMArena",
      "zh": "nubia S3 unveiled with a 120Hz screen and 50MP camera"
-    },
-    {
-     "title": "Survey reveals users overwhelmingly want RCS to work beyond Google Messages",
-     "link": "https://www.androidauthority.com/google-open-rcs-apis-third-party-apps-poll-results-3742510/",
-     "pubDate": "Thu, 03 Dec 2026 10:40:47 +0000",
-     "summary": "Readers are sick and tired of Google's app or nothing for RCS.",
-     "source": "Android Authority",
-     "zh": "Survey reveals users overwhelmingly want RCS to work beyond Google Messages"
     },
     {
      "title": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video",
@@ -2225,6 +2225,86 @@
    "total": 13,
    "items": [
     {
+     "title": "Meta’s scam prevention measures draw fresh EU challenge",
+     "link": "https://seekingalpha.com/news/4679070-metas-scam-prevention-measures-draw-fresh-eu-challenge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 07:25:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Meta’s scam prevention measures draw fresh EU challenge"
+    },
+    {
+     "title": "Super Group raises dividend by 200% to $0.15",
+     "link": "https://seekingalpha.com/news/4679079-super-group-raises-dividend-by-200-to-015?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 07:24:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Super Group raises dividend by 200% to $0.15"
+    },
+    {
+     "title": "Hershey to buy protein bar maker BUILT Brands for $2.8B",
+     "link": "https://seekingalpha.com/news/4679068-hershey-to-buy-protein-bar-maker-built-brands-for-28b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 07:23:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Hershey to buy protein bar maker BUILT Brands for $2.8B"
+    },
+    {
+     "title": "International Paper sets final terms for DS Smith spin-off",
+     "link": "https://seekingalpha.com/news/4679077-international-paper-sets-final-terms-for-ds-smith-spin-off?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 07:22:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "International Paper sets final terms for DS Smith spin-off"
+    },
+    {
+     "title": "Kroger falls after identical sales disappoint; Albertsons also lower",
+     "link": "https://seekingalpha.com/news/4679076-kroger-falls-after-identical-sales-disappoint-albertsons-also-lower?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 07:21:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kroger falls after identical sales disappoint; Albertsons also lower"
+    },
+    {
+     "title": "Electra advances Idaho exploration to identify new cobalt-copper targets, shares up",
+     "link": "https://seekingalpha.com/news/4679075-electra-advances-idaho-exploration-to-identify-new-cobalt-copper-targets-shares-up?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 07:20:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Electra advances Idaho exploration to identify new cobalt-copper targets, shares up"
+    },
+    {
+     "title": "Bitcoin plunges 13% as quantum security worries grow",
+     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+     "pubDate": "Thu, 03 Dec 2026 12:17:50 GMT",
+     "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+     "source": "CNBC",
+     "zh": "Bitcoin plunges 13% as quantum security worries grow"
+    },
+    {
+     "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+     "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+     "pubDate": "Thu, 03 Dec 2026 12:13:24 GMT",
+     "summary": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support.",
+     "source": "CNBC",
+     "zh": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence"
+    },
+    {
+     "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+     "link": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 12:11:00 GMT",
+     "summary": "Of the major Wall Street investment banks, Bank of America’s index target for 2027 is the most conservative, while Jefferies and Deutsche Bank are the most bullish.",
+     "source": "MarketWatch",
+     "zh": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup"
+    },
+    {
+     "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+     "link": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
+     "pubDate": "Thu, 03 Dec 2026 12:09:32 GMT",
+     "summary": "Norway has ousted the chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, in an unprecedented move.",
+     "source": "CNBC",
+     "zh": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government"
+    },
+    {
      "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
      "link": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
      "pubDate": "Thu, 03 Dec 2026 12:07:42 GMT",
@@ -2233,60 +2313,12 @@
      "zh": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong"
     },
     {
-     "title": "PVH Corp beats top-line and bottom-line estimates; updates FY26 outlook",
-     "link": "https://seekingalpha.com/news/4679071-pvh-corp-beats-top-line-and-bottom-line-estimates-updates-fy26-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 07:04:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "PVH Corp beats top-line and bottom-line estimates; updates FY26 outlook"
-    },
-    {
-     "title": "Destination XL Non-GAAP EPS of -$0.12 misses by $0.10, revenue of $97.7M beats by $1.2M",
-     "link": "https://seekingalpha.com/news/4679069-destination-xl-non-gaap-eps-of-0_12-misses-by-0_10-revenue-of-97_7m-beats-by-1_2m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 07:03:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Destination XL Non-GAAP EPS of -$0.12 misses by $0.10, revenue of $97.7M beats by $1.2M"
-    },
-    {
-     "title": "GSK starts late-stage trial to test if shingles shot can cut heart disease risk",
-     "link": "https://seekingalpha.com/news/4679067-gsk-to-test-shingles-shot-cut-heart-risk?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 07:03:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "GSK starts late-stage trial to test if shingles shot can cut heart disease risk"
-    },
-    {
-     "title": "Bally's eyes the finish line for its permanent casino in Chicago",
-     "link": "https://seekingalpha.com/news/4679066-ballys-eyes-the-finish-line-for-its-permanent-casino-in-chicago?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 07:02:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bally's eyes the finish line for its permanent casino in Chicago"
-    },
-    {
      "title": "特斯拉估值高达195倍，SpaceX若合并会不会“买贵了”？",
      "link": "https://wallstreetcn.com/articles/3787294",
      "pubDate": "Thu, 03 Dec 2026 20:01:49 +0800",
      "summary": "特斯拉与SpaceX的潜在合并，真正的难题并非业务能否协同，而是交易价格能否让双方股东接受。特斯拉接近195倍的远期市盈率，与持续下调的盈利预期形成反差，SpaceX若以高溢价收购，可能需要为其估值承担过高成本。 自Elon Musk于10月20日表示两家公司董事会正研究潜在合并以来，特斯拉股价已上涨14%，在“七巨头”中表现领先，并进入标普500指数同期表现前10%。 市场押注，SpaceX的航天、卫星和人工智能业务能够为特斯拉打开新的估值空间。 但股价反弹并未改变特斯拉今年的相对弱势。该股2026年以来仍下跌3%，同期标普500指数上涨8.1%。与此同时，市场持续下调对特斯拉2027年盈利",
      "source": "华尔街见闻",
      "zh": "特斯拉估值高达195倍，SpaceX若合并会不会“买贵了”？"
-    },
-    {
-     "title": "Science Applications Non-GAAP EPS of $3.07 beats by $0.73, revenue of $1.93B beats by $110M",
-     "link": "https://seekingalpha.com/news/4679065-science-applications-non-gaap-eps-of-3_07-beats-by-0_73-revenue-of-1_93b-beats-by-110m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 07:00:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Science Applications Non-GAAP EPS of $3.07 beats by $0.73, revenue of $1.93B beats by $110M"
-    },
-    {
-     "title": "BRP renews share buyback program",
-     "link": "https://seekingalpha.com/news/4679064-brp-renews-share-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 06:56:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BRP renews share buyback program"
     },
     {
      "title": "硕世生物实控人涉挪用资金被立案，股东内斗升级",
@@ -2417,14 +2449,6 @@
      "zh": "国模+国芯再突破：DeepSeek昇腾推理开源 国产算力生态进展几何？"
     },
     {
-     "title": "Bitcoin plunges 11% as quantum security worries grow",
-     "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-     "pubDate": "Thu, 03 Dec 2026 11:00:20 GMT",
-     "summary": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
-     "source": "CNBC",
-     "zh": "Bitcoin plunges 11% as quantum security worries grow"
-    },
-    {
      "title": "Making up for Elon Musk’s vandalism of foreign aid",
      "link": "https://www.ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e?syn-25a6b1a6=1",
      "pubDate": "Thu, 03 Dec 2026 11:00:06 GMT",
@@ -2439,30 +2463,6 @@
      "summary": "存储器行业正进入新一轮产能建设周期，但技术升级正在推高扩产成本。美光科技管理层预计，2027年和2028年全球存储器位元供应增速均只有20%出头，HBM等先进产品消耗更多晶圆，加上新厂建设周期较长，行业供给难以快速放量。 在瑞银近日举办的美光科技会议上， CEO Sanjay Mehrotra及管理层Mark Murphy表示，公司2027财年资本开支中，厂房建设支出占比预计接近一半，高于2026财年的约三分之一。 美光计划先建设厂房，再根据需求安排设备安装，以控制投资节奏。 管理层预计，2027年和2028年存储器供应将比2026年更加紧张。自然年第四季度，DRAM价格继续小幅上涨，NAND",
      "source": "华尔街见闻",
      "zh": "美光：2027年近半资本开支盖厂房，位元供给增速仍只有20%出头"
-    },
-    {
-     "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers",
-     "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 10:48:00 GMT",
-     "summary": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
-     "source": "MarketWatch",
-     "zh": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers"
-    },
-    {
-     "title": "新央企+1！近6年迎来11张“新面孔”",
-     "link": "http://finance.eastmoney.com/news/11137,202612033946644288.html",
-     "pubDate": "Thu, 03 Dec 2026 18:45:41 +0800",
-     "summary": "国务院国资委昨日公告组建中国特种化工集团有限公司（下称中国特化）。受此影响， 北化股份 和 江南化工 今日均一字涨停，带动化工板块集体走强。 该新央企组建后，国务院国资委监管的中央企业增至101家，在当日更新的央企名录中，中国特化位列第10位，处于中国航空发动机集团有限公司（序号9）与中国融通 资产管理 集团有限公司（序号11）之间。 同日，兵器工业集团旗下上市公司 江南化工 和 北化股份 公告称，中国特化将通过先托管、后无偿划转的方式成为两家公司的实际控制人。根据公告，兵器工业集团通过北方特种能源集团持有 江南化工 21.74%的股份，通过北化研究院集团持有 北化股份 7.24%的股份。 公",
-     "source": "东方财富资讯",
-     "zh": "新央企+1！近6年迎来11张“新面孔”"
-    },
-    {
-     "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
-     "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
-     "pubDate": "Thu, 03 Dec 2026 10:39:51 GMT",
-     "summary": "Circle and other US digital asset firms down in pre-market trading",
-     "source": "Financial Times",
-     "zh": "Bitcoin tumbles as NSA warning sparks crypto security fears"
     }
    ]
   },

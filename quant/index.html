@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>双市场看板 · 只读</title>
+<title>双市场交易台</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif}
@@ -16,7 +16,7 @@ h1{font-size:19px;margin:0}
 .tag{font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px}
 .tag-a{background:rgba(88,166,255,.15);color:#58a6ff}
 .tag-b{background:rgba(210,153,34,.15);color:#d29922}
-.row{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #21262d;border-radius:11px;margin-bottom:8px;background:#12171e}
+.row{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #21262d;border-radius:11px;margin-bottom:8px;background:#12171e;align-items:flex-end}
 .row.red{border-color:rgba(248,81,73,.35);background:rgba(248,81,73,.07)}
 .row.green{border-color:rgba(63,185,80,.35);background:rgba(63,185,80,.07)}
 .row .n{font-weight:700;font-size:14px}
@@ -25,35 +25,47 @@ table{width:100%;border-collapse:collapse}
 th{font-size:11px;color:#7d8590;font-weight:600;text-align:right;padding:6px 4px;border-bottom:1px solid #21262d}
 th:first-child,td:first-child{text-align:left}
 td{font-size:13px;padding:9px 4px;border-bottom:1px solid #1c2128;text-align:right}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:6px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:8px;margin:6px 0 10px}
 .kv{background:#12171e;border-radius:11px;padding:10px 12px;border:1px solid #21262d}
 .kv .k{font-size:11px;color:#7d8590}
 .kv .v{font-size:17px;font-weight:700;margin-top:3px}
 .empty{color:#7d8590;font-size:13px;padding:4px 2px}
 .up{color:#f85149}.down{color:#3fb950}
-.gate{max-width:360px;margin:14vh auto;background:#161b22;border:1px solid #21262d;border-radius:14px;padding:26px;text-align:center}
+.gate{max-width:360px;margin:12vh auto;background:#161b22;border:1px solid #21262d;border-radius:14px;padding:26px;text-align:center}
 .gate h2{font-size:16px;margin:0 0 6px}
 .gate p{color:#7d8590;font-size:12px;margin:0 0 16px;line-height:1.6}
 .gate input{width:100%;padding:11px 12px;border-radius:9px;border:1px solid #30363d;background:#0d1117;color:#e6edf3;font-size:16px;text-align:center;letter-spacing:6px}
-.gate button{margin-top:12px;width:100%;padding:11px;border:0;border-radius:9px;background:#238636;color:#fff;font-size:14px;cursor:pointer}
-.gate .err{color:#f85149;font-size:12px;margin-top:10px;min-height:16px}
+.btn{border:0;border-radius:9px;padding:8px 12px;font-size:13px;font-weight:600;cursor:pointer;background:#21262d;color:#e6edf3}
+.btn-red{background:#8e1f1b;color:#fff}.btn-green{background:#238636;color:#fff}.btn-blue{background:#1f6feb;color:#fff}
+.btn:active{transform:translateY(1px)}
+input.num{width:92px;padding:7px;border:1px solid #30363d;border-radius:8px;background:#0d1117;color:#e6edf3;text-align:right;font-size:14px}
+label{font-size:11px;color:#7d8590;display:block;margin-bottom:3px}
 .foot{text-align:center;font-size:11px;color:#484f58;margin-top:18px;line-height:1.8}
 .logout{font-size:12px;color:#7d8590;cursor:pointer;border:1px solid #30363d;border-radius:8px;padding:4px 10px;background:none}
+details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:#58a6ff;font-weight:600}
+.formline{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end;margin-top:10px}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;background:#e6edf3;color:#0d1117;padding:11px 18px;border-radius:10px;font-size:13px;opacity:0;transition:.25s;pointer-events:none;max-width:92vw;font-weight:600}
+#toast.show{opacity:1}
+.note{font-size:11px;color:#7d8590;margin-top:6px;line-height:1.6}
+.warn{font-size:12px;color:#d29922;background:rgba(210,153,34,.1);border:1px solid rgba(210,153,34,.3);border-radius:9px;padding:9px 10px;margin-bottom:8px}
 </style>
 </head>
 <body>
 <div id="gate" class="gate">
-  <h2>双市场看板</h2>
-  <p>只读镜像 · 请输入口令<br>A股 ETF + BTC 现货</p>
+  <h2>双市场交易台</h2>
+  <p>请输入口令<br>A股 ETF + BTC 现货</p>
   <input id="pass" type="password" inputmode="numeric" maxlength="12" placeholder="••••••">
-  <button id="go">查看</button>
-  <div class="err" id="err"></div>
+  <button class="btn btn-green" style="width:100%;padding:11px" id="go">进入</button>
+  <div style="color:#f85149;font-size:12px;margin-top:10px;min-height:16px" id="err"></div>
 </div>
 
 <div class="wrap" id="app" style="display:none">
   <div class="top">
-    <div><h1>双市场看板</h1><div class="sub" id="sub"></div></div>
-    <button class="logout" onclick="logout()">退出</button>
+    <div><h1>双市场交易台</h1><div class="sub" id="sub"></div></div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <span class="sub" id="qcount"></span>
+      <button class="logout" onclick="logout()">退出</button>
+    </div>
   </div>
 
   <div class="card">
@@ -62,6 +74,17 @@ td{font-size:13px;padding:9px 4px;border-bottom:1px solid #1c2128;text-align:rig
     <div id="a-sells"></div>
     <div style="font-size:13px;font-weight:600;color:#adbac7;margin:14px 0 4px">当前持仓</div>
     <div id="a-pos"></div>
+    <details id="manual-box">
+      <summary>手动补录持仓</summary>
+      <div class="formline">
+        <div><label>代码</label><input class="num" id="m-code" placeholder="512480"></div>
+        <div><label>名称</label><input class="num" id="m-name" placeholder="半导体"></div>
+        <div><label>成交价</label><input class="num" id="m-price" type="number" step="0.001"></div>
+        <div><label>股数</label><input class="num" id="m-shares" type="number" step="100"></div>
+        <div><label>ATR14</label><input class="num" id="m-atr" type="number" step="0.001"></div>
+        <button class="btn btn-blue" onclick="submitManual()">提交</button>
+      </div>
+    </details>
   </div>
 
   <div class="card">
@@ -70,34 +93,100 @@ td{font-size:13px;padding:9px 4px;border-bottom:1px solid #1c2128;text-align:rig
     <div id="b-body"></div>
   </div>
 
+  <div class="card">
+    <h2>远程录入设置</h2>
+    <details id="token-box">
+      <summary>GitHub Token（首次录入前填一次）</summary>
+      <div class="formline">
+        <div style="flex:1;min-width:200px"><label>Fine-grained PAT（仅本仓库 Contents: Read &amp; Write）</label>
+          <input class="num" id="gh-token" style="width:100%;text-align:left" placeholder="github_pat_..."></div>
+        <button class="btn btn-blue" onclick="saveToken()">保存</button>
+      </div>
+      <div class="note">指令会用你的口令加密后写入仓库，主机每 5 分钟拉取并执行；手机只保存 token，不保存其他东西。</div>
+    </details>
+    <div id="remote-log" class="note"></div>
+  </div>
+
   <div class="foot">
-    只读镜像 · 成交录入请在本机控制台（127.0.0.1:8765）操作<br>
-    数据每次收盘/早盘推送后自动同步 · 仅供研究，不构成投资建议
+    主机每 5 分钟同步一次 · 提交后稍等片刻再刷新查看<br>
+    数据加密存储 · 仅供研究，不构成投资建议
   </div>
 </div>
+
+<div id="toast"></div>
 
 <script>
 const $ = id => document.getElementById(id);
 const fmt = (v,d=2) => (v==null||isNaN(v)) ? '--' : Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const pct = v => (v>=0?'+':'') + Number(v).toFixed(2) + '%';
 const b64ToBytes = b64 => Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+const bytesToB64 = bytes => btoa(String.fromCharCode(...new Uint8Array(bytes)));
 const enc = new TextEncoder();
+let PASS = '';
+let DATA = null;
+const REPO = 'Zacky-yu/xiao-long-finance-daily';
 
-async function deriveKey(pass, salt, iter) {
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),3000);}
+
+async function deriveKey(pass, salt, iter, usage){
   const base = await crypto.subtle.importKey('raw', enc.encode(pass), 'PBKDF2', false, ['deriveKey']);
-  return crypto.subtle.deriveKey({ name:'PBKDF2', salt, iterations:iter, hash:'SHA-256' }, base, { name:'AES-GCM', length:256 }, false, ['decrypt']);
+  return crypto.subtle.deriveKey({name:'PBKDF2', salt, iterations:iter, hash:'SHA-256'}, base, {name:'AES-GCM', length:256}, false, [usage]);
 }
-
-async function fetchDecrypt(pass) {
-  const r = await fetch('state.enc.json?_=' + Date.now());
-  if (!r.ok) throw new Error('no data');
-  const p = await r.json();
-  const key = await deriveKey(pass, b64ToBytes(p.salt), p.iter);
-  const pt = await crypto.subtle.decrypt({ name:'AES-GCM', iv: b64ToBytes(p.iv) }, key, b64ToBytes(p.ct));
+async function decryptJSON(p, pass){
+  const key = await deriveKey(pass, b64ToBytes(p.salt), p.iter, 'decrypt');
+  const pt = await crypto.subtle.decrypt({name:'AES-GCM', iv:b64ToBytes(p.iv)}, key, b64ToBytes(p.ct));
   return JSON.parse(new TextDecoder().decode(pt));
 }
+async function encryptJSON(obj, pass){
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const key = await deriveKey(pass, salt, 310000, 'encrypt');
+  const ct = await crypto.subtle.encrypt({name:'AES-GCM', iv}, key, enc.encode(JSON.stringify(obj)));
+  return {v:1, alg:'AES-256-GCM', kdf:'PBKDF2-SHA256', iter:310000, salt:bytesToB64(salt), iv:bytesToB64(iv), ct:bytesToB64(ct)};
+}
 
-function renderAshare(a) {
+async function fetchState(){
+  const r = await fetch('state.enc.json?_=' + Date.now(), {cache:'no-store'});
+  if (!r.ok) throw new Error('no state');
+  return decryptJSON(await r.json(), PASS);
+}
+async function fetchQueue(){
+  try{ const r = await fetch('commands.json?_=' + Date.now(), {cache:'no-store'}); if(!r.ok) return {commands:[]}; return await decryptJSON(await r.json(), PASS); }
+  catch(e){ return {commands:[]}; }
+}
+
+function token(){ return localStorage.getItem('quant_gh_token') || ''; }
+function saveToken(){ const v = $('gh-token').value.trim(); if(!v) return toast('请填 token'); localStorage.setItem('quant_gh_token', v); $('gh-token').value=''; toast('已保存'); }
+async function gh(path, method='GET', body){
+  const t = token();
+  if(!t) throw new Error('先填 GitHub Token');
+  const r = await fetch('https://api.github.com/repos/' + REPO + '/contents/' + path, {
+    method, headers:{'Authorization':'Bearer '+t, 'Accept':'application/vnd.github+json', 'Content-Type':'application/json'}, body: body?JSON.stringify(body):undefined
+  });
+  if(!r.ok) throw new Error('GitHub ' + r.status);
+  return r.status === 204 ? null : r.json();
+}
+
+async function submitCmd(type, payload){
+  if(!PASS) return;
+  try{
+    let queue;
+    try{ queue = await fetchQueue(); }catch(e){ queue = {commands: []}; }
+    const cmds = queue.commands || [];
+    cmds.push({id: (crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random())), ts: new Date().toISOString(), type, payload});
+    const body = {v:1, commands: cmds};
+    const encrypted = await encryptJSON(body, PASS);
+    let sha = null;
+    try{ const info = await gh('quant/commands.json'); sha = info.sha; }catch(e){ if(!String(e.message).includes('404')) throw e; }
+    const put = {message:'quant: 远程指令 ' + type, content: bytesToB64(new TextEncoder().encode(JSON.stringify(encrypted))), branch:'main'};
+    if(sha) put.sha = sha;
+    await gh('quant/commands.json', 'PUT', put);
+    toast('已提交，主机同步后生效');
+    refreshQueueCount();
+  }catch(e){ toast('提交失败：' + e.message); if(String(e.message).includes('Token')) $('token-box').open = true; }
+}
+
+function renderAshare(a){
   $('a-date').textContent = '信号日 ' + (a.signal_date || '--');
   const buys = a.pending_buys || [], sells = a.pending_sells || [], pos = a.positions || {};
   $('a-buys').innerHTML = buys.length ? buys.map(x => `
@@ -105,26 +194,29 @@ function renderAshare(a) {
       <div><div class="n">买入 ${x.name} <span class="sub">${x.code}</span></div>
         <div class="m">${x.shares} 股 · 限价 ${fmt(x.limit_price,3)} · 止损 ${fmt(x.hard_stop,3)}<br>
         参考收盘 ${fmt(x.ref_close,3)} · MA44 ${fmt(x.ma44,3)} · 偏离 ${pct(x.dev)} · ${x.reason}</div></div>
+      <div><label>实际成交均价</label><input class="num" id="buy-${x.code}" type="number" step="0.001" value="${x.limit_price}">
+        <div style="margin-top:6px"><button class="btn btn-red" onclick="fill('${x.code}')">确认买入</button></div></div>
     </div>`).join('') : '<div class="empty">今日无待买信号</div>';
 
   $('a-sells').innerHTML = sells.length ? sells.map(x => `
     <div class="row green">
       <div><div class="n">卖出 ${x.name} <span class="sub">${x.code}</span></div>
         <div class="m">${x.shares} 股 · 收盘 ${fmt(x.close,3)} · ${x.reason}<br>MA44 ${fmt(x.ma44,3)} · 硬止损 ${fmt(x.hard_stop,3)}</div></div>
+      <div><button class="btn btn-green" onclick="sell('${x.code}')">确认卖出</button></div>
     </div>`).join('') : '';
 
   const codes = Object.keys(pos);
-  $('a-pos').innerHTML = codes.length ? `<table><tr><th>模块</th><th>股数</th><th>成本</th><th>硬止损</th><th>市值</th></tr>` +
+  $('a-pos').innerHTML = codes.length ? `<table><tr><th>模块</th><th>股数</th><th>成本</th><th>硬止损</th><th></th></tr>` +
     codes.map(c => { const p = pos[c]; return `<tr>
       <td>${p.name||c}<div class="sub">${c}</div></td>
       <td>${fmt(p.shares,0)}</td>
       <td>${fmt(p.entry_price,3)}</td>
       <td class="down">${fmt(p.hard_stop,3)}</td>
-      <td>${fmt((p.entry_price||0)*(p.shares||0),0)}</td></tr>`; }).join('') + '</table>'
+      <td><button class="btn" onclick="closePos('${c}')">平仓</button></td></tr>`; }).join('') + '</table>'
     : '<div class="empty">当前空仓</div>';
 }
 
-function renderBtc(b) {
+function renderBtc(b){
   const dist = b.latest_ma44 ? ((b.latest_close - b.latest_ma44)/b.latest_ma44*100) : null;
   $('b-status').textContent = b.in_position ? '持仓中' : '空仓';
   $('b-grid').innerHTML = `
@@ -133,35 +225,80 @@ function renderBtc(b) {
     <div class="kv"><div class="k">偏离 MA44</div><div class="v ${dist>=0?'up':'down'}">${dist==null?'--':pct(dist)}</div></div>
     <div class="kv"><div class="k">ATR14</div><div class="v">${fmt(b.latest_atr14)}</div></div>
     <div class="kv"><div class="k">信号日</div><div class="v" style="font-size:14px">${b.signal_date||'--'}</div></div>`;
+
   if (b.in_position) {
     $('b-body').innerHTML = `<div class="row">
       <div><div class="n">持仓 ${fmt(b.qty,4)} BTC</div>
-      <div class="m">成本 ${fmt(b.entry_price)} · 硬止损 ${fmt(b.hard_stop)}<br>入场 ${b.entry_date||'--'}</div></div></div>`;
-  } else if (b.pending_buy) {
-    const p = b.pending_buy;
-    $('b-body').innerHTML = `<div class="row red">
-      <div><div class="n">突破待买</div>
-      <div class="m">参考 ${fmt(p.ref_price)} · 建议 ${fmt(p.qty,4)} BTC · 预设止损 ${fmt(p.hard_stop)}</div></div></div>`;
+      <div class="m">成本 ${fmt(b.entry_price)} · 硬止损 ${fmt(b.hard_stop)}<br>入场 ${b.entry_date||'--'}</div></div>
+      <div><button class="btn" onclick="btcClose()">清仓重置</button></div></div>`;
   } else {
-    $('b-body').innerHTML = '<div class="empty">无待买信号</div>';
+    const p = b.pending_buy;
+    const ref = p ? p.ref_price : (b.latest_close||0);
+    const qty = p ? p.qty : 0;
+    $('b-body').innerHTML = `
+      ${p?`<div class="warn">🚀 突破待买：参考 ${fmt(p.ref_price)} · 建议 ${fmt(p.qty,4)} BTC · 预设止损 ${fmt(p.hard_stop)}</div>`:''}
+      <div class="formline">
+        <div><label>成交均价 (USDT)</label><input class="num" id="btc-price" type="number" step="0.01" value="${ref}"></div>
+        <div><label>数量 (BTC)</label><input class="num" id="btc-qty" type="number" step="0.0001" value="${qty}"></div>
+        <button class="btn btn-red" onclick="btcBuy()">确认买入</button>
+      </div>`;
   }
 }
 
-async function unlock(pass, remember) {
-  try {
-    const d = await fetchDecrypt(pass);
+async function refreshQueueCount(){
+  const q = await fetchQueue();
+  const n = (q.commands||[]).length;
+  $('qcount').textContent = n ? `待应用 ${n} 条` : '';
+}
+
+async function refresh(){
+  try{
+    DATA = await fetchState();
+    renderAshare(DATA.ashare); renderBtc(DATA.btc);
+    $('sub').textContent = '同步于 ' + DATA.generated_at;
+    if(DATA.remote_results && DATA.remote_results.length){
+      $('remote-log').innerHTML = '最近指令：<br>' + DATA.remote_results.map(r=>`${r.ts} ${r.ok?'✅':'❌'} ${r.msg}`).join('<br>');
+    }
+    refreshQueueCount();
+  }catch(e){ /* 口令错误在 unlock 里处理 */ }
+}
+
+async function unlock(pass){
+  try{
+    PASS = pass;
+    const d = await fetchState();
+    DATA = d;
+    localStorage.setItem('quant_pass', pass);
+    $('gate').style.display='none'; $('app').style.display='block';
     renderAshare(d.ashare); renderBtc(d.btc);
     $('sub').textContent = '同步于 ' + d.generated_at;
-    $('gate').style.display = 'none'; $('app').style.display = 'block';
-    if (remember) localStorage.setItem('quant_pass', pass);
-  } catch (e) {
-    $('err').textContent = '口令错误，或数据还没同步';
-  }
+    if(d.remote_results && d.remote_results.length){
+      $('remote-log').innerHTML = '最近指令：<br>' + d.remote_results.map(r=>`${r.ts} ${r.ok?'✅':'❌'} ${r.msg}`).join('<br>');
+    }
+    refreshQueueCount();
+  }catch(e){ $('err').textContent = '口令错误，或数据还没同步'; }
 }
-function logout(){ localStorage.removeItem('quant_pass'); $('gate').style.display='block'; $('app').style.display='none'; $('pass').value=''; }
-$('go').onclick = () => unlock($('pass').value, true);
-$('pass').addEventListener('keydown', e => { if (e.key === 'Enter') $('go').click(); });
-(async () => { const s = localStorage.getItem('quant_pass'); if (s) await unlock(s, true); })();
+function logout(){ localStorage.removeItem('quant_pass'); PASS=''; $('gate').style.display='block'; $('app').style.display='none'; $('pass').value=''; }
+
+function fill(code){ const v = parseFloat($('buy-'+code).value); if(!v) return toast('请填成交价'); submitCmd('ashare_fill', {code, price:v}); }
+function sell(code){ if(!confirm('确认已卖出 '+code+' ？')) return; submitCmd('ashare_sell', {code}); }
+function closePos(code){ if(!confirm('平仓 '+code+' ？')) return; submitCmd('ashare_close', {code}); }
+function submitManual(){
+  const code=$('m-code').value.trim(), name=$('m-name').value.trim(), price=parseFloat($('m-price').value), shares=parseInt($('m-shares').value,10), atr=parseFloat($('m-atr').value)||0;
+  if(!code||!price||!shares) return toast('代码/价格/股数必填');
+  submitCmd('ashare_manual', {code, name, price, shares, atr14:atr});
+}
+function btcBuy(){ const price=parseFloat($('btc-price').value), qty=parseFloat($('btc-qty').value); if(!price||!qty) return toast('价格和数量必填'); submitCmd('btc_buy', {price, qty}); }
+function btcClose(){ if(!confirm('清仓重置 BTC？')) return; submitCmd('btc_close', {}); }
+
+$('go').onclick = () => unlock($('pass').value);
+$('pass').addEventListener('keydown', e => { if(e.key==='Enter') $('go').click(); });
+(async () => {
+  if(token()) { /* ok */ } else { $('token-box').open = true; }
+  const saved = localStorage.getItem('quant_pass');
+  if(saved) await unlock(saved);
+  setInterval(()=>{ if(PASS) refresh(); }, 60000);
+})();
 </script>
 </body>
 </html>

@@ -187,8 +187,12 @@ async function gh(path, method='GET', body){
   return r.status === 204 ? null : r.json();
 }
 
+let BUSY = false;
 async function submitCmd(type, payload){
   if(!PASS) return;
+  if(BUSY){ toast('上一条还在提交中，稍等'); return; }
+  BUSY = true;
+  setTimeout(()=>{ BUSY = false; }, 3000);
   try{
     let queue;
     try{ queue = await fetchQueue(); }catch(e){ queue = {commands: []}; }
@@ -201,8 +205,10 @@ async function submitCmd(type, payload){
     const put = {message:'quant: 远程指令 ' + type, content: bytesToB64(new TextEncoder().encode(JSON.stringify(encrypted))), branch:'main'};
     if(sha) put.sha = sha;
     await gh('quant/commands.json', 'PUT', put);
-    toast('已提交，主机同步后生效');
+    toast('已提交，1 分钟内生效');
     refreshQueueCount();
+    setTimeout(()=>refresh(), 15000);
+    setTimeout(()=>refresh(), 70000);
   }catch(e){ toast('提交失败：' + e.message); if(String(e.message).includes('Token')) $('token-box').open = true; }
 }
 

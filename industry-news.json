@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 03:58:52",
+ "generated_at": "2026/12/4 04:12:21",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "The most important indicator in AI hasn’t turned red yet",
+     "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+     "pubDate": "Thu, 03 Dec 2026 19:59:55 +0000",
+     "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+     "source": "TechCrunch AI",
+     "zh": "The most important indicator in AI hasn’t turned red yet"
+    },
     {
      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
@@ -71,14 +79,6 @@
      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
      "source": "TechCrunch AI",
      "zh": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
-    },
-    {
-     "title": "Dew’s new web browser is an Arc alternative with AI agents",
-     "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-     "pubDate": "Thu, 03 Dec 2026 15:17:42 +0000",
-     "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-     "source": "TechCrunch AI",
-     "zh": "Dew’s new web browser is an Arc alternative with AI agents"
     },
     {
      "title": "手机市场，即将跌掉一个“小米”",
@@ -833,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Renewables Really Do Lower Electricity Prices. The Bill Is Hiding It",
+     "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Renewables-Really-Do-Lower-Electricity-Prices-The-Bill-Is-Hiding-It.html",
+     "pubDate": "Thu, 03 Dec 2026 14:00:00 -0600",
+     "summary": "For years, the debate over renewable electricity costs has been trapped between two sets of numbers. Supporters point to the spectacular decline in the cost of solar panels and wind turbines. Critics point to electricity bills, grid expansion, subsidies, balancing costs and the growing number of hou",
+     "source": "OilPrice",
+     "zh": "Renewables Really Do Lower Electricity Prices. The Bill Is Hiding It"
+    },
+    {
      "title": "Trump Expands U.S. Influence in the Caucasus With Landmark Deals",
      "link": "https://oilprice.com/Geopolitics/Asia/Trump-Expands-US-Influence-in-the-Caucasus-With-Landmark-Deals.html",
      "pubDate": "Thu, 03 Dec 2026 13:00:00 -0600",
@@ -895,14 +903,6 @@
      "summary": "Volvo first showed off the new XC90 Long-Range Plug-In Hybrid at an exclusive global event in London we attended back in September. They’ve had a few months to get it sorted, so they invited us out to Copenhagen to be some of the first people outside of Volvo to drive ... [continued] The post First ",
      "source": "CleanTechnica",
      "zh": "First Drive of the Volvo XC90 Long-Range Plug-In Hybrid"
-    },
-    {
-     "title": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
-     "link": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html",
-     "pubDate": "Thu, 03 Dec 2026 11:00:00 -0600",
-     "summary": "Americans are finally getting some relief at the gasoline pump. After reaching approximately $4.48 per gallon in late September, the national average price of regular gasoline has fallen to about $3.53 as of November 28. That’s a decline of roughly 95 cents per gallon in just over two months, with m",
-     "source": "OilPrice",
-     "zh": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon"
     },
     {
      "title": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?",
@@ -1081,6 +1081,22 @@
    "total": 7,
    "items": [
     {
+     "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
+     "link": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
+     "pubDate": "Thu, 03 Dec 2026 19:53:57 +0000",
+     "summary": "Study showed how cancer cells can share resources required for growth directly through connections between cells, suggesting that a tumour may act as a cooperative ecosystem, and pointing to potential cancer vulnerability. The post How Cancer Cells Cooperate and Share Resources Required for Growth a",
+     "source": "GEN",
+     "zh": "How Cancer Cells Cooperate and Share Resources Required for Growth"
+    },
+    {
+     "title": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery",
+     "link": "https://www.genengnews.com/topics/artificial-intelligence/talus-bio-raises-14m-to-scale-structure-free-ai-drug-discovery/",
+     "pubDate": "Thu, 03 Dec 2026 19:52:33 +0000",
+     "summary": "Talus Bio will use the funding to further develop its Ptarmigan AI models and to scale MARMOT, its proprietary proteomics platform for measuring how compounds interact with proteins. The post Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery appeared first on GEN - Genetic Engineering ",
+     "source": "GEN",
+     "zh": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery"
+    },
+    {
      "title": "Auchincloss steers away from IRA, proposes four new drug bills",
      "link": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
      "pubDate": "Thu, 03 Dec 2026 19:42:45 +0000",
@@ -1233,22 +1249,6 @@
      "zh": "Enhancing the Stability of Lactobacillus crispatus for Vaginal Probiotic Therapies"
     },
     {
-     "title": "French Research Center Seeks Greater AAV Production Efficiency",
-     "link": "https://www.genengnews.com/topics/bioprocessing/french-research-center-seeks-greater-aav-production-efficiency/",
-     "pubDate": "Wed, 02 Dec 2026 17:00:53 +0000",
-     "summary": "Adeno-associated viral vector production is treading the path of older technologies, with a need for efficiency gains, especially in upstream production. French research center Généthon is taking up the challenge. The post French Research Center Seeks Greater AAV Production Efficiency appeared first",
-     "source": "GEN",
-     "zh": "French Research Center Seeks Greater AAV Production Efficiency"
-    },
-    {
-     "title": "Bioprocess Impeller Performance Averages Hide Hot Spots",
-     "link": "https://www.genengnews.com/topics/bioprocessing/bioprocess-impeller-performance-averages-hide-hot-spots/",
-     "pubDate": "Wed, 02 Dec 2026 17:00:50 +0000",
-     "summary": "Bioreactor scale-up affects impeller performance, so bioprocess engineers should consider their types, placements, and configurations. Research reports that the lowest average shear rates may have the highest peak shears, and vice versa. The post Bioprocess Impeller Performance Averages Hide Hot Spo",
-     "source": "GEN",
-     "zh": "Bioprocess Impeller Performance Averages Hide Hot Spots"
-    },
-    {
      "title": "Argenx, with new data, unlocks a second major drug franchise",
      "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
      "pubDate": "Wed, 02 Dec 2026 10:42:00 -0500",
@@ -1280,6 +1280,14 @@
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
+     "pubDate": "Thu, 03 Dec 2026 20:00:00 +0000",
+     "summary": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
+     "source": "Space.com",
+     "zh": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn"
+    },
     {
      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
      "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
@@ -1383,14 +1391,6 @@
      "summary": "\"This is a very clear statement that they don't want to play anymore.\"",
      "source": "Space.com",
      "zh": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement"
-    },
-    {
-     "title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
-     "link": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
-     "pubDate": "Thu, 03 Dec 2026 11:00:00 +0000",
-     "summary": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
-     "source": "Space.com",
-     "zh": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system"
     },
     {
      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
@@ -1737,6 +1737,14 @@
    "total": 18,
    "items": [
     {
+     "title": "First major Googlebook update improves virtual desktops, file management, and more",
+     "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+     "pubDate": "Thu, 03 Dec 2026 20:01:42 +0000",
+     "summary": "Google is addressing several notable pain points in its new laptop OS.",
+     "source": "Ars Technica",
+     "zh": "First major Googlebook update improves virtual desktops, file management, and more"
+    },
+    {
      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
      "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
      "pubDate": "Thu, 03 Dec 2026 19:50:34 +0000",
@@ -1772,7 +1780,7 @@
      "title": "NixOS 26.11 Released",
      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
      "pubDate": "Thu, 03 Dec 2026 19:24:34 +0000",
-     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 17 # Comments: 0",
+     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 55 # Comments: 1",
      "source": "Hacker News",
      "zh": "NixOS 26.11 Released"
     },
@@ -1828,7 +1836,7 @@
      "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
      "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
      "pubDate": "Thu, 03 Dec 2026 18:54:06 +0000",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html Comments URL: https://news.ycombinator.com/item?id=50750642 Points: 27 # Comments: 8",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html Comments URL: https://news.ycombinator.com/item?id=50750642 Points: 38 # Comments: 18",
      "source": "Hacker News",
      "zh": "Huang Says He Had Security Clearance but Did Not Report His Affair"
     },
@@ -1849,6 +1857,14 @@
      "zh": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
     },
     {
+     "title": "Flux 3.1 Image",
+     "link": "https://bfl.ai/blog/flux-3-1",
+     "pubDate": "Thu, 03 Dec 2026 18:30:20 +0000",
+     "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 10 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Flux 3.1 Image"
+    },
+    {
      "title": "Jensen Huang admits under questioning that he has held a federal security clearance but he did not disclose his affair with Alice Huang to the US government (New York Times)",
      "link": "https://www.techmeme.com/261203/p52#a261203p52",
      "pubDate": "Thu, 03 Dec 2026 13:30:06 -0500",
@@ -1860,7 +1876,7 @@
      "title": "Post-quantum key exchange in Tailscale v1.106",
      "link": "https://tailscale.com/blog/pqc-key-exchange",
      "pubDate": "Thu, 03 Dec 2026 18:29:02 +0000",
-     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 83 # Comments: 13",
+     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 109 # Comments: 19",
      "source": "Hacker News",
      "zh": "Post-quantum key exchange in Tailscale v1.106"
     },
@@ -1871,14 +1887,6 @@
      "summary": "Pillowfort will be available users aged 18 and above at launch",
      "source": "TechCrunch",
      "zh": "Google’s newest app is a collaborative game builder, Pillowfort"
-    },
-    {
-     "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-     "link": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-     "pubDate": "Thu, 03 Dec 2026 17:59:50 +0000",
-     "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 72 # Comments: 52",
-     "source": "Hacker News",
-     "zh": "Goldman Sachs is seeing the first signs of AI taking American jobs"
     },
     {
      "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
@@ -1900,7 +1908,7 @@
      "title": "Rex is now publicly available",
      "link": "https://www.superlogical.com/rex",
      "pubDate": "Thu, 03 Dec 2026 17:37:30 +0000",
-     "summary": "Article URL: https://www.superlogical.com/rex Comments URL: https://news.ycombinator.com/item?id=50749455 Points: 40 # Comments: 3",
+     "summary": "Article URL: https://www.superlogical.com/rex Comments URL: https://news.ycombinator.com/item?id=50749455 Points: 41 # Comments: 3",
      "source": "Hacker News",
      "zh": "Rex is now publicly available"
     },
@@ -1908,7 +1916,7 @@
      "title": "Prelude 9B open European model",
      "link": "https://openeurollm.eu/blog/prelude-announcement",
      "pubDate": "Thu, 03 Dec 2026 17:32:51 +0000",
-     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 365 # Comments: 61",
+     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 393 # Comments: 71",
      "source": "Hacker News",
      "zh": "Prelude 9B open European model"
     },
@@ -1967,14 +1975,6 @@
      "summary": "IT之家 12 月 3 日消息，当地时间 1 日，Lucid 宣布旗下 Gravity Grand Touring 纯电 SUV 单次充电行驶 1002.98 公里，拿下了一项吉尼斯世界纪录 —— 单次充电行驶里程最长的电动 SUV 。 Lucid 公布纪录的时间，恰逢公司计划于 2027 年进入法国市场之际，为证明车辆能够应对法国道路环境，挑战路线特意安排在一年中 最不利于续航表现 的月份。 2026 年 11 月 21 日至 23 日，该车横穿法国完成挑战。曾获得多项吉尼斯世界纪录的企业家乌米特 · 萨班哲与团队驾驶 Gravity Grand Touring， 连续行驶了 27 小时 6",
      "source": "IT之家",
      "zh": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录"
-    },
-    {
-     "title": "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里",
-     "link": "https://www.ithome.com/1/036/657.htm",
-     "pubDate": "Thu, 03 Dec 2026 15:38:01 GMT",
-     "summary": "IT之家 12 月 3 日消息，华为智能汽车解决方案 BU 官方微博今日正式发布华为乾崑 11 月安全出行报告。 华为官方公布数据：华为乾崑智驾 ADS 辅助驾驶状态下，发生一次严重碰撞前的平均安全行驶里程， 是中国人驾平均值（推算）的 6.06 倍 。另外，累计辅助驾驶里程 184.8 亿公里（非实时最新数据）、组队出行累计 1.43 万次， 辅助驾驶月活用户占比 94.5% 。 IT之家查询华为乾崑官网获悉， 乾崑智驾累计辅助驾驶里程截至目前已突破 186 亿公里 ，搭载乾崑智驾车辆累计行驶总里程也已突破 515 亿公里。",
-     "source": "IT之家",
-     "zh": "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里"
     }
    ]
   },
@@ -1984,6 +1984,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple Calendar’s tentpole iOS 27 feature isn’t for everyone, here’s how to disable it",
+     "link": "https://9to5mac.com/2026/12/03/apple-calendars-tentpole-ios-27-feature-isnt-for-everyone-heres-how-to-disable-it/",
+     "pubDate": "Thu, 03 Dec 2026 20:05:05 +0000",
+     "summary": "Apple Calendar added a new feature in iOS 27 that I’ve long wanted: natural language detection when creating events. But as with any fundamental change to a core feature, this AI feature might not be for everyone. Here’s how to turn it off. more…",
+     "source": "9to5Mac",
+     "zh": "Apple Calendar’s tentpole iOS 27 feature isn’t for everyone, here’s how to disable it"
+    },
+    {
+     "title": "Backbone launches free PC Remote Play app to stream games to Android and TVs",
+     "link": "https://www.androidauthority.com/backbone-pc-remote-play-app-launch-3742773/",
+     "pubDate": "Thu, 03 Dec 2026 19:56:55 +0000",
+     "summary": "You don’t even need a Backbone controller to use its new free PC streaming app.",
+     "source": "Android Authority",
+     "zh": "Backbone launches free PC Remote Play app to stream games to Android and TVs"
+    },
+    {
+     "title": "Verizon cuts prepaid plan prices and introduces new $45 unlimited plan",
+     "link": "https://www.androidauthority.com/verizon-new-unlimited-value-prepaid-plan-3742774/",
+     "pubDate": "Thu, 03 Dec 2026 19:55:09 +0000",
+     "summary": "Plus, adding an extra line now costs $30/month, regardless of your prepaid plan.",
+     "source": "Android Authority",
+     "zh": "Verizon cuts prepaid plan prices and introduces new $45 unlimited plan"
+    },
     {
      "title": "Xiaomi 18 design, camera specs, and launch timeline revealed",
      "link": "https://www.gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php",
@@ -2105,14 +2129,6 @@
      "zh": "Google is rethinking how Circle to Search handles screenshots"
     },
     {
-     "title": "YouTube TV raises its base plan to $89.99 per month",
-     "link": "https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/",
-     "pubDate": "Thu, 03 Dec 2026 17:40:04 +0000",
-     "summary": "YouTube TV’s base plan is getting more expensive, but genre plans are safe.",
-     "source": "Android Authority",
-     "zh": "YouTube TV raises its base plan to $89.99 per month"
-    },
-    {
      "title": "Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable",
      "link": "https://9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak/",
      "pubDate": "Thu, 03 Dec 2026 17:27:39 +0000",
@@ -2127,14 +2143,6 @@
      "summary": "After debuting on the Pixel 11 series in August, Pixel Camera 11.x is now coming to older Google phones with a handful of new features. more…",
      "source": "9to5Google",
      "zh": "Pixel Camera 11.3 rolling out to older phones with ‘Quick access’ slider redesign, Launch mode"
-    },
-    {
-     "title": "First look: Google Tasks search interface starts coming together",
-     "link": "https://www.androidauthority.com/google-tasks-search-bar-testing-apk-teardown-3742723/",
-     "pubDate": "Thu, 03 Dec 2026 17:24:09 +0000",
-     "summary": "Users could be able to mark a task as complete or move it back to pending directly from the search results.",
-     "source": "Android Authority",
-     "zh": "First look: Google Tasks search interface starts coming together"
     },
     {
      "title": "Deals: Pixel 11 Pro up to $517 off, Galaxy Tab under $200, Best Buy Day 3 holiday discounts, more",
@@ -2175,14 +2183,6 @@
      "summary": "Update: The PROLED XDR MacBook Pro deal is going in and out of stock – we have already seen it come back a couple times today, so stay tuned (the 9to5Toys X feed will have live updates). If you want a chance to score the new PROLED XDR MacBook Pro at an insane $1,000 off , you better move quick beca",
      "source": "9to5Mac",
      "zh": "Deals: PROLED MacBook Pro $1,000 off, iPad Pro $350 off, MacBook Air $400 off, Apple Sport Band $12, more"
-    },
-    {
-     "title": "Alan Dye talks to Mark Gurman about Apple tenure, why he left for Meta, more",
-     "link": "https://9to5mac.com/2026/12/03/alan-dye-talks-to-mark-gurman-about-apple-tenure-why-he-left-for-meta-more/",
-     "pubDate": "Thu, 03 Dec 2026 16:16:57 +0000",
-     "summary": "Mark Gurman’s Power On podcast today features two special guests from Meta: Chief Design Officer Alan Dye and Chief Technology Officer Andrew Bosworth. Here’s what Dye had to say about his time at Apple. more…",
-     "source": "9to5Mac",
-     "zh": "Alan Dye talks to Mark Gurman about Apple tenure, why he left for Meta, more"
     },
     {
      "title": "Realme 17 Ultra surfaces on Geekbench with 12GB of RAM and a disappointing choice of chipset",
@@ -2233,6 +2233,70 @@
    "total": 13,
    "items": [
     {
+     "title": "Trump signs permit reform law that speeds up energy projects, streamlines environmental reviews",
+     "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+     "pubDate": "Thu, 03 Dec 2026 20:07:52 GMT",
+     "summary": "Trump is scheduled to sign the legislation during an event at the Interior Department that begins at 2:15 p.m. ET.",
+     "source": "CNBC",
+     "zh": "Trump signs permit reform law that speeds up energy projects, streamlines environmental reviews"
+    },
+    {
+     "title": "Intercontinental Exchange November ADV slips 0.4% M/M as energy trading moderates",
+     "link": "https://seekingalpha.com/news/4679277-intercontinental-exchange-november-adv-slips-04-mm-as-energy-trading-moderates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 15:04:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Intercontinental Exchange November ADV slips 0.4% M/M as energy trading moderates"
+    },
+    {
+     "title": "Teamshares craters 29% amid mandatory warrant exchange",
+     "link": "https://seekingalpha.com/news/4679282-teamshares-craters-29-percent-amid-mandatory-warrant-exchange?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 15:00:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Teamshares craters 29% amid mandatory warrant exchange"
+    },
+    {
+     "title": "Quantum eMotion advances 35% as sector continues recent surge",
+     "link": "https://seekingalpha.com/news/4679280-quantum-emotion-advances-35-as-sector-continues-recent-surge?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 14:58:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Quantum eMotion advances 35% as sector continues recent surge"
+    },
+    {
+     "title": "Cleveland-Cliffs upgraded to Buy at Jefferies on steel strength",
+     "link": "https://seekingalpha.com/news/4679276-cleveland-cliffs-upgraded-to-buy-at-jefferies-on-steel-strength?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 14:57:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cleveland-Cliffs upgraded to Buy at Jefferies on steel strength"
+    },
+    {
+     "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
+     "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 19:57:00 GMT",
+     "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
+     "source": "MarketWatch",
+     "zh": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000."
+    },
+    {
+     "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+     "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 19:57:00 GMT",
+     "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is."
+    },
+    {
+     "title": "CoreWeave cuts interest rate on $4.3B loan offering amid strong demand: report",
+     "link": "https://seekingalpha.com/news/4679281-coreweave-cuts-interest-rate-on-4_3b-loan-offering-amid-strong-demand-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 14:56:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "CoreWeave cuts interest rate on $4.3B loan offering amid strong demand: report"
+    },
+    {
      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
      "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
      "pubDate": "Thu, 03 Dec 2026 19:55:57 GMT",
@@ -2241,20 +2305,28 @@
      "zh": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC"
     },
     {
-     "title": "Blue Bird plunges 27% amid cautious fiscal 2027 outlook",
-     "link": "https://seekingalpha.com/news/4679278-blue-bird-plunges-27-percent-amid-cautious-fiscal-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:53:23 -0500",
+     "title": "Arqit Quantum rockets 56% amid sector rally",
+     "link": "https://seekingalpha.com/news/4679279-arqit-quantum-rockets-56-amid-sector-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 14:55:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Blue Bird plunges 27% amid cautious fiscal 2027 outlook"
+     "zh": "Arqit Quantum rockets 56% amid sector rally"
     },
     {
-     "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
-     "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-     "pubDate": "Thu, 03 Dec 2026 19:51:55 GMT",
-     "summary": "Trump is scheduled to sign the legislation during an event at the Interior Department that begins at 2:15 p.m. ET.",
-     "source": "CNBC",
-     "zh": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews"
+     "title": "Huang hammered by Senators over AI chip smuggling and national security",
+     "link": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 19:51:59 GMT",
+     "summary": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
+     "source": "Financial Times",
+     "zh": "Huang hammered by Senators over AI chip smuggling and national security"
+    },
+    {
+     "title": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉”",
+     "link": "http://finance.eastmoney.com/news/11790,202612043946966516.html",
+     "pubDate": "Fri, 04 Dec 2026 03:50:03 +0800",
+     "summary": "据新华社报道，美国总统特朗普3日在社交媒体上发文称，《华盛顿邮报》关于他打算撤换美国国防部长赫格塞思的报道是虚假的，“毫无根据”。他还表示，对赫格塞思的工作表现“非常满意”。 特朗普说，他认为赫格塞思是个“硬汉”，“作风强硬”。他写道：“我们在对委内瑞拉的军事行动中一天就取得了胜利；我们正在狠狠打击伊朗，实施了海军史上最有效的封锁，甚至无需动用大规模武力——我们完全有能力迅速结束这一切。” 当天稍早时，《华盛顿邮报》援引知情人士的消息报道说，在刚刚过去的美国感恩节假期期间，特朗普已向助手和朋友询问谁能接替赫格塞思在五角大楼的职位。被提及的潜在候选人包括中央情报局局长约翰·拉特克利夫、佛罗里达州",
+     "source": "东方财富股票",
+     "zh": "特朗普否认考虑撤换防长，称赫格塞思是个“硬汉”"
     },
     {
      "title": "早知天下事 | 特朗普否认要换防长；伊朗警告美国海上封锁；德俄外交交锋；印尼欲打造自己的“深圳”；张展硕破纪录；国乒八连胜",
@@ -2263,6 +2335,14 @@
      "summary": "当地时间12月3日，美国总统特朗普在社交媒体“真实社交”上发文，否认《华盛顿邮报》关于他正考虑撤换国防部长赫格塞思的报道，称相关消息“虚假且毫无根据”。特朗普称，他认可赫格塞思“强悍”的作风，自己对赫格塞思的工作表现“非常满意”。 特朗普在帖文中还提及伊朗局势，称美国正在对伊朗采取行动，局势可以很快结束。 当地时间12月2日，美国国务卿鲁比奥表示，美国的经济制裁已对伊朗造成毁灭性影响，特朗普总统认为，目前没有必要对伊朗采取军事行动，但美国仍保留美军遭到攻击时的自卫权。 以色列团结党6名议员3日发表联合声明表示，将继续单独同获以色列总统授权组阁的正直党领导人艾森科特进行组阁谈判，组建由艾森科特领",
      "source": "东方财富股票",
      "zh": "早知天下事 | 特朗普否认要换防长；伊朗警告美国海上封锁；德俄外交交锋；印尼欲打造自己的“深圳”；张展硕破纪录；国乒八连胜"
+    },
+    {
+     "title": "利用中国技术、引入中国资本，印尼计划投资500亿美元打造“印尼的深圳”",
+     "link": "http://finance.eastmoney.com/news/1355,202612043946966648.html",
+     "pubDate": "Fri, 04 Dec 2026 03:47:02 +0800",
+     "summary": "据中新社报道，印度尼西亚总统普拉博沃3日表示，希望将西爪哇省的苏邦、瓦利尼以及中爪哇省的巴唐打造成为“印尼的深圳”。 普拉博沃当天在2026年新亚洲论坛上发表演讲时说，印尼计划未来5年投资 500亿美元 建设 5座 智慧城市 ，首批3座将于2027年3月启动建设。他希望这些城市能够借鉴深圳的发展经验，推动印尼产业发展。 “中国用了多少年建成深圳？30年至50年？我们希望以更快的速度实现这一目标。”普拉博沃补充说，印尼计划利用中国技术，也可能引入中国资本。 据介绍，首批3座 智慧城市 将选址于苏邦、瓦利尼和巴唐。其中，苏邦和瓦利尼将与西爪哇省当地制造业和工业布局相衔接；巴唐工业园经济特区已与中国",
+     "source": "东方财富股票",
+     "zh": "利用中国技术、引入中国资本，印尼计划投资500亿美元打造“印尼的深圳”"
     },
     {
      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
@@ -2281,14 +2361,6 @@
      "zh": "亚马逊与Pixelwerks合作 共同打造豪华个人出行品类"
     },
     {
-     "title": "Rio Tinto raised, ArcelorMittal rated highest conviction pick at J.P. Morgan",
-     "link": "https://seekingalpha.com/news/4679273-rio-tinto-raised-arcelormittal-rated-highest-conviction-pick-at-j-p-morgan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:40:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Rio Tinto raised, ArcelorMittal rated highest conviction pick at J.P. Morgan"
-    },
-    {
      "title": "播客 | “星链”给伊朗送助攻？美国面临多重困境",
      "link": "http://finance.eastmoney.com/news/1354,202612043946966188.html",
      "pubDate": "Fri, 04 Dec 2026 03:40:03 +0800",
@@ -2305,36 +2377,12 @@
      "zh": "据悉Waymo正就约1400亿美元估值的要约收购进行谈判"
     },
     {
-     "title": "Alnylam rises after naming Biogen executive as commercial chief",
-     "link": "https://seekingalpha.com/news/4679274-alnylam-names-biogen-executive-commercial-chief?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:34:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Alnylam rises after naming Biogen executive as commercial chief"
-    },
-    {
-     "title": "Brown-Forman reaffirms FY2027 outlook with organic net sales seen approximately flat and organic operating income down 3%-5%",
-     "link": "https://seekingalpha.com/news/4679275-brown-forman-reaffirms-fy2027-outlook-with-organic-net-sales-seen-approximately-flat-and?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:32:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brown-Forman reaffirms FY2027 outlook with organic net sales seen approximately flat and organic operating income down 3%-5%"
-    },
-    {
      "title": "Nscale据报将IPO推迟至2027年，融资压力加剧：Anthropic合同需筹资300亿美元",
      "link": "https://wallstreetcn.com/articles/3787315",
      "pubDate": "Fri, 04 Dec 2026 03:32:35 +0800",
      "summary": "英国新型云服务商Nscale Plc已将其首次公开募股（IPO）推迟至明年，该公司正面临更大压力，需要确保融资以履行对Anthropic PBC和微软等数据中心客户的承诺。 据彭博援引知情人士透露， Nscale正考虑在明年第一季度进行IPO，其中3月是最有可能的窗口。 他们表示，谈判仍在进行中，时间安排仍可能改变或提前。 这一推迟凸显出， 在投资者对全球人工智能基础设施建设的信心动摇之际，即便是最受瞩目的新型云服务商也难以按原计划登陆公开市场。 对Nscale而言，IPO不仅是估值问题，更关系到其能否撬动债务融资、按时交付在建项目。 Nscale的同行CoreWeave和Nebius Gro",
      "source": "华尔街见闻",
      "zh": "Nscale据报将IPO推迟至2027年，融资压力加剧：Anthropic合同需筹资300亿美元"
-    },
-    {
-     "title": "国际原油期货结算价收跌 WTI原油期货1月合约结算价报84.36美元/桶",
-     "link": "http://finance.eastmoney.com/news/11233,202612043946966065.html",
-     "pubDate": "Fri, 04 Dec 2026 03:31:58 +0800",
-     "summary": "国际原油 期货 结算价收跌，WTI原油 期货 1月合约结算价报84.36美元/桶，跌幅3.02%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "国际原油期货结算价收跌 WTI原油期货1月合约结算价报84.36美元/桶"
     },
     {
      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -2361,14 +2409,6 @@
      "zh": "黄仁勋国会听证称不知特朗普等高官投资英伟达，自曝特朗普两次致电支持复职"
     },
     {
-     "title": "特斯拉据悉与SpaceX加速合并谈判 目标圣诞节前宣布交易",
-     "link": "http://stock.eastmoney.com/news/11228,202612043946965763.html",
-     "pubDate": "Fri, 04 Dec 2026 03:20:33 +0800",
-     "summary": "特斯拉 与 SpaceX 之间的合并谈判正显著提速。据媒体援引知情人士消息报道，马斯克旗下这两家公司正加紧敲定合并条款， 目标是在圣诞节前宣布交易 。 知情人士透露，双方目前正进行“激烈谈判”。不过，交易能否最终达成，以及估值和换股比例等关键细节，仍有待明确。 这场潜在合并已酝酿多时。今年10月，马斯克在 SpaceX 财报电话会议上透露，两家公司已经分别成立特别委员会，正式就潜在交易展开谈判。马斯克当时表示，自己认为合并是一个“好主意”，但由于存在利益冲突，不会直接参与谈判。 周四举行的 特斯拉 年度股东大会也因此受到市场关注。尽管合并议题并未列入正式会议议程，但投资者普遍期待马斯克提供更多",
-     "source": "东方财富股票",
-     "zh": "特斯拉据悉与SpaceX加速合并谈判 目标圣诞节前宣布交易"
-    },
-    {
      "title": "日元跌破160关口后，日美财长重申汇率合作，联合干预预期升温",
      "link": "https://wallstreetcn.com/articles/3787313",
      "pubDate": "Fri, 04 Dec 2026 03:19:20 +0800",
@@ -2377,28 +2417,12 @@
      "zh": "日元跌破160关口后，日美财长重申汇率合作，联合干预预期升温"
     },
     {
-     "title": "Trump administration reportedly proposes new sportsbooks-like rules for prediction market sites",
-     "link": "https://seekingalpha.com/news/4679265-trump-administration-reportedly-proposes-new-sportsbooks-like-rules-for-prediction-market-sites?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:16:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump administration reportedly proposes new sportsbooks-like rules for prediction market sites"
-    },
-    {
      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
      "pubDate": "Thu, 03 Dec 2026 19:15:00 GMT",
      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
      "source": "MarketWatch",
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "Hershey's new acquisition is seen as packing some protein",
-     "link": "https://seekingalpha.com/news/4679272-hersheys-new-acquisition-is-seen-packing-some-protein?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:14:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hershey's new acquisition is seen as packing some protein"
     },
     {
      "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
@@ -2425,14 +2449,6 @@
      "zh": "美股三大指数震荡回升 量子计算、网络安全板块走强 加密货币概念股下挫"
     },
     {
-     "title": "How to invest your retirement account like Warren Buffett",
-     "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 18:54:00 GMT",
-     "summary": "These three principles don’t have much to do with stock picking or market timing.",
-     "source": "MarketWatch",
-     "zh": "How to invest your retirement account like Warren Buffett"
-    },
-    {
      "title": "Billionaire family offices bet on robotics startups outside the U.S.",
      "link": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
      "pubDate": "Thu, 03 Dec 2026 18:33:23 GMT",
@@ -2455,22 +2471,6 @@
      "summary": "12月3日，中国人民银行发布公开市场逆回购招标公告。公告显示，为保持银行体系流动性充裕，2026年12月4日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展8000亿元买断式逆回购操作，期限为3个月（91天），到期日为2027年3月5日（遇节假日顺延）。 由于本月有5000亿元3个月期买断式逆回购到期，因此在开展上述操作后，3个月期买断式逆回购将实现净投放3000亿元。对比来看，11月份3个月期买断式逆回购则为净回...",
      "source": "经济观察网",
      "zh": "央行今日开展8000亿元买断式逆回购"
-    },
-    {
-     "title": "前10个月我国服务进出口总额同比增长8.7% 服务贸易逆差连续收窄",
-     "link": "http://www.eeo.com.cn/2026/1204/1112414.shtml",
-     "pubDate": "Fri, 04 Dec 2026 02:26:28 +0800",
-     "summary": "12月3日，商务部发布数据显示，2026年1月份至10月份，我国服务进出口总额63993.9亿元（人民币，下同），同比增长8.7%。其中，出口25217.7亿元，增长14%；进口38776.2亿元，增长5.5%。服务贸易逆差13558.5亿元，同比缩小1086.6亿元。 苏商银行特约研究员付一夫在接受《证券日报》记者采访时表示，前10个月服务贸易出口增速明显高于进口，服务贸易逆差连续收窄。 具体来看，1月份至10月份，运输服务进出口14531.1亿元...",
-     "source": "经济观察网",
-     "zh": "前10个月我国服务进出口总额同比增长8.7% 服务贸易逆差连续收窄"
-    },
-    {
-     "title": "Mini LED电视成彩电市场增长主线",
-     "link": "http://www.eeo.com.cn/2026/1204/1112413.shtml",
-     "pubDate": "Fri, 04 Dec 2026 02:26:25 +0800",
-     "summary": "今年，Mini LED（次毫米发光二极管）电视的发布密度明显高于往年。奥维云网监测显示，仅上半年国内市场新增Mini LED电视新品就达316款。 集邦咨询数据显示，2026年第三季度全球电视品牌出货4794万台，环比增长2.8%，同比下降3.6%，全年预计1.9348亿台、同比下降1.4%。与之形成强烈反差，2026年全球Mini LED电视出货量预计达2878万台，同比大增116%，渗透率接近15%。 “相比传统LED（发光二极管）背光，Mini LED通过...",
-     "source": "经济观察网",
-     "zh": "Mini LED电视成彩电市场增长主线"
     }
    ]
   },

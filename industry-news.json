@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/3 14:12:15",
+ "generated_at": "2026/12/3 14:32:01",
  "recent_days": 7,
  "industries": [
   {
@@ -977,12 +977,28 @@
      "zh": "Baywa r.e to rebrand to neo r.e and split from current shareholders"
     },
     {
+     "title": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms",
+     "link": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/",
+     "pubDate": "Wed, 02 Dec 2026 10:46:32 -0500",
+     "summary": "&ldquo;The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,&rdquo;&nbsp;Rep. Josh Harder, D-Calif., told Utility Dive.",
+     "source": "Utility Dive",
+     "zh": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms"
+    },
+    {
      "title": "US module prices reach over $0.40/W after Section 232 rules",
      "link": "https://www.pv-magazine.com/2026/12/02/u-s-module-prices-reach-over-0-40-per-watt-after-section-232-rules-as-global-oversupply-hits-430-gw-to-1190-gw/",
      "pubDate": "Wed, 02 Dec 2026 15:31:32 +0000",
      "summary": "A new Intertek CEA analysis details how Dec. 4 U.S. minimum import prices, 430 GW to 1,190 GW of global supply-demand gaps, and regional local-content rules are resetting solar module pricing through 2030. The post US module prices reach over $0.40/W after Section 232 rules appeared first on pv maga",
      "source": "pv magazine",
      "zh": "US module prices reach over $0.40/W after Section 232 rules"
+    },
+    {
+     "title": "IPPs see power supply hedging, load management as keys to affordability",
+     "link": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/",
+     "pubDate": "Wed, 02 Dec 2026 10:13:51 -0500",
+     "summary": "Independent power producers can offer utilities electricity at &ldquo;a small fraction of new-build costs,&rdquo;&nbsp;but are not seeing great interest&nbsp;because utilities &ldquo;don't earn a return on securing a good contract,&rdquo; the CEO of Constellation said.",
+     "source": "Utility Dive",
+     "zh": "IPPs see power supply hedging, load management as keys to affordability"
     },
     {
      "title": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
@@ -1047,22 +1063,6 @@
      "summary": "Australian energy storage company Allegro Energy has commissioned an 800 kWh microemulsion flow battery at Origin Energy’s Eraring power station in New South Wales, demonstrating an eight-hour system designed for long-duration energy storage (LDES). The post Allegro unveils 800 kWh microemulsion flo",
      "source": "pv magazine",
      "zh": "Allegro unveils 800 kWh microemulsion flow battery"
-    },
-    {
-     "title": "TotalEnergies buys insolvent renewables developer Enerparc’s assets",
-     "link": "https://www.pv-tech.org/totalenergies-buys-insolvent-renewables-developer-enerparcs-assets/",
-     "pubDate": "Wed, 02 Dec 2026 12:00:34 +0000",
-     "summary": "French oil major TotalEnergies has bought the assets of the recently bankrupted German renewable energy developer Enerparc.",
-     "source": "PV Tech",
-     "zh": "TotalEnergies buys insolvent renewables developer Enerparc’s assets"
-    },
-    {
-     "title": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off",
-     "link": "https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off/",
-     "pubDate": "Wed, 02 Dec 2026 11:56:52 +0000",
-     "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) permitting-reform legislation has cleared another major hurdle and will become law with a presidential signature.",
-     "source": "Energy Storage News",
-     "zh": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off"
     }
    ]
   },
@@ -1196,7 +1196,7 @@
      "title": "Cancer specialist CatalYm reloads with $153M",
      "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
      "pubDate": "Wed, 02 Dec 2026 09:14:00 -0500",
-     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia.",
+     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
      "source": "BioPharma Dive",
      "zh": "Cancer specialist CatalYm reloads with $153M"
     },
@@ -1729,6 +1729,54 @@
    "total": 18,
    "items": [
     {
+     "title": "Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House committee leaders he had reservations about Jensen Huang&apos;s return as CEO (Bloomberg)",
+     "link": "https://www.techmeme.com/261203/p3#a261203p3",
+     "pubDate": "Thu, 03 Dec 2026 01:25:01 -0500",
+     "summary": "Bloomberg : Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House committee leaders he had reservations about Jensen Huang's return as CEO &nbsp; &mdash;&nbsp; Nvidia Corp. General Counsel Tim Teter told US House committee leaders that he had reservations about Jensen Huang's return as",
+     "source": "Techmeme",
+     "zh": "Rep. Greg Meeks says Nvidia General Counsel Tim Teter told US House committee leaders he had reservations about Jensen Huang&apos;s return as CEO (Bloomberg)"
+    },
+    {
+     "title": "法国手游 ASA 单次安装成本涨到 4.2 欧，这个量级还值得继续投吗？",
+     "link": "https://www.baijing.cn/question/639138",
+     "pubDate": "Thu, 03 Dec 2026 06:22:22 +0000",
+     "summary": "我们是一款中度策略手游，欧洲刚上线两个月，投放团队 3 人，月买量预算大约 8 万欧元，主要跑法国和德国。ASA 在法国的 CPI 从上线首周的 2.6 欧一路涨到现在的 4.2 欧，德国同期只涨到 3.1 欧，法国这边的付费率反而比德国低一截。已经试过收紧关键词、把预算往品牌词和竞品词倾斜、也调过素材的本地化文案，CPI 只压下来 0.3 欧左右，卡在法国这个市场到底该继续加预算还是先收缩。想直接问结论：法国 ASA 这个 CPI 水平，是继续投还是砍掉转投 Meta？",
+     "source": "白鲸出海",
+     "zh": "法国手游 ASA 单次安装成本涨到 4.2 欧，这个量级还值得继续投吗？"
+    },
+    {
+     "title": "腾讯音乐的肖战粉丝跳反了",
+     "link": "https://www.huxiu.com/article/4910576.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 14:22:06 +0800",
+     "summary": "本文来自微信公众号： 长三角momo ，作者：三火 腾讯音乐忙着研究怎么让明星粉丝多花点钱，汽水音乐已经开始研究怎么让这些粉丝换个地方花钱了。 什么叫双赢？就是一件事赢两次。 汽水音乐这几天就做到了。 汽水音乐昨天（12月2日）正式官宣王一博成为其超级会员合伙人，王一博的新歌《LET GO》也在汽水音乐独家上线。 有意思的是，连竞争对手腾讯音乐（TME.US；01698.HK）的合作艺人肖战的一部分粉丝，这几天也忙着给汽水音乐拉新、冲销量。 11月28日，一位博君一肖超话的博主，在同一条微博里安排了两项追星任务：去汽水音乐预约王一博的新歌，去QQ音乐给肖战的歌曲投票。 两家音乐平台打得热闹，粉",
+     "source": "虎嗅",
+     "zh": "腾讯音乐的肖战粉丝跳反了"
+    },
+    {
+     "title": "Belgium-based Aikido Security raised $370M led by PSG, quadrupling its valuation to $4B and becoming Europe&apos;s most valuable private cybersecurity company (Tom Wilson/Financial Times)",
+     "link": "https://www.techmeme.com/261203/p2#a261203p2",
+     "pubDate": "Thu, 03 Dec 2026 01:20:51 -0500",
+     "summary": "Tom Wilson / Financial Times : Belgium-based Aikido Security raised $370M led by PSG, quadrupling its valuation to $4B and becoming Europe's most valuable private cybersecurity company &nbsp; &mdash;&nbsp; Ghent-based Aikido Security is valued at $4bn as small and medium-sized companies seek out its",
+     "source": "Techmeme",
+     "zh": "Belgium-based Aikido Security raised $370M led by PSG, quadrupling its valuation to $4B and becoming Europe&apos;s most valuable private cybersecurity company (Tom Wilson/Financial Times)"
+    },
+    {
+     "title": "欧洲站 KYC 审核卡了 40 天，广告预算烧到 CPA 28 欧还该继续投吗？",
+     "link": "https://www.baijing.cn/question/639137",
+     "pubDate": "Thu, 03 Dec 2026 06:08:22 +0000",
+     "summary": "德国站 KYC 审核从提交到被驳回已经来回 40 天，账户资金冻结、广告不能正常跑，但法国和西班牙站的投放还在继续。团队 6 个人，月广告预算约 1.5 万欧元，主要投 SP 和 SB，德国站占预算一半。现在德国站广告被迫暂停，流量全压到法国和西班牙，这两个站 CPA 从 16 欧涨到 28 欧，转化率掉到 1.2%。已经试过重新提交营业执照和法人地址证明、换对账单格式、开 case 催审核，卡在审核要求补充的地址证明上，银行对账单地址和注册地址不一致。想问：在德国站 KYC 没解除前，法国西班牙站该维持现有预算硬扛高 CPA，还是先把预算压回德国站等审核？判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "欧洲站 KYC 审核卡了 40 天，广告预算烧到 CPA 28 欧还该继续投吗？"
+    },
+    {
+     "title": "尼康正在开发恒定 f/2.8 光圈的超广角变焦镜头尼克尔 Z DX 8-16mm f/2.8 VR",
+     "link": "https://www.ithome.com/1/036/246.htm",
+     "pubDate": "Thu, 03 Dec 2026 06:01:47 GMT",
+     "summary": "IT之家 12 月 3 日消息，尼康今日宣布，正在开发恒定 f/2.8 光圈的超广角变焦镜头 尼克尔 Z DX 8-16mm f/2.8 VR 。 这款镜头兼容 APS-C 画幅 / DX 格式微单相机 ，拥有 8 至 16mm 的焦距范围（IT之家注：等效 12 至 24mm）和恒定最大光圈 f/2.8，兼具 8mm 的超广角视野与便携性，能够适配户外风景、室内人像等多种拍摄场景。 这款镜头的推出，将进一步扩展尼康 Z 系列 APS-C 画幅 / DX 格式微单相机用户的尼克尔 Z 系列镜头产品线。",
+     "source": "IT之家",
+     "zh": "尼康正在开发恒定 f/2.8 光圈的超广角变焦镜头尼克尔 Z DX 8-16mm f/2.8 VR"
+    },
+    {
      "title": "韩国短剧平台分账，为什么本土演员出演的素材完播率反而低于中国原版？",
      "link": "https://www.baijing.cn/question/639136",
      "pubDate": "Thu, 03 Dec 2026 06:01:05 +0000",
@@ -1777,12 +1825,12 @@
      "zh": "SteelSeries Coupon Codes: 15% Off in December 2026"
     },
     {
-     "title": "Hostinger Promo Code: 85% Off for December 2026",
-     "link": "https://www.wired.com/story/hostinger-coupon-code/",
+     "title": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026",
+     "link": "https://www.wired.com/story/sony-promo-code/",
      "pubDate": "Thu, 03 Dec 2026 06:00:00 +0000",
-     "summary": "Discover exclusive Hostinger promo codes, discounts, and deals on web hosting, cloud plans, and domain registration. Save big on your next Hostinger purchase today.",
+     "summary": "Upgrade your setup with Sony’s newest releases. Save on industry-leading noise-canceling audio, and pro-level Alpha cameras.",
      "source": "WIRED",
-     "zh": "Hostinger Promo Code: 85% Off for December 2026"
+     "zh": "Sony Coupons: 45% Off Sony Headphones and Sony Cameras December 2026"
     },
     {
      "title": "AI时代，还会诞生下一个巴菲特吗？",
@@ -1897,22 +1945,6 @@
      "zh": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut"
     },
     {
-     "title": "像素最高、连拍速度最强的 APS‑C 相机尼康 Z70 发布：首搭转盘操控键，13999 元",
-     "link": "https://www.ithome.com/1/036/240.htm",
-     "pubDate": "Thu, 03 Dec 2026 04:56:29 GMT",
-     "summary": "IT之家 12 月 3 日消息，尼康 Z70 相机今日正式发布，是目前像素最高、连拍速度最强的 APS‑C 相机，配备了新的背照式 CMOS 传感器，结合 EXPEED 7 图像处理引擎， 定价 13,999 元 。 IT之家附上相关规格信息如下： 4,100 万像素背照式 CMOS 传感器，官方称拥有 APS‑C 微单里最高有效像素。 EXPEED 7 图像处理器（改善卷帘快门表现、提升连拍速度）。 看齐 Z9 规格的 493 点对焦系统，可精准追踪高速运动主体。 支持人像 / 人物、动物主体识别；追踪参数可自定义，包含追踪灵敏度、识别框大小、追踪方向、侦测距离。 最高 120 张 / 秒连",
-     "source": "IT之家",
-     "zh": "像素最高、连拍速度最强的 APS‑C 相机尼康 Z70 发布：首搭转盘操控键，13999 元"
-    },
-    {
-     "title": "欧洲站 KYC 审核卡在地址证明，备的货压在德国仓，要不要先清仓止损？",
-     "link": "https://www.baijing.cn/question/639132",
-     "pubDate": "Thu, 03 Dec 2026 04:56:01 +0000",
-     "summary": "德国站账号 3 月触发 KYC 补充审核，提交了法人水电账单和公司对公账户证明，两次都被打回，说账单地址与注册地址不一致。现在账号处于审核中，Listing 不可售，但 4 月按旺季预测备的 8000 件家居收纳类货已经到汉堡仓，仓储费每天在走，法国和西班牙站还没敢铺。供应链那边工厂还有 3000 件在产，定金已付。已经试过换法人个人信用卡账单、找税务代理出地址确认函，都没过。现在纠结的是：这批货是先在英国站低价清掉回笼现金，还是等审核结果、承担仓储和退货风险？欧洲退货率本来就高，拖久了残值更低。你们判断该止损还是等？",
-     "source": "白鲸出海",
-     "zh": "欧洲站 KYC 审核卡在地址证明，备的货压在德国仓，要不要先清仓止损？"
-    },
-    {
      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
      "link": "https://github.com/dellarb/registreasy",
      "pubDate": "Thu, 03 Dec 2026 04:53:34 +0000",
@@ -1935,38 +1967,6 @@
      "summary": "Samantha Kelly / Bloomberg : Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly import Instagram photos &nbsp; &mdash;&nbsp; Meta Platforms Inc.'s Facebook is updating its matchmaking platform with new artificial int",
      "source": "Techmeme",
      "zh": "Meta updates its Facebook Dating platform by adding quizzes and more to help its AI make better matches and allowing users to directly import Instagram photos (Samantha Kelly/Bloomberg)"
-    },
-    {
-     "title": "把人逼晕了，张绍刚却问他是不是演的？",
-     "link": "https://www.huxiu.com/article/4910555.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 12:35:04 +0800",
-     "summary": "本文来自微信公众号： 雷叔写故事 ，作者：佳佳 天津卫视有一档求职节目《非你莫属》，每期有12名企业高管组成老板团现场招聘。 2012年的一期节目中，32岁的山西人郭杰作为求职者来到了现场。他在法国待了十年，刚回国不久，是蒙彼利埃大学的国际旅游专业硕士，还读了社会学和电影导演的本科。 主持人张绍刚对他的法国留学经历很感兴趣，偏偏自己不懂法语，于是把话题扔给了老板团的文颐，让她来考一考这位求职者。 文颐，何许人也？ 巴黎ESMOD高级时装艺术学院进修时装市场管理学硕士、法国雾显时装有限公司前市场经理及公关主任、曾负责法国MLC品牌战略及市场工作、奢侈品代购平台尊酷网的CEO。 履历光鲜亮丽的文女",
-     "source": "虎嗅",
-     "zh": "把人逼晕了，张绍刚却问他是不是演的？"
-    },
-    {
-     "title": "墨西哥近岸外包备货，为什么退货率比预期高出一倍？",
-     "link": "https://www.baijing.cn/question/639131",
-     "pubDate": "Thu, 03 Dec 2026 04:30:45 +0000",
-     "summary": "去年把部分组装线放到墨西哥做近岸外包，主做小家电配件，团队8人，月备货预算约15万美元。用平台海外仓加本地第三方仓，起量后发现退货率到12%，比国内直发高出一倍，退货集中在插头规格和电压标注不符。已试过换本地包装供应商、加西语说明书，卡在备货节奏：本地仓补货要35天，退货处理又要18天，资金压得很紧。想请教做过墨西哥近岸供应链的同行，你们备货是按退货率倒推安全库存，还是先小批量试销再放量？",
-     "source": "白鲸出海",
-     "zh": "墨西哥近岸外包备货，为什么退货率比预期高出一倍？"
-    },
-    {
-     "title": "Jeff Dean's startup raises $1.2B Seed Round",
-     "link": "https://www.discoveryloop.com/blog/our-seed-round/",
-     "pubDate": "Thu, 03 Dec 2026 04:29:02 +0000",
-     "summary": "Article URL: https://www.discoveryloop.com/blog/our-seed-round/ Comments URL: https://news.ycombinator.com/item?id=50740755 Points: 9 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Jeff Dean's startup raises $1.2B Seed Round"
-    },
-    {
-     "title": "字节无功臣",
-     "link": "https://www.huxiu.com/article/4910543.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 12:25:54 +0800",
-     "summary": "本文来自微信公众号： 25号观察 ，作者：Mr.25，题图来自：视觉中国 字节张楠交出了权力。 今天媒体报道，张楠正式卸任，转为内部顾问。剪映、CapCut、即梦、Dreamina、醒图，整体交给支颖负责；即梦模型算法团队则交给Seedance负责人曾妍。 张楠是字节最早的产品创业者之一，2014年带着图吧加入字节，孵化抖音、火山小视频，一度成为抖音CEO，之后又负责剪映、即梦。十年时间，做出了好几个爆款产品。 张楠在字节的地位，就好比张小龙之于腾讯。 在其他公司，你几乎看不到赫赫有功的创业元老，在没有明显犯错的情况下，交出权力。但在字节，已经不是第一次了。朱文佳交出Seed管理权，谢欣失去飞",
-     "source": "虎嗅",
-     "zh": "字节无功臣"
     }
    ]
   },
@@ -2225,12 +2225,44 @@
    "total": 13,
    "items": [
     {
-     "title": "比特币跌破57000美元 日内跌4.5%",
-     "link": "http://stock.eastmoney.com/news/1439,202612033946450737.html",
-     "pubDate": "Thu, 03 Dec 2026 13:58:04 +0800",
-     "summary": "比特币跌破57000美元，日内跌4.5%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "比特币跌破57000美元 日内跌4.5%"
+     "title": "China Services PMI rises to 51.4 in November, beating market expectations",
+     "link": "https://seekingalpha.com/news/4678973-china-services-pmi-rises-to-514-in-november-beating-market-expectations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 01:25:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "China Services PMI rises to 51.4 in November, beating market expectations"
+    },
+    {
+     "title": "Lawmakers reach deal to ban Chinese cars in US, set to vote next week",
+     "link": "https://seekingalpha.com/news/4678983-lawmakers-reach-deal-to-ban-chinese-cars-in-us-set-to-vote-next-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 01:24:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lawmakers reach deal to ban Chinese cars in US, set to vote next week"
+    },
+    {
+     "title": "Alice Huang sought Nvidia government-relations job during China trip, Meeks says",
+     "link": "https://seekingalpha.com/news/4678980-alice-huang-sought-nvidia-government-relations-job-during-china-trip-meeks-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 01:22:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Alice Huang sought Nvidia government-relations job during China trip, Meeks says"
+    },
+    {
+     "title": "Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate",
+     "link": "https://seekingalpha.com/news/4678971-japan-services-pmi-eases-to-six-month-low-of-509-in-november-above-flash-estimate?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 01:19:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Japan Services PMI eases to six-month low of 50.9 in November, above flash estimate"
+    },
+    {
+     "title": "德银：DeepSeek在昇腾上推理毛利率或达80%",
+     "link": "https://wallstreetcn.com/articles/3787259",
+     "pubDate": "Thu, 03 Dec 2026 14:12:01 +0800",
+     "summary": "德意志银行首次对昇腾推理经济性给出量化估算，将国产芯片采购迁移从方向性讨论推进至利润层面的验证。 据追风交易台消息，德银分析师Tenny Song在最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》中估算， DeepSeek V4.1 Flash在华为昇腾950DT上运行，推理API毛利率或可达约80% ，认为围绕国产芯片的讨论已从“能否运行前沿模型”转向“能否以经济可行的规模运行”。 高盛和摩根大通则进一步预判，国产芯片正从推理向训练延伸，本土供应商份额将在未来两年显著提",
+     "source": "华尔街见闻",
+     "zh": "德银：DeepSeek在昇腾上推理毛利率或达80%"
     },
     {
      "title": "Australia's services PMI drops to three-year low of 46.3 in November as contraction deepens",
@@ -2239,46 +2271,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Australia's services PMI drops to three-year low of 46.3 in November as contraction deepens"
-    },
-    {
-     "title": "半导体及算力硬件港股冲高回落 中际旭创跌超5%",
-     "link": "http://finance.eastmoney.com/news/11219,202612033946450647.html",
-     "pubDate": "Thu, 03 Dec 2026 13:57:46 +0800",
-     "summary": "12月3日，港股 半导体 及算力硬件股冲高回落，截至发稿， 中际旭创 跌超5%； 中芯国际 跌1%； 华虹宏力 跌0.1%，盘中一度涨超5%。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "半导体及算力硬件港股冲高回落 中际旭创跌超5%"
-    },
-    {
-     "title": "DRAM连续10个月刷新最高价",
-     "link": "http://finance.eastmoney.com/news/1355,202612033946450334.html",
-     "pubDate": "Thu, 03 Dec 2026 13:57:43 +0800",
-     "summary": "半导体 存储器“DRAM存储器”价格进一步上涨，刷新历史最高纪录。面向 人工智能 （AI）的需求激增，用于个人电脑（PC）等的通用产品持续供应紧张。与2025年末相比，价格已升至2倍以上，部分需求方开始减少采购。 大宗交易价格由包括这3家企业在内的存储器制造商等卖方，与设备制造商和模块制造商等买方按月或按季度协商确定。用于PC和服务器的“DDR5型”16GB产品，10月大宗交易价格以每颗52.0美元左右、较上月上涨2美元（4%）成交，连续10个月刷新历史最高纪录。 据多方消息，DRAM的季度交易价格在10~12月期间较7~9月期间上涨超过10%。除作为上一代产品的“DDR4型”、“DDR3型”",
-     "source": "东方财富股票",
-     "zh": "DRAM连续10个月刷新最高价"
-    },
-    {
-     "title": "发电设备板块直线上涨，电气风电涨超9%",
-     "link": "http://finance.eastmoney.com/news/11134,202612033946450421.html",
-     "pubDate": "Thu, 03 Dec 2026 13:56:00 +0800",
-     "summary": "发电设备板块直线上涨， 电气风电 涨超9%， 上海电气 、 德固特 跟涨。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "发电设备板块直线上涨，电气风电涨超9%"
-    },
-    {
-     "title": "乐道不及预期、海外交学费，李斌3小时坦白局信息量拉满",
-     "link": "http://finance.eastmoney.com/news/11231,202612033946450521.html",
-     "pubDate": "Thu, 03 Dec 2026 13:55:46 +0800",
-     "summary": "凤凰网科技出品 作者｜Dale 12月2日下午，财报发布的第二天， 蔚来 创始人、董事长、CEO李斌与包括凤凰网科技在内的媒体进行了一番畅谈，他花了三个小时谈 蔚来 的经营、品牌、产品，以及 汽车 行业正在发生的变化。 与过去几年相比，这一次李斌谈论最多的词，已经不再是销量、规模或者市场份额，而是经营质量、毛利总额、投资回报率（ROI）和效率。 蔚来 刚刚交出了一份相对不错的三季度成绩单： 连续四个季度实现Non-GAAP经营利润盈利 ，前三季度累计交付超过30万辆，同比增长49.2%；总营收916.2亿元，同比增长73.4%。三季度 综合 毛利率和整车毛利率均达到17.2%， 经调整净利润8",
-     "source": "东方财富股票",
-     "zh": "乐道不及预期、海外交学费，李斌3小时坦白局信息量拉满"
-    },
-    {
-     "title": "【环球财经】日本逐步缩减汽油价格补贴",
-     "link": "http://finance.eastmoney.com/news/1352,202612033946449618.html",
-     "pubDate": "Thu, 03 Dec 2026 13:55:45 +0800",
-     "summary": "新华财经东京12月3日电（记者李诗萌蓝建中） 据日本共同社报道，日本政府12月3日起逐步缩减汽油补贴，日本家庭出行开支将增加。 今年3月，因中东局势紧张、国际油价上涨，日本政府重新启动汽油、柴油等燃油补贴。此后，政府一直将普通汽油全国平均零售价格每升170日元左右作为补贴基准，通过补贴将实际零售价格维持在这一水平。 日本政府计划12月内分三次上调补贴基准价格：3日起上调至每升172日元，10日起进一步上调至174日元，17日起调整至175日元，累计上调5日元。明年1月起，政府还计划根据原油价格走势，每月将基准价格上调约5日元，逐步减少补贴。 日本资源能源厅12月2日公布的数据显示，截至11月3",
-     "source": "东方财富股票",
-     "zh": "【环球财经】日本逐步缩减汽油价格补贴"
     },
     {
      "title": "Australia's October trade surplus shrinks to AUD 1.54B as exports dip and imports rebound",
@@ -2297,14 +2289,6 @@
      "zh": "央行：进一步完善人工智能企业融资支持体系"
     },
     {
-     "title": "Nvidia CEO Jensen Huang's opening statement to the Senate Banking Committee Thursday",
-     "link": "https://seekingalpha.com/news/4678957-nvidia-ceo-jensen-huangs-opening-statement-to-the-senate-banking-committee-thursday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 00:50:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nvidia CEO Jensen Huang's opening statement to the Senate Banking Committee Thursday"
-    },
-    {
      "title": "400亿美元大单！马斯克旗下Terafab考虑向ASML采购光刻机",
      "link": "https://wallstreetcn.com/articles/3787258",
      "pubDate": "Thu, 03 Dec 2026 13:50:02 +0800",
@@ -2321,36 +2305,12 @@
      "zh": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market"
     },
     {
-     "title": "Lockheed Martin secures $827.2M navy contract for 200 eCASS automated support systems",
-     "link": "https://seekingalpha.com/news/4678977-lockheed-martin-secures-8272m-navy-contract-for-200-ecass-automated-support-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 00:46:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lockheed Martin secures $827.2M navy contract for 200 eCASS automated support systems"
-    },
-    {
      "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
      "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
      "pubDate": "Thu, 03 Dec 2026 05:43:28 GMT",
      "summary": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
      "source": "CNBC",
      "zh": "Iran threatens to retaliate regionwide if its energy sites are hit"
-    },
-    {
-     "title": "American Outdoor Brands expects $205M-$210M net sales and $16M-$17.5M adjusted EBITDA for fiscal 2027, driven by new products and tariff timing",
-     "link": "https://seekingalpha.com/news/4678979-american-outdoor-brands-expects-205m-210m-net-sales-and-16m-17_5m-adjusted-ebitda-for-fiscal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 00:37:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "American Outdoor Brands expects $205M-$210M net sales and $16M-$17.5M adjusted EBITDA for fiscal 2027, driven by new products and tariff timing"
-    },
-    {
-     "title": "Trump explores options to replace Hegseth as defense secretary - report",
-     "link": "https://seekingalpha.com/news/4678966-trump-explores-options-to-replace-hegseth-as-defense-secretary---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 00:29:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump explores options to replace Hegseth as defense secretary - report"
     },
     {
      "title": "安丰塘：流淌两千六百年的“天下第一塘”",
@@ -2388,7 +2348,7 @@
      "title": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
      "link": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
      "pubDate": "Thu, 03 Dec 2026 05:00:14 GMT",
-     "summary": "Rene Haas’s package at chip group could place him among the highest-paid chief executives in the US",
+     "summary": "Rene Haas’s package at chip group could make him among highest-paid bosses in US",
      "source": "Financial Times",
      "zh": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures"
     },
@@ -2449,20 +2409,60 @@
      "zh": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争"
     },
     {
-     "title": "2027见闻历，财经人的桌面必备“神历”",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Thu, 03 Dec 2026 11:56:05 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
      "title": "&apos;I did not believe Megaspeed was diverting chips to China,&apos; Jensen Huang says ahead of public hearing",
      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
      "pubDate": "Thu, 03 Dec 2026 03:51:36 GMT",
      "summary": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang.",
      "source": "CNBC",
      "zh": "&apos;I did not believe Megaspeed was diverting chips to China,&apos; Jensen Huang says ahead of public hearing"
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 03:45:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 03:30:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
+    {
+     "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
+     "link": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 03:13:30 GMT",
+     "summary": "John Moolenaar characterises Tim Teter’s testimony on Capitol Hill as part of ‘a pattern of disregard for national security’",
+     "source": "Financial Times",
+     "zh": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’"
+    },
+    {
+     "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+     "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+     "pubDate": "Thu, 03 Dec 2026 02:44:30 GMT",
+     "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+     "source": "CNBC",
+     "zh": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms"
+    },
+    {
+     "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+     "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 01:06:00 GMT",
+     "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+     "source": "MarketWatch",
+     "zh": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss"
+    },
+    {
+     "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+     "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 01:05:00 GMT",
+     "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
+     "source": "MarketWatch",
+     "zh": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/4 05:12:14",
+ "generated_at": "2026/12/4 05:32:19",
  "recent_days": 7,
  "industries": [
   {
@@ -90,6 +90,14 @@ window.INDUSTRY_DATA = {
      "zh": "手机市场，即将跌掉一个“小米”"
     },
     {
+     "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+     "link": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+     "pubDate": "Thu, 03 Dec 2026 15:00:00 +0000",
+     "summary": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
+     "source": "KDnuggets",
+     "zh": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU"
+    },
+    {
      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
      "link": "https://openai.com/business/customer-stories/intuit",
      "pubDate": "Thu, 03 Dec 2026 14:00:00 GMT",
@@ -112,6 +120,14 @@ window.INDUSTRY_DATA = {
      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
      "source": "MIT Tech Review AI",
      "zh": "Building for two complementary modes of AI work"
+    },
+    {
+     "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+     "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+     "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
+     "summary": "Your favorite coding agent can do so much more with these 10 tools.",
+     "source": "KDnuggets",
+     "zh": "10 AI DevTools You’ll Wish You Discovered Earlier"
     },
     {
      "title": "云计算大厂物理AI布局公开！自研AI芯片被世界模型用上，超百万台机器人部署经验开放",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "新智元",
      "zh": "比LoRA快100倍！世界快照模型统一上千个视觉任务"
-    },
-    {
-     "title": "中国网友集结AI军团，正式挑战哥德巴赫猜想！进度条已过半",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746647&idx=2&sn=5f7ee6c4fdc5e0a4d6170088937f5863",
-     "pubDate": "Thu, 03 Dec 2026 10:15:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "中国网友集结AI军团，正式挑战哥德巴赫猜想！进度条已过半"
-    },
-    {
-     "title": "全球前七，唯一中国面孔！神秘「扫地僧」模型终结美系AI半年垄断",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746647&idx=1&sn=edb52f15878b161a894b671fd907456b",
-     "pubDate": "Thu, 03 Dec 2026 10:15:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "全球前七，唯一中国面孔！神秘「扫地僧」模型终结美系AI半年垄断"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Let’s Get Physical (AI) with Humanoid Robotics",
+     "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+     "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
+     "summary": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Let’s Get Physical (AI) with Humanoid Robotics"
+    },
     {
      "title": "Taiwan's National Development Fund eyes NT$50 billion income from TSMC investment in 2027",
      "link": "https://www.digitimes.com/news/a20261203PD237/tsmc-investment-2027-taiwan-industrial.html",
@@ -330,52 +338,12 @@ window.INDUSTRY_DATA = {
      "zh": "Tech Forum 2027: US, Chinese robotaxi leaders adopt four strategies to accelerate expansion across the Middle East, Europe and Asia"
     },
     {
-     "title": "MPD springs into action with pogo pins for test probe tips",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/mpd-springs-into-action-with-pogo-pins-for-test-probe-tips-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 16:20:49 +0000",
-     "summary": "Memory Protection Devices (MPD) has introduced spring-loaded contact probes for PCB testing and ATE use. The PTP-2L series of contact probes comprise a plunger, a spring and a barrel. The […] The post MPD springs into action with pogo pins for test probe tips appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "MPD springs into action with pogo pins for test probe tips"
-    },
-    {
      "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
      "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
      "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
      "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
      "source": "SemiWiki",
      "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
-    },
-    {
-     "title": "Satellite Applications Catapult targets BEECORE robotics test on ISS",
-     "link": "https://www.electronicsweekly.com/news/satellite-applications-catapult-targets-beecore-robotics-test-on-iss-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 15:44:07 +0000",
-     "summary": "The UK’s Satellite Applications Catapult is organising a test of autonomous robotics for the International Space Station (ISS). Specifically, it will investigate whether an AI model can guide a free-flying […] The post Satellite Applications Catapult targets BEECORE robotics test on ISS appeared fir",
-     "source": "Electronics Weekly",
-     "zh": "Satellite Applications Catapult targets BEECORE robotics test on ISS"
-    },
-    {
-     "title": "ECE extends miniature relay portfolio",
-     "link": "https://www.electronicsweekly.com/news/products/passives/ece-extends-miniature-relay-portfolio-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 15:30:01 +0000",
-     "summary": "Miniature relays and high power relays are available from Excel Cell Electric (ECE). The Tawainese company provides switches, relays, terminal packs, connectors and fuses for home appliances, industrial control, AI […] The post ECE extends miniature relay portfolio appeared first on Electronics Week",
-     "source": "Electronics Weekly",
-     "zh": "ECE extends miniature relay portfolio"
-    },
-    {
-     "title": "Fable: The Outlaw CEO",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/fable/fable-the-outlaw-ceo-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 14:30:22 +0000",
-     "summary": "That was once a part of a software industry who founded a company which he later sold. After the sale he moved to Belize where he was named a person […] The post Fable: The Outlaw CEO appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Fable: The Outlaw CEO"
-    },
-    {
-     "title": "News from the Taiwan Pavillion at electronica",
-     "link": "https://www.electronicsweekly.com/news/products/test-measurement-products/news-from-the-taiwan-pavillion-at-electronica-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 14:18:05 +0000",
-     "summary": "Nuvoton launches its AI-enabled MCU family, the M55M1 and Aethertek tells Electronics Weekly about the scale of its PCB services. The M55M1 MCU is based on the Arm Cortex-M55 CPU […] The post News from the Taiwan Pavillion at electronica appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "News from the Taiwan Pavillion at electronica"
     },
     {
      "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
@@ -418,14 +386,6 @@ window.INDUSTRY_DATA = {
      "zh": "Waldom Electronics Expands Its Distributor-to-Distributor Model"
     },
     {
-     "title": "Samtec single-row Tiger Eye connectors rise up to the rugged challenge",
-     "link": "https://www.electronicsweekly.com/news/products/connectors/samtec-single-row-tiger-eye-connectors-rise-up-to-the-rugged-challenge-2026-12/",
-     "pubDate": "Thu, 03 Dec 2026 11:35:41 +0000",
-     "summary": "Samtec is releasing single-row, 2.00 mm (.0787″) pitch wire-to-board and board-to-board Tiger Eye interconnects. These are for rugged environments. The single-row options add to the company’s existing line of double-row, […] The post Samtec single-row Tiger Eye connectors rise up to the rugged chall",
-     "source": "Electronics Weekly",
-     "zh": "Samtec single-row Tiger Eye connectors rise up to the rugged challenge"
-    },
-    {
      "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
      "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
@@ -450,52 +410,44 @@ window.INDUSTRY_DATA = {
      "zh": "Quantum Goes Looking for Customers in Cannes"
     },
     {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+     "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
+     "link": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
+     "pubDate": "Wed, 02 Dec 2026 21:10:51 +0000",
+     "summary": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents. The post Unikey Electronics: Simplifying Online Electronic Component Purchasing appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Unikey Electronics: Simplifying Online Electronic Component Purchasing"
     },
     {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+     "title": "Guerrilla RF announces proposed public offering",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/guerrillarf-021226.shtml",
+     "pubDate": "Wed, 2 Dec 2026 20:51:08 GMT",
+     "summary": "Guerrilla RF Inc (GRF) of Greensboro, NC, USA — which provides radio-frequency integrated circuits (RFICs) and monolithic microwave integrated circuits (MMICs) for wireless applications — says that it intends to offer and sell 2,500,000 shares of its common stock, par value $0.0001 per share, in an ",
+     "source": "Semiconductor Today",
+     "zh": "Guerrilla RF announces proposed public offering"
     },
     {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+     "title": "CTO Interview with Ilan Sever of Weebit Nano",
+     "link": "https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/",
+     "pubDate": "Wed, 02 Dec 2026 18:00:16 +0000",
+     "summary": "As Chief Memory Architect, Ilan has over 30 years of design & project-management expertise in the field of Non-Volatile-Memory, Semiconductor IP and SOC design. Prior to joining Weebit-Nano, Ilan served as the Memory-Group CTO and Subsidiary GM at Dolphin-Design, leading the development of numerous ",
+     "source": "SemiWiki",
+     "zh": "CTO Interview with Ilan Sever of Weebit Nano"
     },
     {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
+     "title": "Z2RAM Targets Near-SRAM Speeds at Five Times the Density",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/376734-z2ram-targets-near-sram-speeds-at-five-times-the-density/",
+     "pubDate": "Wed, 02 Dec 2026 16:00:23 +0000",
+     "summary": "Startup Nagare Labs sees a role for its vertically stacked memory in data center accelerators and robots that process sensor data in real time. Nagare Labs is developing a memory that could give AI accelerators more fast storage without consuming more area on the processor’s logic layer. The Georgia",
+     "source": "SemiWiki",
+     "zh": "Z2RAM Targets Near-SRAM Speeds at Five Times the Density"
     },
     {
-     "title": "Data Center Power Systems Become A Cybersecurity Battleground",
-     "link": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
-     "pubDate": "Thu, 03 Dec 2026 08:02:58 +0000",
-     "summary": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid. The post Data Center Power Systems Become A Cybersecurity Battleground appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Data Center Power Systems Become A Cybersecurity Battleground"
-    },
-    {
-     "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-     "link": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
-     "pubDate": "Thu, 03 Dec 2026 08:01:51 +0000",
-     "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems"
+     "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+     "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
+     "pubDate": "Tue, 01 Dec 2026 14:00:01 +0000",
+     "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacki",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "Glenn Zorpette: The Editor Who Went to See for Himself"
     }
    ]
   },
@@ -1538,6 +1490,14 @@ window.INDUSTRY_DATA = {
      "zh": "Critical vBulletin flaw lets attackers run commands without logging in"
     },
     {
+     "title": "What We Missed: 1Password Breached Via GitHub Account",
+     "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+     "pubDate": "Thu, 03 Dec 2026 20:50:06 GMT",
+     "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+     "source": "Dark Reading",
+     "zh": "What We Missed: 1Password Breached Via GitHub Account"
+    },
+    {
      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
      "pubDate": "Thu, 03 Dec 2026 14:21:39 -0500",
@@ -1720,14 +1680,6 @@ window.INDUSTRY_DATA = {
      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
      "source": "Dark Reading",
      "zh": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa"
-    },
-    {
-     "title": "Canada Spots AI Threats to Government Networks",
-     "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-     "pubDate": "Tue, 01 Dec 2026 21:33:10 GMT",
-     "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-     "source": "Dark Reading",
-     "zh": "Canada Spots AI Threats to Government Networks"
     }
    ]
   },
@@ -1744,6 +1696,14 @@ window.INDUSTRY_DATA = {
      "summary": "Bloomberg : Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders &nbsp; &mdash;&nbsp; CoreWeave Inc. is seizing on strong investor demand to lower borrowing costs on a $4.3 billion investment-",
      "source": "Techmeme",
      "zh": "Sources: CoreWeave is lowering the borrowing cost on a $4.3B, six-year investment-grade loan backed by AI chips deployed for Meta, after drawing $10B+ in orders (Bloomberg)"
+    },
+    {
+     "title": "Redmond WA Police secretly implemented AI mass surveillance",
+     "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+     "pubDate": "Thu, 03 Dec 2026 20:58:47 +0000",
+     "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Redmond WA Police secretly implemented AI mass surveillance"
     },
     {
      "title": "Walmart-owned Flipkart names former BlackRock executive Rohit Bhagat as CEO; Kalyan Krishnamurthy is leaving amid reported rifts with Walmart over IPO plans (Priyanka Salve/CNBC)",
@@ -1773,7 +1733,7 @@ window.INDUSTRY_DATA = {
      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
      "pubDate": "Thu, 03 Dec 2026 20:30:54 +0000",
-     "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 14 # Comments: 4",
+     "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 20 # Comments: 8",
      "source": "Hacker News",
      "zh": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
     },
@@ -1789,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency",
      "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
      "pubDate": "Thu, 03 Dec 2026 20:15:19 +0000",
-     "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 38 # Comments: 6",
+     "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 48 # Comments: 11",
      "source": "Hacker News",
      "zh": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency"
     },
@@ -1837,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "NixOS 26.11",
      "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
      "pubDate": "Thu, 03 Dec 2026 19:24:34 +0000",
-     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 143 # Comments: 54",
+     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 168 # Comments: 69",
      "source": "Hacker News",
      "zh": "NixOS 26.11"
     },
@@ -1885,17 +1845,9 @@ window.INDUSTRY_DATA = {
      "title": "Flux 3.1 Image",
      "link": "https://bfl.ai/blog/flux-3-1",
      "pubDate": "Thu, 03 Dec 2026 18:30:20 +0000",
-     "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 37 # Comments: 5",
+     "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 44 # Comments: 6",
      "source": "Hacker News",
      "zh": "Flux 3.1 Image"
-    },
-    {
-     "title": "Post-quantum key exchange in Tailscale v1.106",
-     "link": "https://tailscale.com/blog/pqc-key-exchange",
-     "pubDate": "Thu, 03 Dec 2026 18:29:02 +0000",
-     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 149 # Comments: 26",
-     "source": "Hacker News",
-     "zh": "Post-quantum key exchange in Tailscale v1.106"
     },
     {
      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
@@ -1920,14 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
      "source": "TechCrunch",
      "zh": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin"
-    },
-    {
-     "title": "Prelude 9B open European model",
-     "link": "https://openeurollm.eu/blog/prelude-announcement",
-     "pubDate": "Thu, 03 Dec 2026 17:32:51 +0000",
-     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 487 # Comments: 115",
-     "source": "Hacker News",
-     "zh": "Prelude 9B open European model"
     },
     {
      "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
@@ -1976,6 +1920,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布， 绿联 NAS 私有云正式接入鸿蒙生态，移动端 &amp; 电脑端均可搜索下载「绿联云」应用 ，适配 HarmonyOS NEXT 6.1.1 (24) 及以上系统。 绿联官方表示： HarmonyOS NEXT 被称为“纯血鸿蒙”，从内核到应用框架均为自研 。其他生态的应用要在其中运行的话，需要面向鸿蒙体系重新开发，或是采用过渡方案，选择卓易通作为中转，打造安卓兼容运行环境。 在接入鸿蒙生态之前，不少鸿蒙用户用的就是卓易通版本绿联云。因此，最初规划绿联云鸿蒙版的时候，曾考虑过简单方案：做一个套件，补足卓易通版本覆盖不到的痛点即可",
      "source": "IT之家",
      "zh": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统"
+    },
+    {
+     "title": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录",
+     "link": "https://www.ithome.com/1/036/665.htm",
+     "pubDate": "Thu, 03 Dec 2026 15:40:43 GMT",
+     "summary": "IT之家 12 月 3 日消息，当地时间 1 日，Lucid 宣布旗下 Gravity Grand Touring 纯电 SUV 单次充电行驶 1002.98 公里，拿下了一项吉尼斯世界纪录 —— 单次充电行驶里程最长的电动 SUV 。 Lucid 公布纪录的时间，恰逢公司计划于 2027 年进入法国市场之际，为证明车辆能够应对法国道路环境，挑战路线特意安排在一年中 最不利于续航表现 的月份。 2026 年 11 月 21 日至 23 日，该车横穿法国完成挑战。曾获得多项吉尼斯世界纪录的企业家乌米特 · 萨班哲与团队驾驶 Gravity Grand Touring， 连续行驶了 27 小时 6",
+     "source": "IT之家",
+     "zh": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录"
     }
    ]
   },
@@ -1985,6 +1937,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple Arcade adds four games, including Plants vs. Zombies and a Balatro-style solitaire",
+     "link": "https://9to5mac.com/2026/12/03/apple-arcade-adds-four-games-including-plants-vs-zombies-and-a-balatro-style-solitaire/",
+     "pubDate": "Thu, 03 Dec 2026 21:21:04 +0000",
+     "summary": "Apple Arcade subscribers have four more games to choose from starting today, two of which are brand-new releases. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Apple Arcade adds four games, including Plants vs. Zombies and a Balatro-style solitaire"
+    },
+    {
+     "title": "Tecno’s new camera concepts could make future phones lighter, thinner, and more powerful",
+     "link": "https://9to5google.com/2026/12/03/tecnos-new-camera-concepts-could-make-future-phones-lighter-thinner-and-more-powerful/",
+     "pubDate": "Thu, 03 Dec 2026 21:19:03 +0000",
+     "summary": "The company showed off a slew of new Future Lens concepts, including a phone with one sensor and three lenses, a 360-degree panoramic camera, and a triple-folded telephoto extender. more…",
+     "source": "9to5Google",
+     "zh": "Tecno’s new camera concepts could make future phones lighter, thinner, and more powerful"
+    },
     {
      "title": "Leakster: the Galaxy S27 Pro and S27 Ultra will have different versions of Privacy Display",
      "link": "https://www.gsmarena.com/leakster_the_galaxy_s27_pro_and_s27_ultra_will_have_different_versions_of_privacy_display-news-75753.php",
@@ -2178,14 +2146,6 @@ window.INDUSTRY_DATA = {
      "zh": "Pixel Camera 11.3 rolling out to older phones with ‘Quick access’ slider redesign, Launch mode"
     },
     {
-     "title": "Deals: Pixel 11 Pro up to $517 off, Galaxy Tab under $200, Best Buy Day 3 holiday discounts, more",
-     "link": "https://9to5google.com/2026/12/03/deals-pixel-11-galaxy-tab-best-buy/",
-     "pubDate": "Thu, 03 Dec 2026 16:49:19 +0000",
-     "summary": "Joining the ongoing Best Buy Cyber Week sale , Pixel Watch 5 starting from $285 ($115 off), and the Pixel 11 lineup at up to $400 off, today we are also highlighting some notable opportunities to land Google’s latest the for event less. Best Buy has some great deals running on “excellent” condition ",
-     "source": "9to5Google",
-     "zh": "Deals: Pixel 11 Pro up to $517 off, Galaxy Tab under $200, Best Buy Day 3 holiday discounts, more"
-    },
-    {
      "title": "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way",
      "link": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
      "pubDate": "Thu, 03 Dec 2026 16:49:16 +0000",
@@ -2200,14 +2160,6 @@ window.INDUSTRY_DATA = {
      "summary": "With recent AI advancements, government agencies, along with the tech industry as a whole, are issuing a warning that current encryption standards may be vulnerable. The NSA, CISA, the National Cyber Director and major tech companies issued a joint statement in which they recommend accelerating the ",
      "source": "GSMArena",
      "zh": "Security agencies and big tech accelerate transition to new encryption methods"
-    },
-    {
-     "title": "Sonos brings Home Screen widgets to its iPhone app, here’s how they work",
-     "link": "https://9to5mac.com/2026/12/03/sonos-brings-home-screen-widgets-to-its-iphone-app-heres-how-they-work/",
-     "pubDate": "Thu, 03 Dec 2026 16:35:59 +0000",
-     "summary": "Sonos is finally bringing Home Screen widgets to its iPhone app, making it easier to control playback and access your favorite music. The new feature offers a more convenient way to interact with your Sonos system directly from your Home Screen. Here’s how the new Sonos widgets work and what you nee",
-     "source": "9to5Mac",
-     "zh": "Sonos brings Home Screen widgets to its iPhone app, here’s how they work"
     },
     {
      "title": "Realme 17 Ultra surfaces on Geekbench with 12GB of RAM and a disappointing choice of chipset",
@@ -2234,60 +2186,156 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "SA analyst: Higher-for-longer rates will separate winners from losers",
-     "link": "https://seekingalpha.com/news/4679302-sa-analyst-higher-for-longer-rates-will-separate-winners-from-losers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 16:05:18 -0500",
+     "title": "Eastman Chemical raises quarterly dividend by 1.2% to  $0.85/share",
+     "link": "https://seekingalpha.com/news/4679344-eastman-chemical-raises-quarterly-dividend-by-12-to-085share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:29:20 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "SA analyst: Higher-for-longer rates will separate winners from losers"
+     "zh": "Eastman Chemical raises quarterly dividend by 1.2% to  $0.85/share"
     },
     {
-     "title": "Caleres projects full-year adjusted EPS of $1.40-$1.50 while accelerating Famous closures to 50 stores",
-     "link": "https://seekingalpha.com/news/4679308-caleres-projects-full-year-adjusted-eps-of-1_40-1_50-while-accelerating-famous-closures-to-50?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 16:05:04 -0500",
+     "title": "Samsara's Q3 revenue jumps 30%; guides for full-year growth of 28%",
+     "link": "https://seekingalpha.com/news/4679293-samsaras-q3-revenue-jumps-30-guides-for-full-year-growth-of-28?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:28:05 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Caleres projects full-year adjusted EPS of $1.40-$1.50 while accelerating Famous closures to 50 stores"
+     "zh": "Samsara's Q3 revenue jumps 30%; guides for full-year growth of 28%"
     },
     {
-     "title": "Dollar General expects fiscal 2026 EPS of $7.90 to $8.00 while planning more than 4,700 real estate projects in 2027",
-     "link": "https://seekingalpha.com/news/4679306-dollar-general-expects-fiscal-2026-eps-of-7_90-to-8_00-while-planning-more-than-4700-real?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 16:03:02 -0500",
+     "title": "Axis Capital Holdings Ltd Deposit Shs Repr Non-Cum Pfd Shs Series E declares $0.3438 dividend",
+     "link": "https://seekingalpha.com/news/4679343-axis-capital-holdings-ltd-deposit-shs-repr-non-cum-pfd-shs-series-e-declares-0_3438-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:28:05 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Dollar General expects fiscal 2026 EPS of $7.90 to $8.00 while planning more than 4,700 real estate projects in 2027"
+     "zh": "Axis Capital Holdings Ltd Deposit Shs Repr Non-Cum Pfd Shs Series E declares $0.3438 dividend"
     },
     {
-     "title": "SAIC outlines ~$7.375B FY 2027 sales and ~2% FY 2028 organic growth as it targets 11% adjusted EBITDA margin in fiscal 2030",
-     "link": "https://seekingalpha.com/news/4679305-saic-outlines-7_375b-fy-2027-sales-and-2-percent-fy-2028-organic-growth-as-it-targets-11?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 16:02:55 -0500",
+     "title": "ServiceTitan falls after offering up Q3 results, guidance",
+     "link": "https://seekingalpha.com/news/4679199-servicetitan-falls-after-offering-up-q3-results-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:27:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "SAIC outlines ~$7.375B FY 2027 sales and ~2% FY 2028 organic growth as it targets 11% adjusted EBITDA margin in fiscal 2030"
+     "zh": "ServiceTitan falls after offering up Q3 results, guidance"
     },
     {
-     "title": "Rex targets 200 million gallons per year at One Earth while awaiting final Class 6 permits",
-     "link": "https://seekingalpha.com/news/4679304-rex-targets-200-million-gallons-per-year-at-one-earth-while-awaiting-final-class-6-permits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 16:02:37 -0500",
+     "title": "Axis Capital Holdings declares $0.44 dividend",
+     "link": "https://seekingalpha.com/news/4679342-axis-capital-holdings-declares-0_44-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:26:46 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Rex targets 200 million gallons per year at One Earth while awaiting final Class 6 permits"
+     "zh": "Axis Capital Holdings declares $0.44 dividend"
     },
     {
-     "title": "美股三大指数收盘涨跌不一 量子计算、存储板块大涨",
-     "link": "http://finance.eastmoney.com/news/1351,202612043946969459.html",
-     "pubDate": "Fri, 04 Dec 2026 05:00:20 +0800",
-     "summary": "美股三大指数收盘涨跌不一，纳指涨0.34%，标普500指数涨0.06%，道指跌0.2%。量子计算、网安股全线走强，Quantum X Labs涨超108%，Arqit Quantum涨超39%。存储板块大涨， 闪迪 涨超12%。",
+     "title": "Quanex Building Products declares $0.08 dividend",
+     "link": "https://seekingalpha.com/news/4679340-quanex-building-products-declares-0_08-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 16:26:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Quanex Building Products declares $0.08 dividend"
+    },
+    {
+     "title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
+     "link": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 21:26:00 GMT",
+     "summary": "Several senators who questioned Nvidia CEO Jensen Huang Thursday have called for more questioning and subpoenas.",
+     "source": "MarketWatch",
+     "zh": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning."
+    },
+    {
+     "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+     "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+     "pubDate": "Thu, 03 Dec 2026 21:25:14 GMT",
+     "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+     "source": "CNBC",
+     "zh": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan"
+    },
+    {
+     "title": "特斯拉股东投票赞成重新选举首席执行官埃隆·马斯克进入董事会 投票赞成重新选举罗宾·登霍尔姆为董事会主席",
+     "link": "http://finance.eastmoney.com/news/11228,202612043946976039.html",
+     "pubDate": "Fri, 04 Dec 2026 05:15:56 +0800",
+     "summary": "特斯拉 股东投票赞成重新选举首席执行官埃隆·马斯克进入董事会，投票赞成重新选举罗宾·登霍尔姆为董事会主席。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "美股三大指数收盘涨跌不一 量子计算、存储板块大涨"
+     "zh": "特斯拉股东投票赞成重新选举首席执行官埃隆·马斯克进入董事会 投票赞成重新选举罗宾·登霍尔姆为董事会主席"
     },
     {
-     "title": "Armada Hoffler Properties 6.75% Series A Prfd Stk declares $0.4219 dividend",
-     "link": "https://seekingalpha.com/news/4679303-armada-hoffler-properties-6_75-percent-series-a-prfd-stk-declares-0_4219-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 16:00:07 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Armada Hoffler Properties 6.75% Series A Prfd Stk declares $0.4219 dividend"
+     "title": "特斯拉股东投票支持向埃隆·马斯克发放股票奖励 该奖励属于 2025 年高管薪酬计划",
+     "link": "http://stock.eastmoney.com/news/1611,202612043946975911.html",
+     "pubDate": "Fri, 04 Dec 2026 05:14:47 +0800",
+     "summary": "特斯拉 股东投票支持向埃隆·马斯克发放股票奖励，该奖励属于 2025 年高管薪酬计划。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "特斯拉股东投票支持向埃隆·马斯克发放股票奖励 该奖励属于 2025 年高管薪酬计划"
+    },
+    {
+     "title": "特斯拉股东在咨询性投票中批准马斯克薪酬方案",
+     "link": "http://stock.eastmoney.com/news/1611,202612043946976116.html",
+     "pubDate": "Fri, 04 Dec 2026 05:14:39 +0800",
+     "summary": "特斯拉 股东在咨询性投票中批准马斯克薪酬方案。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "特斯拉股东在咨询性投票中批准马斯克薪酬方案"
+    },
+    {
+     "title": "OpenAI、Anthropic技术突破触发美国加密安全预警，但RSA-2048尚未失守，比特币短线拉升",
+     "link": "http://stock.eastmoney.com/news/1768,202612043946976511.html",
+     "pubDate": "Fri, 04 Dec 2026 05:14:20 +0800",
+     "summary": "OpenAI和 Anthropic 披露新的技术发现，促使美国国家安全局（NSA）及多家科技巨头紧急呼吁升级加密技术。 英国金融时报援引知情人士称，这些发现意味着，现有加密标准面临AI技术冲击的时间可能早于预期，但尚未攻破广泛用于互联网、网上 银行 和 电子 邮件安全的RSA-2048加密标准。 美国国家安全局本周三敦促美国国家安全系统的所有者和运营商立即转向新型加密技术。随后，OpenAI与 Anthropic 联合 苹果 、 亚马逊 、 微软 、谷歌、Cloudflare和 甲骨文 等企业发表声明，呼吁政府和行业加快升级数字基础设施与 网络安全 能力。 不过，此次预警背后的具体技术发现仍未",
+     "source": "东方财富股票",
+     "zh": "OpenAI、Anthropic技术突破触发美国加密安全预警，但RSA-2048尚未失守，比特币短线拉升"
+    },
+    {
+     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+     "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+     "pubDate": "Thu, 03 Dec 2026 21:13:49 GMT",
+     "summary": "Trump said the pair discussed the economy and the labor market.",
+     "source": "CNBC",
+     "zh": "Trump says he received phone call from Warsh ahead of Fed meeting"
+    },
+    {
+     "title": "获逾百亿美元资金认购，CoreWeave下调其43亿美元贷款的融资成本",
+     "link": "https://wallstreetcn.com/articles/3787321",
+     "pubDate": "Fri, 04 Dec 2026 05:12:58 +0800",
+     "summary": "受投资者强劲认购需求推动，人工智能云服务商CoreWeave下调了一笔43亿美元投资级贷款的借贷成本 ，凸显出资本市场对绑定科技巨头合约的AI基础设施资产依然抱有高度热情。 12月3日，据彭博援引知情人士消息称， 投资者为这笔六年期融资提交了超过100亿美元的认购订单，使交易获得超额认购。 在此背景下， CoreWeave将贷款利率下调了25个基点，发行价格定为每美元面值98.75美分。 此前 华尔街见闻提及 ，CoreWeave启动43亿美元芯片贷款发行，以Meta合同作支撑降低融资成本将芯片资产打包进独立实体，利用Meta合同背书获取投资级评级，从而显著压低借贷成本。 通过这一结构化设计，",
+     "source": "华尔街见闻",
+     "zh": "获逾百亿美元资金认购，CoreWeave下调其43亿美元贷款的融资成本"
+    },
+    {
+     "title": "黄仁勋国会听证称不知SEC调查细节，否认白宫承诺“保护”英伟达",
+     "link": "https://wallstreetcn.com/articles/3787318",
+     "pubDate": "Fri, 04 Dec 2026 05:12:15 +0800",
+     "summary": "12月3日周四举行的美国参议院银行委员会听证会上，英伟达CEO黄仁勋被问及美国证券交易委员会（SEC）对英伟达会计处理的调查。 黄仁勋称，他知道公司与SEC这一美国证券监管方存在沟通，但不了解具体细节。同时，他否认美国总统特朗普、副总统万斯或其他白宫人士曾承诺让他或英伟达免受SEC调查。 这场问答将英伟达面临的监管审查与特朗普政府对公司的支持联系起来。黄仁勋的回答并未否认SEC调查正在进行，但明确表示白宫没有向他或英伟达提供免于调查的承诺。 黄仁勋称知晓SEC沟通，但不了解调查细节 民主党参议员奥尔索布鲁克斯（Angela Alsobrooks）在听证会上询问黄仁勋，是否确认SEC正在调查英伟",
+     "source": "华尔街见闻",
+     "zh": "黄仁勋国会听证称不知SEC调查细节，否认白宫承诺“保护”英伟达"
+    },
+    {
+     "title": "SpaceX与特斯拉力争圣诞节前敲定合并，极端估值落差引发“买贵”担忧",
+     "link": "https://wallstreetcn.com/articles/3787317",
+     "pubDate": "Fri, 04 Dec 2026 05:12:06 +0800",
+     "summary": "马斯克正寻求将旗下两大核心企业SpaceX与特斯拉合并为一家公司，这有望缔造史上规模最大的并购交易，但 两家公司之间悬殊的估值落差，正让SpaceX的投资者面临利益受损的风险。 据CNBC周四报道， 特斯拉与SpaceX正加紧磋商，力争在圣诞节前达成并购协议 。据彭博此前报道，双方谈判仍在推进， 交易公告最早可能于本月发布 。 尽管周四下午马斯克将在特斯拉年度股东大会上向股东发表讲话，但巴克莱分析师Dan Levy预计，其对潜在交易的置评将寥寥无几。 自10月20日马斯克披露两家公司董事会正在研究潜在合并以来，特斯拉股价已累计上涨逾14%，不仅在“科技七巨头”中表现遥遥领先，也跻身同期标普50",
+     "source": "华尔街见闻",
+     "zh": "SpaceX与特斯拉力争圣诞节前敲定合并，极端估值落差引发“买贵”担忧"
+    },
+    {
+     "title": "Meta或面临巨额罚款：欧盟指控其未能有效打击诈骗广告",
+     "link": "https://wallstreetcn.com/articles/3787319",
+     "pubDate": "Fri, 04 Dec 2026 05:11:53 +0800",
+     "summary": "欧盟委员会周四公布初步调查结果，指控Meta未能采取充分措施，打击Facebook和Instagram平台上的诈骗广告及虚假账户，涉嫌违反欧盟《数字服务法》（DSA）。 如果最终认定违规，Meta最高可能面临相当于其全球年度营业额6%的罚款。 此次指控源于欧盟委员会2024年4月启动的一项调查。 欧盟监管机构认为，Meta没有充分评估和应对平台诈骗广告带来的风险，尤其是利用人工智能生成或篡改内容、冒充公众人物并宣称能够通过投资获利的欺诈性广告。 欧盟委员会还指出，Meta未能有效处理大量发布诈骗广告的虚假账户，也没有向用户提供足够便利的举报工具。监管机构要求Meta采取进一步措施，包括加强广告",
+     "source": "华尔街见闻",
+     "zh": "Meta或面临巨额罚款：欧盟指控其未能有效打击诈骗广告"
+    },
+    {
+     "title": "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up",
+     "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+     "pubDate": "Thu, 03 Dec 2026 21:03:22 GMT",
+     "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+     "source": "CNBC",
+     "zh": "Jensen Huang hearing takeaways: Nvidia CEO&apos;s interrogation shows probe ramping up"
+    },
+    {
+     "title": "美股三大指数收盘涨跌不一 量子计算、存储板块大涨 加密货币概念股下挫",
+     "link": "http://finance.eastmoney.com/news/1345,202612033946886931.html",
+     "pubDate": "Fri, 04 Dec 2026 05:00:59 +0800",
+     "summary": "美东时间周四，美股三大指数收盘涨跌不一，截止收盘，纳指涨0.34%，标普500指数涨0.06%；道指跌0.2%，终结七连涨。 量子计算、网安股全线走强，Quantum X Labs涨超108%，Arqit Quantum涨超39%，Quantinuum涨超27%，IonQ涨超20%， SEALSQ Corp 涨超17%，Palo Alto Networks涨逾14%，Cloudflare、CrowdStrike涨超13%。 存储板块大涨， 闪迪 涨超12%， SK海力士 涨超6%， 美光科技 涨超5%， 西部数据 涨超2%。 加密货币概念股大幅下挫，Strategy跌超15%，Coinbase",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数收盘涨跌不一 量子计算、存储板块大涨 加密货币概念股下挫"
     },
     {
      "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
@@ -2298,28 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "Trump signs permit reform law to speed energy projects, streamline environmental reviews"
     },
     {
-     "title": "特朗普签署能源审批改革法案",
-     "link": "http://finance.eastmoney.com/news/11790,202612043946969584.html",
-     "pubDate": "Fri, 04 Dec 2026 04:58:24 +0800",
-     "summary": "美国能源基础设施建设迎来重大政策调整。当地时间周四，美国总统特朗普正式签署《两党美国可负担性与就业法案》(BAAJA)，通过压缩联邦审批时间、简化环境审查程序以及限制项目许可被撤销的情形，为能源和基础设施项目建设扫清障碍。这项法案获得共和党和部分民主党议员支持，旨在解决长期困扰美国能源行业的审批效率低、诉讼周期长等问题。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "特朗普签署能源审批改革法案"
-    },
-    {
      "title": "特朗普签署能源审批改革法案 美国重大基建项目有望告别漫长审批",
      "link": "http://finance.eastmoney.com/news/1355,202612043946969336.html",
      "pubDate": "Fri, 04 Dec 2026 04:57:44 +0800",
-     "summary": "财联社12月4日讯 美国能源基础设施建设迎来重大政策调整。当地时间周四，美国总统特朗普正式签署 《两党美国可负担性与就业法案》(BAAJA) ，通过压缩联邦审批时间、简化环境审查程序以及限制项目许可被撤销的情形，为能源和基础设施项目建设扫清障碍。 这项法案获得共和党和部分民主党议员支持，旨在解决长期困扰美国能源行业的审批效率低、诉讼周期长等问题。 特朗普在签署仪式上表示，美国长期受到繁琐监管和无休止诉讼的掣肘，新法案将推动更多投资和基础设施项目落地。 此次改革的一大重点，是大幅缩短重大项目的环境审查周期。 根据法案，联邦机构需要在规定期限内完成相关审批，将重大项目环境审查的目标周期 压缩至两年",
-     "source": "东方财富股票",
+     "summary": "美国能源基础设施建设迎来重大政策调整。当地时间周四，美国总统特朗普正式签署 《两党美国可负担性与就业法案》(BAAJA) ，通过压缩联邦审批时间、简化环境审查程序以及限制项目许可被撤销的情形，为能源和基础设施项目建设扫清障碍。 这项法案获得共和党和部分民主党议员支持，旨在解决长期困扰美国能源行业的审批效率低、诉讼周期长等问题。 特朗普在签署仪式上表示，美国长期受到繁琐监管和无休止诉讼的掣肘，新法案将推动更多投资和基础设施项目落地。 此次改革的一大重点，是大幅缩短重大项目的环境审查周期。 根据法案，联邦机构需要在规定期限内完成相关审批，将重大项目环境审查的目标周期 压缩至两年 。相比之下，白宫此",
+     "source": "东方财富资讯",
      "zh": "特朗普签署能源审批改革法案 美国重大基建项目有望告别漫长审批"
-    },
-    {
-     "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-     "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-     "pubDate": "Thu, 03 Dec 2026 20:55:47 GMT",
-     "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
-     "source": "CNBC",
-     "zh": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch"
     },
     {
      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;",
@@ -2330,28 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;"
     },
     {
-     "title": "阿联酋迪拜航空恢复迪拜直飞特拉维夫航班",
-     "link": "http://finance.eastmoney.com/news/1959,202612043946969076.html",
-     "pubDate": "Fri, 04 Dec 2026 04:47:14 +0800",
-     "summary": "阿联酋迪拜航空公司发言人当地时间12月3日表示，在获得相关部门批准后，迪拜航空于12月3日起恢复迪拜与特拉维夫之间的直飞航班。今年9月30日，载有以色列乘客的迪拜航空FZ1073航班从阿联酋迪拜飞往以色列特拉维夫途中发生安全事件。迪拜航空自当天起暂停飞往以色列的航班。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "阿联酋迪拜航空恢复迪拜直飞特拉维夫航班"
-    },
-    {
      "title": "How Warren Buffett’s stock-selection strategy can live forever",
      "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
      "pubDate": "Thu, 03 Dec 2026 20:36:00 GMT",
      "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway’s long-term return",
      "source": "MarketWatch",
      "zh": "How Warren Buffett’s stock-selection strategy can live forever"
-    },
-    {
-     "title": "美国证券交易委员会（SEC）警告称：财务报告领域过度依赖人工智能存在风险",
-     "link": "http://finance.eastmoney.com/news/1360,202612043946968995.html",
-     "pubDate": "Fri, 04 Dec 2026 04:34:32 +0800",
-     "summary": "美国证券交易委员会（SEC）警告称，财务报告领域过度依赖 人工智能 存在风险。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国证券交易委员会（SEC）警告称：财务报告领域过度依赖人工智能存在风险"
     },
     {
      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
@@ -2362,36 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know."
     },
     {
-     "title": "前十月我国服务进出口总额同比增长8.7%",
-     "link": "http://finance.eastmoney.com/news/1352,202612043946968160.html",
-     "pubDate": "Fri, 04 Dec 2026 04:29:53 +0800",
-     "summary": "12月3日，商务部发布的数据显示，今年1至10月，我国服务进出口总额 63993.9亿元 ，同比增长 8.7% 。其中，出口25217.7亿元，增长14%；进口38776.2亿元，增长5.5%。服务贸易逆差13558.5亿元，同比缩小1086.6亿元。 在总量稳步增长的同时，我国服务进出口结构也出现新的变化。其中， 运输服务成为我国服务进出口规模第二大领域 。商务部服贸司负责人表示，1至10月，运输服务进出口14531.1亿元，增长36.9%，超过其他商业服务成为我国服务进出口规模第二大领域，仅次于旅行服务。运输服务出口5419.3亿元，增长31.5%；运输服务进口9111.8亿元，增长40.",
-     "source": "东方财富股票",
-     "zh": "前十月我国服务进出口总额同比增长8.7%"
-    },
-    {
-     "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-     "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-     "pubDate": "Thu, 03 Dec 2026 20:11:59 GMT",
-     "summary": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales.",
-     "source": "CNBC",
-     "zh": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud"
-    },
-    {
      "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
      "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
      "pubDate": "Thu, 03 Dec 2026 20:07:32 GMT",
      "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
      "source": "Financial Times",
      "zh": "OpenAI and Anthropic disclosures triggered US encryption warning"
-    },
-    {
-     "title": "美股三大指数震荡回升 量子计算、网络安全板块走强 加密货币概念股下挫",
-     "link": "http://finance.eastmoney.com/news/1345,202612033946886931.html",
-     "pubDate": "Fri, 04 Dec 2026 04:02:59 +0800",
-     "summary": "美东时间周四，美股三大指数低开高走，截至发稿，道琼斯指数跌0.27%，标普500指数 跌 0.15%，纳斯达克综合指数涨0.09%。 加密货币概念股大幅下挫， 截至发稿， Strategy重挫17.20%，报69.53美元，早盘闪崩后低位徘徊，最低一度触及69.31美元，成交额超54.8亿美元；Coinbase跌**10.77%至96.46美元，Circle跌10.13%**至45.29美元，双双跌逾一成。板块整体弱势难振。 量子计算与 网络安全 板块逆势走强，但涨幅回吐。IonQ涨20.41%至34.67美元，较盘中高点35.17美元略有回落，振幅达16.53%，成交额约21.6亿美元；D-",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数震荡回升 量子计算、网络安全板块走强 加密货币概念股下挫"
     },
     {
      "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
@@ -2432,46 +2424,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Nvidia CEO’s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
      "source": "MarketWatch",
      "zh": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’"
-    },
-    {
-     "title": "Nscale据报将IPO推迟至2027年，融资压力加剧：Anthropic合同需筹资300亿美元",
-     "link": "https://wallstreetcn.com/articles/3787315",
-     "pubDate": "Fri, 04 Dec 2026 03:32:35 +0800",
-     "summary": "英国新型云服务商Nscale Plc已将其首次公开募股（IPO）推迟至明年，该公司正面临更大压力，需要确保融资以履行对Anthropic PBC和微软等数据中心客户的承诺。 据彭博援引知情人士透露， Nscale正考虑在明年第一季度进行IPO，其中3月是最有可能的窗口。 他们表示，谈判仍在进行中，时间安排仍可能改变或提前。 这一推迟凸显出， 在投资者对全球人工智能基础设施建设的信心动摇之际，即便是最受瞩目的新型云服务商也难以按原计划登陆公开市场。 对Nscale而言，IPO不仅是估值问题，更关系到其能否撬动债务融资、按时交付在建项目。 Nscale的同行CoreWeave和Nebius Gro",
-     "source": "华尔街见闻",
-     "zh": "Nscale据报将IPO推迟至2027年，融资压力加剧：Anthropic合同需筹资300亿美元"
-    },
-    {
-     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 19:30:00 GMT",
-     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-     "source": "MarketWatch",
-     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
-    },
-    {
-     "title": "黄仁勋国会听证称不知特朗普等高官投资英伟达，自曝特朗普两次致电支持复职",
-     "link": "https://wallstreetcn.com/articles/3787316",
-     "pubDate": "Fri, 04 Dec 2026 03:29:39 +0800",
-     "summary": "英伟达CEO黄仁勋周四出席美国参议院银行委员会听证会时表示，此前并不知道美国总统特朗普及其家人、商务部长卢特尼克及其家人与英伟达股票投资有关。 黄仁勋还透露，自己曾与特朗普通话两次、与美国副总统万斯通话一次，并称特朗普从未要求他提供任何回报。 这场听证会将特朗普此前力挺黄仁勋复职的举动，与政府高官投资英伟达的问题联系起来，引发议员对潜在利益冲突的追问。 黄仁勋称特朗普“一次也没有”透露个人投资英伟达 民主党参议员马克·华纳（Mark Warner）在听证会上询问黄仁勋，是否知道特朗普及其家人、卢特尼克及其家人与英伟达股票投资有关。 黄仁勋回答：“我不知道，先生。” 华纳随后追问，特朗普在与黄仁",
-     "source": "华尔街见闻",
-     "zh": "黄仁勋国会听证称不知特朗普等高官投资英伟达，自曝特朗普两次致电支持复职"
-    },
-    {
-     "title": "日元跌破160关口后，日美财长重申汇率合作，联合干预预期升温",
-     "link": "https://wallstreetcn.com/articles/3787313",
-     "pubDate": "Fri, 04 Dec 2026 03:19:20 +0800",
-     "summary": "日本财务大臣片山皋月与美国财政部长贝森特于周四举行25分钟线上会谈， 双方同意就外汇市场保持密切协调与高度警惕。 此举凸显东京对日元兑美元汇率再度下滑的担忧，也表明日美在汇率政策上的沟通机制仍在高频运转。 周二片山会后对记者表示， 她再次向贝森特表明，东京“将毫不犹豫地采取坚决果断的行动，并继续密切协作”。 她称，这一立场已体现在日美7月底联合干预后各自发布的声明中， 此次会谈“重申并进一步加强了双方的共识”，两国领导人均认同“日元被低估是不可取的”。 片山还表示，如果日本议会日程允许，其将亲自参与达沃斯论坛。 美国财政部在声明中称， 贝森特与片山“讨论了日元前景及外汇市场动态”，并强调健全经",
-     "source": "华尔街见闻",
-     "zh": "日元跌破160关口后，日美财长重申汇率合作，联合干预预期升温"
-    },
-    {
-     "title": "Regulator wants to rein in prediction markets&apos; incentive programs, marketing practices",
-     "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-     "pubDate": "Thu, 03 Dec 2026 19:08:31 GMT",
-     "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
-     "source": "CNBC",
-     "zh": "Regulator wants to rein in prediction markets&apos; incentive programs, marketing practices"
     }
    ]
   },

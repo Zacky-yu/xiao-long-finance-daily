@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/4 03:52:10",
+ "generated_at": "2026/12/4 03:58:52",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+     "pubDate": "Thu, 03 Dec 2026 19:52:11 +0000",
+     "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+     "source": "TechCrunch AI",
+     "zh": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+    },
     {
      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
@@ -88,14 +96,6 @@ window.INDUSTRY_DATA = {
      "summary": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
      "source": "KDnuggets",
      "zh": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU"
-    },
-    {
-     "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-     "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-     "pubDate": "Thu, 03 Dec 2026 14:20:33 +0000",
-     "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-     "source": "TechCrunch AI",
-     "zh": "Amid reorganization, Automattic buys an AI design tool for WordPress"
     },
     {
      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -1282,6 +1282,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+     "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+     "pubDate": "Thu, 03 Dec 2026 19:27:00 +0000",
+     "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+     "source": "NASA",
+     "zh": "Pixels & Parcels – Managing New Mexico’s Water with Landsat"
+    },
+    {
      "title": "'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, 80's nostalgia, and Henry Cavill (video)",
      "link": "https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video",
      "pubDate": "Thu, 03 Dec 2026 19:00:00 +0000",
@@ -1402,20 +1410,28 @@ window.INDUSTRY_DATA = {
      "zh": "Curiosity Blog, Sols 5077-5083: Investigating the Layers"
     },
     {
-     "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-     "pubDate": "Thu, 03 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wr",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 3 – The Dragon’s Egg"
-    },
-    {
      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
      "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
      "pubDate": "Thu, 03 Dec 2026 02:00:00 +0000",
      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy app",
      "source": "SpaceNews",
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
+    },
+    {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
     },
     {
      "title": "Basalt Space: Why we’re here.",
@@ -1482,28 +1498,28 @@ window.INDUSTRY_DATA = {
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
-     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
+     "title": "Starship V3 build and test timelines point toward rapid cadence",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
+     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     },
     {
-     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
-     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
+     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
+     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
     },
     {
-     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
-     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
-     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
-     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
-     "source": "Spaceflight Now",
-     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
+     "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
+     "link": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+     "pubDate": "Mon, 30 Nov 2026 13:04:28 +0000",
+     "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy"
     }
    ]
   },
@@ -1722,6 +1738,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+     "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+     "pubDate": "Thu, 03 Dec 2026 19:50:34 +0000",
+     "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+     "source": "Ars Technica",
+     "zh": "Ukraine’s robot missions and Russian war casualties both reach record highs"
+    },
+    {
+     "title": "Sources: the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency (New York Times)",
+     "link": "https://www.techmeme.com/261203/p57#a261203p57",
+     "pubDate": "Thu, 03 Dec 2026 14:50:01 -0500",
+     "summary": "New York Times : Sources: the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency &nbsp; &mdash;&nbsp; Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bit",
+     "source": "Techmeme",
+     "zh": "Sources: the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency (New York Times)"
+    },
+    {
      "title": "Jensen Huang was visibly rattled by Elizabeth Warren, who suggested he should be prosecuted if he lied about China sales; Trump mocked Warren for the \"grilling\" (Politico)",
      "link": "https://www.techmeme.com/261203/p56#a261203p56",
      "pubDate": "Thu, 03 Dec 2026 14:30:01 -0500",
@@ -1736,6 +1768,14 @@ window.INDUSTRY_DATA = {
      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
      "source": "Ars Technica",
      "zh": "NSA advises immediate transition to quantum-safe crypto. What you should know."
+    },
+    {
+     "title": "NixOS 26.11 Released",
+     "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+     "pubDate": "Thu, 03 Dec 2026 19:24:34 +0000",
+     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 17 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "NixOS 26.11 Released"
     },
     {
      "title": "Filing: YouTube is paying $415M for 2029-2033 Oscars rights, or ~$83M/year, vs. Disney&apos;s ~$149M in 2028; YouTube can sell commercials but not sponsorships (Ben Fritz/Wall Street Journal)",
@@ -1789,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
      "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
      "pubDate": "Thu, 03 Dec 2026 18:54:06 +0000",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html Comments URL: https://news.ycombinator.com/item?id=50750642 Points: 16 # Comments: 2",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html Comments URL: https://news.ycombinator.com/item?id=50750642 Points: 27 # Comments: 8",
      "source": "Hacker News",
      "zh": "Huang Says He Had Security Clearance but Did Not Report His Affair"
     },
@@ -1821,17 +1861,9 @@ window.INDUSTRY_DATA = {
      "title": "Post-quantum key exchange in Tailscale v1.106",
      "link": "https://tailscale.com/blog/pqc-key-exchange",
      "pubDate": "Thu, 03 Dec 2026 18:29:02 +0000",
-     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 66 # Comments: 8",
+     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 83 # Comments: 13",
      "source": "Hacker News",
      "zh": "Post-quantum key exchange in Tailscale v1.106"
-    },
-    {
-     "title": "Jensen Huang blames a \"complicated supply chain\" for Nvidia chips reaching China, says \"leakages\" happen \"down the road from our customers&apos; customer&apos;s customer\" (Rashi Shrivastava/Forbes)",
-     "link": "https://www.techmeme.com/261203/p51#a261203p51",
-     "pubDate": "Thu, 03 Dec 2026 13:25:01 -0500",
-     "summary": "Rashi Shrivastava / Forbes : Jensen Huang blames a &ldquo;complicated supply chain&rdquo; for Nvidia chips reaching China, says &ldquo;leakages&rdquo; happen &ldquo;down the road from our customers' customer's customer&rdquo; &nbsp; &mdash;&nbsp; Huang has long denied and downplayed that its top-tie",
-     "source": "Techmeme",
-     "zh": "Jensen Huang blames a \"complicated supply chain\" for Nvidia chips reaching China, says \"leakages\" happen \"down the road from our customers&apos; customer&apos;s customer\" (Rashi Shrivastava/Forbes)"
     },
     {
      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
@@ -1845,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
      "link": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
      "pubDate": "Thu, 03 Dec 2026 17:59:50 +0000",
-     "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 60 # Comments: 40",
+     "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 72 # Comments: 52",
      "source": "Hacker News",
      "zh": "Goldman Sachs is seeing the first signs of AI taking American jobs"
     },
@@ -1869,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Rex is now publicly available",
      "link": "https://www.superlogical.com/rex",
      "pubDate": "Thu, 03 Dec 2026 17:37:30 +0000",
-     "summary": "Article URL: https://www.superlogical.com/rex Comments URL: https://news.ycombinator.com/item?id=50749455 Points: 36 # Comments: 2",
+     "summary": "Article URL: https://www.superlogical.com/rex Comments URL: https://news.ycombinator.com/item?id=50749455 Points: 40 # Comments: 3",
      "source": "Hacker News",
      "zh": "Rex is now publicly available"
     },
@@ -1877,25 +1909,9 @@ window.INDUSTRY_DATA = {
      "title": "Prelude 9B open European model",
      "link": "https://openeurollm.eu/blog/prelude-announcement",
      "pubDate": "Thu, 03 Dec 2026 17:32:51 +0000",
-     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 335 # Comments: 53",
+     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 365 # Comments: 61",
      "source": "Hacker News",
      "zh": "Prelude 9B open European model"
-    },
-    {
-     "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-     "link": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
-     "pubDate": "Thu, 03 Dec 2026 17:25:40 +0000",
-     "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
-     "source": "TechCrunch",
-     "zh": "Backbone expands into PC gaming and debuts its new PlayStation-style controller"
-    },
-    {
-     "title": "Rex is now available to everyone",
-     "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
-     "pubDate": "Thu, 03 Dec 2026 17:20:53 +0000",
-     "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 231 # Comments: 97",
-     "source": "Hacker News",
-     "zh": "Rex is now available to everyone"
     },
     {
      "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
@@ -2218,12 +2234,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+     "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+     "pubDate": "Thu, 03 Dec 2026 19:55:57 GMT",
+     "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+     "source": "CNBC",
+     "zh": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC"
+    },
+    {
+     "title": "Blue Bird plunges 27% amid cautious fiscal 2027 outlook",
+     "link": "https://seekingalpha.com/news/4679278-blue-bird-plunges-27-percent-amid-cautious-fiscal-2027-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 14:53:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Blue Bird plunges 27% amid cautious fiscal 2027 outlook"
+    },
+    {
+     "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
+     "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+     "pubDate": "Thu, 03 Dec 2026 19:51:55 GMT",
+     "summary": "Trump is scheduled to sign the legislation during an event at the Interior Department that begins at 2:15 p.m. ET.",
+     "source": "CNBC",
+     "zh": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews"
+    },
+    {
+     "title": "早知天下事 | 特朗普否认要换防长；伊朗警告美国海上封锁；德俄外交交锋；印尼欲打造自己的“深圳”；张展硕破纪录；国乒八连胜",
+     "link": "http://finance.eastmoney.com/news/1354,202612043946966372.html",
+     "pubDate": "Fri, 04 Dec 2026 03:48:04 +0800",
+     "summary": "当地时间12月3日，美国总统特朗普在社交媒体“真实社交”上发文，否认《华盛顿邮报》关于他正考虑撤换国防部长赫格塞思的报道，称相关消息“虚假且毫无根据”。特朗普称，他认可赫格塞思“强悍”的作风，自己对赫格塞思的工作表现“非常满意”。 特朗普在帖文中还提及伊朗局势，称美国正在对伊朗采取行动，局势可以很快结束。 当地时间12月2日，美国国务卿鲁比奥表示，美国的经济制裁已对伊朗造成毁灭性影响，特朗普总统认为，目前没有必要对伊朗采取军事行动，但美国仍保留美军遭到攻击时的自卫权。 以色列团结党6名议员3日发表联合声明表示，将继续单独同获以色列总统授权组阁的正直党领导人艾森科特进行组阁谈判，组建由艾森科特领",
+     "source": "东方财富股票",
+     "zh": "早知天下事 | 特朗普否认要换防长；伊朗警告美国海上封锁；德俄外交交锋；印尼欲打造自己的“深圳”；张展硕破纪录；国乒八连胜"
+    },
+    {
      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
      "link": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
      "pubDate": "Thu, 03 Dec 2026 19:44:00 GMT",
      "summary": "The Nvidia CEO’s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
      "source": "MarketWatch",
      "zh": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’"
+    },
+    {
+     "title": "亚马逊与Pixelwerks合作 共同打造豪华个人出行品类",
+     "link": "http://finance.eastmoney.com/news/1351,202612043946966413.html",
+     "pubDate": "Fri, 04 Dec 2026 03:42:24 +0800",
+     "summary": "亚马逊 与Pixelwerks合作，共同打造 豪华 个人出行品类。Pixelwerks选择AWS作为Pixelwerks One的云基础设施提供商；Pixelwerks One平台采用AWS 物联网 、 边缘计算 、分析及 人工智能 服务。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "亚马逊与Pixelwerks合作 共同打造豪华个人出行品类"
     },
     {
      "title": "Rio Tinto raised, ArcelorMittal rated highest conviction pick at J.P. Morgan",
@@ -2240,6 +2296,14 @@ window.INDUSTRY_DATA = {
      "summary": "俄乌战场上一时风光无两的“星链”近日在美伊冲突中陷入一起罗生门事件。11月28日，美国媒体援引匿名消息称，伊朗在今年3月利用“星链”服务为针对美军基地的 无人机 与导弹袭击提供指挥控制支持，换句话说，“星链”给伊朗的反击送出了一记神助攻。消息曝出后马斯克反应强烈——“勃然大怒”，更讽刺该报“应拿虚构文学奖”。 SpaceX 也随即发表强硬声明，称报道“纯属捏造”要求撤稿道歉。而五角大楼则第一时间对关键细节予以否认或回避。但伊朗方面迄今并未作出回应。一个值得玩味的细节是：在今年3月初科威特美军基地遇袭后， SpaceX 紧急对高速飞行器增设身份验证。如今，时隔8个月爆出美军被自家科技反噬的事件，",
      "source": "东方财富股票",
      "zh": "播客 | “星链”给伊朗送助攻？美国面临多重困境"
+    },
+    {
+     "title": "据悉Waymo正就约1400亿美元估值的要约收购进行谈判",
+     "link": "http://stock.eastmoney.com/news/1416,202612043946966224.html",
+     "pubDate": "Fri, 04 Dec 2026 03:38:59 +0800",
+     "summary": "据悉Waymo正就约1400亿美元估值的要约收购进行谈判。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "据悉Waymo正就约1400亿美元估值的要约收购进行谈判"
     },
     {
      "title": "Alnylam rises after naming Biogen executive as commercial chief",
@@ -2290,14 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     {
-     "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
-     "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-     "pubDate": "Thu, 03 Dec 2026 19:29:45 GMT",
-     "summary": "Trump is scheduled to sign the legislation during an event at the Interior Department that begins at 2:15 p.m. ET.",
-     "source": "CNBC",
-     "zh": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews"
-    },
-    {
      "title": "黄仁勋国会听证称不知特朗普等高官投资英伟达，自曝特朗普两次致电支持复职",
      "link": "https://wallstreetcn.com/articles/3787316",
      "pubDate": "Fri, 04 Dec 2026 03:29:39 +0800",
@@ -2338,22 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
     },
     {
-     "title": "IBM首席执行官呼吁立即采取行动应对后量子安全挑战 并指出相关技术与专业能力现已具备",
-     "link": "http://finance.eastmoney.com/news/1351,202612043946965820.html",
-     "pubDate": "Fri, 04 Dec 2026 03:14:56 +0800",
-     "summary": "IBM首席执行官呼吁立即采取行动应对后量子安全挑战，并指出相关技术与专业能力现已具备。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "IBM首席执行官呼吁立即采取行动应对后量子安全挑战 并指出相关技术与专业能力现已具备"
-    },
-    {
-     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-     "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-     "pubDate": "Thu, 03 Dec 2026 19:14:35 GMT",
-     "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
-     "source": "CNBC",
-     "zh": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC"
-    },
-    {
      "title": "Hershey's new acquisition is seen as packing some protein",
      "link": "https://seekingalpha.com/news/4679272-hersheys-new-acquisition-is-seen-packing-some-protein?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 14:14:19 -0500",
@@ -2362,36 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Hershey's new acquisition is seen as packing some protein"
     },
     {
-     "title": "IBM首席执行官呼吁立即采取行动应对后量子安全挑战，并指出相关技术与专业能力现已具备",
-     "link": "http://finance.eastmoney.com/news/1416,202612043946965979.html",
-     "pubDate": "Fri, 04 Dec 2026 03:13:53 +0800",
-     "summary": "IBM首席执行官呼吁立即采取行动应对后量子安全挑战，并指出相关技术与专业能力现已具备。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "IBM首席执行官呼吁立即采取行动应对后量子安全挑战，并指出相关技术与专业能力现已具备"
-    },
-    {
      "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
      "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
      "pubDate": "Thu, 03 Dec 2026 19:11:22 GMT",
      "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
      "source": "CNBC",
      "zh": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch"
-    },
-    {
-     "title": "俄国防部称打击乌数据中心、无人机工厂及船只",
-     "link": "http://finance.eastmoney.com/news/11233,202612043946965534.html",
-     "pubDate": "Fri, 04 Dec 2026 03:10:02 +0800",
-     "summary": "俄罗斯国防部3日发布通报说，俄武装部队当天下午使用 无人机 打击为乌克兰武装部队服务的 数据中心 、能源基础设施、 无人机 生产车间、无人艇储存点及船只。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "俄国防部称打击乌数据中心、无人机工厂及船只"
-    },
-    {
-     "title": "Old Dominion's mid-Q4 LTL operating metrics earns upgrade at BofA Securities",
-     "link": "https://seekingalpha.com/news/4679268-old-dominions-mid-q4-ltl-operating-metrics-earns-upgrade-at-bofa-securities?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 14:09:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Old Dominion's mid-Q4 LTL operating metrics earns upgrade at BofA Securities"
     },
     {
      "title": "Regulator wants to rein in prediction markets&apos; incentive programs, marketing practices",
@@ -2426,6 +2442,14 @@ window.INDUSTRY_DATA = {
      "zh": "Billionaire family offices bet on robotics startups outside the U.S."
     },
     {
+     "title": "Rain expands to Europe via Dipocket acquisition",
+     "link": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Thu, 03 Dec 2026 18:32:00 GMT",
+     "summary": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
+     "source": "Finextra",
+     "zh": "Rain expands to Europe via Dipocket acquisition"
+    },
+    {
      "title": "央行今日开展8000亿元买断式逆回购",
      "link": "http://www.eeo.com.cn/2026/1204/1112415.shtml",
      "pubDate": "Fri, 04 Dec 2026 02:26:30 +0800",
@@ -2448,14 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "今年，Mini LED（次毫米发光二极管）电视的发布密度明显高于往年。奥维云网监测显示，仅上半年国内市场新增Mini LED电视新品就达316款。 集邦咨询数据显示，2026年第三季度全球电视品牌出货4794万台，环比增长2.8%，同比下降3.6%，全年预计1.9348亿台、同比下降1.4%。与之形成强烈反差，2026年全球Mini LED电视出货量预计达2878万台，同比大增116%，渗透率接近15%。 “相比传统LED（发光二极管）背光，Mini LED通过...",
      "source": "经济观察网",
      "zh": "Mini LED电视成彩电市场增长主线"
-    },
-    {
-     "title": "造车要下“慢功夫”",
-     "link": "http://www.eeo.com.cn/2026/1204/1112412.shtml",
-     "pubDate": "Fri, 04 Dec 2026 02:26:14 +0800",
-     "summary": "■李如是 汽车行业最近几年习惯了快：新车型上市节奏越来越快、发布会一场接一场、参数不断刷新、销量榜一月一更新…… 快，本身不是问题，市场竞争本就讲究效率。但造车这件事，有些环节快不得：技术验证急不得、海外布局急不得、用户信任积累急不得。这三件事没有捷径，需要时间积累，也需要体系支撑。 技术验证急不得。一颗车规级芯片从定义、设计、流片到量产装车，往往需要数年，中间任何一轮验证不过关...",
-     "source": "经济观察网",
-     "zh": "造车要下“慢功夫”"
     }
    ]
   },

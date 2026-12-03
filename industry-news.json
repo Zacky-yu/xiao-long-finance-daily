@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/3 11:11:50",
+ "generated_at": "2026/12/3 11:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -825,6 +825,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Diesel No Longer Part of Trucking Future, Say Investors",
+     "link": "https://cleantechnica.com/2026/12/02/diesel-no-longer-part-of-trucking-future-say-investors/",
+     "pubDate": "Thu, 03 Dec 2026 03:18:23 +0000",
+     "summary": "Investors call on the EU to maintain current truck CO2 reduction targets to ensure the competitivenes of Europe’s trucking industry under increasing global competition. Investors managing a collective €1 trillion in assets are urging the European Commission to protect its existing heavy-duty CO2 red",
+     "source": "CleanTechnica",
+     "zh": "Diesel No Longer Part of Trucking Future, Say Investors"
+    },
+    {
      "title": "Misconceptions About Freight Transport Growth",
      "link": "https://cleantechnica.com/2026/12/02/misconceptions-about-freight-transport-growth/",
      "pubDate": "Thu, 03 Dec 2026 02:59:26 +0000",
@@ -953,36 +961,12 @@
      "zh": "Baywa r.e to rebrand to neo r.e and split from current shareholders"
     },
     {
-     "title": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms",
-     "link": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/",
-     "pubDate": "Wed, 02 Dec 2026 10:46:32 -0500",
-     "summary": "&ldquo;The administration is going to pay a very high price if they try to do what they've done over the last couple years and have a political vendetta against solar and wind projects,&rdquo;&nbsp;Rep. Josh Harder, D-Calif., told Utility Dive.",
-     "source": "Utility Dive",
-     "zh": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms"
-    },
-    {
      "title": "US module prices reach over $0.40/W after Section 232 rules",
      "link": "https://www.pv-magazine.com/2026/12/02/u-s-module-prices-reach-over-0-40-per-watt-after-section-232-rules-as-global-oversupply-hits-430-gw-to-1190-gw/",
      "pubDate": "Wed, 02 Dec 2026 15:31:32 +0000",
      "summary": "A new Intertek CEA analysis details how Dec. 4 U.S. minimum import prices, 430 GW to 1,190 GW of global supply-demand gaps, and regional local-content rules are resetting solar module pricing through 2030. The post US module prices reach over $0.40/W after Section 232 rules appeared first on pv maga",
      "source": "pv magazine",
      "zh": "US module prices reach over $0.40/W after Section 232 rules"
-    },
-    {
-     "title": "VinFast Will Build a Factory in the Philippines",
-     "link": "https://cleantechnica.com/2026/12/02/vinfast-will-build-a-factory-in-the-philippines/",
-     "pubDate": "Wed, 02 Dec 2026 15:30:31 +0000",
-     "summary": "They are building in the North but explored South Luzon sites first VIETNAMESE conglomerate Vingroup, the parent company of electric vehicle maker VinFast, considered several locations in Luzon, including Batangas and established automotive manufacturing areas in Calabarzon, before signing a prelimi",
-     "source": "CleanTechnica",
-     "zh": "VinFast Will Build a Factory in the Philippines"
-    },
-    {
-     "title": "IPPs see power supply hedging, load management as keys to affordability",
-     "link": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/",
-     "pubDate": "Wed, 02 Dec 2026 10:13:51 -0500",
-     "summary": "Independent power producers can offer utilities electricity at &ldquo;a small fraction of new-build costs,&rdquo;&nbsp;but are not seeing great interest&nbsp;because utilities &ldquo;don't earn a return on securing a good contract,&rdquo; the CEO of Constellation said.",
-     "source": "Utility Dive",
-     "zh": "IPPs see power supply hedging, load management as keys to affordability"
     },
     {
      "title": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
@@ -1063,6 +1047,22 @@
      "summary": "Utility offering plug-in solar kit including panels, microinverter, cables and mounting equipment. The launch follows regulations coming into force legalizing plug-in solar in Great Britain from August 2026. The post British Gas launches plug-in solar kits for UK households appeared first on pv maga",
      "source": "pv magazine",
      "zh": "British Gas launches plug-in solar kits for UK households"
+    },
+    {
+     "title": "TotalEnergies buys insolvent renewables developer Enerparc’s assets",
+     "link": "https://www.pv-tech.org/totalenergies-buys-insolvent-renewables-developer-enerparcs-assets/",
+     "pubDate": "Wed, 02 Dec 2026 12:00:34 +0000",
+     "summary": "French oil major TotalEnergies has bought the assets of the recently bankrupted German renewable energy developer Enerparc.",
+     "source": "PV Tech",
+     "zh": "TotalEnergies buys insolvent renewables developer Enerparc’s assets"
+    },
+    {
+     "title": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off",
+     "link": "https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off/",
+     "pubDate": "Wed, 02 Dec 2026 11:56:52 +0000",
+     "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) permitting-reform legislation has cleared another major hurdle and will become law with a presidential signature.",
+     "source": "Energy Storage News",
+     "zh": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off"
     }
    ]
   },
@@ -1196,7 +1196,7 @@
      "title": "Cancer specialist CatalYm reloads with $153M",
      "link": "https://www.biopharmadive.com/news/catalym-series-e-cancer-visugromab-cachexia/876063/",
      "pubDate": "Wed, 02 Dec 2026 09:14:00 -0500",
-     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
+     "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting condition called cachexia.",
      "source": "BioPharma Dive",
      "zh": "Cancer specialist CatalYm reloads with $153M"
     },
@@ -1729,6 +1729,38 @@
    "total": 18,
    "items": [
     {
+     "title": "法国 ASA 买量成本涨了三成，回款周期拉到 60 天，还要继续投吗？",
+     "link": "https://www.baijing.cn/question/639128",
+     "pubDate": "Thu, 03 Dec 2026 03:20:08 +0000",
+     "summary": "我们做中重度 SLG 手游，欧洲（德国/法国/英国/西班牙）刚起量阶段，法国是主力市场之一，投放团队 5 人，月买量预算约 8 万欧元。最近两个月法国 ASA 的 CPT 从 1.1 欧涨到 1.5 欧左右，安装到付费的转化率没变，但苹果回款周期从 30 天拉长到 60 天左右，现金流一下子紧了。已经试过把预算往德国、西班牙挪一部分，也试过调低法国出价上限，结果量掉得比成本降得还快。现在卡在要不要继续保法国的量：保吧回款撑不住，砍吧又怕把刚起来的自然量带崩。想直接问结论：这种回款周期下，法国 ASA 是该收缩保利润，还是咬牙维持规模？",
+     "source": "白鲸出海",
+     "zh": "法国 ASA 买量成本涨了三成，回款周期拉到 60 天，还要继续投吗？"
+    },
+    {
+     "title": "这个车祸现场的三个伤员该如何急救？",
+     "link": "https://www.huxiu.com/article/4910523.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 11:18:33 +0800",
+     "summary": "本文来自微信公众号： 大青树应急科普 ，作者：大青树 有朋友在急救讨论群里发了这么一个车祸现场的图片： 一次车祸分别有A、B、C三个伤员。如果你学过急救，不想看着一条条活生生的生命在眼前逝去，你打算怎么帮他们？ 首先，这是一个交通要道，确保环境安全、不发生二次事故是重中之重。应让司机（站立者）立即从车上取下警示三脚架放在来车方向。 如果没有三脚架，可以用衣物以及任何其他物品扔在来车方向多处，以警示来车前方有障碍有事故。 这是一辆绿牌车，应指示司机迅速检查车辆有无漏油（油电混动）、电路是否关闭、手刹是否到位？防止燃烧或溜车二次事故。 在司机做上述事情的同时，施救者拨打120和122，明确告知现场",
+     "source": "虎嗅",
+     "zh": "这个车祸现场的三个伤员该如何急救？"
+    },
+    {
+     "title": "高端鸡蛋，引发一场暗战",
+     "link": "https://www.huxiu.com/article/4910522.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 11:15:20 +0800",
+     "summary": "本文来自微信公众号： 商业评论零售现场 ，作者：响马 一枚鸡蛋，即使贴着“高端”的标签，也不会局限于某一种路线，近期备受关注的高端鸡蛋品牌“圣迪乐”即是一个典型例子。 比如，元气师傅鲜奶米蛋糕受到追捧，不少消费者排队购买，据业内人士透露，这款米蛋糕使用的鸡蛋是圣迪乐鸡蛋。 而在网络上，有网友每天吃饭前拍照，在某App完成“打卡任务”，成功领取四枚免费鸡蛋——它们都是圣迪乐减胆固醇营养蛋。 在「商业评论零售现场」看来，圣迪乐这样的高端鸡蛋渗透到各类场景中，哪怕是“免费领鸡蛋”的场景也不例外，表明高端鸡蛋市场博弈加剧，竞争升级了。 这不难理解，鸡蛋无论怎么高端，都得在市场里打滚。 高端鸡蛋渗透到各",
+     "source": "虎嗅",
+     "zh": "高端鸡蛋，引发一场暗战"
+    },
+    {
+     "title": "“钱荒”出现？就在昨夜，美元流动性争夺战彻底引爆",
+     "link": "https://www.huxiu.com/article/4910521.html?f=rss",
+     "pubDate": "Thu, 03 Dec 2026 11:11:07 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘 仅仅在两周之前，华尔街的一级交易商们在面对美国财政部长贝森特时还摆出一副“惜售”姿态，不愿在美国财政部的回购操作中轻易交出手中的任意一张美债…… 然而到了本周三下午，风向却在瞬间发生了戏剧性的180度大反转：面对一项常规的政府国债回购操作，交易商们几乎是发了疯似地试图把手中所有的存货全部“倒”给财政部。 统计显示，在短短20分钟的操作窗口内，面对仅有60亿美元上限的回购规模，交易商们向财政部疯狂报售了高达757.75亿美元、到期日在2037至2046年之间的10-20年期国债。 这创下了美债回购机制历史上所有期限、所有类型、任何年份的最高要约纪录——",
+     "source": "虎嗅",
+     "zh": "“钱荒”出现？就在昨夜，美元流动性争夺战彻底引爆"
+    },
+    {
      "title": "Salesforce omits Agentforce annual recurring revenue in Q3, unlike previous quarters, instead reporting AI usage of 7.2B \"Agentic Work Units\", up from 4B in Q2 (Marcus Schuler/Implicator.ai)",
      "link": "https://www.techmeme.com/261202/p49#a261202p49",
      "pubDate": "Wed, 02 Dec 2026 22:01:39 -0500",
@@ -1751,6 +1783,14 @@
      "summary": "日本又开始反智能手机了，KDDI发布了一台连上网都不行的安卓&ldquo;千元机&rdquo;，名字居然叫&ldquo;0&rdquo;。没商店、没浏览器、不能装App、上网？噱头拉满，老头团队给Z世代日本青年设计，结果年轻人不买单？",
      "source": "虎嗅",
      "zh": "日本反智能手机：不能上网的千元机，把手机还给手机"
+    },
+    {
+     "title": "EPOMAKER 格斗控制器 HIT 亮相：无摇杆手台，搭载静音矮磁轴",
+     "link": "https://www.ithome.com/1/036/138.htm",
+     "pubDate": "Thu, 03 Dec 2026 02:58:55 GMT",
+     "summary": "IT之家 12 月 3 日消息，外设制造商 EPOMAKER 现已公布其格斗控制器新品 HIT。这一手台采用全按键无摇杆设计，集成 1.47\" 320×172 TFT 多功能显示屏，结合侧面旋钮可在本机调整常用配置。 EPOMAKER HIT 采用 ABS 塑料机身，拥有包括 5 个宏键在内的 17 个主要按键，键帽尺寸为 24mm 或 24mm， 搭载高特 Outeum 的静音矮款磁轴 ，具备 RT、DKS、MT、TGL、Snap Key、SOCD 高级按键功能。 这款格斗控制器支持有线单模连接，配套硅胶 Type-C 线锁， 在 PC 端支持 8kHz 回报率 。",
+     "source": "IT之家",
+     "zh": "EPOMAKER 格斗控制器 HIT 亮相：无摇杆手台，搭载静音矮磁轴"
     },
     {
      "title": "AI开始替人干活，大厂却开始算账了",
@@ -1777,6 +1817,22 @@
      "zh": "从万亿参数到养鸡，互联网大佬们的AI三年"
     },
     {
+     "title": "G 胖脑洞有多大？曾想在 Steam 卖真 CS 主题真刀，被员工及时劝住",
+     "link": "https://www.ithome.com/1/036/137.htm",
+     "pubDate": "Thu, 03 Dec 2026 02:53:37 GMT",
+     "summary": "IT之家 12 月 3 日消息，Valve 总裁兼联合创始人加布 · 纽厄尔（Gabe Newell）在 PC 玩家、自家员工，甚至他的超级游艇 Leviathan 上的船员当中，口碑一向不错。受人喜爱的亿万富豪本就少见，但即便是加布 · 纽厄尔也并非完美。一名曾在 Valve 长期任职的前员工透露，纽厄尔经常会提出一些商业想法，最后都得由其他开发者否决。不过这名前员工说，对于自己的构想被否决，纽厄尔态度一直很坦然。 据IT之家了解，阿尔弗雷德 · 雷诺兹（Alfred Reynolds）曾是首席软件工程师，2002 到 2018 年间在 Valve 工作。当地时间 12 月 1 日他在新西兰",
+     "source": "IT之家",
+     "zh": "G 胖脑洞有多大？曾想在 Steam 卖真 CS 主题真刀，被员工及时劝住"
+    },
+    {
+     "title": "违法违规收集使用个人信息，40 款移动应用被通报",
+     "link": "https://www.ithome.com/1/036/136.htm",
+     "pubDate": "Thu, 03 Dec 2026 02:50:00 GMT",
+     "summary": "IT之家 12 月 3 日消息，根据中央网信办、工业和信息化部、公安部联合发布的《关于开展 2026 年个人信息保护系列专项行动的公告》，依据《网络安全法》《个人信息保护法》《网络数据安全管理条例》《App 违法违规收集使用个人信息行为认定方法》等法律法规和有关规定，经公安部计算机信息系统安全产品质量监督检验中心检测，40 款移动应用存在一项或者多项违法违规收集使用个人信息情况。 IT之家附通报如下（此次所列移动应用检测时间为 2026 年 9 月 28 日至 2026 年 11 月 8 日）： 1 、未公开个人信息收集使用规则。涉及 10 款移动应用如下： 《浙江中医院养生茶》（支付宝小程序",
+     "source": "IT之家",
+     "zh": "违法违规收集使用个人信息，40 款移动应用被通报"
+    },
+    {
      "title": "致态 ×《影之刃零》礼盒上市：内含 TiPlus9100 固态硬盘与联名配件",
      "link": "https://www.ithome.com/1/036/135.htm",
      "pubDate": "Thu, 03 Dec 2026 02:48:04 GMT",
@@ -1801,46 +1857,6 @@
      "zh": "宝马阿尔宾纳官宣 2027 年汽车阵容：BMW ALPINA B7 和 XB7 首发亮相"
     },
     {
-     "title": "前 OpenAI 研究员阿申布伦纳预警“人工超级智能”：明年或是“还算正常”的最后一年",
-     "link": "https://www.ithome.com/1/036/130.htm",
-     "pubDate": "Thu, 03 Dec 2026 02:38:02 GMT",
-     "summary": "IT之家 12 月 3 日消息，当地时间 11 月 30 日，据英国《独立报》报道，前 OpenAI 研究员利奥波德 · 阿申布伦纳提出了一项颇具争议的预测：人工智能的飞速发展，可能导致全球资产价值 蒸发 500 万亿美元 （IT之家注：现汇率约合 3,337.5 万亿元人民币） ，房地产和黄金价格也将大幅下跌。 当地时间 11 月 24 日，阿申布伦纳在致旗下对冲基金“态势感知”投资者的信中警告，全球严重低估了“人工超级智能（artificial superintelligence）”即将到来的影响。这封信长达 167 页，其中更是直言不讳地预测：2027 年或许将是 最后一个还算正常的年份",
-     "source": "IT之家",
-     "zh": "前 OpenAI 研究员阿申布伦纳预警“人工超级智能”：明年或是“还算正常”的最后一年"
-    },
-    {
-     "title": "微软仍计划年底前为 Win11 任务栏搜索集成 Copilot，采用自愿开启模式",
-     "link": "https://www.ithome.com/1/036/129.htm",
-     "pubDate": "Thu, 03 Dec 2026 02:35:35 GMT",
-     "summary": "IT之家 12 月 3 日消息，微软此前测试了一个名为“Ask Copilot”的任务栏实验功能，该功能于 2025 年 10 月 31 日面向测试者推送，旨在在任务栏单独提供一个交互入口，让用户和 Copilot 对话。 IT之家注意到，微软在 2026 年 8 月暂停了 Ask Copilot 项目，用来收集和吸纳用户反馈，当时不少用户以为，这会是 Copilot 最后一次出现在任务栏里。但事实显然并非如此。 据 Windows Latest 报道，在 2026 年 Ignite 大会上，微软确认 Copilot 将会回归，这次它被整合进新版 Windows 搜索，而不是做成独立入口。好在",
-     "source": "IT之家",
-     "zh": "微软仍计划年底前为 Win11 任务栏搜索集成 Copilot，采用自愿开启模式"
-    },
-    {
-     "title": "OpenAI 盯上 AI 智能体商店，Cowboy Labs 成潜在收购目标",
-     "link": "https://www.ithome.com/1/036/128.htm",
-     "pubDate": "Thu, 03 Dec 2026 02:33:14 GMT",
-     "summary": "IT之家 12 月 3 日消息，科技媒体 The Information 今天（12 月 3 日）发布博文，援引多位知情人士消息， OpenAI 公司正在洽购 AI 智能体初创公司 Cowboy Labs，从而加速 AI 智能体商店布局。 IT之家查询公开资料，Cowboy Labs 成立于 2025 年 11 月，于上月（2026 年 11 月）结束隐身状态，同时完成 500 万美元 （IT之家注：现汇率约合 3,337.5 万元人民币） 种子轮融资。该公司运营着一个面向开发者的智能体交易市场。开发者可在该平台上构建、运行并出售自己开发的 AI 智能体，用户则能够浏览、调用相关智能体服务。 ",
-     "source": "IT之家",
-     "zh": "OpenAI 盯上 AI 智能体商店，Cowboy Labs 成潜在收购目标"
-    },
-    {
-     "title": "食品行业“地震”预警？特朗普政府首度起草超加工食品定义",
-     "link": "https://www.huxiu.com/article/4910506.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 10:31:04 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘 特朗普政府周三提出了美国政府有史以来的首个“超加工食品”定义，兑现了卫生与公众服务部长小罗伯特·F·肯尼迪的承诺，同时也给包装食品行业带来了又一挑战。 根据公告，拟议的超加工食品定义，将利用食品标签上的配料表来识别，其依据是食品标签上是否含有经认证的食用色素、非营养性甜味剂、化学防腐剂或用于改变甜度、风味或质地的添加成分，但也有特定例外情况。 该定义包含一些豁免条款，例如婴儿配方奶粉、医疗食品以及符合美国食品药品监督管理局“健康”定义的食品。经过冷藏、烘焙、发酵、榨汁或其他类型加工的食品，也可能不属于超加工食品的范畴。 值得注意的是，该项新规并未认定",
-     "source": "虎嗅",
-     "zh": "食品行业“地震”预警？特朗普政府首度起草超加工食品定义"
-    },
-    {
-     "title": "头部企业暂停采购槟榔果，多地“校园一公里”禁售令至，千亿槟榔赛道步入深水区",
-     "link": "https://www.huxiu.com/article/4910504.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 10:30:06 +0800",
-     "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的 饱受争议的槟榔制品正迎来新一轮强监管，这个号称全产业链产值高达千亿的行业将走向何方？ 监管步入深水区 近日，槟榔行业持续震荡。 11月30日，湖南口味王、伍子醉两家头部企业均以“行业政策不确定性”为由，通知暂停采购槟榔原果。湖南省槟榔行业协会随后也证实了通知的真实性。 此举直接冲击了上游产业链，海南部分收购商单日收果量锐减，12月1日的收购价较11月29日跌去四成。因槟榔果需“一天一收”，停收导致鲜果滞留树上，随着果实老化口感下降，农户或将面临比较严重的经济损失。 同时，一份落款为安徽省市场监督管理局、落款时间为11月24日的紧急通知流",
-     "source": "虎嗅",
-     "zh": "头部企业暂停采购槟榔果，多地“校园一公里”禁售令至，千亿槟榔赛道步入深水区"
-    },
-    {
      "title": "Rep. Brian Mast alleges Commerce&apos;s Jeff Kessler helped Nvidia evade export controls and says Jensen Huang has many problematic ties to Chinese research labs (Axios)",
      "link": "https://www.techmeme.com/261202/p48#a261202p48",
      "pubDate": "Wed, 02 Dec 2026 21:30:00 -0500",
@@ -1855,14 +1871,6 @@
      "summary": "近三个月 Google Ads 和 Meta 的 CPA 从 41 美元一路涨到 68 美元，Shopify 站内转化率却一直卡在 1.1% 左右上不去。我们做的是户外露营配件，客单价 89 美元，团队 6 个人，月投放预算 3 万美元上下，主投美国和加拿大。已经试过优化落地页加载速度、把首屏主图换成场景图、加了一轮弃购邮件召回，转化率只从 0.9% 提到 1.1%，CPA 反而因为素材测试又多花了两千多。现在卡在不知道是该先压缩投放、收紧受众，还是先回头改站内承接和定价结构。想直接问：在北美这个客单价段，转化率到多少才值得继续加预算，还是说先停投把站内跑通？",
      "source": "白鲸出海",
      "zh": "北美独立站 Shopify 投放 CPA 涨到 68 美元，转化率却卡在 1.1% 该怎么破？"
-    },
-    {
-     "title": "可口可乐的生产日期去哪了？",
-     "link": "https://www.huxiu.com/article/4910502.html?f=rss",
-     "pubDate": "Thu, 03 Dec 2026 10:22:38 +0800",
-     "summary": "本文来自微信公众号： 经济观察网 ，作者：闫玉巧 翻遍可口可乐瓶身却找不到生产日期，只剩保质期到期日，不少人疑惑是不是买到了问题产品。熟悉的生产日期为何悄然消失？沿用多年的食品标签规则迎来转向，长保质期食品的日期标注逻辑正在改写。 近日，吉林长春一位网友发帖称，自己买到的一瓶可口可乐在瓶身上找不到生产日期，仅印有保质期到期日“2027年7月22日”，引发网友广泛讨论。 中粮可口可乐客服对此回应，目前新出厂的可口可乐产品已改为标注保质期与保质期到期日，不再标注生产日期。以500毫升瓶装为例，保质期为9个月，消费者需通过保质期到期日向前倒推来估算生产时间。 11月26日，市场监管总局食品生产经营司",
-     "source": "虎嗅",
-     "zh": "可口可乐的生产日期去哪了？"
     },
     {
      "title": "山姆9.9元奶茶，茶饮品牌学不会",
@@ -1959,14 +1967,6 @@
      "summary": "The test unfolded several hundred miles above Earth in late October.",
      "source": "Ars Technica",
      "zh": "Here's what we know about China's recent test of a space weapon"
-    },
-    {
-     "title": "Rep. Brian Mast says Nvidia General Counsel Tim Teter&apos;s testimony \"absolutely\" contradicted what House committee leaders heard from Jensen Huang a day earlier (Kevin Breuninger/CNBC)",
-     "link": "https://www.techmeme.com/261202/p45#a261202p45",
-     "pubDate": "Wed, 02 Dec 2026 19:30:01 -0500",
-     "summary": "Kevin Breuninger / CNBC : Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony &ldquo;absolutely&rdquo; contradicted what House committee leaders heard from Jensen Huang a day earlier &nbsp; &mdash;&nbsp; Nvidia general counsel Tim Teter testified Wednesday that Megaspeed executive Alic",
-     "source": "Techmeme",
-     "zh": "Rep. Brian Mast says Nvidia General Counsel Tim Teter&apos;s testimony \"absolutely\" contradicted what House committee leaders heard from Jensen Huang a day earlier (Kevin Breuninger/CNBC)"
     }
    ]
   },
@@ -2225,28 +2225,100 @@
    "total": 13,
    "items": [
     {
-     "title": "泰国SET指数上涨1% 报1471.93点",
-     "link": "http://stock.eastmoney.com/news/1439,202612033946371075.html",
-     "pubDate": "Thu, 03 Dec 2026 11:03:13 +0800",
-     "summary": "泰国SET指数上涨1%，报1471.93点。 （文章来源：财联社）",
+     "title": "美元指数突破105关口，日内涨0.15%",
+     "link": "http://finance.eastmoney.com/news/1351,202612033946379748.html",
+     "pubDate": "Thu, 03 Dec 2026 11:20:00 +0800",
+     "summary": "美元指数突破105关口，日内涨0.15%。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "泰国SET指数上涨1% 报1471.93点"
+     "zh": "美元指数突破105关口，日内涨0.15%"
     },
     {
-     "title": "美国政府拨款12月11日到期，两党加紧谈判防政府停摆，伊朗战争条款成最大障碍",
-     "link": "http://hk.eastmoney.com/news/11617,202612033946370781.html",
-     "pubDate": "Thu, 03 Dec 2026 11:03:05 +0800",
-     "summary": "美国政府拨款即将于12月11日到期，国会两党周三加紧谈判，试图避免联邦政府再次陷入停摆。围绕一项为期三个月的临时拨款方案，民主党提出限制美国对伊朗军事行动的要求，共和党则开始探讨以约束进攻性行动为交换，为战争消耗的弹药补充资金。 议员们目前正将谈判重点集中在一项临时拨款方案上，计划将政府资金支持延长至明年3月下旬。此前，参议院民主党人周二重新选举纽约州参议员查克·舒默（Chuck Schumer）担任党内最高领导职务，结束了围绕党内领导权的挑战，相关谈判随后明显提速。 参议院多数党领袖约翰·图恩（John Thune）周三表示：“我们开始进行更加富有成效的对话了。” 共和党和民主党的谈判代表均",
+     "title": "兆日科技：截至11月30日最新股东户数4.17万户，较上期增加1.51%",
+     "link": "http://stock.eastmoney.com/news/11111,202612033946377982.html",
+     "pubDate": "Thu, 03 Dec 2026 11:18:53 +0800",
+     "summary": "兆日科技 最新披露数据显示，截至11月30日公司股东户数为4.17万户，较上期(2026年11月20日) 增加621户，增幅为1.51% 。户均持有流通股数量 由上期的8148股下降至8026股， 户均持股金额 由上期的6.59万元增加至7.36万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的",
      "source": "东方财富股票",
-     "zh": "美国政府拨款12月11日到期，两党加紧谈判防政府停摆，伊朗战争条款成最大障碍"
+     "zh": "兆日科技：截至11月30日最新股东户数4.17万户，较上期增加1.51%"
     },
     {
-     "title": "中国AI企业出海卖Token 新生意如何跑通？",
-     "link": "http://finance.eastmoney.com/news/11219,202612033946371449.html",
-     "pubDate": "Thu, 03 Dec 2026 11:01:39 +0800",
-     "summary": "作者 | 李佳怡 国内AI企业，正在尝试把大模型能力转化为新的海外收入来源。 从算力留在境内、海外客户远程调用并按Token（词元）计费，到模型厂商直连API、接入海外云平台，再到云厂商在海外提供MaaS服务、AI能力嵌入工业软件随解决方案出海，中国企业的Token出海已形成多条清晰路径。 然而，国内企业能否将模型和算力优势转化为持续的海外收入，还需要持续关注客户需求、落地场景以及如何适应当地监管等问题。 ▌从算力到模型，中国AI企业探索Token出海的四条路径 Gartner预测，2026年全球终端用户在AI模型及平台领域的总支出将达到 642.52亿美元 ，同比增长63.4%；其中生成式A",
+     "title": "福达股份：目前减速器业务收入占比较小，预计不会对业绩造成重大影响",
+     "link": "http://finance.eastmoney.com/news/11215,202612033946379458.html",
+     "pubDate": "Thu, 03 Dec 2026 11:18:00 +0800",
+     "summary": "福达股份 在2026年第三季度业绩说明会上表示，公司采用“内生发展与对外投资”相结合的双轮驱动模式推动 减速器 业务发展。目前公司 减速器 业务收入占比较小，预计不会对业绩造成重大影响。从市场整体来看，精密 减速器 业务仍处于发展阶段，若遇市场环境变化、行业政策调整、不可抗力等因素影响，公司该业务可能出现技术研发未契合行业需求、市场拓展不及预期的风险，进而导致未来经营效益存在不确定性。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "中国AI企业出海卖Token 新生意如何跑通？"
+     "zh": "福达股份：目前减速器业务收入占比较小，预计不会对业绩造成重大影响"
+    },
+    {
+     "title": "挪瓦咖啡获近亿元融资",
+     "link": "http://finance.eastmoney.com/news/1373,202612033946377813.html",
+     "pubDate": "Thu, 03 Dec 2026 11:17:39 +0800",
+     "summary": "12月3日，据向阳资本消息，现磨连锁咖啡品牌“NOWWA挪瓦咖啡”近日完成近亿元人民币新一轮融资。本轮融资由知名头部双币基金、产业方及老股东共同出资，向阳资本担任财务顾问。资金将主要用于供应链建设、品牌投入、数字化运营、支持店中店战略持续推进以及全球化布局。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "挪瓦咖啡获近亿元融资"
+    },
+    {
+     "title": "万华化学旗下四川公司增资至32亿",
+     "link": "http://finance.eastmoney.com/news/11219,202612033946377696.html",
+     "pubDate": "Thu, 03 Dec 2026 11:17:39 +0800",
+     "summary": "天眼查App显示，近日， 万华化学 （四川）有限公司发生工商变更，注册资本由22亿人民币增至32亿人民币，增幅约45%。 万华化学 （四川）有限公司成立于2014年7月，法定代表人为华卫琦，经营范围包括 新材料 技术研发、化工产品生产、化工产品销售等。股东信息显示，该公司由 万华化学 集团股份有限公司全资持股。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "万华化学旗下四川公司增资至32亿"
+    },
+    {
+     "title": "机构称矿端出现供给侧负反馈早期信号，有色金属ETF华夏（516650）持仓股雅化集团上涨6.78%",
+     "link": "http://stock.eastmoney.com/news/11622,202612033946378893.html",
+     "pubDate": "Thu, 03 Dec 2026 11:17:10 +0800",
+     "summary": "12月3日，有色板块低开后震荡拉升，其中 锂 电板块领涨，金 铜 铝 及算力金属集体走强。截至11:05，中证细分 有色金属 产业主题指数上涨0.85%，成分股方面 雅化集团 上涨6.78% ， 中国铀业 上涨5.47%， 兴业银锡 、 华友钴业 、 海亮股份 等股涨幅靠前。 首创 期货 近日研报分析指出， 矿端出现供给侧负反馈早期信号 ：西澳Pioneer Dome 锂 矿（Develop Global）宣布12月起转入维护保养、DSO直运矿石发运至12月底；津巴布韦2027年初禁出口预期下 锂 盐厂启动明年1月备库、锂矿基差边际走强，低成本盐湖与澳矿尚无成规模减产， 价格修复后供应弹性或快",
+     "source": "东方财富股票",
+     "zh": "机构称矿端出现供给侧负反馈早期信号，有色金属ETF华夏（516650）持仓股雅化集团上涨6.78%"
+    },
+    {
+     "title": "Thanks to Warren Buffett, three ‘magic beans’ set me up for financial independence",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 03:16:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Thanks to Warren Buffett, three ‘magic beans’ set me up for financial independence"
+    },
+    {
+     "title": "高盛：十年期美债收益率重回5%上方，对本轮AI反弹保持谨慎",
+     "link": "https://wallstreetcn.com/articles/3787251",
+     "pubDate": "Thu, 03 Dec 2026 11:14:22 +0800",
+     "summary": "12月2日，高盛EMEA Delta One交易主管Rich Privorotsky在最新笔记中提示，人工智能板块反弹的同时，利率环境正在反向施压。十年期美债收益率重新站上5%，两年期实际利率升至年内新高2.72%，他认为利率脉冲已转为负向，眼下应对本轮反弹保持谨慎。 Privorotsky写道： “防御性板块相对债券已经显得昂贵，美元接近21个月高位，利率脉冲越来越难以忽视。波动率还能让反弹延续一段时间，但我会关注收益率继续上行、逼近非农数据时股市的反应。我认为现在应该在局部保持一点谨慎，利率脉冲很重要，在股市反弹之后已经转为负向。” 他并未改口看空。上周他给出的技术面判断仍在兑现：让波动率",
+     "source": "华尔街见闻",
+     "zh": "高盛：十年期美债收益率重回5%上方，对本轮AI反弹保持谨慎"
+    },
+    {
+     "title": "US lawmaker blasts Nvidia general counsel for ‘alarming cluelessness’",
+     "link": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+     "pubDate": "Thu, 03 Dec 2026 03:13:30 GMT",
+     "summary": "John Moolenaar characterises Tim Teter’s testimony on Capitol Hill as part of ‘a pattern of disregard for national security’",
+     "source": "Financial Times",
+     "zh": "US lawmaker blasts Nvidia general counsel for ‘alarming cluelessness’"
+    },
+    {
+     "title": "每个人都将美股类比2018，这对吗？",
+     "link": "https://wallstreetcn.com/articles/3787237",
+     "pubDate": "Thu, 03 Dec 2026 11:09:20 +0800",
+     "summary": "美股近期波动加剧，市场人士纷纷把当前行情与2018年末相提并论。瑞银12月2日发布的美国股票衍生品策略报告认为，两者确有相似之处，但关键风险已经不同。报告标题借用了Carly Rae Jepsen的歌名—— “不再流泪：人人都在谈论2018年”。 报告列举了五点相似：波动率环境长期压抑、系统性仓位已大幅出清、散户杠杆已去化、科技股动量已瓦解、利率波动向股市波动传导。但报告同时指出，当前经济意外指数和盈利修正比率仍为正，这与2018年末不同。 策略师Maxwell Grinacoff等写道，战术上“我们认为市场有反弹空间，波动率有望从此缓慢压缩”，并继续看好VIX 12月1x2看跌价差。 五处相",
+     "source": "华尔街见闻",
+     "zh": "每个人都将美股类比2018，这对吗？"
+    },
+    {
+     "title": "最先看空者依旧悲观！高盛再访香港机构，详解当前“存储多空博弈焦点”",
+     "link": "https://wallstreetcn.com/articles/3787239",
+     "pubDate": "Thu, 03 Dec 2026 11:09:10 +0800",
+     "summary": "高盛亚洲团队11月底在香港与机构投资者座谈，存储板块的情绪几乎一边倒：多数人想卖，少数人还在等一个能说服自己加仓的理由。 分析师Giuni Lee与Daiki Takayama在11月30日发布的报告中写道，与香港投资者讨论韩国科技股时，大部分时间都花在存储上。看空氛围“非常浓重”，愿意现在加仓存储股的人只是极少数。多数受访机构表示要等更好的时点，或者干脆不参与，也有人打算趁任何像样的反弹继续卖出。 但同一个房间里也出现了另一种声音。高盛称，几乎每场会都被问到同一个问题：存储厂什么时候开始放缓投资、削减自己的资本开支。 这个问题让高盛的分析师觉得意外。存储资本开支削减通常出现在需求前景转弱、价",
+     "source": "华尔街见闻",
+     "zh": "最先看空者依旧悲观！高盛再访香港机构，详解当前“存储多空博弈焦点”"
+    },
+    {
+     "title": "AI交易未退潮，韩股涨超2%，韩国电力设备股领涨，日经涨1.4%，软银涨逾6%",
+     "link": "https://wallstreetcn.com/articles/3787247",
+     "pubDate": "Thu, 03 Dec 2026 11:09:04 +0800",
+     "summary": "亚洲股市周四走高，投资者并未完全撤出人工智能相关交易，韩国股市领涨区域市场，韩股电力设备与电线电缆股持续走强。 周四亚太时段，MSCI亚太股指上涨0.8%，11个行业板块中有8个走高。韩国综合指数涨幅扩大至2.5%，日本日经225指数上涨1.2%。 科技与电力基础设施板块成为支撑本轮上涨的核心动力。受美国相关法案及海外订单预期提振，韩国电线电缆与电力设备股出现飙升，日本半导体产业链及通信基础设施企业亦集体走强，带动区域内股票资产估值显著上行。 投资者正在密切评估人工智能领域的资本支出回报率，并等待即将公布的美国非农就业报告，以研判美联储下周的政策决定及其对全球市场的流动性影响。 外汇与大宗商品",
+     "source": "华尔街见闻",
+     "zh": "AI交易未退潮，韩股涨超2%，韩国电力设备股领涨，日经涨1.4%，软银涨逾6%"
     },
     {
      "title": "2027年我国海洋石油产量将突破7000万吨",
@@ -2257,28 +2329,12 @@
      "zh": "2027年我国海洋石油产量将突破7000万吨"
     },
     {
-     "title": "MLCC概念震荡反弹 深圳华强涨停",
-     "link": "http://finance.eastmoney.com/news/11215,202612033946370586.html",
-     "pubDate": "Thu, 03 Dec 2026 11:00:45 +0800",
-     "summary": "MLCC 概念震荡反弹， 深圳华强 涨停， 有研粉材 、 杰普特 、 博迁新材 、 洁美科技 、 宏达电子 、 振华科技 等跟涨。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "MLCC概念震荡反弹 深圳华强涨停"
-    },
-    {
-     "title": "吉利等入股林俊旸名下语用科技",
-     "link": "http://finance.eastmoney.com/news/11362,202612033946370373.html",
-     "pubDate": "Thu, 03 Dec 2026 11:00:45 +0800",
-     "summary": "天眼查App显示，近日，语用（上海）科技有限公司发生工商变更，新增吉利共创叁拾柒号投资（天津）合伙企业（有限合伙）、安徽华业启成股权投资合伙企业（有限合伙）等为股东，同时，注册资本由125万人民币增至约127万人民币。该公司成立于2026年5月，法定代表人为阿里Qwen前负责人林俊旸，经营范围包括 软件开发 、软件销售、数据处理服务等，现由上海卜拉格科技有限公司、上海格物致用管理咨询合伙企业（有限合伙）、林俊旸及上述新增股东等共同持股。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "吉利等入股林俊旸名下语用科技"
-    },
-    {
-     "title": "足力健被恢复执行3010万",
-     "link": "http://finance.eastmoney.com/news/1416,202612033946370291.html",
-     "pubDate": "Thu, 03 Dec 2026 11:00:45 +0800",
-     "summary": "天眼查法律诉讼信息显示，12月2日，睢县足力健鞋业有限公司新增一则恢复执行信息，执行标的3010万余元人民币，执行法院为睢县人民法院。睢县足力健鞋业有限公司成立于2017年12月，法定代表人为张京康，注册资本约1亿人民币，经营范围包括自营和代理本企业商品和技术的进出口等。股东信息显示，该公司由张京康、张少康共同持股。法律诉讼信息显示，该公司现存多条被执行人信息。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "足力健被恢复执行3010万"
+     "title": "贝莱德智库最新全球投资展望：宏观格局正在演变，三大投资主题浮出水面",
+     "link": "https://wallstreetcn.com/articles/3787255",
+     "pubDate": "Thu, 03 Dec 2026 10:59:59 +0800",
+     "summary": "面对波动的市场，全球最大资管机构贝莱德旗下的贝莱德智库做出了自己的判断。 该机构在过去六年中持续强调一个判断：全球经济正进入由资源稀缺与供给约束主导的新宏观格局。到2026年，这一格局的诸多影响已充分反映在金融市场的定价。 而展望2027年，贝莱德智库认为， 资源稀缺仍是全球经济的重要特征，但这一格局正在演变。 随着人工智能成为关键驱动力，供给与需求之间充满不确定性的相互作用，可能使市场在稀缺与充裕之间来回切换。 宏观格局：从供给约束走向供需博弈 贝莱德智库认为，全球经济正处于重要转折点。过去数十年，全球化以及供应链效率提升，推动生产能力持续扩张，使央行能够以降息缓解经济下行压力。然而自202",
+     "source": "华尔街见闻",
+     "zh": "贝莱德智库最新全球投资展望：宏观格局正在演变，三大投资主题浮出水面"
     },
     {
      "title": "封单超180万手！新央企组建引爆化工板块 行业景气拐点可期(附股)",
@@ -2287,6 +2343,14 @@
      "summary": "12月3日早盘，化工板块全线走强， 民爆概念 、 化学制品 、 化学原料 、 环氧丙烷 等方向齐冲高。 迪尔化工 、 正丹股份 、 滨化股份 、 中化国际 、 金牛化工 等 约30股 强势封板。其中， 江南化工 、 北化股份 双双一字涨停， 截至发稿 ，封单分别高达 181万和38万手 。 消息面上，国务院国资委批准组建新央企 中国特种化工集团 ，两家A股公司实控人变更当晚“落子”。有机构认为，化工行业产能扩张周期渐近尾声，需求端也有望迎来边际改善，2027年存在多重值得布局的方向。 中国特种化工集团获批组建 12月2日，国务院国资委官网发布公告称，经国务院批准，中国特种化工集团有限公司正式组",
      "source": "东方财富资讯",
      "zh": "封单超180万手！新央企组建引爆化工板块 行业景气拐点可期(附股)"
+    },
+    {
+     "title": "“钱荒”出现？就在昨夜 美元流动性争夺战彻底引爆！",
+     "link": "http://futures.eastmoney.com/news/11233,202612033946367078.html",
+     "pubDate": "Thu, 03 Dec 2026 10:48:00 +0800",
+     "summary": "仅仅在两周之前，华尔街的一级交易商们在面对美国财政部长贝森特时还摆出一副“惜售”姿态，不愿在美国财政部的回购操作中轻易交出手中的任意一张美债…… 然而到了本周三下午，风向却在瞬间发生了戏剧性的180度大反转：面对一项常规的政府国债回购操作，交易商们几乎是发了疯似地试图把手中所有的存货全部“倒”给财政部。 统计显示，在短短20分钟的操作窗口内，面对仅有60亿美元上限的回购规模，交易商们向财政部疯狂报售了高达 757.75亿美元 、到期日在2037至2046年之间的10-20年期国债。 这创下了美债回购机制历史上所有期限、所有类型、任何年份的最高要约纪录 ——这一规模不仅较该曲线区间的历史前高暴增",
+     "source": "东方财富资讯",
+     "zh": "“钱荒”出现？就在昨夜 美元流动性争夺战彻底引爆！"
     },
     {
      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
@@ -2399,70 +2463,6 @@
      "summary": "12月3日，A股早盘震荡上涨，三大股指盘初低开高走，深成指、创业板率先转涨，网络安全、AI安全概念股再度爆发，算力硬件局部拉升，电路板再度上涨，生物科技、贵金属等板块走强。GPU、稀土等概念股调整。 港股震荡盘整，恒指下跌，恒科指微涨，恒生生物科技指数大涨3%，权重科网股局部活跃，快手、联想、网易等走高，腾讯、美团、阿里等承压，芯片半导体、光模块等科技股拉升，AI大模型股同样上涨，MINIMAX涨超6%。债市方面，国债期货震荡分化。商品方面，国内商品期货多数走高。核心市场走势： A股 ：截至发稿，沪指持平，深成指涨0.38%，创业板指涨0.42%。 港股 ：截至发稿，恒指跌0.15%，恒科指涨",
      "source": "华尔街见闻",
      "zh": "A股三大股早盘震荡上涨，网络安全再度爆发，GPU调整，恒指、恒科指齐跌，生物医药大涨"
-    },
-    {
-     "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
-     "link": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
-     "pubDate": "Thu, 03 Dec 2026 01:57:24 GMT",
-     "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy",
-     "source": "Financial Times",
-     "zh": "Huang vows to ‘keep national security in mind’ after Washington grilling"
-    },
-    {
-     "title": "潘功胜：中国人民银行将进一步完善人工智能企业融资支持体系",
-     "link": "http://finance.eastmoney.com/news/1345,202612033946319895.html",
-     "pubDate": "Thu, 03 Dec 2026 09:47:37 +0800",
-     "summary": "中国人民 银行 行长潘功胜在中国人民 银行 -国际货币基金组织关于“ 人工智能 、货币政策和金融稳定”高级别会议上的致辞 尊敬的格奥尔基耶娃总裁，尊敬的各位来宾： 大家好！ 很高兴与国际货币基金组织共同举办此次会议。 在半个月的时间里，总裁女士两次来到中国。您在习近平主席主持的APEC会议上的发言令人印象深刻，引用中国成语“海 纳百川 ”呼吁全球深化合作共赢；您昨天在李强总理主持的“1+10”圆桌会议上提出了富有建设性的建议，今天出席此次会议并发表讲话。在此，向您表示衷心的感谢！ 去年12月，得益于总裁女士的远见卓识和大力推动，基金组织上海中心正式启动。这对于深化基金组织与中国的合作，加强亚太",
-     "source": "东方财富资讯",
-     "zh": "潘功胜：中国人民银行将进一步完善人工智能企业融资支持体系"
-    },
-    {
-     "title": "Elliott wants Northern Star to open takeover talks with Gold Fields - FT",
-     "link": "https://seekingalpha.com/news/4678950-elliott-wants-northern-star-to-open-takeover-talks-with-gold-fields-ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 20:47:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Elliott wants Northern Star to open takeover talks with Gold Fields - FT"
-    },
-    {
-     "title": "中国11月RatingDog服务业PMI升至51.4，新业务和新出口订单继续保持增长",
-     "link": "https://wallstreetcn.com/articles/3787242",
-     "pubDate": "Thu, 03 Dec 2026 09:45:27 +0800",
-     "summary": "12月3日，RatingDog与标普全球联合编制的最新PMI调查数据显示，RatingDog中国通用服务业经营活动指数11月升至51.4，高于10月的50.8，服务业扩张步伐加快。 Yao Yu称最新读数虽指向服务业增长重新加速，但整体仍属温和。 拖累因素来自金融市场环境疲软和终端客户需求偏弱，两者被指抑制了总体增速。 数据还显示，新业务和新出口订单继续保持增长，但增速分别放缓至四个月和三年来最弱；此外，就业自4月以来首次下降。 价格端压力继续缓解。 投入成本连续第21个月上升，但涨幅收窄至四个月最低的轻微水平；激烈的新业务竞争叠加成本涨幅放缓，推动产出收费连续第三个月下调。 11月综合产出指",
-     "source": "华尔街见闻",
-     "zh": "中国11月RatingDog服务业PMI升至51.4，新业务和新出口订单继续保持增长"
-    },
-    {
-     "title": "当中国AI企业开始向海外卖Token 新生意要如何跑通?",
-     "link": "http://stock.eastmoney.com/news/11219,202612033946313896.html",
-     "pubDate": "Thu, 03 Dec 2026 09:34:25 +0800",
-     "summary": "国内AI企业，正在尝试把大模型能力转化为新的海外收入来源。 从算力留在境内、海外客户远程调用并按Token（词元）计费，到模型厂商直连API、接入海外云平台，再到云厂商在海外提供MaaS服务、AI能力嵌入工业软件随解决方案出海，中国企业的Token出海已形成多条清晰路径。 然而，国内企业能否将模型和算力优势转化为持续的海外收入，还需要持续关注客户需求、落地场景以及如何适应当地监管等问题。 从算力到模型，中国AI企业探索Token出海的四条路径 Gartner预测，2026年全球终端用户在AI模型及平台领域的总支出将达到642.52亿美元，同比增长63.4%；其中生成式AI模型支出预计增长117",
-     "source": "东方财富资讯",
-     "zh": "当中国AI企业开始向海外卖Token 新生意要如何跑通?"
-    },
-    {
-     "title": "Five Below outlines $1.91B-$1.95B Q4 sales and $5.32 EPS midpoint as it leans into holiday exclusives",
-     "link": "https://seekingalpha.com/news/4678951-five-below-outlines-1_91b-1_95b-q4-sales-and-5_32-eps-midpoint-as-it-leans-into-holiday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 02 Dec 2026 20:34:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Five Below outlines $1.91B-$1.95B Q4 sales and $5.32 EPS midpoint as it leans into holiday exclusives"
-    },
-    {
-     "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-     "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 01:06:00 GMT",
-     "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
-     "source": "MarketWatch",
-     "zh": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss"
-    },
-    {
-     "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-     "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 01:05:00 GMT",
-     "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-     "source": "MarketWatch",
-     "zh": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth"
     }
    ]
   },

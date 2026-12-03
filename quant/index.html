@@ -325,23 +325,14 @@ function renderClosedB(closed){
 }
 function restoreBtc(){ submitCmd('btc_restore', {}); }
 
-const ETFS = [["512480","半导体",1],["588000","科创50",1],["159915","创业板",0],["512400","有色金属",1],["510880","红利",1],["510500","中证500",1],["510300","沪深300",1],["515030","新能源车",1]];
-function emJsonp(url){
-  return new Promise((resolve, reject) => {
-    const name = 'emcb_' + Math.random().toString(36).slice(2);
-    const el = document.createElement('script');
-    const cleanup = () => { try { delete window[name]; } catch(e){} el.remove(); };
-    window[name] = (data) => { cleanup(); resolve(data); };
-    el.onerror = () => { cleanup(); reject(new Error('jsonp error')); };
-    el.src = url + '&cb=' + name;
-    document.body.appendChild(el);
-    setTimeout(() => { if(window[name]){ cleanup(); reject(new Error('jsonp timeout')); } }, 20000);
-  });
-}
-async function emKline(secid){
-  const u = `https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=${secid}&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58&klt=101&fqt=1&end=20500101&lmt=320`;
-  const j = await emJsonp(u);
-  return ((j.data && j.data.klines) || []).map(s => { const a = s.split(','); return {date:a[0], open:+a[1], close:+a[2], high:+a[3], low:+a[4]}; });
+const ETFS = [["sh512480","512480","半导体"],["sh588000","588000","科创50"],["sz159915","159915","创业板"],["sh512400","512400","有色金属"],["sh510880","510880","红利"],["sh510500","510500","中证500"],["sh510300","510300","沪深300"],["sh515030","515030","新能源车"]];
+async function getKline(symbol){
+  const u = `https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=${symbol},day,,,320,qfq`;
+  const r = await fetch(u);
+  const j = await r.json();
+  const node = (j.data || {})[symbol] || {};
+  const rows = node.qfqday || node.day || [];
+  return rows.map(a => ({date:a[0], open:+a[1], close:+a[2], high:+a[3], low:+a[4]}));
 }
 function emInd(bars){
   const closes = bars.map(b => b.close);
@@ -361,8 +352,8 @@ async function recalc(){
   try{
     const pos = (DATA && DATA.ashare && DATA.ashare.positions) || {};
     const rows = [];
-    for(const [code,name,mkt] of ETFS){
-      const bars = await emKline(`${mkt}.${code}`);
+    for(const [sym,code,name] of ETFS){
+      const bars = await getKline(sym);
       if(bars.length < 50) continue;
       const x = emInd(bars);
       const p = pos[code];

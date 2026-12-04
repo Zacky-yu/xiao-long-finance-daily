@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/4 18:11:58",
+ "generated_at": "2026/12/4 18:16:04",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Micron, Taiwan union end third round of mediation without agreement",
+     "link": "https://www.digitimes.com/news/a20261204PD231/micron-labor-taiwan.html",
+     "pubDate": "Fri, 4 Dec 2026 09:23:17 GMT",
+     "summary": "The labor dispute between memory chipmaker Micron and a union in Taoyuan, Taiwan, is escalating. A third round of mediation ended without an agreement on December 4, and the union now plans an open-ended hunger strike.",
+     "source": "DIGITIMES",
+     "zh": "Micron, Taiwan union end third round of mediation without agreement"
+    },
+    {
      "title": "US tightens AI chip controls, pushing China's CSPs toward domestic sourcing",
      "link": "https://www.digitimes.com/news/a20261204PD226/ai-chip-chips-alibaba-capacity.html",
      "pubDate": "Fri, 4 Dec 2026 08:55:52 GMT",
@@ -322,14 +330,6 @@ window.INDUSTRY_DATA = {
      "zh": "芯片行业周回顾"
     },
     {
-     "title": "Rapidus targets 2nm mass production in 2027, Hokkaido cluster takes shape",
-     "link": "https://www.digitimes.com/news/a20261204PD216/rapidus-2nm-production-2027-development.html",
-     "pubDate": "Fri, 4 Dec 2026 07:33:14 GMT",
-     "summary": "Japan's effort to rebuild advanced semiconductor manufacturing is gradually shifting toward Hokkaido, where Rapidus is accelerating the development of its 2nm process. Chitose is evolving beyond a wafer fab construction site as international equipment makers, research institutions, universities and ",
-     "source": "DIGITIMES",
-     "zh": "Rapidus targets 2nm mass production in 2027, Hokkaido cluster takes shape"
-    },
-    {
      "title": "Arm and Infinity Nikki partner on NSS",
      "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
      "pubDate": "Fri, 04 Dec 2026 06:13:13 +0000",
@@ -368,6 +368,14 @@ window.INDUSTRY_DATA = {
      "summary": "SiPearl, the Euro-CPU developer, and accelerator specialist Axelera AI, have launched a server combining their respective technologies. The first deliveries of the server will take place in a few days. […] The post SiPearl and Axelera launch server appeared first on Electronics Weekly .",
      "source": "Electronics Weekly",
      "zh": "SiPearl and Axelera launch server"
+    },
+    {
+     "title": "The Everything Store Now Sells Annapurna Silicon",
+     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
+     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
+     "source": "SemiAnalysis",
+     "zh": "The Everything Store Now Sells Annapurna Silicon"
     },
     {
      "title": "Seeking The Truth Or Seeking A Scalp?",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
     }
    ]
   },
@@ -1338,14 +1338,6 @@ window.INDUSTRY_DATA = {
      "zh": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years"
     },
     {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
-    },
-    {
      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
      "pubDate": "Thu, 03 Dec 2026 20:54:01 +0000",
@@ -1458,22 +1450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
-     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
-     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
-    },
-    {
-     "title": "Latitude advances Zephyr second stage from factory to test stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
-     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Latitude advances Zephyr second stage from factory to test stand"
-    },
-    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1514,12 +1490,28 @@ window.INDUSTRY_DATA = {
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
+     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
+     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
+    },
+    {
+     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
+     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
+    },
+    {
+     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
+     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
+     "source": "Spaceflight Now",
+     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
     }
    ]
   },
@@ -1738,6 +1730,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "赵祺入主豆包前",
+     "link": "https://www.huxiu.com/article/4910988.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 18:10:15 +0800",
+     "summary": "本文来自微信公众号： AI故事计划 ，作者：田密，原文首发于2026年11月2日，头图来自：AI生成 2026年8月2日，豆瓣用户&ldquo;霏昀&rdquo;的&ldquo;看过&rdquo;列表里多了两部电影，《雷霆特工队》和《蜘蛛侠：崭新之日》。 霏昀还有另一个名字：赵祺。 7月30日，字节跳动发布AI业务调整通知，飞书产品团队并入豆包，成立新的豆包产品团队，赵祺出任负责人。 一夜间，赵祺成为国产大模型领域最关键的权力人物之一。这项任命发出时，外界对他的了解几乎为零。他的公开履历只有40几个字：北大计算机博士，早年任职于豆瓣和豌豆荚，2017年加入字节，先后负责增长中台、商业化和人力体",
+     "source": "虎嗅",
+     "zh": "赵祺入主豆包前"
+    },
+    {
      "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
      "link": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
      "pubDate": "Fri, 04 Dec 2026 10:00:00 +0000",
@@ -1848,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许对儿童的活动、限制及内容进行管控的家长控制功能，以及允许家长审核和删除其子女个人数据的功能。亚马逊表示新政策适用于面向 14 岁以下儿童、利用生成式 AI 根据儿童的语音、文字、绘画、照片或手势，生成全新的、非重复性响应或内容的产品。",
      "source": "Solidot",
      "zh": "亚马逊限制销售 AI 玩具"
-    },
-    {
-     "title": "金粒门的新鲜零食，有“保鲜期”吗？",
-     "link": "https://www.huxiu.com/article/4910973.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 17:31:17 +0800",
-     "summary": "本文来自微信公众号： 品牌棱镜BrandPrism ，作者：赵凯琦，编辑：田甜 金粒门的新鲜零食生意，正在迎来一个微妙时刻。 12月初，红杉中国出现在金粒门的股东名单中，持股比例达到7%。就在之前的三个月内，KK集团及其创始人吴悦宁、不二资本也先后入股了金粒门。 新鲜零食无疑是今年最受资本关注的消费赛道之一。然而，伴随着头部品牌的全国化扩张，这门生意的另一面也开始显露出来。 大排长龙的金粒门。（图源：中华网） 显而易见的是，金粒门货架上近一半商品的保质期只有1—5天，门店开得越多、越远，维持这份“新鲜”的代价就越大。与此同时，关于商品同质化、“现制”出品不稳定的吐槽也出现在社交媒体。 目前看来",
-     "source": "虎嗅",
-     "zh": "金粒门的新鲜零食，有“保鲜期”吗？"
     },
     {
      "title": "英特尔认证三星、SK 海力士、美光三家 HBM 供应商，启动先进封装生产",
@@ -2234,6 +2226,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Euro Area retail sales rise 0.4% M/M in October",
+     "link": "https://seekingalpha.com/news/4679463-euro-area-retail-sales-rise-04-mm-in-october?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 05:08:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Euro Area retail sales rise 0.4% M/M in October"
+    },
+    {
      "title": "Jiayin Group swings to Q3 loss as revenue plunges 74%",
      "link": "https://seekingalpha.com/news/4679462-jiayin-group-swings-to-q3-loss-as-revenue-plunges-74?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 05:04:02 -0500",
@@ -2290,12 +2290,28 @@ window.INDUSTRY_DATA = {
      "zh": "据路透社：英国政府称苏格兰威士忌进口问题“不可接受”，敦促印度“立即解决”"
     },
     {
+     "title": "Treasury yields move lower as investors await jobs data",
+     "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+     "pubDate": "Fri, 04 Dec 2026 09:51:03 GMT",
+     "summary": "Treasury yields were lower on Friday, as investors await crucial jobs data ahead of the Federal Reserve's final interest rate decision of 2026 next week.",
+     "source": "CNBC",
+     "zh": "Treasury yields move lower as investors await jobs data"
+    },
+    {
      "title": "美股年末行情可期？Citadel复盘83年历史：标普10次遭遇10月、11月连跌，12月全部收涨",
      "link": "https://wallstreetcn.com/articles/3787376",
      "pubDate": "Fri, 04 Dec 2026 17:51:01 +0800",
      "summary": "美股经历11月的剧烈震荡过后，技术面正在修复。 城堡证券（Citadel Securities）首席股票及衍生品策略师Scott Rubner在其12月研报《December: Technicals are Healing》中指出， 自1943年以来，标普500在同一年10月和11月均录得下跌的情况仅出现过10次，而这10次12月全部收涨，平均涨幅达4%。 今年10月和11月分别下跌0.9%和3.1%，构成第11次潜在验证。 Rubner在报告中梳理了多重技术层面的回暖信号：CTA策略仓位已从11月20日的解放日以来低点回补约181亿美元，做市商gamma已翻转为净多头，10%波动率目标策略的",
      "source": "华尔街见闻",
      "zh": "美股年末行情可期？Citadel复盘83年历史：标普10次遭遇10月、11月连跌，12月全部收涨"
+    },
+    {
+     "title": "OpenAI回应营收不及预期：产业经济潜力仍在早期",
+     "link": "https://finance.eastmoney.com/news/1345,202612043947764430.html",
+     "pubDate": "Fri, 04 Dec 2026 17:47:47 +0800",
+     "summary": "12月4日，有报道称，OpenAI第四季度营收表现落后于内部目标。自第三季度末以来，ChatGPT开发商OpenAI销售增长乏力，主要原因之一是最新模型GPT-6.2发布后市场反响平平。截至11月底，OpenAI年化营收约为500亿美元，与两个月前基本持平，比公司对第四季度的内部营收预期低近20%。受相关消息影响，全球市场AI板块震荡明显。 OpenAI发言人表示，公司仍处于释放 人工智能 技术经济潜力的早期阶段，广告业务正在快速扩张，并在 网络安全 等领域开拓新的商业机会。 （文章来源：上海证券报）",
+     "source": "东方财富资讯",
+     "zh": "OpenAI回应营收不及预期：产业经济潜力仍在早期"
     },
     {
      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
@@ -2314,6 +2330,14 @@ window.INDUSTRY_DATA = {
      "zh": "黑五，第一次来了AI顾客"
     },
     {
+     "title": "内幕交易怎么罚？证监会拟出新规 最高可罚十倍罚款",
+     "link": "https://finance.eastmoney.com/news/1345,202612043947761192.html",
+     "pubDate": "Fri, 04 Dec 2026 17:44:27 +0800",
+     "summary": "内幕交易到底要怎么罚？监管首次予以细节性明确。据证监会消息，证监会在系统总结近年来监管工作实践经验、调研听取多方意见建议的基础上，起草了《 证券市场内幕交易案件行政处罚实施规则（征求意见稿） 》，现向社会公开征求意见。 证券市场内幕交易（买卖相关证券）的裁量说明（基于征求意见稿） 内幕交易长期以来是监管从严打击的重要领域。内幕交易利用信息不对称抢先交易，直接破坏市场公平、侵蚀投资者信任，扭曲定价，往往容易与操纵、利益输送交织。据财联社结合易董数据统计，2021—2025年，证监会对内幕交易累计作出行政处罚决定492份，向公安移送案件及线索356件。 值得一提的是，部分受访人士认为，这一新规也被",
+     "source": "东方财富资讯",
+     "zh": "内幕交易怎么罚？证监会拟出新规 最高可罚十倍罚款"
+    },
+    {
      "title": "Russia not serious about Ukraine peace deal, Rubio tells NATO - report",
      "link": "https://seekingalpha.com/news/4679431-russia-not-serious-about-ukraine-peace-deal-rubio-tells-nato?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 04:41:54 -0500",
@@ -2322,12 +2346,28 @@ window.INDUSTRY_DATA = {
      "zh": "Russia not serious about Ukraine peace deal, Rubio tells NATO - report"
     },
     {
+     "title": "事关内幕交易 证监会征求意见 明确裁量阶次和裁量情节",
+     "link": "https://finance.eastmoney.com/news/1345,202612043947758418.html",
+     "pubDate": "Fri, 04 Dec 2026 17:41:41 +0800",
+     "summary": "12月4日，中国证监会发布《 证券市场内幕交易案件行政处罚实施规则（征求意见稿） 》（下称《规则》），向社会公开征求意见，以进一步规范证券市场内幕交易案件行政处罚工作，统一执法尺度，更加精准、有力惩治内幕交易违法行为，切实维护投资者合法权益。 《规则》共八章三十六条，规范内幕信息的认定，细化内幕交易主体的类型，明确不同类型内幕交易的构成要件，明确裁量阶次和裁量情节。 规范内幕信息认定 《规则》所称证券市场内幕交易，是指违反《证券法》第五十条、第五十三条第一款的规定，应当依照《证券法》第一百九十一条第一款进行处罚的行为，包括内幕信息的知情人或者非法获取内幕信息的人在内幕信息公开前，买卖相关证券，",
+     "source": "东方财富资讯",
+     "zh": "事关内幕交易 证监会征求意见 明确裁量阶次和裁量情节"
+    },
+    {
      "title": "摩根大通交易台维持战术谨慎：美股反弹会有，但还不会变成可持续上涨",
      "link": "https://wallstreetcn.com/articles/3787371",
      "pubDate": "Fri, 04 Dec 2026 17:39:30 +0800",
      "summary": "黄仁勋回归一度提振AI板块情绪，但市场很快再度承压。摩根大通认为，近期反弹更多是空头回补带来的短期行情，尚不足以扭转科技股面临的调整压力。 摩根大通交易台自11月23日重新转向“战术性谨慎”以来，至今没有改变立场。 该团队指出，AI行业前景不明、美联储政策风险上升，以及未来两年盈利能见度不足，仍是压制科技股的主要因素。 最新市场表现也反映出投资者的谨慎。黄仁勋在众议院闭门作证后，纳斯达克期货一度下跌0.7%，英伟达周三收跌3.0%，七大科技股整体下跌1.2%，拖累标普500指数收平。半导体板块下跌2.9%，软件板块则跑赢半导体3.4个百分点。 交易台认为，市场虽然仍有逢低买入资金，但反弹能否延",
      "source": "华尔街见闻",
      "zh": "摩根大通交易台维持战术谨慎：美股反弹会有，但还不会变成可持续上涨"
+    },
+    {
+     "title": "证监会发文：严打“老鼠仓”",
+     "link": "https://finance.eastmoney.com/news/1345,202612043947751155.html",
+     "pubDate": "Fri, 04 Dec 2026 17:38:23 +0800",
+     "summary": "中国证监会12月4日就《 利用未公开信息交易案件行政处罚实施规则（征求意见稿） 》（下称《规则》）公开征求意见。 《规则》在“认定”部分，依次围绕违法主体，未公开信息，职务便利，交易、泄露和明示、暗示等三种行为类型，趋同交易，共同违法，单位违法，违法所得等作出规定；在“裁量”部分，结合执法实践，设定裁量阶次，细化裁量情节，同时对并罚的情形、调整适用的情形和市场禁入作提示性规定。 利用未公开信息交易（俗称“老鼠仓”）违反资本市场“三公”原则，严重破坏市场交易秩序，侵蚀投资者利益，历来是证监会的重点打击对象。实践中，利用未公开信息交易类型多样，情形复杂，在认定和处罚中有一些法律实施的具体问题需要通",
+     "source": "东方财富资讯",
+     "zh": "证监会发文：严打“老鼠仓”"
     },
     {
      "title": "“AI央行”的兜底不灵了？一笔31亿美元英伟达担保贷款停摆，银团分销了一个月仍未完成",
@@ -2354,12 +2394,28 @@ window.INDUSTRY_DATA = {
      "zh": "Japan's memory chip maker Kioxia files draft registration for U.S. listing"
     },
     {
+     "title": "证监会就《利用未公开信息交易案件行政处罚实施规则》征求意见",
+     "link": "https://finance.eastmoney.com/news/1345,202612043947743238.html",
+     "pubDate": "Fri, 04 Dec 2026 17:24:06 +0800",
+     "summary": "为深入贯彻落实《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》精神，严厉打击利用未公开信息交易违法行为，切实保护投资者合法权益，中国证监会在系统总结近年来监管工作实践经验的基础上，起草了《 利用未公开信息交易案件行政处罚实施规则（征求意见稿） 》（以下简称《规则》），现向社会公开征求意见。 利用未公开信息交易违反资本市场“三公”原则，严重破坏市场交易秩序，侵蚀投资者利益，历来是中国证监会的重点打击对象。2013年6月，《中华人民共和国证券投资基金法》（以下简称《基金法》）首次在行政执法领域明确禁止利用未公开信息交易，并设定相应罚则；后续《中华人民共和国证券法》（以下简称《证券法》",
+     "source": "东方财富资讯",
+     "zh": "证监会就《利用未公开信息交易案件行政处罚实施规则》征求意见"
+    },
+    {
      "title": "Tesla gets a golden cross; the last one sparked a 12% two-week jump",
      "link": "https://seekingalpha.com/news/4679461-tesla-gets-a-golden-cross-last-one-sparked-a-12-two-week-jump?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 04:22:23 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Tesla gets a golden cross; the last one sparked a 12% two-week jump"
+    },
+    {
+     "title": "证监会就《证券市场内幕交易案件行政处罚实施规则》征求意见",
+     "link": "https://finance.eastmoney.com/news/1345,202612043947731938.html",
+     "pubDate": "Fri, 04 Dec 2026 17:19:34 +0800",
+     "summary": "为深入贯彻落实《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》精神，统一执法尺度，更加精准、有力惩治内幕交易违法行为，切实维护投资者合法权益，中国证监会在系统总结近年来监管工作实践经验、调研听取多方意见建议的基础上，起草了《 证券市场内幕交易案件行政处罚实施规则（征求意见稿） 》（以下简称《规则》），现向社会公开征求意见。 《规则》共八章三十六条，分别对应总则、内幕信息、内幕交易主体、内幕交易行为、成交金额和违法所得、裁量阶次、裁量情节、附则。《规则》规范内幕信息的认定，细化内幕交易主体的类型，明确不同类型内幕交易的构成要件，明确裁量阶次和裁量情节，主要体现了以下几个特点： 一是",
+     "source": "东方财富资讯",
+     "zh": "证监会就《证券市场内幕交易案件行政处罚实施规则》征求意见"
     },
     {
      "title": "全球股市集体跳水，美股盘前科技股普跌，英伟达跌超4%，现货黄金日内跌超2%，比特币短线拉升",
@@ -2376,22 +2432,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Strategy stock tumbles 15% as death cross flashes"
-    },
-    {
-     "title": "Stock futures slide as OpenAI concerns hit tech",
-     "link": "https://seekingalpha.com/news/4679459-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 04:10:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Stock futures slide as OpenAI concerns hit tech"
-    },
-    {
-     "title": "AI jitters are giving this &apos;Victorian&apos; market an edge over U.S. stocks this year",
-     "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-     "pubDate": "Fri, 04 Dec 2026 09:07:43 GMT",
-     "summary": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
-     "source": "CNBC",
-     "zh": "AI jitters are giving this &apos;Victorian&apos; market an edge over U.S. stocks this year"
     },
     {
      "title": "小鹏机器人拟定价超30万元，何小鹏称3-5年利润超汽车业务",
@@ -2418,60 +2458,12 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. soldiers&apos; accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait"
     },
     {
-     "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-     "link": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-     "pubDate": "Fri, 04 Dec 2026 06:19:31 GMT",
-     "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
-     "source": "CNBC",
-     "zh": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison"
-    },
-    {
-     "title": "Top Chinese golf courses shut abruptly in &apos;biggest scale&apos; crackdown",
-     "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-     "pubDate": "Fri, 04 Dec 2026 05:17:33 GMT",
-     "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-     "source": "CNBC",
-     "zh": "Top Chinese golf courses shut abruptly in &apos;biggest scale&apos; crackdown"
-    },
-    {
      "title": "Gold has taken a turn for the weird",
      "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
      "pubDate": "Fri, 04 Dec 2026 05:00:13 GMT",
      "summary": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way",
      "source": "Financial Times",
      "zh": "Gold has taken a turn for the weird"
-    },
-    {
-     "title": "The incredible inefficiency of global trade",
-     "link": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 05:00:04 GMT",
-     "summary": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
-     "source": "Financial Times",
-     "zh": "The incredible inefficiency of global trade"
-    },
-    {
-     "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
-     "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 01:02:35 GMT",
-     "summary": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
-     "source": "Financial Times",
-     "zh": "Six crucial moments from Nvidia chief Huang’s Senate testimony"
-    },
-    {
-     "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
-     "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 00:15:31 GMT",
-     "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
-     "source": "Financial Times",
-     "zh": "OpenAI and Anthropic disclosures triggered US encryption warning"
-    },
-    {
-     "title": "Fed finalises rule for FedNow cross-border payments",
-     "link": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 04 Dec 2026 00:01:00 GMT",
-     "summary": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
-     "source": "Finextra",
-     "zh": "Fed finalises rule for FedNow cross-border payments"
     }
    ]
   },

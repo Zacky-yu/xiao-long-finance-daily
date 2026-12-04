@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 16:51:51",
+ "generated_at": "2026/12/4 16:54:50",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
+     "link": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/",
+     "pubDate": "Fri, 04 Dec 2026 08:52:11 +0000",
+     "summary": "AI chip demand, advanced packaging and faster materials development are reshaping Merck KGaA, Darmstadt, Germany's semiconductor technology strategy. The post Advanced Packaging and AI Chips Drive Materials Innovation appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Advanced Packaging and AI Chips Drive Materials Innovation"
+    },
+    {
      "title": "Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful",
      "link": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
      "pubDate": "Fri, 04 Dec 2026 08:39:28 +0000",
@@ -415,14 +423,6 @@
      "summary": "CDimension of San Jose, CA, USA, a semiconductor company advancing two-dimensional (2D) integrated circuits and related technology, has launched CHub, a dedicated business unit built to supply 2D materials and deposition tools to the broader market...",
      "source": "Semiconductor Today",
      "zh": "CDimension launches CHub business unit to supply 2D materials and deposition tools"
-    },
-    {
-     "title": "Quantum Goes Looking for Customers in Cannes",
-     "link": "https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
-     "pubDate": "Thu, 03 Dec 2026 09:02:11 +0000",
-     "summary": "Two articles explore topics discussed at the Cannes festival: Valuing quantum businesses and finding benefits before quantum hardware is ready. The post Quantum Goes Looking for Customers in Cannes appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Quantum Goes Looking for Customers in Cannes"
     },
     {
      "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
@@ -833,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Ukrainian healthcare facilities install 5.5 MW of solar in 2026",
+     "link": "https://www.pv-magazine.com/2026/12/04/ukrainian-healthcare-facilities-install-5-5-mw-of-solar-in-2026/",
+     "pubDate": "Fri, 04 Dec 2026 08:51:50 +0000",
+     "summary": "Solar power plants have been installed at 72 healthcare facilities in Ukraine this year, with work on a further 148 at various stages of implementation. The post Ukrainian healthcare facilities install 5.5 MW of solar in 2026 appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "Ukrainian healthcare facilities install 5.5 MW of solar in 2026"
+    },
+    {
      "title": "France’s electricity demand forecast rises to 810 TWh by 2050",
      "link": "https://www.pv-magazine.com/2026/12/04/frances-electricity-demand-forecast-rises-to-810-twh-by-2050/",
      "pubDate": "Fri, 04 Dec 2026 08:30:00 +0000",
@@ -887,14 +895,6 @@
      "summary": "Argentina’s government will begin sanctions proceedings against four companies involved in oil exploration activities off the coast of the Falklands, whose British ownership Argentina is disputing. The companies include offshore oil and gas major Subsea 7 and three funds that have stakes in Navitas ",
      "source": "OilPrice",
      "zh": "Argentina Targets Four More Firms Over Falklands Oil Development"
-    },
-    {
-     "title": "Voltage Energy unveils deployable microgrid with 64 kW of solar, 224 kWh of storage",
-     "link": "https://www.pv-magazine.com/2026/12/04/voltage-energy-unveils-deployable-microgrid-with-64-kw-of-solar-224-kwh-of-storage/",
-     "pubDate": "Fri, 04 Dec 2026 07:34:05 +0000",
-     "summary": "US-based Voltage Energy has developed a hybrid microgrid system combining foldable solar arrays, lithium iron phosphate battery storage and diesel backup. The company claims the system can be deployed within 24 hours by a three-person crew. The post Voltage Energy unveils deployable microgrid with 6",
-     "source": "pv magazine",
-     "zh": "Voltage Energy unveils deployable microgrid with 64 kW of solar, 224 kWh of storage"
     },
     {
      "title": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
@@ -1737,12 +1737,44 @@
    "total": 18,
    "items": [
     {
+     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+     "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+     "pubDate": "Fri, 04 Dec 2026 08:50:43 +0000",
+     "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+     "source": "TechCrunch",
+     "zh": "A former textile factory in Lithuania aims to become Europe’s largest tech campus"
+    },
+    {
+     "title": "大模型降临，思路转变要快",
+     "link": "https://www.huxiu.com/article/4910933.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 16:45:14 +0800",
+     "summary": "本文来自微信公众号： 天南具身公园 ，作者：天南，题图来自：AI生成 这两天，国内几家大模型公司下场做具身的消息集中冒了出来，N 多人都跑来问我们怎么看。 先是 DeepSeek 投资具身创业公司，然后前 Kimi、混元研究总监谭旭加入智元机器人，昨天有消息说 MiniMax、月之暗面也在接触具身人才，还有字节在做通用机器人 VLM，类似 OpenAI。 最近大模型下场具身的消息很多。 以及，我们了解到有些新的创业公司还在水下推进LLM+具身的思路，第一轮的估值就给到非常非常高。 其实我们也正在联系一些大模型转具身的朋友们做访谈。 今天主要跟大家分享下我们内部的观点，密集干货预警。 模型侧，会",
+     "source": "虎嗅",
+     "zh": "大模型降临，思路转变要快"
+    },
+    {
      "title": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热",
      "link": "https://www.ithome.com/1/037/084.htm",
      "pubDate": "Fri, 04 Dec 2026 08:42:03 GMT",
      "summary": "IT之家 12 月 4 日消息，博主 @数码闲聊站 今日爆料，iQOO Z12 Turbo 手机“年后见”，这也是 Z 系列首个上风扇散热的性能机，核心体验相当 Turbo。 目前尚不清楚该机的具体规格。IT之家注意到， iQOO 于 1 月 15 日发布了 iQOO Z11 Turbo 手机 ，售价 2699 元起，首销期立减后售 2399 元起，国补到手价 2039.15 元起。 ▲ iQOO Z11 Turbo 作为参考，iQOO Z11 Turbo 采用铝合金中框，整体造型依旧是 iQOO 经典的方圆舷窗，搭载 6.59 英寸黄金中屏，支持 144Hz 刷新率。此外，该机还搭载骁龙 8",
      "source": "IT之家",
      "zh": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热"
+    },
+    {
+     "title": "数采手套有了买家，离大生意还有多远？",
+     "link": "https://www.huxiu.com/article/4910948.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 16:41:38 +0800",
+     "summary": "本文来自微信公众号： 42号电波 ，作者：x，编辑：大吉 今年8月之后，国内十几款数采手套陆续上新。不同起点的公司，走向了同一类硬件。 做灵巧手的临界点、舞肌、帕西尼，做具身数据的简智，以及拥有柔性触觉传感技术积累的途见、矩侨、墨现等公司，都在这一领域推出了相关产品。再加上MANUS、诺亦腾等传统动作捕捉厂商，数采手套正在成为具身智能数据采集产业中的一个独立品类。 产品的迭代速度也相当快。简智向我们透露，其第一代数采手套尚未量产，团队便开始迭代第二代产品。两代产品在外骨骼结构、传感器布局等方面均有变化。途见正式发布TachinGlove一个多月后，便推出了快拆升级版，针对高频、多批次采集场景，",
+     "source": "虎嗅",
+     "zh": "数采手套有了买家，离大生意还有多远？"
+    },
+    {
+     "title": "你攒福报，我丢饭碗。0元面馆，像不像你那个卷王同事？",
+     "link": "https://www.huxiu.com/article/4910947.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 16:41:24 +0800",
+     "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包 走自己的路，让别人无路可走。 12月3日，南京备受争议的“零元面馆”殷巷店挂出一块牌子：暂停营业，开业时间待定。 这家店10月8日开业，任何人都能进店免费吃一碗素面，引来大量老人某年龄段社会闲散人员聚集，对周边小商家造成巨大影响。 争议声中，免费面馆在11月13日划出四类服务人群——60岁以上、残障、环卫、快递外卖。然而薅羊毛的人还是排起长队，反而让行动不便的残障人士和追求时间的环卫快递外卖挤不进去。 这两个月里，这家面馆真真正正花了不少钱。它被夸成活菩萨，也被骂成扰乱市场。 尝到甜头的顾客说，自己在这吃面，一天省20块、一个月省200",
+     "source": "虎嗅",
+     "zh": "你攒福报，我丢饭碗。0元面馆，像不像你那个卷王同事？"
     },
     {
      "title": "中国电信柯瑞文：内部打造了 300 余个 AI 应用、12 类数字员工，今年以来降本增效超 30 亿元",
@@ -1809,14 +1841,6 @@
      "zh": "能源革命最前沿的山西，用首单储能REITs凿开民营资本的证券化上市通道"
     },
     {
-     "title": "AI生成了勒布朗·詹姆斯，训练出它的模型公司要不要负责？",
-     "link": "https://www.huxiu.com/article/4910937.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 16:26:40 +0800",
-     "summary": "本文来自微信公众号： 游云庭律师 ，作者：游云庭律师 近期，NBA球星勒布朗·詹姆斯在美国起诉博彩分析App Bron，指控Bron使用AI生成了詹姆斯的形象和声音为App做广告，制造出其本人代言的假象。今天就跟大家讨论一下，Bron没有使用詹姆斯的脸，只是用了23号球员的形象，根据我国法律，维权还能成功吗？詹姆斯可以起诉生成其形象声音的AI模型公司吗？ （詹姆斯诉状上的对比图） 案情简介：博彩分析App Bron发了一则推广视频，一个身着23号球衣，名为Bron的球员坐在更衣室，翻看其他NBA球员的投注选项，其嗓音和詹姆斯很像，还有和詹姆斯一样的纹身。勒布朗·詹姆斯遂起诉这个Bron App",
-     "source": "虎嗅",
-     "zh": "AI生成了勒布朗·詹姆斯，训练出它的模型公司要不要负责？"
-    },
-    {
      "title": "沙特COD回款压60天，备货节奏该怎么排？",
      "link": "https://www.baijing.cn/question/639164",
      "pubDate": "Fri, 04 Dec 2026 08:25:37 +0000",
@@ -1831,14 +1855,6 @@
      "summary": "IT之家 12 月 4 日消息，希腊媒体 Techmaniacs 当地时间 3 日报道称， 三星电子将于 2027 年 2 月发布 Galaxy S27 系列智能手机 ，开售时间则是同月下旬。 对于希腊市场，Galaxy S27 Ultra 将搭载高通骁龙 8 Elite Extreme Gen 6 处理器，起始配置售价为 1,650 欧元 （IT之家注：现汇率约合 11,908 元人民币） ；新增的 Pro 版本也将采用骁龙 8 Elite Extreme Gen 6，起始配置售价为 1,550 欧元 （现汇率约合 11,186 元人民币） 。 另一方面，Galaxy S27 标准版和 S2",
      "source": "IT之家",
      "zh": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元"
-    },
-    {
-     "title": "净值连续回调一个月，“网红”债基单日大跌3%，约半数纯债基金近一月亏了",
-     "link": "https://www.huxiu.com/article/4910936.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 16:25:21 +0800",
-     "summary": "本文来自微信公众号： 时代周报 ，编辑：卢泳志，作者：黄宇昆 一只纯债基金，近一个月跌幅竟达到9%，让不少投资者感到意外。 “赶紧赎回了，从没想过一个债基还能跌成这样，就当交学费了。”金信基金旗下金信民兴债券是一只“网红”债基，近期，受债市调整影响，该基金净值已连续一个月下跌，引发投资者热议。12月3日，该基金净值单日下挫3%，在全市场债券基金中排名倒数第一；近一周、近一月跌幅分别达到6.48%、9.00%。 今年第一季度以来，金信民兴债券规模实现快速增长，从持有人结构来看，以个人投资者为主。截至2026年6月末，该基金合计持有人户数超过28万户，其中，个人投资者持有份额比例达到66%。 时代",
-     "source": "虎嗅",
-     "zh": "净值连续回调一个月，“网红”债基单日大跌3%，约半数纯债基金近一月亏了"
     },
     {
      "title": "万人并肩，鸿蒙跑出中国操作系统新刻度",
@@ -1879,14 +1895,6 @@
      "summary": "AI服务器板正在挤出汽车、医疗和军工的订单。",
      "source": "钛媒体",
      "zh": "AI抢完内存，开始抢汽车和医院的产线"
-    },
-    {
-     "title": "AI攻破加密算法?我们的账号密码，真的要“裸奔”了吗?",
-     "link": "https://www.huxiu.com/article/4910935.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 16:16:33 +0800",
-     "summary": "本文来自微信公众号： 果壳 ，作者：Steed 你每天在微信上发消息，在商场里扫码支付，在线上下单付款。这些数据在网上传来传去，全靠一把看不见的锁护着。 上个月底，网上开始疯传：这把锁，被AI撬开了。 传言说，某家顶尖AI公司已经破解了RSA-2048。这是网上支付背后最常用的加密算法之一，用普通计算机根本破解不了。马斯克跟帖说，他从好几个人那儿听到了同样的说法。德国政府的网络安全机构公开表态，专家正在加紧核查。 要是只有传言，这事也就过去了。 美国国家安全局12月2日发布的声明，要求相关部门“立即加速”换掉现在用的加密方法丨NSA官网截图 12月2日，美国国家安全局（NSA）发出声明，要求相",
-     "source": "虎嗅",
-     "zh": "AI攻破加密算法?我们的账号密码，真的要“裸奔”了吗?"
     },
     {
      "title": "独立站支付页素材本地化后转化反而跌了，欧美用户到底吃哪套信任表达？",
@@ -1967,14 +1975,6 @@
      "summary": "根据发表在《科学》期刊上的一项研究，蜥体内含有一种此前未知的免疫蛋白能有望抑制多种导致蚊媒疾病的病毒。尽管抗病毒免疫已在哺乳动物中得到广泛研究，但人们对其他动物如何抵御病毒感染却知之甚少。例如有鳞爬行动物（或称有鳞类）包含 1 万 2000 多个现存物种，它们代表了一个经数亿年演化塑造而成的古老谱系。一些有鳞类（包括鬣蜥）能抵抗正黄病毒——这是一类蚊媒病原体，包括登革热病毒、寨卡病毒、西尼罗河病毒和黄热病病毒；每年有逾 4 亿人受该类病毒感染。利用基因筛选和演化比较，研究人员鉴识出一个多样化的爬行动物免疫蛋白家族——TRIM E3 泛素连接酶，该蛋白家族能强烈抑制多种致病性正黄病毒。绿鬣蜥体内",
      "source": "Solidot",
      "zh": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒"
-    },
-    {
-     "title": "Future of Software Is Open Source",
-     "link": "https://bexx.io/post/future-of-software-is-open-source/",
-     "pubDate": "Fri, 04 Dec 2026 06:34:56 +0000",
-     "summary": "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 33 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Future of Software Is Open Source"
     }
    ]
   },
@@ -2233,6 +2233,46 @@
    "total": 13,
    "items": [
     {
+     "title": "盾安环境成立创新科技公司 含AI及机器人业务",
+     "link": "https://finance.eastmoney.com/news/11219,202612043947708250.html",
+     "pubDate": "Fri, 04 Dec 2026 16:42:58 +0800",
+     "summary": "企查查APP显示，近日，盾安创新科技（杭州）有限公司成立，经营范围包含智能 机器人 的研发； 汽车零部件 研发； 机械设备 研发；电机及其控制系统研发； 软件开发 ； 人工智能 应用 软件开发 等。企查查股权穿透显示，该公司由 盾安环境 全资持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "盾安环境成立创新科技公司 含AI及机器人业务"
+    },
+    {
+     "title": "腾景科技：截至11月30日最新股东户数2.92万户，较上期增加3.95%",
+     "link": "https://stock.eastmoney.com/news/11111,202612043947707260.html",
+     "pubDate": "Fri, 04 Dec 2026 16:42:52 +0800",
+     "summary": "腾景科技 最新披露数据显示，截至11月30日公司股东户数为2.92万户，较上期(2026年11月10日) 增加1109户，增幅为3.95% 。户均持有流通股数量 由上期的6452股下降至6206股， 户均持股金额 由上期的62.56万元增加至76.23万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
+     "source": "东方财富股票",
+     "zh": "腾景科技：截至11月30日最新股东户数2.92万户，较上期增加3.95%"
+    },
+    {
+     "title": "七彩化学：截至11月30日最新股东户数3.13万户，较上期减少0.71%",
+     "link": "https://stock.eastmoney.com/news/11111,202612043947707168.html",
+     "pubDate": "Fri, 04 Dec 2026 16:42:52 +0800",
+     "summary": "七彩化学 最新披露数据显示，截至11月30日公司股东户数为3.13万户，较上期(2026年11月20日) 减少224户，降幅为0.71% 。户均持有流通股数量 由上期的1.14万股上升至1.15万股， 户均持股金额 由上期的11.07万元增加至11.96万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "七彩化学：截至11月30日最新股东户数3.13万户，较上期减少0.71%"
+    },
+    {
+     "title": "峨眉山A：截至11月30日最新股东户数4.22万户，较上期增加0.57%",
+     "link": "https://stock.eastmoney.com/news/11111,202612043947706479.html",
+     "pubDate": "Fri, 04 Dec 2026 16:41:52 +0800",
+     "summary": "峨眉山A 最新披露数据显示，截至11月30日公司股东户数为4.22万户，较上期(2026年9月30日) 增加239户，增幅为0.57% 。户均持有流通股数量 为1.25万股， 与上期基本持平， 户均持股金额 由上期的11.36万元增加至13.66万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的",
+     "source": "东方财富股票",
+     "zh": "峨眉山A：截至11月30日最新股东户数4.22万户，较上期增加0.57%"
+    },
+    {
+     "title": "【博时市场点评12月4日】三大指数下跌，通信领跌",
+     "link": "https://finance.eastmoney.com/news/11215,202612043947708779.html",
+     "pubDate": "Fri, 04 Dec 2026 16:41:36 +0800",
+     "summary": "【每日观点】 三大指数高开低走、午后量能与跌幅同步放大。 上证指数跌1.24%，深证成指跌3.03%，创业板指跌4.48% 。行业表现上， 家用电器 、 食品饮料 领涨， 通信 领跌。沪深两市全天合计成交约2.04万亿元，较昨日交易量放大约4000亿元，全市场超5000只个股下跌。 短期看，《华尔街日报》报道OpenAI四季度营收较内部目标低近20%，引发全球AI商业化变现担忧，A股市场单日放量长阴后题材拥挤度在释放，但国常会稳市信号与稳定资金入市构成托底，年底中央经济工作会议政策预期未变，短期或以震荡分化、结构重塑为主基调。配置上：控制仓位、不追高位题材。考虑逢低布局超跌绩优及政策受益的板块",
+     "source": "东方财富股票",
+     "zh": "【博时市场点评12月4日】三大指数下跌，通信领跌"
+    },
+    {
      "title": "博雅生物：截至11月30日最新股东户数3.06万户，较上期增加0.47%",
      "link": "https://stock.eastmoney.com/news/11111,202612043947706343.html",
      "pubDate": "Fri, 04 Dec 2026 16:40:53 +0800",
@@ -2241,44 +2281,12 @@
      "zh": "博雅生物：截至11月30日最新股东户数3.06万户，较上期增加0.47%"
     },
     {
-     "title": "湘电股份：截至11月30日最新股东户数6.59万户，较上期减少1.00%",
-     "link": "https://stock.eastmoney.com/news/11111,202612043947706225.html",
-     "pubDate": "Fri, 04 Dec 2026 16:40:05 +0800",
-     "summary": "湘电股份 最新披露数据显示，截至11月30日公司股东户数为6.59万户，较上期(2026年11月10日) 减少666户，降幅为1.00% 。户均持有流通股数量 由上期的2.22万股上升至2.24万股， 户均持股金额 由上期的18.11万元减少至16.21万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
-     "source": "东方财富股票",
-     "zh": "湘电股份：截至11月30日最新股东户数6.59万户，较上期减少1.00%"
-    },
-    {
-     "title": "三变科技：截至11月30日最新股东户数6.80万户，较上期减少1.45%",
-     "link": "https://stock.eastmoney.com/news/11111,202612043947706057.html",
-     "pubDate": "Fri, 04 Dec 2026 16:39:54 +0800",
-     "summary": "三变科技 最新披露数据显示，截至11月30日公司股东户数为6.80万户，较上期(2026年11月20日) 减少1000户，降幅为1.45% 。户均持有流通股数量 由上期的3798股上升至3854股， 户均持股金额 由上期的4.02万元增加至4.42万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
-     "source": "东方财富股票",
-     "zh": "三变科技：截至11月30日最新股东户数6.80万户，较上期减少1.45%"
-    },
-    {
-     "title": "【调研快报】台华新材接待天风证券等2家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612043947705175.html",
-     "pubDate": "Fri, 04 Dec 2026 16:39:01 +0800",
-     "summary": "台华新材 12月4日公告称， 12月3日 接待 天风证券 等2家机构 调研。 接待人员包括董事会秘书 栾承连。 公司就以下问题进行了回复： 一、 锦纶 长丝生产销售情况 浙江嘉兴生产基地 锦纶 长丝产能为18.5万吨,江苏淮安生产基地有两个 锦纶 长丝项目,分别为年产10万吨再生差别化锦纶丝项目和6万吨PA66差别化锦纶丝项目,公司锦纶长丝设计产能合计为34.5万吨。 目前公司订单情况良好,公司整体产能利用率处于较高水平。2026年1-9月锦纶... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台",
-     "source": "东方财富股票",
-     "zh": "【调研快报】台华新材接待天风证券等2家机构调研"
-    },
-    {
-     "title": "朗科智能：截至11月30日最新股东户数2.56万户，较上期增加1.19%",
-     "link": "https://stock.eastmoney.com/news/11111,202612043947705055.html",
-     "pubDate": "Fri, 04 Dec 2026 16:38:52 +0800",
-     "summary": "朗科智能 最新披露数据显示，截至11月30日公司股东户数为2.56万户，较上期(2026年11月20日) 增加300户，增幅为1.19% 。户均持有流通股数量 由上期的9889股下降至9773股， 户均持股金额 由上期的6.03万元增加至6.38万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的",
-     "source": "东方财富股票",
-     "zh": "朗科智能：截至11月30日最新股东户数2.56万户，较上期增加1.19%"
-    },
-    {
-     "title": "中新赛克：截至11月30日最新股东户数2.36万户，较上期减少6.53%",
-     "link": "https://stock.eastmoney.com/news/11111,202612043947704991.html",
-     "pubDate": "Fri, 04 Dec 2026 16:38:52 +0800",
-     "summary": "中新赛克 最新披露数据显示，截至11月30日公司股东户数为2.36万户，较上期(2026年11月20日) 减少1646户，降幅为6.53% 。户均持有流通股数量 由上期的6435股上升至6884股， 户均持股金额 由上期的11.78万元增加至14.59万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
-     "source": "东方财富股票",
-     "zh": "中新赛克：截至11月30日最新股东户数2.36万户，较上期减少6.53%"
+     "title": "机构调研丨华为昇腾+安防概念 这家公司是昇腾APN钻石部件伙伴 正推进算力调度调优业务",
+     "link": "https://finance.eastmoney.com/news/11822,202612043947707640.html",
+     "pubDate": "Fri, 04 Dec 2026 16:39:36 +0800",
+     "summary": "12月4日，多家上市公司发布投资者关系活动记录表公告，披露各自与机构之间的业务交流内容，其中透露出公司业务布局的诸多进展与亮点。 卡莱特 ：已推出算力盒子、算力服务器等边端算力设备 卡莱特 近日接受华源证券、前海人寿、亚太财险、长城基金等多家机构调研。 在交流中， 卡莱特 介绍称，在深耕视频图像处理主业的基础上，公司拓展了新的业务板块。公司于2026年4月获得“ 昇腾APN钻石部件伙伴 ”认证，依托 华为昇腾 生态，公司已推出算力盒子、算力服务器等边端算力设备，同时结合会议、 教育 、内容安全等行业场景需求，推进 AI智能体 产品与行业解决方案的落地应用。 至于订单，卡莱特表示，相关业务仍处于",
+     "source": "东方财富资讯",
+     "zh": "机构调研丨华为昇腾+安防概念 这家公司是昇腾APN钻石部件伙伴 正推进算力调度调优业务"
     },
     {
      "title": "OpenAI基金会估值1670亿美元，超越盖茨基金会成美国最大慈善机构",
@@ -2415,14 +2423,6 @@
      "summary": "周五（12月4日），韩国股市上演盘中大逆转，韩国 综合 股价指数（KOSPI）在一度触及技术性牛市门槛后迅速回落，凸显出 人工智能 （AI）投资热潮反复波动背景下，韩国股市所面临的巨大风险。 截至收盘，韩国 综合 股价指数 下跌5.01% 。该指数早盘一度涨近3%，较11月低点累涨超20%——通常被视为进入技术性牛市的门槛。 分析认为，此次走势逆转是韩国股市今年剧烈震荡的最新体现。LSEG的数据显示，KOSPI年内已两次进入技术性牛市，分别是在6月和8月。 作为全球AI投资热潮的主要受益市场之一，韩国股市今年上半年曾在 半导体 板块的带动下大幅走高。 随着投资者对AI资本支出的可持续性及投资回",
      "source": "东方财富资讯",
      "zh": "技术性牛市“昙花一现” 韩国股市盘中掉头大跌收低5%"
-    },
-    {
-     "title": "中国提交的决议再获高票通过 外交部：构筑“科技铁幕”不得人心",
-     "link": "http://finance.eastmoney.com/news/1351,202612043947649353.html",
-     "pubDate": "Fri, 04 Dec 2026 15:39:31 +0800",
-     "summary": "12月4日，外交部发言人郭嘉昆主持例行记者会。有记者问：第81届联合国大会举行全会，通过了中国提交的“在国际安全领域促进和平利用国际合作”决议。发言人能否进一步介绍相关情况？ 郭嘉昆表示，中方欢迎联合国大会第四次通过“在国际安全领域促进和平利用国际合作”决议。当前， 人工智能 等新兴技术快速发展，南北科技鸿沟、发展鸿沟不断拉大。这一决议反映了广大发展中国家和平利用科技的正当诉求，并对促进和平利用国际合作、取消不当限制提出具体要求。 决议再次获得高票通过，表明促进科技和平利用与国际合作是人心所向、大势所趋；滥用出口管制、针对其他国家加码设限，构筑“科技铁幕”不得人心。中方愿同各方一道，推动决议得",
-     "source": "东方财富资讯",
-     "zh": "中国提交的决议再获高票通过 外交部：构筑“科技铁幕”不得人心"
     },
     {
      "title": "UiPath expects Q4 revenue of $502M-$507M amid $13M incremental FX headwind",

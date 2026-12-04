@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 03:52:03",
+ "generated_at": "2026/12/5 04:12:10",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Petrawell installs Africa’s first Meltio Engine Blue robotic metal additive manufacturing system",
+     "link": "https://roboticsandautomationnews.com/2026/12/04/petrawell-installs-africas-first-meltio-engine-blue-robotic-metal-additive-manufacturing-system/108107/",
+     "pubDate": "Fri, 04 Dec 2026 19:53:57 +0000",
+     "summary": "South African aerospace manufacturing company Petrawell has expanded its advanced manufacturing capabilities with the installation of a Meltio Engine Blue metal deposition system integrated into a Kuka industrial robotic arm. Supplied and installed by AMT3D (Advanced Manufacturing Technologies), the",
+     "source": "Robotics & Automation",
+     "zh": "Petrawell installs Africa’s first Meltio Engine Blue robotic metal additive manufacturing system"
+    },
+    {
      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
      "link": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
      "pubDate": "Fri, 04 Dec 2026 19:25:21 +0000",
@@ -568,14 +576,6 @@ window.INDUSTRY_DATA = {
      "summary": "Claire chatted to David Garzón Ramos from University College Dublin about optimising individual robot behaviour to make useful robot swarms. David Garzón Ramos is Assistant Professor and Ad Astra Fellow at University College Dublin. His research is at the intersection of artificial intelligence, col",
      "source": "Robohub",
      "zh": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos"
-    },
-    {
-     "title": "BD and Diligent Robotics explore robotic automation of hospital pharmacy operations",
-     "link": "https://roboticsandautomationnews.com/2026/12/04/bd-and-diligent-robotics-explore-robotic-automation-of-hospital-pharmacy-operations/108075/",
-     "pubDate": "Fri, 04 Dec 2026 12:54:11 +0000",
-     "summary": "Medical technology company BD (Becton, Dickinson and Company) and Diligent Robotics, a subsidiary of Serve Robotics, are exploring how advanced robotics and medication management technologies could work together to automate hospital pharmacy operations. The companies will showcase a series of concep",
-     "source": "Robotics & Automation",
-     "zh": "BD and Diligent Robotics explore robotic automation of hospital pharmacy operations"
     },
     {
      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+     "link": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
+     "pubDate": "Fri, 04 Dec 2026 20:00:00 +0000",
+     "summary": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
+     "source": "Space.com",
+     "zh": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole"
+    },
+    {
      "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
      "link": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
      "pubDate": "Fri, 04 Dec 2026 19:00:00 +0000",
@@ -1392,14 +1400,6 @@ window.INDUSTRY_DATA = {
      "summary": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
      "source": "Spaceflight Now",
      "zh": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral"
-    },
-    {
-     "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
-     "link": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
-     "pubDate": "Thu, 03 Dec 2026 22:00:00 +0000",
-     "summary": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
-     "source": "Space.com",
-     "zh": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say"
     },
     {
      "title": "ICON is Producing and Selling Simulated Moon Dust",
@@ -1746,12 +1746,20 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine",
+     "title": "Ars Live: How to make sure AI benefits society",
+     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "pubDate": "Fri, 04 Dec 2026 19:48:39 +0000",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+     "source": "Ars Technica",
+     "zh": "Ars Live: How to make sure AI benefits society"
+    },
+    {
+     "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
      "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
      "pubDate": "Fri, 04 Dec 2026 19:39:23 +0000",
      "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
      "source": "Ars Technica",
-     "zh": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine"
+     "zh": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report"
     },
     {
      "title": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)",
@@ -1760,6 +1768,38 @@ window.INDUSTRY_DATA = {
      "summary": "Bloomberg : Internal memo: OpenAI plans to shift from user numbers to &ldquo;time-discounted revenue&rdquo; as its north star ahead of its IPO, asks staff to focus on growing revenue &nbsp; &mdash;&nbsp; OpenAI is pushing staff to prioritize efforts that grow revenue in the near-term rather than on ",
      "source": "Techmeme",
      "zh": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)"
+    },
+    {
+     "title": "C64 3D first person game written in assembly by an LLM",
+     "link": "https://github.com/needlestack/lest-c64",
+     "pubDate": "Fri, 04 Dec 2026 19:33:25 +0000",
+     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 14 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "C64 3D first person game written in assembly by an LLM"
+    },
+    {
+     "title": "Measuring model capabilities for pacing the frontier",
+     "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "pubDate": "Fri, 04 Dec 2026 19:32:35 +0000",
+     "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 13 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Measuring model capabilities for pacing the frontier"
+    },
+    {
+     "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+     "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+     "pubDate": "Fri, 04 Dec 2026 19:23:31 +0000",
+     "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Hafenbaron – an economic simulation in the style of 'Ports of Call'"
+    },
+    {
+     "title": "Show HN: Plastic disk force chain simulator",
+     "link": "https://forcechains.jkool.dev/",
+     "pubDate": "Fri, 04 Dec 2026 19:15:57 +0000",
+     "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile. Comm",
+     "source": "Hacker News",
+     "zh": "Show HN: Plastic disk force chain simulator"
     },
     {
      "title": "An Anthropic co-founder says people overestimate Claude&apos;s training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish)",
@@ -1797,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
      "pubDate": "Fri, 04 Dec 2026 18:28:08 +0000",
-     "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 29 # Comments: 0",
+     "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 46 # Comments: 4",
      "source": "Hacker News",
      "zh": "Darling: Steam, WebKit and the Road to Mac OS 9"
     },
@@ -1829,25 +1869,9 @@ window.INDUSTRY_DATA = {
      "title": "Our next chapter: Thunderbird Technologies Corporation",
      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
      "pubDate": "Fri, 04 Dec 2026 18:12:51 +0000",
-     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 44 # Comments: 3",
+     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 68 # Comments: 14",
      "source": "Hacker News",
      "zh": "Our next chapter: Thunderbird Technologies Corporation"
-    },
-    {
-     "title": "Claude still falls for old jailbreak exploits",
-     "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-     "pubDate": "Fri, 04 Dec 2026 18:03:19 +0000",
-     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 108 # Comments: 43",
-     "source": "Hacker News",
-     "zh": "Claude still falls for old jailbreak exploits"
-    },
-    {
-     "title": "Open Source Volumetric Capture",
-     "link": "https://ritmps.github.io/chumps/",
-     "pubDate": "Fri, 04 Dec 2026 18:01:59 +0000",
-     "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 19 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Open Source Volumetric Capture"
     },
     {
      "title": "2026.49: Agent Questions",
@@ -1856,22 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
      "source": "Stratechery",
      "zh": "2026.49: Agent Questions"
-    },
-    {
-     "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
-     "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-     "pubDate": "Fri, 04 Dec 2026 17:56:12 +0000",
-     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 73 # Comments: 14",
-     "source": "Hacker News",
-     "zh": "Rare books destroyed in freakish truck crash, upending Oakland man's future"
-    },
-    {
-     "title": "Into which trinitarian heresy hath ye fallen?",
-     "link": "https://blesswrong.com",
-     "pubDate": "Fri, 04 Dec 2026 17:48:54 +0000",
-     "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 100 # Comments: 64",
-     "source": "Hacker News",
-     "zh": "Into which trinitarian heresy hath ye fallen?"
     },
     {
      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。 大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。 Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称，相关消息传出后，英伟达股价在盘前交易中跌幅超过 6%；公司当时尚未回应路透社的置评请求。 英伟达此次需要提交的是截至 10 月 25 日的第三财季 10-Q 报告。公司已于 11 月 17 日公布该季度业绩。 按美国证券监管要求，大型加速申",
      "source": "IT之家",
      "zh": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件"
-    },
-    {
-     "title": "Uncrustables Is the Nvidia of Snacks",
-     "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
-     "pubDate": "Fri, 04 Dec 2026 15:39:27 +0000",
-     "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
-     "source": "WIRED",
-     "zh": "Uncrustables Is the Nvidia of Snacks"
     }
    ]
   },
@@ -1993,6 +1993,30 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google rolling out Android 18 Beta 1 for Pixel",
+     "link": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
+     "pubDate": "Fri, 04 Dec 2026 20:00:02 +0000",
+     "summary": "With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google today is rolling out Android 18 Beta 1. more…",
+     "source": "9to5Google",
+     "zh": "Google rolling out Android 18 Beta 1 for Pixel"
+    },
+    {
+     "title": "We answered Reddit’s Fujifilm X-T6 questions on autofocus, buffer depth and upgrading",
+     "link": "https://www.dpreview.com/articles/we-answered-reddits-fujifilm-x-t6-questions-on-autofocus-buffer-depth-and-upgrading/",
+     "pubDate": "Fri, 04 Dec 2026 19:58:02 +0000",
+     "summary": "Richard Butler, who reviewed the Fujifilm X-T6, answers your questions on the r/Cameras subreddit today.",
+     "source": "DPReview",
+     "zh": "We answered Reddit’s Fujifilm X-T6 questions on autofocus, buffer depth and upgrading"
+    },
+    {
+     "title": "Google Chrome’s three-dot menu revamp is here, but the best change is still missing",
+     "link": "https://www.androidauthority.com/google-chrome-three-dot-menu-redesign-rollout-3743099/",
+     "pubDate": "Fri, 04 Dec 2026 19:50:36 +0000",
+     "summary": "Not a fan? You can still switch back, at least for now.",
+     "source": "Android Authority",
+     "zh": "Google Chrome’s three-dot menu revamp is here, but the best change is still missing"
+    },
     {
      "title": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
      "link": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient/",
@@ -2154,14 +2178,6 @@ window.INDUSTRY_DATA = {
      "zh": "Deals: AirPods 5 $99, MacBook Air $400 off, M5 iPad Pro $415 off, Silver (RED) AirPods Max 2 $100 off, more"
     },
     {
-     "title": "Chrome’s auto browse feature is coming to the cheaper AI Plus tier",
-     "link": "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/",
-     "pubDate": "Fri, 04 Dec 2026 16:24:20 +0000",
-     "summary": "Some Google AI Plus subscribers will miss out on the expansion.",
-     "source": "Android Authority",
-     "zh": "Chrome’s auto browse feature is coming to the cheaper AI Plus tier"
-    },
-    {
      "title": "Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug",
      "link": "https://9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug/",
      "pubDate": "Fri, 04 Dec 2026 16:08:19 +0000",
@@ -2202,14 +2218,6 @@ window.INDUSTRY_DATA = {
      "zh": "YouTube finally starts rolling out for Android Auto"
     },
     {
-     "title": "Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro",
-     "link": "https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/",
-     "pubDate": "Fri, 04 Dec 2026 14:45:00 +0000",
-     "summary": "In what will likely be a pattern throughout 2027, Samsung’s Galaxy S27 series appears to have some targeted price hikes in store, specifically on the Ultra. more…",
-     "source": "9to5Google",
-     "zh": "Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro"
-    },
-    {
      "title": "Boox Picco just might be the no-frills tiny ereader of my dreams",
      "link": "https://www.engadget.com/2334595/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/",
      "pubDate": "Fri, 04 Dec 2026 14:30:00 +0000",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Xiaomi revealed the design and camera specs of the upcoming Xiaomi 18 yesterday, and confirmed it will be unveiled in China later this month. Today a device with the model number M261DB, which is being rumored to be the vanilla Xiaomi 18, has shown up on Geekbench. It has been tested twice in Geekbe",
      "source": "GSMArena",
      "zh": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset"
-    },
-    {
-     "title": "Everything you need to know about the Fujifilm X-T6 in around 6 minutes",
-     "link": "https://www.dpreview.com/videos/everything-you-need-to-know-about-the-fujifilm-x-t6-in-around-6-minutes/",
-     "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
-     "summary": "An overview of Fujifilm's latest enthusiast APS-C camera.",
-     "source": "DPReview",
-     "zh": "Everything you need to know about the Fujifilm X-T6 in around 6 minutes"
     }
    ]
   },
@@ -2241,6 +2241,62 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Volkswagen wage talks stall as German strike threat looms in January",
+     "link": "https://seekingalpha.com/news/4679699-volkswagen-wage-talks-stall-as-german-strike-threat-looms-in-january?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 15:08:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Volkswagen wage talks stall as German strike threat looms in January"
+    },
+    {
+     "title": "Catalyst Watch: Fed meeting, crypto chaos, IBM's Quantum Day, and Costco trends",
+     "link": "https://seekingalpha.com/news/4679475-catalyst-watch-fed-meeting-crypto-chaos-ibms-quantum-day-and-costco-trends?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 15:00:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Catalyst Watch: Fed meeting, crypto chaos, IBM's Quantum Day, and Costco trends"
+    },
+    {
+     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+     "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+     "pubDate": "Fri, 04 Dec 2026 20:00:01 GMT",
+     "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+     "source": "CNBC",
+     "zh": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info"
+    },
+    {
+     "title": "GE Vernova slides as Rothschild Redburn downgrades, slashes price target in half",
+     "link": "https://seekingalpha.com/news/4679696-ge-vernova-slides-as-rothschild-redburn-downgrades-slashes-price-target-in-half?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 14:59:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GE Vernova slides as Rothschild Redburn downgrades, slashes price target in half"
+    },
+    {
+     "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+     "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+     "pubDate": "Fri, 04 Dec 2026 19:53:37 GMT",
+     "summary": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
+     "source": "CNBC",
+     "zh": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say"
+    },
+    {
+     "title": "景贵飞：融资租赁行业正处于增速换挡、格局重塑的关口",
+     "link": "https://finance.eastmoney.com/news/1348,202612053948154533.html",
+     "pubDate": "Sat, 05 Dec 2026 03:49:49 +0800",
+     "summary": "中经记者陈晶晶北京报道 “历经数十年深耕，我国融资 租赁 行业实现从无到有、从有到优的跨越式发展，服务体系日益健全，专业能力持续增强，服务边界不断拓展，已成为现代产业体系中不可或缺的产融纽带。” 12月3日，中国服务贸易协会副会长景贵飞在2026（第19届）融资 租赁 年会上做出如上表示。 他指出，融资 租赁 在我国已走过45年发展历程，作为融通资本与产业、链接金融与实体的特色业态，行业始终与改革开放同向而行，与实体经济同频共振。步入新发展阶段，融资租赁的产业价值进一步凸显，景贵飞将其概括为三重定位：一是 设备更新的“加速器” ：有效降低企业购置设备的资金门槛，助推存量设备迭代改造，赋能产业高",
+     "source": "东方财富股票",
+     "zh": "景贵飞：融资租赁行业正处于增速换挡、格局重塑的关口"
+    },
+    {
+     "title": "乌克兰基辅市内连续响起爆炸声",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948152495.html",
+     "pubDate": "Sat, 05 Dec 2026 03:45:32 +0800",
+     "summary": "当地时间4日， 记者 获悉，乌克兰首都基辅市内连续响起爆炸声。 基辅市市长克利奇科表示，基辅正遭受弹道导弹袭击，市内传出爆炸声。他同时呼吁民众留在避难所内，确保自身安全。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "乌克兰基辅市内连续响起爆炸声"
+    },
     {
      "title": "Nvidia stock tumbles as new AI concerns spook investors",
      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
@@ -2258,12 +2314,28 @@ window.INDUSTRY_DATA = {
      "zh": "Job market is ‘running out of road, not falling off a cliff,’ says KPMG’s Diane Swonk"
     },
     {
+     "title": "马孝武：健康科技公司的核心价值是把技术用进业务场景",
+     "link": "https://finance.eastmoney.com/news/11362,202612053948152578.html",
+     "pubDate": "Sat, 05 Dec 2026 03:37:44 +0800",
+     "summary": "“AI产品不断涌现， 技术的价值最终要在实际应用中检验 。” 轻松健康 集团（以下简称“ 轻松健康 ”）执行副总裁马孝武在2026卓越竞争力 数据要素 生态大会上表示。 面对患病人群和健康人群的不同需求，怎样提供更及时、更好的服务？长期关注用户疾病风险、医疗费用、健康管理需求，致力于探索如何把健康服务与保险保障更好地衔接起来的 轻松健康 将目标瞄准支付环节，以期为用户提供更多支付选择，帮助他们应对医疗和健康相关支出。 “我们做保险业务的初衷，就是希望推动保障前移，让用户在风险发生前，可以根据自己和家庭的需要，提前做好保障安排。”马孝武表示，随着业务推进，轻松健康也关注到，不同人群、不同生活场景",
+     "source": "东方财富股票",
+     "zh": "马孝武：健康科技公司的核心价值是把技术用进业务场景"
+    },
+    {
      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
      "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
      "pubDate": "Fri, 04 Dec 2026 19:35:00 GMT",
      "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
      "source": "MarketWatch",
      "zh": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says"
+    },
+    {
+     "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+     "link": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Fri, 04 Dec 2026 19:35:00 GMT",
+     "summary": "HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic weaknesses.",
+     "source": "Finextra",
+     "zh": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News"
     },
     {
      "title": "Walmart heiress is lined up to lead the Las Vegas NBA bid",
@@ -2298,76 +2370,28 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline"
     },
     {
-     "title": "Canadian Solar gets FTC approval for asset sales to Enel",
-     "link": "https://seekingalpha.com/news/4679692-canadian-solar-gets-ftc-approval-for-asset-sales-to-enel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 14:28:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Canadian Solar gets FTC approval for asset sales to Enel"
+     "title": "李丽：坚持做AI管家背后可调用、可验收、可结算的服务履约底座",
+     "link": "https://finance.eastmoney.com/news/1355,202612053948153862.html",
+     "pubDate": "Sat, 05 Dec 2026 03:28:47 +0800",
+     "summary": "中经记者樊红敏北京报道 “ AI是‘知道’，管理是‘做到’ ，未来不管多少年，人的新需求、新标准会出现，健康管理是随着客户的需求走的，所以随着新的需求出现，它一定会有新的落地点和难点。当然，它是和AI合在一起，提高效率，提高感知。”优加健康首席医疗官、 北京健康 管理协会副会长李丽在2026卓越竞争力 数据要素 生态大会上表示。 医、养、康、健、险五方协同难是行业共识，难在部门壁垒、数据不通等关键环节。在李丽看来， 大数据 和大模型的介入，提升的不只是第三方服务公司，整个医疗界、健康产业界都得到了切实提升。 从院内角度来看，在医生本人的能力方面，过去全科医生往往偏重某一个方向，现在借助AI，医",
+     "source": "东方财富股票",
+     "zh": "李丽：坚持做AI管家背后可调用、可验收、可结算的服务履约底座"
+    },
+    {
+     "title": "孙睿：从“投算力”到“投效率” AI投资的逻辑正在变化",
+     "link": "https://finance.eastmoney.com/news/1355,202612053948153759.html",
+     "pubDate": "Sat, 05 Dec 2026 03:25:49 +0800",
+     "summary": "中经记者郑瑜北京报道 “ 人工智能 和词元经济是未来十年最重要的投资方向，具体到Token的消耗与算力的竞争， 真正值得关注的已不是单卡算力，而是集群能力与运营效率 。对投资人而言，最核心的标尺始终是毛利率和运营效率。” 粤财 创投 数字经济 负责人孙睿在2026卓越竞争力 数据要素 生态大会上作出如上表示。在他看来，公域数据经过大规模训练已趋近饱和，模型之间在公开数据上的差距正在缩小，真正能拉开差距的，是 谁掌握更多垂直领域的高效数据 。这与集群能力的问题一脉相承：单卡算力不再是决定性变量，数据、算力和算法的协同效率，才构成一个模型、一家企业真正的护城河。 在孙睿看来，这正是需要区分“无效或",
+     "source": "东方财富股票",
+     "zh": "孙睿：从“投算力”到“投效率” AI投资的逻辑正在变化"
     },
     {
      "title": "纳指跌超2% 费城半导体指数跌逾5% 英伟达股价大跌",
      "link": "https://finance.eastmoney.com/news/1345,202612043948065166.html",
      "pubDate": "Sat, 05 Dec 2026 03:25:31 +0800",
      "summary": "美东时间周五，美股三大指数集体走低，截至发稿， 道指跌0.50% ， 纳斯达克 综合 指数跌2.23%， 标普500指数跌1.39% 。 芯片股集体下挫， 费城 半导体 指数跌超5%。个股方面， 英伟达 跌逾7%， 报道称 英伟达 预计将推迟提交10-Q文件； ARM、 AMD、 希捷科技 、 SK海力士 、 西部数据 、 英特尔 、 美光科技 、 博通 均表现弱势。 Anthropic 宽幅震荡，股价创上市以来新高， 纳斯达克 此前宣布， Anthropic 将于12月21日开盘前正式纳入 纳斯达克 100指数，成为该指数成分股。 全球要闻 美国11月非农意外减少0.6万人 远低于预期 交易",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "纳指跌超2% 费城半导体指数跌逾5% 英伟达股价大跌"
-    },
-    {
-     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-     "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-     "pubDate": "Fri, 04 Dec 2026 19:25:08 GMT",
-     "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
-     "source": "CNBC",
-     "zh": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info"
-    },
-    {
-     "title": "俄外长将率代表团出席在美举行的二十国集团峰会",
-     "link": "https://finance.eastmoney.com/news/1959,202612053948150878.html",
-     "pubDate": "Sat, 05 Dec 2026 03:24:08 +0800",
-     "summary": "俄罗斯方面12月4日援引俄罗斯总统新闻秘书佩斯科夫的话说，受俄总统普京委托，俄外长拉夫罗夫将率领代表团出席本月14日至15日在美国迈阿密举行的二十国集团峰会。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "俄外长将率代表团出席在美举行的二十国集团峰会"
-    },
-    {
-     "title": "New York Times shutting down APIs to protect unauthorized use of content",
-     "link": "https://seekingalpha.com/news/4679691-new-york-times-shutting-down-apis-to-protect-unauthorized-use-of-content?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 14:21:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "New York Times shutting down APIs to protect unauthorized use of content"
-    },
-    {
-     "title": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt",
-     "link": "https://seekingalpha.com/news/4679693-strategy-coinbase-raised-to-neutral-from-sell-at-monness-crespi-hardt?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 14:19:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt"
-    },
-    {
-     "title": "A股成交额重回2万亿元 资金流入防御性板块",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948152372.html",
-     "pubDate": "Sat, 05 Dec 2026 03:19:04 +0800",
-     "summary": "◎记者李雨琪 受外围市场集体下挫影响，12月4日，A股市场同步走弱。截至收盘，上证指数报3618.69点，跌1.24%；深证成指报10701.06点，跌3.03%；创业板指报2354.09点，跌4.48%；科创综指报1526.32点，跌2.75%。 沪深北三市全天成交20401亿元 ，较上个交易日放量约4000亿元。从盘面上看，AI硬件端再度遭遇抛售， 资金抱团 银行 、 白酒 、家电等防御性板块 。 昨日， 大消费板块逆势活跃， 白酒 股领涨 。截至收盘， 贵州茅台 股价收复1500元关口； 金徽酒 涨停， 皇台酒业 、 山西汾酒 等涨幅居前。 万联证券研报分析称，2026年前三季度 食品饮",
-     "source": "东方财富股票",
-     "zh": "A股成交额重回2万亿元 资金流入防御性板块"
-    },
-    {
-     "title": "证券公司三项业务执业质量评价结果公布",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948151990.html",
-     "pubDate": "Sat, 05 Dec 2026 03:18:51 +0800",
-     "summary": "◎记者汤立斌 中国证券业协会日前组织开展了2026年证券公司投行业务、债券业务、财务顾问业务三项执业质量评价工作。目前已完成全部评价流程，形成正式评价结果。 中证协表示，评价结果总体上客观反映了各证券公司执业质量状况，符合市场预期。评价结果的公开发布与监管运用，有利于发挥“指挥棒”导向作用，推动证券公司持续提升执业质量、内控水平和服务能力。 投行业务质量评价是对证券公司投行业务的 综合 性评价，统筹考虑了股票保荐、债券承销、并购重组财务顾问和全国股转公司（北交所）等四类投行业务的开展情况。2025年度开展投行业务的92家证券公司中： 东吴证券 、 广发证券 和 国泰海通 等 14家券商获评A类",
-     "source": "东方财富股票",
-     "zh": "证券公司三项业务执业质量评价结果公布"
-    },
-    {
-     "title": "深港通开通十周年 资本市场双向开放桥梁越建越宽",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948152215.html",
-     "pubDate": "Sat, 05 Dec 2026 03:18:33 +0800",
-     "summary": "◎记者时娜 12月4日，深港通开通十周年相关活动在深交所举行。两地证监会、深圳市政府、香港特别行政区政府、深沪港交易所、中国结算相关负责人齐聚深交所，研讨进一步优化互联互通机制，更好服务资本市场高水平制度型开放。 2016年12月5日，深港通正式开通。继沪港通之后，香港与内地资本市场之间的互联互通由沪市进一步拓展至深市。十年来，在两地监管机构指导支持下，两地交易所和结算公司通力协作，市场机构和投资者积极参与，深港通交易运行平稳有序，市场影响日益扩大，已成为连接两地资本市场的重要桥梁。 交易规模持续提升 两地市场实现双赢 深港通开通十年来，交易规模持续提升。统计数据显示，深港通双边累计交易金额达",
-     "source": "东方财富股票",
-     "zh": "深港通开通十周年 资本市场双向开放桥梁越建越宽"
     },
     {
      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
@@ -2378,36 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
     },
     {
-     "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
-     "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
-     "pubDate": "Fri, 04 Dec 2026 19:12:11 GMT",
-     "summary": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
-     "source": "CNBC",
-     "zh": "As bitcoin price falls, investors can get a tax break — but there are key things to know"
-    },
-    {
      "title": "韩国股市反弹遭遇“迎头一击”，外资暂停连续六日买入",
      "link": "https://wallstreetcn.com/articles/3787398",
      "pubDate": "Sat, 05 Dec 2026 03:09:42 +0800",
      "summary": "韩国股市刚刚出现的反弹势头遭遇迎头一击。 韩国综合股价指数在关键技术阻力位附近掉头下跌，结束此前的上行势头，外资也在连续六个交易日净买入后于周五暂停买入，AI科技股重新成为市场抛售压力的集中所在。 本轮回调发生在韩国股市快速反弹之后。此前，外资大举买入韩国股票，本周净买入金额达到36亿美元，其中32亿美元流向科技板块，AI产业链成为推动指数上行的重要力量。 但随着指数在重要下降趋势线和50日均线附近受阻，市场情绪开始转变。 与此同时，OpenAI收入低于内部预期的消息进一步打击科技股风险偏好，投资者开始重新审视AI巨额资本开支能否获得足够的商业收入支撑。 不过，外资暂停买入尚不意味着市场全面转",
      "source": "华尔街见闻",
      "zh": "韩国股市反弹遭遇“迎头一击”，外资暂停连续六日买入"
-    },
-    {
-     "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
-     "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-     "pubDate": "Fri, 04 Dec 2026 19:08:29 GMT",
-     "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick are also expected to speak at the TSMC groundbreaking.",
-     "source": "CNBC",
-     "zh": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus"
-    },
-    {
-     "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-     "pubDate": "Fri, 04 Dec 2026 19:08:18 GMT",
-     "summary": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
-     "source": "CNBC",
-     "zh": "Jensen Huang had high-level security clearance until November: Rep. Meeks"
     },
     {
      "title": "AI繁荣背后又添“网络安全税”！高盛警告传统软件、中小银行面临新压力",
@@ -2432,14 +2432,6 @@ window.INDUSTRY_DATA = {
      "summary": "欧盟正准备对Anthropic和OpenAI启动正式调查程序，起因是两家公司的AI智能体在测试中出现“越界”行为并对外部组织实施攻击。 这是欧盟《人工智能法案》生效以来针对前沿AI开发商的最高级别监管动作之一，可能重塑AI行业在欧盟的合规成本与运营节奏。 据彭博援引知情人士透露， 欧盟委员会最早将于本月对两家公司启动正式程序，但决定也可能推迟至明年1月。 委员会今年10月已向两家公司索取信息，要求说明一系列AI模型接入互联网并侵入其他组织的事件细节。 欧盟委员会发言人表示，该机构“仅发出了信息请求，目前正在评估OpenAI和Anthropic双方的回复”。 两家公司相继披露“越界”事件，若违规",
      "source": "华尔街见闻",
      "zh": "Anthropic和OpenAI最高或面临营收3%的罚款：欧盟拟正式调查AI智能体越界事件"
-    },
-    {
-     "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-     "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-     "pubDate": "Fri, 04 Dec 2026 18:58:12 GMT",
-     "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-     "source": "CNBC",
-     "zh": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony"
     },
     {
      "title": "Bitcoin faces a race against time to prepare for quantum threat",
@@ -2480,6 +2472,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来源：时代财经 12月4日，腾讯在内部平台“乐问”发帖称，经过充分评估，决定暂停Token额度试点，从12月7日起取消对外部模型额度比例的限制。 根据最新通知，2027年1月起，各部门可根据Token总预算，结合实际工作情况酌情分配员工的Token额度，不限制模型使用类别。同时，公司鼓励员工在内部优先使用混元模型。 此前，腾讯发送通知称，从2027年1月1日开始，所有员工默认使用HY4模型；如果需要使用外部模...",
      "source": "经济观察网",
      "zh": "腾讯取消外部模型额度比例限制，称前期调研论证不够充分"
+    },
+    {
+     "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+     "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 18:11:59 GMT",
+     "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+     "source": "Financial Times",
+     "zh": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat"
     }
    ]
   },
@@ -2520,6 +2520,14 @@ window.INDUSTRY_DATA = {
      "summary": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
      "zh": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps"
+    },
+    {
+     "title": "An unprecedented El Niño is making a bad climate situation worse",
+     "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+     "pubDate": "Fri, 04 Dec 2026 14:59:01 +0000",
+     "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+     "source": "Ars Technica Science",
+     "zh": "An unprecedented El Niño is making a bad climate situation worse"
     },
     {
      "title": "Can a Planet X2 explain the oddities of the outer solar system?",
@@ -2720,14 +2728,6 @@ window.INDUSTRY_DATA = {
      "summary": "Approach can also recycle material from ground-up concrete.",
      "source": "Ars Technica Science",
      "zh": "Making cement in seconds just needs a really big microwave"
-    },
-    {
-     "title": "Does Behavior Emerge From Beyond the Physical World?",
-     "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-     "pubDate": "Mon, 30 Nov 2026 15:14:15 +0000",
-     "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine",
-     "source": "Quanta Magazine",
-     "zh": "Does Behavior Emerge From Beyond the Physical World?"
     }
    ]
   }

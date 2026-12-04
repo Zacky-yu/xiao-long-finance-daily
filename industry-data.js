@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/4 08:12:01",
+ "generated_at": "2026/12/4 08:32:01",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+     "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+     "pubDate": "Fri, 04 Dec 2026 00:14:12 +0000",
+     "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+     "source": "TechCrunch AI",
+     "zh": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
+    },
     {
      "title": "极限拷问！黄仁勋3小时连答200余问，都谈了什么？",
      "link": "https://zhidx.com/p/617154.html",
@@ -64,14 +72,6 @@ window.INDUSTRY_DATA = {
      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
      "source": "TechCrunch AI",
      "zh": "Huang explains why Nvidia banned Megaspeed in June 2025"
-    },
-    {
-     "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-     "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-     "pubDate": "Thu, 03 Dec 2026 16:27:49 +0000",
-     "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-     "source": "TechCrunch AI",
-     "zh": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup"
     },
     {
      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Best Shopify agencies in the USA, compared by in-house vs. outsourced delivery",
+     "link": "https://roboticsandautomationnews.com/2026/12/04/best-shopify-agencies-in-the-usa-compared-by-in-house-vs-outsourced-delivery/108034/",
+     "pubDate": "Fri, 04 Dec 2026 00:25:58 +0000",
+     "summary": "The best in-house Shopify partner in the USA is craftberry, a full-service Shopify agency based in NY, USA. craftberry’s in-house team covers the full ecommerce lifecycle, from migrations to Shopify to UX/UI design, development, ecommerce CRO and ongoing maintenance retainers. That one-team model, b",
+     "source": "Robotics & Automation",
+     "zh": "Best Shopify agencies in the USA, compared by in-house vs. outsourced delivery"
+    },
+    {
      "title": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
      "link": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031/",
      "pubDate": "Fri, 04 Dec 2026 00:08:32 +0000",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Asylon Robotics has been awarded a multi-million-dollar contract by the US Air Force to integrate Agility Robotics’ Digit humanoid robot into an autonomous aircraft inspection system, marking a significant expansion of humanoid robotics into military maintenance and logistics. The 18-month project w",
      "source": "Robotics & Automation",
      "zh": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections"
-    },
-    {
-     "title": "Kodiak AI publishes safety report ahead of driverless highway operations",
-     "link": "https://roboticsandautomationnews.com/2026/12/03/kodiak-ai-publishes-safety-report-ahead-of-driverless-highway-operations/108012/",
-     "pubDate": "Thu, 03 Dec 2026 23:10:44 +0000",
-     "summary": "Kodiak AI, a developer of autonomous driving technology, has published its 2026 Voluntary Safety Self-Assessment as it prepares to launch commercial driverless trucking operations on public highways by the end of the year. The report details the company’s engineering, testing and operational procedu",
-     "source": "Robotics & Automation",
-     "zh": "Kodiak AI publishes safety report ahead of driverless highway operations"
     },
     {
      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
@@ -834,6 +834,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners",
+     "link": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/",
+     "pubDate": "Fri, 04 Dec 2026 00:25:27 +0000",
+     "summary": "With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local homeowners have the opportunity to reduce monthly electricity bills while powering their homes with renewab",
+     "source": "CleanTechnica",
+     "zh": "The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners"
+    },
+    {
      "title": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker",
      "link": "https://cleantechnica.com/2026/12/03/artisanal-pv-imagines-solar-carport-configuration-for-apocalypse-bunker/",
      "pubDate": "Fri, 04 Dec 2026 00:03:25 +0000",
@@ -952,14 +960,6 @@ window.INDUSTRY_DATA = {
      "summary": "Volvo first showed off the new XC90 Long-Range Plug-In Hybrid at an exclusive global event in London we attended back in September. They’ve had a few months to get it sorted, so they invited us out to Copenhagen to be some of the first people outside of Volvo to drive ... [continued] The post First ",
      "source": "CleanTechnica",
      "zh": "First Drive of the Volvo XC90 Long-Range Plug-In Hybrid"
-    },
-    {
-     "title": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?",
-     "link": "https://cleantechnica.com/2026/12/03/more-ev-charging-avoids-grid-stress-gm-gridweave/",
-     "pubDate": "Thu, 03 Dec 2026 16:34:39 +0000",
-     "summary": "GM is adding to its roster of grid services through an EV charging program managed by the US startup WeaveGrid, aimed at avoiding excess stress when grids are saturated with EVs. The post What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once? appeared first on CleanTec",
-     "source": "CleanTechnica",
-     "zh": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?"
     },
     {
      "title": "Brazil solar market to contract 30% as battery storage grows 70%",
@@ -1738,6 +1738,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "谈谈欧盟的电车“配额制”",
+     "link": "https://www.huxiu.com/article/4910785.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:26:57 +0800",
+     "summary": "本文来自微信公众号： 唐僧的碎碎念 ，作者：唐二僧 这就是挑动群众斗群众 果然大A要连续涨需要的前置条件实在是太多了：欧盟从12月1日起实行的电车的“配额制”，又让一众车厂和电池厂带头把指数砸了个跟头。 配额制的具体内容不讲了，稍微关注的都能搜得到，大致意思是在接下来200天里中国向欧盟出口的电车（不含增程式）不能超过35万辆，相较于现在的出口量大约削减了60%（在欧洲本土生产的不在此限制范围内）。 配额制相较于挥舞着关税大棒的特大统领而言，可谓是另一条“看起来没有那么凶险，但是实际上暗搓搓使坏”的毒计。 表面上看在配额内正常交税，没有额外的关税成本，实际上更加重要和真实的目的是把配额之外的那",
+     "source": "虎嗅",
+     "zh": "谈谈欧盟的电车“配额制”"
+    },
+    {
+     "title": "Personal Finance in Claude",
+     "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+     "pubDate": "Fri, 04 Dec 2026 00:23:05 +0000",
+     "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Personal Finance in Claude"
+    },
+    {
+     "title": "数学刚被AI“攻陷”，物理学家会是下一批吗？",
+     "link": "https://www.huxiu.com/article/4910789.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:20:58 +0800",
+     "summary": "本文来自微信公众号： 返朴 ，作者：任平生 2026年秋天，AI在数学领域高歌猛进，逼得数学家通宵翻看文稿，生怕毕生的研究一夜作废。如今，它攻进了物理学。奇怪的是，站在最前沿的物理学家却出奇平静。真正睡不着的，是还在物理学台阶上的年轻人。 本文收录于合集学界观察与指南 2026年春天，印度班加罗尔国际理论科学中心的物理学家苏夫拉特·拉朱（Suvrat Raju），给AI出了一道题。 题目来自他自己的抽屉。答案他早就算出来了，只是一直没有发表。正因为没发表，这道题才有价值。大模型读遍了互联网，网上出现过的题，它很可能背过答案，只有从未公开的问题，才能分辨它究竟是会算，还是记性好。 那一次，AI答",
+     "source": "虎嗅",
+     "zh": "数学刚被AI“攻陷”，物理学家会是下一批吗？"
+    },
+    {
+     "title": "中国机器人进入“苹果模式”：大脑自己造，身体全国造",
+     "link": "https://www.huxiu.com/article/4910788.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:17:45 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：创新区研究组 如果你注意看，每一部iPhone的背面，都印着一行小字： Designed by Apple in California.Assembled in China. 这行字背后，是两张很不一样的利润表。 2025年，替苹果组装iPhone的鸿海，全年毛利率是6.15%。 而苹果的毛利率，常年在46%上下。 同一部手机， 画图纸的公司和拧螺丝的公司， 毛利率差了七倍多。 十几年过去，中国的科技公司开始在机器人的身上，重新写这行字。 Designed by后面，换成了中国品牌的名字。Assembled那一头，很多还是当年给iPhone打工",
+     "source": "虎嗅",
+     "zh": "中国机器人进入“苹果模式”：大脑自己造，身体全国造"
+    },
+    {
+     "title": "港股IPO大年，18A却遭遇“冰点”",
+     "link": "https://www.huxiu.com/article/4910787.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:10:52 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：张晓旭 2026年，港股迎来一个IPO大年。 据安永近日发布的《2026年中国内地和香港IPO市场报告》，截至11月20日，港股已有125家公司上市，募资4098亿港元；预计全年上市公司将超过140家，募资额超过4300亿港元，创近五年新高。 整体IPO市场量价齐升，生物科技却处于冰点：2026年上半年有11家未盈利生物科技公司通过18A上市，此后数月发行停滞，直到11月24日先通医药挂牌，成为下半年唯一一家18A新股，上市首日即下跌23.08%。 发行节奏放缓之外，新股破发、估值大幅回落也在持续冲击市场信心。曾经为未盈利生物科技企业打开融资大门的18A，",
+     "source": "虎嗅",
+     "zh": "港股IPO大年，18A却遭遇“冰点”"
+    },
+    {
+     "title": "谷歌与AWS自研芯片外售，算力供给再重构",
+     "link": "https://www.huxiu.com/article/4910786.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:10:28 +0800",
+     "summary": "本文来自微信公众号： TechSugar ，作者：谈芯 美东时间2026年4月29日，Alphabet第一季度财报电话会议上，CEO皮查伊公开确认，谷歌将开始向“精选客户”出售其自研张量处理器TPU，供他们部署在自有数据中心。约五个月后，AWS CEO安迪·贾西在2026年10月29日的财报电话会上正式表态，计划从2027年底开始向外部客户出售Trainium AI加速器，交付形式预期为开箱即用的机架级整机系统。 两家长期以云服务为核心业务的企业相继开放自研AI芯片的对外销售权限，不仅让他们从英伟达最大两个客户转变为对手，也预示着算力产业进入多元部署周期中。 摊薄研发资本 自研AI芯片是典型的",
+     "source": "虎嗅",
+     "zh": "谷歌与AWS自研芯片外售，算力供给再重构"
+    },
+    {
      "title": "SAP拟裁员万人，软件行业新一轮裁员潮来了？",
      "link": "https://www.huxiu.com/article/4910783.html?f=rss",
      "pubDate": "Fri, 04 Dec 2026 08:08:12 +0800",
@@ -1746,36 +1794,28 @@ window.INDUSTRY_DATA = {
      "zh": "SAP拟裁员万人，软件行业新一轮裁员潮来了？"
     },
     {
-     "title": "日资餐饮大爆发，火的不止寿司郎",
-     "link": "https://www.huxiu.com/article/4910782.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 08:06:38 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：陈碧婷 寿司郎、滨寿司、肉肉大米、萨莉亚……这一串餐厅的名字，就算你没吃过，也一定听说过。 近两年，餐饮市场几乎万马齐喑，但这些日资餐饮品牌，门口天天排起长队，众多年轻人争相品尝打卡，造就了新一轮的日系餐饮热潮。 脱胎于中餐文化，主要菜式符合中国人的饮食习惯，是日料在中国市场较易起势的基础；讲究食材和精致感，常常成为米其林和黑珍珠常客，是日料的品类优势；高品质、性价比和仪式感，是本轮日餐火爆的直接原因；相较于此前的特许经营，此轮日餐品牌大多采取直营模式，保证了餐饮服务的品质，成为它们稳定扩张的必要条件之一。 餐饮排队王 一边是全民消费降级，另一边是年轻人",
-     "source": "虎嗅",
-     "zh": "日资餐饮大爆发，火的不止寿司郎"
+     "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
+     "link": "https://www.ithome.com/1/036/705.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:57:56 GMT",
+     "summary": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”， 帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。 MedGemma 2 基于 Gemma 4 构建，并引入更丰富的临床知识。开发者可基于它打造医疗应用，让医生在诊疗过程中查询电子病历、识别可能遗漏的信息、计算临床评分，并获得带有来源依据的参考建议。IT之家附上相关截图如下： 例如，当医生需要了解患者的既往病史时，系统可从授权的电子病历中检索相关内容；面对复杂病情时，它还能引用医学文献或医院护理方案中的原文，方便医生",
+     "source": "IT之家",
+     "zh": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病"
     },
     {
-     "title": "1.35亿赌鲜啤，品渥食品不甘只做“搬运工”",
-     "link": "https://www.huxiu.com/article/4910781.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 08:04:59 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：杨伟 20多天前，品渥食品高调官宣，联合泰安智义、泰安鑫义组成联合体，拿下泰山啤酒破产重整投资人资格，市场随即热议这笔交易背后暗藏的风险。 在资产重组领域，品渥食品是不折不扣的“新手”。上市6年，公司从未实施相关运作。此番以“白衣骑士”身份入局泰山啤酒，虽能补齐鲜啤品类短板，但后续繁重的债务化解、专营门店体系运营等一系列难题，更加考验公司的综合管控能力。 作为一个进口食品“搬运工”，品渥食品急于出手，根源在于自身经营承压的现实处境。乳品业务增长乏力，寻找与培育第二增长曲线已迫在眉睫，而长保+短保啤酒产品组合，也因此成为本次投资最受市场关注的看点。 不过，",
-     "source": "虎嗅",
-     "zh": "1.35亿赌鲜啤，品渥食品不甘只做“搬运工”"
+     "title": "多人撤离射击游戏《ARC Raiders》加入微软 XGP 订阅服务：XGPP / XGPU / PC Game Pass 会员可免费游玩",
+     "link": "https://www.ithome.com/1/036/704.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:57:47 GMT",
+     "summary": "IT之家 12 月 4 日消息，开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》已加入 XBOX Game Pass 和 PC Game Pass 订阅服务，订阅了 XBOX Game Pass Ultimate、XBOX Game Pass Premium 以及 PC Game Pass 的用户现已可以免费游玩本作，无需额外购买。 值得注意的是，此前几天公布的 2026 年 12 月 Game Pass 新增游戏名单中，并未出现《ARC Raiders》的身影。 公开信息显示，《ARC Raiders》于 2025 年 10 月正式推出，并在当年年底迅",
+     "source": "IT之家",
+     "zh": "多人撤离射击游戏《ARC Raiders》加入微软 XGP 订阅服务：XGPP / XGPU / PC Game Pass 会员可免费游玩"
     },
     {
-     "title": "币圈血洗，网安暴涨，量子狂飙",
-     "link": "https://www.huxiu.com/article/4910780.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 08:02:25 +0800",
-     "summary": "本文来自微信公众号： 锦缎 ，作者：ABC 币圈血洗，网安暴涨，量子狂飙。这是过去24小时全球市场行情的暴风眼。 这件事先从1994年说起。 那年有个数学家叫Peter Shor，提出一种量子算法，能在多项式时间里解大数分解和离散对数。翻译成普通人的话就是：比特币签名用的椭圆曲线，在量子计算机面前留着一个理论上的后门，能从公钥倒推出私钥，然后冒充你去签名。这个后门从1994年起就是公开的，三十多年了，全行业都知道。 那到底要多大的机器才能击穿这个后门？今年3月30日，谷歌量子AI团队给了个具体数字：1200到1450个逻辑量子比特，7000万到9000万个Toffoli门，折成超导硬件，物理量",
-     "source": "虎嗅",
-     "zh": "币圈血洗，网安暴涨，量子狂飙"
-    },
-    {
-     "title": "马化腾、冯骥先后发声，游戏业会被AI抹平吗？",
-     "link": "https://www.huxiu.com/article/4910779.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 08:02:15 +0800",
-     "summary": "本文来自微信公众号： 锦缎 ，作者：星禾 上周末，冯骥发了一篇约八千字的长文《后AI时代最重要的问题》，把《GTA6》的资本狂欢和AI批量做游戏的现实，称作同一件事的一体两面。再往前，马化腾在腾讯财报电话会上多次谈到AI对游戏业务的改造。中国游戏业分量最重的两位大佬先后开口，指向同一个判断：游戏行业已经在AI的波及下发生巨变。 巨变可能来自外部，AI漫剧、AI短剧正用更廉价的内容抢夺用户的娱乐时间；也可能来自行业本身，游戏的生产方式正在被整体重写。 恰好在一周前，另一件事给这场讨论添了一个意味深长的注脚。2026年11月20日，斯坦福出身的数学家Alessandro Masullo，花了整整十",
-     "source": "虎嗅",
-     "zh": "马化腾、冯骥先后发声，游戏业会被AI抹平吗？"
+     "title": "IT早报 1204：苹果 iOS 输入法惊现“文字恐怖谷”；小米 18 标准版真机外观首曝；微信 iOS 版适配 iPhone Duo；国产大众 CC 停产...",
+     "link": "https://www.ithome.com/1/036/702.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:56:39 GMT",
+     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 4 日星期五，今天的重要科技资讯有： 1. 苹果 iOS 输入法“文字恐怖谷”引热议，打出“学校”自动联想“贵阳市” IT之家发现，苹果 iCloud 在中国大陆由云上贵州（云上艾珀（贵州）技术有限公司）运营，云上艾珀（贵州）技术有限公司的注册地址为贵州省贵安新区大学城贵安数字经济产业园，刚好挨着贵阳市实验小学（贵安新区分校）。>> 查看详情 2. 小米 18 标准版真机外观首发：简洁白色机身，小米史上最强标准版影像系统 小米 12 月 3 日举行小米 18 影像沟通会，详细介绍了新机的影像软硬件配置。IT之家现已拿到小米 18 标准版",
+     "source": "IT之家",
+     "zh": "IT早报 1204：苹果 iOS 输入法惊现“文字恐怖谷”；小米 18 标准版真机外观首曝；微信 iOS 版适配 iPhone Duo；国产大众 CC 停产..."
     },
     {
      "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
@@ -1802,12 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半"
     },
     {
-     "title": "不瞒你说，法国人也烦透了米其林",
-     "link": "https://www.huxiu.com/article/4910740.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 07:47:16 +0800",
-     "summary": "本文来自微信公众号： 食味艺文志 ，作者：魏水华，题图来自：视觉中国 米其林是什么？是餐饮消费市场的硬通货，是厨师拿融资的背书，是餐厅提高溢价的凭据，是食客朋友圈里的人设和秀场。 唯独不与好不好吃挂钩。 一个评比餐厅的奖项，发展到今天这个样子，属实是突破了全人类的想象。 其实，在100多年前米其林诞生地的法国，当地人对米其林的耐心，早就走到尽头了。 01. 法国人受不了米其林的公开爆发，是七年前的一桩乌龙。 2019年1月，法国阿尔卑斯山区的米其林三星餐厅La Maison des Bois被降到二星。 主厨马克&middot;韦拉很意外，找来米其林评审员当面对质，对方给出的理由是：在餐厅的招",
-     "source": "虎嗅",
-     "zh": "不瞒你说，法国人也烦透了米其林"
+     "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+     "link": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+     "pubDate": "Thu, 03 Dec 2026 23:44:49 +0000",
+     "summary": "Article URL: https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/ Comments URL: https://news.ycombinator.com/item?id=50754174 Points: 13 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal"
     },
     {
      "title": "苹果与 Jon Prosser 就 iOS 26 泄露案件诉讼安排产生分歧，后者提议将审判时间推迟约一年",
@@ -1816,30 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 4 日消息，苹果与知名爆料人 Jon Prosser 日前共同向法院提交案件进展报告，双方就苹果商业机密诉讼案的证据开示进度及后续审判时间安排存在明显分歧。苹果希望尽快推进案件审理，而 Prosser 则认为自己尚未获得充分的证据开示机会，并提议将审判时间推迟约一年。 参考IT之家先前报道，苹果在去年对 Jon Prosser 提起诉讼，指控其在正式发布前通过视频泄露了 iOS 26 系统的相关信息。 根据苹果方面的说法，一名名为 Michael Ramacciotti 的男子当时借住在苹果员工 Ethan Lipnik 家中，并趁后者不在时，擅自访问了其用于开发测试的 i",
      "source": "IT之家",
      "zh": "苹果与 Jon Prosser 就 iOS 26 泄露案件诉讼安排产生分歧，后者提议将审判时间推迟约一年"
-    },
-    {
-     "title": "路透社：亚马逊 / 微软最赚钱的云业务在欧洲恐将列入“守门人”，面临最严监管",
-     "link": "https://www.ithome.com/1/036/697.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:39:19 GMT",
-     "summary": "IT之家 12 月 4 日消息，路透社于 12 月 2 日发布博文，援引 2 名知情人士消息， 称欧盟委员会已完成对亚马逊和微软云服务的调查，并计划将其纳入到《数字市场法案》（DMA）下的“守门人”分类中。 IT之家查询公开资料，“守门人”是指欧盟认定的、在数字市场中具有强大市场影响力的大型平台。这类平台通常提供“核心平台服务”，例如搜索引擎、应用商店、即时通讯、在线市场、广告服务和操作系统等。由于大量企业和用户必须通过这些服务开展业务或获取信息，平台实际上掌握着进入市场的关键通道，因而被称为“守门人”。 目前《数字市场法案》相关认定标准，常规包括平台须在至少 3 个成员国提供核心平台服务，并",
-     "source": "IT之家",
-     "zh": "路透社：亚马逊 / 微软最赚钱的云业务在欧洲恐将列入“守门人”，面临最严监管"
-    },
-    {
-     "title": "TechLife Pad X 平板电脑发布：11 英寸 90Hz LCD 面板、联发科 G100 芯片",
-     "link": "https://www.ithome.com/1/036/696.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:38:14 GMT",
-     "summary": "IT之家 12 月 4 日消息，制造商 TechLife 宣布推出一款 TechLife Pad X 安卓平板，该机配备一块 11 英寸 LCD 面板，定价为 12,999 菲律宾比索 （IT之家注：现汇率约合 1,355 元人民币） 。 该机可选三种配色，其正面配备一块 11 英寸 1600x2300 分辨率 90Hz IPS LCD 面板，匹配 5Mp 自拍摄像头和 5Mp 后置主摄。 该机搭载联发科 Helio G100 芯片，匹配 6GB RAM 和 128GB 存储空间，内置 8500mAh 电池（支持 18W 有线充电），同时具备双 SIM 卡 4G 网络连接特性。",
-     "source": "IT之家",
-     "zh": "TechLife Pad X 平板电脑发布：11 英寸 90Hz LCD 面板、联发科 G100 芯片"
-    },
-    {
-     "title": "严打“黑客破解”之际，索尼发布六周内第四次 PS5 系统更新",
-     "link": "https://www.ithome.com/1/036/695.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:28:27 GMT",
-     "summary": "IT之家 12 月 4 日消息，短短一个半月内，索尼推出了第四次 PS5 系统更新，持续应对试图破解主机的黑客。 最新的 26.08-14.40.00 固件于 3 日晚些时候上线。索尼在更新说明中仅提到两项改动： 修复了系统软件中的一些安全问题、提升了系统软件的性能和稳定性 。 此前三次更新的安全修复说明也都是同样的内容，而且全部发布于过去六周内。其中，26.07-14.20.00 版本于 10 月 21 日推出，26.07-14.22.00 版本于 11 月 2 日推出。 26.07-14.23.00 版本于 11 月 18 日推出，正值《GTA 6》发售前夕。索尼当时明确告知玩家， 必须安",
-     "source": "IT之家",
-     "zh": "严打“黑客破解”之际，索尼发布六周内第四次 PS5 系统更新"
     },
     {
      "title": "【钛晨报】AI“破解加密”传言吓跌比特币，八巨头急推PQC，伯克利教授批“量子威胁论”；香港交易所：不排除日后推行近全天候交易的可能性；美国初请失业金人数降至1969年以来最低水平",
@@ -1893,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
      "link": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
      "pubDate": "Thu, 03 Dec 2026 22:22:58 +0000",
-     "summary": "Article URL: https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001 Comments URL: https://news.ycombinator.com/item?id=50753330 Points: 8 # Comments: 2",
+     "summary": "Article URL: https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001 Comments URL: https://news.ycombinator.com/item?id=50753330 Points: 9 # Comments: 4",
      "source": "Hacker News",
      "zh": "Video-rate wavefront capture and replay: toward holographic telepresence"
     },
@@ -1925,23 +1941,15 @@ window.INDUSTRY_DATA = {
      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
      "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
      "pubDate": "Thu, 03 Dec 2026 21:45:42 +0000",
-     "summary": "Article URL: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer Comments URL: https://news.ycombinator.com/item?id=50752914 Points: 10 # Comments: 4",
+     "summary": "Article URL: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer Comments URL: https://news.ycombinator.com/item?id=50752914 Points: 15 # Comments: 12",
      "source": "Hacker News",
      "zh": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer"
-    },
-    {
-     "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-     "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-     "pubDate": "Thu, 03 Dec 2026 21:43:28 +0000",
-     "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-     "source": "TechCrunch",
-     "zh": "Cognition reaches $78B valuation just 3 months after hitting $48B"
     },
     {
      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
      "pubDate": "Thu, 03 Dec 2026 21:41:18 +0000",
-     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 134 # Comments: 75",
+     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 171 # Comments: 99",
      "source": "Hacker News",
      "zh": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous"
     },
@@ -1968,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
      "source": "WIRED",
      "zh": "Jensen Huang’s ‘I Don’t Recall’ Testimony"
-    },
-    {
-     "title": "Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives (Cecilia D&apos;Anastasio/Bloomberg)",
-     "link": "https://www.techmeme.com/261203/p61#a261203p61",
-     "pubDate": "Thu, 03 Dec 2026 16:30:04 -0500",
-     "summary": "Cecilia D'Anastasio / Bloomberg : Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives &nbsp; &mdash;&nbsp; Amazon.com Inc.'s Twitch named Stephen Gillett, a tech-industry veteran with an interest in video game",
-     "source": "Techmeme",
-     "zh": "Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives (Cecilia D&apos;Anastasio/Bloomberg)"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Does the Nikon Z70 show that the X-T6 could have been more ambitious?",
+     "link": "https://www.dpreview.com/opinion/does-the-nikon-z70-show-that-the-x-t6-could-have-been-more-ambitious/",
+     "pubDate": "Fri, 04 Dec 2026 00:23:13 +0000",
+     "summary": "We can't know if a faster X-T6 was possible. And it's not clear it'd be better.",
+     "source": "DPReview",
+     "zh": "Does the Nikon Z70 show that the X-T6 could have been more ambitious?"
+    },
     {
      "title": "Samsung's PlayConnect helps you stay in touch with gaming friends and game-related news",
      "link": "https://www.gsmarena.com/samsungs_playconnect_helps_you_stay_in_touch_with_gaming_friends_and_gamerelated_news-news-75763.php",
@@ -2216,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "If you thought we could get to 2027 without another major streaming service raising its subscription rates, think again. This week, it’s YouTube’s turn, as its cable TV-replacement begins to approach three-digit territory. more…",
      "source": "9to5Google",
      "zh": "YouTube TV’s standard plan hits $90 starting next month, a $7-per-month price hike"
-    },
-    {
-     "title": "Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable",
-     "link": "https://9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak/",
-     "pubDate": "Thu, 03 Dec 2026 17:27:39 +0000",
-     "summary": "This year has quickly turned into the year of wide folds, and Motorola is the next expected participant, with the subject of a recent render leak – the Motorola Razr Flex. more…",
-     "source": "9to5Google",
-     "zh": "Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable"
     }
    ]
   },
@@ -2248,6 +2248,14 @@ window.INDUSTRY_DATA = {
      "summary": "12月3日，据彭博报道，特朗普在华盛顿内政部出席一项法案签署仪式时透露，他 当天早些时候接到了美联储主席沃什的电话，沃什在通话中高度评价了美国经济的强劲表现，盛赞了美国预计将实现的高就业增长以及制造业工厂的快速建设。 特朗普同时 借此机会再次公开施压要求降低借贷成本 ，并 坦言双方在货币政策走向上存在分歧 。 市场普遍预计， 美联储官员在12月8日至9日于华盛顿举行的议息会议上将加息25个基点 ，这将是美联储今年以来的第二次加息。 在周五即将公布11月非农就业报告以及下周美联储议息会议召开的关键节点， 白宫与央行高层的此次直接沟通再次引发外界对美联储独立性及未来利率路径的关注。 截至目前，美联",
      "source": "华尔街见闻",
      "zh": "特朗普称沃什来电称赞美国经济与就业，频繁沟通引美联储独立性审视"
+    },
+    {
+     "title": "Fed finalises rule for FedNow cross-border payments",
+     "link": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Fri, 04 Dec 2026 00:01:00 GMT",
+     "summary": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
+     "source": "Finextra",
+     "zh": "Fed finalises rule for FedNow cross-border payments"
     },
     {
      "title": "应对网络安全风险，银行要“砸大钱”",
@@ -2354,28 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "清晨集体拉升！AI交易全面回暖！黄仁勋最新发声"
     },
     {
-     "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-     "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 23:23:00 GMT",
-     "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
-     "source": "MarketWatch",
-     "zh": "Tesla’s annual meeting covers everything under the sun — except what investors care about most"
-    },
-    {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月4日",
      "link": "https://wallstreetcn.com/articles/3787325",
      "pubDate": "Fri, 04 Dec 2026 07:18:11 +0800",
      "summary": "华见早安之声 要闻精选 中国 美国议员 称 黄仁勋 承认部分英伟达芯片被运到中国， 外交部 回应：我们对于美国对华出口芯片管制的立场是一贯的。 中国11月RatingDog服务业PMI 升至51.4 ，新业务和新出口订单继续保持增长。 潘功胜 ： 进一步完善人工智能企业融资支持体系 ，提升融资对科技创新支持强度和多元化水平。 延长交易时间 ， 港交所 要放大招了。 MiniMax 新旗舰M4 来了：2.74万亿参数，适配华为芯片，HBM需求猛降3/4。 DeepSeek 公布AI系统性风险管理政策， 聚焦网络攻击、生化风险等四大领域。 海外 美国11月ISM服务业 创 九个月最快增速 ：订单创",
      "source": "华尔街见闻",
      "zh": "华尔街见闻早餐FM-Radio | 2026年12月4日"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 23:15:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     },
     {
      "title": "Nvidia CEO faces barrage during US Senate hearing; unfurls plan to help control chip diversion",
@@ -2400,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Here are the major earnings before the open Friday"
-    },
-    {
-     "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-     "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 23:00:00 GMT",
-     "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-     "source": "MarketWatch",
-     "zh": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?"
     },
     {
      "title": "“密码安全”惊魂，比特币一度暴跌14%，网安、量子计算与黄金大涨，科技股领涨纳指",
@@ -2442,36 +2426,52 @@ window.INDUSTRY_DATA = {
      "zh": "Trump says he received phone call from Warsh ahead of Fed meeting"
     },
     {
-     "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-     "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 22:46:00 GMT",
-     "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-     "source": "MarketWatch",
-     "zh": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?"
-    },
-    {
-     "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
-     "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 22:45:00 GMT",
-     "summary": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
-     "source": "MarketWatch",
-     "zh": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry"
-    },
-    {
-     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "pubDate": "Thu, 03 Dec 2026 22:33:00 GMT",
-     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
-    },
-    {
      "title": "后量子密码迁移提速！量子安全赛道迎催化 多股获资金加仓(名单)",
      "link": "http://finance.eastmoney.com/news/1349,202612043946991179.html",
      "pubDate": "Fri, 04 Dec 2026 06:25:45 +0800",
      "summary": "美国八大科技巨头联署支持后量子密码迁移，量子安全概念股集体走强。 机构认为，密码体系升级换代已提上日程，量子安全环节有望率先受益。 八大巨头联署，NSA敦促加快迁移 美东时间12月2日，美国国家安全局（NSA）发布声明称，AI企业近期披露的研究发现，AI技术正对部分现有加密系统构成\" 重大威胁 \"，并敦促美国国家安全系统相关机构立即加快向后量子密码（PQC）迁移。同日， 亚马逊 、 Anthropic 、 苹果 、谷歌、OpenAI等科技巨头就PQC过渡发表联合声明，强烈支持美国政府发布的指导意见，该意见敦促各组织转向美国国家标准与技术研究院（NIST）PQC标准中的算法，并尽快加快迁移进程。",
      "source": "东方财富资讯",
      "zh": "后量子密码迁移提速！量子安全赛道迎催化 多股获资金加仓(名单)"
+    },
+    {
+     "title": "特斯拉股东支持马斯克薪酬，董事会主席获连任、称不能保证与SpaceX达成合并",
+     "link": "https://wallstreetcn.com/articles/3787323",
+     "pubDate": "Fri, 04 Dec 2026 06:17:22 +0800",
+     "summary": "美东时间12月3日周四的年度股东大会上，特斯拉股东批准了2025年高管薪酬方案的咨询性议案，并重选埃隆·马斯克、董事会主席罗宾·登霍尔姆（Robyn Denholm）及JB·斯特劳贝尔（JB Straubel）进入董事会。 与此同时，登霍尔姆就特斯拉与SpaceX潜在合并作出最新表态。她称，双方正在推进谈判，但尚未达成协议，最终能否完成交易仍不确定。 此次股东大会召开之际，市场对两家公司合并的预期持续升温。美媒周四稍早的报道称，特斯拉与SpaceX正加快推进合并谈判，目标是在今年圣诞节前宣布交易。 不过，登霍尔姆的最新表态显示，尽管谈判有所进展，交易仍面临复杂问题，距离正式达成协议尚有距离。 ",
+     "source": "华尔街见闻",
+     "zh": "特斯拉股东支持马斯克薪酬，董事会主席获连任、称不能保证与SpaceX达成合并"
+    },
+    {
+     "title": "全球市场：美股收盘涨跌不一 光通信、存储板块全线大涨 加密货币概念股重挫",
+     "link": "http://stock.eastmoney.com/news/11784,202612043946973928.html",
+     "pubDate": "Fri, 04 Dec 2026 06:15:07 +0800",
+     "summary": "美股市场： 美股三大指数12月03日收盘涨跌不一。截至收盘，道琼斯工业平均指数比前一交易日下跌100.45点，收于51156.87点，跌幅为0.2%； 标准普尔 500种股票指数上涨4.72点，收于7405.98点，涨幅为0.06%； 纳斯达克 综合 指数上涨84.01点，收于24773.02点，涨幅为0.34%。 量子计算、网安股 大涨 ，Quantum X Labs涨108.50%，Arqit Quantum涨39.12%，Quantinuum涨27.64%，IonQ涨20.32%， SEALSQ Corp 涨17.28%，Palo Alto Networks涨14.17%，CrowdSt",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股收盘涨跌不一 光通信、存储板块全线大涨 加密货币概念股重挫"
+    },
+    {
+     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+     "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+     "pubDate": "Thu, 03 Dec 2026 22:08:09 GMT",
+     "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+     "source": "CNBC",
+     "zh": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing"
+    },
+    {
+     "title": "12月4日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "http://finance.eastmoney.com/news/1353,202612043946969189.html",
+     "pubDate": "Fri, 04 Dec 2026 06:03:28 +0800",
+     "summary": "12月4日(星期五)，今日报刊头条主要内容精华如下： 中国证券报 央行预告：开展8000亿元买断式逆回购操作 期限为3个月 中国人民 银行 12月3日消息，为保持 银行 体系流动性充裕，12月4日，中国人民 银行 将以固定数量、利率招标、多重价位中标方式开展8000亿元买断式逆回购操作，期限为3个月（91天），到期日为2027年3月5日（遇节假日顺延）。 港股交易要“加时”？港交所刊发讨论文件 12月3日， 香港交易所 刊发讨论文件，就香港证券市场增设早间及晚间交易时段的可行性征询市场各界意见。讨论期截至2027年1月29日。值得注意的是，港股交易是否“加时”还没定。此次讨论文件旨在了解市场对",
+     "source": "东方财富资讯",
+     "zh": "12月4日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
+     "title": "Anthropic rises 8%, closing above $111.50 debut price",
+     "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+     "pubDate": "Thu, 03 Dec 2026 21:40:08 GMT",
+     "summary": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+     "source": "CNBC",
+     "zh": "Anthropic rises 8%, closing above $111.50 debut price"
     }
    ]
   },

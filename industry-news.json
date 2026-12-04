@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 13:31:59",
+ "generated_at": "2026/12/4 13:51:56",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,22 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+     "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+     "pubDate": "Fri, 04 Dec 2026 05:28:03 +0000",
+     "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Li",
+     "source": "MarkTechPost",
+     "zh": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits"
+    },
+    {
+     "title": "35B！阿里Qwen4开源首发：1/6成本更强性能，比肩千亿旗舰，18GB内存能跑",
+     "link": "https://zhidx.com/p/617310.html",
+     "pubDate": "Fri, 04 Dec 2026 11:30:10 +0800",
+     "summary": "智东西 作者 | 江宇 编辑 | 李水青 智东西12月4日报道，刚刚， 阿里正式开源Qwen4-35B-A3B，这是Qwen4系列首款开源模型。 千问上一代中小尺寸模型Qwen3.8-27B一度被开发者称为：“同级别模型之王”。在Qwen4-Max发布之前，不少开发者便开始期待Qwen4-27B的到来。此次阿里率先开源的却是一款35B参数、仅激活3B参数的MoE模型。 ▲Qwen4-Max发布时的评论区 新模型采用Qwen4新一代架构， 具备原生多模态能力 ，支持百万Token上下文窗口， 部分能力可媲美千亿参数规模的Qwen3.8-Flash系列模型。 据公开的测评集结果，在12项评测中，Q",
+     "source": "智东西",
+     "zh": "35B！阿里Qwen4开源首发：1/6成本更强性能，比肩千亿旗舰，18GB内存能跑"
+    },
     {
      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -177,14 +193,6 @@
      "zh": "How we measure alignment"
     },
     {
-     "title": "钱比恨长久！阿尔特曼和马斯克握手言和，网友：一切为了算力？",
-     "link": "https://zhidx.com/p/616896.html",
-     "pubDate": "Thu, 03 Dec 2026 18:52:22 +0800",
-     "summary": "智东西 编译 | 毕伟豪 编辑｜李水青 智东西12月3日消息，今天， OpenAI宣布与马斯克旗下SpaceX达成一项新协议 ，将继续向AI编程工具Grok Build（原Cursor） 提供OpenAI旗下的模型 ，甚至包括Astra系列。 ▲OpenAI官宣与SpaceX达成新协议（图源：OpenAI） 与此同时，Grok Build官方也发文确认， OpenAI旗下整个GPT-6系列模型 ，包括Astra和Sol 6.2，都将可以在Grok Build中使用。 ▲Grok Build确认可用GPT-6系列模型（图源：X） 11月30日，SpaceX将收购后的Cursor正式更名为Grok",
-     "source": "智东西",
-     "zh": "钱比恨长久！阿尔特曼和马斯克握手言和，网友：一切为了算力？"
-    },
-    {
      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
      "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
      "pubDate": "Thu, 03 Dec 2026 08:52:35 +0000",
@@ -201,6 +209,30 @@
      "zh": "Pillsbury is rethinking access to its collective legal knowledge"
     },
     {
+     "title": "逼近GPT-6.1！魔芯VideoRSI让27B开源模型在自我进化中学会当导演",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=3&sn=7b45d1cb71a0d9e837fcf76266260992",
+     "pubDate": "Thu, 03 Dec 2026 14:59:00 +0800",
+     "summary": "从写代码到构建动态世界，VideoRSI让开源模型通过可验证的自我进化，实现媲美顶尖闭源模型的复杂视觉编程能力。",
+     "source": "机器之心",
+     "zh": "逼近GPT-6.1！魔芯VideoRSI让27B开源模型在自我进化中学会当导演"
+    },
+    {
+     "title": "为机器人造出数万个世界，横扫15项导航SOTA",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=2&sn=734b781a44d891a9abc40230c14f4263",
+     "pubDate": "Thu, 03 Dec 2026 14:59:00 +0800",
+     "summary": "世界即程序。",
+     "source": "机器之心",
+     "zh": "为机器人造出数万个世界，横扫15项导航SOTA"
+    },
+    {
+     "title": "这届「云计算春晚」，Agent站上C位",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077872&idx=1&sn=a55ea2821520983a7af2fb764ab5544b",
+     "pubDate": "Thu, 03 Dec 2026 14:59:00 +0800",
+     "summary": "云计算开始围绕Agent重新设计。",
+     "source": "机器之心",
+     "zh": "这届「云计算春晚」，Agent站上C位"
+    },
+    {
      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
      "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
      "pubDate": "Thu, 03 Dec 2026 06:50:44 +0000",
@@ -215,38 +247,6 @@
      "summary": "AI数据行业的游戏规则变了",
      "source": "量子位",
      "zh": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”"
-    },
-    {
-     "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-     "link": "https://www.qbitai.com/2026/12/514540.html",
-     "pubDate": "Thu, 03 Dec 2026 06:05:26 +0000",
-     "summary": "魏牌迈向全动力布局",
-     "source": "量子位",
-     "zh": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km"
-    },
-    {
-     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-     "pubDate": "Thu, 03 Dec 2026 05:01:31 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
-    },
-    {
-     "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-     "link": "https://www.qbitai.com/2026/12/514531.html",
-     "pubDate": "Thu, 03 Dec 2026 04:59:37 +0000",
-     "summary": "跻身300B量级第一梯队",
-     "source": "量子位",
-     "zh": "上海创智学院：一群学生，从零训出千亿级开源基模"
-    },
-    {
-     "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-     "link": "https://www.qbitai.com/2026/12/514527.html",
-     "pubDate": "Thu, 03 Dec 2026 02:25:05 +0000",
-     "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
-     "source": "量子位",
-     "zh": "太初元碁与北航杭研院共建异构智能计算联合实验室"
     }
    ]
   },
@@ -303,6 +303,14 @@
      "summary": "HannsTouch has formally exited optoelectronics manufacturing after completing the disposal of its plant in the Southern Taiwan Science Park, shifting its focus to real estate operations, hospitality services and strategic investments. The company said the plant was handed over to SPIL in July 2026, ",
      "source": "DIGITIMES",
      "zh": "HannsTouch exits optoelectronics after NT$4.1B South Taiwan plant gain"
+    },
+    {
+     "title": "The Everything Store Now Sells Annapurna Silicon",
+     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
+     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
+     "source": "SemiAnalysis",
+     "zh": "The Everything Store Now Sells Annapurna Silicon"
     },
     {
      "title": "Seeking The Truth Or Seeking A Scalp?",
@@ -487,14 +495,6 @@
      "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Peripheral Challenge Of Physical AI"
-    },
-    {
-     "title": "Data Center Power Systems Become A Cybersecurity Battleground",
-     "link": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
-     "pubDate": "Thu, 03 Dec 2026 08:02:58 +0000",
-     "summary": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid. The post Data Center Power Systems Become A Cybersecurity Battleground appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Data Center Power Systems Become A Cybersecurity Battleground"
     }
    ]
   },
@@ -833,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
+     "pubDate": "Thu, 03 Dec 2026 23:45:00 -0600",
+     "summary": "Crude oil prices continued to fall in early Asian trade on Friday following a rebound earlier in the week, amid increasingly frequent reports about tankers hitting mines in the Strait of Hormuz and the Yemeni Houthis attacking Saudi energy infrastructure targets. At the time of writing, Brent crude ",
+     "source": "OilPrice",
+     "zh": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure"
+    },
+    {
      "title": "African solar is soaring",
      "link": "https://www.pv-magazine.com/2026/12/04/african-solar-is-soaring/",
      "pubDate": "Fri, 04 Dec 2026 05:00:00 +0000",
@@ -959,14 +967,6 @@
      "summary": "The AI boom depends on land availability and electricity and water supply so much that it has become an election issue amid community resistance against massive data centers. Access to the grid to power computers and water to cool systems has become a key constraint of breakneck data center developm",
      "source": "OilPrice",
      "zh": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion"
-    },
-    {
-     "title": "Renewables Really Do Lower Electricity Prices. The Bill Is Hiding It",
-     "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Renewables-Really-Do-Lower-Electricity-Prices-The-Bill-Is-Hiding-It.html",
-     "pubDate": "Thu, 03 Dec 2026 14:00:00 -0600",
-     "summary": "For years, the debate over renewable electricity costs has been trapped between two sets of numbers. Supporters point to the spectacular decline in the cost of solar panels and wind turbines. Critics point to electricity bills, grid expansion, subsidies, balancing costs and the growing number of hou",
-     "source": "OilPrice",
-     "zh": "Renewables Really Do Lower Electricity Prices. The Bill Is Hiding It"
     },
     {
      "title": "Why are California regulators rubber-stamping utility rate hikes?",
@@ -1281,6 +1281,22 @@
    "total": 6,
    "items": [
     {
+     "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+     "pubDate": "Fri, 04 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 4 – Northern Mercury from BepiColombo"
+    },
+    {
+     "title": "Major Storm Soaks Southern California",
+     "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+     "pubDate": "Fri, 04 Dec 2026 05:01:00 +0000",
+     "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+     "source": "NASA",
+     "zh": "Major Storm Soaks Southern California"
+    },
+    {
      "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
      "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
      "pubDate": "Fri, 04 Dec 2026 01:38:38 +0000",
@@ -1311,14 +1327,6 @@
      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the ",
      "source": "NASA",
      "zh": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years"
-    },
-    {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
     },
     {
      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
@@ -1401,14 +1409,6 @@
      "zh": "The threats to space and the space industry in 2027"
     },
     {
-     "title": "Astronaut Installs IROSA",
-     "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-     "pubDate": "Thu, 03 Dec 2026 15:40:36 +0000",
-     "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more t",
-     "source": "NASA",
-     "zh": "Astronaut Installs IROSA"
-    },
-    {
      "title": "Exclusive: Aalyria Breaks Its Own Laser Comms Record",
      "link": "https://payloadspace.com/exclusive-aalyria-breaks-its-own-laser-comms-record/",
      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
@@ -1433,36 +1433,12 @@
      "zh": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal"
     },
     {
-     "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-     "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-     "pubDate": "Thu, 03 Dec 2026 07:56:43 +0000",
-     "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends",
-     "source": "NASA",
-     "zh": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science"
-    },
-    {
      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
      "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
      "pubDate": "Thu, 03 Dec 2026 02:00:00 +0000",
      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy app",
      "source": "SpaceNews",
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
-    },
-    {
-     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
-     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
-    },
-    {
-     "title": "Latitude advances Zephyr second stage from factory to test stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
-     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Latitude advances Zephyr second stage from factory to test stand"
     },
     {
      "title": "Basalt Space: Why we’re here.",
@@ -1513,12 +1489,28 @@
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
+     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
+     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
+    },
+    {
+     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
+     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
+    },
+    {
+     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
+     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
+     "source": "Spaceflight Now",
+     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
     }
    ]
   },
@@ -1737,6 +1729,38 @@
    "total": 18,
    "items": [
     {
+     "title": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)",
+     "link": "https://www.techmeme.com/261204/p2#a261204p2",
+     "pubDate": "Fri, 04 Dec 2026 00:45:01 -0500",
+     "summary": "Maggie Eastland / Bloomberg : Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package &nbsp; &mdash;&nbsp; Congress is moving closer to passing tougher restrictions on sales of Nvidia Corp.'s art",
+     "source": "Techmeme",
+     "zh": "Sources: US Congress nears tighter AI chip and chipmaking tool export rules for China, as Sen. Tim Scott backs adding three bills to a must-pass defense package (Maggie Eastland/Bloomberg)"
+    },
+    {
+     "title": "墨西哥独立站清关要 RFC，平台新规后我的税号信息该怎么合规填？",
+     "link": "https://www.baijing.cn/question/639157",
+     "pubDate": "Fri, 04 Dec 2026 05:41:35 +0000",
+     "summary": "做墨西哥独立站卖手机配件，起量中，月订单约 4000 单，团队 8 人。最近一次规则变化后，清关和税务信息要求更严，我们原先用消费者个人 RFC 走清关，结果一批 120 单被卡在海关，平均清关时长从 3 天拖到 9 天，退款率涨到 7%。已经试过让物流商代填 RFC、也试过在结账页加 RFC 选填字段，但用户填错率高，卡在“独立站结账页到底该强制还是选填 RFC”这一步。想请教同样做墨西哥独立站的同行：你们现在结账页的 RFC 字段是怎么设计的，判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "墨西哥独立站清关要 RFC，平台新规后我的税号信息该怎么合规填？"
+    },
+    {
+     "title": "多个三星级牌子被“退货”，酒店老板为啥不“追星\"了?",
+     "link": "https://www.tmtpost.com/8228377.html",
+     "pubDate": "Fri, 04 Dec 2026 13:37:55 +0800",
+     "summary": "不拼星级之后，酒店拼什么？",
+     "source": "钛媒体",
+     "zh": "多个三星级牌子被“退货”，酒店老板为啥不“追星\"了?"
+    },
+    {
+     "title": "黄仁勋质询后，英伟达芯片出口政策的4个明确走向",
+     "link": "https://www.huxiu.com/article/4910886.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 13:28:33 +0800",
+     "summary": "本文来自微信公众号： 安可有话说 ，作者：Anchor&nbsp;hyj 一场原本被外界当作\"查私德、查合规\"的质询，最终照出的却是美国芯片管制真实的运行方式。把时间线捋清，把企业动作、行政规则与立法进程分开来看，四个走向其实已经相当清晰——只是它们和最初流传的版本，有几处关键出入。 一、合规架构已经落地，而且抢在质询之前 先把因果摆正。英伟达的合规升级发生在12月1日众议院闭门质询之前，是公司主动自证，而不是被问完才补的功课。 11月30日，英伟达宣布新设首席合规官，同时向CEO和董事会汇报，目前正在物色外部人选；新设首席安全官，直接向黄仁勋汇报；另设全球情报与国家安全副总裁。更早的11月1",
+     "source": "虎嗅",
+     "zh": "黄仁勋质询后，英伟达芯片出口政策的4个明确走向"
+    },
+    {
      "title": "TikTok Shop 美国站达人邀约，本地化素材的接受度差异怎么判断？",
      "link": "https://www.baijing.cn/question/639156",
      "pubDate": "Fri, 04 Dec 2026 05:15:14 +0000",
@@ -1807,14 +1831,6 @@
      "summary": "万亿冰雪经济，冰火两重天。",
      "source": "钛媒体",
      "zh": "万亿冰雪经济引爆A股，造雪机订单排到2029年，百亿牛股却赚不到钱?"
-    },
-    {
-     "title": "供给修复变慢，下一轮商品周期的逻辑变了",
-     "link": "https://www.tmtpost.com/8227344.html",
-     "pubDate": "Fri, 04 Dec 2026 12:58:32 +0800",
-     "summary": "供给弹性下降，或将重塑大宗商品的周期与定价逻辑。",
-     "source": "钛媒体",
-     "zh": "供给修复变慢，下一轮商品周期的逻辑变了"
     },
     {
      "title": "国产抗日 FPS 游戏《烽火十四》公布 12 分钟实机演示视频",
@@ -1892,7 +1908,7 @@
      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
      "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
      "pubDate": "Fri, 04 Dec 2026 04:17:06 +0000",
-     "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 36 # Comments: 0",
+     "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 43 # Comments: 0",
      "source": "Hacker News",
      "zh": "Memtest86 v9.10 adds NUMA support for multi-socket servers"
     },
@@ -1900,7 +1916,7 @@
      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
      "pubDate": "Fri, 04 Dec 2026 04:14:12 +0000",
-     "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 26 # Comments: 13",
+     "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 35 # Comments: 23",
      "source": "Hacker News",
      "zh": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\""
     },
@@ -1937,14 +1953,6 @@
      "zh": "TikTok Shop 日本直播选品，物流时效和回款周期怎么算进选品模型？"
     },
     {
-     "title": "十年仇怨与一生的死敌：起底硅谷最邪乎的万亿巨头 Anthropic（三）",
-     "link": "https://www.huxiu.com/article/4910857.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 12:01:14 +0800",
-     "summary": "本文来自微信公众号： 无限研究所 ，作者：无限研究所，头图来自：AI生成 席卷全球的人工智能浪潮开始于一场乌龙。 2022 年 11 月中旬，OpenAI 听到风声，说 Anthropic 已经在秘密测试聊天机器人，很快就要对外发布了。 Sam Altman 和一众高管慌了神，OpenAI 原来打算把 GPT-4 再打磨打磨，到第二年初再推出聊天产品。要是真被 A\\ 这帮&ldquo;叛徒&rdquo;抢了风头，那可丢人丢大发了。于是当即下令死磕进度，在两周之内，把已经完成的 GPT-3.5 模型套上聊天界面，强行上线发布。 11 月 30 日，仓促上阵的 ChatGPT 意外出圈，引爆了这一",
-     "source": "虎嗅",
-     "zh": "十年仇怨与一生的死敌：起底硅谷最邪乎的万亿巨头 Anthropic（三）"
-    },
-    {
      "title": "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize post-quantum security, saying it has been \"preparing for years\" and upgrades are \"underway\" (Lloyd Lee/Business Insider)",
      "link": "https://www.techmeme.com/261203/p71#a261203p71",
      "pubDate": "Thu, 03 Dec 2026 22:55:01 -0500",
@@ -1959,22 +1967,6 @@
      "summary": "我们做消费电子配件，主推充电宝和车载支架，团队 6 人，去年底开始铺 Jumia 沙特和阿联酋两个站，目前月销刚过 3 万美元。产品图一开始直接用了国内拍的棚拍图，白底加参数标签，沙特站点击率只有 0.8% 左右。后来找本地摄影师重拍，加了穿白袍的模特手持场景，文案换成阿拉伯语加英文双语，结果点击率反而掉到 0.5%，加购率也没起来。我们试过调整主图顺序、换价格标签样式、把参数图挪到第二张，都没什么改善。现在卡在不知道该按沙特本地审美重做整套素材，还是先小批量测阿联酋站的反应再决定投入。想问问在中东做 Jumia 的同行，判断一套素材能不能在沙特跑起来，你们看的是哪几个具体指标？",
      "source": "白鲸出海",
      "zh": "Jumia 沙特站素材本地化后点击率反降，中东买家到底吃什么内容？"
-    },
-    {
-     "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
-     "link": "https://www.techmeme.com/261203/p70#a261203p70",
-     "pubDate": "Thu, 03 Dec 2026 22:25:05 -0500",
-     "summary": "Wall Street Journal : Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter &nbsp; &mdash;&nbsp; The company ended November with $50 billion in a measure of annualized revenue, roughly where it ",
-     "source": "Techmeme",
-     "zh": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)"
-    },
-    {
-     "title": "德国独立站红人营销单条CPA 38欧，是继续加预算还是换渠道？",
-     "link": "https://www.baijing.cn/question/639151",
-     "pubDate": "Fri, 04 Dec 2026 03:17:16 +0000",
-     "summary": "德国独立站做家居香氛，团队5人，月投放预算1.2万欧，起量阶段。上季度在Instagram和TikTok找了12个德语中小红人做佣金+固定费合作，总花费约9600欧，带回约250单，折算CPA 38欧，而同期Google Shopping的CPA只有21欧。红人视频的自然播放和收藏数据看着不错，但站内加购转化只有1.8%，落地页也换过两版、加了德语尺码和退换说明，没明显起色。现在纠结的是：这38欧的CPA在德国红人渠道算正常水位，还是我们的选人/佣金结构有问题？判断该继续加预算还是把预算挪回搜索，看哪个指标？",
-     "source": "白鲸出海",
-     "zh": "德国独立站红人营销单条CPA 38欧，是继续加预算还是换渠道？"
     }
    ]
   },
@@ -2233,60 +2225,92 @@
    "total": 13,
    "items": [
     {
+     "title": "中科蓝讯、华宝新能等成立聚源恒芯创投基金",
+     "link": "http://finance.eastmoney.com/news/11134,202612043947573594.html",
+     "pubDate": "Fri, 04 Dec 2026 13:41:56 +0800",
+     "summary": "企查查APP显示，近日，聚源恒芯（深圳）创业投资基金合伙企业（有限合伙）成立，经营范围包含：以私募基金从事股权投资、投资管理、 资产管理 等活动。企查查股权穿透显示，该企业由 中科蓝讯 、 华宝新能 等共同出资。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "中科蓝讯、华宝新能等成立聚源恒芯创投基金"
+    },
+    {
+     "title": "菲律宾经济部长：此前制约增长的因素正开始缓解",
+     "link": "http://finance.eastmoney.com/news/1351,202612043947573444.html",
+     "pubDate": "Fri, 04 Dec 2026 13:39:55 +0800",
+     "summary": "菲律宾经济部长：此前制约增长的因素正开始缓解。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "菲律宾经济部长：此前制约增长的因素正开始缓解"
+    },
+    {
+     "title": "铜箔/覆铜板板块震荡走弱 德福科技跌超10%",
+     "link": "http://finance.eastmoney.com/news/11215,202612043947573089.html",
+     "pubDate": "Fri, 04 Dec 2026 13:39:55 +0800",
+     "summary": "铜 箔/覆 铜 板板块震荡走弱， 德福科技 跌超10%， 宝鼎科技 、 方邦股份 、 铜冠铜箔 、 沃格光电 、 超声电子 等跟跌。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "铜箔/覆铜板板块震荡走弱 德福科技跌超10%"
+    },
+    {
+     "title": "电子元器件板块午后继续下跌 天孚通信、德科立跌超9%",
+     "link": "http://finance.eastmoney.com/news/11215,202612043947572942.html",
+     "pubDate": "Fri, 04 Dec 2026 13:39:00 +0800",
+     "summary": "电子 元器件板块午后继续下跌， 联特科技 跌超10%、 天孚通信 、 德科立 跌超9%。 中际旭创 、 光库科技 等跟跌。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "电子元器件板块午后继续下跌 天孚通信、德科立跌超9%"
+    },
+    {
+     "title": "现货白银日内跌幅扩大至5% 报43.58美元/盎司",
+     "link": "http://finance.eastmoney.com/news/1362,202612043947572889.html",
+     "pubDate": "Fri, 04 Dec 2026 13:38:07 +0800",
+     "summary": "现货 白银 日内跌幅扩大至5%，报43.58美元/盎司。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "现货白银日内跌幅扩大至5% 报43.58美元/盎司"
+    },
+    {
+     "title": "港股AI算力硬件股跌幅扩大 长飞光纤光缆跌超12%",
+     "link": "http://finance.eastmoney.com/news/11219,202612043947572771.html",
+     "pubDate": "Fri, 04 Dec 2026 13:36:30 +0800",
+     "summary": "港股AI算力硬件股午后跌幅扩大，截至发稿 长飞光纤光缆 (06869.HK)跌12.07%， 建滔积层板 (01888.HK)跌9.13%， 建滔集团 (00148.HK)跌7.99%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "港股AI算力硬件股跌幅扩大 长飞光纤光缆跌超12%"
+    },
+    {
+     "title": "Wall Street set to open lower after new AI fears spook investors",
+     "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 05:35:18 GMT",
+     "summary": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers",
+     "source": "Financial Times",
+     "zh": "Wall Street set to open lower after new AI fears spook investors"
+    },
+    {
+     "title": "Cheetah Mobile Non-GAAP EPADS of $0.34, revenue of $35.94M",
+     "link": "https://seekingalpha.com/news/4679415-cheetah-mobile-non-gaap-epads-of-034-revenue-of-3594m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 00:34:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cheetah Mobile Non-GAAP EPADS of $0.34, revenue of $35.94M"
+    },
+    {
      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-     "pubDate": "Fri, 04 Dec 2026 05:26:39 GMT",
+     "pubDate": "Fri, 04 Dec 2026 05:34:09 GMT",
      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
      "source": "CNBC",
      "zh": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise"
     },
     {
-     "title": "亚华电子：截至11月30日最新股东户数9740户，较上期增加0.46%",
-     "link": "http://stock.eastmoney.com/news/11111,202612043947557184.html",
-     "pubDate": "Fri, 04 Dec 2026 13:22:45 +0800",
-     "summary": "亚华电子 最新披露数据显示，截至11月30日公司股东户数为9740户，较上期(2026年11月20日) 增加45户，增幅为0.46% 。户均持有流通股数量 由上期的1.06万股下降至1.05万股， 户均持股金额 由上期的21.36万元增加至24.48万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
-     "source": "东方财富股票",
-     "zh": "亚华电子：截至11月30日最新股东户数9740户，较上期增加0.46%"
+     "title": "ServiceTitan forecasts FY 2027 revenue of $1.152B-$1.154B as Max enrolled locations target rises to nearly 800",
+     "link": "https://seekingalpha.com/news/4679414-servicetitan-forecasts-fy-2027-revenue-of-1_152b-1_154b-as-max-enrolled-locations-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 00:33:21 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ServiceTitan forecasts FY 2027 revenue of $1.152B-$1.154B as Max enrolled locations target rises to nearly 800"
     },
     {
-     "title": "科思股份：截至11月30日最新股东户数1.92万户，较上期减少1.03%",
-     "link": "http://stock.eastmoney.com/news/11111,202612043947557080.html",
-     "pubDate": "Fri, 04 Dec 2026 13:22:45 +0800",
-     "summary": "科思股份 最新披露数据显示，截至11月30日公司股东户数为1.92万户，较上期(2026年11月20日) 减少200户，降幅为1.03% 。户均持有流通股数量 由上期的2.37万股上升至2.39万股， 户均持股金额 由上期的23.46万元增加至23.80万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
-     "source": "东方财富股票",
-     "zh": "科思股份：截至11月30日最新股东户数1.92万户，较上期减少1.03%"
-    },
-    {
-     "title": "【调研快报】农产品接待中金公司等8家机构调研",
-     "link": "http://stock.eastmoney.com/news/11064,202612043947556980.html",
-     "pubDate": "Fri, 04 Dec 2026 13:22:45 +0800",
-     "summary": "农产品 12月4日公告称， 12月2日至12月3日 接待 中金公司 等8家机构 调研。 接待人员包括董事会秘书 江疆,董事会办公室 谢智恒。 公司就以下问题进行了回复： 一、公司基本情况介绍 公司深耕 农产品 流通行业37年,以“致力美好生活”为使命,锚定“ 农产品 全产业链 综合 交易服务商”定位,在深圳、北京、上海、广州、天津、成都、西安、长沙、南昌、南宁等20余个大中城市投资了36个实体 物流 园,实现华南、华北、华东、华中和西南等区域多个重要流通枢纽广泛覆盖,形成国内... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布",
-     "source": "东方财富股票",
-     "zh": "【调研快报】农产品接待中金公司等8家机构调研"
-    },
-    {
-     "title": "马斯克被曝400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一",
-     "link": "http://finance.eastmoney.com/news/1355,202612043947557393.html",
-     "pubDate": "Fri, 04 Dec 2026 13:21:53 +0800",
-     "summary": "央视财经12月4日消息，据了解，美国企业家马斯克旗下 半导体 制造项目Terafab方面正在接洽 阿斯麦 ，洽购最多约100台极紫外（EUV） 光刻机 。按每台约4亿美元估算，潜在订单规模高达400亿美元。若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一。 Terafab是马斯克旗下 特斯拉 与 SpaceX 推进的大型 半导体 制造项目，旨在建设超大规模芯片工厂，支撑自动驾驶、Optimus 机器人 以及太空轨道算力需求，该项目目前仍处于创立早期阶段，最终目标是把AI算力年产能提升至1太瓦（TW），并计划将掩模版制作、光刻、 先进封装 与测试等环节整合在同一体系中，试图把芯片设计周",
-     "source": "东方财富股票",
-     "zh": "马斯克被曝400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一"
-    },
-    {
-     "title": "学子在深比“AI+建筑” 同答“建好房”",
-     "link": "http://finance.eastmoney.com/news/11362,202612043947557753.html",
-     "pubDate": "Fri, 04 Dec 2026 13:21:46 +0800",
-     "summary": "中新网深圳12月4日电 (记者索有为) 记者4日获悉， 第七届全国土木类高校学生骨干论坛暨首届“海之子”杯 AI智能体 挑战计划全国总决选 日前在深圳龙岗鸣金。 该计划于6月通过“学习强国”平台启动，面向全球吸引 188所高校952支队伍、2300名学生 报名。14所高校校内选拔及组委会线上评审，28支队伍晋级全国总决选。 该计划以 “智能向善科技赋能” 为主题，企业提供真实工程场景，选手从一线需求出发设计方案，作品覆盖工程管理、施工运营、安全预警、成本管控、组织治理及产业工人服务等方向，推动土木学科与 人工智能 深度交叉融合，探索校企协同育人新路径，由东南大学、 中国建筑国际 集团联合主办。",
-     "source": "东方财富股票",
-     "zh": "学子在深比“AI+建筑” 同答“建好房”"
-    },
-    {
-     "title": "百胜智能：截至11月30日最新股东户数1.10万户，较上期增加0.01%",
-     "link": "http://stock.eastmoney.com/news/11111,202612043947556221.html",
-     "pubDate": "Fri, 04 Dec 2026 13:21:45 +0800",
-     "summary": "百胜智能 最新披露数据显示，截至11月30日公司股东户数为1.10万户，较上期(2026年11月20日) 增加1户，增幅为0.01% 。户均持有流通股数量 为7873股， 户均持股金额 由上期的8.33万元增加至9.18万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "百胜智能：截至11月30日最新股东户数1.10万户，较上期增加0.01%"
+     "title": "Omnicom declares $0.80 dividend",
+     "link": "https://seekingalpha.com/news/4679412-omnicom-declares-080-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 00:26:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Omnicom declares $0.80 dividend"
     },
     {
      "title": "Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low",
@@ -2295,6 +2319,14 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low"
+    },
+    {
+     "title": "OpenAI增长失速！11月营收未达内部目标 IPO估值岌岌可危？",
+     "link": "http://stock.eastmoney.com/news/1416,202612043947555710.html",
+     "pubDate": "Fri, 04 Dec 2026 13:18:26 +0800",
+     "summary": "据知情人士透露，OpenAI 四季度营收进度不及内部目标，在当前筹备潜在上市的关键阶段，公司财务压力进一步上升。 11月营收增速未达内部预期 知情人士透露，今年11月，OpenAI其 年化营收为500亿美元 ，和两个月前基本持平，较公司本季度内部预期 低近20% 。 报道称，营收增长停滞，部分源于新模型GPT-6.2市场反响不及预期。 OpenAI使用一套年化口径衡量增长：把活跃订阅收入，结合近期产品使用情况推算全年收入。公司CFO 萨拉弗里尔此前在11月的采访中曾表示，受益于企业业务规模翻倍，公司三季度末年化营收已经接近500亿美元。 然而，自三季度结束之后，无论是个人用户还是企业客户，付费",
+     "source": "东方财富资讯",
+     "zh": "OpenAI增长失速！11月营收未达内部目标 IPO估值岌岌可危？"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2337,12 +2369,12 @@
      "zh": "Skydance said to plan broad layoffs after Warner Bros. merger, targets over $6B in cost savings"
     },
     {
-     "title": "Samsara expects Q4 revenue $547M-$549M as it signals a $600M deferred tax benefit",
-     "link": "https://seekingalpha.com/news/4679410-samsara-expects-q4-revenue-547m-549m-as-it-signals-a-600m-deferred-tax-benefit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 00:07:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Samsara expects Q4 revenue $547M-$549M as it signals a $600M deferred tax benefit"
+     "title": "茅台重返1500！白酒或迎三重共振 小摩看多至1800",
+     "link": "http://finance.eastmoney.com/news/11139,202612043947545346.html",
+     "pubDate": "Fri, 04 Dec 2026 13:00:26 +0800",
+     "summary": "白酒 板块周五逆势拉升，截至午间收盘， 金徽酒 涨停， 古井贡酒 、 山西汾酒 等跟涨。龙头股 贵州茅台 涨超1%，股价 重返1500整数关口上方 。 消息面上，飞天茅台零售均价小涨。据新浪财经“酒价内参”数据显示， 飞天茅台的零售均价小涨1元至1751元 ，自阶段低点回升；茅台1935上涨1元至681元，两连阳小步快行走出低谷；精品茅台零售均价维持在2369元，与i茅台2359元的放量供应定价仍相差10元。 贵州茅台 近期披露《2026年中期利润分配方案公告》， 每股派现25.6元（含税）、总额320.02亿元（含税） ，占2026年上半年归母净利润72%左右。此次中期分红创开启中期分红以来",
+     "source": "东方财富资讯",
+     "zh": "茅台重返1500！白酒或迎三重共振 小摩看多至1800"
     },
     {
      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
@@ -2369,44 +2401,12 @@
      "zh": "The incredible inefficiency of global trade"
     },
     {
-     "title": "Friday's Economic Calendar",
-     "link": "https://seekingalpha.com/news/4679135-fridays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Friday's Economic Calendar"
-    },
-    {
      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
      "link": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
      "pubDate": "Fri, 04 Dec 2026 04:57:36 GMT",
      "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
      "source": "CNBC",
      "zh": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says"
-    },
-    {
-     "title": "Wall Street set to open lower after new AI fears spook investors",
-     "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 04:53:58 GMT",
-     "summary": "Asian markets go into reverse with OpenAI investor SoftBank one of the biggest fallers",
-     "source": "Financial Times",
-     "zh": "Wall Street set to open lower after new AI fears spook investors"
-    },
-    {
-     "title": "Anthropic set to join Nasdaq-100 index in December 21 reconstitution",
-     "link": "https://seekingalpha.com/news/4679401-anthropic-set-to-join-nasdaq-100-index-in-december-21-reconstitution?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 23:53:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Anthropic set to join Nasdaq-100 index in December 21 reconstitution"
-    },
-    {
-     "title": "短剧刹车：红果一天仅上线500部AI剧，广电总局首次将“同质化”单列为治理重点",
-     "link": "http://www.eeo.com.cn/2026/1204/1112953.shtml",
-     "pubDate": "Fri, 04 Dec 2026 12:52:32 +0800",
-     "summary": "本文来源：时代财经 作者：赵薇 白金蕾 12月2日晚，刘心（化名）发现在红果短剧追更的《侯门春锁》下架了。 剧集讲述的是嫂子和小叔子恋爱的故事。刘心发现，不仅在播的短剧下架，预约记录里30部短剧里12部已无法显示。 据时代财经统计，12月2日红果上线约500部AI剧、漫剧，相比DataEye统计的一季度红果日均上新漫剧约2000部的数量，已大幅下降。 此前一天，国家广播电视总局（下称“广电总局”）召开...",
-     "source": "经济观察网",
-     "zh": "短剧刹车：红果一天仅上线500部AI剧，广电总局首次将“同质化”单列为治理重点"
     },
     {
      "title": "AI编程独角兽Cognition完成新一轮融资，3个月内估值从480亿飙至780亿美元",
@@ -2433,44 +2433,36 @@
      "zh": "不止于“发电”！美国两党罕见达成共识，万亿级基建投资大幕拉开"
     },
     {
-     "title": "德银“算命”：AI“见顶之日”是“2028年5月1日”！",
-     "link": "https://wallstreetcn.com/articles/3787341",
-     "pubDate": "Fri, 04 Dec 2026 11:56:20 +0800",
-     "summary": "12月2日，德意志银行的一项长期研究给出了一个具体到日子的判断： 如果历史中位数精确重演，AI相关股票相对大盘的见顶时间是2028年5月1日，即ChatGPT发布后第5.42年；此后到2032年，这些股票将回吐一半的相对涨幅。 该行追踪19项通用目的技术。结果显示前沿技术股票整体未跑赢大盘，但IT类创新在起飞后头五年中位数每年跑赢10%至28%，相对收益峰值出现在起飞后5.42年，随后十年内回吐一半。而AI当前走势与IT路径高度接近，异常之处在于敞口规模超过铁路以来任何一项技术。 历史规律：涨五年，然后还回去一半 这份题为《从铁路到AI：创新与股票200年》的研究由德银全球宏观与主题研究主管J",
-     "source": "华尔街见闻",
-     "zh": "德银“算命”：AI“见顶之日”是“2028年5月1日”！"
+     "title": "营收增长失速！OpenAI 11月年化收入500亿美元 比预期少20%",
+     "link": "http://finance.eastmoney.com/news/1344,202612043947540713.html",
+     "pubDate": "Fri, 04 Dec 2026 12:33:37 +0800",
+     "summary": "OpenAI的营收增长失去速度，其11月年化收入维持在500亿美元，较第四季度内部预期低近20%。这一财务表现使其在筹备潜在上市之际，面临着改善财务状况的巨大压力。 据《华尔街日报》12月3日报道，导致销售放缓的主要原因是最新模型GPT-6.2的市场反响平淡。知情人士透露，自第三季度末以来，无论是消费者还是企业用户，其支出增长均未达到公司预期，导致11月的年化收入与两个月前相比几乎没有增长。 这一意外失速加剧了投资者对OpenAI财务状况的担忧，并可能打乱其明年的上市计划。在当前公开市场对 人工智能 交易情绪波动的背景下，OpenAI高昂的算力成本以及落后于竞争对手 Anthropic 的盈利",
+     "source": "东方财富资讯",
+     "zh": "营收增长失速！OpenAI 11月年化收入500亿美元 比预期少20%"
     },
     {
-     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-     "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-     "pubDate": "Fri, 04 Dec 2026 01:49:17 GMT",
-     "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
-     "source": "CNBC",
-     "zh": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
+     "title": "亚太市场突现大调整！宽基ETF再度异动 发生了什么？",
+     "link": "http://finance.eastmoney.com/news/11822,202612043947535570.html",
+     "pubDate": "Fri, 04 Dec 2026 12:15:34 +0800",
+     "summary": "12月4日上午，全球股市突然集体跳水，韩国KOSPI指数由涨近3%转跌超3%，日经225指数跌2%；美股指数 期货 走低， 纳斯达克 100指数 期货 跌超2%。 A股早盘亦冲高回落，沪指半日跌0.62%，创业板指跌1.72%，报2422.09点；得益于部分宽基ETF再度放量， 科创50指数最后5分钟直线翻红 ，涨0.36%。 盘面上，AI硬件链领跌： 天孚通信 跌5.89%， 中际旭创 、 新易盛 均跌2.8%； 宁德时代 跌2.03%； 中芯国际 微跌0.25%， 中微公司 逆势上涨2.48%。与之相对，消费权重 贵州茅台 逆势上涨1.44%，重回1500元关口上方——避险情绪下， 资金向",
+     "source": "东方财富资讯",
+     "zh": "亚太市场突现大调整！宽基ETF再度异动 发生了什么？"
     },
     {
-     "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
-     "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 01:02:35 GMT",
-     "summary": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
-     "source": "Financial Times",
-     "zh": "Six crucial moments from Nvidia chief Huang’s Senate testimony"
+     "title": "亚太市场突现大调整！发生了什么？",
+     "link": "http://finance.eastmoney.com/news/1344,202612043947535615.html",
+     "pubDate": "Fri, 04 Dec 2026 12:13:43 +0800",
+     "summary": "突然跳水！ 12月4日早上，亚太市场一度冲高，但上午10点过后突然跳水。韩国股指由上涨3%至一度下跌超2%。日经指数亦显著跳水。A股和港股跟随走弱。值得关注的是，纳指 期货 持续杀跌，跌幅扩大至近2%的水平。那么，究竟发生了什么？ 分析人士认为，一方面可能是AI预期再度生变。同样是今天早上10点左右，一则关于OpenAI盈利的消息开始传播。据华尔街日报报道，OpenAI正落后于其设定的第四季度内部营收目标，这使其在潜在的IPO之前面临着更大的财务改善压力。知情人士透露，自第三季度末以来，这家ChatGPT开发商在提振销售额方面一直举步维艰，这在很大程度上是因为其最新模型GPT-6.2反响平平。",
+     "source": "东方财富资讯",
+     "zh": "亚太市场突现大调整！发生了什么？"
     },
     {
-     "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
-     "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 00:15:31 GMT",
-     "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
-     "source": "Financial Times",
-     "zh": "OpenAI and Anthropic disclosures triggered US encryption warning"
-    },
-    {
-     "title": "Fed finalises rule for FedNow cross-border payments",
-     "link": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 04 Dec 2026 00:01:00 GMT",
-     "summary": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
-     "source": "Finextra",
-     "zh": "Fed finalises rule for FedNow cross-border payments"
+     "title": "在IPO两周后 Anthropic确认将于12月21日加入纳斯达克100指数",
+     "link": "http://stock.eastmoney.com/news/11228,202612043947533351.html",
+     "pubDate": "Fri, 04 Dec 2026 11:56:46 +0800",
+     "summary": "在IPO两周后， Anthropic 确认将快速加入 纳斯达克 100指数，作为该基准指数每年12月调整的一部分。 纳斯达克 交易所周四表示， Anthropic 将在本月加入该指数，变更将在12月21日生效。本次纳入依据的是指数方法论中的\" 快速入选 \"条款，该条款为满足资格要求的新上市公司提供了一条加速纳入的通道。 纳斯达克 将于12月11日（下周五）收市后公布年度12月调整的完整结果。纳斯达克100指数追踪在纳斯达克上市的100家最大非金融类公司，全球超过200款投资产品与该基准指数挂钩，管理的资产规模超过 8000亿美元 。 这意味着在加入该指数后， Anthropic 可能从追踪该指",
+     "source": "东方财富资讯",
+     "zh": "在IPO两周后 Anthropic确认将于12月21日加入纳斯达克100指数"
     }
    ]
   },

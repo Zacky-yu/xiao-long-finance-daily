@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 05:32:07",
+ "generated_at": "2026/12/5 05:52:12",
  "recent_days": 7,
  "industries": [
   {
@@ -1290,6 +1290,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+     "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+     "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
+     "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC), before tilting into a northeasterly trajectory and accelerating to more than 20 times the speed of sound, powering its payloads to their destination orbits. Along with the tw",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
+    },
+    {
+     "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
+     "pubDate": "Fri, 04 Dec 2026 21:44:57 +0000",
+     "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+     "source": "Space.com",
+     "zh": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous"
+    },
+    {
      "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
      "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
      "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
@@ -1370,14 +1386,6 @@ window.INDUSTRY_DATA = {
      "zh": "Varda’s Prescription for Growth, From CEO Will Bruey"
     },
     {
-     "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
-     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
-     "pubDate": "Fri, 04 Dec 2026 13:41:46 +0000",
-     "summary": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
-     "source": "Space.com",
-     "zh": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)"
-    },
-    {
      "title": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
      "link": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
      "pubDate": "Fri, 04 Dec 2026 08:00:00 +0000",
@@ -1402,12 +1410,12 @@ window.INDUSTRY_DATA = {
      "zh": "Major Storm Soaks Southern California"
     },
     {
-     "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+     "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
      "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
      "pubDate": "Fri, 04 Dec 2026 01:38:38 +0000",
      "summary": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
      "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral"
+     "zh": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral"
     },
     {
      "title": "ICON is Producing and Selling Simulated Moon Dust",
@@ -1520,14 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
      "source": "Spaceflight Now",
      "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     }
    ]
   },
@@ -1746,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of \"low-effort music\" that is pulling \"money away from human artists\" (Anna Nicolaou/Financial Times)",
+     "link": "https://www.techmeme.com/261204/p35#a261204p35",
+     "pubDate": "Fri, 04 Dec 2026 16:45:02 -0500",
+     "summary": "Anna Nicolaou / Financial Times : YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of &ldquo;low-effort music&rdquo; that is pulling &ldquo;money away from human artists&rdquo; &nbsp; &mdash;&nbsp; Platform says &lsquo;low-effort music&rsquo; has been drawing mo",
+     "source": "Techmeme",
+     "zh": "YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of \"low-effort music\" that is pulling \"money away from human artists\" (Anna Nicolaou/Financial Times)"
+    },
+    {
+     "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
+     "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+     "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 8 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken"
+    },
+    {
      "title": "India clarifies its rules for overseas investors&apos; tax claims, after Tiger Global lost a Supreme Court case over the sale of its $1.6B Flipkart stake in January (Jagmeet Singh/TechCrunch)",
      "link": "https://www.techmeme.com/261204/p34#a261204p34",
      "pubDate": "Fri, 04 Dec 2026 16:15:01 -0500",
@@ -1760,6 +1776,14 @@ window.INDUSTRY_DATA = {
      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
      "source": "Ars Technica",
      "zh": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing"
+    },
+    {
+     "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+     "link": "https://offlaneai.com/",
+     "pubDate": "Fri, 04 Dec 2026 20:58:12 +0000",
+     "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expens",
+     "source": "Hacker News",
+     "zh": "Show HN: AI tools that run in browser via WebGPU with no uploads"
     },
     {
      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
@@ -1834,18 +1858,10 @@ window.INDUSTRY_DATA = {
      "zh": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report"
     },
     {
-     "title": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)",
-     "link": "https://www.techmeme.com/261204/p29#a261204p29",
-     "pubDate": "Fri, 04 Dec 2026 14:35:37 -0500",
-     "summary": "Bloomberg : Internal memo: OpenAI plans to shift from user numbers to &ldquo;time-discounted revenue&rdquo; as its north star ahead of its IPO, asks staff to focus on growing revenue &nbsp; &mdash;&nbsp; OpenAI is pushing staff to prioritize efforts that grow revenue in the near-term rather than on ",
-     "source": "Techmeme",
-     "zh": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)"
-    },
-    {
      "title": "C64 3D first person game written in assembly by an LLM",
      "link": "https://github.com/needlestack/lest-c64",
      "pubDate": "Fri, 04 Dec 2026 19:33:25 +0000",
-     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 49 # Comments: 15",
+     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 53 # Comments: 18",
      "source": "Hacker News",
      "zh": "C64 3D first person game written in assembly by an LLM"
     },
@@ -1853,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Measuring model capabilities for pacing the frontier",
      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
      "pubDate": "Fri, 04 Dec 2026 19:32:35 +0000",
-     "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 58 # Comments: 20",
+     "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 64 # Comments: 21",
      "source": "Hacker News",
      "zh": "Measuring model capabilities for pacing the frontier"
     },
@@ -1861,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
      "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
      "pubDate": "Fri, 04 Dec 2026 19:23:31 +0000",
-     "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 15 # Comments: 1",
+     "summary": "Article URL: https://amiga-news.de/en/news/AN-2026-12-00023-EN.html Comments URL: https://news.ycombinator.com/item?id=50765576 Points: 16 # Comments: 1",
      "source": "Hacker News",
      "zh": "Hafenbaron – an economic simulation in the style of 'Ports of Call'"
     },
@@ -1869,17 +1885,9 @@ window.INDUSTRY_DATA = {
      "title": "Who Is Accountable for the Acts of AI Systems?",
      "link": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
      "pubDate": "Fri, 04 Dec 2026 19:20:57 +0000",
-     "summary": "Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 17 # Comments: 11",
+     "summary": "Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 20 # Comments: 15",
      "source": "Hacker News",
      "zh": "Who Is Accountable for the Acts of AI Systems?"
-    },
-    {
-     "title": "Show HN: Plastic disk force chain simulator",
-     "link": "https://forcechains.jkool.dev/",
-     "pubDate": "Fri, 04 Dec 2026 19:15:57 +0000",
-     "summary": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile. Comm",
-     "source": "Hacker News",
-     "zh": "Show HN: Plastic disk force chain simulator"
     },
     {
      "title": "美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里",
@@ -1888,14 +1896,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中谭，原文标题：《美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里》 12月3日，Cloudflare首席执行官马修·普林斯在X上说，别忽视这件事，也别低估它。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家联署，呼吁尽快迁到后量子密码标准。此前一天，美国国家安全局的公告已经发出，要求国家安全系统的运营方立即加速。 威胁叙事已经很多。过去一周，中文平台上的报道多在讲同一件事：AI让破译密码的时间表提前了，换锁不能再等。这些稿子讲的是谁在推动迁移，没有讲成本记在谁的账上。 还有一本账没人算：换",
      "source": "虎嗅",
      "zh": "美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里"
-    },
-    {
-     "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-     "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-     "pubDate": "Fri, 04 Dec 2026 18:28:08 +0000",
-     "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 85 # Comments: 14",
-     "source": "Hacker News",
-     "zh": "Darling: Steam, WebKit and the Road to Mac OS 9"
     },
     {
      "title": "The European Space Agency is seeking its own human spaceflight program",
@@ -1994,6 +1994,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates",
+     "link": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
+     "pubDate": "Fri, 04 Dec 2026 21:40:00 +0000",
+     "summary": "Rolling out now, the latest Google Health update, v5.14, is bringing some overdue updates to the “Today” dashboard as well as the ability to easily search for parts of the app you want to use. more…",
+     "source": "9to5Google",
+     "zh": "Google Health 5.14 update rolling out with search function, ‘Today’ updates"
+    },
+    {
+     "title": "Three new Apple Home Collection accessories now available to order",
+     "link": "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order/",
+     "pubDate": "Fri, 04 Dec 2026 21:37:31 +0000",
+     "summary": "In October, Apple announced the Apple Home Collection curated set of smart home accessories developed in partnership with LG and Schneider. The first of those products went up for order last month, and now three more are available for the first time. more…",
+     "source": "9to5Mac",
+     "zh": "Three new Apple Home Collection accessories now available to order"
+    },
+    {
      "title": "Fujifilm hints at 180MP for GFX medium format",
      "link": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
      "pubDate": "Fri, 04 Dec 2026 21:25:37 +0000",
@@ -2034,12 +2050,12 @@ window.INDUSTRY_DATA = {
      "zh": "Grok Bot adding Apple Health integration in latest update"
     },
     {
-     "title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones",
+     "title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here’s what’s new",
      "link": "https://www.androidauthority.com/android-18-beta-1-3743142/",
      "pubDate": "Fri, 04 Dec 2026 20:43:46 +0000",
      "summary": "Who bet on this one showing up before the end of the year?",
      "source": "Android Authority",
-     "zh": "Android 18 Beta 1 makes a surprise early debut for Pixel phones"
+     "zh": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here’s what’s new"
     },
     {
      "title": "CarPlay gains a new app in an uncommon category",
@@ -2120,14 +2136,6 @@ window.INDUSTRY_DATA = {
      "summary": "Check out the canceled HTC Pixel 2 XL that never made it to market.",
      "source": "Android Authority",
      "zh": "Here’s a rare look at the prototype Pixel 2 XL HTC made"
-    },
-    {
-     "title": "HomeKit Weekly: SwitchBot’s Permanent Outdoor Lights bring Matter and real white LEDs to the outside of your house",
-     "link": "https://9to5mac.com/2026/12/04/switchbots-permanent-outdoor-lights-bring-matter-and-real-white-leds-to-the-outside-of-your-house/",
-     "pubDate": "Fri, 04 Dec 2026 19:00:00 +0000",
-     "summary": "If you love to hang lights for Christmas, you know the drill: drag the ladder out in November, hang the Christmas lights, drag the ladder out again in January, and put them back in a box in the attic. I personally hate climbing ladders at any height. Permanent outdoor lights fix that by staying up a",
-     "source": "9to5Mac",
-     "zh": "HomeKit Weekly: SwitchBot’s Permanent Outdoor Lights bring Matter and real white LEDs to the outside of your house"
     },
     {
      "title": "Friday’s best Android app deals and freebies: Knight Bewitched, Northgard, Don’t Starve, more",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sigma's surprisingly small 70-200mm equiv could have an impressively large impact for APS-C photographers",
      "source": "DPReview",
      "zh": "2026 DPReview Awards: Sigma 50-120mm F2.8 OS DC wins Best Zoom Lens"
-    },
-    {
-     "title": "YouTube finally starts rolling out for Android Auto",
-     "link": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/",
-     "pubDate": "Fri, 04 Dec 2026 14:50:25 +0000",
-     "summary": "After being announced at Google IO earlier this year , it looks like YouTube for Android Auto is finally rolling out. more…",
-     "source": "9to5Google",
-     "zh": "YouTube finally starts rolling out for Android Auto"
     }
    ]
   },
@@ -2242,6 +2242,142 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Fortis Inc. 1ST PREF SER M declares $0.3434 dividend",
+     "link": "https://seekingalpha.com/news/4679752-fortis-inc-1st-pref-ser-m-declares-0_3434-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 16:48:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Fortis Inc. 1ST PREF SER M declares $0.3434 dividend"
+    },
+    {
+     "title": "Forward Industries names new CEO",
+     "link": "https://seekingalpha.com/news/4679735-forward-industries-names-new-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 16:48:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Forward Industries names new CEO"
+    },
+    {
+     "title": "Fortis Inc. 1ST PREF SER K declares $0.3419 dividend",
+     "link": "https://seekingalpha.com/news/4679751-fortis-inc-1st-pref-ser-k-declares-0_3419-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 16:48:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Fortis Inc. 1ST PREF SER K declares $0.3419 dividend"
+    },
+    {
+     "title": "Fortis Inc. 1ST PF SHS S J declares $0.2969 dividend",
+     "link": "https://seekingalpha.com/news/4679750-fortis-inc-1st-pf-shs-s-j-declares-0_2969-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 16:48:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Fortis Inc. 1ST PF SHS S J declares $0.2969 dividend"
+    },
+    {
+     "title": "Fortis Inc. PREF SHS SER I declares $0.2453 dividend",
+     "link": "https://seekingalpha.com/news/4679749-fortis-inc-pref-shs-ser-i-declares-0_2453-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 16:48:01 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Fortis Inc. PREF SHS SER I declares $0.2453 dividend"
+    },
+    {
+     "title": "Datavault gets noncompliance notice from Nasdaq after failing to file form 10-Q on time",
+     "link": "https://seekingalpha.com/news/4679742-datavault-gets-noncompliance-notice-from-nasdaq-after-failing-to-file-form-10-q-on-time?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 16:47:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Datavault gets noncompliance notice from Nasdaq after failing to file form 10-Q on time"
+    },
+    {
+     "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+     "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 21:45:00 GMT",
+     "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
+     "source": "MarketWatch",
+     "zh": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says"
+    },
+    {
+     "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 21:44:00 GMT",
+     "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline"
+    },
+    {
+     "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+     "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 21:41:00 GMT",
+     "summary": "Freedom Holding Corp.’s stock falls 25% as SEC alleges fraud against the company and its CEO.",
+     "source": "MarketWatch",
+     "zh": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging."
+    },
+    {
+     "title": "WHO首次评估大麻致癌风险：吸食大麻被列为2A类致癌物，指向睾丸癌风险",
+     "link": "https://wallstreetcn.com/articles/3787408",
+     "pubDate": "Sat, 05 Dec 2026 05:38:04 +0800",
+     "summary": "世界卫生组织（WHO）下属国际癌症研究机构（IARC）首次对吸食大麻的致癌风险进行正式评估，结论显示， 吸食大麻可能对人类致癌。该机构已将大麻吸食列入2A类致癌物，即“可能对人类致癌”，相关证据主要涉及睾丸生殖细胞肿瘤。 这项评估由来自10个国家的20名专家参与完成，研究结果于12月4日发表在《柳叶刀·肿瘤学》上。这也是IARC针对大麻吸食致癌性开展的首次正式评估。 需要注意的是，2A类致癌物并不意味着吸食大麻必然导致癌症，而是表明现有证据支持其具有潜在致癌危害。IARC此次评估针对的是燃烧大麻植物及树脂后吸入烟雾的方式，并未将食用大麻、电子雾化产品及其他非燃烧形式纳入评估范围。 此次研究将大",
+     "source": "华尔街见闻",
+     "zh": "WHO首次评估大麻致癌风险：吸食大麻被列为2A类致癌物，指向睾丸癌风险"
+    },
+    {
+     "title": "加拿大承诺向魁北克省的帕卡工厂提供最高580万加元资金支持",
+     "link": "https://finance.eastmoney.com/news/1416,202612053948164381.html",
+     "pubDate": "Sat, 05 Dec 2026 05:33:19 +0800",
+     "summary": "加拿大承诺向魁北克省的 帕卡 （PACCAR）工厂提供最高580万加元资金支持。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "加拿大承诺向魁北克省的帕卡工厂提供最高580万加元资金支持"
+    },
+    {
+     "title": "Teads计划裁员约17%以削减成本",
+     "link": "https://stock.eastmoney.com/news/1611,202612053948166460.html",
+     "pubDate": "Sat, 05 Dec 2026 05:33:06 +0800",
+     "summary": "Teads计划裁员约17%以削减成本。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "Teads计划裁员约17%以削减成本"
+    },
+    {
+     "title": "加拿大承诺向魁北克省的帕卡（PACCAR）工厂提供最高580万加元资金支持",
+     "link": "https://stock.eastmoney.com/news/1611,202612053948166681.html",
+     "pubDate": "Sat, 05 Dec 2026 05:31:07 +0800",
+     "summary": "加拿大承诺向魁北克省的 帕卡 （PACCAR）工厂提供最高580万加元资金支持。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "加拿大承诺向魁北克省的帕卡（PACCAR）工厂提供最高580万加元资金支持"
+    },
+    {
+     "title": "法拉第未来收到纳斯达克退市决定",
+     "link": "https://stock.eastmoney.com/news/1611,202612053948164531.html",
+     "pubDate": "Sat, 05 Dec 2026 05:30:30 +0800",
+     "summary": "法拉第未来 收到 纳斯达克 退市决定，计划请求举行听证会，同时继续专注于推进三大战略支柱。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "法拉第未来收到纳斯达克退市决定"
+    },
+    {
+     "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
+     "link": "https://wallstreetcn.com/articles/3787404",
+     "pubDate": "Sat, 05 Dec 2026 05:30:02 +0800",
+     "summary": "据彭博经济研究最新报告， 若美国股市出现大幅抛售，韩国和挪威将面临最为严峻的投资组合损失，但受制于风险敞口的持有结构，美股下跌对全球实体经济增长的整体拖累预计较为温和。 12月4日，彭博经济学家Estelle Ou与Simon Lloyd在报告中测算， 假设美股下跌20%，韩国和挪威承受的股票资产减值幅度将位居经合组织（OECD）主要经济体之首。 尽管外部股票市场将随美股出现显著回调，但彭博全球宏观经济模型SHOK的模拟结果显示， 多数经济体的GDP最终仅会较基线水平下降约0.2%。 这一缓冲效应意味着，单纯的股市估值收缩尚不足以对全球消费与商业投资构成直接重击； 不过，经济学家警告，一旦抛售",
+     "source": "华尔街见闻",
+     "zh": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控"
+    },
+    {
+     "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+     "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 21:30:00 GMT",
+     "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+     "source": "MarketWatch",
+     "zh": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances"
+    },
+    {
+     "title": "Federal Reserve Board announces approval of application by First Bancorp",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+     "pubDate": "Fri, 4 Dec 2026 21:30:00 GMT",
+     "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+     "source": "Federal Reserve",
+     "zh": "Federal Reserve Board announces approval of application by First Bancorp"
+    },
+    {
      "title": "Bitcoin faces a race against time to prepare for quantum threat",
      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
      "pubDate": "Fri, 04 Dec 2026 21:28:07 GMT",
@@ -2250,44 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "Bitcoin faces a race against time to prepare for quantum threat"
     },
     {
-     "title": "Morningstar raises dividend by 10% to $0.55",
-     "link": "https://seekingalpha.com/news/4679734-morningstar-raises-dividend-by-10-to-055?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:26:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Morningstar raises dividend by 10% to $0.55"
-    },
-    {
-     "title": "Omega Flex declares $0.34 dividend",
-     "link": "https://seekingalpha.com/news/4679732-omega-flex-declares-0_34-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:24:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Omega Flex declares $0.34 dividend"
-    },
-    {
-     "title": "Essex Property Trust declares $2.59 dividend",
-     "link": "https://seekingalpha.com/news/4679731-essex-property-trust-declares-2_59-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:24:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Essex Property Trust declares $2.59 dividend"
-    },
-    {
-     "title": "Century Casinos receives Nasdaq notice over delayed Q3 filing",
-     "link": "https://seekingalpha.com/news/4679730-century-casinos-receives-nasdaq-notice-over-delayed-q3-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:23:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Century Casinos receives Nasdaq notice over delayed Q3 filing"
-    },
-    {
-     "title": "S&P 500 ends nearly flat for week as AI concerns weigh on Wall Street",
-     "link": "https://seekingalpha.com/news/4679726-sp-500-ends-nearly-flat-for-week-as-ai-concerns-weigh-on-wall-street?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:22:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "S&P 500 ends nearly flat for week as AI concerns weigh on Wall Street"
+     "title": "台积电再向美国追加1000亿美元投资！苹果、AMD高管现场“争抢产能”",
+     "link": "https://stock.eastmoney.com/news/1768,202612053948160669.html",
+     "pubDate": "Sat, 05 Dec 2026 05:25:48 +0800",
+     "summary": "全球 AI芯片 需求持续升温之际， 台积电 进一步扩大美国投资版图。当地时间周五(12月4日)， 台积电 董事长兼首席执行官魏哲家在美国亚利桑那州凤凰城园区第五期项目动工仪式上宣布，公司将再向美国追加投资1000亿美元。 值得注意的是，美国总统特朗普当天亲自出席仪式，将这一项目视为美国重振 半导体 制造业的重要成果。此外， 苹果 执行董事长蒂姆·库克、AMD董事长兼CEO苏姿丰、 博通 CEO陈福阳以及 高通 CEO克里斯蒂亚诺·阿蒙等科技企业高管也悉数到场，凸显 台积电 在全球 AI芯片 供应链中的核心地位。 魏哲家在讲话中透露，台积电目前面临的突出问题是产能无法满足客户需求。他直言：“我想",
+     "source": "东方财富股票",
+     "zh": "台积电再向美国追加1000亿美元投资！苹果、AMD高管现场“争抢产能”"
     },
     {
      "title": "The winners and losers of November’s job market, in 3 charts",
@@ -2298,22 +2402,6 @@ window.INDUSTRY_DATA = {
      "zh": "The winners and losers of November’s job market, in 3 charts"
     },
     {
-     "title": "SpaceX与Apollo关联方将采购设备 交易金额最高达513亿美元",
-     "link": "https://finance.eastmoney.com/news/1416,202612053948159219.html",
-     "pubDate": "Sat, 05 Dec 2026 05:20:45 +0800",
-     "summary": "据美国证券交易委员会（SEC）文件， SpaceX (SPCX.O)于2026年12月1日与Apollo旗下关联公司签署主设备 租赁 协议。根据协议，Apollo关联公司将购买价值最高达513亿美元的设备；若所有设备均完成购买， SpaceX 初始租金付款总额将达77亿美元，与融资成本相关的租金预计累计达436亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "SpaceX与Apollo关联方将采购设备 交易金额最高达513亿美元"
-    },
-    {
-     "title": "Volatility makes it easy ‘to lose one’s head, but not all is lost,’ says SA Analyst",
-     "link": "https://seekingalpha.com/news/4679728-volatility-makes-it-easy-to-lose-one-s-head-but-not-all-is-lost-says-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:19:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Volatility makes it easy ‘to lose one’s head, but not all is lost,’ says SA Analyst"
-    },
-    {
      "title": "AI大跌之后，城堡证券立场从看空转为中性：AI风险已被市场部分消化",
      "link": "https://wallstreetcn.com/articles/3787407",
      "pubDate": "Sat, 05 Dec 2026 05:16:18 +0800",
@@ -2322,52 +2410,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI大跌之后，城堡证券立场从看空转为中性：AI风险已被市场部分消化"
     },
     {
-     "title": "美国国务院：批准向卡塔尔出售潜在的 AIM-9X 响尾蛇 Block II 导弹",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948158835.html",
-     "pubDate": "Sat, 05 Dec 2026 05:14:33 +0800",
-     "summary": "美国国务院：批准向卡塔尔出售潜在的 AIM-9X 响尾蛇 Block II 导弹，估计价值 4.32 亿美元。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国国务院：批准向卡塔尔出售潜在的 AIM-9X 响尾蛇 Block II 导弹"
-    },
-    {
-     "title": "比特币跌至2024年2月以来最低水平",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948158965.html",
-     "pubDate": "Sat, 05 Dec 2026 05:14:00 +0800",
-     "summary": "比特币跌至2024年2月以来最低水平；最新下跌10%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "比特币跌至2024年2月以来最低水平"
-    },
-    {
-     "title": "MODEXUS SOLUTIONS股价盘后飙升52%",
-     "link": "https://stock.eastmoney.com/news/11228,202612053948158342.html",
-     "pubDate": "Sat, 05 Dec 2026 05:12:34 +0800",
-     "summary": "MODEXUS SOLUTIONS股价盘后飙升52%。三星据悉接近达成150亿美元Modexus交易，以拓展 数据中心 业务。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "MODEXUS SOLUTIONS股价盘后飙升52%"
-    },
-    {
      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
      "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
      "pubDate": "Fri, 04 Dec 2026 21:11:46 GMT",
      "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
      "source": "CNBC",
      "zh": "10-year Treasury yield slides after unexpected November decline in jobs"
-    },
-    {
-     "title": "周五（12月4日） 彭博电动汽车价格回报指数跌2.72%",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948159168.html",
-     "pubDate": "Sat, 05 Dec 2026 05:11:12 +0800",
-     "summary": "周五（12月4日），彭博电动 汽车 价格回报指数跌2.72%，报2666.57点，微幅上涨行情中、北京时间09:55刷新日高至2759.25点，随后持续下跌，14:00以来持续地低位窄幅震荡。本周，指数累计下跌1.47%，整体大致呈现出M形走势，周五跌幅显著。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "周五（12月4日） 彭博电动汽车价格回报指数跌2.72%"
-    },
-    {
-     "title": "ModExus Solutions股价在盘后交易中飙升40%",
-     "link": "https://stock.eastmoney.com/news/1611,202612053948159330.html",
-     "pubDate": "Sat, 05 Dec 2026 05:11:00 +0800",
-     "summary": "ModExus Solutions股价在盘后交易中飙升40%。此前有报道传出三星收购传闻。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "ModExus Solutions股价在盘后交易中飙升40%"
     },
     {
      "title": "特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀",
@@ -2426,60 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "英伟达大跌近10%！10-Q报告延迟叠加OpenAI增长不及预期，AI交易再受冲击"
     },
     {
-     "title": "AI isn’t coming for your job. It’s creating new ones instead.",
-     "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 20:22:00 GMT",
-     "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
-     "source": "MarketWatch",
-     "zh": "AI isn’t coming for your job. It’s creating new ones instead."
-    },
-    {
-     "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-     "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 20:16:00 GMT",
-     "summary": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
-     "source": "MarketWatch",
-     "zh": "Oracle shares sink toward their worst year since 2001 as debt fears mount"
-    },
-    {
-     "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-     "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 20:15:00 GMT",
-     "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-     "source": "MarketWatch",
-     "zh": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes"
-    },
-    {
      "title": "特朗普再挺黄仁勋：没发现任何犯罪，希望听证到此为止，没他英伟达“不复存在”",
      "link": "https://wallstreetcn.com/articles/3787405",
      "pubDate": "Sat, 05 Dec 2026 04:09:49 +0800",
      "summary": "美东时间12月4日周五，美国总统特朗普再次为英伟达CEO黄仁勋辩护。 特朗普称，他在观看黄仁勋前一日周四的国会公开听证后，“没有看到任何犯罪”，也没有看到任何足以让黄仁勋离开英伟达的理由。特朗普希望国会听证尽快结束，让黄仁勋回到工作岗位，称“没有他，我不认为会有英伟达。” 这是特朗普在黄仁勋结束参议院银行委员会公开作证后的最新表态。特朗普周五明确表示，自己仍支持黄仁勋继续担任英伟达CEO，但同时称黄仁勋的去留“主要取决于参议员”。 特朗普称黄仁勋遭遇“最严厉质询”，希望他尽快回归工作 周五离开白宫前往亚利桑那州时，特朗普谈及黄仁勋周四的参议院听证会，称黄仁勋面对的是“我很长时间以来见过的最严厉",
      "source": "华尔街见闻",
      "zh": "特朗普再挺黄仁勋：没发现任何犯罪，希望听证到此为止，没他英伟达“不复存在”"
-    },
-    {
-     "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-     "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 20:00:08 GMT",
-     "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
-     "source": "Financial Times",
-     "zh": "Anthropic and OpenAI systems vulnerable to Chinese state hackers"
-    },
-    {
-     "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
-     "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 19:35:00 GMT",
-     "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
-     "source": "MarketWatch",
-     "zh": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says"
-    },
-    {
-     "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
-     "link": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 04 Dec 2026 19:35:00 GMT",
-     "summary": "HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic weaknesses.",
-     "source": "Finextra",
-     "zh": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News"
     }
    ]
   },

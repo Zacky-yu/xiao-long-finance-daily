@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-04T20:49:20.095Z",
+  "generatedAt": "2026-12-04T21:09:16.887Z",
   "count": 40,
   "items": [
+    {
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "pubDate": "Fri, 04 Dec 2026 21:07:00 GMT",
+      "content": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+      "source": "FED",
+      "category": "美联储"
+    },
     {
       "title": "AI isn’t coming for your job. It’s creating new ones instead.",
       "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
@@ -57,14 +65,6 @@
       "content": "The market might not be as overvalued as we thought, but it’s not all good news",
       "source": "US",
       "category": "美股市场"
-    },
-    {
-      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-      "pubDate": "Fri, 04 Dec 2026 18:33:00 GMT",
-      "content": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
-      "source": "FED",
-      "category": "美联储"
     },
     {
       "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",

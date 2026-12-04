@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 07:32:03",
+ "generated_at": "2026/12/5 07:52:02",
  "recent_days": 7,
  "industries": [
   {
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
+     "link": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
+     "pubDate": "Fri, 04 Dec 2026 23:34:18 +0000",
+     "summary": "Samsung SDI has shipped its first battery energy storage systems (BESS) using lithium iron phosphate (LFP) cells made in Indiana. They’re coming out of the Kokomo factory that Samsung SDI and Stellantis originally planned to use to make EV batteries. more…",
+     "source": "Electrek",
+     "zh": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant"
+    },
+    {
      "title": "Colorado’s largest solar farm is now online",
      "link": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
      "pubDate": "Fri, 04 Dec 2026 22:34:56 +0000",
@@ -688,14 +696,6 @@ window.INDUSTRY_DATA = {
      "summary": "The BMW i3 , Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7, or BYD Seal. Which EV can drive the farthest on a single charge? more…",
      "source": "Electrek",
      "zh": "5 long-range EVs, one charge — Which goes the farthest? [Video]"
-    },
-    {
-     "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
-     "link": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
-     "pubDate": "Fri, 04 Dec 2026 17:01:33 +0000",
-     "summary": "Elon Musk admitted at Tesla’s annual shareholder meeting that the self-driving computer in roughly 4 million Tesla vehicles, Hardware 3 (HW3), has a hardware bug. He said a flaw in third-party IP on the chip cuts its effective memory bandwidth to about an eighth of AI4’s, when it was designed to be ",
-     "source": "Electrek",
-     "zh": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip"
     },
     {
      "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
@@ -1746,6 +1746,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "等了13年，原来GTA6是来劝我谈恋爱的",
+     "link": "https://www.huxiu.com/article/4910974.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 07:42:26 +0800",
+     "summary": "出品 | 虎嗅青年文化组 作者 | 黄瓜汽水 编辑 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 时隔13年，《那个游戏》回归了。 GTA6一上线，全世界才懂什么叫绝无争议的&ldquo;世一游&rdquo;。多少人为了一款游戏恨不得旷工回家，全勤奖都不要了。 但与此同时，它也孕育了游戏史上最幽默的场面：骂的人和夸的人，都喷对方懂个毛的GTA。 你终于等到了GTA6，但那个遥远的梦境也破碎了&mdash;&mdash;你的青年时代，在通关那一刻宣告结束。 GTA6刚上线那几天，国内的",
+     "source": "虎嗅",
+     "zh": "等了13年，原来GTA6是来劝我谈恋爱的"
+    },
+    {
+     "title": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
+     "link": "https://www.ithome.com/1/037/335.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:41:53 GMT",
+     "summary": "IT之家 12 月 5 日消息，穆罕默德 · 祖拉利持续记录着将 AI 整合进自己 1994 款 Jeep 切诺基的进展。继利用 Anthropic 的 Claude 帮助汽车通过加州尾气排放检测后，他又开始让 ChatGPT 乃至其他 AI 模型充当汽车的“大脑”。 12 月 2 日发布的最新视频显示，AI 不仅能够操控这辆 32 岁老 Jeep 的多项功能，整套系统还兼容多种不同的 AI 模型。 祖拉利进一步展示了这套系统的能力：ChatGPT 能 启动发动机、控制雨刷 ，还可以 激活“经济模式” 。 最初他使用 Arduino Nano 实现这些功能，随后又加入了性能通常更强的 ESP-",
+     "source": "IT之家",
+     "zh": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷"
+    },
+    {
+     "title": "“出于热爱”：AMD 高管称 FSR 将覆盖更多新老显卡，让更多玩家用上最前沿图形技术",
+     "link": "https://www.ithome.com/1/037/334.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:39:40 GMT",
+     "summary": "IT之家 12 月 5 日消息，在和“游戏大奖”（The Game Awards，简称 TGA）创始人兼主持人杰夫 · 基斯利（Geoff Keighley）的炉边谈话中，AMD 高管杰克 · 胡因 (Jack Huynh) 表示，公司仍在持续推进神经渲染技术研发，并承诺把 FSR 技术带到更多上一代和下一代产品上。 IT之家注：FSR 全称名为 FidelityFX Super Resolution，是 AMD 推出的图像超分增强技术。游戏先以较低分辨率渲染画面，再放大到目标分辨率，这样尽量保持画质的情况下能提升游戏帧率。 在谈话中胡因表示，神经渲染是 AMD 正在积极研发的技术方向之一，A",
+     "source": "IT之家",
+     "zh": "“出于热爱”：AMD 高管称 FSR 将覆盖更多新老显卡，让更多玩家用上最前沿图形技术"
+    },
+    {
      "title": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)",
      "link": "https://www.techmeme.com/261204/p40#a261204p40",
      "pubDate": "Fri, 04 Dec 2026 18:25:02 -0500",
@@ -1754,20 +1778,36 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)"
     },
     {
-     "title": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等",
-     "link": "https://www.ithome.com/1/037/329.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:11:20 GMT",
-     "summary": "IT之家 12 月 5 日消息，苹果今年 10 月宣布推出 Apple Home Collection 智能家居配件系列，该系列由苹果联合 LG 和施耐德电气共同开发，旨在为用户提供经过筛选和整合的智能家居产品，如今又有三款新品正式上架。 具体来看，这三款 LG 智能家居配件分别为智能温控器、泛光灯摄像头和温度传感器。其中，LG 智能温控器售价 199.95 美元 （IT之家注：现汇率约合 1,334 元人民币） ，LG 泛光灯摄像头售价 399.95 美元 （现汇率约合 2,669 元人民币） ，LG 温度传感器售价 39.95 美元 （现汇率约合 266.6 元人民币） 。 其中，LG 智",
+     "title": "IT早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉 FSD 入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售...",
+     "link": "https://www.ithome.com/1/037/333.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:24:53 GMT",
+     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 5 日星期六，今天的重要科技资讯有： 1. 税务部门明确：个人折价出售闲置物品无需缴纳个税 12 月 4 日，税务部门发布 12366 热点问答，对通过“闲鱼”“转转”等二手物品销售平台交易的涉税问题作出解答，厘清个人闲置物品转让与经营性销售的纳税口径。>> 查看详情 2. “特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即 打开特斯拉中国官网首页，第一屏直接展示了“特斯拉辅助驾驶”的中国道路演示视频，甚至还有“预约试驾”按钮，不过点击之后是车辆的预约试驾页面。>> 查看详情 3. 黄仁勋首次承认与英伟达高管有",
      "source": "IT之家",
-     "zh": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等"
+     "zh": "IT早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉 FSD 入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售..."
     },
     {
-     "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
-     "link": "https://www.ithome.com/1/037/328.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:11:04 GMT",
-     "summary": "IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称 OpenAI 总裁格雷格 · 布罗克曼（Greg Brockman）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在 IPO 上市前调整重心， 不再把用户数量作为最重要的指标，转而优先推动近期营收增长，并将其作为“北极星”指标。 IT之家注：“北极星指标”（North Star Metric）是企业管理里的常用说法，指一家公司在特定阶段最看重的那一个核心指标。它像北极星一样，位置固定，能给团队指明方向，所有人的工作都要围绕它来判断对错、取舍优先级。 备忘录显示，OpenAI 今后将以“时间折现收入”",
+     "title": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感",
+     "link": "https://www.ithome.com/1/037/332.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:24:39 GMT",
+     "summary": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文， 报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。 根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。 工艺方面，iQOO 16s 手机为了提升耐用性， 背板采用一整块冷雕玻璃，历经 33 道精密切割和抛光工序，形成无缝 3D 玻璃结构。 玻璃下方的被动式流光层通过丝网印刷露出蓝色 PET 薄膜，视角变化时光效随之流转。三角形马赛克图案由光刻技术制成，包含数千个微米级三维三角形结构，呈现钛金属质",
      "source": "IT之家",
-     "zh": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”"
+     "zh": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感"
+    },
+    {
+     "title": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术",
+     "link": "https://www.ithome.com/1/037/331.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:21:15 GMT",
+     "summary": "IT之家 12 月 5 日消息，据路透社 4 日报道，欧盟反垄断事务负责人特雷莎 · 里韦拉力挺针对大型科技公司的数字税提案。她认为，这笔税款对科技巨头而言微不足道，却有望为欧洲技术投资提供助力。 欧洲理事会主席安东尼奥 · 科斯塔上个月重提欧盟委员会 2018 年提出的数字税方案。目前，欧盟各国政府正考虑将其作为一项新的收入来源，为欧盟政策提供资金。 欧盟各国对数字税意见不一。法国是最积极的支持者之一，苹果、谷歌、Meta 和微软均将欧洲总部设在爱尔兰，而爱尔兰反对征收数字税。 过去两年，里韦拉因谷歌、苹果和 Meta 违反欧盟竞争规则，对三家公司开出了 总额达数十亿欧元的罚款 。她认为，受",
+     "source": "IT之家",
+     "zh": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术"
+    },
+    {
+     "title": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官",
+     "link": "https://www.ithome.com/1/037/330.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:18:17 GMT",
+     "summary": "IT之家 12 月 5 日消息，近年来手动变速箱逐渐从普通家用车的常见配置，转变为高性能车型和小众驾驶爱好者的选择。如今，消费者仍可以在宝马 M3、保时捷 911 等车型上选择手动挡，但往往需要为此支付更高价格。 据 BMW BLOG 报道，宝马计划继续生产现款 M2（G87）至 2029 年 7 月，该公司同时计划推出一款搭载手动变速箱的 M2 CS Handschalter 车型，以此为现款 M2 车系画上句号。 这款车型预计将于 2028 年 8 月开始生产，定位类似于此前推出的 M3 CS Handschalter 。 目前，宝马已经为普通版 M2 提供 6 速手动变速箱，但性能更强、",
+     "source": "IT之家",
+     "zh": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官"
     },
     {
      "title": "谷歌开始夺回主导权",
@@ -1776,38 +1816,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “谷歌商业模式和企业文化都不错。FB（Facebook）企业文化似乎有点问题，商业模式我没那么懂。” ——段永平（2022年，ChatGPT发布前，今日谷歌的商业模式已经变了，一个是搜索谷歌，另一个是云谷歌） 12月4日，《华尔街日报》援引匿名知情人士消息，OpenAI的ARR（年化营收运行率指标）截至11月底约500亿美元，较其第四季度内部预期低近20%，原因指向GPT‑6.2反响平淡。 Anthropic跟OpenAI是AI产业链的“链主”，往上接云计算公司、GPU、晶圆制造、光刻机、蚀刻机、光刻胶、光模块...往下接各类AI应用公司，包",
      "source": "虎嗅",
      "zh": "谷歌开始夺回主导权"
-    },
-    {
-     "title": "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露",
-     "link": "https://www.ithome.com/1/037/327.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:05:31 GMT",
-     "summary": "IT之家 12 月 5 日消息，据外媒 Borncity 报道，德国慕尼黑一家医疗机构 Sonnen Gesundheitszentrum（SOGZ）近日遭遇黑客网络攻击，攻击者窃取了约 22.5 万名患者的个人信息及医疗记录，并以此向运营方勒索赎金。 公开信息显示，慕尼黑 Sonnen Gesundheitszentrum 医疗中心提供血液凝固学、风湿病学、内分泌学、血液学及输血医学等医疗服务，该医疗中心还设有专门的血液凝固学实验室，并提供输血医学、脂质代谢异常等相关检查和诊疗服务。 综合《南德意志报》（Süddeutsche Zeitung），此次事件属于勒索软件攻击。攻击者成功入侵该医疗",
-     "source": "IT之家",
-     "zh": "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露"
-    },
-    {
-     "title": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件",
-     "link": "https://www.ithome.com/1/037/326.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:00:08 GMT",
-     "summary": "IT之家 12 月 5 日消息，据 BleepingComputer 报道，电脑硬件及外设制造商 G.SKILL （芝奇）官方网站昨日遭黑客入侵，攻击者篡改了网站上的软件下载链接，将用户引导至外部恶意域名以分发恶意软件。 据报道， G.SKILL 官方网站 gskill.com 上的部分软件下载链接遭到篡改，原本指向官方网站的下载地址被替换为外部域名 gskill [.]cfd。相应可疑域名于 2026 年 12 月 1 日通过 NiceNIC 注册，托管服务器位于匈牙利，对应 IP 地址为 91.219.238 [.]66。 具体来看，被篡改的下载链接指向 ZIP 压缩包，其中包含一个未经数",
-     "source": "IT之家",
-     "zh": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件"
-    },
-    {
-     "title": "三星三折叠手机再进化，Galaxy Z Trifold2 研发提速",
-     "link": "https://www.ithome.com/1/037/325.htm",
-     "pubDate": "Fri, 04 Dec 2026 22:58:50 GMT",
-     "summary": "IT之家 12 月 5 日消息，科技媒体 sammyguru 昨日（12 月 4 日）发布博文 ，在贸易数据中挖掘发现 Galaxy Z TriFold 2 的踪迹，表明三星正在推进这款三折叠手机的研发。 记录日期为 2026 年 9 月 19 日，从韩国进口，内容为名为“Q9M MAIN LOWER PBA REV0.0”的手机用组装印刷电路板（PCB）。IT之家此前报道，Q9m 对应的就是三星三折叠手机 Galaxy Z Trifold 继任者，上市后预估名为 Galaxy Z Trifold2。 三星于 2025 年首次推出 Galaxy Z Trifold，采用三块屏幕面板和两个铰链。",
-     "source": "IT之家",
-     "zh": "三星三折叠手机再进化，Galaxy Z Trifold2 研发提速"
-    },
-    {
-     "title": "Instagram 平台出现间歇性服务故障，用户无法正常发布内容",
-     "link": "https://www.ithome.com/1/037/324.htm",
-     "pubDate": "Fri, 04 Dec 2026 22:54:06 GMT",
-     "summary": "IT之家 12 月 5 日消息，据外媒 neowin 报道，近两天不少 Instagram 用户在网络上反映平台部分服务出现异常，导致用户无法正常发布帖子、上传快拍（Stories）等内容。 从故障监测平台的数据来看，截至报道发布时，Instagram 相关故障报告数量明显增加。 相比平时约 19 起的基准报告量，目前已有约 1000 起用户报告，表明此次异常具有一定影响范围 。 部分用户表示，虽然仍能正常浏览其他人的快拍和帖子，却无法查看或发布自己的内容。目前来看，此次故障呈现间歇性特征，尚未导致 Instagram 整个平台长时间无法访问。不过 Instagram 官方尚未就此进行回应。",
-     "source": "IT之家",
-     "zh": "Instagram 平台出现间歇性服务故障，用户无法正常发布内容"
     },
     {
      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
@@ -1821,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
      "pubDate": "Fri, 04 Dec 2026 22:28:51 +0000",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 27 # Comments: 7",
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 34 # Comments: 12",
      "source": "Hacker News",
      "zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
     },
@@ -1885,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Post-Quantum GitHub SSH",
      "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
      "pubDate": "Fri, 04 Dec 2026 21:29:43 +0000",
-     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 16 # Comments: 7",
+     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 17 # Comments: 8",
      "source": "Hacker News",
      "zh": "Post-Quantum GitHub SSH"
     },
@@ -1893,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "I just heard from a reliable source that ECC P-256 was broken",
      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
      "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
-     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 162 # Comments: 57",
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 182 # Comments: 68",
      "source": "Hacker News",
      "zh": "I just heard from a reliable source that ECC P-256 was broken"
     },
@@ -1933,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Minimax M4 Benchmarks on Artificial Analysis",
      "link": "https://artificialanalysis.ai/models/minimax-m4",
      "pubDate": "Fri, 04 Dec 2026 20:35:27 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 23 # Comments: 7",
+     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 25 # Comments: 9",
      "source": "Hacker News",
      "zh": "Minimax M4 Benchmarks on Artificial Analysis"
     },
@@ -1957,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "C64 3D first person game written in assembly by an LLM",
      "link": "https://github.com/needlestack/lest-c64",
      "pubDate": "Fri, 04 Dec 2026 19:33:25 +0000",
-     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 87 # Comments: 30",
+     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 89 # Comments: 31",
      "source": "Hacker News",
      "zh": "C64 3D first person game written in assembly by an LLM"
     },
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
      "source": "Stratechery",
      "zh": "2026.49: Agent Questions"
-    },
-    {
-     "title": "Bernie Sanders 呼吁对亿万富翁征税",
-     "link": "https://www.solidot.org/story?sid=86083",
-     "pubDate": "Sat, 05 Dec 2026 01:06:06 +0800",
-     "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。非洲四位亿万富翁所拥有的财富超过了整个非洲",
-     "source": "Solidot",
-     "zh": "Bernie Sanders 呼吁对亿万富翁征税"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "YouTube is cutting off AI music from subscription revenue",
+     "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+     "pubDate": "Fri, 04 Dec 2026 23:38:51 +0000",
+     "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
+     "source": "Engadget",
+     "zh": "YouTube is cutting off AI music from subscription revenue"
+    },
     {
      "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
      "link": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
      "source": "Engadget",
      "zh": "US teens, and only teens, can now opt out of the Instagram algorithm"
-    },
-    {
-     "title": "NYC bans the fastest class of e-bikes",
-     "link": "https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/",
-     "pubDate": "Fri, 04 Dec 2026 16:41:51 +0000",
-     "summary": "The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.",
-     "source": "Engadget",
-     "zh": "NYC bans the fastest class of e-bikes"
     }
    ]
   },
@@ -2242,60 +2242,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "2060年我国终端电气化率将达到62%",
-     "link": "https://finance.eastmoney.com/news/1352,202612053948190248.html",
-     "pubDate": "Sat, 05 Dec 2026 07:20:27 +0800",
-     "summary": "我国非化石能源加快增长，正逐步成为能源供应主体。到2035年， 煤炭 、油气、非化石能源将形成“三足鼎立”格局；到2060年，终端电气化率提升到62%， 电力 成为终端用能的主要形态。 今年前三季度，我国清洁能源发展量质齐升，其中风电、 太阳能 发电累计装机20.1亿千瓦，约占全球 新能源 总装机的一半， 光伏发电 装机超过煤电。 化石能源成为保障能源系统运行安全的支撑。化工用油稳步增长，2045年前后达峰，占比超五成。随着 人工智能 快速发展，以及受高端制造业、高标准建筑、 新能源 汽车 及绿氢等行业拉动，驱动终端用能进入以 电力 为主时期。 中国石油 集团经济技术研究院院长陆如泉： 根据我",
+     "title": "希荻微：融资净偿还108.63万元，融资余额1.47亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948269144.html",
+     "pubDate": "Sat, 05 Dec 2026 07:44:04 +0800",
+     "summary": "交易所最新数据显示，希荻微于2026年12月4日获融资买入1248.60万元，融资偿还1357.23万元， 当日融资净偿还108.63万元。 目前，该股融资余额1.47亿，占流通市值比例为3.81%。 该股当日融券卖出4600股，融券偿还6500股， 融券净偿还1900股。 目前，该股融券余量2.82万股，融券余额26.42万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承",
      "source": "东方财富股票",
-     "zh": "2060年我国终端电气化率将达到62%"
+     "zh": "希荻微：融资净偿还108.63万元，融资余额1.47亿元"
     },
     {
-     "title": "美伊局势、霍尔木兹海峡，突传大消息！",
-     "link": "https://finance.eastmoney.com/news/11233,202612053948190175.html",
-     "pubDate": "Sat, 05 Dec 2026 07:18:00 +0800",
-     "summary": "伊朗总统：地区国家需要建立信任与有效的合作 第18届中亚和西亚经济合作组织（中西亚经合组织）峰会在伊朗举行。当地时间12月4日，伊朗总统佩泽希齐扬在峰会讲话中表示，在谈判与外交努力仍在进行期间，伊朗遭到了 美国和以色列的联合军事侵略 ，这一行径侵犯了伊朗的国家主权与领土完整，并违背了《联合国宪章》的基本原则。 佩泽希齐扬指出，在此次侵略行径中，包括伊朗前最高领袖以及妇女和儿童在内的 5000多名民众死亡 ，伊朗国家基础设施遭受了严重破坏。尽管如此，伊朗人民凭借团结与韧性向世界证明，在面对胁迫与威胁时，一个国家坚定的意志是不可战胜的。 此外，佩泽希齐扬强调，该地区需要建立信任与有效的合作。地缘政",
+     "title": "申能股份：融资净偿还368.11万元，融资余额1.56亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948268970.html",
+     "pubDate": "Sat, 05 Dec 2026 07:44:04 +0800",
+     "summary": "交易所最新数据显示， 申能股份 于2026年12月4日获融资买入617.85万元，融资偿还985.96万元， 当日融资净偿还368.11万元。 目前，该股融资余额1.56亿，占流通市值比例为0.33%。 该股当日融券卖出2.98万股，融券偿还4400股， 融券净卖出2.54万股。 目前，该股融券余量441.68万股，融券余额4275.46万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全",
      "source": "东方财富股票",
-     "zh": "美伊局势、霍尔木兹海峡，突传大消息！"
+     "zh": "申能股份：融资净偿还368.11万元，融资余额1.56亿元"
+    },
+    {
+     "title": "路维光电：融资净偿还989.63万元，融资余额3.93亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948268711.html",
+     "pubDate": "Sat, 05 Dec 2026 07:44:03 +0800",
+     "summary": "交易所最新数据显示， 路维光电 于2026年12月4日获融资买入3965.96万元，融资偿还4955.59万元， 当日融资净偿还989.63万元。 目前，该股融资余额3.93亿，占流通市值比例为4.15%。 该股当日融券卖出600股，融券偿还0股， 融券净卖出600股。 目前，该股融券余量656股，融券余额3.21万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏",
+     "source": "东方财富股票",
+     "zh": "路维光电：融资净偿还989.63万元，融资余额3.93亿元"
+    },
+    {
+     "title": "海南机场：融资净买入330.08万元，融资余额6.75亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948268595.html",
+     "pubDate": "Sat, 05 Dec 2026 07:44:02 +0800",
+     "summary": "交易所最新数据显示， 海南机场 于2026年12月4日获融资买入2608.40万元，融资偿还2278.31万元， 当日融资净买入330.08万元。 目前，该股融资余额6.75亿，占流通市值比例为3.09%。 该股当日融券卖出14.09万股，融券偿还1.66万股， 融券净卖出12.43万股。 目前，该股融券余量87.87万股，融券余额209.13万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该",
+     "source": "东方财富股票",
+     "zh": "海南机场：融资净买入330.08万元，融资余额6.75亿元"
+    },
+    {
+     "title": "上港集团：融资净偿还1215.92万元，融资余额7.5亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948268497.html",
+     "pubDate": "Sat, 05 Dec 2026 07:44:01 +0800",
+     "summary": "交易所最新数据显示，上港集团于2026年12月4日获融资买入1920.33万元，融资偿还3136.25万元， 当日融资净偿还1215.92万元。 目前，该股融资余额7.50亿，占流通市值比例为0.54%。 该股当日融券卖出3.36万股，融券偿还3.59万股， 融券净偿还2300股。 目前，该股融券余量41.38万股，融券余额247.04万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而",
+     "source": "东方财富股票",
+     "zh": "上港集团：融资净偿还1215.92万元，融资余额7.5亿元"
+    },
+    {
+     "title": "旭光电子：融资净买入101.51万元，融资余额4.93亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948268139.html",
+     "pubDate": "Sat, 05 Dec 2026 07:44:00 +0800",
+     "summary": "交易所最新数据显示， 旭光电子 于2026年12月4日获融资买入8108.64万元，融资偿还8007.13万元， 当日融资净买入101.51万元。 目前，该股融资余额4.93亿，占流通市值比例为3.40%。 该股当日融券卖出1.83万股，融券偿还8300股， 融券净卖出1万股。 目前，该股融券余量18.25万股，融券余额319.38万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部",
+     "source": "东方财富股票",
+     "zh": "旭光电子：融资净买入101.51万元，融资余额4.93亿元"
+    },
+    {
+     "title": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收",
+     "link": "https://wallstreetcn.com/articles/3787413",
+     "pubDate": "Sat, 05 Dec 2026 07:38:37 +0800",
+     "summary": "在预期明年进行IPO之前，OpenAI正将战略重心从扩大用户规模转向短期营收增长，要求全体员工在推进项目前直接评估其对营收的贡献。 12月4日，据彭博援引OpenAI发给员工的备忘录，OpenAI总裁Greg Brockman表示， 公司将在上市前夕放弃以用户数量作为核心考核指标，转而将“时间折现营收”（time-discounted revenue）确立为新的“北极星”指标。 该指标通常用于衡量未来营收的现值，标志着这家ChatGPT开发商在财务纪律上的重大转向。 受季度营收不及预期及战略调整消息的影响，周五全球人工智能概念股出现下跌。 华尔街见闻提及 ，截至11月底，OpenAI的年化营收",
+     "source": "华尔街见闻",
+     "zh": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收"
+    },
+    {
+     "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+     "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:38:00 GMT",
+     "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+     "source": "MarketWatch",
+     "zh": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors"
+    },
+    {
+     "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+     "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+     "pubDate": "Fri, 04 Dec 2026 23:31:11 GMT",
+     "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+     "source": "CNBC",
+     "zh": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"
+    },
+    {
+     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:30:00 GMT",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "source": "MarketWatch",
+     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
      "link": "https://wallstreetcn.com/articles/3787411",
      "pubDate": "Sat, 05 Dec 2026 07:14:51 +0800",
-     "summary": "华见早安之声 要闻精选 中国 事关“老鼠仓”，证监会公开征求意见。 特斯拉FSD在中国大陆正式推送，首批适配10款车型，售价6.4万元的辅助驾驶套件仍标注为待推出。 海外 美国11月非农远逊预期，就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低。非农负增长未改下周加息预判、但华尔街下调明年押注。“新美联储通讯社”：就业令人困惑，通胀仍是焦点。 美国12月密歇根消费者信心指数创10个月新高，通胀预期降温，民主党选民情绪改善最明显。 英伟达大跌，官宣10-Q报告延迟，称内控存在重大缺陷。特朗普再挺黄仁勋：没发现任何犯罪，希望听证到此为止，没他英伟达“不复存在”。特朗普首席经济顾问：",
+     "summary": "华见早安之声 要闻精选 中国 事关“老鼠仓” ， 证监会 公开征求意见。 特斯拉 FSD在中国大陆正式推送 ，首批适配10款车型，售价6.4万元的辅助驾驶套件仍标注为待推出。 海外 美国11月非农 远逊预期 ， 就业人数下降0.6万人，前两月合计下修7.8万人， 美债收益率走低。非农负增长未改下周加息预判、但华尔街下调明年押注。“ 新美联储通讯社 ”： 就业令人困惑，通胀仍是焦点。 美国12月密歇根消费者信心 指数 创10个月新高，通胀预期降温 ，民主党选民情绪改善最明显。 英伟达 大跌， 官宣10-Q报告延迟 ，称内控存在重大缺陷。 特朗普 再挺 黄仁勋 ：没发现任何犯罪，希望听证到此为止，",
      "source": "华尔街见闻",
      "zh": "华尔街见闻早餐FM-Radio | 2026年12月5日"
-    },
-    {
-     "title": "智利总统卡斯特解除住房部长职务",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948190437.html",
-     "pubDate": "Sat, 05 Dec 2026 07:14:38 +0800",
-     "summary": "智利总统卡斯特解除住房部长职务。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "智利总统卡斯特解除住房部长职务"
-    },
-    {
-     "title": "国内商品期货夜盘收盘，原油主力合约跌1.72%",
-     "link": "https://finance.eastmoney.com/news/11233,202612053948190745.html",
-     "pubDate": "Sat, 05 Dec 2026 07:14:11 +0800",
-     "summary": "12月5日，国内商品 期货 夜盘收盘，原油主力合约下跌1.72%报595.6元/桶，周涨0.45%； 贵金属 方面，沪金主力合约上涨0.68%报807.78元/克，周涨1.17%，沪银主力合约上涨0.86%报10920元/千克，周涨2.93%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "国内商品期货夜盘收盘，原油主力合约跌1.72%"
-    },
-    {
-     "title": "AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场",
-     "link": "https://finance.eastmoney.com/news/11228,202612053948189381.html",
-     "pubDate": "Sat, 05 Dec 2026 07:13:55 +0800",
-     "summary": "隔夜股市 美东时间周五，美股三大指数集体收跌， 纳指跌2.37% ，本周累涨0.24%；标普500指数跌1.47%，本周累跌0.01%；道指跌0.78%，本周累跌0.03%。费城 半导体 指数收跌6.4%， 英伟达 大跌近8% ，创11月20日以来最大跌幅。 Saxo首席投资策略师Charu Chanana表示，OpenAI营收增长放缓触发了市场调整，但市场反应的速度和波及范围表明，投资者对AI交易的信心依然脆弱。如果OpenAI商业化变现速度放缓，可能动摇市场对其巨额支出承诺的信心，并进一步影响整个AI产业链。 美国11月非农就业人数 意外减少6000人 ，远低于市场预期的增加9万人；9月和",
-     "source": "东方财富股票",
-     "zh": "AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场"
-    },
-    {
-     "title": "第18届中西亚经合组织峰会在德黑兰举行",
-     "link": "https://finance.eastmoney.com/news/1438,202612053948190088.html",
-     "pubDate": "Sat, 05 Dec 2026 07:12:55 +0800",
-     "summary": "第18届中西亚经济合作组织（中西亚经合组织）峰会3日至4日在伊朗首都德黑兰举行，主题为“通过加强一体化和团结促进地区繁荣”。该组织10个成员国及受邀国家高级官员出席会议。 与会各方围绕扩大区域贸易、加强 交通运输 和能源合作、推进区域经济一体化等议题展开讨论。据伊朗方面消息，峰会通过了关于落实中西亚经合组织2035年经济合作目标的《德黑兰宣言》。 伊朗总统佩泽希齐扬在峰会上表示，中西亚经合组织有潜力成为地区乃至全球重要的经济增长中心。为实现2035年发展目标，该组织应聚焦贸易、 交通运输 和能源三大领域，明确具体项目、实施时间表和资金来源。 佩泽希齐扬建议，推进区域内贸易、 交通运输 走廊商业",
-     "source": "东方财富股票",
-     "zh": "第18届中西亚经合组织峰会在德黑兰举行"
     },
     {
      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
@@ -2328,14 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Barrick reports 'attack' at Reko Diq copper project in Pakistan"
-    },
-    {
-     "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-     "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-     "pubDate": "Fri, 04 Dec 2026 23:04:12 GMT",
-     "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-     "source": "CNBC",
-     "zh": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"
     },
     {
      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -2426,28 +2450,12 @@ window.INDUSTRY_DATA = {
      "zh": "Grupo Aeroportuario del Pacifico reports YOY decline in November passenger traffic"
     },
     {
-     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 22:30:00 GMT",
-     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
-    },
-    {
      "title": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%",
      "link": "https://stock.eastmoney.com/news/11784,202612053948158482.html",
      "pubDate": "Sat, 05 Dec 2026 06:15:54 +0800",
      "summary": "美股市场： 美股三大指数12月04日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌396.08点，收于50760.79点，跌幅为0.77%； 标准普尔 500种股票指数下跌108.91点，收于7297.07点，跌幅为1.47%； 纳斯达克 综合 指数下跌586.24点，收于24186.78点，跌幅为2.37%。本周， 道指累跌0.03%，纳指累涨0.24%，标普500指数累跌0.01%。 大型科技股普跌， 特斯拉 、 微软 、 奈飞 跌超3%，谷歌跌逾2%， 亚马逊 、Meta、 苹果 跟跌。 半导体 板块普跌，费城 半导体 指数重挫6.40%， 英伟达 跌7.81%， 公司推迟提",
      "source": "东方财富资讯",
      "zh": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%"
-    },
-    {
-     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 22:15:00 GMT",
-     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-     "source": "MarketWatch",
-     "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
     },
     {
      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
@@ -2472,14 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "世界卫生组织（WHO）下属国际癌症研究机构（IARC）首次对吸食大麻的致癌风险进行正式评估，结论显示， 吸食大麻可能对人类致癌。该机构已将大麻吸食列入2A类致癌物，即“可能对人类致癌”，相关证据主要涉及睾丸生殖细胞肿瘤。 这项评估由来自10个国家的20名专家参与完成，研究结果于12月4日发表在《柳叶刀·肿瘤学》上。这也是IARC针对大麻吸食致癌性开展的首次正式评估。 需要注意的是，2A类致癌物并不意味着吸食大麻必然导致癌症，而是表明现有证据支持其具有潜在致癌危害。IARC此次评估针对的是燃烧大麻植物及树脂后吸入烟雾的方式，并未将食用大麻、电子雾化产品及其他非燃烧形式纳入评估范围。 此次研究将大",
      "source": "华尔街见闻",
      "zh": "WHO首次评估大麻致癌风险：吸食大麻被列为2A类致癌物，指向睾丸癌风险"
-    },
-    {
-     "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
-     "link": "https://wallstreetcn.com/articles/3787404",
-     "pubDate": "Sat, 05 Dec 2026 05:30:02 +0800",
-     "summary": "据彭博经济研究最新报告， 若美国股市出现大幅抛售，韩国和挪威将面临最为严峻的投资组合损失，但受制于风险敞口的持有结构，美股下跌对全球实体经济增长的整体拖累预计较为温和。 12月4日，彭博经济学家Estelle Ou与Simon Lloyd在报告中测算， 假设美股下跌20%，韩国和挪威承受的股票资产减值幅度将位居经合组织（OECD）主要经济体之首。 尽管外部股票市场将随美股出现显著回调，但彭博全球宏观经济模型SHOK的模拟结果显示， 多数经济体的GDP最终仅会较基线水平下降约0.2%。 这一缓冲效应意味着，单纯的股市估值收缩尚不足以对全球消费与商业投资构成直接重击； 不过，经济学家警告，一旦抛售",
-     "source": "华尔街见闻",
-     "zh": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控"
     }
    ]
   },

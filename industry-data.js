@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/4 10:32:01",
+ "generated_at": "2026/12/4 10:51:57",
  "recent_days": 7,
  "industries": [
   {
@@ -32,6 +32,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Hugging Face",
      "zh": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+    },
+    {
+     "title": "AWS年终技术演讲炸场！自研AI芯片性能飙10倍，智能体重构云计算底座",
+     "link": "https://zhidx.com/p/617216.html",
+     "pubDate": "Fri, 04 Dec 2026 07:22:33 +0800",
+     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西拉斯维加斯12月3日报道，今日，在年度云计算大会AWS re:Invent 2026上，全球最大云计算巨头亚马逊云科技（AWS）分享了围绕智能体工作负载重新设计整个计算系统的一系列技术创新，涉及基础设施、安全、数据、芯片及底层AI技术。 AWS披露了第四代自研AI芯片Trainium4的最新技术指标：计算性能达到上一代的 10倍 ，内存带宽达到 5倍 ，内存容量和芯片互连带宽均 翻倍 ，单个系统可实现 上千张 芯片的紧密互连，计划于 2027年下半年 推出。 去年，AWS给Trainium4设定的目标还是 6倍 计算性能、 4倍 内存带宽。短短",
+     "source": "智东西",
+     "zh": "AWS年终技术演讲炸场！自研AI芯片性能飙10倍，智能体重构云计算底座"
     },
     {
      "title": "极限拷问！黄仁勋3小时连答200余问，都谈了什么？",
@@ -192,14 +200,6 @@ window.INDUSTRY_DATA = {
      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
      "source": "OpenAI",
      "zh": "Pillsbury is rethinking access to its collective legal knowledge"
-    },
-    {
-     "title": "AI逼近密码防线，惊动美国政府，OpenAI、Anthropic等8巨头紧急发声！",
-     "link": "https://zhidx.com/p/616773.html",
-     "pubDate": "Thu, 03 Dec 2026 15:19:23 +0800",
-     "summary": "智东西 作者 | 江宇 编辑｜李水青 智东西12月3日报道，刚刚， 两大AI巨头Anthropic、OpenAI 在各自官网发布联合声明，与 谷歌、微软、苹果、亚马逊、Cloudflare、甲骨文 共同呼吁各组织尽快向 后量子密码技术 （Post-Quantum Cryptography，简称PQC）迁移。 ▲OpenAI发布的八家科技公司联合声明 ▲Anthropic发布的八家科技公司联合声明 八家科技公司的联合声明强调支持美国政府提出的密码技术迁移要求，敦促各组织尽快采用新标准，并表示将协助政府和各类组织在整个互联网范围内完成这一转变。 同日，美国国家网络总监办公室（ONCD）、美国国家安",
-     "source": "智东西",
-     "zh": "AI逼近密码防线，惊动美国政府，OpenAI、Anthropic等8巨头紧急发声！"
     },
     {
      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
@@ -634,6 +634,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
+     "link": "https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec/",
+     "pubDate": "Fri, 04 Dec 2026 02:35:52 +0000",
+     "summary": "Musk said at Tesla's 2026 annual shareholder meeting that he hopes to secure China and EU-wide approval for FSD this month, without giving further details. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "Elon Musk says Tesla FSD could win China and EU-wide approval this month"
+    },
+    {
      "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
      "link": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
      "pubDate": "Fri, 04 Dec 2026 00:41:14 +0000",
@@ -794,14 +802,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nio's all-new ET5 Touring to begin deliveries in April 2027 with major upgrades, president says"
     },
     {
-     "title": "Xpeng humanoid robot to be priced over $44,740, CEO sees 50% margin",
-     "link": "https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/",
-     "pubDate": "Thu, 03 Dec 2026 07:20:03 +0000",
-     "summary": "Xpeng CEO expects profits from the company's humanoid robot business to surpass its automotive business within the next 3 to 5 years. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "Xpeng humanoid robot to be priced over $44,740, CEO sees 50% margin"
-    },
-    {
      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
      "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
      "pubDate": "Wed, 02 Dec 2026 21:41:32 +0000",
@@ -833,6 +833,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode",
+     "link": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/",
+     "pubDate": "Fri, 04 Dec 2026 02:30:37 +0000",
+     "summary": "Superhot geothermal resources are in the sights of the startup TerraWave, which is developing a laser-based drilling system to pare costs down to the bone. The post Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode appeared first on CleanTechnica .",
+     "source": "CleanTechnica",
+     "zh": "Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode"
+    },
     {
      "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
      "link": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
@@ -896,14 +904,6 @@ window.INDUSTRY_DATA = {
      "summary": "Oil drillers are moving deeper into the Permian to tap fresh resources, in the latest evidence that rumors of the basin’s death were greatly exaggerated. But that doesn’t mean there are no challenges. Wood Mackenzie recently released a report mapping over 8,000 oil and gas locations across the Midla",
      "source": "OilPrice",
      "zh": "The Permian's Next Oil Boom Lies Deeper"
-    },
-    {
-     "title": "5 Things to Know About the Bipartisan American Affordability & Jobs Act of 2026",
-     "link": "https://cleantechnica.com/2026/12/03/5-things-to-know-about-the-bipartisan-american-affordability-jobs-act-of-2026/",
-     "pubDate": "Thu, 03 Dec 2026 23:53:22 +0000",
-     "summary": "American families and businesses are feeling the pressure of rising electricity costs, while demand for power continues to grow. Meeting that demand will require building more energy infrastructure faster. President Trump just signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA)",
-     "source": "CleanTechnica",
-     "zh": "5 Things to Know About the Bipartisan American Affordability & Jobs Act of 2026"
     },
     {
      "title": "Britain Moves to Ban New North Sea Oil Licenses",
@@ -1314,6 +1314,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years"
     },
     {
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+    },
+    {
      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
      "pubDate": "Thu, 03 Dec 2026 20:54:01 +0000",
@@ -1442,6 +1450,22 @@ window.INDUSTRY_DATA = {
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
+    },
+    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1490,28 +1514,12 @@ window.INDUSTRY_DATA = {
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
-     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
-    },
-    {
-     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
-     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
-    },
-    {
-     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
-     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
-     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
-     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
-     "source": "Spaceflight Now",
-     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
+     "title": "Starship V3 build and test timelines point toward rapid cadence",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
+     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1730,12 +1738,92 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "人形机器人，需要一道新的围栏",
+     "link": "https://www.tmtpost.com/8228220.html",
+     "pubDate": "Fri, 04 Dec 2026 10:47:00 +0800",
+     "summary": "随着人形机器人接近真正的通用生产力，安全不再只是一个工程问题，也在成为决定其商业价值的重要因素。",
+     "source": "钛媒体",
+     "zh": "人形机器人，需要一道新的围栏"
+    },
+    {
+     "title": "Nvidia says Jensen Huang&apos;s Thursday testimony demonstrates the company&apos;s \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
+     "link": "https://www.techmeme.com/261203/p68#a261203p68",
+     "pubDate": "Thu, 03 Dec 2026 21:45:03 -0500",
+     "summary": "Shikhar Gupta / CNBC : Nvidia says Jensen Huang's Thursday testimony demonstrates the company's &ldquo;broad commitment&rdquo; to &ldquo;promote national security and American technology leadership&rdquo; &nbsp; &mdash;&nbsp; Jensen Huang's public testimony Thursday demonstrated Nvidia's &ldquo;broa",
+     "source": "Techmeme",
+     "zh": "Nvidia says Jensen Huang&apos;s Thursday testimony demonstrates the company&apos;s \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)"
+    },
+    {
+     "title": "傲拓科技，一手好牌不好打",
+     "link": "https://www.huxiu.com/article/4910830.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 10:43:23 +0800",
+     "summary": "出品 | 妙投APP 作者 | 张贝贝 编辑 | 丁萍 头图 | 视觉中国 一家年利润刚满1亿元的公司，上市首日市值却突破了百亿。 12月2日，傲拓科技 （688845.SH） 正式登陆科创板。发行价18.18元，盘中最高触及99.3元，涨幅一度超过440%。按最高价算，中一签 （500股） 浮盈最高超过4万元。截至收盘，股价73.47元/股，市值111亿元。相较于2025年利润1.18亿元，静态市盈率约94倍。 这家公司，为何被资本市场如此追捧？ （图片来源：AI制图） 答案在于傲拓科技所做的中大型可编程逻辑控制器 （PLC） ，读信号、跑逻辑、发指令，毫秒级闭环，是工业生产线的控制&ldq",
+     "source": "虎嗅",
+     "zh": "傲拓科技，一手好牌不好打"
+    },
+    {
+     "title": "1.35亿赌鲜啤，品渥食品不甘只做“搬运工”",
+     "link": "https://www.tmtpost.com/8228206.html",
+     "pubDate": "Fri, 04 Dec 2026 10:43:00 +0800",
+     "summary": "苦寻第二增长曲线。",
+     "source": "钛媒体",
+     "zh": "1.35亿赌鲜啤，品渥食品不甘只做“搬运工”"
+    },
+    {
+     "title": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？",
+     "link": "https://www.tmtpost.com/8228197.html",
+     "pubDate": "Fri, 04 Dec 2026 10:40:00 +0800",
+     "summary": "开源与否不再是一个简单的商业决策。",
+     "source": "钛媒体",
+     "zh": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？"
+    },
+    {
+     "title": "又一个大师进去了",
+     "link": "https://www.huxiu.com/article/4910813.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 10:39:39 +0800",
+     "summary": "本文来自微信公众号： 九边 ，作者：九边，题图来自：AI生成 &ldquo;梭哈天王&rdquo;老周这次终于确认被刑拘了，已经被关了三个月。了解我国司法程序的就知道，一般37天是条分水岭，超过这条线，基本上完犊子了，踩缝纫机是躲不过了。 一般你去搜这人，都会搜出来什么他以往的魔幻言论，类似&ldquo;科比姓科&rdquo;，再比如水浒一百零八将，死了八十多人，还剩七十个。很多人看完觉得奇怪，一个连基本常识都经常讲错的人，怎么会有人愿意交几十万元，听他讲怎么赚钱？ 我倒觉得，这货应该不至于蠢到这种程度，大概率也是个引流手段，吸引别人对他进行&ldquo;二创&rdquo;。也就是别的博主一顿",
+     "source": "虎嗅",
+     "zh": "又一个大师进去了"
+    },
+    {
+     "title": "Temu 美国全托管核价压到成本线，本地化素材还能撑住转化吗？",
+     "link": "https://www.baijing.cn/question/639149",
+     "pubDate": "Fri, 04 Dec 2026 02:36:55 +0000",
+     "summary": "Temu 美国站全托管，家居收纳类目，起量中，团队 6 人，月广告预算约 3 万美元。上周核价被压到接近成本线，同时平台通知要求主图与短视频更贴近本地审美。我们试过把国内爆款素材直接翻译上架，结果美国站点击率只有 1.2%，加拿大站 0.9%，换了两版本地模特实拍后点击率到 2.1%，但核价后毛利只剩 4 个点，拍一条本地素材要 800 美元。现在卡在继续投本地素材还是回到低成本模板之间，想确认在核价持续压低的情况下，本地化素材的投入产出该用什么标准判断，是先保点击率还是先保毛利？",
+     "source": "白鲸出海",
+     "zh": "Temu 美国全托管核价压到成本线，本地化素材还能撑住转化吗？"
+    },
+    {
+     "title": "日资餐饮大爆发，火的不止寿司郎",
+     "link": "https://www.tmtpost.com/8228189.html",
+     "pubDate": "Fri, 04 Dec 2026 10:34:00 +0800",
+     "summary": "高品质、性价比和仪式感。",
+     "source": "钛媒体",
+     "zh": "日资餐饮大爆发，火的不止寿司郎"
+    },
+    {
+     "title": "火箭已经能把卫星送上天，为什么还需要一辆“太空巴士”？",
+     "link": "https://www.tmtpost.com/8228187.html",
+     "pubDate": "Fri, 04 Dec 2026 10:28:00 +0800",
+     "summary": "火箭的技术红利，正在创造新的竞争对手。",
+     "source": "钛媒体",
+     "zh": "火箭已经能把卫星送上天，为什么还需要一辆“太空巴士”？"
+    },
+    {
      "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq&apos;s annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
      "link": "https://www.techmeme.com/261203/p67#a261203p67",
      "pubDate": "Thu, 03 Dec 2026 21:25:02 -0500",
      "summary": "Lu Wang / Bloomberg : Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May &nbsp; &mdash;&nbsp; Anthropic PBC is poised to join the Nasdaq 100 Index as part of its regular December reconstitutio",
      "source": "Techmeme",
      "zh": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq&apos;s annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)"
+    },
+    {
+     "title": "2027年吉利车型正式入网，蔚来换电终于迎来第一个外部大客户",
+     "link": "https://www.tmtpost.com/8228080.html",
+     "pubDate": "Fri, 04 Dec 2026 10:23:01 +0800",
+     "summary": "对蔚来而言，引入吉利换来了一段缓冲期，至少在继续验证换电商业模式的路上，不必再由一家公司独自买单。",
+     "source": "钛媒体",
+     "zh": "2027年吉利车型正式入网，蔚来换电终于迎来第一个外部大客户"
     },
     {
      "title": "阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash",
@@ -1810,6 +1898,14 @@ window.INDUSTRY_DATA = {
      "zh": "索尼开始销售官方翻新款 PS5 Slim 游戏机，比全新机型便宜约 100 美元"
     },
     {
+     "title": "Qwen4-35B-A3B",
+     "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "pubDate": "Fri, 04 Dec 2026 02:12:12 +0000",
+     "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 29 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Qwen4-35B-A3B"
+    },
+    {
      "title": "谁来托举中国民营火箭，熬过商业航天的试错期",
      "link": "https://www.huxiu.com/article/4910820.html?f=rss",
      "pubDate": "Fri, 04 Dec 2026 10:12:03 +0800",
@@ -1826,46 +1922,6 @@ window.INDUSTRY_DATA = {
      "zh": "国产 25 年累销超 370 万辆，“一代神车”一汽大众宝来被曝停产停售"
     },
     {
-     "title": "对话播放过亿AI漫剧《长生无忌》制作人：普通人AI做漫剧赚钱吗？",
-     "link": "https://www.tmtpost.com/8227854.html",
-     "pubDate": "Fri, 04 Dec 2026 10:02:36 +0800",
-     "summary": "一人剧组。",
-     "source": "钛媒体",
-     "zh": "对话播放过亿AI漫剧《长生无忌》制作人：普通人AI做漫剧赚钱吗？"
-    },
-    {
-     "title": "燃油车少卖300万辆，消费者去了哪里？",
-     "link": "https://www.tmtpost.com/8227921.html",
-     "pubDate": "Fri, 04 Dec 2026 09:57:35 +0800",
-     "summary": "电车赢了，车市跌了。",
-     "source": "钛媒体",
-     "zh": "燃油车少卖300万辆，消费者去了哪里？"
-    },
-    {
-     "title": "单部成本千元，监管收紧，一人短剧对普通人来说是门好生意吗",
-     "link": "https://www.tmtpost.com/8227630.html",
-     "pubDate": "Fri, 04 Dec 2026 09:57:30 +0800",
-     "summary": "一个人独立完成一部短剧所需要的技术能力、成本预算在不断降低，市场也以日均千部的上新量，制造着AI短剧供给的狂热。在这股浪潮里，创作者独自坐在电脑前，在有限的时间和成本里，完成个人剧组搭建与作品产出，等待下一部爆款从自己作品里诞生的机会。",
-     "source": "钛媒体",
-     "zh": "单部成本千元，监管收紧，一人短剧对普通人来说是门好生意吗"
-    },
-    {
-     "title": "又一个大师进去了",
-     "link": "https://www.huxiu.com/article/4910813.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 09:53:53 +0800",
-     "summary": "本文来自微信公众号： 九边 ，作者：九边 “梭哈天王”老周这次终于确认被刑拘了（老周是谁，可以评论区问下AI，咱们这里提他名字容易被投诉删稿），已经被关了三个月。了解我国司法程序的就知道，一般37天是条分水岭，超过这条线，基本上完犊子了，踩缝纫机是躲不过了。 一般你去搜这人，都会搜出来什么他以往的魔幻言论，类似“科比姓科”，再比如水浒一百零八将，死了八十多人，还剩七十个。很多人看完觉得奇怪，一个连基本常识都经常讲错的人，怎么会有人愿意交几十万元，听他讲怎么赚钱？ 我倒觉得，这货应该不至于蠢到这种程度，大概率也是个引流手段，吸引别人对他进行“二创”。也就是别的博主一顿笑话他，这个博主的粉丝刚开始",
-     "source": "虎嗅",
-     "zh": "又一个大师进去了"
-    },
-    {
-     "title": "小品类赛道长出一家70亿的公司：德佑冲刺“湿厕纸第一股”",
-     "link": "https://www.huxiu.com/article/4910812.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 09:51:19 +0800",
-     "summary": "本文来自微信公众号： 万点研究 ，编辑：默默，作者：劲草 11月24日，河南证监局披露了一则辅导备案信息，逸祥卫生科技股份有限公司拟首次公开发行股票并上市，辅导机构广发证券，协议签订于11月20日，辅导成效预计在2027年3月至4月评估。 这家公司有一个更广为人知的品牌，德佑。若进程顺利，它将是A股“湿厕纸第一股”。 A股上一次有卫生用品公司上市，还是2021年12月3日的洁雅股份，此后五年没有新增。2020年到2021年那一波，豪悦护理、百亚股份、依依股份、可靠股份、洁雅股份接连登陆，之后就是空白。 五年时间，一个小品类赛道长出了一家新巨头，还走到了交易所门口。这件事的看点不在增长速度，而在",
-     "source": "虎嗅",
-     "zh": "小品类赛道长出一家70亿的公司：德佑冲刺“湿厕纸第一股”"
-    },
-    {
      "title": "法国站 EPR 环保合规申报没做完，会不会卡住回款和清关时效？",
      "link": "https://www.baijing.cn/question/639147",
      "pubDate": "Fri, 04 Dec 2026 01:49:40 +0000",
@@ -1874,36 +1930,12 @@ window.INDUSTRY_DATA = {
      "zh": "法国站 EPR 环保合规申报没做完，会不会卡住回款和清关时效？"
     },
     {
-     "title": "走出CDN泥潭四年，金山云又做回“重资产苦力”？",
-     "link": "https://www.tmtpost.com/8227734.html",
-     "pubDate": "Fri, 04 Dec 2026 09:48:59 +0800",
-     "summary": "折旧压住毛利，单季利息高过研发。",
-     "source": "钛媒体",
-     "zh": "走出CDN泥潭四年，金山云又做回“重资产苦力”？"
-    },
-    {
      "title": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn&apos;t ask him to leave (Rohan Goswami/Semafor)",
      "link": "https://www.techmeme.com/261203/p66#a261203p66",
      "pubDate": "Thu, 03 Dec 2026 20:45:01 -0500",
      "summary": "Rohan Goswami / Semafor : Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave &nbsp; &mdash;&nbsp; Nvidia CEO Jensen Huang told senators Tuesday that he submitted his resignation of his own voli",
      "source": "Techmeme",
      "zh": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn&apos;t ask him to leave (Rohan Goswami/Semafor)"
-    },
-    {
-     "title": "酒店也开始“送鸡蛋”引流了？",
-     "link": "https://www.tmtpost.com/8227805.html",
-     "pubDate": "Fri, 04 Dec 2026 09:38:44 +0800",
-     "summary": "听两小时的课免费住酒店，是福利还是坑？",
-     "source": "钛媒体",
-     "zh": "酒店也开始“送鸡蛋”引流了？"
-    },
-    {
-     "title": "3个月浮盈8.4亿，蔚来李斌押中长鑫科技，车圈大佬集体做VC",
-     "link": "https://www.tmtpost.com/8227846.html",
-     "pubDate": "Fri, 04 Dec 2026 09:38:40 +0800",
-     "summary": "蔚来造车业务仍亏损，李斌的投资副业却赚了8.4亿元。",
-     "source": "钛媒体",
-     "zh": "3个月浮盈8.4亿，蔚来李斌押中长鑫科技，车圈大佬集体做VC"
     },
     {
      "title": "Source: the White House&apos;s AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
@@ -1925,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
      "link": "https://ctlogs.dev/",
      "pubDate": "Fri, 04 Dec 2026 01:05:36 +0000",
-     "summary": "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 10 # Comments: 0",
      "source": "Hacker News",
      "zh": "Certificate Transparency Search: All CT Logs, Free JSON API"
     },
@@ -1941,33 +1973,9 @@ window.INDUSTRY_DATA = {
      "title": "I quit big tech to build with AI",
      "link": "https://drawsolve.com/blog/building-with-ai",
      "pubDate": "Fri, 04 Dec 2026 00:55:48 +0000",
-     "summary": "Article URL: https://drawsolve.com/blog/building-with-ai Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 61 # Comments: 44",
+     "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent determini",
      "source": "Hacker News",
      "zh": "I quit big tech to build with AI"
-    },
-    {
-     "title": "T. Rowe Price raises $880M for late-stage startups",
-     "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-     "pubDate": "Fri, 04 Dec 2026 00:38:56 +0000",
-     "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-     "source": "TechCrunch",
-     "zh": "T. Rowe Price raises $880M for late-stage startups"
-    },
-    {
-     "title": "The post-quantum right answers for December 2026",
-     "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-     "pubDate": "Fri, 04 Dec 2026 00:33:40 +0000",
-     "summary": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 10 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "The post-quantum right answers for December 2026"
-    },
-    {
-     "title": "Personal Finance in Claude",
-     "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-     "pubDate": "Fri, 04 Dec 2026 00:23:05 +0000",
-     "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 59 # Comments: 84",
-     "source": "Hacker News",
-     "zh": "Personal Finance in Claude"
     }
    ]
   },
@@ -2226,11 +2234,91 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "20cm速递丨芯片设计板块走强，科创芯片设计ETF国泰（589260）近30日吸金超6500万元",
+     "link": "http://stock.eastmoney.com/news/11622,202612043947499356.html",
+     "pubDate": "Fri, 04 Dec 2026 10:41:28 +0800",
+     "summary": "12月4日，A股三大指数集体上涨，创业板指以0.68%的涨幅领涨两市。在此背景下， 半导体 产业链中的 芯片设计板块表现活跃 ，科创芯片设计ETF国泰（589260）跟踪的上证科创板芯片设计主题指数上涨1.81%。 资金流向数据显示，科创芯片设计ETF国泰（589260）在上一交易日（12月3日）获得资金净流入285.51万元。若将时间拉长，该ETF 近30日累计吸引资金净流入达6593.75万元 ，显示出市场对该领域的持续关注。 公开资料显示，科创芯片设计ETF国泰（589260）紧密跟踪上证科创板芯片设计主题指数。该指数旨在反映科创板内芯片设计领域上市公司的整体表现，其样本股均选自科创板内",
+     "source": "东方财富股票",
+     "zh": "20cm速递丨芯片设计板块走强，科创芯片设计ETF国泰（589260）近30日吸金超6500万元"
+    },
+    {
+     "title": "菲律宾股市主要指数下跌1.1%至5,582点",
+     "link": "http://stock.eastmoney.com/news/1439,202612043947499046.html",
+     "pubDate": "Fri, 04 Dec 2026 10:41:20 +0800",
+     "summary": "菲律宾股市主要指数下跌1.1%至5,582点。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "菲律宾股市主要指数下跌1.1%至5,582点"
+    },
+    {
+     "title": "A股三大股指冲高回落集体转跌，白酒大涨，科技权重走低，恒科指早盘涨2%后回落飘绿，MiniMax暴涨30%",
+     "link": "https://wallstreetcn.com/articles/3787338",
+     "pubDate": "Fri, 04 Dec 2026 10:41:03 +0800",
+     "summary": "AI大模型股MiniMax延续周四大涨势头，早盘一度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股早盘高开高走，三大股指盘初集体上涨，创业板涨超1%，盘中纷纷回落转跌，AI硬件反弹，光模块、光芯片、存储芯片等集体拉升，量子技术、加密货币概念股再度爆发，油气、银行等陷入调整。 港股早盘震荡上涨，恒指低开高走，恒科指拉升涨2%，随后亦纷纷下跌飘绿，权重科网股悉数下挫，AI大模型股大涨，MiniMax涨超30%，智谱仅涨6%，此前一度大涨近20%，光模块、光纤、芯片等科技股亦走强。债市方面，国债期货多数下跌。商品方面，国内商品",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指冲高回落集体转跌，白酒大涨，科技权重走低，恒科指早盘涨2%后回落飘绿，MiniMax暴涨30%"
+    },
+    {
+     "title": "国泰航空：将于2027年1月8日起开办香港与哈尔滨的直航航班",
+     "link": "http://finance.eastmoney.com/news/11362,202612043947497190.html",
+     "pubDate": "Fri, 04 Dec 2026 10:39:59 +0800",
+     "summary": "12月4日， 国泰航空 宣布，将于2027年1月8日开办每周四班往返哈尔滨的航班。集团旗下低成本航空公司香港快运除了在今年7月首航前往无锡及于12月3日开办合肥航班外，亦会在明年1月29日开设南通新航线。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "国泰航空：将于2027年1月8日起开办香港与哈尔滨的直航航班"
+    },
+    {
+     "title": "现货白银向下跌破45美元/盎司 日内下跌1.98%",
+     "link": "http://finance.eastmoney.com/news/1362,202612043947497524.html",
+     "pubDate": "Fri, 04 Dec 2026 10:38:41 +0800",
+     "summary": "现货 白银 向下跌破45美元/盎司，日内下跌1.98%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "现货白银向下跌破45美元/盎司 日内下跌1.98%"
+    },
+    {
+     "title": "募资总额下调超2亿港元 “二刷”港交所的微亿智造能否破解盈利难题？",
+     "link": "http://finance.eastmoney.com/news/11223,202612043947497289.html",
+     "pubDate": "Fri, 04 Dec 2026 10:38:22 +0800",
+     "summary": "张静中经记者石英婧上海报道 随着具身智能加速向工业制造场景渗透，率先实现商业化落地的企业正迎来资本市场检验。 据了解，12月1日，常州 微亿智造 科技股份有限公司（以下简称“ 微亿智造 ”，03275.HK）已结束公开招股，预计于12月4日正式登陆港交所主板。本次发售价区间由此前的每股16.63—21.46港元下调至12.07—15.69港元，降幅约27%。在不考虑超额配股权的情况下， 募资总额上限由约8亿港元降至5.85亿港元 。 作为工业具身智能领域代表企业， 微亿智造 近年来虽然营收规模持续扩大，但盈利能力仍面临挑战。该公司此前披露的《招股书》显示，2025年实现营业收入约7.96亿元，",
+     "source": "东方财富股票",
+     "zh": "募资总额下调超2亿港元 “二刷”港交所的微亿智造能否破解盈利难题？"
+    },
+    {
+     "title": "中国康富刘俊瑶：独立储能项目需要重点审视成本传导、收益稳定性及运营能力",
+     "link": "http://finance.eastmoney.com/news/11376,202612043947496919.html",
+     "pubDate": "Fri, 04 Dec 2026 10:38:20 +0800",
+     "summary": "中经记者郑瑜北京报道 12月3日，由中国服务贸易协会和《中国经营报》联合主办，中国服务贸易协会融资 租赁 专业委员会、北京融租咨询有限公司承办的“2026（第19届）融资 租赁 年会”在北京举行。本届年会主题为“向实向新，服务国家战略”。 中国康富国际 租赁 股份有限公司（以下简称“中国康富”）风险总监刘俊瑶在会上围绕电网侧独立储能的成本、收益与趋势发表观点。他表示，独立储能项目需要重点审视 成本传导、收益稳定性及运营能力 ，尤其应警惕将多项收益简单叠加的乐观测算，以推动项目测算更加贴近实际运营。 电芯价格并非 锂 价的简单线性同步 刘俊瑶现场展示的2021—2026年 电池 级碳酸 锂 月度",
+     "source": "东方财富股票",
+     "zh": "中国康富刘俊瑶：独立储能项目需要重点审视成本传导、收益稳定性及运营能力"
+    },
+    {
+     "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
+     "link": "https://wallstreetcn.com/articles/3787342",
+     "pubDate": "Fri, 04 Dec 2026 10:36:09 +0800",
+     "summary": "OpenAI的营收增长失去速度， 其11月年化收入维持在500亿美元，较第四季度内部预期低近20% 。这一财务表现使其在筹备潜在上市之际，面临着改善财务状况的巨大压力。 据《华尔街日报》12月3日报道， 导致销售放缓的主要原因是最新模型GPT-6.2的市场反响平淡 。知情人士透露，自第三季度末以来，无论是消费者还是企业用户，其支出增长均未达到公司预期，导致11月的年化收入与两个月前相比几乎没有增长。 这一意外失速加剧了投资者对OpenAI财务状况的担忧，并可能打乱其明年的上市计划 。在当前公开市场对人工智能交易情绪波动的背景下，OpenAI高昂的算力成本以及落后于竞争对手Anthropic的盈",
+     "source": "华尔街见闻",
+     "zh": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%"
+    },
+    {
+     "title": "EQB expects low double-digit fiscal 2027 EPS growth while targeting 15%+ ROE and 17%+ ROTCE",
+     "link": "https://seekingalpha.com/news/4679394-eqb-expects-low-double-digit-fiscal-2027-eps-growth-while-targeting-15-percent-roe-and-17?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 21:34:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "EQB expects low double-digit fiscal 2027 EPS growth while targeting 15%+ ROE and 17%+ ROTCE"
+    },
+    {
+     "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+     "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 02:34:00 GMT",
+     "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+     "source": "MarketWatch",
+     "zh": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut"
+    },
+    {
      "title": "白酒板块集体反弹 贵州茅台收复1500元创近10个月新高",
      "link": "http://finance.eastmoney.com/news/1345,202612043947486436.html",
      "pubDate": "Fri, 04 Dec 2026 10:23:20 +0800",
-     "summary": "白酒 板块盘中集体反弹， 贵州茅台 股价收复1500元，创近10个月新高， 金徽酒 、 天佑德酒 、 迎驾贡酒 、 古井贡酒 、 山西汾酒 涨超4%。消息面上，四川省商务厅开启2026川酒消费券发放平台公开遴选工作，推出省级专项促消费政策，瞄准年末 白酒 消费旺季，意在拉动终端动销、缓解渠道库存压力。 （文章来源：财联社）",
-     "source": "东方财富股票",
+     "summary": "白酒 板块盘中集体反弹， 贵州茅台 股价收复1500元，创近10个月新高， 金徽酒 、 天佑德酒 、 迎驾贡酒 、 古井贡酒 、 山西汾酒 涨超4%。消息面上，四川省商务厅开启2026川酒消费券发放平台公开遴选工作，推出省级专项促消费政策，瞄准年末 白酒 消费旺季，意在拉动终端动销、缓解渠道库存压力。 相关报道 新规落地！白酒行业将重新洗牌？ 12月1日，国家市场监督管理总局发布的《食品委托生产监督管理办法》（以下简称《办法》）正式实施。伴随着这一新规的落地， 白酒 行业“贴牌”产业链游戏规则也将改写。 南都湾财社记者注意到，整部办法一共30条，包括“预包装食品的标签上，应在紧邻位置标注委托方",
+     "source": "东方财富资讯",
      "zh": "白酒板块集体反弹 贵州茅台收复1500元创近10个月新高"
     },
     {
@@ -2242,19 +2330,11 @@ window.INDUSTRY_DATA = {
      "zh": "Docusign forecasts FY2027 ARR growth of 9.0%-9.25% while targeting IAM at 19%-20% of ARR exiting Q4"
     },
     {
-     "title": "农业板块震荡拉升 万向德农涨停",
-     "link": "http://finance.eastmoney.com/news/11219,202612043947486370.html",
-     "pubDate": "Fri, 04 Dec 2026 10:21:56 +0800",
-     "summary": "农业板块震荡拉升， 万向德农 涨停， 金健米业 、 秋乐种业 、 神农种业 、 康农种业 跟涨。消息面上，世界气象组织发布最新厄尔尼诺与拉尼娜现象预测报告指出，本轮厄尔尼诺现象是自1950年有现代观测记录以来最强的一次，将至少持续至2027年3月。根据世界气象组织最新预测，厄尔尼诺现象持续至2027年3月的概率接近100%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "农业板块震荡拉升 万向德农涨停"
-    },
-    {
      "title": "黄金5000美元何时“兑现”？美银：明年仍充满挑战 需等利率拐点确认！",
      "link": "http://finance.eastmoney.com/news/1344,202612043947486296.html",
      "pubDate": "Fri, 04 Dec 2026 10:21:02 +0800",
      "summary": "黄金 市场仍然受到长期看涨基本面的良好支撑。然而，据 美国银行 称，这种 贵金属 在 2027 年的开局仍然充满挑战，投资者可能要等到明年年底甚至 2028 年，才能看到金价回升至每盎司 5000 美元。 在周四该行2027年金属和矿业展望发布会上，金属研究主管Michael Widmer表示， 在美联储结束货币政策紧缩周期之前， 黄金 将难以获得持续的上涨动力。 美银在其2027年官方展望中，将 黄金 平均价格预期下调至每盎司4438美元，较此前预测的每盎司4813美元下降7.8%。但该行对2028年依然持更为乐观的态度，将平均价格预期上调20%至每盎司5250美元。 Widmer解释说，尽",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "黄金5000美元何时“兑现”？美银：明年仍充满挑战 需等利率拐点确认！"
     },
     {
@@ -2266,36 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "部署五个方面重点任务 《国家消防工作“十五五”规划》印发"
     },
     {
-     "title": "黄仁勋国会听证否认对高官持股知情，特朗普力挺态度松动，议员呼吁拆分英伟达",
+     "title": "首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”",
      "link": "https://wallstreetcn.com/articles/3787316",
      "pubDate": "Fri, 04 Dec 2026 10:17:27 +0800",
      "summary": "英伟达CEO黄仁勋周四出席美国参议院银行委员会听证会时表示，此前并不知道美国总统特朗普及其家人、商务部长卢特尼克及其家人与英伟达股票投资有关。 黄仁勋还透露， 自己曾与特朗普通话两次、与美国副总统万斯通话一次，并称特朗普从未要求他提供任何回报。 这场听证会将特朗普此前力挺黄仁勋复职的举动，与政府高官投资英伟达的问题联系起来，引发议员对潜在利益冲突的追问。 随着听证会质询不断升级， 特朗普对继续支持黄仁勋的态度也出现一定松动 。他周四在接受采访时表示， 美国共和党人可“自由”对黄仁勋及英伟达展开调查；他同时表示自己“很容易改变主意”。 与此同时，来自国会层面的施压也在进一步加码。民主党参议员伊丽",
      "source": "华尔街见闻",
-     "zh": "黄仁勋国会听证否认对高官持股知情，特朗普力挺态度松动，议员呼吁拆分英伟达"
-    },
-    {
-     "title": "白酒概念震荡反弹 金徽酒涨停",
-     "link": "http://finance.eastmoney.com/news/11215,202612043947484336.html",
-     "pubDate": "Fri, 04 Dec 2026 10:16:38 +0800",
-     "summary": "白酒 概念震荡反弹， 金徽酒 涨停， 天佑德酒 、 迎驾贡酒 、 古井贡酒 、 山西汾酒 、 舍得酒业 、 金种子酒 等跟涨。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "白酒概念震荡反弹 金徽酒涨停"
-    },
-    {
-     "title": "江苏省产业并购基金登记成立 出资额70亿",
-     "link": "http://finance.eastmoney.com/news/1355,202612043947483836.html",
-     "pubDate": "Fri, 04 Dec 2026 10:16:38 +0800",
-     "summary": "天眼查App显示，12月1日，江苏省产业并购基金（有限合伙）成立，执行事务合伙人为江苏高投创业投资管理有限公司，出资额70亿人民币，经营范围包括股权投资，以自有资金从事投资活动，以私募基金从事股权投资、投资管理、 资产管理 等活动等。合伙人信息显示，该基金由江苏省沿海开发投资有限公司、江苏省 港口 集团有限公司、徐州矿务集团有限公司等共同出资。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "江苏省产业并购基金登记成立 出资额70亿"
-    },
-    {
-     "title": "MiniMax发布3T级开源旗舰 M4，推动国产模型智能前沿",
-     "link": "http://finance.eastmoney.com/news/11362,202612043947486061.html",
-     "pubDate": "Fri, 04 Dec 2026 10:16:20 +0800",
-     "summary": "12月3日，MiniMax发布新一代原生多模态旗舰模型 M4。M4拥有 2.74万亿总参数 ，单 Token激活660亿参数，支持百万 Token上下文及原生多模态能力，在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平，并于针对真实软件工程、端到端 Web开发和模型后训练等能力考核的多项评测榜单中均斩获 开源模型第一 。同时，通过对国产芯片进行推理部署与优化，MiniMax在算力受限的背景下，依然探索出了一条能够持续扩大强化学习规模的全新技术路径。 解决更前沿更复杂的问题需要不断扩展模型规模，但长期以来一些国家针对我国的算力限制也使得训练超大模型非常困难。在高端",
-     "source": "东方财富股票",
-     "zh": "MiniMax发布3T级开源旗舰 M4，推动国产模型智能前沿"
+     "zh": "首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”"
     },
     {
      "title": "特斯拉股东大会：从FSD入华、机器人到无人出租车，马斯克说了一切，只有SpaceX除外",
@@ -2314,12 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "SentinelOne forecasts FY 2027 revenue of ~$1.209B while raising operating income outlook to ~$132M"
     },
     {
-     "title": "A股三大股指早盘高开，创业板涨超1%，AI硬件拉升，恒科指涨1%，MiniMax暴涨40%，此前发布新一代M4模型",
-     "link": "https://wallstreetcn.com/articles/3787338",
-     "pubDate": "Fri, 04 Dec 2026 10:02:36 +0800",
-     "summary": "AI大模型股MiniMax延续周四大涨势头，早盘再度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股早盘高开高走，三大股指盘初集体上涨，创业板涨超1%，AI硬件反弹，光模块、光芯片、存储芯片等集体拉升，量子技术、加密货币概念股再度爆发，油气、银行等陷入调整。 港股早盘震荡上涨，恒指低开高走，恒科指拉升涨超1%，权重科网股集体爆发，AI大模型股大涨，MiniMax涨超40%，智谱亦大涨近20%，光模块、光纤、芯片等科技股亦走强。债市方面，国债期货多数下跌。商品方面，国内商品期货多数下跌。核心市场走势： A股： 截至发稿，沪指",
-     "source": "华尔街见闻",
-     "zh": "A股三大股指早盘高开，创业板涨超1%，AI硬件拉升，恒科指涨1%，MiniMax暴涨40%，此前发布新一代M4模型"
+     "title": "算力网建设升温 建筑央企竞逐“六张网”第二增长曲线",
+     "link": "http://stock.eastmoney.com/news/11219,202612043947476018.html",
+     "pubDate": "Fri, 04 Dec 2026 09:59:00 +0800",
+     "summary": "在 人工智能 产业快速发展、能源结构加速转型背景下，算力基础设施正成为新一轮基建投资的重要方向。 在近日举办的“建筑类上市公司高质量发展会议”上， 中国建筑 、 中国中铁 、 中国铁建 、 中国交建 、 中国电建 、 中国能建 、 中国中冶 、 中国化学 等央企围绕国家“六张网”建设，分享了业务布局和发展规划。从各家企业分享的信息来看，算力网、新型电网和水网已成为当前布局的重点，城市 地下管网 、 物流 网等领域也在加快释放业务增量。 国家“十五五”规划纲要明确提出，加强水网、新型电网、算力网、新一代 通信 网、城市 地下管网 、 物流 网规划建设。对于建筑央企而言，“六张网”不仅意味着新的基",
+     "source": "东方财富资讯",
+     "zh": "算力网建设升温 建筑央企竞逐“六张网”第二增长曲线"
     },
     {
      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
@@ -2394,14 +2450,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI引爆“千年虫2.0” 向后量子密码迁移将催生哪些需求？"
     },
     {
-     "title": "提前布局反弹？11月公募逆势调研科技股 机器人、光通信龙头最受关注",
-     "link": "http://stock.eastmoney.com/news/11134,202612043947454519.html",
-     "pubDate": "Fri, 04 Dec 2026 09:36:25 +0800",
-     "summary": "在11月市场情绪过度悲观的时刻，公募机构的调研热情却依然高涨，逆势积极调研科技股。 11月公募机构的合计调研次数 近6000次 ，覆盖534家A股企业。从调研行业来看，科技领域依然是最受公募机构关注的。11月， 电子 行业以1224次调研居首 ， 机械设备 、 医药生物 紧随其后，调研次数分别高达840次、803次。 从个股层面来看， 机器人 领域重要标的 汇川技术 在11月被公募机构调研 87次 ，居全市场首位；AI数据服务商 海天瑞声 获 82次 调研，位列第二；光 通信 龙头 中际旭创 前期虽然大幅回调，但11月的被调研次数依然高达 77次 。 业内人士强调，公募机构逆势高频调研，主要是",
-     "source": "东方财富资讯",
-     "zh": "提前布局反弹？11月公募逆势调研科技股 机器人、光通信龙头最受关注"
-    },
-    {
      "title": "Veeva outlines IQVIA rollout to move “all new studies” live in May as Falcon pipeline builds around “7-figure deals”",
      "link": "https://seekingalpha.com/news/4679391-veeva-outlines-iqvia-rollout-to-move-all-new-studies-live-in-may-as-falcon-pipeline-builds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 20:32:36 -0500",
@@ -2424,46 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "新华财经纽约12月3日电 国际油价3日显著下跌。 截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格下跌2.63美元，收于每桶84.36美元，跌幅为3.02%；2月交货的伦敦布伦特原油期货价格下跌2.39美元，收于...",
      "source": "经济观察网",
      "zh": "【环球财经】国际油价3日显著下跌"
-    },
-    {
-     "title": "MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒",
-     "link": "https://wallstreetcn.com/articles/3787314",
-     "pubDate": "Fri, 04 Dec 2026 09:18:00 +0800",
-     "summary": "12月3日，MiniMax发布新一代旗舰大模型M4。这是一款开放权重的原生多模态MoE模型，总参数2.74万亿、单Token激活660亿参数，支持100万Token上下文，可输入文字、图片和视频。相比上一代M3的4280亿总参数、230亿激活参数，总参数翻了6倍多，MiniMax由此进入3万亿参数俱乐部。 模型最受关注的是国产算力适配。M4已在华为昇腾950DT和阿里平头哥真武M890超节点上完成优化，这里说的是推理部署，训练并未在国产芯片上完成。 公司披露，在昇腾950DT上，M4单用户输出速度达到100 Token/秒，单芯片解码吞吐量达到每秒1589 Token。 按SemiAnalys",
-     "source": "华尔街见闻",
-     "zh": "MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒"
-    },
-    {
-     "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
-     "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 01:02:35 GMT",
-     "summary": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
-     "source": "Financial Times",
-     "zh": "Six crucial moments from Nvidia chief Huang’s Senate testimony"
-    },
-    {
-     "title": "Ulta Beauty projects fiscal 2026 EPS of $29.05-$29.25 as it raises sales outlook to about $13.4B",
-     "link": "https://seekingalpha.com/news/4679390-ulta-beauty-projects-fiscal-2026-eps-of-29_05-29_25-as-it-raises-sales-outlook-to-about-13_4b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 20:02:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ulta Beauty projects fiscal 2026 EPS of $29.05-$29.25 as it raises sales outlook to about $13.4B"
-    },
-    {
-     "title": "Oil futures fall as focus returns to global glut, rising U.S. inventories",
-     "link": "https://seekingalpha.com/news/4679388-oil-futures-fall-as-focus-returns-to-global-glut-rising-us-inventories?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 19:50:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Oil futures fall as focus returns to global glut, rising U.S. inventories"
-    },
-    {
-     "title": "Guidewire forecasts $1.698B-$1.718B FY 2027 revenue while keeping ARR outlook at $1.45B-$1.46B",
-     "link": "https://seekingalpha.com/news/4679389-guidewire-forecasts-1_698b-1_718b-fy-2027-revenue-while-keeping-arr-outlook-at-1_45b-1_46b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 19:42:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Guidewire forecasts $1.698B-$1.718B FY 2027 revenue while keeping ARR outlook at $1.45B-$1.46B"
     }
    ]
   },

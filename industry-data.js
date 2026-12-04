@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 03:12:09",
+ "generated_at": "2026/12/5 03:27:43",
  "recent_days": 7,
  "industries": [
   {
@@ -50,12 +50,28 @@ window.INDUSTRY_DATA = {
      "zh": "Ash: a leading Physical AI model built for the edge"
     },
     {
+     "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+     "link": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+     "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
+     "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
+     "source": "KDnuggets",
+     "zh": "Forget LLMs: Next-Concept Modeling Could Change AI Forever"
+    },
+    {
      "title": "The biggest obstacle to runaway AI is paying for compute",
      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
      "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
      "source": "TechCrunch AI",
      "zh": "The biggest obstacle to runaway AI is paying for compute"
+    },
+    {
+     "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+     "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
+     "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
+     "summary": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect.",
+     "source": "KDnuggets",
+     "zh": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama"
     },
     {
      "title": "《姜子牙》导演新作首映！19个月拍出海战大片，用可灵AI做了超10万个镜头",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
      "source": "量子位",
      "zh": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题"
-    },
-    {
-     "title": "35B！阿里Qwen4开源首发：1/6成本更强性能，比肩千亿旗舰，18GB内存能跑",
-     "link": "https://zhidx.com/p/617310.html",
-     "pubDate": "Fri, 04 Dec 2026 11:30:10 +0800",
-     "summary": "智东西 作者 | 江宇 编辑 | 李水青 智东西12月4日报道，刚刚， 阿里正式开源Qwen4-35B-A3B，这是Qwen4系列首款开源模型。 千问上一代中小尺寸模型Qwen3.8-27B一度被开发者称为：“同级别模型之王”。在Qwen4-Max发布之前，不少开发者便开始期待Qwen4-27B的到来。此次阿里率先开源的却是一款35B参数、仅激活3B参数的MoE模型。 ▲Qwen4-Max发布时的评论区 新模型采用Qwen4新一代架构， 具备原生多模态能力 ，支持百万Token上下文窗口， 部分能力可媲美千亿参数规模的Qwen3.8-Flash系列模型。 据公开的测评集结果，在12项评测中，Q",
-     "source": "智东西",
-     "zh": "35B！阿里Qwen4开源首发：1/6成本更强性能，比肩千亿旗舰，18GB内存能跑"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-     "pubDate": "Fri, 04 Dec 2026 00:35:52 +0000",
-     "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-     "source": "TechCrunch AI",
-     "zh": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
     }
    ]
   },
@@ -322,6 +322,14 @@ window.INDUSTRY_DATA = {
      "zh": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?"
     },
     {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
+    },
+    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -336,6 +344,14 @@ window.INDUSTRY_DATA = {
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
+    },
+    {
+     "title": "DRAM Doldrums",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
+     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -354,12 +370,36 @@ window.INDUSTRY_DATA = {
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
+     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
+     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+     "source": "Electronics Weekly",
+     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
+    },
+    {
+     "title": "OKW customises its Art-Case plastic enclosures",
+     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
+     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
+    },
+    {
+     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
+     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -392,6 +432,14 @@ window.INDUSTRY_DATA = {
      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip ",
      "source": "Semiconductor Engineering",
      "zh": "芯片行业周回顾"
+    },
+    {
+     "title": "Arm and Infinity Nikki partner on Neural Super Sampling",
+     "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 06:13:13 +0000",
+     "summary": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering […] The post Arm and Infinity Nikki partner on Neural Super Sampling appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology. The post Hands-free Car Access with 24 GHz Radar appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Hands-free Car Access with 24 GHz Radar"
-    },
-    {
-     "title": "Polar Light launches first commercial micro-LED development kit",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
-     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
-     "source": "Semiconductor Today",
-     "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
-     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
-     "source": "Semiconductor Today",
-     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1538,6 +1538,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+     "pubDate": "Fri, 04 Dec 2026 14:18:19 -0500",
+     "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+     "source": "BleepingComputer",
+     "zh": "Critical JetBrains TeamCity flaw exploited to hijack build agents"
+    },
+    {
      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
      "pubDate": "Fri, 04 Dec 2026 13:09:49 -0500",
@@ -1690,14 +1698,6 @@ window.INDUSTRY_DATA = {
      "zh": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
     },
     {
-     "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-     "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-     "pubDate": "Fri, 04 Dec 2026 04:44:22 -0500",
-     "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-     "source": "BleepingComputer",
-     "zh": "Meta faces massive EU fine over Facebook, Instagram scam ads"
-    },
-    {
      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
      "pubDate": "Fri, 04 Dec 2026 12:56:58 +0530",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
      "zh": "An Anthropic co-founder says people overestimate Claude&apos;s training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish)"
     },
     {
+     "title": "Rust is being rewritten in C#",
+     "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+     "pubDate": "Fri, 04 Dec 2026 18:57:46 +0000",
+     "summary": "Article URL: https://rust.facepunch.com/news/skin-deep#RustEngine Comments URL: https://news.ycombinator.com/item?id=50765213 Points: 8 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Rust is being rewritten in C#"
+    },
+    {
      "title": "Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses (Arjun Kharpal/CNBC)",
      "link": "https://www.techmeme.com/261204/p27#a261204p27",
      "pubDate": "Fri, 04 Dec 2026 13:40:01 -0500",
@@ -1781,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
      "pubDate": "Fri, 04 Dec 2026 18:28:08 +0000",
-     "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 17 # Comments: 0",
      "source": "Hacker News",
      "zh": "Darling: Steam, WebKit and the Road to Mac OS 9"
     },
@@ -1813,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Our next chapter: Thunderbird Technologies Corporation",
      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
      "pubDate": "Fri, 04 Dec 2026 18:12:51 +0000",
-     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 15 # Comments: 0",
+     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 29 # Comments: 1",
      "source": "Hacker News",
      "zh": "Our next chapter: Thunderbird Technologies Corporation"
     },
@@ -1821,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Claude still falls for old jailbreak exploits",
      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
      "pubDate": "Fri, 04 Dec 2026 18:03:19 +0000",
-     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 75 # Comments: 26",
+     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 92 # Comments: 36",
      "source": "Hacker News",
      "zh": "Claude still falls for old jailbreak exploits"
     },
@@ -1829,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Open Source Volumetric Capture",
      "link": "https://ritmps.github.io/chumps/",
      "pubDate": "Fri, 04 Dec 2026 18:01:59 +0000",
-     "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 15 # Comments: 0",
      "source": "Hacker News",
      "zh": "Open Source Volumetric Capture"
     },
@@ -1842,18 +1850,10 @@ window.INDUSTRY_DATA = {
      "zh": "2026.49: Agent Questions"
     },
     {
-     "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-     "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-     "pubDate": "Fri, 04 Dec 2026 17:59:22 +0000",
-     "summary": "Article URL: https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707 Comments URL: https://news.ycombinator.com/item?id=50764421 Points: 16 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness"
-    },
-    {
      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
      "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
      "pubDate": "Fri, 04 Dec 2026 17:56:12 +0000",
-     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 50 # Comments: 4",
+     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 63 # Comments: 6",
      "source": "Hacker News",
      "zh": "Rare books destroyed in freakish truck crash, upending Oakland man's future"
     },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "2026 DPReview Awards: Sony RX10 V earns honorable mention for Best Compact Camera",
+     "link": "https://www.dpreview.com/news/2026-awards-best-compact-honorable-mention/",
+     "pubDate": "Fri, 04 Dec 2026 19:19:49 +0000",
+     "summary": "It only does everything.",
+     "source": "DPReview",
+     "zh": "2026 DPReview Awards: Sony RX10 V earns honorable mention for Best Compact Camera"
+    },
+    {
+     "title": "Official YouTube app begins rolling out on Android Auto",
+     "link": "https://www.androidauthority.com/android-auto-youtube-app-3743098/",
+     "pubDate": "Fri, 04 Dec 2026 19:09:28 +0000",
+     "summary": "The background audio feature is missing, at least for now.",
+     "source": "Android Authority",
+     "zh": "Official YouTube app begins rolling out on Android Auto"
+    },
     {
      "title": "Here’s a rare look at the prototype Pixel 2 XL HTC made",
      "link": "https://www.androidauthority.com/htc-made-pixel-2-xl-prototype-3743084/",
@@ -2216,22 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "This version of the Odyssey G8 is the first 6K gaming monitor, but far from the best one today.",
      "source": "Engadget",
      "zh": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor"
-    },
-    {
-     "title": "Android 17 breaks Ray-Ban Meta calls on some phones",
-     "link": "https://www.androidauthority.com/ray-ban-meta-android-17-calling-issues-3743027/",
-     "pubDate": "Fri, 04 Dec 2026 13:29:08 +0000",
-     "summary": "One phone maker already has a fix lined up for December.",
-     "source": "Android Authority",
-     "zh": "Android 17 breaks Ray-Ban Meta calls on some phones"
-    },
-    {
-     "title": "vivo S70 series launch date is now official",
-     "link": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php",
-     "pubDate": "Fri, 04 Dec 2026 14:01:03 +0100",
-     "summary": "vivo has confirmed the launch date of its S70 series in China, following the opening of blind pre-orders late last month. The company also shared a short teaser video on its social media channels, but kept the phones' designs under wraps. The vivo S70 series will debut in China on December 14, the c",
-     "source": "GSMArena",
-     "zh": "vivo S70 series launch date is now official"
     }
    ]
   },
@@ -2241,6 +2241,46 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "New York Times shutting down APIs to protect unauthorized use of content",
+     "link": "https://seekingalpha.com/news/4679691-new-york-times-shutting-down-apis-to-protect-unauthorized-use-of-content?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 14:21:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "New York Times shutting down APIs to protect unauthorized use of content"
+    },
+    {
+     "title": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt",
+     "link": "https://seekingalpha.com/news/4679693-strategy-coinbase-raised-to-neutral-from-sell-at-monness-crespi-hardt?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 14:19:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt"
+    },
+    {
+     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+     "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+     "pubDate": "Fri, 04 Dec 2026 19:17:57 GMT",
+     "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+     "source": "CNBC",
+     "zh": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info"
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 19:15:00 GMT",
+     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+     "source": "MarketWatch",
+     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
+    },
+    {
+     "title": "韩国股市反弹遭遇“迎头一击”，外资暂停连续六日买入",
+     "link": "https://wallstreetcn.com/articles/3787398",
+     "pubDate": "Sat, 05 Dec 2026 03:09:42 +0800",
+     "summary": "韩国股市刚刚出现的反弹势头遭遇迎头一击。 韩国综合股价指数在关键技术阻力位附近掉头下跌，结束此前的上行势头，外资也在连续六个交易日净买入后于周五暂停买入，AI科技股重新成为市场抛售压力的集中所在。 本轮回调发生在韩国股市快速反弹之后。此前，外资大举买入韩国股票，本周净买入金额达到36亿美元，其中32亿美元流向科技板块，AI产业链成为推动指数上行的重要力量。 但随着指数在重要下降趋势线和50日均线附近受阻，市场情绪开始转变。 与此同时，OpenAI收入低于内部预期的消息进一步打击科技股风险偏好，投资者开始重新审视AI巨额资本开支能否获得足够的商业收入支撑。 不过，外资暂停买入尚不意味着市场全面转",
+     "source": "华尔街见闻",
+     "zh": "韩国股市反弹遭遇“迎头一击”，外资暂停连续六日买入"
+    },
     {
      "title": "AI繁荣背后又添“网络安全税”！高盛警告传统软件、中小银行面临新压力",
      "link": "https://wallstreetcn.com/articles/3787399",
@@ -2272,14 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "当地时间12月4日，南方共同市场（南共市）第69次首脑会议在乌拉圭首都蒙得维的亚开幕。阿根廷、巴西、乌拉圭、巴拉圭和玻利维亚五国总统出席会议。 乌拉圭总统奥尔西在开幕致辞中欢迎各国代表。他表示，南共市是成员国共同历史和区域一体化的重要成果，也是推动各国经济和贸易发展的重要工具。 本届峰会重点议题包括南共市与欧盟贸易协定的落实、区域经济一体化以及成员国对外贸易合作。根据会议安排，乌拉圭将于当天把南共市轮值主席国职权移交给阿根廷。阿根廷将在2027年上半年主持南共市工作，并推动其提出的贸易开放和机制灵活化议程。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "南方共同市场第69次首脑会议开幕"
-    },
-    {
-     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-     "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-     "pubDate": "Fri, 04 Dec 2026 19:00:46 GMT",
-     "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
-     "source": "CNBC",
-     "zh": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info"
     },
     {
      "title": "Potential government shutdown could derail holiday travel",
@@ -2402,12 +2434,12 @@ window.INDUSTRY_DATA = {
      "zh": "纳指跌超2% 费城半导体指数跌逾5% 英伟达股价大跌"
     },
     {
-     "title": "Truist Financial downgraded to Sell equivalent at Morgan Stanley",
-     "link": "https://seekingalpha.com/news/4679687-truist-financial-downgraded-to-sell-equivalent-at-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 13:26:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Truist Financial downgraded to Sell equivalent at Morgan Stanley"
+     "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+     "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+     "pubDate": "Fri, 04 Dec 2026 18:25:37 GMT",
+     "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
+     "source": "CNBC",
+     "zh": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors"
     },
     {
      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
@@ -2416,14 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "Freedom Holding Corp.’s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
      "source": "MarketWatch",
      "zh": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging."
-    },
-    {
-     "title": "Bitcoin falls below $50K for the first time since 2024 amid AI encryption fears",
-     "link": "https://seekingalpha.com/news/4679688-bitcoin-falls-below-50k-for-the-first-time-since-2024-amid-ai-encryption-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 13:18:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bitcoin falls below $50K for the first time since 2024 amid AI encryption fears"
     },
     {
      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
@@ -2456,30 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
      "source": "Financial Times",
      "zh": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat"
-    },
-    {
-     "title": "US economy unexpectedly loses 6,000 jobs in November",
-     "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 18:04:11 GMT",
-     "summary": "Report comes ahead of Federal Reserve meeting next week",
-     "source": "Financial Times",
-     "zh": "US economy unexpectedly loses 6,000 jobs in November"
-    },
-    {
-     "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-     "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 18:00:00 GMT",
-     "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
-     "source": "MarketWatch",
-     "zh": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?"
-    },
-    {
-     "title": "The meaning of Warren Buffett",
-     "link": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 17:45:10 GMT",
-     "summary": "An American icon leaves enduring lessons for business and society",
-     "source": "Financial Times",
-     "zh": "The meaning of Warren Buffett"
     }
    ]
   },

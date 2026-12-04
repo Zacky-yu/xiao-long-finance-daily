@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/5 00:32:10",
+ "generated_at": "2026/12/5 00:52:09",
  "recent_days": 7,
  "industries": [
   {
@@ -33,28 +33,12 @@
      "zh": "Ash: a leading Physical AI model built for the edge"
     },
     {
-     "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
-     "link": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-     "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
-     "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
-     "source": "KDnuggets",
-     "zh": "Forget LLMs: Next-Concept Modeling Could Change AI Forever"
-    },
-    {
      "title": "The biggest obstacle to runaway AI is paying for compute",
      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
      "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
      "source": "TechCrunch AI",
      "zh": "The biggest obstacle to runaway AI is paying for compute"
-    },
-    {
-     "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
-     "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-     "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
-     "summary": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect.",
-     "source": "KDnuggets",
-     "zh": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama"
     },
     {
      "title": "《姜子牙》导演新作首映！19个月拍出海战大片，用可灵AI做了超10万个镜头",
@@ -247,6 +231,22 @@
      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
      "source": "TechCrunch AI",
      "zh": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+    },
+    {
+     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+     "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+     "pubDate": "Fri, 04 Dec 2026 00:14:12 +0000",
+     "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+     "source": "TechCrunch AI",
+     "zh": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
+    },
+    {
+     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "link": "https://huggingface.co/blog/qwen4",
+     "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Welcome Qwen 4: Cutting-edge intelligence on-device"
     }
    ]
   },
@@ -263,6 +263,14 @@
      "summary": "For decades, semiconductor innovation was primarily associated with transistor scaling. Today, the increasing computational, memory and communication requirements of artificial intelligence infrastructure are driving a broader technological transformation. Advanced packaging is evolving from an inte",
      "source": "SemiWiki",
      "zh": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?"
+    },
+    {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
     },
     {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
@@ -423,14 +431,6 @@
      "summary": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering […] The post Arm and Infinity Nikki partner on Neural Super Sampling appeared first",
      "source": "Electronics Weekly",
      "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
-    },
-    {
-     "title": "Globalfoundries adds two process variants",
-     "link": "https://www.electronicsweekly.com/news/business/globalfoundries-adds-two-process-variants-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 06:12:11 +0000",
-     "summary": "GlobalFoundries hasxannounced two new platform additions to its industry-leading 55nm bipolar CMOS-DMOS (BCD) technology portfolio: a second-generation BCD platform (BCD Gen2) optimized for high-performance mixed-signal and power management applications, and […] The post Globalfoundries adds two pro",
-     "source": "Electronics Weekly",
-     "zh": "Globalfoundries adds two process variants"
     },
     {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
@@ -633,6 +633,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Ryvid is teasing a mysterious new low-cost electric motorcycle called the Remix",
+     "link": "https://electrek.co/2026/12/04/ryvid-is-teasing-a-mysterious-new-low-cost-electric-motorcycle-called-the-remix/",
+     "pubDate": "Fri, 04 Dec 2026 16:36:42 +0000",
+     "summary": "Electric motorcycle maker Ryvid appears to be getting ready to reveal its next model, and while the company isn’t saying much yet, the clues surrounding the mysterious new Ryvid Remix are starting to pile up. more…",
+     "source": "Electrek",
+     "zh": "Ryvid is teasing a mysterious new low-cost electric motorcycle called the Remix"
+    },
+    {
      "title": "This luxury brand could be making a sudden US exit",
      "link": "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/",
      "pubDate": "Fri, 04 Dec 2026 15:31:25 +0000",
@@ -737,14 +745,6 @@
      "zh": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042"
     },
     {
-     "title": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
-     "link": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
-     "pubDate": "Thu, 03 Dec 2026 23:29:10 +0000",
-     "summary": "Some Texas homeowners could get whole-home battery backup and earn $2,100 in electricity bill credits over five years under a new virtual power plant (VPP) pilot from Enphase Energy and Vistra. The program also gives homeowners who choose a prepaid lease an option to own the battery outright after f",
-     "source": "Electrek",
-     "zh": "Enphase’s Texas home battery pilot offers $2,100 in bill credits"
-    },
-    {
      "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
      "link": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
      "pubDate": "Thu, 03 Dec 2026 23:01:38 +0000",
@@ -833,6 +833,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+     "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+     "pubDate": "Fri, 04 Dec 2026 10:44:00 -0600",
+     "summary": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks. Friday, December 04, 2026 Oil prices are set for a hefty $5 per barrel loss this week as rising US crude and product inventories, thin trading activity after weeks of p",
+     "source": "OilPrice",
+     "zh": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks"
+    },
+    {
+     "title": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Renewables-Hit-Record-654-Share-of-Germanys-Power-Generation.html",
+     "pubDate": "Fri, 04 Dec 2026 10:30:00 -0600",
+     "summary": "Germany’s renewable energy output jumped by 12.2% in the third quarter of 2026, bringing the share of renewable energy in total electricity generation to a record-high 65.4%, the German Federal Statistics Office said on Friday. Wind and photovoltaic (PV) solar generation both jumped between July and",
+     "source": "OilPrice",
+     "zh": "Renewables Hit Record 65.4% Share of Germany’s Power Generation"
+    },
+    {
      "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
      "link": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
      "pubDate": "Fri, 04 Dec 2026 16:01:05 +0000",
@@ -913,14 +929,6 @@
      "zh": "South Korea to fund grid storage and solar in 2027 climate budget"
     },
     {
-     "title": "UK Approves 16 Battery and Pumped Hydro Storage Projects",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Approves-16-Battery-and-Pumped-Hydro-Storage-Projects.html",
-     "pubDate": "Fri, 04 Dec 2026 07:30:00 -0600",
-     "summary": "The UK’s energy watchdog, Ofgem, and the UK government on Friday approved 16 battery and pumped hydro projects under a Long Duration Electricity Storage scheme aimed at boosting renewable energy supply when it is most needed. The scheme will increase energy security as it would add capacity of 7.6 g",
-     "source": "OilPrice",
-     "zh": "UK Approves 16 Battery and Pumped Hydro Storage Projects"
-    },
-    {
      "title": "Canadian Solar Q3 solar module shipments fall 31%",
      "link": "https://www.pv-tech.org/canadian-solar-q3-solar-module-shipments-fall-31/",
      "pubDate": "Fri, 04 Dec 2026 12:40:10 +0000",
@@ -935,14 +943,6 @@
      "summary": "The project combines four-hour energy storage with grid-forming capabilities and an electrolyte leasing model to reduce upfront investment costs. The post China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant appeared first on pv magazine Global .",
      "source": "pv magazine",
      "zh": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant"
-    },
-    {
-     "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
-     "link": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
-     "pubDate": "Fri, 04 Dec 2026 06:30:00 -0600",
-     "summary": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain. Reports of tanker attacks near the Strait of Hormuz brought buyers back, while rising U.S. inventories and record production gave sellers a reason to press on Thursday. At 23:44 GMT Thursday,",
-     "source": "OilPrice",
-     "zh": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production"
     },
     {
      "title": "Chinese PV Industry Brief: Power giants advance 14.24 GW of solar module procurement",
@@ -1737,6 +1737,14 @@
    "total": 18,
    "items": [
     {
+     "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+     "link": "https://www.ithome.com/1/037/316.htm",
+     "pubDate": "Fri, 04 Dec 2026 16:26:04 GMT",
+     "summary": "IT之家 12 月 5 日消息，英伟达 CEO 黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。 黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。 据 CBS News 报道，共和党参议员戴夫 · 麦考密克在听证会上询问黄仁勋，黄乐求职时两人的关系是否已经结束，以及考虑聘用曾与自己有过婚外关系的客户是否合适。 黄仁勋回答称，他最后一次见到她时，黄乐已经从新加坡数据中心企业 Megaspeed 离职，正在考虑下一步的职业方向，并提出“英伟达在",
+     "source": "IT之家",
+     "zh": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用"
+    },
+    {
      "title": "Sources: YouTube is in talks about selling its ads via outside ad tech platforms like Yahoo and The Trade Desk, possibly as early as Q1, amid slowing ad growth (The Information)",
      "link": "https://www.techmeme.com/261204/p19#a261204p19",
      "pubDate": "Fri, 04 Dec 2026 11:20:32 -0500",
@@ -1788,7 +1796,7 @@
      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
      "link": "https://an.dywa.ng/ecc.html",
      "pubDate": "Fri, 04 Dec 2026 16:00:11 +0000",
-     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 26 # Comments: 1",
+     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 73 # Comments: 40",
      "source": "Hacker News",
      "zh": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
     },
@@ -1812,17 +1820,25 @@
      "title": "HN Jobs Trends",
      "link": "https://hnjobs.mathieularose.com/",
      "pubDate": "Fri, 04 Dec 2026 15:57:57 +0000",
-     "summary": "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 36 # Comments: 13",
      "source": "Hacker News",
      "zh": "HN Jobs Trends"
     },
     {
-     "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财务报告 10-Q 文件",
+     "title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+     "link": "https://www.solidot.org/story?sid=86082",
+     "pubDate": "Fri, 04 Dec 2026 23:55:49 +0800",
+     "summary": "密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了。医学专家没能确定其具体死因，但所有证据显示他死于 AGS 过敏反应导致的致命休克。当地的一种硬蜱孤星蜱（lone star tick）在叮咬人之后会诱发名为 alpha-gal syndrome（AGS）的过敏反应。被孤星蜱叮咬后人体会产生针对 alpha-gal 的抗体——此类抗体属于 immunoglobulin E 或 IgE。在孤星蜱常见的地区，体内携带针对 alpha-gal 的特异性 IgE 抗体的人群比例可能高达 30%。对大多数人而言，携带 IgE 抗体不会",
+     "source": "Solidot",
+     "zh": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡"
+    },
+    {
+     "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件",
      "link": "https://www.ithome.com/1/037/312.htm",
      "pubDate": "Fri, 04 Dec 2026 15:54:51 GMT",
      "summary": "IT之家 12 月 4 日消息，英伟达美股股价 12 月 4 日大幅下跌，截至IT之家发稿跌幅超过 9%。 大部分财经媒体认为，此次市场抛售与英伟达公司可能推迟向美国证券交易委员会（SEC）提交季度财务报告 10-Q 文件的消息有关。 Semafor 记者 Rohan Goswami 今日在 X 上发文称，英伟达预计将推迟提交季度 10-Q 文件。路透社称，相关消息传出后，英伟达股价在盘前交易中跌幅超过 6%；公司当时尚未回应路透社的置评请求。 英伟达此次需要提交的是截至 10 月 25 日的第三财季 10-Q 报告。公司已于 11 月 17 日公布该季度业绩。 按美国证券监管要求，大型加速申",
      "source": "IT之家",
-     "zh": "英伟达美股跌超 9%，公司预计将推迟提交季度财务报告 10-Q 文件"
+     "zh": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件"
     },
     {
      "title": "Sources: Chinese AI startups StepFun and Infinigence halted Hong Kong IPO plans as China reviews tech investments linked to Shanghai party chief Chen Jining (Reuters)",
@@ -1836,7 +1852,7 @@
      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
      "link": "https://cleanyour.tv",
      "pubDate": "Fri, 04 Dec 2026 15:44:29 +0000",
-     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 19 # Comments: 5",
+     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 37 # Comments: 10",
      "source": "Hacker News",
      "zh": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV"
     },
@@ -1857,18 +1873,18 @@
      "zh": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场"
     },
     {
-     "title": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市",
-     "link": "https://www.ithome.com/1/037/310.htm",
-     "pubDate": "Fri, 04 Dec 2026 15:12:48 GMT",
-     "summary": "IT之家 12 月 4 日消息，东风本田今日公布 2027 款英仕派内饰官图，将于 12 月 6 日 17:00-18:00 正式上市。 从本次公布的内饰官图来看，可以看到座椅更具包裹性，座椅舒适度上预计有大幅提升。此外在车顶还看到了分段式的全景天窗。此外，新车前排预计将搭载大尺寸液晶屏，在智能化上也将同步提升。 作为年度改款，2027 款英仕派在外观上不会进行大幅调整。结合预告信息，新车前脸延续现款设计，进气格栅保留竖直辐条修饰，并且继续提供五辐轮辋。 配置是本次调整的重点。公开报道显示，2027 款英仕派将把部分现有高配车型上的舒适与安全功能下放至中低配版本，以提升入门车型的产品力。 动力",
-     "source": "IT之家",
-     "zh": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市"
+     "title": "全球暖化增加闪电的频率",
+     "link": "https://www.solidot.org/story?sid=86081",
+     "pubDate": "Fri, 04 Dec 2026 23:17:22 +0800",
+     "summary": "根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%；到本世纪末，这一增幅最高达到 140%，即全球每升温 1 摄氏度，闪电频率增加 30%。热带地区预计将会出现总量上的最大增幅；而高纬度地区——目前闪电较为罕见——则会出现比例上最大的增幅，其中阿拉斯加地区的闪电频率预计会增加 500%。",
+     "source": "Solidot",
+     "zh": "全球暖化增加闪电的频率"
     },
     {
      "title": "Wax: A User-Friendly Syntax for WebAssembly",
      "link": "https://tarides.com/blog/2026-11-26-wax/",
      "pubDate": "Fri, 04 Dec 2026 15:12:21 +0000",
-     "summary": "Article URL: https://tarides.com/blog/2026-11-26-wax/ Comments URL: https://news.ycombinator.com/item?id=50761885 Points: 38 # Comments: 7",
+     "summary": "Article URL: https://tarides.com/blog/2026-11-26-wax/ Comments URL: https://news.ycombinator.com/item?id=50761885 Points: 50 # Comments: 10",
      "source": "Hacker News",
      "zh": "Wax: A User-Friendly Syntax for WebAssembly"
     },
@@ -1900,7 +1916,7 @@
      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
      "link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
      "pubDate": "Fri, 04 Dec 2026 14:37:23 +0000",
-     "summary": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 203 # Comments: 107",
+     "summary": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 225 # Comments: 134",
      "source": "Hacker News",
      "zh": "Richest 0.01% of Americans now hold their largest share of wealth in US history"
     },
@@ -1940,7 +1956,7 @@
      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
      "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
      "pubDate": "Fri, 04 Dec 2026 13:52:04 +0000",
-     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off Comments URL: https://news.ycombinator.com/item?id=50760716 Points: 98 # Comments: 67",
+     "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off Comments URL: https://news.ycombinator.com/item?id=50760716 Points: 111 # Comments: 74",
      "source": "Hacker News",
      "zh": "Fears over OpenAI missing revenue targets prompt tech sell-off"
     },
@@ -1959,22 +1975,6 @@
      "summary": "一家企业能够成就一两个杰出人物，或许有时代和机遇的因素；能够持续产生一批突破年龄、性别和资历限制的管理者，则体现了某种组织能力。",
      "source": "钛媒体",
      "zh": "字节何以多女将"
-    },
-    {
-     "title": "孙洁掌舵十年，携程不要诸侯了",
-     "link": "https://www.tmtpost.com/8228276.html",
-     "pubDate": "Fri, 04 Dec 2026 20:31:29 +0800",
-     "summary": "给梁建章搭的增长机器换零件。",
-     "source": "钛媒体",
-     "zh": "孙洁掌舵十年，携程不要诸侯了"
-    },
-    {
-     "title": "特斯拉FSD在华开推，6.4万元的生意还好做吗？",
-     "link": "https://www.tmtpost.com/8229695.html",
-     "pubDate": "Fri, 04 Dec 2026 20:28:35 +0800",
-     "summary": "传闻已久的特斯拉FSD入华，随着新版辅助驾驶开启推送，终于迎来实质性进展。",
-     "source": "钛媒体",
-     "zh": "特斯拉FSD在华开推，6.4万元的生意还好做吗？"
     }
    ]
   },
@@ -1984,6 +1984,38 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung Galaxy A18 5G may debut in 3 familiar colors",
+     "link": "https://www.androidauthority.com/samsung-galaxy-a18-5g-colors-leak-3743063/",
+     "pubDate": "Fri, 04 Dec 2026 16:45:19 +0000",
+     "summary": "The budget phone is expected to launch next month.",
+     "source": "Android Authority",
+     "zh": "Samsung Galaxy A18 5G may debut in 3 familiar colors"
+    },
+    {
+     "title": "AirPods Pro 4: Four new features coming next year",
+     "link": "https://9to5mac.com/2026/12/04/airpods-pro-4-four-new-features-coming-next-year/",
+     "pubDate": "Fri, 04 Dec 2026 16:42:01 +0000",
+     "summary": "AirPods Pro 4 are coming next year, and early reporting points to at least four new features in the works. Here’s what rumors say. more…",
+     "source": "9to5Mac",
+     "zh": "AirPods Pro 4: Four new features coming next year"
+    },
+    {
+     "title": "NYC bans the fastest class of e-bikes",
+     "link": "https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/",
+     "pubDate": "Fri, 04 Dec 2026 16:41:51 +0000",
+     "summary": "The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.",
+     "source": "Engadget",
+     "zh": "NYC bans the fastest class of e-bikes"
+    },
+    {
+     "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming",
+     "link": "https://www.gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php",
+     "pubDate": "Fri, 04 Dec 2026 17:33:02 +0100",
+     "summary": "Qualcomm's Snapdragon 8 Elite Extreme Gen 6 chipset, which debuted in September, already puts a lot of emphasis on on-device AI. Now the company's CEO, Cristiano Amon, has revealed that Qualcomm will announce a dedicated AI coprocessor at Mobile World Congress in March. Speaking at the UBS Global Te",
+     "source": "GSMArena",
+     "zh": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming"
+    },
     {
      "title": "Deals: AirPods 5 $99, MacBook Air $400 off, M5 iPad Pro $415 off, Silver (RED) AirPods Max 2 $100 off, more",
      "link": "https://9to5mac.com/2026/12/04/deals-airpods-5-99-macbook-m5-ipad-pro-silver-red/",
@@ -2065,6 +2097,14 @@
      "zh": "Apple TV hit series named among 10 best shows of the year"
     },
     {
+     "title": "Boox Picco just might be the no-frills tiny ereader of my dreams",
+     "link": "https://www.engadget.com/2334595/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/",
+     "pubDate": "Fri, 04 Dec 2026 14:30:00 +0000",
+     "summary": "The Boox Picco is an ereader you really can take anywhere.",
+     "source": "Engadget",
+     "zh": "Boox Picco just might be the no-frills tiny ereader of my dreams"
+    },
+    {
      "title": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset",
      "link": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php",
      "pubDate": "Fri, 04 Dec 2026 15:06:02 +0100",
@@ -2121,14 +2161,6 @@
      "zh": "vivo S70 series launch date is now official"
     },
     {
-     "title": "AirPods 5 with ANC just dropped to under $100 for the first time",
-     "link": "https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time/",
-     "pubDate": "Fri, 04 Dec 2026 12:16:54 +0000",
-     "summary": "You can now score the current-generation set of AirPods 5 with ANC at under $100 . I seriously love AirPods Pro 3 , and they are clearly the best AirPods (earbuds) you can buy, but the new AirPods 5 feature ANC this time around to deliver some serious value, and are now literally half the price with",
-     "source": "9to5Mac",
-     "zh": "AirPods 5 with ANC just dropped to under $100 for the first time"
-    },
-    {
      "title": "iPhone 20 Pro may get a 3D-printed titanium mid-frame",
      "link": "https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php",
      "pubDate": "Fri, 04 Dec 2026 12:56:02 +0100",
@@ -2161,14 +2193,6 @@
      "zh": "Chrome will start showing a full-page warning for some websites in March, and here’s why"
     },
     {
-     "title": "Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera?",
-     "link": "https://www.androidauthority.com/pixel-11-pro-xl-vs-iphone-18-pro-max-camera-3741698/",
-     "pubDate": "Fri, 04 Dec 2026 11:00:33 +0000",
-     "summary": "Let's find out which of the big US brands has the best camera phone this year.",
-     "source": "Android Authority",
-     "zh": "Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera?"
-    },
-    {
      "title": "Gemini 4 Neon now available for AI Mode in Google Search",
      "link": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
      "pubDate": "Fri, 04 Dec 2026 11:00:00 +0000",
@@ -2199,30 +2223,6 @@
      "summary": "Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.",
      "source": "Engadget",
      "zh": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance"
-    },
-    {
-     "title": "DoorDash confirms user data was lost in AI-enabled data breach",
-     "link": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
-     "pubDate": "Fri, 04 Dec 2026 09:20:18 +0000",
-     "summary": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
-     "source": "Engadget",
-     "zh": "DoorDash confirms user data was lost in AI-enabled data breach"
-    },
-    {
-     "title": "Meta is considering a smartphone as part of its Muse hardware plans",
-     "link": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
-     "pubDate": "Fri, 04 Dec 2026 10:14:02 +0100",
-     "summary": "Meta has spent years building a computing platform to cut its reliance on Apple and Google, investing heavily in AR and VR, and has shipped increasingly popular smart glasses. But it never managed to put together an ecosystem that could rival the big smartphone makers. Today, Bloomberg's Mark Gurman",
-     "source": "GSMArena",
-     "zh": "Meta is considering a smartphone as part of its Muse hardware plans"
-    },
-    {
-     "title": "iQOO tells the design story of the iQOO 16s",
-     "link": "https://www.gsmarena.com/iqoo_16s_vector_grey_design_story-news-75771.php",
-     "pubDate": "Fri, 04 Dec 2026 09:11:02 +0100",
-     "summary": "iQOO will launch the iQOO 16s in Malaysia and Russia next week, followed by India. iQOO Malaysia revealed that the iQOO 16s will come in Vector Grey and Shadow Black, while Russian retailers revealed its specs. Today, iQOO's Indian branch shared the design story of the iQOO 16s' Vector Grey model. T",
-     "source": "GSMArena",
-     "zh": "iQOO tells the design story of the iQOO 16s"
     }
    ]
   },
@@ -2233,60 +2233,124 @@
    "total": 13,
    "items": [
     {
+     "title": "U.S. stocks struggle in the red; AI trade dips as OpenAI drags markets",
+     "link": "https://seekingalpha.com/news/4679549-sp500-nasdaq-composite-dow-jones-stock-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 11:44:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. stocks struggle in the red; AI trade dips as OpenAI drags markets"
+    },
+    {
+     "title": "KNOP outlines 93% 2028 charter coverage including options while advancing Petrobras-linked fleet growth",
+     "link": "https://seekingalpha.com/news/4679660-knop-outlines-93-percent-2028-charter-coverage-including-options-while-advancing-petrobras?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 11:43:01 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "KNOP outlines 93% 2028 charter coverage including options while advancing Petrobras-linked fleet growth"
+    },
+    {
      "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-     "pubDate": "Fri, 04 Dec 2026 16:27:39 GMT",
+     "pubDate": "Fri, 04 Dec 2026 16:39:36 GMT",
      "summary": "Prosecutors are seeking a prison term of five years for Bolton, who also served as U.S. ambassador to the United Nations.",
      "source": "CNBC",
      "zh": "John Bolton, former Trump advisor, set for sentencing for retaining defense info"
     },
     {
-     "title": "MP Materials, USA Rare Earth plunge as Pentagon said to allow Chinese critical minerals",
-     "link": "https://seekingalpha.com/news/4679631-mp-materials-usa-rare-earth-plunge-as-pentagon-said-to-allow-chinese-critical-minerals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 11:25:34 -0500",
+     "title": "Applied Optoelectronics sinks 10% amid broad technology pullback",
+     "link": "https://seekingalpha.com/news/4679613-applied-optoelectronics-sinks-10-amid-broad-technology-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 11:39:14 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "MP Materials, USA Rare Earth plunge as Pentagon said to allow Chinese critical minerals"
+     "zh": "Applied Optoelectronics sinks 10% amid broad technology pullback"
     },
     {
-     "title": "Tyra Biosciences climbs 10% as its recent rally continues",
-     "link": "https://seekingalpha.com/news/4679615-tyra-biosciences-climbs-10-as-its-recent-rally-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 11:25:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Tyra Biosciences climbs 10% as its recent rally continues"
+     "title": "知名车企，拟提前换届！创办人、董事长将退出",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948138826.html",
+     "pubDate": "Sat, 05 Dec 2026 00:37:58 +0800",
+     "summary": "海马汽车 （SZ000572，股价2.73元）选择 提前换届 。12月4日晚间披露的公告显示，第十三届董事会将由9名董事组成——非独立董事6名、独立董事3名，任期3年。刘锐、卢国纲、覃铭、董国强、马昕、郑立获提名为非独立董事候选人，李伟、杜传利、孟兆胜获提名为独立董事候选人，其中两人为会计专业人士。 名单之外，是三个熟悉的名字：董事长 景柱 、独立董事 林进挺 在换届后不再担任公司任何职务，董事陈高潮不再担任董事但继续在公司任职。 十二届董事会原定2027年6月届满 海马汽车 在公告中给出的换届理由是：“公司第十二届董事会原定任期将于2027年6月届满，根据公司经营管理的实际需要，公司董事会决",
+     "source": "东方财富股票",
+     "zh": "知名车企，拟提前换届！创办人、董事长将退出"
     },
     {
-     "title": "Fermi Inc. slumps 12% as five-day rally cools",
-     "link": "https://seekingalpha.com/news/4679617-fermi-inc-slumps-12-percent-as-five-day-rally-cools?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 11:23:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Fermi Inc. slumps 12% as five-day rally cools"
+     "title": "特斯拉中国辅助驾驶套件开放：售价6.4万元，Model 3、Model Y等10个车型版本可开通",
+     "link": "https://finance.eastmoney.com/news/11262,202612053948138744.html",
+     "pubDate": "Sat, 05 Dec 2026 00:37:58 +0800",
+     "summary": "12月4日，《每日经济新闻》记者在 特斯拉 中国官网查阅发现， 特斯拉 中国更新了“ 特斯拉 辅助驾驶”（即特斯拉FSD中国版本）功能适用车型名单。 根据特斯拉方面披露的信息，即日起，符合开通条件且已完成车辆交付及套件购买的车辆，预计2至6周完成开通准备，实际时长可能因情况变化而延长。后续，该功能将逐步覆盖更多车型。 具体来看，此次符合开通条件的车型涉及Model 3、Model Y、Model S及Model X四大车型系列，共计 10个车型版本 。 其中，Model 3包括2023年10月之后生产的后轮驱动版、长续航全轮驱动版，以及2024年6月之后生产的高性能全轮驱动版；Model Y包",
+     "source": "东方财富股票",
+     "zh": "特斯拉中国辅助驾驶套件开放：售价6.4万元，Model 3、Model Y等10个车型版本可开通"
     },
     {
-     "title": "City Therapeutics gains 18%, extending five-day rally",
-     "link": "https://seekingalpha.com/news/4679618-city-therapeutics-gains-18-extending-five-day-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 11:21:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "City Therapeutics gains 18%, extending five-day rally"
+     "title": "美股三大指数表现分化 纳指盘中最大跌幅超2% 英伟达股价大跌",
+     "link": "https://finance.eastmoney.com/news/1345,202612043948065166.html",
+     "pubDate": "Sat, 05 Dec 2026 00:36:33 +0800",
+     "summary": "美东时间周五，美股三大指数表现分化，截至发稿， 道指在平盘附近震荡 ， 纳斯达克 综合 指数跌2.09%， 标普500指数跌1.16% 。 芯片股集体下挫， 费城 半导体 指数跌超5%。个股方面， 英伟达 跌逾7%， 报道称 英伟达 预计将推迟提交10-Q文件； ARM、 AMD、 希捷科技 、 SK海力士 、 西部数据 、 英特尔 、 美光科技 、 博通 均表现弱势。 Anthropic 冲高回落，股价一度创上市以来新高， 纳斯达克 此前宣布， Anthropic 将于12月21日开盘前正式纳入 纳斯达克 100指数，成为该指数成分股。 全球要闻 美国11月非农意外减少0.6万人 远低于预期",
+     "source": "东方财富股票",
+     "zh": "美股三大指数表现分化 纳指盘中最大跌幅超2% 英伟达股价大跌"
     },
     {
-     "title": "Green shoots for AI as animal spirits awaken - Vanda",
-     "link": "https://seekingalpha.com/news/4679649-green-shoots-for-ai-as-animal-spirits-awaken---vanda?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 11:21:39 -0500",
+     "title": "Accelevation Holdings drops 11%, giving back recent five-day gains",
+     "link": "https://seekingalpha.com/news/4679614-accelevation-holdings-drops-11-percent-giving-back-recent-five-day-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 11:35:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Green shoots for AI as animal spirits awaken - Vanda"
+     "zh": "Accelevation Holdings drops 11%, giving back recent five-day gains"
     },
     {
-     "title": "TRU.X Exogenous Risk Pool Series E units ETF declares CAD 0.08 dividend",
-     "link": "https://seekingalpha.com/news/4679652-tru-x-exogenous-risk-pool-series-e-units-etf-declares-cad-0_08-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 11:17:51 -0500",
+     "title": "UiPath faces longer sales cycle but benefits from 'deep customer relationships': analysts",
+     "link": "https://seekingalpha.com/news/4679654-uipath-faces-longer-sales-cycle-but-benefits-from-deep-customer-relationships-analysts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 11:33:45 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "TRU.X Exogenous Risk Pool Series E units ETF declares CAD 0.08 dividend"
+     "zh": "UiPath faces longer sales cycle but benefits from 'deep customer relationships': analysts"
+    },
+    {
+     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+     "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+     "pubDate": "Fri, 04 Dec 2026 16:33:19 GMT",
+     "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+     "source": "CNBC",
+     "zh": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings"
+    },
+    {
+     "title": "经济学家料美联储4个月内至少加息两次 无人预测下周上调50个基点",
+     "link": "https://stock.eastmoney.com/news/11722,202612053948138356.html",
+     "pubDate": "Sat, 05 Dec 2026 00:31:51 +0800",
+     "summary": "一项调查发现，经济学家预计美联储将在四个月内至少再 加息 两次，因为持续的通胀会迫使决策层试图抑制经济中推高价格的部分需求。几乎所有受访的经济学家都认为，美联储将在12月8日至9日的会议上将利率上调0.25个百分点到4%至4.25%的区间。他们还预计，美国央行将在3月再次 加息 ，之后当年内按兵不动。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "经济学家料美联储4个月内至少加息两次 无人预测下周上调50个基点"
+    },
+    {
+     "title": "Icahn Enterprises slumps 30% to a new 52-week low",
+     "link": "https://seekingalpha.com/news/4679616-icahn-enterprises-slumps-30-to-a-new-52-week-low?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 11:31:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Icahn Enterprises slumps 30% to a new 52-week low"
+    },
+    {
+     "title": "英国股市再创收盘历史新高",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948138650.html",
+     "pubDate": "Sat, 05 Dec 2026 00:31:04 +0800",
+     "summary": "德国DAX 30指数初步收涨0.49%，报25938.16点，本周累涨约1.9%。 法国股指初步收跌0.08%，意大利股指初步收跌0.26%、 银行 指数跌0.64%——本周累涨约0.3%，英国股指初步收涨0.69%。 （文章来源：华尔街见闻）",
+     "source": "东方财富股票",
+     "zh": "英国股市再创收盘历史新高"
+    },
+    {
+     "title": "航运碳排规则再遭推迟 伦敦谈判无果而终",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948138561.html",
+     "pubDate": "Sat, 05 Dec 2026 00:31:04 +0800",
+     "summary": "航运 业全球监管机构未能就旨在削减该行业温室气体排放的全面法规达成协议，新一轮谈判已定于明年举行。 外界原本就预期本周在英国伦敦举行的会谈不会敲定任何最终方案。国际海事组织（IMO）秘书长阿塞尼奥·多明格斯（Arsenio Dominguez）周一已发出警告，强调他更看重达成共识，而不是“仓促推进通过”。 谈判将于明年春季继续进行，新规有望在2027年10月的会议上获得通过。 这一进展的停滞与2025年形成了鲜明反差。彼时，市场普遍预期旨在推动 航运 业清洁化转型的新规——包括针对船舶的全球碳税——将被IMO正式采纳。然而，面对美国的坚决反对，这些规则最终未能通过。 在IMO拥有咨询地位的 环",
+     "source": "东方财富股票",
+     "zh": "航运碳排规则再遭推迟 伦敦谈判无果而终"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 16:30:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
     },
     {
      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
@@ -2337,22 +2401,6 @@
      "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     {
-     "title": "白宫国家经济委员会主任哈塞特谈美国总统特朗普对黄仁勋的信任：这属于董事会层面的事",
-     "link": "https://finance.eastmoney.com/news/1351,202612043948130065.html",
-     "pubDate": "Fri, 04 Dec 2026 23:55:01 +0800",
-     "summary": "白宫国家经济委员会主任哈塞特谈美国总统特朗普对黄仁勋的信任：这属于董事会层面的事。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "白宫国家经济委员会主任哈塞特谈美国总统特朗普对黄仁勋的信任：这属于董事会层面的事"
-    },
-    {
-     "title": "“三年百亿元”！京东工业产业集群计划落地：工业品供应链竞争驶向深水区",
-     "link": "https://finance.eastmoney.com/news/11362,202612043948128161.html",
-     "pubDate": "Fri, 04 Dec 2026 23:52:25 +0800",
-     "summary": "往上游走、参与供给端定义，已成为当前工业品电商市场多数玩家绕不开的选择。 12月2日， 京东工业 ·高密安全防护用品产业协同中心揭牌。该中心为 京东工业 产业集群发展计划的落地，同时还发布了 “三年百亿”计划 （三年百亿元销售）。按照规划，协同中心将在本地组建专属运营团队，把服务送到车间产线；向当地开放工业大模型能力等。 《每日经济新闻》记者（以下简称“每经记者”）现场走访星宇安防车间时了解到，从特种纤维纺丝、针织到浸胶定型，一双手套的诞生要经过几十道精密工序，仅星宇一家，一次性丁腈手套一个品类年产能就达 100亿只 。车间之外，这个产业集群也正在寻找新的出口。 星宇安防生产车间。图片来源：企",
-     "source": "东方财富股票",
-     "zh": "“三年百亿元”！京东工业产业集群计划落地：工业品供应链竞争驶向深水区"
-    },
-    {
      "title": "Jobs market hits the brakes with &apos;shocking&apos; 6,000 drop in November, clouding the picture for the Fed",
      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
      "pubDate": "Fri, 04 Dec 2026 15:52:20 GMT",
@@ -2367,46 +2415,6 @@
      "summary": "美国消费者信心在12月初明显反弹，升至十个月以来的最高水平，核心推力来自通胀预期回落与中期选举后情绪改善。 密歇根大学周五公布的初步调查显示，12月消费者信心指数从11月的51.5升至55.7，显著高于彭博调查经济学家给出的53.2预期中值。 分项数据呈现分化：预期指数从52.9跃升至58.8，创近两年新高；现况指数仅从49.4微升至50.8，远低于53.1的预期。民主党人是本轮情绪改善的最大驱动力。 通胀预期同步降温。 消费者对未来一年的通胀预期由3.7%降至3.5%，为2月以来最低；对五至十年的长期通胀预期由3.3%降至3.2%，与2024年以来的最低水平持平。 低失业率与稳健的经济增长，",
      "source": "华尔街见闻",
      "zh": "美国12月密歇根消费者信心指数创10个月新高，通胀预期降温，民主党选民情绪改善最明显"
-    },
-    {
-     "title": "经合组织上调英国经济增长预期",
-     "link": "https://finance.eastmoney.com/news/1352,202612043948129868.html",
-     "pubDate": "Fri, 04 Dec 2026 23:49:14 +0800",
-     "summary": "中新社伦敦12月4日电 (记者欧阳开宇) 经济合作与发展组织(OECD)4日发布最新经济展望报告，上调英国未来数年经济增长预期，指出英国经济韧性超预期，今明两年增速均将跑赢欧元区整体水平。 报告上调英国经济数据预测， 预计英国2026年经济增长1.6%，2027年增速回落至1.2%，2028年回升至1.3% 。相较于今年9月的预测，本轮数据明显上调，此前经合组织预估英国2026年、2027年经济增速仅为1.1%和1.0%。 机构分析指出，受益于全球 人工智能 投资热潮，英国相关产业活力提振，成为经济向好的重要支撑。 此次上调预期对英国现任政府形成利好。对比英国官方预算责任办公室10月预测，经合",
-     "source": "东方财富股票",
-     "zh": "经合组织上调英国经济增长预期"
-    },
-    {
-     "title": "白宫国家经济委员会主任哈塞特：财政部可通过扭转操作压低利率 从而减少赤字",
-     "link": "https://finance.eastmoney.com/news/1351,202612043948128279.html",
-     "pubDate": "Fri, 04 Dec 2026 23:48:44 +0800",
-     "summary": "白宫国家经济委员会主任哈塞特：财政部可通过扭转操作压低利率，从而减少赤字。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "白宫国家经济委员会主任哈塞特：财政部可通过扭转操作压低利率 从而减少赤字"
-    },
-    {
-     "title": "白宫国家经济委员会主任哈塞特：对经济学家科克伦关于通胀的研究很感兴趣",
-     "link": "https://finance.eastmoney.com/news/1351,202612043948128339.html",
-     "pubDate": "Fri, 04 Dec 2026 23:48:33 +0800",
-     "summary": "白宫国家经济委员会主任哈塞特：对经济学家科克伦关于通胀的研究很感兴趣。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "白宫国家经济委员会主任哈塞特：对经济学家科克伦关于通胀的研究很感兴趣"
-    },
-    {
-     "title": "大跌！英伟达，突发大消息",
-     "link": "https://finance.eastmoney.com/news/11228,202612043948126152.html",
-     "pubDate": "Fri, 04 Dec 2026 23:48:12 +0800",
-     "summary": "【导读】 英伟达 又来一个利空消息 中国基金报记者泰勒 大家周末好啊，今晚海外市场依旧不平静。 尽管有非农数据及时“救市”，把美联储加息预期拉回来一点，但万万没想到，风口浪尖的 英伟达 ，又曝出利空消息——要 推迟季报的发布 ，进而引发市场的恐慌，科技股又继续大跌了。 一起看看怎么回事。 12月4日晚间，美股三大指数走势分化，道指基本持平，但 纳指跌超2% ，标普500指数跌超1%。 科技股更为集中的 纳斯达克 100指数，跌幅已接近3%。 以硬件股为主的费城 半导体 指数，则成了重灾区， 暴跌超7% 。 个股方面， 半导体 、 存储芯片 、光 通信 集体暴跌， 英伟达 跌超8% 。 美国就业",
-     "source": "东方财富股票",
-     "zh": "大跌！英伟达，突发大消息"
-    },
-    {
-     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-     "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-     "pubDate": "Fri, 04 Dec 2026 15:47:23 GMT",
-     "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
-     "source": "CNBC",
-     "zh": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings"
     },
     {
      "title": "New York regulator seeks details of AI use in financial services",
@@ -2431,14 +2439,6 @@
      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
      "source": "MarketWatch",
      "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-     "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 15:15:00 GMT",
-     "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-     "source": "MarketWatch",
-     "zh": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?"
     },
     {
      "title": "US economy unexpectedly loses 6,000 jobs in November",

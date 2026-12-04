@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 07:12:01",
+ "generated_at": "2026/12/5 07:24:07",
  "recent_days": 7,
  "industries": [
   {
@@ -266,14 +266,6 @@ window.INDUSTRY_DATA = {
      "zh": "Teaching Robots to Read the Room"
     },
     {
-     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
-     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
-     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
-     "source": "SemiAnalysis",
-     "zh": "No Red Flags: Jensen Is Back, But Things Have Changed"
-    },
-    {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
      "pubDate": "Fri, 04 Dec 2026 18:00:59 +0000",
@@ -458,14 +450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
-     "title": "The Everything Store Now Sells Annapurna Silicon",
-     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
-     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
-     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
-     "source": "SemiAnalysis",
-     "zh": "The Everything Store Now Sells Annapurna Silicon"
-    },
-    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -496,6 +480,22 @@ window.INDUSTRY_DATA = {
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
+    },
+    {
+     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
+     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
+     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
+     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
+     "source": "SemiWiki",
+     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
+    },
+    {
+     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
+     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
+     "pubDate": "Thu, 03 Dec 2026 14:00:15 +0000",
+     "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
+     "source": "SemiWiki",
+     "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
     }
    ]
   },
@@ -1314,6 +1314,14 @@ window.INDUSTRY_DATA = {
      "zh": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous"
     },
     {
+     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
+     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
+    },
+    {
      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
      "link": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
      "pubDate": "Fri, 04 Dec 2026 21:00:00 +0000",
@@ -1338,36 +1346,12 @@ window.INDUSTRY_DATA = {
      "zh": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5"
     },
     {
-     "title": "Artemis III Crew Inspects Orion",
-     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
-     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
-     "source": "NASA",
-     "zh": "Artemis III Crew Inspects Orion"
-    },
-    {
      "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
      "link": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
      "pubDate": "Fri, 04 Dec 2026 15:23:43 +0000",
      "summary": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
      "source": "Space.com",
      "zh": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs"
-    },
-    {
-     "title": "NASA, Italy to Provide Update on Moon Base Plans",
-     "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-     "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
-     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
-     "source": "NASA",
-     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
-    },
-    {
-     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-     "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-     "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
-     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
-     "source": "NASA",
-     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1386,22 +1370,6 @@ window.INDUSTRY_DATA = {
      "zh": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots"
     },
     {
-     "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-     "pubDate": "Fri, 04 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 4 – Northern Mercury from BepiColombo"
-    },
-    {
-     "title": "Major Storm Soaks Southern California",
-     "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-     "pubDate": "Fri, 04 Dec 2026 05:01:00 +0000",
-     "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-     "source": "NASA",
-     "zh": "Major Storm Soaks Southern California"
-    },
-    {
      "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
      "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
      "pubDate": "Fri, 04 Dec 2026 01:38:38 +0000",
@@ -1418,12 +1386,12 @@ window.INDUSTRY_DATA = {
      "zh": "ICON is Producing and Selling Simulated Moon Dust"
     },
     {
-     "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-     "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-     "pubDate": "Thu, 03 Dec 2026 21:14:28 +0000",
-     "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the ",
-     "source": "NASA",
-     "zh": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years"
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
     },
     {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -1474,6 +1442,22 @@ window.INDUSTRY_DATA = {
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
+    },
+    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1504,6 +1488,22 @@ window.INDUSTRY_DATA = {
      "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
      "source": "SpaceNews",
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
+    },
+    {
+     "title": "Starship V3 build and test timelines point toward rapid cadence",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
+     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship V3 build and test timelines point toward rapid cadence"
+    },
+    {
+     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+     "link": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+     "pubDate": "Mon, 30 Nov 2026 21:17:30 +0000",
+     "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week"
     },
     {
      "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
@@ -1746,6 +1746,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等",
+     "link": "https://www.ithome.com/1/037/329.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:11:20 GMT",
+     "summary": "IT之家 12 月 5 日消息，苹果今年 10 月宣布推出 Apple Home Collection 智能家居配件系列，该系列由苹果联合 LG 和施耐德电气共同开发，旨在为用户提供经过筛选和整合的智能家居产品，如今又有三款新品正式上架。 具体来看，这三款 LG 智能家居配件分别为智能温控器、泛光灯摄像头和温度传感器。其中，LG 智能温控器售价 199.95 美元 （IT之家注：现汇率约合 1,334 元人民币） ，LG 泛光灯摄像头售价 399.95 美元 （现汇率约合 2,669 元人民币） ，LG 温度传感器售价 39.95 美元 （现汇率约合 266.6 元人民币） 。 其中，LG 智",
+     "source": "IT之家",
+     "zh": "苹果联合 LG 为 Apple Home Collection 新增三款智能家居配件：含智能温控器、泛光灯摄像头等"
+    },
+    {
+     "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+     "link": "https://www.ithome.com/1/037/328.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:11:04 GMT",
+     "summary": "IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称 OpenAI 总裁格雷格 · 布罗克曼（Greg Brockman）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在 IPO 上市前调整重心， 不再把用户数量作为最重要的指标，转而优先推动近期营收增长，并将其作为“北极星”指标。 IT之家注：“北极星指标”（North Star Metric）是企业管理里的常用说法，指一家公司在特定阶段最看重的那一个核心指标。它像北极星一样，位置固定，能给团队指明方向，所有人的工作都要围绕它来判断对错、取舍优先级。 备忘录显示，OpenAI 今后将以“时间折现收入”",
+     "source": "IT之家",
+     "zh": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”"
+    },
+    {
+     "title": "谷歌开始夺回主导权",
+     "link": "https://www.huxiu.com/article/4911094.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 07:09:02 +0800",
+     "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “谷歌商业模式和企业文化都不错。FB（Facebook）企业文化似乎有点问题，商业模式我没那么懂。” ——段永平（2022年，ChatGPT发布前，今日谷歌的商业模式已经变了，一个是搜索谷歌，另一个是云谷歌） 12月4日，《华尔街日报》援引匿名知情人士消息，OpenAI的ARR（年化营收运行率指标）截至11月底约500亿美元，较其第四季度内部预期低近20%，原因指向GPT‑6.2反响平淡。 Anthropic跟OpenAI是AI产业链的“链主”，往上接云计算公司、GPU、晶圆制造、光刻机、蚀刻机、光刻胶、光模块...往下接各类AI应用公司，包",
+     "source": "虎嗅",
+     "zh": "谷歌开始夺回主导权"
+    },
+    {
+     "title": "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露",
+     "link": "https://www.ithome.com/1/037/327.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:05:31 GMT",
+     "summary": "IT之家 12 月 5 日消息，据外媒 Borncity 报道，德国慕尼黑一家医疗机构 Sonnen Gesundheitszentrum（SOGZ）近日遭遇黑客网络攻击，攻击者窃取了约 22.5 万名患者的个人信息及医疗记录，并以此向运营方勒索赎金。 公开信息显示，慕尼黑 Sonnen Gesundheitszentrum 医疗中心提供血液凝固学、风湿病学、内分泌学、血液学及输血医学等医疗服务，该医疗中心还设有专门的血液凝固学实验室，并提供输血医学、脂质代谢异常等相关检查和诊疗服务。 综合《南德意志报》（Süddeutsche Zeitung），此次事件属于勒索软件攻击。攻击者成功入侵该医疗",
+     "source": "IT之家",
+     "zh": "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露"
+    },
+    {
+     "title": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件",
+     "link": "https://www.ithome.com/1/037/326.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:00:08 GMT",
+     "summary": "IT之家 12 月 5 日消息，据 BleepingComputer 报道，电脑硬件及外设制造商 G.SKILL （芝奇）官方网站昨日遭黑客入侵，攻击者篡改了网站上的软件下载链接，将用户引导至外部恶意域名以分发恶意软件。 据报道， G.SKILL 官方网站 gskill.com 上的部分软件下载链接遭到篡改，原本指向官方网站的下载地址被替换为外部域名 gskill [.]cfd。相应可疑域名于 2026 年 12 月 1 日通过 NiceNIC 注册，托管服务器位于匈牙利，对应 IP 地址为 91.219.238 [.]66。 具体来看，被篡改的下载链接指向 ZIP 压缩包，其中包含一个未经数",
+     "source": "IT之家",
+     "zh": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件"
+    },
+    {
+     "title": "三星三折叠手机再进化，Galaxy Z Trifold2 研发提速",
+     "link": "https://www.ithome.com/1/037/325.htm",
+     "pubDate": "Fri, 04 Dec 2026 22:58:50 GMT",
+     "summary": "IT之家 12 月 5 日消息，科技媒体 sammyguru 昨日（12 月 4 日）发布博文 ，在贸易数据中挖掘发现 Galaxy Z TriFold 2 的踪迹，表明三星正在推进这款三折叠手机的研发。 记录日期为 2026 年 9 月 19 日，从韩国进口，内容为名为“Q9M MAIN LOWER PBA REV0.0”的手机用组装印刷电路板（PCB）。IT之家此前报道，Q9m 对应的就是三星三折叠手机 Galaxy Z Trifold 继任者，上市后预估名为 Galaxy Z Trifold2。 三星于 2025 年首次推出 Galaxy Z Trifold，采用三块屏幕面板和两个铰链。",
+     "source": "IT之家",
+     "zh": "三星三折叠手机再进化，Galaxy Z Trifold2 研发提速"
+    },
+    {
      "title": "Instagram 平台出现间歇性服务故障，用户无法正常发布内容",
      "link": "https://www.ithome.com/1/037/324.htm",
      "pubDate": "Fri, 04 Dec 2026 22:54:06 GMT",
@@ -1760,38 +1808,6 @@ window.INDUSTRY_DATA = {
      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
      "source": "Ars Technica",
      "zh": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent"
-    },
-    {
-     "title": "消息称英特尔 Raptor Lake Next 处理器将与 Nova Lake-S 同场明年 2 月发布",
-     "link": "https://www.ithome.com/1/037/323.htm",
-     "pubDate": "Fri, 04 Dec 2026 22:50:16 GMT",
-     "summary": "IT之家 12 月 5 日消息，消息源 @jaykihn0 于 12 月 3 日在 X 平台发布推文，爆料称英特尔可能不会在 CES 2027 期间推出 Raptor Lake Next 桌面处理器， 可能会选择 2027 年 2 月随 Nova Lake-S 系列处理器一同发布。 Raptor Lake Next 被视作英特尔延续 LGA 1700 平台生命周期的重要举措。该系列将基于初代 Raptor Lake 设计，而非 Raptor Lake Refresh，最大亮点是同时支持 DDR4 与 DDR5 内存。在 DDR5 价格因全球内存供应紧张而大幅上涨的背景下，这一策略可为预算型装机",
-     "source": "IT之家",
-     "zh": "消息称英特尔 Raptor Lake Next 处理器将与 Nova Lake-S 同场明年 2 月发布"
-    },
-    {
-     "title": "谷歌开始面向 Pixel 手机推送 Android 18 Beta 1，代号“daifuku”",
-     "link": "https://www.ithome.com/1/037/322.htm",
-     "pubDate": "Fri, 04 Dec 2026 22:48:13 GMT",
-     "summary": "IT之家 12 月 5 日消息，谷歌现已开始面向 Pixel 手机推送 Android 18 Beta 1，较外界预期提前数月，让开发者和用户能够抢先体验下一代 Android 系统。 Android 18 的内部代号为“daifuku”，取自亚洲传统甜点大福，通常指包裹甜馅的小型糯米糕，在日语中也有“大吉大利”的寓意。 目前，Android 18 Beta 1 引入的新功能主要面向开发者，谷歌计划会在第二或第三个测试版本中，逐步加入更多面向普通用户的功能和界面调整。 本次 Android 18 Beta 测试计划将采用每两周一次的更新节奏 。。 谷歌计划在明年 2 月实现 Android 1",
-     "source": "IT之家",
-     "zh": "谷歌开始面向 Pixel 手机推送 Android 18 Beta 1，代号“daifuku”"
-    },
-    {
-     "title": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼",
-     "link": "https://www.ithome.com/1/037/321.htm",
-     "pubDate": "Fri, 04 Dec 2026 22:38:51 GMT",
-     "summary": "IT之家 12 月 5 日消息，据 Variety 报道，派拉蒙天空之舞（Paramount Skydancee，IT之家注：2025 年 8 月 7 日，全国娱乐、天空之舞传媒和派拉蒙全球合并后成立派拉蒙天空之舞公司）正面临一项拟议集体诉讼。相应诉讼指控该公司未能妥善保护员工个人信息，也没有及时通知数千名现任及前任员工其个人数据遭到泄露。 这起诉讼由一名前 CBS 新闻部门 IT 经理向纽约州联邦法院提起，涉及黑客组织 Inception 窃取派拉蒙天空之舞约 5.9 TB 数据一事。 诉讼文件指出，Inception 主要通过语音钓鱼（Voice Phishing）发动攻击，即冒充技术支持",
-     "source": "IT之家",
-     "zh": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼"
-    },
-    {
-     "title": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能",
-     "link": "https://www.ithome.com/1/037/318.htm",
-     "pubDate": "Fri, 04 Dec 2026 22:38:10 GMT",
-     "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，邀请 Beta 和 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新。 本次推送的版本分别为： Beta 通道（26H2）：Build 26320.10137 Experimental 通道（26H2）：Build 26340.10147 Beta 通道（26H1）：Build 28020.3711 Experimental 通道（26H1）：Build 28120.3722 Experimental 通道（未来平台）：Build 29716.1001",
-     "source": "IT之家",
-     "zh": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能"
     },
     {
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
@@ -1954,14 +1970,6 @@ window.INDUSTRY_DATA = {
      "zh": "美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里"
     },
     {
-     "title": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具",
-     "link": "https://www.ithome.com/1/037/319.htm",
-     "pubDate": "Fri, 04 Dec 2026 18:08:42 GMT",
-     "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的 Windows Insider 项目成员推出 Copilot Code（预览版） 功能，该功能内置在 Windows Copilot 应用中，用户通过自然语言描述需求即可在本地电脑上自动生成对应工具，无需任何编程经验。 此前微软已向部分 Windows Insider 小范围推送该功能，本周开始正式面向美加地区、使用个人微软账户且订阅了 Microsoft 365 Premium 或 Pro 的 Insider 用户开放。 IT之家附 Windows 11 改进进展如下： 1、核心功能：自然语言生",
-     "source": "IT之家",
-     "zh": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具"
-    },
-    {
      "title": "2026.49: Agent Questions",
      "link": "https://stratechery.com/2026/agent-questions/",
      "pubDate": "Fri, 04 Dec 2026 18:00:00 +0000",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。非洲四位亿万富翁所拥有的财富超过了整个非洲",
      "source": "Solidot",
      "zh": "Bernie Sanders 呼吁对亿万富翁征税"
-    },
-    {
-     "title": "2.74万亿参数的M4发了，能破密码的那部分没放出来",
-     "link": "https://www.huxiu.com/article/4911085.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 00:11:26 +0800",
-     "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中谭 12月3日晚9点43分，MiniMax发布M4。总参数2.74万亿，单Token激活660亿，上下文100万Token；国内API标价：输入每百万Token 5元，输出20元，缓存读取0.3元；海外0.8美元、3.1美元、0.05美元。 这些是明面上的数字。 但发布说明里有一行小字，比所有参数都重要：这代模型能破解多个经同行评审、此前没有公开解法的现代密码方案，能发现开源代码里的高危漏洞，还能组合漏洞逃出沙箱、拿到宿主机权限。公开版本限制了这些能力。 这里说的是学术前沿方案、历史竞赛候选和公开参数挑战，不是AES、RSA、SHA-256这些现行主",
-     "source": "虎嗅",
-     "zh": "2.74万亿参数的M4发了，能破密码的那部分没放出来"
     }
    ]
   },
@@ -2242,12 +2242,84 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
+     "link": "https://wallstreetcn.com/articles/3787411",
+     "pubDate": "Sat, 05 Dec 2026 07:14:51 +0800",
+     "summary": "华见早安之声 要闻精选 中国 事关“老鼠仓”，证监会公开征求意见。 特斯拉FSD在中国大陆正式推送，首批适配10款车型，售价6.4万元的辅助驾驶套件仍标注为待推出。 海外 美国11月非农远逊预期，就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低。非农负增长未改下周加息预判、但华尔街下调明年押注。“新美联储通讯社”：就业令人困惑，通胀仍是焦点。 美国12月密歇根消费者信心指数创10个月新高，通胀预期降温，民主党选民情绪改善最明显。 英伟达大跌，官宣10-Q报告延迟，称内控存在重大缺陷。特朗普再挺黄仁勋：没发现任何犯罪，希望听证到此为止，没他英伟达“不复存在”。特朗普首席经济顾问：",
+     "source": "华尔街见闻",
+     "zh": "华尔街见闻早餐FM-Radio | 2026年12月5日"
+    },
+    {
+     "title": "美伊冲突，最新消息",
+     "link": "https://finance.eastmoney.com/news/11233,202612053948188053.html",
+     "pubDate": "Sat, 05 Dec 2026 07:11:10 +0800",
+     "summary": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判 新华社伊斯兰堡12月4日电（记者杨恺） 据巴基斯坦媒体报道，巴基斯坦总理夏巴兹4日在伊朗首都德黑兰出席第18届中西亚经济合作组织（中西亚经合组织）峰会并发表讲话时说，巴方愿再次邀请美国和伊朗代表前往巴首都伊斯兰堡举行谈判，以缓和地区紧张局势。 夏巴兹说，巴方对不断升级的地区紧张局势深表关切，担忧其对国际和平、能源和粮食安全、全球供应链及经济稳定造成的破坏性后果。美伊双方于6月签署的伊斯兰堡谅解备忘录为在此背景下达成全面和平的解决方案提供了“强有力的框架”。 夏巴兹强调，当务之急是美伊双方再次举行谈判并取得“积极且决定性”的成果。巴方认为对话与外交仍然是",
+     "source": "东方财富股票",
+     "zh": "美伊冲突，最新消息"
+    },
+    {
+     "title": "比特币跌破43000美元 日内跌超16%",
+     "link": "https://stock.eastmoney.com/news/1439,202612053948186366.html",
+     "pubDate": "Sat, 05 Dec 2026 07:08:54 +0800",
+     "summary": "AI和量子计算引发资产安全性担忧，比特币跌破43000美元，创2024年2月以来新低，日内跌超16%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "比特币跌破43000美元 日内跌超16%"
+    },
+    {
+     "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+     "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 23:08:10 GMT",
+     "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+     "source": "Financial Times",
+     "zh": "Nvidia finds ‘material weaknesses’ in controls over financial reporting"
+    },
+    {
+     "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:08:00 GMT",
+     "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
+    },
+    {
+     "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+     "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:07:00 GMT",
+     "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+     "source": "MarketWatch",
+     "zh": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan"
+    },
+    {
      "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
      "link": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 18:06:05 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Barrick reports 'attack' at Reko Diq copper project in Pakistan"
+    },
+    {
+     "title": "国际贵金属期货普遍收涨",
+     "link": "https://finance.eastmoney.com/news/11233,202612053948188874.html",
+     "pubDate": "Sat, 05 Dec 2026 07:04:54 +0800",
+     "summary": "国际 贵金属 期货 普遍收涨， COMEX 黄金 期货 涨2.16%，报3758.8美元/盎司 ，本周累涨约4%； COMEX 白银 期货 涨3.11%，报46.12美元/盎司 ，本周累涨超6%。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "国际贵金属期货普遍收涨"
+    },
+    {
+     "title": "国际原油期货结算价收跌",
+     "link": "https://finance.eastmoney.com/news/11233,202612053948188347.html",
+     "pubDate": "Sat, 05 Dec 2026 07:04:29 +0800",
+     "summary": "国际原油 期货 结算价收跌。WTI原油 期货 1月合约结算价报83.15美元/桶，跌幅1.43%，本周微跌0.08%。布伦特原油 期货 2月合约结算价报91.63美元/桶，跌幅1.41%，本周累涨近1%。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "国际原油期货结算价收跌"
+    },
+    {
+     "title": "美股收盘：纳指跌超2%、费城半导体指数大跌6.4%，英伟达跌近8%创11月20日以来最大跌幅",
+     "link": "https://finance.eastmoney.com/news/11228,202612053948187744.html",
+     "pubDate": "Sat, 05 Dec 2026 07:04:29 +0800",
+     "summary": "美股三大指数集体收跌，纳指跌2.37%，本周累涨0.24%；标普500指数跌1.47%，本周累跌0.01%；道指跌0.77%，本周累跌0.03%。费城 半导体 指数收跌6.4%， 英伟达 大跌近8%，创11月20日以来最大跌幅。 SpaceX 跌超4%， 特斯拉 跌超3%， 特斯拉 董事长表示， SpaceX 与 特斯拉 尚未就合并达成一致。 微软 跌超3%，创8月以来收盘新低。 Anthropic 涨超4%，本周大涨超37%，日线七连涨，续创新高。光 通信 、存储、 半导体 板块大跌，ARM跌超10%，Coinbase跌逾9%，AMD跌超8%， 英特尔 跌超7%，泛林集团、 希捷科技 跌超6",
+     "source": "东方财富股票",
+     "zh": "美股收盘：纳指跌超2%、费城半导体指数大跌6.4%，英伟达跌近8%创11月20日以来最大跌幅"
     },
     {
      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
@@ -2258,28 +2330,12 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"
     },
     {
-     "title": "国际金银价格普遍收涨，现货黄金涨1.67%",
-     "link": "https://finance.eastmoney.com/news/11253,202612053948185080.html",
-     "pubDate": "Sat, 05 Dec 2026 07:01:32 +0800",
-     "summary": "当地时间12月4日，国际金银价格普遍收涨，现货 黄金 涨1.67%，报3794.89美元/盎司；现货 白银 涨0.39%，报46.30美元/盎司。 （文章来源：每日经济新闻）",
+     "title": "南方共同市场第69次首脑会议开幕",
+     "link": "https://finance.eastmoney.com/news/1959,202612053948188657.html",
+     "pubDate": "Sat, 05 Dec 2026 07:02:39 +0800",
+     "summary": "当地时间12月4日，南方共同市场（南共市）第69次首脑会议在乌拉圭首都蒙得维的亚开幕。阿根廷、巴西、乌拉圭、巴拉圭和玻利维亚五国总统出席会议。（央视新闻） （文章来源：每日经济新闻）",
      "source": "东方财富股票",
-     "zh": "国际金银价格普遍收涨，现货黄金涨1.67%"
-    },
-    {
-     "title": "国际油价集体收跌，美油主力合约跌1.53%",
-     "link": "https://finance.eastmoney.com/news/11233,202612053948184990.html",
-     "pubDate": "Sat, 05 Dec 2026 07:01:32 +0800",
-     "summary": "当地时间12月4日，国际油价集体收跌，美油主力合约跌1.53%，报83.07美元/桶，周跌0.01%；布油主力合约跌1.6%，报91.45美元/桶，周涨0.67%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "国际油价集体收跌，美油主力合约跌1.53%"
-    },
-    {
-     "title": "统一认定标准和裁量尺度 严打“老鼠仓”处罚规则征求意见",
-     "link": "https://stock.eastmoney.com/news/11215,202612053948184347.html",
-     "pubDate": "Sat, 05 Dec 2026 07:01:03 +0800",
-     "summary": "● 本报记者连润 中国证监会12月4日消息，证监会近日在系统总结近年来监管工作实践经验的基础上，起草了 《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》 （以下简称“规则”），现向社会公开征求意见。 利用未公开信息交易（俗称“ 老鼠仓 ”）违反资本市场“三公”原则，严重破坏市场交易秩序，侵蚀投资者利益，历来是证监会的重点打击对象。 “实践中，利用未公开信息交易类型多样，情形复杂，在认定和处罚中有一些法律实施的具体问题需要通过文件的形式加以明确。因此，有必要总结执法实践经验，制定规则，统一违法行为认定标准和裁量尺度，提升执法一致性。”证监会表示。 规则共二十四条，主要包括 “认定”和“裁",
-     "source": "东方财富股票",
-     "zh": "统一认定标准和裁量尺度 严打“老鼠仓”处罚规则征求意见"
+     "zh": "南方共同市场第69次首脑会议开幕"
     },
     {
      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
@@ -2296,30 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Cassiar Gold prices private placement worth $3.53M"
-    },
-    {
-     "title": "十年嬗变 深港通绘就资本市场双向开放新图景",
-     "link": "https://hk.eastmoney.com/news/11215,202612053948184552.html",
-     "pubDate": "Sat, 05 Dec 2026 07:00:56 +0800",
-     "summary": "● 本报记者黄灵灵 2016年12月5日上午9时30分，深圳证券交易所上市大厅内座无虚席。深港通首列“班车”启程，深港两地资本市场开启互联互通新篇章。 十年开拓，深港通“大桥”愈修愈宽，每日交易额度扩大4倍，股票标的持续扩容； 十年深耕，深港通激发资本市场澎湃活力， 深股通 和深港通下的港股通2026年前11个月日均成交额，较开通时分别增长111倍和82倍； 十年奋进，深港通推动全球创新资本汇聚A股，今年以来创业板股票在 深股通 股票标的交易金额中占比47.1%，较开通之初增加37.5个百分点。 深港通“大桥”持续拓宽 十年来，两地监管机构通力协作，市场机构和投资者积极参与，深港通交易运行平稳",
-     "source": "东方财富股票",
-     "zh": "十年嬗变 深港通绘就资本市场双向开放新图景"
-    },
-    {
-     "title": "证监会拟出台新规 严惩内幕交易违法行为",
-     "link": "https://stock.eastmoney.com/news/11215,202612053948184766.html",
-     "pubDate": "Sat, 05 Dec 2026 07:00:49 +0800",
-     "summary": "● 本报记者连润 中国证监会12月4日消息，为深入贯彻落实《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》精神，统一执法尺度，更加精准、有力惩治内幕交易违法行为，切实维护投资者合法权益，证监会在系统总结近年来监管工作实践经验、调研听取多方意见建议的基础上，起草了《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》（以下简称“规则”），现向社会公开征求意见。 规则共八章三十六条，分别对应总则、内幕信息、内幕交易主体、内幕交易行为、成交金额和违法所得、裁量阶次、裁量情节、附则。主要内容包括规范内幕信息的认定、细化内幕交易主体的类型、明确不同类型内幕交易的构成要件、明确裁量阶次和裁量",
-     "source": "东方财富股票",
-     "zh": "证监会拟出台新规 严惩内幕交易违法行为"
-    },
-    {
-     "title": "AI投入回归务实 “国模国芯”双向奔赴",
-     "link": "https://finance.eastmoney.com/news/11219,202612053948184169.html",
-     "pubDate": "Sat, 05 Dec 2026 07:00:40 +0800",
-     "summary": "AI投入正从规模高速扩张转向效率与回报导向，背后是国产模型与国产芯片的磨合迈向新阶段。 11月末， 中国电信 连续三天直播其星辰大模型训练过程，八千余张昇腾卡的运行状态实时公开；12月1日，DeepSeek开源其在昇腾平台上的生产级推理代码，国产算力相关指标公开接受真实业务的服务质量与商业经济性的双重检验；12月3日，MiniMax发布新一代旗舰模型M4，并披露已在昇腾950DT和平头哥真武M890上开展推理部署。 无论是训练层面还是推理层面，国模与国芯的联动深化，意味着国内 人工智能 产业链正在加快形成更紧密的协同关系。 ● 本报记者杨洁王婧涵 直播中的公开检验 国产算力能否支撑大模型训练，",
-     "source": "东方财富股票",
-     "zh": "AI投入回归务实 “国模国芯”双向奔赴"
     },
     {
      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
@@ -2402,22 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     {
-     "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
-     "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 22:28:41 GMT",
-     "summary": "Chip group says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
-     "source": "Financial Times",
-     "zh": "Nvidia finds ‘material weakness’ in controls over financial reporting"
-    },
-    {
-     "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 22:28:00 GMT",
-     "summary": "The company says senior leaders “failed to set an appropriate tone.”",
-     "source": "MarketWatch",
-     "zh": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
-    },
-    {
      "title": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%",
      "link": "https://stock.eastmoney.com/news/11784,202612053948158482.html",
      "pubDate": "Sat, 05 Dec 2026 06:15:54 +0800",
@@ -2432,14 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
      "source": "MarketWatch",
      "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
-    },
-    {
-     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 22:00:00 GMT",
-     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-     "source": "MarketWatch",
-     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
     },
     {
      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
@@ -2472,14 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "据彭博经济研究最新报告， 若美国股市出现大幅抛售，韩国和挪威将面临最为严峻的投资组合损失，但受制于风险敞口的持有结构，美股下跌对全球实体经济增长的整体拖累预计较为温和。 12月4日，彭博经济学家Estelle Ou与Simon Lloyd在报告中测算， 假设美股下跌20%，韩国和挪威承受的股票资产减值幅度将位居经合组织（OECD）主要经济体之首。 尽管外部股票市场将随美股出现显著回调，但彭博全球宏观经济模型SHOK的模拟结果显示， 多数经济体的GDP最终仅会较基线水平下降约0.2%。 这一缓冲效应意味着，单纯的股市估值收缩尚不足以对全球消费与商业投资构成直接重击； 不过，经济学家警告，一旦抛售",
      "source": "华尔街见闻",
      "zh": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控"
-    },
-    {
-     "title": "Federal Reserve Board announces approval of application by First Bancorp",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-     "pubDate": "Fri, 4 Dec 2026 21:30:00 GMT",
-     "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-     "source": "Federal Reserve",
-     "zh": "Federal Reserve Board announces approval of application by First Bancorp"
     }
    ]
   },
@@ -2489,6 +2489,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+     "pubDate": "Fri, 04 Dec 2026 13:28:02 EST",
+     "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could off",
+     "source": "ScienceDaily",
+     "zh": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression"
+    },
     {
      "title": "Do you need a measles booster? Experts say some adults should get one.",
      "link": "https://www.livescience.com/health/viruses-infections-disease/do-you-need-a-measles-booster-experts-say-some-adults-should-get-one",
@@ -2720,14 +2728,6 @@ window.INDUSTRY_DATA = {
      "summary": "Dormant black holes are nearly impossible to spot. Europe’s Gaia observatory has just revealed 23 of the hidden beasts, adding to earlier finds.",
      "source": "Science News",
      "zh": "Gaia has now spotted 26 hidden black holes by tracking stars"
-    },
-    {
-     "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-     "pubDate": "Tue, 01 Dec 2026 22:25:23 EST",
-     "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potat",
-     "source": "ScienceDaily",
-     "zh": "Scientists grow potatoes in simulated Moon soil with remarkable results"
     }
    ]
   }

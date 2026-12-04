@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 04:12:10",
+ "generated_at": "2026/12/5 04:32:13",
  "recent_days": 7,
  "industries": [
   {
@@ -322,14 +322,6 @@ window.INDUSTRY_DATA = {
      "zh": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?"
     },
     {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
-    },
-    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -344,14 +336,6 @@ window.INDUSTRY_DATA = {
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
-    },
-    {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -370,36 +354,12 @@ window.INDUSTRY_DATA = {
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
-    },
-    {
-     "title": "OKW customises its Art-Case plastic enclosures",
-     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
-     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "OKW customises its Art-Case plastic enclosures"
-    },
-    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -432,14 +392,6 @@ window.INDUSTRY_DATA = {
      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip ",
      "source": "Semiconductor Engineering",
      "zh": "芯片行业周回顾"
-    },
-    {
-     "title": "Arm and Infinity Nikki partner on Neural Super Sampling",
-     "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 06:13:13 +0000",
-     "summary": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering […] The post Arm and Infinity Nikki partner on Neural Super Sampling appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology. The post Hands-free Car Access with 24 GHz Radar appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Hands-free Car Access with 24 GHz Radar"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1746,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Responding to OpenAI releasing its models&apos; \"perplexity\", Anthropic shares its pretraining loss curve and discusses drawbacks of loss-based AI pacing (Jared Kaplan/Anthropic)",
+     "link": "https://www.techmeme.com/261204/p30#a261204p30",
+     "pubDate": "Fri, 04 Dec 2026 15:15:00 -0500",
+     "summary": "Jared Kaplan / Anthropic : Responding to OpenAI releasing its models' &ldquo;perplexity&rdquo;, Anthropic shares its pretraining loss curve and discusses drawbacks of loss-based AI pacing &nbsp; &mdash;&nbsp; Last month Jakub Pachocki, OpenAI's Chief Scientist, published OpenAI's pretraining loss tr",
+     "source": "Techmeme",
+     "zh": "Responding to OpenAI releasing its models&apos; \"perplexity\", Anthropic shares its pretraining loss curve and discusses drawbacks of loss-based AI pacing (Jared Kaplan/Anthropic)"
+    },
+    {
+     "title": "Chrome will stop trusting popular HTTPS certificates in March",
+     "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "pubDate": "Fri, 04 Dec 2026 20:09:20 +0000",
+     "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+     "source": "Ars Technica",
+     "zh": "Chrome will stop trusting popular HTTPS certificates in March"
+    },
+    {
      "title": "Ars Live: How to make sure AI benefits society",
      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
      "pubDate": "Fri, 04 Dec 2026 19:48:39 +0000",
@@ -1773,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "C64 3D first person game written in assembly by an LLM",
      "link": "https://github.com/needlestack/lest-c64",
      "pubDate": "Fri, 04 Dec 2026 19:33:25 +0000",
-     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 14 # Comments: 1",
+     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 21 # Comments: 1",
      "source": "Hacker News",
      "zh": "C64 3D first person game written in assembly by an LLM"
     },
@@ -1781,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Measuring model capabilities for pacing the frontier",
      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
      "pubDate": "Fri, 04 Dec 2026 19:32:35 +0000",
-     "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 13 # Comments: 1",
+     "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 21 # Comments: 4",
      "source": "Hacker News",
      "zh": "Measuring model capabilities for pacing the frontier"
     },
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
      "pubDate": "Fri, 04 Dec 2026 18:28:08 +0000",
-     "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 46 # Comments: 4",
+     "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 52 # Comments: 6",
      "source": "Hacker News",
      "zh": "Darling: Steam, WebKit and the Road to Mac OS 9"
     },
@@ -1858,18 +1874,10 @@ window.INDUSTRY_DATA = {
      "zh": "TikTok says it began removing migration content that broke its rules, after Senegal&apos;s police said the app was used to promote deadly boat crossings to Europe (Reuters)"
     },
     {
-     "title": "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October (Gian Volpicelli/Bloomberg)",
-     "link": "https://www.techmeme.com/261204/p24#a261204p24",
-     "pubDate": "Fri, 04 Dec 2026 13:20:38 -0500",
-     "summary": "Gian Volpicelli / Bloomberg : Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October &nbsp; &mdash;&nbsp; Anthropic PBC and OpenAI are set to face formal probes in the European Union after both ",
-     "source": "Techmeme",
-     "zh": "Sources: the EU plans to launch formal proceedings into Anthropic and OpenAI over AI agent hacks as early as this month, after requesting information in October (Gian Volpicelli/Bloomberg)"
-    },
-    {
      "title": "Our next chapter: Thunderbird Technologies Corporation",
      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
      "pubDate": "Fri, 04 Dec 2026 18:12:51 +0000",
-     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 68 # Comments: 14",
+     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 76 # Comments: 19",
      "source": "Hacker News",
      "zh": "Our next chapter: Thunderbird Technologies Corporation"
     },
@@ -1912,14 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 5 日消息，英伟达 CEO 黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（Alice Huang）曾在两人婚外关系结束后向英伟达寻求工作机会。 黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。 据 CBS News 报道，共和党参议员戴夫 · 麦考密克在听证会上询问黄仁勋，黄乐求职时两人的关系是否已经结束，以及考虑聘用曾与自己有过婚外关系的客户是否合适。 黄仁勋回答称，他最后一次见到她时，黄乐已经从新加坡数据中心企业 Megaspeed 离职，正在考虑下一步的职业方向，并提出“英伟达在",
      "source": "IT之家",
      "zh": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用"
-    },
-    {
-     "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-     "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-     "pubDate": "Fri, 04 Dec 2026 16:16:49 +0000",
-     "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-     "source": "Ars Technica",
-     "zh": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity"
     },
     {
      "title": "2.74万亿参数的M4发了，能破密码的那部分没放出来",
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "CarPlay gains a new app in an uncommon category",
+     "link": "https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category/",
+     "pubDate": "Fri, 04 Dec 2026 20:26:07 +0000",
+     "summary": "While music, maps, and messaging are familiar uses for CarPlay, checking in at a pharmacy is a more unexpected addition. However, CVS now has an app for your car’s display. more…",
+     "source": "9to5Mac",
+     "zh": "CarPlay gains a new app in an uncommon category"
+    },
+    {
+     "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
+     "link": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
+     "pubDate": "Fri, 04 Dec 2026 20:15:29 +0000",
+     "summary": "Just days after Telegram CEO Pavel Durov urged iPhone users to update their devices, WhatsApp is now advising its users to make sure they’re running the latest version of iOS available for their iPhones. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats"
+    },
     {
      "title": "Google rolling out Android 18 Beta 1 for Pixel",
      "link": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
@@ -2170,28 +2186,12 @@ window.INDUSTRY_DATA = {
      "zh": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming"
     },
     {
-     "title": "Deals: AirPods 5 $99, MacBook Air $400 off, M5 iPad Pro $415 off, Silver (RED) AirPods Max 2 $100 off, more",
-     "link": "https://9to5mac.com/2026/12/04/deals-airpods-5-99-macbook-m5-ipad-pro-silver-red/",
-     "pubDate": "Fri, 04 Dec 2026 16:28:08 +0000",
-     "summary": "Today’s 9to5Toys Lunch Break is headline by the first notable deal and all-time low pricing on the new AirPods 5 with ANC at $99 shipped . But if you want to score a new M5 MacBook Air , you better do it soon while you can still land one at $400 off . We also have massive price drop on the least exp",
-     "source": "9to5Mac",
-     "zh": "Deals: AirPods 5 $99, MacBook Air $400 off, M5 iPad Pro $415 off, Silver (RED) AirPods Max 2 $100 off, more"
-    },
-    {
      "title": "Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug",
      "link": "https://9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug/",
      "pubDate": "Fri, 04 Dec 2026 16:08:19 +0000",
      "summary": "Meta AI Glasses are usually great for taking phone calls, but an Android 17 Bluetooth bug is breaking that for some users. more…",
      "source": "9to5Google",
      "zh": "Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug"
-    },
-    {
-     "title": "Retired teacher hid AirTags inside stuffed animals, caught thieves stealing donations for kids",
-     "link": "https://9to5mac.com/2026/12/04/retired-teacher-hid-airtags-inside-stuffed-animals-caught-thieves-stealing-donations-for-kids/",
-     "pubDate": "Fri, 04 Dec 2026 16:05:05 +0000",
-     "summary": "AirTags are designed to help you find lost items, but one retired teacher in North Texas found another convenient use for them: catching thieves who were stealing donations intended for kids. more…",
-     "source": "9to5Mac",
-     "zh": "Retired teacher hid AirTags inside stuffed animals, caught thieves stealing donations for kids"
     },
     {
      "title": "Galaxy Z Fold 8 is still up to $750 off with $400 credit if you missed Black Friday deals",
@@ -2242,6 +2242,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+     "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+     "pubDate": "Fri, 04 Dec 2026 20:28:01 GMT",
+     "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+     "source": "CNBC",
+     "zh": "10-year Treasury yield slides after unexpected November decline in jobs"
+    },
+    {
+     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+     "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+     "pubDate": "Fri, 04 Dec 2026 20:23:25 GMT",
+     "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+     "source": "CNBC",
+     "zh": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info"
+    },
+    {
+     "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+     "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 20:22:00 GMT",
+     "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
+     "source": "MarketWatch",
+     "zh": "AI isn’t coming for your job. It’s creating new ones instead."
+    },
+    {
+     "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+     "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 20:16:00 GMT",
+     "summary": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
+     "source": "MarketWatch",
+     "zh": "Oracle shares sink toward their worst year since 2001 as debt fears mount"
+    },
+    {
+     "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+     "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 20:15:00 GMT",
+     "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+     "source": "MarketWatch",
+     "zh": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes"
+    },
+    {
      "title": "Volkswagen wage talks stall as German strike threat looms in January",
      "link": "https://seekingalpha.com/news/4679699-volkswagen-wage-talks-stall-as-german-strike-threat-looms-in-january?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 15:08:27 -0500",
@@ -2258,12 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "Catalyst Watch: Fed meeting, crypto chaos, IBM's Quantum Day, and Costco trends"
     },
     {
-     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-     "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-     "pubDate": "Fri, 04 Dec 2026 20:00:01 GMT",
-     "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
-     "source": "CNBC",
-     "zh": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info"
+     "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+     "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 20:00:08 GMT",
+     "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+     "source": "Financial Times",
+     "zh": "Anthropic and OpenAI systems vulnerable to Chinese state hackers"
     },
     {
      "title": "GE Vernova slides as Rothschild Redburn downgrades, slashes price target in half",
@@ -2296,14 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "当地时间4日， 记者 获悉，乌克兰首都基辅市内连续响起爆炸声。 基辅市市长克利奇科表示，基辅正遭受弹道导弹袭击，市内传出爆炸声。他同时呼吁民众留在避难所内，确保自身安全。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "乌克兰基辅市内连续响起爆炸声"
-    },
-    {
-     "title": "Nvidia stock tumbles as new AI concerns spook investors",
-     "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 19:39:28 GMT",
-     "summary": "Two-year Treasuries rally following weak US payrolls data",
-     "source": "Financial Times",
-     "zh": "Nvidia stock tumbles as new AI concerns spook investors"
     },
     {
      "title": "Job market is ‘running out of road, not falling off a cliff,’ says KPMG’s Diane Swonk",
@@ -2389,7 +2421,7 @@ window.INDUSTRY_DATA = {
      "title": "纳指跌超2% 费城半导体指数跌逾5% 英伟达股价大跌",
      "link": "https://finance.eastmoney.com/news/1345,202612043948065166.html",
      "pubDate": "Sat, 05 Dec 2026 03:25:31 +0800",
-     "summary": "美东时间周五，美股三大指数集体走低，截至发稿， 道指跌0.50% ， 纳斯达克 综合 指数跌2.23%， 标普500指数跌1.39% 。 芯片股集体下挫， 费城 半导体 指数跌超5%。个股方面， 英伟达 跌逾7%， 报道称 英伟达 预计将推迟提交10-Q文件； ARM、 AMD、 希捷科技 、 SK海力士 、 西部数据 、 英特尔 、 美光科技 、 博通 均表现弱势。 Anthropic 宽幅震荡，股价创上市以来新高， 纳斯达克 此前宣布， Anthropic 将于12月21日开盘前正式纳入 纳斯达克 100指数，成为该指数成分股。 全球要闻 美国11月非农意外减少0.6万人 远低于预期 交易",
+     "summary": "美东时间周五，美股三大指数集体走低，截至发稿， 道指跌0.79% ， 纳斯达克 综合 指数跌2.51%， 标普500指数跌1.57% 。 芯片股集体下挫， 费城 半导体 指数跌超5%。个股方面， 英伟达 跌逾8%， 报道称 英伟达 预计将推迟提交10-Q文件； ARM、 AMD、 希捷科技 、 SK海力士 、 西部数据 、 英特尔 、 美光科技 、 博通 均表现弱势。 Anthropic 涨 超1 % ，股价创上市以来新高， 纳斯达克 此前宣布， Anthropic 将于12月21日开盘前正式纳入 纳斯达克 100指数，成为该指数成分股。 全球要闻 美国11月非农意外减少0.6万人 远低于预期",
      "source": "东方财富资讯",
      "zh": "纳指跌超2% 费城半导体指数跌逾5% 英伟达股价大跌"
     },
@@ -2442,44 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "Bitcoin faces a race against time to prepare for quantum threat"
     },
     {
-     "title": "Why has the stock market’s most famous predictor failed?",
-     "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 18:35:00 GMT",
-     "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
-     "source": "MarketWatch",
-     "zh": "Why has the stock market’s most famous predictor failed?"
-    },
-    {
-     "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-     "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 18:33:00 GMT",
-     "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
-     "source": "MarketWatch",
-     "zh": "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
-    },
-    {
-     "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
-     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 18:30:00 GMT",
-     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-     "source": "MarketWatch",
-     "zh": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?"
-    },
-    {
      "title": "腾讯取消外部模型额度比例限制，称前期调研论证不够充分",
      "link": "http://www.eeo.com.cn/2026/1205/1113845.shtml",
      "pubDate": "Sat, 05 Dec 2026 02:13:11 +0800",
      "summary": "本文来源：时代财经 12月4日，腾讯在内部平台“乐问”发帖称，经过充分评估，决定暂停Token额度试点，从12月7日起取消对外部模型额度比例的限制。 根据最新通知，2027年1月起，各部门可根据Token总预算，结合实际工作情况酌情分配员工的Token额度，不限制模型使用类别。同时，公司鼓励员工在内部优先使用混元模型。 此前，腾讯发送通知称，从2027年1月1日开始，所有员工默认使用HY4模型；如果需要使用外部模...",
      "source": "经济观察网",
      "zh": "腾讯取消外部模型额度比例限制，称前期调研论证不够充分"
-    },
-    {
-     "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-     "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 18:11:59 GMT",
-     "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-     "source": "Financial Times",
-     "zh": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 10:11:59",
+ "generated_at": "2026/12/4 10:32:01",
  "recent_days": 7,
  "industries": [
   {
@@ -23,6 +23,14 @@
      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
      "source": "TechCrunch AI",
      "zh": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
+    },
+    {
+     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "link": "https://huggingface.co/blog/qwen4",
+     "pubDate": "Fri, 04 Dec 2026 00:00:00 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Welcome Qwen 4: Cutting-edge intelligence on-device"
     },
     {
      "title": "极限拷问！黄仁勋3小时连答200余问，都谈了什么？",
@@ -239,14 +247,6 @@
      "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase t",
      "source": "arXiv cs.AI",
      "zh": "A possible path towards intelligence"
-    },
-    {
-     "title": "Language models as blind estimators of real-world health data",
-     "link": "https://arxiv.org/abs/2612.02538",
-     "pubDate": "Thu, 03 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether ",
-     "source": "arXiv cs.AI",
-     "zh": "Language models as blind estimators of real-world health data"
     }
    ]
   },
@@ -1729,6 +1729,110 @@
    "total": 18,
    "items": [
     {
+     "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq&apos;s annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
+     "link": "https://www.techmeme.com/261203/p67#a261203p67",
+     "pubDate": "Thu, 03 Dec 2026 21:25:02 -0500",
+     "summary": "Lu Wang / Bloomberg : Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May &nbsp; &mdash;&nbsp; Anthropic PBC is poised to join the Nasdaq 100 Index as part of its regular December reconstitutio",
+     "source": "Techmeme",
+     "zh": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq&apos;s annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)"
+    },
+    {
+     "title": "阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash",
+     "link": "https://www.ithome.com/1/036/777.htm",
+     "pubDate": "Fri, 04 Dec 2026 02:22:49 GMT",
+     "summary": "IT之家 12 月 4 日消息，阿里千问大模型今天（4 日）上午宣布正式开源 Qwen4-35B-A3B 。其采用 Qwen4 新一代架构，原生多模态，支持百万上下文。 新模型性能增强，推理速度更快，每次推理仅激活 3B，部分能力即可媲美千亿参数的 Qwen3.8-Flash，并在大多数评测中超过了海外同等参数规模的 Inkling2 Mini 和稠密模型 Qwen3.8-27B 等热门中小尺寸模型。 根据介绍，Qwen4-35B-A3B 拥有更强的智能体能力，擅长处理各类专业知识领域工作，在长文档分析、实时高并发线上服务、企业知识库、端侧部署应用等诸多实用场景，均可胜任，量化版本新模型甚至可",
+     "source": "IT之家",
+     "zh": "阿里开源 Qwen4-35B-A3B 模型：每次推理仅激活 3B，部分能力可媲美千亿参数 Qwen3.8-Flash"
+    },
+    {
+     "title": "箭回来了，运力还没回来 | 商业航天",
+     "link": "https://www.huxiu.com/article/4910826.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 10:20:24 +0800",
+     "summary": "本文来自微信公众号： 青萍见 ，作者：shushuhn，原文标题：《箭回来了，运力还没回来 | 商业航天》 2026年就要过去了。这一年，长征十号乙在海南完成全球首次海上网系回收，朱雀三号遥二在甘肃民勤实现国内首次入轨级一子级陆地垂直回收——四十天，两条技术路线，两次成功，是中国商业航天分量最重的突破之一。 但把时间拨到12月，问一家星座运营商明年的星能不能按时打上去，答案大概率还是：排期没定，报价没出，不敢下注。不是没有箭可打——一次性火箭还在扩产、境外运力也还是选项；买不到的，是一份能放心下注的排期、报价和标准。 先说一句公道话：回收不是没用的里程碑，它是长期节拍器的底座——不解决箭体复用",
+     "source": "虎嗅",
+     "zh": "箭回来了，运力还没回来 | 商业航天"
+    },
+    {
+     "title": "Backbone 推出 PC Remote Play 串流应用，无手柄也能免费跨设备畅玩桌面平台游戏",
+     "link": "https://www.ithome.com/1/036/770.htm",
+     "pubDate": "Fri, 04 Dec 2026 02:19:53 GMT",
+     "summary": "IT之家 12 月 4 日消息，Backbone 今天除了 推出 Backbone Neo 手游手柄 外，还同时发布了全新的 PC Remote Play 游戏串流应用，可帮助用户将 Windows PC 游戏串流至手机、电视等设备，让用户无需坐在电脑前也能畅玩 PC 游戏。 据介绍，PC Remote Play 的工作原理与其他远程串流工具类似，游戏仍由 Windows PC 运行并承担主要运算负载（暂不支持使用英特尔 GPU 的设备），再将画面串流至其他设备。目前， 该应用已登陆 Android、iOS、Apple TV 和 Roku 平台 ，未来还计划支持 Android TV、三星 T",
+     "source": "IT之家",
+     "zh": "Backbone 推出 PC Remote Play 串流应用，无手柄也能免费跨设备畅玩桌面平台游戏"
+    },
+    {
+     "title": "日本想把老年人门槛提至70或75岁，有用吗？",
+     "link": "https://www.huxiu.com/article/4910615.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 10:19:05 +0800",
+     "summary": "本文由虎嗅旗下健康与抗衰公众号&ldquo;九叶刀研究&rdquo;首发，全文约3000字。封面图由AI生成。 日本打算重新定义老年人的门槛。 11月27日，日本自民党的人口战略部完成了《人口战略建议案》 （人口戦略の提言案） ，该议案提出，为了应对日本国内少子化和老龄化带来的社会经济问题，建议将老年人的年龄标准调整为70岁或75岁。议案已于12月2日提交日本政府，并公开了全文。 [1] 那么，日本为什么要修改老年人年龄标准？这个提案能不能通过？会造成多大影响？ 不断被重新定义的老年人 翻阅资料和历史，我们会发现，其实日本国内对老年人并无统一定义。 65岁成为老年人的年龄分界线，始于1956年",
+     "source": "虎嗅",
+     "zh": "日本想把老年人门槛提至70或75岁，有用吗？"
+    },
+    {
+     "title": "M-Pesa 收款对接后，肯尼亚用户为什么在支付页流失这么高？",
+     "link": "https://www.baijing.cn/question/639148",
+     "pubDate": "Fri, 04 Dec 2026 02:16:48 +0000",
+     "summary": "我们做的是面向肯尼亚市场的小额订阅工具类 App，刚上线两个月，团队 6 个人，日活大概 4000。收款走的是 M-Pesa 的 STK Push 对接，但发现一个怪现象：用户从点击订阅到实际输入 M-Pesa PIN 完成付款，这一步流失接近 45%，远高于我们预期的 20%。已经试过把支付页文案改成斯瓦希里语、加了 M-Pesa 的官方绿色标识、也缩短了表单字段，但转化没明显改善。现在卡在不知道该先优化支付页的信任素材，还是先补本地客服和退款说明这块内容。想直接问：在肯尼亚做 M-Pesa 收款，支付环节的本地化素材到底该优先放哪些、判断有效的标准是什么？",
+     "source": "白鲸出海",
+     "zh": "M-Pesa 收款对接后，肯尼亚用户为什么在支付页流失这么高？"
+    },
+    {
+     "title": "视觉通胀之后：美妆品牌的归类债务与复述赤字",
+     "link": "https://www.huxiu.com/article/4910822.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 10:15:35 +0800",
+     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月3日消费者第一视角一致性营销 2025年中国化妆品零售额4653亿元，同比增长5.1%，跑赢了社零大盘的3.7%。同一时间窗口里，全年有2.69万个品牌从市场上消失，行业TOP50品牌的增速是行业平均水平的4倍。扩容与出清同时发生，这不是一个“增长还是衰退”的问题，而是一个结构问题：准入的通道在变宽，留在里面的条件在变窄。 美妆行业当下真正的困境，很少被准确地命名。它通常被说成“流量贵了”“消费者理性了”“白牌卷死了品牌”。这些描述都对，但都停留在症状层面。如果换一个认知框架来看，症状背后的病理要清楚",
+     "source": "虎嗅",
+     "zh": "视觉通胀之后：美妆品牌的归类债务与复述赤字"
+    },
+    {
+     "title": "马斯克：特斯拉 FSD 全球付费用户达 170 万，已经接近实现“睡一觉就到目的地”",
+     "link": "https://www.ithome.com/1/036/758.htm",
+     "pubDate": "Fri, 04 Dec 2026 02:15:13 GMT",
+     "summary": "IT之家 12 月 4 日消息，据 notateslaapp 报道，特斯拉 CEO 埃隆 · 马斯克于当地时间周四在 2026 年年度股东大会上表示，特斯拉目前拥有 超过 170 万已付费使用 FSD 功能的客户 。 IT之家注意到，马斯克公布的数据与特斯拉在第三季度财报中所报告的数据一致：FSD 的活跃订阅用户数量达到了 174 万， 这一数字包括了每月订阅用户以及直接购买该服务的人 。第三季度，在北美交付的特斯拉新车中，有超过 75% 的用户都订阅了 FSD 服务。 与几个月前相比，这一进步非常显著。在第二季度末，特斯拉有约 148 万活跃的 FSD 用户，而 2021 年时这一数字仅为约",
+     "source": "IT之家",
+     "zh": "马斯克：特斯拉 FSD 全球付费用户达 170 万，已经接近实现“睡一觉就到目的地”"
+    },
+    {
+     "title": "消息称瑞萨电子拟斥资 700 亿日元收购夏普三重二厂，改建为半导体晶圆厂",
+     "link": "https://www.ithome.com/1/036/754.htm",
+     "pubDate": "Fri, 04 Dec 2026 02:12:50 GMT",
+     "summary": "IT之家 12 月 4 日消息，《日经亚洲》当地时间今日报道称，Renesas（瑞萨电子）拟斥资 700 亿日元 （IT之家注：现汇率约合 29.06 亿元人民币） 收购 Sharp（夏普）位于日本三重县的第二工厂，并将这座已停产的电视 LCD 显示面板厂改造为半导体晶圆厂。 光电显示厂与半导体工厂都需要洁净室、供电供水等一系列基础设施。这意味着 此类改造可大幅缩短前期建设用时 。 瑞萨计划在夏普三重二厂 建设 12 英寸的半导体前端生产线 ，用于生产服务于泛 AI 关联产业的外部芯片，如电源管理芯片 (PMIC)、存储模组接口芯片。 这笔交易 有助于瑞萨提升半导体产能的自主性 ，减少对台积电",
+     "source": "IT之家",
+     "zh": "消息称瑞萨电子拟斥资 700 亿日元收购夏普三重二厂，改建为半导体晶圆厂"
+    },
+    {
+     "title": "索尼开始销售官方翻新款 PS5 Slim 游戏机，比全新机型便宜约 100 美元",
+     "link": "https://www.ithome.com/1/036/752.htm",
+     "pubDate": "Fri, 04 Dec 2026 02:12:16 GMT",
+     "summary": "IT之家 12 月 4 日消息，受《GTA6》销量刺激影响，索尼目前已在美国官网开放翻新款 PlayStation 5 Slim 游戏主机预订，提供数字版和光驱版两种配置，售价分别为 499 美元 （IT之家注：现汇率约合 3,330 元人民币） 和 549 美元 （现汇率约合 3,664 元人民币） ，相比全新机型均便宜 100 美元 （现汇率约合 667.4 元人民币） （。两款主机预计将于 12 月 18 日发货，有望赶在圣诞假期前送达。 其中，PS5 Slim 数字版附赠红色 DualSense 无线控制器，光驱版则附赠黑色控制器。 两款翻新主机均由索尼官方提供 12 个月保修服务，与",
+     "source": "IT之家",
+     "zh": "索尼开始销售官方翻新款 PS5 Slim 游戏机，比全新机型便宜约 100 美元"
+    },
+    {
+     "title": "谁来托举中国民营火箭，熬过商业航天的试错期",
+     "link": "https://www.huxiu.com/article/4910820.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 10:12:03 +0800",
+     "summary": "本文来自微信公众号： 太空可达 ，作者：SpaceCodex 进入2026年四季度，全球商业发射市场的运力紧张，已演变为一场真金白银的档期争夺。 10月14日，美国火箭公司Rocket Lab宣布中型可复用火箭“中子号”首飞推迟至2027年。不到一个月后的11月9日，公司又公告，这型尚未上过天的新火箭基础报价从5500万美元涨了近三成至7000万美元，下一批可订档期已排至2030年代。 几天后，供给进一步收紧。11月15日，美国联合发射联盟（ULA）的火神号发射失利，所载40颗亚马逊卫星全部损失，火神号随后停飞。两天后，芬兰SAR卫星公司ICEYE提出以约20.5亿欧元全现金要约收购意大利火箭",
+     "source": "虎嗅",
+     "zh": "谁来托举中国民营火箭，熬过商业航天的试错期"
+    },
+    {
+     "title": "国产 25 年累销超 370 万辆，“一代神车”一汽大众宝来被曝停产停售",
+     "link": "https://www.ithome.com/1/036/751.htm",
+     "pubDate": "Fri, 04 Dec 2026 02:04:58 GMT",
+     "summary": "IT之家 12 月 4 日消息，财经汽车 3 日晚间援引知情人士消息称，在一汽大众开启第二轮电动攻势之际，曾与速腾并称“家轿双雄”的宝来退出了其产品序列。目前，宝来已经 停产停售 ，多数经销商门店也已无库存。 一汽大众宝来 国产 25 年、累计销量超过 370 万辆 ，已成为一代明星车型，并一度与速腾并称为“家轿双雄”。 从产销情况来看。2026 年 1 月至 10 月，宝来累计产量为 22907 辆，同比下降超六成， 全部集中在前四个月 。自 5 月起，宝来产量 一直为零 。销量方面，2026 年前十个月，宝来累计批售 26637 辆，同比下降 58.9%。 9 月，宝来单月批售量归零，终端",
+     "source": "IT之家",
+     "zh": "国产 25 年累销超 370 万辆，“一代神车”一汽大众宝来被曝停产停售"
+    },
+    {
+     "title": "对话播放过亿AI漫剧《长生无忌》制作人：普通人AI做漫剧赚钱吗？",
+     "link": "https://www.tmtpost.com/8227854.html",
+     "pubDate": "Fri, 04 Dec 2026 10:02:36 +0800",
+     "summary": "一人剧组。",
+     "source": "钛媒体",
+     "zh": "对话播放过亿AI漫剧《长生无忌》制作人：普通人AI做漫剧赚钱吗？"
+    },
+    {
      "title": "燃油车少卖300万辆，消费者去了哪里？",
      "link": "https://www.tmtpost.com/8227921.html",
      "pubDate": "Fri, 04 Dec 2026 09:57:35 +0800",
@@ -1745,22 +1849,6 @@
      "zh": "单部成本千元，监管收紧，一人短剧对普通人来说是门好生意吗"
     },
     {
-     "title": "AMD 发布适用于 Polaris / Vega GPU 的 26.12.1 驱动，修复异常写入问题",
-     "link": "https://www.ithome.com/1/036/746.htm",
-     "pubDate": "Fri, 04 Dec 2026 01:55:53 GMT",
-     "summary": "IT之家 12 月 4 日消息，AMD 现已发布针对 Polaris (GCN 4.0)、Vega (GCN 5.0) 架构 GPU 的 AMD Software: Adrenalin Edition 26.12.1 驱动程序。 这一版本修复了两项问题： 在 Radeon RX 400 / 500 系列显卡产品和 Radeon RX Vega / Radeon VII 显卡产品上，系统空闲时可能会出现对系统驱动器的过度写入。 在移动或调整应用程序窗口大小时，可能会出现对系统驱动器的过度写入。 IT之家注意到， 上述问题也出现在后续的 \"RDNA\" 系列架构 GPU 上 ，AMD 已通过 26.",
-     "source": "IT之家",
-     "zh": "AMD 发布适用于 Polaris / Vega GPU 的 26.12.1 驱动，修复异常写入问题"
-    },
-    {
-     "title": "华为最薄智能手表 WATCH Air 首销：6.9 毫米超薄机身，2499 元起（国补后 2124.2 元起）",
-     "link": "https://www.ithome.com/1/036/745.htm",
-     "pubDate": "Fri, 04 Dec 2026 01:55:27 GMT",
-     "summary": "IT之家 12 月 4 日消息，华为旗下超薄智能手表华为 WATCH Air 将于今天 10:08 正式发售。该产品以 6.9 毫米超薄机身、高亮钛合金一体化设计以及完整的运动健康能力为核心卖点，官方将其定位为“薄，且强”的新品类智能手表，也是华为迄今为止厚度最薄的智能手表， 售价 2499 元起（国补后 2124.2 元起） 。 京东 HUAWEI 华为 WATCH Air 2499 元 直达链接 IT之家注意到，华为WATCH Air 采用方形表盘和圆润弧面机身设计，整机厚度压缩至 6.9 毫米，重量约 27 克。相比主流厚度仍在 9 毫米左右的智能手表，新品在佩戴贴服度、腕部负担以及正装",
-     "source": "IT之家",
-     "zh": "华为最薄智能手表 WATCH Air 首销：6.9 毫米超薄机身，2499 元起（国补后 2124.2 元起）"
-    },
-    {
      "title": "又一个大师进去了",
      "link": "https://www.huxiu.com/article/4910813.html?f=rss",
      "pubDate": "Fri, 04 Dec 2026 09:53:53 +0800",
@@ -1769,28 +1857,12 @@
      "zh": "又一个大师进去了"
     },
     {
-     "title": "苹果 CEO 特努斯：微信已为 iPhone Duo 完成进一步优化",
-     "link": "https://www.ithome.com/1/036/744.htm",
-     "pubDate": "Fri, 04 Dec 2026 01:52:28 GMT",
-     "summary": "IT之家 12 月 4 日消息，昨天（3 日）晚间，微信 iOS 版发布最新的 8.0.81 更新，官方更新日志为“解决了一些已知问题”。IT之家实测发现， 最新版微信 全面适配了 iPhone Duo ，内外屏聊天列表、朋友圈等大部分场景不再有黑边；外屏的四个功能标签移至屏幕右侧，采用纵向排列；适配液态玻璃，标签栏、返回按钮等控件采用悬浮式设计。 随后在今天（4 日）上午，苹果 CEO 约翰 · 特努斯在微博发文：“iPhone Duo 用户的好消息！ 微信现已为 iPhone Duo 完成进一步优化，加入这个不断壮大的 App 生态 。目前已有超过 40 万款 App 发挥了 iPhone",
-     "source": "IT之家",
-     "zh": "苹果 CEO 特努斯：微信已为 iPhone Duo 完成进一步优化"
-    },
-    {
      "title": "小品类赛道长出一家70亿的公司：德佑冲刺“湿厕纸第一股”",
      "link": "https://www.huxiu.com/article/4910812.html?f=rss",
      "pubDate": "Fri, 04 Dec 2026 09:51:19 +0800",
      "summary": "本文来自微信公众号： 万点研究 ，编辑：默默，作者：劲草 11月24日，河南证监局披露了一则辅导备案信息，逸祥卫生科技股份有限公司拟首次公开发行股票并上市，辅导机构广发证券，协议签订于11月20日，辅导成效预计在2027年3月至4月评估。 这家公司有一个更广为人知的品牌，德佑。若进程顺利，它将是A股“湿厕纸第一股”。 A股上一次有卫生用品公司上市，还是2021年12月3日的洁雅股份，此后五年没有新增。2020年到2021年那一波，豪悦护理、百亚股份、依依股份、可靠股份、洁雅股份接连登陆，之后就是空白。 五年时间，一个小品类赛道长出了一家新巨头，还走到了交易所门口。这件事的看点不在增长速度，而在",
      "source": "虎嗅",
      "zh": "小品类赛道长出一家70亿的公司：德佑冲刺“湿厕纸第一股”"
-    },
-    {
-     "title": "华为 Mate 90 Air 手机发售：薄至 6.58mm、麒麟 9020 处理器，4999 元起（国补后 4499 元起）",
-     "link": "https://www.ithome.com/1/036/743.htm",
-     "pubDate": "Fri, 04 Dec 2026 01:49:41 GMT",
-     "summary": "IT之家 12 月 4 日消息，华为旗下 Mate 90 Air 手机将于今天 10:08 正式发售，新品主打大屏幕 + 轻薄设计，提供皓月银、玫瑰金、曜石黑三种配色，搭载麒麟 9020 处理器，售价 4999 元起，IT之家整理价格信息如下： 12GB+256GB：4999 元，国补后 4499 元 12GB+512GB：5999 元，国补后 5499 元 京东 华为 Mate 90 Air 4999 元起（国补后 4599 元起） 直达链接 华为强调，Mate 90 Air 此次将机身厚度进一步压缩至 6.58mm，一举刷新了华为最薄 Mate 直板机的纪录，整机重量控制在 208g。该机",
-     "source": "IT之家",
-     "zh": "华为 Mate 90 Air 手机发售：薄至 6.58mm、麒麟 9020 处理器，4999 元起（国补后 4499 元起）"
     },
     {
      "title": "法国站 EPR 环保合规申报没做完，会不会卡住回款和清关时效？",
@@ -1817,22 +1889,6 @@
      "zh": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn&apos;t ask him to leave (Rohan Goswami/Semafor)"
     },
     {
-     "title": "TCL 华星 2027 年 IJP OLED 显示器面板爆料：UHD 240Hz、QHD 500Hz 齐上",
-     "link": "https://www.ithome.com/1/036/742.htm",
-     "pubDate": "Fri, 04 Dec 2026 01:44:52 GMT",
-     "summary": "IT之家 12 月 4 日消息，根据外媒 TFTCentral 的透露，TCL 华星计划在 2027 年面向消费级显示器市场投放多款新规格 IJP OLED 面板，丰富下游企业与消费者的选择。 TCL 华星的首款 IJP OLED 显示器面板为 27\" UHD 120Hz 规格，获得 VESA DisplayHDR True Black 500 认证，SDR 亮度 300nits、HDR 峰值亮度 1000nits，已被用于微星 PRO MAX OLED 271UPJW12。而 该面板的 2027 升级版将提供 500nits SDR 亮度 、 1200nits HDR 峰值亮度 。 另一款 ",
-     "source": "IT之家",
-     "zh": "TCL 华星 2027 年 IJP OLED 显示器面板爆料：UHD 240Hz、QHD 500Hz 齐上"
-    },
-    {
-     "title": "全球限 3 辆：宝马下月将展示 M2 Edition #20，致敬 20 号勒芒赛车",
-     "link": "https://www.ithome.com/1/036/741.htm",
-     "pubDate": "Fri, 04 Dec 2026 01:43:27 GMT",
-     "summary": "IT之家 12 月 4 日消息，汽车媒体 CarScoops 昨日（12 月 3 日）发布博文， 报道称宝马将推出一款以勒芒 24 小时耐力赛为灵感的特别版 M2，名为“M2 Edition #20”。 新车全球仅生产 3 辆，并全部面向日本市场销售，预计于 2027 年 1 月 15 日开幕的东京改装车展上亮相。 IT之家援引博文介绍，这款特别版 M2 旨在致敬参加国际汽联世界耐力锦标赛和 IMSA GTP 系列赛的 20 号宝马 M Hybrid V8 耐力赛车。宝马尚未公布实车照片，但预计新车将采用宝马 M Team WRT 车队的赛车涂装元素，并在车内加入专属细节。 由于产量极低，M2",
-     "source": "IT之家",
-     "zh": "全球限 3 辆：宝马下月将展示 M2 Edition #20，致敬 20 号勒芒赛车"
-    },
-    {
      "title": "酒店也开始“送鸡蛋”引流了？",
      "link": "https://www.tmtpost.com/8227805.html",
      "pubDate": "Fri, 04 Dec 2026 09:38:44 +0800",
@@ -1841,44 +1897,12 @@
      "zh": "酒店也开始“送鸡蛋”引流了？"
     },
     {
-     "title": "AI与大厂绞肉机",
-     "link": "https://www.huxiu.com/article/4910806.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 09:38:41 +0800",
-     "summary": "本文来自微信公众号： 芋艿和猫说 ，作者：芋艿，题图来自：AI生成 冯骥的《后AI时代最重要的问题》一度刷屏，我也忍不住想展开聊聊。 促使我动笔的，还有最近发生的一件事：身边一些同行陆续收到了来自某大厂的邀约，帮助训练它的模型。 这些合作大致分成两类： 一类是提供真实业务难题，把背景、数据、解题步骤和最终结果整理成文档，验收合格后付费。目的是让智能体学习如何完成一项有起点、有过程、有结果的工作。 另一类更深入，通过授课、咨询、会议和面谈，请行业专家、资深操盘手讲清楚业务内部的运行方式，按照其投入时间或合作周期付费。 从这些要求看，对方希望获得的，已经深入到了专业判断形成的过程。 这些经验往往来",
-     "source": "虎嗅",
-     "zh": "AI与大厂绞肉机"
-    },
-    {
      "title": "3个月浮盈8.4亿，蔚来李斌押中长鑫科技，车圈大佬集体做VC",
      "link": "https://www.tmtpost.com/8227846.html",
      "pubDate": "Fri, 04 Dec 2026 09:38:40 +0800",
      "summary": "蔚来造车业务仍亏损，李斌的投资副业却赚了8.4亿元。",
      "source": "钛媒体",
      "zh": "3个月浮盈8.4亿，蔚来李斌押中长鑫科技，车圈大佬集体做VC"
-    },
-    {
-     "title": "数据资产正在过期",
-     "link": "https://www.tmtpost.com/8228017.html",
-     "pubDate": "Fri, 04 Dec 2026 09:38:36 +0800",
-     "summary": "不是所有数据都会过期，但所有数据都有保质期。",
-     "source": "钛媒体",
-     "zh": "数据资产正在过期"
-    },
-    {
-     "title": "人形机器人，需要一道新的围栏",
-     "link": "https://www.huxiu.com/article/4910809.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 09:33:07 +0800",
-     "summary": "本文来自微信公众号： 具身志 ，编辑：越十三，作者：仲庆元 报道提要 随着人形机器人接近真正的通用生产力，安全不再只是一个工程问题，也在成为决定其商业价值的重要因素。 人形机器人越是想在人类身边自由地工作，就越需要给自己的行为增加限制。 这两天，相继发布的《智能机器人研发伦理指引》与机器人安全治理研究报告，都将目光投向了新一代智能机器人的安全问题。 如何让自主能力不断提升的机器人安全地在人类身边工作，正在成为一个现实的产业问题。 而机器人企业为此做出的一些技术选择，甚至出乎人们的意料。 今年9月，美国机器人公司Agility Robotics发布了第五代人形机器人Digit。为了走出工厂里的安",
-     "source": "虎嗅",
-     "zh": "人形机器人，需要一道新的围栏"
-    },
-    {
-     "title": "中国是这个世界上竞争最激烈的市场",
-     "link": "https://www.huxiu.com/article/4910798.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 09:21:24 +0800",
-     "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善，题图来自：视觉中国 &ldquo;钓鱼的第一条规则是，在有鱼的地方钓鱼。钓鱼的第二条规则是，记住第一条规则。投资也是一样。有些地方鱼很多，就算钓鱼水平一般，也能收获不错；有些地方已经被过度捕捞，无论你多会钓，都很难有好结果。很多人跑到鳕鱼已经被钓光的地方，还指望钓到鳕鱼。&rdquo; &mdash;&mdash;查理&middot;芒格 投资中，超额收益往往都是来自于垄断的生意遇到了表面看上去解决不了的事情，而实际上又没那么麻烦。 而亏钱又往往是行业前景看上去无比广阔，市场规模未来能涨了好几倍，但最后单价跌得更多，谁都没有好的利润。 做一级",
-     "source": "虎嗅",
-     "zh": "中国是这个世界上竞争最激烈的市场"
     },
     {
      "title": "Source: the White House&apos;s AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
@@ -1897,18 +1921,10 @@
      "zh": "沙特COD素材本地化后签收率不升反降，问题出在哪？"
     },
     {
-     "title": "特别致谢：李丰徐驰董晨宇尹烨，以及三位AI创业者 | F&M创新节观众投票",
-     "link": "https://www.huxiu.com/article/4910088.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 09:19:49 +0800",
-     "summary": "每到岁末，人们总忍不住回头看一眼&mdash;&mdash;这一年，世界究竟往前走了几步、我们又被推着走到了哪里？ 这也是虎嗅每年举办 F&M 创新节的原因。过去这些年，技术的潮水换过方向，商业的风口几经起落，但虎嗅每年都会把一群站在浪头上、也踩在泥地里的人请到现场。 早年，虎嗅F&M一度设计了让观众为分享欠佳的演讲嘉宾当场亮红灯的刺激环节，引起一些嘉宾不悦&mdash;&mdash;嘉宾的体验也是体验，我们改。这两年，我们通过让观众投票选出他们最欣赏的嘉宾演讲，来为分享嘉宾做出正向反馈。 观众把票投给谁，取决于谁真正说中了他们关心的问题，谁把复杂的事情讲得足够通透，谁又拿出了一条值得借鉴的路",
-     "source": "虎嗅",
-     "zh": "特别致谢：李丰徐驰董晨宇尹烨，以及三位AI创业者 | F&M创新节观众投票"
-    },
-    {
      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
      "link": "https://ctlogs.dev/",
      "pubDate": "Fri, 04 Dec 2026 01:05:36 +0000",
-     "summary": "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "Certificate Transparency Search: All CT Logs, Free JSON API"
     },
@@ -1921,12 +1937,12 @@
      "zh": "TikTok Shop 日本直播选品，备货和退货率怎么权衡？"
     },
     {
-     "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+     "title": "I quit big tech to build with AI",
      "link": "https://drawsolve.com/blog/building-with-ai",
      "pubDate": "Fri, 04 Dec 2026 00:55:48 +0000",
-     "summary": "Article URL: https://drawsolve.com/blog/building-with-ai Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 36 # Comments: 28",
+     "summary": "Article URL: https://drawsolve.com/blog/building-with-ai Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 61 # Comments: 44",
      "source": "Hacker News",
-     "zh": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong"
+     "zh": "I quit big tech to build with AI"
     },
     {
      "title": "T. Rowe Price raises $880M for late-stage startups",
@@ -1940,7 +1956,7 @@
      "title": "The post-quantum right answers for December 2026",
      "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
      "pubDate": "Fri, 04 Dec 2026 00:33:40 +0000",
-     "summary": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 9 # Comments: 5",
+     "summary": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 10 # Comments: 5",
      "source": "Hacker News",
      "zh": "The post-quantum right answers for December 2026"
     },
@@ -1948,25 +1964,9 @@
      "title": "Personal Finance in Claude",
      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
      "pubDate": "Fri, 04 Dec 2026 00:23:05 +0000",
-     "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 56 # Comments: 77",
+     "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 59 # Comments: 84",
      "source": "Hacker News",
      "zh": "Personal Finance in Claude"
-    },
-    {
-     "title": "Inference startup Baseten raises $3B at $30B valuation",
-     "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-     "pubDate": "Thu, 03 Dec 2026 23:49:46 +0000",
-     "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-     "source": "TechCrunch",
-     "zh": "Inference startup Baseten raises $3B at $30B valuation"
-    },
-    {
-     "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-     "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-     "pubDate": "Thu, 03 Dec 2026 23:09:47 +0000",
-     "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp Comments URL: https://news.ycombinator.com/item?id=50753804 Points: 84 # Comments: 255",
-     "source": "Hacker News",
-     "zh": "Jensen Huang’s defiant approach during appearance before Senate committee"
     }
    ]
   },
@@ -2225,6 +2225,86 @@
    "total": 13,
    "items": [
     {
+     "title": "白酒板块集体反弹 贵州茅台收复1500元创近10个月新高",
+     "link": "http://finance.eastmoney.com/news/1345,202612043947486436.html",
+     "pubDate": "Fri, 04 Dec 2026 10:23:20 +0800",
+     "summary": "白酒 板块盘中集体反弹， 贵州茅台 股价收复1500元，创近10个月新高， 金徽酒 、 天佑德酒 、 迎驾贡酒 、 古井贡酒 、 山西汾酒 涨超4%。消息面上，四川省商务厅开启2026川酒消费券发放平台公开遴选工作，推出省级专项促消费政策，瞄准年末 白酒 消费旺季，意在拉动终端动销、缓解渠道库存压力。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "白酒板块集体反弹 贵州茅台收复1500元创近10个月新高"
+    },
+    {
+     "title": "Docusign forecasts FY2027 ARR growth of 9.0%-9.25% while targeting IAM at 19%-20% of ARR exiting Q4",
+     "link": "https://seekingalpha.com/news/4679393-docusign-forecasts-fy2027-arr-growth-of-9_0-percentminus-9_25-percent-while-targeting-iam-at?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 21:22:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Docusign forecasts FY2027 ARR growth of 9.0%-9.25% while targeting IAM at 19%-20% of ARR exiting Q4"
+    },
+    {
+     "title": "农业板块震荡拉升 万向德农涨停",
+     "link": "http://finance.eastmoney.com/news/11219,202612043947486370.html",
+     "pubDate": "Fri, 04 Dec 2026 10:21:56 +0800",
+     "summary": "农业板块震荡拉升， 万向德农 涨停， 金健米业 、 秋乐种业 、 神农种业 、 康农种业 跟涨。消息面上，世界气象组织发布最新厄尔尼诺与拉尼娜现象预测报告指出，本轮厄尔尼诺现象是自1950年有现代观测记录以来最强的一次，将至少持续至2027年3月。根据世界气象组织最新预测，厄尔尼诺现象持续至2027年3月的概率接近100%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "农业板块震荡拉升 万向德农涨停"
+    },
+    {
+     "title": "黄金5000美元何时“兑现”？美银：明年仍充满挑战 需等利率拐点确认！",
+     "link": "http://finance.eastmoney.com/news/1344,202612043947486296.html",
+     "pubDate": "Fri, 04 Dec 2026 10:21:02 +0800",
+     "summary": "黄金 市场仍然受到长期看涨基本面的良好支撑。然而，据 美国银行 称，这种 贵金属 在 2027 年的开局仍然充满挑战，投资者可能要等到明年年底甚至 2028 年，才能看到金价回升至每盎司 5000 美元。 在周四该行2027年金属和矿业展望发布会上，金属研究主管Michael Widmer表示， 在美联储结束货币政策紧缩周期之前， 黄金 将难以获得持续的上涨动力。 美银在其2027年官方展望中，将 黄金 平均价格预期下调至每盎司4438美元，较此前预测的每盎司4813美元下降7.8%。但该行对2028年依然持更为乐观的态度，将平均价格预期上调20%至每盎司5250美元。 Widmer解释说，尽",
+     "source": "东方财富股票",
+     "zh": "黄金5000美元何时“兑现”？美银：明年仍充满挑战 需等利率拐点确认！"
+    },
+    {
+     "title": "部署五个方面重点任务 《国家消防工作“十五五”规划》印发",
+     "link": "http://www.eeo.com.cn/2026/1204/1112595.shtml",
+     "pubDate": "Fri, 04 Dec 2026 10:18:09 +0800",
+     "summary": "《规划》提出，到2030年，消防安全治理体系和能力现代化建设取得明显进展，以事前预防为主的治理模式有效建立，中国特色消防救援力量体系全面建成，全灾种、大应急综合救援能力全面提升，队伍正规化、专业化、职业化建设水平整体跃升，消防工作法治化、社会化、数智化水平达到新高度。",
+     "source": "经济观察网",
+     "zh": "部署五个方面重点任务 《国家消防工作“十五五”规划》印发"
+    },
+    {
+     "title": "黄仁勋国会听证否认对高官持股知情，特朗普力挺态度松动，议员呼吁拆分英伟达",
+     "link": "https://wallstreetcn.com/articles/3787316",
+     "pubDate": "Fri, 04 Dec 2026 10:17:27 +0800",
+     "summary": "英伟达CEO黄仁勋周四出席美国参议院银行委员会听证会时表示，此前并不知道美国总统特朗普及其家人、商务部长卢特尼克及其家人与英伟达股票投资有关。 黄仁勋还透露， 自己曾与特朗普通话两次、与美国副总统万斯通话一次，并称特朗普从未要求他提供任何回报。 这场听证会将特朗普此前力挺黄仁勋复职的举动，与政府高官投资英伟达的问题联系起来，引发议员对潜在利益冲突的追问。 随着听证会质询不断升级， 特朗普对继续支持黄仁勋的态度也出现一定松动 。他周四在接受采访时表示， 美国共和党人可“自由”对黄仁勋及英伟达展开调查；他同时表示自己“很容易改变主意”。 与此同时，来自国会层面的施压也在进一步加码。民主党参议员伊丽",
+     "source": "华尔街见闻",
+     "zh": "黄仁勋国会听证否认对高官持股知情，特朗普力挺态度松动，议员呼吁拆分英伟达"
+    },
+    {
+     "title": "白酒概念震荡反弹 金徽酒涨停",
+     "link": "http://finance.eastmoney.com/news/11215,202612043947484336.html",
+     "pubDate": "Fri, 04 Dec 2026 10:16:38 +0800",
+     "summary": "白酒 概念震荡反弹， 金徽酒 涨停， 天佑德酒 、 迎驾贡酒 、 古井贡酒 、 山西汾酒 、 舍得酒业 、 金种子酒 等跟涨。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "白酒概念震荡反弹 金徽酒涨停"
+    },
+    {
+     "title": "江苏省产业并购基金登记成立 出资额70亿",
+     "link": "http://finance.eastmoney.com/news/1355,202612043947483836.html",
+     "pubDate": "Fri, 04 Dec 2026 10:16:38 +0800",
+     "summary": "天眼查App显示，12月1日，江苏省产业并购基金（有限合伙）成立，执行事务合伙人为江苏高投创业投资管理有限公司，出资额70亿人民币，经营范围包括股权投资，以自有资金从事投资活动，以私募基金从事股权投资、投资管理、 资产管理 等活动等。合伙人信息显示，该基金由江苏省沿海开发投资有限公司、江苏省 港口 集团有限公司、徐州矿务集团有限公司等共同出资。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "江苏省产业并购基金登记成立 出资额70亿"
+    },
+    {
+     "title": "MiniMax发布3T级开源旗舰 M4，推动国产模型智能前沿",
+     "link": "http://finance.eastmoney.com/news/11362,202612043947486061.html",
+     "pubDate": "Fri, 04 Dec 2026 10:16:20 +0800",
+     "summary": "12月3日，MiniMax发布新一代原生多模态旗舰模型 M4。M4拥有 2.74万亿总参数 ，单 Token激活660亿参数，支持百万 Token上下文及原生多模态能力，在编程、Computer Use、金融和芯片设计等多项任务中处于旗舰模型领先水平，并于针对真实软件工程、端到端 Web开发和模型后训练等能力考核的多项评测榜单中均斩获 开源模型第一 。同时，通过对国产芯片进行推理部署与优化，MiniMax在算力受限的背景下，依然探索出了一条能够持续扩大强化学习规模的全新技术路径。 解决更前沿更复杂的问题需要不断扩展模型规模，但长期以来一些国家针对我国的算力限制也使得训练超大模型非常困难。在高端",
+     "source": "东方财富股票",
+     "zh": "MiniMax发布3T级开源旗舰 M4，推动国产模型智能前沿"
+    },
+    {
+     "title": "特斯拉股东大会：从FSD入华、机器人到无人出租车，马斯克说了一切，只有SpaceX除外",
+     "link": "https://wallstreetcn.com/articles/3787335",
+     "pubDate": "Fri, 04 Dec 2026 10:03:34 +0800",
+     "summary": "特斯拉年度股东大会全面展示了其在人工智能、人形机器人以及太阳能领域的宏大蓝图，但刻意回避了投资者当前最关切的核心议题： 与SpaceX的潜在合并案 。 综合科技媒体The Information和Marketwatch报道，特斯拉董事会主席Robyn Denholm证实，双方的合并谈判取得了一定进展，但明确表示目前尚未达成任何协议，也无法保证最终会达成交易。 马斯克本人在问答环节对合并事宜保持沉默 ，使得这项可能重塑两家总估值超3.5万亿美元企业的交易缺乏清晰的时间表。 尽管合并前景悬而未决， 特斯拉股东依然在大会上批准了所有核心提案，马斯克与Denholm等关键董事顺利连任。 这一投票结果向",
+     "source": "华尔街见闻",
+     "zh": "特斯拉股东大会：从FSD入华、机器人到无人出租车，马斯克说了一切，只有SpaceX除外"
+    },
+    {
      "title": "SentinelOne forecasts FY 2027 revenue of ~$1.209B while raising operating income outlook to ~$132M",
      "link": "https://seekingalpha.com/news/4679392-sentinelone-forecasts-fy-2027-revenue-of-1_209b-while-raising-operating-income-outlook-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 21:02:37 -0500",
@@ -2233,44 +2313,12 @@
      "zh": "SentinelOne forecasts FY 2027 revenue of ~$1.209B while raising operating income outlook to ~$132M"
     },
     {
-     "title": "港股大模型、AI硬件方向联袂大涨",
-     "link": "http://hk.eastmoney.com/news/1797,202612043947473683.html",
-     "pubDate": "Fri, 04 Dec 2026 10:01:21 +0800",
-     "summary": "港股大模型、AI硬件方向联袂大涨！MINIMAX飙升40%，两日累升70%， 智谱 升近18%； 兆易创新 升逾14%， 上海复旦 升12%， 壁仞科技 、 天数智芯 升7%。 （文章来源：哈富快讯）",
-     "source": "东方财富股票",
-     "zh": "港股大模型、AI硬件方向联袂大涨"
-    },
-    {
-     "title": "后量子密码与AI安全双轮驱动 信息安全ETF易方达涨3.27%",
-     "link": "http://finance.eastmoney.com/news/11158,202612043947473723.html",
-     "pubDate": "Fri, 04 Dec 2026 10:01:12 +0800",
-     "summary": "截至2026年12月4日09时53分，信息安全ETF易方达（562920） 上涨3.27% ，报0.915元，较昨日收盘价0.886元上涨0.029元；早盘以0.931元高开，开盘后快速上冲至盘中最高0.97元，随后回落至盘中最低0.896元，目前围绕0.915元附近震荡整理， 成交额约4071.0万元 ，显示早盘资金活跃度较高，高开冲高后虽有回踩但下方承接较为积极，整体维持涨势。 信息安全板块今日集体走强，驱动因素主要有以下几方面。首先， 后量子密码迁移提速形成直接催化 。八大美国科技巨头联合呼吁加速迁移至NIST后量子密码标准， Anthropic 披露针对格密码的量子突破，本周以来共有5",
-     "source": "东方财富股票",
-     "zh": "后量子密码与AI安全双轮驱动 信息安全ETF易方达涨3.27%"
-    },
-    {
-     "title": "MiniMax发布M4国产大模型，国模国芯商业闭环！科创芯片设计ETF永赢盘中涨超3%",
-     "link": "http://finance.eastmoney.com/news/11158,202612043947472554.html",
-     "pubDate": "Fri, 04 Dec 2026 09:59:51 +0800",
-     "summary": "12月4日，科创芯片设计ETF永赢盘中涨超3%。截至9:50，标的指数成分股中 成都华微 、 国芯科技 、 安路科技 、 复旦微电 涨幅领先。A股光芯片、稳定币、量子技术等概念表现亮眼。 消息面上，12月3日晚MiniMax正式发布原生多模态旗舰M4，总参2.74T、激活66B、百万Token上下文，MSA2+MFlashKV将单Token KV压至上代1/4并下沉SSD，在昇腾950DT与平头哥真武M890上实现长上下文高效推理，百TPS约束下950DT吞吐达GB300部署竞品约3倍且HBM/算力仅其50%/13%，API定价显著低于海外同档、安全评测后数周内开源。 国产旗舰在长程编程Age",
-     "source": "东方财富股票",
-     "zh": "MiniMax发布M4国产大模型，国模国芯商业闭环！科创芯片设计ETF永赢盘中涨超3%"
-    },
-    {
-     "title": "PTA短期偏强震荡 中期压力未消",
-     "link": "http://finance.eastmoney.com/news/11233,202612043947471969.html",
-     "pubDate": "Fri, 04 Dec 2026 09:59:35 +0800",
-     "summary": "自11月24日以来，PTA 期货 2701合约价格从最低5722元／吨涨至最高6196元／吨，累计涨幅为8.28%，同期现货价格在6728元／吨附近震荡。本轮上涨的核心 驱动力 来自成本端的情绪溢价和PTA期现价差，而非PTA自身供需格局发生反转。在终端织造开工率持续走弱、聚酯减产计划陆续落地的背景下，PTA的反弹高度无疑会受需求因素的约束。 成本提供支撑但持续性存疑 近期，原油市场的焦点集中在美伊局势与红海地缘风险上。胡塞武装袭击红海沿岸吉赞炼油厂，霍尔木兹海峡频繁传出船只遇袭消息，这些事件为油价注入了可观的地缘溢价。然而，地缘溢价的支撑存在明显脆弱性。国际能源署预测，全球石油市场将在202",
-     "source": "东方财富股票",
-     "zh": "PTA短期偏强震荡 中期压力未消"
-    },
-    {
-     "title": "美光称存储供应紧张或延续至2028年，芯片ETF东财上涨3.11%",
-     "link": "http://finance.eastmoney.com/news/11158,202612043947470983.html",
-     "pubDate": "Fri, 04 Dec 2026 09:58:11 +0800",
-     "summary": "截至今日9:55， 半导体概念 走强，芯片ETF东财（159599）上涨3.11%，最新报价2.355元，成交额突破5600万元，近五日涨幅12.53%。跟踪指数成分股中， 复旦微电 、 豪威集团 、 汇顶科技 、 芯源微 、 兆易创新 等跟涨。 消息面上，近日 美光科技 管理层在近期业绩沟通中表示，存储供应紧张状况可能延续至2028年，强化了市场对NAND闪存及企业级固态硬盘涨价的预期。 闪迪 进一步披露了需求结构的变化：AI正在重塑NAND市场格局， 数据中心 已占全球NAND比特出货量约一半，预计一到两年内升至60%；由于大型云厂商主要依靠长期协议采购、不依赖现货市场，现货价格难以真实反",
-     "source": "东方财富股票",
-     "zh": "美光称存储供应紧张或延续至2028年，芯片ETF东财上涨3.11%"
+     "title": "A股三大股指早盘高开，创业板涨超1%，AI硬件拉升，恒科指涨1%，MiniMax暴涨40%，此前发布新一代M4模型",
+     "link": "https://wallstreetcn.com/articles/3787338",
+     "pubDate": "Fri, 04 Dec 2026 10:02:36 +0800",
+     "summary": "AI大模型股MiniMax延续周四大涨势头，早盘再度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股早盘高开高走，三大股指盘初集体上涨，创业板涨超1%，AI硬件反弹，光模块、光芯片、存储芯片等集体拉升，量子技术、加密货币概念股再度爆发，油气、银行等陷入调整。 港股早盘震荡上涨，恒指低开高走，恒科指拉升涨超1%，权重科网股集体爆发，AI大模型股大涨，MiniMax涨超40%，智谱亦大涨近20%，光模块、光纤、芯片等科技股亦走强。债市方面，国债期货多数下跌。商品方面，国内商品期货多数下跌。核心市场走势： A股： 截至发稿，沪指",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指早盘高开，创业板涨超1%，AI硬件拉升，恒科指涨1%，MiniMax暴涨40%，此前发布新一代M4模型"
     },
     {
      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
@@ -2279,14 +2327,6 @@
      "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
      "source": "CNBC",
      "zh": "Jensen Huang testimony shows national security commitment, Nvidia says"
-    },
-    {
-     "title": "白宫：美国政府评估认为，美国企业近期披露的研究成果不会对现有密码技术构成立即且广泛的威胁",
-     "link": "http://finance.eastmoney.com/news/1351,202612043947470232.html",
-     "pubDate": "Fri, 04 Dec 2026 09:55:43 +0800",
-     "summary": "白宫：超级智能工作组与协议签署方重申，美国政府评估认为，美国企业近期披露的研究成果不会对现有密码技术构成立即且广泛的威胁。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "白宫：美国政府评估认为，美国企业近期披露的研究成果不会对现有密码技术构成立即且广泛的威胁"
     },
     {
      "title": "一身涂装超75小时，宝马7系把豪华做进细节",
@@ -2303,6 +2343,14 @@
      "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
      "source": "CNBC",
      "zh": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
+    },
+    {
+     "title": "币圈“量子末日”有多危险？若大限来临 1/3流通比特币可能被盗！",
+     "link": "http://finance.eastmoney.com/news/1354,202612043947470434.html",
+     "pubDate": "Fri, 04 Dec 2026 09:47:00 +0800",
+     "summary": "要透视本周席卷加密货币市场的恐慌情绪，其实不妨先看一个关键数字：如果量子 计算机 最终强大到足以破解当今的加密技术，那么流通中的比特币中约有 三分之一 可能会面临被盗的风险。 链上数据服务商Glassnode称，目前全球约有720万枚比特币存放在公钥已直接暴露在 区块链 上的地址中。 正常情况下，比特币持有者凭借相对应的私钥(实质上相当于一组高度复杂的数字密码)来掌控资产。然而，一台性能足够强大的量子 计算机 在理论上可以由公开的公钥反推出私钥，进而使攻击者得以盗刷转移这些比特币。 庆幸的是，目前尚不存在此类机器，也没有证据表明近期 人工智能 领域的进展已使此类攻击成为可能。 然而，这一潜在风",
+     "source": "东方财富资讯",
+     "zh": "币圈“量子末日”有多危险？若大限来临 1/3流通比特币可能被盗！"
     },
     {
      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
@@ -2345,6 +2393,14 @@
      "zh": "AI引爆“千年虫2.0” 向后量子密码迁移将催生哪些需求？"
     },
     {
+     "title": "提前布局反弹？11月公募逆势调研科技股 机器人、光通信龙头最受关注",
+     "link": "http://stock.eastmoney.com/news/11134,202612043947454519.html",
+     "pubDate": "Fri, 04 Dec 2026 09:36:25 +0800",
+     "summary": "在11月市场情绪过度悲观的时刻，公募机构的调研热情却依然高涨，逆势积极调研科技股。 11月公募机构的合计调研次数 近6000次 ，覆盖534家A股企业。从调研行业来看，科技领域依然是最受公募机构关注的。11月， 电子 行业以1224次调研居首 ， 机械设备 、 医药生物 紧随其后，调研次数分别高达840次、803次。 从个股层面来看， 机器人 领域重要标的 汇川技术 在11月被公募机构调研 87次 ，居全市场首位；AI数据服务商 海天瑞声 获 82次 调研，位列第二；光 通信 龙头 中际旭创 前期虽然大幅回调，但11月的被调研次数依然高达 77次 。 业内人士强调，公募机构逆势高频调研，主要是",
+     "source": "东方财富资讯",
+     "zh": "提前布局反弹？11月公募逆势调研科技股 机器人、光通信龙头最受关注"
+    },
+    {
      "title": "Veeva outlines IQVIA rollout to move “all new studies” live in May as Falcon pipeline builds around “7-figure deals”",
      "link": "https://seekingalpha.com/news/4679391-veeva-outlines-iqvia-rollout-to-move-all-new-studies-live-in-may-as-falcon-pipeline-builds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 20:32:36 -0500",
@@ -2367,14 +2423,6 @@
      "summary": "新华财经纽约12月3日电 国际油价3日显著下跌。 截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格下跌2.63美元，收于每桶84.36美元，跌幅为3.02%；2月交货的伦敦布伦特原油期货价格下跌2.39美元，收于...",
      "source": "经济观察网",
      "zh": "【环球财经】国际油价3日显著下跌"
-    },
-    {
-     "title": "12月4日集合竞价：大唐电信、格尔软件3连板",
-     "link": "http://stock.eastmoney.com/news/11752,202612043947443515.html",
-     "pubDate": "Fri, 04 Dec 2026 09:26:11 +0800",
-     "summary": "12月4日，三大指数集体高开，上证指数高开0.59%，深证成指高开0.5%，创业板指高开0.79%。板块方面， 横向通用软件 领涨， ST信安 涨11.64%， 图片媒体 、 数字芯片设计 等开盘涨幅居前。 个股方面，11股竞价涨停，其中 大唐电信 3连板、 格尔软件 3连板、 神州信息 2连板、 恒宝股份 2连板、 江南化工 2连板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分",
-     "source": "东方财富资讯",
-     "zh": "12月4日集合竞价：大唐电信、格尔软件3连板"
     },
     {
      "title": "MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒",
@@ -2401,30 +2449,6 @@
      "zh": "Ulta Beauty projects fiscal 2026 EPS of $29.05-$29.25 as it raises sales outlook to about $13.4B"
     },
     {
-     "title": "AI产业链万亿赛道利好来了！特朗普签了",
-     "link": "http://finance.eastmoney.com/news/1344,202612043947327530.html",
-     "pubDate": "Fri, 04 Dec 2026 09:01:24 +0800",
-     "summary": "万亿级规模的AI产业链，迎来“利好”消息。 据央视新闻消息，当地时间12月3日，美国总统特朗普在内政部签署《2026年两党美国可负担性与就业法案》，旨在加快能源和相关基础设施项目建设。 该法案将改革联邦审批制度，为重大项目环境审查设定两年目标期限，要求政府部门协调审批工作，并为相关审批决定设定新的时限，以加快发电厂、输电线路和 数据中心 等基础设施项目建设。 此外，该法案还要求大型 数据中心 承担更多电网升级费用，并限制已获批准项目的许可被撤销或受到司法挑战的情形。 另据外媒报道，特朗普在内政部出席了法案签署仪式，并表示这项新法律是近年来最重大的监管改革。他声称该法案将带来数万亿美元的经济增长",
-     "source": "东方财富资讯",
-     "zh": "AI产业链万亿赛道利好来了！特朗普签了"
-    },
-    {
-     "title": "韩国综合指数高开1.83% 日经225指数涨0.09%",
-     "link": "http://www.eeo.com.cn/2026/1204/1112472.shtml",
-     "pubDate": "Fri, 04 Dec 2026 08:52:11 +0800",
-     "summary": "上证报中国证券网讯 12月4日，韩国综合指数高开1.83%，报5619.51点，日经225指数高开0.09%，报61662.66点。",
-     "source": "经济观察网",
-     "zh": "韩国综合指数高开1.83% 日经225指数涨0.09%"
-    },
-    {
-     "title": "“比炒股还刺激”，动态血糖仪用户的赛博生活 | 控糖时代",
-     "link": "http://www.eeo.com.cn/2026/1204/1112471.shtml",
-     "pubDate": "Fri, 04 Dec 2026 08:50:20 +0800",
-     "summary": "戴上动态血糖仪，她10天哭了5次。",
-     "source": "经济观察网",
-     "zh": "“比炒股还刺激”，动态血糖仪用户的赛博生活 | 控糖时代"
-    },
-    {
      "title": "Oil futures fall as focus returns to global glut, rising U.S. inventories",
      "link": "https://seekingalpha.com/news/4679388-oil-futures-fall-as-focus-returns-to-global-glut-rising-us-inventories?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 19:50:12 -0500",
@@ -2433,36 +2457,12 @@
      "zh": "Oil futures fall as focus returns to global glut, rising U.S. inventories"
     },
     {
-     "title": "比特币“跌倒”，AI和黄金“吃饱”",
-     "link": "https://wallstreetcn.com/articles/3787329",
-     "pubDate": "Fri, 04 Dec 2026 08:47:39 +0800",
-     "summary": "周四，受美国国家安全局与多家科技巨头联合呼吁加快向抗量子加密标准迁移影响，比特币遭遇自2022年11月FTX崩盘以来最大单日跌幅，盘中一度重挫约14%至50926美元，触及两年多来最低水平。 Cloudflare首席执行官Matthew Prince称公司已接到相关简报，事态重大但暂不能透露细节。这番表态放大了市场焦虑，加密资产在几个小时内出现大规模强制平仓。 华尔街见闻提及 ，消息称包括RSA-2048以及比特币所依赖的椭圆曲线加密在内，现有加密算法依然稳固、并未被破解，比特币随后从低点反弹。 截至周四纽约尾盘，比特币报约52948美元，日内跌幅收窄至约10%，较2025年10月创下的逾12",
-     "source": "华尔街见闻",
-     "zh": "比特币“跌倒”，AI和黄金“吃饱”"
-    },
-    {
-     "title": "伯恩斯坦警示量子威胁：比特币签名机制未来恐遭破解，约600万枚因公钥上链风险最大",
-     "link": "https://wallstreetcn.com/articles/3787334",
-     "pubDate": "Fri, 04 Dec 2026 08:43:43 +0800",
-     "summary": "12月3日，华尔街投行伯恩斯坦（Bernstein）数字资产研究团队发布报告，评估了后量子密码学进展对加密资产的影响。伯恩斯坦分析师Gautam Chhugani等人在报告中写道： “比特币的椭圆曲线签名方案未来可能被一台今天还不存在的量子计算机破解。不过，比特币治理层必须尽快收敛出一条后量子路径，什么都不做已经不再是一个选项。” 这份报告的直接触发因素，是美国国家安全局（NSA）发布指引，要求机构加快向美国国家标准与技术研究院（NIST）制定的后量子密码标准迁移。亚马逊、苹果、Cloudflare、谷歌、微软以及多家头部人工智能实验室随后发表联合声明表示支持。 Cloudflare首席执行官",
-     "source": "华尔街见闻",
-     "zh": "伯恩斯坦警示量子威胁：比特币签名机制未来恐遭破解，约600万枚因公钥上链风险最大"
-    },
-    {
      "title": "Guidewire forecasts $1.698B-$1.718B FY 2027 revenue while keeping ARR outlook at $1.45B-$1.46B",
      "link": "https://seekingalpha.com/news/4679389-guidewire-forecasts-1_698b-1_718b-fy-2027-revenue-while-keeping-arr-outlook-at-1_45b-1_46b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 19:42:38 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Guidewire forecasts $1.698B-$1.718B FY 2027 revenue while keeping ARR outlook at $1.45B-$1.46B"
-    },
-    {
-     "title": "A股热点前瞻丨八巨头联合声明加速后量子密码迁移；大模型厂商集体招聘具身智能人才",
-     "link": "http://finance.eastmoney.com/news/11874,202612043947232790.html",
-     "pubDate": "Fri, 04 Dec 2026 08:39:12 +0800",
-     "summary": "①八家科技巨头 联署 后量子密码声明，密码升级需求 前置 ； ②国内 半导体 设备厂商 明年订单基本订满 ，扩产景气度延续； ③大模型厂商集体招聘具身智能人才，卡位 物理AI ； ④WMO确认本轮厄尔尼诺为 观测史最强 ，农业链受关注； ⑤ 固态电池 安全国标启动会下周召开，产业化进程提速； ⑥ 脑机接口 接连取得临床突破，商业化应用步伐加快。 盘面回顾 12月3日，沪指跌0.10%报3664.02点，深成指跌0.25%，创业板指跌0.80%，全市场成交约1.64万亿元。 量子科技 、民爆、算力 租赁 等板块领涨， 影视院线 、 元件 等板块调整。 八家科技巨头发表后量子密码学过渡联合声明 当",
-     "source": "东方财富资讯",
-     "zh": "A股热点前瞻丨八巨头联合声明加速后量子密码迁移；大模型厂商集体招聘具身智能人才"
     }
    ]
   },

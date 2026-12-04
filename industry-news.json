@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 22:12:01",
+ "generated_at": "2026/12/4 22:31:55",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "U.S. Manufacturing Activity Sustains Expansion in November",
+     "link": "https://www.eetimes.com/u-s-manufacturing-activity-sustains-expansion-in-november/",
+     "pubDate": "Fri, 04 Dec 2026 14:26:55 +0000",
+     "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
+    },
+    {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/",
      "pubDate": "Fri, 04 Dec 2026 14:00:16 +0000",
@@ -479,14 +487,6 @@
      "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
      "source": "Semiconductor Today",
      "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Waldom Electronics Expands Its Distributor-to-Distributor Model",
-     "link": "https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
-     "pubDate": "Thu, 03 Dec 2026 11:37:16 +0000",
-     "summary": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock. The post Waldom Electronics Expands Its Distributor-to-Distributor Model appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Waldom Electronics Expands Its Distributor-to-Distributor Model"
     },
     {
      "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
@@ -1081,6 +1081,22 @@
    "total": 7,
    "items": [
     {
+     "title": "Gearing up for the first FDA-approved psychedelics",
+     "link": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+     "pubDate": "Fri, 04 Dec 2026 14:25:39 +0000",
+     "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
+     "source": "STAT News",
+     "zh": "Gearing up for the first FDA-approved psychedelics"
+    },
+    {
+     "title": "Google deepens clinical AI push with new open model for developers",
+     "link": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+     "pubDate": "Fri, 04 Dec 2026 09:10:00 -0500",
+     "summary": "Google has launched MedGemma 2, an open health AI model trained to parse electronic health records and medical literature for developers building clinical tools.",
+     "source": "BioPharma Dive",
+     "zh": "Google deepens clinical AI push with new open model for developers"
+    },
+    {
      "title": "New NIH proposal would get research in public much earlier",
      "link": "https://www.statnews.com/2026/12/04/health-news-nih-proposal-would-get-research-in-public-much-earlier/?utm_campaign=rss",
      "pubDate": "Fri, 04 Dec 2026 13:16:31 +0000",
@@ -1135,14 +1151,6 @@
      "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
      "source": "STAT News",
      "zh": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement"
-    },
-    {
-     "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
-     "link": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
-     "pubDate": "Fri, 04 Dec 2026 09:30:00 +0000",
-     "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
-     "source": "STAT News",
-     "zh": "Deaths of two young marathoners raise new research questions about rhabdomyolysis"
     },
     {
      "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
@@ -1263,14 +1271,6 @@
      "summary": "CatalYm is betting that its lead drug&nbsp;visugromab can boost the effects of checkpoint inhibitors and other standard cancer treatments, while helping with a fat and muscle-wasting disorder called cachexia.",
      "source": "BioPharma Dive",
      "zh": "Cancer specialist CatalYm reloads with $153M"
-    },
-    {
-     "title": "Alterome banks $140M in search of a better KRAS drug",
-     "link": "https://www.biopharmadive.com/news/alterome-kras-drugs-cancer-series-c-rasonque-revmed/876030/",
-     "pubDate": "Wed, 02 Dec 2026 07:00:00 -0500",
-     "summary": "The biotech firm is developing a medicine it sees as potentially more precise and broadly effective than existing cancer drugs targeting KRAS mutations.",
-     "source": "BioPharma Dive",
-     "zh": "Alterome banks $140M in search of a better KRAS drug"
     }
    ]
   },
@@ -1529,6 +1529,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+     "pubDate": "Fri, 04 Dec 2026 09:15:23 -0500",
+     "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+     "source": "BleepingComputer",
+     "zh": "Hackers use 820 YouTube videos to spread Roblox-themed malware"
+    },
+    {
      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
      "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
      "pubDate": "Fri, 04 Dec 2026 13:18:36 +0000",
@@ -1665,14 +1673,6 @@
      "zh": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
     },
     {
-     "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-     "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-     "pubDate": "Thu, 03 Dec 2026 20:08:48 -0500",
-     "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-     "source": "BleepingComputer",
-     "zh": "DoorDash discloses data breach caused by AI-powered cyberattack"
-    },
-    {
      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
      "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
      "pubDate": "Thu, 03 Dec 2026 22:51:31 GMT",
@@ -1737,6 +1737,38 @@
    "total": 18,
    "items": [
     {
+     "title": "Google plans to stop trusting CA keys using ECDSA P-256 in Chrome on March 15, 2027, citing post-quantum urgency; affected sites will need new certificates (Google)",
+     "link": "https://www.techmeme.com/261204/p15#a261204p15",
+     "pubDate": "Fri, 04 Dec 2026 09:20:05 -0500",
+     "summary": "Google : Google plans to stop trusting CA keys using ECDSA P-256 in Chrome on March 15, 2027, citing post-quantum urgency; affected sites will need new certificates &nbsp; &mdash;&nbsp; Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working",
+     "source": "Techmeme",
+     "zh": "Google plans to stop trusting CA keys using ECDSA P-256 in Chrome on March 15, 2027, citing post-quantum urgency; affected sites will need new certificates (Google)"
+    },
+    {
+     "title": "延长婚假，“最能生”的省份也要跟了",
+     "link": "https://www.huxiu.com/article/4911069.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 22:16:17 +0800",
+     "summary": "本文来自微信公众号： 城市进化论 ，作者：刘旭强 “最能生”的广东，把“延长婚假写进了“十五五”规划。 12月2日，《广东省卫生健康事业发展“十五五”规划》对外发布。其中在“完善和落实生育支持政策”一节提出，“推动依法延长婚假时长”。 一个大背景是，婚假延长正在多地落地。据不完全统计，已有29个省份通过地方立法或政策修订，作出高于全国3天基准的延长安排。 其中，山西、甘肃以30天居首，四川、河南、黑龙江在叠加婚检奖励后可达25至28天。广东则是目前唯一仍按3天执行、且无有条件延长或倡导性文件落地的省份。 一直以来，“最能生”的广东，可以说是应对婚育问题最从容的省份：结婚登记人数和出生人口都高居",
+     "source": "虎嗅",
+     "zh": "延长婚假，“最能生”的省份也要跟了"
+    },
+    {
+     "title": "Data centers and startups face big changes with new permitting bill",
+     "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+     "pubDate": "Fri, 04 Dec 2026 14:14:01 +0000",
+     "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+     "source": "TechCrunch",
+     "zh": "Data centers and startups face big changes with new permitting bill"
+    },
+    {
+     "title": "撑起院线观赛的生意，还需要多少个樊振东和BLG？",
+     "link": "https://www.huxiu.com/article/4911067.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 22:03:51 +0800",
+     "summary": "本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《撑起院线观赛的生意，还需要多少个樊振东和BLG？｜盘点2026①》 「盘点2026」是懒熊体育的年终复盘系列，今天起我们将开始陆续回顾体育产业的这一年。第一篇我们将关注院线观赛的变化。 8月29日，一场远在德国的乒乓球比赛被搬上国内56家影院的大银幕，首日票房过百万，被媒体称作暑期档“黑马”；两个多月后11月15日凌晨，300余家影院的2000多场观赛活动几乎同步售罄，超过18万人在影院见证BLG在英雄联盟全球总决赛夺冠。 这几乎是2026年影院少有的“满场时刻”。更多时候，影厅面对的是没片可播、也没人来的处境。据儒意电影2026年半",
+     "source": "虎嗅",
+     "zh": "撑起院线观赛的生意，还需要多少个樊振东和BLG？"
+    },
+    {
      "title": "小米 × 原神全新联动官宣，预计为小米手环 11",
      "link": "https://www.ithome.com/1/037/285.htm",
      "pubDate": "Fri, 04 Dec 2026 13:57:19 GMT",
@@ -1796,7 +1828,7 @@
      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
      "pubDate": "Fri, 04 Dec 2026 13:35:38 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 78 # Comments: 21",
      "source": "Hacker News",
      "zh": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
     },
@@ -1844,7 +1876,7 @@
      "title": "Why Aren't We Working Less?",
      "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
      "pubDate": "Fri, 04 Dec 2026 13:21:58 +0000",
-     "summary": "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/ Comments URL: https://news.ycombinator.com/item?id=50760374 Points: 42 # Comments: 16",
+     "summary": "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/ Comments URL: https://news.ycombinator.com/item?id=50760374 Points: 115 # Comments: 144",
      "source": "Hacker News",
      "zh": "Why Aren't We Working Less?"
     },
@@ -1865,14 +1897,6 @@
      "zh": "国家重磅部署，为何是这些地方进入“国家队”？"
     },
     {
-     "title": "娃哈哈AD钙奶要绝版？00后早不喝小甜水了",
-     "link": "https://www.huxiu.com/article/4911058.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 21:16:55 +0800",
-     "summary": "本文来自微信公众号： 新周刊 ，作者：Fleming，编辑：腾宇 如果不是这轮停工带来的缺货讨论，很多人甚至不会意识到，这两款嵌在整整一代人成长轨迹里的国民大单品，早就退出消费主流视野很久了。 熟悉的包装与口味还停留在过去的模样，可消费者的生活与认知，终究不会一直停留在产品诞生的那个年代。 最近娃哈哈多地工厂停工的消息，把AD钙奶、营养快线这些许久没有进入大众视野的饮料名字送回了热搜。 据界面新闻报道，11月13日前后，娃哈哈杭州下沙基地多条生产线陆续停工，基地内4家生产公司已经停止生产，目前娃哈哈体系内至少有6家生产公司处于停产状态，舆论的焦点几乎全部落在二代接班的考验与管理层的持续震荡上。",
-     "source": "虎嗅",
-     "zh": "娃哈哈AD钙奶要绝版？00后早不喝小甜水了"
-    },
-    {
      "title": "As some Republicans turn on the president over Nvidia and China, some Trump allies fear he has tied his own fate to Huang&apos;s credibility and could be impeached (Axios)",
      "link": "https://www.techmeme.com/261204/p11#a261204p11",
      "pubDate": "Fri, 04 Dec 2026 08:01:51 -0500",
@@ -1881,20 +1905,20 @@
      "zh": "As some Republicans turn on the president over Nvidia and China, some Trump allies fear he has tied his own fate to Huang&apos;s credibility and could be impeached (Axios)"
     },
     {
-     "title": "为什么所有的 AI 测试要让鹈鹕骑自行车？",
-     "link": "https://www.huxiu.com/article/4910918.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 21:00:00 +0800",
-     "summary": "如果你肯定看过这写鹈鹕骑车图，特别是今年，几乎每个新模型一发布，大家做的第一件事，就是召唤鹈鹕。这到底是为什么？",
-     "source": "虎嗅",
-     "zh": "为什么所有的 AI 测试要让鹈鹕骑自行车？"
-    },
-    {
      "title": "STMicro agrees to acquire photonics specialist PICadvanced for an undisclosed sum, as it expands chip production capabilities to meet data center demand (Mauro Orru/Wall Street Journal)",
      "link": "https://www.techmeme.com/261204/p10#a261204p10",
      "pubDate": "Fri, 04 Dec 2026 07:50:03 -0500",
      "summary": "Mauro Orru / Wall Street Journal : STMicro agrees to acquire photonics specialist PICadvanced for an undisclosed sum, as it expands chip production capabilities to meet data center demand &nbsp; &mdash;&nbsp; The deal is for an undisclosed sum and is expected to close by the end of the year&nbsp; &m",
      "source": "Techmeme",
      "zh": "STMicro agrees to acquire photonics specialist PICadvanced for an undisclosed sum, as it expands chip production capabilities to meet data center demand (Mauro Orru/Wall Street Journal)"
+    },
+    {
+     "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+     "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+     "pubDate": "Fri, 04 Dec 2026 12:37:52 +0000",
+     "summary": "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 26 # Comments: 8",
+     "source": "Hacker News",
+     "zh": "US banks are sharing Social Security numbers with advertising giants Reddit, X"
     },
     {
      "title": "孙洁掌舵十年，携程不要诸侯了",
@@ -1919,14 +1943,6 @@
      "summary": "2026年前8个月营收不足5000万的苏州鼎芯，2027年的营收目标是12亿。",
      "source": "钛媒体",
      "zh": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线"
-    },
-    {
-     "title": "The US says it is \"concerned\" with the UK&apos;s proposal to extend the BBC license fee to streaming users, as it discriminates against US companies and hurts users (The Times)",
-     "link": "https://www.techmeme.com/261204/p9#a261204p9",
-     "pubDate": "Fri, 04 Dec 2026 07:10:06 -0500",
-     "summary": "The Times : The US says it is &ldquo;concerned&rdquo; with the UK's proposal to extend the BBC license fee to streaming users, as it discriminates against US companies and hurts users &nbsp; &mdash;&nbsp; The Trump administration is &ldquo;concerned&rdquo; by Andy Burnham's plans to force subscriber",
-     "source": "Techmeme",
-     "zh": "The US says it is \"concerned\" with the UK&apos;s proposal to extend the BBC license fee to streaming users, as it discriminates against US companies and hurts users (The Times)"
     },
     {
      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
@@ -1956,25 +1972,9 @@
      "title": "Got PQC?",
      "link": "https://www.gotpqc.com",
      "pubDate": "Fri, 04 Dec 2026 11:50:20 +0000",
-     "summary": "Article URL: https://www.gotpqc.com Comments URL: https://news.ycombinator.com/item?id=50759568 Points: 25 # Comments: 8",
+     "summary": "Article URL: https://www.gotpqc.com Comments URL: https://news.ycombinator.com/item?id=50759568 Points: 44 # Comments: 22",
      "source": "Hacker News",
      "zh": "Got PQC?"
-    },
-    {
-     "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
-     "link": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
-     "pubDate": "Fri, 04 Dec 2026 11:36:00 +0000",
-     "summary": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
-     "source": "WIRED",
-     "zh": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11"
-    },
-    {
-     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
-     "link": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
-     "pubDate": "Fri, 04 Dec 2026 11:34:51 +0000",
-     "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
-     "source": "Stratechery",
-     "zh": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns"
     }
    ]
   },
@@ -1984,6 +1984,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset",
+     "link": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php",
+     "pubDate": "Fri, 04 Dec 2026 15:06:02 +0100",
+     "summary": "Xiaomi revealed the design and camera specs of the upcoming Xiaomi 18 yesterday, and confirmed it will be unveiled in China later this month. Today a device with the model number M261DB, which is being rumored to be the vanilla Xiaomi 18, has shown up on Geekbench. It has been tested twice in Geekbe",
+     "source": "GSMArena",
+     "zh": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset"
+    },
     {
      "title": "Everything you need to know about the Fujifilm X-T6 in around 6 minutes",
      "link": "https://www.dpreview.com/videos/everything-you-need-to-know-about-the-fujifilm-x-t6-in-around-6-minutes/",
@@ -2145,14 +2153,6 @@
      "zh": "iQOO tells the design story of the iQOO 16s"
     },
     {
-     "title": "Xiaomi 18 reportedly isn't coming to India",
-     "link": "https://www.gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php",
-     "pubDate": "Fri, 04 Dec 2026 08:07:02 +0100",
-     "summary": "A few hours ago, Xiaomi officially revealed the design and camera specs for the upcoming Xiaomi 18, which is going to be unveiled in China later this month. It will of course join the already available Xiaomi 18 Pro and Xiaomi 18 Pro Max. A tipster on X has some bad news for you if you're interested",
-     "source": "GSMArena",
-     "zh": "Xiaomi 18 reportedly isn't coming to India"
-    },
-    {
      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
      "link": "https://sspai.com/post/119145",
      "pubDate": "Fri, 04 Dec 2026 14:48:59 +0800",
@@ -2233,52 +2233,76 @@
    "total": 13,
    "items": [
     {
+     "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+     "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+     "pubDate": "Fri, 04 Dec 2026 14:29:04 GMT",
+     "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+     "source": "CNBC",
+     "zh": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed"
+    },
+    {
+     "title": "Trump to break ground on fifth phase of TSMC's $265B Arizona campus",
+     "link": "https://seekingalpha.com/news/4679543-trump-to-break-ground-on-fifth-phase-of-tsmcs-265b-arizona-campus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 09:25:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump to break ground on fifth phase of TSMC's $265B Arizona campus"
+    },
+    {
+     "title": "Ameren seeks regulatory approval for six battery storage and solar projects",
+     "link": "https://seekingalpha.com/news/4679536-ameren-seeks-regulatory-approval-for-six-battery-storage-and-solar-projects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 09:25:08 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ameren seeks regulatory approval for six battery storage and solar projects"
+    },
+    {
+     "title": "MIAX posts record YTD options volume as ADV reaches 11.2M contracts",
+     "link": "https://seekingalpha.com/news/4679527-miax-posts-record-ytd-options-volume-as-adv-reaches-112m-contracts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 09:15:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "MIAX posts record YTD options volume as ADV reaches 11.2M contracts"
+    },
+    {
+     "title": "Elevate Service Group upsizes private placement to $18M",
+     "link": "https://seekingalpha.com/news/4679538-elevate-service-group-upsizes-private-placement-to-18m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 09:15:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Elevate Service Group upsizes private placement to $18M"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 14:15:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
+    {
      "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
      "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-     "pubDate": "Fri, 04 Dec 2026 14:09:11 GMT",
-     "summary": "",
+     "pubDate": "Fri, 04 Dec 2026 14:13:32 GMT",
+     "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
      "source": "CNBC",
      "zh": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings"
     },
     {
-     "title": "Leonardo DRS to develop Space Force Project Hydra prototype",
-     "link": "https://seekingalpha.com/news/4679526-leonardo-drs-to-develop-space-force-project-hydra-prototype?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 09:06:08 -0500",
+     "title": "Akanda prices $12 million offering of convertible preferred shares",
+     "link": "https://seekingalpha.com/news/4679535-akanda-prices-12-million-offering-of-convertible-preferred-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 09:12:34 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Leonardo DRS to develop Space Force Project Hydra prototype"
+     "zh": "Akanda prices $12 million offering of convertible preferred shares"
     },
     {
-     "title": "Hospitality cuts, healthcare hires: Inside the November jobs report",
-     "link": "https://seekingalpha.com/news/4679523-hospitality-cuts-healthcare-hires-inside-the-november-jobs-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 09:05:16 -0500",
+     "title": "Chemomab Shareholders approve merger with Scipher Medicine",
+     "link": "https://seekingalpha.com/news/4679533-chemomab-shareholders-approve-merger-with-scipher-medicine?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 09:12:19 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Hospitality cuts, healthcare hires: Inside the November jobs report"
-    },
-    {
-     "title": "Northrim BanCorp declares $0.17 dividend",
-     "link": "https://seekingalpha.com/news/4679530-northrim-bancorp-declares-0_17-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 09:02:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Northrim BanCorp declares $0.17 dividend"
-    },
-    {
-     "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
-     "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-     "pubDate": "Fri, 04 Dec 2026 14:01:23 GMT",
-     "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
-     "source": "CNBC",
-     "zh": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%"
-    },
-    {
-     "title": "英伟达盘前跌幅达5%",
-     "link": "https://finance.eastmoney.com/news/11440,202612043948015234.html",
-     "pubDate": "Fri, 04 Dec 2026 21:59:46 +0800",
-     "summary": "英伟达 盘前跌幅达5%。",
-     "source": "东方财富股票",
-     "zh": "英伟达盘前跌幅达5%"
+     "zh": "Chemomab Shareholders approve merger with Scipher Medicine"
     },
     {
      "title": "The cyber industry’s &apos;open secret&apos;: AI attacks are overwhelming the firms meant to stop them",
@@ -2289,68 +2313,12 @@
      "zh": "The cyber industry’s &apos;open secret&apos;: AI attacks are overwhelming the firms meant to stop them"
     },
     {
-     "title": "特朗普称不愿英伟达失去黄仁勋，但支持国会继续质询",
-     "link": "https://stock.eastmoney.com/news/1611,202612043948014811.html",
-     "pubDate": "Fri, 04 Dec 2026 21:57:54 +0800",
-     "summary": "美国总统特朗普周五表示，他个人不希望看到 英伟达 失去CEO黄仁勋，但他已告诉共和党议员，可以按照自己认为合适的方式对黄仁勋进行质询。作为特朗普的亲密盟友，黄仁勋周四首次公开出席国会听证会，却遭到参议院 银行 委员会共和党和民主党议员的批评与嘲讽。就在几天前，特朗普刚刚说服 英伟达 董事会恢复黄仁勋的CEO职务。特朗普周五表示：“我还没有看到任何足以让他不得不离开这家公司的事情。”特朗普在启程前往亚利桑那州前表态， 英伟达 是全球实力最强、最重要的公司之一，如果失去黄仁勋担任领导者，公司可能会“消失”。特朗普说：“我们必须保护那些杰出人才，因为这样的人才并不多。”但他同时表示，黄仁勋必须接受这",
-     "source": "东方财富股票",
-     "zh": "特朗普称不愿英伟达失去黄仁勋，但支持国会继续质询"
-    },
-    {
-     "title": "市场消息：Anthropic(ANT.O)美国IPO给加州带来10亿美元税收",
-     "link": "https://stock.eastmoney.com/news/1611,202612043948012811.html",
-     "pubDate": "Fri, 04 Dec 2026 21:57:54 +0800",
-     "summary": "市场消息： Anthropic (ANT.O)美国IPO给加州带来10亿美元税收。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "市场消息：Anthropic(ANT.O)美国IPO给加州带来10亿美元税收"
-    },
-    {
-     "title": "Zhongchao stock sinks after pricing $3M units offering",
-     "link": "https://seekingalpha.com/news/4679510-zhongchao-stock-sinks-after-pricing-3m-units-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 08:57:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Zhongchao stock sinks after pricing $3M units offering"
-    },
-    {
-     "title": "Kraken to launch single-stock perpetual futures for select users from December 7",
-     "link": "https://seekingalpha.com/news/4679508-kraken-launches-single-stock-perpetual-futures-for-select-users-from-december-7?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 08:57:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Kraken to launch single-stock perpetual futures for select users from December 7"
-    },
-    {
-     "title": "大唐电信“三连板”后澄清：抗量子密码芯片仅处预研阶段，前三季度亏损超1.47亿元",
-     "link": "https://finance.eastmoney.com/news/11215,202612043948014939.html",
-     "pubDate": "Fri, 04 Dec 2026 21:57:09 +0800",
-     "summary": "股票价格连续走高的 大唐电信 （SH600198，股价8.01元）于12月4日盘后披露了股票交易 风险提示 公告。针对近期二级市场对 抗量子密码概念 的关注，公司就相关业务的实际研发进展作出了明确说明。 大唐电信 表示，公司抗量子密码芯片相关研发目前尚处于 预研阶段 ，并未实现产品化。同时，公司结合2026年前三季度出现的亏损状况，提醒广大投资者注意二级市场交易风险与业绩下滑风险。 抗量子密码芯片尚未实现产品化 Wind平台显示，12月2日、12月3日以及12月4日， 大唐电信 实现 三个涨停 。 根据大唐电信披露的股票交易 风险提示 公告，公司股票交易在2026年12月2日和12月3日连续2",
-     "source": "东方财富股票",
-     "zh": "大唐电信“三连板”后澄清：抗量子密码芯片仅处预研阶段，前三季度亏损超1.47亿元"
-    },
-    {
-     "title": "The Toronto-Dominion Bank wins TSX nod to increase share repurchase limit by 43%",
-     "link": "https://seekingalpha.com/news/4679519-the-toronto-dominion-bank-wins-tsx-nod-to-increase-share-repurchase-limit-by-43?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 08:56:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "The Toronto-Dominion Bank wins TSX nod to increase share repurchase limit by 43%"
-    },
-    {
-     "title": "美国非农就业逊于预期，金价收复部分跌幅",
-     "link": "https://finance.eastmoney.com/news/1351,202612043948011833.html",
-     "pubDate": "Fri, 04 Dec 2026 21:55:54 +0800",
-     "summary": "美国11月非农就业数据意外疲软，美元承压，金价收复部分早前跌幅。美国11月非农就业岗位减少6000个，市场原本预期增加约9万个。数据公布前，纽约 黄金 期货 一度下跌近3%，随后跌幅收窄至1%，而现货 黄金 重新上探3700美元。投资者接下来将关注美联储下周的政策会议，以寻找明年利率走势的线索。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国非农就业逊于预期，金价收复部分跌幅"
-    },
-    {
-     "title": "据美国哥伦比亚广播公司（CBS）：白宫官员透露，英伟达CEO黄仁勋今天不会出席特朗普在亚利桑那州关于台积电的活动",
-     "link": "https://stock.eastmoney.com/news/1611,202612043948010285.html",
-     "pubDate": "Fri, 04 Dec 2026 21:55:54 +0800",
-     "summary": "据美国哥伦比亚广播公司（CBS）：白宫官员透露， 英伟达 CEO黄仁勋今天不会出席特朗普在亚利桑那州关于 台积电 的活动。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据美国哥伦比亚广播公司（CBS）：白宫官员透露，英伟达CEO黄仁勋今天不会出席特朗普在亚利桑那州关于台积电的活动"
+     "title": "US economy unexpectedly loses 6,000 jobs in November",
+     "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 13:55:04 GMT",
+     "summary": "Report comes ahead of Federal Reserve meeting next week",
+     "source": "Financial Times",
+     "zh": "US economy unexpectedly loses 6,000 jobs in November"
     },
     {
      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
@@ -2367,14 +2335,6 @@
      "summary": "本报讯 （记者李冰）北京时间2026年12月4日晚，美股金融科技公司嘉银科技发布了其2026年第三季度未经审计的财务报告。 财报数据显示，嘉银科技2026年第三季度实现营业收入约3.8亿元。截至三季度末，90天以上逾期率为2.57%。同时，该公司已将风控重心全面聚焦于模型与策略的加固升级：一方面，升级核心风险评估模型。针对不同客群，细化信用分层的子模型，提升其在波动周期中的区分度与稳定性；另一方面，着重提升全链路风...",
      "source": "经济观察网",
      "zh": "嘉银科技2026年第三季度实现营业收入约3.8亿元"
-    },
-    {
-     "title": "囤币大户Metaplanet考虑出售约15%比特币持仓 撤回年底持币10万枚目标",
-     "link": "https://hk.eastmoney.com/news/11223,202612043948005146.html",
-     "pubDate": "Fri, 04 Dec 2026 21:47:34 +0800",
-     "summary": "比特币价格大幅下挫之际，日本比特币储备公司Metaplanet改写资本配置规则，首次在政策中明确写入卖币条款，囤币的脚步也随之放缓。 据媒体当地时间12月4日报道，Metaplanet当日发布公告，对资本配置政策进行部分修订，新增“ 出售比特币 ”原则： 以12月4日集团所持比特币为基准，公司可视需要分阶段出售约15% ，所得资金将用于回购股票、赎回B类优先股“MERCURY”、投资美国比特币储备巨头Strategy发行的STRC等优先股，或重新买入比特币。 报道指出，按公司同日公布的最新统计口径，Metaplanet目前持有 约43859枚比特币 ，据此粗略估算可卖出约6600枚。 公司同时",
-     "source": "东方财富资讯",
-     "zh": "囤币大户Metaplanet考虑出售约15%比特币持仓 撤回年底持币10万枚目标"
     },
     {
      "title": "Bitcoin flirts with breaking $50,000 mark after &apos;largest capitulation&apos; ever",
@@ -2409,14 +2369,6 @@
      "zh": "电池回收企业抢滩回收网点"
     },
     {
-     "title": "US economy unexpectedly loses 6,000 jobs in November",
-     "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 13:31:29 GMT",
-     "summary": "Report comes ahead of Federal Reserve meeting next week",
-     "source": "Financial Times",
-     "zh": "US economy unexpectedly loses 6,000 jobs in November"
-    },
-    {
      "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
      "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
      "pubDate": "Fri, 04 Dec 2026 13:31:00 GMT",
@@ -2431,14 +2383,6 @@
      "summary": "美国11月非农就业人口意外出现负增长。 美国劳工统计局周五公布的数据显示，11月非农就业人口减少6000人，远低于市场预期的增加9万人。彭博调查的80位经济学家中，没有一人预测就业人口会出现下降，甚至最低预测值也预计增加3.9万人。 就业数据还遭遇前值下修。 此前两个月非农就业人口合计被下修7.8万人， 意味着美国当前就业水平明显低于经济学家此前的预估。就业减少主要来自休闲和酒店业、运输和仓储业，而医疗保健和社会救助行业继续增加岗位。 失业率从前值4.1%降至4.0%，低于市场预期的4.1%，但这一变化并非劳动力市场改善的积极信号。数据显示，美国劳动力人口上月减少17.8万人，劳动力参与率随之",
      "source": "华尔街见闻",
      "zh": "负增长！美国11月非农就业人数下降0.6万人，预期增加9万，前两月数据大幅下修，失业率意外下降至4%"
-    },
-    {
-     "title": "美国11月非农意外减少0.6万人 远低于预期 交易员削减加息押注",
-     "link": "https://finance.eastmoney.com/news/1345,202612043947978688.html",
-     "pubDate": "Fri, 04 Dec 2026 21:30:09 +0800",
-     "summary": "美国11月非农就业人数减少0.6万人，预估为增加9万人，前值为增加16.5万人。美国11月平均时薪环比增长0.2%，同比增长3.0%。此外，美国9月和10月非农就业人数合计下修7.8万人，其中9月新增就业人数下修至3000人，10月下修至14.4万人。 美国11月失业率为4%，预估为4.1%，前值为4.1%。 就业数据公布后，交易员维持对美联储下周加息的押注，但削减对其2027年进一步加息的押注。 与美联储会议日期挂钩的隔夜指数掉期（OIS）显示，市场对明年货币政策的定价转向鸽派，目前预计到7月FOMC会议时累计加息约80个基点，低于数据公布前预期的88个基点。 美股期指短线走高，纳指 期货 ",
-     "source": "东方财富资讯",
-     "zh": "美国11月非农意外减少0.6万人 远低于预期 交易员削减加息押注"
     },
     {
      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
@@ -2471,6 +2415,62 @@
      "summary": "本文来源：时代财经 作者：吴典 林心林 图片来源：图虫 12月4日，关于宝来被曝停产停售一事，时代财经向一汽大众方面求证，其表示“信息以官方信息为主”。《财经》杂志在12月3日的一则报道中指出，大众旗下宝来已经停产停售，多数经销商门店已无这款车的库存。 12月4日，上...",
      "source": "经济观察网",
      "zh": "一代“神车”宝来被曝停产停售，有4S店销售称门店已有段时间没卖宝来，正用速腾S代替"
+    },
+    {
+     "title": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
+     "link": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 13:09:00 GMT",
+     "summary": "Banks are concerned that consumers themselves are willingly handing their passwords over to AI agents.",
+     "source": "MarketWatch",
+     "zh": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money."
+    },
+    {
+     "title": "赵长江从智界转赴iCAR：“这是一次并不轻松的选择”",
+     "link": "https://wallstreetcn.com/articles/3787393",
+     "pubDate": "Fri, 04 Dec 2026 21:07:52 +0800",
+     "summary": "智界拿到独立整车生产资质半个多月后，参与搭建智界新班子的赵长江，有了新去处。 12月4日，智界汽车执行董事及执行副总裁赵长江宣布，根据集团安排，他将出任奇瑞市场与营销副主任，兼任iCAR汽车执行副总，负责iCAR品牌运营管理。距离他宣布加入智界，还不到一年。 “这是一次并不轻松的选择。”在这篇履新长文里，赵长江用同一个数字谈起自己的上一站和下一站。智界用了三年，累计交付突破20万辆；他即将赴任的iCAR，近两年累计销量也超过了20万辆。 赵长江回忆，今年1月他加入智界时，恰逢奇瑞与华为启动智界2.0战略不久。奇瑞董事长尹同跃当时提出，智界要实现“智造突破、产品突破、规模突破”。彼时智界已经有了",
+     "source": "华尔街见闻",
+     "zh": "赵长江从智界转赴iCAR：“这是一次并不轻松的选择”"
+    },
+    {
+     "title": "车载AI的“供应链”里，多了一家券商",
+     "link": "https://wallstreetcn.com/articles/3787392",
+     "pubDate": "Fri, 04 Dec 2026 21:05:46 +0800",
+     "summary": "近日华为乾崑生态大会上，国泰海通证券成为鸿蒙座舱的财经类Agent内容提供方。 国泰海通灵犀大模型业务主管熊仁杰近日与华尔街见闻的独家对话中表示，团队此前调研过投资者在车里听财经的需求，看中的是早晚通勤和中长途自驾。目前，国泰海通证券提供财经垂域专业内容，鸿蒙座舱提供小艺智能体平台化能力，回答车主提出的相关问题。 国泰海通2026年半年报显示，今年上半年，君弘、通财两款App去重后的平均月活达1673万户，居券业首位。国泰海通还在推进客户端整合，升级君弘财富管理平台。多年下来，投资者查行情、看账户、读研究，都可以在券商自己的应用里完成。 这回给小艺“供稿”，国泰海通接受了一种不同的安排。车主用",
+     "source": "华尔街见闻",
+     "zh": "车载AI的“供应链”里，多了一家券商"
+    },
+    {
+     "title": "经济观察报 第1299期",
+     "link": "http://www.eeo.com.cn/2026/1204/1113782.shtml",
+     "pubDate": "Fri, 04 Dec 2026 21:05:18 +0800",
+     "summary": "经济观察报 第1299期",
+     "source": "经济观察网",
+     "zh": "经济观察报 第1299期"
+    },
+    {
+     "title": "这回，中国车主真收到了特斯拉FSD V14，首批涉及十款车型",
+     "link": "https://wallstreetcn.com/articles/3787391",
+     "pubDate": "Fri, 04 Dec 2026 21:03:39 +0800",
+     "summary": "12月4日晚，特斯拉开始向中国大陆车主分批推送新版辅助驾驶。华尔街见闻看到的一款Model 3，目前整车软件版本是2026.26.300.12，往下两行，“特斯拉辅助驾驶软件”显示为V14.3.8。 根据特斯拉中国官网信息，目前符合首批开通条件的，涉及Model 3、Y、S和X四大车系，约十款车型。 半年前，特斯拉曾把中国列进监督版FSD的可用市场，接近特斯拉中国的人士当时告诉华尔街见闻，国内还在做软件准备。到了12月4日，特斯拉中国把国内道路的演示视频放上了官网首页，旁边就是“预约试驾”。过去要看北美车主怎么用FSD，如今，国内看重智驾的买家也有理由去试一趟特斯拉了。 特斯拉中国的推送公告里",
+     "source": "华尔街见闻",
+     "zh": "这回，中国车主真收到了特斯拉FSD V14，首批涉及十款车型"
+    },
+    {
+     "title": "Buffett’s ‘one of a kind’ example for investors",
+     "link": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 12:56:52 GMT",
+     "summary": "Calling the Berkshire Hathaway sage the best is a significant understatement",
+     "source": "Financial Times",
+     "zh": "Buffett’s ‘one of a kind’ example for investors"
+    },
+    {
+     "title": "百迈科：关于使用闲置募集资金进行现金管理的进展公告",
+     "link": "http://www.eeo.com.cn/2026/1204/1113748.shtml",
+     "pubDate": "Fri, 04 Dec 2026 20:52:33 +0800",
+     "summary": "证券日报网讯12月4日，百迈科发布关于使用闲置募集资金进行现金管理的进展公告称，公司本次使用闲置募集资金进行现金管理的金额为15,000万元，截至本公告披露日，公司使用闲置募集资金进行现金管理的未到期余额为19,800万元（含本次现金管理），占公司最近一期经审计净资产的55.78%。 （编辑 赵思卓）",
+     "source": "经济观察网",
+     "zh": "百迈科：关于使用闲置募集资金进行现金管理的进展公告"
     }
    ]
   },

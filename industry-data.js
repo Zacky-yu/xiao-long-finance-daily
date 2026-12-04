@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/4 12:11:58",
+ "generated_at": "2026/12/4 12:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -1738,12 +1738,100 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+     "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+     "pubDate": "Fri, 04 Dec 2026 04:17:06 +0000",
+     "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Memtest86 v9.10 adds NUMA support for multi-socket servers"
+    },
+    {
+     "title": "颜宁最新回应Nature论文争议，通讯作者应付什么责任？",
+     "link": "https://www.huxiu.com/article/4910876.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 12:13:05 +0800",
+     "summary": "本文来自微信公众号： 深究科学 ，作者：深究科学 六条匿名质疑，指向同一篇Nature论文；404个数据点中，380个完全一致，剩下24个却整齐地“向1靠近”；正负号离奇消失，数值被替换… 颜宁团队陷入数据争议，是造假，还是疏漏？ 在被质疑3周后，今天颜宁及另一位通讯作者予以回应。 12月刚过没几天，对颜宁教授而言这几日并不顺心。就在这几天，一场围绕颜宁团队的学术造假争议在科研圈迅速发酵。 在国际论文评议平台PubPeer上，针对一篇颜宁参与通讯的Nature论文，陆续出现6条匿名评论。质疑者比对论文正文图片、扩展数据图与公开源数据后发现：部分数值高度重复，个别数字出现替换，甚至正负号“消失”",
+     "source": "虎嗅",
+     "zh": "颜宁最新回应Nature论文争议，通讯作者应付什么责任？"
+    },
+    {
+     "title": "越无知越爱谈经验，匮乏时代的“人生智慧”终将成为下一代的债",
+     "link": "https://www.huxiu.com/article/4910875.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 12:10:33 +0800",
+     "summary": "本文来自微信公众号： 那些原本是废话的常识 ，作者：叶克飞 昨天有个“95万的房子亏了100万”的热搜，当事人买了惠州的房子（从跌幅来看大概率是海景房），买入价95万元，还了32万元利息，贷款还剩50万元，房子挂牌价29万元，再加上车位，里外里亏掉了100万。 这并非孤例，100多万的房子挂牌十几万元却无人问津的情况并不少见，甚至有业主开出“免费送房、倒贴现金，只要你接手剩下的房贷”的条件。惠州海景房之所以暴跌，是因为投资客占比过高、本地需求根本撑不起库存。像十里银滩这种地方，七成以上买家是深圳广州投资客，买了既不住也不租，行情一转冷集体抛售，然后发现根本没有接盘的人。 当年买这类房子的人，肯",
+     "source": "虎嗅",
+     "zh": "越无知越爱谈经验，匮乏时代的“人生智慧”终将成为下一代的债"
+    },
+    {
+     "title": "Sources: Jensen Huang held the Energy Department&apos;s Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets (CNN)",
+     "link": "https://www.techmeme.com/261203/p72#a261203p72",
+     "pubDate": "Thu, 03 Dec 2026 23:10:01 -0500",
+     "summary": "CNN : Sources: Jensen Huang held the Energy Department's Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets &nbsp; &mdash;&nbsp; Tech giants National security Donald Trump&nbsp; &mdash;&nbsp; Jensen Huang was granted a highly restricted security",
+     "source": "Techmeme",
+     "zh": "Sources: Jensen Huang held the Energy Department&apos;s Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets (CNN)"
+    },
+    {
      "title": "TikTok Shop 日本直播选品，物流时效和回款周期怎么算进选品模型？",
      "link": "https://www.baijing.cn/question/639153",
      "pubDate": "Fri, 04 Dec 2026 04:01:40 +0000",
      "summary": "我们做日韩跨境，主攻 TikTok Shop 日本站，团队 6 人，直播起量中，月 GMV 大概 300 万日元。现在选品主要看直播间的转化和客单，但最近发现两个卡点：一是日本消费者对配送时效很敏感，我们发跨境小包平均 5-7 天到货，直播间退货率比预期高 4 个点；二是回款周期约 14 天，压了不少现金流。已经试过把部分爆款备到日本海外仓，但备货后动销没跟上，仓储成本反而吃掉利润。现在纠结的是，选品时到底该把物流时效和回款周期作为硬门槛还是软参考，比如哪些品类必须走海外仓、哪些可以跨境直发，判断标准怎么定？",
      "source": "白鲸出海",
      "zh": "TikTok Shop 日本直播选品，物流时效和回款周期怎么算进选品模型？"
+    },
+    {
+     "title": "十年仇怨与一生的死敌：起底硅谷最邪乎的万亿巨头 Anthropic（三）",
+     "link": "https://www.huxiu.com/article/4910857.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 12:01:14 +0800",
+     "summary": "本文来自微信公众号： 无限研究所 ，作者：无限研究所，头图来自：AI生成 席卷全球的人工智能浪潮开始于一场乌龙。 2022 年 11 月中旬，OpenAI 听到风声，说 Anthropic 已经在秘密测试聊天机器人，很快就要对外发布了。 Sam Altman 和一众高管慌了神，OpenAI 原来打算把 GPT-4 再打磨打磨，到第二年初再推出聊天产品。要是真被 A\\ 这帮&ldquo;叛徒&rdquo;抢了风头，那可丢人丢大发了。于是当即下令死磕进度，在两周之内，把已经完成的 GPT-3.5 模型套上聊天界面，强行上线发布。 11 月 30 日，仓促上阵的 ChatGPT 意外出圈，引爆了这一",
+     "source": "虎嗅",
+     "zh": "十年仇怨与一生的死敌：起底硅谷最邪乎的万亿巨头 Anthropic（三）"
+    },
+    {
+     "title": "IT之家全新 Windows 客户端公测开启，诚邀报名参加 ~！",
+     "link": "https://www.ithome.com/1/036/857.htm",
+     "pubDate": "Fri, 04 Dec 2026 04:01:05 GMT",
+     "summary": "原文地址：《 全新 WinUI 3 版「IT之家」Windows 客户端外部测试开启！诚邀家友抢先体验！ 》。",
+     "source": "IT之家",
+     "zh": "IT之家全新 Windows 客户端公测开启，诚邀报名参加 ~！"
+    },
+    {
+     "title": "当年火爆的赴美生子，现在很多都烂尾了，花几十万买的美国身份，还是笔好投资吗？",
+     "link": "https://www.huxiu.com/article/4910745.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 12:00:52 +0800",
+     "summary": "十几年前花几十万去美国生孩子，买了本蓝色护照，觉得稳赚不赔。如今孩子长大，家长却发现这&ldquo;期权&rdquo;用起来不如当年想象得美好。美国身份带来的不仅是机会，还有全球征税和复杂的义务。 父母的选择有时成了孩子的负担，沉没成本让人骑虎难下。真正难算清的，不是钱，而是孩子最终需要什么生活选择。那本护照，或许永远躺在抽屉里，没人再去翻动。",
+     "source": "虎嗅",
+     "zh": "当年火爆的赴美生子，现在很多都烂尾了，花几十万买的美国身份，还是笔好投资吗？"
+    },
+    {
+     "title": "让个人成长产生复利的4个经济学原理",
+     "link": "https://www.huxiu.com/article/4910858.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 12:00:38 +0800",
+     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 11月5日，新华社报道了一组数据：今年3月，全国运营中的一人公司（OPC）社区约90个，到8月底已超过800个，覆盖94座城市。借助AI，一个人可以承担产品开发、内容制作、市场运营等工作，过去需要一个团队干的活，现在一个人也有机会干了。 变化也发生在离AI看起来很远的行业。11月26日，抖音生活服务创作者大会披露，平台已有170多万个老板账号、350多万个职人账号发布内容。以前理发师剪得好不好，可能只有附近居民知道；现在，他服务一个客户的过程，有机会被几千个陌生人看到。 过去，一个人想多赚点钱，通常有两条路：多干一点活，或者想办法让自己的活值",
+     "source": "虎嗅",
+     "zh": "让个人成长产生复利的4个经济学原理"
+    },
+    {
+     "title": "Dario 的阳谋与前沿AI 的囚徒困境",
+     "link": "https://www.huxiu.com/article/4910845.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 12:00:00 +0800",
+     "summary": "本文来自微信公众号： 无限研究所 ，作者：无限研究所，原文标题：《Dario 的阳谋与前沿 AI 的囚徒困境》 11月29日，谷歌DeepMind负责人在接受采访时谈到，最近Gemini 4系列模型表现强劲，直逼Claude旗舰模型，让用户惊呼「美国豆包」再度崛起，这背后的原因是DeepMind内部实现了AI模型的「递归自我改进」。 所谓「递归自我改进」（Recursive Self-Improvement，简称RSI），就是让前一代的AI参与到下一代AI的设计、测试和开发中，从而形成不断增强的反馈循环，加速AI的自我改进。 仅仅一天之后，Dario Amodei和Sam Altman这对老冤",
+     "source": "虎嗅",
+     "zh": "Dario 的阳谋与前沿AI 的囚徒困境"
+    },
+    {
+     "title": "苹果前设计总监：iOS 26 液态玻璃早已为折叠 iPhone Duo 铺路",
+     "link": "https://www.ithome.com/1/036/855.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:58:30 GMT",
+     "summary": "IT之家 12 月 4 日消息，在最新一期 Power On 播客节目中，苹果前设计总监艾伦 · 戴（Alan Dye）表示，苹果的“液态玻璃”界面并非单纯为了美化现有设备， 早在设计阶段便为可折叠设备、空间计算及尚未发布的未来硬件预留了空间。 IT之家查询公开资料，艾伦 · 戴于 2006 年加入苹果公司，于 2015 年起担任人机界面设计副总裁，统管苹果各平台的界面与交互设计，影响了 iPhone、Apple Watch、Vision Pro 等产品的软件体验。他于 2025 年年底离开苹果，转任 Meta 首席设计官。 在播客节目中，艾伦 · 戴非常认可苹果设计团队在“液态玻璃”上的工作",
+     "source": "IT之家",
+     "zh": "苹果前设计总监：iOS 26 液态玻璃早已为折叠 iPhone Duo 铺路"
+    },
+    {
+     "title": "赵长江将任奇瑞股份市场与营销副主任兼 iCAR 执行副总，负责 iCAR 品牌运营管理",
+     "link": "https://www.ithome.com/1/036/854.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:55:59 GMT",
+     "summary": "IT之家 12 月 4 日消息，今天上午，原智界汽车执行董事及执行副总裁 @赵长江Pro 公布了自己最新的职位变化：根据集团安排，自己将出任 奇瑞股份有限公司的市场与营销副主任，兼 iCAR 汽车的执行副总 ，负责 iCAR 品牌的运营管理工作。 赵长江回忆道，自己加入智界时，智界刚刚迈入 2.0 发展新阶段，尹董（IT之家注：奇瑞汽车董事长尹同跃）曾提出，品牌要实现智造突破、产品突破、规模突破，持续打造新旗舰、树立新标签、沉淀新价值。有幸伴品牌走过这一段向上之路。 如今，智界三年累计交付突破 20 万台；智界 V9 连续多月稳居 40 万 + 高端 MPV 细分销量冠军，RX 拿下浙赛中国品",
+     "source": "IT之家",
+     "zh": "赵长江将任奇瑞股份市场与营销副主任兼 iCAR 执行副总，负责 iCAR 品牌运营管理"
     },
     {
      "title": "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize post-quantum security, saying it has been \"preparing for years\" and upgrades are \"underway\" (Lloyd Lee/Business Insider)",
@@ -1754,44 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize post-quantum security, saying it has been \"preparing for years\" and upgrades are \"underway\" (Lloyd Lee/Business Insider)"
     },
     {
-     "title": "羽绒服开始进入“过日子”时代",
-     "link": "https://www.huxiu.com/article/4910868.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 11:51:50 +0800",
-     "summary": "胖东来、山姆、&ldquo;北大lulu&rdquo;羽绒服为什么被年轻人买爆？&nbsp;",
-     "source": "虎嗅",
-     "zh": "羽绒服开始进入“过日子”时代"
-    },
-    {
-     "title": "5年减少1700万在校生，国家出手了",
-     "link": "https://www.huxiu.com/article/4910867.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 11:47:14 +0800",
-     "summary": "本文来自微信公众号： 国民经略 ，作者：凯风 学龄人口，正在排浪式达峰。 01 再提扩大免费教育、小班化教学，什么信号？ 日前，中办、国办印发文件提出，稳步扩大免费教育范围，探索延长义务教育年限，有序推进小班化教学。 这是继“十五五”规划之后，国家层面再次提及“免费教育”、“小班化”，释放出明确信号。 这意味着，12年免费教育或将逐步成为现实，小班化教学更有望对冲教师“铁饭碗”萎缩之困。 政策力度越来越大，原因在于人口之变带动生源排浪式达峰。 官方表示，目前幼儿园、小学、初中学龄人口已经达峰，高中、大学分别将于2029年、2032年达峰。 国家发改委表示，“十四五”时期，我国幼儿园、小学、初中",
-     "source": "虎嗅",
-     "zh": "5年减少1700万在校生，国家出手了"
-    },
-    {
-     "title": "Claude的“造魂者”遭遇数学系教皇的暴击：起底硅谷最邪乎的万亿巨头Anthropic（二）",
-     "link": "https://www.huxiu.com/article/4910843.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 11:45:25 +0800",
-     "summary": "本文来自微信公众号： 无限研究所 ，作者：无限研究所，原文标题：《Claude的&ldquo;造魂者&rdquo;遭遇数学系教皇的暴击：起底硅谷最邪乎的万亿巨头 Anthropic（二）》，头图来自：AI生成 在 Anthropic 的旧金山总部，有一个神秘的楼层不对外开放。38 岁的苏格兰女哲学家 Amanda Askell 就常驻在这里。 Askell 一头漂白金发，习惯穿一身黑衣，热衷举铁。37 岁生日那天，她在 X 上立下三个 flag：多找乐子，多练块儿，还有，写完 Claude 的&ldquo;灵魂&rdquo;。 Askell 是个道德包袱很重的人。她在牛津读哲学的时候结识了&l",
-     "source": "虎嗅",
-     "zh": "Claude的“造魂者”遭遇数学系教皇的暴击：起底硅谷最邪乎的万亿巨头Anthropic（二）"
-    },
-    {
-     "title": "裸辞、gap，人不工作到底会怎样？",
-     "link": "https://www.huxiu.com/article/4909431.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 11:45:00 +0800",
-     "summary": "如果你现在买彩票中了500w，你还会上班吗？",
-     "source": "虎嗅",
-     "zh": "裸辞、gap，人不工作到底会怎样？"
-    },
-    {
-     "title": "蔚来同比减亏99.1%，李斌还得熬",
-     "link": "https://www.huxiu.com/article/4910705.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 11:43:32 +0800",
-     "summary": "出品｜虎嗅汽车组 作者｜杨杰 题图｜虎嗅拍摄 12月1日晚，蔚来交出2026年三季报；第二天下午，李斌、秦力洪和媒体坐下来聊了三个多小时。 乍看之下，蔚来这季度的报表有点矛盾：单季净亏损从去年同期的34.81亿元收窄到3280万元，收窄99.1%，Non-GAAP经调整净利润8.38亿元创了历史新高；但GAAP口径经营仍亏7.5亿元，剔除股权投资公允价值变动后，主业经营利润只有约1.21亿元。 虎嗅制图 看好的说蔚来又盈利了，看空的讲账面利润全靠炒股投资，但这两种说法都没摸到点子上。 要看清蔚来的情况，得把交付、毛利、成本结构，连同李斌反复提的规模不经济放在一起算。 减亏，但薄利 值得肯定的是",
-     "source": "虎嗅",
-     "zh": "蔚来同比减亏99.1%，李斌还得熬"
+     "title": "七彩虹公布 X7 358H 轻薄本源 Air 14 Ultra 更多细节：960g 机身支持 40W 性能释放",
+     "link": "https://www.ithome.com/1/036/853.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:51:53 GMT",
+     "summary": "IT之家 12 月 4 日消息，七彩虹 (Colorful) 今日披露了其轻薄笔记本电脑源 Air 14 Ultra 更多细节。IT之家此前已在今年 9 月 报道过这款机型 。 源 Air 14 Ultra 基于英特尔酷睿 Ultra X7 处理器 258H，机身轻至 960g、薄至 14.85mm， 支持 40W 性能释放 。此外，其预装腾讯 Marvis AI 管家，可在效率模式与本地模式间一键切换。 IT之家获悉，七彩虹将于 12 月 12 日 14:00 在京东 MALL（武汉光谷店）举行源 Air 14 Ultra“AI 智能体电脑”新品品鉴会。",
+     "source": "IT之家",
+     "zh": "七彩虹公布 X7 358H 轻薄本源 Air 14 Ultra 更多细节：960g 机身支持 40W 性能释放"
     },
     {
      "title": "趋动科技王鲲：虚拟一张卡，探索GPU超卖的边界",
@@ -1800,14 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "“针对时间维度上的浪费问题，民航业早已有成熟的应对方式：超卖”",
      "source": "钛媒体",
      "zh": "趋动科技王鲲：虚拟一张卡，探索GPU超卖的边界"
-    },
-    {
-     "title": "重构还是消亡，传统商超生存全景研判",
-     "link": "https://www.huxiu.com/article/4910863.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 11:41:59 +0800",
-     "summary": "本文来自微信公众号： 零售圈 ，作者：零售荆言 近两年，零售圈里有一句大家关心、却没挑明的话，“传统商超，要被新物种干掉了”。 常年排队的山姆、扎进社区的奥乐齐、一二线城市通吃的盒马、线上线下融合的美团、大小店齐开的京东，都在快速扩张，很多业内人士判断，传统超市撑不了几年。但把业态、成本、客群、区域约束一层层拆开，这个结论其实并不全对。 先看几组数据。中国连锁经营协会（CCFA）2026年7月发布2026年中国超市Top100（采样周期为2025年经营数据）百强企业销售规模8855亿元，门店总数21027个，同比销售额增长6.1%，门店数量减少3.3%。百强里面只有47家销售额同比上涨，32家",
-     "source": "虎嗅",
-     "zh": "重构还是消亡，传统商超生存全景研判"
     },
     {
      "title": "realme 真我 17 Ultra 手机跑分曝光：高通第五代骁龙 8 芯片 +12GB 内存",
@@ -1832,38 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 4 日消息，华硕 (ASUS) 现已推出 UGen Intel Arc Pro B65 Super 32GB 显卡，这是目前已知的 首款锐炫专业版 B65 Super 产品 。 相较原版产品，B65 Super 的 GPU 最大频率从 2.4GHz 提升到 2.75GHz，官方 TBP 则从 200W 增至 260W；其余规格则保持不变。 华硕的 UGen Intel Arc Pro B65 Super 32GB 物理设计与同系列 B70 类似 ：采用单涡轮风扇散热，长 267mm、宽 111mm、厚 2 槽，配备尾端 12V-2×6 供电。 值得注意的是，该显卡的 TBP",
      "source": "IT之家",
      "zh": "华硕推出 UGen Intel Arc Pro B65 Super 32GB 显卡，设计与同系列 B70 类似"
-    },
-    {
-     "title": "漫威《复仇者联盟 5》电影确认没有零点场，12 月 16 日 9 点中国大陆首映",
-     "link": "https://www.ithome.com/1/036/850.htm",
-     "pubDate": "Fri, 04 Dec 2026 03:35:15 GMT",
-     "summary": "IT之家 12 月 4 日消息，据猫眼专业版显示，漫威电影《复仇者联盟 5》发行通知已出， 12 月 16 日 9 点起片 ，没有像《复仇者联盟 4》那样的零点场首映。 发行通知还显示， 《复仇者联盟 5》有 2D 和 3D 版本可选 ，以及杜比视界、中国巨幕、IMAX、CINITY 等版本。 《复仇者联盟 5》电影票预售今日正式开启 ，影片将讲述多元宇宙的故事，会链接 X 战警、神奇四侠等超级英雄的世界。而毁灭博士在故事里将执行他的计划 —— 多元宇宙碰撞导致了他的家庭破碎，因此他决定创造一个全新秩序的宇宙。 本片将由罗素兄弟回归执导，小罗伯特・唐尼、克里斯・埃文斯、克里斯・海姆斯沃斯、佩德",
-     "source": "IT之家",
-     "zh": "漫威《复仇者联盟 5》电影确认没有零点场，12 月 16 日 9 点中国大陆首映"
-    },
-    {
-     "title": "Momenta 拿下长沙市自动驾驶汽车测试号牌，可在当地开展路测",
-     "link": "https://www.ithome.com/1/036/849.htm",
-     "pubDate": "Fri, 04 Dec 2026 03:33:11 GMT",
-     "summary": "IT之家 12 月 4 日消息，Momenta 今天（4 日）上午通过公众号宣布，11 月 30 日，Momenta 获颁长沙市自动驾驶汽车测试号牌，可在当地开展自动驾驶道路测试。此次获牌进一步拓展了 Momenta Robotaxi 在国内的测试范围。 IT之家从官方新闻稿获悉，长沙是 全国首批智能网联汽车“车路云一体化”应用试点城市之一 ，测试路网覆盖商圈、景区、高校和居住区等多类场景。 获牌后，Momenta 将在当地开展 Robotaxi 实车测试，持续提升自动驾驶系统在复杂城市道路中的安全性和适应性，并参与长沙智能网联汽车产业生态建设。 在长沙获牌前，Momenta 已在中国、阿联酋",
-     "source": "IT之家",
-     "zh": "Momenta 拿下长沙市自动驾驶汽车测试号牌，可在当地开展路测"
-    },
-    {
-     "title": "华硕三模式 OLED 游戏显示器 XG27AQDNGR 曝光，720p 下可跑 750Hz",
-     "link": "https://www.ithome.com/1/036/848.htm",
-     "pubDate": "Fri, 04 Dec 2026 03:31:31 GMT",
-     "summary": "IT之家 12 月 4 日消息，科技媒体 Notebookcheck 昨日（12 月 3 日）发布博文， 报道称在韩国能源署效率管理系统中，发现华硕 ROG Strix OLED XG27AQDNGR 三模式 OLED 游戏显示器的踪迹。 IT之家援引博文介绍，这款显示器支持三种分辨率与刷新率组合，玩家可根据游戏类型和硬件性能，自由切换画面清晰度与流畅度之间： QHD（2560×1440）：400Hz FHD（1920×1080）：520Hz HD（1280×720）：750Hz 面板方面，消息称该显示器采用三星第五代 QD-OLED 面板，搭配 RGB V 型子像素排列。与 triangul",
-     "source": "IT之家",
-     "zh": "华硕三模式 OLED 游戏显示器 XG27AQDNGR 曝光，720p 下可跑 750Hz"
-    },
-    {
-     "title": "《主播女孩重度依赖》原班人马新作《Holy_Denpa_Girl.cult》公布，2028 年发售",
-     "link": "https://www.ithome.com/1/036/846.htm",
-     "pubDate": "Fri, 04 Dec 2026 03:27:14 GMT",
-     "summary": "IT之家 12 月 4 日消息，由《主播女孩重度依赖》（NEEDY GIRL OVERDOSE）原班人马 Haze Denki 企划并开发的经营游戏《 Holy_Denpa_Girl.cult 》现已正式公布，预计于 2028 年内登陆 PC（Steam）平台。 游戏故事发生在一座贫穷的小镇，当地存在一个名为「无貌之月」的小型异教组织。据称，该教派的少女教主受到与生俱来的诅咒，无法正常入睡，并且将在年满 18 岁时迎来死亡。 玩家需要辅佐这名少女教主，不断扩大教团的影响力，同时推动小镇发展，并在接下来的三年时间里设法复活邪神「爬行混沌」，最终让整个世界陷入天翻地覆的混乱之中。 游戏图赏：",
-     "source": "IT之家",
-     "zh": "《主播女孩重度依赖》原班人马新作《Holy_Denpa_Girl.cult》公布，2028 年发售"
     },
     {
      "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
@@ -1925,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Qwen4 35B A3B – Artificial Analysis",
      "link": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
      "pubDate": "Fri, 04 Dec 2026 02:55:06 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755775 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755775 Points: 6 # Comments: 0",
      "source": "Hacker News",
      "zh": "Qwen4 35B A3B – Artificial Analysis"
     },
@@ -1960,22 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Temu 美国站全托管，家居收纳类目，起量中，团队 6 人，月广告预算约 3 万美元。上周核价被压到接近成本线，同时平台通知要求主图与短视频更贴近本地审美。我们试过把国内爆款素材直接翻译上架，结果美国站点击率只有 1.2%，加拿大站 0.9%，换了两版本地模特实拍后点击率到 2.1%，但核价后毛利只剩 4 个点，拍一条本地素材要 800 美元。现在卡在继续投本地素材还是回到低成本模板之间，想确认在核价持续压低的情况下，本地化素材的投入产出该用什么标准判断，是先保点击率还是先保毛利？",
      "source": "白鲸出海",
      "zh": "Temu 美国全托管核价压到成本线，本地化素材还能撑住转化吗？"
-    },
-    {
-     "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq&apos;s annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
-     "link": "https://www.techmeme.com/261203/p67#a261203p67",
-     "pubDate": "Thu, 03 Dec 2026 21:25:02 -0500",
-     "summary": "Lu Wang / Bloomberg : Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq's annual review; it was eligible for expedited inclusion after new rules in May &nbsp; &mdash;&nbsp; Anthropic PBC is poised to join the Nasdaq 100 Index as part of its regular December reconstitutio",
-     "source": "Techmeme",
-     "zh": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq&apos;s annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)"
-    },
-    {
-     "title": "M-Pesa 收款对接后，肯尼亚用户为什么在支付页流失这么高？",
-     "link": "https://www.baijing.cn/question/639148",
-     "pubDate": "Fri, 04 Dec 2026 02:16:48 +0000",
-     "summary": "我们做的是面向肯尼亚市场的小额订阅工具类 App，刚上线两个月，团队 6 个人，日活大概 4000。收款走的是 M-Pesa 的 STK Push 对接，但发现一个怪现象：用户从点击订阅到实际输入 M-Pesa PIN 完成付款，这一步流失接近 45%，远高于我们预期的 20%。已经试过把支付页文案改成斯瓦希里语、加了 M-Pesa 的官方绿色标识、也缩短了表单字段，但转化没明显改善。现在卡在不知道该先优化支付页的信任素材，还是先补本地客服和退款说明这块内容。想直接问：在肯尼亚做 M-Pesa 收款，支付环节的本地化素材到底该优先放哪些、判断有效的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "M-Pesa 收款对接后，肯尼亚用户为什么在支付页流失这么高？"
     }
    ]
   },
@@ -1985,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Fitbit Air is outselling Whoop as Google’s tracker shipments skyrocket",
+     "link": "https://9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket/",
+     "pubDate": "Fri, 04 Dec 2026 04:15:00 +0000",
+     "summary": "Google’s Fitbit Air is a hit, with the screenless tracker now outselling the Whoop band that launched the category, while the Pixel Watch is also growing too. more…",
+     "source": "9to5Google",
+     "zh": "Fitbit Air is outselling Whoop as Google’s tracker shipments skyrocket"
+    },
     {
      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
      "link": "https://sspai.com/post/119956",
@@ -2216,14 +2224,6 @@ window.INDUSTRY_DATA = {
      "summary": "The company increasingly sees Muse as the center of a constellation of devices.",
      "source": "Engadget",
      "zh": "Meta won't rule out a phone-like device for Muse AI"
-    },
-    {
-     "title": "Today’s Android app deals and freebies: Artika, Elemental Dungeon, Stop Santa, more",
-     "link": "https://9to5toys.com/2026/12/03/todays-highlight-google-play-deals-57/",
-     "pubDate": "Thu, 03 Dec 2026 18:36:31 +0000",
-     "summary": "Today’s best Google Play app and game deals are ready, including Artika: Pixel Survival RPG, Elemental Dungeon: Roguelike, Stop Santa: Tower Defense, Digline: Cozy Mining, Slime Craft, Perfect RTS Game, and more. On your way down, scope out the ongoing deals on the Pixel 11 lineup at up to $400 off ",
-     "source": "9to5Google",
-     "zh": "Today’s Android app deals and freebies: Artika, Elemental Dungeon, Stop Santa, more"
     }
    ]
   },
@@ -2233,6 +2233,30 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Meta declares $0.525 dividend",
+     "link": "https://seekingalpha.com/news/4679397-meta-declares-0_525-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 23:28:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Meta declares $0.525 dividend"
+    },
+    {
+     "title": "Salesforce declares $0.44 dividend",
+     "link": "https://seekingalpha.com/news/4679396-salesforce-declares-0_44-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 23:26:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Salesforce declares $0.44 dividend"
+    },
+    {
+     "title": "A股盘中集体下跌，创业板跌近2%，白酒大涨，算力硬件齐跌，恒科指跌近1%，MiniMax暴涨30%",
+     "link": "https://wallstreetcn.com/articles/3787338",
+     "pubDate": "Fri, 04 Dec 2026 12:08:37 +0800",
+     "summary": "AI大模型股MiniMax延续周四大涨势头，早盘一度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股早盘高开低开，三大股指盘初集体上涨，创业板涨超1%，盘中纷纷回落转跌，创业板一度跌超2%，白酒、稳定币概念、农业、半导体等少数板块逆势走强，AI硬件冲高下跌，光模块、光芯片、存储芯片等集体下跌，化工、基本金属、电池产业链等纷纷下挫。 临近午盘，A股再有护盘资金出现。A股部分宽基ETF成交放量，中证500ETF南方、创业板ETF广发目前成交已超昨日全天，创业板ETF易方达、中证1000ETF南方成交均明显放量。值得注意的是，亚",
+     "source": "华尔街见闻",
+     "zh": "A股盘中集体下跌，创业板跌近2%，白酒大涨，算力硬件齐跌，恒科指跌近1%，MiniMax暴涨30%"
+    },
     {
      "title": "德银“算命”：AI“见顶之日”是“2028年5月1日”！",
      "link": "https://wallstreetcn.com/articles/3787341",
@@ -2290,12 +2314,52 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI回应营收增长放缓：广告业务快速扩张 正开拓网络安全等新商业机会"
     },
     {
+     "title": "龙山文化：黑陶折射的早期礼制萌芽",
+     "link": "http://www.eeo.com.cn/2026/1204/1112781.shtml",
+     "pubDate": "Fri, 04 Dec 2026 11:46:52 +0800",
+     "summary": "1928年，当时还是清华大学学生的吴金鼎在山东历城龙山镇的城子崖台地考察时，意外发现了一层布满黑色陶器的文化堆积。",
+     "source": "经济观察网",
+     "zh": "龙山文化：黑陶折射的早期礼制萌芽"
+    },
+    {
+     "title": "“新时代推动法治进程2026年度十大案件”宣传活动正式启动",
+     "link": "http://www.eeo.com.cn/2026/1204/1112780.shtml",
+     "pubDate": "Fri, 04 Dec 2026 11:46:33 +0800",
+     "summary": "司法案例是人民法院的重要“法治产品”，是最直接的法律教科书、最鲜活的法治公开课。",
+     "source": "经济观察网",
+     "zh": "“新时代推动法治进程2026年度十大案件”宣传活动正式启动"
+    },
+    {
+     "title": "良渚古国：5000年文明的最直接见证",
+     "link": "http://www.eeo.com.cn/2026/1204/1112777.shtml",
+     "pubDate": "Fri, 04 Dec 2026 11:45:58 +0800",
+     "summary": "在北纬30°这条神奇纬线上，有一颗足以媲美三大古文明的明珠——良渚古城遗址，它是中华5000多年文明史的见证。",
+     "source": "经济观察网",
+     "zh": "良渚古国：5000年文明的最直接见证"
+    },
+    {
      "title": "午间涨跌停股分析：28只涨停股、11只跌停股，量子科技概念走强，格尔软件5天4板，电科网安5天3板",
      "link": "http://finance.eastmoney.com/news/11215,202612043947528376.html",
      "pubDate": "Fri, 04 Dec 2026 11:45:37 +0800",
      "summary": "12月4日午间，A股半日下来共有28只涨停股、11只跌停股。 水产概念 活跃， 东方海洋 3天2板， 獐子岛 2连板； 量子科技 概念走强， 格尔软件 5天4板， 电科网安 5天3板， 大唐电信 3连板， 神州信息 2连板， 中国长城 、 成都华微 等涨停。 连板股方面， *ST瑞茂 6连板， 华胜天成 6天4板， 山东威达 5天3板， 江南化工 、 罗曼股份 等2连板， 高新发展 、 上海贝岭 等涨停。 克来机电 连续2日跌停， *ST东珠 、 邦基科技 等跌停。 （文章来源：界面新闻）",
      "source": "东方财富股票",
      "zh": "午间涨跌停股分析：28只涨停股、11只跌停股，量子科技概念走强，格尔软件5天4板，电科网安5天3板"
+    },
+    {
+     "title": "部门都在上AI，为什么整体协同反而更难了？",
+     "link": "http://www.eeo.com.cn/2026/1204/1112759.shtml",
+     "pubDate": "Fri, 04 Dec 2026 11:39:29 +0800",
+     "summary": "这是“共生课堂”关于协同共生论的第五篇。前四篇我们学习了“企业无法再独立”“协同共生效应”“组织外共生”“价值重构”。今天，我们将聚焦《协同共生论》第五章的核心概念——SDAP管理模型，重点探讨其中的第一个要素：场景（Scene）。理解这一概念，我们才能明白为什么各部门都在上AI、公司整体协同反而更难了，以及如何让AI服务于组织整体而非部门孤岛。",
+     "source": "经济观察网",
+     "zh": "部门都在上AI，为什么整体协同反而更难了？"
+    },
+    {
+     "title": "主体性成长指南｜ 05“我没办法”与自我妨碍",
+     "link": "http://www.eeo.com.cn/2026/1204/1112741.shtml",
+     "pubDate": "Fri, 04 Dec 2026 11:34:05 +0800",
+     "summary": "心理学管这叫自我妨碍——怕搞砸丢人，就先给自己使个绊子，好让失败有地方赖。",
+     "source": "经济观察网",
+     "zh": "主体性成长指南｜ 05“我没办法”与自我妨碍"
     },
     {
      "title": "创业板指跌1.72% 白酒板块走强 化工股跌幅居前",
@@ -2322,12 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "销售增长11%，维密却决定关掉曾寄予厚望的Adore Me"
     },
     {
-     "title": "A股三大股指冲高回落集体转跌，白酒大涨，科技权重走低，恒科指早盘涨2%后回落飘绿，MiniMax暴涨30%",
-     "link": "https://wallstreetcn.com/articles/3787338",
-     "pubDate": "Fri, 04 Dec 2026 11:02:46 +0800",
-     "summary": "AI大模型股MiniMax延续周四大涨势头，早盘一度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股早盘高开高走，三大股指盘初集体上涨，创业板涨超1%，盘中纷纷回落转跌，AI硬件反弹，光模块、光芯片、存储芯片等集体拉升，量子技术、加密货币概念股再度爆发，油气、银行等陷入调整。 值得注意的是，周五盘中，A股、日韩股市、美股期指同步跳水。韩国综合指数抹平3%涨幅。 港股早盘震荡上涨，恒指低开高走，恒科指拉升涨2%，随后亦纷纷下跌飘绿，权重科网股悉数下挫，AI大模型股大涨，MiniMax涨超30%，智谱仅涨6%，此前一度大涨近2",
-     "source": "华尔街见闻",
-     "zh": "A股三大股指冲高回落集体转跌，白酒大涨，科技权重走低，恒科指早盘涨2%后回落飘绿，MiniMax暴涨30%"
+     "title": "今年前11个月全国新开国际航空货运航线156条",
+     "link": "http://www.eeo.com.cn/2026/1204/1112690.shtml",
+     "pubDate": "Fri, 04 Dec 2026 11:08:40 +0800",
+     "summary": "今年前11个月全国共新开国际航空货运航线150多条，航向结构以亚洲、欧洲为主。",
+     "source": "经济观察网",
+     "zh": "今年前11个月全国新开国际航空货运航线156条"
     },
     {
      "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
@@ -2408,70 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "在 人工智能 产业快速发展、能源结构加速转型背景下，算力基础设施正成为新一轮基建投资的重要方向。 在近日举办的“建筑类上市公司高质量发展会议”上， 中国建筑 、 中国中铁 、 中国铁建 、 中国交建 、 中国电建 、 中国能建 、 中国中冶 、 中国化学 等央企围绕国家“六张网”建设，分享了业务布局和发展规划。从各家企业分享的信息来看，算力网、新型电网和水网已成为当前布局的重点，城市 地下管网 、 物流 网等领域也在加快释放业务增量。 国家“十五五”规划纲要明确提出，加强水网、新型电网、算力网、新一代 通信 网、城市 地下管网 、 物流 网规划建设。对于建筑央企而言，“六张网”不仅意味着新的基",
      "source": "东方财富资讯",
      "zh": "算力网建设升温 建筑央企竞逐“六张网”第二增长曲线"
-    },
-    {
-     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-     "pubDate": "Fri, 04 Dec 2026 01:57:58 GMT",
-     "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
-     "source": "CNBC",
-     "zh": "Jensen Huang testimony shows national security commitment, Nvidia says"
-    },
-    {
-     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-     "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-     "pubDate": "Fri, 04 Dec 2026 01:49:17 GMT",
-     "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
-     "source": "CNBC",
-     "zh": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
-    },
-    {
-     "title": "币圈“量子末日”有多危险？若大限来临 1/3流通比特币可能被盗！",
-     "link": "http://finance.eastmoney.com/news/1354,202612043947470434.html",
-     "pubDate": "Fri, 04 Dec 2026 09:47:00 +0800",
-     "summary": "要透视本周席卷加密货币市场的恐慌情绪，其实不妨先看一个关键数字：如果量子 计算机 最终强大到足以破解当今的加密技术，那么流通中的比特币中约有 三分之一 可能会面临被盗的风险。 链上数据服务商Glassnode称，目前全球约有720万枚比特币存放在公钥已直接暴露在 区块链 上的地址中。 正常情况下，比特币持有者凭借相对应的私钥(实质上相当于一组高度复杂的数字密码)来掌控资产。然而，一台性能足够强大的量子 计算机 在理论上可以由公开的公钥反推出私钥，进而使攻击者得以盗刷转移这些比特币。 庆幸的是，目前尚不存在此类机器，也没有证据表明近期 人工智能 领域的进展已使此类攻击成为可能。 然而，这一潜在风",
-     "source": "东方财富资讯",
-     "zh": "币圈“量子末日”有多危险？若大限来临 1/3流通比特币可能被盗！"
-    },
-    {
-     "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-     "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 01:45:00 GMT",
-     "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-     "source": "MarketWatch",
-     "zh": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?"
-    },
-    {
-     "title": "Veeva outlines IQVIA rollout to move “all new studies” live in May as Falcon pipeline builds around “7-figure deals”",
-     "link": "https://seekingalpha.com/news/4679391-veeva-outlines-iqvia-rollout-to-move-all-new-studies-live-in-may-as-falcon-pipeline-builds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 20:32:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Veeva outlines IQVIA rollout to move “all new studies” live in May as Falcon pipeline builds around “7-figure deals”"
-    },
-    {
-     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 01:30:00 GMT",
-     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
-    },
-    {
-     "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
-     "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 01:02:35 GMT",
-     "summary": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
-     "source": "Financial Times",
-     "zh": "Six crucial moments from Nvidia chief Huang’s Senate testimony"
-    },
-    {
-     "title": "Ulta Beauty projects fiscal 2026 EPS of $29.05-$29.25 as it raises sales outlook to about $13.4B",
-     "link": "https://seekingalpha.com/news/4679390-ulta-beauty-projects-fiscal-2026-eps-of-29_05-29_25-as-it-raises-sales-outlook-to-about-13_4b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 20:02:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ulta Beauty projects fiscal 2026 EPS of $29.05-$29.25 as it raises sales outlook to about $13.4B"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 17:31:51",
+ "generated_at": "2026/12/4 17:48:02",
  "recent_days": 7,
  "industries": [
   {
@@ -1081,6 +1081,54 @@
    "total": 7,
    "items": [
     {
+     "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
+     "link": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
+     "pubDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+     "summary": "Science advocates are pushing lawmakers to permanently block a White House proposal to tighten its grip on research grants and other federal contracts",
+     "source": "STAT News",
+     "zh": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants"
+    },
+    {
+     "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+     "link": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
+     "pubDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+     "summary": "“There is a trust and treaty obligation going unmet, and Congress should close the gap,” write physicians Adriann Begay and Sriram Shamasunder.",
+     "source": "STAT News",
+     "zh": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding"
+    },
+    {
+     "title": "Opinion: I’m an ICU physician. This flu season is particularly devastating",
+     "link": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss",
+     "pubDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+     "summary": "“She cooked him dinner. Two nights later, she was gone,” an ICU physician writes about this year’s devastating flu season.",
+     "source": "STAT News",
+     "zh": "Opinion: I’m an ICU physician. This flu season is particularly devastating"
+    },
+    {
+     "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
+     "link": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
+     "pubDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+     "summary": "Big new policies on school lunches and ultra-processed foods leave big questions among nutrition experts.",
+     "source": "STAT News",
+     "zh": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement"
+    },
+    {
+     "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+     "link": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
+     "pubDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+     "summary": "After two healthy athletes die, researchers have new questions about the rare muscle condition rhabdomyolysis.",
+     "source": "STAT News",
+     "zh": "Deaths of two young marathoners raise new research questions about rhabdomyolysis"
+    },
+    {
+     "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+     "link": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
+     "pubDate": "Fri, 04 Dec 2026 09:30:00 +0000",
+     "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
+     "source": "STAT News",
+     "zh": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory"
+    },
+    {
      "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
      "link": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
      "pubDate": "Thu, 03 Dec 2026 19:53:57 +0000",
@@ -1105,14 +1153,6 @@
      "zh": "Auchincloss steers away from IRA, proposes four new drug bills"
     },
     {
-     "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
-     "link": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss",
-     "pubDate": "Thu, 03 Dec 2026 19:38:50 +0000",
-     "summary": "A group of institutional investors has filed shareholder proposals asking some of the largest drugmakers to disclose how they determine R&D spending for newly launched medicines.",
-     "source": "STAT News",
-     "zh": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence"
-    },
-    {
      "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
      "link": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
      "pubDate": "Thu, 03 Dec 2026 18:40:31 +0000",
@@ -1127,14 +1167,6 @@
      "summary": "This eBook examines how bioprocessing teams are navigating these dynamics. It explores where emerging constraints are emerging, how different intensification strategies are being applied, and what it takes to make decisions that hold under real manufacturing conditions. The post Doing More with Less",
      "source": "GEN",
      "zh": "Doing More with Less: When Constraints Shape Bioprocessing Decisions"
-    },
-    {
-     "title": "STAT+: Hospital use of generative AI explodes, data show",
-     "link": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
-     "pubDate": "Thu, 03 Dec 2026 16:25:47 +0000",
-     "summary": "In this edition: Rapid growth in hospital use of generative AI, the FDA’s regulation of AI in radiology, and a ChatGPT health privacy update",
-     "source": "STAT News",
-     "zh": "STAT+: Hospital use of generative AI explodes, data show"
     },
     {
      "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
@@ -1153,14 +1185,6 @@
      "zh": "Arrowhead details updated data for RNAi obesity drug"
     },
     {
-     "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
-     "link": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
-     "pubDate": "Thu, 03 Dec 2026 16:00:00 +0000",
-     "summary": "Growing numbers of cosmetic clinics and med spas are marketing unproven exosome treatments despite FDA warnings about potential harm.",
-     "source": "STAT News",
-     "zh": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing"
-    },
-    {
      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
      "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
      "pubDate": "Thu, 03 Dec 2026 10:57:00 -0500",
@@ -1177,22 +1201,6 @@
      "zh": "5 pharma policy fights to watch in the next Congress"
     },
     {
-     "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
-     "link": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss",
-     "pubDate": "Thu, 03 Dec 2026 15:37:17 +0000",
-     "summary": "Roughly one-third of U.S. adults reported in a new poll that they or someone in their household didn't seek needed medical treatment in the past three months due to the…",
-     "source": "STAT News",
-     "zh": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds"
-    },
-    {
-     "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
-     "link": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss",
-     "pubDate": "Thu, 03 Dec 2026 15:35:51 +0000",
-     "summary": "States are struggling with new Medicaid rules, and how to curb the measles crisis.",
-     "source": "STAT News",
-     "zh": "STAT+: Will states delay enforcement of Medicaid work requirements?"
-    },
-    {
      "title": "What NYC’s healthcare pros are talking about",
      "link": "https://endpoints.news/what-nycs-healthcare-pros-are-talking-about/",
      "pubDate": "Thu, 03 Dec 2026 15:21:52 +0000",
@@ -1207,14 +1215,6 @@
      "summary": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
      "source": "Endpoints News",
      "zh": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline"
-    },
-    {
-     "title": "STAT+: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more",
-     "link": "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss",
-     "pubDate": "Thu, 03 Dec 2026 14:19:30 +0000",
-     "summary": "Biogen reported mixed outcomes from late-stage clinical trials evaluating an immunology drug seen as one of its most important growth drivers",
-     "source": "STAT News",
-     "zh": "STAT+: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more"
     },
     {
      "title": "Four burning questions after Summit's positive global study",
@@ -1537,12 +1537,12 @@
      "zh": "F5 Bets $700 Million on AI Agent Security With Zenity Deal"
     },
     {
-     "title": "Woolworths discloses data breach affecting 14 million Australians",
+     "title": "Woolworths discloses data breach affecting up to 14 million Australians",
      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
      "pubDate": "Fri, 04 Dec 2026 03:38:40 -0500",
-     "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+     "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
      "source": "BleepingComputer",
-     "zh": "Woolworths discloses data breach affecting 14 million Australians"
+     "zh": "Woolworths discloses data breach affecting up to 14 million Australians"
     },
     {
      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
@@ -1737,6 +1737,70 @@
    "total": 18,
    "items": [
     {
+     "title": "宗馥莉的困境：从未认清自己能力的真实边界",
+     "link": "https://www.huxiu.com/article/4910965.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 17:40:38 +0800",
+     "summary": "本文来自微信公众号： 老高的小茶馆 ，作者：老高的小茶馆 宗馥莉又上热搜了。娃哈哈的董事长许思敏，走了，上任不到一年，算上这茬儿，宗庆后走后两年多，董事长换了三任。 网友爱看这种戏，豪门，私生子，争产，二代扶不起，弹幕刷得飞快。 浮在面上的都是热闹，真东西在底下，在她自己身上，这话得罪人，可我还得讲。 从接手那天起，她路就走歪了。歪得不轻。 得从头说。很多人以为她手里攥着一家几百亿的公司。 不是。她能一个人拍板的，只有宏胜。 可是，宏胜的\"大\"是借来的。 宏胜2003年生的，最早就是给娃哈哈代工的小厂，她25岁接手，做到2022年营收104亿，看起来是宗馥莉二十年的亲手杰作。但它的本质是娃哈哈",
+     "source": "虎嗅",
+     "zh": "宗馥莉的困境：从未认清自己能力的真实边界"
+    },
+    {
+     "title": "“塔斯汀宇宙”里的加盟商：卖不动汉堡，总部让卖彩票",
+     "link": "https://www.huxiu.com/article/4910979.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 17:36:11 +0800",
+     "summary": "本文来自微信公众号： 这个世界出BUG了 ，编辑：Mona，作者：薛隐 一个普通中年人，亏掉前半生积蓄要多久？答案是半年。大部分加盟商其实都清楚，把钱交给了李鬼。可他们为什么还入坑？ 43岁的翠兰，做了半年汉堡店老板。 这半年，她每天平均工作13个小时，还从头学会了拍视频、剪辑。生意最差的一天，店里总共卖了30多块钱。 最后，汉堡店关了，她亏完了本金，还欠着20多万元贷款。 而这一切的起点，只是两年前，她在百度搜索了五个字：塔斯汀加盟。最后开出来的，却是一家叫“肯卫汀”的山寨店。 据新华网24年《中式汉堡品类发展报告》，塔斯汀当时已经占据中式汉堡行业37.9%的市场份额，为品类第一。树大招风，",
+     "source": "虎嗅",
+     "zh": "“塔斯汀宇宙”里的加盟商：卖不动汉堡，总部让卖彩票"
+    },
+    {
+     "title": "金粒门的新鲜零食，有“保鲜期”吗？",
+     "link": "https://www.huxiu.com/article/4910973.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 17:31:17 +0800",
+     "summary": "本文来自微信公众号： 品牌棱镜BrandPrism ，作者：赵凯琦，编辑：田甜 金粒门的新鲜零食生意，正在迎来一个微妙时刻。 12月初，红杉中国出现在金粒门的股东名单中，持股比例达到7%。就在之前的三个月内，KK集团及其创始人吴悦宁、不二资本也先后入股了金粒门。 新鲜零食无疑是今年最受资本关注的消费赛道之一。然而，伴随着头部品牌的全国化扩张，这门生意的另一面也开始显露出来。 大排长龙的金粒门。（图源：中华网） 显而易见的是，金粒门货架上近一半商品的保质期只有1—5天，门店开得越多、越远，维持这份“新鲜”的代价就越大。与此同时，关于商品同质化、“现制”出品不稳定的吐槽也出现在社交媒体。 目前看来",
+     "source": "虎嗅",
+     "zh": "金粒门的新鲜零食，有“保鲜期”吗？"
+    },
+    {
+     "title": "试水C端、深挖B端，LibTV能做成AI版剪映吗？",
+     "link": "https://www.huxiu.com/article/4910978.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 17:29:06 +0800",
+     "summary": "本文来自微信公众号： 光锥智能 ，作者：关注前沿科技的 从剪映走出的“学徒”，能不能再造一个剪映？ 不到一周的时间里，演语科技在牌桌上连落三子。 11月27日，演语科技正式敲定新一轮融资，投后估值站上32亿美元高位，折合人民币超过213亿元。今年8月在创投圈传得沸沸扬扬的30亿美元估值谈判，不仅彻底落袋为安，还在临门一脚时多溢出了两亿美元的身价。 支撑起这笔惊人估值的核心产品，正是今年3月才上线、却已扛起公司过半营收、把单月流水推向数千万美元量级的AI视频平台LibTV。 拿到新弹药后，演语科技围绕着核心赚钱的产品LibTV的升级也接连来了。12月1日，LibTV正式推出手机端App，高调喊出",
+     "source": "虎嗅",
+     "zh": "试水C端、深挖B端，LibTV能做成AI版剪映吗？"
+    },
+    {
+     "title": "中国AI产业，正在重新分钱",
+     "link": "https://www.huxiu.com/article/4910970.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 17:24:07 +0800",
+     "summary": "本文来自微信公众号： 奇帆商业 ，编辑：陆垚，制图：奇帆商业，作者：钱喆 12月2日，路透社援引四名知情人士报道称，腾讯、阿里和字节跳动正在重新评估2027年的算力采购计划，考虑将原本用于英伟达芯片及海外算力服务的部分预算转向国内。 腾讯原计划明年至少投入300亿元采购英伟达芯片，目前正考虑将英伟达相关采购及租赁预算的最多一半转向国内供应商。三家公司的最终调整规模尚未确定。 国产芯片公司自然期待这笔生意。英伟达少赚的钱，究竟有多少能被中国企业赚走？几家公司的财报，已经给出了一些线索。 01 英伟达少赚的钱，谁能赚走？ 腾讯今年第三季度的财报里，有一个颇为扎眼的数字：自由现金流净流出691亿元。",
+     "source": "虎嗅",
+     "zh": "中国AI产业，正在重新分钱"
+    },
+    {
+     "title": "尚未公开的密码学突破，让美国国家安全局紧急拉闸",
+     "link": "https://www.huxiu.com/article/4910972.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 17:23:52 +0800",
+     "summary": "本文来自微信公众号： 机器之心 ，编辑：Neo，作者：关注AI安全的 12月2日，美国国家安全局（NSA）突然发布公告，要求美国国家安全系统的所有者、运营商和供应商立即加快向后量子密码技术迁移。 这一次，让NSA加快行动的，不只是量子计算机，还有AI。 NSA 12月2日发布的紧急迁移公告。 同一天，NSA联合美国网络安全和基础设施安全局（CISA）、白宫国家网络总监办公室（ONCD）发布声明，直接用上了「超级智能」（Super Intelligence，SI）一词。 声明称，美国公司开发的最新一代前沿模型，已经展现出解决一些极其复杂、此前尚未解决的数学问题的能力。近期，已有前沿AI公司向美国",
+     "source": "虎嗅",
+     "zh": "尚未公开的密码学突破，让美国国家安全局紧急拉闸"
+    },
+    {
+     "title": "摘帽不到两个月拟跨界光通信，四通股份转型成色待检验",
+     "link": "https://www.tmtpost.com/8229071.html",
+     "pubDate": "Fri, 04 Dec 2026 17:20:16 +0800",
+     "summary": "四通股份跨界布局光通信。",
+     "source": "钛媒体",
+     "zh": "摘帽不到两个月拟跨界光通信，四通股份转型成色待检验"
+    },
+    {
+     "title": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子",
+     "link": "https://www.ithome.com/1/037/120.htm",
+     "pubDate": "Fri, 04 Dec 2026 09:16:44 GMT",
+     "summary": "IT之家 12 月 4 日消息，魅族今日宣布 Flyme AI 助手全新升级，新增工作模式，接入千问办公、WorkBuddy 及百度搭子三大 AI 智能体，共同打造开放协同的系统级移动 AI 办公入口。 IT之家附 AI 助手版本 v13.2.0 更新日志： 新增工作模式 ，支持将对话智能体切换为千问办公、WorkBuddy 及百度搭子，畅享移动办公新体验。 新增录音转写功能 ，识别多角色声音，快速完成多人语音转文本和谈话内容摘要。 新增支持以网页形式分享对话内容 ，更直观的查看与 AI 助手的对话过程与产物效果。 完善多项手机状态控制能力 ，如关机 / 重启、调节屏幕亮度、设备音量等。 完善",
+     "source": "IT之家",
+     "zh": "魅族 Flyme AI 助手新增工作模式，接入千问办公、腾讯 WorkBuddy 及百度搭子"
+    },
+    {
      "title": "日本独立站日语客服外包，旺季前两个月才排期来得及吗？",
      "link": "https://www.baijing.cn/question/639166",
      "pubDate": "Fri, 04 Dec 2026 09:16:09 +0000",
@@ -1745,44 +1809,44 @@
      "zh": "日本独立站日语客服外包，旺季前两个月才排期来得及吗？"
     },
     {
-     "title": "AI制药：卖铲子的人先赚钱，做药的人还在验证",
-     "link": "https://www.huxiu.com/article/4910961.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 17:15:02 +0800",
-     "summary": "本文来自微信公众号： 深蓝观 ，编辑：又一，作者：深蓝观团队 没人知道AI制药，这场意图掀翻传统制药逻辑的革命，能走到哪一步。 今年，资本更加狂热。11月17日，至今没有一款药上市销售的谷歌系Isomorphic Labs以50亿美元刷新了AI制药领域单轮融资记录。 叙事也更诱人，10月27日，Anthropic收购了只有一名全职员工的Mithril Medicine——这家靠Claude协调11家外部实验室的一人公司，用不到18个月把罕见肌营养不良症候选药推进到小鼠实验阶段。 MNC玩家在2026年明显从试水转向重仓，合作模式也从买单点工具升级为买模型访问权、用自有数据定制专属模型、共建自动",
-     "source": "虎嗅",
-     "zh": "AI制药：卖铲子的人先赚钱，做药的人还在验证"
+     "title": "长电科技：3 倍光罩尺寸 XDFOI-T、5.5 倍光罩尺寸 XDFOI-B 均已小批量生产",
+     "link": "https://www.ithome.com/1/037/119.htm",
+     "pubDate": "Fri, 04 Dec 2026 09:15:53 GMT",
+     "summary": "IT之家 12 月 4 日消息，长电科技 (JCET) 昨日在 2026 APDC 先进封装开发者大会上表示， 3 倍光罩尺寸 XDFOI-T（基于硅中介层）、5.5 倍光罩尺寸 XDFOI-B（基于硅桥）均已进入小批量生产阶段 。 展望未来，长电科技正分别与客户开展 3.5 倍光罩尺寸硅中介层及 8 倍光罩尺寸硅桥产品的联合开发。 XDFOI-T 采用集成硅通孔 (TSV) 的硅中介层架构，支持大尺寸计算芯片与高带宽存储器的高密度异构集成；XDFOI-B 则结合了嵌入式硅桥和有机 RDL 中介层，发挥前者高带宽、后者强扩展的优势。",
+     "source": "IT之家",
+     "zh": "长电科技：3 倍光罩尺寸 XDFOI-T、5.5 倍光罩尺寸 XDFOI-B 均已小批量生产"
     },
     {
-     "title": "本土仓储会员店fudi走出北京“搅局”",
-     "link": "https://www.huxiu.com/article/4910960.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 17:13:46 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：赵晓娟 一家本土仓储会员店准备走出北京挑战全国市场。 近日，fudi与成都成华和悦广场签约，计划在当地开出西南首店。这家门店规划面积约2万平方米，预计于2028年4月开业，SKU超过4000个。 对于长期扎根北京的fudi来说，这是其第一次重要的扩张。除了首店，fudi还计划在成都布局3至5家门店，并开始筹划华东市场。 fudi的运营主体是北京尧地农业科技发展有限公司，由王兴水、王兴海、王兴鱼三兄弟创建。在创立fudi之前，他们还运营着“菜鲜果美”这一社区精品超市业态。2021年，fudi在北京东四环附近的窑洼湖开出首家仓储会员店，凭借绿色小楼式的建筑设",
-     "source": "虎嗅",
-     "zh": "本土仓储会员店fudi走出北京“搅局”"
+     "title": "How I almost found the eMudhra d=4 Private Key",
+     "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+     "pubDate": "Fri, 04 Dec 2026 09:15:31 +0000",
+     "summary": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 12 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "How I almost found the eMudhra d=4 Private Key"
     },
     {
-     "title": "生物类似药集采“首考”：哪些品种成熟了，哪些还需观察？",
-     "link": "https://www.huxiu.com/article/4910959.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 17:12:58 +0800",
-     "summary": "本文来自微信公众号： 深蓝观 ，作者：深蓝观团队 生物药集采的关键一步来了。安徽牵头的全国生物类似药（单克隆抗体类）集采，已进入医疗机构按厂牌报量环节。 12月3日，安徽省医药集中采购平台发布通知，组织医药机构报送全国药品联盟集中带量采购（单克隆抗体类）品种需求量。报量于12月4日10:00启动，12月14日17:00截止。医药机构须按要求填报相关药品采购需求量并提交数据，各级医保部门及时审核、逐级上报。 此前，11月21日，药企已经按《全国药品联盟集中带量采购（单克隆抗体类）公告（第1号）》要求完成信息申报。至于具体报价与中选规则，尚待后续采购公告明确。 这是国内首次全国性单抗类生物药集采，",
-     "source": "虎嗅",
-     "zh": "生物类似药集采“首考”：哪些品种成熟了，哪些还需观察？"
+     "title": "吉利银河 M8 将于 12 月 9 日上市，预售价 19.98 万元起",
+     "link": "https://www.ithome.com/1/037/117.htm",
+     "pubDate": "Fri, 04 Dec 2026 09:14:29 GMT",
+     "summary": "IT之家 12 月 4 日消息，据易车消息，吉利银河 M8 将于 12 月 9 日正式上市。 据IT之家此前报道，11 月 24 日， 吉利银河 M8 开启预售 ， 预售指导价 19.98 万元起 ： 360 两驱激光版 ：19.98 万元 360 两驱旗舰版 ：20.98 万元 330 三电机四驱旗舰+ 版 ：23.58 万元 新车尺寸为 5205×1999×1800mm、轴距 3030mm；提供沧海银蓝、云绒米、月瓷白、玄夜黑、鎏金棕五款车色，以及云贝米、栗木棕两种内饰色可选。 吉利银河 M8 搭载宁德时代电芯神盾电池 + 雷神 EM-P AI 电混系统，CLTC 纯电续航至高 360km",
+     "source": "IT之家",
+     "zh": "吉利银河 M8 将于 12 月 9 日上市，预售价 19.98 万元起"
     },
     {
-     "title": "驾校学费一降再降，怎么还是没人报名？",
-     "link": "https://www.huxiu.com/article/4910958.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 17:12:03 +0800",
-     "summary": "本文来自微信公众号： 声动活泼 ，编辑：晚晚，作者：声小音，原文标题：《驾校学费一降再降，怎么还是没人报名？|声动早咖啡》 欢迎来到每周五咖啡豆回复时间。我们的听友「anne」发现，深圳有驾校把学费降到了三千多，比自己十几年前学车的时候还便宜，但报名学车的人依旧不多。他想知道，现在学车费用比以前便宜不少，驾校的生意怎么会越来越难做呢？ 我们听友提到的驾校降价的情况，除了Anne所在的深圳，其实在其他城市也能看到。比如广东云浮一家驾校，已经把学费从3800元降到了2599元。湖南的一家本地媒体也指出，长沙一家驾校的学生优惠价只要2180元。不过，更优惠的价格并没有让这些驾校重新热闹起来。比如广东",
-     "source": "虎嗅",
-     "zh": "驾校学费一降再降，怎么还是没人报名？"
+     "title": "MINI COOPER 开场白限定配色上市，限时礼遇价 20.98 万元起",
+     "link": "https://www.ithome.com/1/037/116.htm",
+     "pubDate": "Fri, 04 Dec 2026 09:12:47 GMT",
+     "summary": "IT之家 12 月 4 日消息，MINI COOPER“开场白”限定配色车型今日正式上市。其中，三门版车型限时礼遇价 20.98 万元起，五门版车型限时礼遇价 21.98 万元起。 MINI 官方同步推出了限时购车礼遇。消费者可享 36 期 0 息金融贷款方案或 5000 元购置税现金补贴，同时官方还提供了 60 期 0 首付起的金融贷款方案。针对忠诚客户，官方额外提供 5000 元现金补贴。 新车的主要变化集中在视觉呈现层面。外观采用“北极熊白”车身配色，车身与车顶均采用统一配色方案。 尺寸方面，这次同步放出的三门版和五门版在体型和实用性上差得挺多，三门版长宽高是 3875/1744/145",
+     "source": "IT之家",
+     "zh": "MINI COOPER 开场白限定配色上市，限时礼遇价 20.98 万元起"
     },
     {
-     "title": "沈从乐：十年间城市的变身和未来",
-     "link": "https://www.huxiu.com/article/4910957.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 17:11:47 +0800",
-     "summary": "本文来自微信公众号： 声动活泼 ，编辑：晚晚，作者：声小音，原文标题：《沈从乐：十年间城市的变身和未来丨十周年特别节目》 过去十多年，中国城市经历了一场怎样的变化？本期节目是声东击西「十周年」特别系列的第八期。在这个系列中，我们通过访谈那些亲历结构性变化并拥有独特观察的嘉宾，去听听过去这十年中，他们看见了什么，洞察到了什么，如何理解今天，又如何辨认出那些塑造未来的力量。 2013年，武汉同时有五座万达在建，一座商场从拿地到开业只要十八个月。十年之后，大规模建设的时代已经过去，新建的商业体和写字楼，只有当年的一半，最少时只有2013年的15%。 当大规模城市建设逐渐放缓，人口、空间和资源进入存量",
-     "source": "虎嗅",
-     "zh": "沈从乐：十年间城市的变身和未来"
+     "title": "迈从 K99 V3 旗舰客制化键盘新增“桃啵啵”“芋啵啵”配色，首发 359 元",
+     "link": "https://www.ithome.com/1/037/115.htm",
+     "pubDate": "Fri, 04 Dec 2026 09:10:17 GMT",
+     "summary": "IT之家 12 月 4 日消息，迈从 K99 V3 全场景旗舰客制化键盘「桃啵啵」&amp;「芋啵啵」双新色今日登场，12 月 5 日 0:00 全平台开售，日常价 399 元，首发到手价 359 元。 迈从去年 12 月推出了客制化机械键盘 K99 V3，其采用 98 键配列，轴体为琉光冰淇淋轴，采用 Gasket 结构，支持三模连接（IT之家注：Type-C 有线 / 2.4G / 蓝牙）。这款键盘配备琉光冰淇淋轴，总行程为 3.5±0.3mm，采用六层填充结构。其搭载迈从自研星斗方案， 具备原生双 8K 回报率、0.125ms 延迟 ，号称具备“电竞级”全频段干扰抑制。 功能方面，其配备",
+     "source": "IT之家",
+     "zh": "迈从 K99 V3 旗舰客制化键盘新增“桃啵啵”“芋啵啵”配色，首发 359 元"
     },
     {
      "title": "东风标致 4008 燃动版车型 12 月 8 日上市，现款 13.97 万元",
@@ -1791,54 +1855,6 @@
      "summary": "IT之家 12 月 4 日消息，据汽车之家等汽车媒体，东风标致 4008 燃动版将于 12 月 8 日正式上市。官方暂未透露新车的具体配置变化，但表示该车型的推出将为家庭用户购车提供更多选项。 作为参考，2027 款标致 4008 于 9 月 23 日上市，官方指导价为 15.97 万元，限时价 13.97 万元。IT之家查询获悉，新车长宽高分别为 4510/1850/1628mm，轴距为 2730mm，配备 18 英寸铝合金轮圈。 内饰方面，现款车型新增了橘黄配色并调整了座椅纹理，搭载 12.3 英寸仪表屏及 10 英寸中控屏，前排座椅具备加热功能。 动力方面，参考现款在售车型，新车搭载 1",
      "source": "IT之家",
      "zh": "东风标致 4008 燃动版车型 12 月 8 日上市，现款 13.97 万元"
-    },
-    {
-     "title": "从Mythos与Fable访问管制看前沿大模型安全评测与协同治理",
-     "link": "https://www.huxiu.com/article/4910955.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 17:07:50 +0800",
-     "summary": "本文来自微信公众号： 科技导报 ，作者：张谧 原文发表于《科技导报》2026年第19期《从Mythos与Fable访问管制看前沿大模型安全评测与协同治理》 前沿大模型正由通用信息工具加速演变为具有代码生成、漏洞发现、工具调用和自主执行能力的智能体，其能力外溢可能给网络安全、关键基础设施和全球技术治理带来系统性风险，模型访问也由商业服务问题演变为国家安全和全球人工智能治理的重要议题。复旦大学计算与智能创新学院张谧教授以美国限制外国公民访问Anthropic Mythos 5和Fable 5事件为切入点，分析前沿模型访问受限背后的安全考量，讨论单次越狱与模型整体安全性的关系，并进一步考察前沿模型的",
-     "source": "虎嗅",
-     "zh": "从Mythos与Fable访问管制看前沿大模型安全评测与协同治理"
-    },
-    {
-     "title": "不法分子冒名发布虚假召回短信，梅赛德斯-奔驰提醒客户提高警惕",
-     "link": "https://www.ithome.com/1/037/108.htm",
-     "pubDate": "Fri, 04 Dec 2026 09:07:31 GMT",
-     "summary": "IT之家 12 月 4 日消息，梅赛德斯-奔驰官方今日发布关于防范虚假召回信息的提醒。 尊敬的梅赛德斯-奔驰客户： 近日，我们关注到有不法分子冒用梅赛德斯-奔驰（中国）投资有限公司和北京奔驰汽车有限公司等名义，以“车辆召回”等事项为由向车主发送虚假信息，并通过不明链接诱导车主提交个人信息、车辆信息或进行其他操作。 梅赛德斯-奔驰在此 提醒广大客户提高警惕，注意甄别相关信息 ： 谨慎点击不明链接或扫描来源不明的二维码； 不要在未经确认的网站或页面提供个人信息、车辆信息、银行卡信息或验证码； 对“限时办理”“逾期影响质保或相关权益”等催促性信息保持警惕； 如对收到的召回信息存在疑问，建议通过梅赛德",
-     "source": "IT之家",
-     "zh": "不法分子冒名发布虚假召回短信，梅赛德斯-奔驰提醒客户提高警惕"
-    },
-    {
-     "title": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元",
-     "link": "https://www.ithome.com/1/037/101.htm",
-     "pubDate": "Fri, 04 Dec 2026 09:04:42 GMT",
-     "summary": "IT之家 12 月 4 日消息，狼蛛今日推出 GS8 GT 全场景旗舰桌面音箱，提供白色、黑色、青色、粉色四款配色，12 月 9 日 20:00 开售，售价 399 元，首发直降 20 元、领取平台优惠再减 40 元， 到手价 339 元 。 IT之家从官方介绍获悉，该音箱采用电竞级 C-Media 声学方案，配备硬件级独立声卡方案，支持 3.5mm 耳机输出；音效为 7.1 环绕声场音效，由 6 个发声单元配合 DSP 调教。 声学单元方面，该机高音喇叭单元为纤维复合振膜单元（24mm 喇叭，4Ω5W*2），双全频驱动单元为高清解析立体声场单元（69mm 喇叭，4Ω15W*2），并配备复合低",
-     "source": "IT之家",
-     "zh": "狼蛛 GS8 GT 歌词字幕音箱发布：10.1 英寸显示屏、六喇叭发声单元，到手价 339 元"
-    },
-    {
-     "title": "铭瑄秀 Z990 终结者主板：简洁干练，不失质感",
-     "link": "https://www.ithome.com/1/037/097.htm",
-     "pubDate": "Fri, 04 Dec 2026 09:02:57 GMT",
-     "summary": "IT之家 12 月 4 日消息，在三大头部主板制造商晒出自家英特尔 Z990 主板设计后，铭瑄 (Maxsun) 也于今日预热了一款 MS-Terminator“终结者”系列的 Z990 主板。 作为铭瑄的中端主力产品，这款 Z990 并无过多装饰，而是 采用了黑色 PCB + 银白色散热装甲 + 简单纹理的美学设计 ，整体简洁干练又不失质感。 IT之家注意到，该主板 并未配备全覆盖装甲 ， 采用 2L-ILM 双杠杆插槽设计 ， 设有显卡快拆结构 。",
-     "source": "IT之家",
-     "zh": "铭瑄秀 Z990 终结者主板：简洁干练，不失质感"
-    },
-    {
-     "title": "我国新一代大推力军用涡扇发动机“天山”已配装先进战斗机，首次亮相中国航展",
-     "link": "https://www.ithome.com/1/037/096.htm",
-     "pubDate": "Fri, 04 Dec 2026 09:02:42 GMT",
-     "summary": "IT之家 12 月 4 日消息，据央视新闻今日报道，我国自主研制的 新一代大推力军用涡扇发动机“天山” 即将亮相第十六届中国航展。 专家表示，目前， “天山”发动机已经配装我国先进战斗机 ，这也意味着我国大推力军用涡扇发动机迈上全新技术台阶，中国战机拥有了更加强劲的“中国心”。 航空发动机被称作工业皇冠上的明珠，也是战斗机最核心的部件。IT之家注意到，早在 2021 年中国航展， 换装国产发动机的歼-20 公开亮相 ，是十年迭代最重要的标志性突破。当时公布的发动机名称为“ 太行 ”。 据“空天逐梦”报道，“天山”发动机定义为“新一代大推力军用涡扇发动机”，是继“太行”系列后的最新成果，采用整体",
-     "source": "IT之家",
-     "zh": "我国新一代大推力军用涡扇发动机“天山”已配装先进战斗机，首次亮相中国航展"
-    },
-    {
-     "title": "中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练",
-     "link": "https://www.ithome.com/1/037/086.htm",
-     "pubDate": "Fri, 04 Dec 2026 09:00:16 GMT",
-     "summary": "IT之家 12 月 4 日消息，中国电信今日正式发布星辰大模型系列新成员 Xing4.1-Preview，此前该模型已在各大平台开源。 据介绍，作为一款全栈自主可控的新一代基础大模型，其采用 MoE 混合专家架构， 基于国产芯片和国产框架完成训练 ，实现芯片、框架、训练全流程国产化，以及数据、模型、推理全链路自主研发。 Xing4.1-Preview 由中国电信人工智能科技（北京）有限公司开发，模型采用 285B 总参数、17B 激活参数 的稀疏 MoE 架构，由 8,192 张昇腾 910C 芯片 + MindSpore 训练框架，联合支撑模型训练， 原生支持 1M 上下文长度 。 此次发布",
-     "source": "IT之家",
-     "zh": "中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练"
     },
     {
      "title": "韩国独立站红人种草带来的订单，CJ物流时效和回款周期怎么算才不亏？",
@@ -1863,6 +1879,14 @@
      "summary": "山西储能REITs打通民资能源转型退出新通道。",
      "source": "钛媒体",
      "zh": "能源革命最前沿的山西，用首单储能REITs凿开民营资本的证券化上市通道"
+    },
+    {
+     "title": "Mastodon 5.0 释出",
+     "link": "https://www.solidot.org/story?sid=86076",
+     "pubDate": "Fri, 04 Dec 2026 16:26:55 +0800",
+     "summary": "去中心化联邦宇宙微博客平台 Mastodon 释出了 v5.0 版本。主要变化包括：UI 调整，核心功能更容易找到，发布器以居中弹窗的形式展现；内容审核工具转移到单一页面；性能修正，在删除账号时减少向其它服务器发送的通知数量；用户可在侧边栏创建自定义信息流，能在不同信息流之间进行切换；侧边栏支持收起，等等。",
+     "source": "Solidot",
+     "zh": "Mastodon 5.0 释出"
     },
     {
      "title": "沙特COD回款压60天，备货节奏该怎么排？",
@@ -1903,14 +1927,6 @@
      "summary": "具身智能要打开工业与物流市场，关键不在于能做多少种任务，而在于换工件、工位后能否复用能力，并以较低的部署和维护成本稳定产出合格产品。通用性带来的实际收益，决定客户是否愿意持续买单。",
      "source": "钛媒体",
      "zh": "具身智能的下半场拼的是通用性"
-    },
-    {
-     "title": "AI抢完内存，开始抢汽车和医院的产线",
-     "link": "https://www.tmtpost.com/8228816.html",
-     "pubDate": "Fri, 04 Dec 2026 16:19:05 +0800",
-     "summary": "AI服务器板正在挤出汽车、医疗和军工的订单。",
-     "source": "钛媒体",
-     "zh": "AI抢完内存，开始抢汽车和医院的产线"
     },
     {
      "title": "独立站支付页素材本地化后转化反而跌了，欧美用户到底吃哪套信任表达？",
@@ -1956,25 +1972,9 @@
      "title": "Avoiding embarrassment is getting expensive",
      "link": "https://tornikeo.com/avoiding-embarrassment/",
      "pubDate": "Fri, 04 Dec 2026 07:29:18 +0000",
-     "summary": "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 27 # Comments: 8",
      "source": "Hacker News",
      "zh": "Avoiding embarrassment is getting expensive"
-    },
-    {
-     "title": "Intellectual Debt After Generative AI",
-     "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-     "pubDate": "Fri, 04 Dec 2026 07:24:44 +0000",
-     "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 98 # Comments: 47",
-     "source": "Hacker News",
-     "zh": "Intellectual Debt After Generative AI"
-    },
-    {
-     "title": "沙特COD单均投放成本涨到多少，回款周期才不拖垮现金流？",
-     "link": "https://www.baijing.cn/question/639161",
-     "pubDate": "Fri, 04 Dec 2026 07:16:50 +0000",
-     "summary": "上个月沙特站COD投放花了约18万里亚尔，CPA从45涨到62，签收率只有58%，物流商回款要T+21才到账。我们5人小团队做服饰配件，刚起量阶段，现在广告费先垫、货在途中、回款还没影，现金流压得很紧。试过换一家本地派送商，签收率没改善，回款反而拖到T+28。卡在投放成本和回款节奏对不上，不敢继续放量。按你们的经验，沙特COD的CPA到多少、回款周期多长，就该停投或者改预付？",
-     "source": "白鲸出海",
-     "zh": "沙特COD单均投放成本涨到多少，回款周期才不拖垮现金流？"
     }
    ]
   },
@@ -2233,6 +2233,102 @@
    "total": 13,
    "items": [
     {
+     "title": "Russia not serious about Ukraine peace deal, Rubio tells NATO - report",
+     "link": "https://seekingalpha.com/news/4679431-russia-not-serious-about-ukraine-peace-deal-rubio-tells-nato?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 04:41:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Russia not serious about Ukraine peace deal, Rubio tells NATO - report"
+    },
+    {
+     "title": "证监会发文：严打“老鼠仓”",
+     "link": "https://finance.eastmoney.com/news/1345,202612043947751155.html",
+     "pubDate": "Fri, 04 Dec 2026 17:38:23 +0800",
+     "summary": "中国证监会12月4日就《 利用未公开信息交易案件行政处罚实施规则（征求意见稿） 》（下称《规则》）公开征求意见。 《规则》在“认定”部分，依次围绕违法主体，未公开信息，职务便利，交易、泄露和明示、暗示等三种行为类型，趋同交易，共同违法，单位违法，违法所得等作出规定；在“裁量”部分，结合执法实践，设定裁量阶次，细化裁量情节，同时对并罚的情形、调整适用的情形和市场禁入作提示性规定。 利用未公开信息交易（俗称“老鼠仓”）违反资本市场“三公”原则，严重破坏市场交易秩序，侵蚀投资者利益，历来是证监会的重点打击对象。实践中，利用未公开信息交易类型多样，情形复杂，在认定和处罚中有一些法律实施的具体问题需要通",
+     "source": "东方财富资讯",
+     "zh": "证监会发文：严打“老鼠仓”"
+    },
+    {
+     "title": "12月4日北向资金最新动向（附十大成交股）",
+     "link": "https://stock.eastmoney.com/news/11780,202612043947750840.html",
+     "pubDate": "Fri, 04 Dec 2026 17:37:56 +0800",
+     "summary": "交易所最新数据显示，12月4日北向资金共成交2660.81亿元，占两市总成交额的13.15%。 兆易创新 、 贵州茅台 、 长鑫科技 位列 沪股通 成交前三，成交额分别为26.03亿、23.54亿、21.83亿； 中际旭创 、 宁德时代 、 光迅科技 位列 深股通 成交前三，成交额分别为32.72亿、25.50亿、22.35亿。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引",
+     "source": "东方财富股票",
+     "zh": "12月4日北向资金最新动向（附十大成交股）"
+    },
+    {
+     "title": "WTI原油期货跌幅扩大至2%",
+     "link": "https://finance.eastmoney.com/news/1351,202612043947750785.html",
+     "pubDate": "Fri, 04 Dec 2026 17:36:29 +0800",
+     "summary": "WTI原油 期货 跌幅扩大至2%，报82.669美元/桶。",
+     "source": "东方财富股票",
+     "zh": "WTI原油期货跌幅扩大至2%"
+    },
+    {
+     "title": "“AI央行”的兜底不灵了？一笔31亿美元英伟达担保贷款停摆，银团分销了一个月仍未完成",
+     "link": "https://wallstreetcn.com/articles/3787374",
+     "pubDate": "Fri, 04 Dec 2026 17:35:55 +0800",
+     "summary": "一笔被视为亚洲AI芯片融资中结构最“干净”的交易，正在成为检验英伟达担保可信度的试金石。 据彭博稍早前报道， 印尼AI基础设施初创公司Zankore的31亿美元贷款，原定10月底完成银团分销，但一个多月后仍未完成，五家初始承销行可能被迫继续持有超出计划的份额。 这笔贷款的特殊之处在于，它几乎具备所有“应该顺利”的条件：客户是美国金融科技公司，股东是Indosat与卡塔尔Ooredoo，英伟达既是合作伙伴、供应商，也是算力兜底方，本应符合美国芯片出口新规。 据彭博援引知情人士，卡住分销的有三个环节 ：英伟达的算力兜底协议只是原则同意，条款尚未落笔；借款人尚未批准银行信贷审批所需的最终财务模型；按",
+     "source": "华尔街见闻",
+     "zh": "“AI央行”的兜底不灵了？一笔31亿美元英伟达担保贷款停摆，银团分销了一个月仍未完成"
+    },
+    {
+     "title": "南向资金净买近38亿港元，近44亿抢筹盈富基金",
+     "link": "https://stock.eastmoney.com/news/11762,202612043947750520.html",
+     "pubDate": "Fri, 04 Dec 2026 17:35:53 +0800",
+     "summary": "恒生指数12月4日跌1.17%，收报22272.52点。南向资金今日净买入港股37.81亿港元。南向资金今日成交额1095.81亿港元，港股大市成交2554.31亿港元。 南向十大成交股中， 盈富基金 、 MINIMAX-W 、 腾讯控股 分别获净买入43.74亿港元、7.65亿港元、6.08亿港元。 中芯国际 、 华虹宏力 、 美团-W 分别遭净卖出12.79亿港元、7.22亿港元、4.58亿港元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监",
+     "source": "东方财富股票",
+     "zh": "南向资金净买近38亿港元，近44亿抢筹盈富基金"
+    },
+    {
+     "title": "12月4日南向资金净买近38亿港元，近44亿抢筹盈富基金",
+     "link": "https://stock.eastmoney.com/news/11761,202612043947750487.html",
+     "pubDate": "Fri, 04 Dec 2026 17:35:53 +0800",
+     "summary": "恒生指数12月4日 跌1.17%， 收报22272.52点。南向资金今日 净买入港股37.81亿港元。 南向资金今日成交额1095.81亿港元，港股大市成交2554.31亿港元。 南向十大成交股中， 盈富基金 、 MINIMAX-W 、 腾讯控股 分别获净买入43.74亿港元、7.65亿港元、6.08亿港元。 中芯国际 、 华虹宏力 、 美团-W 分别遭净卖出12.79亿港元、7.22亿港元、4.58亿港元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以",
+     "source": "东方财富股票",
+     "zh": "12月4日南向资金净买近38亿港元，近44亿抢筹盈富基金"
+    },
+    {
+     "title": "【调研快报】华宝股份接待申万宏源等47家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612043947750118.html",
+     "pubDate": "Fri, 04 Dec 2026 17:34:55 +0800",
+     "summary": "华宝股份 12月4日公告称， 11月24日至12月4日 接待 申万宏源 等47家机构 调研。 接待人员包括董事、总裁 袁肖琴(参加部分场次),副总裁、董事会秘书 侯晓勤(参加部分场次),投资者关系总监 严帅(参加部分场次)。 公司就以下问题进行了回复： 公司经营和业绩情况介绍 华宝股份 董事、总裁袁肖琴女士、副总裁、董事会秘书侯晓勤女士与投资者关系总监严帅先生分别向与会人员介绍了公司经营业绩情况,以及业务拓展、转型升级及战略规划等内容的最新进展;部分与会人员参观华宝(上海)科技创新谷,了解公司科技创新的研究方向、技术应用内容及研发成果等情况。 ... 点击查看PDF原文 免责声明：本文基于AI",
+     "source": "东方财富股票",
+     "zh": "【调研快报】华宝股份接待申万宏源等47家机构调研"
+    },
+    {
+     "title": "【调研快报】金杯汽车接待中金证券等22家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612043947750078.html",
+     "pubDate": "Fri, 04 Dec 2026 17:34:55 +0800",
+     "summary": "金杯汽车 12月4日公告称， 11月1日至11月30日 接待中金证券 等22家机构 调研。 接待人员包括公司副总裁(分管投资) 于波,公司副总裁(分管运营) 潘兴昌,公司董事、副总裁、董事会秘书 孙学龙,子公司金智变量常务副总经理 寇闯,公司董事会办公室主任 杨秀丽。 公司就以下问题进行了回复： 问题1:本年度公司有哪些落地的项目?布局的初衷是什么? 回答1:围绕主业做强、培育第二曲线的思路,公司先后落地两项合资布局。一是与梦达驰 汽车 系统(天津)有限公司合资设立沈阳金杯梦达驰 汽车零部件 有限公司,切入 汽车 外饰件赛道,补齐公司零部件产品品类短板,进一步丰富产品与客户矩阵;二是联合自变量",
+     "source": "东方财富股票",
+     "zh": "【调研快报】金杯汽车接待中金证券等22家机构调研"
+    },
+    {
+     "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+     "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+     "pubDate": "Fri, 04 Dec 2026 09:32:06 GMT",
+     "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+     "source": "CNBC",
+     "zh": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness"
+    },
+    {
+     "title": "Japan's memory chip maker Kioxia files draft registration for U.S. listing",
+     "link": "https://seekingalpha.com/news/4679433-japans-memory-chip-maker-kioxia-files-draft-registration-for-us-listing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 04:29:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Japan's memory chip maker Kioxia files draft registration for U.S. listing"
+    },
+    {
+     "title": "证监会就《利用未公开信息交易案件行政处罚实施规则》征求意见",
+     "link": "https://finance.eastmoney.com/news/1345,202612043947743238.html",
+     "pubDate": "Fri, 04 Dec 2026 17:24:06 +0800",
+     "summary": "为深入贯彻落实《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》精神，严厉打击利用未公开信息交易违法行为，切实保护投资者合法权益，中国证监会在系统总结近年来监管工作实践经验的基础上，起草了《 利用未公开信息交易案件行政处罚实施规则（征求意见稿） 》（以下简称《规则》），现向社会公开征求意见。 利用未公开信息交易违反资本市场“三公”原则，严重破坏市场交易秩序，侵蚀投资者利益，历来是中国证监会的重点打击对象。2013年6月，《中华人民共和国证券投资基金法》（以下简称《基金法》）首次在行政执法领域明确禁止利用未公开信息交易，并设定相应罚则；后续《中华人民共和国证券法》（以下简称《证券法》",
+     "source": "东方财富资讯",
+     "zh": "证监会就《利用未公开信息交易案件行政处罚实施规则》征求意见"
+    },
+    {
      "title": "Tesla gets a golden cross; the last one sparked a 12% two-week jump",
      "link": "https://seekingalpha.com/news/4679461-tesla-gets-a-golden-cross-last-one-sparked-a-12-two-week-jump?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 04:22:23 -0500",
@@ -2241,68 +2337,12 @@
      "zh": "Tesla gets a golden cross; the last one sparked a 12% two-week jump"
     },
     {
-     "title": "大宗交易：中信建投成交2154.00万元（12-4）",
-     "link": "https://stock.eastmoney.com/news/11264,202612043947736755.html",
-     "pubDate": "Fri, 04 Dec 2026 17:22:20 +0800",
-     "summary": "2026年12月4日， 中信建投 发生1笔大宗交易，共成交100.00万股，成交金额2154.00万元 ，占其流通市值比例为0.02% 。 该笔大宗交易成交均价21.54元， 较该股当日收盘价21.54元持平。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：中信建投成交2154.00万元（12-4）"
-    },
-    {
-     "title": "大宗交易：大名城成交5020.00万元（12-4）",
-     "link": "https://stock.eastmoney.com/news/11264,202612043947736651.html",
-     "pubDate": "Fri, 04 Dec 2026 17:22:20 +0800",
-     "summary": "2026年12月4日， 大名城 发生1笔大宗交易，共成交1000.00万股，成交金额5020.00万元 ，占其流通市值比例为0.47% 。 该笔大宗交易成交均价5.02元， 较该股当日收盘价5.02元持平。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：大名城成交5020.00万元（12-4）"
-    },
-    {
-     "title": "大宗交易：交通银行成交3991.50万元，折价1.00%（12-4）",
-     "link": "https://stock.eastmoney.com/news/11264,202612043947736566.html",
-     "pubDate": "Fri, 04 Dec 2026 17:22:12 +0800",
-     "summary": "2026年12月4日， 交通银行 发生1笔大宗交易，共成交450.00万股，成交金额3991.50万元 ，占其流通市值比例为0.02% 。 该笔大宗交易成交均价8.87元， 较该股当日收盘价8.96元折价1.00%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：交通银行成交3991.50万元，折价1.00%（12-4）"
-    },
-    {
-     "title": "大宗交易：兴业证券成交2056.00万元（12-4）",
-     "link": "https://stock.eastmoney.com/news/11264,202612043947736440.html",
-     "pubDate": "Fri, 04 Dec 2026 17:22:12 +0800",
-     "summary": "2026年12月4日， 兴业证券 发生1笔大宗交易，共成交400.00万股，成交金额2056.00万元 ，占其流通市值比例为0.05% 。 该笔大宗交易成交均价5.14元， 较该股当日收盘价5.14元持平。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：兴业证券成交2056.00万元（12-4）"
-    },
-    {
-     "title": "大宗交易：格尔软件成交301.15万元，折价18.17%（12-4）",
-     "link": "https://stock.eastmoney.com/news/11264,202612043947736365.html",
-     "pubDate": "Fri, 04 Dec 2026 17:22:12 +0800",
-     "summary": "2026年12月4日， 格尔软件 发生1笔大宗交易，共成交19.00万股，成交金额301.15万元 ，占其流通市值比例为0.07% 。 该笔大宗交易成交均价15.85元， 较该股当日收盘价19.37元折价18.17%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：格尔软件成交301.15万元，折价18.17%（12-4）"
-    },
-    {
-     "title": "大宗交易：兴福电子成交530.16万元，折价1.50%（12-4）",
-     "link": "https://stock.eastmoney.com/news/11264,202612043947735734.html",
-     "pubDate": "Fri, 04 Dec 2026 17:22:04 +0800",
-     "summary": "2026年12月4日， 兴福电子 发生1笔大宗交易，共成交8.00万股，成交金额530.16万元 ，占其流通市值比例为0.04% 。 该笔大宗交易成交均价66.27元， 较该股当日收盘价67.28元折价1.50%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "大宗交易：兴福电子成交530.16万元，折价1.50%（12-4）"
-    },
-    {
-     "title": "OpenAI trails fourth-quarter revenue target by nearly 20%, WSJ reports",
-     "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-     "pubDate": "Fri, 04 Dec 2026 09:20:14 GMT",
-     "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-     "source": "CNBC",
-     "zh": "OpenAI trails fourth-quarter revenue target by nearly 20%, WSJ reports"
-    },
-    {
-     "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+     "title": "证监会就《证券市场内幕交易案件行政处罚实施规则》征求意见",
      "link": "https://finance.eastmoney.com/news/1345,202612043947731938.html",
      "pubDate": "Fri, 04 Dec 2026 17:19:34 +0800",
-     "summary": "为深入贯彻落实《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》精神，统一执法尺度，更加精准、有力惩治内幕交易违法行为，切实维护投资者合法权益，中国证监会在系统总结近年来监管工作实践经验、调研听取多方意见建议的基础上，起草了《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》（以下简称《规则》），现向社会公开征求意见。 《规则》共八章三十六条，分别对应总则、内幕信息、内幕交易主体、内幕交易行为、成交金额和违法所得、裁量阶次、裁量情节、附则。《规则》规范内幕信息的认定，细化内幕交易主体的类型，明确不同类型内幕交易的构成要件，明确裁量阶次和裁量情节，主要体现了以下几个特点： 一是严格",
+     "summary": "为深入贯彻落实《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》精神，统一执法尺度，更加精准、有力惩治内幕交易违法行为，切实维护投资者合法权益，中国证监会在系统总结近年来监管工作实践经验、调研听取多方意见建议的基础上，起草了《 证券市场内幕交易案件行政处罚实施规则（征求意见稿） 》（以下简称《规则》），现向社会公开征求意见。 《规则》共八章三十六条，分别对应总则、内幕信息、内幕交易主体、内幕交易行为、成交金额和违法所得、裁量阶次、裁量情节、附则。《规则》规范内幕信息的认定，细化内幕交易主体的类型，明确不同类型内幕交易的构成要件，明确裁量阶次和裁量情节，主要体现了以下几个特点： 一是",
      "source": "东方财富资讯",
-     "zh": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见"
+     "zh": "证监会就《证券市场内幕交易案件行政处罚实施规则》征求意见"
     },
     {
      "title": "全球股市集体跳水，美股盘前科技股普跌，英伟达跌超4%，现货黄金日内跌超2%，比特币短线拉升",
@@ -2345,12 +2385,12 @@
      "zh": "Europe markets slip as AI concerns pressure technology stocks, FTSE near record high"
     },
     {
-     "title": "YouTube to pay $415M to stream Oscars from 2029 through 2033",
-     "link": "https://seekingalpha.com/news/4679429-youtube-to-pay-415m-to-stream-oscars-from-2029-through-2033?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 03:52:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "YouTube to pay $415M to stream Oscars from 2029 through 2033"
+     "title": "突然集体跳水！超30万人爆仓！AI“狙击”概率几何？",
+     "link": "https://finance.eastmoney.com/news/1354,202612043947717361.html",
+     "pubDate": "Fri, 04 Dec 2026 16:53:01 +0800",
+     "summary": "加密货币或迎来近年来最大的挑战！ 刚刚过去的24小时内，加密货币市场集体下挫。截至发稿， 比特币跌超10% 、XRP跌超8%、以太坊跌2.53%、Solana跌0.58%。 回调引发了大规模爆仓，根据CoinGlass数据统计，过去24小时，全网加密货币共有 超30万人爆仓 ，爆仓总金额达 24.56亿美元。 与此同时，外围市场也集体跳水， 日经225指数收跌2.70% ，报59944.73点；韩国KOSPI指数收跌5.02%。 消息面上， 英伟达 （NVDA.O）首席执行官黄仁勋（Jensen Huang）周四在参议院 银行 委员会接受了长达3小时的公开质询。华尔街认为，黄仁勋重新离开 英伟",
+     "source": "东方财富资讯",
+     "zh": "突然集体跳水！超30万人爆仓！AI“狙击”概率几何？"
     },
     {
      "title": "机构调研丨华为昇腾+安防概念 这家公司是昇腾APN钻石部件伙伴 正推进算力调度调优业务",
@@ -2409,14 +2449,6 @@
      "zh": "海南省教育厅答21：稳慎推进人工智能应用不能慢、不能乱"
     },
     {
-     "title": "Avon Technologies unit wins $26.3M army contract for respiratory spare parts",
-     "link": "https://seekingalpha.com/news/4679403-avon-technologies-unit-wins-263m-army-contract-for-respiratory-spare-parts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 03:12:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Avon Technologies unit wins $26.3M army contract for respiratory spare parts"
-    },
-    {
      "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
      "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
      "pubDate": "Fri, 04 Dec 2026 08:11:00 GMT",
@@ -2433,44 +2465,12 @@
      "zh": "宽基ETF尾盘再爆量 放量大跌后A股怎么走？"
     },
     {
-     "title": "12月4日港股收盘：恒指跌1.17% 宁德时代领跌成分股",
-     "link": "https://stock.eastmoney.com/news/11770,202612043947680782.html",
-     "pubDate": "Fri, 04 Dec 2026 16:10:09 +0800",
-     "summary": "港股12月4日收盘走低，恒生指数收报22272.52点，跌264.1点，跌幅1.17%；恒生科技指数收报3469.14点，跌48.67点，跌幅1.38%。恒生指数成分股中 美的集团 、 海尔智家 、 华润啤酒 涨幅居前， 宁德时代 、 新东方 -S、 洛阳钼业 跌幅靠前。恒生科技指数成分股中 MINIMAX-W 、 智谱 、 美的集团 涨幅居前， 天数智芯 、 中芯国际 、 百度 集团-W跌幅靠前。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会",
-     "source": "东方财富资讯",
-     "zh": "12月4日港股收盘：恒指跌1.17% 宁德时代领跌成分股"
-    },
-    {
-     "title": "A股投行格局改写 谁固若金汤 谁后起之秀 谁明显滑坡？",
-     "link": "https://stock.eastmoney.com/news/11215,202612043947684281.html",
-     "pubDate": "Fri, 04 Dec 2026 16:07:51 +0800",
-     "summary": "A股投行格局正在改写。自2024年IPO触底反弹以来，A股IPO市场已连续两年回暖。2024年至2026年12月3日，A股IPO年度上市数量分别为100家、116家、139家。 “ 国泰海通 +三中”断层领先 ，与其他年度IPO上市个位数券商拉开较大差距。截至12月3日，年内IPO上市数量具体为： 国泰海通 （22单）、 中金公司 （19单）、 中信建投 （13单）、 中信证券 （13单）。第二梯队为华泰联合（7单）、 国信证券 （7单）、 东吴证券 （7单）、国投证券（6单）、 国金证券 （6单）、 国联民生 证券承销保荐（6单）。 若以“谁固若金汤，谁后起之秀，谁明显滑坡？”来审视， 国泰",
-     "source": "东方财富资讯",
-     "zh": "A股投行格局改写 谁固若金汤 谁后起之秀 谁明显滑坡？"
-    },
-    {
-     "title": "印度股市，拐点已现？",
-     "link": "https://wallstreetcn.com/articles/3787360",
-     "pubDate": "Fri, 04 Dec 2026 16:04:46 +0800",
-     "summary": "印度经济正重新进入全球投资者的视野。在历经关税冲击、油价高企、AI冲击担忧以及卢比贬值等四重逆风之后，印度的宏观基本面正在改善——无论是与自身历史比较，还是与区域内其他市场相比。 据追风交易台消息，据摩根士丹利最新研究报告， 印度企业营收增速已在2026年第三季度加速至同比25%， 标志着国内需求的内生动力持续增强。与此同时，AI对印度服务业出口的冲击比市场此前预期的更为温和——整体服务出口增速在10月仍维持在同比约9%的水平。 外资立场正在发生实质性转变。 2026年11月，外国机构投资者（FII）对印度股市净买入185.9亿美元，扭转了此前12个月累计流出263亿美元的局面。 摩根士丹利股",
-     "source": "华尔街见闻",
-     "zh": "印度股市，拐点已现？"
-    },
-    {
-     "title": "ETF做市热度升温 没资格的券商想进来 不活跃品种想增加做市",
-     "link": "https://stock.eastmoney.com/news/11215,202612043947660866.html",
-     "pubDate": "Fri, 04 Dec 2026 15:43:00 +0800",
-     "summary": "随着深交所正就创业板做市细则征求意见，创业板引入做市商制度在即，这也让做市商制度再度成为焦点。这一制度在科创板、北交所、新三板落地，若从新三板引入时间点来算，A股做市实践已有12年。财联社近期在与行业的沟通中注意到，券商作为做市商的主体，对做市业务提到了更多的期待。 期待来自哪里？ETF做市这一业务是重要项。目前A股共有 32家券商 开展ETF做市业务，但做市商不足的痛点被提及，放开ETF做市准入的讨论升温。 综合 财联社调研了解到的情况，主要有三个方面的关注点： 一是准入门槛的结构性偏高，沿用股票做市的高标准门槛，让具备能力的中小券商被拒之门外； 二是供给与需求的错配，做市商不足的痛点在小众",
-     "source": "东方财富资讯",
-     "zh": "ETF做市热度升温 没资格的券商想进来 不活跃品种想增加做市"
-    },
-    {
-     "title": "只给订单不给预测，谷歌对国内算力供应链影响几何？",
-     "link": "http://www.eeo.com.cn/2026/1204/1113295.shtml",
-     "pubDate": "Fri, 04 Dec 2026 15:41:57 +0800",
-     "summary": "过去，谷歌研发的TPU主要部署在自家数据中心内部，但随着最近两年头部大模型公司开始大量采购或租用TPU，谷歌算力硬件逐步走向大规模外部商业化供应。这一变化也对国内算力硬件供应链产生了明显影响。",
-     "source": "经济观察网",
-     "zh": "只给订单不给预测，谷歌对国内算力供应链影响几何？"
+     "title": "U.S. soldiers&apos; accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+     "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+     "pubDate": "Fri, 04 Dec 2026 06:57:20 GMT",
+     "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
+     "source": "CNBC",
+     "zh": "U.S. soldiers&apos; accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait"
     }
    ]
   },

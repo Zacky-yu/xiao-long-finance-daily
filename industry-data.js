@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 01:32:12",
+ "generated_at": "2026/12/5 01:47:12",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Interview with GMEX Robotics president: ‘We see opportunities to expand our robotics portfolio’",
+     "link": "https://roboticsandautomationnews.com/2026/12/04/interview-with-gmex-robotics-president-we-see-opportunities-to-expand-our-robotics-portfolio/108086/",
+     "pubDate": "Fri, 04 Dec 2026 17:32:42 +0000",
+     "summary": "As robots move beyond the relatively structured environments of factories and warehouses into commercial and public spaces, their ability to understand human behavior is becoming an increasingly important area of technological development. While advances in artificial intelligence have significantly",
+     "source": "Robotics & Automation",
+     "zh": "Interview with GMEX Robotics president: ‘We see opportunities to expand our robotics portfolio’"
+    },
+    {
      "title": "Video Friday: The Robot You’ll Want to Hug",
      "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
      "pubDate": "Fri, 04 Dec 2026 17:00:01 +0000",
@@ -560,14 +568,6 @@ window.INDUSTRY_DATA = {
      "summary": "The automotive industry has been at the forefront of industrial robotics for decades, pioneering many of the technologies and manufacturing techniques that have subsequently been adopted across other industrial sectors. However, while much of the investment in automotive automation has traditionally",
      "source": "Robotics & Automation",
      "zh": "Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’"
-    },
-    {
-     "title": "Interview with AMC Robotics CTO: ‘Getting a robot to work out of the box’",
-     "link": "https://roboticsandautomationnews.com/2026/12/04/interview-with-amc-robotics-cto-getting-a-robot-to-work-out-of-the-box/108043/",
-     "pubDate": "Fri, 04 Dec 2026 11:32:30 +0000",
-     "summary": "The rapid development of physical AI is bringing together two areas of technology that have largely evolved independently – the vast computing resources of cloud-based artificial intelligence and the highly specialized control systems that enable robots to operate in the physical world. Determining ",
-     "source": "Robotics & Automation",
-     "zh": "Interview with AMC Robotics CTO: ‘Getting a robot to work out of the box’"
     },
     {
      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Trump signed the permitting bill into law. Here’s what’s next.",
+     "link": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation",
+     "pubDate": "Fri, 04 Dec 2026 12:31:00 -0500",
+     "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. After years of failed attempts to speed up the energy permitting process, Congress has finally gotten a law on the books. It took a whole lot of effort by advocates and legislators to craft, ",
+     "source": "Canary Media",
+     "zh": "Trump signed the permitting bill into law. Here’s what’s next."
+    },
+    {
      "title": "Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays",
      "link": "https://oilprice.com/Energy/Energy-General/Britains-Biggest-Undeveloped-Oilfield-Faces-Fresh-Delays.html",
      "pubDate": "Fri, 04 Dec 2026 11:00:00 -0600",
@@ -1072,14 +1080,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sustainability Partners (SP), a Public Benefit Company, announced today that the New Mexico Department of Transportation (NMDOT) executed its first order of 130 vehicles through SP’s Electric Vehicles as a Service™ (EVaaS) model. SP has delivered the first 30 vehicles and is building out the chargin",
      "source": "CleanTechnica",
      "zh": "Sustainability Partners Begins Delivery of 130 Electric Vehicles Ordered by New Mexico DOT"
-    },
-    {
-     "title": "New permitting reform law could boost geothermal power plants",
-     "link": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
-     "pubDate": "Thu, 03 Dec 2026 17:00:00 -0500",
-     "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country. But developers still face major hurdles when it comes to building next-generation projects that supply carbon-free power around the clock. On",
-     "source": "Canary Media",
-     "zh": "New permitting reform law could boost geothermal power plants"
     }
    ]
   },
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Artemis III Crew Inspects Orion",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
+     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
+     "source": "NASA",
+     "zh": "Artemis III Crew Inspects Orion"
+    },
+    {
      "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
      "link": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
      "pubDate": "Fri, 04 Dec 2026 15:23:43 +0000",
@@ -1418,14 +1426,6 @@ window.INDUSTRY_DATA = {
      "zh": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth"
     },
     {
-     "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-     "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-     "pubDate": "Thu, 03 Dec 2026 19:27:00 +0000",
-     "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-     "source": "NASA",
-     "zh": "Pixels & Parcels – Managing New Mexico’s Water with Landsat"
-    },
-    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1538,12 +1538,12 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
-     "title": "November's Outages Are a Resilience Wake-Up Call",
+     "title": "November's Outages Are a Resilience Wake-up Call",
      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
      "pubDate": "Fri, 04 Dec 2026 16:25:19 GMT",
      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
      "source": "Dark Reading",
-     "zh": "November's Outages Are a Resilience Wake-Up Call"
+     "zh": "November's Outages Are a Resilience Wake-up Call"
     },
     {
      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+     "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+     "pubDate": "Fri, 04 Dec 2026 17:37:42 +0000",
+     "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+     "source": "Ars Technica",
+     "zh": "Robot dogs and drones win DARPA's disaster triage challenge"
+    },
+    {
      "title": "Research roundup: 6 cool science stories we almost missed",
      "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
      "pubDate": "Fri, 04 Dec 2026 17:10:18 +0000",
@@ -1760,6 +1768,22 @@ window.INDUSTRY_DATA = {
      "summary": "Rohan Goswami / Semafor : Sources: Nvidia is likely to delay its quarterly earnings filing, days after its CFO reassured investors it expects to meet its Dec. 4 deadline; NVDA falls 7%+ &nbsp; &mdash;&nbsp; Nvidia is likely to delay its quarterly earnings filing, according to people familiar with th",
      "source": "Techmeme",
      "zh": "Sources: Nvidia is likely to delay its quarterly earnings filing, days after its CFO reassured investors it expects to meet its Dec. 4 deadline; NVDA falls 7%+ (Rohan Goswami/Semafor)"
+    },
+    {
+     "title": "Icewind Dale",
+     "link": "https://www.filfre.net/2026/12/icewind-dale/",
+     "pubDate": "Fri, 04 Dec 2026 17:08:25 +0000",
+     "summary": "Article URL: https://www.filfre.net/2026/12/icewind-dale/ Comments URL: https://news.ycombinator.com/item?id=50763626 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Icewind Dale"
+    },
+    {
+     "title": "Bernie Sanders 呼吁对亿万富翁征税",
+     "link": "https://www.solidot.org/story?sid=86083",
+     "pubDate": "Sat, 05 Dec 2026 01:06:06 +0800",
+     "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 人财富总和超过了底层 99.8% 民众的财富总和。法国 53 位亿万富翁所拥有的财富总和超过了全国半数人口的财富总和。非洲四位亿万富翁所拥有的财富超过了整个非洲",
+     "source": "Solidot",
+     "zh": "Bernie Sanders 呼吁对亿万富翁征税"
     },
     {
      "title": "Investigation: VSTECS, a self-described Nvidia \"core strategic partner\" in SE Asia, is part-owned by China, has military links, and works with blacklisted firms (Josh Boswell/CBS News)",
@@ -1781,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
      "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
      "pubDate": "Fri, 04 Dec 2026 16:47:29 +0000",
-     "summary": "Article URL: https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve Comments URL: https://news.ycombinator.com/item?id=50763308 Points: 22 # Comments: 1",
+     "summary": "Article URL: https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve Comments URL: https://news.ycombinator.com/item?id=50763308 Points: 34 # Comments: 1",
      "source": "Hacker News",
      "zh": "I pen plotted secp256k1 (Bitcoin's elliptic curve)"
     },
@@ -1789,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "The spectrum between coding and vibe coding",
      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
      "pubDate": "Fri, 04 Dec 2026 16:33:53 +0000",
-     "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 10 # Comments: 6",
      "source": "Hacker News",
      "zh": "The spectrum between coding and vibe coding"
     },
@@ -1837,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Where Does the Fourier Transform Come From?",
      "link": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
      "pubDate": "Fri, 04 Dec 2026 16:03:22 +0000",
-     "summary": "Article URL: https://fasterik.net/blog/where-does-the-fourier-transform-come-from/ Comments URL: https://news.ycombinator.com/item?id=50762626 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://fasterik.net/blog/where-does-the-fourier-transform-come-from/ Comments URL: https://news.ycombinator.com/item?id=50762626 Points: 10 # Comments: 1",
      "source": "Hacker News",
      "zh": "Where Does the Fourier Transform Come From?"
     },
@@ -1869,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
      "link": "https://an.dywa.ng/ecc.html",
      "pubDate": "Fri, 04 Dec 2026 16:00:11 +0000",
-     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 177 # Comments: 113",
+     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 217 # Comments: 140",
      "source": "Hacker News",
      "zh": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
     },
@@ -1888,14 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度 10-Q 文件的消息承压而开盘下跌 9% 后，AMD、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。 IT之家注意到，英伟达股价当日大幅下跌后，博通、AMD、CoreWeave 等 AI 相关企业股价也出现下跌。 美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一步影响了相关股票表现。",
      "source": "IT之家",
      "zh": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%"
-    },
-    {
-     "title": "HN Jobs Trends",
-     "link": "https://hnjobs.mathieularose.com/",
-     "pubDate": "Fri, 04 Dec 2026 15:57:57 +0000",
-     "summary": "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 82 # Comments: 36",
-     "source": "Hacker News",
-     "zh": "HN Jobs Trends"
     },
     {
      "title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
@@ -1968,22 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
      "source": "TechCrunch",
      "zh": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)"
-    },
-    {
-     "title": "英国 AI 大臣建议英国人开设两个银行账号",
-     "link": "https://www.solidot.org/story?sid=86080",
-     "pubDate": "Fri, 04 Dec 2026 22:17:16 +0800",
-     "summary": "英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也会出现相同问题。如果一个人持有的两个账号所属银行有关联关系，他们应对风险的能力并未因此增强。居民应尽量选择不同的银行卡支付网络，如果一个账号属于 Visa 卡，那么另一个账号不妨考虑选择万事达卡。",
-     "source": "Solidot",
-     "zh": "英国 AI 大臣建议英国人开设两个银行账号"
-    },
-    {
-     "title": "Data centers and startups face big changes with new permitting bill",
-     "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-     "pubDate": "Fri, 04 Dec 2026 14:14:01 +0000",
-     "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-     "source": "TechCrunch",
-     "zh": "Data centers and startups face big changes with new permitting bill"
     }
    ]
   },
@@ -2242,6 +2242,78 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "How cryptography guards what matters most: Visualization",
+     "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+     "pubDate": "Fri, 04 Dec 2026 17:38:35 GMT",
+     "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+     "source": "CNBC",
+     "zh": "How cryptography guards what matters most: Visualization"
+    },
+    {
+     "title": "纳指跌超2% 费城半导体指数跌逾5% 英伟达股价大跌",
+     "link": "https://finance.eastmoney.com/news/1345,202612043948065166.html",
+     "pubDate": "Sat, 05 Dec 2026 01:34:21 +0800",
+     "summary": "美东时间周五，美股走低，截至发稿， 道指在平盘附近震荡 ， 纳斯达克 综合 指数跌2.11%， 标普500指数跌1.22% 。 芯片股集体下挫， 费城 半导体 指数跌超5%。个股方面， 英伟达 跌逾7%， 报道称 英伟达 预计将推迟提交10-Q文件； ARM、 AMD、 希捷科技 、 SK海力士 、 西部数据 、 英特尔 、 美光科技 、 博通 均表现弱势。 Anthropic 宽幅震荡，股价创上市以来新高， 纳斯达克 此前宣布， Anthropic 将于12月21日开盘前正式纳入 纳斯达克 100指数，成为该指数成分股。 全球要闻 美国11月非农意外减少0.6万人 远低于预期 交易员削减加息",
+     "source": "东方财富股票",
+     "zh": "纳指跌超2% 费城半导体指数跌逾5% 英伟达股价大跌"
+    },
+    {
+     "title": "National Fuel Gas declares $0.555 dividend",
+     "link": "https://seekingalpha.com/news/4679679-national-fuel-gas-declares-0_555-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 12:33:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "National Fuel Gas declares $0.555 dividend"
+    },
+    {
+     "title": "Energy Transfer urges swift approval for gas pipeline needed for Oracle data center",
+     "link": "https://seekingalpha.com/news/4679675-energy-transfer-urges-swift-approval-for-gas-pipeline-needed-for-oracle-data-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 12:32:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Energy Transfer urges swift approval for gas pipeline needed for Oracle data center"
+    },
+    {
+     "title": "Absecon Bancorp raises quarterly dividend by 14.3% to  $1.20/share",
+     "link": "https://seekingalpha.com/news/4679678-absecon-bancorp-raises-quarterly-dividend-by-143-to-120share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 12:31:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Absecon Bancorp raises quarterly dividend by 14.3% to  $1.20/share"
+    },
+    {
+     "title": "对冲基金HAIDAR经历了有史以来最糟糕的一个月 亏损达33%",
+     "link": "https://finance.eastmoney.com/news/11246,202612053948147283.html",
+     "pubDate": "Sat, 05 Dec 2026 01:31:44 +0800",
+     "summary": "对冲基金HAIDAR经历了有史以来最糟糕的一个月，亏损达33%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "对冲基金HAIDAR经历了有史以来最糟糕的一个月 亏损达33%"
+    },
+    {
+     "title": "Fortis Inc. declares CAD 0.665 dividend",
+     "link": "https://seekingalpha.com/news/4679677-fortis-inc-declares-cad-0_665-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 12:30:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Fortis Inc. declares CAD 0.665 dividend"
+    },
+    {
+     "title": "世界经济论坛投票决定让克里斯蒂娜·拉加德担任主席",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948147110.html",
+     "pubDate": "Sat, 05 Dec 2026 01:27:10 +0800",
+     "summary": "世界经济论坛投票决定让克里斯蒂娜·拉加德担任主席。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "世界经济论坛投票决定让克里斯蒂娜·拉加德担任主席"
+    },
+    {
+     "title": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948146970.html",
+     "pubDate": "Sat, 05 Dec 2026 01:26:09 +0800",
+     "summary": "据巴基斯坦媒体报道，巴基斯坦总理夏巴兹4日在伊朗首都德黑兰出席第18届中西亚经济合作组织（中西亚经合组织）峰会并发表讲话时说，巴方愿再次邀请美国和伊朗代表前往巴首都伊斯兰堡举行谈判，以缓和地区紧张局势。 夏巴兹说，巴方对不断升级的地区紧张局势深表关切，担忧其对国际和平、能源和粮食安全、全球供应链及经济稳定造成的破坏性后果。美伊双方于6月签署的伊斯兰堡谅解备忘录为在此背景下达成全面和平的解决方案提供了“强有力的框架”。 夏巴兹强调，当务之急是美伊双方再次举行谈判并取得“积极且决定性”的成果。巴方认为对话与外交仍然是解决冲突最可行的途径，并仍然致力于参与和平进程。 中西亚经合组织是由伊朗、巴基斯坦",
+     "source": "东方财富股票",
+     "zh": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判"
+    },
+    {
      "title": "非农负增长未改下周加息预判、但华尔街下调明年押注！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
      "link": "https://wallstreetcn.com/articles/3787400",
      "pubDate": "Sat, 05 Dec 2026 01:24:56 +0800",
@@ -2266,14 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "Alimentation Couche-Tard in talks to acquire Cumberland Farms"
     },
     {
-     "title": "Babcock & Wilcox Enterprises slips 7% extending losing streak",
-     "link": "https://seekingalpha.com/news/4679667-babcock-wilcox-enterprises-slips-7-extending-losing-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 12:22:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Babcock & Wilcox Enterprises slips 7% extending losing streak"
-    },
-    {
      "title": "&apos;Pretty foolish&apos;: Elon Musk&apos;s 2026 election donations topped $500 million, FEC filings reveal",
      "link": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
      "pubDate": "Fri, 04 Dec 2026 17:20:07 GMT",
@@ -2282,28 +2346,20 @@ window.INDUSTRY_DATA = {
      "zh": "&apos;Pretty foolish&apos;: Elon Musk&apos;s 2026 election donations topped $500 million, FEC filings reveal"
     },
     {
-     "title": "Alvotech extends rally as FDA approves biosimilar to J&J’s Simponi",
-     "link": "https://seekingalpha.com/news/4679672-alvotech-biosimilar-jjs-simponi-approved?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 12:17:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Alvotech extends rally as FDA approves biosimilar to J&J’s Simponi"
+     "title": "国际原子能机构：受影响区域已立即隔离 “由此引发的火灾已被迅速控制和扑灭”",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948146788.html",
+     "pubDate": "Sat, 05 Dec 2026 01:20:05 +0800",
+     "summary": "国际原子能机构：受影响区域已立即隔离，“由此引发的火灾已被迅速控制和扑灭”。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "国际原子能机构：受影响区域已立即隔离 “由此引发的火灾已被迅速控制和扑灭”"
     },
     {
-     "title": "Standard Chartered halves long-term Bitcoin forecasts",
-     "link": "https://seekingalpha.com/news/4679668-standard-chartered-halves-long-term-bitcoin-forecasts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 12:09:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Standard Chartered halves long-term Bitcoin forecasts"
-    },
-    {
-     "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
-     "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-     "pubDate": "Fri, 04 Dec 2026 17:09:23 GMT",
-     "summary": "Prosecutors are seeking a prison term of five years for Bolton, who also served as U.S. ambassador to the United Nations.",
-     "source": "CNBC",
-     "zh": "John Bolton, former Trump advisor, set for sentencing for retaining defense info"
+     "title": "国际原子能机构：在联系俄罗斯对口机构后获得的信息显示 萨罗夫事件发生在“涉及非核爆炸物的实验工作”期间",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948146641.html",
+     "pubDate": "Sat, 05 Dec 2026 01:20:05 +0800",
+     "summary": "国际原子能机构：在联系俄罗斯对口机构后获得的信息显示，萨罗夫事件发生在“涉及非核爆炸物的实验工作”期间。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "国际原子能机构：在联系俄罗斯对口机构后获得的信息显示 萨罗夫事件发生在“涉及非核爆炸物的实验工作”期间"
     },
     {
      "title": "This hedge-fund manager says these two stocks could be the real AI play",
@@ -2312,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI will decimate jobs. But these two stocks could capitalize on a field that will grow thanks to the AI trade.",
      "source": "MarketWatch",
      "zh": "This hedge-fund manager says these two stocks could be the real AI play"
-    },
-    {
-     "title": "CFTC approves prediction market rule on event contracts seen as contrary to public interest",
-     "link": "https://seekingalpha.com/news/4679665-cftc-approves-prediction-market-rule-on-event-contracts-seen-as-contrary-to-public-interest?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 12:07:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "CFTC approves prediction market rule on event contracts seen as contrary to public interest"
     },
     {
      "title": "S&P 500 changes are coming. These companies are top picks to join the index.",
@@ -2368,14 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "“We live on a pension and Social Security, which is more than enough.”",
      "source": "MarketWatch",
      "zh": "‘We have $4,000 a month in interest we don’t even touch’: I’m 66 and financially secure. Why is it so hard to spend money?"
-    },
-    {
-     "title": "蕴力同行·浙江智造 链通未来",
-     "link": "http://www.eeo.com.cn/2026/1205/1113832.shtml",
-     "pubDate": "Sat, 05 Dec 2026 00:13:14 +0800",
-     "summary": "1",
-     "source": "经济观察网",
-     "zh": "蕴力同行·浙江智造 链通未来"
     },
     {
      "title": "Bitcoin flirts with breaking $50,000 mark after &apos;largest capitulation&apos; ever",
@@ -2440,46 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
      "source": "Financial Times",
      "zh": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat"
-    },
-    {
-     "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
-     "link": "https://wallstreetcn.com/articles/3787395",
-     "pubDate": "Fri, 04 Dec 2026 22:37:08 +0800",
-     "summary": "美国11月非农就业人数罕见下滑，劳动力市场走势在月度间的剧烈波动再度引发市场对就业前景的质疑。这份报告不仅大幅落后于华尔街预期，更令此前讨论美联储本月加息50个基点的预期几近落空。 根据美国劳工统计局（BLS）周五公布的数据， 11月非农就业人数减少6000人，不仅低于所有机构的预测值，更是继7月以来最差的单月就业表现。此前市场的普遍预测中值为新增9万人。 与此同时， 前两个月数据遭到大幅下修——9月就业人数由原报+6万人下修至+3000人，10月则由+16.5万人下修至+14.4万人，两个月合计下修7.8万人。 数据公布后，美国国债收益率和美元汇率双双走低，股指期货维持偏弱走势。这份报告可能",
-     "source": "华尔街见闻",
-     "zh": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低"
-    },
-    {
-     "title": "ECB to reuse European Payments Council standards for digital euro",
-     "link": "https://www.finextra.com/newsarticle/48856/ecb-to-reuse-european-payments-council-standards-for-digital-euro?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 04 Dec 2026 14:31:00 GMT",
-     "summary": "The European Central Bank and the European Payments Council have signed a Memorandum of Understanding to support the development of the digital euro by reusing existing QR-code and verification of payee (VoP) standards.",
-     "source": "Finextra",
-     "zh": "ECB to reuse European Payments Council standards for digital euro"
-    },
-    {
-     "title": "OCC clears banks to invest in fintech-focused VCs",
-     "link": "https://www.finextra.com/newsarticle/48855/occ-clears-banks-to-invest-in-fintech-focused-vcs?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 04 Dec 2026 14:17:00 GMT",
-     "summary": "The Office of the Comptroller of the Currency has given banks the authority to invest in fintech-focused venture capital funds.",
-     "source": "Finextra",
-     "zh": "OCC clears banks to invest in fintech-focused VCs"
-    },
-    {
-     "title": "英伟达盘前跌幅扩大至7%！报道：10-Q报告或再度延期，芯片最终流向披露成焦点",
-     "link": "https://wallstreetcn.com/articles/3787396",
-     "pubDate": "Fri, 04 Dec 2026 22:03:07 +0800",
-     "summary": "英伟达股价周五盘前跌幅扩大至7%，纳斯达克100指数期货跌超2%。市场对英伟达季度报告可能再次推迟提交的消息感到不安。 据Semafor记者Rohan Goswami援引知情人士报道，英伟达预计将推迟提交10-Q季度报告，具体原因尚不清楚。此前，市场原本预计该报告可能于周五提交。 这场波动几乎抹去了此前英伟达CEO黄仁勋回归相关消息推动股价上涨所带来的全部涨幅。投资者关注的焦点不仅是报告何时提交，更在于报告可能涉及哪些信息调整。 芯片最终流向成关注焦点，市场猜测披露内容或有变化 10-Q报告的一项重要内容是对公司终端市场的详细披露，即英伟达芯片最终流向哪些市场和客户。这使得报告延期引发了市场对",
-     "source": "华尔街见闻",
-     "zh": "英伟达盘前跌幅扩大至7%！报道：10-Q报告或再度延期，芯片最终流向披露成焦点"
-    },
-    {
-     "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-     "pubDate": "Fri, 04 Dec 2026 08:55:00 -0500",
-     "summary": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
-     "source": "SEC",
-     "zh": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 15:28:27",
+ "generated_at": "2026/12/4 15:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -305,6 +305,54 @@
      "zh": "iPhone Duo production issues prompt cuts to foldable OLED shipment forecasts"
     },
     {
+     "title": "Arm and Infinity Nikki partner on NSS",
+     "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 06:13:13 +0000",
+     "summary": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) to designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU […] The post Arm and Infinity Nikki partner on NSS appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Arm and Infinity Nikki partner on NSS"
+    },
+    {
+     "title": "Globalfoundries adds two process variants",
+     "link": "https://www.electronicsweekly.com/news/business/globalfoundries-adds-two-process-variants-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 06:12:11 +0000",
+     "summary": "GlobalFoundries hasxannounced two new platform additions to its industry-leading 55nm bipolar CMOS-DMOS (BCD) technology portfolio: a second-generation BCD platform (BCD Gen2) optimized for high-performance mixed-signal and power management applications, and […] The post Globalfoundries adds two pro",
+     "source": "Electronics Weekly",
+     "zh": "Globalfoundries adds two process variants"
+    },
+    {
+     "title": "China proposes regulation between humans and humanoid robots",
+     "link": "https://www.electronicsweekly.com/news/business/china-proposes-regulation-between-humans-and-humanoid-robots-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 06:10:21 +0000",
+     "summary": "Regulation of relationships between humanoid robots and humans has been proposed by China’s Information Ministry (MIIT) “The industry has long lacked a unified, rigorous set of ethical standards,” says MIIT, […] The post China proposes regulation between humans and humanoid robots appeared first on ",
+     "source": "Electronics Weekly",
+     "zh": "China proposes regulation between humans and humanoid robots"
+    },
+    {
+     "title": "Folding iPhone outselling folding Galaxy.",
+     "link": "https://www.electronicsweekly.com/news/business/folding-iphone-outselling-folding-galaxy-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 06:08:40 +0000",
+     "summary": "Samsung’s folding phones – the Galaxy Fold8 and Fold8 Ultra — outsold Apple’s iPhone Duo by 2% in the first three weeks of the Duo appearing on the market, but […] The post Folding iPhone outselling folding Galaxy. appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Folding iPhone outselling folding Galaxy."
+    },
+    {
+     "title": "SiPearl and Axelera launch server",
+     "link": "https://www.electronicsweekly.com/news/business/sipearl-and-axelera-launch-server-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 06:04:48 +0000",
+     "summary": "SiPearl, the Euro-CPU developer, and accelerator specialist Axelera AI, have launched a server combining their respective technologies. The first deliveries of the server will take place in a few days. […] The post SiPearl and Axelera launch server appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "SiPearl and Axelera launch server"
+    },
+    {
+     "title": "Seeking The Truth Or Seeking A Scalp?",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/democracy-and-standards/persecution-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 01:01:14 +0000",
+     "summary": "No country more than America knows the value of being a home for the persecuted. Teller, Fermi and von Neumann were among thousands of scientists who fled Europe in the […] The post Seeking The Truth Or Seeking A Scalp? appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Seeking The Truth Or Seeking A Scalp?"
+    },
+    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -447,54 +495,6 @@
      "summary": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid. The post Data Center Power Systems Become A Cybersecurity Battleground appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Data Center Power Systems Become A Cybersecurity Battleground"
-    },
-    {
-     "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-     "link": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
-     "pubDate": "Thu, 03 Dec 2026 08:01:51 +0000",
-     "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems"
-    },
-    {
-     "title": "Unikey Electronics: Simplifying Online Electronic Component Purchasing",
-     "link": "https://www.eetimes.com/unikey-electronics-simplifying-online-electronic-component-purchasing/",
-     "pubDate": "Wed, 02 Dec 2026 21:10:51 +0000",
-     "summary": "Explore how Unikey streamlines component buying with BOM tools, API ordering, technical alternatives, EDA links, and AI agents. The post Unikey Electronics: Simplifying Online Electronic Component Purchasing appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Unikey Electronics: Simplifying Online Electronic Component Purchasing"
-    },
-    {
-     "title": "Guerrilla RF announces proposed public offering",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/guerrillarf-021226.shtml",
-     "pubDate": "Wed, 2 Dec 2026 20:51:08 GMT",
-     "summary": "Guerrilla RF Inc (GRF) of Greensboro, NC, USA — which provides radio-frequency integrated circuits (RFICs) and monolithic microwave integrated circuits (MMICs) for wireless applications — says that it intends to offer and sell 2,500,000 shares of its common stock, par value $0.0001 per share, in an ",
-     "source": "Semiconductor Today",
-     "zh": "Guerrilla RF announces proposed public offering"
-    },
-    {
-     "title": "CTO Interview with Ilan Sever of Weebit Nano",
-     "link": "https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/",
-     "pubDate": "Wed, 02 Dec 2026 18:00:16 +0000",
-     "summary": "As Chief Memory Architect, Ilan has over 30 years of design & project-management expertise in the field of Non-Volatile-Memory, Semiconductor IP and SOC design. Prior to joining Weebit-Nano, Ilan served as the Memory-Group CTO and Subsidiary GM at Dolphin-Design, leading the development of numerous ",
-     "source": "SemiWiki",
-     "zh": "CTO Interview with Ilan Sever of Weebit Nano"
-    },
-    {
-     "title": "Z2RAM Targets Near-SRAM Speeds at Five Times the Density",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/376734-z2ram-targets-near-sram-speeds-at-five-times-the-density/",
-     "pubDate": "Wed, 02 Dec 2026 16:00:23 +0000",
-     "summary": "Startup Nagare Labs sees a role for its vertically stacked memory in data center accelerators and robots that process sensor data in real time. Nagare Labs is developing a memory that could give AI accelerators more fast storage without consuming more area on the processor’s logic layer. The Georgia",
-     "source": "SemiWiki",
-     "zh": "Z2RAM Targets Near-SRAM Speeds at Five Times the Density"
-    },
-    {
-     "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
-     "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
-     "pubDate": "Tue, 01 Dec 2026 14:00:01 +0000",
-     "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacki",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "Glenn Zorpette: The Editor Who Went to See for Himself"
     }
    ]
   },
@@ -1857,6 +1857,14 @@
      "zh": "卖了24亿的“屁股生意”，被年轻人捧到要上市"
     },
     {
+     "title": "Future of Software Is Open Source",
+     "link": "https://bexx.io/post/future-of-software-is-open-source/",
+     "pubDate": "Fri, 04 Dec 2026 06:34:56 +0000",
+     "summary": "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 4 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Future of Software Is Open Source"
+    },
+    {
      "title": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
      "link": "https://www.techmeme.com/261204/p4#a261204p4",
      "pubDate": "Fri, 04 Dec 2026 01:30:03 -0500",
@@ -1967,14 +1975,6 @@
      "summary": "茅台直面真实消费。",
      "source": "钛媒体",
      "zh": "挤掉黄牛之后，谁来接住茅台？"
-    },
-    {
-     "title": "地产老兵接棒凯悦大中华区，外资酒店为何偏爱跨界掌门？",
-     "link": "https://www.tmtpost.com/8228533.html",
-     "pubDate": "Fri, 04 Dec 2026 13:52:49 +0800",
-     "summary": "兼具资产思维与本土洞察的复合型管理者，将成为下一阶段市场竞争的重中之重。",
-     "source": "钛媒体",
-     "zh": "地产老兵接棒凯悦大中华区，外资酒店为何偏爱跨界掌门？"
     }
    ]
   },
@@ -2233,6 +2233,14 @@
    "total": 13,
    "items": [
     {
+     "title": "Lockheed Martin awarded $10.5M F-35 sustainment contract modification",
+     "link": "https://seekingalpha.com/news/4679404-lockheed-martin-awarded-105m-f-35-sustainment-contract-modification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 02:22:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lockheed Martin awarded $10.5M F-35 sustainment contract modification"
+    },
+    {
      "title": "Lockheed Martin wins $31.1M Navy order for submarine imaging systems",
      "link": "https://seekingalpha.com/news/4679405-lockheed-martin-wins-311m-navy-order-for-submarine-imaging-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 02:18:02 -0500",
@@ -2345,14 +2353,6 @@
      "zh": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison"
     },
     {
-     "title": "Bristol Myers Squibb opens $530M flagship R&D facility in San Diego",
-     "link": "https://seekingalpha.com/news/4679419-bristol-myers-squibb-opens-530m-flagship-r-and-d-facility-in-san-diego?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 01:17:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bristol Myers Squibb opens $530M flagship R&D facility in San Diego"
-    },
-    {
      "title": "2026年1—10月服务贸易保持较快增长",
      "link": "http://www.eeo.com.cn/2026/1204/1113094.shtml",
      "pubDate": "Fri, 04 Dec 2026 14:07:39 +0800",
@@ -2417,14 +2417,6 @@
      "zh": "特朗普态度转变称“有权撤回支持” 黄仁勋再次离职概率飙升"
     },
     {
-     "title": "做了十年机器人的傅盛，开始卖智能代步车",
-     "link": "http://www.eeo.com.cn/2026/1204/1113072.shtml",
-     "pubDate": "Fri, 04 Dec 2026 13:42:00 +0800",
-     "summary": "智能轮椅是今年智能硬件行业一个热门领域，这些产品价格都不低，均价在1万元以上。",
-     "source": "经济观察网",
-     "zh": "做了十年机器人的傅盛，开始卖智能代步车"
-    },
-    {
      "title": "国泰海通深度整合进行时：国际业务衔枚疾进、公募整合保持“静默”",
      "link": "https://wallstreetcn.com/articles/3787351",
      "pubDate": "Fri, 04 Dec 2026 13:34:51 +0800",
@@ -2471,6 +2463,14 @@
      "summary": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
      "source": "Financial Times",
      "zh": "The incredible inefficiency of global trade"
+    },
+    {
+     "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+     "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 02:34:00 GMT",
+     "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+     "source": "MarketWatch",
+     "zh": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut"
     }
    ]
   },

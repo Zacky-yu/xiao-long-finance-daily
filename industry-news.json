@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 11:31:54",
+ "generated_at": "2026/12/4 11:51:54",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+     "link": "https://www.qbitai.com/2026/12/514888.html",
+     "pubDate": "Fri, 04 Dec 2026 01:39:44 +0000",
+     "summary": "让认知与“感知行动”高效协作",
+     "source": "量子位",
+     "zh": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布"
+    },
     {
      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -153,12 +161,36 @@
      "zh": "Building for two complementary modes of AI work"
     },
     {
+     "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+     "link": "https://www.qbitai.com/2026/12/514860.html",
+     "pubDate": "Thu, 03 Dec 2026 13:41:53 +0000",
+     "summary": "",
+     "source": "量子位",
+     "zh": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破"
+    },
+    {
+     "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+     "link": "https://www.qbitai.com/2026/12/514845.html",
+     "pubDate": "Thu, 03 Dec 2026 13:39:44 +0000",
+     "summary": "奇点真的存在",
+     "source": "量子位",
+     "zh": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄"
+    },
+    {
      "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
      "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
      "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
      "summary": "Your favorite coding agent can do so much more with these 10 tools.",
      "source": "KDnuggets",
      "zh": "10 AI DevTools You’ll Wish You Discovered Earlier"
+    },
+    {
+     "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+     "link": "https://www.qbitai.com/2026/12/514773.html",
+     "pubDate": "Thu, 03 Dec 2026 12:28:22 +0000",
+     "summary": "小鹏图灵世界模型完成重要升级",
+     "source": "量子位",
+     "zh": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆"
     },
     {
      "title": "云计算大厂物理AI布局公开！自研AI芯片被世界模型用上，超百万台机器人部署经验开放",
@@ -175,6 +207,14 @@
      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
      "source": "OpenAI",
      "zh": "How we measure alignment"
+    },
+    {
+     "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
+     "link": "https://www.qbitai.com/2026/12/514731.html",
+     "pubDate": "Thu, 03 Dec 2026 11:41:19 +0000",
+     "summary": "配乐、音效、对话全拿捏",
+     "source": "量子位",
+     "zh": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…"
     },
     {
      "title": "钱比恨长久！阿尔特曼和马斯克握手言和，网友：一切为了算力？",
@@ -201,52 +241,12 @@
      "zh": "Pillsbury is rethinking access to its collective legal knowledge"
     },
     {
-     "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
-     "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
-     "pubDate": "Thu, 03 Dec 2026 06:50:44 +0000",
-     "summary": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's tests. The post Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL appeared first on M",
-     "source": "MarkTechPost",
-     "zh": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL"
-    },
-    {
-     "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-     "link": "https://www.qbitai.com/2026/12/514545.html",
-     "pubDate": "Thu, 03 Dec 2026 06:41:33 +0000",
-     "summary": "AI数据行业的游戏规则变了",
+     "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
+     "link": "https://www.qbitai.com/2026/12/514618.html",
+     "pubDate": "Thu, 03 Dec 2026 07:58:57 +0000",
+     "summary": "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官",
      "source": "量子位",
-     "zh": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”"
-    },
-    {
-     "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-     "link": "https://www.qbitai.com/2026/12/514540.html",
-     "pubDate": "Thu, 03 Dec 2026 06:05:26 +0000",
-     "summary": "魏牌迈向全动力布局",
-     "source": "量子位",
-     "zh": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km"
-    },
-    {
-     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-     "pubDate": "Thu, 03 Dec 2026 05:01:31 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
-    },
-    {
-     "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-     "link": "https://arxiv.org/abs/2612.02471",
-     "pubDate": "Thu, 03 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a ",
-     "source": "arXiv cs.AI",
-     "zh": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs"
-    },
-    {
-     "title": "A possible path towards intelligence",
-     "link": "https://arxiv.org/abs/2612.02533",
-     "pubDate": "Thu, 03 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase t",
-     "source": "arXiv cs.AI",
-     "zh": "A possible path towards intelligence"
+     "zh": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻"
     }
    ]
   },
@@ -697,12 +697,12 @@
      "zh": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for"
     },
     {
-     "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+     "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
      "pubDate": "Thu, 03 Dec 2026 21:58:21 +0000",
-     "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+     "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
      "source": "TechCrunch Transport",
-     "zh": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’"
+     "zh": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’"
     },
     {
      "title": "Chevy’s newest EV is an entry-level electric hatch called Joy [Images]",
@@ -832,6 +832,14 @@
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030",
+     "link": "https://www.energy-storage.news/philippines-regulator-sets-comprehensive-rules-for-energy-storage-as-nation-targets-65gwh-of-deployments-by-2030/",
+     "pubDate": "Fri, 04 Dec 2026 03:44:13 +0000",
+     "summary": "The Philippines now has its “first comprehensive rules” for energy storage in the electric power industry, governing licensing, connection, remuneration and operation.",
+     "source": "Energy Storage News",
+     "zh": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030"
+    },
     {
      "title": "Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode",
      "link": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/",
@@ -1063,14 +1071,6 @@
      "summary": "Cypress Creek Energy's Sundance project in Colorado has reached commercial operation, pairing 75MWac of PV with 50MW/200MWh of battery storage.",
      "source": "PV Tech",
      "zh": "Cypress Creek reaches commercial operation on 98MW Colorado solar-plus-storage project"
-    },
-    {
-     "title": "Floating solar could generate 6% more power in Central and South America",
-     "link": "https://www.pv-magazine.com/2026/12/03/floating-solar-could-generate-6-more-power-in-central-and-south-america/",
-     "pubDate": "Thu, 03 Dec 2026 12:15:00 +0000",
-     "summary": "A study of floating PV projects in Nicaragua, Honduras and Guyana finds that they could produce 5.6% to 6% more electricity than comparable land-based systems, with hydropower integration reducing investment costs in the Honduran case. The post Floating solar could generate 6% more power in Central ",
-     "source": "pv magazine",
-     "zh": "Floating solar could generate 6% more power in Central and South America"
     }
    ]
   },
@@ -1737,12 +1737,36 @@
    "total": 18,
    "items": [
     {
-     "title": "《主播女孩重度依赖》原班人马新作《Holy_Denpa_Girl.cult》公布，2028 年发售",
-     "link": "https://www.ithome.com/1/036/846.htm",
-     "pubDate": "Fri, 04 Dec 2026 03:27:14 GMT",
-     "summary": "IT之家 12 月 4 日消息，由《主播女孩重度依赖》（NEEDY GIRL OVERDOSE）原班人马 Haze Denki 企划并开发的经营游戏《 Holy_Denpa_Girl.cult 》现已正式公布，预计于 2028 年内登陆 PC（Steam）平台。 游戏故事发生在一座贫穷的小镇，当地存在一个名为「无貌之月」的小型异教组织。据称，该教派的少女教主受到与生俱来的诅咒，无法正常入睡，并且将在年满 18 岁时迎来死亡。 玩家需要辅佐这名少女教主，不断扩大教团的影响力，同时推动小镇发展，并在接下来的三年时间里设法复活邪神「爬行混沌」，最终让整个世界陷入天翻地覆的混乱之中。 游戏图赏：",
-     "source": "IT之家",
-     "zh": "《主播女孩重度依赖》原班人马新作《Holy_Denpa_Girl.cult》公布，2028 年发售"
+     "title": "趋动科技王鲲：虚拟一张卡，探索GPU超卖的边界",
+     "link": "https://www.tmtpost.com/8228438.html",
+     "pubDate": "Fri, 04 Dec 2026 11:42:22 +0800",
+     "summary": "“针对时间维度上的浪费问题，民航业早已有成熟的应对方式：超卖”",
+     "source": "钛媒体",
+     "zh": "趋动科技王鲲：虚拟一张卡，探索GPU超卖的边界"
+    },
+    {
+     "title": "Jumia 沙特站素材本地化后点击率反降，中东买家到底吃什么内容？",
+     "link": "https://www.baijing.cn/question/639152",
+     "pubDate": "Fri, 04 Dec 2026 03:40:22 +0000",
+     "summary": "我们做消费电子配件，主推充电宝和车载支架，团队 6 人，去年底开始铺 Jumia 沙特和阿联酋两个站，目前月销刚过 3 万美元。产品图一开始直接用了国内拍的棚拍图，白底加参数标签，沙特站点击率只有 0.8% 左右。后来找本地摄影师重拍，加了穿白袍的模特手持场景，文案换成阿拉伯语加英文双语，结果点击率反而掉到 0.5%，加购率也没起来。我们试过调整主图顺序、换价格标签样式、把参数图挪到第二张，都没什么改善。现在卡在不知道该按沙特本地审美重做整套素材，还是先小批量测阿联酋站的反应再决定投入。想问问在中东做 Jumia 的同行，判断一套素材能不能在沙特跑起来，你们看的是哪几个具体指标？",
+     "source": "白鲸出海",
+     "zh": "Jumia 沙特站素材本地化后点击率反降，中东买家到底吃什么内容？"
+    },
+    {
+     "title": "韩国股市巨震",
+     "link": "https://www.huxiu.com/article/4910860.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 11:38:59 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：卞纯 周五，韩国股市再现大幅震荡，盘中一度大涨站上技术性牛市门槛，在短短七个交易日内反弹超20%。 截至发稿，Kospi指数已经由涨转跌，下跌0.38%，失守5500点；盘中最高触及5682.55点，涨幅接近3%，较11月25日的近期收盘低位（4697.51点）上涨约21%。 此前一天，KOSPI收报5518.27点，一个月来首次收于5500点上方，为连续6个交易日上涨。 权重股方面，截至发稿，SK海力士大涨4.11%，三星电子上涨2.74%，这两只股票盘中涨幅最高分别达逾7%和近5%。 迈向技术性牛市标志着韩国股市在动荡一年中的最新转折。此前，随着市场对",
+     "source": "虎嗅",
+     "zh": "韩国股市巨震"
+    },
+    {
+     "title": "中国地铁，迎来新一轮涨价潮？",
+     "link": "https://www.huxiu.com/article/4910852.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 11:27:13 +0800",
+     "summary": "本文来自微信公众号： 高恒说 ，作者：高恒说 时隔21年，上海地铁涨价了。 12月1日起，上海正式实施新的轨道交通票价机制。按照官方测算，计入配套优惠措施后，平均每人次票价预计上涨21.3%。此前，昆明、重庆已相继调整沿用了十几年甚至二十年的地铁票价机制，广州也将地铁票价机制优化列入今年的重大行政决策事项。 与过去不同的是，此次上海不仅提高了票价，还建立了与人工费用、电价、物价水平及线网负荷强度等因素挂钩的动态调价机制。 过去二十多年，中国建起了规模庞大的地铁网络。当一条条线路从规划图走进现实，建设之外，一笔长期的运营账也摆在了各个城市面前。 过去，各地更多关心的是地铁怎么建、建多少；如今，越",
+     "source": "虎嗅",
+     "zh": "中国地铁，迎来新一轮涨价潮？"
     },
     {
      "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
@@ -1759,6 +1783,14 @@
      "summary": "IT之家 12 月 4 日消息，CORSAIR（海盗船）现已推出导热膏新品 TM40。该 TIM（热界面材料）是一款氧化锌基硅脂， 采用不导电、不腐蚀的配方 。 TM40 适用于风冷和液冷，支持桌面和移动端平台的 CPU / GPU。其温升表现优于此前的 TM30；膏体顺滑易延展，仅需较低压力即可形成薄而均匀的涂层；同时具备长期稳定性，抗干裂。 海盗船以 3g 装的形式售卖 TM40 导热膏， 定价为 7 .99 美元 （IT之家注：现汇率约合 53.3 元人民币） 。",
      "source": "IT之家",
      "zh": "海盗船推出 TM40 导热膏：氧化锌基硅脂，适用于风冷和液冷"
+    },
+    {
+     "title": "算力围城里的极限工程：MiniMax把2.74万亿参数搬上了昇腾",
+     "link": "https://www.tmtpost.com/8228490.html",
+     "pubDate": "Fri, 04 Dec 2026 11:21:43 +0800",
+     "summary": "股价一周区间涨幅超过55%。",
+     "source": "钛媒体",
+     "zh": "算力围城里的极限工程：MiniMax把2.74万亿参数搬上了昇腾"
     },
     {
      "title": "华为智选车产品总监彭磊：享界 G9 本周达成第 10000 辆新车下线",
@@ -1807,6 +1839,14 @@
      "summary": "IT之家 12 月 4 日消息，GOG 平台现已开启冒险游戏《Overclocked：A History of Violence》免费领取活动， 玩家可以在北京时间 12 月 5 日晚上 22 点前领取 ，IT之家附游戏商品页（ https://www.gog.com/en/game/overclocked_a_history_of_violence ）。 《Overclocked: A History of Violence》最早于 2008 年 4 月 7 日发售，采用点击式操作玩法，玩家需要探索场景、寻找线索，并通过与不同角色互动推动剧情发展。游戏共包含 45 个不同地点，场景采用预渲染",
      "source": "IT之家",
      "zh": "GOG 平台喜加一：冒险游戏《Overclocked：A History of Violence》免费领"
+    },
+    {
+     "title": "GPT-6.2 市场反响平平，曝 OpenAI 今年 Q4 营收未能跟上内部目标",
+     "link": "https://www.ithome.com/1/036/840.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:13:08 GMT",
+     "summary": "IT之家 12 月 4 日消息，《华尔街日报》今天（4 日）上午援引知情人士消息称，OpenAI 第四季度营收未能跟上内部目标，进一步加大了公司在未来可能上市前改善财务状况的压力。 知情人士透露，自第三季度末以来，OpenAI 的 销售额增长乏力 ，很大程度上受到最新模型 GPT-6.2 推出后市场反响平平的影响。截至 11 月底，OpenAI 的年化营收指标为 500 亿美元 （IT之家注：现汇率约合 3,336.75 亿元人民币） ，与两个月前基本持平。 此前彭博社消息称，OpenAI 第三季度营收 首次达到 100 亿美元 （现汇率约合 667.35 亿元人民币） ，环比增长近 50%，",
+     "source": "IT之家",
+     "zh": "GPT-6.2 市场反响平平，曝 OpenAI 今年 Q4 营收未能跟上内部目标"
     },
     {
      "title": "AI安全进入下半场，如何管住Agent？",
@@ -1881,22 +1921,6 @@
      "zh": "傲拓科技，一手好牌不好打"
     },
     {
-     "title": "1.35亿赌鲜啤，品渥食品不甘只做“搬运工”",
-     "link": "https://www.tmtpost.com/8228206.html",
-     "pubDate": "Fri, 04 Dec 2026 10:43:00 +0800",
-     "summary": "苦寻第二增长曲线。",
-     "source": "钛媒体",
-     "zh": "1.35亿赌鲜啤，品渥食品不甘只做“搬运工”"
-    },
-    {
-     "title": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？",
-     "link": "https://www.tmtpost.com/8228197.html",
-     "pubDate": "Fri, 04 Dec 2026 10:40:00 +0800",
-     "summary": "开源与否不再是一个简单的商业决策。",
-     "source": "钛媒体",
-     "zh": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？"
-    },
-    {
      "title": "又一个大师进去了",
      "link": "https://www.huxiu.com/article/4910813.html?f=rss",
      "pubDate": "Fri, 04 Dec 2026 10:39:39 +0800",
@@ -1921,22 +1945,6 @@
      "zh": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq&apos;s annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)"
     },
     {
-     "title": "箭回来了，运力还没回来 | 商业航天",
-     "link": "https://www.huxiu.com/article/4910826.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 10:20:24 +0800",
-     "summary": "本文来自微信公众号： 青萍见 ，作者：shushuhn，原文标题：《箭回来了，运力还没回来 | 商业航天》 2026年就要过去了。这一年，长征十号乙在海南完成全球首次海上网系回收，朱雀三号遥二在甘肃民勤实现国内首次入轨级一子级陆地垂直回收——四十天，两条技术路线，两次成功，是中国商业航天分量最重的突破之一。 但把时间拨到12月，问一家星座运营商明年的星能不能按时打上去，答案大概率还是：排期没定，报价没出，不敢下注。不是没有箭可打——一次性火箭还在扩产、境外运力也还是选项；买不到的，是一份能放心下注的排期、报价和标准。 先说一句公道话：回收不是没用的里程碑，它是长期节拍器的底座——不解决箭体复用",
-     "source": "虎嗅",
-     "zh": "箭回来了，运力还没回来 | 商业航天"
-    },
-    {
-     "title": "日本想把老年人门槛提至70或75岁，有用吗？",
-     "link": "https://www.huxiu.com/article/4910615.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 10:19:05 +0800",
-     "summary": "本文由虎嗅旗下健康与抗衰公众号&ldquo;九叶刀研究&rdquo;首发，全文约3000字。封面图由AI生成。 日本打算重新定义老年人的门槛。 11月27日，日本自民党的人口战略部完成了《人口战略建议案》 （人口戦略の提言案） ，该议案提出，为了应对日本国内少子化和老龄化带来的社会经济问题，建议将老年人的年龄标准调整为70岁或75岁。议案已于12月2日提交日本政府，并公开了全文。 [1] 那么，日本为什么要修改老年人年龄标准？这个提案能不能通过？会造成多大影响？ 不断被重新定义的老年人 翻阅资料和历史，我们会发现，其实日本国内对老年人并无统一定义。 65岁成为老年人的年龄分界线，始于1956年",
-     "source": "虎嗅",
-     "zh": "日本想把老年人门槛提至70或75岁，有用吗？"
-    },
-    {
      "title": "M-Pesa 收款对接后，肯尼亚用户为什么在支付页流失这么高？",
      "link": "https://www.baijing.cn/question/639148",
      "pubDate": "Fri, 04 Dec 2026 02:16:48 +0000",
@@ -1948,7 +1956,7 @@
      "title": "Qwen4-35B-A3B",
      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
      "pubDate": "Fri, 04 Dec 2026 02:12:12 +0000",
-     "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 150 # Comments: 26",
+     "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 192 # Comments: 34",
      "source": "Hacker News",
      "zh": "Qwen4-35B-A3B"
     },
@@ -1967,14 +1975,6 @@
      "summary": "Rohan Goswami / Semafor : Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn't ask him to leave &nbsp; &mdash;&nbsp; Nvidia CEO Jensen Huang told senators Tuesday that he submitted his resignation of his own voli",
      "source": "Techmeme",
      "zh": "Sources: at least one Nvidia director urged Jensen Huang to resign in November or face possible firing; Huang told Congress the board didn&apos;t ask him to leave (Rohan Goswami/Semafor)"
-    },
-    {
-     "title": "Source: the White House&apos;s AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)",
-     "link": "https://www.techmeme.com/261203/p65#a261203p65",
-     "pubDate": "Thu, 03 Dec 2026 20:20:05 -0500",
-     "summary": "Ashley Gold / Semafor : Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors &nbsp; &mdash;&nbsp; THE SCOOP&nbsp; &mdash;&nbsp; The Trump administration's AI task force chairs agreed on Thursda",
-     "source": "Techmeme",
-     "zh": "Source: the White House&apos;s AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)"
     }
    ]
   },
@@ -2233,52 +2233,20 @@
    "total": 13,
    "items": [
     {
-     "title": "深成指、创业板指均跌逾2% 全市场下跌个股超5100只",
-     "link": "http://stock.eastmoney.com/news/11215,202612043947521287.html",
-     "pubDate": "Fri, 04 Dec 2026 11:22:41 +0800",
-     "summary": "12月4日上午，深证成指跌逾2%，上证指数跌1.16%，创业板指跌2.53%。沪深京三市下跌个股超5100只。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "深成指、创业板指均跌逾2% 全市场下跌个股超5100只"
+     "title": "部门都在上AI，为什么整体协同反而更难了？",
+     "link": "http://www.eeo.com.cn/2026/1204/1112759.shtml",
+     "pubDate": "Fri, 04 Dec 2026 11:39:29 +0800",
+     "summary": "这是“共生课堂”关于协同共生论的第五篇。前四篇我们学习了“企业无法再独立”“协同共生效应”“组织外共生”“价值重构”。今天，我们将聚焦《协同共生论》第五章的核心概念——SDAP管理模型，重点探讨其中的第一个要素：场景（Scene）。理解这一概念，我们才能明白为什么各部门都在上AI、公司整体协同反而更难了，以及如何让AI服务于组织整体而非部门孤岛。",
+     "source": "经济观察网",
+     "zh": "部门都在上AI，为什么整体协同反而更难了？"
     },
     {
-     "title": "OpenAI营收不及内部目标引发AI股担忧，美股期货下跌",
-     "link": "http://finance.eastmoney.com/news/1351,202612043947517368.html",
-     "pubDate": "Fri, 04 Dec 2026 11:20:29 +0800",
-     "summary": "据《华尔街日报》周四晚间援引知情人士报道，OpenAI11月份的营收折合年化运行率约为500亿美元，与9月份大致持平。一名知情人士称，这一数字比该公司内部目标低20%。这一消息引发了市场对OpenAI需求状况的担忧，进而使外界对其巨额支出承诺，以及在芯片、AI算力等领域的投资计划产生疑问。这篇报道还可能给OpenAI的上市计划带来阻碍。上市融资原本有望在该公司近期融资遇挫后，为ChatGPT补充资金。受此影响，道指 期货 下跌0.3%，标普500指数 期货 跌幅一度扩大至1%，纳指 期货 跌幅一度扩大至1.6%。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "OpenAI营收不及内部目标引发AI股担忧，美股期货下跌"
-    },
-    {
-     "title": "化工板块回调，资金逢低关注化工ETF国泰（516220）",
-     "link": "http://stock.eastmoney.com/news/11622,202612043947520510.html",
-     "pubDate": "Fri, 04 Dec 2026 11:20:27 +0800",
-     "summary": "12月4日，A股市场主要指数集体走弱。在市场整体调整的背景下，周期性的化工板块也出现回调，化工ETF国泰（516220）所跟踪的中证细分化工产业主题指数下跌2.51%。 尽管板块短期承压，但资金流向显示出不同信号。根据最新数据，化工ETF国泰（516220）在上一交易日，即12月3日，逆市获得370.61万元的资金净流入。这或表明部分投资者认可当前化工板块的长期价值，并选择在调整期间进行布局。 公开资料显示，化工ETF国泰（516220）紧密跟踪中证细分化工产业主题指数。该指数旨在从化工细分产业中，挑选出规模较大、流动性好的龙头上市公司作为样本，以全面反映化工细分领域的整体市场表现。 从投资价",
-     "source": "东方财富股票",
-     "zh": "化工板块回调，资金逢低关注化工ETF国泰（516220）"
-    },
-    {
-     "title": "沪深300指数下跌1%至4019.02点",
-     "link": "http://stock.eastmoney.com/news/11215,202612043947520771.html",
-     "pubDate": "Fri, 04 Dec 2026 11:19:58 +0800",
-     "summary": "每经AI快讯，12月4日，沪深300指数下跌1%至4019.02点。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "沪深300指数下跌1%至4019.02点"
-    },
-    {
-     "title": "韩国KOSPI指数跌2%，此前一度涨3%",
-     "link": "http://stock.eastmoney.com/news/1439,202612043947520393.html",
-     "pubDate": "Fri, 04 Dec 2026 11:19:58 +0800",
-     "summary": "每经AI快讯，12月4日，韩国KOSPI指数跌2%，报5407.11点，此前一度涨3%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "韩国KOSPI指数跌2%，此前一度涨3%"
-    },
-    {
-     "title": "现货黄金失守3700美元/盎司",
-     "link": "http://finance.eastmoney.com/news/11253,202612043947520612.html",
-     "pubDate": "Fri, 04 Dec 2026 11:19:37 +0800",
-     "summary": "12月4日，现货黄金失守3700美元/盎司，日内跌0.88%。同花顺黄金现货价格报793.0元/克，现跌1.04%。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "现货黄金失守3700美元/盎司"
+     "title": "主体性成长指南｜ 05“我没办法”与自我妨碍",
+     "link": "http://www.eeo.com.cn/2026/1204/1112741.shtml",
+     "pubDate": "Fri, 04 Dec 2026 11:34:05 +0800",
+     "summary": "心理学管这叫自我妨碍——怕搞砸丢人，就先给自己使个绊子，好让失败有地方赖。",
+     "source": "经济观察网",
+     "zh": "主体性成长指南｜ 05“我没办法”与自我妨碍"
     },
     {
      "title": "今年前11个月全国新开国际航空货运航线156条",
@@ -2353,28 +2321,12 @@
      "zh": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut"
     },
     {
-     "title": "白酒板块集体反弹 贵州茅台收复1500元创近10个月新高",
-     "link": "http://finance.eastmoney.com/news/1345,202612043947486436.html",
-     "pubDate": "Fri, 04 Dec 2026 10:23:20 +0800",
-     "summary": "白酒 板块盘中集体反弹， 贵州茅台 股价收复1500元，创近10个月新高， 金徽酒 、 天佑德酒 、 迎驾贡酒 、 古井贡酒 、 山西汾酒 涨超4%。消息面上，四川省商务厅开启2026川酒消费券发放平台公开遴选工作，推出省级专项促消费政策，瞄准年末 白酒 消费旺季，意在拉动终端动销、缓解渠道库存压力。 相关报道 新规落地！白酒行业将重新洗牌？ 12月1日，国家市场监督管理总局发布的《食品委托生产监督管理办法》（以下简称《办法》）正式实施。伴随着这一新规的落地， 白酒 行业“贴牌”产业链游戏规则也将改写。 南都湾财社记者注意到，整部办法一共30条，包括“预包装食品的标签上，应在紧邻位置标注委托方",
-     "source": "东方财富资讯",
-     "zh": "白酒板块集体反弹 贵州茅台收复1500元创近10个月新高"
-    },
-    {
      "title": "Docusign forecasts FY2027 ARR growth of 9.0%-9.25% while targeting IAM at 19%-20% of ARR exiting Q4",
      "link": "https://seekingalpha.com/news/4679393-docusign-forecasts-fy2027-arr-growth-of-9_0-percentminus-9_25-percent-while-targeting-iam-at?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 03 Dec 2026 21:22:30 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Docusign forecasts FY2027 ARR growth of 9.0%-9.25% while targeting IAM at 19%-20% of ARR exiting Q4"
-    },
-    {
-     "title": "黄金5000美元何时“兑现”？美银：明年仍充满挑战 需等利率拐点确认！",
-     "link": "http://finance.eastmoney.com/news/1344,202612043947486296.html",
-     "pubDate": "Fri, 04 Dec 2026 10:21:02 +0800",
-     "summary": "黄金 市场仍然受到长期看涨基本面的良好支撑。然而，据 美国银行 称，这种 贵金属 在 2027 年的开局仍然充满挑战，投资者可能要等到明年年底甚至 2028 年，才能看到金价回升至每盎司 5000 美元。 在周四该行2027年金属和矿业展望发布会上，金属研究主管Michael Widmer表示， 在美联储结束货币政策紧缩周期之前， 黄金 将难以获得持续的上涨动力。 美银在其2027年官方展望中，将 黄金 平均价格预期下调至每盎司4438美元，较此前预测的每盎司4813美元下降7.8%。但该行对2028年依然持更为乐观的态度，将平均价格预期上调20%至每盎司5250美元。 Widmer解释说，尽",
-     "source": "东方财富资讯",
-     "zh": "黄金5000美元何时“兑现”？美银：明年仍充满挑战 需等利率拐点确认！"
     },
     {
      "title": "首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”",
@@ -2401,14 +2353,6 @@
      "zh": "SentinelOne forecasts FY 2027 revenue of ~$1.209B while raising operating income outlook to ~$132M"
     },
     {
-     "title": "算力网建设升温 建筑央企竞逐“六张网”第二增长曲线",
-     "link": "http://stock.eastmoney.com/news/11219,202612043947476018.html",
-     "pubDate": "Fri, 04 Dec 2026 09:59:00 +0800",
-     "summary": "在 人工智能 产业快速发展、能源结构加速转型背景下，算力基础设施正成为新一轮基建投资的重要方向。 在近日举办的“建筑类上市公司高质量发展会议”上， 中国建筑 、 中国中铁 、 中国铁建 、 中国交建 、 中国电建 、 中国能建 、 中国中冶 、 中国化学 等央企围绕国家“六张网”建设，分享了业务布局和发展规划。从各家企业分享的信息来看，算力网、新型电网和水网已成为当前布局的重点，城市 地下管网 、 物流 网等领域也在加快释放业务增量。 国家“十五五”规划纲要明确提出，加强水网、新型电网、算力网、新一代 通信 网、城市 地下管网 、 物流 网规划建设。对于建筑央企而言，“六张网”不仅意味着新的基",
-     "source": "东方财富资讯",
-     "zh": "算力网建设升温 建筑央企竞逐“六张网”第二增长曲线"
-    },
-    {
      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
      "pubDate": "Fri, 04 Dec 2026 01:57:58 GMT",
@@ -2423,14 +2367,6 @@
      "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
      "source": "CNBC",
      "zh": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
-    },
-    {
-     "title": "币圈“量子末日”有多危险？若大限来临 1/3流通比特币可能被盗！",
-     "link": "http://finance.eastmoney.com/news/1354,202612043947470434.html",
-     "pubDate": "Fri, 04 Dec 2026 09:47:00 +0800",
-     "summary": "要透视本周席卷加密货币市场的恐慌情绪，其实不妨先看一个关键数字：如果量子 计算机 最终强大到足以破解当今的加密技术，那么流通中的比特币中约有 三分之一 可能会面临被盗的风险。 链上数据服务商Glassnode称，目前全球约有720万枚比特币存放在公钥已直接暴露在 区块链 上的地址中。 正常情况下，比特币持有者凭借相对应的私钥(实质上相当于一组高度复杂的数字密码)来掌控资产。然而，一台性能足够强大的量子 计算机 在理论上可以由公开的公钥反推出私钥，进而使攻击者得以盗刷转移这些比特币。 庆幸的是，目前尚不存在此类机器，也没有证据表明近期 人工智能 领域的进展已使此类攻击成为可能。 然而，这一潜在风",
-     "source": "东方财富资讯",
-     "zh": "币圈“量子末日”有多危险？若大限来临 1/3流通比特币可能被盗！"
     },
     {
      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
@@ -2457,20 +2393,84 @@
      "zh": "七天反弹20%！韩股进入技术性牛市"
     },
     {
-     "title": "高温超导领域有新突破！融资客提前盯上这些票(名单)",
-     "link": "http://finance.eastmoney.com/news/11822,202612043947457260.html",
-     "pubDate": "Fri, 04 Dec 2026 09:41:28 +0800",
-     "summary": "我国科研团队在无限层 铜 氧化物中首次实现双向掺杂超导，成果登上《自然》。机构认为，超导产业化正从示范工程走向规模化验证， 可控核聚变 与 电力 需求共振打开长期空间。 双向掺杂超导首次实现 据南方科技大学消息，由中国科学院院士薛其坤、南方科技大学副教授陈卓昱共同领衔的联合研究团队，在结构最简洁的无限层 铜 基氧化物材料中实现了 电子 掺杂与空穴掺杂的超导电性，绘制出双向掺杂的超导相图，并直接观测到 铜 氧面的关键 电子 结构。相关研究成果于12月1日发表在国际期刊《自然》上。 据悉，该成果使“直接操纵并探测纯净铜氧面”这一国际物理学界三十多年的梦想成为现实，为破解高温超导机理提供了前所未有的",
-     "source": "东方财富资讯",
-     "zh": "高温超导领域有新突破！融资客提前盯上这些票(名单)"
+     "title": "Veeva outlines IQVIA rollout to move “all new studies” live in May as Falcon pipeline builds around “7-figure deals”",
+     "link": "https://seekingalpha.com/news/4679391-veeva-outlines-iqvia-rollout-to-move-all-new-studies-live-in-may-as-falcon-pipeline-builds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 20:32:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Veeva outlines IQVIA rollout to move “all new studies” live in May as Falcon pipeline builds around “7-figure deals”"
     },
     {
-     "title": "AI引爆“千年虫2.0” 向后量子密码迁移将催生哪些需求？",
-     "link": "http://stock.eastmoney.com/news/11134,202612043947458326.html",
-     "pubDate": "Fri, 04 Dec 2026 09:40:41 +0800",
-     "summary": "今日早盘，A股 网络安全 、 量子科技 概念大幅高开 ， 格尔软件 、 吉大正元 走出5天4板， 神州信息 、 电科网安 、 大唐电信 一字涨停， 三未信安 、 科大国创 、 国盾量子 涨超9%。 昨晚美股已经“涨”声如潮。当地时间12月3日（周四）， 美股量子计算、 网络安全 板块走强 ， Quantum X Labs涨超108% ，Arqit Quantum涨超39%，Quantinuum涨超27%，IonQ涨超6%，D-Wave Quantum涨超6%，Cloudflare涨超10%， 派拓网络 涨超10%。 Quantum X Labs涨超108% 另一边加密货币概念股出现明显回调，S",
-     "source": "东方财富资讯",
-     "zh": "AI引爆“千年虫2.0” 向后量子密码迁移将催生哪些需求？"
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 01:30:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
+    },
+    {
+     "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
+     "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 01:02:35 GMT",
+     "summary": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
+     "source": "Financial Times",
+     "zh": "Six crucial moments from Nvidia chief Huang’s Senate testimony"
+    },
+    {
+     "title": "Ulta Beauty projects fiscal 2026 EPS of $29.05-$29.25 as it raises sales outlook to about $13.4B",
+     "link": "https://seekingalpha.com/news/4679390-ulta-beauty-projects-fiscal-2026-eps-of-29_05-29_25-as-it-raises-sales-outlook-to-about-13_4b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 20:02:35 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ulta Beauty projects fiscal 2026 EPS of $29.05-$29.25 as it raises sales outlook to about $13.4B"
+    },
+    {
+     "title": "Oil futures fall as focus returns to global glut, rising U.S. inventories",
+     "link": "https://seekingalpha.com/news/4679388-oil-futures-fall-as-focus-returns-to-global-glut-rising-us-inventories?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 19:50:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Oil futures fall as focus returns to global glut, rising U.S. inventories"
+    },
+    {
+     "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+     "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 00:17:00 GMT",
+     "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is."
+    },
+    {
+     "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+     "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 00:15:31 GMT",
+     "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
+     "source": "Financial Times",
+     "zh": "OpenAI and Anthropic disclosures triggered US encryption warning"
+    },
+    {
+     "title": "Fed finalises rule for FedNow cross-border payments",
+     "link": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Fri, 04 Dec 2026 00:01:00 GMT",
+     "summary": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
+     "source": "Finextra",
+     "zh": "Fed finalises rule for FedNow cross-border payments"
+    },
+    {
+     "title": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;",
+     "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+     "pubDate": "Thu, 03 Dec 2026 23:47:56 GMT",
+     "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+     "source": "CNBC",
+     "zh": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;"
+    },
+    {
+     "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+     "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+     "pubDate": "Thu, 03 Dec 2026 23:23:00 GMT",
+     "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+     "source": "MarketWatch",
+     "zh": "Tesla’s annual meeting covers everything under the sun — except what investors care about most"
     }
    ]
   },

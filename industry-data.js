@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 06:32:03",
+ "generated_at": "2026/12/5 06:52:04",
  "recent_days": 7,
  "industries": [
   {
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Colorado’s largest solar farm is now online",
+     "link": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
+     "pubDate": "Fri, 04 Dec 2026 22:34:56 +0000",
+     "summary": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…",
+     "source": "Electrek",
+     "zh": "Colorado’s largest solar farm is now online"
+    },
+    {
      "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
      "link": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
      "pubDate": "Fri, 04 Dec 2026 21:58:04 +0000",
@@ -688,14 +696,6 @@ window.INDUSTRY_DATA = {
      "summary": "Elon Musk admitted at Tesla’s annual shareholder meeting that the self-driving computer in roughly 4 million Tesla vehicles, Hardware 3 (HW3), has a hardware bug. He said a flaw in third-party IP on the chip cuts its effective memory bandwidth to about an eighth of AI4’s, when it was designed to be ",
      "source": "Electrek",
      "zh": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip"
-    },
-    {
-     "title": "Ryvid is teasing a mysterious new low-cost electric motorcycle called the Remix",
-     "link": "https://electrek.co/2026/12/04/ryvid-is-teasing-a-mysterious-new-low-cost-electric-motorcycle-called-the-remix/",
-     "pubDate": "Fri, 04 Dec 2026 16:36:42 +0000",
-     "summary": "Electric motorcycle maker Ryvid appears to be getting ready to reveal its next model, and while the company isn’t saying much yet, the clues surrounding the mysterious new Ryvid Remix are starting to pile up. more…",
-     "source": "Electrek",
-     "zh": "Ryvid is teasing a mysterious new low-cost electric motorcycle called the Remix"
     },
     {
      "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
@@ -1805,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Post-Quantum GitHub SSH",
      "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
      "pubDate": "Fri, 04 Dec 2026 21:29:43 +0000",
-     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 9 # Comments: 1",
      "source": "Hacker News",
      "zh": "Post-Quantum GitHub SSH"
     },
@@ -1813,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
      "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
-     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 88 # Comments: 25",
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 117 # Comments: 37",
      "source": "Hacker News",
      "zh": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken"
     },
@@ -1861,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Minimax M4 Benchmarks on Artificial Analysis",
      "link": "https://artificialanalysis.ai/models/minimax-m4",
      "pubDate": "Fri, 04 Dec 2026 20:35:27 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 12 # Comments: 3",
+     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 14 # Comments: 4",
      "source": "Hacker News",
      "zh": "Minimax M4 Benchmarks on Artificial Analysis"
     },
@@ -1893,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "C64 3D first person game written in assembly by an LLM",
      "link": "https://github.com/needlestack/lest-c64",
      "pubDate": "Fri, 04 Dec 2026 19:33:25 +0000",
-     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 71 # Comments: 23",
+     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 76 # Comments: 27",
      "source": "Hacker News",
      "zh": "C64 3D first person game written in assembly by an LLM"
     },
@@ -1901,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Measuring model capabilities for pacing the frontier",
      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
      "pubDate": "Fri, 04 Dec 2026 19:32:35 +0000",
-     "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 77 # Comments: 32",
+     "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 84 # Comments: 35",
      "source": "Hacker News",
      "zh": "Measuring model capabilities for pacing the frontier"
     },
@@ -1993,6 +1993,30 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google AI Ultra users cry foul over 40% cut to usage limits",
+     "link": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/",
+     "pubDate": "Fri, 04 Dec 2026 22:40:20 +0000",
+     "summary": "Google appears to have quietly reduced Gemini usage limits for AI Ultra subscribers.",
+     "source": "Android Authority",
+     "zh": "Google AI Ultra users cry foul over 40% cut to usage limits"
+    },
+    {
+     "title": "Pixelated 128: An exhaustive look at Google’s Pixel Tag",
+     "link": "https://9to5google.com/2026/12/04/pixelated-128-an-exhaustive-look-at-googles-pixel-tag/",
+     "pubDate": "Fri, 04 Dec 2026 22:30:00 +0000",
+     "summary": "Welcome to Pixelated episode 128. This week, with Damien back from his Spanish getaway, he joins Abner and Will to take an exhaustive look at Google’s new tracker, the Pixel Tag. Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro fo",
+     "source": "9to5Google",
+     "zh": "Pixelated 128: An exhaustive look at Google’s Pixel Tag"
+    },
+    {
+     "title": "Here's why iPhone 18 production keeps getting delayed",
+     "link": "https://www.gsmarena.com/heres_why_iphone_18_production_keeps_getting_delayed-news-75779.php",
+     "pubDate": "Fri, 04 Dec 2026 23:28:02 +0100",
+     "summary": "Back in late November, a tipster on Weibo said mass production of the iPhone 18 and iPhone 18e had been pushed back to around New Year's Day. Today the same tipster says rising memory prices and some decisions by Apple's new CEO, John Ternus, have hit the standard model harder than expected. He says",
+     "source": "GSMArena",
+     "zh": "Here's why iPhone 18 production keeps getting delayed"
+    },
     {
      "title": "Paramount sued for allegedly failing to protect employees from a data breach",
      "link": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
@@ -2162,14 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "Friday’s best Android app deals and freebies: Knight Bewitched, Northgard, Don’t Starve, more"
     },
     {
-     "title": "Save to Spotify could soon support sharing your imports with other users",
-     "link": "https://www.androidauthority.com/save-to-spotify-sharing-3743079/",
-     "pubDate": "Fri, 04 Dec 2026 18:53:38 +0000",
-     "summary": "But will it ever support music uploads?",
-     "source": "Android Authority",
-     "zh": "Save to Spotify could soon support sharing your imports with other users"
-    },
-    {
      "title": "Ricoh has a warning for anyone looking to hack its cameras",
      "link": "https://www.dpreview.com/news/ricoh-has-a-warning-for-anyone-looking-to-hack-its-cameras/",
      "pubDate": "Fri, 04 Dec 2026 18:52:25 +0000",
@@ -2216,22 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.",
      "source": "Engadget",
      "zh": "NYC bans the fastest class of e-bikes"
-    },
-    {
-     "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming",
-     "link": "https://www.gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php",
-     "pubDate": "Fri, 04 Dec 2026 17:33:02 +0100",
-     "summary": "Qualcomm's Snapdragon 8 Elite Extreme Gen 6 chipset, which debuted in September, already puts a lot of emphasis on on-device AI. Now the company's CEO, Cristiano Amon, has revealed that Qualcomm will announce a dedicated AI coprocessor at Mobile World Congress in March. Speaking at the UBS Global Te",
-     "source": "GSMArena",
-     "zh": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming"
-    },
-    {
-     "title": "Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug",
-     "link": "https://9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug/",
-     "pubDate": "Fri, 04 Dec 2026 16:08:19 +0000",
-     "summary": "Meta AI Glasses are usually great for taking phone calls, but an Android 17 Bluetooth bug is breaking that for some users. more…",
-     "source": "9to5Google",
-     "zh": "Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug"
     }
    ]
   },
@@ -2242,20 +2242,132 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+     "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+     "pubDate": "Fri, 04 Dec 2026 22:48:54 GMT",
+     "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+     "source": "CNBC",
+     "zh": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"
+    },
+    {
+     "title": "英伟达大跌！官宣10-Q报告延迟，称内控存在重大缺陷",
+     "link": "https://wallstreetcn.com/articles/3787396",
+     "pubDate": "Sat, 05 Dec 2026 06:44:14 +0800",
+     "summary": "英伟达股价周五大幅下挫，收跌7.8%，盘后继续跌近3%。季度10-Q推迟提交，加上OpenAI营收增长落后于内部目标，令市场对英伟达的信息披露以及AI行业增长前景产生新的担忧。 周五美股盘后，英伟达官宣，在近期听证会后重新审查信息披露事项，推迟递交季度性10-Q报告，内部控制存在重大缺陷；董事会就利益冲突问题调查CEO黄仁勋，同时调查前执行副总裁Ajay Puri与超微电脑一名前销售主管的关系，英伟达盘后继续跌2.9%。 此前已有媒体报道英伟达推迟递交季度性10-Q报告，导致英伟达收跌7.8%。 周五美股盘前，据Semafor援引知情人士报道，英伟达可能无法在周五之前完成季度10-Q文件的提交",
+     "source": "华尔街见闻",
+     "zh": "英伟达大跌！官宣10-Q报告延迟，称内控存在重大缺陷"
+    },
+    {
+     "title": "Nvidia delays 10-Q as it reevaluates 'shipments of controlled products'",
+     "link": "https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 17:44:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nvidia delays 10-Q as it reevaluates 'shipments of controlled products'"
+    },
+    {
+     "title": "Gold edges higher as weaker-than-expected U.S. jobs data hits dollar, yields",
+     "link": "https://seekingalpha.com/news/4679745-gold-edges-higher-as-weaker-than-expected-us-jobs-data-hits-dollar-yields?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 17:40:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gold edges higher as weaker-than-expected U.S. jobs data hits dollar, yields"
+    },
+    {
+     "title": "美股收盘：三大股指齐跌，纳指大跌2.37%；光通信、存储重挫，ARM跌超10%，海力士跌超5%；英伟达跌超7%；黄金期货冲上3800美元，油价大跌",
+     "link": "https://finance.eastmoney.com/news/11228,202612053948181045.html",
+     "pubDate": "Sat, 05 Dec 2026 06:37:39 +0800",
+     "summary": "美东时间周五(12月4日)，美股三大指数收盘全线走低，科技与 半导体 板块遭遇猛烈抛售，拖累 纳指重挫逾2% 。 截至收盘，道指跌396.08点，跌幅0.77%报50760.79点；标普500指数跌108.91点，跌幅1.47%报7297.07点； 纳指跌586.24点，跌幅2.37% 报24186.78点。 大型科技股全线下跌， 英伟达 跌逾7% ， 微软 跌逾3%， 特斯拉 跌逾3%，谷歌跌逾2%， 亚马逊 跌逾1%，脸书跌0.29%， 苹果 跌0.28%。 热门中概股方面，比特小鹿跌逾16%，盛美 半导体 跌逾9%， 涂鸦智能 跌逾8%， 万国数据 跌逾6%， 亚盛医药 跌逾5%。涨幅方",
+     "source": "东方财富股票",
+     "zh": "美股收盘：三大股指齐跌，纳指大跌2.37%；光通信、存储重挫，ARM跌超10%，海力士跌超5%；英伟达跌超7%；黄金期货冲上3800美元，油价大跌"
+    },
+    {
+     "title": "沙特领导的联军称 拦截并摧毁了也门胡塞武装向利雅得地区发射的弹道导弹",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948181135.html",
+     "pubDate": "Sat, 05 Dec 2026 06:36:21 +0800",
+     "summary": "沙特领导的联军称，拦截并摧毁了也门胡塞武装向利雅得地区发射的弹道导弹。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "沙特领导的联军称 拦截并摧毁了也门胡塞武装向利雅得地区发射的弹道导弹"
+    },
+    {
+     "title": "台积电再向美国追加1000亿美元投资",
+     "link": "https://finance.eastmoney.com/news/11231,202612053948181533.html",
+     "pubDate": "Sat, 05 Dec 2026 06:36:18 +0800",
+     "summary": "全球 AI芯片 需求持续升温之际， 台积电 进一步扩大美国投资版图。当地时间周五(12月4日)， 台积电 董事长兼首席执行官魏哲家在美国亚利桑那州凤凰城园区第五期项目动工仪式上宣布，公司将再向美国追加投资1000亿美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "台积电再向美国追加1000亿美元投资"
+    },
+    {
+     "title": "11月份中国大宗商品价格指数同比上涨15.5%",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948181220.html",
+     "pubDate": "Sat, 05 Dec 2026 06:35:02 +0800",
+     "summary": "中国 物流 与采购联合会今天（5日）公布11月份中国大宗商品价格指数。从指数运行情况看，受中东局势缓和、美联储加息预期升温，以及部分产业进入传统淡季等影响，指数环比有所回落，但与去年同期相比，仍保持较大涨幅。11月份中国大宗商品价格指数为131.9点，环比下降3.7%，同比上涨15.5%。在中国 物流 与采购联合会重点监测的50种大宗商品中，11月份价格环比上涨的大宗商品有15种。其中，乙二醇、聚氯乙烯和 水泥 涨幅居前，环比分别上涨6.0%、4.8%和1.9%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "11月份中国大宗商品价格指数同比上涨15.5%"
+    },
+    {
+     "title": "拉加德将接任世界经济论坛主席",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948180844.html",
+     "pubDate": "Sat, 05 Dec 2026 06:34:31 +0800",
+     "summary": "中新社柏林12月4日电 世界经济论坛理事会当地时间4日一致投票决定，邀请现任欧洲中央 银行 行长克里斯蒂娜·拉加德出任世界经济论坛主席。理事会提议，拉加德于2027年3月下半月开始履职，具体日期尚待确定，并须遵循欧洲央行相关程序。 世界经济论坛称，拉加德在国际公共服务、经济与金融领导、机构治理及多边合作方面拥有丰富经验。 拉加德出生于法国，曾在法国政府先后担任多个部长级职务，2011年至2019年出任国际货币基金组织(IMF)总裁，也是该机构历史上首位女性总裁。2019年11月，拉加德接替马里奥·德拉吉担任欧洲央行行长，原定任期至2027年10月底。今年10月底，拉加德宣布将于2027年2月7",
+     "source": "东方财富股票",
+     "zh": "拉加德将接任世界经济论坛主席"
+    },
+    {
+     "title": "沙特首都利雅得传出爆炸声",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948179894.html",
+     "pubDate": "Sat, 05 Dec 2026 06:34:19 +0800",
+     "summary": "当地时间5日，沙特首都利雅得传出爆炸声。此前，当地居民收到经由手机程序发布的防空警报。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "沙特首都利雅得传出爆炸声"
+    },
+    {
+     "title": "Grupo Aeroportuario del Pacifico reports YOY decline in November passenger traffic",
+     "link": "https://seekingalpha.com/news/4679757-grupo-aeroportuario-del-pacifico-reports-yoy-decline-in-november-passenger-traffic?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 17:33:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Grupo Aeroportuario del Pacifico reports YOY decline in November passenger traffic"
+    },
+    {
      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-     "pubDate": "Fri, 04 Dec 2026 22:29:08 GMT",
+     "pubDate": "Fri, 04 Dec 2026 22:32:18 GMT",
      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
      "source": "CNBC",
      "zh": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says"
     },
     {
-     "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-     "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-     "pubDate": "Fri, 04 Dec 2026 22:22:46 GMT",
-     "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-     "source": "CNBC",
-     "zh": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 22:30:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
+    },
+    {
+     "title": "Bragg Gaming plans Nasdaq exit, arranges up to US$3M in chair-led financing",
+     "link": "https://seekingalpha.com/news/4679756-bragg-gaming-plans-nasdaq-exit-arranges-up-to-us3m-in-chair-led-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 17:29:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bragg Gaming plans Nasdaq exit, arranges up to US$3M in chair-led financing"
+    },
+    {
+     "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
+     "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 22:28:41 GMT",
+     "summary": "Chip group says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+     "source": "Financial Times",
+     "zh": "Nvidia finds ‘material weakness’ in controls over financial reporting"
+    },
+    {
+     "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 22:28:00 GMT",
+     "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
     },
     {
      "title": "SA Asks: Did Nvidia make a mistake bringing back Jensen Huang? (Update)",
@@ -2274,6 +2386,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口"
     },
     {
+     "title": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%",
+     "link": "https://stock.eastmoney.com/news/11784,202612053948158482.html",
+     "pubDate": "Sat, 05 Dec 2026 06:15:54 +0800",
+     "summary": "美股市场： 美股三大指数12月04日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌396.08点，收于50760.79点，跌幅为0.77%； 标准普尔 500种股票指数下跌108.91点，收于7297.07点，跌幅为1.47%； 纳斯达克 综合 指数下跌586.24点，收于24186.78点，跌幅为2.37%。本周， 道指累跌0.03%，纳指累涨0.24%，标普500指数累跌0.01%。 大型科技股普跌， 特斯拉 、 微软 、 奈飞 跌超3%，谷歌跌逾2%， 亚马逊 、Meta、 苹果 跟跌。 半导体 板块普跌，费城 半导体 指数重挫6.40%， 英伟达 跌7.81%， 公司推迟提",
+     "source": "东方财富资讯",
+     "zh": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%"
+    },
+    {
      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
      "pubDate": "Fri, 04 Dec 2026 22:15:00 GMT",
@@ -2290,44 +2410,12 @@ window.INDUSTRY_DATA = {
      "zh": "Ascend Wellness to sell Pennsylvania and Michigan assets"
     },
     {
-     "title": "英伟达大跌！官宣10-Q报告延迟，就利益冲突问题调查黄仁勋",
-     "link": "https://wallstreetcn.com/articles/3787396",
-     "pubDate": "Sat, 05 Dec 2026 06:09:27 +0800",
-     "summary": "英伟达股价周五大幅下挫，收跌7.8%，盘后继续跌近3%。季度10-Q推迟提交，加上OpenAI营收增长落后于内部目标，令市场对英伟达的信息披露以及AI行业增长前景产生新的担忧。 周五美股盘后，英伟达官宣，近期经历了一系列听证会过后，推迟递交季度性10-Q报告，内部控制存在重大缺陷，董事会就利益冲突问题调查CEO黄仁勋，盘后继续跌2.9%。 此前已有媒体报道英伟达推迟递交季度性10-Q报告，导致英伟达收跌7.8%。 周五美股盘前，据Semafor援引知情人士报道，英伟达可能无法在周五之前完成季度10-Q文件的提交。截至当地时间周四晚间，公司顾问团队尚未完成报告相关工作。 与此同时， 华尔街见闻提",
-     "source": "华尔街见闻",
-     "zh": "英伟达大跌！官宣10-Q报告延迟，就利益冲突问题调查黄仁勋"
-    },
-    {
      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
      "pubDate": "Fri, 04 Dec 2026 22:00:00 GMT",
      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
      "source": "MarketWatch",
      "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
-    },
-    {
-     "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
-     "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 21:59:59 GMT",
-     "summary": "Chip group says it is ‘unable to file’ its 10-Q report for the three-month period ended October 25",
-     "source": "Financial Times",
-     "zh": "Nvidia finds ‘material weakness’ in controls over financial reporting"
-    },
-    {
-     "title": "纽约期金突破3820美元/盎司",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948169890.html",
-     "pubDate": "Sat, 05 Dec 2026 05:54:21 +0800",
-     "summary": "纽约期金突破3820美元/盎司，日内涨1.31%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "纽约期金突破3820美元/盎司"
-    },
-    {
-     "title": "英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷",
-     "link": "https://stock.eastmoney.com/news/1611,202612053948170123.html",
-     "pubDate": "Sat, 05 Dec 2026 05:53:16 +0800",
-     "summary": "英伟达 确认推迟提交季度10-Q文件。发现财务报告内部控制（ICFR）存在重大缺陷，高级管理层未能确立适当的高层管理基调，公司未能设计和维持有效的内部控制环境，上述重大缺陷并未导致公司此前发布的历史合并财务报表出现错报；在近期出席美国国会委员会听证会后，正在重新评估和审查公司的信息披露内容。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷"
     },
     {
      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
@@ -2338,60 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic and OpenAI systems vulnerable to Chinese state hackers"
     },
     {
-     "title": "英伟达董事会就利益冲突问题调查CEO黄仁勋",
-     "link": "https://stock.eastmoney.com/news/1611,202612053948170056.html",
-     "pubDate": "Sat, 05 Dec 2026 05:52:26 +0800",
-     "summary": "英伟达 董事会就利益冲突问题调查CEO黄仁勋。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "英伟达董事会就利益冲突问题调查CEO黄仁勋"
-    },
-    {
-     "title": "英伟达股价盘后下跌2.9%",
-     "link": "https://stock.eastmoney.com/news/1611,202612053948169983.html",
-     "pubDate": "Sat, 05 Dec 2026 05:51:58 +0800",
-     "summary": "英伟达 股价盘后下跌2.9%，此前该公司推迟提交10-Q季度报告。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "英伟达股价盘后下跌2.9%"
-    },
-    {
-     "title": "乌克兰基辅市内连续响起爆炸声 市长称遭导弹袭击",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948170294.html",
-     "pubDate": "Sat, 05 Dec 2026 05:51:46 +0800",
-     "summary": "当地时间4日，总台记者获悉，乌克兰首都基辅市内连续响起爆炸声。基辅市市长克利奇科表示，基辅正遭受弹道导弹袭击，市内传出爆炸声。他同时呼吁民众留在避难所内，确保自身安全。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "乌克兰基辅市内连续响起爆炸声 市长称遭导弹袭击"
-    },
-    {
-     "title": "Jin Medical International climbs 7% as shares rebound from four-day slide",
-     "link": "https://seekingalpha.com/news/4679680-jin-medical-international-climbs-7-as-shares-rebound-from-four-day-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:49:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Jin Medical International climbs 7% as shares rebound from four-day slide"
-    },
-    {
-     "title": "Grove Collaborative receives non-compliance notice from NYSE for minimum share price",
-     "link": "https://seekingalpha.com/news/4679739-grove-collaborative-receives-non-compliance-notice-from-nyse-for-minimum-share-price?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:49:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Grove Collaborative receives non-compliance notice from NYSE for minimum share price"
-    },
-    {
-     "title": "Fortis Inc. 1ST PREF SER M declares $0.3434 dividend",
-     "link": "https://seekingalpha.com/news/4679752-fortis-inc-1st-pref-ser-m-declares-0_3434-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:48:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Fortis Inc. 1ST PREF SER M declares $0.3434 dividend"
-    },
-    {
-     "title": "Forward Industries names new CEO",
-     "link": "https://seekingalpha.com/news/4679735-forward-industries-names-new-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 16:48:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Forward Industries names new CEO"
+     "title": "英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷",
+     "link": "https://finance.eastmoney.com/news/1345,202612053948169631.html",
+     "pubDate": "Sat, 05 Dec 2026 05:51:34 +0800",
+     "summary": "英伟达 确认推迟提交季度10-Q文件。发现财务报告内部控制（ICFR）存在重大缺陷，高级管理层未能确立适当的高层管理基调，公司未能设计和维持有效的内部控制环境，上述重大缺陷并未导致公司此前发布的历史合并财务报表出现错报；正在重新评估和审查公司的信息披露内容。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷"
     },
     {
      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
@@ -2400,14 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
      "source": "MarketWatch",
      "zh": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says"
-    },
-    {
-     "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 21:44:00 GMT",
-     "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
-     "source": "MarketWatch",
-     "zh": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline"
     },
     {
      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
@@ -2434,14 +2466,6 @@ window.INDUSTRY_DATA = {
      "zh": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控"
     },
     {
-     "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
-     "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 21:30:00 GMT",
-     "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
-     "source": "MarketWatch",
-     "zh": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances"
-    },
-    {
      "title": "Federal Reserve Board announces approval of application by First Bancorp",
      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
      "pubDate": "Fri, 4 Dec 2026 21:30:00 GMT",
@@ -2456,30 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
      "source": "CNBC",
      "zh": "Bitcoin faces a race against time to prepare for quantum threat"
-    },
-    {
-     "title": "AI大跌之后，城堡证券立场从看空转为中性：AI风险已被市场部分消化",
-     "link": "https://wallstreetcn.com/articles/3787407",
-     "pubDate": "Sat, 05 Dec 2026 05:16:18 +0800",
-     "summary": "AI概念股经历大幅回调后，华尔街此前的看空声音开始松动。 城堡证券首席宏观策略师Frank Flight将对人工智能主题的立场从看空调整为中性，认为随着科技股下跌，此前令市场担忧的AI投资风险已经在一定程度上反映到资产价格中。 Flight此前对AI板块持谨慎态度， 主要担忧来自AI服务价格持续下降、基础设施建设面临的政治与监管阻力，以及企业端AI支出增长停滞。 这些因素共同削弱了市场对AI投资回报的预期。 纳斯达克100指数上个月一度跌至较10月高点低约20%的水平，投资者开始重新评估科技行业大规模AI资本开支能否带来足够回报。尽管该指数随后从低点反弹，但本周五，受OpenAI收入未能达到目",
-     "source": "华尔街见闻",
-     "zh": "AI大跌之后，城堡证券立场从看空转为中性：AI风险已被市场部分消化"
-    },
-    {
-     "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
-     "link": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 21:15:24 GMT",
-     "summary": "US president defends the Nvidia chief executive after a bruising hearing in Congress",
-     "source": "Financial Times",
-     "zh": "Trump says he ‘saw nothing criminal’ in Huang testimony"
-    },
-    {
-     "title": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%",
-     "link": "https://stock.eastmoney.com/news/11784,202612053948158482.html",
-     "pubDate": "Sat, 05 Dec 2026 05:14:58 +0800",
-     "summary": "美股市场： 美股三大指数12月04日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌396.08点，收于50760.79点，跌幅为0.77%； 标准普尔 500种股票指数下跌108.91点，收于7297.07点，跌幅为1.47%； 纳斯达克 综合 指数下跌586.24点，收于24186.78点，跌幅为2.37%。本周， 道指累跌0.03%，纳指累涨0.24%，标普500指数累跌0.01%。 大型科技股普跌， 特斯拉 、 微软 、 奈飞 跌超3%，谷歌跌逾2%， 亚马逊 、Meta、 苹果 跟跌。 半导体 板块普跌，费城 半导体 指数重挫6.40%， 英伟达 跌7.81%， 公司推迟提",
-     "source": "东方财富资讯",
-     "zh": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%"
     }
    ]
   },

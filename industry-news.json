@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 20:31:51",
+ "generated_at": "2026/12/4 20:51:51",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "《姜子牙》导演新作首映！19个月拍出海战大片，用快手可灵AI做了超10万个镜头",
+     "link": "https://zhidx.com/p/617573.html",
+     "pubDate": "Fri, 04 Dec 2026 20:34:08 +0800",
+     "summary": "智东西 作者 | 程茜 编辑｜李水青 智东西12月4日报道，今日下午，可灵AI深度参与制作的 AI动画长片《疍家风云》 举办首映会，该电影将于明日10点在爱奇艺、腾讯、优酷、哔哩哔哩上线。 《疍家风云》全片共105分钟，由传统动画主创团队主导、可灵AI提供独家技术支持。影片制作耗时19个月，依托 可灵AI 3.0、4.0系列模型 完成了实景级海战、龙舟婚礼、水下银鲟等大场面镜头。根据官方披露的数据，该片的基本开发周期为6个月、视频制作周期为13个月，预计总生成镜头数 超10万个 。 影片制作特辑中提到，此前传统CG制作10秒的大场面视频需要几周，现在借助AI生图 1～2 天 即可完成，AI生视",
+     "source": "智东西",
+     "zh": "《姜子牙》导演新作首映！19个月拍出海战大片，用快手可灵AI做了超10万个镜头"
+    },
     {
      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
@@ -217,14 +225,6 @@
      "zh": "AWS年终技术演讲炸场！自研AI芯片性能飙10倍，智能体重构云计算底座"
     },
     {
-     "title": "极限拷问！黄仁勋3小时连答200余问，都谈了什么？",
-     "link": "https://zhidx.com/p/617154.html",
-     "pubDate": "Fri, 04 Dec 2026 07:00:46 +0800",
-     "summary": "智东西 作者 | 陈骏达 编辑 | 李水青 智东西12月4日报道，北京时间今天凌晨2:12，英伟达创始人兼CEO 黄仁勋 结束了本周第二场美国国会质询。在这场持续 3个多小时 的美国参议院公开听证会上，黄仁勋围绕先进芯片转运指控、英伟达对新加坡企业 Megaspeed 的调查与停售过程、其私人关系，以及特朗普政府是否介入其复职等问题， 接受了20多位参议员的轮番追问 。据智东西粗略统计，大小问题合计超过200个。 ▲黄仁勋正在宣誓 听证会一开场，火药味便扑面而来。主持听证的美国参议院银行委员会主席蒂姆·斯科特（Tim Scott）在开场白中撂下重话： “我不在乎你多有钱，也不在乎你或别人觉得你",
-     "source": "智东西",
-     "zh": "极限拷问！黄仁勋3小时连答200余问，都谈了什么？"
-    },
-    {
      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
      "pubDate": "Thu, 03 Dec 2026 22:22:38 +0000",
@@ -393,6 +393,14 @@
      "zh": "China proposes regulation between humans and humanoid robots"
     },
     {
+     "title": "The Everything Store Now Sells Annapurna Silicon",
+     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
+     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
+     "source": "SemiAnalysis",
+     "zh": "The Everything Store Now Sells Annapurna Silicon"
+    },
+    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -487,14 +495,6 @@
      "summary": "CDimension of San Jose, CA, USA, a semiconductor company advancing two-dimensional (2D) integrated circuits and related technology, has launched CHub, a dedicated business unit built to supply 2D materials and deposition tools to the broader market...",
      "source": "Semiconductor Today",
      "zh": "CDimension launches CHub business unit to supply 2D materials and deposition tools"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
     }
    ]
   },
@@ -504,6 +504,14 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Omron launches new generation of LD Series autonomous mobile robots",
+     "link": "https://roboticsandautomationnews.com/2026/12/04/omron-launches-new-generation-of-ld-series-autonomous-mobile-robots/108072/",
+     "pubDate": "Fri, 04 Dec 2026 12:45:57 +0000",
+     "summary": "Omron Robotics has opened orders for its next-generation LD-150 and LD-300 autonomous mobile robots (AMRs), offering increased payload capacities, compact designs, fast wireless charging and integrated fleet management capabilities. Designed for high-throughput manufacturing operations, the new robo",
+     "source": "Robotics & Automation",
+     "zh": "Omron launches new generation of LD Series autonomous mobile robots"
+    },
     {
      "title": "Interview with Opportunity Austin COO: Building a national center for robotics manufacturing",
      "link": "https://roboticsandautomationnews.com/2026/12/04/interview-with-opportunity-austin-coo-building-a-national-center-for-robotics-manufacturing/108058/",
@@ -543,14 +551,6 @@
      "summary": "The best in-house Shopify partner in the USA is craftberry, a full-service Shopify agency based in NY, USA. craftberry’s in-house team covers the full ecommerce lifecycle, from migrations to Shopify to UX/UI design, development, ecommerce CRO and ongoing maintenance retainers. That one-team model, b",
      "source": "Robotics & Automation",
      "zh": "Best Shopify agencies in the USA, compared by in-house vs. outsourced delivery"
-    },
-    {
-     "title": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
-     "link": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031/",
-     "pubDate": "Fri, 04 Dec 2026 00:08:32 +0000",
-     "summary": "Unbox Robotics, an India-based developer of warehouse robotics and automated sortation systems, has formed a strategic partnership with German intralogistics technology company Budde Group to expand its operations across Europe. The partnership combines Unbox Robotics’ modular robotic sortation tech",
-     "source": "Robotics & Automation",
-     "zh": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe"
     },
     {
      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
@@ -833,6 +833,54 @@
    "total": 9,
    "items": [
     {
+     "title": "Canadian Solar Q3 solar module shipments fall 31%",
+     "link": "https://www.pv-tech.org/canadian-solar-q3-solar-module-shipments-fall-31/",
+     "pubDate": "Fri, 04 Dec 2026 12:40:10 +0000",
+     "summary": "Canadian Solar has reported a net loss attributable to shareholders of US$321 million in the third quarter of 2026.",
+     "source": "PV Tech",
+     "zh": "Canadian Solar Q3 solar module shipments fall 31%"
+    },
+    {
+     "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+     "link": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/",
+     "pubDate": "Fri, 04 Dec 2026 12:34:47 +0000",
+     "summary": "The project combines four-hour energy storage with grid-forming capabilities and an electrolyte leasing model to reduce upfront investment costs. The post China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant"
+    },
+    {
+     "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
+     "link": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
+     "pubDate": "Fri, 04 Dec 2026 06:30:00 -0600",
+     "summary": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain. Reports of tanker attacks near the Strait of Hormuz brought buyers back, while rising U.S. inventories and record production gave sellers a reason to press on Thursday. At 23:44 GMT Thursday,",
+     "source": "OilPrice",
+     "zh": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production"
+    },
+    {
+     "title": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
+     "link": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
+     "pubDate": "Fri, 04 Dec 2026 06:30:00 -0600",
+     "summary": "Politics, Geopolitics & Conflict Saudi Arabia is shooting down most of what the Houthis fire and still cannot protect its oil infrastructure. Two Houthi strikes got through at Ras Tanura, the kingdom's largest refinery, one hitting the refinery and one the export terminal. A projectile hit the Red S",
+     "source": "OilPrice",
+     "zh": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat"
+    },
+    {
+     "title": "Winter Threatens to Sever Iran’s Caspian Lifeline",
+     "link": "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html",
+     "pubDate": "Fri, 04 Dec 2026 06:30:00 -0600",
+     "summary": "The Caspian is now the only sea route left for Iran-Russia trade, and winter is about to cut that in half when ice closes in on Astrakhan and Olya, Russia's two Volga ports, from December to the end of April. Caspian shipping usually plunges 60%-70% over the season, and the Caspian now carries nearl",
+     "source": "OilPrice",
+     "zh": "Winter Threatens to Sever Iran’s Caspian Lifeline"
+    },
+    {
+     "title": "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html",
+     "pubDate": "Fri, 04 Dec 2026 06:30:00 -0600",
+     "summary": "Global oil supply could outstrip demand by some 3 million barrels per day (bpd) next year, Macquarie Group said, joining other banks and analysts in forecasting a considerable glut in 2027. The higher supply will push oil prices lower, according to Macquarie, which now sees Brent Crude prices averag",
+     "source": "OilPrice",
+     "zh": "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027"
+    },
+    {
      "title": "Chinese PV Industry Brief: Power giants advance 14.24 GW of solar module procurement",
      "link": "https://www.pv-magazine.com/2026/12/04/chinese-pv-industry-brief-power-giants-advance-14-24-gw-of-solar-module-procurement/",
      "pubDate": "Fri, 04 Dec 2026 12:14:48 +0000",
@@ -881,14 +929,6 @@
      "zh": "Denmark increases solar subsidies for multi-storey residential buildings"
     },
     {
-     "title": "Distributed solar gains traction in Bangladesh amid attractive incentives",
-     "link": "https://www.pv-magazine.com/2026/12/04/distributed-solar-gains-traction-in-bangladesh-amid-attractive-incentives/",
-     "pubDate": "Fri, 04 Dec 2026 11:32:31 +0000",
-     "summary": "Government incentives and pressure from global apparel buyers are accelerating rooftop PV adoption in Bangladesh. Industry estimates put industrial rooftop solar capacity at more than 1 GW, with EPC contractors forecasting significant growth over the next three to four years. The post Distributed so",
-     "source": "pv magazine",
-     "zh": "Distributed solar gains traction in Bangladesh amid attractive incentives"
-    },
-    {
      "title": "Zelestra secures US$754 million green financing for 489MW Texas solar portfolio",
      "link": "https://www.pv-tech.org/zelestra-secures-us754-million-green-financing-for-489mw-texas-solar-portfolio/",
      "pubDate": "Fri, 04 Dec 2026 11:03:53 +0000",
@@ -929,36 +969,12 @@
      "zh": "Victoria’s Coalition win: what it means for solar, gas and the SEC"
     },
     {
-     "title": "India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Gasoline-Benchmark-Falls-28-but-Pain-at-the-Pump-Persists.html",
-     "pubDate": "Fri, 04 Dec 2026 03:00:00 -0600",
-     "summary": "India saw some relief from the energy crunch last month, as the country’s benchmark gasoline price dipped below $100 per barrel for the first time since the start of this fiscal year. The price saw a 28.5% drop from October peaks of close to $140 per barrel to $99.66 per barrel, the Hindustan Times ",
-     "source": "OilPrice",
-     "zh": "India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists"
-    },
-    {
      "title": "The US is bad at building big power lines. That might change.",
      "link": "https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja",
      "pubDate": "Fri, 04 Dec 2026 03:30:00 -0500",
      "summary": "See more from Canary Media’s ​“Chart of the Week” column . The U.S. has a transmission problem: It’s not building high-voltage power lines fast enough to keep up with soaring electricity demand and make the grid cleaner. For the past decade, construction of high-capacity transmission lines has been ",
      "source": "Canary Media",
      "zh": "The US is bad at building big power lines. That might change."
-    },
-    {
-     "title": "Argentina Targets Four More Firms Over Falklands Oil Development",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Targets-Four-More-Firms-Over-Falklands-Oil-Development.html",
-     "pubDate": "Fri, 04 Dec 2026 01:45:00 -0600",
-     "summary": "Argentina’s government will begin sanctions proceedings against four companies involved in oil exploration activities off the coast of the Falklands, whose British ownership Argentina is disputing. The companies include offshore oil and gas major Subsea 7 and three funds that have stakes in Navitas ",
-     "source": "OilPrice",
-     "zh": "Argentina Targets Four More Firms Over Falklands Oil Development"
-    },
-    {
-     "title": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
-     "pubDate": "Thu, 03 Dec 2026 23:45:00 -0600",
-     "summary": "Crude oil prices continued to fall in early Asian trade on Friday following a rebound earlier in the week, amid increasingly frequent reports about tankers hitting mines in the Strait of Hormuz and the Yemeni Houthis attacking Saudi energy infrastructure targets. At the time of writing, Brent crude ",
-     "source": "OilPrice",
-     "zh": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure"
     },
     {
      "title": "Trump Fails To Fight Offshore Wind Turbines, Again",
@@ -999,14 +1015,6 @@
      "summary": "In this episode, Scott Cooney sits down with Jon Williams, CEO of Viridi Energy, a multinational corporation with energy storage manufacturing in Buffalo and California, to discuss the future of manufacturing in the United States, energy storage inside residential buildings, and fire safety concerns",
      "source": "CleanTechnica",
      "zh": "Behind-the-Meter Energy Storage INSIDE Residential Multifamily Buildings — A Year of Success"
-    },
-    {
-     "title": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
-     "link": "https://oilprice.com/Energy/Crude-Oil/OPEC-Is-Fighting-Over-Market-Share-Before-the-Glut-Even-Arrives.html",
-     "pubDate": "Thu, 03 Dec 2026 19:00:00 -0600",
-     "summary": "OPEC+ may be unable to keep its members together and manage supply at the same time if production outstrips demand in 2027, according to Standard Chartered's Dec. 1 Commodity Roadmap. \"Amid members' competing market-share ambitions, concessions on production allocations to preserve group cohesion co",
-     "source": "OilPrice",
-     "zh": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives"
     },
     {
      "title": "Sustainability Partners Begins Delivery of 130 Electric Vehicles Ordered by New Mexico DOT",
@@ -1063,14 +1071,6 @@
      "summary": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
      "source": "Utility Dive",
      "zh": "What the permitting reform bill could do for renewable energy"
-    },
-    {
-     "title": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
-     "link": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
-     "pubDate": "Thu, 03 Dec 2026 15:35:06 +0000",
-     "summary": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.",
-     "source": "Energy Storage News",
-     "zh": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition"
     }
    ]
   },
@@ -1345,14 +1345,6 @@
      "zh": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years"
     },
     {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
-    },
-    {
      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
      "pubDate": "Thu, 03 Dec 2026 20:54:01 +0000",
@@ -1457,22 +1449,6 @@
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
-     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
-     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
-    },
-    {
-     "title": "Latitude advances Zephyr second stage from factory to test stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
-     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Latitude advances Zephyr second stage from factory to test stand"
-    },
-    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1513,12 +1489,28 @@
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
+     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
+     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
+    },
+    {
+     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
+     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
+    },
+    {
+     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
+     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
+     "source": "Spaceflight Now",
+     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
     }
    ]
   },
@@ -1737,6 +1729,62 @@
    "total": 18,
    "items": [
     {
+     "title": "9次加息，标普和黄金却涨了20%：常识错在哪？",
+     "link": "https://www.huxiu.com/article/4911050.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 20:39:16 +0800",
+     "summary": "本文来自微信公众号： 思想钢印 ，作者：思想钢印 美联储看跌期权 1 市场有个流行的赌法：赌美联储不敢看股市崩盘，总在最后一刻出手相救。这个信念叫\"美联储看跌期权\"。 这个策略有点道理，美联储既是放火的人，也是救火的人，但把救市当成理所当然时，往往最危险，有看跌期权，就会有“看涨期权”，把你的收益给打没了。 上一轮2022~2023年的加息周期比较近，今天先跳过去，看一看再上一轮的加息周期。 这是2015-2018年的加息周期，一共加了9次，每次25个bp，把联邦利率从零利率加到2.5%，可谓小步慢走。 投资中有很多错误的说法，大部分投资者都不假思索的接受了，比如“加息无牛市”，事实上，从第一",
+     "source": "虎嗅",
+     "zh": "9次加息，标普和黄金却涨了20%：常识错在哪？"
+    },
+    {
+     "title": "孙洁掌舵十年，携程不要诸侯了",
+     "link": "https://www.tmtpost.com/8228276.html",
+     "pubDate": "Fri, 04 Dec 2026 20:31:29 +0800",
+     "summary": "给梁建章搭的增长机器换零件。",
+     "source": "钛媒体",
+     "zh": "孙洁掌舵十年，携程不要诸侯了"
+    },
+    {
+     "title": "“听劝”变成“劝退”，品牌签下厉娜的“经济损失”谁买单？",
+     "link": "https://www.huxiu.com/article/4911046.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 20:31:25 +0800",
+     "summary": "本文来自微信公众号： TopMarketing ，作者：TOP君 最近，《后会友期》最新一期——“雪山对谈”正片播出。但播出后，让所有人出乎意料的是：10月底还被网友当逗号用的翻红艺人厉娜，口碑大反转。 当年超女关系很好的厉娜和许飞，由于厉娜认定自己接私活、打算跳槽的私事是被许飞传到公司，导致自己被雪藏多年随后二人关系破裂；后来在雪山对谈里当面求证，厉娜拿不出实据、只强调自己损失，舆论就此反转了。 原本因为快速签下厉娜做代言人、被网友一边倒夸听劝的品牌也收到牵连，奈雪的茶、绝味鸭脖、五谷磨房、沪上阿姨的评论区被“不换人就不买”“我怕被霸凌”刷屏，抵制厉娜的言论从评论区烧到客服和售后。 一个月前",
+     "source": "虎嗅",
+     "zh": "“听劝”变成“劝退”，品牌签下厉娜的“经济损失”谁买单？"
+    },
+    {
+     "title": "9.9元三个，正新鸡排开汉堡店，要当“价格屠夫”？",
+     "link": "https://www.huxiu.com/article/4911045.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 20:30:27 +0800",
+     "summary": "本文来自微信公众号： 职业餐饮网 ，作者：程三月 正新鸡排也开汉堡店了！ 最近，正新鸡排在海口雅居乐开出一家全新直营旗舰店。 不同于以往十几平米的档口店，这家店有近100㎡，而且其中近一半面积做成了开放式明档，所有商品现做。 产品主打5款汉堡，砍掉了烤串类的产品。性价比仍是杀手锏，鸡排汉堡9.9元三个。 据品牌披露的开业当日统计，该旗舰店首日售出汉堡2343个，营业额26786元，汉堡品类贡献超过七成。 正新做汉堡，并非临时起意。此前，汉堡系列就已经在门店试水，这次又开出汉堡专门店。 那在各路玩家扎堆抢汉堡生意的当下，依托鸡排基因的正新，这套精简SKU、平价汉堡的新店型，能不能跑出规模化？ 职",
+     "source": "虎嗅",
+     "zh": "9.9元三个，正新鸡排开汉堡店，要当“价格屠夫”？"
+    },
+    {
+     "title": "Counterpoint：长江存储 NAND 闪存比特出货量位居第三，同比增长约 50%",
+     "link": "https://www.ithome.com/1/037/270.htm",
+     "pubDate": "Fri, 04 Dec 2026 12:29:18 GMT",
+     "summary": "IT之家 12 月 4 日消息，Counterpoint Research 今日发布《2026 年第三季度全球存储市场追踪报告》，三星（Samsung）以 24% 的比特出货量份额继续领跑，SK 海力士（SK hynix）以 21% 紧随其后。长江存储连续两个季度位居第三，市场份额为 16%，较去年同期提升近 4 个百分点。 ▲ 来源：Counterpoint Research《全球存储市场追踪报告》，2026 年 11 月 报告提到，继第二季度的表现强劲后，长江存储第三季度的比特出货量环比增长 2%。由于铠侠和 闪迪 （SanDisk）的比特出货量环比增长更快，长江存储的比特出货量份额较上季",
+     "source": "IT之家",
+     "zh": "Counterpoint：长江存储 NAND 闪存比特出货量位居第三，同比增长约 50%"
+    },
+    {
+     "title": "特斯拉FSD在华开推，6.4万元的生意还好做吗？",
+     "link": "https://www.tmtpost.com/8229695.html",
+     "pubDate": "Fri, 04 Dec 2026 20:28:35 +0800",
+     "summary": "传闻已久的特斯拉FSD入华，随着新版辅助驾驶开启推送，终于迎来实质性进展。",
+     "source": "钛媒体",
+     "zh": "特斯拉FSD在华开推，6.4万元的生意还好做吗？"
+    },
+    {
+     "title": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线",
+     "link": "https://www.tmtpost.com/8229664.html",
+     "pubDate": "Fri, 04 Dec 2026 20:27:21 +0800",
+     "summary": "2026年前8个月营收不足5000万的苏州鼎芯，2027年的营收目标是12亿。",
+     "source": "钛媒体",
+     "zh": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线"
+    },
+    {
      "title": "美国多家银行被曝隐私泄露：有人尚未走完开户流程，个人信息就已被发给 Reddit 和 X 广告平台",
      "link": "https://www.ithome.com/1/037/268.htm",
      "pubDate": "Fri, 04 Dec 2026 12:19:22 GMT",
@@ -1825,38 +1873,6 @@
      "zh": "深蓝航天雷霆 RS 发动机单机累计热试车突破 1300 秒，达真实飞行时长 7 倍"
     },
     {
-     "title": "2026全球化标杆榜单揭晓：全球化下半场，比的是扎根的深度",
-     "link": "https://www.huxiu.com/article/4911030.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 19:47:08 +0800",
-     "summary": "作者｜出海潜望 题图｜AI生成 2026年，出海规则被改写了一轮。 先是关税。7月1日起，欧盟对150欧元以下的跨境包裹按件征收3欧元关税,一件几美元的小商品，税比货还贵。 再是规则。认证、碳足迹、供应链溯源、数据跨境,一项项从&ldquo;填表申报&rdquo;走向&ldquo;真金白银的执行&rdquo;。叠加AI服务器抢占产能带来的零部件涨价和缺货,企业面对的是成本、合规和供应三条线同时收紧。 还有AI等技术的剧烈变化。大模型的迭代速度越来越快,能力在往更多行业渗透,内容生产、客户服务、产品设计、供应链管理的成本被重新计算。对出海企业来说，这意味着本地化的门槛在降低，但同时，技术红利会被",
-     "source": "虎嗅",
-     "zh": "2026全球化标杆榜单揭晓：全球化下半场，比的是扎根的深度"
-    },
-    {
-     "title": "马斯克谈特斯拉 Cybercab 推广难题：乘客会在无人车内做出“难以启齿的事”，且仍存监管限制",
-     "link": "https://www.ithome.com/1/037/263.htm",
-     "pubDate": "Fri, 04 Dec 2026 11:46:45 GMT",
-     "summary": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，特斯拉 CEO 埃隆 · 马斯克在得州奥斯汀举行的年度股东大会上表示，公司尚未完全准备好向大众出售 Cybercab 自动驾驶出租车。 他透露，乘客有时会在车内做出“难以启齿的事情”，乘客可能在车内留下各种污渍。他表示，特斯拉已经意识这类问题，需要想办法让 Cybercab 更容易清洁。 “这个行业并不好干。人们有时会在车里做出难以启齿的事情。这么说吧，只要是人体体液，总会以某种方式弄到座椅上。” 今年 9 月，特斯拉 Cybercab（IT之家注：无方向盘与踏板自动驾驶出租车）已在得州奥斯汀投入运营。不过，相关车辆的所有权条款限制较",
-     "source": "IT之家",
-     "zh": "马斯克谈特斯拉 Cybercab 推广难题：乘客会在无人车内做出“难以启齿的事”，且仍存监管限制"
-    },
-    {
-     "title": "情趣内衣，彻底改变苏北县城",
-     "link": "https://www.huxiu.com/article/4911033.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 19:45:59 +0800",
-     "summary": "本文来自微信公众号： 地球知识局 ，作者：地球知识局 都说江苏是经济强省，还是那种均衡的强，下辖13个地级市均位列“全国百强市”；“全国百强县”榜单中占据超过1/4席位（27席），TOP10中有6个是江苏的县且包揽前三。 ▼ 然而，江苏这种“多核带队”的经济强省，也有相对落后的贫困县。譬如连云港市的灌云县，就在全省GDP排名中常年吊车尾。 连云港市在江苏各市GDP中排名垫底 而灌云又在连云港各区县中垫底▼ 不过，灌云县的“吊车尾”，是相对强县如林的江苏而言的。很多人不知道的是，灌云还是我国一个细分领域的隐形冠军。 只不过，这个领域令人有点羞于启齿，那就是情趣内衣。 灌云以一县之力生产了全国高达",
-     "source": "虎嗅",
-     "zh": "情趣内衣，彻底改变苏北县城"
-    },
-    {
-     "title": "国产羽绒服龙头，太想拥有自己的“始祖鸟”了",
-     "link": "https://www.huxiu.com/article/4911032.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 19:41:08 +0800",
-     "summary": "本文来自微信公众号： 联商网 ，编辑：蔡建桢，作者：老刀 波司登太想像安踏一样拥有属于自己的“斐乐”或“始祖鸟”了。 全文约3900字，阅读需约9分钟 “一件国产羽绒服，凭什么卖到两三千元？”每到冬天，波司登总会被问到类似的问题。 出现这样的批评论调，在于更多消费者内心觉得，一家原本定位于大众化的品牌，凭什么向着很多国际时尚羽绒服品牌的“价格对标”？换句话说，波司登在消费者的认知中还是被定位于国产大众品牌，其定价不该“太离谱”。 但波司登如果不积极挤进高端时尚品牌圈，它就会面对大量时尚运动品牌在羽绒服品类上的巨大竞争，比如耐克、阿迪、斐乐的羽绒服从时尚角度对波司登造成极大分流。 作为国产羽绒服",
-     "source": "虎嗅",
-     "zh": "国产羽绒服龙头，太想拥有自己的“始祖鸟”了"
-    },
-    {
      "title": "940 → 398 元：洒拖 LITE2 擦窗机器人新低，冬季可用不伤玻璃胶条",
      "link": "https://www.ithome.com/1/037/262.htm",
      "pubDate": "Fri, 04 Dec 2026 11:40:54 GMT",
@@ -1929,36 +1945,12 @@
      "zh": "挪瓦咖啡完成近亿元新一轮融资；霸王茶姬Q3净收入同比增长25.1%；波司登创始人高德康拟收购乐卡克55%股权｜消研所周报"
     },
     {
-     "title": "电解质水大战，打到了瓶盖里",
-     "link": "https://www.tmtpost.com/8228686.html",
-     "pubDate": "Fri, 04 Dec 2026 18:53:19 +0800",
-     "summary": "一个瓶盖背后的电解质水大战。",
-     "source": "钛媒体",
-     "zh": "电解质水大战，打到了瓶盖里"
-    },
-    {
      "title": "In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more (Ina Fried/Axios)",
      "link": "https://www.techmeme.com/261204/p6#a261204p6",
      "pubDate": "Fri, 04 Dec 2026 05:40:11 -0500",
      "summary": "Ina Fried / Axios : In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more &nbsp; &mdash;&nbsp; Bill Gates published an open letter Friday urging the incoming Congress to make AI its highest prior",
      "source": "Techmeme",
      "zh": "In an open letter, Bill Gates asks Congress to regulate AI, calling for a law to incentivize hiring humans, an executive branch office for AI policy, and more (Ina Fried/Axios)"
-    },
-    {
-     "title": "公寓做“轻”，酒店做“重”，阿里在下什么棋？",
-     "link": "https://www.tmtpost.com/8227892.html",
-     "pubDate": "Fri, 04 Dec 2026 18:38:16 +0800",
-     "summary": "阿里的“菲住不渴”要回来了？",
-     "source": "钛媒体",
-     "zh": "公寓做“轻”，酒店做“重”，阿里在下什么棋？"
-    },
-    {
-     "title": "山姆忙着卖9.9元的奶茶，消费者买单吗？",
-     "link": "https://www.tmtpost.com/8229008.html",
-     "pubDate": "Fri, 04 Dec 2026 18:35:32 +0800",
-     "summary": "山姆忙着卖奶茶，奶茶品牌忙着做零售？",
-     "source": "钛媒体",
-     "zh": "山姆忙着卖9.9元的奶茶，消费者买单吗？"
     },
     {
      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
@@ -2233,12 +2225,124 @@
    "total": 13,
    "items": [
     {
-     "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-     "pubDate": "Fri, 04 Dec 2026 12:26:31 GMT",
-     "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
-     "source": "CNBC",
-     "zh": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next"
+     "title": "存在募集资金使用不合规等三类问题，博雅生物被责令改正",
+     "link": "https://finance.eastmoney.com/news/11215,202612043947907553.html",
+     "pubDate": "Fri, 04 Dec 2026 20:39:32 +0800",
+     "summary": "北京商报讯（记者王寅浩宋雨盈）12月4日， 博雅生物 发布公告称，公司近日收到江西证监局下发的《关于对华润 博雅生物 制药集团股份有限公司采取责令改正措施并对相关责任人采取出具警示函措施的决定》。 公告显示，经查， 博雅生物 存在募集资金使用不合规问题。公司2024年、2025年度使用闲置募集资金购买非保本型理财产品；2025年度使用募集资金违规置换项目款、支出个别非募投项目费用。 存在财务核算不规范问题。公司2024年度部分市场推广费计提不准确，且长期挂账往来科目，未及时清理结算；2024年、2025年度部分市场推广费入账凭证不完备、内部审核不到位。 存在内幕信息管理不到位问题。公司2024",
+     "source": "东方财富股票",
+     "zh": "存在募集资金使用不合规等三类问题，博雅生物被责令改正"
+    },
+    {
+     "title": "远大健科：2026年第二次职工代表大会决议公告",
+     "link": "http://www.eeo.com.cn/2026/1204/1113745.shtml",
+     "pubDate": "Fri, 04 Dec 2026 20:39:25 +0800",
+     "summary": "证券日报网讯12月4日，远大健科发布公告称，公司于2026年12月3日召开2026年第二次职工代表大会，审议通过《关于选举第二届董事会职工代表董事的议案》。 （编辑 吴越）",
+     "source": "经济观察网",
+     "zh": "远大健科：2026年第二次职工代表大会决议公告"
+    },
+    {
+     "title": "远大健科：2026年第三次临时股东会决议公告",
+     "link": "http://www.eeo.com.cn/2026/1204/1113744.shtml",
+     "pubDate": "Fri, 04 Dec 2026 20:39:15 +0800",
+     "summary": "证券日报网讯12月4日，远大健科发布公告称，公司于2026年12月3日召开2026年第三次临时股东会，审议通过《关于拟变更注册资本及修订〈公司章程〉的议案》《关于制定及修订需要提交股东会审议的相关治理制度的议案》。 （编辑 吴越）",
+     "source": "经济观察网",
+     "zh": "远大健科：2026年第三次临时股东会决议公告"
+    },
+    {
+     "title": "摩根士丹利：将美国银行(BAC.N)评级从超配下调至持股观望，将目标价从61美元下调至58美元",
+     "link": "https://stock.eastmoney.com/news/1611,202612043947908970.html",
+     "pubDate": "Fri, 04 Dec 2026 20:39:11 +0800",
+     "summary": "摩根士丹利 ：将 美国银行 (BAC.N)评级从超配下调至持股观望，将目标价从61美元下调至58美元。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "摩根士丹利：将美国银行(BAC.N)评级从超配下调至持股观望，将目标价从61美元下调至58美元"
+    },
+    {
+     "title": "【调研快报】埃斯顿接待交银施罗德等94家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612043947902411.html",
+     "pubDate": "Fri, 04 Dec 2026 20:37:59 +0800",
+     "summary": "埃斯顿 12月4日公告称， 12月4日 接待交银施罗德 等94家机构 调研。 接待人员包括副总经理、财务总监 ZHANGXING ZHU(朱樟兴),董事会秘书 肖婷婷,投资者关系总监 陈言。 公司就以下问题进行了回复： 投资者关系活动主要内容介绍 1、问:公司如何看待当前国内工业 机器人 市场的竞争格局? 答:国内工业 机器人 行业需求结构持续调整,行业正逐步走出\"低价内卷\",回归良性竞争格局,市场竞争重心已由价格竞争,转向以产品性能、智能化水平及全生命周期服务能力为核心的新一轮竞争。 据MIR DATABANK数据,公... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任",
+     "source": "东方财富股票",
+     "zh": "【调研快报】埃斯顿接待交银施罗德等94家机构调研"
+    },
+    {
+     "title": "天顺风能：实际控制人、董事长兼总经理严俊旭被留置",
+     "link": "https://finance.eastmoney.com/news/11215,202612043947908875.html",
+     "pubDate": "Fri, 04 Dec 2026 20:37:31 +0800",
+     "summary": "天顺风能 12月4日公告，公司收到公司实际控制人、董事长兼总经理严俊旭家属的通知，被告知其收到相关监察委员会的《立案通知书》和《留置通知书》，公司实际控制人、董事长兼总经理严俊旭被实施留置措施。 截至本公告披露日，公司对严俊旭负责的相关工作已做了妥善安排，公司其他董事和高级管理人员均正常履职，公司控制权未发生变化，上述事项不会对公司日常生产经营产生重大影响。 目前公司未收到有权机关对公司的任何调查或者配合调查文件，暂未知悉留置调查的进展及结论。公司将持续关注上述事项的进展情况，并严格按照相关规定及时履行信息披露义务。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "天顺风能：实际控制人、董事长兼总经理严俊旭被留置"
+    },
+    {
+     "title": "多家地方性中小银行下调存款利率",
+     "link": "https://finance.eastmoney.com/news/1345,202612043947898487.html",
+     "pubDate": "Fri, 04 Dec 2026 20:35:40 +0800",
+     "summary": "“今天起，我行下调部分存款利率，三年期整存整取利率由最高1.75%调整至最高1.6%，起存金额从5万元降至1万元，五年整存整取利率由最高1.6%调整至最高1.5%。”12月4日， 江苏银行 北京地区理财经理向中国证券报·中证金牛座记者表示。 记者查询 江苏银行 App发现，该行存款利率确已下调。 利率调整前 江苏银行 App截图 利率调整后江苏 银行 App截图 “利率1.7%的三年期大额存单目前也没有额度了，预计明年1月会增加额度。”上述江苏 银行 北京地区理财经理说。 辽宁振兴 银行 也自12月4日起调整存款利率。该行三个月、半年期整存整取利率分别调整为1.05%、1.20%，均较此前下调",
+     "source": "东方财富股票",
+     "zh": "多家地方性中小银行下调存款利率"
+    },
+    {
+     "title": "12月4日晚间上市公司利好消息一览(附名单)",
+     "link": "https://finance.eastmoney.com/news/1353,202612043947911292.html",
+     "pubDate": "Fri, 04 Dec 2026 20:35:11 +0800",
+     "summary": "沪深两市多家上市公司12月4日晚间发布重要公告，以下为利好的消息汇总： 豪威集团 ：拟84.29亿元收购镭芯光电99.17%股份 提升AI算力基础设施领域竞争力 豪威集团 (603501)12月4日公告，公司拟以现金方式收购南京镭芯 光电股份 有限公司（简称“镭芯光电”）99.17%股份，交易对价共计84.29亿元。镭芯光电专注于高性能 半导体 激光器芯片的研发与生产，公司主要产品为CW-DFB激光器及相关光源模组，产品主要应用于AI算力基础设施的高性能 数据中心 ，是 数据中心 内部高速传输所用硅光模块的核心光源芯片。此次交易完成后，公司获得镭芯光电 半导体 激光器芯片及光源模组自主研发与I",
+     "source": "东方财富股票",
+     "zh": "12月4日晚间上市公司利好消息一览(附名单)"
+    },
+    {
+     "title": "比特币“二哥”扛不住了！Metaplanet拟出售15%持仓，放弃10万枚囤币目标",
+     "link": "https://wallstreetcn.com/articles/3787389",
+     "pubDate": "Fri, 04 Dec 2026 20:34:13 +0800",
+     "summary": "比特币跌跌不休之际，曾经激进囤币的上市公司也开始变得谨慎。 周五，全球第二大公开上市比特币持仓公司Metaplanet修改投资政策， 允许出售约15%的比特币持仓，并放弃了原定今年年底持有10万枚比特币的目标。 根据披露的文件，Metaplanet可能分批出售比特币以筹集现金，理由是近期市场波动加剧，公司需要更大的财务灵活性。 按其最近披露的44,000枚比特币持仓计算，15%对应约6,600枚比特币，以周二参考价计价值约4亿美元。公司强调，尚未就出售的时机和规模作出任何决定。 消息公布后，Metaplanet股价在东京交易时段下跌6.9%，至149日元。同一时间，比特币延续跌势逼近50000",
+     "source": "华尔街见闻",
+     "zh": "比特币“二哥”扛不住了！Metaplanet拟出售15%持仓，放弃10万枚囤币目标"
+    },
+    {
+     "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+     "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 12:34:00 GMT",
+     "summary": "Get ready for the jobs report as another blow may have landed on the AI trade.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat."
+    },
+    {
+     "title": "HSBC asks tech staff to focus on boosting cyber resilience - report",
+     "link": "https://seekingalpha.com/news/4679477-hsbc-asks-tech-staff-to-focus-on-boosting-cyber-resilience---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 07:30:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "HSBC asks tech staff to focus on boosting cyber resilience - report"
+    },
+    {
+     "title": "Micron’s stock tends to look cheapest right before a bust. Is this time different?",
+     "link": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 12:29:00 GMT",
+     "summary": "A simple math exercise shows just how resilient Micron shares would be if the boom in memory-chip prices subsided.",
+     "source": "MarketWatch",
+     "zh": "Micron’s stock tends to look cheapest right before a bust. Is this time different?"
+    },
+    {
+     "title": "Royal Bank of Canada 1ST PFD SHS BO declares $0.3688 dividend",
+     "link": "https://seekingalpha.com/news/4679482-royal-bank-of-canada-1st-pfd-shs-bo-declares-0_3688-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 07:28:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Royal Bank of Canada 1ST PFD SHS BO declares $0.3688 dividend"
+    },
+    {
+     "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+     "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 12:28:00 GMT",
+     "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+     "source": "MarketWatch",
+     "zh": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances"
+    },
+    {
+     "title": "Baytex Energy to sell non-core Viking assets to Saturn Oil in C$253M deal",
+     "link": "https://seekingalpha.com/news/4679478-baytex-energy-to-sell-non-core-viking-assets-to-saturn-oil-in-c-253m-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 07:27:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Baytex Energy to sell non-core Viking assets to Saturn Oil in C$253M deal"
     },
     {
      "title": "Aprea Therapeutics announces 1-for-8 reverse stock split",
@@ -2263,6 +2367,14 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Redwood Trust, Inc. 10% FXD RT PFD A declares $0.625 dividend"
+    },
+    {
+     "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+     "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+     "pubDate": "Fri, 04 Dec 2026 12:21:01 GMT",
+     "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+     "source": "CNBC",
+     "zh": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’"
     },
     {
      "title": "花旗解读币圈风暴：量子风险撼动比特币“存储价值”根基，黄金避险吸引力上升",
@@ -2297,60 +2409,12 @@
      "zh": "Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook."
     },
     {
-     "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
-     "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 12:10:00 GMT",
-     "summary": "Investors have kept a close eye on their portfolios this year, with 24% monitoring their investments daily — double last year’s rate, a Fidelity survey finds.",
-     "source": "MarketWatch",
-     "zh": "Don’t know how to respond to recent stock market swings? Here’s what most investors do."
-    },
-    {
-     "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-     "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 12:10:00 GMT",
-     "summary": "Get ready for the jobs report as another blow may have landed on the AI trade.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat."
-    },
-    {
-     "title": "How I’m saving $1,300 on my health insurance next year",
-     "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 12:09:00 GMT",
-     "summary": "Doing your homework during open enrollment can help you get some of your paycheck back each month. Plus, savvy ways to use your FSA.",
-     "source": "MarketWatch",
-     "zh": "How I’m saving $1,300 on my health insurance next year"
-    },
-    {
      "title": "Bitcoin flirts with breaking $50,000 mark after &apos;largest capitulation&apos; ever",
      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
      "pubDate": "Fri, 04 Dec 2026 12:04:29 GMT",
      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
      "source": "CNBC",
      "zh": "Bitcoin flirts with breaking $50,000 mark after &apos;largest capitulation&apos; ever"
-    },
-    {
-     "title": "J&J Snack Foods declares $0.80 dividend",
-     "link": "https://seekingalpha.com/news/4679476-j-and-j-snack-foods-declares-0_80-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 07:04:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "J&J Snack Foods declares $0.80 dividend"
-    },
-    {
-     "title": "KKR-affiliated shareholder prices BrightView stake sale",
-     "link": "https://seekingalpha.com/news/4679474-kkr-affiliated-shareholder-prices-brightview-stake-sale?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 07:01:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "KKR-affiliated shareholder prices BrightView stake sale"
-    },
-    {
-     "title": "Roche responding after potential cyberattack",
-     "link": "https://seekingalpha.com/news/4679473-roche-responding-after-potential-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 06:59:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Roche responding after potential cyberattack"
     },
     {
      "title": "美股迈向23小时交易，华尔街却没那么热情",
@@ -2361,68 +2425,12 @@
      "zh": "美股迈向23小时交易，华尔街却没那么热情"
     },
     {
-     "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
-     "link": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
-     "pubDate": "Fri, 04 Dec 2026 11:57:37 GMT",
-     "summary": "CNBC’s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport’s 11 teams averaging $5.4 billion.",
-     "source": "CNBC",
-     "zh": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion"
-    },
-    {
-     "title": "东北证券：股东吉林信托累计质押股份清零",
-     "link": "https://finance.eastmoney.com/news/11215,202612043947855995.html",
-     "pubDate": "Fri, 04 Dec 2026 19:56:52 +0800",
-     "summary": "12月4日， 东北证券 发布公告表示，近日，公司接到持有公司5%以上股份的股东吉林省 信托 有限责任公司（以下简称“吉林 信托 ”）函告，获悉其已于12月3日将所持公司8280万股股份解除质押。截至公告披露日，吉林 信托 累计质押股份清零。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "东北证券：股东吉林信托累计质押股份清零"
-    },
-    {
-     "title": "中国能建葛洲坝集团中标南水北调中线观音寺调蓄工程项目",
-     "link": "https://finance.eastmoney.com/news/11219,202612043947854439.html",
-     "pubDate": "Fri, 04 Dec 2026 19:55:00 +0800",
-     "summary": "据 中国能建 消息，12月4日， 中国能建 葛洲坝集团作为联合体牵头方中标南水北调中线观音寺调蓄工程施工1标项目。 南水北调中线观音寺调蓄工程位于河南省新郑市观音寺镇，总投资约125.09亿元，总工期5年，总库容1.91亿立方米，由沂水河退水闸改造工程、调蓄水库工程和供水配套工程三部分组成。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "中国能建葛洲坝集团中标南水北调中线观音寺调蓄工程项目"
-    },
-    {
-     "title": "折价近三成重启招股，微亿智造上市首日上演“过山车”！年内至少8家具身智能企业IPO受阻",
-     "link": "https://finance.eastmoney.com/news/11223,202612043947856281.html",
-     "pubDate": "Fri, 04 Dec 2026 19:53:37 +0800",
-     "summary": "红星资本局12月4日消息，今日，常州 微亿智造 科技股份有限公司（03275.HK）正式登陆港交所主板，成为港股市场“工业具身智能第一股”。 微亿智造 此次全球发售3727.58万股H股，最终发售价12.07港元，募资总额约4.50亿港元。香港公开发售录得 2543.07倍超额认购 ，有效申请逾10.4万宗，一手中签率仅10%；国际发售获1.32倍认购，承配人合计98名。公开发售火爆与国际配售温和形成对比。 上市首日， 微亿智造 上演“过山车”行情 。高开后大幅回落，开盘报22.98港元，最高触及23.1港元，最终收于13.55港元，较发行价12.07港元 上涨12.26% ，总市值50.51",
-     "source": "东方财富股票",
-     "zh": "折价近三成重启招股，微亿智造上市首日上演“过山车”！年内至少8家具身智能企业IPO受阻"
-    },
-    {
-     "title": "ST南都：公司及子公司银行账户被冻结196个 实际冻结金额8560.84万元",
-     "link": "https://finance.eastmoney.com/news/11215,202612043947854244.html",
-     "pubDate": "Fri, 04 Dec 2026 19:53:16 +0800",
-     "summary": "ST南都 (300068.SZ)公告称，截至本公告披露日，公司及子公司 银行 账户合计被冻结196个，被申请冻结金额合计约425,930.52万元，占公司最近一期经审计净资产的301.37%；目前实际冻结金额为8,560.84万元，占公司最近一期经审计净资产的6.06%。本次冻结原因为公司债务逾期等诉讼纠纷，债权人申请司法冻结。 本次被冻结的 银行 账户有基本户、一般户等，对公司的资金运营、经营管理等造成了影响。公司正在积极与债权人、法院等进行沟通，协商债务化解方案，力争妥善解决账户冻结事项。 截至本公告披露日，除已披露的诉讼、仲裁事项外，公司及子公司近期累计新增诉讼、仲裁事项共15起，涉案金",
-     "source": "东方财富股票",
-     "zh": "ST南都：公司及子公司银行账户被冻结196个 实际冻结金额8560.84万元"
-    },
-    {
      "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
      "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
      "pubDate": "Fri, 04 Dec 2026 11:52:59 GMT",
      "summary": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
      "source": "CNBC",
      "zh": "Bitcoin sell-off tests Trump Media’s new $200 million loan"
-    },
-    {
-     "title": "神州数码增资至约10.2亿元",
-     "link": "https://finance.eastmoney.com/news/11219,202612043947852049.html",
-     "pubDate": "Fri, 04 Dec 2026 19:52:34 +0800",
-     "summary": "天眼查App显示，近日， 神州数码 集团股份有限公司发生工商变更，注册资本由约6.6亿元人民币增至约10.2亿元人民币，增幅约54%。 神州数码 集团股份有限公司成立于1982年6月，法定代表人为王冰峰，经营范围包括 计算机 硬件及配套零件的研究、开发等。股东信息显示，该公司由郭为、深圳市宝安建设投资集团有限公司、中国新纪元有限公司等共同持股。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "神州数码增资至约10.2亿元"
-    },
-    {
-     "title": "欧佩克秘书长警告批评者：不要试图瓦解该组织",
-     "link": "https://finance.eastmoney.com/news/1351,202612043947855535.html",
-     "pubDate": "Fri, 04 Dec 2026 19:52:28 +0800",
-     "summary": "欧佩克（OPEC）最高负责人敦促该组织的批评者在试图瓦解这一产油国集团前“三思而后行”，并强调欧佩克数十年来一直为石油市场稳定作出贡献。欧佩克秘书长海赛姆·盖斯在该组织官网发布的一篇文章中表示：“对于那些可能希望欧佩克解散的人，请认真考虑欧佩克和欧佩克+的价值与作用，以及如果没有这一组织，石油市场和能源领域将会变成什么样。”他表示，媒体有关欧佩克成员国正在离开一个“实力削弱”的组织的报道并不属实。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "欧佩克秘书长警告批评者：不要试图瓦解该组织"
     },
     {
      "title": "深交所修订公司债、ABS发行上市挂牌业务指南",
@@ -2455,22 +2463,6 @@
      "summary": "附：关于修改黄大豆2号、棕榈油和焦煤期货业务细则的公告",
      "source": "经济观察网",
      "zh": "大商所12月4日公告，《大连商品交易所黄大豆2号期货业务细则》《大连商品交易所棕榈油期货业务细则》和《大连商品交易所焦煤期货业务细则》的修改已由大连商品交易所第五届理事会第十一次会议审议通过，现予公布，自公布之日起施行。"
-    },
-    {
-     "title": "电网公平开放监管升级 接网工程回购时限界定为“投产后2年内”",
-     "link": "http://www.eeo.com.cn/2026/1204/1113716.shtml",
-     "pubDate": "Fri, 04 Dec 2026 19:40:19 +0800",
-     "summary": "新华财经北京12月4日电（记者安娜）国家发展改革委、国家能源局新修订的《电网公平开放监管办法》近日公布，自2027年1月1日起施行。新监管办法对接网工程回购的适用条件、办理时限等作出清晰界定，对于符合回购条件的接网工程，要求电网企业应在工程投产2年内完成回购；同时明确，电网企业若未按规定予以回购或回购不及时，且拒不改正，将予以处罚。此次修订还将《电网公平开放监管办法》升格为部门规章，旨在增强制度刚性约束...",
-     "source": "经济观察网",
-     "zh": "电网公平开放监管升级 接网工程回购时限界定为“投产后2年内”"
-    },
-    {
-     "title": "今年以来四川29个扩权赋能县实现工业增加值2744亿元",
-     "link": "http://www.eeo.com.cn/2026/1204/1113712.shtml",
-     "pubDate": "Fri, 04 Dec 2026 19:40:19 +0800",
-     "summary": "新华财经成都12月4日电（记者袁波）强县扩权赋能改革实施近一年来，四川目前取得了哪些阶段性成效？记者4日从四川省发展改革委获悉，今年以来，四川29个扩权赋能县实现工业增加值2744亿元、占全省县域总和的43.7%。 四川省以工代赈办主任陈亮表示，强县扩权赋能改革首批选取彭州、简阳等29个县（市），通过“四个赋能”“一个扩权”，培育全省强县雁阵、打造一批引领带动力强的市域副中心。 一是产业赋能，增强县域...",
-     "source": "经济观察网",
-     "zh": "今年以来四川29个扩权赋能县实现工业增加值2744亿元"
     }
    ]
   },

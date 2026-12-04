@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 03:32:05",
+ "generated_at": "2026/12/5 03:52:03",
  "recent_days": 7,
  "industries": [
   {
@@ -442,14 +442,6 @@ window.INDUSTRY_DATA = {
      "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
-     "title": "The Everything Store Now Sells Annapurna Silicon",
-     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
-     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
-     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
-     "source": "SemiAnalysis",
-     "zh": "The Everything Store Now Sells Annapurna Silicon"
-    },
-    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
+    },
+    {
+     "title": "Hands-free Car Access with 24 GHz Radar",
+     "link": "https://www.eetimes.com/hands-free-car-access-with-24-ghz-radar/",
+     "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+     "summary": "Explore how Schaeffler and Infineon make hands-free vehicle access work in everyday conditions using reliable, low-power 24 GHz radar technology. The post Hands-free Car Access with 24 GHz Radar appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Hands-free Car Access with 24 GHz Radar"
     }
    ]
   },
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+     "link": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+     "pubDate": "Fri, 04 Dec 2026 19:25:21 +0000",
+     "summary": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller"
+    },
     {
      "title": "Flexoo secures €2.4 million to advance tactile intelligence for robots",
      "link": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/",
@@ -608,14 +616,6 @@ window.INDUSTRY_DATA = {
      "summary": "Less than 17 months after spinning out of Intel, RealSense is joining Cognex in a $500 million deal. RealSense had been preparing for a possible IPO in 2028. The post RealSense left one big company. Why is it joining another? appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "RealSense left one big company. Why is it joining another?"
-    },
-    {
-     "title": "Top 10 robotics stories of November 2026",
-     "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
-     "pubDate": "Tue, 01 Dec 2026 19:59:21 +0000",
-     "summary": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "Top 10 robotics stories of November 2026"
     },
     {
      "title": "Don’t fear, the machine ethicists are here: Formal Ethical Agents and Robots tutorial",
@@ -1090,6 +1090,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+     "link": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
+     "pubDate": "Fri, 04 Dec 2026 19:34:27 +0000",
+     "summary": "Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.",
+     "source": "STAT News",
+     "zh": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious"
+    },
+    {
      "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
      "link": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
      "pubDate": "Fri, 04 Dec 2026 19:03:05 +0000",
@@ -1168,14 +1176,6 @@ window.INDUSTRY_DATA = {
      "summary": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News. \"We are actively ...",
      "source": "Endpoints News",
      "zh": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data"
-    },
-    {
-     "title": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
-     "link": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss",
-     "pubDate": "Fri, 04 Dec 2026 14:32:20 +0000",
-     "summary": "Roche activated its incident response procedures after the company became the latest firm to be ‌hit by a possible cyberattack",
-     "source": "STAT News",
-     "zh": "STAT+: Pharmalittle: We’re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more"
     },
     {
      "title": "Google deepens clinical AI push with new open model for developers",
@@ -1418,6 +1418,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years"
     },
     {
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+    },
+    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1466,6 +1474,22 @@ window.INDUSTRY_DATA = {
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
+    },
+    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1498,28 +1522,12 @@ window.INDUSTRY_DATA = {
      "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     },
     {
-     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
-     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
-    },
-    {
-     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
-     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
-    },
-    {
-     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
-     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
-     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
-     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
-     "source": "Spaceflight Now",
-     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
+     "title": "Starship V3 build and test timelines point toward rapid cadence",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
+     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1738,20 +1746,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine",
+     "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+     "pubDate": "Fri, 04 Dec 2026 19:39:23 +0000",
+     "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+     "source": "Ars Technica",
+     "zh": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine"
+    },
+    {
+     "title": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)",
+     "link": "https://www.techmeme.com/261204/p29#a261204p29",
+     "pubDate": "Fri, 04 Dec 2026 14:35:37 -0500",
+     "summary": "Bloomberg : Internal memo: OpenAI plans to shift from user numbers to &ldquo;time-discounted revenue&rdquo; as its north star ahead of its IPO, asks staff to focus on growing revenue &nbsp; &mdash;&nbsp; OpenAI is pushing staff to prioritize efforts that grow revenue in the near-term rather than on ",
+     "source": "Techmeme",
+     "zh": "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)"
+    },
+    {
      "title": "An Anthropic co-founder says people overestimate Claude&apos;s training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish)",
      "link": "https://www.techmeme.com/261204/p28#a261204p28",
      "pubDate": "Fri, 04 Dec 2026 14:05:40 -0500",
      "summary": "Sam McCandlish / @sam_mccandlish : An Anthropic co-founder says people overestimate Claude's training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold &nbsp; &mdash;&nbsp; People tend to overestimate how much compute goes into training Anthropic's models. Most o",
      "source": "Techmeme",
      "zh": "An Anthropic co-founder says people overestimate Claude&apos;s training compute and most of its 2026 models used less than the 1e26 FLOPs regulatory threshold (Sam McCandlish/@sam_mccandlish)"
-    },
-    {
-     "title": "Rust is being rewritten in C#",
-     "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-     "pubDate": "Fri, 04 Dec 2026 18:57:46 +0000",
-     "summary": "Article URL: https://rust.facepunch.com/news/skin-deep#RustEngine Comments URL: https://news.ycombinator.com/item?id=50765213 Points: 8 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Rust is being rewritten in C#"
     },
     {
      "title": "Bitcoin drops below $50K, a two-year low, on fears AI will crack its encryption; Glassnode: Thursday was its \"largest capitulation day ever\", with $4B in losses (Arjun Kharpal/CNBC)",
@@ -1781,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
      "pubDate": "Fri, 04 Dec 2026 18:28:08 +0000",
-     "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 17 # Comments: 0",
+     "summary": "Article URL: https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/ Comments URL: https://news.ycombinator.com/item?id=50764816 Points: 29 # Comments: 0",
      "source": "Hacker News",
      "zh": "Darling: Steam, WebKit and the Road to Mac OS 9"
     },
@@ -1813,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Our next chapter: Thunderbird Technologies Corporation",
      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
      "pubDate": "Fri, 04 Dec 2026 18:12:51 +0000",
-     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 29 # Comments: 1",
+     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 44 # Comments: 3",
      "source": "Hacker News",
      "zh": "Our next chapter: Thunderbird Technologies Corporation"
     },
@@ -1821,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Claude still falls for old jailbreak exploits",
      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
      "pubDate": "Fri, 04 Dec 2026 18:03:19 +0000",
-     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 92 # Comments: 36",
+     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 108 # Comments: 43",
      "source": "Hacker News",
      "zh": "Claude still falls for old jailbreak exploits"
     },
@@ -1829,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Open Source Volumetric Capture",
      "link": "https://ritmps.github.io/chumps/",
      "pubDate": "Fri, 04 Dec 2026 18:01:59 +0000",
-     "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 15 # Comments: 0",
+     "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 19 # Comments: 0",
      "source": "Hacker News",
      "zh": "Open Source Volumetric Capture"
     },
@@ -1845,17 +1861,17 @@ window.INDUSTRY_DATA = {
      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
      "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
      "pubDate": "Fri, 04 Dec 2026 17:56:12 +0000",
-     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 63 # Comments: 6",
+     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 73 # Comments: 14",
      "source": "Hacker News",
      "zh": "Rare books destroyed in freakish truck crash, upending Oakland man's future"
     },
     {
-     "title": "F5 plans to acquire Israeli cybersecurity company Zenity for $750M in cash and $150M in stock; PitchBook: Zenity raised $185M and was valued at $500M in August (Assaf Gilead/Globes)",
-     "link": "https://www.techmeme.com/261204/p23#a261204p23",
-     "pubDate": "Fri, 04 Dec 2026 12:50:32 -0500",
-     "summary": "Assaf Gilead / Globes : F5 plans to acquire Israeli cybersecurity company Zenity for $750M in cash and $150M in stock; PitchBook: Zenity raised $185M and was valued at $500M in August &nbsp; &mdash;&nbsp; The Tel Aviv-based company was founded well before the generative AI revolution, yet over time,",
-     "source": "Techmeme",
-     "zh": "F5 plans to acquire Israeli cybersecurity company Zenity for $750M in cash and $150M in stock; PitchBook: Zenity raised $185M and was valued at $500M in August (Assaf Gilead/Globes)"
+     "title": "Into which trinitarian heresy hath ye fallen?",
+     "link": "https://blesswrong.com",
+     "pubDate": "Fri, 04 Dec 2026 17:48:54 +0000",
+     "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 100 # Comments: 64",
+     "source": "Hacker News",
+     "zh": "Into which trinitarian heresy hath ye fallen?"
     },
     {
      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
@@ -1968,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
      "source": "WIRED",
      "zh": "Uncrustables Is the Nvidia of Snacks"
-    },
-    {
-     "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
-     "link": "https://www.ithome.com/1/037/311.htm",
-     "pubDate": "Fri, 04 Dec 2026 15:37:55 GMT",
-     "summary": "IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。 经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入 AI、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。 其中部分基础款产品通常内置语音模块，可进行 AI 聊天，但对话仍略显生硬；较先进的产品已具备可动嘴唇和面部表情动画，能提供更自然的交流体验。随着 AI 技术加入，这一行业也面临新的争议和挑战。 彭博社首先采访到了美国科罗拉多斯普林斯的 46 岁用户 Jace Colvin，她曾在 2023 年花费 3",
-     "source": "IT之家",
-     "zh": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场"
     }
    ]
   },
@@ -1985,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
+     "link": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient/",
+     "pubDate": "Fri, 04 Dec 2026 19:36:24 +0000",
+     "summary": "watchOS 27.2 debuted earlier this fall with a variety of Siri AI upgrades for Apple Watch, but it also introduced a convenient new trick for switching quickly between apps. more…",
+     "source": "9to5Mac",
+     "zh": "watchOS 27.2 adds new Apple Watch trick that’s very convenient"
+    },
     {
      "title": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback",
      "link": "https://www.gsmarena.com/deal_the_galaxy_s26_fe_is_240_off_and_samsung_uk_is_offering_150_cashback-news-75785.php",
@@ -2170,14 +2186,6 @@ window.INDUSTRY_DATA = {
      "zh": "Galaxy Z Fold 8 is still up to $750 off with $400 credit if you missed Black Friday deals"
     },
     {
-     "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
-     "link": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
-     "pubDate": "Fri, 04 Dec 2026 15:10:23 +0000",
-     "summary": "iOS 27.3 is coming soon , and it’s a big update for all iPhone users, but especially iPhone Duo owners. Here’s a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on. more…",
-     "source": "9to5Mac",
-     "zh": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on"
-    },
-    {
      "title": "2026 DPReview Awards: Sigma 50-120mm F2.8 OS DC wins Best Zoom Lens",
      "link": "https://www.dpreview.com/news/2026-dpreview-awards-sigma-50-120mm-f2-8-os-dc-wins-best-zoom-lens/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -2234,6 +2242,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Nvidia stock tumbles as new AI concerns spook investors",
+     "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 19:39:28 GMT",
+     "summary": "Two-year Treasuries rally following weak US payrolls data",
+     "source": "Financial Times",
+     "zh": "Nvidia stock tumbles as new AI concerns spook investors"
+    },
+    {
+     "title": "Job market is ‘running out of road, not falling off a cliff,’ says KPMG’s Diane Swonk",
+     "link": "https://seekingalpha.com/news/4679697-job-market-is-running-out-of-road-not-falling-off-a-cliff-says-kpmg-s-diane-swonk?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 14:37:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Job market is ‘running out of road, not falling off a cliff,’ says KPMG’s Diane Swonk"
+    },
+    {
+     "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+     "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 19:35:00 GMT",
+     "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
+     "source": "MarketWatch",
+     "zh": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says"
+    },
+    {
+     "title": "Walmart heiress is lined up to lead the Las Vegas NBA bid",
+     "link": "https://seekingalpha.com/news/4679694-walmart-heiress-is-lined-up-to-lead-the-las-vegas-nba-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 14:34:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Walmart heiress is lined up to lead the Las Vegas NBA bid"
+    },
+    {
+     "title": "Becton, Dickinson draws new Buy at BTIG on growth prospects",
+     "link": "https://seekingalpha.com/news/4679695-becton-dickinson-stock-draws-new-buy-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 14:33:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Becton, Dickinson draws new Buy at BTIG on growth prospects"
+    },
+    {
+     "title": "Anthropic表示：已就前沿模型发展节奏问题与OpenAI进行了交流",
+     "link": "https://finance.eastmoney.com/news/1416,202612053948151496.html",
+     "pubDate": "Sat, 05 Dec 2026 03:30:33 +0800",
+     "summary": "Anthropic 表示，已就前沿模型发展节奏问题与OpenAI进行了交流。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "Anthropic表示：已就前沿模型发展节奏问题与OpenAI进行了交流"
+    },
+    {
+     "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 19:30:00 GMT",
+     "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline"
+    },
+    {
      "title": "Canadian Solar gets FTC approval for asset sales to Enel",
      "link": "https://seekingalpha.com/news/4679692-canadian-solar-gets-ftc-approval-for-asset-sales-to-enel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 14:28:10 -0500",
@@ -2246,7 +2310,7 @@ window.INDUSTRY_DATA = {
      "link": "https://finance.eastmoney.com/news/1345,202612043948065166.html",
      "pubDate": "Sat, 05 Dec 2026 03:25:31 +0800",
      "summary": "美东时间周五，美股三大指数集体走低，截至发稿， 道指跌0.50% ， 纳斯达克 综合 指数跌2.23%， 标普500指数跌1.39% 。 芯片股集体下挫， 费城 半导体 指数跌超5%。个股方面， 英伟达 跌逾7%， 报道称 英伟达 预计将推迟提交10-Q文件； ARM、 AMD、 希捷科技 、 SK海力士 、 西部数据 、 英特尔 、 美光科技 、 博通 均表现弱势。 Anthropic 宽幅震荡，股价创上市以来新高， 纳斯达克 此前宣布， Anthropic 将于12月21日开盘前正式纳入 纳斯达克 100指数，成为该指数成分股。 全球要闻 美国11月非农意外减少0.6万人 远低于预期 交易",
-     "source": "东方财富资讯",
+     "source": "东方财富股票",
      "zh": "纳指跌超2% 费城半导体指数跌逾5% 英伟达股价大跌"
     },
     {
@@ -2256,6 +2320,14 @@ window.INDUSTRY_DATA = {
      "summary": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
      "source": "CNBC",
      "zh": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info"
+    },
+    {
+     "title": "俄外长将率代表团出席在美举行的二十国集团峰会",
+     "link": "https://finance.eastmoney.com/news/1959,202612053948150878.html",
+     "pubDate": "Sat, 05 Dec 2026 03:24:08 +0800",
+     "summary": "俄罗斯方面12月4日援引俄罗斯总统新闻秘书佩斯科夫的话说，受俄总统普京委托，俄外长拉夫罗夫将率领代表团出席本月14日至15日在美国迈阿密举行的二十国集团峰会。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "俄外长将率代表团出席在美举行的二十国集团峰会"
     },
     {
      "title": "New York Times shutting down APIs to protect unauthorized use of content",
@@ -2274,12 +2346,28 @@ window.INDUSTRY_DATA = {
      "zh": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt"
     },
     {
-     "title": "黑石旗下750亿美元私人信用基金赎回请求回落 新份额销售依然滞后",
-     "link": "https://finance.eastmoney.com/news/11246,202612053948150751.html",
-     "pubDate": "Sat, 05 Dec 2026 03:18:19 +0800",
-     "summary": "资产管理 巨头 黑石集团 （Blackstone）旗下旗舰私人信用基金——同时也是全球规模最大的同类基金——在第四季度要约收购中录得赎回请求下降，这是全行业赎回压力正在缓解的最新迹象。作为这一数万亿美元资产类别的风向标，规模达745亿美元的黑石私人信用基金（BCRED）在最新一轮要约收购中收到约9%的份额兑现请求，低于上一季度约10%的水平。该基金将按惯例回购5%的份额。今年以来，大型私人信用基金普遍严格执行这一常规上限，由于未能足额兑现的投资者会在随后的要约收购中重新提交申请，导致整体赎回请求率持续居高不下。 （文章来源：财联社）",
+     "title": "A股成交额重回2万亿元 资金流入防御性板块",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948152372.html",
+     "pubDate": "Sat, 05 Dec 2026 03:19:04 +0800",
+     "summary": "◎记者李雨琪 受外围市场集体下挫影响，12月4日，A股市场同步走弱。截至收盘，上证指数报3618.69点，跌1.24%；深证成指报10701.06点，跌3.03%；创业板指报2354.09点，跌4.48%；科创综指报1526.32点，跌2.75%。 沪深北三市全天成交20401亿元 ，较上个交易日放量约4000亿元。从盘面上看，AI硬件端再度遭遇抛售， 资金抱团 银行 、 白酒 、家电等防御性板块 。 昨日， 大消费板块逆势活跃， 白酒 股领涨 。截至收盘， 贵州茅台 股价收复1500元关口； 金徽酒 涨停， 皇台酒业 、 山西汾酒 等涨幅居前。 万联证券研报分析称，2026年前三季度 食品饮",
      "source": "东方财富股票",
-     "zh": "黑石旗下750亿美元私人信用基金赎回请求回落 新份额销售依然滞后"
+     "zh": "A股成交额重回2万亿元 资金流入防御性板块"
+    },
+    {
+     "title": "证券公司三项业务执业质量评价结果公布",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948151990.html",
+     "pubDate": "Sat, 05 Dec 2026 03:18:51 +0800",
+     "summary": "◎记者汤立斌 中国证券业协会日前组织开展了2026年证券公司投行业务、债券业务、财务顾问业务三项执业质量评价工作。目前已完成全部评价流程，形成正式评价结果。 中证协表示，评价结果总体上客观反映了各证券公司执业质量状况，符合市场预期。评价结果的公开发布与监管运用，有利于发挥“指挥棒”导向作用，推动证券公司持续提升执业质量、内控水平和服务能力。 投行业务质量评价是对证券公司投行业务的 综合 性评价，统筹考虑了股票保荐、债券承销、并购重组财务顾问和全国股转公司（北交所）等四类投行业务的开展情况。2025年度开展投行业务的92家证券公司中： 东吴证券 、 广发证券 和 国泰海通 等 14家券商获评A类",
+     "source": "东方财富股票",
+     "zh": "证券公司三项业务执业质量评价结果公布"
+    },
+    {
+     "title": "深港通开通十周年 资本市场双向开放桥梁越建越宽",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948152215.html",
+     "pubDate": "Sat, 05 Dec 2026 03:18:33 +0800",
+     "summary": "◎记者时娜 12月4日，深港通开通十周年相关活动在深交所举行。两地证监会、深圳市政府、香港特别行政区政府、深沪港交易所、中国结算相关负责人齐聚深交所，研讨进一步优化互联互通机制，更好服务资本市场高水平制度型开放。 2016年12月5日，深港通正式开通。继沪港通之后，香港与内地资本市场之间的互联互通由沪市进一步拓展至深市。十年来，在两地监管机构指导支持下，两地交易所和结算公司通力协作，市场机构和投资者积极参与，深港通交易运行平稳有序，市场影响日益扩大，已成为连接两地资本市场的重要桥梁。 交易规模持续提升 两地市场实现双赢 深港通开通十年来，交易规模持续提升。统计数据显示，深港通双边累计交易金额达",
+     "source": "东方财富股票",
+     "zh": "深港通开通十周年 资本市场双向开放桥梁越建越宽"
     },
     {
      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
@@ -2290,12 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
     },
     {
-     "title": "据报道：OpenAI要求员工上市前要将营收作为核心目标",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948150635.html",
-     "pubDate": "Sat, 05 Dec 2026 03:11:46 +0800",
-     "summary": "据报道，OpenAI要求员工上市前要将营收作为核心目标。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据报道：OpenAI要求员工上市前要将营收作为核心目标"
+     "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+     "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+     "pubDate": "Fri, 04 Dec 2026 19:12:11 GMT",
+     "summary": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
+     "source": "CNBC",
+     "zh": "As bitcoin price falls, investors can get a tax break — but there are key things to know"
     },
     {
      "title": "韩国股市反弹遭遇“迎头一击”，外资暂停连续六日买入",
@@ -2304,6 +2392,22 @@ window.INDUSTRY_DATA = {
      "summary": "韩国股市刚刚出现的反弹势头遭遇迎头一击。 韩国综合股价指数在关键技术阻力位附近掉头下跌，结束此前的上行势头，外资也在连续六个交易日净买入后于周五暂停买入，AI科技股重新成为市场抛售压力的集中所在。 本轮回调发生在韩国股市快速反弹之后。此前，外资大举买入韩国股票，本周净买入金额达到36亿美元，其中32亿美元流向科技板块，AI产业链成为推动指数上行的重要力量。 但随着指数在重要下降趋势线和50日均线附近受阻，市场情绪开始转变。 与此同时，OpenAI收入低于内部预期的消息进一步打击科技股风险偏好，投资者开始重新审视AI巨额资本开支能否获得足够的商业收入支撑。 不过，外资暂停买入尚不意味着市场全面转",
      "source": "华尔街见闻",
      "zh": "韩国股市反弹遭遇“迎头一击”，外资暂停连续六日买入"
+    },
+    {
+     "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+     "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+     "pubDate": "Fri, 04 Dec 2026 19:08:29 GMT",
+     "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick are also expected to speak at the TSMC groundbreaking.",
+     "source": "CNBC",
+     "zh": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus"
+    },
+    {
+     "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+     "pubDate": "Fri, 04 Dec 2026 19:08:18 GMT",
+     "summary": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+     "source": "CNBC",
+     "zh": "Jensen Huang had high-level security clearance until November: Rep. Meeks"
     },
     {
      "title": "AI繁荣背后又添“网络安全税”！高盛警告传统软件、中小银行面临新压力",
@@ -2330,22 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic和OpenAI最高或面临营收3%的罚款：欧盟拟正式调查AI智能体越界事件"
     },
     {
-     "title": "南方共同市场第69次首脑会议开幕",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948150478.html",
-     "pubDate": "Sat, 05 Dec 2026 03:01:16 +0800",
-     "summary": "当地时间12月4日，南方共同市场（南共市）第69次首脑会议在乌拉圭首都蒙得维的亚开幕。阿根廷、巴西、乌拉圭、巴拉圭和玻利维亚五国总统出席会议。 乌拉圭总统奥尔西在开幕致辞中欢迎各国代表。他表示，南共市是成员国共同历史和区域一体化的重要成果，也是推动各国经济和贸易发展的重要工具。 本届峰会重点议题包括南共市与欧盟贸易协定的落实、区域经济一体化以及成员国对外贸易合作。根据会议安排，乌拉圭将于当天把南共市轮值主席国职权移交给阿根廷。阿根廷将在2027年上半年主持南共市工作，并推动其提出的贸易开放和机制灵活化议程。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "南方共同市场第69次首脑会议开幕"
-    },
-    {
-     "title": "Potential government shutdown could derail holiday travel",
-     "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-     "pubDate": "Fri, 04 Dec 2026 18:59:00 GMT",
-     "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
-     "source": "CNBC",
-     "zh": "Potential government shutdown could derail holiday travel"
-    },
-    {
      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
      "pubDate": "Fri, 04 Dec 2026 18:58:12 GMT",
@@ -2354,36 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony"
     },
     {
-     "title": "张丹：机器人产业投资的“破”与“立”",
-     "link": "https://finance.eastmoney.com/news/11246,202612053948150157.html",
-     "pubDate": "Sat, 05 Dec 2026 02:49:40 +0800",
-     "summary": "中经记者秦玉芳北京报道 近年来，我国人形 机器人 产业规模快速扩张，产能产量位居全球前列。2025年，全球人形 机器人 出货量约1.7万台，其中中国占比达到84.7%。 国家数据局发布的《数字中国发展报告（2025年）》显示，全国现存在业、存续状态的 机器人 相关企业约100万家。2025年，国内整机企业数量超140家，发布 人形机器人 产品超330款。服务 机器人 产量1858.1万套，比上年增长16.1%。 《具身智能发展报告（2025年）》显示，据不完全统计，截至2025年年底，我国具身智能和 机器人 领域投资事件数达744起，融资总额735.43亿元人民币。 在产业与资本双重升温的背景",
-     "source": "东方财富股票",
-     "zh": "张丹：机器人产业投资的“破”与“立”"
-    },
-    {
-     "title": "比特币跌破50000美元",
-     "link": "https://stock.eastmoney.com/news/1439,202612053948149932.html",
-     "pubDate": "Sat, 05 Dec 2026 02:46:13 +0800",
-     "summary": "12月5日，比特币跌破50000美元，日内跌4.86%，报49644美元。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "比特币跌破50000美元"
-    },
-    {
-     "title": "谢仁杰：AI落地是一项系统性工程",
-     "link": "https://finance.eastmoney.com/news/1360,202612053948150258.html",
-     "pubDate": "Sat, 05 Dec 2026 02:43:33 +0800",
-     "summary": "中经记者李昆昆李正豪北京报道 12月1日，在由中国经营报社主办的2026中国企业竞争力年会上， 赛意信息 管委会成员，咨询、数据与AI 事业部总经理谢仁杰表示，现阶段很多企业推进AI融合过程中，常见有几大问题，包括不知从何入手、建设资源分散、价值不达预期、效果不持续等，这背后有很多原因构成，业务流程、组织激励、数据质量等都有可能。 AI落地本身就是一项系统性工程 ，不是某一个工具、某个人解决的。 谢仁杰总结提出，整个AI的落地，拆分下来由战略层、业务层、组织层和实现层四个层面组成，核心是12个关键环节，也叫“ 黄金 12步 ”。 在战略层面，第一要思考的是AI对企业未来的整个大的转型方向是什么",
-     "source": "东方财富股票",
-     "zh": "谢仁杰：AI落地是一项系统性工程"
-    },
-    {
-     "title": "Odds jump on another Jensen Huang exit after Senate grilling",
-     "link": "https://seekingalpha.com/news/4679690-odds-jump-on-another-jensen-huang-exit-after-senate-grilling?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 13:38:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Odds jump on another Jensen Huang exit after Senate grilling"
+     "title": "Bitcoin faces a race against time to prepare for quantum threat",
+     "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+     "pubDate": "Fri, 04 Dec 2026 18:42:58 GMT",
+     "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+     "source": "CNBC",
+     "zh": "Bitcoin faces a race against time to prepare for quantum threat"
     },
     {
      "title": "Why has the stock market’s most famous predictor failed?",
@@ -2394,28 +2458,12 @@ window.INDUSTRY_DATA = {
      "zh": "Why has the stock market’s most famous predictor failed?"
     },
     {
-     "title": "Optimus Gen 3, AI labs, and NASA star at the Humanoids Summit",
-     "link": "https://seekingalpha.com/news/4679682-optimus-gen-3-ai-labs-and-nasa-star-at-the-humanoids-summit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 13:33:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Optimus Gen 3, AI labs, and NASA star at the Humanoids Summit"
-    },
-    {
      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
      "pubDate": "Fri, 04 Dec 2026 18:33:00 GMT",
      "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
      "source": "MarketWatch",
      "zh": "Treasury yields are falling Friday, but don’t blame the ugly jobs report"
-    },
-    {
-     "title": "Genmab drops on plans to delay FDA filing for AbbVie-partnered lymphoma drug",
-     "link": "https://seekingalpha.com/news/4679689-genmab-abbvie-delay-fda-filing-lymphoma-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 13:31:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Genmab drops on plans to delay FDA filing for AbbVie-partnered lymphoma drug"
     },
     {
      "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
@@ -2426,52 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?"
     },
     {
-     "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-     "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-     "pubDate": "Fri, 04 Dec 2026 18:25:37 GMT",
-     "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
-     "source": "CNBC",
-     "zh": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors"
-    },
-    {
-     "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
-     "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 18:19:00 GMT",
-     "summary": "Freedom Holding Corp.’s stock was falling by 30% and losing more than $3 billion in market cap as SEC alleges fraud against the company and its CEO.",
-     "source": "MarketWatch",
-     "zh": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging."
-    },
-    {
-     "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-     "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-     "pubDate": "Fri, 04 Dec 2026 18:17:29 GMT",
-     "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-     "source": "CNBC",
-     "zh": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption"
-    },
-    {
-     "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-     "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 18:16:00 GMT",
-     "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-     "source": "MarketWatch",
-     "zh": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda."
-    },
-    {
      "title": "腾讯取消外部模型额度比例限制，称前期调研论证不够充分",
      "link": "http://www.eeo.com.cn/2026/1205/1113845.shtml",
      "pubDate": "Sat, 05 Dec 2026 02:13:11 +0800",
      "summary": "本文来源：时代财经 12月4日，腾讯在内部平台“乐问”发帖称，经过充分评估，决定暂停Token额度试点，从12月7日起取消对外部模型额度比例的限制。 根据最新通知，2027年1月起，各部门可根据Token总预算，结合实际工作情况酌情分配员工的Token额度，不限制模型使用类别。同时，公司鼓励员工在内部优先使用混元模型。 此前，腾讯发送通知称，从2027年1月1日开始，所有员工默认使用HY4模型；如果需要使用外部模...",
      "source": "经济观察网",
      "zh": "腾讯取消外部模型额度比例限制，称前期调研论证不够充分"
-    },
-    {
-     "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-     "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 18:11:59 GMT",
-     "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-     "source": "Financial Times",
-     "zh": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat"
     }
    ]
   },

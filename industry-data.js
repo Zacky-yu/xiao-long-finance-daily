@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/4 11:11:49",
+ "generated_at": "2026/12/4 11:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -9,14 +9,6 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
-    {
-     "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-     "link": "https://www.qbitai.com/2026/12/514888.html",
-     "pubDate": "Fri, 04 Dec 2026 01:39:44 +0000",
-     "summary": "让认知与“感知行动”高效协作",
-     "source": "量子位",
-     "zh": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布"
-    },
     {
      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -162,36 +154,12 @@ window.INDUSTRY_DATA = {
      "zh": "Building for two complementary modes of AI work"
     },
     {
-     "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-     "link": "https://www.qbitai.com/2026/12/514860.html",
-     "pubDate": "Thu, 03 Dec 2026 13:41:53 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破"
-    },
-    {
-     "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-     "link": "https://www.qbitai.com/2026/12/514845.html",
-     "pubDate": "Thu, 03 Dec 2026 13:39:44 +0000",
-     "summary": "奇点真的存在",
-     "source": "量子位",
-     "zh": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄"
-    },
-    {
      "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
      "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
      "pubDate": "Thu, 03 Dec 2026 13:00:00 +0000",
      "summary": "Your favorite coding agent can do so much more with these 10 tools.",
      "source": "KDnuggets",
      "zh": "10 AI DevTools You’ll Wish You Discovered Earlier"
-    },
-    {
-     "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
-     "link": "https://www.qbitai.com/2026/12/514773.html",
-     "pubDate": "Thu, 03 Dec 2026 12:28:22 +0000",
-     "summary": "小鹏图灵世界模型完成重要升级",
-     "source": "量子位",
-     "zh": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆"
     },
     {
      "title": "云计算大厂物理AI布局公开！自研AI芯片被世界模型用上，超百万台机器人部署经验开放",
@@ -208,14 +176,6 @@ window.INDUSTRY_DATA = {
      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
      "source": "OpenAI",
      "zh": "How we measure alignment"
-    },
-    {
-     "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
-     "link": "https://www.qbitai.com/2026/12/514731.html",
-     "pubDate": "Thu, 03 Dec 2026 11:41:19 +0000",
-     "summary": "配乐、音效、对话全拿捏",
-     "source": "量子位",
-     "zh": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…"
     },
     {
      "title": "钱比恨长久！阿尔特曼和马斯克握手言和，网友：一切为了算力？",
@@ -242,12 +202,52 @@ window.INDUSTRY_DATA = {
      "zh": "Pillsbury is rethinking access to its collective legal knowledge"
     },
     {
-     "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
-     "link": "https://www.qbitai.com/2026/12/514618.html",
-     "pubDate": "Thu, 03 Dec 2026 07:58:57 +0000",
-     "summary": "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官",
+     "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+     "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+     "pubDate": "Thu, 03 Dec 2026 06:50:44 +0000",
+     "summary": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's tests. The post Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL appeared first on M",
+     "source": "MarkTechPost",
+     "zh": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL"
+    },
+    {
+     "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+     "link": "https://www.qbitai.com/2026/12/514545.html",
+     "pubDate": "Thu, 03 Dec 2026 06:41:33 +0000",
+     "summary": "AI数据行业的游戏规则变了",
      "source": "量子位",
-     "zh": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻"
+     "zh": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”"
+    },
+    {
+     "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+     "link": "https://www.qbitai.com/2026/12/514540.html",
+     "pubDate": "Thu, 03 Dec 2026 06:05:26 +0000",
+     "summary": "魏牌迈向全动力布局",
+     "source": "量子位",
+     "zh": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km"
+    },
+    {
+     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+     "pubDate": "Thu, 03 Dec 2026 05:01:31 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
+    },
+    {
+     "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+     "link": "https://arxiv.org/abs/2612.02471",
+     "pubDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.02471v1 Announce Type: new Abstract: A proof assistant can check a proof correctly while an interface displays the wrong result. We study how language models respond to such reports using 14 pairs of elementary Lean 4 statements and seven model deployments. Each model sees a statement, a ",
+     "source": "arXiv cs.AI",
+     "zh": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs"
+    },
+    {
+     "title": "A possible path towards intelligence",
+     "link": "https://arxiv.org/abs/2612.02533",
+     "pubDate": "Thu, 03 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase t",
+     "source": "arXiv cs.AI",
+     "zh": "A possible path towards intelligence"
     }
    ]
   },
@@ -1738,6 +1738,110 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "《主播女孩重度依赖》原班人马新作《Holy_Denpa_Girl.cult》公布，2028 年发售",
+     "link": "https://www.ithome.com/1/036/846.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:27:14 GMT",
+     "summary": "IT之家 12 月 4 日消息，由《主播女孩重度依赖》（NEEDY GIRL OVERDOSE）原班人马 Haze Denki 企划并开发的经营游戏《 Holy_Denpa_Girl.cult 》现已正式公布，预计于 2028 年内登陆 PC（Steam）平台。 游戏故事发生在一座贫穷的小镇，当地存在一个名为「无貌之月」的小型异教组织。据称，该教派的少女教主受到与生俱来的诅咒，无法正常入睡，并且将在年满 18 岁时迎来死亡。 玩家需要辅佐这名少女教主，不断扩大教团的影响力，同时推动小镇发展，并在接下来的三年时间里设法复活邪神「爬行混沌」，最终让整个世界陷入天翻地覆的混乱之中。 游戏图赏：",
+     "source": "IT之家",
+     "zh": "《主播女孩重度依赖》原班人马新作《Holy_Denpa_Girl.cult》公布，2028 年发售"
+    },
+    {
+     "title": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)",
+     "link": "https://www.techmeme.com/261203/p70#a261203p70",
+     "pubDate": "Thu, 03 Dec 2026 22:25:05 -0500",
+     "summary": "Wall Street Journal : Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter &nbsp; &mdash;&nbsp; The company ended November with $50 billion in a measure of annualized revenue, roughly where it ",
+     "source": "Techmeme",
+     "zh": "Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter (Wall Street Journal)"
+    },
+    {
+     "title": "海盗船推出 TM40 导热膏：氧化锌基硅脂，适用于风冷和液冷",
+     "link": "https://www.ithome.com/1/036/845.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:22:45 GMT",
+     "summary": "IT之家 12 月 4 日消息，CORSAIR（海盗船）现已推出导热膏新品 TM40。该 TIM（热界面材料）是一款氧化锌基硅脂， 采用不导电、不腐蚀的配方 。 TM40 适用于风冷和液冷，支持桌面和移动端平台的 CPU / GPU。其温升表现优于此前的 TM30；膏体顺滑易延展，仅需较低压力即可形成薄而均匀的涂层；同时具备长期稳定性，抗干裂。 海盗船以 3g 装的形式售卖 TM40 导热膏， 定价为 7 .99 美元 （IT之家注：现汇率约合 53.3 元人民币） 。",
+     "source": "IT之家",
+     "zh": "海盗船推出 TM40 导热膏：氧化锌基硅脂，适用于风冷和液冷"
+    },
+    {
+     "title": "华为智选车产品总监彭磊：享界 G9 本周达成第 10000 辆新车下线",
+     "link": "https://www.ithome.com/1/036/844.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:19:56 GMT",
+     "summary": "IT之家 12 月 4 日消息，华为智选车产品总监（享界系列）彭磊今天（4 日）上午宣布，本周，享界 G9 第 10000 辆下线，又达成一个里程碑。 本月早些时候，彭磊透露，享界 G9 在 11 月的 ToC（IT之家注：面向个人消费者）交付数据 达到了 6084 辆 ，超过了月初制定的交付 5000 辆目标，成交均价超过 50 万元。 鸿蒙智行首款科技豪华硬派 SUV 享界 G9 已于今年 8 月上市发布 。该车首发搭载鸿蒙智行智能全地形系统、800V 全主动可断开稳定杆、自适应牙嵌式差速锁等硬核配置，去露营还能升起电动顶帐、打开尾门厨房，售价 42.98 万元起。 11 月初，彭磊表示，",
+     "source": "IT之家",
+     "zh": "华为智选车产品总监彭磊：享界 G9 本周达成第 10000 辆新车下线"
+    },
+    {
+     "title": "颜宁团队 Nature 论文被质疑篡改数据，本人回应称已致信学术委员会组织第三方评估",
+     "link": "https://www.ithome.com/1/036/843.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:17:54 GMT",
+     "summary": "IT之家 12 月 4 日消息，据观察者网报道，2026 年 6 月 10 日，深圳医学科学院院长颜宁与清华大学靳雪芹、深圳医学科学院黄健作为共同通讯作者，在国际顶尖学术期刊 Nature 上发表了一篇结构生物学论文。研究团队利用冷冻电子显微镜技术，解析了人体神经系统中重要的蛋白通道与 3 种动物毒素结合的微观结构。 论文上线数月后，国际学术交流平台 PubPeer 上突然出现 6 条匿名评论， 直指该论文底层源数据存在多处高度雷同与人为修改痕迹 。在两组包含 404 个数据点的实验记录里，有 380 个数值完全一致，另外 24 个数值出现了插入数字、替换数字或删除负号等精准变动。这一系列针对",
+     "source": "IT之家",
+     "zh": "颜宁团队 Nature 论文被质疑篡改数据，本人回应称已致信学术委员会组织第三方评估"
+    },
+    {
+     "title": "德国独立站红人营销单条CPA 38欧，是继续加预算还是换渠道？",
+     "link": "https://www.baijing.cn/question/639151",
+     "pubDate": "Fri, 04 Dec 2026 03:17:16 +0000",
+     "summary": "德国独立站做家居香氛，团队5人，月投放预算1.2万欧，起量阶段。上季度在Instagram和TikTok找了12个德语中小红人做佣金+固定费合作，总花费约9600欧，带回约250单，折算CPA 38欧，而同期Google Shopping的CPA只有21欧。红人视频的自然播放和收藏数据看着不错，但站内加购转化只有1.8%，落地页也换过两版、加了德语尺码和退换说明，没明显起色。现在纠结的是：这38欧的CPA在德国红人渠道算正常水位，还是我们的选人/佣金结构有问题？判断该继续加预算还是把预算挪回搜索，看哪个指标？",
+     "source": "白鲸出海",
+     "zh": "德国独立站红人营销单条CPA 38欧，是继续加预算还是换渠道？"
+    },
+    {
+     "title": "AI冲击金融安全网，全球银行防线恐提前告急",
+     "link": "https://www.huxiu.com/article/4910849.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 11:16:24 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘 加密技术因人工智能的快速发展而受到冲击。监管机构敦促各银行在加密技术被攻破之前加快推进相关工作，全球各家银行正准备应对一笔比预期更早到来的、用于全面升级网络安全系统的巨额开支。 据悉，全球各地的监管机构已要求金融机构紧急加快准备工作，以应对用于保护整个金融系统信息和支付安全的加密系统遭到破坏的情况。 知情人士透露，欧洲央行正着手致函欧元区各大银行的负责人，敦促他们加快开发更先进的加密系统，并要求其汇报进展情况。 周三，美国国家安全局警告称，前沿AI实验室披露了新的发现，这些发现对“保护敏感信息的加密系统构成了重大威胁”，这使得人们对AI对网络安全构成",
+     "source": "虎嗅",
+     "zh": "AI冲击金融安全网，全球银行防线恐提前告急"
+    },
+    {
+     "title": "Claude AI 解析约 2 分钟行车异响录音，帮车主精准定位后轮轴承问题",
+     "link": "https://www.ithome.com/1/036/842.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:14:49 GMT",
+     "summary": "IT之家 12 月 4 日消息，网友 u/poetry_in_shm 于 12 月 3 日在 Reddit 社区发帖，称其调用 AI 模型 Claude，仅凭一段约 2 分钟的行车录音，就成功锁定汽车后轮轴承故障。 随后，专业机械师的检查结果与 AI 的诊断完全一致，引发网友关注。 根据帖子内容，该车主在行车过程中发现爱车突然出现低沉、有节奏的异常声响，类似“有人在旁边调校摩托车”。由于其不懂汽车维修，于是他决定请 Claude AI 帮忙分析。IT之家附上相关截图如下： 车主录制了车辆以每小时 20 英里匀速行驶的约 2 分钟音频，并调用 Claude Opus 5.5 Max 模型处理器。",
+     "source": "IT之家",
+     "zh": "Claude AI 解析约 2 分钟行车异响录音，帮车主精准定位后轮轴承问题"
+    },
+    {
+     "title": "GOG 平台喜加一：冒险游戏《Overclocked：A History of Violence》免费领",
+     "link": "https://www.ithome.com/1/036/841.htm",
+     "pubDate": "Fri, 04 Dec 2026 03:14:35 GMT",
+     "summary": "IT之家 12 月 4 日消息，GOG 平台现已开启冒险游戏《Overclocked：A History of Violence》免费领取活动， 玩家可以在北京时间 12 月 5 日晚上 22 点前领取 ，IT之家附游戏商品页（ https://www.gog.com/en/game/overclocked_a_history_of_violence ）。 《Overclocked: A History of Violence》最早于 2008 年 4 月 7 日发售，采用点击式操作玩法，玩家需要探索场景、寻找线索，并通过与不同角色互动推动剧情发展。游戏共包含 45 个不同地点，场景采用预渲染",
+     "source": "IT之家",
+     "zh": "GOG 平台喜加一：冒险游戏《Overclocked：A History of Violence》免费领"
+    },
+    {
+     "title": "AI安全进入下半场，如何管住Agent？",
+     "link": "https://www.tmtpost.com/8228059.html",
+     "pubDate": "Fri, 04 Dec 2026 11:11:05 +0800",
+     "summary": "AI正在将网络安全攻防推向机器速度，而拥有自主行动能力的Agent，也成为企业安全治理的新对象。",
+     "source": "钛媒体",
+     "zh": "AI安全进入下半场，如何管住Agent？"
+    },
+    {
+     "title": "DoorDash says hackers used AI tools to access users&apos; data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)",
+     "link": "https://www.techmeme.com/261203/p69#a261203p69",
+     "pubDate": "Thu, 03 Dec 2026 22:10:01 -0500",
+     "summary": "Natalie Lung / Bloomberg : DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed &nbsp; &mdash;&nbsp; DoorDash Inc. said that unauthorized actors had used artificial intelligence tools to access th",
+     "source": "Techmeme",
+     "zh": "DoorDash says hackers used AI tools to access users&apos; data in the US, Canada, Australia, and New Zealand, but no payment card info or passwords were accessed (Natalie Lung/Bloomberg)"
+    },
+    {
+     "title": "延长义务教育年限，教育竞争也不会自动消失",
+     "link": "https://www.huxiu.com/article/4910841.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 11:01:09 +0800",
+     "summary": "本文来自微信公众号： 冰川思享号 ，作者：青柳 人们争的看似是一个高中学位、一个大学学位，但归根结底，争的还是学位背后的经济机会和发展空间。 12月2日，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》，明确提出“探索延长义务教育年限”。 不过，据专家介绍，究竟是向下延伸，将学前教育纳入义务教育，还是向上延伸，将高中阶段教育纳入义务教育，目前尚无明确方案。 我国的义务教育制度，确立于1986年颁布的《中华人民共和国义务教育法》。这部法律规定国家实行九年义务教育，制度确立至今已40年。 而在人口结构和教育供求关系都已发生深刻变化的今天，重新审视义务教育年限，无论是人口下行",
+     "source": "虎嗅",
+     "zh": "延长义务教育年限，教育竞争也不会自动消失"
+    },
+    {
+     "title": "GP、LP反目：硕世生物控制权“罗生门”",
+     "link": "https://www.tmtpost.com/8228306.html",
+     "pubDate": "Fri, 04 Dec 2026 11:01:00 +0800",
+     "summary": "潮起潮落，与公司治疗内核。",
+     "source": "钛媒体",
+     "zh": "GP、LP反目：硕世生物控制权“罗生门”"
+    },
+    {
      "title": "巴西手游接入 Pix 后付费转化没起来，是素材本地化没做到位吗？",
      "link": "https://www.baijing.cn/question/639150",
      "pubDate": "Fri, 04 Dec 2026 02:57:14 +0000",
@@ -1760,14 +1864,6 @@ window.INDUSTRY_DATA = {
      "summary": "随着人形机器人接近真正的通用生产力，安全不再只是一个工程问题，也在成为决定其商业价值的重要因素。",
      "source": "钛媒体",
      "zh": "人形机器人，需要一道新的围栏"
-    },
-    {
-     "title": "特斯拉汽车充电站虚拟排队系统在美国实际投用遇阻，部分车主素质不佳导致插队问题频发",
-     "link": "https://www.ithome.com/1/036/814.htm",
-     "pubDate": "Fri, 04 Dec 2026 02:45:35 GMT",
-     "summary": "IT之家 12 月 4 日消息，随着节假日期间特斯拉超级充电站（Supercharger）客流量持续增加，部分热门站点经常出现车辆排队等候充电的情况。为缓解这一问题，特斯拉此前测试了一套虚拟排队系统，近期已将其推广至美国 300 多个充电站。不过，该系统在实际使用中暴露出不少问题，许多车主反映部分无良司机并不遵守虚拟队列顺序。 按照这套机制，车辆抵达繁忙的超级充电站后，系统会提示车主加入等候名单，并提供预计等待时间。轮到车主后，系统会指定一个充电车位，并要求其在 3 分钟内开始充电。如果车主需要更多时间，还可以额外申请 30 秒。 从设计思路来看，这套系统能够让车主不必在充电站内依次排队等待，",
-     "source": "IT之家",
-     "zh": "特斯拉汽车充电站虚拟排队系统在美国实际投用遇阻，部分车主素质不佳导致插队问题频发"
     },
     {
      "title": "Nvidia says Jensen Huang&apos;s Thursday testimony demonstrates the company&apos;s \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)",
@@ -1794,14 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "1.35亿赌鲜啤，品渥食品不甘只做“搬运工”"
     },
     {
-     "title": "17 天实现翻倍：全球超 40 万款 App 已为苹果首款折叠 iPhone Duo 适配优化",
-     "link": "https://www.ithome.com/1/036/813.htm",
-     "pubDate": "Fri, 04 Dec 2026 02:41:33 GMT",
-     "summary": "IT之家 12 月 4 日消息，苹果营销负责人格雷格 · 乔斯维亚克（Greg Joswiak）今日（12 月 4 日）通过个人账号， 在 X 平台宣布全球已有超过 40 万款 App 已针对苹果首款折叠 iPhone Duo 适配优化。 IT之家附上相关时间节点信息如下： 时间 苹果公布内容 关键信息 2026 年 9 月 9 日 苹果发布 iPhone Duo 苹果表示 iOS 27 专为 iPhone Duo 设计，苹果自家应用已针对该设备优化，并开放相关 SDK 与 Xcode 工具支持；设备将随 iOS 27.1 上市。 2026 年 10 月 16 日 开启预购 iPhone Du",
-     "source": "IT之家",
-     "zh": "17 天实现翻倍：全球超 40 万款 App 已为苹果首款折叠 iPhone Duo 适配优化"
-    },
-    {
      "title": "梁文锋给DeepSeek设安全红线，开发者还能拿到最强模型吗？",
      "link": "https://www.tmtpost.com/8228197.html",
      "pubDate": "Fri, 04 Dec 2026 10:40:00 +0800",
@@ -1818,60 +1906,12 @@ window.INDUSTRY_DATA = {
      "zh": "又一个大师进去了"
     },
     {
-     "title": "央视谈 AI 破解“抗量子密码”：现行密码系统仍然安全，公众不必因为这一理论发现而恐慌",
-     "link": "https://www.ithome.com/1/036/812.htm",
-     "pubDate": "Fri, 04 Dec 2026 02:38:42 GMT",
-     "summary": "IT之家 12 月 4 日消息，据央视新闻今日报道，近期，人工智能对密码安全的影响引发全球科技界广泛关注。一家美国人工智能公司公布了一组密码学研究论文，称团队通过一个尚未公开的模型发现了一个全新的算法， 有可能破解部分“抗量子密码” 。 在大规模量子计算到来之前，全球很多国家已经未雨绸缪，开始提前研发能够抵御量子计算攻击的新一代公钥密码，也就是“抗量子密码”。 2024 年，美国正式发布了首批“抗量子密码”标准。其中部分方案为了提升运算效率， 在底层设计中引入了一个特定的代数结构 。可没想到，恰恰是这层结构，被近期数学能力突飞猛进的 AI 抓住了机会，它辅助研究人员摸出了一条破解部分“抗量子密",
-     "source": "IT之家",
-     "zh": "央视谈 AI 破解“抗量子密码”：现行密码系统仍然安全，公众不必因为这一理论发现而恐慌"
-    },
-    {
-     "title": "白宫超级智能工作组与六家企业会面，要求年底前落实 AI 模型安全监督机制",
-     "link": "https://www.ithome.com/1/036/811.htm",
-     "pubDate": "Fri, 04 Dec 2026 02:37:46 GMT",
-     "summary": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，美国政府“超级智能工作组”主席、副主席及多家 AI 公司高管同意，为政府与前沿 AI 实验室达成的非约束性协议中的四项核心目标 设定正式期限 。其中，聘请外部安全审计人员的截止时间定在本月底。 白宫 AI 承诺书的签署方包括 SpaceX、谷歌、Meta、英伟达、OpenAI 和 Anthropic 。一名政府官员向美媒 Semafor 透露，各家 AI 公司还承诺为建立模型安全内部管控机制 制定明确的时间表 。 不过，此次达成的承诺中仍有一个关键问题没有明确：新设立的内部管控机制究竟要监测哪些“关键领域”，其完整定义尚未确定。 根据",
-     "source": "IT之家",
-     "zh": "白宫超级智能工作组与六家企业会面，要求年底前落实 AI 模型安全监督机制"
-    },
-    {
      "title": "Temu 美国全托管核价压到成本线，本地化素材还能撑住转化吗？",
      "link": "https://www.baijing.cn/question/639149",
      "pubDate": "Fri, 04 Dec 2026 02:36:55 +0000",
      "summary": "Temu 美国站全托管，家居收纳类目，起量中，团队 6 人，月广告预算约 3 万美元。上周核价被压到接近成本线，同时平台通知要求主图与短视频更贴近本地审美。我们试过把国内爆款素材直接翻译上架，结果美国站点击率只有 1.2%，加拿大站 0.9%，换了两版本地模特实拍后点击率到 2.1%，但核价后毛利只剩 4 个点，拍一条本地素材要 800 美元。现在卡在继续投本地素材还是回到低成本模板之间，想确认在核价持续压低的情况下，本地化素材的投入产出该用什么标准判断，是先保点击率还是先保毛利？",
      "source": "白鲸出海",
      "zh": "Temu 美国全托管核价压到成本线，本地化素材还能撑住转化吗？"
-    },
-    {
-     "title": "日资餐饮大爆发，火的不止寿司郎",
-     "link": "https://www.tmtpost.com/8228189.html",
-     "pubDate": "Fri, 04 Dec 2026 10:34:00 +0800",
-     "summary": "高品质、性价比和仪式感。",
-     "source": "钛媒体",
-     "zh": "日资餐饮大爆发，火的不止寿司郎"
-    },
-    {
-     "title": "微软推出智能终端 0.3.3301.0 版本：支持 OSC 7501 开放标准、改进 AI 智能体状态反馈机制",
-     "link": "https://www.ithome.com/1/036/802.htm",
-     "pubDate": "Fri, 04 Dec 2026 02:30:04 GMT",
-     "summary": "IT之家 12 月 4 日消息，微软现已发布 Intelligent Terminal 0.3.3301.0 版本更新，主要新增 OSC 7501 标准支持，改进 AI 智能体状态反馈机制，并修复窗口、标签页恢复等问题，同时优化侧边栏导航和显示效果。 公开信息显示，Intelligent Terminal 是微软基于 Windows Terminal 分支开发的一款开源终端项目，整体使用体验与标准版 Windows Terminal 相似，主要区别在于将 AI Agent 直接集成到命令行工作流中，方便开发者通过终端调用和管理 AI 智能体。 此次更新的一项重要改进是支持 OSC 7501。这",
-     "source": "IT之家",
-     "zh": "微软推出智能终端 0.3.3301.0 版本：支持 OSC 7501 开放标准、改进 AI 智能体状态反馈机制"
-    },
-    {
-     "title": "火箭已经能把卫星送上天，为什么还需要一辆“太空巴士”？",
-     "link": "https://www.tmtpost.com/8228187.html",
-     "pubDate": "Fri, 04 Dec 2026 10:28:00 +0800",
-     "summary": "火箭的技术红利，正在创造新的竞争对手。",
-     "source": "钛媒体",
-     "zh": "火箭已经能把卫星送上天，为什么还需要一辆“太空巴士”？"
-    },
-    {
-     "title": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
-     "link": "https://www.ithome.com/1/036/794.htm",
-     "pubDate": "Fri, 04 Dec 2026 02:27:40 GMT",
-     "summary": "IT之家 12 月 4 日消息，特斯拉 CEO 埃隆 · 马斯克于当地时间周四表示， 他预计通用型 Optimus 人形机器人将在“大约一年后”上市 。 马斯克在特斯拉 2026 年度股东大会上表示，从长远来看，Optimus 人形机器人预计将占特斯拉收入的 80%。“我认为这也是未来令人惊叹的一部分。谁不想拥有自己的个人 C-3PO 或 R2-D2 呢？我觉得每个人都会想要这样的东西，”他强调说。（IT之家注：C-3PO 和 R2-D2 都是《星球大战》中虚构的机器人） 马斯克强调，制造 Optimus 人形机器人比开发其原型要困难得多。他补充说， 特斯拉预计在明年第四季度之前能够生产出功能",
-     "source": "IT之家",
-     "zh": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产"
     },
     {
      "title": "Anthropic will join the Nasdaq 100 before market open on December 21 at Nasdaq&apos;s annual review; it was eligible for expedited inclusion after new rules in May (Lu Wang/Bloomberg)",
@@ -1906,28 +1946,12 @@ window.INDUSTRY_DATA = {
      "zh": "M-Pesa 收款对接后，肯尼亚用户为什么在支付页流失这么高？"
     },
     {
-     "title": "视觉通胀之后：美妆品牌的归类债务与复述赤字",
-     "link": "https://www.huxiu.com/article/4910822.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 10:15:35 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月3日消费者第一视角一致性营销 2025年中国化妆品零售额4653亿元，同比增长5.1%，跑赢了社零大盘的3.7%。同一时间窗口里，全年有2.69万个品牌从市场上消失，行业TOP50品牌的增速是行业平均水平的4倍。扩容与出清同时发生，这不是一个“增长还是衰退”的问题，而是一个结构问题：准入的通道在变宽，留在里面的条件在变窄。 美妆行业当下真正的困境，很少被准确地命名。它通常被说成“流量贵了”“消费者理性了”“白牌卷死了品牌”。这些描述都对，但都停留在症状层面。如果换一个认知框架来看，症状背后的病理要清楚",
-     "source": "虎嗅",
-     "zh": "视觉通胀之后：美妆品牌的归类债务与复述赤字"
-    },
-    {
      "title": "Qwen4-35B-A3B",
      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
      "pubDate": "Fri, 04 Dec 2026 02:12:12 +0000",
-     "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 109 # Comments: 17",
+     "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 150 # Comments: 26",
      "source": "Hacker News",
      "zh": "Qwen4-35B-A3B"
-    },
-    {
-     "title": "谁来托举中国民营火箭，熬过商业航天的试错期",
-     "link": "https://www.huxiu.com/article/4910820.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 10:12:03 +0800",
-     "summary": "本文来自微信公众号： 太空可达 ，作者：SpaceCodex 进入2026年四季度，全球商业发射市场的运力紧张，已演变为一场真金白银的档期争夺。 10月14日，美国火箭公司Rocket Lab宣布中型可复用火箭“中子号”首飞推迟至2027年。不到一个月后的11月9日，公司又公告，这型尚未上过天的新火箭基础报价从5500万美元涨了近三成至7000万美元，下一批可订档期已排至2030年代。 几天后，供给进一步收紧。11月15日，美国联合发射联盟（ULA）的火神号发射失利，所载40颗亚马逊卫星全部损失，火神号随后停飞。两天后，芬兰SAR卫星公司ICEYE提出以约20.5亿欧元全现金要约收购意大利火箭",
-     "source": "虎嗅",
-     "zh": "谁来托举中国民营火箭，熬过商业航天的试错期"
     },
     {
      "title": "法国站 EPR 环保合规申报没做完，会不会卡住回款和清关时效？",
@@ -1952,30 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ashley Gold / Semafor : Source: the White House's AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors &nbsp; &mdash;&nbsp; THE SCOOP&nbsp; &mdash;&nbsp; The Trump administration's AI task force chairs agreed on Thursda",
      "source": "Techmeme",
      "zh": "Source: the White House&apos;s AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)"
-    },
-    {
-     "title": "沙特COD素材本地化后签收率不升反降，问题出在哪？",
-     "link": "https://www.baijing.cn/question/639146",
-     "pubDate": "Fri, 04 Dec 2026 01:20:05 +0000",
-     "summary": "我们做中东COD美妆个护，主攻沙特，团队8人，日均单量400左右。之前素材直接翻译中文脚本，签收率只有52%，后来换成当地女模特实拍、阿拉伯语配音、突出“开箱验货再付款”，签收率涨到61%，但回款周期反而从18天拉长到25天，物流商说部分地址派送失败要二次派送。现在卡在素材强调验货后用户更爱拖到派送点自提，回款更慢。想请教：COD素材里该不该弱化验货话术来换回款速度，这个取舍的判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "沙特COD素材本地化后签收率不升反降，问题出在哪？"
-    },
-    {
-     "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-     "link": "https://ctlogs.dev/",
-     "pubDate": "Fri, 04 Dec 2026 01:05:36 +0000",
-     "summary": "Article URL: https://ctlogs.dev/ Comments URL: https://news.ycombinator.com/item?id=50754944 Points: 11 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Certificate Transparency Search: All CT Logs, Free JSON API"
-    },
-    {
-     "title": "TikTok Shop 日本直播选品，备货和退货率怎么权衡？",
-     "link": "https://www.baijing.cn/question/639145",
-     "pubDate": "Fri, 04 Dec 2026 00:57:53 +0000",
-     "summary": "日本站直播刚起量，团队5个人，主营家居收纳小件，月GMV约80万日元。现在卡在选品和备货上：直播测了12款，只有3款稳定出单，但其中一款折叠收纳箱退货率达到18%，主要是尺寸和图片不符。备货方面不敢压太多，怕滞销，结果爆款断货两次，直播流量直接掉。已经试过小批量空运补货、调整详情页尺寸说明，退货还是压不下来。想请教做过日本站的同行，直播选品时怎么判断哪些款值得提前备货、哪些只做预售？退货率多高就该砍掉一个品？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop 日本直播选品，备货和退货率怎么权衡？"
     }
    ]
   },
@@ -2234,6 +2234,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "深成指、创业板指均跌逾2% 全市场下跌个股超5100只",
+     "link": "http://stock.eastmoney.com/news/11215,202612043947521287.html",
+     "pubDate": "Fri, 04 Dec 2026 11:22:41 +0800",
+     "summary": "12月4日上午，深证成指跌逾2%，上证指数跌1.16%，创业板指跌2.53%。沪深京三市下跌个股超5100只。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "深成指、创业板指均跌逾2% 全市场下跌个股超5100只"
+    },
+    {
+     "title": "OpenAI营收不及内部目标引发AI股担忧，美股期货下跌",
+     "link": "http://finance.eastmoney.com/news/1351,202612043947517368.html",
+     "pubDate": "Fri, 04 Dec 2026 11:20:29 +0800",
+     "summary": "据《华尔街日报》周四晚间援引知情人士报道，OpenAI11月份的营收折合年化运行率约为500亿美元，与9月份大致持平。一名知情人士称，这一数字比该公司内部目标低20%。这一消息引发了市场对OpenAI需求状况的担忧，进而使外界对其巨额支出承诺，以及在芯片、AI算力等领域的投资计划产生疑问。这篇报道还可能给OpenAI的上市计划带来阻碍。上市融资原本有望在该公司近期融资遇挫后，为ChatGPT补充资金。受此影响，道指 期货 下跌0.3%，标普500指数 期货 跌幅一度扩大至1%，纳指 期货 跌幅一度扩大至1.6%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "OpenAI营收不及内部目标引发AI股担忧，美股期货下跌"
+    },
+    {
+     "title": "化工板块回调，资金逢低关注化工ETF国泰（516220）",
+     "link": "http://stock.eastmoney.com/news/11622,202612043947520510.html",
+     "pubDate": "Fri, 04 Dec 2026 11:20:27 +0800",
+     "summary": "12月4日，A股市场主要指数集体走弱。在市场整体调整的背景下，周期性的化工板块也出现回调，化工ETF国泰（516220）所跟踪的中证细分化工产业主题指数下跌2.51%。 尽管板块短期承压，但资金流向显示出不同信号。根据最新数据，化工ETF国泰（516220）在上一交易日，即12月3日，逆市获得370.61万元的资金净流入。这或表明部分投资者认可当前化工板块的长期价值，并选择在调整期间进行布局。 公开资料显示，化工ETF国泰（516220）紧密跟踪中证细分化工产业主题指数。该指数旨在从化工细分产业中，挑选出规模较大、流动性好的龙头上市公司作为样本，以全面反映化工细分领域的整体市场表现。 从投资价",
+     "source": "东方财富股票",
+     "zh": "化工板块回调，资金逢低关注化工ETF国泰（516220）"
+    },
+    {
+     "title": "沪深300指数下跌1%至4019.02点",
+     "link": "http://stock.eastmoney.com/news/11215,202612043947520771.html",
+     "pubDate": "Fri, 04 Dec 2026 11:19:58 +0800",
+     "summary": "每经AI快讯，12月4日，沪深300指数下跌1%至4019.02点。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "沪深300指数下跌1%至4019.02点"
+    },
+    {
+     "title": "韩国KOSPI指数跌2%，此前一度涨3%",
+     "link": "http://stock.eastmoney.com/news/1439,202612043947520393.html",
+     "pubDate": "Fri, 04 Dec 2026 11:19:58 +0800",
+     "summary": "每经AI快讯，12月4日，韩国KOSPI指数跌2%，报5407.11点，此前一度涨3%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "韩国KOSPI指数跌2%，此前一度涨3%"
+    },
+    {
+     "title": "现货黄金失守3700美元/盎司",
+     "link": "http://finance.eastmoney.com/news/11253,202612043947520612.html",
+     "pubDate": "Fri, 04 Dec 2026 11:19:37 +0800",
+     "summary": "12月4日，现货黄金失守3700美元/盎司，日内跌0.88%。同花顺黄金现货价格报793.0元/克，现跌1.04%。 （文章来源：财闻）",
+     "source": "东方财富股票",
+     "zh": "现货黄金失守3700美元/盎司"
+    },
+    {
+     "title": "今年前11个月全国新开国际航空货运航线156条",
+     "link": "http://www.eeo.com.cn/2026/1204/1112690.shtml",
+     "pubDate": "Fri, 04 Dec 2026 11:08:40 +0800",
+     "summary": "今年前11个月全国共新开国际航空货运航线150多条，航向结构以亚洲、欧洲为主。",
+     "source": "经济观察网",
+     "zh": "今年前11个月全国新开国际航空货运航线156条"
+    },
+    {
      "title": "A股三大股指冲高回落集体转跌，白酒大涨，科技权重走低，恒科指早盘涨2%后回落飘绿，MiniMax暴涨30%",
      "link": "https://wallstreetcn.com/articles/3787338",
      "pubDate": "Fri, 04 Dec 2026 11:02:46 +0800",
@@ -2322,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "黄金5000美元何时“兑现”？美银：明年仍充满挑战 需等利率拐点确认！"
     },
     {
-     "title": "部署五个方面重点任务 《国家消防工作“十五五”规划》印发",
-     "link": "http://www.eeo.com.cn/2026/1204/1112595.shtml",
-     "pubDate": "Fri, 04 Dec 2026 10:18:09 +0800",
-     "summary": "《规划》提出，到2030年，消防安全治理体系和能力现代化建设取得明显进展，以事前预防为主的治理模式有效建立，中国特色消防救援力量体系全面建成，全灾种、大应急综合救援能力全面提升，队伍正规化、专业化、职业化建设水平整体跃升，消防工作法治化、社会化、数智化水平达到新高度。",
-     "source": "经济观察网",
-     "zh": "部署五个方面重点任务 《国家消防工作“十五五”规划》印发"
-    },
-    {
      "title": "首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”",
      "link": "https://wallstreetcn.com/articles/3787316",
      "pubDate": "Fri, 04 Dec 2026 10:17:27 +0800",
@@ -2368,14 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
      "source": "CNBC",
      "zh": "Jensen Huang testimony shows national security commitment, Nvidia says"
-    },
-    {
-     "title": "一身涂装超75小时，宝马7系把豪华做进细节",
-     "link": "http://www.eeo.com.cn/2026/1204/1112549.shtml",
-     "pubDate": "Fri, 04 Dec 2026 09:54:58 +0800",
-     "summary": "从双质感涂装到新世代座舱与电池技术，宝马将个性化工艺与智能化、电动化升级结合，进一步丰富7系的旗舰豪华体验。",
-     "source": "经济观察网",
-     "zh": "一身涂装超75小时，宝马7系把豪华做进细节"
     },
     {
      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
@@ -2432,46 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "今日早盘，A股 网络安全 、 量子科技 概念大幅高开 ， 格尔软件 、 吉大正元 走出5天4板， 神州信息 、 电科网安 、 大唐电信 一字涨停， 三未信安 、 科大国创 、 国盾量子 涨超9%。 昨晚美股已经“涨”声如潮。当地时间12月3日（周四）， 美股量子计算、 网络安全 板块走强 ， Quantum X Labs涨超108% ，Arqit Quantum涨超39%，Quantinuum涨超27%，IonQ涨超6%，D-Wave Quantum涨超6%，Cloudflare涨超10%， 派拓网络 涨超10%。 Quantum X Labs涨超108% 另一边加密货币概念股出现明显回调，S",
      "source": "东方财富资讯",
      "zh": "AI引爆“千年虫2.0” 向后量子密码迁移将催生哪些需求？"
-    },
-    {
-     "title": "Veeva outlines IQVIA rollout to move “all new studies” live in May as Falcon pipeline builds around “7-figure deals”",
-     "link": "https://seekingalpha.com/news/4679391-veeva-outlines-iqvia-rollout-to-move-all-new-studies-live-in-may-as-falcon-pipeline-builds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 20:32:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Veeva outlines IQVIA rollout to move “all new studies” live in May as Falcon pipeline builds around “7-figure deals”"
-    },
-    {
-     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 01:30:00 GMT",
-     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
-    },
-    {
-     "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
-     "link": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 01:02:35 GMT",
-     "summary": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
-     "source": "Financial Times",
-     "zh": "Six crucial moments from Nvidia chief Huang’s Senate testimony"
-    },
-    {
-     "title": "Ulta Beauty projects fiscal 2026 EPS of $29.05-$29.25 as it raises sales outlook to about $13.4B",
-     "link": "https://seekingalpha.com/news/4679390-ulta-beauty-projects-fiscal-2026-eps-of-29_05-29_25-as-it-raises-sales-outlook-to-about-13_4b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 20:02:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ulta Beauty projects fiscal 2026 EPS of $29.05-$29.25 as it raises sales outlook to about $13.4B"
-    },
-    {
-     "title": "Oil futures fall as focus returns to global glut, rising U.S. inventories",
-     "link": "https://seekingalpha.com/news/4679388-oil-futures-fall-as-focus-returns-to-global-glut-rising-us-inventories?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 19:50:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Oil futures fall as focus returns to global glut, rising U.S. inventories"
     }
    ]
   },

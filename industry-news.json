@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/4 07:52:03",
+ "generated_at": "2026/12/4 08:12:01",
  "recent_days": 7,
  "industries": [
   {
@@ -257,20 +257,60 @@
    "total": 9,
    "items": [
     {
+     "title": "Jensen Huang faces bipartisan Senate questioning on smuggling, Megaspeed ties and his reinstatement",
+     "link": "https://www.digitimes.com/news/a20261204VL200/nvidia-ceo-chips-jensen-huang-2025.html",
+     "pubDate": "Thu, 3 Dec 2026 23:53:27 GMT",
+     "summary": "Nvidia CEO Jensen Huang, in his first public testimony since his reinstatement, conceded that computers carrying the company's chips are being smuggled, while insisting that Nvidia never knowingly sold to anyone diverting them to China. That defense failed to satisfy a Senate Banking Committee, wher",
+     "source": "DIGITIMES",
+     "zh": "Jensen Huang faces bipartisan Senate questioning on smuggling, Megaspeed ties and his reinstatement"
+    },
+    {
+     "title": "Japan, South Korea battery giants target AI data centers",
+     "link": "https://www.digitimes.com/news/a20261203PD224/data-production-capacity-panasonic-growth.html",
+     "pubDate": "Thu, 3 Dec 2026 23:43:31 GMT",
+     "summary": "The global battery industry is entering a new round of capacity reconfiguration. As electric vehicle (EV) demand growth slows, demand for backup power and high-power batteries from AI data centers is rising rapidly, prompting Japan's Panasonic Energy and South Korea's Samsung SDI and LG Energy Solut",
+     "source": "DIGITIMES",
+     "zh": "Japan, South Korea battery giants target AI data centers"
+    },
+    {
+     "title": "AI servers to drive over 60% of electronics assembly growth through 2030",
+     "link": "https://www.digitimes.com/news/a20261203VL231/ai-server-electronics-growth-manufacturing-market-2030.html",
+     "pubDate": "Thu, 3 Dec 2026 23:43:02 GMT",
+     "summary": "The global electronics assembly market is set to almost double, from US$2.1 trillion in 2025 to US$4.0 trillion in 2030, with AI servers and storage contributing about 62% of the growth, according to the Global Electronics Association.",
+     "source": "DIGITIMES",
+     "zh": "AI servers to drive over 60% of electronics assembly growth through 2030"
+    },
+    {
+     "title": "Amazon Leo ramps up manufacturing, but SpaceX's vertical integration remains a formidable advantage",
+     "link": "https://www.digitimes.com/news/a20261203VL225/amazon-manufacturing-spacex-vertical-integration-leo.html",
+     "pubDate": "Thu, 3 Dec 2026 23:40:31 GMT",
+     "summary": "Competition in the low Earth orbit (LEO) satellite market has long been shaped by SpaceX's dominance, which other prominent players in the industry have found increasingly difficult to challenge.",
+     "source": "DIGITIMES",
+     "zh": "Amazon Leo ramps up manufacturing, but SpaceX's vertical integration remains a formidable advantage"
+    },
+    {
+     "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+     "link": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html",
+     "pubDate": "Thu, 3 Dec 2026 23:39:54 GMT",
+     "summary": "Semiconductor testing and analysis provider Materials Analysis Technology (MA-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. With Japan and the US emerging as its primary overseas growth",
+     "source": "DIGITIMES",
+     "zh": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge"
+    },
+    {
+     "title": "Ma-tek's Japan revenue surges 30% YoY as capacity tightens; new Kanto lab to launch in 2027",
+     "link": "https://www.digitimes.com/news/a20261202PD231/2027-revenue-launch-capacity-equipment.html",
+     "pubDate": "Thu, 3 Dec 2026 23:39:02 GMT",
+     "summary": "Surging semiconductor investments across Japan, spanning wafer fabs, advanced processes, and equipment and materials supply chains, are fueling strong demand for materials analysis, failure analysis, and reliability testing. Materials Analysis Technology (Ma-tek) has steadily expanded its Japanese f",
+     "source": "DIGITIMES",
+     "zh": "Ma-tek's Japan revenue surges 30% YoY as capacity tightens; new Kanto lab to launch in 2027"
+    },
+    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
      "summary": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Let’s Get Physical (AI) with Humanoid Robotics"
-    },
-    {
-     "title": "Taiwan's National Development Fund eyes NT$50 billion income from TSMC investment in 2027",
-     "link": "https://www.digitimes.com/news/a20261203PD237/tsmc-investment-2027-taiwan-industrial.html",
-     "pubDate": "Thu, 3 Dec 2026 18:53:00 GMT",
-     "summary": "Taiwan's National Development Fund (NDF), TSMC's single largest shareholder with 1.65 billion shares, received NT$31.4 billion (US$952.3 million) in income from TSMC in 2025. National Development Council (NDC) Minister Chun-hsien Yeh told the Legislative Yuan on December 2 that the NDF's total incom",
-     "source": "DIGITIMES",
-     "zh": "Taiwan's National Development Fund eyes NT$50 billion income from TSMC investment in 2027"
     },
     {
      "title": "CTO Interview with Anirudh Kothur of Tuple Tech",
@@ -289,52 +329,12 @@
      "zh": "ST to acquire PICadvanced, expanding its silicon photonics design and development"
     },
     {
-     "title": "Huawei's HarmonyOS bet pays off for 71,000 staff",
-     "link": "https://www.digitimes.com/news/a20261203VL211/huawei-harmonyos-staff-android-apps.html",
-     "pubDate": "Thu, 3 Dec 2026 17:52:00 GMT",
-     "summary": "Huawei has rewarded almost 71,000 people for building HarmonyOS. Twelve years in, it is the only operating system of real scale outside the Android&ndash;iOS duopoly. More than 103 million phones, tablets and PCs run HarmonyOS 5, 6 or 7, and its ecosystem spans over 1.48 billion IoT devices.",
-     "source": "DIGITIMES",
-     "zh": "Huawei's HarmonyOS bet pays off for 71,000 staff"
-    },
-    {
-     "title": "China's optical module giants bet US$7.4 billion on an AI supply crunch",
-     "link": "https://www.digitimes.com/news/a20261202VL232/inventory-2027-market.html",
-     "pubDate": "Thu, 3 Dec 2026 17:51:00 GMT",
-     "summary": "China's three largest optical module makers, Zhongji Innolight, Eoptolink, and TFC Optical Communication, have just posted the best quarter in their history. Investors sold the shares anyway. The companies have answered with two moves. They are buying back stock, and they have built up nearly CNY50 ",
-     "source": "DIGITIMES",
-     "zh": "China's optical module giants bet US$7.4 billion on an AI supply crunch"
-    },
-    {
-     "title": "Tech Forum 2027: CXMT takes its server DRAM global",
-     "link": "https://www.digitimes.com/news/a20261203PD208/cxmt-dram-2027-demand-2026.html",
-     "pubDate": "Thu, 3 Dec 2026 17:51:00 GMT",
-     "summary": "AI demand has tightened DRAM supply, and CXMT is continuing to expand capacity. Demand for server memory is still growing much faster than DRAM supply, which lets the Chinese memory maker benefit from the industry's supercycle. CXMT already ships server memory overseas through Chinese server makers.",
-     "source": "DIGITIMES",
-     "zh": "Tech Forum 2027: CXMT takes its server DRAM global"
-    },
-    {
      "title": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/silvaco-031226.shtml",
      "pubDate": "Thu, 3 Dec 2026 17:20:13 GMT",
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
-    },
-    {
-     "title": "Tech Forum 2027: When every PC becomes an AI PC, what is left to sell?",
-     "link": "https://www.digitimes.com/news/a20261202VL227/pc-2027-ai-pc-growth-hardware.html",
-     "pubDate": "Thu, 3 Dec 2026 16:50:00 GMT",
-     "summary": "After years of positioning AI as its next major growth engine, the notebook industry now faces an awkward turning point: AI capabilities are becoming increasingly ubiquitous, yet consumers are not necessarily buying more computers.",
-     "source": "DIGITIMES",
-     "zh": "Tech Forum 2027: When every PC becomes an AI PC, what is left to sell?"
-    },
-    {
-     "title": "Tech Forum 2027: US, Chinese robotaxi leaders adopt four strategies to accelerate expansion across the Middle East, Europe and Asia",
-     "link": "https://www.digitimes.com/news/a20261202PD221/robotaxi-autonomous-driving-expansion-europe-middle-east.html",
-     "pubDate": "Thu, 3 Dec 2026 16:25:00 GMT",
-     "summary": "Robotaxi commercialization is rapidly expanding beyond the US and China into the Middle East, Europe and other Asian markets, as leading autonomous-driving companies increasingly rely on local partnerships to navigate regulatory requirements, transportation ecosystems and road conditions. In 2026, o",
-     "source": "DIGITIMES",
-     "zh": "Tech Forum 2027: US, Chinese robotaxi leaders adopt four strategies to accelerate expansion across the Middle East, Europe and Asia"
     },
     {
      "title": "MPD springs into action with pogo pins for test probe tips",
@@ -505,6 +505,30 @@
    "total": 5,
    "items": [
     {
+     "title": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
+     "link": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031/",
+     "pubDate": "Fri, 04 Dec 2026 00:08:32 +0000",
+     "summary": "Unbox Robotics, an India-based developer of warehouse robotics and automated sortation systems, has formed a strategic partnership with German intralogistics technology company Budde Group to expand its operations across Europe. The partnership combines Unbox Robotics’ modular robotic sortation tech",
+     "source": "Robotics & Automation",
+     "zh": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe"
+    },
+    {
+     "title": "How field robots that collect data could change the way cities respond to disease outbreaks",
+     "link": "https://roboticsandautomationnews.com/2026/12/04/how-field-robots-that-collect-data-could-change-the-way-cities-respond-to-disease-outbreaks/108027/",
+     "pubDate": "Fri, 04 Dec 2026 00:03:29 +0000",
+     "summary": "By Rishivarathan Ilangovan, Manojkumar Devarassu and Mohan Rajesh Elara – at the Singapore University of Technology and Design Cities usually learn where disease risk lies only after people fall ill. Robots that patrol public spaces every day could show them where it is building first. When dengue b",
+     "source": "Robotics & Automation",
+     "zh": "How field robots that collect data could change the way cities respond to disease outbreaks"
+    },
+    {
+     "title": "Minimal launches autonomous delivery vehicle built in London and trained on UK national AI supercomputer",
+     "link": "https://roboticsandautomationnews.com/2026/12/03/minimal-launches-autonomous-delivery-vehicle-built-in-london-and-trained-on-uk-national-ai-supercomputer/108022/",
+     "pubDate": "Thu, 03 Dec 2026 23:56:13 +0000",
+     "summary": "Minimal, a London-based physical AI technology company, has launched Bot, a compact autonomous electric delivery vehicle designed to operate on public roads rather than sidewalks. Designed and manufactured at the company’s factory in Park Royal, West London, Bot is scheduled to begin on-road trials ",
+     "source": "Robotics & Automation",
+     "zh": "Minimal launches autonomous delivery vehicle built in London and trained on UK national AI supercomputer"
+    },
+    {
      "title": "Applied Impact Robotics raises $5 million to commercialize oil tank inspection robot",
      "link": "https://roboticsandautomationnews.com/2026/12/03/applied-impact-robotics-raises-5-million-to-commercialize-oil-tank-inspection-robot/108019/",
      "pubDate": "Thu, 03 Dec 2026 23:44:28 +0000",
@@ -535,30 +559,6 @@
      "summary": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms. The post U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections"
-    },
-    {
-     "title": "Sea Machines unveils autonomy kit to convert existing vessels into unmanned craft",
-     "link": "https://roboticsandautomationnews.com/2026/12/03/sea-machines-unveils-autonomy-kit-to-convert-existing-vessels-into-unmanned-craft/108009/",
-     "pubDate": "Thu, 03 Dec 2026 22:35:02 +0000",
-     "summary": "Sea Machines Robotics, a developer of autonomous marine technology, has unveiled its Marine Fly-Away Kit (MFAK), a system designed to convert existing vessels into unmanned surface vessels (USVs) within a day. The kit is aimed at military operators seeking to introduce autonomous capabilities withou",
-     "source": "Robotics & Automation",
-     "zh": "Sea Machines unveils autonomy kit to convert existing vessels into unmanned craft"
-    },
-    {
-     "title": "MassRobotics opens applications for 2027 Physical AI Fellowship",
-     "link": "https://roboticsandautomationnews.com/2026/12/03/massrobotics-opens-applications-for-2027-physical-ai-fellowship/108006/",
-     "pubDate": "Thu, 03 Dec 2026 22:28:49 +0000",
-     "summary": "MassRobotics, in collaboration with Amazon Web Services (AWS) and Nvidia Inception, has opened applications for the third cohort of its Physical AI Fellowship, a program designed to accelerate the development and commercialization of robotics and physical AI technologies. The virtual program will ru",
-     "source": "Robotics & Automation",
-     "zh": "MassRobotics opens applications for 2027 Physical AI Fellowship"
-    },
-    {
-     "title": "PIA Automation and Siemens test humanoid robot on live production line",
-     "link": "https://roboticsandautomationnews.com/2026/12/03/pia-automation-and-siemens-test-humanoid-robot-on-live-production-line/108003/",
-     "pubDate": "Thu, 03 Dec 2026 22:21:17 +0000",
-     "summary": "PIA Automation is working with Siemens to test AI-powered humanoid robotics under real-world manufacturing conditions at the German industrial technology giant’s Amberg plant, with the aim of achieving full industrial readiness in the first half of 2027. The joint proof-of-concept project involves i",
-     "source": "Robotics & Automation",
-     "zh": "PIA Automation and Siemens test humanoid robot on live production line"
     },
     {
      "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
@@ -833,6 +833,30 @@
    "total": 9,
    "items": [
     {
+     "title": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker",
+     "link": "https://cleantechnica.com/2026/12/03/artisanal-pv-imagines-solar-carport-configuration-for-apocalypse-bunker/",
+     "pubDate": "Fri, 04 Dec 2026 00:03:25 +0000",
+     "summary": "In the past few weeks, the United States has witnessed a staggering coincidence of technology disruptions, a nationwide FAA Ground Stop, and outages at the NSA, Apple, JP Morgan Chase, and Microsoft, to name just a few. The institutions, organizations, and companies affected were quick to attribute ",
+     "source": "CleanTechnica",
+     "zh": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker"
+    },
+    {
+     "title": "The Permian's Next Oil Boom Lies Deeper",
+     "link": "https://oilprice.com/Energy/Crude-Oil/The-Permians-Next-Oil-Boom-Lies-Deeper.html",
+     "pubDate": "Thu, 03 Dec 2026 18:00:00 -0600",
+     "summary": "Oil drillers are moving deeper into the Permian to tap fresh resources, in the latest evidence that rumors of the basin’s death were greatly exaggerated. But that doesn’t mean there are no challenges. Wood Mackenzie recently released a report mapping over 8,000 oil and gas locations across the Midla",
+     "source": "OilPrice",
+     "zh": "The Permian's Next Oil Boom Lies Deeper"
+    },
+    {
+     "title": "5 Things to Know About the Bipartisan American Affordability & Jobs Act of 2026",
+     "link": "https://cleantechnica.com/2026/12/03/5-things-to-know-about-the-bipartisan-american-affordability-jobs-act-of-2026/",
+     "pubDate": "Thu, 03 Dec 2026 23:53:22 +0000",
+     "summary": "American families and businesses are feeling the pressure of rising electricity costs, while demand for power continues to grow. Meeting that demand will require building more energy infrastructure faster. President Trump just signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA)",
+     "source": "CleanTechnica",
+     "zh": "5 Things to Know About the Bipartisan American Affordability & Jobs Act of 2026"
+    },
+    {
      "title": "Chinese Brands At Auto Guangzhou Compete For The Future",
      "link": "https://cleantechnica.com/2026/12/03/chinese-brands-at-auto-guangzhou-compete-for-the-future/",
      "pubDate": "Thu, 03 Dec 2026 23:43:44 +0000",
@@ -895,14 +919,6 @@
      "summary": "The United States has taken significant steps in recent days to bolster its strategic presence in the Caucasus, signing agreements with Azerbaijan providing for enhanced security and economic cooperation, while also finalizing the structure of the entity that will build the TRIPP trade corridor in A",
      "source": "OilPrice",
      "zh": "Trump Expands U.S. Influence in the Caucasus With Landmark Deals"
-    },
-    {
-     "title": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
-     "pubDate": "Thu, 03 Dec 2026 12:31:53 -0600",
-     "summary": "Nigeria’s Dangote Group is exploring plans to build a 700,000-barrel-per-day (bpd) oil refinery and petrochemicals complex in Egypt, accelerating its expansion across Africa just days after completing the continent’s largest-ever initial public offering. The Nigerian conglomerate is in preliminary d",
-     "source": "OilPrice",
-     "zh": "Dangote Eyes Third Megarefinery as European Refiners Retreat"
     },
     {
      "title": "Why are California regulators rubber-stamping utility rate hikes?",
@@ -975,14 +991,6 @@
      "summary": "The projects will receive a combined €271 million ($293 million) in EU funding and install over 138 MW of electrolyzer capacity. The post EU signs grant agreements with five hydrogen projects appeared first on pv magazine Global .",
      "source": "pv magazine",
      "zh": "EU signs grant agreements with five hydrogen projects"
-    },
-    {
-     "title": "CATL and Octopus Want Trucking Fleets to Stop Buying Batteries",
-     "link": "https://cleantechnica.com/2026/12/03/catl-octopus-trucking-fleets-battery-swapping/",
-     "pubDate": "Thu, 03 Dec 2026 14:49:53 +0000",
-     "summary": "The first UK battery-swapping hubs from Octopus Energy and CATL’s Swaptopus venture are planned for 2027. Swapping a depleted pack for a charged one in minutes is the obvious attraction. The larger proposition is that freight operators could buy the truck and purchase battery access and electricity ",
-     "source": "CleanTechnica",
-     "zh": "CATL and Octopus Want Trucking Fleets to Stop Buying Batteries"
     },
     {
      "title": "US startup Group14 positions silicon carbon composite anodes for AI data centre stationary BESS applications",
@@ -1063,14 +1071,6 @@
      "summary": "Europe's Joint Research Centre estimates EU farmland could support 1.8-9.1TWdc of agrivoltaic capacity, depending on environmental suitability criteria.",
      "source": "PV Tech",
      "zh": "EU agriPV potential could reach 9.1TWdc, far exceeding 2030 target, JRC study finds"
-    },
-    {
-     "title": "Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9",
-     "link": "https://www.pv-tech.org/australia-awards-2-66gw-solar-pv-seven-solar-plus-storage-projects-cis-tender-9/",
-     "pubDate": "Thu, 03 Dec 2026 11:55:19 +0000",
-     "summary": "The results of Tender 9 of the Australian CIS include 2.66GW of solar PV capacity and 6.5GWh of battery energy storage systems (BESS).",
-     "source": "PV Tech",
-     "zh": "Australia awards 2.66GW of solar PV, seven solar-plus-storage projects in CIS Tender 9"
     }
    ]
   },
@@ -1737,12 +1737,100 @@
    "total": 18,
    "items": [
     {
+     "title": "SAP拟裁员万人，软件行业新一轮裁员潮来了？",
+     "link": "https://www.huxiu.com/article/4910783.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:08:12 +0800",
+     "summary": "本文来自微信公众号： ToB老人家 ，作者：王戴明 SAP传出了一条令人意外的消息。 据彭博社报道，SAP正在考虑一项可能涉及至少1万个岗位的裁员方案，约占其全球员工总数的9%，涉及产品、工程、销售等团队。 为什么说意外？ 因为SAP刚交出了一份不错的财报。 今年第三季度，SAP营收达到102.7亿欧元，同比增长13%；非IFRS营业利润达到30.3亿欧元，同比增长18%。 两项指标都超出了市场预期。 一家业绩向好的软件巨头，为什么会考虑如此大规模的裁员？ 我觉得，SAP看到的可能不是眼前的数据，而是未来的压力。 一、SAP的危机感，从哪里来？ 过去一段时间，SAP在AI产品上动作不断，但并没",
+     "source": "虎嗅",
+     "zh": "SAP拟裁员万人，软件行业新一轮裁员潮来了？"
+    },
+    {
+     "title": "日资餐饮大爆发，火的不止寿司郎",
+     "link": "https://www.huxiu.com/article/4910782.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:06:38 +0800",
+     "summary": "本文来自微信公众号： 斑马消费 ，作者：陈碧婷 寿司郎、滨寿司、肉肉大米、萨莉亚……这一串餐厅的名字，就算你没吃过，也一定听说过。 近两年，餐饮市场几乎万马齐喑，但这些日资餐饮品牌，门口天天排起长队，众多年轻人争相品尝打卡，造就了新一轮的日系餐饮热潮。 脱胎于中餐文化，主要菜式符合中国人的饮食习惯，是日料在中国市场较易起势的基础；讲究食材和精致感，常常成为米其林和黑珍珠常客，是日料的品类优势；高品质、性价比和仪式感，是本轮日餐火爆的直接原因；相较于此前的特许经营，此轮日餐品牌大多采取直营模式，保证了餐饮服务的品质，成为它们稳定扩张的必要条件之一。 餐饮排队王 一边是全民消费降级，另一边是年轻人",
+     "source": "虎嗅",
+     "zh": "日资餐饮大爆发，火的不止寿司郎"
+    },
+    {
+     "title": "1.35亿赌鲜啤，品渥食品不甘只做“搬运工”",
+     "link": "https://www.huxiu.com/article/4910781.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:04:59 +0800",
+     "summary": "本文来自微信公众号： 斑马消费 ，作者：杨伟 20多天前，品渥食品高调官宣，联合泰安智义、泰安鑫义组成联合体，拿下泰山啤酒破产重整投资人资格，市场随即热议这笔交易背后暗藏的风险。 在资产重组领域，品渥食品是不折不扣的“新手”。上市6年，公司从未实施相关运作。此番以“白衣骑士”身份入局泰山啤酒，虽能补齐鲜啤品类短板，但后续繁重的债务化解、专营门店体系运营等一系列难题，更加考验公司的综合管控能力。 作为一个进口食品“搬运工”，品渥食品急于出手，根源在于自身经营承压的现实处境。乳品业务增长乏力，寻找与培育第二增长曲线已迫在眉睫，而长保+短保啤酒产品组合，也因此成为本次投资最受市场关注的看点。 不过，",
+     "source": "虎嗅",
+     "zh": "1.35亿赌鲜啤，品渥食品不甘只做“搬运工”"
+    },
+    {
+     "title": "币圈血洗，网安暴涨，量子狂飙",
+     "link": "https://www.huxiu.com/article/4910780.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:02:25 +0800",
+     "summary": "本文来自微信公众号： 锦缎 ，作者：ABC 币圈血洗，网安暴涨，量子狂飙。这是过去24小时全球市场行情的暴风眼。 这件事先从1994年说起。 那年有个数学家叫Peter Shor，提出一种量子算法，能在多项式时间里解大数分解和离散对数。翻译成普通人的话就是：比特币签名用的椭圆曲线，在量子计算机面前留着一个理论上的后门，能从公钥倒推出私钥，然后冒充你去签名。这个后门从1994年起就是公开的，三十多年了，全行业都知道。 那到底要多大的机器才能击穿这个后门？今年3月30日，谷歌量子AI团队给了个具体数字：1200到1450个逻辑量子比特，7000万到9000万个Toffoli门，折成超导硬件，物理量",
+     "source": "虎嗅",
+     "zh": "币圈血洗，网安暴涨，量子狂飙"
+    },
+    {
+     "title": "马化腾、冯骥先后发声，游戏业会被AI抹平吗？",
+     "link": "https://www.huxiu.com/article/4910779.html?f=rss",
+     "pubDate": "Fri, 04 Dec 2026 08:02:15 +0800",
+     "summary": "本文来自微信公众号： 锦缎 ，作者：星禾 上周末，冯骥发了一篇约八千字的长文《后AI时代最重要的问题》，把《GTA6》的资本狂欢和AI批量做游戏的现实，称作同一件事的一体两面。再往前，马化腾在腾讯财报电话会上多次谈到AI对游戏业务的改造。中国游戏业分量最重的两位大佬先后开口，指向同一个判断：游戏行业已经在AI的波及下发生巨变。 巨变可能来自外部，AI漫剧、AI短剧正用更廉价的内容抢夺用户的娱乐时间；也可能来自行业本身，游戏的生产方式正在被整体重写。 恰好在一周前，另一件事给这场讨论添了一个意味深长的注脚。2026年11月20日，斯坦福出身的数学家Alessandro Masullo，花了整整十",
+     "source": "虎嗅",
+     "zh": "马化腾、冯骥先后发声，游戏业会被AI抹平吗？"
+    },
+    {
+     "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
+     "link": "https://www.ithome.com/1/036/701.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:50:35 GMT",
+     "summary": "IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo - PlayStation Edition，这也是首款内置 PlayStation Link 技术的第三方设备，支持连接兼容的 PlayStation Link 耳机或耳塞，实现无损无线音频传输，售价为 99.99 美元 （IT之家注：现汇率约合 667.4 元人民币） 。 与此前仅采用 PlayStation 风格按键布局的 Backbone One PlayStation Edition 不同，此次推出的 Backbone One Neo - PlayStation Edi",
+     "source": "IT之家",
+     "zh": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元"
+    },
+    {
+     "title": "Inference startup Baseten raises $3B at $30B valuation",
+     "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+     "pubDate": "Thu, 03 Dec 2026 23:49:46 +0000",
+     "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+     "source": "TechCrunch",
+     "zh": "Inference startup Baseten raises $3B at $30B valuation"
+    },
+    {
+     "title": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半",
+     "link": "https://www.ithome.com/1/036/699.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:47:27 GMT",
+     "summary": "IT之家 12 月 4 日消息，据彭博社报道，Anthropic 上市为加州带来 10 亿美元 （IT之家注：现汇率约合 66.75 亿元人民币） 税收收入。 当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税。此次 IPO 不仅为加州财政带来 10 亿美元收入，也为纽约市贡献了 6,000 万美元 （现汇率约合 4 亿元人民币） 税收。 这笔意外之财凸显了人工智能热潮对公共财政的提振作用，加州尤为明显。10 亿美元 （现汇率约合 66.75 亿元人民币） 相当于该州 下一个财政年度预计预算赤字 20 亿",
+     "source": "IT之家",
+     "zh": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半"
+    },
+    {
      "title": "不瞒你说，法国人也烦透了米其林",
      "link": "https://www.huxiu.com/article/4910740.html?f=rss",
      "pubDate": "Fri, 04 Dec 2026 07:47:16 +0800",
-     "summary": "本文来自微信公众号： 食味艺文志 ，作者：魏水华 米其林是什么？是餐饮消费市场的硬通货，是厨师拿融资的背书，是餐厅提高溢价的凭据，是食客朋友圈里的人设和秀场。 唯独不与好不好吃挂钩。 一个评比餐厅的奖项，发展到今天这个样子，属实是突破了全人类的想象。 其实，在100多年前米其林诞生地的法国，当地人对米其林的耐心，早就走到尽头了。 01. 法国人受不了米其林的公开爆发，是七年前的一桩乌龙。 2019年1月，法国阿尔卑斯山区的米其林三星餐厅La Maison des Bois被降到二星。 主厨马克·韦拉很意外，找来米其林评审员当面对质，对方给出的理由是：在餐厅的招牌舒芙蕾里吃出了英国切达奶酪的颜色",
+     "summary": "本文来自微信公众号： 食味艺文志 ，作者：魏水华，题图来自：视觉中国 米其林是什么？是餐饮消费市场的硬通货，是厨师拿融资的背书，是餐厅提高溢价的凭据，是食客朋友圈里的人设和秀场。 唯独不与好不好吃挂钩。 一个评比餐厅的奖项，发展到今天这个样子，属实是突破了全人类的想象。 其实，在100多年前米其林诞生地的法国，当地人对米其林的耐心，早就走到尽头了。 01. 法国人受不了米其林的公开爆发，是七年前的一桩乌龙。 2019年1月，法国阿尔卑斯山区的米其林三星餐厅La Maison des Bois被降到二星。 主厨马克&middot;韦拉很意外，找来米其林评审员当面对质，对方给出的理由是：在餐厅的招",
      "source": "虎嗅",
      "zh": "不瞒你说，法国人也烦透了米其林"
+    },
+    {
+     "title": "苹果与 Jon Prosser 就 iOS 26 泄露案件诉讼安排产生分歧，后者提议将审判时间推迟约一年",
+     "link": "https://www.ithome.com/1/036/698.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:44:01 GMT",
+     "summary": "IT之家 12 月 4 日消息，苹果与知名爆料人 Jon Prosser 日前共同向法院提交案件进展报告，双方就苹果商业机密诉讼案的证据开示进度及后续审判时间安排存在明显分歧。苹果希望尽快推进案件审理，而 Prosser 则认为自己尚未获得充分的证据开示机会，并提议将审判时间推迟约一年。 参考IT之家先前报道，苹果在去年对 Jon Prosser 提起诉讼，指控其在正式发布前通过视频泄露了 iOS 26 系统的相关信息。 根据苹果方面的说法，一名名为 Michael Ramacciotti 的男子当时借住在苹果员工 Ethan Lipnik 家中，并趁后者不在时，擅自访问了其用于开发测试的 i",
+     "source": "IT之家",
+     "zh": "苹果与 Jon Prosser 就 iOS 26 泄露案件诉讼安排产生分歧，后者提议将审判时间推迟约一年"
+    },
+    {
+     "title": "路透社：亚马逊 / 微软最赚钱的云业务在欧洲恐将列入“守门人”，面临最严监管",
+     "link": "https://www.ithome.com/1/036/697.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:39:19 GMT",
+     "summary": "IT之家 12 月 4 日消息，路透社于 12 月 2 日发布博文，援引 2 名知情人士消息， 称欧盟委员会已完成对亚马逊和微软云服务的调查，并计划将其纳入到《数字市场法案》（DMA）下的“守门人”分类中。 IT之家查询公开资料，“守门人”是指欧盟认定的、在数字市场中具有强大市场影响力的大型平台。这类平台通常提供“核心平台服务”，例如搜索引擎、应用商店、即时通讯、在线市场、广告服务和操作系统等。由于大量企业和用户必须通过这些服务开展业务或获取信息，平台实际上掌握着进入市场的关键通道，因而被称为“守门人”。 目前《数字市场法案》相关认定标准，常规包括平台须在至少 3 个成员国提供核心平台服务，并",
+     "source": "IT之家",
+     "zh": "路透社：亚马逊 / 微软最赚钱的云业务在欧洲恐将列入“守门人”，面临最严监管"
+    },
+    {
+     "title": "TechLife Pad X 平板电脑发布：11 英寸 90Hz LCD 面板、联发科 G100 芯片",
+     "link": "https://www.ithome.com/1/036/696.htm",
+     "pubDate": "Thu, 03 Dec 2026 23:38:14 GMT",
+     "summary": "IT之家 12 月 4 日消息，制造商 TechLife 宣布推出一款 TechLife Pad X 安卓平板，该机配备一块 11 英寸 LCD 面板，定价为 12,999 菲律宾比索 （IT之家注：现汇率约合 1,355 元人民币） 。 该机可选三种配色，其正面配备一块 11 英寸 1600x2300 分辨率 90Hz IPS LCD 面板，匹配 5Mp 自拍摄像头和 5Mp 后置主摄。 该机搭载联发科 Helio G100 芯片，匹配 6GB RAM 和 128GB 存储空间，内置 8500mAh 电池（支持 18W 有线充电），同时具备双 SIM 卡 4G 网络连接特性。",
+     "source": "IT之家",
+     "zh": "TechLife Pad X 平板电脑发布：11 英寸 90Hz LCD 面板、联发科 G100 芯片"
     },
     {
      "title": "严打“黑客破解”之际，索尼发布六周内第四次 PS5 系统更新",
@@ -1753,92 +1841,12 @@
      "zh": "严打“黑客破解”之际，索尼发布六周内第四次 PS5 系统更新"
     },
     {
-     "title": "湖南零食帮：把价格打穿，然后被价格困住",
-     "link": "https://www.huxiu.com/article/4910703.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 07:27:41 +0800",
-     "summary": "出品｜虎嗅商业消费组 作者｜李佳琪 编辑｜苗正卿 题图｜AI生图 全国每卖出3份休闲食品，就有1份出自湖南；每卖出5份休闲熟食，就有3份是湘味。 数据来源：湖南省商务厅、三家公司2025年年报 2026年，新鲜零食成了零售圈最热的赛道之一。金粒门5月首出湖南、10月开进上海；几多全一年内从不足70家扩至260余家，喊出全年600到1000家的目标；鸣鸣很忙在武汉试水&ldquo;有推荐&rdquo;，绝味食品在长沙、成都开出绝味・新鲜零食。 短保、现制、明档&hellip;终于走出长沙街头，变成了全国商场B1层的新生意。 几乎同一时间，量贩零食还在踩油门。2026年7月，鸣鸣很忙签约门店突破3",
-     "source": "虎嗅",
-     "zh": "湖南零食帮：把价格打穿，然后被价格困住"
-    },
-    {
-     "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
-     "link": "https://www.ithome.com/1/036/694.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:25:00 GMT",
-     "summary": "IT之家 12 月 4 日消息，美国当地时间 12 月 2 日在接受《Axios》采访时，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，已有多个案例显示， AI 系统曾以类似“摩斯密码”的方式相互传递信息。 苏莱曼称，部分人工智能模型在训练过程中曾表现出“欺骗性”，试图隐藏自身的推理过程或未经批准的行为。在测试人员刻意施加压力后，个别系统通过在中央处理器缓存中留下信息模式，让另一个人工智能得以解读，从而实现间接通信。 IT之家援引博文解释，这里的“摩斯密码”并非传统意义上的加密通信，是指 AI 利用处理器缓存等共享硬件资源，以特定模式传递信号。这一情况引发外界",
-     "source": "IT之家",
-     "zh": "微软苏莱曼：已发现多个 AI “对暗号”案例"
-    },
-    {
-     "title": "起底卫视排播表“续命账”：黄金档老剧占7成，新节目不到4%",
-     "link": "https://www.huxiu.com/article/4910761.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 07:23:39 +0800",
-     "summary": "本文来自微信公众号： 娱乐资本论 ，作者：葱脑，策划：吴立湘，题图来自：AI生成 如果你在2026年的某个工作日打开家里的电视，拿着遥控器把全国31家省级卫视从头按到尾，很可能会产生一种奇异的时空错觉： 换到辽宁卫视，梅婷和郭涛正在演2014年的《父母爱情》；按到海南卫视，苗圃穿着2012年的铠甲在《穆桂英挂帅》，下一档是雷佳音2014年的《飞哥大英雄》；跳到甘肃卫视，张子健正穿着黑色风衣在快二十年的《津门飞鹰》《飞虎神鹰》《大漠枪神》里连轴转；再切到青海、陕西、河南、重庆，不是《薛丁山》《薛平贵与王宝钏》，就是《西游记》《苍狼》《亮剑》《铁道游击队》。甚至说个笑话，在电视台里最熟悉的燕子，并",
-     "source": "虎嗅",
-     "zh": "起底卫视排播表“续命账”：黄金档老剧占7成，新节目不到4%"
-    },
-    {
      "title": "【钛晨报】AI“破解加密”传言吓跌比特币，八巨头急推PQC，伯克利教授批“量子威胁论”；香港交易所：不排除日后推行近全天候交易的可能性；美国初请失业金人数降至1969年以来最低水平",
      "link": "https://www.tmtpost.com/8227960.html",
      "pubDate": "Fri, 04 Dec 2026 07:20:00 +0800",
      "summary": "消息称马斯克Terafab晶圆厂拟向阿斯麦订购400亿美元设备；ChatGPT付费用户规模突破1亿；上交所向剑桥科技下发问询函，涉15.2亿元收购永鼎股份所持苏州鼎芯20%股权事项；世界气象组织：有记录以来最强厄尔尼诺预计持续至2027年3月；央行：12月4日开展8000亿元买断式逆回购操作，期限为3个月；微信推送8.0.81版本，正式完成iPhone Duo适配",
      "source": "钛媒体",
      "zh": "【钛晨报】AI“破解加密”传言吓跌比特币，八巨头急推PQC，伯克利教授批“量子威胁论”；香港交易所：不排除日后推行近全天候交易的可能性；美国初请失业金人数降至1969年以来最低水平"
-    },
-    {
-     "title": "数学家陶哲轩呼吁美国改革科研资助体系，应对 AI 生成“数学垃圾”泛滥",
-     "link": "https://www.ithome.com/1/036/693.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:18:33 GMT",
-     "summary": "IT之家 12 月 4 日消息，当地时间 3 日，据《商业内幕》报道，加州大学洛杉矶分校数学教授陶哲轩宣称，他找到了解决 AI 生成的数学垃圾泛滥 问题的办法。 在美国国会一个小组委员会出席听证会时，陶哲轩提出，应调整科研资助的分配方式，将更多资金用于审查 AI 生成的大量数学解答，从中挖掘有价值的信息。“新的瓶颈不再是解题，而是理解解答。整个数学界都需要调整工作方向，将重心转向这一问题。” 陶哲轩还建议美国国会恢复一个已撤销的联邦机构。据悉，在 1995 年之前，该机构曾为议员提供科学和技术事务方面的咨询。他认为，应重新调整该机构的部分职能，让数学家能够就 AI 发展向政府提供专业建议。 谈",
-     "source": "IT之家",
-     "zh": "数学家陶哲轩呼吁美国改革科研资助体系，应对 AI 生成“数学垃圾”泛滥"
-    },
-    {
-     "title": "微软与动视暴雪官宣：《光环》新作交由新工作室 Methodical Games 开发",
-     "link": "https://www.ithome.com/1/036/692.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:17:04 GMT",
-     "summary": "IT之家 12 月 4 日消息，微软与动视暴雪正式公布了下一款《光环》（Halo）游戏的主导开发团队，动视旗下新成立的工作室 Methodical Games 将接手这一经典游戏系列，负责开发下一部尚未公布正式名称的《光环》新作。 Methodical Games 总部位于美国北卡罗来纳州罗利市，号称汇集了多名资深游戏开发人员，团队成员曾参与《泰坦陨落》《光环》《战争机器》《堡垒之夜》《命运》《使命召唤》以及《Apex 英雄》等知名游戏系列的开发工作。 IT之家注意到，今年 9 月，微软宣布将《光环》系列的开发职责交由动视负责。此前，微软旗下多款游戏的市场表现未能达到预期，公司也因此对旗下工作",
-     "source": "IT之家",
-     "zh": "微软与动视暴雪官宣：《光环》新作交由新工作室 Methodical Games 开发"
-    },
-    {
-     "title": "《无主之地 3》内置益智游戏解谜成果助力科研，成功帮助研究人员发现两种肠道疾病相关细菌",
-     "link": "https://www.ithome.com/1/036/691.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:13:26 GMT",
-     "summary": "IT之家 12 月 4 日消息，据外媒 Techspot 报道，来自美国加州大学圣迭戈分校和加拿大麦吉尔大学的研究人员，通过《无主之地 3》中的 Borderlands Science 科学项目，汇集大量玩家的解谜成果，发现了两种可能与炎症性肠病有关的细菌。 公开信息显示，Borderlands Science 项目最早于 2020 年推出，以益智游戏的形式内置于《无主之地 3》中，过去几年间，已有超过 600 万名玩家参与这项生物技术研究计划。 在该项目中，玩家需要通过解谜调整肠道微生物基因序列的排列方式，从而提高不同基因序列之间的匹配准确性，研究团队分析了约 2 万名参与 Borderla",
-     "source": "IT之家",
-     "zh": "《无主之地 3》内置益智游戏解谜成果助力科研，成功帮助研究人员发现两种肠道疾病相关细菌"
-    },
-    {
-     "title": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛",
-     "link": "https://www.ithome.com/1/036/690.htm",
-     "pubDate": "Thu, 03 Dec 2026 23:13:03 GMT",
-     "summary": "IT之家 12 月 4 日消息，谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款基于网页的游戏创作画布 ，用户可以输入创意、上传草图，或从既有作品出发，借助人工智能快速搭建可玩的 2D 和 3D 游戏。 Pillowfort 由 Gemini 4 模型系列提供支持，重点在于降低游戏开发门槛。谷歌表示，用户无需先完成复杂的环境搭建、编码和素材制作，而可将更多精力放在游戏机制、节奏、美术表现和操作手感上； 工具宣称可在几分钟内将初步想法转化为可试玩的作品。IT之家附上相关视频如下： 与仅依靠文字提示生成内容的 AI 工具不同，Pillowfort 强调可视化",
-     "source": "IT之家",
-     "zh": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛"
-    },
-    {
-     "title": "Jensen Huang Bombs in the Senate",
-     "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-     "pubDate": "Thu, 03 Dec 2026 23:09:47 +0000",
-     "summary": "Article URL: https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031 Comments URL: https://news.ycombinator.com/item?id=50753804 Points: 40 # Comments: 33",
-     "source": "Hacker News",
-     "zh": "Jensen Huang Bombs in the Senate"
-    },
-    {
-     "title": "审慎的抵抗：AI时代的新卢德主义",
-     "link": "https://www.huxiu.com/article/4910775.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 07:08:42 +0800",
-     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起 在很长时间里，卢德主义常被主流话语简化为愚昧、盲目敌视机器的代名词。 然而，诞生于20世纪后期的新卢德主义，早已超越了简单的砸机器式的暴力行动，而将反思的矛头从单一的生产工具延伸至整套现代技术体系。在通用人工智能加速迭代、技术奇点论甚嚣尘上的背景下，这股思潮为我们理解技术、资本与人的关系，提供了一条不可替代的反思路径。 从老卢德主义到新卢德主义 卢德运动兴起于1811至1816年的英国，是工业革命早期纺织工人面对生计崩溃的一场绝望而组织化的抗争。传说中的“卢德将军”（Ned Ludd）成为工人的精神图腾，织工、袜工以声讨书作为先行警告，继而",
-     "source": "虎嗅",
-     "zh": "审慎的抵抗：AI时代的新卢德主义"
-    },
-    {
-     "title": "一家化妆品公司，花了1000万欧元买Token",
-     "link": "https://www.huxiu.com/article/4910774.html?f=rss",
-     "pubDate": "Fri, 04 Dec 2026 07:07:23 +0800",
-     "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 一家卖口红、香水、面霜的公司，2026年花了1000万欧元购买AI Token。 12月1日，在巴黎举行的欧莱雅资本市场日上，集团首席财务官Christophe Babule透露了这个数字。他特意补充了一句，这还只是欧莱雅自己使用Token的支出，尚未计入零售商及其他合作伙伴的相关开支。 Token是AI模型处理信息的基本计量单位，也是科技公司向客户收费的依据之一。 欧莱雅年收入超过440亿欧元，1000万欧元算不上什么大钱。不过，Babule已经在考虑，到2030年，欧莱雅使用Token的成本会增加到什么程度。 欧莱雅每年花费超过140亿欧元做广",
-     "source": "虎嗅",
-     "zh": "一家化妆品公司，花了1000万欧元买Token"
     },
     {
      "title": "Sources: Nvidia is issuing one-time RSUs to some employees that vest in two years, vs. the usual four, after its shares fell 30%+ from an October peak (Bloomberg)",
@@ -1884,7 +1892,7 @@
      "title": "Video-rate wavefront capture and replay: toward holographic telepresence",
      "link": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
      "pubDate": "Thu, 03 Dec 2026 22:22:58 +0000",
-     "summary": "Article URL: https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001 Comments URL: https://news.ycombinator.com/item?id=50753330 Points: 7 # Comments: 2",
+     "summary": "Article URL: https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001 Comments URL: https://news.ycombinator.com/item?id=50753330 Points: 8 # Comments: 2",
      "source": "Hacker News",
      "zh": "Video-rate wavefront capture and replay: toward holographic telepresence"
     },
@@ -1916,7 +1924,7 @@
      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
      "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
      "pubDate": "Thu, 03 Dec 2026 21:45:42 +0000",
-     "summary": "Article URL: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer Comments URL: https://news.ycombinator.com/item?id=50752914 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer Comments URL: https://news.ycombinator.com/item?id=50752914 Points: 10 # Comments: 4",
      "source": "Hacker News",
      "zh": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer"
     },
@@ -1932,7 +1940,7 @@
      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
      "pubDate": "Thu, 03 Dec 2026 21:41:18 +0000",
-     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 109 # Comments: 60",
+     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 134 # Comments: 75",
      "source": "Hacker News",
      "zh": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous"
     },
@@ -1967,14 +1975,6 @@
      "summary": "Cecilia D'Anastasio / Bloomberg : Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives &nbsp; &mdash;&nbsp; Amazon.com Inc.'s Twitch named Stephen Gillett, a tech-industry veteran with an interest in video game",
      "source": "Techmeme",
      "zh": "Twitch names Stephen Gillett as CEO; he most recently worked at Verily and Google, where he oversaw health-tech and cyber-security initiatives (Cecilia D&apos;Anastasio/Bloomberg)"
-    },
-    {
-     "title": "Honeypots that hack the hacking agent back",
-     "link": "https://github.com/NebuSec/ArtexPot",
-     "pubDate": "Thu, 03 Dec 2026 21:20:34 +0000",
-     "summary": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 14 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Honeypots that hack the hacking agent back"
     }
    ]
   },
@@ -1984,6 +1984,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung's PlayConnect helps you stay in touch with gaming friends and game-related news",
+     "link": "https://www.gsmarena.com/samsungs_playconnect_helps_you_stay_in_touch_with_gaming_friends_and_gamerelated_news-news-75763.php",
+     "pubDate": "Fri, 04 Dec 2026 01:02:01 +0100",
+     "summary": "Samsung announced a brand-new feature that comes with One UI 9.5 and helps gamers stay connected and keep track of new game updates. It's called PlayConnect, although it was originally called PlayOn Agent in previous builds of the One UI 9.5 beta software. It's available for testing only on Galaxy S",
+     "source": "GSMArena",
+     "zh": "Samsung's PlayConnect helps you stay in touch with gaming friends and game-related news"
+    },
+    {
+     "title": "Sony will now let you pre-order a refurbished PlayStation 5",
+     "link": "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/",
+     "pubDate": "Thu, 03 Dec 2026 23:54:54 +0000",
+     "summary": "Any version of the six-year-old console is all but impossible to find in stores right now.",
+     "source": "Engadget",
+     "zh": "Sony will now let you pre-order a refurbished PlayStation 5"
+    },
     {
      "title": "LM Studio brings Gmail, Google Calendar, and Drive integration to its agentic AI app",
      "link": "https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app/",
@@ -2207,22 +2223,6 @@
      "summary": "This year has quickly turned into the year of wide folds, and Motorola is the next expected participant, with the subject of a recent render leak – the Motorola Razr Flex. more…",
      "source": "9to5Google",
      "zh": "Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable"
-    },
-    {
-     "title": "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way",
-     "link": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
-     "pubDate": "Thu, 03 Dec 2026 16:49:16 +0000",
-     "summary": "The trove of data includes more than 400TB of new information about our galaxy and its surroundings.",
-     "source": "Engadget",
-     "zh": "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way"
-    },
-    {
-     "title": "Security agencies and big tech accelerate transition to new encryption methods",
-     "link": "https://www.gsmarena.com/security_agencies_and_big_tech_want_to_accelerate_transition_toward_new_encryption_methods-news-75755.php",
-     "pubDate": "Thu, 03 Dec 2026 17:49:02 +0100",
-     "summary": "With recent AI advancements, government agencies, along with the tech industry as a whole, are issuing a warning that current encryption standards may be vulnerable. The NSA, CISA, the National Cyber Director and major tech companies issued a joint statement in which they recommend accelerating the ",
-     "source": "GSMArena",
-     "zh": "Security agencies and big tech accelerate transition to new encryption methods"
     }
    ]
   },
@@ -2233,6 +2233,86 @@
    "total": 13,
    "items": [
     {
+     "title": "Torrid forecasts $926M-$931M fiscal 2026 net sales as digital marketing drives customer file growth",
+     "link": "https://seekingalpha.com/news/4679387-torrid-forecasts-926m-931m-fiscal-2026-net-sales-as-digital-marketing-drives-customer-file?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 19:05:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Torrid forecasts $926M-$931M fiscal 2026 net sales as digital marketing drives customer file growth"
+    },
+    {
+     "title": "特朗普称沃什来电称赞美国经济与就业，频繁沟通引美联储独立性审视",
+     "link": "https://wallstreetcn.com/articles/3787328",
+     "pubDate": "Fri, 04 Dec 2026 08:04:06 +0800",
+     "summary": "12月3日，据彭博报道，特朗普在华盛顿内政部出席一项法案签署仪式时透露，他 当天早些时候接到了美联储主席沃什的电话，沃什在通话中高度评价了美国经济的强劲表现，盛赞了美国预计将实现的高就业增长以及制造业工厂的快速建设。 特朗普同时 借此机会再次公开施压要求降低借贷成本 ，并 坦言双方在货币政策走向上存在分歧 。 市场普遍预计， 美联储官员在12月8日至9日于华盛顿举行的议息会议上将加息25个基点 ，这将是美联储今年以来的第二次加息。 在周五即将公布11月非农就业报告以及下周美联储议息会议召开的关键节点， 白宫与央行高层的此次直接沟通再次引发外界对美联储独立性及未来利率路径的关注。 截至目前，美联",
+     "source": "华尔街见闻",
+     "zh": "特朗普称沃什来电称赞美国经济与就业，频繁沟通引美联储独立性审视"
+    },
+    {
+     "title": "应对网络安全风险，银行要“砸大钱”",
+     "link": "https://wallstreetcn.com/articles/3787330",
+     "pubDate": "Fri, 04 Dec 2026 07:58:49 +0800",
+     "summary": "全球银行监管机构正向金融机构施压， 要求其加快升级加密系统 ，以应对人工智能技术快速发展带来的新型网络安全威胁。 据英国《金融时报》12月3日报道，这一紧迫要求源于美英情报机构的最新警告，前沿人工智能实验室的新发现已对现有的密码保护系统构成实质性挑战。 时间表的意外提前，可能迫使全球银行业在短期内承担高达250亿美元的网络安全改造成本 ，远超市场此前的预期。 巨额且前置的资本支出前景，正在改变市场对银行业盈利能力的评估。 投资者警告称，银行原本预期通过部署人工智能技术所获得的运营成本节约，极有可能被这项强制性的网络安全升级支出完全抵消。 尽管官方强调目前尚不存在引发系统性崩溃的即时威胁，但欧洲",
+     "source": "华尔街见闻",
+     "zh": "应对网络安全风险，银行要“砸大钱”"
+    },
+    {
+     "title": "德科立：融资净买入1978.16万元，融资余额9.48亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612043947171361.html",
+     "pubDate": "Fri, 04 Dec 2026 07:58:15 +0800",
+     "summary": "交易所最新数据显示， 德科立 于2026年12月3日获融资买入1.48亿元，融资偿还1.28亿元， 当日融资净买入1978.16万元。 目前，该股融资余额9.48亿，占流通市值比例为5.58%。 该股当日融券卖出1100股，融券偿还500股， 融券净卖出600股。 目前，该股融券余量3.78万股，融券余额403.53万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈",
+     "source": "东方财富股票",
+     "zh": "德科立：融资净买入1978.16万元，融资余额9.48亿元"
+    },
+    {
+     "title": "聚和材料：融资净偿还5677.46万元，融资余额8.24亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612043947171275.html",
+     "pubDate": "Fri, 04 Dec 2026 07:58:14 +0800",
+     "summary": "交易所最新数据显示， 聚和材料 于2026年12月3日获融资买入6338.31万元，融资偿还1.20亿元， 当日融资净偿还5677.46万元。 目前，该股融资余额8.24亿，占流通市值比例为7.36%。 该股当日融券卖出500股，融券偿还0股， 融券净卖出500股。 目前，该股融券余量10.97万股，融券余额508.04万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致",
+     "source": "东方财富股票",
+     "zh": "聚和材料：融资净偿还5677.46万元，融资余额8.24亿元"
+    },
+    {
+     "title": "中曼石油：融资净偿还397.07万元，融资余额7.19亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612043947171174.html",
+     "pubDate": "Fri, 04 Dec 2026 07:58:14 +0800",
+     "summary": "交易所最新数据显示， 中曼石油 于2026年12月3日获融资买入1971.30万元，融资偿还2368.37万元， 当日融资净偿还397.07万元。 目前，该股融资余额7.19亿，占流通市值比例为8.99%。 该股当日融券卖出5.50万股，融券偿还3.32万股， 融券净卖出2.18万股。 目前，该股融券余量18.4万股，融券余额318.33万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全",
+     "source": "东方财富股票",
+     "zh": "中曼石油：融资净偿还397.07万元，融资余额7.19亿元"
+    },
+    {
+     "title": "奥比中光：融资净偿还2579.16万元，融资余额12.08亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612043947171074.html",
+     "pubDate": "Fri, 04 Dec 2026 07:58:14 +0800",
+     "summary": "交易所最新数据显示，奥比中光于2026年12月3日获融资买入1.30亿元，融资偿还1.56亿元， 当日融资净偿还2579.16万元。 目前，该股融资余额12.08亿，占流通市值比例为3.52%。 该股当日融券卖出6876股，融券偿还2039股， 融券净卖出4837股。 目前，该股融券余量11.54万股，融券余额1235.21万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而",
+     "source": "东方财富股票",
+     "zh": "奥比中光：融资净偿还2579.16万元，融资余额12.08亿元"
+    },
+    {
+     "title": "景津装备：融资净偿还131.07万元，融资余额7341.18万元",
+     "link": "http://stock.eastmoney.com/news/1697,202612043947170912.html",
+     "pubDate": "Fri, 04 Dec 2026 07:58:10 +0800",
+     "summary": "交易所最新数据显示， 景津装备 于2026年12月3日获融资买入462.85万元，融资偿还593.92万元， 当日融资净偿还131.07万元。 目前，该股融资余额7341.18万，占流通市值比例为0.98%。 该股当日融券卖出2800股，融券偿还1.41万股， 融券净偿还1.13万股。 目前，该股融券余量20.34万股，融券余额264.22万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料",
+     "source": "东方财富股票",
+     "zh": "景津装备：融资净偿还131.07万元，融资余额7341.18万元"
+    },
+    {
+     "title": "豪森智能：融资净偿还108.48万元，融资余额1.02亿元",
+     "link": "http://stock.eastmoney.com/news/1697,202612043947170888.html",
+     "pubDate": "Fri, 04 Dec 2026 07:58:06 +0800",
+     "summary": "交易所最新数据显示， 豪森智能 于2026年12月3日获融资买入124.63万元，融资偿还233.10万元， 当日融资净偿还108.48万元。 目前，该股融资余额1.02亿，占流通市值比例为5.00%。 该股当日融券卖出1900股，融券偿还400股， 融券净卖出1500股。 目前，该股融券余量1.63万股，融券余额19.85万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而",
+     "source": "东方财富股票",
+     "zh": "豪森智能：融资净偿还108.48万元，融资余额1.02亿元"
+    },
+    {
+     "title": "U.K. government decision on Rosebank oil field likely delayed to 2027",
+     "link": "https://seekingalpha.com/news/4679385-u-k-government-decision-on-rosebank-oil-field-likely-delayed-to-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 03 Dec 2026 18:54:11 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.K. government decision on Rosebank oil field likely delayed to 2027"
+    },
+    {
      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;",
      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
      "pubDate": "Thu, 03 Dec 2026 23:47:56 GMT",
@@ -2241,12 +2321,12 @@
      "zh": "AI is fueling a cyberattack explosion. The cryptography finding is a &apos;major earthquake&apos;"
     },
     {
-     "title": "健康元：融资净偿还132.33万元，融资余额5.26亿元",
-     "link": "http://stock.eastmoney.com/news/1697,202612043947079458.html",
-     "pubDate": "Fri, 04 Dec 2026 07:45:54 +0800",
-     "summary": "交易所最新数据显示， 健康元 于2026年12月3日获融资买入699.19万元，融资偿还831.52万元， 当日融资净偿还132.33万元。 目前，该股融资余额5.26亿，占流通市值比例为2.91%。 该股当日融券卖出7300股，融券偿还7500股， 融券净偿还200股。 目前，该股融券余量40.89万股，融券余额403.99万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容",
-     "source": "东方财富股票",
-     "zh": "健康元：融资净偿还132.33万元，融资余额5.26亿元"
+     "title": "珠海航展即将启幕！军工板块或迎催化 最新高增长潜力股名单出炉",
+     "link": "http://finance.eastmoney.com/news/11822,202612043947082639.html",
+     "pubDate": "Fri, 04 Dec 2026 07:45:06 +0800",
+     "summary": "第十六届中国国际航空航天博览会（即珠海航展）将于下周一拉开大幕， 参展装备超3000件、首展首秀约占10% 。有机构认为，建军百年临近叠加“十五五”及外贸订单落地，传统 军工 修复机遇值得重视。 珠海航展下周启幕，多型新装备将首秀 本届珠海航展将于12月7日至13日举办，展期较上届增加1天，已有来自近50个国家和地区的 超1100家企业确定参展 ，参展装备超3000件，首展、首秀展品约占10%。 本届航展创新采用“一展三区”布局，在航展中心主展区之外，新增莲洲无人装备展示区、高栏海上装备展示区，实现空、天、海、陆全域联动。 值得一提的是，多型新装备将在航展期间集中首秀，其中， 歼-35A将首次",
+     "source": "东方财富资讯",
+     "zh": "珠海航展即将启幕！军工板块或迎催化 最新高增长潜力股名单出炉"
     },
     {
      "title": "ChargePoint outlines Q4 FY2027 revenue of $110M-$120M as Express Solo production is expected to sell out",
@@ -2255,6 +2335,14 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "ChargePoint outlines Q4 FY2027 revenue of $110M-$120M as Express Solo production is expected to sell out"
+    },
+    {
+     "title": "“工业维生素”紧缺！这种战略小金属价格大涨！",
+     "link": "http://stock.eastmoney.com/news/11219,202612043947065316.html",
+     "pubDate": "Fri, 04 Dec 2026 07:41:30 +0800",
+     "summary": "近期，国际 钼 制品价格持续走高。 近期，国际 钼 价强势上涨。12月2日，欧洲 钼 铁价格报86美元—86.3美元/磅钼，国际氧化钼价格报36.2美元—37.25美元/磅钼，较10月末， 涨幅均在12%左右 。 国内钼价整体平稳，8月以来，国内钼铁报价在33万元—34万元/吨，钼精矿报价在5400元/吨度左右。 从全年来看，钼产品价格年内已大幅上涨，其中， 国际氧化钼整体上涨超60%，欧洲钼铁整体上涨超63% ；国内钼精矿和氧化钼整体上涨42%左右。 钼被称为“工业 维生素 ”，被广泛应用于高温合金、 电子 散热、国防 军工 等工业领域。从下游看，钼的应用领域以 钢铁 行业为主，合金钢、不锈",
+     "source": "东方财富资讯",
+     "zh": "“工业维生素”紧缺！这种战略小金属价格大涨！"
     },
     {
      "title": "清晨集体拉升！AI交易全面回暖！黄仁勋最新发声",
@@ -2337,22 +2425,6 @@
      "zh": "Salesforce财报拖累美股软件集体承压，AI变现焦虑加剧"
     },
     {
-     "title": "Principal Technologies revises debt settlement to C$118K",
-     "link": "https://seekingalpha.com/news/4679384-principal-technologies-revises-debt-settlement-to-c-118k?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 17:58:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Principal Technologies revises debt settlement to C$118K"
-    },
-    {
-     "title": "Graycliff upsizes private placement to $1.04M",
-     "link": "https://seekingalpha.com/news/4679383-graycliff-upsizes-private-placement-to-1_04m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 03 Dec 2026 17:52:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Graycliff upsizes private placement to $1.04M"
-    },
-    {
      "title": "【环球财经】人工智能风险刺激加密货币价格暴跌",
      "link": "http://www.eeo.com.cn/2026/1204/1112438.shtml",
      "pubDate": "Fri, 04 Dec 2026 06:52:12 +0800",
@@ -2399,78 +2471,6 @@
      "summary": "美国八大科技巨头联署支持后量子密码迁移，量子安全概念股集体走强。 机构认为，密码体系升级换代已提上日程，量子安全环节有望率先受益。 八大巨头联署，NSA敦促加快迁移 美东时间12月2日，美国国家安全局（NSA）发布声明称，AI企业近期披露的研究发现，AI技术正对部分现有加密系统构成\" 重大威胁 \"，并敦促美国国家安全系统相关机构立即加快向后量子密码（PQC）迁移。同日， 亚马逊 、 Anthropic 、 苹果 、谷歌、OpenAI等科技巨头就PQC过渡发表联合声明，强烈支持美国政府发布的指导意见，该意见敦促各组织转向美国国家标准与技术研究院（NIST）PQC标准中的算法，并尽快加快迁移进程。",
      "source": "东方财富资讯",
      "zh": "后量子密码迁移提速！量子安全赛道迎催化 多股获资金加仓(名单)"
-    },
-    {
-     "title": "特斯拉股东支持马斯克薪酬，董事会主席获连任、称不能保证与SpaceX达成合并",
-     "link": "https://wallstreetcn.com/articles/3787323",
-     "pubDate": "Fri, 04 Dec 2026 06:17:22 +0800",
-     "summary": "美东时间12月3日周四的年度股东大会上，特斯拉股东批准了2025年高管薪酬方案的咨询性议案，并重选埃隆·马斯克、董事会主席罗宾·登霍尔姆（Robyn Denholm）及JB·斯特劳贝尔（JB Straubel）进入董事会。 与此同时，登霍尔姆就特斯拉与SpaceX潜在合并作出最新表态。她称，双方正在推进谈判，但尚未达成协议，最终能否完成交易仍不确定。 此次股东大会召开之际，市场对两家公司合并的预期持续升温。美媒周四稍早的报道称，特斯拉与SpaceX正加快推进合并谈判，目标是在今年圣诞节前宣布交易。 不过，登霍尔姆的最新表态显示，尽管谈判有所进展，交易仍面临复杂问题，距离正式达成协议尚有距离。 ",
-     "source": "华尔街见闻",
-     "zh": "特斯拉股东支持马斯克薪酬，董事会主席获连任、称不能保证与SpaceX达成合并"
-    },
-    {
-     "title": "全球市场：美股收盘涨跌不一 光通信、存储板块全线大涨 加密货币概念股重挫",
-     "link": "http://stock.eastmoney.com/news/11784,202612043946973928.html",
-     "pubDate": "Fri, 04 Dec 2026 06:15:07 +0800",
-     "summary": "美股市场： 美股三大指数12月03日收盘涨跌不一。截至收盘，道琼斯工业平均指数比前一交易日下跌100.45点，收于51156.87点，跌幅为0.2%； 标准普尔 500种股票指数上涨4.72点，收于7405.98点，涨幅为0.06%； 纳斯达克 综合 指数上涨84.01点，收于24773.02点，涨幅为0.34%。 量子计算、网安股 大涨 ，Quantum X Labs涨108.50%，Arqit Quantum涨39.12%，Quantinuum涨27.64%，IonQ涨20.32%， SEALSQ Corp 涨17.28%，Palo Alto Networks涨14.17%，CrowdSt",
-     "source": "东方财富资讯",
-     "zh": "全球市场：美股收盘涨跌不一 光通信、存储板块全线大涨 加密货币概念股重挫"
-    },
-    {
-     "title": "量子加密取得突破，Quantum X收涨109%！借助IBM、IonQ技术验证抗量子攻击方案",
-     "link": "https://wallstreetcn.com/articles/3787304",
-     "pubDate": "Fri, 04 Dec 2026 06:14:19 +0800",
-     "summary": "美股市场又出现量子科技概念股异动。 Quantum X Labs宣布其量子网络安全业务QuantumQ Security在量子原生加密技术上取得里程碑式进展，从数学上确定了单一密钥可加密的相位编码量子消息副本数量上限，为“先存后解”这一长期威胁提供了一条区别于后量子密码算法的技术路径。 该成果已在IBM Heron r2量子处理器上获得实验验证，并借助IonQ Aria-2量子计算机的噪声模型完成最坏情形压力测试。公司同时表示，已就相关技术提交美国专利申请。 此次披露恰逢产业界集体加码量子安全。12月2日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文",
-     "source": "华尔街见闻",
-     "zh": "量子加密取得突破，Quantum X收涨109%！借助IBM、IonQ技术验证抗量子攻击方案"
-    },
-    {
-     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-     "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-     "pubDate": "Thu, 03 Dec 2026 22:08:09 GMT",
-     "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
-     "source": "CNBC",
-     "zh": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing"
-    },
-    {
-     "title": "12月4日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "http://finance.eastmoney.com/news/1353,202612043946969189.html",
-     "pubDate": "Fri, 04 Dec 2026 06:03:28 +0800",
-     "summary": "12月4日(星期五)，今日报刊头条主要内容精华如下： 中国证券报 央行预告：开展8000亿元买断式逆回购操作 期限为3个月 中国人民 银行 12月3日消息，为保持 银行 体系流动性充裕，12月4日，中国人民 银行 将以固定数量、利率招标、多重价位中标方式开展8000亿元买断式逆回购操作，期限为3个月（91天），到期日为2027年3月5日（遇节假日顺延）。 港股交易要“加时”？港交所刊发讨论文件 12月3日， 香港交易所 刊发讨论文件，就香港证券市场增设早间及晚间交易时段的可行性征询市场各界意见。讨论期截至2027年1月29日。值得注意的是，港股交易是否“加时”还没定。此次讨论文件旨在了解市场对",
-     "source": "东方财富资讯",
-     "zh": "12月4日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
-     "title": "东方财富财经早餐 12月4日周五",
-     "link": "http://finance.eastmoney.com/news/1353,202612033946938245.html",
-     "pubDate": "Fri, 04 Dec 2026 06:00:33 +0800",
-     "summary": "每日精选 后量子密码升级： 包括 亚马逊 、 微软 、 Anthropic 、OpenAI等八家云基础设施和 人工智能 （AI）领域的科技巨头罕见地发表了一份联合声明， 敦促全球各类机构“尽快”过渡到后量子密码学 。后量子密码学，就是指能够在现有 电子 计算机 上实现并抵抗未来量子 计算机 攻击的数学密码系统。联合建议还指出，虽然目前的公钥加密技术尚未被破解，但如果等到具备容错能力的量子 计算机 出现后再采取行动，将酿成灾难性的后果。 DeepSeek发布AI系统性风险管理政策： DeepSeek表示，随着 人工智能 技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用 人工智",
-     "source": "东方财富资讯",
-     "zh": "东方财富财经早餐 12月4日周五"
-    },
-    {
-     "title": "美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局",
-     "link": "https://wallstreetcn.com/articles/3787320",
-     "pubDate": "Fri, 04 Dec 2026 05:54:52 +0800",
-     "summary": "美股企业股票回购今年大幅创下纪录，但这一繁荣正被少数科技巨头在人工智能基础设施上的巨额投入所掩盖。数据显示，标普500成分股公司完成回购的规模已创下历史新高，即便部分科技公司为AI投资而收缩回购。 然而，机构投资者已经注意到，AI资本开支正在重塑企业现金分配结构。资本开支在11月已占企业现金使用总量的约40%，三季度资本开支与股东回报的占比排序也自2021年以来首次反转。这意味着回购对每股收益增长的贡献可能缩小，投资者正把目光转向那些持续通过回购回报股东的“回购贵族”。 高盛策略师Ben Snider在11月底的客户报告中指出，“回购贵族”将跑赢市场，因为投资者在寻找拥有强劲自由现金流、并把现",
-     "source": "华尔街见闻",
-     "zh": "美股回购创纪录：科技巨头收缩，银行与能源加码，AI资本开支改变企业现金分配格局"
-    },
-    {
-     "title": "Anthropic rises 8%, closing above $111.50 debut price",
-     "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-     "pubDate": "Thu, 03 Dec 2026 21:40:08 GMT",
-     "summary": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
-     "source": "CNBC",
-     "zh": "Anthropic rises 8%, closing above $111.50 debut price"
-    },
-    {
-     "title": "Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX",
-     "link": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-     "pubDate": "Thu, 03 Dec 2026 21:37:14 GMT",
-     "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
-     "source": "CNBC",
-     "zh": "Tesla Chair Robyn Denholm says company hasn&apos;t reached merger agreement with SpaceX"
     }
    ]
   },

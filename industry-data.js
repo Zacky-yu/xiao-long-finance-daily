@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 05:32:03",
+ "generated_at": "2026/12/6 05:38:39",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,10 +1746,34 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
+     "link": "https://www.techmeme.com/261205/p14#a261205p14",
+     "pubDate": "Sat, 05 Dec 2026 16:30:00 -0500",
+     "summary": "The Information : Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew &nbsp; &mdash;&nbsp; Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company l",
+     "source": "Techmeme",
+     "zh": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)"
+    },
+    {
+     "title": "I'm Archiving the GTK Bindings",
+     "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+     "pubDate": "Sat, 05 Dec 2026 21:14:57 +0000",
+     "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 7 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "I'm Archiving the GTK Bindings"
+    },
+    {
+     "title": "Science Fiction for People Who Hate Science Fiction",
+     "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+     "pubDate": "Sat, 05 Dec 2026 21:10:19 +0000",
+     "summary": "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/item?id=50777858 Points: 6 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Science Fiction for People Who Hate Science Fiction"
+    },
+    {
      "title": "Anthropic is not living up to its ideals",
      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
      "pubDate": "Sat, 05 Dec 2026 20:43:01 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 49 # Comments: 15",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 84 # Comments: 43",
      "source": "Hacker News",
      "zh": "Anthropic is not living up to its ideals"
     },
@@ -1773,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "The need for at least a third mobile OS option",
      "link": "https://blog.ovalerio.net/archives/3359",
      "pubDate": "Sat, 05 Dec 2026 19:30:07 +0000",
-     "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 13 # Comments: 2",
      "source": "Hacker News",
      "zh": "The need for at least a third mobile OS option"
     },
@@ -1781,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
      "link": "https://dreamstation.systems/personal/dkimdebian.html",
      "pubDate": "Sat, 05 Dec 2026 19:12:56 +0000",
-     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 86 # Comments: 17",
+     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 96 # Comments: 20",
      "source": "Hacker News",
      "zh": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
     },
@@ -1794,28 +1818,12 @@ window.INDUSTRY_DATA = {
      "zh": "Show HN: Ibex a C++ engine for Polars and standalone DSL"
     },
     {
-     "title": "Yes, P-256 is probably cooked",
-     "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-     "pubDate": "Sat, 05 Dec 2026 17:37:21 +0000",
-     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 98 # Comments: 40",
-     "source": "Hacker News",
-     "zh": "Yes, P-256 is probably cooked"
-    },
-    {
      "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don&apos;t affect NIST PQC (Anthropic)",
      "link": "https://www.techmeme.com/261205/p12#a261205p12",
      "pubDate": "Sat, 05 Dec 2026 12:35:01 -0500",
      "summary": "Anthropic : Anthropic and OpenAI confirm their researchers found &ldquo;weaknesses in some of the cryptography that protects the internet&rdquo;, but the findings don't affect NIST PQC &nbsp; &mdash;&nbsp; In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separat",
      "source": "Techmeme",
      "zh": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don&apos;t affect NIST PQC (Anthropic)"
-    },
-    {
-     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-     "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
-     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 584 # Comments: 475",
-     "source": "Hacker News",
-     "zh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
     },
     {
      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
@@ -1970,14 +1978,6 @@ window.INDUSTRY_DATA = {
      "zh": "椭圆曲线加密标准 ECC P-256 确认存在弱点"
     },
     {
-     "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-     "link": "https://www.techmeme.com/261205/p8#a261205p8",
-     "pubDate": "Sat, 05 Dec 2026 07:05:00 -0500",
-     "summary": "K. Oanh Ha / Bloomberg : A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally &nbsp; &mdash;&nbsp; In 2023, Jace Colvin was busy running her massage business.&nbsp; Divorced and with little time fo",
-     "source": "Techmeme",
-     "zh": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)"
-    },
-    {
      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
      "pubDate": "Sat, 05 Dec 2026 12:00:40 +0000",
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Why you probably shouldn't put your laptop in airplane seat pockets",
+     "link": "https://www.engadget.com/2332330/why-not-put-laptop-in-airplane-seat-pocket/",
+     "pubDate": "Sat, 05 Dec 2026 21:30:00 +0000",
+     "summary": "There are better places to store your laptop on a plane than the seatback pocket. A bit more effort will keep it clean and safe.",
+     "source": "Engadget",
+     "zh": "Why you probably shouldn't put your laptop in airplane seat pockets"
+    },
     {
      "title": "Why iPhones hold their value better than most Android phones",
      "link": "https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/",
@@ -2056,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple released the HomeView last month, its first smart home display. I’ve been using mine for a handful of weeks, though admittedly I’m not an avid smart home user. For that reason, I’ve been moreso using it as a ambient display, digital photo frame, occasional FaceTime machine, and smart speaker. ",
      "source": "9to5Mac",
      "zh": "HomeView is great, but its widgets have room for improvement"
-    },
-    {
-     "title": "How is the Amazon Echo Time different from the rest of the lineup?",
-     "link": "https://www.engadget.com/2332037/what-makes-amazon-echo-time-different/",
-     "pubDate": "Sat, 05 Dec 2026 20:00:00 +0000",
-     "summary": "Amazon's Echo Time wants to wake you up at the right moment. Here's what sets it apart from other Echo devices and who should think about buying one.",
-     "source": "Engadget",
-     "zh": "How is the Amazon Echo Time different from the rest of the lineup?"
     },
     {
      "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
@@ -2244,7 +2244,7 @@ window.INDUSTRY_DATA = {
     {
      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
      "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-     "pubDate": "Sat, 05 Dec 2026 21:28:07 GMT",
+     "pubDate": "Sat, 05 Dec 2026 21:33:46 GMT",
      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
      "source": "CNBC",
      "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"

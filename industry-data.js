@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 08:12:05",
+ "generated_at": "2026/12/5 08:32:01",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "pubDate": "Sat, 05 Dec 2026 00:14:47 +0000",
+     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+     "source": "TechCrunch AI",
+     "zh": "OpenAI’s annualized revenue reportedly hovers at $50B"
+    },
     {
      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
@@ -96,6 +104,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 程茜 编辑｜李水青 智东西12月4日报道，今日下午，可灵AI深度参与制作的 AI动画长片《疍家风云》 举办首映会，该电影将于明日10点在爱奇艺、腾讯、优酷、哔哩哔哩上线。 《疍家风云》全片共105分钟，由传统动画主创团队主导、可灵AI提供独家技术支持。影片制作耗时19个月，依托 可灵AI 3.0、4.0系列模型 完成了实景级海战、龙舟婚礼、水下银鲟等大场面镜头。根据官方披露的数据，该片的基本开发周期为6个月、视频制作周期为13个月，预计总生成镜头数 超10万个 。 影片制作特辑中提到，此前传统CG制作10秒的大场面视频需要几周，现在借助AI生图 1～2 天 即可完成，AI生视",
      "source": "智东西",
      "zh": "《姜子牙》导演新作首映！19个月拍出海战大片，用可灵AI做了超10万个镜头"
+    },
+    {
+     "title": "8B模型，11项视觉能力超GPT-6 Astra，化身看猫神器",
+     "link": "https://zhidx.com/p/617536.html",
+     "pubDate": "Fri, 04 Dec 2026 19:15:11 +0800",
+     "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月5日消息，昨日，美国艾伦人工智能研究所（Ai2）发布并开源视觉语言模型系列Molmo 3，提供4B和8B两个版本。 ▲Molmo 3系列模型开源主页（图源：Hugging Face） 该系列模型在前代模型基础上新增3D感知与定位能力，可估算物体距离、判断表面朝向、在不同视角下定位同一点，还能根据文字描述定位和分割物体。 在Ai2公布的13项能力维度中，Molmo 3 8B版有11项能力优于更大规模的GPT-6 Astra，所有能力均超过Qwen3.8-27B。 ▲Molmo 3 8B与通用模型、专用模型的13项能力对比（图源：Ai2） 其中",
+     "source": "智东西",
+     "zh": "8B模型，11项视觉能力超GPT-6 Astra，化身看猫神器"
     },
     {
      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing ag",
      "source": "arXiv cs.AI",
      "zh": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments"
-    },
-    {
-     "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
-     "link": "https://arxiv.org/abs/2612.04470",
-     "pubDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.04470v1 Announce Type: new Abstract: AI agents often run in restricted sessions where some tools must stay off, like a temporary chat without memory or a read-only mode. Banning an attached tool in the prompt often causes models to refuse harmless requests or call it anyway. Silently hidi",
-     "source": "arXiv cs.AI",
-     "zh": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises"
-    },
-    {
-     "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
-     "link": "https://arxiv.org/abs/2612.04538",
-     "pubDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regulations, bank policies",
-     "source": "arXiv cs.AI",
-     "zh": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents"
     }
    ]
   },
@@ -330,6 +330,14 @@ window.INDUSTRY_DATA = {
      "zh": "DIGITIMES Insights: Personal AI devices set for 2027 comeback as Big Tech takes over from startups"
     },
     {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
+    },
+    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -344,6 +352,14 @@ window.INDUSTRY_DATA = {
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
+    },
+    {
+     "title": "DRAM Doldrums",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
+     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -362,12 +378,36 @@ window.INDUSTRY_DATA = {
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
+     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
+     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+     "source": "Electronics Weekly",
+     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
+    },
+    {
+     "title": "OKW customises its Art-Case plastic enclosures",
+     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
+     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
+    },
+    {
+     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
+     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -400,6 +440,14 @@ window.INDUSTRY_DATA = {
      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip ",
      "source": "Semiconductor Engineering",
      "zh": "芯片行业周回顾"
+    },
+    {
+     "title": "Arm and Infinity Nikki partner on Neural Super Sampling",
+     "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 06:13:13 +0000",
+     "summary": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering […] The post Arm and Infinity Nikki partner on Neural Super Sampling appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
-    },
-    {
-     "title": "Polar Light launches first commercial micro-LED development kit",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
-     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
-     "source": "Semiconductor Today",
-     "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
-     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
-     "source": "Semiconductor Today",
-     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -842,6 +842,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "EU-UK TCA: The Failed Litmus Test for “Made in Europe”",
+     "link": "https://cleantechnica.com/2026/12/04/eu-uk-tca-the-failed-litmus-test-for-made-in-europe/",
+     "pubDate": "Sat, 05 Dec 2026 00:19:50 +0000",
+     "summary": "The EU Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicles. The European Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicl",
+     "source": "CleanTechnica",
+     "zh": "EU-UK TCA: The Failed Litmus Test for “Made in Europe”"
+    },
+    {
+     "title": "Trump Pardons 9 More Diesel Mechanics Convicted of Tampering with Truck Pollution Controls",
+     "link": "https://cleantechnica.com/2026/12/04/trump-pardons-9-more-diesel-mechanics-convicted-of-tampering-with-truck-pollution-controls/",
+     "pubDate": "Sat, 05 Dec 2026 00:11:23 +0000",
+     "summary": "WASHINGTON, D.C. — President Trump has pardoned nine more diesel mechanics convicted of tampering with pollution controls on heavy-duty trucks, adding to a growing list of individuals he has granted clemency for undermining clean air protections. Among the latest recipients is a developer whose emis",
+     "source": "CleanTechnica",
+     "zh": "Trump Pardons 9 More Diesel Mechanics Convicted of Tampering with Truck Pollution Controls"
+    },
+    {
      "title": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
      "link": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
      "pubDate": "Sat, 05 Dec 2026 00:02:00 +0000",
@@ -1058,28 +1074,12 @@ window.INDUSTRY_DATA = {
      "zh": "The US is bad at building big power lines. That might change."
     },
     {
-     "title": "Trump Fails To Fight Offshore Wind Turbines, Again",
-     "link": "https://cleantechnica.com/2026/12/03/us-offshore-wind-wins-trump-loses-baaja/",
-     "pubDate": "Fri, 04 Dec 2026 04:44:00 +0000",
-     "summary": "After blowing hard against the offshore wind industry since taking office last year, US President Donald Trump is suddenly changing his tune with the signing of the new BAAJA bill. What gives? The post Trump Fails To Fight Offshore Wind Turbines, Again appeared first on CleanTechnica .",
-     "source": "CleanTechnica",
-     "zh": "Trump Fails To Fight Offshore Wind Turbines, Again"
-    },
-    {
      "title": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030",
      "link": "https://www.energy-storage.news/philippines-regulator-sets-comprehensive-rules-for-energy-storage-as-nation-targets-65gwh-of-deployments-by-2030/",
      "pubDate": "Fri, 04 Dec 2026 03:44:13 +0000",
      "summary": "The Philippines now has its “first comprehensive rules” for energy storage in the electric power industry, governing licensing, connection, remuneration and operation.",
      "source": "Energy Storage News",
      "zh": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030"
-    },
-    {
-     "title": "Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode",
-     "link": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/",
-     "pubDate": "Fri, 04 Dec 2026 02:30:37 +0000",
-     "summary": "Superhot geothermal resources are in the sights of the startup TerraWave, which is developing a laser-based drilling system to pare costs down to the bone. The post Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode appeared first on CleanTechnica .",
-     "source": "CleanTechnica",
-     "zh": "Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode"
     }
    ]
   },
@@ -1746,6 +1746,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Source: Trump Media transferred $25M to cover Blockchain.com&apos;s margin call, as bitcoin falls 20% month-to-date to below $50K (Anirban Sen/Reuters)",
+     "link": "https://www.techmeme.com/261204/p43#a261204p43",
+     "pubDate": "Fri, 04 Dec 2026 19:21:01 -0500",
+     "summary": "Anirban Sen / Reuters : Source: Trump Media transferred $25M to cover Blockchain.com's margin call, as bitcoin falls 20% month-to-date to below $50K &nbsp; &mdash;&nbsp; Trump Media & Technology Group, parent company of the Truth Social platform used by US President Donald Trump, received a margin c",
+     "source": "Techmeme",
+     "zh": "Source: Trump Media transferred $25M to cover Blockchain.com&apos;s margin call, as bitcoin falls 20% month-to-date to below $50K (Anirban Sen/Reuters)"
+    },
+    {
+     "title": "中国汽车卖向全球，谁赚走了海运的钱？",
+     "link": "https://www.huxiu.com/article/4911098.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 08:19:12 +0800",
+     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年10月，在包括欧盟、英国及欧洲自由贸易联盟在内的欧洲市场，比亚迪和奇瑞集团的新车注册量分别达到3.88万辆和3.45万辆，双双超过现代品牌。 欧洲汽车制造商协会公布的数据显示，当月现代品牌注册量同比下降18.8%至3.32万辆；同期起亚增长15.7%至4.68万辆，现代汽车集团整体注册量约8万辆，同比下降1.7%。 在欧洲市场正面遭遇中国车企竞争的同时，现代汽车集团旗下的物流公司现代格罗唯视（Hyundai Glovis）却在海运业务上保持了较快扩张。 今年三季度，现代汽车和起亚从韩国本土出口的整车数量同比减少了3.2万辆，格罗唯视的",
+     "source": "虎嗅",
+     "zh": "中国汽车卖向全球，谁赚走了海运的钱？"
+    },
+    {
+     "title": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang&apos;s closed-door testimony (Reuters)",
+     "link": "https://www.techmeme.com/261204/p42#a261204p42",
+     "pubDate": "Fri, 04 Dec 2026 19:16:34 -0500",
+     "summary": "Reuters : The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony &nbsp; &mdash;&nbsp; US lawmakers on Friday released a transcript of Nvidia (NVDA.O) CEO Jensen Huang's Tuesday testimony to the House Foreign Affairs Committee and the S",
+     "source": "Techmeme",
+     "zh": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang&apos;s closed-door testimony (Reuters)"
+    },
+    {
+     "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
+     "link": "https://www.huxiu.com/article/4911096.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 08:10:21 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 12月3日，OpenAI被曝出11月年化收入约500亿美元，与两个月前几乎持平，比第四季度内部预期低了近20%，仍未扭转公司巨亏。在此之前，据《华尔街日报》查阅的内部投资人文件，OpenAI第三季度经调整营业亏损达109亿美元。 无独有偶。OpenAI最大的竞争对手Anthropic的境遇也没好到哪里去。11月19日，Anthropic登陆纳斯达克，IPO募资约810亿美元、发行估值约1.5万亿美元，上市第四个交易日盘中即跌破83美元的发行价。虽然已有反弹，但距离上市前的预期仍有较大差距。 然而，同期AI制药赛道则是另一番景象。11月中，Isomor",
+     "source": "虎嗅",
+     "zh": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药"
+    },
+    {
+     "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
+     "link": "https://www.ithome.com/1/037/338.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:00:51 GMT",
+     "summary": "IT之家 12 月 5 日消息，当地时间 4 日，Anthropic 联合创始人兼首席科学官贾里德 · 卡普兰公开了 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家雅库布 · 帕乔茨基近期提出的倡议。 帕乔茨基此前呼吁将预训练损失作为行业 共同遵守的速度上限 ，以防范不受监控的递归式自我改进。 卡普兰肯定了 OpenAI 分享罕见内部训练数据的做法，但认为预训练损失本身 不足以成为遏制前沿 AI 风险的有效手段 。原因在于，大规模强化学习（RL）能够在不改变预训练损失的情况下，显著提升模型能力。 卡普兰还披露了一项值得注意的算力数据：Anthropic 在 2026 年发布的",
+     "source": "IT之家",
+     "zh": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险"
+    },
+    {
+     "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列等开放“轻触分享”，手机碰一碰就传文件",
+     "link": "https://www.ithome.com/1/037/337.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:00:29 GMT",
+     "summary": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 Pixel 手机独占，扩展到小米 17、小米 18 Pro 系列， OPPO Find X10 系列以及摩托罗拉 Signature 27 手机。 该媒体称这让安卓阵营离苹果隔空投送（AirDrop）式的跨品牌互传体验更近了一步 。 IT之家查询公开资料，轻触分享此前为 Pixel 系列手机独占功能，用户先在分享菜单中选择内容，再让两台兼容手机相互轻触，就能完",
+     "source": "IT之家",
+     "zh": "告别 Pixel 独占：谷歌向小米 18 Pro 系列等开放“轻触分享”，手机碰一碰就传文件"
+    },
+    {
+     "title": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架",
+     "link": "https://www.ithome.com/1/037/336.htm",
+     "pubDate": "Fri, 04 Dec 2026 23:59:05 GMT",
+     "summary": "IT之家 12 月 5 日消息，据外媒 kotaku 报道，GameStop 与 eBay 之间的网络纠纷再度升级。此前，GameStop 曾要求 eBay 取消其为价值连城的 Game Informer Vault 游戏及纪念品收藏设定的“1 亿美元 （IT之家注：现汇率约合 6.67 亿元人民币） ”竞拍上限，但 eBay 并未照做，而是宣布以违反平台政策为由，直接下架整个拍卖页面。 据报道，eBay 先前曾主动联系 GameStop，希望将这批收藏品转入专门针对高价值拍卖的流程，但 GameStop 拒绝了这一提议。 此次 Game Informer Vault 拍卖此前已经创下 eBa",
+     "source": "IT之家",
+     "zh": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架"
+    },
+    {
      "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
      "link": "https://www.techmeme.com/261204/p41#a261204p41",
      "pubDate": "Fri, 04 Dec 2026 18:55:00 -0500",
@@ -1786,36 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)"
     },
     {
-     "title": "IT早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉 FSD 入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售...",
+     "title": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售...",
      "link": "https://www.ithome.com/1/037/333.htm",
      "pubDate": "Fri, 04 Dec 2026 23:24:53 GMT",
      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 5 日星期六，今天的重要科技资讯有： 1. 税务部门明确：个人折价出售闲置物品无需缴纳个税 12 月 4 日，税务部门发布 12366 热点问答，对通过“闲鱼”“转转”等二手物品销售平台交易的涉税问题作出解答，厘清个人闲置物品转让与经营性销售的纳税口径。>> 查看详情 2. “特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即 打开特斯拉中国官网首页，第一屏直接展示了“特斯拉辅助驾驶”的中国道路演示视频，甚至还有“预约试驾”按钮，不过点击之后是车辆的预约试驾页面。>> 查看详情 3. 黄仁勋首次承认与英伟达高管有",
      "source": "IT之家",
-     "zh": "IT早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉 FSD 入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售..."
-    },
-    {
-     "title": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感",
-     "link": "https://www.ithome.com/1/037/332.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:24:39 GMT",
-     "summary": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文， 报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。 根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。 工艺方面，iQOO 16s 手机为了提升耐用性， 背板采用一整块冷雕玻璃，历经 33 道精密切割和抛光工序，形成无缝 3D 玻璃结构。 玻璃下方的被动式流光层通过丝网印刷露出蓝色 PET 薄膜，视角变化时光效随之流转。三角形马赛克图案由光刻技术制成，包含数千个微米级三维三角形结构，呈现钛金属质",
-     "source": "IT之家",
-     "zh": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感"
-    },
-    {
-     "title": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术",
-     "link": "https://www.ithome.com/1/037/331.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:21:15 GMT",
-     "summary": "IT之家 12 月 5 日消息，据路透社 4 日报道，欧盟反垄断事务负责人特雷莎 · 里韦拉力挺针对大型科技公司的数字税提案。她认为，这笔税款对科技巨头而言微不足道，却有望为欧洲技术投资提供助力。 欧洲理事会主席安东尼奥 · 科斯塔上个月重提欧盟委员会 2018 年提出的数字税方案。目前，欧盟各国政府正考虑将其作为一项新的收入来源，为欧盟政策提供资金。 欧盟各国对数字税意见不一。法国是最积极的支持者之一，苹果、谷歌、Meta 和微软均将欧洲总部设在爱尔兰，而爱尔兰反对征收数字税。 过去两年，里韦拉因谷歌、苹果和 Meta 违反欧盟竞争规则，对三家公司开出了 总额达数十亿欧元的罚款 。她认为，受",
-     "source": "IT之家",
-     "zh": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术"
-    },
-    {
-     "title": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官",
-     "link": "https://www.ithome.com/1/037/330.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:18:17 GMT",
-     "summary": "IT之家 12 月 5 日消息，近年来手动变速箱逐渐从普通家用车的常见配置，转变为高性能车型和小众驾驶爱好者的选择。如今，消费者仍可以在宝马 M3、保时捷 911 等车型上选择手动挡，但往往需要为此支付更高价格。 据 BMW BLOG 报道，宝马计划继续生产现款 M2（G87）至 2029 年 7 月，该公司同时计划推出一款搭载手动变速箱的 M2 CS Handschalter 车型，以此为现款 M2 车系画上句号。 这款车型预计将于 2028 年 8 月开始生产，定位类似于此前推出的 M3 CS Handschalter 。 目前，宝马已经为普通版 M2 提供 6 速手动变速箱，但性能更强、",
-     "source": "IT之家",
-     "zh": "宝马拟推出手动挡 M2 CS Handschalter 汽车：2028 年 8 月投产、为现款 G87 系列车型收官"
+     "zh": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售..."
     },
     {
      "title": "谷歌开始夺回主导权",
@@ -1837,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
      "pubDate": "Fri, 04 Dec 2026 22:28:51 +0000",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 38 # Comments: 19",
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 56 # Comments: 29",
      "source": "Hacker News",
      "zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
     },
@@ -1866,14 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia didn&apos;t file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri&apos;s relationship (Anissa Gardizy/Wall Street Journal)"
     },
     {
-     "title": "Sources: Jensen Huang&apos;s Q-level clearance was rescinded by the Energy Department&apos;s National Nuclear Security Agency shortly after he resigned as CEO (Jennifer Jacobs/CBS News)",
-     "link": "https://www.techmeme.com/261204/p37#a261204p37",
-     "pubDate": "Fri, 04 Dec 2026 17:15:00 -0500",
-     "summary": "Jennifer Jacobs / CBS News : Sources: Jensen Huang's Q-level clearance was rescinded by the Energy Department's National Nuclear Security Agency shortly after he resigned as CEO &nbsp; &mdash;&nbsp; Nvidia CEO Jensen Huang told senators Thursday &ldquo;I'm not sure,&rdquo; when he was asked whether ",
-     "source": "Techmeme",
-     "zh": "Sources: Jensen Huang&apos;s Q-level clearance was rescinded by the Energy Department&apos;s National Nuclear Security Agency shortly after he resigned as CEO (Jennifer Jacobs/CBS News)"
-    },
-    {
      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
      "pubDate": "Fri, 04 Dec 2026 22:14:15 +0000",
@@ -1885,23 +1909,15 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
      "pubDate": "Fri, 04 Dec 2026 22:12:40 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 42 # Comments: 11",
+     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 67 # Comments: 17",
      "source": "Hacker News",
      "zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
-    },
-    {
-     "title": "Nvidia says it can&apos;t meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang&apos;s relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)",
-     "link": "https://www.techmeme.com/261204/p36#a261204p36",
-     "pubDate": "Fri, 04 Dec 2026 17:06:59 -0500",
-     "summary": "Jordan Novet / CNBC : Nvidia says it can't meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang's relationships with staffers; NVDA closed down 7.8% &nbsp; &mdash;&nbsp; Nvidia said on Friday that it will miss the deadline for submitting its quarterly earnings filin",
-     "source": "Techmeme",
-     "zh": "Nvidia says it can&apos;t meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang&apos;s relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)"
     },
     {
      "title": "Post-Quantum GitHub SSH",
      "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
      "pubDate": "Fri, 04 Dec 2026 21:29:43 +0000",
-     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 18 # Comments: 9",
+     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 25 # Comments: 12",
      "source": "Hacker News",
      "zh": "Post-Quantum GitHub SSH"
     },
@@ -1909,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "I just heard from a reliable source that ECC P-256 was broken",
      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
      "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
-     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 195 # Comments: 72",
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 219 # Comments: 90",
      "source": "Hacker News",
      "zh": "I just heard from a reliable source that ECC P-256 was broken"
     },
@@ -1949,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Minimax M4 Benchmarks on Artificial Analysis",
      "link": "https://artificialanalysis.ai/models/minimax-m4",
      "pubDate": "Fri, 04 Dec 2026 20:35:27 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 27 # Comments: 9",
+     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 33 # Comments: 9",
      "source": "Hacker News",
      "zh": "Minimax M4 Benchmarks on Artificial Analysis"
     },
@@ -1968,22 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
      "source": "Ars Technica",
      "zh": "Ars Live: How to make sure AI benefits society"
-    },
-    {
-     "title": "美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里",
-     "link": "https://www.huxiu.com/article/4911093.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 02:32:02 +0800",
-     "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中谭，原文标题：《美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里》 12月3日，Cloudflare首席执行官马修·普林斯在X上说，别忽视这件事，也别低估它。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家联署，呼吁尽快迁到后量子密码标准。此前一天，美国国家安全局的公告已经发出，要求国家安全系统的运营方立即加速。 威胁叙事已经很多。过去一周，中文平台上的报道多在讲同一件事：AI让破译密码的时间表提前了，换锁不能再等。这些稿子讲的是谁在推动迁移，没有讲成本记在谁的账上。 还有一本账没人算：换",
-     "source": "虎嗅",
-     "zh": "美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里"
-    },
-    {
-     "title": "2026.49: Agent Questions",
-     "link": "https://stratechery.com/2026/agent-questions/",
-     "pubDate": "Fri, 04 Dec 2026 18:00:00 +0000",
-     "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
-     "source": "Stratechery",
-     "zh": "2026.49: Agent Questions"
     }
    ]
   },
@@ -2450,20 +2450,20 @@ window.INDUSTRY_DATA = {
      "zh": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%"
     },
     {
-     "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-     "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 21:53:10 GMT",
-     "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
-     "source": "Financial Times",
-     "zh": "Anthropic and OpenAI systems vulnerable to Chinese state hackers"
-    },
-    {
      "title": "英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷",
      "link": "https://finance.eastmoney.com/news/1345,202612053948169631.html",
      "pubDate": "Sat, 05 Dec 2026 05:51:34 +0800",
      "summary": "英伟达 确认推迟提交季度10-Q文件。发现财务报告内部控制（ICFR）存在重大缺陷，高级管理层未能确立适当的高层管理基调，公司未能设计和维持有效的内部控制环境，上述重大缺陷并未导致公司此前发布的历史合并财务报表出现错报；正在重新评估和审查公司的信息披露内容。 （文章来源：财联社）",
      "source": "东方财富资讯",
      "zh": "英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷"
+    },
+    {
+     "title": "Nvidia stock tumbles as new AI concerns spook investors",
+     "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 21:51:25 GMT",
+     "summary": "Two-year Treasuries rally following weak US payrolls data",
+     "source": "Financial Times",
+     "zh": "Nvidia stock tumbles as new AI concerns spook investors"
     },
     {
      "title": "WHO首次评估大麻致癌风险：吸食大麻被列为2A类致癌物，指向睾丸癌风险",

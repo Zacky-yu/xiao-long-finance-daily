@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 02:12:03",
+ "generated_at": "2026/12/6 02:32:10",
  "recent_days": 7,
  "industries": [
   {
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Why NYC is trying to ban street-legal e-bikes",
+     "link": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
+     "pubDate": "Sat, 05 Dec 2026 18:18:16 +0000",
+     "summary": "New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street legal. more…",
+     "source": "Electrek",
+     "zh": "Why NYC is trying to ban street-legal e-bikes"
+    },
+    {
      "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
      "link": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
      "pubDate": "Sat, 05 Dec 2026 15:14:36 +0000",
@@ -688,14 +696,6 @@ window.INDUSTRY_DATA = {
      "summary": "A custom in-car app store isn't in the works, but Elon Musk says that Tesla is working on screen mirroring for its cars.",
      "source": "InsideEVs",
      "zh": "Musk Hints At CarPlay-Like Phone Projection For Teslas"
-    },
-    {
-     "title": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
-     "link": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
-     "pubDate": "Fri, 04 Dec 2026 20:49:17 +0000",
-     "summary": "In the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss important new comments made by Elon Musk at Tesla’s shareholder meeting, Ford’s ADAS plans for Fathom, the second end to the Chevy Bolt EV, and more. mor",
-     "source": "Electrek",
-     "zh": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting"
     },
     {
      "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
@@ -1757,9 +1757,17 @@ window.INDUSTRY_DATA = {
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
      "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
-     "summary": "Article URL: https://www.anthropic.com/news/joint-statement-cryptography Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 58 # Comments: 10",
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 165 # Comments: 130",
      "source": "Hacker News",
      "zh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+    },
+    {
+     "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+     "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+     "pubDate": "Sat, 05 Dec 2026 17:09:04 +0000",
+     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 14 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote"
     },
     {
      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
@@ -1821,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Mistral Vibe: The coding agent for chonky codebases",
      "link": "https://mistral.ai/products/vibe/",
      "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
-     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 79 # Comments: 26",
+     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 107 # Comments: 36",
      "source": "Hacker News",
      "zh": "Mistral Vibe: The coding agent for chonky codebases"
     },
@@ -1829,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
      "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
      "pubDate": "Sat, 05 Dec 2026 15:34:07 +0000",
-     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 45 # Comments: 8",
+     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 49 # Comments: 9",
      "source": "Hacker News",
      "zh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
     },
@@ -1893,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
      "pubDate": "Sat, 05 Dec 2026 14:34:08 +0000",
-     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 89 # Comments: 24",
+     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 101 # Comments: 28",
      "source": "Hacker News",
      "zh": "Exercise may increase muscle size primarily by reducing protein breakdown"
     },
@@ -1901,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
      "pubDate": "Sat, 05 Dec 2026 14:23:49 +0000",
-     "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 33 # Comments: 5",
+     "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 39 # Comments: 7",
      "source": "Hacker News",
      "zh": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
     },
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
      "source": "WIRED",
      "zh": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed"
-    },
-    {
-     "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
-     "link": "https://www.solidot.org/story?sid=86084",
-     "pubDate": "Sat, 05 Dec 2026 19:21:36 +0800",
-     "summary": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。Meta 也在 Facebook 上为美国青少年用户推出了类似的调整。Meta 还同意对青少年用户实施多项其它调整，包括设置夜间停用时段以及更严格的屏幕使用时间限制。和解协议还包含一项不同寻常的条款：如",
-     "source": "Solidot",
-     "zh": "Meta 允许美国青少年退出 Instagram 算法推荐信息流"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What is the 80-20 charging rule for your phone battery?",
+     "link": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/",
+     "pubDate": "Sat, 05 Dec 2026 18:15:00 +0000",
+     "summary": "Keeping your phone fully charged seems like the safe move, but your battery may disagree. Here's what the 80-20 rule means and why it matters.",
+     "source": "Engadget",
+     "zh": "What is the 80-20 charging rule for your phone battery?"
+    },
+    {
+     "title": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off",
+     "link": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php",
+     "pubDate": "Sat, 05 Dec 2026 19:07:02 +0100",
+     "summary": "Amazon’s Black Friday week started with a solid $350 discount for the Samsung Galaxy Z Fold8. A few days later, the discount increased to $400 off for the base 256GB model and $450 off for the 512GB model. We thought that prices would go back to normal now that the whole Black Friday/Cyber Monday bu",
+     "source": "GSMArena",
+     "zh": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off"
+    },
     {
      "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
      "link": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
@@ -2040,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "For $299 it can do a lot more than you'd expect.",
      "source": "Engadget",
      "zh": "How long and how far can the DJI Mini 4K drone fly?"
-    },
-    {
-     "title": "10 of the coolest Chinese gadgets you won't find in the US",
-     "link": "https://www.engadget.com/2330822/coolest-chinese-gadgets-wont-find-in-us/",
-     "pubDate": "Sat, 05 Dec 2026 17:15:00 +0000",
-     "summary": "China is producing a lot more tech than cheap toys on Amazon, including these wild innovations that haven't hit the States yet.",
-     "source": "Engadget",
-     "zh": "10 of the coolest Chinese gadgets you won't find in the US"
     },
     {
      "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "As Gemini 4 Neon continues to gain popularity, Google’s Sundar Pichai says that usage has hit “all time highs” with a few interesting metrics to share. more…",
      "source": "9to5Google",
      "zh": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says"
-    },
-    {
-     "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus",
-     "link": "https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php",
-     "pubDate": "Sat, 05 Dec 2026 01:31:02 +0100",
-     "summary": "Samsung's Galaxy S26 FE promises much of the flagship Galaxy experience at a considerably lower price than the Galaxy S26+. Both phones offer a 6.7-inch OLED screen, a triple-camera setup, a 4,900mAh battery and 45W wired charging, along with Samsung's familiar One UI software. But the similarities ",
-     "source": "GSMArena",
-     "zh": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus"
     }
    ]
   },
@@ -2248,6 +2248,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Top energy decliners in November as lower oil prices weigh"
+    },
+    {
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 18:01:00 GMT",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
+     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 18:00:00 GMT",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "source": "MarketWatch",
+     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     },
     {
      "title": "伊朗外长说伊美之间的局势仍然危险",
@@ -2330,6 +2346,22 @@ window.INDUSTRY_DATA = {
      "zh": "印尼卡兰格唐火山喷发 火山灰柱高约800米"
     },
     {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:30:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
+    {
+     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:16:00 GMT",
+     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+     "source": "MarketWatch",
+     "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
+    },
+    {
      "title": "Healthcare sector holds up better than S&P 500 in November; IDEXX, Regeneron lead gains",
      "link": "https://seekingalpha.com/news/4678561-healthcare-sector-holds-up-better-than-sp-500-in-november-idexx-regeneron-lead-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 11:05:52 -0500",
@@ -2344,6 +2376,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Nvidia CEO received White House “guidance” ahead of Congress hearings"
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:01:00 GMT",
+     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+     "source": "MarketWatch",
+     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
     },
     {
      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
@@ -2410,6 +2450,14 @@ window.INDUSTRY_DATA = {
      "zh": "纳芯微王升杨：物理AI落地带来更多机会，但公司不会降低汽车业务投入"
     },
     {
+     "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+     "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 13:31:00 GMT",
+     "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+     "source": "MarketWatch",
+     "zh": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager."
+    },
+    {
      "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",
      "link": "http://www.eeo.com.cn/2026/1205/1114803.shtml",
      "pubDate": "Sat, 05 Dec 2026 20:52:12 +0800",
@@ -2418,68 +2466,20 @@ window.INDUSTRY_DATA = {
      "zh": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查"
     },
     {
-     "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
-     "link": "https://wallstreetcn.com/articles/3787439",
-     "pubDate": "Sat, 05 Dec 2026 20:11:09 +0800",
-     "summary": "日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。 朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。 作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。",
-     "source": "华尔街见闻",
-     "zh": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑"
+     "title": "光瓶白酒“变身”潮玩 溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化",
+     "link": "https://stock.eastmoney.com/news/11219,202612053948445791.html",
+     "pubDate": "Sat, 05 Dec 2026 20:30:00 +0800",
+     "summary": "一款原本售价90多元的光瓶 白酒 ，如今卖到了近200元。 12月4日，中国证券报记者走访发现，近期在社交平台走红的 冰雪汾酒 ，在部分酒类零售渠道出现 货源紧张、溢价销售 等现象。记者从 山西汾酒 方面了解到，这款源于经销商创意、旨在拓展年轻消费群体的产品，目前供不应求，公司正在加紧生产。 值得注意的是，这款在社交平台上被不少消费者视为“潮玩”的 白酒 ，在线下门店仍以普通大众光瓶酒的形式销售。线上与线下的反差，折射出 白酒 消费需求的新变化，也为传统酒企如何承接新兴消费需求提出了新课题。 在白酒行业深度调整、渠道库存承压的背景下，相较于一款爆品的诞生，其背后更加贴近消费者的产品开发思路、更",
+     "source": "东方财富资讯",
+     "zh": "光瓶白酒“变身”潮玩 溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化"
     },
     {
-     "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-     "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 12:00:09 GMT",
-     "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-     "source": "Financial Times",
-     "zh": "‘Warren Buffett’s town’: Omaha grieves for its local hero"
-    },
-    {
-     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-     "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-     "pubDate": "Sat, 05 Dec 2026 12:00:01 GMT",
-     "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-     "source": "CNBC",
-     "zh": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
-    },
-    {
-     "title": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统",
-     "link": "https://wallstreetcn.com/articles/3787436",
-     "pubDate": "Sat, 05 Dec 2026 19:54:06 +0800",
-     "summary": "12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。 知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。 消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈",
-     "source": "华尔街见闻",
-     "zh": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统"
-    },
-    {
-     "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
-     "link": "https://wallstreetcn.com/articles/3787435",
-     "pubDate": "Sat, 05 Dec 2026 19:23:39 +0800",
-     "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创\"跑赢大盘\"评级。 DeepSeek+华为：推理效率提升1.85倍 据伯恩斯坦测算，DeepSeek在华为昇腾95",
-     "source": "华尔街见闻",
-     "zh": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
-    },
-    {
-     "title": "明年，超万亿美元“股东解禁”冲击美股",
-     "link": "https://wallstreetcn.com/articles/3787434",
-     "pubDate": "Sat, 05 Dec 2026 18:53:00 +0800",
-     "summary": "随着Anthropic和SpaceX相继完成史上规模最大的IPO，美国股市正面临一场前所未有的股票供给压力测试。明年6月前后，仅这两家公司解禁的股份市值就将超过1.25万亿美元，叠加科技巨头集体从回购转向增发，美股供需格局正在发生结构性转变。 据《华尔街日报》5日报道，资管机构GMO和Acadian Asset Management的分析人士已就此发出警示。历史数据显示，IPO超额供给每增加1个百分点，未来一年的市场回报率平均下滑约4%。 股票供给的扩张并非仅来自IPO本身。以\"七巨头\"为代表的大型科技公司，过去12个月已从净回购转为净增发，合计净发行股票逾2750亿美元。这一翻转，正在从需求",
-     "source": "华尔街见闻",
-     "zh": "明年，超万亿美元“股东解禁”冲击美股"
-    },
-    {
-     "title": "风向变了！全球养老金巨头正在加速撤离美国资产",
-     "link": "https://wallstreetcn.com/articles/3787433",
-     "pubDate": "Sat, 05 Dec 2026 18:11:16 +0800",
-     "summary": "全球大型养老金计划正开始减持美国资产。据英国《金融时报》5日报道，Create-Research与欧洲最大资产管理公司Amundi联合发布的最新报告， 约四分之三的受访养老金机构已将最多10%的资产从美国市场转出，转向欧洲和新兴市场。 这一轮调仓的直接触发因素，是特朗普政府第二任期的内外政策、美国财政状况恶化，以及美股高度集中于少数科技巨头所带来的风险。长期以来，全球养老金约70%的资产配置在美国市场，投资者愿意为美元资产支付溢价，前提是相信美国经济将持续跑赢全球。 Amundi Asset Management首席投资官Vincent Mortier表示，即便美国中期选举结束，“到目前为止，",
-     "source": "华尔街见闻",
-     "zh": "风向变了！全球养老金巨头正在加速撤离美国资产"
-    },
-    {
-     "title": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
-     "link": "https://wallstreetcn.com/articles/3787432",
-     "pubDate": "Sat, 05 Dec 2026 17:31:52 +0800",
-     "summary": "日本央行行长植田和男本周的讲话被市场解读为12月加息的明确信号，但日元并未因此止跌。美元兑日元本周突破160，并快速升至161，迫使日本财务大臣片山皋月与美国财政部长贝森特在周四举行线上会谈。 野村在12月5日发布的日元周报中判断，美方似乎已为日本财务省单独干预汇市开了绿灯，但在当前时点，美方再次以联合干预形式支持日本的可能性较低。 会谈后，片山皋月表示，日美双方“对汇率问题有着相同的认识”，并称将“对偏离基本面的走势采取果断行动”。这一表态未能扭转美元兑日元的强势，汇价仍站在161上方，市场正在测试日本当局的干预意愿。 野村维持日本央行12月加息25个基点的预测，并预计2027年3月再加息一",
-     "source": "华尔街见闻",
-     "zh": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市"
+     "title": "12月5日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202612053948445030.html",
+     "pubDate": "Sat, 05 Dec 2026 20:16:43 +0800",
+     "summary": "今日摘要 习近平总书记指出，构建新发展格局，迫切需要加快建设高效规范、公平竞争、充分开放的全国 统一大市场 。系列报道《勇毅前行开新局——2026年中国经济回望》今天来看，“十五五”开局之年，全国 统一大市场 建设不断向纵深推进，为经济高质量发展注入强劲动能。 丁薛祥出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛并会见与会外国领导人。 各地分区分类推动高标准农田建设，不断夯实农业生产基础。 系列报道《学习贯彻五中全会精神在基层》今天来看，江西南昌、内蒙古包头积极回应群众急难愁盼，推动五中全会精神落在实处。 天问二号探测器首次成功开展小行星采样。 CR450动车组完成设计定型，我国在世界",
+     "source": "东方财富资讯",
+     "zh": "12月5日晚间央视新闻联播要闻集锦"
     }
    ]
   },

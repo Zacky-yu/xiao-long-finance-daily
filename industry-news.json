@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 05:12:09",
+ "generated_at": "2026/12/6 05:32:03",
  "recent_days": 7,
  "industries": [
   {
@@ -1748,7 +1748,7 @@
      "title": "Anthropic is not living up to its ideals",
      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
      "pubDate": "Sat, 05 Dec 2026 20:43:01 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 49 # Comments: 15",
      "source": "Hacker News",
      "zh": "Anthropic is not living up to its ideals"
     },
@@ -1769,10 +1769,18 @@
      "zh": "Lawyers see Jensen Huang&apos;s testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)"
     },
     {
+     "title": "The need for at least a third mobile OS option",
+     "link": "https://blog.ovalerio.net/archives/3359",
+     "pubDate": "Sat, 05 Dec 2026 19:30:07 +0000",
+     "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The need for at least a third mobile OS option"
+    },
+    {
      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
      "link": "https://dreamstation.systems/personal/dkimdebian.html",
      "pubDate": "Sat, 05 Dec 2026 19:12:56 +0000",
-     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 80 # Comments: 13",
+     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 86 # Comments: 17",
      "source": "Hacker News",
      "zh": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
     },
@@ -1788,7 +1796,7 @@
      "title": "Yes, P-256 is probably cooked",
      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
      "pubDate": "Sat, 05 Dec 2026 17:37:21 +0000",
-     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 85 # Comments: 32",
+     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 98 # Comments: 40",
      "source": "Hacker News",
      "zh": "Yes, P-256 is probably cooked"
     },
@@ -1804,17 +1812,9 @@
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
      "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
-     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 558 # Comments: 462",
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 584 # Comments: 475",
      "source": "Hacker News",
      "zh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
-    },
-    {
-     "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
-     "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-     "pubDate": "Sat, 05 Dec 2026 17:09:04 +0000",
-     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 137 # Comments: 26",
-     "source": "Hacker News",
-     "zh": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote"
     },
     {
      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
@@ -1993,6 +1993,22 @@
    "total": 7,
    "items": [
     {
+     "title": "Why iPhones hold their value better than most Android phones",
+     "link": "https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/",
+     "pubDate": "Sat, 05 Dec 2026 21:15:00 +0000",
+     "summary": "Thanks to a combination of tech and branding, iPhones usually beat Android phones when it comes to resale value. And it's not particularly close.",
+     "source": "Engadget",
+     "zh": "Why iPhones hold their value better than most Android phones"
+    },
+    {
+     "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
+     "link": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
+     "pubDate": "Sat, 05 Dec 2026 22:06:02 +0100",
+     "summary": "Nikon has announced the Z70, the company's latest mirrorless hybrid camera that prioritizes high resolution stills with fast continuous capture, while also including RAW video capture. The Nikon Z70 has a new 41MP APS-C (or DX in old Nikon parlance) back-illuminated CMOS sensor, which Nikon claims i",
+     "source": "GSMArena",
+     "zh": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture"
+    },
+    {
      "title": "Stop accidentally triggering Siri by changing these accessibility settings",
      "link": "https://www.engadget.com/2332136/reduce-siri-accidental-triggers-accessibility-settings/",
      "pubDate": "Sat, 05 Dec 2026 21:00:00 +0000",
@@ -2047,14 +2063,6 @@
      "summary": "Amazon's Echo Time wants to wake you up at the right moment. Here's what sets it apart from other Echo devices and who should think about buying one.",
      "source": "Engadget",
      "zh": "How is the Amazon Echo Time different from the rest of the lineup?"
-    },
-    {
-     "title": "4 easy ways to reduce your daily screen time",
-     "link": "https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/",
-     "pubDate": "Sat, 05 Dec 2026 19:45:00 +0000",
-     "summary": "Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.",
-     "source": "Engadget",
-     "zh": "4 easy ways to reduce your daily screen time"
     },
     {
      "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
@@ -2217,14 +2225,6 @@
      "zh": "Deal: the Galaxy S26 Ultra is £460 off and Samsung UK is offering £200 cashback"
     },
     {
-     "title": "Huawei's wide Pura flagship said to feature dual periscope cameras",
-     "link": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
-     "pubDate": "Sat, 05 Dec 2026 04:01:02 +0100",
-     "summary": "According to recent rumors, Huawei's successor to the Pura 90 Pro Max will feature a wide display, similar to the Pura X View. The Pura 100 Pro Max is expected to debut in the first half of next year, and a tipster has now shared some details about its camera setup. Tipster Digital Chat Station has ",
-     "source": "GSMArena",
-     "zh": "Huawei's wide Pura flagship said to feature dual periscope cameras"
-    },
-    {
      "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
      "link": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
      "pubDate": "Sat, 05 Dec 2026 01:00:00 +0000",
@@ -2241,9 +2241,17 @@
    "total": 13,
    "items": [
     {
+     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+     "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+     "pubDate": "Sat, 05 Dec 2026 21:28:07 GMT",
+     "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+     "source": "CNBC",
+     "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
+    },
+    {
      "title": "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony",
      "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-     "pubDate": "Sat, 05 Dec 2026 21:09:01 GMT",
+     "pubDate": "Sat, 05 Dec 2026 21:18:36 GMT",
      "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
      "source": "CNBC",
      "zh": "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony"
@@ -2287,14 +2295,6 @@
      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
      "source": "MarketWatch",
      "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-     "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-     "pubDate": "Sat, 05 Dec 2026 19:53:50 GMT",
-     "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
-     "source": "CNBC",
-     "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
     },
     {
      "title": "俄国家原子能公司：扎波罗热核电站恢复外部供电",

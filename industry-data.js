@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 22:52:04",
+ "generated_at": "2026/12/5 23:12:04",
  "recent_days": 7,
  "industries": [
   {
@@ -258,14 +258,6 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Can you wash electronics?",
-     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
-     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Can you wash electronics?"
-    },
-    {
      "title": "Sanan Optoelectronics faces power reshuffle as equipment sale rumors spread",
      "link": "https://www.digitimes.com/news/a20261204PD209/equipment-sanan-optoelectronics-subsidies-government-production.html",
      "pubDate": "Sat, 5 Dec 2026 08:37:00 GMT",
@@ -322,14 +314,6 @@ window.INDUSTRY_DATA = {
      "zh": "Teaching Robots to Read the Room"
     },
     {
-     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
-     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
-     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
-     "source": "SemiAnalysis",
-     "zh": "No Red Flags: Jensen Is Back, But Things Have Changed"
-    },
-    {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
      "pubDate": "Fri, 04 Dec 2026 18:00:59 +0000",
@@ -344,14 +328,6 @@ window.INDUSTRY_DATA = {
      "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
      "source": "IEEE Spectrum 半导体",
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
-    },
-    {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
     },
     {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
@@ -370,14 +346,6 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
     },
     {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
-    },
-    {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/",
      "pubDate": "Fri, 04 Dec 2026 14:00:16 +0000",
@@ -394,36 +362,12 @@ window.INDUSTRY_DATA = {
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
-    },
-    {
-     "title": "OKW customises its Art-Case plastic enclosures",
-     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
-     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "OKW customises its Art-Case plastic enclosures"
-    },
-    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -458,14 +402,6 @@ window.INDUSTRY_DATA = {
      "zh": "芯片行业周回顾"
     },
     {
-     "title": "The Everything Store Now Sells Annapurna Silicon",
-     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
-     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
-     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
-     "source": "SemiAnalysis",
-     "zh": "The Everything Store Now Sells Annapurna Silicon"
-    },
-    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -496,6 +432,70 @@ window.INDUSTRY_DATA = {
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
+    },
+    {
+     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
+     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
+     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
+     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
+     "source": "SemiWiki",
+     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
+    },
+    {
+     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
+     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
+     "pubDate": "Thu, 03 Dec 2026 14:00:15 +0000",
+     "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
+     "source": "SemiWiki",
+     "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -842,6 +842,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
+     "link": "https://cleantechnica.com/2026/12/05/africas-growing-electric-motorcycle-manufacturing-sector-is-driving-increased-local-component-contribution-creating-much-needed-jobs-and-lowering-costs-for-riders/",
+     "pubDate": "Sat, 05 Dec 2026 14:49:40 +0000",
+     "summary": "The total addressable market for electrification of Africa’s motorcycle sector is massive. With over 30 million internal combustion engine motorcycles operating across the major motorcycle markets stretching from East Africa to West Africa, the motorcycle sector naturally became the first port of ca",
+     "source": "CleanTechnica",
+     "zh": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders"
+    },
+    {
+     "title": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test",
+     "link": "https://cleantechnica.com/2026/12/05/h2haul-hydrogen-truck-trial-commercial-failure/",
+     "pubDate": "Sat, 05 Dec 2026 14:47:29 +0000",
+     "summary": "Europe’s H2Haul project failed to demonstrate commercially viable hydrogen trucking. It had a €28.1 million budget, took 95 months instead of the planned 60, and reported barely one-fifth of the driving target its own coordinator had identified as evidence of viability. The weak result persisted int",
+     "source": "CleanTechnica",
+     "zh": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test"
+    },
+    {
      "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
      "link": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
      "pubDate": "Sat, 05 Dec 2026 13:45:18 +0000",
@@ -920,22 +936,6 @@ window.INDUSTRY_DATA = {
      "summary": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh, and by the way, October’s sales were far and away a monthly best ... [continued] The post XPENG Sale",
      "source": "CleanTechnica",
      "zh": "XPENG Sales Soar 63%, Shattering Previous Monthly Best!"
-    },
-    {
-     "title": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
-     "link": "https://cleantechnica.com/2026/12/04/the-future-of-driving-down-under-will-it-be-just-like-gta-6/",
-     "pubDate": "Sat, 05 Dec 2026 01:29:43 +0000",
-     "summary": "According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading? As readers of my missives from Australia, you will have noticed that I mainly associate with and interview older people. The coffee group I convene is composed mainly of people over ... [contin",
-     "source": "CleanTechnica",
-     "zh": "The Future of Driving Down Under — Will It Be Just Like GTA 6?"
-    },
-    {
-     "title": "“Groundhog Day” Climate Talks Leave Shipping Industry Adrift",
-     "link": "https://cleantechnica.com/2026/12/04/groundhog-day-climate-talks-leave-shipping-industry-adrift/",
-     "pubDate": "Sat, 05 Dec 2026 00:30:51 +0000",
-     "summary": "T&E calls on progressive states to step into the vacuum and build a coalition of the willing, as talks break down at the International Maritime Organization under US pressure. LONDON — Shipping decarbonisation cannot wait for the IMO, says T&E as efforts to adopt a binding global net-zero framework ",
-     "source": "CleanTechnica",
-     "zh": "“Groundhog Day” Climate Talks Leave Shipping Industry Adrift"
     },
     {
      "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Where do fast radio bursts come from?",
+     "link": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
+     "pubDate": "Sat, 05 Dec 2026 15:00:00 +0000",
+     "summary": "Fast radio bursts are rapid blasts of radio waves that come from somewhere deep in the universe and are so powerful that they almost defy belief – and explanation.",
+     "source": "Space.com",
+     "zh": "Where do fast radio bursts come from?"
+    },
+    {
      "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
      "link": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
      "pubDate": "Sat, 05 Dec 2026 11:00:00 +0000",
@@ -1304,6 +1312,14 @@ window.INDUSTRY_DATA = {
      "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
      "source": "NASA",
      "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
+    },
+    {
+     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
+     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
     },
     {
      "title": "Sols 5091-5096: The Little Camera That Could",
@@ -1338,6 +1354,14 @@ window.INDUSTRY_DATA = {
      "zh": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous"
     },
     {
+     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
+     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
+    },
+    {
      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
      "link": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
      "pubDate": "Fri, 04 Dec 2026 21:00:00 +0000",
@@ -1352,14 +1376,6 @@ window.INDUSTRY_DATA = {
      "summary": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
      "source": "Space.com",
      "zh": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole"
-    },
-    {
-     "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
-     "link": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
-     "pubDate": "Fri, 04 Dec 2026 19:00:00 +0000",
-     "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
-     "source": "Space.com",
-     "zh": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5"
     },
     {
      "title": "Artemis III Crew Inspects Orion",
@@ -1426,6 +1442,14 @@ window.INDUSTRY_DATA = {
      "zh": "ICON is Producing and Selling Simulated Moon Dust"
     },
     {
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+    },
+    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1474,6 +1498,22 @@ window.INDUSTRY_DATA = {
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
+    },
+    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1488,30 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
      "source": "SpaceNews",
      "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
-    },
-    {
-     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
-     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
     }
    ]
   },
@@ -1730,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰",
+     "link": "https://www.ithome.com/1/037/554.htm",
+     "pubDate": "Sat, 05 Dec 2026 14:59:24 GMT",
+     "summary": "IT之家 12 月 5 日消息，据央视新闻报道，12 月 3 日至 4 日，2026 国际能源发展论坛在北京举行。论坛上发布的《世界与中国能源展望报告（2026 版）》显示，依托国内产能稳步抬升、能源自给水平持续提高，我国一次能源需求将在 2035 年达到 52 亿吨标油的峰值， 2060 年能源自给率提升至 95% 。 IT之家从报道获悉，今年前三季度，我国能源安全保障能力持续增强，煤炭、原油、天然气产供储体系更加健全，能源进口多元可控。原煤产量 34.5 亿吨，原油产量 1.65 亿吨，天然气产量 1967 亿立方米，与全球近 50 个国家开展油气贸易合作。 国家能源局国际合作司司长魏晓威",
+     "source": "IT之家",
+     "zh": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰"
+    },
+    {
+     "title": "国产科幻动画《灵笼：落子无悔》前瞻 PV 发布：承接第二季剧情，2027 年 B 站独播",
+     "link": "https://www.ithome.com/1/037/553.htm",
+     "pubDate": "Sat, 05 Dec 2026 14:58:11 GMT",
+     "summary": "IT之家 12 月 5 日消息，国产科幻动画《灵笼》全新主线篇章《灵笼：落子无悔》前瞻 PV 今日正式发布。 该作品由哔哩哔哩与艺画开天联合出品，剧情承接《灵笼》第二季结局，已确认将于 2027 年下半年在 B 站独播。 根据官方公布的剧情简介，第二季收官后，龙骨村已经锁定雨燕号的坠落地点，并发现马克的踪迹。车队即将驶入一片陌生区域，当地的玛娜生态呈现出此前未曾出现过的新形态。 《灵笼：落子无悔》将以车队成员的视角展开故事，讲述他们在末日绝境中的选择。官方介绍称，新篇章将继续围绕人类生存、个体情感与文明延续等主题展开。 此次推出的《灵笼：落子无悔》属于第二季结束后的全新主线剧情，并非番外篇。前",
+     "source": "IT之家",
+     "zh": "国产科幻动画《灵笼：落子无悔》前瞻 PV 发布：承接第二季剧情，2027 年 B 站独播"
+    },
+    {
      "title": "123 云盘回应会员改版：按需购买、拒绝多花冤枉钱，基础套餐包月从 18 元降至 15 元",
      "link": "https://www.ithome.com/1/037/552.htm",
      "pubDate": "Sat, 05 Dec 2026 14:32:17 GMT",
@@ -1754,12 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "老美生物医药大跃进，竟被猴子卡脖子？"
     },
     {
-     "title": "Claude refuse to share any info on Dario Amodei's wife",
+     "title": "Claude refuses to share information on Dario Amodei's wife",
      "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
      "pubDate": "Sat, 05 Dec 2026 14:04:26 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 9 # Comments: 1",
+     "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 25 # Comments: 6",
      "source": "Hacker News",
-     "zh": "Claude refuse to share any info on Dario Amodei's wife"
+     "zh": "Claude refuses to share information on Dario Amodei's wife"
     },
     {
      "title": "比特币币值跌至 4.1 万美元左右",
@@ -1781,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Website where an animated cat generates your password",
      "link": "https://www.catpassword.com",
      "pubDate": "Sat, 05 Dec 2026 13:49:49 +0000",
-     "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 17 # Comments: 6",
+     "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 34 # Comments: 9",
      "source": "Hacker News",
      "zh": "Website where an animated cat generates your password"
     },
@@ -1792,22 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 5 日消息，印尼航空公司翎亚航空（TransNusa）宣布将于 2027 年 3 月开通巴厘岛登巴萨至澳大利亚达尔文的直飞航线，相关机票已于当地时间 12 月 3 日开售。 根据澳大利亚媒体 Karryon 今日报道，该航线计划于 2027 年 3 月 18 日首航，每周运营 5 班，班期为周一、周三、周四、周五和周日，使用中国商飞 C909（原 ARJ21）支线客机执飞，采用 95 座全经济舱布局。 根据已披露的时刻，去程航班 8B-73 于当地时间 17 时 40 分从达尔文起飞，20 时 55 分抵达巴厘岛；回程航班 8B-72 于 12 时 25 分从巴厘岛出发，1",
      "source": "IT之家",
      "zh": "中国商飞 C909 将首次执飞澳大利亚定期客运航线，印尼翎亚航空 2027 年 3 月开通巴厘岛航线"
-    },
-    {
-     "title": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章",
-     "link": "https://www.ithome.com/1/037/548.htm",
-     "pubDate": "Sat, 05 Dec 2026 13:40:33 GMT",
-     "summary": "IT之家 12 月 5 日消息，在韩国首尔 COEX 举办的第 63 届“贸易日”纪念仪式上，韩国政府向推动年度出口额首次突破 1 万亿美元 （现汇率约合 6.68 万亿元人民币） 的贸易有功人士授勋， 三星电子副社长金在俊 （Kim Jae-joon）与 SK 海力士副社长姜镇洙 （Kang Jin-soo）双双获颁韩国产业界最高荣誉 —— 金塔产业勋章。 ▲ 韩国总统李在明向 SK 海力士副社长姜镇洙授勋后拍摄的纪念照 本届贸易日共颁发政府表彰 628 项（其中产业勋章 49 项），最高级别的金塔产业勋章共有 6 人获得，半导体行业占据半壁江山（大企业 2 名由三星电子与 SK 海力士高管",
-     "source": "IT之家",
-     "zh": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章"
-    },
-    {
-     "title": "广汽埃安隔空喊话特斯拉比拼辅助驾驶：马斯克称“智驾纽北 2.0”很酷，埃安 N60 曾实现智驾纽北零接管",
-     "link": "https://www.ithome.com/1/037/547.htm",
-     "pubDate": "Sat, 05 Dec 2026 13:32:56 GMT",
-     "summary": "IT之家 12 月 5 日消息，针对特斯拉辅助驾驶（对应 FSD V14.3.8）进入中国市场后的实测表现，广汽集团昊铂埃安 BU 副总裁杨龙今日在微博上公开回应，宣布埃安“应战”，并表示将马上为测试人员提供测试车辆。 在此之前，汽车博主“智能车研究所”在特斯拉辅助驾驶国行版推送当晚，使用一辆 2023 款特斯拉 Model 3 后轮驱动焕新版，在“智驾纽北”路线上完成了夜间一镜到底实测。相关视频被转载至 X 平台后，特斯拉 CEO 马斯克在帖子下回复了一个“Cool”。 该博主随后表示，欢迎各家国产品牌携带最新的辅助驾驶系统参与“智驾纽北”测试，以观察不同方案在复杂路况下的表现。 杨龙对此回",
-     "source": "IT之家",
-     "zh": "广汽埃安隔空喊话特斯拉比拼辅助驾驶：马斯克称“智驾纽北 2.0”很酷，埃安 N60 曾实现智驾纽北零接管"
     },
     {
      "title": "天问二号完成首次小行星采样",
@@ -1821,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Why not rewrite ESLint in Rust?",
      "link": "https://github.com/eslint/eslint/discussions/21626",
      "pubDate": "Sat, 05 Dec 2026 13:19:55 +0000",
-     "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 61 # Comments: 57",
+     "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 72 # Comments: 70",
      "source": "Hacker News",
      "zh": "Why not rewrite ESLint in Rust?"
     },
@@ -1845,9 +1861,17 @@ window.INDUSTRY_DATA = {
      "title": "EmuStudio 0.50 – write and debug code on vintage computers",
      "link": "https://www.emustudio.net/",
      "pubDate": "Sat, 05 Dec 2026 13:07:21 +0000",
-     "summary": "Article URL: https://www.emustudio.net/ Comments URL: https://news.ycombinator.com/item?id=50773113 Points: 7 # Comments: 2",
+     "summary": "Article URL: https://www.emustudio.net/ Comments URL: https://news.ycombinator.com/item?id=50773113 Points: 7 # Comments: 4",
      "source": "Hacker News",
      "zh": "EmuStudio 0.50 – write and debug code on vintage computers"
+    },
+    {
+     "title": "OpenAI mcpfs: MCP Filesystem Tools",
+     "link": "https://github.com/openai/mcpfs",
+     "pubDate": "Sat, 05 Dec 2026 13:06:08 +0000",
+     "summary": "Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "OpenAI mcpfs: MCP Filesystem Tools"
     },
     {
      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
@@ -1869,17 +1893,9 @@ window.INDUSTRY_DATA = {
      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
      "pubDate": "Sat, 05 Dec 2026 12:51:07 +0000",
-     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8 Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 33 # Comments: 3",
+     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8 Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 78 # Comments: 20",
      "source": "Hacker News",
      "zh": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\""
-    },
-    {
-     "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-     "link": "https://github.com/microtun/microtun-boot",
-     "pubDate": "Sat, 05 Dec 2026 12:50:49 +0000",
-     "summary": "Article URL: https://github.com/microtun/microtun-boot Comments URL: https://news.ycombinator.com/item?id=50772972 Points: 14 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2"
     },
     {
      "title": "美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易，亚洲资金成争夺焦点，港交所、日交所坐不住了",
@@ -1978,6 +1994,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Traveling Soon? Here's How to Set Up a TSA Digital ID on Android",
+     "link": "https://www.engadget.com/2331637/tsa-digital-id-android-setup/",
+     "pubDate": "Sat, 05 Dec 2026 15:00:00 +0000",
+     "summary": "Long gone are the days of having to fish for your passport at TSA checkpoints or worrying about losing your ID while traveling with Android's digital ID.",
+     "source": "Engadget",
+     "zh": "Traveling Soon? Here's How to Set Up a TSA Digital ID on Android"
+    },
+    {
+     "title": "The DPReview team reacts to some of the year’s biggest camera launches",
+     "link": "https://www.dpreview.com/videos/the-dpreview-team-reacts-to-some-of-the-years-biggest-camera-launches/",
+     "pubDate": "Sat, 05 Dec 2026 15:00:00 +0000",
+     "summary": "The industry had a bit of a quiet year, but there were some buzzer-beaters.",
+     "source": "DPReview",
+     "zh": "The DPReview team reacts to some of the year’s biggest camera launches"
+    },
+    {
      "title": "What is a 'power surge' on a USB port and how does it affect your PC?",
      "link": "https://www.engadget.com/2331635/what-is-power-surge-on-usb-port/",
      "pubDate": "Sat, 05 Dec 2026 14:45:00 +0000",
@@ -2040,14 +2072,6 @@ window.INDUSTRY_DATA = {
      "summary": "The redesigned ChatGPT app is reaching more subscribers, and it comes with a new way to get to OpenAI's Dot agents. Here's how to switch it on.",
      "source": "Engadget",
      "zh": "How to access the redesigned ChatGPT app"
-    },
-    {
-     "title": "Why Walmart, United and more are under FTC investigation for surveillance pricing",
-     "link": "https://www.engadget.com/2333887/ftc-investigation-walmart-united-surveillance-pricing/",
-     "pubDate": "Sat, 05 Dec 2026 13:30:00 +0000",
-     "summary": "Federal regulators want to know if companies are using your data to charge you more. Here's what surveillance pricing is and why it's raising alarms.",
-     "source": "Engadget",
-     "zh": "Why Walmart, United and more are under FTC investigation for surveillance pricing"
     },
     {
      "title": "2026 DPReview Awards: Panasonic L10 wins Best Compact",
@@ -2208,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper"
-    },
-    {
-     "title": "Google AI Ultra users cry foul over 40% cut to usage limits",
-     "link": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/",
-     "pubDate": "Fri, 04 Dec 2026 22:40:20 +0000",
-     "summary": "Google appears to have quietly reduced Gemini usage limits for AI Ultra subscribers.",
-     "source": "Android Authority",
-     "zh": "Google AI Ultra users cry foul over 40% cut to usage limits"
     }
    ]
   },
@@ -2226,12 +2242,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "伊朗外长说非战非和局面不可接受",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948460069.html",
-     "pubDate": "Sat, 05 Dec 2026 22:40:49 +0800",
-     "summary": "伊朗外长阿拉格齐在多哈论坛表示，对伊朗而言，“非战非和”的局面是不可接受的，当前局势无法长期持续。他强调，在保持防御准备的同时，伊朗更倾向于通过外交途径解决问题，至于是否继续这一进程，则取决于美国。他表示，波斯湾地区的安全必须通过区域内各国的合作来保障，由美国主导的地区安全框架已经失败。他表示，波斯湾沿岸国家必须携手建立一套新的安全架构，伊朗已准备好与邻国开展对话与合作，共同实现这一目标。针对核问题，阿拉格齐表示，作为《不扩散核武器条约》成员国，伊朗一直认真履行相关义务，并与国际原子能机构保持合作。尽管伊朗接受了全面核查并履行了各项义务，伊朗的核设施仍未能免受袭击。尽管如此，伊朗目前尚未改变其",
+     "title": "Notable analyst calls this week: P&G, Micron and Moderna among top picks",
+     "link": "https://seekingalpha.com/news/4679704-notable-analyst-calls-this-week-p-and-g-micron-and-moderna-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 10:05:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Notable analyst calls this week: P&G, Micron and Moderna among top picks"
+    },
+    {
+     "title": "Trump names Michael Waltz as White House press secretary",
+     "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+     "pubDate": "Sat, 05 Dec 2026 15:01:02 GMT",
+     "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+     "source": "CNBC",
+     "zh": "Trump names Michael Waltz as White House press secretary"
+    },
+    {
+     "title": "BofA, Coinbase in losers; Goldman Sachs, Hut 8 among gainers: week's financials wrap",
+     "link": "https://seekingalpha.com/news/4679676-bofa-coinbase-in-losers-goldman-sachs-hut-8-among-gainers-weeks-financials-wrap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 10:00:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BofA, Coinbase in losers; Goldman Sachs, Hut 8 among gainers: week's financials wrap"
+    },
+    {
+     "title": "Apollo founders settle shareholder suit over $570M payout in 2021",
+     "link": "https://seekingalpha.com/news/4679768-apollo-founders-settle-lawsuit-570m-payout?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 09:59:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Apollo founders settle shareholder suit over $570M payout in 2021"
+    },
+    {
+     "title": "胡塞武装：若沙特袭击也门萨那 将打击利雅得",
+     "link": "https://finance.eastmoney.com/news/11233,202612053948464238.html",
+     "pubDate": "Sat, 05 Dec 2026 22:54:34 +0800",
+     "summary": "当地时间5日傍晚，也门胡塞武装宣布，如果沙特方面如同其威胁的那样对也门首都萨那实施打击，胡塞武装将对沙特首都利雅得的费萨利亚塔和沙特阿美石油公司办公地点实施打击。胡塞武装同时呼吁上述目标内的工作人员立即撤离，并要求周边人员远离相关区域。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "伊朗外长说非战非和局面不可接受"
+     "zh": "胡塞武装：若沙特袭击也门萨那 将打击利雅得"
+    },
+    {
+     "title": "吉品隆完成控股SKYC 美越零售资源整合与资本化路径渐晰",
+     "link": "https://finance.eastmoney.com/news/11228,202612053948463915.html",
+     "pubDate": "Sat, 05 Dec 2026 22:54:10 +0800",
+     "summary": "12月5日，香港吉品隆（Jipinlong International Cosmetics Limited）正式取得美股公众公司Sky Constant Century Inc.（以下简称“SKYC”）控股权，其海外零售与消费品业务的资本化进程由此迈出关键一步。 根据SKYC向美国证券交易委员会提交的8-K文件，吉品隆于12月4日完成从SKYC原主要股东Zhiyang Zhang手中收购71,135,990股普通股。交易完成后，吉品隆持有SKYC约 54.15% 的已发行普通股，成为公司控股股东。 本次交易完成后，SKYC已发行及流通在外普通股总数为131,366,662股，吉品隆持股比例为 ",
+     "source": "东方财富股票",
+     "zh": "吉品隆完成控股SKYC 美越零售资源整合与资本化路径渐晰"
+    },
+    {
+     "title": "禾元生物1类创新药奥福民120吨智能工厂投产",
+     "link": "https://finance.eastmoney.com/news/11134,202612053948464127.html",
+     "pubDate": "Sat, 05 Dec 2026 22:53:11 +0800",
+     "summary": "上证报中国证券网讯（记者荆淮侨）12月5日，禾元生物自主研发的1类 创新药 奥福民120吨智能工厂在武汉投产。公司表示，年产120吨重组人白蛋白注射液的智能工厂启动投产，意味着奥福民完成从实验室原始创新到百吨级规模化、合规化商业生产的新跨越，公司将在完成相关监管审批后尽快让产品惠及广大患者。 奥福民是全球首个利用水稻胚乳细胞表达体系的 重组蛋白 药物。禾元生物此前披露，奥福民重组人白蛋白注射液（水稻）纳入2026年国家医保目录。公司正积极推进奥福民的入院准入工作，积极推动与全国头部 医院 的战略合作，推动 创新药 物在重大疾病治疗领域的临床研究与应用。 禾元生物董事长杨代常表示，2026年，公",
+     "source": "东方财富股票",
+     "zh": "禾元生物1类创新药奥福民120吨智能工厂投产"
+    },
+    {
+     "title": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量",
+     "link": "http://www.eeo.com.cn/2026/1205/1114836.shtml",
+     "pubDate": "Sat, 05 Dec 2026 22:52:14 +0800",
+     "summary": "这周末的广州，一半人在周杰伦演唱会，一半人在孙燕姿演唱会！有人说这是“报复性看演出”。我更愿意说，这背后是广州的一种城市能力。 《2025广东省演出市场发展报告》显示：2025年广东省大型营业性演出票房38.53亿元，场次和票房双双位列全国第一。今年更热。仅天河一地，截至10月初已落地大型演出49场，观演人数192万人，门票收入超15亿元，带动关联消费超105亿元。 据测算，演出对关联消费的带动系数已达1:6.85...",
+     "source": "经济观察网",
+     "zh": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量"
+    },
+    {
+     "title": "国投资本：打造国内一流产业金融管理平台",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948463115.html",
+     "pubDate": "Sat, 05 Dec 2026 22:52:00 +0800",
+     "summary": "上证报中国证券网讯（记者马嘉悦）随着一系列动作和利好释放， 国投资本 的市场关注度明显提升。作为国投集团金融服务实体经济的管理平台， 国投资本 持续锚定“ 打造国内一流产业金融管理平台 ”目标，不断提升治理效能，聚焦主责主业。 据公开资料， 国投资本 今年前三季度实现 营业总收入117.16亿元，同比增长20.48% ；实现归属于上市公司股东的 净利润30.40亿元，同比增长6.53% ；实现扣非净利润31.32亿元，同比增长10.11%。截至9月末，国投资本总资产为3893.86亿元，较2025年末增长18.2%。 四季度以来，国投资本经营动作密集。10月26日，其董事会审议通过《估值提升计",
+     "source": "东方财富股票",
+     "zh": "国投资本：打造国内一流产业金融管理平台"
+    },
+    {
+     "title": "量客投资创始人李冬昕：量化投资迈向多元化发展阶段 底层能力建设迎来深层次变革",
+     "link": "https://fund.eastmoney.com/news/11065,202612053948463273.html",
+     "pubDate": "Sat, 05 Dec 2026 22:52:00 +0800",
+     "summary": "上证报中国证券网讯（记者胡尧）12月4日，在上海证券报主办的2026私募基金高质量发展大会暨上证智鹰·金阳光私募基金评选颁奖仪式上，量客投资创始人李冬昕表示，经过十余年的发展，国内量化投资已从早期的单一因子挖掘、交易效率提升，逐步迈向多策略、多资产、多市场融合发展的新阶段。伴随投资边界不断拓宽，量化机构在研究范式、技术应用及风险管理等方面也迎来深层次变革。 “量化投资的发展实际上是一个由点到面再到立体的过程。”李冬昕表示，早期量化机构更多聚焦于挖掘具有竞争力的因子、提升交易速度，通过单点突破获取超额收益。近年来，量化投资的内涵不断丰富，机构的策略布局已不再局限于挖掘新的超额收益来源，而是逐步覆",
+     "source": "东方财富股票",
+     "zh": "量客投资创始人李冬昕：量化投资迈向多元化发展阶段 底层能力建设迎来深层次变革"
+    },
+    {
+     "title": "歌汝资产合伙人凌晨：聚焦AI应用新场景 挖掘2027年投资新机会",
+     "link": "https://fund.eastmoney.com/news/11065,202612053948463374.html",
+     "pubDate": "Sat, 05 Dec 2026 22:52:00 +0800",
+     "summary": "上证报中国证券网讯（记者胡尧）12月4日，在上海证券报主办的2026私募基金高质量发展大会暨上证智鹰·金阳光私募基金评选颁奖仪式上，歌汝资产合伙人凌晨表示，展望2027年， 人工智能 领域的投资视角有望逐步从上游硬件向下游应用延伸，能够真正创造新增终端需求、推动社会生产力提升的应用场景值得重点关注。 凌晨认为，2026年AI领域的投资热点主要集中在上游硬件环节，而未来较长一段时间，投资者应更多关注下游应用的发展及商业化进程，包括医疗、 机器人 等潜在方向。今年7月以来全球市场的调整，一定程度上反映出AI产业链上下游市值分布不均衡的问题。从中期维度来看，如果一个产业能够持续创造真实的终端需求，下",
+     "source": "东方财富股票",
+     "zh": "歌汝资产合伙人凌晨：聚焦AI应用新场景 挖掘2027年投资新机会"
     },
     {
      "title": "Earnings Scoreboard: 9 of 11 reporting firms beat EPS estimates and grow Y/Y profits",
@@ -2240,46 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Earnings Scoreboard: 9 of 11 reporting firms beat EPS estimates and grow Y/Y profits"
-    },
-    {
-     "title": "今夜，全线跳水！资金大出逃！一则消息，突袭比特币",
-     "link": "https://stock.eastmoney.com/news/1439,202612053948459478.html",
-     "pubDate": "Sat, 05 Dec 2026 22:34:39 +0800",
-     "summary": "周末，加密市场的大规模抛售仍在持续。 今日（12月5日）晚间，加密货币市场继续大幅下挫， 比特币盘中一度跌破4.2万美元 。截至发稿，比特币24小时内跌幅超过19%，报4.22万美元。以太坊、BNB跌超18%，Solana跌超17%，ZEC跌超13%，XRP跌超12%，HYPE跌超11%。目前，比特币总市值已跌破1万亿美元，为2024年以来最低水平。 据CoinGlass数据统计，最近24小时，加密货币全网共有 55万人爆仓 ，爆仓总金额为40.93亿美元。其中，最大单笔爆仓发生在Binance-BTCUSDT，价值5240万美元。 70多个沉寂十多年的比特币地址被激活 据Whale Aler",
-     "source": "东方财富股票",
-     "zh": "今夜，全线跳水！资金大出逃！一则消息，突袭比特币"
-    },
-    {
-     "title": "600222，控制权变更终止",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948459949.html",
-     "pubDate": "Sat, 05 Dec 2026 22:34:00 +0800",
-     "summary": "太龙药业 (600222)12月4日晚公告称，基于审批程序的变化调整，公司控股股东泰容产投原筹划的 控制权变更 涉及的生效条件尚未全部成就，原协议转让及 控制权变更 终止，同时 太龙药业 终止2025年度向特定对象发行股票事项，该事项已经由公司于12月4日召开的董事会会议审议通过。 公告显示，2025年12月8日， 太龙药业 控股股东泰容产投、众生实业与江药控股就部分股份转让、一致行动安排、公司治理等一揽子事项达成一致并签署了《股份转让协议》，同时泰容产投与江药控股签署了《一致行动协议》，太龙药业控制权拟发生变更。该事项于2026年2月取得了国家市场监督管理总局出具的《经营者集中反垄断审查不实",
-     "source": "东方财富股票",
-     "zh": "600222，控制权变更终止"
-    },
-    {
-     "title": "事关AI大模型，字节罕见发声！",
-     "link": "https://finance.eastmoney.com/news/1416,202612053948459055.html",
-     "pubDate": "Sat, 05 Dec 2026 22:33:39 +0800",
-     "summary": "《科创板日报》12月5日讯（记者王耐） “AGI的发展还在序幕阶段，如果现在选择走捷径拿结果，可能很难接近智能上限。” 在2026字节跳动奖学金颁奖典礼上， 字节跳动大模型后训练相关负责人朱文佳 系统分享了字节在AI研究上的探索与思考。这也是字节对自家大模型细节 罕见的一次对外公开发声 ，发言稿发布在“字节Seed”官方公众号上。 为什么选择不蒸馏？ 朱文佳专门回应了外界关心的问题，字节Seed模型为什么选择不蒸馏？ 他的判断很直接，如果只看短期，想在几个月内快速发布能力比较强的模型，蒸馏是最容易的选择。但内部讨论后，字节还是决定不这样做。原因在于，蒸馏会带来几个长期问题。 一是蒸馏本身难以持",
-     "source": "东方财富股票",
-     "zh": "事关AI大模型，字节罕见发声！"
-    },
-    {
-     "title": "中外嘉宾河南郑州共探航空业绿色转型路径",
-     "link": "https://finance.eastmoney.com/news/1355,202612053948459217.html",
-     "pubDate": "Sat, 05 Dec 2026 22:33:04 +0800",
-     "summary": "中新社郑州12月5日电 (记者韩章云阚力) 作为2026年郑州—卢森堡“空中丝绸之路”国际合作论坛重要活动的“空中丝路”绿色与可持续发展平行论坛5日在河南郑州举办，与会的中外嘉宾围绕绿色航空、低碳 物流 、可持续航油、航空碳中和开展研讨，共探航空业绿色转型路径。 2014年，郑州—卢森堡国际货运航线正式开通。多位与会嘉宾认为，“空中丝绸之路”的前十年实现了市场和文化的联通，未来十年需要推动航空领域绿色发展。 12月5日，河南郑州“空中丝绸之路”主题展览上展出的飞机模型。中新社记者 韩章云 摄 “尽管航空业是最难实现减排的行业之一，但我们不能坐等完美技术出现，必须用好现有技术有所行动。”卢森堡国",
-     "source": "东方财富股票",
-     "zh": "中外嘉宾河南郑州共探航空业绿色转型路径"
-    },
-    {
-     "title": "中外科学家云南腾冲论道通用人工智能",
-     "link": "https://finance.eastmoney.com/news/1360,202612053948459312.html",
-     "pubDate": "Sat, 05 Dec 2026 22:33:03 +0800",
-     "summary": "中新社云南腾冲12月5日电 (记者韩帅南) 2026年腾冲科学家论坛5日在云南腾冲开幕。论坛举办期间， 人工智能 (AI)发展成为中外科学家关注的议题。 论坛开幕式上，《科技愿景2049－探析AGI时代的变革》报告(简称：报告)发布。报告汇聚多家科技企业、科研院所的科学家与产业专家观点，首次以成体系的方式回答“当通用 人工智能 (AGI)实现之后，人类生活将走向何方”。 华为副董事长、轮值董事长汪涛在报告中说，到2049年，AI很可能跨越通用智能的门槛迈向超级智能；数以万亿计的智能体将成为网络的主要节点，能源、交通与信息网络将融为一体，由智能系统协同调度。这不仅是技术的跃迁，更是经济、社会与文",
-     "source": "东方财富股票",
-     "zh": "中外科学家云南腾冲论道通用人工智能"
     },
     {
      "title": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%",
@@ -2296,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bank of America investors privately question if it’s time for CEO Moynihan to resign: WSJ"
-    },
-    {
-     "title": "Trump names Michael Waltz as White House press secretary",
-     "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-     "pubDate": "Sat, 05 Dec 2026 14:05:32 GMT",
-     "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-     "source": "CNBC",
-     "zh": "Trump names Michael Waltz as White House press secretary"
     },
     {
      "title": "Communication services sector rebounds in November; AppLovin leads gains",
@@ -2418,14 +2466,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI is changing the labor market — even if it’s not killing jobs"
     },
     {
-     "title": "Cheniere, Roivant to replace Alexandria Real Estate and Mosaic in S&P 500",
-     "link": "https://seekingalpha.com/news/4679766-cheniere-roivant-to-join-sp-500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 07:58:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cheniere, Roivant to replace Alexandria Real Estate and Mosaic in S&P 500"
-    },
-    {
      "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",
      "link": "http://www.eeo.com.cn/2026/1205/1114803.shtml",
      "pubDate": "Sat, 05 Dec 2026 20:52:12 +0800",
@@ -2434,36 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查"
     },
     {
-     "title": "Meet your new car salesman: Grand Theft Auto 6",
-     "link": "https://seekingalpha.com/news/4679153-meet-your-new-car-salesman-grand-theft-auto-6?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 07:30:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Meet your new car salesman: Grand Theft Auto 6"
-    },
-    {
      "title": "光瓶白酒“变身”潮玩 溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化",
      "link": "https://stock.eastmoney.com/news/11219,202612053948445791.html",
      "pubDate": "Sat, 05 Dec 2026 20:30:00 +0800",
      "summary": "一款原本售价90多元的光瓶 白酒 ，如今卖到了近200元。 12月4日，中国证券报记者走访发现，近期在社交平台走红的 冰雪汾酒 ，在部分酒类零售渠道出现 货源紧张、溢价销售 等现象。记者从 山西汾酒 方面了解到，这款源于经销商创意、旨在拓展年轻消费群体的产品，目前供不应求，公司正在加紧生产。 值得注意的是，这款在社交平台上被不少消费者视为“潮玩”的 白酒 ，在线下门店仍以普通大众光瓶酒的形式销售。线上与线下的反差，折射出 白酒 消费需求的新变化，也为传统酒企如何承接新兴消费需求提出了新课题。 在白酒行业深度调整、渠道库存承压的背景下，相较于一款爆品的诞生，其背后更加贴近消费者的产品开发思路、更",
      "source": "东方财富资讯",
      "zh": "光瓶白酒“变身”潮玩 溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化"
-    },
-    {
-     "title": "12月9日起华福隧道、龙西隧道施工 绕行这样走",
-     "link": "http://www.eeo.com.cn/2026/1205/1114796.shtml",
-     "pubDate": "Sat, 05 Dec 2026 20:26:14 +0800",
-     "summary": "第1眼TV-华龙网讯（首席记者 刘艳）12月5日，来自中冶交通建设集团有限公司消息，因华福隧道、龙西隧道安全隐患整治建设需要，将占道施工，超限车辆禁止通行。 本次施工时间为2026年12月9日至2027年6月6日（春节假期除外）。 施工期间，两个隧道同向单洞封闭，车辆需经过另一单洞双向通行。其中，18米长、3米宽以上超限车辆禁止通行。 过往车辆可经以下线路绕行： 出城方向：①李家湾立交→华腾立交→...",
-     "source": "经济观察网",
-     "zh": "12月9日起华福隧道、龙西隧道施工 绕行这样走"
-    },
-    {
-     "title": "U.S. F-16 fighter jet downed over Strait of Hormuz; pilot rescued by drone boat",
-     "link": "https://seekingalpha.com/news/4679765-us-f-16-fighter-jet-downed-strait-of-hormuz?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 07:21:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U.S. F-16 fighter jet downed over Strait of Hormuz; pilot rescued by drone boat"
     }
    ]
   },

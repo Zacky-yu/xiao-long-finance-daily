@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 04:52:07",
+ "generated_at": "2026/12/6 05:12:09",
  "recent_days": 7,
  "industries": [
   {
@@ -305,6 +305,14 @@
      "zh": "Tech Forum 2027: AI server CPU volumes set to double"
     },
     {
+     "title": "Can you wash electronics?",
+     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
+     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
+     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Can you wash electronics?"
+    },
+    {
      "title": "Teaching Robots to Read the Room",
      "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
      "pubDate": "Fri, 04 Dec 2026 23:00:00 +0000",
@@ -329,6 +337,14 @@
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
+    },
+    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -343,6 +359,14 @@
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
+    },
+    {
+     "title": "DRAM Doldrums",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
+     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -361,12 +385,36 @@
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
+     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
+     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+     "source": "Electronics Weekly",
+     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
+    },
+    {
+     "title": "OKW customises its Art-Case plastic enclosures",
+     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
+     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
+    },
+    {
+     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
+     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -447,54 +495,6 @@
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
-    },
-    {
-     "title": "Polar Light launches first commercial micro-LED development kit",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
-     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
-     "source": "Semiconductor Today",
-     "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
-     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
-     "source": "Semiconductor Today",
-     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -641,6 +641,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
+     "link": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
+     "pubDate": "Sat, 05 Dec 2026 21:02:41 +0000",
+     "summary": "Buick opened the order books for the all-new GL8 ENCASA plug-in hybrid minivan at China’s Auto Guangzhou this week, and its 738 hp, long-range PHEV powertrain is a painful reminder of all the nice things we can’t have. more…",
+     "source": "Electrek",
+     "zh": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range"
+    },
+    {
      "title": "Why NYC is trying to ban street-legal e-bikes",
      "link": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
      "pubDate": "Sat, 05 Dec 2026 18:18:16 +0000",
@@ -679,14 +687,6 @@
      "summary": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…",
      "source": "Electrek",
      "zh": "Colorado’s largest solar farm is now online"
-    },
-    {
-     "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
-     "link": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
-     "pubDate": "Fri, 04 Dec 2026 21:58:04 +0000",
-     "summary": "The $7,500 US tax credit is gone, but some electric vehicles are thousands of dollars cheaper than they were a year ago. Hyundai’s IONIQ 5 leads the pack with a $7,350 drop, nearly matching the credit. Here are the 10 biggest EV price cuts. more…",
-     "source": "Electrek",
-     "zh": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings"
     },
     {
      "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
@@ -1745,6 +1745,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Anthropic is not living up to its ideals",
+     "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+     "pubDate": "Sat, 05 Dec 2026 20:43:01 +0000",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Anthropic is not living up to its ideals"
+    },
+    {
      "title": "US official: China tested a new kind of space weapon nobody else has",
      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
      "pubDate": "Sat, 05 Dec 2026 20:24:32 +0000",
@@ -1764,7 +1772,7 @@
      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
      "link": "https://dreamstation.systems/personal/dkimdebian.html",
      "pubDate": "Sat, 05 Dec 2026 19:12:56 +0000",
-     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 76 # Comments: 9",
+     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 80 # Comments: 13",
      "source": "Hacker News",
      "zh": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
     },
@@ -1780,7 +1788,7 @@
      "title": "Yes, P-256 is probably cooked",
      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
      "pubDate": "Sat, 05 Dec 2026 17:37:21 +0000",
-     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 70 # Comments: 27",
+     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 85 # Comments: 32",
      "source": "Hacker News",
      "zh": "Yes, P-256 is probably cooked"
     },
@@ -1796,7 +1804,7 @@
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
      "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
-     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 531 # Comments: 436",
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 558 # Comments: 462",
      "source": "Hacker News",
      "zh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
     },
@@ -1804,7 +1812,7 @@
      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
      "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
      "pubDate": "Sat, 05 Dec 2026 17:09:04 +0000",
-     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 127 # Comments: 25",
+     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 137 # Comments: 26",
      "source": "Hacker News",
      "zh": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote"
     },
@@ -1863,14 +1871,6 @@
      "summary": "IT之家 12 月 5 日消息，中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。 这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。相关成果于 12 月 4 日发表于《科学》（Science）。 ▲ 基于“Patch”的表面码逻辑操作架构：数据 Patch 存储逻辑比特，辅助 Patch 承担路由与联合测量，魔术态工厂提供非 Clifford 资源；绿色实线框为本工作演示的容错原语层与克利福德门集 据中国科学技术大学介绍，容错通用量子计算机需要先通过量子",
      "source": "IT之家",
      "zh": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展"
-    },
-    {
-     "title": "Mistral Vibe: The coding agent for chonky codebases",
-     "link": "https://mistral.ai/products/vibe/",
-     "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
-     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 210 # Comments: 73",
-     "source": "Hacker News",
-     "zh": "Mistral Vibe: The coding agent for chonky codebases"
     },
     {
      "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
@@ -1993,6 +1993,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Stop accidentally triggering Siri by changing these accessibility settings",
+     "link": "https://www.engadget.com/2332136/reduce-siri-accidental-triggers-accessibility-settings/",
+     "pubDate": "Sat, 05 Dec 2026 21:00:00 +0000",
+     "summary": "Siri can be over-eager to help, but there are ways to make sure it only wakes up when you say the right phrase.",
+     "source": "Engadget",
+     "zh": "Stop accidentally triggering Siri by changing these accessibility settings"
+    },
+    {
      "title": "Why the Raspberry Pi 5 now costs three times its launch price",
      "link": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
      "pubDate": "Sat, 05 Dec 2026 20:45:00 +0000",
@@ -2007,6 +2015,14 @@
      "summary": "There's more here than just a bigger battery.",
      "source": "Engadget",
      "zh": "5 iPhone 18 Pro Max features that can come in handy while traveling"
+    },
+    {
+     "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
+     "link": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
+     "pubDate": "Sat, 05 Dec 2026 20:30:00 +0000",
+     "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Widgets have been around on the iPhone for quite some time, allowing users to customize their home scree",
+     "source": "9to5Mac",
+     "zh": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone"
     },
     {
      "title": "VRM is not VRAM, but both are crucial for your computer",
@@ -2039,14 +2055,6 @@
      "summary": "Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.",
      "source": "Engadget",
      "zh": "4 easy ways to reduce your daily screen time"
-    },
-    {
-     "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
-     "link": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
-     "pubDate": "Sat, 05 Dec 2026 19:44:38 +0000",
-     "summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
-     "source": "Engadget",
-     "zh": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption"
     },
     {
      "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
@@ -2127,14 +2135,6 @@
      "summary": "A kind of camera we don't see much of anymore.",
      "source": "DPReview",
      "zh": "2026 DPReview Awards: Panasonic L10 wins Best Compact"
-    },
-    {
-     "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
-     "link": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
-     "pubDate": "Sat, 05 Dec 2026 12:47:10 +0000",
-     "summary": "Update 12/5: As we previously warned folks about over at 9to5Toys , the AirPods 5 price has now jumped back up – we will keep a close eye on it. This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 p",
-     "source": "9to5Mac",
-     "zh": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more"
     },
     {
      "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
@@ -2240,6 +2240,14 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony",
+     "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+     "pubDate": "Sat, 05 Dec 2026 21:09:01 GMT",
+     "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+     "source": "CNBC",
+     "zh": "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony"
+    },
     {
      "title": "德国天然气储备率跌破50% 明显低于往年同期水平",
      "link": "https://finance.eastmoney.com/news/1351,202612063948470752.html",
@@ -2415,14 +2423,6 @@
      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
      "source": "CNBC",
      "zh": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
-    },
-    {
-     "title": "Trump names Michael Waltz as White House press secretary",
-     "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-     "pubDate": "Sat, 05 Dec 2026 15:01:02 GMT",
-     "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-     "source": "CNBC",
-     "zh": "Trump names Michael Waltz as White House press secretary"
     },
     {
      "title": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量",

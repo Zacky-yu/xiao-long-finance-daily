@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 10:51:59",
+ "generated_at": "2026/12/5 11:11:54",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline",
+     "link": "https://www.digitimes.com/news/a20261205VL201.html",
+     "pubDate": "Sat, 5 Dec 2026 03:04:07 GMT",
+     "summary": "US President Donald Trump used TSMC's Arizona groundbreaking on December 4 to praise chairman C.C. Wei and call the project the largest industrial investment in US history. Notably, he did not repeat his past accusation that Taiwan stole the US chip industry.",
+     "source": "DIGITIMES",
+     "zh": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline"
+    },
+    {
      "title": "Trump, tech giants turn out for TSMC's Arizona expansion",
      "link": "https://www.digitimes.com/news/a20261205VL200/tsmc-arizona-expansion-chips-ceo.html",
      "pubDate": "Fri, 4 Dec 2026 23:23:31 GMT",
@@ -320,14 +328,6 @@ window.INDUSTRY_DATA = {
      "summary": "As AI data center power consumption continues to rise, the industry's focus on controlling energy use has expanded from chips and signals to power delivery. JJ Chen, an analyst at DIGITIMES, said at Tech Forum 2027 that 800V high-voltage direct current (HVDC) architecture aims to raise data center e",
      "source": "DIGITIMES",
      "zh": "Tech Forum 2027: 800V HVDC rises as SiC and GaN target 92% data center efficiency"
-    },
-    {
-     "title": "DIGITIMES Insights: Personal AI devices set for 2027 comeback as Big Tech takes over from startups",
-     "link": "https://www.digitimes.com/news/a20261201PD228/2027-digitimes-2024-amazon-market.html",
-     "pubDate": "Fri, 4 Dec 2026 17:21:00 GMT",
-     "summary": "Personal AI devices, which disappointed the market in 2024 with products such as the Humane AI Pin and the Rabbit R1, are set to make a comeback in 2027, this time led by large technology companies rather than startups, according to DIGITIMES.",
-     "source": "DIGITIMES",
-     "zh": "DIGITIMES Insights: Personal AI devices set for 2027 comeback as Big Tech takes over from startups"
     },
     {
      "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
@@ -1746,6 +1746,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Mercado Libre 墨西哥站素材本地化差，转化率低怎么办？",
+     "link": "https://www.baijing.cn/question/639172",
+     "pubDate": "Sat, 05 Dec 2026 03:02:23 +0000",
+     "summary": "我们做宠物用品，刚入驻Mercado Libre墨西哥站，团队5人，月广告预算约3万比索。用了平台自带广告和Facebook引流，主图直接翻译中文文案，结果点击率只有0.8%，远低于同类目平均2%。试过换本地模特拍图、把西语从机翻改成人工翻译，但转化率仍卡在1.2%上不去。感觉不是价格问题，是素材调性不对——墨西哥买家好像更吃生活场景和促销标签。想确认：本地化素材到底该优先改主图风格还是文案语气，判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "Mercado Libre 墨西哥站素材本地化差，转化率低怎么办？"
+    },
+    {
+     "title": "8年暴跌51%。高尔夫球场，为什么在中国人人喊打？",
+     "link": "https://www.huxiu.com/article/4907240.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 11:00:00 +0800",
+     "summary": "一个高尔夫球场一年能用2500户家庭的水，违规占地、偷采地下水、挤占耕地林地，粮食安全都要忧。土地资源就这么多，给谁用、怎么用，从来都不是小事。",
+     "source": "虎嗅",
+     "zh": "8年暴跌51%。高尔夫球场，为什么在中国人人喊打？"
+    },
+    {
+     "title": "如何看黄仁勋的参议院听证会",
+     "link": "https://www.huxiu.com/article/4911117.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 10:50:23 +0800",
+     "summary": "本文来自微信公众号： 太阳照常升起 ，首发于2026年12月4日，作者：慕峰，题图来自：视觉中国 白天忙，没时间看整个听证会的视频，只把民间整理的文字版看了，官方的文字版还没出，内容应该大差不差。 如何看这个听证会，首先要知道，为什么是美国参议院的银行、住房和城市事务委员会 （简称&ldquo;银行委员会&rdquo;） 来开这个听证会；其次要知道，为什么是这些参议员来提问；最后要理解，他们到底想干嘛。 首先，黄仁勋和英伟达跟&ldquo;银行、住房和城市&rdquo;有啥关系？答案是没有。之前众议院的听证会，是外交事务委员会和中国特设委召开的，从委员会名称就能看出关系。 之所以参议院是由银行",
+     "source": "虎嗅",
+     "zh": "如何看黄仁勋的参议院听证会"
+    },
+    {
      "title": "Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch)",
      "link": "https://www.techmeme.com/261204/p49#a261204p49",
      "pubDate": "Fri, 04 Dec 2026 21:40:00 -0500",
@@ -1861,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
      "pubDate": "Sat, 05 Dec 2026 01:56:13 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 44 # Comments: 4",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 59 # Comments: 8",
      "source": "Hacker News",
      "zh": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
     },
@@ -1877,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Tinybrowser: A browser running directly in the browser",
      "link": "https://tinybrowser.ericc.ch/",
      "pubDate": "Sat, 05 Dec 2026 01:48:41 +0000",
-     "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 21 # Comments: 18",
+     "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 25 # Comments: 26",
      "source": "Hacker News",
      "zh": "Tinybrowser: A browser running directly in the browser"
     },
@@ -1906,14 +1930,6 @@ window.INDUSTRY_DATA = {
      "zh": "Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump (Bloomberg)"
     },
     {
-     "title": "诺和诺德的实验室亮灯了，Ginkgo 的灯还没亮",
-     "link": "https://www.huxiu.com/article/4911106.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 09:30:07 +0800",
-     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 AI4S卖水人的第一张Big Pharma订单：Ginkgo成就了诺和诺德，成就不了自己。2026年12月2日，诺和诺德在美国马萨诸塞州沃尔瑟姆启用了一座2.5亿美元、20万平方英尺的新研发中心。核心腹地里跑着的不是传统的机械臂流水线，而是一座7×24小时不间断运行的\"未来实验室\"——硬件和软件都来自Ginkgo Bioworks。 9月15日Ginkgo的官方公告写得很克制：诺和诺德采购的是基于RAC（Reconfigurable Automation Cart，可重构自动化推车）架构的自主实验室，配套Catalyst编排软件，可接入AI",
-     "source": "虎嗅",
-     "zh": "诺和诺德的实验室亮灯了，Ginkgo 的灯还没亮"
-    },
-    {
      "title": "印度网红佣金预扣税新规下，独立站联盟佣金结算该怎么合规处理？",
      "link": "https://www.baijing.cn/question/639168",
      "pubDate": "Sat, 05 Dec 2026 01:20:59 +0000",
@@ -1925,23 +1941,15 @@ window.INDUSTRY_DATA = {
      "title": "Millennium Prize Problems Update",
      "link": "https://www.claymath.org/news/millennium-prize-problems-update/",
      "pubDate": "Sat, 05 Dec 2026 01:15:34 +0000",
-     "summary": "Article URL: https://www.claymath.org/news/millennium-prize-problems-update/ Comments URL: https://news.ycombinator.com/item?id=50769114 Points: 29 # Comments: 6",
+     "summary": "Article URL: https://www.claymath.org/news/millennium-prize-problems-update/ Comments URL: https://news.ycombinator.com/item?id=50769114 Points: 32 # Comments: 9",
      "source": "Hacker News",
      "zh": "Millennium Prize Problems Update"
-    },
-    {
-     "title": "欢迎进入红果时代",
-     "link": "https://www.huxiu.com/article/4911103.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 09:13:01 +0800",
-     "summary": "本文来自微信公众号： 多面体InterfaceX ，编辑：刘方远，作者：肖芳 短剧正在经历一次从野蛮生长到重新寻找内容价值的转变。 12月1日，广电总局部署新一轮微短剧专项治理，不仅要求降低霸总、重生、逆袭等题材的内容占比，还将治理范围延伸至算法推荐、用户沉迷和UGC内容审核。与此同时，业内开始流传平台可能实行配额制、控制短剧上线数量的消息。 多位短剧制作方告诉界面新闻，目前红果短剧平台还未出台新的内容规范，也暂未和短剧制作方进行相关的沟通。不少制作方都暂停了短剧的制作和上传工作，等待调整的落地。 但据界面新闻观察，红果短剧平台的调整已经开始，用户收藏夹中大量霸总、重生、逆袭等题材的作品已经下",
-     "source": "虎嗅",
-     "zh": "欢迎进入红果时代"
     },
     {
      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
      "pubDate": "Sat, 05 Dec 2026 01:08:51 +0000",
-     "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 42 # Comments: 9",
+     "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 54 # Comments: 11",
      "source": "Hacker News",
      "zh": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false"
     },
@@ -1973,17 +1981,9 @@ window.INDUSTRY_DATA = {
      "title": "My OpenAI Dot made a discovery without me asking",
      "link": "https://echo.ls/dots-cwc/",
      "pubDate": "Sat, 05 Dec 2026 00:32:42 +0000",
-     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 192 # Comments: 69",
+     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 214 # Comments: 79",
      "source": "Hacker News",
      "zh": "My OpenAI Dot made a discovery without me asking"
-    },
-    {
-     "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-     "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-     "pubDate": "Fri, 04 Dec 2026 22:52:03 +0000",
-     "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
-     "source": "Ars Technica",
-     "zh": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Huawei's wide Pura flagship said to feature dual periscope cameras",
+     "link": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
+     "pubDate": "Sat, 05 Dec 2026 04:01:02 +0100",
+     "summary": "According to recent rumors, Huawei's successor to the Pura 90 Pro Max will feature a wide display, similar to the Pura X View. The Pura 100 Pro Max is expected to debut in the first half of next year, and a tipster has now shared some details about its camera setup. Tipster Digital Chat Station has ",
+     "source": "GSMArena",
+     "zh": "Huawei's wide Pura flagship said to feature dual periscope cameras"
+    },
     {
      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
      "link": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
      "source": "Engadget",
      "zh": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan"
-    },
-    {
-     "title": "A fifth of all iOS apps are now optimized for the iPhone Duo",
-     "link": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
-     "pubDate": "Fri, 04 Dec 2026 18:54:02 +0100",
-     "summary": "Apple just hit another milestone in its iPhone Duo app optimization push. Just two weeks ago we got confirmation that 200,000 apps were ready to take advantage of the foldable iPhone’s display, Apple SVP of Worldwide Marketing Greg Joswiak verified that the figure has now doubled and stands at over ",
-     "source": "GSMArena",
-     "zh": "A fifth of all iOS apps are now optimized for the iPhone Duo"
     }
    ]
   },
@@ -2242,12 +2242,100 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "郭施亮：巴菲特留下了哪些宝贵财富？",
+     "link": "https://finance.eastmoney.com/news/11228,202612053948391246.html",
+     "pubDate": "Sat, 05 Dec 2026 11:04:07 +0800",
+     "summary": "伯克希尔·哈撒韦在美国当地时间12月1日发布讣告，公司名誉董事长沃伦·巴菲特逝世，享年96岁。 2026年，对伯克希尔·哈撒韦来说，迎来了多个重要的时刻。 步入2026年，伯克希尔·哈撒韦正式迎来了格雷格·阿贝尔时代，巴菲特执掌伯克希尔·哈撒韦的时代正式落幕。随着巴菲特的全面放权，阿贝尔也逐渐掌握了伯克希尔·哈撒韦的决策话语权，成为了公司的核心人物。 2026年6月初，伯克希尔·哈撒韦参与美股科技巨头谷歌的定增计划，并且按照每股348.20美元和每股351.81美元分别参与谷歌C和谷歌A的定增。经历了多次增持谷歌股票的举动，按照合并口径计算，谷歌成为伯克希尔·哈撒韦的前三大持仓股票之一。 20",
+     "source": "东方财富股票",
+     "zh": "郭施亮：巴菲特留下了哪些宝贵财富？"
+    },
+    {
+     "title": "贺宛男：长鑫与茅台企稳两条风格线上不一样的风景",
+     "link": "https://finance.eastmoney.com/news/1354,202612053948391147.html",
+     "pubDate": "Sat, 05 Dec 2026 11:04:00 +0800",
+     "summary": "上周五， 国常会盘中打出稳市“组合拳” 后，A股市场只走强了一天半，此后便弱势盘整，周五各大指数更是普跌，下跌个股超过5000只。按理说，国常会已经把资本市场提到“事关经济发展大局”的高度，为什么市场表现依然令人失望？ 在笔者看来，原因可能有三。 其一，两年多前的“9·24”行情起点在2748点附近， 深度超跌、成交极度萎缩 。2024年9月18日，沪深两市合计成交量为4793亿元，政策出台前的9月23日，两市合计成交5510亿元。市场从2021年以来已经“熊”了三年多，机构仓位很低，抛压也轻，一有政策驱动，容易瞬间点燃行情，迅速放量普涨。 而本次行情起点的指数位更高，启动前一年涨了30%，科",
+     "source": "东方财富股票",
+     "zh": "贺宛男：长鑫与茅台企稳两条风格线上不一样的风景"
+    },
+    {
+     "title": "黄金重返3800美元！爆冷非农改写加息剧本 华尔街看空情绪尽散",
+     "link": "https://futures.eastmoney.com/news/11233,202612053948389920.html",
+     "pubDate": "Sat, 05 Dec 2026 10:58:29 +0800",
+     "summary": "周五， 黄金 价格上演 V型反转 ，非农爆冷引发 贵金属 强势反攻，帮助金价连续第二周录得上涨。市场对利率将长期维持高位的预期有所减弱，增强了作为无息资产的 黄金 的吸引力。尽管美股科技股遭遇抛售， 黄金 仍在波动加剧的市场环境中获得买盘支撑。 截至收盘， 美国黄金 期货 涨1.3%，报 3820.1美元/盎司 ；现货黄金涨1.65%，报 3795美元/盎司 。 从周线来看， 美国黄金 期货 和现货黄金分别上涨约5%和近4%， 为连续第二周上涨 。 美国劳工统计局周五公布的数据显示，11月季调后非农就业人数 减少6000人 ，市场预期为增加9万人。9月和10月数据合计 下修7.8万人 ，其中9",
+     "source": "东方财富资讯",
+     "zh": "黄金重返3800美元！爆冷非农改写加息剧本 华尔街看空情绪尽散"
+    },
+    {
+     "title": "突发利空！300533，公司及4家子公司被诉侵权",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948390942.html",
+     "pubDate": "Sat, 05 Dec 2026 10:55:30 +0800",
+     "summary": "12月4日晚间， 冰川网络 （SZ300533，股价12.15元）披露公告，公司及四家控股子公司近日收到广东省深圳市中级人民法院送达的应诉通知书等诉讼相关材料，法院已立案受理原告优三缔科技（上海）有限公司提起的侵害 计算机 软件著作权纠纷一案， 涉案金额2038万元 。公告显示，案件已立案、尚未开庭审理，公司及相关控股子公司对原告主张不予认可，并将积极应诉。 Wind数据显示，截至12月4日收盘，公司股价今年以来（前复权） 累计下跌49.11% 。 请求判令各被告 共同赔偿原告经济损失2000万元 依据公告，原告优三缔科技（上海）有限公司系Unity集团在境内的关联公司，负责Unity产品在国",
+     "source": "东方财富股票",
+     "zh": "突发利空！300533，公司及4家子公司被诉侵权"
+    },
+    {
+     "title": "火山引擎提示风险：购买非官方Seedance API，有人被诈骗700多万元；已有多家终端客户遭到较大损失及纠纷；官方渠道是唯一合法途径",
+     "link": "https://finance.eastmoney.com/news/1360,202612053948391062.html",
+     "pubDate": "Sat, 05 Dec 2026 10:53:35 +0800",
+     "summary": "12月4日午间，火山引擎发布有关“Seedance API转售事件”的声明称，收到上海警方的协查通知，有群众因购买非官方的Seedance API被诈骗700余万。 火山引擎提醒终端客户：接入未经官方授权的模型API，存在较大的数据隐私、商业秘密、资金诈骗和内容安全风险，目前已有多家终端客户因此遭到较大损失及纠纷；官方渠道是当前可提供该类API接入服务的唯一合法途径。 以下为火山引擎Seedance API转售事件声明全文： （文章来源：中新经纬）",
+     "source": "东方财富股票",
+     "zh": "火山引擎提示风险：购买非官方Seedance API，有人被诈骗700多万元；已有多家终端客户遭到较大损失及纠纷；官方渠道是唯一合法途径"
+    },
+    {
+     "title": "【环球财经】经合组织预计未来两年日本经济逐步放缓",
+     "link": "https://finance.eastmoney.com/news/1352,202612053948390090.html",
+     "pubDate": "Sat, 05 Dec 2026 10:53:12 +0800",
+     "summary": "新华财经东京12月5日电（记者李诗萌） 经济合作与发展组织（经合组织）4日发布最新一期经济展望报告，预计2026年日本国内生产总值（GDP）增长0.9%，未来两年将逐步放缓，2027年和2028年增速分别为0.8%和0.7%。 报告指出，2026年上半年，日本经济实现较快增长，但第三季度实际GDP增长停滞，个人消费与企业投资表现分化。 报告说，展望未来两年，能源价格长期高企、供应链受扰以及地缘政治紧张局势可能导致外部需求不及预期，拖累日本经济增长。债券和股票价格大幅波动也可能扰乱金融市场，影响金融机构和政府的资产负债状况。如果市场对日本财政可持续性的信心减弱，导致主权风险溢价上升，还可能对金融",
+     "source": "东方财富股票",
+     "zh": "【环球财经】经合组织预计未来两年日本经济逐步放缓"
+    },
+    {
+     "title": "A股市场的真正痛点在哪里？",
+     "link": "https://finance.eastmoney.com/news/1374,202612053948388927.html",
+     "pubDate": "Sat, 05 Dec 2026 10:50:32 +0800",
+     "summary": "11月27日，国常会专题研究资本市场投融资 综合 改革，明确“资本市场事关经济发展大局”，围绕稳市机制、分红回购、中长期资金入市、输入性风险防范等方面作出系统部署。这样的表述引来不少专业人士的多个所谓“破例”的最新解读，成为这次“政策利好”最受关注的一点。事实是，这次国常会确实首次将资本市场定性为“事关经济发展大局”，并首次在官方通稿中点明“国家队”稳市作用，明确“进一步优化中央汇金公司的类‘平准基金’功能”。此外，资本市场投融资 综合 改革也首次以专题形式单列为国常会议题。 笔者注意到，通稿一般都是收盘后发布，但为了不让A股继续下滑，11月27日较往常提前至中午发布，所以当天下午一开盘，A股",
+     "source": "东方财富股票",
+     "zh": "A股市场的真正痛点在哪里？"
+    },
+    {
+     "title": "Nvidia filing delay raises new questions for chip group",
+     "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 02:50:21 GMT",
+     "summary": "Improper ‘tone at the top’ casts doubt over quality of financial reporting",
+     "source": "Financial Times",
+     "zh": "Nvidia filing delay raises new questions for chip group"
+    },
+    {
+     "title": "OpenAI冲刺IPO前紧急变阵：搞钱才是正经事，别再谈用户数了",
+     "link": "http://www.eeo.com.cn/2026/1205/1114028.shtml",
+     "pubDate": "Sat, 05 Dec 2026 10:26:11 +0800",
+     "summary": "中新经纬12月5日电 OpenAI正将重心转向短期内增长收入，而不是在明年预计公开上市前扩大用户基础。 据彭博社5日报道，根据该公司周四给员工的一份备忘录，OpenAI 正敦促员工优先考虑短期内增加收入，而非扩大用户基础，备忘录概述了为明年公开上市做准备的计划，以加强财务状况。 OpenAI总裁Greg Brockman表示，公司将在IPO前夕，ChatGPT的开发者将以“时间贴现收入”作为其新的北极星指标，这一指标通常指的是未来...",
+     "source": "经济观察网",
+     "zh": "OpenAI冲刺IPO前紧急变阵：搞钱才是正经事，别再谈用户数了"
+    },
+    {
+     "title": "鼎龙股份研磨粒子投产三年：现有产能1万吨，还可新增1万吨扩产空间",
+     "link": "http://www.eeo.com.cn/2026/1205/1114016.shtml",
+     "pubDate": "Sat, 05 Dec 2026 10:15:34 +0800",
+     "summary": "据朱顺全透露，仙桃生产基地项目投产三年来，公司自研自产研磨粒子实现规模化落地，产品已通过多制程客户验证并实现稳定批量供货，国产替代进程持续提速。",
+     "source": "经济观察网",
+     "zh": "鼎龙股份研磨粒子投产三年：现有产能1万吨，还可新增1万吨扩产空间"
+    },
+    {
      "title": "美军战机坠毁！特朗普最新发声！霍尔木兹海峡突变",
      "link": "https://finance.eastmoney.com/news/1959,202612053948382921.html",
      "pubDate": "Sat, 05 Dec 2026 10:09:59 +0800",
      "summary": "中东地区传来新消息！ 据央视新闻报道，当地时间12月4日获悉，据有关知情人士透露，当日 一架F-16战斗机在霍尔木兹海峡附近坠毁 ，飞行员被一艘美国无人艇救起。据悉，该飞行员当时正在这一水域附近执行任务，飞机随后坠毁。目前，美方仍在调查坠机原因。 美国总统特朗普接受采访时证实，美军一架F-16战机在霍尔木兹海峡地区坠毁，飞行员获救且“状态很好”，战机坠毁原因暂不清楚。 美国军机一直在该海峡执行全天候任务，负责为过往船只护航，并打击伊朗目标，旨在削弱伊朗对这一战略水道的控制能力。尽管美方称已削弱了伊朗的雷达系统及其对空域的监控能力，但伊朗仍多次向美军飞机开火。 美军中央司令部12月4日发布消息说",
      "source": "东方财富资讯",
      "zh": "美军战机坠毁！特朗普最新发声！霍尔木兹海峡突变"
+    },
+    {
+     "title": "“AI大时代 向上向善·共生共荣”，2026受尊敬企业年会即将启幕",
+     "link": "http://www.eeo.com.cn/2026/1205/1114000.shtml",
+     "pubDate": "Sat, 05 Dec 2026 10:05:43 +0800",
+     "summary": "在AI浪潮重塑商业逻辑的当下，探寻企业的向上向善与共生共荣。",
+     "source": "经济观察网",
+     "zh": "“AI大时代 向上向善·共生共荣”，2026受尊敬企业年会即将启幕"
     },
     {
      "title": "英伟达、谷歌轮番祭出生物模型：AI制药浪潮正盛 湿实验仍是硬门槛",
@@ -2280,6 +2368,14 @@ window.INDUSTRY_DATA = {
      "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
      "source": "MarketWatch",
      "zh": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
+    },
+    {
+     "title": "A股11月开户数结束四连降，机构开户创近两年单月新高",
+     "link": "http://www.eeo.com.cn/2026/1205/1113976.shtml",
+     "pubDate": "Sat, 05 Dec 2026 09:51:58 +0800",
+     "summary": "2026年11月A股新增开户201.28万户，较10月的150.06万户环比增长34.13%，结束了自7月以来的连续四个月下滑，其中机构新开户创近两年新高。",
+     "source": "经济观察网",
+     "zh": "A股11月开户数结束四连降，机构开户创近两年单月新高"
     },
     {
      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -2338,6 +2434,14 @@ window.INDUSTRY_DATA = {
      "zh": "加速暴跌！比特币跌破4.5万美元，重创“币圈老钱”与“股市新钱”"
     },
     {
+     "title": "一个奇怪的现象：子女最大的恶，就是花着父母的钱，吃着他们没有吃过的东西，最后还嫌弃他们赚钱的样子很难看",
+     "link": "http://www.eeo.com.cn/2026/1205/1101919.shtml",
+     "pubDate": "Sat, 05 Dec 2026 09:33:01 +0800",
+     "summary": "不要一味替孩子遮挡所有风雨、包揽所有辛苦。适当让孩子看见生活的不易、赚钱的艰难，让他们参与家务、体会付出。",
+     "source": "经济观察网",
+     "zh": "一个奇怪的现象：子女最大的恶，就是花着父母的钱，吃着他们没有吃过的东西，最后还嫌弃他们赚钱的样子很难看"
+    },
+    {
      "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
      "link": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 20:30:04 -0500",
@@ -2352,14 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
      "source": "MarketWatch",
      "zh": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways"
-    },
-    {
-     "title": "“小林制药毒保健品致死数百人”登顶热搜榜 服用后肾功能受损者治疗一年半后七成仍未恢复",
-     "link": "https://finance.eastmoney.com/news/1345,202612053948375727.html",
-     "pubDate": "Sat, 05 Dec 2026 09:25:32 +0800",
-     "summary": "12月4日晚，“小林制药毒 保健品 已致数百人死亡”冲上热搜榜单。 日前，日本小林制药问题 保健品 事件再传坏消息， 保健品 致服用者肾功能受损，就医人数已超3400人，仅约三成肾功能受损者在初诊一年半后基本恢复。 小林制药“问题保健品事件”最早于2024年3月曝光，其生产的含红曲成分保健品被指致消费者肾功能受损甚至导致死亡。事发后，该公司紧急召回相关产品。调查显示，问题保健品原料中检出的软毛青霉酸是导致消费者肾功能障碍的原因，软毛青霉酸是青霉菌产生的毒素，摄入后会导致肝脏肿大，肝细胞变性，肾小管坏死。 大阪大学一个研究团队对190名30岁以上受害者的肾功能相关数据进行分析后发现，首次就诊后约",
-     "source": "东方财富资讯",
-     "zh": "“小林制药毒保健品致死数百人”登顶热搜榜 服用后肾功能受损者治疗一年半后七成仍未恢复"
     },
     {
      "title": "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
@@ -2384,102 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data"
-    },
-    {
-     "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-     "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:38:00 GMT",
-     "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
-     "source": "MarketWatch",
-     "zh": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:30:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-     "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 23:08:10 GMT",
-     "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
-     "source": "Financial Times",
-     "zh": "Nvidia finds ‘material weaknesses’ in controls over financial reporting"
-    },
-    {
-     "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:08:00 GMT",
-     "summary": "The company says senior leaders “failed to set an appropriate tone.”",
-     "source": "MarketWatch",
-     "zh": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
-    },
-    {
-     "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
-     "link": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 18:06:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Barrick reports 'attack' at Reko Diq copper project in Pakistan"
-    },
-    {
-     "title": "Cassiar Gold prices private placement worth $3.53M",
-     "link": "https://seekingalpha.com/news/4679759-cassiar-gold-prices-private-placement-worth-353m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 18:00:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cassiar Gold prices private placement worth $3.53M"
-    },
-    {
-     "title": "WISeQey enters into ATM offering agreement for up to US$17M",
-     "link": "https://seekingalpha.com/news/4679758-wiseqey-enters-into-atm-offering-agreement-for-up-to-us17m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 17:54:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "WISeQey enters into ATM offering agreement for up to US$17M"
-    },
-    {
-     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-     "pubDate": "Fri, 04 Dec 2026 22:49:55 GMT",
-     "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
-     "source": "CNBC",
-     "zh": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says"
-    },
-    {
-     "title": "Nvidia stock tumbles as new AI concerns spook investors",
-     "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 21:51:25 GMT",
-     "summary": "Two-year Treasuries rally following weak US payrolls data",
-     "source": "Financial Times",
-     "zh": "Nvidia stock tumbles as new AI concerns spook investors"
-    },
-    {
-     "title": "Federal Reserve Board announces approval of application by First Bancorp",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-     "pubDate": "Fri, 4 Dec 2026 21:30:00 GMT",
-     "summary": "Federal Reserve Board announces approval of application by First Bancorp",
-     "source": "Federal Reserve",
-     "zh": "Federal Reserve Board announces approval of application by First Bancorp"
-    },
-    {
-     "title": "Bitcoin faces a race against time to prepare for quantum threat",
-     "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-     "pubDate": "Fri, 04 Dec 2026 21:28:07 GMT",
-     "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-     "source": "CNBC",
-     "zh": "Bitcoin faces a race against time to prepare for quantum threat"
-    },
-    {
-     "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
-     "link": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 21:15:24 GMT",
-     "summary": "US president defends Nvidia chief executive after bruising hearing in Congress",
-     "source": "Financial Times",
-     "zh": "Trump says he ‘saw nothing criminal’ in Huang testimony"
     }
    ]
   },

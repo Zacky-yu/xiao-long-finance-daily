@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/5 13:11:52",
+ "generated_at": "2026/12/5 13:31:52",
  "recent_days": 7,
  "industries": [
   {
@@ -329,14 +329,6 @@
      "zh": "Tech Forum 2027: The edge AI chip race is becoming a fight over who owns the system"
     },
     {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
-    },
-    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -351,14 +343,6 @@
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
-    },
-    {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -377,36 +361,12 @@
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
-    },
-    {
-     "title": "OKW customises its Art-Case plastic enclosures",
-     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
-     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "OKW customises its Art-Case plastic enclosures"
-    },
-    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -439,14 +399,6 @@
      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip ",
      "source": "Semiconductor Engineering",
      "zh": "芯片行业周回顾"
-    },
-    {
-     "title": "Arm and Infinity Nikki partner on Neural Super Sampling",
-     "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 06:13:13 +0000",
-     "summary": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering […] The post Arm and Infinity Nikki partner on Neural Super Sampling appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
@@ -495,6 +447,54 @@
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1745,6 +1745,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Shopee 越南本土店审核卡了 11 天，3 人小队该不该先转泰国站？",
+     "link": "https://www.baijing.cn/question/639178",
+     "pubDate": "Sat, 05 Dec 2026 05:25:53 +0000",
+     "summary": "团队 3 人，主做家居收纳，越南本土店资料 6 月 18 日提交，营业执照和法人身份证一次过，卡在仓库地址核验，后台状态停在「待审核」已 11 天，招商经理只回复让等。原本排期是 7 月第一周上架 40 个 SKU、月中开广告，现在人手全压在越南站等审核，泰国站的本土店资料还没动。试过补交仓库租赁合同、换对公账户重新提交，都没推进。想问：越南本土店仓库核验一般要多久，是该继续等还是先把一个人调去做泰国站？",
+     "source": "白鲸出海",
+     "zh": "Shopee 越南本土店审核卡了 11 天，3 人小队该不该先转泰国站？"
+    },
+    {
      "title": "德国独立站红人素材直接翻译投放，转化率为什么掉了一半？",
      "link": "https://www.baijing.cn/question/639177",
      "pubDate": "Sat, 05 Dec 2026 05:02:41 +0000",
@@ -1755,8 +1763,8 @@
     {
      "title": "如何用极端叙事换来第二次机会？",
      "link": "https://www.huxiu.com/article/4911135.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 12:43:28 +0800",
-     "summary": "本文来自微信公众号： 肖小跑 ，作者：肖小跑 01 《Now You Can See Everything》这部关于Elizabeth Holmes的纪录片被高赞高评分。我还没看，但读了很多影评，确实很震撼。打算去电影院认真吃细糠。 算算时间，Elizabeth Holmes是2023年入狱的，减刑之后2030年初正式刑满。到今年，服刑的日子其实已经过了一大半，而且听说明年下半年就可以转到“半途之家”（Halfway House）。 这部神奇的纪录片剖析了这位女版乔布斯惊人的表演型人格。按照目前烘托的气氛，我盲猜她大概率能重出江湖，甚至还能凭借这个纪录片带来的奇怪的热度再创业，实现Terran",
+     "pubDate": "Sat, 05 Dec 2026 12:43:29 +0800",
+     "summary": "本文来自微信公众号： 肖小跑 ，作者：肖小跑，题图来自：AI生成 一 《Now You Can See Everything》这部关于 Elizabeth Holmes 的纪录片被高赞高评分。我还没看，但读了很多影评，确实很震撼。打算去电影院认真吃细糠。 算算时间，Elizabeth Holmes 是2023 年入狱的，减刑之后2030 年初正式刑满。到今年，服刑的日子其实已经过了一大半，而且听说明年下半年就可以转到&ldquo;半途之家&rdquo; （Halfway House） 。 这部神奇的纪录片剖析了这位女版乔布斯惊人的表演型人格。按照目前烘托的气氛，我盲猜她大概率能重出江湖，甚至还",
      "source": "虎嗅",
      "zh": "如何用极端叙事换来第二次机会？"
     },
@@ -1868,7 +1876,7 @@
      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
      "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
      "pubDate": "Sat, 05 Dec 2026 03:53:54 +0000",
-     "summary": "Article URL: https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html Comments URL: https://news.ycombinator.com/item?id=50770069 Points: 14 # Comments: 19",
+     "summary": "Article URL: https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html Comments URL: https://news.ycombinator.com/item?id=50770069 Points: 28 # Comments: 33",
      "source": "Hacker News",
      "zh": "UBS: 3,302 billionaires now hold almost $20T wealth"
     },
@@ -1913,14 +1921,6 @@
      "zh": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人"
     },
     {
-     "title": "Mercado Libre 墨西哥站素材本地化差，转化率低怎么办？",
-     "link": "https://www.baijing.cn/question/639172",
-     "pubDate": "Sat, 05 Dec 2026 03:02:23 +0000",
-     "summary": "我们做宠物用品，刚入驻Mercado Libre墨西哥站，团队5人，月广告预算约3万比索。用了平台自带广告和Facebook引流，主图直接翻译中文文案，结果点击率只有0.8%，远低于同类目平均2%。试过换本地模特拍图、把西语从机翻改成人工翻译，但转化率仍卡在1.2%上不去。感觉不是价格问题，是素材调性不对——墨西哥买家好像更吃生活场景和促销标签。想确认：本地化素材到底该优先改主图风格还是文案语气，判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "Mercado Libre 墨西哥站素材本地化差，转化率低怎么办？"
-    },
-    {
      "title": "Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch)",
      "link": "https://www.techmeme.com/261204/p49#a261204p49",
      "pubDate": "Fri, 04 Dec 2026 21:40:00 -0500",
@@ -1948,7 +1948,7 @@
      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
      "pubDate": "Sat, 05 Dec 2026 01:56:13 +0000",
-     "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 126 # Comments: 74",
+     "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 129 # Comments: 77",
      "source": "Hacker News",
      "zh": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
     },
@@ -1964,7 +1964,7 @@
      "title": "Tinybrowser: A browser running directly in the browser",
      "link": "https://tinybrowser.ericc.ch/",
      "pubDate": "Sat, 05 Dec 2026 01:48:41 +0000",
-     "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 66 # Comments: 35",
+     "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 69 # Comments: 36",
      "source": "Hacker News",
      "zh": "Tinybrowser: A browser running directly in the browser"
     },
@@ -2241,52 +2241,84 @@
    "total": 13,
    "items": [
     {
-     "title": "天顺风能董事长被采取留置措施",
-     "link": "https://finance.eastmoney.com/news/11219,202612053948405859.html",
-     "pubDate": "Sat, 05 Dec 2026 13:01:24 +0800",
-     "summary": "中经记者陈家运北京报道 12月4日晚间， 天顺风能 （002531.SZ）发布公告，公司收到实际控制人、董事长兼总经理严俊旭家属通知，严俊旭已收到监察机关《立案通知书》《留置通知书》，被采取留置措施 。 天顺风能 方面表示，暂未收到有权机关针对上市公司本身的调查或配合调查文件，尚不清楚本次留置调查的事由、进展与结论。公司将持续跟进事项进展，依规及时披露后续信息。 （文章来源：中国经营报）",
-     "source": "东方财富股票",
-     "zh": "天顺风能董事长被采取留置措施"
+     "title": "从IMF总裁到欧央行行长，拉加德再添新身份",
+     "link": "http://www.eeo.com.cn/2026/1205/1114309.shtml",
+     "pubDate": "Sat, 05 Dec 2026 13:26:14 +0800",
+     "summary": "南方财经21世纪经济报道记者 郑青亭 北京报道 世界经济论坛4日发布消息说，其理事会当日投票一致决定，由现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。 世界经济论坛在官方通报中说，拉加德将于2027年3月下半月履新，具体日期尚待确定，并须经欧洲央行道德委员会评估及符合欧洲央行相关程序。此次投票依照论坛《章程》和《规章》进行。 通报说，拉加德在国际公共服务、经济与金融领导层...",
+     "source": "经济观察网",
+     "zh": "从IMF总裁到欧央行行长，拉加德再添新身份"
     },
     {
-     "title": "五一视界EC9发布无本体采集全系列产品",
-     "link": "https://finance.eastmoney.com/news/11362,202612053948406044.html",
-     "pubDate": "Sat, 05 Dec 2026 13:01:00 +0800",
-     "summary": "上证报中国证券网讯（记者 窦世平） 五一视界 创始人、董事长兼CEO李熠12月4日在地球克隆计划9（EC9）大会上发布AES 7 AI原生场景底座及AperData无本体数据采集全系列产品，披露 智能驾驶 仿真、具身智能数据处理及应用平台等业务进展，并启动地球克隆计划W5阶段。 五一视界 正围绕模型、仿真与数据三方面能力，完善 物理AI 基础设施布局。在场景重建方面，AES 7支持将实采数据转换为仿真场景。据大会展示，在一个面积约500平方米、包含2600个构件的场景重建案例中，使用AES 7后，预计转换成本由不低于1万元降至400元以下，耗时由272小时缩短至1.5小时。 在 智能驾驶 领域",
+     "title": "美国货币基金单周净流入1242亿 创六年半新高",
+     "link": "https://fund.eastmoney.com/news/11246,202612053948407742.html",
+     "pubDate": "Sat, 05 Dec 2026 13:09:53 +0800",
+     "summary": "LSEG Lipper数据显示，在权衡了美联储利率上升的前景以及 人工智能 相关科技股重新出现的波动性后，本周投资者净买入了1242.7亿美元的美国货币市场基金，创下自2020年4月22日以来的最高纪录。与此同时，美国投资公司协会（ICI）最新周度《货币市场基金资产》报告显示，本周美国货币市场基金总资产增至约8.08万亿美元，创历史纪录。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "五一视界EC9发布无本体采集全系列产品"
+     "zh": "美国货币基金单周净流入1242亿 创六年半新高"
     },
     {
-     "title": "印度奥里萨邦假酒中毒事件已致32人死亡",
-     "link": "https://finance.eastmoney.com/news/11790,202612053948405530.html",
-     "pubDate": "Sat, 05 Dec 2026 12:57:48 +0800",
-     "summary": "12月5日，据印度方面消息，印度东部奥里萨邦巴拉索尔地区日前发生的疑似假酒中毒事件已累计造成32人死亡。消息人士透露，目前仍有94名患者在多家 医院 接受救治，其中约30人病情危重，死亡人数有可能进一步上升。目前，奥里萨邦政府犯罪调查部门已经展开深入调查，并对7名相关税务及酒类监管官员作出停职处理。 （文章来源：央视新闻）",
+     "title": "利空突袭，美股深夜重挫！英伟达跌超7%，费半指数跌超6%，ARM、SITIME跌超10%，背后发生了什么？",
+     "link": "https://finance.eastmoney.com/news/11228,202612053948407447.html",
+     "pubDate": "Sat, 05 Dec 2026 13:07:31 +0800",
+     "summary": "中经记者张漫游北京报道 北京时间12月5日凌晨， 美股三大指数收盘全线下跌 。道琼斯工业平均指数收报50760.79点，跌0.77%； 纳斯达克 指数收报24186.78点，跌2.37%；标普500指数收报7297.07点，跌1.47%。 美国劳工部公布， 11月非农就业人数环比减少6000人 ，而市场此前的一致预期是新增8.6万人；与此同时，9月与10月的数据被合计下修7.8万人。 就业市场突然转弱 ，本应强化宽松预期，但美联储将于12月9日公布利率决议，CME数据显示市场预期加息25个基点的概率仍高达约92%，宽松预期并未因疲弱就业而显著升温。 英伟达 股价大跌超7% ，在纳指和标普500",
      "source": "东方财富股票",
-     "zh": "印度奥里萨邦假酒中毒事件已致32人死亡"
+     "zh": "利空突袭，美股深夜重挫！英伟达跌超7%，费半指数跌超6%，ARM、SITIME跌超10%，背后发生了什么？"
     },
     {
-     "title": "塞内加尔中非研究中心揭牌成立",
-     "link": "https://finance.eastmoney.com/news/1350,202612053948405420.html",
-     "pubDate": "Sat, 05 Dec 2026 12:56:59 +0800",
-     "summary": "中国非洲研究院-非洲可持续发展研究所中非研究中心揭牌仪式4日在塞内加尔首都达喀尔举行。该中心旨在为中非学者开展长期合作研究搭建平台。 中国非洲研究院院长叶海林表示，成立该中心是中非合作论坛北京峰会人文交流行动结出的丰硕果实，是落实《中非合作论坛-北京行动计划（2025-2027）》的具体实践，是2026年“中非人文交流年”的重要献礼，更是中塞双方携手构建新时代全天候中非命运共同体的生动体现。 非洲可持续发展研究所执行所长艾哈迈杜·阿里·姆巴耶说，今后，非中学者应通过实地调研、定期交流和共同开展研究，更直接地了解彼此。希望青年学者在中心的研究项目中发挥核心作用，推动访学交流、拓展学术联系，充分参",
+     "title": "海口马来西亚新山航线加密至每周四班",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948406314.html",
+     "pubDate": "Sat, 05 Dec 2026 13:06:17 +0800",
+     "summary": "中新网海口12月5日电 (蔡莲珠林杉)12月4日，由九元航空运营的海口新山航线正式开通。至此，海口美兰国际 机场 (简称美兰 机场 )海口新山航线加密至每周4班。本次航线加密后，可为两地人员流动、文旅融合与经贸合作提供更多航班选择，进一步织密 海南自贸 港通往东盟国家的航线网络。 海口马来西亚新山航线旅客抵达海口美兰国际 机场 。海口美兰国际机场 供图 据悉，本次航线由 波音 737系列机型执飞，采用隔周循环班期，每两周共执行3班，班期为第一周的周五及第二周的周三、周日。 去程航班AQ1289计划于北京时间12时50分从美兰机场出发，当地时间16时20分到达新山士乃机场；返程航班AQ1290计",
      "source": "东方财富股票",
-     "zh": "塞内加尔中非研究中心揭牌成立"
+     "zh": "海口马来西亚新山航线加密至每周四班"
     },
     {
-     "title": "维科精密：人形机器人业务已有项目定点",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948406144.html",
-     "pubDate": "Sat, 05 Dec 2026 12:54:25 +0800",
-     "summary": "12月4日， 维科精密 (301499)在接受机构调研时表示，公司的人形 机器人 业务进展顺利，目前已有项目定点，但尚未批量生产，且 机器人 相关业务的营收占比还较小。 维科精密 还表示，公司将持续加大研发投入，充分发挥在模具开发与精密制造方面的技术积累，不断提升工艺水平，为人形 机器人 高精密、高复杂零部件的交付提供坚实的技术支撑。 另外，对于 半导体 零部件业务， 维科精密 表示，目前绍兴工厂尚在建设阶段。公司已经与芯联集成达成战略合作，目前订单储备充足。未来绍兴工厂建成投产后，预计 半导体 零部件业务将会有放量。 资料显示，2025年公司与芯联 集成电路制造 股份有限公司签署了《长期战略",
+     "title": "成渝地区双城经济圈六年来外贸进出口规模近12万亿元",
+     "link": "https://finance.eastmoney.com/news/1352,202612053948406984.html",
+     "pubDate": "Sat, 05 Dec 2026 13:06:10 +0800",
+     "summary": "成渝地区双城经济圈是西部陆海新通道的起点，具有连接西南西北，沟通东亚与东南亚、南亚的独特优势。据海关统计，成渝地区双城经济圈建设六年来，发展动能足、势头强，外贸进出口规模近12万亿元。 川渝两地已建成四个万亿级产业集群 六年来，成渝地区双城经济圈外贸进出口 11.92万亿元 ，占同期西部地区外贸进出口总值超四成，年均增速为6.5%。目前，川渝两地已建成 电子 信息、装备制造、先进材料、特色消费品等 四个万亿级产业集群 ，成为拉动外贸增长的主力军。 如今，全球50%的笔记本电脑、10%的智能手机产自成渝，全国每9辆 汽车 就有1辆“成渝造”。 成都海关统计分析处副处长肖晓文：六年来，和成渝地区双",
      "source": "东方财富股票",
-     "zh": "维科精密：人形机器人业务已有项目定点"
+     "zh": "成渝地区双城经济圈六年来外贸进出口规模近12万亿元"
     },
     {
-     "title": "助残共富，先行示范——“十五五”开局之年浙江残疾人事业发展观察",
-     "link": "https://finance.eastmoney.com/news/11219,202612053948405637.html",
-     "pubDate": "Sat, 05 Dec 2026 12:53:18 +0800",
-     "summary": "2026年，是“十五五”开局之年。这一年，残疾人事业迎来新的坐标——国务院批复、国务院残疾人工作委员会印发《残疾人保障和发展“十五五”规划》，提出 9项主要指标、7大方面32个重点任务和45项重点服务项目 ，并首次将“城乡新增残疾人就业100万”“重度残疾人托养照护服务人数350万人次”写入规划。 作为全国共同富裕示范区，浙江践行“十五五”规划的做法是把“助残共富”先行实践更深地嵌入示范区建设整体布局。2026年9月，浙江省残疾人事业发展大会在杭州召开，会上正式发布《浙江省“十五五”残疾人事业发展规划》，明确 10方面36项主要举措 ，创新设置“残疾人稳定就业率”等12项具有浙江特色的工作指标",
+     "title": "美国也人口负增长了？比预测提前55年到来，2026年人口或减少超35万",
+     "link": "https://finance.eastmoney.com/news/1352,202612053948407562.html",
+     "pubDate": "Sat, 05 Dec 2026 13:05:13 +0800",
+     "summary": "作为移民国家的美国，人口衰退竟比预期的要早55年？ 据中新社旗下的中国侨网12月3日报道，美国两大智库美国企业研究所（AEI）和布鲁金斯学会的学者近期发表研究报告指出，受总统特朗普收紧移民政策影响，美国今年人口可能出现 236年来首次历史性负增长 。 报告预计，2026年美国将净减少61.5万名移民，美国全国总人口数将呈现负增长。 如若成真，这也将是美国联邦政府自1790年开始人口普查以来，全国首次出现人口衰退。 按照此前美国人口普查局在2023年的预测，美国本该在2081年才会出现人口衰退，但现在可能要 提前55年 实现了。 2026年人口或减超35万 美国建国以来，经历了南北战争、大萧条和",
      "source": "东方财富股票",
-     "zh": "助残共富，先行示范——“十五五”开局之年浙江残疾人事业发展观察"
+     "zh": "美国也人口负增长了？比预测提前55年到来，2026年人口或减少超35万"
+    },
+    {
+     "title": "“六连板”后，000158回应：前三季度采购金额占比仅2.30%",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948406272.html",
+     "pubDate": "Sat, 05 Dec 2026 13:04:29 +0800",
+     "summary": "12月4日盘后，此前拿下“ 六连板 ”的 常山北明 （000158）就 华为昇腾 业务的具体情况作出回应。 常山北明 在股票交易异常波动公告中称，公司当前 市盈率显著高于同行业平均水平 ，公司股价可能存在短期涨幅较大后快速下跌的风险。 此外， 常山北明 还在公告中就投资者较为关注的公司与 华为昇腾 的合作情况作出回应。常山北明表示，公司是华为核心战略合作伙伴，双方共建昇腾AI产业生态，拥有华为多产品钻石级合作伙伴等多项官方资质。公司根据项目需求采购 华为昇腾 服务器，前三季度公司向华为采购昇腾服务器金额占公司采购总额的 2.30% ，相关业务规模较小，对公司业绩 不构成重大影响 。 公开资料显",
+     "source": "东方财富股票",
+     "zh": "“六连板”后，000158回应：前三季度采购金额占比仅2.30%"
+    },
+    {
+     "title": "The rise of the populist right is not a mystery",
+     "link": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 05:01:15 GMT",
+     "summary": "After 10 years, a prominent populist right may be better understood as the norm rather than a blip",
+     "source": "Financial Times",
+     "zh": "The rise of the populist right is not a mystery"
+    },
+    {
+     "title": "Suffer more to savour more",
+     "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 05:00:57 GMT",
+     "summary": "The case for winter and other hardships",
+     "source": "Financial Times",
+     "zh": "Suffer more to savour more"
+    },
+    {
+     "title": "Investing after Buffett",
+     "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+     "pubDate": "Sat, 05 Dec 2026 05:00:56 GMT",
+     "summary": "Value still matters in an era of frothy technology stocks and social media hype",
+     "source": "Financial Times",
+     "zh": "Investing after Buffett"
     },
     {
      "title": "股价巨震，中国创新药闯全球试验生死关",
@@ -2369,14 +2401,6 @@
      "zh": "斥资84亿元跨界并购，豪威集团也想“站在光里”"
     },
     {
-     "title": "面对面答疑解惑 重庆这场宣讲给企业送政策“干货”",
-     "link": "http://www.eeo.com.cn/2026/1205/1114113.shtml",
-     "pubDate": "Sat, 05 Dec 2026 11:26:16 +0800",
-     "summary": "第1眼TV-华龙网讯（记者 李舒）12月4日，市工商联与市财政局联合市发改委、市经济信息委开展科技创新、人工智能与工业产业发展政策宣讲活动，50余名市场主体代表到场参会。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/E52AC33C4698D558AE70F392822B1F2C.jpg\" alt=\"宣讲活动现场。市工商联供图\" data-title=\"宣讲活动现场。市工商联供图\" data-target=\"2129046023556313090\" data-origin=...",
-     "source": "经济观察网",
-     "zh": "面对面答疑解惑 重庆这场宣讲给企业送政策“干货”"
-    },
-    {
      "title": "八大券商看市：修复窗口打开 一手科技一手红利",
      "link": "https://stock.eastmoney.com/news/11791,202612053948391797.html",
      "pubDate": "Sat, 05 Dec 2026 11:19:36 +0800",
@@ -2455,30 +2479,6 @@
      "summary": "在全球金融市场因人工智能交易剧烈波动之际，英国蓝筹股指富时100指数一度突破11,000点大关，以防御型配置和强劲股息回报成为全球资金的避风港。 周五，受能源巨头、银行及必需消费品板块推动， 英国富时100指数盘中首次触及11,021.58点的历史峰值，最终收涨0.5%至10,976.26点，刷新收盘纪录 。 今年以来该指数累计涨幅已超过10%，跑赢标普500指数、纳斯达克100指数以及德国和法国主要股指。 与英股的稳健走势相反，周五美国科技股遭遇新一轮抛售。 华尔街见闻提及 ，英伟达推迟原本应在周五提交的10-Q季报，其股价随即走低。这一消息与 OpenAI第四季度营收落后内部目标的报道 相",
      "source": "华尔街见闻",
      "zh": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高"
-    },
-    {
-     "title": "2027见闻历，财经人的桌面必备“神历”",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Sat, 05 Dec 2026 09:44:19 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
-     "title": "加速暴跌！比特币跌破4.5万美元，重创“币圈老钱”与“股市新钱”",
-     "link": "https://wallstreetcn.com/articles/3787417",
-     "pubDate": "Sat, 05 Dec 2026 09:34:55 +0800",
-     "summary": "对人工智能与量子计算威胁加密安全性的担忧持续发酵，推动比特币价格加速下挫。 周五比特币暴跌超10%，周六亚太时段跌势不减，继续跳水逾12%，两日接连跌破5万美元与4.5万美元关口，一度下探至41,679美元的近三年低点。 本轮剧烈抛售在加密货币市场引发连锁反应。 比特币总市值跌破1万亿美元，整个加密货币市场总市值亦在两年来首次失守2万亿美元大关。 过去24小时内，全网共有32亿美元看涨头寸遭到强制平仓，而全市场比特币的账面浮亏自2023年1月以来首次超过账面浮盈。 这一轮暴跌对两类核心投资群体均造成了沉重打击。 一方面 ，推动加密货币走向主流的美国现货比特币ETF持仓已深陷亏损，整体价值较预估",
-     "source": "华尔街见闻",
-     "zh": "加速暴跌！比特币跌破4.5万美元，重创“币圈老钱”与“股市新钱”"
-    },
-    {
-     "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
-     "link": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 20:30:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg"
     }
    ]
   },

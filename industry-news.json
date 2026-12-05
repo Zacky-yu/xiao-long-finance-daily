@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/5 13:51:56",
+ "generated_at": "2026/12/5 14:12:25",
  "recent_days": 7,
  "industries": [
   {
@@ -841,14 +841,6 @@
    "total": 9,
    "items": [
     {
-     "title": "Putting two and two together",
-     "link": "https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together/",
-     "pubDate": "Sat, 05 Dec 2026 05:00:00 +0000",
-     "summary": "Every major PV manufacturer has invested in perovskite tandems in one form or another, and while the technology is widely seen as having a role to play in the future of PV, widespread commercial application seems to remain perpetually just out of reach. Adopting a \"four terminal\" approach, depositin",
-     "source": "pv magazine",
-     "zh": "Putting two and two together"
-    },
-    {
      "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
      "link": "https://cleantechnica.com/2026/12/04/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
      "pubDate": "Sat, 05 Dec 2026 04:21:11 +0000",
@@ -977,14 +969,6 @@
      "zh": "‘Multi-day’ energy storage startup Noon Energy deploys first commercial-scale ESS in California pilot"
     },
     {
-     "title": "South Korea to fund grid storage and solar in 2027 climate budget",
-     "link": "https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget/",
-     "pubDate": "Fri, 04 Dec 2026 13:45:00 +0000",
-     "summary": "The South Korean energy ministry says it will spend 15.8% more next year, with new money for transmission-side batteries, virtual transmission lines, factory-roof solar and 1,500 community solar villages. The post South Korea to fund grid storage and solar in 2027 climate budget appeared first on pv",
-     "source": "pv magazine",
-     "zh": "South Korea to fund grid storage and solar in 2027 climate budget"
-    },
-    {
      "title": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center",
      "link": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
      "pubDate": "Fri, 04 Dec 2026 08:32:04 -0500",
@@ -999,38 +983,6 @@
      "summary": "Canadian Solar has reported a net loss attributable to shareholders of US$321 million in the third quarter of 2026.",
      "source": "PV Tech",
      "zh": "Canadian Solar Q3 solar module shipments fall 31%"
-    },
-    {
-     "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
-     "link": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/",
-     "pubDate": "Fri, 04 Dec 2026 12:34:47 +0000",
-     "summary": "The project combines four-hour energy storage with grid-forming capabilities and an electrolyte leasing model to reduce upfront investment costs. The post China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant"
-    },
-    {
-     "title": "Chinese PV Industry Brief: Power giants advance 14.24 GW of solar module procurement",
-     "link": "https://www.pv-magazine.com/2026/12/04/chinese-pv-industry-brief-power-giants-advance-14-24-gw-of-solar-module-procurement/",
-     "pubDate": "Fri, 04 Dec 2026 12:14:48 +0000",
-     "summary": "CHN Energy has launched supplier prequalification for 6 GW of solar modules, while China Three Gorges and China Longyuan Power have shortlisted suppliers for 5.24 GW and 3 GW of modules, respectively. The three procurement programs total 14.24 GW, with increasing emphasis on high-efficiency modules.",
-     "source": "pv magazine",
-     "zh": "Chinese PV Industry Brief: Power giants advance 14.24 GW of solar module procurement"
-    },
-    {
-     "title": "The Hydrogen Stream: HydrogenPro files for bankruptcy",
-     "link": "https://www.pv-magazine.com/2026/12/04/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy/",
-     "pubDate": "Fri, 04 Dec 2026 12:06:40 +0000",
-     "summary": "In other news, Orica and HD Hydrogen have secured financing, and Azerbaijan could start exporting green hydrogen in 2036. Researchers have identified potential underground hydrogen storage capacity in Sicily, while construction has begun on MadoquaPower2X’s 500 MW hydrogen and ammonia project in Por",
-     "source": "pv magazine",
-     "zh": "The Hydrogen Stream: HydrogenPro files for bankruptcy"
-    },
-    {
-     "title": "TotalEnergies closes purchase of Shell’s Dutch solar and wind parks",
-     "link": "https://www.pv-magazine.com/2026/12/04/totalenergies-closes-purchase-of-shells-dutch-solar-and-wind-parks/",
-     "pubDate": "Fri, 04 Dec 2026 12:05:00 +0000",
-     "summary": "TotalEnergies has taken over solar and wind assets in the Netherlands from Shell. The post TotalEnergies closes purchase of Shell’s Dutch solar and wind parks appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "TotalEnergies closes purchase of Shell’s Dutch solar and wind parks"
     },
     {
      "title": "Zelestra secures US$754 million green financing for 489MW Texas solar portfolio",
@@ -1079,6 +1031,54 @@
      "summary": "The Philippines now has its “first comprehensive rules” for energy storage in the electric power industry, governing licensing, connection, remuneration and operation.",
      "source": "Energy Storage News",
      "zh": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030"
+    },
+    {
+     "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
+     "link": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
+     "pubDate": "Fri, 04 Dec 2026 01:34:19 +0000",
+     "summary": "An industry panel at an event in Shanghai this week agreed solid-state transformer (SST) technology is already moving from the technical validation stage to early adoption in data centre power systems.",
+     "source": "Energy Storage News",
+     "zh": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears"
+    },
+    {
+     "title": "New permitting reform law could boost geothermal power plants",
+     "link": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+     "pubDate": "Thu, 03 Dec 2026 17:00:00 -0500",
+     "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country. But developers still face major hurdles when it comes to building next-generation projects that supply carbon-free power around the clock. On",
+     "source": "Canary Media",
+     "zh": "New permitting reform law could boost geothermal power plants"
+    },
+    {
+     "title": "How America’s solar industry is reacting as big new tariffs set in",
+     "link": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+     "pubDate": "Thu, 03 Dec 2026 17:00:00 -0500",
+     "summary": "Friday kicks off a new era for the U.S. solar market. Trade protections known as Section 232 tariffs are taking effect, enforcing price floors for imported solar panels and their key precursor materials — plus an additional 15% tariff in most cases. The U.S. has raised the price of solar imports goi",
+     "source": "Canary Media",
+     "zh": "How America’s solar industry is reacting as big new tariffs set in"
+    },
+    {
+     "title": "Why are California regulators rubber-stamping utility rate hikes?",
+     "link": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
+     "pubDate": "Thu, 03 Dec 2026 13:00:00 -0500",
+     "summary": "Welcome to this week’s California Wire. I hope you all had a pleasant Thanksgiving. Now it’s time to return to a less pleasant, but unavoidable, topic: California’s ongoing electricity crisis. Gov.-elect Xavier Becerra has pledged to freeze utility rates and aggressively polic e rising utility costs",
+     "source": "Canary Media",
+     "zh": "Why are California regulators rubber-stamping utility rate hikes?"
+    },
+    {
+     "title": "What the permitting reform bill could do for renewable energy",
+     "link": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/",
+     "pubDate": "Thu, 03 Dec 2026 12:58:59 -0500",
+     "summary": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
+     "source": "Utility Dive",
+     "zh": "What the permitting reform bill could do for renewable energy"
+    },
+    {
+     "title": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
+     "link": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
+     "pubDate": "Thu, 03 Dec 2026 15:35:06 +0000",
+     "summary": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.",
+     "source": "Energy Storage News",
+     "zh": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition"
     }
    ]
   },
@@ -1289,6 +1289,14 @@
    "total": 6,
    "items": [
     {
+     "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+     "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+     "pubDate": "Sat, 05 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
+    },
+    {
      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
      "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
@@ -1417,14 +1425,6 @@
      "zh": "APOD: 2026 December 4 – Northern Mercury from BepiColombo"
     },
     {
-     "title": "Major Storm Soaks Southern California",
-     "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-     "pubDate": "Fri, 04 Dec 2026 05:01:00 +0000",
-     "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-     "source": "NASA",
-     "zh": "Major Storm Soaks Southern California"
-    },
-    {
      "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
      "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
      "pubDate": "Fri, 04 Dec 2026 01:38:38 +0000",
@@ -1536,6 +1536,14 @@
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+     "pubDate": "Sat, 05 Dec 2026 11:21:09 +0530",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,",
+     "source": "The Hacker News",
+     "zh": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation"
+    },
     {
      "title": "G.SKILL website hacked to distribute malware in software downloads",
      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -1705,14 +1713,6 @@
      "zh": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
     },
     {
-     "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-     "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-     "pubDate": "Fri, 04 Dec 2026 12:56:58 +0530",
-     "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five o",
-     "source": "The Hacker News",
-     "zh": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets"
-    },
-    {
      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
      "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
      "pubDate": "Thu, 03 Dec 2026 22:51:31 GMT",
@@ -1744,6 +1744,70 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "他写了无数硬核畅销书，但最爱的是观鸟│ 专访贾雷德·戴蒙德",
+     "link": "https://www.huxiu.com/article/4911143.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 14:02:11 +0800",
+     "summary": "本文来自微信公众号： 新周刊 ，作者：朱人奉，编辑：詹腾宇，原文标题：《他写了无数硬核畅销书，但最爱的是观鸟 │ 专访贾雷德·戴蒙德》 贾雷德·戴蒙德有很多身份，如生理学家、演化生物学家、生物地理学家、环境史学家、科普作家等，横跨多个学科领域。他研究枪炮、病菌、钢铁、人类、国家、君王等背后的宏大历史，更深深沉迷于鸟类。可以说，先有观鸟者戴蒙德，才有大学者戴蒙德。 今年89岁的贾雷德·戴蒙德出了本新书，初看上去，老爷子又跨界了。 这位闻名世界的演化生物学家、历史学家和作家，写了一本题为《财阀、先知、主帅与君王》的作品，讨论政治首脑、生物学家、商业巨子、宗教先知和体育主帅的成与败。 因为他横跨的学",
+     "source": "虎嗅",
+     "zh": "他写了无数硬核畅销书，但最爱的是观鸟│ 专访贾雷德·戴蒙德"
+    },
+    {
+     "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+     "link": "https://www.wired.com/story/hungryroot-promo-code/",
+     "pubDate": "Sat, 05 Dec 2026 06:00:00 +0000",
+     "summary": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+     "source": "WIRED",
+     "zh": "Hungryroot Coupon Codes: 30% Off This December 2026"
+    },
+    {
+     "title": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？",
+     "link": "https://www.huxiu.com/article/4911139.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 13:58:35 +0800",
+     "summary": "本文来自微信公众号： 反熵 ，作者：司马大大 当全球众多卫星互联网运营商还在为每一颗卫星的成功入轨而庆祝时，马斯克已经准备主动淘汰近千颗在轨卫星。 12月1日，SpaceX旗下星链（Starlink）宣布，由于提高了内部安全标准，计划对约1000颗卫星实施受控离轨，使其在重返大气层的过程中烧毁。这相当于目前星链在轨卫星总量的近十分之一。 就在几天前，美国联邦通信委员会（FCC）附条件批准SpaceX部署最多100万颗太空算力卫星，用于建设名为Starmind（星脑）的太空数据中心星座。 相比百万颗卫星的扩张计划，这次主动退役或许更值得星链的竞争对手警惕。扩张体现了一个星座的规模雄心，敢于主动淘",
+     "source": "虎嗅",
+     "zh": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？"
+    },
+    {
+     "title": "用了AI 之后，我变得不幸福了",
+     "link": "https://www.huxiu.com/article/4911142.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 13:58:05 +0800",
+     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《用了 AI 之后，我变得不幸福了》 AI越来越强了，但年轻人对自己的能力，却越来越没有信心了。 我确实怀念自己写代码的日子，但现在已经没有回头路了，历史的车轮就是这样滚滚向前的。 这句话来自一位普通的Claude用户。在Anthropic最新发布的《幸福感与AI使用》研究报告里，研究员给这句话打上了一个「认命感」的标签，表示不那么幸福。 图｜https://www.anthropic.com/research/wellbeing-ai-use 今年三月，Anthropic邀请了约2000名Claude用户，用自家的AI访谈工",
+     "source": "虎嗅",
+     "zh": "用了AI 之后，我变得不幸福了"
+    },
+    {
+     "title": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收",
+     "link": "https://www.huxiu.com/article/4911141.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 13:58:05 +0800",
+     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：鲍奕龙 在预期明年进行IPO之前，OpenAI正将战略重心从扩大用户规模转向短期营收增长，要求全体员工在推进项目前直接评估其对营收的贡献。 12月4日，据彭博援引OpenAI发给员工的备忘录，OpenAI总裁Greg Brockman表示，公司将在上市前夕放弃以用户数量作为核心考核指标，转而将“时间折现营收”（time-discounted revenue）确立为新的“北极星”指标。 该指标通常用于衡量未来营收的现值，标志着这家ChatGPT开发商在财务纪律上的重大转向。 受季度营收不及预期及战略调整消息的影响，周五全球人工智能概念股出现下跌。华尔街见",
+     "source": "虎嗅",
+     "zh": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收"
+    },
+    {
+     "title": "英伟达大跌，官宣10-Q报告延迟，称内控存在重大缺陷",
+     "link": "https://www.huxiu.com/article/4911140.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 13:57:47 +0800",
+     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：杨宸，原文标题：《英伟达大跌！官宣10-Q报告延迟，称内控存在重大缺陷》 英伟达股价周五大幅下挫，收跌7.8%，盘后继续跌近3%。季度10-Q推迟提交，加上OpenAI营收增长落后于内部目标，令市场对英伟达的信息披露以及AI行业增长前景产生新的担忧。 周五美股盘后，英伟达官宣，在近期听证会后重新审查信息披露事项，推迟递交季度性10-Q报告，内部控制存在重大缺陷；董事会就利益冲突问题调查CEO黄仁勋，同时调查前执行副总裁Ajay Puri与超微电脑一名前销售主管的关系，英伟达盘后继续跌2.9%。 此前已有媒体报道英伟达推迟递交季度性10-Q报告，导致英伟",
+     "source": "虎嗅",
+     "zh": "英伟达大跌，官宣10-Q报告延迟，称内控存在重大缺陷"
+    },
+    {
+     "title": "巴西游戏接入Pix后回款要T+3，本地支付渠道该怎么选？",
+     "link": "https://www.baijing.cn/question/639179",
+     "pubDate": "Sat, 05 Dec 2026 05:48:53 +0000",
+     "summary": "我们做休闲手游，拉美区刚起量，巴西占七成流水，团队8人。上个月接了Pix和Boleto，Pix回款T+3还算能接受，Boleto要T+7到T+10，墨西哥OXXO线下付款的回款周期更长，现金流压得难受。现在纠结的是：巴西本地支付渠道是继续用聚合服务商，还是直连Pix走银行通道？直连听说结算更快但对接和维护成本高，我们没本地主体。想请有巴西游戏支付落地经验的朋友给个判断标准：月流水到什么量级、团队配几个人，才值得从聚合切直连？",
+     "source": "白鲸出海",
+     "zh": "巴西游戏接入Pix后回款要T+3，本地支付渠道该怎么选？"
+    },
+    {
+     "title": "Pipedream Cybersecurity Incident",
+     "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+     "pubDate": "Sat, 05 Dec 2026 05:43:42 +0000",
+     "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Pipedream Cybersecurity Incident"
+    },
     {
      "title": "253 页闭门问询笔录公开：英伟达黄仁勋说了 138 次“我不记得了”、122 次“我不知道”",
      "link": "https://www.ithome.com/1/037/386.htm",
@@ -1796,17 +1860,9 @@
      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
      "link": "https://bspicesim.com/",
      "pubDate": "Sat, 05 Dec 2026 04:52:49 +0000",
-     "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 10 # Comments: 1",
      "source": "Hacker News",
      "zh": "BetterSPICE is a free, open-source SPICE circuit simulator"
-    },
-    {
-     "title": "如何用极端叙事换来第二次机会？",
-     "link": "https://www.huxiu.com/article/4911135.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 12:43:29 +0800",
-     "summary": "本文来自微信公众号： 肖小跑 ，作者：肖小跑，题图来自：AI生成 一 《Now You Can See Everything》这部关于 Elizabeth Holmes 的纪录片被高赞高评分。我还没看，但读了很多影评，确实很震撼。打算去电影院认真吃细糠。 算算时间，Elizabeth Holmes 是2023 年入狱的，减刑之后2030 年初正式刑满。到今年，服刑的日子其实已经过了一大半，而且听说明年下半年就可以转到&ldquo;半途之家&rdquo; （Halfway House） 。 这部神奇的纪录片剖析了这位女版乔布斯惊人的表演型人格。按照目前烘托的气氛，我盲猜她大概率能重出江湖，甚至还",
-     "source": "虎嗅",
-     "zh": "如何用极端叙事换来第二次机会？"
     },
     {
      "title": "澳新市场备货周转被尾程时效拖住，海外仓压货三个月该不该改小批量多频次？",
@@ -1820,7 +1876,7 @@
      "title": "What broke when I enabled PQC for Git and SSH",
      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
      "pubDate": "Sat, 05 Dec 2026 04:34:53 +0000",
-     "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 13 # Comments: 1",
+     "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 23 # Comments: 1",
      "source": "Hacker News",
      "zh": "What broke when I enabled PQC for Git and SSH"
     },
@@ -1857,38 +1913,6 @@
      "zh": "《GTA 6》开发档案入藏法国国家图书馆"
     },
     {
-     "title": "GTA6不够好玩就对了",
-     "link": "https://www.huxiu.com/article/4911134.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 12:13:04 +0800",
-     "summary": "本文来自微信公众号： 半佛仙人 ，作者：橙子 半佛 1 周末不卷，随便写点。 结束了过去2周的沉迷GTA6，大概70小时，为什么不写具体数字，因为具体数字直接写出来过于GTA。 游戏牛么？ 牛。 剧情好玩么？ 那感觉还是GTA5更爽。 期待以后更新的线上模式么？ 太期待了，就指着这个活了。 就在这个时候，我突然意识到了一件非常恐怖的事情。 或许这正是R星想要的效果。 【让我期待线上模式】 为什么恐怖。 因为GTA5太经典了，经典到我在PS3、PS4、PS5、Xbox 360、Xbox One X以及PC（Steam和epic都有）上都玩过。 可以说，GTA在我这属于白噪音了都。 只要换游戏机，",
-     "source": "虎嗅",
-     "zh": "GTA6不够好玩就对了"
-    },
-    {
-     "title": "从罗振宇到李一舟，AI为什么杀不死知识付费？",
-     "link": "https://www.huxiu.com/article/4911133.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 12:09:16 +0800",
-     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 2016年，如果你是一个三十岁左右、有些事业心的年轻人，你大概率听说过几个词：认知升级、底层逻辑、终身学习、时间的朋友。 那时候，罗振宇教人理解趋势，吴晓波教人理解商业，刘润教人理解底层逻辑，樊登帮人用一个小时读完一本书。他们的生意虽然各有不同，却建立在一个共同的时代信念之上：人与人之间最大的差距是认知差距，而认知差距可以通过学习来弥补。 十年过去，一个有些戏剧性的场景出现了。当年教我们如何面对技术革命的人，如今自己也站在了一场技术革命面前。更有意思的是，我们甚至可以打开AI，让它解释为什么知识付费会被AI冲击。 12月4日，雷科技在36氪发",
-     "source": "虎嗅",
-     "zh": "从罗振宇到李一舟，AI为什么杀不死知识付费？"
-    },
-    {
-     "title": "AI短剧拍着拍着，拍成了字节的连续剧？",
-     "link": "https://www.huxiu.com/article/4910752.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 12:05:00 +0800",
-     "summary": "AI短剧火了，人人都能拍。但钱其实很难赚，平台分账方式复杂还随时能变，播放量和收入缩水得飞快。买IP、买算力、买流量，字节跳动从头到尾都能收钱，分账规则还是字节说了算。字节宇宙膨胀，门票、参赛资格、广告、奖金全是自家定，AI短剧看起来是全民机会，实际只剩平台在收割。",
-     "source": "虎嗅",
-     "zh": "AI短剧拍着拍着，拍成了字节的连续剧？"
-    },
-    {
-     "title": "是什么把12岁小孩哥变成街头恶霸？",
-     "link": "https://www.huxiu.com/article/4909889.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 12:00:00 +0800",
-     "summary": "出品 | 虎嗅青年文化组 作者 | 阿珂可 编辑 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 世界承平日久，以至于人们总是调侃全球流氓的落寞。 日本黑帮是中国网民最熟悉的调侃，地球另一端的英国也是这样，在很长一段时间，当地人都在网络论坛这样讨论： 老派足球流氓似乎正在逐渐消失。 有的人说，现在的球赛比以往安静得多。场地周边，再也很少见到那些穿着石头岛夹克、踩着板鞋的街头硬汉。 但话还是说早了。 在日本，年轻而潦倒的罪犯通过Telegram汇聚一起进行暗黑犯罪，黑帮成员在远程遥控指挥",
-     "source": "虎嗅",
-     "zh": "是什么把12岁小孩哥变成街头恶霸？"
-    },
-    {
      "title": "时代悲歌？月活连涨三个季度，QQ为何还是活成了“贴吧”",
      "link": "https://www.tmtpost.com/8229497.html",
      "pubDate": "Sat, 05 Dec 2026 11:55:24 +0800",
@@ -1903,14 +1927,6 @@
      "summary": "我们做面向欧洲中小企业的 B2B SaaS 排班工具，团队 18 人，德国和法国客户占七成，刚进入起量阶段，月投放预算约 3 万欧元。最近一次规则变化后，两家德国客户在续约时要求我们补充数据跨境传输的 DPA 条款和子处理者清单，还追问数据存储是否落在欧盟境内。我们目前用 AWS 法兰克福节点，但部分日志和客服工单会同步到内部系统。已经找外部律师改过一版 DPA，也上线了子处理者公示页，但客户法务仍卡在“数据出境合法性”这一条，续约拖了六周没签。想直接问：这种规模下，是该把全部数据处理链迁到欧盟境内，还是靠标准合同条款加补充措施就能过审？判断标准到底看客户类型还是数据敏感度？",
      "source": "白鲸出海",
      "zh": "GDPR 数据跨境新规后，欧洲 SaaS 客户续约卡在 DPA 上怎么办？"
-    },
-    {
-     "title": "哥伦比亚末端派送时效波动大，三人小团队该怎么排期？",
-     "link": "https://www.baijing.cn/question/639173",
-     "pubDate": "Sat, 05 Dec 2026 03:27:41 +0000",
-     "summary": "我们在哥伦比亚做COD小包，主要发波哥大和麦德林，日均出单400票左右，物流团队就3个人，其中1人还要兼管客服。最近一个月末端派送时效从平均4天拉到7天以上，波哥大城区妥投率掉了约11个点，买家催单和拒收同时变多。已经试过换用当地两家末端合作方、把偏远邮编单独切出来加收运费，但人手只够每天盯一次轨迹，异常件积压到第三天才有人跟进。现在卡在排期上：是先加人专门做异常件跟踪，还是把派送商按区域拆开分别考核？想听听同规模团队实际怎么分配人力。",
-     "source": "白鲸出海",
-     "zh": "哥伦比亚末端派送时效波动大，三人小团队该怎么排期？"
     },
     {
      "title": "无人再爱比特币",
@@ -1956,7 +1972,7 @@
      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
      "pubDate": "Sat, 05 Dec 2026 01:56:13 +0000",
-     "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 135 # Comments: 78",
+     "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 144 # Comments: 79",
      "source": "Hacker News",
      "zh": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
     },
@@ -1967,22 +1983,6 @@
      "summary": "Steve Kopack / NBC News : The House Foreign Affairs Committee says Jensen Huang &ldquo;claims to lack basic knowledge of Megaspeed&rdquo; and refuses to repeat previous denials of AI chip smuggling &nbsp; &mdash;&nbsp; House members on Friday released a 253-page transcript of the Nvidia CEO's closed",
      "source": "Techmeme",
      "zh": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)"
-    },
-    {
-     "title": "Tinybrowser: A browser running directly in the browser",
-     "link": "https://tinybrowser.ericc.ch/",
-     "pubDate": "Sat, 05 Dec 2026 01:48:41 +0000",
-     "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 72 # Comments: 38",
-     "source": "Hacker News",
-     "zh": "Tinybrowser: A browser running directly in the browser"
-    },
-    {
-     "title": "Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump (Bloomberg)",
-     "link": "https://www.techmeme.com/261204/p45#a261204p45",
-     "pubDate": "Fri, 04 Dec 2026 20:36:04 -0500",
-     "summary": "Bloomberg : Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump &nbsp; &mdash;&nbsp; Nvidia Corp. Chief Executive Officer Jensen Huang claimed to lack knowledge about a key corporate client a",
-     "source": "Techmeme",
-     "zh": "Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump (Bloomberg)"
     }
    ]
   },
@@ -2241,6 +2241,46 @@
    "total": 13,
    "items": [
     {
+     "title": "上海市经济信息化委调研张江人工智能小镇",
+     "link": "https://finance.eastmoney.com/news/1360,202612053948411085.html",
+     "pubDate": "Sat, 05 Dec 2026 13:52:00 +0800",
+     "summary": "据上海经信委消息，12月4日，上海市经济信息化委副主任潘焱赴张江 人工智能 小镇调研，实地了解张江 人工智能 小镇生态建设和入驻企业发展情况，加强企业服务。 座谈会上，张江 人工智能 创新小镇生态服务公司介绍了小镇整体建设情况、入驻企业及生态活动。高瓴资本介绍了联动投资与生态建设的创新服务模式。影眸科技、芯星元、光年触达等企业先后介绍了自身业务及公司发展情况，在张江人工智能小镇发展的案例故事。 下一步，上海市经济信息化委将持续推动模型、算力、语料向相关行业企业开放共享，推动更多人工智能技术场景应用，打造人工智能产业生态高地。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "上海市经济信息化委调研张江人工智能小镇"
+    },
+    {
+     "title": "瑞银中国杨德行: 国际投资者对中国资产的关注持续升温 科技、先进制造业等值得长期关注",
+     "link": "https://finance.eastmoney.com/news/1352,202612053948410637.html",
+     "pubDate": "Sat, 05 Dec 2026 13:47:55 +0800",
+     "summary": "瑞士 银行 （中国）有限公司(简称“瑞银中国”）行长杨德行今日在第11届新金融论坛上表示，投资中国正在从“是否配置”转向“如何精准配置”，国际投资者对中国资产的关注持续升温，全球投资者正从依赖单一市场、币种或资产类别，转向更均衡的全球组合。 他表示，中国的独特优势在于能把技术创新转化为实际应用，并借助深厚的产业基础实现规模化发展。值得长期关注的包括科技、先进制造业和具有全球竞争力的产业。 具体来看， 人工智能 产业链的自主创新、中国企业的全球化以及 供给侧 统一大市场 建设中的结构性机会，都是值得研究的方向。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "瑞银中国杨德行: 国际投资者对中国资产的关注持续升温 科技、先进制造业等值得长期关注"
+    },
+    {
+     "title": "11月份中国仓储指数为51.4%，时隔三个月重回扩张区间",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948410366.html",
+     "pubDate": "Sat, 05 Dec 2026 13:37:45 +0800",
+     "summary": "据中国 物流 与采购联合会12月5日消息， 中国 物流 与采购联合会和中储发展股份有限公司联合调查的中国仓储指数，2026年11月份为51.4%，较上月回升1.6个百分点，时隔三个月重回扩张区间。 业务量指数、延伸业务量指数、设施利用率指数、平均库存周转次数指数、期末库存指数、企业员工指数等主要分项指数均有不同程度回升，显示受电商促销活动和年底赶工等因素带动，仓储业务活动明显活跃，商品周转效率提高，库存水平企稳回升，前期下行压力得到明显缓解，行业运行企稳向好。 仓储需求明显回升，设施利用率提高。 11月， 业务量指数为53% ，较上月回升3个百分点，升至扩张区间。分品种来看，电商促销带动消费需",
+     "source": "东方财富股票",
+     "zh": "11月份中国仓储指数为51.4%，时隔三个月重回扩张区间"
+    },
+    {
+     "title": "直言“蒸馏”两大隐忧！字节跳动：首次拆解AGI战略",
+     "link": "https://finance.eastmoney.com/news/1416,202612053948410870.html",
+     "pubDate": "Sat, 05 Dec 2026 13:36:11 +0800",
+     "summary": "过去数月，字节跳动在内部反复校准自身技术身位，对外则持续传递出对“蒸馏”（指借用更强外部模型产出的数据来训练自家模型）路线的明确拒绝——字节跳动创始人张一鸣曾在Seed部门全员会上为核心团队定下硬规矩： 不得依赖蒸馏外部前沿模型来快速拉升能力 ，即便短期处于追赶位置，也要“为长期目标牺牲一部分短期收益”。 12月4日，字节跳动公开了前一日在“2026字节跳动奖学金颁奖典礼”现场，字节跳动大模型后训练相关负责人朱文佳的分享，首次向外界系统拆解了这一战略抉择。 分享中，朱文佳坦言字节与海外顶尖实验室仍存在显著差距，明确放弃蒸馏这条短期见效的捷径，将 架构创新提效、全链路自研与持续推进Scaling",
+     "source": "东方财富股票",
+     "zh": "直言“蒸馏”两大隐忧！字节跳动：首次拆解AGI战略"
+    },
+    {
+     "title": "雷电微力一笔合同价格下调，预计减少净利润1673万元，公司前三季度陷亏损",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948410421.html",
+     "pubDate": "Sat, 05 Dec 2026 13:36:00 +0800",
+     "summary": "12月4日，成都 雷电微力 科技股份有限公司（301050.SZ，以下简称 雷电微力 ）披露《关于某产品合同价款调整的公告》。 公告显示， 公司近期与某客户签署合同补充协议，约定对以前年度签订的某产品相关销售合同价格予以调整，调减价款总额3405.63万元。根据企业会计准则，公司需对已确认的营业收入在本年度进行调整，经财务部门测算，本次调整预计调减公司当期营业收入3013.83万元，调减应收账款3405.63万元，影响当期净利润-1673.07万元。 雷电微力 提示，上述数据为公司财务部门基于现有信息作出的初步测算，未经会计师事务所审计，最终影响金额以公司正式披露的2026年年度报告为准。 公",
+     "source": "东方财富股票",
+     "zh": "雷电微力一笔合同价格下调，预计减少净利润1673万元，公司前三季度陷亏损"
+    },
+    {
      "title": "P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？",
      "link": "https://wallstreetcn.com/articles/3787425",
      "pubDate": "Sat, 05 Dec 2026 13:32:10 +0800",
@@ -2250,43 +2290,11 @@
     },
     {
      "title": "旺季超长待机！东南亚集运反常旺势延续数月 近洋班轮公司加码布局",
-     "link": "https://finance.eastmoney.com/news/11219,202612053948409874.html",
+     "link": "https://stock.eastmoney.com/news/11219,202612053948409874.html",
      "pubDate": "Sat, 05 Dec 2026 13:32:02 +0800",
-     "summary": "财联社12月5日讯（记者胡皓琼） 今年的东南亚集运市场，“ 旺 ”得很不寻常。 一位江苏的货代人士告诉财联社记者，“从八、九月份到现在，运价一直处于很高的水平，太反常了。当前进入了传统旺季阶段，再度支撑运价维持高位水平。” 财联社记者从货代 物流 公司方面进一步获悉，目前东南亚市场多条航线爆舱，包括华南至越南胡志明、马来西亚巴生、菲律宾马尼拉等，区域集运市场运费处于较高水平。 运去哪相关负责人告诉财联社记者，本轮爆舱除了传统旺季来临之外，还有诸多驱动因素。需求端， 美国关税政策之下，中国制造商将原料、半成品运往东南亚加工组装再出口，推高中国至东南亚的短程海运需求 ；供给端， 近两年新交付的集装",
+     "summary": "今年的东南亚集运市场，“ 旺 ”得很不寻常。 一位江苏的货代人士告诉财联社记者，“从八、九月份到现在，运价一直处于很高的水平，太反常了。当前进入了传统旺季阶段，再度支撑运价维持高位水平。” 财联社记者从货代 物流 公司方面进一步获悉，目前东南亚市场多条航线爆舱，包括华南至越南胡志明、马来西亚巴生、菲律宾马尼拉等，区域集运市场运费处于较高水平。 运去哪相关负责人告诉财联社记者，本轮爆舱除了传统旺季来临之外，还有诸多驱动因素。需求端， 美国关税政策之下，中国制造商将原料、半成品运往东南亚加工组装再出口，推高中国至东南亚的短程海运需求 ；供给端， 近两年新交付的集装箱船以远洋航线大型船舶为主，近洋 ",
      "source": "东方财富股票",
      "zh": "旺季超长待机！东南亚集运反常旺势延续数月 近洋班轮公司加码布局"
-    },
-    {
-     "title": "金山软件：雷军与求伯君终止投票同意安排",
-     "link": "https://finance.eastmoney.com/news/11223,202612053948409595.html",
-     "pubDate": "Sat, 05 Dec 2026 13:30:46 +0800",
-     "summary": "12月4日， 金山软件 在港交所公告，公司董事会获悉，雷军与求伯君于当日签订终止协议，此前双方订立的投票同意安排已被终止，终止后雷军持股约23.41%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "金山软件：雷军与求伯君终止投票同意安排"
-    },
-    {
-     "title": "第一百货上演“赛博风暴”，解锁全龄友好的AI消费图景",
-     "link": "https://finance.eastmoney.com/news/11219,202612053948409162.html",
-     "pubDate": "Sat, 05 Dec 2026 13:29:09 +0800",
-     "summary": "智能 机器人 列队登场，第一 百货 B馆梧桐厅变身“未来空间”。昨天， 百联股份 打造的“赛博时光机繁花奇遇季”主题活动启幕， “Cyber Storm 赛博风暴”限时快闪店 登陆第一 百货 ，通过 机器人 展演、科技产品体验、AI 互动娱乐等多元形式，呈现全龄友好、最潮银发、智慧生活的全 新消费 图景，集中展现 人工智能 技术与线下商业空间的创新融合成果。 12月4日至12月20日，第一 百货 梧桐厅变身“赛博空间”，主会场的15个展位引进CyboPal、宇树·易博特、极壳Hypershell等 近20个科技品牌 ，覆盖具身智能、外骨骼、 脑机接口 、 智能穿戴 、AI娱乐、AI学习办公等细",
-     "source": "东方财富股票",
-     "zh": "第一百货上演“赛博风暴”，解锁全龄友好的AI消费图景"
-    },
-    {
-     "title": "杨正华任湖南矿产集团党委书记",
-     "link": "https://finance.eastmoney.com/news/1416,202612053948409971.html",
-     "pubDate": "Sat, 05 Dec 2026 13:29:00 +0800",
-     "summary": "据湖南省矿产资源集团官网“领导团队”一栏最新显示，杨正华已任该集团党委书记。 杨正华，男，土家族，1971年1月生，在职大学学历，中共党员，此前任湖南农业集团党委副书记、副董事长、总经理。2026年9月，湖南省委组织部发布省委管理干部任前公示，杨正华被列为拟进一步使用人选。 12月5日，湖南矿产集团官方微信发布动态显示，近期该集团党委书记杨正华率队赴多家子公司开展实地调研。 来源：国资潇湘 （文章来源： 中国黄金 报）",
-     "source": "东方财富股票",
-     "zh": "杨正华任湖南矿产集团党委书记"
-    },
-    {
-     "title": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书",
-     "link": "https://finance.eastmoney.com/news/1959,202612053948410076.html",
-     "pubDate": "Sat, 05 Dec 2026 13:28:43 +0800",
-     "summary": "中新网12月5日电 据美联社、《华盛顿邮报》等美媒报道，美国总统特朗普4日宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。 此前报道，美国国会参议院2025年9月19日批准迈克尔·华尔兹出任美国常驻联合国代表。在当天的投票中，47票赞成、43票反对，投票结果基本按照党派划线。 （文章来源：中国新闻网）",
-     "source": "东方财富股票",
-     "zh": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书"
     },
     {
      "title": "从IMF总裁到欧央行行长，拉加德再添新身份",
@@ -2297,20 +2305,20 @@
      "zh": "从IMF总裁到欧央行行长，拉加德再添新身份"
     },
     {
-     "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
-     "link": "https://finance.eastmoney.com/news/11790,202612053948409436.html",
-     "pubDate": "Sat, 05 Dec 2026 13:25:49 +0800",
-     "summary": "中新网伦敦12月5日电 (记者欧阳开宇) 英国就业与 养老金 部(DWP)此前遭遇网络攻击，部分线上系统被迫下线。时隔一周后，该国国家 养老金 、子女抚养费线上服务于4日恢复运行， 养老金 抵免线上申请通道同步重启。此前两日，通用福利金线上平台已先行恢复。 本次事件波及数百万民众。目前英国国家 网络安全 中心、政府网络协调中心仍在持续调查，相关系统在确认安全后分批重启，初期部分服务或出现访问不稳定的情况。 官方强调，常规福利金和养老金发放照常进行，线下就业中心与电话服务保持正常办公时段。系统停运期间，官方暂未对民众未能按时线上报备或缺席预约作出处罚；随着线上平台恢复，相关工作要求重新生效。英方",
-     "source": "东方财富股票",
-     "zh": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查"
-    },
-    {
      "title": "特朗普宣布华尔兹出任白宫新闻秘书：他始终将美国置于首位",
      "link": "https://finance.eastmoney.com/news/1959,202612053948408733.html",
      "pubDate": "Sat, 05 Dec 2026 13:25:00 +0800",
      "summary": "美国总统特朗普4日宣布，美国常驻联合国代表 迈克尔·华尔兹将出任白宫新闻秘书 。 特朗普表示：“他削减了联合国预算数十亿美元，在世界舞台上取得了令人瞩目的成功，并始终将美国置于首位！迈克在各个层面都表现卓越，我坚信他将继卡罗琳·莱维特及其他杰出人士之后，成为一位真正伟大的新闻秘书。” 华尔兹现年52岁，军人出身，曾任国会众议员，是特朗普去年1月第二次出任总统以来的首个国家安全事务助理， 因卷入“群聊门”泄密事件，备受争议 。特朗普同年5月1日在社交媒体上宣布，提名华尔兹为美国常驻联合国代表，国家安全事务助理一职由国务卿鲁比奥代理。 去年3月24日，美国《 大西洋 》月刊总编辑杰弗里·戈德堡发文",
      "source": "东方财富资讯",
      "zh": "特朗普宣布华尔兹出任白宫新闻秘书：他始终将美国置于首位"
+    },
+    {
+     "title": "脑机接口手术重大进展！行业成果转化加速 多家上市公司透露布局情况",
+     "link": "https://stock.eastmoney.com/news/11134,202612053948408232.html",
+     "pubDate": "Sat, 05 Dec 2026 13:21:37 +0800",
+     "summary": "中国 脑机接口 的成果转化正在加速。 脑机接口 临床应用持续落地 脑机接口 （BCI）是大脑与外部设备之间的直接信息交互通路，作为生命科学和信息科学融合发展的前沿未来产业，是加快形成新质生产力、高水平赋能 新型工业化 的重要赛道。业内普遍将2026年视作脑机接口的“商业化元年”。 今年以来，国内脑机接口临床转化持续提速。 据中国科学报，日前，在华中科技大学附属同济 医院 ，一根“细若发丝”的国产电极送入董先生（化名）的大脑深部。这是由同济 医院 脑机接口研究院副院长、神经外科主任舒凯教授支持和指导，神经调控中心主任蒋伟主任医师团队完成的 华中地区首例国产闭环脑机接口脑起搏器植入手术 ，术后影像",
+     "source": "东方财富资讯",
+     "zh": "脑机接口手术重大进展！行业成果转化加速 多家上市公司透露布局情况"
     },
     {
      "title": "The rise of the populist right is not a mystery",
@@ -2409,28 +2417,12 @@
      "zh": "呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击"
     },
     {
-     "title": "加密市场继续暴跌：比特币价格一年腰斩 近24小时超52万人爆仓",
-     "link": "https://finance.eastmoney.com/news/1344,202612053948393648.html",
-     "pubDate": "Sat, 05 Dec 2026 12:00:26 +0800",
-     "summary": "加密货币市场再遭重挫，比特币价格过去一年已跌去超50%。 12月5日凌晨，比特币延续前一交易日跌势，接连跌破50000美元、45000美元关口，盘中一度下探至41666美元，创下2024年2月以来新低。ETH、SOL、狗狗币等加密货币亦集体下挫。 行情数据显示，截至发稿，比特币报44000美元左右，单日跌幅超13%，ETH报1387美元，单日跌幅超10%。过去一周，比特币累计下跌超26%，过去一个月累计下跌约45%。 据加密货币数据平台CoinGlass统计，最近24小时，全球共有52.54万人爆仓，全网爆仓金额约38.72亿美元，其中多单爆仓33.01亿美元，空单爆仓5.7亿美元。 若与20",
-     "source": "东方财富资讯",
-     "zh": "加密市场继续暴跌：比特币价格一年腰斩 近24小时超52万人爆仓"
-    },
-    {
      "title": "斥资84亿元跨界并购，豪威集团也想“站在光里”",
      "link": "http://www.eeo.com.cn/2026/1205/1114141.shtml",
      "pubDate": "Sat, 05 Dec 2026 11:45:48 +0800",
      "summary": "如本次并购最终落地，豪威集团的业务将由“感光”延伸至“发光”。但同时，豪威集团不仅要面对陌生的光通信客户生态，还要首次接管化合物半导体晶圆产线。",
      "source": "经济观察网",
      "zh": "斥资84亿元跨界并购，豪威集团也想“站在光里”"
-    },
-    {
-     "title": "八大券商看市：修复窗口打开 一手科技一手红利",
-     "link": "https://stock.eastmoney.com/news/11791,202612053948391797.html",
-     "pubDate": "Sat, 05 Dec 2026 11:19:36 +0800",
-     "summary": "随着国常会高规格部署资本市场稳市工作，“国家队”稳市、中央汇金类“平准基金”功能优化及充足流动性保障等信号持续强化，政策底进一步显性化。机构普遍认为，短期市场仍处震荡筑底或宽幅震荡阶段，但估值已回落至中长期配置区间，年末资金回补与超跌修复有望打开 12月窗口期。配置上，重合度较高的主线是“哑铃型”策略，一端聚焦超跌科技成长，另一端配置红利底仓。 国泰海通 证券 具备做多持续性 国常会的高规格表态表明稳定资本市场已经从监管行动上升至国家部署，也标志着市场干预从阻断流动性风险向尽快切断单边无序下跌和明确市场政策底线的转换。考虑到证监会会同央行协调安排上市公司回购增持再贷款、融资买入最低保证金比例调",
-     "source": "东方财富资讯",
-     "zh": "八大券商看市：修复窗口打开 一手科技一手红利"
     },
     {
      "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
@@ -2479,6 +2471,14 @@
      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
      "source": "MarketWatch",
      "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高",
+     "link": "https://wallstreetcn.com/articles/3787414",
+     "pubDate": "Sat, 05 Dec 2026 09:44:46 +0800",
+     "summary": "在全球金融市场因人工智能交易剧烈波动之际，英国蓝筹股指富时100指数一度突破11,000点大关，以防御型配置和强劲股息回报成为全球资金的避风港。 周五，受能源巨头、银行及必需消费品板块推动， 英国富时100指数盘中首次触及11,021.58点的历史峰值，最终收涨0.5%至10,976.26点，刷新收盘纪录 。 今年以来该指数累计涨幅已超过10%，跑赢标普500指数、纳斯达克100指数以及德国和法国主要股指。 与英股的稳健走势相反，周五美国科技股遭遇新一轮抛售。 华尔街见闻提及 ，英伟达推迟原本应在周五提交的10-Q季报，其股价随即走低。这一消息与 OpenAI第四季度营收落后内部目标的报道 相",
+     "source": "华尔街见闻",
+     "zh": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高"
     }
    ]
   },

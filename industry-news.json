@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 02:32:10",
+ "generated_at": "2026/12/6 02:54:26",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "pubDate": "Sat, 05 Dec 2026 18:51:03 +0000",
+     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+     "source": "TechCrunch AI",
+     "zh": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+    },
     {
      "title": "Jensen Huang does not recall",
      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
@@ -159,14 +167,6 @@
      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
      "source": "TechCrunch AI",
      "zh": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
-    },
-    {
-     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-     "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-     "pubDate": "Fri, 04 Dec 2026 18:52:15 +0000",
-     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-     "source": "TechCrunch AI",
-     "zh": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
     },
     {
      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
@@ -321,6 +321,14 @@
      "zh": "Teaching Robots to Read the Room"
     },
     {
+     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
+     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
+     "source": "SemiAnalysis",
+     "zh": "No Red Flags: Jensen Is Back, But Things Have Changed"
+    },
+    {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
      "pubDate": "Fri, 04 Dec 2026 18:00:59 +0000",
@@ -449,6 +457,14 @@
      "zh": "芯片行业周回顾"
     },
     {
+     "title": "The Everything Store Now Sells Annapurna Silicon",
+     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
+     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
+     "source": "SemiAnalysis",
+     "zh": "The Everything Store Now Sells Annapurna Silicon"
+    },
+    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -479,22 +495,6 @@
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
-    },
-    {
-     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
-     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
-     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
-     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
-     "source": "SemiWiki",
-     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
-    },
-    {
-     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
-     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
-     "pubDate": "Thu, 03 Dec 2026 14:00:15 +0000",
-     "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
-     "source": "SemiWiki",
-     "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
     }
    ]
   },
@@ -1289,6 +1289,14 @@
    "total": 6,
    "items": [
     {
+     "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
+     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO"
+    },
+    {
      "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
      "pubDate": "Sat, 05 Dec 2026 15:50:33 +0000",
@@ -1321,14 +1329,6 @@
      "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
     },
     {
-     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
-     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
-    },
-    {
      "title": "Sols 5091-5096: The Little Camera That Could",
      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
      "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
@@ -1348,7 +1348,7 @@
      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
      "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
      "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
-     "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC), before tilting into a northeasterly trajectory and accelerating to more than 20 times the speed of sound, powering its payloads to their destination orbits. Along with the tw",
+     "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
     },
@@ -1359,14 +1359,6 @@
      "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous"
-    },
-    {
-     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
-     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
     },
     {
      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
@@ -1441,14 +1433,6 @@
      "zh": "ICON is Producing and Selling Simulated Moon Dust"
     },
     {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
-    },
-    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1497,22 +1481,6 @@
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
-     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
-     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
-    },
-    {
-     "title": "Latitude advances Zephyr second stage from factory to test stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
-     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Latitude advances Zephyr second stage from factory to test stand"
-    },
-    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1527,6 +1495,30 @@
      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
      "source": "SpaceNews",
      "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
+    },
+    {
+     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
+     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
+     "source": "Spaceflight Now",
+     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
+    },
+    {
+     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
+     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
+     "source": "SpaceNews",
+     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
+    },
+    {
+     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
+     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
     }
    ]
   },
@@ -1536,6 +1528,14 @@
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+     "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+     "pubDate": "Sat, 05 Dec 2026 18:48:22 +0000",
+     "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+     "source": "SecurityWeek",
+     "zh": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead"
+    },
     {
      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
@@ -1705,14 +1705,6 @@
      "zh": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure"
     },
     {
-     "title": "UK Advances Targeted Ransomware Payment Ban",
-     "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-     "pubDate": "Fri, 04 Dec 2026 10:42:06 +0000",
-     "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
-     "source": "SecurityWeek",
-     "zh": "UK Advances Targeted Ransomware Payment Ban"
-    },
-    {
      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
      "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
      "pubDate": "Thu, 03 Dec 2026 22:51:31 GMT",
@@ -1756,7 +1748,7 @@
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
      "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
-     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 165 # Comments: 130",
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 226 # Comments: 177",
      "source": "Hacker News",
      "zh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
     },
@@ -1764,7 +1756,7 @@
      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
      "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
      "pubDate": "Sat, 05 Dec 2026 17:09:04 +0000",
-     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 28 # Comments: 0",
      "source": "Hacker News",
      "zh": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote"
     },
@@ -1828,7 +1820,7 @@
      "title": "Mistral Vibe: The coding agent for chonky codebases",
      "link": "https://mistral.ai/products/vibe/",
      "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
-     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 107 # Comments: 36",
+     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 120 # Comments: 43",
      "source": "Hacker News",
      "zh": "Mistral Vibe: The coding agent for chonky codebases"
     },
@@ -1836,7 +1828,7 @@
      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
      "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
      "pubDate": "Sat, 05 Dec 2026 15:34:07 +0000",
-     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 49 # Comments: 9",
+     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 53 # Comments: 9",
      "source": "Hacker News",
      "zh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
     },
@@ -1900,7 +1892,7 @@
      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
      "pubDate": "Sat, 05 Dec 2026 14:34:08 +0000",
-     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 101 # Comments: 28",
+     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 106 # Comments: 29",
      "source": "Hacker News",
      "zh": "Exercise may increase muscle size primarily by reducing protein breakdown"
     },
@@ -1908,7 +1900,7 @@
      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
      "pubDate": "Sat, 05 Dec 2026 14:23:49 +0000",
-     "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 39 # Comments: 7",
+     "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 46 # Comments: 8",
      "source": "Hacker News",
      "zh": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
     },
@@ -1993,6 +1985,22 @@
    "total": 7,
    "items": [
     {
+     "title": "6 products and services Microsoft discontinued in 2026",
+     "link": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/",
+     "pubDate": "Sat, 05 Dec 2026 18:45:00 +0000",
+     "summary": "Publisher, Windows 11 SE and the 2TB Xbox Series X all reached the end of the line this year.",
+     "source": "Engadget",
+     "zh": "6 products and services Microsoft discontinued in 2026"
+    },
+    {
+     "title": "How to set up X-Mouse Button Control on your Windows PC",
+     "link": "https://www.engadget.com/2331680/how-to-set-up-x-mouse-button-controls-windows-pc/",
+     "pubDate": "Sat, 05 Dec 2026 18:30:00 +0000",
+     "summary": "Your mouse can do far more than point and click. Learn how a free Windows utility lets you customize your buttons and make everyday tasks faster.",
+     "source": "Engadget",
+     "zh": "How to set up X-Mouse Button Control on your Windows PC"
+    },
+    {
      "title": "What is the 80-20 charging rule for your phone battery?",
      "link": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/",
      "pubDate": "Sat, 05 Dec 2026 18:15:00 +0000",
@@ -2039,22 +2047,6 @@
      "summary": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
      "source": "Engadget",
      "zh": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault"
-    },
-    {
-     "title": "How to get your Apple Music Replay 2026",
-     "link": "https://www.engadget.com/2334441/how-to-get-apple-music-replay-2026/",
-     "pubDate": "Sat, 05 Dec 2026 17:30:00 +0000",
-     "summary": "It's that time of year again. Apple Music Replay 2026 is now available with a fresh look and some new features. Here's how to join in the fun.",
-     "source": "Engadget",
-     "zh": "How to get your Apple Music Replay 2026"
-    },
-    {
-     "title": "How long and how far can the DJI Mini 4K drone fly?",
-     "link": "https://www.engadget.com/2331669/dji-mini-4k-drone-how-long-far-can-fly/",
-     "pubDate": "Sat, 05 Dec 2026 17:15:00 +0000",
-     "summary": "For $299 it can do a lot more than you'd expect.",
-     "source": "Engadget",
-     "zh": "How long and how far can the DJI Mini 4K drone fly?"
     },
     {
      "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
@@ -2241,6 +2233,22 @@
    "total": 13,
    "items": [
     {
+     "title": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948470279.html",
+     "pubDate": "Sun, 06 Dec 2026 02:38:59 +0800",
+     "summary": "巴基斯坦政府5日发表声明说，巴安全部队完成该国西南部俾路支省矿区恐袭中被劫持人质的救援工作，7名恐怖分子全被打死。 声明说，4日夜间，这群恐怖分子闯入俾路支省贾盖地区一采矿项目营地，劫持了营地内包括外国公民在内的部分员工。恐怖分子在制作视频后，将1名澳大利亚公民、2名南非公民和5名巴基斯坦公民杀害，其中包括1名巴安全部队人员。 声明说，巴安全部队随后发起了人质解救与清剿行动，成功解救并撤离了1000多名矿区员工。行动中，7名恐怖分子全被打死。 声明强调，此次袭击表明，恐怖组织有意恐吓投资者并杀害无辜工人，企图阻碍俾路支省的经济进步与繁荣，其行为违背了俾路支人民渴望和平、机遇、投资与发展的愿望。",
+     "source": "东方财富股票",
+     "zh": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死"
+    },
+    {
+     "title": "中国驻沙特使馆发布安全提醒",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948470147.html",
+     "pubDate": "Sun, 06 Dec 2026 02:18:20 +0800",
+     "summary": "当地时间12月5日晚，中国驻沙特大使馆发布安全提醒。鉴于地区紧张局势进一步升温，中国驻沙特使领馆再次提醒在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、 机场 、能源 电力 设施和军事基地等敏感区域。收到警报或遇到紧急情况时，应保持冷静，立即就地避险。 使馆通报称，近期几乎每天都有沙特首都利雅得拦截也门胡塞组织来袭导弹和 无人机 的报道。12月3日凌晨，利雅得市中心一座有旅沙华侨企业入驻的办公楼遭袭受损，造成4人受伤。5日晚，胡塞组织威胁将袭击利雅得标志性建筑和重点企业总部。沙特其他地区也有 天然气 、 电力 和 港口 等设施遭袭受损的消息。另据使馆通报，5日凌晨，一架美国F-16战",
+     "source": "东方财富股票",
+     "zh": "中国驻沙特使馆发布安全提醒"
+    },
+    {
      "title": "Top energy decliners in November as lower oil prices weigh",
      "link": "https://seekingalpha.com/news/4678788-top-energy-decliners-in-november-as-lower-oil-prices-weigh?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 13:05:37 -0500",
@@ -2321,28 +2329,12 @@
      "zh": "Real estate stocks gain in November despite sharp selloff in broader markets"
     },
     {
-     "title": "俄总统新闻秘书：欧洲需先明确立场再谈参与谈判事宜",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948469758.html",
-     "pubDate": "Sun, 06 Dec 2026 00:58:54 +0800",
-     "summary": "俄罗斯总统新闻秘书佩斯科夫5日表示，在讨论欧洲参与乌克兰问题谈判之前，俄方希望欧洲国家首先明确其自身立场。佩斯科夫强调，俄方愿意同欧洲对话，但关键在于对话能否取得实际成效。佩斯科夫说，俄方邀请欧洲国家前往莫斯科，就乌克兰问题举行会谈的提议仍然有效，但目前尚无欧洲方面表示愿意前往。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "俄总统新闻秘书：欧洲需先明确立场再谈参与谈判事宜"
-    },
-    {
      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
      "pubDate": "Sat, 05 Dec 2026 16:58:33 GMT",
      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
      "source": "CNBC",
      "zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
-    },
-    {
-     "title": "印尼卡兰格唐火山喷发 火山灰柱高约800米",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948469683.html",
-     "pubDate": "Sun, 06 Dec 2026 00:38:58 +0800",
-     "summary": "据印尼火山地质减灾中心消息，当地时间12月5日22时16分，位于印尼北苏拉威西省的卡兰格唐火山发生喷发，火山灰柱高约800米。印尼火山地质减灾中心建议当地居民及游客不要进入火山口周边1.5公里范围，以及附近危险区域，并警惕熔岩崩塌、火山碎屑流以及降雨可能引发的火山泥石流等风险。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "印尼卡兰格唐火山喷发 火山灰柱高约800米"
     },
     {
      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 23:52:19",
+ "generated_at": "2026/12/6 00:12:12",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+     "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+     "pubDate": "Sat, 05 Dec 2026 10:00:00 -0600",
+     "summary": "President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development. Over the last two years, Trump has tried to restrict the deployment of green energy through various executive orders and by reforming the energy sector as pa",
+     "source": "OilPrice",
+     "zh": "Trump’s Solar Crackdown Sparks Growing Republican Opposition"
+    },
+    {
      "title": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
      "link": "https://cleantechnica.com/2026/12/05/africas-growing-electric-motorcycle-manufacturing-sector-is-driving-increased-local-component-contribution-creating-much-needed-jobs-and-lowering-costs-for-riders/",
      "pubDate": "Sat, 05 Dec 2026 14:49:40 +0000",
@@ -984,14 +992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks. Friday, December 04, 2026 Oil prices are set for a hefty $5 per barrel loss this week as rising US crude and product inventories, thin trading activity after weeks of p",
      "source": "OilPrice",
      "zh": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks"
-    },
-    {
-     "title": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Renewables-Hit-Record-654-Share-of-Germanys-Power-Generation.html",
-     "pubDate": "Fri, 04 Dec 2026 10:30:00 -0600",
-     "summary": "Germany’s renewable energy output jumped by 12.2% in the third quarter of 2026, bringing the share of renewable energy in total electricity generation to a record-high 65.4%, the German Federal Statistics Office said on Friday. Wind and photovoltaic (PV) solar generation both jumped between July and",
-     "source": "OilPrice",
-     "zh": "Renewables Hit Record 65.4% Share of Germany’s Power Generation"
     },
     {
      "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+     "pubDate": "Sat, 05 Dec 2026 15:50:33 +0000",
+     "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
+     "source": "Space.com",
+     "zh": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight"
+    },
+    {
      "title": "Where do fast radio bursts come from?",
      "link": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
      "pubDate": "Sat, 05 Dec 2026 15:00:00 +0000",
@@ -1368,14 +1376,6 @@ window.INDUSTRY_DATA = {
      "summary": "'It's frosty magic. We’ve got the glow grapes up here in the Great Hall and the pond is almost frozen'",
      "source": "Space.com",
      "zh": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)"
-    },
-    {
-     "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
-     "link": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
-     "pubDate": "Fri, 04 Dec 2026 20:00:00 +0000",
-     "summary": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
-     "source": "Space.com",
-     "zh": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole"
     },
     {
      "title": "Artemis III Crew Inspects Orion",
@@ -1746,6 +1746,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
+     "link": "https://www.techmeme.com/261205/p10#a261205p10",
+     "pubDate": "Sat, 05 Dec 2026 11:01:44 -0500",
+     "summary": "Alex Wickham / Bloomberg : The head of MI6 calls for &ldquo;crisis hotlines&rdquo; between the West and China on AI and says the world should prepare for &ldquo;a period of broad, complex cyber disruption&rdquo; &nbsp; &mdash;&nbsp; The head of Britain's foreign intelligence service, MI6, has called",
+     "source": "Techmeme",
+     "zh": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)"
+    },
+    {
+     "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
+     "link": "https://www.ithome.com/1/037/558.htm",
+     "pubDate": "Sat, 05 Dec 2026 15:38:49 GMT",
+     "summary": "IT之家 12 月 5 日消息，中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。 这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。相关成果于 12 月 4 日发表于《科学》（Science）。 ▲ 基于“Patch”的表面码逻辑操作架构：数据 Patch 存储逻辑比特，辅助 Patch 承担路由与联合测量，魔术态工厂提供非 Clifford 资源；绿色实线框为本工作演示的容错原语层与克利福德门集 据中国科学技术大学介绍，容错通用量子计算机需要先通过量子",
+     "source": "IT之家",
+     "zh": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展"
+    },
+    {
+     "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+     "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+     "pubDate": "Sat, 05 Dec 2026 15:34:07 +0000",
+     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 8 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
+    },
+    {
      "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
      "link": "https://www.techmeme.com/261205/p9#a261205p9",
      "pubDate": "Sat, 05 Dec 2026 10:30:00 -0500",
@@ -1768,14 +1792,6 @@ window.INDUSTRY_DATA = {
      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
      "source": "TechCrunch",
      "zh": "8 more iPhone Duo apps that put its foldable screen to good use"
-    },
-    {
-     "title": "长城、格力共同难题：品质凭什么变成利润？",
-     "link": "https://www.huxiu.com/article/4911220.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 23:18:17 +0800",
-     "summary": "本文来自微信公众号： 十年等风 ，作者：十年等风 “坚守品质”常被说成长期答案：市场日后真会为这份坚守补发溢价吗？ 魏建军把长城比作胖东来，话说得很直白：“不追求走量，追求单车价值。”长城平均单车售价18万元，很多同行只有10万、11万元。几组数字并排，谁更“值钱”似乎一目了然。 可另一张排名表不太配合：长城SUV销量曾多年位居自主品牌第一，如今已滑到第九。这份从容究竟是不屑走量，还是走量已不那么顺手？ 是在护住利润，还是利润已经需要被护住？不走量并不天然等于高价值，也可能是份额后退后的体面说法。均价只是报价，还不是盈利的收据。 账本比表态更难修饰。利润顶点停在2024年：长城归母净利润126",
-     "source": "虎嗅",
-     "zh": "长城、格力共同难题：品质凭什么变成利润？"
     },
     {
      "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
@@ -1810,26 +1826,18 @@ window.INDUSTRY_DATA = {
      "zh": "国产科幻动画《灵笼：落子无悔》前瞻 PV 发布：承接第二季剧情，2027 年 B 站独播"
     },
     {
-     "title": "123 云盘回应会员改版：按需购买、拒绝多花冤枉钱，基础套餐包月从 18 元降至 15 元",
-     "link": "https://www.ithome.com/1/037/552.htm",
-     "pubDate": "Sat, 05 Dec 2026 14:32:17 GMT",
-     "summary": "IT之家 12 月 5 日消息，123 云盘于 12 月 1 日宣布对会员体系进行改版，免费用户不再默认获得每月免费下载流量，需购买套餐或做任务拿权益。 123 云盘官方昨日发文，对此次改版进行了讲解。首先，123 云盘商品中心将原有的 VIP 一口价模式调整为多种权益套餐，分为基础套餐、分发套餐和仓储套餐三类，旨在让用户按实际需求购买，避免为闲置功能付费。 针对轻度使用人群，123 云盘基础套餐连续包月价格为 15 元，相比原有 VIP 的 18 元有所下调。该套餐提供 10TB 自用空间、每月 500GB 自用下载和 1TB 离线下载流量，支持 3 台设备同时登录及上传下载不限速。 面向有",
-     "source": "IT之家",
-     "zh": "123 云盘回应会员改版：按需购买、拒绝多花冤枉钱，基础套餐包月从 18 元降至 15 元"
-    },
-    {
-     "title": "老美生物医药大跃进，竟被猴子卡脖子？",
-     "link": "https://www.huxiu.com/article/4911214.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 22:11:58 +0800",
-     "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 01：猴子狂响曲 AI能一夜之间设计出成千上万种候选新药，但药要进入人体试验，往往得先在猴子身上过一遍。 是的，芯片被光刻机卡脖子、AI算力被储存卡脖子，没想如今美国许多新药研发的进度居然被“猴子”卡了脖子。 这里的“猴子”可不是啥神秘代号或者学科黑话，真就是花果山上跑来跑去的那种...... 咱们国家同样进入了“猴周期” 我们先来浅看一组数据，根据美国投资银行Evercore的分析师估算，Charles River Laboratories（查尔斯河实验室）供应的研究用猴价格，已从2019年的约2,500美元上涨至2022年的约25,00",
-     "source": "虎嗅",
-     "zh": "老美生物医药大跃进，竟被猴子卡脖子？"
+     "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+     "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+     "pubDate": "Sat, 05 Dec 2026 14:34:08 +0000",
+     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 14 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Exercise may increase muscle size primarily by reducing protein breakdown"
     },
     {
      "title": "Claude refuses to share information on Dario Amodei's wife",
      "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
      "pubDate": "Sat, 05 Dec 2026 14:04:26 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 58 # Comments: 20",
+     "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 77 # Comments: 34",
      "source": "Hacker News",
      "zh": "Claude refuses to share information on Dario Amodei's wife"
     },
@@ -1842,10 +1850,26 @@ window.INDUSTRY_DATA = {
      "zh": "比特币币值跌至 4.1 万美元左右"
     },
     {
+     "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+     "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+     "pubDate": "Sat, 05 Dec 2026 14:00:02 +0000",
+     "summary": "Article URL: https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50773634 Points: 9 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic"
+    },
+    {
+     "title": "Binary Lifting",
+     "link": "https://emi-h.com/articles/binary-lifting.html",
+     "pubDate": "Sat, 05 Dec 2026 13:50:59 +0000",
+     "summary": "Article URL: https://emi-h.com/articles/binary-lifting.html Comments URL: https://news.ycombinator.com/item?id=50773527 Points: 4 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Binary Lifting"
+    },
+    {
      "title": "Website where an animated cat generates your password",
      "link": "https://www.catpassword.com",
      "pubDate": "Sat, 05 Dec 2026 13:49:49 +0000",
-     "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 56 # Comments: 16",
+     "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 80 # Comments: 23",
      "source": "Hacker News",
      "zh": "Website where an animated cat generates your password"
     },
@@ -1858,44 +1882,12 @@ window.INDUSTRY_DATA = {
      "zh": "天问二号完成首次小行星采样"
     },
     {
-     "title": "Why not rewrite ESLint in Rust?",
-     "link": "https://github.com/eslint/eslint/discussions/21626",
-     "pubDate": "Sat, 05 Dec 2026 13:19:55 +0000",
-     "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 89 # Comments: 81",
-     "source": "Hacker News",
-     "zh": "Why not rewrite ESLint in Rust?"
-    },
-    {
      "title": "加州居民有权要求与大公司的真人客服对话",
      "link": "https://www.solidot.org/story?sid=86086",
      "pubDate": "Sat, 05 Dec 2026 21:13:29 +0800",
      "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。法律规定对首次违规行为最高可处以 5000 美元罚款，此后每次违规最高可处以 1 万美元罚款。该法案由众议员 R",
      "source": "Solidot",
      "zh": "加州居民有权要求与大公司的真人客服对话"
-    },
-    {
-     "title": "销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密",
-     "link": "https://www.huxiu.com/article/4911212.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 21:09:18 +0800",
-     "summary": "本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密｜CASE》 2024-25赛季，仍在征战英甲联赛的雷克瑟姆卖出了近10万件球迷版球衣，其中约一半由北威尔士的俱乐部商店发往海外。而在好莱坞明星入主之前，这家位于威尔士东北部、当时身处英格兰第五级别联赛的俱乐部，每赛季只能卖出约2000件球衣。 作为对比，英国老牌俱乐部诺维奇城在2022-23英冠赛季售出3.3万件球衣，创下其自身征战EFL期间的赛季销量纪录。另一只老牌俱乐部伊普斯维奇，则在同一赛季征战英甲时售出5万件球衣——当然有一部分功劳在于英国歌手Ed Sheeran参与了球",
-     "source": "虎嗅",
-     "zh": "销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密"
-    },
-    {
-     "title": "EmuStudio 0.50 – write and debug code on vintage computers",
-     "link": "https://www.emustudio.net/",
-     "pubDate": "Sat, 05 Dec 2026 13:07:21 +0000",
-     "summary": "Article URL: https://www.emustudio.net/ Comments URL: https://news.ycombinator.com/item?id=50773113 Points: 7 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "EmuStudio 0.50 – write and debug code on vintage computers"
-    },
-    {
-     "title": "OpenAI mcpfs: MCP Filesystem Tools",
-     "link": "https://github.com/openai/mcpfs",
-     "pubDate": "Sat, 05 Dec 2026 13:06:08 +0000",
-     "summary": "Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105 Points: 19 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "OpenAI mcpfs: MCP Filesystem Tools"
     },
     {
      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
@@ -1912,22 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。网站运营者也应自检其使用的证书链，如果使用 ECC P-256 需联系 CA 机构或托管服务提供商进行更换。Google 还建议将服务器密钥从 ECDSA P-256 迁移到其它算法，鼓励采用混合式 ML-KEM 密钥协商机制 X25519MLKEM",
      "source": "Solidot",
      "zh": "椭圆曲线加密标准 ECC P-256 确认存在弱点"
-    },
-    {
-     "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-     "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-     "pubDate": "Sat, 05 Dec 2026 12:51:07 +0000",
-     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8 Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 132 # Comments: 45",
-     "source": "Hacker News",
-     "zh": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\""
-    },
-    {
-     "title": "美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易，亚洲资金成争夺焦点，港交所、日交所坐不住了",
-     "link": "https://www.huxiu.com/article/4911211.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 20:42:52 +0800",
-     "summary": "本文来自微信公众号： 每经头条 ，编辑：金冥羽高涵易启江，作者：每经记者，原文标题：《美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易！亚洲资金成争夺焦点，港交所、日交所坐不住了》 对于亚洲投资者来说，交易美股很快就不用熬夜盯盘了。 北京时间12月7日上午10点，纳斯达克等五家美国证券交易所计划正式启动“23/5”交易制度：每日交易时间延长至23小时，每周交易5天，全天仅保留1小时休市窗口。港交所、日本交易所等亚洲交易所也在加速布局。 这场改革瞄准的是快速增长的隔夜市场，以及日益旺盛的亚洲投资需求。美国证券交易委员会（SEC）的数据显示，今年8月，隔夜交易约占美股总成交额的0.",
-     "source": "虎嗅",
-     "zh": "美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易，亚洲资金成争夺焦点，港交所、日交所坐不住了"
     },
     {
      "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
@@ -1954,14 +1930,6 @@ window.INDUSTRY_DATA = {
      "zh": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is"
     },
     {
-     "title": "OpenAI被困在增长里",
-     "link": "https://www.huxiu.com/article/4911150.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 19:54:20 +0800",
-     "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥，编辑：王靖，题图来自：视觉中国 短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，已经连续两个月基本持平，较第四季度的内部预期低近20%。 就在12月2日，OpenAI刚刚宣布，ChatGPT的付费用户数量突破了1亿。 放眼整个互联网行业，能将付费用户做到上亿规模的公司也屈指可数，但对OpenAI而言，这似乎远远不够。按照OpenAI最新的",
-     "source": "虎嗅",
-     "zh": "OpenAI被困在增长里"
-    },
-    {
      "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
      "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
      "pubDate": "Sat, 05 Dec 2026 11:30:00 +0000",
@@ -1984,6 +1952,38 @@ window.INDUSTRY_DATA = {
      "summary": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged.",
      "source": "WIRED",
      "zh": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades"
+    },
+    {
+     "title": "50万人一夜爆仓！比特币跌破4.3万美元",
+     "link": "https://www.tmtpost.com/8230137.html",
+     "pubDate": "Sat, 05 Dec 2026 18:55:48 +0800",
+     "summary": "AI砸出来的坑，谁来填?",
+     "source": "钛媒体",
+     "zh": "50万人一夜爆仓！比特币跌破4.3万美元"
+    },
+    {
+     "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+     "link": "https://www.tmtpost.com/8230048.html",
+     "pubDate": "Sat, 05 Dec 2026 18:44:38 +0800",
+     "summary": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。",
+     "source": "钛媒体",
+     "zh": "从硅谷到春晚：拉新补贴，到底有多少钱白花了"
+    },
+    {
+     "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
+     "link": "https://www.tmtpost.com/8229966.html",
+     "pubDate": "Sat, 05 Dec 2026 18:39:16 +0800",
+     "summary": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
+     "source": "钛媒体",
+     "zh": "具身智能“数据”生意：百亿资本押注，商业化待解"
+    },
+    {
+     "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？",
+     "link": "https://www.tmtpost.com/8230083.html",
+     "pubDate": "Sat, 05 Dec 2026 18:38:37 +0800",
+     "summary": "电网又要花一笔大钱了。",
+     "source": "钛媒体",
+     "zh": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Why it's important to regularly clean your PC",
+     "link": "https://www.engadget.com/2331655/why-important-regularly-clean-pc/",
+     "pubDate": "Sat, 05 Dec 2026 16:00:00 +0000",
+     "summary": "Ignoring dust and grime can cause your PC to overheat, drop frames and die prematurely. Find out why regular hardware and software cleaning is essential.",
+     "source": "Engadget",
+     "zh": "Why it's important to regularly clean your PC"
+    },
     {
      "title": "Is it safe to use glass cleaner on solar panels?",
      "link": "https://www.engadget.com/2331648/glass-cleaner-on-solar-panels/",
@@ -2048,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "From faulty cables to failing peripherals, several issues can trigger power surge warnings and cause your PC to temporarily disable a USB port.",
      "source": "Engadget",
      "zh": "What is a 'power surge' on a USB port and how does it affect your PC?"
-    },
-    {
-     "title": "This tool lets you know if your local police department uses Flock cameras",
-     "link": "https://www.engadget.com/2331633/tool-know-of-local-police-uses-flock-cameras/",
-     "pubDate": "Sat, 05 Dec 2026 14:30:00 +0000",
-     "summary": "Free, crowdsourced databases are the best way to spot surveillance cameras in your neighborhood.",
-     "source": "Engadget",
-     "zh": "This tool lets you know if your local police department uses Flock cameras"
     },
     {
      "title": "Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI",
@@ -2242,6 +2242,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Healthcare sector holds up better than S&P 500 in November; IDEXX, Regeneron lead gains",
+     "link": "https://seekingalpha.com/news/4678561-healthcare-sector-holds-up-better-than-sp-500-in-november-idexx-regeneron-lead-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 11:05:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Healthcare sector holds up better than S&P 500 in November; IDEXX, Regeneron lead gains"
+    },
+    {
+     "title": "Nvidia CEO received White House “guidance” ahead of Congress hearings",
+     "link": "https://seekingalpha.com/news/4679770-nvidia-ceo-received-white-house-guidance-ahead-hearings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 11:04:10 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nvidia CEO received White House “guidance” ahead of Congress hearings"
+    },
+    {
+     "title": "Insider trades: Alphabet, ConocoPhillips and Take-Two Interactive among notable names",
+     "link": "https://seekingalpha.com/news/4679706-insider-trades-alphabet-conocophillips-and-take-two-interactive-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 11:03:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Insider trades: Alphabet, ConocoPhillips and Take-Two Interactive among notable names"
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:01:00 GMT",
+     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+     "source": "MarketWatch",
+     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
+    },
+    {
+     "title": "SA Asks: What should Nvidia investors be watching for near term?",
+     "link": "https://seekingalpha.com/news/4679747-sa-asks-what-should-nvidia-investors-be-watching-for-near-term?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 11:00:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SA Asks: What should Nvidia investors be watching for near term?"
+    },
+    {
+     "title": "广发证券：预计2027年饮料行业全面涨价概率较低",
+     "link": "https://finance.eastmoney.com/news/11383,202612053948468031.html",
+     "pubDate": "Sat, 05 Dec 2026 23:53:05 +0800",
+     "summary": "广发证券 12月5日发布研报认为，当前饮料行业需求偏弱、渠道竞争激烈，主流大单品经过此前多轮价格带升级，进一步提高终端零售价的空间有限。预计2027年行业全面提价概率较低，企业或更多通过产品结构升级、局部出厂价调整、采购及供应链优化、减促等方式对冲。成本传导取决于需求与竞争格局，优选成长确定性较强、具备成本消化能力的龙头，兼顾低预期及高股息防御价值公司。 （文章来源：财闻）",
+     "source": "东方财富股票",
+     "zh": "广发证券：预计2027年饮料行业全面涨价概率较低"
+    },
+    {
+     "title": "法国将把向俄罗斯公民发放的旅游签证数量减半",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948467849.html",
+     "pubDate": "Sat, 05 Dec 2026 23:44:53 +0800",
+     "summary": "法国外交部长巴罗5日在访问爱沙尼亚期间对媒体说，法国将把向俄罗斯公民发放的旅游签证数量减半，同时加强对俄罗斯外交官在申根区流动的管理。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "法国将把向俄罗斯公民发放的旅游签证数量减半"
+    },
+    {
      "title": "也门胡塞武装警告各航司：沙特领空“不安全”",
      "link": "https://finance.eastmoney.com/news/11233,202612053948465855.html",
      "pubDate": "Sat, 05 Dec 2026 23:25:36 +0800",
@@ -2282,22 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "蔚来三品牌首次集结亮相广州车展"
     },
     {
-     "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书",
-     "link": "https://finance.eastmoney.com/news/1959,202612053948464968.html",
-     "pubDate": "Sat, 05 Dec 2026 23:17:55 +0800",
-     "summary": "中新社华盛顿12月5日电 美国总统特朗普4日晚宣布，任命迈克尔·华尔兹(Michael Waltz)为白宫新闻秘书。华尔兹目前担任美国常驻联合国代表，他将于明年1月1日履新。 特朗普通过社交媒体说，华尔兹“在各个方面都表现出色。我毫不怀疑，他将成为一位非常出色的白宫新闻秘书”。 华尔兹现年52岁，拥有国会议员和军事背景。他曾在特朗普第二任期初期担任美国总统国家安全事务助理，后因“群聊泄密”事件离开白宫，之后获提名出任美国常驻联合国代表。 2025年3月，美国杂志《 大西洋 》月刊爆料，华尔兹将该刊总编辑杰弗里·戈德堡拉入一个关于打击也门胡塞武装作战计划的涉密群聊。后者在美军行动两小时前得知了这",
-     "source": "东方财富股票",
-     "zh": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书"
-    },
-    {
-     "title": "杰美特终止移动智能终端配件扩产项目，3.16亿元转投PCB精密刀具，公司扣非净利连亏五年",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948464450.html",
-     "pubDate": "Sat, 05 Dec 2026 23:14:19 +0800",
-     "summary": "12月4日， 杰美特 （300868）发布公告，公司决定变更部分募投项目，将原定的“移动智能终端配件产品扩产项目”终止，并将其中 3.16万元 尚未使用的募集资金转投“精密刀具产品扩产项目”。 据公告，原“移动智能终端配件产品扩产项目”计划投资总额66,237.03万元，实际投入为零，未形成相关资产。 公司给出的终止原因包括： 原计划实施地块未能顺利取得，各地政府对产业用地配套要求逐步提高，叠加行业环境变化与扩产紧迫性下降，至今未确定合适用地； 同时公司在东莞凤岗、深圳龙华已有稳定 租赁 厂房，现有产能基本可满足现阶段需求，在宏观与行业不确定性加大的背景下，该项目预计难以获得预期回报。 变更后",
-     "source": "东方财富股票",
-     "zh": "杰美特终止移动智能终端配件扩产项目，3.16亿元转投PCB精密刀具，公司扣非净利连亏五年"
-    },
-    {
      "title": "Notable analyst calls this week: P&G, Micron and Moderna among top picks",
      "link": "https://seekingalpha.com/news/4679704-notable-analyst-calls-this-week-p-and-g-micron-and-moderna-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 10:05:23 -0500",
@@ -2322,14 +2362,6 @@ window.INDUSTRY_DATA = {
      "zh": "BofA, Coinbase in losers; Goldman Sachs, Hut 8 among gainers: week's financials wrap"
     },
     {
-     "title": "Apollo founders settle shareholder suit over $570M payout in 2021",
-     "link": "https://seekingalpha.com/news/4679768-apollo-founders-settle-lawsuit-570m-payout?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 09:59:39 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Apollo founders settle shareholder suit over $570M payout in 2021"
-    },
-    {
      "title": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量",
      "link": "http://www.eeo.com.cn/2026/1205/1114836.shtml",
      "pubDate": "Sat, 05 Dec 2026 22:52:14 +0800",
@@ -2338,36 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量"
     },
     {
-     "title": "Earnings Scoreboard: 9 of 11 reporting firms beat EPS estimates and grow Y/Y profits",
-     "link": "https://seekingalpha.com/news/4679407-earnings-scoreboard-9-of-11-reporting-firms-beat-eps-estimates-and-grow-yy-profits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 09:35:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Earnings Scoreboard: 9 of 11 reporting firms beat EPS estimates and grow Y/Y profits"
-    },
-    {
      "title": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%",
      "link": "http://www.eeo.com.cn/2026/1205/1114824.shtml",
      "pubDate": "Sat, 05 Dec 2026 22:26:11 +0800",
      "summary": "12月5日，据21财经雷达，比特币日内持续暴跌，晚间突然短线跳水，击穿4.2万美元关口，截至北京时间20:55，跌幅扩大至20.22%，日内跌超1万美元，最新报4.14万美元/枚，近90天累计跌近50%，年内累计跌超52%。比特币价格曾在2025年10月创下12.6万美元的历史高点。 加密货币其他主要币种集体大跌，ETH、SOL、ZEC等跌超18%。最近24小时，加密货币市场超56万人爆仓，爆仓金额高达41.74亿美元。",
      "source": "经济观察网",
      "zh": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%"
-    },
-    {
-     "title": "Bank of America investors privately question if it’s time for CEO Moynihan to resign: WSJ",
-     "link": "https://seekingalpha.com/news/4679767-bank-of-america-investors-query-if-ceo-should-resign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 09:11:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bank of America investors privately question if it’s time for CEO Moynihan to resign: WSJ"
-    },
-    {
-     "title": "Communication services sector rebounds in November; AppLovin leads gains",
-     "link": "https://seekingalpha.com/news/4679701-communication-services-sector-rebounds-in-november-applovin-leads-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 09:05:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Communication services sector rebounds in November; AppLovin leads gains"
     },
     {
      "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
@@ -2448,14 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
      "source": "MarketWatch",
      "zh": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes"
-    },
-    {
-     "title": "How to invest your retirement account like Warren Buffett",
-     "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 13:14:00 GMT",
-     "summary": "These three principles don’t have much to do with stock picking or market timing.",
-     "source": "MarketWatch",
-     "zh": "How to invest your retirement account like Warren Buffett"
     },
     {
      "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 00:12:12",
+ "generated_at": "2026/12/6 00:32:07",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "How to choose the right perception for mobile robots",
+     "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+     "pubDate": "Sat, 05 Dec 2026 16:01:05 +0000",
+     "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "How to choose the right perception for mobile robots"
+    },
+    {
      "title": "Put the right intelligence in the right place",
      "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
      "pubDate": "Fri, 04 Dec 2026 23:33:53 +0000",
@@ -608,14 +616,6 @@ window.INDUSTRY_DATA = {
      "summary": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots. The post SafeWorld collaborates with NVIDIA to further safety testing for robotics appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "SafeWorld collaborates with NVIDIA to further safety testing for robotics"
-    },
-    {
-     "title": "Enchanted Tools enters liquidation, seeks buyer",
-     "link": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
-     "pubDate": "Wed, 02 Dec 2026 17:34:07 +0000",
-     "summary": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools enters liquidation, seeks buyer appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "Enchanted Tools enters liquidation, seeks buyer"
     },
     {
      "title": "Don’t fear, the machine ethicists are here: Formal Ethical Agents and Robots tutorial",
@@ -1746,12 +1746,36 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+     "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+     "pubDate": "Sat, 05 Dec 2026 16:15:00 +0000",
+     "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+     "source": "TechCrunch",
+     "zh": "Pebble’s $75 ring puts AI agents at your fingertips"
+    },
+    {
+     "title": "缝隙与中心：从《两京十五日》的骂声，到于谦的那行字",
+     "link": "https://www.huxiu.com/article/4911230.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 00:14:01 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：知止斋主 这几天《两京十五日》开播，舆论场里吵成一片。有朋友问我怎么看，我点开看了几集，没能看下去。 镜头里，大明皇太孙穿着剪裁合体的衣裳，在运河船头飞身搏杀，一边躲避神出鬼没的刺客，一边对着市井小民流露悲天悯人的少年热忱。那种说不出的别扭感，让人很难在屏幕前坐住。 网上的争吵大抵分作两派：骂的人嫌它糟蹋历史，护的人觉得看剧图个消遣，拿《明史》当尺子量未免太学究气。 其实，较真与宽容都没踩到痛处。真正悬在半空的问题是：一部通俗作品向历史借火的时候，究竟能借走多少传奇，又必须替古人留下多少分寸？ 谈历史改编，总得先分清“与史不合”和“与理不合”。 与史不",
+     "source": "虎嗅",
+     "zh": "缝隙与中心：从《两京十五日》的骂声，到于谦的那行字"
+    },
+    {
      "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
      "link": "https://www.techmeme.com/261205/p10#a261205p10",
      "pubDate": "Sat, 05 Dec 2026 11:01:44 -0500",
      "summary": "Alex Wickham / Bloomberg : The head of MI6 calls for &ldquo;crisis hotlines&rdquo; between the West and China on AI and says the world should prepare for &ldquo;a period of broad, complex cyber disruption&rdquo; &nbsp; &mdash;&nbsp; The head of Britain's foreign intelligence service, MI6, has called",
      "source": "Techmeme",
      "zh": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)"
+    },
+    {
+     "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+     "link": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+     "pubDate": "Sat, 05 Dec 2026 15:44:25 +0000",
+     "summary": "Article URL: https://www.undeadly.org/cgi?action=article;sid=20261205121940 Comments URL: https://news.ycombinator.com/item?id=50774635 Points: 10 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Cryptography changes in OpenSSH (in OpenBSD -current)"
     },
     {
      "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
@@ -1765,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
      "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
      "pubDate": "Sat, 05 Dec 2026 15:34:07 +0000",
-     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 8 # Comments: 1",
+     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 15 # Comments: 3",
      "source": "Hacker News",
      "zh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
     },
@@ -1810,6 +1834,14 @@ window.INDUSTRY_DATA = {
      "zh": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年"
     },
     {
+     "title": "Pond – A Linux Operating System",
+     "link": "https://www.butterfly.so/pond",
+     "pubDate": "Sat, 05 Dec 2026 15:08:20 +0000",
+     "summary": "Article URL: https://www.butterfly.so/pond Comments URL: https://news.ycombinator.com/item?id=50774280 Points: 17 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "Pond – A Linux Operating System"
+    },
+    {
      "title": "2060 年我国能源自给率将提升至 95%，2035 年一次能源需求达峰",
      "link": "https://www.ithome.com/1/037/554.htm",
      "pubDate": "Sat, 05 Dec 2026 14:59:24 GMT",
@@ -1829,15 +1861,23 @@ window.INDUSTRY_DATA = {
      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
      "pubDate": "Sat, 05 Dec 2026 14:34:08 +0000",
-     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 34 # Comments: 0",
      "source": "Hacker News",
      "zh": "Exercise may increase muscle size primarily by reducing protein breakdown"
+    },
+    {
+     "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+     "link": "https://rlvrbook.com/",
+     "pubDate": "Sat, 05 Dec 2026 14:18:04 +0000",
+     "summary": "Article URL: https://rlvrbook.com/ Comments URL: https://news.ycombinator.com/item?id=50773827 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Reinforcement Learning from Verifiable Rewards (eBook)"
     },
     {
      "title": "Claude refuses to share information on Dario Amodei's wife",
      "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
      "pubDate": "Sat, 05 Dec 2026 14:04:26 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 77 # Comments: 34",
+     "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 89 # Comments: 44",
      "source": "Hacker News",
      "zh": "Claude refuses to share information on Dario Amodei's wife"
     },
@@ -1848,30 +1888,6 @@ window.INDUSTRY_DATA = {
      "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。比特币的核心开发者们已经将转向后量子签名作为优先事项，将 2027 年 1 月底设为提交提案草案的期限。",
      "source": "Solidot",
      "zh": "比特币币值跌至 4.1 万美元左右"
-    },
-    {
-     "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-     "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-     "pubDate": "Sat, 05 Dec 2026 14:00:02 +0000",
-     "summary": "Article URL: https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50773634 Points: 9 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic"
-    },
-    {
-     "title": "Binary Lifting",
-     "link": "https://emi-h.com/articles/binary-lifting.html",
-     "pubDate": "Sat, 05 Dec 2026 13:50:59 +0000",
-     "summary": "Article URL: https://emi-h.com/articles/binary-lifting.html Comments URL: https://news.ycombinator.com/item?id=50773527 Points: 4 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Binary Lifting"
-    },
-    {
-     "title": "Website where an animated cat generates your password",
-     "link": "https://www.catpassword.com",
-     "pubDate": "Sat, 05 Dec 2026 13:49:49 +0000",
-     "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 80 # Comments: 23",
-     "source": "Hacker News",
-     "zh": "Website where an animated cat generates your password"
     },
     {
      "title": "天问二号完成首次小行星采样",
@@ -1968,22 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。",
      "source": "钛媒体",
      "zh": "从硅谷到春晚：拉新补贴，到底有多少钱白花了"
-    },
-    {
-     "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
-     "link": "https://www.tmtpost.com/8229966.html",
-     "pubDate": "Sat, 05 Dec 2026 18:39:16 +0800",
-     "summary": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
-     "source": "钛媒体",
-     "zh": "具身智能“数据”生意：百亿资本押注，商业化待解"
-    },
-    {
-     "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？",
-     "link": "https://www.tmtpost.com/8230083.html",
-     "pubDate": "Sat, 05 Dec 2026 18:38:37 +0800",
-     "summary": "电网又要花一笔大钱了。",
-     "source": "钛媒体",
-     "zh": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The pros and cons of putting a case on your MacBook",
+     "link": "https://www.engadget.com/2331658/pros-cons-macbook-cases/",
+     "pubDate": "Sat, 05 Dec 2026 16:15:00 +0000",
+     "summary": "Thinking about a case for your MacBook? Cases can help with some risks but not others, and they come with a few catches. See if one makes sense for you.",
+     "source": "Engadget",
+     "zh": "The pros and cons of putting a case on your MacBook"
+    },
     {
      "title": "Why it's important to regularly clean your PC",
      "link": "https://www.engadget.com/2331655/why-important-regularly-clean-pc/",
@@ -2048,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "The industry had a bit of a quiet year, but there were some buzzer-beaters.",
      "source": "DPReview",
      "zh": "The DPReview team reacts to some of the year’s biggest camera launches"
-    },
-    {
-     "title": "What is a 'power surge' on a USB port and how does it affect your PC?",
-     "link": "https://www.engadget.com/2331635/what-is-power-surge-on-usb-port/",
-     "pubDate": "Sat, 05 Dec 2026 14:45:00 +0000",
-     "summary": "From faulty cables to failing peripherals, several issues can trigger power surge warnings and cause your PC to temporarily disable a USB port.",
-     "source": "Engadget",
-     "zh": "What is a 'power surge' on a USB port and how does it affect your PC?"
     },
     {
      "title": "Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI",
@@ -2241,6 +2241,14 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:16:00 GMT",
+     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+     "source": "MarketWatch",
+     "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
+    },
     {
      "title": "Healthcare sector holds up better than S&P 500 in November; IDEXX, Regeneron lead gains",
      "link": "https://seekingalpha.com/news/4678561-healthcare-sector-holds-up-better-than-sp-500-in-november-idexx-regeneron-lead-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2448,14 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
      "source": "MarketWatch",
      "zh": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again"
-    },
-    {
-     "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-     "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 13:16:00 GMT",
-     "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-     "source": "MarketWatch",
-     "zh": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes"
     },
     {
      "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",

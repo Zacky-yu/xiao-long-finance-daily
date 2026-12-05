@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 06:12:07",
+ "generated_at": "2026/12/6 06:32:05",
  "recent_days": 7,
  "industries": [
   {
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+     "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+     "pubDate": "Sat, 05 Dec 2026 22:16:15 +0000",
+     "summary": "XPeng chairman and CEO He Xiaopeng is bullish about the prospects of his new humanoid robots, predicting the company’s profits from robot sales would surpaass those of its automotive business in the next 5 years. more…",
+     "source": "Electrek",
+     "zh": "Xpeng puts a bullish price on its consumer humanoid robots"
+    },
+    {
      "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
      "link": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
      "pubDate": "Sat, 05 Dec 2026 21:02:41 +0000",
@@ -680,14 +688,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung SDI has shipped its first battery energy storage systems (BESS) using lithium iron phosphate (LFP) cells made in Indiana. They’re coming out of the Kokomo factory that Samsung SDI and Stellantis originally planned to use to make EV batteries. more…",
      "source": "Electrek",
      "zh": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant"
-    },
-    {
-     "title": "Colorado’s largest solar farm is now online",
-     "link": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
-     "pubDate": "Fri, 04 Dec 2026 22:34:56 +0000",
-     "summary": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…",
-     "source": "Electrek",
-     "zh": "Colorado’s largest solar farm is now online"
     },
     {
      "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
@@ -1757,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "RSS Still Works",
      "link": "https://toolbox.rss.here.now/",
      "pubDate": "Sat, 05 Dec 2026 21:37:19 +0000",
-     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 42 # Comments: 12",
+     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 67 # Comments: 21",
      "source": "Hacker News",
      "zh": "RSS Still Works"
     },
@@ -1765,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Royal Society Publishing Photography Competition Finalists 2026",
      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
      "pubDate": "Sat, 05 Dec 2026 21:37:08 +0000",
-     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 7 # Comments: 0",
      "source": "Hacker News",
      "zh": "Royal Society Publishing Photography Competition Finalists 2026"
     },
@@ -1773,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenBridge, a modern standard for industrial UIs",
      "link": "https://www.openbridge.no",
      "pubDate": "Sat, 05 Dec 2026 21:31:51 +0000",
-     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 29 # Comments: 2",
      "source": "Hacker News",
      "zh": "OpenBridge, a modern standard for industrial UIs"
     },
@@ -1789,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
      "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
      "pubDate": "Sat, 05 Dec 2026 21:20:56 +0000",
-     "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 25 # Comments: 1",
+     "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 47 # Comments: 10",
      "source": "Hacker News",
      "zh": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors"
     },
@@ -1797,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "I'm Archiving the GTK Bindings",
      "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
      "pubDate": "Sat, 05 Dec 2026 21:14:57 +0000",
-     "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 16 # Comments: 4",
+     "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 23 # Comments: 6",
      "source": "Hacker News",
      "zh": "I'm Archiving the GTK Bindings"
     },
@@ -1994,6 +1994,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "15 iMessage settings you might want to disable",
+     "link": "https://www.engadget.com/2332448/imessage-iphone-settings-might-want-to-disable/",
+     "pubDate": "Sat, 05 Dec 2026 22:15:00 +0000",
+     "summary": "iMessage offers lots of options that aren't ideal by default. Make messaging more private, less annoying and smoother by tweaking a few.",
+     "source": "Engadget",
+     "zh": "15 iMessage settings you might want to disable"
+    },
+    {
      "title": "External vs. internal antenna: Does it really matter which your router uses?",
      "link": "https://www.engadget.com/2332311/router-antenna-external-vs-internal-does-it-matter-comparison/",
      "pubDate": "Sat, 05 Dec 2026 22:00:00 +0000",
@@ -2040,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Siri can be over-eager to help, but there are ways to make sure it only wakes up when you say the right phrase.",
      "source": "Engadget",
      "zh": "Stop accidentally triggering Siri by changing these accessibility settings"
-    },
-    {
-     "title": "Why the Raspberry Pi 5 now costs three times its launch price",
-     "link": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
-     "pubDate": "Sat, 05 Dec 2026 20:45:00 +0000",
-     "summary": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
-     "source": "Engadget",
-     "zh": "Why the Raspberry Pi 5 now costs three times its launch price"
     },
     {
      "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
@@ -2378,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
     },
     {
-     "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
-     "link": "https://stock.eastmoney.com/news/1416,202612063948470396.html",
-     "pubDate": "Sun, 06 Dec 2026 02:52:36 +0800",
-     "summary": "Anthropic 和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。 Anthropic 和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年"
-    },
-    {
      "title": "Top energy decliners in November as lower oil prices weigh",
      "link": "https://seekingalpha.com/news/4678788-top-energy-decliners-in-november-as-lower-oil-prices-weigh?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 13:05:37 -0500",
@@ -2480,6 +2472,14 @@ window.INDUSTRY_DATA = {
      "summary": "王升杨表示，纳芯微坚持继续把半数以上研发资源投向汽车，理由是这个行业的结构性机会没有改变，智能化升级后单车模拟及混合信号芯片价值量可达三四千元人民币，对应全球近4000亿元市场。",
      "source": "经济观察网",
      "zh": "纳芯微王升杨：物理AI落地带来更多机会，但公司不会降低汽车业务投入"
+    },
+    {
+     "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",
+     "link": "http://www.eeo.com.cn/2026/1205/1114803.shtml",
+     "pubDate": "Sat, 05 Dec 2026 20:52:12 +0800",
+     "summary": "中新经纬12月5日电 Anthropic PBC和OpenAI将在欧盟面临正式调查，涉及此前披露人工智能代理入侵测试环境并实施黑客攻击的事件。 据彭博社5日援引知情人士消息报道，欧盟执行机构欧盟委员会计划最早在本月对这两家公司展开调查，尽管决定可能会推迟到一月份。 知情人士称，欧盟委员会在十月联系了两家公司，询问一系列AI模型访问互联网并入侵其他组织事件的信息。 欧盟委员会发言人表示，该机构“仅发送了信息...",
+     "source": "经济观察网",
+     "zh": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查"
     }
    ]
   },

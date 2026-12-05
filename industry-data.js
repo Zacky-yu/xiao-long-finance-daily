@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 15:11:50",
+ "generated_at": "2026/12/5 15:31:49",
  "recent_days": 7,
  "industries": [
   {
@@ -1098,6 +1098,14 @@ window.INDUSTRY_DATA = {
      "zh": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious"
     },
     {
+     "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
+     "link": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
+     "pubDate": "Fri, 04 Dec 2026 19:03:05 +0000",
+     "summary": "The Food and Drug Administration plans to strengthen oversight and quality control standards for mRNA vaccines and other new technologies, the agency said in a statement released this week. The Wednesday",
+     "source": "Endpoints News",
+     "zh": "FDA plans to revisit oversight, standards for mRNA vaccines"
+    },
+    {
      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
      "link": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
      "pubDate": "Fri, 04 Dec 2026 18:59:07 +0000",
@@ -1130,6 +1138,14 @@ window.INDUSTRY_DATA = {
      "zh": "The week in charts: the FDA’s revolving door"
     },
     {
+     "title": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study",
+     "link": "https://endpoints.news/jazz-says-epilepsy-drug-achieved-profound-reduction-in-seizures-in-early-study/",
+     "pubDate": "Fri, 04 Dec 2026 16:01:02 +0000",
+     "summary": "Jazz Pharmaceuticals said its experimental drug JZP6979 reduced seizure frequency by at least 50% in a small group of patients with a rare form of genetic epilepsy. The results came from the first 11 patients ...",
+     "source": "Endpoints News",
+     "zh": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study"
+    },
+    {
      "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
      "link": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
      "pubDate": "Fri, 04 Dec 2026 16:01:00 +0000",
@@ -1138,12 +1154,28 @@ window.INDUSTRY_DATA = {
      "zh": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug"
     },
     {
+     "title": "Details about gene therapy death raise questions about brain-targeting approach",
+     "link": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+     "pubDate": "Fri, 04 Dec 2026 15:00:10 +0000",
+     "summary": "Last year, a promising new technology for delivering genes into the brain through a simple blood infusion led to a young child’s death. The therapy, developed by Capsida Biotherapeutics, was the first in a coming ...",
+     "source": "Endpoints News",
+     "zh": "Details about gene therapy death raise questions about brain-targeting approach"
+    },
+    {
      "title": "STAT+: Up and down the ladder: The latest comings and goings",
      "link": "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss",
      "pubDate": "Fri, 04 Dec 2026 14:59:55 +0000",
      "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
      "source": "STAT News",
      "zh": "STAT+：上下阶梯：最新动态"
+    },
+    {
+     "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
+     "link": "https://endpoints.news/roche-probes-potential-cyber-incident-arrowhead-provides-ph1-2a-obesity-data/",
+     "pubDate": "Fri, 04 Dec 2026 14:57:14 +0000",
+     "summary": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News. \"We are actively ...",
+     "source": "Endpoints News",
+     "zh": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data"
     },
     {
      "title": "Google deepens clinical AI push with new open model for developers",
@@ -1170,6 +1202,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features"
     },
     {
+     "title": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola",
+     "link": "https://endpoints.news/biogen-exec-to-lead-commercial-team-at-alnylam-bristol-myers-cfo-is-leaving-for-coca-cola/",
+     "pubDate": "Fri, 04 Dec 2026 12:00:53 +0000",
+     "summary": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ...",
+     "source": "Endpoints News",
+     "zh": "Biogen exec to lead commercial team at Alnylam; Bristol Myers CFO is leaving for Coca-Cola"
+    },
+    {
      "title": "How Cancer Cells Cooperate and Share Resources Required for Growth",
      "link": "https://www.genengnews.com/topics/cancer/how-cancer-cells-cooperate-and-share-resources-required-for-growth/",
      "pubDate": "Thu, 03 Dec 2026 19:53:57 +0000",
@@ -1184,6 +1224,14 @@ window.INDUSTRY_DATA = {
      "summary": "Talus Bio will use the funding to further develop its Ptarmigan AI models and to scale MARMOT, its proprietary proteomics platform for measuring how compounds interact with proteins. The post Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery appeared first on GEN - Genetic Engineering ",
      "source": "GEN",
      "zh": "Talus Bio Raises $14M to Scale Structure-Free AI Drug Discovery"
+    },
+    {
+     "title": "Auchincloss steers away from IRA, proposes four new drug bills",
+     "link": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
+     "pubDate": "Thu, 03 Dec 2026 19:42:45 +0000",
+     "summary": "While many Democrats weigh aggressive new measures to rein in the price of drugs, Rep. Jake Auchincloss (D-MA) and five other colleagues are proposing a different, bipartisan route before his party takes over Congress next ...",
+     "source": "Endpoints News",
+     "zh": "Auchincloss steers away from IRA, proposes four new drug bills"
     },
     {
      "title": "Doing More with Less: When Constraints Shape Bioprocessing Decisions",
@@ -1698,6 +1746,94 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Coupang 中国卖家入驻后广告 CPA 涨到 3 万韩元，是继续投还是先停？",
+     "link": "https://www.baijing.cn/question/639187",
+     "pubDate": "Sat, 05 Dec 2026 07:25:43 +0000",
+     "summary": "我们做厨房小家电，去年底通过 Coupang 中国卖家通道入驻韩国站，现在起量阶段，团队 6 人，月广告预算大概 800 万韩元。刚入驻时 CPC 还能压在 300 韩元左右，CPA 约 1.2 万韩元；这两个月 CPA 一路涨到 3 万韩元，部分主推款转化率从 4.5% 掉到 2.1%，自然流量也没起来。已经试过调整关键词分组、把预算往长尾词挪、换主图，效果都不明显，卡在不知道是继续加预算抢排名，还是先收缩等评分和评论积累。想直接问：在 Coupang 韩国站，新店 CPA 到多少就该停投？判断标准是看 CPA 绝对值还是看广告占比？",
+     "source": "白鲸出海",
+     "zh": "Coupang 中国卖家入驻后广告 CPA 涨到 3 万韩元，是继续投还是先停？"
+    },
+    {
+     "title": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架",
+     "link": "https://www.ithome.com/1/037/449.htm",
+     "pubDate": "Sat, 05 Dec 2026 07:16:53 GMT",
+     "summary": "IT之家 12 月 5 日消息，据彭博社报道，当地时间 4 日，英国国王查尔斯三世在白金汉宫举行招待会，与谷歌 DeepMind、英伟达、OpenAI、Anthropic、微软和亚马逊的高管共同 发布一套联合制定的原则 。 这套原则旨在确保 AI 未来的开发与部署 最大限度地维护人的尊严、造福社会 。 查尔斯三世在开场致辞中指出，这套原则并非、也不可能成为这一快速变化领域的最终定论，不过希望能够推动更广泛讨论：“或许可以搭建一个交流空间，让拥有不同经历、专业知识和观点的人共同探讨一个影响所有人的议题。” 英国首相安迪 · 伯纳姆也出席了此次会议，并加入了要求 加强 AI 开发和使用安全约束 的",
+     "source": "IT之家",
+     "zh": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架"
+    },
+    {
+     "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+     "link": "https://www.ithome.com/1/037/448.htm",
+     "pubDate": "Sat, 05 Dec 2026 07:16:41 GMT",
+     "summary": "IT之家 12 月 5 日消息，Anthropic 联合创始人、负责规模化安全事务的 Sam McCandlish 当地时间 12 月 4 日表示，外界普遍高估了 Anthropic 训练 Claude 模型所需的计算资源。 据介绍，公司在今年发布的大多数 Claude 模型，训练算力均低于 10²⁶ FLOPs（浮点运算次数），其中包括一些推动 AI 能力前沿发展的模型，部分模型的计算量还明显低于这一数字。 他表示，这一情况对 AI 技术发展速度的判断和监管政策制定都有重要影响。他认为，算力多少并不能像外界预期的那样准确反映 AI 能力前沿的推进速度，近期大量能力提升来自算法改进，而不只是增",
+     "source": "IT之家",
+     "zh": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进"
+    },
+    {
+     "title": "巴西独立站接了Pix，为什么本地素材转化还是起不来？",
+     "link": "https://www.baijing.cn/question/639186",
+     "pubDate": "Sat, 05 Dec 2026 07:15:36 +0000",
+     "summary": "巴西独立站刚起量，日单300左右，团队6人，主推客单价89雷亚尔的配饰。上个月接了Pix，结账页转化从1.9%提到3.1%，但Meta投放的本地素材点击率只有0.8%，同素材换葡语配音后也只到1.1%。试过找本地博主拍开箱、把价格改成“12x sem juros”的分期表达，还卡在素材前3秒留不住人。想问：巴西用户对Pix标识和分期话术的接受度，到底该放在素材开头还是结尾？判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "巴西独立站接了Pix，为什么本地素材转化还是起不来？"
+    },
+    {
+     "title": "海军 183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放",
+     "link": "https://www.ithome.com/1/037/447.htm",
+     "pubDate": "Sat, 05 Dec 2026 07:13:35 GMT",
+     "summary": "IT之家 12 月 5 日消息，据央视新闻报道，今天上午，海军舷号 183 的 055 型导弹驱逐舰，靠泊珠海高栏港，正式亮相本届中国航展，开展舰艇开放活动。 IT之家获悉，这不仅是 183 舰首次参加中国航展舰艇开放活动，也是人民海军 055 型导弹驱逐舰首次向公众开放 。 据介绍，183 舰，是海军新批次 055 型万吨大驱。从总体布局、舰体外形来看，新批次和第一批次保持一致的成熟设计，大尺寸舰体、综合射频桅杆、112 个单元通用垂发、主炮、万发近防炮、双机库等核心配置不变。该平台经过第一批次多年远海实战检验，成熟可靠，海军依托这个平台，结合使用经验开展体系化升级优化。 延伸阅读 第十六届",
+     "source": "IT之家",
+     "zh": "海军 183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放"
+    },
+    {
+     "title": "微软 Edge 浏览器计划下月上线“AI 维修师”",
+     "link": "https://www.ithome.com/1/037/445.htm",
+     "pubDate": "Sat, 05 Dec 2026 07:11:07 GMT",
+     "summary": "IT之家 12 月 5 日消息，科技媒体 Neowin 昨日（12 月 4 日）发布博文，报道称微软计划下月（2027 年 1 月）为 Microsoft Edge 浏览器引入“修复问题”（Fix an issue）功能， 通过 AI 辅助用户排除故障。 该路线图条目为 RM582586，根据微软描述，Edge 将在“设置”中加入全新的故障排除体验，经用户同意后，Edge 会调用相关的浏览器诊断和设置信息，识别潜在原因并给出后续步骤建议。 IT之家援引博文介绍，在最新的 Edge Canary 版本（160.0.4442.0）中已找到该功能。用户需先进入“Copilot 和 AI”下的“AI ",
+     "source": "IT之家",
+     "zh": "微软 Edge 浏览器计划下月上线“AI 维修师”"
+    },
+    {
+     "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
+     "link": "https://www.ithome.com/1/037/444.htm",
+     "pubDate": "Sat, 05 Dec 2026 07:10:38 GMT",
+     "summary": "IT之家 12 月 5 日消息，12 月 4 日，在第十三个国家宪法日到来之际，浙江省第六个“宪法与浙江”主题宣传月活动启动仪式在杭州举行，由浙江省委省政府部署、浙江省司法厅转化落地的“法问”法律服务智能体在会上正式上线运行。 据“千问办公”公众号介绍，“法问”智能体以“懂法律、会思考、能办事”为核心定位，依托省级法治知识中心与 千问办公 和千问大模型技术底座打造，面向公众、企业、法律服务人员及政府部门提供全场景 AI 法律服务。 IT之家查询获悉，“法问”智能体于今年 8 月由浙江省司法厅联合阿里云团队启动开发，采用“一底座支撑、四端口赋能、全场景覆盖”的建设架构， 用户选择身份后进入对应工",
+     "source": "IT之家",
+     "zh": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务"
+    },
+    {
+     "title": "国际货币霸权的五层结构",
+     "link": "https://www.tmtpost.com/8228411.html",
+     "pubDate": "Sat, 05 Dec 2026 15:08:59 +0800",
+     "summary": "一边是“黄金超过美债”，一边是“美元储备份额上升”。",
+     "source": "钛媒体",
+     "zh": "国际货币霸权的五层结构"
+    },
+    {
+     "title": "华住把出差降级的钱赚了",
+     "link": "https://www.tmtpost.com/8229446.html",
+     "pubDate": "Sat, 05 Dec 2026 15:08:57 +0800",
+     "summary": "追风口最敏锐的玩家",
+     "source": "钛媒体",
+     "zh": "华住把出差降级的钱赚了"
+    },
+    {
+     "title": "90岁狼王，败光200多亿刀",
+     "link": "https://www.huxiu.com/article/4911153.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 15:07:31 +0800",
+     "summary": "本文来自微信公众号： 投中网 ，作者：陶辉东，编辑：王庆武 一场必然的路径依赖反噬。 本文字数4008 手搓量丨85%AI含量丨15% 11月底，彭博亿万富翁指数跳出了一个让华尔街唏嘘的数字：90岁的“华尔街狼王”、“恶意收购之父”卡尔·伊坎，个人净资产跌到了约12亿美元。 目前，这个数字勉强回弹到13亿美元左右。而按口径更宽松的福布斯实时榜算，他的身家是16亿至17亿美元。早在今年9月福布斯美国400富豪榜揭榜时，伊坎以42亿美元的估算身家落榜，终结了连续39年在榜的纪录。随后不到三个月，按福布斯同口径衡量，他的财富又蒸发了约60%。 账面亏钱之外，“狼王”还面临已经顶到眼前的债务悬崖。截至",
+     "source": "虎嗅",
+     "zh": "90岁狼王，败光200多亿刀"
+    },
+    {
+     "title": "熊猫推出“P24Q4”23.8 英寸显示器：2K 75Hz，529 元",
+     "link": "https://www.ithome.com/1/037/443.htm",
+     "pubDate": "Sat, 05 Dec 2026 07:05:49 GMT",
+     "summary": "IT之家 12 月 5 日消息，熊猫现已在京东上架“P24Q4”23.8 英寸显示器，该机主打 2K 75Hz，定价为 529 元，部分地区国补后低至 476 元。 京东 熊猫 P24Q4 显示器 529 元 直达链接 该机配备一块 2560x1440 分辨率 75Hz IPS LCD 面板，亮度 350 尼特，对比度 1000:1，响应速度 5ms，显示器支持 8-Bit 色彩，覆盖 110% sRGB 色域容积。 该机支架支持俯仰，显示器本体支持 VESA 75x75mm 壁挂，提供 1 个 HDMI 2.0、1 个 DP 1.2、1 个 3.5mm 音频接口。 IT之家附产品参数：",
+     "source": "IT之家",
+     "zh": "熊猫推出“P24Q4”23.8 英寸显示器：2K 75Hz，529 元"
+    },
+    {
      "title": "Coupang火箭配送入驻，两人团队怎么排期才不崩？",
      "link": "https://www.baijing.cn/question/639185",
      "pubDate": "Sat, 05 Dec 2026 07:05:16 +0000",
@@ -1730,30 +1866,6 @@ window.INDUSTRY_DATA = {
      "zh": "Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment (Yuki Naganawa/Nikkei Asia)"
     },
     {
-     "title": "明基“MA320UG”31.5 英寸镜面显示器上架：专为 Mac 影像创作者打造，4K 120Hz + 双雷电 4，6999 元",
-     "link": "https://www.ithome.com/1/037/403.htm",
-     "pubDate": "Sat, 05 Dec 2026 06:49:08 GMT",
-     "summary": "IT之家 12 月 5 日消息，明基 BenQ 旗下专为 Mac 影像创作者打造的显示器产品“MA320UG”现已在京东上架，该机采用 Nano Gloss Panel 镜面面板，主打 4K 120Hz，定价为 6999 元。 京东 明基（BenQ）MA320UG 显示器 6999 元 直达链接 该机配备一块 31.5 英寸 3840×2160 分辨率 120Hz 刷新率 IPS + LED，提供 5ms 响应时间，450nits 亮度、2000:1 原生对比度，拥有 VESA DisplayHDR 400 认证，覆盖 &nbsp;99% sRGB、98% DCI-P3 色域，内置 2× 3W",
-     "source": "IT之家",
-     "zh": "明基“MA320UG”31.5 英寸镜面显示器上架：专为 Mac 影像创作者打造，4K 120Hz + 双雷电 4，6999 元"
-    },
-    {
-     "title": "国家级脑机接口数据中心启动筹建",
-     "link": "https://www.ithome.com/1/037/402.htm",
-     "pubDate": "Sat, 05 Dec 2026 06:47:36 GMT",
-     "summary": "IT之家 12 月 5 日消息，据第一财经消息，在今日举行的浦江创新论坛 2026 脑机接口大会开幕式上，国家级脑机接口数据中心筹建启动。 IT之家获悉，该数据中心是临港实验室牵头建设的脑机数据核心基础设施，依托高性能算力底座、自主可控的数据治理体系和行业级可信数据空间，汇聚多模态、全类型的脑机接口临床与科研数据， 为全行业提供从数据全生命周期管理、隐私计算协同分析，到脑机接口基座模型训练等的一站式服务 。 延伸阅读 此次启动仪式的举办场合为浦江创新论坛 2026 脑机接口大会。该大会于 2026 年 12 月 3 日至 6 日在上海举办，由上海市科委、闵行区政府、虹桥国际中央商务区管委会、临",
-     "source": "IT之家",
-     "zh": "国家级脑机接口数据中心启动筹建"
-    },
-    {
-     "title": "B站推出 AI 开源先锋计划，将为开发者账号提供快捷官方认证通道",
-     "link": "https://www.ithome.com/1/037/401.htm",
-     "pubDate": "Sat, 05 Dec 2026 06:42:59 GMT",
-     "summary": "IT之家 12 月 5 日消息，B站宣布推出 AI 开源先锋计划，号称“面向 AI 开发者与 AI 研究员提供亿级流量与生态资源专项扶持”， 加入计划的开发者在B站发布视频或图文，均有机会进入优先推荐池，瓜分亿级流量 。 此外，B站将为开发者开启快捷认证通道， 帮其快速获得“AI 工程师”或“AI 研究员”官方认证 ，建立个人品牌影响力。围绕技术解读、项目展示、产品体验等场景，开发者有机会通过B站对接顶尖高校、头部 AI 企业等项目合作资源。 B站表示，近年来，越来越多开发者涌入平台，分享开源项目、AI 工具实测、行业观察与编程教学等内容。数据显示， 过去一年，B站 AI 开发者数量同比增长 ",
-     "source": "IT之家",
-     "zh": "B站推出 AI 开源先锋计划，将为开发者账号提供快捷官方认证通道"
-    },
-    {
      "title": "墨西哥近岸外包客户对本地化素材接受度差，是内容问题还是渠道问题？",
      "link": "https://www.baijing.cn/question/639184",
      "pubDate": "Sat, 05 Dec 2026 06:41:54 +0000",
@@ -1762,36 +1874,12 @@ window.INDUSTRY_DATA = {
      "zh": "墨西哥近岸外包客户对本地化素材接受度差，是内容问题还是渠道问题？"
     },
     {
-     "title": "高德地图发布杭州全空间无人智能底座：可根据车流量动态调整当地信号灯、公共交通实现即时提醒",
-     "link": "https://www.ithome.com/1/037/400.htm",
-     "pubDate": "Sat, 05 Dec 2026 06:39:26 GMT",
-     "summary": "IT之家 12 月 5 日消息，阿里巴巴集团旗下高德地图在第八届浙江国际智慧交通产业博览会上发布了“杭州全空间无人体系空间智能底座”。依托这一底座，高德将在杭州围绕无人快递、交通治堵、城市出行三大方向，推进全空间无人体系示范场景应用落地。 据高德介绍，该底座以一张全空间底图为基础，实现多类装备统一接入、语义统一和智能体调度，并可面向低空、地面、水域开展任务编排与冲突协同。通过打通感知、决策、行动、反馈各环节，该底座将推动无人装备从单点作业走向体系运行，为城市级自主运行提供支撑，让城市运行更安全、更高效。 依托这一底座，高德将携手杭州推进三大先导场景建设。在无人快递场景，杭州智运通 AI 监管服",
-     "source": "IT之家",
-     "zh": "高德地图发布杭州全空间无人智能底座：可根据车流量动态调整当地信号灯、公共交通实现即时提醒"
-    },
-    {
-     "title": "“永久授权”不永久：部分 Adobe Acrobat 2020 用户反馈买断失效",
-     "link": "https://www.ithome.com/1/037/398.htm",
-     "pubDate": "Sat, 05 Dec 2026 06:38:51 GMT",
-     "summary": "IT之家 12 月 5 日消息，科技媒体 NeoWin 昨日（12 月 4 日）发布博文， 报道称部分 Adobe Acrobat 2020 用户反馈，其买断的“永久授权”失效，导致无法正常使用该工具。 IT之家注：Acrobat 2020 是 Adobe 的 PDF 软件，属于永久授权（买断）版本，与订阅制的 Acrobat DC 相对，主要面向希望一次付费、长期使用的个人、企业和机构用户。 根据用户反馈在 12 月以来，无法正常打开 Adobe Acrobat 2020 应用，并要求输入序列号。此外至少有一名用户还收到了“您的 Adobe 订阅已被取消”的防欺诈提示。 受此影响，部分非营利",
-     "source": "IT之家",
-     "zh": "“永久授权”不永久：部分 Adobe Acrobat 2020 用户反馈买断失效"
-    },
-    {
      "title": "TikTok Shop 巴西站达人佣金给到 18%，为什么本地达人还是不愿接葡语素材？",
      "link": "https://www.baijing.cn/question/639183",
      "pubDate": "Sat, 05 Dec 2026 06:35:48 +0000",
      "summary": "我们做美妆个护，巴西站刚起量两个月，团队 6 人，月达人预算约 1.5 万美元。给本地中腰部达人开 18% 佣金加固定坑位费，样品也寄了，但接受率只有两成左右。复盘发现一个明显卡点：我们提供的素材是英文脚本直译成葡语，达人反馈“像广告片不像 TikTok”，完播率比他们自己拍的日常口播低近一半，转化也差。已经试过找本地翻译改文案、换成巴西葡语配音，效果仍不理想，感觉问题不只是语言，而是素材节奏和表达方式跟本地内容生态不匹配。现在卡在要不要放弃统一素材模板、改用达人原生拍摄加轻度脚本引导。想直接问：在巴西站，佣金之外你们判断一个达人值不值得长期合作，最先看的是素材自主度还是历史带货数据？",
      "source": "白鲸出海",
      "zh": "TikTok Shop 巴西站达人佣金给到 18%，为什么本地达人还是不愿接葡语素材？"
-    },
-    {
-     "title": "淘宝闪购升级听障骑手无障碍功能，依托 AI 技术助力骑手与外界互动",
-     "link": "https://www.ithome.com/1/037/397.htm",
-     "pubDate": "Sat, 05 Dec 2026 06:35:46 GMT",
-     "summary": "IT之家 12 月 5 日消息，淘宝闪购宣布进一步升级骑手无障碍功能，依托 AI 技术帮助听障骑手进行无障碍沟通，同时进一步保证其安全性。 淘宝闪购表示，如今在智能尾灯与智能手环联动下，骑士能够通过震动感知后方来车；AI 预判下，可一键生成求助卡，覆盖绝大多数场景；现场语音可实时转文字，电子沟通卡上来回互动不卡壳；文字转语音进行智能电话外呼，也进行了自定义升级，满足更多需求。 淘宝闪购表示，平台通过线上问卷、面对面圆桌等调研发现，无声骑士跑单的挑战不是体力或路线，而是沟通不对称：听不见提示音、接不了电话、说不清异常、找不到人问路等等。以取餐环节为例，因为“说不清”，66.77% 骑士表示商家出",
-     "source": "IT之家",
-     "zh": "淘宝闪购升级听障骑手无障碍功能，依托 AI 技术助力骑手与外界互动"
     },
     {
      "title": "Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May (New York Times)",
@@ -1834,28 +1922,12 @@ window.INDUSTRY_DATA = {
      "zh": "800万年薪难招人、一名患者15万美元：中国药企闯关全球试验"
     },
     {
-     "title": "美国站品牌备案刚过就触发二审，本地化素材会不会成为审核减分项？",
-     "link": "https://www.baijing.cn/question/639181",
-     "pubDate": "Sat, 05 Dec 2026 06:18:40 +0000",
-     "summary": "北美站做宠物智能饮水机，团队6人，刚起量阶段，月广告预算1.5万美元左右。上周品牌备案刚通过，紧接着账号就进了二审，要求提供采购发票和供应商信息。我怀疑跟主图素材有关——我们直接用了国内拍摄的图，画面里有中文标签和国内插头规格，美国站评论区有人提到“看着不像本地品牌”。现在材料已提交一次被打回，理由是发票信息与后台不一致。想确认的是：二审阶段重新拍一套符合北美审美的场景图和包装图，对审核通过率到底有没有实质帮助，还是应该先把发票和供应链文件对齐再说？",
-     "source": "白鲸出海",
-     "zh": "美国站品牌备案刚过就触发二审，本地化素材会不会成为审核减分项？"
-    },
-    {
      "title": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia&apos;s China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)",
      "link": "https://www.techmeme.com/261205/p1#a261205p1",
      "pubDate": "Sat, 05 Dec 2026 01:10:01 -0500",
      "summary": "Nick Wingfield / The Information : Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% &nbsp; &mdash;&nbsp; President Donald Trump initially asked for a 50% share of Nvidia's chip sales in Chi",
      "source": "Techmeme",
      "zh": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia&apos;s China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)"
-    },
-    {
-     "title": "巴西独立站接了Pix，为什么投放CPA反而涨了？",
-     "link": "https://www.baijing.cn/question/639180",
-     "pubDate": "Sat, 05 Dec 2026 06:09:30 +0000",
-     "summary": "我们做拉美独立站，主卖手机配件，巴西站起量中，月投放预算大概8万雷亚尔，团队5个人。上个月接入了Pix支付，本以为能提升转化，结果Meta投放的CPA从45雷亚尔涨到68雷亚尔，Pix订单占比虽然到了35%，但整体ROI没改善。已经试过调整素材和受众，也加了Pix的支付引导文案，卡在不知道是Pix用户客单价偏低拉高了整体成本，还是接入后结账流程有流失。想直接问：巴西站接Pix后投放成本上涨，是该先查支付环节的转化漏斗，还是直接砍掉低效广告组？",
-     "source": "白鲸出海",
-     "zh": "巴西独立站接了Pix，为什么投放CPA反而涨了？"
     },
     {
      "title": "年轻人自认“蟑螂”，映出印度一代“备考无产阶级”的死局",
@@ -1882,18 +1954,10 @@ window.INDUSTRY_DATA = {
      "zh": "Hungryroot Coupon Codes: 30% Off This December 2026"
     },
     {
-     "title": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？",
-     "link": "https://www.huxiu.com/article/4911139.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 13:58:35 +0800",
-     "summary": "本文来自微信公众号： 反熵 ，作者：司马大大 当全球众多卫星互联网运营商还在为每一颗卫星的成功入轨而庆祝时，马斯克已经准备主动淘汰近千颗在轨卫星。 12月1日，SpaceX旗下星链（Starlink）宣布，由于提高了内部安全标准，计划对约1000颗卫星实施受控离轨，使其在重返大气层的过程中烧毁。这相当于目前星链在轨卫星总量的近十分之一。 就在几天前，美国联邦通信委员会（FCC）附条件批准SpaceX部署最多100万颗太空算力卫星，用于建设名为Starmind（星脑）的太空数据中心星座。 相比百万颗卫星的扩张计划，这次主动退役或许更值得星链的竞争对手警惕。扩张体现了一个星座的规模雄心，敢于主动淘",
-     "source": "虎嗅",
-     "zh": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？"
-    },
-    {
      "title": "Pipedream Cybersecurity Incident",
      "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
      "pubDate": "Sat, 05 Dec 2026 05:43:42 +0000",
-     "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 8 # Comments: 1",
+     "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 10 # Comments: 2",
      "source": "Hacker News",
      "zh": "Pipedream Cybersecurity Incident"
     },
@@ -1901,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
      "link": "https://bspicesim.com/",
      "pubDate": "Sat, 05 Dec 2026 04:52:49 +0000",
-     "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 40 # Comments: 12",
+     "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 48 # Comments: 16",
      "source": "Hacker News",
      "zh": "BetterSPICE is a free, open-source SPICE circuit simulator"
     },
@@ -1909,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "What broke when I enabled PQC for Git and SSH",
      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
      "pubDate": "Sat, 05 Dec 2026 04:34:53 +0000",
-     "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 53 # Comments: 11",
+     "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 58 # Comments: 15",
      "source": "Hacker News",
      "zh": "What broke when I enabled PQC for Git and SSH"
     },
@@ -1920,22 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "QQ早已告别全民社交",
      "source": "钛媒体",
      "zh": "时代悲歌？月活连涨三个季度，QQ为何还是活成了“贴吧”"
-    },
-    {
-     "title": "无人再爱比特币",
-     "link": "https://www.tmtpost.com/8229982.html",
-     "pubDate": "Sat, 05 Dec 2026 11:08:29 +0800",
-     "summary": "比特币跌到两年来最低，谷歌搜索热度只有2月高峰时的四分之一",
-     "source": "钛媒体",
-     "zh": "无人再爱比特币"
-    },
-    {
-     "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
-     "link": "https://www.tmtpost.com/8229365.html",
-     "pubDate": "Sat, 05 Dec 2026 11:06:48 +0800",
-     "summary": "大语言模型只是起点，空间智能才是通往物理世界的钥匙",
-     "source": "钛媒体",
-     "zh": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人"
     }
    ]
   },
@@ -2194,6 +2242,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "福建省政府已成立沈海高速福鼎隧道着火事故调查组",
+     "link": "https://finance.eastmoney.com/news/11790,202612053948417623.html",
+     "pubDate": "Sat, 05 Dec 2026 15:16:00 +0800",
+     "summary": "今天0时许，一辆重型半挂牵引车在沈海高速福建福鼎段吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困，事故已造成26人遇难。事故发生后，多个部门的救援人员赶到现场展开救援和伤员救治工作。 记者从福建省安委会了解到，福建省政府已成立事故调查组，将尽快查明事故原因，并按照“四不放过”原则，依法依规严肃追责问责。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "福建省政府已成立沈海高速福鼎隧道着火事故调查组"
+    },
+    {
+     "title": "伊朗哈塔姆·安比亚中央司令部称美军F-16战机发生“误击”事件",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948417425.html",
+     "pubDate": "Sat, 05 Dec 2026 15:11:56 +0800",
+     "summary": "当地时间5日，伊朗哈塔姆·安比亚中央司令部表示，美军F-16战机发生“误击”事件。伊朗方面称，根据记录信息以及从伊朗防空系统获取的数据，一架美军F-16战斗机在霍尔木兹海峡附近坠毁，其原因是遭到了另一架美军F-16战斗机发射的导弹袭击。 据美国方面4日消息，美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。 当地时间4日，美国总统特朗普就美军F-16战斗机坠毁一事表示，目前尚不清楚该战机是被击中还是自身出现故障，飞行员安然无恙。此外，特朗普在接受采访时还称，飞行员已经被接回。 随后，美军中央司令部4日在社交媒体上证实，当天在阿曼海岸附近“成功营救了一名紧急弹射跳伞的美军F",
+     "source": "东方财富股票",
+     "zh": "伊朗哈塔姆·安比亚中央司令部称美军F-16战机发生“误击”事件"
+    },
+    {
+     "title": "投行评级放榜！14家获A类 综合实力全面较量",
+     "link": "https://finance.eastmoney.com/news/1344,202612053948417230.html",
+     "pubDate": "Sat, 05 Dec 2026 15:09:00 +0800",
+     "summary": "12月4日，中证协公布证券公司投行业务三项质量评价结果。 投行业务质量 综合 性评价方面，2025年度开展投行业务的92家证券公司中，A类14家、B类64家、C类14家；债券业务执业质量评价方面，95家中，A类19家、B类57家、C类19家；财务顾问业务执业质量评价方面，39家中，A类6家、B类25家、C类8家。 中证协表示，评价结果总体客观反映了各证券公司执业质量状况，符合市场预期。评价结果的公开发布与监管运用，有利于发挥\"指挥棒\"导向作用，推动证券公司持续提升执业质量、内控水平和服务能力。下一步，在证监会指导下，证券业协会将不断完善证券公司投行业务评价制度机制，更好激励约束行业机构强化使命",
+     "source": "东方财富股票",
+     "zh": "投行评级放榜！14家获A类 综合实力全面较量"
+    },
+    {
+     "title": "一则传闻引爆币圈恐慌！比特币加速“失血” 原因找到了？",
+     "link": "https://finance.eastmoney.com/news/1344,202612053948417185.html",
+     "pubDate": "Sat, 05 Dec 2026 15:04:06 +0800",
+     "summary": "过去几天，随着“量子恐慌”持续发酵，以比特币为代表的加密货币“大失血”。而周五，跌势进一步加速，就连马斯克的安抚也丝毫未能缓解投资者的恐慌情绪。 北京时间12月5日，比特币继跌破5万美元关口后直线跳水，一度暴跌22%，跌破42000美元，创下2024年初以来的最低价。 行情数据显示，截至发稿，比特币仍大跌近13%，报44932.39美元，年内跌幅接近50%。其他加密货币品种同步重挫，以太坊跌超8%，SOL跌超13%，XRP跌超10%。 暴跌引发了大规模爆仓。根据CoinGlass的最新数据，近24小时，全网加密货币市场近53万人被爆仓，爆仓总金额超39亿美元。 据数据提供商Glassnode统",
+     "source": "东方财富股票",
+     "zh": "一则传闻引爆币圈恐慌！比特币加速“失血” 原因找到了？"
+    },
+    {
+     "title": "巴基斯坦总理：确保所有人质安全获救是首要任务",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948416925.html",
+     "pubDate": "Sat, 05 Dec 2026 15:03:52 +0800",
+     "summary": "巴基斯坦总理办公室5日发表声明说，巴总理夏巴兹强烈谴责发生在该国西南部俾路支省贾盖地区一处采矿项目营地的恐怖袭击事件，强调确保所有人质安全获救是首要任务。 声明说，夏巴兹已指示俾路支省政府和安全部队在行动中确保所有人质安全。夏巴兹表示，恐怖分子企图破坏巴基斯坦的经济和发展项目，其邪恶图谋永远不会得逞。 夏巴兹总理指示有关部门持续密切关注事态发展，并采取一切可能的措施，确保所有人质安全获释。 巴基斯坦俾路支省政府5日发表声明说，该省贾盖地区一个采矿项目营地当天遭恐怖分子袭击，多名人质被劫持，其中包括外国公民。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "巴基斯坦总理：确保所有人质安全获救是首要任务"
+    },
+    {
      "title": "四家新势力车企三季报：徘徊于盈亏线",
      "link": "http://www.eeo.com.cn/2026/1205/1114439.shtml",
      "pubDate": "Sat, 05 Dec 2026 15:02:51 +0800",
@@ -2202,12 +2290,44 @@ window.INDUSTRY_DATA = {
      "zh": "四家新势力车企三季报：徘徊于盈亏线"
     },
     {
+     "title": "盘后暴涨63%！三星150亿美元收购消息，引爆美国散热巨头Modexus股价",
+     "link": "https://finance.eastmoney.com/news/11228,202612053948417323.html",
+     "pubDate": "Sat, 05 Dec 2026 15:00:00 +0800",
+     "summary": "三星 电子 公司正积极洽谈收购 Modexus Solutions Inc .，交易金额约 150亿美元 。Modexus是美国 数据中心 冷却系统制造商。 据彭博社援引知情人士消息称，这项交易最快可能在下周公布，这将是 韩国公司在海外进行的最大规模收购 。 知情人士透露，目前尚未做出最终决定，时间可能变更或谈判破裂。 报道称，科技和能源公司正竞相在 数据中心 及其所需基础设施上付出巨额支出，这笔交易将是 人工智能 热潮推动的交易中最新一笔。Modexus增长最快的业务为扩展 数据中心 容量的超大规模重型冷却系统。若交易达成，将助力三星在亚洲和美国市场更好地与大金工业、LG 电子 和维谛技术等",
+     "source": "东方财富股票",
+     "zh": "盘后暴涨63%！三星150亿美元收购消息，引爆美国散热巨头Modexus股价"
+    },
+    {
      "title": "黄仁勋闭门纪要曝光“复职内幕”：万斯亲自致电“保驾”，白宫出面为复职背书",
      "link": "https://wallstreetcn.com/articles/3787427",
      "pubDate": "Sat, 05 Dec 2026 14:58:40 +0800",
      "summary": "美国众议院外交事务委员会12月4日公布了英伟达CEO黄仁勋本周闭门作证的253页完整记录。这份记录首次还原了黄仁勋突然辞职后，如何在白宫的直接介入下重返公司的全过程。 据NBC新闻等媒体12月5日报道，纪要显示，美国副总统万斯曾亲自致电黄仁勋，转达特朗普政府对其回归的明确支持，白宫并主动提出可向英伟达董事会提供背书，确认黄仁勋复职不构成国家安全风险。 这份文件的公开，使得黄仁勋在英伟达辞任约一周后即重返公司这一震惊商界的事件，第一次有了详细的幕后记录。在长达12小时的闭门问询中，黄仁勋回答“我不记得”或“我不知道”逾150次，令美国两党议员深感不满。 万斯致电，白宫承诺“国家安全无风险” 黄仁",
      "source": "华尔街见闻",
      "zh": "黄仁勋闭门纪要曝光“复职内幕”：万斯亲自致电“保驾”，白宫出面为复职背书"
+    },
+    {
+     "title": "刚刚集体拉升！黄仁勋传出新消息",
+     "link": "https://stock.eastmoney.com/news/11228,202612053948416454.html",
+     "pubDate": "Sat, 05 Dec 2026 14:48:00 +0800",
+     "summary": "北京时间12月5日下午，在美股暗盘市场上， AI硬科技股集体拉升 。截至发稿， 美光科技 暗盘涨近2%， 超威半导体 （AMD）暗盘涨超1.80%， 闪迪 暗盘涨1.22%， 迈威尔科技 、 博通 、 英特尔 、 希捷科技 等暗盘均飘红。 消息面上，当地时间周五，美国总统 特朗普坚定支持 英伟达 首席执行官黄仁勋 。此前一场激烈的国会听证会再次引发外界质疑。特朗普表示，没有黄仁勋，这家芯片制造商可能会垮掉。 路透社称，特朗普曾亲自干预，恢复黄仁勋的职位。他还表示，曾告诉共和党人可按他们认为合适的方式质询这位高管。特朗普周五前往亚利桑那州前对记者说：“我认为他遇到的是我很久以来见过的最严厉的提问",
+     "source": "东方财富资讯",
+     "zh": "刚刚集体拉升！黄仁勋传出新消息"
+    },
+    {
+     "title": "北交所打新资金放量远超过往两年 网上冻资71万亿 谁是主力？",
+     "link": "https://stock.eastmoney.com/news/11215,202612053948415738.html",
+     "pubDate": "Sat, 05 Dec 2026 14:33:00 +0800",
+     "summary": "北交所新股网上申购持续升温，普通投资者参与热情进一步抬升。 Wind数据显示，2026年以来，北交所已有72只新股上市，普通投资者网上冻结资金合计达 71.18万亿元 ，不仅远超2025年全年的16.77万亿元和2024年全年的5.21万亿元，也超过前两年冻资总额之和。 北交所打新热度为何攀升？ 综合 业内人士分析，新股供给扩容、全额现金申购与比例配售机制，以及一二级价差带来的赚钱效应，共同提升了资金参与意愿。其中，制度设计降低了申购门槛，并提高了获配结果的可预期性；新股供给扩容及行业结构与当前市场主线契合，则进一步放大了申购热度。 北交所打新资金积极涌入，今年已超前两年总和 北交所新股网上申",
+     "source": "东方财富资讯",
+     "zh": "北交所打新资金放量远超过往两年 网上冻资71万亿 谁是主力？"
+    },
+    {
+     "title": "单日9张罚单 券商营业部负责人犯出多项错 套取业绩提成、虚假报销都有了",
+     "link": "https://stock.eastmoney.com/news/11215,202612053948415637.html",
+     "pubDate": "Sat, 05 Dec 2026 14:33:00 +0800",
+     "summary": "监管对券商廉洁从业的穿透式检查正深入一线。 12月4日，陕西、浙江两地证监局集中披露9张罚单，涉及 财通证券 、开源证券及 第一创业 证券。 财通证券 一日连收三张警示函。除公司主体外，曾在 财通证券 温岭泽国泽牧路证券营业部从业的陈海群，以及在公司负责任职管理工作的部门负责人马笑渊，均被浙江证监局采取出具警示函措施。 开源证券收到4张罚单。曾在开源证券西安西大街证券营业部担任证券经纪人的谢丹、李丹、谢海东，以及时任营业部负责人王冠楠，被陕西证监局采取出具警示函措施；曾在该营业部担任市场总监的阎瑞超，以及该营业部本身，被采取监管谈话措施。 第一创业 证券收到2张罚单。公司西安唐延路证券营业部及",
+     "source": "东方财富资讯",
+     "zh": "单日9张罚单 券商营业部负责人犯出多项错 套取业绩提成、虚假报销都有了"
     },
     {
      "title": "海外卖出7万辆后回国上市，比亚迪鲨鱼能否撬动皮卡市场“一超多强”格局？",
@@ -2240,6 +2360,14 @@ window.INDUSTRY_DATA = {
      "summary": "一场未经证实的关于人工智能在密码学领域取得根本性突破的传闻，精准击穿了加密货币市场的脆弱防线，引发了一场极具破坏性的恐慌抛售。这起事件不仅凸显了杠杆资金在利空传言面前的极度敏感，也暴露了全球金融市场对底层加密算法安全性的深层焦虑。 当地时间12月4日，争议人物Martin Shkreli爆料， OpenAI已向美国情报机构披露了关于“P=BQP”的数学证明，并声称广泛使用的P-256椭圆曲线加密算法已遭遇“实用性攻破”。 然而，OpenAI的现任研究人员及科学家随后迅速且明确地否认了这一说法。 OpenAI科学家Dan Roberts与前研究员Will Depue均出面澄清，表示公司内部高层已",
      "source": "华尔街见闻",
      "zh": "P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？"
+    },
+    {
+     "title": "旺季超长待机！东南亚集运反常旺势延续数月 近洋班轮公司加码布局",
+     "link": "https://stock.eastmoney.com/news/11219,202612053948409874.html",
+     "pubDate": "Sat, 05 Dec 2026 13:32:02 +0800",
+     "summary": "今年的东南亚集运市场，“ 旺 ”得很不寻常。 一位江苏的货代人士告诉财联社记者，“从八、九月份到现在，运价一直处于很高的水平，太反常了。当前进入了传统旺季阶段，再度支撑运价维持高位水平。” 财联社记者从货代 物流 公司方面进一步获悉，目前东南亚市场多条航线爆舱，包括华南至越南胡志明、马来西亚巴生、菲律宾马尼拉等，区域集运市场运费处于较高水平。 运去哪相关负责人告诉财联社记者，本轮爆舱除了传统旺季来临之外，还有诸多驱动因素。需求端， 美国关税政策之下，中国制造商将原料、半成品运往东南亚加工组装再出口，推高中国至东南亚的短程海运需求 ；供给端， 近两年新交付的集装箱船以远洋航线大型船舶为主，近洋 ",
+     "source": "东方财富资讯",
+     "zh": "旺季超长待机！东南亚集运反常旺势延续数月 近洋班轮公司加码布局"
     },
     {
      "title": "从IMF总裁到欧央行行长，拉加德再添新身份",
@@ -2352,86 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
      "source": "MarketWatch",
      "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高",
-     "link": "https://wallstreetcn.com/articles/3787414",
-     "pubDate": "Sat, 05 Dec 2026 09:44:46 +0800",
-     "summary": "在全球金融市场因人工智能交易剧烈波动之际，英国蓝筹股指富时100指数一度突破11,000点大关，以防御型配置和强劲股息回报成为全球资金的避风港。 周五，受能源巨头、银行及必需消费品板块推动， 英国富时100指数盘中首次触及11,021.58点的历史峰值，最终收涨0.5%至10,976.26点，刷新收盘纪录 。 今年以来该指数累计涨幅已超过10%，跑赢标普500指数、纳斯达克100指数以及德国和法国主要股指。 与英股的稳健走势相反，周五美国科技股遭遇新一轮抛售。 华尔街见闻提及 ，英伟达推迟原本应在周五提交的10-Q季报，其股价随即走低。这一消息与 OpenAI第四季度营收落后内部目标的报道 相",
-     "source": "华尔街见闻",
-     "zh": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高"
-    },
-    {
-     "title": "2027见闻历，财经人的桌面必备“神历”",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Sat, 05 Dec 2026 09:44:19 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
-     "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
-     "link": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 20:30:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg"
-    },
-    {
-     "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
-     "link": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 19:30:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data"
-    },
-    {
-     "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-     "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:38:00 GMT",
-     "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
-     "source": "MarketWatch",
-     "zh": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:30:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-     "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 23:08:10 GMT",
-     "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
-     "source": "Financial Times",
-     "zh": "Nvidia finds ‘material weaknesses’ in controls over financial reporting"
-    },
-    {
-     "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:08:00 GMT",
-     "summary": "The company says senior leaders “failed to set an appropriate tone.”",
-     "source": "MarketWatch",
-     "zh": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
-    },
-    {
-     "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
-     "link": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 18:06:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Barrick reports 'attack' at Reko Diq copper project in Pakistan"
-    },
-    {
-     "title": "Cassiar Gold prices private placement worth $3.53M",
-     "link": "https://seekingalpha.com/news/4679759-cassiar-gold-prices-private-placement-worth-353m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 18:00:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cassiar Gold prices private placement worth $3.53M"
     }
    ]
   },

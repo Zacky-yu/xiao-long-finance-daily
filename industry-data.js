@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 19:31:52",
+ "generated_at": "2026/12/5 19:51:52",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+     "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+     "pubDate": "Sat, 05 Dec 2026 11:30:00 +0000",
+     "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
+     "source": "WIRED",
+     "zh": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed"
+    },
+    {
      "title": "这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点",
      "link": "https://www.huxiu.com/article/4911202.html?f=rss",
      "pubDate": "Sat, 05 Dec 2026 19:20:33 +0800",
@@ -1837,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
      "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
      "pubDate": "Sat, 05 Dec 2026 10:43:18 +0000",
-     "summary": "Article URL: https://blog.euhe.eu/posts/second-hand-router-backdoor/ Comments URL: https://news.ycombinator.com/item?id=50772179 Points: 24 # Comments: 7",
+     "summary": "Article URL: https://blog.euhe.eu/posts/second-hand-router-backdoor/ Comments URL: https://news.ycombinator.com/item?id=50772179 Points: 40 # Comments: 18",
      "source": "Hacker News",
      "zh": "My second-hand 5G router came with a Tailscale backdoor named after me"
     },
@@ -1853,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Attention Costs $100k",
      "link": "https://tornikeo.com/your-attention-costs-100k/",
      "pubDate": "Sat, 05 Dec 2026 10:41:53 +0000",
-     "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 47 # Comments: 7",
+     "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 89 # Comments: 26",
      "source": "Hacker News",
      "zh": "Attention Costs $100k"
     },
@@ -1933,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "California to require businesses to provide customers with human support",
      "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
      "pubDate": "Sat, 05 Dec 2026 08:00:58 +0000",
-     "summary": "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 65 # Comments: 19",
+     "summary": "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 78 # Comments: 24",
      "source": "Hacker News",
      "zh": "California to require businesses to provide customers with human support"
     },
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "刚收到Coupang入驻审核通过的通知，要求两周内完成火箭配送的入库预约和首批上架。我们做韩国站厨房小家电，团队就两个人，一个管选品一个管运营，没有专门的韩国本地对接人。已经试过按Coupang后台的卖家指南自己填，但入库预约的时段放出来很快被抢完，第一次没抢到，第二批货卡在仁川仓外等了两天。现在纠结的是：是先集中人力把火箭配送的SKU数压到最少跑通流程，还是同步铺普通配送先出单？想问问有经验的同行，这种人手和排期约束下，入驻期该优先保哪条线？",
      "source": "白鲸出海",
      "zh": "Coupang火箭配送入驻，两人团队怎么排期才不崩？"
-    },
-    {
-     "title": "Sensor Tower: X saw average user time spent surge ~40% YTD through late November; Instagram, YouTube, TikTok have stayed roughly the same, while Reddit declined (Moses Sternstein/a16z)",
-     "link": "https://www.techmeme.com/261205/p5#a261205p5",
-     "pubDate": "Sat, 05 Dec 2026 02:05:01 -0500",
-     "summary": "Moses Sternstein / a16z : Sensor Tower: X saw average user time spent surge ~40% YTD through late November; Instagram, YouTube, TikTok have stayed roughly the same, while Reddit declined &nbsp; &mdash;&nbsp; There have been at least three times (but probably more) that X fka Twitter has been declare",
-     "source": "Techmeme",
-     "zh": "Sensor Tower: X saw average user time spent surge ~40% YTD through late November; Instagram, YouTube, TikTok have stayed roughly the same, while Reddit declined (Moses Sternstein/a16z)"
     }
    ]
   },
@@ -2242,6 +2242,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "时政眼｜制造强省，何以“先进”？山东这场高规格大会释放强烈信号",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948439344.html",
+     "pubDate": "Sat, 05 Dec 2026 19:39:59 +0800",
+     "summary": "“先进”二字，好写，也难写。 写在纸上，落笔即成。写进车间，一道工艺要反复打磨，一项技术要经得起检验，往往得用几年甚至几十年。 12月4日，山东召开全省先进制造业大会。省委、省人民政府主要负责同志出席并讲话，各市和省直有关部门单位“一把手”悉数参会，海信、浪潮、东方航天港等企业负责人登台发言。 “这次会议，对我省推进先进制造业高质量发展，进一步发出了动员令。” 这场高规格大会释放了什么信号？ 会议新闻通稿里的一句话说得直白：以更加务实举措推动先进制造业高质量发展，为现代化强省建设提供坚实支撑！ 发展先进制造业，关键要在“先进”二字上下功夫。一个制造大省，凭什么“先进”？ 01 先进，有先进的比",
+     "source": "东方财富股票",
+     "zh": "时政眼｜制造强省，何以“先进”？山东这场高规格大会释放强烈信号"
+    },
+    {
+     "title": "今日已有71个沉寂16至17年的比特币地址被激活 合计3550枚BTC",
+     "link": "https://stock.eastmoney.com/news/1439,202612053948438250.html",
+     "pubDate": "Sat, 05 Dec 2026 19:36:12 +0800",
+     "summary": "据Whale Alert监测，北京时间12月5日0时至18:17，共有71个沉寂约16至17年的地址被激活，每个地址内含50枚BTC，合计3550枚BTC，按目前比特币44896.8美元计算，合计约1.59亿美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "今日已有71个沉寂16至17年的比特币地址被激活 合计3550枚BTC"
+    },
+    {
+     "title": "沙特主导联军空袭胡塞武装控制下的也门首都萨那",
+     "link": "https://finance.eastmoney.com/news/11798,202612053948437736.html",
+     "pubDate": "Sat, 05 Dec 2026 19:34:19 +0800",
+     "summary": "据总台也门萨那报道员消息，当地时间5日下午，沙特主导的联军空袭了也门胡塞武装控制下的首都萨那。总台报道员在萨那听到战斗机飞过的声音和至少五次巨大的爆炸声。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "沙特主导联军空袭胡塞武装控制下的也门首都萨那"
+    },
+    {
+     "title": "大手笔！603501，拟84亿元“追光”",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948437961.html",
+     "pubDate": "Sat, 05 Dec 2026 19:34:01 +0800",
+     "summary": "豪威集团 重金“追光”。 12月4日晚间， 豪威集团 （603501.SH，00501.HK）公告拟以现金方式收购南京镭芯 光电股份 有限公司（简称“镭芯光电”）49名股东合计持有的99.1671%股份，交易对价约84.29亿元。交易完成后，镭芯光电将成为 豪威集团 控股子公司并纳入合并报表范围。 据披露，镭芯光电是国内高功率CW-DFB激光芯片IDM厂商，业务覆盖激光器芯片及光源模组研发、设计、制造与销售全链条，核心产品CW-DFB激光器及相关光源模组是AI算力 数据中心 硅光模块的核心光源芯片，客户群体涵盖全球头部光模块厂商与AI云服务厂商。 不同于纯芯片设计公司，镭芯光电自建磷化铟和砷化",
+     "source": "东方财富股票",
+     "zh": "大手笔！603501，拟84亿元“追光”"
+    },
+    {
+     "title": "事关“自媒体”，微信最新公告→",
+     "link": "https://finance.eastmoney.com/news/11362,202612053948438047.html",
+     "pubDate": "Sat, 05 Dec 2026 19:34:00 +0800",
+     "summary": "日前，微信珊瑚安全发布《微信平台关于规范“自媒体”账号信息管理的公告》，全文如下： 为维护良好网络生态秩序，落实《关于开展“清朗·整治账号名称信息乱象”专项行动的通知》有关要求，遏制利用账号信息蹭炒热点人物或事件、假冒仿冒等行为，切实保障广大用户合法权益，微信平台依据相关政策法规，对“自媒体”账号信息管理规则予以更新。 自2026年12月10日起，微信平台将加强“自媒体”账号信息注册、修改的核验管理： 一是进一步规范账号ID、账号名称的修改频次；二是持续加强对专业资质、职业职称、荣誉头衔等特定身份标识信息的核验；三是从严核验账号信息中的引流类信息，规范违规账号信息管理；四是建立健全热点事件及关",
+     "source": "东方财富股票",
+     "zh": "事关“自媒体”，微信最新公告→"
+    },
+    {
+     "title": "下一站：智利圣地亚哥",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948437889.html",
+     "pubDate": "Sat, 05 Dec 2026 19:32:00 +0800",
+     "summary": "新京报 贝壳 财经讯（记者俞金旻）12月4日，中国东方航空与奥克兰 机场 在新西兰联合发布《南向通道多方共建机制》，进一步深化中国、新西兰与南美洲之间的航空互联互通。 当前，东航正筹备开通上海—奥克兰—智利圣地亚哥航线，构筑“南美双点”。同时，东航将推进区域航司联运合作，丰富奥克兰中转联程方案，推动常旅客权益互通，还将持续优化中转流程与地面服务，简化手续、提升中转便捷度，并联合伙伴打造航旅产品，为旅客一站式解锁南半球文旅体验，便利跨境出行与人文交流。 此次双方联合发布《南向通道多方共建机制》，也是对过去一年上海—奥克兰—布宜诺斯艾利斯航线运营成果的总结，该航线自2025年12月4日开航以来， ",
+     "source": "东方财富股票",
+     "zh": "下一站：智利圣地亚哥"
+    },
+    {
+     "title": "特斯拉辅助驾驶国内开推 实测像“外国老司机刚来中国”",
+     "link": "https://finance.eastmoney.com/news/1345,202612053948437033.html",
+     "pubDate": "Sat, 05 Dec 2026 19:29:03 +0800",
+     "summary": "红星资本局12月5日消息，12月4日， 特斯拉 中国发布OTA软件更新公告，宣布 特斯拉 辅助驾驶在国内开始分批推送，首批覆盖10款车型。本次推送软件版本为2026.26.300.12及2026.14.300.5，业内普遍认为其对应海外的FSD V14。 目前， 特斯拉 中国官网已无法购买EAP（增强版自动辅助驾驶），仅保留6.4万元“特斯拉辅助驾驶套件”。特斯拉强调，该功能目前仍属于L2级组合驾驶辅助。 多位博主连夜实测，评价称“类似外国老司机来中国开车，还不熟悉本地的规则”，“仍然有很多细节要修正”。 红星资本局获悉，由于FSD入华多次跳票，大部分特斯拉车主在看到OTA公告后，并未直接开通",
+     "source": "东方财富资讯",
+     "zh": "特斯拉辅助驾驶国内开推 实测像“外国老司机刚来中国”"
+    },
+    {
      "title": "盘后直线飙升！大涨63.76%！芯片巨头突然引爆",
      "link": "https://finance.eastmoney.com/news/1345,202612053948436358.html",
      "pubDate": "Sat, 05 Dec 2026 19:23:41 +0800",
@@ -2258,14 +2314,6 @@ window.INDUSTRY_DATA = {
      "zh": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
     },
     {
-     "title": "国际志愿者日｜在阳光中奔跑 山城志愿者陪伴视障朋友走出家门",
-     "link": "http://www.eeo.com.cn/2026/1205/1114789.shtml",
-     "pubDate": "Sat, 05 Dec 2026 19:13:19 +0800",
-     "summary": "第1眼TV－华龙网讯（首席记者 曹妤 实习生 郝羽涵）2026年12月5日是第41个国际志愿者日，伴随着冬日晨光，一场充满爱意的奔跑在大渡口温情启幕，来自重庆的“雾都追光人”助盲运动团开展常态化健身活动，十余名“528·我爱帮”志愿者用陪伴式运动带领六十余名视障人士走出家门，感受阳光。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/554AA213F283E540C7F3E6A0670D930A.jpg\" alt=\"志愿者...",
-     "source": "经济观察网",
-     "zh": "国际志愿者日｜在阳光中奔跑 山城志愿者陪伴视障朋友走出家门"
-    },
-    {
      "title": "明年，超万亿美元“股东解禁”冲击美股",
      "link": "https://wallstreetcn.com/articles/3787434",
      "pubDate": "Sat, 05 Dec 2026 18:53:00 +0800",
@@ -2274,28 +2322,20 @@ window.INDUSTRY_DATA = {
      "zh": "明年，超万亿美元“股东解禁”冲击美股"
     },
     {
+     "title": "11只创业板股筹码大幅集中！下周4股解禁比例超50%（附股）",
+     "link": "https://stock.eastmoney.com/news/11134,202612053948434959.html",
+     "pubDate": "Sat, 05 Dec 2026 18:40:56 +0800",
+     "summary": "下一周解禁市值超900亿元。 创业板最新筹码集中股出炉 据证券时报·数据宝统计，249只创业板股公布了11月30日股东户数，与上期（11月20日）比，股东户数下降的有76只，其中 股东户数降幅超5%的有11只 。 股东户数降幅最多的是 鸿富诚 ，截至11月30日最新股东户数为16397户，较11月20日下降12.43%，筹码集中以来该股累计上涨25.35%，累计换手率为234.38%，其间主力资金净流入2.64亿元。 其次是 国林科技 ，截至11月30日最新股东户数为25620户，较11月20日下降10.37%，筹码集中以来该股累计上涨9.10%，累计换手率为218.09%。 阿石创 最新股东",
+     "source": "东方财富资讯",
+     "zh": "11只创业板股筹码大幅集中！下周4股解禁比例超50%（附股）"
+    },
+    {
      "title": "国内航线燃油附加费今起上调",
      "link": "https://finance.eastmoney.com/news/1345,202612053948432432.html",
      "pubDate": "Sat, 05 Dec 2026 18:30:59 +0800",
      "summary": "记者从多家航空公司了解到，从12月5日（含）起销售的国内航线客票，燃油附加费将上调。 调整后的标准为： 800公里（含）以下航线燃油附加每航段为人民币80元。 800公里以上航线燃油附加每航段为人民币150元。 婴儿旅客免收燃油附加费。 儿童、革命伤残军人、因公致残人民警察、残疾消防救援人员按实际收取标准减半收取。 （文章来源：央视新闻客户端）",
      "source": "东方财富资讯",
      "zh": "国内航线燃油附加费今起上调"
-    },
-    {
-     "title": "美国国家安全局发出AI破解警告，谷歌、Mozilla将弃用加密算法P-256",
-     "link": "http://www.eeo.com.cn/2026/1205/1114735.shtml",
-     "pubDate": "Sat, 05 Dec 2026 18:26:15 +0800",
-     "summary": "中新经纬12月5日电 据路透社报道，谷歌与火狐浏览器制造商Mozilla周五宣布，将弃用椭圆曲线加密算法P-256。 报道称，该加密算法基于椭圆曲线密码学，利用椭圆曲线的数学特性保护数据免受窃听或冒充。 谷歌运营着Chrome浏览器，该公司在一篇博客文章中表示，自2027年3月15日起，Chrome将不再信任证书链中含使用P-256密钥的根证书或中间CA密钥的站点，并向用户显示整页警告。 Mozilla则表示，也在努力逐步淘汰...",
-     "source": "经济观察网",
-     "zh": "美国国家安全局发出AI破解警告，谷歌、Mozilla将弃用加密算法P-256"
-    },
-    {
-     "title": "用可再生的血液挽救不可重来的生命",
-     "link": "http://www.eeo.com.cn/2026/1205/1114734.shtml",
-     "pubDate": "Sat, 05 Dec 2026 18:26:13 +0800",
-     "summary": "2026年广东省“健康科普进万家”健康技能系列活动在海珠区富力海珠城举办，广东省卫生健康委党组成员、副主任、广东省疾病预防控制局党组书记、局长宋铁发表倡议：用可再生的血液挽救不可重来的生命。",
-     "source": "经济观察网",
-     "zh": "用可再生的血液挽救不可重来的生命"
     },
     {
      "title": "这一板块筑底信号已现！公募基金最新研判 多个细分领域值得重视",
@@ -2330,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市"
     },
     {
-     "title": "武汉年内可用算力将达1.6万P 开放申领1亿元算力券",
-     "link": "http://www.eeo.com.cn/2026/1205/1114649.shtml",
-     "pubDate": "Sat, 05 Dec 2026 17:26:12 +0800",
-     "summary": "上证报中国证券网讯（记者 荆淮侨）在12月4日举办的武汉市新闻办发布会上，武汉市数据局有关负责人介绍，目前，当地已建成10个智算中心、1个超算中心，高性能算力达1.05万P，较去年底增长超107%，预计今年底武汉全市可调可用算力达1.6万P。同时，武汉已开放申领总额1亿元的算力券，单个主体年度补贴上限300万元。 算力成本是企业开展人工智能研发应用的主要支出之一。武汉市数据局表示，新版《武汉市算力券管理办法》已于...",
-     "source": "经济观察网",
-     "zh": "武汉年内可用算力将达1.6万P 开放申领1亿元算力券"
-    },
-    {
      "title": "华尔街押注“史诗级暴涨”明年重演，法兴大空头泼冷水：这不是1994，而是危险的1999！",
      "link": "https://wallstreetcn.com/articles/3787431",
      "pubDate": "Sat, 05 Dec 2026 17:05:42 +0800",
@@ -2346,36 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "华尔街押注“史诗级暴涨”明年重演，法兴大空头泼冷水：这不是1994，而是危险的1999！"
     },
     {
-     "title": "多样呈“宪”  这支志愿服务队将宪法宣传“融入”日常",
-     "link": "http://www.eeo.com.cn/2026/1205/1114565.shtml",
-     "pubDate": "Sat, 05 Dec 2026 16:26:14 +0800",
-     "summary": "第1眼TV-华龙网讯（记者 唐雨）在第十三个国家宪法日到来之际，重庆市女子监狱“青兰”志愿服务队走进社区、学校，开展“宪法就在你身边”系列普法宣讲，将宪法宣传“融入”日常，让法治理念深入人心。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/73777B92E88A413993C3D9206124A548.jpg\" alt=\"重庆市女子监狱“青兰”志愿服务队开展“宪法就在你身边”系列普法宣讲。 受访单位供图\" data...",
-     "source": "经济观察网",
-     "zh": "多样呈“宪”  这支志愿服务队将宪法宣传“融入”日常"
-    },
-    {
-     "title": "天问二号探测器首次成功开展小行星采样",
-     "link": "https://finance.eastmoney.com/news/1345,202612053948421439.html",
-     "pubDate": "Sat, 05 Dec 2026 16:23:03 +0800",
-     "summary": "记者从国家航天局获悉，天问二号探测器于2026年12月5日对小行星2016HO3实施首次采样，成功获取到小行星样品。当天，探测器在距离小行星30米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降，于11时59分触地，高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。 天问二号探测器于2026年7月1日与小行星交会之后，在距离其不同高度开展科学探测，获取了高分辨率影像、光谱、热辐射等科学数据。任务团队通过分析研究获取的数据，得到了小行星的轨道、转动特性、形状大小、形貌特征和表面特性。天问二号探测器在国际",
-     "source": "东方财富资讯",
-     "zh": "天问二号探测器首次成功开展小行星采样"
-    },
-    {
      "title": "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”",
      "link": "https://wallstreetcn.com/articles/3787430",
      "pubDate": "Sat, 05 Dec 2026 16:20:02 +0800",
      "summary": "高盛最新一份半导体行业报告提出，投资者盯着2028年以后的AI资本支出会不会掉下来，方向可能看偏了。 真正决定钱往哪赚的是芯片厂接下来要把钱花在哪里——单颗芯片缩小的路快走完了， 接下来的竞争在封装、供电、材料和系统设计上。该行认为，谁能卡住这些技术瓶颈，谁就有利润空间和股价空间。 跨越“摩尔之墙”，从“把芯片做得更小”变成“把芯片搭得更聪明” “摩尔定律”这四个字，很多人听过但未必清楚。几十年来，芯片行业靠一条简单路线： 把单个晶体管做得更小，一块芯片上塞进更多晶体管，算力大约每两年翻一番。 但如今这条路撞墙了。晶体管已经小到几个原子的尺度，再缩下去经济上不划算，还更容易过热。高盛在报告里打",
      "source": "华尔街见闻",
      "zh": "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”"
-    },
-    {
-     "title": "运价创2023年初以来新高！空运传统旺季冲高 明年欧美线或持续分化",
-     "link": "https://finance.eastmoney.com/news/1344,202612053948419153.html",
-     "pubDate": "Sat, 05 Dec 2026 15:45:06 +0800",
-     "summary": "当前处于航空货运传统旺季，甚至较前几年更旺，空运运价指数创下2023年1月以来新高。 “本轮空运运价上涨，是传统年末旺季需求、 人工智能 及 半导体 相关货运需求强劲、中东地区运力持续受扰以及燃油成本上升等多重因素共同作用的结果。”罗宾升国际货运（C.H. Robinson）亚洲空运总监Vincent Wong告诉财联社记者，步入12月，随着传统旺季需求逐渐放缓，当前空运运价趋于稳定，预计市场将在2027年第一季度逐步回调，而非大幅下跌。 另有国内空运货代公司负责人向财联社记者表示，目前主要是圣诞季补货需求，预计圣诞节后大贸货货量会出现减少。 不过，各细分航线的情况不尽相同。欧线与美线可谓是“",
-     "source": "东方财富资讯",
-     "zh": "运价创2023年初以来新高！空运传统旺季冲高 明年欧美线或持续分化"
     },
     {
      "title": "Trump names Michael Waltz as White House press secretary",
@@ -2472,14 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg"
-    },
-    {
-     "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
-     "link": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 19:30:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data"
     }
    ]
   },

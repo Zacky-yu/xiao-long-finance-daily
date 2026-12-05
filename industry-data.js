@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 04:12:12",
+ "generated_at": "2026/12/6 04:32:12",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "pubDate": "Sat, 05 Dec 2026 20:22:40 +0000",
+     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+     "source": "TechCrunch AI",
+     "zh": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+    },
     {
      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -160,14 +168,6 @@ window.INDUSTRY_DATA = {
      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
      "source": "TechCrunch AI",
      "zh": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
-    },
-    {
-     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-     "pubDate": "Fri, 04 Dec 2026 21:02:42 +0000",
-     "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-     "source": "TechCrunch AI",
-     "zh": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
     },
     {
      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "China's military conducted the 'first ever' test of a new kind of space weapon",
+     "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+     "pubDate": "Sat, 05 Dec 2026 20:24:32 +0000",
+     "summary": "\"China appears to have done something the United States has not done.\"",
+     "source": "Ars Technica",
+     "zh": "China's military conducted the 'first ever' test of a new kind of space weapon"
+    },
+    {
      "title": "Lawyers see Jensen Huang&apos;s testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
      "link": "https://www.techmeme.com/261205/p13#a261205p13",
      "pubDate": "Sat, 05 Dec 2026 14:55:01 -0500",
@@ -1757,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
      "link": "https://dreamstation.systems/personal/dkimdebian.html",
      "pubDate": "Sat, 05 Dec 2026 19:12:56 +0000",
-     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 38 # Comments: 0",
+     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 69 # Comments: 5",
      "source": "Hacker News",
      "zh": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
     },
@@ -1773,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Yes, P-256 is probably cooked",
      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
      "pubDate": "Sat, 05 Dec 2026 17:37:21 +0000",
-     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 21 # Comments: 3",
+     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 57 # Comments: 19",
      "source": "Hacker News",
      "zh": "Yes, P-256 is probably cooked"
     },
@@ -1789,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
      "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
-     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 424 # Comments: 370",
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 491 # Comments: 411",
      "source": "Hacker News",
      "zh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
     },
@@ -1797,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
      "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
      "pubDate": "Sat, 05 Dec 2026 17:09:04 +0000",
-     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 98 # Comments: 18",
+     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 118 # Comments: 24",
      "source": "Hacker News",
      "zh": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote"
     },
@@ -1861,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Mistral Vibe: The coding agent for chonky codebases",
      "link": "https://mistral.ai/products/vibe/",
      "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
-     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 179 # Comments: 63",
+     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 203 # Comments: 69",
      "source": "Hacker News",
      "zh": "Mistral Vibe: The coding agent for chonky codebases"
     },
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
      "source": "Ars Technica",
      "zh": "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
-    },
-    {
-     "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-     "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:00 +0000",
-     "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
-     "source": "WIRED",
-     "zh": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "VRM is not VRAM, but both are crucial for your computer",
+     "link": "https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/",
+     "pubDate": "Sat, 05 Dec 2026 20:15:00 +0000",
+     "summary": "Computing is full of acronyms, some of which are close enough to cause confusion. But VRM and VRAM, despite their similar names, are very different.",
+     "source": "Engadget",
+     "zh": "VRM is not VRAM, but both are crucial for your computer"
+    },
     {
      "title": "HomeView is great, but its widgets have room for improvement",
      "link": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
@@ -2040,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "If you've ever wanted your Switch controller to look like the shapeshifting protagonist of Pokémon Pokopia, this PowerA gamepad is available now.",
      "source": "Engadget",
      "zh": "This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans"
-    },
-    {
-     "title": "What you should look for when buying workout headphones",
-     "link": "https://www.engadget.com/2331684/workout-headphones-buying-guide/",
-     "pubDate": "Sat, 05 Dec 2026 19:00:00 +0000",
-     "summary": "AirPods may not be the most secure choice for your daily run.",
-     "source": "Engadget",
-     "zh": "What you should look for when buying workout headphones"
     },
     {
      "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
@@ -2242,6 +2242,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
+    },
+    {
      "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
      "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
@@ -2360,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊朗和美国建立起一定程度的信任之前，伊美之间的局势仍然危险。如何推进下一步谈判，取决于美方。 阿拉格齐说，伊方仍坚持此前提出的结束战争方案。该方案以伊美双方今年6月签署的谅解备忘录为基础。 阿拉格齐强调，伊朗有权自卫。他重申，伊方打击的目标是美国在该地区的军事基地，而非伊朗邻国。他同时表示，有时火箭弹也可能失控。 阿拉格齐说，美国制裁给伊朗造成了损失。为维护国家主权和独立，伊朗将继续承受这一代价。 多哈论坛一般每年举办一届，主要聚焦地区和国际形势、全球挑战等议题。本届多哈论坛于5日开幕，主题是“重塑全球信任”。 （文章来源：新华社）",
      "source": "东方财富股票",
      "zh": "伊朗外长说伊美之间的局势仍然危险"
-    },
-    {
-     "title": "Anthropic, OpenAI to speed up migration to post-quantum cryptography",
-     "link": "https://seekingalpha.com/news/4679772-anthropic-openai-ready-post-quantum-cryptography?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 12:52:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Anthropic, OpenAI to speed up migration to post-quantum cryptography"
     },
     {
      "title": "Anthropic和OpenAI发现部分保护互联网安全的加密技术存在漏洞",

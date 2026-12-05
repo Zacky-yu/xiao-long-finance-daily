@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 20:11:57",
+ "generated_at": "2026/12/5 20:31:47",
  "recent_days": 7,
  "industries": [
   {
@@ -1770,12 +1770,28 @@ window.INDUSTRY_DATA = {
      "zh": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is"
     },
     {
+     "title": "Arkham 回应“中本聪钱包异动”：消息不实，系统被黑导致地址被添加虚假标签",
+     "link": "https://www.ithome.com/1/037/531.htm",
+     "pubDate": "Sat, 05 Dec 2026 11:54:59 GMT",
+     "summary": "IT之家 12 月 5 日消息，区块链数据分析平台 Arkham 今日发布官方说明，回应了早些时候有关“中本聪钱包异动”的传言。 Arkham 称其系统遭到黑客入侵，攻击者向部分比特币地址添加了虚假的“中本聪（Satoshi Nakamoto）”标签，导致相关信息被错误传播。 据介绍，自 12 月 3 日以来，已有 130 笔来自 2009 年至 2010 年间的 50 比特币区块奖励被转移，其中 124 笔呈现相同交易行为特征，这些异动被认为与所谓“Patoshi 模式”一致。 当天早些时候，一个具备“Patoshi 模式”特征的早期比特币地址（ 16pLdM4yWFkW4XSGJv5RT9",
+     "source": "IT之家",
+     "zh": "Arkham 回应“中本聪钱包异动”：消息不实，系统被黑导致地址被添加虚假标签"
+    },
+    {
      "title": "OpenAI被困在增长里",
      "link": "https://www.huxiu.com/article/4911150.html?f=rss",
      "pubDate": "Sat, 05 Dec 2026 19:54:20 +0800",
      "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥，编辑：王靖，题图来自：视觉中国 短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，已经连续两个月基本持平，较第四季度的内部预期低近20%。 就在12月2日，OpenAI刚刚宣布，ChatGPT的付费用户数量突破了1亿。 放眼整个互联网行业，能将付费用户做到上亿规模的公司也屈指可数，但对OpenAI而言，这似乎远远不够。按照OpenAI最新的",
      "source": "虎嗅",
      "zh": "OpenAI被困在增长里"
+    },
+    {
+     "title": "迈从 K99 V3 旗舰客制化键盘“桃啵啵”“芋啵啵”开售，首发 359 元",
+     "link": "https://www.ithome.com/1/037/530.htm",
+     "pubDate": "Sat, 05 Dec 2026 11:53:42 GMT",
+     "summary": "IT之家 12 月 5 日消息，迈从 K99 V3 旗舰客制化键盘“桃啵啵”“芋啵啵”新色今日开售，日常价 399 元，首发价 359 元。 IT之家注意到，迈从去年 12 月推出了客制化机械键盘 K99 V3， 其采用 98 键配列 ，轴体为琉光冰淇淋轴，采用 Gasket 结构，支持三模连接（IT之家注：Type-C 有线 / 2.4G / 蓝牙）。这款键盘配备琉光冰淇淋轴，总行程为 3.5±0.3mm，采用六层填充结构。其搭载迈从自研星斗方案，具备原生双 8K 回报率、0.125ms 延迟，号称具备“电竞级”全频段干扰抑制。 功能方面，其配备多功能旋钮，支持一键唤醒、音量调节、一键静音，",
+     "source": "IT之家",
+     "zh": "迈从 K99 V3 旗舰客制化键盘“桃啵啵”“芋啵啵”开售，首发 359 元"
     },
     {
      "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
@@ -1874,14 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "50万人一夜爆仓！比特币跌破4.3万美元"
     },
     {
-     "title": "信息通信行业首个反诈自律公约发布：24 家企业共同签署，推动涉诈信息共享与联动",
-     "link": "https://www.ithome.com/1/037/523.htm",
-     "pubDate": "Sat, 05 Dec 2026 10:45:39 GMT",
-     "summary": "IT之家 12 月 5 日消息，据央视报道，信息通信行业反诈中心今日联合中国通信学会在广州发布《防范治理电信网络诈骗自律公约》。 来自基础电信、移动智能终端、互联网领域的 24 家企业共同签署该公约，这是信息通信行业首个专门针对反诈工作的自律性公约。 该《公约》围绕风险管控、技防升级、行业共治三个方面提出自律倡议，引导企业持续强化自有产品与业务全流程风险管控，防止被不法分子利用实施诈骗活动。 《公约》倡导企业主动向用户推送涉诈风险预警，做好用户信息保护。同时运用人工智能、大数据等技术赋能反诈技防（IT之家注：技术防范）体系，提升对新型诈骗手法的识别处置能力。 在行业共治方面，《公约》推动企业间",
-     "source": "IT之家",
-     "zh": "信息通信行业首个反诈自律公约发布：24 家企业共同签署，推动涉诈信息共享与联动"
-    },
-    {
      "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
      "link": "https://www.tmtpost.com/8230048.html",
      "pubDate": "Sat, 05 Dec 2026 18:44:38 +0800",
@@ -1893,23 +1901,15 @@ window.INDUSTRY_DATA = {
      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
      "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
      "pubDate": "Sat, 05 Dec 2026 10:43:18 +0000",
-     "summary": "Article URL: https://blog.euhe.eu/posts/second-hand-router-backdoor/ Comments URL: https://news.ycombinator.com/item?id=50772179 Points: 52 # Comments: 23",
+     "summary": "Article URL: https://blog.euhe.eu/posts/second-hand-router-backdoor/ Comments URL: https://news.ycombinator.com/item?id=50772179 Points: 59 # Comments: 28",
      "source": "Hacker News",
      "zh": "My second-hand 5G router came with a Tailscale backdoor named after me"
-    },
-    {
-     "title": "国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空",
-     "link": "https://www.ithome.com/1/037/521.htm",
-     "pubDate": "Sat, 05 Dec 2026 10:43:16 GMT",
-     "summary": "IT之家 12 月 5 日消息，12 月 2 日 19 时 56 分，我国在酒泉卫星发射中心使用快舟十一号遥十运载火箭， 成功将迪迩六号、迪迩十一号空间试验器组合体发射升空 ，组合体顺利进入预定轨道，发射任务取得圆满成功。 据央视新闻今日报道， 4 只经地面训练和科学选拔的小鼠搭乘 AiTEM-2S 太空小鼠无人智能实验舱升空 ，执行在轨脑科学实验任务。 其中，“航思”“航灵”两只小鼠体内植入了西工大团队研制的“霄遥”脑机 1 号全无线皮下植入微创脑机接口微系统，“航初”“航元”两只小鼠为无植入对照组。 IT之家获悉， 此次实验为国际首次空间微重力环境下啮齿类哺乳动物全无线植入式脑电采集实验 ",
-     "source": "IT之家",
-     "zh": "国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空"
     },
     {
      "title": "Attention Costs $100k",
      "link": "https://tornikeo.com/your-attention-costs-100k/",
      "pubDate": "Sat, 05 Dec 2026 10:41:53 +0000",
-     "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 122 # Comments: 50",
+     "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 165 # Comments: 65",
      "source": "Hacker News",
      "zh": "Attention Costs $100k"
     },
@@ -1973,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "California to require businesses to provide customers with human support",
      "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
      "pubDate": "Sat, 05 Dec 2026 08:00:58 +0000",
-     "summary": "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 93 # Comments: 26",
+     "summary": "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 112 # Comments: 30",
      "source": "Hacker News",
      "zh": "California to require businesses to provide customers with human support"
     },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
+     "link": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
+     "pubDate": "Sat, 05 Dec 2026 13:07:02 +0100",
+     "summary": "Google took everyone by surprise by announcing the release of Android 18 Beta 1, internally codenamed \"daifuku.\" Google says this build kicks off its bi-weekly Android 18 Beta release cycle, running in parallel with the conclusion of the Android 17 QPR3 Beta program. The company will be \"moving quic",
+     "source": "GSMArena",
+     "zh": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices"
+    },
     {
      "title": "This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested",
      "link": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
@@ -2210,14 +2218,6 @@ window.INDUSTRY_DATA = {
      "zh": "Fujifilm hints at 180MP for GFX medium format"
     },
     {
-     "title": "Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory",
-     "link": "https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php",
-     "pubDate": "Fri, 04 Dec 2026 21:53:02 +0100",
-     "summary": "Samsung has already been shipping HBM4 to customers since February, and it started sampling the faster, higher-capacity HBM4E in May. Now Nafea Bshara, Amazon's vice president of semiconductor design, has told The Korea Economic Daily that the company is in talks with Samsung and SK Hynix to put HBM",
-     "source": "GSMArena",
-     "zh": "Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory"
-    },
-    {
      "title": "Google rolling out Android 18 Beta 1 for Pixel",
      "link": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
      "pubDate": "Fri, 04 Dec 2026 20:00:02 +0000",
@@ -2242,6 +2242,38 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "U.S. F-16 fighter jet downed over Strait of Hormuz; pilot rescued by drone boat",
+     "link": "https://seekingalpha.com/news/4679765-us-f-16-fighter-jet-downed-strait-of-hormuz?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 07:21:19 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. F-16 fighter jet downed over Strait of Hormuz; pilot rescued by drone boat"
+    },
+    {
+     "title": "Hormuz disruption has cost Qatar &apos;billions and billions of dollars,&apos; energy minister tells CNBC",
+     "link": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+     "pubDate": "Sat, 05 Dec 2026 12:15:49 GMT",
+     "summary": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
+     "source": "CNBC",
+     "zh": "Hormuz disruption has cost Qatar &apos;billions and billions of dollars,&apos; energy minister tells CNBC"
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 12:15:00 GMT",
+     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+     "source": "MarketWatch",
+     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
+    },
+    {
+     "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
+     "link": "https://wallstreetcn.com/articles/3787439",
+     "pubDate": "Sat, 05 Dec 2026 20:11:09 +0800",
+     "summary": "日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。 朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。 作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。",
+     "source": "华尔街见闻",
+     "zh": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑"
+    },
+    {
      "title": "RBC says network connectivity is AI's next big chip opportunity",
      "link": "https://seekingalpha.com/news/4679651-rbc-says-network-connectivity-is-ais-next-big-chip-opportunity?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 07:05:51 -0500",
@@ -2256,6 +2288,22 @@ window.INDUSTRY_DATA = {
      "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
      "source": "CNBC",
      "zh": "Trump names Michael Waltz as White House press secretary"
+    },
+    {
+     "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+     "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 12:00:09 GMT",
+     "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+     "source": "Financial Times",
+     "zh": "‘Warren Buffett’s town’: Omaha grieves for its local hero"
+    },
+    {
+     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+     "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+     "pubDate": "Sat, 05 Dec 2026 12:00:01 GMT",
+     "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+     "source": "CNBC",
+     "zh": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
     },
     {
      "title": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统",
@@ -2432,54 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "上证报中国证券网讯（记者 荆淮侨）在12月4日举办的武汉市新闻办发布会上，武汉市数据局有关负责人介绍，目前，当地已建成10个智算中心、1个超算中心，高性能算力达1.05万P，较去年底增长超107%，预计今年底武汉全市可调可用算力达1.6万P。同时，武汉已开放申领总额1亿元的算力券，单个主体年度补贴上限300万元。 算力成本是企业开展人工智能研发应用的主要支出之一。武汉市数据局表示，新版《武汉市算力券管理办法》已于...",
      "source": "经济观察网",
      "zh": "武汉年内可用算力将达1.6万P 开放申领1亿元算力券"
-    },
-    {
-     "title": "华尔街押注“史诗级暴涨”明年重演，法兴大空头泼冷水：这不是1994，而是危险的1999！",
-     "link": "https://wallstreetcn.com/articles/3787431",
-     "pubDate": "Sat, 05 Dec 2026 17:05:42 +0800",
-     "summary": "华尔街眼下最热的一个类比，正在把2027年的美股推向“史诗级暴涨”的想象：2026年估值大幅压缩，像极了1994年；而1994年之后，标普500在1995年暴涨35%。 法国兴业银行的Albert Edwards在最新策略周报中直接质疑这一类比，因为“起点估值完全不同”。 他认为“标普的35%波动，完全可能向下”。 Edwards的周报标题是《我还能承受多少羞辱？》。他在报告中承认看多者的论证有说服力，也承认市场若再次大涨，自己会显得很愚蠢。但他翻出了另一张图：1994年底美股是便宜的，2026年底是昂贵的。如今是从互联网泡沫级别的估值起步。 按趋势盈利计算，标普500当前市盈率仍在1990年",
-     "source": "华尔街见闻",
-     "zh": "华尔街押注“史诗级暴涨”明年重演，法兴大空头泼冷水：这不是1994，而是危险的1999！"
-    },
-    {
-     "title": "China has the world’s highest carbon emissions. It’s also the world&apos;s biggest exporter of green technology — by miles",
-     "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-     "pubDate": "Sat, 05 Dec 2026 06:00:01 GMT",
-     "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-     "source": "CNBC",
-     "zh": "China has the world’s highest carbon emissions. It’s also the world&apos;s biggest exporter of green technology — by miles"
-    },
-    {
-     "title": "The rise of the populist right is not a mystery",
-     "link": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 05:01:15 GMT",
-     "summary": "After 10 years, a prominent populist right may be better understood as the norm rather than a blip",
-     "source": "Financial Times",
-     "zh": "The rise of the populist right is not a mystery"
-    },
-    {
-     "title": "Suffer more to savour more",
-     "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 05:00:57 GMT",
-     "summary": "The case for winter and other hardships",
-     "source": "Financial Times",
-     "zh": "Suffer more to savour more"
-    },
-    {
-     "title": "Warren Buffett and the triumph of the casino",
-     "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-     "pubDate": "Sat, 05 Dec 2026 05:00:56 GMT",
-     "summary": "Value still matters in an era of frothy technology stocks and social media hype",
-     "source": "Financial Times",
-     "zh": "Warren Buffett and the triumph of the casino"
-    },
-    {
-     "title": "Jensen Huang’s closed-door House testimony: five takeaways",
-     "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 04:18:42 GMT",
-     "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
-     "source": "Financial Times",
-     "zh": "Jensen Huang’s closed-door House testimony: five takeaways"
     }
    ]
   },

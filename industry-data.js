@@ -1960,14 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
      "source": "WIRED",
      "zh": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed"
-    },
-    {
-     "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
-     "link": "https://www.solidot.org/story?sid=86084",
-     "pubDate": "Sat, 05 Dec 2026 19:21:36 +0800",
-     "summary": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。Meta 也在 Facebook 上为美国青少年用户推出了类似的调整。Meta 还同意对青少年用户实施多项其它调整，包括设置夜间停用时段以及更严格的屏幕使用时间限制。和解协议还包含一项不同寻常的条款：如",
-     "source": "Solidot",
-     "zh": "Meta 允许美国青少年退出 Instagram 算法推荐信息流"
     }
    ]
   },

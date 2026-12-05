@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/5 07:52:02",
+ "generated_at": "2026/12/5 08:12:05",
  "recent_days": 7,
  "industries": [
   {
@@ -329,14 +329,6 @@
      "zh": "DIGITIMES Insights: Personal AI devices set for 2027 comeback as Big Tech takes over from startups"
     },
     {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
-    },
-    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -351,14 +343,6 @@
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
-    },
-    {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -377,36 +361,12 @@
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
-    },
-    {
-     "title": "OKW customises its Art-Case plastic enclosures",
-     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
-     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "OKW customises its Art-Case plastic enclosures"
-    },
-    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -439,14 +399,6 @@
      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip ",
      "source": "Semiconductor Engineering",
      "zh": "芯片行业周回顾"
-    },
-    {
-     "title": "Arm and Infinity Nikki partner on Neural Super Sampling",
-     "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 06:13:13 +0000",
-     "summary": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering […] The post Arm and Infinity Nikki partner on Neural Super Sampling appeared first",
-     "source": "Electronics Weekly",
-     "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
@@ -495,6 +447,54 @@
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -504,6 +504,14 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Put the right intelligence in the right place",
+     "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+     "pubDate": "Fri, 04 Dec 2026 23:33:53 +0000",
+     "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Put the right intelligence in the right place"
+    },
     {
      "title": "Petrawell installs Africa’s first Meltio Engine Blue robotic metal additive manufacturing system",
      "link": "https://roboticsandautomationnews.com/2026/12/04/petrawell-installs-africas-first-meltio-engine-blue-robotic-metal-additive-manufacturing-system/108107/",
@@ -607,14 +615,6 @@
      "summary": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools enters liquidation, seeks buyer appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "Enchanted Tools enters liquidation, seeks buyer"
-    },
-    {
-     "title": "RealSense left one big company. Why is it joining another?",
-     "link": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
-     "pubDate": "Wed, 02 Dec 2026 13:00:33 +0000",
-     "summary": "Less than 17 months after spinning out of Intel, RealSense is joining Cognex in a $500 million deal. RealSense had been preparing for a possible IPO in 2028. The post RealSense left one big company. Why is it joining another? appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "RealSense left one big company. Why is it joining another?"
     },
     {
      "title": "Don’t fear, the machine ethicists are here: Formal Ethical Agents and Robots tutorial",
@@ -840,6 +840,14 @@
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
+     "link": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
+     "pubDate": "Sat, 05 Dec 2026 00:02:00 +0000",
+     "summary": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their perfor",
+     "source": "CleanTechnica",
+     "zh": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries"
+    },
     {
      "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
      "link": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
@@ -1071,14 +1079,6 @@
      "summary": "Superhot geothermal resources are in the sights of the startup TerraWave, which is developing a laser-based drilling system to pare costs down to the bone. The post Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode appeared first on CleanTechnica .",
      "source": "CleanTechnica",
      "zh": "Superhot Geothermal Startup TerraWave Busts Out Of Stealth Mode"
-    },
-    {
-     "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
-     "link": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
-     "pubDate": "Fri, 04 Dec 2026 01:34:19 +0000",
-     "summary": "An industry panel at an event in Shanghai this week agreed solid-state transformer (SST) technology is already moving from the technical validation stage to early adoption in data centre power systems.",
-     "source": "Energy Storage News",
-     "zh": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears"
     }
    ]
   },
@@ -1745,6 +1745,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
+     "link": "https://www.techmeme.com/261204/p41#a261204p41",
+     "pubDate": "Fri, 04 Dec 2026 18:55:00 -0500",
+     "summary": "Financial Times : Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights &nbsp; &mdash;&nbsp; Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model w",
+     "source": "Techmeme",
+     "zh": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)"
+    },
+    {
      "title": "等了13年，原来GTA6是来劝我谈恋爱的",
      "link": "https://www.huxiu.com/article/4910974.html?f=rss",
      "pubDate": "Sat, 05 Dec 2026 07:42:26 +0800",
@@ -1828,7 +1836,7 @@
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
      "pubDate": "Fri, 04 Dec 2026 22:28:51 +0000",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 34 # Comments: 12",
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 38 # Comments: 19",
      "source": "Hacker News",
      "zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
     },
@@ -1873,6 +1881,14 @@
      "zh": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt"
     },
     {
+     "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+     "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+     "pubDate": "Fri, 04 Dec 2026 22:12:40 +0000",
+     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 42 # Comments: 11",
+     "source": "Hacker News",
+     "zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
+    },
+    {
      "title": "Nvidia says it can&apos;t meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang&apos;s relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)",
      "link": "https://www.techmeme.com/261204/p36#a261204p36",
      "pubDate": "Fri, 04 Dec 2026 17:06:59 -0500",
@@ -1881,18 +1897,10 @@
      "zh": "Nvidia says it can&apos;t meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang&apos;s relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)"
     },
     {
-     "title": "YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of \"low-effort music\" that is pulling \"money away from human artists\" (Anna Nicolaou/Financial Times)",
-     "link": "https://www.techmeme.com/261204/p35#a261204p35",
-     "pubDate": "Fri, 04 Dec 2026 16:45:02 -0500",
-     "summary": "Anna Nicolaou / Financial Times : YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of &ldquo;low-effort music&rdquo; that is pulling &ldquo;money away from human artists&rdquo; &nbsp; &mdash;&nbsp; Platform says &lsquo;low-effort music&rsquo; has been drawing mo",
-     "source": "Techmeme",
-     "zh": "YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of \"low-effort music\" that is pulling \"money away from human artists\" (Anna Nicolaou/Financial Times)"
-    },
-    {
      "title": "Post-Quantum GitHub SSH",
      "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
      "pubDate": "Fri, 04 Dec 2026 21:29:43 +0000",
-     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 17 # Comments: 8",
+     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 18 # Comments: 9",
      "source": "Hacker News",
      "zh": "Post-Quantum GitHub SSH"
     },
@@ -1900,7 +1908,7 @@
      "title": "I just heard from a reliable source that ECC P-256 was broken",
      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
      "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
-     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 182 # Comments: 68",
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 195 # Comments: 72",
      "source": "Hacker News",
      "zh": "I just heard from a reliable source that ECC P-256 was broken"
     },
@@ -1940,7 +1948,7 @@
      "title": "Minimax M4 Benchmarks on Artificial Analysis",
      "link": "https://artificialanalysis.ai/models/minimax-m4",
      "pubDate": "Fri, 04 Dec 2026 20:35:27 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 25 # Comments: 9",
+     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 27 # Comments: 9",
      "source": "Hacker News",
      "zh": "Minimax M4 Benchmarks on Artificial Analysis"
     },
@@ -1959,14 +1967,6 @@
      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
      "source": "Ars Technica",
      "zh": "Ars Live: How to make sure AI benefits society"
-    },
-    {
-     "title": "C64 3D first person game written in assembly by an LLM",
-     "link": "https://github.com/needlestack/lest-c64",
-     "pubDate": "Fri, 04 Dec 2026 19:33:25 +0000",
-     "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 89 # Comments: 31",
-     "source": "Hacker News",
-     "zh": "C64 3D first person game written in assembly by an LLM"
     },
     {
      "title": "美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里",
@@ -2225,12 +2225,12 @@
      "zh": "A fifth of all iOS apps are now optimized for the iPhone Duo"
     },
     {
-     "title": "US teens, and only teens, can now opt out of the Instagram algorithm",
+     "title": "US teens, and only teens, can have a 'Following' feed as a default on Instagram",
      "link": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
      "pubDate": "Fri, 04 Dec 2026 17:04:48 +0000",
      "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
      "source": "Engadget",
-     "zh": "US teens, and only teens, can now opt out of the Instagram algorithm"
+     "zh": "US teens, and only teens, can have a 'Following' feed as a default on Instagram"
     }
    ]
   },
@@ -2241,52 +2241,60 @@
    "total": 13,
    "items": [
     {
-     "title": "希荻微：融资净偿还108.63万元，融资余额1.47亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948269144.html",
-     "pubDate": "Sat, 05 Dec 2026 07:44:04 +0800",
-     "summary": "交易所最新数据显示，希荻微于2026年12月4日获融资买入1248.60万元，融资偿还1357.23万元， 当日融资净偿还108.63万元。 目前，该股融资余额1.47亿，占流通市值比例为3.81%。 该股当日融券卖出4600股，融券偿还6500股， 融券净偿还1900股。 目前，该股融券余量2.82万股，融券余额26.42万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承",
+     "title": "吉贝尔：融资净偿还75.09万元，融资余额1.42亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948363120.html",
+     "pubDate": "Sat, 05 Dec 2026 07:58:55 +0800",
+     "summary": "交易所最新数据显示， 吉贝尔 于2026年12月4日获融资买入272.72万元，融资偿还347.81万元， 当日融资净偿还75.09万元。 目前，该股融资余额1.42亿，占流通市值比例为2.97%。 该股当日融券卖出300股，融券偿还0股， 融券净卖出300股。 目前，该股融券余量9879股，融券余额23.45万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担",
      "source": "东方财富股票",
-     "zh": "希荻微：融资净偿还108.63万元，融资余额1.47亿元"
+     "zh": "吉贝尔：融资净偿还75.09万元，融资余额1.42亿元"
     },
     {
-     "title": "申能股份：融资净偿还368.11万元，融资余额1.56亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948268970.html",
-     "pubDate": "Sat, 05 Dec 2026 07:44:04 +0800",
-     "summary": "交易所最新数据显示， 申能股份 于2026年12月4日获融资买入617.85万元，融资偿还985.96万元， 当日融资净偿还368.11万元。 目前，该股融资余额1.56亿，占流通市值比例为0.33%。 该股当日融券卖出2.98万股，融券偿还4400股， 融券净卖出2.54万股。 目前，该股融券余量441.68万股，融券余额4275.46万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全",
+     "title": "瑞松科技：融资净买入2646.44万元，融资余额6.25亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948363084.html",
+     "pubDate": "Sat, 05 Dec 2026 07:58:54 +0800",
+     "summary": "交易所最新数据显示， 瑞松科技 于2026年12月4日获融资买入7717.53万元，融资偿还5071.09万元， 当日融资净买入2646.44万元。 目前，该股融资余额6.25亿，占流通市值比例为7.50%。 该股当日融券卖出300股，融券偿还0股， 融券净卖出300股。 目前，该股融券余量1.06万股，融券余额55.65万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引",
      "source": "东方财富股票",
-     "zh": "申能股份：融资净偿还368.11万元，融资余额1.56亿元"
+     "zh": "瑞松科技：融资净买入2646.44万元，融资余额6.25亿元"
     },
     {
-     "title": "路维光电：融资净偿还989.63万元，融资余额3.93亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948268711.html",
-     "pubDate": "Sat, 05 Dec 2026 07:44:03 +0800",
-     "summary": "交易所最新数据显示， 路维光电 于2026年12月4日获融资买入3965.96万元，融资偿还4955.59万元， 当日融资净偿还989.63万元。 目前，该股融资余额3.93亿，占流通市值比例为4.15%。 该股当日融券卖出600股，融券偿还0股， 融券净卖出600股。 目前，该股融券余量656股，融券余额3.21万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏",
+     "title": "罗普特：融资净买入330.33万元，融资余额6663.72万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948362969.html",
+     "pubDate": "Sat, 05 Dec 2026 07:58:51 +0800",
+     "summary": "交易所最新数据显示， 罗普特 于2026年12月4日获融资买入1148.30万元，融资偿还817.97万元， 当日融资净买入330.33万元。 目前，该股融资余额6663.72万，占流通市值比例为3.61%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "路维光电：融资净偿还989.63万元，融资余额3.93亿元"
+     "zh": "罗普特：融资净买入330.33万元，融资余额6663.72万元"
     },
     {
-     "title": "海南机场：融资净买入330.08万元，融资余额6.75亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948268595.html",
-     "pubDate": "Sat, 05 Dec 2026 07:44:02 +0800",
-     "summary": "交易所最新数据显示， 海南机场 于2026年12月4日获融资买入2608.40万元，融资偿还2278.31万元， 当日融资净买入330.08万元。 目前，该股融资余额6.75亿，占流通市值比例为3.09%。 该股当日融券卖出14.09万股，融券偿还1.66万股， 融券净卖出12.43万股。 目前，该股融券余量87.87万股，融券余额209.13万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该",
+     "title": "纬德信息：融资净偿还682.24万元，融资余额1.05亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948362891.html",
+     "pubDate": "Sat, 05 Dec 2026 07:58:50 +0800",
+     "summary": "交易所最新数据显示， 纬德信息 于2026年12月4日获融资买入3003.63万元，融资偿还3685.87万元， 当日融资净偿还682.24万元。 目前，该股融资余额1.05亿，占流通市值比例为3.76%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "海南机场：融资净买入330.08万元，融资余额6.75亿元"
+     "zh": "纬德信息：融资净偿还682.24万元，融资余额1.05亿元"
     },
     {
-     "title": "上港集团：融资净偿还1215.92万元，融资余额7.5亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948268497.html",
-     "pubDate": "Sat, 05 Dec 2026 07:44:01 +0800",
-     "summary": "交易所最新数据显示，上港集团于2026年12月4日获融资买入1920.33万元，融资偿还3136.25万元， 当日融资净偿还1215.92万元。 目前，该股融资余额7.50亿，占流通市值比例为0.54%。 该股当日融券卖出3.36万股，融券偿还3.59万股， 融券净偿还2300股。 目前，该股融券余量41.38万股，融券余额247.04万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而",
+     "title": "阳光诺和：融资净买入196万元，融资余额3.22亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948362766.html",
+     "pubDate": "Sat, 05 Dec 2026 07:58:50 +0800",
+     "summary": "交易所最新数据显示， 阳光诺和 于2026年12月4日获融资买入779.50万元，融资偿还583.50万元， 当日融资净买入196万元。 目前，该股融资余额3.22亿，占流通市值比例为5.70%。 该股当日无融券交易。目前，该股融券余量4035股，融券余额20.33万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财",
      "source": "东方财富股票",
-     "zh": "上港集团：融资净偿还1215.92万元，融资余额7.5亿元"
+     "zh": "阳光诺和：融资净买入196万元，融资余额3.22亿元"
     },
     {
-     "title": "旭光电子：融资净买入101.51万元，融资余额4.93亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948268139.html",
-     "pubDate": "Sat, 05 Dec 2026 07:44:00 +0800",
-     "summary": "交易所最新数据显示， 旭光电子 于2026年12月4日获融资买入8108.64万元，融资偿还8007.13万元， 当日融资净买入101.51万元。 目前，该股融资余额4.93亿，占流通市值比例为3.40%。 该股当日融券卖出1.83万股，融券偿还8300股， 融券净卖出1万股。 目前，该股融券余量18.25万股，融券余额319.38万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部",
+     "title": "泉峰汽车：融资净偿还160.89万元，融资余额1.19亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612053948362620.html",
+     "pubDate": "Sat, 05 Dec 2026 07:58:46 +0800",
+     "summary": "交易所最新数据显示， 泉峰汽车 于2026年12月4日获融资买入202.02万元，融资偿还362.90万元， 当日融资净偿还160.89万元。 目前，该股融资余额1.19亿，占流通市值比例为7.06%。 该股当日无融券交易。目前，该股融券余量3.59万股，融券余额17.84万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险",
      "source": "东方财富股票",
-     "zh": "旭光电子：融资净买入101.51万元，融资余额4.93亿元"
+     "zh": "泉峰汽车：融资净偿还160.89万元，融资余额1.19亿元"
+    },
+    {
+     "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:55:00 GMT",
+     "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+     "source": "MarketWatch",
+     "zh": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
     },
     {
      "title": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收",
@@ -2303,14 +2311,6 @@
      "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
      "source": "MarketWatch",
      "zh": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors"
-    },
-    {
-     "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-     "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-     "pubDate": "Fri, 04 Dec 2026 23:31:11 GMT",
-     "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-     "source": "CNBC",
-     "zh": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"
     },
     {
      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
@@ -2375,14 +2375,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Cassiar Gold prices private placement worth $3.53M"
-    },
-    {
-     "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-     "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:00:00 GMT",
-     "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-     "source": "MarketWatch",
-     "zh": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?"
     },
     {
      "title": "WISeQey enters into ATM offering agreement for up to US$17M",
@@ -2479,6 +2471,14 @@
      "summary": "世界卫生组织（WHO）下属国际癌症研究机构（IARC）首次对吸食大麻的致癌风险进行正式评估，结论显示， 吸食大麻可能对人类致癌。该机构已将大麻吸食列入2A类致癌物，即“可能对人类致癌”，相关证据主要涉及睾丸生殖细胞肿瘤。 这项评估由来自10个国家的20名专家参与完成，研究结果于12月4日发表在《柳叶刀·肿瘤学》上。这也是IARC针对大麻吸食致癌性开展的首次正式评估。 需要注意的是，2A类致癌物并不意味着吸食大麻必然导致癌症，而是表明现有证据支持其具有潜在致癌危害。IARC此次评估针对的是燃烧大麻植物及树脂后吸入烟雾的方式，并未将食用大麻、电子雾化产品及其他非燃烧形式纳入评估范围。 此次研究将大",
      "source": "华尔街见闻",
      "zh": "WHO首次评估大麻致癌风险：吸食大麻被列为2A类致癌物，指向睾丸癌风险"
+    },
+    {
+     "title": "Federal Reserve Board announces approval of application by First Bancorp",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+     "pubDate": "Fri, 4 Dec 2026 21:30:00 GMT",
+     "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+     "source": "Federal Reserve",
+     "zh": "Federal Reserve Board announces approval of application by First Bancorp"
     }
    ]
   },

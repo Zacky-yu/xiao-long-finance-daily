@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 04:32:12",
+ "generated_at": "2026/12/6 04:52:07",
  "recent_days": 7,
  "industries": [
   {
@@ -305,14 +305,6 @@
      "zh": "Tech Forum 2027: AI server CPU volumes set to double"
     },
     {
-     "title": "Can you wash electronics?",
-     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
-     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Can you wash electronics?"
-    },
-    {
      "title": "Teaching Robots to Read the Room",
      "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
      "pubDate": "Fri, 04 Dec 2026 23:00:00 +0000",
@@ -337,14 +329,6 @@
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
-    },
-    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -359,14 +343,6 @@
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
-    },
-    {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -385,36 +361,12 @@
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
-    },
-    {
-     "title": "OKW customises its Art-Case plastic enclosures",
-     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
-     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "OKW customises its Art-Case plastic enclosures"
-    },
-    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -495,6 +447,54 @@
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1537,6 +1537,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Mixpanel discloses new security breach impacting customers",
+     "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+     "pubDate": "Sat, 05 Dec 2026 15:33:30 -0500",
+     "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+     "source": "BleepingComputer",
+     "zh": "Mixpanel discloses new security breach impacting customers"
+    },
+    {
      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
      "pubDate": "Sat, 05 Dec 2026 14:29:11 -0500",
@@ -1657,14 +1665,6 @@
      "zh": "A Security Skeptic's Guide to Frontier Model Speculation"
     },
     {
-     "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-     "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-     "pubDate": "Fri, 04 Dec 2026 13:09:49 -0500",
-     "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-     "source": "BleepingComputer",
-     "zh": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings"
-    },
-    {
      "title": "November's Outages Are a Resilience Wake-up Call",
      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
      "pubDate": "Fri, 04 Dec 2026 16:25:19 GMT",
@@ -1745,12 +1745,12 @@
    "total": 18,
    "items": [
     {
-     "title": "China's military conducted the 'first ever' test of a new kind of space weapon",
+     "title": "US official: China tested a new kind of space weapon nobody else has",
      "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
      "pubDate": "Sat, 05 Dec 2026 20:24:32 +0000",
      "summary": "\"China appears to have done something the United States has not done.\"",
      "source": "Ars Technica",
-     "zh": "China's military conducted the 'first ever' test of a new kind of space weapon"
+     "zh": "US official: China tested a new kind of space weapon nobody else has"
     },
     {
      "title": "Lawyers see Jensen Huang&apos;s testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
@@ -1764,7 +1764,7 @@
      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
      "link": "https://dreamstation.systems/personal/dkimdebian.html",
      "pubDate": "Sat, 05 Dec 2026 19:12:56 +0000",
-     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 69 # Comments: 5",
+     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 76 # Comments: 9",
      "source": "Hacker News",
      "zh": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
     },
@@ -1780,7 +1780,7 @@
      "title": "Yes, P-256 is probably cooked",
      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
      "pubDate": "Sat, 05 Dec 2026 17:37:21 +0000",
-     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 57 # Comments: 19",
+     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 70 # Comments: 27",
      "source": "Hacker News",
      "zh": "Yes, P-256 is probably cooked"
     },
@@ -1796,7 +1796,7 @@
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
      "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
-     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 491 # Comments: 411",
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 531 # Comments: 436",
      "source": "Hacker News",
      "zh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
     },
@@ -1804,7 +1804,7 @@
      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
      "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
      "pubDate": "Sat, 05 Dec 2026 17:09:04 +0000",
-     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 118 # Comments: 24",
+     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 127 # Comments: 25",
      "source": "Hacker News",
      "zh": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote"
     },
@@ -1868,7 +1868,7 @@
      "title": "Mistral Vibe: The coding agent for chonky codebases",
      "link": "https://mistral.ai/products/vibe/",
      "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
-     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 203 # Comments: 69",
+     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 210 # Comments: 73",
      "source": "Hacker News",
      "zh": "Mistral Vibe: The coding agent for chonky codebases"
     },
@@ -1993,6 +1993,22 @@
    "total": 7,
    "items": [
     {
+     "title": "Why the Raspberry Pi 5 now costs three times its launch price",
+     "link": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+     "pubDate": "Sat, 05 Dec 2026 20:45:00 +0000",
+     "summary": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
+     "source": "Engadget",
+     "zh": "Why the Raspberry Pi 5 now costs three times its launch price"
+    },
+    {
+     "title": "5 iPhone 18 Pro Max features that can come in handy while traveling",
+     "link": "https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max/",
+     "pubDate": "Sat, 05 Dec 2026 20:30:00 +0000",
+     "summary": "There's more here than just a bigger battery.",
+     "source": "Engadget",
+     "zh": "5 iPhone 18 Pro Max features that can come in handy while traveling"
+    },
+    {
      "title": "VRM is not VRAM, but both are crucial for your computer",
      "link": "https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/",
      "pubDate": "Sat, 05 Dec 2026 20:15:00 +0000",
@@ -2031,22 +2047,6 @@
      "summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
      "source": "Engadget",
      "zh": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption"
-    },
-    {
-     "title": "3 smart home gadgets that can make winter a bit easier",
-     "link": "https://www.engadget.com/2331752/smart-home-gadgets-for-winter-ease/",
-     "pubDate": "Sat, 05 Dec 2026 19:30:00 +0000",
-     "summary": "Remote controls and energy efficiency help take the edge off the winter chill.",
-     "source": "Engadget",
-     "zh": "3 smart home gadgets that can make winter a bit easier"
-    },
-    {
-     "title": "This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans",
-     "link": "https://www.engadget.com/2331701/nintendo-switch-2-new-controller-pokemon-pokopia-fans/",
-     "pubDate": "Sat, 05 Dec 2026 19:15:00 +0000",
-     "summary": "If you've ever wanted your Switch controller to look like the shapeshifting protagonist of Pokémon Pokopia, this PowerA gamepad is available now.",
-     "source": "Engadget",
-     "zh": "This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans"
     },
     {
      "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
@@ -2241,12 +2241,28 @@
    "total": 13,
    "items": [
     {
+     "title": "德国天然气储备率跌破50% 明显低于往年同期水平",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948470752.html",
+     "pubDate": "Sun, 06 Dec 2026 04:32:15 +0800",
+     "summary": "当地时间12月5日，总台记者获悉，欧洲 天然气 基础设施协会公布的数据显示，德国 天然气 储备率已降至约49.2%，明显低于去年同期的65.6%，也低于目前欧盟62.5%的平均水平。 分析称，受中东冲突影响，今年 天然气 价格大幅上涨，导致德国夏季天然气储备补充速度较慢。目前，欧盟天然气储备水平整体低于去年同期。 负责 电力 、天然气等领域监管的德国联邦网络管理局表示，德国目前的天然气储备水平明显低于往年同期，该机构对此高度重视。不过，目前德国天然气进口保持稳定，储备量下降并不意味着供应短缺。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "德国天然气储备率跌破50% 明显低于往年同期水平"
+    },
+    {
      "title": "Key deals this week: HSY, TRGP, SSNLF and more",
      "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
+    },
+    {
+     "title": "美国胡德堡枪击案凶手已被执行死刑",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948470647.html",
+     "pubDate": "Sun, 06 Dec 2026 04:12:24 +0800",
+     "summary": "央视记者当地时间12月5日获悉，美国军方表示，胡德堡军事基地枪击案凶手尼达尔·哈桑已被枪决，这是美军自1961年以来首次执行军事死刑。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "美国胡德堡枪击案凶手已被执行死刑"
     },
     {
      "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
@@ -2273,6 +2289,14 @@
      "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
     },
     {
+     "title": "俄国家原子能公司：扎波罗热核电站恢复外部供电",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948470590.html",
+     "pubDate": "Sun, 06 Dec 2026 03:52:23 +0800",
+     "summary": "当地时间12月5日，俄罗斯国家原子能公司首席执行官利哈乔夫表示，扎波罗热核电站外部供电已恢复，但目前仍面临柴油储备不足的难题。他指出，俄方正全力以最安全的方式组织燃料运送。 此前，国际原子能机构总干事格罗西表示，为确保核电站恢复供电，已在该地区实施局部停火。11月25日，受乌克兰武装部队袭击影响，该核电站最后一条外部供电线路中断。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "俄国家原子能公司：扎波罗热核电站恢复外部供电"
+    },
+    {
      "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
      "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
@@ -2287,6 +2311,22 @@
      "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
      "source": "Financial Times",
      "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
+    },
+    {
+     "title": "伊朗：五艘油轮在霍尔木兹海峡以东海域发生爆炸",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948470486.html",
+     "pubDate": "Sun, 06 Dec 2026 03:32:04 +0800",
+     "summary": "当地时间12月5日晚，伊朗伊斯兰革命卫队海军表示，当晚在霍尔木兹海峡以东海域，五艘油轮发生爆炸并起火。 伊朗伊斯兰革命卫队海军称，这些油轮此前存在多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶。这些油轮通过关闭定位系统并借助夜色掩护，试图经由未经授权的南部航线秘密运输原油。在霍尔木兹海峡东部海域进行“船对船”转运作业时，发生了爆炸并起火。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "伊朗：五艘油轮在霍尔木兹海峡以东海域发生爆炸"
+    },
+    {
+     "title": "国家级脑机接口数据中心启动建设",
+     "link": "https://finance.eastmoney.com/news/1360,202612053948464015.html",
+     "pubDate": "Sun, 06 Dec 2026 03:12:41 +0800",
+     "summary": "在12月5日举行的浦江创新论坛2026 脑机接口 大会开幕式上，国家级 脑机接口 数据中心 正式启动建设。据悉，国家级 脑机接口 数据中心 由临港实验室牵头建设，是一个公益性数据基础设施，将汇聚高质量、大规模的脑机接口数据，为基础研究和自主技术体系建设提供支撑。 （文章来源：上海证券报·中国证券网）",
+     "source": "东方财富股票",
+     "zh": "国家级脑机接口数据中心启动建设"
     },
     {
      "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
@@ -2321,22 +2361,6 @@
      "zh": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年"
     },
     {
-     "title": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948470279.html",
-     "pubDate": "Sun, 06 Dec 2026 02:38:59 +0800",
-     "summary": "巴基斯坦政府5日发表声明说，巴安全部队完成该国西南部俾路支省矿区恐袭中被劫持人质的救援工作，7名恐怖分子全被打死。 声明说，4日夜间，这群恐怖分子闯入俾路支省贾盖地区一采矿项目营地，劫持了营地内包括外国公民在内的部分员工。恐怖分子在制作视频后，将1名澳大利亚公民、2名南非公民和5名巴基斯坦公民杀害，其中包括1名巴安全部队人员。 声明说，巴安全部队随后发起了人质解救与清剿行动，成功解救并撤离了1000多名矿区员工。行动中，7名恐怖分子全被打死。 声明强调，此次袭击表明，恐怖组织有意恐吓投资者并杀害无辜工人，企图阻碍俾路支省的经济进步与繁荣，其行为违背了俾路支人民渴望和平、机遇、投资与发展的愿望。",
-     "source": "东方财富股票",
-     "zh": "巴基斯坦矿区恐袭人质已解救 7名恐怖分子全被打死"
-    },
-    {
-     "title": "中国驻沙特使馆发布安全提醒",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948470147.html",
-     "pubDate": "Sun, 06 Dec 2026 02:18:20 +0800",
-     "summary": "当地时间12月5日晚，中国驻沙特大使馆发布安全提醒。鉴于地区紧张局势进一步升温，中国驻沙特使领馆再次提醒在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、 机场 、能源 电力 设施和军事基地等敏感区域。收到警报或遇到紧急情况时，应保持冷静，立即就地避险。 使馆通报称，近期几乎每天都有沙特首都利雅得拦截也门胡塞组织来袭导弹和 无人机 的报道。12月3日凌晨，利雅得市中心一座有旅沙华侨企业入驻的办公楼遭袭受损，造成4人受伤。5日晚，胡塞组织威胁将袭击利雅得标志性建筑和重点企业总部。沙特其他地区也有 天然气 、 电力 和 港口 等设施遭袭受损的消息。另据使馆通报，5日凌晨，一架美国F-16战",
-     "source": "东方财富股票",
-     "zh": "中国驻沙特使馆发布安全提醒"
-    },
-    {
      "title": "Top energy decliners in November as lower oil prices weigh",
      "link": "https://seekingalpha.com/news/4678788-top-energy-decliners-in-november-as-lower-oil-prices-weigh?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 13:05:37 -0500",
@@ -2359,30 +2383,6 @@
      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
      "source": "MarketWatch",
      "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "伊朗外长说伊美之间的局势仍然危险",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948470039.html",
-     "pubDate": "Sun, 06 Dec 2026 01:58:06 +0800",
-     "summary": "伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊朗和美国建立起一定程度的信任之前，伊美之间的局势仍然危险。如何推进下一步谈判，取决于美方。 阿拉格齐说，伊方仍坚持此前提出的结束战争方案。该方案以伊美双方今年6月签署的谅解备忘录为基础。 阿拉格齐强调，伊朗有权自卫。他重申，伊方打击的目标是美国在该地区的军事基地，而非伊朗邻国。他同时表示，有时火箭弹也可能失控。 阿拉格齐说，美国制裁给伊朗造成了损失。为维护国家主权和独立，伊朗将继续承受这一代价。 多哈论坛一般每年举办一届，主要聚焦地区和国际形势、全球挑战等议题。本届多哈论坛于5日开幕，主题是“重塑全球信任”。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "伊朗外长说伊美之间的局势仍然危险"
-    },
-    {
-     "title": "Anthropic和OpenAI发现部分保护互联网安全的加密技术存在漏洞",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948469940.html",
-     "pubDate": "Sun, 06 Dec 2026 01:43:21 +0800",
-     "summary": "据 Anthropic PBC， Anthropic 与OpenAI就近期密码学领域进展发布联合声明：近几个月来，在测试未公开发布的模型时， Anthropic 和OpenAI的研究人员各自发现了部分保护互联网安全的加密技术存在漏洞。 已第一时间向美国政府报告了这些漏洞，并一直与美方密切合作。 强烈支持加快向后量子密码学（Post-Quantum Cryptography）迁移的进程。 与OpenAI正大幅提前自身系统的迁移时间表，从原定的数年后提前至2027年上半年。 两家公司均正在加强对商业模型和内部模型的安全防护，防止其被用于协助开发针对广泛使用加密技术的新型攻击。 （文章来源：华尔街见",
-     "source": "东方财富股票",
-     "zh": "Anthropic和OpenAI发现部分保护互联网安全的加密技术存在漏洞"
-    },
-    {
-     "title": "巴基斯坦矿区遭恐袭致9人死亡 人质解救工作已结束",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948469854.html",
-     "pubDate": "Sun, 06 Dec 2026 01:38:50 +0800",
-     "summary": "当地时间12月5日晚，巴基斯坦政府发表声明称，该国俾路支省贾盖地区采矿项目营地遭恐袭事件中的人质解救和恐怖分子清剿行动已经结束。该起恐袭事件造成3名外籍员工、5名巴基斯坦公民及1名巴基斯坦士兵死亡。 声明称，巴基斯坦陆军特种作战部队成功安全撤离1000多名员工，7名恐怖分子全部被击毙。 巴基斯坦政府重申，将坚定致力于保护在巴外国公民及战略性发展项目的安全。 巴基斯坦俾路支省政府5日发表声明说，该省贾盖地区一个采矿项目营地遭恐怖分子袭击，多名人质被劫持，其中包括外国公民。恐怖组织“俾路支解放阵线”宣称制造了此次袭击。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "巴基斯坦矿区遭恐袭致9人死亡 人质解救工作已结束"
     },
     {
      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",

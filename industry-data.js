@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 00:32:07",
+ "generated_at": "2026/12/6 00:52:06",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Jensen Huang does not recall",
+     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "pubDate": "Sat, 05 Dec 2026 16:45:11 +0000",
+     "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+     "source": "TechCrunch AI",
+     "zh": "Jensen Huang does not recall"
+    },
     {
      "title": "12 Python Libraries You Need to Try by Year End",
      "link": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
@@ -184,14 +192,6 @@ window.INDUSTRY_DATA = {
      "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
      "source": "KDnuggets",
      "zh": "Forget LLMs: Next-Concept Modeling Could Change AI Forever"
-    },
-    {
-     "title": "The biggest obstacle to runaway AI is paying for compute",
-     "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-     "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
-     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-     "source": "TechCrunch AI",
-     "zh": "The biggest obstacle to runaway AI is paying for compute"
     },
     {
      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
+     "link": "https://www.techmeme.com/261205/p11#a261205p11",
+     "pubDate": "Sat, 05 Dec 2026 11:45:01 -0500",
+     "summary": "Julie Bort / TechCrunch : OpenAI CFO says its ad business &ldquo;annualized a $3B run rate&rdquo; off Cyber Monday, &ldquo;less than a month&rdquo; after hitting $2B, but &ldquo;it will take a bit&rdquo; to become steady &nbsp; &mdash;&nbsp; OpenAI had reached about $50 billion in annualized revenue",
+     "source": "Techmeme",
+     "zh": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)"
+    },
+    {
      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
      "pubDate": "Sat, 05 Dec 2026 16:15:00 +0000",
@@ -1773,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
      "link": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
      "pubDate": "Sat, 05 Dec 2026 15:44:25 +0000",
-     "summary": "Article URL: https://www.undeadly.org/cgi?action=article;sid=20261205121940 Comments URL: https://news.ycombinator.com/item?id=50774635 Points: 10 # Comments: 1",
+     "summary": "Article URL: https://www.undeadly.org/cgi?action=article;sid=20261205121940 Comments URL: https://news.ycombinator.com/item?id=50774635 Points: 20 # Comments: 1",
      "source": "Hacker News",
      "zh": "Cryptography changes in OpenSSH (in OpenBSD -current)"
     },
@@ -1789,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
      "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
      "pubDate": "Sat, 05 Dec 2026 15:34:07 +0000",
-     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 15 # Comments: 3",
+     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 24 # Comments: 4",
      "source": "Hacker News",
      "zh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
     },
@@ -1818,6 +1826,14 @@ window.INDUSTRY_DATA = {
      "zh": "8 more iPhone Duo apps that put its foldable screen to good use"
     },
     {
+     "title": "Nepotism at Anthropic",
+     "link": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+     "pubDate": "Sat, 05 Dec 2026 15:16:06 +0000",
+     "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/ Comments URL: https://news.ycombinator.com/item?id=50774350 Points: 22 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Nepotism at Anthropic"
+    },
+    {
      "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
      "link": "https://www.ithome.com/1/037/556.htm",
      "pubDate": "Sat, 05 Dec 2026 15:15:29 GMT",
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Pond – A Linux Operating System",
      "link": "https://www.butterfly.so/pond",
      "pubDate": "Sat, 05 Dec 2026 15:08:20 +0000",
-     "summary": "Article URL: https://www.butterfly.so/pond Comments URL: https://news.ycombinator.com/item?id=50774280 Points: 17 # Comments: 6",
+     "summary": "Article URL: https://www.butterfly.so/pond Comments URL: https://news.ycombinator.com/item?id=50774280 Points: 20 # Comments: 7",
      "source": "Hacker News",
      "zh": "Pond – A Linux Operating System"
     },
@@ -1861,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
      "pubDate": "Sat, 05 Dec 2026 14:34:08 +0000",
-     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 34 # Comments: 0",
+     "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 45 # Comments: 0",
      "source": "Hacker News",
      "zh": "Exercise may increase muscle size primarily by reducing protein breakdown"
     },
@@ -1869,17 +1885,9 @@ window.INDUSTRY_DATA = {
      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
      "link": "https://rlvrbook.com/",
      "pubDate": "Sat, 05 Dec 2026 14:18:04 +0000",
-     "summary": "Article URL: https://rlvrbook.com/ Comments URL: https://news.ycombinator.com/item?id=50773827 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://rlvrbook.com/ Comments URL: https://news.ycombinator.com/item?id=50773827 Points: 7 # Comments: 0",
      "source": "Hacker News",
      "zh": "Reinforcement Learning from Verifiable Rewards (eBook)"
-    },
-    {
-     "title": "Claude refuses to share information on Dario Amodei's wife",
-     "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-     "pubDate": "Sat, 05 Dec 2026 14:04:26 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombinator.com/item?id=50773686 Points: 89 # Comments: 44",
-     "source": "Hacker News",
-     "zh": "Claude refuses to share information on Dario Amodei's wife"
     },
     {
      "title": "比特币币值跌至 4.1 万美元左右",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI砸出来的坑，谁来填?",
      "source": "钛媒体",
      "zh": "50万人一夜爆仓！比特币跌破4.3万美元"
-    },
-    {
-     "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
-     "link": "https://www.tmtpost.com/8230048.html",
-     "pubDate": "Sat, 05 Dec 2026 18:44:38 +0800",
-     "summary": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。",
-     "source": "钛媒体",
-     "zh": "从硅谷到春晚：拉新补贴，到底有多少钱白花了"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "5 factors to consider before buying a used or refurbished Xbox Series X",
+     "link": "https://www.engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors/",
+     "pubDate": "Sat, 05 Dec 2026 16:30:00 +0000",
+     "summary": "Buying used or refurbished only saves you money if the console doesn't need repairs. Here are some things to look out for.",
+     "source": "Engadget",
+     "zh": "5 factors to consider before buying a used or refurbished Xbox Series X"
+    },
     {
      "title": "The pros and cons of putting a case on your MacBook",
      "link": "https://www.engadget.com/2331658/pros-cons-macbook-cases/",
@@ -2040,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Last November, Meta announced a “third-party chats” feature for WhatsApp users in the European Union (EU) to comply with the bloc's Digital Markets Act (DMA) interoperability requirements. This let WhatsApp users chat directly with users of Balsio (then called BirdyChat) and Haiket without creating ",
      "source": "GSMArena",
      "zh": "WhatsApp third-party group chats announced in Europe by Meta"
-    },
-    {
-     "title": "Traveling Soon? Here's How to Set Up a TSA Digital ID on Android",
-     "link": "https://www.engadget.com/2331637/tsa-digital-id-android-setup/",
-     "pubDate": "Sat, 05 Dec 2026 15:00:00 +0000",
-     "summary": "Long gone are the days of having to fish for your passport at TSA checkpoints or worrying about losing your ID while traveling with Android's digital ID.",
-     "source": "Engadget",
-     "zh": "Traveling Soon? Here's How to Set Up a TSA Digital ID on Android"
     },
     {
      "title": "The DPReview team reacts to some of the year’s biggest camera launches",
@@ -2242,12 +2242,44 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:30:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
+    {
+     "title": "俄罗斯“列宁格勒”号核动力破冰船下水",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948469353.html",
+     "pubDate": "Sun, 06 Dec 2026 00:18:52 +0800",
+     "summary": "据俄罗斯总统网站5日消息，俄22220型核动力破冰船“列宁格勒”号当天在位于圣彼得堡的波罗的海造船厂下水。俄总统普京现场发出下水指令，“列宁格勒”号核动力破冰船顺着滑道缓缓入水。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "俄罗斯“列宁格勒”号核动力破冰船下水"
+    },
+    {
+     "title": "也门胡塞武装称萨那一燃料储存设施遭空袭",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948469140.html",
+     "pubDate": "Sun, 06 Dec 2026 00:18:08 +0800",
+     "summary": "也门胡塞武装5日说，沙特阿拉伯对也门首都萨那一燃料储存设施发动了空袭。当日早些时候，沙特主导的多国联军曾发布针对该设施所处区域的撤离警告。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装称萨那一燃料储存设施遭空袭"
+    },
+    {
      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
      "pubDate": "Sat, 05 Dec 2026 16:16:00 GMT",
      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
      "source": "MarketWatch",
      "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
+    },
+    {
+     "title": "三未信安成A股最牛翻倍股，比特币价格跌破41000美元，都是抗量子带的吗？",
+     "link": "https://finance.eastmoney.com/news/11134,202612063948468954.html",
+     "pubDate": "Sun, 06 Dec 2026 00:08:03 +0800",
+     "summary": "抗量子概念点燃A股密码板块，但公司自己给出的口径是，相关收入仍是百万级。 三未信安 （688489.SH）成了本周A股市场涨幅最高的股票。 11月30日至12月4日， 三未信安 5天3板， 累计上涨120.78% ，剔除新股后涨幅居两市首位。若以11月26日收盘价19.85元起算，六个交易日累涨149.92%，12月4日收于49.61元，市值约84亿元。 这只A股本周最牛翻倍股，涨势与基本面之间存在明显落差。 三未信安 成立于2008年，2022年12月登陆科创板，主营商用密码基础设施，产品包括密码整机、密码系统、密码服务、密码模组与密码芯片。 2026年前三季度，三未信安营收3.47亿元，同",
+     "source": "东方财富股票",
+     "zh": "三未信安成A股最牛翻倍股，比特币价格跌破41000美元，都是抗量子带的吗？"
     },
     {
      "title": "Healthcare sector holds up better than S&P 500 in November; IDEXX, Regeneron lead gains",
@@ -2274,6 +2306,22 @@ window.INDUSTRY_DATA = {
      "zh": "Insider trades: Alphabet, ConocoPhillips and Take-Two Interactive among notable names"
     },
     {
+     "title": "搭算力、给资金、建基地 广州为AI影视个体创作者铺路",
+     "link": "https://finance.eastmoney.com/news/11231,202612063948469096.html",
+     "pubDate": "Sun, 06 Dec 2026 00:01:30 +0800",
+     "summary": "AI正在推开影视创作的新大门。在2026粤港澳大湾区文投会上， 爱奇艺 披露，专业级AI影视制作平台 纳逗Pro 已落地 近300个中长篇影视项目 ，平台创作者 超7万人 ，面向个体创作者开放工具、IP素材、商单对接与分账等扶持通道。 几乎同一时段，首届“未来之光”2026粤港澳AI影视创意大赛在广州影博会揭晓百强名单，个人创作者成为参赛主力，其中 58所高校递交了118件作品 。 一平台、一大赛释放出同一个信号：当AI把影视创作的技术门槛层层拉低，影视行业不再只属于大剧组、高预算团队。在AI剧集中爆发的当下，大湾区正通过平台、资本、赛事和产业基地的组合拳，为个体创作者补上资金、算力和商业对接",
+     "source": "东方财富股票",
+     "zh": "搭算力、给资金、建基地 广州为AI影视个体创作者铺路"
+    },
+    {
+     "title": "记者探营第十六届中国国际航空航天博览会 歼-35A将首次真机静态展示",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948469295.html",
+     "pubDate": "Sun, 06 Dec 2026 00:01:26 +0800",
+     "summary": "工作人员整备战机。 兵器馆内展示的防空反 无人机 系统。 兵器馆内展示的“机器狼”。 兵器馆内展示的无人战车。 歼-35A真机吸引不少人围观。 12月7日至13日，第十六届中国国际航空航天博览会将在广东珠海举行。昨日上午，由海军湖北舰、黄山舰、183舰组成的舰艇编队，携多型舰载航空装备、两栖作战装备集中抵达珠海。同时，嫦娥五号、嫦娥六号采集的珍贵月壤将在国家航天局展台同框亮相，歼-35A将首次以真机形式亮相1号馆……本届航展还有哪些新装备、新看点？记者为您提前探营。 本版撰文信息时报记者黄骆本版摄影信息时报记者陈文杰 055型导弹驱逐舰首次向公众开放 昨日，海军舰艇编队集中抵达珠海，由湖北舰、",
+     "source": "东方财富股票",
+     "zh": "记者探营第十六届中国国际航空航天博览会 歼-35A将首次真机静态展示"
+    },
+    {
      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
      "pubDate": "Sat, 05 Dec 2026 16:01:00 GMT",
@@ -2290,28 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "SA Asks: What should Nvidia investors be watching for near term?"
     },
     {
-     "title": "广发证券：预计2027年饮料行业全面涨价概率较低",
-     "link": "https://finance.eastmoney.com/news/11383,202612053948468031.html",
-     "pubDate": "Sat, 05 Dec 2026 23:53:05 +0800",
-     "summary": "广发证券 12月5日发布研报认为，当前饮料行业需求偏弱、渠道竞争激烈，主流大单品经过此前多轮价格带升级，进一步提高终端零售价的空间有限。预计2027年行业全面提价概率较低，企业或更多通过产品结构升级、局部出厂价调整、采购及供应链优化、减促等方式对冲。成本传导取决于需求与竞争格局，优选成长确定性较强、具备成本消化能力的龙头，兼顾低预期及高股息防御价值公司。 （文章来源：财闻）",
+     "title": "土耳其外长：“麦加防务联盟”对新成员持开放态度",
+     "link": "https://finance.eastmoney.com/news/11790,202612053948468553.html",
+     "pubDate": "Sat, 05 Dec 2026 23:58:04 +0800",
+     "summary": "当地时间12月5日，总台记者获悉，土耳其外长费丹在卡塔尔出席第24届多哈论坛时表示，中东地区长期遭受战争和冲突困扰，地区国家应加强合作，主动寻求解决自身问题的途径，着力解决冲突的根源。土耳其愿为实现地区和平、稳定与繁荣作出一切必要努力。 费丹强调，土耳其、沙特阿拉伯和巴基斯坦建立的“麦加防务联盟”并非针对任何国家或势力，而是旨在加强成员国之间的互信。目前，三国正根据地区需要推进联盟机制化建设，并对其他国家的加入持开放态度。此外，三国还与埃及建立了四国协调机制（R4），目前正就加沙、非洲之角及海湾地区相关问题推进合作。（央视新闻） （文章来源：每日经济新闻）",
      "source": "东方财富股票",
-     "zh": "广发证券：预计2027年饮料行业全面涨价概率较低"
-    },
-    {
-     "title": "法国将把向俄罗斯公民发放的旅游签证数量减半",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948467849.html",
-     "pubDate": "Sat, 05 Dec 2026 23:44:53 +0800",
-     "summary": "法国外交部长巴罗5日在访问爱沙尼亚期间对媒体说，法国将把向俄罗斯公民发放的旅游签证数量减半，同时加强对俄罗斯外交官在申根区流动的管理。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "法国将把向俄罗斯公民发放的旅游签证数量减半"
-    },
-    {
-     "title": "也门胡塞武装警告各航司：沙特领空“不安全”",
-     "link": "https://finance.eastmoney.com/news/11233,202612053948465855.html",
-     "pubDate": "Sat, 05 Dec 2026 23:25:36 +0800",
-     "summary": "也门胡塞武装军事发言人叶海亚·萨雷亚5日在社交媒体向各航空公司发表警告声明称，由于计划中的军事行动，沙特阿拉伯领空将变得“不安全”，麦加和麦地那两市空域除外。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装警告各航司：沙特领空“不安全”"
+     "zh": "土耳其外长：“麦加防务联盟”对新成员持开放态度"
     },
     {
      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
@@ -2320,30 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
      "source": "CNBC",
      "zh": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
-    },
-    {
-     "title": "伊朗称俘获一艘参与搜救美军飞行员的无人艇；据称该艇价值超150万美元，伊朗切断通信，将其引导至海岸并俘获",
-     "link": "https://finance.eastmoney.com/news/1959,202612053948464868.html",
-     "pubDate": "Sat, 05 Dec 2026 23:23:17 +0800",
-     "summary": "伊朗伊斯兰革命卫队海军5日发表声明说，伊方4日晚在霍尔木兹海峡俘获的美军无人艇是一艘“海盗”水面无人艇，当时它正参与搜救坠毁美军F-16战斗机的飞行员。 声明说，伊方切断该无人艇与其指挥控制中心之间的卫星和无线电 通信 ，将其引导至伊朗海岸并俘获。 声明说，这艘无人艇价值超过150万美元，可执行海上侦察与监视、行动支援及打击水面目标等任务。 据美国《华尔街日报》4日报道，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。 来源：新华社 （文章来源：东西问）",
-     "source": "东方财富股票",
-     "zh": "伊朗称俘获一艘参与搜救美军飞行员的无人艇；据称该艇价值超150万美元，伊朗切断通信，将其引导至海岸并俘获"
-    },
-    {
-     "title": "蔚来李斌：油车电车迭代逻辑不同，“速成车”是对中国汽车产业创新的污名化",
-     "link": "https://finance.eastmoney.com/news/11231,202612053948465467.html",
-     "pubDate": "Sat, 05 Dec 2026 23:20:45 +0800",
-     "summary": "近日， 蔚来 创始人、董事长、CEO 李斌在广州车展的群访中对行业当前热议的“速成车”作出回应。他说，“ 汽车 ” 二字容易给行业贴上老旧标签，国内绝大部分 汽车 产品均经过完善测试与认证，外界贴上的 “速成车” 说法，是对中国 汽车 产业多年创新的污名化，呼吁谨慎给行业贴标签。 在李斌看来，智能电动汽车和传统燃油车底层开发逻辑存在明显差异。传统汽车产业如同原始社会打鼓，模式相对单一；智能电动汽车更像交响乐，不同模块迭代节奏各不相同：软件持续迭代，芯片往往一至两年完成更新。他举例， 蔚来 电驱可在 90、ET9 等车型共用，这在燃油车时代很难实现。即便迭代节奏更快，充分验证依然是底线，他举例称",
-     "source": "东方财富股票",
-     "zh": "蔚来李斌：油车电车迭代逻辑不同，“速成车”是对中国汽车产业创新的污名化"
-    },
-    {
-     "title": "蔚来三品牌首次集结亮相广州车展",
-     "link": "https://finance.eastmoney.com/news/11231,202612053948464311.html",
-     "pubDate": "Sat, 05 Dec 2026 23:20:07 +0800",
-     "summary": "近日， 蔚来 汽车 携NIO 蔚来 、ONVO乐道、firefly萤火虫三大品牌共10 款车型、12 项全栈技术亮相广州车展，也是三品牌首次在广州车展集体亮相。 蔚来 创始人李斌在发布会表示，本次展出是其 12 年体系能力、多品牌协同战略的集中展示。今年1-10月蔚来合计交付新车334547台，同比增长38.5%；其中广东市场表现突出，累计交付47618台，同比增幅62%。 车展上，蔚来ES8玄金揽月特别版正式上市。五座版本整车售价43.48万元起，BaaS 电池 租用方案32.68万元起；六座版本整车45.88万元起，BaaS方案35.08万元起。此外，此前发布的 ES9 地平线鎏金特别版也",
-     "source": "东方财富股票",
-     "zh": "蔚来三品牌首次集结亮相广州车展"
     },
     {
      "title": "Notable analyst calls this week: P&G, Micron and Moderna among top picks",
@@ -2450,14 +2458,6 @@ window.INDUSTRY_DATA = {
      "zh": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan"
     },
     {
-     "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-     "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 13:16:00 GMT",
-     "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
-     "source": "MarketWatch",
-     "zh": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again"
-    },
-    {
      "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",
      "link": "http://www.eeo.com.cn/2026/1205/1114803.shtml",
      "pubDate": "Sat, 05 Dec 2026 20:52:12 +0800",
@@ -2489,6 +2489,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
+     "link": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
+     "pubDate": "Sat, 05 Dec 2026 16:30:00 +0000",
+     "summary": "One of the dimmest supernovas ever observed was too weak to destroy its star, new research finds. Astronomers think the blast must have left behind a ghost that they cannot yet see.",
+     "source": "Live Science",
+     "zh": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost"
+    },
     {
      "title": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
      "link": "https://www.livescience.com/planet-earth/geology/a-rift-system-in-southern-africa-was-frozen-for-100-million-years-it-just-woke-up",
@@ -2536,14 +2544,6 @@ window.INDUSTRY_DATA = {
      "summary": "Experts say that some U.S. adults should consider an additional dose of the measles vaccine in the face of recent outbreaks.",
      "source": "Live Science",
      "zh": "Do you need a measles booster? Experts say some adults should get one."
-    },
-    {
-     "title": "CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago",
-     "link": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
-     "pubDate": "Fri, 04 Dec 2026 18:14:36 +0000",
-     "summary": "Physicists at CERN have just found the first experimental evidence that instantons, rare events in which quantum particles can tunnel through space, may really exist.",
-     "source": "Live Science",
-     "zh": "CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago"
     },
     {
      "title": "Robot dogs and drones win DARPA's disaster triage challenge",

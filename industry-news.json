@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/5 10:04:45",
+ "generated_at": "2026/12/5 10:12:11",
  "recent_days": 7,
  "industries": [
   {
@@ -329,6 +329,14 @@
      "zh": "DIGITIMES Insights: Personal AI devices set for 2027 comeback as Big Tech takes over from startups"
     },
     {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
+    },
+    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -343,6 +351,14 @@
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
+    },
+    {
+     "title": "DRAM Doldrums",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
+     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -361,12 +377,36 @@
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
+     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
+     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+     "source": "Electronics Weekly",
+     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
+    },
+    {
+     "title": "OKW customises its Art-Case plastic enclosures",
+     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
+     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
+    },
+    {
+     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
+     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -399,6 +439,14 @@
      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip ",
      "source": "Semiconductor Engineering",
      "zh": "芯片行业周回顾"
+    },
+    {
+     "title": "Arm and Infinity Nikki partner on Neural Super Sampling",
+     "link": "https://www.electronicsweekly.com/news/business/arm-and-infinity-nikki-partner-on-nss-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 06:13:13 +0000",
+     "summary": "Arm and Infinity Nikki have partnered on Neural Super Sampling (NSS) designed for mobile. NSS is an AI-powered graphics upscaling engine that reconstructs detailed, high-resolution images while reducing GPU rendering […] The post Arm and Infinity Nikki partner on Neural Super Sampling appeared first",
+     "source": "Electronics Weekly",
+     "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
@@ -447,54 +495,6 @@
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
-    },
-    {
-     "title": "Polar Light launches first commercial micro-LED development kit",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
-     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
-     "source": "Semiconductor Today",
-     "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
-     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
-     "source": "Semiconductor Today",
-     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1727,14 +1727,6 @@
      "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
      "source": "Dark Reading",
      "zh": "Game Consoles, Smartwatches Lurk on Critical Networks"
-    },
-    {
-     "title": "Lawmakers Probe Data Security at ID Verification Firms",
-     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-     "pubDate": "Wed, 02 Dec 2026 15:17:48 +0000",
-     "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile",
-     "source": "Krebs on Security",
-     "zh": "Lawmakers Probe Data Security at ID Verification Firms"
     }
    ]
   },
@@ -1745,12 +1737,44 @@
    "total": 18,
    "items": [
     {
+     "title": "南亚手游买量回款周期拉到45天，支付通道该怎么配？",
+     "link": "https://www.baijing.cn/question/639170",
+     "pubDate": "Sat, 05 Dec 2026 02:06:59 +0000",
+     "summary": "我们做休闲益智手游，主攻印度和孟加拉，团队8人，月买量预算约6万美元，用Google Ads和Meta起量。现在eCPM在印度只有0.4美元左右，巴基斯坦更低，但更头疼的是变现回款：通过本地支付渠道结算，账期从月初拖到45天，孟加拉部分渠道甚至到60天，现金流压得没法继续放量。试过换聚合平台和调整结算周期，卡在本地支付通道的合规审核和银行清算时效上。想直接问：南亚三国手游变现，支付通道和回款周期怎么组合才不至于把买量预算卡死？",
+     "source": "白鲸出海",
+     "zh": "南亚手游买量回款周期拉到45天，支付通道该怎么配？"
+    },
+    {
+     "title": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 (Abner Li/9to5Google)",
+     "link": "https://www.techmeme.com/261204/p47#a261204p47",
+     "pubDate": "Fri, 04 Dec 2026 21:06:04 -0500",
+     "summary": "Abner Li / 9to5Google : Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 &nbsp; &mdash;&nbsp; With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google to",
+     "source": "Techmeme",
+     "zh": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 (Abner Li/9to5Google)"
+    },
+    {
      "title": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)",
      "link": "https://www.techmeme.com/261204/p46#a261204p46",
      "pubDate": "Fri, 04 Dec 2026 20:51:17 -0500",
      "summary": "Steve Kopack / NBC News : The House Foreign Affairs Committee says Jensen Huang &ldquo;claims to lack basic knowledge of Megaspeed&rdquo; and refuses to repeat previous denials of AI chip smuggling &nbsp; &mdash;&nbsp; House members on Friday released a 253-page transcript of the Nvidia CEO's closed",
      "source": "Techmeme",
      "zh": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)"
+    },
+    {
+     "title": "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
+     "link": "https://www.ithome.com/1/037/363.htm",
+     "pubDate": "Sat, 05 Dec 2026 01:51:13 GMT",
+     "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，特斯拉股东大会上，Cybertruck 俨然成为了一头身披不锈钢外壳的“巨象”，是全场无法回避的话题。 投资者急切等待特斯拉与 SpaceX 潜在合并事宜的更多消息，以及 Optimus 机器人的最新进展。然而，真正引发全场最大反响的，却是即将停产的 Cybertruck。 当地时间 3 日的股东问答环节中，特斯拉 CEO 埃隆 · 马斯克首次提及 Cybertruck，现场观众随即欢呼起来，高喊“让它回来”。 马斯克接着说：“我知道，大家可能有很多问题想问 Cybertruck。它是一款 非常出色的汽车 。” Cybertruck 的制造过",
+     "source": "IT之家",
+     "zh": "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”"
+    },
+    {
+     "title": "苏姿丰当场向魏哲家要晶圆，AMD 承诺协助台积电美国新厂满产",
+     "link": "https://www.ithome.com/1/037/362.htm",
+     "pubDate": "Sat, 05 Dec 2026 01:49:32 GMT",
+     "summary": "IT之家 12 月 5 日消息，CNBC 今天（12 月 5 日）发布博文，报道称在台积电亚利桑那州新厂奠基仪式上，AMD 首席执行官苏姿丰公开向台积电董事长魏哲家争取更多晶圆， 并承诺 AMD 将协助新厂尽快实现满产。 魏哲家开场就表明公司已没有多余晶圆可分配给客户，他表示： 第一，我想告诉我的客户，我已经没有多余的晶圆可以分给你们了。 第二是好消息，我们邀请了所有设备供应商到场，因为他们没有给我们足够的机台，这就是我们无法生产足够晶圆的原因。 他接着点名 ASML 的 Christophe Fouquet、应用材料的 Prabu，以及科林研发的 Tim Archer，并笑称： 现在请记住他",
+     "source": "IT之家",
+     "zh": "苏姿丰当场向魏哲家要晶圆，AMD 承诺协助台积电美国新厂满产"
     },
     {
      "title": "Tinybrowser: A browser running directly in the browser",
@@ -1841,14 +1865,6 @@
      "zh": "欢迎进入红果时代"
     },
     {
-     "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
-     "link": "https://www.ithome.com/1/037/356.htm",
-     "pubDate": "Sat, 05 Dec 2026 01:10:45 GMT",
-     "summary": "IT之家 12 月 5 日消息，科技媒体 Android Headline 昨日（12 月 4 日）发布博文，报道称高通有望在明年 3 月召开的世界移动通信大会（MWC 2027）上，面向手机和平板电脑推出专用 AI 协处理器。 IT之家援引博文介绍，在瑞银全球科技与人工智能大会上，高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）表示，公司希望到 2028 年， 手机可在本地运行 1000 亿参数规模的 AI 模型，并实现全天候电池续航。 而这颗专用 AI 协处理器就是为了该目标而构建，主要作为辅助计算单元，专门承接繁重的 AI 运算任务。高通将采用高带宽计算技术，此外为了",
-     "source": "IT之家",
-     "zh": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器"
-    },
-    {
      "title": "用大豆算一笔粮食安全账",
      "link": "https://www.huxiu.com/article/4911102.html?f=rss",
      "pubDate": "Sat, 05 Dec 2026 09:09:20 +0800",
@@ -1863,14 +1879,6 @@
      "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 5 # Comments: 0",
      "source": "Hacker News",
      "zh": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false"
-    },
-    {
-     "title": "戴尔创始人迈克尔 · 戴尔：从业 40 年，马斯克是我遇到过最难搞的客户",
-     "link": "https://www.ithome.com/1/037/355.htm",
-     "pubDate": "Sat, 05 Dec 2026 01:08:30 GMT",
-     "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，在科技行业打拼了 40 年，戴尔科技创始人兼 CEO 迈克尔 · 戴尔见过形形色色的客户，但他坦言，没有谁能像埃隆 · 马斯克一样 对供应商提出如此苛刻的要求 。 在当地时间 3 日播出的《Invest Like the Best》播客节目中，迈克尔 · 戴尔直言不讳：“没有哪个客户像埃隆那样要求苛刻。” ▲ 迈克尔 · 戴尔，图源戴尔官网 戴尔谈及了公司参与建设 Colossus 超级计算机的经历。据IT之家了解，这台超算于 2024 年在美国田纳西州孟菲斯建成，主要用于训练 xAI 聊天机器人 Grok 所使用的 AI 模型。 戴尔回忆，",
-     "source": "IT之家",
-     "zh": "戴尔创始人迈克尔 · 戴尔：从业 40 年，马斯克是我遇到过最难搞的客户"
     },
     {
      "title": "Edge AI Daily 早报（12月5日）",
@@ -1937,14 +1945,6 @@
      "zh": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang&apos;s closed-door testimony (Reuters)"
     },
     {
-     "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
-     "link": "https://www.techmeme.com/261204/p41#a261204p41",
-     "pubDate": "Fri, 04 Dec 2026 18:55:00 -0500",
-     "summary": "Financial Times : Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights &nbsp; &mdash;&nbsp; Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model w",
-     "source": "Techmeme",
-     "zh": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)"
-    },
-    {
      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
      "pubDate": "Fri, 04 Dec 2026 22:52:03 +0000",
@@ -1975,14 +1975,6 @@
      "summary": "LA used 100+ people and 2 helicopters in search for man.",
      "source": "Ars Technica",
      "zh": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt"
-    },
-    {
-     "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-     "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-     "pubDate": "Fri, 04 Dec 2026 22:12:40 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 102 # Comments: 49",
-     "source": "Hacker News",
-     "zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
     }
    ]
   },
@@ -2241,6 +2233,62 @@
    "total": 13,
    "items": [
     {
+     "title": "Zigup targets £25M simplification savings by FY '28 while setting £200M steady-state cash goal",
+     "link": "https://seekingalpha.com/news/4679763-zigup-targets-25m-simplification-savings-by-fy-28-while-setting-200m-steady-state-cash-goal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 21:02:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Zigup targets £25M simplification savings by FY '28 while setting £200M steady-state cash goal"
+    },
+    {
+     "title": "史上自强单周表现！美国网安股暴涨，“千年虫”再现？",
+     "link": "https://wallstreetcn.com/articles/3787418",
+     "pubDate": "Sat, 05 Dec 2026 10:02:22 +0800",
+     "summary": "美国网络安全股刚录得有史以来最强的一周。 本周三，美国国家安全局（NSA）要求政府最敏感系统的管理者“立即加速”向抗量子加密迁移，随后亚马逊、Anthropic、苹果等八家科技巨头联合表态支持， 网络安全板块单日市值增加逾千亿美元，全周涨幅超过18%，创历史新高。 量子计算概念股同期上涨24%，为5月以来最佳单周表现。 涨势在周四集中爆发。Cloudflare、Palo Alto Networks、CrowdStrike收盘涨幅均在13%至15%之间，F5、Zscaler同步走高。IonQ盘中一度涨超20%，Rambus上涨约7%。据Yahoo Finance统计， 仅周四一天，这几家网安公司",
+     "source": "华尔街见闻",
+     "zh": "史上自强单周表现！美国网安股暴涨，“千年虫”再现？"
+    },
+    {
+     "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 02:02:00 GMT",
+     "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+     "source": "MarketWatch",
+     "zh": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
+    },
+    {
+     "title": "海口美兰机场加密海口往返马来西亚新山航线至每周四班",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948380942.html",
+     "pubDate": "Sat, 05 Dec 2026 09:55:44 +0800",
+     "summary": "北京商报讯（记者吴其芸）12月5日，记者从海口美兰国际 机场 （以下简称“美兰 机场 ”）获悉，12月4日起，美兰 机场 加密海口往返新山航线至每周4班 。本次航线加密后，可为两地人员流动、文旅融合与经贸合作提供更多航班时刻选择。 据悉，本次加密的海口往返新山航线由 九元航空运营 ，由 波音 737系列机型执飞，采用隔周循环班期，每两周共执行3班，班期为第一周的周五及第二周的周三、周日。去程航班AQ1289计划于北京时间12:50从美兰机场出发，当地时间16:20到达新山士乃机场；返程航班AQ1290计划于当地时间17:20从新山士乃机场起飞，北京时间20:55抵达美兰机场。以上时刻为开航当天",
+     "source": "东方财富股票",
+     "zh": "海口美兰机场加密海口往返马来西亚新山航线至每周四班"
+    },
+    {
+     "title": "《多邻国》《刺猬英语》等86款移动应用存在违法违规收集使用个人信息情况",
+     "link": "https://finance.eastmoney.com/news/1354,202612053948381255.html",
+     "pubDate": "Sat, 05 Dec 2026 09:55:33 +0800",
+     "summary": "北京商报讯（记者吴其芸）12月5日，记者从国家网络与信息安全信息通报中心获悉，近期，经国家 计算机 病毒应急处理中心检测，86款移动应用存在一项或者多项违法违规收集使用个人信息情况。其中，《刺猬英语》（版本4.37.0，应用宝）、《大角虫背单词》（版本1.3.8，360手机助手）、《 多邻国 》（版本6.104.5-china，360手机助手）、《法考直通车》（版本2.5.1，小米应用商店）、《高考志愿之家》（版本2.1.6，华为应用市场）等55款移动应用，涉及隐私政策未逐一列出App（包括委托的第三方或嵌入的第三方代码、插件）收集使用个人信息的目的、方式、范围等问题。 《风韵出行》（版本V5",
+     "source": "东方财富股票",
+     "zh": "《多邻国》《刺猬英语》等86款移动应用存在违法违规收集使用个人信息情况"
+    },
+    {
+     "title": "受天气原因影响 黑龙江省7条高速全线封闭",
+     "link": "https://finance.eastmoney.com/news/11790,202612053948381144.html",
+     "pubDate": "Sat, 05 Dec 2026 09:54:00 +0800",
+     "summary": "据黑龙江省 交通运输 厅消息，受天气原因影响，黑龙江省7条高速全线封闭，21条高速部分封闭、限速限行。全线封闭的高速有：建黑高速、建虎高速、依七高速、鸡虎高速、密兴高速、铁科高速、大广高速。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "受天气原因影响 黑龙江省7条高速全线封闭"
+    },
+    {
+     "title": "A股11月开户数结束四连降，机构开户创近两年单月新高",
+     "link": "http://www.eeo.com.cn/2026/1205/1113976.shtml",
+     "pubDate": "Sat, 05 Dec 2026 09:51:58 +0800",
+     "summary": "2026年11月A股新增开户201.28万户，较10月的150.06万户环比增长34.13%，结束了自7月以来的连续四个月下滑，其中机构新开户创近两年新高。",
+     "source": "经济观察网",
+     "zh": "A股11月开户数结束四连降，机构开户创近两年单月新高"
+    },
+    {
      "title": "山东黄金子公司3356万元竞得一金矿探矿权",
      "link": "https://finance.eastmoney.com/news/11215,202612053948380585.html",
      "pubDate": "Sat, 05 Dec 2026 09:51:49 +0800",
@@ -2265,30 +2313,6 @@
      "zh": "艾为电子拟收购乘翎微30.71%股权 完善电源管理产品矩阵"
     },
     {
-     "title": "*ST英飞重整草案出炉 国科控股拟入主",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948380450.html",
-     "pubDate": "Sat, 05 Dec 2026 09:51:00 +0800",
-     "summary": "上证报中国证券网讯（记者 徐潇潇）12月4日晚间， *ST英飞 披露重整计划（草案）显示，公司将实施资本公积转增股本，以现有总股本11.99亿股为基数， 每10股转增11股 ，合计转增约13.19亿股，转增完成后总股本扩大至25.17亿股。本次转增的股份，不向原有股东进行分配。 根据草案，约12.78亿股用于引入重整投资人。其中，国科控股牵头的联合体拟以每股2.61元受让约10.28亿股；财务投资人合计受让约2.5亿股。产业投资人与财务投资人合计投资对价约33.78亿元。另有约4006.62万股用于以股抵债，原实际控制人刘肇怀拟无偿让渡1.5亿股，用于补充公司流动资金。重整完成后， 国科控股预",
-     "source": "东方财富股票",
-     "zh": "*ST英飞重整草案出炉 国科控股拟入主"
-    },
-    {
-     "title": "欠款772万元！黎元新能源拟抵押设备给股东兼房东神宇股份，续租约定“先收电费再供电”",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948380895.html",
-     "pubDate": "Sat, 05 Dec 2026 09:50:09 +0800",
-     "summary": "黎元 新能源 科技（无锡）有限公司（以下简称“黎元 新能源 ”）造的是钙钛矿 太阳能 电池 ，可以把光变成电。不过，在江苏江阴的中试线上，黎元 新能源 以后要用电，得先把电费交给房东。房东是黎元新能源的股东 神宇股份 （SZ300563，股价21.22元）。 12月4日， 神宇股份 公告称，拟与黎元新能源续租厂房一年，续租期间“公司预收电费后再向黎元新能源供电”。截至今年9月底，黎元新能源 欠付 神宇股份 租金、水电费等合计约772万元 。黎元新能源拟把蒸镀机、狭缝涂布机等设备抵押给神宇股份，这批设备 账面净值约4150万元 ，就放在神宇股份出租给它的厂房里。 三年前，神宇股份向黎元新能源投资",
-     "source": "东方财富股票",
-     "zh": "欠款772万元！黎元新能源拟抵押设备给股东兼房东神宇股份，续租约定“先收电费再供电”"
-    },
-    {
-     "title": "郴电国际获中证鹏元AA+主体信用评级 展望为稳定",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948380789.html",
-     "pubDate": "Sat, 05 Dec 2026 09:50:00 +0800",
-     "summary": "上证报中国证券网讯 12月4日， 郴电国际 披露公告，公司近期收到中证鹏元资信评估股份有限公司出具的《2026年主体信用评级报告》，公司主体信用等级为AA+，评级展望为稳定，报告有效期至2027年11月30日。 公司表示，“AA+”主体信用等级是国内投资领域的关键分级标杆，是资本市场信用评估的重要分水岭。此次公司获评AA+主体信用等级，评级展望为稳定，既是专业机构对公司规模、市场竞争力、债务负担和保障等方面的肯定，也是对公司良好经营状况和信用水平的高度认可，对公司长期健康可持续发展具有积极意义。（叶燕谟） （文章来源：上海证券报·中国证券网）",
-     "source": "东方财富股票",
-     "zh": "郴电国际获中证鹏元AA+主体信用评级 展望为稳定"
-    },
-    {
      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
      "pubDate": "Sat, 05 Dec 2026 01:45:00 GMT",
@@ -2305,28 +2329,12 @@
      "zh": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高"
     },
     {
-     "title": "瑞银：全球亿万富豪财富创历史新高 一年增长近25% 股票仍是最受青睐的资产",
-     "link": "https://finance.eastmoney.com/news/1345,202612053948378392.html",
-     "pubDate": "Sat, 05 Dec 2026 09:44:28 +0800",
-     "summary": "12月3日，瑞银在其苏黎世总部发布第12期瑞银《亿万富豪雄心报告》，2026年，亿万富豪财富增长近25%，达到创纪录的19.7万亿美元（约合人民币131.4万亿元），亿万富豪人数增长13%至3302人。 报告基于47个市场的 财富趋势 以及对111位瑞银亿万富豪客户的调查，审视了亿万富豪财富的增长与构成变化。 报告显示，2026年，全球亿万富豪人数首次突破3000人，达到3302人。年度增速为五年来最快，此前2025年增长了8.8%。财富从15.8万亿美元增至19.7万亿美元，过去十年从2017年的8.9万亿美元增长了约120%。 白手起家的亿万富豪仍持有亿万富豪总财富的三分之二以上，人数从2",
-     "source": "东方财富资讯",
-     "zh": "瑞银：全球亿万富豪财富创历史新高 一年增长近25% 股票仍是最受青睐的资产"
-    },
-    {
      "title": "2027见闻历，财经人的桌面必备“神历”",
      "link": "https://wallstreetcn.com/articles/3782813",
      "pubDate": "Sat, 05 Dec 2026 09:44:19 +0800",
      "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
      "source": "华尔街见闻",
      "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
-     "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
-     "link": "https://finance.eastmoney.com/news/1355,202612053948376239.html",
-     "pubDate": "Sat, 05 Dec 2026 09:35:00 +0800",
-     "summary": "礼来 中国宣布，穆优达&reg;（奥氟格列隆钙片）在中国正式启动商业供货。首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品。此前，奥氟格列隆于2026年11月10日作为1类新药获得国家药品监督管理局批准，适用于成人体重管理，是国内首个获批用于体重管理的口服GLP-1类药物。 （文章来源：界面新闻）",
-     "source": "东方财富资讯",
-     "zh": "礼来：中国首个获批口服GLP-1减重药物穆优达上市"
     },
     {
      "title": "加速暴跌！比特币跌破4.5万美元，重创“币圈老钱”与“股市新钱”",
@@ -2361,38 +2369,6 @@
      "zh": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways"
     },
     {
-     "title": "“小林制药毒保健品致死数百人”登顶热搜榜 服用后肾功能受损者治疗一年半后七成仍未恢复",
-     "link": "https://finance.eastmoney.com/news/1345,202612053948375727.html",
-     "pubDate": "Sat, 05 Dec 2026 09:25:32 +0800",
-     "summary": "12月4日晚，“小林制药毒 保健品 已致数百人死亡”冲上热搜榜单。 日前，日本小林制药问题 保健品 事件再传坏消息， 保健品 致服用者肾功能受损，就医人数已超3400人，仅约三成肾功能受损者在初诊一年半后基本恢复。 小林制药“问题保健品事件”最早于2024年3月曝光，其生产的含红曲成分保健品被指致消费者肾功能受损甚至导致死亡。事发后，该公司紧急召回相关产品。调查显示，问题保健品原料中检出的软毛青霉酸是导致消费者肾功能障碍的原因，软毛青霉酸是青霉菌产生的毒素，摄入后会导致肝脏肿大，肝细胞变性，肾小管坏死。 大阪大学一个研究团队对190名30岁以上受害者的肾功能相关数据进行分析后发现，首次就诊后约",
-     "source": "东方财富资讯",
-     "zh": "“小林制药毒保健品致死数百人”登顶热搜榜 服用后肾功能受损者治疗一年半后七成仍未恢复"
-    },
-    {
-     "title": "摩根士丹利：A股筑底基本完成 建议2027年提高股票配置比例至70%",
-     "link": "https://finance.eastmoney.com/news/1344,202612053948373512.html",
-     "pubDate": "Sat, 05 Dec 2026 09:12:50 +0800",
-     "summary": "据中国证券报消息，12月4日， 摩根士丹利 中国首席股票策略师王滢在媒体策略会上表示：“我们认为A股市场的筑底已基本完成了，估值进一步大幅下修的空间其实也不大了。” 展望2027年， 摩根士丹利 看好全球股票市场，建议在多资产配置组合中将股票资产的配置比例提升至70%，这一比例处于该机构过去十余年来的较高水平。 在中国市场， 摩根士丹利 更为看好A股表现。王滢预计，随着企业盈利边际改善、人民币升值以及经济增长动能转换，中国股票市场的投资机会将更加丰富、均衡。 “我们认为2027年A股还会持续跑赢港股。”王滢表示，随着中国经济增长动能加快转换，A股市场的行业结构不断优化，科技创新、先进制造等新兴",
-     "source": "东方财富资讯",
-     "zh": "摩根士丹利：A股筑底基本完成 建议2027年提高股票配置比例至70%"
-    },
-    {
-     "title": "大跳水 超50万人爆仓！比特币暴跌16% 跌破45000美元",
-     "link": "https://finance.eastmoney.com/news/1344,202612053948372585.html",
-     "pubDate": "Sat, 05 Dec 2026 09:06:00 +0800",
-     "summary": "12月5日消息，刚刚过去的24小时内，加密货币市场暴跌。截至发稿，比特币跌超16%，价格为44558.1美元，跌破50000美元关口，为2024年8月以来首次跌破这一整数关口； 以太坊 跌近13%，SO L跌超18%，HYPE跌超8%。 CoinGlass数据显示，最近24小时，共有508,997人被爆仓，爆仓总金额为36.98亿美元，多单占比超85%。 引发恐慌此次的，是AI与量子计算可能冲击现有密码体系的技术预警： Anthropic 披露了一项量子算法研究成果，美国国家安全局等机构随后发出警告，八家科技巨头联署支持加快后量子密码迁移。13个沉睡近17年的比特币地址又突然被激活，涉及650",
-     "source": "东方财富资讯",
-     "zh": "大跳水 超50万人爆仓！比特币暴跌16% 跌破45000美元"
-    },
-    {
-     "title": "币圈“崩了” 比特币突发暴跌 近50万人爆仓",
-     "link": "https://finance.eastmoney.com/news/1344,202612053948371884.html",
-     "pubDate": "Sat, 05 Dec 2026 09:02:26 +0800",
-     "summary": "【导读】比特币突发暴跌，近50万人被爆仓 比特币，突发暴跌！ 12月5日早间，比特币直线跳水，迅速击穿50000美元、45000美元等整数关口，跌至2024年2月以来最低水平。 加密货币市场集体大跌，以太坊、SOL、瑞波币等主流币种普遍跌超10%。 与此同时，爆仓数据正在迅速增加。根据CoinGlass数据，最近24小时已有499125人被爆仓，爆仓总金额为36.27亿美元。 比特币连续两日暴跌，与市场对“后量子密码学”的担忧升温直接相关。此前，市场担心 人工智能 和量子计算可能威胁数字资产未来的安全性。尽管交易员削减了对美联储加息的押注，但周五意外疲软的美国非农就业报告未能提振投资者对比特币",
-     "source": "东方财富资讯",
-     "zh": "币圈“崩了” 比特币突发暴跌 近50万人爆仓"
-    },
-    {
      "title": "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
      "link": "https://wallstreetcn.com/articles/3787396",
      "pubDate": "Sat, 05 Dec 2026 08:58:31 +0800",
@@ -2415,22 +2391,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data"
-    },
-    {
-     "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:55:00 GMT",
-     "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
-     "source": "MarketWatch",
-     "zh": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
-    },
-    {
-     "title": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收",
-     "link": "https://wallstreetcn.com/articles/3787413",
-     "pubDate": "Sat, 05 Dec 2026 07:38:37 +0800",
-     "summary": "在预期明年进行IPO之前，OpenAI正将战略重心从扩大用户规模转向短期营收增长，要求全体员工在推进项目前直接评估其对营收的贡献。 12月4日，据彭博援引OpenAI发给员工的备忘录，OpenAI总裁Greg Brockman表示， 公司将在上市前夕放弃以用户数量作为核心考核指标，转而将“时间折现营收”（time-discounted revenue）确立为新的“北极星”指标。 该指标通常用于衡量未来营收的现值，标志着这家ChatGPT开发商在财务纪律上的重大转向。 受季度营收不及预期及战略调整消息的影响，周五全球人工智能概念股出现下跌。 华尔街见闻提及 ，截至11月底，OpenAI的年化营收",
-     "source": "华尔街见闻",
-     "zh": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收"
     },
     {
      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
@@ -2479,6 +2439,38 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Cassiar Gold prices private placement worth $3.53M"
+    },
+    {
+     "title": "WISeQey enters into ATM offering agreement for up to US$17M",
+     "link": "https://seekingalpha.com/news/4679758-wiseqey-enters-into-atm-offering-agreement-for-up-to-us17m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 17:54:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "WISeQey enters into ATM offering agreement for up to US$17M"
+    },
+    {
+     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+     "pubDate": "Fri, 04 Dec 2026 22:49:55 GMT",
+     "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+     "source": "CNBC",
+     "zh": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says"
+    },
+    {
+     "title": "Nvidia stock tumbles as new AI concerns spook investors",
+     "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 21:51:25 GMT",
+     "summary": "Two-year Treasuries rally following weak US payrolls data",
+     "source": "Financial Times",
+     "zh": "Nvidia stock tumbles as new AI concerns spook investors"
+    },
+    {
+     "title": "Federal Reserve Board announces approval of application by First Bancorp",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+     "pubDate": "Fri, 4 Dec 2026 21:30:00 GMT",
+     "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+     "source": "Federal Reserve",
+     "zh": "Federal Reserve Board announces approval of application by First Bancorp"
     }
    ]
   },

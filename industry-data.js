@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 09:31:55",
+ "generated_at": "2026/12/5 09:51:56",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "pubDate": "Sat, 05 Dec 2026 01:29:08 +0000",
+     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+     "source": "TechCrunch AI",
+     "zh": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+    },
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resourc",
      "source": "arXiv cs.AI",
      "zh": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills"
-    },
-    {
-     "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-     "link": "https://arxiv.org/abs/2612.04464",
-     "pubDate": "Fri, 04 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing ag",
-     "source": "arXiv cs.AI",
-     "zh": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments"
     }
    ]
   },
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
+     "link": "https://cleantechnica.com/2026/12/04/the-future-of-driving-down-under-will-it-be-just-like-gta-6/",
+     "pubDate": "Sat, 05 Dec 2026 01:29:43 +0000",
+     "summary": "According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading? As readers of my missives from Australia, you will have noticed that I mainly associate with and interview older people. The coffee group I convene is composed mainly of people over ... [contin",
+     "source": "CleanTechnica",
+     "zh": "The Future of Driving Down Under — Will It Be Just Like GTA 6?"
+    },
+    {
      "title": "“Groundhog Day” Climate Talks Leave Shipping Industry Adrift",
      "link": "https://cleantechnica.com/2026/12/04/groundhog-day-climate-talks-leave-shipping-industry-adrift/",
      "pubDate": "Sat, 05 Dec 2026 00:30:51 +0000",
@@ -944,14 +952,6 @@ window.INDUSTRY_DATA = {
      "summary": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
      "source": "Energy Storage News",
      "zh": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory"
-    },
-    {
-     "title": "The Battery Boom Does Not Make Seabed Mining a Good Metals Business",
-     "link": "https://cleantechnica.com/2026/12/04/the-battery-boom-does-not-make-seabed-mining-a-good-metals-business/",
-     "pubDate": "Fri, 04 Dec 2026 15:52:52 +0000",
-     "summary": "Copper has one of the strongest long-term demand cases in the energy transition. Electricity networks, electric vehicles and industrial electrification will need more of it. The International Energy Agency’s 2026 outlook warns that announced and operating copper mines could leave a substantial suppl",
-     "source": "CleanTechnica",
-     "zh": "The Battery Boom Does Not Make Seabed Mining a Good Metals Business"
     },
     {
      "title": "Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president",
@@ -1746,12 +1746,52 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-     "pubDate": "Sat, 05 Dec 2026 01:29:08 +0000",
-     "summary": "Nvidia's quarterly report is running late, and the company says its own bosses are part of the problem as it keeps investigating CEO Jensen Huang.",
-     "source": "TechCrunch",
-     "zh": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+     "title": "孟加拉bKash通道接入后回款要T+7，这正常吗？",
+     "link": "https://www.baijing.cn/question/639169",
+     "pubDate": "Sat, 05 Dec 2026 01:46:34 +0000",
+     "summary": "我们做南亚市场的小额订阅工具，日活刚过3万，付费转化1.8%，月流水大概4万美元量级。上个月接了孟加拉bKash的本地通道，用户付款成功率从62%提到79%，但结算回款要T+7，比印度UPI的T+2慢一截，现金流压得挺紧。已经试过跟聚合支付商谈缩短周期，对方说当地清算行就这样；也问过换巴基斯坦的JazzCash做备份，但履约时效又跟不上，达卡以外发货要4到6天。现在卡在要不要为了回款速度牺牲孟加拉本地支付覆盖率，这个取舍你们怎么判断？",
+     "source": "白鲸出海",
+     "zh": "孟加拉bKash通道接入后回款要T+7，这正常吗？"
+    },
+    {
+     "title": "日本芯片巨头，拟买下夏普旧厂扩产",
+     "link": "https://www.huxiu.com/article/4911107.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 09:37:25 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：史正丞 面对AI热潮带来的芯片产能紧张，各大企业既要争取服务器芯片订单，也得确保有工厂把芯片造出来。 据多家当地媒体周五报道，日本半导体厂商瑞萨电子正考虑收购夏普位于三重县龟山市的龟山第二工厂，交易金额预计约700亿日元。这座液晶面板工厂已于今年10月底停产，瑞萨拟将其改造成半导体生产基地，承接AI相关需求。 据报道，瑞萨拟将该厂用于半导体前道制造，即在晶圆上形成电路的生产环节，并采用直径300毫米的晶圆。考虑生产的产品包括电源管理芯片和存储器相关半导体，主要服务于AI服务器配套需求，中长期还将考虑机器人等物理AI及电动汽车应用。 瑞萨方面回应称，公司",
+     "source": "虎嗅",
+     "zh": "日本芯片巨头，拟买下夏普旧厂扩产"
+    },
+    {
+     "title": "Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump (Bloomberg)",
+     "link": "https://www.techmeme.com/261204/p45#a261204p45",
+     "pubDate": "Fri, 04 Dec 2026 20:36:04 -0500",
+     "summary": "Bloomberg : Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump &nbsp; &mdash;&nbsp; Nvidia Corp. Chief Executive Officer Jensen Huang claimed to lack knowledge about a key corporate client a",
+     "source": "Techmeme",
+     "zh": "Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump (Bloomberg)"
+    },
+    {
+     "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+     "link": "https://www.ithome.com/1/037/359.htm",
+     "pubDate": "Sat, 05 Dec 2026 01:30:58 GMT",
+     "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，比尔 · 盖茨向美国第 120 届国会的连任议员和新任议员提出建议。 当地时间 3 日，盖茨发布了致国会的公开信，建议新一届国会在履职后的前 100 天推动一项“跨党派 AI 议程”。 议程共列出七项行动，包括加强美国的生物安全和网络安全防御，以应对快速发展的 AI 技术。“ARTEX 等 AI 攻击智能体能够自主探测计算机系统中的漏洞。随着这类智能体不断兴起，复杂网络攻击将大幅增加；其他 AI 工具也存在概率使 大规模生物恐怖袭击成为可能 。” 盖茨认为，当务之急是加强美国政府和私营部门的防御能力，确保保护美国民众的人掌握比企图伤害他们的人",
+     "source": "IT之家",
+     "zh": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能"
+    },
+    {
+     "title": "诺和诺德的实验室亮灯了，Ginkgo 的灯还没亮",
+     "link": "https://www.huxiu.com/article/4911106.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 09:30:07 +0800",
+     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 AI4S卖水人的第一张Big Pharma订单：Ginkgo成就了诺和诺德，成就不了自己。2026年12月2日，诺和诺德在美国马萨诸塞州沃尔瑟姆启用了一座2.5亿美元、20万平方英尺的新研发中心。核心腹地里跑着的不是传统的机械臂流水线，而是一座7×24小时不间断运行的\"未来实验室\"——硬件和软件都来自Ginkgo Bioworks。 9月15日Ginkgo的官方公告写得很克制：诺和诺德采购的是基于RAC（Reconfigurable Automation Cart，可重构自动化推车）架构的自主实验室，配套Catalyst编排软件，可接入AI",
+     "source": "虎嗅",
+     "zh": "诺和诺德的实验室亮灯了，Ginkgo 的灯还没亮"
+    },
+    {
+     "title": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工",
+     "link": "https://www.ithome.com/1/037/358.htm",
+     "pubDate": "Sat, 05 Dec 2026 01:25:12 GMT",
+     "summary": "IT之家 12 月 5 日消息，科技媒体 The Verge 今天（12 月 5 日）发布博文， 报道称台积电在美国亚利桑那州凤凰城开始动工建设第五座芯片工厂，标志着台积电进一步扩大美国制造布局。 报道称在本次工厂奠基仪式中，美国总统特朗普在活动上发表讲话，称其为“美国历史上最大的单笔工业投资”。IT之家附上相关视频如下： 苹果董事会执行主席蒂姆 · 库克（Tim Cook）、AMD 首席执行官苏姿丰以及高通首席执行官克里斯蒂亚诺 · 阿蒙（Cristiano Amon）等共同出席本次活动。 该园区此前已规划四座晶圆厂，首座工厂于 2024 年开始生产美国境内最先进的 AI 芯片。新增的第五座",
+     "source": "IT之家",
+     "zh": "“美国史上最大的单笔工业投资”：台积电美国第五座芯片厂动工"
     },
     {
      "title": "印度网红佣金预扣税新规下，独立站联盟佣金结算该怎么合规处理？",
@@ -1818,22 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "采埃孚加热安全带启动量产：挂挡后即可自动升温至 36-40℃"
     },
     {
-     "title": "美国得州退休教师巧用苹果 AirTag 追踪，协助警方破获捐赠物资盗窃案",
-     "link": "https://www.ithome.com/1/037/352.htm",
-     "pubDate": "Sat, 05 Dec 2026 00:58:31 GMT",
-     "summary": "IT之家 12 月 5 日消息，据外媒 WFAA 报道，美国得克萨斯州北部一名退休教师利用藏在毛绒玩具中的苹果 AirTag，帮助警方抓获了涉嫌盗窃儿童衣物捐赠品的嫌疑人。 据报道，Kelvin Dilks 是一名已经退休的教师，目前担任 Birdville 独立学区教育委员会成员。他长期参与该学区家长教师协会（PTA）旗下 Clothes Connection 项目的志愿工作，该项目主要为家庭经济困难的学生提供衣物、鞋子及其他生活必需品。 由于多次发现捐赠箱的锁具遭到破坏，箱内物品也几乎被搬空，Dilks 开始怀疑有人持续盗窃捐赠物资。尽管监控录像拍到了有人从捐赠箱中搬走袋子的画面，但由于影",
-     "source": "IT之家",
-     "zh": "美国得州退休教师巧用苹果 AirTag 追踪，协助警方破获捐赠物资盗窃案"
-    },
-    {
-     "title": "瑞银报告：2026 全球亿万富豪首破 3000 人，财富飙升至 19.7 万亿美元创新高",
-     "link": "https://www.ithome.com/1/037/351.htm",
-     "pubDate": "Sat, 05 Dec 2026 00:57:57 GMT",
-     "summary": "IT之家 12 月 5 日消息，瑞银集团（UBS）于 12 月 3 日发布 2026 年《亿万富翁雄心报告》（第 12 期）， 显示今年全球亿万富翁人数首次突破 3,000 人，总财富接近 20 万亿美元（IT之家注：现汇率约合 133.61 万亿元人民币）。 在人数方面，报告称 2026 年亿万富翁达到 3,302 人，首次突破 3,000 人（2025 年报告的亿万富翁是 2,919 人），同比增长 13%，增速为五年来最快，作为对比 2025 年的增幅为 8.8%。 在财富价值方面，2026 年全球亿万富豪财富达到 19.7 万亿美元 （现汇率约合 131.61 万亿元人民币） ，同比增",
-     "source": "IT之家",
-     "zh": "瑞银报告：2026 全球亿万富豪首破 3000 人，财富飙升至 19.7 万亿美元创新高"
-    },
-    {
      "title": "巴基斯坦COD覆盖不到的小城市，备货和退货该怎么算？",
      "link": "https://www.baijing.cn/question/639167",
      "pubDate": "Sat, 05 Dec 2026 00:57:51 +0000",
@@ -1869,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "My OpenAI Dot made a discovery without me asking",
      "link": "https://echo.ls/dots-cwc/",
      "pubDate": "Sat, 05 Dec 2026 00:32:42 +0000",
-     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 22 # Comments: 2",
+     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 80 # Comments: 14",
      "source": "Hacker News",
      "zh": "My OpenAI Dot made a discovery without me asking"
     },
@@ -1882,28 +1906,12 @@ window.INDUSTRY_DATA = {
      "zh": "Source: Trump Media transferred $25M to cover Blockchain.com&apos;s margin call, as bitcoin falls 20% month-to-date to below $50K (Anirban Sen/Reuters)"
     },
     {
-     "title": "中国汽车卖向全球，谁赚走了海运的钱？",
-     "link": "https://www.huxiu.com/article/4911098.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 08:19:12 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年10月，在包括欧盟、英国及欧洲自由贸易联盟在内的欧洲市场，比亚迪和奇瑞集团的新车注册量分别达到3.88万辆和3.45万辆，双双超过现代品牌。 欧洲汽车制造商协会公布的数据显示，当月现代品牌注册量同比下降18.8%至3.32万辆；同期起亚增长15.7%至4.68万辆，现代汽车集团整体注册量约8万辆，同比下降1.7%。 在欧洲市场正面遭遇中国车企竞争的同时，现代汽车集团旗下的物流公司现代格罗唯视（Hyundai Glovis）却在海运业务上保持了较快扩张。 今年三季度，现代汽车和起亚从韩国本土出口的整车数量同比减少了3.2万辆，格罗唯视的",
-     "source": "虎嗅",
-     "zh": "中国汽车卖向全球，谁赚走了海运的钱？"
-    },
-    {
      "title": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang&apos;s closed-door testimony (Reuters)",
      "link": "https://www.techmeme.com/261204/p42#a261204p42",
      "pubDate": "Fri, 04 Dec 2026 19:16:34 -0500",
      "summary": "Reuters : The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony &nbsp; &mdash;&nbsp; US lawmakers on Friday released a transcript of Nvidia (NVDA.O) CEO Jensen Huang's testimony earlier in the week to two House of Representatives comm",
      "source": "Techmeme",
      "zh": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang&apos;s closed-door testimony (Reuters)"
-    },
-    {
-     "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
-     "link": "https://www.huxiu.com/article/4911096.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 08:10:21 +0800",
-     "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 12月3日，OpenAI被曝出11月年化收入约500亿美元，与两个月前几乎持平，比第四季度内部预期低了近20%，仍未扭转公司巨亏。在此之前，据《华尔街日报》查阅的内部投资人文件，OpenAI第三季度经调整营业亏损达109亿美元。 无独有偶。OpenAI最大的竞争对手Anthropic的境遇也没好到哪里去。11月19日，Anthropic登陆纳斯达克，IPO募资约810亿美元、发行估值约1.5万亿美元，上市第四个交易日盘中即跌破83美元的发行价。虽然已有反弹，但距离上市前的预期仍有较大差距。 然而，同期AI制药赛道则是另一番景象。11月中，Isomor",
-     "source": "虎嗅",
-     "zh": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药"
     },
     {
      "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
@@ -1933,17 +1941,9 @@ window.INDUSTRY_DATA = {
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
      "pubDate": "Fri, 04 Dec 2026 22:28:51 +0000",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 94 # Comments: 41",
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 98 # Comments: 43",
      "source": "Hacker News",
      "zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
-    },
-    {
-     "title": "The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)",
-     "link": "https://www.techmeme.com/261204/p39#a261204p39",
-     "pubDate": "Fri, 04 Dec 2026 17:25:01 -0500",
-     "summary": "CNBC : The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10",
-     "source": "Techmeme",
-     "zh": "The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)"
     },
     {
      "title": "Yo is back to remind us of a time when the internet was fun",
@@ -1965,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
      "pubDate": "Fri, 04 Dec 2026 22:12:40 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 89 # Comments: 41",
+     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 97 # Comments: 46",
      "source": "Hacker News",
      "zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
     },
@@ -1973,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
      "pubDate": "Fri, 04 Dec 2026 22:01:24 +0000",
-     "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 41 # Comments: 4",
+     "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 53 # Comments: 6",
      "source": "Hacker News",
      "zh": "OpenAI's matrix multiplication paper solved a harder problem in computer science"
     },
@@ -1981,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "Post-Quantum GitHub SSH",
      "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
      "pubDate": "Fri, 04 Dec 2026 21:29:43 +0000",
-     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 32 # Comments: 19",
+     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 33 # Comments: 19",
      "source": "Hacker News",
      "zh": "Post-Quantum GitHub SSH"
     }
@@ -2242,6 +2242,86 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 01:45:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sat, 05 Dec 2026 09:44:19 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "2027见闻历，财经人的桌面必备“神历”"
+    },
+    {
+     "title": "中广核首单“证电合一”跨境绿电交易落地",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948378245.html",
+     "pubDate": "Sat, 05 Dec 2026 09:37:33 +0800",
+     "summary": "新华财经北京12月5日电（记者安娜） 记者从 中国广核 集团有限公司获悉，近日，随着中广核老挝北部一期光伏项目10万千瓦时清洁光伏 电力 通过跨境电网送入云南，公司 首单“证电合一”跨境绿电交易落地 ，探索出实现跨境绿色环境权益的新路径，将为国际能源合作注入新动能。 跨境绿电源自中广核老挝北部清洁能源基地一期100万千瓦光伏项目。该项目位于老挝乌多姆赛省孟赛县和那磨县，总投资超40亿元，是 东南亚在运最大的单体光伏项目 ，年平均发电量约16.5亿千瓦时。据悉，本次交易的绿电供应给云南省生产企业，以满足企业生产用能需求。 “证电合一” 是本次跨境交易的一大亮点。区别于仅流转环境权益的跨境绿证交易",
+     "source": "东方财富股票",
+     "zh": "中广核首单“证电合一”跨境绿电交易落地"
+    },
+    {
+     "title": "直言“蒸馏”两大隐忧，字节首次拆解AGI战略：放弃捷径，押注Scaling，追赶前沿需承受长期代价",
+     "link": "https://finance.eastmoney.com/news/1416,202612053948377997.html",
+     "pubDate": "Sat, 05 Dec 2026 09:36:49 +0800",
+     "summary": "过去数月，字节跳动在内部反复校准自身技术身位，对外则持续传递出对“蒸馏”（指借用更强外部模型产出的数据来训练自家模型）路线的明确拒绝——字节跳动创始人张一鸣曾在Seed部门全员会上为核心团队定下硬规矩： 不得依赖蒸馏外部前沿模型来快速拉升能力 ，即便短期处于追赶位置，也要“为长期目标牺牲一部分短期收益”。 12月4日，字节跳动公开了前一日在“2026字节跳动奖学金颁奖典礼”现场，字节跳动大模型后训练相关负责人朱文佳的分享，首次向外界系统拆解了这一战略抉择。 分享中，朱文佳坦言字节与海外顶尖实验室仍存在显著差距，明确 放弃蒸馏这条短期见效的捷径 ，将架构创新提效、全链路自研与持续推进Scalin",
+     "source": "东方财富股票",
+     "zh": "直言“蒸馏”两大隐忧，字节首次拆解AGI战略：放弃捷径，押注Scaling，追赶前沿需承受长期代价"
+    },
+    {
+     "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
+     "link": "https://finance.eastmoney.com/news/1355,202612053948376239.html",
+     "pubDate": "Sat, 05 Dec 2026 09:35:00 +0800",
+     "summary": "礼来 中国宣布，穆优达&reg;（奥氟格列隆钙片）在中国正式启动商业供货。首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品。此前，奥氟格列隆于2026年11月10日作为1类新药获得国家药品监督管理局批准，适用于成人体重管理，是国内首个获批用于体重管理的口服GLP-1类药物。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "礼来：中国首个获批口服GLP-1减重药物穆优达上市"
+    },
+    {
+     "title": "加速暴跌！比特币跌破4.5万美元，重创“币圈老钱”与“股市新钱”",
+     "link": "https://wallstreetcn.com/articles/3787417",
+     "pubDate": "Sat, 05 Dec 2026 09:34:55 +0800",
+     "summary": "对人工智能与量子计算威胁加密安全性的担忧持续发酵，推动比特币价格加速下挫。 周五比特币暴跌超10%，周六亚太时段跌势不减，继续跳水逾12%，两日接连跌破5万美元与4.5万美元关口，一度下探至41,679美元的近三年低点。 本轮剧烈抛售在加密货币市场引发连锁反应。 比特币总市值跌破1万亿美元，整个加密货币市场总市值亦在两年来首次失守2万亿美元大关。 过去24小时内，全网共有32亿美元看涨头寸遭到强制平仓，而全市场比特币的账面浮亏自2023年1月以来首次超过账面浮盈。 这一轮暴跌对两类核心投资群体均造成了沉重打击。 一方面 ，推动加密货币走向主流的美国现货比特币ETF持仓已深陷亏损，整体价值较预估",
+     "source": "华尔街见闻",
+     "zh": "加速暴跌！比特币跌破4.5万美元，重创“币圈老钱”与“股市新钱”"
+    },
+    {
+     "title": "刘耀鸣：SAF出海面临通道重构",
+     "link": "https://finance.eastmoney.com/news/1355,202612053948377811.html",
+     "pubDate": "Sat, 05 Dec 2026 09:34:34 +0800",
+     "summary": "欧盟委员会正式对自中国、新加坡进口的可持续航空燃料（以下简称“SAF”）发起反倾销调查。就此话题，中国能源报记者专访了中国民营科技促进会副会长兼生物能源分会主任委员刘耀鸣。 近日，欧盟委员会正式对自中国、新加坡进口的可持续航空燃料（以下简称“SAF”）发起反倾销调查。这起调查来源于10月15日欧洲生物柴油委员会（EBB）提交的申诉，指控来自中国、新加坡的SAF以低于正常价值的价格进入欧盟市场，对欧盟本土SAF产业造成实质损害；申诉主张中国产品倾销幅度为20%—65%，新加坡为5%—15%。 截至目前，商务部暂未针对该案发布专项回应。但中方一贯反对贸易保护，倡导通过世贸框架下的对话协商解决分歧。",
+     "source": "东方财富股票",
+     "zh": "刘耀鸣：SAF出海面临通道重构"
+    },
+    {
+     "title": "阿斯利康：康可期联合免疫化疗在中国获批用于套细胞淋巴瘤一线治疗",
+     "link": "https://stock.eastmoney.com/news/1416,202612053948376160.html",
+     "pubDate": "Sat, 05 Dec 2026 09:33:00 +0800",
+     "summary": "阿斯利康 宣布，中国国家药品监督管理局（NMPA）于12月1日正式批准康可期&reg;（通用名：马来酸阿可替尼片/阿可替尼胶囊，以下简称“阿可替尼”）联合苯达莫司汀和利妥昔单抗用于治疗不适合自体造血干细胞移植（HSCT）的既往未经治疗的套细胞淋巴瘤（MCL）成人患者。这是阿可替尼在中国获批的第4项适应症，至此，其在中国已覆盖MCL和慢性淋巴细胞白血病（CLL）/小淋巴细胞淋巴瘤（SLL）的初治及既往经治患者。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "阿斯利康：康可期联合免疫化疗在中国获批用于套细胞淋巴瘤一线治疗"
+    },
+    {
+     "title": "688059，披露重组预案，下周一复牌！",
+     "link": "https://finance.eastmoney.com/news/11134,202612053948377067.html",
+     "pubDate": "Sat, 05 Dec 2026 09:30:17 +0800",
+     "summary": "停牌4个交易日后，12月4日晚， 华锐精密 （688059）披露重组预案， 拟约7.2亿元收购明和通达，切入 PCB 钻针领域 。本次交易不构成重大资产重组，公司股票将于 下周一（12月7日）复牌 。 华锐精密 公告，公司拟通过发行股份及支付现金方式购买江西明和通达精工有限公司（简称“明和通达”）100%股权，并募集配套资金。此次资产初步交易价格约7.2亿元。 华锐精密 是国内知名的硬质合金切削刀具制造商，主要从事硬质合金数控刀具的研发、生产和销售。明和通达主要从事 PCB 钻针的研发、生产及销售，主要通过向下游 PCB 制造企业销售产品实现收入和利润。 2024年度、2025年度、2026年",
+     "source": "东方财富股票",
+     "zh": "688059，披露重组预案，下周一复牌！"
+    },
+    {
+     "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
+     "link": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 20:30:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg"
+    },
+    {
      "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
      "pubDate": "Sat, 05 Dec 2026 01:27:00 GMT",
@@ -2250,52 +2330,12 @@ window.INDUSTRY_DATA = {
      "zh": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways"
     },
     {
-     "title": "英伟达市值，一夜蒸发逾1.8万亿元",
-     "link": "https://finance.eastmoney.com/news/11228,202612053948375016.html",
-     "pubDate": "Sat, 05 Dec 2026 09:17:00 +0800",
-     "summary": "据财联社报道， 英伟达 周五向美国证券交易委员会（SEC）提交延期通知，表示 无法按原定期限提交截至10月25日的第三季度10-Q报告 ，并计划在监管规定的延期期间内完成提交，即于下周三前提交。 英伟达 披露，发现 财务报告内部控制（ICFR）存在重大缺陷 ，高级管理层未能确立适当的高层管理基调，公司未能设计和维持有效的内部控制环境。 不过， 英伟达 也强调，上述重大缺陷并未导致公司此前发布的历史合并财务报表出现错报；正在重新评估和审查公司的信息披露内容。 美股交易时段，就有消息传出英伟达可能推迟提交季度财报。尽管向SEC提交文件的截止日期为12月4日，但截至周四深夜，英伟达的顾问仍未完成申报",
-     "source": "东方财富股票",
-     "zh": "英伟达市值，一夜蒸发逾1.8万亿元"
-    },
-    {
-     "title": "世界最快高铁列车完成设计定型，我国在世界上率先构建起时速400公里高速列车技术体系",
-     "link": "https://finance.eastmoney.com/news/11262,202612053948375310.html",
-     "pubDate": "Sat, 05 Dec 2026 09:14:33 +0800",
-     "summary": "新华社消息，记者12月5日从国铁集团获悉，经过70项整车型式试验和60万公里运用考核，世界最快 高铁 列车CR450动车组近日完成设计定型，标志着CR450科技创新工程取得决定性进展，我国在世界上率先构建起时速400公里高速列车技术体系。 CR450动车组攻克了全要素轻量化、整车 综合 减阻等10项关键技术，实现技术、装备、标准、产业的全链条创新，运营速度、运行能耗、车内噪声、制动距离等主要指标国际领先。 下一步，国铁集团将扎实推进CR450科技创新工程深化研究及成果应用，争取早日商业运营。 另据央视新闻消息，动车组设计定型是国铁集团装备研制工作程序，是指按规定对动车组产品的设计方案、技术指标",
-     "source": "东方财富股票",
-     "zh": "世界最快高铁列车完成设计定型，我国在世界上率先构建起时速400公里高速列车技术体系"
-    },
-    {
-     "title": "受俄总统普京委托，俄外长拉夫罗夫将率领代表团出席在美国迈阿密举行的G20峰会，特朗普此前称普京是否出席仍不确定",
-     "link": "https://finance.eastmoney.com/news/1959,202612053948373723.html",
-     "pubDate": "Sat, 05 Dec 2026 09:13:26 +0800",
-     "summary": "塔斯社4日援引俄罗斯总统新闻秘书佩斯科夫的话报道说，受俄总统普京委托，俄外长拉夫罗夫将率领代表团出席本月14日至15日在美国迈阿密举行的二十国集团峰会。 美国总统特朗普2日表示，俄方将派代表出席二十国集团迈阿密峰会，但普京是否出席仍不确定。 当记者问普京是否接受了邀请时，特朗普说：“我不知道，真的不知道，到时候看吧。俄罗斯会出席的。” 这一邀请此前曾引起欧洲国家的不满，这些国家在俄乌问题上一直坚定支持乌克兰。特朗普上周曾表示，普京要是来参加在迈阿密举行的G20峰会，“当然”会受到欢迎。 （文章来源：中国侨网）",
-     "source": "东方财富股票",
-     "zh": "受俄总统普京委托，俄外长拉夫罗夫将率领代表团出席在美国迈阿密举行的G20峰会，特朗普此前称普京是否出席仍不确定"
-    },
-    {
-     "title": "英法发表联合声明，“强烈否认”网传领导人通话真实性",
-     "link": "https://finance.eastmoney.com/news/1959,202612053948374157.html",
-     "pubDate": "Sat, 05 Dec 2026 09:13:26 +0800",
-     "summary": "据央视新闻消息，英国首相办公室和法国总统府12月4日发表联合声明，否认一份在网络流传的英法领导人通话记录的真实性。 声明说，两国“强烈否认”这一通话的真实性及相关指控，称俄罗斯的指控及召见英法大使的行为是“转移视线”的“低劣行径”。 近期，这份网传的英法领导人通话记录引发俄罗斯强烈反应。据俄外长拉夫罗夫转述，法国总统马克龙在通话中提出，应让乌克兰冲突至少持续至2029年；英国首相伯纳姆也称，乌克兰“在任何情况下”都应战斗到2029年。马克龙还提出，如果举行谈判，应拖延谈判进程，直至欧洲方面能够在谈判中设置条件，伯纳姆对此表示赞同。 拉夫罗夫3日表示，俄方有充分理由认为，这份通话记录“是真实的”",
-     "source": "东方财富股票",
-     "zh": "英法发表联合声明，“强烈否认”网传领导人通话真实性"
-    },
-    {
-     "title": "摩根士丹利：A股筑底基本完成，建议2027年提高股票配置比例至70%",
-     "link": "https://stock.eastmoney.com/news/11215,202612053948374424.html",
-     "pubDate": "Sat, 05 Dec 2026 09:13:23 +0800",
-     "summary": "据中国证券报消息，12月4日， 摩根士丹利 中国首席股票策略师王滢在媒体策略会上表示：“我们认为 A股市场的筑底已基本完成 了，估值进一步大幅下修的空间其实也不大了。” 展望2027年， 摩根士丹利 看好全球股票市场，建议在多资产配置组合中 将股票资产的配置比例提升至70% ，这一比例处于该机构过去十余年来的较高水平。 在中国市场， 摩根士丹利 更为看好A股表现。王滢预计，随着企业盈利边际改善、人民币升值以及经济增长动能转换，中国股票市场的投资机会将更加丰富、均衡。 “我们认为 2027年A股还会持续跑赢港股 。”王滢表示，随着中国经济增长动能加快转换，A股市场的行业结构不断优化，科技创新、先",
-     "source": "东方财富股票",
-     "zh": "摩根士丹利：A股筑底基本完成，建议2027年提高股票配置比例至70%"
-    },
-    {
-     "title": "美军F-16战机在霍尔木兹海峡附近坠毁",
-     "link": "https://finance.eastmoney.com/news/11790,202612053948374297.html",
-     "pubDate": "Sat, 05 Dec 2026 09:13:18 +0800",
-     "summary": "据美国《华尔街日报》4日报道，据知情人士透露，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。 报道援引知情人士的话说，该飞行员当时正在海峡附近执行任务，随后飞机坠毁。美方正在调查坠机原因。 报道说，参与救援的是一艘“萨罗尼克海盗”无人水面艇，这是该型无人艇在今年美伊冲突中第二次营救美军人员。今年6月，一艘该型无人艇曾救起在阿曼海岸附近被 无人机 击中的一架“阿帕奇”直升机上的机组人员。 美军中央司令部尚未对此作出回应。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "美军F-16战机在霍尔木兹海峡附近坠毁"
+     "title": "“小林制药毒保健品致死数百人”登顶热搜榜 服用后肾功能受损者治疗一年半后七成仍未恢复",
+     "link": "https://finance.eastmoney.com/news/1345,202612053948375727.html",
+     "pubDate": "Sat, 05 Dec 2026 09:25:32 +0800",
+     "summary": "12月4日晚，“小林制药毒 保健品 已致数百人死亡”冲上热搜榜单。 日前，日本小林制药问题 保健品 事件再传坏消息， 保健品 致服用者肾功能受损，就医人数已超3400人，仅约三成肾功能受损者在初诊一年半后基本恢复。 小林制药“问题保健品事件”最早于2024年3月曝光，其生产的含红曲成分保健品被指致消费者肾功能受损甚至导致死亡。事发后，该公司紧急召回相关产品。调查显示，问题保健品原料中检出的软毛青霉酸是导致消费者肾功能障碍的原因，软毛青霉酸是青霉菌产生的毒素，摄入后会导致肝脏肿大，肝细胞变性，肾小管坏死。 大阪大学一个研究团队对190名30岁以上受害者的肾功能相关数据进行分析后发现，首次就诊后约",
+     "source": "东方财富资讯",
+     "zh": "“小林制药毒保健品致死数百人”登顶热搜榜 服用后肾功能受损者治疗一年半后七成仍未恢复"
     },
     {
      "title": "摩根士丹利：A股筑底基本完成 建议2027年提高股票配置比例至70%",
@@ -2338,28 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”"
     },
     {
-     "title": "新易盛回购金额超8亿元 订单需求与产能建设保持积极态势",
-     "link": "https://stock.eastmoney.com/news/11215,202612053948370680.html",
-     "pubDate": "Sat, 05 Dec 2026 08:52:44 +0800",
-     "summary": "近日， 新易盛 (300502)披露回购股份进展公告。截至11月30日，公司已通过集中竞价交易 累计回购427.83万股 ，占总股本的0.3067%，成交金额约 8.1亿元 （不含交易费用），已超过8亿元至10亿元回购方案的下限。本次回购动用自有资金及/或自筹资金，所回购股份计划用于 股权激励 或员工持股计划。结合11月18日的生产经营公告及近期互动平台回应，公司订单需求、1.6T产品放量和成都与泰国基地扩产均保持积极进展。 新易盛 深耕光互联领域，主要从事全系列光 通信 光模块的研发、生产和销售，产品覆盖400G、800G、1.6T及更高速率，主要服务AI算力集群、云 数据中心 和电信网络客",
-     "source": "东方财富资讯",
-     "zh": "新易盛回购金额超8亿元 订单需求与产能建设保持积极态势"
-    },
-    {
      "title": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测",
      "link": "https://wallstreetcn.com/articles/3787415",
      "pubDate": "Sat, 05 Dec 2026 08:47:33 +0800",
      "summary": "受美国11月非农就业数据大幅低于预期影响，华尔街资深策略师Ed Yardeni正式放弃了此前关于美联储将在下周加息50个基点的预测，转而预计政策路径将转向温和。 据华尔街见闻 ，周五美国劳工部公布的数据显示，11月非农就业人数意外减少6000人，远逊于经济学家预期的增加9万人。 Yardeni Research总裁兼首席投资策略师Ed Yardeni 坦言对这一数据“惊呆了”，称其为职业生涯中遇到的最大一次低于预判的情况。 基于最新就业表现， Ed Yardeni目前预计美联储将在12月9日的议息会议上加息25个基点，并同步释放鸽派信号 。这一转变与他在本周三的立场形成鲜明对比，当时他仍坚称劳",
      "source": "华尔街见闻",
      "zh": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测"
-    },
-    {
-     "title": "市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件",
-     "link": "https://stock.eastmoney.com/news/11228,202612053948368210.html",
-     "pubDate": "Sat, 05 Dec 2026 08:31:27 +0800",
-     "summary": "在有消息称， 英伟达 预计将推迟提交季度财务报告10-Q文件后，该公司周五正式宣布无法按期提交季度财报。目前，这家芯片制造商仍在应对“黄仁勋事件”余波。 受该消息影响， 英伟达 股价盘后进一步下跌近4%。 英伟达 周五向美国证券交易委员会（SEC）提交延期通知， 表示无法按原定期限提交截至10月25日的第三季度10-Q报告 ，并计划在监管规定的延期期间内完成提交，即于下周三前提交。 英伟达披露， 发现财务报告内部控制（ICFR）存在重大缺陷 ，高级管理层未能确立适当的高层管理基调，公司未能设计和维持有效的内部控制环境。 不过，英伟达也强调， 上述重大缺陷并未导致公司此前发布的历史合并财务报表出",
-     "source": "东方财富资讯",
-     "zh": "市值一夜蒸发逾1.8万亿 英伟达官宣：推迟提交季度10-Q文件"
     },
     {
      "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
@@ -2426,14 +2450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
     },
     {
-     "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-     "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:07:00 GMT",
-     "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-     "source": "MarketWatch",
-     "zh": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan"
-    },
-    {
      "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
      "link": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 18:06:05 -0500",
@@ -2458,28 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "WISeQey enters into ATM offering agreement for up to US$17M"
     },
     {
-     "title": "比特币跌破5万美元后跌势加剧，加密安全担忧、ETF流出及美股科技抛售共同施压市场",
-     "link": "https://wallstreetcn.com/articles/3787410",
-     "pubDate": "Sat, 05 Dec 2026 06:52:24 +0800",
-     "summary": "比特币跌势进一步扩大。在跌破5万美元这一重要心理关口后，加密货币市场仍未出现明显企稳迹象。北京时间12月5日凌晨，比特币一度跌至约4.75万美元，日内跌超10%，过去两天跌幅近20%。 此次下跌不仅是加密货币市场内部的流动性调整。 美国国家安全局近期针对加密技术安全发出的警告 ，以及OpenAI、Anthropic、微软、谷歌等科技公司呼吁加快采用抗量子计算加密技术，正在引发投资者对区块链底层安全性的重新评估。 与此同时， 加密货币ETF持续遭遇资金流出，AI科技股抛售也进一步削弱市场风险偏好。 全球加密货币总市值已经跌破2万亿美元，为2024年以来首次，分析指出，投资者正在抛售被认为可能受到",
-     "source": "华尔街见闻",
-     "zh": "比特币跌破5万美元后跌势加剧，加密安全担忧、ETF流出及美股科技抛售共同施压市场"
-    },
-    {
      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
      "pubDate": "Fri, 04 Dec 2026 22:49:55 GMT",
      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
      "source": "CNBC",
      "zh": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says"
-    },
-    {
-     "title": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口",
-     "link": "https://wallstreetcn.com/articles/3787343",
-     "pubDate": "Sat, 05 Dec 2026 06:48:53 +0800",
-     "summary": "英伟达推迟季度申报文件，叠加OpenAI第四季度营收落后内部目标的报道，两大AI风向标同时出现负面消息，令投资者对这场万亿级资本开支能否兑现回报的疑虑急剧升温。 周五美股三大指数集体收跌， 标普500指数 下跌108.91点，跌幅1.47%，收于7297.07点； 纳斯达克综合指数 下跌585.84点，跌幅2.36%，收于24187.18点； 纳斯达克100指数 跌2.6%，为两周来最大单日跌幅； 道琼斯工业平均指数 下跌390.70点，跌幅0.76%，收于50766.17点。 芯片股承担了大部分跌幅，显卡、存储、半导体设备几乎没有能躲开卖盘的。 费城半导体指数 大跌6.40%， 英伟达 跌7",
-     "source": "华尔街见闻",
-     "zh": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口"
     }
    ]
   },

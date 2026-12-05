@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 08:32:01",
+ "generated_at": "2026/12/5 08:43:29",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "“Groundhog Day” Climate Talks Leave Shipping Industry Adrift",
+     "link": "https://cleantechnica.com/2026/12/04/groundhog-day-climate-talks-leave-shipping-industry-adrift/",
+     "pubDate": "Sat, 05 Dec 2026 00:30:51 +0000",
+     "summary": "T&E calls on progressive states to step into the vacuum and build a coalition of the willing, as talks break down at the International Maritime Organization under US pressure. LONDON — Shipping decarbonisation cannot wait for the IMO, says T&E as efforts to adopt a binding global net-zero framework ",
+     "source": "CleanTechnica",
+     "zh": "“Groundhog Day” Climate Talks Leave Shipping Industry Adrift"
+    },
+    {
      "title": "EU-UK TCA: The Failed Litmus Test for “Made in Europe”",
      "link": "https://cleantechnica.com/2026/12/04/eu-uk-tca-the-failed-litmus-test-for-made-in-europe/",
      "pubDate": "Sat, 05 Dec 2026 00:19:50 +0000",
@@ -944,14 +952,6 @@ window.INDUSTRY_DATA = {
      "summary": "Copper has one of the strongest long-term demand cases in the energy transition. Electricity networks, electric vehicles and industrial electrification will need more of it. The International Energy Agency’s 2026 outlook warns that announced and operating copper mines could leave a substantial suppl",
      "source": "CleanTechnica",
      "zh": "The Battery Boom Does Not Make Seabed Mining a Good Metals Business"
-    },
-    {
-     "title": "Solar Power Boom Hits Deep Red State, Even Before BAAJA",
-     "link": "https://cleantechnica.com/2026/12/04/solar-power-missouri-baaja-energy-storage-ameren/",
-     "pubDate": "Fri, 04 Dec 2026 15:39:11 +0000",
-     "summary": "The politically conservative state of Missouri illustrates how solar power has already flexed its muscles, even before the new BAAJA permitting reform bill was signed into law. The post Solar Power Boom Hits Deep Red State, Even Before BAAJA appeared first on CleanTechnica .",
-     "source": "CleanTechnica",
-     "zh": "Solar Power Boom Hits Deep Red State, Even Before BAAJA"
     },
     {
      "title": "Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president",
@@ -1770,12 +1770,36 @@ window.INDUSTRY_DATA = {
      "zh": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang&apos;s closed-door testimony (Reuters)"
     },
     {
+     "title": "Linux 发行版 VoidStation 公布：专为客厅娱乐打造，采用磁贴风格界面",
+     "link": "https://www.ithome.com/1/037/341.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:16:27 GMT",
+     "summary": "IT之家 12 月 5 日消息，据外媒 linuxiac 报道，近期市面上出现一款名为 VoidStation 的独立 Linux 发行版，其号称专为客厅娱乐设备使用者打造，旨在帮助用户构建完整的家庭娱乐中心，实现便捷电影播放、欣赏音乐、网络流媒体及游戏等能力。 据报道，VoidStation 基于 Void Linux 开发，底层采用 Void Linux 滚动更新分支，使用 runit 作为初始化系统、XBPS 作为软件包管理器，并搭配 XLibre 显示服务器、Openbox 窗口管理器及 PipeWire 音频系统。 与传统 Linux 桌面环境不同，VoidStation 采用专门设",
+     "source": "IT之家",
+     "zh": "Linux 发行版 VoidStation 公布：专为客厅娱乐打造，采用磁贴风格界面"
+    },
+    {
      "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
      "link": "https://www.huxiu.com/article/4911096.html?f=rss",
      "pubDate": "Sat, 05 Dec 2026 08:10:21 +0800",
      "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 12月3日，OpenAI被曝出11月年化收入约500亿美元，与两个月前几乎持平，比第四季度内部预期低了近20%，仍未扭转公司巨亏。在此之前，据《华尔街日报》查阅的内部投资人文件，OpenAI第三季度经调整营业亏损达109亿美元。 无独有偶。OpenAI最大的竞争对手Anthropic的境遇也没好到哪里去。11月19日，Anthropic登陆纳斯达克，IPO募资约810亿美元、发行估值约1.5万亿美元，上市第四个交易日盘中即跌破83美元的发行价。虽然已有反弹，但距离上市前的预期仍有较大差距。 然而，同期AI制药赛道则是另一番景象。11月中，Isomor",
      "source": "虎嗅",
      "zh": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药"
+    },
+    {
+     "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+     "link": "https://www.ithome.com/1/037/340.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:08:32 GMT",
+     "summary": "IT之家 12 月 5 日消息，当地时间 4 日，YouTube 通过官方博客宣布，完全由 AI 生成的音乐将 无法获得 YouTube Premium 订阅收入分成 ，上传这些歌曲的用户也因此无法从中获利。 AI 音乐上传者或仍能通过 YouTube 的 广告分成获得收入 ，不过仍需内容符合平台的其他营利政策。此外，YouTube 要求创作者发布的内容 必须真实、原创 ，不能是批量生产、千篇一律、重复或带有操纵性的内容。 YouTube 还将扩大对 AI 仿声内容的识别能力，让艺人更容易发现用 AI 技术冒充自己的声音。IT之家获悉，这套“业内首创”的技术会自动扫描 YouTube，寻找利用",
+     "source": "IT之家",
+     "zh": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成"
+    },
+    {
+     "title": "第三方《GTA 6》服装数据库网站 GTAFits 上线，玩家可查全部服饰与获取位置",
+     "link": "https://www.ithome.com/1/037/339.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:06:50 GMT",
+     "summary": "IT之家 12 月 5 日消息，《GTA 6》提供了丰富的角色服装自定义选项。近日便有游戏社区就此推出了一个名为 GTAFits 的网站（ 点此访问 ），专门收录游戏中的各类服饰、发型、纹身及化妆选项，并标注了相应物品的获取位置。 除了提供物品查询功能外，该网站还推出了每日穿搭挑战。玩家可以根据当天指定的主题提交自己的角色造型，其他用户则能够投票选出最出色的搭配。截至报道发布时，当天的主题为「优雅」（Elegant），已经有数百份穿搭作品参与。 值得一提的是，玩家还利用游戏中的服装系统还原了其他知名作品中的经典角色，例如《荒野大镖客：救赎 2》中的亚瑟 · 摩根，以及美剧《绝命毒师》中的海森堡",
+     "source": "IT之家",
+     "zh": "第三方《GTA 6》服装数据库网站 GTAFits 上线，玩家可查全部服饰与获取位置"
     },
     {
      "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
@@ -1818,36 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "等了13年，原来GTA6是来劝我谈恋爱的"
     },
     {
-     "title": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷",
-     "link": "https://www.ithome.com/1/037/335.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:41:53 GMT",
-     "summary": "IT之家 12 月 5 日消息，穆罕默德 · 祖拉利持续记录着将 AI 整合进自己 1994 款 Jeep 切诺基的进展。继利用 Anthropic 的 Claude 帮助汽车通过加州尾气排放检测后，他又开始让 ChatGPT 乃至其他 AI 模型充当汽车的“大脑”。 12 月 2 日发布的最新视频显示，AI 不仅能够操控这辆 32 岁老 Jeep 的多项功能，整套系统还兼容多种不同的 AI 模型。 祖拉利进一步展示了这套系统的能力：ChatGPT 能 启动发动机、控制雨刷 ，还可以 激活“经济模式” 。 最初他使用 Arduino Nano 实现这些功能，随后又加入了性能通常更强的 ESP-",
-     "source": "IT之家",
-     "zh": "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷"
-    },
-    {
-     "title": "“出于热爱”：AMD 高管称 FSR 将覆盖更多新老显卡，让更多玩家用上最前沿图形技术",
-     "link": "https://www.ithome.com/1/037/334.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:39:40 GMT",
-     "summary": "IT之家 12 月 5 日消息，在和“游戏大奖”（The Game Awards，简称 TGA）创始人兼主持人杰夫 · 基斯利（Geoff Keighley）的炉边谈话中，AMD 高管杰克 · 胡因 (Jack Huynh) 表示，公司仍在持续推进神经渲染技术研发，并承诺把 FSR 技术带到更多上一代和下一代产品上。 IT之家注：FSR 全称名为 FidelityFX Super Resolution，是 AMD 推出的图像超分增强技术。游戏先以较低分辨率渲染画面，再放大到目标分辨率，这样尽量保持画质的情况下能提升游戏帧率。 在谈话中胡因表示，神经渲染是 AMD 正在积极研发的技术方向之一，A",
-     "source": "IT之家",
-     "zh": "“出于热爱”：AMD 高管称 FSR 将覆盖更多新老显卡，让更多玩家用上最前沿图形技术"
-    },
-    {
      "title": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)",
      "link": "https://www.techmeme.com/261204/p40#a261204p40",
      "pubDate": "Fri, 04 Dec 2026 18:25:02 -0500",
      "summary": "Bloomberg : Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B &nbsp; &mdash;&nbsp; Samsung Electronics Co. is in advanced talks to acquire cooling-systems maker Modexus Solutions Inc. for appro",
      "source": "Techmeme",
      "zh": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)"
-    },
-    {
-     "title": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售...",
-     "link": "https://www.ithome.com/1/037/333.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:24:53 GMT",
-     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 5 日星期六，今天的重要科技资讯有： 1. 税务部门明确：个人折价出售闲置物品无需缴纳个税 12 月 4 日，税务部门发布 12366 热点问答，对通过“闲鱼”“转转”等二手物品销售平台交易的涉税问题作出解答，厘清个人闲置物品转让与经营性销售的纳税口径。>> 查看详情 2. “特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即 打开特斯拉中国官网首页，第一屏直接展示了“特斯拉辅助驾驶”的中国道路演示视频，甚至还有“预约试驾”按钮，不过点击之后是车辆的预约试驾页面。>> 查看详情 3. 黄仁勋首次承认与英伟达高管有",
-     "source": "IT之家",
-     "zh": "IT早报 1205：税务部门称个人折价出售闲置物品无需缴纳个税；特斯拉 TAD 辅助驾驶入华；黄仁勋首次承认与英伟达高管有婚外情；曝一汽大众宝来停产停售..."
     },
     {
      "title": "谷歌开始夺回主导权",
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
      "pubDate": "Fri, 04 Dec 2026 22:28:51 +0000",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 56 # Comments: 29",
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 65 # Comments: 31",
      "source": "Hacker News",
      "zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
     },
@@ -1909,15 +1909,23 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
      "pubDate": "Fri, 04 Dec 2026 22:12:40 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 67 # Comments: 17",
+     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 74 # Comments: 25",
      "source": "Hacker News",
      "zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
+    },
+    {
+     "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+     "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+     "pubDate": "Fri, 04 Dec 2026 22:01:24 +0000",
+     "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 10 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "OpenAI's matrix multiplication paper solved a harder problem in computer science"
     },
     {
      "title": "Post-Quantum GitHub SSH",
      "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
      "pubDate": "Fri, 04 Dec 2026 21:29:43 +0000",
-     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 25 # Comments: 12",
+     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 26 # Comments: 13",
      "source": "Hacker News",
      "zh": "Post-Quantum GitHub SSH"
     },
@@ -1925,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "I just heard from a reliable source that ECC P-256 was broken",
      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
      "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
-     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 219 # Comments: 90",
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 234 # Comments: 101",
      "source": "Hacker News",
      "zh": "I just heard from a reliable source that ECC P-256 was broken"
     },
@@ -1962,14 +1970,6 @@ window.INDUSTRY_DATA = {
      "zh": "Robo-soldier startup imploding after co-founder firing, missed payrolls"
     },
     {
-     "title": "Minimax M4 Benchmarks on Artificial Analysis",
-     "link": "https://artificialanalysis.ai/models/minimax-m4",
-     "pubDate": "Fri, 04 Dec 2026 20:35:27 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/models/minimax-m4 Comments URL: https://news.ycombinator.com/item?id=50766453 Points: 33 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "Minimax M4 Benchmarks on Artificial Analysis"
-    },
-    {
      "title": "Chrome will stop trusting popular HTTPS certificates in March",
      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
      "pubDate": "Fri, 04 Dec 2026 20:09:20 +0000",
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus",
+     "link": "https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php",
+     "pubDate": "Sat, 05 Dec 2026 01:31:02 +0100",
+     "summary": "Samsung's Galaxy S26 FE promises much of the flagship Galaxy experience at a considerably lower price than the Galaxy S26+. Both phones offer a 6.7-inch OLED screen, a triple-camera setup, a 4,900mAh battery and 45W wired charging, along with Samsung's familiar One UI software. But the similarities ",
+     "source": "GSMArena",
+     "zh": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus"
+    },
     {
      "title": "YouTube is cutting off AI music from subscription revenue",
      "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple just hit another milestone in its iPhone Duo app optimization push. Just two weeks ago we got confirmation that 200,000 apps were ready to take advantage of the foldable iPhone’s display, Apple SVP of Worldwide Marketing Greg Joswiak verified that the figure has now doubled and stands at over ",
      "source": "GSMArena",
      "zh": "A fifth of all iOS apps are now optimized for the iPhone Duo"
-    },
-    {
-     "title": "US teens, and only teens, can have a 'Following' feed as a default on Instagram",
-     "link": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
-     "pubDate": "Fri, 04 Dec 2026 17:04:48 +0000",
-     "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
-     "source": "Engadget",
-     "zh": "US teens, and only teens, can have a 'Following' feed as a default on Instagram"
     }
    ]
   },
@@ -2242,60 +2242,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "吉贝尔：融资净偿还75.09万元，融资余额1.42亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948363120.html",
-     "pubDate": "Sat, 05 Dec 2026 07:58:55 +0800",
-     "summary": "交易所最新数据显示， 吉贝尔 于2026年12月4日获融资买入272.72万元，融资偿还347.81万元， 当日融资净偿还75.09万元。 目前，该股融资余额1.42亿，占流通市值比例为2.97%。 该股当日融券卖出300股，融券偿还0股， 融券净卖出300股。 目前，该股融券余量9879股，融券余额23.45万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担",
-     "source": "东方财富股票",
-     "zh": "吉贝尔：融资净偿还75.09万元，融资余额1.42亿元"
+     "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
+     "link": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 04 Dec 2026 19:30:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data"
     },
     {
-     "title": "瑞松科技：融资净买入2646.44万元，融资余额6.25亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948363084.html",
-     "pubDate": "Sat, 05 Dec 2026 07:58:54 +0800",
-     "summary": "交易所最新数据显示， 瑞松科技 于2026年12月4日获融资买入7717.53万元，融资偿还5071.09万元， 当日融资净买入2646.44万元。 目前，该股融资余额6.25亿，占流通市值比例为7.50%。 该股当日融券卖出300股，融券偿还0股， 融券净卖出300股。 目前，该股融券余量1.06万股，融券余额55.65万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引",
+     "title": "氟化工产业链部分品种报价上行 板块内部冷暖不均",
+     "link": "https://finance.eastmoney.com/news/11218,202612053948368177.html",
+     "pubDate": "Sat, 05 Dec 2026 08:27:50 +0800",
+     "summary": "近期国内 氟化工 产业链部分品种报价出现阶段性上行，萤石、氢氟酸等基础原料，制冷剂、氟聚合物以及多款含氟 电子 材料价格出现不同程度上涨，市场随之出现 氟化工 迎来全产业链景气反转的讨论。券商机构研判，此轮上涨由多重短期因素共振催生，不同细分赛道驱动逻辑差异明显，板块内部冷暖分化突出。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "瑞松科技：融资净买入2646.44万元，融资余额6.25亿元"
+     "zh": "氟化工产业链部分品种报价上行 板块内部冷暖不均"
     },
     {
-     "title": "罗普特：融资净买入330.33万元，融资余额6663.72万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948362969.html",
-     "pubDate": "Sat, 05 Dec 2026 07:58:51 +0800",
-     "summary": "交易所最新数据显示， 罗普特 于2026年12月4日获融资买入1148.30万元，融资偿还817.97万元， 当日融资净买入330.33万元。 目前，该股融资余额6663.72万，占流通市值比例为3.61%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "中国遥感应用协会卫征：让空天信息走进千行百业",
+     "link": "https://finance.eastmoney.com/news/11262,202612053948367855.html",
+     "pubDate": "Sat, 05 Dec 2026 08:25:21 +0800",
+     "summary": "2026 商业航天 高质量发展论坛12月4日在海南博鳌举行。中国遥感应用协会秘书长卫征在论坛上表示，我国 商业航天 要尽快实现高质量安全发展，就需要在推进卫星规模制造和发射能力航班化的基础上，加快促进遥感、 通信 、导航与 人工智能 、算力（地算+天算）等深度融合，积极拓展应用场景、创 新产业 路径、营造体系生态、完善运营机制。尤其是要加大力度推进 数据资产化、金融化和平台经济 等商业模式，尽快实现航天产业商业闭环，推动从业务服务向规模产业战略转型。 中国遥感应用协会秘书长卫征在2026 商业航天 高质量发展论坛上发表主旨演讲 卫征介绍，近年来，我国航天基础设施建设日新月异，载人登月、深空探测",
      "source": "东方财富股票",
-     "zh": "罗普特：融资净买入330.33万元，融资余额6663.72万元"
+     "zh": "中国遥感应用协会卫征：让空天信息走进千行百业"
     },
     {
-     "title": "纬德信息：融资净偿还682.24万元，融资余额1.05亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948362891.html",
-     "pubDate": "Sat, 05 Dec 2026 07:58:50 +0800",
-     "summary": "交易所最新数据显示， 纬德信息 于2026年12月4日获融资买入3003.63万元，融资偿还3685.87万元， 当日融资净偿还682.24万元。 目前，该股融资余额1.05亿，占流通市值比例为3.76%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "王家伍：统筹布局航天发射场建设",
+     "link": "https://finance.eastmoney.com/news/1355,202612053948367992.html",
+     "pubDate": "Sat, 05 Dec 2026 08:25:19 +0800",
+     "summary": "2026 商业航天 高质量发展论坛12月4日在海南博鳌举行。中国酒泉卫星发射中心原副总工程师王家伍在论坛上表示，随着 商业航天 产业加速发展， 航天发射场正成为制约高频次、规模化发射的瓶颈 。建议从国家战略高度统筹发射场布局，提升现有发射工位使用效能，推动构建“星—箭—场”一体化发展体系，为 商业航天 持续发展提供基础设施支撑。 酒泉基地原副总工程师王家伍在2026商业航天高质量发展论坛上发表主旨演讲 王家伍介绍，我国已形成由酒泉、太原、西昌、文昌等发射场组成的国家航天发射体系，同时海南商业航天发射场、东方航天港等商业化发射场也在持续发展。随着卫星星座建设和商业火箭发射需求不断增长，发射场建设",
      "source": "东方财富股票",
-     "zh": "纬德信息：融资净偿还682.24万元，融资余额1.05亿元"
+     "zh": "王家伍：统筹布局航天发射场建设"
     },
     {
-     "title": "阳光诺和：融资净买入196万元，融资余额3.22亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948362766.html",
-     "pubDate": "Sat, 05 Dec 2026 07:58:50 +0800",
-     "summary": "交易所最新数据显示， 阳光诺和 于2026年12月4日获融资买入779.50万元，融资偿还583.50万元， 当日融资净买入196万元。 目前，该股融资余额3.22亿，占流通市值比例为5.70%。 该股当日无融券交易。目前，该股融券余量4035股，融券余额20.33万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财",
+     "title": "大额存单“转不动”破题 中小银行“借势”上新",
+     "link": "https://stock.eastmoney.com/news/11219,202612053948366336.html",
+     "pubDate": "Sat, 05 Dec 2026 08:24:00 +0800",
+     "summary": "大额存单向来备受稳健型投资者青睐，市场持续扩容。据央行货币政策执行报告显示：2021年至2025年，金融机构发行大额存单金额由 11.3万亿元逐年增至30.1万亿元 ；截至2025年末，大额存单余额已占人民币存款余额的10.8%。 随着规模一路上行，认购门槛偏高、二级市场流转不畅等短板也逐渐显现。近期央行发布的《大额存单管理办法》（简称“新规”）中， 下调大额存单认购起点与拓宽转让渠道 两项举措，正是瞄准了供需两端长期存在的堵点。 我国大额存单 20万元的认购门槛自2016年沿用至今，此次则下调至10万元 ；机构端同步从1000万元降至500万元。门槛“砍半”，意味着什么？中国邮政储蓄 银行 ",
      "source": "东方财富股票",
-     "zh": "阳光诺和：融资净买入196万元，融资余额3.22亿元"
+     "zh": "大额存单“转不动”破题 中小银行“借势”上新"
     },
     {
-     "title": "泉峰汽车：融资净偿还160.89万元，融资余额1.19亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612053948362620.html",
-     "pubDate": "Sat, 05 Dec 2026 07:58:46 +0800",
-     "summary": "交易所最新数据显示， 泉峰汽车 于2026年12月4日获融资买入202.02万元，融资偿还362.90万元， 当日融资净偿还160.89万元。 目前，该股融资余额1.19亿，占流通市值比例为7.06%。 该股当日无融券交易。目前，该股融券余量3.59万股，融券余额17.84万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险",
+     "title": "联合国首支赴也门塔伊兹市援助车队启程",
+     "link": "https://finance.eastmoney.com/news/1959,202612053948367687.html",
+     "pubDate": "Sat, 05 Dec 2026 08:23:11 +0800",
+     "summary": "当地时间4日，联合国秘书长副发言人法尔汉表示，自也门局势升级以来，由联合国组织的首支前往塔伊兹市的人道主义援助车队当天从亚丁出发。这支援助车队运载373吨食品和物资，预计将惠及数万人。 （文章来源：央视新闻）",
      "source": "东方财富股票",
-     "zh": "泉峰汽车：融资净偿还160.89万元，融资余额1.19亿元"
+     "zh": "联合国首支赴也门塔伊兹市援助车队启程"
     },
     {
-     "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:55:00 GMT",
-     "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
-     "source": "MarketWatch",
-     "zh": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
+     "title": "002531，突发！57岁董事长被立案调查并留置",
+     "link": "https://finance.eastmoney.com/news/1354,202612053948366421.html",
+     "pubDate": "Sat, 05 Dec 2026 08:22:15 +0800",
+     "summary": "12月4日晚间， 天顺风能 发布公告称，收到公司实际控制人、董事长兼总经理严俊旭家属的通知，被告知其收到相关监察委员会的《立案通知书》和《留置通知书》，公司实际控制人、董事长兼总经理严俊旭 被实施留置措施 。 对此， 天顺风能 表示，公司对严俊旭负责的相关工作已做了妥善安排，公司其他董事和高级管理人员均正常履职，公司控制权未发生变化，上述事项不会对公司日常生产经营产生重大影响。 天顺风能 称，目前公司未收到有权机关对公司的任何调查或者配合调查文件，暂未知悉留置调查的进展及结论。公司将持续关注上述事项的进展情况，并严格按照相关规定及时履行信息披露义务。 公开信息显示，严俊旭出生于1969年7月，",
+     "source": "东方财富股票",
+     "zh": "002531，突发！57岁董事长被立案调查并留置"
+    },
+    {
+     "title": "英伟达暴跌近8%！确认推迟提交10-Q报告 称内部控制存在“重大缺陷”",
+     "link": "https://stock.eastmoney.com/news/11228,202612053948342214.html",
+     "pubDate": "Sat, 05 Dec 2026 07:49:13 +0800",
+     "summary": "英伟达 在美股盘后确认无法按时提交监管文件。 当地时间12月4日， AI芯片 巨头 英伟达 表示，因为CEO黄仁勋和另一名高管人员的行为导致公司 财务报告内部控制存在“重大缺陷” ，向美国证券交易委员会（SEC）提交延迟申报通知，确认无法在规定期限内提交截至2026年10月25日的2027财年第三季度10-Q报告（Form 10-Q）。 4日美股交易时间段，就有消息传出 英伟达 无法按时提交10-Q报告，股价迅速下挫，截至4日收盘， 跌7.81% ，报收138.81美元，盘后跌超3%。 根据SEC的规定，美国上市公司必须在最近一个季度结束后40天或45天内，提交10-Q报告。相比正常发布的财务",
+     "source": "东方财富资讯",
+     "zh": "英伟达暴跌近8%！确认推迟提交10-Q报告 称内部控制存在“重大缺陷”"
     },
     {
      "title": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收",
@@ -2306,20 +2314,28 @@ window.INDUSTRY_DATA = {
      "zh": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收"
     },
     {
-     "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-     "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:38:00 GMT",
-     "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
-     "source": "MarketWatch",
-     "zh": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors"
+     "title": "券商深夜公告：先行赔付！保荐公司涉嫌欺诈发行",
+     "link": "https://stock.eastmoney.com/news/11215,202612053948191287.html",
+     "pubDate": "Sat, 05 Dec 2026 07:27:32 +0800",
+     "summary": "资本市场又迎来先行赔付案例。 12月4日，北交所上市公司田野股份收到广西证监局下发的《行政处罚事先告知书》。因涉嫌欺诈发行、信息披露违法违规，监管拟对田野股份作出行政处罚，并处以 约4626万元罚款 ，相关高管和工作人员也被处罚。 作为田野股份北交所IPO项目的保荐机构和主承销商， 国海证券 同日宣布 启动先行赔付 ，旨在保护投资者合法权益，维护证券市场稳定。公司还公告表示，目前经营情况正常，未来会进一步提升投资 银行 类业务执业质量和风险防范能力。 田野股份涉嫌欺诈发行 根据12月4日田野股份披露的《行政处罚事先告知书》，广西证监局对田野股份涉嫌信息披露违法违规、欺诈发行一案已调查完毕。 公",
+     "source": "东方财富资讯",
+     "zh": "券商深夜公告：先行赔付！保荐公司涉嫌欺诈发行"
     },
     {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:30:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
+     "title": "清晨集体大跳水！英伟达突发公告！",
+     "link": "https://stock.eastmoney.com/news/11228,202612053948191365.html",
+     "pubDate": "Sat, 05 Dec 2026 07:23:00 +0800",
+     "summary": "AI交易再度受挫！ 北京时间12月5日清晨，美股三大股指收盘全线下跌， 纳指跌2.37%，标普500指数跌1.47%，道指跌0.77% 。AI硬件板块再遭抛售， 费城 半导体 指数大跌逾6% 。 个股方面，存储、光 通信 、 半导体概念 股领跌：ARM跌超10%，Coherent跌超9%， 超威半导体 （AMD）跌超8%， 英特尔 、 博通 跌超7%， 希捷科技 跌超6%， 康宁 、Lumentum、 迈威尔科技 、 SK海力士 跌超5%， 美光科技 、 高通 、 西部数据 跌超4%。AI新云企业CoreWeave跌超12%，NEBIUS、IREN跌超11%。此外， 甲骨文 跌超9%。 英伟达",
+     "source": "东方财富资讯",
+     "zh": "清晨集体大跳水！英伟达突发公告！"
+    },
+    {
+     "title": "多地升级住房以旧换新政策：跨区置换放开 房源门槛持续放宽",
+     "link": "https://money.eastmoney.com/news/11261,202612053948217150.html",
+     "pubDate": "Sat, 05 Dec 2026 07:23:00 +0800",
+     "summary": "近日，多地优化住房“以旧换新”政策。 其中， 广州扩大商品住宅“卖旧买新”试点收购范围 ； 佛山旧房换新房不限同一区 ，参与房企再扩围； 烟台将“卖旧买新”补贴调整为购房群众通过“以旧换新”线上平台实名自主申报 ，到期后及时兑付。 据中指研究院不完全统计，2026年以来，全国已有 超120条 住房“以旧换新”相关政策落地。 业内人士预计，未来将有更多城市探索推进住房“以旧换新”，政策在实施范围、支持模式和资金来源上仍存在继续拓展和升级的空间，助力 房地产 市场平稳运行。 多地优化住房“以旧换新”政策 12月3日，佛山优化调整商品住房“以旧换新”政策：一是 旧房换新房不限同一区 ，全市换房更便利",
+     "source": "东方财富资讯",
+     "zh": "多地升级住房以旧换新政策：跨区置换放开 房源门槛持续放宽"
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
@@ -2338,36 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia finds ‘material weaknesses’ in controls over financial reporting"
     },
     {
-     "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:08:00 GMT",
-     "summary": "The company says senior leaders “failed to set an appropriate tone.”",
-     "source": "MarketWatch",
-     "zh": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
-    },
-    {
-     "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-     "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:07:00 GMT",
-     "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-     "source": "MarketWatch",
-     "zh": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan"
-    },
-    {
      "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
      "link": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 18:06:05 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Barrick reports 'attack' at Reko Diq copper project in Pakistan"
-    },
-    {
-     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:01:00 GMT",
-     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-     "source": "MarketWatch",
-     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
     },
     {
      "title": "Cassiar Gold prices private placement worth $3.53M",
@@ -2434,14 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "Gold edges higher as weaker-than-expected U.S. jobs data hits dollar, yields"
     },
     {
-     "title": "Grupo Aeroportuario del Pacifico reports YOY decline in November passenger traffic",
-     "link": "https://seekingalpha.com/news/4679757-grupo-aeroportuario-del-pacifico-reports-yoy-decline-in-november-passenger-traffic?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 17:33:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Grupo Aeroportuario del Pacifico reports YOY decline in November passenger traffic"
-    },
-    {
      "title": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%",
      "link": "https://stock.eastmoney.com/news/11784,202612053948158482.html",
      "pubDate": "Sat, 05 Dec 2026 06:15:54 +0800",
@@ -2480,6 +2464,22 @@ window.INDUSTRY_DATA = {
      "summary": "Federal Reserve Board announces approval of application by First Bancorp",
      "source": "Federal Reserve",
      "zh": "Federal Reserve Board announces approval of application by First Bancorp"
+    },
+    {
+     "title": "Bitcoin faces a race against time to prepare for quantum threat",
+     "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+     "pubDate": "Fri, 04 Dec 2026 21:28:07 GMT",
+     "summary": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+     "source": "CNBC",
+     "zh": "Bitcoin faces a race against time to prepare for quantum threat"
+    },
+    {
+     "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+     "link": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+     "pubDate": "Fri, 04 Dec 2026 21:15:24 GMT",
+     "summary": "US president defends Nvidia chief executive after bruising hearing in Congress",
+     "source": "Financial Times",
+     "zh": "Trump says he ‘saw nothing criminal’ in Huang testimony"
     }
    ]
   },

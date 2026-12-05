@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 05:38:39",
+ "generated_at": "2026/12/6 05:51:59",
  "recent_days": 7,
  "industries": [
   {
@@ -305,14 +305,6 @@
      "zh": "Tech Forum 2027: AI server CPU volumes set to double"
     },
     {
-     "title": "Can you wash electronics?",
-     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
-     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Can you wash electronics?"
-    },
-    {
      "title": "Teaching Robots to Read the Room",
      "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
      "pubDate": "Fri, 04 Dec 2026 23:00:00 +0000",
@@ -337,14 +329,6 @@
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
-    },
-    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -359,14 +343,6 @@
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
-    },
-    {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -385,36 +361,12 @@
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
-    },
-    {
-     "title": "OKW customises its Art-Case plastic enclosures",
-     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
-     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "OKW customises its Art-Case plastic enclosures"
-    },
-    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -495,6 +447,54 @@
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1745,6 +1745,38 @@
    "total": 18,
    "items": [
     {
+     "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+     "link": "https://d20bench.com",
+     "pubDate": "Sat, 05 Dec 2026 21:38:56 +0000",
+     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
+    },
+    {
+     "title": "RSS Still Works",
+     "link": "https://toolbox.rss.here.now/",
+     "pubDate": "Sat, 05 Dec 2026 21:37:19 +0000",
+     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 20 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "RSS Still Works"
+    },
+    {
+     "title": "Royal Society Publishing Photography Competition Finalists 2026",
+     "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+     "pubDate": "Sat, 05 Dec 2026 21:37:08 +0000",
+     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Royal Society Publishing Photography Competition Finalists 2026"
+    },
+    {
+     "title": "Want to test a nice Calendar for iOS en macOS? DailyCal",
+     "link": "https://testflight.apple.com/join/ftKEMP6Q",
+     "pubDate": "Sat, 05 Dec 2026 21:35:39 +0000",
+     "summary": "Article URL: https://testflight.apple.com/join/ftKEMP6Q Comments URL: https://news.ycombinator.com/item?id=50778088 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Want to test a nice Calendar for iOS en macOS? DailyCal"
+    },
+    {
      "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
      "link": "https://www.techmeme.com/261205/p14#a261205p14",
      "pubDate": "Sat, 05 Dec 2026 16:30:00 -0500",
@@ -1756,7 +1788,7 @@
      "title": "I'm Archiving the GTK Bindings",
      "link": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
      "pubDate": "Sat, 05 Dec 2026 21:14:57 +0000",
-     "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 7 # Comments: 1",
+     "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 11 # Comments: 1",
      "source": "Hacker News",
      "zh": "I'm Archiving the GTK Bindings"
     },
@@ -1764,17 +1796,9 @@
      "title": "Science Fiction for People Who Hate Science Fiction",
      "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
      "pubDate": "Sat, 05 Dec 2026 21:10:19 +0000",
-     "summary": "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/item?id=50777858 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/item?id=50777858 Points: 12 # Comments: 6",
      "source": "Hacker News",
      "zh": "Science Fiction for People Who Hate Science Fiction"
-    },
-    {
-     "title": "Anthropic is not living up to its ideals",
-     "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-     "pubDate": "Sat, 05 Dec 2026 20:43:01 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 84 # Comments: 43",
-     "source": "Hacker News",
-     "zh": "Anthropic is not living up to its ideals"
     },
     {
      "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -1791,30 +1815,6 @@
      "summary": "Bloomberg : Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors &nbsp; &mdash;&nbsp; As Jensen Huang was grilled by senators on Thursday over whether Nvidia Corp. misled the public about chip ",
      "source": "Techmeme",
      "zh": "Lawyers see Jensen Huang&apos;s testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)"
-    },
-    {
-     "title": "The need for at least a third mobile OS option",
-     "link": "https://blog.ovalerio.net/archives/3359",
-     "pubDate": "Sat, 05 Dec 2026 19:30:07 +0000",
-     "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 13 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "The need for at least a third mobile OS option"
-    },
-    {
-     "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-     "link": "https://dreamstation.systems/personal/dkimdebian.html",
-     "pubDate": "Sat, 05 Dec 2026 19:12:56 +0000",
-     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 96 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
-    },
-    {
-     "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-     "link": "https://ibexlang.org/polars.html",
-     "pubDate": "Sat, 05 Dec 2026 18:37:56 +0000",
-     "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results belo",
-     "source": "Hacker News",
-     "zh": "Show HN: Ibex a C++ engine for Polars and standalone DSL"
     },
     {
      "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don&apos;t affect NIST PQC (Anthropic)",
@@ -2249,12 +2249,36 @@
      "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
     },
     {
+     "title": "银行密集发行大额存单",
+     "link": "https://stock.eastmoney.com/news/11219,202612053948462247.html",
+     "pubDate": "Sun, 06 Dec 2026 05:32:51 +0800",
+     "summary": "近日，多家中小 银行 发行大额存单产品。《中国经营报》记者采访了解到，本轮中小 银行 集中推出大额存单，主要是为 稳定核心负债 ，适配当下居民储蓄偏好。不少储蓄产品近期到期， 银行 此时发售大额存单，有精准承接这部分资金的考量。 中小银行集中发行 12月1日， 北京银行 手机银行App上架多只新发大额存单产品，包括1个月、3个月、1年期、3年期等7个期限品种，认购起点金额20万元起，其中3年期和5年期的大额存单产品利率均为1.55%。 12月4日，开化农商银行发布文章称，该行大额存单于2026年12月1—31日发售，其中20万元起存，3个月、6个月、1年、3年期产品利率分别为1.15%、1.3",
+     "source": "东方财富股票",
+     "zh": "银行密集发行大额存单"
+    },
+    {
      "title": "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony",
      "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
      "pubDate": "Sat, 05 Dec 2026 21:18:36 GMT",
      "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
      "source": "CNBC",
      "zh": "Nvidia&apos;s 10-Q delay adds to investor anxiety over Huang testimony"
+    },
+    {
+     "title": "以色列北部发生枪击事件 至少5人受伤",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948470855.html",
+     "pubDate": "Sun, 06 Dec 2026 05:12:57 +0800",
+     "summary": "当地时间5日，据以色列急救组织消息称，以色列北部城市拿撒勒附近的60号公路当天发生一起枪击事件，一辆 汽车 遭到枪击，造成车内5人受伤。以色列警方随后封锁拿撒勒附近60号公路路段并搜捕嫌疑人。 另据以色列方面消息，除上述事件外，拿撒勒市内也发生枪击事件。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "以色列北部发生枪击事件 至少5人受伤"
+    },
+    {
+     "title": "2026腾冲科学家论坛聚焦前沿领域和科技成果产业转化",
+     "link": "https://finance.eastmoney.com/news/1355,202612053948465260.html",
+     "pubDate": "Sun, 06 Dec 2026 04:52:00 +0800",
+     "summary": "2026腾冲科学家论坛12月5日在云南省腾冲市开幕，包括诺贝尔奖、图灵奖得主以及120余位院士、98位国内外大学校长在内的千余位专家学者和企业家、金融家代表齐聚，以“科学·智创世界绿引未来”为主题，共话 人工智能 、科技创新与产业发展等。 开幕式上，免疫生物学家、美国国家科学院院士、得克萨斯大学西南医学中心教授陈志坚获评2026腾冲科学大奖，表彰其在免疫识别与信号传递机制的系列原创发现。 本届论坛设置学术引领、科技支撑、绿色发展、携手共进4大板块、14个分论坛，举办40余场活动，围绕100多个前沿议题开展研讨。论坛首次举办算力金属、 脑机接口 、生物制造、异种器官移植等特色专题活动。同时，论坛",
+     "source": "东方财富股票",
+     "zh": "2026腾冲科学家论坛聚焦前沿领域和科技成果产业转化"
     },
     {
      "title": "德国天然气储备率跌破50% 明显低于往年同期水平",
@@ -2321,22 +2345,6 @@
      "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
     },
     {
-     "title": "伊朗：五艘油轮在霍尔木兹海峡以东海域发生爆炸",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948470486.html",
-     "pubDate": "Sun, 06 Dec 2026 03:32:04 +0800",
-     "summary": "当地时间12月5日晚，伊朗伊斯兰革命卫队海军表示，当晚在霍尔木兹海峡以东海域，五艘油轮发生爆炸并起火。 伊朗伊斯兰革命卫队海军称，这些油轮此前存在多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶。这些油轮通过关闭定位系统并借助夜色掩护，试图经由未经授权的南部航线秘密运输原油。在霍尔木兹海峡东部海域进行“船对船”转运作业时，发生了爆炸并起火。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "伊朗：五艘油轮在霍尔木兹海峡以东海域发生爆炸"
-    },
-    {
-     "title": "国家级脑机接口数据中心启动建设",
-     "link": "https://finance.eastmoney.com/news/1360,202612053948464015.html",
-     "pubDate": "Sun, 06 Dec 2026 03:12:41 +0800",
-     "summary": "在12月5日举行的浦江创新论坛2026 脑机接口 大会开幕式上，国家级 脑机接口 数据中心 正式启动建设。据悉，国家级 脑机接口 数据中心 由临港实验室牵头建设，是一个公益性数据基础设施，将汇聚高质量、大规模的脑机接口数据，为基础研究和自主技术体系建设提供支撑。 （文章来源：上海证券报·中国证券网）",
-     "source": "东方财富股票",
-     "zh": "国家级脑机接口数据中心启动建设"
-    },
-    {
      "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
      "link": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 14:04:47 -0500",
@@ -2359,14 +2367,6 @@
      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
      "source": "MarketWatch",
      "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
-     "link": "https://stock.eastmoney.com/news/1416,202612063948470396.html",
-     "pubDate": "Sun, 06 Dec 2026 02:52:36 +0800",
-     "summary": "Anthropic 和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。 Anthropic 和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年"
     },
     {
      "title": "Top energy decliners in November as lower oil prices weigh",

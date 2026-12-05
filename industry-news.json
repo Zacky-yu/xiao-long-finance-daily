@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/5 11:31:57",
+ "generated_at": "2026/12/5 11:51:49",
  "recent_days": 7,
  "industries": [
   {
@@ -281,14 +281,6 @@
      "zh": "Teaching Robots to Read the Room"
     },
     {
-     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
-     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
-     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
-     "source": "SemiAnalysis",
-     "zh": "No Red Flags: Jensen Is Back, But Things Have Changed"
-    },
-    {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
      "pubDate": "Fri, 04 Dec 2026 18:00:59 +0000",
@@ -457,14 +449,6 @@
      "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
-     "title": "The Everything Store Now Sells Annapurna Silicon",
-     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
-     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
-     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
-     "source": "SemiAnalysis",
-     "zh": "The Everything Store Now Sells Annapurna Silicon"
-    },
-    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -495,6 +479,22 @@
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
+    },
+    {
+     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
+     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
+     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
+     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
+     "source": "SemiWiki",
+     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
+    },
+    {
+     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
+     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
+     "pubDate": "Thu, 03 Dec 2026 14:00:15 +0000",
+     "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
+     "source": "SemiWiki",
+     "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
     }
    ]
   },
@@ -1321,6 +1321,14 @@
      "zh": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous"
     },
     {
+     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
+     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
+    },
+    {
      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
      "link": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
      "pubDate": "Fri, 04 Dec 2026 21:00:00 +0000",
@@ -1425,6 +1433,14 @@
      "zh": "ICON is Producing and Selling Simulated Moon Dust"
     },
     {
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+    },
+    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1473,6 +1489,22 @@
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
+    },
+    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1495,38 +1527,6 @@
      "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
      "source": "Spaceflight Now",
      "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
-    },
-    {
-     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
-     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
-     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
-    },
-    {
-     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
-     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
-     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
-    },
-    {
-     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
-     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
-     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
-     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
-     "source": "Spaceflight Now",
-     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
     }
    ]
   },
@@ -1745,6 +1745,38 @@
    "total": 18,
    "items": [
     {
+     "title": "表演式创业",
+     "link": "https://www.huxiu.com/article/4911126.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 11:35:17 +0800",
+     "summary": "本文来自微信公众号： 虎栖 ，作者：奕如1st，题图来自：AI生成 并不是所有创业者都真的想把事儿做成的。 细细品味，你会惊讶地发现有些人创业不亚于一场表演。 先声明：我非常尊重每一位创业者。以下描述的大抵是以曾年少无知的我为典型的那种资质平庸的创业者，可千万别对号入座。 所有创业者都想&ldquo;成功&rdquo;，但想要成功和想要成事儿根本是两码事。筛掉表演式创业而并不想把事儿做成的人，可以大大提高投资成功率。 再澄清一下，有的人创业是为了赚大钱 （事情本身是什么不重要，最终能套现离场更重要） 。这种是可能对外表演、对内诚实，表演成分50%；只要不是涉及到诚信问题的关联交易，ta大概率还",
+     "source": "虎嗅",
+     "zh": "表演式创业"
+    },
+    {
+     "title": "文艺作品的命运，究竟谁说了算？",
+     "link": "https://www.huxiu.com/article/4911129.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 11:29:57 +0800",
+     "summary": "本文来自微信公众号： 影视独舌 ，作者：王盼，原文标题：《文艺作品的命运，究竟谁说了算？丨2026舆论场复盘》 11月末的小红书文学节上，导演陈可辛在《甜蜜蜜》30周年特别放映后的对谈中，被问到了一个颇具时代反差感的问题：如何看待现在的年轻人对“第三者”角色的反感？ 这个问题的现实背景是，这部公认的华语爱情片经典，近年来在年轻观众群体中被频繁贴上“三观不正”的标签，张曼玉饰演的李翘被指是破坏他人感情的第三者，黎明饰演的黎小军则是不负责任的“渣男”“巨毒老实人”。 11月8日，一条微博引发热转，内容是“一名在香港教电影的导师发文：为何她的中国学生总是喜欢对电影角色进行道德审判，而不是探究创作背后",
+     "source": "虎嗅",
+     "zh": "文艺作品的命运，究竟谁说了算？"
+    },
+    {
+     "title": "哥伦比亚末端派送时效波动大，三人小团队该怎么排期？",
+     "link": "https://www.baijing.cn/question/639173",
+     "pubDate": "Sat, 05 Dec 2026 03:27:41 +0000",
+     "summary": "我们在哥伦比亚做COD小包，主要发波哥大和麦德林，日均出单400票左右，物流团队就3个人，其中1人还要兼管客服。最近一个月末端派送时效从平均4天拉到7天以上，波哥大城区妥投率掉了约11个点，买家催单和拒收同时变多。已经试过换用当地两家末端合作方、把偏远邮编单独切出来加收运费，但人手只够每天盯一次轨迹，异常件积压到第三天才有人跟进。现在卡在排期上：是先加人专门做异常件跟踪，还是把派送商按区域拆开分别考核？想听听同规模团队实际怎么分配人力。",
+     "source": "白鲸出海",
+     "zh": "哥伦比亚末端派送时效波动大，三人小团队该怎么排期？"
+    },
+    {
+     "title": "“最伟大游戏改编电影”：曝索尼 / 任天堂满意《塞尔达传说》真人电影",
+     "link": "https://www.ithome.com/1/037/376.htm",
+     "pubDate": "Sat, 05 Dec 2026 03:22:48 GMT",
+     "summary": "IT之家 12 月 5 日消息，在意大利索伦托举行的“电影专业日”活动， 索尼和任天堂对《塞尔达传说》真人电影的表现感到满意。 发行方 Eagle Pictures 向业界推介该片时， 将这部作品形容为“史诗级”，并称其“可能是有史以来最伟大的游戏改编电影”。 《塞尔达传说》真人电影由任天堂、Arad Productions 与索尼影业共同推进，索尼影业负责全球院线发行。据报道，任天堂与索尼方面对影片的最终呈现感到满意。 影片正式定名为《塞尔达传说》，将基于任天堂经典动作冒险游戏系列的世界观、故事与创意进行原创改编，并非直接改编某一单款游戏。任天堂此前确认，影片将于 2027 年 4 月 30",
+     "source": "IT之家",
+     "zh": "“最伟大游戏改编电影”：曝索尼 / 任天堂满意《塞尔达传说》真人电影"
+    },
+    {
      "title": "P=BQP传言引爆全网，OpenAI科学家紧急辟谣",
      "link": "https://www.huxiu.com/article/4911128.html?f=rss",
      "pubDate": "Sat, 05 Dec 2026 11:22:15 +0800",
@@ -1841,14 +1873,6 @@
      "zh": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”"
     },
     {
-     "title": "英伟达 CEO 黄仁勋披露公司交易决策机制：每年评估 50 至 100 家公司",
-     "link": "https://www.ithome.com/1/037/369.htm",
-     "pubDate": "Sat, 05 Dec 2026 02:36:15 GMT",
-     "summary": "IT之家 12 月 5 日消息，据彭博社报道，英伟达 CEO 黄仁勋进一步介绍了公司的交易决策机制，并透露自己经常亲自参与其中。 根据当地时间 4 日公布的会议记录，黄仁勋在接受美国众议院两个委员会闭门问询时披露，英伟达每年会 评估大约 50 至 100 家公司 。 通常情况下， 熟悉细分市场的员工会率先发掘机会 ，黄仁勋本人也相当频繁地参与这一过程。 英伟达通过直接投资和其他方式支持着广泛的企业网络，在人工智能生态系统中占据核心位置。围绕黄仁勋近期丑闻，外界关注的焦点之一是英伟达是否会调整投资策略。 黄仁勋向来以亲力亲为闻名，直接向他汇报的下属有数十人。本周早些时候，他在接受美国众议院高层成",
-     "source": "IT之家",
-     "zh": "英伟达 CEO 黄仁勋披露公司交易决策机制：每年评估 50 至 100 家公司"
-    },
-    {
      "title": "Temu 沙特半托管入驻，选品和备货节奏到底怎么定？",
      "link": "https://www.baijing.cn/question/639171",
      "pubDate": "Sat, 05 Dec 2026 02:36:13 +0000",
@@ -1873,22 +1897,6 @@
      "zh": "维密的生意在中国有了起色"
     },
     {
-     "title": "茅台，主动降价了",
-     "link": "https://www.huxiu.com/article/4911113.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 10:12:43 +0800",
-     "summary": "本文来自微信公众号： 大橘财经 ，作者：周琦 茅台的大单品，降价了。 12月1日，i茅台上的茅台王子酒（酱香经典）（2026版）换了价签，53%vol、500ml产品零售价变为218元/瓶，比此前的258元低40元，这款产品今年4月15日才改款上架，这是其上架以来首次下调官方零售价。 这是一款面向大众市场的系列酒，它的终端表现，更容易反映宴席、自饮等日常消费场景的变化。 酒业分析师肖竹青告诉观察者网，理解这次降价，需要结合茅台正在推进的“全面向C”，此前改革更多落在飞天茅台和非标产品上，如今开始向更低的价格带延伸。 去年年底，茅台集团党委书记、董事长陈华在全国经销商联谊会上宣布，要以消费者为中",
-     "source": "虎嗅",
-     "zh": "茅台，主动降价了"
-    },
-    {
-     "title": "脱口秀剧场：逗笑观众，养活自己",
-     "link": "https://www.huxiu.com/article/4911111.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 10:10:16 +0800",
-     "summary": "本文来自微信公众号： 新潮 ，指导老师：白净，编辑：潘弘辉，作者：十二岁的新潮 周五晚上七点，往往是演出的高峰期。无名喜剧剧场门口，工作快两年的林辰正在检票。这个坐落于南京新街口艾尚天地三楼的脱口秀剧场，演出区域并不大，满座可容纳245人左右，墙上贴满了曾在这里演出过的脱口秀专场海报。 （无名喜剧的剧场布置图源采访者） 剧场内的座位呈拱形排布，七排椅子几乎坐满观众。演出开场，场内只留台上一盏小灯，其余灯光关闭。主持人快步上台，他主要负责在演员正式上场前活跃气氛，几段有趣的互动过去，听着观众放松下来的笑声，他环顾一圈，大声道：“那么，接下来就有请今天的第一位演员——” 这家剧场几乎每晚都在上演这",
-     "source": "虎嗅",
-     "zh": "脱口秀剧场：逗笑观众，养活自己"
-    },
-    {
      "title": "南亚手游买量回款周期拉到45天，支付通道该怎么配？",
      "link": "https://www.baijing.cn/question/639170",
      "pubDate": "Sat, 05 Dec 2026 02:06:59 +0000",
@@ -1908,7 +1916,7 @@
      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
      "pubDate": "Sat, 05 Dec 2026 01:56:13 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 84 # Comments: 17",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 92 # Comments: 25",
      "source": "Hacker News",
      "zh": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
     },
@@ -1924,7 +1932,7 @@
      "title": "Tinybrowser: A browser running directly in the browser",
      "link": "https://tinybrowser.ericc.ch/",
      "pubDate": "Sat, 05 Dec 2026 01:48:41 +0000",
-     "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 35 # Comments: 29",
+     "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 39 # Comments: 30",
      "source": "Hacker News",
      "zh": "Tinybrowser: A browser running directly in the browser"
     },
@@ -1956,7 +1964,7 @@
      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
      "pubDate": "Sat, 05 Dec 2026 01:08:51 +0000",
-     "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 74 # Comments: 15",
+     "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 85 # Comments: 16",
      "source": "Hacker News",
      "zh": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false"
     },
@@ -1967,14 +1975,6 @@
      "summary": "谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；英伟达出口合规受参议院审查。",
      "source": "钛媒体",
      "zh": "Edge AI Daily 早报（12月5日）"
-    },
-    {
-     "title": "巴基斯坦COD覆盖不到的小城市，备货和退货该怎么算？",
-     "link": "https://www.baijing.cn/question/639167",
-     "pubDate": "Sat, 05 Dec 2026 00:57:51 +0000",
-     "summary": "做巴基斯坦市场3C配件，起量中，团队6人，月订单约4000单，走COD。拉合尔、卡拉奇签收率能到78%，但木尔坦、奎达这类城市物流商覆盖不到，转寄一趟要加5-7天，签收率掉到50%以下，退货全砸在本地仓。现在备货按全国均摊，结果小城市压了一批卖不动的SKU，仓储费吃掉毛利。试过只发大城市、放弃小城市订单，单量直接掉三成。卡在选品和备货节奏上：是按物流覆盖圈定SKU和备货量，还是先找能覆盖二线城市的物流商再扩品？这个取舍怎么定？",
-     "source": "白鲸出海",
-     "zh": "巴基斯坦COD覆盖不到的小城市，备货和退货该怎么算？"
     },
     {
      "title": "Transcript summary: Jensen Huang said \"I do not recall\" 138 times and \"I don&apos;t know\" 122 times during his closed-door testimony on December 1 (Associated Press)",
@@ -2241,52 +2241,68 @@
    "total": 13,
    "items": [
     {
-     "title": "腾讯致歉：叫停Token额度试点",
-     "link": "https://finance.eastmoney.com/news/11362,202612053948391953.html",
-     "pubDate": "Sat, 05 Dec 2026 11:20:22 +0800",
-     "summary": "12月4日，《每日经济新闻》记者获悉，腾讯在内网发布全员信，叫停此前Token（词元）额度试点并致歉，宣布自12月7日起取消外部模型额度比例限制。全员信中坦言，试点前期调研论证不足、未充分尊重员工选择权，按岗位限制模型类别不符合业务导向。同时说明方案由HR项目组主导，并非混元团队推动，澄清误解。 新方案提出，在预算可控前提下，各部门结合业务、员工情况自主分配额度，不再限制模型类别；2027年1月起正式按该方式分配Token。公司仍倡导员工优先使用混元，推进业务共建。 （文章来源：每日经济新闻）",
+     "title": "中广核落地全国首单“证电合一”跨境绿电交易",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948393264.html",
+     "pubDate": "Sat, 05 Dec 2026 11:41:00 +0800",
+     "summary": "据 中国广核 集团消息，近日，随着中广核老挝北部一期光伏项目10万千瓦时清洁光伏 电力 通过跨境电网送入云南，全国首单“证电合一”跨境绿电交易完成落地。作为中老之间首笔跨境绿电交易，该交易探索出实现跨境绿色环境权益的新路径，将为国际能源合作注入新动能。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "腾讯致歉：叫停Token额度试点"
+     "zh": "中广核落地全国首单“证电合一”跨境绿电交易"
     },
     {
-     "title": "狂揽近800万元？赵露思卖耳机大赚：79.9元盲盒爆卖10万份，发货排到明年！一边代言潮玩，一边卖潮玩，艺人为何亲自下场做品牌？",
-     "link": "https://finance.eastmoney.com/news/11231,202612053948391822.html",
-     "pubDate": "Sat, 05 Dec 2026 11:20:21 +0800",
-     "summary": "当 无线耳机 早已成为消费市场的主流，没想到，赵露思突然把有线耳机卖成了爆款，而且是以盲盒的形式。 12月2日晚，演员赵露思创办的生活方式品牌ROSYDOEDIAN（以下简称RDD）推出售价79.9元的有线耳机盲盒。12月4日，《每日经济新闻》记者查询其抖音旗舰店发现，该商品显示 销量已达10万份 ，按单盒售价粗略测算，单渠道商品金额 近800万元 。 图片来源：抖音截图 直播间内，仍不断有消费者询问“何时补货”，但最新的销售情况显示，最晚发货时间已到 2027年1月的中下旬 。 12月4日下午，《每日经济新闻》记者来到RDD位于北京荟聚中心的快闪店，被店员告知“该耳机线下暂时不发售，热门商品",
+     "title": "中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应",
+     "link": "https://finance.eastmoney.com/news/1352,202612053948393163.html",
+     "pubDate": "Sat, 05 Dec 2026 11:40:27 +0800",
+     "summary": "12月5日至8日，中东部将出现大范围雨雪天气，陕西中北部、甘肃南部、山西、河北北部、河南中北部、内蒙古中西部等局地有大到暴雪，河南南部、安徽中南部、江苏中南部、江西东部、浙江、福建北部等局地有大到暴雨，辽宁南部、山西东部等局地有冻雨，安徽、江苏、湖北、湖南、江西等局地有强对流天气，上述地区并伴有大幅降温。中央气象台12月5日发布寒潮、强对流蓝色预警。经 综合 研判和应急会商，中国气象局于12月5日10时30分启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "狂揽近800万元？赵露思卖耳机大赚：79.9元盲盒爆卖10万份，发货排到明年！一边代言潮玩，一边卖潮玩，艺人为何亲自下场做品牌？"
+     "zh": "中国气象局启动重大气象灾害（暴雪、寒潮、强对流）四级应急响应"
     },
     {
-     "title": "八大券商看市：修复窗口打开 一手科技一手红利",
-     "link": "https://stock.eastmoney.com/news/11791,202612053948391797.html",
-     "pubDate": "Sat, 05 Dec 2026 11:19:36 +0800",
-     "summary": "随着国常会高规格部署资本市场稳市工作，“国家队”稳市、中央汇金类“平准基金”功能优化及充足流动性保障等信号持续强化，政策底进一步显性化。机构普遍认为，短期市场仍处震荡筑底或宽幅震荡阶段，但估值已回落至中长期配置区间，年末资金回补与超跌修复有望打开 12月窗口期。配置上，重合度较高的主线是“哑铃型”策略，一端聚焦超跌科技成长，另一端配置红利底仓。 国泰海通 证券 具备做多持续性 国常会的高规格表态表明稳定资本市场已经从监管行动上升至国家部署，也标志着市场干预从阻断流动性风险向尽快切断单边无序下跌和明确市场政策底线的转换。考虑到证监会会同央行协调安排上市公司回购增持再贷款、融资买入最低保证金比例调",
+     "title": "摩根大通证券董事长陆芳：深港通打通了深市资本市场与全球交易、托管、指数体系的高效连接",
+     "link": "https://hk.eastmoney.com/news/11215,202612053948393053.html",
+     "pubDate": "Sat, 05 Dec 2026 11:36:00 +0800",
+     "summary": "12月5日，深港通开通十周年之际， 摩根大通 证券（中国）有限公司董事长兼总经理陆芳表示，中国作为全球极具韧性、产业体系完备的超大市场，正处于经济转型升级与新质生产力加速培育的关键阶段，孕育了一批具备长期成长价值的优质企业。境外长线资本与全球资管机构配置意愿强烈，亟需通过合规、透明的渠道深度参与，共享中国经济高质量发展的长期红利。 陆芳表示，深圳证券交易所作为国内新经济与硬科技的核心阵地，汇聚了大量AI基础设施、 半导体 、创新医药及高端制造等“三创四新”成长企业，形成了区别于沪市蓝筹与港股互联网板块的差异化标的供给，精准契合了全球资金挖掘中国结构性成长机会的核心诉求。叠加ETF互联互通机制的",
      "source": "东方财富股票",
-     "zh": "八大券商看市：修复窗口打开 一手科技一手红利"
+     "zh": "摩根大通证券董事长陆芳：深港通打通了深市资本市场与全球交易、托管、指数体系的高效连接"
     },
     {
-     "title": "美月球车车轮失窃 前承包商承认盗窃",
-     "link": "https://finance.eastmoney.com/news/1351,202612053948391396.html",
-     "pubDate": "Sat, 05 Dec 2026 11:15:33 +0800",
-     "summary": "美国得克萨斯州南区联邦检察官办公室日前发布消息说，一名前 美国航空 航天局承包商承认犯有盗窃政府财产罪，他盗取了该机构月球车“挥发物调查极地探索车”（VIPER）的一个车轮，并试图在网上出售。 据检方3日发布的消息，现年28岁的克里斯托弗·加西亚居住在路易斯安那州，曾是一名美国空军预备役人员。2025年6月，他在社交平台脸书的交易平台上发布信息，以2000美元出售VIPER月球车的一个车轮。 一名美航空航天局员工发现这一商品信息后向相关部门报告。加西亚不久后在交易平台上删除了该商品信息，但执法人员查明他就是发布者，而且曾是美航空航天局的一名承包商。检方称，该车轮价值估计超过4万美元。 检方说，",
+     "title": "摩根大通证券董事长陆芳：深港通已经成为全球资本布局中国新质生产力的“快车道”",
+     "link": "https://hk.eastmoney.com/news/11223,202612053948392991.html",
+     "pubDate": "Sat, 05 Dec 2026 11:35:00 +0800",
+     "summary": "12月5日，深港通开通十周年之际， 摩根大通 证券（中国）有限公司董事长兼总经理陆芳表示，深港通自2016年12月5日开通以来，始终保持稳健运行，市场活力持续释放，成为中国资本市场高水平制度型开放的标杆性成果，根本动因在于全球与国内市场真实而旺盛的双向配置需求，更是中国超大规模经济体量与新经济产业红利交汇下的必然结果。随着深港通规模显著扩大、产品日益丰富、参与者更加多元，深港通已经成为全球资本布局中国新质生产力的“快车道”。它将深圳的“硬科技”底色与香港的国际金融中心优势深度链接，让全球投资者得以直接分享中国经济快速发展以及科技创新的时代红利。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "美月球车车轮失窃 前承包商承认盗窃"
+     "zh": "摩根大通证券董事长陆芳：深港通已经成为全球资本布局中国新质生产力的“快车道”"
     },
     {
-     "title": "罗来军：德迩象网的工业具身智能实践",
-     "link": "https://finance.eastmoney.com/news/11219,202612053948391611.html",
-     "pubDate": "Sat, 05 Dec 2026 11:13:41 +0800",
-     "summary": "“ 机器人 一次演示成功，不等于可规模复制。”在12月4日于海南博鳌举行的新质生产力发展论坛上，上海德迩象网 机器人 有限公司总经理罗来军表示，具身智能要真正进入生产体系，必须从实验室和演示场景走向真实工位，接受稳定性、可靠性、成本和效率的持续检验。 上海德迩象网 机器人 有限公司总经理罗来军作主题分享 机器人 如何从“能展示”走向“能干活” 从实验室到真实生产，罗来军将其概括为四道鸿沟：开发难、验证难、集成难、复制难。 开发难，在于 机器人 不能只完成一个孤立动作，而要理解任务目标、拆解操作步骤，并匹配相应工具和能力；验证难，在于 机器人 到达目标位置，并不等于真正完成工序；集成难，在于机器",
+     "title": "国泰海通上调摩尔线程2027年业绩指引至123亿元",
+     "link": "https://finance.eastmoney.com/news/11134,202612053948392744.html",
+     "pubDate": "Sat, 05 Dec 2026 11:26:27 +0800",
+     "summary": "12月5日，界面新闻获悉， 国泰海通 发布研报，给予摩尔线程“增持”评级，将2027年业绩指引上调至123.2亿元，主要得益于国产替代的确定性以及公司供应链支撑等。 近期美国芯片出口管制引发市场高度关注的背景下，摩尔线程创始人、董事长兼CEO张建中在2026年Q3业绩说明会上表示，坚定看好中国本土 半导体 产业链的发展前景，公司在2023年便已开始布局供应链国产化，前期投入与准备充足。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "罗来军：德迩象网的工业具身智能实践"
+     "zh": "国泰海通上调摩尔线程2027年业绩指引至123亿元"
     },
     {
-     "title": "“AI威胁密码安全”持续发酵，网安量子股两日连涨，加密货币概念股集体下挫",
-     "link": "https://finance.eastmoney.com/news/11134,202612053948391427.html",
-     "pubDate": "Sat, 05 Dec 2026 11:10:28 +0800",
-     "summary": "近日， Anthropic 公布四篇格密码学研究论文后，“AI威胁密码安全”在社交平台发酵。 市场反应在随后的交易日（美东时间12月3日）集中释放，美股量子安全与 网络安全 股集体走强。 Palo Alto Networks、CrowdStrike单日涨幅超13% ；另一边，加密货币概念股集体下挫。 A股方面， 量子科技 、 网络安全 板块掀起涨停潮。北京时间12月4日， 成都华微 、 兴图新科 、 三未信安 涨幅均接近20% ； 长虹美菱 、 浙江东方 、 大唐电信 涨幅均超10%。多家公司发布公告，称后量子密码（PQC）业务尚未形成规模化收入，并提示炒作风险。 四篇格密码研究牵出“AI 破",
+     "title": "面对面答疑解惑 重庆这场宣讲给企业送政策“干货”",
+     "link": "http://www.eeo.com.cn/2026/1205/1114113.shtml",
+     "pubDate": "Sat, 05 Dec 2026 11:26:16 +0800",
+     "summary": "第1眼TV-华龙网讯（记者 李舒）12月4日，市工商联与市财政局联合市发改委、市经济信息委开展科技创新、人工智能与工业产业发展政策宣讲活动，50余名市场主体代表到场参会。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/E52AC33C4698D558AE70F392822B1F2C.jpg\" alt=\"宣讲活动现场。市工商联供图\" data-title=\"宣讲活动现场。市工商联供图\" data-target=\"2129046023556313090\" data-origin=...",
+     "source": "经济观察网",
+     "zh": "面对面答疑解惑 重庆这场宣讲给企业送政策“干货”"
+    },
+    {
+     "title": "中兴商业：创新驱动释放经营活力，探索实体零售高质量发展新路径",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948392522.html",
+     "pubDate": "Sat, 05 Dec 2026 11:23:49 +0800",
+     "summary": "在消费需求加速迭代、零售行业竞争日趋多元的背景下，传统 百货 如何突破存量经营瓶颈、培育新的增长动能，成为行业转型发展的重要课题。 近日， 方大集团 旗下 中兴商业 (000715)2026年VIP年度盛典圆满落幕。活动期间，公司 客流量同比增长近20% ，展现出实体商业在消费场景创新、会员精细化运营及优质资源整合等方面的经营活力。 亮眼的活动表现，是 中兴商业 持续推进经营变革的一个缩影。今年以来，公司围绕“精耕细作、升级体验、品牌引领、服务先行”工作主线，从管理机制、数字化运营、业态布局及服务体系等多个维度推进创新，以更加贴近市场需求的经营模式，探索传统 百货 高质量发展的新路径。 深耕会",
      "source": "东方财富股票",
-     "zh": "“AI威胁密码安全”持续发酵，网安量子股两日连涨，加密货币概念股集体下挫"
+     "zh": "中兴商业：创新驱动释放经营活力，探索实体零售高质量发展新路径"
+    },
+    {
+     "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+     "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 03:07:00 GMT",
+     "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+     "source": "MarketWatch",
+     "zh": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony"
     },
     {
      "title": "黄金重返3800美元！爆冷非农改写加息剧本 华尔街看空情绪尽散",
@@ -2361,12 +2377,28 @@
      "zh": "史上自强单周表现！美国网安股暴涨，“千年虫”再现？"
     },
     {
+     "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 02:02:00 GMT",
+     "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+     "source": "MarketWatch",
+     "zh": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
+    },
+    {
      "title": "A股11月开户数结束四连降，机构开户创近两年单月新高",
      "link": "http://www.eeo.com.cn/2026/1205/1113976.shtml",
      "pubDate": "Sat, 05 Dec 2026 09:51:58 +0800",
      "summary": "2026年11月A股新增开户201.28万户，较10月的150.06万户环比增长34.13%，结束了自7月以来的连续四个月下滑，其中机构新开户创近两年新高。",
      "source": "经济观察网",
      "zh": "A股11月开户数结束四连降，机构开户创近两年单月新高"
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 01:45:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
     },
     {
      "title": "OpenAI冲刺IPO前紧急变阵：搞钱才是正经事 别再谈用户数了",
@@ -2447,38 +2479,6 @@
      "summary": "受美国11月非农就业数据大幅低于预期影响，华尔街资深策略师Ed Yardeni正式放弃了此前关于美联储将在下周加息50个基点的预测，转而预计政策路径将转向温和。 据华尔街见闻 ，周五美国劳工部公布的数据显示，11月非农就业人数意外减少6000人，远逊于经济学家预期的增加9万人。 Yardeni Research总裁兼首席投资策略师Ed Yardeni 坦言对这一数据“惊呆了”，称其为职业生涯中遇到的最大一次低于预判的情况。 基于最新就业表现， Ed Yardeni目前预计美联储将在12月9日的议息会议上加息25个基点，并同步释放鸽派信号 。这一转变与他在本周三的立场形成鲜明对比，当时他仍坚称劳",
      "source": "华尔街见闻",
      "zh": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测"
-    },
-    {
-     "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
-     "link": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 19:30:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data"
-    },
-    {
-     "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-     "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-     "pubDate": "Fri, 04 Dec 2026 23:08:10 GMT",
-     "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
-     "source": "Financial Times",
-     "zh": "Nvidia finds ‘material weaknesses’ in controls over financial reporting"
-    },
-    {
-     "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
-     "link": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 18:06:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Barrick reports 'attack' at Reko Diq copper project in Pakistan"
-    },
-    {
-     "title": "Cassiar Gold prices private placement worth $3.53M",
-     "link": "https://seekingalpha.com/news/4679759-cassiar-gold-prices-private-placement-worth-353m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 18:00:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Cassiar Gold prices private placement worth $3.53M"
     }
    ]
   },

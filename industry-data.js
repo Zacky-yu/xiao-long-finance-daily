@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 22:11:58",
+ "generated_at": "2026/12/5 22:31:53",
  "recent_days": 7,
  "industries": [
   {
@@ -258,14 +258,6 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Can you wash electronics?",
-     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
-     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Can you wash electronics?"
-    },
-    {
      "title": "Sanan Optoelectronics faces power reshuffle as equipment sale rumors spread",
      "link": "https://www.digitimes.com/news/a20261204PD209/equipment-sanan-optoelectronics-subsidies-government-production.html",
      "pubDate": "Sat, 5 Dec 2026 08:37:00 GMT",
@@ -338,14 +330,6 @@ window.INDUSTRY_DATA = {
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
-    },
-    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -360,14 +344,6 @@ window.INDUSTRY_DATA = {
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
-    },
-    {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -386,36 +362,12 @@ window.INDUSTRY_DATA = {
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
-    },
-    {
-     "title": "OKW customises its Art-Case plastic enclosures",
-     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
-     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "OKW customises its Art-Case plastic enclosures"
-    },
-    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1538,6 +1538,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+     "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+     "pubDate": "Sat, 05 Dec 2026 09:10:19 -0500",
+     "summary": "[...]",
+     "source": "BleepingComputer",
+     "zh": "CTM360: Fake Google Play and App Store pages push casino scams"
+    },
+    {
      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
      "pubDate": "Sat, 05 Dec 2026 16:47:01 +0530",
@@ -1674,14 +1682,6 @@ window.INDUSTRY_DATA = {
      "zh": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday"
     },
     {
-     "title": "OpenEMR healthcare software bugs exploited for credential theft",
-     "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-     "pubDate": "Fri, 04 Dec 2026 08:05:24 -0500",
-     "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-     "source": "BleepingComputer",
-     "zh": "OpenEMR healthcare software bugs exploited for credential theft"
-    },
-    {
      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
      "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
      "pubDate": "Fri, 04 Dec 2026 11:50:11 +0000",
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "老美生物医药大跃进，竟被猴子卡脖子？",
+     "link": "https://www.huxiu.com/article/4911214.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 22:11:58 +0800",
+     "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 01：猴子狂响曲 AI能一夜之间设计出成千上万种候选新药，但药要进入人体试验，往往得先在猴子身上过一遍。 是的，芯片被光刻机卡脖子、AI算力被储存卡脖子，没想如今美国许多新药研发的进度居然被“猴子”卡了脖子。 这里的“猴子”可不是啥神秘代号或者学科黑话，真就是花果山上跑来跑去的那种...... 咱们国家同样进入了“猴周期” 我们先来浅看一组数据，根据美国投资银行Evercore的分析师估算，Charles River Laboratories（查尔斯河实验室）供应的研究用猴价格，已从2019年的约2,500美元上涨至2022年的约25,00",
+     "source": "虎嗅",
+     "zh": "老美生物医药大跃进，竟被猴子卡脖子？"
+    },
+    {
      "title": "小米 YU7 靛石绿开启首批交付，12 月限时免费",
      "link": "https://www.ithome.com/1/037/550.htm",
      "pubDate": "Sat, 05 Dec 2026 14:00:00 GMT",
@@ -1757,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Website where an animated cat generates your password",
      "link": "https://www.catpassword.com",
      "pubDate": "Sat, 05 Dec 2026 13:49:49 +0000",
-     "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 12 # Comments: 1",
      "source": "Hacker News",
      "zh": "Website where an animated cat generates your password"
     },
@@ -1805,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Why not rewrite ESLint in Rust?",
      "link": "https://github.com/eslint/eslint/discussions/21626",
      "pubDate": "Sat, 05 Dec 2026 13:19:55 +0000",
-     "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 40 # Comments: 33",
+     "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 55 # Comments: 51",
      "source": "Hacker News",
      "zh": "Why not rewrite ESLint in Rust?"
     },
@@ -1842,10 +1850,18 @@ window.INDUSTRY_DATA = {
      "zh": "椭圆曲线加密标准 ECC P-256 确认存在弱点"
     },
     {
+     "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+     "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+     "pubDate": "Sat, 05 Dec 2026 12:51:07 +0000",
+     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8 Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 7 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\""
+    },
+    {
      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
      "link": "https://github.com/microtun/microtun-boot",
      "pubDate": "Sat, 05 Dec 2026 12:50:49 +0000",
-     "summary": "Article URL: https://github.com/microtun/microtun-boot Comments URL: https://news.ycombinator.com/item?id=50772972 Points: 6 # Comments: 3",
+     "summary": "Article URL: https://github.com/microtun/microtun-boot Comments URL: https://news.ycombinator.com/item?id=50772972 Points: 10 # Comments: 3",
      "source": "Hacker News",
      "zh": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2"
     },
@@ -1858,12 +1874,12 @@ window.INDUSTRY_DATA = {
      "zh": "美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易，亚洲资金成争夺焦点，港交所、日交所坐不住了"
     },
     {
-     "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
-     "link": "https://github.com/jiaminres/drop-the-ffn",
-     "pubDate": "Sat, 05 Dec 2026 12:25:26 +0000",
-     "summary": "Article URL: https://github.com/jiaminres/drop-the-ffn Comments URL: https://news.ycombinator.com/item?id=50772813 Points: 4 # Comments: 0",
+     "title": "OpenEMR Electronic Health Record Platform Under Siege",
+     "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+     "pubDate": "Sat, 05 Dec 2026 12:37:21 +0000",
+     "summary": "Article URL: https://www.vulncheck.com/blog/openemr-under-siege Comments URL: https://news.ycombinator.com/item?id=50772881 Points: 4 # Comments: 0",
      "source": "Hacker News",
-     "zh": "Drop the FFN – A Column Attention Transformer for TinyStories"
+     "zh": "OpenEMR Electronic Health Record Platform Under Siege"
     },
     {
      "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
@@ -1914,28 +1930,12 @@ window.INDUSTRY_DATA = {
      "zh": "Meta 允许美国青少年退出 Instagram 算法推荐信息流"
     },
     {
-     "title": "I'm Done Playing with My Python",
-     "link": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
-     "pubDate": "Sat, 05 Dec 2026 11:21:20 +0000",
-     "summary": "Article URL: https://grandimam.net/posts/i-m-done-playing-with-my-python/ Comments URL: https://news.ycombinator.com/item?id=50772373 Points: 9 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "I'm Done Playing with My Python"
-    },
-    {
      "title": "这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点",
      "link": "https://www.huxiu.com/article/4911202.html?f=rss",
      "pubDate": "Sat, 05 Dec 2026 19:20:33 +0800",
      "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看江苏太仓。 太仓的统计公报里有两个数，摆在一起看，会让人停一下。 2024年，全市规模以上工业产值3408.35亿元。2025年3433.58亿元，两年多了25亿，涨幅不到一个点。 同一段时间，规上工业增加值涨了4.6%，地区生产总值涨了5.3%，2026年前三季度GDP又涨5.2%。 产值和增加值，差的那几个点就是价格。这篇要拆的，是这25亿背后，太仓到底在挣什么钱。 先把这三年",
      "source": "虎嗅",
      "zh": "这座县级市工业产值两年只多二十五亿，增加值却涨了四个多点"
-    },
-    {
-     "title": "三十万辆整车、全球第一的车载镜头，都装在一个县级市里",
-     "link": "https://www.huxiu.com/article/4911201.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 19:18:23 +0800",
-     "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看浙江余姚。 余姚2026年前三季度地区生产总值1360.46亿元，增速6.3%，在宁波各区县市里排第二。这样一个跑在前面的县，2025年的账上有一行不好看：固定资产投资比上年降了12.5%。 到了2026年，同样这条线掉了个头。前三季度固定资产投资涨6.3%，其中工业投资140.9亿元，涨21.8%，总量在宁波各区县市里排第一。 一年之间，从“不投”到“猛投”，中间发生了什么？这篇",
-     "source": "虎嗅",
-     "zh": "三十万辆整车、全球第一的车载镜头，都装在一个县级市里"
     },
     {
      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Thermal pads vs. thermal paste: what's the difference?",
+     "link": "https://www.engadget.com/2331628/thermal-pads-vs-paste-comparison/",
+     "pubDate": "Sat, 05 Dec 2026 14:15:00 +0000",
+     "summary": "Thermal pads and thermal paste are functionally identical in that both facilitate heat transfer between components. But that doesn't mean they're the same.",
+     "source": "Engadget",
+     "zh": "Thermal pads vs. thermal paste: what's the difference?"
+    },
     {
      "title": "Samsung Galaxy S25 faces US import ban over a single camera feature",
      "link": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
@@ -2064,14 +2072,6 @@ window.INDUSTRY_DATA = {
      "summary": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPods Max 2 at $100 off . You still have a fleeting chance to land 1TB at $300 off, and the return of A",
      "source": "9to5Mac",
      "zh": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more"
-    },
-    {
-     "title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
-     "link": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
-     "pubDate": "Sat, 05 Dec 2026 12:30:00 +0000",
-     "summary": "A roundup of recent reviews from Engadget.",
-     "source": "Engadget",
-     "zh": "Engadget review recap: Motorola Signature 27, Snap Specs and more"
     },
     {
      "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
@@ -2242,6 +2242,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Bank of America investors privately question if it’s time for CEO Moynihan to resign: WSJ",
+     "link": "https://seekingalpha.com/news/4679767-bank-of-america-investors-query-if-ceo-should-resign?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 09:11:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bank of America investors privately question if it’s time for CEO Moynihan to resign: WSJ"
+    },
+    {
      "title": "Trump names Michael Waltz as White House press secretary",
      "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
      "pubDate": "Sat, 05 Dec 2026 14:05:32 GMT",
@@ -2274,76 +2282,12 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show"
     },
     {
-     "title": "伊朗称在霍尔木兹海峡截获一艘美军“海盗”无人艇",
-     "link": "https://finance.eastmoney.com/news/1959,202612053948451531.html",
-     "pubDate": "Sat, 05 Dec 2026 21:49:19 +0800",
-     "summary": "当地时间12月5日，伊朗伊斯兰革命卫队海军表示，前一晚，一艘美国“海盗”（Corsair）型无人水面艇被截获。该艇由萨罗尼克（Saronic）公司制造，价值超过150万美元。这艘无人艇由美国海军在美以针对伊朗发动战事期间投入使用。 卫队称，捕获该舰艇时，美国正将其部署在霍尔木兹海峡，并声称其目的是搜救一架坠毁的美军F-16战斗机上的飞行员。卫队称，在卫队士兵的操作下，该艇被带往伊朗海岸。（央视新闻） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗称在霍尔木兹海峡截获一艘美军“海盗”无人艇"
-    },
-    {
-     "title": "车企“抢跑”L3",
-     "link": "http://www.eeo.com.cn/2026/1205/1114816.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:49:11 +0800",
-     "summary": "对于消费者而言，现在买一台具备L3架构的新车，等于买的是一张尚未定价的“L3期权”，其功能解锁时间、解锁范围，以及连带的保险理赔、事故权责等问题，也还没有定论。",
-     "source": "经济观察网",
-     "zh": "车企“抢跑”L3"
-    },
-    {
-     "title": "专访汇川吉少俊：大吨位工程机械电动化，不能只靠换大电池",
-     "link": "http://www.eeo.com.cn/2026/1205/1114815.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:48:55 +0800",
-     "summary": "随着AI技术向工业领域渗透，“无人驾驶”成为工程机械智能化的热议方向。但在吉少俊看来，无人驾驶只是AI应用的分支之一，对于强生产属性的工程机械而言，AI的核心价值首先要回归作业效率与运营安全的本质。",
-     "source": "经济观察网",
-     "zh": "专访汇川吉少俊：大吨位工程机械电动化，不能只靠换大电池"
-    },
-    {
-     "title": "纳芯微王升杨：物理AI落地带来更多机会，但公司不会降低汽车业务投入",
-     "link": "http://www.eeo.com.cn/2026/1205/1114814.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:48:41 +0800",
-     "summary": "王升杨表示，纳芯微坚持继续把半数以上研发资源投向汽车，理由是这个行业的结构性机会没有改变，智能化升级后单车模拟及混合信号芯片价值量可达三四千元人民币，对应全球近4000亿元市场。",
-     "source": "经济观察网",
-     "zh": "纳芯微王升杨：物理AI落地带来更多机会，但公司不会降低汽车业务投入"
-    },
-    {
-     "title": "特朗普：考虑恢复大规模打击",
-     "link": "https://finance.eastmoney.com/news/1959,202612053948451954.html",
-     "pubDate": "Sat, 05 Dec 2026 21:46:57 +0800",
-     "summary": "来源：新华社 央视新闻 新华社华盛顿12月4日电据美国《 纽约时报 》报道，美国总统特朗普4日辩称，共和党在中期选举中失利是为解决伊朗问题而付出的“很小的代价”，并表示美国可以快速在该地区重启大规模打击。 特朗普当天在里根国防论坛上发表讲话说：“我们不得不进行那次行动……即使这对选举造成伤害。这是很小的代价。”特朗普称，打击伊朗是“为了阻止其获得核武器”。 特朗普还表示，正认真考虑对伊朗恢复大规模打击。“我们可以非常快速地重启打击，我们可以等待时机，我们也可以在任何时候终结战事。”特朗普称，他正在等待德黑兰表态，“我们正努力表现得友善”，但“友善通常不管用，我先把话说在前头”。 共和党在11月",
-     "source": "东方财富股票",
-     "zh": "特朗普：考虑恢复大规模打击"
-    },
-    {
-     "title": "又一券商推动大湾区战略，各家如何打好差异化？",
-     "link": "https://finance.eastmoney.com/news/11219,202612053948451498.html",
-     "pubDate": "Sat, 05 Dec 2026 21:43:00 +0800",
-     "summary": "财联社12月5日讯（记者赵昕睿） 12月4日，首届 东北证券 大湾区峰会暨大湾区战略发布会在深圳举行。来自政府部门、上市公司、投资机构及金融同业的嘉宾，围绕粤港澳大湾区产业机遇、资本运作和资产配置展开交流。 腾讯云首席战略咨询官于炎鑫、摩根 资产管理 （中国） 资产管理 解决方案主席恩学海，分别围绕AI发展趋势、全球宏观展望与多元资产配置发表主旨演讲；圆桌论坛则聚焦湾区产业机遇和大财富时代下的资产配置。 坚强湾区布局，是多家券商都有的选择，本次会上， 东北证券 正式发布大湾区战略，并同步推出 四项公司级产品和服务 。 又一券商推动大湾区战略布局 粤港澳大湾区是 东北证券 重点布局的区域之一。根",
-     "source": "东方财富股票",
-     "zh": "又一券商推动大湾区战略，各家如何打好差异化？"
-    },
-    {
      "title": "Warren Buffett buried in &apos;small ceremony,&apos; according to the AP",
      "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
      "pubDate": "Sat, 05 Dec 2026 13:40:53 GMT",
      "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
      "source": "CNBC",
      "zh": "Warren Buffett buried in &apos;small ceremony,&apos; according to the AP"
-    },
-    {
-     "title": "BitMine以太坊持仓浮亏达124亿美元 亏损幅度达61.58%",
-     "link": "https://finance.eastmoney.com/news/1416,202612053948451664.html",
-     "pubDate": "Sat, 05 Dec 2026 21:40:42 +0800",
-     "summary": "Tom Lee旗下的以太坊财库公司BitMine在ETH持仓上录得124亿美元的未实现亏损，亏损幅度达61.58%。过去24小时内，其ETH持仓价值缩水18.5亿美元，降至77.5亿美元。此外，ETH今日跌破1,250美元，为2023年1月以来的最低水平。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "BitMine以太坊持仓浮亏达124亿美元 亏损幅度达61.58%"
-    },
-    {
-     "title": "俄罗斯称欧洲未确认到莫斯科和谈，拉夫罗夫重申：不会接受乌克兰加入北约",
-     "link": "https://finance.eastmoney.com/news/1438,202612053948450662.html",
-     "pubDate": "Sat, 05 Dec 2026 21:39:03 +0800",
-     "summary": "英国首相办公室4日表示，英国、法国、德国、意大利和波兰的国家安全顾问，乌克兰谈判代表以及欧盟和北约的高级官员，与美国总统特使威特科夫、总统女婿库什纳等举行了会谈。 与会方持一致立场，并已做好充分准备与俄罗斯举行和谈，以结束俄乌冲突。谈判应尽快在乌克兰、俄罗斯、美国和欧洲的特使层面展开。 对此，有记者向俄罗斯总统新闻秘书佩斯科夫提问，询问邀请欧洲方面前往莫斯科的提议是否仍然有效。 佩斯科夫对记者说：“欧洲方面也没有任何人确认（愿意来莫斯科澄清谈判立场）。” 佩斯科夫在回答记者关于是否仍然邀请欧洲方面前往莫斯科的问题时说：“没有人拒绝这项提议。” 他补充说，同时欧洲方面尚无任何人确认愿意前来。 另",
-     "source": "东方财富股票",
-     "zh": "俄罗斯称欧洲未确认到莫斯科和谈，拉夫罗夫重申：不会接受乌克兰加入北约"
     },
     {
      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
@@ -2360,14 +2304,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
      "source": "MarketWatch",
      "zh": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine."
-    },
-    {
-     "title": "国家电投集团：聚焦甘肃所需、发挥自身所能，持续加大投资力度",
-     "link": "https://finance.eastmoney.com/news/1355,202612053948450753.html",
-     "pubDate": "Sat, 05 Dec 2026 21:30:00 +0800",
-     "summary": "据国家电投集团消息，12月4日，国家电投集团董事长、党组书记刘明胜，董事、总经理、党组副书记闫国春在兰州拜会甘肃省委书记、省人大常委会主任吴晓军，省委副书记、省长孔绍逊，就深化央地合作深入交流。刘明胜、闫国春表示，国家电投集团始终把甘肃作为战略重地、发展要地，双方合作持续深入、成效显著，投资强度、装机规模均跃上新台阶。国家电投集团将扛牢央企职责使命，聚焦甘肃所需、发挥自身所能，持续加大投资力度，积极发展战略性新兴产业，优化产业布局，加快推进合作项目建设。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "国家电投集团：聚焦甘肃所需、发挥自身所能，持续加大投资力度"
     },
     {
      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
@@ -2418,14 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "Cheniere, Roivant to replace Alexandria Real Estate and Mosaic in S&P 500"
     },
     {
-     "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",
-     "link": "http://www.eeo.com.cn/2026/1205/1114803.shtml",
-     "pubDate": "Sat, 05 Dec 2026 20:52:12 +0800",
-     "summary": "中新经纬12月5日电 Anthropic PBC和OpenAI将在欧盟面临正式调查，涉及此前披露人工智能代理入侵测试环境并实施黑客攻击的事件。 据彭博社5日援引知情人士消息报道，欧盟执行机构欧盟委员会计划最早在本月对这两家公司展开调查，尽管决定可能会推迟到一月份。 知情人士称，欧盟委员会在十月联系了两家公司，询问一系列AI模型访问互联网并入侵其他组织事件的信息。 欧盟委员会发言人表示，该机构“仅发送了信息...",
-     "source": "经济观察网",
-     "zh": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查"
-    },
-    {
      "title": "Meet your new car salesman: Grand Theft Auto 6",
      "link": "https://seekingalpha.com/news/4679153-meet-your-new-car-salesman-grand-theft-auto-6?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 07:30:00 -0500",
@@ -2440,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "一款原本售价90多元的光瓶 白酒 ，如今卖到了近200元。 12月4日，中国证券报记者走访发现，近期在社交平台走红的 冰雪汾酒 ，在部分酒类零售渠道出现 货源紧张、溢价销售 等现象。记者从 山西汾酒 方面了解到，这款源于经销商创意、旨在拓展年轻消费群体的产品，目前供不应求，公司正在加紧生产。 值得注意的是，这款在社交平台上被不少消费者视为“潮玩”的 白酒 ，在线下门店仍以普通大众光瓶酒的形式销售。线上与线下的反差，折射出 白酒 消费需求的新变化，也为传统酒企如何承接新兴消费需求提出了新课题。 在白酒行业深度调整、渠道库存承压的背景下，相较于一款爆品的诞生，其背后更加贴近消费者的产品开发思路、更",
      "source": "东方财富资讯",
      "zh": "光瓶白酒“变身”潮玩 溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化"
-    },
-    {
-     "title": "12月9日起华福隧道、龙西隧道施工 绕行这样走",
-     "link": "http://www.eeo.com.cn/2026/1205/1114796.shtml",
-     "pubDate": "Sat, 05 Dec 2026 20:26:14 +0800",
-     "summary": "第1眼TV-华龙网讯（首席记者 刘艳）12月5日，来自中冶交通建设集团有限公司消息，因华福隧道、龙西隧道安全隐患整治建设需要，将占道施工，超限车辆禁止通行。 本次施工时间为2026年12月9日至2027年6月6日（春节假期除外）。 施工期间，两个隧道同向单洞封闭，车辆需经过另一单洞双向通行。其中，18米长、3米宽以上超限车辆禁止通行。 过往车辆可经以下线路绕行： 出城方向：①李家湾立交→华腾立交→...",
-     "source": "经济观察网",
-     "zh": "12月9日起华福隧道、龙西隧道施工 绕行这样走"
     },
     {
      "title": "U.S. F-16 fighter jet downed over Strait of Hormuz; pilot rescued by drone boat",
@@ -2480,6 +2400,86 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "RBC says network connectivity is AI's next big chip opportunity"
+    },
+    {
+     "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+     "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 12:00:09 GMT",
+     "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+     "source": "Financial Times",
+     "zh": "‘Warren Buffett’s town’: Omaha grieves for its local hero"
+    },
+    {
+     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+     "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+     "pubDate": "Sat, 05 Dec 2026 12:00:01 GMT",
+     "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+     "source": "CNBC",
+     "zh": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
+    },
+    {
+     "title": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统",
+     "link": "https://wallstreetcn.com/articles/3787436",
+     "pubDate": "Sat, 05 Dec 2026 19:54:06 +0800",
+     "summary": "12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。 知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。 消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈",
+     "source": "华尔街见闻",
+     "zh": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统"
+    },
+    {
+     "title": "特斯拉辅助驾驶国内开推 实测像“外国老司机刚来中国”",
+     "link": "https://finance.eastmoney.com/news/1345,202612053948437033.html",
+     "pubDate": "Sat, 05 Dec 2026 19:29:03 +0800",
+     "summary": "红星资本局12月5日消息，12月4日， 特斯拉 中国发布OTA软件更新公告，宣布 特斯拉 辅助驾驶在国内开始分批推送，首批覆盖10款车型。本次推送软件版本为2026.26.300.12及2026.14.300.5，业内普遍认为其对应海外的FSD V14。 目前， 特斯拉 中国官网已无法购买EAP（增强版自动辅助驾驶），仅保留6.4万元“特斯拉辅助驾驶套件”。特斯拉强调，该功能目前仍属于L2级组合驾驶辅助。 多位博主连夜实测，评价称“类似外国老司机来中国开车，还不熟悉本地的规则”，“仍然有很多细节要修正”。 红星资本局获悉，由于FSD入华多次跳票，大部分特斯拉车主在看到OTA公告后，并未直接开通",
+     "source": "东方财富资讯",
+     "zh": "特斯拉辅助驾驶国内开推 实测像“外国老司机刚来中国”"
+    },
+    {
+     "title": "盘后直线飙升！大涨63.76%！芯片巨头突然引爆",
+     "link": "https://finance.eastmoney.com/news/1345,202612053948436358.html",
+     "pubDate": "Sat, 05 Dec 2026 19:23:41 +0800",
+     "summary": "一则传闻引发的异动！ 北京时间12月5日，美股盘后交易时段，美国 数据中心 冷却系统制造商Modexus（摩丁制造）股价直线拉升，涨幅达63.76%。 消息面上，有外媒报道称，科技与芯片巨头三星 电子 正推进以约150亿美元收购Modexus，而后者截至周五收盘的市值为76亿美元。报道称，三星 电子 已进入收购Modexus的最后谈判阶段，交易将采用全现金结构，最早可能于下周宣布。若交易落地，将成为三星 电子 史上规模最大的并购案。此前，三星电子最大一笔收购是2017年以约80亿美元收购美国 汽车 科技企业哈曼。 Modexus总部位于美国威斯康星州拉辛，上月由Modine Manufactu",
+     "source": "东方财富资讯",
+     "zh": "盘后直线飙升！大涨63.76%！芯片巨头突然引爆"
+    },
+    {
+     "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
+     "link": "https://wallstreetcn.com/articles/3787435",
+     "pubDate": "Sat, 05 Dec 2026 19:23:39 +0800",
+     "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创\"跑赢大盘\"评级。 DeepSeek+华为：推理效率提升1.85倍 据伯恩斯坦测算，DeepSeek在华为昇腾95",
+     "source": "华尔街见闻",
+     "zh": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
+    },
+    {
+     "title": "明年，超万亿美元“股东解禁”冲击美股",
+     "link": "https://wallstreetcn.com/articles/3787434",
+     "pubDate": "Sat, 05 Dec 2026 18:53:00 +0800",
+     "summary": "随着Anthropic和SpaceX相继完成史上规模最大的IPO，美国股市正面临一场前所未有的股票供给压力测试。明年6月前后，仅这两家公司解禁的股份市值就将超过1.25万亿美元，叠加科技巨头集体从回购转向增发，美股供需格局正在发生结构性转变。 据《华尔街日报》5日报道，资管机构GMO和Acadian Asset Management的分析人士已就此发出警示。历史数据显示，IPO超额供给每增加1个百分点，未来一年的市场回报率平均下滑约4%。 股票供给的扩张并非仅来自IPO本身。以\"七巨头\"为代表的大型科技公司，过去12个月已从净回购转为净增发，合计净发行股票逾2750亿美元。这一翻转，正在从需求",
+     "source": "华尔街见闻",
+     "zh": "明年，超万亿美元“股东解禁”冲击美股"
+    },
+    {
+     "title": "11只创业板股筹码大幅集中！下周4股解禁比例超50%（附股）",
+     "link": "https://stock.eastmoney.com/news/11134,202612053948434959.html",
+     "pubDate": "Sat, 05 Dec 2026 18:40:56 +0800",
+     "summary": "下一周解禁市值超900亿元。 创业板最新筹码集中股出炉 据证券时报·数据宝统计，249只创业板股公布了11月30日股东户数，与上期（11月20日）比，股东户数下降的有76只，其中 股东户数降幅超5%的有11只 。 股东户数降幅最多的是 鸿富诚 ，截至11月30日最新股东户数为16397户，较11月20日下降12.43%，筹码集中以来该股累计上涨25.35%，累计换手率为234.38%，其间主力资金净流入2.64亿元。 其次是 国林科技 ，截至11月30日最新股东户数为25620户，较11月20日下降10.37%，筹码集中以来该股累计上涨9.10%，累计换手率为218.09%。 阿石创 最新股东",
+     "source": "东方财富资讯",
+     "zh": "11只创业板股筹码大幅集中！下周4股解禁比例超50%（附股）"
+    },
+    {
+     "title": "字节Seed：国产卡未来会为大规模训练提供关键支撑 后面会用国产卡训练更大的模型",
+     "link": "https://finance.eastmoney.com/news/1360,202612053948432795.html",
+     "pubDate": "Sat, 05 Dec 2026 18:31:31 +0800",
+     "summary": "字节跳动大模型研发团队Seed管理层朱文佳对外系统分享大模型技术思考和路线。国产卡未来会为大规模训练提供关键支撑。字节很早就在国产卡上完整跑通了预训练。2025年开源的Seed-OSS，预训练工作就是在国产卡上完成的，这个过程积累了大量经验，后面也会用国产卡训练更大的模型。 相关报道 直言“蒸馏”两大隐忧！字节跳动：首次拆解AGI战略 过去数月，字节跳动在内部反复校准自身技术身位，对外则持续传递出对“蒸馏”（指借用更强外部模型产出的数据来训练自家模型）路线的明确拒绝——字节跳动创始人张一鸣曾在Seed部门全员会上为核心团队定下硬规矩： 不得依赖蒸馏外部前沿模型来快速拉升能力 ，即便短期处于追赶",
+     "source": "东方财富资讯",
+     "zh": "字节Seed：国产卡未来会为大规模训练提供关键支撑 后面会用国产卡训练更大的模型"
+    },
+    {
+     "title": "风向变了！全球养老金巨头正在加速撤离美国资产",
+     "link": "https://wallstreetcn.com/articles/3787433",
+     "pubDate": "Sat, 05 Dec 2026 18:11:16 +0800",
+     "summary": "全球大型养老金计划正开始减持美国资产。据英国《金融时报》5日报道，Create-Research与欧洲最大资产管理公司Amundi联合发布的最新报告， 约四分之三的受访养老金机构已将最多10%的资产从美国市场转出，转向欧洲和新兴市场。 这一轮调仓的直接触发因素，是特朗普政府第二任期的内外政策、美国财政状况恶化，以及美股高度集中于少数科技巨头所带来的风险。长期以来，全球养老金约70%的资产配置在美国市场，投资者愿意为美元资产支付溢价，前提是相信美国经济将持续跑赢全球。 Amundi Asset Management首席投资官Vincent Mortier表示，即便美国中期选举结束，“到目前为止，",
+     "source": "华尔街见闻",
+     "zh": "风向变了！全球养老金巨头正在加速撤离美国资产"
     }
    ]
   },
@@ -2514,12 +2514,12 @@ window.INDUSTRY_DATA = {
      "zh": "Why can't rodents vomit?"
     },
     {
-     "title": "Use second half of headline",
+     "title": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?",
      "link": "https://www.livescience.com/technology/artificial-intelligence/ais-king-midas-problem-what-happens-when-theres-a-catastrophic-misalignment-between-human-prompts-and-ruthless-artificial-intelligence",
      "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
      "summary": "In the excerpt from God AI, author Toby Walsh considers the risk of the King Midas problem in artificial intelligence.",
      "source": "Live Science",
-     "zh": "Use second half of headline"
+     "zh": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?"
     },
     {
      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",

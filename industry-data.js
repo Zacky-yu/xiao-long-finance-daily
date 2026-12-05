@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 14:31:53",
+ "generated_at": "2026/12/5 14:52:05",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,12 +1746,36 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "无人矿卡出海遇技术适配难题，弱网工况倒逼路线调整",
-     "link": "https://www.huxiu.com/article/4911146.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 14:22:11 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：周信 不少海外矿区仅有4G公网覆盖，山体遮挡造成频繁信号断连；海外矿企也普遍不愿为无人驾驶额外承担专网、路侧设施的大额投入。在这种情况下，国内无人矿卡企业开始重新权衡单车智能与云端协同的配比。 中国无人驾驶矿卡正迎来出海窗口期，但国内自动驾驶标准化方案难以直接复用至海外，引发行业对无人矿卡技术路线的讨论。 在不久前的宝马展上，易控智驾、希迪智驾、踏歌智行等矿卡自动驾驶厂商开始针对海外矿区做单车更智能、更轻量化的自动驾驶解决方案。这与国内的车路云协同路线大不一样。 在技术路线之外，如何实现可持续的无人矿卡规模化商业运营，也需要各企业不断探索。目前，无人矿",
-     "source": "虎嗅",
-     "zh": "无人矿卡出海遇技术适配难题，弱网工况倒逼路线调整"
+     "title": "墨西哥近岸外包客户对本地化素材接受度差，是内容问题还是渠道问题？",
+     "link": "https://www.baijing.cn/question/639184",
+     "pubDate": "Sat, 05 Dec 2026 06:41:54 +0000",
+     "summary": "我们做工业零部件B2B出海，去年跟着近岸外包趋势在墨西哥蒙特雷设了3人本地小组，主攻汽车和家电代工厂客户。团队月投放预算约1.5万美元，主要走LinkedIn和当地行业展会引流，落地页和案例视频都做了西语翻译。但跑了四个月发现：同样是产品介绍视频，巴西客户看完能留资，墨西哥客户完播率只有18%，表单转化率0.6%，远低于巴西的2.1%。我们已经试过换本地配音、加客户工厂实拍、把技术参数前置，效果都不明显。现在卡在判断不了到底是素材本身不符合墨西哥采购习惯，还是LinkedIn在当地工业圈触达效率本来就低。想直接问：判断素材问题还是渠道问题，你们一般看哪几个先行指标？",
+     "source": "白鲸出海",
+     "zh": "墨西哥近岸外包客户对本地化素材接受度差，是内容问题还是渠道问题？"
+    },
+    {
+     "title": "TikTok Shop 巴西站达人佣金给到 18%，为什么本地达人还是不愿接葡语素材？",
+     "link": "https://www.baijing.cn/question/639183",
+     "pubDate": "Sat, 05 Dec 2026 06:35:48 +0000",
+     "summary": "我们做美妆个护，巴西站刚起量两个月，团队 6 人，月达人预算约 1.5 万美元。给本地中腰部达人开 18% 佣金加固定坑位费，样品也寄了，但接受率只有两成左右。复盘发现一个明显卡点：我们提供的素材是英文脚本直译成葡语，达人反馈“像广告片不像 TikTok”，完播率比他们自己拍的日常口播低近一半，转化也差。已经试过找本地翻译改文案、换成巴西葡语配音，效果仍不理想，感觉问题不只是语言，而是素材节奏和表达方式跟本地内容生态不匹配。现在卡在要不要放弃统一素材模板、改用达人原生拍摄加轻度脚本引导。想直接问：在巴西站，佣金之外你们判断一个达人值不值得长期合作，最先看的是素材自主度还是历史带货数据？",
+     "source": "白鲸出海",
+     "zh": "TikTok Shop 巴西站达人佣金给到 18%，为什么本地达人还是不愿接葡语素材？"
+    },
+    {
+     "title": "Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May (New York Times)",
+     "link": "https://www.techmeme.com/261205/p3#a261205p3",
+     "pubDate": "Sat, 05 Dec 2026 01:30:01 -0500",
+     "summary": "New York Times : Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May &nbsp; &mdash;&nbsp; In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese",
+     "source": "Techmeme",
+     "zh": "Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May (New York Times)"
+    },
+    {
+     "title": "沙特直播时段排班扛不住，女性主播人力和合规怎么配？",
+     "link": "https://www.baijing.cn/question/639182",
+     "pubDate": "Sat, 05 Dec 2026 06:28:46 +0000",
+     "summary": "TikTok Shop 沙特站做美妆个护，起量阶段，团队 6 人，其中能出镜的女性主播只有 2 位。沙特本地直播黄金时段集中在晚间 21:00 到凌晨 1:00，我们按这个排了每周 5 场、每场 3 小时，结果两位主播连轴转了三周，第 4 周开始单场在线人数从 800 掉到 300 多，转化率也从 2.1% 滑到 0.9%。试过找本地女性兼职主播，但符合平台出镜要求、又能讲清楚产品成分的人很难招，培训周期至少两周。现在卡在排期上：要么减场次保质量，要么加人但人力成本会吃掉利润。想问的是，在这种时段集中、女性主播供给又窄的市场，你们是按什么标准定主播人效和场次上限的？",
+     "source": "白鲸出海",
+     "zh": "沙特直播时段排班扛不住，女性主播人力和合规怎么配？"
     },
     {
      "title": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)",
@@ -1760,14 +1784,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lynn Doan / Bloomberg : Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 &nbsp; &mdash;&nbsp; The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Exec",
      "source": "Techmeme",
      "zh": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)"
-    },
-    {
-     "title": "800万年薪难招人、一名患者15万美元：中国药企闯关全球试验",
-     "link": "https://www.huxiu.com/article/4911145.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 14:19:15 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：张英 刘晓诺 800万元年薪在海外招不到首席医学官，一个患者需投入15万—20万美元，两次失败就可能让现金流断裂……中国药企在人才储备、资金实力、管理思维和跨文化协作等方面，都面临挑战。 2026年10月至今，艾力斯（688578.SH）、映恩生物（09606.HK）、康方生物（09926.HK）等中国明星药企都因全球临床试验进展，出现股价巨震。 中国创新药行业已走过两大“命运时刻”：2018年至2021年融资热，资本密集涌入，推动行业快速扩张；2023年至今药物授权（BD）热，中国创新药通过对外授权不断获得外部验证。 如今，中国药企的全球化进程开始面",
-     "source": "虎嗅",
-     "zh": "800万年薪难招人、一名患者15万美元：中国药企闯关全球试验"
     },
     {
      "title": "美国站品牌备案刚过就触发二审，本地化素材会不会成为审核减分项？",
@@ -1794,14 +1810,6 @@ window.INDUSTRY_DATA = {
      "zh": "巴西独立站接了Pix，为什么投放CPA反而涨了？"
     },
     {
-     "title": "年轻人自认“蟑螂”，映出印度一代“备考无产阶级”的死局",
-     "link": "https://www.huxiu.com/article/4911144.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 14:09:12 +0800",
-     "summary": "本文来自微信公众号： 文化纵横 ，编辑：王尧池，作者：王静 【导读】在2026年5月的一次庭审中，印度首席大法官坎特将部分没有工作的年轻人比作“蟑螂”和“寄生虫”。这番言论激怒了许多印度青年。有人在社交平台上发问：“如果所有蟑螂联合起来呢？”并顺水推舟地建立起“蟑螂人民党”的网站和社交媒体账号，旨在代表“那些被体制忘记统计的人”。此后，随着7月印度全国医学入学考试泄题、10月首席选举专员涉嫌操纵选举等事件接连发生，这场运动进一步演变为全国性的抗议浪潮。 本文作者指出，蟑螂人民党运动虽由大规模考试作弊引起，其根源在于印度新自由主义加速期资本积累体制所面临的再生产困境。2014年莫迪政府上台后，印",
-     "source": "虎嗅",
-     "zh": "年轻人自认“蟑螂”，映出印度一代“备考无产阶级”的死局"
-    },
-    {
      "title": "张雪机车新工厂正式动工，达产后预计年产摩托车 50 万辆、年产值突破百亿元",
      "link": "https://www.ithome.com/1/037/391.htm",
      "pubDate": "Sat, 05 Dec 2026 06:07:53 GMT",
@@ -1816,14 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 5 日消息，全球 AI 芯片龙头英伟达昨日（12 月 4 日）向美国证券交易委员会（SEC）提交 12b‑25 延期通知， 无法按时交出 2027 财年第三财季（2026 年 7 月 27 日到 2026 年 10 月 25 日）财报（10‑Q）。 这份看似只是“财报交晚了”的官方文件，撕开了这家万亿 AI 巨头的多重危机：董事会独立调查 CEO 黄仁勋、 公司官宣财务内控出现重大缺陷 、出口管制合规被重新核查，甚至直接宣布过去几份财报的内控审计结论失效。 根据延期通知内容，英伟达董事会已于 11 月 8 日对黄仁勋展开独立外部调查，本次调查由董事会独立董事聘请外部律师主导",
      "source": "IT之家",
      "zh": "英伟达推迟提交季报：董事会正彻查黄仁勋，财务内控触发美股最严重“重大缺陷”级"
-    },
-    {
-     "title": "他写了无数硬核畅销书，但最爱的是观鸟│ 专访贾雷德·戴蒙德",
-     "link": "https://www.huxiu.com/article/4911143.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 14:02:11 +0800",
-     "summary": "本文来自微信公众号： 新周刊 ，作者：朱人奉，编辑：詹腾宇，原文标题：《他写了无数硬核畅销书，但最爱的是观鸟 │ 专访贾雷德·戴蒙德》 贾雷德·戴蒙德有很多身份，如生理学家、演化生物学家、生物地理学家、环境史学家、科普作家等，横跨多个学科领域。他研究枪炮、病菌、钢铁、人类、国家、君王等背后的宏大历史，更深深沉迷于鸟类。可以说，先有观鸟者戴蒙德，才有大学者戴蒙德。 今年89岁的贾雷德·戴蒙德出了本新书，初看上去，老爷子又跨界了。 这位闻名世界的演化生物学家、历史学家和作家，写了一本题为《财阀、先知、主帅与君王》的作品，讨论政治首脑、生物学家、商业巨子、宗教先知和体育主帅的成与败。 因为他横跨的学",
-     "source": "虎嗅",
-     "zh": "他写了无数硬核畅销书，但最爱的是观鸟│ 专访贾雷德·戴蒙德"
     },
     {
      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
@@ -1842,36 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "安克 160W 六合一胶囊桌面充电站发售：4C + 2A、屏幕提供时钟功能，534 元"
     },
     {
-     "title": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？",
-     "link": "https://www.huxiu.com/article/4911139.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 13:58:35 +0800",
-     "summary": "本文来自微信公众号： 反熵 ，作者：司马大大 当全球众多卫星互联网运营商还在为每一颗卫星的成功入轨而庆祝时，马斯克已经准备主动淘汰近千颗在轨卫星。 12月1日，SpaceX旗下星链（Starlink）宣布，由于提高了内部安全标准，计划对约1000颗卫星实施受控离轨，使其在重返大气层的过程中烧毁。这相当于目前星链在轨卫星总量的近十分之一。 就在几天前，美国联邦通信委员会（FCC）附条件批准SpaceX部署最多100万颗太空算力卫星，用于建设名为Starmind（星脑）的太空数据中心星座。 相比百万颗卫星的扩张计划，这次主动退役或许更值得星链的竞争对手警惕。扩张体现了一个星座的规模雄心，敢于主动淘",
-     "source": "虎嗅",
-     "zh": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？"
-    },
-    {
-     "title": "用了AI 之后，我变得不幸福了",
-     "link": "https://www.huxiu.com/article/4911142.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 13:58:05 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《用了 AI 之后，我变得不幸福了》 AI越来越强了，但年轻人对自己的能力，却越来越没有信心了。 我确实怀念自己写代码的日子，但现在已经没有回头路了，历史的车轮就是这样滚滚向前的。 这句话来自一位普通的Claude用户。在Anthropic最新发布的《幸福感与AI使用》研究报告里，研究员给这句话打上了一个「认命感」的标签，表示不那么幸福。 图｜https://www.anthropic.com/research/wellbeing-ai-use 今年三月，Anthropic邀请了约2000名Claude用户，用自家的AI访谈工",
-     "source": "虎嗅",
-     "zh": "用了AI 之后，我变得不幸福了"
-    },
-    {
      "title": "巴西游戏接入Pix后回款要T+3，本地支付渠道该怎么选？",
      "link": "https://www.baijing.cn/question/639179",
      "pubDate": "Sat, 05 Dec 2026 05:48:53 +0000",
      "summary": "我们做休闲手游，拉美区刚起量，巴西占七成流水，团队8人。上个月接了Pix和Boleto，Pix回款T+3还算能接受，Boleto要T+7到T+10，墨西哥OXXO线下付款的回款周期更长，现金流压得难受。现在纠结的是：巴西本地支付渠道是继续用聚合服务商，还是直连Pix走银行通道？直连听说结算更快但对接和维护成本高，我们没本地主体。想请有巴西游戏支付落地经验的朋友给个判断标准：月流水到什么量级、团队配几个人，才值得从聚合切直连？",
      "source": "白鲸出海",
      "zh": "巴西游戏接入Pix后回款要T+3，本地支付渠道该怎么选？"
-    },
-    {
-     "title": "Pipedream Cybersecurity Incident",
-     "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
-     "pubDate": "Sat, 05 Dec 2026 05:43:42 +0000",
-     "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 4 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Pipedream Cybersecurity Incident"
     },
     {
      "title": "253 页闭门问询笔录公开：英伟达黄仁勋说了 138 次“我不记得了”、122 次“我不知道”",
@@ -1890,52 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国纽约通过法规，2029 年起禁止“三级电动自行车”上路"
     },
     {
-     "title": "Shopee 越南本土店审核卡了 11 天，3 人小队该不该先转泰国站？",
-     "link": "https://www.baijing.cn/question/639178",
-     "pubDate": "Sat, 05 Dec 2026 05:25:53 +0000",
-     "summary": "团队 3 人，主做家居收纳，越南本土店资料 6 月 18 日提交，营业执照和法人身份证一次过，卡在仓库地址核验，后台状态停在「待审核」已 11 天，招商经理只回复让等。原本排期是 7 月第一周上架 40 个 SKU、月中开广告，现在人手全压在越南站等审核，泰国站的本土店资料还没动。试过补交仓库租赁合同、换对公账户重新提交，都没推进。想问：越南本土店仓库核验一般要多久，是该继续等还是先把一个人调去做泰国站？",
-     "source": "白鲸出海",
-     "zh": "Shopee 越南本土店审核卡了 11 天，3 人小队该不该先转泰国站？"
-    },
-    {
      "title": "飞傲 BTR19 便携蓝牙解码耳机功率放大器发售：高通 QCC5181 芯片 + 双 ES9027SPRO DAC，1999 元",
      "link": "https://www.ithome.com/1/037/384.htm",
      "pubDate": "Sat, 05 Dec 2026 05:11:33 GMT",
      "summary": "IT之家 12 月 5 日消息，飞傲现已在京东上架 BTR19 便携蓝牙解码耳机功率放大器，该产品采用高通 QCC5181 蓝牙芯片，提供 500mW 单端输出与 1600mW 平衡输出， 定价为 1999 元 。 该机整体尺寸为 51.4 x 93.3 x 18.3mm，机身采用铝合金材质，搭配玻纤后盖，线条硬朗。正面设有 1.28 英寸圆形触摸屏与实体旋钮、拨动开关及音频接口，内置高强度磁铁并附带磁吸皮套，同时具备重力感应传感器以支持屏幕自动旋转。 该机搭载高通 QCC5181 蓝牙芯片与双核 DSP SPV5068，支持 LDAC、aptX Lossless、LC3、LHDC V5 等蓝",
      "source": "IT之家",
      "zh": "飞傲 BTR19 便携蓝牙解码耳机功率放大器发售：高通 QCC5181 芯片 + 双 ES9027SPRO DAC，1999 元"
-    },
-    {
-     "title": "德国独立站红人素材直接翻译投放，转化率为什么掉了一半？",
-     "link": "https://www.baijing.cn/question/639177",
-     "pubDate": "Sat, 05 Dec 2026 05:02:41 +0000",
-     "summary": "我们做德国独立站家居品类，起量阶段，5人小团队，月投放预算约1.5万欧。红人合作素材是英语拍摄后直接德语字幕翻译，结果德国站红人引流落地页转化率只有1.2%，比英国站同素材低近一半，法国和西班牙也各有差异。已经试过换本地德语配音、调整字幕文案，但转化没明显起色，卡在判断到底是素材表达方式问题还是红人类型不匹配。想直接问：德国市场红人素材本地化，优先改拍摄脚本还是优先换本地红人？",
-     "source": "白鲸出海",
-     "zh": "德国独立站红人素材直接翻译投放，转化率为什么掉了一半？"
-    },
-    {
-     "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-     "link": "https://bspicesim.com/",
-     "pubDate": "Sat, 05 Dec 2026 04:52:49 +0000",
-     "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 17 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "BetterSPICE is a free, open-source SPICE circuit simulator"
-    },
-    {
-     "title": "澳新市场备货周转被尾程时效拖住，海外仓压货三个月该不该改小批量多频次？",
-     "link": "https://www.baijing.cn/question/639176",
-     "pubDate": "Sat, 05 Dec 2026 04:41:27 +0000",
-     "summary": "去年Q4把一批户外储能配件铺到悉尼第三方海外仓，想着澳洲本地发货能把妥投压到3天内，结果实际尾程平均5.2天，墨尔本偏远区甚至到8天。货值约40万人民币，原本预期60天周转，现在实际压了95天，回款周期从平台结算T+14被拖成实际近70天。试过改走澳洲邮政eParcel和一家本地3PL比价，运费降了12%但时效没改善；也试过把部分SKU转空运补货，单件成本涨了18块，毛利直接吃掉一半。现在卡在要不要放弃整柜备货、改成小批量多频次从国内直发，但又怕澳新海运舱位不稳导致断货。按你们实操，澳新海外仓的备货深度和补货频次怎么定才不至于把现金压死？",
-     "source": "白鲸出海",
-     "zh": "澳新市场备货周转被尾程时效拖住，海外仓压货三个月该不该改小批量多频次？"
-    },
-    {
-     "title": "What broke when I enabled PQC for Git and SSH",
-     "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-     "pubDate": "Sat, 05 Dec 2026 04:34:53 +0000",
-     "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 34 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "What broke when I enabled PQC for Git and SSH"
     },
     {
      "title": "时代悲歌？月活连涨三个季度，QQ为何还是活成了“贴吧”",
@@ -1962,14 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人"
     },
     {
-     "title": "每日图表：Royalty Pharma独特的商业模式蕴含巨大上行空间",
-     "link": "https://www.tmtpost.com/8229976.html",
-     "pubDate": "Sat, 05 Dec 2026 10:54:28 +0800",
-     "summary": "Royalty Pharma 的股价有望在 2027 年第一季度末达到 85 美元，这意味着还有 18% 的上涨空间。",
-     "source": "钛媒体",
-     "zh": "每日图表：Royalty Pharma独特的商业模式蕴含巨大上行空间"
-    },
-    {
      "title": "Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch)",
      "link": "https://www.techmeme.com/261204/p49#a261204p49",
      "pubDate": "Fri, 04 Dec 2026 21:40:00 -0500",
@@ -1978,12 +1906,84 @@ window.INDUSTRY_DATA = {
      "zh": "Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch)"
     },
     {
-     "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
-     "link": "https://www.triplebit.org/blog/pqc-2026-caddy/",
-     "pubDate": "Sat, 05 Dec 2026 02:33:21 +0000",
-     "summary": "Article URL: https://www.triplebit.org/blog/pqc-2026-caddy/ Comments URL: https://news.ycombinator.com/item?id=50769564 Points: 9 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert"
+     "title": "Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president (Alicia Diaz/Bloomberg)",
+     "link": "https://www.techmeme.com/261204/p48#a261204p48",
+     "pubDate": "Fri, 04 Dec 2026 21:30:01 -0500",
+     "summary": "Alicia Diaz / Bloomberg : Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president &nbsp; &mdash;&nbsp; Nvidia Corp. Chief Executive Officer Jensen Huang told lawmakers that Commerce Secretary Howard Lutnic",
+     "source": "Techmeme",
+     "zh": "Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president (Alicia Diaz/Bloomberg)"
+    },
+    {
+     "title": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 (Abner Li/9to5Google)",
+     "link": "https://www.techmeme.com/261204/p47#a261204p47",
+     "pubDate": "Fri, 04 Dec 2026 21:06:04 -0500",
+     "summary": "Abner Li / 9to5Google : Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 &nbsp; &mdash;&nbsp; With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google to",
+     "source": "Techmeme",
+     "zh": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 (Abner Li/9to5Google)"
+    },
+    {
+     "title": "Edge AI Daily 早报（12月5日）",
+     "link": "https://www.tmtpost.com/8229909.html",
+     "pubDate": "Sat, 05 Dec 2026 09:07:41 +0800",
+     "summary": "谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；英伟达出口合规受参议院审查。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月5日）"
+    },
+    {
+     "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+     "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+     "pubDate": "Fri, 04 Dec 2026 22:52:03 +0000",
+     "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+     "source": "Ars Technica",
+     "zh": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent"
+    },
+    {
+     "title": "Yo is back to remind us of a time when the internet was fun",
+     "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+     "pubDate": "Fri, 04 Dec 2026 22:22:13 +0000",
+     "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+     "source": "TechCrunch",
+     "zh": "Yo is back to remind us of a time when the internet was fun"
+    },
+    {
+     "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+     "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+     "pubDate": "Fri, 04 Dec 2026 22:14:15 +0000",
+     "summary": "LA used 100+ people and 2 helicopters in search for man.",
+     "source": "Ars Technica",
+     "zh": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt"
+    },
+    {
+     "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+     "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+     "pubDate": "Fri, 04 Dec 2026 21:12:07 +0000",
+     "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+     "source": "Ars Technica",
+     "zh": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing"
+    },
+    {
+     "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+     "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+     "pubDate": "Fri, 04 Dec 2026 20:51:06 +0000",
+     "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+     "source": "TechCrunch",
+     "zh": "India gives global startup investors a clearer tax playbook after Tiger Global setback"
+    },
+    {
+     "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+     "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "pubDate": "Fri, 04 Dec 2026 20:37:49 +0000",
+     "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+     "source": "Ars Technica",
+     "zh": "Robo-soldier startup imploding after co-founder firing, missed payrolls"
+    },
+    {
+     "title": "Chrome will stop trusting popular HTTPS certificates in March",
+     "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "pubDate": "Fri, 04 Dec 2026 20:09:20 +0000",
+     "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+     "source": "Ars Technica",
+     "zh": "Chrome will stop trusting popular HTTPS certificates in March"
     }
    ]
   },
@@ -2242,6 +2242,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "中国SAF突遭欧盟反倾销调查 背后是新兴产业市场争夺",
+     "link": "https://finance.eastmoney.com/news/1355,202612053948415812.html",
+     "pubDate": "Sat, 05 Dec 2026 14:41:09 +0800",
+     "summary": "欧洲市场正在成为中国可持续航空燃料(SAF)出口增长的重要目的地，但这条快速打开的海外市场通道，突遇贸易壁垒。 近日，欧盟委员会发布公告， 正式启动对原产于中国和新加坡的SAF反倾销调查 。此次调查由欧洲生物柴油委员会（EBB）于10月15日代表欧盟产业提出，调查期为2025年7月至2026年6月。 根据公告，调查原则上将在1年内完成，最长不超过14个月，临时反倾销措施最迟可能在立案后8个月内实施。 欧洲市场需求增长，中国SAF出口快速放量 SAF被视为航空业实现减排的重要路径之一。与传统石油集航空燃料不同，SAF主要利用废弃食用油、动植物废油脂等可再生原料，以降低航空燃料全生命周期的碳排放。",
+     "source": "东方财富股票",
+     "zh": "中国SAF突遭欧盟反倾销调查 背后是新兴产业市场争夺"
+    },
+    {
+     "title": "北交所打新资金放量远超过往两年，网上冻资71万亿，谁是主力？",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948415738.html",
+     "pubDate": "Sat, 05 Dec 2026 14:33:00 +0800",
+     "summary": "财联社12月5日讯（记者赵昕睿） 北交所新股网上申购持续升温，普通投资者参与热情进一步抬升。 Wind数据显示，2026年以来，北交所已有72只新股上市，普通投资者网上冻结资金合计达 71.18万亿元 ，不仅远超2025年全年的16.77万亿元和2024年全年的5.21万亿元，也超过前两年冻资总额之和。 北交所打新热度为何攀升？ 综合 业内人士分析，新股供给扩容、全额现金申购与比例配售机制，以及一二级价差带来的赚钱效应，共同提升了资金参与意愿。其中，制度设计降低了申购门槛，并提高了获配结果的可预期性；新股供给扩容及行业结构与当前市场主线契合，则进一步放大了申购热度。 北交所打新资金积极涌入，今",
+     "source": "东方财富股票",
+     "zh": "北交所打新资金放量远超过往两年，网上冻资71万亿，谁是主力？"
+    },
+    {
+     "title": "单日9张罚单，券商营业部负责人犯出多项错，套取业绩提成、虚假报销都有了",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948415637.html",
+     "pubDate": "Sat, 05 Dec 2026 14:33:00 +0800",
+     "summary": "财联社12月5日讯 （记者高艳云） 监管对券商廉洁从业的穿透式检查正深入一线。 12月4日，陕西、浙江两地证监局集中披露9张罚单，涉及 财通证券 、开源证券及 第一创业 证券。 财通证券 一日连收三张警示函。除公司主体外，曾在 财通证券 温岭泽国泽牧路证券营业部从业的陈海群，以及在公司负责任职管理工作的部门负责人马笑渊，均被浙江证监局采取出具警示函措施。 开源证券收到4张罚单。曾在开源证券西安西大街证券营业部担任证券经纪人的谢丹、李丹、谢海东，以及时任营业部负责人王冠楠，被陕西证监局采取出具警示函措施；曾在该营业部担任市场总监的阎瑞超，以及该营业部本身，被采取监管谈话措施。 第一创业 证券收到",
+     "source": "东方财富股票",
+     "zh": "单日9张罚单，券商营业部负责人犯出多项错，套取业绩提成、虚假报销都有了"
+    },
+    {
+     "title": "超话车｜特斯拉辅助驾驶国内推送：一次常规OTA，并非自动驾驶落地",
+     "link": "https://finance.eastmoney.com/news/11262,202612053948415480.html",
+     "pubDate": "Sat, 05 Dec 2026 14:31:48 +0800",
+     "summary": "12月4日， 特斯拉 相关辅助驾驶功能完成国内审批，并通过OTA正式向用户推送，首批涉及10款车型。在此之前，网络上围绕所谓“FSD入华”已经有大量讨论，一些人将其解读为自动驾驶落地，放大了功能预期。回归事件本身， 这只是一次经过监管审批的常规OTA功能升级 ，全部功能归属辅助驾驶范畴， 并非完全脱离人为控制的自动驾驶 。 想要读懂这次OTA，先要拨开概念混淆带来的误区。今年5月底， 特斯拉 已经在国内调整功能名称，统一采用“ 特斯拉 辅助驾驶”，用更名的方式修正容易误导公众的表述。即便如此，“FSD入华”的叫法依旧在网上流传，潜移默化地让大家误以为自动驾驶已经到来。 依据GB/T 40429",
+     "source": "东方财富股票",
+     "zh": "超话车｜特斯拉辅助驾驶国内推送：一次常规OTA，并非自动驾驶落地"
+    },
+    {
+     "title": "从价格战转向技术博弈！晶澳诉隆基、晶科起诉通威，光伏专利战再度开打",
+     "link": "https://finance.eastmoney.com/news/11134,202612053948415587.html",
+     "pubDate": "Sat, 05 Dec 2026 14:29:38 +0800",
+     "summary": "维系了近一年的行业“专利静默期”正式宣告结束，中国光伏龙头企业之间的新一轮专利战火再度在欧洲统一专利法院（UPC）点燃。 12月1日，欧洲统一专利法院慕尼黑地方分院公开了一起光伏专利侵权诉讼：上海晶科绿能企业管理有限公司、浙江 晶科能源 有限公司起诉 通威股份 、通威 太阳能 （德国）有限公司及德国经销商SEC SolarEnergyConsult Energiesysteme GmbH，涉案专利为 EP4372829 “ 太阳能 电池 、其制造方法及光伏组件”。 10月12日， 晶澳科技 西班牙子公司JA Solar Energy Spain SL已向UPC杜塞尔多夫地方分院提出临时措施申请",
+     "source": "东方财富股票",
+     "zh": "从价格战转向技术博弈！晶澳诉隆基、晶科起诉通威，光伏专利战再度开打"
+    },
+    {
+     "title": "伊朗称击落美军F-16战机",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948415277.html",
+     "pubDate": "Sat, 05 Dec 2026 14:29:19 +0800",
+     "summary": "据伊朗媒体5日报道，伊朗军方称击落一架美军F-16战机。 据美国媒体4日报道，美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "伊朗称击落美军F-16战机"
+    },
+    {
      "title": "海外卖出7万辆后回国上市，比亚迪鲨鱼能否撬动皮卡市场“一超多强”格局？",
      "link": "http://www.eeo.com.cn/2026/1205/1114387.shtml",
      "pubDate": "Sat, 05 Dec 2026 14:23:50 +0800",
@@ -2258,44 +2306,12 @@ window.INDUSTRY_DATA = {
      "zh": "西总布的老院子，来了新邻居"
     },
     {
-     "title": "上海市经济信息化委调研张江人工智能小镇",
-     "link": "https://finance.eastmoney.com/news/1360,202612053948411085.html",
-     "pubDate": "Sat, 05 Dec 2026 13:52:00 +0800",
-     "summary": "据上海经信委消息，12月4日，上海市经济信息化委副主任潘焱赴张江 人工智能 小镇调研，实地了解张江 人工智能 小镇生态建设和入驻企业发展情况，加强企业服务。 座谈会上，张江 人工智能 创新小镇生态服务公司介绍了小镇整体建设情况、入驻企业及生态活动。高瓴资本介绍了联动投资与生态建设的创新服务模式。影眸科技、芯星元、光年触达等企业先后介绍了自身业务及公司发展情况，在张江人工智能小镇发展的案例故事。 下一步，上海市经济信息化委将持续推动模型、算力、语料向相关行业企业开放共享，推动更多人工智能技术场景应用，打造人工智能产业生态高地。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "上海市经济信息化委调研张江人工智能小镇"
-    },
-    {
-     "title": "瑞银中国杨德行: 国际投资者对中国资产的关注持续升温 科技、先进制造业等值得长期关注",
-     "link": "https://finance.eastmoney.com/news/1352,202612053948410637.html",
-     "pubDate": "Sat, 05 Dec 2026 13:47:55 +0800",
-     "summary": "瑞士 银行 （中国）有限公司(简称“瑞银中国”）行长杨德行今日在第11届新金融论坛上表示，投资中国正在从“是否配置”转向“如何精准配置”，国际投资者对中国资产的关注持续升温，全球投资者正从依赖单一市场、币种或资产类别，转向更均衡的全球组合。 他表示，中国的独特优势在于能把技术创新转化为实际应用，并借助深厚的产业基础实现规模化发展。值得长期关注的包括科技、先进制造业和具有全球竞争力的产业。 具体来看， 人工智能 产业链的自主创新、中国企业的全球化以及 供给侧 统一大市场 建设中的结构性机会，都是值得研究的方向。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "瑞银中国杨德行: 国际投资者对中国资产的关注持续升温 科技、先进制造业等值得长期关注"
-    },
-    {
-     "title": "11月份中国仓储指数为51.4%，时隔三个月重回扩张区间",
-     "link": "https://finance.eastmoney.com/news/11219,202612053948410366.html",
-     "pubDate": "Sat, 05 Dec 2026 13:37:45 +0800",
-     "summary": "据中国 物流 与采购联合会12月5日消息， 中国 物流 与采购联合会和中储发展股份有限公司联合调查的中国仓储指数，2026年11月份为51.4%，较上月回升1.6个百分点，时隔三个月重回扩张区间。 业务量指数、延伸业务量指数、设施利用率指数、平均库存周转次数指数、期末库存指数、企业员工指数等主要分项指数均有不同程度回升，显示受电商促销活动和年底赶工等因素带动，仓储业务活动明显活跃，商品周转效率提高，库存水平企稳回升，前期下行压力得到明显缓解，行业运行企稳向好。 仓储需求明显回升，设施利用率提高。 11月， 业务量指数为53% ，较上月回升3个百分点，升至扩张区间。分品种来看，电商促销带动消费需",
-     "source": "东方财富股票",
-     "zh": "11月份中国仓储指数为51.4%，时隔三个月重回扩张区间"
-    },
-    {
-     "title": "直言“蒸馏”两大隐忧！字节跳动：首次拆解AGI战略",
-     "link": "https://finance.eastmoney.com/news/1416,202612053948410870.html",
-     "pubDate": "Sat, 05 Dec 2026 13:36:11 +0800",
-     "summary": "过去数月，字节跳动在内部反复校准自身技术身位，对外则持续传递出对“蒸馏”（指借用更强外部模型产出的数据来训练自家模型）路线的明确拒绝——字节跳动创始人张一鸣曾在Seed部门全员会上为核心团队定下硬规矩： 不得依赖蒸馏外部前沿模型来快速拉升能力 ，即便短期处于追赶位置，也要“为长期目标牺牲一部分短期收益”。 12月4日，字节跳动公开了前一日在“2026字节跳动奖学金颁奖典礼”现场，字节跳动大模型后训练相关负责人朱文佳的分享，首次向外界系统拆解了这一战略抉择。 分享中，朱文佳坦言字节与海外顶尖实验室仍存在显著差距，明确放弃蒸馏这条短期见效的捷径，将 架构创新提效、全链路自研与持续推进Scaling",
-     "source": "东方财富股票",
-     "zh": "直言“蒸馏”两大隐忧！字节跳动：首次拆解AGI战略"
-    },
-    {
-     "title": "雷电微力一笔合同价格下调，预计减少净利润1673万元，公司前三季度陷亏损",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948410421.html",
-     "pubDate": "Sat, 05 Dec 2026 13:36:00 +0800",
-     "summary": "12月4日，成都 雷电微力 科技股份有限公司（301050.SZ，以下简称 雷电微力 ）披露《关于某产品合同价款调整的公告》。 公告显示， 公司近期与某客户签署合同补充协议，约定对以前年度签订的某产品相关销售合同价格予以调整，调减价款总额3405.63万元。根据企业会计准则，公司需对已确认的营业收入在本年度进行调整，经财务部门测算，本次调整预计调减公司当期营业收入3013.83万元，调减应收账款3405.63万元，影响当期净利润-1673.07万元。 雷电微力 提示，上述数据为公司财务部门基于现有信息作出的初步测算，未经会计师事务所审计，最终影响金额以公司正式披露的2026年年度报告为准。 公",
-     "source": "东方财富股票",
-     "zh": "雷电微力一笔合同价格下调，预计减少净利润1673万元，公司前三季度陷亏损"
+     "title": "China has the world’s highest carbon emissions. It’s also the world&apos;s biggest exporter of green technology — by miles",
+     "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+     "pubDate": "Sat, 05 Dec 2026 06:00:01 GMT",
+     "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+     "source": "CNBC",
+     "zh": "China has the world’s highest carbon emissions. It’s also the world&apos;s biggest exporter of green technology — by miles"
     },
     {
      "title": "P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？",
@@ -2310,7 +2326,7 @@ window.INDUSTRY_DATA = {
      "link": "https://stock.eastmoney.com/news/11219,202612053948409874.html",
      "pubDate": "Sat, 05 Dec 2026 13:32:02 +0800",
      "summary": "今年的东南亚集运市场，“ 旺 ”得很不寻常。 一位江苏的货代人士告诉财联社记者，“从八、九月份到现在，运价一直处于很高的水平，太反常了。当前进入了传统旺季阶段，再度支撑运价维持高位水平。” 财联社记者从货代 物流 公司方面进一步获悉，目前东南亚市场多条航线爆舱，包括华南至越南胡志明、马来西亚巴生、菲律宾马尼拉等，区域集运市场运费处于较高水平。 运去哪相关负责人告诉财联社记者，本轮爆舱除了传统旺季来临之外，还有诸多驱动因素。需求端， 美国关税政策之下，中国制造商将原料、半成品运往东南亚加工组装再出口，推高中国至东南亚的短程海运需求 ；供给端， 近两年新交付的集装箱船以远洋航线大型船舶为主，近洋 ",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "旺季超长待机！东南亚集运反常旺势延续数月 近洋班轮公司加码布局"
     },
     {
@@ -2320,6 +2336,30 @@ window.INDUSTRY_DATA = {
      "summary": "南方财经21世纪经济报道记者 郑青亭 北京报道 世界经济论坛4日发布消息说，其理事会当日投票一致决定，由现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。 世界经济论坛在官方通报中说，拉加德将于2027年3月下半月履新，具体日期尚待确定，并须经欧洲央行道德委员会评估及符合欧洲央行相关程序。此次投票依照论坛《章程》和《规章》进行。 通报说，拉加德在国际公共服务、经济与金融领导层...",
      "source": "经济观察网",
      "zh": "从IMF总裁到欧央行行长，拉加德再添新身份"
+    },
+    {
+     "title": "特朗普宣布华尔兹出任白宫新闻秘书：他始终将美国置于首位",
+     "link": "https://finance.eastmoney.com/news/1959,202612053948408733.html",
+     "pubDate": "Sat, 05 Dec 2026 13:25:00 +0800",
+     "summary": "美国总统特朗普4日宣布，美国常驻联合国代表 迈克尔·华尔兹将出任白宫新闻秘书 。 特朗普表示：“他削减了联合国预算数十亿美元，在世界舞台上取得了令人瞩目的成功，并始终将美国置于首位！迈克在各个层面都表现卓越，我坚信他将继卡罗琳·莱维特及其他杰出人士之后，成为一位真正伟大的新闻秘书。” 华尔兹现年52岁，军人出身，曾任国会众议员，是特朗普去年1月第二次出任总统以来的首个国家安全事务助理， 因卷入“群聊门”泄密事件，备受争议 。特朗普同年5月1日在社交媒体上宣布，提名华尔兹为美国常驻联合国代表，国家安全事务助理一职由国务卿鲁比奥代理。 去年3月24日，美国《 大西洋 》月刊总编辑杰弗里·戈德堡发文",
+     "source": "东方财富资讯",
+     "zh": "特朗普宣布华尔兹出任白宫新闻秘书：他始终将美国置于首位"
+    },
+    {
+     "title": "脑机接口手术重大进展！行业成果转化加速 多家上市公司透露布局情况",
+     "link": "https://stock.eastmoney.com/news/11134,202612053948408232.html",
+     "pubDate": "Sat, 05 Dec 2026 13:21:37 +0800",
+     "summary": "中国 脑机接口 的成果转化正在加速。 脑机接口 临床应用持续落地 脑机接口 （BCI）是大脑与外部设备之间的直接信息交互通路，作为生命科学和信息科学融合发展的前沿未来产业，是加快形成新质生产力、高水平赋能 新型工业化 的重要赛道。业内普遍将2026年视作脑机接口的“商业化元年”。 今年以来，国内脑机接口临床转化持续提速。 据中国科学报，日前，在华中科技大学附属同济 医院 ，一根“细若发丝”的国产电极送入董先生（化名）的大脑深部。这是由同济 医院 脑机接口研究院副院长、神经外科主任舒凯教授支持和指导，神经调控中心主任蒋伟主任医师团队完成的 华中地区首例国产闭环脑机接口脑起搏器植入手术 ，术后影像",
+     "source": "东方财富资讯",
+     "zh": "脑机接口手术重大进展！行业成果转化加速 多家上市公司透露布局情况"
+    },
+    {
+     "title": "金山软件：雷军与求伯君终止投票同意安排 终止后雷军持股约23.41%",
+     "link": "https://stock.eastmoney.com/news/11134,202612053948408396.html",
+     "pubDate": "Sat, 05 Dec 2026 13:20:03 +0800",
+     "summary": "金山软件 发展史上的两个关键角色——雷军与求伯君的“同票”安排终止。 12月4日， 金山软件 有限公司（ 金山软件 ，03888.HK）在港交所公告，公司董事会获悉，雷军与求伯君经友好协商并考虑各自的个人安排，于2026年12月4日签订终止协议。据此，双方此前订立的 投票同意安排已被终止 。 据金山软件2026年中期报告及雷军先前作出的权益申报所披露，雷军及求伯君曾订立投票同意协议及其补充协议，当中约定求伯君同意就该等协议项下的有关本公司股份，以与雷军相同的方式进行投票（即“投票同意安排”）。求伯君于本公司9000万股股份中拥有权益，占本公告日公司已发行股本总额约6.55%。 上述投票同意安排",
+     "source": "东方财富资讯",
+     "zh": "金山软件：雷军与求伯君终止投票同意安排 终止后雷军持股约23.41%"
     },
     {
      "title": "The rise of the populist right is not a mystery",
@@ -2354,12 +2394,28 @@ window.INDUSTRY_DATA = {
      "zh": "股价巨震，中国创新药闯全球试验生死关"
     },
     {
+     "title": "江西农商联合银行获批参股33家农商行 拟投资不超过16.87亿元",
+     "link": "https://bank.eastmoney.com/news/1174,202612053948407270.html",
+     "pubDate": "Sat, 05 Dec 2026 12:46:31 +0800",
+     "summary": "江西农信系统改革再有新进展。 12月4日，江西金融监管局发布批复，同意江西农村商业 联合银行 股份有限公司（下称江西农商 联合银行 ）投资总金额不超过 16.87亿元 ，参股南城、南丰等 33家农商 银行 。 此次获批参股的33家农商 银行 分布在江西省10个设区市。其中，抚州市涉及机构最多，共有10家；九江、宜春、吉安分别有6家、5家和4家；赣州、南昌各有2家，鹰潭、新余、景德镇和上饶各有1家。 此次投资中，除上饶农商 银行 属于追加投资外，其余32家均为本次新增参股对象。 这并非江西农商 联合银行 首次批量向下参股。 2025年12月16日，江西金融监管局批复同意江西农商 联合银行 投资总",
+     "source": "东方财富资讯",
+     "zh": "江西农商联合银行获批参股33家农商行 拟投资不超过16.87亿元"
+    },
+    {
      "title": "佛山一宗地8亿元收储，卖了1.7亿元",
      "link": "http://www.eeo.com.cn/2026/1205/1114246.shtml",
      "pubDate": "Sat, 05 Dec 2026 12:43:12 +0800",
      "summary": "两个地块被政府收储后，使用性质由原来的商办调整为住宅为主，规划建筑面积也大幅缩减。",
      "source": "经济观察网",
      "zh": "佛山一宗地8亿元收储，卖了1.7亿元"
+    },
+    {
+     "title": "晕了晕了！机构又玩高抛 超百亿资金借ETF落袋 但科创半导体被集体扫货",
+     "link": "https://finance.eastmoney.com/news/1344,202612053948395691.html",
+     "pubDate": "Sat, 05 Dec 2026 12:30:43 +0800",
+     "summary": "本周主要股指冲高回落，沪深两市股票型ETF和跨境型ETF合计净流出132.51亿元。 行业主题上看，科创 半导体 相关ETF被资金看好，而 半导体 设备、 通信 相关ETF被资金抛售。 超百亿资金借道ETF离场 本周沪深两市成交9.69万亿元，其中沪市成交4.48万亿元，深市成交5.21万亿元。截至最新收盘，沪指报收于3618.69点，全周上涨0.34%，深证成指报收于10701.06点，全周下跌1.04%。 Wind数据显示，本周沪深两市股票型ETF和跨境型ETF合计净流出132.51亿元，宽基指数ETF净流入1.91亿元，行业主题ETF净流出68.17亿元。 细分来看，主要宽基指数整体资金",
+     "source": "东方财富资讯",
+     "zh": "晕了晕了！机构又玩高抛 超百亿资金借ETF落袋 但科创半导体被集体扫货"
     },
     {
      "title": "购买非官方的Seedance API被诈骗700余万元！字节旗下火山引擎紧急提醒",
@@ -2386,14 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击"
     },
     {
-     "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-     "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 03:07:00 GMT",
-     "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
-     "source": "MarketWatch",
-     "zh": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony"
-    },
-    {
      "title": "Nvidia filing delay raises new questions for chip group",
      "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
      "pubDate": "Sat, 05 Dec 2026 02:50:21 GMT",
@@ -2418,22 +2466,6 @@ window.INDUSTRY_DATA = {
      "zh": "史上自强单周表现！美国网安股暴涨，“千年虫”再现？"
     },
     {
-     "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 02:02:00 GMT",
-     "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
-     "source": "MarketWatch",
-     "zh": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 01:45:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
      "title": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高",
      "link": "https://wallstreetcn.com/articles/3787414",
      "pubDate": "Sat, 05 Dec 2026 09:44:46 +0800",
@@ -2448,38 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
      "source": "华尔街见闻",
      "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
-     "title": "加速暴跌！比特币跌破4.5万美元，重创“币圈老钱”与“股市新钱”",
-     "link": "https://wallstreetcn.com/articles/3787417",
-     "pubDate": "Sat, 05 Dec 2026 09:34:55 +0800",
-     "summary": "对人工智能与量子计算威胁加密安全性的担忧持续发酵，推动比特币价格加速下挫。 周五比特币暴跌超10%，周六亚太时段跌势不减，继续跳水逾12%，两日接连跌破5万美元与4.5万美元关口，一度下探至41,679美元的近三年低点。 本轮剧烈抛售在加密货币市场引发连锁反应。 比特币总市值跌破1万亿美元，整个加密货币市场总市值亦在两年来首次失守2万亿美元大关。 过去24小时内，全网共有32亿美元看涨头寸遭到强制平仓，而全市场比特币的账面浮亏自2023年1月以来首次超过账面浮盈。 这一轮暴跌对两类核心投资群体均造成了沉重打击。 一方面 ，推动加密货币走向主流的美国现货比特币ETF持仓已深陷亏损，整体价值较预估",
-     "source": "华尔街见闻",
-     "zh": "加速暴跌！比特币跌破4.5万美元，重创“币圈老钱”与“股市新钱”"
-    },
-    {
-     "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
-     "link": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 20:30:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg"
-    },
-    {
-     "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
-     "link": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 19:30:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data"
-    },
-    {
-     "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-     "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:38:00 GMT",
-     "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
-     "source": "MarketWatch",
-     "zh": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors"
     }
    ]
   },

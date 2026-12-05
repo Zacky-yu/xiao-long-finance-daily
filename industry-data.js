@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 21:11:52",
+ "generated_at": "2026/12/5 21:31:53",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "漫威《复仇者联盟 5》预售票房破亿，12 月 16 日 9 点中国大陆首映",
+     "link": "https://www.ithome.com/1/037/546.htm",
+     "pubDate": "Sat, 05 Dec 2026 13:26:36 GMT",
+     "summary": "IT之家 12 月 5 日消息，据灯塔专业版实时数据，截至 12 月 5 日，影片《复仇者联盟 5》预售总票房突破 1 亿。 《复仇者联盟 5》电影票预售于 12 月 4 日正式开启，影片将讲述多元宇宙的故事，会链接 X 战警、神奇四侠等超级英雄的世界。而毁灭博士在故事里将执行他的计划 —— 多元宇宙碰撞导致了他的家庭破碎，因此他决定创造一个全新秩序的宇宙。 目前，《复仇者联盟 5》发行通知已出，12 月 16 日 9 点中国大陆首映，没有像《复仇者联盟 4》那样的零点场首映。 本片将由罗素兄弟回归执导，小罗伯特・唐尼、克里斯・埃文斯、克里斯・海姆斯沃斯、佩德罗・帕斯卡、凡妮莎・柯比、汤姆・希",
+     "source": "IT之家",
+     "zh": "漫威《复仇者联盟 5》预售票房破亿，12 月 16 日 9 点中国大陆首映"
+    },
+    {
+     "title": "距今超万年：宁波发现我国最早、最深海岸贝丘遗址，填补沿海史前史空白",
+     "link": "https://www.ithome.com/1/037/545.htm",
+     "pubDate": "Sat, 05 Dec 2026 13:20:43 GMT",
+     "summary": "IT之家 12 月 5 日消息，昨日下午，宁波举行万年云湖遗址重大考古发现新闻发布会。会上宣布发现我国目前年代最早、埋藏最深的海岸贝丘遗址 —— 云湖遗址，并同步发布新发现的嘉溪遗址。 云湖遗址位于宁波江北区慈城镇，总面积约 1.7 万平方米，埋藏深度达 33 至 37 米。经北京大学和美国 BETA 实验室的碳十四测年，该遗址距今约 10180 至 9540 年。 嘉溪遗址位于宁波北仑区大碶街道，总面积约 7 万平方米。今年 4 至 6 月完成 500 平方米发掘，出土陶器、骨器等小件标本 107 件，年代距今约 7900 至 7000 年。 遗址的发现源于对地质线索的捕捉。今年 3 月，考",
+     "source": "IT之家",
+     "zh": "距今超万年：宁波发现我国最早、最深海岸贝丘遗址，填补沿海史前史空白"
+    },
+    {
+     "title": "“六边形战士”新一代预警雷达 YLC-34 亮相中国航展",
+     "link": "https://www.ithome.com/1/037/544.htm",
+     "pubDate": "Sat, 05 Dec 2026 13:13:00 GMT",
+     "summary": "IT之家 12 月 5 日消息，据央视军事报道，第 16 届中国航展即将开幕，现场首次展出 YLC-34 雷达， 是新一代预警雷达 。 IT之家从报道获悉，YLC-34 雷达号称“ 六边形战士 ”，无论是固定翼飞机、直升机、无人机、巡航导弹、火箭弹，都在它的作战对象里。它的集成度很高， 整套雷达直接装在一辆车上 ，山地、平原、戈壁等各种环境都能用得上。 据介绍，本次还展出了像 YLC-2E、SLC-2E 等不同波段的相关雷达，承担不同的任务， 共同构建起新一代预警探测体系 。 延伸阅读 公开信息显示，YLC 系列与 SLC 系列雷达的字母各有含义：Y 代表地面移动式，S 代表地面运输式，L 代",
+     "source": "IT之家",
+     "zh": "“六边形战士”新一代预警雷达 YLC-34 亮相中国航展"
+    },
+    {
+     "title": "销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密",
+     "link": "https://www.huxiu.com/article/4911212.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 21:09:18 +0800",
+     "summary": "本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密｜CASE》 2024-25赛季，仍在征战英甲联赛的雷克瑟姆卖出了近10万件球迷版球衣，其中约一半由北威尔士的俱乐部商店发往海外。而在好莱坞明星入主之前，这家位于威尔士东北部、当时身处英格兰第五级别联赛的俱乐部，每赛季只能卖出约2000件球衣。 作为对比，英国老牌俱乐部诺维奇城在2022-23英冠赛季售出3.3万件球衣，创下其自身征战EFL期间的赛季销量纪录。另一只老牌俱乐部伊普斯维奇，则在同一赛季征战英甲时售出5万件球衣——当然有一部分功劳在于英国歌手Ed Sheeran参与了球",
+     "source": "虎嗅",
+     "zh": "销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密"
+    },
+    {
+     "title": "Take-Two 扩大《GTA 6》维权行动：九天内封禁近 1.39 万个 GitHub 仓库，连 Xbox 兼容层也不放过",
+     "link": "https://www.ithome.com/1/037/543.htm",
+     "pubDate": "Sat, 05 Dec 2026 13:08:34 GMT",
+     "summary": "IT之家 12 月 5 日消息，Take-Two 进一步扩大了针对《GTA 6》非官方 PC 移植项目的版权投诉行动。 根据 GitHub 公开的 DMCA（数字千年版权法）投诉记录，自 2026 年 11 月 24 日以来，Take-Two 已分三轮提交 22 份版权投诉，涉及约 1.39 万个 GitHub 仓库及其分支，受影响项目已不再局限于《GTA 6》PC 移植，还包括通用 Xbox 游戏兼容层。 其中，第一轮投诉发生于 11 月 24 日，Take-Two 要求 GitHub 屏蔽非官方移植项目 Leonida，涉及约 3007 个仓库。 12 月 1 日，Take-Two 又提交",
+     "source": "IT之家",
+     "zh": "Take-Two 扩大《GTA 6》维权行动：九天内封禁近 1.39 万个 GitHub 仓库，连 Xbox 兼容层也不放过"
+    },
+    {
+     "title": "EmuStudio 0.50 – write and debug code on vintage computers",
+     "link": "https://www.emustudio.net/",
+     "pubDate": "Sat, 05 Dec 2026 13:07:21 +0000",
+     "summary": "Article URL: https://www.emustudio.net/ Comments URL: https://news.ycombinator.com/item?id=50773113 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "EmuStudio 0.50 – write and debug code on vintage computers"
+    },
+    {
+     "title": "法拉利全新 Hypercar 定名 499 P2：明年 2 月 8 日正式亮相征战 WEC 2027",
+     "link": "https://www.ithome.com/1/037/542.htm",
+     "pubDate": "Sat, 05 Dec 2026 13:00:44 GMT",
+     "summary": "IT之家 12 月 5 日消息，当地时间 12 月 4 日，法拉利正式宣布旗下全新 Hypercar 赛车定名为 499 P2，计划于 2027 年 2 月 8 日至 9 日正式亮相。 该车将接替曾连续三年夺得勒芒 24 小时耐力赛冠军的 499P，代表法拉利出战 2027 赛季国际汽联世界耐力锦标赛（FIA WEC）最高级别 Hypercar（超级跑车组）。 该命名延续了法拉利品牌历史传统。上世纪 60 年代，法拉利曾使用 P2、P3 和 P4 命名旗下不同进化阶段的 Sport Prototype（运动原型赛车）。IT之家注意到，其中 1965 年推出的 275 P2 和 330 P2 曾",
+     "source": "IT之家",
+     "zh": "法拉利全新 Hypercar 定名 499 P2：明年 2 月 8 日正式亮相征战 WEC 2027"
+    },
+    {
      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
      "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
@@ -1778,46 +1834,6 @@ window.INDUSTRY_DATA = {
      "zh": "美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易，亚洲资金成争夺焦点，港交所、日交所坐不住了"
     },
     {
-     "title": "W-UFCS 融合快充无线充研讨会定档 12 月 15 日，拟邀中国信通院、华为、OPPO、vivo、荣耀等",
-     "link": "https://www.ithome.com/1/037/540.htm",
-     "pubDate": "Sat, 05 Dec 2026 12:42:27 GMT",
-     "summary": "IT之家 12 月 5 日消息，广东省终端快充行业协会（FCA）12 月 4 日宣布，W-UFCS 融合快充无线充研讨会将于 2026 年 12 月 15 日的 14:00 至 18:00 举行，地点为深圳前海华侨城 JW 万豪酒店，报名通道现已开启。 据协会介绍，伴随消费电子充电技术快速迭代，有线 UFCS 融合快充已实现规模化落地，无线融合快充正逐渐成为快充产业链重点开拓的新方向。此次研讨会意在破解 W-UFCS 标准落地、终端适配、商业化应用等产业共性难题，为产业链上下游搭建对接平台。 IT之家注意到，研讨会议程覆盖宏观研判、技术实践与落地案例：业内专家解读无线充电标准与产业趋势，并分享",
-     "source": "IT之家",
-     "zh": "W-UFCS 融合快充无线充研讨会定档 12 月 15 日，拟邀中国信通院、华为、OPPO、vivo、荣耀等"
-    },
-    {
-     "title": "业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米",
-     "link": "https://www.ithome.com/1/037/539.htm",
-     "pubDate": "Sat, 05 Dec 2026 12:39:19 GMT",
-     "summary": "IT之家 12 月 5 日消息，英特尔于当地时间 12 月 4 日举行的先进封装技术媒体圆桌会上宣布，公司已启动约 120×120 毫米、相当于 9 倍光罩尺寸的超大型 AI 芯片封装初期批量生产。 英特尔代工执行副总裁李锡熙表示，目前英特尔是该规格下业内唯一具备量产能力的厂商，相关产品良率表现也超过了年末目标。 英特尔还在开发尺寸达到 240×240mm 的超大型封装方案，相当于超过 40 倍光罩尺寸，计划通过整合大量硅桥，进一步扩大单个封装内的计算芯片与高带宽内存（HBM）集成规模。 另外，李锡熙透露，英特尔已经完成针对三家主要存储厂商 HBM 产品的验证，相关产品均面向 9 倍光罩尺寸的",
-     "source": "IT之家",
-     "zh": "业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米"
-    },
-    {
-     "title": "消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷",
-     "link": "https://www.ithome.com/1/037/537.htm",
-     "pubDate": "Sat, 05 Dec 2026 12:35:22 GMT",
-     "summary": "IT之家 12 月 5 日消息，据财新报道，大模型公司阶跃星辰和其离职员工的股权回购谈判破裂，双方对簿公堂。 近期，四名阶跃星辰离职员工透露， 已有至少 10 名前员工在北京和上海发起对阶跃星辰授予期权的相关诉讼 。 报道称，其中多位员工的诉求是，由于公司已经拆除红筹架构，其期权需从境外授予实体“平移”至国内公司，并 参照国内公司目前的股权价值予以回购，或随公司上市 ；另有人员要求以高于公司给定的 10 美元 （IT之家注：现汇率约合 66.8 元人民币） / 股价格回购。 据悉，阶跃星辰 2026 年 5 月融资后估值 100 亿美元 （现汇率约合 668.06 亿元人民币） ， 已是员工签",
-     "source": "IT之家",
-     "zh": "消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷"
-    },
-    {
-     "title": "礼来宣布国内首个口服 GLP-1 减重药“穆优达”开卖，电商预售 666 元起",
-     "link": "https://www.ithome.com/1/037/536.htm",
-     "pubDate": "Sat, 05 Dec 2026 12:26:32 GMT",
-     "summary": "IT之家 12 月 5 日消息，礼来中国今日宣布，国内首个口服 GLP-1 减重药 —— 穆优达（奥氟格列隆钙片）在国内正式启动商业供货。 首批药品将陆续进入全国医疗机构、零售药店，以及符合国家许可和监管要求的电商平台，患者需凭医生处方在合规渠道购买。 京东 【原研进口】穆优达 奥氟格列隆钙片 0.8mg*30 片 666 元 直达链接 穆优达于 2026 年 11 月 10 日获国家药监局批准，是国内首个获批用于成人体重管理的口服 GLP-1 类药物。其获批适应症为：在控制饮食和增加运动基础上，用于初始 BMI≥30 kg/m²（肥胖），或 BMI 在 27 至 30 kg/m² 之间（超重",
-     "source": "IT之家",
-     "zh": "礼来宣布国内首个口服 GLP-1 减重药“穆优达”开卖，电商预售 666 元起"
-    },
-    {
-     "title": "Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI",
-     "link": "https://www.ithome.com/1/037/535.htm",
-     "pubDate": "Sat, 05 Dec 2026 12:18:46 GMT",
-     "summary": "IT之家 12 月 5 日消息，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）在 X 上发文称，谷歌 Gemini Neon 模型“极其智能”。 斯威尼表示，在使用该模型研究复杂数学问题时，AI 已经能够提出超出自己当前理解思路和处理问题的速度，导致他不得不反过来向 AI 学习相关知识，才能跟上模型的推理进度。 斯威尼称，他当时正在研究一个复杂的数学构造，并要求 Gemini Neon 退一步，从更高层面分析应该采取什么方向，以建立非良基集合论（non-well-founded set theory）与编程语言类型系统之间的联系。 斯威尼还分享了 Gemin",
-     "source": "IT之家",
-     "zh": "Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI"
-    },
-    {
      "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
      "link": "https://www.techmeme.com/261205/p8#a261205p8",
      "pubDate": "Sat, 05 Dec 2026 07:05:00 -0500",
@@ -1845,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Modern ThinkPads suck and I feel like a loser for buying new X1",
      "link": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
      "pubDate": "Sat, 05 Dec 2026 11:57:53 +0000",
-     "summary": "Article URL: https://www.reddit.com/r/thinkpad/s/NPoyFragud Comments URL: https://news.ycombinator.com/item?id=50772629 Points: 14 # Comments: 3",
+     "summary": "Article URL: https://www.reddit.com/r/thinkpad/s/NPoyFragud Comments URL: https://news.ycombinator.com/item?id=50772629 Points: 19 # Comments: 13",
      "source": "Hacker News",
      "zh": "Modern ThinkPads suck and I feel like a loser for buying new X1"
     },
@@ -1890,14 +1906,6 @@ window.INDUSTRY_DATA = {
      "zh": "三十万辆整车、全球第一的车载镜头，都装在一个县级市里"
     },
     {
-     "title": "“一箱收取10元加工费”，开瓶考核正打开开盖酒的潘多拉魔盒？",
-     "link": "https://www.huxiu.com/article/4911200.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 19:13:18 +0800",
-     "summary": "本文来自微信公众号： 酒业家 ，作者：打造酒业第一媒体，原文标题：《“一箱收取10元加工费”，开瓶考核正打开开盖酒的潘多拉魔盒？ | 观察》 面对行业的持续深度调整，越来越多的酒企正将考核导向从回款金额转向真实动销与开瓶率。但这场本可多方共赢的渠道变革，似乎在考核高压下逐渐偏离正轨。 近日，酒业家调研山东、河南等市场获悉，开瓶考核导向下，部分市场开盖酒现象加剧：多位经销商反馈，个别品牌在局部市场开盖酒占比甚至超9成，更有厂家业务人员直接参与推动开盖酒销售；局部市场已出现开盖酒“劣币驱逐良币”的失衡态势。 “一箱加工费10元”，“开瓶”考核走偏了？ “在我们这，有些产品你可能都看不到多少正品销售",
-     "source": "虎嗅",
-     "zh": "“一箱收取10元加工费”，开瓶考核正打开开盖酒的潘多拉魔盒？"
-    },
-    {
      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
      "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
      "pubDate": "Sat, 05 Dec 2026 11:00:00 +0000",
@@ -1925,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
      "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
      "pubDate": "Sat, 05 Dec 2026 10:43:18 +0000",
-     "summary": "Article URL: https://blog.euhe.eu/posts/second-hand-router-backdoor/ Comments URL: https://news.ycombinator.com/item?id=50772179 Points: 89 # Comments: 33",
+     "summary": "Article URL: https://blog.euhe.eu/posts/second-hand-router-backdoor/ Comments URL: https://news.ycombinator.com/item?id=50772179 Points: 102 # Comments: 36",
      "source": "Hacker News",
      "zh": "My second-hand 5G router came with a Tailscale backdoor named after me"
     },
@@ -1933,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Attention Costs $100k",
      "link": "https://tornikeo.com/your-attention-costs-100k/",
      "pubDate": "Sat, 05 Dec 2026 10:41:53 +0000",
-     "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 267 # Comments: 117",
+     "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 304 # Comments: 132",
      "source": "Hacker News",
      "zh": "Attention Costs $100k"
     },
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Make your Amazon e-reader more personal and improve its readability by giving it a typeface upgrade.",
      "source": "WIRED",
      "zh": "Installing Your Own Fonts Is the Ultimate Kindle Customization Hack"
-    },
-    {
-     "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-     "link": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
-     "pubDate": "Sat, 05 Dec 2026 10:19:11 +0000",
-     "summary": "Article URL: https://soghoian.net/blog/silence-at-nist-panic-on-x/ Comments URL: https://news.ycombinator.com/item?id=50772060 Points: 13 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to find your Amazon Music Delivered 2026",
+     "link": "https://www.engadget.com/2333708/how-to-find-amazon-music-delivery-2026/",
+     "pubDate": "Sat, 05 Dec 2026 13:15:00 +0000",
+     "summary": "Only users in a limited number of countries can access the annual recap feature.",
+     "source": "Engadget",
+     "zh": "How to find your Amazon Music Delivered 2026"
+    },
+    {
+     "title": "Looking for a smartphone with a great camera? You'll want these 11 features",
+     "link": "https://www.engadget.com/2330819/smartphone-great-camera-features-you-want/",
+     "pubDate": "Sat, 05 Dec 2026 13:15:00 +0000",
+     "summary": "If you're looking to take the best possible photos with your next phone, cut through the marketing by understanding these camera specs.",
+     "source": "Engadget",
+     "zh": "Looking for a smartphone with a great camera? You'll want these 11 features"
+    },
     {
      "title": "2026 DPReview Awards: Panasonic L10",
      "link": "https://www.dpreview.com/news/2026-awards-best-compact-camera/",
@@ -2216,22 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Android 18’s first beta is here for Google Pixel devices! Here’s how to install the first Android 18 build and what devices are compatible. more…",
      "source": "9to5Google",
      "zh": "How to install the Android 18 Beta on Google Pixel"
-    },
-    {
-     "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates",
-     "link": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
-     "pubDate": "Fri, 04 Dec 2026 21:40:00 +0000",
-     "summary": "Rolling out now, the latest Google Health update, v5.14, is bringing some overdue updates to the “Today” dashboard as well as the ability to easily search for parts of the app you want to use. more…",
-     "source": "9to5Google",
-     "zh": "Google Health 5.14 update rolling out with search function, ‘Today’ updates"
-    },
-    {
-     "title": "Fujifilm hints at 180MP for GFX medium format",
-     "link": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
-     "pubDate": "Fri, 04 Dec 2026 21:25:37 +0000",
-     "summary": "Post-credit reveal from Paris suggests a new frontier in resolution for the GFX series",
-     "source": "DPReview",
-     "zh": "Fujifilm hints at 180MP for GFX medium format"
     }
    ]
   },
@@ -2242,36 +2242,100 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
-     "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 13:08:00 GMT",
-     "summary": "IRMAA sneaks up on a lot of people when notices come around the holidays.",
+     "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+     "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 13:24:00 GMT",
+     "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
      "source": "MarketWatch",
-     "zh": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000"
+     "zh": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan"
     },
     {
-     "title": "What Warren Buffett can teach families about estate planning",
-     "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 13:08:00 GMT",
-     "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
-     "source": "MarketWatch",
-     "zh": "What Warren Buffett can teach families about estate planning"
+     "title": "民调：美国人对美军信心跌至新低",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948449776.html",
+     "pubDate": "Sat, 05 Dec 2026 21:21:53 +0800",
+     "summary": "最新民意调查结果显示，美国民众对美军的信心跌至新低，越来越多人怀疑美军是否有能力打赢战争。 美国《军事时报》网站4日报道，美国罗纳德·里根研究所11月4日至12日对逾2500人所做调查显示，仅41%的人对美军“很有信心”，与2018年该调查开始时的70%相比 减少近30个百分点 。 美国人对美军的信心从调查开始后 持续减少 ，且最新调查显示，今年降幅尤其显著，从2025年的49%降至41%， 减少8个百分点 。 最新调查中，仅39%的人对美军能打赢一场海外战争很有信心，比去年 减少10个百分点 。报道说，这一结果可能进一步证明今年2月爆发的伊朗战事影响了美国民众对美军的看法。 （文章来源：新华",
+     "source": "东方财富股票",
+     "zh": "民调：美国人对美军信心跌至新低"
     },
     {
-     "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
-     "link": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 13:07:00 GMT",
-     "summary": "“Last year, our joint income was $188,000 from Social Security, investments and a small business.”",
+     "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+     "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 13:16:00 GMT",
+     "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
      "source": "MarketWatch",
-     "zh": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?"
+     "zh": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again"
     },
     {
-     "title": "These big stocks have enticing dividend yields — but are those payouts safe?",
-     "link": "https://www.marketwatch.com/story/these-big-stocks-have-enticing-dividend-yields-but-are-those-payouts-safe-a5be4526?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 13:02:00 GMT",
-     "summary": "A look at companies’ cash flow can provide comfort — or raise red flags for possible dividend cuts.",
+     "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+     "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 13:16:00 GMT",
+     "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
      "source": "MarketWatch",
-     "zh": "These big stocks have enticing dividend yields — but are those payouts safe?"
+     "zh": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes"
+    },
+    {
+     "title": "How to invest your retirement account like Warren Buffett",
+     "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 13:14:00 GMT",
+     "summary": "These three principles don’t have much to do with stock picking or market timing.",
+     "source": "MarketWatch",
+     "zh": "How to invest your retirement account like Warren Buffett"
+    },
+    {
+     "title": "Why has the stock market’s most famous predictor failed?",
+     "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 13:14:00 GMT",
+     "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
+     "source": "MarketWatch",
+     "zh": "Why has the stock market’s most famous predictor failed?"
+    },
+    {
+     "title": "What it’s like to study abroad — 40 years after graduating from college",
+     "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 13:13:00 GMT",
+     "summary": "University programs in places like Italy and Japan give adults a chance to be students again.",
+     "source": "MarketWatch",
+     "zh": "What it’s like to study abroad — 40 years after graduating from college"
+    },
+    {
+     "title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
+     "link": "https://finance.eastmoney.com/news/1416,202612053948449518.html",
+     "pubDate": "Sat, 05 Dec 2026 21:12:47 +0800",
+     "summary": "中新社上海12月5日电 (范宇斌)上海浦东 陆家嘴 核心商圈地标正大广场新一轮业态升级将引入泰国正大集团首创的“快乐健康幸福城”商业模式，从传统购物场所转向全龄化生活体验空间。正大集团资深副董事长罗家顺近日在上海接受中新社记者专访，讲述这家老牌侨企与浦东同频开放的成长历程。 正大集团1921年成立于泰国，1979年进入中国，是改革开放后第一家进入中国大陆的外资企业。1992年，正大集团响应上海市政府浦东开发开放号召，参与打造 陆家嘴 CBD核心区的商业配套。 面对线上消费兴起，正大集团如今正加速零售业态的迭代升级。罗家顺表示，正大集团已在泰国曼谷落地首个“快乐健康幸福城”样板项目，覆盖全年龄段",
+     "source": "东方财富股票",
+     "zh": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”"
+    },
+    {
+     "title": "11月中国仓储指数重回扩张区间 行业运行企稳向好",
+     "link": "https://finance.eastmoney.com/news/1355,202612053948449247.html",
+     "pubDate": "Sat, 05 Dec 2026 21:12:47 +0800",
+     "summary": "中新社北京12月5日电 (记者阮煜琳) 中国物流与采购联合会5日发布的数据显示，11月份，中国仓储指数为51.4%，较上月回升1.6个百分点，时隔三个月重回扩张区间，行业运行企稳向好。 从分项指数来看，同上月相比，业务量指数、延伸业务量指数、设施利用率指数、期末库存指数、平均库存周转次数指数、企业员工指数有所上升，升幅在1.3个至9.6个百分点之间；新订单指数与上月持平；收费价格指数、业务活动预期指数有所下降，降幅分别为2.6个和4.7个百分点。 中储发展股份有限公司副总经理杨飚认为，11月中国仓储指数有所回升，重回扩张区间。业务量指数、延伸业务量指数、设施利用率指数等主要分项指数均有不同程度",
+     "source": "东方财富股票",
+     "zh": "11月中国仓储指数重回扩张区间 行业运行企稳向好"
+    },
+    {
+     "title": "比特币跌破41000美元，日内跌10.06%",
+     "link": "https://stock.eastmoney.com/news/1439,202612053948449152.html",
+     "pubDate": "Sat, 05 Dec 2026 21:12:14 +0800",
+     "summary": "每经AI快讯，12月5日，比特币跌破41000美元，日内跌10.06%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "比特币跌破41000美元，日内跌10.06%"
+    },
+    {
+     "title": "以太坊跌破1300美元",
+     "link": "https://stock.eastmoney.com/news/1439,202612053948449378.html",
+     "pubDate": "Sat, 05 Dec 2026 21:06:00 +0800",
+     "summary": "每经AI快讯，12月5日，以太坊跌破1300美元，日内跌9.05%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "以太坊跌破1300美元"
+    },
+    {
+     "title": "新一代预警雷达亮相中国航展",
+     "link": "https://finance.eastmoney.com/news/1360,202612053948446949.html",
+     "pubDate": "Sat, 05 Dec 2026 21:02:13 +0800",
+     "summary": "第16届中国航展即将开幕，现场首次展出YLC-34雷达，是新一代预警雷达。它的集成度很高，整套雷达直接装在一辆车上，山地、平原、戈壁等各种环境都能用得上。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "新一代预警雷达亮相中国航展"
     },
     {
      "title": "AI is changing the labor market — even if it’s not killing jobs",
@@ -2282,36 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI is changing the labor market — even if it’s not killing jobs"
     },
     {
-     "title": "Washington wants Jensen Huang out at Nvidia — and Wall Street is betting he survives",
-     "link": "https://www.marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 13:00:00 GMT",
-     "summary": "After a wild week of congressional testimony, the disconnect between lawmakers and financiers could not be greater.",
-     "source": "MarketWatch",
-     "zh": "Washington wants Jensen Huang out at Nvidia — and Wall Street is betting he survives"
-    },
-    {
      "title": "Cheniere, Roivant to replace Alexandria Real Estate and Mosaic in S&P 500",
      "link": "https://seekingalpha.com/news/4679766-cheniere-roivant-to-join-sp-500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 07:58:48 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Cheniere, Roivant to replace Alexandria Real Estate and Mosaic in S&P 500"
-    },
-    {
-     "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-     "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 12:55:00 GMT",
-     "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-     "source": "MarketWatch",
-     "zh": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda."
-    },
-    {
-     "title": "广发证券：预计2027年饮料行业全面提价概率较低",
-     "link": "https://finance.eastmoney.com/news/1355,202612053948446858.html",
-     "pubDate": "Sat, 05 Dec 2026 20:53:00 +0800",
-     "summary": "广发证券 研报认为，当前饮料行业需求偏弱、渠道竞争激烈，主流大单品经过此前多轮价格带升级，进一步提高终端零售价的空间有限。预计2027年行业全面提价概率较低，企业或更多通过产品结构升级、局部出厂价调整、采购及供应链优化、减促等方式对冲。成本传导取决于需求与竞争格局，优选成长确定性较强、具备成本消化能力的龙头，兼顾低预期及高股息防御价值公司。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "广发证券：预计2027年饮料行业全面提价概率较低"
     },
     {
      "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",
@@ -2322,60 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查"
     },
     {
-     "title": "共享充电宝将可在粤港澳三地通借通还",
-     "link": "https://finance.eastmoney.com/news/1373,202612053948446446.html",
-     "pubDate": "Sat, 05 Dec 2026 20:46:14 +0800",
-     "summary": "据广州市消费者委员会5日介绍，当日，由深圳、广东、香港、澳门、广州、珠海、汕头、佛山、汕尾、东莞、中山、江门、湛江、茂名、肇庆15家消费者组织共同支持的《共享充电宝服务规范》正式纳入“湾区标准”清单。 目前，标准覆盖香港、澳门及广东省内12市，10家头部企业启动对标工作，超108万台存量柜机开展标准化升级；已有5个品牌试点实现粤港澳三地通借通还，互通设备超1万台。 据广州市消费者委员会介绍，随着大湾区往来日益密切，跨城、跨境出行越来越频繁，充电宝异地租借、异地归还成为常态，单一城市的自律规则难以适配一体化消费场景。 为补齐服务规范短板、推动粤港澳三地规则互认衔接，2026年初，在粤港澳15家消",
-     "source": "东方财富股票",
-     "zh": "共享充电宝将可在粤港澳三地通借通还"
-    },
-    {
-     "title": "比特币跌破42000美元 日内跌7.89%",
-     "link": "https://stock.eastmoney.com/news/1439,202612053948446547.html",
-     "pubDate": "Sat, 05 Dec 2026 20:43:03 +0800",
-     "summary": "12月5日，比特币跌破42000美元，日内跌7.89%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "比特币跌破42000美元 日内跌7.89%"
-    },
-    {
-     "title": "国家级脑机接口数据中心启动筹建，多重因素推动脑机接口商业化加速落地，主要上市公司布局情况",
-     "link": "https://finance.eastmoney.com/news/11134,202612053948446361.html",
-     "pubDate": "Sat, 05 Dec 2026 20:41:12 +0800",
-     "summary": "财联社12月5日讯（编辑魏齐） 在5日举行的浦江创新论坛2026 脑机接口 大会开幕式上， 国家级 脑机接口 数据中心 筹建启动 。该 数据中心 是临港实验室牵头建设的脑机数据核心基础设施，依托高性能算力底座、自主可控的数据治理体系和行业级可信数据空间，汇聚多模态、全类型的 脑机接口 临床与科研数据，为全行业提供从数据全生命周期管理、隐私计算协同分析，到脑机接口基座模型训练等的一站式服务。 近期脑机接口产业进展不断 ，12月4日， 全球首个介入式脑机接口智能产线在南通落成 。马斯克12月3日发文称， 首例Neuralink Blindsight植入即将到来 。11月26日， 中国首例无线侵入式",
-     "source": "东方财富股票",
-     "zh": "国家级脑机接口数据中心启动筹建，多重因素推动脑机接口商业化加速落地，主要上市公司布局情况"
-    },
-    {
-     "title": "腾讯致歉：叫停Token额度试点；英伟达承认内部控制存在重大缺陷丨每经晚参",
-     "link": "https://finance.eastmoney.com/news/11228,202612053948446256.html",
-     "pubDate": "Sat, 05 Dec 2026 20:39:40 +0800",
-     "summary": "【今晚热点】 1. 国家航天局消息， 天问二号探测器于2026年12月5日对小行星2016HO3实施首次采样，成功获取到小行星样品。 2. 国务院安委会对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办。 国务院安委办召开全国安全防范工作视频会议，要求从严管控货车、长途客车等重点车辆和隧道、桥梁等重点部位，举一反三加强 交通运输 重点领域安全隐患排查整治。 3. 记者从多家航空公司了解到， 从12月5日（含）起销售的国内航线客票，燃油附加费将上调。 调整后的标准为：800公里（含）以下航线燃油附加每航段为人民币80元； 800公里以上航线燃油附加每航段为人民币150元；婴儿旅客免收燃油附加费；儿",
-     "source": "东方财富股票",
-     "zh": "腾讯致歉：叫停Token额度试点；英伟达承认内部控制存在重大缺陷丨每经晚参"
-    },
-    {
-     "title": "前三季度净利下滑45%，现金流骤降八成！安利股份获机构调研：汽车内饰成第二大品类，半导体复合新材料少量量产",
-     "link": "https://finance.eastmoney.com/news/11215,202612053948446755.html",
-     "pubDate": "Sat, 05 Dec 2026 20:37:05 +0800",
-     "summary": "12月4日， 安利股份 （300218）在合肥总部迎来中邮证券、华安基金两家机构的现场调研，就投资者关心的前三季度公司主要业务板块销售、 汽车 内 饰品 类毛利率及明年增长预期等问题做了回应和说明。 根据 安利股份 发布的2026年三季报，前三季度公司“ 增收不增利 ”：实现营业收入17.80亿元，同比增长6.03%； 归母净利润仅6660.61万元，同比大幅下降45.13% ；扣非净利润6665.94万元，同比下降40.77%； 经营活动产生的现金流量净额仅1984万元，同比骤降80.36% 。 然而， 第三季度却呈现“反转”迹象 ：公司实现营收6.59亿元，同比增长13.84%，环比增长9",
-     "source": "东方财富股票",
-     "zh": "前三季度净利下滑45%，现金流骤降八成！安利股份获机构调研：汽车内饰成第二大品类，半导体复合新材料少量量产"
-    },
-    {
      "title": "Meet your new car salesman: Grand Theft Auto 6",
      "link": "https://seekingalpha.com/news/4679153-meet-your-new-car-salesman-grand-theft-auto-6?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 07:30:00 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Meet your new car salesman: Grand Theft Auto 6"
-    },
-    {
-     "title": "光瓶白酒“变身”潮玩 溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化",
-     "link": "https://stock.eastmoney.com/news/11219,202612053948445791.html",
-     "pubDate": "Sat, 05 Dec 2026 20:30:00 +0800",
-     "summary": "一款原本售价90多元的光瓶 白酒 ，如今卖到了近200元。 12月4日，中国证券报记者走访发现，近期在社交平台走红的 冰雪汾酒 ，在部分酒类零售渠道出现 货源紧张、溢价销售 等现象。记者从 山西汾酒 方面了解到，这款源于经销商创意、旨在拓展年轻消费群体的产品，目前供不应求，公司正在加紧生产。 值得注意的是，这款在社交平台上被不少消费者视为“潮玩”的 白酒 ，在线下门店仍以普通大众光瓶酒的形式销售。线上与线下的反差，折射出 白酒 消费需求的新变化，也为传统酒企如何承接新兴消费需求提出了新课题。 在白酒行业深度调整、渠道库存承压的背景下，相较于一款爆品的诞生，其背后更加贴近消费者的产品开发思路、更",
-     "source": "东方财富资讯",
-     "zh": "光瓶白酒“变身”潮玩 溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化"
     },
     {
      "title": "12月9日起华福隧道、龙西隧道施工 绕行这样走",
@@ -2392,14 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "U.S. F-16 fighter jet downed over Strait of Hormuz; pilot rescued by drone boat"
-    },
-    {
-     "title": "12月5日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612053948445030.html",
-     "pubDate": "Sat, 05 Dec 2026 20:16:43 +0800",
-     "summary": "今日摘要 习近平总书记指出，构建新发展格局，迫切需要加快建设高效规范、公平竞争、充分开放的全国 统一大市场 。系列报道《勇毅前行开新局——2026年中国经济回望》今天来看，“十五五”开局之年，全国 统一大市场 建设不断向纵深推进，为经济高质量发展注入强劲动能。 丁薛祥出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛并会见与会外国领导人。 各地分区分类推动高标准农田建设，不断夯实农业生产基础。 系列报道《学习贯彻五中全会精神在基层》今天来看，江西南昌、内蒙古包头积极回应群众急难愁盼，推动五中全会精神落在实处。 天问二号探测器首次成功开展小行星采样。 CR450动车组完成设计定型，我国在世界",
-     "source": "东方财富资讯",
-     "zh": "12月5日晚间央视新闻联播要闻集锦"
     },
     {
      "title": "Hormuz disruption has cost Qatar &apos;billions and billions of dollars,&apos; energy minister tells CNBC",
@@ -2458,28 +2442,44 @@ window.INDUSTRY_DATA = {
      "zh": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统"
     },
     {
-     "title": "特斯拉辅助驾驶国内开推 实测像“外国老司机刚来中国”",
-     "link": "https://finance.eastmoney.com/news/1345,202612053948437033.html",
-     "pubDate": "Sat, 05 Dec 2026 19:29:03 +0800",
-     "summary": "红星资本局12月5日消息，12月4日， 特斯拉 中国发布OTA软件更新公告，宣布 特斯拉 辅助驾驶在国内开始分批推送，首批覆盖10款车型。本次推送软件版本为2026.26.300.12及2026.14.300.5，业内普遍认为其对应海外的FSD V14。 目前， 特斯拉 中国官网已无法购买EAP（增强版自动辅助驾驶），仅保留6.4万元“特斯拉辅助驾驶套件”。特斯拉强调，该功能目前仍属于L2级组合驾驶辅助。 多位博主连夜实测，评价称“类似外国老司机来中国开车，还不熟悉本地的规则”，“仍然有很多细节要修正”。 红星资本局获悉，由于FSD入华多次跳票，大部分特斯拉车主在看到OTA公告后，并未直接开通",
-     "source": "东方财富资讯",
-     "zh": "特斯拉辅助驾驶国内开推 实测像“外国老司机刚来中国”"
-    },
-    {
-     "title": "盘后直线飙升！大涨63.76%！芯片巨头突然引爆",
-     "link": "https://finance.eastmoney.com/news/1345,202612053948436358.html",
-     "pubDate": "Sat, 05 Dec 2026 19:23:41 +0800",
-     "summary": "一则传闻引发的异动！ 北京时间12月5日，美股盘后交易时段，美国 数据中心 冷却系统制造商Modexus（摩丁制造）股价直线拉升，涨幅达63.76%。 消息面上，有外媒报道称，科技与芯片巨头三星 电子 正推进以约150亿美元收购Modexus，而后者截至周五收盘的市值为76亿美元。报道称，三星 电子 已进入收购Modexus的最后谈判阶段，交易将采用全现金结构，最早可能于下周宣布。若交易落地，将成为三星 电子 史上规模最大的并购案。此前，三星电子最大一笔收购是2017年以约80亿美元收购美国 汽车 科技企业哈曼。 Modexus总部位于美国威斯康星州拉辛，上月由Modine Manufactu",
-     "source": "东方财富资讯",
-     "zh": "盘后直线飙升！大涨63.76%！芯片巨头突然引爆"
-    },
-    {
      "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
      "link": "https://wallstreetcn.com/articles/3787435",
      "pubDate": "Sat, 05 Dec 2026 19:23:39 +0800",
      "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创\"跑赢大盘\"评级。 DeepSeek+华为：推理效率提升1.85倍 据伯恩斯坦测算，DeepSeek在华为昇腾95",
      "source": "华尔街见闻",
      "zh": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
+    },
+    {
+     "title": "国际志愿者日｜在阳光中奔跑 山城志愿者陪伴视障朋友走出家门",
+     "link": "http://www.eeo.com.cn/2026/1205/1114789.shtml",
+     "pubDate": "Sat, 05 Dec 2026 19:13:19 +0800",
+     "summary": "第1眼TV－华龙网讯（首席记者 曹妤 实习生 郝羽涵）2026年12月5日是第41个国际志愿者日，伴随着冬日晨光，一场充满爱意的奔跑在大渡口温情启幕，来自重庆的“雾都追光人”助盲运动团开展常态化健身活动，十余名“528·我爱帮”志愿者用陪伴式运动带领六十余名视障人士走出家门，感受阳光。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/554AA213F283E540C7F3E6A0670D930A.jpg\" alt=\"志愿者...",
+     "source": "经济观察网",
+     "zh": "国际志愿者日｜在阳光中奔跑 山城志愿者陪伴视障朋友走出家门"
+    },
+    {
+     "title": "明年，超万亿美元“股东解禁”冲击美股",
+     "link": "https://wallstreetcn.com/articles/3787434",
+     "pubDate": "Sat, 05 Dec 2026 18:53:00 +0800",
+     "summary": "随着Anthropic和SpaceX相继完成史上规模最大的IPO，美国股市正面临一场前所未有的股票供给压力测试。明年6月前后，仅这两家公司解禁的股份市值就将超过1.25万亿美元，叠加科技巨头集体从回购转向增发，美股供需格局正在发生结构性转变。 据《华尔街日报》5日报道，资管机构GMO和Acadian Asset Management的分析人士已就此发出警示。历史数据显示，IPO超额供给每增加1个百分点，未来一年的市场回报率平均下滑约4%。 股票供给的扩张并非仅来自IPO本身。以\"七巨头\"为代表的大型科技公司，过去12个月已从净回购转为净增发，合计净发行股票逾2750亿美元。这一翻转，正在从需求",
+     "source": "华尔街见闻",
+     "zh": "明年，超万亿美元“股东解禁”冲击美股"
+    },
+    {
+     "title": "中诚信国际袁海霞：地方债化解的重点是构建债务管理长效机制",
+     "link": "http://www.eeo.com.cn/2026/1205/1114792.shtml",
+     "pubDate": "Sat, 05 Dec 2026 18:42:00 +0800",
+     "summary": "袁海霞表示，2024年以来全国总计发行逾10万亿元地方政府债券用于化债，其中今年前10个月发行量达到约3.1万亿元，随着政府化债力度加大，预计截至今年末，全国隐性债务余额或降至3万亿元左右。与此同时，地方城投企业“退平台”进程也在提速，各地政府通过加快置换地方融资平台承担的隐性债务，实现地方融资平台数量大幅压减。截至2026年9月末，全国剩余地方融资平台数量较2023年3月末下降92%。",
+     "source": "经济观察网",
+     "zh": "中诚信国际袁海霞：地方债化解的重点是构建债务管理长效机制"
+    },
+    {
+     "title": "美国国家安全局发出AI破解警告，谷歌、Mozilla将弃用加密算法P-256",
+     "link": "http://www.eeo.com.cn/2026/1205/1114735.shtml",
+     "pubDate": "Sat, 05 Dec 2026 18:26:15 +0800",
+     "summary": "中新经纬12月5日电 据路透社报道，谷歌与火狐浏览器制造商Mozilla周五宣布，将弃用椭圆曲线加密算法P-256。 报道称，该加密算法基于椭圆曲线密码学，利用椭圆曲线的数学特性保护数据免受窃听或冒充。 谷歌运营着Chrome浏览器，该公司在一篇博客文章中表示，自2027年3月15日起，Chrome将不再信任证书链中含使用P-256密钥的根证书或中间CA密钥的站点，并向用户显示整页警告。 Mozilla则表示，也在努力逐步淘汰...",
+     "source": "经济观察网",
+     "zh": "美国国家安全局发出AI破解警告，谷歌、Mozilla将弃用加密算法P-256"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 03:32:10",
+ "generated_at": "2026/12/6 03:52:11",
  "recent_days": 7,
  "industries": [
   {
@@ -1748,7 +1748,7 @@
      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
      "link": "https://dreamstation.systems/personal/dkimdebian.html",
      "pubDate": "Sat, 05 Dec 2026 19:12:56 +0000",
-     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 25 # Comments: 0",
      "source": "Hacker News",
      "zh": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
     },
@@ -1759,6 +1759,14 @@
      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df = query.collect(engine=IbexEngine()) # df: pl.DataFrame The results belo",
      "source": "Hacker News",
      "zh": "Show HN: Ibex a C++ engine for Polars and standalone DSL"
+    },
+    {
+     "title": "Yes, P-256 is probably cooked",
+     "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+     "pubDate": "Sat, 05 Dec 2026 17:37:21 +0000",
+     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 10 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Yes, P-256 is probably cooked"
     },
     {
      "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don&apos;t affect NIST PQC (Anthropic)",
@@ -1772,7 +1780,7 @@
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
      "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
-     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 351 # Comments: 324",
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 388 # Comments: 348",
      "source": "Hacker News",
      "zh": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
     },
@@ -1780,7 +1788,7 @@
      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
      "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
      "pubDate": "Sat, 05 Dec 2026 17:09:04 +0000",
-     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 77 # Comments: 13",
+     "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 89 # Comments: 14",
      "source": "Hacker News",
      "zh": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote"
     },
@@ -1844,17 +1852,9 @@
      "title": "Mistral Vibe: The coding agent for chonky codebases",
      "link": "https://mistral.ai/products/vibe/",
      "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
-     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 158 # Comments: 57",
+     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 168 # Comments: 60",
      "source": "Hacker News",
      "zh": "Mistral Vibe: The coding agent for chonky codebases"
-    },
-    {
-     "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-     "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-     "pubDate": "Sat, 05 Dec 2026 15:34:07 +0000",
-     "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 65 # Comments: 11",
-     "source": "Hacker News",
-     "zh": "AI Cyberattack on the Government of Canada has left defence vulnerable"
     },
     {
      "title": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
@@ -1993,6 +1993,38 @@
    "total": 7,
    "items": [
     {
+     "title": "4 easy ways to reduce your daily screen time",
+     "link": "https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/",
+     "pubDate": "Sat, 05 Dec 2026 19:45:00 +0000",
+     "summary": "Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.",
+     "source": "Engadget",
+     "zh": "4 easy ways to reduce your daily screen time"
+    },
+    {
+     "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+     "link": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+     "pubDate": "Sat, 05 Dec 2026 19:44:38 +0000",
+     "summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
+     "source": "Engadget",
+     "zh": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption"
+    },
+    {
+     "title": "3 smart home gadgets that can make winter a bit easier",
+     "link": "https://www.engadget.com/2331752/smart-home-gadgets-for-winter-ease/",
+     "pubDate": "Sat, 05 Dec 2026 19:30:00 +0000",
+     "summary": "Remote controls and energy efficiency help take the edge off the winter chill.",
+     "source": "Engadget",
+     "zh": "3 smart home gadgets that can make winter a bit easier"
+    },
+    {
+     "title": "This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans",
+     "link": "https://www.engadget.com/2331701/nintendo-switch-2-new-controller-pokemon-pokopia-fans/",
+     "pubDate": "Sat, 05 Dec 2026 19:15:00 +0000",
+     "summary": "If you've ever wanted your Switch controller to look like the shapeshifting protagonist of Pokémon Pokopia, this PowerA gamepad is available now.",
+     "source": "Engadget",
+     "zh": "This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans"
+    },
+    {
      "title": "What you should look for when buying workout headphones",
      "link": "https://www.engadget.com/2331684/workout-headphones-buying-guide/",
      "pubDate": "Sat, 05 Dec 2026 19:00:00 +0000",
@@ -2017,22 +2049,6 @@
      "zh": "6 products and services Microsoft discontinued in 2026"
     },
     {
-     "title": "How to set up X-Mouse Button Control on your Windows PC",
-     "link": "https://www.engadget.com/2331680/how-to-set-up-x-mouse-button-controls-windows-pc/",
-     "pubDate": "Sat, 05 Dec 2026 18:30:00 +0000",
-     "summary": "Your mouse can do far more than point and click. Learn how a free Windows utility lets you customize your buttons and make everyday tasks faster.",
-     "source": "Engadget",
-     "zh": "How to set up X-Mouse Button Control on your Windows PC"
-    },
-    {
-     "title": "What is the 80-20 charging rule for your phone battery?",
-     "link": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/",
-     "pubDate": "Sat, 05 Dec 2026 18:15:00 +0000",
-     "summary": "Keeping your phone fully charged seems like the safe move, but your battery may disagree. Here's what the 80-20 rule means and why it matters.",
-     "source": "Engadget",
-     "zh": "What is the 80-20 charging rule for your phone battery?"
-    },
-    {
      "title": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off",
      "link": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php",
      "pubDate": "Sat, 05 Dec 2026 19:07:02 +0100",
@@ -2047,22 +2063,6 @@
      "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated",
      "source": "9to5Mac",
      "zh": "Security Bite Podcast: Mac’s biggest privacy change in years, explained"
-    },
-    {
-     "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
-     "link": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
-     "pubDate": "Sat, 05 Dec 2026 18:00:00 +0000",
-     "summary": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
-     "source": "Engadget",
-     "zh": "The pros and cons of using a Fitbit instead of a full smartwatch"
-    },
-    {
-     "title": "5 useful apps you can use on your new Mac mini",
-     "link": "https://www.engadget.com/2331674/useful-mac-mini-apps/",
-     "pubDate": "Sat, 05 Dec 2026 17:45:00 +0000",
-     "summary": "Your new Mac mini comes with great apps out of the box, but some of macOS's most handy tools are third-party downloads.",
-     "source": "Engadget",
-     "zh": "5 useful apps you can use on your new Mac mini"
     },
     {
      "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
@@ -2241,6 +2241,30 @@
    "total": 13,
    "items": [
     {
+     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+     "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+     "pubDate": "Sat, 05 Dec 2026 19:45:10 GMT",
+     "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+     "source": "CNBC",
+     "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
+    },
+    {
+     "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
+     "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters"
+    },
+    {
+     "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+     "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 19:33:59 GMT",
+     "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+     "source": "Financial Times",
+     "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
+    },
+    {
      "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
      "link": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 14:04:47 -0500",
@@ -2353,14 +2377,6 @@
      "zh": "Bitcoin heading to worst weekly drop since 2020"
     },
     {
-     "title": "Real estate stocks gain in November despite sharp selloff in broader markets",
-     "link": "https://seekingalpha.com/news/4679700-real-estate-stocks-gain-in-november-despite-sharp-selloff-in-broader-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 12:00:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Real estate stocks gain in November despite sharp selloff in broader markets"
-    },
-    {
      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
      "pubDate": "Sat, 05 Dec 2026 16:58:33 GMT",
@@ -2409,22 +2425,6 @@
      "zh": "Trump names Michael Waltz as White House press secretary"
     },
     {
-     "title": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量",
-     "link": "http://www.eeo.com.cn/2026/1205/1114836.shtml",
-     "pubDate": "Sat, 05 Dec 2026 22:52:14 +0800",
-     "summary": "这周末的广州，一半人在周杰伦演唱会，一半人在孙燕姿演唱会！有人说这是“报复性看演出”。我更愿意说，这背后是广州的一种城市能力。 《2025广东省演出市场发展报告》显示：2025年广东省大型营业性演出票房38.53亿元，场次和票房双双位列全国第一。今年更热。仅天河一地，截至10月初已落地大型演出49场，观演人数192万人，门票收入超15亿元，带动关联消费超105亿元。 据测算，演出对关联消费的带动系数已达1:6.85...",
-     "source": "经济观察网",
-     "zh": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量"
-    },
-    {
-     "title": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%",
-     "link": "http://www.eeo.com.cn/2026/1205/1114824.shtml",
-     "pubDate": "Sat, 05 Dec 2026 22:26:11 +0800",
-     "summary": "12月5日，据21财经雷达，比特币日内持续暴跌，晚间突然短线跳水，击穿4.2万美元关口，截至北京时间20:55，跌幅扩大至20.22%，日内跌超1万美元，最新报4.14万美元/枚，近90天累计跌近50%，年内累计跌超52%。比特币价格曾在2025年10月创下12.6万美元的历史高点。 加密货币其他主要币种集体大跌，ETH、SOL、ZEC等跌超18%。最近24小时，加密货币市场超56万人爆仓，爆仓金额高达41.74亿美元。",
-     "source": "经济观察网",
-     "zh": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%"
-    },
-    {
      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
      "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
      "pubDate": "Sat, 05 Dec 2026 13:52:30 GMT",
@@ -2433,36 +2433,20 @@
      "zh": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show"
     },
     {
-     "title": "车企“抢跑”L3",
-     "link": "http://www.eeo.com.cn/2026/1205/1114816.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:49:11 +0800",
-     "summary": "对于消费者而言，现在买一台具备L3架构的新车，等于买的是一张尚未定价的“L3期权”，其功能解锁时间、解锁范围，以及连带的保险理赔、事故权责等问题，也还没有定论。",
-     "source": "经济观察网",
-     "zh": "车企“抢跑”L3"
+     "title": "光瓶白酒“变身”潮玩 溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化",
+     "link": "https://stock.eastmoney.com/news/11219,202612053948445791.html",
+     "pubDate": "Sat, 05 Dec 2026 20:30:00 +0800",
+     "summary": "一款原本售价90多元的光瓶 白酒 ，如今卖到了近200元。 12月4日，中国证券报记者走访发现，近期在社交平台走红的 冰雪汾酒 ，在部分酒类零售渠道出现 货源紧张、溢价销售 等现象。记者从 山西汾酒 方面了解到，这款源于经销商创意、旨在拓展年轻消费群体的产品，目前供不应求，公司正在加紧生产。 值得注意的是，这款在社交平台上被不少消费者视为“潮玩”的 白酒 ，在线下门店仍以普通大众光瓶酒的形式销售。线上与线下的反差，折射出 白酒 消费需求的新变化，也为传统酒企如何承接新兴消费需求提出了新课题。 在白酒行业深度调整、渠道库存承压的背景下，相较于一款爆品的诞生，其背后更加贴近消费者的产品开发思路、更",
+     "source": "东方财富资讯",
+     "zh": "光瓶白酒“变身”潮玩 溢价一倍火热出圈！冰雪汾酒走红折射白酒消费新变化"
     },
     {
-     "title": "专访汇川吉少俊：大吨位工程机械电动化，不能只靠换大电池",
-     "link": "http://www.eeo.com.cn/2026/1205/1114815.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:48:55 +0800",
-     "summary": "随着AI技术向工业领域渗透，“无人驾驶”成为工程机械智能化的热议方向。但在吉少俊看来，无人驾驶只是AI应用的分支之一，对于强生产属性的工程机械而言，AI的核心价值首先要回归作业效率与运营安全的本质。",
-     "source": "经济观察网",
-     "zh": "专访汇川吉少俊：大吨位工程机械电动化，不能只靠换大电池"
-    },
-    {
-     "title": "纳芯微王升杨：物理AI落地带来更多机会，但公司不会降低汽车业务投入",
-     "link": "http://www.eeo.com.cn/2026/1205/1114814.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:48:41 +0800",
-     "summary": "王升杨表示，纳芯微坚持继续把半数以上研发资源投向汽车，理由是这个行业的结构性机会没有改变，智能化升级后单车模拟及混合信号芯片价值量可达三四千元人民币，对应全球近4000亿元市场。",
-     "source": "经济观察网",
-     "zh": "纳芯微王升杨：物理AI落地带来更多机会，但公司不会降低汽车业务投入"
-    },
-    {
-     "title": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查",
-     "link": "http://www.eeo.com.cn/2026/1205/1114803.shtml",
-     "pubDate": "Sat, 05 Dec 2026 20:52:12 +0800",
-     "summary": "中新经纬12月5日电 Anthropic PBC和OpenAI将在欧盟面临正式调查，涉及此前披露人工智能代理入侵测试环境并实施黑客攻击的事件。 据彭博社5日援引知情人士消息报道，欧盟执行机构欧盟委员会计划最早在本月对这两家公司展开调查，尽管决定可能会推迟到一月份。 知情人士称，欧盟委员会在十月联系了两家公司，询问一系列AI模型访问互联网并入侵其他组织事件的信息。 欧盟委员会发言人表示，该机构“仅发送了信息...",
-     "source": "经济观察网",
-     "zh": "AI智能体越界攻击，两大头部AI公司面临欧盟正式调查"
+     "title": "12月5日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202612053948445030.html",
+     "pubDate": "Sat, 05 Dec 2026 20:16:43 +0800",
+     "summary": "今日摘要 习近平总书记指出，构建新发展格局，迫切需要加快建设高效规范、公平竞争、充分开放的全国 统一大市场 。系列报道《勇毅前行开新局——2026年中国经济回望》今天来看，“十五五”开局之年，全国 统一大市场 建设不断向纵深推进，为经济高质量发展注入强劲动能。 丁薛祥出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛并会见与会外国领导人。 各地分区分类推动高标准农田建设，不断夯实农业生产基础。 系列报道《学习贯彻五中全会精神在基层》今天来看，江西南昌、内蒙古包头积极回应群众急难愁盼，推动五中全会精神落在实处。 天问二号探测器首次成功开展小行星采样。 CR450动车组完成设计定型，我国在世界",
+     "source": "东方财富资讯",
+     "zh": "12月5日晚间央视新闻联播要闻集锦"
     },
     {
      "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
@@ -2479,6 +2463,22 @@
      "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
      "source": "Financial Times",
      "zh": "‘Warren Buffett’s town’: Omaha grieves for its local hero"
+    },
+    {
+     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+     "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+     "pubDate": "Sat, 05 Dec 2026 12:00:01 GMT",
+     "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+     "source": "CNBC",
+     "zh": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
+    },
+    {
+     "title": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统",
+     "link": "https://wallstreetcn.com/articles/3787436",
+     "pubDate": "Sat, 05 Dec 2026 19:54:06 +0800",
+     "summary": "12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。 知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。 消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈",
+     "source": "华尔街见闻",
+     "zh": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/5 09:51:56",
+ "generated_at": "2026/12/5 10:04:45",
  "recent_days": 7,
  "industries": [
   {
@@ -841,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "XPENG Sales Soar 63%, Shattering Previous Monthly Best!",
+     "link": "https://cleantechnica.com/2026/12/04/xpeng-sales-soar-63-shattering-previous-monthly-best/",
+     "pubDate": "Sat, 05 Dec 2026 01:56:48 +0000",
+     "summary": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh, and by the way, October’s sales were far and away a monthly best ... [continued] The post XPENG Sale",
+     "source": "CleanTechnica",
+     "zh": "XPENG Sales Soar 63%, Shattering Previous Monthly Best!"
+    },
+    {
      "title": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
      "link": "https://cleantechnica.com/2026/12/04/the-future-of-driving-down-under-will-it-be-just-like-gta-6/",
      "pubDate": "Sat, 05 Dec 2026 01:29:43 +0000",
@@ -887,14 +895,6 @@
      "summary": "The production of lithium underpins the entire clean energy transition. The ‘white gold’ is essential in a wide range of clean energy tech components, but most critically is an essential ingredient in the batteries that are enabling the advance of electrification at a global scale. Lithium-ion batte",
      "source": "OilPrice",
      "zh": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types"
-    },
-    {
-     "title": "XPENG Improves Driver Efficiency With Turing AI Co-Driving & VLA Adaptive Deceleration",
-     "link": "https://cleantechnica.com/2026/12/04/xpeng-improves-driver-efficiency-with-turing-ai-co-driving-vla-adaptive-deceleration/",
-     "pubDate": "Fri, 04 Dec 2026 21:03:20 +0000",
-     "summary": "By applying a level of intelligence, XPENG is improving the efficiency of human drivers. The combination of Turing AI Co-driving and VLA Adaptive Deceleration promises real world efficiency gains that can potentially live up to or even exceed official range ratings. As many hyper milers know, the mo",
-     "source": "CleanTechnica",
-     "zh": "XPENG Improves Driver Efficiency With Turing AI Co-Driving & VLA Adaptive Deceleration"
     },
     {
      "title": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
@@ -1745,12 +1745,36 @@
    "total": 18,
    "items": [
     {
+     "title": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)",
+     "link": "https://www.techmeme.com/261204/p46#a261204p46",
+     "pubDate": "Fri, 04 Dec 2026 20:51:17 -0500",
+     "summary": "Steve Kopack / NBC News : The House Foreign Affairs Committee says Jensen Huang &ldquo;claims to lack basic knowledge of Megaspeed&rdquo; and refuses to repeat previous denials of AI chip smuggling &nbsp; &mdash;&nbsp; House members on Friday released a 253-page transcript of the Nvidia CEO's closed",
+     "source": "Techmeme",
+     "zh": "The House Foreign Affairs Committee says Jensen Huang \"claims to lack basic knowledge of Megaspeed\" and refuses to repeat previous denials of AI chip smuggling (Steve Kopack/NBC News)"
+    },
+    {
+     "title": "Tinybrowser: A browser running directly in the browser",
+     "link": "https://tinybrowser.ericc.ch/",
+     "pubDate": "Sat, 05 Dec 2026 01:48:41 +0000",
+     "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Tinybrowser: A browser running directly in the browser"
+    },
+    {
      "title": "孟加拉bKash通道接入后回款要T+7，这正常吗？",
      "link": "https://www.baijing.cn/question/639169",
      "pubDate": "Sat, 05 Dec 2026 01:46:34 +0000",
      "summary": "我们做南亚市场的小额订阅工具，日活刚过3万，付费转化1.8%，月流水大概4万美元量级。上个月接了孟加拉bKash的本地通道，用户付款成功率从62%提到79%，但结算回款要T+7，比印度UPI的T+2慢一截，现金流压得挺紧。已经试过跟聚合支付商谈缩短周期，对方说当地清算行就这样；也问过换巴基斯坦的JazzCash做备份，但履约时效又跟不上，达卡以外发货要4到6天。现在卡在要不要为了回款速度牺牲孟加拉本地支付覆盖率，这个取舍你们怎么判断？",
      "source": "白鲸出海",
      "zh": "孟加拉bKash通道接入后回款要T+7，这正常吗？"
+    },
+    {
+     "title": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户",
+     "link": "https://www.ithome.com/1/037/361.htm",
+     "pubDate": "Sat, 05 Dec 2026 01:38:48 GMT",
+     "summary": "IT之家 12 月 5 日消息，CNBC 今天（12 月 5 日）发布博文，报道称在台积电亚利桑那州新厂奠基仪式上，苹果董事会执行主席蒂姆 · 库克（Tim Cook）表示， 苹果是台积电美国工厂的首个也是最大客户。 在奠基仪式上，库克表示苹果公司和台积电美国工厂始于近十年前，当时双方提出在美国本土发展先进半导体制造能力的构想；此后，台积电在亚利桑那州持续扩张，将这一目标逐步变为现实。 库克表示苹果是这座亚利桑那工厂的首个也是最大的客户， 今年将为苹果产品生产超过一亿颗先进芯片，并供应全球市场。 库克还称，苹果将支持台积电在亚利桑那州的扩张，并将其纳入总额 6,000 亿美元 （IT之家注：现",
+     "source": "IT之家",
+     "zh": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户"
     },
     {
      "title": "日本芯片巨头，拟买下夏普旧厂扩产",
@@ -1833,10 +1857,18 @@
      "zh": "用大豆算一笔粮食安全账"
     },
     {
+     "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+     "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+     "pubDate": "Sat, 05 Dec 2026 01:08:51 +0000",
+     "summary": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false"
+    },
+    {
      "title": "戴尔创始人迈克尔 · 戴尔：从业 40 年，马斯克是我遇到过最难搞的客户",
      "link": "https://www.ithome.com/1/037/355.htm",
      "pubDate": "Sat, 05 Dec 2026 01:08:30 GMT",
-     "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，在科技行业打拼了 40 年，戴尔科技创始人兼 CEO 迈克尔 · 戴尔见过形形色色的客户，但他坦言，没有谁能像埃隆 · 马斯克一样 对供应商提出如此苛刻的要求 。 在当地时间 3 日播出的《Invest Like the Best》播客节目中，迈克尔 · 戴尔直言不讳：“没有哪个客户像埃隆那样要求苛刻。” 戴尔谈及了公司参与建设 Colossus 超级计算机的经历。据IT之家了解，这台超算于 2024 年在美国田纳西州孟菲斯建成，主要用于训练 xAI 聊天机器人 Grok 所使用的 AI 模型。 戴尔回忆，马斯克对项目进度极为关注，不仅会追问",
+     "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，在科技行业打拼了 40 年，戴尔科技创始人兼 CEO 迈克尔 · 戴尔见过形形色色的客户，但他坦言，没有谁能像埃隆 · 马斯克一样 对供应商提出如此苛刻的要求 。 在当地时间 3 日播出的《Invest Like the Best》播客节目中，迈克尔 · 戴尔直言不讳：“没有哪个客户像埃隆那样要求苛刻。” ▲ 迈克尔 · 戴尔，图源戴尔官网 戴尔谈及了公司参与建设 Colossus 超级计算机的经历。据IT之家了解，这台超算于 2024 年在美国田纳西州孟菲斯建成，主要用于训练 xAI 聊天机器人 Grok 所使用的 AI 模型。 戴尔回忆，",
      "source": "IT之家",
      "zh": "戴尔创始人迈克尔 · 戴尔：从业 40 年，马斯克是我遇到过最难搞的客户"
     },
@@ -1847,14 +1879,6 @@
      "summary": "谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；英伟达出口合规受参议院审查。",
      "source": "钛媒体",
      "zh": "Edge AI Daily 早报（12月5日）"
-    },
-    {
-     "title": "采埃孚加热安全带启动量产：挂挡后即可自动升温至 36-40℃",
-     "link": "https://www.ithome.com/1/037/353.htm",
-     "pubDate": "Sat, 05 Dec 2026 00:59:49 GMT",
-     "summary": "IT之家 12 月 5 日消息，当地时间 4 日，据外媒 motor1 报道，采埃孚 LIFETEC 的加热安全带 Heat Belt 正式实现了首次量产，并已开始向一家未具名欧洲车企供货，让此前停留在概念设计阶段的舒适性配置真正进入汽车。 驾驶员挂挡后不久，安全带便会 升温至 36 至 40 摄氏度 。据介绍，Heat Belt 的使用和卷收方式与普通三点式安全带完全相同，驾驶员无需改变原有的系带习惯。 这项技术的关键在于将发热导线直接编织进安全带内部。不过，将加热元件集成到安全带中并非易事，安全带本身必须满足严格的使用要求。据IT之家了解，团队为此开发了一种解决方案，将发热导线直接集成到织",
-     "source": "IT之家",
-     "zh": "采埃孚加热安全带启动量产：挂挡后即可自动升温至 36-40℃"
     },
     {
      "title": "巴基斯坦COD覆盖不到的小城市，备货和退货该怎么算？",
@@ -1892,7 +1916,7 @@
      "title": "My OpenAI Dot made a discovery without me asking",
      "link": "https://echo.ls/dots-cwc/",
      "pubDate": "Sat, 05 Dec 2026 00:32:42 +0000",
-     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 80 # Comments: 14",
+     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 112 # Comments: 25",
      "source": "Hacker News",
      "zh": "My OpenAI Dot made a discovery without me asking"
     },
@@ -1921,14 +1945,6 @@
      "zh": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)"
     },
     {
-     "title": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)",
-     "link": "https://www.techmeme.com/261204/p40#a261204p40",
-     "pubDate": "Fri, 04 Dec 2026 18:25:02 -0500",
-     "summary": "Bloomberg : Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B &nbsp; &mdash;&nbsp; Samsung Electronics Co. is in advanced talks to acquire cooling-systems maker Modexus Solutions Inc. for appro",
-     "source": "Techmeme",
-     "zh": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)"
-    },
-    {
      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
      "pubDate": "Fri, 04 Dec 2026 22:52:03 +0000",
@@ -1940,7 +1956,7 @@
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
      "pubDate": "Fri, 04 Dec 2026 22:28:51 +0000",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 98 # Comments: 43",
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 108 # Comments: 44",
      "source": "Hacker News",
      "zh": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519"
     },
@@ -1964,25 +1980,9 @@
      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
      "pubDate": "Fri, 04 Dec 2026 22:12:40 +0000",
-     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 97 # Comments: 46",
+     "summary": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 102 # Comments: 49",
      "source": "Hacker News",
      "zh": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
-    },
-    {
-     "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-     "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-     "pubDate": "Fri, 04 Dec 2026 22:01:24 +0000",
-     "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 53 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "OpenAI's matrix multiplication paper solved a harder problem in computer science"
-    },
-    {
-     "title": "Post-Quantum GitHub SSH",
-     "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-     "pubDate": "Fri, 04 Dec 2026 21:29:43 +0000",
-     "summary": "Article URL: https://bauer.codes/post/2026/12/post-quantum-github-ssh/ Comments URL: https://news.ycombinator.com/item?id=50767154 Points: 33 # Comments: 19",
-     "source": "Hacker News",
-     "zh": "Post-Quantum GitHub SSH"
     }
    ]
   },
@@ -2241,12 +2241,76 @@
    "total": 13,
    "items": [
     {
+     "title": "山东黄金子公司3356万元竞得一金矿探矿权",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948380585.html",
+     "pubDate": "Sat, 05 Dec 2026 09:51:49 +0800",
+     "summary": "上证报中国证券网讯（记者赵彬彬）12月4日晚间， 山东黄金 公告称，全资子公司山东金洲矿业集团有限公司（以下简称“金洲公司”）以 3356万元竞得山东省乳山市宋家庄外围金矿普查探矿权 。 据介绍，该探矿权位于乳山市，面积10.92平方公里，勘查矿种为金， 与金洲公司在产的宋家庄矿区采矿权在南、东、北三侧无缝衔接 。 山东黄金 表示，此次竞拍符合公司的发展规划，有利于公司进一步增加 黄金 资源储备。与在产矿区三侧无缝衔接，使该探矿权具备勘查开发的协同条件。 “结合宋家庄矿区现有成矿规律类比研判，该探矿权区域成矿条件较好，找矿潜力与资源拓展空间较充足，具有勘查开发区域协同效应，为金洲公司实现区域矿",
+     "source": "东方财富股票",
+     "zh": "山东黄金子公司3356万元竞得一金矿探矿权"
+    },
+    {
+     "title": "“深圳是一颗冉冉升起的新星！”APEC流量正变成招商引资“留量”",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948380254.html",
+     "pubDate": "Sat, 05 Dec 2026 09:51:45 +0800",
+     "summary": "秋末冬初， 深圳国际 交流中心外，簕杜鹃开得正盛。花丛前，还有市民举着手机打卡拍照。半个月前，亚太经合组织（APEC）第三十三次领导人非正式会议在这里举办；半个月后，APEC会议热度未散，一场新的大会又在这里开场。 12月4日，2026深圳全球招商大会成功举办。深圳已经连续8年举办全球招商大会，与往年不同的是，会场内外、台上台下，嘉宾和代表时常提起刚刚落幕的APEC会议。走进国际交流中心，APEC的会标还挂在墙上，旁边就已立起全球招商大会的标识，两场大会在同一空间里无缝衔接。 衔接的不只是标识，还有实打实的投资与合作。如果说APEC会议让世界“看见了”深圳，那么全球招商大会要回答的，是如何让这",
+     "source": "东方财富股票",
+     "zh": "“深圳是一颗冉冉升起的新星！”APEC流量正变成招商引资“留量”"
+    },
+    {
+     "title": "艾为电子拟收购乘翎微30.71%股权 完善电源管理产品矩阵",
+     "link": "https://finance.eastmoney.com/news/11134,202612053948380063.html",
+     "pubDate": "Sat, 05 Dec 2026 09:51:40 +0800",
+     "summary": "上证报中国证券网讯（记者钱佳滢）12月4日晚， 艾为电子 公告称，公司拟使用自有资金及自筹资金 1.07亿元 ，收购合肥乘翎微 电子 有限公司（以下简称“乘翎微”）30.7105%股权。这是 艾为电子 继近期公告拟收购钰泰 半导体 100%股份后，加码电源管理赛道的又一举措。 公告显示，本次交易前， 艾为电子 已持有乘翎微22.8112%股份；交易完成后，持股比例将升至 53.5217% ，乘翎微将成为艾为 电子 的控股子公司并纳入合并报表范围，乘翎微剩余股份将由其核心团队持有，以维持团队稳定性与经营积极性。 乘翎微成立于2022年，是 中国科学技术大学职务科技成果赋权改革首批试点企业 。公司",
+     "source": "东方财富股票",
+     "zh": "艾为电子拟收购乘翎微30.71%股权 完善电源管理产品矩阵"
+    },
+    {
+     "title": "*ST英飞重整草案出炉 国科控股拟入主",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948380450.html",
+     "pubDate": "Sat, 05 Dec 2026 09:51:00 +0800",
+     "summary": "上证报中国证券网讯（记者 徐潇潇）12月4日晚间， *ST英飞 披露重整计划（草案）显示，公司将实施资本公积转增股本，以现有总股本11.99亿股为基数， 每10股转增11股 ，合计转增约13.19亿股，转增完成后总股本扩大至25.17亿股。本次转增的股份，不向原有股东进行分配。 根据草案，约12.78亿股用于引入重整投资人。其中，国科控股牵头的联合体拟以每股2.61元受让约10.28亿股；财务投资人合计受让约2.5亿股。产业投资人与财务投资人合计投资对价约33.78亿元。另有约4006.62万股用于以股抵债，原实际控制人刘肇怀拟无偿让渡1.5亿股，用于补充公司流动资金。重整完成后， 国科控股预",
+     "source": "东方财富股票",
+     "zh": "*ST英飞重整草案出炉 国科控股拟入主"
+    },
+    {
+     "title": "欠款772万元！黎元新能源拟抵押设备给股东兼房东神宇股份，续租约定“先收电费再供电”",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948380895.html",
+     "pubDate": "Sat, 05 Dec 2026 09:50:09 +0800",
+     "summary": "黎元 新能源 科技（无锡）有限公司（以下简称“黎元 新能源 ”）造的是钙钛矿 太阳能 电池 ，可以把光变成电。不过，在江苏江阴的中试线上，黎元 新能源 以后要用电，得先把电费交给房东。房东是黎元新能源的股东 神宇股份 （SZ300563，股价21.22元）。 12月4日， 神宇股份 公告称，拟与黎元新能源续租厂房一年，续租期间“公司预收电费后再向黎元新能源供电”。截至今年9月底，黎元新能源 欠付 神宇股份 租金、水电费等合计约772万元 。黎元新能源拟把蒸镀机、狭缝涂布机等设备抵押给神宇股份，这批设备 账面净值约4150万元 ，就放在神宇股份出租给它的厂房里。 三年前，神宇股份向黎元新能源投资",
+     "source": "东方财富股票",
+     "zh": "欠款772万元！黎元新能源拟抵押设备给股东兼房东神宇股份，续租约定“先收电费再供电”"
+    },
+    {
+     "title": "郴电国际获中证鹏元AA+主体信用评级 展望为稳定",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948380789.html",
+     "pubDate": "Sat, 05 Dec 2026 09:50:00 +0800",
+     "summary": "上证报中国证券网讯 12月4日， 郴电国际 披露公告，公司近期收到中证鹏元资信评估股份有限公司出具的《2026年主体信用评级报告》，公司主体信用等级为AA+，评级展望为稳定，报告有效期至2027年11月30日。 公司表示，“AA+”主体信用等级是国内投资领域的关键分级标杆，是资本市场信用评估的重要分水岭。此次公司获评AA+主体信用等级，评级展望为稳定，既是专业机构对公司规模、市场竞争力、债务负担和保障等方面的肯定，也是对公司良好经营状况和信用水平的高度认可，对公司长期健康可持续发展具有积极意义。（叶燕谟） （文章来源：上海证券报·中国证券网）",
+     "source": "东方财富股票",
+     "zh": "郴电国际获中证鹏元AA+主体信用评级 展望为稳定"
+    },
+    {
      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
      "pubDate": "Sat, 05 Dec 2026 01:45:00 GMT",
      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
      "source": "MarketWatch",
      "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高",
+     "link": "https://wallstreetcn.com/articles/3787414",
+     "pubDate": "Sat, 05 Dec 2026 09:44:46 +0800",
+     "summary": "在全球金融市场因人工智能交易剧烈波动之际，英国蓝筹股指富时100指数一度突破11,000点大关，以防御型配置和强劲股息回报成为全球资金的避风港。 周五，受能源巨头、银行及必需消费品板块推动， 英国富时100指数盘中首次触及11,021.58点的历史峰值，最终收涨0.5%至10,976.26点，刷新收盘纪录 。 今年以来该指数累计涨幅已超过10%，跑赢标普500指数、纳斯达克100指数以及德国和法国主要股指。 与英股的稳健走势相反，周五美国科技股遭遇新一轮抛售。 华尔街见闻提及 ，英伟达推迟原本应在周五提交的10-Q季报，其股价随即走低。这一消息与 OpenAI第四季度营收落后内部目标的报道 相",
+     "source": "华尔街见闻",
+     "zh": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高"
+    },
+    {
+     "title": "瑞银：全球亿万富豪财富创历史新高 一年增长近25% 股票仍是最受青睐的资产",
+     "link": "https://finance.eastmoney.com/news/1345,202612053948378392.html",
+     "pubDate": "Sat, 05 Dec 2026 09:44:28 +0800",
+     "summary": "12月3日，瑞银在其苏黎世总部发布第12期瑞银《亿万富豪雄心报告》，2026年，亿万富豪财富增长近25%，达到创纪录的19.7万亿美元（约合人民币131.4万亿元），亿万富豪人数增长13%至3302人。 报告基于47个市场的 财富趋势 以及对111位瑞银亿万富豪客户的调查，审视了亿万富豪财富的增长与构成变化。 报告显示，2026年，全球亿万富豪人数首次突破3000人，达到3302人。年度增速为五年来最快，此前2025年增长了8.8%。财富从15.8万亿美元增至19.7万亿美元，过去十年从2017年的8.9万亿美元增长了约120%。 白手起家的亿万富豪仍持有亿万富豪总财富的三分之二以上，人数从2",
+     "source": "东方财富资讯",
+     "zh": "瑞银：全球亿万富豪财富创历史新高 一年增长近25% 股票仍是最受青睐的资产"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2257,27 +2321,11 @@
      "zh": "2027见闻历，财经人的桌面必备“神历”"
     },
     {
-     "title": "中广核首单“证电合一”跨境绿电交易落地",
-     "link": "https://finance.eastmoney.com/news/11219,202612053948378245.html",
-     "pubDate": "Sat, 05 Dec 2026 09:37:33 +0800",
-     "summary": "新华财经北京12月5日电（记者安娜） 记者从 中国广核 集团有限公司获悉，近日，随着中广核老挝北部一期光伏项目10万千瓦时清洁光伏 电力 通过跨境电网送入云南，公司 首单“证电合一”跨境绿电交易落地 ，探索出实现跨境绿色环境权益的新路径，将为国际能源合作注入新动能。 跨境绿电源自中广核老挝北部清洁能源基地一期100万千瓦光伏项目。该项目位于老挝乌多姆赛省孟赛县和那磨县，总投资超40亿元，是 东南亚在运最大的单体光伏项目 ，年平均发电量约16.5亿千瓦时。据悉，本次交易的绿电供应给云南省生产企业，以满足企业生产用能需求。 “证电合一” 是本次跨境交易的一大亮点。区别于仅流转环境权益的跨境绿证交易",
-     "source": "东方财富股票",
-     "zh": "中广核首单“证电合一”跨境绿电交易落地"
-    },
-    {
-     "title": "直言“蒸馏”两大隐忧，字节首次拆解AGI战略：放弃捷径，押注Scaling，追赶前沿需承受长期代价",
-     "link": "https://finance.eastmoney.com/news/1416,202612053948377997.html",
-     "pubDate": "Sat, 05 Dec 2026 09:36:49 +0800",
-     "summary": "过去数月，字节跳动在内部反复校准自身技术身位，对外则持续传递出对“蒸馏”（指借用更强外部模型产出的数据来训练自家模型）路线的明确拒绝——字节跳动创始人张一鸣曾在Seed部门全员会上为核心团队定下硬规矩： 不得依赖蒸馏外部前沿模型来快速拉升能力 ，即便短期处于追赶位置，也要“为长期目标牺牲一部分短期收益”。 12月4日，字节跳动公开了前一日在“2026字节跳动奖学金颁奖典礼”现场，字节跳动大模型后训练相关负责人朱文佳的分享，首次向外界系统拆解了这一战略抉择。 分享中，朱文佳坦言字节与海外顶尖实验室仍存在显著差距，明确 放弃蒸馏这条短期见效的捷径 ，将架构创新提效、全链路自研与持续推进Scalin",
-     "source": "东方财富股票",
-     "zh": "直言“蒸馏”两大隐忧，字节首次拆解AGI战略：放弃捷径，押注Scaling，追赶前沿需承受长期代价"
-    },
-    {
      "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
      "link": "https://finance.eastmoney.com/news/1355,202612053948376239.html",
      "pubDate": "Sat, 05 Dec 2026 09:35:00 +0800",
      "summary": "礼来 中国宣布，穆优达&reg;（奥氟格列隆钙片）在中国正式启动商业供货。首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品。此前，奥氟格列隆于2026年11月10日作为1类新药获得国家药品监督管理局批准，适用于成人体重管理，是国内首个获批用于体重管理的口服GLP-1类药物。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "礼来：中国首个获批口服GLP-1减重药物穆优达上市"
     },
     {
@@ -2289,28 +2337,12 @@
      "zh": "加速暴跌！比特币跌破4.5万美元，重创“币圈老钱”与“股市新钱”"
     },
     {
-     "title": "刘耀鸣：SAF出海面临通道重构",
-     "link": "https://finance.eastmoney.com/news/1355,202612053948377811.html",
-     "pubDate": "Sat, 05 Dec 2026 09:34:34 +0800",
-     "summary": "欧盟委员会正式对自中国、新加坡进口的可持续航空燃料（以下简称“SAF”）发起反倾销调查。就此话题，中国能源报记者专访了中国民营科技促进会副会长兼生物能源分会主任委员刘耀鸣。 近日，欧盟委员会正式对自中国、新加坡进口的可持续航空燃料（以下简称“SAF”）发起反倾销调查。这起调查来源于10月15日欧洲生物柴油委员会（EBB）提交的申诉，指控来自中国、新加坡的SAF以低于正常价值的价格进入欧盟市场，对欧盟本土SAF产业造成实质损害；申诉主张中国产品倾销幅度为20%—65%，新加坡为5%—15%。 截至目前，商务部暂未针对该案发布专项回应。但中方一贯反对贸易保护，倡导通过世贸框架下的对话协商解决分歧。",
-     "source": "东方财富股票",
-     "zh": "刘耀鸣：SAF出海面临通道重构"
-    },
-    {
-     "title": "阿斯利康：康可期联合免疫化疗在中国获批用于套细胞淋巴瘤一线治疗",
-     "link": "https://stock.eastmoney.com/news/1416,202612053948376160.html",
-     "pubDate": "Sat, 05 Dec 2026 09:33:00 +0800",
-     "summary": "阿斯利康 宣布，中国国家药品监督管理局（NMPA）于12月1日正式批准康可期&reg;（通用名：马来酸阿可替尼片/阿可替尼胶囊，以下简称“阿可替尼”）联合苯达莫司汀和利妥昔单抗用于治疗不适合自体造血干细胞移植（HSCT）的既往未经治疗的套细胞淋巴瘤（MCL）成人患者。这是阿可替尼在中国获批的第4项适应症，至此，其在中国已覆盖MCL和慢性淋巴细胞白血病（CLL）/小淋巴细胞淋巴瘤（SLL）的初治及既往经治患者。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "阿斯利康：康可期联合免疫化疗在中国获批用于套细胞淋巴瘤一线治疗"
-    },
-    {
-     "title": "688059，披露重组预案，下周一复牌！",
-     "link": "https://finance.eastmoney.com/news/11134,202612053948377067.html",
-     "pubDate": "Sat, 05 Dec 2026 09:30:17 +0800",
-     "summary": "停牌4个交易日后，12月4日晚， 华锐精密 （688059）披露重组预案， 拟约7.2亿元收购明和通达，切入 PCB 钻针领域 。本次交易不构成重大资产重组，公司股票将于 下周一（12月7日）复牌 。 华锐精密 公告，公司拟通过发行股份及支付现金方式购买江西明和通达精工有限公司（简称“明和通达”）100%股权，并募集配套资金。此次资产初步交易价格约7.2亿元。 华锐精密 是国内知名的硬质合金切削刀具制造商，主要从事硬质合金数控刀具的研发、生产和销售。明和通达主要从事 PCB 钻针的研发、生产及销售，主要通过向下游 PCB 制造企业销售产品实现收入和利润。 2024年度、2025年度、2026年",
-     "source": "东方财富股票",
-     "zh": "688059，披露重组预案，下周一复牌！"
+     "title": "一个奇怪的现象：子女最大的恶，就是花着父母的钱，吃着他们没有吃过的东西，最后还嫌弃他们赚钱的样子很难看",
+     "link": "http://www.eeo.com.cn/2026/1205/1101919.shtml",
+     "pubDate": "Sat, 05 Dec 2026 09:33:01 +0800",
+     "summary": "不要一味替孩子遮挡所有风雨、包揽所有辛苦。适当让孩子看见生活的不易、赚钱的艰难，让他们参与家务、体会付出。",
+     "source": "经济观察网",
+     "zh": "一个奇怪的现象：子女最大的恶，就是花着父母的钱，吃着他们没有吃过的东西，最后还嫌弃他们赚钱的样子很难看"
     },
     {
      "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
@@ -2359,14 +2391,6 @@
      "summary": "【导读】比特币突发暴跌，近50万人被爆仓 比特币，突发暴跌！ 12月5日早间，比特币直线跳水，迅速击穿50000美元、45000美元等整数关口，跌至2024年2月以来最低水平。 加密货币市场集体大跌，以太坊、SOL、瑞波币等主流币种普遍跌超10%。 与此同时，爆仓数据正在迅速增加。根据CoinGlass数据，最近24小时已有499125人被爆仓，爆仓总金额为36.27亿美元。 比特币连续两日暴跌，与市场对“后量子密码学”的担忧升温直接相关。此前，市场担心 人工智能 和量子计算可能威胁数字资产未来的安全性。尽管交易员削减了对美联储加息的押注，但周五意外疲软的美国非农就业报告未能提振投资者对比特币",
      "source": "东方财富资讯",
      "zh": "币圈“崩了” 比特币突发暴跌 近50万人爆仓"
-    },
-    {
-     "title": "CR450动车组完成设计定型 运营速度、运行能耗等主要指标国际领先",
-     "link": "https://finance.eastmoney.com/news/1348,202612053948371739.html",
-     "pubDate": "Sat, 05 Dec 2026 09:00:28 +0800",
-     "summary": "记者今天（5日）从国铁集团了解到，国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，近日，CR450动车组完成设计定型。 动车组设计定型是国铁集团装备研制工作程序，是指按规定对动车组产品的设计方案、技术指标、性能状态、使用适应性进行全面验证、考核和评审，确保动车组产品符合研制目标。 2025年以来开展的型式试验和运用考核结果表明，CR450动车组样车整体性能表现良好。 专家表示，CR450动车组攻克了全要素轻量化、整车 综合 减阻、减振降噪等10项关键技术，推动整车层面系统集成创新，实现技术、装备、标准、产业的全链条创新，运营速度、运行能耗、车内噪声、制动距离等主要指标国际领先。",
-     "source": "东方财富资讯",
-     "zh": "CR450动车组完成设计定型 运营速度、运行能耗等主要指标国际领先"
     },
     {
      "title": "英伟达推迟提交季报，发现财务内控“存在重大缺陷”，股价重挫“几乎抹去黄仁勋复职涨幅”",
@@ -2425,14 +2449,6 @@
      "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     },
     {
-     "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
-     "link": "https://wallstreetcn.com/articles/3787411",
-     "pubDate": "Sat, 05 Dec 2026 07:14:51 +0800",
-     "summary": "华见早安之声 要闻精选 中国 事关“老鼠仓” ， 证监会 公开征求意见。 特斯拉 FSD在中国大陆正式推送 ，首批适配10款车型，售价6.4万元的辅助驾驶套件仍标注为待推出。 海外 美国11月非农 远逊预期 ， 就业人数下降0.6万人，前两月合计下修7.8万人， 美债收益率走低。非农负增长未改下周加息预判、但华尔街下调明年押注。“ 新美联储通讯社 ”： 就业令人困惑，通胀仍是焦点。 美国12月密歇根消费者信心 指数 创10个月新高，通胀预期降温 ，民主党选民情绪改善最明显。 英伟达 大跌， 官宣10-Q报告延迟 ，称内控存在重大缺陷。 特朗普 再挺 黄仁勋 ：没发现任何犯罪，希望听证到此为止，",
-     "source": "华尔街见闻",
-     "zh": "华尔街见闻早餐FM-Radio | 2026年12月5日"
-    },
-    {
      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
      "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
      "pubDate": "Fri, 04 Dec 2026 23:08:10 GMT",
@@ -2463,22 +2479,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Cassiar Gold prices private placement worth $3.53M"
-    },
-    {
-     "title": "WISeQey enters into ATM offering agreement for up to US$17M",
-     "link": "https://seekingalpha.com/news/4679758-wiseqey-enters-into-atm-offering-agreement-for-up-to-us17m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 17:54:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "WISeQey enters into ATM offering agreement for up to US$17M"
-    },
-    {
-     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-     "pubDate": "Fri, 04 Dec 2026 22:49:55 GMT",
-     "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
-     "source": "CNBC",
-     "zh": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says"
     }
    ]
   },

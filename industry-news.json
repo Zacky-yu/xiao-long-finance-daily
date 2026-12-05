@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/5 16:12:16",
+ "generated_at": "2026/12/5 16:31:52",
  "recent_days": 7,
  "industries": [
   {
@@ -15,6 +15,38 @@
      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since",
      "source": "BAIR Blog",
      "zh": "Fantastic ML Discoveries and Where to Find Them"
+    },
+    {
+     "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+     "link": "https://www.qbitai.com/2026/12/515458.html",
+     "pubDate": "Sat, 05 Dec 2026 07:43:14 +0000",
+     "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+     "source": "量子位",
+     "zh": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑"
+    },
+    {
+     "title": "最新研究：失眠怕不是缺维D了",
+     "link": "https://www.qbitai.com/2026/12/515422.html",
+     "pubDate": "Sat, 05 Dec 2026 05:18:55 +0000",
+     "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+     "source": "量子位",
+     "zh": "最新研究：失眠怕不是缺维D了"
+    },
+    {
+     "title": "Claude之父：黄仁勋是个贪婪的人",
+     "link": "https://www.qbitai.com/2026/12/515393.html",
+     "pubDate": "Sat, 05 Dec 2026 05:16:43 +0000",
+     "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+     "source": "量子位",
+     "zh": "Claude之父：黄仁勋是个贪婪的人"
+    },
+    {
+     "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+     "link": "https://www.qbitai.com/2026/12/515122.html",
+     "pubDate": "Sat, 05 Dec 2026 05:13:53 +0000",
+     "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+     "source": "量子位",
+     "zh": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了"
     },
     {
      "title": "NeurIPS 2026｜抛弃Mask，拥抱语音Token几何！GibbsTTS为度量诱导的离散流匹配补上两块关键拼图",
@@ -39,6 +71,22 @@
      "summary": "传话游戏",
      "source": "机器之心",
      "zh": "P=BQP传言引爆全网，OpenAI科学家紧急辟谣"
+    },
+    {
+     "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+     "link": "https://www.qbitai.com/2026/12/515109.html",
+     "pubDate": "Sat, 05 Dec 2026 02:55:22 +0000",
+     "summary": "AI解题就像直接抄答案",
+     "source": "量子位",
+     "zh": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊"
+    },
+    {
+     "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+     "link": "https://www.qbitai.com/2026/12/515097.html",
+     "pubDate": "Sat, 05 Dec 2026 02:22:46 +0000",
+     "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+     "source": "量子位",
+     "zh": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了"
     },
     {
      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -199,54 +247,6 @@
      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral prese",
      "source": "BAIR Blog",
      "zh": "BAIR at NeurIPS 2026"
-    },
-    {
-     "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-     "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
-     "pubDate": "Fri, 04 Dec 2026 08:17:08 +0000",
-     "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
-     "source": "MarkTechPost",
-     "zh": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling"
-    },
-    {
-     "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-     "link": "https://www.qbitai.com/2026/12/515018.html",
-     "pubDate": "Fri, 04 Dec 2026 06:37:47 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6"
-    },
-    {
-     "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-     "link": "https://www.qbitai.com/2026/12/514978.html",
-     "pubDate": "Fri, 04 Dec 2026 06:30:35 +0000",
-     "summary": "全组共用一个AI同事，超丝滑！",
-     "source": "量子位",
-     "zh": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样"
-    },
-    {
-     "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
-     "link": "https://www.qbitai.com/2026/12/514970.html",
-     "pubDate": "Fri, 04 Dec 2026 06:29:50 +0000",
-     "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
-     "source": "量子位",
-     "zh": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇"
-    },
-    {
-     "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
-     "link": "https://www.qbitai.com/2026/12/514935.html",
-     "pubDate": "Fri, 04 Dec 2026 06:24:02 +0000",
-     "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
-     "source": "量子位",
-     "zh": "面壁智能周树峰：密度定律推动智能从云端走向端侧"
-    },
-    {
-     "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
-     "link": "https://www.qbitai.com/2026/12/514932.html",
-     "pubDate": "Fri, 04 Dec 2026 06:17:48 +0000",
-     "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
-     "source": "量子位",
-     "zh": "开源中国D轮融资完成 穿越周期筑牢开发者底座"
     }
    ]
   },
@@ -303,6 +303,14 @@
      "summary": "From recognizing gestures to mastering conversation, researchers are giving robots the social intelligence they need to become welcome company, rather than tolerated tools. The post Teaching Robots to Read the Room appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Teaching Robots to Read the Room"
+    },
+    {
+     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
+     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
+     "source": "SemiAnalysis",
+     "zh": "No Red Flags: Jensen Is Back, But Things Have Changed"
     },
     {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
@@ -369,6 +377,14 @@
      "zh": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC"
     },
     {
+     "title": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishi-electric-041226.shtml",
+     "pubDate": "Fri, 4 Dec 2026 13:33:33 GMT",
+     "summary": "Tokyo-based Mitsubishi Electric Corp has started shipping samples of two new high-frequency devices for use in airborne, maritime, ground-based and weather observation radar systems: the S-band 200W internally matched field-effect transistor (IMFET) gallium nitride (GaN) amplifier and the L/S-band 2",
+     "source": "Semiconductor Today",
+     "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
+    },
+    {
      "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
      "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
      "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
@@ -383,6 +399,14 @@
      "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
      "source": "Electronics Weekly",
      "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
+     "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
+     "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
+     "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
+     "source": "Semiconductor Today",
+     "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
     },
     {
      "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
@@ -433,6 +457,14 @@
      "zh": "Arm and Infinity Nikki partner on Neural Super Sampling"
     },
     {
+     "title": "The Everything Store Now Sells Annapurna Silicon",
+     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
+     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
+     "source": "SemiAnalysis",
+     "zh": "The Everything Store Now Sells Annapurna Silicon"
+    },
+    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -449,52 +481,20 @@
      "zh": "CTO Interview with Anirudh Kothur of Tuple Technologies"
     },
     {
-     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
-     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
-     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
-     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
-     "source": "SemiWiki",
-     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
+     "title": "ST to acquire PICadvanced, expanding its silicon photonics design and development",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/st-picadvanced-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 17:57:34 GMT",
+     "summary": "STMicroelectronics of Geneva, Switzerland has agreed to acquire PICadvanced of Aveiro, Portugal, a photonics specialist with expertise spanning photonic integrated circuit (PIC) and electronic integrated circuit (EIC) design, electro-optical validation, and development services. Subject to customary",
+     "source": "Semiconductor Today",
+     "zh": "ST to acquire PICadvanced, expanding its silicon photonics design and development"
     },
     {
-     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
-     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
-     "pubDate": "Thu, 03 Dec 2026 14:00:15 +0000",
-     "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
-     "source": "SemiWiki",
-     "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
+     "title": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/silvaco-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 17:20:13 GMT",
+     "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
+     "source": "Semiconductor Today",
+     "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
     }
    ]
   },
@@ -1297,14 +1297,6 @@
      "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
     },
     {
-     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
-     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
-    },
-    {
      "title": "Sols 5091-5096: The Little Camera That Could",
      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
      "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
@@ -1335,14 +1327,6 @@
      "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous"
-    },
-    {
-     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
-     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
     },
     {
      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
@@ -1441,14 +1425,6 @@
      "zh": "ICON is Producing and Selling Simulated Moon Dust"
     },
     {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
-    },
-    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1497,22 +1473,6 @@
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
-     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
-     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
-    },
-    {
-     "title": "Latitude advances Zephyr second stage from factory to test stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
-     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Latitude advances Zephyr second stage from factory to test stand"
-    },
-    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
@@ -1527,6 +1487,46 @@
      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
      "source": "SpaceNews",
      "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
+    },
+    {
+     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
+     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
+     "source": "Spaceflight Now",
+     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
+    },
+    {
+     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
+     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
+     "source": "SpaceNews",
+     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
+    },
+    {
+     "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+     "pubDate": "Sat, 28 Nov 2026 19:17:04 +0000",
+     "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station"
+    },
+    {
+     "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+     "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+     "pubDate": "Sat, 28 Nov 2026 14:05:09 +0000",
+     "summary": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network"
+    },
+    {
+     "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+     "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+     "pubDate": "Sat, 28 Nov 2026 10:11:47 +0000",
+     "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
+     "source": "Spaceflight Now",
+     "zh": "Rocket Lab Electron launch marks new record for small-lift rocket"
     }
    ]
   },
@@ -1745,6 +1745,38 @@
    "total": 18,
    "items": [
     {
+     "title": "年内最后一波解禁高峰：7只股票规模超100亿元，交通银行一家超1000亿元",
+     "link": "https://www.huxiu.com/article/4911160.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 16:23:33 +0800",
+     "summary": "本文来自微信公众号： 时代周报 ，编辑：宋然，作者：赵鹏 A股即将迎来一波解禁洪峰。今年12月是全年A股解禁较为密集的月份，而绝大部分解禁集中在12月7日以后。 东方财富数据显示，12月，上交所、深交所、北交所三个交易所合计有182只股票解禁，共解禁307.695亿股，合计解禁市值达4695.84亿元。 12月7日之前，仅有27家上市公司解禁，除中国铀业（001280.SZ）解禁规模超过200亿元外，其余公司解禁规模均较为有限。这意味着，绝大部分解禁发生在未来19个交易日。 按12月4日收盘价计算，解禁规模超百亿元的股票分别有交通银行（601328.SH）、摩尔线程（688795.SH）、国际",
+     "source": "虎嗅",
+     "zh": "年内最后一波解禁高峰：7只股票规模超100亿元，交通银行一家超1000亿元"
+    },
+    {
+     "title": "美国也人口负增长了？比预测提前55年到来，2026年人口或减少超35万",
+     "link": "https://www.huxiu.com/article/4911159.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 16:22:58 +0800",
+     "summary": "本文来自微信公众号： 时代周报 ，编辑：梁励，作者：马欢 作为移民国家的美国，人口衰退竟比预期的要早55年？ 据中新社旗下的中国侨网12月3日报道，美国两大智库美国企业研究所（AEI）和布鲁金斯学会的学者近期发表研究报告指出，受总统特朗普收紧移民政策影响，美国今年人口可能出现236年来首次历史性负增长。 报告预计，2026年美国将净减少61.5万名移民，美国全国总人口数将呈现负增长。 如若成真，这也将是美国联邦政府自1790年开始人口普查以来，全国首次出现人口衰退。 按照此前美国人口普查局在2023年的预测，美国本该在2081年才会出现人口衰退，但现在可能要提前55年实现了。 2026年人口或",
+     "source": "虎嗅",
+     "zh": "美国也人口负增长了？比预测提前55年到来，2026年人口或减少超35万"
+    },
+    {
+     "title": "科研｜颜宁的24个数据点，谁来验算？",
+     "link": "https://www.huxiu.com/article/4911158.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 16:22:42 +0800",
+     "summary": "本文来自微信公众号： 西直门洞健 ，作者：医研堂堂主，原文标题：《科研｜颜宁的24个数据点，谁来验算？》 404个数据点，380个完全一致，另外24个存在差异。 有的多了一位数字，有的换了一位数字，有的少了一个负号。据质疑者比对，24个数字的变化有一个共同特点：更接近1。 两组数据来自今年6月10日发表在Nature上的一篇结构生物学论文。中国科学院院士、深圳医学科学院院长颜宁是三位共同通讯作者之一。 12月4日，颜宁在微博上讲述了过去20天团队内部核查的经过。另一位共同通讯作者、清华大学靳雪芹也公开作出了专业解释。 按照作者方的说法，这些引起轩然大波的数据点，原本就应该被剔除。 颜宁还写了一",
+     "source": "虎嗅",
+     "zh": "科研｜颜宁的24个数据点，谁来验算？"
+    },
+    {
+     "title": "2026是韩国屏厂十年来最差的一年 也是未来几年最好的一年",
+     "link": "https://www.huxiu.com/article/4911156.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 16:05:52 +0800",
+     "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白，原文标题：《2026是韩国屏厂十年来最差的一年 也是未来几年最好的一年》 从已经公布的数字看，今年上半年，韩国屏厂在全球显示市场的销售额份额跌到了过去十年的低位，但我认为，2026年可能还是未来几年里相对好打的一年。韩国显示产业协会按厂商国籍统计，今年上半年韩国厂商的份额只有28.8%，低于2016至2025年各完整年度和能够对照的2020年、2021年上半年的份额。按韩媒援引的协会统计，去年上半年这个数字还有29.7%。 2016年全年，按同一金额口径，韩国和中国大陆屏厂的全球显示市场份额分别为45.8%和17.6%。2024年中国大陆屏厂的",
+     "source": "虎嗅",
+     "zh": "2026是韩国屏厂十年来最差的一年 也是未来几年最好的一年"
+    },
+    {
      "title": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
      "link": "https://www.techmeme.com/261205/p7#a261205p7",
      "pubDate": "Sat, 05 Dec 2026 03:05:01 -0500",
@@ -1759,6 +1791,22 @@
      "summary": "具身智能进入“大脑贬值，身体升值”的时代",
      "source": "钛媒体",
      "zh": "大模型越强，机器人的“大脑”越不值钱"
+    },
+    {
+     "title": "荣耀 X10 Note 更多规格曝光：7.5 英寸 LCD 屏、骁龙入门级 5G 芯片，本月发布",
+     "link": "https://www.ithome.com/1/037/459.htm",
+     "pubDate": "Sat, 05 Dec 2026 07:57:37 GMT",
+     "summary": "IT之家 12 月 5 日消息，博主 @数码闲聊站 今日曝光荣耀 X10 Note 产品的部分规格，新品预计本月发布。 据其爆料，该机正面配备一块 7.5 英寸左右 1080p LTPS LCD 居中单孔大屏，采用 16:9 比例设计， 搭载骁龙入门级 5G 芯片 ，支持插卡 5G 通信，内置 8800mAh 大电池，新品定位中低端。 IT之家注意到，荣耀 X10 Note 产品今日早些时候曝光，被看作是“能当手机用的入门级平板”。随后荣耀终端股份有限公司平板与 IOT 产品领域总经理 @荣耀平板利用哥 转发确认了这一新品。 关于这款新品的具体发布时间，官方暂未公布，IT之家也会持续关注并带来",
+     "source": "IT之家",
+     "zh": "荣耀 X10 Note 更多规格曝光：7.5 英寸 LCD 屏、骁龙入门级 5G 芯片，本月发布"
+    },
+    {
+     "title": "盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失",
+     "link": "https://www.ithome.com/1/037/457.htm",
+     "pubDate": "Sat, 05 Dec 2026 07:52:47 GMT",
+     "summary": "IT之家 12 月 5 日消息，比尔 · 盖茨（Bill Gates）昨日（12 月 4 日）发表致美国国会的公开信， 直言许多工作岗位会因 AI 而消失，甚至有些会永久退出职业舞台。 IT之家附上相关视频如下： 在该公开信中，盖茨就即将开启的第 120 届国会提出 7 项 AI 议程，并将应对 AI 对就业的冲击列为重点。 他表示现阶段 AI 的冲击影响，放在整个劳动力市场来看仍然较小，但如果等到影响大幅扩大再行动，就为时已晚。 盖茨他呼吁国会拨款更新美国过时的劳动力市场监测与预测系统，并利用 AI 公司提供的数据，了解人们如何使用 AI 来增强或取代劳动者。同时，他建议立即资助并启动工人再",
+     "source": "IT之家",
+     "zh": "盖茨：AI 抢饭碗不是危言耸听，部分岗位恐将永久消失"
     },
     {
      "title": "小鹏汇天载人救援型“陆地航母”飞行汽车亮相，采用陆空分体式设计",
@@ -1817,14 +1865,6 @@
      "zh": "小米汽车 App 上线“圈速排行榜”，支持 SU7 Ultra、YU7 GT 车型"
     },
     {
-     "title": "MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距",
-     "link": "https://www.ithome.com/1/037/451.htm",
-     "pubDate": "Sat, 05 Dec 2026 07:28:58 GMT",
-     "summary": "IT之家 12 月 5 日消息，稀宇科技（MiniMax）开发者关系负责人 Ryan Lee 今日表示，新一代大模型 M4.1 已在研发中，公司已经找到进一步扩大强化学习（RL）规模的技术路径。 他称，MiniMax M4 只是一个开始，虽然不会承诺 M4.1 的表现能够超越 Claude Opus 5.5，但与后者的性能差距将继续缩小。 今日早些时候，Artificial Analysis 公布了 MiniMax M4 的最新评测结果。评测显示，MiniMax M4 在 Artificial Analysis Intelligence Index 中获得 47 分，与 Kimi K3.1 P",
-     "source": "IT之家",
-     "zh": "MiniMax M4 获 Artificial Analysis 47 分，下一代 M4.1 模型已在开发中并承诺继续缩小与 Opus 5.5 的差距"
-    },
-    {
      "title": "美的陷入方洪波的冠军起跑线",
      "link": "https://www.tmtpost.com/8229344.html",
      "pubDate": "Sat, 05 Dec 2026 15:28:11 +0800",
@@ -1847,14 +1887,6 @@
      "summary": "现场正在被重新发明",
      "source": "钛媒体",
      "zh": "孟京辉把AI请进剧场，现场还成立吗？"
-    },
-    {
-     "title": "影响全球约 400 万辆特斯拉汽车，马斯克承认 HW3 硬件有缺陷",
-     "link": "https://www.ithome.com/1/037/450.htm",
-     "pubDate": "Sat, 05 Dec 2026 07:26:00 GMT",
-     "summary": "IT之家 12 月 5 日消息，美国当地时间 12 月 3 日周四下午 3 点（北京时间 12 月 4 日凌晨 4 点）在得州超级工厂举办的特斯拉 2026 年度股东大会上， 埃隆 · 马斯克（Elon Musk）承认全球约 400 万辆搭载 HW3 的特斯拉汽车存在硬件缺陷。 IT之家注：HW3 是特斯拉主导设计的车载计算平台，用来运行 Autopilot 和 FSD（完全自动驾驶）软件，于 2019 年发布，并搭载于约 2019 年至 2023 年出厂的特斯拉汽车，目前保有量约 400 万辆。 在本周四的问答环节中，有车主询问 HW3 内存带宽偏低的问题。马斯克回应称，HW3 的有效内存带",
-     "source": "IT之家",
-     "zh": "影响全球约 400 万辆特斯拉汽车，马斯克承认 HW3 硬件有缺陷"
     },
     {
      "title": "Coupang 中国卖家入驻后广告 CPA 涨到 3 万韩元，是继续投还是先停？",
@@ -1913,14 +1945,6 @@
      "zh": "SensorTower: X saw average user time spent surge ~40% YTD through late November; Instagram, YouTube, TikTok have stayed roughly the same, while Reddit declined (Moses Sternstein/a16z)"
     },
     {
-     "title": "移民意愿下降的非洲年轻人，对中国的向往却有了增加。",
-     "link": "https://www.huxiu.com/article/4911151.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 15:03:25 +0800",
-     "summary": "本文来自微信公众号： 物美非洲 ，作者：物美非洲阿印 过去很多年，关于非洲年轻人的故事，常常被媒体渲染成一场悲壮的“大逃亡”。 人们脑海中浮现的画面，往往是穿越撒哈拉沙漠的干渴旅人，或是挤在拥挤不堪、驶向欧洲的破旧小船上的背影。离开，似乎成了非洲青年为了生存唯一的选择。 但现实，往往比刻板印象要复杂得多。 最近，一份由南非伊奇科维茨家庭基金会委托、国际研究机构PSB Insights执行的《2026年非洲青年调查》出炉了。这份覆盖了16个非洲国家、4900多名18至24岁年轻人的调查，没有使用复杂的经济学模型，而是用一个个直白的数据，讲述了一个正在悄然发生的故事：非洲的年轻人，正在重新审视“远",
-     "source": "虎嗅",
-     "zh": "移民意愿下降的非洲年轻人，对中国的向往却有了增加。"
-    },
-    {
      "title": "Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment (Yuki Naganawa/Nikkei Asia)",
      "link": "https://www.techmeme.com/261205/p4#a261205p4",
      "pubDate": "Sat, 05 Dec 2026 01:50:02 -0500",
@@ -1932,7 +1956,7 @@
      "title": "Google Play Integrity locks out alternative operating systems",
      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
      "pubDate": "Sat, 05 Dec 2026 06:44:19 +0000",
-     "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 14 # Comments: 1",
      "source": "Hacker News",
      "zh": "Google Play Integrity locks out alternative operating systems"
     },
@@ -1959,30 +1983,6 @@
      "summary": "New York Times : Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May &nbsp; &mdash;&nbsp; In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese",
      "source": "Techmeme",
      "zh": "Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May (New York Times)"
-    },
-    {
-     "title": "NSA, NIST, and post-quantum cryptography",
-     "link": "https://blog.cr.yp.to/20220805-nsa.html",
-     "pubDate": "Sat, 05 Dec 2026 06:29:36 +0000",
-     "summary": "Article URL: https://blog.cr.yp.to/20220805-nsa.html Comments URL: https://news.ycombinator.com/item?id=50770896 Points: 6 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "NSA, NIST, and post-quantum cryptography"
-    },
-    {
-     "title": "无人矿卡出海遇技术适配难题，弱网工况倒逼路线调整",
-     "link": "https://www.huxiu.com/article/4911146.html?f=rss",
-     "pubDate": "Sat, 05 Dec 2026 14:22:11 +0800",
-     "summary": "本文来自微信公众号： 经济观察报 ，作者：周信 不少海外矿区仅有4G公网覆盖，山体遮挡造成频繁信号断连；海外矿企也普遍不愿为无人驾驶额外承担专网、路侧设施的大额投入。在这种情况下，国内无人矿卡企业开始重新权衡单车智能与云端协同的配比。 中国无人驾驶矿卡正迎来出海窗口期，但国内自动驾驶标准化方案难以直接复用至海外，引发行业对无人矿卡技术路线的讨论。 在不久前的宝马展上，易控智驾、希迪智驾、踏歌智行等矿卡自动驾驶厂商开始针对海外矿区做单车更智能、更轻量化的自动驾驶解决方案。这与国内的车路云协同路线大不一样。 在技术路线之外，如何实现可持续的无人矿卡规模化商业运营，也需要各企业不断探索。目前，无人矿",
-     "source": "虎嗅",
-     "zh": "无人矿卡出海遇技术适配难题，弱网工况倒逼路线调整"
-    },
-    {
-     "title": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)",
-     "link": "https://www.techmeme.com/261205/p2#a261205p2",
-     "pubDate": "Sat, 05 Dec 2026 01:20:02 -0500",
-     "summary": "Lynn Doan / Bloomberg : Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 &nbsp; &mdash;&nbsp; The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Exec",
-     "source": "Techmeme",
-     "zh": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)"
     }
    ]
   },
@@ -2241,6 +2241,22 @@
    "total": 13,
    "items": [
     {
+     "title": "多样呈“宪”  这支志愿服务队将宪法宣传“融入”日常",
+     "link": "http://www.eeo.com.cn/2026/1205/1114565.shtml",
+     "pubDate": "Sat, 05 Dec 2026 16:26:14 +0800",
+     "summary": "第1眼TV-华龙网讯（记者 唐雨）在第十三个国家宪法日到来之际，重庆市女子监狱“青兰”志愿服务队走进社区、学校，开展“宪法就在你身边”系列普法宣讲，将宪法宣传“融入”日常，让法治理念深入人心。 <img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/73777B92E88A413993C3D9206124A548.jpg\" alt=\"重庆市女子监狱“青兰”志愿服务队开展“宪法就在你身边”系列普法宣讲。 受访单位供图\" data...",
+     "source": "经济观察网",
+     "zh": "多样呈“宪”  这支志愿服务队将宪法宣传“融入”日常"
+    },
+    {
+     "title": "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”",
+     "link": "https://wallstreetcn.com/articles/3787430",
+     "pubDate": "Sat, 05 Dec 2026 16:20:02 +0800",
+     "summary": "高盛最新一份半导体行业报告提出，投资者盯着2028年以后的AI资本支出会不会掉下来，方向可能看偏了。 真正决定钱往哪赚的是芯片厂接下来要把钱花在哪里——单颗芯片缩小的路快走完了， 接下来的竞争在封装、供电、材料和系统设计上。该行认为，谁能卡住这些技术瓶颈，谁就有利润空间和股价空间。 跨越“摩尔之墙”，从“把芯片做得更小”变成“把芯片搭得更聪明” “摩尔定律”这四个字，很多人听过但未必清楚。几十年来，芯片行业靠一条简单路线： 把单个晶体管做得更小，一块芯片上塞进更多晶体管，算力大约每两年翻一番。 但如今这条路撞墙了。晶体管已经小到几个原子的尺度，再缩下去经济上不划算，还更容易过热。高盛在报告里打",
+     "source": "华尔街见闻",
+     "zh": "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”"
+    },
+    {
      "title": "乌方称基辅遭袭已致2人死亡 17人受伤",
      "link": "https://finance.eastmoney.com/news/1351,202612053948419332.html",
      "pubDate": "Sat, 05 Dec 2026 15:56:15 +0800",
@@ -2321,6 +2337,14 @@
      "zh": "一则传闻引爆币圈恐慌！比特币加速“失血” 原因找到了？"
     },
     {
+     "title": "四家新势力车企三季报：徘徊于盈亏线",
+     "link": "http://www.eeo.com.cn/2026/1205/1114439.shtml",
+     "pubDate": "Sat, 05 Dec 2026 15:02:51 +0800",
+     "summary": "造车十余年，理想在2023年率先全年盈利、净赚118.1亿元，2024年和2025年也持续盈利；零跑2025年用59.66万辆交付换来5.4亿元净利润；蔚来、小鹏直到2025年四季度才分别首次实现单季盈利2.83亿元和3.8亿元。但2026年情况发生变化，除零跑外其余三家重回亏损。",
+     "source": "经济观察网",
+     "zh": "四家新势力车企三季报：徘徊于盈亏线"
+    },
+    {
      "title": "黄仁勋闭门纪要曝光“复职内幕”：万斯亲自致电“保驾”，白宫出面为复职背书",
      "link": "https://wallstreetcn.com/articles/3787427",
      "pubDate": "Sat, 05 Dec 2026 14:58:40 +0800",
@@ -2337,6 +2361,30 @@
      "zh": "刚刚集体拉升！黄仁勋传出新消息"
     },
     {
+     "title": "海外卖出7万辆后回国上市，比亚迪鲨鱼能否撬动皮卡市场“一超多强”格局？",
+     "link": "http://www.eeo.com.cn/2026/1205/1114387.shtml",
+     "pubDate": "Sat, 05 Dec 2026 14:23:50 +0800",
+     "summary": "将已在海外经受市场考验的鲨鱼引入国内，显示出比亚迪希望把海外成功车型在国内复制的意图。",
+     "source": "经济观察网",
+     "zh": "海外卖出7万辆后回国上市，比亚迪鲨鱼能否撬动皮卡市场“一超多强”格局？"
+    },
+    {
+     "title": "Trump names Michael Waltz as White House press secretary",
+     "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+     "pubDate": "Sat, 05 Dec 2026 06:23:33 GMT",
+     "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+     "source": "CNBC",
+     "zh": "Trump names Michael Waltz as White House press secretary"
+    },
+    {
+     "title": "西总布的老院子，来了新邻居",
+     "link": "http://www.eeo.com.cn/2026/1205/1114380.shtml",
+     "pubDate": "Sat, 05 Dec 2026 14:17:58 +0800",
+     "summary": "站在西总布胡同里，抬头是国贸和CBD的楼群，低头是青砖灰瓦的院墙与门楼。老门框上挂出新招牌，游客和住户走在同一条道上，这是更新几年之后，西总布最日常的样子。",
+     "source": "经济观察网",
+     "zh": "西总布的老院子，来了新邻居"
+    },
+    {
      "title": "China has the world’s highest carbon emissions. It’s also the world&apos;s biggest exporter of green technology — by miles",
      "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
      "pubDate": "Sat, 05 Dec 2026 06:00:01 GMT",
@@ -2351,6 +2399,14 @@
      "summary": "一场未经证实的关于人工智能在密码学领域取得根本性突破的传闻，精准击穿了加密货币市场的脆弱防线，引发了一场极具破坏性的恐慌抛售。这起事件不仅凸显了杠杆资金在利空传言面前的极度敏感，也暴露了全球金融市场对底层加密算法安全性的深层焦虑。 当地时间12月4日，争议人物Martin Shkreli爆料， OpenAI已向美国情报机构披露了关于“P=BQP”的数学证明，并声称广泛使用的P-256椭圆曲线加密算法已遭遇“实用性攻破”。 然而，OpenAI的现任研究人员及科学家随后迅速且明确地否认了这一说法。 OpenAI科学家Dan Roberts与前研究员Will Depue均出面澄清，表示公司内部高层已",
      "source": "华尔街见闻",
      "zh": "P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？"
+    },
+    {
+     "title": "从IMF总裁到欧央行行长，拉加德再添新身份",
+     "link": "http://www.eeo.com.cn/2026/1205/1114309.shtml",
+     "pubDate": "Sat, 05 Dec 2026 13:26:14 +0800",
+     "summary": "南方财经21世纪经济报道记者 郑青亭 北京报道 世界经济论坛4日发布消息说，其理事会当日投票一致决定，由现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。 世界经济论坛在官方通报中说，拉加德将于2027年3月下半月履新，具体日期尚待确定，并须经欧洲央行道德委员会评估及符合欧洲央行相关程序。此次投票依照论坛《章程》和《规章》进行。 通报说，拉加德在国际公共服务、经济与金融领导层...",
+     "source": "经济观察网",
+     "zh": "从IMF总裁到欧央行行长，拉加德再添新身份"
     },
     {
      "title": "The rise of the populist right is not a mystery",
@@ -2423,62 +2479,6 @@
      "summary": "美国网络安全股刚录得有史以来最强的一周。 本周三，美国国家安全局（NSA）要求政府最敏感系统的管理者“立即加速”向抗量子加密迁移，随后亚马逊、Anthropic、苹果等八家科技巨头联合表态支持， 网络安全板块单日市值增加逾千亿美元，全周涨幅超过18%，创历史新高。 量子计算概念股同期上涨24%，为5月以来最佳单周表现。 涨势在周四集中爆发。Cloudflare、Palo Alto Networks、CrowdStrike收盘涨幅均在13%至15%之间，F5、Zscaler同步走高。IonQ盘中一度涨超20%，Rambus上涨约7%。据Yahoo Finance统计， 仅周四一天，这几家网安公司",
      "source": "华尔街见闻",
      "zh": "史上自强单周表现！美国网安股暴涨，“千年虫”再现？"
-    },
-    {
-     "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 02:02:00 GMT",
-     "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
-     "source": "MarketWatch",
-     "zh": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 01:45:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高",
-     "link": "https://wallstreetcn.com/articles/3787414",
-     "pubDate": "Sat, 05 Dec 2026 09:44:46 +0800",
-     "summary": "在全球金融市场因人工智能交易剧烈波动之际，英国蓝筹股指富时100指数一度突破11,000点大关，以防御型配置和强劲股息回报成为全球资金的避风港。 周五，受能源巨头、银行及必需消费品板块推动， 英国富时100指数盘中首次触及11,021.58点的历史峰值，最终收涨0.5%至10,976.26点，刷新收盘纪录 。 今年以来该指数累计涨幅已超过10%，跑赢标普500指数、纳斯达克100指数以及德国和法国主要股指。 与英股的稳健走势相反，周五美国科技股遭遇新一轮抛售。 华尔街见闻提及 ，英伟达推迟原本应在周五提交的10-Q季报，其股价随即走低。这一消息与 OpenAI第四季度营收落后内部目标的报道 相",
-     "source": "华尔街见闻",
-     "zh": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高"
-    },
-    {
-     "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
-     "link": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 20:30:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg"
-    },
-    {
-     "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
-     "link": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 04 Dec 2026 19:30:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data"
-    },
-    {
-     "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-     "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:38:00 GMT",
-     "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
-     "source": "MarketWatch",
-     "zh": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Fri, 04 Dec 2026 23:30:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     }
    ]
   },

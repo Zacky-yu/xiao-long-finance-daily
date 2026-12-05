@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/5 08:43:29",
+ "generated_at": "2026/12/5 08:51:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店",
+     "link": "https://www.ithome.com/1/037/349.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:46:51 GMT",
+     "summary": "IT之家 12 月 5 日消息，特斯拉 CEO 埃隆 · 马斯克在当地时间周四举行的 2026 年年度股东大会上承诺，公司将推进特斯拉汽车集成车载投屏功能，用户后续能够轻松地把笔记本电脑或手机屏幕投射到汽车中控屏幕上。 事实上，早在一年前就有消息称特斯拉可能最终妥协，为旗下车型提供苹果 CarPlay 支持。根据此前披露的信息，特斯拉原生 CarPlay 可能会采用窗口化应用的形式运行，与特斯拉自有车机系统并行显示，类似于目前市场上一些第三方 CarPlay 解决方案。 不过到了今年 2 月，有消息称“特斯拉需要解决一些尚未公开的问题”，目前已经暂停 CarPlay 功能的开发。此后，便没有更",
+     "source": "IT之家",
+     "zh": "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店"
+    },
+    {
+     "title": "28 → 22 个月：曝台积电 1 纳米研发提速，周期将缩短 6 个月",
+     "link": "https://www.ithome.com/1/037/347.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:40:03 GMT",
+     "summary": "IT之家 12 月 5 日消息，科技媒体 Wccftech 昨日（12 月 4 日）发布博文，报道称台积电通过重新设计先进工艺研发模式， 下一代 1 纳米制程的研发周期将缩短 6 个月，从最初预计的 28 个月压缩至 22 个月。 报道称台积电目前主要围绕着 3 个方面改进先进工艺研发模式，其一是加强供应链各环节的协同合作。台积电为了减少反复调整的时间，邀请供应链伙伴共同创新，让设备、材料等环节更早参与工艺开发。 其二是推动芯片制造设备的技术进步，报道称国际半导体设备及材料大厂陆续在台积电工厂周边设立研发与技术中心，台积电可就近验证新设备、新材料，缩短工艺调试与迭代的时间，从而加快先进制程的推",
+     "source": "IT之家",
+     "zh": "28 → 22 个月：曝台积电 1 纳米研发提速，周期将缩短 6 个月"
+    },
+    {
+     "title": "英伟达、谷歌，轮番祭出生物模型",
+     "link": "https://www.huxiu.com/article/4911100.html?f=rss",
+     "pubDate": "Sat, 05 Dec 2026 08:39:02 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：张真 在过去很长一段时间内，新药研发高投入、高失败率的特征，使生物科技行业一直活在“能否发现新靶点”的焦虑之中。而今年以来，随着AI巨头密集推出生物医药垂直领域模型，市场的悲观预期才得到一定程度的缓解。 最新为行业注入信心剂的是英伟达与谷歌：在本周举行的GTC大会上，前者一句话引出了与Arc Institute共同开发的开源生物学模型CodonFM-5B，其参数量较此前的1B版本扩大至5B，可以用于分析RNA中的隐蔽突变，辅助抗体、疫苗及个性化药物设计。 当地时间12月2日，英伟达官方博客正式披露CodonFM-5B、CodonFM-5B-CDWT两款",
+     "source": "虎嗅",
+     "zh": "英伟达、谷歌，轮番祭出生物模型"
+    },
+    {
+     "title": "HTC 代工版本谷歌 Pixel 2 XL 原型工程机曝光，采用与标准版一致的后摄设计",
+     "link": "https://www.ithome.com/1/037/346.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:34:34 GMT",
+     "summary": "IT之家 12 月 5 日消息，一位爱好者 LCDMura 在 Reddit 论坛分享了几张尚未正式发布的 Pixel 2 XL 工程样机照片。与最终上市的版本不同，这款原型机由 HTC 负责制造，除了机身尺寸更大之外，其内部配置和外观设计均与普通版 Pixel 2 基本一致。 要理解这一设计背后的原因，还需要回顾一下 Pixel 2 系列的研发历史。第一代 Pixel 和 Pixel XL 均由 HTC 代工，谷歌在推出 Pixel 2 时也继续选择 HTC 负责标准版机型，而 Pixel 2 XL 由 LG 代工，导致两款手机在外观设计上出现了明显差异。 而此次曝光的照片则展示了 HTC ",
+     "source": "IT之家",
+     "zh": "HTC 代工版本谷歌 Pixel 2 XL 原型工程机曝光，采用与标准版一致的后摄设计"
+    },
+    {
+     "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
+     "link": "https://www.ithome.com/1/037/345.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:31:06 GMT",
+     "summary": "IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨报道，Anthropic 和 OpenAI 披露的夏季安全事件引起欧盟关注。由于两家公司的 AI 智能体曾 攻破测试环境并实施网络攻击 ，欧盟准备展开正式调查。 据知情人士透露，欧盟委员会计划最早于本月启动调查程序，也不排除将决定推迟至明年 1 月。 10 月，欧盟委员会曾向 Anthropic 和 OpenAI 索取信息，调查一系列 AI 模型访问互联网并侵入其他组织的事件。 欧盟委员会发言人透露，委员会仅向两家公司发出了信息请求，目前正在评估收到的 OpenAI 和 Anthropic 双方回复。 据IT之家了解，今年 7 月，Op",
+     "source": "IT之家",
+     "zh": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查"
+    },
+    {
+     "title": "微软承认 Teams 应用因代码错误导致部分用户无法正常加入会议，将部署更新解决",
+     "link": "https://www.ithome.com/1/037/344.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:27:55 GMT",
+     "summary": "IT之家 12 月 5 日消息，据外媒 neowin 报道，微软承认旗下 Teams 应用近期的一次更新出现代码错误，导致部分用户无法正常加入会议。 微软目前已通过 Microsoft 365 管理中心中的服务事件编号 TM1578723 跟踪此次故障，预计将于 12 月 9 日上午 3:00（UTC）发布下一次客户端更新解决相应问题，在此之前无法加入预定会议的用户可尝试重新创建会议。 这也是微软近期遭遇的一系列服务故障之一。上个月，微软曾发生全球范围的服务中断，Exchange Online、Outlook 和 Teams 均无法正常使用，持续时间约为 24 小时。微软事后调查发现，故障源于",
+     "source": "IT之家",
+     "zh": "微软承认 Teams 应用因代码错误导致部分用户无法正常加入会议，将部署更新解决"
+    },
+    {
+     "title": "第三方 PC 版《GTA 6》项目更新，重点应对 16GB 内存机型崩溃问题",
+     "link": "https://www.ithome.com/1/037/343.htm",
+     "pubDate": "Sat, 05 Dec 2026 00:21:27 GMT",
+     "summary": "IT之家 12 月 5 日消息，让《GTA 6》在 PC 上跑起来是一回事，不让游戏耗尽全部可用内存则是另一回事。非官方 Xbox 兼容项目 cool_fox（又名 VIctory）的最新更新，瞄准的正是后一个问题。 据外媒 NotebookCheck 报道，当地时间 12 月 2 日推出的 v2026.12.02.01 版本中，加入了动态 GPU 内存管理机制，重点应对配备 16GB 或 24GB 内存的 PC 出现的内存不足崩溃问题。 根据开发者公布的更新日志，当共享 GPU 内存占用达到上限的 85% 时，软件就会开始 压缩备用缓冲区、临时数据存储空间，并减少纹理预加载 。占用率达到 9",
+     "source": "IT之家",
+     "zh": "第三方 PC 版《GTA 6》项目更新，重点应对 16GB 内存机型崩溃问题"
+    },
+    {
      "title": "Source: Trump Media transferred $25M to cover Blockchain.com&apos;s margin call, as bitcoin falls 20% month-to-date to below $50K (Anirban Sen/Reuters)",
      "link": "https://www.techmeme.com/261204/p43#a261204p43",
      "pubDate": "Fri, 04 Dec 2026 19:21:01 -0500",
@@ -1770,60 +1826,12 @@ window.INDUSTRY_DATA = {
      "zh": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang&apos;s closed-door testimony (Reuters)"
     },
     {
-     "title": "Linux 发行版 VoidStation 公布：专为客厅娱乐打造，采用磁贴风格界面",
-     "link": "https://www.ithome.com/1/037/341.htm",
-     "pubDate": "Sat, 05 Dec 2026 00:16:27 GMT",
-     "summary": "IT之家 12 月 5 日消息，据外媒 linuxiac 报道，近期市面上出现一款名为 VoidStation 的独立 Linux 发行版，其号称专为客厅娱乐设备使用者打造，旨在帮助用户构建完整的家庭娱乐中心，实现便捷电影播放、欣赏音乐、网络流媒体及游戏等能力。 据报道，VoidStation 基于 Void Linux 开发，底层采用 Void Linux 滚动更新分支，使用 runit 作为初始化系统、XBPS 作为软件包管理器，并搭配 XLibre 显示服务器、Openbox 窗口管理器及 PipeWire 音频系统。 与传统 Linux 桌面环境不同，VoidStation 采用专门设",
-     "source": "IT之家",
-     "zh": "Linux 发行版 VoidStation 公布：专为客厅娱乐打造，采用磁贴风格界面"
-    },
-    {
      "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
      "link": "https://www.huxiu.com/article/4911096.html?f=rss",
      "pubDate": "Sat, 05 Dec 2026 08:10:21 +0800",
      "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 12月3日，OpenAI被曝出11月年化收入约500亿美元，与两个月前几乎持平，比第四季度内部预期低了近20%，仍未扭转公司巨亏。在此之前，据《华尔街日报》查阅的内部投资人文件，OpenAI第三季度经调整营业亏损达109亿美元。 无独有偶。OpenAI最大的竞争对手Anthropic的境遇也没好到哪里去。11月19日，Anthropic登陆纳斯达克，IPO募资约810亿美元、发行估值约1.5万亿美元，上市第四个交易日盘中即跌破83美元的发行价。虽然已有反弹，但距离上市前的预期仍有较大差距。 然而，同期AI制药赛道则是另一番景象。11月中，Isomor",
      "source": "虎嗅",
      "zh": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药"
-    },
-    {
-     "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
-     "link": "https://www.ithome.com/1/037/340.htm",
-     "pubDate": "Sat, 05 Dec 2026 00:08:32 GMT",
-     "summary": "IT之家 12 月 5 日消息，当地时间 4 日，YouTube 通过官方博客宣布，完全由 AI 生成的音乐将 无法获得 YouTube Premium 订阅收入分成 ，上传这些歌曲的用户也因此无法从中获利。 AI 音乐上传者或仍能通过 YouTube 的 广告分成获得收入 ，不过仍需内容符合平台的其他营利政策。此外，YouTube 要求创作者发布的内容 必须真实、原创 ，不能是批量生产、千篇一律、重复或带有操纵性的内容。 YouTube 还将扩大对 AI 仿声内容的识别能力，让艺人更容易发现用 AI 技术冒充自己的声音。IT之家获悉，这套“业内首创”的技术会自动扫描 YouTube，寻找利用",
-     "source": "IT之家",
-     "zh": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成"
-    },
-    {
-     "title": "第三方《GTA 6》服装数据库网站 GTAFits 上线，玩家可查全部服饰与获取位置",
-     "link": "https://www.ithome.com/1/037/339.htm",
-     "pubDate": "Sat, 05 Dec 2026 00:06:50 GMT",
-     "summary": "IT之家 12 月 5 日消息，《GTA 6》提供了丰富的角色服装自定义选项。近日便有游戏社区就此推出了一个名为 GTAFits 的网站（ 点此访问 ），专门收录游戏中的各类服饰、发型、纹身及化妆选项，并标注了相应物品的获取位置。 除了提供物品查询功能外，该网站还推出了每日穿搭挑战。玩家可以根据当天指定的主题提交自己的角色造型，其他用户则能够投票选出最出色的搭配。截至报道发布时，当天的主题为「优雅」（Elegant），已经有数百份穿搭作品参与。 值得一提的是，玩家还利用游戏中的服装系统还原了其他知名作品中的经典角色，例如《荒野大镖客：救赎 2》中的亚瑟 · 摩根，以及美剧《绝命毒师》中的海森堡",
-     "source": "IT之家",
-     "zh": "第三方《GTA 6》服装数据库网站 GTAFits 上线，玩家可查全部服饰与获取位置"
-    },
-    {
-     "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
-     "link": "https://www.ithome.com/1/037/338.htm",
-     "pubDate": "Sat, 05 Dec 2026 00:00:51 GMT",
-     "summary": "IT之家 12 月 5 日消息，当地时间 4 日，Anthropic 联合创始人兼首席科学官贾里德 · 卡普兰公开了 Claude 历代预训练损失曲线，回应 OpenAI 首席科学家雅库布 · 帕乔茨基近期提出的倡议。 帕乔茨基此前呼吁将预训练损失作为行业 共同遵守的速度上限 ，以防范不受监控的递归式自我改进。 卡普兰肯定了 OpenAI 分享罕见内部训练数据的做法，但认为预训练损失本身 不足以成为遏制前沿 AI 风险的有效手段 。原因在于，大规模强化学习（RL）能够在不改变预训练损失的情况下，显著提升模型能力。 卡普兰还披露了一项值得注意的算力数据：Anthropic 在 2026 年发布的",
-     "source": "IT之家",
-     "zh": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险"
-    },
-    {
-     "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列等开放“轻触分享”，手机碰一碰就传文件",
-     "link": "https://www.ithome.com/1/037/337.htm",
-     "pubDate": "Sat, 05 Dec 2026 00:00:29 GMT",
-     "summary": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 Pixel 手机独占，扩展到小米 17、小米 18 Pro 系列， OPPO Find X10 系列以及摩托罗拉 Signature 27 手机。 该媒体称这让安卓阵营离苹果隔空投送（AirDrop）式的跨品牌互传体验更近了一步 。 IT之家查询公开资料，轻触分享此前为 Pixel 系列手机独占功能，用户先在分享菜单中选择内容，再让两台兼容手机相互轻触，就能完",
-     "source": "IT之家",
-     "zh": "告别 Pixel 独占：谷歌向小米 18 Pro 系列等开放“轻触分享”，手机碰一碰就传文件"
-    },
-    {
-     "title": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架",
-     "link": "https://www.ithome.com/1/037/336.htm",
-     "pubDate": "Fri, 04 Dec 2026 23:59:05 GMT",
-     "summary": "IT之家 12 月 5 日消息，据外媒 kotaku 报道，GameStop 与 eBay 之间的网络纠纷再度升级。此前，GameStop 曾要求 eBay 取消其为价值连城的 Game Informer Vault 游戏及纪念品收藏设定的“1 亿美元 （IT之家注：现汇率约合 6.67 亿元人民币） ”竞拍上限，但 eBay 并未照做，而是宣布以违反平台政策为由，直接下架整个拍卖页面。 据报道，eBay 先前曾主动联系 GameStop，希望将这批收藏品转入专门针对高价值拍卖的流程，但 GameStop 拒绝了这一提议。 此次 Game Informer Vault 拍卖此前已经创下 eBa",
-     "source": "IT之家",
-     "zh": "GameStop 与 eBay 矛盾再度升级：1 亿美元 Game Informer Vault 游戏藏品拍卖活动遭后者下架"
     },
     {
      "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
      "source": "Ars Technica",
      "zh": "Chrome will stop trusting popular HTTPS certificates in March"
-    },
-    {
-     "title": "Ars Live: How to make sure AI benefits society",
-     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-     "pubDate": "Fri, 04 Dec 2026 19:48:39 +0000",
-     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-     "source": "Ars Technica",
-     "zh": "Ars Live: How to make sure AI benefits society"
     }
    ]
   },
@@ -2242,6 +2242,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测",
+     "link": "https://wallstreetcn.com/articles/3787415",
+     "pubDate": "Sat, 05 Dec 2026 08:47:33 +0800",
+     "summary": "受美国11月非农就业数据大幅低于预期影响，华尔街资深策略师Ed Yardeni正式放弃了此前关于美联储将在下周加息50个基点的预测，转而预计政策路径将转向温和。 据华尔街见闻 ，周五美国劳工部公布的数据显示，11月非农就业人数意外减少6000人，远逊于经济学家预期的增加9万人。 Yardeni Research总裁兼首席投资策略师Ed Yardeni 坦言对这一数据“惊呆了”，称其为职业生涯中遇到的最大一次低于预判的情况。 基于最新就业表现， Ed Yardeni目前预计美联储将在12月9日的议息会议上加息25个基点，并同步释放鸽派信号 。这一转变与他在本周三的立场形成鲜明对比，当时他仍坚称劳",
+     "source": "华尔街见闻",
+     "zh": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测"
+    },
+    {
+     "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+     "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 00:41:00 GMT",
+     "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways"
+    },
+    {
+     "title": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换",
+     "link": "https://finance.eastmoney.com/news/11790,202612053948369574.html",
+     "pubDate": "Sat, 05 Dec 2026 08:37:54 +0800",
+     "summary": "据中国天气网，本周末（12月5日至6日），华北、黄淮等地部分地区将遭遇同期少见的强降雪和强降雨，冻雨、强对流等天气也将轮番来袭。同时，在显著偏强的副热带高压及暖湿气流的助推下，南方地区的暖热天气也将达到极致，极端性显著。之后，随着冷空气南下，南方多地将迎来断崖式降温，冷暖形势逆转。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换"
+    },
+    {
+     "title": "多国同意加码打击俄“影子舰队”",
+     "link": "https://finance.eastmoney.com/news/1351,202612053948368814.html",
+     "pubDate": "Sat, 05 Dec 2026 08:37:11 +0800",
+     "summary": "当地时间4日，法国和英国在巴黎联合举办会议，商讨进一步打击俄罗斯“影子舰队”的措施，乌克兰、波兰、西班牙等约40个国家以及欧盟参会。此次会议达成共识，将加强对俄罗斯“影子舰队”船只的拦截力度。欧盟外交与安全政策高级代表卡拉斯当天表示，欧盟正通过全面制裁、登船检查等手段，不断提高俄罗斯运营成本。 西方国家指责俄罗斯利用油轮等商用船只逃避西方制裁，将这些商用船只称为“影子舰队”，并对其进行拦截。俄方此前表示，所有不遵从欧盟要求的船只，无论悬挂何种旗帜，都被划定为“影子舰队”。欧盟这一“非法决定”意在遏制俄罗斯在全球市场获利。这种做法“极其危险”。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "多国同意加码打击俄“影子舰队”"
+    },
+    {
+     "title": "剑桥科技，火速收问询函背后",
+     "link": "https://finance.eastmoney.com/news/11215,202612053948368944.html",
+     "pubDate": "Sat, 05 Dec 2026 08:35:45 +0800",
+     "summary": "光模块龙头企业 剑桥科技 收问询函的速度，可谓光速。股价下跌的幅度，也是领军水平。 12月4日， 剑桥科技 开盘125.99元，盘中最高126.68元，收盘106.76元， 跌9.83% ，成交额53.52亿元，换手率16.64%，振幅16.88%。 剑桥科技 早上高开上冲，是因为它的收购“利好”，冲高回落，可能有大盘下跌的因素，也可能叠加了火速的问询函因素。 12月3日晚， 剑桥科技 公告称，拟以 15.2亿元 受让 永鼎股份 所持苏州鼎芯20%股权，对应苏州鼎芯整体估值76亿元，交易完成后持股20.5525%，不纳入合并报表。资金来源为自筹资金及2026年10月完成的H股配售募集资金。 和",
+     "source": "东方财富股票",
+     "zh": "剑桥科技，火速收问询函背后"
+    },
+    {
+     "title": "汽车早报｜奔驰辟谣召回短信 广汽集团11月汽车销量同比下降30.11%",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948368757.html",
+     "pubDate": "Sat, 05 Dec 2026 08:33:00 +0800",
+     "summary": "中汽协：10月 汽车整车 出口110.8万辆，同比增长33.8% 据中国 汽车 工业协会整理的海关总署数据显示，10月， 汽车整车 出口 110.8万辆 ，环比下降6.2%， 同比增长33.8% ，出口金额达196.9亿美元，环比下降5.1%，同比增长37.6%。2026年1-10月， 汽车整车 出口973.6万辆，同比增长49.6%；出口金额达1695.4亿美元，同比增长52.1%。 特斯拉 辅助驾驶落地中国市场，首批覆盖10款车型 据21财经，北京时间12月4日晚， 特斯拉 发布OTA软件更新公告，2026.26.300.12及2026.14.300.5版本软件已开始面向中国大陆地区车主分",
+     "source": "东方财富股票",
+     "zh": "汽车早报｜奔驰辟谣召回短信 广汽集团11月汽车销量同比下降30.11%"
+    },
+    {
+     "title": "本周量子科技概念和华为昇腾概念个股频频登上龙虎榜",
+     "link": "https://finance.eastmoney.com/news/11134,202612053948368580.html",
+     "pubDate": "Sat, 05 Dec 2026 08:32:00 +0800",
+     "summary": "本周A股主要指数震荡分化，但个股整体热度依旧较高。其中， 量子科技 概念和 华为昇腾 概念个股频频登上龙虎榜，受到机构、游资等大资金青睐。 本周量子技术、量子密码、后量子密码等相关概念搅动全球资本市场，其影响也直接投射到A股市场，引起A股市场相关股票大幅波动，多只股票登上龙虎榜，不过相关公司多对有关影响予以澄清。 整体来看，本周龙虎榜比较显著的特征是上榜个股与行情主线高度契合。另外，从本周龙虎榜上榜次数来看， 好当家 、 东方海洋 、 汉鑫科技 、 冰山冷热 、 凡拓数创 、 钶锐锶 、 凯达重工 、 北纬科技 、 华胜天成 等股票居于市场前列。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "本周量子科技概念和华为昇腾概念个股频频登上龙虎榜"
+    },
+    {
+     "title": "能源早报｜天顺风能董事长严俊旭被留置；新疆火炬拟3.55亿元转让国能燃气60%股权",
+     "link": "https://finance.eastmoney.com/news/11219,202612053948368396.html",
+     "pubDate": "Sat, 05 Dec 2026 08:30:39 +0800",
+     "summary": "天顺风能 董事长严俊旭被留置 天顺风能 12月4日公告，公司收到公司实际控制人、董事长兼总经理严俊旭家属的通知，被告知其收到相关监察委员会的《立案通知书》和《留置通知书》，公司实际控制人、董事长兼总经理 严俊旭被实施留置措施 。 截至公告披露日，公司对严俊旭负责的相关工作已做了安排，公司其他董事和高级管理人员均正常履职，公司控制权未发生变化，上述事项不会对公司日常生产经营产生重大影响。目前公司未收到有权机关对公司的任何调查或者配合调查文件，暂未知悉留置调查的进展及结论。公司将持续关注上述事项的进展情况，并严格按照相关规定及时履行信息披露义务。 新疆火炬 拟3.55亿元转让国能燃气60%股权 1",
+     "source": "东方财富股票",
+     "zh": "能源早报｜天顺风能董事长严俊旭被留置；新疆火炬拟3.55亿元转让国能燃气60%股权"
+    },
+    {
      "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
      "link": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 04 Dec 2026 19:30:15 -0500",
@@ -2250,60 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data"
     },
     {
-     "title": "氟化工产业链部分品种报价上行 板块内部冷暖不均",
-     "link": "https://finance.eastmoney.com/news/11218,202612053948368177.html",
-     "pubDate": "Sat, 05 Dec 2026 08:27:50 +0800",
-     "summary": "近期国内 氟化工 产业链部分品种报价出现阶段性上行，萤石、氢氟酸等基础原料，制冷剂、氟聚合物以及多款含氟 电子 材料价格出现不同程度上涨，市场随之出现 氟化工 迎来全产业链景气反转的讨论。券商机构研判，此轮上涨由多重短期因素共振催生，不同细分赛道驱动逻辑差异明显，板块内部冷暖分化突出。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "氟化工产业链部分品种报价上行 板块内部冷暖不均"
-    },
-    {
-     "title": "中国遥感应用协会卫征：让空天信息走进千行百业",
-     "link": "https://finance.eastmoney.com/news/11262,202612053948367855.html",
-     "pubDate": "Sat, 05 Dec 2026 08:25:21 +0800",
-     "summary": "2026 商业航天 高质量发展论坛12月4日在海南博鳌举行。中国遥感应用协会秘书长卫征在论坛上表示，我国 商业航天 要尽快实现高质量安全发展，就需要在推进卫星规模制造和发射能力航班化的基础上，加快促进遥感、 通信 、导航与 人工智能 、算力（地算+天算）等深度融合，积极拓展应用场景、创 新产业 路径、营造体系生态、完善运营机制。尤其是要加大力度推进 数据资产化、金融化和平台经济 等商业模式，尽快实现航天产业商业闭环，推动从业务服务向规模产业战略转型。 中国遥感应用协会秘书长卫征在2026 商业航天 高质量发展论坛上发表主旨演讲 卫征介绍，近年来，我国航天基础设施建设日新月异，载人登月、深空探测",
-     "source": "东方财富股票",
-     "zh": "中国遥感应用协会卫征：让空天信息走进千行百业"
-    },
-    {
-     "title": "王家伍：统筹布局航天发射场建设",
-     "link": "https://finance.eastmoney.com/news/1355,202612053948367992.html",
-     "pubDate": "Sat, 05 Dec 2026 08:25:19 +0800",
-     "summary": "2026 商业航天 高质量发展论坛12月4日在海南博鳌举行。中国酒泉卫星发射中心原副总工程师王家伍在论坛上表示，随着 商业航天 产业加速发展， 航天发射场正成为制约高频次、规模化发射的瓶颈 。建议从国家战略高度统筹发射场布局，提升现有发射工位使用效能，推动构建“星—箭—场”一体化发展体系，为 商业航天 持续发展提供基础设施支撑。 酒泉基地原副总工程师王家伍在2026商业航天高质量发展论坛上发表主旨演讲 王家伍介绍，我国已形成由酒泉、太原、西昌、文昌等发射场组成的国家航天发射体系，同时海南商业航天发射场、东方航天港等商业化发射场也在持续发展。随着卫星星座建设和商业火箭发射需求不断增长，发射场建设",
-     "source": "东方财富股票",
-     "zh": "王家伍：统筹布局航天发射场建设"
-    },
-    {
-     "title": "大额存单“转不动”破题 中小银行“借势”上新",
-     "link": "https://stock.eastmoney.com/news/11219,202612053948366336.html",
-     "pubDate": "Sat, 05 Dec 2026 08:24:00 +0800",
-     "summary": "大额存单向来备受稳健型投资者青睐，市场持续扩容。据央行货币政策执行报告显示：2021年至2025年，金融机构发行大额存单金额由 11.3万亿元逐年增至30.1万亿元 ；截至2025年末，大额存单余额已占人民币存款余额的10.8%。 随着规模一路上行，认购门槛偏高、二级市场流转不畅等短板也逐渐显现。近期央行发布的《大额存单管理办法》（简称“新规”）中， 下调大额存单认购起点与拓宽转让渠道 两项举措，正是瞄准了供需两端长期存在的堵点。 我国大额存单 20万元的认购门槛自2016年沿用至今，此次则下调至10万元 ；机构端同步从1000万元降至500万元。门槛“砍半”，意味着什么？中国邮政储蓄 银行 ",
-     "source": "东方财富股票",
-     "zh": "大额存单“转不动”破题 中小银行“借势”上新"
-    },
-    {
-     "title": "联合国首支赴也门塔伊兹市援助车队启程",
-     "link": "https://finance.eastmoney.com/news/1959,202612053948367687.html",
-     "pubDate": "Sat, 05 Dec 2026 08:23:11 +0800",
-     "summary": "当地时间4日，联合国秘书长副发言人法尔汉表示，自也门局势升级以来，由联合国组织的首支前往塔伊兹市的人道主义援助车队当天从亚丁出发。这支援助车队运载373吨食品和物资，预计将惠及数万人。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "联合国首支赴也门塔伊兹市援助车队启程"
-    },
-    {
-     "title": "002531，突发！57岁董事长被立案调查并留置",
-     "link": "https://finance.eastmoney.com/news/1354,202612053948366421.html",
-     "pubDate": "Sat, 05 Dec 2026 08:22:15 +0800",
-     "summary": "12月4日晚间， 天顺风能 发布公告称，收到公司实际控制人、董事长兼总经理严俊旭家属的通知，被告知其收到相关监察委员会的《立案通知书》和《留置通知书》，公司实际控制人、董事长兼总经理严俊旭 被实施留置措施 。 对此， 天顺风能 表示，公司对严俊旭负责的相关工作已做了妥善安排，公司其他董事和高级管理人员均正常履职，公司控制权未发生变化，上述事项不会对公司日常生产经营产生重大影响。 天顺风能 称，目前公司未收到有权机关对公司的任何调查或者配合调查文件，暂未知悉留置调查的进展及结论。公司将持续关注上述事项的进展情况，并严格按照相关规定及时履行信息披露义务。 公开信息显示，严俊旭出生于1969年7月，",
-     "source": "东方财富股票",
-     "zh": "002531，突发！57岁董事长被立案调查并留置"
-    },
-    {
-     "title": "英伟达暴跌近8%！确认推迟提交10-Q报告 称内部控制存在“重大缺陷”",
-     "link": "https://stock.eastmoney.com/news/11228,202612053948342214.html",
-     "pubDate": "Sat, 05 Dec 2026 07:49:13 +0800",
-     "summary": "英伟达 在美股盘后确认无法按时提交监管文件。 当地时间12月4日， AI芯片 巨头 英伟达 表示，因为CEO黄仁勋和另一名高管人员的行为导致公司 财务报告内部控制存在“重大缺陷” ，向美国证券交易委员会（SEC）提交延迟申报通知，确认无法在规定期限内提交截至2026年10月25日的2027财年第三季度10-Q报告（Form 10-Q）。 4日美股交易时间段，就有消息传出 英伟达 无法按时提交10-Q报告，股价迅速下挫，截至4日收盘， 跌7.81% ，报收138.81美元，盘后跌超3%。 根据SEC的规定，美国上市公司必须在最近一个季度结束后40天或45天内，提交10-Q报告。相比正常发布的财务",
-     "source": "东方财富资讯",
-     "zh": "英伟达暴跌近8%！确认推迟提交10-Q报告 称内部控制存在“重大缺陷”"
+     "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+     "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:55:00 GMT",
+     "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+     "source": "MarketWatch",
+     "zh": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
     },
     {
      "title": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收",
@@ -2314,28 +2330,20 @@ window.INDUSTRY_DATA = {
      "zh": "营收不及预期，OpenAI急了：上市前夕放弃“拉新”，全力拼营收"
     },
     {
-     "title": "券商深夜公告：先行赔付！保荐公司涉嫌欺诈发行",
-     "link": "https://stock.eastmoney.com/news/11215,202612053948191287.html",
-     "pubDate": "Sat, 05 Dec 2026 07:27:32 +0800",
-     "summary": "资本市场又迎来先行赔付案例。 12月4日，北交所上市公司田野股份收到广西证监局下发的《行政处罚事先告知书》。因涉嫌欺诈发行、信息披露违法违规，监管拟对田野股份作出行政处罚，并处以 约4626万元罚款 ，相关高管和工作人员也被处罚。 作为田野股份北交所IPO项目的保荐机构和主承销商， 国海证券 同日宣布 启动先行赔付 ，旨在保护投资者合法权益，维护证券市场稳定。公司还公告表示，目前经营情况正常，未来会进一步提升投资 银行 类业务执业质量和风险防范能力。 田野股份涉嫌欺诈发行 根据12月4日田野股份披露的《行政处罚事先告知书》，广西证监局对田野股份涉嫌信息披露违法违规、欺诈发行一案已调查完毕。 公",
-     "source": "东方财富资讯",
-     "zh": "券商深夜公告：先行赔付！保荐公司涉嫌欺诈发行"
+     "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+     "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:38:00 GMT",
+     "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+     "source": "MarketWatch",
+     "zh": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors"
     },
     {
-     "title": "清晨集体大跳水！英伟达突发公告！",
-     "link": "https://stock.eastmoney.com/news/11228,202612053948191365.html",
-     "pubDate": "Sat, 05 Dec 2026 07:23:00 +0800",
-     "summary": "AI交易再度受挫！ 北京时间12月5日清晨，美股三大股指收盘全线下跌， 纳指跌2.37%，标普500指数跌1.47%，道指跌0.77% 。AI硬件板块再遭抛售， 费城 半导体 指数大跌逾6% 。 个股方面，存储、光 通信 、 半导体概念 股领跌：ARM跌超10%，Coherent跌超9%， 超威半导体 （AMD）跌超8%， 英特尔 、 博通 跌超7%， 希捷科技 跌超6%， 康宁 、Lumentum、 迈威尔科技 、 SK海力士 跌超5%， 美光科技 、 高通 、 西部数据 跌超4%。AI新云企业CoreWeave跌超12%，NEBIUS、IREN跌超11%。此外， 甲骨文 跌超9%。 英伟达",
-     "source": "东方财富资讯",
-     "zh": "清晨集体大跳水！英伟达突发公告！"
-    },
-    {
-     "title": "多地升级住房以旧换新政策：跨区置换放开 房源门槛持续放宽",
-     "link": "https://money.eastmoney.com/news/11261,202612053948217150.html",
-     "pubDate": "Sat, 05 Dec 2026 07:23:00 +0800",
-     "summary": "近日，多地优化住房“以旧换新”政策。 其中， 广州扩大商品住宅“卖旧买新”试点收购范围 ； 佛山旧房换新房不限同一区 ，参与房企再扩围； 烟台将“卖旧买新”补贴调整为购房群众通过“以旧换新”线上平台实名自主申报 ，到期后及时兑付。 据中指研究院不完全统计，2026年以来，全国已有 超120条 住房“以旧换新”相关政策落地。 业内人士预计，未来将有更多城市探索推进住房“以旧换新”，政策在实施范围、支持模式和资金来源上仍存在继续拓展和升级的空间，助力 房地产 市场平稳运行。 多地优化住房“以旧换新”政策 12月3日，佛山优化调整商品住房“以旧换新”政策：一是 旧房换新房不限同一区 ，全市换房更便利",
-     "source": "东方财富资讯",
-     "zh": "多地升级住房以旧换新政策：跨区置换放开 房源门槛持续放宽"
+     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:30:00 GMT",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "source": "MarketWatch",
+     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
@@ -2352,6 +2360,22 @@ window.INDUSTRY_DATA = {
      "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
      "source": "Financial Times",
      "zh": "Nvidia finds ‘material weaknesses’ in controls over financial reporting"
+    },
+    {
+     "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:08:00 GMT",
+     "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
+    },
+    {
+     "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+     "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+     "pubDate": "Fri, 04 Dec 2026 23:07:00 GMT",
+     "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+     "source": "MarketWatch",
+     "zh": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan"
     },
     {
      "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
@@ -2426,36 +2450,12 @@ window.INDUSTRY_DATA = {
      "zh": "Gold edges higher as weaker-than-expected U.S. jobs data hits dollar, yields"
     },
     {
-     "title": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%",
-     "link": "https://stock.eastmoney.com/news/11784,202612053948158482.html",
-     "pubDate": "Sat, 05 Dec 2026 06:15:54 +0800",
-     "summary": "美股市场： 美股三大指数12月04日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌396.08点，收于50760.79点，跌幅为0.77%； 标准普尔 500种股票指数下跌108.91点，收于7297.07点，跌幅为1.47%； 纳斯达克 综合 指数下跌586.24点，收于24186.78点，跌幅为2.37%。本周， 道指累跌0.03%，纳指累涨0.24%，标普500指数累跌0.01%。 大型科技股普跌， 特斯拉 、 微软 、 奈飞 跌超3%，谷歌跌逾2%， 亚马逊 、Meta、 苹果 跟跌。 半导体 板块普跌，费城 半导体 指数重挫6.40%， 英伟达 跌7.81%， 公司推迟提",
-     "source": "东方财富资讯",
-     "zh": "全球市场：纳指跌超2% 费城半导体指数跌逾6% 英伟达跌近8%"
-    },
-    {
-     "title": "英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷",
-     "link": "https://finance.eastmoney.com/news/1345,202612053948169631.html",
-     "pubDate": "Sat, 05 Dec 2026 05:51:34 +0800",
-     "summary": "英伟达 确认推迟提交季度10-Q文件。发现财务报告内部控制（ICFR）存在重大缺陷，高级管理层未能确立适当的高层管理基调，公司未能设计和维持有效的内部控制环境，上述重大缺陷并未导致公司此前发布的历史合并财务报表出现错报；正在重新评估和审查公司的信息披露内容。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "英伟达确认推迟提交季度10-Q文件 称内控存在重大缺陷"
-    },
-    {
      "title": "Nvidia stock tumbles as new AI concerns spook investors",
      "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
      "pubDate": "Fri, 04 Dec 2026 21:51:25 GMT",
      "summary": "Two-year Treasuries rally following weak US payrolls data",
      "source": "Financial Times",
      "zh": "Nvidia stock tumbles as new AI concerns spook investors"
-    },
-    {
-     "title": "WHO首次评估大麻致癌风险：吸食大麻被列为2A类致癌物，指向睾丸癌风险",
-     "link": "https://wallstreetcn.com/articles/3787408",
-     "pubDate": "Sat, 05 Dec 2026 05:38:04 +0800",
-     "summary": "世界卫生组织（WHO）下属国际癌症研究机构（IARC）首次对吸食大麻的致癌风险进行正式评估，结论显示， 吸食大麻可能对人类致癌。该机构已将大麻吸食列入2A类致癌物，即“可能对人类致癌”，相关证据主要涉及睾丸生殖细胞肿瘤。 这项评估由来自10个国家的20名专家参与完成，研究结果于12月4日发表在《柳叶刀·肿瘤学》上。这也是IARC针对大麻吸食致癌性开展的首次正式评估。 需要注意的是，2A类致癌物并不意味着吸食大麻必然导致癌症，而是表明现有证据支持其具有潜在致癌危害。IARC此次评估针对的是燃烧大麻植物及树脂后吸入烟雾的方式，并未将食用大麻、电子雾化产品及其他非燃烧形式纳入评估范围。 此次研究将大",
-     "source": "华尔街见闻",
-     "zh": "WHO首次评估大麻致癌风险：吸食大麻被列为2A类致癌物，指向睾丸癌风险"
     },
     {
      "title": "Federal Reserve Board announces approval of application by First Bancorp",

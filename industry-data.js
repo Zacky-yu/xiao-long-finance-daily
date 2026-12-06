@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 19:52:06",
+ "generated_at": "2026/12/6 20:11:44",
  "recent_days": 7,
  "industries": [
   {
@@ -378,6 +378,14 @@ window.INDUSTRY_DATA = {
      "zh": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC"
     },
     {
+     "title": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishi-electric-041226.shtml",
+     "pubDate": "Fri, 4 Dec 2026 13:33:33 GMT",
+     "summary": "Tokyo-based Mitsubishi Electric Corp has started shipping samples of two new high-frequency devices for use in airborne, maritime, ground-based and weather observation radar systems: the S-band 200W internally matched field-effect transistor (IMFET) gallium nitride (GaN) amplifier and the L/S-band 2",
+     "source": "Semiconductor Today",
+     "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
+    },
+    {
      "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
      "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
      "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
@@ -392,6 +400,14 @@ window.INDUSTRY_DATA = {
      "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
      "source": "Electronics Weekly",
      "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
+     "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
+     "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
+     "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
+     "source": "Semiconductor Today",
+     "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
     },
     {
      "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
@@ -450,6 +466,22 @@ window.INDUSTRY_DATA = {
      "zh": "CTO Interview with Anirudh Kothur of Tuple Technologies"
     },
     {
+     "title": "ST to acquire PICadvanced, expanding its silicon photonics design and development",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/st-picadvanced-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 17:57:34 GMT",
+     "summary": "STMicroelectronics of Geneva, Switzerland has agreed to acquire PICadvanced of Aveiro, Portugal, a photonics specialist with expertise spanning photonic integrated circuit (PIC) and electronic integrated circuit (EIC) design, electro-optical validation, and development services. Subject to customary",
+     "source": "Semiconductor Today",
+     "zh": "ST to acquire PICadvanced, expanding its silicon photonics design and development"
+    },
+    {
+     "title": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/silvaco-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 17:20:13 GMT",
+     "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
+     "source": "Semiconductor Today",
+     "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
+    },
+    {
      "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
      "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
      "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
@@ -464,38 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1746,6 +1746,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "原子核裂开（核衰变）的方式，简直是五花八门",
+     "link": "https://www.huxiu.com/article/4911332.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 20:06:25 +0800",
+     "summary": "本文来自微信公众号： 石头科普工作室 ，作者：行思、苏夕瑶 这个世界，没有什么是牢不可破的，哪怕是曾经的海誓山盟。在我们的日常直觉里，构成物质的原子核应当是极其稳定的，但是如果我们真的去观察微观世界，会发现那里充满了躁动。许多原子核由于内部结构的原因，根本无法长期维持自身的稳定。为了让自己舒服一点（在物理学上叫“演化到更低的能量状态”），这些不稳定的放射性核素必须要想办法改变自己。这个自发改变并释放粒子的过程，叫核衰变。 如果你以为核衰变只是单纯地往外扔东西，那就把微观世界想得太简单了。面对不同类型的内部危机，原子核演化出了五花八门的逃生方案。 #1 α衰变：断臂求生 当一个原子核变得越来越庞",
+     "source": "虎嗅",
+     "zh": "原子核裂开（核衰变）的方式，简直是五花八门"
+    },
+    {
+     "title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup&apos;s entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+     "link": "https://www.techmeme.com/261206/p6#a261206p6",
+     "pubDate": "Sun, 06 Dec 2026 07:05:00 -0500",
+     "summary": "Bloomberg : How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats &nbsp; &mdash;&nbsp; To a struggling employee at a Danish startup, Anthropic's chatbot seemed like the ultimate solution to his pr",
+     "source": "Techmeme",
+     "zh": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup&apos;s entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)"
+    },
+    {
+     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+     "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+     "pubDate": "Sun, 06 Dec 2026 12:00:00 +0000",
+     "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+     "source": "WIRED",
+     "zh": "Tidal Is Building a Safe Haven From AI Music Slop"
+    },
+    {
+     "title": "时尚行业的低收入就是它的游戏规则",
+     "link": "https://www.huxiu.com/article/4911324.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 20:00:00 +0800",
+     "summary": "本文来自微信公众号： 满分激光枪 ，作者：轩车干 早年，我对时尚行业最大的迷思是，为何那些光鲜亮丽的时尚编辑活得那般拮据？ 这是时尚行业极为常见的景象，受过良好教育、衣着时髦的年轻人坐着头等舱从上海飞往巴黎，TA们在品牌秀场和设计师、富豪、名人谈笑风生，傍晚在高级酒店一边喝着昂贵的香槟一边撰写关于“下个季度流行什么”的稿件……. 结果月底工资一发就八千，还是税前。 我觉得这太荒谬了。 那些时尚杂志和奢侈品宁愿花几十万请一位奇怪的、不知名的艺术家表演，也不愿意给自己的员工涨哪怕几千块的工资。 时尚行业要求从业者保持高高在上的“Mean”，却从不给TA们能理直气壮“Mean”的酬劳。 作为一个上财",
+     "source": "虎嗅",
+     "zh": "时尚行业的低收入就是它的游戏规则"
+    },
+    {
+     "title": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
+     "link": "https://www.huxiu.com/article/4911330.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 19:56:00 +0800",
+     "summary": "本文来自微信公众号： 华尔街见闻 ，作者：鲍奕龙 半导体研究机构SemiAnalysis最新数据显示，英伟达顶级芯片B300和GB300的租赁合同价格在11月出现首次环比下跌，跌幅达10%，引发市场对人工智能算力需求见顶的担忧。 然而，机构数据与行业一线反馈均显示，这一价格回调是新供给集中释放以及算力市场结构性分化的结果。 SpaceX首席执行官马斯克随后在社交平台X上回应称，当前算力市场已明显分裂为两个截然不同的定价体系：大规模高速互联集群的租金仍在大幅上涨，仅中小规模算力价格出现回落。 与此同时，马斯克公开表示SpaceX正迫切寻求在外部租赁算力以支持旗下人工智能模型Grok的推理业务，从",
+     "source": "虎嗅",
+     "zh": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”"
+    },
+    {
+     "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+     "link": "https://www.tmtpost.com/8230850.html",
+     "pubDate": "Sun, 06 Dec 2026 19:55:03 +0800",
+     "summary": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
+     "source": "钛媒体",
+     "zh": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化"
+    },
+    {
+     "title": "英伟达 Game Ready 621.47 驱动引发用户投诉：黑屏、多款虚幻 5 游戏崩溃",
+     "link": "https://www.ithome.com/1/037/760.htm",
+     "pubDate": "Sun, 06 Dec 2026 11:47:34 GMT",
+     "summary": "IT之家 12 月 6 日消息，据科技媒体 TechPower Up 今天报道，英伟达近日推出的 Game Ready 621.47 驱动引发用户投诉，部分玩家反馈称，他们的电脑安装驱动后出现黑屏、游戏崩溃等问题。 IT之家从原报道获悉，其中一位 RTX 4090 用户表示， 他装完驱动后游玩《赛博朋克 2077》时 ， 两台显示器都会突然黑屏 ，最终只能强制重启电脑。另一名 RTX 5090 FE 用户则表示，他在部分游戏开启 DLSS 后，遇到了黑屏问题。 同时还有用户报告称，在使用 621.40 和 621.47 两个版本的驱动时，运行《控制》和《影之刃零》都会出现光线追踪相关崩溃问题。",
+     "source": "IT之家",
+     "zh": "英伟达 Game Ready 621.47 驱动引发用户投诉：黑屏、多款虚幻 5 游戏崩溃"
+    },
+    {
      "title": "人民海军新型舰载机首次体系化亮相，第十六届中国航展明日开幕",
      "link": "https://www.ithome.com/1/037/759.htm",
      "pubDate": "Sun, 06 Dec 2026 11:41:19 GMT",
@@ -1800,14 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 格隆 ，作者：万连山 某AI漫剧创作者，独自一人耗时一个月，做了12集短剧。 成本1715元，播放量不到5万次。 平台给他结算了多少钱？19.6元。 只够买一杯奶茶。 这虽然只是个案，但确实代表了绝大多数创作者的现状。 据DataEye研究院发布的《2026上半年AI剧漫剧数据报告》，全网能回本的AI短剧不足1.3%，98.7%的作者都在亏钱。 最近，那些粉丝几万乃至几十万的AI漫剧号，更是成批地停更、销号、退网。 有人可能觉得，不对啊！ 之前不是到处在吹，今年国内AI短剧用户规模破6亿，市场规模预突破400亿，海外市场还有60亿美元的池子。 怎么可能98.7%的作者都在",
      "source": "虎嗅",
      "zh": "钱都被谁赚走了？"
-    },
-    {
-     "title": "时尚行业的低收入就是它的游戏规则",
-     "link": "https://www.huxiu.com/article/4911324.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 19:11:39 +0800",
-     "summary": "本文来自微信公众号： 满分激光枪 ，作者：轩车干 早年，我对时尚行业最大的迷思是，为何那些光鲜亮丽的时尚编辑活得那般拮据？ 这是时尚行业极为常见的景象，受过良好教育、衣着时髦的年轻人坐着头等舱从上海飞往巴黎，TA们在品牌秀场和设计师、富豪、名人谈笑风生，傍晚在高级酒店一边喝着昂贵的香槟一边撰写关于“下个季度流行什么”的稿件……. 结果月底工资一发就八千，还是税前。 我觉得这太荒谬了。 那些时尚杂志和奢侈品宁愿花几十万请一位奇怪的、不知名的艺术家表演，也不愿意给自己的员工涨哪怕几千块的工资。 时尚行业要求从业者保持高高在上的“Mean”，却从不给TA们能理直气壮“Mean”的酬劳。 作为一个上财",
-     "source": "虎嗅",
-     "zh": "时尚行业的低收入就是它的游戏规则"
     },
     {
      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
@@ -1874,22 +1922,6 @@ window.INDUSTRY_DATA = {
      "zh": "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况"
     },
     {
-     "title": "从台积电手中抢单的最好时机，来了？",
-     "link": "https://www.tmtpost.com/8230416.html",
-     "pubDate": "Sun, 06 Dec 2026 18:41:06 +0800",
-     "summary": "台积电份额升至75%之后，不同工艺环节的外溢与承接正在同步展开。",
-     "source": "钛媒体",
-     "zh": "从台积电手中抢单的最好时机，来了？"
-    },
-    {
-     "title": "国家数据集团：有不法分子假冒国家数据集团名义开发 App、网页等，已向有关部门举报",
-     "link": "https://www.ithome.com/1/037/752.htm",
-     "pubDate": "Sun, 06 Dec 2026 10:37:27 GMT",
-     "summary": "IT之家 12 月 6 日消息，国家数据集团有限公司今日发布严正声明称，近期，国家数据集团有限公司（以下简称“国家数据集团”）接到多名群众反映， 有不法分子假冒国家数据集团名义开发 App、网页等，谎称向国家数据集团移交数据领域业务，或宣称可通过相关 App、网页签到领取积分，兑换礼品 。 为维护社会公众合法权益和公司声誉，现声明如下： 一、国家数据集团从未开发、运营上述 App、网页，亦未授权任何单位或个人以我司名义开展相关活动。 二、网络流传的国家数据集团统一承接业务移交的通知及相关文件、印章等均系伪造，相关活动与国家数据集团无任何关联。 三、请广大群众提高警惕、增强风险防范意识。如发现相",
-     "source": "IT之家",
-     "zh": "国家数据集团：有不法分子假冒国家数据集团名义开发 App、网页等，已向有关部门举报"
-    },
-    {
      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
      "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
      "pubDate": "Sun, 06 Dec 2026 10:30:00 +0000",
@@ -1914,22 +1946,6 @@ window.INDUSTRY_DATA = {
      "zh": "京东方接盘全球第四大电视厂？"
     },
     {
-     "title": "要避免再次下台，黄仁勋必须做好三件事",
-     "link": "https://www.huxiu.com/article/4911310.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 17:30:38 +0800",
-     "summary": "本文来自微信公众号： 字母榜 ，作者：小金牙 美国参议院银行委员会的听证会上，参议员沃诺克问黄仁勋，有没有想过，几年前他是执掌英伟达的合适人选，现在却未必。 沃诺克接着问，“黄先生，你觉得自己不可替代吗？” 黄仁勋回答，“我不这么认为。” 就在这场听证会期间，特朗普却公开发帖，说在这个行业，没人比得上黄仁勋。他还特意提到，英伟达正在研发比Blackwell强得多的芯片。不过，同一天接受采访时，特朗普也说，共和党议员尽可以继续调查。如果查出新情况，他可能会改变对黄仁勋的看法。 白宫人白宫魂，政治人物的身段何其灵活，更何况这个人是特朗普。特朗普帮黄仁勋回到了英伟达，但这份支持能维持多久，黄仁勋说了",
-     "source": "虎嗅",
-     "zh": "要避免再次下台，黄仁勋必须做好三件事"
-    },
-    {
-     "title": "脑机接口的牌桌上，坐着的不是脑机公司",
-     "link": "https://www.huxiu.com/article/4911309.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 17:08:13 +0800",
-     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 2026年11月下旬，三件事挤在同一个时间窗口里。 Neuralink那边，公开口径的植入受试者已超过30人，11月25日其LINK关键性试验获FDA批准启动。但依然没有上市许可，没有CPT编码，没有一分钱主营收入。 美敦力那边，11月18日其ADAPT-PD关键性试验结果发表于JAMANeurology——这是首个评估慢性使用BrainSense自适应DBS治疗帕金森病的关键性试验，此前该系统已先后拿到FDA与CE批准，是全球首个获批上市的闭环DBS系统。同一份季度财报里，美敦力神经科学板块单季营收27.05亿美元、有机增长3.2%，集团",
-     "source": "虎嗅",
-     "zh": "脑机接口的牌桌上，坐着的不是脑机公司"
-    },
-    {
      "title": "Temu德国站要求提交包装法注册号，LUCID注册卡在审核，回款周期会被拖多久？",
      "link": "https://www.baijing.cn/question/639210",
      "pubDate": "Sun, 06 Dec 2026 08:57:52 +0000",
@@ -1949,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
      "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
-     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 102 # Comments: 47",
+     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 124 # Comments: 53",
      "source": "Hacker News",
      "zh": "Intel confirms Hyper-Threading flaw in several CPUs"
     },
@@ -1968,22 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "团队一共 6 人，其中能对接支付的只有 2 个后端，产品还在同时赶印度和巴基斯坦的版本。孟加拉这边要接 bKash 和 Nagad，本地说法是本地收单必须走持牌 PSO/PSP，我们目前只拿到一家 aggregator 的报价，接入文档全英文、回调字段和我们的订单状态机对不上。试过让对方先给 sandbox 跑通最小闭环，但对方排期要等两周，我们自己这周就得定先做孟加拉还是先修巴基斯坦的失败率。想直接问：在只有 2 个后端、两周窗口的前提下，是先接一家 aggregator 跑通 bKash 单通道，还是等本地 PSO 直连方案？判断标准看什么？",
      "source": "白鲸出海",
      "zh": "孟加拉支付通道接入，两个人手怎么排期才不拖上线？"
-    },
-    {
-     "title": "Economists studying AI&apos;s impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
-     "link": "https://www.techmeme.com/261206/p4#a261206p4",
-     "pubDate": "Sun, 06 Dec 2026 02:00:01 -0500",
-     "summary": "Delphine Strauss / Financial Times : Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important &nbsp; &mdash;&nbsp; Soft skills that cannot be replicated by technology may become more important in econo",
-     "source": "Techmeme",
-     "zh": "Economists studying AI&apos;s impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)"
-    },
-    {
-     "title": "韩国上线卡在分级和支付回款，先补哪块合规？",
-     "link": "https://www.baijing.cn/question/639204",
-     "pubDate": "Sun, 06 Dec 2026 06:57:53 +0000",
-     "summary": "我们做休闲竞技手游，韩国是首发市场，团队12人，上月刚过Google Play预审，但GRAC分级材料被退回一次，说概率型道具公示不完整。同时接了本地支付通道，测试期结算周期T+7，月流水约80万人民币，回款压得现金流紧。已经找过一家韩国本地合规代理补分级文档，卡在道具概率表要和版本内容同步更新，运营节奏跟不上。想先确认：分级整改和支付通道正式签约能不能并行推进，还是必须等分级落地再谈回款条款？",
-     "source": "白鲸出海",
-     "zh": "韩国上线卡在分级和支付回款，先补哪块合规？"
     }
    ]
   },
@@ -2242,6 +2242,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+     "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 12:00:00 GMT",
+     "summary": "Earnings are due from Adobe and Broadcom this week.",
+     "source": "MarketWatch",
+     "zh": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth."
+    },
+    {
+     "title": "下周，富士康、立讯精密的“小伙伴”来了！",
+     "link": "https://finance.eastmoney.com/news/11215,202612063948566757.html",
+     "pubDate": "Sun, 06 Dec 2026 19:51:15 +0800",
+     "summary": "Choice数据显示，本周2只新股的上市首日 平均涨幅为166.73% 。其中， 傲拓科技首日上涨304.13% ，单签收益约2.76万元。 机构提示称，近期多数新股次新标的震荡反复，资金交投活跃度也呈现明显波动，板块局部活跃更多集中于 新产业 事件催化方向，风险偏好的抬升相对谨慎理性。短期，新股板块核心矛盾或仍在于市场对于宏观资金风险的预判：一方面，美联储议息及 英伟达 等产业事件对于做多热情的挫伤，变数依然不少；另一方面，市场对于风险冲击的担忧可能将较前月有明显缓和；板块暂时更多将呈现震荡博弈走势，谨慎观察同时或可注意时机把握。 根据目前安排，下周（12月7日至11日）将有1只创业板新股可",
+     "source": "东方财富股票",
+     "zh": "下周，富士康、立讯精密的“小伙伴”来了！"
+    },
+    {
+     "title": "【明日主题前瞻】物理AI的核心网络底座，中国电信将超前布局6G关键技术",
+     "link": "https://finance.eastmoney.com/news/11134,202612063948566668.html",
+     "pubDate": "Sun, 06 Dec 2026 19:49:08 +0800",
+     "summary": "【热点导读】 物理AI 的核心网络底座， 中国电信 将超前布局6G关键技术 厄尔尼诺或影响全球农作物生产，行业有望开启新一轮上行周期 ChatGPT付费用户突破1亿，OpenAI新智能体Dots扩大服务范围 世界 半导体 贸易统计组织预测2027年全球 半导体 市场或增44% 特斯拉 目前拥有超过170万已付费使用FSD功能的客户 【主题详情】 物理AI 的核心网络底座， 中国电信 将超前布局6G关键技术 在2026数智科技生态大会主论坛上， 中国电信 董事长柯瑞文表示，下一步， 中国电信 将 超前布局6G关键技术 ，围绕星地融合、频谱融合、智能内生加快技术创新。 根据工信微报，我国已完成第一",
+     "source": "东方财富股票",
+     "zh": "【明日主题前瞻】物理AI的核心网络底座，中国电信将超前布局6G关键技术"
+    },
+    {
+     "title": "“国家队”入市护盘信号明显稳市政策效果持续显现 股票型ETF净申购近8000亿元",
+     "link": "https://finance.eastmoney.com/news/1350,202612063948566553.html",
+     "pubDate": "Sun, 06 Dec 2026 19:45:08 +0800",
+     "summary": "记者了解到，10月初以来A股市场波动过程中，股票型ETF净申购近8000亿元，总规模快速增长至3.1万亿元，其中11月27日国常会以来规模增加超过2000亿元。市场机构普遍认为，随着国常会提出的加力发挥“国家队”稳市作用、进一步优化中央汇金公司类“平准基金”功能、提供充足流动性保障等加快落地，包括“国家队”在内的各类资金正以更大力度入市，为A股市场稳定运行提供坚实资金保障。 （文章来源：证券时报）",
+     "source": "东方财富股票",
+     "zh": "“国家队”入市护盘信号明显稳市政策效果持续显现 股票型ETF净申购近8000亿元"
+    },
+    {
+     "title": "嘉信理财Thomas Pixley：买方投顾真正需要的是理解产品，更重要的是理解人",
+     "link": "https://finance.eastmoney.com/news/1416,202612063948566851.html",
+     "pubDate": "Sun, 06 Dec 2026 19:45:02 +0800",
+     "summary": "新华财经北京12月6日电（胡晨曦） 由中国经济信息社主办，新华社广东分社支持的“2026广州投资顾问大会暨财富管理转型发展会议”，于12月5日至6日在广州黄埔隆重举行。在6日的“投顾人才培养与能力建设专题”平行会场， 嘉信理财 （上海）总经理 Thomas Pixley发表题为《投顾人才的长期主义： 嘉信理财 的招聘、培养与职业路径》的主题演讲。他表示，财富管理转型不仅涉及商业模式、技术等层面，人的转型、价值观与企业文化同样关键。 Thomas 回顾了 嘉信理财 二十余年的财富管理转型历程。在他看来，招聘准确的人，用准确的方式培养他们，给他们一个合适的职业路径是非常重要的事情。他表示，嘉信的宗",
+     "source": "东方财富股票",
+     "zh": "嘉信理财Thomas Pixley：买方投顾真正需要的是理解产品，更重要的是理解人"
+    },
+    {
+     "title": "年内51单、上限超200亿元 沪市主板24家公司年内多次回购“托底”",
+     "link": "https://finance.eastmoney.com/news/1350,202612063948564771.html",
+     "pubDate": "Sun, 06 Dec 2026 19:41:09 +0800",
+     "summary": "最新统计显示，年内沪市主板开展多轮回购的公司达到24家，对应合计51单回购，涉及回购金额127.88亿元至216.77亿元，实际已投入123.45亿元，其中31单回购已经实施完毕。 从51单回购的时间分布看，多轮回购在行情波动大时更为密集。截至12月4日数据显示，24家公司发起的第二轮、第三轮回购合计27单，对应回购上限125.77亿元；从节奏看，11月以13单、77亿元成为多轮回购最密集的月份。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "年内51单、上限超200亿元 沪市主板24家公司年内多次回购“托底”"
+    },
+    {
      "title": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付",
      "link": "https://finance.eastmoney.com/news/1345,202612063948564634.html",
      "pubDate": "Sun, 06 Dec 2026 19:39:08 +0800",
@@ -2250,28 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付"
     },
     {
-     "title": "11月30日以来新增融资买入额1900亿元左右",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948564561.html",
-     "pubDate": "Sun, 06 Dec 2026 19:35:39 +0800",
-     "summary": "记者获悉，11月22日沪深北交易所宣布将融资保证金比例由100%下调至80%后，政策效果开始加速显现。11月23日以来场内融资余额稳步回升至2.2万亿元。11月30日政策调整正式实施后，场内融资余额连续4日合计增加932亿元；新增融资买入额1900亿元左右；融资买入金额占全市场比重由前期不足8%上升至目前的10%左右，表明预期回稳、信心增强。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "11月30日以来新增融资买入额1900亿元左右"
-    },
-    {
      "title": "12月6日晚间沪深上市公司重大事项公告最新快递",
      "link": "https://finance.eastmoney.com/news/1345,202612063948564415.html",
      "pubDate": "Sun, 06 Dec 2026 19:32:19 +0800",
      "summary": "沪深两市多家上市公司12月6日晚间发布公司公告，以下为重要公告汇总。 【品大事】 北方稀土 ：甘肃 稀土 高性能低 钴 新型 稀土 贮氢粉NRL-NTH通过客户前期验证 据 北方稀土 消息，近日，甘肃 稀土 自主研发的高性能低 钴 新型稀土贮氢粉NRL-NTH成功完成客户前期验证，产品各项电化学指标均满足客户预期标准。 行云科技 ：目前已入库待交付的服务器超200台 行云科技 接受机构调研时表示，目前国内高端算力供给持续紧张，市场存在明显的供需错配，头部客户算力业务扩张提速。今年公司累计公告披露的算力相关订单规模已超过200亿元。今年下半年以来，公司订单稳步交付、陆续起租，并已经完成大客户多轮",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "12月6日晚间沪深上市公司重大事项公告最新快递"
-    },
-    {
-     "title": "上海市气象台发布中心城区大风蓝色预警信号",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948564344.html",
-     "pubDate": "Sun, 06 Dec 2026 19:29:15 +0800",
-     "summary": "上海市气象台12月6日19时10分发布中心城区大风蓝色预警信号：预计今天半夜以前，中心城区大部将出现阵风7级以上的大风，请注意防范大风对高空作业、交通出行等的不利影响。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "上海市气象台发布中心城区大风蓝色预警信号"
     },
     {
      "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
@@ -2280,22 +2312,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来源：时代财经 12月6日下午，MiniMax创始人、CEO闫俊杰在伙伴日活动上公开复盘，国产大模型近期迭代速度不及海外，首要原因是国内基础模型不够大；其次，在强化学习（RL）环节上，没有海外做得好。 所谓模型不够“大”，指基座大模型预训练阶段，不具备足够参数量、足够高质量数据支撑的大基座。而强化学习，就是俗称的“调教”模型，让其成特定领域的专家大模型。 闫俊杰还主动对自家过往产品“开刀”...",
      "source": "经济观察网",
      "zh": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大"
-    },
-    {
-     "title": "北方稀土：甘肃稀土高性能低钴新型稀土贮氢粉NRL-NTH通过客户前期验证",
-     "link": "https://finance.eastmoney.com/news/11219,202612063948564164.html",
-     "pubDate": "Sun, 06 Dec 2026 19:25:00 +0800",
-     "summary": "据 北方稀土 消息，近日，甘肃 稀土 自主研发的高性能低 钴 新型 稀土 贮氢粉NRL-NTH成功完成客户前期验证，产品各项电化学指标均满足客户预期标准。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "北方稀土：甘肃稀土高性能低钴新型稀土贮氢粉NRL-NTH通过客户前期验证"
-    },
-    {
-     "title": "中金辐照：截至11月30日最新股东户数1.58万户，较上期减少2.33%",
-     "link": "https://stock.eastmoney.com/news/11111,202612063948561490.html",
-     "pubDate": "Sun, 06 Dec 2026 19:21:23 +0800",
-     "summary": "中金辐照 最新披露数据显示，截至11月30日公司股东户数为1.58万户，较上期(2026年11月20日) 减少377户，降幅为2.33% 。户均持有流通股数量 由上期的1.63万股上升至1.67万股， 户均持股金额 由上期的19.23万元增加至20.50万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
-     "source": "东方财富股票",
-     "zh": "中金辐照：截至11月30日最新股东户数1.58万户，较上期减少2.33%"
     },
     {
      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
@@ -2330,6 +2346,14 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
     },
     {
+     "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948543770.html",
+     "pubDate": "Sun, 06 Dec 2026 18:15:28 +0800",
+     "summary": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问 11月27日，国务院常务会议指出，要依法强化资本市场全链条监管。2026年4月以来，中国证监会组织开展新一轮上市公司治理专项行动，目前已有半年多时间。近日，证监会有关部门负责人就专项行动半年来阶段性进展情况回答记者提问。 一、今年4月，证监会组织开展了新一轮上市公司治理专项行动，请问目前有哪些阶段性进展？ 答：11月27日，国务院常务会议指出，要通过深化改革增强资本市场高质量发展的内生动力，并强调要依法强化资本市场全链条监管。总的来看，上市公司是现代企业制度的率先践行者，但也有一些公司治理机制健全但形似而神不至。本次专项行动就是要通过",
+     "source": "东方财富资讯",
+     "zh": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问"
+    },
+    {
      "title": "新华社权威快报｜我国为重复使用火箭设立标准体系",
      "link": "http://www.eeo.com.cn/2026/1206/1115815.shtml",
      "pubDate": "Sun, 06 Dec 2026 18:13:12 +0800",
@@ -2346,12 +2370,36 @@ window.INDUSTRY_DATA = {
      "zh": "全球减重药迎来超级周期，中国企业已经抢占了产能高地"
     },
     {
+     "title": "十大机构论市：A股向下有支撑 跨年行情的条件正在积累",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948543189.html",
+     "pubDate": "Sun, 06 Dec 2026 17:32:59 +0800",
+     "summary": "本周沪指上涨0.34%，深证成指下跌1.04%，创业板指下跌3.68%。下周A股将如何运行？我们汇总了各大机构的最新投资策略，供投资者参考。 国金策略：海外紧缩预期拐点或已出现 市场等待新需求叙事的出现 本周五（2026-12-04）晚上美国非农数据公布，新增非农就业人数大幅不及预期，非农数据的爆冷让美联储的货币政策开始面临经济降温的掣肘，美国经济过去依赖于AI拉动，三季度大概率就是拉动效应最明显的时候，往后AI基建拉动的衰减可能导致经济继续降温，海外紧缩预期的拐点或已出现。流动性宽松下，市场开始等待新需求叙事的出现。当AI基建投资进入增速放缓期，属于非AI领域的“衰退宽松”期才会真正到来。当",
+     "source": "东方财富资讯",
+     "zh": "十大机构论市：A股向下有支撑 跨年行情的条件正在积累"
+    },
+    {
      "title": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注",
      "link": "http://www.eeo.com.cn/2026/1206/1115739.shtml",
      "pubDate": "Sun, 06 Dec 2026 17:26:15 +0800",
      "summary": "本报讯 （记者毛艺融）市场波动中，投资者通过ETF加大对科创板的配置。本周（11月30日至12月3日），科创板ETF（交易型开放式指数基金）合计净流入123.36亿元，资金主要流向科创宽基和半导体材料设备领域。 其中，科创50ETF、科创100ETF分别净流入50.99亿元、11.83亿元，两者合计占科创板ETF本周净流入总额的一半以上。科创半导体材料设备ETF净流入58.16亿元，占比近五成。 今年11月11日，科创板ETF总规模首次突破40...",
      "source": "经济观察网",
      "zh": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注"
+    },
+    {
+     "title": "我国为重复使用火箭设立标准体系",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948537985.html",
+     "pubDate": "Sun, 06 Dec 2026 17:01:50 +0800",
+     "summary": "12月6日，国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，旨在充分发挥标准化引领带动作用，推动我国重复使用运载火箭高质量发展和高水平安全。 据悉，这一标准体系坚持统筹发展和安全，遵循全链统筹、规范实施，继承创新、稳妥复用，需求牵引、问题导向的原则，包括10个一级板块、65个二级分支。其中，一级板块以设计分析、试验验证、生产制造、发射与测控、回收、复用6个任务板块为主线，覆盖重复使用运载火箭研制和任务实施全过程。 国家航天局有关负责人表示，后续将充分发挥新型举国体制优势，加快重复使用运载火箭标准研制落地，推动规模化进入空间能力大幅提升，加快推进航天强国建设。 （文章来源：新华社）",
+     "source": "东方财富资讯",
+     "zh": "我国为重复使用火箭设立标准体系"
+    },
+    {
+     "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
+     "link": "https://finance.eastmoney.com/news/1350,202612063948538091.html",
+     "pubDate": "Sun, 06 Dec 2026 17:01:27 +0800",
+     "summary": "记者从国家航天局获悉，为深入贯彻 习近平总书记 关于 商业航天 的重要指示批示精神，贯彻党中央、国务院决策部署，落实《国家航天局推进 商业航天 高质量安全发展行动计划（2025—2027年）》，12月6日，国家航天局发布首批 商业航天 公共试验与中试验证平台目录。 商业航天公共试验与中试验证平台是贯通创新链和产业链的关键抓手，是加速商业航天技术工程化产业化的重要载体。为统筹解决商业航天企业试验验证难、创新成本高和试验验证平台建设散、危险源头多等矛盾问题，避免低水平重复建设，国家航天局组织编制首批商业航天公共试验与中试验证平台创建指南，并在2026年中国航天日活动期间公开发布。经评估遴选，形成首",
+     "source": "东方财富资讯",
+     "zh": "国家航天局发布首批商业航天公共试验与中试验证平台目录"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2432,54 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "Dispute over whether to hold a classical music performance in the holy city of Mashhad highlights the challenges in keeping the population onside",
      "source": "Financial Times",
      "zh": "The concert that pitted a hardline cleric against Iran’s president"
-    },
-    {
-     "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
-     "link": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 20:44:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Eight killed after militants take hostages at Barrick mine in Pakistan"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
-    },
-    {
-     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
-     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
-    },
-    {
-     "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
-     "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
-     "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters"
     }
    ]
   },

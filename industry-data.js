@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 19:31:43",
+ "generated_at": "2026/12/6 19:52:06",
  "recent_days": 7,
  "industries": [
   {
@@ -306,6 +306,14 @@ window.INDUSTRY_DATA = {
      "zh": "TiMotion opens Vietnam plant, targets 2Q27 mass production"
     },
     {
+     "title": "Can you wash electronics?",
+     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
+     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
+     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Can you wash electronics?"
+    },
+    {
      "title": "Teaching Robots to Read the Room",
      "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
      "pubDate": "Fri, 04 Dec 2026 23:00:00 +0000",
@@ -330,6 +338,14 @@ window.INDUSTRY_DATA = {
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
+    },
+    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -346,6 +362,14 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
     },
     {
+     "title": "DRAM Doldrums",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
+     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM Doldrums"
+    },
+    {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/",
      "pubDate": "Fri, 04 Dec 2026 14:00:16 +0000",
@@ -354,20 +378,28 @@ window.INDUSTRY_DATA = {
      "zh": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC"
     },
     {
-     "title": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishi-electric-041226.shtml",
-     "pubDate": "Fri, 4 Dec 2026 13:33:33 GMT",
-     "summary": "Tokyo-based Mitsubishi Electric Corp has started shipping samples of two new high-frequency devices for use in airborne, maritime, ground-based and weather observation radar systems: the S-band 200W internally matched field-effect transistor (IMFET) gallium nitride (GaN) amplifier and the L/S-band 2",
-     "source": "Semiconductor Today",
-     "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
+     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
+     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+     "source": "Electronics Weekly",
+     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
     },
     {
-     "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
-     "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
-     "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
-     "source": "Semiconductor Today",
-     "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
+     "title": "OKW customises its Art-Case plastic enclosures",
+     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
+     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
+     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
+     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -418,22 +450,6 @@ window.INDUSTRY_DATA = {
      "zh": "CTO Interview with Anirudh Kothur of Tuple Technologies"
     },
     {
-     "title": "ST to acquire PICadvanced, expanding its silicon photonics design and development",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/st-picadvanced-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 17:57:34 GMT",
-     "summary": "STMicroelectronics of Geneva, Switzerland has agreed to acquire PICadvanced of Aveiro, Portugal, a photonics specialist with expertise spanning photonic integrated circuit (PIC) and electronic integrated circuit (EIC) design, electro-optical validation, and development services. Subject to customary",
-     "source": "Semiconductor Today",
-     "zh": "ST to acquire PICadvanced, expanding its silicon photonics design and development"
-    },
-    {
-     "title": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/silvaco-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 17:20:13 GMT",
-     "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
-     "source": "Semiconductor Today",
-     "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
-    },
-    {
      "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
      "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
      "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
@@ -448,22 +464,6 @@ window.INDUSTRY_DATA = {
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
-    },
-    {
-     "title": "Polar Light launches first commercial micro-LED development kit",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
-     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
-     "source": "Semiconductor Today",
-     "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
-     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
-     "source": "Semiconductor Today",
-     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
     },
     {
      "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
@@ -1746,6 +1746,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "人民海军新型舰载机首次体系化亮相，第十六届中国航展明日开幕",
+     "link": "https://www.ithome.com/1/037/759.htm",
+     "pubDate": "Sun, 06 Dec 2026 11:41:19 GMT",
+     "summary": "IT之家 12 月 6 日消息，据中国航空工业集团，12 月 7 日，广东珠海，第十六届中国航展将在万众期待中启幕。这是人民海军首次实现“舰艇平台＋舰载航空”完整体系同台亮相。 据官方透露，本届航展上，歼 35、歼 15T 舰载战斗机、 空警 600 预警机 一齐登场；直 20F 舰载反潜直升机、运 9 反潜巡逻机、无直 2 无人直升机、教 15、直 20J、直 8C 直升机等战机悉数到位。此番多款舰载战斗机、预警机、直升机等新型舰载机的首次体系化亮相，不仅全方位展示了新时代人民海军转型建设成就，也续写着航空人向海图强、托举中国舰载战斗机砺剑深蓝的新篇章。 舰载机是航母上的核心武器装备 ，是航",
+     "source": "IT之家",
+     "zh": "人民海军新型舰载机首次体系化亮相，第十六届中国航展明日开幕"
+    },
+    {
+     "title": "小鹏集团员工规模超过 3.5 万人，创历史新高",
+     "link": "https://www.ithome.com/1/037/758.htm",
+     "pubDate": "Sun, 06 Dec 2026 11:31:37 GMT",
+     "summary": "IT之家 12 月 6 日消息，今日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，小鹏集团董事长兼 CEO 何小鹏与员工及员工家属共庆小鹏成立十二周年。 据官方披露，今年， 小鹏员工规模超过 3.5 万人 ，创历史新高。其中包含 239 位退伍军人、88 位数字员工，外籍员工同比增长 70.6%。人员规模不断增长的同时，小鹏集团持续推进无障碍园区建设，今年已解决超过 5,000 单员工提报与建议。截至目前，小鹏集团累计向员工发放超 700 万元关爱金，并持续开展大餐日、亲子活动等关怀项目。 IT之家注意到，4 月， 小鹏由「小鹏汽车」更新为「小鹏集团」 。11 月，小鹏交付 60,041 ",
+     "source": "IT之家",
+     "zh": "小鹏集团员工规模超过 3.5 万人，创历史新高"
+    },
+    {
+     "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+     "link": "https://www.wired.com/gallery/the-best-space-heaters/",
+     "pubDate": "Sun, 06 Dec 2026 11:30:00 +0000",
+     "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
+     "source": "WIRED",
+     "zh": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated"
+    },
+    {
+     "title": "中国最北闪充站：比亚迪漠河闪充站投运，近 -30℃ 极寒环境下 12 分钟电量从 20% 充至 97%",
+     "link": "https://www.ithome.com/1/037/757.htm",
+     "pubDate": "Sun, 06 Dec 2026 11:25:55 GMT",
+     "summary": "IT之家 12 月 6 日消息，比亚迪今日宣布，近日，比亚迪漠河闪充站 —— 中国最北的闪充站 正式投入运营。同时，比亚迪闪充冬季极寒测试也在漠河站进行，参与测试的车型均实现 12 分钟充饱。 漠河地处大兴安岭山脉北麓，冬季气温可达 -40℃ 以下，属于典型的极寒区域，也是验证新能源充电技术的天然试验场。 据介绍，四款搭载第二代刀片电池及闪充技术的车型，先在户外完成喷淋冰封，并进行长时间静置冻透， 在接近 -30℃ 的真实极寒环境下闪充，电量从 20% 充至 97%，全部车型均实现 12 分钟充饱 。 IT之家获悉，腾势 N9 闪充版用时 10 分 33 秒，方程豹钛 7EV 闪充版用时 11",
+     "source": "IT之家",
+     "zh": "中国最北闪充站：比亚迪漠河闪充站投运，近 -30℃ 极寒环境下 12 分钟电量从 20% 充至 97%"
+    },
+    {
      "title": "东风本田 2027 款英仕派上市，现时权益价 12.98 万元起",
      "link": "https://www.ithome.com/1/037/756.htm",
      "pubDate": "Sun, 06 Dec 2026 11:17:53 GMT",
@@ -1866,36 +1898,12 @@ window.INDUSTRY_DATA = {
      "zh": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed"
     },
     {
-     "title": "联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日",
-     "link": "https://www.ithome.com/1/037/751.htm",
-     "pubDate": "Sun, 06 Dec 2026 10:23:24 GMT",
-     "summary": "IT之家 12 月 6 日消息，来酷科技官宣将于 12 月 8 日举办品牌升级暨 AIoT 新品发布会。 预热海报显示，来酷科技将发布耳挂式 AI 耳机 FlowOpen 、耳夹式 AI 耳机 FlowClip 等新品。 公开信息显示，来酷科技有限公司是由联想集团投资的，专注于 3C+ 品质潮品的智慧零售连锁企业，同时也是联想集团 3S 战略中智能硬件、智能行业解决方案、智慧服务的代表企业，主营七大场景类产品，包含个人办公、游戏电竞、时尚家居、智能健康、益智教育、酷玩影音、运动旅行等。 IT之家从官网获悉，来酷科技有限公司成立于 2017 年 12 月 18 日，面向大众用户的 AI 硬件品牌",
-     "source": "IT之家",
-     "zh": "联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日"
-    },
-    {
-     "title": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA",
-     "link": "https://www.ithome.com/1/037/750.htm",
-     "pubDate": "Sun, 06 Dec 2026 10:16:56 GMT",
-     "summary": "IT之家 12 月 6 日消息，据《科创板日报》报道，MiniMax 伙伴日今天在沪举行，MiniMax 创始人闫俊杰表示，新发布的 M4 大模型应该是现在国内最好的模型。但公司内部的评分只做到了 50 分，还有提升空间。 闫俊杰认为，MiniMax 过去一年投入了大量精力，构建 AI 原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，训练最大量级的模型。 他还透露，目前国内非常缺乏 HBM（IT之家注：高带宽内存），希望系统设计尽可能少依赖 HBM，为 此 MiniMax 发明了稀疏注意力机制 MSA ， 并把 KV（键值缓存）的计算放到了 SSD",
-     "source": "IT之家",
-     "zh": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA"
-    },
-    {
      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
      "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
      "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
      "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
      "source": "WIRED",
      "zh": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond"
-    },
-    {
-     "title": "乘联分会崔东树：SUV 市场已全面转向中大型高利润混战，紧凑型红利已被吃尽",
-     "link": "https://www.ithome.com/1/037/722.htm",
-     "pubDate": "Sun, 06 Dec 2026 09:57:03 GMT",
-     "summary": "IT之家 12 月 6 日消息，乘联分会秘书长崔东树今日发文称，从 2024-2026 年的数据来看，乘用车新车长度呈现出显著的“中大型化”趋势， 市场重心正向 5 米区间集中 。 崔东树认为，首先 SUV 是绝对主力且疯狂膨胀。SUV 新车数量远超轿车和 MPV，是上新最密集的品类。其 5-5.5 米大型化趋势最为夸张，占比从 2024 年的 17% 飙升至 2026 年的 56%；而 4.5-5 米的中型 SUV 新品占比则从 72% 暴跌至 45%。 这说明 SUV 市场已全面转向中大型“大六座 / 七座”的高利润混战，紧凑型红利已被吃尽。 IT之家注意到，崔东树称未来国内车市普及潜力巨",
-     "source": "IT之家",
-     "zh": "乘联分会崔东树：SUV 市场已全面转向中大型高利润混战，紧凑型红利已被吃尽"
     },
     {
      "title": "京东方接盘全球第四大电视厂？",
@@ -1941,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
      "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
-     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 94 # Comments: 42",
+     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 102 # Comments: 47",
      "source": "Hacker News",
      "zh": "Intel confirms Hyper-Threading flaw in several CPUs"
     },
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们做休闲竞技手游，韩国是首发市场，团队12人，上月刚过Google Play预审，但GRAC分级材料被退回一次，说概率型道具公示不完整。同时接了本地支付通道，测试期结算周期T+7，月流水约80万人民币，回款压得现金流紧。已经找过一家韩国本地合规代理补分级文档，卡在道具概率表要和版本内容同步更新，运营节奏跟不上。想先确认：分级整改和支付通道正式签约能不能并行推进，还是必须等分级落地再谈回款条款？",
      "source": "白鲸出海",
      "zh": "韩国上线卡在分级和支付回款，先补哪块合规？"
-    },
-    {
-     "title": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia&apos;s social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)",
-     "link": "https://www.techmeme.com/261206/p3#a261206p3",
-     "pubDate": "Sun, 06 Dec 2026 01:50:03 -0500",
-     "summary": "Sarah Basford Canales / The Guardian : Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 &nbsp; &mdash;&nbsp; Tech company is using AI to identify more underage accounts but Australian commu",
-     "source": "Techmeme",
-     "zh": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia&apos;s social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)"
     }
    ]
   },
@@ -2242,52 +2242,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948564634.html",
+     "pubDate": "Sun, 06 Dec 2026 19:39:08 +0800",
+     "summary": "12月6日晚间，摩尔线程发布公告称，公司全功能GPU（图形处理器）产品MTT S5000，首次在单体智算集群层面实现2万卡批量交付。 这意味着，国产全功能GPU的规模化商用，正在加速迈向万卡级集群持续落地的新阶段。 截至12月4日收盘，摩尔线程股价报272.57元/股，总市值为1281亿元。 2万卡交付刷新单体纪录 在当前国产 AI芯片 的商业化进程中，能否在单一大型智算项目中实现稳定、足额的万卡级交付，是检验厂商工程化与量产能力的试金石。 摩尔线程公告称，此次项目由终端客户主导建设，通过OEM（原始设备制造商）及经销渠道向公司下达订单，累计对应MTT S5000产品数量达2万卡。 近期，摩尔",
+     "source": "东方财富股票",
+     "zh": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付"
+    },
+    {
+     "title": "11月30日以来新增融资买入额1900亿元左右",
+     "link": "https://finance.eastmoney.com/news/1350,202612063948564561.html",
+     "pubDate": "Sun, 06 Dec 2026 19:35:39 +0800",
+     "summary": "记者获悉，11月22日沪深北交易所宣布将融资保证金比例由100%下调至80%后，政策效果开始加速显现。11月23日以来场内融资余额稳步回升至2.2万亿元。11月30日政策调整正式实施后，场内融资余额连续4日合计增加932亿元；新增融资买入额1900亿元左右；融资买入金额占全市场比重由前期不足8%上升至目前的10%左右，表明预期回稳、信心增强。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "11月30日以来新增融资买入额1900亿元左右"
+    },
+    {
+     "title": "12月6日晚间沪深上市公司重大事项公告最新快递",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948564415.html",
+     "pubDate": "Sun, 06 Dec 2026 19:32:19 +0800",
+     "summary": "沪深两市多家上市公司12月6日晚间发布公司公告，以下为重要公告汇总。 【品大事】 北方稀土 ：甘肃 稀土 高性能低 钴 新型 稀土 贮氢粉NRL-NTH通过客户前期验证 据 北方稀土 消息，近日，甘肃 稀土 自主研发的高性能低 钴 新型稀土贮氢粉NRL-NTH成功完成客户前期验证，产品各项电化学指标均满足客户预期标准。 行云科技 ：目前已入库待交付的服务器超200台 行云科技 接受机构调研时表示，目前国内高端算力供给持续紧张，市场存在明显的供需错配，头部客户算力业务扩张提速。今年公司累计公告披露的算力相关订单规模已超过200亿元。今年下半年以来，公司订单稳步交付、陆续起租，并已经完成大客户多轮",
+     "source": "东方财富股票",
+     "zh": "12月6日晚间沪深上市公司重大事项公告最新快递"
+    },
+    {
+     "title": "上海市气象台发布中心城区大风蓝色预警信号",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948564344.html",
+     "pubDate": "Sun, 06 Dec 2026 19:29:15 +0800",
+     "summary": "上海市气象台12月6日19时10分发布中心城区大风蓝色预警信号：预计今天半夜以前，中心城区大部将出现阵风7级以上的大风，请注意防范大风对高空作业、交通出行等的不利影响。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "上海市气象台发布中心城区大风蓝色预警信号"
+    },
+    {
+     "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
+     "link": "http://www.eeo.com.cn/2026/1206/1115886.shtml",
+     "pubDate": "Sun, 06 Dec 2026 19:26:14 +0800",
+     "summary": "本文来源：时代财经 12月6日下午，MiniMax创始人、CEO闫俊杰在伙伴日活动上公开复盘，国产大模型近期迭代速度不及海外，首要原因是国内基础模型不够大；其次，在强化学习（RL）环节上，没有海外做得好。 所谓模型不够“大”，指基座大模型预训练阶段，不具备足够参数量、足够高质量数据支撑的大基座。而强化学习，就是俗称的“调教”模型，让其成特定领域的专家大模型。 闫俊杰还主动对自家过往产品“开刀”...",
+     "source": "经济观察网",
+     "zh": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大"
+    },
+    {
+     "title": "北方稀土：甘肃稀土高性能低钴新型稀土贮氢粉NRL-NTH通过客户前期验证",
+     "link": "https://finance.eastmoney.com/news/11219,202612063948564164.html",
+     "pubDate": "Sun, 06 Dec 2026 19:25:00 +0800",
+     "summary": "据 北方稀土 消息，近日，甘肃 稀土 自主研发的高性能低 钴 新型 稀土 贮氢粉NRL-NTH成功完成客户前期验证，产品各项电化学指标均满足客户预期标准。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "北方稀土：甘肃稀土高性能低钴新型稀土贮氢粉NRL-NTH通过客户前期验证"
+    },
+    {
      "title": "中金辐照：截至11月30日最新股东户数1.58万户，较上期减少2.33%",
      "link": "https://stock.eastmoney.com/news/11111,202612063948561490.html",
      "pubDate": "Sun, 06 Dec 2026 19:21:23 +0800",
      "summary": "中金辐照 最新披露数据显示，截至11月30日公司股东户数为1.58万户，较上期(2026年11月20日) 减少377户，降幅为2.33% 。户均持有流通股数量 由上期的1.63万股上升至1.67万股， 户均持股金额 由上期的19.23万元增加至20.50万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
      "source": "东方财富股票",
      "zh": "中金辐照：截至11月30日最新股东户数1.58万户，较上期减少2.33%"
-    },
-    {
-     "title": "立中集团：截至11月30日最新股东户数2.63万户，较上期增加0.90%",
-     "link": "https://stock.eastmoney.com/news/11111,202612063948561325.html",
-     "pubDate": "Sun, 06 Dec 2026 19:20:23 +0800",
-     "summary": "立中集团 最新披露数据显示，截至11月30日公司股东户数为2.63万户，较上期(2026年11月20日) 增加234户，增幅为0.90% 。户均持有流通股数量 由上期的2.31万股下降至2.29万股， 户均持股金额 由上期的41.76万元增加至43.64万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
-     "source": "东方财富股票",
-     "zh": "立中集团：截至11月30日最新股东户数2.63万户，较上期增加0.90%"
-    },
-    {
-     "title": "杰瑞股份：截至11月20日最新股东户数6.03万户，较上期增加0.43%",
-     "link": "https://stock.eastmoney.com/news/11111,202612063948560481.html",
-     "pubDate": "Sun, 06 Dec 2026 19:19:27 +0800",
-     "summary": "杰瑞股份 最新披露数据显示，截至11月20日公司股东户数为6.03万户，较上期(2026年11月10日) 增加261户，增幅为0.43% 。户均持有流通股数量 为1.15万股， 与上期基本持平， 户均持股金额 由上期的97.39万元减少至74.27万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
-     "source": "东方财富股票",
-     "zh": "杰瑞股份：截至11月20日最新股东户数6.03万户，较上期增加0.43%"
-    },
-    {
-     "title": "杰瑞股份：截至11月10日最新股东户数6.00万户，较上期增加7.14%",
-     "link": "https://stock.eastmoney.com/news/11111,202612063948560382.html",
-     "pubDate": "Sun, 06 Dec 2026 19:19:27 +0800",
-     "summary": "杰瑞股份 最新披露数据显示，截至11月10日公司股东户数为6.00万户，较上期(2026年10月31日) 增加4002户，增幅为7.14% 。户均持有流通股数量 由上期的1.23万股下降至1.15万股， 户均持股金额 由上期的109.03万元减少至97.39万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不",
-     "source": "东方财富股票",
-     "zh": "杰瑞股份：截至11月10日最新股东户数6.00万户，较上期增加7.14%"
-    },
-    {
-     "title": "国产训练GPU迈入万卡交付时代，摩尔线程2万卡落地",
-     "link": "https://finance.eastmoney.com/news/11134,202612063948560096.html",
-     "pubDate": "Sun, 06 Dec 2026 19:17:29 +0800",
-     "summary": "12月6日，摩尔线程（688795.SH）最新披露的公告显示，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现 20000卡批量交付 。近期，公司已收到终端客户反馈，由该批产品搭建的智算集群已全部完成上架并成功点亮，主要用于大模型训练，并可支持模型推理等任务，为行业客户提供大规模算力支撑。 2万卡刷新单体交付纪录，多个万卡级集群已落地 在当前国产 AI芯片 的商业化进程中，能否在单一大型智算项目中实现稳定、足额的万卡级交付，是检验厂商工程化与量产能力的试金石。 根据公告，此次项目由终端客户主导建设，通过OEM及经销渠道向摩尔线程下达订单，累计对应MTT S5000产品数量达 2",
-     "source": "东方财富股票",
-     "zh": "国产训练GPU迈入万卡交付时代，摩尔线程2万卡落地"
-    },
-    {
-     "title": "尼日利亚中部暴力冲突已致80人死亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948559222.html",
-     "pubDate": "Sun, 06 Dec 2026 19:16:03 +0800",
-     "summary": "尼日利亚中部高原州地方政府和民间组织当地时间6日表示，高原州日前发生的暴力冲突导致的死亡人数上升到80人，数百间房屋被毁，数千人被迫流离失所。 高原州一个贝罗姆族青年组织先前发表声明说，此次冲突始于3日夜间，持续至4日，波及该州多个社区，造成数百间房屋被毁。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "尼日利亚中部暴力冲突已致80人死亡"
     },
     {
      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
@@ -2322,14 +2330,6 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
     },
     {
-     "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948543770.html",
-     "pubDate": "Sun, 06 Dec 2026 18:15:28 +0800",
-     "summary": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问 11月27日，国务院常务会议指出，要依法强化资本市场全链条监管。2026年4月以来，中国证监会组织开展新一轮上市公司治理专项行动，目前已有半年多时间。近日，证监会有关部门负责人就专项行动半年来阶段性进展情况回答记者提问。 一、今年4月，证监会组织开展了新一轮上市公司治理专项行动，请问目前有哪些阶段性进展？ 答：11月27日，国务院常务会议指出，要通过深化改革增强资本市场高质量发展的内生动力，并强调要依法强化资本市场全链条监管。总的来看，上市公司是现代企业制度的率先践行者，但也有一些公司治理机制健全但形似而神不至。本次专项行动就是要通过",
-     "source": "东方财富资讯",
-     "zh": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问"
-    },
-    {
      "title": "新华社权威快报｜我国为重复使用火箭设立标准体系",
      "link": "http://www.eeo.com.cn/2026/1206/1115815.shtml",
      "pubDate": "Sun, 06 Dec 2026 18:13:12 +0800",
@@ -2346,36 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "全球减重药迎来超级周期，中国企业已经抢占了产能高地"
     },
     {
-     "title": "十大机构论市：A股向下有支撑 跨年行情的条件正在积累",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948543189.html",
-     "pubDate": "Sun, 06 Dec 2026 17:32:59 +0800",
-     "summary": "本周沪指上涨0.34%，深证成指下跌1.04%，创业板指下跌3.68%。下周A股将如何运行？我们汇总了各大机构的最新投资策略，供投资者参考。 国金策略：海外紧缩预期拐点或已出现 市场等待新需求叙事的出现 本周五（2026-12-04）晚上美国非农数据公布，新增非农就业人数大幅不及预期，非农数据的爆冷让美联储的货币政策开始面临经济降温的掣肘，美国经济过去依赖于AI拉动，三季度大概率就是拉动效应最明显的时候，往后AI基建拉动的衰减可能导致经济继续降温，海外紧缩预期的拐点或已出现。流动性宽松下，市场开始等待新需求叙事的出现。当AI基建投资进入增速放缓期，属于非AI领域的“衰退宽松”期才会真正到来。当",
-     "source": "东方财富资讯",
-     "zh": "十大机构论市：A股向下有支撑 跨年行情的条件正在积累"
-    },
-    {
      "title": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注",
      "link": "http://www.eeo.com.cn/2026/1206/1115739.shtml",
      "pubDate": "Sun, 06 Dec 2026 17:26:15 +0800",
      "summary": "本报讯 （记者毛艺融）市场波动中，投资者通过ETF加大对科创板的配置。本周（11月30日至12月3日），科创板ETF（交易型开放式指数基金）合计净流入123.36亿元，资金主要流向科创宽基和半导体材料设备领域。 其中，科创50ETF、科创100ETF分别净流入50.99亿元、11.83亿元，两者合计占科创板ETF本周净流入总额的一半以上。科创半导体材料设备ETF净流入58.16亿元，占比近五成。 今年11月11日，科创板ETF总规模首次突破40...",
      "source": "经济观察网",
      "zh": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注"
-    },
-    {
-     "title": "我国为重复使用火箭设立标准体系",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948537985.html",
-     "pubDate": "Sun, 06 Dec 2026 17:01:50 +0800",
-     "summary": "12月6日，国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，旨在充分发挥标准化引领带动作用，推动我国重复使用运载火箭高质量发展和高水平安全。 据悉，这一标准体系坚持统筹发展和安全，遵循全链统筹、规范实施，继承创新、稳妥复用，需求牵引、问题导向的原则，包括10个一级板块、65个二级分支。其中，一级板块以设计分析、试验验证、生产制造、发射与测控、回收、复用6个任务板块为主线，覆盖重复使用运载火箭研制和任务实施全过程。 国家航天局有关负责人表示，后续将充分发挥新型举国体制优势，加快重复使用运载火箭标准研制落地，推动规模化进入空间能力大幅提升，加快推进航天强国建设。 （文章来源：新华社）",
-     "source": "东方财富资讯",
-     "zh": "我国为重复使用火箭设立标准体系"
-    },
-    {
-     "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948538091.html",
-     "pubDate": "Sun, 06 Dec 2026 17:01:27 +0800",
-     "summary": "记者从国家航天局获悉，为深入贯彻 习近平总书记 关于 商业航天 的重要指示批示精神，贯彻党中央、国务院决策部署，落实《国家航天局推进 商业航天 高质量安全发展行动计划（2025—2027年）》，12月6日，国家航天局发布首批 商业航天 公共试验与中试验证平台目录。 商业航天公共试验与中试验证平台是贯通创新链和产业链的关键抓手，是加速商业航天技术工程化产业化的重要载体。为统筹解决商业航天企业试验验证难、创新成本高和试验验证平台建设散、危险源头多等矛盾问题，避免低水平重复建设，国家航天局组织编制首批商业航天公共试验与中试验证平台创建指南，并在2026年中国航天日活动期间公开发布。经评估遴选，形成首",
-     "source": "东方财富资讯",
-     "zh": "国家航天局发布首批商业航天公共试验与中试验证平台目录"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2392,22 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show）报告中指出，10年期美债实际利率升至2.9%，逼近历史上刺破资产泡沫的临界水平。 资金流向显示，债市与股市的分化正在加剧。过去三周投资级公司债遭遇2025年4月以来最大规模资金外流，货币市场基金单周",
      "source": "华尔街见闻",
      "zh": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛"
-    },
-    {
-     "title": "存储芯片“就是超级周期 没有泡沫”！谢志峰最新发声：长鑫、长存未来有望进入全球第一阵营",
-     "link": "https://finance.eastmoney.com/news/1353,202612063948525239.html",
-     "pubDate": "Sun, 06 Dec 2026 15:42:14 +0800",
-     "summary": "2025年至今，全球 存储芯片 龙头 闪迪 的区间股价最高涨幅达84倍。但自2026年7月至今，全球相关 存储芯片 上市公司股价又集体重挫， 闪迪 股价调整至其高点的30%左右。 这究竟是“超级周期”还是“超级泡沫”，市场对此争论不休、莫衷一是。 几乎与此同时，2026年3月，集成电路（即芯片）被国务院明确列为六大新兴支柱产业之一，并位列首位。2026年前10月，中国集成电路出口额达3410.7亿美元，在所有主要出口商品品类中排名第一。 不过，在形势喜人的同时，中国芯片产业仍面临高端之困，高端算力芯片等还在被海外“卡脖子”。 2026年3月正式发布的国家“十五五”规划纲要明确指出，要“做精做细",
-     "source": "东方财富资讯",
-     "zh": "存储芯片“就是超级周期 没有泡沫”！谢志峰最新发声：长鑫、长存未来有望进入全球第一阵营"
-    },
-    {
-     "title": "猪价十年新低之后 初现反转四个信号",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948526067.html",
-     "pubDate": "Sun, 06 Dec 2026 15:29:33 +0800",
-     "summary": "最近，重庆养殖户刘磊把刚花600万元建好的3000头猪场收拾妥当，准备进猪苗，这一次，他打算与大集团合作代养。 刘磊从事养猪行业15年，此前在上市猪企工作。他向财联社记者表示，“行情对我们没多大影响，我们自己把猪养好就行了，自繁自养压力会很大。”让他感触颇深的，是他最近和一位自繁自养场的朋友打电话，对方称自己两个场共600头母猪，已经亏了400万元，“能不能活到明年春节都是未知数”。 在刘磊看来，现在才算开始真正的去产能。“估计还得一年时间能真正去化完，一直会有人来养猪，这中间会有很多同行离开，也会有新的同行加入。” 近期生猪主力 期货 2705重新站上万元关口，全国平均猪价快速回升至10元/",
-     "source": "东方财富资讯",
-     "zh": "猪价十年新低之后 初现反转四个信号"
     },
     {
      "title": "外媒：日本央行告知日本政府本月将决定加息",
@@ -2480,6 +2440,46 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Eight killed after militants take hostages at Barrick mine in Pakistan"
+    },
+    {
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
+     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
+    },
+    {
+     "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
+     "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
+     "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters"
     }
    ]
   },

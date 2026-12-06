@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 08:31:59",
+ "generated_at": "2026/12/6 08:51:55",
  "recent_days": 7,
  "industries": [
   {
@@ -906,6 +906,54 @@ window.INDUSTRY_DATA = {
      "zh": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas"
     },
     {
+     "title": "‘Standalone PV is pretty much dead in Germany’",
+     "link": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
+     "pubDate": "Sat, 05 Dec 2026 10:00:00 +0000",
+     "summary": "Industry experts speaking at pv magazine Week Europe 2026 warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV market. Hybrid power purchase agreements, battery storage, financial discipline and diversified business model",
+     "source": "pv magazine",
+     "zh": "‘Standalone PV is pretty much dead in Germany’"
+    },
+    {
+     "title": "‘We can prevent a solar Chernobyl’",
+     "link": "https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl/",
+     "pubDate": "Sat, 05 Dec 2026 09:30:00 +0000",
+     "summary": "Cybersecurity experts speaking at pv magazine Week Europe 2026 warned that AI-driven cyberattacks, ransomware and geopolitical tensions could increasingly threaten solar assets in 2027. They called for stronger cybersecurity standards, tighter control of remote access and greater investment in prote",
+     "source": "pv magazine",
+     "zh": "‘We can prevent a solar Chernobyl’"
+    },
+    {
+     "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+     "link": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+     "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
+     "summary": "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes. The post Fraunhofer ISE says 2 GW of batteries could curb Ger",
+     "source": "pv magazine",
+     "zh": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes"
+    },
+    {
+     "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
+     "link": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/",
+     "pubDate": "Sat, 05 Dec 2026 08:30:00 +0000",
+     "summary": "HIF Chile and Idemitsu Kosan have signed an agreement to supply synthetic gasoline produced at the Haru Oni demonstration plant in Chile’s Magallanes region. The facility features a 1.2 MW electrolyzer and a 3.4 MW wind turbine. The post Chile to supply Japan with synthetic gasoline produced from gr",
+     "source": "pv magazine",
+     "zh": "Chile to supply Japan with synthetic gasoline produced from green hydrogen"
+    },
+    {
+     "title": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
+     "link": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/",
+     "pubDate": "Sat, 05 Dec 2026 08:00:00 +0000",
+     "summary": "The French government plans to prematurely terminate 20-year solar feed-in tariff contracts awarded under its 2006 and 2010 incentive schemes. The measure could affect 225,000 PV installations, including residential systems, with renewable energy associations warning of bankruptcies and higher finan",
+     "source": "pv magazine",
+     "zh": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar"
+    },
+    {
+     "title": "French-Irish interconnector reaches milestone as converter station goes online",
+     "link": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
+     "pubDate": "Sat, 05 Dec 2026 07:30:00 +0000",
+     "summary": "The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes. The post French-Irish interconnector reaches milestone as converter station goes online appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "French-Irish interconnector reaches milestone as converter station goes online"
+    },
+    {
      "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
      "link": "https://cleantechnica.com/2026/12/04/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
      "pubDate": "Sat, 05 Dec 2026 04:21:11 +0000",
@@ -1032,54 +1080,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Philippines now has its “first comprehensive rules” for energy storage in the electric power industry, governing licensing, connection, remuneration and operation.",
      "source": "Energy Storage News",
      "zh": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030"
-    },
-    {
-     "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
-     "link": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
-     "pubDate": "Fri, 04 Dec 2026 01:34:19 +0000",
-     "summary": "An industry panel at an event in Shanghai this week agreed solid-state transformer (SST) technology is already moving from the technical validation stage to early adoption in data centre power systems.",
-     "source": "Energy Storage News",
-     "zh": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears"
-    },
-    {
-     "title": "New permitting reform law could boost geothermal power plants",
-     "link": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
-     "pubDate": "Thu, 03 Dec 2026 17:00:00 -0500",
-     "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth’s heat in more parts of the country. But developers still face major hurdles when it comes to building next-generation projects that supply carbon-free power around the clock. On",
-     "source": "Canary Media",
-     "zh": "New permitting reform law could boost geothermal power plants"
-    },
-    {
-     "title": "How America’s solar industry is reacting as big new tariffs set in",
-     "link": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
-     "pubDate": "Thu, 03 Dec 2026 17:00:00 -0500",
-     "summary": "Friday kicks off a new era for the U.S. solar market. Trade protections known as Section 232 tariffs are taking effect, enforcing price floors for imported solar panels and their key precursor materials — plus an additional 15% tariff in most cases. The U.S. has raised the price of solar imports goi",
-     "source": "Canary Media",
-     "zh": "How America’s solar industry is reacting as big new tariffs set in"
-    },
-    {
-     "title": "Why are California regulators rubber-stamping utility rate hikes?",
-     "link": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
-     "pubDate": "Thu, 03 Dec 2026 13:00:00 -0500",
-     "summary": "Welcome to this week’s California Wire. I hope you all had a pleasant Thanksgiving. Now it’s time to return to a less pleasant, but unavoidable, topic: California’s ongoing electricity crisis. Gov.-elect Xavier Becerra has pledged to freeze utility rates and aggressively polic e rising utility costs",
-     "source": "Canary Media",
-     "zh": "Why are California regulators rubber-stamping utility rate hikes?"
-    },
-    {
-     "title": "What the permitting reform bill could do for renewable energy",
-     "link": "https://www.utilitydive.com/news/what-the-permitting-reform-bill-could-do-for-renewable-energy/876312/",
-     "pubDate": "Thu, 03 Dec 2026 12:58:59 -0500",
-     "summary": "The bill speeds construction and shields existing permits, but groups like the Natural Resources Defense Council said they expect the Trump administration to find other ways to limit clean energy development.",
-     "source": "Utility Dive",
-     "zh": "What the permitting reform bill could do for renewable energy"
-    },
-    {
-     "title": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
-     "link": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
-     "pubDate": "Thu, 03 Dec 2026 15:35:06 +0000",
-     "summary": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.",
-     "source": "Energy Storage News",
-     "zh": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition"
     }
    ]
   },
@@ -1781,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "The bitter lesson for agent memory",
      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
      "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 20 # Comments: 1",
      "source": "Hacker News",
      "zh": "The bitter lesson for agent memory"
     },
@@ -1853,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Secret Elliptic Curveballs",
      "link": "https://www.netmeister.org/blog/curveballs.html",
      "pubDate": "Sat, 05 Dec 2026 23:29:00 +0000",
-     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "Secret Elliptic Curveballs"
     },
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
      "pubDate": "Sat, 05 Dec 2026 22:28:18 +0000",
-     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 9 # Comments: 4",
+     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 14 # Comments: 7",
      "source": "Hacker News",
      "zh": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models"
     },
@@ -1877,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
      "link": "https://d20bench.com",
      "pubDate": "Sat, 05 Dec 2026 21:38:56 +0000",
-     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 13 # Comments: 1",
      "source": "Hacker News",
      "zh": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
     },
@@ -1885,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "RSS Still Works",
      "link": "https://toolbox.rss.here.now/",
      "pubDate": "Sat, 05 Dec 2026 21:37:19 +0000",
-     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 195 # Comments: 81",
+     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 204 # Comments: 82",
      "source": "Hacker News",
      "zh": "RSS Still Works"
     },
@@ -1893,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Royal Society Publishing Photography Competition Finalists 2026",
      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
      "pubDate": "Sat, 05 Dec 2026 21:37:08 +0000",
-     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 34 # Comments: 3",
+     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 37 # Comments: 3",
      "source": "Hacker News",
      "zh": "Royal Society Publishing Photography Competition Finalists 2026"
     },
@@ -1994,6 +1994,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Common problems with Fitbit devices and how to fix them",
+     "link": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+     "pubDate": "Sun, 06 Dec 2026 00:45:00 +0000",
+     "summary": "Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good.",
+     "source": "Engadget",
+     "zh": "Common problems with Fitbit devices and how to fix them"
+    },
+    {
+     "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
+     "link": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
+     "pubDate": "Sun, 06 Dec 2026 00:30:00 +0000",
+     "summary": "Apple's latest Pro iPhone is no slouch when it comes to battery life, but it's still no match for some Chinese flagships and one budget Motorola.",
+     "source": "Engadget",
+     "zh": "5 Android phones that outlast the iPhone 18 Pro on battery life"
+    },
+    {
      "title": "10 fun tiny gadgets you've probably never heard of",
      "link": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
      "pubDate": "Sun, 06 Dec 2026 00:15:00 +0000",
@@ -2032,22 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "You can clear data for Android apps in two different ways, but be sure you understand what you're erasing before you do.",
      "source": "Engadget",
      "zh": "Clear cache vs. clear storage on Android: What's the difference?"
-    },
-    {
-     "title": "The pros and cons of overclocking your PC's GPU",
-     "link": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-     "pubDate": "Sat, 05 Dec 2026 23:00:00 +0000",
-     "summary": "One-click tools make GPU overclocking easy, letting more users enjoy the benefits of overclocking. But they haven't eliminated all of the downsides.",
-     "source": "Engadget",
-     "zh": "The pros and cons of overclocking your PC's GPU"
-    },
-    {
-     "title": "Here's where Samsung's One UI still has room to improve",
-     "link": "https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/",
-     "pubDate": "Sat, 05 Dec 2026 22:30:00 +0000",
-     "summary": "There's a lot to like about One UI, including its sleek interface and exclusive features, but there are still some pain points Samsung should address.",
-     "source": "Engadget",
-     "zh": "Here's where Samsung's One UI still has room to improve"
     },
     {
      "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
@@ -2242,52 +2242,84 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "【环球财经】惠誉上调匈牙利主权信用评级展望至“稳定”",
-     "link": "https://finance.eastmoney.com/news/1352,202612063948481485.html",
-     "pubDate": "Sun, 06 Dec 2026 07:50:59 +0800",
-     "summary": "新华财经布达佩斯12月5日电（记者陈浩） 国际信用评级机构惠誉4日将匈牙利主权信用评级展望由“负面”上调至“稳定”，维持其长期发行人违约评级为“BBB”。这是继 穆迪 和标普之后，近期第三家主要国际评级机构上调匈牙利主权信用评级展望。 惠誉在报告中说，此次调整主要基于匈牙利新政府的改革议程、经济政策可信度改善，以及匈牙利重新获得欧盟资金。惠誉预计，在欧盟资金支持、 汽车 产业产能扩大和私人消费回升带动下，匈牙利国内生产总值（GDP）增速将由2026年的1.7%升至2028年的2.6%。 匈牙利财政部长卡尔曼·安德拉什在社交媒体上对惠誉的决定表示欢迎。他说，新政府上任半年来为稳定经济、恢复增长所",
+     "title": "5艘油轮发生爆炸！霍尔木兹海峡最新消息→",
+     "link": "https://finance.eastmoney.com/news/11233,202612063948483618.html",
+     "pubDate": "Sun, 06 Dec 2026 08:36:14 +0800",
+     "summary": "伊朗伊斯兰革命卫队海军当地时间5日发表声明说，5艘“违规”油轮当天傍晚在霍尔木兹海峡东部海域发生爆炸并起火。 声明说，这些油轮关闭定位系统，试图夜间经霍尔木兹海峡南部未经授权的航线秘密运出原油，在该海峡东部海域以船对船方式向超级油轮转运原油时发生爆炸并起火。 声明警告说，关闭定位系统、选择未经授权的航线以及秘密转运货物等行为无法保证船只安全通行。无视航行警告和安全规定可能使船东资产、石油货物及船员生命面临严重风险。 美战机在霍尔木兹海峡附近坠毁 据美国《华尔街日报》当地时间4日报道，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。美国总统特朗普当天表示，坠机原因尚",
      "source": "东方财富股票",
-     "zh": "【环球财经】惠誉上调匈牙利主权信用评级展望至“稳定”"
+     "zh": "5艘油轮发生爆炸！霍尔木兹海峡最新消息→"
     },
     {
-     "title": "“算力金属”爆发，价格大涨350％",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948481567.html",
-     "pubDate": "Sun, 06 Dec 2026 07:49:26 +0800",
-     "summary": "AI算力产业链，带动“算力金属”需求。 金属铟价格从2020年不到每吨100万元涨到目前 450万元左右 。有头部公司拿下一笔预计不低于 6.01亿美元 的磷化铟衬底海外订单，部分产品排产已排到未来数年。与此同时，用于给 印刷 电路板（ PCB ）钻孔的微型钻针企业，月产能从7000万支升至接近1.1亿支。 磷化铟需求旺盛 铟价6年涨3.5倍 随着AI算力产业链加速发展，“算力金属”的概念随之而生 。“算力金属”特指支撑AI服务器、高速光模块等算力硬件的核心上游原材料，涵盖 铜 、 铝 、锡、铟等多种 有色金属 品种。 作为稀有算力金属的典型代表之一—— 金属铟 ，是 半导体 、显示、光伏领域",
+     "title": "山西13个部门下发通知 全面提升基层应急通信保障能力",
+     "link": "https://finance.eastmoney.com/news/1350,202612063948483795.html",
+     "pubDate": "Sun, 06 Dec 2026 08:35:00 +0800",
+     "summary": "据山西经济日报，近日，省 通信 管理局、省发展改革委、省应急管理厅、省消防救援总队等13个部门联合印发《关于提升我省基层应急 通信 保障能力的通知》，着力筑牢全省基层应急 通信 “生命线、指挥线、保障线”。《通知》明确，到2027年，全省基层“空天地”一体化网络保障能力显著提升，灾害风险地区基层保底通信手段预置实现全覆盖，多方应急通信需求得到有效满足。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "“算力金属”爆发，价格大涨350％"
+     "zh": "山西13个部门下发通知 全面提升基层应急通信保障能力"
     },
     {
-     "title": "老小区“改”出新生活，超3万亿元投资助力城市更新提质增效",
-     "link": "https://finance.eastmoney.com/news/11261,202612063948481347.html",
-     "pubDate": "Sun, 06 Dec 2026 07:46:34 +0800",
-     "summary": "北京几栋危旧楼原拆原建后，235户居民陆续入住新楼。在南京，石榴新村288户居民从危房搬进了新房。这个采暖季，吉林把居民供热室温目标从18℃提高到22℃。2025年我国城市更新投资达 3.2万亿元 ，“十五五”时期，全国将新开工改造 11.5万个城镇老旧小区 。 家庭小账本 北京危旧房原拆原建 老居民住上“好房子” 北京近日发布《北京市“十五五”时期城市更新规划》，提出强化危旧房改造和 综合 整治，启动实施城镇危旧房整治 100万平方米 。 十排平房、三栋简易楼、一栋塔楼……曾经，这里是北京搪瓷厂职工宿舍。如今，经过改造， 老旧房屋原拆原建，变成了一栋地上18层的住宅楼，235户居民陆续办理入",
+     "title": "华人女子买了头等舱，坐定后被美航要求给白人乘客让座，工作人员甚至扬言报警",
+     "link": "https://finance.eastmoney.com/news/1373,202612063948483434.html",
+     "pubDate": "Sun, 06 Dec 2026 08:24:15 +0800",
+     "summary": "一名20多岁的年轻华人女性上周搭乘 美国航空 从纽约飞往芝加哥的班机，登机入座后竟被要求从头等舱降至经济舱，将座位让给白人乘客，工作人员甚至扬言报警。 美国《世界日报》通过社交媒体联系上这名华人女子Cindy。她4日表示，事发当时有两名白人男性乘客的头等舱座椅故障，航空公司却要求她与另一名印度裔男性乘客降舱让座。她并透露，美航事后并未主动退还票价差额，直到她联系该公司客户关系部门后，才获得差额退款。截至目前， 美航仍未向她道歉，除退还票价差额外，仅提供300美元旅行抵用金作为补偿。 Cindy表示，她于11月27日搭乘美航从纽约肯尼迪国际 机场 飞往芝加哥奥黑尔国际 机场 的班机。由于携带宠物",
      "source": "东方财富股票",
-     "zh": "老小区“改”出新生活，超3万亿元投资助力城市更新提质增效"
+     "zh": "华人女子买了头等舱，坐定后被美航要求给白人乘客让座，工作人员甚至扬言报警"
     },
     {
-     "title": "一觉醒来，霍尔木兹海峡传来大消息",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948481059.html",
-     "pubDate": "Sun, 06 Dec 2026 07:46:08 +0800",
-     "summary": "伊朗伊斯兰革命卫队海军5日发表声明说，5艘“违规”油轮当天傍晚在霍尔木兹海峡东部海域发生爆炸并起火。 声明说，这些油轮关闭定位系统，试图夜间经霍尔木兹海峡南部未经授权的航线秘密运出原油，在该海峡东部海域以船对船方式向超级油轮转运原油时发生爆炸并起火。 声明警告说，关闭定位系统、选择未经授权的航线以及秘密转运货物等行为无法保证船只安全通行。无视航行警告和安全规定可能使船东资产、石油货物及船员生命面临严重风险。 伊朗外长说伊美之间的局势仍然危险 伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊朗和美国建立起一定程度的信任之前，伊美之间的局势仍然危险。如何推进下一步谈判，取决于美方。 阿拉格齐",
+     "title": "马斯克将花费400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948482871.html",
+     "pubDate": "Sun, 06 Dec 2026 08:23:21 +0800",
+     "summary": "据了解，美国企业家马斯克旗下 半导体 制造项目Terafab方面正在接洽 阿斯麦 ，洽购最多约100台极紫外（EUV） 光刻机 。按每台约4亿美元估算，潜在订单规模高达 400亿美元 。若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一。 Terafab是马斯克旗下 特斯拉 与 SpaceX 推进的大型 半导体 制造项目，旨在建设超大规模芯片工厂，支撑自动驾驶、Optimus 机器人 以及太空轨道算力需求，该项目目前仍处于创立早期阶段，最终目标是把AI算力年产能提升至 1太瓦（TW） ，并计划将掩模版制作、光刻、 先进封装 与测试等环节整合在同一体系中，试图把芯片设计周期从数月缩短至几",
      "source": "东方财富股票",
-     "zh": "一觉醒来，霍尔木兹海峡传来大消息"
+     "zh": "马斯克将花费400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一"
     },
     {
-     "title": "【大宗周刊】供应链服务的下一站：从规模竞逐走向价值重排，从通道套利走向产业深耕",
-     "link": "https://finance.eastmoney.com/news/1352,202612063948480585.html",
-     "pubDate": "Sun, 06 Dec 2026 07:43:52 +0800",
-     "summary": "近日，商务部等8部门联合印发《服务贸易发展“十五五”规划》（简称《规划》）。7个方面25项重点任务、5个专栏10项专项行动，这份《规划》被视为服务贸易领域的具体“施工图”。《规划》没有设定量化规模指标，而是把政策重心投向结构优化、竞争力提升、制度环境完善。 把行业现实写进政策 2026年大宗商品市场最突出的特征，是“供强需弱”。不少大宗商品企业营收规模可观，利润率却十分微薄。靠流通、贸易赚差价的模式，在当前宏观经济形势与微观经营形势下已全面失效。面对企业的现实压力，《规划》没有设定规模指标，转而以优化结构、提升竞争力、完善制度环境三组定性目标为政策重心。中国 物流 学会副会长、中国人民大学商学",
+     "title": "6名以色列团结党议员将加入正直党",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948483370.html",
+     "pubDate": "Sun, 06 Dec 2026 08:19:28 +0800",
+     "summary": "当地时间12月5日晚，以色列正直党发表声明说，团结党6名议员已商定，打算尽快加入正直党，并与受命组建新政府的以色列正直党领导人埃森科特一道行动。届时，正直党在议会中的席位将由21席增至27席，与看守政府总理内塔尼亚胡领导的利库德集团在议会中的席位数持平。 正直党领导人埃森科特当晚在社交媒体发文，对6位团结党议员的加入表示欢迎。他说，“我们将携手实现选民所选择的变革。” 据以色列方面2日消息，埃森科特牵头的四党联盟成员、团结党领导人贝内特表态意图阻止新政府的组建，成为埃森科特组阁的“重大阻碍”。团结党6名议员3日发表联合声明表示，将继续单独同埃森科特进行组阁谈判，组建由埃森科特领导的政府。团结党",
      "source": "东方财富股票",
-     "zh": "【大宗周刊】供应链服务的下一站：从规模竞逐走向价值重排，从通道套利走向产业深耕"
+     "zh": "6名以色列团结党议员将加入正直党"
     },
     {
-     "title": "美国流感疫情高发，多种病毒肆虐、病例翻番，已报告640万人患病4800人死亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948481170.html",
-     "pubDate": "Sun, 06 Dec 2026 07:42:39 +0800",
-     "summary": "美国 流感 疫情本周持续升温。美国疾病控制与预防中心（CDC）12月4日发布的最新数据显示，全美上周有 30个州出现高或极高水平的类 流感 疾病传播 ，数量几乎是前一周的两倍。 美国疾控中心数据显示，上周全美门诊就医的病患中，约5％与类 流感 疾病有关。据估算，这一轮流感季至今已导致 超过640万人患病、85000人住院，以及4800人死亡 。 美联社4日报道说，美国今年提前进入流感季。 美国范德比尔特大学传染病专家威廉·沙夫纳说，刚刚过去的感恩节假期加速了流感病毒的传播，因为人们都在旅行和聚会。他说，随着人们涌进商场购物或聚在一起庆祝节日，流感病毒传播显然处于上行期间。 他建议人们抓紧接种流",
+     "title": "寒潮、大雾、暴雪！中央气象台连发预警",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948483044.html",
+     "pubDate": "Sun, 06 Dec 2026 08:16:00 +0800",
+     "summary": "中央气象台12月6日06时继续发布暴雪蓝色预警： 预计，12月6日08时至7日08时，内蒙古中部、陕西北部、山西中北部、河北西部和北部、北京西北部、吉林东南部、辽宁中东部、西藏东部等地部分地区有大到暴雪，其中，内蒙古中部、山西北部等地局地有大暴雪（20～21毫米）。上述部分地区新增积雪深度5～8厘米，局地可达13厘米以上。 防御指南： 1.政府及有关部门按照职责做好防雪灾和防冻害准备工作； 2.交通、铁路、 电力 、 通信 等部门应当进行道路、铁路、线路巡查维护，做好道路清扫和积雪融化工作； 3.行人注意防寒防滑，驾驶人员小心驾驶，车辆应当采取防滑措施； 4.农牧区和种 养殖业 要储备 饲料 ",
      "source": "东方财富股票",
-     "zh": "美国流感疫情高发，多种病毒肆虐、病例翻番，已报告640万人患病4800人死亡"
+     "zh": "寒潮、大雾、暴雪！中央气象台连发预警"
+    },
+    {
+     "title": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256",
+     "link": "https://stock.eastmoney.com/news/1416,202612063948482394.html",
+     "pubDate": "Sun, 06 Dec 2026 08:11:18 +0800",
+     "summary": "网络浏览器开发商谷歌与Mozilla于周五宣布，正在逐步淘汰一项应用广泛的密码学算法标准—— 椭圆曲线加密算法P-256 。此前，美国国家安全局(NSA)本周早些时候刚刚发布了一则警告，称某些 人工智能 驱动的发现对加密技术构成了“重大威胁”。 上述加密算法基于椭圆曲线密码学，该技术利用椭圆曲线的数学特性来保护数据免遭窃听或冒充。 运营Chrome浏览器的谷歌在一篇博客文章中表示，自明年3月15日起，若用户访问的网站仍在使用基于P-256椭圆曲线签发的数字证书，浏览器将直接弹出全屏安全警告。 谷歌强烈建议网站运营者尽快将其自身服务器的密钥从P-256迁移开，并采用混合ML-KEM密钥协商方案，",
+     "source": "东方财富资讯",
+     "zh": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256"
+    },
+    {
+     "title": "恒生科技指数大调整！成份股由30只扩容至50只 纳入立讯精密、中际旭创、宁德时代、澜起科技",
+     "link": "https://stock.eastmoney.com/news/1406,202612063948481792.html",
+     "pubDate": "Sun, 06 Dec 2026 07:56:00 +0800",
+     "summary": "11月20日，恒生指数公司发布今年第三季度恒生指数系列季度检讨结果。恒生指数、恒生国企指数、恒生科技指数及恒生 综合 指数的成份股变动将于2026年12月4日收市后实施，并于2026年12月7日起生效。 恒生指数成份股没有变动，成份股数目维持95只。恒生国企指数成份股数目维持50只，纳入 智谱 、 MINIMAX-W ，剔除 邮储银行 、 申洲国际 。 恒生科技指数成份股 由30只扩容至50只 ，纳入 建滔集团 、 瑞声科技 、 立讯精密 、 胜宏科技 、 禾赛 -W、 英诺赛科 、 中际旭创 、 迅策 、 宁德时代 、 金山云 、 壁仞科技 、 澜起科技 、 长飞光纤光缆 、 优必选 等。 ",
+     "source": "东方财富资讯",
+     "zh": "恒生科技指数大调整！成份股由30只扩容至50只 纳入立讯精密、中际旭创、宁德时代、澜起科技"
+    },
+    {
+     "title": "秘密运油 昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯",
+     "link": "https://futures.eastmoney.com/news/11233,202612063948480654.html",
+     "pubDate": "Sun, 06 Dec 2026 07:42:00 +0800",
+     "summary": "早上好，一起来看新鲜资讯。 伊朗：5艘油轮在霍尔木兹海峡以东海域发生爆炸 据央视报道，当地时间12月5日晚，伊朗伊斯兰革命卫队海军表示，当晚在霍尔木兹海峡以东海域， 5艘油轮发生爆炸并起火 。 △伊朗伊斯兰革命卫队发布的相关画面 伊朗伊斯兰革命卫队海军称，这些油轮此前存在多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶。这些油轮通过关闭定位系统并借助夜色掩护，试图经由未经授权的南部航线秘密运输原油。在霍尔木兹海峡东部海域进行“船对船”转运作业时，发生了爆炸并起火。 伊朗外长说伊美之间的局势仍然危险 据新华社报道，伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊",
+     "source": "东方财富资讯",
+     "zh": "秘密运油 昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯"
+    },
+    {
+     "title": "股价跌懵了！投资者“逼宫”追问 湘财与大智慧为何黄了？",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948481815.html",
+     "pubDate": "Sun, 06 Dec 2026 07:40:42 +0800",
+     "summary": "历时20个月、两度因申报文件过期中止审核后， 湘财股份 （600095.SH）换股吸收合并 大智慧 （601519.SH）在近日召开的投资者说明会上被正式按下暂停键。面对投资者连续追问终止原因，双方表述高度一致：外部环境变化、公司发展需要，经审慎协商撤回申请，未披露更具体分歧。 大智慧 方面的表述更具体：合并方案披露以来，双方的二级市场股价波动均较大；公司在筹备本次吸收合并时已对交易方案进行了审慎论证，但市场环境变化有不可预计性；统筹考虑经济成本、时间成本等因素，为了更好地促进公司持续发展、维护广大投资者利益，经双方协商后撤回本次吸收合并申请。 湘财股份 董事长史建明则强调，子公司湘财证券被暂",
+     "source": "东方财富资讯",
+     "zh": "股价跌懵了！投资者“逼宫”追问 湘财与大智慧为何黄了？"
     },
     {
      "title": "百家机构调研 老百姓两次分红+一次回购！8只高股息股被盯上",
@@ -2306,44 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "稳市升级！“国家队”进场为何受到市场追随？蕴含三重收益"
     },
     {
-     "title": "资金大撤离！“铜博士”净多头头寸回撤80%",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948480745.html",
-     "pubDate": "Sun, 06 Dec 2026 07:20:00 +0800",
-     "summary": "持续近2年的美国囤 铜 故事正在发生反转。 随着美国中期选举结束，市场正在大幅下调 铜 关税加征预期，资金大幅撤离金属 铜 市场，11月单月下跌近15%，而最新的COMEX铜 期货 净多头头寸规模也较9月峰值回撤80% 。 COMEX铜相对于LME铜的溢价已经基本消失，11月底价差更是下降至-110美元/吨下方。而现货铜流向中国的指标——洋山铜溢价在11月19日一度飙破500美元/吨，创下历史纪录，当前仍然保持在400美元/吨的高位。 这意味着，继续把铜运往美国的套利收益已经明显下降，非美铜货源被“虹吸”至美国的故事出现反转，市场开始关注美国库存外流，部分货源重新流向中国等其他全球市场。 金属",
-     "source": "东方财富资讯",
-     "zh": "资金大撤离！“铜博士”净多头头寸回撤80%"
-    },
-    {
-     "title": "英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近",
-     "link": "https://finance.eastmoney.com/news/1360,202612063948477880.html",
-     "pubDate": "Sun, 06 Dec 2026 06:46:36 +0800",
-     "summary": "随着AI模型能力快速跃升，网络攻击、关键基础设施瘫痪乃至化学和生物武器扩散等风险，正成为各国情报机构关注的新威胁。 当地时间周六(12月5日)，英国秘密情报局(MI6，军情六处)局长布莱斯·梅特雷韦利在卡塔尔多哈论坛发表讲话时警告， AI带来的危险已经真实存在 ，全球应为一轮广泛而复杂的 网络安全 扰动做好准备。她强调，没有任何一个国家能够独自确保AI安全，呼吁主要国家加强沟通与合作，避免技术发展超出人类控制范围。 这番表态凸显了AI产业高速扩张背后的另一面：技术商业化正在加速，但与之配套的安全防护、监管机制和国际协调仍显不足。 梅特雷韦利指出，MI6及其合作伙伴正在追踪一系列可能造成灾难性后",
-     "source": "东方财富资讯",
-     "zh": "英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近"
-    },
-    {
-     "title": "“算力金属”爆发！磷化铟需求旺盛 价格大涨350%",
-     "link": "https://finance.eastmoney.com/news/1348,202612063948474813.html",
-     "pubDate": "Sun, 06 Dec 2026 06:10:00 +0800",
-     "summary": "AI算力产业链，带动“算力金属”需求。 金属铟价格从2020年不到每吨100万元涨到目前 450万元左右 。有头部公司拿下一笔预计不低于 6.01亿美元 的磷化铟衬底海外订单，部分产品排产已排到未来数年。与此同时，用于给 印刷 电路板（ PCB ）钻孔的微型钻针企业，月产能从7000万支升至接近1.1亿支。 磷化铟需求旺盛 铟价6年涨3.5倍 随着AI算力产业链加速发展，“算力金属”的概念随之而生。“算力金属”特指支撑AI服务器、高速光模块等算力硬件的核心上游原材料，涵盖 铜 、 铝 、锡、铟等多种 有色金属 品种。 作为稀有算力金属的典型代表之一——金属铟，是 半导体 、显示、光伏领域关键材",
-     "source": "东方财富资讯",
-     "zh": "“算力金属”爆发！磷化铟需求旺盛 价格大涨350%"
-    },
-    {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
      "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
      "source": "MarketWatch",
      "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
-    },
-    {
-     "title": "珠海航展开幕在即 多家A股公司参展",
-     "link": "https://stock.eastmoney.com/news/11134,202612053948458734.html",
-     "pubDate": "Sun, 06 Dec 2026 05:52:00 +0800",
-     "summary": "12月7日至13日，第十六届珠海航展将在广东珠海举办。今年恰逢珠海航展创办30周年，参展规模再创新高，已有来自近50个国家和地区的 超1100家企业确定参展 ，参展装备超过3000件，“首展”“首秀”展品占比约10%。 随着航展开幕临近，多家A股上市公司通过投资者互动平台、业绩说明会等渠道，披露参展计划及展品信息。 记者梳理发现，集群无人系统、智能光电装备、特种 通信 、低空防御等是上市公司参展的重点。随着装备无人化、智能化程度不断提高，算力、 通信 、智能感知等配套产品也受到企业重视。 无人装备带动产业升级 无人装备是本届珠海航展的一大亮点。莲洲无人装备展示区将开展 无人机 与反 无人机 体",
-     "source": "东方财富资讯",
-     "zh": "珠海航展开幕在即 多家A股公司参展"
     },
     {
      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",

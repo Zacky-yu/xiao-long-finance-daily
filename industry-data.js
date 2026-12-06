@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 05:31:59",
+ "generated_at": "2026/12/7 05:51:59",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "pubDate": "Sun, 06 Dec 2026 21:42:49 +0000",
+     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+     "source": "TechCrunch AI",
+     "zh": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
+    },
     {
      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
@@ -128,14 +136,6 @@ window.INDUSTRY_DATA = {
      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
      "source": "TechCrunch AI",
      "zh": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
-    },
-    {
-     "title": "Jensen Huang does not recall",
-     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-     "pubDate": "Sat, 05 Dec 2026 16:45:11 +0000",
-     "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-     "source": "TechCrunch AI",
-     "zh": "Jensen Huang does not recall"
     },
     {
      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.",
+     "link": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
+     "pubDate": "Sun, 06 Dec 2026 21:29:19 +0000",
+     "summary": "Tesla’s “Full Self Driving” technology continues to be the main focal point for the company and news around the company. Well, that and a potential merger with SpaceX. With Tesla’s annual meeting just passed, a handful of updates have come out about “Full Self Driving” (FSD), called other things in ",
+     "source": "CleanTechnica",
+     "zh": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth."
+    },
+    {
      "title": "Australia Slightly Ahead of Worldwide Rate in EV Adoption",
      "link": "https://cleantechnica.com/2026/12/06/australia-slightly-ahead-of-worldwide-rate-in-ev-adoption/",
      "pubDate": "Sun, 06 Dec 2026 20:20:29 +0000",
@@ -936,14 +944,6 @@ window.INDUSTRY_DATA = {
      "summary": "Iran is facing an energy crisis in the lead-up to the winter months following over half a year of United States naval blockade at Iranian ports and strict sanctions on Iranian energy. The U.S. moves have hit Iran’s economy hard and left the country facing severe energy shortages. Before the U.S.-Isr",
      "source": "OilPrice",
      "zh": "Iran Braces for a Winter of Blackouts and Gas Shortages"
-    },
-    {
-     "title": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
-     "link": "https://cleantechnica.com/2026/12/05/africas-growing-electric-motorcycle-manufacturing-sector-is-driving-increased-local-component-contribution-creating-much-needed-jobs-and-lowering-costs-for-riders/",
-     "pubDate": "Sat, 05 Dec 2026 14:49:40 +0000",
-     "summary": "The total addressable market for electrification of Africa’s motorcycle sector is massive. With over 30 million internal combustion engine motorcycles operating across the major motorcycle markets stretching from East Africa to West Africa, the motorcycle sector naturally became the first port of ca",
-     "source": "CleanTechnica",
-     "zh": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders"
     },
     {
      "title": "‘Standalone PV is pretty much dead in Germany’",
@@ -1746,14 +1746,6 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
-     "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-     "pubDate": "Sun, 06 Dec 2026 20:48:15 +0000",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 38 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens"
-    },
-    {
      "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
      "link": "https://www.techmeme.com/261206/p12#a261206p12",
      "pubDate": "Sun, 06 Dec 2026 15:40:01 -0500",
@@ -1765,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "NSA weighing restrictions on AI-powered cryptography work",
      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
      "pubDate": "Sun, 06 Dec 2026 20:29:13 +0000",
-     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 21 # Comments: 7",
+     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 27 # Comments: 13",
      "source": "Hacker News",
      "zh": "NSA weighing restrictions on AI-powered cryptography work"
     },
@@ -1773,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
      "pubDate": "Sun, 06 Dec 2026 20:21:36 +0000",
-     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 89 # Comments: 27",
+     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 124 # Comments: 48",
      "source": "Hacker News",
      "zh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
     },
@@ -1781,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Learnings from running an LLM honeypot network",
      "link": "https://vectoral.com/blog/llm-honeypot-network",
      "pubDate": "Sun, 06 Dec 2026 20:02:17 +0000",
-     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 18 # Comments: 2",
+     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 22 # Comments: 4",
      "source": "Hacker News",
      "zh": "Learnings from running an LLM honeypot network"
     },
@@ -1797,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
      "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 22 # Comments: 30",
+     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 23 # Comments: 32",
      "source": "Hacker News",
      "zh": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
     },
@@ -1821,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "How fast can you break an elliptic curve?",
      "link": "https://ecdlp.live/",
      "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 147 # Comments: 40",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 154 # Comments: 43",
      "source": "Hacker News",
      "zh": "How fast can you break an elliptic curve?"
     },
@@ -1840,6 +1832,14 @@ window.INDUSTRY_DATA = {
      "summary": "Kiran Stacey / The Guardian : UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models &nbsp; &mdash;&nbsp; Jonathan Reynolds says move would put British access to cutting edge technology being de",
      "source": "Techmeme",
      "zh": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6&apos;s head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)"
+    },
+    {
+     "title": "Mid-conversation system instructions in the Gemini API",
+     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "pubDate": "Sun, 06 Dec 2026 17:08:35 +0000",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 69 # Comments: 22",
+     "source": "Hacker News",
+     "zh": "Mid-conversation system instructions in the Gemini API"
     },
     {
      "title": "ESA 寻求启动自己的载人航天计划",
@@ -1994,6 +1994,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted",
+     "link": "https://www.gsmarena.com/deals_galaxy_z_fold8_on_sale_and_ipad_mini_2026_moto_and_google_foldables_discounted-news-75778.php",
+     "pubDate": "Sun, 06 Dec 2026 22:39:02 +0100",
+     "summary": "After a week of Black Friday sales and a Cyber Monday immediately after that, offers are now looking pretty sparse. However, we still found a few interesting deals worth considering. The Samsung Galaxy Z Fold8 started the Black Friday sale with a $350 discount, which was later increased to $400/$450",
+     "source": "GSMArena",
+     "zh": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted"
+    },
+    {
+     "title": "Why do TVs use HDMI instead of DisplayPort?",
+     "link": "https://www.engadget.com/2334573/why-tvs-use-hdmi-not-displayport/",
+     "pubDate": "Sun, 06 Dec 2026 21:30:00 +0000",
+     "summary": "Wondering why your new TV uses HDMI instead of DisplayPort? Here is why HDMI maintains its iron grip on the living room entertainment market.",
+     "source": "Engadget",
+     "zh": "Why do TVs use HDMI instead of DisplayPort?"
+    },
+    {
      "title": "How Google Maps uses AI to forecast traffic",
      "link": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
      "pubDate": "Sun, 06 Dec 2026 21:15:00 +0000",
@@ -2032,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Switch 2 is a big upgrade over the original model, but can still fall victim to scratches in a similar way.",
      "source": "Engadget",
      "zh": "Why you should never dock your Nintendo Switch 2 without a screen protector"
-    },
-    {
-     "title": "Don't throw away your old security cameras – use them to deter burglars instead",
-     "link": "https://www.engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars/",
-     "pubDate": "Sun, 06 Dec 2026 20:00:00 +0000",
-     "summary": "Making your home an unlikely burglary target involves several layers, which decommissioned cameras can be a part of.",
-     "source": "Engadget",
-     "zh": "Don't throw away your old security cameras – use them to deter burglars instead"
     },
     {
      "title": "Vote on your favorite phone of 2026: final round",
@@ -2162,14 +2170,6 @@ window.INDUSTRY_DATA = {
      "zh": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme"
     },
     {
-     "title": "Xiaomi Clip unboxing and hands-on",
-     "link": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
-     "pubDate": "Sun, 06 Dec 2026 04:07:02 +0100",
-     "summary": "This is the Xiaomi Clip, a premium entry into the clip-on buds market, which has been growing in popularity of late. They cost a not insignificant €150 and come in four colors - Graphite Black, Sand Gold, Pearl White, and Frost Purple. The box includes a tiny USB-A to USB-C cable. You can only charg",
-     "source": "GSMArena",
-     "zh": "Xiaomi Clip unboxing and hands-on"
-    },
-    {
      "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
      "link": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
      "pubDate": "Sun, 06 Dec 2026 01:32:16 +0000",
@@ -2242,6 +2242,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Agenus reports early trial results for cancer drug combination",
+     "link": "https://seekingalpha.com/news/4679804-agenus-reports-early-trial-results-for-cancer-drug-combination?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 16:36:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Agenus reports early trial results for cancer drug combination"
+    },
+    {
+     "title": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948574575.html",
+     "pubDate": "Mon, 07 Dec 2026 05:36:40 +0800",
+     "summary": "纳斯达克 即将开启23小时交易时代。 美东时间12月6日21时（北京时间12月7日上午10点）起， 纳斯达克 将正式实施 “23/5”交易制度 ，即每周5个交易日、每天连续交易23小时。 纳斯达克 方面表示，这是该交易所自1971年成立以来在交易制度层面的一次重大调整。不少观点认为，此次改革实质是对订单的争夺，争夺的焦点是亚洲市场的需求。 不仅是纳斯达克，全球各大交易所纷纷进行改革，延长交易时间，以进一步吸引全球资金。 纳斯达克 宣布“加时” 据纳斯达克官网公布的安排，纳斯达克将把每个交易日分为 “日间时段” 和 “隔夜时段”，每周5天、每天连续交易23小时。 改革前，纳斯达克的交易日由盘前（",
+     "source": "东方财富股票",
+     "zh": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解"
+    },
+    {
+     "title": "也门胡塞武装称袭击沙特利雅得地标性建筑",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948629297.html",
+     "pubDate": "Mon, 07 Dec 2026 05:35:58 +0800",
+     "summary": "萨那消息：也门胡塞武装6日宣布，该组织对沙特阿拉伯首都利雅得的费萨利亚塔发动了袭击，直接命中这一地标性建筑并造成严重损坏。 胡塞武装军事发言人叶海亚·萨雷亚当天在社交媒体发表声明说，此次袭击是对沙特5日空袭也门首都萨那的报复。他称，袭击“直接命中目标”，但未透露行动所使用的武器。 沙特阿拉伯民防总局6日晚发表声明说，利雅得一座办公楼遭也门胡塞武装 无人机 袭击。声明所附图片显示，遭袭建筑为位于利雅得市中心的费萨利亚塔。费萨利亚塔是利雅得地标性摩天大楼，高约267米，于2000年建成。 胡塞武装5日曾表示，如果沙特主导的多国联军对萨那发动空袭，该组织将袭击利雅得的费萨利亚塔和沙特阿美石油公司办公",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装称袭击沙特利雅得地标性建筑"
+    },
+    {
+     "title": "十大券商策略：重磅会议将至！市场有望迎核心催化 把握二次回踩布局窗口",
+     "link": "https://stock.eastmoney.com/news/11791,202612063948622070.html",
+     "pubDate": "Mon, 07 Dec 2026 05:34:31 +0800",
+     "summary": "中信证券 ：主动降波，聚焦质量底仓 传统低波产品破净趋势还在持续，投资者正主动降波并转向现金、跨境理财与稳健型股票。短期权益市场增量主要来自存量融资盘回补，脉冲量级难及2015Q4，持续性有限。海外方面，加密货币巨震正放大边际流动性担忧，并压制全球风偏；本月美日央行可能接力加息，经由日元与日债挤压高杠杆出资方现金流，对AI融资链条产生间接影响并扰动远期算力采购预期，这一风险尚未充分定价。 未来一段时间建议继续组合降波，聚焦低波动的杠铃中段质量型组合作为打底配置。建议延续“行业分散、聚焦龙头”的配置思路：底仓配置以非AI、非金融的杠铃中段稳健回报龙头股组合为主；A股部分 白酒 龙头、乳制品以及恒",
+     "source": "东方财富股票",
+     "zh": "十大券商策略：重磅会议将至！市场有望迎核心催化 把握二次回踩布局窗口"
+    },
+    {
+     "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
+     "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+     "pubDate": "Sun, 06 Dec 2026 21:30:14 GMT",
+     "summary": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
+     "source": "Financial Times",
+     "zh": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu"
+    },
+    {
+     "title": "沙特领导的联军称 胡塞武装袭击了法拉桑岛上的一座发电厂 事件未造成人员伤亡",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948629035.html",
+     "pubDate": "Mon, 07 Dec 2026 05:25:47 +0800",
+     "summary": "沙特领导的联军称，胡塞武装袭击了法拉桑岛上的一座发电厂，事件未造成人员伤亡。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "沙特领导的联军称 胡塞武装袭击了法拉桑岛上的一座发电厂 事件未造成人员伤亡"
+    },
+    {
      "title": "国有资本密集布局 长期资金入市路径持续拓宽",
      "link": "https://finance.eastmoney.com/news/1350,202612073948628929.html",
      "pubDate": "Mon, 07 Dec 2026 05:22:49 +0800",
@@ -2258,44 +2306,12 @@ window.INDUSTRY_DATA = {
      "zh": "惩治内幕交易、“老鼠仓” 证监会拟出台两项新规"
     },
     {
-     "title": "主动ETF最新调仓曝光 多只产品拓宽行业配置",
-     "link": "https://stock.eastmoney.com/news/11622,202612073948628783.html",
-     "pubDate": "Mon, 07 Dec 2026 05:12:50 +0800",
-     "summary": "自首批主动ETF产品在11月9日全部成立以来，18只产品大多运作了满一个月时间，基金经理的调仓换股路径逐渐浮出水面。 对比上市前持仓公告与最新申购赎回清单可以发现，多只产品在保留科技龙头的同时，拓宽了行业配置。比如，目前收益率最高的景气均衡主动ETF永赢增配了 黄金 、油气和航空，规模最大的 大盘成长 主动ETF摩根则加仓了消费、医药。 首月业绩同样拉开差距，Wind数据显示，截至12月4日，首批主动ETF中有4只成立以来取得正收益，两只均衡型产品暂居前两位，18只产品首尾相差超7个百分点。 均衡型主动ETF暂时业绩领先 从基金净值来看，首批18只主动ETF运作一个月左右，业绩已经明显出现分化",
-     "source": "东方财富股票",
-     "zh": "主动ETF最新调仓曝光 多只产品拓宽行业配置"
-    },
-    {
-     "title": "美国纳斯达克等5家交易所今起开启“23/5”交易  全球交易所为何竞相“加时”？",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948628354.html",
-     "pubDate": "Mon, 07 Dec 2026 05:12:29 +0800",
-     "summary": "今日，美国 纳斯达克 等5家交易所正式启动每周5天、每天23小时交易制度。港交所、日本交易所集团等也在考虑延长交易时间。 中国社会科学院金融研究所研究员、国家金融与发展实验室理事胡志浩接受证券时报记者采访时表示，交易所延长交易时间是一种趋势，全球金融市场的外溢效应会进一步扩大，各市场间的影响交织将更加紧密。同时，他认为，交易时间延长与成交量提升并非线性关系，真正值得关注的是信息传导、定价机制和新增时段的流动性管理等。 为何纷纷延长交易时间？ 北京时间12月7日上午10点， 纳斯达克 、纽交所Arca、Cboe旗下EDGX、MEMX及24X等美国证券交易所正式启动“23/5”交易制度，全天仅保留",
-     "source": "东方财富股票",
-     "zh": "美国纳斯达克等5家交易所今起开启“23/5”交易  全球交易所为何竞相“加时”？"
-    },
-    {
-     "title": "“矿紧冶松”格局短期难逆转 铜产业链谋高端化转型",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948628492.html",
-     "pubDate": "Mon, 07 Dec 2026 05:11:28 +0800",
-     "summary": "铜 价高位震荡之下，深度“负加工费”撕开了 铜 产业链上下游利润失衡的口子。 卓创资讯 监测数据显示，2026年 铜 现货加工费跌入负值，外购精矿冶炼企业亏损压力持续放大，矿端供给不足、冶炼产能持续扩张的结构性错配，推动利润大幅向资源端集中。 近期，工业和信息化部相关负责人在国新办新闻发布会提到，深化 有色金属 产能治理，严控铜冶炼新增产能、修订铜 铝 行业规范条件，遏制低水平重复建设。 面对当前失衡格局，铜产业链上下游积极谋变，通过稳原料供给、优化采购策略、灵活排产、加码高端铜材研发落地对冲风险。行业人士认为，短期“矿紧冶松”格局难快速逆转，行业突围核心是把握算力、储能增量机遇，向高端化转型",
-     "source": "东方财富股票",
-     "zh": "“矿紧冶松”格局短期难逆转 铜产业链谋高端化转型"
-    },
-    {
      "title": "‘Hunger Games’ tops box office again as domestic weekend slumps to $74M",
      "link": "https://seekingalpha.com/news/4679802-hunger-games-tops-box-office-again-as-domestic-weekend-slumps-to-74m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 16:11:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "‘Hunger Games’ tops box office again as domestic weekend slumps to $74M"
-    },
-    {
-     "title": "证监会：完善公司治理 提高上市公司投资价值",
-     "link": "https://finance.eastmoney.com/news/1349,202612073948628284.html",
-     "pubDate": "Mon, 07 Dec 2026 05:09:04 +0800",
-     "summary": "12月6日，中国证监会有关部门负责人就上市公司治理专项行动进展情况答记者问。该负责人表示，专项行动半年多来，推动提名独立董事、审计委员会专项核查、追回超发薪酬等案例从无到有、从少到多，但从案例转变为日常，从监管推动引导转变为公司自觉习惯，还需常抓不懈。 该负责人指出，证监会将继续推进专项行动前期已明确的八项重点任务，扩大覆盖面，争取更多实践案例。结合监管中发现的新情况新问题，进一步丰富专项行动任务类型，努力破解治理领域更多重点难点问题。近期，已经将加强对上市公司分红监管、加强对上市公司收购的监管、督促引导长期未更换会计师事务所的上市公司主动开展审计轮换、加强对上市公司信息披露低级错误的监管等工",
-     "source": "东方财富股票",
-     "zh": "证监会：完善公司治理 提高上市公司投资价值"
     },
     {
      "title": "Standard Chartered restores mobile banking after precautionary shutdown",
@@ -2330,28 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "AOC’s Senate-run odds jump on Kalshi after Schumer announces retirement plans"
     },
     {
-     "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
-     "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-     "pubDate": "Sun, 06 Dec 2026 20:23:17 GMT",
-     "summary": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
-     "source": "Financial Times",
-     "zh": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu"
-    },
-    {
      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
      "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
      "pubDate": "Sun, 06 Dec 2026 20:23:06 GMT",
      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
      "source": "CNBC",
      "zh": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
-    },
-    {
-     "title": "From CBOE's 14% rally to COIN's 35% rout: November's financial gainers and detractors",
-     "link": "https://seekingalpha.com/news/4677655-from-cboes-14-rally-to-coins-35-rout-novembers-financial-gainers-and-detractors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 15:05:50 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "From CBOE's 14% rally to COIN's 35% rout: November's financial gainers and detractors"
     },
     {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -2450,20 +2450,20 @@ window.INDUSTRY_DATA = {
      "zh": "Senate Democratic leader Schumer to step down in 2028"
     },
     {
+     "title": "特朗普敦促美联储大幅降息",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
+     "pubDate": "Mon, 07 Dec 2026 00:00:16 +0800",
+     "summary": "美国总统特朗普当地时间12月6日在社交媒体发文，批评美国利率过高，将责任归咎于美联储，并敦促美联储迅速大幅降息。特朗普称，美国利率“过高”，美国目前不存在真正的通胀，甚至出现了通货紧缩。他还表示，美国目前支付的利率高于一些依赖美国贸易支持、否则可能破产的国家。 特朗普称，美联储的利率政策导致美国住房市场陷入“停滞”，其他行业也可能受到影响。他强调，美国需要的不是小幅降息，而是大幅降息，以便将资金用于偿还债务，而不是继续支付不断累积的利息。特朗普敦促美联储尽快采取行动，并称“时间至关重要”。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "特朗普敦促美联储大幅降息"
+    },
+    {
      "title": "StanChart suffers digital outage while upgrading security systems",
      "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
      "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
      "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
      "source": "Financial Times",
      "zh": "StanChart suffers digital outage while upgrading security systems"
-    },
-    {
-     "title": "特朗普敦促美联储大幅降息",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
-     "pubDate": "Sun, 06 Dec 2026 23:19:16 +0800",
-     "summary": "美国总统特朗普当地时间12月6日在社交媒体发文，批评美国利率过高，将责任归咎于美联储，并敦促美联储迅速大幅降息。特朗普称，美国利率“过高”，美国目前不存在真正的通胀，甚至出现了通货紧缩。他还表示，美国目前支付的利率高于一些依赖美国贸易支持、否则可能破产的国家。 特朗普称，美联储的利率政策导致美国住房市场陷入“停滞”，其他行业也可能受到影响。他强调，美国需要的不是小幅降息，而是大幅降息，以便将资金用于偿还债务，而不是继续支付不断累积的利息。特朗普敦促美联储尽快采取行动，并称“时间至关重要”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "特朗普敦促美联储大幅降息"
     },
     {
      "title": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪",

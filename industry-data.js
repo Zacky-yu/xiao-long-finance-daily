@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 20:31:50",
+ "generated_at": "2026/12/6 20:51:51",
  "recent_days": 7,
  "industries": [
   {
@@ -322,14 +322,6 @@ window.INDUSTRY_DATA = {
      "zh": "Teaching Robots to Read the Room"
     },
     {
-     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
-     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
-     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
-     "source": "SemiAnalysis",
-     "zh": "No Red Flags: Jensen Is Back, But Things Have Changed"
-    },
-    {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
      "pubDate": "Fri, 04 Dec 2026 18:00:59 +0000",
@@ -458,14 +450,6 @@ window.INDUSTRY_DATA = {
      "zh": "芯片行业周回顾"
     },
     {
-     "title": "The Everything Store Now Sells Annapurna Silicon",
-     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
-     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
-     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
-     "source": "SemiAnalysis",
-     "zh": "The Everything Store Now Sells Annapurna Silicon"
-    },
-    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -496,6 +480,22 @@ window.INDUSTRY_DATA = {
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
+    },
+    {
+     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
+     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
+     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
+     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
+     "source": "SemiWiki",
+     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
+    },
+    {
+     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
+     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
+     "pubDate": "Thu, 03 Dec 2026 14:00:15 +0000",
+     "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
+     "source": "SemiWiki",
+     "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
     }
    ]
   },
@@ -1306,12 +1306,12 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
     },
     {
-     "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+     "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
      "summary": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
      "source": "Space.com",
-     "zh": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)"
+     "zh": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)"
     },
     {
      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
@@ -1354,6 +1354,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
     },
     {
+     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
+     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
+    },
+    {
      "title": "Sols 5091-5096: The Little Camera That Could",
      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
      "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
@@ -1376,6 +1384,14 @@ window.INDUSTRY_DATA = {
      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
+    },
+    {
+     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
+     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
     },
     {
      "title": "Artemis III Crew Inspects Orion",
@@ -1434,6 +1450,14 @@ window.INDUSTRY_DATA = {
      "zh": "ICON is Producing and Selling Simulated Moon Dust"
     },
     {
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+    },
+    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1482,36 +1506,28 @@ window.INDUSTRY_DATA = {
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
+    },
+    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     }
    ]
   },
@@ -1730,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "珠海航展三十年：慌啥子嘛，慢慢来",
+     "link": "https://www.huxiu.com/article/4911335.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 20:44:23 +0800",
+     "summary": "本文来自微信公众号： 新潮沉思录 ，作者：潮思 我们不必留恋所谓过去的好时光，那个时候生活充满艰难危险和迷惘；我们也不必为今天的时代过分沮丧，因为今天，也总有一天会被人们称作是——过去的好时光。 ——刘慈欣，2000年 2026年12月7日至13日，第十六届中国国际航空航天博览会将在珠海金湾举行。从1996年11月5日首届航展开幕算起，南中国海岸边的轰鸣声，已经响彻了整整三十年。从1996年的歼-7MG，到今天的歼-20A、歼-35A和无人战斗机，三十年时间，国产战斗机完成了从二代到四代半、五代的跨越，技术迭代的速度令世界瞩目。 站在三十周年的节点回望，最触动人心的往往不是最尖端的新锐机型，而",
+     "source": "虎嗅",
+     "zh": "珠海航展三十年：慌啥子嘛，慢慢来"
+    },
+    {
+     "title": "11000 阶：我国科研人员发布目前精度最高的“地球重力图”",
+     "link": "https://www.ithome.com/1/037/764.htm",
+     "pubDate": "Sun, 06 Dec 2026 12:18:41 GMT",
+     "summary": "IT之家 12 月 6 日消息，据新华社从中国测绘科学研究院获悉，我国科研人员成功构建 11,000 阶地球重力场模型，在目前同类模型中精度最高，空间分辨率约 1.85 公里，局部精度较此前国际最高水平最多提升约 37%。 重力场虽不可见，却作用于万物。用地面重力仪直接读数或用卫星轨道扰动反推，把重力场转化为可计算、成图的模型，是建立统一高程基准的基础，舰船、飞行器等精准自主导航的重要保障。 IT之家注：衡量重力场模型精度的一是阶次，阶次越高，重力细节越细；二是精度，通常用毫伽作单位，1 毫伽只有标准重力的十万分之一。 此前国际地球重力场模型中心已发布 9 个超高阶模型， 最高阶数为 5,54",
+     "source": "IT之家",
+     "zh": "11000 阶：我国科研人员发布目前精度最高的“地球重力图”"
+    },
+    {
      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
      "pubDate": "Sun, 06 Dec 2026 12:15:42 +0000",
@@ -1842,28 +1874,12 @@ window.INDUSTRY_DATA = {
      "zh": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated"
     },
     {
-     "title": "中国最北闪充站：比亚迪漠河闪充站投运，近 -30℃ 极寒环境下 12 分钟电量从 20% 充至 97%",
-     "link": "https://www.ithome.com/1/037/757.htm",
-     "pubDate": "Sun, 06 Dec 2026 11:25:55 GMT",
-     "summary": "IT之家 12 月 6 日消息，比亚迪今日宣布，近日，比亚迪漠河闪充站 —— 中国最北的闪充站 正式投入运营。同时，比亚迪闪充冬季极寒测试也在漠河站进行，参与测试的车型均实现 12 分钟充饱。 漠河地处大兴安岭山脉北麓，冬季气温可达 -40℃ 以下，属于典型的极寒区域，也是验证新能源充电技术的天然试验场。 据介绍，四款搭载第二代刀片电池及闪充技术的车型，先在户外完成喷淋冰封，并进行长时间静置冻透， 在接近 -30℃ 的真实极寒环境下闪充，电量从 20% 充至 97%，全部车型均实现 12 分钟充饱 。 IT之家获悉，腾势 N9 闪充版用时 10 分 33 秒，方程豹钛 7EV 闪充版用时 11",
-     "source": "IT之家",
-     "zh": "中国最北闪充站：比亚迪漠河闪充站投运，近 -30℃ 极寒环境下 12 分钟电量从 20% 充至 97%"
-    },
-    {
      "title": "[碳氢的边界01] 诺奖、珀金奖章与塑料名人堂：聚烯烃的黄金时代为何“失落”？",
      "link": "https://www.huxiu.com/article/4911326.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 19:17:07 +0800",
      "summary": "本文来自微信公众号： 奇怪的查理芒格 ，作者：开出一朵塑料花，原文标题：《[碳氢的边界01] 诺奖、珀金奖章与塑料名人堂：聚烯烃的黄金时代为何“失落”？》 2025年10月7日，德国杜塞尔多夫。在全球最大的国际橡塑展（K 2025）开幕前夕，一场颇具象征意义的盛典在莱茵河畔举行。 创办于1972年、由美国塑料学院管理的“塑料名人堂（Plastics Hall of Fame）”，五十多年来首次走出美国，在欧洲迎来了2025届18位新成员。站在聚光灯下的那张名单，几乎就是聚烯烃过去七十年荣光与今日转向的精准缩影： 在上世纪50到90年代，聚烯烃曾是整个化学与工业界当之无愧的“皇冠明珠”——诺贝尔",
      "source": "虎嗅",
      "zh": "[碳氢的边界01] 诺奖、珀金奖章与塑料名人堂：聚烯烃的黄金时代为何“失落”？"
-    },
-    {
-     "title": "钱都被谁赚走了？",
-     "link": "https://www.huxiu.com/article/4911327.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 19:16:11 +0800",
-     "summary": "本文来自微信公众号： 格隆 ，作者：万连山 某AI漫剧创作者，独自一人耗时一个月，做了12集短剧。 成本1715元，播放量不到5万次。 平台给他结算了多少钱？19.6元。 只够买一杯奶茶。 这虽然只是个案，但确实代表了绝大多数创作者的现状。 据DataEye研究院发布的《2026上半年AI剧漫剧数据报告》，全网能回本的AI短剧不足1.3%，98.7%的作者都在亏钱。 最近，那些粉丝几万乃至几十万的AI漫剧号，更是成批地停更、销号、退网。 有人可能觉得，不对啊！ 之前不是到处在吹，今年国内AI短剧用户规模破6亿，市场规模预突破400亿，海外市场还有60亿美元的池子。 怎么可能98.7%的作者都在",
-     "source": "虎嗅",
-     "zh": "钱都被谁赚走了？"
     },
     {
      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
@@ -1957,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
      "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
-     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 131 # Comments: 55",
+     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 137 # Comments: 60",
      "source": "Hacker News",
      "zh": "Intel confirms Hyper-Threading flaw in several CPUs"
     },
@@ -2226,6 +2242,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "比特币升破46000美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948571240.html",
+     "pubDate": "Sun, 06 Dec 2026 20:36:44 +0800",
+     "summary": "比特币升破46000美元，日内涨超7%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "比特币升破46000美元"
+    },
+    {
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 12:30:00 GMT",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
+     "title": "一油轮在阿联酋海域遭不明飞行物击中",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948570819.html",
+     "pubDate": "Sun, 06 Dec 2026 20:26:30 +0800",
+     "summary": "当地时间12月6日，英国海上贸易行动办公室通报称，一油轮锚泊期间，在阿联酋豪尔费坎以东13海里处遭不明飞行物击中。船舶公司安全官员报告称，事发后，船上所有船员均安全，已完成人员清点，未报告环境污染或其他环境影响。 英国海上贸易行动办公室提醒过往船舶提高警惕，谨慎航行，如发现任何可疑活动，应及时向该机构报告。目前，相关当局正在对此事展开调查。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "一油轮在阿联酋海域遭不明飞行物击中"
+    },
+    {
+     "title": "股价再次跌破1元，“白衣骑士”加码！程俊家族拟向山鹰国际提供10亿元借款",
+     "link": "https://finance.eastmoney.com/news/11215,202612063948571054.html",
+     "pubDate": "Sun, 06 Dec 2026 20:25:07 +0800",
+     "summary": "12月6日晚间， 山鹰国际 （SH600567，股价0.96元）发布公告，公司关联人浙江鹰凰纸业有限公司与公司签署《借款协议》，拟向公司提供借款 10亿元 ，期限36个月，利率按一年期贷款市场报价利率（LPR）执行。鹰凰纸业成立于2026年12月4日，注册资本1亿元，由湖北金凤凰实业有限公司100%持股，后者78%股份由程俊家族控制。 《每日经济新闻》记者注意到， 山鹰国际 股价近期反复跌破1元面值，面临 退市风险 ；此前，程俊发出《要约收购报告书》，拟以1.18元/股部分要约收购 山鹰国际 3.10亿股、占已发行股份总数5.00%，最高耗资3.66亿元。两笔资金合计逾13亿元。 鹰凰纸业“输",
+     "source": "东方财富股票",
+     "zh": "股价再次跌破1元，“白衣骑士”加码！程俊家族拟向山鹰国际提供10亿元借款"
+    },
+    {
+     "title": "今夜，利好来了！A股芯片龙头，突发公告！",
+     "link": "https://finance.eastmoney.com/news/11134,202612063948571133.html",
+     "pubDate": "Sun, 06 Dec 2026 20:24:17 +0800",
+     "summary": "国产GPU龙头传来利好消息！ 12月6日晚间，摩尔线程（688795）在上交所公告，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现20000卡交付。近期，公司收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，系公司相关产品在大规模训练智算集群场景下取得的重要应用进展。 有研究机构表示，国产算力产业有望加快向自主可控、集群化方向发展。政策支持与算力网络建设，将为国产算力打开更广阔的成长空间。 摩尔线程GPU产品有重要进展 摩尔线程表示，此次交付产品应用于终端客户主导建设的大型智算集群，公司为该项目的GPU产品供应方。终端客户通过OEM及经销渠道向公司下达订单",
+     "source": "东方财富股票",
+     "zh": "今夜，利好来了！A股芯片龙头，突发公告！"
+    },
+    {
+     "title": "7个交易日飙涨57.6%，003029直言：投资者应审慎判断、理性决策",
+     "link": "https://finance.eastmoney.com/news/11215,202612063948570435.html",
+     "pubDate": "Sun, 06 Dec 2026 20:17:34 +0800",
+     "summary": "12月6日晚间， 吉大正元 （SZ003029，股价21.88元）披露《长春 吉大正元 信息技术股份有限公司关于公司股票交易异常波动的公告》。公告称，公司股票于2026年12月3日、12月4日连续两个交易日收盘价格涨幅偏离值累计达到20.81%，根据《深圳证券交易所交易规则》的有关规定，属于股票交易异常波动情形。这也是公司12月以来披露的第二份异动公告：12月1日晚，公司曾就11月27日、11月30日、12月1日连续三个交易日收盘价格涨幅偏离值累计达到21.60%作出说明。 值得注意的是，11月25日， 吉大正元 收盘价还是13.88元；到12月4日，已经冲到21.88元， 7个交易日涨了57",
+     "source": "东方财富股票",
+     "zh": "7个交易日飙涨57.6%，003029直言：投资者应审慎判断、理性决策"
+    },
+    {
+     "title": "美五角大楼11月告知日本其国防计划不足",
+     "link": "https://finance.eastmoney.com/news/1959,202612063948570229.html",
+     "pubDate": "Sun, 06 Dec 2026 20:17:32 +0800",
+     "summary": "据报道，美五角大楼11月告知日本其国防计划不足。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美五角大楼11月告知日本其国防计划不足"
+    },
+    {
      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
      "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
      "pubDate": "Sun, 06 Dec 2026 12:00:00 GMT",
@@ -2234,51 +2306,11 @@ window.INDUSTRY_DATA = {
      "zh": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth."
     },
     {
-     "title": "下周，富士康、立讯精密的“小伙伴”来了！",
-     "link": "https://finance.eastmoney.com/news/11215,202612063948566757.html",
-     "pubDate": "Sun, 06 Dec 2026 19:51:15 +0800",
-     "summary": "Choice数据显示，本周2只新股的上市首日 平均涨幅为166.73% 。其中， 傲拓科技首日上涨304.13% ，单签收益约2.76万元。 机构提示称，近期多数新股次新标的震荡反复，资金交投活跃度也呈现明显波动，板块局部活跃更多集中于 新产业 事件催化方向，风险偏好的抬升相对谨慎理性。短期，新股板块核心矛盾或仍在于市场对于宏观资金风险的预判：一方面，美联储议息及 英伟达 等产业事件对于做多热情的挫伤，变数依然不少；另一方面，市场对于风险冲击的担忧可能将较前月有明显缓和；板块暂时更多将呈现震荡博弈走势，谨慎观察同时或可注意时机把握。 根据目前安排，下周（12月7日至11日）将有1只创业板新股可",
-     "source": "东方财富股票",
-     "zh": "下周，富士康、立讯精密的“小伙伴”来了！"
-    },
-    {
-     "title": "【明日主题前瞻】物理AI的核心网络底座，中国电信将超前布局6G关键技术",
-     "link": "https://finance.eastmoney.com/news/11134,202612063948566668.html",
-     "pubDate": "Sun, 06 Dec 2026 19:49:08 +0800",
-     "summary": "【热点导读】 物理AI 的核心网络底座， 中国电信 将超前布局6G关键技术 厄尔尼诺或影响全球农作物生产，行业有望开启新一轮上行周期 ChatGPT付费用户突破1亿，OpenAI新智能体Dots扩大服务范围 世界 半导体 贸易统计组织预测2027年全球 半导体 市场或增44% 特斯拉 目前拥有超过170万已付费使用FSD功能的客户 【主题详情】 物理AI 的核心网络底座， 中国电信 将超前布局6G关键技术 在2026数智科技生态大会主论坛上， 中国电信 董事长柯瑞文表示，下一步， 中国电信 将 超前布局6G关键技术 ，围绕星地融合、频谱融合、智能内生加快技术创新。 根据工信微报，我国已完成第一",
-     "source": "东方财富股票",
-     "zh": "【明日主题前瞻】物理AI的核心网络底座，中国电信将超前布局6G关键技术"
-    },
-    {
-     "title": "“国家队”入市护盘信号明显稳市政策效果持续显现 股票型ETF净申购近8000亿元",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948566553.html",
-     "pubDate": "Sun, 06 Dec 2026 19:45:08 +0800",
-     "summary": "记者了解到，10月初以来A股市场波动过程中，股票型ETF净申购近8000亿元，总规模快速增长至3.1万亿元，其中11月27日国常会以来规模增加超过2000亿元。市场机构普遍认为，随着国常会提出的加力发挥“国家队”稳市作用、进一步优化中央汇金公司类“平准基金”功能、提供充足流动性保障等加快落地，包括“国家队”在内的各类资金正以更大力度入市，为A股市场稳定运行提供坚实资金保障。 （文章来源：证券时报）",
-     "source": "东方财富股票",
-     "zh": "“国家队”入市护盘信号明显稳市政策效果持续显现 股票型ETF净申购近8000亿元"
-    },
-    {
-     "title": "嘉信理财Thomas Pixley：买方投顾真正需要的是理解产品，更重要的是理解人",
-     "link": "https://finance.eastmoney.com/news/1416,202612063948566851.html",
-     "pubDate": "Sun, 06 Dec 2026 19:45:02 +0800",
-     "summary": "新华财经北京12月6日电（胡晨曦） 由中国经济信息社主办，新华社广东分社支持的“2026广州投资顾问大会暨财富管理转型发展会议”，于12月5日至6日在广州黄埔隆重举行。在6日的“投顾人才培养与能力建设专题”平行会场， 嘉信理财 （上海）总经理 Thomas Pixley发表题为《投顾人才的长期主义： 嘉信理财 的招聘、培养与职业路径》的主题演讲。他表示，财富管理转型不仅涉及商业模式、技术等层面，人的转型、价值观与企业文化同样关键。 Thomas 回顾了 嘉信理财 二十余年的财富管理转型历程。在他看来，招聘准确的人，用准确的方式培养他们，给他们一个合适的职业路径是非常重要的事情。他表示，嘉信的宗",
-     "source": "东方财富股票",
-     "zh": "嘉信理财Thomas Pixley：买方投顾真正需要的是理解产品，更重要的是理解人"
-    },
-    {
-     "title": "年内51单、上限超200亿元 沪市主板24家公司年内多次回购“托底”",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948564771.html",
-     "pubDate": "Sun, 06 Dec 2026 19:41:09 +0800",
-     "summary": "最新统计显示，年内沪市主板开展多轮回购的公司达到24家，对应合计51单回购，涉及回购金额127.88亿元至216.77亿元，实际已投入123.45亿元，其中31单回购已经实施完毕。 从51单回购的时间分布看，多轮回购在行情波动大时更为密集。截至12月4日数据显示，24家公司发起的第二轮、第三轮回购合计27单，对应回购上限125.77亿元；从节奏看，11月以13单、77亿元成为多轮回购最密集的月份。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "年内51单、上限超200亿元 沪市主板24家公司年内多次回购“托底”"
-    },
-    {
      "title": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付",
      "link": "https://finance.eastmoney.com/news/1345,202612063948564634.html",
      "pubDate": "Sun, 06 Dec 2026 19:39:08 +0800",
      "summary": "12月6日晚间，摩尔线程发布公告称，公司全功能GPU（图形处理器）产品MTT S5000，首次在单体智算集群层面实现2万卡批量交付。 这意味着，国产全功能GPU的规模化商用，正在加速迈向万卡级集群持续落地的新阶段。 截至12月4日收盘，摩尔线程股价报272.57元/股，总市值为1281亿元。 2万卡交付刷新单体纪录 在当前国产 AI芯片 的商业化进程中，能否在单一大型智算项目中实现稳定、足额的万卡级交付，是检验厂商工程化与量产能力的试金石。 摩尔线程公告称，此次项目由终端客户主导建设，通过OEM（原始设备制造商）及经销渠道向公司下达订单，累计对应MTT S5000产品数量达2万卡。 近期，摩尔",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付"
     },
     {
@@ -2288,6 +2320,14 @@ window.INDUSTRY_DATA = {
      "summary": "沪深两市多家上市公司12月6日晚间发布公司公告，以下为重要公告汇总。 【品大事】 北方稀土 ：甘肃 稀土 高性能低 钴 新型 稀土 贮氢粉NRL-NTH通过客户前期验证 据 北方稀土 消息，近日，甘肃 稀土 自主研发的高性能低 钴 新型稀土贮氢粉NRL-NTH成功完成客户前期验证，产品各项电化学指标均满足客户预期标准。 行云科技 ：目前已入库待交付的服务器超200台 行云科技 接受机构调研时表示，目前国内高端算力供给持续紧张，市场存在明显的供需错配，头部客户算力业务扩张提速。今年公司累计公告披露的算力相关订单规模已超过200亿元。今年下半年以来，公司订单稳步交付、陆续起租，并已经完成大客户多轮",
      "source": "东方财富资讯",
      "zh": "12月6日晚间沪深上市公司重大事项公告最新快递"
+    },
+    {
+     "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
+     "link": "http://www.eeo.com.cn/2026/1206/1115886.shtml",
+     "pubDate": "Sun, 06 Dec 2026 19:26:14 +0800",
+     "summary": "本文来源：时代财经 12月6日下午，MiniMax创始人、CEO闫俊杰在伙伴日活动上公开复盘，国产大模型近期迭代速度不及海外，首要原因是国内基础模型不够大；其次，在强化学习（RL）环节上，没有海外做得好。 所谓模型不够“大”，指基座大模型预训练阶段，不具备足够参数量、足够高质量数据支撑的大基座。而强化学习，就是俗称的“调教”模型，让其成特定领域的专家大模型。 闫俊杰还主动对自家过往产品“开刀”...",
+     "source": "经济观察网",
+     "zh": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大"
     },
     {
      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
@@ -2314,6 +2354,14 @@ window.INDUSTRY_DATA = {
      "zh": "下周重磅日程：美联储加不加？加多少？"
     },
     {
+     "title": "法拉第未来收到纳斯达克摘牌决定 拟申请听证",
+     "link": "https://stock.eastmoney.com/news/11228,202612063948557165.html",
+     "pubDate": "Sun, 06 Dec 2026 18:31:40 +0800",
+     "summary": "法拉第未来 （NASDAQ:FFAI）宣布，公司已收到 纳斯达克 工作人员的认定函，被告知公司已不再满足 纳斯达克 上市规则第5550(a)(2)条的持续上市要求，该规则要求上市证券须维持每股最低买盘价不低于1美元。 法拉第未来 表示，公司计划及时向 纳斯达克 听证小组请求听证，对决定提出上诉，并采取其他积极的补救措施，以保持其持续上市地位。 11月30日， 法拉第未来 收到纳斯达克通知函，被告知其股票在10月15日至11月27日期间，连续30个交易日收盘买入价低于1美元，不符合纳斯达克持续上市要求。 值得注意的是，法拉第未来今年7月24日已经实施了150股合并为1股的反向拆股，因此此次不再享",
+     "source": "东方财富资讯",
+     "zh": "法拉第未来收到纳斯达克摘牌决定 拟申请听证"
+    },
+    {
      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
      "pubDate": "Sun, 06 Dec 2026 10:24:14 GMT",
@@ -2328,6 +2376,14 @@ window.INDUSTRY_DATA = {
      "summary": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问 11月27日，国务院常务会议指出，要依法强化资本市场全链条监管。2026年4月以来，中国证监会组织开展新一轮上市公司治理专项行动，目前已有半年多时间。近日，证监会有关部门负责人就专项行动半年来阶段性进展情况回答记者提问。 一、今年4月，证监会组织开展了新一轮上市公司治理专项行动，请问目前有哪些阶段性进展？ 答：11月27日，国务院常务会议指出，要通过深化改革增强资本市场高质量发展的内生动力，并强调要依法强化资本市场全链条监管。总的来看，上市公司是现代企业制度的率先践行者，但也有一些公司治理机制健全但形似而神不至。本次专项行动就是要通过",
      "source": "东方财富资讯",
      "zh": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问"
+    },
+    {
+     "title": "新华社权威快报｜我国为重复使用火箭设立标准体系",
+     "link": "http://www.eeo.com.cn/2026/1206/1115815.shtml",
+     "pubDate": "Sun, 06 Dec 2026 18:13:12 +0800",
+     "summary": "12月6日，国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，旨在充分发挥标准化引领带动作用，推动我国重复使用运载火箭高质量发展和高水平安全。 据悉，这一标准体...",
+     "source": "经济观察网",
+     "zh": "新华社权威快报｜我国为重复使用火箭设立标准体系"
     },
     {
      "title": "全球减重药迎来超级周期，中国企业已经抢占了产能高地",
@@ -2346,20 +2402,20 @@ window.INDUSTRY_DATA = {
      "zh": "十大机构论市：A股向下有支撑 跨年行情的条件正在积累"
     },
     {
+     "title": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注",
+     "link": "http://www.eeo.com.cn/2026/1206/1115739.shtml",
+     "pubDate": "Sun, 06 Dec 2026 17:26:15 +0800",
+     "summary": "本报讯 （记者毛艺融）市场波动中，投资者通过ETF加大对科创板的配置。本周（11月30日至12月3日），科创板ETF（交易型开放式指数基金）合计净流入123.36亿元，资金主要流向科创宽基和半导体材料设备领域。 其中，科创50ETF、科创100ETF分别净流入50.99亿元、11.83亿元，两者合计占科创板ETF本周净流入总额的一半以上。科创半导体材料设备ETF净流入58.16亿元，占比近五成。 今年11月11日，科创板ETF总规模首次突破40...",
+     "source": "经济观察网",
+     "zh": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注"
+    },
+    {
      "title": "我国为重复使用火箭设立标准体系",
      "link": "https://finance.eastmoney.com/news/1345,202612063948537985.html",
      "pubDate": "Sun, 06 Dec 2026 17:01:50 +0800",
      "summary": "12月6日，国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，旨在充分发挥标准化引领带动作用，推动我国重复使用运载火箭高质量发展和高水平安全。 据悉，这一标准体系坚持统筹发展和安全，遵循全链统筹、规范实施，继承创新、稳妥复用，需求牵引、问题导向的原则，包括10个一级板块、65个二级分支。其中，一级板块以设计分析、试验验证、生产制造、发射与测控、回收、复用6个任务板块为主线，覆盖重复使用运载火箭研制和任务实施全过程。 国家航天局有关负责人表示，后续将充分发挥新型举国体制优势，加快重复使用运载火箭标准研制落地，推动规模化进入空间能力大幅提升，加快推进航天强国建设。 （文章来源：新华社）",
      "source": "东方财富资讯",
      "zh": "我国为重复使用火箭设立标准体系"
-    },
-    {
-     "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948538091.html",
-     "pubDate": "Sun, 06 Dec 2026 17:01:27 +0800",
-     "summary": "记者从国家航天局获悉，为深入贯彻 习近平总书记 关于 商业航天 的重要指示批示精神，贯彻党中央、国务院决策部署，落实《国家航天局推进 商业航天 高质量安全发展行动计划（2025—2027年）》，12月6日，国家航天局发布首批 商业航天 公共试验与中试验证平台目录。 商业航天公共试验与中试验证平台是贯通创新链和产业链的关键抓手，是加速商业航天技术工程化产业化的重要载体。为统筹解决商业航天企业试验验证难、创新成本高和试验验证平台建设散、危险源头多等矛盾问题，避免低水平重复建设，国家航天局组织编制首批商业航天公共试验与中试验证平台创建指南，并在2026年中国航天日活动期间公开发布。经评估遴选，形成首",
-     "source": "东方财富资讯",
-     "zh": "国家航天局发布首批商业航天公共试验与中试验证平台目录"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2424,46 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI boom and a reversal in US interest rate expectations drive sharp turnaround in the greenback",
      "source": "Financial Times",
      "zh": "The mighty dollar is back"
-    },
-    {
-     "title": "The concert that pitted a hardline cleric against Iran’s president",
-     "link": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 05:00:06 GMT",
-     "summary": "Dispute over whether to hold a classical music performance in the holy city of Mashhad highlights the challenges in keeping the population onside",
-     "source": "Financial Times",
-     "zh": "The concert that pitted a hardline cleric against Iran’s president"
-    },
-    {
-     "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
-     "link": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 20:44:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Eight killed after militants take hostages at Barrick mine in Pakistan"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
-    },
-    {
-     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
-     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
-    },
-    {
-     "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
-     "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
     }
    ]
   },
@@ -2490,12 +2506,28 @@ window.INDUSTRY_DATA = {
      "zh": "How many black holes are in the Milky Way?"
     },
     {
-     "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
-     "pubDate": "Sat, 05 Dec 2026 12:50:11 EST",
-     "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to reli",
+     "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+     "pubDate": "Sat, 05 Dec 2026 18:50:41 EST",
+     "summary": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, a",
      "source": "ScienceDaily",
-     "zh": "Nearly 10,000 patients reveal what really works for knee arthritis pain"
+     "zh": "A hidden and potentially curable cause of high blood pressure may affect millions"
+    },
+    {
+     "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+     "pubDate": "Sat, 05 Dec 2026 16:29:51 EST",
+     "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatic",
+     "source": "ScienceDaily",
+     "zh": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth"
+    },
+    {
+     "title": "People who live to 100 share a surprising gut bacteria trait",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+     "pubDate": "Sat, 05 Dec 2026 15:51:29 EST",
+     "summary": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing toward a promising new strategy for healthier aging.",
+     "source": "ScienceDaily",
+     "zh": "People who live to 100 share a surprising gut bacteria trait"
     },
     {
      "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
@@ -2586,14 +2618,6 @@ window.INDUSTRY_DATA = {
      "zh": "Can a Planet X2 explain the oddities of the outer solar system?"
     },
     {
-     "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-     "pubDate": "Fri, 04 Dec 2026 02:36:17 EST",
-     "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle str",
-     "source": "ScienceDaily",
-     "zh": "Scientists discover a hidden bone-building switch that could fight osteoporosis"
-    },
-    {
      "title": "How working toward climate goals might affect housing affordability",
      "link": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
      "pubDate": "Thu, 03 Dec 2026 17:10:00 -0500",
@@ -2640,14 +2664,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ghana ended treatment with chloroquine decades ago when the malaria parasite gained resistance. Now it may be susceptible to the drug again.",
      "source": "Science News",
      "zh": "An old weapon against malaria might work again"
-    },
-    {
-     "title": "This popular fermented food could help flush nanoplastics from your body",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
-     "pubDate": "Thu, 03 Dec 2026 05:34:09 EST",
-     "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice ",
-     "source": "ScienceDaily",
-     "zh": "This popular fermented food could help flush nanoplastics from your body"
     },
     {
      "title": "Exploring the “quality of life” factor in drug development",

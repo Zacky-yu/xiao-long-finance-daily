@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 23:12:12",
+ "generated_at": "2026/12/6 23:31:59",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "A Working Hydrogen Station Drew Zero Bids. Germany’s Hydrogen Truck Exit Has a Disposal Problem",
+     "link": "https://cleantechnica.com/2026/12/06/hydrogen-station-zero-bids-germany-disposal/",
+     "pubDate": "Sun, 06 Dec 2026 15:05:44 +0000",
+     "summary": "A hydrogen refuelling station in northern Germany was offered for sale for €246,000 in September. It was functional, had been serviced six months earlier, and nobody bid. The successful buyer would have been responsible for dismantling and removing the equipment. The completed Zoll-Auktion listing s",
+     "source": "CleanTechnica",
+     "zh": "A Working Hydrogen Station Drew Zero Bids. Germany’s Hydrogen Truck Exit Has a Disposal Problem"
+    },
+    {
      "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
      "link": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
      "pubDate": "Sun, 06 Dec 2026 06:10:41 -0500",
@@ -976,14 +984,6 @@ window.INDUSTRY_DATA = {
      "summary": "The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes. The post French-Irish interconnector reaches milestone as converter station goes online appeared first on pv magazine Global .",
      "source": "pv magazine",
      "zh": "French-Irish interconnector reaches milestone as converter station goes online"
-    },
-    {
-     "title": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
-     "link": "https://cleantechnica.com/2026/12/04/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
-     "pubDate": "Sat, 05 Dec 2026 04:21:11 +0000",
-     "summary": "Hyundai Motor’s first new plant in Korea in 30 years signals a new era for Ulsan, with annual capacity of up to 200,000 electric vehicles The KRW 2.6 trillion facility will serve as a core manufacturing base for future mobility, helping lead the next phase of electrification Mass production began ..",
-     "source": "CleanTechnica",
-     "zh": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation"
     },
     {
      "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
@@ -1538,6 +1538,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Monash IVF data breach exposes fertility, patient data",
+     "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+     "pubDate": "Sun, 06 Dec 2026 10:13:25 -0500",
+     "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+     "source": "BleepingComputer",
+     "zh": "Monash IVF data breach exposes fertility, patient data"
+    },
+    {
      "title": "Mixpanel discloses new security breach impacting customers",
      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
      "pubDate": "Sat, 05 Dec 2026 15:33:30 -0500",
@@ -1642,14 +1650,6 @@ window.INDUSTRY_DATA = {
      "zh": "Millions of PLCs At Risk From 40 New CODESYS Bugs"
     },
     {
-     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-     "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-     "pubDate": "Fri, 04 Dec 2026 14:18:19 -0500",
-     "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-     "source": "BleepingComputer",
-     "zh": "Critical JetBrains TeamCity flaw exploited to hijack build agents"
-    },
-    {
      "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
      "pubDate": "Fri, 04 Dec 2026 18:59:17 GMT",
@@ -1746,6 +1746,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
+     "link": "https://www.ithome.com/1/037/790.htm",
+     "pubDate": "Sun, 06 Dec 2026 15:20:27 GMT",
+     "summary": "IT之家 12 月 6 日消息，据科技媒体 CNBC 报道，美国股市今日迎来重要里程碑， 纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天 、 每天 23 小时交易模式 ，让美股市场进一步向全球投资者全天候开放。 长期以来 ， 美股交易时间基本都是美东时间 9:30 至 16:00 ，在此之外提供有限的盘前、盘后交易。此次调整让交易窗口大幅延长，新增美东时间 21:00 至次日 04:00 的隔夜交易时段，每晚 20:00 至 21:00 交易暂停，以进行系统维护。 大摩分析师 Michael Cyprys 对此表示：“消费者越来越习惯随时获取服务。人们可以午夜在亚马逊下单、即",
+     "source": "IT之家",
+     "zh": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放"
+    },
+    {
+     "title": "Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门",
+     "link": "https://www.ithome.com/1/037/789.htm",
+     "pubDate": "Sun, 06 Dec 2026 15:06:40 GMT",
+     "summary": "IT之家 12 月 6 日消息，Axcel 最近在日本市场推出 Daylight 傻瓜胶片相机。这款产品主打廉价， 售价 3,000 日元 （IT之家注：现汇率约合 124.7 元人民币） ，配备 28mm 镜头。 据介绍，这款相机的尺寸是 120 × 40 × 65mm，可以轻松放入外套口袋，重量仅 85g。该机配备 28mm 镜头，固定 f/8 光圈和 1/120 秒快门速度，标称对焦距离为 1.2 米至无限远，光学取景器的视野覆盖率约为 70%。 同时，该相机并没有任何电器部件，采用手动过片，没有内置闪光灯。官方建议用户尽量在晴天使用这款相机，由于曝光参数无法调节，即使是一片飘过的云，也",
+     "source": "IT之家",
+     "zh": "Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门"
+    },
+    {
+     "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
+     "link": "https://www.ithome.com/1/037/788.htm",
+     "pubDate": "Sun, 06 Dec 2026 14:58:14 GMT",
+     "summary": "IT之家 12 月 6 日消息，据彭博社报道，美国司法部长托德・布兰奇当地时间 12 月 6 日在 ABC 新闻《This Week》节目中表示，司法部没有证据表明英伟达或其 CEO 黄仁勋实施了任何犯罪行为。 ▲ 托德・布兰奇 布兰奇称，司法部正对“可能违反美国出口法律的各类公司”展开多项调查，英伟达一直在这些调查中协助司法部。被问及司法部是否掌握黄仁勋或英伟达犯罪的证据时，他表示，正如总统所说， 这个答案绝对是否定的。 IT之家注意到，英伟达董事会 11 月 23 日宣布，即日起恢复黄仁勋总裁、首席执行官及董事会成员职务。此前，黄仁勋因涉及婚外情的事项而于 11 月 12 日辞职，引发公司",
+     "source": "IT之家",
+     "zh": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为"
+    },
+    {
+     "title": "中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金",
+     "link": "https://www.ithome.com/1/037/787.htm",
+     "pubDate": "Sun, 06 Dec 2026 14:55:47 GMT",
+     "summary": "IT之家 12 月 6 日消息，当地时间 12 月 2 日，2026 微软 Excel 世界锦标赛（MEWC）决赛在美国拉斯维加斯举办，中国选手张云翼（Zhang Yunyi）成功击败澳大利亚选手 Andrew Ngai，成为新一届 Excel 世界冠军， 获得 2 万美元 （IT之家注：现汇率约合 13.4 万元人民币） 奖金及冠军腰带 。 IT之家了解到，本次总决赛一共有 12 名选手晋级，比赛考题为 Stubborn Snails（顽固蜗牛），时长 40 分钟。赛事采用淘汰制，每隔 5 分钟淘汰积分榜排名最后的选手，直到剩余 6 人，随后进入最后 10 分钟的冠军争夺战。 这套考题包含 ",
+     "source": "IT之家",
+     "zh": "中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金"
+    },
+    {
      "title": "黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询",
      "link": "https://www.ithome.com/1/037/786.htm",
      "pubDate": "Sun, 06 Dec 2026 14:37:20 GMT",
@@ -1762,44 +1794,12 @@ window.INDUSTRY_DATA = {
      "zh": "长虹电视熊猫懒 Pro 发布：内置熊猫交互内容、机身最厚仅 3.9cm，补贴到手价 6499 元起"
     },
     {
-     "title": "索尼新款 DualSense Edge 精英手柄悄然上架，电池续航有所提升",
-     "link": "https://www.ithome.com/1/037/783.htm",
-     "pubDate": "Sun, 06 Dec 2026 14:30:30 GMT",
-     "summary": "IT之家 12 月 6 日消息，据多名玩家分享，索尼现已在海外市场悄然上架新款 DualSense Edge 精英手柄，型号为 CFI-ZCP2。 据 Reddit 用户 Raging_Rooster 所述，他通过售后换机拿到了这款新型号 DualSense Edge。新手柄采用更加简洁的包装设计，原装收纳盒改为布面材质，内部配件包含不同的摇杆帽、背键等， 附赠的数据线改为 C-C ，可直接连上 PS5 Slim 主机前面板的 C 口。 新款 DualSense Edge 提供午夜黑和白色两种配色，表面采用了更加光亮的处理工艺，机身外部按键符号的印刷也更加清晰，尺寸和按键布局与此前的 CFI-",
-     "source": "IT之家",
-     "zh": "索尼新款 DualSense Edge 精英手柄悄然上架，电池续航有所提升"
-    },
-    {
-     "title": "极夜推出 400W 氮化镓电源适配器：内置 8010 主动散热风扇，499 元",
-     "link": "https://www.ithome.com/1/037/782.htm",
-     "pubDate": "Sun, 06 Dec 2026 14:26:26 GMT",
-     "summary": "IT之家 12 月 6 日消息，极夜 (TOPFEEL) 现已推出型号 TFD400 的 400W 氮化镓电源适配器。该型号内置主动散热， 集成 8010 规格风扇 ，售价 499 元。 TFD400 三维 112×85×50 (mm)，体积不足 0.48L；支持 100~240V 宽幅电压输入； 输出端采用 DC 7909 接口 ，支持 20V 20A， 随附 DC 7909 转 DC 7450 / DC 5525 / 方口转接头 。 IT之家了解到，TFD400 整合风扇启停与温控技术 。这颗最大转速 1500RPM 的 FDB 轴承风扇在低负载下几乎不会转动，中高负载下的噪声也相对有限。",
-     "source": "IT之家",
-     "zh": "极夜推出 400W 氮化镓电源适配器：内置 8010 主动散热风扇，499 元"
-    },
-    {
      "title": "编辑部折戟优衣库，时尚圈翻车舆论场",
      "link": "https://www.huxiu.com/article/4911346.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 22:23:18 +0800",
      "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包 谁说时尚圈没声量了，扑两个大的给你看。 最开始，是时尚龙头杂志VOGUE中国版的总监刘先生带领五名编辑，在上海优衣库全球旗舰店搞了一场“基础款叠穿挑战”，本意是示范平价单品如何穿出时髦感，结果集体扑街，给全体网友贡献了好久的乐子。 淬了毒的评论一条接一条：“像赶飞机行李超重，把能穿的全穿身上了”、“优衣库门口的假人模特都比他们强”、“打破了我对时尚编辑就是会穿的偏见”…… 大家还没笑完，第二条热搜横空出世，VOGUE的编辑“辣堡”在网上挂找实习的大学生，说自己在“扶贫”。 这名北京高校的大三学生，因为找不到VOGUE的招聘渠道，写了一封",
      "source": "虎嗅",
      "zh": "编辑部折戟优衣库，时尚圈翻车舆论场"
-    },
-    {
-     "title": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX",
-     "link": "https://www.ithome.com/1/037/781.htm",
-     "pubDate": "Sun, 06 Dec 2026 14:15:08 GMT",
-     "summary": "IT之家 12 月 6 日消息，解谜游戏《塔罗斯的法则》系列官方近日宣布，该系列的第三部将于 2027 年 3 月 11 日发售。 《塔罗斯的法则 3》今年 5 月首次公开时仅提及了 PC (Steam) 和 PS5 平台， 新预告确认其也将登陆 XBOX 。 IT之家注意到，《塔罗斯的法则 3》在 PC 端需要 64bit 处理器、Windows 11 (24H2) 操作系统、80GB 可用固态硬盘存储空间，详细配置要求如下： 最低配置： 处理器：4 核 CPU @ 2.5GHz，AMD Ryzen 5 或 Intel Core i3/i5； 内存：8GB RAM； 显卡：6GB VRAM，",
-     "source": "IT之家",
-     "zh": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX"
-    },
-    {
-     "title": "你的金币还有时间兑换：“微信支付有优惠”小程序关闭时间延期至 2027 年 2 月 28 日",
-     "link": "https://www.ithome.com/1/037/780.htm",
-     "pubDate": "Sun, 06 Dec 2026 14:07:08 GMT",
-     "summary": "IT之家 12 月 6 日消息，“微信支付有优惠”小程序今日更新《服务升级公告》，将关闭日期由 2026 年 12 月 31 日 0 时延期至 2027 年 2 月 28 日 0 时。 IT之家注意到，官方表示“微信支付有优惠”小程序原定 2026 年 12 月 31 日 0 时关闭。考虑到用户春节期间提现免费券、商家优惠券需求，该小程序关闭时间调整为 2027 年 2 月 28 日 0 时。 2027 年 2 月 28 日 0 时服务关闭前， 已获得的金币仍可兑换奖品 。关闭服务后， 已获得的提现免费券、优惠券在有效期内仍可正常使用 。 此外，该小程序的金币领取 / 赠送功能已经于 2026",
-     "source": "IT之家",
-     "zh": "你的金币还有时间兑换：“微信支付有优惠”小程序关闭时间延期至 2027 年 2 月 28 日"
     },
     {
      "title": "不要在获得一点权力之后，变成自己曾经讨厌的人",
@@ -1813,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "LLM UI Smells and How to Avoid Them",
      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
      "pubDate": "Sun, 06 Dec 2026 13:36:11 +0000",
-     "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 98 # Comments: 53",
+     "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 117 # Comments: 67",
      "source": "Hacker News",
      "zh": "LLM UI Smells and How to Avoid Them"
     },
@@ -1837,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "An Antikythera Field Trip",
      "link": "https://analogue.press/p/an-antikythera-field-trip",
      "pubDate": "Sun, 06 Dec 2026 12:57:20 +0000",
-     "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 9 # Comments: 1",
+     "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 14 # Comments: 1",
      "source": "Hacker News",
      "zh": "An Antikythera Field Trip"
     },
@@ -1853,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Local models are good enough now",
      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
      "pubDate": "Sun, 06 Dec 2026 12:32:50 +0000",
-     "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 92 # Comments: 44",
+     "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 132 # Comments: 62",
      "source": "Hacker News",
      "zh": "Local models are good enough now"
     },
@@ -1994,6 +1994,30 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Apple developing new fake leather material to replace TechWoven: report",
+     "link": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+     "pubDate": "Sun, 06 Dec 2026 15:21:36 +0000",
+     "summary": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories. The new fake leather material is based on mycelium; fungal fibers found in mushrooms. This material apparently can be made to be a ",
+     "source": "9to5Mac",
+     "zh": "Apple developing new fake leather material to replace TechWoven: report"
+    },
+    {
+     "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
+     "link": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
+     "pubDate": "Sun, 06 Dec 2026 16:16:03 +0100",
+     "summary": "Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed the charging speed of its still-unannounced 5G sibling. Now the official color options for the Galaxy A18 5G have reportedly been outed. The phone is said to be launching globally in Blue, Black, a",
+     "source": "GSMArena",
+     "zh": "Samsung Galaxy A18 5G to launch in three familiar colors"
+    },
+    {
+     "title": "There's a chance your Nintendo Switch 2 is plugged into the wrong HDMI port",
+     "link": "https://www.engadget.com/2333639/chance-nintendo-switch-2-plugged-into-wrong-hdmi-port/",
+     "pubDate": "Sun, 06 Dec 2026 15:15:00 +0000",
+     "summary": "Using the right port will lead to a better gaming experience.",
+     "source": "Engadget",
+     "zh": "There's a chance your Nintendo Switch 2 is plugged into the wrong HDMI port"
+    },
+    {
      "title": "Here's when keeping your old printer just isn't worth it anymore",
      "link": "https://www.engadget.com/2333487/when-keeping-old-printer-not-worth-it/",
      "pubDate": "Sun, 06 Dec 2026 15:00:00 +0000",
@@ -2082,14 +2106,6 @@ window.INDUSTRY_DATA = {
      "zh": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89"
     },
     {
-     "title": "How to stop Outlook from syncing your personal data to Microsoft Cloud",
-     "link": "https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/",
-     "pubDate": "Sun, 06 Dec 2026 13:45:00 +0000",
-     "summary": "Keeping your information off of Microsoft Cloud servers when you use Outlook is doable, for the most part. Here's how.",
-     "source": "Engadget",
-     "zh": "How to stop Outlook from syncing your personal data to Microsoft Cloud"
-    },
-    {
      "title": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review",
      "link": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
      "pubDate": "Sun, 06 Dec 2026 13:09:02 +0100",
@@ -2154,14 +2170,6 @@ window.INDUSTRY_DATA = {
      "zh": "Instagram is rolling out a recommendation-free feed for US teens"
     },
     {
-     "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
-     "link": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
-     "pubDate": "Sat, 05 Dec 2026 22:06:02 +0100",
-     "summary": "Nikon has announced the Z70, the company's latest mirrorless hybrid camera that prioritizes high resolution stills with fast continuous capture, while also including RAW video capture. The Nikon Z70 has a new 41MP APS-C (or DX in old Nikon parlance) back-illuminated CMOS sensor, which Nikon claims i",
-     "source": "GSMArena",
-     "zh": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture"
-    },
-    {
      "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
      "link": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
      "pubDate": "Sat, 05 Dec 2026 20:30:00 +0000",
@@ -2184,14 +2192,6 @@ window.INDUSTRY_DATA = {
      "summary": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros , HomeView, MacBook Neo , and so much more, it was an exciting time to be an Apple enthusiast. Despite all of those releases, there’s even more in the pipeline for the first few months of 2027 – and th",
      "source": "9to5Mac",
      "zh": "Apple just wrapped up an immense 2026, here’s what’s coming early next year"
-    },
-    {
-     "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
-     "link": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
-     "pubDate": "Sat, 05 Dec 2026 18:00:48 +0000",
-     "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated",
-     "source": "9to5Mac",
-     "zh": "Security Bite Podcast: Mac’s biggest privacy change in years, explained"
     },
     {
      "title": "The DPReview team reacts to some of the year’s biggest camera launches",
@@ -2242,6 +2242,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy",
+     "link": "https://seekingalpha.com/news/4679787-u-k-spy-chief-warns-ai-threats-could-disrupt-cybersecurity-global-economy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 10:25:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy"
+    },
+    {
+     "title": "深夜，利好突袭！刚刚，直线大涨了",
+     "link": "https://finance.eastmoney.com/news/11228,202612063948602115.html",
+     "pubDate": "Sun, 06 Dec 2026 23:22:37 +0800",
+     "summary": "【导读】A股盘前又来一个好消息 中国基金报记者泰勒 大家好啊，深夜加个班。12月6日晚间， 英伟达 的暗盘股价暴涨超7%，带着其他AI科技股“小弟”一起直线拉升了。 消息面上，美国司法部长托德·布兰奇周日表示，司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋实施了任何犯罪行为。 布兰奇在接受采访时表示，司法部目前正在开展“多项调查”，调查对象涉及“各种可能违反美国出口管制法律的公司”。但他同时指出， 英伟达 一直在这些调查中为司法部提供协助。 11月23日，英伟达董事会决定让黄仁勋复任首席执行官。此前，美国总统特朗普在接受采访时表示，司法部“进行了一次相当不错的调查，他们认为黄仁勋本人已经",
+     "source": "东方财富股票",
+     "zh": "深夜，利好突袭！刚刚，直线大涨了"
+    },
+    {
+     "title": "特朗普：利率过高美联储难辞其咎，我们需要大幅降息",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948602070.html",
+     "pubDate": "Sun, 06 Dec 2026 23:21:09 +0800",
+     "summary": "特朗普在社交平台上发文称，美国利率太高了！美联储难辞其咎！我们支付的利率比那些没有我们的贸易支持就会破产的国家还要高。没有真正的通胀，有的是通缩。 房地产 市场因为美联储而‘死寂’，其他行业也将随之而来。我们不需要小幅降息，我们需要大幅降息，以便把赚到的钱用于偿还债务，而不是让利息越积越多。美联储必须迅速行动。时间至关重要！ （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "特朗普：利率过高美联储难辞其咎，我们需要大幅降息"
+    },
+    {
+     "title": "特朗普：美联储需要大幅降息以偿还债务",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
+     "pubDate": "Sun, 06 Dec 2026 23:19:16 +0800",
+     "summary": "特朗普在社交平台上发文称，美国利率太高了，美联储难辞其咎。 房地产 市场因为美联储而‘死寂’，其他行业也将随之而来。不需要小幅降息，需要大幅降息，以便把赚到的钱用于偿还债务，而不是让利息越积越多。美联储必须迅速行动。时间至关重要。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "特朗普：美联储需要大幅降息以偿还债务"
+    },
+    {
+     "title": "美股下周进入“23小时交易”时代：北京时间上午10时新增交易时段 22:30常规开盘不变",
+     "link": "https://stock.eastmoney.com/news/11228,202612063948601855.html",
+     "pubDate": "Sun, 06 Dec 2026 23:15:55 +0800",
+     "summary": "美股市场交易时间将迎来重大调整。自12月7日起， 纳斯达克 等多家美国交易所将启动每周5天、每天23小时的交易安排。按照北京时间，新增隔夜交易时段将于每日10:00开启，至17:00结束（冬令时），随后衔接原有盘前交易时段。 调整后，美股交易时间将覆盖北京时间周一10:00至周六09:00（冬令时），每日09:00至10:00暂停交易，以进行系统维护及相关业务处理。值得注意的是，美股传统常规交易时段仍为北京时间22:30至次日05:00，开盘及收盘竞价机制保持不变。这意味着，未来美股报盘将在传统22:30开盘之外，新增北京时间上午10:00这一重要观察节点。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美股下周进入“23小时交易”时代：北京时间上午10时新增交易时段 22:30常规开盘不变"
+    },
+    {
+     "title": "也门消息人士：一枚胡塞武装导弹发射后不久便在焦夫省哈拉格区坠毁",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948601924.html",
+     "pubDate": "Sun, 06 Dec 2026 23:14:11 +0800",
+     "summary": "也门消息人士：一枚胡塞武装导弹发射后不久便在焦夫省哈拉格区坠毁。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "也门消息人士：一枚胡塞武装导弹发射后不久便在焦夫省哈拉格区坠毁"
+    },
+    {
+     "title": "沙特首都利雅得传出巨响",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948601187.html",
+     "pubDate": "Sun, 06 Dec 2026 23:10:55 +0800",
+     "summary": "沙特阿拉伯首都利雅得6日晚传出巨响。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "沙特首都利雅得传出巨响"
+    },
+    {
      "title": "AI is changing the labor market — even if it’s not killing jobs",
      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
      "pubDate": "Sun, 06 Dec 2026 15:06:45 GMT",
@@ -2258,60 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "Tech sector extends losses in November as chip stocks tumble"
     },
     {
-     "title": "乌克兰总统泽连斯基：明天，克里米亚平台第五次议会峰会将在伦敦举行",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948599143.html",
-     "pubDate": "Sun, 06 Dec 2026 22:52:12 +0800",
-     "summary": "乌克兰总统泽连斯基：明天，克里米亚平台第五次议会峰会将在伦敦举行。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "乌克兰总统泽连斯基：明天，克里米亚平台第五次议会峰会将在伦敦举行"
-    },
-    {
-     "title": "美国中央司令部：“马金岛”号两栖攻击舰目前正在印度洋航行",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948598045.html",
-     "pubDate": "Sun, 06 Dec 2026 22:51:49 +0800",
-     "summary": "美国中央司令部：“马金岛”号两栖攻击舰目前正在印度洋航行。“马金岛”号两栖戒备群与第13海军陆战队远征部队已按照预定部署计划抵达美国中央司令部责任区。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国中央司令部：“马金岛”号两栖攻击舰目前正在印度洋航行"
-    },
-    {
-     "title": "乌克兰总统泽连斯基：今天，我和我的团队在英国",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948599080.html",
-     "pubDate": "Sun, 06 Dec 2026 22:51:43 +0800",
-     "summary": "乌克兰总统泽连斯基：今天，我和我的团队在英国。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "乌克兰总统泽连斯基：今天，我和我的团队在英国"
-    },
-    {
-     "title": "据报道 美国警告委内瑞拉反对派领导人马查多不要改变美国与委内瑞拉的石油协议",
-     "link": "https://finance.eastmoney.com/news/1356,202612063948594810.html",
-     "pubDate": "Sun, 06 Dec 2026 22:49:26 +0800",
-     "summary": "据报道，美国警告委内瑞拉反对派领导人马查多不要改变美国与委内瑞拉的石油协议。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据报道 美国警告委内瑞拉反对派领导人马查多不要改变美国与委内瑞拉的石油协议"
-    },
-    {
-     "title": "摩尔线程近四成股份明日解禁，多家国资及产业资本股东表态继续持有",
-     "link": "https://finance.eastmoney.com/news/11134,202612063948598964.html",
-     "pubDate": "Sun, 06 Dec 2026 22:49:13 +0800",
-     "summary": "11月30日，摩尔线程披露公告称，公司首次公开发行部分限售股及部分战略配售限售股将于12月7日起上市流通。本次解禁股份合计1.859亿股，占公司总股本的39.55%，涉及47名股东。 12月6日，记者从摩尔线程方面获悉，多家机构投资者明确表态长期看好并将继续持有。 中国移动 链长基金表示：作为摩尔线程股东，坚定看好公司长期发展，高度认可公司自主研发能力、产品竞争力和长期战略价值，明确表示本次解禁暂无 减持计划 。 惠山国控表示：“我们坚定看好摩尔线程的稀缺价值，愿以长期资本的战略定力一路同行。”国调基金二期、招商局 创投 、北京电控产投、天翼资本、南方资产等原始股东或战配股东也纷纷传递长期信心",
-     "source": "东方财富股票",
-     "zh": "摩尔线程近四成股份明日解禁，多家国资及产业资本股东表态继续持有"
-    },
-    {
      "title": "U.S. stocks move toward all-day trading, bringing new access and risks",
      "link": "https://seekingalpha.com/news/4679786-u-s-stocks-move-toward-all-day-trading-bringing-new-access-and-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 09:48:04 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "U.S. stocks move toward all-day trading, bringing new access and risks"
-    },
-    {
-     "title": "百奥泰撤回维拉西塔单抗注射液上市申请",
-     "link": "https://finance.eastmoney.com/news/11134,202612063948594678.html",
-     "pubDate": "Sun, 06 Dec 2026 22:47:54 +0800",
-     "summary": "近日， 百奥泰 （688177.SH）发布公告，公司经审慎评估并与国家药品监督管理局审评中心沟通， 主动撤回维拉西塔单抗注射液（BAT5906）药品注册申请 ，并已收到国家药监局签发的《药品注册申请终止通知书》（通知书编号：2026L00752），注册程序随之终止。 本次撤回对应的申报适应证为 新生血管性（湿性）年龄相关性黄斑变性（nAMD） 。资料显示，BAT5906是 百奥泰 自主研发的重组抗VEGF人源化单克隆抗体 创新药 ，该适应证上市申请于2025年12月获得国家药监局受理，受理号CXSS2500142，注册分类为治疗用 生物制品 Ⅰ类，规格为16mg/0.2ml。 根据公告披露内容",
-     "source": "东方财富股票",
-     "zh": "百奥泰撤回维拉西塔单抗注射液上市申请"
     },
     {
      "title": "Senate Democratic leader Schumer to step down in 2028",
@@ -2354,22 +2362,6 @@ window.INDUSTRY_DATA = {
      "zh": "Goldman Sachs sees S&P 500 earnings growth slowing to 11% in 2028 as AI risks mount"
     },
     {
-     "title": "Global markets weekly: U.S. weakness contrasts with global gains",
-     "link": "https://seekingalpha.com/news/4679740-global-markets-weekly-us-weakness-contrasts-with-global-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 09:00:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Global markets weekly: U.S. weakness contrasts with global gains"
-    },
-    {
-     "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-     "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 14:00:00 GMT",
-     "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
-     "source": "MarketWatch",
-     "zh": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates"
-    },
-    {
      "title": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报",
      "link": "http://www.eeo.com.cn/2026/1206/1115900.shtml",
      "pubDate": "Sun, 06 Dec 2026 21:26:14 +0800",
@@ -2378,36 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报"
     },
     {
-     "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-     "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 13:00:00 GMT",
-     "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
-     "source": "MarketWatch",
-     "zh": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 12:30:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
-    },
-    {
      "title": "The US Fed should hold its nerve on inflation",
      "link": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
      "pubDate": "Sun, 06 Dec 2026 12:00:07 GMT",
      "summary": "But rate-setters need to be increasingly wary of aggravating market ructions",
      "source": "Financial Times",
      "zh": "The US Fed should hold its nerve on inflation"
-    },
-    {
-     "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-     "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 12:00:00 GMT",
-     "summary": "Earnings are due from Adobe and Broadcom this week.",
-     "source": "MarketWatch",
-     "zh": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth."
     },
     {
      "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
@@ -2480,6 +2448,38 @@ window.INDUSTRY_DATA = {
      "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show）报告中指出，10年期美债实际利率升至2.9%，逼近历史上刺破资产泡沫的临界水平。 资金流向显示，债市与股市的分化正在加剧。过去三周投资级公司债遭遇2025年4月以来最大规模资金外流，货币市场基金单周",
      "source": "华尔街见闻",
      "zh": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛"
+    },
+    {
+     "title": "“后量子加密”紧迫度急升，这对网安行业机遇有多大？",
+     "link": "https://wallstreetcn.com/articles/3787450",
+     "pubDate": "Sun, 06 Dec 2026 15:13:36 +0800",
+     "summary": "AI在数学与算法领域的最新突破正大幅拉高市场对加密安全的紧迫感，推动“后量子加密”（PQC）快速跃升为企业IT支出的优先事项，网络安全行业正迎来新一轮软件与基础设施现代化升级周期 。 华尔街见闻提及 ，OpenAI和Anthropic罕见联手确认，双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。 追风交易台消息，12月4日，高盛Gabriela Borges团队研 报指出， 这将显著加速本已在蓄势的软件和基础设施现代化周期，网络安全支出预算自2020年以来首次出现实质性加速，具备高",
+     "source": "华尔街见闻",
+     "zh": "“后量子加密”紧迫度急升，这对网安行业机遇有多大？"
+    },
+    {
+     "title": "紧急“求助”贝森特，日本急了，市场紧盯“日元太上皇”",
+     "link": "https://wallstreetcn.com/articles/3787449",
+     "pubDate": "Sun, 06 Dec 2026 14:37:49 +0800",
+     "summary": "随着美元兑日元汇率在短短一周内急剧升破161关口，日本财务大臣片山皋月于周四紧急与美国财政部长贝森特举行线上会谈，外汇市场干预风险再度急剧升温 。 追风交易台消息，12月5日，野村外汇策略Yujiro Goto团队分析认为， 美方此次对日本财务省单方面入市干预持默许态度，但短期内美日再次启动联合干预面临较高门槛。 与此同时，日本国内关于高达70万亿日元防卫预算的拉锯战以及尚未明确的资金来源，正重新点燃市场对日本财政纪律的担忧，并持续压制日元与日本国债表现 。 研报指出，短期内日元预计将在160至162的区间内高位震荡，投资者需高度关注美日两国央行的政策路径及财政法案的落地情况。 急跌触发美日紧",
+     "source": "华尔街见闻",
+     "zh": "紧急“求助”贝森特，日本急了，市场紧盯“日元太上皇”"
+    },
+    {
+     "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+     "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+     "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
+     "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+     "source": "CNBC",
+     "zh": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk"
+    },
+    {
+     "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+     "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+     "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
+     "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+     "source": "CNBC",
+     "zh": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?"
     }
    ]
   },

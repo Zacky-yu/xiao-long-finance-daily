@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 08:11:54",
+ "generated_at": "2026/12/6 08:31:59",
  "recent_days": 7,
  "industries": [
   {
@@ -322,14 +322,6 @@ window.INDUSTRY_DATA = {
      "zh": "Teaching Robots to Read the Room"
     },
     {
-     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
-     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
-     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
-     "source": "SemiAnalysis",
-     "zh": "No Red Flags: Jensen Is Back, But Things Have Changed"
-    },
-    {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
      "pubDate": "Fri, 04 Dec 2026 18:00:59 +0000",
@@ -458,14 +450,6 @@ window.INDUSTRY_DATA = {
      "zh": "芯片行业周回顾"
     },
     {
-     "title": "The Everything Store Now Sells Annapurna Silicon",
-     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
-     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
-     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
-     "source": "SemiAnalysis",
-     "zh": "The Everything Store Now Sells Annapurna Silicon"
-    },
-    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -496,6 +480,22 @@ window.INDUSTRY_DATA = {
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
+    },
+    {
+     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
+     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
+     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
+     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
+     "source": "SemiWiki",
+     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
+    },
+    {
+     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
+     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
+     "pubDate": "Thu, 03 Dec 2026 14:00:15 +0000",
+     "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
+     "source": "SemiWiki",
+     "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
     }
    ]
   },
@@ -1330,6 +1330,14 @@ window.INDUSTRY_DATA = {
      "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
     },
     {
+     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
+     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
+    },
+    {
      "title": "Sols 5091-5096: The Little Camera That Could",
      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
      "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
@@ -1360,6 +1368,14 @@ window.INDUSTRY_DATA = {
      "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous"
+    },
+    {
+     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
+     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
     },
     {
      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
@@ -1434,6 +1450,14 @@ window.INDUSTRY_DATA = {
      "zh": "ICON is Producing and Selling Simulated Moon Dust"
     },
     {
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+    },
+    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1482,36 +1506,28 @@ window.INDUSTRY_DATA = {
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
+    },
+    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     }
    ]
   },
@@ -1730,6 +1746,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "《GTA 6》泄露视频展示雪景效果，消息称将在线上模式于每年圣诞启用",
+     "link": "https://www.ithome.com/1/037/583.htm",
+     "pubDate": "Sun, 06 Dec 2026 00:16:48 GMT",
+     "summary": "IT之家 12 月 6 日消息，一段新流出的《GTA 6》视频首次展示了游戏里的雪景效果，该内容预计会在《GTA 6》线上模式上线后推出。 《GTA 6》的故事背景设定在佛罗里达州，当地几乎不会下雪，所以单人模式虽然包含多种天气，但没有雪景，Rockstar Games 大概率也不会为限时活动改动这一点。不过官方很可能会像当年《GTA 5》线上模式给洛圣都加雪那样，在《GTA 6》线上模式里为罪恶城及周边加入雪景。 社交媒体 X 上流传的这段视频，来自用户“尼马（Nima）”。消息称这套雪景效果会在每年圣诞节期间在《GTA 6》线上模式开启，老玩家对这套玩法并不陌生，《GTA 5》线上模式一直",
+     "source": "IT之家",
+     "zh": "《GTA 6》泄露视频展示雪景效果，消息称将在线上模式于每年圣诞启用"
+    },
+    {
+     "title": "全国首款“机器虎”亮相中国航展，扛着两个火箭筒压迫感十足",
+     "link": "https://www.ithome.com/1/037/582.htm",
+     "pubDate": "Sun, 06 Dec 2026 00:16:12 GMT",
+     "summary": "IT之家 12 月 6 日消息，据央视军事 12 月 5 日报道，在第十六届中国航展现场，全国首款“ 机器虎 ”亮相。 它搭载了 2 个 93 毫米火箭筒和 25 毫米榴弹发射器 ，兼具高机动性与强火力。 从视频可以看到，和传统的机器狗、机器狼相比，“机器虎”的尺寸非常大，直立起来已经接近人的身高。 据IT之家此前报道，第 16 届中国航展上， 中国人形机器兵也首次亮相 ，机身搭载光纤、5G、对频等通信设备，可以和同样搭载通信设备的四足、人形无人装备进行互联互通。",
+     "source": "IT之家",
+     "zh": "全国首款“机器虎”亮相中国航展，扛着两个火箭筒压迫感十足"
+    },
+    {
+     "title": "融资3.45亿美元后，最“微创”的脑机Synchron卡在引线上",
+     "link": "https://www.huxiu.com/article/4911243.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 08:09:21 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：陈茂雨 11月12日，据WIRED报道，脑机接口公司Synchron主动暂停了第二代Stentrode脑机接口在美国、澳大利亚和加拿大多中心临床试验的患者入组。 公司在声明中称，问题出在连接血管内支架电极与体内电子器件的引线（lead）性能上。目前，尚未发现相关器械安全隐患，暂停也不是美国食品药品监督管理局（FDA）的要求。 伴随试验停顿的，还有一轮组织调整：Synchron正在裁减部分员工、收缩纽约布鲁克林的业务布局，同时在圣迭戈扩建工程团队，准备升级下一代硬件平台。 有意思的是，就在11天后，脑机接口产业又迎来一条与英伟达有关的消息。 11月23日，另",
+     "source": "虎嗅",
+     "zh": "融资3.45亿美元后，最“微创”的脑机Synchron卡在引线上"
+    },
+    {
+     "title": "五年前拼命买，现在排队卖：全球CXO集体做减法",
+     "link": "https://www.huxiu.com/article/4911242.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 08:09:17 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：王路泰 全球CXO正在集体做减法。 近几年，药明康德接连出售医械测试、临床CRO/SMO与第三方检测板块。Charles River剥离CDMO，卖掉欧洲药物发现站点。Evotec两轮重组，关厂裁员。Catalent连续收缩产能。 全球CXO企业逐步告别“买资产、扩链条、全链路打包”的扩张周期，开始主动瘦身。 近五年（2022-2026）全球CXO标志性瘦身事件 （资料来源：动脉网整理，截至2026.11） 把时钟拨回五年前，行业的主流还是另一个方向：买进来、建起来、把服务链条做得越长越好。 而近年来的一连串出售、分拆和关厂事件，并不是一次偶发冲击后的反应",
+     "source": "虎嗅",
+     "zh": "五年前拼命买，现在排队卖：全球CXO集体做减法"
+    },
+    {
+     "title": "The bitter lesson for agent memory",
+     "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The bitter lesson for agent memory"
+    },
+    {
      "title": "消息称拳头游戏正开发全新 3V3 街机风格足球游戏“Project G/FLX”，采用快节奏对战机制",
      "link": "https://www.ithome.com/1/037/581.htm",
      "pubDate": "Sun, 06 Dec 2026 00:06:07 GMT",
@@ -1770,22 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "Hello Games 确认游戏新作《无火之光》仍在积极开发，暂无实机演示与发售日期"
     },
     {
-     "title": "我国轻型双模态战斗机 LDMF 模型中国航展首秀：有人、无人双构型，为枭龙的下一代多用途版本",
-     "link": "https://www.ithome.com/1/037/576.htm",
-     "pubDate": "Sat, 05 Dec 2026 23:42:16 GMT",
-     "summary": "IT之家 12 月 6 日消息，有网友日前晒图，在中国航展发现了一款“轻型双模态战斗机（LDMF）”的模型，引发网络热议。 12 月 5 日，中国航空工业集团发文，宣布认领这款战斗机。据介绍，轻型双模态战斗机采用双构型设计， 具有“有人版”和“无人版”两种模式，为枭龙飞机的下一代多用途版本 ，满足未来空空、空面多用途作战需求。 IT之家查询中国航空工业集团官网了解到，枭龙飞机（原名超七飞机）是针对二十一世纪空中作战环境，由中国和巴基斯坦共同投资，中航工业成都飞机设计研究所、中航工业成都飞机工业集团公司、中航技进出口有限责任公司等单位研制，巴基斯坦空军参与开发的 第三代全天候、单发、先进多用途轻",
-     "source": "IT之家",
-     "zh": "我国轻型双模态战斗机 LDMF 模型中国航展首秀：有人、无人双构型，为枭龙的下一代多用途版本"
-    },
-    {
-     "title": "OneRugged 发布 EM-IS19N 三防 Windows 平板：搭英特尔 N150 处理器，支持 5G 网络",
-     "link": "https://www.ithome.com/1/037/575.htm",
-     "pubDate": "Sat, 05 Dec 2026 23:39:07 GMT",
-     "summary": "IT之家 12 月 6 日消息，制造商 OneRugged 宣布推出一款型号为 EM-IS19N 的三防 Windows 平板，该机配备了入门级英特尔“Twin Lake”处理器和 8GB RAM，主要面向企业环境。 该机符合 IP67 标准、通过 MIL-STD-810H 认证，整体重达 930 克，厚度 12.7 毫米。平板正面配备一块 10.1 英寸 1920x1200 分辨率 60Hz IPS LCD 面板（兼容 MPP702 手写笔，具备 4096 级压力感应），匹配 1300 万像素后置摄像头和 500 万像素前置摄像头。 该机配备了四核英特尔 N150 处理器和 8GB RAM，",
-     "source": "IT之家",
-     "zh": "OneRugged 发布 EM-IS19N 三防 Windows 平板：搭英特尔 N150 处理器，支持 5G 网络"
-    },
-    {
      "title": "池州把长江用成了一条传送带：只往外送石头，不往里带订单",
      "link": "https://www.huxiu.com/article/4911239.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 07:33:19 +0800",
@@ -1810,12 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "这座城把铜炼到世界第一，加工费归零，上半年固投也降了三成"
     },
     {
-     "title": "具身公司的桌子要被掀翻了",
-     "link": "https://www.huxiu.com/article/4910294.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 07:02:12 +0800",
-     "summary": "出品｜虎嗅科技组 作者｜易玉琴 编辑｜苗正卿 头图｜视觉中国 &ldquo;凛冬将至。&rdquo; 11月9日，在美国机器人学习大会（CoRL）上，英伟达机器人研究负责人Jim Fan调侃道。 他借用心理学中的&ldquo;悲伤五阶段&rdquo;，形容机器人研究者面对GPT-6 Astra时的心态变化：从否认、愤怒，到讨价还价、沮丧，最后接受现实。 玩笑背后，是具身智能行业真实的焦虑。今年9月，Astra展现出直接操控机器人的能力，打乱了具身智能行业原有的技术节奏。 而就在Jim Fan发表演讲的同一天，Anthropic又给行业带来了一点震撼。 其最新发布的Claude Fable 5.",
-     "source": "虎嗅",
-     "zh": "具身公司的桌子要被掀翻了"
+     "title": "Secret Elliptic Curveballs",
+     "link": "https://www.netmeister.org/blog/curveballs.html",
+     "pubDate": "Sat, 05 Dec 2026 23:29:00 +0000",
+     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Secret Elliptic Curveballs"
     },
     {
      "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
@@ -1826,18 +1866,10 @@ window.INDUSTRY_DATA = {
      "zh": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)"
     },
     {
-     "title": "合肥都市圈 1.75 万亿，合肥一个市就占了 1.42 万亿",
-     "link": "https://www.huxiu.com/article/4911236.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 06:41:22 +0800",
-     "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官，原文标题：《合肥都市圈 1.75 万亿，合肥一个市就占了 1.42 万亿》 栏目说明“城市产业资本观察”每期看一座城市或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 一个工厂，一半在合肥，一半在淮南。 蔚来电驱动二期在新桥机场旁边，厂房横跨市界，一侧在合肥经开区，一侧在淮南寿县，墙正好压在市界上。这个项目总投资51.6亿元，已经建成投产。用地大到规划范围越过了合肥市域：淮南那边把建设用地调整出来，政务服务交给合肥对接，免得一家企业跑两个衙门。 收益怎么算，两地签了字：GDP、投资等发展收益，以及",
-     "source": "虎嗅",
-     "zh": "合肥都市圈 1.75 万亿，合肥一个市就占了 1.42 万亿"
-    },
-    {
      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
      "pubDate": "Sat, 05 Dec 2026 22:28:18 +0000",
-     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 7 # Comments: 4",
+     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 9 # Comments: 4",
      "source": "Hacker News",
      "zh": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models"
     },
@@ -1845,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
      "link": "https://d20bench.com",
      "pubDate": "Sat, 05 Dec 2026 21:38:56 +0000",
-     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 8 # Comments: 1",
+     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 11 # Comments: 1",
      "source": "Hacker News",
      "zh": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
     },
@@ -1853,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "RSS Still Works",
      "link": "https://toolbox.rss.here.now/",
      "pubDate": "Sat, 05 Dec 2026 21:37:19 +0000",
-     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 189 # Comments: 79",
+     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 195 # Comments: 81",
      "source": "Hacker News",
      "zh": "RSS Still Works"
     },
@@ -1866,28 +1898,12 @@ window.INDUSTRY_DATA = {
      "zh": "Royal Society Publishing Photography Competition Finalists 2026"
     },
     {
-     "title": "OpenBridge, a modern standard for industrial UIs",
-     "link": "https://www.openbridge.no",
-     "pubDate": "Sat, 05 Dec 2026 21:31:51 +0000",
-     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 128 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "OpenBridge, a modern standard for industrial UIs"
-    },
-    {
      "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
      "link": "https://www.techmeme.com/261205/p14#a261205p14",
      "pubDate": "Sat, 05 Dec 2026 16:30:00 -0500",
      "summary": "The Information : Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew &nbsp; &mdash;&nbsp; Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company l",
      "source": "Techmeme",
      "zh": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)"
-    },
-    {
-     "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-     "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-     "pubDate": "Sat, 05 Dec 2026 21:20:56 +0000",
-     "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 125 # Comments: 37",
-     "source": "Hacker News",
-     "zh": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors"
     },
     {
      "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -1978,6 +1994,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "10 fun tiny gadgets you've probably never heard of",
+     "link": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
+     "pubDate": "Sun, 06 Dec 2026 00:15:00 +0000",
+     "summary": "Tiny tech is great for saving space, and it's amazing what companies can pack into such small packages.",
+     "source": "Engadget",
+     "zh": "10 fun tiny gadgets you've probably never heard of"
+    },
+    {
+     "title": "Instagram is rolling out a recommendation-free feed for US teens",
+     "link": "https://www.gsmarena.com/instagram_is_rolling_out_a_recommendationfree_feed_for_us_teens-news-75789.php",
+     "pubDate": "Sun, 06 Dec 2026 01:08:02 +0100",
+     "summary": "Instagram brought back its chronological Following feed in 2022, showing only posts from accounts you follow with the newest first, but there was no way to make it the default, so you'd still land on the algorithm-based Home feed every time you opened the app. Now US teens are getting a version of i",
+     "source": "GSMArena",
+     "zh": "Instagram is rolling out a recommendation-free feed for US teens"
+    },
+    {
      "title": "What is a solar inverter and how does it work?",
      "link": "https://www.engadget.com/2332825/what-is-solar-inverter-how-works/",
      "pubDate": "Sun, 06 Dec 2026 00:00:00 +0000",
@@ -2016,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "There's a lot to like about One UI, including its sleek interface and exclusive features, but there are still some pain points Samsung should address.",
      "source": "Engadget",
      "zh": "Here's where Samsung's One UI still has room to improve"
-    },
-    {
-     "title": "15 iMessage settings you might want to disable",
-     "link": "https://www.engadget.com/2332448/imessage-iphone-settings-might-want-to-disable/",
-     "pubDate": "Sat, 05 Dec 2026 22:15:00 +0000",
-     "summary": "iMessage offers lots of options that aren't ideal by default. Make messaging more private, less annoying and smoother by tweaking a few.",
-     "source": "Engadget",
-     "zh": "15 iMessage settings you might want to disable"
     },
     {
      "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
@@ -2202,14 +2226,6 @@ window.INDUSTRY_DATA = {
      "zh": "Google just changed how Android 18 will be released, and here’s the full timeline"
     },
     {
-     "title": "Deal: the Galaxy S26 Ultra is £460 off and Samsung UK is offering £200 cashback",
-     "link": "https://www.gsmarena.com/deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784.php",
-     "pubDate": "Sat, 05 Dec 2026 07:07:02 +0100",
-     "summary": "The Samsung Galaxy S26 Ultra got a great discount at the start of Amazon UK’s Black Friday week – £490 off the 512GB model. Unfortunately, stock ran out pretty quickly. Now, the Ultra has been restocked and Amazon and Samsung have an even better offer. Samsung Galaxy S26 Ultra First, the 256GB model",
-     "source": "GSMArena",
-     "zh": "Deal: the Galaxy S26 Ultra is £460 off and Samsung UK is offering £200 cashback"
-    },
-    {
      "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
      "link": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
      "pubDate": "Sat, 05 Dec 2026 01:00:00 +0000",
@@ -2314,6 +2330,14 @@ window.INDUSTRY_DATA = {
      "zh": "“算力金属”爆发！磷化铟需求旺盛 价格大涨350%"
     },
     {
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
      "title": "珠海航展开幕在即 多家A股公司参展",
      "link": "https://stock.eastmoney.com/news/11134,202612053948458734.html",
      "pubDate": "Sun, 06 Dec 2026 05:52:00 +0800",
@@ -2354,6 +2378,14 @@ window.INDUSTRY_DATA = {
      "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
     },
     {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
      "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
      "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
@@ -2386,6 +2418,14 @@ window.INDUSTRY_DATA = {
      "zh": "SA Asks: What are the most attractive biotech stocks right now?"
     },
     {
+     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 19:00:00 GMT",
+     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+     "source": "MarketWatch",
+     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
+    },
+    {
      "title": "Top energy decliners in November as lower oil prices weigh",
      "link": "https://seekingalpha.com/news/4678788-top-energy-decliners-in-november-as-lower-oil-prices-weigh?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 13:05:37 -0500",
@@ -2394,12 +2434,36 @@ window.INDUSTRY_DATA = {
      "zh": "Top energy decliners in November as lower oil prices weigh"
     },
     {
+     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 18:00:00 GMT",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "source": "MarketWatch",
+     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
+    },
+    {
      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
      "pubDate": "Sat, 05 Dec 2026 16:58:33 GMT",
      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
      "source": "CNBC",
      "zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:30:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
+    {
+     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:16:00 GMT",
+     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+     "source": "MarketWatch",
+     "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
     },
     {
      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
@@ -2416,54 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
      "source": "CNBC",
      "zh": "Trump names Michael Waltz as White House press secretary"
-    },
-    {
-     "title": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量",
-     "link": "http://www.eeo.com.cn/2026/1205/1114836.shtml",
-     "pubDate": "Sat, 05 Dec 2026 22:52:14 +0800",
-     "summary": "这周末的广州，一半人在周杰伦演唱会，一半人在孙燕姿演唱会！有人说这是“报复性看演出”。我更愿意说，这背后是广州的一种城市能力。 《2025广东省演出市场发展报告》显示：2025年广东省大型营业性演出票房38.53亿元，场次和票房双双位列全国第一。今年更热。仅天河一地，截至10月初已落地大型演出49场，观演人数192万人，门票收入超15亿元，带动关联消费超105亿元。 据测算，演出对关联消费的带动系数已达1:6.85...",
-     "source": "经济观察网",
-     "zh": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量"
-    },
-    {
-     "title": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%",
-     "link": "http://www.eeo.com.cn/2026/1205/1114824.shtml",
-     "pubDate": "Sat, 05 Dec 2026 22:26:11 +0800",
-     "summary": "12月5日，据21财经雷达，比特币日内持续暴跌，晚间突然短线跳水，击穿4.2万美元关口，截至北京时间20:55，跌幅扩大至20.22%，日内跌超1万美元，最新报4.14万美元/枚，近90天累计跌近50%，年内累计跌超52%。比特币价格曾在2025年10月创下12.6万美元的历史高点。 加密货币其他主要币种集体大跌，ETH、SOL、ZEC等跌超18%。最近24小时，加密货币市场超56万人爆仓，爆仓金额高达41.74亿美元。",
-     "source": "经济观察网",
-     "zh": "比特币暴跌20%击穿4.2万美元，年内累计跌超52%"
-    },
-    {
-     "title": "车企“抢跑”L3",
-     "link": "http://www.eeo.com.cn/2026/1205/1114816.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:49:11 +0800",
-     "summary": "对于消费者而言，现在买一台具备L3架构的新车，等于买的是一张尚未定价的“L3期权”，其功能解锁时间、解锁范围，以及连带的保险理赔、事故权责等问题，也还没有定论。",
-     "source": "经济观察网",
-     "zh": "车企“抢跑”L3"
-    },
-    {
-     "title": "专访汇川吉少俊：大吨位工程机械电动化，不能只靠换大电池",
-     "link": "http://www.eeo.com.cn/2026/1205/1114815.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:48:55 +0800",
-     "summary": "随着AI技术向工业领域渗透，“无人驾驶”成为工程机械智能化的热议方向。但在吉少俊看来，无人驾驶只是AI应用的分支之一，对于强生产属性的工程机械而言，AI的核心价值首先要回归作业效率与运营安全的本质。",
-     "source": "经济观察网",
-     "zh": "专访汇川吉少俊：大吨位工程机械电动化，不能只靠换大电池"
-    },
-    {
-     "title": "纳芯微王升杨：物理AI落地带来更多机会，但公司不会降低汽车业务投入",
-     "link": "http://www.eeo.com.cn/2026/1205/1114814.shtml",
-     "pubDate": "Sat, 05 Dec 2026 21:48:41 +0800",
-     "summary": "王升杨表示，纳芯微坚持继续把半数以上研发资源投向汽车，理由是这个行业的结构性机会没有改变，智能化升级后单车模拟及混合信号芯片价值量可达三四千元人民币，对应全球近4000亿元市场。",
-     "source": "经济观察网",
-     "zh": "纳芯微王升杨：物理AI落地带来更多机会，但公司不会降低汽车业务投入"
-    },
-    {
-     "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
-     "link": "https://wallstreetcn.com/articles/3787439",
-     "pubDate": "Sat, 05 Dec 2026 20:11:09 +0800",
-     "summary": "日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。 朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。 作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。",
-     "source": "华尔街见闻",
-     "zh": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑"
     }
    ]
   },

@@ -1866,6 +1866,14 @@ window.INDUSTRY_DATA = {
      "zh": "威世智收购桌游定制平台 Hero Forge，未来有望直接推出《龙与地下城》官方微缩游戏模型"
     },
     {
+     "title": "《仙剑奇侠传四：重制》游戏硬件配置要求曝光，最低需 RTX 2060 SUPER 显卡",
+     "link": "https://www.ithome.com/1/037/602.htm",
+     "pubDate": "Sun, 06 Dec 2026 01:50:43 GMT",
+     "summary": "IT之家 12 月 6 日消息，方块游戏 12 月 5 日宣布 《仙剑奇侠传四：重制》PC 国区中文版定档 2027 年 5 月 28 日发售 ，标准数字版售价 198 元，精装收藏版 198 元，豪华收藏版 560 元。 根据博主“玩事大集”晒出的开箱视频，游戏包装盒上印出了《仙剑奇侠传四：重制》的具体软硬件配置要求： 运行环境 最低配置 推荐配置 处理器 Intel Core i5-8400 AMD Ryzen 5 1600 Intel Core i7-9700 AMD Ryzen 5 5500 内存 12 GB RAM 16 GB RAM 显卡 NVIDIA RTX 2060 SUPER",
+     "source": "IT之家",
+     "zh": "《仙剑奇侠传四：重制》游戏硬件配置要求曝光，最低需 RTX 2060 SUPER 显卡"
+    },
+    {
      "title": "Temu 美国全托管核价被压到成本线，两人小组的排期该怎么重排？",
      "link": "https://www.baijing.cn/question/639191",
      "pubDate": "Sun, 06 Dec 2026 01:47:13 +0000",

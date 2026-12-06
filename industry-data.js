@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 09:03:20",
+ "generated_at": "2026/12/6 09:11:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1802,6 +1802,22 @@ window.INDUSTRY_DATA = {
      "zh": "德国网络托管服务商 webgo 遭黑客网络攻击，部分域名信息、企业增值税识别号码泄露"
     },
     {
+     "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+     "link": "https://github.com/ActionRetro/nugget-linux",
+     "pubDate": "Sun, 06 Dec 2026 00:37:45 +0000",
+     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Linux 7.3 on a stock 4 MB Macintosh Plus"
+    },
+    {
+     "title": "Streaming Gemma 4 directly to WebGPU and use the phone as a remote over WebRTC",
+     "link": "https://qichat.ai/",
+     "pubDate": "Sun, 06 Dec 2026 00:14:32 +0000",
+     "summary": "Article URL: https://qichat.ai/ Comments URL: https://news.ycombinator.com/item?id=50779485 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Streaming Gemma 4 directly to WebGPU and use the phone as a remote over WebRTC"
+    },
+    {
      "title": "融资3.45亿美元后，最“微创”的脑机Synchron卡在引线上",
      "link": "https://www.huxiu.com/article/4911243.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 08:09:21 +0800",
@@ -1818,12 +1834,28 @@ window.INDUSTRY_DATA = {
      "zh": "五年前拼命买，现在排队卖：全球CXO集体做减法"
     },
     {
+     "title": "The bitter lesson for agent memory",
+     "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+     "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 49 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "The bitter lesson for agent memory"
+    },
+    {
      "title": "OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
      "link": "https://www.huxiu.com/article/4911241.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 07:50:02 +0800",
      "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁》 刚刚过去的48小时，加密货币市场经历了近年来最惊心动魄的一场「大逃杀」。 从周二收盘时的近5.96万美元，周六早间一度闪崩至4万美元，全网爆仓金额飙升至数十亿美元。 加密货币大幅波动并不罕见，但这次的导火索却不太一样是来自AI实验室的一则传闻：最前沿的AI模型，可能已经找到了破解互联网底层加密技术的漏洞。 就在市场情绪濒临崩溃之际，刚刚，「死对头」OpenAI与Anthropic罕见发布了关于密码学的联合声明。 联合声明中提到，",
      "source": "虎嗅",
      "zh": "OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁"
+    },
+    {
+     "title": "What one pharmacy owner taught me that 2,400 cold emails couldn't",
+     "link": "https://markuprx.com/blog/markuprx-postmortem",
+     "pubDate": "Sat, 05 Dec 2026 23:49:50 +0000",
+     "summary": "Article URL: https://markuprx.com/blog/markuprx-postmortem Comments URL: https://news.ycombinator.com/item?id=50779290 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "What one pharmacy owner taught me that 2,400 cold emails couldn't"
     },
     {
      "title": "池州把长江用成了一条传送带：只往外送石头，不往里带订单",
@@ -1850,12 +1882,28 @@ window.INDUSTRY_DATA = {
      "zh": "这座城把铜炼到世界第一，加工费归零，上半年固投也降了三成"
     },
     {
+     "title": "Secret Elliptic Curveballs",
+     "link": "https://www.netmeister.org/blog/curveballs.html",
+     "pubDate": "Sat, 05 Dec 2026 23:29:00 +0000",
+     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 14 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Secret Elliptic Curveballs"
+    },
+    {
      "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
      "link": "https://www.techmeme.com/261205/p15#a261205p15",
      "pubDate": "Sat, 05 Dec 2026 17:55:00 -0500",
      "summary": "Bloomberg : Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &nbsp; &mdash;&nbsp; After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest ",
      "source": "Techmeme",
      "zh": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)"
+    },
+    {
+     "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+     "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+     "pubDate": "Sat, 05 Dec 2026 22:28:18 +0000",
+     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 20 # Comments: 14",
+     "source": "Hacker News",
+     "zh": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models"
     },
     {
      "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
@@ -1936,54 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。比特币的核心开发者们已经将转向后量子签名作为优先事项，将 2027 年 1 月底设为提交提案草案的期限。",
      "source": "Solidot",
      "zh": "比特币币值跌至 4.1 万美元左右"
-    },
-    {
-     "title": "天问二号完成首次小行星采样",
-     "link": "https://www.solidot.org/story?sid=86087",
-     "pubDate": "Sat, 05 Dec 2026 21:30:48 +0800",
-     "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年 7 月 1 日与小行星交会。在 2027 年 4 月启程返回地球前，天问二号将继续实施采样和科学探测。",
-     "source": "Solidot",
-     "zh": "天问二号完成首次小行星采样"
-    },
-    {
-     "title": "加州居民有权要求与大公司的真人客服对话",
-     "link": "https://www.solidot.org/story?sid=86086",
-     "pubDate": "Sat, 05 Dec 2026 21:13:29 +0800",
-     "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。法律规定对首次违规行为最高可处以 5000 美元罚款，此后每次违规最高可处以 1 万美元罚款。该法案由众议员 R",
-     "source": "Solidot",
-     "zh": "加州居民有权要求与大公司的真人客服对话"
-    },
-    {
-     "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-     "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-     "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
-     "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-     "source": "WIRED",
-     "zh": "Vagueposting Is Fueling AI-Related Encryption Panic"
-    },
-    {
-     "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
-     "link": "https://www.solidot.org/story?sid=86085",
-     "pubDate": "Sat, 05 Dec 2026 20:52:41 +0800",
-     "summary": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。网站运营者也应自检其使用的证书链，如果使用 ECC P-256 需联系 CA 机构或托管服务提供商进行更换。Google 还建议将服务器密钥从 ECDSA P-256 迁移到其它算法，鼓励采用混合式 ML-KEM 密钥协商机制 X25519MLKEM",
-     "source": "Solidot",
-     "zh": "椭圆曲线加密标准 ECC P-256 确认存在弱点"
-    },
-    {
-     "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-     "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:40 +0000",
-     "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-     "source": "Ars Technica",
-     "zh": "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
-    },
-    {
-     "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
-     "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:00 +0000",
-     "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
-     "source": "WIRED",
-     "zh": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How long do solar batteries usually last?",
+     "link": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+     "pubDate": "Sun, 06 Dec 2026 01:00:00 +0000",
+     "summary": "How many years can you really expect from a solar battery? Get the lowdown on lifespan, warranties and the signs it's time for a replacement.",
+     "source": "Engadget",
+     "zh": "How long do solar batteries usually last?"
+    },
     {
      "title": "Common problems with Fitbit devices and how to fix them",
      "link": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
@@ -2040,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "If you're using a Mac and need to do some basic image editing, it's likely that you can accomplish it right in the Preview app.",
      "source": "Engadget",
      "zh": "How to resize and annotate an image on Mac Preview"
-    },
-    {
-     "title": "Clear cache vs. clear storage on Android: What's the difference?",
-     "link": "https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/",
-     "pubDate": "Sat, 05 Dec 2026 23:30:00 +0000",
-     "summary": "You can clear data for Android apps in two different ways, but be sure you understand what you're erasing before you do.",
-     "source": "Engadget",
-     "zh": "Clear cache vs. clear storage on Android: What's the difference?"
     },
     {
      "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture",
@@ -2242,54 +2242,6 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "5艘油轮发生爆炸！霍尔木兹海峡最新消息→",
-     "link": "https://finance.eastmoney.com/news/11233,202612063948483618.html",
-     "pubDate": "Sun, 06 Dec 2026 08:36:14 +0800",
-     "summary": "伊朗伊斯兰革命卫队海军当地时间5日发表声明说，5艘“违规”油轮当天傍晚在霍尔木兹海峡东部海域发生爆炸并起火。 声明说，这些油轮关闭定位系统，试图夜间经霍尔木兹海峡南部未经授权的航线秘密运出原油，在该海峡东部海域以船对船方式向超级油轮转运原油时发生爆炸并起火。 声明警告说，关闭定位系统、选择未经授权的航线以及秘密转运货物等行为无法保证船只安全通行。无视航行警告和安全规定可能使船东资产、石油货物及船员生命面临严重风险。 美战机在霍尔木兹海峡附近坠毁 据美国《华尔街日报》当地时间4日报道，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。美国总统特朗普当天表示，坠机原因尚",
-     "source": "东方财富股票",
-     "zh": "5艘油轮发生爆炸！霍尔木兹海峡最新消息→"
-    },
-    {
-     "title": "山西13个部门下发通知 全面提升基层应急通信保障能力",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948483795.html",
-     "pubDate": "Sun, 06 Dec 2026 08:35:00 +0800",
-     "summary": "据山西经济日报，近日，省 通信 管理局、省发展改革委、省应急管理厅、省消防救援总队等13个部门联合印发《关于提升我省基层应急 通信 保障能力的通知》，着力筑牢全省基层应急 通信 “生命线、指挥线、保障线”。《通知》明确，到2027年，全省基层“空天地”一体化网络保障能力显著提升，灾害风险地区基层保底通信手段预置实现全覆盖，多方应急通信需求得到有效满足。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "山西13个部门下发通知 全面提升基层应急通信保障能力"
-    },
-    {
-     "title": "防止AI自己破解加密：Anthropic与OpenAI承诺2027年上半年底前完成后量子密码学迁移",
-     "link": "https://stock.eastmoney.com/news/1611,202612063948484063.html",
-     "pubDate": "Sun, 06 Dec 2026 08:34:29 +0800",
-     "summary": "Anthropic (ANT.US)与OpenAI周六表示，为应对当前互联网安全标准中新发现的漏洞，两家公司将加速把各自系统迁移至后量子密码学(post-quantum cryptography)标准，目标是在2027年上半年结束前完成。 两家公司在一份联合声明中表示，其研究人员近几个月发现了保护互联网的加密技术中存在的“弱点”。尽管这些漏洞不会对公众构成即时威胁，但两家公司称，已向美国政府报告相关发现，并不会公开披露细节。 “两家公司也正在加强围绕商业及内部模型的防护措施，以防止这些模型被用于协助开发针对广泛使用的加密技术的新攻击，”声明表示。 上述声明发布前，包括 亚马逊 、Cloudfl",
-     "source": "东方财富股票",
-     "zh": "防止AI自己破解加密：Anthropic与OpenAI承诺2027年上半年底前完成后量子密码学迁移"
-    },
-    {
-     "title": "华人女子买了头等舱，坐定后被美航要求给白人乘客让座，工作人员甚至扬言报警",
-     "link": "https://finance.eastmoney.com/news/1373,202612063948483434.html",
-     "pubDate": "Sun, 06 Dec 2026 08:24:15 +0800",
-     "summary": "一名20多岁的年轻华人女性上周搭乘 美国航空 从纽约飞往芝加哥的班机，登机入座后竟被要求从头等舱降至经济舱，将座位让给白人乘客，工作人员甚至扬言报警。 美国《世界日报》通过社交媒体联系上这名华人女子Cindy。她4日表示，事发当时有两名白人男性乘客的头等舱座椅故障，航空公司却要求她与另一名印度裔男性乘客降舱让座。她并透露，美航事后并未主动退还票价差额，直到她联系该公司客户关系部门后，才获得差额退款。截至目前， 美航仍未向她道歉，除退还票价差额外，仅提供300美元旅行抵用金作为补偿。 Cindy表示，她于11月27日搭乘美航从纽约肯尼迪国际 机场 飞往芝加哥奥黑尔国际 机场 的班机。由于携带宠物",
-     "source": "东方财富股票",
-     "zh": "华人女子买了头等舱，坐定后被美航要求给白人乘客让座，工作人员甚至扬言报警"
-    },
-    {
-     "title": "马斯克将花费400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948482871.html",
-     "pubDate": "Sun, 06 Dec 2026 08:23:21 +0800",
-     "summary": "据了解，美国企业家马斯克旗下 半导体 制造项目Terafab方面正在接洽 阿斯麦 ，洽购最多约100台极紫外（EUV） 光刻机 。按每台约4亿美元估算，潜在订单规模高达 400亿美元 。若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一。 Terafab是马斯克旗下 特斯拉 与 SpaceX 推进的大型 半导体 制造项目，旨在建设超大规模芯片工厂，支撑自动驾驶、Optimus 机器人 以及太空轨道算力需求，该项目目前仍处于创立早期阶段，最终目标是把AI算力年产能提升至 1太瓦（TW） ，并计划将掩模版制作、光刻、 先进封装 与测试等环节整合在同一体系中，试图把芯片设计周期从数月缩短至几",
-     "source": "东方财富股票",
-     "zh": "马斯克将花费400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一"
-    },
-    {
-     "title": "6名以色列团结党议员将加入正直党",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948483370.html",
-     "pubDate": "Sun, 06 Dec 2026 08:19:28 +0800",
-     "summary": "当地时间12月5日晚，以色列正直党发表声明说，团结党6名议员已商定，打算尽快加入正直党，并与受命组建新政府的以色列正直党领导人埃森科特一道行动。届时，正直党在议会中的席位将由21席增至27席，与看守政府总理内塔尼亚胡领导的利库德集团在议会中的席位数持平。 正直党领导人埃森科特当晚在社交媒体发文，对6位团结党议员的加入表示欢迎。他说，“我们将携手实现选民所选择的变革。” 据以色列方面2日消息，埃森科特牵头的四党联盟成员、团结党领导人贝内特表态意图阻止新政府的组建，成为埃森科特组阁的“重大阻碍”。团结党6名议员3日发表联合声明表示，将继续单独同埃森科特进行组阁谈判，组建由埃森科特领导的政府。团结党",
-     "source": "东方财富股票",
-     "zh": "6名以色列团结党议员将加入正直党"
-    },
-    {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
      "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
@@ -2434,6 +2386,14 @@ window.INDUSTRY_DATA = {
      "zh": "Trump names Michael Waltz as White House press secretary"
     },
     {
+     "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
+     "link": "https://wallstreetcn.com/articles/3787439",
+     "pubDate": "Sat, 05 Dec 2026 20:11:09 +0800",
+     "summary": "日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。 朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。 作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。",
+     "source": "华尔街见闻",
+     "zh": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑"
+    },
+    {
      "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
      "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
      "pubDate": "Sat, 05 Dec 2026 12:00:09 GMT",
@@ -2450,12 +2410,52 @@ window.INDUSTRY_DATA = {
      "zh": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
     },
     {
+     "title": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统",
+     "link": "https://wallstreetcn.com/articles/3787436",
+     "pubDate": "Sat, 05 Dec 2026 19:54:06 +0800",
+     "summary": "12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。 知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。 消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈",
+     "source": "华尔街见闻",
+     "zh": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统"
+    },
+    {
+     "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
+     "link": "https://wallstreetcn.com/articles/3787435",
+     "pubDate": "Sat, 05 Dec 2026 19:23:39 +0800",
+     "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创\"跑赢大盘\"评级。 DeepSeek+华为：推理效率提升1.85倍 据伯恩斯坦测算，DeepSeek在华为昇腾95",
+     "source": "华尔街见闻",
+     "zh": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
+    },
+    {
+     "title": "明年，超万亿美元“股东解禁”冲击美股",
+     "link": "https://wallstreetcn.com/articles/3787434",
+     "pubDate": "Sat, 05 Dec 2026 18:53:00 +0800",
+     "summary": "随着Anthropic和SpaceX相继完成史上规模最大的IPO，美国股市正面临一场前所未有的股票供给压力测试。明年6月前后，仅这两家公司解禁的股份市值就将超过1.25万亿美元，叠加科技巨头集体从回购转向增发，美股供需格局正在发生结构性转变。 据《华尔街日报》5日报道，资管机构GMO和Acadian Asset Management的分析人士已就此发出警示。历史数据显示，IPO超额供给每增加1个百分点，未来一年的市场回报率平均下滑约4%。 股票供给的扩张并非仅来自IPO本身。以\"七巨头\"为代表的大型科技公司，过去12个月已从净回购转为净增发，合计净发行股票逾2750亿美元。这一翻转，正在从需求",
+     "source": "华尔街见闻",
+     "zh": "明年，超万亿美元“股东解禁”冲击美股"
+    },
+    {
+     "title": "风向变了！全球养老金巨头正在加速撤离美国资产",
+     "link": "https://wallstreetcn.com/articles/3787433",
+     "pubDate": "Sat, 05 Dec 2026 18:11:16 +0800",
+     "summary": "全球大型养老金计划正开始减持美国资产。据英国《金融时报》5日报道，Create-Research与欧洲最大资产管理公司Amundi联合发布的最新报告， 约四分之三的受访养老金机构已将最多10%的资产从美国市场转出，转向欧洲和新兴市场。 这一轮调仓的直接触发因素，是特朗普政府第二任期的内外政策、美国财政状况恶化，以及美股高度集中于少数科技巨头所带来的风险。长期以来，全球养老金约70%的资产配置在美国市场，投资者愿意为美元资产支付溢价，前提是相信美国经济将持续跑赢全球。 Amundi Asset Management首席投资官Vincent Mortier表示，即便美国中期选举结束，“到目前为止，",
+     "source": "华尔街见闻",
+     "zh": "风向变了！全球养老金巨头正在加速撤离美国资产"
+    },
+    {
      "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
      "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
      "pubDate": "Sat, 05 Dec 2026 09:50:43 GMT",
      "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
      "source": "Financial Times",
      "zh": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’"
+    },
+    {
+     "title": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
+     "link": "https://wallstreetcn.com/articles/3787432",
+     "pubDate": "Sat, 05 Dec 2026 17:31:52 +0800",
+     "summary": "日本央行行长植田和男本周的讲话被市场解读为12月加息的明确信号，但日元并未因此止跌。美元兑日元本周突破160，并快速升至161，迫使日本财务大臣片山皋月与美国财政部长贝森特在周四举行线上会谈。 野村在12月5日发布的日元周报中判断，美方似乎已为日本财务省单独干预汇市开了绿灯，但在当前时点，美方再次以联合干预形式支持日本的可能性较低。 会谈后，片山皋月表示，日美双方“对汇率问题有着相同的认识”，并称将“对偏离基本面的走势采取果断行动”。这一表态未能扭转美元兑日元的强势，汇价仍站在161上方，市场正在测试日本当局的干预意愿。 野村维持日本央行12月加息25个基点的预测，并预计2027年3月再加息一",
+     "source": "华尔街见闻",
+     "zh": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市"
     },
     {
      "title": "Suffer more to savour more",

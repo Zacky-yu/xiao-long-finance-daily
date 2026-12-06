@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 20:11:44",
+ "generated_at": "2026/12/6 20:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -321,6 +321,14 @@
      "zh": "Teaching Robots to Read the Room"
     },
     {
+     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
+     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
+     "source": "SemiAnalysis",
+     "zh": "No Red Flags: Jensen Is Back, But Things Have Changed"
+    },
+    {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
      "pubDate": "Fri, 04 Dec 2026 18:00:59 +0000",
@@ -449,6 +457,14 @@
      "zh": "芯片行业周回顾"
     },
     {
+     "title": "The Everything Store Now Sells Annapurna Silicon",
+     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
+     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
+     "source": "SemiAnalysis",
+     "zh": "The Everything Store Now Sells Annapurna Silicon"
+    },
+    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -479,22 +495,6 @@
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
-    },
-    {
-     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
-     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
-     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
-     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
-     "source": "SemiWiki",
-     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
-    },
-    {
-     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
-     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
-     "pubDate": "Thu, 03 Dec 2026 14:00:15 +0000",
-     "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
-     "source": "SemiWiki",
-     "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
     }
    ]
   },
@@ -1353,14 +1353,6 @@
      "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
     },
     {
-     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
-     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
-    },
-    {
      "title": "Sols 5091-5096: The Little Camera That Could",
      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
      "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
@@ -1383,14 +1375,6 @@
      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
-    },
-    {
-     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
-     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
     },
     {
      "title": "Artemis III Crew Inspects Orion",
@@ -1449,14 +1433,6 @@
      "zh": "ICON is Producing and Selling Simulated Moon Dust"
     },
     {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
-    },
-    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1505,28 +1481,36 @@
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
-     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
-     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
-    },
-    {
-     "title": "Latitude advances Zephyr second stage from factory to test stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
-     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Latitude advances Zephyr second stage from factory to test stand"
-    },
-    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
+    },
+    {
+     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
+     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
+     "source": "SpaceNews",
+     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
+    },
+    {
+     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
+     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
+     "source": "Spaceflight Now",
+     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
+    },
+    {
+     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
+     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
+     "source": "SpaceNews",
+     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     }
    ]
   },
@@ -1745,6 +1729,22 @@
    "total": 18,
    "items": [
     {
+     "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+     "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+     "pubDate": "Sun, 06 Dec 2026 12:15:42 +0000",
+     "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+     "source": "Ars Technica",
+     "zh": "Steam's canceled Next Fest leaves indie developers scrambling to survive"
+    },
+    {
+     "title": "月亮被撞飞了一块？中国探测器飞了10亿公里，刚刚把它抓住了",
+     "link": "https://www.huxiu.com/article/4911333.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 20:09:29 +0800",
+     "summary": "本文来自微信公众号： 果壳 ，作者：Steed，原文标题：《月亮被撞飞了一块？中国探测器飞了10亿公里，刚刚把它抓住了！》 2026年12月5日，中国探测器天问二号轻轻碰了一下小行星2016 HO₃的表面，带走一点碎石，随即抬身离开。这是中国第一次从小行星上采到样品。 这颗小行星只有几十米长，比一栋居民楼大不了多少，是人类迄今采过样的最小天体。为了碰它这一下，天问二号飞了约10亿千米，到了跟前又转悠了小半年才下手。 它值得这么大费周章，因为它可能是月亮被撞飞的一块碎片。科学家为此争了好几年，谁也说服不了谁，能拍板的证据就在刚采到的这点碎石里。 天问二号探测器的等比例模型，出现在今年的珠海航展上",
+     "source": "虎嗅",
+     "zh": "月亮被撞飞了一块？中国探测器飞了10亿公里，刚刚把它抓住了"
+    },
+    {
      "title": "原子核裂开（核衰变）的方式，简直是五花八门",
      "link": "https://www.huxiu.com/article/4911332.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 20:06:25 +0800",
@@ -1769,12 +1769,28 @@
      "zh": "Tidal Is Building a Safe Haven From AI Music Slop"
     },
     {
-     "title": "时尚行业的低收入就是它的游戏规则",
+     "title": "时尚行业的低收入，就是它的游戏规则",
      "link": "https://www.huxiu.com/article/4911324.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 20:00:00 +0800",
-     "summary": "本文来自微信公众号： 满分激光枪 ，作者：轩车干 早年，我对时尚行业最大的迷思是，为何那些光鲜亮丽的时尚编辑活得那般拮据？ 这是时尚行业极为常见的景象，受过良好教育、衣着时髦的年轻人坐着头等舱从上海飞往巴黎，TA们在品牌秀场和设计师、富豪、名人谈笑风生，傍晚在高级酒店一边喝着昂贵的香槟一边撰写关于“下个季度流行什么”的稿件……. 结果月底工资一发就八千，还是税前。 我觉得这太荒谬了。 那些时尚杂志和奢侈品宁愿花几十万请一位奇怪的、不知名的艺术家表演，也不愿意给自己的员工涨哪怕几千块的工资。 时尚行业要求从业者保持高高在上的“Mean”，却从不给TA们能理直气壮“Mean”的酬劳。 作为一个上财",
+     "summary": "本文来自微信公众号： 满分激光枪 ，作者：轩车干，头图来自：AI生成 早年，我对时尚行业最大的迷思是，为何那些光鲜亮丽的时尚编辑活得那般拮据？ 这是时尚行业极为常见的景象，受过良好教育、衣着时髦的年轻人坐着头等舱从上海飞往巴黎，TA们在品牌秀场和设计师、富豪、名人谈笑风生，傍晚在高级酒店一边喝着昂贵的香槟一边撰写关于&ldquo;下个季度流行什么&rdquo;的稿件&hellip;&hellip;. 结果月底工资一发就八千，还是税前。 我觉得这太荒谬了。 那些时尚杂志和奢侈品宁愿花几十万请一位奇怪的、不知名的艺术家表演，也不愿意给自己的员工涨哪怕几千块的工资。 时尚行业要求从业者保持高高在上的",
      "source": "虎嗅",
-     "zh": "时尚行业的低收入就是它的游戏规则"
+     "zh": "时尚行业的低收入，就是它的游戏规则"
+    },
+    {
+     "title": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
+     "link": "https://www.ithome.com/1/037/763.htm",
+     "pubDate": "Sun, 06 Dec 2026 11:58:26 GMT",
+     "summary": "IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。 据新浪科技报道，搜狐创始人、董事局主席兼首席执行官张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 2022 年后大模型能力的突破，AI 已在数学、物理等自然科学研究中展现出重要价值，让科研效率大幅度提升， 但大模型的算力投入、能耗和数据中心建设成本较高，商业回报仍需要时间证明 。 面对 AI 图片、AI 视频等生成式内容进入平台的趋势，张朝阳表示，关注流对表达形式保持开放。用户可以使用文字、图片、实拍视频或 AI 生成视频进行创作， 但最重要的前提仍是账号背后的“真人” 。 据IT之",
+     "source": "IT之家",
+     "zh": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心"
+    },
+    {
+     "title": "吉利星越 L PLUS 智混 SUV 上市：Flyme Auto2 智能座舱，先享价 14.77 万元起",
+     "link": "https://www.ithome.com/1/037/762.htm",
+     "pubDate": "Sun, 06 Dec 2026 11:57:07 GMT",
+     "summary": "IT之家 12 月 6 日消息，今日，吉利汽车中国星系列中大型旗舰智混 SUV 星越 L PLUS 全球上市，上市限时先享价 14.77 万元起。 外观方面，官方将整车姿态称作“昂首凝威”，前脸为“雄关列阵”前格栅搭配“飞檐凌空”前大灯，配 21 英寸“众星拱月”镜面轮毂，后门开启角度接近 90°。车漆提供流银霁红、乌金黑、甜釉白、青韵灰、郎窑绿、霜釉银六种。尺寸部分， 该车轴距 2900mm ，官方公布得房率 85.2%，最小转弯半径 4.88 米。 座舱提供栗烟红真皮、丹霞棕环保麂皮、云舒米皮质三种内饰，搭载 30 英寸 6K 一体式天际屏、32 英寸 AR-HUD 抬头显示与 17.3 ",
+     "source": "IT之家",
+     "zh": "吉利星越 L PLUS 智混 SUV 上市：Flyme Auto2 智能座舱，先享价 14.77 万元起"
     },
     {
      "title": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
@@ -1831,14 +1847,6 @@
      "summary": "IT之家 12 月 6 日消息，比亚迪今日宣布，近日，比亚迪漠河闪充站 —— 中国最北的闪充站 正式投入运营。同时，比亚迪闪充冬季极寒测试也在漠河站进行，参与测试的车型均实现 12 分钟充饱。 漠河地处大兴安岭山脉北麓，冬季气温可达 -40℃ 以下，属于典型的极寒区域，也是验证新能源充电技术的天然试验场。 据介绍，四款搭载第二代刀片电池及闪充技术的车型，先在户外完成喷淋冰封，并进行长时间静置冻透， 在接近 -30℃ 的真实极寒环境下闪充，电量从 20% 充至 97%，全部车型均实现 12 分钟充饱 。 IT之家获悉，腾势 N9 闪充版用时 10 分 33 秒，方程豹钛 7EV 闪充版用时 11",
      "source": "IT之家",
      "zh": "中国最北闪充站：比亚迪漠河闪充站投运，近 -30℃ 极寒环境下 12 分钟电量从 20% 充至 97%"
-    },
-    {
-     "title": "东风本田 2027 款英仕派上市，现时权益价 12.98 万元起",
-     "link": "https://www.ithome.com/1/037/756.htm",
-     "pubDate": "Sun, 06 Dec 2026 11:17:53 GMT",
-     "summary": "IT之家 12 月 6 日消息，东风本田今日宣布 2027 款英仕派正式上市，新车提供三款车型选择，拥有个性化外观熏黑套件、8 个高灵敏度泊车雷达、360° 全景影像、13 寸 AI 智能屏， 现时权益价 12.98 万元起 。 IT之家附该车各版本定价如下： Plus 版：12.98 万元 Pro 版：13.68 万元 Max 版：15.48 万元 外观方面，2027 款英仕派采用直瀑式进气格栅，轴距 2830mm，搭配造型狭长的前大灯组以及熏黑套件，车身侧面拥有流线型轮廓，全系标配 18 英寸铝合金运动轮毂。 同时，该车提供月白色风格内饰，现阶段购车可花 2000 元选装价值 5000 元",
-     "source": "IT之家",
-     "zh": "东风本田 2027 款英仕派上市，现时权益价 12.98 万元起"
     },
     {
      "title": "[碳氢的边界01] 诺奖、珀金奖章与塑料名人堂：聚烯烃的黄金时代为何“失落”？",
@@ -1913,14 +1921,6 @@
      "zh": "When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure \"policymakers are aware of them\" (New York Times)"
     },
     {
-     "title": "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况",
-     "link": "https://www.ithome.com/1/037/753.htm",
-     "pubDate": "Sun, 06 Dec 2026 10:47:46 GMT",
-     "summary": "IT之家 12 月 6 日消息，据《商业内幕》今天报道，全球管理咨询公司麦肯锡（McKinsey）近日向 3.5 万名员工发送一份个性化报告，总结他们 2026 年的 AI 使用情况。这份报告看起来很像 Spotify 每年都有的年度报告， 涵盖员工过去一年如何使用 AI 、 借助 AI 完成了什么任务 。 IT之家从原报道获悉，这份报告将员工划分为 AI 初学者、进阶学习者、熟练用户和高级用户，展示他们使用频率最高的工具和应用场景、Token 消耗量、智能体与技能使用情况，以及过去一年的学习进展。 同时，该报告还根据每位员工的使用习惯，为其匹配专属 AI 人格形象。这些形象取材于麦肯锡历史上",
-     "source": "IT之家",
-     "zh": "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况"
-    },
-    {
      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
      "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
      "pubDate": "Sun, 06 Dec 2026 10:30:00 +0000",
@@ -1935,14 +1935,6 @@
      "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
      "source": "WIRED",
      "zh": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond"
-    },
-    {
-     "title": "京东方接盘全球第四大电视厂？",
-     "link": "https://www.huxiu.com/article/4911314.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 17:31:08 +0800",
-     "summary": "本文来自微信公众号： 大橘财经 ，作者：汤普济 近日，韩国有消息称京东方正在接洽LG电子电视业务的代工与合资运营事宜。业内还有另一种说法，是LG电子酝酿把其电视的制造、品牌、运营业务一起打包，寻求接盘者，该公司还在与海尔接触，但与京东方的进展是最快的。 对此消息，京东方投资者工作人员没有直接否认，但表示不对媒体报道做评价和回应。 相关报道称，LG电子考虑扩大中低端液晶电视的外包生产。即使京东方等公司负责生产，LG品牌本身也会保持下去。LG电子在美国、欧洲等主要市场建立的现有销售网络和品牌认知度将得到充分利用。 这种重组模式参考了日本索尼的案例。此前索尼表示，中国TCL持股51%、索尼以持有49",
-     "source": "虎嗅",
-     "zh": "京东方接盘全球第四大电视厂？"
     },
     {
      "title": "Temu德国站要求提交包装法注册号，LUCID注册卡在审核，回款周期会被拖多久？",
@@ -1964,7 +1956,7 @@
      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
      "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
-     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 124 # Comments: 53",
+     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 131 # Comments: 55",
      "source": "Hacker News",
      "zh": "Intel confirms Hyper-Threading flaw in several CPUs"
     },
@@ -1975,14 +1967,6 @@
      "summary": "我们做的是面向中小团队的协作类 SaaS，8 人团队，去年 Q4 开始进日本，目前月投放预算约 60 万日元，主要走 Google 搜索和几家日本本地代理。产品原本按美元定价 19/49/99 三档，本地化时直接按汇率折成 1980/4980/9800 日元，结果试用转付费从 11% 掉到 6.8%，客单价也没起来。已经试过在定价页加日语说明、把中间档做成推荐档，还找了两位日本本地顾问看文案，都没明显改善。现在卡在不确定是价格档位不符合日本中小企业的预算习惯，还是套餐包装方式有问题。想问的是：日本市场这类协作 SaaS 的定价，应该优先调档位数字，还是先重做套餐分层？判断依据看哪些指标？",
      "source": "白鲸出海",
      "zh": "SaaS 在日本定价本地化，按日元档位设价后付费转化反而掉了，该改价还是改包装？"
-    },
-    {
-     "title": "孟加拉支付通道接入，两个人手怎么排期才不拖上线？",
-     "link": "https://www.baijing.cn/question/639205",
-     "pubDate": "Sun, 06 Dec 2026 07:24:05 +0000",
-     "summary": "团队一共 6 人，其中能对接支付的只有 2 个后端，产品还在同时赶印度和巴基斯坦的版本。孟加拉这边要接 bKash 和 Nagad，本地说法是本地收单必须走持牌 PSO/PSP，我们目前只拿到一家 aggregator 的报价，接入文档全英文、回调字段和我们的订单状态机对不上。试过让对方先给 sandbox 跑通最小闭环，但对方排期要等两周，我们自己这周就得定先做孟加拉还是先修巴基斯坦的失败率。想直接问：在只有 2 个后端、两周窗口的前提下，是先接一家 aggregator 跑通 bKash 单通道，还是等本地 PSO 直连方案？判断标准看什么？",
-     "source": "白鲸出海",
-     "zh": "孟加拉支付通道接入，两个人手怎么排期才不拖上线？"
     }
    ]
   },
@@ -1992,6 +1976,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review",
+     "link": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
+     "pubDate": "Sun, 06 Dec 2026 13:09:02 +0100",
+     "summary": "Once again, the leading news story this week is about Instagram. But this time around it's not just Instagram, it's also about AI, which partially explains why it became a hot topic around these parts. Instagram will finally stop recommending realistic-looking and unlabeled AI content, which is incr",
+     "source": "GSMArena",
+     "zh": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review"
+    },
     {
      "title": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
      "link": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
@@ -2127,14 +2119,6 @@
      "summary": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros , HomeView, MacBook Neo , and so much more, it was an exciting time to be an Apple enthusiast. Despite all of those releases, there’s even more in the pipeline for the first few months of 2027 – and th",
      "source": "9to5Mac",
      "zh": "Apple just wrapped up an immense 2026, here’s what’s coming early next year"
-    },
-    {
-     "title": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off",
-     "link": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_up_to_450_off-news-75783.php",
-     "pubDate": "Sat, 05 Dec 2026 19:07:02 +0100",
-     "summary": "Amazon’s Black Friday week started with a solid $350 discount for the Samsung Galaxy Z Fold8. A few days later, the discount increased to $400 off for the base 256GB model and $450 off for the 512GB model. We thought that prices would go back to normal now that the whole Black Friday/Cyber Monday bu",
-     "source": "GSMArena",
-     "zh": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off"
     },
     {
      "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
@@ -2305,14 +2289,6 @@
      "zh": "12月6日晚间沪深上市公司重大事项公告最新快递"
     },
     {
-     "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
-     "link": "http://www.eeo.com.cn/2026/1206/1115886.shtml",
-     "pubDate": "Sun, 06 Dec 2026 19:26:14 +0800",
-     "summary": "本文来源：时代财经 12月6日下午，MiniMax创始人、CEO闫俊杰在伙伴日活动上公开复盘，国产大模型近期迭代速度不及海外，首要原因是国内基础模型不够大；其次，在强化学习（RL）环节上，没有海外做得好。 所谓模型不够“大”，指基座大模型预训练阶段，不具备足够参数量、足够高质量数据支撑的大基座。而强化学习，就是俗称的“调教”模型，让其成特定领域的专家大模型。 闫俊杰还主动对自家过往产品“开刀”...",
-     "source": "经济观察网",
-     "zh": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大"
-    },
-    {
      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
      "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
      "pubDate": "Sun, 06 Dec 2026 11:12:24 GMT",
@@ -2353,14 +2329,6 @@
      "zh": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问"
     },
     {
-     "title": "新华社权威快报｜我国为重复使用火箭设立标准体系",
-     "link": "http://www.eeo.com.cn/2026/1206/1115815.shtml",
-     "pubDate": "Sun, 06 Dec 2026 18:13:12 +0800",
-     "summary": "12月6日，国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，旨在充分发挥标准化引领带动作用，推动我国重复使用运载火箭高质量发展和高水平安全。 据悉，这一标准体...",
-     "source": "经济观察网",
-     "zh": "新华社权威快报｜我国为重复使用火箭设立标准体系"
-    },
-    {
      "title": "全球减重药迎来超级周期，中国企业已经抢占了产能高地",
      "link": "https://wallstreetcn.com/articles/3787454",
      "pubDate": "Sun, 06 Dec 2026 17:46:34 +0800",
@@ -2375,14 +2343,6 @@
      "summary": "本周沪指上涨0.34%，深证成指下跌1.04%，创业板指下跌3.68%。下周A股将如何运行？我们汇总了各大机构的最新投资策略，供投资者参考。 国金策略：海外紧缩预期拐点或已出现 市场等待新需求叙事的出现 本周五（2026-12-04）晚上美国非农数据公布，新增非农就业人数大幅不及预期，非农数据的爆冷让美联储的货币政策开始面临经济降温的掣肘，美国经济过去依赖于AI拉动，三季度大概率就是拉动效应最明显的时候，往后AI基建拉动的衰减可能导致经济继续降温，海外紧缩预期的拐点或已出现。流动性宽松下，市场开始等待新需求叙事的出现。当AI基建投资进入增速放缓期，属于非AI领域的“衰退宽松”期才会真正到来。当",
      "source": "东方财富资讯",
      "zh": "十大机构论市：A股向下有支撑 跨年行情的条件正在积累"
-    },
-    {
-     "title": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注",
-     "link": "http://www.eeo.com.cn/2026/1206/1115739.shtml",
-     "pubDate": "Sun, 06 Dec 2026 17:26:15 +0800",
-     "summary": "本报讯 （记者毛艺融）市场波动中，投资者通过ETF加大对科创板的配置。本周（11月30日至12月3日），科创板ETF（交易型开放式指数基金）合计净流入123.36亿元，资金主要流向科创宽基和半导体材料设备领域。 其中，科创50ETF、科创100ETF分别净流入50.99亿元、11.83亿元，两者合计占科创板ETF本周净流入总额的一半以上。科创半导体材料设备ETF净流入58.16亿元，占比近五成。 今年11月11日，科创板ETF总规模首次突破40...",
-     "source": "经济观察网",
-     "zh": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注"
     },
     {
      "title": "我国为重复使用火箭设立标准体系",
@@ -2415,14 +2375,6 @@
      "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show）报告中指出，10年期美债实际利率升至2.9%，逼近历史上刺破资产泡沫的临界水平。 资金流向显示，债市与股市的分化正在加剧。过去三周投资级公司债遭遇2025年4月以来最大规模资金外流，货币市场基金单周",
      "source": "华尔街见闻",
      "zh": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛"
-    },
-    {
-     "title": "外媒：日本央行告知日本政府本月将决定加息",
-     "link": "http://www.eeo.com.cn/2026/1206/1115554.shtml",
-     "pubDate": "Sun, 06 Dec 2026 15:26:12 +0800",
-     "summary": "【外媒：日本央行告知日本政府本月将决定加息】据日本共同社6日报道，6日获悉，日本央行已告知政府，将在本月17、18日召开的下一次货币政策会议上，把政策利率从现在的1.25%左右上调至1.5%左右。（中新经纬APP）",
-     "source": "经济观察网",
-     "zh": "外媒：日本央行告知日本政府本月将决定加息"
     },
     {
      "title": "“后量子加密”紧迫度急升，这对网安行业机遇有多大？",
@@ -2479,6 +2431,38 @@
      "summary": "Dispute over whether to hold a classical music performance in the holy city of Mashhad highlights the challenges in keeping the population onside",
      "source": "Financial Times",
      "zh": "The concert that pitted a hardline cleric against Iran’s president"
+    },
+    {
+     "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
+     "link": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 20:44:47 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Eight killed after militants take hostages at Barrick mine in Pakistan"
+    },
+    {
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
+     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
+    },
+    {
+     "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
+     "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
     }
    ]
   },

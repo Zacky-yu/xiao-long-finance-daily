@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 13:52:03",
+ "generated_at": "2026/12/6 14:07:56",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "传音在印度推出 Itel Nano Pro 功能机：定位数字排毒伴侣，可联动智能手机",
+     "link": "https://www.ithome.com/1/037/665.htm",
+     "pubDate": "Sun, 06 Dec 2026 05:54:51 GMT",
+     "summary": "IT之家 12 月 6 日消息，传音现已在印度市场推出一款 Itel Nano Pro 功能机，该机主要作为智能机的“数字排毒伴侣”使用，不过目前官方尚未公布该机具体价格。 该机提供黑白双色可选，整体尺寸类似于初代苹果 iPod Nano，正面配备一块 1.44 英寸 QVGA 显示屏，手机搭载 4MB RAM 和 4MB 存储空间，配备 0.08Mp 后置摄像头，内置 450mAh 电池。 该机支持蓝牙功能，当手机来电时，Nano Pro 也会响起。同时其还能控制手机媒体播放、同步通话记录、联系人等功能。",
+     "source": "IT之家",
+     "zh": "传音在印度推出 Itel Nano Pro 功能机：定位数字排毒伴侣，可联动智能手机"
+    },
+    {
+     "title": "越南短剧上线两周，为什么本地观众对配音版接受度远低于字幕版？",
+     "link": "https://www.baijing.cn/question/639201",
+     "pubDate": "Sun, 06 Dec 2026 05:52:59 +0000",
+     "summary": "我们做越南短剧，团队12人，刚上线两周，投放预算月5万美金。同一批都市复仇题材，配了越南语配音和越南语字幕两个版本，TikTok和YouTube Shorts上字幕版完播率38%、配音版只有19%，评论区大量吐槽配音“像新闻播报”。已经试过换本地配音演员、加口语化台词、调快语速，但接受度还是上不去。卡在判断不了这是配音质量问题还是越南观众本身更习惯字幕。想直接问：越南短剧市场里，配音和字幕的接受度差异有没有稳定规律，还是得按题材分？",
+     "source": "白鲸出海",
+     "zh": "越南短剧上线两周，为什么本地观众对配音版接受度远低于字幕版？"
+    },
+    {
+     "title": "Epic says Fortnite&apos;s Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)",
+     "link": "https://www.techmeme.com/261206/p1#a261206p1",
+     "pubDate": "Sun, 06 Dec 2026 00:50:01 -0500",
+     "summary": "Payton Turkeltaub / Variety : Epic says Fortnite's Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally &nbsp; &mdash;&nbsp; &ldquo;Fortnite's&rdquo; Out of Time event, which featured a one-time concert by Drake, drew ",
+     "source": "Techmeme",
+     "zh": "Epic says Fortnite&apos;s Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)"
+    },
+    {
+     "title": "技嘉推出三模显示器 G27Q26MT，支持 QHD 260Hz / FHD 360Hz / HD 400Hz",
+     "link": "https://www.ithome.com/1/037/663.htm",
+     "pubDate": "Sun, 06 Dec 2026 05:47:01 GMT",
+     "summary": "IT之家 12 月 6 日消息，技嘉 (GIGABYTE) 现已在其官网上线 G27Q26MT 显示器。该型号基于 27\" SuperSpeed IPS LCD 面板， 支持 QHD 260Hz / FHD 360Hz / HD 400Hz 。 G27Q26MT 亮度典型值 350nits ；灰阶 (GtG) 响应时间 1ms；色域容积可达 110% sRGB；支持 Aim Stabilizer Sync 动态图形稳定技术 + 可变刷新率；具备无闪烁、低蓝光护眼。 其内置电源，提供 2 个 HDMI 2.1、1 个 DisplayPort 1.4、1 个 3.5mm 音频输出插孔，另有一个用于",
+     "source": "IT之家",
+     "zh": "技嘉推出三模显示器 G27Q26MT，支持 QHD 260Hz / FHD 360Hz / HD 400Hz"
+    },
+    {
      "title": "一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了",
      "link": "https://www.huxiu.com/article/4911276.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 13:44:29 +0800",
@@ -1794,14 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "索尼确认将有更多第一方和第三方硬件支持 PlayStation Link 无线技术"
     },
     {
-     "title": "用机枪的射速打霰弹！全球首款弹链供弹霰弹机枪首次亮相 2026 中国航展",
-     "link": "https://www.ithome.com/1/037/657.htm",
-     "pubDate": "Sun, 06 Dec 2026 05:18:45 GMT",
-     "summary": "IT之家 12 月 6 日消息，据央视军事今日报道，在第十六届中国航展现场， 全球首款弹链供弹霰弹机枪首次亮相 。 这把枪是 100 米内“无人机终结者”， 可以用机枪的射速打霰弹 ；普通的霰弹枪只能打 20 多发，而它可以轻松打出 100 发。 从视频可以看到，这款霰弹机枪可以挂装在四轮机器人上，实现更高的灵活性， 一个射速拉满的能移动的“喷子” ，火力可想而知。 据IT之家此前报道， 我国 CS / LM23 型 12.7 毫米重型机枪也亮相 2026 中国航展 ，这是全球最轻的大口径机枪。这款机枪只有约 18 公斤的重量。作为全球最轻的大口径机枪，它大幅减重，便携性更强。",
-     "source": "IT之家",
-     "zh": "用机枪的射速打霰弹！全球首款弹链供弹霰弹机枪首次亮相 2026 中国航展"
-    },
-    {
      "title": "低生育率背后，藏着人类最成功的一次经济革命",
      "link": "https://www.huxiu.com/article/4911273.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 13:17:04 +0800",
@@ -1810,12 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "低生育率背后，藏着人类最成功的一次经济革命"
     },
     {
-     "title": "法拉第未来收到纳斯达克退市决定，拟请求举行听证会",
-     "link": "https://www.ithome.com/1/037/656.htm",
-     "pubDate": "Sun, 06 Dec 2026 05:14:06 GMT",
-     "summary": "IT之家 12 月 6 日消息，据富途牛牛报道，法拉第未来（FFAI）已收到纳斯达克退市决定，计划请求举行听证会，同时继续专注于推进三大战略支柱。 IT之家注意到，法拉第未来于 11 月 17 日发布 2026 财年（2026 年 1 月～2026 年 12 月）前三季度（2026 年 1 月～2026 年 9 月）及第三财季（2026 年 7 月～2026 年 9 月）报告。 报告中， 公司明确披露持续经营能力存在重大不确定性 ，当前现金储备约 720 万美元 （现汇率约合 4,813.8 万元人民币） ，面临约 7,460 万美元 （现汇率约合 4.99 亿元人民币） 的营运资金缺口 ，正",
-     "source": "IT之家",
-     "zh": "法拉第未来收到纳斯达克退市决定，拟请求举行听证会"
+     "title": "Pioneer Head Unit Animations",
+     "link": "https://github.com/youxufkhan/carozerra",
+     "pubDate": "Sun, 06 Dec 2026 05:08:43 +0000",
+     "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Pioneer Head Unit Animations"
     },
     {
      "title": "日本亚马逊本土店新规后，中国团队还能用国内公司主体开店吗？",
@@ -1837,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "New York court bars Kalshi from offering sports bets to users under 21",
      "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
      "pubDate": "Sun, 06 Dec 2026 04:38:39 +0000",
-     "summary": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/ Comments URL: https://news.ycombinator.com/item?id=50781026 Points: 26 # Comments: 2",
+     "summary": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/ Comments URL: https://news.ycombinator.com/item?id=50781026 Points: 33 # Comments: 2",
      "source": "Hacker News",
      "zh": "New York court bars Kalshi from offering sports bets to users under 21"
     },
@@ -1885,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
      "pubDate": "Sun, 06 Dec 2026 04:03:56 +0000",
-     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 78 # Comments: 16",
+     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 92 # Comments: 18",
      "source": "Hacker News",
      "zh": "MAI Transcribe 2.5: The new frontier of speech recognition"
     },
@@ -1906,18 +1930,10 @@ window.INDUSTRY_DATA = {
      "zh": "南非独立站物流时效不稳，本地化素材该怎么调整预期？"
     },
     {
-     "title": "巴西独立站接了Pix，为什么COD订单退货率反而更高了？",
-     "link": "https://www.baijing.cn/question/639195",
-     "pubDate": "Sun, 06 Dec 2026 03:31:32 +0000",
-     "summary": "我们做拉美家居收纳，独立站刚起量，月单量1200左右，团队5人。巴西站上个月接了Pix支付，本想把COD占比压下来，结果Pix订单占比只到28%，COD订单的退货率却从11%涨到19%，圣保罗州尤其明显。备货走的是国内集运到圣保罗海外仓，退货只能弃件或折价清，单均损失约35雷亚尔。试过在结账页加Pix折扣和分期说明，也调过COD的确认短信，都没压住。想请教：在巴西做家居这类大件，Pix和COD的选品与备货节奏该怎么配，退货损失才能控住？",
-     "source": "白鲸出海",
-     "zh": "巴西独立站接了Pix，为什么COD订单退货率反而更高了？"
-    },
-    {
      "title": "Practical Quantum Safe Bitcoin",
      "link": "https://github.com/EspressoSystems/PQSB",
      "pubDate": "Sun, 06 Dec 2026 03:01:19 +0000",
-     "summary": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 20 # Comments: 14",
+     "summary": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 22 # Comments: 15",
      "source": "Hacker News",
      "zh": "Practical Quantum Safe Bitcoin"
     },
@@ -1925,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
      "pubDate": "Sun, 06 Dec 2026 02:30:00 +0000",
-     "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 42 # Comments: 2",
+     "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 44 # Comments: 2",
      "source": "Hacker News",
      "zh": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
     },
@@ -1933,17 +1949,9 @@ window.INDUSTRY_DATA = {
      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
      "pubDate": "Sun, 06 Dec 2026 02:14:12 +0000",
-     "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 59 # Comments: 17",
+     "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 67 # Comments: 21",
      "source": "Hacker News",
      "zh": "Gaia unveils two-billion-star map of our galaxy and beyond"
-    },
-    {
-     "title": "Open Music Theory",
-     "link": "https://viva.pressbooks.pub/openmusictheory/",
-     "pubDate": "Sun, 06 Dec 2026 02:03:12 +0000",
-     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 81 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Open Music Theory"
     },
     {
      "title": "Edge AI Daily 早报（12月6日）",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "广电整治之后，短剧还是字节的天下。",
      "source": "钛媒体",
      "zh": "短剧放慢，不是惩罚，是补考"
-    },
-    {
-     "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
-     "link": "https://www.tmtpost.com/8230262.html",
-     "pubDate": "Sun, 06 Dec 2026 09:25:38 +0800",
-     "summary": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。",
-     "source": "钛媒体",
-     "zh": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段"
     }
    ]
   },
@@ -2242,6 +2242,78 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "德国经济研究所：2027年德预算赤字将超千亿欧元",
+     "link": "https://finance.eastmoney.com/news/1352,202612063948519037.html",
+     "pubDate": "Sun, 06 Dec 2026 13:55:02 +0800",
+     "summary": "德国经济研究所预测称，德国预算赤字在2027年将首次超过2000亿欧元，达到2170亿欧元，比今年高出270亿欧元，占德国国内生产总值的比重约为4.5%。与此同时，德国商业投资的下降趋势仍在继续，目前的投资额仍低于2019年的水平。德国经济研究所还警告称，高企的能源价格正在抑制德国经济增长，预计德国2027年的经济增长率仅为1%，比今年下降0.2个百分点。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "德国经济研究所：2027年德预算赤字将超千亿欧元"
+    },
+    {
+     "title": "机密机制被破？相比AI，比特币更怕“低效的去中心化治理”",
+     "link": "https://wallstreetcn.com/articles/3787446",
+     "pubDate": "Sun, 06 Dec 2026 13:53:53 +0800",
+     "summary": "面对人工智能与量子计算带来的加密安全警报，摩根士丹利认为比特币真正的脆弱之处是其缺乏中央协调机制的去中心化治理模式 。 追风交易台消息，12月3日，摩根士丹利Felix Stratmann团队研报指出， 目前没有任何公开证据表明比特币的数字签名算法已被攻破，美国政府联合声明也评估相关技术进展尚未构成直接、广泛的威胁。 但摩根士丹利警告， 比特币去中心化治理机制难以快速响应安全升级。 与传统金融不同，加密货币的不可逆特性意味着一旦私钥泄露，资产无法追回，而比特币任何规则变更均需全网广泛共识，Taproot升级历时近四年即为佐证。 目前加密货币社区围绕算法选择、激活路径及约700万枚休眠币处置三大",
+     "source": "华尔街见闻",
+     "zh": "机密机制被破？相比AI，比特币更怕“低效的去中心化治理”"
+    },
+    {
+     "title": "以军袭击哈马斯加沙地带军事分支负责人",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948518938.html",
+     "pubDate": "Sun, 06 Dec 2026 13:53:19 +0800",
+     "summary": "以色列看守政府总理内塔尼亚胡和国防部长卡茨6日发表联合声明称，以色列国防军与以国家安全总局（辛贝特）开展联合行动，袭击了巴勒斯坦伊斯兰抵抗运动（哈马斯）在加沙地带的军事分支负责人纳菲兹·萨比赫。 目前，萨比赫生死不明。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "以军袭击哈马斯加沙地带军事分支负责人"
+    },
+    {
+     "title": "每经品牌100指数缩量调整，成分股山西汾酒本周涨幅超10%",
+     "link": "https://finance.eastmoney.com/news/11215,202612063948518838.html",
+     "pubDate": "Sun, 06 Dec 2026 13:47:20 +0800",
+     "summary": "在外部利空冲击下，本周A股市场先扬后抑， 每经品牌100指数缩量调整 ，周跌幅为2.23%。 有市场分析指出，随着政策底部已现，超跌修复或较为充分，短期市场或进入震荡整固。 每经品牌100指数再度调整 本周市场冲高回落，周五受外部利空影响出现显著调整，输入性风险再度成为市场主要矛盾。截至12月4日收盘，上证指数周涨0.34%，以3618.69点报收；深证成指周跌1.04%，以10701.06点报收，创业板指和科创50指数本周分别下跌3.68%、上涨1.1%，出现分化。在A股主要股指出现分化的背景下， 每经品牌100指数也顺势调整，周跌幅为2.23% ，以863.24点报收。 成分股方面， 四川",
+     "source": "东方财富股票",
+     "zh": "每经品牌100指数缩量调整，成分股山西汾酒本周涨幅超10%"
+    },
+    {
+     "title": "非必要不外出！尽量不乘飞机旅行！我使馆紧急提醒",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948518733.html",
+     "pubDate": "Sun, 06 Dec 2026 13:43:47 +0800",
+     "summary": "中国驻沙特大使馆5日发文： 近期，沙特首都利雅得几乎每日有拦截也门胡塞组织来袭导弹和 无人机 的报道，有我侨民企业所在的市中心一座办公大楼12月3日凌晨遭袭受损， 造成4人受伤 。沙特其他地区也有 天然气 、 电力 、 港口 等重要设施被击中受损的消息。 12月5日晚，胡塞组织 威胁将攻击利雅得标志性建筑和重点企业总部 。利雅得哈立德国王国际 机场 部分恢复运营，但航班经常出现异常。另外，12月5日凌晨，一架美国F-16战斗机在霍尔木兹海峡坠毁，还有多艘油轮在该海域遭袭。 地区紧张局势进一步升温。 中国驻沙特使领馆再次提醒在沙特中资机构和中国公民切勿麻痹松懈， 务必注意安全 ，密切关注沙特有关",
+     "source": "东方财富股票",
+     "zh": "非必要不外出！尽量不乘飞机旅行！我使馆紧急提醒"
+    },
+    {
+     "title": "今年1-11月海南省接待国内外游客同比增长8.7%",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948517365.html",
+     "pubDate": "Sun, 06 Dec 2026 13:42:34 +0800",
+     "summary": "12月5日至6日，2026年海南省旅游发展大会在儋州海花岛召开。今年1—11月，海南全省接待国内外游客同比增长8.7%，入境游客达187.01万人次，同比增长45.2%；自贸港封关运作以来，海南省离岛免税销售额累计301.12亿元，同比增长10.9%。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "今年1-11月海南省接待国内外游客同比增长8.7%"
+    },
+    {
+     "title": "国产大飞机C919飞抵珠海参加第十六届中国航展",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948517271.html",
+     "pubDate": "Sun, 06 Dec 2026 13:42:13 +0800",
+     "summary": "第十六届中国国际航空航天博览会将于明天（7日）在广东珠海开幕。今天，南航国产 大飞机 C919“大美湾区号”飞抵珠海金湾 机场 。这也是国产 大飞机 C919首次以在役运营身份亮相中国航展。 C919大型客机是我国首款按照国际通行适航标准自行研制、具有自主 知识产权 的喷气式干线客机，座级158至192座，航程4075至5555公里。 2024年8月，南航接收首架C919飞机，同年9月正式投入商业运营。两年多来，南航国产 大飞机 机队规模不断扩大，航线网络持续拓展，国产大飞机正在加速融入我国民 航运 输体系。 本届中国航展期间，“大美湾区号”将进行静态展示。包括这架C919在内，由中国商飞生产",
+     "source": "东方财富股票",
+     "zh": "国产大飞机C919飞抵珠海参加第十六届中国航展"
+    },
+    {
+     "title": "公安部网安局：“底层模型已备案”不是应用层的免责牌",
+     "link": "http://www.eeo.com.cn/2026/1206/1115375.shtml",
+     "pubDate": "Sun, 06 Dec 2026 13:26:09 +0800",
+     "summary": "中新经纬12月6日电 公安部网安局6日通过微信公众号发文称，生成式人工智能安全，需要我们共同维护。 公安部网安局称，公安机关依照《公安机关网络空间安全监督检查办法》(公安部令第176号)的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处理者等履行法律法规规定的网络安全、数据安全、信息安全义务情况开展监督检查，以防范、治理网络违法犯罪。 2026...",
+     "source": "经济观察网",
+     "zh": "公安部网安局：“底层模型已备案”不是应用层的免责牌"
+    },
+    {
+     "title": "突然集体拉升！多家科技巨头传来大消息！",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948511941.html",
+     "pubDate": "Sun, 06 Dec 2026 13:05:18 +0800",
+     "summary": "市场恐慌情绪有所缓和！ 北京时间12月6日，美股暗盘交易中，AI硬科技股集体拉升。截至发稿， 英特尔 涨超2%， 英伟达 涨1.89%， 美光科技 、 闪迪 、 超威半导体 （AMD）、 迈威尔科技 、 康宁 涨超1%， 博通 、 SK海力士 涨超0.80%。 加密货币在经历昨日大跌后今日普遍止跌反弹。截至发稿，比特币24小时内上涨0.69%，报4.41万美元，昨晚一度跌破4.2万美元；Solana涨超5%，BNB、XRP、HYPE涨超3%，以太坊涨0.50%。 周末，多家科技巨头传出新消息。据报道， 特斯拉 已与 英特尔 就由 英特尔 代工其 AI芯片 事宜进行磋商。此举是为应对Terafa",
+     "source": "东方财富资讯",
+     "zh": "突然集体拉升！多家科技巨头传来大消息！"
+    },
+    {
      "title": "Could Buffett have thrived in a post-American world?",
      "link": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
      "pubDate": "Sun, 06 Dec 2026 05:01:47 GMT",
@@ -2274,6 +2346,54 @@ window.INDUSTRY_DATA = {
      "zh": "Chipmakers seek to reduce dependence on Nvidia"
     },
     {
+     "title": "市场反弹空间打开！中资+外资机构最新研判",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948511715.html",
+     "pubDate": "Sun, 06 Dec 2026 12:47:00 +0800",
+     "summary": "近日， 高盛 、 摩根大通 、 中信证券 、 富达 国际等中外资机构先后发布2027年投资展望，多数认为A股市场 估值调整已反映悲观预期 ，当前风险偏好处于较低水平，叠加政策托底生效，这预示着未来的投资回报偏正向，利润率边际改善有望推动估值修复。 投资者持仓最为集中的AI板块，风险出清可能已接近尾声，不过需要调整增速预期，同时观察 人工智能 投资能否转化为需求和收入，盈利和自由现金流是否迎来拐点或出现改善。 市场调整已反映悲观预期 不管中资还是外资机构，不管卖方还是买方机构，多数认为当前市场估值已反映悲观预期，市场反弹空间打开。 中信证券 策略团队认为，市场调整已于今年前置，大部分板块估值收缩",
+     "source": "东方财富资讯",
+     "zh": "市场反弹空间打开！中资+外资机构最新研判"
+    },
+    {
+     "title": "美股步入“不眠时代”：23小时博弈明晨开启 科技巨头将成主战场？",
+     "link": "https://stock.eastmoney.com/news/11228,202612063948505951.html",
+     "pubDate": "Sun, 06 Dec 2026 12:10:01 +0800",
+     "summary": "随着 纳斯达克 与纽约证券交易所旗下NYSE Arca等五家美国证券交易所，即将于北京时间明晨10点(当地时间周日晚21点)正式上线新的夜盘交易时段——美股交易日将被实质性拓宽至 23小时 。 与以往依靠另类交易系统(ATS)撮合的非正式时段不同，两大顶级交易所的“正规军”入场，标志着美股底层交易机制和结构迎来了数十年未有之剧变。 尽管目前市场的关注点主要停留在“投资者将能随时下单”的表层便利，但该机制对美股现货市场定价、科技巨头跨时区博弈，以及极端行情风控体系，无疑也将带来深层重塑。 科技巨头将成主战场？ 分析人士指出，受亚太投资者对 人工智能 及成长题材的追捧驱动， 英伟达 、 特斯拉 、",
+     "source": "东方财富资讯",
+     "zh": "美股步入“不眠时代”：23小时博弈明晨开启 科技巨头将成主战场？"
+    },
+    {
+     "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+     "link": "http://www.eeo.com.cn/2026/1206/1115230.shtml",
+     "pubDate": "Sun, 06 Dec 2026 11:52:15 +0800",
+     "summary": "上证报中国证券网讯（记者 于祥明）12月6日记者从国家能源局获悉，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。 我国海上风电年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。海上风电在盘活海洋风能资源、保障电力稳定供应、推动能源绿色低碳转型等方面发挥的作用愈发明显。</p...",
+     "source": "经济观察网",
+     "zh": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半"
+    },
+    {
+     "title": "渣打银行遭遇大范围数字银行服务中断",
+     "link": "http://www.eeo.com.cn/2026/1206/1115229.shtml",
+     "pubDate": "Sun, 06 Dec 2026 11:52:12 +0800",
+     "summary": "中新经纬12月6日电 据彭博社6日消息，渣打银行的数字银行服务遭遇了长达数小时的故障，影响了亚洲和非洲各地的客户。 该银行在印度、巴基斯坦、新加坡、肯尼亚和博茨瓦纳等市场的网站发布了有关数字服务维护的通知，但没有解释中断的原因或预计持续时间。 在包括新加坡和印度在内的多个国家，与该银行相关的服务中断是跟踪网站Downdetector上报告最多的问题。 渣打银行发言人尚未回复彭博社记者的置评请求邮...",
+     "source": "经济观察网",
+     "zh": "渣打银行遭遇大范围数字银行服务中断"
+    },
+    {
+     "title": "周末要闻汇总：证监会拟立处罚新规 严打内幕交易“老鼠仓”",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948509391.html",
+     "pubDate": "Sun, 06 Dec 2026 11:49:47 +0800",
+     "summary": "本周末影响市场的重要资讯有： 证监会拟立处罚新规，严打内幕交易“老鼠仓”；多家地方性中小银行下调存款利率；美国11月非农意外减少0.6万人，交易员削减加息押注；特朗普坚定支持英伟达首席执行官黄仁勋；纳斯达克将开启23小时“通宵交易”；英伟达暴跌近8%，确认推迟提交10-Q报告，称内部控制存在“重大缺陷”；资金大出逃，加密货币全线跳水；预测市场：黄仁勋2028年前离职的概率升至接近50%；恒生科技指数大调整，纳入立讯精密、中际旭创、宁德时代、澜起科技等；AI模型加速破解加密技术，Anthropic与OpenAI将后量子密码迁移提前至2027年上半年；事关脑机接口，国家级脑机接口数据中心启动筹建；",
+     "source": "东方财富资讯",
+     "zh": "周末要闻汇总：证监会拟立处罚新规 严打内幕交易“老鼠仓”"
+    },
+    {
+     "title": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责",
+     "link": "http://www.eeo.com.cn/2026/1206/1115169.shtml",
+     "pubDate": "Sun, 06 Dec 2026 11:26:12 +0800",
+     "summary": "【凯迪拉克：已对“虚假召回”诈骗行为取证，将追责】凯迪拉克6日通过微信公众号发布《郑重声明》称，近日有不法分子冒用“上汽通用”“凯迪拉克”等看似官方的名义，向凯迪拉克车主发送虚假短信，谎称车辆涉及召回，“以逾期召回将取消质保服务”等理由相要挟，将不明链接谎称为上汽通用或凯迪拉克官网地址，诱导车主提供个人信息、办理所谓召回手续。凯迪拉克声明：1.凯迪拉克官方从未发布过上述短信和链接,亦未委托任何第三...",
+     "source": "经济观察网",
+     "zh": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责"
+    },
+    {
      "title": "从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮",
      "link": "https://wallstreetcn.com/articles/3787447",
      "pubDate": "Sun, 06 Dec 2026 11:17:50 +0800",
@@ -2298,12 +2418,36 @@ window.INDUSTRY_DATA = {
      "zh": "下周重磅日程：美联储决议、美政府停摆倒计时、中国CPI与进出口"
     },
     {
+     "title": "两年244单并购交易 科创板企业加速整合全球资源",
+     "link": "https://stock.eastmoney.com/news/11134,202612063948499492.html",
+     "pubDate": "Sun, 06 Dec 2026 10:59:59 +0800",
+     "summary": "随着科创板并购重组市场化改革持续深化，上市公司产业整合步伐有所加快，部分企业还在全球寻找优质资源，以匹配其发展需求。 自“科八条”“并购六条”发布以来，截至2026年10月底，科创板累计新披露并购交易 244单 ，包括 23单海外资产收购 ，产业链整合与全球化布局成为重要方向。 这其中， 凌云光 （688400.SH）收购丹麦 机器视觉 企业JAI，为这一趋势下的代表性案例。2024年底签署收购协议后， 凌云光 于2025年至2026年持续推进内部整合。今年前9个月，JAI销售额同比实现大幅度增长。从治理架构调整、管理团队融合，到软件算法与海外硬件产品协同， 凌云光 正尝试将并购获得的海外资源",
+     "source": "东方财富资讯",
+     "zh": "两年244单并购交易 科创板企业加速整合全球资源"
+    },
+    {
+     "title": "每日网签| 12月5日北京新房网签171套、二手房网签195套",
+     "link": "http://www.eeo.com.cn/2026/1206/1115117.shtml",
+     "pubDate": "Sun, 06 Dec 2026 10:52:14 +0800",
+     "summary": "北京商报讯（记者 李晗）北京市住建委官网数据显示，12月5日北京新房网签171套，网签面积13909.76平方米，其中住宅网签111套，网签面积12378.84平方米；二手房网签195套，网签面积15929.54平方米，其中住宅网签174套，网签面积15275.97平方米。 </...",
+     "source": "经济观察网",
+     "zh": "每日网签| 12月5日北京新房网签171套、二手房网签195套"
+    },
+    {
      "title": "过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了",
      "link": "https://wallstreetcn.com/articles/3787444",
      "pubDate": "Sun, 06 Dec 2026 10:44:51 +0800",
      "summary": "在人工智能与量子计算引发的安全威胁下，逾1200个长期沉寂的比特币钱包近日突然苏醒并转移巨额资金，这一动向正动摇加密市场赖以生存的信任基础，并重创比特币价格。 12月5日据彭博援引Kairos Research数据显示， 自周四至周六上午的三天内，超过1200个至少七年未曾动用过的比特币钱包累计转移了近28000枚比特币，按当前价格计算价值约12亿美元。 受市场对其底层代码安全性的担忧加剧影响，比特币价格在周六一度暴跌15%，逼近4万美元关口， 总市值跌破1万亿美元大关 ，创下2024年以来的最低水平。 此次“远古”钱包集体异动，紧随美国国家安全局（NSA）和多家美国大型科技公司发出的密码学升",
      "source": "华尔街见闻",
      "zh": "过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了"
+    },
+    {
+     "title": "大雾橙色预警 重庆18个地区可能出现能见度小于200米的雾",
+     "link": "http://www.eeo.com.cn/2026/1206/1115069.shtml",
+     "pubDate": "Sun, 06 Dec 2026 10:26:14 +0800",
+     "summary": "第1眼TV-华龙网讯（记者 李舒）12月6日6时30分，重庆市气象台发布大雾橙色预警信号。预计12月6日6:30-12:30，两江新区、北碚、潼南、合川、綦江、万盛经开区、南川、长寿、垫江、涪陵、丰都、忠县、梁平、万州、开州、云阳、武隆、石柱等18个地区可能出现能见度小于200米的雾，请注意防范。 上午9时左右，中心城区出现大雾，能见度低。第1眼TV-华龙网记者 谢鹏飞 摄 防御指南： 减少户外活动；驾驶人员打开雾灯、...",
+     "source": "经济观察网",
+     "zh": "大雾橙色预警 重庆18个地区可能出现能见度小于200米的雾"
     },
     {
      "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
@@ -2314,12 +2458,12 @@ window.INDUSTRY_DATA = {
      "zh": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”"
     },
     {
-     "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
-     "link": "https://wallstreetcn.com/articles/3787441",
-     "pubDate": "Sun, 06 Dec 2026 09:50:56 +0800",
-     "summary": "AI正在触及互联网安全体系最核心的数学基础。OpenAI和Anthropic罕见联手确认， 双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。 12月5日，两家公司发布联合声明， 承认近期发现涉及现有加密系统底层数学的问题，并确认已经向美国政府报告 。出于安全考虑，双方没有披露具体算法、攻击方法和发现时间，只表示正在加强先进模型的安全防护，防止其被用于开发针对主流密码系统的新型攻击。 这一表态也揭开了美国政府此前紧急行动的原因。12月2日，美国国家安全局（NSA）已要求国家安全系统的",
-     "source": "华尔街见闻",
-     "zh": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限"
+     "title": "下周大事扎堆：珠海航展、美股“通宵交易”、多项数据公布 A股怎么走？",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948494553.html",
+     "pubDate": "Sun, 06 Dec 2026 10:16:11 +0800",
+     "summary": "本文分为两大部分： 行情复盘与展望，周末及下周消息面梳理。 刚过去的交易周（11月30日至12月4日），A股市场用“1日大涨+3日横盘+1日跳水”，构成了 冲高回落、原地踏步 的周线。 市场主流看法认为，周五的意外下跌主要源于外围消息及行情的扰动，具体来说包括OpenAI的业绩增长前景遇挫、黄仁勋/ 英伟达 舆情、下周美联储降息预期等事件。 但经过周末两天消化后，这些因素是否还会对下周A股构成压制呢？ 比起猜涨跌，我们更建议大家做好“预期管理”，举例来说： 如果你的预期是“有影响但不改变反弹趋势”，即在回撤过程中，存在“抄底买入并盈利”的窗口期。那么相应地，还可能有超预期（直接修复）与不及预期",
+     "source": "东方财富资讯",
+     "zh": "下周大事扎堆：珠海航展、美股“通宵交易”、多项数据公布 A股怎么走？"
     },
     {
      "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
@@ -2336,150 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
      "source": "MarketWatch",
      "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
-    },
-    {
-     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-     "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-     "pubDate": "Sat, 05 Dec 2026 21:33:46 GMT",
-     "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
-     "source": "CNBC",
-     "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
-    },
-    {
-     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
-     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
-    },
-    {
-     "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
-     "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
-     "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters"
-    },
-    {
-     "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-     "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 19:33:59 GMT",
-     "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
-     "source": "Financial Times",
-     "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
-    },
-    {
-     "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
-     "link": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 14:04:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Mercedes to invest over €7B in Germany as part of five-year labor deal"
-    },
-    {
-     "title": "SA Asks: What are the most attractive biotech stocks right now?",
-     "link": "https://seekingalpha.com/news/4679698-sa-asks-what-are-the-most-attractive-biotech-stocks-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 14:00:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA Asks: What are the most attractive biotech stocks right now?"
-    },
-    {
-     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 19:00:00 GMT",
-     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-     "source": "MarketWatch",
-     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 18:00:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-     "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-     "pubDate": "Sat, 05 Dec 2026 16:58:33 GMT",
-     "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-     "source": "CNBC",
-     "zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
-    },
-    {
-     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 16:30:00 GMT",
-     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-     "source": "MarketWatch",
-     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
-    },
-    {
-     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 16:16:00 GMT",
-     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-     "source": "MarketWatch",
-     "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
-    },
-    {
-     "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-     "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-     "pubDate": "Sat, 05 Dec 2026 15:23:35 GMT",
-     "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-     "source": "CNBC",
-     "zh": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
-    },
-    {
-     "title": "Trump names Michael Waltz as White House press secretary",
-     "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-     "pubDate": "Sat, 05 Dec 2026 15:01:02 GMT",
-     "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-     "source": "CNBC",
-     "zh": "Trump names Michael Waltz as White House press secretary"
-    },
-    {
-     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-     "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-     "pubDate": "Sat, 05 Dec 2026 12:00:01 GMT",
-     "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-     "source": "CNBC",
-     "zh": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
-    },
-    {
-     "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-     "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 09:50:43 GMT",
-     "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
-     "source": "Financial Times",
-     "zh": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’"
-    },
-    {
-     "title": "The Path: A mother&apos;s fight to treat Angelman Syndrome",
-     "link": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
-     "pubDate": "Sat, 05 Dec 2026 00:25:32 GMT",
-     "summary": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
-     "source": "CNBC",
-     "zh": "The Path: A mother&apos;s fight to treat Angelman Syndrome"
     }
    ]
   },

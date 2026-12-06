@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 18:31:47",
+ "generated_at": "2026/12/6 18:51:52",
  "recent_days": 7,
  "industries": [
   {
@@ -560,6 +560,14 @@ window.INDUSTRY_DATA = {
      "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "How to choose the right perception for mobile robots"
+    },
+    {
+     "title": "The Ups and Downs of Robot Sounds",
+     "link": "https://spectrum.ieee.org/robot-sounds",
+     "pubDate": "Sat, 05 Dec 2026 14:00:01 +0000",
+     "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like ",
+     "source": "IEEE Spectrum 机器人",
+     "zh": "The Ups and Downs of Robot Sounds"
     },
     {
      "title": "Put the right intelligence in the right place",
@@ -1746,28 +1754,76 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "Manus联创张涛谈肖弘：属于INFP，对人敏感，但擅长经营",
-     "link": "https://www.tmtpost.com/8230517.html",
-     "pubDate": "Sun, 06 Dec 2026 18:23:36 +0800",
-     "summary": "三人已形成稳定关系。",
+     "title": "从台积电手中抢单的最好时机，来了？",
+     "link": "https://www.tmtpost.com/8230416.html",
+     "pubDate": "Sun, 06 Dec 2026 18:41:06 +0800",
+     "summary": "台积电份额升至75%之后，不同工艺环节的外溢与承接正在同步展开。",
      "source": "钛媒体",
-     "zh": "Manus联创张涛谈肖弘：属于INFP，对人敏感，但擅长经营"
+     "zh": "从台积电手中抢单的最好时机，来了？"
     },
     {
-     "title": "存储产业的超级周期将在2027年分化",
-     "link": "https://www.tmtpost.com/8230528.html",
-     "pubDate": "Sun, 06 Dec 2026 18:13:18 +0800",
-     "summary": "NAND晶圆价格已开始回落，消费疲软与供给扩张带来过剩风险；DRAM仍受服务器需求支撑，HBM则由技术升级和客户验证驱动。2027年存储市场仍可能增长，但不同产品的价格与盈利走势将明显分化。",
+     "title": "2027年，AI办公广告战才真正打响",
+     "link": "https://www.tmtpost.com/8228425.html",
+     "pubDate": "Sun, 06 Dec 2026 18:39:50 +0800",
+     "summary": "决定这场战争胜负的，从来不在广告里。",
      "source": "钛媒体",
-     "zh": "存储产业的超级周期将在2027年分化"
+     "zh": "2027年，AI办公广告战才真正打响"
     },
     {
-     "title": "只给“国内最好模型”M4打50分，闫俊杰的“野心”不藏了",
-     "link": "https://www.tmtpost.com/8230605.html",
-     "pubDate": "Sun, 06 Dec 2026 18:13:15 +0800",
-     "summary": "一个更快的模型，才是真正“时间的朋友”。",
+     "title": "固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？",
+     "link": "https://www.tmtpost.com/8230425.html",
+     "pubDate": "Sun, 06 Dec 2026 18:36:06 +0800",
+     "summary": "固态变压器器件降本与算力场景同时打开，入场者激增，能挣到钱的仍是少数。",
      "source": "钛媒体",
-     "zh": "只给“国内最好模型”M4打50分，闫俊杰的“野心”不藏了"
+     "zh": "固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？"
+    },
+    {
+     "title": "AI巨头发现加密漏洞：密码信任崩塌",
+     "link": "https://www.tmtpost.com/8230414.html",
+     "pubDate": "Sun, 06 Dec 2026 18:35:59 +0800",
+     "summary": "密码信任的再进化。",
+     "source": "钛媒体",
+     "zh": "AI巨头发现加密漏洞：密码信任崩塌"
+    },
+    {
+     "title": "中广核跑通全国首单“证电合一”跨境绿电交易，100张绿证能撬动什么？",
+     "link": "https://www.tmtpost.com/8230426.html",
+     "pubDate": "Sun, 06 Dec 2026 18:35:55 +0800",
+     "summary": "中广核首个“证电合一”跨境绿电交易完成落地。",
+     "source": "钛媒体",
+     "zh": "中广核跑通全国首单“证电合一”跨境绿电交易，100张绿证能撬动什么？"
+    },
+    {
+     "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+     "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+     "pubDate": "Sun, 06 Dec 2026 10:30:00 +0000",
+     "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+     "source": "WIRED",
+     "zh": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed"
+    },
+    {
+     "title": "OA联手，挡得住AI这只“灰犀牛”吗？",
+     "link": "https://www.tmtpost.com/8230474.html",
+     "pubDate": "Sun, 06 Dec 2026 18:29:49 +0800",
+     "summary": "AI恐惧已经成为现实威胁。",
+     "source": "钛媒体",
+     "zh": "OA联手，挡得住AI这只“灰犀牛”吗？"
+    },
+    {
+     "title": "联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日",
+     "link": "https://www.ithome.com/1/037/751.htm",
+     "pubDate": "Sun, 06 Dec 2026 10:23:24 GMT",
+     "summary": "IT之家 12 月 6 日消息，来酷科技官宣将于 12 月 8 日举办品牌升级暨 AIoT 新品发布会。 预热海报显示，来酷科技将发布耳挂式 AI 耳机 FlowOpen 、耳夹式 AI 耳机 FlowClip 等新品。 公开信息显示，来酷科技有限公司是由联想集团投资的，专注于 3C+ 品质潮品的智慧零售连锁企业，同时也是联想集团 3S 战略中智能硬件、智能行业解决方案、智慧服务的代表企业，主营七大场景类产品，包含个人办公、游戏电竞、时尚家居、智能健康、益智教育、酷玩影音、运动旅行等。 IT之家从官网获悉，来酷科技有限公司成立于 2017 年 12 月 18 日，面向大众用户的 AI 硬件品牌",
+     "source": "IT之家",
+     "zh": "联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日"
+    },
+    {
+     "title": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA",
+     "link": "https://www.ithome.com/1/037/750.htm",
+     "pubDate": "Sun, 06 Dec 2026 10:16:56 GMT",
+     "summary": "IT之家 12 月 6 日消息，据《科创板日报》报道，MiniMax 伙伴日今天在沪举行，MiniMax 创始人闫俊杰表示，新发布的 M4 大模型应该是现在国内最好的模型。但公司内部的评分只做到了 50 分，还有提升空间。 闫俊杰认为，MiniMax 过去一年投入了大量精力，构建 AI 原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，训练最大量级的模型。 他还透露，目前国内非常缺乏 HBM（IT之家注：高带宽内存），希望系统设计尽可能少依赖 HBM，为 此 MiniMax 发明了稀疏注意力机制 MSA ， 并把 KV（键值缓存）的计算放到了 SSD",
+     "source": "IT之家",
+     "zh": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA"
     },
     {
      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
@@ -1810,14 +1866,6 @@ window.INDUSTRY_DATA = {
      "zh": "MiniMax 创始人闫俊杰：下一代视频模型，是智能的视觉表达层"
     },
     {
-     "title": "《堡垒之夜》德雷克演唱会吸引超 1900 万玩家同时在线，刷新数字演唱会世界纪录",
-     "link": "https://www.ithome.com/1/037/718.htm",
-     "pubDate": "Sun, 06 Dec 2026 09:32:47 GMT",
-     "summary": "IT之家 12 月 6 日消息，据游戏媒体 IGN 今天报道，Epic Games 旗下游戏《堡垒之夜》近日举办歌手德雷克（Drake）主题演唱会“Out of Time”， 吸引超 1900 万名玩家参与 ，创下数字演唱会历史新纪录。 IT之家从原报道获悉，此次演唱会是《堡垒之夜》当前章节的收官活动。在此前公布 Captain X 的真实身份为德雷克后，这位知名说唱歌手登场，为玩家带来《Hotline Bling》《God's Plan》《Shabang》等歌曲。 据第三方数据追踪网站 Fortnite.gg 的统计，本次活动期间，《堡垒之夜》同时在线人数峰值达到 1943 万 6387 人",
-     "source": "IT之家",
-     "zh": "《堡垒之夜》德雷克演唱会吸引超 1900 万玩家同时在线，刷新数字演唱会世界纪录"
-    },
-    {
      "title": "京东方接盘全球第四大电视厂？",
      "link": "https://www.huxiu.com/article/4911314.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 17:31:08 +0800",
@@ -1832,14 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 字母榜 ，作者：小金牙 美国参议院银行委员会的听证会上，参议员沃诺克问黄仁勋，有没有想过，几年前他是执掌英伟达的合适人选，现在却未必。 沃诺克接着问，“黄先生，你觉得自己不可替代吗？” 黄仁勋回答，“我不这么认为。” 就在这场听证会期间，特朗普却公开发帖，说在这个行业，没人比得上黄仁勋。他还特意提到，英伟达正在研发比Blackwell强得多的芯片。不过，同一天接受采访时，特朗普也说，共和党议员尽可以继续调查。如果查出新情况，他可能会改变对黄仁勋的看法。 白宫人白宫魂，政治人物的身段何其灵活，更何况这个人是特朗普。特朗普帮黄仁勋回到了英伟达，但这份支持能维持多久，黄仁勋说了",
      "source": "虎嗅",
      "zh": "要避免再次下台，黄仁勋必须做好三件事"
-    },
-    {
-     "title": "消息称 SK 海力士明年不再生产 24GB LPDDR5X 移动端内存，手机厂商将 12~16GB 作为主流配置",
-     "link": "https://www.ithome.com/1/037/716.htm",
-     "pubDate": "Sun, 06 Dec 2026 09:13:36 GMT",
-     "summary": "IT之家 12 月 6 日消息，据韩媒《每日经济新闻》援引半导体行业消息报道，SK 海力士决定明年（2027 年）不再生产其于 2023 年率先实现量产的 24GB LPDDR5X 移动端 DRAM 产品 。 由于 DRAM 价格持续走高并显著推升整机硬件物料成本， 下游智能手机厂商普遍放弃在旗舰机型中配备高价的 24GB 内存 ，转而采用 12GB 至 16GB 容量作为主流配置。 SK 海力士对此回应称：“移动端 24GB 封装产品将根据客户需求灵活供应”，“目前智能手机市场的主力产品搭载的是 12~16GB LPDDR”。 报道称，由于是已经掌握的成熟技术，只要客户提出需求， SK 海力",
-     "source": "IT之家",
-     "zh": "消息称 SK 海力士明年不再生产 24GB LPDDR5X 移动端内存，手机厂商将 12~16GB 作为主流配置"
     },
     {
      "title": "脑机接口的牌桌上，坐着的不是脑机公司",
@@ -1893,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
      "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
-     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 65 # Comments: 30",
+     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 69 # Comments: 31",
      "source": "Hacker News",
      "zh": "Intel confirms Hyper-Threading flaw in several CPUs"
     },
@@ -1904,14 +1944,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们做的是面向中小团队的协作类 SaaS，8 人团队，去年 Q4 开始进日本，目前月投放预算约 60 万日元，主要走 Google 搜索和几家日本本地代理。产品原本按美元定价 19/49/99 三档，本地化时直接按汇率折成 1980/4980/9800 日元，结果试用转付费从 11% 掉到 6.8%，客单价也没起来。已经试过在定价页加日语说明、把中间档做成推荐档，还找了两位日本本地顾问看文案，都没明显改善。现在卡在不确定是价格档位不符合日本中小企业的预算习惯，还是套餐包装方式有问题。想问的是：日本市场这类协作 SaaS 的定价，应该优先调档位数字，还是先重做套餐分层？判断依据看哪些指标？",
      "source": "白鲸出海",
      "zh": "SaaS 在日本定价本地化，按日元档位设价后付费转化反而掉了，该改价还是改包装？"
-    },
-    {
-     "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
-     "link": "https://www.tmtpost.com/8230067.html",
-     "pubDate": "Sun, 06 Dec 2026 15:30:11 +0800",
-     "summary": "（11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新一轮融资，估值超600亿元；Cognition完成超30亿美元融资，估值达780亿美元……",
-     "source": "钛媒体",
-     "zh": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练"
     },
     {
      "title": "孟加拉支付通道接入，两个人手怎么排期才不拖上线？",
@@ -1949,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "Minisign 2 Is Here",
      "link": "https://00f.net/2026/12/04/minisign2/",
      "pubDate": "Sun, 06 Dec 2026 06:49:14 +0000",
-     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 62 # Comments: 8",
+     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 68 # Comments: 8",
      "source": "Hacker News",
      "zh": "Minisign 2 Is Here"
     },
@@ -1960,30 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "波哥大市区发货，最近一个月末端妥投率从91%掉到82%，主要是地址不清和收件人不在家。我们做拉美COD小包，哥伦比亚这条线日均400单，物流团队只有3个人，一个盯国内揽收、一个对墨西哥和智利的头程、一个兼管哥伦比亚末端，每周还要花两天处理客户改地址的WhatsApp。试过换本地派送商、加收件人预确认电话，妥投率只回到85%左右，但人力已经排满。现在纠结是先招人专盯哥伦比亚末端跟进，还是把预算投到地址清洗工具上——按你们经验，这个阶段该先补人还是先上系统？",
      "source": "白鲸出海",
      "zh": "哥伦比亚末端派送妥投率掉到82%，三个人怎么排期才扛得住？"
-    },
-    {
-     "title": "Jensen Huang&apos;s scandal highlights TSMC and SK Hynix&apos;s reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
-     "link": "https://www.techmeme.com/261206/p2#a261206p2",
-     "pubDate": "Sun, 06 Dec 2026 01:15:00 -0500",
-     "summary": "Financial Times : Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues &nbsp; &mdash;&nbsp; SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues&nbsp; &mdash;&nbsp",
-     "source": "Techmeme",
-     "zh": "Jensen Huang&apos;s scandal highlights TSMC and SK Hynix&apos;s reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)"
-    },
-    {
-     "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-     "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-     "pubDate": "Sun, 06 Dec 2026 06:12:48 +0000",
-     "summary": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news.ycombinator.com/item?id=50781441 Points: 16 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected"
-    },
-    {
-     "title": "Epic says Fortnite&apos;s Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)",
-     "link": "https://www.techmeme.com/261206/p1#a261206p1",
-     "pubDate": "Sun, 06 Dec 2026 00:50:01 -0500",
-     "summary": "Payton Turkeltaub / Variety : Epic says Fortnite's Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally &nbsp; &mdash;&nbsp; &ldquo;Fortnite's&rdquo; Out of Time event, which featured a one-time concert by Drake, drew ",
-     "source": "Techmeme",
-     "zh": "Epic says Fortnite&apos;s Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)"
     }
    ]
   },
@@ -2242,20 +2250,36 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "下周重磅日程：美联储加不加？加多少？",
+     "link": "https://wallstreetcn.com/articles/3787359",
+     "pubDate": "Sun, 06 Dec 2026 18:38:38 +0800",
+     "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨款12月11日到期，两党谈判卡在伊朗军事行动条款，若未续期，12月12日起部分机构停摆，将打断12月非农与明年1月CPI的发布节奏。 最后是产业与黄仁勋。 下周一，美股将进入“23小时交易”的时代。美",
+     "source": "华尔街见闻",
+     "zh": "下周重磅日程：美联储加不加？加多少？"
+    },
+    {
+     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+     "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+     "pubDate": "Sun, 06 Dec 2026 10:24:14 GMT",
+     "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+     "source": "CNBC",
+     "zh": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+    },
+    {
+     "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948543770.html",
+     "pubDate": "Sun, 06 Dec 2026 18:15:28 +0800",
+     "summary": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问 11月27日，国务院常务会议指出，要依法强化资本市场全链条监管。2026年4月以来，中国证监会组织开展新一轮上市公司治理专项行动，目前已有半年多时间。近日，证监会有关部门负责人就专项行动半年来阶段性进展情况回答记者提问。 一、今年4月，证监会组织开展了新一轮上市公司治理专项行动，请问目前有哪些阶段性进展？ 答：11月27日，国务院常务会议指出，要通过深化改革增强资本市场高质量发展的内生动力，并强调要依法强化资本市场全链条监管。总的来看，上市公司是现代企业制度的率先践行者，但也有一些公司治理机制健全但形似而神不至。本次专项行动就是要通过",
+     "source": "东方财富资讯",
+     "zh": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问"
+    },
+    {
      "title": "新华社权威快报｜我国为重复使用火箭设立标准体系",
      "link": "http://www.eeo.com.cn/2026/1206/1115815.shtml",
      "pubDate": "Sun, 06 Dec 2026 18:13:12 +0800",
      "summary": "12月6日，国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，旨在充分发挥标准化引领带动作用，推动我国重复使用运载火箭高质量发展和高水平安全。 据悉，这一标准体...",
      "source": "经济观察网",
      "zh": "新华社权威快报｜我国为重复使用火箭设立标准体系"
-    },
-    {
-     "title": "全球品牌管理与授权平台Authentic Brands上市估值可能达约250亿至约300亿美元",
-     "link": "https://finance.eastmoney.com/news/1416,202612063948543270.html",
-     "pubDate": "Sun, 06 Dec 2026 17:49:57 +0800",
-     "summary": "全球品牌管理与授权平台Authentic Brands上市估值可能达约250亿至约300亿美元，或于明年上半年进行。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "全球品牌管理与授权平台Authentic Brands上市估值可能达约250亿至约300亿美元"
     },
     {
      "title": "全球减重药迎来超级周期，中国企业已经抢占了产能高地",
@@ -2266,43 +2290,11 @@ window.INDUSTRY_DATA = {
      "zh": "全球减重药迎来超级周期，中国企业已经抢占了产能高地"
     },
     {
-     "title": "闫俊杰：MiniMax发明了稀疏注意力机制MSA",
-     "link": "https://finance.eastmoney.com/news/1535,202612063948543017.html",
-     "pubDate": "Sun, 06 Dec 2026 17:43:32 +0800",
-     "summary": "在2026MiniMax伙伴日上，MiniMax创始人闫俊杰表示，新发布的M4大模型应该是现在国内最好的模型。但公司内部的评分只做到了50 分，还有提升空间。他表示，MiniMax过去一年投入了大量精力，构建AI原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，训练最大量级的模型。目前国内非常缺乏HBM，希望系统设计尽可能少依赖 HBM，为此MiniMax发明了 稀疏注意力机制 MSA ，并把KV的计算放到了SSD里。此外， Minimax 很早就跑通了异构算力，不同的专家模型可以跑在不同的算力上，在强化学习方面几乎不会受到算力的困扰。 （文章来源：",
-     "source": "东方财富股票",
-     "zh": "闫俊杰：MiniMax发明了稀疏注意力机制MSA"
-    },
-    {
-     "title": "MiniMax闫俊杰：下一代视频模型 是智能的视觉表达层",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948542993.html",
-     "pubDate": "Sun, 06 Dec 2026 17:41:08 +0800",
-     "summary": "MiniMax创始人闫俊杰表示，公司的开源视频模型H3开放权重仅4个月，累计下载量已突破2亿次。下一代视频模型，是智能的视觉表达层。他认为，可以将DiT（Diffusion Transformer）架构想象成一种可视化工具，能够与语言模型交互。模型生成能力会越来越强，生成将变得实时、可交互，并对文化娱乐产业产生巨大影响。 （文章来源：证券时报）",
-     "source": "东方财富股票",
-     "zh": "MiniMax闫俊杰：下一代视频模型 是智能的视觉表达层"
-    },
-    {
-     "title": "陈茂波：香港经济稳中向好",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948542751.html",
-     "pubDate": "Sun, 06 Dec 2026 17:39:21 +0800",
-     "summary": "香港特区政府财政司司长陈茂波6日发表网志表示，香港经济稳中向好，今年前三季度按年增长5.1%，为5年来同期最快，全年经济增长预测向上修订至4.8%，招商引资取得一定进展。 陈茂波表示，今年前10个月，香港特区政府投资推广署协助近600家企业，数量已超过去年全年，相关项目预计带来近780亿港元投资和超过1.12万个职位。 陈茂波介绍，香港投资管理有限公司今年以来已投资超过250个项目，其中11家已在港上市。香港整体甲级写字楼空置率连续6个月下降，写字楼租金大致持平；核心购物区街铺空置率连续三个季度回落，企业开始租用更多楼面、扩充业务。特区政府正加大力度，支持更多企业将高增值业务带到香港，扩大在港",
-     "source": "东方财富股票",
-     "zh": "陈茂波：香港经济稳中向好"
-    },
-    {
-     "title": "马斯克：Colossus 2数据中心IT电力容量将在约30天内翻倍",
-     "link": "https://stock.eastmoney.com/news/1416,202612063948542876.html",
-     "pubDate": "Sun, 06 Dec 2026 17:37:02 +0800",
-     "summary": "马斯克在社交平台上发文称，旗下Colossus 2 数据中心 IT 电力 容量将在约30天内增至目前的两倍。Colossus 2目前是全球最大的AI 数据中心 ，IT 电力 容量达1246兆瓦，超过 亚马逊 新卡莱尔园区的1037兆瓦和OpenAI位于阿比林的“星际之门” 数据中心 的824兆瓦。据此推算，Colossus 2的IT 电力 容量届时将达到约2.5吉瓦。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "马斯克：Colossus 2数据中心IT电力容量将在约30天内翻倍"
-    },
-    {
      "title": "十大机构论市：A股向下有支撑 跨年行情的条件正在积累",
      "link": "https://finance.eastmoney.com/news/1345,202612063948543189.html",
      "pubDate": "Sun, 06 Dec 2026 17:32:59 +0800",
      "summary": "本周沪指上涨0.34%，深证成指下跌1.04%，创业板指下跌3.68%。下周A股将如何运行？我们汇总了各大机构的最新投资策略，供投资者参考。 国金策略：海外紧缩预期拐点或已出现 市场等待新需求叙事的出现 本周五（2026-12-04）晚上美国非农数据公布，新增非农就业人数大幅不及预期，非农数据的爆冷让美联储的货币政策开始面临经济降温的掣肘，美国经济过去依赖于AI拉动，三季度大概率就是拉动效应最明显的时候，往后AI基建拉动的衰减可能导致经济继续降温，海外紧缩预期的拐点或已出现。流动性宽松下，市场开始等待新需求叙事的出现。当AI基建投资进入增速放缓期，属于非AI领域的“衰退宽松”期才会真正到来。当",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "十大机构论市：A股向下有支撑 跨年行情的条件正在积累"
     },
     {
@@ -2370,14 +2362,6 @@ window.INDUSTRY_DATA = {
      "zh": "外媒：日本央行告知日本政府本月将决定加息"
     },
     {
-     "title": "北京超摩老股溢价5成交易：上市公司奥瑞德出售 社保出资背景基金接手",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948524439.html",
-     "pubDate": "Sun, 06 Dec 2026 15:25:57 +0800",
-     "summary": "围绕算力需求展开的芯片交易仍在继续。 奥瑞德 近日发布公告，拟以4000万元转让北京超摩科技有限公司（下称“北京超摩”）2%股权，同时受让一只持有超摩股权的基金份额。 按照公告披露的金额计算， 这轮老股交易对应的北京超摩整体股权定价为20亿元，较今年6月披露的A轮13.05亿元的投后估值，上涨约53%。 接手 奥瑞德 老股的，包括老股东无锡国资背景的无锡尚稳、宜兴锦湖海贝杉摩、华泰国金成长基金以及深圳新智元三号。 其中，江苏华泰国金科创成长股权投资基金超过98%的出资额，来自江苏社保科创基金。 社保出资体系下的基金拟入场 奥瑞德 投资北京超摩的时间并不长。 今年3月，奥瑞德与其他投资方共同参与",
-     "source": "东方财富资讯",
-     "zh": "北京超摩老股溢价5成交易：上市公司奥瑞德出售 社保出资背景基金接手"
-    },
-    {
      "title": "“后量子加密”紧迫度急升，这对网安行业机遇有多大？",
      "link": "https://wallstreetcn.com/articles/3787450",
      "pubDate": "Sun, 06 Dec 2026 15:13:36 +0800",
@@ -2408,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
      "source": "CNBC",
      "zh": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?"
-    },
-    {
-     "title": "机密机制被破？相比AI，比特币更怕“低效的去中心化治理”",
-     "link": "https://wallstreetcn.com/articles/3787446",
-     "pubDate": "Sun, 06 Dec 2026 13:53:53 +0800",
-     "summary": "面对人工智能与量子计算带来的加密安全警报，摩根士丹利认为比特币真正的脆弱之处是其缺乏中央协调机制的去中心化治理模式 。 追风交易台消息，12月3日，摩根士丹利Felix Stratmann团队研报指出， 目前没有任何公开证据表明比特币的数字签名算法已被攻破，美国政府联合声明也评估相关技术进展尚未构成直接、广泛的威胁。 但摩根士丹利警告， 比特币去中心化治理机制难以快速响应安全升级。 与传统金融不同，加密货币的不可逆特性意味着一旦私钥泄露，资产无法追回，而比特币任何规则变更均需全网广泛共识，Taproot升级历时近四年即为佐证。 目前加密货币社区围绕算法选择、激活路径及约700万枚休眠币处置三大",
-     "source": "华尔街见闻",
-     "zh": "机密机制被破？相比AI，比特币更怕“低效的去中心化治理”"
     },
     {
      "title": "Could Buffett have thrived in a post-American world?",
@@ -2474,12 +2450,44 @@ window.INDUSTRY_DATA = {
      "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
     },
     {
-     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-     "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-     "pubDate": "Sat, 05 Dec 2026 21:33:46 GMT",
-     "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
-     "source": "CNBC",
-     "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
+     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
+    },
+    {
+     "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
+     "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
+     "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters"
+    },
+    {
+     "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+     "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 19:33:59 GMT",
+     "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+     "source": "Financial Times",
+     "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
     }
    ]
   },

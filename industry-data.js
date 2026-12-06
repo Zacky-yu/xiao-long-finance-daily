@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 02:32:01",
+ "generated_at": "2026/12/7 02:52:04",
  "recent_days": 7,
  "industries": [
   {
@@ -1090,6 +1090,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+     "link": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
+     "pubDate": "Sun, 06 Dec 2026 18:46:57 +0000",
+     "summary": "Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday.",
+     "source": "STAT News",
+     "zh": "Ebola relief supply workers killed in Congo armed attack, WHO chief says"
+    },
+    {
+     "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+     "link": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+     "pubDate": "Sun, 06 Dec 2026 18:39:07 +0000",
+     "summary": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\"",
+     "source": "STAT News",
+     "zh": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+    },
+    {
      "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
      "link": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
      "pubDate": "Sat, 05 Dec 2026 11:00:43 +0000",
@@ -1154,28 +1170,12 @@ window.INDUSTRY_DATA = {
      "zh": "Jazz says epilepsy drug achieved 'profound' reduction in seizures in early study"
     },
     {
-     "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
-     "link": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
-     "pubDate": "Fri, 04 Dec 2026 16:01:00 +0000",
-     "summary": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
-     "source": "STAT News",
-     "zh": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug"
-    },
-    {
      "title": "Details about gene therapy death raise questions about brain-targeting approach",
      "link": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
      "pubDate": "Fri, 04 Dec 2026 15:00:10 +0000",
      "summary": "Last year, a promising new technology for delivering genes into the brain through a simple blood infusion led to a young child’s death. The therapy, developed by Capsida Biotherapeutics, was the first in a coming ...",
      "source": "Endpoints News",
      "zh": "Details about gene therapy death raise questions about brain-targeting approach"
-    },
-    {
-     "title": "STAT+: Up and down the ladder: The latest comings and goings",
-     "link": "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss",
-     "pubDate": "Fri, 04 Dec 2026 14:59:55 +0000",
-     "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
-     "source": "STAT News",
-     "zh": "STAT+：上下阶梯：最新动态"
     },
     {
      "title": "Roche probes 'potential' cyber incident; Arrowhead provides Ph1/2a obesity data",
@@ -1538,6 +1538,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+     "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+     "pubDate": "Sun, 06 Dec 2026 13:36:49 -0500",
+     "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+     "source": "BleepingComputer",
+     "zh": "Principal Financial Group hit by cyberattack, takes systems offline"
+    },
+    {
      "title": "FBI urges automated defenses against AI-powered cyberattacks",
      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
      "pubDate": "Sun, 06 Dec 2026 12:23:14 -0500",
@@ -1600,14 +1608,6 @@ window.INDUSTRY_DATA = {
      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
      "source": "BleepingComputer",
      "zh": "GL.iNet admits using reverse shells on routers during breach response"
-    },
-    {
-     "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-     "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-     "pubDate": "Sat, 05 Dec 2026 09:10:19 -0500",
-     "summary": "[...]",
-     "source": "BleepingComputer",
-     "zh": "CTM360: Fake Google Play and App Store pages push casino scams"
     },
     {
      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
+     "link": "https://www.techmeme.com/261206/p10#a261206p10",
+     "pubDate": "Sun, 06 Dec 2026 13:35:22 -0500",
+     "summary": "Jim VandeHei / Axios : Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases &nbsp; &mdash;&nbsp; I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating i",
+     "source": "Techmeme",
+     "zh": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)"
+    },
+    {
      "title": "AI labs profit from panics like the one over Anthropic&apos;s lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
      "link": "https://www.techmeme.com/261206/p9#a261206p9",
      "pubDate": "Sun, 06 Dec 2026 13:20:27 -0500",
@@ -1757,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "How fast can *you* break an elliptic curve?",
      "link": "https://ecdlp.live/",
      "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 38 # Comments: 3",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 50 # Comments: 6",
      "source": "Hacker News",
      "zh": "How fast can *you* break an elliptic curve?"
     },
@@ -1773,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
      "link": "https://opsh.dev/",
      "pubDate": "Sun, 06 Dec 2026 17:20:26 +0000",
-     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 7 # Comments: 2",
+     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 8 # Comments: 2",
      "source": "Hacker News",
      "zh": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
     },
@@ -1789,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Mid-conversation system instructions in the Gemini API",
      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
      "pubDate": "Sun, 06 Dec 2026 17:08:35 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 20 # Comments: 4",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 24 # Comments: 4",
      "source": "Hacker News",
      "zh": "Mid-conversation system instructions in the Gemini API"
     },
@@ -1805,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
      "pubDate": "Sun, 06 Dec 2026 16:38:31 +0000",
-     "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 21 # Comments: 8",
+     "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 27 # Comments: 16",
      "source": "Hacker News",
      "zh": "Using Kindle Paperwhite first gen (5th gen) in 2026"
     },
@@ -1821,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
      "link": "https://cactuscompute.com/blog/mirage",
      "pubDate": "Sun, 06 Dec 2026 16:35:19 +0000",
-     "summary": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 19 # Comments: 4",
+     "summary": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 20 # Comments: 5",
      "source": "Hacker News",
      "zh": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB"
     },
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
      "source": "WIRED",
      "zh": "Akai MPC Sample Review: I Made a Beat in 5 Minutes"
-    },
-    {
-     "title": "公募基金市场近期关注",
-     "link": "https://www.tmtpost.com/8230841.html",
-     "pubDate": "Sun, 06 Dec 2026 18:55:47 +0800",
-     "summary": "根据国家统计局发布的最新数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，表明制造业生产活动较上月扩张。政府应从扩内需、纾困市场主体等多维度协同发力，夯实经济企稳回升基础。",
-     "source": "钛媒体",
-     "zh": "公募基金市场近期关注"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to cancel your SiriusXM account",
+     "link": "https://www.engadget.com/2334233/how-to-cancel-siriusxm-account/",
+     "pubDate": "Sun, 06 Dec 2026 18:45:00 +0000",
+     "summary": "Canceling SiriusXM doesn't have to be a hassle. Learn which route fits your situation and how to avoid paying for one more month you won't use.",
+     "source": "Engadget",
+     "zh": "How to cancel your SiriusXM account"
+    },
+    {
+     "title": "Here's why your emails might be going to spam (and how you can fix it)",
+     "link": "https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix/",
+     "pubDate": "Sun, 06 Dec 2026 18:30:00 +0000",
+     "summary": "Your emails could be landing in spam without you ever knowing. Learn why filters flag messages and what can help your emails reach the inbox.",
+     "source": "Engadget",
+     "zh": "Here's why your emails might be going to spam (and how you can fix it)"
+    },
     {
      "title": "Vote on your favorite phone of 2026: final round",
      "link": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
@@ -2032,22 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "This Windows machine can go toe-to-toe with Apple's latest MBP when it comes to display quality and battery life, but still lags in one key aspect.",
      "source": "Engadget",
      "zh": "Which Windows laptop is most similar to the MacBook Pro?"
-    },
-    {
-     "title": "The pros and cons of buying a larger TV",
-     "link": "https://www.engadget.com/2333880/pros-cons-buying-larger-tv/",
-     "pubDate": "Sun, 06 Dec 2026 17:15:00 +0000",
-     "summary": "A huge TV may be great for watch parties, video games and action movies, but there is such a thing as a television that's too big for your space.",
-     "source": "Engadget",
-     "zh": "The pros and cons of buying a larger TV"
-    },
-    {
-     "title": "10 useful Samsung Galaxy Modes and Routines you're probably not using",
-     "link": "https://www.engadget.com/2330842/samsung-galaxy-phone-useful-modes-routines/",
-     "pubDate": "Sun, 06 Dec 2026 17:15:00 +0000",
-     "summary": "Don't waste time on boring, repetitive tasks when your Samsung phone can customize itself and take actions based on what you're doing.",
-     "source": "Engadget",
-     "zh": "10 useful Samsung Galaxy Modes and Routines you're probably not using"
     },
     {
      "title": "Reader photos of the year mini-challenge begins: Show us your best shot from 2026",
@@ -2242,12 +2242,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+     "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 18:41:00 GMT",
+     "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
+     "source": "MarketWatch",
+     "zh": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine."
+    },
+    {
+     "title": "Meta removes 1.5M Australian teen accounts as ban faces scrutiny",
+     "link": "https://seekingalpha.com/news/4679795-meta-removes-1_5m-australian-teen-accounts-as-ban-faces-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 13:39:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Meta removes 1.5M Australian teen accounts as ban faces scrutiny"
+    },
+    {
+     "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+     "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 18:39:00 GMT",
+     "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+     "source": "MarketWatch",
+     "zh": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda."
+    },
+    {
+     "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 18:30:00 GMT",
+     "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+     "source": "MarketWatch",
+     "zh": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?"
+    },
+    {
+     "title": "欧洲央行Moulin表示 12月加息“可能有必要”",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948625016.html",
+     "pubDate": "Mon, 07 Dec 2026 02:26:36 +0800",
+     "summary": "欧洲央行Moulin表示，12月加息“可能有必要”。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "欧洲央行Moulin表示 12月加息“可能有必要”"
+    },
+    {
+     "title": "脑机接口产业加速破局 产业链协同打开发展新空间",
+     "link": "https://finance.eastmoney.com/news/1355,202612073948623016.html",
+     "pubDate": "Mon, 07 Dec 2026 02:10:42 +0800",
+     "summary": "近日，在上海举行的浦江创新论坛·2026 脑机接口 大会上，三位脊髓损伤受试者端坐轮椅之上，抬手、落笔，在平板电脑上一笔一画认真地写下十个字：“ 脑机接口 临床应用元年 ”。在业内看来，这歪扭却坚定的笔画背后，是患者的亲身蜕变，也是国产脑机技术突破桎梏、赋能生命康复最真实和最有力量的临床答卷。 脑机接口 ，被称为下一代的交互入口。它连接的不只是大脑与机器，更是科学与产业、 医院 与场景、今天的实验室与明天的生活。上海证券报记者采访获悉，随着脑机接口单点技术的突破，产业链协同正在成为加速破局、打开发展新空间的关键所在。 新品竞发：前沿技术集中亮相 多款脑机接口领域前沿技术和产品在本次大会上迎来首",
+     "source": "东方财富股票",
+     "zh": "脑机接口产业加速破局 产业链协同打开发展新空间"
+    },
+    {
      "title": "Consumer discretionary outperforms market during holiday season",
      "link": "https://seekingalpha.com/news/4679769-consumer-discretionary-outperforms-market-during-holiday-season?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 13:05:28 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Consumer discretionary outperforms market during holiday season"
+    },
+    {
+     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 18:00:00 GMT",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "source": "MarketWatch",
+     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     },
     {
      "title": "稳市政策效果持续显现 多路资金加力入市",
@@ -2322,20 +2378,20 @@ window.INDUSTRY_DATA = {
      "zh": "三十载砺剑 珠海航展“蝶变”见证中国制造奇迹"
     },
     {
-     "title": "“六张网”建设释放机遇 基建上市公司借力打造新增长点",
-     "link": "https://finance.eastmoney.com/news/11215,202612073948622916.html",
-     "pubDate": "Mon, 07 Dec 2026 01:39:48 +0800",
-     "summary": "◎记者于祥明 2026年，“六张网”建设为细分市场释放新机遇，政策蓝图带来的红利实实在在落进上市公司的合同账本上，也助推基建上市公司迎来估值重塑。 近日， 中国建筑 、 中国中铁 、 中国电建 、 中国能建 、 中国中冶 、 中国交建 等多家基建类上市公司纷纷表态，“六张网”建设投资不仅是“量的增长”，更是“质的提升”。“六张网”建设投资正助推相关公司订单结构发生实质性变化，有投资机构表示，基建类上市公司估值逻辑的重塑也在生变。 “六张网”带来新订单 进入四季度，“六张网”建设投资正稳步落地。与此同时，新的项目合同订单也实实在在地呈现在上市公司的账本上。 “平陆运河智慧枢纽、武 深高速 云翼绿",
-     "source": "东方财富股票",
-     "zh": "“六张网”建设释放机遇 基建上市公司借力打造新增长点"
+     "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+     "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 17:32:00 GMT",
+     "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+     "source": "MarketWatch",
+     "zh": "Don’t sleep on the stock market today. Trading will go on for 23 hours."
     },
     {
-     "title": "短期扰动不改修复行情 A股韧性有望逐步显现",
-     "link": "https://finance.eastmoney.com/news/11215,202612073948623571.html",
-     "pubDate": "Mon, 07 Dec 2026 01:39:45 +0800",
-     "summary": "□ 华安证券 ：A股微观流动性已有边际改善，海外扰动持续加剧的可能性有限 □ 方正证券 ：如果市场出现二次探底，将是布局反弹行情的较 好时 机 □ 中银国际证券：投资者应保持定力与耐心，借助A股二次回踩的窗口积极寻找高性价比标的 □ 中国银河 证券：随着美股23小时交易落地，原有隔夜信息缓冲作用弱化，海外定价信号传导即时化 □ 华西证券 ：建议均衡配置“稳健”与“弹性”两条主线 □ 国金证券 ：建议投资者持续关注大宗商品，以及产能周期处于健康状态的消费、原材料、 机械设备 板块 □ 中信证券 ：建议投资者采取长线思维配置，聚焦“杠铃中段”质量型组合 ◎记者汪友若 过去一周，A股整体先扬后抑。1",
-     "source": "东方财富股票",
-     "zh": "短期扰动不改修复行情 A股韧性有望逐步显现"
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 17:30:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     {
      "title": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
@@ -2370,14 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows"
     },
     {
-     "title": "Trump calls for a 'giant' Fed rate cut this week",
-     "link": "https://seekingalpha.com/news/4679791-trump-calls-for-a-giant-fed-rate-cut-this-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 11:29:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump calls for a 'giant' Fed rate cut this week"
-    },
-    {
      "title": "StanChart suffers digital outage while upgrading security systems",
      "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
      "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
@@ -2386,36 +2434,12 @@ window.INDUSTRY_DATA = {
      "zh": "StanChart suffers digital outage while upgrading security systems"
     },
     {
-     "title": "特朗普敦促美联储大幅降息",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
-     "pubDate": "Sun, 06 Dec 2026 23:19:16 +0800",
-     "summary": "美国总统特朗普当地时间12月6日在社交媒体发文，批评美国利率过高，将责任归咎于美联储，并敦促美联储迅速大幅降息。特朗普称，美国利率“过高”，美国目前不存在真正的通胀，甚至出现了通货紧缩。他还表示，美国目前支付的利率高于一些依赖美国贸易支持、否则可能破产的国家。 特朗普称，美联储的利率政策导致美国住房市场陷入“停滞”，其他行业也可能受到影响。他强调，美国需要的不是小幅降息，而是大幅降息，以便将资金用于偿还债务，而不是继续支付不断累积的利息。特朗普敦促美联储尽快采取行动，并称“时间至关重要”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "特朗普敦促美联储大幅降息"
-    },
-    {
-     "title": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
-     "link": "https://stock.eastmoney.com/news/11228,202612063948590259.html",
-     "pubDate": "Sun, 06 Dec 2026 22:22:52 +0800",
-     "summary": "美国司法部长托德·布兰奇当地时间12月6日在接受采访时表示，美国司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋涉嫌犯罪。布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但 英伟达 一直在配合相关调查。针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说法，布兰奇表示，他认同特朗普的判断。他指出，问题在于司法部是否掌握黄仁勋或 英伟达 犯罪的证据，对此答案是“绝对没有”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
-    },
-    {
      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
      "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
      "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
      "source": "CNBC",
      "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
-    },
-    {
-     "title": "“吸金”超百亿后 脑机接口拼什么？",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948578589.html",
-     "pubDate": "Sun, 06 Dec 2026 21:29:56 +0800",
-     "summary": "2026年被称为 脑机接口 “临床应用元年”。 这一年，首款植入式 脑机接口 医疗器械 获批上市并开出首张处方，赛道融资规模预估已突破百亿元，多家头部企业启动上市进程， 脑机接口 正加速从实验室走向临床和市场。 热度之下，“场景”仍然是行业的“终极命题”。严肃医疗是技术攻坚和资本投入最集中的方向，但周期长、兑现慢；消费级产品早已进入市场，数量最多，却良莠不齐；工业、军事等新场景也在起步。哪些场景能率先跑通商业闭环？不同场景的价值锚点又在哪里？ 从更长远看，脑机接口还被视作AI时代人机交互的关键桥梁，有专家将其比作AI时代的“文艺复兴”。但要走到那一步，行业仍需回答一个更根本的问题：如何真正读懂",
-     "source": "东方财富资讯",
-     "zh": "“吸金”超百亿后 脑机接口拼什么？"
     },
     {
      "title": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报",
@@ -2432,22 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
      "source": "Financial Times",
      "zh": "How Poland caught up with Japan and Britain"
-    },
-    {
-     "title": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948564634.html",
-     "pubDate": "Sun, 06 Dec 2026 19:39:08 +0800",
-     "summary": "12月6日晚间，摩尔线程发布公告称，公司全功能GPU（图形处理器）产品MTT S5000，首次在单体智算集群层面实现2万卡批量交付。 这意味着，国产全功能GPU的规模化商用，正在加速迈向万卡级集群持续落地的新阶段。 截至12月4日收盘，摩尔线程股价报272.57元/股，总市值为1281亿元。 2万卡交付刷新单体纪录 在当前国产 AI芯片 的商业化进程中，能否在单一大型智算项目中实现稳定、足额的万卡级交付，是检验厂商工程化与量产能力的试金石。 摩尔线程公告称，此次项目由终端客户主导建设，通过OEM（原始设备制造商）及经销渠道向公司下达订单，累计对应MTT S5000产品数量达2万卡。 近期，摩尔",
-     "source": "东方财富资讯",
-     "zh": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付"
-    },
-    {
-     "title": "12月6日晚间沪深上市公司重大事项公告最新快递",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948564415.html",
-     "pubDate": "Sun, 06 Dec 2026 19:32:19 +0800",
-     "summary": "沪深两市多家上市公司12月6日晚间发布公司公告，以下为重要公告汇总。 【品大事】 北方稀土 ：甘肃 稀土 高性能低 钴 新型 稀土 贮氢粉NRL-NTH通过客户前期验证 据 北方稀土 消息，近日，甘肃 稀土 自主研发的高性能低 钴 新型稀土贮氢粉NRL-NTH成功完成客户前期验证，产品各项电化学指标均满足客户预期标准。 行云科技 ：目前已入库待交付的服务器超200台 行云科技 接受机构调研时表示，目前国内高端算力供给持续紧张，市场存在明显的供需错配，头部客户算力业务扩张提速。今年公司累计公告披露的算力相关订单规模已超过200亿元。今年下半年以来，公司订单稳步交付、陆续起租，并已经完成大客户多轮",
-     "source": "东方财富资讯",
-     "zh": "12月6日晚间沪深上市公司重大事项公告最新快递"
     },
     {
      "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
@@ -2472,14 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨款12月11日到期，两党谈判卡在伊朗军事行动条款，若未续期，12月12日起部分机构停摆，将打断12月非农与明年1月CPI的发布节奏。 最后是产业与黄仁勋。 下周一，美股将进入“23小时交易”的时代。美",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：美联储加不加？加多少？"
-    },
-    {
-     "title": "法拉第未来收到纳斯达克摘牌决定 拟申请听证",
-     "link": "https://stock.eastmoney.com/news/11228,202612063948557165.html",
-     "pubDate": "Sun, 06 Dec 2026 18:31:40 +0800",
-     "summary": "法拉第未来 （NASDAQ:FFAI）宣布，公司已收到 纳斯达克 工作人员的认定函，被告知公司已不再满足 纳斯达克 上市规则第5550(a)(2)条的持续上市要求，该规则要求上市证券须维持每股最低买盘价不低于1美元。 法拉第未来 表示，公司计划及时向 纳斯达克 听证小组请求听证，对决定提出上诉，并采取其他积极的补救措施，以保持其持续上市地位。 11月30日， 法拉第未来 收到纳斯达克通知函，被告知其股票在10月15日至11月27日期间，连续30个交易日收盘买入价低于1美元，不符合纳斯达克持续上市要求。 值得注意的是，法拉第未来今年7月24日已经实施了150股合并为1股的反向拆股，因此此次不再享",
-     "source": "东方财富资讯",
-     "zh": "法拉第未来收到纳斯达克摘牌决定 拟申请听证"
     }
    ]
   },

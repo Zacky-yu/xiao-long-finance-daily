@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 06:41:31",
+ "generated_at": "2026/12/7 06:51:55",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Tesla–SpaceX Merger Likely Coming Soon",
+     "link": "https://cleantechnica.com/2026/12/06/tesla-spacex-merger-likely-coming-soon/",
+     "pubDate": "Sun, 06 Dec 2026 22:39:45 +0000",
+     "summary": "The idea of Tesla and SpaceX merging has grown a lot throughout the past several months. With how much effort is getting put into it and how it would essentially make Elon Musk the unchecked king of the combine company (even much more than he already is at Tesla), I ... [continued] The post Tesla–Sp",
+     "source": "CleanTechnica",
+     "zh": "Tesla–SpaceX Merger Likely Coming Soon"
+    },
+    {
      "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
      "link": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
      "pubDate": "Sun, 06 Dec 2026 16:00:00 -0600",
@@ -920,14 +928,6 @@ window.INDUSTRY_DATA = {
      "summary": "BEVs are up again, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 8% year over year (YoY) globally in October, ending the month at around 2.08 million units, not that far from the all-time record set last December (2.17 million). Once again, BEVs (+17% YoY) and ... ",
      "source": "CleanTechnica",
      "zh": "Top Selling Electric Vehicles in the World — 32% EV Share in November!"
-    },
-    {
-     "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
-     "link": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
-     "pubDate": "Sun, 06 Dec 2026 00:43:16 +0000",
-     "summary": "BEVs remain in high demand in Europe, with pure electrics reaching a record 32% share last month thanks to 358,000 fully electric passenger cars being registered in Europe. That is a 53%(!) increase year over year (YoY). By comparison, in October 2025, the BEV share was 21%…. Not bad, eh? ... [conti",
-     "source": "CleanTechnica",
-     "zh": "BMW Wins in 32% BEV Share European Market — October EV Sales Update"
     },
     {
      "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "算力出海的四张牌：谁在计划，谁签了合同，谁真的收到钱",
+     "link": "https://www.huxiu.com/article/4911358.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 06:31:01 +0800",
+     "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中&nbsp;谭 开篇：三份材料，三种阶段 12月4日，彩讯股份在互动平台回答了一个提问。这家公司的答复分三层：已加入中国移动\"聚星计划\"；全资子公司基智智能储备多语种技术，计划将智算能力延伸至东南亚、中东等市场，通过与当地伙伴联合运营推进本地化适配与合规；目前相关业务处于市场拓展阶段，公司不对其业绩贡献作预测（互动平台答复口径，财联社当日转述）。三层读完，没有一个客户名字，没有一个金额，没有一个时间表。 往回倒两个多月。9月7日，彭博报道：马来西亚正在认真评估把华为昇腾910C芯片作为一项规模20亿令吉AI计划的核心，这笔钱约折合33.19亿元人民币",
+     "source": "虎嗅",
+     "zh": "算力出海的四张牌：谁在计划，谁签了合同，谁真的收到钱"
+    },
+    {
      "title": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
      "link": "https://www.techmeme.com/261206/p13#a261206p13",
      "pubDate": "Sun, 06 Dec 2026 17:10:01 -0500",
@@ -1757,23 +1765,47 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: German Enigma Machine Walkthrough",
      "link": "https://raemond.com/enigma/",
      "pubDate": "Sun, 06 Dec 2026 21:36:50 +0000",
-     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 20 # Comments: 0",
+     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 33 # Comments: 2",
      "source": "Hacker News",
      "zh": "Show HN: German Enigma Machine Walkthrough"
     },
     {
-     "title": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies",
-     "link": "https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php",
-     "pubDate": "Sun, 06 Dec 2026 21:01:17 +0000",
-     "summary": "Article URL: https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php Comments URL: https://news.ycombinator.com/item?id=50787711 Points: 13 # Comments: 1",
+     "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+     "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+     "pubDate": "Sun, 06 Dec 2026 21:36:40 +0000",
+     "summary": "Article URL: https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377 Comments URL: https://news.ycombinator.com/item?id=50788056 Points: 13 # Comments: 1",
      "source": "Hacker News",
-     "zh": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies"
+     "zh": "Lisp machines refuse to stay consigned to the parentheses of history"
+    },
+    {
+     "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+     "link": "https://github.com/matu6968/open-mt7601u-fw",
+     "pubDate": "Sun, 06 Dec 2026 21:33:36 +0000",
+     "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Open source firmware for MediaTek MT7601U USB WiFi cards"
+    },
+    {
+     "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+     "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+     "pubDate": "Sun, 06 Dec 2026 21:29:40 +0000",
+     "summary": "Article URL: http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html Comments URL: https://news.ycombinator.com/item?id=50787980 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU"
+    },
+    {
+     "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+     "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+     "pubDate": "Sun, 06 Dec 2026 21:26:22 +0000",
+     "summary": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 4 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2"
     },
     {
      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
      "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
      "pubDate": "Sun, 06 Dec 2026 20:48:15 +0000",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 79 # Comments: 17",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 87 # Comments: 25",
      "source": "Hacker News",
      "zh": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens"
     },
@@ -1784,22 +1816,6 @@ window.INDUSTRY_DATA = {
      "summary": "Raphael Satter / Reuters : Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research &nbsp; &mdash;&nbsp; The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography",
      "source": "Techmeme",
      "zh": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)"
-    },
-    {
-     "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-     "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-     "pubDate": "Sun, 06 Dec 2026 20:21:36 +0000",
-     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 218 # Comments: 111",
-     "source": "Hacker News",
-     "zh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
-    },
-    {
-     "title": "Learnings from running an LLM honeypot network",
-     "link": "https://vectoral.com/blog/llm-honeypot-network",
-     "pubDate": "Sun, 06 Dec 2026 20:02:17 +0000",
-     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 34 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Learnings from running an LLM honeypot network"
     },
     {
      "title": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)",
@@ -1824,14 +1840,6 @@ window.INDUSTRY_DATA = {
      "summary": "Zeynep Tufekci / New York Times : AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals &nbsp; &mdash;&nbsp; As I sat in a medical waiting room early Monday morning, I was startled to see the loca",
      "source": "Techmeme",
      "zh": "AI labs profit from panics like the one over Anthropic&apos;s lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)"
-    },
-    {
-     "title": "How fast can you break an elliptic curve?",
-     "link": "https://ecdlp.live/",
-     "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 181 # Comments: 52",
-     "source": "Hacker News",
-     "zh": "How fast can you break an elliptic curve?"
     },
     {
      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
      "source": "钛媒体",
      "zh": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化"
-    },
-    {
-     "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
-     "link": "https://www.wired.com/gallery/the-best-space-heaters/",
-     "pubDate": "Sun, 06 Dec 2026 11:30:00 +0000",
-     "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
-     "source": "WIRED",
-     "zh": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "4 ways to make your old iPad feel faster",
+     "link": "https://www.engadget.com/2334804/ways-make-old-ipad-feel-faster/",
+     "pubDate": "Sun, 06 Dec 2026 22:30:00 +0000",
+     "summary": "Your older iPad might be a bit slower, but it doesn't have to be painfully slow when you put a few tips into practice.",
+     "source": "Engadget",
+     "zh": "4 ways to make your old iPad feel faster"
+    },
     {
      "title": "5 cool apps you should try out on your iPhone Duo",
      "link": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
@@ -2040,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.",
      "source": "Engadget",
      "zh": "How Google Maps uses AI to forecast traffic"
-    },
-    {
-     "title": "The downsides of switching from Fitbit to Apple Watch",
-     "link": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
-     "pubDate": "Sun, 06 Dec 2026 21:00:00 +0000",
-     "summary": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
-     "source": "Engadget",
-     "zh": "The downsides of switching from Fitbit to Apple Watch"
     },
     {
      "title": "Vote on your favorite phone of 2026: final round",
@@ -2242,12 +2242,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "伊朗革命卫队海军：在霍尔木兹海峡通过电子战手段俘获第10架美军无人机",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948640857.html",
-     "pubDate": "Mon, 07 Dec 2026 06:22:04 +0800",
-     "summary": "伊朗革命卫队海军：在霍尔木兹海峡通过 电子 战手段俘获第10架美军 无人机 。 （文章来源：新浪财经快讯）",
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 22:46:00 GMT",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
+     "title": "GPU助量子计算机实时捕获并纠正错误",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948641360.html",
+     "pubDate": "Mon, 07 Dec 2026 06:43:33 +0800",
+     "summary": "据英国《新科学家》杂志网站近日报道，美国量子公司Quantinuum的一项最新实验表明，对训练和部署 人工智能 （AI）系统至关重要的图形处理单元（GPU），在推动量子 计算机 走向实用化方面大有可为，因为它们不仅性能卓越，且编程难度相对较低。该公司首次利用 英伟达 公司的GPU，使其量子 计算机 具备了实时捕获并纠正自身错误的能力。 量子 计算机 的基本组件是量子比特，计算机通过操纵其量子态进行计算。然而，量子比特极易受噪声干扰而出错。为使量子计算机真正走向实用，科学家必须借助量子纠错技术。 量子纠错技术的核心思路是，将多个容易出错的物理量子比特编码成一个更稳定的逻辑量子比特，再利用解码器实",
      "source": "东方财富股票",
-     "zh": "伊朗革命卫队海军：在霍尔木兹海峡通过电子战手段俘获第10架美军无人机"
+     "zh": "GPU助量子计算机实时捕获并纠正错误"
+    },
+    {
+     "title": "Verastem reports tumor responses in early lung cancer trial",
+     "link": "https://seekingalpha.com/news/4679805-verastem-reports-tumor-responses-in-early-lung-cancer-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 17:38:47 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Verastem reports tumor responses in early lung cancer trial"
+    },
+    {
+     "title": "AI“口头赋能”领导力？调研显示：八成高管夸之，仅两成每天用",
+     "link": "https://finance.eastmoney.com/news/1354,202612073948641070.html",
+     "pubDate": "Mon, 07 Dec 2026 06:37:18 +0800",
+     "summary": "近日， 埃森哲 最新“变革脉动”（Pulse of Change）调研访问了200位中国企业高管和200位企业员工，系统观察了企业上下运用AI的现状、对现实问题和新挑战的认知，以及对于未来的预期。 调研结果显示，超过八成的中国企业高管表示，使用生成式AI的经历让其相信AI蕴含着更大潜力来影响业务。而在日常工作中， 每天使用生成式AI的高管比例只有21% ，明显低于全球的41%，更多企业高管（56%）的使用频率为每周至少一次。 AI转型是企业“一把手”工程 越来越多的企业正在用AI优化流程。 上述调研显示，41%的中国企业计划连接或整合多个流程，15%计划以AI为核心做端到端的重塑，只有6%的企",
+     "source": "东方财富股票",
+     "zh": "AI“口头赋能”领导力？调研显示：八成高管夸之，仅两成每天用"
+    },
+    {
+     "title": "时隔三个月，王兴兴大幅提前机器人应用时间表：最快明年",
+     "link": "https://finance.eastmoney.com/news/11134,202612073948641297.html",
+     "pubDate": "Mon, 07 Dec 2026 06:37:17 +0800",
+     "summary": "中经记者索寒雪北京报道 2026年11月30日，第九届中国企业论坛在京举行。宇树科技创始人兼CEO王兴兴在主论坛演讲时表示， 明年可能真正实现将一台 机器人 带到80%左右的陌生场景 ，通过语音指令完成80%的任务。 《中国经营报》记者注意到，2026年8月20日，在2026世界 机器人 大会上，王兴兴曾预计，通过语音指令让 机器人 完成80%的任务，“ 快则两到三年，慢则五到十年 ”。 具身智能时刻 王兴兴表示，目前真正困扰 机器人 行业大规模推广的是泛化能力不足。目前还无法做到将 机器人 带到任何一个家庭，在零训练的场景下直接开始干活。这一技术瓶颈尚未完全突破，面对各种新场景时， 机器人 ",
+     "source": "东方财富股票",
+     "zh": "时隔三个月，王兴兴大幅提前机器人应用时间表：最快明年"
+    },
+    {
+     "title": "“六张网”建设释放机遇 基建上市公司借力打造新增长点",
+     "link": "https://stock.eastmoney.com/news/11215,202612073948622916.html",
+     "pubDate": "Mon, 07 Dec 2026 06:32:48 +0800",
+     "summary": "◎记者于祥明 2026年，“六张网”建设为细分市场释放新机遇，政策蓝图带来的红利实实在在落进上市公司的合同账本上，也助推基建上市公司迎来估值重塑。 近日， 中国建筑 、 中国中铁 、 中国电建 、 中国能建 、 中国中冶 、 中国交建 等多家基建类上市公司纷纷表态，“六张网”建设投资不仅是“量的增长”，更是“质的提升”。“六张网”建设投资正助推相关公司订单结构发生实质性变化，有投资机构表示，基建类上市公司估值逻辑的重塑也在生变。 “六张网”带来新订单 进入四季度，“六张网”建设投资正稳步落地。与此同时，新的项目合同订单也实实在在地呈现在上市公司的账本上。 “平陆运河智慧枢纽、武 深高速 云翼绿",
+     "source": "东方财富股票",
+     "zh": "“六张网”建设释放机遇 基建上市公司借力打造新增长点"
+    },
+    {
+     "title": "乐元素《白银之城》1.0版本PV公布；方块游戏宣布《仙剑三：重制》立项｜游戏早参",
+     "link": "https://finance.eastmoney.com/news/1355,202612073948641140.html",
+     "pubDate": "Mon, 07 Dec 2026 06:31:27 +0800",
+     "summary": "｜2026年12月7日星期一｜ NO.1 乐元素《 白银 之城》1.0版本PV公布 12月6日，乐元素公布旗下UE5（虚幻引擎 5）二次元游戏《 白银 之城》1.0版本PV（预告视频）。本作将于12月14日开启全球公测，登陆PC、PlayStation 5、安卓和iOS平台。游戏以 维多利亚 时代美学为背景，构建了一座由虚构物质“液态 白银 ”驱动的都市，将二次元美术风格与都市探索结合，玩家可自由探索城市街区与隐秘角落。 点评： 乐元素首次以UE5规格切入二次元开放都市赛道，多端同步公测显示出其对产品全球化发行的投入力度，若品质兑现，有望为公司打开第二增长曲线。对游戏板块而言，休闲厂商向中重度",
+     "source": "东方财富股票",
+     "zh": "乐元素《白银之城》1.0版本PV公布；方块游戏宣布《仙剑三：重制》立项｜游戏早参"
+    },
+    {
+     "title": "以色列方面消息：加沙市中心一栋建筑遭到定点打击",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948640919.html",
+     "pubDate": "Mon, 07 Dec 2026 06:30:47 +0800",
+     "summary": "以色列方面消息：加沙市中心一栋建筑遭到定点打击。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "以色列方面消息：加沙市中心一栋建筑遭到定点打击"
     },
     {
      "title": "Dr. Reddy’s wins FDA approval for two denosumab biosimilars",
@@ -2262,32 +2318,8 @@ window.INDUSTRY_DATA = {
      "link": "https://stock.eastmoney.com/news/11215,202612063948592613.html",
      "pubDate": "Mon, 07 Dec 2026 06:19:34 +0800",
      "summary": "12月6日， 猎奇智能 （SZ301661）披露《首次公开发行股票并在创业板上市之上市公告书提示性公告》，公司股票将于 12月8日在深圳证券交易所创业板挂牌交易 ，发行价为97.53元/股。 97.53元定价发行，募资净额12.18亿元 公告显示， 猎奇智能 本次公开发行股票1375.00万股，占发行后总股本的25.00%，发行后总股本为5500.00万股。本次发行全部为新股，无老股转让。 发行价格97.53元/股，对应2025年扣除非经常性损益前后孰低的归母净利润， 摊薄后市盈率为31.30倍 。本次发行市净率2.56倍，发行后每股净资产38.10元/股，发行后每股收益3.32元/股。 按此",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "光模块封测设备龙头猎奇智能12月8日在创业板上市 中际旭创贡献过半收入"
-    },
-    {
-     "title": "新能源汽车占全部展车数量六成以上 从广州车展看中国汽车产业新趋势（经济聚焦）",
-     "link": "https://finance.eastmoney.com/news/11219,202612073948639142.html",
-     "pubDate": "Mon, 07 Dec 2026 06:18:34 +0800",
-     "summary": "12月6日，2026广州国际 汽车 展览会落下帷幕。本届广州车展展览面积达22万平方米，共有1106辆展车亮相，其中首发新车115辆。各大 汽车 品牌的展台人气颇旺。今年广州车展有哪些新亮点新变化？本报记者走进展会现场，探寻中国 汽车 产业发展的新趋势。 新能源 展车数量超700辆 2026广州车展上， 新能源 展车数量达 707辆 ，占全部展车数量的 六成以上 。 新能源 汽车已经成为本届广州车展的主力。 在展馆内，不少品牌展台将 新能源车 型放在重要位置，纯电、插混、增程等不同技术路线的车型集中亮相。同时，不少车企将续航、补能、智能座舱和辅助驾驶等功能配置放在了更加醒目的展示区域。比如， ",
-     "source": "东方财富股票",
-     "zh": "新能源汽车占全部展车数量六成以上 从广州车展看中国汽车产业新趋势（经济聚焦）"
-    },
-    {
-     "title": "中法市长圆桌会议二〇二六在辽宁大连、北京举行—— 友城牵线 产业搭桥 民心相通",
-     "link": "https://finance.eastmoney.com/news/1354,202612073948639264.html",
-     "pubDate": "Mon, 07 Dec 2026 06:18:32 +0800",
-     "summary": "碧海蓝天，宾朋相聚。近日，中法市长圆桌会议2026在辽宁大连和北京举行。本届会议由中国人民外交学会和法国法中发展交流委员会共同主办。会议期间，来自中国9个城市的市（区）相关领导与由法国城市协会主席、沙托鲁市市长吉尔·阿维鲁率领的多位法国市长及国民议会议员，共同深挖合作契合点，推动双方在经贸、人文等领域深化合作。 增进地方了解，让经贸合作走得更稳 开放合作，贵在相知。“作为市长，我们要为企业的相遇和发展创造有利的条件。”法国吉恩市市长、卢瓦尔省议会副主席弗朗西斯·卡马尔举了个例子：一家法国中小企业想找中国合作伙伴，可能缺少了解当地市场的渠道，也不熟悉行政手续和商业规则，“地方政府可以帮助企业找到",
-     "source": "东方财富股票",
-     "zh": "中法市长圆桌会议二〇二六在辽宁大连、北京举行—— 友城牵线 产业搭桥 民心相通"
-    },
-    {
-     "title": "人工智能列入全球主要央行观察清单 支持人工智能企业发展需构建多层次全周期融资体系",
-     "link": "https://finance.eastmoney.com/news/1352,202612073948623426.html",
-     "pubDate": "Mon, 07 Dec 2026 06:16:03 +0800",
-     "summary": "◎记者常佩琦张琼斯 当前， 人工智能 已成为全球主要央行重点研究的议题 。中国人民 银行 行长潘功胜日前在中国人民 银行 -国际货币基金组织关于“ 人工智能 、货币政策和金融稳定”高级别会议上表示，将继续加强研究，分析评估 人工智能 对经济增长、货币政策和金融稳定的影响，并进一步完善人工智能企业融资支持体系。 在受访专家看来：人工智能已从技术变量演变为经济变量，成为影响各国央行分析决策的重要变量；而在融资端，支持人工智能企业还需构建 多层次、全周期的融资体系 ，以适配其轻资产、长周期、高投入等特点。 人工智能成全球央行关注重点 当前，全球范围内人工智能的快速发展，已成为全球主要中央 银行 关注",
-     "source": "东方财富股票",
-     "zh": "人工智能列入全球主要央行观察清单 支持人工智能企业发展需构建多层次全周期融资体系"
     },
     {
      "title": "Infleqtion wins $18M U.K. contract to develop quantum compute",
@@ -2296,14 +2328,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Infleqtion wins $18M U.K. contract to develop quantum compute"
-    },
-    {
-     "title": "周一（12月7日）重点关注财经事件和经济数据",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948632987.html",
-     "pubDate": "Mon, 07 Dec 2026 06:09:40 +0800",
-     "summary": "①待定 中国11月外汇储备； ②15:00 英国11月Halifax季调后房价指数月率； ③16:00 瑞士11月季调后失业率； ④17:15 英国央行行长贝利发表讲话； ⑤17:30 欧元区12月Sentix投资者信心指数； ⑥18:00 欧元区第三季度GDP年率修正值、第三季度季调后就业人数季率初值； ⑦21:30 埃尔南德斯德科斯出席欧洲央行行长候选人听证会； ⑧次日00:00 美国11月纽约联储1年通胀预期。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "周一（12月7日）重点关注财经事件和经济数据"
     },
     {
      "title": "美媒：特朗普政府曾要求AI实验室暂停部分加密研究",
@@ -2378,28 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "‘Hunger Games’ tops box office again as domestic weekend slumps to $74M"
     },
     {
-     "title": "Standard Chartered restores mobile banking after precautionary shutdown",
-     "link": "https://seekingalpha.com/news/4679801-standard-chartered-restores-mobile-banking-after-precautionary-shutdown?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 15:59:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Standard Chartered restores mobile banking after precautionary shutdown"
-    },
-    {
      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
      "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
      "pubDate": "Sun, 06 Dec 2026 20:23:06 GMT",
      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
      "source": "CNBC",
      "zh": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 19:15:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
     },
     {
      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
@@ -2434,52 +2442,44 @@ window.INDUSTRY_DATA = {
      "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     },
     {
+     "title": "房地产市场持续修复 二手房成交放量",
+     "link": "http://www.eeo.com.cn/2026/1207/1115921.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:27 +0800",
+     "summary": "11月份，房地产市场延续结构性分化态势，新房市场成交量延续回落，二手房市场则保持较高成交规模。与此同时，新房价格小幅上涨，二手房价格跌幅有所收窄。 从价格看，据中指研究院统计，2026年11月份，全国100个城市（中指研究院基于房地产市场变化情况及市场活跃度选择的100个样本城市）新建住宅平均价格为17338元/平方米，环比上涨0.13%，同比上涨1.77%。二手住宅平均价格为12303元/平方米，环比下跌0.59%，跌幅较10月...",
+     "source": "经济观察网",
+     "zh": "房地产市场持续修复 二手房成交放量"
+    },
+    {
+     "title": "运输服务数据高增凸显外贸活力与韧性",
+     "link": "http://www.eeo.com.cn/2026/1207/1115920.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:24 +0800",
+     "summary": "■刘萌 商务部最新数据显示，1月份至10月份，我国服务进出口总额63993.9亿元，同比增长8.7%。在这份成绩单中，一项结构性变化值得关注：运输服务进出口14531.1亿元，同比增长36.9%，成为我国服务进出口规模第二大领域。其中，运输服务出口5419.3亿元，同比增长31.5%；运输服务进口9111.8亿元，同比增长40.3%。 运输服务进出口两端同步高增，背后是我国货物贸易持续扩张带来的真实需求。一方面，大量商品“扬帆出海...",
+     "source": "经济观察网",
+     "zh": "运输服务数据高增凸显外贸活力与韧性"
+    },
+    {
+     "title": "多家地方性中小银行下调存款利率",
+     "link": "http://www.eeo.com.cn/2026/1207/1115919.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:20 +0800",
+     "summary": "近期，多家地方性中小银行对存款利率进行下调。 例如，辽宁振兴银行自12月4日起调整存款利率，该行三个月、半年期整存整取利率分别调整为1.05%、1.20%，均较此前下调20个基点；一年期利率下调5个基点至1.45%；二年期、三年期、五年期利率统一调整为1.55%，均下调5个基点。 昌吉国民村镇银行近日发布公告称，自12月2日起，该行二年期、三年期、五年期整存整取利率分别调整至1.2%、1.25%、1.25%，较此前分别下调5个、...",
+     "source": "经济观察网",
+     "zh": "多家地方性中小银行下调存款利率"
+    },
+    {
+     "title": "自贸离岸债扩容提质兼具多重意义",
+     "link": "http://www.eeo.com.cn/2026/1207/1115918.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:19 +0800",
+     "summary": "■杜雨萌 近日，先正达集团（香港）控股有限公司成功发行20亿元上海自贸区离岸债券（以下简称“自贸离岸债”）。该笔债券为全市场首单央企自贸离岸债，获得全球多地投资机构超5倍认购。本笔债券的成功落地，既折射出我国扩大金融高水平对外开放的坚实步伐，也再次印证着全球投资者对人民币资产的信任。 自贸离岸债指境外主体依托境内登记托管基础设施，主要面向境外投资主体发行、按期还本付息、可转让的债务融资工...",
+     "source": "经济观察网",
+     "zh": "自贸离岸债扩容提质兼具多重意义"
+    },
+    {
      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
      "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
      "pubDate": "Sun, 06 Dec 2026 17:32:00 GMT",
      "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
      "source": "MarketWatch",
      "zh": "Don’t sleep on the stock market today. Trading will go on for 23 hours."
-    },
-    {
-     "title": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
-     "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-     "pubDate": "Sun, 06 Dec 2026 17:21:36 GMT",
-     "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
-     "source": "CNBC",
-     "zh": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms"
-    },
-    {
-     "title": "Senate Democratic leader Schumer to step down in 2028",
-     "link": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 17:10:06 GMT",
-     "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
-     "source": "Financial Times",
-     "zh": "Senate Democratic leader Schumer to step down in 2028"
-    },
-    {
-     "title": "StanChart suffers digital outage while upgrading security systems",
-     "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
-     "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
-     "source": "Financial Times",
-     "zh": "StanChart suffers digital outage while upgrading security systems"
-    },
-    {
-     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-     "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-     "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
-     "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-     "source": "CNBC",
-     "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
-    },
-    {
-     "title": "How Poland caught up with Japan and Britain",
-     "link": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 12:00:07 GMT",
-     "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
-     "source": "Financial Times",
-     "zh": "How Poland caught up with Japan and Britain"
     }
    ]
   },

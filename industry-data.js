@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 16:31:54",
+ "generated_at": "2026/12/6 16:48:29",
  "recent_days": 7,
  "industries": [
   {
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+     "pubDate": "Sun, 06 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
+    },
+    {
      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
@@ -1330,12 +1338,28 @@ window.INDUSTRY_DATA = {
      "zh": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say"
     },
     {
+     "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+     "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+     "pubDate": "Sat, 05 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
+    },
+    {
      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
      "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
      "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
+    },
+    {
+     "title": "Sols 5091-5096: The Little Camera That Could",
+     "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+     "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
+     "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
+     "source": "NASA",
+     "zh": "Sols 5091-5096: The Little Camera That Could"
     },
     {
      "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
@@ -1368,6 +1392,30 @@ window.INDUSTRY_DATA = {
      "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
+    },
+    {
+     "title": "Artemis III Crew Inspects Orion",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
+     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
+     "source": "NASA",
+     "zh": "Artemis III Crew Inspects Orion"
+    },
+    {
+     "title": "NASA, Italy to Provide Update on Moon Base Plans",
+     "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+     "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
+     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
+     "source": "NASA",
+     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
+    },
+    {
+     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+     "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+     "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
+     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
+     "source": "NASA",
+     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1480,38 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
-    },
-    {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1730,6 +1746,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "孟加拉支付通道接入后，本地素材转化差一半是内容问题吗？",
+     "link": "https://www.baijing.cn/question/639208",
+     "pubDate": "Sun, 06 Dec 2026 08:32:44 +0000",
+     "summary": "我们做南亚市场的小额订阅工具，起量阶段，8人团队，月投放预算约3万美元。孟加拉站接入本地钱包和运营商计费通道后，支付成功率从四成多提到七成，但同一批素材的付费转化只有巴基斯坦站的一半。素材是英文界面录屏加南亚面孔配音，孟加拉用户评论说看不懂计费说明、不信任订阅扣款。已试过换孟加拉语字幕和本地客服截图，转化只涨了几个点，卡在不确定该重做素材脚本还是先补支付页的本地信任元素。想先问：判断素材问题还是支付信任问题，你们看哪个指标？",
+     "source": "白鲸出海",
+     "zh": "孟加拉支付通道接入后，本地素材转化差一半是内容问题吗？"
+    },
+    {
+     "title": "槟榔停收风波中的“两南”省份，何去何从？",
+     "link": "https://www.huxiu.com/article/4911302.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 16:29:16 +0800",
+     "summary": "本文来自微信公众号： 城市进化论 ，作者：杨弃非 近期，槟榔制品或迎来新一轮严格监管的传闻扰动市场，湖南多家头部槟榔企业陆续暂停收购。与此同时，北京、湖南、安徽等地市场监管局日前逐步对槟榔销售进行严查，特别聚焦学校、未成年人活动中心等周边场所。 最新消息显示，作为槟榔主要产地，海南已恢复槟榔鲜果收购。但关于槟榔产业的争议，并未停息。 早在2022年9月，在浙江义乌、四川营山、江西南昌等多地下架槟榔及槟榔制品后，海南省槟榔协会就曾发布《近年海南槟榔产业发展情况通告》，直言“对槟榔身份的界定再次成为社会热议的话题”，“有必要向社会各界通告近年来海南推动槟榔产业转型升级的举措”。 通告提到的“身份界",
+     "source": "虎嗅",
+     "zh": "槟榔停收风波中的“两南”省份，何去何从？"
+    },
+    {
+     "title": "Purism 确认 RISC-V 智能手机 Librem 5 v2 升级进迭时空 K3 芯片，价格不变",
+     "link": "https://www.ithome.com/1/037/705.htm",
+     "pubDate": "Sun, 06 Dec 2026 08:19:44 GMT",
+     "summary": "IT之家 12 月 6 日消息，自由软硬件制造商 Purism 当地时间本月 3 日宣布，其开发中的 RISC-V + Linux 智能手机 Librem 5 v2 将采用进迭时空 (SpacemiT) K3 芯片 ，定价保持 1,599 美元 （IT之家注：现汇率约合 10,691 元人民币） 。 Purism 此前计划在 Librem 5 v2 上搭载进迭时空的 K1。 更新的 K3 SoC 拥有架构层面的提升 ， 大幅增强了高负载任务处理能力 。此外，K3 的 RVA23 合规也便利了软件开发工作。 Purism 还公布了 Librem 5 v2 的大致核心调度策略： 在电池供电模式下 ",
+     "source": "IT之家",
+     "zh": "Purism 确认 RISC-V 智能手机 Librem 5 v2 升级进迭时空 K3 芯片，价格不变"
+    },
+    {
+     "title": "滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地",
+     "link": "https://www.ithome.com/1/037/704.htm",
+     "pubDate": "Sun, 06 Dec 2026 08:16:30 GMT",
+     "summary": "IT之家 12 月 6 日消息，12 月 4 日，滴滴自动驾驶宣布将获得 MUTUA 战略投资。在 MUTUA 的支持下， 滴滴自动驾驶将稳步推进自动驾驶服务在欧洲落地 。 据介绍，MUTUA 是欧洲领先的保险和金融服务集团之一，在保险、金融及出行服务等领域拥有丰富的行业经验和深厚的本地化运营积累。 ▲ 滴滴自动驾驶在国内示范应用区域开展无人载客服务 官方表示， 滴滴自动驾驶已连续安全运行超 2300 天 ，新一代自动驾驶车辆在国内示范应用区域开展无人载客服务，保持安全稳定的运行表现。 基于滴滴在国际业务上的积累，以及滴滴自动驾驶在 AI 技术、硬件和出行场景上的体系能力， 滴滴自动驾驶正在加",
+     "source": "IT之家",
+     "zh": "滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地"
+    },
+    {
      "title": "20倍大牛股，先退潮了",
      "link": "https://www.huxiu.com/article/4911299.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 16:15:40 +0800",
@@ -1744,6 +1792,14 @@ window.INDUSTRY_DATA = {
      "summary": "我们做中东独立站，主卖手机配件和智能穿戴，沙特和阿联酋两条线，团队一共 5 个人，前端加运营就 2 个，排期基本是两周一个迭代。上个月在沙特的站点接了 Mada 和 STC Pay，本来以为本地钱包能拉一波转化，结果后台看本地钱包的支付成功率一直卡在 62% 左右，信用卡反而有 78%。已经试过把支付页面的阿拉伯语翻译重做、把 OTP 超时从 60 秒调到 120 秒，还让客服统计了失败原因，反馈里最多的是“扣款后跳回站点显示未支付”。现在人手实在排不开，一边要改支付回调逻辑，一边还要跟两个钱包方对接对账，想先确认一件事：在沙特这种本地钱包主导的市场，独立站支付成功率卡在六成，是该优先排查回调",
      "source": "白鲸出海",
      "zh": "沙特独立站接了 STC Pay 和 Mada，为什么本地钱包支付成功率还是只有六成？"
+    },
+    {
+     "title": "乐元素 UE5 二游《白银之城》1.0 版本 PV 公开，12 月 14 日公测",
+     "link": "https://www.ithome.com/1/037/703.htm",
+     "pubDate": "Sun, 06 Dec 2026 08:11:47 GMT",
+     "summary": "IT之家 12 月 6 日消息，乐元素今天公布旗下 UE5 二游《白银之城》的 1.0 版本 PV。 本作将于 12 月 14 日正式开启全球公测 ，登陆 PC、PlayStation 5、安卓和 iOS 平台。 IT之家了解到，《白银之城》以维多利亚时代美学为背景，构建了一座由虚构物质“液态白银”驱动的都市。工业文明高速发展之下，不同势力围绕液态白银展开利益角逐，城市表象之下埋藏阴谋与秘密。玩家扮演侦探，与伙伴共同调查案件、追寻线索，逐步揭开城市真相。 玩法层面，游戏将二次元美术风格与都市探索结合，玩家可自由探索城市街区与隐秘角落，战斗系统包含实时角色切换、技能配合与连携攻击，强调策略性与动",
+     "source": "IT之家",
+     "zh": "乐元素 UE5 二游《白银之城》1.0 版本 PV 公开，12 月 14 日公测"
     },
     {
      "title": "要避免再次下台，黄仁勋必须做好三件事",
@@ -1802,38 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "当这个世界已不存在好消息，我们应该如何保护自己？"
     },
     {
-     "title": "全球单机容量最大：500 兆瓦冲击式水电机组转轮在西藏完成安装",
-     "link": "https://www.ithome.com/1/037/698.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:52:58 GMT",
-     "summary": "IT之家 12 月 6 日消息，据新华社报道，12 月 6 日， 全球单机容量最大的 500 兆瓦冲击式水轮机转轮在西藏大唐扎拉水电站安装就位 ，首台机组具备运行调试条件。 IT之家注：转轮是冲击式水轮机的核心部件。此次安装的转轮外径约 6.2 米、重约 80 吨。投运后，转轮将持续承受来自约 700 米落差的高速水流冲击。在全生命周期内，转轮水斗需承受约 150 亿次冲击。 该转轮 90% 以上的制造工序由数字化、智能化设备完成，采用激光与电弧复合增材制造工艺，转轮焊后一次探伤合格率超过 99%。该电站全面投产后， 预计年发电量约 39.46 亿千瓦时 ，相当于每年节约标准煤 130 万吨、",
-     "source": "IT之家",
-     "zh": "全球单机容量最大：500 兆瓦冲击式水电机组转轮在西藏完成安装"
-    },
-    {
-     "title": "第十六届中国航展明天开幕，太空人工智能系统航展首秀",
-     "link": "https://www.ithome.com/1/037/697.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:52:18 GMT",
-     "summary": "IT之家 12 月 6 日消息，据央视新闻今日报道，第十六届中国航展将于 12 月 7 日在珠海开幕，一套首秀的太空人工智能核心信息底座亮相航空航天馆。 报道称，这套系统犹如给卫星装上了 AI 计算机，具备智联、智算、智控三大核心能力，为各类卫星应用提供统一的连接、计算与管控底座。 据航天科技集团工作人员苏本哲介绍， 智算单机相当于卫星的大脑 ，可以支撑星载大模型和智能体稳定运行；智联单机相当于卫星的神经，负责星间和星内的高速数据传输；智控单机相当于卫星的小脑，负责姿态控制以及任务规划。 整套系统部署到卫星之后，从观测到反馈结果的时效将从小时级压缩到秒级 ，服务于智慧交通、智慧海洋、应急救援等",
-     "source": "IT之家",
-     "zh": "第十六届中国航展明天开幕，太空人工智能系统航展首秀"
-    },
-    {
-     "title": "日本岩手县北上市批准铠侠以 19 亿日元收购 15.3 万平方米工业用地",
-     "link": "https://www.ithome.com/1/037/696.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:50:24 GMT",
-     "summary": "IT之家 12 月 6 日消息，日本岩手县北上市议会当地时间本月 3 日通过了该市市长提出的一项提案，计划以 19 亿日元 （IT之家注：现汇率约合 7,897.4 万元人民币） 向 NAND 制造商 KIOXIA（铠侠）出售北上工业园区内的 15.3 万平方米土地 。 铠侠-闪迪联盟的两大闪存制造基地分别位于岩手县北上市和三重县四日市。北上市 K2 晶圆厂于 2025 年 9 月投运； K3 晶圆厂建设工作已于今年 8 月启动 ，预计 2029 财年投运。 铠侠-闪迪联盟承诺在直到 2032 年的 6 年中在日本进行总额超 310 亿美元 （现汇率约合 2,072.63 亿元人民币） 的重大",
-     "source": "IT之家",
-     "zh": "日本岩手县北上市批准铠侠以 19 亿日元收购 15.3 万平方米工业用地"
-    },
-    {
-     "title": "电影圈过冬，AI公司赶集电影节",
-     "link": "https://www.huxiu.com/article/4911292.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 15:50:12 +0800",
-     "summary": "本文来自微信公众号： 潜水鱼X ，编辑：何润萱，作者：鱼刺 如果评选2026年最热衷于参加电影节的行业，AI影像行业恐怕能拔得头筹。 从年中的戛纳、上影节，到下半年的平遥、金鸡，再到12月的海南岛国际电影节，AI公司几乎跟着电影人跑完了一整年的行程。甚至在一些电影节上，比起今年来了哪些电影人，小鱼更关心的是，这次又来了哪家AI公司。 12月6日，第八届海南岛国际电影节启幕。继平遥国际电影展之后，AI创作平台LibTV又出现在了海南。这次它的身份是AI电影展的荣誉冠名方，同时也是竞赛单元唯一指定的作品征集平台。短短25天内，该单元收到了来自全球80个国家和地区的3901部作品。 第八届海南岛国际",
-     "source": "虎嗅",
-     "zh": "电影圈过冬，AI公司赶集电影节"
-    },
-    {
      "title": "SaaS 在日本定价本地化，按日元档位设价后付费转化反而掉了，该改价还是改包装？",
      "link": "https://www.baijing.cn/question/639206",
      "pubDate": "Sun, 06 Dec 2026 07:45:30 +0000",
@@ -1885,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Minisign 2 Is Here",
      "link": "https://00f.net/2026/12/04/minisign2/",
      "pubDate": "Sun, 06 Dec 2026 06:49:14 +0000",
-     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 22 # Comments: 0",
+     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 30 # Comments: 2",
      "source": "Hacker News",
      "zh": "Minisign 2 Is Here"
     },
@@ -1896,14 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "波哥大市区发货，最近一个月末端妥投率从91%掉到82%，主要是地址不清和收件人不在家。我们做拉美COD小包，哥伦比亚这条线日均400单，物流团队只有3个人，一个盯国内揽收、一个对墨西哥和智利的头程、一个兼管哥伦比亚末端，每周还要花两天处理客户改地址的WhatsApp。试过换本地派送商、加收件人预确认电话，妥投率只回到85%左右，但人力已经排满。现在纠结是先招人专盯哥伦比亚末端跟进，还是把预算投到地址清洗工具上——按你们经验，这个阶段该先补人还是先上系统？",
      "source": "白鲸出海",
      "zh": "哥伦比亚末端派送妥投率掉到82%，三个人怎么排期才扛得住？"
-    },
-    {
-     "title": "北美 SaaS 自助注册渠道被隐私新规卡住，PLG 漏斗该怎么补？",
-     "link": "https://www.baijing.cn/question/639202",
-     "pubDate": "Sun, 06 Dec 2026 06:17:14 +0000",
-     "summary": "我们在北美做面向中小团队的 SaaS 协作工具，PLG 自助注册为主，团队 12 人，月投放预算约 3 万美元，主力渠道是 Google Ads 加 LinkedIn，官网自助注册到激活转化一直卡在 18% 左右。最近 CCPA/CPRA 相关合规要求收紧后，我们把注册表单里的邮箱营销勾选改成默认不勾、加了 Cookie 同意横幅，结果注册页跳出率涨了约 9 个百分点，试用激活跌到 14%，销售线索表单的完成率也明显下滑。已经试过简化表单字段、把同意文案前置到按钮旁，效果都不明显。这种合规改动下，PLG 注册转化该怎么补回来，是该重做表单埋点归因，还是把获客重心从自助注册往内容与社区渠道挪？",
-     "source": "白鲸出海",
-     "zh": "北美 SaaS 自助注册渠道被隐私新规卡住，PLG 漏斗该怎么补？"
     },
     {
      "title": "Jensen Huang&apos;s scandal highlights TSMC and SK Hynix&apos;s reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
@@ -1917,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
      "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
      "pubDate": "Sun, 06 Dec 2026 06:12:48 +0000",
-     "summary": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news.ycombinator.com/item?id=50781441 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news.ycombinator.com/item?id=50781441 Points: 6 # Comments: 0",
      "source": "Hacker News",
      "zh": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected"
     },
@@ -1933,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
      "pubDate": "Sun, 06 Dec 2026 05:37:18 +0000",
-     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 80 # Comments: 15",
+     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 95 # Comments: 15",
      "source": "Hacker News",
      "zh": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
     },
@@ -1941,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
      "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
      "pubDate": "Sun, 06 Dec 2026 05:32:56 +0000",
-     "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 10 # Comments: 3",
+     "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 11 # Comments: 3",
      "source": "Hacker News",
      "zh": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto"
     },
@@ -1949,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Pioneer Head Unit Animations",
      "link": "https://github.com/youxufkhan/carozerra",
      "pubDate": "Sun, 06 Dec 2026 05:08:43 +0000",
-     "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 18 # Comments: 4",
+     "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 19 # Comments: 4",
      "source": "Hacker News",
      "zh": "Pioneer Head Unit Animations"
     },
@@ -1965,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
      "pubDate": "Sun, 06 Dec 2026 04:03:56 +0000",
-     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 179 # Comments: 44",
+     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 182 # Comments: 47",
      "source": "Hacker News",
      "zh": "MAI Transcribe 2.5: The new frontier of speech recognition"
     }
@@ -2242,6 +2258,14 @@ window.INDUSTRY_DATA = {
      "zh": "存储芯片“就是超级周期 没有泡沫”！谢志峰最新发声：长鑫、长存未来有望进入全球第一阵营"
     },
     {
+     "title": "猪价十年新低之后 初现反转四个信号",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948526067.html",
+     "pubDate": "Sun, 06 Dec 2026 15:29:33 +0800",
+     "summary": "最近，重庆养殖户刘磊把刚花600万元建好的3000头猪场收拾妥当，准备进猪苗，这一次，他打算与大集团合作代养。 刘磊从事养猪行业15年，此前在上市猪企工作。他向财联社记者表示，“行情对我们没多大影响，我们自己把猪养好就行了，自繁自养压力会很大。”让他感触颇深的，是他最近和一位自繁自养场的朋友打电话，对方称自己两个场共600头母猪，已经亏了400万元，“能不能活到明年春节都是未知数”。 在刘磊看来，现在才算开始真正的去产能。“估计还得一年时间能真正去化完，一直会有人来养猪，这中间会有很多同行离开，也会有新的同行加入。” 近期生猪主力 期货 2705重新站上万元关口，全国平均猪价快速回升至10元/",
+     "source": "东方财富资讯",
+     "zh": "猪价十年新低之后 初现反转四个信号"
+    },
+    {
      "title": "外媒：日本央行告知日本政府本月将决定加息",
      "link": "http://www.eeo.com.cn/2026/1206/1115554.shtml",
      "pubDate": "Sun, 06 Dec 2026 15:26:12 +0800",
@@ -2336,14 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "中新经纬12月6日电 公安部网安局6日通过微信公众号发文称，生成式人工智能安全，需要我们共同维护。 公安部网安局称，公安机关依照《公安机关网络空间安全监督检查办法》(公安部令第176号)的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处理者等履行法律法规规定的网络安全、数据安全、信息安全义务情况开展监督检查，以防范、治理网络违法犯罪。 2026...",
      "source": "经济观察网",
      "zh": "公安部网安局：“底层模型已备案”不是应用层的免责牌"
-    },
-    {
-     "title": "突然集体拉升！多家科技巨头传来大消息！",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948511941.html",
-     "pubDate": "Sun, 06 Dec 2026 13:05:18 +0800",
-     "summary": "市场恐慌情绪有所缓和！ 北京时间12月6日，美股暗盘交易中，AI硬科技股集体拉升。截至发稿， 英特尔 涨超2%， 英伟达 涨1.89%， 美光科技 、 闪迪 、 超威半导体 （AMD）、 迈威尔科技 、 康宁 涨超1%， 博通 、 SK海力士 涨超0.80%。 加密货币在经历昨日大跌后今日普遍止跌反弹。截至发稿，比特币24小时内上涨0.69%，报4.41万美元，昨晚一度跌破4.2万美元；Solana涨超5%，BNB、XRP、HYPE涨超3%，以太坊涨0.50%。 周末，多家科技巨头传出新消息。据报道， 特斯拉 已与 英特尔 就由 英特尔 代工其 AI芯片 事宜进行磋商。此举是为应对Terafa",
-     "source": "东方财富资讯",
-     "zh": "突然集体拉升！多家科技巨头传来大消息！"
     },
     {
      "title": "Could Buffett have thrived in a post-American world?",

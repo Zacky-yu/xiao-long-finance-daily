@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 10:54:45",
+ "generated_at": "2026/12/6 11:11:46",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Ennovi invests $17 million in manufacturing and technology facilities in China and India",
+     "link": "https://roboticsandautomationnews.com/2026/12/06/ennovi-invests-17-million-in-manufacturing-and-technology-facilities-in-china-and-india/108151/",
+     "pubDate": "Sun, 06 Dec 2026 03:04:53 +0000",
+     "summary": "Ennovi, a global provider of mechanical and electrical interconnect solutions, is investing $17 million in expanding its advanced manufacturing and engineering capabilities in Asia, with a new technology innovation center in China and an expanded manufacturing facility in India. The investments are ",
+     "source": "Robotics & Automation",
+     "zh": "Ennovi invests $17 million in manufacturing and technology facilities in China and India"
+    },
+    {
      "title": "Interview with Generative Bionics CEO: ‘A machine that is clever on average is not the same as a machine that is safe in the worst case’",
      "link": "https://roboticsandautomationnews.com/2026/12/06/interview-with-generative-bionics-ceo-a-machine-that-is-clever-on-average-is-not-the-same-as-a-machine-that-is-safe-in-the-worst-case/108147/",
      "pubDate": "Sun, 06 Dec 2026 02:50:07 +0000",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Steering systems manufacturer Pailton Engineering is expanding automation at its Coventry factory in the UK with the addition of two collaborative robots and three artificial intelligence-enabled machine vision systems. The investment is intended to improve production efficiency and quality assuranc",
      "source": "Robotics & Automation",
      "zh": "Pailton Engineering expands factory automation with cobots and AI inspection systems"
-    },
-    {
-     "title": "Wieland acquires Italian automated manufacturing specialist CMO",
-     "link": "https://roboticsandautomationnews.com/2026/12/06/wieland-acquires-italian-automated-manufacturing-specialist-cmo/108129/",
-     "pubDate": "Sun, 06 Dec 2026 01:47:54 +0000",
-     "summary": "German industrial group Wieland has acquired CMO, an Italian manufacturer of busbars and other electromechanical components, expanding its manufacturing capabilities and strengthening its position in the energy infrastructure and data center markets. The acquisition, completed on November 30, 2026, ",
-     "source": "Robotics & Automation",
-     "zh": "Wieland acquires Italian automated manufacturing specialist CMO"
     },
     {
      "title": "How to choose the right perception for mobile robots",
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
+     "link": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+     "pubDate": "Sun, 06 Dec 2026 03:00:02 +0000",
+     "summary": "BEVs are up again, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 8% year over year (YoY) globally in October, ending the month at around 2.08 million units, not that far from the all-time record set last December (2.17 million). Once again, BEVs (+17% YoY) and ... ",
+     "source": "CleanTechnica",
+     "zh": "Top Selling Electric Vehicles in the World — 32% EV Share in November!"
+    },
+    {
      "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
      "link": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
      "pubDate": "Sun, 06 Dec 2026 00:43:16 +0000",
@@ -968,14 +976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Hyundai Motor’s first new plant in Korea in 30 years signals a new era for Ulsan, with annual capacity of up to 200,000 electric vehicles The KRW 2.6 trillion facility will serve as a core manufacturing base for future mobility, helping lead the next phase of electrification Mass production began ..",
      "source": "CleanTechnica",
      "zh": "Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation"
-    },
-    {
-     "title": "NIO Sales Down 5%",
-     "link": "https://cleantechnica.com/2026/12/04/nio-sales-down-5/",
-     "pubDate": "Sat, 05 Dec 2026 02:19:32 +0000",
-     "summary": "In stark contrast to what we just saw from XPENG, NIO did not have a good month last month. Its deliveries were down 5% year over year. The good news, I guess, is that sales were up (by the slightest amount) month over month, rising from 34,246 to 34,323. (Deliveries ... [continued] The post NIO Sal",
-     "source": "CleanTechnica",
-     "zh": "NIO Sales Down 5%"
     },
     {
      "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
@@ -1746,12 +1746,76 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Coupang 火箭配送入驻后，韩语素材点击率比机翻低一半怎么办？",
+     "link": "https://www.baijing.cn/question/639194",
+     "pubDate": "Sun, 06 Dec 2026 03:05:08 +0000",
+     "summary": "刚入驻 Coupang 火箭配送两周，做厨房小家电，团队 6 人，月广告预算约 300 万韩元。商品主图和详情页的韩语素材是找翻译机翻后直接套用的，结果火箭配送曝光有了，点击率只有 1.2%，同类目头部是 2.8% 左右。后来换成韩语母语兼职重写卖点、加了本地家庭场景图，点击率涨到 1.9% 但转化还是低，详情页停留只有 25 秒。现在卡在不知道是素材文案的敬语层级不对，还是主图风格不符合韩国主妇审美，想先确认该优先改主图还是改详情页文案？",
+     "source": "白鲸出海",
+     "zh": "Coupang 火箭配送入驻后，韩语素材点击率比机翻低一半怎么办？"
+    },
+    {
+     "title": "字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑",
+     "link": "https://www.ithome.com/1/037/614.htm",
+     "pubDate": "Sun, 06 Dec 2026 03:03:29 GMT",
+     "summary": "IT之家 12 月 6 日消息， 2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。 朱文佳坦言，在这一次的 AI 浪潮中，“ 我们目前没跑在最前面 ”。“客观来讲，我们和 Frontier Labs 还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。” 朱文佳认为， 未来国产卡可能会为大规模训练提供关键支撑 。“我们很早也有相关探索，比如去年开源的 Seed-OSS 系列模型，其预训练就是在国产卡上完成的。这个过程帮助我们积累了大量经验， 也将助力我们在下一代国产卡上进行",
+     "source": "IT之家",
+     "zh": "字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑"
+    },
+    {
+     "title": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责",
+     "link": "https://www.ithome.com/1/037/613.htm",
+     "pubDate": "Sun, 06 Dec 2026 03:01:48 GMT",
+     "summary": "IT之家 12 月 6 日消息，今日凯迪拉克官方微信公众号发布声明称，近日有不法分子冒用“上汽通用”“凯迪拉克”等看似官方的名义，向凯迪拉克车主发送虚假短信，谎称车辆涉及召回，“以逾期召回将取消质保服务”等理由相要挟，将不明链接谎称为上汽通用或凯迪拉克官网地址，诱导车主提供个人信息、办理所谓召回手续。 对此，凯迪拉克郑重声明： 1. &nbsp;凯迪拉克官方从未发布过上述短信和链接, 亦未委托任何第三方通过短信、彩信或社交平台向车主发送上述召回信息，凯迪拉克官方网址为： www.cadillac.com.cn ； 2. &nbsp;上述虚假短信中提及的产品召回纯属虚构； 3. &nbsp;凯迪",
+     "source": "IT之家",
+     "zh": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责"
+    },
+    {
+     "title": "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das",
+     "link": "https://www.huxiu.com/article/4910909.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 11:00:01 +0800",
+     "summary": "护城河越来越难建，大公司随时&ldquo;开炮&rdquo;、小公司烧钱买GPU却未必能变现。",
+     "source": "虎嗅",
+     "zh": "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das"
+    },
+    {
+     "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
+     "link": "https://www.ithome.com/1/037/612.htm",
+     "pubDate": "Sun, 06 Dec 2026 02:53:39 GMT",
+     "summary": "IT之家 12 月 6 日消息，当地时间 12 月 6 日，梅赛德斯-奔驰集团股份公司和工会代表达成初步协议，将保留德国所有工厂并投入数十亿欧元升级；作为交换，员工不再维持 35 小时工作制且不会因此获得额外薪资，这场围绕本土工厂前景的漫长对峙就此落幕。 公司和工会联合发布的声明称， 奔驰将向德国整车及零部件工厂投入超过 70 亿欧元（IT之家注：现汇率约合 505.97 亿元人民币），员工每周增加 2.5 小时工时，且没有加班费。 这份临时协议确定保留奔驰在德国全部生产基地 ，同时为工厂后续发展设定具有约束力的目标。 协议规定，从 2027 年起，集体协商约定的补贴将按比例下调，另一部分补贴",
+     "source": "IT之家",
+     "zh": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时"
+    },
+    {
+     "title": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售，售 15999 元起",
+     "link": "https://www.ithome.com/1/037/611.htm",
+     "pubDate": "Sun, 06 Dec 2026 02:33:57 GMT",
+     "summary": "IT之家 12 月 6 日消息，字节旗下 XR 品牌 PICO 今日宣布，PICO Space Pro 头显首销期已结束，将于今日（12 月 6 日）上午 11:00 按照零售价 15999 元（256GB）/17499 元（512GB）开启预售。PICO 方面解释，目前产能正在全力爬坡中，暂时还无法做到现货供应。本次预售数量有限，预计到货时间为 12 月 20 日左右。 IT之家注意到，PICO 还公布了今日凌晨的销售战报，PICO Space Pro 于 0 点开售，全平台限量 1000 台，目前线上平台已全部售罄。抖音 PICO 官方旗舰店、PICO 京东自营旗舰店、京东 PICO 官方",
+     "source": "IT之家",
+     "zh": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售，售 15999 元起"
+    },
+    {
      "title": "巴基斯坦手游投放 CPA 涨到 1.8 美元，本地支付渠道转化真的能救回来吗？",
      "link": "https://www.baijing.cn/question/639193",
      "pubDate": "Sun, 06 Dec 2026 02:33:49 +0000",
      "summary": "我们是一款中轻度卡牌手游，南亚起量阶段，主攻巴基斯坦，团队 12 人，月投放预算约 4 万美元。最近一个月在 Meta 和 Google 上巴基斯坦的 CPA 从 1.1 美元涨到 1.8 美元，首日留存 32% 但付费率只有 0.6%。已经试过接 JazzCash 和 Easypaisa 两个本地钱包，也上了本地银行卡通道，但支付页跳出率还在 55% 左右，付费转化没明显改善。卡在投放成本压不下来、本地支付又拉不动首充这一步。想直接问：巴基斯坦这个市场，是该继续加预算赌支付渠道优化，还是先把 CPA 控住再谈变现？判断标准看哪个指标？",
      "source": "白鲸出海",
      "zh": "巴基斯坦手游投放 CPA 涨到 1.8 美元，本地支付渠道转化真的能救回来吗？"
+    },
+    {
+     "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+     "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+     "pubDate": "Sun, 06 Dec 2026 02:29:31 +0000",
+     "summary": "Article URL: https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd Comments URL: https://news.ycombinator.com/item?id=50780292 Points: 3 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "NSF – Accelerated Bachelor's to PhD (AccelPhD)"
+    },
+    {
+     "title": "Show HN: Bebox – back end in a box, inside a single process",
+     "link": "https://bebox.run",
+     "pubDate": "Sun, 06 Dec 2026 02:25:51 +0000",
+     "summary": "api router, database, route handlers, and more, all in one process. cache settings, auth checks, rate limiting, etc are configured in a TOML. write your handlers in virtually any language, and even mix and match languages Comments URL: https://news.ycombinator.com/item?id=50780266 Points: 4 # Commen",
+     "source": "Hacker News",
+     "zh": "Show HN: Bebox – back end in a box, inside a single process"
     },
     {
      "title": "用时 45 小时，《GTA 6》玩家完成首个无击杀通关",
@@ -1818,60 +1882,12 @@ window.INDUSTRY_DATA = {
      "zh": "AI 倒逼全球换锁潮，没“售后” 的币圈怎么办？"
     },
     {
-     "title": "破除时尚刊的权力幻觉先从尊重普通学生开始",
-     "link": "https://www.huxiu.com/article/4911252.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 10:06:40 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：许悦 一封大三学生的求职邮件，愿意从拿衣服、寄快递、布置场景做起——言辞恳切的邮件，却在近日被VOGUE编辑张某某截图公开，配文\"扶贫中\"。三个字，把一个人的诚恳碾成了笑话。 12月5日，康仕广告（上海）有限公司声明，该员工存在严重违规行为，已停职并将处分。VOGUE主编刘冲凌晨发文道歉，承认团队管理疏漏，并邀请涉事学生实习。涉事编辑也发文道歉，承认言语傲慢，愿承担后果。 事情走到这一步，道歉链条算是齐了。但值得追问的是，一个时尚杂志的编辑，凭什么觉得把求职者的私信挂出来嘲弄，是一件可以随手做的事？ 先看那封邮件本身。学生写得很清楚，愿意打杂，拿衣服、寄",
-     "source": "虎嗅",
-     "zh": "破除时尚刊的权力幻觉先从尊重普通学生开始"
-    },
-    {
-     "title": "咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑",
-     "link": "https://www.ithome.com/1/037/607.htm",
-     "pubDate": "Sun, 06 Dec 2026 02:06:15 GMT",
-     "summary": "IT之家 12 月 6 日消息，咪咕音乐宣布正式发布自主研发的“咕得国风音乐模型（MGC Music）”，号称是“首个立足中华传统音乐体系、具备强可控生成能力的中国特色音乐大模型”。 咪咕音乐表示，多数主流模型以西方范式为基础，对五声音阶、民族调式、戏曲声腔等东方音乐表达形式的识别和还原仍有不足。而“咕得国风音乐模型”能够“真正读懂东方审美”，实现谱音融合的全链路智能国风音乐创作体系。 针对长曲生成的稳定性、音色真实度等核心痛点，模型在技术架构上实现多项原创突破：首创语义与声学双目标 Codec，保障乐曲结构完整、音色真实自然；创新双流序列建模与级联扩散算法，稳定长曲结构、丰富声音细节；率先融",
-     "source": "IT之家",
-     "zh": "咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑"
-    },
-    {
      "title": "Open Music Theory",
      "link": "https://viva.pressbooks.pub/openmusictheory/",
      "pubDate": "Sun, 06 Dec 2026 02:03:12 +0000",
-     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 10 # Comments: 1",
+     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 18 # Comments: 3",
      "source": "Hacker News",
      "zh": "Open Music Theory"
-    },
-    {
-     "title": "全球首个，国产全模块化 50 吨级无人艇“瑶光”号亮相 2026 中国航展",
-     "link": "https://www.ithome.com/1/037/606.htm",
-     "pubDate": "Sun, 06 Dec 2026 02:01:16 GMT",
-     "summary": "IT之家 12 月 6 日消息，珠海云洲智能自主研发的 20 米级全模块化无人艇“瑶光”号 本周正式亮相 2026 中国航展。 该艇排水量约 50 吨，以“智能平台 + 任务模块”为底层架构，在同一艇身平台上，通过换装不同任务模块，即可切换无人艇的功能。 按目前公开的艇级全模块化定义， 这是全球首个实现整艇平台级模块化的 50 吨级无人艇 。“瑶光”号无人艇最高航速 50 节，续航 5,000 海里，适应 5 级海况作业，即日起将投入实际应用，以巡逻、警戒为主，协同执行本届中国航展水上安保巡逻任务，守护展区周边海上秩序。 IT之家从云洲智能官方介绍获悉，全模块化模式以标准化通用平台为底座，按任",
-     "source": "IT之家",
-     "zh": "全球首个，国产全模块化 50 吨级无人艇“瑶光”号亮相 2026 中国航展"
-    },
-    {
-     "title": "特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片",
-     "link": "https://www.ithome.com/1/037/605.htm",
-     "pubDate": "Sun, 06 Dec 2026 01:57:41 GMT",
-     "summary": "IT之家 12 月 6 日消息，台积电首席执行官魏哲家（ C.C . Wei）开玩笑说，他每一次和美国总统唐纳德 · 特朗普（Donald Trump）会面，都要在美国投资计划里再加 1,000 亿美元 （IT之家注：现汇率约合 6,685.9 亿元人民币） 。这番话是在当地时间 12 月 4 日台积电亚利桑那州园区的活动上说的，特朗普也出席了这场活动。特朗普在发言中称，美国将成为全球首个落地台积电 1.4 纳米芯片生产的国家。 魏哲家最新公布的计划，让台积电承诺的美国投资总额上升至 2,650 亿美元 （现汇率约合 1.77 万亿元人民币） 。该公司目前正在亚利桑那州建设制造基地，目标是在这",
-     "source": "IT之家",
-     "zh": "特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片"
-    },
-    {
-     "title": "威世智收购桌游定制平台 Hero Forge，未来有望直接推出《龙与地下城》官方微缩游戏模型",
-     "link": "https://www.ithome.com/1/037/603.htm",
-     "pubDate": "Sun, 06 Dec 2026 01:56:23 GMT",
-     "summary": "IT之家 12 月 6 日消息，据 IGN 报道，威世智（Wizards of the Coast）宣布收购桌面游戏定制模型平台 Hero Forge，将可自定义设计的桌面游戏微缩模型纳入旗下业务版图。 此次收购也意味着威世智未来有望直接推出《龙与地下城》（Dungeons &amp; Dragons，简称 D&amp;D）官方微缩模型 。 公开信息显示，Hero Forge 是一项在线定制服务，玩家可以根据自己的喜好设计桌面游戏用微缩模型，平台提供大量奇幻种族、角色外观及配件选项，允许用户对模型进行高度个性化定制。 在此次收购之前，威世智实际上并未自行生产《龙与地下城》微缩模型，而是通过与 ",
-     "source": "IT之家",
-     "zh": "威世智收购桌游定制平台 Hero Forge，未来有望直接推出《龙与地下城》官方微缩游戏模型"
-    },
-    {
-     "title": "《仙剑奇侠传四：重制》游戏硬件配置要求曝光，最低需 RTX 2060 SUPER 显卡",
-     "link": "https://www.ithome.com/1/037/602.htm",
-     "pubDate": "Sun, 06 Dec 2026 01:50:43 GMT",
-     "summary": "IT之家 12 月 6 日消息，方块游戏 12 月 5 日宣布 《仙剑奇侠传四：重制》PC 国区中文版定档 2027 年 5 月 28 日发售 ，标准数字版售价 198 元，精装收藏版 198 元，豪华收藏版 560 元。 根据博主“玩事大集”晒出的开箱视频，游戏包装盒上印出了《仙剑奇侠传四：重制》的具体软硬件配置要求： 运行环境 最低配置 推荐配置 处理器 Intel Core i5-8400 AMD Ryzen 5 1600 Intel Core i7-9700 AMD Ryzen 5 5500 内存 12 GB RAM 16 GB RAM 显卡 NVIDIA RTX 2060 SUPER",
-     "source": "IT之家",
-     "zh": "《仙剑奇侠传四：重制》游戏硬件配置要求曝光，最低需 RTX 2060 SUPER 显卡"
     },
     {
      "title": "Temu 美国全托管核价被压到成本线，两人小组的排期该怎么重排？",
@@ -1949,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
      "link": "https://github.com/ActionRetro/nugget-linux",
      "pubDate": "Sun, 06 Dec 2026 00:37:45 +0000",
-     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 53 # Comments: 11",
+     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 59 # Comments: 13",
      "source": "Hacker News",
      "zh": "Linux 7.3 on a stock 4 MB Macintosh Plus"
     },
@@ -1957,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "The bitter lesson for agent memory",
      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
      "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 124 # Comments: 40",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 130 # Comments: 41",
      "source": "Hacker News",
      "zh": "The bitter lesson for agent memory"
     },
@@ -1965,33 +1981,9 @@ window.INDUSTRY_DATA = {
      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
      "link": "https://ghollbeck.github.io/claude-coke-blog/",
      "pubDate": "Sun, 06 Dec 2026 00:06:27 +0000",
-     "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 13 # Comments: 3",
+     "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 17 # Comments: 5",
      "source": "Hacker News",
      "zh": "Claude Coke: Would Al agents buy cocaine from the dark web?"
-    },
-    {
-     "title": "Secret Elliptic Curveballs",
-     "link": "https://www.netmeister.org/blog/curveballs.html",
-     "pubDate": "Sat, 05 Dec 2026 23:29:00 +0000",
-     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 36 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Secret Elliptic Curveballs"
-    },
-    {
-     "title": "I gave Claude a $100 drone and some instructions",
-     "link": "https://oleksgorpynich.com/blog/claude-drone",
-     "pubDate": "Sat, 05 Dec 2026 23:13:03 +0000",
-     "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 30 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "I gave Claude a $100 drone and some instructions"
-    },
-    {
-     "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
-     "link": "https://www.techmeme.com/261205/p15#a261205p15",
-     "pubDate": "Sat, 05 Dec 2026 17:55:00 -0500",
-     "summary": "Bloomberg : Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &nbsp; &mdash;&nbsp; After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest ",
-     "source": "Techmeme",
-     "zh": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)"
     }
    ]
   },
@@ -2250,12 +2242,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "每经热评 | 从比特币暴跌到加密系统风险：警惕AI巨头的“破坏式创收”",
+     "link": "https://finance.eastmoney.com/news/11383,202612063948499220.html",
+     "pubDate": "Sun, 06 Dec 2026 10:59:59 +0800",
+     "summary": "每经评论员杜恒峰 12月3日晚间， 比特币盘中一度重挫约14% ，跌至50926美元，触及两年多来最低水平，大量杠杆多头集中爆仓。本轮抛售的直接诱因，是市场对底层加密体系是否安全的恐慌，投资者开始重新定价：一旦量子计算、AI辅助密码分析取得突破，加密资产的根基是否还稳固？ 很多人直接将恐慌的源头，归于 Anthropic 新近公布的四篇论文 。其中一篇论文显示， Anthropic 借助内部大模型，找到了部分格密码问题新的量子求解路径，相关结论指向后量子标准依赖的数学基础存在理论层面的潜在弱点。紧随其后，美国国家安全局发出加速后量子密码迁移的指引， 亚马逊 、 微软 、OpenAI、 Anth",
+     "source": "东方财富股票",
+     "zh": "每经热评 | 从比特币暴跌到加密系统风险：警惕AI巨头的“破坏式创收”"
+    },
+    {
+     "title": "特斯拉Model Y L首发版美国起售价涨至63990美元",
+     "link": "https://finance.eastmoney.com/news/11262,202612063948499347.html",
+     "pubDate": "Sun, 06 Dec 2026 10:59:30 +0800",
+     "summary": "当地时间12月5日， 特斯拉 美国官网显示，Model Y L首发版起售价上涨2000美元至63990美元，Cybertruck的不可退还下单费从250美元提高至1000美元。据了解，Cyberbeast（即野兽版）起售价为114990美元，也是 特斯拉 美国官网唯一接受新订单的Cybertruck车型。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "特斯拉Model Y L首发版美国起售价涨至63990美元"
+    },
+    {
+     "title": "每日网签| 12月5日北京新房网签171套、二手房网签195套",
+     "link": "http://www.eeo.com.cn/2026/1206/1115117.shtml",
+     "pubDate": "Sun, 06 Dec 2026 10:52:14 +0800",
+     "summary": "北京商报讯（记者 李晗）北京市住建委官网数据显示，12月5日北京新房网签171套，网签面积13909.76平方米，其中住宅网签111套，网签面积12378.84平方米；二手房网签195套，网签面积15929.54平方米，其中住宅网签174套，网签面积15275.97平方米。 </...",
+     "source": "经济观察网",
+     "zh": "每日网签| 12月5日北京新房网签171套、二手房网签195套"
+    },
+    {
+     "title": "【新华财经调查】海底数据中心建设升温 产业化面临多重挑战",
+     "link": "https://finance.eastmoney.com/news/1354,202612063948499158.html",
+     "pubDate": "Sun, 06 Dec 2026 10:48:23 +0800",
+     "summary": "编者按：培育壮大新兴产业、前瞻布局未来产业，是“十五五”时期我国发展新质生产力、推进现代化建设的重要任务。本栏目将聚焦新兴产业发展前沿，聆听一线实业家的真实声音，探寻技术从实验室走向生产线、赛道从雏形成长为支柱的关键路径，记录政策落地、生态培育与产业发展中的实践与思考。 新华财经郑州12月6日电（记者李文哲陈碧琪高少华） 在海南陵水距岸约3公里、水深35米的海床上，全密闭数据舱内服务器昼夜运转。在千里之外的 上海临港 新片区，数据舱嵌入既有海上风电场，探索另一条技术路径。 近期，这一新业态迎来市场与政策双重聚焦：10月， 上海临港 风电海底 数据中心 全面商业运行，国内运营商和头部大模型企业接",
+     "source": "东方财富股票",
+     "zh": "【新华财经调查】海底数据中心建设升温 产业化面临多重挑战"
+    },
+    {
+     "title": "具身智能多笔融资落地 国资与产业资本接力入场",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948498972.html",
+     "pubDate": "Sun, 06 Dec 2026 10:48:21 +0800",
+     "summary": "中经记者陈婷赵毅深圳报道 11月30日， 物理AI 公司RhOS宣布连续完成天使轮、Pre-A轮两轮融资， 累计金额达数亿元 。同日，由清华大学孵化的具身智能公司光象科技宣布完成数亿元Pre-A轮融资。就在一周前，章鱼动力、傲意科技、英汉思动力、零次方先后宣布获数亿元融资。 区别于以往单纯的财务跟投， 央企平台、地方产业母基金、制造业龙头 成为具身智能新一轮融资的出资主力。 本轮融资中，芯动能投资、美的资本是章鱼动力新增的投资方；中国兵器工业集团旗下中兵顺景、长江资本、武汉 东湖高新 区产业投资平台光谷科 创投 等联合投资傲意科技；英汉思动力获中国科学院旗下国科投资超亿元投资；合肥建投、合肥产",
+     "source": "东方财富股票",
+     "zh": "具身智能多笔融资落地 国资与产业资本接力入场"
+    },
+    {
+     "title": "北京共有产权房拟全面松绑 取消五年转让限制",
+     "link": "https://finance.eastmoney.com/news/11261,202612063948499073.html",
+     "pubDate": "Sun, 06 Dec 2026 10:48:17 +0800",
+     "summary": "中经记者王登海北京报道 12月4日 ，北京市住房和城乡建设委员会就《关于已购共有产权住房产权份额转让有关问题的通知（征求意见稿）》（以下简称《征求意见稿》）向社会公开征求意见，意见反馈截至12月10日。 《中国经营报》记者观察到，北京共有产权房的 转让年限限制、申购门槛 在此次征求意见中一并放开。政策一旦落地， 运行9年的北京共有产权住房 ，已购家庭的退出通道将不再设年限门槛，并且符合条件申购共有产权房的家庭范围也在扩大。 在受访专家看来，这次调整的落点在\"疏通\"而非\"放松\"。中指研究院政策研究总监陈文静认为，取消5年时限和允许持有期间再购房，直接解开了\"卖不掉、又不能再买\"的双重困局，但封闭",
+     "source": "东方财富股票",
+     "zh": "北京共有产权房拟全面松绑 取消五年转让限制"
+    },
+    {
      "title": "过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了",
      "link": "https://wallstreetcn.com/articles/3787444",
      "pubDate": "Sun, 06 Dec 2026 10:44:51 +0800",
      "summary": "在人工智能与量子计算引发的安全威胁下，逾1200个长期沉寂的比特币钱包近日突然苏醒并转移巨额资金，这一动向正动摇加密市场赖以生存的信任基础，并重创比特币价格。 12月5日据彭博援引Kairos Research数据显示， 自周四至周六上午的三天内，超过1200个至少七年未曾动用过的比特币钱包累计转移了近28000枚比特币，按当前价格计算价值约12亿美元。 受市场对其底层代码安全性的担忧加剧影响，比特币价格在周六一度暴跌15%，逼近4万美元关口， 总市值跌破1万亿美元大关 ，创下2024年以来的最低水平。 此次“远古”钱包集体异动，紧随美国国家安全局（NSA）和多家美国大型科技公司发出的密码学升",
      "source": "华尔街见闻",
      "zh": "过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了"
+    },
+    {
+     "title": "大雾橙色预警 重庆18个地区可能出现能见度小于200米的雾",
+     "link": "http://www.eeo.com.cn/2026/1206/1115069.shtml",
+     "pubDate": "Sun, 06 Dec 2026 10:26:14 +0800",
+     "summary": "第1眼TV-华龙网讯（记者 李舒）12月6日6时30分，重庆市气象台发布大雾橙色预警信号。预计12月6日6:30-12:30，两江新区、北碚、潼南、合川、綦江、万盛经开区、南川、长寿、垫江、涪陵、丰都、忠县、梁平、万州、开州、云阳、武隆、石柱等18个地区可能出现能见度小于200米的雾，请注意防范。 上午9时左右，中心城区出现大雾，能见度低。第1眼TV-华龙网记者 谢鹏飞 摄 防御指南： 减少户外活动；驾驶人员打开雾灯、...",
+     "source": "经济观察网",
+     "zh": "大雾橙色预警 重庆18个地区可能出现能见度小于200米的雾"
     },
     {
      "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
@@ -2266,6 +2314,38 @@ window.INDUSTRY_DATA = {
      "zh": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”"
     },
     {
+     "title": "下周大事扎堆：珠海航展、美股“通宵交易”、多项数据公布 A股怎么走？",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948494553.html",
+     "pubDate": "Sun, 06 Dec 2026 10:16:11 +0800",
+     "summary": "本文分为两大部分： 行情复盘与展望，周末及下周消息面梳理。 刚过去的交易周（11月30日至12月4日），A股市场用“1日大涨+3日横盘+1日跳水”，构成了 冲高回落、原地踏步 的周线。 市场主流看法认为，周五的意外下跌主要源于外围消息及行情的扰动，具体来说包括OpenAI的业绩增长前景遇挫、黄仁勋/ 英伟达 舆情、下周美联储降息预期等事件。 但经过周末两天消化后，这些因素是否还会对下周A股构成压制呢？ 比起猜涨跌，我们更建议大家做好“预期管理”，举例来说： 如果你的预期是“有影响但不改变反弹趋势”，即在回撤过程中，存在“抄底买入并盈利”的窗口期。那么相应地，还可能有超预期（直接修复）与不及预期",
+     "source": "东方财富资讯",
+     "zh": "下周大事扎堆：珠海航展、美股“通宵交易”、多项数据公布 A股怎么走？"
+    },
+    {
+     "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶",
+     "link": "https://finance.eastmoney.com/news/11262,202612063948492651.html",
+     "pubDate": "Sun, 06 Dec 2026 10:04:00 +0800",
+     "summary": "智能网联 汽车 加速走向真实场景。《人民财讯》记者获悉，12月8日，《广东省智能网联 汽车 发展促进条例（征求意见稿）》听证会将召开， 小马智行 、 文远知行 、小鹏 汽车 、 广汽集团 等将出席。据悉，广东拟推动 车规级芯片、智能 传感器 、自动驾驶算法、感知 通信 技术、车路云一体化 等关键核心技术突破。 除了广东，近期，全国多地发布支持智能网联汽车产业发展的新政。 其中，山东发布《山东省智能网联 新能源 汽车产业高质量发展行动计划（2026-2030年）》，提出提升L2级智能网联整车规模化供给能力， 加快L3、L4级高阶自动驾驶技术方案研发布局 ，积极争取L3、L4级全新车型省内排产。 ",
+     "source": "东方财富资讯",
+     "zh": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶"
+    },
+    {
+     "title": "你有没有被孩子嫌弃的时候？嫌你烦，说你说话啰嗦、什么都不懂……",
+     "link": "http://www.eeo.com.cn/2026/1206/1111803.shtml",
+     "pubDate": "Sun, 06 Dec 2026 09:55:01 +0800",
+     "summary": "如果你的孩子始“嫌弃”你，推开你，我想说一句可能让你意外的话：恭喜你，说明你的孩子正在健康地长大。 为什么这么说？ 一个孩子要真正长大，必须完成一项艰巨的心理任务：从父母那里分离出来，成为独立的“我”。 小时候，他需要紧紧依偎你，通过你的眼睛看世界。但到了青春期，他必须推开你，才能...",
+     "source": "经济观察网",
+     "zh": "你有没有被孩子嫌弃的时候？嫌你烦，说你说话啰嗦、什么都不懂……"
+    },
+    {
+     "title": "OpenAI和Anthropic加速采用新加密标准，将后量子密码迁移提前至2027年上半年",
+     "link": "http://www.eeo.com.cn/2026/1206/1115020.shtml",
+     "pubDate": "Sun, 06 Dec 2026 09:52:12 +0800",
+     "summary": "中新经纬12月6日电 据路透社报道，Anthropic和OpenAI周六表示，正加快在商用和内部AI模型中实施安全措施，以防止这些模型被用于攻击保护互联网安全的加密技术。 此前，测试公司发现了用于保护数据安全的编码技术，即加密技术的漏洞。 根据美国政府指导，两家公司在一份联合声明中表示，强烈支持转向被称为“后量子密码学”的新密码学标准，该标准依赖不同的数学原理，并且不存在现有密码学的弱点。两家公司表示，这...",
+     "source": "经济观察网",
+     "zh": "OpenAI和Anthropic加速采用新加密标准，将后量子密码迁移提前至2027年上半年"
+    },
+    {
      "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
      "link": "https://wallstreetcn.com/articles/3787441",
      "pubDate": "Sun, 06 Dec 2026 09:50:56 +0800",
@@ -2274,12 +2354,52 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限"
     },
     {
+     "title": "下周别忘记打新！富士康“小伙伴”来了",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948490576.html",
+     "pubDate": "Sun, 06 Dec 2026 09:45:31 +0800",
+     "summary": "A股打新投资者注意啦！ 根据目前发行安排，下周有1只新股可申购，即深交所创业板新股 优邦科技 ，具体申购时间为 12月10日 。 优邦科技 ：第一大客户是富士康 优邦科技 的申购代码是301639，发行价与发行市盈率均尚未披露，参考行业市盈率为 52.31倍 。 优邦科技此次发行股份总数为2667万股，网上发行股份数量为680万股。投资者参与网上申购优邦科技，申购股份数量上限为0.65万股，顶格申购需配深市市值6.5万元。 优邦科技专注于 电子 装联材料及配套 自动化设备 的研发、生产和销售，可提供系统的粘接、焊接、表面处理等产品解决方案，产品最终应用于智能终端、 通信 、 新能源 、 半导体",
+     "source": "东方财富资讯",
+     "zh": "下周别忘记打新！富士康“小伙伴”来了"
+    },
+    {
      "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
      "link": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 20:44:47 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Eight killed after militants take hostages at Barrick mine in Pakistan"
+    },
+    {
+     "title": "“负非农”难逆加息剧本！美联储下周加完明年还得接着加？",
+     "link": "https://stock.eastmoney.com/news/11722,202612063948487766.html",
+     "pubDate": "Sun, 06 Dec 2026 09:18:54 +0800",
+     "summary": "业内专家指出，尽管近期美股走低且非农就业数据表现不及预期，但这均不足以阻止美联储在未来数月内继续加息，包括下周即将举行的12月议息会议。 他们的想法是：一次疲软的非农就业数据并不代表整体趋势，尤其是在考虑到本周一系列亮眼的初请及劳动力流动调查(JOLTS)数据，依然表明劳动力市场持续处于“低招聘、低解雇”状态的情况下。而与此同时，美联储官员认定必须为通胀降温，因此即便外界日益担忧过度收紧货币政策可能导致政策失误，他们仍将坚持既定紧缩路径。 目前，业内普遍预期美联储下周三将 加息25个基点 ，这是继9月份自2023年以来首次加息之后的又一次加息。由于加息预期已被市场消化，市场关注的焦点将完全集中",
+     "source": "东方财富资讯",
+     "zh": "“负非农”难逆加息剧本！美联储下周加完明年还得接着加？"
+    },
+    {
+     "title": "【金融头条】白银套牢投资客",
+     "link": "http://www.eeo.com.cn/2026/1206/1114966.shtml",
+     "pubDate": "Sun, 06 Dec 2026 09:13:00 +0800",
+     "summary": "白银价格从高位回落，投资市场热度快速冷却。喧嚣褪去，此前高位入场者面临两难：割肉意味着兑现亏损，继续持有则要承担银价进一步下跌的风险。",
+     "source": "经济观察网",
+     "zh": "【金融头条】白银套牢投资客"
+    },
+    {
+     "title": "钟睒睒捐赠市值100亿元农夫山泉股票 赠与基金会建设钱塘大学",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948484811.html",
+     "pubDate": "Sun, 06 Dec 2026 08:50:05 +0800",
+     "summary": "12月4日， 农夫山泉 （09633）在港交所公告，公司接获控股股东养生堂有限公司（简称“养生堂”）通知，养生堂已于2026年12月4日与杭州市钱塘 教育 基金会签署捐赠协议，将其直接持有的公司 约2.51亿股H股股份 捐赠予钱塘 教育 基金会。 养生堂由公司董事长、执行董事兼总经理钟睒睒全资拥有。 按协议签署日前一交易日收盘价计算，该批股份市值约116.85亿港元，折合人民币约100亿元。 公告称，受赠方杭州市钱塘 教育 基金会系经浙江省杭州市民政局登记设立、属于慈善组织的非公募基金会，由钟睒睒先生为支持教育发展而发起设立。 根据捐赠协议，钱塘教育基金会将把前述捐赠的股份用于资助钱塘大学（暂",
+     "source": "东方财富资讯",
+     "zh": "钟睒睒捐赠市值100亿元农夫山泉股票 赠与基金会建设钱塘大学"
+    },
+    {
+     "title": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256",
+     "link": "https://stock.eastmoney.com/news/1416,202612063948482394.html",
+     "pubDate": "Sun, 06 Dec 2026 08:11:18 +0800",
+     "summary": "网络浏览器开发商谷歌与Mozilla于周五宣布，正在逐步淘汰一项应用广泛的密码学算法标准—— 椭圆曲线加密算法P-256 。此前，美国国家安全局(NSA)本周早些时候刚刚发布了一则警告，称某些 人工智能 驱动的发现对加密技术构成了“重大威胁”。 上述加密算法基于椭圆曲线密码学，该技术利用椭圆曲线的数学特性来保护数据免遭窃听或冒充。 运营Chrome浏览器的谷歌在一篇博客文章中表示，自明年3月15日起，若用户访问的网站仍在使用基于P-256椭圆曲线签发的数字证书，浏览器将直接弹出全屏安全警告。 谷歌强烈建议网站运营者尽快将其自身服务器的密钥从P-256迁移开，并采用混合ML-KEM密钥协商方案，",
+     "source": "东方财富资讯",
+     "zh": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256"
     },
     {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -2360,134 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SA Asks: What are the most attractive biotech stocks right now?"
-    },
-    {
-     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 19:00:00 GMT",
-     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-     "source": "MarketWatch",
-     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 18:00:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-     "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-     "pubDate": "Sat, 05 Dec 2026 16:58:33 GMT",
-     "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-     "source": "CNBC",
-     "zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
-    },
-    {
-     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 16:30:00 GMT",
-     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-     "source": "MarketWatch",
-     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
-    },
-    {
-     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 16:16:00 GMT",
-     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-     "source": "MarketWatch",
-     "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
-    },
-    {
-     "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-     "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-     "pubDate": "Sat, 05 Dec 2026 15:23:35 GMT",
-     "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-     "source": "CNBC",
-     "zh": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
-    },
-    {
-     "title": "Trump names Michael Waltz as White House press secretary",
-     "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-     "pubDate": "Sat, 05 Dec 2026 15:01:02 GMT",
-     "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-     "source": "CNBC",
-     "zh": "Trump names Michael Waltz as White House press secretary"
-    },
-    {
-     "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
-     "link": "https://wallstreetcn.com/articles/3787439",
-     "pubDate": "Sat, 05 Dec 2026 20:11:09 +0800",
-     "summary": "日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。 朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。 作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。",
-     "source": "华尔街见闻",
-     "zh": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑"
-    },
-    {
-     "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-     "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 12:00:09 GMT",
-     "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-     "source": "Financial Times",
-     "zh": "‘Warren Buffett’s town’: Omaha grieves for its local hero"
-    },
-    {
-     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-     "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-     "pubDate": "Sat, 05 Dec 2026 12:00:01 GMT",
-     "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-     "source": "CNBC",
-     "zh": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
-    },
-    {
-     "title": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统",
-     "link": "https://wallstreetcn.com/articles/3787436",
-     "pubDate": "Sat, 05 Dec 2026 19:54:06 +0800",
-     "summary": "12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。 知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。 消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈",
-     "source": "华尔街见闻",
-     "zh": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统"
-    },
-    {
-     "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
-     "link": "https://wallstreetcn.com/articles/3787435",
-     "pubDate": "Sat, 05 Dec 2026 19:23:39 +0800",
-     "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创\"跑赢大盘\"评级。 DeepSeek+华为：推理效率提升1.85倍 据伯恩斯坦测算，DeepSeek在华为昇腾95",
-     "source": "华尔街见闻",
-     "zh": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
-    },
-    {
-     "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-     "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 09:50:43 GMT",
-     "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
-     "source": "Financial Times",
-     "zh": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’"
-    },
-    {
-     "title": "Suffer more to savour more",
-     "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 05:00:57 GMT",
-     "summary": "The case for winter and other hardships",
-     "source": "Financial Times",
-     "zh": "Suffer more to savour more"
-    },
-    {
-     "title": "Warren Buffett and the triumph of the casino",
-     "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-     "pubDate": "Sat, 05 Dec 2026 05:00:56 GMT",
-     "summary": "Value still matters in an era of frothy technology stocks and social media hype",
-     "source": "Financial Times",
-     "zh": "Warren Buffett and the triumph of the casino"
-    },
-    {
-     "title": "The Path: A mother&apos;s fight to treat Angelman Syndrome",
-     "link": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
-     "pubDate": "Sat, 05 Dec 2026 00:25:32 GMT",
-     "summary": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
-     "source": "CNBC",
-     "zh": "The Path: A mother&apos;s fight to treat Angelman Syndrome"
     }
    ]
   },

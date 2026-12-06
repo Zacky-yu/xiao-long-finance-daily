@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 05:51:59",
+ "generated_at": "2026/12/7 06:12:03",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+     "link": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+     "pubDate": "Sun, 06 Dec 2026 16:00:00 -0600",
+     "summary": "Imports of liquefied natural gas this year are set to decline in the two biggest importing regions as prices have often become prohibitive as a result of the war in the Middle East. The bad news for Europe: it will have to keep buying LNG, even at higher prices, because unlike Asia, it cannot switch",
+     "source": "OilPrice",
+     "zh": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG"
+    },
+    {
      "title": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.",
      "link": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
      "pubDate": "Sun, 06 Dec 2026 21:29:19 +0000",
@@ -936,14 +944,6 @@ window.INDUSTRY_DATA = {
      "summary": "The recently announced deal in which a U.S.-led consortium proposes to buy the international assets of Russia’s sanctioned oil giant Lukoil could yield over $3.5 billion for the United States if it goes through, The Associated Press reported this week, citing two senior government officials. The str",
      "source": "OilPrice",
      "zh": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal"
-    },
-    {
-     "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-     "link": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-     "pubDate": "Sat, 05 Dec 2026 14:00:00 -0600",
-     "summary": "Iran is facing an energy crisis in the lead-up to the winter months following over half a year of United States naval blockade at Iranian ports and strict sanctions on Iranian energy. The U.S. moves have hit Iran’s economy hard and left the country facing severe energy shortages. Before the U.S.-Isr",
-     "source": "OilPrice",
-     "zh": "Iran Braces for a Winter of Blackouts and Gas Shortages"
     },
     {
      "title": "‘Standalone PV is pretty much dead in Germany’",
@@ -1314,14 +1314,6 @@ window.INDUSTRY_DATA = {
      "zh": "Do black holes destroy information?"
     },
     {
-     "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-     "pubDate": "Sun, 06 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
-    },
-    {
      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
@@ -1354,28 +1346,12 @@ window.INDUSTRY_DATA = {
      "zh": "Where do fast radio bursts come from?"
     },
     {
-     "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-     "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-     "pubDate": "Sat, 05 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
-    },
-    {
      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
      "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
      "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
-    },
-    {
-     "title": "Sols 5091-5096: The Little Camera That Could",
-     "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-     "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
-     "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
-     "source": "NASA",
-     "zh": "Sols 5091-5096: The Little Camera That Could"
     },
     {
      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
@@ -1392,30 +1368,6 @@ window.INDUSTRY_DATA = {
      "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
-    },
-    {
-     "title": "Artemis III Crew Inspects Orion",
-     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
-     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
-     "source": "NASA",
-     "zh": "Artemis III Crew Inspects Orion"
-    },
-    {
-     "title": "NASA, Italy to Provide Update on Moon Base Plans",
-     "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-     "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
-     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
-     "source": "NASA",
-     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
-    },
-    {
-     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-     "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-     "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
-     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
-     "source": "NASA",
-     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1528,6 +1480,38 @@ window.INDUSTRY_DATA = {
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
+    },
+    {
+     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
+     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
+     "source": "SpaceNews",
+     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
+    },
+    {
+     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
+     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
+     "source": "Spaceflight Now",
+     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
+    },
+    {
+     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
+     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
+     "source": "SpaceNews",
+     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
+    },
+    {
+     "title": "Starship V3 build and test timelines point toward rapid cadence",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
+     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1746,6 +1730,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Show HN: German Enigma Machine Walkthrough",
+     "link": "https://raemond.com/enigma/",
+     "pubDate": "Sun, 06 Dec 2026 21:36:50 +0000",
+     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: German Enigma Machine Walkthrough"
+    },
+    {
+     "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+     "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+     "pubDate": "Sun, 06 Dec 2026 20:48:15 +0000",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 69 # Comments: 14",
+     "source": "Hacker News",
+     "zh": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens"
+    },
+    {
      "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
      "link": "https://www.techmeme.com/261206/p12#a261206p12",
      "pubDate": "Sun, 06 Dec 2026 15:40:01 -0500",
@@ -1757,7 +1757,7 @@ window.INDUSTRY_DATA = {
      "title": "NSA weighing restrictions on AI-powered cryptography work",
      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
      "pubDate": "Sun, 06 Dec 2026 20:29:13 +0000",
-     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 27 # Comments: 13",
+     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 40 # Comments: 36",
      "source": "Hacker News",
      "zh": "NSA weighing restrictions on AI-powered cryptography work"
     },
@@ -1765,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
      "pubDate": "Sun, 06 Dec 2026 20:21:36 +0000",
-     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 124 # Comments: 48",
+     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 187 # Comments: 91",
      "source": "Hacker News",
      "zh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
     },
@@ -1773,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Learnings from running an LLM honeypot network",
      "link": "https://vectoral.com/blog/llm-honeypot-network",
      "pubDate": "Sun, 06 Dec 2026 20:02:17 +0000",
-     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 22 # Comments: 4",
+     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 30 # Comments: 6",
      "source": "Hacker News",
      "zh": "Learnings from running an LLM honeypot network"
     },
@@ -1789,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
      "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 23 # Comments: 32",
+     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 29 # Comments: 36",
      "source": "Hacker News",
      "zh": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
     },
@@ -1810,14 +1810,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI labs profit from panics like the one over Anthropic&apos;s lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)"
     },
     {
-     "title": "How fast can you break an elliptic curve?",
-     "link": "https://ecdlp.live/",
-     "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 154 # Comments: 43",
-     "source": "Hacker News",
-     "zh": "How fast can you break an elliptic curve?"
-    },
-    {
      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
      "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
      "pubDate": "Sun, 06 Dec 2026 17:29:12 +0000",
@@ -1832,14 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "Kiran Stacey / The Guardian : UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models &nbsp; &mdash;&nbsp; Jonathan Reynolds says move would put British access to cutting edge technology being de",
      "source": "Techmeme",
      "zh": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6&apos;s head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)"
-    },
-    {
-     "title": "Mid-conversation system instructions in the Gemini API",
-     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-     "pubDate": "Sun, 06 Dec 2026 17:08:35 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 69 # Comments: 22",
-     "source": "Hacker News",
-     "zh": "Mid-conversation system instructions in the Gemini API"
     },
     {
      "title": "ESA 寻求启动自己的载人航天计划",
@@ -1994,6 +1978,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "4 ways to test your PC's power supply and find out if it's failing",
+     "link": "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
+     "pubDate": "Sun, 06 Dec 2026 21:45:00 +0000",
+     "summary": "You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful.",
+     "source": "Engadget",
+     "zh": "4 ways to test your PC's power supply and find out if it's failing"
+    },
+    {
      "title": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted",
      "link": "https://www.gsmarena.com/deals_galaxy_z_fold8_on_sale_and_ipad_mini_2026_moto_and_google_foldables_discounted-news-75778.php",
      "pubDate": "Sun, 06 Dec 2026 22:39:02 +0100",
@@ -2040,14 +2032,6 @@ window.INDUSTRY_DATA = {
      "summary": "If unchecked long enough, Instagram can eat up many gigabytes of storage. Here's how to clear IG's cache and that of its built-in web browser.",
      "source": "Engadget",
      "zh": "How to clear the cache on Instagram"
-    },
-    {
-     "title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
-     "link": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
-     "pubDate": "Sun, 06 Dec 2026 20:15:00 +0000",
-     "summary": "The Switch 2 is a big upgrade over the original model, but can still fall victim to scratches in a similar way.",
-     "source": "Engadget",
-     "zh": "Why you should never dock your Nintendo Switch 2 without a screen protector"
     },
     {
      "title": "Vote on your favorite phone of 2026: final round",
@@ -2242,6 +2226,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "综艺带火鸭舌后，绝味拟2.64亿买下亏损“棒棒鸡”",
+     "link": "https://finance.eastmoney.com/news/11215,202612073948632516.html",
+     "pubDate": "Mon, 07 Dec 2026 05:57:18 +0800",
+     "summary": "中新网北京12月7日电（记者谢艺观） 绝味食品 最近有些“忙”。 先是综艺节目带来意外流量，让鸭舌成为消费者讨论焦点；后是公司抛出大手笔收购计划，将目光投向四川卤味品牌廖记。 但收购廖记棒棒鸡，真能扭转 绝味食品 业绩下行的趋势吗？ 2.64亿买下亏损“棒棒鸡” 12月3日， 绝味食品 公告称，拟以2.21亿元收购四川廖记投资有限公司和四川省高信投资管理有限公司各39.30%的股权。同时为进一步加强对廖记食品的控制，拟以4327.88万元购买湖南金箍棒私募股权基金企业（有限合伙）14.68%的财产份额，两项交易合计涉及资金约 2.64亿元 。 公告截图。 绝味食品此前就已通过旗下公司参股廖记食",
+     "source": "东方财富股票",
+     "zh": "综艺带火鸭舌后，绝味拟2.64亿买下亏损“棒棒鸡”"
+    },
+    {
+     "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948630667.html",
+     "pubDate": "Mon, 07 Dec 2026 05:51:56 +0800",
+     "summary": "当地时间6日晚，伊朗外长阿拉格齐表示，对伊朗而言，已经提出了一项完全合理的方案，目前正在等待美国的回应。该方案涵盖了伊朗和美国的诉求， 如果美国满足了伊朗的要求，霍尔木兹海峡将立即开放，旨在达成最终协议的谈判也将随之启动 。 他说，伊朗提出的诉求正是美国此前曾接受过的，并非新的要求。因此，如果美国真心致力于外交途径并寻求通过谈判解决问题，那么大门是敞开的，伊朗的方案已经摆在桌面上，美国完全可以据此采取行动。 阿拉格齐表示，伊朗已为两种可能做好了准备：如果美国选择发动一场新的战争，那么伊朗所做的准备将更为充分；如果他们选择外交接触与对话的道路，伊朗愿意本着诚意参与其中，前提是对方也能展现出同样的",
+     "source": "东方财富股票",
+     "zh": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放"
+    },
+    {
+     "title": "NSA深度介入AI安全，或是特朗普选择情报总监领导“超级智能特别工作组”的原因",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948631757.html",
+     "pubDate": "Mon, 07 Dec 2026 05:51:19 +0800",
+     "summary": "据Axios分析称，NSA在AI安全领域的隐秘参与，很可能是特朗普选择国家情报总监Jay Clayton领导其“超级智能特别工作组”的原因之一。毕竟，Clayton负责监督包括NSA在内的美国情报机构。NSA是联邦政府中唯一具备足够技术实力和专业人才的机构，能够对顶尖AI模型进行红队测试，并应对突如其来的加密技术危机。全球最先进的网络技术和密码破译技术，很大一部分都诞生于美国马里兰州米德堡（Fort Meade）的NSA总部园区内。在那里工作的人员包括数以万计的军职人员、文职人员和承包商，而他们掌握的一些最先进工具长期处于高度机密状态。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "NSA深度介入AI安全，或是特朗普选择情报总监领导“超级智能特别工作组”的原因"
+    },
+    {
+     "title": "英国首相伯纳姆准备提议削减BBC牌照费",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948631623.html",
+     "pubDate": "Mon, 07 Dec 2026 05:50:16 +0800",
+     "summary": "英国首相伯纳姆准备提议削减BBC牌照费。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "英国首相伯纳姆准备提议削减BBC牌照费"
+    },
+    {
+     "title": "SA Asks: Is Salesforce a buy, sell or hold right now?",
+     "link": "https://seekingalpha.com/news/4679803-sa-asks-is-salesforce-a-buy-sell-or-hold-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 16:49:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SA Asks: Is Salesforce a buy, sell or hold right now?"
+    },
+    {
+     "title": "伊朗外长：伊方从未离开谈判桌",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948629526.html",
+     "pubDate": "Mon, 07 Dec 2026 05:48:58 +0800",
+     "summary": "据伊朗伊斯兰共和国通讯社6日报道，伊朗外交部长阿拉格齐表示，伊朗从未离开谈判桌，如果美方展现谈判诚意，或伊方认为谈判符合自身利益，伊方愿意进行谈判。 阿拉格齐在卡塔尔阿拉比电视台6日播出的采访中表示，由于美国曾在谈判期间对伊朗发动袭击，伊方不信任美方。他表示，美方应满足伊朗提出的七项条件，或采取措施建立互信，使双方能够就这些条件展开技术性磋商。 阿拉格齐强调，尽管伊朗不信任美国，但外交之路并未关闭。伊朗从未离开谈判桌，是美方“炸毁了谈判桌”。 阿拉格齐说，选择军事行动还是外交途径，需要美方作出决定。伊朗已为两种情况做好准备，“如果美方想要发动新的战争，我们比上一场战争时准备得更加充分；如果美方",
+     "source": "东方财富股票",
+     "zh": "伊朗外长：伊方从未离开谈判桌"
+    },
+    {
+     "title": "NSA限制AI密码学幕后：算力够多或已破解曾禁用若干模型",
+     "link": "https://stock.eastmoney.com/news/1611,202612073948629870.html",
+     "pubDate": "Mon, 07 Dec 2026 05:48:53 +0800",
+     "summary": "据Axios报道称，美国AI密码学风波从今年夏天就已经开始酝酿。当时，特朗普政府与几家前沿AI实验室进行了私下沟通。目前至少有三家美国前沿AI公司—— Anthropic 、OpenAI，以及在较小程度上参与其中的谷歌——向美国国家安全局（NSA）和 人工智能 标准与创新中心（CAISI）透露：它们在某些复杂数学领域取得的进展，远远快于预期。这些数学突破可能帮助破解现有加密技术。这些公司尚未真正破解加密技术，但认为，如果投入足够的算力，现在已经有可能做到这一点。这一消息令NSA感到震惊。值得关注的是，NSA对尚未公开发布的AI模型进行的审查，比外界所知道的更加严格，而且有时会减缓这些模型的发布",
+     "source": "东方财富股票",
+     "zh": "NSA限制AI密码学幕后：算力够多或已破解曾禁用若干模型"
+    },
+    {
      "title": "Agenus reports early trial results for cancer drug combination",
      "link": "https://seekingalpha.com/news/4679804-agenus-reports-early-trial-results-for-cancer-drug-combination?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 16:36:53 -0500",
@@ -2254,23 +2294,15 @@ window.INDUSTRY_DATA = {
      "link": "https://stock.eastmoney.com/news/11215,202612063948574575.html",
      "pubDate": "Mon, 07 Dec 2026 05:36:40 +0800",
      "summary": "纳斯达克 即将开启23小时交易时代。 美东时间12月6日21时（北京时间12月7日上午10点）起， 纳斯达克 将正式实施 “23/5”交易制度 ，即每周5个交易日、每天连续交易23小时。 纳斯达克 方面表示，这是该交易所自1971年成立以来在交易制度层面的一次重大调整。不少观点认为，此次改革实质是对订单的争夺，争夺的焦点是亚洲市场的需求。 不仅是纳斯达克，全球各大交易所纷纷进行改革，延长交易时间，以进一步吸引全球资金。 纳斯达克 宣布“加时” 据纳斯达克官网公布的安排，纳斯达克将把每个交易日分为 “日间时段” 和 “隔夜时段”，每周5天、每天连续交易23小时。 改革前，纳斯达克的交易日由盘前（",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "剑指亚洲市场！美股即将开启23小时交易时代 流动性风险待解"
-    },
-    {
-     "title": "也门胡塞武装称袭击沙特利雅得地标性建筑",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948629297.html",
-     "pubDate": "Mon, 07 Dec 2026 05:35:58 +0800",
-     "summary": "萨那消息：也门胡塞武装6日宣布，该组织对沙特阿拉伯首都利雅得的费萨利亚塔发动了袭击，直接命中这一地标性建筑并造成严重损坏。 胡塞武装军事发言人叶海亚·萨雷亚当天在社交媒体发表声明说，此次袭击是对沙特5日空袭也门首都萨那的报复。他称，袭击“直接命中目标”，但未透露行动所使用的武器。 沙特阿拉伯民防总局6日晚发表声明说，利雅得一座办公楼遭也门胡塞武装 无人机 袭击。声明所附图片显示，遭袭建筑为位于利雅得市中心的费萨利亚塔。费萨利亚塔是利雅得地标性摩天大楼，高约267米，于2000年建成。 胡塞武装5日曾表示，如果沙特主导的多国联军对萨那发动空袭，该组织将袭击利雅得的费萨利亚塔和沙特阿美石油公司办公",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装称袭击沙特利雅得地标性建筑"
     },
     {
      "title": "十大券商策略：重磅会议将至！市场有望迎核心催化 把握二次回踩布局窗口",
      "link": "https://stock.eastmoney.com/news/11791,202612063948622070.html",
      "pubDate": "Mon, 07 Dec 2026 05:34:31 +0800",
      "summary": "中信证券 ：主动降波，聚焦质量底仓 传统低波产品破净趋势还在持续，投资者正主动降波并转向现金、跨境理财与稳健型股票。短期权益市场增量主要来自存量融资盘回补，脉冲量级难及2015Q4，持续性有限。海外方面，加密货币巨震正放大边际流动性担忧，并压制全球风偏；本月美日央行可能接力加息，经由日元与日债挤压高杠杆出资方现金流，对AI融资链条产生间接影响并扰动远期算力采购预期，这一风险尚未充分定价。 未来一段时间建议继续组合降波，聚焦低波动的杠铃中段质量型组合作为打底配置。建议延续“行业分散、聚焦龙头”的配置思路：底仓配置以非AI、非金融的杠铃中段稳健回报龙头股组合为主；A股部分 白酒 龙头、乳制品以及恒",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "十大券商策略：重磅会议将至！市场有望迎核心催化 把握二次回踩布局窗口"
     },
     {
@@ -2282,36 +2314,20 @@ window.INDUSTRY_DATA = {
      "zh": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu"
     },
     {
-     "title": "沙特领导的联军称 胡塞武装袭击了法拉桑岛上的一座发电厂 事件未造成人员伤亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948629035.html",
-     "pubDate": "Mon, 07 Dec 2026 05:25:47 +0800",
-     "summary": "沙特领导的联军称，胡塞武装袭击了法拉桑岛上的一座发电厂，事件未造成人员伤亡。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "沙特领导的联军称 胡塞武装袭击了法拉桑岛上的一座发电厂 事件未造成人员伤亡"
-    },
-    {
-     "title": "国有资本密集布局 长期资金入市路径持续拓宽",
-     "link": "https://finance.eastmoney.com/news/1350,202612073948628929.html",
-     "pubDate": "Mon, 07 Dec 2026 05:22:49 +0800",
-     "summary": "临近年末，国有资本运营平台在资本市场的布局明显提速。一边是二级市场增持动作不断，一边是中长期投资规划渐次清晰，国有资本正以更丰富的工具、更明确的产业导向，为市场注入长期确定性。 11月以来，中国国新旗下国 新产业 资本连续增持 黔源电力 ，持股比例升至8%；国新宏盛亦在持续加仓 中国巨石 ，稳居第四大股东。与此同时，中国诚通披露，使用股票回购增持再贷款政策工具已累计投资超400亿元，并明确“十五五”期间新增基金投资约1500亿元。此外，全国首单煤电公募REITs——长城华能燃煤发电REIT也于11月在上交所挂牌，为国有资本盘活存量资产开辟了新通道。 在业界看来，从增持个股到发行REITs，从维",
-     "source": "东方财富股票",
-     "zh": "国有资本密集布局 长期资金入市路径持续拓宽"
-    },
-    {
-     "title": "惩治内幕交易、“老鼠仓” 证监会拟出台两项新规",
-     "link": "https://finance.eastmoney.com/news/1349,202612073948628891.html",
-     "pubDate": "Mon, 07 Dec 2026 05:20:16 +0800",
-     "summary": "为切实维护投资者合法权益，更加精准、有力惩治内幕交易和利用未公开信息交易违法行为，证监会日前就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》（以下简称《内幕交易处罚规则》）和《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》（以下简称《利用未公开信息交易处罚规则》）两项文件公开征求意见。 内幕交易和利用未公开信息交易（俗称“老鼠仓”）违反资本市场“三公”原则，严重破坏市场交易秩序，侵蚀投资者利益，历来是证监会的重点打击对象。上述两项规则聚焦两类违法行为，进一步细化相关行为认定标准，明确裁量处罚尺度。 在相关行为认定标准方面，《内幕交易处罚规则》明确，在内幕信息的认定方面，发行人自",
-     "source": "东方财富股票",
-     "zh": "惩治内幕交易、“老鼠仓” 证监会拟出台两项新规"
-    },
-    {
      "title": "‘Hunger Games’ tops box office again as domestic weekend slumps to $74M",
      "link": "https://seekingalpha.com/news/4679802-hunger-games-tops-box-office-again-as-domestic-weekend-slumps-to-74m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 16:11:25 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "‘Hunger Games’ tops box office again as domestic weekend slumps to $74M"
+    },
+    {
+     "title": "证监会：完善公司治理 提高上市公司投资价值",
+     "link": "https://finance.eastmoney.com/news/1349,202612073948628284.html",
+     "pubDate": "Mon, 07 Dec 2026 05:09:04 +0800",
+     "summary": "12月6日，中国证监会有关部门负责人就上市公司治理专项行动进展情况答记者问。该负责人表示，专项行动半年多来，推动提名独立董事、审计委员会专项核查、追回超发薪酬等案例从无到有、从少到多，但从案例转变为日常，从监管推动引导转变为公司自觉习惯，还需常抓不懈。 该负责人指出，证监会将继续推进专项行动前期已明确的八项重点任务，扩大覆盖面，争取更多实践案例。结合监管中发现的新情况新问题，进一步丰富专项行动任务类型，努力破解治理领域更多重点难点问题。近期，已经将加强对上市公司分红监管、加强对上市公司收购的监管、督促引导长期未更换会计师事务所的上市公司主动开展审计轮换、加强对上市公司信息披露低级错误的监管等工",
+     "source": "东方财富资讯",
+     "zh": "证监会：完善公司治理 提高上市公司投资价值"
     },
     {
      "title": "Standard Chartered restores mobile banking after precautionary shutdown",
@@ -2336,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SA Asks: What are the best REITs for riding out the tech sell-off?"
-    },
-    {
-     "title": "AOC’s Senate-run odds jump on Kalshi after Schumer announces retirement plans",
-     "link": "https://seekingalpha.com/news/4679799-aoc-s-senate-run-odds-jump-on-kalshi-after-schumer-announces-retirement-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 15:29:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AOC’s Senate-run odds jump on Kalshi after Schumer announces retirement plans"
     },
     {
      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
@@ -2392,6 +2400,14 @@ window.INDUSTRY_DATA = {
      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
      "source": "MarketWatch",
      "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
+    },
+    {
+     "title": "稳市政策效果持续显现 多路资金加力入市",
+     "link": "https://stock.eastmoney.com/news/11215,202612073948623325.html",
+     "pubDate": "Mon, 07 Dec 2026 01:53:04 +0800",
+     "summary": "上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。 记者获悉：10月初以来，A股上市公司 回购增持实施金额超过600亿元 ， 股票型ETF净申购近8000亿元 ；11月30日以来，新增融资买入额1900亿元左右。在业内人士看来，从产业资本真金 白银 投入，到杠杆资金理性回流，再到“国家队”持续加码，多路资金以更大力度入市，政策工具箱的充实与稳市机制的常态化，有望筑牢A股市场稳定运行的基础，并进一步增强市场信心。 回购增持力度明显加大 10月初以来，A股上市公司回购增持实施金额超过",
+     "source": "东方财富资讯",
+     "zh": "稳市政策效果持续显现 多路资金加力入市"
     },
     {
      "title": "房地产市场持续修复 二手房成交放量",
@@ -2448,38 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
      "source": "Financial Times",
      "zh": "Senate Democratic leader Schumer to step down in 2028"
-    },
-    {
-     "title": "特朗普敦促美联储大幅降息",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
-     "pubDate": "Mon, 07 Dec 2026 00:00:16 +0800",
-     "summary": "美国总统特朗普当地时间12月6日在社交媒体发文，批评美国利率过高，将责任归咎于美联储，并敦促美联储迅速大幅降息。特朗普称，美国利率“过高”，美国目前不存在真正的通胀，甚至出现了通货紧缩。他还表示，美国目前支付的利率高于一些依赖美国贸易支持、否则可能破产的国家。 特朗普称，美联储的利率政策导致美国住房市场陷入“停滞”，其他行业也可能受到影响。他强调，美国需要的不是小幅降息，而是大幅降息，以便将资金用于偿还债务，而不是继续支付不断累积的利息。特朗普敦促美联储尽快采取行动，并称“时间至关重要”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "特朗普敦促美联储大幅降息"
-    },
-    {
-     "title": "StanChart suffers digital outage while upgrading security systems",
-     "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
-     "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
-     "source": "Financial Times",
-     "zh": "StanChart suffers digital outage while upgrading security systems"
-    },
-    {
-     "title": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
-     "link": "https://stock.eastmoney.com/news/11228,202612063948590259.html",
-     "pubDate": "Sun, 06 Dec 2026 22:22:52 +0800",
-     "summary": "美国司法部长托德·布兰奇当地时间12月6日在接受采访时表示，美国司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋涉嫌犯罪。布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但 英伟达 一直在配合相关调查。针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说法，布兰奇表示，他认同特朗普的判断。他指出，问题在于司法部是否掌握黄仁勋或 英伟达 犯罪的证据，对此答案是“绝对没有”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
-    },
-    {
-     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-     "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-     "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
-     "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-     "source": "CNBC",
-     "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
     }
    ]
   },

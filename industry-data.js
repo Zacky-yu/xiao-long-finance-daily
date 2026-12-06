@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 02:11:55",
+ "generated_at": "2026/12/7 02:32:01",
  "recent_days": 7,
  "industries": [
   {
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Ford Is Coming For Tesla FSD. So Is Everyone Else",
+     "link": "https://insideevs.com/news/817923/tesla-fsd-rivals-ford-bluecruise/",
+     "pubDate": "Sun, 06 Dec 2026 18:15:27 +0000",
+     "summary": "More and more automakers are cooking up answers to Tesla's Full Self-Driving software. Ford's overhauled BlueCruise is the latest.",
+     "source": "InsideEVs",
+     "zh": "Ford Is Coming For Tesla FSD. So Is Everyone Else"
+    },
+    {
      "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
      "link": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
      "pubDate": "Sun, 06 Dec 2026 17:06:30 +0000",
@@ -800,14 +808,6 @@ window.INDUSTRY_DATA = {
      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
      "source": "TechCrunch Transport",
      "zh": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain"
-    },
-    {
-     "title": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
-     "link": "https://insideevs.com/news/817702/toyota-ev-self-driving-chip/",
-     "pubDate": "Thu, 03 Dec 2026 18:28:55 +0000",
-     "summary": "The chip was reportedly developed specifically for Toyota. But the automaker is still figuring out its self-driving roadmap.",
-     "source": "InsideEVs",
-     "zh": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report"
     },
     {
      "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
@@ -1746,10 +1746,18 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI labs profit from panics like the one over Anthropic&apos;s lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
+     "link": "https://www.techmeme.com/261206/p9#a261206p9",
+     "pubDate": "Sun, 06 Dec 2026 13:20:27 -0500",
+     "summary": "Zeynep Tufekci / New York Times : AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals &nbsp; &mdash;&nbsp; As I sat in a medical waiting room early Monday morning, I was startled to see the loca",
+     "source": "Techmeme",
+     "zh": "AI labs profit from panics like the one over Anthropic&apos;s lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)"
+    },
+    {
      "title": "How fast can *you* break an elliptic curve?",
      "link": "https://ecdlp.live/",
      "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 38 # Comments: 3",
      "source": "Hacker News",
      "zh": "How fast can *you* break an elliptic curve?"
     },
@@ -1760,6 +1768,14 @@ window.INDUSTRY_DATA = {
      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
      "source": "Ars Technica",
      "zh": "Prime Video drops Vought Rising trailer at CCXP Brazil"
+    },
+    {
+     "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+     "link": "https://opsh.dev/",
+     "pubDate": "Sun, 06 Dec 2026 17:20:26 +0000",
+     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 7 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
     },
     {
      "title": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6&apos;s head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
@@ -1773,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Mid-conversation system instructions in the Gemini API",
      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
      "pubDate": "Sun, 06 Dec 2026 17:08:35 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 20 # Comments: 4",
      "source": "Hacker News",
      "zh": "Mid-conversation system instructions in the Gemini API"
     },
@@ -1789,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
      "pubDate": "Sun, 06 Dec 2026 16:38:31 +0000",
-     "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 21 # Comments: 8",
      "source": "Hacker News",
      "zh": "Using Kindle Paperwhite first gen (5th gen) in 2026"
     },
@@ -1805,17 +1821,9 @@ window.INDUSTRY_DATA = {
      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
      "link": "https://cactuscompute.com/blog/mirage",
      "pubDate": "Sun, 06 Dec 2026 16:35:19 +0000",
-     "summary": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 9 # Comments: 1",
+     "summary": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 19 # Comments: 4",
      "source": "Hacker News",
      "zh": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB"
-    },
-    {
-     "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
-     "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-     "pubDate": "Sun, 06 Dec 2026 16:32:32 +0000",
-     "summary": "Article URL: https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326 Comments URL: https://news.ycombinator.com/item?id=50785118 Points: 27 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Project Gutenberg stuck offline after vandal turns book pages into link farm"
     },
     {
      "title": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI&apos;s device is built around Dots (Mark Gurman/Bloomberg)",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "根据国家统计局发布的最新数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，表明制造业生产活动较上月扩张。政府应从扩内需、纾困市场主体等多维度协同发力，夯实经济企稳回升基础。",
      "source": "钛媒体",
      "zh": "公募基金市场近期关注"
-    },
-    {
-     "title": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？",
-     "link": "https://www.tmtpost.com/8230834.html",
-     "pubDate": "Sun, 06 Dec 2026 18:55:32 +0800",
-     "summary": "本次辽宁71家样本中，AAA企业0家、AA企业1家、A企业12家，A及以上共13家，占18.3%%；BBB、BB、B合计42家，占59.2%%；CCC及以下共16家，占22.5%%。总体评级以BB、B和BBB等中间档位为主，说明辽宁上市公司整体表现仍有较大的内部差异，产业基础并未自动转化为企业层面的高评级。",
-     "source": "钛媒体",
-     "zh": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Vote on your favorite phone of 2026: final round",
+     "link": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
+     "pubDate": "Sun, 06 Dec 2026 19:21:02 +0100",
+     "summary": "Last week, we set out to find the fan-favorite phones of 2026 in three categories: flagship, foldable and compact. Round 1 of voting is complete and we have the Top 3 models for each category – now you have to vote one more time to determine the ultimate winners. Here are the three hopefuls for each",
+     "source": "GSMArena",
+     "zh": "Vote on your favorite phone of 2026: final round"
+    },
+    {
+     "title": "Why plugging in your laptop always gives the best gaming performance",
+     "link": "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/",
+     "pubDate": "Sun, 06 Dec 2026 18:15:00 +0000",
+     "summary": "Gaming on battery sounds convenient until your laptop starts to struggle. Learn why it happens and when playing unplugged can still be worth it.",
+     "source": "Engadget",
+     "zh": "Why plugging in your laptop always gives the best gaming performance"
+    },
     {
      "title": "The reasons why you shouldn't set your video doorbell to record longer",
      "link": "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/",
@@ -2032,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Don't waste time on boring, repetitive tasks when your Samsung phone can customize itself and take actions based on what you're doing.",
      "source": "Engadget",
      "zh": "10 useful Samsung Galaxy Modes and Routines you're probably not using"
-    },
-    {
-     "title": "3 ways you can put an old monitor to good use",
-     "link": "https://www.engadget.com/2333877/good-uses-for-old-monitor/",
-     "pubDate": "Sun, 06 Dec 2026 17:00:00 +0000",
-     "summary": "Repurposing that old computer monitor not only cuts down on electronic waste, but it can also help you be more productive as a second screen.",
-     "source": "Engadget",
-     "zh": "3 ways you can put an old monitor to good use"
     },
     {
      "title": "Reader photos of the year mini-challenge begins: Show us your best shot from 2026",
@@ -2170,14 +2178,6 @@ window.INDUSTRY_DATA = {
      "zh": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users"
     },
     {
-     "title": "Instagram is rolling out a recommendation-free feed for US teens",
-     "link": "https://www.gsmarena.com/instagram_is_rolling_out_a_recommendationfree_feed_for_us_teens-news-75789.php",
-     "pubDate": "Sun, 06 Dec 2026 01:08:02 +0100",
-     "summary": "Instagram brought back its chronological Following feed in 2022, showing only posts from accounts you follow with the newest first, but there was no way to make it the default, so you'd still land on the algorithm-based Home feed every time you opened the app. Now US teens are getting a version of i",
-     "source": "GSMArena",
-     "zh": "Instagram is rolling out a recommendation-free feed for US teens"
-    },
-    {
      "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
      "link": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
      "pubDate": "Sat, 05 Dec 2026 20:30:00 +0000",
@@ -2248,14 +2248,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Consumer discretionary outperforms market during holiday season"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 18:00:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
     },
     {
      "title": "稳市政策效果持续显现 多路资金加力入市",
@@ -2346,22 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "短期扰动不改修复行情 A股韧性有望逐步显现"
     },
     {
-     "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-     "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 17:32:00 GMT",
-     "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
-     "source": "MarketWatch",
-     "zh": "Don’t sleep on the stock market today. Trading will go on for 23 hours."
-    },
-    {
-     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 17:30:00 GMT",
-     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
-    },
-    {
      "title": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
      "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
      "pubDate": "Sun, 06 Dec 2026 17:21:36 GMT",
@@ -2378,28 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "Howard Marks: Buffett’s lasting lesson for investors is the discipline to wait"
     },
     {
-     "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-     "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 16:45:00 GMT",
-     "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-     "source": "MarketWatch",
-     "zh": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?"
-    },
-    {
      "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives",
      "link": "https://seekingalpha.com/news/4679792-nvidia-needs-to-file-10-q-fast-to-get-the-stock-out-of-the-penalty-box-dan-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 11:38:30 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives"
-    },
-    {
-     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 16:30:00 GMT",
-     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-     "source": "MarketWatch",
-     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
     },
     {
      "title": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows",
@@ -2416,22 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Trump calls for a 'giant' Fed rate cut this week"
-    },
-    {
-     "title": "America must not turn its chip controls on allies",
-     "link": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
-     "pubDate": "Sun, 06 Dec 2026 16:00:08 GMT",
-     "summary": "A push for more export restrictions could lead to another transatlantic rift unless Europe acts collectively to protect ASML",
-     "source": "Financial Times",
-     "zh": "America must not turn its chip controls on allies"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 16:00:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
     },
     {
      "title": "StanChart suffers digital outage while upgrading security systems",
@@ -2480,6 +2424,62 @@ window.INDUSTRY_DATA = {
      "summary": "本文来源：时代财经 12 月 6 日晚，国家数据集团有限公司通过官微发布严正声明，公司近期接到群众举报，有不法分子冒用公司名义开发 APP、网页，谎称数据业务移交，宣称签到领积分兑换礼品。 公司表示，从未开发、运营上述 APP 与网页，也未授权任何主体开展相关活动；网传业务移交通知、文件、印章均系伪造。公司已向有关部门举报，并保留追责权利，提醒公众谨防受骗，信息以其官方账号为准。 国家数据集团...",
      "source": "经济观察网",
      "zh": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报"
+    },
+    {
+     "title": "How Poland caught up with Japan and Britain",
+     "link": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 12:00:07 GMT",
+     "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
+     "source": "Financial Times",
+     "zh": "How Poland caught up with Japan and Britain"
+    },
+    {
+     "title": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948564634.html",
+     "pubDate": "Sun, 06 Dec 2026 19:39:08 +0800",
+     "summary": "12月6日晚间，摩尔线程发布公告称，公司全功能GPU（图形处理器）产品MTT S5000，首次在单体智算集群层面实现2万卡批量交付。 这意味着，国产全功能GPU的规模化商用，正在加速迈向万卡级集群持续落地的新阶段。 截至12月4日收盘，摩尔线程股价报272.57元/股，总市值为1281亿元。 2万卡交付刷新单体纪录 在当前国产 AI芯片 的商业化进程中，能否在单一大型智算项目中实现稳定、足额的万卡级交付，是检验厂商工程化与量产能力的试金石。 摩尔线程公告称，此次项目由终端客户主导建设，通过OEM（原始设备制造商）及经销渠道向公司下达订单，累计对应MTT S5000产品数量达2万卡。 近期，摩尔",
+     "source": "东方财富资讯",
+     "zh": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付"
+    },
+    {
+     "title": "12月6日晚间沪深上市公司重大事项公告最新快递",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948564415.html",
+     "pubDate": "Sun, 06 Dec 2026 19:32:19 +0800",
+     "summary": "沪深两市多家上市公司12月6日晚间发布公司公告，以下为重要公告汇总。 【品大事】 北方稀土 ：甘肃 稀土 高性能低 钴 新型 稀土 贮氢粉NRL-NTH通过客户前期验证 据 北方稀土 消息，近日，甘肃 稀土 自主研发的高性能低 钴 新型稀土贮氢粉NRL-NTH成功完成客户前期验证，产品各项电化学指标均满足客户预期标准。 行云科技 ：目前已入库待交付的服务器超200台 行云科技 接受机构调研时表示，目前国内高端算力供给持续紧张，市场存在明显的供需错配，头部客户算力业务扩张提速。今年公司累计公告披露的算力相关订单规模已超过200亿元。今年下半年以来，公司订单稳步交付、陆续起租，并已经完成大客户多轮",
+     "source": "东方财富资讯",
+     "zh": "12月6日晚间沪深上市公司重大事项公告最新快递"
+    },
+    {
+     "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
+     "link": "http://www.eeo.com.cn/2026/1206/1115886.shtml",
+     "pubDate": "Sun, 06 Dec 2026 19:26:14 +0800",
+     "summary": "本文来源：时代财经 12月6日下午，MiniMax创始人、CEO闫俊杰在伙伴日活动上公开复盘，国产大模型近期迭代速度不及海外，首要原因是国内基础模型不够大；其次，在强化学习（RL）环节上，没有海外做得好。 所谓模型不够“大”，指基座大模型预训练阶段，不具备足够参数量、足够高质量数据支撑的大基座。而强化学习，就是俗称的“调教”模型，让其成特定领域的专家大模型。 闫俊杰还主动对自家过往产品“开刀”...",
+     "source": "经济观察网",
+     "zh": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大"
+    },
+    {
+     "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+     "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 11:12:24 GMT",
+     "summary": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
+     "source": "Financial Times",
+     "zh": "Trump is running out of time in Iran as Democrats vow to defund his war"
+    },
+    {
+     "title": "下周重磅日程：美联储加不加？加多少？",
+     "link": "https://wallstreetcn.com/articles/3787359",
+     "pubDate": "Sun, 06 Dec 2026 18:38:38 +0800",
+     "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨款12月11日到期，两党谈判卡在伊朗军事行动条款，若未续期，12月12日起部分机构停摆，将打断12月非农与明年1月CPI的发布节奏。 最后是产业与黄仁勋。 下周一，美股将进入“23小时交易”的时代。美",
+     "source": "华尔街见闻",
+     "zh": "下周重磅日程：美联储加不加？加多少？"
+    },
+    {
+     "title": "法拉第未来收到纳斯达克摘牌决定 拟申请听证",
+     "link": "https://stock.eastmoney.com/news/11228,202612063948557165.html",
+     "pubDate": "Sun, 06 Dec 2026 18:31:40 +0800",
+     "summary": "法拉第未来 （NASDAQ:FFAI）宣布，公司已收到 纳斯达克 工作人员的认定函，被告知公司已不再满足 纳斯达克 上市规则第5550(a)(2)条的持续上市要求，该规则要求上市证券须维持每股最低买盘价不低于1美元。 法拉第未来 表示，公司计划及时向 纳斯达克 听证小组请求听证，对决定提出上诉，并采取其他积极的补救措施，以保持其持续上市地位。 11月30日， 法拉第未来 收到纳斯达克通知函，被告知其股票在10月15日至11月27日期间，连续30个交易日收盘买入价低于1美元，不符合纳斯达克持续上市要求。 值得注意的是，法拉第未来今年7月24日已经实施了150股合并为1股的反向拆股，因此此次不再享",
+     "source": "东方财富资讯",
+     "zh": "法拉第未来收到纳斯达克摘牌决定 拟申请听证"
     }
    ]
   },

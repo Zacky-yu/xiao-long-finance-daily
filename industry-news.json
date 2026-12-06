@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 09:11:59",
+ "generated_at": "2026/12/6 09:31:56",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,30 @@
    "total": 5,
    "items": [
     {
+     "title": "EagleSight Dynamics launches bird-inspired flying robot on Kickstarter",
+     "link": "https://roboticsandautomationnews.com/2026/12/06/eaglesight-dynamics-launches-bird-inspired-flying-robot-on-kickstarter/108121/",
+     "pubDate": "Sun, 06 Dec 2026 01:26:35 +0000",
+     "summary": "Chinese robotics company EagleSight Dynamics (ESD) has launched Eagle X, a ready-to-fly robotic ornithopter that mimics the flapping and gliding motion of birds, on crowdfunding platform Kickstarter. With a wingspan of 1.6 meters and a standard takeoff weight of approximately 790 grams, the remotely",
+     "source": "Robotics & Automation",
+     "zh": "EagleSight Dynamics launches bird-inspired flying robot on Kickstarter"
+    },
+    {
+     "title": "MHART Ibérica joins DFactory Barcelona to advance intralogistics automation",
+     "link": "https://roboticsandautomationnews.com/2026/12/06/mhart-iberica-joins-dfactory-barcelona-to-advance-intralogistics-automation/108118/",
+     "pubDate": "Sun, 06 Dec 2026 01:21:38 +0000",
+     "summary": "MHART Ibérica, a technology company specializing in warehouse automation and the integration of intralogistics systems for the fashion industry, has joined DFactory Barcelona, an industrial innovation and digital transformation hub. The move is intended to create new opportunities for collaboration ",
+     "source": "Robotics & Automation",
+     "zh": "MHART Ibérica joins DFactory Barcelona to advance intralogistics automation"
+    },
+    {
+     "title": "ETH Zurich sends wood into space to test sustainable satellite materials",
+     "link": "https://roboticsandautomationnews.com/2026/12/06/eth-zurich-sends-wood-into-space-to-test-sustainable-satellite-materials/108113/",
+     "pubDate": "Sun, 06 Dec 2026 01:14:03 +0000",
+     "summary": "Researchers at ETH Zurich have sent four samples of specially treated Swiss wood to the International Space Station (ISS) as part of an experiment to determine whether wood could replace aluminum in satellite construction. The experiment, known as ArboSat, will expose the samples to the vacuum, radi",
+     "source": "Robotics & Automation",
+     "zh": "ETH Zurich sends wood into space to test sustainable satellite materials"
+    },
+    {
      "title": "How to choose the right perception for mobile robots",
      "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
      "pubDate": "Sat, 05 Dec 2026 16:01:05 +0000",
@@ -553,36 +577,12 @@
      "zh": "Machina to open three new robotic factories in 2027 to expand defense manufacturing capacity"
     },
     {
-     "title": "How portable measurement arms are transforming manufacturing quality control",
-     "link": "https://roboticsandautomationnews.com/2026/12/04/how-portable-measurement-arms-are-transforming-manufacturing-quality-control/108092/",
-     "pubDate": "Fri, 04 Dec 2026 17:49:46 +0000",
-     "summary": "As manufacturers seek to improve production efficiency and maintain increasingly demanding quality standards, portable measurement technologies are enabling inspection processes to move closer to the factory floor. Traditionally, dimensional inspection has relied on hand tools such as calipers and m",
-     "source": "Robotics & Automation",
-     "zh": "How portable measurement arms are transforming manufacturing quality control"
-    },
-    {
-     "title": "Interview with GMEX Robotics president: ‘We see opportunities to expand our robotics portfolio’",
-     "link": "https://roboticsandautomationnews.com/2026/12/04/interview-with-gmex-robotics-president-we-see-opportunities-to-expand-our-robotics-portfolio/108086/",
-     "pubDate": "Fri, 04 Dec 2026 17:32:42 +0000",
-     "summary": "As robots move beyond the relatively structured environments of factories and warehouses into commercial and public spaces, their ability to understand human behavior is becoming an increasingly important area of technological development. While advances in artificial intelligence have significantly",
-     "source": "Robotics & Automation",
-     "zh": "Interview with GMEX Robotics president: ‘We see opportunities to expand our robotics portfolio’"
-    },
-    {
      "title": "Video Friday: The Robot You’ll Want to Hug",
      "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
      "pubDate": "Fri, 04 Dec 2026 17:00:01 +0000",
      "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enj",
      "source": "IEEE Spectrum 机器人",
      "zh": "Video Friday: The Robot You’ll Want to Hug"
-    },
-    {
-     "title": "Interview with Boston Dynamics: Using robots to tackle ‘the hardest, most injury-prone work’",
-     "link": "https://roboticsandautomationnews.com/2026/12/04/interview-with-boston-dynamics-using-robots-to-tackle-the-hardest-most-injury-prone-work/108079/",
-     "pubDate": "Fri, 04 Dec 2026 13:26:36 +0000",
-     "summary": "The rapid growth of e-commerce, increasingly supported by artificial intelligence and automated purchasing systems, is placing new demands on the physical infrastructure that underpins the digital economy. While much of the discussion surrounding AI in retail focuses on shopping assistants and perso",
-     "source": "Robotics & Automation",
-     "zh": "Interview with Boston Dynamics: Using robots to tackle ‘the hardest, most injury-prone work’"
     },
     {
      "title": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos",
@@ -1745,6 +1745,46 @@
    "total": 18,
    "items": [
     {
+     "title": "巴基斯坦二三线城市 COD 签收率差，是素材本地化没做对吗？",
+     "link": "https://www.baijing.cn/question/639190",
+     "pubDate": "Sun, 06 Dec 2026 01:27:08 +0000",
+     "summary": "我们做拉合尔、卡拉奇以外的旁遮普小城，COD 单量起量中，月均约 4000 单，用的是 Leopards 和 TCS 的 COD 覆盖。同一个投放素材在拉合尔签收率能到 62%，到木尔坦、巴哈瓦尔布尔掉到 38% 左右，退货理由集中在“和视频里看到的不一样”。素材是乌尔都语配音、本地家庭场景，但演员是卡拉奇口音，产品展示用的是国内拍的实拍片段。已经试过换乌尔都语字幕、加本地店主出镜口播，签收率只回到 44%。现在卡在判断不了是素材信任度问题还是 COD 覆盖区域本身派送时效拖累签收，想直接问：这类低签收城市，应该先重做素材还是先砍掉覆盖不到的邮编段？",
+     "source": "白鲸出海",
+     "zh": "巴基斯坦二三线城市 COD 签收率差，是素材本地化没做对吗？"
+    },
+    {
+     "title": "汽车出口专列破万，铁路运车的生意变天了",
+     "link": "https://www.tmtpost.com/8230329.html",
+     "pubDate": "Sun, 06 Dec 2026 09:14:46 +0800",
+     "summary": "整车出口斜率放缓后，押注动力电池。",
+     "source": "钛媒体",
+     "zh": "汽车出口专列破万，铁路运车的生意变天了"
+    },
+    {
+     "title": "船一延期，这座县级市的外贸就掉一成；船一交付，一年就涨五成",
+     "link": "https://www.tmtpost.com/8230341.html",
+     "pubDate": "Sun, 06 Dec 2026 09:14:41 +0800",
+     "summary": "一座县级市能把最重的和最轻的都造出来，这已经很难；可总装这一段的命，是跟着船期走的。",
+     "source": "钛媒体",
+     "zh": "船一延期，这座县级市的外贸就掉一成；船一交付，一年就涨五成"
+    },
+    {
+     "title": "音悦家的编钟很美，但华为可能选错了赛道",
+     "link": "https://www.huxiu.com/article/4911247.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 09:06:58 +0800",
+     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 音悦家把曾侯乙编钟搬进平板，值得鼓掌。但\"把博物馆一件件搬进来\"这件事，和\"做一个能活下来的国产DAW\"，是两套完全不同的逻辑。前者是档案学的胜利，后者才是生态学的胜负手。这两件事被舆论混为一谈了太久，趁着音悦家正式版刚落地，值得拆开讲。 ______ 01华为到底搬了多少东西 先把事实钉死，避免后面讨论打空。 音悦家音色库官方口径350多种，覆盖中西方主流乐器与专业合成器。传统国乐这条线其实是两个独立项目，别混： 上海音乐学院+东方乐器博物馆：仿唐曲颈琵琶、仿唐竖箜篌、丝弦古琴、汉族月琴、筚篥五款，走的是\"演奏—录音—混音—筛选—编辑\"的",
+     "source": "虎嗅",
+     "zh": "音悦家的编钟很美，但华为可能选错了赛道"
+    },
+    {
+     "title": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
+     "link": "https://www.ithome.com/1/037/593.htm",
+     "pubDate": "Sun, 06 Dec 2026 01:06:23 GMT",
+     "summary": "IT之家 12 月 6 日消息，据 Business Insider 报道，当地时间本周在拉斯维加斯举办的 AI Insider 线下活动上，前 GitHub 首席执行官托马斯 · 多姆克（Thomas Dohmke）分享了一则很有意思的故事。 据IT之家了解，多姆克新创办的公司 Entire，正在打造适配 AI 时代的软件开发与管理新方式。他招入的员工里，有一名叫苏汉（Suhan）的高中生。多姆克聘用他的时候，苏汉只有 14 岁。 这名少年一开始就在线上为 Entire 的项目贡献代码、和多姆克交流。他当时并没有找工作的想法，只是想和团队一起做事。 多姆克给了他几个任务，他完成工作的速度和质",
+     "source": "IT之家",
+     "zh": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师"
+    },
+    {
      "title": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
      "link": "https://www.ithome.com/1/037/591.htm",
      "pubDate": "Sun, 06 Dec 2026 00:59:00 GMT",
@@ -1793,18 +1833,10 @@
      "zh": "马航 MH370 航班搜寻今日重启，12 年仍未找到残骸"
     },
     {
-     "title": "德国网络托管服务商 webgo 遭黑客网络攻击，部分域名信息、企业增值税识别号码泄露",
-     "link": "https://www.ithome.com/1/037/586.htm",
-     "pubDate": "Sun, 06 Dec 2026 00:41:12 GMT",
-     "summary": "IT之家 12 月 6 日消息，据外媒 computerbase 报道，德国网络托管服务商 webgo 发布通告，透露公司遭遇网络攻击，攻击者非法访问了公司的客户及合同管理系统，导致用户个人信息和部分财务数据面临泄露风险。 公开信息显示，webgo 总部位于德国汉堡，自 2004 年起为个人用户以及中小企业提供域名、网站空间和服务器托管服务。该公司曾于 2019 年表示，其托管的网站数量已经超过 10 万个。目前，webgo 拥有 50 多名员工，虽然规模不及行业大型服务商，但已是当地较为成熟的网络托管服务提供商。 参考 webgo 通报，公司于 2026 年 12 月 3 日遭到攻击，并在次",
-     "source": "IT之家",
-     "zh": "德国网络托管服务商 webgo 遭黑客网络攻击，部分域名信息、企业增值税识别号码泄露"
-    },
-    {
      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
      "link": "https://github.com/ActionRetro/nugget-linux",
      "pubDate": "Sun, 06 Dec 2026 00:37:45 +0000",
-     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "Linux 7.3 on a stock 4 MB Macintosh Plus"
     },
@@ -1836,7 +1868,7 @@
      "title": "The bitter lesson for agent memory",
      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
      "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 49 # Comments: 6",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 66 # Comments: 11",
      "source": "Hacker News",
      "zh": "The bitter lesson for agent memory"
     },
@@ -1847,14 +1879,6 @@
      "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁》 刚刚过去的48小时，加密货币市场经历了近年来最惊心动魄的一场「大逃杀」。 从周二收盘时的近5.96万美元，周六早间一度闪崩至4万美元，全网爆仓金额飙升至数十亿美元。 加密货币大幅波动并不罕见，但这次的导火索却不太一样是来自AI实验室的一则传闻：最前沿的AI模型，可能已经找到了破解互联网底层加密技术的漏洞。 就在市场情绪濒临崩溃之际，刚刚，「死对头」OpenAI与Anthropic罕见发布了关于密码学的联合声明。 联合声明中提到，",
      "source": "虎嗅",
      "zh": "OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁"
-    },
-    {
-     "title": "What one pharmacy owner taught me that 2,400 cold emails couldn't",
-     "link": "https://markuprx.com/blog/markuprx-postmortem",
-     "pubDate": "Sat, 05 Dec 2026 23:49:50 +0000",
-     "summary": "Article URL: https://markuprx.com/blog/markuprx-postmortem Comments URL: https://news.ycombinator.com/item?id=50779290 Points: 7 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "What one pharmacy owner taught me that 2,400 cold emails couldn't"
     },
     {
      "title": "池州把长江用成了一条传送带：只往外送石头，不往里带订单",
@@ -1873,18 +1897,10 @@
      "zh": "巴菲特：半生鳄鱼，半生管家"
     },
     {
-     "title": "这座城把铜炼到世界第一，加工费归零，上半年固投也降了三成",
-     "link": "https://www.huxiu.com/article/4911237.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 07:29:15 +0800",
-     "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明「城市产业资本观察」每期看一座城市：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 长江南岸的铜陵港，抓斗是闭合式的，一斗下去抓起来的是湿漉漉的铜精矿，从秘鲁、智利、印尼的船上卸下来，落进料仓。这些矿石含铜两成到三成，颜色发暗，看着像湿沙。它们进闪速炉，出阳极铜，再进电解槽，出阴极铜，一船矿变成一垛铜，前后十来天。 2025年，本地那家铜企炼出195.48万吨阴极铜，产能突破220万吨，登顶世界第一；全国铜产业营收的10.8%，落在这三千平方公里的地方。 另一头是另一个数：2026年上半年，铜陵固定",
-     "source": "虎嗅",
-     "zh": "这座城把铜炼到世界第一，加工费归零，上半年固投也降了三成"
-    },
-    {
      "title": "Secret Elliptic Curveballs",
      "link": "https://www.netmeister.org/blog/curveballs.html",
      "pubDate": "Sat, 05 Dec 2026 23:29:00 +0000",
-     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 16 # Comments: 0",
      "source": "Hacker News",
      "zh": "Secret Elliptic Curveballs"
     },
@@ -1900,9 +1916,17 @@
      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
      "pubDate": "Sat, 05 Dec 2026 22:28:18 +0000",
-     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 20 # Comments: 14",
+     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 22 # Comments: 16",
      "source": "Hacker News",
      "zh": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models"
+    },
+    {
+     "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+     "link": "https://d20bench.com",
+     "pubDate": "Sat, 05 Dec 2026 21:38:56 +0000",
+     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 20 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
     },
     {
      "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
@@ -1959,30 +1983,6 @@
      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
      "source": "TechCrunch",
      "zh": "Pebble’s $75 ring puts AI agents at your fingertips"
-    },
-    {
-     "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
-     "link": "https://www.techmeme.com/261205/p10#a261205p10",
-     "pubDate": "Sat, 05 Dec 2026 11:01:44 -0500",
-     "summary": "Alex Wickham / Bloomberg : The head of MI6 calls for &ldquo;crisis hotlines&rdquo; between the West and China on AI and says the world should prepare for &ldquo;a period of broad, complex cyber disruption&rdquo; &nbsp; &mdash;&nbsp; The head of Britain's foreign intelligence service, MI6, has called",
-     "source": "Techmeme",
-     "zh": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)"
-    },
-    {
-     "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-     "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-     "pubDate": "Sat, 05 Dec 2026 15:18:36 +0000",
-     "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-     "source": "TechCrunch",
-     "zh": "8 more iPhone Duo apps that put its foldable screen to good use"
-    },
-    {
-     "title": "比特币币值跌至 4.1 万美元左右",
-     "link": "https://www.solidot.org/story?sid=86088",
-     "pubDate": "Sat, 05 Dec 2026 22:02:35 +0800",
-     "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。比特币的核心开发者们已经将转向后量子签名作为优先事项，将 2027 年 1 月底设为提交提案草案的期限。",
-     "source": "Solidot",
-     "zh": "比特币币值跌至 4.1 万美元左右"
     }
    ]
   },
@@ -2241,6 +2241,62 @@
    "total": 13,
    "items": [
     {
+     "title": "【金融头条】白银套牢投资客",
+     "link": "http://www.eeo.com.cn/2026/1206/1114966.shtml",
+     "pubDate": "Sun, 06 Dec 2026 09:13:00 +0800",
+     "summary": "白银价格从高位回落，投资市场热度快速冷却。喧嚣褪去，此前高位入场者面临两难：割肉意味着兑现亏损，继续持有则要承担银价进一步下跌的风险。",
+     "source": "经济观察网",
+     "zh": "【金融头条】白银套牢投资客"
+    },
+    {
+     "title": "钟睒睒捐赠市值100亿元农夫山泉股票 赠与基金会建设钱塘大学",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948484811.html",
+     "pubDate": "Sun, 06 Dec 2026 08:50:05 +0800",
+     "summary": "12月4日， 农夫山泉 （09633）在港交所公告，公司接获控股股东养生堂有限公司（简称“养生堂”）通知，养生堂已于2026年12月4日与杭州市钱塘 教育 基金会签署捐赠协议，将其直接持有的公司 约2.51亿股H股股份 捐赠予钱塘 教育 基金会。 养生堂由公司董事长、执行董事兼总经理钟睒睒全资拥有。 按协议签署日前一交易日收盘价计算，该批股份市值约116.85亿港元，折合人民币约100亿元。 公告称，受赠方杭州市钱塘 教育 基金会系经浙江省杭州市民政局登记设立、属于慈善组织的非公募基金会，由钟睒睒先生为支持教育发展而发起设立。 根据捐赠协议，钱塘教育基金会将把前述捐赠的股份用于资助钱塘大学（暂",
+     "source": "东方财富资讯",
+     "zh": "钟睒睒捐赠市值100亿元农夫山泉股票 赠与基金会建设钱塘大学"
+    },
+    {
+     "title": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256",
+     "link": "https://stock.eastmoney.com/news/1416,202612063948482394.html",
+     "pubDate": "Sun, 06 Dec 2026 08:11:18 +0800",
+     "summary": "网络浏览器开发商谷歌与Mozilla于周五宣布，正在逐步淘汰一项应用广泛的密码学算法标准—— 椭圆曲线加密算法P-256 。此前，美国国家安全局(NSA)本周早些时候刚刚发布了一则警告，称某些 人工智能 驱动的发现对加密技术构成了“重大威胁”。 上述加密算法基于椭圆曲线密码学，该技术利用椭圆曲线的数学特性来保护数据免遭窃听或冒充。 运营Chrome浏览器的谷歌在一篇博客文章中表示，自明年3月15日起，若用户访问的网站仍在使用基于P-256椭圆曲线签发的数字证书，浏览器将直接弹出全屏安全警告。 谷歌强烈建议网站运营者尽快将其自身服务器的密钥从P-256迁移开，并采用混合ML-KEM密钥协商方案，",
+     "source": "东方财富资讯",
+     "zh": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256"
+    },
+    {
+     "title": "恒生科技指数大调整！成份股由30只扩容至50只 纳入立讯精密、中际旭创、宁德时代、澜起科技",
+     "link": "https://stock.eastmoney.com/news/1406,202612063948481792.html",
+     "pubDate": "Sun, 06 Dec 2026 07:56:00 +0800",
+     "summary": "11月20日，恒生指数公司发布今年第三季度恒生指数系列季度检讨结果。恒生指数、恒生国企指数、恒生科技指数及恒生 综合 指数的成份股变动将于2026年12月4日收市后实施，并于2026年12月7日起生效。 恒生指数成份股没有变动，成份股数目维持95只。恒生国企指数成份股数目维持50只，纳入 智谱 、 MINIMAX-W ，剔除 邮储银行 、 申洲国际 。 恒生科技指数成份股 由30只扩容至50只 ，纳入 建滔集团 、 瑞声科技 、 立讯精密 、 胜宏科技 、 禾赛 -W、 英诺赛科 、 中际旭创 、 迅策 、 宁德时代 、 金山云 、 壁仞科技 、 澜起科技 、 长飞光纤光缆 、 优必选 等。 ",
+     "source": "东方财富资讯",
+     "zh": "恒生科技指数大调整！成份股由30只扩容至50只 纳入立讯精密、中际旭创、宁德时代、澜起科技"
+    },
+    {
+     "title": "秘密运油 昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯",
+     "link": "https://futures.eastmoney.com/news/11233,202612063948480654.html",
+     "pubDate": "Sun, 06 Dec 2026 07:42:00 +0800",
+     "summary": "早上好，一起来看新鲜资讯。 伊朗：5艘油轮在霍尔木兹海峡以东海域发生爆炸 据央视报道，当地时间12月5日晚，伊朗伊斯兰革命卫队海军表示，当晚在霍尔木兹海峡以东海域， 5艘油轮发生爆炸并起火 。 △伊朗伊斯兰革命卫队发布的相关画面 伊朗伊斯兰革命卫队海军称，这些油轮此前存在多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶。这些油轮通过关闭定位系统并借助夜色掩护，试图经由未经授权的南部航线秘密运输原油。在霍尔木兹海峡东部海域进行“船对船”转运作业时，发生了爆炸并起火。 伊朗外长说伊美之间的局势仍然危险 据新华社报道，伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊",
+     "source": "东方财富资讯",
+     "zh": "秘密运油 昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯"
+    },
+    {
+     "title": "股价跌懵了！投资者“逼宫”追问 湘财与大智慧为何黄了？",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948481815.html",
+     "pubDate": "Sun, 06 Dec 2026 07:40:42 +0800",
+     "summary": "历时20个月、两度因申报文件过期中止审核后， 湘财股份 （600095.SH）换股吸收合并 大智慧 （601519.SH）在近日召开的投资者说明会上被正式按下暂停键。面对投资者连续追问终止原因，双方表述高度一致：外部环境变化、公司发展需要，经审慎协商撤回申请，未披露更具体分歧。 大智慧 方面的表述更具体：合并方案披露以来，双方的二级市场股价波动均较大；公司在筹备本次吸收合并时已对交易方案进行了审慎论证，但市场环境变化有不可预计性；统筹考虑经济成本、时间成本等因素，为了更好地促进公司持续发展、维护广大投资者利益，经双方协商后撤回本次吸收合并申请。 湘财股份 董事长史建明则强调，子公司湘财证券被暂",
+     "source": "东方财富资讯",
+     "zh": "股价跌懵了！投资者“逼宫”追问 湘财与大智慧为何黄了？"
+    },
+    {
+     "title": "百家机构调研 老百姓两次分红+一次回购！8只高股息股被盯上",
+     "link": "https://stock.eastmoney.com/news/11134,202612063948479332.html",
+     "pubDate": "Sun, 06 Dec 2026 07:30:00 +0800",
+     "summary": "8只股息率超过5%的个股 近期获得机构调研。 老百姓 （603883）有 145家机构调研 ，包括30家证券公司、49家基金、13家保险机构等。 公司在调研中透露，依据《未来三年（2024—2026年）股东回报规划》，在符合现金分红条件且保证公司正常经营和发展的资金需求的情况下，确保 每年现金分红不低于当年归母净利润的50% 。2026年公司已派发中期现金分红2.28亿元，并披露三季度分红预案、共计分红2.07亿元；以上累计现金分红金额占2026年前三季度归母净利润的70.33%，符合回报规划安排。 此外，公司于2026年8月审议通过回购方案，回购资金总额区间4000万元—8000万元，回购价",
+     "source": "东方财富资讯",
+     "zh": "百家机构调研 老百姓两次分红+一次回购！8只高股息股被盯上"
+    },
+    {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
      "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
@@ -2423,62 +2479,6 @@
      "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创\"跑赢大盘\"评级。 DeepSeek+华为：推理效率提升1.85倍 据伯恩斯坦测算，DeepSeek在华为昇腾95",
      "source": "华尔街见闻",
      "zh": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
-    },
-    {
-     "title": "明年，超万亿美元“股东解禁”冲击美股",
-     "link": "https://wallstreetcn.com/articles/3787434",
-     "pubDate": "Sat, 05 Dec 2026 18:53:00 +0800",
-     "summary": "随着Anthropic和SpaceX相继完成史上规模最大的IPO，美国股市正面临一场前所未有的股票供给压力测试。明年6月前后，仅这两家公司解禁的股份市值就将超过1.25万亿美元，叠加科技巨头集体从回购转向增发，美股供需格局正在发生结构性转变。 据《华尔街日报》5日报道，资管机构GMO和Acadian Asset Management的分析人士已就此发出警示。历史数据显示，IPO超额供给每增加1个百分点，未来一年的市场回报率平均下滑约4%。 股票供给的扩张并非仅来自IPO本身。以\"七巨头\"为代表的大型科技公司，过去12个月已从净回购转为净增发，合计净发行股票逾2750亿美元。这一翻转，正在从需求",
-     "source": "华尔街见闻",
-     "zh": "明年，超万亿美元“股东解禁”冲击美股"
-    },
-    {
-     "title": "风向变了！全球养老金巨头正在加速撤离美国资产",
-     "link": "https://wallstreetcn.com/articles/3787433",
-     "pubDate": "Sat, 05 Dec 2026 18:11:16 +0800",
-     "summary": "全球大型养老金计划正开始减持美国资产。据英国《金融时报》5日报道，Create-Research与欧洲最大资产管理公司Amundi联合发布的最新报告， 约四分之三的受访养老金机构已将最多10%的资产从美国市场转出，转向欧洲和新兴市场。 这一轮调仓的直接触发因素，是特朗普政府第二任期的内外政策、美国财政状况恶化，以及美股高度集中于少数科技巨头所带来的风险。长期以来，全球养老金约70%的资产配置在美国市场，投资者愿意为美元资产支付溢价，前提是相信美国经济将持续跑赢全球。 Amundi Asset Management首席投资官Vincent Mortier表示，即便美国中期选举结束，“到目前为止，",
-     "source": "华尔街见闻",
-     "zh": "风向变了！全球养老金巨头正在加速撤离美国资产"
-    },
-    {
-     "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-     "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 09:50:43 GMT",
-     "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
-     "source": "Financial Times",
-     "zh": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’"
-    },
-    {
-     "title": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
-     "link": "https://wallstreetcn.com/articles/3787432",
-     "pubDate": "Sat, 05 Dec 2026 17:31:52 +0800",
-     "summary": "日本央行行长植田和男本周的讲话被市场解读为12月加息的明确信号，但日元并未因此止跌。美元兑日元本周突破160，并快速升至161，迫使日本财务大臣片山皋月与美国财政部长贝森特在周四举行线上会谈。 野村在12月5日发布的日元周报中判断，美方似乎已为日本财务省单独干预汇市开了绿灯，但在当前时点，美方再次以联合干预形式支持日本的可能性较低。 会谈后，片山皋月表示，日美双方“对汇率问题有着相同的认识”，并称将“对偏离基本面的走势采取果断行动”。这一表态未能扭转美元兑日元的强势，汇价仍站在161上方，市场正在测试日本当局的干预意愿。 野村维持日本央行12月加息25个基点的预测，并预计2027年3月再加息一",
-     "source": "华尔街见闻",
-     "zh": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市"
-    },
-    {
-     "title": "Suffer more to savour more",
-     "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 05:00:57 GMT",
-     "summary": "The case for winter and other hardships",
-     "source": "Financial Times",
-     "zh": "Suffer more to savour more"
-    },
-    {
-     "title": "Warren Buffett and the triumph of the casino",
-     "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-     "pubDate": "Sat, 05 Dec 2026 05:00:56 GMT",
-     "summary": "Value still matters in an era of frothy technology stocks and social media hype",
-     "source": "Financial Times",
-     "zh": "Warren Buffett and the triumph of the casino"
-    },
-    {
-     "title": "The Path: A mother&apos;s fight to treat Angelman Syndrome",
-     "link": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
-     "pubDate": "Sat, 05 Dec 2026 00:25:32 GMT",
-     "summary": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
-     "source": "CNBC",
-     "zh": "The Path: A mother&apos;s fight to treat Angelman Syndrome"
     }
    ]
   },

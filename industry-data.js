@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 06:12:03",
+ "generated_at": "2026/12/7 06:32:10",
  "recent_days": 7,
  "industries": [
   {
@@ -1314,6 +1314,14 @@ window.INDUSTRY_DATA = {
      "zh": "Do black holes destroy information?"
     },
     {
+     "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+     "pubDate": "Sun, 06 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
+    },
+    {
      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
@@ -1346,12 +1354,28 @@ window.INDUSTRY_DATA = {
      "zh": "Where do fast radio bursts come from?"
     },
     {
+     "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+     "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+     "pubDate": "Sat, 05 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
+    },
+    {
      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
      "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
      "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
+    },
+    {
+     "title": "Sols 5091-5096: The Little Camera That Could",
+     "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+     "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
+     "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
+     "source": "NASA",
+     "zh": "Sols 5091-5096: The Little Camera That Could"
     },
     {
      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
@@ -1368,6 +1392,30 @@ window.INDUSTRY_DATA = {
      "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
+    },
+    {
+     "title": "Artemis III Crew Inspects Orion",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
+     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
+     "source": "NASA",
+     "zh": "Artemis III Crew Inspects Orion"
+    },
+    {
+     "title": "NASA, Italy to Provide Update on Moon Base Plans",
+     "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+     "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
+     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
+     "source": "NASA",
+     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
+    },
+    {
+     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+     "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+     "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
+     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
+     "source": "NASA",
+     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1480,38 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
-    },
-    {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1730,18 +1746,34 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
+     "link": "https://www.techmeme.com/261206/p13#a261206p13",
+     "pubDate": "Sun, 06 Dec 2026 17:10:01 -0500",
+     "summary": "Satya Nadella / sn scratchpad : AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence &nbsp; &mdash;&nbsp; There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of b",
+     "source": "Techmeme",
+     "zh": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)"
+    },
+    {
      "title": "Show HN: German Enigma Machine Walkthrough",
      "link": "https://raemond.com/enigma/",
      "pubDate": "Sun, 06 Dec 2026 21:36:50 +0000",
-     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 20 # Comments: 0",
      "source": "Hacker News",
      "zh": "Show HN: German Enigma Machine Walkthrough"
+    },
+    {
+     "title": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies",
+     "link": "https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php",
+     "pubDate": "Sun, 06 Dec 2026 21:01:17 +0000",
+     "summary": "Article URL: https://www.sfgate.com/bayarea/article/charles-orear-obituary-22567575.php Comments URL: https://news.ycombinator.com/item?id=50787711 Points: 13 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Bay Area man who took Bliss, one of most-viewed photos on Earth, dies"
     },
     {
      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
      "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
      "pubDate": "Sun, 06 Dec 2026 20:48:15 +0000",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 69 # Comments: 14",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 79 # Comments: 17",
      "source": "Hacker News",
      "zh": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens"
     },
@@ -1754,18 +1786,10 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)"
     },
     {
-     "title": "NSA weighing restrictions on AI-powered cryptography work",
-     "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-     "pubDate": "Sun, 06 Dec 2026 20:29:13 +0000",
-     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 40 # Comments: 36",
-     "source": "Hacker News",
-     "zh": "NSA weighing restrictions on AI-powered cryptography work"
-    },
-    {
      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
      "pubDate": "Sun, 06 Dec 2026 20:21:36 +0000",
-     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 187 # Comments: 91",
+     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 218 # Comments: 111",
      "source": "Hacker News",
      "zh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
     },
@@ -1773,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Learnings from running an LLM honeypot network",
      "link": "https://vectoral.com/blog/llm-honeypot-network",
      "pubDate": "Sun, 06 Dec 2026 20:02:17 +0000",
-     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 30 # Comments: 6",
+     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 34 # Comments: 8",
      "source": "Hacker News",
      "zh": "Learnings from running an LLM honeypot network"
     },
@@ -1784,14 +1808,6 @@ window.INDUSTRY_DATA = {
      "summary": "Emily Shugerman / The San Francisco Standard : A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech &nbsp; &mdash;&nbsp; When Jensen Huang was reinstated as CEO of Nvidia after a brief yet event",
      "source": "Techmeme",
      "zh": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)"
-    },
-    {
-     "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
-     "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-     "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 29 # Comments: 36",
-     "source": "Hacker News",
-     "zh": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
     },
     {
      "title": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
@@ -1808,6 +1824,14 @@ window.INDUSTRY_DATA = {
      "summary": "Zeynep Tufekci / New York Times : AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals &nbsp; &mdash;&nbsp; As I sat in a medical waiting room early Monday morning, I was startled to see the loca",
      "source": "Techmeme",
      "zh": "AI labs profit from panics like the one over Anthropic&apos;s lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)"
+    },
+    {
+     "title": "How fast can you break an elliptic curve?",
+     "link": "https://ecdlp.live/",
+     "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 181 # Comments: 52",
+     "source": "Hacker News",
+     "zh": "How fast can you break an elliptic curve?"
     },
     {
      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
@@ -1832,14 +1856,6 @@ window.INDUSTRY_DATA = {
      "summary": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造额外的服务舱以支持 NASA Orion 载人航天器的月球任务。欧洲载人航天计划预计未来 10 年耗资 100 亿美元。ESA 的目标是到 2036 年具备从欧洲本土发射欧洲宇航员的能力。ESA 过去一直依赖国际合作伙伴——主要是 NASA——将欧洲宇航员送入太空。随着国际空间站",
      "source": "Solidot",
      "zh": "ESA 寻求启动自己的载人航天计划"
-    },
-    {
-     "title": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI&apos;s device is built around Dots (Mark Gurman/Bloomberg)",
-     "link": "https://www.techmeme.com/261206/p7#a261206p7",
-     "pubDate": "Sun, 06 Dec 2026 11:20:16 -0500",
-     "summary": "Mark Gurman / Bloomberg : Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots &nbsp; &mdash;&nbsp; The company discusses building an App Store for AI agents. &hellip; Apple needs to rethink the",
-     "source": "Techmeme",
-     "zh": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI&apos;s device is built around Dots (Mark Gurman/Bloomberg)"
     },
     {
      "title": "曼联降级？王朝衰败的三重内伤",
@@ -1978,6 +1994,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "5 cool apps you should try out on your iPhone Duo",
+     "link": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
+     "pubDate": "Sun, 06 Dec 2026 22:15:00 +0000",
+     "summary": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
+     "source": "Engadget",
+     "zh": "5 cool apps you should try out on your iPhone Duo"
+    },
+    {
+     "title": "This Pixel Camera feature will make sure you look your best in every photo",
+     "link": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
+     "pubDate": "Sun, 06 Dec 2026 22:00:00 +0000",
+     "summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
+     "source": "Engadget",
+     "zh": "This Pixel Camera feature will make sure you look your best in every photo"
+    },
+    {
      "title": "4 ways to test your PC's power supply and find out if it's failing",
      "link": "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
      "pubDate": "Sun, 06 Dec 2026 21:45:00 +0000",
@@ -2016,22 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
      "source": "Engadget",
      "zh": "The downsides of switching from Fitbit to Apple Watch"
-    },
-    {
-     "title": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?",
-     "link": "https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/",
-     "pubDate": "Sun, 06 Dec 2026 20:45:00 +0000",
-     "summary": "We're used to getting hundreds of megabits per second from our broadband internet now, but what were things like at the turn of the millennium?",
-     "source": "Engadget",
-     "zh": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?"
-    },
-    {
-     "title": "How to clear the cache on Instagram",
-     "link": "https://www.engadget.com/2334032/how-to-clear-cache-instagram/",
-     "pubDate": "Sun, 06 Dec 2026 20:30:00 +0000",
-     "summary": "If unchecked long enough, Instagram can eat up many gigabytes of storage. Here's how to clear IG's cache and that of its built-in web browser.",
-     "source": "Engadget",
-     "zh": "How to clear the cache on Instagram"
     },
     {
      "title": "Vote on your favorite phone of 2026: final round",
@@ -2226,36 +2242,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "综艺带火鸭舌后，绝味拟2.64亿买下亏损“棒棒鸡”",
-     "link": "https://finance.eastmoney.com/news/11215,202612073948632516.html",
-     "pubDate": "Mon, 07 Dec 2026 05:57:18 +0800",
-     "summary": "中新网北京12月7日电（记者谢艺观） 绝味食品 最近有些“忙”。 先是综艺节目带来意外流量，让鸭舌成为消费者讨论焦点；后是公司抛出大手笔收购计划，将目光投向四川卤味品牌廖记。 但收购廖记棒棒鸡，真能扭转 绝味食品 业绩下行的趋势吗？ 2.64亿买下亏损“棒棒鸡” 12月3日， 绝味食品 公告称，拟以2.21亿元收购四川廖记投资有限公司和四川省高信投资管理有限公司各39.30%的股权。同时为进一步加强对廖记食品的控制，拟以4327.88万元购买湖南金箍棒私募股权基金企业（有限合伙）14.68%的财产份额，两项交易合计涉及资金约 2.64亿元 。 公告截图。 绝味食品此前就已通过旗下公司参股廖记食",
-     "source": "东方财富股票",
-     "zh": "综艺带火鸭舌后，绝味拟2.64亿买下亏损“棒棒鸡”"
+     "title": "Dr. Reddy’s wins FDA approval for two denosumab biosimilars",
+     "link": "https://seekingalpha.com/news/4679807-dr-reddy-s-wins-fda-approval-for-two-denosumab-biosimilars?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 17:20:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Dr. Reddy’s wins FDA approval for two denosumab biosimilars"
+    },
+    {
+     "title": "Infleqtion wins $18M U.K. contract to develop quantum compute",
+     "link": "https://seekingalpha.com/news/4679806-infleqtion-wins-18m-u-k-contract-to-develop-quantum-compute?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 17:13:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Infleqtion wins $18M U.K. contract to develop quantum compute"
     },
     {
      "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
      "link": "https://finance.eastmoney.com/news/1351,202612073948630667.html",
      "pubDate": "Mon, 07 Dec 2026 05:51:56 +0800",
      "summary": "当地时间6日晚，伊朗外长阿拉格齐表示，对伊朗而言，已经提出了一项完全合理的方案，目前正在等待美国的回应。该方案涵盖了伊朗和美国的诉求， 如果美国满足了伊朗的要求，霍尔木兹海峡将立即开放，旨在达成最终协议的谈判也将随之启动 。 他说，伊朗提出的诉求正是美国此前曾接受过的，并非新的要求。因此，如果美国真心致力于外交途径并寻求通过谈判解决问题，那么大门是敞开的，伊朗的方案已经摆在桌面上，美国完全可以据此采取行动。 阿拉格齐表示，伊朗已为两种可能做好了准备：如果美国选择发动一场新的战争，那么伊朗所做的准备将更为充分；如果他们选择外交接触与对话的道路，伊朗愿意本着诚意参与其中，前提是对方也能展现出同样的",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放"
-    },
-    {
-     "title": "NSA深度介入AI安全，或是特朗普选择情报总监领导“超级智能特别工作组”的原因",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948631757.html",
-     "pubDate": "Mon, 07 Dec 2026 05:51:19 +0800",
-     "summary": "据Axios分析称，NSA在AI安全领域的隐秘参与，很可能是特朗普选择国家情报总监Jay Clayton领导其“超级智能特别工作组”的原因之一。毕竟，Clayton负责监督包括NSA在内的美国情报机构。NSA是联邦政府中唯一具备足够技术实力和专业人才的机构，能够对顶尖AI模型进行红队测试，并应对突如其来的加密技术危机。全球最先进的网络技术和密码破译技术，很大一部分都诞生于美国马里兰州米德堡（Fort Meade）的NSA总部园区内。在那里工作的人员包括数以万计的军职人员、文职人员和承包商，而他们掌握的一些最先进工具长期处于高度机密状态。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "NSA深度介入AI安全，或是特朗普选择情报总监领导“超级智能特别工作组”的原因"
-    },
-    {
-     "title": "英国首相伯纳姆准备提议削减BBC牌照费",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948631623.html",
-     "pubDate": "Mon, 07 Dec 2026 05:50:16 +0800",
-     "summary": "英国首相伯纳姆准备提议削减BBC牌照费。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "英国首相伯纳姆准备提议削减BBC牌照费"
     },
     {
      "title": "SA Asks: Is Salesforce a buy, sell or hold right now?",
@@ -2264,22 +2272,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SA Asks: Is Salesforce a buy, sell or hold right now?"
-    },
-    {
-     "title": "伊朗外长：伊方从未离开谈判桌",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948629526.html",
-     "pubDate": "Mon, 07 Dec 2026 05:48:58 +0800",
-     "summary": "据伊朗伊斯兰共和国通讯社6日报道，伊朗外交部长阿拉格齐表示，伊朗从未离开谈判桌，如果美方展现谈判诚意，或伊方认为谈判符合自身利益，伊方愿意进行谈判。 阿拉格齐在卡塔尔阿拉比电视台6日播出的采访中表示，由于美国曾在谈判期间对伊朗发动袭击，伊方不信任美方。他表示，美方应满足伊朗提出的七项条件，或采取措施建立互信，使双方能够就这些条件展开技术性磋商。 阿拉格齐强调，尽管伊朗不信任美国，但外交之路并未关闭。伊朗从未离开谈判桌，是美方“炸毁了谈判桌”。 阿拉格齐说，选择军事行动还是外交途径，需要美方作出决定。伊朗已为两种情况做好准备，“如果美方想要发动新的战争，我们比上一场战争时准备得更加充分；如果美方",
-     "source": "东方财富股票",
-     "zh": "伊朗外长：伊方从未离开谈判桌"
-    },
-    {
-     "title": "NSA限制AI密码学幕后：算力够多或已破解曾禁用若干模型",
-     "link": "https://stock.eastmoney.com/news/1611,202612073948629870.html",
-     "pubDate": "Mon, 07 Dec 2026 05:48:53 +0800",
-     "summary": "据Axios报道称，美国AI密码学风波从今年夏天就已经开始酝酿。当时，特朗普政府与几家前沿AI实验室进行了私下沟通。目前至少有三家美国前沿AI公司—— Anthropic 、OpenAI，以及在较小程度上参与其中的谷歌——向美国国家安全局（NSA）和 人工智能 标准与创新中心（CAISI）透露：它们在某些复杂数学领域取得的进展，远远快于预期。这些数学突破可能帮助破解现有加密技术。这些公司尚未真正破解加密技术，但认为，如果投入足够的算力，现在已经有可能做到这一点。这一消息令NSA感到震惊。值得关注的是，NSA对尚未公开发布的AI模型进行的审查，比外界所知道的更加严格，而且有时会减缓这些模型的发布",
-     "source": "东方财富股票",
-     "zh": "NSA限制AI密码学幕后：算力够多或已破解曾禁用若干模型"
     },
     {
      "title": "Agenus reports early trial results for cancer drug combination",
@@ -2338,22 +2330,6 @@ window.INDUSTRY_DATA = {
      "zh": "Standard Chartered restores mobile banking after precautionary shutdown"
     },
     {
-     "title": "NSA weighs curbs on AI encryption research, Reuters reports",
-     "link": "https://seekingalpha.com/news/4679800-nsa-weighs-curbs-on-ai-encryption-research-reuters-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 15:53:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "NSA weighs curbs on AI encryption research, Reuters reports"
-    },
-    {
-     "title": "SA Asks: What are the best REITs for riding out the tech sell-off?",
-     "link": "https://seekingalpha.com/news/4679798-sa-asks-what-are-the-best-reits-for-riding-out-the-tech-sell-off?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 15:31:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA Asks: What are the best REITs for riding out the tech sell-off?"
-    },
-    {
      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
      "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
      "pubDate": "Sun, 06 Dec 2026 20:23:06 GMT",
@@ -2410,38 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "稳市政策效果持续显现 多路资金加力入市"
     },
     {
-     "title": "房地产市场持续修复 二手房成交放量",
-     "link": "http://www.eeo.com.cn/2026/1207/1115921.shtml",
-     "pubDate": "Mon, 07 Dec 2026 01:52:27 +0800",
-     "summary": "11月份，房地产市场延续结构性分化态势，新房市场成交量延续回落，二手房市场则保持较高成交规模。与此同时，新房价格小幅上涨，二手房价格跌幅有所收窄。 从价格看，据中指研究院统计，2026年11月份，全国100个城市（中指研究院基于房地产市场变化情况及市场活跃度选择的100个样本城市）新建住宅平均价格为17338元/平方米，环比上涨0.13%，同比上涨1.77%。二手住宅平均价格为12303元/平方米，环比下跌0.59%，跌幅较10月...",
-     "source": "经济观察网",
-     "zh": "房地产市场持续修复 二手房成交放量"
-    },
-    {
-     "title": "运输服务数据高增凸显外贸活力与韧性",
-     "link": "http://www.eeo.com.cn/2026/1207/1115920.shtml",
-     "pubDate": "Mon, 07 Dec 2026 01:52:24 +0800",
-     "summary": "■刘萌 商务部最新数据显示，1月份至10月份，我国服务进出口总额63993.9亿元，同比增长8.7%。在这份成绩单中，一项结构性变化值得关注：运输服务进出口14531.1亿元，同比增长36.9%，成为我国服务进出口规模第二大领域。其中，运输服务出口5419.3亿元，同比增长31.5%；运输服务进口9111.8亿元，同比增长40.3%。 运输服务进出口两端同步高增，背后是我国货物贸易持续扩张带来的真实需求。一方面，大量商品“扬帆出海...",
-     "source": "经济观察网",
-     "zh": "运输服务数据高增凸显外贸活力与韧性"
-    },
-    {
-     "title": "多家地方性中小银行下调存款利率",
-     "link": "http://www.eeo.com.cn/2026/1207/1115919.shtml",
-     "pubDate": "Mon, 07 Dec 2026 01:52:20 +0800",
-     "summary": "近期，多家地方性中小银行对存款利率进行下调。 例如，辽宁振兴银行自12月4日起调整存款利率，该行三个月、半年期整存整取利率分别调整为1.05%、1.20%，均较此前下调20个基点；一年期利率下调5个基点至1.45%；二年期、三年期、五年期利率统一调整为1.55%，均下调5个基点。 昌吉国民村镇银行近日发布公告称，自12月2日起，该行二年期、三年期、五年期整存整取利率分别调整至1.2%、1.25%、1.25%，较此前分别下调5个、...",
-     "source": "经济观察网",
-     "zh": "多家地方性中小银行下调存款利率"
-    },
-    {
-     "title": "自贸离岸债扩容提质兼具多重意义",
-     "link": "http://www.eeo.com.cn/2026/1207/1115918.shtml",
-     "pubDate": "Mon, 07 Dec 2026 01:52:19 +0800",
-     "summary": "■杜雨萌 近日，先正达集团（香港）控股有限公司成功发行20亿元上海自贸区离岸债券（以下简称“自贸离岸债”）。该笔债券为全市场首单央企自贸离岸债，获得全球多地投资机构超5倍认购。本笔债券的成功落地，既折射出我国扩大金融高水平对外开放的坚实步伐，也再次印证着全球投资者对人民币资产的信任。 自贸离岸债指境外主体依托境内登记托管基础设施，主要面向境外投资主体发行、按期还本付息、可转让的债务融资工...",
-     "source": "经济观察网",
-     "zh": "自贸离岸债扩容提质兼具多重意义"
-    },
-    {
      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
      "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
      "pubDate": "Sun, 06 Dec 2026 17:32:00 GMT",
@@ -2464,6 +2408,78 @@ window.INDUSTRY_DATA = {
      "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
      "source": "Financial Times",
      "zh": "Senate Democratic leader Schumer to step down in 2028"
+    },
+    {
+     "title": "特朗普敦促美联储大幅降息",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
+     "pubDate": "Mon, 07 Dec 2026 00:00:16 +0800",
+     "summary": "美国总统特朗普当地时间12月6日在社交媒体发文，批评美国利率过高，将责任归咎于美联储，并敦促美联储迅速大幅降息。特朗普称，美国利率“过高”，美国目前不存在真正的通胀，甚至出现了通货紧缩。他还表示，美国目前支付的利率高于一些依赖美国贸易支持、否则可能破产的国家。 特朗普称，美联储的利率政策导致美国住房市场陷入“停滞”，其他行业也可能受到影响。他强调，美国需要的不是小幅降息，而是大幅降息，以便将资金用于偿还债务，而不是继续支付不断累积的利息。特朗普敦促美联储尽快采取行动，并称“时间至关重要”。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "特朗普敦促美联储大幅降息"
+    },
+    {
+     "title": "StanChart suffers digital outage while upgrading security systems",
+     "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
+     "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
+     "source": "Financial Times",
+     "zh": "StanChart suffers digital outage while upgrading security systems"
+    },
+    {
+     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+     "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+     "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
+     "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+     "source": "CNBC",
+     "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
+    },
+    {
+     "title": "How Poland caught up with Japan and Britain",
+     "link": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 12:00:07 GMT",
+     "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
+     "source": "Financial Times",
+     "zh": "How Poland caught up with Japan and Britain"
+    },
+    {
+     "title": "下周重磅日程：美联储加不加？加多少？",
+     "link": "https://wallstreetcn.com/articles/3787359",
+     "pubDate": "Sun, 06 Dec 2026 18:38:38 +0800",
+     "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨款12月11日到期，两党谈判卡在伊朗军事行动条款，若未续期，12月12日起部分机构停摆，将打断12月非农与明年1月CPI的发布节奏。 最后是产业与黄仁勋。 下周一，美股将进入“23小时交易”的时代。美",
+     "source": "华尔街见闻",
+     "zh": "下周重磅日程：美联储加不加？加多少？"
+    },
+    {
+     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+     "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+     "pubDate": "Sun, 06 Dec 2026 10:24:14 GMT",
+     "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+     "source": "CNBC",
+     "zh": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+    },
+    {
+     "title": "全球减重药迎来超级周期，中国企业已经抢占了产能高地",
+     "link": "https://wallstreetcn.com/articles/3787454",
+     "pubDate": "Sun, 06 Dec 2026 17:46:34 +0800",
+     "summary": "12月4日，据路透社报道，礼来（Eli Lilly）已正式在中国启动口服减重药orforglipron（美国商品名Foundayo）的商业化供应， 首批产品正分销至全国医院、药房及获批电商平台，成为首家在中国获批GLP-1类口服减重药的跨国药企。 在礼来加速切入全球第二大医药市场口服减重赛道的背景下，全球GLP-1行业正处于需求快速扩张与产能爬坡滞后的超级周期。 汇丰前海证券发表专题报告《GLP-1价值链剖析》指出， GLP-1类药物去年已经成为全球销售额最高的药物大类，预计未来三年供应或持续紧张。 与此同时，口服减重药放量将显著放大上游供应链需求，汇丰前海证券认为这将利好中国的合同生产商，预",
+     "source": "华尔街见闻",
+     "zh": "全球减重药迎来超级周期，中国企业已经抢占了产能高地"
+    },
+    {
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sun, 06 Dec 2026 16:52:08 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "2027见闻历，财经人的桌面必备“神历”"
+    },
+    {
+     "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
+     "link": "https://wallstreetcn.com/articles/3787451",
+     "pubDate": "Sun, 06 Dec 2026 15:58:08 +0800",
+     "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show）报告中指出，10年期美债实际利率升至2.9%，逼近历史上刺破资产泡沫的临界水平。 资金流向显示，债市与股市的分化正在加剧。过去三周投资级公司债遭遇2025年4月以来最大规模资金外流，货币市场基金单周",
+     "source": "华尔街见闻",
+     "zh": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛"
     }
    ]
   },

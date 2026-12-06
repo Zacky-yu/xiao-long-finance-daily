@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 07:31:53",
+ "generated_at": "2026/12/7 07:51:51",
  "recent_days": 7,
  "industries": [
   {
@@ -1314,6 +1314,14 @@ window.INDUSTRY_DATA = {
      "zh": "Do black holes destroy information?"
     },
     {
+     "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+     "pubDate": "Sun, 06 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
+    },
+    {
      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
@@ -1346,12 +1354,28 @@ window.INDUSTRY_DATA = {
      "zh": "Where do fast radio bursts come from?"
     },
     {
+     "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+     "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+     "pubDate": "Sat, 05 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
+    },
+    {
      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
      "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
      "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
+    },
+    {
+     "title": "Sols 5091-5096: The Little Camera That Could",
+     "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+     "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
+     "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
+     "source": "NASA",
+     "zh": "Sols 5091-5096: The Little Camera That Could"
     },
     {
      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
@@ -1368,6 +1392,30 @@ window.INDUSTRY_DATA = {
      "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
+    },
+    {
+     "title": "Artemis III Crew Inspects Orion",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
+     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
+     "source": "NASA",
+     "zh": "Artemis III Crew Inspects Orion"
+    },
+    {
+     "title": "NASA, Italy to Provide Update on Moon Base Plans",
+     "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+     "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
+     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
+     "source": "NASA",
+     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
+    },
+    {
+     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+     "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+     "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
+     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
+     "source": "NASA",
+     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1480,38 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
-    },
-    {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1730,6 +1746,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "IT早报 1207：特朗普称台积电将在美国生产全球首颗 1.4nm 芯片；红果撤下重生穿越等入口；美股正式启动 23 小时交易模式；微软加快 Edge 后量子密码过渡...",
+     "link": "https://www.ithome.com/1/037/806.htm",
+     "pubDate": "Sun, 06 Dec 2026 23:27:40 GMT",
+     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 7 日星期一，今天的重要科技资讯有： 1. 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片 台积电 CEO 魏哲家在亚利桑那园区活动上宣布加码 1000 亿美元对美投资，总额升至 2650 亿美元。美国总统特朗普出席活动，称美国将成为全球首个落地台积电 1.4 纳米芯片生产的国家，对应 Fab 5 工厂已动工。>> 查看详情 3. 红果短剧撤下“重生”“穿越”等入口 红果短剧 App 搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签。在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。>>",
+     "source": "IT之家",
+     "zh": "IT早报 1207：特朗普称台积电将在美国生产全球首颗 1.4nm 芯片；红果撤下重生穿越等入口；美股正式启动 23 小时交易模式；微软加快 Edge 后量子密码过渡..."
+    },
+    {
+     "title": "“CD 之父”詹姆斯 · 拉塞尔逝世，享年 95 岁",
+     "link": "https://www.ithome.com/1/037/805.htm",
+     "pubDate": "Sun, 06 Dec 2026 23:27:26 GMT",
+     "summary": "IT之家 12 月 7 日消息，据《纽约时报》报道，詹姆斯 ·T· 拉塞尔（James T. Russell）于当地时间 11 月 25 日在华盛顿州贝尔维尤的家中离世，享年 95 岁。他在 20 世纪 60 年代发明了一种光学数字系统，为 CD、DVD 以及支撑现代世界的众多其他技术的发展奠定了基础。 拉塞尔因充血性心力衰竭去世，其女儿克里斯汀 · 拉塞尔于 11 月 25 日宣布了这一消息。 早在 1964 年，拉塞尔就设想用光束替代唱针，以数字形式存储音乐。他还研发出纠错机制，可以处理数字编码音频，消除爆音和杂音。 和后来的 CD 不同，他设想的光学音乐载体不是旋转圆盘，而是透明卡片。据",
+     "source": "IT之家",
+     "zh": "“CD 之父”詹姆斯 · 拉塞尔逝世，享年 95 岁"
+    },
+    {
+     "title": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询",
+     "link": "https://www.tmtpost.com/8230842.html",
+     "pubDate": "Mon, 07 Dec 2026 07:20:00 +0800",
+     "summary": "今起恒生科技指数迎大调整，恒生科技指数成分股扩容至50只；微短剧强监管落地，红果清理“重生”“甜宠”“穿越”等分类标签；美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪；Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年；多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶；国内首个聚焦共享充电宝服务领域的湾区标准落地；摩尔线程：面向大模型训练的20000卡全功能GPU产品交付；“算力金属”爆发，铟价格大涨350%",
+     "source": "钛媒体",
+     "zh": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询"
+    },
+    {
      "title": "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview",
      "link": "https://www.ithome.com/1/037/804.htm",
      "pubDate": "Sun, 06 Dec 2026 23:17:48 GMT",
@@ -1786,26 +1826,10 @@ window.INDUSTRY_DATA = {
      "zh": "苹果吃瘪的大坑，字节又跳进去了？"
     },
     {
-     "title": "索尼 SIE 确认《瑞奇与叮当》与《真三国无双：起源》将加入 2026 年 12 月 PS Plus 会免游戏阵容",
-     "link": "https://www.ithome.com/1/037/800.htm",
-     "pubDate": "Sun, 06 Dec 2026 23:03:42 GMT",
-     "summary": "IT之家 12 月 7 日消息，索尼 SIE 现已确认 2026 年 12 月 PlayStation Plus 会免游戏将包含《瑞奇与叮当（Ratchet &amp; Clank）》和《真三国无双：起源（Dynasty Warriors：Origins）》，其他游戏将于后续公布， 《瑞奇与叮当》最初于 2002 年推出，是这一知名游戏系列的首部作品。游戏讲述了瑞奇与叮当联手阻止德雷克主席摧毁其他星球、为其种族建造新家园的故事。玩家将在冒险过程中探索不同星球、解决谜题，并使用各种武器和装备击败敌人、克服障碍。本作在港服定价 148 港币 （IT之家注：现汇率约合 126.3 元人民币） 。 《",
-     "source": "IT之家",
-     "zh": "索尼 SIE 确认《瑞奇与叮当》与《真三国无双：起源》将加入 2026 年 12 月 PS Plus 会免游戏阵容"
-    },
-    {
-     "title": "万代推出《塞尔达传说》大师之剑闹钟，拔剑才能关掉铃声",
-     "link": "https://www.ithome.com/1/037/799.htm",
-     "pubDate": "Sun, 06 Dec 2026 23:03:02 GMT",
-     "summary": "IT之家 12 月 7 日消息，万代 Spirits 推出了大师之剑闹钟，属于最新一番赏「塞尔达传说海拉鲁收藏」系列，已于 12 月 5 日在日本开售。 闹钟高约 23 厘米，底座嵌入大师之剑复刻模型，自带数字显示屏。闹钟响起时，屏幕上的 13 颗爱心会逐一消失，玩家需要在爱心耗尽前把剑从底座拔出来，才能关掉闹铃。 这套周边不只有闹钟，还把经典游戏机制带到了现实。有一款高 18 厘米的陶罐造型存钱罐，投入硬币时，就会响起收集卢比的标志性音效。存钱罐可以像游戏里敲碎罐子那样打开取钱，同时伴随陶罐碎裂的音效。 其他赏品还有爱心容器造型陶瓷碗、玻璃杯、仙女喷泉主题靠垫等。 日本零售商罗森的信息显示，",
-     "source": "IT之家",
-     "zh": "万代推出《塞尔达传说》大师之剑闹钟，拔剑才能关掉铃声"
-    },
-    {
      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
      "link": "https://twitter.com/game00dev/status/2129709935953076495",
      "pubDate": "Sun, 06 Dec 2026 22:53:09 +0000",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 16 # Comments: 2",
+     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 33 # Comments: 5",
      "source": "Hacker News",
      "zh": "Claude now burns your own tokens preparing bug reports for Anthropic"
     },
@@ -1816,6 +1840,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2001年12月12日，《北京青年报》记者走访了几家汽车经销商，了解刚刚上市的大众宝来在北京的销售情况。 首批进入北京市场的宝来只有200辆，分给了10家经销商。一家经销商拿到了15辆，其中4辆留在展厅，9辆已经被预订，剩下两辆随时可能卖掉。记者按照报纸上的广告拨通了一家经销商的电话，销售人员在电话里报出了价格：购买1.8L宝来现车需要加价2万元，1.8T车型则需要加价3万元。 25年后，2026年12月4日，《每日经济新闻》记者再次走进北京一家一汽-大众4S店。宝来的展位已经被速腾S取代，销售人员称库存车已经全部清完。 都市快报橙柿互动",
      "source": "虎嗅",
      "zh": "宝来的退场，是中国家庭汽车消费史的一个分水岭"
+    },
+    {
+     "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+     "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+     "pubDate": "Sun, 06 Dec 2026 22:32:45 +0000",
+     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 9 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
     },
     {
      "title": "算力出海的四张牌：谁在计划，谁签了合同，谁真的收到钱",
@@ -1837,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: German Enigma Machine Walkthrough",
      "link": "https://raemond.com/enigma/",
      "pubDate": "Sun, 06 Dec 2026 21:36:50 +0000",
-     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 52 # Comments: 6",
+     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 54 # Comments: 6",
      "source": "Hacker News",
      "zh": "Show HN: German Enigma Machine Walkthrough"
     },
@@ -1845,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
      "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
      "pubDate": "Sun, 06 Dec 2026 21:36:40 +0000",
-     "summary": "Article URL: https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377 Comments URL: https://news.ycombinator.com/item?id=50788056 Points: 27 # Comments: 3",
+     "summary": "Article URL: https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377 Comments URL: https://news.ycombinator.com/item?id=50788056 Points: 30 # Comments: 4",
      "source": "Hacker News",
      "zh": "Lisp machines refuse to stay consigned to the parentheses of history"
     },
@@ -1853,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
      "link": "https://github.com/matu6968/open-mt7601u-fw",
      "pubDate": "Sun, 06 Dec 2026 21:33:36 +0000",
-     "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 25 # Comments: 0",
+     "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 32 # Comments: 1",
      "source": "Hacker News",
      "zh": "Open source firmware for MediaTek MT7601U USB WiFi cards"
     },
@@ -1861,17 +1893,9 @@ window.INDUSTRY_DATA = {
      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
      "link": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
      "pubDate": "Sun, 06 Dec 2026 21:29:40 +0000",
-     "summary": "Article URL: http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html Comments URL: https://news.ycombinator.com/item?id=50787980 Points: 9 # Comments: 1",
+     "summary": "Article URL: http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html Comments URL: https://news.ycombinator.com/item?id=50787980 Points: 10 # Comments: 4",
      "source": "Hacker News",
      "zh": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU"
-    },
-    {
-     "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-     "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
-     "pubDate": "Sun, 06 Dec 2026 21:26:22 +0000",
-     "summary": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 23 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2"
     },
     {
      "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
@@ -1960,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS",
      "source": "Solidot",
      "zh": "Linux 5.x 系列内核终止支持"
-    },
-    {
-     "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-     "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-     "pubDate": "Sun, 06 Dec 2026 12:15:42 +0000",
-     "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-     "source": "Ars Technica",
-     "zh": "Steam's canceled Next Fest leaves indie developers scrambling to survive"
     }
    ]
   },
@@ -1977,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "iOS vs. Android: How their security approaches differ",
+     "link": "https://www.engadget.com/2335031/ios-vs-android-security-differences/",
+     "pubDate": "Sun, 06 Dec 2026 23:30:00 +0000",
+     "summary": "Android and iOS take their own approaches to security, which affects what you can expect from your phone (and for how long).",
+     "source": "Engadget",
+     "zh": "iOS vs. Android: How their security approaches differ"
+    },
     {
      "title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix",
      "link": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
@@ -2024,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "After a week of Black Friday sales and a Cyber Monday immediately after that, offers are now looking pretty sparse. However, we still found a few interesting deals worth considering. The Samsung Galaxy Z Fold8 started the Black Friday sale with a $350 discount, which was later increased to $400/$450",
      "source": "GSMArena",
      "zh": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted"
-    },
-    {
-     "title": "Why do TVs use HDMI instead of DisplayPort?",
-     "link": "https://www.engadget.com/2334573/why-tvs-use-hdmi-not-displayport/",
-     "pubDate": "Sun, 06 Dec 2026 21:30:00 +0000",
-     "summary": "Wondering why your new TV uses HDMI instead of DisplayPort? Here is why HDMI maintains its iron grip on the living room entertainment market.",
-     "source": "Engadget",
-     "zh": "Why do TVs use HDMI instead of DisplayPort?"
     },
     {
      "title": "Vote on your favorite phone of 2026: final round",
@@ -2226,27 +2242,91 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "主动权益基金年度业绩争夺进入最后冲刺阶段 近一个月收益波动大",
-     "link": "https://stock.eastmoney.com/news/11246,202612073948652846.html",
-     "pubDate": "Mon, 07 Dec 2026 07:24:45 +0800",
-     "summary": "2026年仅剩下19个交易日，主动权益基金年度业绩争夺进入最后冲刺阶段。 截至12月4日，年内收益最高的主动权益基金回报为87.06%，和上半年“翻倍基”频出盛况相比，头部基金的年内收益已明显回落。上半年风光无限的翻倍基金已全部消失，下半年部分基金守住了部分收益，因此业绩排名前列。 但近一个月绩优基金内部竞争更趋激烈，业绩居前的两只基金近一个月出现明显回撤，追赶者同期则上涨超过10%。加上个别排名靠前的基金临阵换帅，让基金年度冠军争夺再添变数。 （文章来源：人民财讯）",
+     "title": "坦博尔：拟全球发售5576.8万股H股 发售价不超11港元",
+     "link": "https://finance.eastmoney.com/news/11223,202612073948656847.html",
+     "pubDate": "Mon, 07 Dec 2026 07:41:42 +0800",
+     "summary": "12月7日早间，坦博尔在港交所公告，公司拟全球发售55,768,000股H股，香港发售股份5,577,000股H股，国际发售股份50,191,000股H股，另有15%的超额配股权；最高发售价每股11港元；预期股份将于2026年12月15日开始在香港联交所买卖。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "主动权益基金年度业绩争夺进入最后冲刺阶段 近一个月收益波动大"
+     "zh": "坦博尔：拟全球发售5576.8万股H股 发售价不超11港元"
     },
     {
-     "title": "对准市场需求 两款国产民机新品将在中国航展首发",
-     "link": "https://finance.eastmoney.com/news/1355,202612073948652929.html",
-     "pubDate": "Mon, 07 Dec 2026 07:23:34 +0800",
-     "summary": "第十六届中国航展今天起至13日在广东珠海举办。本届航展上，将迎来两款国产民用飞机新品的首发。其中一款瞄准 快递 物流 ，一款瞄准海上搜救，都是根据日常生活和市场需求来造的飞机。 负责人告诉记者，重明100大型货运 无人机 瞄准 快递 “次日达”“当日达”的时效需求，具备短距起降能力。在构型方面，重明100采用机头开门设计，便于托盘装载和货物装卸。 新舟60民用搜救机具备良好的低空、低速性能，最低飞行高度50米，最低飞行速度230公里每小时，可以实现搜索和投放效果最大化。在搜索救援基础上，还可实现海上交通安全监管、救援现场指挥、 通信 保障和人员、物资运输等功能。(央视新闻) （文章来源：南方财",
+     "title": "内塔尼亚胡：将竭力推翻埃森科特组建的新政府",
+     "link": "https://finance.eastmoney.com/news/1959,202612073948656753.html",
+     "pubDate": "Mon, 07 Dec 2026 07:40:14 +0800",
+     "summary": "以色列看守政府总理内塔尼亚胡当地时间6日在社交媒体发文表示，其领导的利库德集团和右翼阵营将竭尽全力推翻正直党领导人埃森科特组建的新政府。 获以总统授权组阁的埃森科特当天宣布成功组建政府后，内塔尼亚胡发帖称，埃森科特执意组建的少数派政府将由“支持恐怖主义的盟友”控制。他呼吁议员在议会信任投票中投反对票。（央视新闻） （文章来源：每日经济新闻）",
      "source": "东方财富股票",
-     "zh": "对准市场需求 两款国产民机新品将在中国航展首发"
+     "zh": "内塔尼亚胡：将竭力推翻埃森科特组建的新政府"
+    },
+    {
+     "title": "美国股市将于周一亚洲时段开启首个23小时交易日 迈向无休止交易新时代",
+     "link": "https://stock.eastmoney.com/news/1611,202612073948656690.html",
+     "pubDate": "Mon, 07 Dec 2026 07:38:27 +0800",
+     "summary": "美国股市将于周一亚洲时段开启首个23小时交易日，这标志着全球最大股市将迎来全天候交易的新时代。此举旨在帮助投资者更迅速地对美国市场交易时间外发布的新闻作出反应，尽管华尔街许多人仍对此持怀疑态度，认为这一举措能否真正普及尚存疑问。市场参与者表示，交易时间从此前每天16小时（包括开盘前和收盘后时段）的延长，很可能预示着全球正朝着全天候、24/7股票交易的方向转变。周一最早的测试对象很可能是芯片制造商 英伟达 的股票交易，该股将在格林尼治标准时间02:00市场开盘时交易，此前该公司于上周五美国市场收盘后宣布推迟发布季度财报。从开盘起， 洲际交易所 旗下的纽约证券交易所Arca、 纳斯达克 ，以及Cb",
+     "source": "东方财富股票",
+     "zh": "美国股市将于周一亚洲时段开启首个23小时交易日 迈向无休止交易新时代"
+    },
+    {
+     "title": "中信建投：国内储能边际改善 2027年新增装机有望看250-300GWh",
+     "link": "https://finance.eastmoney.com/news/1355,202612073948654751.html",
+     "pubDate": "Mon, 07 Dec 2026 07:37:42 +0800",
+     "summary": "中信建投 研报称，近期国内储能从政策到市场边际变化较多，政策方面， 新能源 配储联合入市有望进一步打开储能需求空间，系统运行费改善、容量电价扩围落地则提升了储能经济性。市场方面，南方煤价上涨、 新能源 机制电价上涨均有利于现货市场峰谷价差回升，利好储能经济性修复。 展望2027年， 中信建投 对全年新增装机看到250-300GWh，其中西北区域占比预计将下滑，华北区域占比显著提升，而华南、东北区域异军突起，潜力十足。中期来看， 中信建投 认为国内储能到2030年累计装机将达到1500GWh以上，每年新增装机保持在250GWh以上，长期则随 数据中心 等新业态用电量增长、光伏风电等 新能源 渗透",
+     "source": "东方财富股票",
+     "zh": "中信建投：国内储能边际改善 2027年新增装机有望看250-300GWh"
+    },
+    {
+     "title": "固态电池标准将“开工”！产业化提速 绩优高增长潜力股曝光",
+     "link": "https://finance.eastmoney.com/news/1344,202612073948655927.html",
+     "pubDate": "Mon, 07 Dec 2026 07:36:32 +0800",
+     "summary": "从工信部 锂 离子 电池 及类似产品标准工作组获悉，根据国家标准委相关通知，推荐性国家标准《固态 锂 离子 电池 和 电池 组安全技术规范》正式下达制定计划。经研究，现定于2026年12月10日在北京召开固态 锂电池 和电池组安全技术规范国家标准启动会。 固态电池 加速产业化 根据规定，上述国家标准由工业和信息化部（ 电子 ）提出并归口，委托中国 电子 技术标准化研究院组织起草， 宁德时代 、中国 电子 技术标准化研究院、深圳赛西信息技术有限公司为起草单位。 固态电池 安全国标的立项，是 固态电池 从研发走向产业化的重要标志。相关数据显示，我国向全球供应七成以上的电池材料和六成以上的动力电池，",
+     "source": "东方财富股票",
+     "zh": "固态电池标准将“开工”！产业化提速 绩优高增长潜力股曝光"
+    },
+    {
+     "title": "美股开启“通宵”模式！对A股影响几何？",
+     "link": "https://finance.eastmoney.com/news/11822,202612073948654688.html",
+     "pubDate": "Mon, 07 Dec 2026 07:36:20 +0800",
+     "summary": "美东时间12月6日21时（北京时间12月7日周一上午10时）， 纳斯达克 将正式启用夜间交易时段，进入每周5天、每天23小时的“ 23/5 ”时代。这是 纳斯达克 1971年成立以来交易框架的最大幅度调整。 每天只留1小时“换气” 据 纳斯达克 官网及SEC批准文件，新制度新增夜间交易时段（美东21时至次日4时），叠加既有日间时段（4时至20时），每天交易23小时；每日仅在20时至21时休市一小时，用于维护、清算及公司行为处理，交易周自周日21时持续至周五20时。 常规时段（9:30-16:00）及开盘、收盘竞价机制不变，官方收盘价仍由收盘竞价决定。风控方面，夜盘仅接受限价订单并设上下20%价",
+     "source": "东方财富股票",
+     "zh": "美股开启“通宵”模式！对A股影响几何？"
+    },
+    {
+     "title": "Oil holds steady as Middle East attacks offset supply glut concerns",
+     "link": "https://seekingalpha.com/news/4679810-oil-holds-steady-as-middle-east-attacks-offset-supply-glut-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 18:36:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Oil holds steady as Middle East attacks offset supply glut concerns"
+    },
+    {
+     "title": "美股重磅！今日10点 纳斯达克等开启23小时交易 影响几何？",
+     "link": "https://finance.eastmoney.com/news/1344,202612073948654059.html",
+     "pubDate": "Mon, 07 Dec 2026 07:30:54 +0800",
+     "summary": "12月7日，美国 纳斯达克 等5家交易所正式启动每周5天、每天23小时交易制度。港交所、日本交易所集团等也在考虑延长交易时间。 中国社会科学院金融研究所研究员、国家金融与发展实验室理事胡志浩接受证券时报记者采访时表示，交易所延长交易时间是一种趋势，全球金融市场的外溢效应会进一步扩大，各市场间的影响交织将更加紧密。同时，他认为，交易时间延长与成交量提升并非线性关系，真正值得关注的是信息传导、定价机制和新增时段的流动性管理等。 为何纷纷延长交易时间？ 北京时间12月7日上午10点， 纳斯达克 、纽交所Arca、Cboe旗下EDGX、MEMX及24X等美国证券交易所正式启动“23/5”交易制度，全天",
+     "source": "东方财富资讯",
+     "zh": "美股重磅！今日10点 纳斯达克等开启23小时交易 影响几何？"
+    },
+    {
+     "title": "Rising NFL costs test fans’ loyalty and spending limits",
+     "link": "https://seekingalpha.com/news/4679809-rising-nfl-costs-test-fans-loyalty-and-spending-limits?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 18:30:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Rising NFL costs test fans’ loyalty and spending limits"
+    },
+    {
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     {
      "title": "深夜！英伟达、黄仁勋传出大消息！",
      "link": "https://finance.eastmoney.com/news/1344,202612073948652527.html",
      "pubDate": "Mon, 07 Dec 2026 07:21:56 +0800",
      "summary": "英伟达 及黄仁勋，有新消息传出！ 北京时间6日深夜至7日清晨， 英伟达 在暗盘市场的股价剧烈波动：盘中涨幅一度超过4%，随后大幅收窄；截至发稿，涨幅约为0.45%。同期， 迈威尔科技 、 超威半导体 、 英特尔 、 美光科技 等AI硬件股的涨幅也均有所回落。 消息面上，北京时间6日深夜，据央视新闻报道，美国司法部长托德·布兰奇当地时间6日在接受媒体采访时表示，美国司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋涉嫌犯罪。 布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但英伟达一直在配合相关调查。 针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "深夜！英伟达、黄仁勋传出大消息！"
     },
     {
@@ -2258,28 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls"
     },
     {
-     "title": "美股股指期货扩大涨幅 其中纳指期货涨0.5% 标普500指数期货涨0.2%",
-     "link": "https://stock.eastmoney.com/news/11228,202612073948652679.html",
-     "pubDate": "Mon, 07 Dec 2026 07:21:23 +0800",
-     "summary": "美股股指 期货 扩大涨幅，其中纳指 期货 涨0.5%，标普500指数 期货 涨0.2%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美股股指期货扩大涨幅 其中纳指期货涨0.5% 标普500指数期货涨0.2%"
-    },
-    {
-     "title": "“矿紧冶松”短期难扭转 倒逼铜产业创新突围",
-     "link": "https://finance.eastmoney.com/news/11218,202612073948652181.html",
-     "pubDate": "Mon, 07 Dec 2026 07:20:45 +0800",
-     "summary": "铜 价高位震荡之下，深度“负加工费”撕开了 铜 产业链上下游利润失衡的口子。 卓创资讯 监测数据显示，2026年 铜 现货加工费跌入负值，外购精矿冶炼企业亏损压力持续放大，矿端供给不足、冶炼产能持续扩张的结构性错配，推动利润大幅向资源端集中。 面对当前失衡格局，铜产业链上下游积极谋变，通过稳原料供给、优化采购策略、灵活排产、加码高端铜材研发落地对冲风险。 行业人士认为，短期“矿紧冶松”格局难快速逆转，行业突围核心是把握算力、储能增量机遇，向高端化转型，构建协同稳定的产业链生态。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "“矿紧冶松”短期难扭转 倒逼铜产业创新突围"
-    },
-    {
-     "title": "【调研快报】英联股份接待广州基金业协会等5家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612073948651995.html",
-     "pubDate": "Mon, 07 Dec 2026 07:20:26 +0800",
-     "summary": "英联股份 12月6日公告称， 12月4日 接待广州基金业协会 等5家机构 调研。 接待人员包括财务总监 黄咏松,董事会秘书 蔡彤。 公司就以下问题进行了回复： 一、公司概况介绍 广东英联包装股份有限公司(以下简称“公司”、“ 英联股份 ”)持续推进快消品 金属包装 易开盖和 复合集流体 双主业经营模式。公司 2026 年前三季度实现营收与利润双增,实现营业收入19.99亿元,同比增长21.35%;实现归属于上市公司股东净利润 4,352.57 万元,同比增长 2... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播",
-     "source": "东方财富股票",
-     "zh": "【调研快报】英联股份接待广州基金业协会等5家机构调研"
+     "title": "下修超70%！多家头部公募 下调港股停牌股估值",
+     "link": "https://hk.eastmoney.com/news/11223,202612073948652756.html",
+     "pubDate": "Mon, 07 Dec 2026 07:18:00 +0800",
+     "summary": "多家头部公募调整港股标的估值，多只停牌的消费股 估值下修幅度超70% 。 证券时报记者注意到，近期港股低价 题材股 、低估值消费股的合规风险持续暴露，多只个股受监管调查、审计问题影响长期停牌，公募基金陆续对相关标的下调估值。不少停牌且被调出港股通的股票成为估值下调重点对象，也倒逼基金在南下投资时更加苛刻、审慎提高选股标准。 知名消费股遭基金杀估值 12月4日，汇添富基金发布估值调整公告，对旗下基金持有的港股上市公司 茶百道 调整估值，最新估值定为 每股1.02港元 。汇添富表示，将持续跟踪 茶百道 后续进展，结合市场情况开展合理评估，并与基金托管人沟通，必要时进一步调整估值。 茶百道 曾是消费",
+     "source": "东方财富资讯",
+     "zh": "下修超70%！多家头部公募 下调港股停牌股估值"
     },
     {
      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
@@ -2338,68 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Verastem reports tumor responses in early lung cancer trial"
     },
     {
-     "title": "时隔三个月 王兴兴大幅提前机器人应用时间表：最快明年",
-     "link": "https://stock.eastmoney.com/news/11134,202612073948641297.html",
-     "pubDate": "Mon, 07 Dec 2026 06:37:17 +0800",
-     "summary": "2026年11月30日，第九届中国企业论坛在京举行。宇树科技创始人兼CEO王兴兴在主论坛演讲时表示， 明年可能真正实现将一台 机器人 带到80%左右的陌生场景 ，通过语音指令完成80%的任务。 《中国经营报》记者注意到，2026年8月20日，在2026世界 机器人 大会上，王兴兴曾预计，通过语音指令让 机器人 完成80%的任务，“ 快则两到三年，慢则五到十年 ”。 具身智能时刻 王兴兴表示，目前真正困扰 机器人 行业大规模推广的是泛化能力不足。目前还无法做到将 机器人 带到任何一个家庭，在零训练的场景下直接开始干活。这一技术瓶颈尚未完全突破，面对各种新场景时， 机器人 仍需进行一定的训练。 他",
-     "source": "东方财富资讯",
-     "zh": "时隔三个月 王兴兴大幅提前机器人应用时间表：最快明年"
-    },
-    {
      "title": "Dr. Reddy’s wins FDA approval for two denosumab biosimilars",
      "link": "https://seekingalpha.com/news/4679807-dr-reddy-s-wins-fda-approval-for-two-denosumab-biosimilars?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 17:20:48 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Dr. Reddy’s wins FDA approval for two denosumab biosimilars"
-    },
-    {
-     "title": "光模块封测设备龙头猎奇智能12月8日在创业板上市 中际旭创贡献过半收入",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948592613.html",
-     "pubDate": "Mon, 07 Dec 2026 06:19:34 +0800",
-     "summary": "12月6日， 猎奇智能 （SZ301661）披露《首次公开发行股票并在创业板上市之上市公告书提示性公告》，公司股票将于 12月8日在深圳证券交易所创业板挂牌交易 ，发行价为97.53元/股。 97.53元定价发行，募资净额12.18亿元 公告显示， 猎奇智能 本次公开发行股票1375.00万股，占发行后总股本的25.00%，发行后总股本为5500.00万股。本次发行全部为新股，无老股转让。 发行价格97.53元/股，对应2025年扣除非经常性损益前后孰低的归母净利润， 摊薄后市盈率为31.30倍 。本次发行市净率2.56倍，发行后每股净资产38.10元/股，发行后每股收益3.32元/股。 按此",
-     "source": "东方财富资讯",
-     "zh": "光模块封测设备龙头猎奇智能12月8日在创业板上市 中际旭创贡献过半收入"
-    },
-    {
-     "title": "Infleqtion wins $18M U.K. contract to develop quantum compute",
-     "link": "https://seekingalpha.com/news/4679806-infleqtion-wins-18m-u-k-contract-to-develop-quantum-compute?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 17:13:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Infleqtion wins $18M U.K. contract to develop quantum compute"
-    },
-    {
-     "title": "美媒：特朗普政府曾要求AI实验室暂停部分加密研究",
-     "link": "https://stock.eastmoney.com/news/1416,202612073948633021.html",
-     "pubDate": "Mon, 07 Dec 2026 06:09:04 +0800",
-     "summary": "据美国媒体Axios12月6日披露，特朗普政府曾要求AI实验室暂停部分加密相关研究，但各家是否全部照办尚不清楚。国家安全局还会深入审查尚未发布的模型，有时放慢其推进速度；政府也曾否决或撤回一些模型，具体型号及过程未披露。 报道称， Anthropic 、OpenAI及谷歌曾向美国国家安全局等机构报告，相关数学研究进展快于预期，引起安全部门警觉。 这些私下接触从今年夏天便已展开。 英国《金融时报》12月3日援引了解相关请求的人士披露，国家安全局要求OpenAI和 Anthropic 暂停密码学研究，并要求后续工作限制在与该局密切合作的小型专门团队内。 政府还参与协调披露内容与时间。 Anthro",
-     "source": "东方财富资讯",
-     "zh": "美媒：特朗普政府曾要求AI实验室暂停部分加密研究"
-    },
-    {
-     "title": "限售股解禁前夕 摩尔线程2万卡训练大单落地",
-     "link": "https://stock.eastmoney.com/news/11134,202612063948575043.html",
-     "pubDate": "Mon, 07 Dec 2026 06:08:05 +0800",
-     "summary": "限售股解禁前夕，国产GPU厂商摩尔线程迎来规模化交付新进展。 摩尔线程12月6日晚公告称，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现 2万卡交付 ，相关集群已全部成功上架、点亮，后续将主要用于大模型训练，并可支持模型推理等任务。 12月7日，摩尔线程将迎来上市满一周年后的限售股解禁，涉及47名股东，合计约1.86亿股，占公司总股本的39.55%。按照12月4日收盘价计算，本次解禁市值约为 506.72亿元 。记者今日从摩尔线程获悉，解禁前夕，多家国资机构股东明确表示看好公司长期发展，并将继续持有公司股份。 首次实现单体智算集群2万卡交付 根据公告，本次交付产品应用于终端客",
-     "source": "东方财富资讯",
-     "zh": "限售股解禁前夕 摩尔线程2万卡训练大单落地"
-    },
-    {
-     "title": "12月7日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "https://finance.eastmoney.com/news/1621,202612063948606248.html",
-     "pubDate": "Mon, 07 Dec 2026 06:03:26 +0800",
-     "summary": "12月7日(星期一)，今日报刊头条主要内容精华如下： 上海证券报 证监会通报上市公司治理专项行动阶段性进展 近日，中国证监会有关部门负责人就新一轮上市公司治理专项行动进展情况答记者问时表示，截至目前，违规占用资金已较峰值减少98%。下一步，证监会将保持整治违规占用担保高压态势，坚决遏制增量、化解存量、分类处置、从严追责，并积极配合有关部门推动背信损害上市公司利益罪相关司法解释出台。 稳市政策效果持续显现 多路资金加力入市 上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。上海证券",
-     "source": "东方财富资讯",
-     "zh": "12月7日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
-     "title": "SA Asks: Is Salesforce a buy, sell or hold right now?",
-     "link": "https://seekingalpha.com/news/4679803-sa-asks-is-salesforce-a-buy-sell-or-hold-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 16:49:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA Asks: Is Salesforce a buy, sell or hold right now?"
     },
     {
      "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
@@ -2434,12 +2442,36 @@ window.INDUSTRY_DATA = {
      "zh": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda."
     },
     {
-     "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-     "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 18:30:00 GMT",
-     "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
-     "source": "MarketWatch",
-     "zh": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?"
+     "title": "房地产市场持续修复 二手房成交放量",
+     "link": "http://www.eeo.com.cn/2026/1207/1115921.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:27 +0800",
+     "summary": "11月份，房地产市场延续结构性分化态势，新房市场成交量延续回落，二手房市场则保持较高成交规模。与此同时，新房价格小幅上涨，二手房价格跌幅有所收窄。 从价格看，据中指研究院统计，2026年11月份，全国100个城市（中指研究院基于房地产市场变化情况及市场活跃度选择的100个样本城市）新建住宅平均价格为17338元/平方米，环比上涨0.13%，同比上涨1.77%。二手住宅平均价格为12303元/平方米，环比下跌0.59%，跌幅较10月...",
+     "source": "经济观察网",
+     "zh": "房地产市场持续修复 二手房成交放量"
+    },
+    {
+     "title": "运输服务数据高增凸显外贸活力与韧性",
+     "link": "http://www.eeo.com.cn/2026/1207/1115920.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:24 +0800",
+     "summary": "■刘萌 商务部最新数据显示，1月份至10月份，我国服务进出口总额63993.9亿元，同比增长8.7%。在这份成绩单中，一项结构性变化值得关注：运输服务进出口14531.1亿元，同比增长36.9%，成为我国服务进出口规模第二大领域。其中，运输服务出口5419.3亿元，同比增长31.5%；运输服务进口9111.8亿元，同比增长40.3%。 运输服务进出口两端同步高增，背后是我国货物贸易持续扩张带来的真实需求。一方面，大量商品“扬帆出海...",
+     "source": "经济观察网",
+     "zh": "运输服务数据高增凸显外贸活力与韧性"
+    },
+    {
+     "title": "多家地方性中小银行下调存款利率",
+     "link": "http://www.eeo.com.cn/2026/1207/1115919.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:20 +0800",
+     "summary": "近期，多家地方性中小银行对存款利率进行下调。 例如，辽宁振兴银行自12月4日起调整存款利率，该行三个月、半年期整存整取利率分别调整为1.05%、1.20%，均较此前下调20个基点；一年期利率下调5个基点至1.45%；二年期、三年期、五年期利率统一调整为1.55%，均下调5个基点。 昌吉国民村镇银行近日发布公告称，自12月2日起，该行二年期、三年期、五年期整存整取利率分别调整至1.2%、1.25%、1.25%，较此前分别下调5个、...",
+     "source": "经济观察网",
+     "zh": "多家地方性中小银行下调存款利率"
+    },
+    {
+     "title": "自贸离岸债扩容提质兼具多重意义",
+     "link": "http://www.eeo.com.cn/2026/1207/1115918.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:19 +0800",
+     "summary": "■杜雨萌 近日，先正达集团（香港）控股有限公司成功发行20亿元上海自贸区离岸债券（以下简称“自贸离岸债”）。该笔债券为全市场首单央企自贸离岸债，获得全球多地投资机构超5倍认购。本笔债券的成功落地，既折射出我国扩大金融高水平对外开放的坚实步伐，也再次印证着全球投资者对人民币资产的信任。 自贸离岸债指境外主体依托境内登记托管基础设施，主要面向境外投资主体发行、按期还本付息、可转让的债务融资工...",
+     "source": "经济观察网",
+     "zh": "自贸离岸债扩容提质兼具多重意义"
     },
     {
      "title": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
@@ -2448,22 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
      "source": "CNBC",
      "zh": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms"
-    },
-    {
-     "title": "Senate Democratic leader Schumer to step down in 2028",
-     "link": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 17:10:06 GMT",
-     "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
-     "source": "Financial Times",
-     "zh": "Senate Democratic leader Schumer to step down in 2028"
-    },
-    {
-     "title": "StanChart suffers digital outage while upgrading security systems",
-     "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
-     "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
-     "source": "Financial Times",
-     "zh": "StanChart suffers digital outage while upgrading security systems"
     }
    ]
   },

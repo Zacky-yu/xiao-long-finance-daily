@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 05:12:04",
+ "generated_at": "2026/12/7 05:31:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1538,6 +1538,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+     "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+     "pubDate": "Sun, 06 Dec 2026 16:27:55 -0500",
+     "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+     "source": "BleepingComputer",
+     "zh": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers"
+    },
+    {
      "title": "Liberty Mutual investigates data breach after hackers email customers",
      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
      "pubDate": "Sun, 06 Dec 2026 16:01:30 -0500",
@@ -1576,14 +1584,6 @@ window.INDUSTRY_DATA = {
      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
      "source": "BleepingComputer",
      "zh": "Mixpanel discloses new security breach impacting customers"
-    },
-    {
-     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-     "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-     "pubDate": "Sat, 05 Dec 2026 14:29:11 -0500",
-     "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-     "source": "BleepingComputer",
-     "zh": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
     },
     {
      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
@@ -1749,7 +1749,7 @@ window.INDUSTRY_DATA = {
      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
      "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
      "pubDate": "Sun, 06 Dec 2026 20:48:15 +0000",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 38 # Comments: 2",
      "source": "Hacker News",
      "zh": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens"
     },
@@ -1765,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "NSA weighing restrictions on AI-powered cryptography work",
      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
      "pubDate": "Sun, 06 Dec 2026 20:29:13 +0000",
-     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 11 # Comments: 2",
+     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 21 # Comments: 7",
      "source": "Hacker News",
      "zh": "NSA weighing restrictions on AI-powered cryptography work"
     },
@@ -1773,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
      "pubDate": "Sun, 06 Dec 2026 20:21:36 +0000",
-     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 64 # Comments: 14",
+     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 89 # Comments: 27",
      "source": "Hacker News",
      "zh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
     },
@@ -1781,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Learnings from running an LLM honeypot network",
      "link": "https://vectoral.com/blog/llm-honeypot-network",
      "pubDate": "Sun, 06 Dec 2026 20:02:17 +0000",
-     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 12 # Comments: 1",
+     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 18 # Comments: 2",
      "source": "Hacker News",
      "zh": "Learnings from running an LLM honeypot network"
     },
@@ -1797,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
      "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 21 # Comments: 28",
+     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 22 # Comments: 30",
      "source": "Hacker News",
      "zh": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
     },
@@ -1821,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "How fast can you break an elliptic curve?",
      "link": "https://ecdlp.live/",
      "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 140 # Comments: 37",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 147 # Comments: 40",
      "source": "Hacker News",
      "zh": "How fast can you break an elliptic curve?"
     },
@@ -1994,6 +1994,38 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "How Google Maps uses AI to forecast traffic",
+     "link": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+     "pubDate": "Sun, 06 Dec 2026 21:15:00 +0000",
+     "summary": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.",
+     "source": "Engadget",
+     "zh": "How Google Maps uses AI to forecast traffic"
+    },
+    {
+     "title": "The downsides of switching from Fitbit to Apple Watch",
+     "link": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
+     "pubDate": "Sun, 06 Dec 2026 21:00:00 +0000",
+     "summary": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
+     "source": "Engadget",
+     "zh": "The downsides of switching from Fitbit to Apple Watch"
+    },
+    {
+     "title": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?",
+     "link": "https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/",
+     "pubDate": "Sun, 06 Dec 2026 20:45:00 +0000",
+     "summary": "We're used to getting hundreds of megabits per second from our broadband internet now, but what were things like at the turn of the millennium?",
+     "source": "Engadget",
+     "zh": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?"
+    },
+    {
+     "title": "How to clear the cache on Instagram",
+     "link": "https://www.engadget.com/2334032/how-to-clear-cache-instagram/",
+     "pubDate": "Sun, 06 Dec 2026 20:30:00 +0000",
+     "summary": "If unchecked long enough, Instagram can eat up many gigabytes of storage. Here's how to clear IG's cache and that of its built-in web browser.",
+     "source": "Engadget",
+     "zh": "How to clear the cache on Instagram"
+    },
+    {
      "title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
      "link": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
      "pubDate": "Sun, 06 Dec 2026 20:15:00 +0000",
@@ -2008,38 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "Making your home an unlikely burglary target involves several layers, which decommissioned cameras can be a part of.",
      "source": "Engadget",
      "zh": "Don't throw away your old security cameras – use them to deter burglars instead"
-    },
-    {
-     "title": "What the different cloud icons mean on your Mac files",
-     "link": "https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/",
-     "pubDate": "Sun, 06 Dec 2026 19:45:00 +0000",
-     "summary": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
-     "source": "Engadget",
-     "zh": "What the different cloud icons mean on your Mac files"
-    },
-    {
-     "title": "The state with the most operational data centers probably isn't where you think",
-     "link": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
-     "pubDate": "Sun, 06 Dec 2026 19:30:00 +0000",
-     "summary": "One state is home to far more data centers than any other. Learn what drew them there and what residents and lawmakers are saying about it now.",
-     "source": "Engadget",
-     "zh": "The state with the most operational data centers probably isn't where you think"
-    },
-    {
-     "title": "Five fitness tracker alternatives for those looking to ditch their Fitbit",
-     "link": "https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit/",
-     "pubDate": "Sun, 06 Dec 2026 19:15:00 +0000",
-     "summary": "Fitbit is hardly the only good option on the market now.",
-     "source": "Engadget",
-     "zh": "Five fitness tracker alternatives for those looking to ditch their Fitbit"
-    },
-    {
-     "title": "6 old tech habits you can finally let go of",
-     "link": "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/",
-     "pubDate": "Sun, 06 Dec 2026 19:00:00 +0000",
-     "summary": "Some of these common device-related habits can actually make it more difficult for your devices to operate smoothly.",
-     "source": "Engadget",
-     "zh": "6 old tech habits you can finally let go of"
     },
     {
      "title": "Vote on your favorite phone of 2026: final round",
@@ -2242,36 +2242,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "国有资本密集布局 长期资金入市路径持续拓宽",
+     "link": "https://finance.eastmoney.com/news/1350,202612073948628929.html",
+     "pubDate": "Mon, 07 Dec 2026 05:22:49 +0800",
+     "summary": "临近年末，国有资本运营平台在资本市场的布局明显提速。一边是二级市场增持动作不断，一边是中长期投资规划渐次清晰，国有资本正以更丰富的工具、更明确的产业导向，为市场注入长期确定性。 11月以来，中国国新旗下国 新产业 资本连续增持 黔源电力 ，持股比例升至8%；国新宏盛亦在持续加仓 中国巨石 ，稳居第四大股东。与此同时，中国诚通披露，使用股票回购增持再贷款政策工具已累计投资超400亿元，并明确“十五五”期间新增基金投资约1500亿元。此外，全国首单煤电公募REITs——长城华能燃煤发电REIT也于11月在上交所挂牌，为国有资本盘活存量资产开辟了新通道。 在业界看来，从增持个股到发行REITs，从维",
+     "source": "东方财富股票",
+     "zh": "国有资本密集布局 长期资金入市路径持续拓宽"
+    },
+    {
+     "title": "惩治内幕交易、“老鼠仓” 证监会拟出台两项新规",
+     "link": "https://finance.eastmoney.com/news/1349,202612073948628891.html",
+     "pubDate": "Mon, 07 Dec 2026 05:20:16 +0800",
+     "summary": "为切实维护投资者合法权益，更加精准、有力惩治内幕交易和利用未公开信息交易违法行为，证监会日前就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》（以下简称《内幕交易处罚规则》）和《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》（以下简称《利用未公开信息交易处罚规则》）两项文件公开征求意见。 内幕交易和利用未公开信息交易（俗称“老鼠仓”）违反资本市场“三公”原则，严重破坏市场交易秩序，侵蚀投资者利益，历来是证监会的重点打击对象。上述两项规则聚焦两类违法行为，进一步细化相关行为认定标准，明确裁量处罚尺度。 在相关行为认定标准方面，《内幕交易处罚规则》明确，在内幕信息的认定方面，发行人自",
+     "source": "东方财富股票",
+     "zh": "惩治内幕交易、“老鼠仓” 证监会拟出台两项新规"
+    },
+    {
+     "title": "主动ETF最新调仓曝光 多只产品拓宽行业配置",
+     "link": "https://stock.eastmoney.com/news/11622,202612073948628783.html",
+     "pubDate": "Mon, 07 Dec 2026 05:12:50 +0800",
+     "summary": "自首批主动ETF产品在11月9日全部成立以来，18只产品大多运作了满一个月时间，基金经理的调仓换股路径逐渐浮出水面。 对比上市前持仓公告与最新申购赎回清单可以发现，多只产品在保留科技龙头的同时，拓宽了行业配置。比如，目前收益率最高的景气均衡主动ETF永赢增配了 黄金 、油气和航空，规模最大的 大盘成长 主动ETF摩根则加仓了消费、医药。 首月业绩同样拉开差距，Wind数据显示，截至12月4日，首批主动ETF中有4只成立以来取得正收益，两只均衡型产品暂居前两位，18只产品首尾相差超7个百分点。 均衡型主动ETF暂时业绩领先 从基金净值来看，首批18只主动ETF运作一个月左右，业绩已经明显出现分化",
+     "source": "东方财富股票",
+     "zh": "主动ETF最新调仓曝光 多只产品拓宽行业配置"
+    },
+    {
+     "title": "美国纳斯达克等5家交易所今起开启“23/5”交易  全球交易所为何竞相“加时”？",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948628354.html",
+     "pubDate": "Mon, 07 Dec 2026 05:12:29 +0800",
+     "summary": "今日，美国 纳斯达克 等5家交易所正式启动每周5天、每天23小时交易制度。港交所、日本交易所集团等也在考虑延长交易时间。 中国社会科学院金融研究所研究员、国家金融与发展实验室理事胡志浩接受证券时报记者采访时表示，交易所延长交易时间是一种趋势，全球金融市场的外溢效应会进一步扩大，各市场间的影响交织将更加紧密。同时，他认为，交易时间延长与成交量提升并非线性关系，真正值得关注的是信息传导、定价机制和新增时段的流动性管理等。 为何纷纷延长交易时间？ 北京时间12月7日上午10点， 纳斯达克 、纽交所Arca、Cboe旗下EDGX、MEMX及24X等美国证券交易所正式启动“23/5”交易制度，全天仅保留",
+     "source": "东方财富股票",
+     "zh": "美国纳斯达克等5家交易所今起开启“23/5”交易  全球交易所为何竞相“加时”？"
+    },
+    {
+     "title": "“矿紧冶松”格局短期难逆转 铜产业链谋高端化转型",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948628492.html",
+     "pubDate": "Mon, 07 Dec 2026 05:11:28 +0800",
+     "summary": "铜 价高位震荡之下，深度“负加工费”撕开了 铜 产业链上下游利润失衡的口子。 卓创资讯 监测数据显示，2026年 铜 现货加工费跌入负值，外购精矿冶炼企业亏损压力持续放大，矿端供给不足、冶炼产能持续扩张的结构性错配，推动利润大幅向资源端集中。 近期，工业和信息化部相关负责人在国新办新闻发布会提到，深化 有色金属 产能治理，严控铜冶炼新增产能、修订铜 铝 行业规范条件，遏制低水平重复建设。 面对当前失衡格局，铜产业链上下游积极谋变，通过稳原料供给、优化采购策略、灵活排产、加码高端铜材研发落地对冲风险。行业人士认为，短期“矿紧冶松”格局难快速逆转，行业突围核心是把握算力、储能增量机遇，向高端化转型",
+     "source": "东方财富股票",
+     "zh": "“矿紧冶松”格局短期难逆转 铜产业链谋高端化转型"
+    },
+    {
+     "title": "‘Hunger Games’ tops box office again as domestic weekend slumps to $74M",
+     "link": "https://seekingalpha.com/news/4679802-hunger-games-tops-box-office-again-as-domestic-weekend-slumps-to-74m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 16:11:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "‘Hunger Games’ tops box office again as domestic weekend slumps to $74M"
+    },
+    {
+     "title": "证监会：完善公司治理 提高上市公司投资价值",
+     "link": "https://finance.eastmoney.com/news/1349,202612073948628284.html",
+     "pubDate": "Mon, 07 Dec 2026 05:09:04 +0800",
+     "summary": "12月6日，中国证监会有关部门负责人就上市公司治理专项行动进展情况答记者问。该负责人表示，专项行动半年多来，推动提名独立董事、审计委员会专项核查、追回超发薪酬等案例从无到有、从少到多，但从案例转变为日常，从监管推动引导转变为公司自觉习惯，还需常抓不懈。 该负责人指出，证监会将继续推进专项行动前期已明确的八项重点任务，扩大覆盖面，争取更多实践案例。结合监管中发现的新情况新问题，进一步丰富专项行动任务类型，努力破解治理领域更多重点难点问题。近期，已经将加强对上市公司分红监管、加强对上市公司收购的监管、督促引导长期未更换会计师事务所的上市公司主动开展审计轮换、加强对上市公司信息披露低级错误的监管等工",
+     "source": "东方财富股票",
+     "zh": "证监会：完善公司治理 提高上市公司投资价值"
+    },
+    {
      "title": "Standard Chartered restores mobile banking after precautionary shutdown",
      "link": "https://seekingalpha.com/news/4679801-standard-chartered-restores-mobile-banking-after-precautionary-shutdown?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 15:59:32 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Standard Chartered restores mobile banking after precautionary shutdown"
-    },
-    {
-     "title": "美国五角大楼发言人肖恩·帕内尔表示，经与特朗普总统商议，国防部将停用“友军误击”一词",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948627880.html",
-     "pubDate": "Mon, 07 Dec 2026 04:54:00 +0800",
-     "summary": "美国五角大楼发言人肖恩·帕内尔表示，经与特朗普总统商议，国防部将停用“友军误击”一词。他称，今后对于己方部队打击美军或盟军的情况，国防部将使用“目标判定失误”来描述。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国五角大楼发言人肖恩·帕内尔表示，经与特朗普总统商议，国防部将停用“友军误击”一词"
-    },
-    {
-     "title": "据以色列i24新闻台：以色列安全局加强对埃森科特的安保措施，此前其宣布成功组阁",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948627720.html",
-     "pubDate": "Mon, 07 Dec 2026 04:53:52 +0800",
-     "summary": "据以色列i24新闻台：以色列安全局加强对埃森科特的安保措施，此前其宣布成功组阁。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据以色列i24新闻台：以色列安全局加强对埃森科特的安保措施，此前其宣布成功组阁"
-    },
-    {
-     "title": "美军证实此前坠毁的F-16战机遭己方错误瞄准",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948627690.html",
-     "pubDate": "Mon, 07 Dec 2026 04:53:48 +0800",
-     "summary": "当地时间12月6日，美军中央司令部在社交媒体发文表示，初步评估显示，12月4日，一名美国空军F-16飞行员因另一架美国飞机瞄准错误而紧急弹射。该飞行员目前状况良好。 美军中央司令部还表示，该事件发生在高度动态的作战环境中，此前伊朗革命卫队多次向霍尔木兹海峡及其附近的商业 航运 和美军发起空 中无人机 和导弹威胁。 目前，对事件情况的全面调查正在进行中。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "美军证实此前坠毁的F-16战机遭己方错误瞄准"
     },
     {
      "title": "NSA weighs curbs on AI encryption research, Reuters reports",
@@ -2282,36 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "NSA weighs curbs on AI encryption research, Reuters reports"
     },
     {
-     "title": "美国南方司令部称在加勒比海袭击一“毒品走私船”",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948627529.html",
-     "pubDate": "Mon, 07 Dec 2026 04:48:39 +0800",
-     "summary": "当地时间12月5日，美国南方司令部在社交媒体发文表示，西半球联合特遣部队对一艘在加勒比海既定“毒品走私路线”上航行的高速快艇实施了致命的武力打击。美国南方司令部称，经确认的情报显示，“该船正积极参与毒品走私活动”。此次行动打死两名“毒品恐怖分子”。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "美国南方司令部称在加勒比海袭击一“毒品走私船”"
-    },
-    {
-     "title": "据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948627347.html",
-     "pubDate": "Mon, 07 Dec 2026 04:32:58 +0800",
-     "summary": "据报道，知情人士透露，美国国家安全局（NSA）要求那些利用 人工智能 从事敏感密码学研究的研究人员必须持有美国安全许可。在NSA的压力下， Anthropic 、OpenAI和谷歌已暂停了相关的敏感密码学研究工作。NSA正考虑对 人工智能 行业内涉及AI技术的密码学工作实施广泛限制。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制"
-    },
-    {
      "title": "SA Asks: What are the best REITs for riding out the tech sell-off?",
      "link": "https://seekingalpha.com/news/4679798-sa-asks-what-are-the-best-reits-for-riding-out-the-tech-sell-off?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 15:31:26 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SA Asks: What are the best REITs for riding out the tech sell-off?"
-    },
-    {
-     "title": "俄称摧毁乌无人机 乌称袭击俄军事设施",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948627138.html",
-     "pubDate": "Mon, 07 Dec 2026 04:30:56 +0800",
-     "summary": "俄罗斯国防部6日通报说，过去一夜，俄防空部队在别尔哥罗德州、布良斯克州、图拉州和莫斯科地区等地拦截并摧毁417架乌克兰固定翼 无人机 。通报还说，俄武装力量过去一夜继续使用 无人机 打击乌军使用的能源设施、 物流 基础设施和海上船只，命中多处目标。 乌克兰武装部队总参谋部6日发布截至8时战况信息称，过去一天，乌军摧毁俄装甲战车、火炮系统、导弹以及特种装备等军事设施。据乌空军通报称，截至6日7时30分，乌防空部队击落或压制117架各类型 无人机 。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "俄称摧毁乌无人机 乌称袭击俄军事设施"
     },
     {
      "title": "AOC’s Senate-run odds jump on Kalshi after Schumer announces retirement plans",
@@ -2344,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "From CBOE's 14% rally to COIN's 35% rout: November's financial gainers and detractors"
-    },
-    {
-     "title": "ByteDance’s $40B Brazil project highlights Latin America’s data-center boom",
-     "link": "https://seekingalpha.com/news/4679797-bytedance-s-40b-brazil-project-highlights-latin-america-s-data-center-boom?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 14:37:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "ByteDance’s $40B Brazil project highlights Latin America’s data-center boom"
     },
     {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -2458,28 +2458,28 @@ window.INDUSTRY_DATA = {
      "zh": "StanChart suffers digital outage while upgrading security systems"
     },
     {
+     "title": "特朗普敦促美联储大幅降息",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
+     "pubDate": "Sun, 06 Dec 2026 23:19:16 +0800",
+     "summary": "美国总统特朗普当地时间12月6日在社交媒体发文，批评美国利率过高，将责任归咎于美联储，并敦促美联储迅速大幅降息。特朗普称，美国利率“过高”，美国目前不存在真正的通胀，甚至出现了通货紧缩。他还表示，美国目前支付的利率高于一些依赖美国贸易支持、否则可能破产的国家。 特朗普称，美联储的利率政策导致美国住房市场陷入“停滞”，其他行业也可能受到影响。他强调，美国需要的不是小幅降息，而是大幅降息，以便将资金用于偿还债务，而不是继续支付不断累积的利息。特朗普敦促美联储尽快采取行动，并称“时间至关重要”。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "特朗普敦促美联储大幅降息"
+    },
+    {
+     "title": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
+     "link": "https://stock.eastmoney.com/news/11228,202612063948590259.html",
+     "pubDate": "Sun, 06 Dec 2026 22:22:52 +0800",
+     "summary": "美国司法部长托德·布兰奇当地时间12月6日在接受采访时表示，美国司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋涉嫌犯罪。布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但 英伟达 一直在配合相关调查。针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说法，布兰奇表示，他认同特朗普的判断。他指出，问题在于司法部是否掌握黄仁勋或 英伟达 犯罪的证据，对此答案是“绝对没有”。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
+    },
+    {
      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
      "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
      "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
      "source": "CNBC",
      "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
-    },
-    {
-     "title": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报",
-     "link": "http://www.eeo.com.cn/2026/1206/1115900.shtml",
-     "pubDate": "Sun, 06 Dec 2026 21:26:14 +0800",
-     "summary": "本文来源：时代财经 12 月 6 日晚，国家数据集团有限公司通过官微发布严正声明，公司近期接到群众举报，有不法分子冒用公司名义开发 APP、网页，谎称数据业务移交，宣称签到领积分兑换礼品。 公司表示，从未开发、运营上述 APP 与网页，也未授权任何主体开展相关活动；网传业务移交通知、文件、印章均系伪造。公司已向有关部门举报，并保留追责权利，提醒公众谨防受骗，信息以其官方账号为准。 国家数据集团...",
-     "source": "经济观察网",
-     "zh": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报"
-    },
-    {
-     "title": "How Poland caught up with Japan and Britain",
-     "link": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 12:00:07 GMT",
-     "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
-     "source": "Financial Times",
-     "zh": "How Poland caught up with Japan and Britain"
     }
    ]
   },

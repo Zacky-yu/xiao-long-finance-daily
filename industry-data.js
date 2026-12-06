@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 10:31:51",
+ "generated_at": "2026/12/6 10:51:50",
  "recent_days": 7,
  "industries": [
   {
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+     "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
+     "summary": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
+     "source": "Space.com",
+     "zh": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)"
+    },
+    {
      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
      "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
      "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
@@ -1322,12 +1330,28 @@ window.INDUSTRY_DATA = {
      "zh": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say"
     },
     {
+     "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+     "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+     "pubDate": "Sat, 05 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
+    },
+    {
      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
      "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
      "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
+    },
+    {
+     "title": "Sols 5091-5096: The Little Camera That Could",
+     "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+     "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
+     "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
+     "source": "NASA",
+     "zh": "Sols 5091-5096: The Little Camera That Could"
     },
     {
      "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
@@ -1362,12 +1386,28 @@ window.INDUSTRY_DATA = {
      "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
     },
     {
-     "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
-     "link": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
-     "pubDate": "Fri, 04 Dec 2026 21:00:00 +0000",
-     "summary": "'It's frosty magic. We’ve got the glow grapes up here in the Great Hall and the pond is almost frozen'",
-     "source": "Space.com",
-     "zh": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)"
+     "title": "Artemis III Crew Inspects Orion",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
+     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
+     "source": "NASA",
+     "zh": "Artemis III Crew Inspects Orion"
+    },
+    {
+     "title": "NASA, Italy to Provide Update on Moon Base Plans",
+     "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+     "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
+     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
+     "source": "NASA",
+     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
+    },
+    {
+     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+     "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+     "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
+     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
+     "source": "NASA",
+     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1384,6 +1424,14 @@ window.INDUSTRY_DATA = {
      "summary": "The first petrol stations started popping up a decade or two after the invention of petrol-powered cars. For satellites, this milestone is taking a lot longer. But fear not—ESA working to fix that. The post Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots appeared first o",
      "source": "Payload",
      "zh": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots"
+    },
+    {
+     "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+     "pubDate": "Fri, 04 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 4 – Northern Mercury from BepiColombo"
     },
     {
      "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
@@ -1480,38 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
-    },
-    {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1730,12 +1746,12 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "用时 45 小时，《GTA 6》玩家完成首个无击杀通关",
-     "link": "https://www.ithome.com/1/037/609.htm",
-     "pubDate": "Sun, 06 Dec 2026 02:21:06 GMT",
-     "summary": "IT之家 12 月 6 日消息，在《GTA 6》里全程不击杀任何人通关，很多人都说这根本做不到。但游戏发售不到两周，一名玩家就完成了这项看似不可能的挑战，成为了首个完成《GTA 6》无杀戮通关流程的玩家。 该玩家是加布里埃尔 · 哈里（Gabriel Harry），成功完成《GTA 6》全程无击杀通关，主线全部打完，统计数据里没有任何击杀记录（过程中他多次读档重来）。 哈里通过邮件向 Polygon 表示：“我很喜欢《杀手》系列，所以玩游戏的时候自然而然地尽量不杀人。到了某个阶段，我已经在游戏里推进得足够远了，我觉得毁掉这次通关会很可惜，所以就继续玩了下去。” 就算有玩《杀手》的经验，在《GT",
-     "source": "IT之家",
-     "zh": "用时 45 小时，《GTA 6》玩家完成首个无击杀通关"
+     "title": "巴基斯坦手游投放 CPA 涨到 1.8 美元，本地支付渠道转化真的能救回来吗？",
+     "link": "https://www.baijing.cn/question/639193",
+     "pubDate": "Sun, 06 Dec 2026 02:33:49 +0000",
+     "summary": "我们是一款中轻度卡牌手游，南亚起量阶段，主攻巴基斯坦，团队 12 人，月投放预算约 4 万美元。最近一个月在 Meta 和 Google 上巴基斯坦的 CPA 从 1.1 美元涨到 1.8 美元，首日留存 32% 但付费率只有 0.6%。已经试过接 JazzCash 和 Easypaisa 两个本地钱包，也上了本地银行卡通道，但支付页跳出率还在 55% 左右，付费转化没明显改善。卡在投放成本压不下来、本地支付又拉不动首充这一步。想直接问：巴基斯坦这个市场，是该继续加预算赌支付渠道优化，还是先把 CPA 控住再谈变现？判断标准看哪个指标？",
+     "source": "白鲸出海",
+     "zh": "巴基斯坦手游投放 CPA 涨到 1.8 美元，本地支付渠道转化真的能救回来吗？"
     },
     {
      "title": "李飞飞：AI 是双刃剑，但答案在我们手中",
@@ -1813,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Open Music Theory",
      "link": "https://viva.pressbooks.pub/openmusictheory/",
      "pubDate": "Sun, 06 Dec 2026 02:03:12 +0000",
-     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 10 # Comments: 1",
      "source": "Hacker News",
      "zh": "Open Music Theory"
     },
@@ -1840,6 +1856,14 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 6 日消息，据 IGN 报道，威世智（Wizards of the Coast）宣布收购桌面游戏定制模型平台 Hero Forge，将可自定义设计的桌面游戏微缩模型纳入旗下业务版图。 此次收购也意味着威世智未来有望直接推出《龙与地下城》（Dungeons &amp; Dragons，简称 D&amp;D）官方微缩模型 。 公开信息显示，Hero Forge 是一项在线定制服务，玩家可以根据自己的喜好设计桌面游戏用微缩模型，平台提供大量奇幻种族、角色外观及配件选项，允许用户对模型进行高度个性化定制。 在此次收购之前，威世智实际上并未自行生产《龙与地下城》微缩模型，而是通过与 ",
      "source": "IT之家",
      "zh": "威世智收购桌游定制平台 Hero Forge，未来有望直接推出《龙与地下城》官方微缩游戏模型"
+    },
+    {
+     "title": "《仙剑奇侠传四：重制》游戏硬件配置要求曝光，最低需 RTX 2060 SUPER 显卡",
+     "link": "https://www.ithome.com/1/037/602.htm",
+     "pubDate": "Sun, 06 Dec 2026 01:50:43 GMT",
+     "summary": "IT之家 12 月 6 日消息，方块游戏 12 月 5 日宣布 《仙剑奇侠传四：重制》PC 国区中文版定档 2027 年 5 月 28 日发售 ，标准数字版售价 198 元，精装收藏版 198 元，豪华收藏版 560 元。 根据博主“玩事大集”晒出的开箱视频，游戏包装盒上印出了《仙剑奇侠传四：重制》的具体软硬件配置要求： 运行环境 最低配置 推荐配置 处理器 Intel Core i5-8400 AMD Ryzen 5 1600 Intel Core i7-9700 AMD Ryzen 5 5500 内存 12 GB RAM 16 GB RAM 显卡 NVIDIA RTX 2060 SUPER",
+     "source": "IT之家",
+     "zh": "《仙剑奇侠传四：重制》游戏硬件配置要求曝光，最低需 RTX 2060 SUPER 显卡"
     },
     {
      "title": "Temu 美国全托管核价被压到成本线，两人小组的排期该怎么重排？",
@@ -1917,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
      "link": "https://github.com/ActionRetro/nugget-linux",
      "pubDate": "Sun, 06 Dec 2026 00:37:45 +0000",
-     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 46 # Comments: 6",
+     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 53 # Comments: 11",
      "source": "Hacker News",
      "zh": "Linux 7.3 on a stock 4 MB Macintosh Plus"
     },
@@ -1925,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "The bitter lesson for agent memory",
      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
      "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 115 # Comments: 32",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 124 # Comments: 40",
      "source": "Hacker News",
      "zh": "The bitter lesson for agent memory"
     },
@@ -1933,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
      "link": "https://ghollbeck.github.io/claude-coke-blog/",
      "pubDate": "Sun, 06 Dec 2026 00:06:27 +0000",
-     "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 10 # Comments: 2",
+     "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 13 # Comments: 3",
      "source": "Hacker News",
      "zh": "Claude Coke: Would Al agents buy cocaine from the dark web?"
     },
@@ -1941,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Secret Elliptic Curveballs",
      "link": "https://www.netmeister.org/blog/curveballs.html",
      "pubDate": "Sat, 05 Dec 2026 23:29:00 +0000",
-     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 35 # Comments: 4",
+     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 36 # Comments: 5",
      "source": "Hacker News",
      "zh": "Secret Elliptic Curveballs"
     },
@@ -1949,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "I gave Claude a $100 drone and some instructions",
      "link": "https://oleksgorpynich.com/blog/claude-drone",
      "pubDate": "Sat, 05 Dec 2026 23:13:03 +0000",
-     "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 21 # Comments: 5",
+     "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 30 # Comments: 5",
      "source": "Hacker News",
      "zh": "I gave Claude a $100 drone and some instructions"
     },
@@ -1960,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bloomberg : Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &nbsp; &mdash;&nbsp; After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest ",
      "source": "Techmeme",
      "zh": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)"
-    },
-    {
-     "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
-     "link": "https://www.techmeme.com/261205/p14#a261205p14",
-     "pubDate": "Sat, 05 Dec 2026 16:30:00 -0500",
-     "summary": "The Information : Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew &nbsp; &mdash;&nbsp; Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company l",
-     "source": "Techmeme",
-     "zh": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)"
     }
    ]
   },
@@ -2226,12 +2242,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了",
+     "link": "https://wallstreetcn.com/articles/3787444",
+     "pubDate": "Sun, 06 Dec 2026 10:44:51 +0800",
+     "summary": "在人工智能与量子计算引发的安全威胁下，逾1200个长期沉寂的比特币钱包近日突然苏醒并转移巨额资金，这一动向正动摇加密市场赖以生存的信任基础，并重创比特币价格。 12月5日据彭博援引Kairos Research数据显示， 自周四至周六上午的三天内，超过1200个至少七年未曾动用过的比特币钱包累计转移了近28000枚比特币，按当前价格计算价值约12亿美元。 受市场对其底层代码安全性的担忧加剧影响，比特币价格在周六一度暴跌15%，逼近4万美元关口， 总市值跌破1万亿美元大关 ，创下2024年以来的最低水平。 此次“远古”钱包集体异动，紧随美国国家安全局（NSA）和多家美国大型科技公司发出的密码学升",
+     "source": "华尔街见闻",
+     "zh": "过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了"
+    },
+    {
+     "title": "普京布局北极：“列宁格勒”号核动力破冰船下水，俄将修建跨北极运输走廊",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948498325.html",
+     "pubDate": "Sun, 06 Dec 2026 10:41:40 +0800",
+     "summary": "当地时间12月5日，俄22220型核动力破冰船“列宁格勒”号在位于圣彼得堡的波罗的海造船厂下水。 俄罗斯总统普京出席了“列宁格勒”号下水仪式。 据俄罗斯总统网站消息，普京当天强调，俄罗斯依靠本国技术、独立建造如此强大而先进船舶的能力，“这是我们无可争辩的竞争优势，为在北极地区实施大型开发项目提供机会”。 普京指出，这特别包括修建跨北极运输走廊，并将北方海航道作为其核心部分开发，同时在北极地区建立新工业和 物流 中心，升级北极的城市和村镇。 据介绍，核动力破冰船“列宁格勒”号是第六艘22220型船只，其开工仪式于2024年1月26日举行，普京曾亲自出席。 俄罗斯破冰船队目前共有45艘破冰船，其中",
+     "source": "东方财富股票",
+     "zh": "普京布局北极：“列宁格勒”号核动力破冰船下水，俄将修建跨北极运输走廊"
+    },
+    {
+     "title": "百强县市调研行|探路长三角实体经济转型、加速新兴产业培育 拆解智造升级“嘉兴样本”",
+     "link": "https://finance.eastmoney.com/news/1349,202612063948497954.html",
+     "pubDate": "Sun, 06 Dec 2026 10:41:11 +0800",
+     "summary": "中经记者张家振嘉兴报道 红船起航地，初心始发城。在浙江省嘉兴市南湖湖心岛烟雨楼前，一叶红船静卧长波，这里是中共一大闭幕地，也是中国共产党的诞生地。 105年前，为民初心从这里萌发，百年薪火在这里启程。2026年11月下旬，《中国经营报》记者随“走进新场景见证新嘉禾——央媒嘉兴新制造 新消费 调研行”采访团，来到这片江南富庶地，深入嘉兴市南湖区、秀洲区、经济技术开发区及下辖的嘉善县、平湖市、海盐县等地，以新质生产力为核心主题，先后走进浙江长三角高层次人才创新园、嘉兴空港智联创新园产业园和海盐核技术应用（同位素）产业园等科创园区及代表企业，实地调研 人工智能 、 机器人 、 低空经济 和核药等领先",
+     "source": "东方财富股票",
+     "zh": "百强县市调研行|探路长三角实体经济转型、加速新兴产业培育 拆解智造升级“嘉兴样本”"
+    },
+    {
+     "title": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948497677.html",
+     "pubDate": "Sun, 06 Dec 2026 10:39:53 +0800",
+     "summary": "新华财经北京12月6日电（记者安娜） 国家能源局12月6日发布的数据显示，截至2026年10月底，我国海上风电累计装机容量达到 5127万千瓦 ，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。 根据国家能源局统计数据，我国海上风电年发电量突破 1000亿千瓦时 ，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。海上风电在盘活海洋 风能 资源、保障 电力 稳定供应、推动能源绿色低碳转型等方面发挥的作用愈发明显。 依托国内旺盛的绿电市场需求，我国已建成全球最完整的海上风电产业链，关键部件产能和重大装备研制水平居世界前列，10兆瓦级海上风电机组成为市场",
+     "source": "东方财富股票",
+     "zh": "国家能源局：我国海上风电装机容量突破5000万千瓦 占全球比重超一半"
+    },
+    {
+     "title": "多地出台智能网联汽车产业新政",
+     "link": "https://finance.eastmoney.com/news/11219,202612063948497516.html",
+     "pubDate": "Sun, 06 Dec 2026 10:38:39 +0800",
+     "summary": "《广东省智能网联 汽车 发展促进条例（征求意见稿）》听证会将于12月8日召开， 小马智行 、 文远知行 、小鹏 汽车 、 广汽集团 等将出席。据悉，广东拟推动车规级芯片、智能 传感器 、自动驾驶算法、感知 通信 技术、车路云一体化等关键核心技术突破。 除了广东，近期，山东、浙江、重庆等多地发布支持智能网联 汽车 产业发展的新政。值得注意的是，杭州也将单独出台相关三年行动方案。根据征求意见稿，杭州将建成高级别自动驾驶示范区。 （文章来源：证券时报）",
+     "source": "东方财富股票",
+     "zh": "多地出台智能网联汽车产业新政"
+    },
+    {
+     "title": "加密货币普遍反弹 比特币现涨3.4%至43708美元",
+     "link": "https://stock.eastmoney.com/news/1439,202612063948497867.html",
+     "pubDate": "Sun, 06 Dec 2026 10:37:50 +0800",
+     "summary": "大跌之后加密货币普遍反弹，比特币现涨3.4%，报43708美元，以太坊涨6.02%，报1365.51美元，OKB涨7.6%，报71.67美元，SOL涨9.54%，报59.32美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "加密货币普遍反弹 比特币现涨3.4%至43708美元"
+    },
+    {
+     "title": "蓝天上的答卷",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948497459.html",
+     "pubDate": "Sun, 06 Dec 2026 10:36:23 +0800",
+     "summary": "当引擎的轰鸣声响起，世界的目光再一次聚焦到粤港澳大湾区——这片中国开放程度最高、经济活力最强的区域之一。 12月7日，第十六届中国国际航空航天博览会即将开幕。珠海金湾 机场 ，一架架飞机穿越海天，引擎的轰鸣声格外密集。 距离第一次这样的轰鸣，已过去了整整30年。 1996年11月5日，首届中国航展在珠海开幕。25个国家和地区的400余家厂商、96架飞机，齐聚这片改革开放前沿的热土。 那一年，航展上的明星是俄罗斯苏-27战机，而当时代表中国航空工业最高水平的，是整整落后一代的歼-8IIM。 30年后，还是这条跑道旁， 超1100家参展商、13.5万平方米室内展馆、3000余件装备、超170架飞机",
+     "source": "东方财富股票",
+     "zh": "蓝天上的答卷"
+    },
+    {
+     "title": "大雾橙色预警 重庆18个地区可能出现能见度小于200米的雾",
+     "link": "http://www.eeo.com.cn/2026/1206/1115069.shtml",
+     "pubDate": "Sun, 06 Dec 2026 10:26:14 +0800",
+     "summary": "第1眼TV-华龙网讯（记者 李舒）12月6日6时30分，重庆市气象台发布大雾橙色预警信号。预计12月6日6:30-12:30，两江新区、北碚、潼南、合川、綦江、万盛经开区、南川、长寿、垫江、涪陵、丰都、忠县、梁平、万州、开州、云阳、武隆、石柱等18个地区可能出现能见度小于200米的雾，请注意防范。 上午9时左右，中心城区出现大雾，能见度低。第1眼TV-华龙网记者 谢鹏飞 摄 防御指南： 减少户外活动；驾驶人员打开雾灯、...",
+     "source": "经济观察网",
+     "zh": "大雾橙色预警 重庆18个地区可能出现能见度小于200米的雾"
+    },
+    {
      "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
      "link": "https://wallstreetcn.com/articles/3787443",
      "pubDate": "Sun, 06 Dec 2026 10:16:28 +0800",
      "summary": "全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。 高盛伦敦固定收益、外汇及大宗商品（FICC）与股票交易台策略师Cosimo Codacci-Pisanelli与Rikin Shah在最新周度宏观报告中直言， 当前整个宏观市场已演变为“一场大型AI交易”，股票市场牢牢占据主导地位。 尽管美国11月非农就业人数意外减少6000人，但债券市场对此反应平淡， 反而对OpenAI营收增长停滞的报道作出了更剧烈的定价反应。 在此背景下，美债、美元与科技股的联动性急剧攀升， 两年期美债收益率与纳斯达克100",
      "source": "华尔街见闻",
      "zh": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”"
+    },
+    {
+     "title": "下周大事扎堆：珠海航展、美股“通宵交易”、多项数据公布 A股怎么走？",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948494553.html",
+     "pubDate": "Sun, 06 Dec 2026 10:16:11 +0800",
+     "summary": "本文分为两大部分： 行情复盘与展望，周末及下周消息面梳理。 刚过去的交易周（11月30日至12月4日），A股市场用“1日大涨+3日横盘+1日跳水”，构成了 冲高回落、原地踏步 的周线。 市场主流看法认为，周五的意外下跌主要源于外围消息及行情的扰动，具体来说包括OpenAI的业绩增长前景遇挫、黄仁勋/ 英伟达 舆情、下周美联储降息预期等事件。 但经过周末两天消化后，这些因素是否还会对下周A股构成压制呢？ 比起猜涨跌，我们更建议大家做好“预期管理”，举例来说： 如果你的预期是“有影响但不改变反弹趋势”，即在回撤过程中，存在“抄底买入并盈利”的窗口期。那么相应地，还可能有超预期（直接修复）与不及预期",
+     "source": "东方财富资讯",
+     "zh": "下周大事扎堆：珠海航展、美股“通宵交易”、多项数据公布 A股怎么走？"
+    },
+    {
+     "title": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶",
+     "link": "https://finance.eastmoney.com/news/11262,202612063948492651.html",
+     "pubDate": "Sun, 06 Dec 2026 10:04:00 +0800",
+     "summary": "智能网联 汽车 加速走向真实场景。《人民财讯》记者获悉，12月8日，《广东省智能网联 汽车 发展促进条例（征求意见稿）》听证会将召开， 小马智行 、 文远知行 、小鹏 汽车 、 广汽集团 等将出席。据悉，广东拟推动 车规级芯片、智能 传感器 、自动驾驶算法、感知 通信 技术、车路云一体化 等关键核心技术突破。 除了广东，近期，全国多地发布支持智能网联汽车产业发展的新政。 其中，山东发布《山东省智能网联 新能源 汽车产业高质量发展行动计划（2026-2030年）》，提出提升L2级智能网联整车规模化供给能力， 加快L3、L4级高阶自动驾驶技术方案研发布局 ，积极争取L3、L4级全新车型省内排产。 ",
+     "source": "东方财富资讯",
+     "zh": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶"
     },
     {
      "title": "你有没有被孩子嫌弃的时候？嫌你烦，说你说话啰嗦、什么都不懂……",
@@ -2250,22 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI和Anthropic加速采用新加密标准，将后量子密码迁移提前至2027年上半年"
     },
     {
-     "title": "国信证券李斌：财富管理正经历结构性变化 券商要从“卖产品”走向“管账户”",
-     "link": "https://finance.eastmoney.com/news/11219,202612063948490618.html",
-     "pubDate": "Sun, 06 Dec 2026 09:50:57 +0800",
-     "summary": "由中国经济信息社主办，中共广州市委金融委员会办公室、广州经济技术开发区管理委员会、新华社广东分社支持的“2026广州投资顾问大会暨财富管理转型发展会议”，于12月5日至6日在广州黄埔隆重举行。会上， 国信证券 财富管理与机构事业部投资顾问中心总经理兼基金投顾中心总经理李斌发表主题演讲，分享了 国信证券 在当前财富管理浪潮下的思考与实践。 李斌指出，资本市场长期向好的基础不断夯实，但 中小投资者追涨杀跌的交易习惯 ，往往造成其长期投资回报不佳。行业只有迈向高质量发展、进入高端服务业，从业人员的空间才能进一步打开。 围绕 国信证券 的实践，李斌介绍了 五个方面 ：一是对传统交易的改造，持续加强交易",
-     "source": "东方财富股票",
-     "zh": "国信证券李斌：财富管理正经历结构性变化 券商要从“卖产品”走向“管账户”"
-    },
-    {
-     "title": "兴证全球基金林国怀：主动基金在资产配置中可为投资者创造超额收益",
-     "link": "https://stock.eastmoney.com/news/11246,202612063948491070.html",
-     "pubDate": "Sun, 06 Dec 2026 09:50:57 +0800",
-     "summary": "由中国经济信息社主办，新华社广东分社支持的“2026广州投资顾问大会暨财富管理转型发展会议”，于12月5日至6日在广州黄埔隆重举行。会上，兴证全球基金总经理助理林国怀发表题为“主动基金在资产配置中的价值和作用”的主题演讲。他表示，尽管近年来被动型产品受到市场广泛关注，而 主动基金在资产配置中仍具有重要价值，能够为投资者创造超额收益 。 林国怀在演讲中举例说明，将市场上主动型基金和被动型基金分别构建指数并比较相对强弱，发现拉长时间看， 主动型基金在A股市场相对被动型基金，在扣除费用后能够创造超额收益 。他分析主要有三方面原因：一是国内市场以做多为主，因此市场价格更多反映多头观点；二是市场情绪交易",
-     "source": "东方财富股票",
-     "zh": "兴证全球基金林国怀：主动基金在资产配置中可为投资者创造超额收益"
-    },
-    {
      "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
      "link": "https://wallstreetcn.com/articles/3787441",
      "pubDate": "Sun, 06 Dec 2026 09:50:56 +0800",
@@ -2274,19 +2354,11 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限"
     },
     {
-     "title": "中欧财富焦杨：以全账户管理回应投资者需求变化",
-     "link": "https://stock.eastmoney.com/news/11246,202612063948491297.html",
-     "pubDate": "Sun, 06 Dec 2026 09:50:54 +0800",
-     "summary": "由中国经济信息社主办，新华社广东分社支持的“2026广州投资顾问大会暨财富管理转型发展会议”，于12月5日至6日在广州黄埔隆重举行。会上，中欧财富投顾业务总监焦杨以“从优选产品到全账户管理：基金投顾的需求转向与服务重构”为题发表演讲。 焦杨认为， 专属投顾份额（T类份额） 的推出，将进一步推动行业转型。对投资者而言，T类份额有助于降低持有成本；对投顾机构而言，费率结构更加清晰，与客户的利益绑定也更加紧密。 谈及投顾服务成效，焦杨介绍，中欧财富连续开展的用户调研显示，认为投顾体验优于自行购买单品基金的客户占比，已由上一年的60%以上提升至最新的 75%以上 。平台数据也显示，在近一年、近两年、近",
-     "source": "东方财富股票",
-     "zh": "中欧财富焦杨：以全账户管理回应投资者需求变化"
-    },
-    {
      "title": "下周别忘记打新！富士康“小伙伴”来了",
      "link": "https://stock.eastmoney.com/news/11215,202612063948490576.html",
      "pubDate": "Sun, 06 Dec 2026 09:45:31 +0800",
      "summary": "A股打新投资者注意啦！ 根据目前发行安排，下周有1只新股可申购，即深交所创业板新股 优邦科技 ，具体申购时间为 12月10日 。 优邦科技 ：第一大客户是富士康 优邦科技 的申购代码是301639，发行价与发行市盈率均尚未披露，参考行业市盈率为 52.31倍 。 优邦科技此次发行股份总数为2667万股，网上发行股份数量为680万股。投资者参与网上申购优邦科技，申购股份数量上限为0.65万股，顶格申购需配深市市值6.5万元。 优邦科技专注于 电子 装联材料及配套 自动化设备 的研发、生产和销售，可提供系统的粘接、焊接、表面处理等产品解决方案，产品最终应用于智能终端、 通信 、 新能源 、 半导体",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "下周别忘记打新！富士康“小伙伴”来了"
     },
     {
@@ -2296,22 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Eight killed after militants take hostages at Barrick mine in Pakistan"
-    },
-    {
-     "title": "【环球财经】报告称巴西稀土产业瓶颈在加工环节",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948491392.html",
-     "pubDate": "Sun, 06 Dec 2026 09:44:24 +0800",
-     "summary": "新华财经圣保罗12月5日电（记者杨家和） 巴西情报局（Abin）4日发布报告指出，对外技术依赖、关键矿产竞争和 人工智能 领域的国际竞争加剧，是巴西面临的主要战略挑战。报告认为，巴西拥有丰富的 稀土 储量，能否建立自主分离、精炼和零部件制造能力，将影响该国能否借助资源优势提升产业附加值和技术自主性。 这份题为《2027—2028年情报挑战》的报告显示，巴西约占全球 稀土 储量的15%，但2025年产量仅占全球的0.51%。 稀土 产业的主要瓶颈在加工环节。如果不能建立本土加工和制造能力，巴西可能继续依赖出口原材料、进口高附加值技术产品的贸易模式。 报告还显示，过去十年，巴西信息和 通信 技术产",
-     "source": "东方财富股票",
-     "zh": "【环球财经】报告称巴西稀土产业瓶颈在加工环节"
-    },
-    {
-     "title": "量子计算公司Quantinuum计划扩大在英国研发规模",
-     "link": "https://finance.eastmoney.com/news/1416,202612063948490467.html",
-     "pubDate": "Sun, 06 Dec 2026 09:44:15 +0800",
-     "summary": "当地时间12月5日，美国量子计算公司Quantinuum宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台。该开发平台将包含一个试验台，采用支撑Quantinuum更大型商用系统的成熟离子阱架构，其中包括全球精度最高的量子 计算机 Helios。 Quantinuum、Nu Quantum与Riverlane将整合各自在量子硬件与量子纠错方面的专长，共同交付这一试验台。 为支持项目推进，Quantinuum计划扩大在英国的研发规模——目前该公司在伦敦、剑桥和牛津共有200多名员工。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "量子计算公司Quantinuum计划扩大在英国研发规模"
     },
     {
      "title": "“负非农”难逆加息剧本！美联储下周加完明年还得接着加？",
@@ -2344,22 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "网络浏览器开发商谷歌与Mozilla于周五宣布，正在逐步淘汰一项应用广泛的密码学算法标准—— 椭圆曲线加密算法P-256 。此前，美国国家安全局(NSA)本周早些时候刚刚发布了一则警告，称某些 人工智能 驱动的发现对加密技术构成了“重大威胁”。 上述加密算法基于椭圆曲线密码学，该技术利用椭圆曲线的数学特性来保护数据免遭窃听或冒充。 运营Chrome浏览器的谷歌在一篇博客文章中表示，自明年3月15日起，若用户访问的网站仍在使用基于P-256椭圆曲线签发的数字证书，浏览器将直接弹出全屏安全警告。 谷歌强烈建议网站运营者尽快将其自身服务器的密钥从P-256迁移开，并采用混合ML-KEM密钥协商方案，",
      "source": "东方财富资讯",
      "zh": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256"
-    },
-    {
-     "title": "恒生科技指数大调整！成份股由30只扩容至50只 纳入立讯精密、中际旭创、宁德时代、澜起科技",
-     "link": "https://stock.eastmoney.com/news/1406,202612063948481792.html",
-     "pubDate": "Sun, 06 Dec 2026 07:56:00 +0800",
-     "summary": "11月20日，恒生指数公司发布今年第三季度恒生指数系列季度检讨结果。恒生指数、恒生国企指数、恒生科技指数及恒生 综合 指数的成份股变动将于2026年12月4日收市后实施，并于2026年12月7日起生效。 恒生指数成份股没有变动，成份股数目维持95只。恒生国企指数成份股数目维持50只，纳入 智谱 、 MINIMAX-W ，剔除 邮储银行 、 申洲国际 。 恒生科技指数成份股 由30只扩容至50只 ，纳入 建滔集团 、 瑞声科技 、 立讯精密 、 胜宏科技 、 禾赛 -W、 英诺赛科 、 中际旭创 、 迅策 、 宁德时代 、 金山云 、 壁仞科技 、 澜起科技 、 长飞光纤光缆 、 优必选 等。 ",
-     "source": "东方财富资讯",
-     "zh": "恒生科技指数大调整！成份股由30只扩容至50只 纳入立讯精密、中际旭创、宁德时代、澜起科技"
-    },
-    {
-     "title": "秘密运油 昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯",
-     "link": "https://futures.eastmoney.com/news/11233,202612063948480654.html",
-     "pubDate": "Sun, 06 Dec 2026 07:42:00 +0800",
-     "summary": "早上好，一起来看新鲜资讯。 伊朗：5艘油轮在霍尔木兹海峡以东海域发生爆炸 据央视报道，当地时间12月5日晚，伊朗伊斯兰革命卫队海军表示，当晚在霍尔木兹海峡以东海域， 5艘油轮发生爆炸并起火 。 △伊朗伊斯兰革命卫队发布的相关画面 伊朗伊斯兰革命卫队海军称，这些油轮此前存在多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶。这些油轮通过关闭定位系统并借助夜色掩护，试图经由未经授权的南部航线秘密运输原油。在霍尔木兹海峡东部海域进行“船对船”转运作业时，发生了爆炸并起火。 伊朗外长说伊美之间的局势仍然危险 据新华社报道，伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊",
-     "source": "东方财富资讯",
-     "zh": "秘密运油 昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯"
     },
     {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -2440,30 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SA Asks: What are the most attractive biotech stocks right now?"
-    },
-    {
-     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 19:00:00 GMT",
-     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-     "source": "MarketWatch",
-     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 18:00:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-     "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-     "pubDate": "Sat, 05 Dec 2026 16:58:33 GMT",
-     "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-     "source": "CNBC",
-     "zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
     }
    ]
   },

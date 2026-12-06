@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 19:01:30",
+ "generated_at": "2026/12/6 19:11:49",
  "recent_days": 7,
  "industries": [
   {
@@ -1289,6 +1289,14 @@
    "total": 6,
    "items": [
     {
+     "title": "Do black holes destroy information?",
+     "link": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
+     "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
+     "summary": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
+     "source": "Space.com",
+     "zh": "Do black holes destroy information?"
+    },
+    {
      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
      "pubDate": "Sun, 06 Dec 2026 05:05:00 +0000",
@@ -1375,14 +1383,6 @@
      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
-    },
-    {
-     "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
-     "pubDate": "Fri, 04 Dec 2026 21:44:57 +0000",
-     "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-     "source": "Space.com",
-     "zh": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous"
     },
     {
      "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
@@ -1745,12 +1745,68 @@
    "total": 18,
    "items": [
     {
+     "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+     "link": "https://www.wired.com/review/akai-mpc-sample/",
+     "pubDate": "Sun, 06 Dec 2026 11:05:00 +0000",
+     "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+     "source": "WIRED",
+     "zh": "Akai MPC Sample Review: I Made a Beat in 5 Minutes"
+    },
+    {
+     "title": "公募基金市场近期关注",
+     "link": "https://www.tmtpost.com/8230841.html",
+     "pubDate": "Sun, 06 Dec 2026 18:55:47 +0800",
+     "summary": "根据国家统计局发布的最新数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，表明制造业生产活动较上月扩张。政府应从扩内需、纾困市场主体等多维度协同发力，夯实经济企稳回升基础。",
+     "source": "钛媒体",
+     "zh": "公募基金市场近期关注"
+    },
+    {
+     "title": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？",
+     "link": "https://www.tmtpost.com/8230834.html",
+     "pubDate": "Sun, 06 Dec 2026 18:55:32 +0800",
+     "summary": "本次辽宁71家样本中，AAA企业0家、AA企业1家、A企业12家，A及以上共13家，占18.3%%；BBB、BB、B合计42家，占59.2%%；CCC及以下共16家，占22.5%%。总体评级以BB、B和BBB等中间档位为主，说明辽宁上市公司整体表现仍有较大的内部差异，产业基础并未自动转化为企业层面的高评级。",
+     "source": "钛媒体",
+     "zh": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？"
+    },
+    {
+     "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
+     "link": "https://www.tmtpost.com/8230831.html",
+     "pubDate": "Sun, 06 Dec 2026 18:55:15 +0800",
+     "summary": "综合三个层级的排名，行业中位数PE（整体法）是暴露行业困境的诚实标尺，层级偏离度则把\"谁被高估、谁被低估\"转化为可按图索骥的结构化坐标；在剔除亏损干扰后，A股估值呈现清晰的\"成长溢价集中于硬科技军工、价值折价留给红利与地产链\"的定价梯度。",
+     "source": "钛媒体",
+     "zh": "从行业分类与层级偏离度视角，看A股行业市盈率梯队"
+    },
+    {
+     "title": "价值判断：涨停板的机会与风险（12月4日）｜上市公司观察",
+     "link": "https://www.tmtpost.com/8230823.html",
+     "pubDate": "Sun, 06 Dec 2026 18:55:00 +0800",
+     "summary": "本期5只标的分处两端：2只首板折价、收盘价落在济安定价63%至67%，合百集团受社零数据回暖与参股科创预期推动，山东威达受拟收购航宇九天切入特种电机领域推动；3只连板溢价，格尔软件走出3连板，兰石重装与三未信安同为2连板。",
+     "source": "钛媒体",
+     "zh": "价值判断：涨停板的机会与风险（12月4日）｜上市公司观察"
+    },
+    {
+     "title": "巴菲特之后，普通投资者该如何理解价值投资？",
+     "link": "https://www.tmtpost.com/8230811.html",
+     "pubDate": "Sun, 06 Dec 2026 18:54:05 +0800",
+     "summary": "从投资机制和收益来源来看，价值投资实际上存在两条不同的路径：一条是以数学模型、统计规律和机械纪律为基础的量化规则型价值投资；另一条是以商业理解、企业研判和长期资本配置为基础的哲学认知型价值投资。",
+     "source": "钛媒体",
+     "zh": "巴菲特之后，普通投资者该如何理解价值投资？"
+    },
+    {
      "title": "When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure \"policymakers are aware of them\" (New York Times)",
      "link": "https://www.techmeme.com/261206/p5#a261206p5",
      "pubDate": "Sun, 06 Dec 2026 05:50:03 -0500",
      "summary": "New York Times : When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure &ldquo;policymakers are aware of them&rdquo; &nbsp; &mdash;&nbsp; John Ratcliffe, the C.I.A. director, said it was good China's efforts to obtain Nvidia chip",
      "source": "Techmeme",
      "zh": "When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure \"policymakers are aware of them\" (New York Times)"
+    },
+    {
+     "title": "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况",
+     "link": "https://www.ithome.com/1/037/753.htm",
+     "pubDate": "Sun, 06 Dec 2026 10:47:46 GMT",
+     "summary": "IT之家 12 月 6 日消息，据《商业内幕》今天报道，全球管理咨询公司麦肯锡（McKinsey）近日向 3.5 万名员工发送一份个性化报告，总结他们 2026 年的 AI 使用情况。这份报告看起来很像 Spotify 每年都有的年度报告， 涵盖员工过去一年如何使用 AI 、 借助 AI 完成了什么任务 。 IT之家从原报道获悉，这份报告将员工划分为 AI 初学者、进阶学习者、熟练用户和高级用户，展示他们使用频率最高的工具和应用场景、Token 消耗量、智能体与技能使用情况，以及过去一年的学习进展。 同时，该报告还根据每位员工的使用习惯，为其匹配专属 AI 人格形象。这些形象取材于麦肯锡历史上",
+     "source": "IT之家",
+     "zh": "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况"
     },
     {
      "title": "从台积电手中抢单的最好时机，来了？",
@@ -1761,14 +1817,6 @@
      "zh": "从台积电手中抢单的最好时机，来了？"
     },
     {
-     "title": "2027年，AI办公广告战才真正打响",
-     "link": "https://www.tmtpost.com/8228425.html",
-     "pubDate": "Sun, 06 Dec 2026 18:39:50 +0800",
-     "summary": "决定这场战争胜负的，从来不在广告里。",
-     "source": "钛媒体",
-     "zh": "2027年，AI办公广告战才真正打响"
-    },
-    {
      "title": "国家数据集团：有不法分子假冒国家数据集团名义开发 App、网页等，已向有关部门举报",
      "link": "https://www.ithome.com/1/037/752.htm",
      "pubDate": "Sun, 06 Dec 2026 10:37:27 GMT",
@@ -1777,44 +1825,12 @@
      "zh": "国家数据集团：有不法分子假冒国家数据集团名义开发 App、网页等，已向有关部门举报"
     },
     {
-     "title": "固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？",
-     "link": "https://www.tmtpost.com/8230425.html",
-     "pubDate": "Sun, 06 Dec 2026 18:36:06 +0800",
-     "summary": "固态变压器器件降本与算力场景同时打开，入场者激增，能挣到钱的仍是少数。",
-     "source": "钛媒体",
-     "zh": "固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？"
-    },
-    {
-     "title": "AI巨头发现加密漏洞：密码信任崩塌",
-     "link": "https://www.tmtpost.com/8230414.html",
-     "pubDate": "Sun, 06 Dec 2026 18:35:59 +0800",
-     "summary": "密码信任的再进化。",
-     "source": "钛媒体",
-     "zh": "AI巨头发现加密漏洞：密码信任崩塌"
-    },
-    {
-     "title": "中广核跑通全国首单“证电合一”跨境绿电交易，100张绿证能撬动什么？",
-     "link": "https://www.tmtpost.com/8230426.html",
-     "pubDate": "Sun, 06 Dec 2026 18:35:55 +0800",
-     "summary": "中广核首个“证电合一”跨境绿电交易完成落地。",
-     "source": "钛媒体",
-     "zh": "中广核跑通全国首单“证电合一”跨境绿电交易，100张绿证能撬动什么？"
-    },
-    {
      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
      "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
      "pubDate": "Sun, 06 Dec 2026 10:30:00 +0000",
      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
      "source": "WIRED",
      "zh": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed"
-    },
-    {
-     "title": "OA联手，挡得住AI这只“灰犀牛”吗？",
-     "link": "https://www.tmtpost.com/8230474.html",
-     "pubDate": "Sun, 06 Dec 2026 18:29:49 +0800",
-     "summary": "AI恐惧已经成为现实威胁。",
-     "source": "钛媒体",
-     "zh": "OA联手，挡得住AI这只“灰犀牛”吗？"
     },
     {
      "title": "联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日",
@@ -1855,14 +1871,6 @@
      "summary": "IT之家 12 月 6 日消息，摩尔线程今日公告称，公司全功能 GPU 产品 MTT S5000 累计 20,000 卡 订单对应产品已全部完成交付，应用于终端客户主导建设的大型智算集群。 公告称，本次交付产品应用于终端客户主导建设的大型智算集群，公司为该项目的 GPU 产品供应方。终端客户通过 OEM 及经销渠道向公司下达订单，公司主要提供基于 MTTS5000 的全功能 GPU 产品。根据公司经营情况统计，公司就该项目累计订单对应的 GPU 产品数量已达 20,000 卡，相关订单涉及产品已全部完成交付。 IT之家从公告获悉，近期，该公司收到终端客户反馈，由上述产品搭建的 GPU 智算集群",
      "source": "IT之家",
      "zh": "摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练"
-    },
-    {
-     "title": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍",
-     "link": "https://www.ithome.com/1/037/720.htm",
-     "pubDate": "Sun, 06 Dec 2026 09:39:23 GMT",
-     "summary": "IT之家 12 月 6 日消息，马斯克在 X 上发文称，SpaceX 的 Colossus 2 数据中心 IT 电力容量将在约 30 天内增至目前的两倍。 根据其转发的消息， Colossus 2 目前是全球最大的 AI 数据中心，IT 电力容量达 1246 兆瓦 ，超过亚马逊位于新卡莱尔园区的 1037 兆瓦和 OpenAI 位于阿比林的“星际之门”数据中心的 824 兆瓦。 据此推算，Colossus 2 的 IT 电力容量届时将达到约 2.5 吉瓦（GW）。 美国田纳西河谷管理局（TVA）此前宣布，SpaceX 旗下 Colossus 2 数据中心已正式接入其电力网络。马斯克在 11 月",
-     "source": "IT之家",
-     "zh": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍"
     },
     {
      "title": "京东方接盘全球第四大电视厂？",
@@ -1932,7 +1940,7 @@
      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
      "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
-     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 77 # Comments: 33",
+     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 83 # Comments: 36",
      "source": "Hacker News",
      "zh": "Intel confirms Hyper-Threading flaw in several CPUs"
     },
@@ -1975,14 +1983,6 @@
      "summary": "Sarah Basford Canales / The Guardian : Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 &nbsp; &mdash;&nbsp; Tech company is using AI to identify more underage accounts but Australian commu",
      "source": "Techmeme",
      "zh": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia&apos;s social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)"
-    },
-    {
-     "title": "Minisign 2 Is Here",
-     "link": "https://00f.net/2026/12/04/minisign2/",
-     "pubDate": "Sun, 06 Dec 2026 06:49:14 +0000",
-     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 73 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Minisign 2 Is Here"
     }
    ]
   },
@@ -2241,52 +2241,52 @@
    "total": 13,
    "items": [
     {
-     "title": "MiniMax闫俊杰：M4只做到了50分",
-     "link": "https://finance.eastmoney.com/news/11362,202612063948554873.html",
-     "pubDate": "Sun, 06 Dec 2026 18:49:52 +0800",
-     "summary": "蓝鲸新闻12月6日讯（记者卢思叶） 12月6日，MiniMax时隔两年举办伙伴日活动，MiniMax创始人、CEO闫俊杰出现在活动上。两年间，MiniMax完成了上市，经历了M3研发受挫，再到新一代模型M4发布，公司的技术路线和战略重心都在发生变化。 今年年中，闫俊杰曾发布一封全员信表示，公司的长期目标是持续推动智能进步，直到实现AGI，在公司实现AGI之前，自己不领取工资。 这次演讲中，他讲述了过去一年如何推动目标落地， MiniMax从模型架构、强化学习、算力基础设施到组织形式进行了多项调整，试图让整个公司围绕模型能力的持续进步运转。 闫俊杰透露，M4的预训练在两个月前就已基本完成，此后公",
+     "title": "美人工智能企业说将加快向后量子密码迁移",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948555070.html",
+     "pubDate": "Sun, 06 Dec 2026 18:56:12 +0800",
+     "summary": "美国 人工智能 （AI）企业 Anthropic 公司和开放 人工智能 研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技术存在弱点。他们正加快推进自身系统向后量子密码技术迁移，计划在2027年上半年完成迁移。 声明说，相关弱点存在于加密技术所依赖的基础数学原理中，且长期以来一直存在。这些发现不会影响美国国家标准与技术研究所批准的后量子密码学相关标准，也不会对公众构成迫切威胁。 声明说，两家公司发现相关弱点后已及时向美国政府报告，并一直与政府保持密切合作。他们支持美国政府关于加快向后量子密码学相关标准迁移的指导意见。新的后量子",
      "source": "东方财富股票",
-     "zh": "MiniMax闫俊杰：M4只做到了50分"
+     "zh": "美人工智能企业说将加快向后量子密码迁移"
     },
     {
-     "title": "寒潮预警升级 北方多地暴雪 中央气象台继续发布四预警",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948554056.html",
-     "pubDate": "Sun, 06 Dec 2026 18:43:16 +0800",
-     "summary": "中央气象台6日18时发布寒潮、强对流、大雾、暴雪预警。 寒潮黄色预警 受强冷空气影响，预计，12月6日20时至12月9日08时，我国中东部大部地区有6～10℃降温，内蒙古中部、东北地区东南部、西北地区东部、华北北部及江淮、江汉、江南大部、华南北部、贵州东部等地降温10～14℃，其中，吉林东部及江西中北部、湖南东部和中南部、贵州东部、广西北部等地部分地区降温14～18℃，局地降温可达18℃以上；12月9日早晨，最低气温0&deg;C线将南压至苏皖北部至湖北中部、湖南西北部一带。 其中，12月6日20时至12月8日20时，内蒙古中部、东北地区东部和南部、西北地区东部、华北北部和南部、黄淮大部、江淮",
+     "title": "纳指ETF嘉实(159501)将于2026年12月07日开市起停牌",
+     "link": "https://finance.eastmoney.com/news/11622,202612063948555654.html",
+     "pubDate": "Sun, 06 Dec 2026 18:55:31 +0800",
+     "summary": "纳指ETF嘉实(159501)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "寒潮预警升级 北方多地暴雪 中央气象台继续发布四预警"
+     "zh": "纳指ETF嘉实(159501)将于2026年12月07日开市起停牌"
     },
     {
-     "title": "登临科技：稳定价格期结束 超额配股权未行使即失效",
-     "link": "https://finance.eastmoney.com/news/11223,202612063948553148.html",
-     "pubDate": "Sun, 06 Dec 2026 18:42:00 +0800",
-     "summary": "12月6日，登临科技-P（09917）发布公告，宣布全球发售的稳定价格期于2026年12月5日结束。同时，保荐人兼整体协调人在稳定价格期间未行使超额配股权，导致超额配股权于同日失效，因此不会根据超额配股权发行H股。 在稳定价格期间，整体协调人共超额分配61万股H股，约占全球发售初步可供认购发售股份总数的10%。稳定价格期间，H股的市场买入价格介于158港元至229港元，最后一次买入的价格为每股177.9港元。 （文章来源：财中社）",
+     "title": "纳指ETF易方达(159696)将于2026年12月07日开市起停牌",
+     "link": "https://finance.eastmoney.com/news/11622,202612063948555554.html",
+     "pubDate": "Sun, 06 Dec 2026 18:55:28 +0800",
+     "summary": "纳指ETF易方达(159696)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "登临科技：稳定价格期结束 超额配股权未行使即失效"
+     "zh": "纳指ETF易方达(159696)将于2026年12月07日开市起停牌"
     },
     {
-     "title": "海信家电因会计核算及公司治理不规范被责令改正",
-     "link": "https://finance.eastmoney.com/news/11215,202612063948552942.html",
-     "pubDate": "Sun, 06 Dec 2026 18:42:00 +0800",
-     "summary": "12月6日， 海信家电 （000921/00921）发布公告，近日收到中国证券监督管理委员会青岛监管局出具的《关于 海信家电 （000921）采取责令改正监管措施的决定》。 该决定书指出，公司未规范应收票据的分类，导致相关列报科目错误；与集团财务公司的往来管理不规范，相关风险评估报告不完整；公司治理方面存在年报信息不一致、董事会会议记录不规范等问题。 2026年前三季度， 海信家电 实现收入670.14亿元，归母净利润18.49亿元。 （文章来源：财中社）",
+     "title": "纳斯达克100ETF招商(159659)将于2026年12月07日开市起停牌",
+     "link": "https://finance.eastmoney.com/news/11622,202612063948555870.html",
+     "pubDate": "Sun, 06 Dec 2026 18:55:25 +0800",
+     "summary": "纳斯达克 100ETF招商(159659)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "海信家电因会计核算及公司治理不规范被责令改正"
+     "zh": "纳斯达克100ETF招商(159659)将于2026年12月07日开市起停牌"
     },
     {
-     "title": "美国民主党参议员舒默将不会在2028年寻求连任",
-     "link": "https://finance.eastmoney.com/news/1959,202612063948550742.html",
-     "pubDate": "Sun, 06 Dec 2026 18:40:08 +0800",
-     "summary": "据报道，美国民主党参议员舒默将不会在2028年寻求连任。 （文章来源：财联社）",
+     "title": "纳指ETF广发(159941)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理",
+     "link": "https://finance.eastmoney.com/news/11622,202612063948556084.html",
+     "pubDate": "Sun, 06 Dec 2026 18:55:21 +0800",
+     "summary": "纳指ETF广发(159941)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "美国民主党参议员舒默将不会在2028年寻求连任"
+     "zh": "纳指ETF广发(159941)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理"
     },
     {
-     "title": "下周32股解禁，合计解禁市值超900亿元",
-     "link": "https://finance.eastmoney.com/news/11134,202612063948551164.html",
-     "pubDate": "Sun, 06 Dec 2026 18:38:41 +0800",
-     "summary": "北京商报讯 （记者马换换李佳雪）经Wind统计，12月7日—11日这周，A股共有32家公司限售股迎来解禁，合计解禁市值超900亿元。 单只个股解禁市值方面，摩尔线程居首，将有1.86亿股上市流通，解禁市值约为506.72亿元，解禁股份类型为首发原股东限售股份、首发战略配售股份。 百奥赛图 解禁市值次之，约为129.52亿元，解禁数量约为2.02亿股，主要为首发原股东限售股份和首发战略配售股份。经统计，解禁规模在50亿元以上也仅上述两股。 此外，解禁规模在10亿—50亿元之间的则有 电投产融 、 正邦科技 、 天玛智控 、 中远通 等8股；剩余个股解禁规模则低于10亿元。 （文章来源：北京商报）",
+     "title": "纳斯达克100ETF大成(159513)将于2026年12月07日开市起停牌",
+     "link": "https://finance.eastmoney.com/news/11622,202612063948555377.html",
+     "pubDate": "Sun, 06 Dec 2026 18:55:18 +0800",
+     "summary": "纳斯达克 100ETF大成(159513)将于2026年12月07日开市起停牌，自2026年12月07日10:30起复牌，停牌期间赎回业务照常办理。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "下周32股解禁，合计解禁市值超900亿元"
+     "zh": "纳斯达克100ETF大成(159513)将于2026年12月07日开市起停牌"
     },
     {
      "title": "下周重磅日程：美联储加不加？加多少？",
@@ -2489,6 +2489,14 @@
    "total": 8,
    "items": [
     {
+     "title": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
+     "link": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
+     "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
+     "summary": "Hidden in the Gaia space telescope's incredible new map of the Milky Way are 23 newfound \"dormant\" black holes, including the closest black hole to Earth ever detected.",
+     "source": "Live Science",
+     "zh": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars"
+    },
+    {
      "title": "How many black holes are in the Milky Way?",
      "link": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way",
      "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
@@ -2535,14 +2543,6 @@
      "summary": "Rats and other rodents can't hurl — here's why, and how it might have helped them evolve.",
      "source": "Live Science",
      "zh": "Why can't rodents vomit?"
-    },
-    {
-     "title": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?",
-     "link": "https://www.livescience.com/technology/artificial-intelligence/ais-king-midas-problem-what-happens-when-theres-a-catastrophic-misalignment-between-human-prompts-and-ruthless-artificial-intelligence",
-     "pubDate": "Sat, 05 Dec 2026 09:00:00 +0000",
-     "summary": "In the excerpt from God AI, author Toby Walsh considers the risk of the King Midas problem in artificial intelligence.",
-     "source": "Live Science",
-     "zh": "What happens when there's a 'catastrophic misalignment' between human prompts and ruthless artificial intelligence?"
     },
     {
      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",

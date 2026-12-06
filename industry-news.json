@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 18:51:52",
+ "generated_at": "2026/12/6 19:01:30",
  "recent_days": 7,
  "industries": [
   {
@@ -559,14 +559,6 @@
      "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "How to choose the right perception for mobile robots"
-    },
-    {
-     "title": "The Ups and Downs of Robot Sounds",
-     "link": "https://spectrum.ieee.org/robot-sounds",
-     "pubDate": "Sat, 05 Dec 2026 14:00:01 +0000",
-     "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like ",
-     "source": "IEEE Spectrum 机器人",
-     "zh": "The Ups and Downs of Robot Sounds"
     },
     {
      "title": "Put the right intelligence in the right place",
@@ -1753,6 +1745,14 @@
    "total": 18,
    "items": [
     {
+     "title": "When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure \"policymakers are aware of them\" (New York Times)",
+     "link": "https://www.techmeme.com/261206/p5#a261206p5",
+     "pubDate": "Sun, 06 Dec 2026 05:50:03 -0500",
+     "summary": "New York Times : When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure &ldquo;policymakers are aware of them&rdquo; &nbsp; &mdash;&nbsp; John Ratcliffe, the C.I.A. director, said it was good China's efforts to obtain Nvidia chip",
+     "source": "Techmeme",
+     "zh": "When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure \"policymakers are aware of them\" (New York Times)"
+    },
+    {
      "title": "从台积电手中抢单的最好时机，来了？",
      "link": "https://www.tmtpost.com/8230416.html",
      "pubDate": "Sun, 06 Dec 2026 18:41:06 +0800",
@@ -1767,6 +1767,14 @@
      "summary": "决定这场战争胜负的，从来不在广告里。",
      "source": "钛媒体",
      "zh": "2027年，AI办公广告战才真正打响"
+    },
+    {
+     "title": "国家数据集团：有不法分子假冒国家数据集团名义开发 App、网页等，已向有关部门举报",
+     "link": "https://www.ithome.com/1/037/752.htm",
+     "pubDate": "Sun, 06 Dec 2026 10:37:27 GMT",
+     "summary": "IT之家 12 月 6 日消息，国家数据集团有限公司今日发布严正声明称，近期，国家数据集团有限公司（以下简称“国家数据集团”）接到多名群众反映， 有不法分子假冒国家数据集团名义开发 App、网页等，谎称向国家数据集团移交数据领域业务，或宣称可通过相关 App、网页签到领取积分，兑换礼品 。 为维护社会公众合法权益和公司声誉，现声明如下： 一、国家数据集团从未开发、运营上述 App、网页，亦未授权任何单位或个人以我司名义开展相关活动。 二、网络流传的国家数据集团统一承接业务移交的通知及相关文件、印章等均系伪造，相关活动与国家数据集团无任何关联。 三、请广大群众提高警惕、增强风险防范意识。如发现相",
+     "source": "IT之家",
+     "zh": "国家数据集团：有不法分子假冒国家数据集团名义开发 App、网页等，已向有关部门举报"
     },
     {
      "title": "固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？",
@@ -1857,14 +1865,6 @@
      "zh": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍"
     },
     {
-     "title": "MiniMax 创始人闫俊杰：下一代视频模型，是智能的视觉表达层",
-     "link": "https://www.ithome.com/1/037/719.htm",
-     "pubDate": "Sun, 06 Dec 2026 09:37:08 GMT",
-     "summary": "IT之家 12 月 6 日消息，据证券时报今日报道，MiniMax 伙伴日 12 月 6 日在沪举行。MiniMax 创始人闫俊杰表示，公司的开源视频模型 H3 开放权重仅 4 个月，累计下载量已突破 2 亿次。 下一代视频模型，是智能的视觉表达层 。 他认为，可以将 DiT（Diffusion Transformer）架构想象成一种可视化工具， 能够与语言模型交互 。模型生成能力会越来越强，生成将变得实时、可交互，并对文化娱乐产业产生巨大影响。 IT之家注意到，闫俊杰此前透露，H3 在过去两个月内下载量呈爆发式增长。近 30 天内， 该模型平均下载速度高达约 26 次 / 秒 。在生态建设方",
-     "source": "IT之家",
-     "zh": "MiniMax 创始人闫俊杰：下一代视频模型，是智能的视觉表达层"
-    },
-    {
      "title": "京东方接盘全球第四大电视厂？",
      "link": "https://www.huxiu.com/article/4911314.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 17:31:08 +0800",
@@ -1932,7 +1932,7 @@
      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
      "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
-     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 69 # Comments: 31",
+     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 77 # Comments: 33",
      "source": "Hacker News",
      "zh": "Intel confirms Hyper-Threading flaw in several CPUs"
     },
@@ -1980,17 +1980,9 @@
      "title": "Minisign 2 Is Here",
      "link": "https://00f.net/2026/12/04/minisign2/",
      "pubDate": "Sun, 06 Dec 2026 06:49:14 +0000",
-     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 68 # Comments: 8",
+     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 73 # Comments: 8",
      "source": "Hacker News",
      "zh": "Minisign 2 Is Here"
-    },
-    {
-     "title": "哥伦比亚末端派送妥投率掉到82%，三个人怎么排期才扛得住？",
-     "link": "https://www.baijing.cn/question/639203",
-     "pubDate": "Sun, 06 Dec 2026 06:37:19 +0000",
-     "summary": "波哥大市区发货，最近一个月末端妥投率从91%掉到82%，主要是地址不清和收件人不在家。我们做拉美COD小包，哥伦比亚这条线日均400单，物流团队只有3个人，一个盯国内揽收、一个对墨西哥和智利的头程、一个兼管哥伦比亚末端，每周还要花两天处理客户改地址的WhatsApp。试过换本地派送商、加收件人预确认电话，妥投率只回到85%左右，但人力已经排满。现在纠结是先招人专盯哥伦比亚末端跟进，还是把预算投到地址清洗工具上——按你们经验，这个阶段该先补人还是先上系统？",
-     "source": "白鲸出海",
-     "zh": "哥伦比亚末端派送妥投率掉到82%，三个人怎么排期才扛得住？"
     }
    ]
   },
@@ -2249,6 +2241,54 @@
    "total": 13,
    "items": [
     {
+     "title": "MiniMax闫俊杰：M4只做到了50分",
+     "link": "https://finance.eastmoney.com/news/11362,202612063948554873.html",
+     "pubDate": "Sun, 06 Dec 2026 18:49:52 +0800",
+     "summary": "蓝鲸新闻12月6日讯（记者卢思叶） 12月6日，MiniMax时隔两年举办伙伴日活动，MiniMax创始人、CEO闫俊杰出现在活动上。两年间，MiniMax完成了上市，经历了M3研发受挫，再到新一代模型M4发布，公司的技术路线和战略重心都在发生变化。 今年年中，闫俊杰曾发布一封全员信表示，公司的长期目标是持续推动智能进步，直到实现AGI，在公司实现AGI之前，自己不领取工资。 这次演讲中，他讲述了过去一年如何推动目标落地， MiniMax从模型架构、强化学习、算力基础设施到组织形式进行了多项调整，试图让整个公司围绕模型能力的持续进步运转。 闫俊杰透露，M4的预训练在两个月前就已基本完成，此后公",
+     "source": "东方财富股票",
+     "zh": "MiniMax闫俊杰：M4只做到了50分"
+    },
+    {
+     "title": "寒潮预警升级 北方多地暴雪 中央气象台继续发布四预警",
+     "link": "https://finance.eastmoney.com/news/1350,202612063948554056.html",
+     "pubDate": "Sun, 06 Dec 2026 18:43:16 +0800",
+     "summary": "中央气象台6日18时发布寒潮、强对流、大雾、暴雪预警。 寒潮黄色预警 受强冷空气影响，预计，12月6日20时至12月9日08时，我国中东部大部地区有6～10℃降温，内蒙古中部、东北地区东南部、西北地区东部、华北北部及江淮、江汉、江南大部、华南北部、贵州东部等地降温10～14℃，其中，吉林东部及江西中北部、湖南东部和中南部、贵州东部、广西北部等地部分地区降温14～18℃，局地降温可达18℃以上；12月9日早晨，最低气温0&deg;C线将南压至苏皖北部至湖北中部、湖南西北部一带。 其中，12月6日20时至12月8日20时，内蒙古中部、东北地区东部和南部、西北地区东部、华北北部和南部、黄淮大部、江淮",
+     "source": "东方财富股票",
+     "zh": "寒潮预警升级 北方多地暴雪 中央气象台继续发布四预警"
+    },
+    {
+     "title": "登临科技：稳定价格期结束 超额配股权未行使即失效",
+     "link": "https://finance.eastmoney.com/news/11223,202612063948553148.html",
+     "pubDate": "Sun, 06 Dec 2026 18:42:00 +0800",
+     "summary": "12月6日，登临科技-P（09917）发布公告，宣布全球发售的稳定价格期于2026年12月5日结束。同时，保荐人兼整体协调人在稳定价格期间未行使超额配股权，导致超额配股权于同日失效，因此不会根据超额配股权发行H股。 在稳定价格期间，整体协调人共超额分配61万股H股，约占全球发售初步可供认购发售股份总数的10%。稳定价格期间，H股的市场买入价格介于158港元至229港元，最后一次买入的价格为每股177.9港元。 （文章来源：财中社）",
+     "source": "东方财富股票",
+     "zh": "登临科技：稳定价格期结束 超额配股权未行使即失效"
+    },
+    {
+     "title": "海信家电因会计核算及公司治理不规范被责令改正",
+     "link": "https://finance.eastmoney.com/news/11215,202612063948552942.html",
+     "pubDate": "Sun, 06 Dec 2026 18:42:00 +0800",
+     "summary": "12月6日， 海信家电 （000921/00921）发布公告，近日收到中国证券监督管理委员会青岛监管局出具的《关于 海信家电 （000921）采取责令改正监管措施的决定》。 该决定书指出，公司未规范应收票据的分类，导致相关列报科目错误；与集团财务公司的往来管理不规范，相关风险评估报告不完整；公司治理方面存在年报信息不一致、董事会会议记录不规范等问题。 2026年前三季度， 海信家电 实现收入670.14亿元，归母净利润18.49亿元。 （文章来源：财中社）",
+     "source": "东方财富股票",
+     "zh": "海信家电因会计核算及公司治理不规范被责令改正"
+    },
+    {
+     "title": "美国民主党参议员舒默将不会在2028年寻求连任",
+     "link": "https://finance.eastmoney.com/news/1959,202612063948550742.html",
+     "pubDate": "Sun, 06 Dec 2026 18:40:08 +0800",
+     "summary": "据报道，美国民主党参议员舒默将不会在2028年寻求连任。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国民主党参议员舒默将不会在2028年寻求连任"
+    },
+    {
+     "title": "下周32股解禁，合计解禁市值超900亿元",
+     "link": "https://finance.eastmoney.com/news/11134,202612063948551164.html",
+     "pubDate": "Sun, 06 Dec 2026 18:38:41 +0800",
+     "summary": "北京商报讯 （记者马换换李佳雪）经Wind统计，12月7日—11日这周，A股共有32家公司限售股迎来解禁，合计解禁市值超900亿元。 单只个股解禁市值方面，摩尔线程居首，将有1.86亿股上市流通，解禁市值约为506.72亿元，解禁股份类型为首发原股东限售股份、首发战略配售股份。 百奥赛图 解禁市值次之，约为129.52亿元，解禁数量约为2.02亿股，主要为首发原股东限售股份和首发战略配售股份。经统计，解禁规模在50亿元以上也仅上述两股。 此外，解禁规模在10亿—50亿元之间的则有 电投产融 、 正邦科技 、 天玛智控 、 中远通 等8股；剩余个股解禁规模则低于10亿元。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "下周32股解禁，合计解禁市值超900亿元"
+    },
+    {
      "title": "下周重磅日程：美联储加不加？加多少？",
      "link": "https://wallstreetcn.com/articles/3787359",
      "pubDate": "Sun, 06 Dec 2026 18:38:38 +0800",
@@ -2385,14 +2425,6 @@
      "zh": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk"
     },
     {
-     "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-     "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-     "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
-     "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
-     "source": "CNBC",
-     "zh": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?"
-    },
-    {
      "title": "Could Buffett have thrived in a post-American world?",
      "link": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
      "pubDate": "Sun, 06 Dec 2026 05:01:47 GMT",
@@ -2447,46 +2479,6 @@
      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
      "source": "MarketWatch",
      "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
-    },
-    {
-     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
-     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
-    },
-    {
-     "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
-     "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
-     "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters"
-    },
-    {
-     "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-     "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 19:33:59 GMT",
-     "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
-     "source": "Financial Times",
-     "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
     }
    ]
   },

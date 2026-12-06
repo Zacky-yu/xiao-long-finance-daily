@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 01:32:01",
+ "generated_at": "2026/12/7 01:54:10",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+     "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+     "pubDate": "Sun, 06 Dec 2026 17:29:12 +0000",
+     "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+     "source": "Ars Technica",
+     "zh": "Prime Video drops Vought Rising trailer at CCXP Brazil"
+    },
+    {
      "title": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6&apos;s head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
      "link": "https://www.techmeme.com/261206/p8#a261206p8",
      "pubDate": "Sun, 06 Dec 2026 12:10:01 -0500",
@@ -1762,6 +1770,14 @@ window.INDUSTRY_DATA = {
      "zh": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES"
     },
     {
+     "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+     "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+     "pubDate": "Sun, 06 Dec 2026 16:38:31 +0000",
+     "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Using Kindle Paperwhite first gen (5th gen) in 2026"
+    },
+    {
      "title": "ESA 寻求启动自己的载人航天计划",
      "link": "https://www.solidot.org/story?sid=86091",
      "pubDate": "Mon, 07 Dec 2026 00:38:01 +0800",
@@ -1770,10 +1786,34 @@ window.INDUSTRY_DATA = {
      "zh": "ESA 寻求启动自己的载人航天计划"
     },
     {
+     "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+     "link": "https://cactuscompute.com/blog/mirage",
+     "pubDate": "Sun, 06 Dec 2026 16:35:19 +0000",
+     "summary": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 3 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB"
+    },
+    {
+     "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+     "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+     "pubDate": "Sun, 06 Dec 2026 16:32:32 +0000",
+     "summary": "Article URL: https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326 Comments URL: https://news.ycombinator.com/item?id=50785118 Points: 21 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Project Gutenberg stuck offline after vandal turns book pages into link farm"
+    },
+    {
+     "title": "Designspace Theory",
+     "link": "https://superpolator.com/designspace.html",
+     "pubDate": "Sun, 06 Dec 2026 16:32:03 +0000",
+     "summary": "Article URL: https://superpolator.com/designspace.html Comments URL: https://news.ycombinator.com/item?id=50785114 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Designspace Theory"
+    },
+    {
      "title": "Cracking the cryptogram in a Zürich law firm's window",
      "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
      "pubDate": "Sun, 06 Dec 2026 16:20:37 +0000",
-     "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 66 # Comments: 2",
+     "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 85 # Comments: 3",
      "source": "Hacker News",
      "zh": "Cracking the cryptogram in a Zürich law firm's window"
     },
@@ -1808,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 直接说答案。 这个潜规则是，人记不住过程，只会记得高光和结尾。 我们在学校里学到的，是累加和平均。每一道题算分，每一次作业算分，最后加总求平均，努力一分，就多一分。这套规则很公平，也让我们误以为，成年后的世界也是这么运转的。 但真实世界的结算方式，其实要残酷得多，也简单得多。 无论是别人评价你，还是你评价一段关系、一份工作、甚至自己的一年，大脑几乎都不会，把每一天的表现加起来取平均。它只看两个时刻：最强烈的那一刻，和最后的那一刻。 中间那些日复一日、平稳的付出，占比是最大的。但在最终的分数里，它们几乎没有权重。 听起",
      "source": "虎嗅",
      "zh": "一个足以改变你人生的人性潜规则"
-    },
-    {
-     "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-     "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-     "pubDate": "Sun, 06 Dec 2026 16:04:41 +0000",
-     "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 275 # Comments: 45",
-     "source": "Hacker News",
-     "zh": "Tencent solves 65 unsolved math problems with open-weight models and traces"
     },
     {
      "title": "今日大雪：雪纷飞，仲冬始",
@@ -1890,30 +1922,6 @@ window.INDUSTRY_DATA = {
      "zh": "Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门"
     },
     {
-     "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-     "link": "https://twitter.com/ns123abc/status/2128911006709457268",
-     "pubDate": "Sun, 06 Dec 2026 14:46:23 +0000",
-     "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 146 # Comments: 69",
-     "source": "Hacker News",
-     "zh": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY"
-    },
-    {
-     "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-     "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-     "pubDate": "Sun, 06 Dec 2026 14:28:54 +0000",
-     "summary": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 62 # Comments: 30",
-     "source": "Hacker News",
-     "zh": "Mt. Gox still hasn't finished paying creditors, 12 years on"
-    },
-    {
-     "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
-     "link": "https://rootbar.app/",
-     "pubDate": "Sun, 06 Dec 2026 14:23:59 +0000",
-     "summary": "Article URL: https://rootbar.app/ Comments URL: https://news.ycombinator.com/item?id=50784033 Points: 17 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project"
-    },
-    {
      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
      "pubDate": "Sun, 06 Dec 2026 12:15:42 +0000",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "本次辽宁71家样本中，AAA企业0家、AA企业1家、A企业12家，A及以上共13家，占18.3%%；BBB、BB、B合计42家，占59.2%%；CCC及以下共16家，占22.5%%。总体评级以BB、B和BBB等中间档位为主，说明辽宁上市公司整体表现仍有较大的内部差异，产业基础并未自动转化为企业层面的高评级。",
      "source": "钛媒体",
      "zh": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？"
-    },
-    {
-     "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
-     "link": "https://www.tmtpost.com/8230831.html",
-     "pubDate": "Sun, 06 Dec 2026 18:55:15 +0800",
-     "summary": "综合三个层级的排名，行业中位数PE（整体法）是暴露行业困境的诚实标尺，层级偏离度则把\"谁被高估、谁被低估\"转化为可按图索骥的结构化坐标；在剔除亏损干扰后，A股估值呈现清晰的\"成长溢价集中于硬科技军工、价值折价留给红利与地产链\"的定价梯度。",
-     "source": "钛媒体",
-     "zh": "从行业分类与层级偏离度视角，看A股行业市盈率梯队"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to schedule a text on your iPhone using the send later feature",
+     "link": "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/",
+     "pubDate": "Sun, 06 Dec 2026 17:45:00 +0000",
+     "summary": "As long as both you and the recipient are on iPhones, you can queue a text up 14 days ahead of time. You can even edit or cancel it as you please.",
+     "source": "Engadget",
+     "zh": "How to schedule a text on your iPhone using the send later feature"
+    },
+    {
+     "title": "Which Windows laptop is most similar to the MacBook Pro?",
+     "link": "https://www.engadget.com/2334027/which-windows-laptop-similar-to-macbook-pro/",
+     "pubDate": "Sun, 06 Dec 2026 17:30:00 +0000",
+     "summary": "This Windows machine can go toe-to-toe with Apple's latest MBP when it comes to display quality and battery life, but still lags in one key aspect.",
+     "source": "Engadget",
+     "zh": "Which Windows laptop is most similar to the MacBook Pro?"
+    },
     {
      "title": "The pros and cons of buying a larger TV",
      "link": "https://www.engadget.com/2333880/pros-cons-buying-larger-tv/",
@@ -2024,22 +2040,6 @@ window.INDUSTRY_DATA = {
      "summary": "If you're the type who knows what an Arduino board is, the power supply in that PC you're about to dismantle could be part of your next project.",
      "source": "Engadget",
      "zh": "Don't throw out your old PC power supply — do this instead"
-    },
-    {
-     "title": "3 easy smart home gadget upgrades you can set up in one day",
-     "link": "https://www.engadget.com/2333741/smart-home-gadget-upgrades-setup-in-one-day/",
-     "pubDate": "Sun, 06 Dec 2026 16:30:00 +0000",
-     "summary": "These quick and relatively painless house upgrades can make a big difference when it comes to convenience and safety.",
-     "source": "Engadget",
-     "zh": "3 easy smart home gadget upgrades you can set up in one day"
-    },
-    {
-     "title": "Watch China's Tianwen-2 space probe pluck a sample from the surface of an asteroid",
-     "link": "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/",
-     "pubDate": "Sun, 06 Dec 2026 16:20:16 +0000",
-     "summary": "China has become the third country to pull off this kind of feat.",
-     "source": "Engadget",
-     "zh": "Watch China's Tianwen-2 space probe pluck a sample from the surface of an asteroid"
     },
     {
      "title": "Reader photos of the year mini-challenge begins: Show us your best shot from 2026",
@@ -2242,6 +2242,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Saylor says bitcoin's 'existing cryptography remains secure'",
+     "link": "https://seekingalpha.com/news/4679794-saylor-says-bitcoins-existing-cryptography-remains-secure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 12:40:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Saylor says bitcoin's 'existing cryptography remains secure'"
+    },
+    {
+     "title": "巴菲特的“勇气”",
+     "link": "https://finance.eastmoney.com/news/11383,202612073948622335.html",
+     "pubDate": "Mon, 07 Dec 2026 01:39:02 +0800",
+     "summary": "◎李良记者王彭 1963年 ，在“色拉油丑闻”刚开始发酵时，沃伦·巴菲特以每股60美元到65美元的价格陆续买入约 9.2万股 美国运通 。 他没有想到的是，此后数年里，他会经历自己投资生涯中的“至暗时刻”。 当该丑闻全面爆发，市场情绪瞬间“失控”：在“小作文”里， 美国运通 将遭遇接近其总市值的巨额索赔，濒临破产。于是，其股价一路狂泻，距离巴菲特初始买入价格，几近腰斩。但巴菲特的选择是：在1964年，以每股35美元到42美元的价格大举加仓约 22.3万股 。 后世的笔墨，着重于渲染这是一次“价值投资”的经典案例：在1967年，巴菲特以92美元的价格将这笔股票全部卖出，获利约 2000万美元 ，",
+     "source": "东方财富股票",
+     "zh": "巴菲特的“勇气”"
+    },
+    {
+     "title": "埃森科特考虑申请延长组阁期限",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948620150.html",
+     "pubDate": "Mon, 07 Dec 2026 01:33:27 +0800",
+     "summary": "据以色列方面6日消息，以色列正直党领导人埃森科特正考虑申请延长其组建政府的授权期限，该授权当天到期。 消息称，由于与极端正统派犹太教政党的分歧尚未解决，以及正直党内部反对在兵役征召问题上做出让步，埃森科特推迟了向总统报告组阁进展的时间，正考虑申请延长组建政府的授权期限。 以方消息称，埃森科特本不希望组阁延期，他认为宣布完成组阁将为他与极端正统派犹太教政党的谈判增加筹码。此外，他也担心延期会给看守政府总理内塔尼亚胡更多时间向其所在阵营的成员施压，并可能采取对伊朗发动军事打击等行动，从而阻挠新政府的组建。 此前，以色列团结党6名议员已同意加入正直党，使正直党在议会中的席位增至27席，与内塔尼亚胡领",
+     "source": "东方财富股票",
+     "zh": "埃森科特考虑申请延长组阁期限"
+    },
+    {
+     "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+     "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 17:32:00 GMT",
+     "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+     "source": "MarketWatch",
+     "zh": "Don’t sleep on the stock market today. Trading will go on for 23 hours."
+    },
+    {
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 17:30:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
+    },
+    {
+     "title": "英国皇家空军将面向乌克兰飞行员开展直升机飞行相关培训",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948619046.html",
+     "pubDate": "Mon, 07 Dec 2026 01:25:33 +0800",
+     "summary": "英国皇家空军将面向乌克兰飞行员开展直升机飞行相关培训。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "英国皇家空军将面向乌克兰飞行员开展直升机飞行相关培训"
+    },
+    {
+     "title": "泽连斯基与英国国防大臣会谈，寻求加强乌克兰防空",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948618984.html",
+     "pubDate": "Mon, 07 Dec 2026 01:23:33 +0800",
+     "summary": "乌克兰总统泽连斯基表示，他与英国国防大臣讨论了如何协调伙伴国加强乌克兰防空。泽连斯基指责俄方袭击乌克兰能源设施、住宅、学校、幼儿园和 医院 ，并称英国愿与乌方合作，尽快寻找乌克兰所需的反弹道导弹防御系统。双方还讨论了拟于今年年底前签署的 无人机 协议，以及在导弹项目上的联合研发。会谈也涉及外交努力和为乌克兰提供可靠安全保障的不同方案。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "泽连斯基与英国国防大臣会谈，寻求加强乌克兰防空"
+    },
+    {
      "title": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
      "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
      "pubDate": "Sun, 06 Dec 2026 17:21:36 GMT",
@@ -2264,46 +2320,6 @@ window.INDUSTRY_DATA = {
      "summary": "冈比亚独立选举委员会6日公布的总统选举结果显示，现任总统阿达马·巴罗赢得连任。 （文章来源：新华社）",
      "source": "东方财富股票",
      "zh": "冈比亚总统巴罗赢得连任"
-    },
-    {
-     "title": "伊朗捕获一架MQM-170型无人机",
-     "link": "https://finance.eastmoney.com/news/11790,202612073948617413.html",
-     "pubDate": "Mon, 07 Dec 2026 01:12:21 +0800",
-     "summary": "伊朗伊斯兰革命卫队海军当地时间6日晚表示，当天下午，一架隶属于美军的MQM-170型侦察 无人机 在侵犯伊朗领空，进入格什姆岛以南的海域后，被伊朗伊斯兰革命卫队海军通过精准、及时的行动成功控制，并完好无损地降落在地面。声明表示，这是伊朗伊斯兰革命卫队捕获的第5架MQM-170型 无人机 ，也是卫队在霍尔木兹海峡地区累计捕获的第10架完好无损的美军 无人机 。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "伊朗捕获一架MQM-170型无人机"
-    },
-    {
-     "title": "伊朗革命卫队：拥有先进设备和昂贵技术并不能为其在面对伊朗的防御能力和电子战时提供保护",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948615365.html",
-     "pubDate": "Mon, 07 Dec 2026 01:07:07 +0800",
-     "summary": "伊朗革命卫队：美国军方应该意识到，拥有先进设备和昂贵技术并不能为其在面对伊朗的防御能力和 电子 战时提供保护。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗革命卫队：拥有先进设备和昂贵技术并不能为其在面对伊朗的防御能力和电子战时提供保护"
-    },
-    {
-     "title": "沙特民防部门称利雅得一办公楼遭胡塞武装无人机袭击",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948614067.html",
-     "pubDate": "Mon, 07 Dec 2026 01:06:25 +0800",
-     "summary": "当地时间12月6日晚，沙特民防部门发言人表示，沙特首都利雅得一栋办公楼当天遭也门胡塞武装发射的一架 无人机 袭击，财产损失有限，无人受伤。 此前，也门胡塞武装曾点名威胁袭击利雅得的费萨利亚塔。当地时间5日傍晚，胡塞武装称，如果沙特对也门首都萨那实施打击，该组织将袭击费萨利亚塔和沙特阿美石油公司在利雅得的办公地点。 费萨利亚塔于2000年建成，高267米，是利雅得的标志性建筑之一。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "沙特民防部门称利雅得一办公楼遭胡塞武装无人机袭击"
-    },
-    {
-     "title": "挪威难民委员会秘书长：加沙的人道主义状况令人震惊，该地区面临救援受阻和资金短缺的问题",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948614226.html",
-     "pubDate": "Mon, 07 Dec 2026 01:05:07 +0800",
-     "summary": "挪威难民委员会秘书长：加沙的人道主义状况令人震惊，该地区面临救援受阻和资金短缺的问题。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "挪威难民委员会秘书长：加沙的人道主义状况令人震惊，该地区面临救援受阻和资金短缺的问题"
-    },
-    {
-     "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-     "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 17:00:00 GMT",
-     "summary": "MarketWatch looks behind the curtain of what overnight trading already looks like for individual investors",
-     "source": "MarketWatch",
-     "zh": "Don’t sleep on the stock market today. Trading will go on for 23 hours."
     },
     {
      "title": "Howard Marks: Buffett’s lasting lesson for investors is the discipline to wait",
@@ -2378,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
     },
     {
-     "title": "AI hiring boom rewards experience as entry-level opportunities shrink",
-     "link": "https://seekingalpha.com/news/4679789-ai-hiring-boom-rewards-experience-as-entry-level-opportunities-shrink?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 10:58:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AI hiring boom rewards experience as entry-level opportunities shrink"
-    },
-    {
      "title": "StanChart suffers digital outage while upgrading security systems",
      "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
      "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
@@ -2434,22 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "“吸金”超百亿后 脑机接口拼什么？"
     },
     {
-     "title": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报",
-     "link": "http://www.eeo.com.cn/2026/1206/1115900.shtml",
-     "pubDate": "Sun, 06 Dec 2026 21:26:14 +0800",
-     "summary": "本文来源：时代财经 12 月 6 日晚，国家数据集团有限公司通过官微发布严正声明，公司近期接到群众举报，有不法分子冒用公司名义开发 APP、网页，谎称数据业务移交，宣称签到领积分兑换礼品。 公司表示，从未开发、运营上述 APP 与网页，也未授权任何主体开展相关活动；网传业务移交通知、文件、印章均系伪造。公司已向有关部门举报，并保留追责权利，提醒公众谨防受骗，信息以其官方账号为准。 国家数据集团...",
-     "source": "经济观察网",
-     "zh": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报"
-    },
-    {
-     "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-     "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 13:00:00 GMT",
-     "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
-     "source": "MarketWatch",
-     "zh": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom"
-    },
-    {
      "title": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付",
      "link": "https://finance.eastmoney.com/news/1345,202612063948564634.html",
      "pubDate": "Sun, 06 Dec 2026 19:39:08 +0800",
@@ -2466,20 +2458,28 @@ window.INDUSTRY_DATA = {
      "zh": "12月6日晚间沪深上市公司重大事项公告最新快递"
     },
     {
-     "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
-     "link": "http://www.eeo.com.cn/2026/1206/1115886.shtml",
-     "pubDate": "Sun, 06 Dec 2026 19:26:14 +0800",
-     "summary": "本文来源：时代财经 12月6日下午，MiniMax创始人、CEO闫俊杰在伙伴日活动上公开复盘，国产大模型近期迭代速度不及海外，首要原因是国内基础模型不够大；其次，在强化学习（RL）环节上，没有海外做得好。 所谓模型不够“大”，指基座大模型预训练阶段，不具备足够参数量、足够高质量数据支撑的大基座。而强化学习，就是俗称的“调教”模型，让其成特定领域的专家大模型。 闫俊杰还主动对自家过往产品“开刀”...",
-     "source": "经济观察网",
-     "zh": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大"
-    },
-    {
      "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
      "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
      "pubDate": "Sun, 06 Dec 2026 11:12:24 GMT",
      "summary": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
      "source": "Financial Times",
      "zh": "Trump is running out of time in Iran as Democrats vow to defund his war"
+    },
+    {
+     "title": "下周重磅日程：美联储加不加？加多少？",
+     "link": "https://wallstreetcn.com/articles/3787359",
+     "pubDate": "Sun, 06 Dec 2026 18:38:38 +0800",
+     "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨款12月11日到期，两党谈判卡在伊朗军事行动条款，若未续期，12月12日起部分机构停摆，将打断12月非农与明年1月CPI的发布节奏。 最后是产业与黄仁勋。 下周一，美股将进入“23小时交易”的时代。美",
+     "source": "华尔街见闻",
+     "zh": "下周重磅日程：美联储加不加？加多少？"
+    },
+    {
+     "title": "法拉第未来收到纳斯达克摘牌决定 拟申请听证",
+     "link": "https://stock.eastmoney.com/news/11228,202612063948557165.html",
+     "pubDate": "Sun, 06 Dec 2026 18:31:40 +0800",
+     "summary": "法拉第未来 （NASDAQ:FFAI）宣布，公司已收到 纳斯达克 工作人员的认定函，被告知公司已不再满足 纳斯达克 上市规则第5550(a)(2)条的持续上市要求，该规则要求上市证券须维持每股最低买盘价不低于1美元。 法拉第未来 表示，公司计划及时向 纳斯达克 听证小组请求听证，对决定提出上诉，并采取其他积极的补救措施，以保持其持续上市地位。 11月30日， 法拉第未来 收到纳斯达克通知函，被告知其股票在10月15日至11月27日期间，连续30个交易日收盘买入价低于1美元，不符合纳斯达克持续上市要求。 值得注意的是，法拉第未来今年7月24日已经实施了150股合并为1股的反向拆股，因此此次不再享",
+     "source": "东方财富资讯",
+     "zh": "法拉第未来收到纳斯达克摘牌决定 拟申请听证"
     }
    ]
   },

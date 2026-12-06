@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 23:55:25",
+ "generated_at": "2026/12/7 00:11:59",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "CEO Interview with Niroj Sri of Helppli",
+     "link": "https://semiwiki.com/ceo-interviews/376916-ceo-interview-with-niroj-sri-of-helppli/",
+     "pubDate": "Sun, 06 Dec 2026 16:00:28 +0000",
+     "summary": "Niroj Sri is the CEO of Helppli, which ranked number 23 on the AFR’s 2026 Fast Starters list. Its HelppliX platform builds AI agents and growth tools for businesses in Australia, New Zealand and the US. He previously founded and exited childcare technology company KinderM8, and began his career in s",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Niroj Sri of Helppli"
+    },
+    {
      "title": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/",
      "pubDate": "Sun, 06 Dec 2026 14:00:26 +0000",
@@ -487,14 +495,6 @@
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
-    },
-    {
-     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
-     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
-     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
-     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
-     "source": "SemiWiki",
-     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
     }
    ]
   },
@@ -841,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+     "link": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+     "pubDate": "Sun, 06 Dec 2026 10:00:00 -0600",
+     "summary": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations on trade through the waterway were initially expected to encourage companies to ",
+     "source": "OilPrice",
+     "zh": "How the Iran War Is Permanently Reshaping Global Energy Markets"
+    },
+    {
      "title": "A Working Hydrogen Station Drew Zero Bids. Germany’s Hydrogen Truck Exit Has a Disposal Problem",
      "link": "https://cleantechnica.com/2026/12/06/hydrogen-station-zero-bids-germany-disposal/",
      "pubDate": "Sun, 06 Dec 2026 15:05:44 +0000",
@@ -854,7 +862,7 @@
      "pubDate": "Sun, 06 Dec 2026 06:10:41 -0500",
      "summary": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
      "source": "Utility Dive",
-     "zh": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today"
+     "zh": "[播客] 电网弹性交流：有关公用事业当今挑战的对话"
     },
     {
      "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
@@ -985,14 +993,6 @@
      "zh": "French-Irish interconnector reaches milestone as converter station goes online"
     },
     {
-     "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
-     "link": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
-     "pubDate": "Fri, 04 Dec 2026 17:00:00 -0600",
-     "summary": "The production of lithium underpins the entire clean energy transition. The ‘white gold’ is essential in a wide range of clean energy tech components, but most critically is an essential ingredient in the batteries that are enabling the advance of electrification at a global scale. Lithium-ion batte",
-     "source": "OilPrice",
-     "zh": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types"
-    },
-    {
      "title": "Trump signed the permitting bill into law. Here’s what’s next.",
      "link": "https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation",
      "pubDate": "Fri, 04 Dec 2026 12:31:00 -0500",
@@ -1110,7 +1110,7 @@
      "pubDate": "Fri, 04 Dec 2026 19:03:05 +0000",
      "summary": "The Food and Drug Administration plans to strengthen oversight and quality control standards for mRNA vaccines and other new technologies, the agency said in a statement released this week. The Wednesday",
      "source": "Endpoints News",
-     "zh": "FDA plans to revisit oversight, standards for mRNA vaccines"
+     "zh": "FDA 计划重新审视 mRNA 疫苗的监管和标准"
     },
     {
      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
@@ -1294,7 +1294,7 @@
      "pubDate": "Sun, 06 Dec 2026 15:00:00 +0000",
      "summary": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
      "source": "Space.com",
-     "zh": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew"
+     "zh": "《星际迷航 6：未被发现的国度》35 岁了：这个冷战寓言对于企业号船员来说是一次合适的送别"
     },
     {
      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
@@ -1430,7 +1430,7 @@
      "pubDate": "Fri, 04 Dec 2026 08:00:00 +0000",
      "summary": "The first petrol stations started popping up a decade or two after the invention of petrol-powered cars. For satellites, this milestone is taking a lot longer. But fear not—ESA working to fix that. The post Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots appeared first o",
      "source": "Payload",
-     "zh": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots"
+     "zh": "独家：欧空局利用 Orbit Fab 和 DeltaVision 来研究轨道加油站"
     },
     {
      "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
@@ -1486,7 +1486,7 @@
      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
      "summary": "AI can do a lot these days, from building a shopping list to designing a super low cost Hall-effect thruster for your satellite. The post Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse appeared first on Payload .",
      "source": "Payload",
-     "zh": "Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse"
+     "zh": "独家：VXB的AI平台用于设计Eclipse的关键组件"
     },
     {
      "title": "Signals, Trends, and Details in the Senate’s FY27 Space Force Budget Proposal",
@@ -1630,7 +1630,7 @@
      "pubDate": "Sat, 05 Dec 2026 11:25:22 +0530",
      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on th",
      "source": "The Hacker News",
-     "zh": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
+     "zh": "商业 iPhone 间谍软件 UltraMob 在 Apple App Store 上六个月未被检测到"
     },
     {
      "title": "G.SKILL website hacked to distribute malware in software downloads",
@@ -1646,7 +1646,7 @@
      "pubDate": "Fri, 04 Dec 2026 20:39:25 GMT",
      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
      "source": "Dark Reading",
-     "zh": "Millions of PLCs At Risk From 40 New CODESYS Bugs"
+     "zh": "数百万 PLC 面临 40 个新 CODESYS 漏洞的威胁"
     },
     {
      "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
@@ -1654,7 +1654,7 @@
      "pubDate": "Fri, 04 Dec 2026 18:59:17 GMT",
      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
      "source": "Dark Reading",
-     "zh": "How Frontier Models Change Everything & Nothing About Cybersecurity"
+     "zh": "前沿模型如何改变网络安全的一切"
     },
     {
      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
@@ -1710,7 +1710,7 @@
      "pubDate": "Fri, 04 Dec 2026 11:50:11 +0000",
      "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "DoorDash User Information Compromised in AI-Assisted Attack"
+     "zh": "DoorDash 用户信息在人工智能辅助攻击中受损"
     },
     {
      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
@@ -1718,7 +1718,7 @@
      "pubDate": "Fri, 04 Dec 2026 11:34:01 +0000",
      "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Acquia Data Breach Puts Customer Credentials at Risk"
+     "zh": "Acquia 数据泄露使客户凭证面临风险"
     },
     {
      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
@@ -1744,6 +1744,30 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "一个足以改变你人生的人性潜规则",
+     "link": "https://www.huxiu.com/article/4911348.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 00:06:53 +0800",
+     "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 直接说答案。 这个潜规则是，人记不住过程，只会记得高光和结尾。 我们在学校里学到的，是累加和平均。每一道题算分，每一次作业算分，最后加总求平均，努力一分，就多一分。这套规则很公平，也让我们误以为，成年后的世界也是这么运转的。 但真实世界的结算方式，其实要残酷得多，也简单得多。 无论是别人评价你，还是你评价一段关系、一份工作、甚至自己的一年，大脑几乎都不会，把每一天的表现加起来取平均。它只看两个时刻：最强烈的那一刻，和最后的那一刻。 中间那些日复一日、平稳的付出，占比是最大的。但在最终的分数里，它们几乎没有权重。 听起",
+     "source": "虎嗅",
+     "zh": "一个足以改变你人生的人性潜规则"
+    },
+    {
+     "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+     "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+     "pubDate": "Sun, 06 Dec 2026 16:00:00 +0000",
+     "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+     "source": "TechCrunch",
+     "zh": "Done obsessing over Spotify Wrapped? Meet the copycats"
+    },
+    {
+     "title": "Linux 5.x 系列内核终止支持",
+     "link": "https://www.solidot.org/story?sid=86089",
+     "pubDate": "Sun, 06 Dec 2026 23:46:29 +0800",
+     "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS",
+     "source": "Solidot",
+     "zh": "Linux 5.x 系列内核终止支持"
+    },
     {
      "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
      "link": "https://www.ithome.com/1/037/793.htm",
@@ -1796,79 +1820,47 @@
      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
      "link": "https://twitter.com/ns123abc/status/2128911006709457268",
      "pubDate": "Sun, 06 Dec 2026 14:46:23 +0000",
-     "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 26 # Comments: 6",
+     "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 47 # Comments: 23",
      "source": "Hacker News",
      "zh": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY"
+    },
+    {
+     "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+     "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+     "pubDate": "Sun, 06 Dec 2026 14:28:54 +0000",
+     "summary": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 7 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Mt. Gox still hasn't finished paying creditors, 12 years on"
     },
     {
      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
      "link": "https://rootbar.app/",
      "pubDate": "Sun, 06 Dec 2026 14:23:59 +0000",
-     "summary": "Article URL: https://rootbar.app/ Comments URL: https://news.ycombinator.com/item?id=50784033 Points: 6 # Comments: 2",
+     "summary": "Article URL: https://rootbar.app/ Comments URL: https://news.ycombinator.com/item?id=50784033 Points: 8 # Comments: 3",
      "source": "Hacker News",
      "zh": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project"
-    },
-    {
-     "title": "编辑部折戟优衣库，时尚圈翻车舆论场",
-     "link": "https://www.huxiu.com/article/4911346.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 22:23:18 +0800",
-     "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包 谁说时尚圈没声量了，扑两个大的给你看。 最开始，是时尚龙头杂志VOGUE中国版的总监刘先生带领五名编辑，在上海优衣库全球旗舰店搞了一场“基础款叠穿挑战”，本意是示范平价单品如何穿出时髦感，结果集体扑街，给全体网友贡献了好久的乐子。 淬了毒的评论一条接一条：“像赶飞机行李超重，把能穿的全穿身上了”、“优衣库门口的假人模特都比他们强”、“打破了我对时尚编辑就是会穿的偏见”…… 大家还没笑完，第二条热搜横空出世，VOGUE的编辑“辣堡”在网上挂找实习的大学生，说自己在“扶贫”。 这名北京高校的大三学生，因为找不到VOGUE的招聘渠道，写了一封",
-     "source": "虎嗅",
-     "zh": "编辑部折戟优衣库，时尚圈翻车舆论场"
-    },
-    {
-     "title": "不要在获得一点权力之后，变成自己曾经讨厌的人",
-     "link": "https://www.huxiu.com/article/4911341.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 21:43:25 +0800",
-     "summary": "本文来自微信公众号： 赵先生的事务所 ，作者：赵智功 时尚编辑通过自媒体挂大学生求职邮件，并配文“扶贫中”嘲讽。 仅仅以上炸裂的信息组合在一起，任何文学渲染都不需要，就已经强度拉满，令人窒息了。 大致介绍一下事件： 2026年12月4日，VOGUE中国版编辑“辣堡”将一名大三学生的求职求助邮件公开发布到社交平台，配文“扶贫中”，因信息脱敏不完整导致当事人隐私泄露，事件快速冲上热搜引发全网声讨。 01 当求职变成了「被扶贫」：年轻人为什么不再接受那套精英（装的）说教？ VOGUE中国版编辑“changelababy辣堡”将双方的私人邮件公开到社交平台，并在自己的回复截图上配文：「扶贫中」。 一种",
-     "source": "虎嗅",
-     "zh": "不要在获得一点权力之后，变成自己曾经讨厌的人"
     },
     {
      "title": "LLM UI Smells and How to Avoid Them",
      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
      "pubDate": "Sun, 06 Dec 2026 13:36:11 +0000",
-     "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 159 # Comments: 80",
+     "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 176 # Comments: 93",
      "source": "Hacker News",
-     "zh": "LLM UI Smells and How to Avoid Them"
-    },
-    {
-     "title": "黄仁勋：什么是真正的聪明？AI 时代的聪明人是什么样子？",
-     "link": "https://www.huxiu.com/article/4911338.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 21:17:09 +0800",
-     "summary": "本文来自微信公众号： 领导者管理笔记 ，作者：张三峯，原文标题：《黄仁勋 ：什么是真正的聪明？AI 时代的聪明人是什么样子？》 当「会解题」变成一种商品，真正稀缺的，是在问题冒头之前就看见它的人。 主持人抛过来一个很轻的问题：你这辈子见过最聪明的人是谁？黄仁勋没有点任何一个名字。他说，这个问题他没法直接回答——因为大多数人嘴里那个「聪明」，已经不太够用了。 这段对话出自播客《A Bit Personal》第一季第一集，主持人是乔迪·谢尔顿，今年一月上架。它在中文互联网上被转了很多轮，也被加了很多料。我先把采访本身核了一遍，再跟你聊它到底说了什么、哪几句是黄仁勋的原话、哪几句是转的人自己补上的。",
-     "source": "虎嗅",
-     "zh": "黄仁勋：什么是真正的聪明？AI 时代的聪明人是什么样子？"
-    },
-    {
-     "title": "AI退潮，谁在裸泳？",
-     "link": "https://www.huxiu.com/article/4911337.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 21:00:00 +0800",
-     "summary": "本文来自微信公众号： 思想钢印 ，作者：思想钢印，原文标题：《AI退潮，谁在裸泳？是这一类\"产能出租型\"的公司》，头图来自：AI生成 一、资本开支拐点已定 AI的需求是非线性增长的，不可预测，但AI的资本开支控制在几大云厂商手里，又受华尔街的影响，反而更明确。 摩根士丹利预计四大云厂数据中心的资本开支增速，会从2027年的约60%骤降到2028年的约12%；摩根大通预计2027年末到2028年初会出现&ldquo;资本开支展望基本持平&rdquo;的拐点。 周期的大局已定，对A股的AI硬件标的尤其不利，甚至超过美股。 因为美股卖铲子的人有定价权，而A股这一轮的主角，至少有一半直接替上面的科技巨",
-     "source": "虎嗅",
-     "zh": "AI退潮，谁在裸泳？"
+     "zh": "LLM UI 气味以及如何避免它们"
     },
     {
      "title": "An Antikythera Field Trip",
      "link": "https://analogue.press/p/an-antikythera-field-trip",
      "pubDate": "Sun, 06 Dec 2026 12:57:20 +0000",
-     "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 22 # Comments: 3",
+     "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 28 # Comments: 5",
      "source": "Hacker News",
      "zh": "An Antikythera Field Trip"
-    },
-    {
-     "title": "珠海航展三十年：慌啥子嘛，慢慢来",
-     "link": "https://www.huxiu.com/article/4911335.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 20:44:23 +0800",
-     "summary": "本文来自微信公众号： 新潮沉思录 ，作者：潮思 我们不必留恋所谓过去的好时光，那个时候生活充满艰难危险和迷惘；我们也不必为今天的时代过分沮丧，因为今天，也总有一天会被人们称作是——过去的好时光。 ——刘慈欣，2000年 2026年12月7日至13日，第十六届中国国际航空航天博览会将在珠海金湾举行。从1996年11月5日首届航展开幕算起，南中国海岸边的轰鸣声，已经响彻了整整三十年。从1996年的歼-7MG，到今天的歼-20A、歼-35A和无人战斗机，三十年时间，国产战斗机完成了从二代到四代半、五代的跨越，技术迭代的速度令世界瞩目。 站在三十周年的节点回望，最触动人心的往往不是最尖端的新锐机型，而",
-     "source": "虎嗅",
-     "zh": "珠海航展三十年：慌啥子嘛，慢慢来"
     },
     {
      "title": "Local models are good enough now",
      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
      "pubDate": "Sun, 06 Dec 2026 12:32:50 +0000",
-     "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 198 # Comments: 121",
+     "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 221 # Comments: 149",
      "source": "Hacker News",
      "zh": "Local models are good enough now"
     },
@@ -1879,14 +1871,6 @@
      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
      "source": "Ars Technica",
      "zh": "Steam's canceled Next Fest leaves indie developers scrambling to survive"
-    },
-    {
-     "title": "月亮被撞飞了一块？中国探测器飞了10亿公里，刚刚把它抓住了",
-     "link": "https://www.huxiu.com/article/4911333.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 20:09:29 +0800",
-     "summary": "本文来自微信公众号： 果壳 ，作者：Steed，原文标题：《月亮被撞飞了一块？中国探测器飞了10亿公里，刚刚把它抓住了！》 2026年12月5日，中国探测器天问二号轻轻碰了一下小行星2016 HO₃的表面，带走一点碎石，随即抬身离开。这是中国第一次从小行星上采到样品。 这颗小行星只有几十米长，比一栋居民楼大不了多少，是人类迄今采过样的最小天体。为了碰它这一下，天问二号飞了约10亿千米，到了跟前又转悠了小半年才下手。 它值得这么大费周章，因为它可能是月亮被撞飞的一块碎片。科学家为此争了好几年，谁也说服不了谁，能拍板的证据就在刚采到的这点碎石里。 天问二号探测器的等比例模型，出现在今年的珠海航展上",
-     "source": "虎嗅",
-     "zh": "月亮被撞飞了一块？中国探测器飞了10亿公里，刚刚把它抓住了"
     },
     {
      "title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup&apos;s entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
@@ -1974,7 +1958,7 @@
      "pubDate": "Sun, 06 Dec 2026 05:50:03 -0500",
      "summary": "New York Times : When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure &ldquo;policymakers are aware of them&rdquo; &nbsp; &mdash;&nbsp; John Ratcliffe, the C.I.A. director, said it was good China's efforts to obtain Nvidia chip",
      "source": "Techmeme",
-     "zh": "When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure \"policymakers are aware of them\" (New York Times)"
+     "zh": "当被问及爱丽丝·黄时，中央情报局局长约翰·拉特克利夫表示，该机构发现了国家安全问题，并确保“政策制定者意识到这些问题”（纽约时报）"
     },
     {
      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
@@ -1983,6 +1967,22 @@
      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
      "source": "WIRED",
      "zh": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed"
+    },
+    {
+     "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+     "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+     "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
+     "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+     "source": "WIRED",
+     "zh": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond"
+    },
+    {
+     "title": "Temu德国站要求提交包装法注册号，LUCID注册卡在审核，回款周期会被拖多久？",
+     "link": "https://www.baijing.cn/question/639210",
+     "pubDate": "Sun, 06 Dec 2026 08:57:52 +0000",
+     "summary": "上周Temu德国站后台弹通知，要求限期提交LUCID包装法注册号，否则相关SKU下架。我们做的是厨房小家电，欧洲区月销约40万欧元，团队12人，德国占一半。已在LUCID提交注册，但审核卡在经销商授权那一步，半个月没动静。现在两难：继续等审核，还是先找德国本地包装回收公司签合约拿号？更担心的是，如果SKU被下架、履约时效从原来的5天掉到10天以上，Temu的回款周期会不会从T+7拉长到T+14甚至更久？有同行在德国站走过这个流程的，从提交到拿到号实际花了多久，期间资金压了多少？",
+     "source": "白鲸出海",
+     "zh": "Temu德国站要求提交包装法注册号，LUCID注册卡在审核，回款周期会被拖多久？"
     }
    ]
   },
@@ -1992,6 +1992,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "You can keep your private pictures hidden with Google Photos' Locked Folder",
+     "link": "https://www.engadget.com/2333688/hide-private-pictures-with-google-photos-locked-folder/",
+     "pubDate": "Sun, 06 Dec 2026 16:00:00 +0000",
+     "summary": "This folder is protected by your phone's login passcode or Google password.",
+     "source": "Engadget",
+     "zh": "You can keep your private pictures hidden with Google Photos' Locked Folder"
+    },
     {
      "title": "Think your Mac has been hacked? Take these steps immediately",
      "link": "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately/",
@@ -2022,7 +2030,7 @@
      "pubDate": "Sun, 06 Dec 2026 16:16:03 +0100",
      "summary": "Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed the charging speed of its still-unannounced 5G sibling. Now the official color options for the Galaxy A18 5G have reportedly been outed. The phone is said to be launching globally in Blue, Black, a",
      "source": "GSMArena",
-     "zh": "Samsung Galaxy A18 5G to launch in three familiar colors"
+     "zh": "三星 Galaxy A18 5G 将以三种熟悉的颜色推出"
     },
     {
      "title": "There's a chance your Nintendo Switch 2 is plugged into the wrong HDMI port",
@@ -2047,14 +2055,6 @@
      "summary": "Amazon sets a security update end date for every Kindle model. Find your generation, compare it with Amazon's dates and learn how to update over Wi-Fi or USB.",
      "source": "Engadget",
      "zh": "Is your old Kindle still getting updates? Here's how to check"
-    },
-    {
-     "title": "How to properly clean a keyboard",
-     "link": "https://www.engadget.com/2333604/how-to-clean-keyboard/",
-     "pubDate": "Sun, 06 Dec 2026 14:30:00 +0000",
-     "summary": "Regular cleaning helps any keyboard last longer. Find the right tools and steps for laptop, membrane and mechanical models, from quick wipes to keycap soaks.",
-     "source": "Engadget",
-     "zh": "How to properly clean a keyboard"
     },
     {
      "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
@@ -2241,6 +2241,46 @@
    "total": 13,
    "items": [
     {
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 16:00:00 GMT",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
+     "title": "AI hiring boom rewards experience as entry-level opportunities shrink",
+     "link": "https://seekingalpha.com/news/4679789-ai-hiring-boom-rewards-experience-as-entry-level-opportunities-shrink?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 10:58:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AI hiring boom rewards experience as entry-level opportunities shrink"
+    },
+    {
+     "title": "以色列媒体：艾森科特或宣布组建少数派政府",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948608122.html",
+     "pubDate": "Sun, 06 Dec 2026 23:56:24 +0800",
+     "summary": "据以色列媒体6日报道，获以色列总统授权组阁的正直党领导人艾森科特可能于当天宣布组建由阿拉伯裔政党提供外部支持的少数派政府，并在议会举行信任投票前继续与有关政党展开谈判，争取扩大执政联盟。 以色列第12频道报道称，艾森科特考虑宣布组建少数派政府，以增强谈判筹码，继续争取极端正统派犹太教政党圣经犹太教联盟支持。 据《以色列时报》报道，根据以色列政府基本法，获授权组阁者向总统报告完成组阁任务后，议长须向议会全体会议通报有关情况，议会须在获通报后7天内就新政府举行信任投票。由于法律未明确规定议长通报的具体期限，艾森科特即使宣布完成组阁任务，仍可继续展开组阁谈判。 报道说，目前两个阿拉伯裔政党均准备在必",
+     "source": "东方财富股票",
+     "zh": "以色列媒体：艾森科特或宣布组建少数派政府"
+    },
+    {
+     "title": "美南部遭强风暴袭击 超480万人处于龙卷风警戒范围",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948607837.html",
+     "pubDate": "Sun, 06 Dec 2026 23:54:48 +0800",
+     "summary": "央视记者当地时间12月6日获悉，美国南部多地遭遇强风暴袭击，伴随接近飓风强度的阵风，阿肯色州、路易斯安那州和密西西比州均有龙卷风报告，造成建筑物受损、电线杆倒塌等。美国超过480万人处于龙卷风警戒范围内。 阿肯色州西洛姆斯普林斯市遭龙卷风袭击，当地消防部门表示，部分地区停电，交 通信 号灯受到影响，救援人员正在处理多处紧急情况。截至当天上午，得克萨斯州、阿肯色州、密西西比州和路易斯安那州共有超过2.5万名居民及企业用户停电。 美国国家气象局预计，田纳西河谷和东南部部分地区仍面临较高强对流天气风险，田纳西州全州当天处于洪水警戒状态。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "美南部遭强风暴袭击 超480万人处于龙卷风警戒范围"
+    },
+    {
+     "title": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
+     "link": "https://finance.eastmoney.com/news/1416,202612063948606512.html",
+     "pubDate": "Sun, 06 Dec 2026 23:48:58 +0800",
+     "summary": "据央视新闻报道，当地时间12月6日，美国司法部长托德·布兰奇在接受采访时表示，美国司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋涉嫌犯罪。 布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但 英伟达 一直在配合相关调查。 针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说法，布兰奇表示，他认同特朗普的判断。他指出，问题在于司法部是否掌握黄仁勋或 英伟达 犯罪的证据，对此答案是“绝对没有”。 （文章来源：财闻）",
+     "source": "东方财富股票",
+     "zh": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
+    },
+    {
      "title": "Jefferies’ Wood sees scope for year-end rally despite AI spending concerns",
      "link": "https://seekingalpha.com/news/4679788-jefferies-wood-sees-scope-for-year-end-rally-despite-ai-spending-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 10:48:50 -0500",
@@ -2249,36 +2289,28 @@
      "zh": "Jefferies’ Wood sees scope for year-end rally despite AI spending concerns"
     },
     {
-     "title": "阿曼湾多艘油轮接连遭袭 霍尔木兹海峡安全风险持续升高",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948606138.html",
-     "pubDate": "Sun, 06 Dec 2026 23:35:52 +0800",
-     "summary": "据英国海上贸易行动办公室12月6日发布的最新海上安全报告，过去72小时，阿曼湾富查伊拉、豪尔费坎和迪巴附近海域接连发生5起油轮遇袭事件，多艘船只起火，多名船员受伤。 报告指出，霍尔木兹海峡威胁等级维持“严重”，阿曼湾升至“较高”。霍尔木兹海峡商业 航运 仍处于低位，阿联酋东海岸锚地船舶拥堵严重。报告预计，地区军事紧张局势、袭船风险及 电子 导航干扰将继续影响区域 航运 安全。 （文章来源：央视新闻客户端）",
+     "title": "美国司法部长布兰奇：司法部并未调查商务部长卢特尼克",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948608533.html",
+     "pubDate": "Sun, 06 Dec 2026 23:45:22 +0800",
+     "summary": "美国司法部长布兰奇：司法部并未调查商务部长卢特尼克。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "阿曼湾多艘油轮接连遭袭 霍尔木兹海峡安全风险持续升高"
+     "zh": "美国司法部长布兰奇：司法部并未调查商务部长卢特尼克"
     },
     {
-     "title": "目击者称沙特首都的费萨利亚塔遭袭",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948606050.html",
-     "pubDate": "Sun, 06 Dec 2026 23:34:39 +0800",
-     "summary": "沙特阿拉伯首都利雅得6日晚传出巨响。目击者称，位于利雅得市中心的费萨利亚塔遭到袭击。 胡塞武装军事发言人叶海亚·萨雷亚5日说，该组织将袭击利雅得的费萨利亚塔。 （文章来源：新华社）",
+     "title": "美国司法部长托德·布兰奇当地时间12月6日表示 不排除司法部后续约谈黄仁勋的可能性",
+     "link": "https://finance.eastmoney.com/news/1416,202612063948606454.html",
+     "pubDate": "Sun, 06 Dec 2026 23:45:12 +0800",
+     "summary": "美国司法部长托德·布兰奇当地时间12月6日表示，不排除司法部后续约谈黄仁勋的可能性，称是否传唤黄仁勋由检方决定。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "目击者称沙特首都的费萨利亚塔遭袭"
+     "zh": "美国司法部长托德·布兰奇当地时间12月6日表示 不排除司法部后续约谈黄仁勋的可能性"
     },
     {
-     "title": "伊拉克内政部长强调，有必要在巴格达举行由伊拉克、伊朗和土耳其参加的三方安全会议",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948606381.html",
-     "pubDate": "Sun, 06 Dec 2026 23:33:36 +0800",
-     "summary": "伊拉克内政部长在与伊朗内政部长会谈时强调，有必要在巴格达举行由伊拉克、伊朗和土耳其参加的三方安全会议。 （文章来源：金十数据快讯）",
+     "title": "沙特领导的联军称利雅得一座大楼遭袭，初步报告显示无人员伤亡",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948608491.html",
+     "pubDate": "Sun, 06 Dec 2026 23:45:04 +0800",
+     "summary": "沙特领导的联军称利雅得一座大楼遭袭，初步报告显示无人员伤亡。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "伊拉克内政部长强调，有必要在巴格达举行由伊拉克、伊朗和土耳其参加的三方安全会议"
-    },
-    {
-     "title": "日本将允许无人机开发商使用国防训练场地",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948605897.html",
-     "pubDate": "Sun, 06 Dec 2026 23:26:46 +0800",
-     "summary": "日本将允许 无人机 开发商使用国防训练场地。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "日本将允许无人机开发商使用国防训练场地"
+     "zh": "沙特领导的联军称利雅得一座大楼遭袭，初步报告显示无人员伤亡"
     },
     {
      "title": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy",
@@ -2286,23 +2318,7 @@
      "pubDate": "Sun, 06 Dec 2026 10:25:15 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy"
-    },
-    {
-     "title": "伊朗：特种部队、装甲部队、空降部队及机动部队已被部署至各边境地区，地面部队在所有边境沿线均处于全面战备状态",
-     "link": "https://finance.eastmoney.com/news/1959,202612063948602755.html",
-     "pubDate": "Sun, 06 Dec 2026 23:22:44 +0800",
-     "summary": "来源：央视新闻 伊朗军队地面部队司令称该国边境保持高度戒备状态 当地时间6日，伊朗军队地面部队司令贾汉沙希强调，地面部队在伊朗所有边境沿线均处于 全面战备状态 。他强调，特种部队、装甲部队、空降部队及机动部队已被部署至各边境地区，通过持续监测局势动态并保持作战就绪状态，伊朗军队地面部队正致力于捍卫国家安全，同时抵御任何针对国家领土完整的威胁。 伊朗警告：伊美局势“随时可能失控” 伊朗外交部长阿拉格齐5日在卡塔尔出席多哈论坛时表示，在伊朗和美国建立起“一定程度的信任”之前，两国之间的局势仍旧危险，“ 随时可能失控 ”。出席这场论坛的中东地区国家官员呼吁，该地区应摆脱对美国的军事依赖，构建新型安全",
-     "source": "东方财富股票",
-     "zh": "伊朗：特种部队、装甲部队、空降部队及机动部队已被部署至各边境地区，地面部队在所有边境沿线均处于全面战备状态"
-    },
-    {
-     "title": "深夜，利好突袭！刚刚，直线大涨了",
-     "link": "https://finance.eastmoney.com/news/11228,202612063948602115.html",
-     "pubDate": "Sun, 06 Dec 2026 23:22:37 +0800",
-     "summary": "【导读】A股盘前又来一个好消息 中国基金报记者泰勒 大家好啊，深夜加个班。12月6日晚间， 英伟达 的暗盘股价暴涨超7%，带着其他AI科技股“小弟”一起直线拉升了。 消息面上，美国司法部长托德·布兰奇周日表示，司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋实施了任何犯罪行为。 布兰奇在接受采访时表示，司法部目前正在开展“多项调查”，调查对象涉及“各种可能违反美国出口管制法律的公司”。但他同时指出， 英伟达 一直在这些调查中为司法部提供协助。 11月23日，英伟达董事会决定让黄仁勋复任首席执行官。此前，美国总统特朗普在接受采访时表示，司法部“进行了一次相当不错的调查，他们认为黄仁勋本人已经",
-     "source": "东方财富股票",
-     "zh": "深夜，利好突袭！刚刚，直线大涨了"
+     "zh": "英国间谍局长警告人工智能威胁可能扰乱网络安全和全球经济"
     },
     {
      "title": "特朗普敦促美联储大幅降息",
@@ -2342,7 +2358,7 @@
      "pubDate": "Sun, 06 Dec 2026 14:41:20 GMT",
      "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
      "source": "Financial Times",
-     "zh": "Senate Democratic leader Schumer to step down in 2028"
+     "zh": "参议院民主党领袖舒默将于 2028 年辞职"
     },
     {
      "title": "'Bonds pop bubbles,' so watch this rate - BofA",
@@ -2367,14 +2383,6 @@
      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
      "source": "CNBC",
      "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
-    },
-    {
-     "title": "Notable healthcare headlines for the week: UnitedHealth, Moderna and Eli Lilly in focus",
-     "link": "https://seekingalpha.com/news/4679736-notable-healthcare-headlines-for-the-week-unitedhealth-moderna-and-eli-lilly-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 09:05:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Notable healthcare headlines for the week: UnitedHealth, Moderna and Eli Lilly in focus"
     },
     {
      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
@@ -2407,14 +2415,6 @@
      "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
      "source": "MarketWatch",
      "zh": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 12:30:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
     },
     {
      "title": "The US Fed should hold its nerve on inflation",
@@ -2598,7 +2598,7 @@
      "pubDate": "Fri, 04 Dec 2026 15:16:26 +0000",
      "summary": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
-     "zh": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps"
+     "zh": "“它们应该死了”：雪虫如何在冰冻温度下生存"
     },
     {
      "title": "An unprecedented El Niño is making a bad climate situation worse",
@@ -2614,7 +2614,7 @@
      "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
      "summary": "Astronomers’ latest idea for a planet hiding in the outer solar system and messing with objects’ orbits is a relatively small world dubbed Planet X2.",
      "source": "Science News",
-     "zh": "Can a Planet X2 explain the oddities of the outer solar system?"
+     "zh": "X2 行星能否解释太阳系外层的奇异现象？"
     },
     {
      "title": "How working toward climate goals might affect housing affordability",
@@ -2622,7 +2622,7 @@
      "pubDate": "Thu, 03 Dec 2026 17:10:00 -0500",
      "summary": "A new study suggests that while building energy codes help reduce carbon emissions, the financial burden falls disproportionately on low-income communities.",
      "source": "MIT News",
-     "zh": "How working toward climate goals might affect housing affordability"
+     "zh": "努力实现气候目标可能如何影响住房负担能力"
     },
     {
      "title": "Could AI be used to predict pregnancy complications?",
@@ -2710,7 +2710,7 @@
      "pubDate": "Wed, 02 Dec 2026 11:00:00 -0500",
      "summary": "For the first time, chemists have shown that some enzymes preferentially target bonds based on the three-dimensional connectivity of the molecule where they’re located.",
      "source": "MIT News",
-     "zh": "Bond-breaking reactions have a surprising preference for loops"
+     "zh": "断键反应对环有令人惊讶的偏好"
     },
     {
      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",

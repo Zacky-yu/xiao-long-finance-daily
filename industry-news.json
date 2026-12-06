@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 03:26:22",
+ "generated_at": "2026/12/7 03:32:03",
  "recent_days": 7,
  "industries": [
   {
@@ -1748,7 +1748,7 @@
      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
      "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 4 # Comments: 3",
+     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 7 # Comments: 5",
      "source": "Hacker News",
      "zh": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
     },
@@ -1772,7 +1772,7 @@
      "title": "How fast can you break an elliptic curve?",
      "link": "https://ecdlp.live/",
      "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 72 # Comments: 17",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 81 # Comments: 20",
      "source": "Hacker News",
      "zh": "How fast can you break an elliptic curve?"
     },
@@ -1788,7 +1788,7 @@
      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
      "link": "https://opsh.dev/",
      "pubDate": "Sun, 06 Dec 2026 17:20:26 +0000",
-     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 11 # Comments: 7",
+     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 13 # Comments: 8",
      "source": "Hacker News",
      "zh": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
     },
@@ -1804,7 +1804,7 @@
      "title": "Mid-conversation system instructions in the Gemini API",
      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
      "pubDate": "Sun, 06 Dec 2026 17:08:35 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 32 # Comments: 9",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 38 # Comments: 10",
      "source": "Hacker News",
      "zh": "Mid-conversation system instructions in the Gemini API"
     },
@@ -1812,7 +1812,7 @@
      "title": "US home prices: record highs in dollars, but not after inflation",
      "link": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
      "pubDate": "Sun, 06 Dec 2026 17:06:56 +0000",
-     "summary": "Article URL: https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/ Comments URL: https://news.ycombinator.com/item?id=50785433 Points: 13 # Comments: 12",
+     "summary": "Article URL: https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/ Comments URL: https://news.ycombinator.com/item?id=50785433 Points: 19 # Comments: 26",
      "source": "Hacker News",
      "zh": "US home prices: record highs in dollars, but not after inflation"
     },
@@ -1993,6 +1993,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Five fitness tracker alternatives for those looking to ditch their Fitbit",
+     "link": "https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit/",
+     "pubDate": "Sun, 06 Dec 2026 19:15:00 +0000",
+     "summary": "Fitbit is hardly the only good option on the market now.",
+     "source": "Engadget",
+     "zh": "Five fitness tracker alternatives for those looking to ditch their Fitbit"
+    },
+    {
      "title": "6 old tech habits you can finally let go of",
      "link": "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/",
      "pubDate": "Sun, 06 Dec 2026 19:00:00 +0000",
@@ -2039,14 +2047,6 @@
      "summary": "It's all about the storage (and other things.)",
      "source": "Engadget",
      "zh": "The reasons why you shouldn't set your video doorbell to record longer"
-    },
-    {
-     "title": "How to schedule a text on your iPhone using the send later feature",
-     "link": "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/",
-     "pubDate": "Sun, 06 Dec 2026 17:45:00 +0000",
-     "summary": "As long as both you and the recipient are on iPhones, you can queue a text up 14 days ahead of time. You can even edit or cancel it as you please.",
-     "source": "Engadget",
-     "zh": "How to schedule a text on your iPhone using the send later feature"
     },
     {
      "title": "Reader photos of the year mini-challenge begins: Show us your best shot from 2026",
@@ -2241,6 +2241,14 @@
    "total": 13,
    "items": [
     {
+     "title": "以色列正直党领导人埃森科特宣布已成功组阁",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948625527.html",
+     "pubDate": "Mon, 07 Dec 2026 03:20:07 +0800",
+     "summary": "当地时间6日晚，以色列正直党领导人埃森科特在与总统赫尔佐格的通话中宣布已成功组建政府。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "以色列正直党领导人埃森科特宣布已成功组阁"
+    },
+    {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
      "pubDate": "Sun, 06 Dec 2026 19:15:00 GMT",
@@ -2327,14 +2335,6 @@
      "summary": "欧洲央行Moulin表示，12月加息“可能有必要”。 （文章来源：财联社）",
      "source": "东方财富股票",
      "zh": "欧洲央行Moulin表示 12月加息“可能有必要”"
-    },
-    {
-     "title": "脑机接口产业加速破局 产业链协同打开发展新空间",
-     "link": "https://finance.eastmoney.com/news/1355,202612073948623016.html",
-     "pubDate": "Mon, 07 Dec 2026 02:10:42 +0800",
-     "summary": "近日，在上海举行的浦江创新论坛·2026 脑机接口 大会上，三位脊髓损伤受试者端坐轮椅之上，抬手、落笔，在平板电脑上一笔一画认真地写下十个字：“ 脑机接口 临床应用元年 ”。在业内看来，这歪扭却坚定的笔画背后，是患者的亲身蜕变，也是国产脑机技术突破桎梏、赋能生命康复最真实和最有力量的临床答卷。 脑机接口 ，被称为下一代的交互入口。它连接的不只是大脑与机器，更是科学与产业、 医院 与场景、今天的实验室与明天的生活。上海证券报记者采访获悉，随着脑机接口单点技术的突破，产业链协同正在成为加速破局、打开发展新空间的关键所在。 新品竞发：前沿技术集中亮相 多款脑机接口领域前沿技术和产品在本次大会上迎来首",
-     "source": "东方财富股票",
-     "zh": "脑机接口产业加速破局 产业链协同打开发展新空间"
     },
     {
      "title": "Consumer discretionary outperforms market during holiday season",

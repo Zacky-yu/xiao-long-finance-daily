@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 15:31:54",
+ "generated_at": "2026/12/6 15:51:53",
  "recent_days": 7,
  "industries": [
   {
@@ -41,6 +41,30 @@
      "zh": "突发！OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷"
     },
     {
+     "title": "世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747091&idx=3&sn=38b0fc83b3357027c742ef2e5a982e0e",
+     "pubDate": "Sun, 06 Dec 2026 08:06:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "世界首个！中山大学开源，多智能体具身智能迈入「后训练时代」"
+    },
+    {
+     "title": "OpenAI总裁力挺，Dot主动做出数学新发现！",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747091&idx=2&sn=85244804656ad9d4633259d14d5caa9d",
+     "pubDate": "Sun, 06 Dec 2026 08:06:00 +0800",
+     "summary": "这次数学发现的起点是AI发来的一条消息",
+     "source": "新智元",
+     "zh": "OpenAI总裁力挺，Dot主动做出数学新发现！"
+    },
+    {
+     "title": "突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747091&idx=1&sn=f26fa3dcb8f0c8d10ac27594f24c9a41",
+     "pubDate": "Sun, 06 Dec 2026 08:06:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型"
+    },
+    {
      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
      "pubDate": "Sat, 05 Dec 2026 20:22:40 +0000",
@@ -79,6 +103,30 @@
      "summary": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, AI agents, and developer tooling.",
      "source": "KDnuggets",
      "zh": "12 Python Libraries You Need to Try by Year End"
+    },
+    {
+     "title": "机器人说做完，不算数！NUS发布具身AI基准：如何、何时才算完？",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e",
+     "pubDate": "Sat, 05 Dec 2026 18:04:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "机器人说做完，不算数！NUS发布具身AI基准：如何、何时才算完？"
+    },
+    {
+     "title": "谷歌两周抢走Claude 14%调用！200刀月卡实测，旗舰直接反超",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747035&idx=2&sn=b5e3c43914394eee35aa7569b02c7cbd",
+     "pubDate": "Sat, 05 Dec 2026 18:04:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "谷歌两周抢走Claude 14%调用！200刀月卡实测，旗舰直接反超"
+    },
+    {
+     "title": "零英伟达、零CUDA！纯国产千亿「实干派黑马」来了",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747035&idx=1&sn=f43b000da18bdfd12f79fe3ff8001999",
+     "pubDate": "Sat, 05 Dec 2026 18:04:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "零英伟达、零CUDA！纯国产千亿「实干派黑马」来了"
     },
     {
      "title": "AI时代大前端研发向何处去？快手、蚂蚁、京东七位一线专家这么想",
@@ -199,54 +247,6 @@
      "summary": "General Science",
      "source": "Google Research",
      "zh": "Commitment tuning: Training reasoning models without annotated rationales"
-    },
-    {
-     "title": "Expanding AI access for California’s public servants",
-     "link": "https://openai.com/index/expanding-ai-access-california-government",
-     "pubDate": "Fri, 04 Dec 2026 16:00:00 GMT",
-     "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-     "source": "OpenAI",
-     "zh": "Expanding AI access for California’s public servants"
-    },
-    {
-     "title": "Ash: a leading Physical AI model built for the edge",
-     "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-     "pubDate": "Fri, 04 Dec 2026 15:30:06 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "Ash: a leading Physical AI model built for the edge"
-    },
-    {
-     "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
-     "link": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-     "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
-     "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
-     "source": "KDnuggets",
-     "zh": "Forget LLMs: Next-Concept Modeling Could Change AI Forever"
-    },
-    {
-     "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
-     "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-     "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
-     "summary": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect.",
-     "source": "KDnuggets",
-     "zh": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama"
-    },
-    {
-     "title": "《姜子牙》导演新作首映！19个月拍出海战大片，用可灵AI做了超10万个镜头",
-     "link": "https://zhidx.com/p/617573.html",
-     "pubDate": "Fri, 04 Dec 2026 20:34:08 +0800",
-     "summary": "智东西 作者 | 程茜 编辑｜李水青 智东西12月4日报道，今日下午，可灵AI深度参与制作的 AI动画长片《疍家风云》 举办首映会，该电影将于明日10点在爱奇艺、腾讯、优酷、哔哩哔哩上线。 《疍家风云》全片共105分钟，由传统动画主创团队主导、可灵AI提供独家技术支持。影片制作耗时19个月，依托 可灵AI 3.0、4.0系列模型 完成了实景级海战、龙舟婚礼、水下银鲟等大场面镜头。根据官方披露的数据，该片的基本开发周期为6个月、视频制作周期为13个月，预计总生成镜头数 超10万个 。 影片制作特辑中提到，此前传统CG制作10秒的大场面视频需要几周，现在借助AI生图 1～2 天 即可完成，AI生视",
-     "source": "智东西",
-     "zh": "《姜子牙》导演新作首映！19个月拍出海战大片，用可灵AI做了超10万个镜头"
-    },
-    {
-     "title": "8B模型，11项视觉能力超GPT-6 Astra，化身看猫神器",
-     "link": "https://zhidx.com/p/617536.html",
-     "pubDate": "Fri, 04 Dec 2026 19:15:11 +0800",
-     "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月5日消息，昨日，美国艾伦人工智能研究所（Ai2）发布并开源视觉语言模型系列Molmo 3，提供4B和8B两个版本。 ▲Molmo 3系列模型开源主页（图源：Hugging Face） 该系列模型在前代模型基础上新增3D感知与定位能力，可估算物体距离、判断表面朝向、在不同视角下定位同一点，还能根据文字描述定位和分割物体。 在Ai2公布的13项能力维度中，Molmo 3 8B版有11项能力优于更大规模的GPT-6 Astra，所有能力均超过Qwen3.8-27B。 ▲Molmo 3 8B与通用模型、专用模型的13项能力对比（图源：Ai2） 其中",
-     "source": "智东西",
-     "zh": "8B模型，11项视觉能力超GPT-6 Astra，化身看猫神器"
     }
    ]
   },
@@ -1745,12 +1745,60 @@
    "total": 18,
    "items": [
     {
+     "title": "SaaS 在日本定价本地化，按日元档位设价后付费转化反而掉了，该改价还是改包装？",
+     "link": "https://www.baijing.cn/question/639206",
+     "pubDate": "Sun, 06 Dec 2026 07:45:30 +0000",
+     "summary": "我们做的是面向中小团队的协作类 SaaS，8 人团队，去年 Q4 开始进日本，目前月投放预算约 60 万日元，主要走 Google 搜索和几家日本本地代理。产品原本按美元定价 19/49/99 三档，本地化时直接按汇率折成 1980/4980/9800 日元，结果试用转付费从 11% 掉到 6.8%，客单价也没起来。已经试过在定价页加日语说明、把中间档做成推荐档，还找了两位日本本地顾问看文案，都没明显改善。现在卡在不确定是价格档位不符合日本中小企业的预算习惯，还是套餐包装方式有问题。想问的是：日本市场这类协作 SaaS 的定价，应该优先调档位数字，还是先重做套餐分层？判断依据看哪些指标？",
+     "source": "白鲸出海",
+     "zh": "SaaS 在日本定价本地化，按日元档位设价后付费转化反而掉了，该改价还是改包装？"
+    },
+    {
+     "title": "公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题",
+     "link": "https://www.ithome.com/1/037/692.htm",
+     "pubDate": "Sun, 06 Dec 2026 07:39:29 GMT",
+     "summary": "IT之家 12 月 6 日消息，公安部网安局今日发文称，公安机关依照《公安机关网络空间安全监督检查办法》（公安部令第 176 号）的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处理者等履行法律法规规定的网络安全、数据安全、信息安全义务情况开展监督检查，以防范、治理网络违法犯罪。 IT之家从文章获悉，2026 年，公安部网安局组织各地公安网安部门， 针对已备案登记的人工智能大模型、服务开展监督检查工作 。从情况分析来看，信息安全、网络安全、数据安全三条线上暴露的短板，呈现出一种共同的底层特征：多数运营主体的防护资源 仍然集中在“让模型少说错",
+     "source": "IT之家",
+     "zh": "公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题"
+    },
+    {
+     "title": "道光年间成立的香港公司，要做PE了",
+     "link": "https://www.huxiu.com/article/4911288.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 15:35:25 +0800",
+     "summary": "本文来自微信公众号： 投中网 ，作者：李馨婷 未必会最终落地。 本文字数2947 手搓量丨90%AI含量丨10% 成立近200年的老牌英资财团，如今传出转型做私募的消息。 近期，据金融时报，香港怡和集团（Jardine Matheson）正在考虑募集其首只私募股权基金。 在上述报道中，一位知情人士称，香港政府拟议放宽“附带权益”（carried interest，即管理私募股权基金的普通合伙人在基金利润中所占的份额）税收优惠的改革，是促成这一考量的动因之一。不过，怡和集团对成立首只私募股权基金的计划仍处于非常早期的阶段，未必会最终落地。 历史上，怡和常与太古（Swire）、和记（Hutchis",
+     "source": "虎嗅",
+     "zh": "道光年间成立的香港公司，要做PE了"
+    },
+    {
+     "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
+     "link": "https://www.tmtpost.com/8230067.html",
+     "pubDate": "Sun, 06 Dec 2026 15:30:11 +0800",
+     "summary": "（11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新一轮融资，估值超600亿元；Cognition完成超30亿美元融资，估值达780亿美元……",
+     "source": "钛媒体",
+     "zh": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练"
+    },
+    {
+     "title": "英伟达风波敲响警钟，SK 海力士与台积电谋求降低对其依赖",
+     "link": "https://www.ithome.com/1/037/691.htm",
+     "pubDate": "Sun, 06 Dec 2026 07:24:18 GMT",
+     "summary": "IT之家 12 月 6 日消息，据英国《金融时报》报道，英伟达相关风波持续发酵，这件事也让 SK 海力士与台积电的风险浮出水面：两家芯片厂商很大一部分收入都仰仗这单一客户。 IT之家注意到，英伟达是 SK 海力士和台积电最大客户，分别占到两家营收近两成。依托 AI 热潮，两家为英伟达处理器代工、配套供货，从中获益良多。 上个月，有报道称英伟达首席执行官黄仁勋卷入婚外情，消息一度让黄仁勋短暂卸任，这件事也让外界聚焦两家芯片厂商对英伟达的依赖，以及客户多元化的必要性。 虽然黄仁勋在 11 天后复职，但英伟达仍面临诸多难题。黄仁勋短暂离岗这段时间，也引发市场对公司治理、继任人选的讨论。 首尔成均馆大",
+     "source": "IT之家",
+     "zh": "英伟达风波敲响警钟，SK 海力士与台积电谋求降低对其依赖"
+    },
+    {
      "title": "孟加拉支付通道接入，两个人手怎么排期才不拖上线？",
      "link": "https://www.baijing.cn/question/639205",
      "pubDate": "Sun, 06 Dec 2026 07:24:05 +0000",
      "summary": "团队一共 6 人，其中能对接支付的只有 2 个后端，产品还在同时赶印度和巴基斯坦的版本。孟加拉这边要接 bKash 和 Nagad，本地说法是本地收单必须走持牌 PSO/PSP，我们目前只拿到一家 aggregator 的报价，接入文档全英文、回调字段和我们的订单状态机对不上。试过让对方先给 sandbox 跑通最小闭环，但对方排期要等两周，我们自己这周就得定先做孟加拉还是先修巴基斯坦的失败率。想直接问：在只有 2 个后端、两周窗口的前提下，是先接一家 aggregator 跑通 bKash 单通道，还是等本地 PSO 直连方案？判断标准看什么？",
      "source": "白鲸出海",
      "zh": "孟加拉支付通道接入，两个人手怎么排期才不拖上线？"
+    },
+    {
+     "title": "中国电信启动低空新型基础设施建设工程，并成立全国飞行服务运营团队",
+     "link": "https://www.ithome.com/1/037/690.htm",
+     "pubDate": "Sun, 06 Dec 2026 07:23:54 GMT",
+     "summary": "IT之家 12 月 6 日消息，2026 数智科技生态大会于 12 月 4 日至 6 日在广州琶洲广交会展馆举办。 IT之家获悉，在 2026 数智科技生态大会期间，低空经济高质量发展研讨会召开。中国电信低空新型基础设施建设工程正式启动，中国电信全国飞行服务运营团队正式成立。 中国电信联合启动“ 低空新型基础设施建设工程 ”， 以城市为重点加快低空基础设施规模化部署 ，推动网络、感知、算力与服务平台协同建设，为低空飞行提供稳定可靠的基础支撑。目前，该项工程已成功入选国资委中央企业科技成果应用拓展工程。 此外， 中国电信全国飞行服务运营团队成立 ，构建覆盖全国的飞行服务运营体系，统一服务标准与响",
+     "source": "IT之家",
+     "zh": "中国电信启动低空新型基础设施建设工程，并成立全国飞行服务运营团队"
     },
     {
      "title": "湖南两兄弟，把炒板栗做成“排队王”，估值30亿",
@@ -1801,22 +1849,6 @@
      "zh": "Economists studying AI&apos;s impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)"
     },
     {
-     "title": "5499 → 3799 元：苹果 iPad mini 8 国补再降，可叠教育优惠 + 以旧换新",
-     "link": "https://www.ithome.com/1/037/683.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:00:01 GMT",
-     "summary": "苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用 A20 Pro 芯片 ，定价 5499 元起，今日京东国补后低至 4499 元。 如果手中有“平板、笔记本”类目旧机，且估值高于 200 元，今日部分账号选择 以旧换新 至高补贴 300 元（不同账号补贴金额略有差异），折合 4199 元起： 京东 iPad mini A20 Pro 128G 起 标准版 券后 4499 元起 直达链接 教育优惠版 128G 国补后 4099 元 ，同理叠加以旧换新后，仅需 3799 元起。 京东 iPad mini A20 Pro 教育优惠 券后 409",
-     "source": "IT之家",
-     "zh": "5499 → 3799 元：苹果 iPad mini 8 国补再降，可叠教育优惠 + 以旧换新"
-    },
-    {
-     "title": "遵守澳大利亚社交媒体禁令，Meta 已移除超 150 万个 16 岁以下用户 Instagram、Facebook 账号",
-     "link": "https://www.ithome.com/1/037/682.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:00:00 GMT",
-     "summary": "IT之家 12 月 6 日消息，据路透社报道，Facebook 和 Instagram 的母公司 Meta 周日表示，自澳大利亚具有里程碑意义的禁令去年生效以来， 该公司已移除了超过 150 万个澳大利亚青少年社交媒体账号 。 澳大利亚于 2025 年 12 月成为全球首个禁止 16 岁以下未成年人使用社交媒体的国家；此后，由于互联网监管机构发现多数青少年仍在继续使用社媒，澳方一直指责科技巨头在合规落实方面力度不足。 在周日发布的一份合规报告中，Meta 表示，自该法律生效以来，已封禁 153.6 万个 16 岁以下用户的 Facebook 和 Instagram 账号访问权限。 Meta 表",
-     "source": "IT之家",
-     "zh": "遵守澳大利亚社交媒体禁令，Meta 已移除超 150 万个 16 岁以下用户 Instagram、Facebook 账号"
-    },
-    {
      "title": "韩国上线卡在分级和支付回款，先补哪块合规？",
      "link": "https://www.baijing.cn/question/639204",
      "pubDate": "Sun, 06 Dec 2026 06:57:53 +0000",
@@ -1825,20 +1857,20 @@
      "zh": "韩国上线卡在分级和支付回款，先补哪块合规？"
     },
     {
-     "title": "天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU",
-     "link": "https://www.ithome.com/1/037/681.htm",
-     "pubDate": "Sun, 06 Dec 2026 06:56:22 GMT",
-     "summary": "IT之家 12 月 6 日消息，天思智慧 (SKYSI) 昨日宣布推出国产 AI 计算终端设备 —— E310 星核 Pro AI 智算盒。 这一硬件产品 基于海光 1000 系列 CPU ； 可通过扩展槽安装后摩智能国产算力加速卡 ，最高可提供 320 TOPS INT8 弹性算力与 96GB 显存容量，支持 10B 参数 LLM 本地流畅运行，上下文长度可达 256K。 该设备最大搭载 96GB DDR4 内存、4TB SSD 存储，提供 2 个 1GbE，具备多路高速外设接口、音视频输出能力，并支持无线连接，兼容 Linux 发行版 Ubuntu、银河麒麟。",
-     "source": "IT之家",
-     "zh": "天思智慧推出国产 AI 计算终端 E310 星核 Pro AI 智算盒，基于海光 1000 系列 CPU"
-    },
-    {
      "title": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia&apos;s social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)",
      "link": "https://www.techmeme.com/261206/p3#a261206p3",
      "pubDate": "Sun, 06 Dec 2026 01:50:03 -0500",
      "summary": "Sarah Basford Canales / The Guardian : Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 &nbsp; &mdash;&nbsp; Tech company is using AI to identify more underage accounts but Australian commu",
      "source": "Techmeme",
      "zh": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia&apos;s social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)"
+    },
+    {
+     "title": "Minisign 2 Is Here",
+     "link": "https://00f.net/2026/12/04/minisign2/",
+     "pubDate": "Sun, 06 Dec 2026 06:49:14 +0000",
+     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Minisign 2 Is Here"
     },
     {
      "title": "抗癌重大突破：48小时清除培养皿中的癌细胞，AI 立大功",
@@ -1871,14 +1903,6 @@
      "summary": "本文来自微信公众号： 那些原本是废话的常识 ，作者：叶克飞 这段时间，满屏都是“大结果”。所谓“拿到大结果”指从职场、社交和婚恋等场景中获取大额财富、优质资源乃至阶层跨越等颠覆性回报，嫁个有钱人当然是“大结果”，连考公考编上岸，都有一些人在网络社交平台上以“拿到大结果”作为庆祝语。 这真是粗鄙，从“上岸”到“大结果”，夜场商K乃至旧时性产业的行业黑话，如今竟然成了“奋发向上”“改变命运”“阶层跨越”的代名词。 当然，我并不是说夜场粗鄙。事实上，我觉得这个社会的绝大多数行业未必比夜场高尚，比如一辈子没有写过一篇真正新闻、每天跑会议的所谓记者，比如面对街上摆摊混口饭吃压根没有阻碍交通的摊贩，都不能",
      "source": "虎嗅",
      "zh": "从“上岸”到“大结果”，夜场黑话变流行语是粗鄙时代的必然"
-    },
-    {
-     "title": "美股步入“不眠时代”：23小时博弈明晨开启",
-     "link": "https://www.huxiu.com/article/4911281.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 14:29:48 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘 随着纳斯达克与纽约证券交易所旗下NYSE Arca等五家美国证券交易所，即将于北京时间明晨10点(当地时间周日晚21点)正式上线新的夜盘交易时段——美股交易日将被实质性拓宽至23小时。 与以往依靠另类交易系统(ATS)撮合的非正式时段不同，两大顶级交易所的“正规军”入场，标志着美股底层交易机制和结构迎来了数十年未有之剧变。 尽管目前市场的关注点主要停留在“投资者将能随时下单”的表层便利，但该机制对美股现货市场定价、科技巨头跨时区博弈，以及极端行情风控体系，无疑也将带来深层重塑。 科技巨头将成主战场？ 分析人士指出，受亚太投资者对人工智能及成长题材的追",
-     "source": "虎嗅",
-     "zh": "美股步入“不眠时代”：23小时博弈明晨开启"
     },
     {
      "title": "北美 SaaS 自助注册渠道被隐私新规卡住，PLG 漏斗该怎么补？",
@@ -1916,7 +1940,7 @@
      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
      "pubDate": "Sun, 06 Dec 2026 05:37:18 +0000",
-     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 41 # Comments: 10",
+     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 63 # Comments: 14",
      "source": "Hacker News",
      "zh": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
     },
@@ -1924,31 +1948,15 @@
      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
      "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
      "pubDate": "Sun, 06 Dec 2026 05:32:56 +0000",
-     "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 6 # Comments: 2",
+     "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 9 # Comments: 3",
      "source": "Hacker News",
      "zh": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto"
-    },
-    {
-     "title": "阿联酋站选品备货踩坑，中东夏季品类退货率怎么控？",
-     "link": "https://www.baijing.cn/question/639200",
-     "pubDate": "Sun, 06 Dec 2026 05:28:46 +0000",
-     "summary": "去年Q4在阿联酋站上的一款便携风扇，备了800件走海运，结果清关加上末端派送拖了23天才入仓，错过最热的两个月；好不容易起量，退货率又到18%，主要原因是买家嫌风力和详情页描述不符。我们团队6个人，主要做沙特和阿联酋两个站，月广告预算大概1.2万迪拉姆。现在纠结下一批夏季品是继续压阿联酋海外仓还是改小批量空运试款，也想知道中东这种高温品类选品时，怎么在备货深度和退货损耗之间找平衡？",
-     "source": "白鲸出海",
-     "zh": "阿联酋站选品备货踩坑，中东夏季品类退货率怎么控？"
-    },
-    {
-     "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
-     "link": "https://github.com/csa7mdm/a2a-gateway",
-     "pubDate": "Sun, 06 Dec 2026 05:17:00 +0000",
-     "summary": "Article URL: https://github.com/csa7mdm/a2a-gateway Comments URL: https://news.ycombinator.com/item?id=50781207 Points: 5 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)"
     },
     {
      "title": "Pioneer Head Unit Animations",
      "link": "https://github.com/youxufkhan/carozerra",
      "pubDate": "Sun, 06 Dec 2026 05:08:43 +0000",
-     "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 12 # Comments: 4",
+     "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 16 # Comments: 4",
      "source": "Hacker News",
      "zh": "Pioneer Head Unit Animations"
     },
@@ -1956,7 +1964,7 @@
      "title": "New York court bars Kalshi from offering sports bets to users under 21",
      "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
      "pubDate": "Sun, 06 Dec 2026 04:38:39 +0000",
-     "summary": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/ Comments URL: https://news.ycombinator.com/item?id=50781026 Points: 48 # Comments: 6",
+     "summary": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/ Comments URL: https://news.ycombinator.com/item?id=50781026 Points: 50 # Comments: 8",
      "source": "Hacker News",
      "zh": "New York court bars Kalshi from offering sports bets to users under 21"
     },
@@ -1972,17 +1980,9 @@
      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
      "pubDate": "Sun, 06 Dec 2026 04:03:56 +0000",
-     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 153 # Comments: 35",
+     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 170 # Comments: 41",
      "source": "Hacker News",
      "zh": "MAI Transcribe 2.5: The new frontier of speech recognition"
-    },
-    {
-     "title": "Edge AI Daily 早报（12月6日）",
-     "link": "https://www.tmtpost.com/8230339.html",
-     "pubDate": "Sun, 06 Dec 2026 09:47:01 +0800",
-     "summary": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达保留调查裁量。",
-     "source": "钛媒体",
-     "zh": "Edge AI Daily 早报（12月6日）"
     }
    ]
   },
@@ -2241,12 +2241,60 @@
    "total": 13,
    "items": [
     {
-     "title": "积极信号显现！多家理财公司密集发声",
-     "link": "https://finance.eastmoney.com/news/1353,202612063948523321.html",
-     "pubDate": "Sun, 06 Dec 2026 15:18:26 +0800",
-     "summary": "近期，受个别信用事件、交易结构变化及股债市场阶段性调整等因素影响，部分 银行 理财产品净值回撤，破净产品增多，局部赎回压力随之上升。 面对市场关切，工银理财、中银理财、招银理财、光大理财、宁银理财等多家机构近日密集发声，以最新市场研判和投资运作情况回应投资者忧虑，释放坚定信心、理性投资的积极信号。 券商中国记者梳理发现，截至12月初，股债市场已出现企稳修复迹象，理财公司正通过压降利率风险敞口、优化持仓结构、提高流动性备付等方式稳定组合运作，积极信号正从市场端向产品端逐步传导。 业内人士认为，本轮调整更多体现为资金面和交易层面的阶段性共振，不宜线性外推为长期趋势。随着积极因素不断积聚，投资者更需",
+     "title": "李在明夫妇正式入住青瓦台总统官邸",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948524645.html",
+     "pubDate": "Sun, 06 Dec 2026 15:27:23 +0800",
+     "summary": "韩国总统李在明夫妇6日下午正式入住位于总统府青瓦台的总统官邸。由此，韩国总统自2022年5月9日时任总统文在寅离开青瓦台官邸以来时隔1672天重返。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "积极信号显现！多家理财公司密集发声"
+     "zh": "李在明夫妇正式入住青瓦台总统官邸"
+    },
+    {
+     "title": "外媒：日本央行告知日本政府本月将决定加息",
+     "link": "http://www.eeo.com.cn/2026/1206/1115554.shtml",
+     "pubDate": "Sun, 06 Dec 2026 15:26:12 +0800",
+     "summary": "【外媒：日本央行告知日本政府本月将决定加息】据日本共同社6日报道，6日获悉，日本央行已告知政府，将在本月17、18日召开的下一次货币政策会议上，把政策利率从现在的1.25%左右上调至1.5%左右。（中新经纬APP）",
+     "source": "经济观察网",
+     "zh": "外媒：日本央行告知日本政府本月将决定加息"
+    },
+    {
+     "title": "北京超摩老股溢价5成交易：上市公司奥瑞德出售 社保出资背景基金接手",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948524439.html",
+     "pubDate": "Sun, 06 Dec 2026 15:25:57 +0800",
+     "summary": "围绕算力需求展开的芯片交易仍在继续。 奥瑞德 近日发布公告，拟以4000万元转让北京超摩科技有限公司（下称“北京超摩”）2%股权，同时受让一只持有超摩股权的基金份额。 按照公告披露的金额计算， 这轮老股交易对应的北京超摩整体股权定价为20亿元，较今年6月披露的A轮13.05亿元的投后估值，上涨约53%。 接手 奥瑞德 老股的，包括老股东无锡国资背景的无锡尚稳、宜兴锦湖海贝杉摩、华泰国金成长基金以及深圳新智元三号。 其中，江苏华泰国金科创成长股权投资基金超过98%的出资额，来自江苏社保科创基金。 社保出资体系下的基金拟入场 奥瑞德 投资北京超摩的时间并不长。 今年3月，奥瑞德与其他投资方共同参与",
+     "source": "东方财富股票",
+     "zh": "北京超摩老股溢价5成交易：上市公司奥瑞德出售 社保出资背景基金接手"
+    },
+    {
+     "title": "黎真主党向政府喊话 扬言“无限期”抗议",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948523713.html",
+     "pubDate": "Sun, 06 Dec 2026 15:24:05 +0800",
+     "summary": "由黎巴嫩真主党支持者发起的大规模示威抗议5日进入第五天。黎巴嫩真主党领导人纳伊姆·卡西姆当天出面向政府喊话，威胁将动用一切手段“无限期”抗议。黎巴嫩总理纳瓦夫·萨拉姆指责部分示威者使用暴力，呼吁停止骚乱。 这轮示威抗议活动的导火索是一车炸药。今年10月，黎巴嫩安全部队在黎东部一处检查站拦截了一辆载有数百公斤爆炸物的车辆。真主党随后承认，该车属于该组织，所载爆炸物用于打击黎南部的以色列军队。黎巴嫩军事检察机关随后以危害国家内部安全等罪名，对涉案的13名真主党成员提起诉讼。 黎巴嫩内阁12月1日决定将这起案件移交司法委员会审理。黎司法委员会是黎国内负责审理涉及国家安全、公共安全以及武器交易等相关犯",
+     "source": "东方财富股票",
+     "zh": "黎真主党向政府喊话 扬言“无限期”抗议"
+    },
+    {
+     "title": "2026年，创投“大佬”很忙",
+     "link": "https://finance.eastmoney.com/news/11362,202612063948524559.html",
+     "pubDate": "Sun, 06 Dec 2026 15:23:19 +0800",
+     "summary": "《科创板日报》12月6日讯（记者杨小小） 2026年， 创投 “大佬”很忙。 “有时候投决会一周要开两次，是最频繁的一年。”达晨财智创始合伙人、董事长刘昼介绍，今年达晨 投资约70个项目、金额70多亿元，创下机构 历史新高 。 忙碌也体现在其他机构的投资成绩单上。君联资本今年投资新项目及追加老项目的 总金额约60亿元 ，项目数量和投资金额较2025年增长约40%；红杉中国今年投资项目 超过150个、金额100多亿元 。 12月2日，在 清科控股 、投资界主办的SuperLink 2026大会上，启明 创投 、君联资本、达晨财智、中科创星、IDG资本、红杉中国的六位投资人，共同回顾了这一年的投资",
+     "source": "东方财富股票",
+     "zh": "2026年，创投“大佬”很忙"
+    },
+    {
+     "title": "MiniMax闫俊杰复盘M3失利：回归大模型主线，M4目标国内开源前沿，Harness将开源",
+     "link": "https://finance.eastmoney.com/news/11362,202612063948523854.html",
+     "pubDate": "Sun, 06 Dec 2026 15:21:01 +0800",
+     "summary": "12月6日，MiniMax举办2026伙伴日活动，MiniMax创始人兼CEO闫俊杰在现场表示，此前 M3模型做得“非常不好” ，M4能够重新做到 国内开源模型智能前沿 ，主要原因在于意识到一个朴素的道理：“我们首先是一家大模型公司。” 闫俊杰表示，之前在做M3模型的时候，公司里只有一个部门在做语言模型，“后面我们很快就意识到，既然我们是一家大模型公司，应该是整个公司来做大语言模型”。 闫俊杰复盘，从M3的失利到现在，“我们做了很大的技术创新和组织的变化”。在他看来，MiniMax最新发布的M4可能是目前“ 国内最好的模型 ”。 据闫俊杰介绍，H3开放权重四个月 累计下载超过2亿次 ，近30天",
+     "source": "东方财富股票",
+     "zh": "MiniMax闫俊杰复盘M3失利：回归大模型主线，M4目标国内开源前沿，Harness将开源"
+    },
+    {
+     "title": "德国经济研究所：2027年德预算赤字将首次超过2000亿欧元",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948523473.html",
+     "pubDate": "Sun, 06 Dec 2026 15:18:32 +0800",
+     "summary": "德国经济研究所近日预测称，德国预算赤字在2027年将首次超过2000亿欧元，达到2170亿欧元，比今年高出270亿欧元，占德国国内生产总值的比重约为4.5%。与此同时，德国商业投资的下降趋势仍在继续，目前的投资额仍低于2019年的水平。德国经济研究所还警告称，高企的能源价格正在抑制德国经济增长，预计德国2027年的经济增长率仅为1%，比今年下降0.2个百分点。 （文章来源：央视财经）",
+     "source": "东方财富股票",
+     "zh": "德国经济研究所：2027年德预算赤字将首次超过2000亿欧元"
     },
     {
      "title": "“后量子加密”紧迫度急升，这对网安行业机遇有多大？",
@@ -2257,52 +2305,20 @@
      "zh": "“后量子加密”紧迫度急升，这对网安行业机遇有多大？"
     },
     {
-     "title": "东方锆业：公司本次向特定对象发行股票事项正在推进中",
-     "link": "https://finance.eastmoney.com/news/11219,202612063948523240.html",
-     "pubDate": "Sun, 06 Dec 2026 15:10:00 +0800",
-     "summary": "东方锆业 在投资者关系活动中表示，公司本次向特定对象发行股票事项正在推进中。公司于2026年8月20日收到深交所出具的审核问询函，已会同相关中介机构对问询函中的相关问题进行了认真研究和逐项落实，并对申请文件进行了相应的补充和修改。公司本次向特定对象发行股票事项尚需通过深交所审核，并获得中国证监会同意注册的批复后方可实施。 （文章来源：南方财经网）",
-     "source": "东方财富股票",
-     "zh": "东方锆业：公司本次向特定对象发行股票事项正在推进中"
-    },
-    {
-     "title": "扎波罗热核电站确认恢复外部供电",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948522532.html",
-     "pubDate": "Sun, 06 Dec 2026 15:03:53 +0800",
-     "summary": "俄方控制的扎波罗热核电站12月6日在社交平台发文确认，“铁合金-1”号输电线路已投入运行，核电站的外部供电已恢复。通报指出，所有安全系统运行正常。电站及周边地区辐射状况稳定，符合天然本底水平。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "扎波罗热核电站确认恢复外部供电"
-    },
-    {
-     "title": "法拉第未来收到纳斯达克退市决定",
-     "link": "https://finance.eastmoney.com/news/11228,202612063948522319.html",
-     "pubDate": "Sun, 06 Dec 2026 14:56:05 +0800",
-     "summary": "当地时间12月4日， 法拉第未来 （NASDAQ: FFAI）宣布，已收到 纳斯达克 工作人员出具的认定函，告知公司已不再满足 纳斯达克 上市规则第5550(a)(2)条的持续上市要求；该规则要求上市证券须维持每股最低买盘价不低于1美元。由于公司在过去一年内实施反向拆股，公司无权享有常规的180个自然日合规整改宽限期。据此， 纳斯达克 向公司出具通知，公司证券面临自纳斯达克资本市场摘牌。 法拉第未来 表示，公司拟按期向纳斯达克听证委员会提交听证申请，就监管认定提出抗辩，并采取其他主动补救措施，力争维持持续上市地位。在听证程序中，公司计划提交一套方案，争取重新满足纳斯达克持续上市标准。 （文章来",
-     "source": "东方财富股票",
-     "zh": "法拉第未来收到纳斯达克退市决定"
-    },
-    {
-     "title": "西渝高铁华蓥山隧道贯通",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948522137.html",
-     "pubDate": "Sun, 06 Dec 2026 14:54:40 +0800",
-     "summary": "记者6日从京昆高速铁路西昆有限公司获悉，随着最后一次爆破作业顺利完成，由中铁十五局承建的西渝 高铁 （西安至重庆）重难点控制性工程——华蓥山隧道贯通，为全线按期建成通车奠定坚实基础。 据中铁十五局西渝 高铁 项目负责人介绍，华蓥山隧道全长12150米，最大埋深577米，穿越瓦斯地段和岩溶富水段，施工难度大、风险高。建设者配备智能气体检测系统，采用三臂凿岩台车等智能装备，全过程动态开展超前地质预报工作，确保了项目建设安全可控。 西渝 高铁 设计时速350公里，是我国“八纵八横”高速铁路网中京昆通道和包（银）海通道的重要组成部分。建成后将与已建成运营的成都至重庆高铁、郑州至重庆高铁等多条线路连通，",
-     "source": "东方财富股票",
-     "zh": "西渝高铁华蓥山隧道贯通"
-    },
-    {
-     "title": "浙江省特种机器人安全与创新联合体成立",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948522243.html",
-     "pubDate": "Sun, 06 Dec 2026 14:53:00 +0800",
-     "summary": "据浙江发布 微博 ，浙江省特种设备安全发展与创新服务大会暨特种 机器人 安全与创新联合体成立大会日前在杭州召开。会上，浙江省特种 机器人 安全与创新联合体宣告成立，成为全省第9个特种设备安全与创新联合体，至此浙江9大特种设备安全与创新联合体系统布局全面完成；浙江省特种设备安全与节能技术委员会正式授牌，浙江省市场监管局特种 机器人 智能化检测技术科创中心同步揭牌。三块“牌子”同日落地，标志着浙江特种设备安全治理与 高端装备 协同创新迈入融合发展新阶段，“智库引领、平台承载、联合体攻坚”的一体化载体从构想变为实景。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "浙江省特种机器人安全与创新联合体成立"
-    },
-    {
      "title": "紧急“求助”贝森特，日本急了，市场紧盯“日元太上皇”",
      "link": "https://wallstreetcn.com/articles/3787449",
      "pubDate": "Sun, 06 Dec 2026 14:37:49 +0800",
      "summary": "随着美元兑日元汇率在短短一周内急剧升破161关口，日本财务大臣片山皋月于周四紧急与美国财政部长贝森特举行线上会谈，外汇市场干预风险再度急剧升温 。 追风交易台消息，12月5日，野村外汇策略Yujiro Goto团队分析认为， 美方此次对日本财务省单方面入市干预持默许态度，但短期内美日再次启动联合干预面临较高门槛。 与此同时，日本国内关于高达70万亿日元防卫预算的拉锯战以及尚未明确的资金来源，正重新点燃市场对日本财政纪律的担忧，并持续压制日元与日本国债表现 。 研报指出，短期内日元预计将在160至162的区间内高位震荡，投资者需高度关注美日两国央行的政策路径及财政法案的落地情况。 急跌触发美日紧",
      "source": "华尔街见闻",
      "zh": "紧急“求助”贝森特，日本急了，市场紧盯“日元太上皇”"
+    },
+    {
+     "title": "优惠1元罚10万元，宝马“铁了心”保售价",
+     "link": "http://www.eeo.com.cn/2026/1206/1115457.shtml",
+     "pubDate": "Sun, 06 Dec 2026 14:26:15 +0800",
+     "summary": "以往选购豪华品牌车型，消费者往往要辗转多家4S店砍价、对比优惠。但如今，不少品牌在纯电赛道开始推行“一口价”，终端定价权重回主机厂。宝马多家经销商更是传出消息，新世代车型被要求严禁任何形式的优惠，变相让利将面临重罚。 12月6日，北京商报记...",
+     "source": "经济观察网",
+     "zh": "优惠1元罚10万元，宝马“铁了心”保售价"
     },
     {
      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
@@ -2329,12 +2345,12 @@
      "zh": "机密机制被破？相比AI，比特币更怕“低效的去中心化治理”"
     },
     {
-     "title": "突然集体拉升！多家科技巨头传来大消息！",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948511941.html",
-     "pubDate": "Sun, 06 Dec 2026 13:05:18 +0800",
-     "summary": "市场恐慌情绪有所缓和！ 北京时间12月6日，美股暗盘交易中，AI硬科技股集体拉升。截至发稿， 英特尔 涨超2%， 英伟达 涨1.89%， 美光科技 、 闪迪 、 超威半导体 （AMD）、 迈威尔科技 、 康宁 涨超1%， 博通 、 SK海力士 涨超0.80%。 加密货币在经历昨日大跌后今日普遍止跌反弹。截至发稿，比特币24小时内上涨0.69%，报4.41万美元，昨晚一度跌破4.2万美元；Solana涨超5%，BNB、XRP、HYPE涨超3%，以太坊涨0.50%。 周末，多家科技巨头传出新消息。据报道， 特斯拉 已与 英特尔 就由 英特尔 代工其 AI芯片 事宜进行磋商。此举是为应对Terafa",
-     "source": "东方财富资讯",
-     "zh": "突然集体拉升！多家科技巨头传来大消息！"
+     "title": "公安部网安局：“底层模型已备案”不是应用层的免责牌",
+     "link": "http://www.eeo.com.cn/2026/1206/1115375.shtml",
+     "pubDate": "Sun, 06 Dec 2026 13:26:09 +0800",
+     "summary": "中新经纬12月6日电 公安部网安局6日通过微信公众号发文称，生成式人工智能安全，需要我们共同维护。 公安部网安局称，公安机关依照《公安机关网络空间安全监督检查办法》(公安部令第176号)的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处理者等履行法律法规规定的网络安全、数据安全、信息安全义务情况开展监督检查，以防范、治理网络违法犯罪。 2026...",
+     "source": "经济观察网",
+     "zh": "公安部网安局：“底层模型已备案”不是应用层的免责牌"
     },
     {
      "title": "Could Buffett have thrived in a post-American world?",
@@ -2369,28 +2385,20 @@
      "zh": "Chipmakers seek to reduce dependence on Nvidia"
     },
     {
-     "title": "市场反弹空间打开！中资+外资机构最新研判",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948511715.html",
-     "pubDate": "Sun, 06 Dec 2026 12:47:00 +0800",
-     "summary": "近日， 高盛 、 摩根大通 、 中信证券 、 富达 国际等中外资机构先后发布2027年投资展望，多数认为A股市场 估值调整已反映悲观预期 ，当前风险偏好处于较低水平，叠加政策托底生效，这预示着未来的投资回报偏正向，利润率边际改善有望推动估值修复。 投资者持仓最为集中的AI板块，风险出清可能已接近尾声，不过需要调整增速预期，同时观察 人工智能 投资能否转化为需求和收入，盈利和自由现金流是否迎来拐点或出现改善。 市场调整已反映悲观预期 不管中资还是外资机构，不管卖方还是买方机构，多数认为当前市场估值已反映悲观预期，市场反弹空间打开。 中信证券 策略团队认为，市场调整已于今年前置，大部分板块估值收缩",
-     "source": "东方财富资讯",
-     "zh": "市场反弹空间打开！中资+外资机构最新研判"
+     "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+     "link": "http://www.eeo.com.cn/2026/1206/1115230.shtml",
+     "pubDate": "Sun, 06 Dec 2026 11:52:15 +0800",
+     "summary": "上证报中国证券网讯（记者 于祥明）12月6日记者从国家能源局获悉，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。 我国海上风电年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。海上风电在盘活海洋风能资源、保障电力稳定供应、推动能源绿色低碳转型等方面发挥的作用愈发明显。</p...",
+     "source": "经济观察网",
+     "zh": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半"
     },
     {
-     "title": "美股步入“不眠时代”：23小时博弈明晨开启 科技巨头将成主战场？",
-     "link": "https://stock.eastmoney.com/news/11228,202612063948505951.html",
-     "pubDate": "Sun, 06 Dec 2026 12:10:01 +0800",
-     "summary": "随着 纳斯达克 与纽约证券交易所旗下NYSE Arca等五家美国证券交易所，即将于北京时间明晨10点(当地时间周日晚21点)正式上线新的夜盘交易时段——美股交易日将被实质性拓宽至 23小时 。 与以往依靠另类交易系统(ATS)撮合的非正式时段不同，两大顶级交易所的“正规军”入场，标志着美股底层交易机制和结构迎来了数十年未有之剧变。 尽管目前市场的关注点主要停留在“投资者将能随时下单”的表层便利，但该机制对美股现货市场定价、科技巨头跨时区博弈，以及极端行情风控体系，无疑也将带来深层重塑。 科技巨头将成主战场？ 分析人士指出，受亚太投资者对 人工智能 及成长题材的追捧驱动， 英伟达 、 特斯拉 、",
-     "source": "东方财富资讯",
-     "zh": "美股步入“不眠时代”：23小时博弈明晨开启 科技巨头将成主战场？"
-    },
-    {
-     "title": "周末要闻汇总：证监会拟立处罚新规 严打内幕交易“老鼠仓”",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948509391.html",
-     "pubDate": "Sun, 06 Dec 2026 11:49:47 +0800",
-     "summary": "本周末影响市场的重要资讯有： 证监会拟立处罚新规，严打内幕交易“老鼠仓”；多家地方性中小银行下调存款利率；美国11月非农意外减少0.6万人，交易员削减加息押注；特朗普坚定支持英伟达首席执行官黄仁勋；纳斯达克将开启23小时“通宵交易”；英伟达暴跌近8%，确认推迟提交10-Q报告，称内部控制存在“重大缺陷”；资金大出逃，加密货币全线跳水；预测市场：黄仁勋2028年前离职的概率升至接近50%；恒生科技指数大调整，纳入立讯精密、中际旭创、宁德时代、澜起科技等；AI模型加速破解加密技术，Anthropic与OpenAI将后量子密码迁移提前至2027年上半年；事关脑机接口，国家级脑机接口数据中心启动筹建；",
-     "source": "东方财富资讯",
-     "zh": "周末要闻汇总：证监会拟立处罚新规 严打内幕交易“老鼠仓”"
+     "title": "渣打银行遭遇大范围数字银行服务中断",
+     "link": "http://www.eeo.com.cn/2026/1206/1115229.shtml",
+     "pubDate": "Sun, 06 Dec 2026 11:52:12 +0800",
+     "summary": "中新经纬12月6日电 据彭博社6日消息，渣打银行的数字银行服务遭遇了长达数小时的故障，影响了亚洲和非洲各地的客户。 该银行在印度、巴基斯坦、新加坡、肯尼亚和博茨瓦纳等市场的网站发布了有关数字服务维护的通知，但没有解释中断的原因或预计持续时间。 在包括新加坡和印度在内的多个国家，与该银行相关的服务中断是跟踪网站Downdetector上报告最多的问题。 渣打银行发言人尚未回复彭博社记者的置评请求邮...",
+     "source": "经济观察网",
+     "zh": "渣打银行遭遇大范围数字银行服务中断"
     },
     {
      "title": "从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮",
@@ -2415,14 +2423,6 @@
      "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨款12月11日到期，两党谈判卡在伊朗军事行动条款，若未续期，12月12日起部分机构停摆，将打断12月非农与明年1月CPI的发布节奏。 最后是产业与黄仁勋。 下周一，美股将进入“23小时交易”的时代。美",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：美联储决议、美政府停摆倒计时、中国CPI与进出口"
-    },
-    {
-     "title": "两年244单并购交易 科创板企业加速整合全球资源",
-     "link": "https://stock.eastmoney.com/news/11134,202612063948499492.html",
-     "pubDate": "Sun, 06 Dec 2026 10:59:59 +0800",
-     "summary": "随着科创板并购重组市场化改革持续深化，上市公司产业整合步伐有所加快，部分企业还在全球寻找优质资源，以匹配其发展需求。 自“科八条”“并购六条”发布以来，截至2026年10月底，科创板累计新披露并购交易 244单 ，包括 23单海外资产收购 ，产业链整合与全球化布局成为重要方向。 这其中， 凌云光 （688400.SH）收购丹麦 机器视觉 企业JAI，为这一趋势下的代表性案例。2024年底签署收购协议后， 凌云光 于2025年至2026年持续推进内部整合。今年前9个月，JAI销售额同比实现大幅度增长。从治理架构调整、管理团队融合，到软件算法与海外硬件产品协同， 凌云光 正尝试将并购获得的海外资源",
-     "source": "东方财富资讯",
-     "zh": "两年244单并购交易 科创板企业加速整合全球资源"
     },
     {
      "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 08:51:55",
+ "generated_at": "2026/12/6 08:57:48",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
+     "link": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
+     "pubDate": "Sun, 06 Dec 2026 00:43:16 +0000",
+     "summary": "BEVs remain in high demand in Europe, with pure electrics reaching a record 32% share last month thanks to 358,000 fully electric passenger cars being registered in Europe. That is a 53%(!) increase year over year (YoY). By comparison, in October 2025, the BEV share was 21%…. Not bad, eh? ... [conti",
+     "source": "CleanTechnica",
+     "zh": "BMW Wins in 32% BEV Share European Market — October EV Sales Update"
+    },
+    {
      "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
      "link": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
      "pubDate": "Sat, 05 Dec 2026 18:00:00 -0600",
@@ -968,14 +976,6 @@ window.INDUSTRY_DATA = {
      "summary": "In stark contrast to what we just saw from XPENG, NIO did not have a good month last month. Its deliveries were down 5% year over year. The good news, I guess, is that sales were up (by the slightest amount) month over month, rising from 34,246 to 34,323. (Deliveries ... [continued] The post NIO Sal",
      "source": "CleanTechnica",
      "zh": "NIO Sales Down 5%"
-    },
-    {
-     "title": "XPENG Sales Soar 63%, Shattering Previous Monthly Best!",
-     "link": "https://cleantechnica.com/2026/12/04/xpeng-sales-soar-63-shattering-previous-monthly-best/",
-     "pubDate": "Sat, 05 Dec 2026 01:56:48 +0000",
-     "summary": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh, and by the way, October’s sales were far and away a monthly best ... [continued] The post XPENG Sale",
-     "source": "CleanTechnica",
-     "zh": "XPENG Sales Soar 63%, Shattering Previous Monthly Best!"
     },
     {
      "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
@@ -1781,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "The bitter lesson for agent memory",
      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
      "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 20 # Comments: 1",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 35 # Comments: 3",
      "source": "Hacker News",
      "zh": "The bitter lesson for agent memory"
     },
@@ -1853,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Secret Elliptic Curveballs",
      "link": "https://www.netmeister.org/blog/curveballs.html",
      "pubDate": "Sat, 05 Dec 2026 23:29:00 +0000",
-     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "Secret Elliptic Curveballs"
     },
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
      "pubDate": "Sat, 05 Dec 2026 22:28:18 +0000",
-     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 14 # Comments: 7",
+     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 18 # Comments: 12",
      "source": "Hacker News",
      "zh": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models"
     },
@@ -1877,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
      "link": "https://d20bench.com",
      "pubDate": "Sat, 05 Dec 2026 21:38:56 +0000",
-     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 13 # Comments: 1",
+     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 15 # Comments: 1",
      "source": "Hacker News",
      "zh": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
     },
@@ -1885,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "RSS Still Works",
      "link": "https://toolbox.rss.here.now/",
      "pubDate": "Sat, 05 Dec 2026 21:37:19 +0000",
-     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 204 # Comments: 82",
+     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 214 # Comments: 83",
      "source": "Hacker News",
      "zh": "RSS Still Works"
     },
@@ -1893,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Royal Society Publishing Photography Competition Finalists 2026",
      "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
      "pubDate": "Sat, 05 Dec 2026 21:37:08 +0000",
-     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 37 # Comments: 3",
+     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 39 # Comments: 3",
      "source": "Hacker News",
      "zh": "Royal Society Publishing Photography Competition Finalists 2026"
     },
@@ -2242,54 +2242,6 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "5艘油轮发生爆炸！霍尔木兹海峡最新消息→",
-     "link": "https://finance.eastmoney.com/news/11233,202612063948483618.html",
-     "pubDate": "Sun, 06 Dec 2026 08:36:14 +0800",
-     "summary": "伊朗伊斯兰革命卫队海军当地时间5日发表声明说，5艘“违规”油轮当天傍晚在霍尔木兹海峡东部海域发生爆炸并起火。 声明说，这些油轮关闭定位系统，试图夜间经霍尔木兹海峡南部未经授权的航线秘密运出原油，在该海峡东部海域以船对船方式向超级油轮转运原油时发生爆炸并起火。 声明警告说，关闭定位系统、选择未经授权的航线以及秘密转运货物等行为无法保证船只安全通行。无视航行警告和安全规定可能使船东资产、石油货物及船员生命面临严重风险。 美战机在霍尔木兹海峡附近坠毁 据美国《华尔街日报》当地时间4日报道，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。美国总统特朗普当天表示，坠机原因尚",
-     "source": "东方财富股票",
-     "zh": "5艘油轮发生爆炸！霍尔木兹海峡最新消息→"
-    },
-    {
-     "title": "山西13个部门下发通知 全面提升基层应急通信保障能力",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948483795.html",
-     "pubDate": "Sun, 06 Dec 2026 08:35:00 +0800",
-     "summary": "据山西经济日报，近日，省 通信 管理局、省发展改革委、省应急管理厅、省消防救援总队等13个部门联合印发《关于提升我省基层应急 通信 保障能力的通知》，着力筑牢全省基层应急 通信 “生命线、指挥线、保障线”。《通知》明确，到2027年，全省基层“空天地”一体化网络保障能力显著提升，灾害风险地区基层保底通信手段预置实现全覆盖，多方应急通信需求得到有效满足。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "山西13个部门下发通知 全面提升基层应急通信保障能力"
-    },
-    {
-     "title": "华人女子买了头等舱，坐定后被美航要求给白人乘客让座，工作人员甚至扬言报警",
-     "link": "https://finance.eastmoney.com/news/1373,202612063948483434.html",
-     "pubDate": "Sun, 06 Dec 2026 08:24:15 +0800",
-     "summary": "一名20多岁的年轻华人女性上周搭乘 美国航空 从纽约飞往芝加哥的班机，登机入座后竟被要求从头等舱降至经济舱，将座位让给白人乘客，工作人员甚至扬言报警。 美国《世界日报》通过社交媒体联系上这名华人女子Cindy。她4日表示，事发当时有两名白人男性乘客的头等舱座椅故障，航空公司却要求她与另一名印度裔男性乘客降舱让座。她并透露，美航事后并未主动退还票价差额，直到她联系该公司客户关系部门后，才获得差额退款。截至目前， 美航仍未向她道歉，除退还票价差额外，仅提供300美元旅行抵用金作为补偿。 Cindy表示，她于11月27日搭乘美航从纽约肯尼迪国际 机场 飞往芝加哥奥黑尔国际 机场 的班机。由于携带宠物",
-     "source": "东方财富股票",
-     "zh": "华人女子买了头等舱，坐定后被美航要求给白人乘客让座，工作人员甚至扬言报警"
-    },
-    {
-     "title": "马斯克将花费400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948482871.html",
-     "pubDate": "Sun, 06 Dec 2026 08:23:21 +0800",
-     "summary": "据了解，美国企业家马斯克旗下 半导体 制造项目Terafab方面正在接洽 阿斯麦 ，洽购最多约100台极紫外（EUV） 光刻机 。按每台约4亿美元估算，潜在订单规模高达 400亿美元 。若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一。 Terafab是马斯克旗下 特斯拉 与 SpaceX 推进的大型 半导体 制造项目，旨在建设超大规模芯片工厂，支撑自动驾驶、Optimus 机器人 以及太空轨道算力需求，该项目目前仍处于创立早期阶段，最终目标是把AI算力年产能提升至 1太瓦（TW） ，并计划将掩模版制作、光刻、 先进封装 与测试等环节整合在同一体系中，试图把芯片设计周期从数月缩短至几",
-     "source": "东方财富股票",
-     "zh": "马斯克将花费400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一"
-    },
-    {
-     "title": "6名以色列团结党议员将加入正直党",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948483370.html",
-     "pubDate": "Sun, 06 Dec 2026 08:19:28 +0800",
-     "summary": "当地时间12月5日晚，以色列正直党发表声明说，团结党6名议员已商定，打算尽快加入正直党，并与受命组建新政府的以色列正直党领导人埃森科特一道行动。届时，正直党在议会中的席位将由21席增至27席，与看守政府总理内塔尼亚胡领导的利库德集团在议会中的席位数持平。 正直党领导人埃森科特当晚在社交媒体发文，对6位团结党议员的加入表示欢迎。他说，“我们将携手实现选民所选择的变革。” 据以色列方面2日消息，埃森科特牵头的四党联盟成员、团结党领导人贝内特表态意图阻止新政府的组建，成为埃森科特组阁的“重大阻碍”。团结党6名议员3日发表联合声明表示，将继续单独同埃森科特进行组阁谈判，组建由埃森科特领导的政府。团结党",
-     "source": "东方财富股票",
-     "zh": "6名以色列团结党议员将加入正直党"
-    },
-    {
-     "title": "寒潮、大雾、暴雪！中央气象台连发预警",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948483044.html",
-     "pubDate": "Sun, 06 Dec 2026 08:16:00 +0800",
-     "summary": "中央气象台12月6日06时继续发布暴雪蓝色预警： 预计，12月6日08时至7日08时，内蒙古中部、陕西北部、山西中北部、河北西部和北部、北京西北部、吉林东南部、辽宁中东部、西藏东部等地部分地区有大到暴雪，其中，内蒙古中部、山西北部等地局地有大暴雪（20～21毫米）。上述部分地区新增积雪深度5～8厘米，局地可达13厘米以上。 防御指南： 1.政府及有关部门按照职责做好防雪灾和防冻害准备工作； 2.交通、铁路、 电力 、 通信 等部门应当进行道路、铁路、线路巡查维护，做好道路清扫和积雪融化工作； 3.行人注意防寒防滑，驾驶人员小心驾驶，车辆应当采取防滑措施； 4.农牧区和种 养殖业 要储备 饲料 ",
-     "source": "东方财富股票",
-     "zh": "寒潮、大雾、暴雪！中央气象台连发预警"
-    },
-    {
      "title": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256",
      "link": "https://stock.eastmoney.com/news/1416,202612063948482394.html",
      "pubDate": "Sun, 06 Dec 2026 08:11:18 +0800",
@@ -2480,6 +2432,54 @@ window.INDUSTRY_DATA = {
      "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
      "source": "CNBC",
      "zh": "Trump names Michael Waltz as White House press secretary"
+    },
+    {
+     "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
+     "link": "https://wallstreetcn.com/articles/3787439",
+     "pubDate": "Sat, 05 Dec 2026 20:11:09 +0800",
+     "summary": "日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。 朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。 作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。",
+     "source": "华尔街见闻",
+     "zh": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑"
+    },
+    {
+     "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+     "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 12:00:09 GMT",
+     "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+     "source": "Financial Times",
+     "zh": "‘Warren Buffett’s town’: Omaha grieves for its local hero"
+    },
+    {
+     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+     "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+     "pubDate": "Sat, 05 Dec 2026 12:00:01 GMT",
+     "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+     "source": "CNBC",
+     "zh": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
+    },
+    {
+     "title": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统",
+     "link": "https://wallstreetcn.com/articles/3787436",
+     "pubDate": "Sat, 05 Dec 2026 19:54:06 +0800",
+     "summary": "12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。 知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。 消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈",
+     "source": "华尔街见闻",
+     "zh": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统"
+    },
+    {
+     "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
+     "link": "https://wallstreetcn.com/articles/3787435",
+     "pubDate": "Sat, 05 Dec 2026 19:23:39 +0800",
+     "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创\"跑赢大盘\"评级。 DeepSeek+华为：推理效率提升1.85倍 据伯恩斯坦测算，DeepSeek在华为昇腾95",
+     "source": "华尔街见闻",
+     "zh": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
+    },
+    {
+     "title": "明年，超万亿美元“股东解禁”冲击美股",
+     "link": "https://wallstreetcn.com/articles/3787434",
+     "pubDate": "Sat, 05 Dec 2026 18:53:00 +0800",
+     "summary": "随着Anthropic和SpaceX相继完成史上规模最大的IPO，美国股市正面临一场前所未有的股票供给压力测试。明年6月前后，仅这两家公司解禁的股份市值就将超过1.25万亿美元，叠加科技巨头集体从回购转向增发，美股供需格局正在发生结构性转变。 据《华尔街日报》5日报道，资管机构GMO和Acadian Asset Management的分析人士已就此发出警示。历史数据显示，IPO超额供给每增加1个百分点，未来一年的市场回报率平均下滑约4%。 股票供给的扩张并非仅来自IPO本身。以\"七巨头\"为代表的大型科技公司，过去12个月已从净回购转为净增发，合计净发行股票逾2750亿美元。这一翻转，正在从需求",
+     "source": "华尔街见闻",
+     "zh": "明年，超万亿美元“股东解禁”冲击美股"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 23:31:59",
+ "generated_at": "2026/12/6 23:52:04",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,10 +1746,34 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+     "link": "https://www.ithome.com/1/037/793.htm",
+     "pubDate": "Sun, 06 Dec 2026 15:44:17 GMT",
+     "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。 IT之家从文中获悉，古尔曼提到，与 2007 年苹果为移动计算重新设计软件不同，公司内部似乎没有动力为这个新时代重新设计 iOS。相反，过去几年，苹果一直在现有基于应用的操作系统和界面中叠加人工智能技术和 Siri 助手功能，而非从根本上重新思考其软件以适应新的计算范式。 他认为，苹果有财务上的",
+     "source": "IT之家",
+     "zh": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店"
+    },
+    {
+     "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+     "link": "https://www.ithome.com/1/037/792.htm",
+     "pubDate": "Sun, 06 Dec 2026 15:39:20 GMT",
+     "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果预计将在 2027 年第一季度优先更新平价产品线，为广大消费者带来 iPhone 18、MacBook Air、MacBook Neo 等新品。 古尔曼表示，苹果 2027 年将优先推出多款平价产品， 率先登场的产品包括 iPhone 18、iPhone 18e、数字款 iPad、MacBook Air 和 MacBook Neo 。WWDC 2027 临近时，部分定位更高端的产品才会发布。 同时古尔曼透露，iPhone Air 2 可能不会和其他 iPhone 新机同步推出，而是稍晚亮",
+     "source": "IT之家",
+     "zh": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列"
+    },
+    {
+     "title": "古尔曼：苹果用蘑菇纤维开发新材料，计划取代 TechWoven 科技织物",
+     "link": "https://www.ithome.com/1/037/791.htm",
+     "pubDate": "Sun, 06 Dec 2026 15:28:46 GMT",
+     "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日在新一期《Power On》通讯中透露，苹果在推出精织斜纹、科技织物后，仍在持续为 iPhone 配件探索皮革替代材料。 IT之家注：精织斜纹（FineWoven）是苹果 2023 年推出的一种合成材料，旨在取代皮革材质保护壳，但最终市场反响不佳。这款产品后来的继任者是科技织物（TechWoven），但实际表现仍然没有达到预期。 古尔曼表示， 苹果位于美国科罗拉多州博尔德市的研究团队 ， 正在研发一种以菌丝为基础的新材料 。菌丝体是蘑菇等真菌的纤维结构，这种材料目前正在实验室中培育，苹果希望未来能够实现大规模量产。",
+     "source": "IT之家",
+     "zh": "古尔曼：苹果用蘑菇纤维开发新材料，计划取代 TechWoven 科技织物"
+    },
+    {
      "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
      "link": "https://www.ithome.com/1/037/790.htm",
      "pubDate": "Sun, 06 Dec 2026 15:20:27 GMT",
-     "summary": "IT之家 12 月 6 日消息，据科技媒体 CNBC 报道，美国股市今日迎来重要里程碑， 纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天 、 每天 23 小时交易模式 ，让美股市场进一步向全球投资者全天候开放。 长期以来 ， 美股交易时间基本都是美东时间 9:30 至 16:00 ，在此之外提供有限的盘前、盘后交易。此次调整让交易窗口大幅延长，新增美东时间 21:00 至次日 04:00 的隔夜交易时段，每晚 20:00 至 21:00 交易暂停，以进行系统维护。 大摩分析师 Michael Cyprys 对此表示：“消费者越来越习惯随时获取服务。人们可以午夜在亚马逊下单、即",
+     "summary": "IT之家 12 月 6 日消息，据外媒 CNBC 报道，美国股市今日迎来重要里程碑， 纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天 、 每天 23 小时交易模式 ，让美股市场进一步向全球投资者全天候开放。 长期以来 ， 美股交易时间基本都是美东时间 9:30 至 16:00 ，在此之外提供有限的盘前、盘后交易。此次调整让交易窗口大幅延长，新增美东时间 21:00 至次日 04:00 的隔夜交易时段，每晚 20:00 至 21:00 交易暂停，以进行系统维护。 大摩分析师 Michael Cyprys 对此表示：“消费者越来越习惯随时获取服务。人们可以午夜在亚马逊下单、即时转",
      "source": "IT之家",
      "zh": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放"
     },
@@ -1770,28 +1794,20 @@ window.INDUSTRY_DATA = {
      "zh": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为"
     },
     {
-     "title": "中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金",
-     "link": "https://www.ithome.com/1/037/787.htm",
-     "pubDate": "Sun, 06 Dec 2026 14:55:47 GMT",
-     "summary": "IT之家 12 月 6 日消息，当地时间 12 月 2 日，2026 微软 Excel 世界锦标赛（MEWC）决赛在美国拉斯维加斯举办，中国选手张云翼（Zhang Yunyi）成功击败澳大利亚选手 Andrew Ngai，成为新一届 Excel 世界冠军， 获得 2 万美元 （IT之家注：现汇率约合 13.4 万元人民币） 奖金及冠军腰带 。 IT之家了解到，本次总决赛一共有 12 名选手晋级，比赛考题为 Stubborn Snails（顽固蜗牛），时长 40 分钟。赛事采用淘汰制，每隔 5 分钟淘汰积分榜排名最后的选手，直到剩余 6 人，随后进入最后 10 分钟的冠军争夺战。 这套考题包含 ",
-     "source": "IT之家",
-     "zh": "中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金"
+     "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+     "link": "https://twitter.com/ns123abc/status/2128911006709457268",
+     "pubDate": "Sun, 06 Dec 2026 14:46:23 +0000",
+     "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 26 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY"
     },
     {
-     "title": "黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询",
-     "link": "https://www.ithome.com/1/037/786.htm",
-     "pubDate": "Sun, 06 Dec 2026 14:37:20 GMT",
-     "summary": "IT之家 12 月 6 日消息，据 BBC 援引多名知情人士的消息报道称，英伟达 CEO 黄仁勋在参议院遭到的严厉质询，或许只是该国科技巨头即将迎来考验的前奏。 消息人士表示，特朗普的白宫宴会厅翻修工程将受到民主党的严格审查。批评人士认为，各公司向宴会厅翻修项目捐款是为了换取对本届政府的影响力。 该消息人士认为， 所有为该项目出资的公司负责人“至少都将被传唤参加监督听证会” 。向该项目提供资金的公司包括苹果、Meta、微软、谷歌、亚马逊、英伟达等。 IT之家从报道获悉，一名专门服务科技企业的美国政治顾问透露， 许多大型科技公司内部已经开始在所谓的“作战室”举行会议 ，期间公司高管们正在其中推演",
-     "source": "IT之家",
-     "zh": "黄仁勋或许只是开始：消息称美国多家科技公司成立“作战室”，模拟应对质询"
-    },
-    {
-     "title": "长虹电视熊猫懒 Pro 发布：内置熊猫交互内容、机身最厚仅 3.9cm，补贴到手价 6499 元起",
-     "link": "https://www.ithome.com/1/037/784.htm",
-     "pubDate": "Sun, 06 Dec 2026 14:35:18 GMT",
-     "summary": "IT之家 12 月 6 日消息，12 月 3 日至 5 日，2026—2027 赛季国际雪联滑雪大跳台世界杯（北京站）在北京举行，长虹电视作为赛事官方冠名赞助商，携熊猫懒系列及追光 Q60S Pro 亮相。 据“长虹电视”公众号介绍，熊猫懒 Pro 内置全场景熊猫交互内容，IT 之家附主要功能如下： 熊猫语音交互：依托长虹智慧家居 App，支持语音找内容、调设置等常用操作，一句话即可完成； 熊猫小白：开机后自动以挥手、打哈欠等动作与用户互动，响应语音指令并解答电视使用中的常见问题； 熊猫专属内容频道与主题壁纸：支持将熊猫 IP 从语音助手延伸至内容与桌面。 外观上，该机机身 最厚处 3.9cm",
-     "source": "IT之家",
-     "zh": "长虹电视熊猫懒 Pro 发布：内置熊猫交互内容、机身最厚仅 3.9cm，补贴到手价 6499 元起"
+     "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+     "link": "https://rootbar.app/",
+     "pubDate": "Sun, 06 Dec 2026 14:23:59 +0000",
+     "summary": "Article URL: https://rootbar.app/ Comments URL: https://news.ycombinator.com/item?id=50784033 Points: 6 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project"
     },
     {
      "title": "编辑部折戟优衣库，时尚圈翻车舆论场",
@@ -1813,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "LLM UI Smells and How to Avoid Them",
      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
      "pubDate": "Sun, 06 Dec 2026 13:36:11 +0000",
-     "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 117 # Comments: 67",
+     "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 159 # Comments: 80",
      "source": "Hacker News",
      "zh": "LLM UI Smells and How to Avoid Them"
     },
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "An Antikythera Field Trip",
      "link": "https://analogue.press/p/an-antikythera-field-trip",
      "pubDate": "Sun, 06 Dec 2026 12:57:20 +0000",
-     "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 14 # Comments: 1",
+     "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 22 # Comments: 3",
      "source": "Hacker News",
      "zh": "An Antikythera Field Trip"
     },
@@ -1853,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Local models are good enough now",
      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
      "pubDate": "Sun, 06 Dec 2026 12:32:50 +0000",
-     "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 132 # Comments: 62",
+     "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 198 # Comments: 121",
      "source": "Hacker News",
      "zh": "Local models are good enough now"
     },
@@ -1968,22 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
      "source": "WIRED",
      "zh": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed"
-    },
-    {
-     "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
-     "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
-     "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
-     "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
-     "source": "WIRED",
-     "zh": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond"
-    },
-    {
-     "title": "Temu德国站要求提交包装法注册号，LUCID注册卡在审核，回款周期会被拖多久？",
-     "link": "https://www.baijing.cn/question/639210",
-     "pubDate": "Sun, 06 Dec 2026 08:57:52 +0000",
-     "summary": "上周Temu德国站后台弹通知，要求限期提交LUCID包装法注册号，否则相关SKU下架。我们做的是厨房小家电，欧洲区月销约40万欧元，团队12人，德国占一半。已在LUCID提交注册，但审核卡在经销商授权那一步，半个月没动静。现在两难：继续等审核，还是先找德国本地包装回收公司签合约拿号？更担心的是，如果SKU被下架、履约时效从原来的5天掉到10天以上，Temu的回款周期会不会从T+7拉长到T+14甚至更久？有同行在德国站走过这个流程的，从提交到拿到号实际花了多久，期间资金压了多少？",
-     "source": "白鲸出海",
-     "zh": "Temu德国站要求提交包装法注册号，LUCID注册卡在审核，回款周期会被拖多久？"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Think your Mac has been hacked? Take these steps immediately",
+     "link": "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately/",
+     "pubDate": "Sun, 06 Dec 2026 15:45:00 +0000",
+     "summary": "Getting your computer offline is the best way to start dealing with the issue.",
+     "source": "Engadget",
+     "zh": "Think your Mac has been hacked? Take these steps immediately"
+    },
+    {
+     "title": "How to use one-handed mode on your smartphone",
+     "link": "https://www.engadget.com/2333653/how-to-use-one-handed-mode-smartphone/",
+     "pubDate": "Sun, 06 Dec 2026 15:30:00 +0000",
+     "summary": "Learn how to use Reachability, the one-handed keyboard and other built-in settings to bring your screen closer to your thumb and make your phone easier to use.",
+     "source": "Engadget",
+     "zh": "How to use one-handed mode on your smartphone"
+    },
     {
      "title": "Apple developing new fake leather material to replace TechWoven: report",
      "link": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
@@ -2048,22 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "The holiday shopping season is here, and Apple Watch is always a popular gift. Apple’s lineup includes the affordable Apple Watch SE 3 and the more advanced Apple Watch Series 12. Here’s how those two Apple Watch models stack up… Apple Watch SE 3 GPS 40mm: from $199 (Reg. $249) Apple Watch SE 3 GPS ",
      "source": "9to5Mac",
      "zh": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?"
-    },
-    {
-     "title": "5 tips to keep your solar panels working efficiently this winter",
-     "link": "https://www.engadget.com/2333551/tips-to-keep-solar-panels-working-this-winter/",
-     "pubDate": "Sun, 06 Dec 2026 14:15:00 +0000",
-     "summary": "Less daylight and more inclement weather makes solar harder in the winter.",
-     "source": "Engadget",
-     "zh": "5 tips to keep your solar panels working efficiently this winter"
-    },
-    {
-     "title": "Four reasons why you might want to rethink building your own server",
-     "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
-     "pubDate": "Sun, 06 Dec 2026 14:00:00 +0000",
-     "summary": "Rising hardware costs are making this decision trickier than it used to be.",
-     "source": "Engadget",
-     "zh": "Four reasons why you might want to rethink building your own server"
     },
     {
      "title": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
@@ -2250,54 +2250,6 @@ window.INDUSTRY_DATA = {
      "zh": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy"
     },
     {
-     "title": "深夜，利好突袭！刚刚，直线大涨了",
-     "link": "https://finance.eastmoney.com/news/11228,202612063948602115.html",
-     "pubDate": "Sun, 06 Dec 2026 23:22:37 +0800",
-     "summary": "【导读】A股盘前又来一个好消息 中国基金报记者泰勒 大家好啊，深夜加个班。12月6日晚间， 英伟达 的暗盘股价暴涨超7%，带着其他AI科技股“小弟”一起直线拉升了。 消息面上，美国司法部长托德·布兰奇周日表示，司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋实施了任何犯罪行为。 布兰奇在接受采访时表示，司法部目前正在开展“多项调查”，调查对象涉及“各种可能违反美国出口管制法律的公司”。但他同时指出， 英伟达 一直在这些调查中为司法部提供协助。 11月23日，英伟达董事会决定让黄仁勋复任首席执行官。此前，美国总统特朗普在接受采访时表示，司法部“进行了一次相当不错的调查，他们认为黄仁勋本人已经",
-     "source": "东方财富股票",
-     "zh": "深夜，利好突袭！刚刚，直线大涨了"
-    },
-    {
-     "title": "特朗普：利率过高美联储难辞其咎，我们需要大幅降息",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948602070.html",
-     "pubDate": "Sun, 06 Dec 2026 23:21:09 +0800",
-     "summary": "特朗普在社交平台上发文称，美国利率太高了！美联储难辞其咎！我们支付的利率比那些没有我们的贸易支持就会破产的国家还要高。没有真正的通胀，有的是通缩。 房地产 市场因为美联储而‘死寂’，其他行业也将随之而来。我们不需要小幅降息，我们需要大幅降息，以便把赚到的钱用于偿还债务，而不是让利息越积越多。美联储必须迅速行动。时间至关重要！ （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "特朗普：利率过高美联储难辞其咎，我们需要大幅降息"
-    },
-    {
-     "title": "特朗普：美联储需要大幅降息以偿还债务",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
-     "pubDate": "Sun, 06 Dec 2026 23:19:16 +0800",
-     "summary": "特朗普在社交平台上发文称，美国利率太高了，美联储难辞其咎。 房地产 市场因为美联储而‘死寂’，其他行业也将随之而来。不需要小幅降息，需要大幅降息，以便把赚到的钱用于偿还债务，而不是让利息越积越多。美联储必须迅速行动。时间至关重要。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "特朗普：美联储需要大幅降息以偿还债务"
-    },
-    {
-     "title": "美股下周进入“23小时交易”时代：北京时间上午10时新增交易时段 22:30常规开盘不变",
-     "link": "https://stock.eastmoney.com/news/11228,202612063948601855.html",
-     "pubDate": "Sun, 06 Dec 2026 23:15:55 +0800",
-     "summary": "美股市场交易时间将迎来重大调整。自12月7日起， 纳斯达克 等多家美国交易所将启动每周5天、每天23小时的交易安排。按照北京时间，新增隔夜交易时段将于每日10:00开启，至17:00结束（冬令时），随后衔接原有盘前交易时段。 调整后，美股交易时间将覆盖北京时间周一10:00至周六09:00（冬令时），每日09:00至10:00暂停交易，以进行系统维护及相关业务处理。值得注意的是，美股传统常规交易时段仍为北京时间22:30至次日05:00，开盘及收盘竞价机制保持不变。这意味着，未来美股报盘将在传统22:30开盘之外，新增北京时间上午10:00这一重要观察节点。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美股下周进入“23小时交易”时代：北京时间上午10时新增交易时段 22:30常规开盘不变"
-    },
-    {
-     "title": "也门消息人士：一枚胡塞武装导弹发射后不久便在焦夫省哈拉格区坠毁",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948601924.html",
-     "pubDate": "Sun, 06 Dec 2026 23:14:11 +0800",
-     "summary": "也门消息人士：一枚胡塞武装导弹发射后不久便在焦夫省哈拉格区坠毁。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "也门消息人士：一枚胡塞武装导弹发射后不久便在焦夫省哈拉格区坠毁"
-    },
-    {
-     "title": "沙特首都利雅得传出巨响",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948601187.html",
-     "pubDate": "Sun, 06 Dec 2026 23:10:55 +0800",
-     "summary": "沙特阿拉伯首都利雅得6日晚传出巨响。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "沙特首都利雅得传出巨响"
-    },
-    {
      "title": "AI is changing the labor market — even if it’s not killing jobs",
      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
      "pubDate": "Sun, 06 Dec 2026 15:06:45 GMT",
@@ -2362,6 +2314,14 @@ window.INDUSTRY_DATA = {
      "zh": "Goldman Sachs sees S&P 500 earnings growth slowing to 11% in 2028 as AI risks mount"
     },
     {
+     "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+     "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 14:00:00 GMT",
+     "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+     "source": "MarketWatch",
+     "zh": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates"
+    },
+    {
      "title": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报",
      "link": "http://www.eeo.com.cn/2026/1206/1115900.shtml",
      "pubDate": "Sun, 06 Dec 2026 21:26:14 +0800",
@@ -2370,12 +2330,36 @@ window.INDUSTRY_DATA = {
      "zh": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报"
     },
     {
+     "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+     "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 13:00:00 GMT",
+     "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+     "source": "MarketWatch",
+     "zh": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom"
+    },
+    {
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 12:30:00 GMT",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
      "title": "The US Fed should hold its nerve on inflation",
      "link": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
      "pubDate": "Sun, 06 Dec 2026 12:00:07 GMT",
      "summary": "But rate-setters need to be increasingly wary of aggravating market ructions",
      "source": "Financial Times",
      "zh": "The US Fed should hold its nerve on inflation"
+    },
+    {
+     "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+     "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 12:00:00 GMT",
+     "summary": "Earnings are due from Adobe and Broadcom this week.",
+     "source": "MarketWatch",
+     "zh": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth."
     },
     {
      "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
@@ -2480,6 +2464,22 @@ window.INDUSTRY_DATA = {
      "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
      "source": "CNBC",
      "zh": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?"
+    },
+    {
+     "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+     "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 05:00:15 GMT",
+     "summary": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+     "source": "Financial Times",
+     "zh": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk"
+    },
+    {
+     "title": "The mighty dollar is back",
+     "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 05:00:07 GMT",
+     "summary": "AI boom and a reversal in US interest rate expectations drive sharp turnaround in the greenback",
+     "source": "Financial Times",
+     "zh": "The mighty dollar is back"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 02:01:12",
+ "generated_at": "2026/12/7 02:11:55",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "CEO Interview with Cameron Khorsandi of Bucket Labs",
+     "link": "https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/",
+     "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
+     "summary": "Cameron Khorsandi is Co-Founder and CEO of Bucket Labs, which builds AI for single crystal growth, the first step of the semiconductor supply chain. He has spent nearly a decade in enterprise software and AI, most recently working with executives from various industries to turn AI into measurable bu",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Cameron Khorsandi of Bucket Labs"
+    },
+    {
      "title": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/",
      "pubDate": "Sun, 06 Dec 2026 16:00:26 +0000",
@@ -471,14 +479,6 @@
      "summary": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Physical (AI) with Humanoid Robotics appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Let’s Get Physical (AI) with Humanoid Robotics"
-    },
-    {
-     "title": "CTO Interview with Anirudh Kothur of Tuple Technologies",
-     "link": "https://semiwiki.com/semiconductor-services/tuple-technologies/376922-cto-interview-with-anirudh-kothur-of-tuple-tech/",
-     "pubDate": "Thu, 03 Dec 2026 18:00:29 +0000",
-     "summary": "Anirudh Kothur is the CTO of Tuple Technologies, where he leads the engineering of Stratos, an AI-driven enterprise infrastructure platform designed for semiconductor development organizations. Stratos integrates EDA licensing, identity management, security, infrastructure monitoring, cost optimizat",
-     "source": "SemiWiki",
-     "zh": "CTO Interview with Anirudh Kothur of Tuple Technologies"
     },
     {
      "title": "ST to acquire PICadvanced, expanding its silicon photonics design and development",
@@ -841,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "London's AI Boom Is Short on Jobs, Oxford Economics Warns",
+     "link": "https://oilprice.com/Energy/Energy-General/Londons-AI-Boom-Is-Short-on-Jobs-Oxford-Economics-Warns.html",
+     "pubDate": "Sun, 06 Dec 2026 12:00:00 -0600",
+     "summary": "A boom in AI spending is making London the “engine of the UK’s growth” once again, economists have said, as the country is set to benefit from higher investment than European peers. Oxford Economics analysis has suggested that a rise in investment on information and communications (ICT) will benefit",
+     "source": "OilPrice",
+     "zh": "London's AI Boom Is Short on Jobs, Oxford Economics Warns"
+    },
+    {
      "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
      "link": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
      "pubDate": "Sun, 06 Dec 2026 10:00:00 -0600",
@@ -911,14 +919,6 @@
      "summary": "The world’s oceans hold an unfathomably vast amount of energy potential. At a time when the world’s energy assets and planetary boundaries are being stretched to their limit by the artificial intelligence boom and continued economic development, tapping into that energy via tidal and wave energy tec",
      "source": "OilPrice",
      "zh": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?"
-    },
-    {
-     "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
-     "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
-     "pubDate": "Sat, 05 Dec 2026 10:00:00 -0600",
-     "summary": "President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development. Over the last two years, Trump has tried to restrict the deployment of green energy through various executive orders and by reforming the energy sector as pa",
-     "source": "OilPrice",
-     "zh": "Trump’s Solar Crackdown Sparks Growing Republican Opposition"
     },
     {
      "title": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
@@ -1993,6 +1993,14 @@
    "total": 7,
    "items": [
     {
+     "title": "The reasons why you shouldn't set your video doorbell to record longer",
+     "link": "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/",
+     "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
+     "summary": "It's all about the storage (and other things.)",
+     "source": "Engadget",
+     "zh": "The reasons why you shouldn't set your video doorbell to record longer"
+    },
+    {
      "title": "How to schedule a text on your iPhone using the send later feature",
      "link": "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/",
      "pubDate": "Sun, 06 Dec 2026 17:45:00 +0000",
@@ -2031,14 +2039,6 @@
      "summary": "Repurposing that old computer monitor not only cuts down on electronic waste, but it can also help you be more productive as a second screen.",
      "source": "Engadget",
      "zh": "3 ways you can put an old monitor to good use"
-    },
-    {
-     "title": "Don't throw out your old PC power supply — do this instead",
-     "link": "https://www.engadget.com/2333733/dont-throw-out-old-power-supply-do-this-instead/",
-     "pubDate": "Sun, 06 Dec 2026 16:45:00 +0000",
-     "summary": "If you're the type who knows what an Arduino board is, the power supply in that PC you're about to dismantle could be part of your next project.",
-     "source": "Engadget",
-     "zh": "Don't throw out your old PC power supply — do this instead"
     },
     {
      "title": "Reader photos of the year mini-challenge begins: Show us your best shot from 2026",
@@ -2241,6 +2241,30 @@
    "total": 13,
    "items": [
     {
+     "title": "Consumer discretionary outperforms market during holiday season",
+     "link": "https://seekingalpha.com/news/4679769-consumer-discretionary-outperforms-market-during-holiday-season?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 13:05:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Consumer discretionary outperforms market during holiday season"
+    },
+    {
+     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 18:00:00 GMT",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "source": "MarketWatch",
+     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
+    },
+    {
+     "title": "稳市政策效果持续显现 多路资金加力入市",
+     "link": "https://stock.eastmoney.com/news/11215,202612073948623325.html",
+     "pubDate": "Mon, 07 Dec 2026 01:53:04 +0800",
+     "summary": "上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。 上海证券报记者获悉：10月初以来，A股上市公司 回购增持实施金额超过600亿元 ， 股票型ETF净申购近8000亿元 ；11月30日以来，新增融资买入额1900亿元左右。在业内人士看来，从产业资本真金 白银 投入，到杠杆资金理性回流，再到“国家队”持续加码，多路资金以更大力度入市，政策工具箱的充实与稳市机制的常态化，有望筑牢A股市场稳定运行的基础，并进一步增强市场信心。 回购增持力度明显加大 10月初以来，A股上市公司回购增持实",
+     "source": "东方财富股票",
+     "zh": "稳市政策效果持续显现 多路资金加力入市"
+    },
+    {
      "title": "房地产市场持续修复 二手房成交放量",
      "link": "http://www.eeo.com.cn/2026/1207/1115921.shtml",
      "pubDate": "Mon, 07 Dec 2026 01:52:27 +0800",
@@ -2273,6 +2297,14 @@
      "zh": "自贸离岸债扩容提质兼具多重意义"
     },
     {
+     "title": "埃森科特考虑申请延长组阁期限",
+     "link": "https://finance.eastmoney.com/news/1959,202612073948624952.html",
+     "pubDate": "Mon, 07 Dec 2026 01:42:25 +0800",
+     "summary": "据以色列方面6日消息，以色列正直党领导人埃森科特正考虑申请延长其组建政府的授权期限，该授权当天到期。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "埃森科特考虑申请延长组阁期限"
+    },
+    {
      "title": "Saylor says bitcoin's 'existing cryptography remains secure'",
      "link": "https://seekingalpha.com/news/4679794-saylor-says-bitcoins-existing-cryptography-remains-secure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 12:40:31 -0500",
@@ -2287,14 +2319,6 @@
      "summary": "已有495家公司完成董秘整改止付追索高管薪酬超1亿元 ◎记者梁银妍 近日，中国证监会有关部门负责人就新一轮上市公司治理专项行动进展情况答记者问时表示，截至目前， 违规占用资金已较峰值减少98% 。下一步，证监会将保持整治违规占用担保高压态势，坚决遏制增量、化解存量、分类处置、从严追责，并积极配合有关部门推动背信损害上市公司利益罪相关司法解释出台。 该负责人还提到，2026年4月组织开展新一轮专项行动以来，截至11月底：沪深北证券交易所已有 495家 原董秘不符合规定的上市公司完成了董秘更换或兼职整改；投服中心累计已向84家上市公司公开提名独立董事；已成功止付追索的高管绩效薪酬金额合计 超过1亿",
      "source": "东方财富股票",
      "zh": "证监会通报上市公司治理专项行动阶段性进展"
-    },
-    {
-     "title": "稳市政策效果持续显现 多路资金加力入市",
-     "link": "https://stock.eastmoney.com/news/11215,202612073948623325.html",
-     "pubDate": "Mon, 07 Dec 2026 01:40:04 +0800",
-     "summary": "◎记者梁银妍 上市公司回购增持力度明显加大，下调融资保证金比例加速释放增量资金，“国家队”入市护盘信号清晰……围绕稳市场稳预期，系列政策接续落地见效，资金端的变化正在向预期端传导。 上海证券报记者获悉：10月初以来，A股上市公司 回购增持实施金额超过600亿元 ， 股票型ETF净申购近8000亿元 ；11月30日以来，新增融资买入额1900亿元左右。在业内人士看来，从产业资本真金 白银 投入，到杠杆资金理性回流，再到“国家队”持续加码，多路资金以更大力度入市，政策工具箱的充实与稳市机制的常态化，有望筑牢A股市场稳定运行的基础，并进一步增强市场信心。 回购增持力度明显加大 10月初以来，A股上市",
-     "source": "东方财富股票",
-     "zh": "稳市政策效果持续显现 多路资金加力入市"
     },
     {
      "title": "三十载砺剑 珠海航展“蝶变”见证中国制造奇迹",
@@ -2319,14 +2343,6 @@
      "summary": "□ 华安证券 ：A股微观流动性已有边际改善，海外扰动持续加剧的可能性有限 □ 方正证券 ：如果市场出现二次探底，将是布局反弹行情的较 好时 机 □ 中银国际证券：投资者应保持定力与耐心，借助A股二次回踩的窗口积极寻找高性价比标的 □ 中国银河 证券：随着美股23小时交易落地，原有隔夜信息缓冲作用弱化，海外定价信号传导即时化 □ 华西证券 ：建议均衡配置“稳健”与“弹性”两条主线 □ 国金证券 ：建议投资者持续关注大宗商品，以及产能周期处于健康状态的消费、原材料、 机械设备 板块 □ 中信证券 ：建议投资者采取长线思维配置，聚焦“杠铃中段”质量型组合 ◎记者汪友若 过去一周，A股整体先扬后抑。1",
      "source": "东方财富股票",
      "zh": "短期扰动不改修复行情 A股韧性有望逐步显现"
-    },
-    {
-     "title": "脑机接口产业加速破局 产业链协同打开发展新空间",
-     "link": "https://finance.eastmoney.com/news/1355,202612073948623016.html",
-     "pubDate": "Mon, 07 Dec 2026 01:39:42 +0800",
-     "summary": "近日，在上海举行的浦江创新论坛·2026 脑机接口 大会上，三位脊髓损伤受试者端坐轮椅之上，抬手、落笔，在平板电脑上一笔一画认真地写下十个字：“ 脑机接口 临床应用元年 ”。在业内看来，这歪扭却坚定的笔画背后，是患者的亲身蜕变，也是国产脑机技术突破桎梏、赋能生命康复最真实和最有力量的临床答卷。 脑机接口 ，被称为下一代的交互入口。它连接的不只是大脑与机器，更是科学与产业、 医院 与场景、今天的实验室与明天的生活。上海证券报记者采访获悉，随着脑机接口单点技术的突破，产业链协同正在成为加速破局、打开发展新空间的关键所在。 新品竞发：前沿技术集中亮相 多款脑机接口领域前沿技术和产品在本次大会上迎来首",
-     "source": "东方财富股票",
-     "zh": "脑机接口产业加速破局 产业链协同打开发展新空间"
     },
     {
      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
@@ -2401,14 +2417,6 @@
      "zh": "Trump calls for a 'giant' Fed rate cut this week"
     },
     {
-     "title": "The Clorox Company is the top gainer among consumer staples in November; Philip Morris is biggest drag",
-     "link": "https://seekingalpha.com/news/4679754-the-clorox-company-is-the-top-gainer-among-consumer-stables-in-november-philip-morris-is-biggest-drag?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 11:05:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "The Clorox Company is the top gainer among consumer staples in November; Philip Morris is biggest drag"
-    },
-    {
      "title": "America must not turn its chip controls on allies",
      "link": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
      "pubDate": "Sun, 06 Dec 2026 16:00:08 GMT",
@@ -2433,6 +2441,22 @@
      "zh": "StanChart suffers digital outage while upgrading security systems"
     },
     {
+     "title": "特朗普敦促美联储大幅降息",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
+     "pubDate": "Sun, 06 Dec 2026 23:19:16 +0800",
+     "summary": "美国总统特朗普当地时间12月6日在社交媒体发文，批评美国利率过高，将责任归咎于美联储，并敦促美联储迅速大幅降息。特朗普称，美国利率“过高”，美国目前不存在真正的通胀，甚至出现了通货紧缩。他还表示，美国目前支付的利率高于一些依赖美国贸易支持、否则可能破产的国家。 特朗普称，美联储的利率政策导致美国住房市场陷入“停滞”，其他行业也可能受到影响。他强调，美国需要的不是小幅降息，而是大幅降息，以便将资金用于偿还债务，而不是继续支付不断累积的利息。特朗普敦促美联储尽快采取行动，并称“时间至关重要”。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "特朗普敦促美联储大幅降息"
+    },
+    {
+     "title": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
+     "link": "https://stock.eastmoney.com/news/11228,202612063948590259.html",
+     "pubDate": "Sun, 06 Dec 2026 22:22:52 +0800",
+     "summary": "美国司法部长托德·布兰奇当地时间12月6日在接受采访时表示，美国司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋涉嫌犯罪。布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但 英伟达 一直在配合相关调查。针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说法，布兰奇表示，他认同特朗普的判断。他指出，问题在于司法部是否掌握黄仁勋或 英伟达 犯罪的证据，对此答案是“绝对没有”。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
+    },
+    {
      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
      "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
      "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
@@ -2441,12 +2465,12 @@
      "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
     },
     {
-     "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-     "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 14:00:00 GMT",
-     "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
-     "source": "MarketWatch",
-     "zh": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates"
+     "title": "“吸金”超百亿后 脑机接口拼什么？",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948578589.html",
+     "pubDate": "Sun, 06 Dec 2026 21:29:56 +0800",
+     "summary": "2026年被称为 脑机接口 “临床应用元年”。 这一年，首款植入式 脑机接口 医疗器械 获批上市并开出首张处方，赛道融资规模预估已突破百亿元，多家头部企业启动上市进程， 脑机接口 正加速从实验室走向临床和市场。 热度之下，“场景”仍然是行业的“终极命题”。严肃医疗是技术攻坚和资本投入最集中的方向，但周期长、兑现慢；消费级产品早已进入市场，数量最多，却良莠不齐；工业、军事等新场景也在起步。哪些场景能率先跑通商业闭环？不同场景的价值锚点又在哪里？ 从更长远看，脑机接口还被视作AI时代人机交互的关键桥梁，有专家将其比作AI时代的“文艺复兴”。但要走到那一步，行业仍需回答一个更根本的问题：如何真正读懂",
+     "source": "东方财富资讯",
+     "zh": "“吸金”超百亿后 脑机接口拼什么？"
     },
     {
      "title": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报",
@@ -2455,30 +2479,6 @@
      "summary": "本文来源：时代财经 12 月 6 日晚，国家数据集团有限公司通过官微发布严正声明，公司近期接到群众举报，有不法分子冒用公司名义开发 APP、网页，谎称数据业务移交，宣称签到领积分兑换礼品。 公司表示，从未开发、运营上述 APP 与网页，也未授权任何主体开展相关活动；网传业务移交通知、文件、印章均系伪造。公司已向有关部门举报，并保留追责权利，提醒公众谨防受骗，信息以其官方账号为准。 国家数据集团...",
      "source": "经济观察网",
      "zh": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报"
-    },
-    {
-     "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
-     "link": "http://www.eeo.com.cn/2026/1206/1115886.shtml",
-     "pubDate": "Sun, 06 Dec 2026 19:26:14 +0800",
-     "summary": "本文来源：时代财经 12月6日下午，MiniMax创始人、CEO闫俊杰在伙伴日活动上公开复盘，国产大模型近期迭代速度不及海外，首要原因是国内基础模型不够大；其次，在强化学习（RL）环节上，没有海外做得好。 所谓模型不够“大”，指基座大模型预训练阶段，不具备足够参数量、足够高质量数据支撑的大基座。而强化学习，就是俗称的“调教”模型，让其成特定领域的专家大模型。 闫俊杰还主动对自家过往产品“开刀”...",
-     "source": "经济观察网",
-     "zh": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大"
-    },
-    {
-     "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
-     "link": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 11:12:24 GMT",
-     "summary": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
-     "source": "Financial Times",
-     "zh": "Trump is running out of time in Iran as Democrats vow to defund his war"
-    },
-    {
-     "title": "下周重磅日程：美联储加不加？加多少？",
-     "link": "https://wallstreetcn.com/articles/3787359",
-     "pubDate": "Sun, 06 Dec 2026 18:38:38 +0800",
-     "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨款12月11日到期，两党谈判卡在伊朗军事行动条款，若未续期，12月12日起部分机构停摆，将打断12月非农与明年1月CPI的发布节奏。 最后是产业与黄仁勋。 下周一，美股将进入“23小时交易”的时代。美",
-     "source": "华尔街见闻",
-     "zh": "下周重磅日程：美联储加不加？加多少？"
     }
    ]
   },

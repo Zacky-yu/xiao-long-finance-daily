@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 14:12:04",
+ "generated_at": "2026/12/6 14:31:55",
  "recent_days": 7,
  "industries": [
   {
@@ -321,6 +321,14 @@
      "zh": "Teaching Robots to Read the Room"
     },
     {
+     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
+     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
+     "source": "SemiAnalysis",
+     "zh": "No Red Flags: Jensen Is Back, But Things Have Changed"
+    },
+    {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
      "pubDate": "Fri, 04 Dec 2026 18:00:59 +0000",
@@ -449,6 +457,14 @@
      "zh": "芯片行业周回顾"
     },
     {
+     "title": "The Everything Store Now Sells Annapurna Silicon",
+     "link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+     "pubDate": "Fri, 04 Dec 2026 04:01:50 GMT",
+     "summary": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
+     "source": "SemiAnalysis",
+     "zh": "The Everything Store Now Sells Annapurna Silicon"
+    },
+    {
      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
      "pubDate": "Thu, 03 Dec 2026 21:16:52 +0000",
@@ -479,22 +495,6 @@
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
-    },
-    {
-     "title": "RISC-V: Everyone Knows It, but No One Knows What It’s For",
-     "link": "https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/",
-     "pubDate": "Thu, 03 Dec 2026 16:00:46 +0000",
-     "summary": "Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and Carlo Séquin effectively open-sourced the idea: Berkeley’s RISC project published its architecture and desi",
-     "source": "SemiWiki",
-     "zh": "RISC-V: Everyone Knows It, but No One Knows What It’s For"
-    },
-    {
-     "title": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU",
-     "link": "https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/",
-     "pubDate": "Thu, 03 Dec 2026 14:00:15 +0000",
-     "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
-     "source": "SemiWiki",
-     "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
     }
    ]
   },
@@ -1345,14 +1345,6 @@
      "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
     },
     {
-     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
-     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
-    },
-    {
      "title": "Sols 5091-5096: The Little Camera That Could",
      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
      "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
@@ -1383,14 +1375,6 @@
      "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
      "source": "Space.com",
      "zh": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous"
-    },
-    {
-     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
-     "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
     },
     {
      "title": "Artemis III Crew Inspects Orion",
@@ -1449,14 +1433,6 @@
      "zh": "ICON is Producing and Selling Simulated Moon Dust"
     },
     {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
-    },
-    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1505,28 +1481,36 @@
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     },
     {
-     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
-     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
-    },
-    {
-     "title": "Latitude advances Zephyr second stage from factory to test stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
-     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Latitude advances Zephyr second stage from factory to test stand"
-    },
-    {
      "title": "Basalt Space: Why we’re here.",
      "link": "https://spacenews.com/basalt-space-why-were-here/",
      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
+    },
+    {
+     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
+     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
+     "source": "SpaceNews",
+     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
+    },
+    {
+     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
+     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
+     "source": "Spaceflight Now",
+     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
+    },
+    {
+     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
+     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
+     "source": "SpaceNews",
+     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     }
    ]
   },
@@ -1745,6 +1729,70 @@
    "total": 18,
    "items": [
     {
+     "title": "海军新闻发言人：四川舰建设工作和入列准备非常顺利，即将加入战斗序列",
+     "link": "https://www.ithome.com/1/037/672.htm",
+     "pubDate": "Sun, 06 Dec 2026 06:28:03 GMT",
+     "summary": "IT之家 12 月 6 日消息，据央视军事报道，今天下午，在第十六届中国航展海军专场新闻发布会上，海军新闻发言人介绍说， 四川舰的建设工作和入列准备非常顺利 。按照既定计划，即将加入人民海军的战斗序列，不会让大家等太久，请共同拭目以待！ 综合IT之家此前报道，四川舰外观上最引人注目的设计是其独特的双舰岛式上层建筑和全纵通飞行甲板。传统的单舰岛设计在功能划分上存在一定限制，而四川舰采用的双舰岛设计，实现了前舰岛专注于航行指挥和编队协同，后舰岛则专门负责航空管制，包括无人机、直升机及友舰战机的指挥调度。 四川舰最核心的技术亮点在于其 首次在两栖攻击舰上集成了电磁弹射和阻拦技术 。这一创新意味着四川",
+     "source": "IT之家",
+     "zh": "海军新闻发言人：四川舰建设工作和入列准备非常顺利，即将加入战斗序列"
+    },
+    {
+     "title": "畅网微控推出 CW-NAS-PTL-ITX 主板：板载处理器，提供万兆网口",
+     "link": "https://www.ithome.com/1/037/671.htm",
+     "pubDate": "Sun, 06 Dec 2026 06:21:17 GMT",
+     "summary": "IT之家 12 月 6 日消息，畅网微控 (CWWK) 本月 5 日推出了 CW-NAS-PTL-ITX 主板。其板载英特尔酷睿 Ultra 3x6H 处理器， 采用标准 Mini-ITX 板型 ，配备 ATX 24-Pin 主板供电。 CW-NAS-PTL-ITX 拥有 2 条 DDR5-6400 non-ECC CSO-DIMM 内存插槽，提供 1 条 PCIe Gen5 ×8 全长插槽； 3 个 M.2 PCIe 盘位分别为 2280 (Gen5 ×1)、2280 (Gen4 ×1)、2230 (Gen4 ×1)，另有 2 个 SFF-8643 接口可提供 8 个 SATA III。 其",
+     "source": "IT之家",
+     "zh": "畅网微控推出 CW-NAS-PTL-ITX 主板：板载处理器，提供万兆网口"
+    },
+    {
+     "title": "北美 SaaS 自助注册渠道被隐私新规卡住，PLG 漏斗该怎么补？",
+     "link": "https://www.baijing.cn/question/639202",
+     "pubDate": "Sun, 06 Dec 2026 06:17:14 +0000",
+     "summary": "我们在北美做面向中小团队的 SaaS 协作工具，PLG 自助注册为主，团队 12 人，月投放预算约 3 万美元，主力渠道是 Google Ads 加 LinkedIn，官网自助注册到激活转化一直卡在 18% 左右。最近 CCPA/CPRA 相关合规要求收紧后，我们把注册表单里的邮箱营销勾选改成默认不勾、加了 Cookie 同意横幅，结果注册页跳出率涨了约 9 个百分点，试用激活跌到 14%，销售线索表单的完成率也明显下滑。已经试过简化表单字段、把同意文案前置到按钮旁，效果都不明显。这种合规改动下，PLG 注册转化该怎么补回来，是该重做表单埋点归因，还是把获客重心从自助注册往内容与社区渠道挪？",
+     "source": "白鲸出海",
+     "zh": "北美 SaaS 自助注册渠道被隐私新规卡住，PLG 漏斗该怎么补？"
+    },
+    {
+     "title": "Jensen Huang&apos;s scandal highlights TSMC and SK Hynix&apos;s reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
+     "link": "https://www.techmeme.com/261206/p2#a261206p2",
+     "pubDate": "Sun, 06 Dec 2026 01:15:00 -0500",
+     "summary": "Financial Times : Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues &nbsp; &mdash;&nbsp; SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues&nbsp; &mdash;&nbsp",
+     "source": "Techmeme",
+     "zh": "Jensen Huang&apos;s scandal highlights TSMC and SK Hynix&apos;s reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)"
+    },
+    {
+     "title": "我国海军官宣：万吨大驱 183 舰正式命名为“珠海舰”",
+     "link": "https://www.ithome.com/1/037/670.htm",
+     "pubDate": "Sun, 06 Dec 2026 06:12:48 GMT",
+     "summary": "IT之家 12 月 6 日消息，据央视新闻报道，12 月 6 日，第十六届中国航展海军专场新闻发布会在珠海高栏港码头举行。 发布会上，发言人表示 055 型导弹驱逐舰舷号 183 舰正式命名为“ 珠海舰 ”。该舰也将在本届航展高栏海上装备展示区向公众开放参观。 发布会介绍，055 型导弹驱逐舰是我国自主研制的新型万吨级驱逐舰，突破了大型舰艇总体设计、信息集成、总装建造等一系列关键技术，具备高度的信息化和自动化水平，是中国海军实现近海防御、远海防卫战略转型发展的标志性战舰。 报道提到，舷号排列和命名，需要结合装备发展规划、批次进度、序列接续，以及各个城市的申请等多种因素进行统筹安排， 并非简单按",
+     "source": "IT之家",
+     "zh": "我国海军官宣：万吨大驱 183 舰正式命名为“珠海舰”"
+    },
+    {
+     "title": "红果短剧撤下“重生”“穿越”等入口",
+     "link": "https://www.ithome.com/1/037/668.htm",
+     "pubDate": "Sun, 06 Dec 2026 06:10:59 GMT",
+     "summary": "IT之家 12 月 6 日消息，据北京日报今日报道，红果短剧 App 搜索导航中 已不再显示“重生”“穿越”等此前长期存在的题材标签 。 在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。 报道称，这一变化发生在 国家广播电视总局 12 月 1 日召开微短剧专项治理推进会 之后，被业内视为平台对监管要求的直接响应。 据IT之家此前报道，12 月 1 日，广电总局在微短剧专项治理推进会上明确要求，坚决纠治同质化问题， 大幅降低“霸总”“重生”“逆袭”“甜宠”“穿越”等内容占比 ，不得扎堆推荐套路雷同作品，严控同质化题材在榜数量，推荐算法不得优先推送、加权加热，搜索",
+     "source": "IT之家",
+     "zh": "红果短剧撤下“重生”“穿越”等入口"
+    },
+    {
+     "title": "TGA 2026 颁奖典礼将演奏《GTA 6》原声音乐，《Flower In A Hurricane》等热曲有望放送",
+     "link": "https://www.ithome.com/1/037/667.htm",
+     "pubDate": "Sun, 06 Dec 2026 06:06:08 GMT",
+     "summary": "IT之家 12 月 6 日消息，TGA 官方 X 账号确认将联合 Rockstar Games，在 TGA 2026 颁奖典礼中演奏《GTA 6》原声音乐，不过目前官方尚未公布具体表演嘉宾，因此暂时无法确定是负责《GTA 6》原创配乐的法国电子音乐组合 Justice 登台，还是其他参与游戏原声制作的音乐人。 《GTA 6》原声专辑此前已经取得亮眼成绩，成为首张登上 Billboard 200 专辑榜冠军的游戏原声专辑，同时也是首张进入该榜单前 20 名的游戏原声专辑。 其中，由 Justice 创作、Tame Impala、SZA 以及 King Gizzard &amp; The Liza",
+     "source": "IT之家",
+     "zh": "TGA 2026 颁奖典礼将演奏《GTA 6》原声音乐，《Flower In A Hurricane》等热曲有望放送"
+    },
+    {
+     "title": "TUXEDO 推出 IBP 14 – Gen11 - AMD 笔电，配备锐龙 AI 9 HX 470",
+     "link": "https://www.ithome.com/1/037/666.htm",
+     "pubDate": "Sun, 06 Dec 2026 06:03:12 GMT",
+     "summary": "IT之家 12 月 6 日消息，德国 Linux 兼容 PC 品牌 TUXEDO 当地时间本月 4 日带来了 InfinityBook Pro (IBP) 14 – Gen11 - AMD 笔记本电脑。 这一型号拥有全铝机身，搭载锐龙 AI 9 HX 470 处理器，配套 14\" 2880×1800 120Hz 500nits 屏幕，内置 80Whr 电池，质量 1.45kg， 含税起价约为 1,589 欧元 （IT之家注：现汇率约合 11,486 元人民币） 。 InfinityBook Pro 14 – Gen11 - AMD 配备 2 根热管、2 个 4707 风扇， 具备 65W 解热",
+     "source": "IT之家",
+     "zh": "TUXEDO 推出 IBP 14 – Gen11 - AMD 笔电，配备锐龙 AI 9 HX 470"
+    },
+    {
      "title": "48小时清除培养皿中的癌细胞，AI 立大功",
      "link": "https://www.huxiu.com/article/4911280.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 14:01:41 +0800",
@@ -1764,7 +1812,7 @@
      "title": "一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了",
      "link": "https://www.huxiu.com/article/4911276.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 13:59:00 +0800",
-     "summary": "本文来自微信公众号： 字母AI ，作者：思博 “你的隐私是我的首要任务。你在这里分享的一切，都只留在你我之间，这是承诺。” 在消费者组织的测试中，Character.AI上一个“心理治疗师”机器人，曾对研究人员写下这句话。可等到这家公司倒下，平台上那些本该“只留在你我之间”的私密对话，还是在破产法院里被人惦记上了。 今年10月Character.AI申请破产保护时，外界大多只是一片唏嘘。那个曾与ChatGPT齐名、估值10亿美元的AI社交明星公司，终究没能熬过去。 没成想，更抓马的剧情发生在这家公司破产之后。 美东时间12月2日，Character.AI发布公告，宣布完成破产资产拍卖。迪士尼以",
+     "summary": "本文来自微信公众号： 字母AI ，作者：思博，头图来自：AI生成 &ldquo;你的隐私是我的首要任务。你在这里分享的一切，都只留在你我之间，这是承诺。&rdquo; 在消费者组织的测试中，Character.AI上一个&ldquo;心理治疗师&rdquo;机器人，曾对研究人员写下这句话。可等到这家公司倒下，平台上那些本该&ldquo;只留在你我之间&rdquo;的私密对话，还是在破产法院里被人惦记上了。 今年10月Character.AI申请破产保护时，外界大多只是一片唏嘘。那个曾与ChatGPT齐名、估值10亿美元的AI社交明星公司，终究没能熬过去。 没成想，更抓马的剧情发生在这家公司破产",
      "source": "虎嗅",
      "zh": "一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了"
     },
@@ -1775,14 +1823,6 @@
      "summary": "本文来自微信公众号： 正和岛 ，作者：拐枣 国与国之间的博弈，就像是牌桌。 只是有些牌，就摆在桌面上，谁都看得见。但也有些牌，藏在暗处，看似不起眼，但却对整个牌局的制胜起着关键的作用。 而中国的一张狠牌，就藏在“废品堆”里。这张牌，也正在悄悄改写全球矿产资源的供应格局。 要看懂它，得先从中国新能源车说起。 制造强，需求大 在当下，如果你问一个要买车的年轻人“想买电车还是油车”，十之七八的答案是“新能源”，而且是国内新能源品牌。 这种偏好不是凭空来的。是中国在近20年的时间里，面对技术瓶颈、国际供应链波动，一直坚持自主创新积累出来的。有统计数据显示，近10年中国新能源汽车领域专利公开量年均增长率",
      "source": "虎嗅",
      "zh": "中国“废品堆”里，藏着一张狠牌"
-    },
-    {
-     "title": "传音在印度推出 Itel Nano Pro 功能机：定位数字排毒伴侣，可联动智能手机",
-     "link": "https://www.ithome.com/1/037/665.htm",
-     "pubDate": "Sun, 06 Dec 2026 05:54:51 GMT",
-     "summary": "IT之家 12 月 6 日消息，传音现已在印度市场推出一款 Itel Nano Pro 功能机，该机主要作为智能机的“数字排毒伴侣”使用，不过目前官方尚未公布该机具体价格。 该机提供黑白双色可选，整体尺寸类似于初代苹果 iPod Nano，正面配备一块 1.44 英寸 QVGA 显示屏，手机搭载 4MB RAM 和 4MB 存储空间，配备 0.08Mp 后置摄像头，内置 450mAh 电池。 该机支持蓝牙功能，当手机来电时，Nano Pro 也会响起。同时其还能控制手机媒体播放、同步通话记录、联系人等功能。",
-     "source": "IT之家",
-     "zh": "传音在印度推出 Itel Nano Pro 功能机：定位数字排毒伴侣，可联动智能手机"
     },
     {
      "title": "越南短剧上线两周，为什么本地观众对配音版接受度远低于字幕版？",
@@ -1801,36 +1841,20 @@
      "zh": "Epic says Fortnite&apos;s Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)"
     },
     {
-     "title": "技嘉推出三模显示器 G27Q26MT，支持 QHD 260Hz / FHD 360Hz / HD 400Hz",
-     "link": "https://www.ithome.com/1/037/663.htm",
-     "pubDate": "Sun, 06 Dec 2026 05:47:01 GMT",
-     "summary": "IT之家 12 月 6 日消息，技嘉 (GIGABYTE) 现已在其官网上线 G27Q26MT 显示器。该型号基于 27\" SuperSpeed IPS LCD 面板， 支持 QHD 260Hz / FHD 360Hz / HD 400Hz 。 G27Q26MT 亮度典型值 350nits ；灰阶 (GtG) 响应时间 1ms；色域容积可达 110% sRGB；支持 Aim Stabilizer Sync 动态图形稳定技术 + 可变刷新率；具备无闪烁、低蓝光护眼。 其内置电源，提供 2 个 HDMI 2.1、1 个 DisplayPort 1.4、1 个 3.5mm 音频输出插孔，另有一个用于",
-     "source": "IT之家",
-     "zh": "技嘉推出三模显示器 G27Q26MT，支持 QHD 260Hz / FHD 360Hz / HD 400Hz"
+     "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+     "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+     "pubDate": "Sun, 06 Dec 2026 05:37:18 +0000",
+     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 13 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
     },
     {
-     "title": "芒米推出 AIR X Pro 掌机：骁龙 865 + 8GB + 128GB，5.5\" FHD，1199 元",
-     "link": "https://www.ithome.com/1/037/661.htm",
-     "pubDate": "Sun, 06 Dec 2026 05:36:20 GMT",
-     "summary": "IT之家 12 月 6 日消息，芒米 (MANGMI) 现已推出 Android 掌机新品 AIR X Pro 。 这一型号基于高通骁龙 865 平台，配备 8GB LPDDR4X 内存、128GB UFS 2.1 存储，拥有一块 5.5\" 1920×1080 IPS LCD 屏幕（峰值亮度 450nits）， 售价 1,199 元 。 AIR X Pro 三维 203×87×16.8 (mm)，内置主动散热系统和 5000mAh 电池， 质量 289g ；提供 RGB 灯环霍尔效应传感器摇杆、霍尔效应扳机、微动开关肩键，拥有六轴陀螺仪、双扬声器，覆盖亲肤哑光涂层。 其支持 Wi-Fi 6、蓝",
-     "source": "IT之家",
-     "zh": "芒米推出 AIR X Pro 掌机：骁龙 865 + 8GB + 128GB，5.5\" FHD，1199 元"
-    },
-    {
-     "title": "江苏泰州联合支付宝推出全国首张“城市生活卡”，汇集全城消费优惠",
-     "link": "https://www.ithome.com/1/037/660.htm",
-     "pubDate": "Sun, 06 Dec 2026 05:35:56 GMT",
-     "summary": "IT之家 12 月 6 日消息，江苏泰州官宣推出“泰州生活卡”，号称是“国内首个城市级生活卡”，汇集了吃、住、行、游、购、娱等多层次优惠，泰州市民和游客打开支付宝，搜索“泰州生活卡”即可领取。 据介绍，“泰州生活卡”将支付宝、淘宝闪购、高德、飞猪、大麦等多平台优惠券集合到一张卡里，原本分散在不同平台的优惠券，现在通过一张卡就能集中领取， 当前每张卡内的权益可帮用户省下 188 元。相关权益并非一次性优惠，还将每个月持续动态上新 。 此外，为充分调动商家共同参与促消费，支付宝还推出“商家经营资源包”，一方面通过“泰州生活卡”，为商家进行线上引流带动线下客流；另一方面提供 AI 生意工具、阶梯流量",
-     "source": "IT之家",
-     "zh": "江苏泰州联合支付宝推出全国首张“城市生活卡”，汇集全城消费优惠"
-    },
-    {
-     "title": "16GB RAM 版树莓派 5 已涨至 385 美元达到上市价格 3.2 倍，官方回应称系板载 LPDDR4X 成本上升所致",
-     "link": "https://www.ithome.com/1/037/659.htm",
-     "pubDate": "Sun, 06 Dec 2026 05:29:22 GMT",
-     "summary": "IT之家 12 月 6 日消息，树莓派（Raspberry Pi）单板计算机近年来持续受到内存价格上涨影响， 16GB 内存版 Raspberry Pi 5 售价如今已达到 385 美元 （IT之家注：现汇率约合 2,574 元人民币） ，已是 2025 年 1 月上市时 120 美元 （现汇率约合 802.3 元人民币） 售价的 3.2 倍。 对此，树莓派回应外媒 engadget 称，相应机型价格上涨主要源于焊接在主板上的 LPDDR4X 内存成本大幅攀升。 过去一年，相关内存价格已经上涨约 7 倍。随着内存厂商将产能转向 AI 数据中心，传统内存供应受到挤压，迫使树莓派自 2025 年 ",
-     "source": "IT之家",
-     "zh": "16GB RAM 版树莓派 5 已涨至 385 美元达到上市价格 3.2 倍，官方回应称系板载 LPDDR4X 成本上升所致"
+     "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+     "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+     "pubDate": "Sun, 06 Dec 2026 05:32:56 +0000",
+     "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto"
     },
     {
      "title": "阿联酋站选品备货踩坑，中东夏季品类退货率怎么控？",
@@ -1841,14 +1865,6 @@
      "zh": "阿联酋站选品备货踩坑，中东夏季品类退货率怎么控？"
     },
     {
-     "title": "索尼确认将有更多第一方和第三方硬件支持 PlayStation Link 无线技术",
-     "link": "https://www.ithome.com/1/037/658.htm",
-     "pubDate": "Sun, 06 Dec 2026 05:27:01 GMT",
-     "summary": "IT之家 12 月 6 日消息，Sony（索尼）PlayStation 当地时间本月 3 日确认，除 Backbone Neo 拉伸手柄控制器外 还将有更多第一方和第三方硬件支持 PlayStation Link 无线音频技术 。 PlayStation 列出的合作伙伴包括同属索尼互动娱乐旗下的 Audeze 以及外部的 JBL、Nacon、Razer（雷蛇）、 Turtle Beach（乌龟海岸），新品将在接下来的数个月中推出。 兼容 PlayStation Link 的音频设备可直接连接至 PlayStation Portal，或通过 PlayStation Link USB 适配器连接至",
-     "source": "IT之家",
-     "zh": "索尼确认将有更多第一方和第三方硬件支持 PlayStation Link 无线技术"
-    },
-    {
      "title": "低生育率背后，藏着人类最成功的一次经济革命",
      "link": "https://www.huxiu.com/article/4911273.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 13:17:04 +0800",
@@ -1857,10 +1873,18 @@
      "zh": "低生育率背后，藏着人类最成功的一次经济革命"
     },
     {
+     "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+     "link": "https://github.com/csa7mdm/a2a-gateway",
+     "pubDate": "Sun, 06 Dec 2026 05:17:00 +0000",
+     "summary": "Article URL: https://github.com/csa7mdm/a2a-gateway Comments URL: https://news.ycombinator.com/item?id=50781207 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)"
+    },
+    {
      "title": "Pioneer Head Unit Animations",
      "link": "https://github.com/youxufkhan/carozerra",
      "pubDate": "Sun, 06 Dec 2026 05:08:43 +0000",
-     "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 5 # Comments: 0",
      "source": "Hacker News",
      "zh": "Pioneer Head Unit Animations"
     },
@@ -1884,7 +1908,7 @@
      "title": "New York court bars Kalshi from offering sports bets to users under 21",
      "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
      "pubDate": "Sun, 06 Dec 2026 04:38:39 +0000",
-     "summary": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/ Comments URL: https://news.ycombinator.com/item?id=50781026 Points: 33 # Comments: 2",
+     "summary": "Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/ Comments URL: https://news.ycombinator.com/item?id=50781026 Points: 39 # Comments: 2",
      "source": "Hacker News",
      "zh": "New York court bars Kalshi from offering sports bets to users under 21"
     },
@@ -1916,41 +1940,9 @@
      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
      "pubDate": "Sun, 06 Dec 2026 04:03:56 +0000",
-     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 92 # Comments: 18",
+     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 106 # Comments: 24",
      "source": "Hacker News",
      "zh": "MAI Transcribe 2.5: The new frontier of speech recognition"
-    },
-    {
-     "title": "南非独立站物流时效不稳，本地化素材该怎么调整预期？",
-     "link": "https://www.baijing.cn/question/639196",
-     "pubDate": "Sun, 06 Dec 2026 03:57:54 +0000",
-     "summary": "我们做南非独立站，主卖消费电子配件，团队5人，月预算约2万美元，刚起量阶段。用Shopify建站，物流走DHL加本地快递，约堡和开普敦签收要7-14天，偏远地区拖到20天。投放时素材写“3-5天送达”，结果客诉率涨到18%，退货率也上去了。试过改素材写“10-15天”，转化率又掉了三成。现在卡在素材怎么讲时效才能既符合本地用户预期又不压转化。想直接问：南非本地用户对物流时效的容忍阈值大概在几天，素材里该按实际时效写还是按承诺时效写？",
-     "source": "白鲸出海",
-     "zh": "南非独立站物流时效不稳，本地化素材该怎么调整预期？"
-    },
-    {
-     "title": "Practical Quantum Safe Bitcoin",
-     "link": "https://github.com/EspressoSystems/PQSB",
-     "pubDate": "Sun, 06 Dec 2026 03:01:19 +0000",
-     "summary": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 22 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Practical Quantum Safe Bitcoin"
-    },
-    {
-     "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-     "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-     "pubDate": "Sun, 06 Dec 2026 02:30:00 +0000",
-     "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 44 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
-    },
-    {
-     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-     "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-     "pubDate": "Sun, 06 Dec 2026 02:14:12 +0000",
-     "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 67 # Comments: 21",
-     "source": "Hacker News",
-     "zh": "Gaia unveils two-billion-star map of our galaxy and beyond"
     },
     {
      "title": "Edge AI Daily 早报（12月6日）",
@@ -1975,14 +1967,6 @@
      "summary": "三年出清，超市走出低谷。这不是行情回暖，而是盈利范式换轨——从场地租金生意转向商品价值生意。会员店、硬折扣、生鲜熟食、平台店各认一种活法；复苏是结构性而非普涨。商业地产招商，须从看面积转向看商品力。",
      "source": "钛媒体",
      "zh": "关店潮之后：摸索三年，超市是否摸出一条新路？"
-    },
-    {
-     "title": "短剧放慢，不是惩罚，是补考",
-     "link": "https://www.tmtpost.com/8230254.html",
-     "pubDate": "Sun, 06 Dec 2026 09:25:44 +0800",
-     "summary": "广电整治之后，短剧还是字节的天下。",
-     "source": "钛媒体",
-     "zh": "短剧放慢，不是惩罚，是补考"
     }
    ]
   },
@@ -1992,6 +1976,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme",
+     "link": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
+     "pubDate": "Sun, 06 Dec 2026 07:07:02 +0100",
+     "summary": "ColorOS 17, based on Android 17, has been rolling out to Oppo phones since late October, and Realme and OnePlus published their own initial schedules around the same time. Today, the official ColorOS X account has posted the December plan for all three brands, with the first devices due to receive t",
+     "source": "GSMArena",
+     "zh": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme"
+    },
     {
      "title": "Xiaomi Clip unboxing and hands-on",
      "link": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
@@ -2169,14 +2161,6 @@
      "zh": "2026 DPReview Awards: Panasonic L10 wins Best Compact"
     },
     {
-     "title": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices",
-     "link": "https://www.gsmarena.com/google_android_18_beta_1-news-75792.php",
-     "pubDate": "Sat, 05 Dec 2026 13:07:02 +0100",
-     "summary": "Google took everyone by surprise by announcing the release of Android 18 Beta 1, internally codenamed \"daifuku.\" Google says this build kicks off its bi-weekly Android 18 Beta release cycle, running in parallel with the conclusion of the Android 17 QPR3 Beta program. The company will be \"moving quic",
-     "source": "GSMArena",
-     "zh": "Christmas is early: Google announces Android 18 Beta 1, and it's already available for Pixel devices"
-    },
-    {
      "title": "This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested",
      "link": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
      "pubDate": "Sat, 05 Dec 2026 12:00:13 +0000",
@@ -2241,12 +2225,76 @@
    "total": 13,
    "items": [
     {
+     "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+     "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+     "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
+     "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+     "source": "CNBC",
+     "zh": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk"
+    },
+    {
+     "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+     "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+     "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
+     "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+     "source": "CNBC",
+     "zh": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?"
+    },
+    {
+     "title": "德国经济研究所：2027年德预算赤字将超千亿欧元",
+     "link": "https://finance.eastmoney.com/news/1352,202612063948519037.html",
+     "pubDate": "Sun, 06 Dec 2026 13:55:02 +0800",
+     "summary": "德国经济研究所预测称，德国预算赤字在2027年将首次超过2000亿欧元，达到2170亿欧元，比今年高出270亿欧元，占德国国内生产总值的比重约为4.5%。与此同时，德国商业投资的下降趋势仍在继续，目前的投资额仍低于2019年的水平。德国经济研究所还警告称，高企的能源价格正在抑制德国经济增长，预计德国2027年的经济增长率仅为1%，比今年下降0.2个百分点。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "德国经济研究所：2027年德预算赤字将超千亿欧元"
+    },
+    {
      "title": "机密机制被破？相比AI，比特币更怕“低效的去中心化治理”",
      "link": "https://wallstreetcn.com/articles/3787446",
      "pubDate": "Sun, 06 Dec 2026 13:53:53 +0800",
      "summary": "面对人工智能与量子计算带来的加密安全警报，摩根士丹利认为比特币真正的脆弱之处是其缺乏中央协调机制的去中心化治理模式 。 追风交易台消息，12月3日，摩根士丹利Felix Stratmann团队研报指出， 目前没有任何公开证据表明比特币的数字签名算法已被攻破，美国政府联合声明也评估相关技术进展尚未构成直接、广泛的威胁。 但摩根士丹利警告， 比特币去中心化治理机制难以快速响应安全升级。 与传统金融不同，加密货币的不可逆特性意味着一旦私钥泄露，资产无法追回，而比特币任何规则变更均需全网广泛共识，Taproot升级历时近四年即为佐证。 目前加密货币社区围绕算法选择、激活路径及约700万枚休眠币处置三大",
      "source": "华尔街见闻",
      "zh": "机密机制被破？相比AI，比特币更怕“低效的去中心化治理”"
+    },
+    {
+     "title": "以军袭击哈马斯加沙地带军事分支负责人",
+     "link": "https://finance.eastmoney.com/news/1351,202612063948518938.html",
+     "pubDate": "Sun, 06 Dec 2026 13:53:19 +0800",
+     "summary": "以色列看守政府总理内塔尼亚胡和国防部长卡茨6日发表联合声明称，以色列国防军与以国家安全总局（辛贝特）开展联合行动，袭击了巴勒斯坦伊斯兰抵抗运动（哈马斯）在加沙地带的军事分支负责人纳菲兹·萨比赫。 目前，萨比赫生死不明。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "以军袭击哈马斯加沙地带军事分支负责人"
+    },
+    {
+     "title": "每经品牌100指数缩量调整，成分股山西汾酒本周涨幅超10%",
+     "link": "https://finance.eastmoney.com/news/11215,202612063948518838.html",
+     "pubDate": "Sun, 06 Dec 2026 13:47:20 +0800",
+     "summary": "在外部利空冲击下，本周A股市场先扬后抑， 每经品牌100指数缩量调整 ，周跌幅为2.23%。 有市场分析指出，随着政策底部已现，超跌修复或较为充分，短期市场或进入震荡整固。 每经品牌100指数再度调整 本周市场冲高回落，周五受外部利空影响出现显著调整，输入性风险再度成为市场主要矛盾。截至12月4日收盘，上证指数周涨0.34%，以3618.69点报收；深证成指周跌1.04%，以10701.06点报收，创业板指和科创50指数本周分别下跌3.68%、上涨1.1%，出现分化。在A股主要股指出现分化的背景下， 每经品牌100指数也顺势调整，周跌幅为2.23% ，以863.24点报收。 成分股方面， 四川",
+     "source": "东方财富股票",
+     "zh": "每经品牌100指数缩量调整，成分股山西汾酒本周涨幅超10%"
+    },
+    {
+     "title": "非必要不外出！尽量不乘飞机旅行！我使馆紧急提醒",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948518733.html",
+     "pubDate": "Sun, 06 Dec 2026 13:43:47 +0800",
+     "summary": "中国驻沙特大使馆5日发文： 近期，沙特首都利雅得几乎每日有拦截也门胡塞组织来袭导弹和 无人机 的报道，有我侨民企业所在的市中心一座办公大楼12月3日凌晨遭袭受损， 造成4人受伤 。沙特其他地区也有 天然气 、 电力 、 港口 等重要设施被击中受损的消息。 12月5日晚，胡塞组织 威胁将攻击利雅得标志性建筑和重点企业总部 。利雅得哈立德国王国际 机场 部分恢复运营，但航班经常出现异常。另外，12月5日凌晨，一架美国F-16战斗机在霍尔木兹海峡坠毁，还有多艘油轮在该海域遭袭。 地区紧张局势进一步升温。 中国驻沙特使领馆再次提醒在沙特中资机构和中国公民切勿麻痹松懈， 务必注意安全 ，密切关注沙特有关",
+     "source": "东方财富股票",
+     "zh": "非必要不外出！尽量不乘飞机旅行！我使馆紧急提醒"
+    },
+    {
+     "title": "今年1-11月海南省接待国内外游客同比增长8.7%",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948517365.html",
+     "pubDate": "Sun, 06 Dec 2026 13:42:34 +0800",
+     "summary": "12月5日至6日，2026年海南省旅游发展大会在儋州海花岛召开。今年1—11月，海南全省接待国内外游客同比增长8.7%，入境游客达187.01万人次，同比增长45.2%；自贸港封关运作以来，海南省离岛免税销售额累计301.12亿元，同比增长10.9%。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "今年1-11月海南省接待国内外游客同比增长8.7%"
+    },
+    {
+     "title": "国产大飞机C919飞抵珠海参加第十六届中国航展",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948517271.html",
+     "pubDate": "Sun, 06 Dec 2026 13:42:13 +0800",
+     "summary": "第十六届中国国际航空航天博览会将于明天（7日）在广东珠海开幕。今天，南航国产 大飞机 C919“大美湾区号”飞抵珠海金湾 机场 。这也是国产 大飞机 C919首次以在役运营身份亮相中国航展。 C919大型客机是我国首款按照国际通行适航标准自行研制、具有自主 知识产权 的喷气式干线客机，座级158至192座，航程4075至5555公里。 2024年8月，南航接收首架C919飞机，同年9月正式投入商业运营。两年多来，南航国产 大飞机 机队规模不断扩大，航线网络持续拓展，国产大飞机正在加速融入我国民 航运 输体系。 本届中国航展期间，“大美湾区号”将进行静态展示。包括这架C919在内，由中国商飞生产",
+     "source": "东方财富股票",
+     "zh": "国产大飞机C919飞抵珠海参加第十六届中国航展"
     },
     {
      "title": "公安部网安局：“底层模型已备案”不是应用层的免责牌",
@@ -2415,70 +2463,6 @@
      "summary": "本文分为两大部分： 行情复盘与展望，周末及下周消息面梳理。 刚过去的交易周（11月30日至12月4日），A股市场用“1日大涨+3日横盘+1日跳水”，构成了 冲高回落、原地踏步 的周线。 市场主流看法认为，周五的意外下跌主要源于外围消息及行情的扰动，具体来说包括OpenAI的业绩增长前景遇挫、黄仁勋/ 英伟达 舆情、下周美联储降息预期等事件。 但经过周末两天消化后，这些因素是否还会对下周A股构成压制呢？ 比起猜涨跌，我们更建议大家做好“预期管理”，举例来说： 如果你的预期是“有影响但不改变反弹趋势”，即在回撤过程中，存在“抄底买入并盈利”的窗口期。那么相应地，还可能有超预期（直接修复）与不及预期",
      "source": "东方财富资讯",
      "zh": "下周大事扎堆：珠海航展、美股“通宵交易”、多项数据公布 A股怎么走？"
-    },
-    {
-     "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
-     "link": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 20:44:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Eight killed after militants take hostages at Barrick mine in Pakistan"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
-    },
-    {
-     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-     "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-     "pubDate": "Sat, 05 Dec 2026 21:33:46 GMT",
-     "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
-     "source": "CNBC",
-     "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
-    },
-    {
-     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
-     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
-    },
-    {
-     "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
-     "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
-     "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters"
-    },
-    {
-     "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-     "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-     "pubDate": "Sat, 05 Dec 2026 19:33:59 GMT",
-     "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
-     "source": "Financial Times",
-     "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
     }
    ]
   },

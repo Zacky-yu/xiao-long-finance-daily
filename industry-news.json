@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 03:52:03",
+ "generated_at": "2026/12/7 04:11:58",
  "recent_days": 7,
  "industries": [
   {
@@ -329,6 +329,14 @@
      "zh": "TiMotion opens Vietnam plant, targets 2Q27 mass production"
     },
     {
+     "title": "Can you wash electronics?",
+     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
+     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
+     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Can you wash electronics?"
+    },
+    {
      "title": "Teaching Robots to Read the Room",
      "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
      "pubDate": "Fri, 04 Dec 2026 23:00:00 +0000",
@@ -353,6 +361,14 @@
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
+    },
+    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -367,6 +383,14 @@
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
+    },
+    {
+     "title": "DRAM Doldrums",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
+     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -385,12 +409,36 @@
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
+     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
+     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+     "source": "Electronics Weekly",
+     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
+    },
+    {
+     "title": "OKW customises its Art-Case plastic enclosures",
+     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
+     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
+    },
+    {
+     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
+     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -447,54 +495,6 @@
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
-    },
-    {
-     "title": "Polar Light launches first commercial micro-LED development kit",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
-     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
-     "source": "Semiconductor Today",
-     "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
-     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
-     "source": "Semiconductor Today",
-     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -814,7 +814,7 @@
      "pubDate": "Thu, 03 Dec 2026 14:09:00 +0000",
      "summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
      "source": "TechCrunch Transport",
-     "zh": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck"
+     "zh": "福特从芯片上重新思考免提驾驶，从 Fathom 电动卡车开始"
     },
     {
      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
@@ -840,6 +840,14 @@
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Europe Faces Its Toughest Winter Energy Test Since 2022",
+     "link": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
+     "pubDate": "Sun, 06 Dec 2026 14:00:00 -0600",
+     "summary": "A colder-than-normal winter and insufficient storage plans could lead to higher energy bills in Europe this winter as gas prices continue to rise. While the region is expected to avoid shortages, many countries will likely pay higher gas prices. Europe entered the winter heating season in November w",
+     "source": "OilPrice",
+     "zh": "Europe Faces Its Toughest Winter Energy Test Since 2022"
+    },
     {
      "title": "A Head-to-Head Test of the 4th Generation EcoFlow DELTA 3000 & DELTA 3800",
      "link": "https://cleantechnica.com/2026/12/06/a-head-to-head-test-of-the-4th-generation-ecoflow-delta-3000-delta-3800/",
@@ -919,14 +927,6 @@
      "summary": "Iran is facing an energy crisis in the lead-up to the winter months following over half a year of United States naval blockade at Iranian ports and strict sanctions on Iranian energy. The U.S. moves have hit Iran’s economy hard and left the country facing severe energy shortages. Before the U.S.-Isr",
      "source": "OilPrice",
      "zh": "Iran Braces for a Winter of Blackouts and Gas Shortages"
-    },
-    {
-     "title": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
-     "link": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
-     "pubDate": "Sat, 05 Dec 2026 12:00:00 -0600",
-     "summary": "The world’s oceans hold an unfathomably vast amount of energy potential. At a time when the world’s energy assets and planetary boundaries are being stretched to their limit by the artificial intelligence boom and continued economic development, tapping into that energy via tidal and wave energy tec",
-     "source": "OilPrice",
-     "zh": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?"
     },
     {
      "title": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
@@ -1150,7 +1150,7 @@
      "pubDate": "Fri, 04 Dec 2026 17:11:38 +0000",
      "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
      "source": "STAT News",
-     "zh": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus"
+     "zh": "STAT+：罗氏获得 FDA 批准 Gazyva 用于治疗最常见的狼疮"
     },
     {
      "title": "The week in charts: the FDA’s revolving door",
@@ -1246,7 +1246,7 @@
      "pubDate": "Thu, 03 Dec 2026 11:16:00 -0500",
      "summary": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss.",
      "source": "BioPharma Dive",
-     "zh": "Arrowhead details updated data for RNAi obesity drug"
+     "zh": "Arrowhead 详细介绍了 RNAi 肥胖药物的最新数据"
     },
     {
      "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
@@ -1262,7 +1262,7 @@
      "pubDate": "Thu, 03 Dec 2026 10:39:00 -0500",
      "summary": "Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here&rsquo;s what&rsquo;s ahead for the new majority&rsquo;s legislative efforts.",
      "source": "BioPharma Dive",
-     "zh": "5 pharma policy fights to watch in the next Congress"
+     "zh": "下届国会值得关注的 5 场制药政策之争"
     },
     {
      "title": "How Dopamine Modulates Body Movement in Mice May Provide Insights into Parkinson’s",
@@ -1310,7 +1310,7 @@
      "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
      "summary": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
      "source": "Space.com",
-     "zh": "Do black holes destroy information?"
+     "zh": "黑洞会破坏信息吗？"
     },
     {
      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
@@ -1334,7 +1334,7 @@
      "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
      "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
      "source": "Spaceflight Now",
-     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
+     "zh": "SpaceX 为 NRO 发射情报收集卫星"
     },
     {
      "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
@@ -1342,7 +1342,7 @@
      "pubDate": "Sat, 05 Dec 2026 15:50:33 +0000",
      "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
      "source": "Space.com",
-     "zh": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight"
+     "zh": "在太空的这一天！ 2014 年 12 月 5 日：美国宇航局猎户座月球飞船进行第一次无人试飞"
     },
     {
      "title": "Where do fast radio bursts come from?",
@@ -1414,7 +1414,7 @@
      "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
      "source": "NASA",
-     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
+     "zh": "美国宇航局志愿者追踪阿尔忒弥斯二号，可以帮助未来的任务"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1422,7 +1422,7 @@
      "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
      "summary": "“If we are crystallizing commercial drugs…with the platform to do this three times in 30 days, the cat's out of the bag that this thing is going to take off.” The post Varda’s Prescription for Growth, From CEO Will Bruey appeared first on Payload .",
      "source": "Payload",
-     "zh": "Varda’s Prescription for Growth, From CEO Will Bruey"
+     "zh": "瓦尔达 (Varda) 的增长处方，来自首席执行官威尔·布鲁伊 (Will Bruey)"
     },
     {
      "title": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
@@ -1462,7 +1462,7 @@
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
      "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeare",
      "source": "SpaceNews",
-     "zh": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware"
+     "zh": "Cimarron 选择 AdaCore 的 SPARK Pro 作为 AURORA 弹性空间中间件"
     },
     {
      "title": "The threats to space and the space industry in 2027",
@@ -1510,7 +1510,7 @@
      "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
      "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+     "zh": "Expedition 75 完成 iROSA 动力升级，监督货运车辆到达"
     },
     {
      "title": "Latitude advances Zephyr second stage from factory to test stand",
@@ -1566,7 +1566,7 @@
      "pubDate": "Sat, 05 Dec 2026 15:33:30 -0500",
      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
      "source": "BleepingComputer",
-     "zh": "Mixpanel discloses new security breach impacting customers"
+     "zh": "Mixpanel 披露了影响客户的新安全漏洞"
     },
     {
      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
@@ -1582,7 +1582,7 @@
      "pubDate": "Sat, 05 Dec 2026 18:48:22 +0000",
      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead"
+     "zh": "英国间谍头子警告人工智能的“灾难性风险”和未来的网络破坏"
     },
     {
      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -1590,7 +1590,7 @@
      "pubDate": "Sat, 05 Dec 2026 23:42:30 +0530",
      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weakness",
      "source": "The Hacker News",
-     "zh": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+     "zh": "OpenAI 和 Anthropic 确认人工智能模型测试期间发现的互联网密码学弱点"
     },
     {
      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -1598,7 +1598,7 @@
      "pubDate": "Sat, 05 Dec 2026 22:58:53 +0530",
      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom",
      "source": "The Hacker News",
-     "zh": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+     "zh": "FBI 警告黑客正在利用自主人工智能攻击政府和关键基础设施"
     },
     {
      "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -1606,7 +1606,7 @@
      "pubDate": "Sat, 05 Dec 2026 10:05:15 -0500",
      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
      "source": "BleepingComputer",
-     "zh": "GL.iNet admits using reverse shells on routers during breach response"
+     "zh": "GL.iNet 承认在违规响应期间在路由器上使用反向 shell"
     },
     {
      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -1630,7 +1630,7 @@
      "pubDate": "Sat, 05 Dec 2026 16:34:59 +0530",
      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVS",
      "source": "The Hacker News",
-     "zh": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
+     "zh": "黑客在主动网络攻击中利用 10 个 Veeam 和 OpenEMR 漏洞"
     },
     {
      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -1638,7 +1638,7 @@
      "pubDate": "Sat, 05 Dec 2026 11:25:22 +0530",
      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on th",
      "source": "The Hacker News",
-     "zh": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
+     "zh": "商业 iPhone 间谍软件 UltraMob 在 Apple App Store 上六个月未被检测到"
     },
     {
      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
@@ -1654,7 +1654,7 @@
      "pubDate": "Fri, 04 Dec 2026 18:59:17 GMT",
      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
      "source": "Dark Reading",
-     "zh": "How Frontier Models Change Everything & Nothing About Cybersecurity"
+     "zh": "前沿模型如何改变网络安全的一切"
     },
     {
      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
@@ -1662,7 +1662,7 @@
      "pubDate": "Fri, 04 Dec 2026 18:15:04 GMT",
      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
      "source": "Dark Reading",
-     "zh": "A Security Skeptic's Guide to Frontier Model Speculation"
+     "zh": "安全怀疑论者前沿模型推测指南"
     },
     {
      "title": "November's Outages Are a Resilience Wake-up Call",
@@ -1670,7 +1670,7 @@
      "pubDate": "Fri, 04 Dec 2026 16:25:19 GMT",
      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
      "source": "Dark Reading",
-     "zh": "November's Outages Are a Resilience Wake-up Call"
+     "zh": "11 月的停电敲响了弹性警钟"
     },
     {
      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
@@ -1702,7 +1702,7 @@
      "pubDate": "Fri, 04 Dec 2026 13:18:36 +0000",
      "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday"
+     "zh": "行业对人工智能驱动的加密警告的反应：周五反馈"
     },
     {
      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
@@ -1710,7 +1710,7 @@
      "pubDate": "Fri, 04 Dec 2026 11:50:11 +0000",
      "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "DoorDash User Information Compromised in AI-Assisted Attack"
+     "zh": "DoorDash 用户信息在人工智能辅助攻击中受损"
     },
     {
      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
@@ -1756,7 +1756,7 @@
      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
      "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 11 # Comments: 6",
+     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 13 # Comments: 10",
      "source": "Hacker News",
      "zh": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
     },
@@ -1780,7 +1780,7 @@
      "title": "How fast can you break an elliptic curve?",
      "link": "https://ecdlp.live/",
      "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 96 # Comments: 25",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 107 # Comments: 29",
      "source": "Hacker News",
      "zh": "How fast can you break an elliptic curve?"
     },
@@ -1796,7 +1796,7 @@
      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
      "link": "https://opsh.dev/",
      "pubDate": "Sun, 06 Dec 2026 17:20:26 +0000",
-     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 14 # Comments: 8",
+     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 16 # Comments: 9",
      "source": "Hacker News",
      "zh": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
     },
@@ -1812,7 +1812,7 @@
      "title": "Mid-conversation system instructions in the Gemini API",
      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
      "pubDate": "Sun, 06 Dec 2026 17:08:35 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 45 # Comments: 10",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 51 # Comments: 10",
      "source": "Hacker News",
      "zh": "Mid-conversation system instructions in the Gemini API"
     },
@@ -1828,7 +1828,7 @@
      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
      "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
      "pubDate": "Sun, 06 Dec 2026 16:38:31 +0000",
-     "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 43 # Comments: 32",
+     "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 47 # Comments: 32",
      "source": "Hacker News",
      "zh": "Using Kindle Paperwhite first gen (5th gen) in 2026"
     },
@@ -2358,7 +2358,7 @@
      "pubDate": "Sun, 06 Dec 2026 18:00:00 GMT",
      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
      "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
+     "zh": "“这是 8 年的折磨”：我姐姐掏空了我父母 180 万美元的遗产。她就这么轻松地做到了。"
     },
     {
      "title": "房地产市场持续修复 二手房成交放量",
@@ -2422,7 +2422,7 @@
      "pubDate": "Sun, 06 Dec 2026 11:54:00 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Howard Marks: Buffett’s lasting lesson for investors is the discipline to wait"
+     "zh": "霍华德·马克斯：巴菲特给投资者的持久教训是等待的纪律"
     },
     {
      "title": "StanChart suffers digital outage while upgrading security systems",
@@ -2566,7 +2566,7 @@
      "pubDate": "Fri, 04 Dec 2026 13:28:02 EST",
      "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could off",
      "source": "ScienceDaily",
-     "zh": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression"
+     "zh": "流行的关节疼痛补充剂葡萄糖胺与阿尔茨海默病的加速进展有关"
     },
     {
      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
@@ -2574,7 +2574,7 @@
      "pubDate": "Fri, 04 Dec 2026 17:37:42 +0000",
      "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
      "source": "Ars Technica Science",
-     "zh": "Robot dogs and drones win DARPA's disaster triage challenge"
+     "zh": "机器狗和无人机赢得 DARPA 的灾难分类挑战"
     },
     {
      "title": "Research roundup: 6 cool science stories we almost missed",
@@ -2654,7 +2654,7 @@
      "pubDate": "Thu, 03 Dec 2026 19:00:00 +0000",
      "summary": "Bones discovered on a remote Indonesian island suggest that the kangaroo-like creatures were among the first animals deliberately transported by boat.",
      "source": "Science News",
-     "zh": "People may have sailed the seas with wallabies in tow 42,000 years ago"
+     "zh": "42000年前，人们可能就带着小袋鼠出海航行"
     },
     {
      "title": "An old weapon against malaria might work again",
@@ -2726,7 +2726,7 @@
      "pubDate": "Wed, 02 Dec 2026 09:00:00 +0000",
      "summary": "Dormant black holes are nearly impossible to spot. Europe’s Gaia observatory has just revealed 23 of the hidden beasts, adding to earlier finds.",
      "source": "Science News",
-     "zh": "Gaia has now spotted 26 hidden black holes by tracking stars"
+     "zh": "盖亚现已通过追踪恒星发现了 26 个隐藏的黑洞"
     }
    ]
   }

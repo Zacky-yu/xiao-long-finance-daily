@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 17:31:46",
+ "generated_at": "2026/12/6 17:52:07",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "京东方接盘全球第四大电视厂？",
+     "link": "https://www.huxiu.com/article/4911314.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 17:31:08 +0800",
+     "summary": "本文来自微信公众号： 大橘财经 ，作者：汤普济 近日，韩国有消息称京东方正在接洽LG电子电视业务的代工与合资运营事宜。业内还有另一种说法，是LG电子酝酿把其电视的制造、品牌、运营业务一起打包，寻求接盘者，该公司还在与海尔接触，但与京东方的进展是最快的。 对此消息，京东方投资者工作人员没有直接否认，但表示不对媒体报道做评价和回应。 相关报道称，LG电子考虑扩大中低端液晶电视的外包生产。即使京东方等公司负责生产，LG品牌本身也会保持下去。LG电子在美国、欧洲等主要市场建立的现有销售网络和品牌认知度将得到充分利用。 这种重组模式参考了日本索尼的案例。此前索尼表示，中国TCL持股51%、索尼以持有49",
+     "source": "虎嗅",
+     "zh": "京东方接盘全球第四大电视厂？"
+    },
+    {
+     "title": "要避免再次下台，黄仁勋必须做好三件事",
+     "link": "https://www.huxiu.com/article/4911310.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 17:30:38 +0800",
+     "summary": "本文来自微信公众号： 字母榜 ，作者：小金牙 美国参议院银行委员会的听证会上，参议员沃诺克问黄仁勋，有没有想过，几年前他是执掌英伟达的合适人选，现在却未必。 沃诺克接着问，“黄先生，你觉得自己不可替代吗？” 黄仁勋回答，“我不这么认为。” 就在这场听证会期间，特朗普却公开发帖，说在这个行业，没人比得上黄仁勋。他还特意提到，英伟达正在研发比Blackwell强得多的芯片。不过，同一天接受采访时，特朗普也说，共和党议员尽可以继续调查。如果查出新情况，他可能会改变对黄仁勋的看法。 白宫人白宫魂，政治人物的身段何其灵活，更何况这个人是特朗普。特朗普帮黄仁勋回到了英伟达，但这份支持能维持多久，黄仁勋说了",
+     "source": "虎嗅",
+     "zh": "要避免再次下台，黄仁勋必须做好三件事"
+    },
+    {
      "title": "消息称 SK 海力士明年不再生产 24GB LPDDR5X 移动端内存，手机厂商将 12~16GB 作为主流配置",
      "link": "https://www.ithome.com/1/037/716.htm",
      "pubDate": "Sun, 06 Dec 2026 09:13:36 GMT",
@@ -1842,44 +1858,12 @@ window.INDUSTRY_DATA = {
      "zh": "Temu 巴西站清关时效拉到 12 天，关税成本还能靠海外仓摊薄吗？"
     },
     {
-     "title": "2026年12月议息会议前瞻",
-     "link": "https://www.huxiu.com/article/4911303.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 16:40:00 +0800",
-     "summary": "本文来自微信公众号： 沧海一土狗 ，作者：沧海一土狗 引子 2026年12月4日，美国劳工统计局（ps：Bureau of Labor Statistics）公布了11月的非农就业数据： 美国11月非农就业人数减少9千人，低于9万人的预期（7月以来首次转负），并且，9月非农新增就业人数从6万人下修至0.3万人，10月份从16.5万人下修至14.4万人，合共下修7.8万人。 这份数据的不及预期是双重的：一方面，11月非农就业数据大幅不及预期；另一方面，9月和10月的非农就业数据大幅下修。然而，过于频繁的大幅下修严重削弱了投资者对美国当局的信任，以至于严重扰乱了投资者的判断。 不过，有一点是确认的",
-     "source": "虎嗅",
-     "zh": "2026年12月议息会议前瞻"
-    },
-    {
-     "title": "槟榔停收风波中的“两南”省份，何去何从？",
-     "link": "https://www.huxiu.com/article/4911302.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 16:29:16 +0800",
-     "summary": "本文来自微信公众号： 城市进化论 ，作者：杨弃非 近期，槟榔制品或迎来新一轮严格监管的传闻扰动市场，湖南多家头部槟榔企业陆续暂停收购。与此同时，北京、湖南、安徽等地市场监管局日前逐步对槟榔销售进行严查，特别聚焦学校、未成年人活动中心等周边场所。 最新消息显示，作为槟榔主要产地，海南已恢复槟榔鲜果收购。但关于槟榔产业的争议，并未停息。 早在2022年9月，在浙江义乌、四川营山、江西南昌等多地下架槟榔及槟榔制品后，海南省槟榔协会就曾发布《近年海南槟榔产业发展情况通告》，直言“对槟榔身份的界定再次成为社会热议的话题”，“有必要向社会各界通告近年来海南推动槟榔产业转型升级的举措”。 通告提到的“身份界",
-     "source": "虎嗅",
-     "zh": "槟榔停收风波中的“两南”省份，何去何从？"
-    },
-    {
-     "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
-     "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-     "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
-     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 22 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Intel confirms unfixable Hyper-Threading flaw in several CPUs"
-    },
-    {
      "title": "SaaS 在日本定价本地化，按日元档位设价后付费转化反而掉了，该改价还是改包装？",
      "link": "https://www.baijing.cn/question/639206",
      "pubDate": "Sun, 06 Dec 2026 07:45:30 +0000",
      "summary": "我们做的是面向中小团队的协作类 SaaS，8 人团队，去年 Q4 开始进日本，目前月投放预算约 60 万日元，主要走 Google 搜索和几家日本本地代理。产品原本按美元定价 19/49/99 三档，本地化时直接按汇率折成 1980/4980/9800 日元，结果试用转付费从 11% 掉到 6.8%，客单价也没起来。已经试过在定价页加日语说明、把中间档做成推荐档，还找了两位日本本地顾问看文案，都没明显改善。现在卡在不确定是价格档位不符合日本中小企业的预算习惯，还是套餐包装方式有问题。想问的是：日本市场这类协作 SaaS 的定价，应该优先调档位数字，还是先重做套餐分层？判断依据看哪些指标？",
      "source": "白鲸出海",
      "zh": "SaaS 在日本定价本地化，按日元档位设价后付费转化反而掉了，该改价还是改包装？"
-    },
-    {
-     "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
-     "link": "https://www.tmtpost.com/8230067.html",
-     "pubDate": "Sun, 06 Dec 2026 15:30:11 +0800",
-     "summary": "（11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新一轮融资，估值超600亿元；Cognition完成超30亿美元融资，估值达780亿美元……",
-     "source": "钛媒体",
-     "zh": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练"
     },
     {
      "title": "孟加拉支付通道接入，两个人手怎么排期才不拖上线？",
@@ -1914,14 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia&apos;s social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)"
     },
     {
-     "title": "Minisign 2 Is Here",
-     "link": "https://00f.net/2026/12/04/minisign2/",
-     "pubDate": "Sun, 06 Dec 2026 06:49:14 +0000",
-     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 46 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "Minisign 2 Is Here"
-    },
-    {
      "title": "哥伦比亚末端派送妥投率掉到82%，三个人怎么排期才扛得住？",
      "link": "https://www.baijing.cn/question/639203",
      "pubDate": "Sun, 06 Dec 2026 06:37:19 +0000",
@@ -1938,14 +1914,6 @@ window.INDUSTRY_DATA = {
      "zh": "Jensen Huang&apos;s scandal highlights TSMC and SK Hynix&apos;s reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)"
     },
     {
-     "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-     "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-     "pubDate": "Sun, 06 Dec 2026 06:12:48 +0000",
-     "summary": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news.ycombinator.com/item?id=50781441 Points: 10 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected"
-    },
-    {
      "title": "Epic says Fortnite&apos;s Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)",
      "link": "https://www.techmeme.com/261206/p1#a261206p1",
      "pubDate": "Sun, 06 Dec 2026 00:50:01 -0500",
@@ -1954,36 +1922,68 @@ window.INDUSTRY_DATA = {
      "zh": "Epic says Fortnite&apos;s Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)"
     },
     {
-     "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-     "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-     "pubDate": "Sun, 06 Dec 2026 05:37:18 +0000",
-     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 127 # Comments: 22",
-     "source": "Hacker News",
-     "zh": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
+     "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
+     "link": "https://www.techmeme.com/261205/p15#a261205p15",
+     "pubDate": "Sat, 05 Dec 2026 17:55:00 -0500",
+     "summary": "Bloomberg : Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &nbsp; &mdash;&nbsp; After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest ",
+     "source": "Techmeme",
+     "zh": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)"
     },
     {
-     "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-     "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-     "pubDate": "Sun, 06 Dec 2026 05:32:56 +0000",
-     "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 16 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto"
+     "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
+     "link": "https://www.techmeme.com/261205/p14#a261205p14",
+     "pubDate": "Sat, 05 Dec 2026 16:30:00 -0500",
+     "summary": "The Information : Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew &nbsp; &mdash;&nbsp; Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company l",
+     "source": "Techmeme",
+     "zh": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)"
     },
     {
-     "title": "RSI来了，AGI还远吗？",
-     "link": "https://www.tmtpost.com/8223773.html",
-     "pubDate": "Sun, 06 Dec 2026 12:16:43 +0800",
-     "summary": "RSI正在成为AI创业的新风口。",
-     "source": "钛媒体",
-     "zh": "RSI来了，AGI还远吗？"
+     "title": "US official: China tested a new kind of space weapon nobody else has",
+     "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+     "pubDate": "Sat, 05 Dec 2026 20:24:32 +0000",
+     "summary": "\"China appears to have done something the United States has not done.\"",
+     "source": "Ars Technica",
+     "zh": "US official: China tested a new kind of space weapon nobody else has"
     },
     {
-     "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-     "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-     "pubDate": "Sun, 06 Dec 2026 04:03:56 +0000",
-     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 207 # Comments: 56",
-     "source": "Hacker News",
-     "zh": "MAI Transcribe 2.5: The new frontier of speech recognition"
+     "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+     "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+     "pubDate": "Sat, 05 Dec 2026 17:00:00 +0000",
+     "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+     "source": "TechCrunch",
+     "zh": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package"
+    },
+    {
+     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+     "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+     "pubDate": "Sat, 05 Dec 2026 16:15:00 +0000",
+     "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+     "source": "TechCrunch",
+     "zh": "Pebble’s $75 ring puts AI agents at your fingertips"
+    },
+    {
+     "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+     "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+     "pubDate": "Sat, 05 Dec 2026 15:18:36 +0000",
+     "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+     "source": "TechCrunch",
+     "zh": "8 more iPhone Duo apps that put its foldable screen to good use"
+    },
+    {
+     "title": "比特币币值跌至 4.1 万美元左右",
+     "link": "https://www.solidot.org/story?sid=86088",
+     "pubDate": "Sat, 05 Dec 2026 22:02:35 +0800",
+     "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特币属于后者。对银行而言，加密技术只是多重保护措施中的一层；而比特币的设计初衷就是排除人为干预——锁本身就是产品的全部。问题是这把锁的加固和达成共识需要多长时间。比特币的核心开发者们已经将转向后量子签名作为优先事项，将 2027 年 1 月底设为提交提案草案的期限。",
+     "source": "Solidot",
+     "zh": "比特币币值跌至 4.1 万美元左右"
+    },
+    {
+     "title": "天问二号完成首次小行星采样",
+     "link": "https://www.solidot.org/story?sid=86087",
+     "pubDate": "Sat, 05 Dec 2026 21:30:48 +0800",
+     "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年 7 月 1 日与小行星交会。在 2027 年 4 月启程返回地球前，天问二号将继续实施采样和科学探测。",
+     "source": "Solidot",
+     "zh": "天问二号完成首次小行星采样"
     }
    ]
   },
@@ -2242,52 +2242,12 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "中国空军推动飞行训练向体系融合、数字转型、全域联动持续升级",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948538528.html",
-     "pubDate": "Sun, 06 Dec 2026 17:15:30 +0800",
-     "summary": "记者6日从第九届军事飞行训练国际交流会议上获悉，中国空军立足空 天安 全使命，聚力智能化训练场景构设，积极探索科学的训练方法，优化人才培养体系，推动飞行训练向体系融合、数字转型、全域联动持续升级。 “当今世界，新一轮军事革命、技术革命深度耦合， 人工智能 、 大数据 、智能互联等前沿技术快速进入空天领域，飞行训练模式和空 天安 全格局正在被重塑，智能化、体系化、精准化已经成为世界范围内空军建设和飞行训练发展的主流趋势。”与会的中国空军领导介绍，中国空军立足空 天安 全使命，聚力智能化训练场景构设，积极探索科学的训练方法，优化人才培养体系，推动飞行训练向体系融合、数字转型、全域联动持续升级。 本",
-     "source": "东方财富股票",
-     "zh": "中国空军推动飞行训练向体系融合、数字转型、全域联动持续升级"
-    },
-    {
-     "title": "摩尔线程：2万卡全功能GPU产品已全部交付并完成集群点亮",
-     "link": "https://stock.eastmoney.com/news/11134,202612063948538442.html",
-     "pubDate": "Sun, 06 Dec 2026 17:10:38 +0800",
-     "summary": "摩尔线程(688795.SH)公告称，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现20000卡交付，相关订单涉及产品已全部完成交付。近期公司收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，后续将主要用于大模型训练，并可支持模型推理等任务。本次交付是公司智算GPU产品截至目前实现的单体智算集群层面最大规模批量交付。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "摩尔线程：2万卡全功能GPU产品已全部交付并完成集群点亮"
-    },
-    {
-     "title": "河北启动暴雪Ⅳ级应急响应",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948538149.html",
-     "pubDate": "Sun, 06 Dec 2026 17:09:04 +0800",
-     "summary": "记者从河北省气象灾害防御指挥部获悉，河北省气象台于12月6日9时25分发布暴雪黄色预警信号。河北省北部和西部山区道路结冰和设施农业气象风险较高。按照《河北省重大气象灾害应急预案》，经会商研判，河北省气象灾害防御指挥部决定于12月6日10时启动重大气象灾害（暴雪）Ⅳ级应急响应。 河北省气象灾害防御指挥部要求，各地各单位密切关注此次暴雪天气过程，适时启动应急响应，加强交通疏导，做好道路除冰除雪、设施农业除雪加固工作，并及时开展供电、供热、供气、供水和 通信设备 巡查维护及故障抢修。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "河北启动暴雪Ⅳ级应急响应"
-    },
-    {
-     "title": "我国为重复使用火箭设立标准体系",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948537985.html",
-     "pubDate": "Sun, 06 Dec 2026 17:01:50 +0800",
-     "summary": "12月6日，国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，旨在充分发挥标准化引领带动作用，推动我国重复使用运载火箭高质量发展和高水平安全。 据悉，这一标准体系坚持统筹发展和安全，遵循全链统筹、规范实施，继承创新、稳妥复用，需求牵引、问题导向的原则，包括10个一级板块、65个二级分支。其中，一级板块以设计分析、试验验证、生产制造、发射与测控、回收、复用6个任务板块为主线，覆盖重复使用运载火箭研制和任务实施全过程。 国家航天局有关负责人表示，后续将充分发挥新型举国体制优势，加快重复使用运载火箭标准研制落地，推动规模化进入空间能力大幅提升，加快推进航天强国建设。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "我国为重复使用火箭设立标准体系"
-    },
-    {
-     "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948538091.html",
-     "pubDate": "Sun, 06 Dec 2026 17:01:27 +0800",
-     "summary": "记者从国家航天局获悉，为深入贯彻 习近平总书记 关于 商业航天 的重要指示批示精神，贯彻党中央、国务院决策部署，落实《国家航天局推进 商业航天 高质量安全发展行动计划（2025—2027年）》，12月6日，国家航天局发布首批 商业航天 公共试验与中试验证平台目录。 商业航天公共试验与中试验证平台是贯通创新链和产业链的关键抓手，是加速商业航天技术工程化产业化的重要载体。为统筹解决商业航天企业试验验证难、创新成本高和试验验证平台建设散、危险源头多等矛盾问题，避免低水平重复建设，国家航天局组织编制首批商业航天公共试验与中试验证平台创建指南，并在2026年中国航天日活动期间公开发布。经评估遴选，形成首",
-     "source": "东方财富股票",
-     "zh": "国家航天局发布首批商业航天公共试验与中试验证平台目录"
-    },
-    {
-     "title": "中信建投：金价快速回调 短空长多 看好明年黄金珠宝板块机遇",
-     "link": "https://finance.eastmoney.com/news/11253,202612063948537841.html",
-     "pubDate": "Sun, 06 Dec 2026 16:56:13 +0800",
-     "summary": "12月6日， 中信建投 证券最新研报指出，金价快速回调， 短空长多 ，看好明年 黄金 珠宝板块机遇。消费者购买 黄金 饰品 是总价原则，近期金价大幅回调，有利于首饰金的购买力中长期改善。 过去3年，在金价快速上行等背景下，行业快速闭店，上市的Top8大品牌门店数23年底达到顶峰3.2万家，至26H1降至2.5万家， 门店数量下降22% ，行业在持续出清。 近期金价快速下跌，经销商开店和拿货意愿、一口价销售占比都受到影响，最差阶段已在进行时，部分公司股价回调充分。展望明年，若3月美国 加息 结束，金价不再下跌（不要求金价上涨），具备竞争优势的 黄金 珠宝公司将重新展现α。黄金 饰品 的美学提升仍",
-     "source": "东方财富股票",
-     "zh": "中信建投：金价快速回调 短空长多 看好明年黄金珠宝板块机遇"
+     "title": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注",
+     "link": "http://www.eeo.com.cn/2026/1206/1115739.shtml",
+     "pubDate": "Sun, 06 Dec 2026 17:26:15 +0800",
+     "summary": "本报讯 （记者毛艺融）市场波动中，投资者通过ETF加大对科创板的配置。本周（11月30日至12月3日），科创板ETF（交易型开放式指数基金）合计净流入123.36亿元，资金主要流向科创宽基和半导体材料设备领域。 其中，科创50ETF、科创100ETF分别净流入50.99亿元、11.83亿元，两者合计占科创板ETF本周净流入总额的一半以上。科创半导体材料设备ETF净流入58.16亿元，占比近五成。 今年11月11日，科创板ETF总规模首次突破40...",
+     "source": "经济观察网",
+     "zh": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注"
     },
     {
      "title": "2027见闻历，财经人的桌面必备“神历”",
@@ -2306,44 +2266,12 @@ window.INDUSTRY_DATA = {
      "zh": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛"
     },
     {
-     "title": "存储芯片“就是超级周期 没有泡沫”！谢志峰最新发声：长鑫、长存未来有望进入全球第一阵营",
-     "link": "https://finance.eastmoney.com/news/1353,202612063948525239.html",
-     "pubDate": "Sun, 06 Dec 2026 15:42:14 +0800",
-     "summary": "2025年至今，全球 存储芯片 龙头 闪迪 的区间股价最高涨幅达84倍。但自2026年7月至今，全球相关 存储芯片 上市公司股价又集体重挫， 闪迪 股价调整至其高点的30%左右。 这究竟是“超级周期”还是“超级泡沫”，市场对此争论不休、莫衷一是。 几乎与此同时，2026年3月，集成电路（即芯片）被国务院明确列为六大新兴支柱产业之一，并位列首位。2026年前10月，中国集成电路出口额达3410.7亿美元，在所有主要出口商品品类中排名第一。 不过，在形势喜人的同时，中国芯片产业仍面临高端之困，高端算力芯片等还在被海外“卡脖子”。 2026年3月正式发布的国家“十五五”规划纲要明确指出，要“做精做细",
-     "source": "东方财富资讯",
-     "zh": "存储芯片“就是超级周期 没有泡沫”！谢志峰最新发声：长鑫、长存未来有望进入全球第一阵营"
-    },
-    {
-     "title": "猪价十年新低之后 初现反转四个信号",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948526067.html",
-     "pubDate": "Sun, 06 Dec 2026 15:29:33 +0800",
-     "summary": "最近，重庆养殖户刘磊把刚花600万元建好的3000头猪场收拾妥当，准备进猪苗，这一次，他打算与大集团合作代养。 刘磊从事养猪行业15年，此前在上市猪企工作。他向财联社记者表示，“行情对我们没多大影响，我们自己把猪养好就行了，自繁自养压力会很大。”让他感触颇深的，是他最近和一位自繁自养场的朋友打电话，对方称自己两个场共600头母猪，已经亏了400万元，“能不能活到明年春节都是未知数”。 在刘磊看来，现在才算开始真正的去产能。“估计还得一年时间能真正去化完，一直会有人来养猪，这中间会有很多同行离开，也会有新的同行加入。” 近期生猪主力 期货 2705重新站上万元关口，全国平均猪价快速回升至10元/",
-     "source": "东方财富资讯",
-     "zh": "猪价十年新低之后 初现反转四个信号"
-    },
-    {
      "title": "外媒：日本央行告知日本政府本月将决定加息",
      "link": "http://www.eeo.com.cn/2026/1206/1115554.shtml",
      "pubDate": "Sun, 06 Dec 2026 15:26:12 +0800",
      "summary": "【外媒：日本央行告知日本政府本月将决定加息】据日本共同社6日报道，6日获悉，日本央行已告知政府，将在本月17、18日召开的下一次货币政策会议上，把政策利率从现在的1.25%左右上调至1.5%左右。（中新经纬APP）",
      "source": "经济观察网",
      "zh": "外媒：日本央行告知日本政府本月将决定加息"
-    },
-    {
-     "title": "北京超摩老股溢价5成交易：上市公司奥瑞德出售 社保出资背景基金接手",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948524439.html",
-     "pubDate": "Sun, 06 Dec 2026 15:25:57 +0800",
-     "summary": "围绕算力需求展开的芯片交易仍在继续。 奥瑞德 近日发布公告，拟以4000万元转让北京超摩科技有限公司（下称“北京超摩”）2%股权，同时受让一只持有超摩股权的基金份额。 按照公告披露的金额计算， 这轮老股交易对应的北京超摩整体股权定价为20亿元，较今年6月披露的A轮13.05亿元的投后估值，上涨约53%。 接手 奥瑞德 老股的，包括老股东无锡国资背景的无锡尚稳、宜兴锦湖海贝杉摩、华泰国金成长基金以及深圳新智元三号。 其中，江苏华泰国金科创成长股权投资基金超过98%的出资额，来自江苏社保科创基金。 社保出资体系下的基金拟入场 奥瑞德 投资北京超摩的时间并不长。 今年3月，奥瑞德与其他投资方共同参与",
-     "source": "东方财富资讯",
-     "zh": "北京超摩老股溢价5成交易：上市公司奥瑞德出售 社保出资背景基金接手"
-    },
-    {
-     "title": "积极信号显现！多家理财公司密集发声",
-     "link": "https://finance.eastmoney.com/news/1353,202612063948523321.html",
-     "pubDate": "Sun, 06 Dec 2026 15:18:26 +0800",
-     "summary": "近期，受个别信用事件、交易结构变化及股债市场阶段性调整等因素影响，部分 银行 理财产品净值回撤，破净产品增多，局部赎回压力随之上升。 面对市场关切，工银理财、中银理财、招银理财、光大理财、宁银理财等多家机构近日密集发声，以最新市场研判和投资运作情况回应投资者忧虑，释放坚定信心、理性投资的积极信号。 券商中国记者梳理发现，截至12月初，股债市场已出现企稳修复迹象，理财公司正通过压降利率风险敞口、优化持仓结构、提高流动性备付等方式稳定组合运作，积极信号正从市场端向产品端逐步传导。 业内人士认为，本轮调整更多体现为资金面和交易层面的阶段性共振，不宜线性外推为长期趋势。随着积极因素不断积聚，投资者更需",
-     "source": "东方财富资讯",
-     "zh": "积极信号显现！多家理财公司密集发声"
     },
     {
      "title": "“后量子加密”紧迫度急升，这对网安行业机遇有多大？",
@@ -2410,20 +2338,20 @@ window.INDUSTRY_DATA = {
      "zh": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk"
     },
     {
+     "title": "Wall Street prepares to pull an all-nighter on stock trading",
+     "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 05:00:15 GMT",
+     "summary": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+     "source": "Financial Times",
+     "zh": "Wall Street prepares to pull an all-nighter on stock trading"
+    },
+    {
      "title": "Mathematicians must emerge from the stages of AI grief",
      "link": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
      "pubDate": "Sun, 06 Dec 2026 05:00:06 GMT",
      "summary": "As we move to a world where the tech is first with the proofs, we must remember that moments of disruption are when you should enter a field",
      "source": "Financial Times",
      "zh": "Mathematicians must emerge from the stages of AI grief"
-    },
-    {
-     "title": "Chipmakers seek to reduce dependence on Nvidia",
-     "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 05:00:06 GMT",
-     "summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
-     "source": "Financial Times",
-     "zh": "Chipmakers seek to reduce dependence on Nvidia"
     },
     {
      "title": "从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮",
@@ -2480,6 +2408,78 @@ window.INDUSTRY_DATA = {
      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
      "source": "MarketWatch",
      "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
+     "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters"
+    },
+    {
+     "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+     "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 19:33:59 GMT",
+     "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+     "source": "Financial Times",
+     "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
+    },
+    {
+     "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
+     "link": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 14:04:47 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mercedes to invest over €7B in Germany as part of five-year labor deal"
+    },
+    {
+     "title": "SA Asks: What are the most attractive biotech stocks right now?",
+     "link": "https://seekingalpha.com/news/4679698-sa-asks-what-are-the-most-attractive-biotech-stocks-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 14:00:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SA Asks: What are the most attractive biotech stocks right now?"
+    },
+    {
+     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 19:00:00 GMT",
+     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+     "source": "MarketWatch",
+     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
+    },
+    {
+     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 18:00:00 GMT",
+     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+     "source": "MarketWatch",
+     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
+    },
+    {
+     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+     "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+     "pubDate": "Sat, 05 Dec 2026 16:58:33 GMT",
+     "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+     "source": "CNBC",
+     "zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:30:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
+    {
+     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 16:16:00 GMT",
+     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+     "source": "MarketWatch",
+     "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
     }
    ]
   },

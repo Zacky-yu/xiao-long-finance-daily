@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 11:31:59",
+ "generated_at": "2026/12/6 11:51:57",
  "recent_days": 7,
  "industries": [
   {
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October",
+     "link": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/",
+     "pubDate": "Sun, 06 Dec 2026 03:48:29 +0000",
+     "summary": "The 6 Chinese suppliers in the top 10 saw their combined share jump 12.8 percentage points year-on-year. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "CATL, BYD lead ex-China EV battery market as Chinese suppliers' share jumps to 57.1% in January-October"
+    },
+    {
      "title": "Xpeng puts a bullish price on its consumer humanoid robots",
      "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
      "pubDate": "Sat, 05 Dec 2026 22:16:15 +0000",
@@ -744,14 +752,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Lynk & Co 900L began pre-sales in China on November 27, starting at 329,800 yuan ($49,190). For details, please visit CnEVPost (cnev.co).",
      "source": "CnEVPost",
      "zh": "Lynk & Co to officially launch 900L 7-seat SUV on December 12"
-    },
-    {
-     "title": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
-     "link": "https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec/",
-     "pubDate": "Fri, 04 Dec 2026 02:35:52 +0000",
-     "summary": "Musk said at Tesla's 2026 annual shareholder meeting that he hopes to secure China and EU-wide approval for FSD this month, without giving further details. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "Elon Musk says Tesla FSD could win China and EU-wide approval this month"
     },
     {
      "title": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
@@ -1730,6 +1730,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "巴西独立站接了Pix，为什么COD订单退货率反而更高了？",
+     "link": "https://www.baijing.cn/question/639195",
+     "pubDate": "Sun, 06 Dec 2026 03:31:32 +0000",
+     "summary": "我们做拉美家居收纳，独立站刚起量，月单量1200左右，团队5人。巴西站上个月接了Pix支付，本想把COD占比压下来，结果Pix订单占比只到28%，COD订单的退货率却从11%涨到19%，圣保罗州尤其明显。备货走的是国内集运到圣保罗海外仓，退货只能弃件或折价清，单均损失约35雷亚尔。试过在结账页加Pix折扣和分期说明，也调过COD的确认短信，都没压住。想请教：在巴西做家居这类大件，Pix和COD的选品与备货节奏该怎么配，退货损失才能控住？",
+     "source": "白鲸出海",
+     "zh": "巴西独立站接了Pix，为什么COD订单退货率反而更高了？"
+    },
+    {
+     "title": "张雪机车 ZX450RALLY 竞技版 + MX450 竞技版摩托车发售：厂队同款战车，3.48 万元起",
+     "link": "https://www.ithome.com/1/037/616.htm",
+     "pubDate": "Sun, 06 Dec 2026 03:26:45 GMT",
+     "summary": "IT之家 12 月 6 日消息，张雪机车今日发布了两款摩托车新品 —— ZX450RALLY 竞技版和 MX450 竞技版，宣传语为“不能上牌，能上强度”， 是 W2RC、MXGP 张雪机车厂队同款战车 。 ZX450RALLY 竞技版定价 7.98 万元 ，搭载最大功率 46kW、最大扭矩 50N·m 的发动机，采用双喷油嘴、钛合金气门，极致减重。 该车的整车干燥质量为 128kg，大量使用了钛合金、碳纤维材质，配备前后 KYB 减震。 MX450 竞技版定价 3.48 万元 ，搭载最大功率 43kW、最大扭矩 50N·m 的发动机，同样采用轻量化设计，支持弹射起步，整车干燥质量 105kg",
+     "source": "IT之家",
+     "zh": "张雪机车 ZX450RALLY 竞技版 + MX450 竞技版摩托车发售：厂队同款战车，3.48 万元起"
+    },
+    {
      "title": "怎么学AI，我的一些掏心窝子的话。",
      "link": "https://www.huxiu.com/article/4911266.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 11:22:31 +0800",
@@ -1829,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
      "pubDate": "Sun, 06 Dec 2026 02:30:00 +0000",
-     "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
     },
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
      "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
      "pubDate": "Sun, 06 Dec 2026 02:29:31 +0000",
-     "summary": "Article URL: https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd Comments URL: https://news.ycombinator.com/item?id=50780292 Points: 15 # Comments: 12",
+     "summary": "Article URL: https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd Comments URL: https://news.ycombinator.com/item?id=50780292 Points: 20 # Comments: 18",
      "source": "Hacker News",
      "zh": "NSF – Accelerated Bachelor's to PhD (AccelPhD)"
     },
@@ -1850,12 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "用时 45 小时，《GTA 6》玩家完成首个无击杀通关"
     },
     {
-     "title": "台电推出 T70 Max 平板电脑：14.5 英寸 LCD、展锐 T7300+8G+128G 售 1299 元",
-     "link": "https://www.ithome.com/1/037/608.htm",
-     "pubDate": "Sun, 06 Dec 2026 02:14:29 GMT",
-     "summary": "IT之家 12 月 6 日消息，台电现已在京东上架一款 T70 Max 平板电脑，该机配备一块 14.5 英寸 LCD 面板，搭载紫光展锐 T7300 处理器，定价为 1299 元。 京东 台电 T70Max 平板 1299 元 直达链接 该机正面配备一块 14.5 英寸 2560x1600 分辨率 LCD 面板（支持 4096 级手写笔压感），匹配 8Mp 前置自拍摄像头和 13Mp 后置主摄。 该机配备紫光展锐 T7300 处理器，搭载 8GB RAM 和 128GB 存储空间，内置 10000mAh 电池（支持 18W 有线充电），支持双 4G 网络通信及 Wi-Fi 6，搭载安卓 17",
-     "source": "IT之家",
-     "zh": "台电推出 T70 Max 平板电脑：14.5 英寸 LCD、展锐 T7300+8G+128G 售 1299 元"
+     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+     "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+     "pubDate": "Sun, 06 Dec 2026 02:14:12 +0000",
+     "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Gaia unveils two-billion-star map of our galaxy and beyond"
     },
     {
      "title": "阿联酋站选品要铺200个SKU，两个人手怎么排节奏？",
@@ -1866,18 +1882,10 @@ window.INDUSTRY_DATA = {
      "zh": "阿联酋站选品要铺200个SKU，两个人手怎么排节奏？"
     },
     {
-     "title": "Six Experts on Reclaiming AI for the Public Good",
-     "link": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
-     "pubDate": "Sun, 06 Dec 2026 02:04:16 +0000",
-     "summary": "Article URL: https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/ Comments URL: https://news.ycombinator.com/item?id=50780151 Points: 6 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Six Experts on Reclaiming AI for the Public Good"
-    },
-    {
      "title": "Open Music Theory",
      "link": "https://viva.pressbooks.pub/openmusictheory/",
      "pubDate": "Sun, 06 Dec 2026 02:03:12 +0000",
-     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 30 # Comments: 8",
+     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 37 # Comments: 9",
      "source": "Hacker News",
      "zh": "Open Music Theory"
     },
@@ -1946,18 +1954,10 @@ window.INDUSTRY_DATA = {
      "zh": "汽车出口专列破万，铁路运车的生意变天了"
     },
     {
-     "title": "TikTok Shop 美国站达人寄样后回款要等多久，物流签收时效拖到 7 天该不该继续投？",
-     "link": "https://www.baijing.cn/question/639189",
-     "pubDate": "Sun, 06 Dec 2026 00:57:46 +0000",
-     "summary": "我们做美区 TikTok Shop 美妆工具，起量中，团队 6 人，月 GMV 约 8 万美元，主要靠达人带货。现在寄样给达人后，平台结算回款周期大概 T+14 到 T+21，但物流端用 USPS Ground Advantage 从洛杉矶仓发到美东经常 5-7 天签收，达人收到样品才开始拍，中间又拖 3-5 天，一条视频从寄出到出单要 12 天左右。试过换 UPS Ground 把签收压到 3 天，但单件运费涨了 2.3 美元，寄样成本占比从 6% 拉到 11%，回款没变快。卡在时效和回款两头压现金流，寄样预算每月 1.2 万美元不敢放量。想直接问：这个市场下寄样物流该按签收时效还是按回款周",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop 美国站达人寄样后回款要等多久，物流签收时效拖到 7 天该不该继续投？"
-    },
-    {
      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
      "link": "https://github.com/ActionRetro/nugget-linux",
      "pubDate": "Sun, 06 Dec 2026 00:37:45 +0000",
-     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 66 # Comments: 17",
+     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 71 # Comments: 18",
      "source": "Hacker News",
      "zh": "Linux 7.3 on a stock 4 MB Macintosh Plus"
     },
@@ -1965,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "The bitter lesson for agent memory",
      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
      "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 150 # Comments: 46",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 155 # Comments: 50",
      "source": "Hacker News",
      "zh": "The bitter lesson for agent memory"
     }
@@ -2226,36 +2226,44 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "已有7辆车的用户，为什么还要入手1辆长轴距SUV？",
-     "link": "https://finance.eastmoney.com/news/11262,202612063948501121.html",
-     "pubDate": "Sun, 06 Dec 2026 11:12:00 +0800",
-     "summary": "全新长轴距GLE SUV上市后还不到半个月，北京望京一家奔驰4S店就迎来了首批提车的一位车主李先生。 这不是他的第一台车，家里已经有了7辆车，分散在北京和老家两地，有油车也有 新能源 车，有 豪华 品牌也有其他主流品牌。 平日代步，李先生常开一辆SUV。家里添了新成员后，换车的诉求变得具体：空间要更大。带孩子出门，东西要装得下；公司来客户，接待要拿得出手。他想找一辆车能把两头都接住——家用不将就，商用不局促。 原本，李先生考虑的是S级轿车，可到店看完国产长轴距GLE SUV之后改了主意——这款车更新，也更贴合自己当下的用车需求。周末看车、敲定订单，赶在国庆假期前提车，选的还是奔驰限量打造的 长",
+     "title": "张雪机车两款厂队同款赛车正式发售",
+     "link": "https://finance.eastmoney.com/news/11262,202612063948504054.html",
+     "pubDate": "Sun, 06 Dec 2026 11:36:10 +0800",
+     "summary": "12月6日，张雪机车宣布ZX450RALLY+MX450正式发售，售价分别为7.98万元、3.48万元。张雪机车提醒，两款车型为厂队同款赛车，属于非道路用车，不能上牌上路；采用厂家直售模式，仅在张雪机车小程序发售，仅支持全款。MX450竞技版于2027年1月底陆续交付，ZX450RALLY竞技版于2027年2月底陆续交付。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "已有7辆车的用户，为什么还要入手1辆长轴距SUV？"
+     "zh": "张雪机车两款厂队同款赛车正式发售"
     },
     {
-     "title": "亿航EH216-S在西班牙利里亚完成应急响应飞行验证",
-     "link": "https://finance.eastmoney.com/news/11231,202612063948500513.html",
-     "pubDate": "Sun, 06 Dec 2026 11:12:00 +0800",
-     "summary": "12月3日， 亿航智能 成功完成欧盟项目ALAIRE在西班牙瓦伦西亚自治区利里亚市的飞行验证活动，EH216-S无人驾驶载人航空器参与应急响应场景的 综合 应用示范，推动无人驾驶电动垂直起降航空器（eVTOL）与欧洲U-space低空空域管理体系的融合应用，为先进空中交通在欧洲的区域化部署及多元化应用场景拓展迈出重要一步。 （文章来源：人民财讯）",
+     "title": "美媒：初步迹象显示美军误击己方F-16战机",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948503921.html",
+     "pubDate": "Sun, 06 Dec 2026 11:35:44 +0800",
+     "summary": "据美国广播公司12月5日援引多名知情人士的话报道，初步迹象显示，4日在霍尔木兹海峡坠毁的一架美军F-16战斗机系被己方误击。报道说，对此次事件的调查正聚焦于这架 F－16 战机是否可能被另一架美军战机击落。美军中央司令部尚未证实相关报道。（新华社） （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "亿航EH216-S在西班牙利里亚完成应急响应飞行验证"
+     "zh": "美媒：初步迹象显示美军误击己方F-16战机"
     },
     {
-     "title": "研究显示：今夏极端天气致欧洲经济损失1120亿欧元",
-     "link": "https://finance.eastmoney.com/news/1352,202612063948500488.html",
-     "pubDate": "Sun, 06 Dec 2026 11:10:54 +0800",
-     "summary": "英国《通讯-地球与环境》杂志3日发布的一项研究显示，欧洲今年夏天遭遇热浪、干旱和洪水三种极端天气，估计使欧洲2026年经济活动损失1120亿欧元，是去年损失规模的约2.6倍，而实际损失可能更高。（澎湃新闻） （文章来源：每日经济新闻）",
+     "title": "给了机会，还得让人成事！上海青春经济，从“抢客流”转向“造生态”",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948504452.html",
+     "pubDate": "Sun, 06 Dec 2026 11:33:22 +0800",
+     "summary": "近3年，458万名青年来到上海，374万名青年离开， 净流入84万人 。12月4日，上海社会科学院举办第四届“人民城市建设中的青年使命”研讨会，聚焦青年发展型城市与青春经济。有专家给出这组“大开大合”的数字，并指出：国内青年人才流动也呈现出多极化、理性化、周期前置化的趋势。 留人，上海把“青春经济”推到了前台。2025年3月，上海团市委发布推进青春经济实施方案；今年4月，共青团中央等15个部门印发《关于深化青年发展型城市建设助力建设现代化人民城市的意见》，明确“培育发展以青年群体创意型供给和成长发展型消费为主要内涵的‘青春经济’”。 概念落地，考验的是做法。在上海社会科学院应用经济研究所研究员",
      "source": "东方财富股票",
-     "zh": "研究显示：今夏极端天气致欧洲经济损失1120亿欧元"
+     "zh": "给了机会，还得让人成事！上海青春经济，从“抢客流”转向“造生态”"
     },
     {
-     "title": "开源证券近日收多份行政监管措施决定！营业部从业人员长期借经纪人名义套取佣金提成",
-     "link": "https://finance.eastmoney.com/news/11215,202612063948501246.html",
-     "pubDate": "Sun, 06 Dec 2026 11:09:46 +0800",
-     "summary": "近日陕西证监局连发多份决定，对象为开源证券股份有限公司及营业部相关责任人。 经查，开源证券存在营业部从业人员 长期借用经纪人名义挂靠客户套取佣金提成 的问题，反映出公司廉洁从业内控机制和风险防范体系存在明显缺陷，不符合相关规定。陕西证监局决定对开源证券采取 出具警示函 的行政监管措施。 另一份决定显示，开源证券西安西大街证券营业部存在从业人员借用经纪人名义挂靠客户套取佣金提成问题，不符合相关规定。陕西证监局对时任营业部负责人 王冠楠 采取出具警示函的行政监管措施。 此外， 阎瑞超 在开源证券西安西大街证券营业部担任市场总监期间，存在借用经纪人名义挂靠客户套取佣金提成的问题，不符合相关规定，陕西",
+     "title": "携程集团携手上海马拉松，激发入境文旅新活力",
+     "link": "https://finance.eastmoney.com/news/11231,202612063948504273.html",
+     "pubDate": "Sun, 06 Dec 2026 11:32:25 +0800",
+     "summary": "6日清晨，海内外跑者齐聚上海外滩金牛广场。随着发令枪响，2026上海马拉松鸣枪开跑，跑者从黄浦江畔出发，开启42.195公里的城市奔跑。对远道而来的跑者来说，与上海的相遇，从抵达这座城市时便已开始。赛前安心备赛，赛后稍作停留，都是这段旅程中值得用心对待的时光。 围绕这段参赛旅程， 携程 集团也带来了赛场之外的服务安排。为海外跑者提供官方参赛旅行服务，为境内黑钻会员提供专属参赛体验。从 酒店 住宿、赛事接驳到赛后休整，让跑者更从容地赴沪参赛，也有时间走近上海的日常。 让赴沪参赛更从容 据了解， 携程 集团与上海马拉松的合作已持续多年，今年继续以官方赞助商身份参与赛事。 对于远道而来的海外跑者，参",
      "source": "东方财富股票",
-     "zh": "开源证券近日收多份行政监管措施决定！营业部从业人员长期借经纪人名义套取佣金提成"
+     "zh": "携程集团携手上海马拉松，激发入境文旅新活力"
+    },
+    {
+     "title": "中国银河：A股跨年行情或更多体现为结构性机会",
+     "link": "https://finance.eastmoney.com/news/11215,202612063948503885.html",
+     "pubDate": "Sun, 06 Dec 2026 11:29:44 +0800",
+     "summary": "12月6日， 中国银河 最新策略研报指出，A股中长期定价主线仍取决于国内基本面、流动性、政策等因素。短期来看，跨年行情或更多体现为结构性机会，关注政策抓手可验证、盈利线索相对清晰的结构性机会。配置方面，关注“杠铃”策略：一端聚焦成长板块，内部逻辑由海外映射向自主可控收敛，重点布局国产算力、 半导体 设备材料、 AI应用 、 创新药 等；另一端重视红利资产配置价值，低利率下红利类固收属性凸显，布局 银行 、 煤炭 、 食品饮料 、 公用事业 、 交通运输 等板块；中长期依托“六张网”抓手，政策持续推动重大项目加速落地，关注电网、储能/ 电力 配套、建材、 工程机械 等环节。 （文章来源：界面新闻",
+     "source": "东方财富股票",
+     "zh": "中国银河：A股跨年行情或更多体现为结构性机会"
     },
     {
      "title": "顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
@@ -2274,12 +2282,12 @@ window.INDUSTRY_DATA = {
      "zh": "下周重磅日程：美联储决议、美政府停摆倒计时、中国CPI与进出口"
     },
     {
-     "title": "亿航智能EH216-S在西班牙利里亚完成应急响应飞行验证",
-     "link": "https://finance.eastmoney.com/news/11231,202612063948499662.html",
-     "pubDate": "Sun, 06 Dec 2026 11:07:56 +0800",
-     "summary": "据 亿航智能 消息，12月3日， 亿航智能 完成欧盟项目ALAIRE在西班牙瓦伦西亚自治区利里亚市的飞行验证活动，EH216-S无人驾驶载人航空器参与应急响应场景的 综合 应用示范。该项目重点研究领域包括无人驾驶航空器运行安全、U-space空域规划、5G 通信 网络及低空 通信 走廊、模块化垂直起降场，以及无人驾驶航空器与数字化空域管理平台的集成。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "亿航智能EH216-S在西班牙利里亚完成应急响应飞行验证"
+     "title": "每日网签| 12月5日北京新房网签171套、二手房网签195套",
+     "link": "http://www.eeo.com.cn/2026/1206/1115117.shtml",
+     "pubDate": "Sun, 06 Dec 2026 10:52:14 +0800",
+     "summary": "北京商报讯（记者 李晗）北京市住建委官网数据显示，12月5日北京新房网签171套，网签面积13909.76平方米，其中住宅网签111套，网签面积12378.84平方米；二手房网签195套，网签面积15929.54平方米，其中住宅网签174套，网签面积15275.97平方米。 </...",
+     "source": "经济观察网",
+     "zh": "每日网签| 12月5日北京新房网签171套、二手房网签195套"
     },
     {
      "title": "过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了",
@@ -2288,6 +2296,14 @@ window.INDUSTRY_DATA = {
      "summary": "在人工智能与量子计算引发的安全威胁下，逾1200个长期沉寂的比特币钱包近日突然苏醒并转移巨额资金，这一动向正动摇加密市场赖以生存的信任基础，并重创比特币价格。 12月5日据彭博援引Kairos Research数据显示， 自周四至周六上午的三天内，超过1200个至少七年未曾动用过的比特币钱包累计转移了近28000枚比特币，按当前价格计算价值约12亿美元。 受市场对其底层代码安全性的担忧加剧影响，比特币价格在周六一度暴跌15%，逼近4万美元关口， 总市值跌破1万亿美元大关 ，创下2024年以来的最低水平。 此次“远古”钱包集体异动，紧随美国国家安全局（NSA）和多家美国大型科技公司发出的密码学升",
      "source": "华尔街见闻",
      "zh": "过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了"
+    },
+    {
+     "title": "大雾橙色预警 重庆18个地区可能出现能见度小于200米的雾",
+     "link": "http://www.eeo.com.cn/2026/1206/1115069.shtml",
+     "pubDate": "Sun, 06 Dec 2026 10:26:14 +0800",
+     "summary": "第1眼TV-华龙网讯（记者 李舒）12月6日6时30分，重庆市气象台发布大雾橙色预警信号。预计12月6日6:30-12:30，两江新区、北碚、潼南、合川、綦江、万盛经开区、南川、长寿、垫江、涪陵、丰都、忠县、梁平、万州、开州、云阳、武隆、石柱等18个地区可能出现能见度小于200米的雾，请注意防范。 上午9时左右，中心城区出现大雾，能见度低。第1眼TV-华龙网记者 谢鹏飞 摄 防御指南： 减少户外活动；驾驶人员打开雾灯、...",
+     "source": "经济观察网",
+     "zh": "大雾橙色预警 重庆18个地区可能出现能见度小于200米的雾"
     },
     {
      "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
@@ -2312,6 +2328,22 @@ window.INDUSTRY_DATA = {
      "summary": "智能网联 汽车 加速走向真实场景。《人民财讯》记者获悉，12月8日，《广东省智能网联 汽车 发展促进条例（征求意见稿）》听证会将召开， 小马智行 、 文远知行 、小鹏 汽车 、 广汽集团 等将出席。据悉，广东拟推动 车规级芯片、智能 传感器 、自动驾驶算法、感知 通信 技术、车路云一体化 等关键核心技术突破。 除了广东，近期，全国多地发布支持智能网联汽车产业发展的新政。 其中，山东发布《山东省智能网联 新能源 汽车产业高质量发展行动计划（2026-2030年）》，提出提升L2级智能网联整车规模化供给能力， 加快L3、L4级高阶自动驾驶技术方案研发布局 ，积极争取L3、L4级全新车型省内排产。 ",
      "source": "东方财富资讯",
      "zh": "多地出台智能网联汽车产业新政 加速布局L3、L4级高阶自动驾驶"
+    },
+    {
+     "title": "你有没有被孩子嫌弃的时候？嫌你烦，说你说话啰嗦、什么都不懂……",
+     "link": "http://www.eeo.com.cn/2026/1206/1111803.shtml",
+     "pubDate": "Sun, 06 Dec 2026 09:55:01 +0800",
+     "summary": "如果你的孩子始“嫌弃”你，推开你，我想说一句可能让你意外的话：恭喜你，说明你的孩子正在健康地长大。 为什么这么说？ 一个孩子要真正长大，必须完成一项艰巨的心理任务：从父母那里分离出来，成为独立的“我”。 小时候，他需要紧紧依偎你，通过你的眼睛看世界。但到了青春期，他必须推开你，才能...",
+     "source": "经济观察网",
+     "zh": "你有没有被孩子嫌弃的时候？嫌你烦，说你说话啰嗦、什么都不懂……"
+    },
+    {
+     "title": "OpenAI和Anthropic加速采用新加密标准，将后量子密码迁移提前至2027年上半年",
+     "link": "http://www.eeo.com.cn/2026/1206/1115020.shtml",
+     "pubDate": "Sun, 06 Dec 2026 09:52:12 +0800",
+     "summary": "中新经纬12月6日电 据路透社报道，Anthropic和OpenAI周六表示，正加快在商用和内部AI模型中实施安全措施，以防止这些模型被用于攻击保护互联网安全的加密技术。 此前，测试公司发现了用于保护数据安全的编码技术，即加密技术的漏洞。 根据美国政府指导，两家公司在一份联合声明中表示，强烈支持转向被称为“后量子密码学”的新密码学标准，该标准依赖不同的数学原理，并且不存在现有密码学的弱点。两家公司表示，这...",
+     "source": "经济观察网",
+     "zh": "OpenAI和Anthropic加速采用新加密标准，将后量子密码迁移提前至2027年上半年"
     },
     {
      "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
@@ -2344,6 +2376,14 @@ window.INDUSTRY_DATA = {
      "summary": "业内专家指出，尽管近期美股走低且非农就业数据表现不及预期，但这均不足以阻止美联储在未来数月内继续加息，包括下周即将举行的12月议息会议。 他们的想法是：一次疲软的非农就业数据并不代表整体趋势，尤其是在考虑到本周一系列亮眼的初请及劳动力流动调查(JOLTS)数据，依然表明劳动力市场持续处于“低招聘、低解雇”状态的情况下。而与此同时，美联储官员认定必须为通胀降温，因此即便外界日益担忧过度收紧货币政策可能导致政策失误，他们仍将坚持既定紧缩路径。 目前，业内普遍预期美联储下周三将 加息25个基点 ，这是继9月份自2023年以来首次加息之后的又一次加息。由于加息预期已被市场消化，市场关注的焦点将完全集中",
      "source": "东方财富资讯",
      "zh": "“负非农”难逆加息剧本！美联储下周加完明年还得接着加？"
+    },
+    {
+     "title": "【金融头条】白银套牢投资客",
+     "link": "http://www.eeo.com.cn/2026/1206/1114966.shtml",
+     "pubDate": "Sun, 06 Dec 2026 09:13:00 +0800",
+     "summary": "白银价格从高位回落，投资市场热度快速冷却。喧嚣褪去，此前高位入场者面临两难：割肉意味着兑现亏损，继续持有则要承担银价进一步下跌的风险。",
+     "source": "经济观察网",
+     "zh": "【金融头条】白银套牢投资客"
     },
     {
      "title": "钟睒睒捐赠市值100亿元农夫山泉股票 赠与基金会建设钱塘大学",
@@ -2424,46 +2464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
      "source": "Financial Times",
      "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
-    },
-    {
-     "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
-     "link": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 14:04:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Mercedes to invest over €7B in Germany as part of five-year labor deal"
-    },
-    {
-     "title": "SA Asks: What are the most attractive biotech stocks right now?",
-     "link": "https://seekingalpha.com/news/4679698-sa-asks-what-are-the-most-attractive-biotech-stocks-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 05 Dec 2026 14:00:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SA Asks: What are the most attractive biotech stocks right now?"
-    },
-    {
-     "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-     "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 19:00:00 GMT",
-     "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-     "source": "MarketWatch",
-     "zh": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?"
-    },
-    {
-     "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-     "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 18:00:00 GMT",
-     "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-     "source": "MarketWatch",
-     "zh": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
-    },
-    {
-     "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-     "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-     "pubDate": "Sat, 05 Dec 2026 16:58:33 GMT",
-     "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-     "source": "CNBC",
-     "zh": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
     }
    ]
   },

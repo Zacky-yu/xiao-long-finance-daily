@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 04:52:04",
+ "generated_at": "2026/12/7 05:12:04",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+     "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+     "pubDate": "Sun, 06 Dec 2026 21:03:40 +0000",
+     "summary": "This was probably inevitable.",
+     "source": "TechCrunch AI",
+     "zh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+    },
     {
      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "谷歌新论文：智能即资源",
      "source": "机器之心",
      "zh": "别再把AI当外星生物：DeepMind新论文反击末日论"
-    },
-    {
-     "title": "P=BQP传言引爆全网，OpenAI科学家紧急辟谣",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=1&sn=62d917d115234b6669ce5509199b4871",
-     "pubDate": "Sat, 05 Dec 2026 11:14:00 +0800",
-     "summary": "传话游戏",
-     "source": "机器之心",
-     "zh": "P=BQP传言引爆全网，OpenAI科学家紧急辟谣"
     }
    ]
   },
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Interview with GEFIT’s Raffaella Zavattaro: ‘Intelligent machines should not replace people but enhance their capabilities’",
+     "link": "https://roboticsandautomationnews.com/2026/12/06/interview-with-gefits-raffaella-zavattaro-intelligent-machines-should-not-replace-people-but-enhance-their-capabilities/108183/",
+     "pubDate": "Sun, 06 Dec 2026 20:51:50 +0000",
+     "summary": "As artificial intelligence becomes an increasingly important part of industrial automation, machine builders face the challenge of distinguishing technologies that offer genuine improvements in manufacturing from those that simply add complexity. For Raffaella Zavattaro, who has worked in industrial",
+     "source": "Robotics & Automation",
+     "zh": "Interview with GEFIT’s Raffaella Zavattaro: ‘Intelligent machines should not replace people but enhance their capabilities’"
+    },
+    {
      "title": "Engineering a brain-controlled robotic glove for rehabilitation in Kashmir",
      "link": "https://roboticsandautomationnews.com/2026/12/06/engineering-a-brain-controlled-robotic-glove-for-rehabilitation-in-kashmir/108178/",
      "pubDate": "Sun, 06 Dec 2026 20:40:34 +0000",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Semiconductor manufacturer STMicroelectronics has entered into an agreement to acquire Portuguese photonics specialist PICadvanced, expanding its design and development capabilities for next-generation optical connectivity solutions used in artificial intelligence infrastructure and data centers. Th",
      "source": "Robotics & Automation",
      "zh": "STMicroelectronics to acquire PICadvanced to expand silicon photonics capabilities"
-    },
-    {
-     "title": "Toray develops flexible carbon fiber rope stronger than conventional carbon fiber-reinforced plastic",
-     "link": "https://roboticsandautomationnews.com/2026/12/06/toray-develops-flexible-carbon-fiber-rope-stronger-than-conventional-carbon-fiber-reinforced-plastic/108161/",
-     "pubDate": "Sun, 06 Dec 2026 14:54:06 +0000",
-     "summary": "Japanese advanced materials manufacturer Toray Industries has developed a resin-free carbon fiber structural material that combines high tensile strength with rope-like flexibility, opening up potential applications in industrial equipment, energy infrastructure and construction. The new material, c",
-     "source": "Robotics & Automation",
-     "zh": "Toray develops flexible carbon fiber rope stronger than conventional carbon fiber-reinforced plastic"
     },
     {
      "title": "How to choose the right perception for mobile robots",
@@ -767,7 +767,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 04 Dec 2026 10:58:11 +0000",
      "summary": "BYD is expanding its Brazil plant, with annual production capacity set to increase to 300,000 units in the second phase and potentially reach 600,000 units in the third phase. For details, please visit CnEVPost (cnev.co).",
      "source": "CnEVPost",
-     "zh": "比亚迪巴西工厂员工超万人，新能源汽车累计产量达16万辆"
+     "zh": "BYD's Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units"
     },
     {
      "title": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out",
@@ -1047,7 +1047,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 04 Dec 2026 11:03:53 +0000",
      "summary": "Zelestra has secured US$754 million in green financing for 489MW of Texas solar projects, taking US project financing to US$2.8 billion.",
      "source": "PV Tech",
-     "zh": "Zelestra 为 489MW 德克萨斯州太阳能投资组合获得 7.54 亿美元绿色融资"
+     "zh": "Zelestra secures US$754 million green financing for 489MW Texas solar portfolio"
     },
     {
      "title": "EU grids package: EU agrees four-year grid planning framework and 30% congestion revenue allocation",
@@ -1295,7 +1295,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sun, 06 Dec 2026 15:00:00 +0000",
      "summary": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
      "source": "Space.com",
-     "zh": "《星际迷航 6：未被发现的国度》35 岁了：这个冷战寓言对于企业号船员来说是一次合适的送别"
+     "zh": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew"
     },
     {
      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
@@ -1335,7 +1335,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
      "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
      "source": "Spaceflight Now",
-     "zh": "SpaceX 为 NRO 发射情报收集卫星"
+     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
     },
     {
      "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
@@ -1407,7 +1407,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
      "source": "NASA",
-     "zh": "美国宇航局和意大利将提供月球基地计划的最新信息"
+     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
     },
     {
      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
@@ -1431,7 +1431,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 04 Dec 2026 08:00:00 +0000",
      "summary": "The first petrol stations started popping up a decade or two after the invention of petrol-powered cars. For satellites, this milestone is taking a lot longer. But fear not—ESA working to fix that. The post Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots appeared first o",
      "source": "Payload",
-     "zh": "独家：欧空局利用 Orbit Fab 和 DeltaVision 来研究轨道加油站"
+     "zh": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots"
     },
     {
      "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
@@ -1479,7 +1479,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
      "summary": "You wouldn’t download a car, but with the data rates Aalyria posted from a test of its sixth-generation Tightbeam laser-communication tech, you probably could—and quickly too. The post Exclusive: Aalyria Breaks Its Own Laser Comms Record appeared first on Payload .",
      "source": "Payload",
-     "zh": "独家：Aalyria 打破了自己的激光通信记录"
+     "zh": "Exclusive: Aalyria Breaks Its Own Laser Comms Record"
     },
     {
      "title": "Exclusive: VXB’s AI Platform Used to Design Critical Component for Eclipse",
@@ -1519,7 +1519,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
      "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "Latitude 将 Zephyr 第二阶段从工厂推进到测试台"
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
     },
     {
      "title": "Basalt Space: Why we’re here.",
@@ -1538,12 +1538,20 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Liberty Mutual investigates data breach after hackers email customers",
+     "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+     "pubDate": "Sun, 06 Dec 2026 16:01:30 -0500",
+     "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+     "source": "BleepingComputer",
+     "zh": "Liberty Mutual investigates data breach after hackers email customers"
+    },
+    {
      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
      "pubDate": "Sun, 06 Dec 2026 13:36:49 -0500",
      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
      "source": "BleepingComputer",
-     "zh": "美国信安金融集团遭受网络攻击，导致系统离线"
+     "zh": "Principal Financial Group hit by cyberattack, takes systems offline"
     },
     {
      "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -1575,7 +1583,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 05 Dec 2026 14:29:11 -0500",
      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
      "source": "BleepingComputer",
-     "zh": "Anthropic、OpenAI 确认保护互联网的密码学存在缺陷"
+     "zh": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
     },
     {
      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
@@ -1600,14 +1608,6 @@ window.INDUSTRY_DATA = {
      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom",
      "source": "The Hacker News",
      "zh": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
-    },
-    {
-     "title": "GL.iNet admits using reverse shells on routers during breach response",
-     "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-     "pubDate": "Sat, 05 Dec 2026 10:05:15 -0500",
-     "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-     "source": "BleepingComputer",
-     "zh": "GL.iNet admits using reverse shells on routers during breach response"
     },
     {
      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -1663,7 +1663,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 04 Dec 2026 18:15:04 GMT",
      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
      "source": "Dark Reading",
-     "zh": "安全怀疑论者前沿模型推测指南"
+     "zh": "A Security Skeptic's Guide to Frontier Model Speculation"
     },
     {
      "title": "November's Outages Are a Resilience Wake-up Call",
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+     "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+     "pubDate": "Sun, 06 Dec 2026 20:48:15 +0000",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 14 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens"
+    },
+    {
      "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
      "link": "https://www.techmeme.com/261206/p12#a261206p12",
      "pubDate": "Sun, 06 Dec 2026 15:40:01 -0500",
@@ -1754,10 +1762,18 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)"
     },
     {
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+     "pubDate": "Sun, 06 Dec 2026 20:29:13 +0000",
+     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 11 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "NSA weighing restrictions on AI-powered cryptography work"
+    },
+    {
      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
      "pubDate": "Sun, 06 Dec 2026 20:21:36 +0000",
-     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 23 # Comments: 2",
+     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 64 # Comments: 14",
      "source": "Hacker News",
      "zh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
     },
@@ -1765,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "Learnings from running an LLM honeypot network",
      "link": "https://vectoral.com/blog/llm-honeypot-network",
      "pubDate": "Sun, 06 Dec 2026 20:02:17 +0000",
-     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 12 # Comments: 1",
      "source": "Hacker News",
      "zh": "Learnings from running an LLM honeypot network"
     },
@@ -1781,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
      "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 19 # Comments: 23",
+     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 21 # Comments: 28",
      "source": "Hacker News",
      "zh": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
     },
@@ -1805,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "How fast can you break an elliptic curve?",
      "link": "https://ecdlp.live/",
      "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 132 # Comments: 33",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 140 # Comments: 37",
      "source": "Hacker News",
      "zh": "How fast can you break an elliptic curve?"
     },
@@ -1818,28 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "Prime Video drops Vought Rising trailer at CCXP Brazil"
     },
     {
-     "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-     "link": "https://opsh.dev/",
-     "pubDate": "Sun, 06 Dec 2026 17:20:26 +0000",
-     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 21 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
-    },
-    {
      "title": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6&apos;s head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
      "link": "https://www.techmeme.com/261206/p8#a261206p8",
      "pubDate": "Sun, 06 Dec 2026 12:10:01 -0500",
      "summary": "Kiran Stacey / The Guardian : UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models &nbsp; &mdash;&nbsp; Jonathan Reynolds says move would put British access to cutting edge technology being de",
      "source": "Techmeme",
      "zh": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6&apos;s head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)"
-    },
-    {
-     "title": "Mid-conversation system instructions in the Gemini API",
-     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-     "pubDate": "Sun, 06 Dec 2026 17:08:35 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 63 # Comments: 19",
-     "source": "Hacker News",
-     "zh": "Mid-conversation system instructions in the Gemini API"
     },
     {
      "title": "ESA 寻求启动自己的载人航天计划",
@@ -2242,6 +2242,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Standard Chartered restores mobile banking after precautionary shutdown",
+     "link": "https://seekingalpha.com/news/4679801-standard-chartered-restores-mobile-banking-after-precautionary-shutdown?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 15:59:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Standard Chartered restores mobile banking after precautionary shutdown"
+    },
+    {
+     "title": "美国五角大楼发言人肖恩·帕内尔表示，经与特朗普总统商议，国防部将停用“友军误击”一词",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948627880.html",
+     "pubDate": "Mon, 07 Dec 2026 04:54:00 +0800",
+     "summary": "美国五角大楼发言人肖恩·帕内尔表示，经与特朗普总统商议，国防部将停用“友军误击”一词。他称，今后对于己方部队打击美军或盟军的情况，国防部将使用“目标判定失误”来描述。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国五角大楼发言人肖恩·帕内尔表示，经与特朗普总统商议，国防部将停用“友军误击”一词"
+    },
+    {
+     "title": "据以色列i24新闻台：以色列安全局加强对埃森科特的安保措施，此前其宣布成功组阁",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948627720.html",
+     "pubDate": "Mon, 07 Dec 2026 04:53:52 +0800",
+     "summary": "据以色列i24新闻台：以色列安全局加强对埃森科特的安保措施，此前其宣布成功组阁。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据以色列i24新闻台：以色列安全局加强对埃森科特的安保措施，此前其宣布成功组阁"
+    },
+    {
+     "title": "美军证实此前坠毁的F-16战机遭己方错误瞄准",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948627690.html",
+     "pubDate": "Mon, 07 Dec 2026 04:53:48 +0800",
+     "summary": "当地时间12月6日，美军中央司令部在社交媒体发文表示，初步评估显示，12月4日，一名美国空军F-16飞行员因另一架美国飞机瞄准错误而紧急弹射。该飞行员目前状况良好。 美军中央司令部还表示，该事件发生在高度动态的作战环境中，此前伊朗革命卫队多次向霍尔木兹海峡及其附近的商业 航运 和美军发起空 中无人机 和导弹威胁。 目前，对事件情况的全面调查正在进行中。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "美军证实此前坠毁的F-16战机遭己方错误瞄准"
+    },
+    {
+     "title": "NSA weighs curbs on AI encryption research, Reuters reports",
+     "link": "https://seekingalpha.com/news/4679800-nsa-weighs-curbs-on-ai-encryption-research-reuters-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 15:53:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NSA weighs curbs on AI encryption research, Reuters reports"
+    },
+    {
+     "title": "美国南方司令部称在加勒比海袭击一“毒品走私船”",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948627529.html",
+     "pubDate": "Mon, 07 Dec 2026 04:48:39 +0800",
+     "summary": "当地时间12月5日，美国南方司令部在社交媒体发文表示，西半球联合特遣部队对一艘在加勒比海既定“毒品走私路线”上航行的高速快艇实施了致命的武力打击。美国南方司令部称，经确认的情报显示，“该船正积极参与毒品走私活动”。此次行动打死两名“毒品恐怖分子”。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "美国南方司令部称在加勒比海袭击一“毒品走私船”"
+    },
+    {
      "title": "据悉美国家安全局考虑对AI行业涉密码学工作实施广泛限制",
      "link": "https://finance.eastmoney.com/news/1351,202612073948627347.html",
      "pubDate": "Mon, 07 Dec 2026 04:32:58 +0800",
@@ -2274,14 +2322,6 @@ window.INDUSTRY_DATA = {
      "zh": "AOC’s Senate-run odds jump on Kalshi after Schumer announces retirement plans"
     },
     {
-     "title": "沙特国防大臣表示，他与伊拉克国防大臣纳伊夫·沙马里讨论了加强两国军事与防务合作的途径",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948627454.html",
-     "pubDate": "Mon, 07 Dec 2026 04:28:18 +0800",
-     "summary": "沙特国防大臣哈立德·本·萨勒曼表示，他与伊拉克国防大臣纳伊夫·沙马里讨论了加强两国军事与防务合作的途径，以及地区局势和协调应对的努力。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "沙特国防大臣表示，他与伊拉克国防大臣纳伊夫·沙马里讨论了加强两国军事与防务合作的途径"
-    },
-    {
      "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
      "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
      "pubDate": "Sun, 06 Dec 2026 20:23:17 GMT",
@@ -2296,30 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
      "source": "CNBC",
      "zh": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
-    },
-    {
-     "title": "冈比亚总统巴罗赢得第三个任期",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948627249.html",
-     "pubDate": "Mon, 07 Dec 2026 04:22:29 +0800",
-     "summary": "冈比亚独立选举委员会主席约瑟夫·科利6日在首都班珠尔宣布，现任总统阿达马·巴罗在5日举行的总统选举中获胜，赢得第三个5年任期。 科利当天在独立选举委员会总部宣读全国53个选区的最终计票结果。执政党国家人民党候选人巴罗获得约31万票，领先反对党联合民主党候选人乌赛努·达博3万多票。 本次总统选举共有7名候选人。独立选举委员会的数据显示，全国共有约115万名登记选民。 2016年12月，巴罗在总统选举中击败时任总统叶海亚·贾梅，首次当选冈比亚总统，并于次年1月就任。2021年12月，巴罗代表国家人民党竞选连任，以53%的得票率获胜，当时他的主要对手也是达博。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "冈比亚总统巴罗赢得第三个任期"
-    },
-    {
-     "title": "美国国家安全局考虑限制人工智能驱动的密码学工作",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948626973.html",
-     "pubDate": "Mon, 07 Dec 2026 04:21:46 +0800",
-     "summary": "美国国家安全局考虑限制 人工智能 驱动的密码学工作。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国国家安全局考虑限制人工智能驱动的密码学工作"
-    },
-    {
-     "title": "索马里南部城市拜多阿周日凌晨发生冲突，造成30多人死亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948627086.html",
-     "pubDate": "Mon, 07 Dec 2026 04:21:27 +0800",
-     "summary": "索马里南部城市拜多阿周日凌晨发生冲突，造成30多人死亡。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "索马里南部城市拜多阿周日凌晨发生冲突，造成30多人死亡"
     },
     {
      "title": "From CBOE's 14% rally to COIN's 35% rout: November's financial gainers and detractors",
@@ -2346,28 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
     },
     {
-     "title": "Authentic Brands eyes New York IPO at up to $30B valuation, Sky News reports",
-     "link": "https://seekingalpha.com/news/4679796-authentic-brands-eyes-new-york-ipo-at-up-to-30b-valuation-sky-news-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 13:56:16 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Authentic Brands eyes New York IPO at up to $30B valuation, Sky News reports"
-    },
-    {
      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
      "pubDate": "Sun, 06 Dec 2026 18:41:00 GMT",
      "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
      "source": "MarketWatch",
      "zh": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine."
-    },
-    {
-     "title": "Meta removes 1.5M Australian teen accounts as ban faces scrutiny",
-     "link": "https://seekingalpha.com/news/4679795-meta-removes-1_5m-australian-teen-accounts-as-ban-faces-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 13:39:23 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Meta removes 1.5M Australian teen accounts as ban faces scrutiny"
     },
     {
      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
@@ -2434,20 +2434,20 @@ window.INDUSTRY_DATA = {
      "zh": "Don’t sleep on the stock market today. Trading will go on for 23 hours."
     },
     {
-     "title": "Man City leaders rebuked in full misconduct ruling",
-     "link": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 17:28:28 GMT",
-     "summary": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
-     "source": "Financial Times",
-     "zh": "Man City leaders rebuked in full misconduct ruling"
-    },
-    {
      "title": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
      "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
      "pubDate": "Sun, 06 Dec 2026 17:21:36 GMT",
      "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
      "source": "CNBC",
      "zh": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms"
+    },
+    {
+     "title": "Senate Democratic leader Schumer to step down in 2028",
+     "link": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 17:10:06 GMT",
+     "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
+     "source": "Financial Times",
+     "zh": "Senate Democratic leader Schumer to step down in 2028"
     },
     {
      "title": "StanChart suffers digital outage while upgrading security systems",
@@ -2458,28 +2458,28 @@ window.INDUSTRY_DATA = {
      "zh": "StanChart suffers digital outage while upgrading security systems"
     },
     {
-     "title": "特朗普敦促美联储大幅降息",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948601713.html",
-     "pubDate": "Sun, 06 Dec 2026 23:19:16 +0800",
-     "summary": "美国总统特朗普当地时间12月6日在社交媒体发文，批评美国利率过高，将责任归咎于美联储，并敦促美联储迅速大幅降息。特朗普称，美国利率“过高”，美国目前不存在真正的通胀，甚至出现了通货紧缩。他还表示，美国目前支付的利率高于一些依赖美国贸易支持、否则可能破产的国家。 特朗普称，美联储的利率政策导致美国住房市场陷入“停滞”，其他行业也可能受到影响。他强调，美国需要的不是小幅降息，而是大幅降息，以便将资金用于偿还债务，而不是继续支付不断累积的利息。特朗普敦促美联储尽快采取行动，并称“时间至关重要”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "特朗普敦促美联储大幅降息"
-    },
-    {
-     "title": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
-     "link": "https://stock.eastmoney.com/news/11228,202612063948590259.html",
-     "pubDate": "Sun, 06 Dec 2026 22:22:52 +0800",
-     "summary": "美国司法部长托德·布兰奇当地时间12月6日在接受采访时表示，美国司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋涉嫌犯罪。布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但 英伟达 一直在配合相关调查。针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说法，布兰奇表示，他认同特朗普的判断。他指出，问题在于司法部是否掌握黄仁勋或 英伟达 犯罪的证据，对此答案是“绝对没有”。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
-    },
-    {
      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
      "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
      "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
      "source": "CNBC",
      "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
+    },
+    {
+     "title": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报",
+     "link": "http://www.eeo.com.cn/2026/1206/1115900.shtml",
+     "pubDate": "Sun, 06 Dec 2026 21:26:14 +0800",
+     "summary": "本文来源：时代财经 12 月 6 日晚，国家数据集团有限公司通过官微发布严正声明，公司近期接到群众举报，有不法分子冒用公司名义开发 APP、网页，谎称数据业务移交，宣称签到领积分兑换礼品。 公司表示，从未开发、运营上述 APP 与网页，也未授权任何主体开展相关活动；网传业务移交通知、文件、印章均系伪造。公司已向有关部门举报，并保留追责权利，提醒公众谨防受骗，信息以其官方账号为准。 国家数据集团...",
+     "source": "经济观察网",
+     "zh": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报"
+    },
+    {
+     "title": "How Poland caught up with Japan and Britain",
+     "link": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 12:00:07 GMT",
+     "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
+     "source": "Financial Times",
+     "zh": "How Poland caught up with Japan and Britain"
     }
    ]
   },

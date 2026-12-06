@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 03:32:03",
+ "generated_at": "2026/12/7 03:52:03",
  "recent_days": 7,
  "industries": [
   {
@@ -329,14 +329,6 @@
      "zh": "TiMotion opens Vietnam plant, targets 2Q27 mass production"
     },
     {
-     "title": "Can you wash electronics?",
-     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
-     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Can you wash electronics?"
-    },
-    {
      "title": "Teaching Robots to Read the Room",
      "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
      "pubDate": "Fri, 04 Dec 2026 23:00:00 +0000",
@@ -361,14 +353,6 @@
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
-    },
-    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -383,14 +367,6 @@
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
-    },
-    {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -409,36 +385,12 @@
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
-    },
-    {
-     "title": "OKW customises its Art-Case plastic enclosures",
-     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
-     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
-     "source": "Electronics Weekly",
-     "zh": "OKW customises its Art-Case plastic enclosures"
-    },
-    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -495,6 +447,54 @@
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -504,6 +504,14 @@
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Danish startup ARLOG develops AI picking robots for AutoStore warehouses",
+     "link": "https://roboticsandautomationnews.com/2026/12/06/danish-startup-arlog-develops-ai-picking-robots-for-autostore-warehouses/108176/",
+     "pubDate": "Sun, 06 Dec 2026 19:44:21 +0000",
+     "summary": "Danish robotics startup ARLOG has developed an AI-powered picking robot for automated warehouses, with the aim of making robotic piece picking more affordable for businesses operating a single shift. The Odense-based company says its robots are already in daily operation at AutoStore picking station",
+     "source": "Robotics & Automation",
+     "zh": "Danish startup ARLOG develops AI picking robots for AutoStore warehouses"
+    },
     {
      "title": "South Korean researchers develop handheld 3D bioprinter for bone tissue engineering",
      "link": "https://roboticsandautomationnews.com/2026/12/06/handheld-3d-bioprinter-bone-tissue-engineering/108172/",
@@ -543,14 +551,6 @@
      "summary": "MassRobotics has partnered with Forge’s ClimaTech to develop a dedicated conference track exploring the role of robotics and physical artificial intelligence in addressing climate challenges. The Climate x Robotics track will form part of ClimaTech 2027, the flagship conference of Boston Climate Wee",
      "source": "Robotics & Automation",
      "zh": "MassRobotics partners with ClimaTech 2027 to advance robotics in climate technology"
-    },
-    {
-     "title": "Comau opens new engineering and manufacturing facility in Thailand",
-     "link": "https://roboticsandautomationnews.com/2026/12/06/comau-opens-new-engineering-and-manufacturing-facility-in-thailand/108154/",
-     "pubDate": "Sun, 06 Dec 2026 03:10:58 +0000",
-     "summary": "Italian industrial automation specialist Comau has opened a new engineering and manufacturing facility in Chon Buri, Thailand, strengthening its presence in Southeast Asia as part of its global expansion and diversification strategy. Located within Thailand’s Eastern Economic Corridor (EEC), the app",
-     "source": "Robotics & Automation",
-     "zh": "Comau opens new engineering and manufacturing facility in Thailand"
     },
     {
      "title": "How to choose the right perception for mobile robots",
@@ -841,6 +841,14 @@
    "total": 9,
    "items": [
     {
+     "title": "A Head-to-Head Test of the 4th Generation EcoFlow DELTA 3000 & DELTA 3800",
+     "link": "https://cleantechnica.com/2026/12/06/a-head-to-head-test-of-the-4th-generation-ecoflow-delta-3000-delta-3800/",
+     "pubDate": "Sun, 06 Dec 2026 19:27:49 +0000",
+     "summary": "EcoFlow has been developing and delivering some of the best portable power stations in the business for years now, and there’s no sign of them stopping. With each new generation of products, they improve the energy density, reduce the weight, and somehow still manage to cram even more capacity into ",
+     "source": "CleanTechnica",
+     "zh": "A Head-to-Head Test of the 4th Generation EcoFlow DELTA 3000 & DELTA 3800"
+    },
+    {
      "title": "London's AI Boom Is Short on Jobs, Oxford Economics Warns",
      "link": "https://oilprice.com/Energy/Energy-General/Londons-AI-Boom-Is-Short-on-Jobs-Oxford-Economics-Warns.html",
      "pubDate": "Sun, 06 Dec 2026 12:00:00 -0600",
@@ -935,14 +943,6 @@
      "summary": "Europe’s H2Haul project failed to demonstrate commercially viable hydrogen trucking. It had a €28.1 million budget, took 95 months instead of the planned 60, and reported barely one-fifth of the driving target its own coordinator had identified as evidence of viability. The weak result persisted int",
      "source": "CleanTechnica",
      "zh": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test"
-    },
-    {
-     "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
-     "link": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
-     "pubDate": "Sat, 05 Dec 2026 13:45:18 +0000",
-     "summary": "Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles. Uber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas Strip and curbside service in the city’s thriving Downtown district, as well as other popular shoppin",
-     "source": "CleanTechnica",
-     "zh": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas"
     },
     {
      "title": "‘Standalone PV is pretty much dead in Germany’",
@@ -1745,10 +1745,18 @@
    "total": 18,
    "items": [
     {
+     "title": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)",
+     "link": "https://www.techmeme.com/261206/p11#a261206p11",
+     "pubDate": "Sun, 06 Dec 2026 14:35:36 -0500",
+     "summary": "Emily Shugerman / The San Francisco Standard : A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech &nbsp; &mdash;&nbsp; When Jensen Huang was reinstated as CEO of Nvidia after a brief yet event",
+     "source": "Techmeme",
+     "zh": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)"
+    },
+    {
      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
      "pubDate": "Sun, 06 Dec 2026 18:38:33 +0000",
-     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 7 # Comments: 5",
+     "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 11 # Comments: 6",
      "source": "Hacker News",
      "zh": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan"
     },
@@ -1772,7 +1780,7 @@
      "title": "How fast can you break an elliptic curve?",
      "link": "https://ecdlp.live/",
      "pubDate": "Sun, 06 Dec 2026 17:44:04 +0000",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 81 # Comments: 20",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 96 # Comments: 25",
      "source": "Hacker News",
      "zh": "How fast can you break an elliptic curve?"
     },
@@ -1788,7 +1796,7 @@
      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
      "link": "https://opsh.dev/",
      "pubDate": "Sun, 06 Dec 2026 17:20:26 +0000",
-     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 13 # Comments: 8",
+     "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 14 # Comments: 8",
      "source": "Hacker News",
      "zh": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
     },
@@ -1804,17 +1812,9 @@
      "title": "Mid-conversation system instructions in the Gemini API",
      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
      "pubDate": "Sun, 06 Dec 2026 17:08:35 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 38 # Comments: 10",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 45 # Comments: 10",
      "source": "Hacker News",
      "zh": "Mid-conversation system instructions in the Gemini API"
-    },
-    {
-     "title": "US home prices: record highs in dollars, but not after inflation",
-     "link": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
-     "pubDate": "Sun, 06 Dec 2026 17:06:56 +0000",
-     "summary": "Article URL: https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/ Comments URL: https://news.ycombinator.com/item?id=50785433 Points: 19 # Comments: 26",
-     "source": "Hacker News",
-     "zh": "US home prices: record highs in dollars, but not after inflation"
     },
     {
      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
@@ -1823,6 +1823,14 @@
      "summary": "Article URL: https://artie.com/careers Comments URL: https://news.ycombinator.com/item?id=50785408 Points: 0 # Comments: 0",
      "source": "Hacker News",
      "zh": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES"
+    },
+    {
+     "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+     "link": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+     "pubDate": "Sun, 06 Dec 2026 16:38:31 +0000",
+     "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 43 # Comments: 32",
+     "source": "Hacker News",
+     "zh": "Using Kindle Paperwhite first gen (5th gen) in 2026"
     },
     {
      "title": "ESA 寻求启动自己的载人航天计划",
@@ -1975,14 +1983,6 @@
      "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
      "source": "WIRED",
      "zh": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated"
-    },
-    {
-     "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
-     "link": "https://www.wired.com/review/akai-mpc-sample/",
-     "pubDate": "Sun, 06 Dec 2026 11:05:00 +0000",
-     "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
-     "source": "WIRED",
-     "zh": "Akai MPC Sample Review: I Made a Beat in 5 Minutes"
     }
    ]
   },
@@ -1992,6 +1992,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What the different cloud icons mean on your Mac files",
+     "link": "https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning/",
+     "pubDate": "Sun, 06 Dec 2026 19:45:00 +0000",
+     "summary": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
+     "source": "Engadget",
+     "zh": "What the different cloud icons mean on your Mac files"
+    },
+    {
+     "title": "The state with the most operational data centers probably isn't where you think",
+     "link": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
+     "pubDate": "Sun, 06 Dec 2026 19:30:00 +0000",
+     "summary": "One state is home to far more data centers than any other. Learn what drew them there and what residents and lawmakers are saying about it now.",
+     "source": "Engadget",
+     "zh": "The state with the most operational data centers probably isn't where you think"
+    },
     {
      "title": "Five fitness tracker alternatives for those looking to ditch their Fitbit",
      "link": "https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit/",
@@ -2031,22 +2047,6 @@
      "summary": "Last week, we set out to find the fan-favorite phones of 2026 in three categories: flagship, foldable and compact. Round 1 of voting is complete and we have the Top 3 models for each category – now you have to vote one more time to determine the ultimate winners. Here are the three hopefuls for each",
      "source": "GSMArena",
      "zh": "Vote on your favorite phone of 2026: final round"
-    },
-    {
-     "title": "Why plugging in your laptop always gives the best gaming performance",
-     "link": "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/",
-     "pubDate": "Sun, 06 Dec 2026 18:15:00 +0000",
-     "summary": "Gaming on battery sounds convenient until your laptop starts to struggle. Learn why it happens and when playing unplugged can still be worth it.",
-     "source": "Engadget",
-     "zh": "Why plugging in your laptop always gives the best gaming performance"
-    },
-    {
-     "title": "The reasons why you shouldn't set your video doorbell to record longer",
-     "link": "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/",
-     "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
-     "summary": "It's all about the storage (and other things.)",
-     "source": "Engadget",
-     "zh": "The reasons why you shouldn't set your video doorbell to record longer"
     },
     {
      "title": "Reader photos of the year mini-challenge begins: Show us your best shot from 2026",
@@ -2241,6 +2241,38 @@
    "total": 13,
    "items": [
     {
+     "title": "胡塞武装称对沙特利雅得费萨利亚塔实施打击",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948625847.html",
+     "pubDate": "Mon, 07 Dec 2026 03:42:35 +0800",
+     "summary": "地时间6日晚，也门胡塞武装对外发布消息称，胡塞武装对沙特首都利雅得的费萨利亚塔实施了精准打击，并称袭击直接命中目标，造成大面积损毁。 声明称，此次行动是对沙特主导的联军方面前一天空袭也门首都萨那的回应，也是也门胡塞武装此前威胁采取行动的落实。 稍早时候，沙特阿拉伯民防总局发表声明说，首都利雅得一座办公楼遭也门胡塞武装 无人机 袭击。声明所附图片显示，遭袭建筑为位于利雅得市中心的费萨利亚塔。声明说，袭击造成一定财产损失，但未造成人员伤亡。 胡塞武装军事发言人叶海亚·萨雷亚5日曾表示，该组织将袭击费萨利亚塔。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "胡塞武装称对沙特利雅得费萨利亚塔实施打击"
+    },
+    {
+     "title": "ByteDance’s $40B Brazil project highlights Latin America’s data-center boom",
+     "link": "https://seekingalpha.com/news/4679797-bytedance-s-40b-brazil-project-highlights-latin-america-s-data-center-boom?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 14:37:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ByteDance’s $40B Brazil project highlights Latin America’s data-center boom"
+    },
+    {
+     "title": "新疆吐鲁番市鄯善县附近发生4.4级左右地震",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948625743.html",
+     "pubDate": "Mon, 07 Dec 2026 03:30:58 +0800",
+     "summary": "中国地震台网自动测定：12月07日03时26分在新疆吐鲁番市鄯善县附近（北纬43.29度，东经90.71度）发生4.4级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "新疆吐鲁番市鄯善县附近发生4.4级左右地震"
+    },
+    {
+     "title": "伊朗外长阿拉格齐表示 伊朗提出了一个完全合理的方案 正在等待美国的回应",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948625656.html",
+     "pubDate": "Mon, 07 Dec 2026 03:30:11 +0800",
+     "summary": "伊朗外长阿拉格齐表示，伊朗提出了一个完全合理的方案，正在等待美国的回应；这个方案涵盖了伊朗的要求和美国的要求。如果美国满足伊朗的要求，霍尔木兹海峡将迅速开放，谈判将开始以达成最终协议。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "伊朗外长阿拉格齐表示 伊朗提出了一个完全合理的方案 正在等待美国的回应"
+    },
+    {
      "title": "以色列正直党领导人埃森科特宣布已成功组阁",
      "link": "https://finance.eastmoney.com/news/1351,202612073948625527.html",
      "pubDate": "Mon, 07 Dec 2026 03:20:07 +0800",
@@ -2281,22 +2313,6 @@
      "zh": "Authentic Brands eyes New York IPO at up to $30B valuation, Sky News reports"
     },
     {
-     "title": "厄瓜多尔强降雨引发灾害已致至少45人死亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948625296.html",
-     "pubDate": "Mon, 07 Dec 2026 02:52:49 +0800",
-     "summary": "当地时间12月6日，根据厄瓜多尔国家风险管理秘书处及各地政府最新统计显示，受厄尔尼诺现象相关强降雨影响，厄瓜多尔多地持续遭遇洪水、山体滑坡等灾害。自8月29日全国发布红色预警以来， 降雨相关灾害已造成至少45人死亡，超过16.5万人受到影响 。 全国24个省累计发生2713起与降雨有关的灾害事件，受影响人数达到165655人。灾害还造成超过4万栋房屋受损、139栋房屋被毁，部分道路和桥梁受到破坏。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "厄瓜多尔强降雨引发灾害已致至少45人死亡"
-    },
-    {
-     "title": "利雅得一建筑遭袭 沙特民防总局称无人员伤亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948625112.html",
-     "pubDate": "Mon, 07 Dec 2026 02:45:45 +0800",
-     "summary": "沙特阿拉伯民防总局6日晚发表声明说，首都利雅得一座办公楼遭也门胡塞武装 无人机 袭击。声明所附图片显示，遭袭建筑为位于利雅得市中心的费萨利亚塔。 声明说，袭击造成一定财产损失，但未造成人员伤亡。 当晚，利雅得传出巨响。目击者称，费萨利亚塔遭袭。沙特主导的多国联军发言人图尔基·马利基在社交媒体证实，利雅得一座办公楼遭投射物袭击。 胡塞武装军事发言人叶海亚·萨雷亚5日曾表示，该组织将袭击费萨利亚塔。 费萨利亚塔是利雅得地标性摩天大楼，高约267米，于2000年建成。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "利雅得一建筑遭袭 沙特民防总局称无人员伤亡"
-    },
-    {
      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
      "pubDate": "Sun, 06 Dec 2026 18:41:00 GMT",
@@ -2327,14 +2343,6 @@
      "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
      "source": "MarketWatch",
      "zh": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?"
-    },
-    {
-     "title": "欧洲央行Moulin表示 12月加息“可能有必要”",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948625016.html",
-     "pubDate": "Mon, 07 Dec 2026 02:26:36 +0800",
-     "summary": "欧洲央行Moulin表示，12月加息“可能有必要”。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "欧洲央行Moulin表示 12月加息“可能有必要”"
     },
     {
      "title": "Consumer discretionary outperforms market during holiday season",
@@ -2415,14 +2423,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Howard Marks: Buffett’s lasting lesson for investors is the discipline to wait"
-    },
-    {
-     "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives",
-     "link": "https://seekingalpha.com/news/4679792-nvidia-needs-to-file-10-q-fast-to-get-the-stock-out-of-the-penalty-box-dan-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 11:38:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives"
     },
     {
      "title": "StanChart suffers digital outage while upgrading security systems",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 09:51:56",
+ "generated_at": "2026/12/6 10:11:54",
  "recent_days": 7,
  "industries": [
   {
@@ -306,6 +306,14 @@ window.INDUSTRY_DATA = {
      "zh": "TiMotion opens Vietnam plant, targets 2Q27 mass production"
     },
     {
+     "title": "Can you wash electronics?",
+     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
+     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
+     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Can you wash electronics?"
+    },
+    {
      "title": "Teaching Robots to Read the Room",
      "link": "https://www.eetimes.com/teaching-robots-to-read-the-room/",
      "pubDate": "Fri, 04 Dec 2026 23:00:00 +0000",
@@ -330,6 +338,14 @@ window.INDUSTRY_DATA = {
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
+    },
+    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -344,6 +360,14 @@ window.INDUSTRY_DATA = {
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
+    },
+    {
+     "title": "DRAM Doldrums",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
+     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -362,12 +386,36 @@ window.INDUSTRY_DATA = {
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
+     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
+     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+     "source": "Electronics Weekly",
+     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
+    },
+    {
+     "title": "OKW customises its Art-Case plastic enclosures",
+     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
+     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
+    },
+    {
+     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
+     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "As artificial intelligence increasingly moves from the cloud to edge devices, semiconductor designers face a growing challenge: developing efficient hardware architectures capable of executing complete AI applications rather than simply accelerating neural network inference. Quadric recently announc",
      "source": "SemiWiki",
      "zh": "Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU"
-    },
-    {
-     "title": "Polar Light launches first commercial micro-LED development kit",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
-     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
-     "source": "Semiconductor Today",
-     "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
-     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
-     "source": "Semiconductor Today",
-     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -505,6 +505,22 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Saildrone completes three-month Arctic mission with autonomous surface vessel",
+     "link": "https://roboticsandautomationnews.com/2026/12/06/saildrone-completes-three-month-arctic-mission-with-autonomous-surface-vessel/108137/",
+     "pubDate": "Sun, 06 Dec 2026 01:59:44 +0000",
+     "summary": "Maritime robotics company Saildrone has completed a three-month scientific mission in Arctic waters, demonstrating the endurance and operational flexibility of its 10-meter Voyager unmanned surface vehicle (USV). Conducted in collaboration with the US National Oceanic and Atmospheric Administration ",
+     "source": "Robotics & Automation",
+     "zh": "Saildrone completes three-month Arctic mission with autonomous surface vessel"
+    },
+    {
+     "title": "Pailton Engineering expands factory automation with cobots and AI inspection systems",
+     "link": "https://roboticsandautomationnews.com/2026/12/06/pailton-engineering-expands-factory-automation-with-cobots-and-ai-inspection-systems/108134/",
+     "pubDate": "Sun, 06 Dec 2026 01:53:20 +0000",
+     "summary": "Steering systems manufacturer Pailton Engineering is expanding automation at its Coventry factory in the UK with the addition of two collaborative robots and three artificial intelligence-enabled machine vision systems. The investment is intended to improve production efficiency and quality assuranc",
+     "source": "Robotics & Automation",
+     "zh": "Pailton Engineering expands factory automation with cobots and AI inspection systems"
+    },
     {
      "title": "Wieland acquires Italian automated manufacturing specialist CMO",
      "link": "https://roboticsandautomationnews.com/2026/12/06/wieland-acquires-italian-automated-manufacturing-specialist-cmo/108129/",
@@ -538,14 +554,6 @@ window.INDUSTRY_DATA = {
      "zh": "MHART Ibérica joins DFactory Barcelona to advance intralogistics automation"
     },
     {
-     "title": "ETH Zurich sends wood into space to test sustainable satellite materials",
-     "link": "https://roboticsandautomationnews.com/2026/12/06/eth-zurich-sends-wood-into-space-to-test-sustainable-satellite-materials/108113/",
-     "pubDate": "Sun, 06 Dec 2026 01:14:03 +0000",
-     "summary": "Researchers at ETH Zurich have sent four samples of specially treated Swiss wood to the International Space Station (ISS) as part of an experiment to determine whether wood could replace aluminum in satellite construction. The experiment, known as ArboSat, will expose the samples to the vacuum, radi",
-     "source": "Robotics & Automation",
-     "zh": "ETH Zurich sends wood into space to test sustainable satellite materials"
-    },
-    {
      "title": "How to choose the right perception for mobile robots",
      "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
      "pubDate": "Sat, 05 Dec 2026 16:01:05 +0000",
@@ -560,14 +568,6 @@ window.INDUSTRY_DATA = {
      "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
      "source": "The Robot Report",
      "zh": "Put the right intelligence in the right place"
-    },
-    {
-     "title": "Petrawell installs Africa’s first Meltio Engine Blue robotic metal additive manufacturing system",
-     "link": "https://roboticsandautomationnews.com/2026/12/04/petrawell-installs-africas-first-meltio-engine-blue-robotic-metal-additive-manufacturing-system/108107/",
-     "pubDate": "Fri, 04 Dec 2026 19:53:57 +0000",
-     "summary": "South African aerospace manufacturing company Petrawell has expanded its advanced manufacturing capabilities with the installation of a Meltio Engine Blue metal deposition system integrated into a Kuka industrial robotic arm. Supplied and installed by AMT3D (Advanced Manufacturing Technologies), the",
-     "source": "Robotics & Automation",
-     "zh": "Petrawell installs Africa’s first Meltio Engine Blue robotic metal additive manufacturing system"
     },
     {
      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
      "zh": "Temu 美国全托管核价被压到成本线，两人小组的排期该怎么重排？"
     },
     {
+     "title": "Edge AI Daily 早报（12月6日）",
+     "link": "https://www.tmtpost.com/8230339.html",
+     "pubDate": "Sun, 06 Dec 2026 09:47:01 +0800",
+     "summary": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达保留调查裁量。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月6日）"
+    },
+    {
      "title": "VR Games Showcase 特别活动定档 12 月 9 日，将展示超 20 款虚拟现实游戏作品",
      "link": "https://www.ithome.com/1/037/601.htm",
      "pubDate": "Sun, 06 Dec 2026 01:46:45 GMT",
@@ -1850,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "汽车出口专列破万，铁路运车的生意变天了"
     },
     {
-     "title": "船一延期，这座县级市的外贸就掉一成；船一交付，一年就涨五成",
-     "link": "https://www.tmtpost.com/8230341.html",
-     "pubDate": "Sun, 06 Dec 2026 09:14:41 +0800",
-     "summary": "一座县级市能把最重的和最轻的都造出来，这已经很难；可总装这一段的命，是跟着船期走的。",
-     "source": "钛媒体",
-     "zh": "船一延期，这座县级市的外贸就掉一成；船一交付，一年就涨五成"
-    },
-    {
      "title": "音悦家的编钟很美，但华为可能选错了赛道",
      "link": "https://www.huxiu.com/article/4911247.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 09:06:58 +0800",
@@ -1877,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
      "link": "https://github.com/ActionRetro/nugget-linux",
      "pubDate": "Sun, 06 Dec 2026 00:37:45 +0000",
-     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 18 # Comments: 1",
+     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 28 # Comments: 1",
      "source": "Hacker News",
      "zh": "Linux 7.3 on a stock 4 MB Macintosh Plus"
     },
@@ -1885,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Why did DoorDash Win (2025)?",
      "link": "https://www.danhock.co/p/why-did-doordash-win",
      "pubDate": "Sun, 06 Dec 2026 00:22:52 +0000",
-     "summary": "Article URL: https://www.danhock.co/p/why-did-doordash-win Comments URL: https://news.ycombinator.com/item?id=50779551 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.danhock.co/p/why-did-doordash-win Comments URL: https://news.ycombinator.com/item?id=50779551 Points: 10 # Comments: 0",
      "source": "Hacker News",
      "zh": "Why did DoorDash Win (2025)?"
     },
@@ -1909,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "The bitter lesson for agent memory",
      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
      "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 79 # Comments: 18",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 92 # Comments: 25",
      "source": "Hacker News",
      "zh": "The bitter lesson for agent memory"
     },
@@ -1941,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Secret Elliptic Curveballs",
      "link": "https://www.netmeister.org/blog/curveballs.html",
      "pubDate": "Sat, 05 Dec 2026 23:29:00 +0000",
-     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 19 # Comments: 1",
+     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 24 # Comments: 1",
      "source": "Hacker News",
      "zh": "Secret Elliptic Curveballs"
     },
@@ -1949,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "I gave Claude a $100 drone and some instructions",
      "link": "https://oleksgorpynich.com/blog/claude-drone",
      "pubDate": "Sat, 05 Dec 2026 23:13:03 +0000",
-     "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 8 # Comments: 1",
      "source": "Hacker News",
      "zh": "I gave Claude a $100 drone and some instructions"
     },
@@ -1965,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
      "pubDate": "Sat, 05 Dec 2026 22:28:18 +0000",
-     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 26 # Comments: 17",
+     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 30 # Comments: 19",
      "source": "Hacker News",
      "zh": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models"
     },
@@ -2242,6 +2242,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "国信证券李斌：财富管理正经历结构性变化 券商要从“卖产品”走向“管账户”",
+     "link": "https://finance.eastmoney.com/news/11219,202612063948490618.html",
+     "pubDate": "Sun, 06 Dec 2026 09:50:57 +0800",
+     "summary": "由中国经济信息社主办，中共广州市委金融委员会办公室、广州经济技术开发区管理委员会、新华社广东分社支持的“2026广州投资顾问大会暨财富管理转型发展会议”，于12月5日至6日在广州黄埔隆重举行。会上， 国信证券 财富管理与机构事业部投资顾问中心总经理兼基金投顾中心总经理李斌发表主题演讲，分享了 国信证券 在当前财富管理浪潮下的思考与实践。 李斌指出，资本市场长期向好的基础不断夯实，但 中小投资者追涨杀跌的交易习惯 ，往往造成其长期投资回报不佳。行业只有迈向高质量发展、进入高端服务业，从业人员的空间才能进一步打开。 围绕 国信证券 的实践，李斌介绍了 五个方面 ：一是对传统交易的改造，持续加强交易",
+     "source": "东方财富股票",
+     "zh": "国信证券李斌：财富管理正经历结构性变化 券商要从“卖产品”走向“管账户”"
+    },
+    {
+     "title": "兴证全球基金林国怀：主动基金在资产配置中可为投资者创造超额收益",
+     "link": "https://stock.eastmoney.com/news/11246,202612063948491070.html",
+     "pubDate": "Sun, 06 Dec 2026 09:50:57 +0800",
+     "summary": "由中国经济信息社主办，新华社广东分社支持的“2026广州投资顾问大会暨财富管理转型发展会议”，于12月5日至6日在广州黄埔隆重举行。会上，兴证全球基金总经理助理林国怀发表题为“主动基金在资产配置中的价值和作用”的主题演讲。他表示，尽管近年来被动型产品受到市场广泛关注，而 主动基金在资产配置中仍具有重要价值，能够为投资者创造超额收益 。 林国怀在演讲中举例说明，将市场上主动型基金和被动型基金分别构建指数并比较相对强弱，发现拉长时间看， 主动型基金在A股市场相对被动型基金，在扣除费用后能够创造超额收益 。他分析主要有三方面原因：一是国内市场以做多为主，因此市场价格更多反映多头观点；二是市场情绪交易",
+     "source": "东方财富股票",
+     "zh": "兴证全球基金林国怀：主动基金在资产配置中可为投资者创造超额收益"
+    },
+    {
+     "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
+     "link": "https://wallstreetcn.com/articles/3787441",
+     "pubDate": "Sun, 06 Dec 2026 09:50:56 +0800",
+     "summary": "AI正在触及互联网安全体系最核心的数学基础。OpenAI和Anthropic罕见联手确认， 双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。 12月5日，两家公司发布联合声明， 承认近期发现涉及现有加密系统底层数学的问题，并确认已经向美国政府报告 。出于安全考虑，双方没有披露具体算法、攻击方法和发现时间，只表示正在加强先进模型的安全防护，防止其被用于开发针对主流密码系统的新型攻击。 这一表态也揭开了美国政府此前紧急行动的原因。12月2日，美国国家安全局（NSA）已要求国家安全系统的",
+     "source": "华尔街见闻",
+     "zh": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限"
+    },
+    {
+     "title": "中欧财富焦杨：以全账户管理回应投资者需求变化",
+     "link": "https://stock.eastmoney.com/news/11246,202612063948491297.html",
+     "pubDate": "Sun, 06 Dec 2026 09:50:54 +0800",
+     "summary": "由中国经济信息社主办，新华社广东分社支持的“2026广州投资顾问大会暨财富管理转型发展会议”，于12月5日至6日在广州黄埔隆重举行。会上，中欧财富投顾业务总监焦杨以“从优选产品到全账户管理：基金投顾的需求转向与服务重构”为题发表演讲。 焦杨认为， 专属投顾份额（T类份额） 的推出，将进一步推动行业转型。对投资者而言，T类份额有助于降低持有成本；对投顾机构而言，费率结构更加清晰，与客户的利益绑定也更加紧密。 谈及投顾服务成效，焦杨介绍，中欧财富连续开展的用户调研显示，认为投顾体验优于自行购买单品基金的客户占比，已由上一年的60%以上提升至最新的 75%以上 。平台数据也显示，在近一年、近两年、近",
+     "source": "东方财富股票",
+     "zh": "中欧财富焦杨：以全账户管理回应投资者需求变化"
+    },
+    {
+     "title": "下周别忘记打新！富士康“小伙伴”来了",
+     "link": "https://stock.eastmoney.com/news/11215,202612063948490576.html",
+     "pubDate": "Sun, 06 Dec 2026 09:45:31 +0800",
+     "summary": "A股打新投资者注意啦！ 根据目前发行安排，下周有1只新股可申购，即深交所创业板新股 优邦科技 ，具体申购时间为 12月10日 。 优邦科技 ：第一大客户是富士康 优邦科技 的申购代码是301639，发行价与发行市盈率均尚未披露，参考行业市盈率为 52.31倍 。 优邦科技此次发行股份总数为2667万股，网上发行股份数量为680万股。投资者参与网上申购优邦科技，申购股份数量上限为0.65万股，顶格申购需配深市市值6.5万元。 优邦科技专注于 电子 装联材料及配套 自动化设备 的研发、生产和销售，可提供系统的粘接、焊接、表面处理等产品解决方案，产品最终应用于智能终端、 通信 、 新能源 、 半导体",
+     "source": "东方财富股票",
+     "zh": "下周别忘记打新！富士康“小伙伴”来了"
+    },
+    {
      "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
      "link": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 05 Dec 2026 20:44:47 -0500",
@@ -2250,60 +2290,20 @@ window.INDUSTRY_DATA = {
      "zh": "Eight killed after militants take hostages at Barrick mine in Pakistan"
     },
     {
-     "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
-     "link": "https://wallstreetcn.com/articles/3787441",
-     "pubDate": "Sun, 06 Dec 2026 09:41:45 +0800",
-     "summary": "AI正在触及互联网安全体系最核心的数学基础。OpenAI和Anthropic罕见联手确认， 双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。 12月5日，两家公司发布联合声明， 承认近期发现涉及现有加密系统底层数学的问题，并确认已经向美国政府报告 。出于安全考虑，双方没有披露具体算法、攻击方法和发现时间，只表示正在加强先进模型的安全防护，防止其被用于开发针对主流密码系统的新型攻击。 这一表态也揭开了美国政府此前紧急行动的原因。12月2日，美国国家安全局（NSA）已要求国家安全系统的",
-     "source": "华尔街见闻",
-     "zh": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限"
+     "title": "【环球财经】报告称巴西稀土产业瓶颈在加工环节",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948491392.html",
+     "pubDate": "Sun, 06 Dec 2026 09:44:24 +0800",
+     "summary": "新华财经圣保罗12月5日电（记者杨家和） 巴西情报局（Abin）4日发布报告指出，对外技术依赖、关键矿产竞争和 人工智能 领域的国际竞争加剧，是巴西面临的主要战略挑战。报告认为，巴西拥有丰富的 稀土 储量，能否建立自主分离、精炼和零部件制造能力，将影响该国能否借助资源优势提升产业附加值和技术自主性。 这份题为《2027—2028年情报挑战》的报告显示，巴西约占全球 稀土 储量的15%，但2025年产量仅占全球的0.51%。 稀土 产业的主要瓶颈在加工环节。如果不能建立本土加工和制造能力，巴西可能继续依赖出口原材料、进口高附加值技术产品的贸易模式。 报告还显示，过去十年，巴西信息和 通信 技术产",
+     "source": "东方财富股票",
+     "zh": "【环球财经】报告称巴西稀土产业瓶颈在加工环节"
     },
     {
-     "title": "日内最大跌幅近20%！量子安全担忧与杠杆清算共振，比特币要崩了吗？",
-     "link": "https://stock.eastmoney.com/news/11233,202612063948490136.html",
-     "pubDate": "Sun, 06 Dec 2026 09:38:45 +0800",
-     "summary": "全球加密资产大幅回调。 北京时间2026年12月5日凌晨至早盘，全球加密货币市场迎来深度回调，核心资产比特币持续断崖式下跌，接连击穿5万、4.5万、4.3万美元多重关键支撑位， 日内最大跌幅逼近20% 。 行情回溯显示，比特币自12月4日率先跌破5万美元关键防线（为2024年8月后首次失守），弱势趋势已然确立，12月5日利空情绪集中释放，引发踩踏式抛售。截至记者发稿，比特币价格短暂小幅回弹，报44965美元，但整体弱势格局未改，24小时累计跌幅维持16%以上高位。 伴随比特币崩盘式下跌，整个加密货币市场进入普跌行情。以太坊同步重挫，日内跌幅超12%，Solana（索拉纳币）、XRP（瑞波币）等",
+     "title": "量子计算公司Quantinuum计划扩大在英国研发规模",
+     "link": "https://finance.eastmoney.com/news/1416,202612063948490467.html",
+     "pubDate": "Sun, 06 Dec 2026 09:44:15 +0800",
+     "summary": "当地时间12月5日，美国量子计算公司Quantinuum宣布，英国政府已授予其一份合同，由该公司在英国市场建设量子计算开发平台。该开发平台将包含一个试验台，采用支撑Quantinuum更大型商用系统的成熟离子阱架构，其中包括全球精度最高的量子 计算机 Helios。 Quantinuum、Nu Quantum与Riverlane将整合各自在量子硬件与量子纠错方面的专长，共同交付这一试验台。 为支持项目推进，Quantinuum计划扩大在英国的研发规模——目前该公司在伦敦、剑桥和牛津共有200多名员工。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "日内最大跌幅近20%！量子安全担忧与杠杆清算共振，比特币要崩了吗？"
-    },
-    {
-     "title": "新任白宫新闻秘书什么来头？",
-     "link": "https://finance.eastmoney.com/news/1959,202612063948490072.html",
-     "pubDate": "Sun, 06 Dec 2026 09:38:41 +0800",
-     "summary": "当地时间12月4日晚间，特朗普宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。 此前，这一职位已空闲一月有余，创特朗普任期内该职位空缺时间最长纪录。 迈克·华尔兹本人社交媒体主页 以往，特朗普对于白宫新闻秘书一职偏好选择社交能力强，背景多元的金发女性，本次则选择了一名有军队、国会和外交背景的男性。 “我很高兴宣布，迈克尔·华尔兹将出任白宫新闻秘书，这是世界上最有名望的工作之一。”特朗普在社交媒体上写道，“我毫不怀疑，他将像卡罗琳·莱维特等人一样，做得出色。” 特朗普表示，华尔兹将于明年1月1日开始履职，其联合国职务的接替者将“在适当时候宣布”。 公开资料显示，华尔兹毕业于弗吉尼亚军事",
-     "source": "东方财富股票",
-     "zh": "新任白宫新闻秘书什么来头？"
-    },
-    {
-     "title": "受低温雨雪冰冻天气影响 内蒙古11条高速公路实施临时交通管制",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948490382.html",
-     "pubDate": "Sun, 06 Dec 2026 09:38:23 +0800",
-     "summary": "据内蒙古日报，受低温雨雪冰冻天气影响，截至12月6日8时30分，内蒙古11条 高速公路 实施临时交通管制，封闭收费站（入口）69个。目前 交通运输 部门正在全力组织清雪作业。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "受低温雨雪冰冻天气影响 内蒙古11条高速公路实施临时交通管制"
-    },
-    {
-     "title": "中国驻沙特使馆：在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、机场、能源电力设施和军事基地等敏感区域",
-     "link": "https://finance.eastmoney.com/news/11233,202612063948489970.html",
-     "pubDate": "Sun, 06 Dec 2026 09:35:00 +0800",
-     "summary": "当地时间12月5日晚，中国驻沙特大使馆发布安全提醒。鉴于地区紧张局势进一步升温，中国驻沙特使领馆再次提醒在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、 机场 、能源 电力 设施和军事基地等敏感区域。收到警报或遇到紧急情况时，应保持冷静，立即就地避险。 使馆通报称，近期几乎每天都有沙特首都利雅得拦截也门胡塞组织来袭导弹和 无人机 的报道。12月3日凌晨，利雅得市中心一座有旅沙华侨企业入驻的办公楼遭袭受损，造成4人受伤。5日晚，胡塞组织威胁将袭击利雅得标志性建筑和重点企业总部。沙特其他地区也有 天然气 、 电力 和 港口 等设施遭袭受损的消息。另据使馆通报，5日凌晨，一架美国F-16战",
-     "source": "东方财富股票",
-     "zh": "中国驻沙特使馆：在沙中资机构和中国公民，非必要不外出，远离标志性高层建筑、机场、能源电力设施和军事基地等敏感区域"
-    },
-    {
-     "title": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948489749.html",
-     "pubDate": "Sun, 06 Dec 2026 09:35:00 +0800",
-     "summary": "人民财讯12月6日电，据内蒙古日报，受低温雨雪冰冻天气影响，截至12月6日8时30分，内蒙古11条 高速公路 实施临时交通管制，封闭收费站（入口）69个。目前 交通运输 部门正在全力组织清雪作业。 （文章来源：证券时报网）",
-     "source": "东方财富股票",
-     "zh": "受低温雨雪冰冻天气影响，截至6日8时30分，内蒙古11条高速公路实施临时交通管制"
-    },
-    {
-     "title": "中餐这锅“老汤”是怎么熬出来的",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948489410.html",
-     "pubDate": "Sun, 06 Dec 2026 09:34:29 +0800",
-     "summary": "尝过馕咖啡、麻辣牛肉帕尼尼、黑松露小笼包、酸汤肥牛意面吗？ 近来，不少融合了中西餐元素的餐食，成为许多年轻人争相体验的新鲜事物。这或许只是短时间的新鲜尝试，但不同文化元素的交融碰撞，恰是饮食文化不断创新、持续焕新的源头活水。 中餐“申遗”成功，源于中华文化的深厚积淀，是多元文化交融交互结出的硕果，也是“ 人类文化多样性和创造力的生动体现 ”。 比如，川菜最鲜明的辣味，灵魂在辣椒，而辣椒并非中国原产，它从美洲漂洋过海，明代才传入；玉米、马铃薯、番茄同样来自美洲，洋葱则经丝绸之路而来，传入有早有晚，如今都已进入日常餐桌。 外来食材没有把中餐变成“别样”，中餐也没有把它们拒之门外 。相逢之后，丰富了",
-     "source": "东方财富股票",
-     "zh": "中餐这锅“老汤”是怎么熬出来的"
+     "zh": "量子计算公司Quantinuum计划扩大在英国研发规模"
     },
     {
      "title": "“负非农”难逆加息剧本！美联储下周加完明年还得接着加？",
@@ -2344,14 +2344,6 @@ window.INDUSTRY_DATA = {
      "summary": "早上好，一起来看新鲜资讯。 伊朗：5艘油轮在霍尔木兹海峡以东海域发生爆炸 据央视报道，当地时间12月5日晚，伊朗伊斯兰革命卫队海军表示，当晚在霍尔木兹海峡以东海域， 5艘油轮发生爆炸并起火 。 △伊朗伊斯兰革命卫队发布的相关画面 伊朗伊斯兰革命卫队海军称，这些油轮此前存在多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶。这些油轮通过关闭定位系统并借助夜色掩护，试图经由未经授权的南部航线秘密运输原油。在霍尔木兹海峡东部海域进行“船对船”转运作业时，发生了爆炸并起火。 伊朗外长说伊美之间的局势仍然危险 据新华社报道，伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊",
      "source": "东方财富资讯",
      "zh": "秘密运油 昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯"
-    },
-    {
-     "title": "股价跌懵了！投资者“逼宫”追问 湘财与大智慧为何黄了？",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948481815.html",
-     "pubDate": "Sun, 06 Dec 2026 07:40:42 +0800",
-     "summary": "历时20个月、两度因申报文件过期中止审核后， 湘财股份 （600095.SH）换股吸收合并 大智慧 （601519.SH）在近日召开的投资者说明会上被正式按下暂停键。面对投资者连续追问终止原因，双方表述高度一致：外部环境变化、公司发展需要，经审慎协商撤回申请，未披露更具体分歧。 大智慧 方面的表述更具体：合并方案披露以来，双方的二级市场股价波动均较大；公司在筹备本次吸收合并时已对交易方案进行了审慎论证，但市场环境变化有不可预计性；统筹考虑经济成本、时间成本等因素，为了更好地促进公司持续发展、维护广大投资者利益，经双方协商后撤回本次吸收合并申请。 湘财股份 董事长史建明则强调，子公司湘财证券被暂",
-     "source": "东方财富资讯",
-     "zh": "股价跌懵了！投资者“逼宫”追问 湘财与大智慧为何黄了？"
     },
     {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -2480,6 +2472,14 @@ window.INDUSTRY_DATA = {
      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
      "source": "CNBC",
      "zh": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
+    },
+    {
+     "title": "Trump names Michael Waltz as White House press secretary",
+     "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+     "pubDate": "Sat, 05 Dec 2026 15:01:02 GMT",
+     "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+     "source": "CNBC",
+     "zh": "Trump names Michael Waltz as White House press secretary"
     }
    ]
   },

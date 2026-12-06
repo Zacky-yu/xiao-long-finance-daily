@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/6 16:11:53",
+ "generated_at": "2026/12/6 16:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -1289,14 +1289,6 @@
    "total": 6,
    "items": [
     {
-     "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-     "pubDate": "Sun, 06 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
-    },
-    {
      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
@@ -1337,28 +1329,12 @@
      "zh": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say"
     },
     {
-     "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-     "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-     "pubDate": "Sat, 05 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
-    },
-    {
      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
      "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
      "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
-    },
-    {
-     "title": "Sols 5091-5096: The Little Camera That Could",
-     "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-     "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
-     "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
-     "source": "NASA",
-     "zh": "Sols 5091-5096: The Little Camera That Could"
     },
     {
      "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
@@ -1391,30 +1367,6 @@
      "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
-    },
-    {
-     "title": "Artemis III Crew Inspects Orion",
-     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
-     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
-     "source": "NASA",
-     "zh": "Artemis III Crew Inspects Orion"
-    },
-    {
-     "title": "NASA, Italy to Provide Update on Moon Base Plans",
-     "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-     "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
-     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
-     "source": "NASA",
-     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
-    },
-    {
-     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-     "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-     "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
-     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
-     "source": "NASA",
-     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1527,6 +1479,38 @@
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
+    },
+    {
+     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
+     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
+     "source": "SpaceNews",
+     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
+    },
+    {
+     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
+     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
+     "source": "Spaceflight Now",
+     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
+    },
+    {
+     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
+     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
+     "source": "SpaceNews",
+     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
+    },
+    {
+     "title": "Starship V3 build and test timelines point toward rapid cadence",
+     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
+     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1745,6 +1729,46 @@
    "total": 18,
    "items": [
     {
+     "title": "20倍大牛股，先退潮了",
+     "link": "https://www.huxiu.com/article/4911299.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 16:15:40 +0800",
+     "summary": "本文来自微信公众号： 格隆汇APP ，作者：远禾 过去几年间，万辰集团的股价一度涨出妖股的走势。 从2022年的阶段低点算起，这家公司的区间最大涨幅一度超过20倍，2026年年内高点触及241.71元。 但从此之后，公司股价随后一路震荡回撤，到12月股价落在140元附近，自高点回撤近四成。 和股价表现截然相反的是，2026年前三季度万辰营收556.28亿元，同比增长52%，归母净利润18.38亿元，同比增长115%。 利润在翻倍，股价却在退潮。 万辰集团、乃至整个量贩零食赛道，都在被重新审视。 01 今天已经不会再有人在意，万辰的起点是食用菌生意，公司靠金针菇起家。 2021年，万辰集团以“食",
+     "source": "虎嗅",
+     "zh": "20倍大牛股，先退潮了"
+    },
+    {
+     "title": "沙特独立站接了 STC Pay 和 Mada，为什么本地钱包支付成功率还是只有六成？",
+     "link": "https://www.baijing.cn/question/639207",
+     "pubDate": "Sun, 06 Dec 2026 08:12:41 +0000",
+     "summary": "我们做中东独立站，主卖手机配件和智能穿戴，沙特和阿联酋两条线，团队一共 5 个人，前端加运营就 2 个，排期基本是两周一个迭代。上个月在沙特的站点接了 Mada 和 STC Pay，本来以为本地钱包能拉一波转化，结果后台看本地钱包的支付成功率一直卡在 62% 左右，信用卡反而有 78%。已经试过把支付页面的阿拉伯语翻译重做、把 OTP 超时从 60 秒调到 120 秒，还让客服统计了失败原因，反馈里最多的是“扣款后跳回站点显示未支付”。现在人手实在排不开，一边要改支付回调逻辑，一边还要跟两个钱包方对接对账，想先确认一件事：在沙特这种本地钱包主导的市场，独立站支付成功率卡在六成，是该优先排查回调",
+     "source": "白鲸出海",
+     "zh": "沙特独立站接了 STC Pay 和 Mada，为什么本地钱包支付成功率还是只有六成？"
+    },
+    {
+     "title": "要避免再次下台，黄仁勋必须做好三件事",
+     "link": "https://www.huxiu.com/article/4911296.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 16:08:02 +0800",
+     "summary": "本文来自微信公众号： 字母榜 ，作者：小金牙 美国参议院银行委员会的听证会上，参议员沃诺克问黄仁勋，有没有想过，几年前他是执掌英伟达的合适人选，现在却未必。 沃诺克接着问，“黄先生，你觉得自己不可替代吗？” 黄仁勋回答，“我不这么认为。” 就在这场听证会期间，特朗普却公开发帖，说在这个行业，没人比得上黄仁勋。他还特意提到，英伟达正在研发比Blackwell强得多的芯片。不过，同一天接受采访时，特朗普也说，共和党议员尽可以继续调查。如果查出新情况，他可能会改变对黄仁勋的看法。 白宫人白宫魂，政治人物的身段何其灵活，更何况这个人是特朗普。特朗普帮黄仁勋回到了英伟达，但这份支持能维持多久，黄仁勋说了",
+     "source": "虎嗅",
+     "zh": "要避免再次下台，黄仁勋必须做好三件事"
+    },
+    {
+     "title": "乘联分会崔东树：2026 年 1-11 月真正的新车 144 款占比 32%，其中增程车型 45 款、纯电 79 款",
+     "link": "https://www.ithome.com/1/037/702.htm",
+     "pubDate": "Sun, 06 Dec 2026 08:07:58 GMT",
+     "summary": "IT之家 12 月 6 日消息，乘联分会秘书长崔东树今日发文，2026 年 1-11 月真正的新车 144 款，相对各类上市车型总体 448 款的占比为 32%。相对历年的新车占比在 30%-34% 区间，2026 年的新车占比 32% 相对正常。 IT之家获悉，今年 1-11 月的新品共 144 款，其中： 增程车型 45 款，较去年同期多 21 款； 混合动力车型 13 款，较同期多 13 款； 狭义插混车型 37 款，较同期少 7 款； 纯电动车型 79 款，较同期多 11 款； 常规燃油车 10 款，较同期少 6 款。 崔东树表示，这些新车有些是新车型，有些是改款改名字的新车型， 更多",
+     "source": "IT之家",
+     "zh": "乘联分会崔东树：2026 年 1-11 月真正的新车 144 款占比 32%，其中增程车型 45 款、纯电 79 款"
+    },
+    {
+     "title": "微星上线 MPG OLED 322URDY24 显示器，支持 UHD 240Hz / FHD 480Hz",
+     "link": "https://www.ithome.com/1/037/701.htm",
+     "pubDate": "Sun, 06 Dec 2026 08:06:14 GMT",
+     "summary": "IT之家 12 月 6 日消息，微星 (MSI) 现已在其官网上线 MPG OLED 322URDY24 显示器。该型号基于 31.46\" &nbsp;四层串联 WOLED 面板，覆盖 PureBlack 无雾度光学层， 支持 UHD 240Hz / FHD 480Hz 双模切换 。 MPG OLED 322URDY24 获得 VESA DisplayHDR True Black 500 与 ClearMR 13000 认证 。其 SDR 亮度 335nits、HDR 峰值亮度 1500nits；灰阶 (GtG) 响应时间 0.03ms；色域 99.5% DCI-P3，色偏 ΔE≤2。 该显示",
+     "source": "IT之家",
+     "zh": "微星上线 MPG OLED 322URDY24 显示器，支持 UHD 240Hz / FHD 480Hz"
+    },
+    {
      "title": "车企“抢跑”L3，责任和保险的账却还没算清",
      "link": "https://www.huxiu.com/article/4911295.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 16:03:22 +0800",
@@ -1761,12 +1785,44 @@
      "zh": "重塑短剧产业健康度很有必要"
     },
     {
+     "title": "MiniMax 创始人闫俊杰：H3 开源四个月下载量破 2 亿，近 30 天约 26 次 / 秒",
+     "link": "https://www.ithome.com/1/037/699.htm",
+     "pubDate": "Sun, 06 Dec 2026 08:00:03 GMT",
+     "summary": "IT之家 12 月 6 日消息，据新浪科技报道，今日举办的 MiniMax 伙伴日活动上，MiniMax 公布了其开源视频模型 H3 的最新生态成绩单。数据显示，H3 开放权重仅 4 个月， 累计下载量已强势突破 2.05 亿次 ，成为当前最活跃的开源视频生态。 据 MiniMax 创始人、CEO 闫俊杰介绍，H3 在过去两个月内下载量呈爆发式增长。近 30 天内，该模型平均下载速度高达 约 26 次 / 秒 。在生态建设方面，H3 已衍生出 1893 个衍生仓库，并被全球超过 100 家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。 IT之家注意到，MiniMax 今年 8 月正式开",
+     "source": "IT之家",
+     "zh": "MiniMax 创始人闫俊杰：H3 开源四个月下载量破 2 亿，近 30 天约 26 次 / 秒"
+    },
+    {
      "title": "当这个世界已不存在好消息，我们应该如何保护自己？",
      "link": "https://www.huxiu.com/article/4911293.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 15:59:15 +0800",
      "summary": "本文来自微信公众号： 神经现实 ，作者：Babara Sahakian 自疫情期间，许多人深受慢性压力的困扰[1]。加之气候危机、不断上涨的生活花销以及由战争带来的欧洲及全球安全危机，都使得慢性压力愈发严重。 对于一些人而言，似乎已经不存在什么好消息了。这当然不是真的，但当我们长时间不停在刷负面消息时，我们确实会陷入这一错觉中。 “阴暗刷屏”（Doomscrolling）会加剧焦虑感和抑郁感。试着想一想，当你在看一部有悲剧情节的戏，背景音乐又催人泪下时，你会感到多么悲伤，多么心力交瘁。与此相反，当你在看一部搞笑片或是配乐欢快的浪漫喜剧时，你会感到积极快乐、充满活力。这是由以下两个心理现象造成的",
      "source": "虎嗅",
      "zh": "当这个世界已不存在好消息，我们应该如何保护自己？"
+    },
+    {
+     "title": "全球单机容量最大：500 兆瓦冲击式水电机组转轮在西藏完成安装",
+     "link": "https://www.ithome.com/1/037/698.htm",
+     "pubDate": "Sun, 06 Dec 2026 07:52:58 GMT",
+     "summary": "IT之家 12 月 6 日消息，据新华社报道，12 月 6 日， 全球单机容量最大的 500 兆瓦冲击式水轮机转轮在西藏大唐扎拉水电站安装就位 ，首台机组具备运行调试条件。 IT之家注：转轮是冲击式水轮机的核心部件。此次安装的转轮外径约 6.2 米、重约 80 吨。投运后，转轮将持续承受来自约 700 米落差的高速水流冲击。在全生命周期内，转轮水斗需承受约 150 亿次冲击。 该转轮 90% 以上的制造工序由数字化、智能化设备完成，采用激光与电弧复合增材制造工艺，转轮焊后一次探伤合格率超过 99%。该电站全面投产后， 预计年发电量约 39.46 亿千瓦时 ，相当于每年节约标准煤 130 万吨、",
+     "source": "IT之家",
+     "zh": "全球单机容量最大：500 兆瓦冲击式水电机组转轮在西藏完成安装"
+    },
+    {
+     "title": "第十六届中国航展明天开幕，太空人工智能系统航展首秀",
+     "link": "https://www.ithome.com/1/037/697.htm",
+     "pubDate": "Sun, 06 Dec 2026 07:52:18 GMT",
+     "summary": "IT之家 12 月 6 日消息，据央视新闻今日报道，第十六届中国航展将于 12 月 7 日在珠海开幕，一套首秀的太空人工智能核心信息底座亮相航空航天馆。 报道称，这套系统犹如给卫星装上了 AI 计算机，具备智联、智算、智控三大核心能力，为各类卫星应用提供统一的连接、计算与管控底座。 据航天科技集团工作人员苏本哲介绍， 智算单机相当于卫星的大脑 ，可以支撑星载大模型和智能体稳定运行；智联单机相当于卫星的神经，负责星间和星内的高速数据传输；智控单机相当于卫星的小脑，负责姿态控制以及任务规划。 整套系统部署到卫星之后，从观测到反馈结果的时效将从小时级压缩到秒级 ，服务于智慧交通、智慧海洋、应急救援等",
+     "source": "IT之家",
+     "zh": "第十六届中国航展明天开幕，太空人工智能系统航展首秀"
+    },
+    {
+     "title": "日本岩手县北上市批准铠侠以 19 亿日元收购 15.3 万平方米工业用地",
+     "link": "https://www.ithome.com/1/037/696.htm",
+     "pubDate": "Sun, 06 Dec 2026 07:50:24 GMT",
+     "summary": "IT之家 12 月 6 日消息，日本岩手县北上市议会当地时间本月 3 日通过了该市市长提出的一项提案，计划以 19 亿日元 （IT之家注：现汇率约合 7,897.4 万元人民币） 向 NAND 制造商 KIOXIA（铠侠）出售北上工业园区内的 15.3 万平方米土地 。 铠侠-闪迪联盟的两大闪存制造基地分别位于岩手县北上市和三重县四日市。北上市 K2 晶圆厂于 2025 年 9 月投运； K3 晶圆厂建设工作已于今年 8 月启动 ，预计 2029 财年投运。 铠侠-闪迪联盟承诺在直到 2032 年的 6 年中在日本进行总额超 310 亿美元 （现汇率约合 2,072.63 亿元人民币） 的重大",
+     "source": "IT之家",
+     "zh": "日本岩手县北上市批准铠侠以 19 亿日元收购 15.3 万平方米工业用地"
     },
     {
      "title": "电影圈过冬，AI公司赶集电影节",
@@ -1785,22 +1841,6 @@
      "zh": "SaaS 在日本定价本地化，按日元档位设价后付费转化反而掉了，该改价还是改包装？"
     },
     {
-     "title": "公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题",
-     "link": "https://www.ithome.com/1/037/692.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:39:29 GMT",
-     "summary": "IT之家 12 月 6 日消息，公安部网安局今日发文称，公安机关依照《公安机关网络空间安全监督检查办法》（公安部令第 176 号）的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处理者等履行法律法规规定的网络安全、数据安全、信息安全义务情况开展监督检查，以防范、治理网络违法犯罪。 IT之家从文章获悉，2026 年，公安部网安局组织各地公安网安部门， 针对已备案登记的人工智能大模型、服务开展监督检查工作 。从情况分析来看，信息安全、网络安全、数据安全三条线上暴露的短板，呈现出一种共同的底层特征：多数运营主体的防护资源 仍然集中在“让模型少说错",
-     "source": "IT之家",
-     "zh": "公安部网安局通报 2026 年 AI 大模型监督检查情况：超六成企业训练数据环节存在问题"
-    },
-    {
-     "title": "道光年间成立的香港公司，要做PE了",
-     "link": "https://www.huxiu.com/article/4911288.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 15:35:25 +0800",
-     "summary": "本文来自微信公众号： 投中网 ，作者：李馨婷 未必会最终落地。 本文字数2947 手搓量丨90%AI含量丨10% 成立近200年的老牌英资财团，如今传出转型做私募的消息。 近期，据金融时报，香港怡和集团（Jardine Matheson）正在考虑募集其首只私募股权基金。 在上述报道中，一位知情人士称，香港政府拟议放宽“附带权益”（carried interest，即管理私募股权基金的普通合伙人在基金利润中所占的份额）税收优惠的改革，是促成这一考量的动因之一。不过，怡和集团对成立首只私募股权基金的计划仍处于非常早期的阶段，未必会最终落地。 历史上，怡和常与太古（Swire）、和记（Hutchis",
-     "source": "虎嗅",
-     "zh": "道光年间成立的香港公司，要做PE了"
-    },
-    {
      "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
      "link": "https://www.tmtpost.com/8230067.html",
      "pubDate": "Sun, 06 Dec 2026 15:30:11 +0800",
@@ -1809,60 +1849,12 @@
      "zh": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练"
     },
     {
-     "title": "英伟达风波敲响警钟，SK 海力士与台积电谋求降低对其依赖",
-     "link": "https://www.ithome.com/1/037/691.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:24:18 GMT",
-     "summary": "IT之家 12 月 6 日消息，据英国《金融时报》报道，英伟达相关风波持续发酵，这件事也让 SK 海力士与台积电的风险浮出水面：两家芯片厂商很大一部分收入都仰仗这单一客户。 IT之家注意到，英伟达是 SK 海力士和台积电最大客户，分别占到两家营收近两成。依托 AI 热潮，两家为英伟达处理器代工、配套供货，从中获益良多。 上个月，有报道称英伟达首席执行官黄仁勋卷入婚外情，消息一度让黄仁勋短暂卸任，这件事也让外界聚焦两家芯片厂商对英伟达的依赖，以及客户多元化的必要性。 虽然黄仁勋在 11 天后复职，但英伟达仍面临诸多难题。黄仁勋短暂离岗这段时间，也引发市场对公司治理、继任人选的讨论。 首尔成均馆大",
-     "source": "IT之家",
-     "zh": "英伟达风波敲响警钟，SK 海力士与台积电谋求降低对其依赖"
-    },
-    {
      "title": "孟加拉支付通道接入，两个人手怎么排期才不拖上线？",
      "link": "https://www.baijing.cn/question/639205",
      "pubDate": "Sun, 06 Dec 2026 07:24:05 +0000",
      "summary": "团队一共 6 人，其中能对接支付的只有 2 个后端，产品还在同时赶印度和巴基斯坦的版本。孟加拉这边要接 bKash 和 Nagad，本地说法是本地收单必须走持牌 PSO/PSP，我们目前只拿到一家 aggregator 的报价，接入文档全英文、回调字段和我们的订单状态机对不上。试过让对方先给 sandbox 跑通最小闭环，但对方排期要等两周，我们自己这周就得定先做孟加拉还是先修巴基斯坦的失败率。想直接问：在只有 2 个后端、两周窗口的前提下，是先接一家 aggregator 跑通 bKash 单通道，还是等本地 PSO 直连方案？判断标准看什么？",
      "source": "白鲸出海",
      "zh": "孟加拉支付通道接入，两个人手怎么排期才不拖上线？"
-    },
-    {
-     "title": "中国电信启动低空新型基础设施建设工程，并成立全国飞行服务运营团队",
-     "link": "https://www.ithome.com/1/037/690.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:23:54 GMT",
-     "summary": "IT之家 12 月 6 日消息，2026 数智科技生态大会于 12 月 4 日至 6 日在广州琶洲广交会展馆举办。 IT之家获悉，在 2026 数智科技生态大会期间，低空经济高质量发展研讨会召开。中国电信低空新型基础设施建设工程正式启动，中国电信全国飞行服务运营团队正式成立。 中国电信联合启动“ 低空新型基础设施建设工程 ”， 以城市为重点加快低空基础设施规模化部署 ，推动网络、感知、算力与服务平台协同建设，为低空飞行提供稳定可靠的基础支撑。目前，该项工程已成功入选国资委中央企业科技成果应用拓展工程。 此外， 中国电信全国飞行服务运营团队成立 ，构建覆盖全国的飞行服务运营体系，统一服务标准与响",
-     "source": "IT之家",
-     "zh": "中国电信启动低空新型基础设施建设工程，并成立全国飞行服务运营团队"
-    },
-    {
-     "title": "湖南两兄弟，把炒板栗做成“排队王”，估值30亿",
-     "link": "https://www.huxiu.com/article/4911287.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 15:21:48 +0800",
-     "summary": "本文来自微信公众号： 中国企业家杂志 ，编辑：米娜，作者：李欣 12月2日，新鲜零食品牌金粒门的股东名单里，又多了一家明星投资方。 天眼查显示，红杉中国旗下的境外成长基金，认缴179.85万元，持股7%，成为金粒门的新股东。金粒门的注册资本从2389万元增至2569万元。而这，也是金粒门三个月里拿到的第三笔钱。 此前的9月，KK集团及其创始人吴悦宁各持股5%进场；10月，吴悦宁参与创办的不二资本再度跟进，入股3.5%。 这也意味着，过去三个月，新鲜零食赛道出现的三笔融资，全都花落金粒门。金粒门也成为该品类首个、截至目前唯一一个获得机构融资的品牌。 红杉入股后，金粒门控制权格局并未改变，创始人刘",
-     "source": "虎嗅",
-     "zh": "湖南两兄弟，把炒板栗做成“排队王”，估值30亿"
-    },
-    {
-     "title": "聚焦“人工智能 +”脑机接口，国家知识产权局发布专利申请指引",
-     "link": "https://www.ithome.com/1/037/687.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:21:07 GMT",
-     "summary": "IT之家 12 月 6 日消息，据央视新闻今天报道，国家知识产权局组织编制“人工智能 +”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能 +”脑机接口相关专利申请指引， 指引旨在阐释现行专利法律框架下“人工智能 +”脑机接口相关审查标准 ，引导创新主体提升专利申请质量，助推产业创新发展。 IT之家从原报道获悉，该申请指引指出，脑机接口是建立人类或动物中枢神经系统与外部软硬件系统间直接通信连接的系统，能够实现脑与外部设备间的单向或双向通信。脑机接口通过建立中枢神经系统与外部设备间的直接信息通路，有望在医疗康复、人机交互等领域催生突破性变革。 伴随着技术持续更新迭代，应用场景日益丰富多",
-     "source": "IT之家",
-     "zh": "聚焦“人工智能 +”脑机接口，国家知识产权局发布专利申请指引"
-    },
-    {
-     "title": "英特尔面向 Xe-LP 显卡发布例行季度更新驱动 32.0.101.7095",
-     "link": "https://www.ithome.com/1/037/685.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:08:19 GMT",
-     "summary": "IT之家 12 月 6 日消息，Intel（英特尔）当地时间本月 4 日面向基于 X e -LP 架构的第 11~14 代处理器核显和 Iris Xe DG1 独显发布了例行季度更新驱动。 该版本获得 WHQL 认证，版本号为 32.0.101.7095。 其发行说明未提及任何更新内容 ，只包含 2 条 Intel Graphics Software 已知问题： 在 Windows 10 中使用“设置”“首选项”“重置所有设置”选项时，应用程序可能会间歇性崩溃。从各个页面重置设置则不会出现此问题。 在“选择指标”窗口中首次重新排列指标时，Intel Graphics Software 有时可能",
-     "source": "IT之家",
-     "zh": "英特尔面向 Xe-LP 显卡发布例行季度更新驱动 32.0.101.7095"
-    },
-    {
-     "title": "海军装备部：本届中国航展海军有 10 型装备首次亮相",
-     "link": "https://www.ithome.com/1/037/684.htm",
-     "pubDate": "Sun, 06 Dec 2026 07:01:10 GMT",
-     "summary": "IT之家 12 月 6 日消息，据央视军事报道，今天下午，在第十六届中国航展海军专场新闻发布会上，海军新闻发言人介绍说，近年来，伴随着海军舰艇平台的迭代发展，航母配歼击机、预警机、反潜机，两栖攻击舰配攻击机、直升机，驱护舰配直升机等传统配属， 已经成功全面实现 。我海军持续在无人化、智能化、系列化奋勇攻坚，开始陆续结出硕果，请大家继续关注海军舰载机的跨越式发展工作，相信后续会有一个个惊喜呈现。 根据统一安排，本届中国航展，海军再次组织实装参展，将从室内展厅、室外静态展示、飞行表演和舰艇开放 4 个方面，集中展出主战舰艇、舰载战斗机、舰载直升机、反潜巡逻机、舰载武器系统、装甲装备等 31 型 5",
-     "source": "IT之家",
-     "zh": "海军装备部：本届中国航展海军有 10 型装备首次亮相"
     },
     {
      "title": "Economists studying AI&apos;s impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
@@ -1892,7 +1884,7 @@
      "title": "Minisign 2 Is Here",
      "link": "https://00f.net/2026/12/04/minisign2/",
      "pubDate": "Sun, 06 Dec 2026 06:49:14 +0000",
-     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 15 # Comments: 0",
+     "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 22 # Comments: 0",
      "source": "Hacker News",
      "zh": "Minisign 2 Is Here"
     },
@@ -1929,14 +1921,6 @@
      "zh": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected"
     },
     {
-     "title": "越南短剧上线两周，为什么本地观众对配音版接受度远低于字幕版？",
-     "link": "https://www.baijing.cn/question/639201",
-     "pubDate": "Sun, 06 Dec 2026 05:52:59 +0000",
-     "summary": "我们做越南短剧，团队12人，刚上线两周，投放预算月5万美金。同一批都市复仇题材，配了越南语配音和越南语字幕两个版本，TikTok和YouTube Shorts上字幕版完播率38%、配音版只有19%，评论区大量吐槽配音“像新闻播报”。已经试过换本地配音演员、加口语化台词、调快语速，但接受度还是上不去。卡在判断不了这是配音质量问题还是越南观众本身更习惯字幕。想直接问：越南短剧市场里，配音和字幕的接受度差异有没有稳定规律，还是得按题材分？",
-     "source": "白鲸出海",
-     "zh": "越南短剧上线两周，为什么本地观众对配音版接受度远低于字幕版？"
-    },
-    {
      "title": "Epic says Fortnite&apos;s Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)",
      "link": "https://www.techmeme.com/261206/p1#a261206p1",
      "pubDate": "Sun, 06 Dec 2026 00:50:01 -0500",
@@ -1948,7 +1932,7 @@
      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
      "pubDate": "Sun, 06 Dec 2026 05:37:18 +0000",
-     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 73 # Comments: 14",
+     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 80 # Comments: 15",
      "source": "Hacker News",
      "zh": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
     },
@@ -1956,7 +1940,7 @@
      "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
      "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
      "pubDate": "Sun, 06 Dec 2026 05:32:56 +0000",
-     "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 9 # Comments: 3",
+     "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 10 # Comments: 3",
      "source": "Hacker News",
      "zh": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto"
     },
@@ -1964,7 +1948,7 @@
      "title": "Pioneer Head Unit Animations",
      "link": "https://github.com/youxufkhan/carozerra",
      "pubDate": "Sun, 06 Dec 2026 05:08:43 +0000",
-     "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 17 # Comments: 4",
+     "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 18 # Comments: 4",
      "source": "Hacker News",
      "zh": "Pioneer Head Unit Animations"
     },
@@ -1980,7 +1964,7 @@
      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
      "pubDate": "Sun, 06 Dec 2026 04:03:56 +0000",
-     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 174 # Comments: 42",
+     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 179 # Comments: 44",
      "source": "Hacker News",
      "zh": "MAI Transcribe 2.5: The new frontier of speech recognition"
     }
@@ -1992,6 +1976,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+     "link": "https://sspai.com/post/119330",
+     "pubDate": "Sun, 06 Dec 2026 15:16:26 +0800",
+     "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+     "source": "少数派",
+     "zh": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求"
+    },
     {
      "title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme",
      "link": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
@@ -2223,14 +2215,6 @@
      "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。 查看全文",
      "source": "少数派",
      "zh": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款"
-    },
-    {
-     "title": "Google just changed how Android 18 will be released, and here’s the full timeline",
-     "link": "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/",
-     "pubDate": "Sat, 05 Dec 2026 07:33:51 +0000",
-     "summary": "Biweekly Betas, Platform Stability in February, and a stable release in Q2 2027.",
-     "source": "Android Authority",
-     "zh": "Google just changed how Android 18 will be released, and here’s the full timeline"
     }
    ]
   },
@@ -2247,54 +2231,6 @@
      "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show）报告中指出，10年期美债实际利率升至2.9%，逼近历史上刺破资产泡沫的临界水平。 资金流向显示，债市与股市的分化正在加剧。过去三周投资级公司债遭遇2025年4月以来最大规模资金外流，货币市场基金单周",
      "source": "华尔街见闻",
      "zh": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛"
-    },
-    {
-     "title": "以军称打死哈马斯军事负责人萨比赫",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948528567.html",
-     "pubDate": "Sun, 06 Dec 2026 15:57:37 +0800",
-     "summary": "以色列国防军6日发表声明称，以色列国防军与以国家安全总局（辛贝特）对加沙城发动空袭，打死了巴勒斯坦伊斯兰抵抗运动（哈马斯）在加沙地带的军事负责人纳菲兹·萨比赫。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "以军称打死哈马斯军事负责人萨比赫"
-    },
-    {
-     "title": "*ST利源：实控人拟增持不低于5000万元股份",
-     "link": "https://finance.eastmoney.com/news/11215,202612063948526864.html",
-     "pubDate": "Sun, 06 Dec 2026 15:52:48 +0800",
-     "summary": "*ST利源 (002501.SZ)公告称，公司实际控制人张源基于对公司未来发展前景的信心及长期投资价值认可，计划自公告披露之日起6个月内，以集中竞价、大宗交易等方式增持公司股份，增持金额合计不低于5000万元，增持价格不超过2元/股。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "*ST利源：实控人拟增持不低于5000万元股份"
-    },
-    {
-     "title": "普莱柯：获得“利拉萘酯溶液”新兽药注册证书",
-     "link": "https://finance.eastmoney.com/news/11219,202612063948525954.html",
-     "pubDate": "Sun, 06 Dec 2026 15:49:31 +0800",
-     "summary": "普莱柯 (603566.SH)公告称，公司及全资子公司洛阳惠中兽药有限公司等单位联合申报的“利拉萘酯溶液”获农业农村部批准为新兽药，并核发《新兽药注册证书》。该药用于治疗猫由犬小孢子菌引起的皮肤感染，注册分类为四类。截至公告披露日，尚无其他企业获得该产品注册证书。该证书的取得丰富了公司宠物用药品矩阵，有助于提升宠物板块市场竞争力。产品上市前还需取得兽药产品批准文号。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "普莱柯：获得“利拉萘酯溶液”新兽药注册证书"
-    },
-    {
-     "title": "贵州轮胎：收到部分房屋征收补偿款3.9亿元",
-     "link": "https://finance.eastmoney.com/news/11219,202612063948528145.html",
-     "pubDate": "Sun, 06 Dec 2026 15:49:27 +0800",
-     "summary": "贵州轮胎 (000589.SZ)公告称，公司近日先后两次收到部分房屋征收补偿款共计3.9亿元，加上此前收到的400万元，占剩余应收补偿款总额12.24亿元的32.19%。因补偿款来源于土地竞得单位付款，后续收款进度存在不确定性，相关交易目前尚不能确认，对利润的影响将根据协议执行情况确认。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "贵州轮胎：收到部分房屋征收补偿款3.9亿元"
-    },
-    {
-     "title": "全球单机容量最大冲击式水电机组转轮在西藏完成安装",
-     "link": "https://finance.eastmoney.com/news/1350,202612063948525772.html",
-     "pubDate": "Sun, 06 Dec 2026 15:49:20 +0800",
-     "summary": "12月6日，全球单机容量最大的500兆瓦冲击式水轮机转轮在西藏大唐扎拉水电站安装就位，首台机组具备运行调试条件。 转轮是冲击式水轮机的核心部件。此次安装的转轮外径约6.2米、重约80吨。投运后，转轮将持续承受来自约700米落差的高速水流冲击。在全生命周期内，转轮水斗需承受约150亿次冲击。 该转轮90%以上的制造工序由数字化、智能化设备完成，采用激光与电弧复合增材制造工艺，转轮焊后一次探伤合格率超过99%。该电站全面投产后，预计年发电量约39.46亿千瓦时，相当于每年节约标准煤130万吨、减少二氧化碳排放342万吨。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "全球单机容量最大冲击式水电机组转轮在西藏完成安装"
-    },
-    {
-     "title": "能科科技：收到不超过1980万元股票回购贷款承诺函",
-     "link": "https://finance.eastmoney.com/news/11215,202612063948526119.html",
-     "pubDate": "Sun, 06 Dec 2026 15:49:00 +0800",
-     "summary": "能科科技 (603859)12月6日公告，近日，公司收到 中信银行 股份有限公司北京分行出具的《贷款承诺函》，贷款额度不超过人民币1980万元，贷款期限不超过三年，专项用于回购本公司A股股票。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "能科科技：收到不超过1980万元股票回购贷款承诺函"
     },
     {
      "title": "存储芯片“就是超级周期 没有泡沫”！谢志峰最新发声：长鑫、长存未来有望进入全球第一阵营",
@@ -2479,6 +2415,54 @@
      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
      "source": "CNBC",
      "zh": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people"
+    },
+    {
+     "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+     "link": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 15:15:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Key deals this week: HSY, TRGP, SSNLF and more"
+    },
+    {
+     "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
+     "link": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 15:05:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
+     "link": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 14:44:24 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters"
+    },
+    {
+     "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+     "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 19:33:59 GMT",
+     "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+     "source": "Financial Times",
+     "zh": "OpenAI and Anthropic accelerate plans to overhaul encryption systems"
+    },
+    {
+     "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
+     "link": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 05 Dec 2026 14:04:47 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mercedes to invest over €7B in Germany as part of five-year labor deal"
     }
    ]
   },

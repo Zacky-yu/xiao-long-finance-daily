@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 12:31:49",
+ "generated_at": "2026/12/6 12:51:56",
  "recent_days": 7,
  "industries": [
   {
@@ -74,38 +74,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI时代大前端研发向何处去？快手、蚂蚁、京东七位一线专家这么想"
     },
     {
-     "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-     "link": "https://www.qbitai.com/2026/12/515552.html",
-     "pubDate": "Sat, 05 Dec 2026 09:22:59 +0000",
-     "summary": "循环放进编码器，真的更有用吗？",
-     "source": "量子位",
-     "zh": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮"
-    },
-    {
-     "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-     "link": "https://www.qbitai.com/2026/12/515539.html",
-     "pubDate": "Sat, 05 Dec 2026 09:19:34 +0000",
-     "summary": "Anthropic公开历代Claude训练底牌",
-     "source": "量子位",
-     "zh": "Claude预训练loss曲线公开！烧掉的算力远低预期"
-    },
-    {
-     "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-     "link": "https://www.qbitai.com/2026/12/515519.html",
-     "pubDate": "Sat, 05 Dec 2026 09:13:19 +0000",
-     "summary": "1999年，Agent就得有记忆了",
-     "source": "量子位",
-     "zh": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品"
-    },
-    {
-     "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-     "link": "https://www.qbitai.com/2026/12/515507.html",
-     "pubDate": "Sat, 05 Dec 2026 09:05:18 +0000",
-     "summary": "两条技术路线，寻找四维空间的反例",
-     "source": "量子位",
-     "zh": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！"
-    },
-    {
      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
      "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
@@ -120,22 +88,6 @@ window.INDUSTRY_DATA = {
      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since",
      "source": "BAIR Blog",
      "zh": "Fantastic ML Discoveries and Where to Find Them"
-    },
-    {
-     "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-     "link": "https://www.qbitai.com/2026/12/515458.html",
-     "pubDate": "Sat, 05 Dec 2026 07:43:14 +0000",
-     "summary": "MiniCPM5-15B-A2.5B，了解一下~",
-     "source": "量子位",
-     "zh": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑"
-    },
-    {
-     "title": "最新研究：失眠怕不是缺维D了",
-     "link": "https://www.qbitai.com/2026/12/515422.html",
-     "pubDate": "Sat, 05 Dec 2026 05:18:55 +0000",
-     "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
-     "source": "量子位",
-     "zh": "最新研究：失眠怕不是缺维D了"
     },
     {
      "title": "NeurIPS 2026｜抛弃Mask，拥抱语音Token几何！GibbsTTS为度量诱导的离散流匹配补上两块关键拼图",
@@ -248,6 +200,54 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月5日消息，昨日，美国艾伦人工智能研究所（Ai2）发布并开源视觉语言模型系列Molmo 3，提供4B和8B两个版本。 ▲Molmo 3系列模型开源主页（图源：Hugging Face） 该系列模型在前代模型基础上新增3D感知与定位能力，可估算物体距离、判断表面朝向、在不同视角下定位同一点，还能根据文字描述定位和分割物体。 在Ai2公布的13项能力维度中，Molmo 3 8B版有11项能力优于更大规模的GPT-6 Astra，所有能力均超过Qwen3.8-27B。 ▲Molmo 3 8B与通用模型、专用模型的13项能力对比（图源：Ai2） 其中",
      "source": "智东西",
      "zh": "8B模型，11项视觉能力超GPT-6 Astra，化身看猫神器"
+    },
+    {
+     "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+     "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+     "pubDate": "Fri, 04 Dec 2026 10:50:28 +0000",
+     "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared fi",
+     "source": "MarkTechPost",
+     "zh": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context"
+    },
+    {
+     "title": "视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=3&sn=2c257d38ff0e87f9ae26b59f627d3584",
+     "pubDate": "Fri, 04 Dec 2026 17:14:00 +0800",
+     "summary": "让机器人在遮挡中主动找回视野。",
+     "source": "机器之心",
+     "zh": "视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野"
+    },
+    {
+     "title": "尚未公开的密码学突破，让美国国家安全局紧急拉闸",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=2&sn=86b826a7d7502c1c052e9b450fae49b0",
+     "pubDate": "Fri, 04 Dec 2026 17:14:00 +0800",
+     "summary": "现代密码体系的安全性正面临重新评估。",
+     "source": "机器之心",
+     "zh": "尚未公开的密码学突破，让美国国家安全局紧急拉闸"
+    },
+    {
+     "title": "实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=1&sn=7b87b0e078538f991ea708fae12207f3",
+     "pubDate": "Fri, 04 Dec 2026 17:14:00 +0800",
+     "summary": "在大规模建设太空算力前，如何评估不同方案的实际表现，以提升真正的服务效率。",
+     "source": "机器之心",
+     "zh": "实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题"
+    },
+    {
+     "title": "重回牌桌，手握王炸，MiniMax用M4打了翻身仗",
+     "link": "https://zhidx.com/p/617183.html",
+     "pubDate": "Fri, 04 Dec 2026 17:00:12 +0800",
+     "summary": "智东西 作者 | 王涵 编辑｜漠影 MiniMax最新旗舰大模型M4终于来了！ 在外网，很多网友已经玩到停不下来。海外网友@Rhino拿 M4和Opus 5.6做了对照测试 ，让两者生成一段姜饼小人的动态制作流程。 可以看出来M4的效果完美展现了姜饼小人从面团到成型，再到烤制完成的身形变化；Opus 5.6甚至只能做出来几个面团。 @NinjaCodex则给了 M4和ChatGPT-6.2 Astra 同一个任务：做一个像素风沙滩排球游戏。 实测下来MiniMax M4用时1小时29分钟，一共花费 1.97美元 ；ChatGPT-6.2 Astra则用时51分钟，花费了12.28 美元。Ast",
+     "source": "智东西",
+     "zh": "重回牌桌，手握王炸，MiniMax用M4打了翻身仗"
+    },
+    {
+     "title": "BAIR at NeurIPS 2026",
+     "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+     "pubDate": "Fri, 04 Dec 2026 01:00:00 -0800",
+     "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral prese",
+     "source": "BAIR Blog",
+     "zh": "BAIR at NeurIPS 2026"
     }
    ]
   },
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Flipkart 入驻资料都齐了，为什么本地素材审核总被打回？",
+     "link": "https://www.baijing.cn/question/639198",
+     "pubDate": "Sun, 06 Dec 2026 04:43:21 +0000",
+     "summary": "印度站入驻资料提交两周，GST 和 PAN 都过了，卡在商品素材审核：同一批 40 个 SKU 的图片，有 11 个被驳回，理由集中在“含英文促销文案”和“模特着装不符合当地习惯”。我们团队 5 个人，之前做东南亚 Shopee 起量，月预算约 8 万人民币投放，习惯用国内拍摄的图直接翻译英文贴字。现在试过重拍 3 组本地模特图、把文案改成纯印地语，通过率只从 72% 提到 81%，还是达不到 Flipkart 类目要求。想确认的是：印度各邦对服饰类素材的着装和文字容忍度差异，到底该按全国统一标准做，还是按主销邦分别出图？",
+     "source": "白鲸出海",
+     "zh": "Flipkart 入驻资料都齐了，为什么本地素材审核总被打回？"
+    },
+    {
      "title": "喧嚣之下的太空算力，商业航天的双面生意",
      "link": "https://www.huxiu.com/article/4911272.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 12:26:47 +0800",
@@ -1778,6 +1786,22 @@ window.INDUSTRY_DATA = {
      "zh": "RSI来了，AGI还远吗？"
     },
     {
+     "title": "Steam 平台 2026 年 11 月超 9000 款新品同时在线量不足 10 人，大量低质量游戏及 AI 生成内容泛滥",
+     "link": "https://www.ithome.com/1/037/650.htm",
+     "pubDate": "Sun, 06 Dec 2026 04:16:42 GMT",
+     "summary": "IT之家 12 月 6 日消息，游戏行业分析机构 Alinea Analytics 发表统计称，Steam 在 2026 年 11 月上线了 11,127 项游戏、试玩版及 DLC 内容， 其中约 1,925 项内容的峰值同时在线玩家数超过 10 人，占比约 17%；剩下超 9000 款游戏未能突破这一门槛 。 Alinea 指出，Steam 每月新增内容的规模在过去数年显著增长。按其统计，月度上线量已从约 1,900 项攀升至如今超过 1 万项。报告预计，Steam 全年上线内容数量可能达到 8 万项左右，高于 2025 年的约 4.7 万项。 如今，大量低质量游戏及 AI 生成内容涌入平台",
+     "source": "IT之家",
+     "zh": "Steam 平台 2026 年 11 月超 9000 款新品同时在线量不足 10 人，大量低质量游戏及 AI 生成内容泛滥"
+    },
+    {
+     "title": "彭博社称“目前尚未听说 TGA 2026 有令人震惊的重磅惊喜”，已知游戏内容多在意料之中",
+     "link": "https://www.ithome.com/1/037/648.htm",
+     "pubDate": "Sun, 06 Dec 2026 04:12:31 GMT",
+     "summary": "IT之家 12 月 6 日消息，彭博社记者 Jason Schreier 发文，称“目前自己还没有听说 TGA 2026 有什么足以令人震惊的重磅惊喜”。 Jason Schreier 称，他所了解到即将亮相的内容中，确实有一些值得期待的预告，但大多是此前已在网络上出现过传闻或玩家有所预期的作品。他也表示，不排除现场仍有意外惊喜，但至少目前自己尚未听闻相关消息。 IT之家注意到，目前已确认亮相 TGA 的游戏有《生化危机：维罗妮卡》《大迁离》等作，同时有消息称 FromSoftware 届时将公布一款全新游戏《GHOSTLIGHTS》 ，融合传统魂系探索与步行战斗玩法。",
+     "source": "IT之家",
+     "zh": "彭博社称“目前尚未听说 TGA 2026 有令人震惊的重磅惊喜”，已知游戏内容多在意料之中"
+    },
+    {
      "title": "花2.64亿元，绝味食品为何“添双筷子”吃“鸡”？",
      "link": "https://www.huxiu.com/article/4911270.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 12:12:21 +0800",
@@ -1789,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
      "pubDate": "Sun, 06 Dec 2026 04:03:56 +0000",
-     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 15 # Comments: 1",
      "source": "Hacker News",
      "zh": "MAI Transcribe 2.5: The new frontier of speech recognition"
     },
@@ -1842,28 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "暖心：贝塞斯达让患癌玩家提前体验《上古卷轴 6：哨兵》"
     },
     {
-     "title": "盖世小鸡 X5 Lite 拉伸手柄 XBOX 25 周年纪念版国行上市：绿透外观，249 元",
-     "link": "https://www.ithome.com/1/037/617.htm",
-     "pubDate": "Sun, 06 Dec 2026 03:37:50 GMT",
-     "summary": "IT之家 12 月 6 日消息，盖世小鸡 (GameSir) 现已在国行市场销售 X5 Lite for XBOX 25 周年纪念版。这一拉伸式手柄控制器采用 XBOX 经典绿透外观设计，获得苹果 MFi 认证， 到手价 249 元 。 X5 Lite for XBOX 25 周年纪念版采用有线连接设计，USB-C 接口可活动，支持供电透传；质量约 145g， 拉伸长度范围 105~213mm ；兼容 iOS / Android。 其 配备 2M 霍尔传感器摇杆 、 霍尔传感器扳机 、轻触开关肩键，2M 弹力硅胶动作键可在两种布局间切换。 京东 盖世小鸡 X5L Lite 手柄 XBOX 25",
-     "source": "IT之家",
-     "zh": "盖世小鸡 X5 Lite 拉伸手柄 XBOX 25 周年纪念版国行上市：绿透外观，249 元"
-    },
-    {
      "title": "巴西独立站接了Pix，为什么COD订单退货率反而更高了？",
      "link": "https://www.baijing.cn/question/639195",
      "pubDate": "Sun, 06 Dec 2026 03:31:32 +0000",
      "summary": "我们做拉美家居收纳，独立站刚起量，月单量1200左右，团队5人。巴西站上个月接了Pix支付，本想把COD占比压下来，结果Pix订单占比只到28%，COD订单的退货率却从11%涨到19%，圣保罗州尤其明显。备货走的是国内集运到圣保罗海外仓，退货只能弃件或折价清，单均损失约35雷亚尔。试过在结账页加Pix折扣和分期说明，也调过COD的确认短信，都没压住。想请教：在巴西做家居这类大件，Pix和COD的选品与备货节奏该怎么配，退货损失才能控住？",
      "source": "白鲸出海",
      "zh": "巴西独立站接了Pix，为什么COD订单退货率反而更高了？"
-    },
-    {
-     "title": "张雪机车 ZX450RALLY 竞技版 + MX450 竞技版摩托车发售：厂队同款战车，3.48 万元起",
-     "link": "https://www.ithome.com/1/037/616.htm",
-     "pubDate": "Sun, 06 Dec 2026 03:26:45 GMT",
-     "summary": "IT之家 12 月 6 日消息，张雪机车今日发布了两款摩托车新品 —— ZX450RALLY 竞技版和 MX450 竞技版，宣传语为“不能上牌，能上强度”， 是 W2RC、MXGP 张雪机车厂队同款战车 。 ZX450RALLY 竞技版定价 7.98 万元 ，搭载最大功率 46kW、最大扭矩 50N·m 的发动机，采用双喷油嘴、钛合金气门，极致减重。 该车的整车干燥质量为 128kg，大量使用了钛合金、碳纤维材质，配备前后 KYB 减震。 MX450 竞技版定价 3.48 万元 ，搭载最大功率 43kW、最大扭矩 50N·m 的发动机，同样采用轻量化设计，支持弹射起步，整车干燥质量 105kg",
-     "source": "IT之家",
-     "zh": "张雪机车 ZX450RALLY 竞技版 + MX450 竞技版摩托车发售：厂队同款战车，3.48 万元起"
     },
     {
      "title": "怎么学AI，我的一些掏心窝子的话。",
@@ -1893,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Practical Quantum Safe Bitcoin",
      "link": "https://github.com/EspressoSystems/PQSB",
      "pubDate": "Sun, 06 Dec 2026 03:01:19 +0000",
-     "summary": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 10 # Comments: 1",
+     "summary": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 10 # Comments: 4",
      "source": "Hacker News",
      "zh": "Practical Quantum Safe Bitcoin"
     },
@@ -1909,39 +1917,23 @@ window.INDUSTRY_DATA = {
      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
      "pubDate": "Sun, 06 Dec 2026 02:30:00 +0000",
-     "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 20 # Comments: 0",
+     "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 23 # Comments: 1",
      "source": "Hacker News",
      "zh": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
-    },
-    {
-     "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-     "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-     "pubDate": "Sun, 06 Dec 2026 02:29:31 +0000",
-     "summary": "Article URL: https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd Comments URL: https://news.ycombinator.com/item?id=50780292 Points: 34 # Comments: 37",
-     "source": "Hacker News",
-     "zh": "NSF – Accelerated Bachelor's to PhD (AccelPhD)"
     },
     {
      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
      "pubDate": "Sun, 06 Dec 2026 02:14:12 +0000",
-     "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 29 # Comments: 2",
+     "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 33 # Comments: 7",
      "source": "Hacker News",
      "zh": "Gaia unveils two-billion-star map of our galaxy and beyond"
-    },
-    {
-     "title": "阿联酋站选品要铺200个SKU，两个人手怎么排节奏？",
-     "link": "https://www.baijing.cn/question/639192",
-     "pubDate": "Sun, 06 Dec 2026 02:11:26 +0000",
-     "summary": "团队就3个人，一个运营兼客服、一个采购、我自己盯广告，现在阿联酋站加沙特站同时开着，阿联酋站要铺到200个SKU才够撑起流量，但每个SKU的Listing本地化、图片合规、Arabic标题翻译全压在同一个人身上。上个月试过先铺50个跑两周数据再决定加不加，结果50个里只有6个出单，剩下44个的广告预算白烧了1200美元，采购那边还压着库存。现在卡在到底是先把50个跑透再扩，还是按周固定上新10个保持账号活跃度，人手根本不够两头做。按我们这种配置，阿联酋站选品的上新节奏该怎么定？",
-     "source": "白鲸出海",
-     "zh": "阿联酋站选品要铺200个SKU，两个人手怎么排节奏？"
     },
     {
      "title": "Open Music Theory",
      "link": "https://viva.pressbooks.pub/openmusictheory/",
      "pubDate": "Sun, 06 Dec 2026 02:03:12 +0000",
-     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 59 # Comments: 10",
+     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 62 # Comments: 10",
      "source": "Hacker News",
      "zh": "Open Music Theory"
     },
@@ -1984,6 +1976,14 @@ window.INDUSTRY_DATA = {
      "summary": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。",
      "source": "钛媒体",
      "zh": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段"
+    },
+    {
+     "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+     "link": "https://github.com/ActionRetro/nugget-linux",
+     "pubDate": "Sun, 06 Dec 2026 00:37:45 +0000",
+     "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 84 # Comments: 23",
+     "source": "Hacker News",
+     "zh": "Linux 7.3 on a stock 4 MB Macintosh Plus"
     }
    ]
   },
@@ -2242,6 +2242,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "12月7日起恒生科技指数迎大调整 恒生科技指数成分股扩容至50只",
+     "link": "https://finance.eastmoney.com/news/11134,202612063948510796.html",
+     "pubDate": "Sun, 06 Dec 2026 12:34:19 +0800",
+     "summary": "新华财经北京12月6日电 恒生指数公司11月20日发布今年第三季度恒生指数系列季度检讨结果。恒生指数、恒生国企指数、恒生科技指数及恒生 综合 指数的成分股变动于2026年12月4日收市后实施，并于2026年12月7日起生效。 恒生指数成分股没有变动，成分股数目维持95只。恒生国企指数成分股数目维持50只，纳入 智谱 、 MINIMAX-W ，剔除 邮储银行 、 申洲国际 。 恒生科技指数成分股由30只扩容至50只，纳入 建滔集团 、 瑞声科技 、 立讯精密 、 胜宏科技 、 禾赛 -W、 英诺赛科 、 中际旭创 、 迅策 、 宁德时代 、 金山云 、 壁仞科技 、 澜起科技 、 长飞光纤光缆 ",
+     "source": "东方财富股票",
+     "zh": "12月7日起恒生科技指数迎大调整 恒生科技指数成分股扩容至50只"
+    },
+    {
+     "title": "伊利集团乔璐：探索“生态解法” 守护银龄健康",
+     "link": "https://finance.eastmoney.com/news/11219,202612063948510565.html",
+     "pubDate": "Sun, 06 Dec 2026 12:33:01 +0800",
+     "summary": "12月4日，在2026新华健康产业高质量发展大会“共建银龄生态圈国人营养改善行动”分论坛上，“ 老年营养改善工程暨国人营养专研项目 ”正式启动。伊利集团可持续和社会价值副总裁乔璐在发言中表示，一个老年人的需求半径，往往大于一家企业的能力半径。做好老龄事业，需要更多专业力量共同参与，这也是伊利一直倡导的“ 生态解法 ”。此次启动的项目，正是对“ 生态解法 ”的进一步探索。伊利将始终发挥产业所长，守护银龄健康。 多年来，伊利一直立足主业，服务国家战略，让牛奶的营养走进千家万户的餐桌。“作为一家健康食品企业，营养与健康是我们的主业。”乔璐表示。2024年重阳节，伊利联合中国老龄事业发展基金会共同发起",
+     "source": "东方财富股票",
+     "zh": "伊利集团乔璐：探索“生态解法” 守护银龄健康"
+    },
+    {
+     "title": "2027年国资国企优化重组怎么推？业界瞄准“运营前置”",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948510638.html",
+     "pubDate": "Sun, 06 Dec 2026 12:31:04 +0800",
+     "summary": "中经记者樊红敏济南报道 近日，2026年城市产业合作大会暨第19届城市建设投融资论坛之“国企改革转型与国有资本运营”分论坛在济南市召开，论坛围绕国资国企改革重组后产业发展方面的重点问题展开讨论。 2027年国资国企的优化重组怎么推？现代咨询集团副总经理乔海超指出，目前地方国资国企改革重组，正在从资产归集走向业务整合与价值创造。资源整合和产业投资都要“ 运营前置 ”，在决策之前先回答好五个问题：公司定位和投资方向是什么、收入模式和完整成本怎么算、具体运营怎么开展、能力缺口怎么补、薪酬激励机制怎么配。如果运营方案不落实，资产划进来也只是沉睡资产。 “地方国资国企改革重组，不是‘发一份文件、划一批资",
+     "source": "东方财富股票",
+     "zh": "2027年国资国企优化重组怎么推？业界瞄准“运营前置”"
+    },
+    {
+     "title": "中餐申遗成功：文化自信的成熟，不是我“特别”，而是我“日常”",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948510386.html",
+     "pubDate": "Sun, 06 Dec 2026 12:29:06 +0800",
+     "summary": "2026年12月1日，联合国教科文组织保护非物质文化遗产政府间委员会第21届常会在福建厦门通过评审，将“中餐——中国人关于食物烹饪及享用的知识和实践”列入人类非物质文化遗产代表作名录。至此，中国被列入联合国教科文组织非遗名录、名册的项目总数达到 46项，位居世界第一 。中餐申遗成功的意义，不应被简化为一项国际认证的获得，而应从文化叙事转型、遗产保护范式更新与文明对话功能三个层面加以审视。中餐申遗的成功，本质上标志着中国在文化表达上完成了一次 从“展示奇观”到“陈述生活” 的转向，同时为全球饮食类非遗保护提供了一种注重关系性与整体性的理解框架。 此次申遗成功之所以值得深入解读，首先在于申报文本的",
+     "source": "东方财富股票",
+     "zh": "中餐申遗成功：文化自信的成熟，不是我“特别”，而是我“日常”"
+    },
+    {
+     "title": "《报告》：各级城投应加快从“重融资、轻经营”向“重经营、强产业”转变",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948510215.html",
+     "pubDate": "Sun, 06 Dec 2026 12:27:48 +0800",
+     "summary": "中经记者樊红敏北京报道 日前，2026年城市产业合作大会暨第19届城市建设投融资论坛在济南举行。大会以“改革破局产业向 新城市 共进”为主题，由城市产业发展联合体和现代咨询集团共同主办。 会上发布了由现代咨询集团现代研究院编撰的《2027年中国城投行业发展趋势研究报告》（以下简称《报告》）。《报告》基于对2026年宏观经济、财税政策、债务治理、国资改革与城投行业实践的系统分析和梳理，结合多地城投调研、典型案例与市场数据，从国资国企改革、融资平台主体重塑、市场化融资创新、城市 综合 运营、新质生产力产业布局、 数据要素 价值释放、绿色低碳转型等维度，对2027年城投行业发展趋势进行了系统研判。 ",
+     "source": "东方财富股票",
+     "zh": "《报告》：各级城投应加快从“重融资、轻经营”向“重经营、强产业”转变"
+    },
+    {
+     "title": "两AI巨头联合声明！承认发现互联网加密技术弱点",
+     "link": "https://finance.eastmoney.com/news/1416,202612063948509962.html",
+     "pubDate": "Sun, 06 Dec 2026 12:22:07 +0800",
+     "summary": "◎ 科技日报记者胡定坤 当地时间12月5日， 人工智能 企业 Anthropic 与OpenAI共同发布一份关于密码学最新进展的联合声明。 声明最核心的内容是，两家企业承认：“近几个月，在测试尚未对外发布的AI模型过程中，分别发现了一些支撑互联网安全防护的加密技术存在弱点。” 从“一些”“近几个月”等用词推测，它们发现的有弱点的加密技术似乎不止一个，而且有的弱点已经被发现了一段时间。 声明强调，这些弱点根植于底层数学原理，属于原本就已存在的问题。两家企业在发现问题后，立即向美国政府报告，并持续与其密切协作，就信息披露范围、披露时机开展磋商。美国政府在12月2日发布的关于转向“后量子密码”的公告",
+     "source": "东方财富股票",
+     "zh": "两AI巨头联合声明！承认发现互联网加密技术弱点"
+    },
+    {
+     "title": "美股步入“不眠时代”：23小时博弈明晨开启 科技巨头将成主战场？",
+     "link": "https://stock.eastmoney.com/news/11228,202612063948505951.html",
+     "pubDate": "Sun, 06 Dec 2026 12:10:01 +0800",
+     "summary": "随着 纳斯达克 与纽约证券交易所旗下NYSE Arca等五家美国证券交易所，即将于北京时间明晨10点(当地时间周日晚21点)正式上线新的夜盘交易时段——美股交易日将被实质性拓宽至 23小时 。 与以往依靠另类交易系统(ATS)撮合的非正式时段不同，两大顶级交易所的“正规军”入场，标志着美股底层交易机制和结构迎来了数十年未有之剧变。 尽管目前市场的关注点主要停留在“投资者将能随时下单”的表层便利，但该机制对美股现货市场定价、科技巨头跨时区博弈，以及极端行情风控体系，无疑也将带来深层重塑。 科技巨头将成主战场？ 分析人士指出，受亚太投资者对 人工智能 及成长题材的追捧驱动， 英伟达 、 特斯拉 、",
+     "source": "东方财富资讯",
+     "zh": "美股步入“不眠时代”：23小时博弈明晨开启 科技巨头将成主战场？"
+    },
+    {
      "title": "Reunite with North Korea? The ministry with an impossible job",
      "link": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
      "pubDate": "Sun, 06 Dec 2026 03:53:24 GMT",
@@ -2266,52 +2322,12 @@ window.INDUSTRY_DATA = {
      "zh": "渣打银行遭遇大范围数字银行服务中断"
     },
     {
-     "title": "景兴纸业马来西亚二期纸机成功开机",
-     "link": "https://finance.eastmoney.com/news/11219,202612063948504623.html",
-     "pubDate": "Sun, 06 Dec 2026 11:49:00 +0800",
-     "summary": "景兴纸业 马来西亚二期项目顺利完成全部建设任务，纸机于12月5日成功上卷，顺利实现从“建设施工”向“正式生产”的关键性跨越，为 景兴纸业 海外战略布局再添产能。待二期达产，景兴马来西亚基地总产能将跃升至140万吨/年，其中二期新增60万吨箱板纸产能。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "景兴纸业马来西亚二期纸机成功开机"
-    },
-    {
-     "title": "香港财政司司长陈茂波将率团访问西安、重庆和成都",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948504526.html",
-     "pubDate": "Sun, 06 Dec 2026 11:48:10 +0800",
-     "summary": "12月6日，香港特区政府财政司司长陈茂波发表网志称，“明天下午我将率团启程前往西安、重庆和成都访问五天，除了出席推介会和圆桌讨论外，亦会到访当地的科研机构和企业。西安的科研和航空航天实力雄厚，重庆在先进制造和国际 物流 通道方面具备优势，成都则在 电子 信息、 新能源 和 商业航天 等领域基础坚实。” （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "香港财政司司长陈茂波将率团访问西安、重庆和成都"
-    },
-    {
-     "title": "张雪机车两款厂队同款赛车正式发售",
-     "link": "https://finance.eastmoney.com/news/11262,202612063948504054.html",
-     "pubDate": "Sun, 06 Dec 2026 11:36:10 +0800",
-     "summary": "12月6日，张雪机车宣布ZX450RALLY+MX450正式发售，售价分别为7.98万元、3.48万元。张雪机车提醒，两款车型为厂队同款赛车，属于非道路用车，不能上牌上路；采用厂家直售模式，仅在张雪机车小程序发售，仅支持全款。MX450竞技版于2027年1月底陆续交付，ZX450RALLY竞技版于2027年2月底陆续交付。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "张雪机车两款厂队同款赛车正式发售"
-    },
-    {
-     "title": "美媒：初步迹象显示美军误击己方F-16战机",
-     "link": "https://finance.eastmoney.com/news/11790,202612063948503921.html",
-     "pubDate": "Sun, 06 Dec 2026 11:35:44 +0800",
-     "summary": "据美国广播公司12月5日援引多名知情人士的话报道，初步迹象显示，4日在霍尔木兹海峡坠毁的一架美军F-16战斗机系被己方误击。报道说，对此次事件的调查正聚焦于这架 F－16 战机是否可能被另一架美军战机击落。美军中央司令部尚未证实相关报道。（新华社） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "美媒：初步迹象显示美军误击己方F-16战机"
-    },
-    {
-     "title": "给了机会，还得让人成事！上海青春经济，从“抢客流”转向“造生态”",
-     "link": "https://finance.eastmoney.com/news/1355,202612063948504452.html",
-     "pubDate": "Sun, 06 Dec 2026 11:33:22 +0800",
-     "summary": "近3年，458万名青年来到上海，374万名青年离开， 净流入84万人 。12月4日，上海社会科学院举办第四届“人民城市建设中的青年使命”研讨会，聚焦青年发展型城市与青春经济。有专家给出这组“大开大合”的数字，并指出：国内青年人才流动也呈现出多极化、理性化、周期前置化的趋势。 留人，上海把“青春经济”推到了前台。2025年3月，上海团市委发布推进青春经济实施方案；今年4月，共青团中央等15个部门印发《关于深化青年发展型城市建设助力建设现代化人民城市的意见》，明确“培育发展以青年群体创意型供给和成长发展型消费为主要内涵的‘青春经济’”。 概念落地，考验的是做法。在上海社会科学院应用经济研究所研究员",
-     "source": "东方财富股票",
-     "zh": "给了机会，还得让人成事！上海青春经济，从“抢客流”转向“造生态”"
-    },
-    {
-     "title": "携程集团携手上海马拉松，激发入境文旅新活力",
-     "link": "https://finance.eastmoney.com/news/11231,202612063948504273.html",
-     "pubDate": "Sun, 06 Dec 2026 11:32:25 +0800",
-     "summary": "6日清晨，海内外跑者齐聚上海外滩金牛广场。随着发令枪响，2026上海马拉松鸣枪开跑，跑者从黄浦江畔出发，开启42.195公里的城市奔跑。对远道而来的跑者来说，与上海的相遇，从抵达这座城市时便已开始。赛前安心备赛，赛后稍作停留，都是这段旅程中值得用心对待的时光。 围绕这段参赛旅程， 携程 集团也带来了赛场之外的服务安排。为海外跑者提供官方参赛旅行服务，为境内黑钻会员提供专属参赛体验。从 酒店 住宿、赛事接驳到赛后休整，让跑者更从容地赴沪参赛，也有时间走近上海的日常。 让赴沪参赛更从容 据了解， 携程 集团与上海马拉松的合作已持续多年，今年继续以官方赞助商身份参与赛事。 对于远道而来的海外跑者，参",
-     "source": "东方财富股票",
-     "zh": "携程集团携手上海马拉松，激发入境文旅新活力"
+     "title": "周末要闻汇总：证监会拟立处罚新规 严打内幕交易“老鼠仓”",
+     "link": "https://finance.eastmoney.com/news/1345,202612063948509391.html",
+     "pubDate": "Sun, 06 Dec 2026 11:49:47 +0800",
+     "summary": "本周末影响市场的重要资讯有： 证监会拟立处罚新规，严打内幕交易“老鼠仓”；多家地方性中小银行下调存款利率；美国11月非农意外减少0.6万人，交易员削减加息押注；特朗普坚定支持英伟达首席执行官黄仁勋；纳斯达克将开启23小时“通宵交易”；英伟达暴跌近8%，确认推迟提交10-Q报告，称内部控制存在“重大缺陷”；资金大出逃，加密货币全线跳水；预测市场：黄仁勋2028年前离职的概率升至接近50%；恒生科技指数大调整，纳入立讯精密、中际旭创、宁德时代、澜起科技等；AI模型加速破解加密技术，Anthropic与OpenAI将后量子密码迁移提前至2027年上半年；事关脑机接口，国家级脑机接口数据中心启动筹建；",
+     "source": "东方财富资讯",
+     "zh": "周末要闻汇总：证监会拟立处罚新规 严打内幕交易“老鼠仓”"
     },
     {
      "title": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责",
@@ -2320,6 +2336,14 @@ window.INDUSTRY_DATA = {
      "summary": "【凯迪拉克：已对“虚假召回”诈骗行为取证，将追责】凯迪拉克6日通过微信公众号发布《郑重声明》称，近日有不法分子冒用“上汽通用”“凯迪拉克”等看似官方的名义，向凯迪拉克车主发送虚假短信，谎称车辆涉及召回，“以逾期召回将取消质保服务”等理由相要挟，将不明链接谎称为上汽通用或凯迪拉克官网地址，诱导车主提供个人信息、办理所谓召回手续。凯迪拉克声明：1.凯迪拉克官方从未发布过上述短信和链接,亦未委托任何第三...",
      "source": "经济观察网",
      "zh": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责"
+    },
+    {
+     "title": "从建设AI到防御AI，Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮",
+     "link": "https://wallstreetcn.com/articles/3787447",
+     "pubDate": "Sun, 06 Dec 2026 11:17:50 +0800",
+     "summary": "AI算力与数学能力的快速突破正在动摇现有网络安全基石，市场焦点正从“如何建设AI”转向“如何防御AI” 。 独立研究机构Citrini Research在最新报告中指出， AI对数学和密码学的能力提升，可能加速现有加密体系的更新，推动企业提前更换服务器、网络安全设备和安全芯片。这场潜在的硬件升级周期，或将成为AI基础设施投资之外的一条新主线。 （ 后量子密码相关投资组合 ） 报告认为，市场过去更多关注AI如何提升企业效率，却低估了同样的技术能力被网络攻击者利用的风险。美国国家安全局（NSA）和德国联邦信息安全办公室（BSI）近期相继发出加速采用后量子密码的呼吁，令这一长期技术议题开始进入企业预",
+     "source": "华尔街见闻",
+     "zh": "从建设AI到防御AI，Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮"
     },
     {
      "title": "顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
@@ -2426,22 +2450,6 @@ window.INDUSTRY_DATA = {
      "zh": "“负非农”难逆加息剧本！美联储下周加完明年还得接着加？"
     },
     {
-     "title": "钟睒睒捐赠市值100亿元农夫山泉股票 赠与基金会建设钱塘大学",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948484811.html",
-     "pubDate": "Sun, 06 Dec 2026 08:50:05 +0800",
-     "summary": "12月4日， 农夫山泉 （09633）在港交所公告，公司接获控股股东养生堂有限公司（简称“养生堂”）通知，养生堂已于2026年12月4日与杭州市钱塘 教育 基金会签署捐赠协议，将其直接持有的公司 约2.51亿股H股股份 捐赠予钱塘 教育 基金会。 养生堂由公司董事长、执行董事兼总经理钟睒睒全资拥有。 按协议签署日前一交易日收盘价计算，该批股份市值约116.85亿港元，折合人民币约100亿元。 公告称，受赠方杭州市钱塘 教育 基金会系经浙江省杭州市民政局登记设立、属于慈善组织的非公募基金会，由钟睒睒先生为支持教育发展而发起设立。 根据捐赠协议，钱塘教育基金会将把前述捐赠的股份用于资助钱塘大学（暂",
-     "source": "东方财富资讯",
-     "zh": "钟睒睒捐赠市值100亿元农夫山泉股票 赠与基金会建设钱塘大学"
-    },
-    {
-     "title": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256",
-     "link": "https://stock.eastmoney.com/news/1416,202612063948482394.html",
-     "pubDate": "Sun, 06 Dec 2026 08:11:18 +0800",
-     "summary": "网络浏览器开发商谷歌与Mozilla于周五宣布，正在逐步淘汰一项应用广泛的密码学算法标准—— 椭圆曲线加密算法P-256 。此前，美国国家安全局(NSA)本周早些时候刚刚发布了一则警告，称某些 人工智能 驱动的发现对加密技术构成了“重大威胁”。 上述加密算法基于椭圆曲线密码学，该技术利用椭圆曲线的数学特性来保护数据免遭窃听或冒充。 运营Chrome浏览器的谷歌在一篇博客文章中表示，自明年3月15日起，若用户访问的网站仍在使用基于P-256椭圆曲线签发的数字证书，浏览器将直接弹出全屏安全警告。 谷歌强烈建议网站运营者尽快将其自身服务器的密钥从P-256迁移开，并采用混合ML-KEM密钥协商方案，",
-     "source": "东方财富资讯",
-     "zh": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256"
-    },
-    {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
      "pubDate": "Sat, 05 Dec 2026 22:00:00 GMT",
@@ -2472,14 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides"
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
     }
    ]
   },

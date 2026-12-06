@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 08:57:48",
+ "generated_at": "2026/12/6 09:03:20",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,20 +1746,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "《GTA 6》泄露视频展示雪景效果，消息称将在线上模式于每年圣诞启用",
-     "link": "https://www.ithome.com/1/037/583.htm",
-     "pubDate": "Sun, 06 Dec 2026 00:16:48 GMT",
-     "summary": "IT之家 12 月 6 日消息，一段新流出的《GTA 6》视频首次展示了游戏里的雪景效果，该内容预计会在《GTA 6》线上模式上线后推出。 《GTA 6》的故事背景设定在佛罗里达州，当地几乎不会下雪，所以单人模式虽然包含多种天气，但没有雪景，Rockstar Games 大概率也不会为限时活动改动这一点。不过官方很可能会像当年《GTA 5》线上模式给洛圣都加雪那样，在《GTA 6》线上模式里为罪恶城及周边加入雪景。 社交媒体 X 上流传的这段视频，来自用户“尼马（Nima）”。消息称这套雪景效果会在每年圣诞节期间在《GTA 6》线上模式开启，老玩家对这套玩法并不陌生，《GTA 5》线上模式一直",
+     "title": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
+     "link": "https://www.ithome.com/1/037/591.htm",
+     "pubDate": "Sun, 06 Dec 2026 00:59:00 GMT",
+     "summary": "IT之家 12 月 6 日消息，据“成都发布”官方今日消息，野鸟（成都）科技有限公司自主研发的全自动上门垃圾清收机器人 X2，经科技查新认定，为 全球首款智能垃圾上门清收机器人 。 在位于成都市国家数据标注基地牧山园区的野鸟科技总部，研发团队正在对 X2 机器人进行软件系统的迭代与测试。经查新确认，这款 X2 机器人是目前全球首款智能垃圾上门清收机器人， 在行业内尚无直接竞品 。 该产品集自主导航、自主乘梯、智能避障、语音交互、自动倾倒、自动回充等能力于一体， 实现了垃圾清运全流程的无人化运行 。 据了解，这项核心技术的知识产权完全由该公司新津总部持有，并全面承担了机器人的软件研发、系统测试与",
      "source": "IT之家",
-     "zh": "《GTA 6》泄露视频展示雪景效果，消息称将在线上模式于每年圣诞启用"
+     "zh": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态"
     },
     {
-     "title": "全国首款“机器虎”亮相中国航展，扛着两个火箭筒压迫感十足",
-     "link": "https://www.ithome.com/1/037/582.htm",
-     "pubDate": "Sun, 06 Dec 2026 00:16:12 GMT",
-     "summary": "IT之家 12 月 6 日消息，据央视军事 12 月 5 日报道，在第十六届中国航展现场，全国首款“ 机器虎 ”亮相。 它搭载了 2 个 93 毫米火箭筒和 25 毫米榴弹发射器 ，兼具高机动性与强火力。 从视频可以看到，和传统的机器狗、机器狼相比，“机器虎”的尺寸非常大，直立起来已经接近人的身高。 据IT之家此前报道，第 16 届中国航展上， 中国人形机器兵也首次亮相 ，机身搭载光纤、5G、对频等通信设备，可以和同样搭载通信设备的四足、人形无人装备进行互联互通。",
+     "title": "泰坦军团“G3280W”31.5 英寸显示器发售：4K 240HZ QD-OLED 配双扬，5555 元（国补后 4999.5 元）",
+     "link": "https://www.ithome.com/1/037/590.htm",
+     "pubDate": "Sun, 06 Dec 2026 00:58:23 GMT",
+     "summary": "IT之家 12 月 6 日消息，泰坦军团 (TitanArmy) 旗下“G3280W”31.5 英寸显示器现已在京东发售，该机主打 4K 240Hz，定价为 5555 元，部分地区国补后低至 4999.5 元。 京东 泰坦军团 G3280W 显示器 4999.5 元 直达链接 这一型号基于三星显示 Penta Tandem QD-OLED 显示面板，在 31.5\" 的屏幕尺寸上实现了 UHD 分辨率、240Hz 刷新率，表层为防眩镜面效果。 G3280W 满足 VESA DisplayHDR True Black 500 规范要求，峰值亮度 1000nits；灰阶 (GtG) 响应时间 0.0",
      "source": "IT之家",
-     "zh": "全国首款“机器虎”亮相中国航展，扛着两个火箭筒压迫感十足"
+     "zh": "泰坦军团“G3280W”31.5 英寸显示器发售：4K 240HZ QD-OLED 配双扬，5555 元（国补后 4999.5 元）"
+    },
+    {
+     "title": "TikTok Shop 美国站达人寄样后回款要等多久，物流签收时效拖到 7 天该不该继续投？",
+     "link": "https://www.baijing.cn/question/639189",
+     "pubDate": "Sun, 06 Dec 2026 00:57:46 +0000",
+     "summary": "我们做美区 TikTok Shop 美妆工具，起量中，团队 6 人，月 GMV 约 8 万美元，主要靠达人带货。现在寄样给达人后，平台结算回款周期大概 T+14 到 T+21，但物流端用 USPS Ground Advantage 从洛杉矶仓发到美东经常 5-7 天签收，达人收到样品才开始拍，中间又拖 3-5 天，一条视频从寄出到出单要 12 天左右。试过换 UPS Ground 把签收压到 3 天，但单件运费涨了 2.3 美元，寄样成本占比从 6% 拉到 11%，回款没变快。卡在时效和回款两头压现金流，寄样预算每月 1.2 万美元不敢放量。想直接问：这个市场下寄样物流该按签收时效还是按回款周",
+     "source": "白鲸出海",
+     "zh": "TikTok Shop 美国站达人寄样后回款要等多久，物流签收时效拖到 7 天该不该继续投？"
+    },
+    {
+     "title": "泄露显示：《GTA 6》本体已内置线上模式警方外貌识别机制",
+     "link": "https://www.ithome.com/1/037/589.htm",
+     "pubDate": "Sun, 06 Dec 2026 00:50:49 GMT",
+     "summary": "IT之家 12 月 6 日消息，一个尚未上线的《GTA 6》线上功能，因为被悄悄藏在单人游戏文件里而提前泄露。正常情况下玩家无法调用这项内容，但非官方的 PC 移植项目做到了，也让外界看到了 Rockstar 后续的规划。 《GTA 5》发售两周内就推出了线上模式，Rockstar 目前还没有公布《GTA 6》线上模式的上线时间，留给玩家充足时间先在单人模式熟悉莱昂尼达地区，之后再和其他玩家一起游玩。即便如此，《GTA 6》线上模式的基础框架已经内置在本体游戏中，只是部分功能暂时处于禁用状态。 社交平台 X 的用户 ivygaminggta6 放出了一段来自 Darner 分支版本的实机画面，",
+     "source": "IT之家",
+     "zh": "泄露显示：《GTA 6》本体已内置线上模式警方外貌识别机制"
+    },
+    {
+     "title": "淘宝闪购宣布再建设 3 万个“骑士友好”社区，针对严格管理小区推出“碰一下开门”数字化留痕方案",
+     "link": "https://www.ithome.com/1/037/588.htm",
+     "pubDate": "Sun, 06 Dec 2026 00:49:47 GMT",
+     "summary": "IT之家 12 月 6 日消息，在第二十三届《中国物业管理》杂志年会上，淘宝闪购宣布将携手全国各地继续共建 3 万个“骑手友好小区”。 淘宝闪购表示，在严格管理、需要登记的小区，外卖骑手容易遇到“进门难、停车难”问题，依托数字化“碰一下开门”能力，淘宝闪购打通小区通行权限和实时外卖订单，让骑士“碰一下”即可完成登记-开门-入园，全程线上留痕，实现“3 秒进门”。 ▲ 图源淘宝闪购 同时，淘宝闪购还正在探索“机器人进小区”模式，通过楼宇配送机器人接驳，减少骑士在楼内的等待与爬楼时间；同时在部分小区规划骑士临时停放区、饮水休息点和指引标识优化等友好配套。 参考阿里巴巴发布 2027 财年第二季度业",
+     "source": "IT之家",
+     "zh": "淘宝闪购宣布再建设 3 万个“骑士友好”社区，针对严格管理小区推出“碰一下开门”数字化留痕方案"
+    },
+    {
+     "title": "马航 MH370 航班搜寻今日重启，12 年仍未找到残骸",
+     "link": "https://www.ithome.com/1/037/587.htm",
+     "pubDate": "Sun, 06 Dec 2026 00:46:14 GMT",
+     "summary": "IT之家 12 月 6 日消息，据联合早报援引马来西亚媒体报道，马来西亚航空 MH370 航班失踪至今已超过 12 年， 搜寻工作于当地时间周日重启 。乘客和机组人员的家属们希望这次搜寻能取得成果，解开这一长期存在的谜题。 报道称，海洋勘探公司 Ocean Infinity（海洋无限）将于当地时间周日（12 月 6 日）在印度洋重新开始搜寻工作。 Nurlaila Ngah 是 MH370 航班的高级空乘人员 Wan Swaid 的妻子。她收到了马来西亚航空家庭支持中心发来的邮件，通知她搜寻工作即将重新开始。 在当地时间周六（12 月 5 日）的一次采访中，她表示，尽管飞机已经失踪了 12 年",
+     "source": "IT之家",
+     "zh": "马航 MH370 航班搜寻今日重启，12 年仍未找到残骸"
+    },
+    {
+     "title": "德国网络托管服务商 webgo 遭黑客网络攻击，部分域名信息、企业增值税识别号码泄露",
+     "link": "https://www.ithome.com/1/037/586.htm",
+     "pubDate": "Sun, 06 Dec 2026 00:41:12 GMT",
+     "summary": "IT之家 12 月 6 日消息，据外媒 computerbase 报道，德国网络托管服务商 webgo 发布通告，透露公司遭遇网络攻击，攻击者非法访问了公司的客户及合同管理系统，导致用户个人信息和部分财务数据面临泄露风险。 公开信息显示，webgo 总部位于德国汉堡，自 2004 年起为个人用户以及中小企业提供域名、网站空间和服务器托管服务。该公司曾于 2019 年表示，其托管的网站数量已经超过 10 万个。目前，webgo 拥有 50 多名员工，虽然规模不及行业大型服务商，但已是当地较为成熟的网络托管服务提供商。 参考 webgo 通报，公司于 2026 年 12 月 3 日遭到攻击，并在次",
+     "source": "IT之家",
+     "zh": "德国网络托管服务商 webgo 遭黑客网络攻击，部分域名信息、企业增值税识别号码泄露"
     },
     {
      "title": "融资3.45亿美元后，最“微创”的脑机Synchron卡在引线上",
@@ -1778,52 +1818,12 @@ window.INDUSTRY_DATA = {
      "zh": "五年前拼命买，现在排队卖：全球CXO集体做减法"
     },
     {
-     "title": "The bitter lesson for agent memory",
-     "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-     "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 35 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "The bitter lesson for agent memory"
-    },
-    {
-     "title": "消息称拳头游戏正开发全新 3V3 街机风格足球游戏“Project G/FLX”，采用快节奏对战机制",
-     "link": "https://www.ithome.com/1/037/581.htm",
-     "pubDate": "Sun, 06 Dec 2026 00:06:07 GMT",
-     "summary": "IT之家 12 月 6 日消息，据消息源 Sarge OP 透露，拳头游戏（Riot Games）正在开发一款全新的 3V3 街机风格足球游戏，项目代号为“Project G / FLX”，将同时登陆 PC 和主机。 爆料称，这款游戏将采用快节奏对战机制，玩家可以操控拥有不同特殊技能的角色参与比赛， 游戏玩法更接近《火箭联盟（Rocket League）》 ，而非《EA Sports FC》等传统足球游戏。 据报道，本作据称将提供休闲和竞技两种独立模式，并加入多种地图与竞技场，供玩家展开对战。 不过，与《火箭联盟》中操控汽车进行足球比赛的玩法不同，“Project G / FLX”将允许玩家直",
-     "source": "IT之家",
-     "zh": "消息称拳头游戏正开发全新 3V3 街机风格足球游戏“Project G/FLX”，采用快节奏对战机制"
-    },
-    {
-     "title": "马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理",
-     "link": "https://www.ithome.com/1/037/580.htm",
-     "pubDate": "Sun, 06 Dec 2026 00:05:37 GMT",
-     "summary": "IT之家 12 月 6 日消息，SpaceX 创始人埃隆 · 马斯克（Elon Musk）近日针对一则 AI 显卡硬件租金回落的报道作出回应。他表示，小规模算力块的租赁价格确实在下降，但规模庞大、高速互联的算力集群成本正大幅走高。与此同时，马斯克公开透露，他旗下这家航天企业正紧急寻找可即时租用的算力资源，用来承载 Grok 的推理任务，好把 Colossus 2 超级计算机里还没租出去的算力全部留给模型训练。 马斯克确认，他只想要已经上线运行的英伟达 GB300，不接受未来才会启用的设备。 事情的起因是半导体研究机构 SemiAnalysis 在当地时间 12 月 4 日发文称：“B300 和",
-     "source": "IT之家",
-     "zh": "马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理"
-    },
-    {
-     "title": "Viwoods 推出 AiPaper 系列墨水屏阅读器：搭 Carta 1300 面板，可选 8.2/10.65 英寸版本",
-     "link": "https://www.ithome.com/1/037/579.htm",
-     "pubDate": "Sat, 05 Dec 2026 23:58:38 GMT",
-     "summary": "IT之家 12 月 6 日消息，制造商 Viwoods 现已推出 AiPaper Pro 和 AiPaper Go 两款黑白墨水屏阅读器，其中 AiPaper Pro 售价为 579 美元 （IT之家注：现汇率约合 3,868 元人民币） ，AiPaper Go 售价为 469 美元 （现汇率约合 3,133 元人民币） ，更多上市信息预计将于 12 月 8 日公布。 AiPaper Pro 延续了上一代产品的 10.65 英寸 E Ink Carta 1300 面板，采用柔性 Mobius 背板，分辨率为 2560 × 1920，机身厚度为 4.3 毫米，重量为 302 克，相比前代产品轻约",
-     "source": "IT之家",
-     "zh": "Viwoods 推出 AiPaper 系列墨水屏阅读器：搭 Carta 1300 面板，可选 8.2/10.65 英寸版本"
-    },
-    {
      "title": "OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
      "link": "https://www.huxiu.com/article/4911241.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 07:50:02 +0800",
      "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁》 刚刚过去的48小时，加密货币市场经历了近年来最惊心动魄的一场「大逃杀」。 从周二收盘时的近5.96万美元，周六早间一度闪崩至4万美元，全网爆仓金额飙升至数十亿美元。 加密货币大幅波动并不罕见，但这次的导火索却不太一样是来自AI实验室的一则传闻：最前沿的AI模型，可能已经找到了破解互联网底层加密技术的漏洞。 就在市场情绪濒临崩溃之际，刚刚，「死对头」OpenAI与Anthropic罕见发布了关于密码学的联合声明。 联合声明中提到，",
      "source": "虎嗅",
      "zh": "OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁"
-    },
-    {
-     "title": "Hello Games 确认游戏新作《无火之光》仍在积极开发，暂无实机演示与发售日期",
-     "link": "https://www.ithome.com/1/037/577.htm",
-     "pubDate": "Sat, 05 Dec 2026 23:49:59 GMT",
-     "summary": "IT之家 12 月 6 日消息，Hello Games 联合创始人、《无人深空（No Man's Sky）》制作人 Sean Murray 近日在 PC Gaming Show: Most Wanted 2026 活动中谈及旗下新作《无火之光（Light No Fire）》，确认游戏仍在积极开发中。 不过，他随后表示，工作室目前还没有可以公开展示的新内容，玩家暂时无法看到游戏实机画面或获知发售日期。 《无人深空》在 2016 年发售初期曾遭遇诸多争议，但在 Hello Games 长达近十年的免费更新支持下，逐渐完成口碑逆转，成为游戏行业最受关注的逆袭案例之一。该作在 2025 年 TGA（T",
-     "source": "IT之家",
-     "zh": "Hello Games 确认游戏新作《无火之光》仍在积极开发，暂无实机演示与发售日期"
     },
     {
      "title": "池州把长江用成了一条传送带：只往外送石头，不往里带订单",
@@ -1850,52 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "这座城把铜炼到世界第一，加工费归零，上半年固投也降了三成"
     },
     {
-     "title": "Secret Elliptic Curveballs",
-     "link": "https://www.netmeister.org/blog/curveballs.html",
-     "pubDate": "Sat, 05 Dec 2026 23:29:00 +0000",
-     "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 11 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Secret Elliptic Curveballs"
-    },
-    {
      "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
      "link": "https://www.techmeme.com/261205/p15#a261205p15",
      "pubDate": "Sat, 05 Dec 2026 17:55:00 -0500",
      "summary": "Bloomberg : Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &nbsp; &mdash;&nbsp; After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest ",
      "source": "Techmeme",
      "zh": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)"
-    },
-    {
-     "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-     "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-     "pubDate": "Sat, 05 Dec 2026 22:28:18 +0000",
-     "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 18 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models"
-    },
-    {
-     "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-     "link": "https://d20bench.com",
-     "pubDate": "Sat, 05 Dec 2026 21:38:56 +0000",
-     "summary": "Article URL: https://d20bench.com Comments URL: https://news.ycombinator.com/item?id=50778122 Points: 15 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
-    },
-    {
-     "title": "RSS Still Works",
-     "link": "https://toolbox.rss.here.now/",
-     "pubDate": "Sat, 05 Dec 2026 21:37:19 +0000",
-     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 214 # Comments: 83",
-     "source": "Hacker News",
-     "zh": "RSS Still Works"
-    },
-    {
-     "title": "Royal Society Publishing Photography Competition Finalists 2026",
-     "link": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-     "pubDate": "Sat, 05 Dec 2026 21:37:08 +0000",
-     "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 39 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Royal Society Publishing Photography Competition Finalists 2026"
     },
     {
      "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
@@ -1984,6 +1944,46 @@ window.INDUSTRY_DATA = {
      "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。天问二号探测器于 2025 年 5 月 29 日发射，2026 年 7 月 1 日与小行星交会。在 2027 年 4 月启程返回地球前，天问二号将继续实施采样和科学探测。",
      "source": "Solidot",
      "zh": "天问二号完成首次小行星采样"
+    },
+    {
+     "title": "加州居民有权要求与大公司的真人客服对话",
+     "link": "https://www.solidot.org/story?sid=86086",
+     "pubDate": "Sat, 05 Dec 2026 21:13:29 +0800",
+     "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者在随后的一个工作日内安排通话。这项新法律仅适用于年营收至少 5 亿美元的大型公司，它使加州居民能绕过纯 AI 聊天机器人。法律还规定，在加州运营的企业不得将客服聊天机器人伪装成真人；而聊天机器人必须清晰且显著告知用户，该客服系统是由 AI 生成的。法律规定对首次违规行为最高可处以 5000 美元罚款，此后每次违规最高可处以 1 万美元罚款。该法案由众议员 R",
+     "source": "Solidot",
+     "zh": "加州居民有权要求与大公司的真人客服对话"
+    },
+    {
+     "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+     "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+     "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
+     "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+     "source": "WIRED",
+     "zh": "Vagueposting Is Fueling AI-Related Encryption Panic"
+    },
+    {
+     "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+     "link": "https://www.solidot.org/story?sid=86085",
+     "pubDate": "Sat, 05 Dec 2026 20:52:41 +0800",
+     "summary": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15 日起不再信任使用 ECC P-256 签名的证书。它已经通知了使用 ECC P-256 算法的 CA 机构。网站运营者也应自检其使用的证书链，如果使用 ECC P-256 需联系 CA 机构或托管服务提供商进行更换。Google 还建议将服务器密钥从 ECDSA P-256 迁移到其它算法，鼓励采用混合式 ML-KEM 密钥协商机制 X25519MLKEM",
+     "source": "Solidot",
+     "zh": "椭圆曲线加密标准 ECC P-256 确认存在弱点"
+    },
+    {
+     "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+     "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+     "pubDate": "Sat, 05 Dec 2026 12:00:40 +0000",
+     "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+     "source": "Ars Technica",
+     "zh": "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
+    },
+    {
+     "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+     "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+     "pubDate": "Sat, 05 Dec 2026 12:00:00 +0000",
+     "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+     "source": "WIRED",
+     "zh": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is"
     }
    ]
   },
@@ -2242,52 +2242,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256",
-     "link": "https://stock.eastmoney.com/news/1416,202612063948482394.html",
-     "pubDate": "Sun, 06 Dec 2026 08:11:18 +0800",
-     "summary": "网络浏览器开发商谷歌与Mozilla于周五宣布，正在逐步淘汰一项应用广泛的密码学算法标准—— 椭圆曲线加密算法P-256 。此前，美国国家安全局(NSA)本周早些时候刚刚发布了一则警告，称某些 人工智能 驱动的发现对加密技术构成了“重大威胁”。 上述加密算法基于椭圆曲线密码学，该技术利用椭圆曲线的数学特性来保护数据免遭窃听或冒充。 运营Chrome浏览器的谷歌在一篇博客文章中表示，自明年3月15日起，若用户访问的网站仍在使用基于P-256椭圆曲线签发的数字证书，浏览器将直接弹出全屏安全警告。 谷歌强烈建议网站运营者尽快将其自身服务器的密钥从P-256迁移开，并采用混合ML-KEM密钥协商方案，",
-     "source": "东方财富资讯",
-     "zh": "谷歌和火狐开发商火速宣布：将淘汰加密算法P-256"
+     "title": "5艘油轮发生爆炸！霍尔木兹海峡最新消息→",
+     "link": "https://finance.eastmoney.com/news/11233,202612063948483618.html",
+     "pubDate": "Sun, 06 Dec 2026 08:36:14 +0800",
+     "summary": "伊朗伊斯兰革命卫队海军当地时间5日发表声明说，5艘“违规”油轮当天傍晚在霍尔木兹海峡东部海域发生爆炸并起火。 声明说，这些油轮关闭定位系统，试图夜间经霍尔木兹海峡南部未经授权的航线秘密运出原油，在该海峡东部海域以船对船方式向超级油轮转运原油时发生爆炸并起火。 声明警告说，关闭定位系统、选择未经授权的航线以及秘密转运货物等行为无法保证船只安全通行。无视航行警告和安全规定可能使船东资产、石油货物及船员生命面临严重风险。 美战机在霍尔木兹海峡附近坠毁 据美国《华尔街日报》当地时间4日报道，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。美国总统特朗普当天表示，坠机原因尚",
+     "source": "东方财富股票",
+     "zh": "5艘油轮发生爆炸！霍尔木兹海峡最新消息→"
     },
     {
-     "title": "恒生科技指数大调整！成份股由30只扩容至50只 纳入立讯精密、中际旭创、宁德时代、澜起科技",
-     "link": "https://stock.eastmoney.com/news/1406,202612063948481792.html",
-     "pubDate": "Sun, 06 Dec 2026 07:56:00 +0800",
-     "summary": "11月20日，恒生指数公司发布今年第三季度恒生指数系列季度检讨结果。恒生指数、恒生国企指数、恒生科技指数及恒生 综合 指数的成份股变动将于2026年12月4日收市后实施，并于2026年12月7日起生效。 恒生指数成份股没有变动，成份股数目维持95只。恒生国企指数成份股数目维持50只，纳入 智谱 、 MINIMAX-W ，剔除 邮储银行 、 申洲国际 。 恒生科技指数成份股 由30只扩容至50只 ，纳入 建滔集团 、 瑞声科技 、 立讯精密 、 胜宏科技 、 禾赛 -W、 英诺赛科 、 中际旭创 、 迅策 、 宁德时代 、 金山云 、 壁仞科技 、 澜起科技 、 长飞光纤光缆 、 优必选 等。 ",
-     "source": "东方财富资讯",
-     "zh": "恒生科技指数大调整！成份股由30只扩容至50只 纳入立讯精密、中际旭创、宁德时代、澜起科技"
+     "title": "山西13个部门下发通知 全面提升基层应急通信保障能力",
+     "link": "https://finance.eastmoney.com/news/1350,202612063948483795.html",
+     "pubDate": "Sun, 06 Dec 2026 08:35:00 +0800",
+     "summary": "据山西经济日报，近日，省 通信 管理局、省发展改革委、省应急管理厅、省消防救援总队等13个部门联合印发《关于提升我省基层应急 通信 保障能力的通知》，着力筑牢全省基层应急 通信 “生命线、指挥线、保障线”。《通知》明确，到2027年，全省基层“空天地”一体化网络保障能力显著提升，灾害风险地区基层保底通信手段预置实现全覆盖，多方应急通信需求得到有效满足。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "山西13个部门下发通知 全面提升基层应急通信保障能力"
     },
     {
-     "title": "秘密运油 昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯",
-     "link": "https://futures.eastmoney.com/news/11233,202612063948480654.html",
-     "pubDate": "Sun, 06 Dec 2026 07:42:00 +0800",
-     "summary": "早上好，一起来看新鲜资讯。 伊朗：5艘油轮在霍尔木兹海峡以东海域发生爆炸 据央视报道，当地时间12月5日晚，伊朗伊斯兰革命卫队海军表示，当晚在霍尔木兹海峡以东海域， 5艘油轮发生爆炸并起火 。 △伊朗伊斯兰革命卫队发布的相关画面 伊朗伊斯兰革命卫队海军称，这些油轮此前存在多项违规行为，包括非法运输原油、使用未经授权的航线，以及将货物转运至大型船舶。这些油轮通过关闭定位系统并借助夜色掩护，试图经由未经授权的南部航线秘密运输原油。在霍尔木兹海峡东部海域进行“船对船”转运作业时，发生了爆炸并起火。 伊朗外长说伊美之间的局势仍然危险 据新华社报道，伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊",
-     "source": "东方财富资讯",
-     "zh": "秘密运油 昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯"
+     "title": "防止AI自己破解加密：Anthropic与OpenAI承诺2027年上半年底前完成后量子密码学迁移",
+     "link": "https://stock.eastmoney.com/news/1611,202612063948484063.html",
+     "pubDate": "Sun, 06 Dec 2026 08:34:29 +0800",
+     "summary": "Anthropic (ANT.US)与OpenAI周六表示，为应对当前互联网安全标准中新发现的漏洞，两家公司将加速把各自系统迁移至后量子密码学(post-quantum cryptography)标准，目标是在2027年上半年结束前完成。 两家公司在一份联合声明中表示，其研究人员近几个月发现了保护互联网的加密技术中存在的“弱点”。尽管这些漏洞不会对公众构成即时威胁，但两家公司称，已向美国政府报告相关发现，并不会公开披露细节。 “两家公司也正在加强围绕商业及内部模型的防护措施，以防止这些模型被用于协助开发针对广泛使用的加密技术的新攻击，”声明表示。 上述声明发布前，包括 亚马逊 、Cloudfl",
+     "source": "东方财富股票",
+     "zh": "防止AI自己破解加密：Anthropic与OpenAI承诺2027年上半年底前完成后量子密码学迁移"
     },
     {
-     "title": "股价跌懵了！投资者“逼宫”追问 湘财与大智慧为何黄了？",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948481815.html",
-     "pubDate": "Sun, 06 Dec 2026 07:40:42 +0800",
-     "summary": "历时20个月、两度因申报文件过期中止审核后， 湘财股份 （600095.SH）换股吸收合并 大智慧 （601519.SH）在近日召开的投资者说明会上被正式按下暂停键。面对投资者连续追问终止原因，双方表述高度一致：外部环境变化、公司发展需要，经审慎协商撤回申请，未披露更具体分歧。 大智慧 方面的表述更具体：合并方案披露以来，双方的二级市场股价波动均较大；公司在筹备本次吸收合并时已对交易方案进行了审慎论证，但市场环境变化有不可预计性；统筹考虑经济成本、时间成本等因素，为了更好地促进公司持续发展、维护广大投资者利益，经双方协商后撤回本次吸收合并申请。 湘财股份 董事长史建明则强调，子公司湘财证券被暂",
-     "source": "东方财富资讯",
-     "zh": "股价跌懵了！投资者“逼宫”追问 湘财与大智慧为何黄了？"
+     "title": "华人女子买了头等舱，坐定后被美航要求给白人乘客让座，工作人员甚至扬言报警",
+     "link": "https://finance.eastmoney.com/news/1373,202612063948483434.html",
+     "pubDate": "Sun, 06 Dec 2026 08:24:15 +0800",
+     "summary": "一名20多岁的年轻华人女性上周搭乘 美国航空 从纽约飞往芝加哥的班机，登机入座后竟被要求从头等舱降至经济舱，将座位让给白人乘客，工作人员甚至扬言报警。 美国《世界日报》通过社交媒体联系上这名华人女子Cindy。她4日表示，事发当时有两名白人男性乘客的头等舱座椅故障，航空公司却要求她与另一名印度裔男性乘客降舱让座。她并透露，美航事后并未主动退还票价差额，直到她联系该公司客户关系部门后，才获得差额退款。截至目前， 美航仍未向她道歉，除退还票价差额外，仅提供300美元旅行抵用金作为补偿。 Cindy表示，她于11月27日搭乘美航从纽约肯尼迪国际 机场 飞往芝加哥奥黑尔国际 机场 的班机。由于携带宠物",
+     "source": "东方财富股票",
+     "zh": "华人女子买了头等舱，坐定后被美航要求给白人乘客让座，工作人员甚至扬言报警"
     },
     {
-     "title": "百家机构调研 老百姓两次分红+一次回购！8只高股息股被盯上",
-     "link": "https://stock.eastmoney.com/news/11134,202612063948479332.html",
-     "pubDate": "Sun, 06 Dec 2026 07:30:00 +0800",
-     "summary": "8只股息率超过5%的个股 近期获得机构调研。 老百姓 （603883）有 145家机构调研 ，包括30家证券公司、49家基金、13家保险机构等。 公司在调研中透露，依据《未来三年（2024—2026年）股东回报规划》，在符合现金分红条件且保证公司正常经营和发展的资金需求的情况下，确保 每年现金分红不低于当年归母净利润的50% 。2026年公司已派发中期现金分红2.28亿元，并披露三季度分红预案、共计分红2.07亿元；以上累计现金分红金额占2026年前三季度归母净利润的70.33%，符合回报规划安排。 此外，公司于2026年8月审议通过回购方案，回购资金总额区间4000万元—8000万元，回购价",
-     "source": "东方财富资讯",
-     "zh": "百家机构调研 老百姓两次分红+一次回购！8只高股息股被盯上"
+     "title": "马斯克将花费400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一",
+     "link": "https://finance.eastmoney.com/news/1355,202612063948482871.html",
+     "pubDate": "Sun, 06 Dec 2026 08:23:21 +0800",
+     "summary": "据了解，美国企业家马斯克旗下 半导体 制造项目Terafab方面正在接洽 阿斯麦 ，洽购最多约100台极紫外（EUV） 光刻机 。按每台约4亿美元估算，潜在订单规模高达 400亿美元 。若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一。 Terafab是马斯克旗下 特斯拉 与 SpaceX 推进的大型 半导体 制造项目，旨在建设超大规模芯片工厂，支撑自动驾驶、Optimus 机器人 以及太空轨道算力需求，该项目目前仍处于创立早期阶段，最终目标是把AI算力年产能提升至 1太瓦（TW） ，并计划将掩模版制作、光刻、 先进封装 与测试等环节整合在同一体系中，试图把芯片设计周期从数月缩短至几",
+     "source": "东方财富股票",
+     "zh": "马斯克将花费400亿美元买光刻机，若交易达成，将成为行业历史上规模最大的单笔设备采购订单之一"
     },
     {
-     "title": "稳市升级！“国家队”进场为何受到市场追随？蕴含三重收益",
-     "link": "https://stock.eastmoney.com/news/11215,202612063948479830.html",
-     "pubDate": "Sun, 06 Dec 2026 07:23:42 +0800",
-     "summary": "近期召开的国常会首提“国家队”，提出加力发挥 “国家队”稳市作用 ，进一步优化中央汇金公司的类“平准基金”功能。 尽管获取投资收益并非“国家队”的初衷， 稳定市场才是首要目标 。其入市多在市场恐慌阶段、持仓以大盘蓝筹为主、资金久期很长，长期来看，“国家队”的投资业绩几乎没有机构可以超越。 亚马逊 创始人贝佐斯曾说过，雇佣兵总是想把东西卖掉，传道士是为了道义而行动，但悖论是传道士往往赚钱更多。“国家队”能够托住市场的底，不是因为体量的博弈，而是因为站在低估值、优质资产、长期持有等有利的一面。 事实上，“国家队”入市并不是为了赚钱，利润是稳定市场的额外产物。1998年 亚洲金融 危机期间，香港特区",
-     "source": "东方财富资讯",
-     "zh": "稳市升级！“国家队”进场为何受到市场追随？蕴含三重收益"
+     "title": "6名以色列团结党议员将加入正直党",
+     "link": "https://finance.eastmoney.com/news/11790,202612063948483370.html",
+     "pubDate": "Sun, 06 Dec 2026 08:19:28 +0800",
+     "summary": "当地时间12月5日晚，以色列正直党发表声明说，团结党6名议员已商定，打算尽快加入正直党，并与受命组建新政府的以色列正直党领导人埃森科特一道行动。届时，正直党在议会中的席位将由21席增至27席，与看守政府总理内塔尼亚胡领导的利库德集团在议会中的席位数持平。 正直党领导人埃森科特当晚在社交媒体发文，对6位团结党议员的加入表示欢迎。他说，“我们将携手实现选民所选择的变革。” 据以色列方面2日消息，埃森科特牵头的四党联盟成员、团结党领导人贝内特表态意图阻止新政府的组建，成为埃森科特组阁的“重大阻碍”。团结党6名议员3日发表联合声明表示，将继续单独同埃森科特进行组阁谈判，组建由埃森科特领导的政府。团结党",
+     "source": "东方财富股票",
+     "zh": "6名以色列团结党议员将加入正直党"
     },
     {
      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -2434,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "Trump names Michael Waltz as White House press secretary"
     },
     {
-     "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
-     "link": "https://wallstreetcn.com/articles/3787439",
-     "pubDate": "Sat, 05 Dec 2026 20:11:09 +0800",
-     "summary": "日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观点。 朱文佳表示，AI正进入前所未有的新阶段，这一次的浪潮，会比PC、Web两次技术革命更具颠覆性，可能会与16世纪至17世纪以数学物理方法为核心的科学革命相当甚至更高。 作为一家技术驱动型公司，字节跳动致力于通过持续的技术创新，不断扩大创造力的边界。不过朱文佳坦言，在这一次的AI浪潮中，目前团队没跑在最前面。“客观来讲，我们和Frontier Labs还有比较大的差距，比如他们在技术上有先发优势，积累了充足的研究认知和工程实践经验，资源投入上也相当充分。",
-     "source": "华尔街见闻",
-     "zh": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑"
-    },
-    {
      "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
      "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
      "pubDate": "Sat, 05 Dec 2026 12:00:09 GMT",
@@ -2458,28 +2450,36 @@ window.INDUSTRY_DATA = {
      "zh": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
     },
     {
-     "title": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统",
-     "link": "https://wallstreetcn.com/articles/3787436",
-     "pubDate": "Sat, 05 Dec 2026 19:54:06 +0800",
-     "summary": "12月5日，据彭博援引知情人士消息，三星电子正就收购冷却系统制造商摩丁制造（Modexus Solutions Inc.）进行深入谈判，交易金额约150亿美元。若达成，这将是韩国企业史上规模最大的海外收购案。 知情人士称，三星正在敲定这笔全现金交易的最后细节，最早可能于下周公布。Modexus总部位于美国威斯康星州拉辛市，上个月刚从Modine Manufacturing Co.更名为现名。 消息公布后，Modexus股价在盘后交易中暴涨约65%。该股周五在纽约常规交易时段收于142.59美元，年内累计上涨约16%，市值约76亿美元。知情人士同时提醒，目前尚未作出最终决定，交易时间可能调整，谈",
-     "source": "华尔街见闻",
-     "zh": "韩国最大海外收购案！三星150亿美元洽购摩丁，进军数据中心冷却系统"
+     "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+     "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 09:50:43 GMT",
+     "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
+     "source": "Financial Times",
+     "zh": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’"
     },
     {
-     "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
-     "link": "https://wallstreetcn.com/articles/3787435",
-     "pubDate": "Sat, 05 Dec 2026 19:23:39 +0800",
-     "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行业整体构成利好。报告给予寒武纪、华虹、澜起科技、中芯国际、中微公司、拓荆科技、北方华创\"跑赢大盘\"评级。 DeepSeek+华为：推理效率提升1.85倍 据伯恩斯坦测算，DeepSeek在华为昇腾95",
-     "source": "华尔街见闻",
-     "zh": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
+     "title": "Suffer more to savour more",
+     "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
+     "pubDate": "Sat, 05 Dec 2026 05:00:57 GMT",
+     "summary": "The case for winter and other hardships",
+     "source": "Financial Times",
+     "zh": "Suffer more to savour more"
     },
     {
-     "title": "明年，超万亿美元“股东解禁”冲击美股",
-     "link": "https://wallstreetcn.com/articles/3787434",
-     "pubDate": "Sat, 05 Dec 2026 18:53:00 +0800",
-     "summary": "随着Anthropic和SpaceX相继完成史上规模最大的IPO，美国股市正面临一场前所未有的股票供给压力测试。明年6月前后，仅这两家公司解禁的股份市值就将超过1.25万亿美元，叠加科技巨头集体从回购转向增发，美股供需格局正在发生结构性转变。 据《华尔街日报》5日报道，资管机构GMO和Acadian Asset Management的分析人士已就此发出警示。历史数据显示，IPO超额供给每增加1个百分点，未来一年的市场回报率平均下滑约4%。 股票供给的扩张并非仅来自IPO本身。以\"七巨头\"为代表的大型科技公司，过去12个月已从净回购转为净增发，合计净发行股票逾2750亿美元。这一翻转，正在从需求",
-     "source": "华尔街见闻",
-     "zh": "明年，超万亿美元“股东解禁”冲击美股"
+     "title": "Warren Buffett and the triumph of the casino",
+     "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+     "pubDate": "Sat, 05 Dec 2026 05:00:56 GMT",
+     "summary": "Value still matters in an era of frothy technology stocks and social media hype",
+     "source": "Financial Times",
+     "zh": "Warren Buffett and the triumph of the casino"
+    },
+    {
+     "title": "The Path: A mother&apos;s fight to treat Angelman Syndrome",
+     "link": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
+     "pubDate": "Sat, 05 Dec 2026 00:25:32 GMT",
+     "summary": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
+     "source": "CNBC",
+     "zh": "The Path: A mother&apos;s fight to treat Angelman Syndrome"
     }
    ]
   },

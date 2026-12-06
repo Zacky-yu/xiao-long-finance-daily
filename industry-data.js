@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/6 22:12:25",
+ "generated_at": "2026/12/6 22:32:22",
  "recent_days": 7,
  "industries": [
   {
@@ -1242,6 +1242,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
+     "pubDate": "Sun, 06 Dec 2026 14:07:22 +0000",
+     "summary": "On Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space Station. Here's why it mattered.",
+     "source": "Space.com",
+     "zh": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station"
+    },
+    {
      "title": "Do black holes destroy information?",
      "link": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
      "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
@@ -1320,14 +1328,6 @@ window.INDUSTRY_DATA = {
      "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
      "source": "NASA",
      "zh": "Sols 5091-5096: The Little Camera That Could"
-    },
-    {
-     "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
-     "link": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
-     "pubDate": "Fri, 04 Dec 2026 22:00:00 +0000",
-     "summary": "'The idea of doing a retrofuturistic, Art Deco, film noir combination and the visual possibilities of it was a big draw for me.'",
-     "source": "Space.com",
-     "zh": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)"
     },
     {
      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
@@ -1698,6 +1698,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "编辑部折戟优衣库，时尚圈翻车舆论场",
+     "link": "https://www.huxiu.com/article/4911346.html?f=rss",
+     "pubDate": "Sun, 06 Dec 2026 22:23:18 +0800",
+     "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包 谁说时尚圈没声量了，扑两个大的给你看。 最开始，是时尚龙头杂志VOGUE中国版的总监刘先生带领五名编辑，在上海优衣库全球旗舰店搞了一场“基础款叠穿挑战”，本意是示范平价单品如何穿出时髦感，结果集体扑街，给全体网友贡献了好久的乐子。 淬了毒的评论一条接一条：“像赶飞机行李超重，把能穿的全穿身上了”、“优衣库门口的假人模特都比他们强”、“打破了我对时尚编辑就是会穿的偏见”…… 大家还没笑完，第二条热搜横空出世，VOGUE的编辑“辣堡”在网上挂找实习的大学生，说自己在“扶贫”。 这名北京高校的大三学生，因为找不到VOGUE的招聘渠道，写了一封",
+     "source": "虎嗅",
+     "zh": "编辑部折戟优衣库，时尚圈翻车舆论场"
+    },
+    {
+     "title": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX",
+     "link": "https://www.ithome.com/1/037/781.htm",
+     "pubDate": "Sun, 06 Dec 2026 14:15:08 GMT",
+     "summary": "IT之家 12 月 6 日消息，解谜游戏《塔罗斯的法则》系列官方近日宣布，该系列的第三部将于 2027 年 3 月 11 日发售。 《塔罗斯的法则 3》今年 5 月首次公开时仅提及了 PC (Steam) 和 PS5 平台， 新预告确认其也将登陆 XBOX 。 IT之家注意到，《塔罗斯的法则 3》在 PC 端需要 64bit 处理器、Windows 11 (24H2) 操作系统、80GB 可用固态硬盘存储空间，详细配置要求如下： 最低配置： 处理器：4 核 CPU @ 2.5GHz，AMD Ryzen 5 或 Intel Core i3/i5； 内存：8GB RAM； 显卡：6GB VRAM，",
+     "source": "IT之家",
+     "zh": "解谜游戏《塔罗斯的法则 3》2027 年 3 月 11 日发售，登陆 Steam、PS5、XBOX"
+    },
+    {
      "title": "你的金币还有时间兑换：“微信支付有优惠”小程序关闭时间延期至 2027 年 2 月 28 日",
      "link": "https://www.ithome.com/1/037/780.htm",
      "pubDate": "Sun, 06 Dec 2026 14:07:08 GMT",
@@ -1746,12 +1762,12 @@ window.INDUSTRY_DATA = {
      "zh": "安克在欧洲败诉飞利浦：涉及无线充电“握手”专利，涉案产品被勒令停售"
     },
     {
-     "title": "美国纽约州 High NA EUV 光刻中心正式启动研发活动",
-     "link": "https://www.ithome.com/1/037/774.htm",
-     "pubDate": "Sun, 06 Dec 2026 13:39:21 GMT",
-     "summary": "IT之家 12 月 6 日消息，根据奥尔巴尼纳米技术综合体运营方 NY Creates 当地时间 1 日公告，位于美国纽约州境内的 High NA EUV 光刻中心正式启动研发活动 。 这一光刻中心在今年 7 月收到了来自 ASML 的 High NA EUV 光刻机首批组件，后续接收和组装工作也已经完成。该 High NA EUV 机台不仅成功实现“第一束光”里程碑，还 成功加工了首批晶圆 。 IT之家了解到，“第一束光”意味着光刻系统的光源已激活，光子已成功到达并曝光硅片上的感光材料， 表明系统运行正常 。 位于奥尔巴尼纳米技术综合体的 High NA EUV 光刻中心 总投资 100 亿",
-     "source": "IT之家",
-     "zh": "美国纽约州 High NA EUV 光刻中心正式启动研发活动"
+     "title": "LLM UI Smells and How to Avoid Them",
+     "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+     "pubDate": "Sun, 06 Dec 2026 13:36:11 +0000",
+     "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "LLM UI Smells and How to Avoid Them"
     },
     {
      "title": "黄仁勋：什么是真正的聪明？AI 时代的聪明人是什么样子？",
@@ -1770,6 +1786,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI退潮，谁在裸泳？"
     },
     {
+     "title": "An Antikythera Field Trip",
+     "link": "https://analogue.press/p/an-antikythera-field-trip",
+     "pubDate": "Sun, 06 Dec 2026 12:57:20 +0000",
+     "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 5 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "An Antikythera Field Trip"
+    },
+    {
      "title": "珠海航展三十年：慌啥子嘛，慢慢来",
      "link": "https://www.huxiu.com/article/4911335.html?f=rss",
      "pubDate": "Sun, 06 Dec 2026 20:44:23 +0800",
@@ -1781,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Local models are good enough now",
      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
      "pubDate": "Sun, 06 Dec 2026 12:32:50 +0000",
-     "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 7 # Comments: 4",
+     "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 18 # Comments: 7",
      "source": "Hacker News",
      "zh": "Local models are good enough now"
     },
@@ -1800,14 +1824,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 果壳 ，作者：Steed，原文标题：《月亮被撞飞了一块？中国探测器飞了10亿公里，刚刚把它抓住了！》 2026年12月5日，中国探测器天问二号轻轻碰了一下小行星2016 HO₃的表面，带走一点碎石，随即抬身离开。这是中国第一次从小行星上采到样品。 这颗小行星只有几十米长，比一栋居民楼大不了多少，是人类迄今采过样的最小天体。为了碰它这一下，天问二号飞了约10亿千米，到了跟前又转悠了小半年才下手。 它值得这么大费周章，因为它可能是月亮被撞飞的一块碎片。科学家为此争了好几年，谁也说服不了谁，能拍板的证据就在刚采到的这点碎石里。 天问二号探测器的等比例模型，出现在今年的珠海航展上",
      "source": "虎嗅",
      "zh": "月亮被撞飞了一块？中国探测器飞了10亿公里，刚刚把它抓住了"
-    },
-    {
-     "title": "原子核裂开（核衰变）的方式，简直是五花八门",
-     "link": "https://www.huxiu.com/article/4911332.html?f=rss",
-     "pubDate": "Sun, 06 Dec 2026 20:06:25 +0800",
-     "summary": "本文来自微信公众号： 石头科普工作室 ，作者：行思、苏夕瑶 这个世界，没有什么是牢不可破的，哪怕是曾经的海誓山盟。在我们的日常直觉里，构成物质的原子核应当是极其稳定的，但是如果我们真的去观察微观世界，会发现那里充满了躁动。许多原子核由于内部结构的原因，根本无法长期维持自身的稳定。为了让自己舒服一点（在物理学上叫“演化到更低的能量状态”），这些不稳定的放射性核素必须要想办法改变自己。这个自发改变并释放粒子的过程，叫核衰变。 如果你以为核衰变只是单纯地往外扔东西，那就把微观世界想得太简单了。面对不同类型的内部危机，原子核演化出了五花八门的逃生方案。 #1 α衰变：断臂求生 当一个原子核变得越来越庞",
-     "source": "虎嗅",
-     "zh": "原子核裂开（核衰变）的方式，简直是五花八门"
     },
     {
      "title": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup&apos;s entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
@@ -1920,22 +1936,6 @@ window.INDUSTRY_DATA = {
      "summary": "上周Temu德国站后台弹通知，要求限期提交LUCID包装法注册号，否则相关SKU下架。我们做的是厨房小家电，欧洲区月销约40万欧元，团队12人，德国占一半。已在LUCID提交注册，但审核卡在经销商授权那一步，半个月没动静。现在两难：继续等审核，还是先找德国本地包装回收公司签合约拿号？更担心的是，如果SKU被下架、履约时效从原来的5天掉到10天以上，Temu的回款周期会不会从T+7拉长到T+14甚至更久？有同行在德国站走过这个流程的，从提交到拿到号实际花了多久，期间资金压了多少？",
      "source": "白鲸出海",
      "zh": "Temu德国站要求提交包装法注册号，LUCID注册卡在审核，回款周期会被拖多久？"
-    },
-    {
-     "title": "Temu 巴西站清关时效拉到 12 天，关税成本还能靠海外仓摊薄吗？",
-     "link": "https://www.baijing.cn/question/639209",
-     "pubDate": "Sun, 06 Dec 2026 08:45:51 +0000",
-     "summary": "我们做消费电子配件，5 人小团队，今年 3 月刚在 Temu 巴西站起量，日均 400 单左右，全部走小包直发。最近一批货在圣保罗清关卡了 12 天，比上月的 5 天翻了一倍多，买家退款率从 3% 涨到 9%。现在每单关税加清关杂费摊到 6.5 雷亚尔，利润只剩不到 8%。已经试过换一家清关行、把申报价值按实际成交价重报，也问过圣保罗的第三方海外仓报价，但备货资金要压 45 天回款周期，我们现金流撑不住。卡在到底继续小包直发扛时效，还是咬牙转海外仓备货。按现在的关税和清关节奏，巴西站还有没有能同时保住时效和回款的履约路径？",
-     "source": "白鲸出海",
-     "zh": "Temu 巴西站清关时效拉到 12 天，关税成本还能靠海外仓摊薄吗？"
-    },
-    {
-     "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-     "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-     "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
-     "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 177 # Comments: 87",
-     "source": "Hacker News",
-     "zh": "Intel confirms Hyper-Threading flaw in several CPUs"
     }
    ]
   },
@@ -1945,6 +1945,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
+     "link": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
+     "pubDate": "Sun, 06 Dec 2026 14:17:15 +0000",
+     "summary": "The holiday shopping season is here, and Apple Watch is always a popular gift. Apple’s lineup includes the affordable Apple Watch SE 3 and the more advanced Apple Watch Series 12. Here’s how those two Apple Watch models stack up… Apple Watch SE 3 GPS 40mm: from $199 (Reg. $249) Apple Watch SE 3 GPS ",
+     "source": "9to5Mac",
+     "zh": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?"
+    },
+    {
+     "title": "5 tips to keep your solar panels working efficiently this winter",
+     "link": "https://www.engadget.com/2333551/tips-to-keep-solar-panels-working-this-winter/",
+     "pubDate": "Sun, 06 Dec 2026 14:15:00 +0000",
+     "summary": "Less daylight and more inclement weather makes solar harder in the winter.",
+     "source": "Engadget",
+     "zh": "5 tips to keep your solar panels working efficiently this winter"
+    },
     {
      "title": "Four reasons why you might want to rethink building your own server",
      "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
@@ -2082,14 +2098,6 @@ window.INDUSTRY_DATA = {
      "zh": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users"
     },
     {
-     "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
-     "link": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
-     "pubDate": "Sun, 06 Dec 2026 01:30:00 +0000",
-     "summary": "Long and confusing Bluetooth device names don't help anyone. Rename your devices on Apple hardware to keep track of what's connected.",
-     "source": "Engadget",
-     "zh": "How to rename a Bluetooth device on your iPhone, iPad and Mac"
-    },
-    {
      "title": "Instagram is rolling out a recommendation-free feed for US teens",
      "link": "https://www.gsmarena.com/instagram_is_rolling_out_a_recommendationfree_feed_for_us_teens-news-75789.php",
      "pubDate": "Sun, 06 Dec 2026 01:08:02 +0100",
@@ -2136,14 +2144,6 @@ window.INDUSTRY_DATA = {
      "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated",
      "source": "9to5Mac",
      "zh": "Security Bite Podcast: Mac’s biggest privacy change in years, explained"
-    },
-    {
-     "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
-     "link": "https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/",
-     "pubDate": "Sat, 05 Dec 2026 17:00:00 +0000",
-     "summary": "more…",
-     "source": "9to5Mac",
-     "zh": "Data brokers are selling your family’s details to scammers. Here’s how to stop it"
     },
     {
      "title": "The DPReview team reacts to some of the year’s biggest camera launches",
@@ -2196,7 +2196,7 @@ window.INDUSTRY_DATA = {
     {
      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
      "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-     "pubDate": "Sun, 06 Dec 2026 14:07:31 GMT",
+     "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
      "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
      "source": "CNBC",
      "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
@@ -2234,68 +2234,12 @@ window.INDUSTRY_DATA = {
      "zh": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates"
     },
     {
-     "title": "美媒再曝美F-16战机坠毁细节：双机编队遭遇激烈交火伊朗同期发射导弹或造成美军误判",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948582128.html",
-     "pubDate": "Sun, 06 Dec 2026 21:52:31 +0800",
-     "summary": "福克斯新闻记者发文称，已确认美国空军正在调查一架美国F-16战斗机是否因“友军误击”而被击落。福克斯新闻获悉，这架F-16当时与另一架F-16组成双机编队，在霍尔木兹海峡附近执行任务。一名消息人士将当时的情况描述为“高度激烈的交火局势”，“不是一次常规任务”。这意味着在这条部分区域宽度仅约5英里的狭窄海峡内，伊朗军方与美军之间发生了大量火力交锋。这两架F-16很可能是奉命升空拦截伊朗 无人机 的。与此同时，多名美国高级军方官员最初接到的简报称，美国飞行员是被伊朗导弹击落的。原因是在F-16发生事故的大致同一时间，伊朗从格什姆岛发射了一枚巡航导弹，并向一架位于同一地区的美国MQ-1 无人机 发射",
-     "source": "东方财富股票",
-     "zh": "美媒再曝美F-16战机坠毁细节：双机编队遭遇激烈交火伊朗同期发射导弹或造成美军误判"
-    },
-    {
-     "title": "2万卡交付用于训练！摩尔线程全功能GPU智算集群应用获重要进展",
-     "link": "https://finance.eastmoney.com/news/11134,202612063948580751.html",
-     "pubDate": "Sun, 06 Dec 2026 21:50:19 +0800",
-     "summary": "《科创板日报》12月6日讯（记者郭辉） 摩尔线程全功能GPU产品实现 2万卡交付 ，用于训练。 摩尔线程今日发布公告称，该公司全功能GPU产品MTT S5000首次在单体智算集群层面实现2万卡交付。该公司近期收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，系该公司相关产品在大规模训练智算集群场景下取得的重要应用进展。 摩尔线程表示，该公司的终端客户通过OEM及经销渠道向公司下达订单，摩尔线程主要提供基于MTT S5000的全功能GPU产品。“本次产品交付是公司智算GPU产品截至目前实现的单体智算集群层面 最大规模批量交付 ，相关集群上架、点亮标志着公司在规模化算力供给和商",
-     "source": "东方财富股票",
-     "zh": "2万卡交付用于训练！摩尔线程全功能GPU智算集群应用获重要进展"
-    },
-    {
-     "title": "华锐精密收购得PCB钻针产能入场券，高端认证未落地，刀具主业增长见顶",
-     "link": "https://finance.eastmoney.com/news/11134,202612063948580358.html",
-     "pubDate": "Sun, 06 Dec 2026 21:44:53 +0800",
-     "summary": "11月30日晚， 华锐精密 （688059.SH）披露停牌公告，拟以发行股份及支付现金方式购买江西明和通达精工有限公司（下称“明和通达”）100%股权并募集配套资金。10月27日，该公司披露2026年三季报： 前三季度营业收入9.33亿元，同比增长21.03%；归母净利润3.16亿元，同比增长129.57% ；第三季度单季营业收入3.11亿元，同比增长23.78%，单季毛利率43.08%。 两处反差值得关注：第一， 华锐精密 第三季度 单季毛利率43.08%，较上半年的55.80%回落12.72个百分点 ， 提价带来的盈利改善在第三季度出现松动 ；第二，明和通达的微钻月产能超过3000万支，规",
-     "source": "东方财富股票",
-     "zh": "华锐精密收购得PCB钻针产能入场券，高端认证未落地，刀具主业增长见顶"
-    },
-    {
-     "title": "美国现货比特币ETF单周净流出约18亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948581471.html",
-     "pubDate": "Sun, 06 Dec 2026 21:44:52 +0800",
-     "summary": "据Farside Investors、SoSoValue、The Block数据，11月30日至12月4日当周，美国现货比特币ETF合计净流出约18亿美元，五个交易日中有四日净流出，其中 贝莱德 旗下IBIT基金贡献约85%。周流出规模与6月22日至26日当周（约17.9亿美元）相当，低于2025年2月下旬单周约26.1亿美元的高点。其中，美东时间12月3日、12月4日美国现货比特币ETF分别净流出约7.16亿美元和5.36亿美元。12月3日的单日流出规模为2026年5月27日以来最大，但仍低于2025年2月25日约11.1亿美元的单日纪录。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国现货比特币ETF单周净流出约18亿美元"
-    },
-    {
-     "title": "黎巴嫩总统就抗议活动呼吁各方维护国家稳定",
-     "link": "https://finance.eastmoney.com/news/1351,202612063948580250.html",
-     "pubDate": "Sun, 06 Dec 2026 21:44:51 +0800",
-     "summary": "据黎巴嫩国家通讯社6日报道，黎巴嫩总统奥恩当天表示，自12月1日以来黎巴嫩发生的抗议示威活动已偏离和平轨道。他呼吁各方保持理性，维护国家稳定，以国家最高利益为重。 奥恩呼吁各方停止一切可能加剧紧张局势的行为。他表示，任何分歧和诉求都应通过对话，以负责任的态度、依照现行法律法规加以解决。 12月1日起，黎巴嫩真主党支持者在首都贝鲁特及其他地区举行抗议活动，反对黎巴嫩内阁将一起涉及黎真主党的爆炸物运输案移交司法委员会审理。黎真主党称，这批爆炸物原计划用于打击黎南部的以色列军队，要求政府归还查获物资，并释放被捕人员。据媒体报道，自抗议活动开始以来，已有20多名黎巴嫩安全部队人员和60多名军队人员受伤",
-     "source": "东方财富股票",
-     "zh": "黎巴嫩总统就抗议活动呼吁各方维护国家稳定"
-    },
-    {
-     "title": "科森科技收购展固科技暂缓：主业亏损叠加监管警示，53%估值收敛空间待验证",
-     "link": "https://finance.eastmoney.com/news/11215,202612063948580429.html",
-     "pubDate": "Sun, 06 Dec 2026 21:44:49 +0800",
-     "summary": "9月28日， 科森科技 （603626.SH）与惠州展固科技有限公司（以下简称“展固科技”）及其股东签署框架协议，拟以不超过5亿元取得其 53.26%股权 ；交易方案披露当日，上交所即下发问询函，公司于10月20日晚暂缓推进，并于11月20日公告正式终止收购。11月3日， 科森科技 公告披露收到江苏证监局警示函（10月19日出具），所涉事项为2023年股份转让信息披露不完整。截至12月3日收盘， 科森科技 股价报27.61元/股，总市值约153.20亿元，年内上涨31.85%，PB（LF）约7.40倍，PE（TTM）约-284倍（滚动归母净利润为负）；而前三季度公司实现营业收入17.43亿元、",
-     "source": "东方财富股票",
-     "zh": "科森科技收购展固科技暂缓：主业亏损叠加监管警示，53%估值收敛空间待验证"
-    },
-    {
      "title": "Schumer plans 2028 exit, opening contest for New York seat, Senate leadership",
      "link": "https://seekingalpha.com/news/4679783-schumer-plans-2028-exit-opening-contest-for-new-york-seat-senate-leadership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 08:31:42 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Schumer plans 2028 exit, opening contest for New York seat, Senate leadership"
-    },
-    {
-     "title": "“吸金”超百亿后 脑机接口拼什么？",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948578589.html",
-     "pubDate": "Sun, 06 Dec 2026 21:29:56 +0800",
-     "summary": "2026年被称为 脑机接口 “临床应用元年”。 这一年，首款植入式 脑机接口 医疗器械 获批上市并开出首张处方，赛道融资规模预估已突破百亿元，多家头部企业启动上市进程， 脑机接口 正加速从实验室走向临床和市场。 热度之下，“场景”仍然是行业的“终极命题”。严肃医疗是技术攻坚和资本投入最集中的方向，但周期长、兑现慢；消费级产品早已进入市场，数量最多，却良莠不齐；工业、军事等新场景也在起步。哪些场景能率先跑通商业闭环？不同场景的价值锚点又在哪里？ 从更长远看，脑机接口还被视作AI时代人机交互的关键桥梁，有专家将其比作AI时代的“文艺复兴”。但要走到那一步，行业仍需回答一个更根本的问题：如何真正读懂",
-     "source": "东方财富资讯",
-     "zh": "“吸金”超百亿后 脑机接口拼什么？"
     },
     {
      "title": "国家数据集团严正声明：有人假冒其开发 APP、网页，已举报",
@@ -2346,28 +2290,20 @@ window.INDUSTRY_DATA = {
      "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
     },
     {
+     "title": "The US Fed should hold its nerve on inflation",
+     "link": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 12:00:07 GMT",
+     "summary": "But rate-setters need to be increasingly wary of aggravating market ructions",
+     "source": "Financial Times",
+     "zh": "The US Fed should hold its nerve on inflation"
+    },
+    {
      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
      "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
      "pubDate": "Sun, 06 Dec 2026 12:00:00 GMT",
      "summary": "Earnings are due from Adobe and Broadcom this week.",
      "source": "MarketWatch",
      "zh": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth."
-    },
-    {
-     "title": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948564634.html",
-     "pubDate": "Sun, 06 Dec 2026 19:39:08 +0800",
-     "summary": "12月6日晚间，摩尔线程发布公告称，公司全功能GPU（图形处理器）产品MTT S5000，首次在单体智算集群层面实现2万卡批量交付。 这意味着，国产全功能GPU的规模化商用，正在加速迈向万卡级集群持续落地的新阶段。 截至12月4日收盘，摩尔线程股价报272.57元/股，总市值为1281亿元。 2万卡交付刷新单体纪录 在当前国产 AI芯片 的商业化进程中，能否在单一大型智算项目中实现稳定、足额的万卡级交付，是检验厂商工程化与量产能力的试金石。 摩尔线程公告称，此次项目由终端客户主导建设，通过OEM（原始设备制造商）及经销渠道向公司下达订单，累计对应MTT S5000产品数量达2万卡。 近期，摩尔",
-     "source": "东方财富资讯",
-     "zh": "摩尔线程全功能GPU产品首次在单体智算集群层面实现2万卡批量交付"
-    },
-    {
-     "title": "12月6日晚间沪深上市公司重大事项公告最新快递",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948564415.html",
-     "pubDate": "Sun, 06 Dec 2026 19:32:19 +0800",
-     "summary": "沪深两市多家上市公司12月6日晚间发布公司公告，以下为重要公告汇总。 【品大事】 北方稀土 ：甘肃 稀土 高性能低 钴 新型 稀土 贮氢粉NRL-NTH通过客户前期验证 据 北方稀土 消息，近日，甘肃 稀土 自主研发的高性能低 钴 新型稀土贮氢粉NRL-NTH成功完成客户前期验证，产品各项电化学指标均满足客户预期标准。 行云科技 ：目前已入库待交付的服务器超200台 行云科技 接受机构调研时表示，目前国内高端算力供给持续紧张，市场存在明显的供需错配，头部客户算力业务扩张提速。今年公司累计公告披露的算力相关订单规模已超过200亿元。今年下半年以来，公司订单稳步交付、陆续起租，并已经完成大客户多轮",
-     "source": "东方财富资讯",
-     "zh": "12月6日晚间沪深上市公司重大事项公告最新快递"
     },
     {
      "title": "MiniMax创始人闫俊杰：国内模型进步慢，首先是基础模型不够大",
@@ -2386,28 +2322,12 @@ window.INDUSTRY_DATA = {
      "zh": "Trump is running out of time in Iran as Democrats vow to defund his war"
     },
     {
-     "title": "A Wall Street flame-thrower learns the art of diplomacy",
-     "link": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 11:00:07 GMT",
-     "summary": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
-     "source": "Financial Times",
-     "zh": "A Wall Street flame-thrower learns the art of diplomacy"
-    },
-    {
      "title": "下周重磅日程：美联储加不加？加多少？",
      "link": "https://wallstreetcn.com/articles/3787359",
      "pubDate": "Sun, 06 Dec 2026 18:38:38 +0800",
      "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨款12月11日到期，两党谈判卡在伊朗军事行动条款，若未续期，12月12日起部分机构停摆，将打断12月非农与明年1月CPI的发布节奏。 最后是产业与黄仁勋。 下周一，美股将进入“23小时交易”的时代。美",
      "source": "华尔街见闻",
      "zh": "下周重磅日程：美联储加不加？加多少？"
-    },
-    {
-     "title": "法拉第未来收到纳斯达克摘牌决定 拟申请听证",
-     "link": "https://stock.eastmoney.com/news/11228,202612063948557165.html",
-     "pubDate": "Sun, 06 Dec 2026 18:31:40 +0800",
-     "summary": "法拉第未来 （NASDAQ:FFAI）宣布，公司已收到 纳斯达克 工作人员的认定函，被告知公司已不再满足 纳斯达克 上市规则第5550(a)(2)条的持续上市要求，该规则要求上市证券须维持每股最低买盘价不低于1美元。 法拉第未来 表示，公司计划及时向 纳斯达克 听证小组请求听证，对决定提出上诉，并采取其他积极的补救措施，以保持其持续上市地位。 11月30日， 法拉第未来 收到纳斯达克通知函，被告知其股票在10月15日至11月27日期间，连续30个交易日收盘买入价低于1美元，不符合纳斯达克持续上市要求。 值得注意的是，法拉第未来今年7月24日已经实施了150股合并为1股的反向拆股，因此此次不再享",
-     "source": "东方财富资讯",
-     "zh": "法拉第未来收到纳斯达克摘牌决定 拟申请听证"
     },
     {
      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
@@ -2418,20 +2338,100 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
     },
     {
-     "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
-     "link": "https://finance.eastmoney.com/news/1345,202612063948543770.html",
-     "pubDate": "Sun, 06 Dec 2026 18:15:28 +0800",
-     "summary": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问 11月27日，国务院常务会议指出，要依法强化资本市场全链条监管。2026年4月以来，中国证监会组织开展新一轮上市公司治理专项行动，目前已有半年多时间。近日，证监会有关部门负责人就专项行动半年来阶段性进展情况回答记者提问。 一、今年4月，证监会组织开展了新一轮上市公司治理专项行动，请问目前有哪些阶段性进展？ 答：11月27日，国务院常务会议指出，要通过深化改革增强资本市场高质量发展的内生动力，并强调要依法强化资本市场全链条监管。总的来看，上市公司是现代企业制度的率先践行者，但也有一些公司治理机制健全但形似而神不至。本次专项行动就是要通过",
-     "source": "东方财富资讯",
-     "zh": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问"
-    },
-    {
      "title": "新华社权威快报｜我国为重复使用火箭设立标准体系",
      "link": "http://www.eeo.com.cn/2026/1206/1115815.shtml",
      "pubDate": "Sun, 06 Dec 2026 18:13:12 +0800",
      "summary": "12月6日，国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》，旨在充分发挥标准化引领带动作用，推动我国重复使用运载火箭高质量发展和高水平安全。 据悉，这一标准体...",
      "source": "经济观察网",
      "zh": "新华社权威快报｜我国为重复使用火箭设立标准体系"
+    },
+    {
+     "title": "全球减重药迎来超级周期，中国企业已经抢占了产能高地",
+     "link": "https://wallstreetcn.com/articles/3787454",
+     "pubDate": "Sun, 06 Dec 2026 17:46:34 +0800",
+     "summary": "12月4日，据路透社报道，礼来（Eli Lilly）已正式在中国启动口服减重药orforglipron（美国商品名Foundayo）的商业化供应， 首批产品正分销至全国医院、药房及获批电商平台，成为首家在中国获批GLP-1类口服减重药的跨国药企。 在礼来加速切入全球第二大医药市场口服减重赛道的背景下，全球GLP-1行业正处于需求快速扩张与产能爬坡滞后的超级周期。 汇丰前海证券发表专题报告《GLP-1价值链剖析》指出， GLP-1类药物去年已经成为全球销售额最高的药物大类，预计未来三年供应或持续紧张。 与此同时，口服减重药放量将显著放大上游供应链需求，汇丰前海证券认为这将利好中国的合同生产商，预",
+     "source": "华尔街见闻",
+     "zh": "全球减重药迎来超级周期，中国企业已经抢占了产能高地"
+    },
+    {
+     "title": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注",
+     "link": "http://www.eeo.com.cn/2026/1206/1115739.shtml",
+     "pubDate": "Sun, 06 Dec 2026 17:26:15 +0800",
+     "summary": "本报讯 （记者毛艺融）市场波动中，投资者通过ETF加大对科创板的配置。本周（11月30日至12月3日），科创板ETF（交易型开放式指数基金）合计净流入123.36亿元，资金主要流向科创宽基和半导体材料设备领域。 其中，科创50ETF、科创100ETF分别净流入50.99亿元、11.83亿元，两者合计占科创板ETF本周净流入总额的一半以上。科创半导体材料设备ETF净流入58.16亿元，占比近五成。 今年11月11日，科创板ETF总规模首次突破40...",
+     "source": "经济观察网",
+     "zh": "科创板ETF本周净流入超120亿元 科创宽基和半导体材料设备受关注"
+    },
+    {
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Sun, 06 Dec 2026 16:52:08 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "2027见闻历，财经人的桌面必备“神历”"
+    },
+    {
+     "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
+     "link": "https://wallstreetcn.com/articles/3787451",
+     "pubDate": "Sun, 06 Dec 2026 15:58:08 +0800",
+     "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show）报告中指出，10年期美债实际利率升至2.9%，逼近历史上刺破资产泡沫的临界水平。 资金流向显示，债市与股市的分化正在加剧。过去三周投资级公司债遭遇2025年4月以来最大规模资金外流，货币市场基金单周",
+     "source": "华尔街见闻",
+     "zh": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛"
+    },
+    {
+     "title": "“后量子加密”紧迫度急升，这对网安行业机遇有多大？",
+     "link": "https://wallstreetcn.com/articles/3787450",
+     "pubDate": "Sun, 06 Dec 2026 15:13:36 +0800",
+     "summary": "AI在数学与算法领域的最新突破正大幅拉高市场对加密安全的紧迫感，推动“后量子加密”（PQC）快速跃升为企业IT支出的优先事项，网络安全行业正迎来新一轮软件与基础设施现代化升级周期 。 华尔街见闻提及 ，OpenAI和Anthropic罕见联手确认，双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。 追风交易台消息，12月4日，高盛Gabriela Borges团队研 报指出， 这将显著加速本已在蓄势的软件和基础设施现代化周期，网络安全支出预算自2020年以来首次出现实质性加速，具备高",
+     "source": "华尔街见闻",
+     "zh": "“后量子加密”紧迫度急升，这对网安行业机遇有多大？"
+    },
+    {
+     "title": "紧急“求助”贝森特，日本急了，市场紧盯“日元太上皇”",
+     "link": "https://wallstreetcn.com/articles/3787449",
+     "pubDate": "Sun, 06 Dec 2026 14:37:49 +0800",
+     "summary": "随着美元兑日元汇率在短短一周内急剧升破161关口，日本财务大臣片山皋月于周四紧急与美国财政部长贝森特举行线上会谈，外汇市场干预风险再度急剧升温 。 追风交易台消息，12月5日，野村外汇策略Yujiro Goto团队分析认为， 美方此次对日本财务省单方面入市干预持默许态度，但短期内美日再次启动联合干预面临较高门槛。 与此同时，日本国内关于高达70万亿日元防卫预算的拉锯战以及尚未明确的资金来源，正重新点燃市场对日本财政纪律的担忧，并持续压制日元与日本国债表现 。 研报指出，短期内日元预计将在160至162的区间内高位震荡，投资者需高度关注美日两国央行的政策路径及财政法案的落地情况。 急跌触发美日紧",
+     "source": "华尔街见闻",
+     "zh": "紧急“求助”贝森特，日本急了，市场紧盯“日元太上皇”"
+    },
+    {
+     "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+     "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+     "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
+     "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+     "source": "CNBC",
+     "zh": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk"
+    },
+    {
+     "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+     "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+     "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
+     "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+     "source": "CNBC",
+     "zh": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?"
+    },
+    {
+     "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+     "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 05:00:15 GMT",
+     "summary": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+     "source": "Financial Times",
+     "zh": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk"
+    },
+    {
+     "title": "The mighty dollar is back",
+     "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 05:00:07 GMT",
+     "summary": "AI boom and a reversal in US interest rate expectations drive sharp turnaround in the greenback",
+     "source": "Financial Times",
+     "zh": "The mighty dollar is back"
+    },
+    {
+     "title": "The concert that pitted a hardline cleric against Iran’s president",
+     "link": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 05:00:06 GMT",
+     "summary": "Dispute over whether to hold a classical music performance in the holy city of Mashhad highlights the challenges in keeping the population onside",
+     "source": "Financial Times",
+     "zh": "The concert that pitted a hardline cleric against Iran’s president"
     }
    ]
   },

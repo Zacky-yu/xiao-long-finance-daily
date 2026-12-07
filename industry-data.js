@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 13:31:54",
+ "generated_at": "2026/12/7 13:51:48",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+     "link": "https://www.qbitai.com/2026/12/515669.html",
+     "pubDate": "Mon, 07 Dec 2026 04:55:49 +0000",
+     "summary": "模型、数据、训练框架都开源了",
+     "source": "量子位",
+     "zh": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利"
+    },
     {
      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
      "link": "https://www.qbitai.com/2026/12/515661.html",
@@ -160,14 +168,6 @@ window.INDUSTRY_DATA = {
      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
      "source": "TechCrunch AI",
      "zh": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
-    },
-    {
-     "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
-     "link": "https://www.qbitai.com/2026/12/515577.html",
-     "pubDate": "Sat, 05 Dec 2026 16:56:54 +0000",
-     "summary": "",
-     "source": "量子位",
-     "zh": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”"
     },
     {
      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html",
+     "pubDate": "Sun, 06 Dec 2026 23:40:36 -0600",
+     "summary": "Crude oil prices ticked slightly higher at the start of the week, after a series of losses reflecting expectations of a continued rebound in exports from the Middle East. Fresh reports of attacks on tankers in and around the Strait of Hormuz supported prices, too. At the time of writing, Brent crude",
+     "source": "OilPrice",
+     "zh": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets"
+    },
+    {
      "title": "Modules: Good things in a small package",
      "link": "https://www.pv-magazine.com/2026/12/07/modules-good-things-in-a-small-package/",
      "pubDate": "Mon, 07 Dec 2026 05:00:00 +0000",
@@ -944,14 +952,6 @@ window.INDUSTRY_DATA = {
      "summary": "Gazprom expects to open a second pipeline route to China in January 2027, the same month the EU’s ban on Russian LNG takes full effect. On December 1, Gazprom officials announced that the 828-kilometer Belogorsk–Khabarovsk pipeline was 98.5% complete and connected at both ends. Once in service, it w",
      "source": "OilPrice",
      "zh": "Russia Nears a Second Gas Route to China as Europe Closes Its Market"
-    },
-    {
-     "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
-     "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
-     "pubDate": "Sat, 05 Dec 2026 16:00:00 -0600",
-     "summary": "The recently announced deal in which a U.S.-led consortium proposes to buy the international assets of Russia’s sanctioned oil giant Lukoil could yield over $3.5 billion for the United States if it goes through, The Associated Press reported this week, citing two senior government officials. The str",
-     "source": "OilPrice",
-     "zh": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal"
     },
     {
      "title": "‘Standalone PV is pretty much dead in Germany’",
@@ -1746,12 +1746,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "巴西独立站接了Pix，广告CPA反而涨了40%，是支付方式的问题吗？",
+     "link": "https://www.baijing.cn/question/639225",
+     "pubDate": "Mon, 07 Dec 2026 05:44:23 +0000",
+     "summary": "我们做拉美独立站，主推巴西市场，团队6个人，月投放预算大概1.2万美元，主要跑Meta和Google Shopping。上个月接入了Pix支付，本以为能提升转化，结果广告CPA从原来的8.5美元涨到12美元左右，涨了将近40%，订单量却没明显增加。已经试过调整受众和素材，也排查了Pix的支付回调，但数据还是没起色。现在卡在不知道是Pix的接入方式影响了转化追踪，还是巴西本地用户对Pix的信任度没起来。想直接问：在巴西市场，Pix接入后CPA反而上升，通常应该先查支付链路还是先调投放策略？",
+     "source": "白鲸出海",
+     "zh": "巴西独立站接了Pix，广告CPA反而涨了40%，是支付方式的问题吗？"
+    },
+    {
+     "title": "Dario Amodei proposes pacing AI development globally, with democracies introducing regulation while curbing chip exports and distillation to slow down China (Dario Amodei/@darioamodei)",
+     "link": "https://www.techmeme.com/261207/p3#a261207p3",
+     "pubDate": "Mon, 07 Dec 2026 00:40:00 -0500",
+     "summary": "Dario Amodei / @darioamodei : Dario Amodei proposes pacing AI development globally, with democracies introducing regulation while curbing chip exports and distillation to slow down China &nbsp; &mdash;&nbsp; To reiterate my views across both pacing letters: Anthropic should not unilaterally pause, a",
+     "source": "Techmeme",
+     "zh": "Dario Amodei proposes pacing AI development globally, with democracies introducing regulation while curbing chip exports and distillation to slow down China (Dario Amodei/@darioamodei)"
+    },
+    {
+     "title": "一个中国厨师之死，震动美国",
+     "link": "https://www.huxiu.com/article/4911467.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 13:38:02 +0800",
+     "summary": "本文来自微信公众号： 谷雨星球 ，作者：马里奥 大家好，我是马里奥，一名普通家长。 刚刚过去的周末，纽约布鲁克林大桥上人潮涌动，几万人跨越东河，浩浩荡荡，一路走到曼哈顿市政厅，为另一位普通的打工人爸爸发声。 他们有人抱着小孩，有人搀扶着老人，有人牵着狗，有人搀着老友，举着各式各样的标语，为一个生前名不见经传的中国厨师梁杰财先生而来。 当然，也为可能面临同样的命运的自己和家人而来。 我相信很多人都刷到了这条令人悲愤的消息—— 42岁的梁先生4年前来到美国，独身一身在美国赚钱，在中国还有75岁的老母亲、11岁的儿子，以及患有慢性疾病的妻子。 他目前在纽约一家粤菜餐厅当厨师。据家属分享，他每周工作6",
+     "source": "虎嗅",
+     "zh": "一个中国厨师之死，震动美国"
+    },
+    {
+     "title": "TikTok Shop 日本站直播选品，3人团队一周三播的排期该怎么定？",
+     "link": "https://www.baijing.cn/question/639224",
+     "pubDate": "Mon, 07 Dec 2026 05:35:24 +0000",
+     "summary": "我们做日本站 TikTok Shop 直播，团队一共3个人（1个主播、1个场控兼剪辑、1个选品兼客服），起量阶段，目前一周播3场、每场4小时，月投放预算大概8万日元。问题是选品和排期互相打架：上周测了12个SKU，只有2个转化率过1.5%，其余都在0.3%左右，但备货和脚本占掉了选品同事大半时间，直播复盘只能拖到第二天。已经试过提前一周定品、按转化率砍SKU，也试过把场控拉来帮忙选品，结果直播中控台响应慢、掉线补位跟不上。现在卡在人力就这么多，到底是先缩SKU数量保直播节奏，还是加播一场换更多测品机会？这个取舍你们怎么判断？",
+     "source": "白鲸出海",
+     "zh": "TikTok Shop 日本站直播选品，3人团队一周三播的排期该怎么定？"
+    },
+    {
+     "title": "Analysis: SoftBank&apos;s credit risk hits its highest level since 2009 as OpenAI&apos;s slowing revenue growth raises concerns about its ability to recoup big AI bets (Takahiko Hyuga/Bloomberg)",
+     "link": "https://www.techmeme.com/261207/p2#a261207p2",
+     "pubDate": "Mon, 07 Dec 2026 00:30:01 -0500",
+     "summary": "Takahiko Hyuga / Bloomberg : Analysis: SoftBank's credit risk hits its highest level since 2009 as OpenAI's slowing revenue growth raises concerns about its ability to recoup big AI bets &nbsp; &mdash;&nbsp; SoftBank Group Corp.'s credit risk has surged to its highest level since 2009 as slowing rev",
+     "source": "Techmeme",
+     "zh": "Analysis: SoftBank&apos;s credit risk hits its highest level since 2009 as OpenAI&apos;s slowing revenue growth raises concerns about its ability to recoup big AI bets (Takahiko Hyuga/Bloomberg)"
+    },
+    {
      "title": "航嘉推出高能 G140 屏显桌面充电站：4C+2A+4AC，499 元",
      "link": "https://www.ithome.com/1/037/944.htm",
      "pubDate": "Mon, 07 Dec 2026 05:28:25 GMT",
      "summary": "IT之家 12 月 7 日消息，航嘉现已在京东上架高能 G140 屏显桌面充电站，该产品采用 4C+2A+4AC 设计，定价为 499 元。 京东 航嘉高能 G140 桌面充电站 499 元 直达链接 该机采用深灰配色，正面配备一块 2.26 英寸倾斜式 TFT 彩屏，下方为 4 个 USB-C 接口（2 个 140W 和 2 个 120W）、顶部带有旋钮与两组 AC 插座。背面为两组 AC 插座，侧面为 2 个 USB-A 22.5W 接口，支持 UFCS、QC2.0、PD3.2、PPS、QC5、DCP、Apple 2.4A 等协议。 IT之家附参数：",
      "source": "IT之家",
      "zh": "航嘉推出高能 G140 屏显桌面充电站：4C+2A+4AC，499 元"
+    },
+    {
+     "title": "李想拨慢理想汽车换代时钟，蔚来小鹏比亚迪们要不要跟？",
+     "link": "https://www.tmtpost.com/8231160.html",
+     "pubDate": "Mon, 07 Dec 2026 13:27:30 +0800",
+     "summary": "脱离成本曲线的提速，终究是动摇了规模经济的根基",
+     "source": "钛媒体",
+     "zh": "李想拨慢理想汽车换代时钟，蔚来小鹏比亚迪们要不要跟？"
     },
     {
      "title": "加拿大独立站刚起量，GST/HST注册门槛和平台代扣新规到底怎么算？",
@@ -1762,6 +1810,22 @@ window.INDUSTRY_DATA = {
      "zh": "加拿大独立站刚起量，GST/HST注册门槛和平台代扣新规到底怎么算？"
     },
     {
+     "title": "金融时差消失了，一觉醒来美股已开盘",
+     "link": "https://www.tmtpost.com/8231133.html",
+     "pubDate": "Mon, 07 Dec 2026 13:25:03 +0800",
+     "summary": "美股延长至23小时：谁受益，谁被卷？",
+     "source": "钛媒体",
+     "zh": "金融时差消失了，一觉醒来美股已开盘"
+    },
+    {
+     "title": "PICO赢下苹果，但字节硬件又一次放了空枪",
+     "link": "https://www.tmtpost.com/8231126.html",
+     "pubDate": "Mon, 07 Dec 2026 13:25:02 +0800",
+     "summary": "万元PICO，能否撑起字节的硬件梦？",
+     "source": "钛媒体",
+     "zh": "PICO赢下苹果，但字节硬件又一次放了空枪"
+    },
+    {
      "title": "中国商飞：未来 20 年中国客机机队规模将达到 10306 架，中国有望成为全球最大的单一航空运输市场",
      "link": "https://www.ithome.com/1/037/943.htm",
      "pubDate": "Mon, 07 Dec 2026 05:22:58 GMT",
@@ -1770,12 +1834,44 @@ window.INDUSTRY_DATA = {
      "zh": "中国商飞：未来 20 年中国客机机队规模将达到 10306 架，中国有望成为全球最大的单一航空运输市场"
     },
     {
+     "title": "内存涨价下，小米先拿低价机开刀",
+     "link": "https://www.huxiu.com/article/4911459.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 13:20:38 +0800",
+     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 12月7日，小米18标准版定档12月10日。卢伟冰在预热长文里同时放下两句话：一句是“标准版Pro”，一句是“手机价格接下来还会继续上涨”。前者谈配置，后者预告价格，看似都是新机营销，实则暴露了小米此刻最重要的经营变化。（信源：卢伟冰12月7日社交平台发文、小米手机官方定档信息） 我的判断是，存储涨价对小米最深的影响，不是把同款手机卖贵几百元，而是让它加快放弃“用低价机换规模”的旧算法。所谓“标准版Pro”，首先是产品组合保收入、保毛利的办法，其次才是配置升级。 少卖近三成，收入却几乎没动 小米2026年三季度财报有一组近乎拧巴的数据：手机出货30",
+     "source": "虎嗅",
+     "zh": "内存涨价下，小米先拿低价机开刀"
+    },
+    {
      "title": "南非约翰内斯堡清关平均要等 11 天，中小团队该怎么排补货节奏？",
      "link": "https://www.baijing.cn/question/639222",
      "pubDate": "Mon, 07 Dec 2026 05:19:00 +0000",
      "summary": "我们做消费电子配件，主站是 Takealot 加自有独立站，南非市场刚起量，月销约 40 万兰特。团队一共 5 个人，其中只有 1 个兼职物流，平时还要兼客服和上架。最近两批货走德班港清关，一批卡了 11 天、一批卡了 14 天，导致 Takealot 上两个爆款断货，断货期间排名掉得很明显。已经试过换清关行、提前准备商业发票和原产地证，也试过把部分 SKU 改走空运，但空运成本吃掉了大半毛利，人手也跟不上逐票盯。现在卡在：到底该按清关最差时效备安全库存，还是压缩 SKU 只保几个爆款？5 人团队怎么排补货节奏才不至于既压资金又断货？",
      "source": "白鲸出海",
      "zh": "南非约翰内斯堡清关平均要等 11 天，中小团队该怎么排补货节奏？"
+    },
+    {
+     "title": "重构还是消亡，传统商超生存全景研判",
+     "link": "https://www.tmtpost.com/8231091.html",
+     "pubDate": "Mon, 07 Dec 2026 13:18:46 +0800",
+     "summary": "同样的传统商超基因，有的持续失血，有的依然业绩优良。",
+     "source": "钛媒体",
+     "zh": "重构还是消亡，传统商超生存全景研判"
+    },
+    {
+     "title": "新一代机器人走进了果园",
+     "link": "https://www.tmtpost.com/8231053.html",
+     "pubDate": "Mon, 07 Dec 2026 13:16:12 +0800",
+     "summary": "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。",
+     "source": "钛媒体",
+     "zh": "新一代机器人走进了果园"
+    },
+    {
+     "title": "拆解霸王茶姬最新财报：单店为王，海外破局",
+     "link": "https://www.tmtpost.com/8231090.html",
+     "pubDate": "Mon, 07 Dec 2026 13:16:10 +0800",
+     "summary": "奶茶店开张的那几天，生意靠的是客户尝鲜。 但卖到第二年，附近的人还愿意再来点一杯，这家店才算在商圈站稳。 霸王茶姬三季报里，最提气的消息就来自开了一年多的老店。",
+     "source": "钛媒体",
+     "zh": "拆解霸王茶姬最新财报：单店为王，海外破局"
     },
     {
      "title": "中国商飞 2026 珠海航展再拿多个飞机大单：包含上百架 C919，以及 C909、C919 高原型等",
@@ -1816,38 +1912,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 7 日消息，据外媒 Tech4Gamers 报道，Square Enix 计划在即将举行的 TGA 2026 颁奖典礼上正式公布《最终幻想 17》，本作预计于 2028 年发售。 据爆料，本作将采用一名女性角色作为主角，她以细剑为武器，能够使用风属性能力，战斗风格主打高速与灵活。Square Enix 似乎有意将其打造成《最终幻想》系列新的代表性角色。 战斗系统方面，本作将在《最终幻想 16》的动作战斗基础上进一步拓展，延续类似《鬼泣》的战斗风格，同时引入可操控的队伍成员，支持玩家在战斗中即时切换角色。此外，游戏还将融入类似《最终幻想 7 重制版》的 ATB 战术系统，玩家",
      "source": "IT之家",
      "zh": "消息称 Square Enix 计划在 TGA 2026 颁奖典礼公布新作《最终幻想 17》，游戏将于 2028 年发售"
-    },
-    {
-     "title": "A股治理换尺子：过去数文件，现在数钱",
-     "link": "https://www.tmtpost.com/8230951.html",
-     "pubDate": "Mon, 07 Dec 2026 13:00:59 +0800",
-     "summary": "一家公司欠着上市公司的钱不还，制度再完善也是纸面；钱回到公司账上，治理才落了地。",
-     "source": "钛媒体",
-     "zh": "A股治理换尺子：过去数文件，现在数钱"
-    },
-    {
-     "title": "三星电机硬刚苹果压价，果链真的不香了吗？",
-     "link": "https://www.tmtpost.com/8231209.html",
-     "pubDate": "Mon, 07 Dec 2026 13:00:57 +0800",
-     "summary": "几分钱的电容，苹果这次没能压下价",
-     "source": "钛媒体",
-     "zh": "三星电机硬刚苹果压价，果链真的不香了吗？"
-    },
-    {
-     "title": "特斯拉股东大会隐藏信息：年营收2万亿、9千万台Optimus，马斯克惊人的野心",
-     "link": "https://www.tmtpost.com/8230868.html",
-     "pubDate": "Mon, 07 Dec 2026 13:00:56 +0800",
-     "summary": "拆解特斯拉2026股东大会",
-     "source": "钛媒体",
-     "zh": "特斯拉股东大会隐藏信息：年营收2万亿、9千万台Optimus，马斯克惊人的野心"
-    },
-    {
-     "title": "AI办公：当人人都能交出80分的成果，80分就不再值钱了",
-     "link": "https://www.tmtpost.com/8230891.html",
-     "pubDate": "Mon, 07 Dec 2026 13:00:53 +0800",
-     "summary": "人类投入数以千亿计的美元建设AI基础设施，理应有一个比制造更多PPT更宏大的目标。",
-     "source": "钛媒体",
-     "zh": "AI办公：当人人都能交出80分的成果，80分就不再值钱了"
     },
     {
      "title": "世界第一跨钢拱桥：凤来大溪河特大桥主体完工，310 米高空完成毫米级“握手”",
@@ -1898,6 +1962,14 @@ window.INDUSTRY_DATA = {
      "zh": "社交媒体正在改变儿童的大脑吗？"
     },
     {
+     "title": "长三角多地刷新 12 月最高气温纪录",
+     "link": "https://www.solidot.org/story?sid=86092",
+     "pubDate": "Mon, 07 Dec 2026 12:43:01 +0800",
+     "summary": "长三角多地上周末接连刷新 12 月最高气温纪录，其中浙江多地气温突破 30 摄氏度。浙江上周六（12 月 5 日）共有 40 个县（市、区）创下当地 12 月最高气温纪录，其中安吉以 30 摄氏度打破全省 12 月最高气温纪录；这一纪录仅维持一天，就被周日录得 31.7 摄氏度的松阳刷新。杭州上周六以 27.1 摄氏度的气温打破尘封 58 年的 12 月最高气温纪录，周日中午主城区气温进一步攀升至 30.7 摄氏度。上海徐家汇气象站周日也录得 26.7 摄氏度的最高气温，打破前一天刚创下的 25.2 摄氏度纪录，成为该站有气象记录以来 12 月气温最高的一天。此前 12 月的上海最高气温极值为",
+     "source": "Solidot",
+     "zh": "长三角多地刷新 12 月最高气温纪录"
+    },
+    {
      "title": "智能体国家：当国家成为一套操作系统",
      "link": "https://www.huxiu.com/article/4911456.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 12:42:57 +0800",
@@ -1912,78 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Patrick Hatzis / FreightWaves : Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M &nbsp; &mdash;&nbsp; Augment, a San Francisco-based startup developing AI agents for freight and wholesale dis",
      "source": "Techmeme",
      "zh": "Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M (Patrick Hatzis/FreightWaves)"
-    },
-    {
-     "title": "纽约地铁上，有人回不了家",
-     "link": "https://www.huxiu.com/article/4911440.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 12:35:23 +0800",
-     "summary": "本文来自微信公众号： 行走无声 ，作者：大隐山客，题图来自：视觉中国 在纽约，疯子很多。地铁上，尤甚。 （作者@SAVENYC，配文：I wish this were a real New Yorker cover，重绘了2017年的纽约客封面，讽刺媒体对此事件不报道不关注不中立。） 初到纽约时，和朋友出门乘地铁，每个人都要跟我介绍一遍在纽约乘坐地铁的 SOP （标准化流程） 。 为什么我说它是标准化流程？因为从在纽约待了近十年的，到刚来一两年的朋友，都带着这样的&ldquo;生存技巧&rdquo;，而这些技巧的背后，都是事例、意外、事故、伤害，以及死亡。 在纽约乘坐地铁时的标准流程如下： 等",
-     "source": "虎嗅",
-     "zh": "纽约地铁上，有人回不了家"
-    },
-    {
-     "title": "Mercado Libre 墨西哥站入驻后，西语素材点击率只有英文版一半怎么办？",
-     "link": "https://www.baijing.cn/question/639219",
-     "pubDate": "Mon, 07 Dec 2026 04:32:38 +0000",
-     "summary": "刚入驻墨西哥站两周，做的是手机配件，团队5个人，目前月预算约3万比索投Mercado Ads。同一款磁吸充电宝，英文版素材点击率1.8%，换成西语翻译版后掉到0.9%，本地化图片里用墨西哥城场景反而比纯白底图转化低。已经试过找本地译者改文案、换模特肤色和节日元素，卡在不知道是文案语气问题还是主图风格不符合本地审美。想确认墨西哥站素材本地化到底该优先改哪一层，判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "Mercado Libre 墨西哥站入驻后，西语素材点击率只有英文版一半怎么办？"
-    },
-    {
-     "title": "美股启动23/5交易：7小时加时，多大程度影响流动性厚度",
-     "link": "https://www.tmtpost.com/8231245.html",
-     "pubDate": "Mon, 07 Dec 2026 12:32:08 +0800",
-     "summary": "对A股的传导影响不宜高估。",
-     "source": "钛媒体",
-     "zh": "美股启动23/5交易：7小时加时，多大程度影响流动性厚度"
-    },
-    {
-     "title": "代码变快之后，交付仍在原地",
-     "link": "https://www.tmtpost.com/8231263.html",
-     "pubDate": "Mon, 07 Dec 2026 12:30:58 +0800",
-     "summary": "AI Coding的瓶颈，正在从生成能力转向工程能力。",
-     "source": "钛媒体",
-     "zh": "代码变快之后，交付仍在原地"
-    },
-    {
-     "title": "再造一个“新深圳”，什么信号？",
-     "link": "https://www.huxiu.com/article/4911454.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 12:25:17 +0800",
-     "summary": "本文来自微信公众号： 国民经略 ，作者：凯风 “下一个深圳”，突然火了。 01 这些国家，都想再造一个“新深圳”。 近日，印尼总统表示，希望利用中国的技术等，在印尼爪哇岛建设“新的深圳”。 爪哇岛是印尼最大的本岛，雅加达、万隆位居于此，新兴制造业也多数布局在此。 不只是印尼，就在APEC会议落幕几天后，越南同意在庆和省设立云峰特别经济区，打造新的增长极。 作为2027年APEC的主办国，越南正以“革新开放”推动经济增长，试图复制深圳乃至中国经济崛起的奇迹。 这让人想起APEC会议期间，“想要一个深圳”在全球网络不胫而走，众多新兴城市纷纷以“下一个深圳”自诩。 事实上，早在近10年前，“下一个深",
-     "source": "虎嗅",
-     "zh": "再造一个“新深圳”，什么信号？"
-    },
-    {
-     "title": "OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT&apos;s Dots agent in everyday life (Lee Jae-eun/CHOSUNBIZ)",
-     "link": "https://www.techmeme.com/261206/p20#a261206p20",
-     "pubDate": "Sun, 06 Dec 2026 23:25:06 -0500",
-     "summary": "Lee Jae-eun / CHOSUNBIZ : OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT's Dots agent in everyday life &nbsp; &mdash;&nbsp; OpenAI showcases Dots AI agent for everyday tasks at Seoul pop-up&nbsp; &mdash;&nbsp; OpenAI sai",
-     "source": "Techmeme",
-     "zh": "OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT&apos;s Dots agent in everyday life (Lee Jae-eun/CHOSUNBIZ)"
-    },
-    {
-     "title": "Vibe coding startup Anything says it is winding down its AI-powered app builder by January 4; Anything had raised funding at a $100M valuation in September 2025 (Jagmeet Singh/TechCrunch)",
-     "link": "https://www.techmeme.com/261206/p19#a261206p19",
-     "pubDate": "Sun, 06 Dec 2026 23:10:06 -0500",
-     "summary": "Jagmeet Singh / TechCrunch : Vibe coding startup Anything says it is winding down its AI-powered app builder by January 4; Anything had raised funding at a $100M valuation in September 2025 &nbsp; &mdash;&nbsp; Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app ",
-     "source": "Techmeme",
-     "zh": "Vibe coding startup Anything says it is winding down its AI-powered app builder by January 4; Anything had raised funding at a $100M valuation in September 2025 (Jagmeet Singh/TechCrunch)"
-    },
-    {
-     "title": "AI 写作工具在德国转化率只有法国的一半，是素材本地化没做到位吗？",
-     "link": "https://www.baijing.cn/question/639218",
-     "pubDate": "Mon, 07 Dec 2026 03:59:05 +0000",
-     "summary": "我们做 AI 写作助手，欧洲起量中，团队 12 人，主投德国、法国、西班牙，月投放预算约 3 万欧元，素材是英文直译成德法西三语。同样一套 AI 生成文案的演示视频，法国 CPI 0.9 欧、注册转化 11%，德国 CPI 1.6 欧、转化只有 5%，西班牙居中。德国用户评论区反复提到数据用途和训练授权，我们已经在落地页加了 GDPR 说明和删除入口，也换过两版强调效率的素材，德国转化没动。现在卡在不确定该改素材诉求本身，还是先补本地信任背书。想直接问：德国市场这类 AI 工具素材，第一屏到底该先讲效率还是先讲数据可控？",
-     "source": "白鲸出海",
-     "zh": "AI 写作工具在德国转化率只有法国的一半，是素材本地化没做到位吗？"
-    },
-    {
-     "title": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired",
-     "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
-     "pubDate": "Mon, 07 Dec 2026 03:57:18 +0000",
-     "summary": "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246 Comments URL: https://news.ycombinator.com/item?id=50790856 Points: 63 # Comments: 13",
-     "source": "Hacker News",
-     "zh": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired"
     }
    ]
   },
@@ -2242,6 +2242,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "CEL-SCI prices $3.85M public offering at $1.00 per share",
+     "link": "https://seekingalpha.com/news/4679820-cel-sci-prices-385m-public-offering-at-100-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 00:47:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "CEL-SCI prices $3.85M public offering at $1.00 per share"
+    },
+    {
+     "title": "Wall Street begins 23-hour trading",
+     "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+     "pubDate": "Mon, 07 Dec 2026 05:44:12 GMT",
+     "summary": "Start of US stock exchange activity moves up to Asia morning",
+     "source": "Financial Times",
+     "zh": "Wall Street begins 23-hour trading"
+    },
+    {
      "title": "Google, Mozilla move away from P-256 encryption after NSA warning",
      "link": "https://seekingalpha.com/news/4679818-google-mozilla-move-away-from-p-256-encryption-after-nsa-warning?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 00:23:30 -0500",
@@ -2306,14 +2322,6 @@ window.INDUSTRY_DATA = {
      "zh": "CenterPoint boosts dividend by 4.2% to $0.25 a share"
     },
     {
-     "title": "Wall Street begins 23-hour trading",
-     "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
-     "pubDate": "Mon, 07 Dec 2026 04:46:51 GMT",
-     "summary": "Start of US stock exchange activity moves up to Asia morning",
-     "source": "Financial Times",
-     "zh": "Wall Street begins 23-hour trading"
-    },
-    {
      "title": "蔚来冲刺2026全年盈利目标，李斌称明年将是“关键之年”",
      "link": "http://www.eeo.com.cn/2026/1207/1116210.shtml",
      "pubDate": "Mon, 07 Dec 2026 12:45:04 +0800",
@@ -2346,6 +2354,22 @@ window.INDUSTRY_DATA = {
      "zh": "Altman：数学模型将攻破现有加密体系，我已经看不清2029年以后的样子，需对AI的智能设一个上限"
     },
     {
+     "title": "300741，开盘3分钟涨停！商业航天投资热度高涨 机构密集调研概念股揭晓",
+     "link": "https://finance.eastmoney.com/news/1344,202612073948793192.html",
+     "pubDate": "Mon, 07 Dec 2026 12:19:30 +0800",
+     "summary": "多重因素助推下， 商业航天 正迎来从政策驱动转向市场驱动的关键拐点。 今日（12月7日）早盘，A股消费类板块大幅走强， 酒店餐饮 、日用化工、 食品饮料 、旅游、商业连锁、 家居用品 等指数涨幅领先。 食品饮料 行业中， 华宝股份 （300741 ）早盘大幅高开，开盘3分钟即“20cm”涨停。 公开资料显示， 华宝股份 主要从事香精与配料的研发、生产、销售及服务，旗下拥有“华宝”“孔雀”“奕方”“嘉萃”“嘉品嘉味”“喜登”“澳华达”“琥珀”等一系列知名品牌。2026年前三季度，公司实现净利润1.84亿元，同比增长139.45%。 涨幅靠前的 食品饮料 股还有 贝因美 、 保龄宝 、 南方乳业 ",
+     "source": "东方财富资讯",
+     "zh": "300741，开盘3分钟涨停！商业航天投资热度高涨 机构密集调研概念股揭晓"
+    },
+    {
+     "title": "公募增配+边际反转？大消费集体走强 融资客最新抢筹股曝光",
+     "link": "https://finance.eastmoney.com/news/11139,202612073948787725.html",
+     "pubDate": "Mon, 07 Dec 2026 12:09:37 +0800",
+     "summary": "大消费板块12月7日早盘表现强势，其中食品添加剂与配料方向的 华宝股份 强势封死20%涨停 ；预调酒与 啤酒 板块表现抢眼， 百润股份 涨停， 重庆啤酒 、 燕京啤酒 等拉升；黄酒板块同样强势， 会稽山 涨停， 古越龙山 跟涨。此外， 涪陵榨菜 、 伊利股份 、 中炬高新 等龙头也集体走高。 年底旺季+成本红利 在市场人士看来，近期大消费的走强，核心在于“年底旺季预期”与“成本红利兑现”的共振。 临近春节备货期， 休闲食品 、乳制品及调味品等必选消费需求刚性凸显， 啤酒 也迎来消费场景的恢复；同时，今年以来大豆、包材、大麦等上游原材料价格处于低位，直接推动了相关企业的毛利率修复。相比于高端 白",
+     "source": "东方财富资讯",
+     "zh": "公募增配+边际反转？大消费集体走强 融资客最新抢筹股曝光"
+    },
+    {
      "title": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%",
      "link": "https://wallstreetcn.com/articles/3787471",
      "pubDate": "Mon, 07 Dec 2026 12:09:32 +0800",
@@ -2354,12 +2378,20 @@ window.INDUSTRY_DATA = {
      "zh": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%"
     },
     {
-     "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
-     "link": "http://www.eeo.com.cn/2026/1207/1116135.shtml",
-     "pubDate": "Mon, 07 Dec 2026 11:57:32 +0800",
-     "summary": "日前，教育部印发《关于做好2027届全国普通高校毕业生就业工作的通知》，全力做好2027届高校毕业生就业工作。",
-     "source": "经济观察网",
-     "zh": "教育部部署做好2027届全国普通高校毕业生就业工作"
+     "title": "黄金多重利好催化！瑞银维持明年5000美元目标(附股)",
+     "link": "https://finance.eastmoney.com/news/11139,202612073948787289.html",
+     "pubDate": "Mon, 07 Dec 2026 12:08:28 +0800",
+     "summary": "周一 黄金概念 大涨，截至午间收盘， 晓程科技 涨超5%， 赤峰黄金 、 招金黄金 、 山金国际 等涨超4%。 消息方面，美国于上周五公布的11月非农就业报告显著不及市场预期，彻底扭转了 贵金属 市场此前因利率担忧而承压的局面。现货 黄金 盘中上演剧烈“深V”反转，在日内跌幅一度扩大至2.5%后迅速拉升逾100美元，最终收涨1.65%，报3794.61美元/盎司；至此， 现货 黄金 上周累计上涨3.85% ，成功实现周线两连阳。 除了宏观数据催化，技术安全层面的突发事件也加速了上周的跨资产轮动。上周，美国国家安全局NSA发布“立即转向后量子加密”的紧急指令，引发投资者对加密资产底层安全性的集中",
+     "source": "东方财富资讯",
+     "zh": "黄金多重利好催化！瑞银维持明年5000美元目标(附股)"
+    },
+    {
+     "title": "盘中直线涨停！黄金赛道集体异动！",
+     "link": "https://finance.eastmoney.com/news/1344,202612073948785031.html",
+     "pubDate": "Mon, 07 Dec 2026 11:56:41 +0800",
+     "summary": "过去几个交易日， 黄金 短期迎来了反弹行情。 COMEX 黄金 价格一度从3500美元每盎司以下反弹至3800美元每盎司附近，连续收复了3500美元、3600美元和3700美元几个重要关口。市场信心也有所恢复，不少分析师认为， 黄金 的短期低点已经过去。 12月7日早盘，A股黄金板块周一迎来集体大涨， 株冶集团 盘中直线涨停。截至午间收盘， 晓程科技 大涨5.42%， 赤峰黄金 涨4.99%， 招金黄金 涨4.68%。黄金ETF前海开源领涨3.42%，金ETF南方涨3.41%，金ETF嘉实涨3.4%。 消息面上，美国非农数据疲软，导致市场对美联储加息的预期降温，从而降低了明年美联储加息的预期。",
+     "source": "东方财富资讯",
+     "zh": "盘中直线涨停！黄金赛道集体异动！"
     },
     {
      "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
@@ -2370,12 +2402,20 @@ window.INDUSTRY_DATA = {
      "zh": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says"
     },
     {
-     "title": "农业农村部召开“十五五”渔业高质量发展推进视频会",
-     "link": "http://www.eeo.com.cn/2026/1207/1116080.shtml",
-     "pubDate": "Mon, 07 Dec 2026 11:27:25 +0800",
-     "summary": "会议强调，加快推进水产养殖业转型升级，构建安全规范可持续的近海捕捞业，打造安全规范负责任的远洋渔业，提升渔业资源高水平保护能力，推进渔业科技创新和产业创新融合，建设高效能的渔业信息体系，推动渔业产业向新向优向好发展。",
-     "source": "经济观察网",
-     "zh": "农业农村部召开“十五五”渔业高质量发展推进视频会"
+     "title": "美国安全局据悉将限制AI密码学 比特币周一反弹至47000美元",
+     "link": "https://finance.eastmoney.com/news/1352,202612073948778316.html",
+     "pubDate": "Mon, 07 Dec 2026 11:39:23 +0800",
+     "summary": "OpenAI和 Anthropic 在上周六发布了一份罕见的联合声明，称 人工智能 可能攻击传统互联网密码学中的数字弱点，这进一步加剧了市场对加密资产和技术的担忧。 比特币在上周六一度下挫至 41200美元 附近，过去24小时内跌幅超过20%。但该资产在周一出现反弹，目前价格回升至近 47000美元 左右，日内上涨1.27%。 分析师表示，加密货币在上周跌至有史以来最严重的超卖水平后，有望出现短期反弹，但波动性以及 人工智能 驱动的加密风险带来的阴影可能会抑制其涨幅，使其难以反弹至6万美元。 交易公司Miller Tabak + Co.首席市场策略师Matthew Maley在上周日的一份报告",
+     "source": "东方财富资讯",
+     "zh": "美国安全局据悉将限制AI密码学 比特币周一反弹至47000美元"
+    },
+    {
+     "title": "创业板指下跌1.53% 两市半日缩量超3300亿 化妆品、贵金属走强",
+     "link": "https://finance.eastmoney.com/news/1345,202612073948774794.html",
+     "pubDate": "Mon, 07 Dec 2026 11:30:01 +0800",
+     "summary": "A股三大指数缩量下跌，创业板指跌逾1.5%。盘面上， 化妆品 、 贵金属 、 酒店餐饮 、非 白酒 、 美容护理 、 调味品概念 涨幅居前， 光刻机 、 民爆概念 、 航天航空 、 地面兵装、 3D摄像头 、 元件 表现不佳，领跌市场。 截至午间收盘，沪指下跌0.46%，报3601.98点；深成指下跌0.52%，报10644.95点；创业板指下跌1.53%，报2318.08点；科创50指数下跌0.62%，报1352.65点；北证50指数下跌2.66%，报807.04点。全市场上涨个股有1746家，下跌个股有3666家，50只股涨停。两市半日合计成交9628亿。 今日要闻 政策底已明确 情绪与资",
+     "source": "东方财富资讯",
+     "zh": "创业板指下跌1.53% 两市半日缩量超3300亿 化妆品、贵金属走强"
     },
     {
      "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
@@ -2384,14 +2424,6 @@ window.INDUSTRY_DATA = {
      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
      "source": "CNBC",
      "zh": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead"
-    },
-    {
-     "title": "袁记食品正式在港交所上市，盘中一度涨4.17%",
-     "link": "http://www.eeo.com.cn/2026/1207/1116064.shtml",
-     "pubDate": "Mon, 07 Dec 2026 11:13:34 +0800",
-     "summary": "本文来源：时代财经 时代财经讯，12月7日，袁记食品（03364.HK）正式在港交所上市，开盘报25.26港元/股，随后股价持续飘红，截至发稿时，最高涨至25.50港元/股，较发行价24.48港元/股上涨4.17%。 袁记食品是2026年港股首家完成IPO的餐饮企业，此次全球发售1631.23万股H股，募资总额将近4亿港元，所得款项净额约3.31亿港元。其中，香港公开发售163.13万股股份，获约22.56倍认购。 袁记食品旗下拥有餐饮品牌“...",
-     "source": "经济观察网",
-     "zh": "袁记食品正式在港交所上市，盘中一度涨4.17%"
     },
     {
      "title": "大摩：M4比M3提价60%但仍有竞争力，维持增持MiniMax、目标价300港元",
@@ -2434,14 +2466,6 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
     },
     {
-     "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-     "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 02:37:00 GMT",
-     "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
-     "source": "MarketWatch",
-     "zh": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip"
-    },
-    {
      "title": "Bitcoin security fears spur push for cryptographic overhaul",
      "link": "https://seekingalpha.com/news/4679813-bitcoin-security-fears-spur-push-for-cryptographic-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 21:31:34 -0500",
@@ -2450,36 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "Bitcoin security fears spur push for cryptographic overhaul"
     },
     {
-     "title": "Taiwan shares slide as Nvidia shipment review deepens AI concerns",
-     "link": "https://seekingalpha.com/news/4679812-taiwan-shares-slide-as-nvidia-shipment-review-deepens-ai-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 21:25:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Taiwan shares slide as Nvidia shipment review deepens AI concerns"
-    },
-    {
      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
      "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
      "pubDate": "Mon, 07 Dec 2026 02:20:00 GMT",
      "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
      "source": "CNBC",
      "zh": "Musk says SpaceX shares could reach Trump Accounts within a week"
-    },
-    {
-     "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-     "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-     "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
-     "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
-     "source": "CNBC",
-     "zh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’"
-    },
-    {
-     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
-     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     }
    ]
   },

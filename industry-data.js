@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 14:12:21",
+ "generated_at": "2026/12/7 14:32:03",
  "recent_days": 7,
  "industries": [
   {
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "2026 Guangzhou Auto Show wraps up, next edition set for November 19-28, 2027",
+     "link": "https://cnevpost.com/2026/12/07/2026-guangzhou-auto-show-wraps-up-next-nov-19-28-2027/",
+     "pubDate": "Mon, 07 Dec 2026 06:14:01 +0000",
+     "summary": "The 2026 Guangzhou Auto Show drew 856,000 visits and showcased 1,106 vehicles, with NEVs accounting for 63.9%. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "2026 Guangzhou Auto Show wraps up, next edition set for November 19-28, 2027"
+    },
+    {
      "title": "Tesla's Giga Shanghai rolls off 5 millionth vehicle, adding 1 million units in a year",
      "link": "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle/",
      "pubDate": "Mon, 07 Dec 2026 04:45:22 +0000",
@@ -776,14 +784,6 @@ window.INDUSTRY_DATA = {
      "summary": "BYD is expanding its Brazil plant, with annual production capacity set to increase to 300,000 units in the second phase and potentially reach 600,000 units in the third phase. For details, please visit CnEVPost (cnev.co).",
      "source": "CnEVPost",
      "zh": "BYD's Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units"
-    },
-    {
-     "title": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out",
-     "link": "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/",
-     "pubDate": "Fri, 04 Dec 2026 10:19:19 +0000",
-     "summary": "Tesla has removed the EAP package purchase option from its China website and specified for the first time an estimated timeframe for FSD activation preparations. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out"
     },
     {
      "title": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
@@ -1746,6 +1746,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Israel-based Mint Security, which monitors and secures AI agents across corporate systems, emerges from stealth with a $27M Series A round led by Accel and Dell (Sophie Shulman/CTech)",
+     "link": "https://www.techmeme.com/261207/p6#a261207p6",
+     "pubDate": "Mon, 07 Dec 2026 01:25:00 -0500",
+     "summary": "Sophie Shulman / CTech : Israel-based Mint Security, which monitors and secures AI agents across corporate systems, emerges from stealth with a $27M Series A round led by Accel and Dell &nbsp; &mdash;&nbsp; Mint Security, founded by two Talpiot graduates, is emerging from stealth with a platform des",
+     "source": "Techmeme",
+     "zh": "Israel-based Mint Security, which monitors and secures AI agents across corporate systems, emerges from stealth with a $27M Series A round led by Accel and Dell (Sophie Shulman/CTech)"
+    },
+    {
+     "title": "Temu 欧洲半托管入驻后，德国站广告 CPA 涨到 12 欧正常吗？",
+     "link": "https://www.baijing.cn/question/639229",
+     "pubDate": "Mon, 07 Dec 2026 06:18:31 +0000",
+     "summary": "德国站半托管店铺上线三周，主推家居收纳类目，团队 5 人，月广告预算约 8000 欧。刚入驻时 CPA 在 6-7 欧，这两周涨到 12 欧左右，转化率从 2.1% 掉到 1.3%。已经试过调低出价、换主图、把预算往法国站挪了一部分，但德国站单量还是往下走。现在卡在判断这是半托管新店冷启动期的正常波动，还是选品和定价在欧洲站本身就没竞争力。想直接问：半托管新店前 30 天的 CPA 大概什么区间算健康，超过多少就该停下来重新选品？",
+     "source": "白鲸出海",
+     "zh": "Temu 欧洲半托管入驻后，德国站广告 CPA 涨到 12 欧正常吗？"
+    },
+    {
+     "title": "AI办公无新事",
+     "link": "https://www.huxiu.com/article/4911477.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 14:17:30 +0800",
+     "summary": "本文来自微信公众号： 硅星人Pro ，作者：樊雅婷 孙芮 Yoky 1 入职第五天，林宁交了330块钱，看完11个培训视频、答完60道选择题，拿到了WorkBuddy的从业者资格证。 今年8月，他从大健康软件销售跳槽到这家办公AI代理公司，背上了每月30万元的业绩指标。接下来的三个月里，他打了大约100通电话，指标一次也没完成过。电话那头的企业客户并不排斥看现场演示，但PPT讲完，抛出来的还是他在传统软件行业听惯了的问题：跟原来的软件有什么区别？这笔钱花下去多久能看见效果？ 11月，林宁接到了新的主推方向。WorkBuddy升级企业版，新增了一项名为“可观测中心”的功能——老板可以通过后台返回",
+     "source": "虎嗅",
+     "zh": "AI办公无新事"
+    },
+    {
+     "title": "Filing: Japanese HR software provider WHI Holdings postpones what was set to be Japan&apos;s biggest IPO of 2026 after a data leak derailed the ~$652M listing plan (Yasutaka Tamura/Bloomberg)",
+     "link": "https://www.techmeme.com/261207/p5#a261207p5",
+     "pubDate": "Mon, 07 Dec 2026 01:15:00 -0500",
+     "summary": "Yasutaka Tamura / Bloomberg : Filing: Japanese HR software provider WHI Holdings postpones what was set to be Japan's biggest IPO of 2026 after a data leak derailed the ~$652M listing plan &nbsp; &mdash;&nbsp; WHI Holdings Co. postponed what was set to be Japan's biggest initial public offering of t",
+     "source": "Techmeme",
+     "zh": "Filing: Japanese HR software provider WHI Holdings postpones what was set to be Japan&apos;s biggest IPO of 2026 after a data leak derailed the ~$652M listing plan (Yasutaka Tamura/Bloomberg)"
+    },
+    {
+     "title": "一批万达广场年底开业，但员工担心没有年终奖",
+     "link": "https://www.huxiu.com/article/4911476.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 14:11:39 +0800",
+     "summary": "本文来自微信公众号： 19号商研社 ，编辑：黎倩，作者：林心林 临近年末，珠海万达商管的一些员工正在担心今年的年终奖能否正常发放。 “去年的年终奖是在（今年）1月发的，但目前还没收到消息。”有员工如是反映。与此同时，过去一年频繁发生的人员优化动作，也加剧了员工的担忧。 “裁了许多领导级岗位。”北方某座万达广场项目营运员工陶虹对时代财经透露，今年珠海万达商管有不少项目的管理层岗位被裁撤。 在珠海万达商管负责工程物业的李威也指出，过去大区、城市公司层级叠加，架构臃肿；而今年以来，随着架构与管理层级的调整，一线项目层面亦开始精简人员，部分广场的工程物业副总、招商营运副总等岗位出现裁撤。 不过，令一线",
+     "source": "虎嗅",
+     "zh": "一批万达广场年底开业，但员工担心没有年终奖"
+    },
+    {
      "title": "日本站FBA入库延迟两周，广告CPA涨到3800日元，该继续投放还是先清库存？",
      "link": "https://www.baijing.cn/question/639228",
      "pubDate": "Mon, 07 Dec 2026 06:07:23 +0000",
@@ -1760,6 +1800,14 @@ window.INDUSTRY_DATA = {
      "summary": "头部槟榔企业因政策不确定性暂停收果：槟榔被移出食品目录，既不归药品也不算烟草，产品身份依然模糊，行业始终无法安心扩张。各地监管持续收紧，校园、儿童医院等未成年人场所禁止销售，广告也被全面限制。长期咀嚼槟榔有致癌风险，健康争议让行业始终处于舆论放大镜下。",
      "source": "虎嗅",
      "zh": "头部企业暂停收果，槟榔行业这次为何又慌了？"
+    },
+    {
+     "title": "阶跃星辰困在期权诉讼里",
+     "link": "https://www.tmtpost.com/8231159.html",
+     "pubDate": "Mon, 07 Dec 2026 13:59:14 +0800",
+     "summary": "一家估值百亿美元、正在冲刺港股的大模型公司，最近被十来个离职员工拖进了法院。公司据称为此备好了1亿元人民币回购款，但谈判没有谈拢。",
+     "source": "钛媒体",
+     "zh": "阶跃星辰困在期权诉讼里"
     },
     {
      "title": "TikTok 美区寄样红人内容本地化差，播放高转化低该怎么判断？",
@@ -1874,14 +1922,6 @@ window.INDUSTRY_DATA = {
      "zh": "李想拨慢理想汽车换代时钟，蔚来小鹏比亚迪们要不要跟？"
     },
     {
-     "title": "加拿大独立站刚起量，GST/HST注册门槛和平台代扣新规到底怎么算？",
-     "link": "https://www.baijing.cn/question/639223",
-     "pubDate": "Mon, 07 Dec 2026 05:26:11 +0000",
-     "summary": "独立站主站面向加拿大，月流水刚过3万加元，团队5人。去年底开始用Stripe收款，最近收到通知说部分省份要按买家所在地税率收税，同时Shopify后台的税务设置也提示要填GST/HST号。我们目前只注册了BC省的公司，联邦BN号还没申请。试过在CRA官网查小额供应商门槛，但独立站和平台代扣的判定逻辑对不上，卡在到底该先注册联邦税号还是等超过3万再补。想直接问：加拿大独立站卖家在什么节点必须注册GST/HST，平台代扣和自行申报的边界怎么划？",
-     "source": "白鲸出海",
-     "zh": "加拿大独立站刚起量，GST/HST注册门槛和平台代扣新规到底怎么算？"
-    },
-    {
      "title": "金融时差消失了，一觉醒来美股已开盘",
      "link": "https://www.tmtpost.com/8231133.html",
      "pubDate": "Mon, 07 Dec 2026 13:25:03 +0800",
@@ -1930,14 +1970,6 @@ window.INDUSTRY_DATA = {
      "zh": "新一代机器人走进了果园"
     },
     {
-     "title": "拆解霸王茶姬最新财报：单店为王，海外破局",
-     "link": "https://www.tmtpost.com/8231090.html",
-     "pubDate": "Mon, 07 Dec 2026 13:16:10 +0800",
-     "summary": "奶茶店开张的那几天，生意靠的是客户尝鲜。 但卖到第二年，附近的人还愿意再来点一杯，这家店才算在商圈站稳。 霸王茶姬三季报里，最提气的消息就来自开了一年多的老店。",
-     "source": "钛媒体",
-     "zh": "拆解霸王茶姬最新财报：单店为王，海外破局"
-    },
-    {
      "title": "中国商飞 2026 珠海航展再拿多个飞机大单：包含上百架 C919，以及 C909、C919 高原型等",
      "link": "https://www.ithome.com/1/037/941.htm",
      "pubDate": "Mon, 07 Dec 2026 05:13:52 GMT",
@@ -1952,38 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Jason Shubnell / The Block : Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy's stock fell ~20% in a week &nbsp; &mdash;&nbsp; Strategy's stock is down nearly 20% over the past week, while its unrealized bitcoin losses ",
      "source": "Techmeme",
      "zh": "Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy&apos;s stock fell ~20% in a week (Jason Shubnell/The Block)"
-    },
-    {
-     "title": "商业航天的战略断档",
-     "link": "https://www.huxiu.com/article/4911461.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 12:56:48 +0800",
-     "summary": "本文来自微信公众号： 太空与网络 ，作者：沉怀，原文标题：《商业航天的战略断档 【商业航天发展阶段的反思①】》 《从投资驱动走向2C驱动 ——商业航天发展阶段的反思》专题开篇语 2026年上半年，商业航天领域的两组数据形成了对照。 一组在资本端。上半年国内商业航天披露融资79笔、127.9亿元，同比增长273%。‌资本以更快的速度进入，且集中于少数头部企业‌。同期，超过15家企业启动上市程序，商业航天板块的资本通道已经打开。 一组在收入端。同处一条产业链的五家上市公司，上半年营收分化明显：卫星制造企业增长42.72%，数据服务企业下降61.85%，甚至82.46%。回款情形更值得留意，两家典型",
-     "source": "虎嗅",
-     "zh": "商业航天的战略断档"
-    },
-    {
-     "title": "谁为商业航天付钱",
-     "link": "https://www.huxiu.com/article/4911460.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 12:56:21 +0800",
-     "summary": "本文来自微信公众号： 太空与网络 ，作者：老谭，原文标题：《谁为商业航天付钱 【商业航天发展阶段的反思②】》 《从投资驱动走向2C驱动——商业航天发展阶段的反思》 专题目录 第一部分商业航天的钱是什么钱 1-1商业航天的战略断档：搭台完成之后，生意尚未成立 1-2谁为商业航天付钱 1-3重提“航天+”：老问题为何仍没解决 1-4商业航天第二阶段概念的提出 第二部分商业航天的三条赛道 第三部分我们还要不要星辰大海？ 第四部分解构马斯克 谁为商业航天付钱 文|老谭 投中嘉川CVSource 8月发布数据显示，2026年上半年，中国商业航天披露融资79笔，总额127.9亿元，同比增长273%。同月，",
-     "source": "虎嗅",
-     "zh": "谁为商业航天付钱"
-    },
-    {
-     "title": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation (Nick Lichtenberg/Fortune)",
-     "link": "https://www.techmeme.com/261206/p22#a261206p22",
-     "pubDate": "Sun, 06 Dec 2026 23:55:01 -0500",
-     "summary": "Nick Lichtenberg / Fortune : Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation &nbsp; &mdash;&nbsp; Aaron Cannon thinks in terms of outputs.&nbsp; The inputs, whether they involve AI or not",
-     "source": "Techmeme",
-     "zh": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation (Nick Lichtenberg/Fortune)"
-    },
-    {
-     "title": "长三角多地刷新 12 月最高气温纪录",
-     "link": "https://www.solidot.org/story?sid=86092",
-     "pubDate": "Mon, 07 Dec 2026 12:43:01 +0800",
-     "summary": "长三角多地上周末接连刷新 12 月最高气温纪录，其中浙江多地气温突破 30 摄氏度。浙江上周六（12 月 5 日）共有 40 个县（市、区）创下当地 12 月最高气温纪录，其中安吉以 30 摄氏度打破全省 12 月最高气温纪录；这一纪录仅维持一天，就被周日录得 31.7 摄氏度的松阳刷新。杭州上周六以 27.1 摄氏度的气温打破尘封 58 年的 12 月最高气温纪录，周日中午主城区气温进一步攀升至 30.7 摄氏度。上海徐家汇气象站周日也录得 26.7 摄氏度的最高气温，打破前一天刚创下的 25.2 摄氏度纪录，成为该站有气象记录以来 12 月气温最高的一天。此前 12 月的上海最高气温极值为",
-     "source": "Solidot",
-     "zh": "长三角多地刷新 12 月最高气温纪录"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Here’s your first look at the new Android Auto UI with a light theme and Quick Settings",
+     "link": "https://www.androidauthority.com/android-auto-redesign-ui-first-look-apk-teardown-3743306/",
+     "pubDate": "Mon, 07 Dec 2026 06:11:32 +0000",
+     "summary": "Android Auto's new UI is almost here.",
+     "source": "Android Authority",
+     "zh": "Here’s your first look at the new Android Auto UI with a light theme and Quick Settings"
+    },
     {
      "title": "New Galaxy S27 Ultra leak points to welcome brightness upgrade",
      "link": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-screen-brightness-leak-3743323/",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "After sharing the latest Gemini 4 Neon metrics yesterday , Google on Saturday touted that Antigravity has reached 5 million weekly active users. more…",
      "source": "9to5Google",
      "zh": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users"
-    },
-    {
-     "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
-     "link": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
-     "pubDate": "Sat, 05 Dec 2026 20:30:00 +0000",
-     "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Widgets have been around on the iPhone for quite some time, allowing users to customize their home scree",
-     "source": "9to5Mac",
-     "zh": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone"
     }
    ]
   },
@@ -2241,6 +2241,30 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "BAE Systems unit secures $1.69M U.S. Navy ship repair contract",
+     "link": "https://seekingalpha.com/news/4679823-bae-systems-unit-secures-169m-us-navy-ship-repair-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 01:20:07 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BAE Systems unit secures $1.69M U.S. Navy ship repair contract"
+    },
+    {
+     "title": "微短剧迎来强监管，靠流量赚钱的生意要变了",
+     "link": "http://www.eeo.com.cn/2026/1207/1116283.shtml",
+     "pubDate": "Mon, 07 Dec 2026 14:14:25 +0800",
+     "summary": "作者 戴莉娟 12月初，微短剧行业的从业者们有些坐不住了。 一位短剧编剧在小红书上发帖称，自己刚刚完成了五个批量剧本，还有一部作品登上了新剧榜，本想等后续几部作品上线后再总结创作经验，却突然收到行业审核趋严的消息。按照网传的审核要求，自己创作的题材几乎都在受限范围之内。 与此同时，“红果12月将下架15万部短剧”“短剧...",
+     "source": "经济观察网",
+     "zh": "微短剧迎来强监管，靠流量赚钱的生意要变了"
+    },
+    {
+     "title": "Cognizant selected by Tyro for three-year data and agentic AI transformation",
+     "link": "https://seekingalpha.com/news/4679821-cognizant-selected-by-tyro-for-three-year-data-and-agentic-ai-transformation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 01:09:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Cognizant selected by Tyro for three-year data and agentic AI transformation"
+    },
     {
      "title": "Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack",
      "link": "https://seekingalpha.com/news/4679825-lg-energy-solution-tesla-and-gm-battery-supplier-halts-global-production-after-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2256,6 +2280,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Musk says first SpaceX shares could reach Trump Accounts within a week"
+    },
+    {
+     "title": "【调研快报】潮宏基接待广州瑞民私募基金等6家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612073948826890.html",
+     "pubDate": "Mon, 07 Dec 2026 13:56:30 +0800",
+     "summary": "潮宏基 12月7日公告称， 12月4日 接待广州瑞民私募基金 等6家机构 调研。 接待人员包括董事会秘书 林育昊,证券事务代表 江佳娜。 公司就以下问题进行了回复： 一、参观臻宝博物馆 二、参观企业展厅 三、问答环节: 各方就公司三季报经营数据、 潮宏基 珠宝今年以来国内及海外门店拓展节奏、现有店型的定位、产品结构变化、新品规划、女包业务等内容进行了交流,可参阅公司已披露公告、互动平台问答和前次活动记录表之问答。 交流过程中严格按照有关制度规... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立",
+     "source": "东方财富股票",
+     "zh": "【调研快报】潮宏基接待广州瑞民私募基金等6家机构调研"
+    },
+    {
+     "title": "豆包：剪映官方插件上线豆包一周使用次数超1000万",
+     "link": "https://finance.eastmoney.com/news/1360,202612073948825681.html",
+     "pubDate": "Mon, 07 Dec 2026 13:53:50 +0800",
+     "summary": "12月7日，豆包官方公布最新数据：自剪映官方插件独家上线豆包工作以来，一周内使用次数已超过1000万，位居豆包工作插件前列。目前，该插件已支持通过一句话调用剪映，完成视频剪辑与多轨编辑。此前，豆包工作已陆续上线首批覆盖21个专业场景的“工作台”功能，接入Kimi、GLM、DeepSeek等第三方模型，并于11月30日独家接入“即梦插件”与“即梦短剧创作插件”。 （文章来源：科创板日报）",
+     "source": "东方财富股票",
+     "zh": "豆包：剪映官方插件上线豆包一周使用次数超1000万"
+    },
+    {
+     "title": "均衡量化主动ETF天弘（158908）：采取基本面投资与量化模型相结合的方法构建投资组合",
+     "link": "https://stock.eastmoney.com/news/11622,202612073948827374.html",
+     "pubDate": "Mon, 07 Dec 2026 13:53:19 +0800",
+     "summary": "12月7日，截至13点11分，上证指数跌0.75%，深证成指跌1.02%，中证800跌0.60%。在指数震荡走低的行情中，主动量化策略的灵活优势值得关注。 均衡量化主动ETF天弘（158908）将在有效控制风险的前提下，采取 基本面投资与量化模型相结合 的方法构建投资组合，力争实现基金资产的长期稳健增值。天弘基金自研本土化风险模型，事前把约束写进优化器；构建多层次事前风控体系，分散风险，提升组合反脆弱性；每日再平衡，保持进攻性与均衡性。该模型结合Barra因子体系和本土投资实际，新增拥挤度、国企持股、下行风险、敏感度等风格因子；增加创业板、科创板、港股通等板块因子；成长、盈利质量等因子算法升级",
+     "source": "东方财富股票",
+     "zh": "均衡量化主动ETF天弘（158908）：采取基本面投资与量化模型相结合的方法构建投资组合"
+    },
+    {
+     "title": "AI产业链利空消息冲击 台股重挫逾5%失守年线",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948826913.html",
+     "pubDate": "Mon, 07 Dec 2026 13:53:16 +0800",
+     "summary": "受AI产业链负面消息冲击，台湾加权指数收盘重挫5.07%，报38886.28点，跌破约39980点的年线水平。市场分析人士表示， 英伟达 推迟发布季度报告，并称正在重新评估中国台湾地区的发货安排，加之有报道称OpenAI未能达到第四季度内部营收目标，引发市场对AI产业链前景的担忧， 半导体 及AI供应链相关股票遭到抛售。随着市场对AI交易的担忧加剧，中国台湾股市成为亚洲新兴市场中跌幅较大的市场之一。不过分析师表示，OpenAI营收不及内部预期，主要与 数据中心 建设进度较慢有关，并不意味着市场需求不足。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "AI产业链利空消息冲击 台股重挫逾5%失守年线"
+    },
+    {
+     "title": "从场景到产业再到全球化，豫园股份要用非遗下一盘大棋",
+     "link": "https://finance.eastmoney.com/news/11216,202612073948825956.html",
+     "pubDate": "Mon, 07 Dec 2026 13:53:04 +0800",
+     "summary": "历时58天的2026“非遗大豫园·音乐季”于11月15日落下帷幕。这场豫园商城与BFC外滩金融中心双区联动的文化活动，最终交出了一份超出文化范畴的答卷： 累计客流突破931万人次 ，相关话题19次冲上热搜，豫园商城非 黄金 珠宝业态 GMV同比增长18.39% ，并在国庆假期与收官阶段两度点燃 黄金 消费热潮。 对 豫园股份 而言，“非遗大豫园·音乐季”的意义远不止于一次成功的活动营销。它是公司以非遗为核心的东方生活美学置顶战略的一次落地实践，实践的内容是：稀缺的文化资源能否被稳定地转化为可复用、可增值的经营能力。 非遗融入消费生态 把非遗“搬进”商场并不新鲜，难的是让它真正与消费生态融为一体",
+     "source": "东方财富股票",
+     "zh": "从场景到产业再到全球化，豫园股份要用非遗下一盘大棋"
+    },
+    {
+     "title": "医保钱包2.0跨省结算功能上线，就医购药场景进一步扩大",
+     "link": "https://stock.eastmoney.com/news/11622,202612073948826096.html",
+     "pubDate": "Mon, 07 Dec 2026 13:52:57 +0800",
+     "summary": "截至12月7日13时19分， 医药ETF华安（512120）跟踪指数上涨0.44% 。相关个股方面， 九州通 上涨3.37%， 智飞生物 上涨3.33%， 益丰药房 上涨3.18%， 恩华药业 上涨2.67%， 康龙化成 上涨2.35%， 新和成 上涨2.15%。 消息面上，国家医保局正式在全国上线 医保钱包2.0跨省结算功能 ，职工医保个人账户跨省共济资金全面支持跨省使用，覆盖所有省份、所有统筹地区。医保钱包2.0就医购药使用场景进一步扩大。 研究机构表示，医疗消费领域正迎来 供应侧出清带来的结构性机遇 。院外市场虽受宏观周期扰动，但高端可选品类探底过程中孕育新需求，家用 医疗器械 大单品放",
+     "source": "东方财富股票",
+     "zh": "医保钱包2.0跨省结算功能上线，就医购药场景进一步扩大"
     },
     {
      "title": "TikTok&apos;s $300 million settlement reportedly used for Trump&apos;s D.C. makeover, NYT says",
@@ -2306,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "Google, Mozilla move away from P-256 encryption after NSA warning"
     },
     {
-     "title": "AMC stock in focus as CEO denies links to unauthorized meme coin",
-     "link": "https://seekingalpha.com/news/4679814-amc-stock-in-focus-as-ceo-denies-links-to-unauthorized-meme-coin?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 00:02:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AMC stock in focus as CEO denies links to unauthorized meme coin"
-    },
-    {
      "title": "The case for collective defined contribution pension schemes",
      "link": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1",
      "pubDate": "Mon, 07 Dec 2026 05:00:25 GMT",
@@ -2344,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "For a generation, the cost of money went steadily down. Now it’s on the rise.",
      "source": "Financial Times",
      "zh": "The bond yield that rules the world"
-    },
-    {
-     "title": "Monday's Economic Calendar",
-     "link": "https://seekingalpha.com/news/4679764-mondays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Monday's Economic Calendar"
     },
     {
      "title": "蔚来冲刺2026全年盈利目标，李斌称明年将是“关键之年”",
@@ -2424,62 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "A股三大指数缩量下跌，创业板指跌逾1.5%。盘面上， 化妆品 、 贵金属 、 酒店餐饮 、非 白酒 、 美容护理 、 调味品概念 涨幅居前， 光刻机 、 民爆概念 、 航天航空 、 地面兵装、 3D摄像头 、 元件 表现不佳，领跌市场。 截至午间收盘，沪指下跌0.46%，报3601.98点；深成指下跌0.52%，报10644.95点；创业板指下跌1.53%，报2318.08点；科创50指数下跌0.62%，报1352.65点；北证50指数下跌2.66%，报807.04点。全市场上涨个股有1746家，下跌个股有3666家，50只股涨停。两市半日合计成交9628亿。 今日要闻 政策底已明确 情绪与资",
      "source": "东方财富资讯",
      "zh": "创业板指下跌1.53% 两市半日缩量超3300亿 化妆品、贵金属走强"
-    },
-    {
-     "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
-     "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-     "pubDate": "Mon, 07 Dec 2026 03:22:58 GMT",
-     "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-     "source": "CNBC",
-     "zh": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead"
-    },
-    {
-     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-     "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-     "pubDate": "Mon, 07 Dec 2026 02:47:29 GMT",
-     "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
-     "source": "CNBC",
-     "zh": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
-    },
-    {
-     "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-     "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 02:37:00 GMT",
-     "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
-     "source": "MarketWatch",
-     "zh": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip"
-    },
-    {
-     "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-     "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-     "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
-     "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
-     "source": "CNBC",
-     "zh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’"
-    },
-    {
-     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
-     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
-    },
-    {
-     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 23:15:00 GMT",
-     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-     "source": "MarketWatch",
-     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 23:00:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
     }
    ]
   },

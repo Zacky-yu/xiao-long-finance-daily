@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 05:12:14",
+ "generated_at": "2026/12/8 05:32:11",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "pubDate": "Mon, 07 Dec 2026 21:23:35 +0000",
+     "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+     "source": "TechCrunch AI",
+     "zh": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
+    },
     {
      "title": "Suno wants to redefine what counts as AI-generated music with new label",
      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "揭秘扫地僧模型的技术跨越",
      "source": "机器之心",
      "zh": "国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑"
-    },
-    {
-     "title": "Harness Adapters for All, Now!",
-     "link": "https://huggingface.co/blog/harness-adapters-for-all",
-     "pubDate": "Mon, 07 Dec 2026 00:00:00 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "Harness Adapters for All, Now!"
     }
    ]
   },
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
+     "link": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+     "pubDate": "Mon, 07 Dec 2026 21:17:11 +0000",
+     "summary": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
+     "source": "Space.com",
+     "zh": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'"
+    },
+    {
      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
      "pubDate": "Mon, 07 Dec 2026 20:37:09 +0000",
@@ -1400,14 +1408,6 @@ window.INDUSTRY_DATA = {
      "summary": "Zeno Power just topped up its tank for the next few years. The post Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo appeared first on Payload .",
      "source": "Payload",
      "zh": "Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo"
-    },
-    {
-     "title": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live",
-     "link": "https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live",
-     "pubDate": "Mon, 07 Dec 2026 11:00:00 +0000",
-     "summary": "A new era of astronomy is set to begin today (Dec. 7), as NASA reveals the first images from its powerful Nancy Grace Roman Space Telescope.",
-     "source": "Space.com",
-     "zh": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live"
     },
     {
      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+     "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+     "pubDate": "Mon, 07 Dec 2026 21:06:26 +0000",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 24 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11"
+    },
+    {
      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
      "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
      "pubDate": "Mon, 07 Dec 2026 19:56:22 +0000",
@@ -1757,7 +1765,7 @@ window.INDUSTRY_DATA = {
      "title": "JD Vance says Jensen Huang was told he isn&apos;t under DOJ investigation, \"and he hasn&apos;t been\", and Huang&apos;s testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
      "link": "https://www.techmeme.com/261207/p55#a261207p55",
      "pubDate": "Mon, 07 Dec 2026 14:50:00 -0500",
-     "summary": "Kevin Breuninger / CNBC : JD Vance says Jensen Huang was told he isn't under DOJ investigation, &ldquo;and he hasn't been&rdquo;, and Huang's testimony shows Congress should tighten export controls &nbsp; &mdash;&nbsp; Choose CNBC as your preferred source on Google and never miss a moment from the m",
+     "summary": "Kevin Breuninger / CNBC : JD Vance says Jensen Huang was told he isn't under DOJ investigation, &ldquo;and he hasn't been&rdquo;, and Huang's testimony shows Congress should tighten export controls &nbsp; &mdash;&nbsp; Nvidia CEO Jensen Huang's testimony last week underscored the need for Congress t",
      "source": "Techmeme",
      "zh": "JD Vance says Jensen Huang was told he isn&apos;t under DOJ investigation, \"and he hasn&apos;t been\", and Huang&apos;s testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)"
     },
@@ -1765,7 +1773,7 @@ window.INDUSTRY_DATA = {
      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
      "link": "https://cohere.com/blog/transcribe-2",
      "pubDate": "Mon, 07 Dec 2026 19:49:54 +0000",
-     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 60 # Comments: 22",
+     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 84 # Comments: 30",
      "source": "Hacker News",
      "zh": "Cohere Transcribe 2: Open-Weight Speech Recognition"
     },
@@ -1781,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Disruption with GitHub Actions",
      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
      "pubDate": "Mon, 07 Dec 2026 19:30:37 +0000",
-     "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 54 # Comments: 17",
+     "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 65 # Comments: 24",
      "source": "Hacker News",
      "zh": "Disruption with GitHub Actions"
     },
@@ -1805,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Security Incident Follow-Up",
      "link": "https://hex.pm/blog/security-incident-follow-up",
      "pubDate": "Mon, 07 Dec 2026 18:57:37 +0000",
-     "summary": "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 17 # Comments: 5",
+     "summary": "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 20 # Comments: 5",
      "source": "Hacker News",
      "zh": "Security Incident Follow-Up"
     },
@@ -1922,28 +1930,12 @@ window.INDUSTRY_DATA = {
      "zh": "F1 in Abu Dhabi: Now no one has to drive these cars again"
     },
     {
-     "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-     "link": "https://www.runconverge.com/careers/product-engineer",
-     "pubDate": "Mon, 07 Dec 2026 17:01:25 +0000",
-     "summary": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Converge (YC S23) is hiring a product engineer (NYC)"
-    },
-    {
      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
      "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
      "pubDate": "Mon, 07 Dec 2026 17:00:03 +0000",
      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
      "source": "TechCrunch",
      "zh": "The plummeting price of bitcoin has put Trump Media in a difficult spot"
-    },
-    {
-     "title": "Reddit tightens teens’ access to chat, mature content, and more",
-     "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-     "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
-     "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
-     "source": "TechCrunch",
-     "zh": "Reddit tightens teens’ access to chat, mature content, and more"
     },
     {
      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -1984,6 +1976,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《永远不要在朋友圈分享 3 件事》 这几年，我观察到一个挺有意思的现象。 身边那些在各自领域拿到结果的人，或者是取得世俗意义上成功的人，他们的朋友圈，往往都有点无聊。 他们不太发计划，也不太发自己的心情，几乎从来不分享家里的事。偶尔更新一条，要么是转发一条新闻，要么是一篇行业文章。 反倒是另一些人，朋友圈很热闹。今天宣布要开始健身，明天暗示有好消息要公布，偶尔深夜，还会发一段意有所指的长文。但过一阵子，你会发现，这些好像都没了下文。 后来我慢慢想明白了。区别不在于发得多还是发得少，而在于发的是什么。后一种人",
      "source": "虎嗅",
      "zh": "永远不要在朋友圈分享3件事"
+    },
+    {
+     "title": "日本考虑上调高度专门职在留资格的年收入要求",
+     "link": "https://www.solidot.org/story?sid=86105",
+     "pubDate": "Tue, 08 Dec 2026 00:01:08 +0800",
+     "summary": "日本考虑提高面向拥有专业知识和技能的外国人发放的“高度专门职”在留资格的门槛。“高度专门职”分为学术、技术、经营三类。各自又有“1 号”、以及“1 号”资格持有者在日本居留一定时期后转为无居留期限的“2 号”。目前学术类没有年收入要求，技术类和经营类的 1 号和 2 号均要求最低年收入达到 300 万日元。入管厅正在讨论把学术类和技术类的 1 号上调至 400 万日元、2号上调至 700 万日元，把经营类的 1 号上调至 900 万日元、2 号上调至 1500 万日元。",
+     "source": "Solidot",
+     "zh": "日本考虑上调高度专门职在留资格的年收入要求"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "CarPlay’s growing AI app lineup now includes Muse",
+     "link": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
+     "pubDate": "Mon, 07 Dec 2026 21:25:31 +0000",
+     "summary": "In addition to launching in the EU today, Meta’s Muse AI assistant now works with Apple CarPlay. This brings another option for voice conversations to your car’s built-in display. more…",
+     "source": "9to5Mac",
+     "zh": "CarPlay’s growing AI app lineup now includes Muse"
+    },
     {
      "title": "Raycast can now automate tasks across websites and your Mac",
      "link": "https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/",
@@ -2154,14 +2162,6 @@ window.INDUSTRY_DATA = {
      "zh": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak"
     },
     {
-     "title": "Fourth RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out",
-     "link": "https://9to5mac.com/2026/12/07/fourth-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/",
-     "pubDate": "Mon, 07 Dec 2026 18:31:45 +0000",
-     "summary": "In addition to the first Release Candidate for macOS 27.3 , Apple is rolling out the fourth developer and public RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Fourth RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out"
-    },
-    {
      "title": "Why your gaming monitor's refresh rate matters, and how fast does it need to be?",
      "link": "https://www.engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed/",
      "pubDate": "Mon, 07 Dec 2026 18:15:00 +0000",
@@ -2242,6 +2242,142 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript",
+     "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+     "pubDate": "Mon, 07 Dec 2026 21:28:12 GMT",
+     "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+     "source": "CNBC",
+     "zh": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript"
+    },
+    {
+     "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+     "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 21:27:00 GMT",
+     "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
+     "source": "MarketWatch",
+     "zh": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound"
+    },
+    {
+     "title": "ETRACS 2xMonthly Pay Leveraged US Small Cap High Dividend ETN declares $0.0411 dividend",
+     "link": "https://seekingalpha.com/news/4680136-etracs-2xmonthly-pay-leveraged-us-small-cap-high-dividend-etn-declares-0_0411-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:26:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ETRACS 2xMonthly Pay Leveraged US Small Cap High Dividend ETN declares $0.0411 dividend"
+    },
+    {
+     "title": "ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN declares $0.0765 dividend",
+     "link": "https://seekingalpha.com/news/4680135-etracs-monthly-pay-1_5x-leveraged-mortgage-reit-etn-declares-0_0765-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:25:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN declares $0.0765 dividend"
+    },
+    {
+     "title": "ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN declares $0.2061 dividend",
+     "link": "https://seekingalpha.com/news/4680133-etracs-monthly-pay-1_5x-leveraged-closed-end-fund-index-etn-declares-0_2061-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:25:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN declares $0.2061 dividend"
+    },
+    {
+     "title": "ETRACS 2xMonthly Pay Leveraged Preferred Stock Index ETN declares $0.076 dividend",
+     "link": "https://seekingalpha.com/news/4680131-etracs-2xmonthly-pay-leveraged-preferred-stock-index-etn-declares-0_076-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:24:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ETRACS 2xMonthly Pay Leveraged Preferred Stock Index ETN declares $0.076 dividend"
+    },
+    {
+     "title": "Opera begins trading on Nasdaq, replacing ADSs",
+     "link": "https://seekingalpha.com/news/4680121-opera-begins-trading-on-nasdaq-replacing-adss?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:24:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Opera begins trading on Nasdaq, replacing ADSs"
+    },
+    {
+     "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+     "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 21:24:00 GMT",
+     "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
+     "source": "MarketWatch",
+     "zh": "Two reasons why CoreWeave and other neocloud stocks fell on Monday"
+    },
+    {
+     "title": "ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B declares $0.0946 dividend",
+     "link": "https://seekingalpha.com/news/4680130-etracs-monthly-pay-2xleveraged-us-high-dividend-low-volatility-etn-series-b-declares-0_0946?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:23:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B declares $0.0946 dividend"
+    },
+    {
+     "title": "富时A50期指连续夜盘收跌0.06% 报12653点",
+     "link": "https://finance.eastmoney.com/news/1351,202612083949340484.html",
+     "pubDate": "Tue, 08 Dec 2026 05:20:47 +0800",
+     "summary": "富时A50期指连续夜盘收跌0.06%，报12653点。",
+     "source": "东方财富股票",
+     "zh": "富时A50期指连续夜盘收跌0.06% 报12653点"
+    },
+    {
+     "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+     "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 21:20:00 GMT",
+     "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
+     "source": "MarketWatch",
+     "zh": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’"
+    },
+    {
+     "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+     "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 21:18:00 GMT",
+     "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
+     "source": "MarketWatch",
+     "zh": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors"
+    },
+    {
+     "title": "礼来宣布300亿美元回购 减肥药破纪录：80周减重25.7% 正面击败Zepbound",
+     "link": "https://stock.eastmoney.com/news/1611,202612073949285250.html",
+     "pubDate": "Tue, 08 Dec 2026 05:13:04 +0800",
+     "summary": "礼来 公司新一代 减肥药 retatrutide在三期直接对比试验中首次在减重效果上超越Zepbound，成为迄今临床试验中疗效最强的肠促胰素类 减肥药 物。这一数据不仅为retatrutide的商业化奠定基础，也可能帮助 礼来 将其在肥胖症治疗市场的主导地位延续至下一个十年。 礼来 周一公布数据显示，在80周的三期临床试验中，retatrutide组患者平均减轻体重25.7%，约68磅；而Zepbound组同期减重20.3%，约53磅。这是首次有药物在三期头对头试验中直接证明优于Zepbound。 公司计划于2027年第一季度向美国食品药品监督管理局（FDA）提交该药物的肥胖症适应症上市申请",
+     "source": "东方财富股票",
+     "zh": "礼来宣布300亿美元回购 减肥药破纪录：80周减重25.7% 正面击败Zepbound"
+    },
+    {
+     "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 21:11:00 GMT",
+     "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
+     "source": "MarketWatch",
+     "zh": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors"
+    },
+    {
+     "title": "万斯为游说英伟达董事会复聘黄仁勋辩护：强调对方未受联邦调查",
+     "link": "https://wallstreetcn.com/articles/3787542",
+     "pubDate": "Tue, 08 Dec 2026 05:10:47 +0800",
+     "summary": "美国副总统万斯就其介入并促成英伟达重新聘任首席执行官黄仁勋一事作出公开辩护， 强调黄仁勋并非联邦调查的目标，美国政府仅向公司如实说明了情况。 周一，美国副总统万斯在的一场医疗主题活动上向记者表示， 他与美国司法部长Todd Blanche均可证实，黄仁勋目前及此前均未受到联邦调查。 万斯表示： 我们告诉黄仁勋的是，他没有受到调查，因为事实确实如此，我们只是说出了真相。 此外万斯强调将敦促美国国会尽快推进出口管制立法，以确保美国顶尖技术不会落入错误之手。 此前，美国高层直接介入科技巨头高管任免，不仅引发国会对英伟达公司治理与出口合规前景的密集审查，也让市场高度关注地缘政治与监管因素对这家全球人工",
+     "source": "华尔街见闻",
+     "zh": "万斯为游说英伟达董事会复聘黄仁勋辩护：强调对方未受联邦调查"
+    },
+    {
+     "title": "刚果（金）重启出口禁令 巨量库存成定价权“拦路虎”",
+     "link": "https://stock.eastmoney.com/news/1768,202612083949340093.html",
+     "pubDate": "Tue, 08 Dec 2026 05:07:55 +0800",
+     "summary": "全球最大 钴 供应国刚果（金）正加倍押注出口管控以争夺市场定价权，但面对境内不断膨胀的巨量库存以及内外复杂的政治博弈，这一尝试正变得愈发棘手。 12月7日，据路透社报道，刚果（金）战略矿产监管机构ARECOMS已宣布再次全面禁止 钴 出口，直至另行通知。 此举旨在遏制近期因需求疲软与高库存引发的价格回调，此前 钴 价在11月初再次跌破每磅20美元大关。 尽管去年的出口限制曾成功推动价格翻倍，但 供应链此前囤积的大量库存以及当地头部矿业巨头持续积累的未售出库存，正在削弱出口禁令对市场的提振效果。 此外，全球围绕关键矿产资源的地缘政治竞争，以及刚果（金）国内手工采矿工人群体的不满情绪，进一步压缩了",
+     "source": "东方财富股票",
+     "zh": "刚果（金）重启出口禁令 巨量库存成定价权“拦路虎”"
+    },
+    {
+     "title": "美股空头重新集结：标普500期货下跌 未平仓合约回升 12月反弹面临考验",
+     "link": "https://stock.eastmoney.com/news/1611,202612083949340141.html",
+     "pubDate": "Tue, 08 Dec 2026 05:07:54 +0800",
+     "summary": "美股刚刚经历了一轮空头回补推动的反弹，新的看跌信号却开始浮现。 彭博社援引 期货 市场持仓数据指出， E-mini标普500 期货 价格连续第二个交易日下跌，与此同时，未平仓合约（Open Interest，OI）重新增加。这一组合意味着，市场可能正在重新建立空头头寸，12月初的反弹或已开始失去动能。 此前，11月美股经历了一轮明显调整，AI相关股票遭到抛售，投资者对科技巨头庞大的AI资本开支、投资回报以及行业估值的担忧持续升温。进入12月后，随着部分投资者回补空头，美股一度出现反弹，市场情绪有所修复。 但最新的 期货 持仓变化显示，投资者的看跌押注可能正在重新积累。虽然目前未平仓合约的增幅还",
+     "source": "东方财富股票",
+     "zh": "美股空头重新集结：标普500期货下跌 未平仓合约回升 12月反弹面临考验"
+    },
+    {
      "title": "AI债务狂潮颠覆美国债市40年格局：投资级公司债规模超过抵押贷款支持证券",
      "link": "https://wallstreetcn.com/articles/3787540",
      "pubDate": "Tue, 08 Dec 2026 05:06:31 +0800",
@@ -2258,28 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "刚果（金）重启出口禁令，巨量库存成定价权“拦路虎”"
     },
     {
-     "title": "Nvidia lawyer Tim Teter: ‘I don’t know what Jensen was thinking’",
-     "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-     "pubDate": "Mon, 07 Dec 2026 21:06:01 GMT",
-     "summary": "",
-     "source": "CNBC",
-     "zh": "Nvidia lawyer Tim Teter: ‘I don’t know what Jensen was thinking’"
-    },
-    {
      "title": "美股空头重新集结：标普500期货下跌，未平仓合约回升，12月反弹面临考验",
      "link": "https://wallstreetcn.com/articles/3787538",
      "pubDate": "Tue, 08 Dec 2026 05:05:51 +0800",
      "summary": "美股刚刚经历了一轮空头回补推动的反弹，新的看跌信号却开始浮现。 彭博社援引期货市场持仓数据指出， E-mini标普500期货价格连续第二个交易日下跌，与此同时，未平仓合约（Open Interest，OI）重新增加。这一组合意味着，市场可能正在重新建立空头头寸，12月初的反弹或已开始失去动能。 此前，11月美股经历了一轮明显调整，AI相关股票遭到抛售，投资者对科技巨头庞大的AI资本开支、投资回报以及行业估值的担忧持续升温。进入12月后，随着部分投资者回补空头，美股一度出现反弹，市场情绪有所修复。 但最新的期货持仓变化显示，投资者的看跌押注可能正在重新积累。虽然目前未平仓合约的增幅还不算显著，但",
      "source": "华尔街见闻",
      "zh": "美股空头重新集结：标普500期货下跌，未平仓合约回升，12月反弹面临考验"
-    },
-    {
-     "title": "NASB Financial raises quarterly dividend by 42.9% to  $0.50/share,& special cash dividend of $1.0/share",
-     "link": "https://seekingalpha.com/news/4680118-nasb-financial-raises-quarterly-dividend-by-429-to-050share-special-cash-dividend-of-10share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:05:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "NASB Financial raises quarterly dividend by 42.9% to  $0.50/share,& special cash dividend of $1.0/share"
     },
     {
      "title": "今年每月都有巨头中招！美企网络攻击频发，盘点从耐克到DoorDash数十家“受害者”",
@@ -2306,52 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX and Tesla terminate merger talks after valuation clash"
     },
     {
-     "title": "Charter shares jump 6% as CEO touts broadband turnaround, 'free cash flow explosion’",
-     "link": "https://seekingalpha.com/news/4680109-charter-shares-jump-6-percent-as-ceo-touts-broadband-turnaround-free-cash-flow-explosion?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:04:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Charter shares jump 6% as CEO touts broadband turnaround, 'free cash flow explosion’"
-    },
-    {
-     "title": "3 things investors will look out for on Tuesday",
-     "link": "https://seekingalpha.com/news/4680099-3-things-investors-will-look-out-for-on-tuesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:01:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "3 things investors will look out for on Tuesday"
-    },
-    {
-     "title": "Progressive raises quarterly dividend by 150% to  $0.25/share",
-     "link": "https://seekingalpha.com/news/4680115-progressive-raises-quarterly-dividend-by-150-to-025share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:01:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Progressive raises quarterly dividend by 150% to  $0.25/share"
-    },
-    {
-     "title": "美股三大指数集体收跌 存储股大跌",
-     "link": "https://finance.eastmoney.com/news/1351,202612083949338216.html",
-     "pubDate": "Tue, 08 Dec 2026 05:01:55 +0800",
-     "summary": "美股三大指数集体收跌，纳指跌1.49%，标普500指数跌1.02%，道指跌0.67%。存储股大跌， 闪迪 跌超11%， 希捷科技 、 美光科技 跌逾7%， SK海力士 跌超5%。 英伟达 跌超5%，连跌4个交易日。 特斯拉 跌超10%， SpaceX 跌近3%，消息面上， 特斯拉 与 SpaceX 终止业务合并谈判。",
-     "source": "东方财富股票",
-     "zh": "美股三大指数集体收跌 存储股大跌"
-    },
-    {
-     "title": "美股收盘：三大股指收跌特斯拉跌10%",
-     "link": "https://stock.eastmoney.com/news/1611,202612083949338821.html",
-     "pubDate": "Tue, 08 Dec 2026 05:01:25 +0800",
-     "summary": "美股周一收盘，道指初步收跌0.67%，标普500指数跌1%，纳指跌1.49%。 SK海力士 (SKHY.O)跌5.7%， 特斯拉 (TSLA.O)跌10.3%， SpaceX (SPCX.O)跌2.8%， 英伟达 (NVDA.O)跌5.7%。量子计算概念股分化，Quantum X Labs跌8%，SEALSQ涨10%。 纳斯达克 中国金龙指数收涨1.16%， 京东 (JD.O)涨3%。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "美股收盘：三大股指收跌特斯拉跌10%"
-    },
-    {
-     "title": "英伟达总法律顾问泰特：不知道黄仁勋在设备问题上是怎么想的",
-     "link": "https://stock.eastmoney.com/news/1611,202612083949338782.html",
-     "pubDate": "Tue, 08 Dec 2026 05:01:25 +0800",
-     "summary": "英伟达 总法律顾问泰特：不知道黄仁勋在设备问题上是怎么想的。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "英伟达总法律顾问泰特：不知道黄仁勋在设备问题上是怎么想的"
+     "title": "美股收盘：三大指数集体收跌、费城半导体指数跌近4% 特斯拉大跌超10%",
+     "link": "https://finance.eastmoney.com/news/1345,202612073949255885.html",
+     "pubDate": "Tue, 08 Dec 2026 05:00:10 +0800",
+     "summary": "美东时间周一，美股三大指数集体下跌，截至收盘 ，纳指跌1.49%，标普500指数跌1.02%，道指跌0.67%。 费城 半导体 指数跌3.96%。 英伟达 跌超5%，连跌4个交易日，累跌16.3%。 Anthropic 跌约8%，终结7连涨。 特斯拉 跌超10%， SpaceX 跌近3%，消息面上， 特斯拉 与 SpaceX 终止业务合并谈判。 Meta涨超4%，创10月下旬以来收盘新高。存储股大跌， 闪迪 跌超11%， 希捷科技 、 美光科技 跌逾7%， SK海力士 跌超5%。 纳斯达克 中国金龙指数收涨1.23%， 虎虎科技 涨12.75%，DCX涨12.62%， 涂鸦智能 涨6.62%，",
+     "source": "东方财富资讯",
+     "zh": "美股收盘：三大指数集体收跌、费城半导体指数跌近4% 特斯拉大跌超10%"
     },
     {
      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
@@ -2362,92 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     {
-     "title": "市场消息：英伟达总法律顾问蒂姆·泰特12月2日众议院听证会记录已公布",
-     "link": "https://stock.eastmoney.com/news/1611,202612083949338617.html",
-     "pubDate": "Tue, 08 Dec 2026 04:59:25 +0800",
-     "summary": "市场消息： 英伟达 总法律顾问蒂姆·泰特（Tim Teter）12月2日众议院听证会记录已公布。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "市场消息：英伟达总法律顾问蒂姆·泰特12月2日众议院听证会记录已公布"
-    },
-    {
-     "title": "Chord Energy cut at BMO as asset-level returns seen less attractive vs. peers",
-     "link": "https://seekingalpha.com/news/4680104-chord-energy-cut-at-bmo-as-asset-level-returns-seen-less-attractive-vs-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 15:58:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Chord Energy cut at BMO as asset-level returns seen less attractive vs. peers"
-    },
-    {
-     "title": "Brady Q1 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4680113-brady-q1-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 15:58:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brady Q1 2027 Earnings Preview"
-    },
-    {
-     "title": "美国农业部被控对数十亿只鸡实施不人道屠宰",
-     "link": "https://finance.eastmoney.com/news/1351,202612083949338373.html",
-     "pubDate": "Tue, 08 Dec 2026 04:56:20 +0800",
-     "summary": "一家动物福利非营利组织和一名兽医已对美国农业部（USDA）提起诉讼，指控该机构未能执行针对鸡和其他家禽的联邦人道屠宰保护法。诉讼指出，美国农业部对《人道屠宰方法法案》的解释存在错误，将家禽排除在其保护范围之外；而鸡和其他家养鸟类在法律上应被归类为“牲畜”（livestock）。原告依据《行政程序法》提起诉讼，要求法院宣布家禽属于“牲畜”，并命令美国农业部制定并执行针对鸟类的人道屠宰标准。 （文章来源：华尔街见闻）",
-     "source": "东方财富股票",
-     "zh": "美国农业部被控对数十亿只鸡实施不人道屠宰"
-    },
-    {
-     "title": "投资者权衡财政方案，巴西雷亚尔走强而股市回落",
-     "link": "https://finance.eastmoney.com/news/1351,202612083949338061.html",
-     "pubDate": "Tue, 08 Dec 2026 04:56:20 +0800",
-     "summary": "在拉丁美洲迎来央行利率决议密集周之际，投资者正权衡巴西政府推出的财政一揽子计划，周一巴西股市及美元债券走低，而雷亚尔汇率走强。 巴西Bovespa指数回吐早盘涨幅并下跌0.6%，雷亚尔兑美元微涨0.3%，2030年和2029年到期的美元债券小幅走低。 智利比索上涨0.4%，股市下跌0.5%。 秘鲁索尔在本周晚些时候央行利率决议前走强0.2%，经济学家普遍预计秘鲁央行将加息25个基点。 MSCI拉丁美洲股票指数跌0.6%，而拉美货币指数基本持平。 墨西哥比索跌0.3%，股市跌0.7%。 委内瑞拉存量主权债券走高，其中原定于2022年和2019年到期的债券每美元面值上涨逾3美分。 （文章来源：华尔",
-     "source": "东方财富股票",
-     "zh": "投资者权衡财政方案，巴西雷亚尔走强而股市回落"
-    },
-    {
      "title": "The Fed&apos;s looming interest rate increase is the easy part. What comes next will be harder",
      "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
      "pubDate": "Mon, 07 Dec 2026 20:42:19 GMT",
      "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
      "source": "CNBC",
      "zh": "The Fed&apos;s looming interest rate increase is the easy part. What comes next will be harder"
-    },
-    {
-     "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 20:30:00 GMT",
-     "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-     "source": "MarketWatch",
-     "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
-    },
-    {
-     "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
-     "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 20:24:00 GMT",
-     "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows",
-     "source": "MarketWatch",
-     "zh": "A growing share of retirees say they saved far too little — and rising costs are hitting hard"
-    },
-    {
-     "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-     "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 20:08:00 GMT",
-     "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
-     "source": "MarketWatch",
-     "zh": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors"
-    },
-    {
-     "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-     "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 20:06:00 GMT",
-     "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
-     "source": "MarketWatch",
-     "zh": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 20:00:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
     },
     {
      "title": "Nvidia shares fall 7% after delay to quarterly report",
@@ -2474,12 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia"
     },
     {
-     "title": "礼来宣布300亿美元回购，减肥药破纪录：80周减重25.7%，正面击败Zepbound",
-     "link": "https://wallstreetcn.com/articles/3787530",
-     "pubDate": "Tue, 08 Dec 2026 03:05:38 +0800",
-     "summary": "礼来公司新一代减肥药retatrutide在三期直接对比试验中首次在减重效果上超越Zepbound，成为迄今临床试验中疗效最强的肠促胰素类减肥药物。这一数据不仅为retatrutide的商业化奠定基础，也可能帮助礼来将其在肥胖症治疗市场的主导地位延续至下一个十年。 礼来周一公布数据显示，在80周的三期临床试验中，retatrutide组患者平均减轻体重25.7%，约68磅；而Zepbound组同期减重20.3%，约53磅。这是首次有药物在三期头对头试验中直接证明优于Zepbound。 公司计划于2027年第一季度向美国食品药品监督管理局（FDA）提交该药物的肥胖症适应症上市申请。 礼来周一还宣",
-     "source": "华尔街见闻",
-     "zh": "礼来宣布300亿美元回购，减肥药破纪录：80周减重25.7%，正面击败Zepbound"
+     "title": "Metro Bank business customers shut out of accounts for several days",
+     "link": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Mon, 07 Dec 2026 18:54:00 GMT",
+     "summary": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
+     "source": "Finextra",
+     "zh": "Metro Bank business customers shut out of accounts for several days"
     }
    ]
   },
@@ -2489,6 +2489,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Nancy Grace Roman telescope shows off its 'superpowers' with stunning debut photos of the universe",
+     "link": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
+     "pubDate": "Mon, 07 Dec 2026 21:09:53 +0000",
+     "summary": "On Dec. 7, NASA revealed the debut images from the Nancy Grace Roman Space Telescope. With some spanning 10 billion pixels, \"there is no screen on Earth capable of displaying them at full resolution,\" the agency said.",
+     "source": "Live Science",
+     "zh": "Nancy Grace Roman telescope shows off its 'superpowers' with stunning debut photos of the universe"
+    },
     {
      "title": "Glow-in-the-dark scorpion found in the Atacama Desert is a never-before-seen species",
      "link": "https://www.livescience.com/animals/spiders-arachnids/glow-in-the-dark-scorpion-found-in-the-atacama-desert-is-a-never-before-seen-species",
@@ -2584,14 +2592,6 @@ window.INDUSTRY_DATA = {
      "summary": "Hidden in the Gaia space telescope's incredible new map of the Milky Way are 23 newfound \"dormant\" black holes, including the closest black hole to Earth ever detected.",
      "source": "Live Science",
      "zh": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars"
-    },
-    {
-     "title": "How many black holes are in the Milky Way?",
-     "link": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way",
-     "pubDate": "Sun, 06 Dec 2026 10:00:00 +0000",
-     "summary": "Scientists have observed only a tiny fraction of the black holes predicted to exist. How many are there in our galaxy?",
-     "source": "Live Science",
-     "zh": "How many black holes are in the Milky Way?"
     },
     {
      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",

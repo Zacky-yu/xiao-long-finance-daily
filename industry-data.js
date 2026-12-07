@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 05:32:11",
+ "generated_at": "2026/12/8 05:48:44",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,10 +1746,34 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "California orders wireless carriers to publish accurate signal strength maps",
+     "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+     "pubDate": "Mon, 07 Dec 2026 21:41:12 +0000",
+     "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+     "source": "Ars Technica",
+     "zh": "California orders wireless carriers to publish accurate signal strength maps"
+    },
+    {
+     "title": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter&apos;s closed-door interview last week (Joe Walsh/CBS News)",
+     "link": "https://www.techmeme.com/261207/p56#a261207p56",
+     "pubDate": "Mon, 07 Dec 2026 16:35:06 -0500",
+     "summary": "Joe Walsh / CBS News : The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week &nbsp; &mdash;&nbsp; Two House committees have released a transcript of their hourslong interview with Nvidia general counsel Tim ",
+     "source": "Techmeme",
+     "zh": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter&apos;s closed-door interview last week (Joe Walsh/CBS News)"
+    },
+    {
+     "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+     "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+     "pubDate": "Mon, 07 Dec 2026 21:20:41 +0000",
+     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 8 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets"
+    },
+    {
      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
      "pubDate": "Mon, 07 Dec 2026 21:06:26 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 24 # Comments: 0",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 78 # Comments: 2",
      "source": "Hacker News",
      "zh": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11"
     },
@@ -1773,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
      "link": "https://cohere.com/blog/transcribe-2",
      "pubDate": "Mon, 07 Dec 2026 19:49:54 +0000",
-     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 84 # Comments: 30",
+     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 111 # Comments: 38",
      "source": "Hacker News",
      "zh": "Cohere Transcribe 2: Open-Weight Speech Recognition"
     },
@@ -1789,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Disruption with GitHub Actions",
      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
      "pubDate": "Mon, 07 Dec 2026 19:30:37 +0000",
-     "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 65 # Comments: 24",
+     "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 70 # Comments: 32",
      "source": "Hacker News",
      "zh": "Disruption with GitHub Actions"
     },
@@ -1813,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Security Incident Follow-Up",
      "link": "https://hex.pm/blog/security-incident-follow-up",
      "pubDate": "Mon, 07 Dec 2026 18:57:37 +0000",
-     "summary": "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 20 # Comments: 5",
+     "summary": "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 21 # Comments: 5",
      "source": "Hacker News",
      "zh": "Security Incident Follow-Up"
     },
@@ -1898,28 +1922,12 @@ window.INDUSTRY_DATA = {
      "zh": "Have I Been Pwned: DoorDash&apos;s data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations (Zack Whittaker/TechCrunch)"
     },
     {
-     "title": "Source: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers&apos; Chase cards to make purchases on their behalf (Yueqi Yang/The Information)",
-     "link": "https://www.techmeme.com/261207/p50#a261207p50",
-     "pubDate": "Mon, 07 Dec 2026 13:00:00 -0500",
-     "summary": "Yueqi Yang / The Information : Source: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers' Chase cards to make purchases on their behalf &nbsp; &mdash;&nbsp; JPMorgan Chase is in talks with several leading AI firms about setting up direct integration",
-     "source": "Techmeme",
-     "zh": "Source: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers&apos; Chase cards to make purchases on their behalf (Yueqi Yang/The Information)"
-    },
-    {
      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
      "pubDate": "Mon, 07 Dec 2026 17:52:54 +0000",
      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
      "source": "Ars Technica",
      "zh": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious"
-    },
-    {
-     "title": "Ask HN: Is Learning a Waste of Time?",
-     "link": "https://news.ycombinator.com/item?id=50797973",
-     "pubDate": "Mon, 07 Dec 2026 17:37:36 +0000",
-     "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the t",
-     "source": "Hacker News",
-     "zh": "Ask HN: Is Learning a Waste of Time?"
     },
     {
      "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《永远不要在朋友圈分享 3 件事》 这几年，我观察到一个挺有意思的现象。 身边那些在各自领域拿到结果的人，或者是取得世俗意义上成功的人，他们的朋友圈，往往都有点无聊。 他们不太发计划，也不太发自己的心情，几乎从来不分享家里的事。偶尔更新一条，要么是转发一条新闻，要么是一篇行业文章。 反倒是另一些人，朋友圈很热闹。今天宣布要开始健身，明天暗示有好消息要公布，偶尔深夜，还会发一段意有所指的长文。但过一阵子，你会发现，这些好像都没了下文。 后来我慢慢想明白了。区别不在于发得多还是发得少，而在于发的是什么。后一种人",
      "source": "虎嗅",
      "zh": "永远不要在朋友圈分享3件事"
-    },
-    {
-     "title": "日本考虑上调高度专门职在留资格的年收入要求",
-     "link": "https://www.solidot.org/story?sid=86105",
-     "pubDate": "Tue, 08 Dec 2026 00:01:08 +0800",
-     "summary": "日本考虑提高面向拥有专业知识和技能的外国人发放的“高度专门职”在留资格的门槛。“高度专门职”分为学术、技术、经营三类。各自又有“1 号”、以及“1 号”资格持有者在日本居留一定时期后转为无居留期限的“2 号”。目前学术类没有年收入要求，技术类和经营类的 1 号和 2 号均要求最低年收入达到 300 万日元。入管厅正在讨论把学术类和技术类的 1 号上调至 400 万日元、2号上调至 700 万日元，把经营类的 1 号上调至 900 万日元、2 号上调至 1500 万日元。",
-     "source": "Solidot",
-     "zh": "日本考虑上调高度专门职在留资格的年收入要求"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google Messages may soon let you save one draft across multiple chats",
+     "link": "https://www.androidauthority.com/google-messages-bulk-draft-saving-3743668/",
+     "pubDate": "Mon, 07 Dec 2026 21:38:52 +0000",
+     "summary": "Just in time for the holiday season!",
+     "source": "Android Authority",
+     "zh": "Google Messages may soon let you save one draft across multiple chats"
+    },
+    {
+     "title": "Amazon is beta testing Author Notes in the Kindle app",
+     "link": "https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app/",
+     "pubDate": "Mon, 07 Dec 2026 21:34:05 +0000",
+     "summary": "Think directors' commentaries in films, but for your ebooks.",
+     "source": "Engadget",
+     "zh": "Amazon is beta testing Author Notes in the Kindle app"
+    },
     {
      "title": "CarPlay’s growing AI app lineup now includes Muse",
      "link": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
@@ -2122,14 +2138,6 @@ window.INDUSTRY_DATA = {
      "zh": "Save $59 on the BOTSLAB G980H 4K front and rear dash cam"
     },
     {
-     "title": "The eero 6 mesh router is back at its $54.99 low",
-     "link": "https://www.androidauthority.com/eero-6-mesh-router-deal-3743620/",
-     "pubDate": "Mon, 07 Dec 2026 19:13:37 +0000",
-     "summary": "Amazon's eero 6 Wi-Fi 6 mesh router is 39% off, matching its lowest price.",
-     "source": "Android Authority",
-     "zh": "The eero 6 mesh router is back at its $54.99 low"
-    },
-    {
      "title": "Samsung’s Galaxy Watch 9 down to $254 before holidays, plus extras",
      "link": "https://9to5google.com/2026/12/07/samsungs-galaxy-watch-9-deal/",
      "pubDate": "Mon, 07 Dec 2026 19:02:50 +0000",
@@ -2202,14 +2210,6 @@ window.INDUSTRY_DATA = {
      "zh": "Only two Galaxy S27 models are now rumored to get a price hike"
     },
     {
-     "title": "The Light Phone III now has a third-party library of apps and tools",
-     "link": "https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/",
-     "pubDate": "Mon, 07 Dec 2026 17:55:41 +0000",
-     "summary": "This includes an internet radio and NYC subway tracker.",
-     "source": "Engadget",
-     "zh": "The Light Phone III now has a third-party library of apps and tools"
-    },
-    {
      "title": "Apple is exploring a leather-like replacement for TechWoven cases",
      "link": "https://www.gsmarena.com/apple_is_exploring_a_leatherlike_replacement_for_techwoven_cases-news-75803.php",
      "pubDate": "Mon, 07 Dec 2026 17:37:02 +0100",
@@ -2242,12 +2242,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+     "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+     "pubDate": "Mon, 07 Dec 2026 21:44:32 GMT",
+     "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+     "source": "CNBC",
+     "zh": "SpaceX and Tesla terminate merger talks after valuation clash"
+    },
+    {
+     "title": "Vail Resorts extends Telluride partnership; Oasis urges election of Chapek and Hudson to board",
+     "link": "https://seekingalpha.com/news/4680116-vail-resorts-extends-telluride-partnership-oasis-urges-election-of-chapek-and-hudson-to-board?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:41:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Vail Resorts extends Telluride partnership; Oasis urges election of Chapek and Hudson to board"
+    },
+    {
+     "title": "Star Group GAAP EPS of -$0.10, revenue of $293.5M",
+     "link": "https://seekingalpha.com/news/4680149-star-group-gaap-eps-of-0_10-revenue-of-293_5m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:39:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Star Group GAAP EPS of -$0.10, revenue of $293.5M"
+    },
+    {
+     "title": "Toll Brothers GAAP EPS of $4.11 misses by $0.74, revenue of $3.55B beats by $40M",
+     "link": "https://seekingalpha.com/news/4680147-toll-brothers-gaap-eps-of-4_11-misses-by-0_74-revenue-of-3_55b-beats-by-40m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:37:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Toll Brothers GAAP EPS of $4.11 misses by $0.74, revenue of $3.55B beats by $40M"
+    },
+    {
      "title": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript",
      "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-     "pubDate": "Mon, 07 Dec 2026 21:28:12 GMT",
+     "pubDate": "Mon, 07 Dec 2026 21:36:58 GMT",
      "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
      "source": "CNBC",
      "zh": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript"
+    },
+    {
+     "title": "Wall Street’s AI trade unwinds with a stable VIX, catalysts defined, says SA Analyst",
+     "link": "https://seekingalpha.com/news/4680145-wall-street-s-ai-trade-unwinds-with-a-stable-vix-catalysts-defined-says-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:36:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Wall Street’s AI trade unwinds with a stable VIX, catalysts defined, says SA Analyst"
+    },
+    {
+     "title": "JPMorgan adds former Speaker of the House Paul Ryan to its board",
+     "link": "https://seekingalpha.com/news/4680134-jpmorgan-adds-former-speaker-of-the-house-paul-ryan-to-its-board?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:34:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "JPMorgan adds former Speaker of the House Paul Ryan to its board"
+    },
+    {
+     "title": "Purple Biotech prices $3.25M public offering",
+     "link": "https://seekingalpha.com/news/4680137-purple-biotech-prices-3_25m-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:34:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Purple Biotech prices $3.25M public offering"
+    },
+    {
+     "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+     "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 21:30:00 GMT",
+     "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
+     "source": "MarketWatch",
+     "zh": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings"
     },
     {
      "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
@@ -2258,68 +2322,12 @@ window.INDUSTRY_DATA = {
      "zh": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound"
     },
     {
-     "title": "ETRACS 2xMonthly Pay Leveraged US Small Cap High Dividend ETN declares $0.0411 dividend",
-     "link": "https://seekingalpha.com/news/4680136-etracs-2xmonthly-pay-leveraged-us-small-cap-high-dividend-etn-declares-0_0411-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:26:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "ETRACS 2xMonthly Pay Leveraged US Small Cap High Dividend ETN declares $0.0411 dividend"
-    },
-    {
-     "title": "ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN declares $0.0765 dividend",
-     "link": "https://seekingalpha.com/news/4680135-etracs-monthly-pay-1_5x-leveraged-mortgage-reit-etn-declares-0_0765-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:25:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN declares $0.0765 dividend"
-    },
-    {
-     "title": "ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN declares $0.2061 dividend",
-     "link": "https://seekingalpha.com/news/4680133-etracs-monthly-pay-1_5x-leveraged-closed-end-fund-index-etn-declares-0_2061-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:25:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN declares $0.2061 dividend"
-    },
-    {
-     "title": "ETRACS 2xMonthly Pay Leveraged Preferred Stock Index ETN declares $0.076 dividend",
-     "link": "https://seekingalpha.com/news/4680131-etracs-2xmonthly-pay-leveraged-preferred-stock-index-etn-declares-0_076-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:24:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "ETRACS 2xMonthly Pay Leveraged Preferred Stock Index ETN declares $0.076 dividend"
-    },
-    {
-     "title": "Opera begins trading on Nasdaq, replacing ADSs",
-     "link": "https://seekingalpha.com/news/4680121-opera-begins-trading-on-nasdaq-replacing-adss?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:24:46 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Opera begins trading on Nasdaq, replacing ADSs"
-    },
-    {
      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
      "pubDate": "Mon, 07 Dec 2026 21:24:00 GMT",
      "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
      "source": "MarketWatch",
      "zh": "Two reasons why CoreWeave and other neocloud stocks fell on Monday"
-    },
-    {
-     "title": "ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B declares $0.0946 dividend",
-     "link": "https://seekingalpha.com/news/4680130-etracs-monthly-pay-2xleveraged-us-high-dividend-low-volatility-etn-series-b-declares-0_0946?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:23:02 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B declares $0.0946 dividend"
-    },
-    {
-     "title": "富时A50期指连续夜盘收跌0.06% 报12653点",
-     "link": "https://finance.eastmoney.com/news/1351,202612083949340484.html",
-     "pubDate": "Tue, 08 Dec 2026 05:20:47 +0800",
-     "summary": "富时A50期指连续夜盘收跌0.06%，报12653点。",
-     "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收跌0.06% 报12653点"
     },
     {
      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
@@ -2338,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors"
     },
     {
-     "title": "礼来宣布300亿美元回购 减肥药破纪录：80周减重25.7% 正面击败Zepbound",
-     "link": "https://stock.eastmoney.com/news/1611,202612073949285250.html",
-     "pubDate": "Tue, 08 Dec 2026 05:13:04 +0800",
-     "summary": "礼来 公司新一代 减肥药 retatrutide在三期直接对比试验中首次在减重效果上超越Zepbound，成为迄今临床试验中疗效最强的肠促胰素类 减肥药 物。这一数据不仅为retatrutide的商业化奠定基础，也可能帮助 礼来 将其在肥胖症治疗市场的主导地位延续至下一个十年。 礼来 周一公布数据显示，在80周的三期临床试验中，retatrutide组患者平均减轻体重25.7%，约68磅；而Zepbound组同期减重20.3%，约53磅。这是首次有药物在三期头对头试验中直接证明优于Zepbound。 公司计划于2027年第一季度向美国食品药品监督管理局（FDA）提交该药物的肥胖症适应症上市申请",
-     "source": "东方财富股票",
-     "zh": "礼来宣布300亿美元回购 减肥药破纪录：80周减重25.7% 正面击败Zepbound"
-    },
-    {
      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
      "pubDate": "Mon, 07 Dec 2026 21:11:00 GMT",
@@ -2360,22 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国副总统万斯就其介入并促成英伟达重新聘任首席执行官黄仁勋一事作出公开辩护， 强调黄仁勋并非联邦调查的目标，美国政府仅向公司如实说明了情况。 周一，美国副总统万斯在的一场医疗主题活动上向记者表示， 他与美国司法部长Todd Blanche均可证实，黄仁勋目前及此前均未受到联邦调查。 万斯表示： 我们告诉黄仁勋的是，他没有受到调查，因为事实确实如此，我们只是说出了真相。 此外万斯强调将敦促美国国会尽快推进出口管制立法，以确保美国顶尖技术不会落入错误之手。 此前，美国高层直接介入科技巨头高管任免，不仅引发国会对英伟达公司治理与出口合规前景的密集审查，也让市场高度关注地缘政治与监管因素对这家全球人工",
      "source": "华尔街见闻",
      "zh": "万斯为游说英伟达董事会复聘黄仁勋辩护：强调对方未受联邦调查"
-    },
-    {
-     "title": "刚果（金）重启出口禁令 巨量库存成定价权“拦路虎”",
-     "link": "https://stock.eastmoney.com/news/1768,202612083949340093.html",
-     "pubDate": "Tue, 08 Dec 2026 05:07:55 +0800",
-     "summary": "全球最大 钴 供应国刚果（金）正加倍押注出口管控以争夺市场定价权，但面对境内不断膨胀的巨量库存以及内外复杂的政治博弈，这一尝试正变得愈发棘手。 12月7日，据路透社报道，刚果（金）战略矿产监管机构ARECOMS已宣布再次全面禁止 钴 出口，直至另行通知。 此举旨在遏制近期因需求疲软与高库存引发的价格回调，此前 钴 价在11月初再次跌破每磅20美元大关。 尽管去年的出口限制曾成功推动价格翻倍，但 供应链此前囤积的大量库存以及当地头部矿业巨头持续积累的未售出库存，正在削弱出口禁令对市场的提振效果。 此外，全球围绕关键矿产资源的地缘政治竞争，以及刚果（金）国内手工采矿工人群体的不满情绪，进一步压缩了",
-     "source": "东方财富股票",
-     "zh": "刚果（金）重启出口禁令 巨量库存成定价权“拦路虎”"
-    },
-    {
-     "title": "美股空头重新集结：标普500期货下跌 未平仓合约回升 12月反弹面临考验",
-     "link": "https://stock.eastmoney.com/news/1611,202612083949340141.html",
-     "pubDate": "Tue, 08 Dec 2026 05:07:54 +0800",
-     "summary": "美股刚刚经历了一轮空头回补推动的反弹，新的看跌信号却开始浮现。 彭博社援引 期货 市场持仓数据指出， E-mini标普500 期货 价格连续第二个交易日下跌，与此同时，未平仓合约（Open Interest，OI）重新增加。这一组合意味着，市场可能正在重新建立空头头寸，12月初的反弹或已开始失去动能。 此前，11月美股经历了一轮明显调整，AI相关股票遭到抛售，投资者对科技巨头庞大的AI资本开支、投资回报以及行业估值的担忧持续升温。进入12月后，随着部分投资者回补空头，美股一度出现反弹，市场情绪有所修复。 但最新的 期货 持仓变化显示，投资者的看跌押注可能正在重新积累。虽然目前未平仓合约的增幅还",
-     "source": "东方财富股票",
-     "zh": "美股空头重新集结：标普500期货下跌 未平仓合约回升 12月反弹面临考验"
     },
     {
      "title": "AI债务狂潮颠覆美国债市40年格局：投资级公司债规模超过抵押贷款支持证券",
@@ -2418,28 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国战略石油储备库存降至1982年有记录以来最低水平"
     },
     {
-     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-     "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-     "pubDate": "Mon, 07 Dec 2026 21:04:23 GMT",
-     "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-     "source": "CNBC",
-     "zh": "SpaceX and Tesla terminate merger talks after valuation clash"
-    },
-    {
      "title": "美股收盘：三大指数集体收跌、费城半导体指数跌近4% 特斯拉大跌超10%",
      "link": "https://finance.eastmoney.com/news/1345,202612073949255885.html",
      "pubDate": "Tue, 08 Dec 2026 05:00:10 +0800",
      "summary": "美东时间周一，美股三大指数集体下跌，截至收盘 ，纳指跌1.49%，标普500指数跌1.02%，道指跌0.67%。 费城 半导体 指数跌3.96%。 英伟达 跌超5%，连跌4个交易日，累跌16.3%。 Anthropic 跌约8%，终结7连涨。 特斯拉 跌超10%， SpaceX 跌近3%，消息面上， 特斯拉 与 SpaceX 终止业务合并谈判。 Meta涨超4%，创10月下旬以来收盘新高。存储股大跌， 闪迪 跌超11%， 希捷科技 、 美光科技 跌逾7%， SK海力士 跌超5%。 纳斯达克 中国金龙指数收涨1.23%， 虎虎科技 涨12.75%，DCX涨12.62%， 涂鸦智能 涨6.62%，",
      "source": "东方财富资讯",
      "zh": "美股收盘：三大指数集体收跌、费城半导体指数跌近4% 特斯拉大跌超10%"
-    },
-    {
-     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 21:00:00 GMT",
-     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     {
      "title": "The Fed&apos;s looming interest rate increase is the easy part. What comes next will be harder",
@@ -2480,6 +2448,38 @@ window.INDUSTRY_DATA = {
      "summary": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
      "source": "Finextra",
      "zh": "Metro Bank business customers shut out of accounts for several days"
+    },
+    {
+     "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+     "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+     "pubDate": "Mon, 07 Dec 2026 12:58:00 -0500",
+     "summary": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+     "source": "SEC",
+     "zh": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme"
+    },
+    {
+     "title": "美股开启“23小时”交易时代 机构：初期夜盘流动性偏弱 对中国市场冲击有限",
+     "link": "https://hk.eastmoney.com/news/11362,202612083949322458.html",
+     "pubDate": "Tue, 08 Dec 2026 01:39:29 +0800",
+     "summary": "自北京时间12月7日10时起， 纳斯达克 等5家美国交易所正式启动 每周5天、每天23小时的交易机制 。从首日运行情况来看，美股夜盘平稳开局，包括 苹果 、 微软 、 特斯拉 和 SpaceX 在内的主要大型科技股表现稳定， 英伟达 股价波动相对较大。 对亚洲投资者而言，美股新增交易时段覆盖亚洲主要市场白天时段。部分业内人士认为，美股延长交易对中国市场的实质冲击有限，但可能改变突发事件定价的时间节奏，A股科技成长板块日内波动率或放大，港股定价“颗粒度”将更细。 初期隔夜时段流动性偏弱 当地时间12月6日， 纳斯达克 和纽约证券交易所旗下 电子 交易平台NYSE Arca推出隔夜交易时段，落地2",
+     "source": "东方财富资讯",
+     "zh": "美股开启“23小时”交易时代 机构：初期夜盘流动性偏弱 对中国市场冲击有限"
+    },
+    {
+     "title": "昨日黄金类基金净值纷纷走高",
+     "link": "http://www.eeo.com.cn/2026/1208/1116724.shtml",
+     "pubDate": "Tue, 08 Dec 2026 01:26:21 +0800",
+     "summary": "12月7日，多只黄金主题ETF（交易型开放式指数基金）净值走高，截至收盘，13只产品当日净值增长率均超3%；其中有12只产品成交额超过1亿元，黄金ETF华安成交额为44.37亿元，位居首位。此外，易方达黄金主题C美元和诺安全球黄金A等产品，月内净值增长率也都在2%以上，显示出持有贵金属类资产的基金在该阶段获得了较好的收益。 金价走势方面，12月7日，纽约商品交易所（COMEX）黄金期货2月份合约在3800美元/盎司一线震荡，整...",
+     "source": "经济观察网",
+     "zh": "昨日黄金类基金净值纷纷走高"
+    },
+    {
+     "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+     "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+     "pubDate": "Mon, 07 Dec 2026 12:09:00 -0500",
+     "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+     "source": "SEC",
+     "zh": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors"
     }
    ]
   },
@@ -2489,6 +2489,22 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "See the first images from NASA’s Roman space telescope",
+     "link": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+     "pubDate": "Mon, 07 Dec 2026 21:33:37 +0000",
+     "summary": "The Nancy Grace Roman Space Telescope’s wide eye captures vast expanses in high detail at unprecedented speed, probing for dark energy, exoplanets and more.",
+     "source": "Science News",
+     "zh": "See the first images from NASA’s Roman space telescope"
+    },
+    {
+     "title": "Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania",
+     "link": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania",
+     "pubDate": "Mon, 07 Dec 2026 21:29:34 +0000",
+     "summary": "Archaeologists have unearthed six gold-covered wreaths crafted to look like myrtle and ivy, likely given to the deceased as grave goods more than two millennia ago.",
+     "source": "Live Science",
+     "zh": "Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania"
+    },
     {
      "title": "Nancy Grace Roman telescope shows off its 'superpowers' with stunning debut photos of the universe",
      "link": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
@@ -2584,14 +2600,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new glue called TALhesin aims to prevent chromosomal errors that become more likely in eggs as they age, hindering fertility.",
      "source": "Live Science",
      "zh": "Scientists invent a molecular 'glue' to help restore viability of aging eggs"
-    },
-    {
-     "title": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
-     "link": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
-     "pubDate": "Sun, 06 Dec 2026 11:00:00 +0000",
-     "summary": "Hidden in the Gaia space telescope's incredible new map of the Milky Way are 23 newfound \"dormant\" black holes, including the closest black hole to Earth ever detected.",
-     "source": "Live Science",
-     "zh": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars"
     },
     {
      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
@@ -2696,14 +2704,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bones discovered on a remote Indonesian island suggest that the kangaroo-like creatures were among the first animals deliberately transported by boat.",
      "source": "Science News",
      "zh": "People may have sailed the seas with wallabies in tow 42,000 years ago"
-    },
-    {
-     "title": "An old weapon against malaria might work again",
-     "link": "https://www.sciencenews.org/article/chloroquine-malaria-drug-artemisinin",
-     "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
-     "summary": "Ghana ended treatment with chloroquine decades ago when the malaria parasite gained resistance. Now it may be susceptible to the drug again.",
-     "source": "Science News",
-     "zh": "An old weapon against malaria might work again"
     },
     {
      "title": "Exploring the “quality of life” factor in drug development",

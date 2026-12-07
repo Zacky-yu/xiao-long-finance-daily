@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 09:22:10",
+ "generated_at": "2026/12/7 09:32:01",
  "recent_days": 7,
  "industries": [
   {
@@ -1745,12 +1745,44 @@
    "total": 18,
    "items": [
     {
+     "title": "日本短剧App投放跑量后，充值回款周期多少天算正常？",
+     "link": "https://www.baijing.cn/question/639212",
+     "pubDate": "Mon, 07 Dec 2026 01:25:07 +0000",
+     "summary": "日本短剧App起量中，投TikTok和Google UAC为主，月投放预算约15万美元，团队8人。用户充值走App Store/Google Play内购加本地运营商代扣，现在内购回款到公司账户约45天，运营商代扣要60天以上，现金流压得很紧。试过接入第三方支付聚合缩短到T+7，但日本用户对内购外支付信任度低，转化率掉了约18%。卡在回款周期和转化率之间怎么取舍——日本市场短剧App内购回款45天是否已经算正常水平，还是该继续压运营商代扣这条线？",
+     "source": "白鲸出海",
+     "zh": "日本短剧App投放跑量后，充值回款周期多少天算正常？"
+    },
+    {
      "title": "2026年汽车圈最狠的真相：人走了，椅子也没了",
      "link": "https://www.huxiu.com/article/4911383.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 09:12:20 +0800",
      "summary": "本文来自微信公众号： BusinessCars ，作者：匹诺 市场不再增长，甚至在萎缩，蛋糕不仅不变大，还在变小。 2026年的中国车市，谁年初还在盼“温和复苏”，到年中基本都醒过来了。特别是在上半年成绩单出来的时候，行业里很多人都傻了。产销双双往下掉，零售端同比直接萎缩超21%，全行业平均利润率跌破3.4%，创了近十年的最低纪录。 更难看的是什么？十大汽车集团，年度目标完成率普遍才35%到41%。也就是说上半年都过完了，全年任务连一半都没摸到。 这种局面谁扛得住，目标完不成，后面就是产能放空、渠道崩盘、现金流吃紧，再往下滑就是系统性风险。 而没等来回暖，年底还有一场停不下来的人事地震在等着。",
      "source": "虎嗅",
      "zh": "2026年汽车圈最狠的真相：人走了，椅子也没了"
+    },
+    {
+     "title": "任天堂封堵《塞尔达传说：时之笛》重制版速通漏洞，部分玩家不满",
+     "link": "https://www.ithome.com/1/037/829.htm",
+     "pubDate": "Mon, 07 Dec 2026 01:11:52 GMT",
+     "summary": "IT之家 12 月 7 日消息，任天堂在《塞尔达传说：时之笛》重制版 1.1.3 更新里修复了“亡者之厅”计时挑战的 Bug。普通玩家认可这些修复，但对于 Switch 2 上的竞速速通玩家而言，又少了一个可用捷径。 据IT之家了解，普通玩家通关这部重制版大约需要 20 小时。原版 N64 版本存在内存漏洞，速通玩家可以借此跳过大量流程，2024 年 CountLG 创下纪录，用时不到 3 分 48 秒。Switch 2 重制版虽然删掉了这个经典漏洞，却又诞生了新的捷径。 补丁封堵历程： 发售前的 1.1.1：废掉钩索储存（hookshot storage）技巧，这个技巧可以把林克直接送到原本",
+     "source": "IT之家",
+     "zh": "任天堂封堵《塞尔达传说：时之笛》重制版速通漏洞，部分玩家不满"
+    },
+    {
+     "title": "鸿蒙智行智界品牌之夜定档 12 月 17 日",
+     "link": "https://www.ithome.com/1/037/828.htm",
+     "pubDate": "Mon, 07 Dec 2026 01:11:26 GMT",
+     "summary": "IT之家 12 月 7 日消息，智界汽车官方今日宣布， 鸿蒙智行智界品牌之夜定档 12 月 17 日举行 。 据IT之家此前报道， 今年 11 月底，智界汽车官宣迎来第 20 万台整车下线 。三年沉淀，智界逐步完成从一款车到覆盖轿车、SUV、MPV 多个产品品类的拓展。 IT之家注：智界汽车（LUXEED）是由华为与奇瑞汽车合作推出的高端智能汽车品牌，属鸿蒙智行体系，融合华为智能技术与奇瑞整车制造优势，产品搭载 HarmonyOS 鸿蒙座舱及华为 ADS 智驾系统等。另外，奇瑞去年 8 月与华为在深圳进行了智界品牌战略 2.0 合作协议签约， 正式宣布品牌进入 2.0 阶段 。 今年 10 月",
+     "source": "IT之家",
+     "zh": "鸿蒙智行智界品牌之夜定档 12 月 17 日"
+    },
+    {
+     "title": "小米手表 6 将于 12 月 10 日发布：46mm 钛金属表体、首发专业网球模式",
+     "link": "https://www.ithome.com/1/037/826.htm",
+     "pubDate": "Mon, 07 Dec 2026 01:10:14 GMT",
+     "summary": "IT之家 12 月 7 日消息，小米 18 标准版手机将于 12 月 10 日晚 7 点发布，目前“小米智能生态”官方微博发文，确认相应发布会也将推出全新小米手表 6，系列产品定位为全智能旗舰腕表。 京东 小米手表 6 待发布 直达链接 根据官方预热，该产品提供 46mm 钛金属表体，蓝宝石玻璃屏幕。支持全新连续手势操控功能，同时首发专业网球模式，支持 150+ 运动，并配备高精度健康模组，支持 ECG 心电分析。",
+     "source": "IT之家",
+     "zh": "小米手表 6 将于 12 月 10 日发布：46mm 钛金属表体、首发专业网球模式"
     },
     {
      "title": "2026年的硅谷，新一代华人上桌",
@@ -1761,12 +1793,28 @@
      "zh": "2026年的硅谷，新一代华人上桌"
     },
     {
+     "title": "小米 18 手机定档 12 月 10 日发布：搭载高通第六代骁龙 8 至尊版处理器，双 2 亿徕卡影像",
+     "link": "https://www.ithome.com/1/037/825.htm",
+     "pubDate": "Mon, 07 Dec 2026 01:07:45 GMT",
+     "summary": "IT之家 12 月 7 日消息，小米官方今日宣布，全新小米 18 定档 12 月 10 日晚 7 点发布。 从官方放出的预热海报可以看到，小米 18 仍由小米与徕卡联合研发，主打“徕卡光学，传奇一瞬”。 IT之家注意到，小米 18 此前已现身 Geekbench 基准测试数据库，该机搭载高通第六代骁龙 8 至尊版（Snapdragon 8 Elite Gen 6），配备 16GB 运行内存，Geekbench 6 单核成绩超 3800 分，多核超过 10300 分。 结合此前消息，小米 18 屏幕延续小尺寸旗舰路线，采用 6.4 英寸 1.5K OLED 直屏，升级为 M11 发光材料，但未配",
+     "source": "IT之家",
+     "zh": "小米 18 手机定档 12 月 10 日发布：搭载高通第六代骁龙 8 至尊版处理器，双 2 亿徕卡影像"
+    },
+    {
      "title": "周沅帆：中国低利率环境与境内外利率鸿沟研究",
      "link": "https://www.huxiu.com/article/4911381.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 09:07:20 +0800",
      "summary": "本文来自微信公众号： 北大汇丰PFR ，作者：周沅帆 随着全球低利率周期持续演变以及国内经济结构性转型的不断深化，我国已经正式迈入历史性低利率运行阶段。2018年以来，我国各主要政策利率均显著下行。进入2026年，我国债券市场利率债收益率延续低位徘徊，短端利率快速回落，收益率曲线趋陡。 安融（香港）信用评级有限公司董事局主席周沅帆在《北大金融评论》发文指出，我国当前低利率环境是多因素叠加的结果。在宏观经济层面，我国经济增长进入高质量发展的“新常态”，经济增速回落至中速增长区间，带动利率中枢下移。在市场价格层面，通胀预期持续低迷，对长期名义利率形成明显压制。在结构转型层面，人口老龄化加剧、房地产",
      "source": "虎嗅",
      "zh": "周沅帆：中国低利率环境与境内外利率鸿沟研究"
+    },
+    {
+     "title": "为境外电诈团伙提供技术服务，公安部网安局公布帮助信息网络犯罪活动罪 5 起典型案例",
+     "link": "https://www.ithome.com/1/037/824.htm",
+     "pubDate": "Mon, 07 Dec 2026 01:04:47 GMT",
+     "summary": "IT之家 12 月 7 日消息，据央视新闻报道，全国公安网安部门深入推进“净网 —2026”专项行动，持续加大网络违法犯罪打击整治力度，维护网络空间安全有序。 今日，公布帮助信息网络犯罪活动罪 5 起典型案例 。 一、天津公安机关侦办的姚某某涉嫌帮助信息网络犯罪活动案 天津公安网安部门查明，犯罪嫌疑人姚某某租用服务器， 为境外电诈团伙提供技术服务 ，其行为涉嫌帮助信息网络犯罪活动罪。 目前，姚某某已被属地公安机关依法采取刑事强制措施，案件正在进一步侦办中。 二、山西公安网安部门侦办的闫某某涉嫌帮助信息网络犯罪活动案 山西长治公安网安部门查明，犯罪嫌疑人闫某某等人招揽下线人员采用技术方式拨打涉诈",
+     "source": "IT之家",
+     "zh": "为境外电诈团伙提供技术服务，公安部网安局公布帮助信息网络犯罪活动罪 5 起典型案例"
     },
     {
      "title": "黄仁勋的“不记得”把议员们整不会了",
@@ -1809,14 +1857,6 @@
      "zh": "马斯克：目标大约一周内向全美儿童发放第一批 SpaceX 股票，限售期结束后我个人再送一股"
     },
     {
-     "title": "华为自带线全能充移动电源（40W  10000）开售：5 色可选、新国标可上飞机，249 元",
-     "link": "https://www.ithome.com/1/037/822.htm",
-     "pubDate": "Mon, 07 Dec 2026 00:50:19 GMT",
-     "summary": "IT之家 12 月 7 日消息，华为自带线全能充移动电源（40W 10000）今日正式开售，定价 249 元。 京东 华为自带线全能充移动电源（40W 10000） 249 元 直达链接 这款移动电源主打轻薄便携， 机身薄至 15.6mm，轻至 190g ，采用竖条纹质感纹理设计，主打防滑亲肤，边角圆润过渡，辅以全隐藏线口设计可滑入口袋随行。 华为自带线全能充移动电源（40W 10000） 提供仲夏紫、晴空蓝、晨曦黄、栖霞粉、零度白五款配色可选 ，自带线颜色与机身配色保持一致。 这款移动电源内置 华为巨鲸高安全电芯 ，号称满足 500 多项安全设计基线要求、通过 1000 多项安全可靠性测试，",
-     "source": "IT之家",
-     "zh": "华为自带线全能充移动电源（40W  10000）开售：5 色可选、新国标可上飞机，249 元"
-    },
-    {
      "title": "Token钱包想得挺美",
      "link": "https://www.huxiu.com/article/4911377.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 08:49:56 +0800",
@@ -1825,44 +1865,12 @@
      "zh": "Token钱包想得挺美"
     },
     {
-     "title": "机械革命推出 JG87Y/Pro 系列键盘：87 键布局，提供 1KHz / 双 8KHz 回报率版本，129 元起",
-     "link": "https://www.ithome.com/1/037/820.htm",
-     "pubDate": "Mon, 07 Dec 2026 00:33:09 GMT",
-     "summary": "IT之家 12 月 7 日消息，机械革命现已在京东上架 JG87Y/Pro 系列键盘，其中标准版为 1KHz 回报率、Pro 版为双 8KHz 回报率，定价分别为 129 元起 / 279 元起。 京东 机械革命 JG87Y 键盘 129 元起 直达链接 京东 机械革命 JG87Y Pro 键盘 279 元起 直达链接 系列键盘均采用 87 键布局，使用 GASKET 结构，机身尺寸为 365x140x40mm，配备多功能实体旋钮与独立三状态指示灯，其中 JG87Y 重 735g，提供 11 套可调动态灯效；JG87Y Pro 重 888g，支持 14 套 RGB 灯效循环切换与板载本地存储，",
-     "source": "IT之家",
-     "zh": "机械革命推出 JG87Y/Pro 系列键盘：87 键布局，提供 1KHz / 双 8KHz 回报率版本，129 元起"
-    },
-    {
-     "title": "《GTA 6》发售不到一个月，玩家称从一张明信片里找到了疑似《GTA 7》的线索",
-     "link": "https://www.ithome.com/1/037/819.htm",
-     "pubDate": "Mon, 07 Dec 2026 00:30:46 GMT",
-     "summary": "IT之家 12 月 7 日消息，《GTA 6》正式发售还不到一个月，玩家就找到了他们认为是《GTA 7》的第一条线索。R 星花了大约八年开发《GTA 6》，而其距离《GTA 5》时隔约 13 年，但不少玩家已经开始猜想《GTA 7》以及它可能的故事地点。 这个新发现来自 Starlet 汽车旅馆前台架子上的一张明信片。玩家认为其是《GTA 7》的线索主要有两点依据：第一，摆放位置的架子标着数字“107”；第二，明信片上写着系列标志性地点 —— 自由城（Liberty City）。 IT之家注意到，这并不是《GTA 6》里第一次出现自由城相关彩蛋。杰森和露西娅的对话里也聊过搬去自由城开启新生活。",
-     "source": "IT之家",
-     "zh": "《GTA 6》发售不到一个月，玩家称从一张明信片里找到了疑似《GTA 7》的线索"
-    },
-    {
      "title": "Edge AI Daily 早报（12月7日）",
      "link": "https://www.tmtpost.com/8230962.html",
      "pubDate": "Mon, 07 Dec 2026 08:30:00 +0800",
      "summary": "后量子密码迁移与AI密码审计升温：OpenAI、Anthropic提前迁移，NSA设定2027/2030节点；Claude黎曼猜想证明引发署名争议；谷歌Antigravity周活破500万，OpenAI年化营收500亿美元增长停滞；英伟达GPU租赁分层与出口限制、特斯拉220万辆召回裁决重塑算力与监管；银行AI集中度风险、Odyssey世界模型与Python开发栈。",
      "source": "钛媒体",
      "zh": "Edge AI Daily 早报（12月7日）"
-    },
-    {
-     "title": "越南判处全球最大盗版影音网站 HiAnime 主犯 10 年有期徒刑，创该国数字盗版案件最高刑期纪录",
-     "link": "https://www.ithome.com/1/037/818.htm",
-     "pubDate": "Mon, 07 Dec 2026 00:21:45 GMT",
-     "summary": "IT之家 12 月 7 日消息，越南河内人民法院于 2026 年 12 月 2 日对全球最大盗版影音网站之一 HiAnime 的运营团伙作出判决。主犯 Nguyen Dinh Minh Khoa 因侵犯著作权及洗钱罪，被判处有期徒刑共计 10 年。 据当地媒体 kiemsat 援引检方调查结果报道，该团伙在 2019 年年中至 2026 年 3 月期间，非法提供约 3.35 万部电影、电视节目及动画作品，并通过网站广告获得价值 1,285 万美元 （IT之家注：现汇率约合 8,576.1 万元人民币） 的加密货币收入。 越南检方公布的信息显示，HiAnime 团伙曾运营超过 100 个盗版网站",
-     "source": "IT之家",
-     "zh": "越南判处全球最大盗版影音网站 HiAnime 主犯 10 年有期徒刑，创该国数字盗版案件最高刑期纪录"
-    },
-    {
-     "title": "奥斯卡最佳动画长片系列回归：《蜘蛛侠：超越宇宙》明年 6 月上映，号称影史首部 IMAX「特制」拍摄动画电影",
-     "link": "https://www.ithome.com/1/037/816.htm",
-     "pubDate": "Mon, 07 Dec 2026 00:12:58 GMT",
-     "summary": "IT之家 12 月 7 日消息，蜘蛛侠系列电影官微宣布，奥斯卡最佳动画长片系列回归 —— 蜘蛛侠动画电影三部曲终章《蜘蛛侠：超越宇宙》 定档 2027 年 6 月全球献映 。 本片号称影史首部 IMAX「特制」拍摄动画电影 ，故事发生在《蜘蛛侠：纵横宇宙》之后，并与《纵横宇宙》《平行宇宙》构成“蜘蛛宇宙”三部曲。 制片人克里斯・米勒透露，《蜘蛛侠：超越宇宙》中还会有新的蜘蛛侠。另外，蜘蛛侠系列电影官方微博今年 4 月还公开了本片全新剧照，蜘蛛侠 2099、朋克蜘蛛侠等确认回归。 两条相悖的人生轨迹，陷入同一场宿命抉择，跨越多元宇宙的终局故事将会走向何处？ IT之家小伙伴记得用 最会买购买电影票",
-     "source": "IT之家",
-     "zh": "奥斯卡最佳动画长片系列回归：《蜘蛛侠：超越宇宙》明年 6 月上映，号称影史首部 IMAX「特制」拍摄动画电影"
     },
     {
      "title": "Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent (Sarah N. Lynch/CBS News)",
@@ -1975,14 +1983,6 @@
      "summary": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私合作项目投资 1 亿欧元，用于研发无人月球着陆器；拨款 6000 万欧元用于建造额外的服务舱以支持 NASA Orion 载人航天器的月球任务。欧洲载人航天计划预计未来 10 年耗资 100 亿美元。ESA 的目标是到 2036 年具备从欧洲本土发射欧洲宇航员的能力。ESA 过去一直依赖国际合作伙伴——主要是 NASA——将欧洲宇航员送入太空。随着国际空间站",
      "source": "Solidot",
      "zh": "ESA 寻求启动自己的载人航天计划"
-    },
-    {
-     "title": "考古学家称发现亚历山大大帝的陵墓",
-     "link": "https://www.solidot.org/story?sid=86090",
-     "pubDate": "Mon, 07 Dec 2026 00:00:58 +0800",
-     "summary": "一位考古学家声称在埃及亚历山大港发现了亚历山大大帝的陵墓建筑群。其他考古学家对此持有异议，埃及旅游与文物部对此持谨慎立场。该考古学家团队发现了名为 Soma​​ 的皇家陵墓建筑群的一部分。根据史书记载，公元前 323 年，亚历山大大帝在巴比伦去世后，其遗体经防腐处理被运往亚历山大港，最终安葬于 Soma。该陵墓建筑群之后还容纳了后来统治埃及的托勒密王朝的皇家陵墓。亚历山大的具体安葬地点一直未被现代研究人员发现。埃及旅游与文物部认为，考古学家发现的一座大型石质建筑可能是 Soma​​ 的一部分。",
-     "source": "Solidot",
-     "zh": "考古学家称发现亚历山大大帝的陵墓"
     }
    ]
   },
@@ -2241,54 +2241,6 @@
    "total": 13,
    "items": [
     {
-     "title": "台交所加权股价指数下跌4%至39315.85点",
-     "link": "https://stock.eastmoney.com/news/1439,202612073948692142.html",
-     "pubDate": "Mon, 07 Dec 2026 09:09:07 +0800",
-     "summary": "台交所加权股价指数下跌4%至39315.85点。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "台交所加权股价指数下跌4%至39315.85点"
-    },
-    {
-     "title": "【调研快报】京东方A接待长盛基金管理有限公司等3家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612073948691526.html",
-     "pubDate": "Mon, 07 Dec 2026 09:08:23 +0800",
-     "summary": "京东方A 12月7日公告称， 12月4日 接待长盛基金管理有限公司 等3家机构 调研。 接待人员包括董事会秘书室工作人员 张妍,董事会秘书室工作人员 吴易霖。 公司就以下问题进行了回复： 讨论的主要内容为回答投资者提问,问答情况如下: 1、 显示行业近况及未来趋势? 答:2026 年第三季度以来,存储短缺和涨价影响持续冲击 消费电子 行业,相应成本压力传导到消费端,引发部分产品因售价上涨导致销量同比、环比大幅回落,中小尺寸显示产品出货明显承压。 LCD 方面,根据咨询机... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容",
-     "source": "东方财富股票",
-     "zh": "【调研快报】京东方A接待长盛基金管理有限公司等3家机构调研"
-    },
-    {
-     "title": "美联储利率路径上演罕见多空对决：明年加息至5%以上，还是年底重启降息？",
-     "link": "https://stock.eastmoney.com/news/1768,202612073948692052.html",
-     "pubDate": "Mon, 07 Dec 2026 09:08:19 +0800",
-     "summary": "美联储下一步利率路径正成为美国债券市场最大的分歧来源。随着通胀压力再度抬头、伊朗战争推高能源价格，同时AI投资热潮、就业市场降温和股市下跌增加经济前景的不确定性，投资者对美联储未来数月究竟会持续加息，还是被迫转向降息，出现了 自2023年以来最明显的分歧 。 据彭博社报道，交易员目前几乎确定，美联储将在周三的会议上再次加息25个基点。这将是凯文·沃什（Kevin Warsh）今年5月接任美联储主席以来的第二次同幅度加息。 市场关注焦点因此转向会后新闻发布会、官员最新经济预测，以及周四公布的美国消费者价格指数（CPI），以判断紧缩政策还将持续多久、力度有多大。 利率 期货 市场目前计入未来数月累",
-     "source": "东方财富股票",
-     "zh": "美联储利率路径上演罕见多空对决：明年加息至5%以上，还是年底重启降息？"
-    },
-    {
-     "title": "仁宝、华硕澄清：伺服器业务营运正常",
-     "link": "https://finance.eastmoney.com/news/1416,202612073948690360.html",
-     "pubDate": "Mon, 07 Dec 2026 09:07:07 +0800",
-     "summary": "12月6日，仁宝在交易所发布澄清公告称，截至目前公司伺服器业务营运正常。同日，华硕澄清公告称，公司伺服器营运与出货均遵循相关规范并正常进行中。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "仁宝、华硕澄清：伺服器业务营运正常"
-    },
-    {
-     "title": "台湾加权股价指数跌幅扩大至3%",
-     "link": "https://stock.eastmoney.com/news/1439,202612073948690544.html",
-     "pubDate": "Mon, 07 Dec 2026 09:07:07 +0800",
-     "summary": "台湾加权股价指数跌幅扩大至3%，报39723.44点。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "台湾加权股价指数跌幅扩大至3%"
-    },
-    {
-     "title": "纳斯达克100指数期货跌幅扩大至1.1%",
-     "link": "https://stock.eastmoney.com/news/1439,202612073948691287.html",
-     "pubDate": "Mon, 07 Dec 2026 09:06:39 +0800",
-     "summary": "纳斯达克 100指数 期货 跌幅扩大至1.1%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "纳斯达克100指数期货跌幅扩大至1.1%"
-    },
-    {
      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
      "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
@@ -2479,6 +2431,54 @@
      "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
      "source": "Financial Times",
      "zh": "Senate Democratic leader Schumer to step down in 2028"
+    },
+    {
+     "title": "StanChart suffers digital outage while upgrading security systems",
+     "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
+     "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
+     "source": "Financial Times",
+     "zh": "StanChart suffers digital outage while upgrading security systems"
+    },
+    {
+     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+     "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+     "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
+     "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+     "source": "CNBC",
+     "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
+    },
+    {
+     "title": "How Poland caught up with Japan and Britain",
+     "link": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 12:00:07 GMT",
+     "summary": "Economic liberalisation has underpinned the nation’s quiet ascent",
+     "source": "Financial Times",
+     "zh": "How Poland caught up with Japan and Britain"
+    },
+    {
+     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+     "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+     "pubDate": "Sun, 06 Dec 2026 10:24:14 GMT",
+     "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+     "source": "CNBC",
+     "zh": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+    },
+    {
+     "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+     "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 05:00:15 GMT",
+     "summary": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+     "source": "Financial Times",
+     "zh": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk"
+    },
+    {
+     "title": "The mighty dollar is back",
+     "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 05:00:07 GMT",
+     "summary": "AI boom and a reversal in US interest rate expectations drive sharp turnaround in the greenback",
+     "source": "Financial Times",
+     "zh": "The mighty dollar is back"
     }
    ]
   },

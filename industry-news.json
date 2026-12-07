@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 10:52:00",
+ "generated_at": "2026/12/7 11:11:59",
  "recent_days": 7,
  "industries": [
   {
@@ -257,52 +257,52 @@
    "total": 9,
    "items": [
     {
-     "title": "Panasonic to invest US$50 million in India through 2030 to expand wiring device output",
-     "link": "https://www.digitimes.com/news/a20261207VL205/panasonic-2030-market-investment-launch.html?chid=10",
-     "pubDate": "Mon, 7 Dec 2026 01:58:49 GMT",
-     "summary": "Panasonic will invest more than INR4.7 billion (US$50.45 million) in India through 2030 and expects to produce over 700 million wiring devices a year in the country by the end of the decade, the company said at a product launch in Mumbai on December 3.",
+     "title": "Tesla Cybercab lands in Taiwan, but robotaxis still a decade away",
+     "link": "https://www.digitimes.com/news/a20261207PD211/taiwan-tesla-robotaxi-commercial-waymo.html",
+     "pubDate": "Mon, 7 Dec 2026 02:56:31 GMT",
+     "summary": "Tesla unveiled its Cybercab in Taiwan on 4 December, the start of a nationwide tour. Robotaxis are spreading quickly in the US and China, but DIGITIMES analyst Jasper Jiang expects Taiwan to wait about a decade for robotaxi road tests. He said the island's traffic is among the hardest in the world, ",
      "source": "DIGITIMES",
-     "zh": "Panasonic to invest US$50 million in India through 2030 to expand wiring device output"
+     "zh": "Tesla Cybercab lands in Taiwan, but robotaxis still a decade away"
     },
     {
-     "title": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
-     "link": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
-     "pubDate": "Mon, 7 Dec 2026 01:50:55 GMT",
-     "summary": "Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observers wonder whether AWS is considering Samsu",
+     "title": "Nikon to reportedly use Deca patterning technology in misalignment-tolerant equipment",
+     "link": "https://www.digitimes.com/news/a20261207VL212/nikon-equipment-technology-chips-manufacturing.html",
+     "pubDate": "Mon, 7 Dec 2026 02:52:51 GMT",
+     "summary": "Nikon is developing chipmaking equipment that can adjust circuit connections between chips even when the chips are misaligned, using patterning technology from US-based Deca Technologies, according to Nikkei Asia . The capability is part of a new generation of back-end digital lithography systems th",
      "source": "DIGITIMES",
-     "zh": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion"
+     "zh": "Nikon to reportedly use Deca patterning technology in misalignment-tolerant equipment"
     },
     {
-     "title": "Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion",
-     "link": "https://www.digitimes.com/news/a20261206PD200/tsmc-sony-joint-venture-qualcomm-orsted-investment-taiwan.html",
-     "pubDate": "Mon, 7 Dec 2026 01:36:53 GMT",
-     "summary": "The Department of Investment Review (DIR), under Taiwan's Ministry of Economic Affairs (MOEA), has approved nine major investment projects by companies including Qualcomm, Orsted, and TSMC.",
+     "title": "Changan Automobile and OmniVision sign strategic cooperation framework",
+     "link": "https://www.digitimes.com/news/a20261207VL208/omnivision-technologies-changan-vehicle-automotive-chairman.html",
+     "pubDate": "Mon, 7 Dec 2026 02:52:38 GMT",
+     "summary": "Changan Automobile and OmniVision Group have signed a strategic cooperation framework agreement covering chip-product applications, sustainable industrial-chain development and capital cooperation, which Changan said marks a new stage in their strategic relationship. The companies did not disclose t",
      "source": "DIGITIMES",
-     "zh": "Taiwan approves TSMC-Sony joint venture; Qualcomm acquires eye-tracking firm for NT$2.6 billion"
+     "zh": "Changan Automobile and OmniVision sign strategic cooperation framework"
     },
     {
-     "title": "Malaysia, Singapore weigh joint response to US chip curbs as Thai data center projects face risk",
-     "link": "https://www.digitimes.com/news/a20261207VL204/data-center-licensing-chips-asia.html",
-     "pubDate": "Mon, 7 Dec 2026 01:36:34 GMT",
-     "summary": "Washington's new licensing rules for advanced AI chips are pushing Southeast Asia's data center hubs toward a collective response. Malaysia and Singapore are discussing a joint strategy, Malaysia is pressing for a common ASEAN position, and in Thailand researchers warn that dozens of approved data c",
+     "title": "Germany's carmakers under siege from Tesla, China and US tariffs on home soil",
+     "link": "https://www.digitimes.com/news/a20261207PD208/tesla-price-war-germany-sales-production.html",
+     "pubDate": "Mon, 7 Dec 2026 02:31:02 GMT",
+     "summary": "China's price war had erased billions of euros of German carmakers' profits by the end of 2026, and US tariffs added billions more in costs. Global demand remains below pre-pandemic levels, and even the steadiest luxury brands are losing sales. Germany's mainstream manufacturers are cutting jobs, re",
      "source": "DIGITIMES",
-     "zh": "Malaysia, Singapore weigh joint response to US chip curbs as Thai data center projects face risk"
+     "zh": "Germany's carmakers under siege from Tesla, China and US tariffs on home soil"
     },
     {
-     "title": "OpenAI, Anthropic speed up post-quantum shift as NSA weighs curbs on AI cryptography research",
-     "link": "https://www.digitimes.com/news/a20261207VL201/anthropic-openai-google-government-2027.html",
-     "pubDate": "Mon, 7 Dec 2026 01:21:53 GMT",
-     "summary": "Anthropic and OpenAI have confirmed that their unreleased models uncovered weaknesses in some of the cryptography that secures the internet, and both now plan to move their own systems to post-quantum cryptography by the first half of 2027. At the same time, the US National Security Agency is report",
+     "title": "How Megaspeed went from local unit of Chinese gaming company to Nvidia preferred partner in just months",
+     "link": "https://www.digitimes.com/news/a20261207VL211/nvidia-jensen-huang-ai-server-china-probe-digitimes.html",
+     "pubDate": "Mon, 7 Dec 2026 02:29:32 GMT",
+     "summary": "Megaspeed, the Singapore cloud firm at the center of the US chip-diversion probe, went from the local unit of a Chinese gaming company to an Nvidia preferred cloud partner within months of Alice Huang taking control in 2023, according to lawmakers' account in Nvidia CEO Jensen Huang's testimony tran",
      "source": "DIGITIMES",
-     "zh": "OpenAI, Anthropic speed up post-quantum shift as NSA weighs curbs on AI cryptography research"
+     "zh": "How Megaspeed went from local unit of Chinese gaming company to Nvidia preferred partner in just months"
     },
     {
-     "title": "Asia-Pacific air cargo spot rates to US stay high on tech demand",
-     "link": "https://www.digitimes.com/news/a20261207PD202/taiwan-capacity-technology-shipments-demand.html",
-     "pubDate": "Mon, 7 Dec 2026 01:03:41 GMT",
-     "summary": "Air cargo spot rates from Asia-Pacific to the US held at US$7.85 per kilogram in the week of November 16 to 22, 2026, up 37% from a year earlier, as technology shipments kept demand for space strong. Both the spot rate and chargeable weight on the route were broadly steady from the previous week, ac",
+     "title": "India's Suvarna Innovations signs MoU with Gujarat to build copper-alloy leadframe plant for chip packaging",
+     "link": "https://www.digitimes.com/news/a20261207VL206/packaging-mou-plant-government-materials.html",
+     "pubDate": "Mon, 7 Dec 2026 02:25:44 GMT",
+     "summary": "Suvarna Innovations has signed a memorandum of understanding (MoU) with the government of Gujarat to set up a facility making copper-alloy leadframes, a chip packaging material that India still largely imports, the company said on December 5.",
      "source": "DIGITIMES",
-     "zh": "Asia-Pacific air cargo spot rates to US stay high on tech demand"
+     "zh": "India's Suvarna Innovations signs MoU with Gujarat to build copper-alloy leadframe plant for chip packaging"
     },
     {
      "title": "Ed Spots The Tech Sovereignty Angle",
@@ -1745,12 +1745,84 @@
    "total": 18,
    "items": [
     {
+     "title": "从硅谷到北京，双城智能大迁移，2026 T-EDGE完整时间表来啦",
+     "link": "https://www.tmtpost.com/8230863.html",
+     "pubDate": "Mon, 07 Dec 2026 11:00:32 +0800",
+     "summary": "钛媒体邀你共赴这场中外大佬云集的超级思想盛宴。",
+     "source": "钛媒体",
+     "zh": "从硅谷到北京，双城智能大迁移，2026 T-EDGE完整时间表来啦"
+    },
+    {
+     "title": "四通股份追光：41亿市值与5.55亿股份",
+     "link": "https://www.huxiu.com/article/4911419.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:58:36 +0800",
+     "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清 2026年12月4日，四通股份开盘一字涨停，收盘报12.86元，按当日收盘计算总市值约41.15亿元。前一天，这家潮州陶瓷企业签下三份协议，拟现金收购光通信厂商胜创光电51%股权并剥离亏损业务，标的实控人方平辉则出资5.55亿元受让四通股份16.80%股份。 一字涨停直接推高了公司估值。 公告能看到，四通股份41.15亿元市值已是51%胜创光电股权情景对价的7.41倍，且51%静态并表后上市公司仍处于亏损状态，二级市场眼下定价的是重组预期，而不是已经摆在台面上的资产。 三份协议如何绑定5.55亿与51%股权 2026年12月3日，四通股份同步披露2",
+     "source": "虎嗅",
+     "zh": "四通股份追光：41亿市值与5.55亿股份"
+    },
+    {
+     "title": "一台车赚350万，法拉利凭啥这么赚钱？",
+     "link": "https://www.huxiu.com/article/4909945.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:54:05 +0800",
+     "summary": "全球车企亏钱的亏钱，裁员的裁员，可有那么一家车企却在逆风carry，大赚特赚。它，就是法拉利。它的营收只有保时捷的五分之一，利润却和后者几乎一样。放眼全球，这种赚钱能力都是独一档的。更夸张的是，法拉利在挣钱这件事上已经断档领先同行很多年，并且几乎不受市场波动的影响。所以，他凭啥呀？",
+     "source": "虎嗅",
+     "zh": "一台车赚350万，法拉利凭啥这么赚钱？"
+    },
+    {
+     "title": "山姆奥特曼最新访谈：作为技术加速派，为什么我现在主张给AI 智力设上限",
+     "link": "https://www.huxiu.com/article/4911417.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:49:50 +0800",
+     "summary": "本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《山姆奥特曼最新访谈：作为技术加速派，为什么我现在主张给 AI 智力设上限》 当硅谷最具代表性的技术加速主义者开始讨论“给AI设上限”，往往意味着行业底层已经发生了某种实质性变化。 2026年12月，OpenAI首席执行官山姆·奥特曼做客知名风投机构a16z的播客节目，与a16z联合创始人、《创业维艰》作者本·霍洛维茨及主持人埃里克·托伦伯格进行了一场深度对话。（下文“问”均为两位主持人，涉及投资与管理经验的互动主要由霍洛维茨展开。） 此次访谈的背景颇为微妙。此前几周，OpenAI连续做出几项引人关注的举动：联合七家科",
+     "source": "虎嗅",
+     "zh": "山姆奥特曼最新访谈：作为技术加速派，为什么我现在主张给AI 智力设上限"
+    },
+    {
+     "title": "俄罗斯海外仓备货周转慢，3人运营团队怎么排期才不压货？",
+     "link": "https://www.baijing.cn/question/639215",
+     "pubDate": "Mon, 07 Dec 2026 02:48:11 +0000",
+     "summary": "我们做汽配类目，主攻俄罗斯和哈萨克斯坦，去年在莫斯科租了第三方海外仓，团队一共3个人，一个管采购一个管 listing 一个管客服，没有专职计划员。现在的问题是备货节奏完全靠拍脑袋：热销的滤清器断货两周，滞销的保险杠库存周转180天以上，仓租和资金占用一起涨。试过用 Excel 拉三个月销量做安全库存，但俄语区需求波动大，加上哈萨克斯坦清关时效不稳定，算出来的补货点基本失效。现在卡在没人手天天盯库存和物流节点，想请教有同类小团队经验的同行，你们是按什么判断标准定补货周期和 SKU 取舍的？",
+     "source": "白鲸出海",
+     "zh": "俄罗斯海外仓备货周转慢，3人运营团队怎么排期才不压货？"
+    },
+    {
+     "title": "特斯拉FSD要取消买断？别急，一时半会儿砍不了",
+     "link": "https://www.huxiu.com/article/4911416.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:47:25 +0800",
+     "summary": "本文来自微信公众号： 超电实验室 ，作者：在洲 要不要花6.4万买断FSD？ 这恐怕是特斯拉车主最近纠结的问题，FSD入华确实激动人心，但这笔钱不是小数目。而且最迷的是，海外传来消息，特斯拉打算彻底取消买断选项，以后只留月付订阅。 巧的是李斌早前也说过类似的话，他称高阶智驾本质是持续迭代的服务，不是一锤子买卖的硬件配置，订阅制才更适配它的属性。 一边是国内刚上线买断制热火朝天，一边是海外激进转型，一进一退的反差，把很多人给整糊涂了。 其实答案没那么复杂，无论是从行业，还是生意账上来看，短期一两年内，特斯拉不大可能在中国砍掉FSD买断，但拉长到三五年看，慢慢往订阅制倾斜是必然趋势。 01 短期取",
+     "source": "虎嗅",
+     "zh": "特斯拉FSD要取消买断？别急，一时半会儿砍不了"
+    },
+    {
+     "title": "实测MiniMax M4画SVG 线稿插图，追平Opus5.5但真不便宜",
+     "link": "https://www.huxiu.com/article/4911412.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:41:25 +0800",
+     "summary": "本文来自微信公众号： EarlMind ，作者：张翼轸Earl，原文标题：《实测 MiniMax M4 画 SVG 线稿插图，追平 Opus 5.5 但真不便宜》 周末就在朋友圈看到一堆关于MiniMax M4“太顶”的刷屏，因为在北京参加雪球嘉年华，没时间跑一下。 回到上海，昨晚跑了一个我最近常用的SVG插图封面提示词，立马对MiniMax M4“顶礼膜拜”，效果不逊色于Claude Opus 5.5，甚至还略有超过。 这些年大模型对于SVG能力普遍进行了强化，尤其是鹈鹕骑自行车这个经典案例，各家都有所准备。从之前我的测试来看，用大模型通过SVG来绘制信息图，几乎已经没有太大的差别了。 但我",
+     "source": "虎嗅",
+     "zh": "实测MiniMax M4画SVG 线稿插图，追平Opus5.5但真不便宜"
+    },
+    {
+     "title": "华为星跃折叠键盘发布：支持蓝牙 / 星闪多设备连接、30 天长续航，售价 1299 元",
+     "link": "https://www.ithome.com/1/037/875.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:37:56 GMT",
+     "summary": "IT之家 12 月 7 日消息，华为星跃折叠键盘正式开售， 建议零售价 1299 元 。 京东 华为星跃折叠键盘 1299 元 直达链接 华为星跃折叠键盘 整机重量仅 186g ，主打轻巧便携，可降低移动办公场景下的携带负担。 键盘支持 30 天长续航， 支持蓝牙 / 星闪连接，可实现多设备快速切换 ，适配华为笔记本、华为平板电脑等多端办公场景，展开后右侧集成触控板，可减少外接鼠标的需求。 该键盘提供米白色与黑色两款配色 ，搭配同色系荔枝纹折叠保护套，兼顾外观质感与收纳防护能力。 IT之家注意到，这款星跃折叠键盘已于上个月与华为首款鸿蒙小折叠电脑 MateBook Fold S 一同亮相。后者",
+     "source": "IT之家",
+     "zh": "华为星跃折叠键盘发布：支持蓝牙 / 星闪多设备连接、30 天长续航，售价 1299 元"
+    },
+    {
      "title": "金融时差消失了，一觉醒来美股已开盘",
      "link": "https://www.huxiu.com/article/4911411.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 10:34:34 +0800",
      "summary": "本文来自微信公众号： 来咖智库 ，作者：AA \"每周5天、每天23小时，1971年以来的最大变革\" 北京时间今天上午10点，华尔街的钟声在东亚的白昼敲响了。 这不是普通的开盘。随着纳斯达克正式进入\"每周5天、每天23小时\"的交易模式，全球金融秩序迎来了一次沉默却剧烈的地震。这是自1971年纳斯达克成立以来，对交易框架最激进的一次重构，也是\"金融永不眠\"从一句口号变成物理现实的临界点。 过去几十年，全球资产定价有着严格的地理分工——伦敦定清晨，纽约定白天，亚洲只能看着盘后的尾流发呆。但这种默契被打破了。当美股交易时段与A股、港股的交易时间产生长达3.5小时的直接重叠，隔夜这个概念消失了，取而代之",
      "source": "虎嗅",
      "zh": "金融时差消失了，一觉醒来美股已开盘"
+    },
+    {
+     "title": "机械革命无界 14X、无界 14X 斗战版轻薄本新品开售，3994.15 元起",
+     "link": "https://www.ithome.com/1/037/874.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:34:06 GMT",
+     "summary": "IT之家 12 月 7 日消息，机械革命 (Mechevo) 此前上架的 AMD 锐龙 AI 9 H 365 / 锐龙 7 H 449 款无界 14X 、 AMD 锐龙 7 8845HS 款无界 14X 斗战版 2026 轻薄笔记本电脑现已开售，到手价 3994.15 元起。 这些款式皆采用全金属机身，内置 80Whr 电池， 轻约 1.45kg ；内置并联双热管 &nbsp;+ 双风扇散热系统；支持 96GB 内存 + 8TB 存储；集成人脸识别摄像头；提供 1 个 USB4、1 个 USB-C 全功能、2 个 USB-A 3.2、1 个 USB-A 2.0、1GbE RJ45、HDMI 2",
+     "source": "IT之家",
+     "zh": "机械革命无界 14X、无界 14X 斗战版轻薄本新品开售，3994.15 元起"
     },
     {
      "title": "OpenAI claims to have refuted the smooth 4D Poincaré conjecture, a longstanding topology problem; Anthropic&apos;s Levent Alpöge reportedly obtained similar results (Davide Castelvecchi/Nature)",
@@ -1777,14 +1849,6 @@
      "zh": "FBI 警告 AI 网络攻击加速蔓延，敦促机构启用自动化响应"
     },
     {
-     "title": "PICO赢下苹果，但字节硬件又一次放了空枪",
-     "link": "https://www.huxiu.com/article/4911408.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 10:27:52 +0800",
-     "summary": "本文来自微信公众号： 识礁Farsight ，作者：识礁团队 沉寂两年后，PICO向苹果开了一枪。 2026年12月2日，字节跳动旗下PICO举办新品发布会，推出MR头显PICO Space Pro，16GB+256GB版售价15999元，将于明年登陆海外市场。 12月6日凌晨，PICO Space Pro正式开售，全平台限量1000台，抖音、京东及天猫等电商平台官方旗舰店均在10秒内售罄，PICO官方商城也在2分钟内告罄。 相较苹果的Vision Pro，采用分体式设计的PICO Space Pro头显本体重量更轻，只有264克，并且显示效果也不落下风，配备两块1.35英寸定制Micro-O",
-     "source": "虎嗅",
-     "zh": "PICO赢下苹果，但字节硬件又一次放了空枪"
-    },
-    {
      "title": "贾跃亭回应“法拉第未来被通知退市”：已按期向纳斯达克申请听证，积极推进整改",
      "link": "https://www.ithome.com/1/037/871.htm",
      "pubDate": "Mon, 07 Dec 2026 02:25:02 GMT",
@@ -1801,30 +1865,6 @@
      "zh": "小米 18 手机新色「碎冰紫」官图发布，卢伟冰称其为绝美标准版旗舰"
     },
     {
-     "title": "酷凛公布 2027 年 IS 系列下压风冷更新计划：60mm 新尝试，共 4 款新品",
-     "link": "https://www.ithome.com/1/037/869.htm",
-     "pubDate": "Mon, 07 Dec 2026 02:22:05 GMT",
-     "summary": "IT之家 12 月 7 日消息，ID-COOLING（酷凛）本月 3 日公布了其下压式风冷散热器 IS 系列的 2027 年更新计划， 预计将有 4 款新品面世 。 IT之家注意到，ID-COOLING 今日对这四款尚未公布的新品进行了简要介绍： IS-67-XT V2 ：现有 67mm 高度型号 IS-67-XT 的继任者，原版为 6 热管铜底 + 正面安装； IS-67-XT CORE ：IS-67-XT V2 的“青春”减配版； IS-60-XT ：60mm 高度上的新尝试； IS-50-XT ：现有 56mm 高度型号 IS-50-XT V3 的继任者，原版为 5 热管直触 + 背锁安",
-     "source": "IT之家",
-     "zh": "酷凛公布 2027 年 IS 系列下压风冷更新计划：60mm 新尝试，共 4 款新品"
-    },
-    {
-     "title": "闲鱼卖个人闲置品要交税？官方回应：具体看交易情况",
-     "link": "https://www.huxiu.com/article/4911406.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 10:21:11 +0800",
-     "summary": "本文来自： 界面新闻 ，作者：宋佳楠，题图来自：视觉中国 近期，不少网友在个税APP内发现新增了&ldquo;平台内的经营&rdquo;收入明细栏目，闲鱼、千岛等二手平台的交易数据被展示出来。 有网友晒出截图，相关栏目内出现几百元到数万元不等的平台销售货物收入记录。有人疑惑，自己只是偶尔转手旧衣物、旧数码产品等，折价卖出难道也要报税缴税？也有网友担心，平台上报数据之后会自动产生税款，后续面临补税、滞纳金的风险。 网友在社交平台上晒出的涉及二手平台的税款信息 12月4日，界面新闻就此向闲鱼方面求证。一名客服人员告诉界面新闻记者，根据2025年6月20日国务院发布的《互联网平台企业涉税信息报送规定",
-     "source": "虎嗅",
-     "zh": "闲鱼卖个人闲置品要交税？官方回应：具体看交易情况"
-    },
-    {
-     "title": "奥斯卡影后杨紫琼加盟网易《燕云十六声》，武侠破界连接全球玩家",
-     "link": "https://www.ithome.com/1/037/868.htm",
-     "pubDate": "Mon, 07 Dec 2026 02:18:59 GMT",
-     "summary": "IT之家 12 月 7 日消息，网易自研开放世界武侠游戏《燕云十六声》于 12 月 4 日举办二周年发布会，正式提出“破界”核心概念，公布一系列体验优化与内容更新， 并宣布与奥斯卡影后杨紫琼展开合作 。 据官方介绍，从经典功夫电影到国际银幕，杨紫琼以兼具力量感与东方气韵的表演，塑造了多个深入人心的角色，她所展现的坚韧、勇气与侠义精神，与《燕云十六声》着力呈现的武侠气质高度契合。这次合作并非仅仅借助明星影响力扩大声量，更是在共同的文化表达基础上， 将观众熟悉的银幕武侠记忆，与玩家可以亲身探索、参与的数字江湖连接起来 。 发布会中呈现的杨紫琼相关画面，也预示着玩家有望在这片数字江湖中，获得更具深度",
-     "source": "IT之家",
-     "zh": "奥斯卡影后杨紫琼加盟网易《燕云十六声》，武侠破界连接全球玩家"
-    },
-    {
      "title": "北美站广告ACOS从18%涨到34%，两个人怎么排期才能把优化做扎实？",
      "link": "https://www.baijing.cn/question/639214",
      "pubDate": "Mon, 07 Dec 2026 02:17:34 +0000",
@@ -1833,26 +1873,10 @@
      "zh": "北美站广告ACOS从18%涨到34%，两个人怎么排期才能把优化做扎实？"
     },
     {
-     "title": "演唱会周边为何能卖千万？",
-     "link": "https://www.huxiu.com/article/4910627.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 10:11:31 +0800",
-     "summary": "明星演唱会一票难求，粉丝抢不到门票，却在周边产品上疯狂消费。周边收入直接归艺人团队，不用和场馆分成，成为饭圈经济新金矿。粉丝反馈周边品控问题，更关注产品质量，身份展示与情感消费成为新趋势。",
-     "source": "虎嗅",
-     "zh": "演唱会周边为何能卖千万？"
-    },
-    {
-     "title": "被家养熟的胃，比什么都诚实",
-     "link": "https://www.huxiu.com/article/4911375.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 10:05:44 +0800",
-     "summary": "本文来自微信公众号： 定格MOMENT ，内容由 《长大以后我就成了你》 和 《我闻到了家的味道》 ，两篇文章组合而成，作者：摄影师YY同学，题图来自：定格MOMENT 《长大以后我就成了你》： 1 最近研究起了白案功夫。 白案确实是个力气活儿，烫面、半烫面、发面，和面、揉面、醒面、擀面，各项工序忙下来往往已经满头大汗。先是葱油饼，再是大馒头，随之而来的手擀面等一众面食都一通百通地在我手下做了出来。 葱油饼的面剂揉好后要尽量擀薄，抹匀油酥后均匀撒上翠绿的葱花和一层薄薄的面粉，再一层一层卷成生坯。这时如果着急，生坯会像抽筋的肌肉一样无论多用力都无法擀开。静置松弛十几分钟等面筋&ldquo;想开了",
-     "source": "虎嗅",
-     "zh": "被家养熟的胃，比什么都诚实"
-    },
-    {
      "title": "Anonymous Lean proof of resolution of singularities",
      "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
      "pubDate": "Mon, 07 Dec 2026 01:58:58 +0000",
-     "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 32 # Comments: 8",
+     "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 45 # Comments: 12",
      "source": "Hacker News",
      "zh": "Anonymous Lean proof of resolution of singularities"
     },
@@ -1887,14 +1911,6 @@
      "summary": "Anton Shilov / Tom's Hardware : Micron CEO Sanjay Mehrotra says the company is &ldquo;pretty much out of&rdquo; NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs &nbsp; &mdash;&nbsp; Now way back? &hellip; In an attempt to maximize its earnings and profitabi",
      "source": "Techmeme",
      "zh": "Micron CEO Sanjay Mehrotra says the company is \"pretty much out of\" NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs (Anton Shilov/Tom&apos;s Hardware)"
-    },
-    {
-     "title": "卫星造得越来越便宜，为什么数据还是贵 |商业航天",
-     "link": "https://www.huxiu.com/article/4911397.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 09:45:57 +0800",
-     "summary": "本文来自微信公众号： 青萍见 ，作者：shushuhn，原文标题：《卫星造得越来越便宜，为什么数据还是贵 |商业航天》 过去十年，遥感卫星的造价降了近二十倍，影像单价降了三十多倍。直觉上，数据服务也该跟着跳水——但事实并没有。 要理解这件事，得先把卫星成本和数据价格放到同一把尺子上：每平方公里。一颗卫星一辈子能拍几十万平方公里，把造价摊下去，每平方公里的卫星折旧只有几毛钱量级（粗算的量级估算）；客户买一份影像服务，每平方公里却付着几十美元。同一单位下一边几毛钱、一边几十美元，差着两个数量级。卫星降本再猛，动的只是那几毛钱，几十美元那头几乎纹丝没动。 国内也一样。长光卫星公开讲过，吉林一号单星造",
-     "source": "虎嗅",
-     "zh": "卫星造得越来越便宜，为什么数据还是贵 |商业航天"
     },
     {
      "title": "日本短剧App投放跑量后，充值回款周期多少天算正常？",
@@ -1940,7 +1956,7 @@
      "title": "\"ARR\" Stands for \"Fraud\"",
      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
      "pubDate": "Sun, 06 Dec 2026 23:45:32 +0000",
-     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 84 # Comments: 30",
+     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 87 # Comments: 34",
      "source": "Hacker News",
      "zh": "\"ARR\" Stands for \"Fraud\""
     },
@@ -1953,18 +1969,10 @@
      "zh": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询"
     },
     {
-     "title": "French chateau owner takes Google to court over fake reviews",
-     "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
-     "pubDate": "Sun, 06 Dec 2026 23:06:06 +0000",
-     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 68 # Comments: 29",
-     "source": "Hacker News",
-     "zh": "French chateau owner takes Google to court over fake reviews"
-    },
-    {
      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
      "pubDate": "Sun, 06 Dec 2026 22:59:51 +0000",
-     "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 32 # Comments: 5",
+     "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 34 # Comments: 5",
      "source": "Hacker News",
      "zh": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool"
     },
@@ -1972,17 +1980,9 @@
      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
      "link": "https://twitter.com/game00dev/status/2129709935953076495",
      "pubDate": "Sun, 06 Dec 2026 22:53:09 +0000",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 164 # Comments: 41",
+     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 178 # Comments: 42",
      "source": "Hacker News",
      "zh": "Claude now burns your own tokens preparing bug reports for Anthropic"
-    },
-    {
-     "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-     "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-     "pubDate": "Sun, 06 Dec 2026 22:32:45 +0000",
-     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 135 # Comments: 51",
-     "source": "Hacker News",
-     "zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
     }
    ]
   },
@@ -2049,22 +2049,6 @@
      "zh": "派早报：特斯拉 FSD 在中国落地"
     },
     {
-     "title": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted",
-     "link": "https://www.gsmarena.com/deals_galaxy_z_fold8_on_sale_and_ipad_mini_2026_moto_and_google_foldables_discounted-news-75778.php",
-     "pubDate": "Sun, 06 Dec 2026 22:39:02 +0100",
-     "summary": "After a week of Black Friday sales and a Cyber Monday immediately after that, offers are now looking pretty sparse. However, we still found a few interesting deals worth considering. The Samsung Galaxy Z Fold8 started the Black Friday sale with a $350 discount, which was later increased to $400/$450",
-     "source": "GSMArena",
-     "zh": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted"
-    },
-    {
-     "title": "Vote on your favorite phone of 2026: final round",
-     "link": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
-     "pubDate": "Sun, 06 Dec 2026 19:21:02 +0100",
-     "summary": "Last week, we set out to find the fan-favorite phones of 2026 in three categories: flagship, foldable and compact. Round 1 of voting is complete and we have the Top 3 models for each category – now you have to vote one more time to determine the ultimate winners. Here are the three hopefuls for each",
-     "source": "GSMArena",
-     "zh": "Vote on your favorite phone of 2026: final round"
-    },
-    {
      "title": "Reader photos of the year mini-challenge begins: Show us your best shot from 2026",
      "link": "https://www.dpreview.com/articles/reader-photos-of-the-year-mini-challenge-begins-show-us-your-best-shot-from-2026/",
      "pubDate": "Sun, 06 Dec 2026 16:17:19 +0000",
@@ -2079,14 +2063,6 @@
      "summary": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories. The new fake leather material is based on mycelium; fungal fibers found in mushrooms. This material apparently can be made to be a ",
      "source": "9to5Mac",
      "zh": "Apple developing new fake leather material to replace TechWoven: report"
-    },
-    {
-     "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
-     "link": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
-     "pubDate": "Sun, 06 Dec 2026 16:16:03 +0100",
-     "summary": "Samsung launched the Galaxy A18 4G back in September, and just a few days ago a certification revealed the charging speed of its still-unannounced 5G sibling. Now the official color options for the Galaxy A18 5G have reportedly been outed. The phone is said to be launching globally in Blue, Black, a",
-     "source": "GSMArena",
-     "zh": "Samsung Galaxy A18 5G to launch in three familiar colors"
     },
     {
      "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
@@ -2137,14 +2113,6 @@
      "zh": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89"
     },
     {
-     "title": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review",
-     "link": "https://www.gsmarena.com/instagram_finally_stops_recommending_unlabeled_ai_slop_samsung_faces_a_sales_ban_in_the_us_week_49_i-news-75786.php",
-     "pubDate": "Sun, 06 Dec 2026 13:09:02 +0100",
-     "summary": "Once again, the leading news story this week is about Instagram. But this time around it's not just Instagram, it's also about AI, which partially explains why it became a hot topic around these parts. Instagram will finally stop recommending realistic-looking and unlabeled AI content, which is incr",
-     "source": "GSMArena",
-     "zh": "Instagram finally stops recommending AI slop, Samsung faces a sales ban in the US, Week 49 in review"
-    },
-    {
      "title": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
      "link": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
      "pubDate": "Sun, 06 Dec 2026 10:00:22 +0000",
@@ -2153,28 +2121,12 @@
      "zh": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using"
     },
     {
-     "title": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices",
-     "link": "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
-     "pubDate": "Sun, 06 Dec 2026 10:06:02 +0100",
-     "summary": "Here is something that might simplify your holiday shopping – Samsung UK is offering up to £350 cashback for select Galaxy devices. The money will go into your Samsung Wallet. Note that the deal is valid until December 22 and is only for devices sold by Amazon UK or Amazon EU Sarl UK. You can read m",
-     "source": "GSMArena",
-     "zh": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices"
-    },
-    {
      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
      "link": "https://sspai.com/post/119330",
      "pubDate": "Sun, 06 Dec 2026 15:16:26 +0800",
      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
      "source": "少数派",
      "zh": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求"
-    },
-    {
-     "title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme",
-     "link": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
-     "pubDate": "Sun, 06 Dec 2026 07:07:02 +0100",
-     "summary": "ColorOS 17, based on Android 17, has been rolling out to Oppo phones since late October, and Realme and OnePlus published their own initial schedules around the same time. Today, the official ColorOS X account has posted the December plan for all three brands, with the first devices due to receive t",
-     "source": "GSMArena",
-     "zh": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme"
     },
     {
      "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
@@ -2231,6 +2183,54 @@
      "summary": "The AULUMU Aramid Fiber case uses simple thermodynamics to keep Fold 8 cooler.",
      "source": "Android Authority",
      "zh": "This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested"
+    },
+    {
+     "title": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera",
+     "link": "https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/",
+     "pubDate": "Sat, 05 Dec 2026 11:00:05 +0000",
+     "summary": "I expected my Sony camera to be my go-to for safari photography. Instead, the vivo X500 Pro Max captured my favorite shots.",
+     "source": "Android Authority",
+     "zh": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera"
+    },
+    {
+     "title": "I connected multiple Gmail accounts to ChatGPT — here’s how you can too",
+     "link": "https://www.androidauthority.com/chatgpt-multiple-gmail-accounts-3742712/",
+     "pubDate": "Sat, 05 Dec 2026 10:00:28 +0000",
+     "summary": "ChatGPT lets me manage four Gmail accounts in one place, something Gemini still can't do.",
+     "source": "Android Authority",
+     "zh": "I connected multiple Gmail accounts to ChatGPT — here’s how you can too"
+    },
+    {
+     "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+     "link": "https://sspai.com/prime/story/inside-release-notes-261205",
+     "pubDate": "Sat, 05 Dec 2026 17:01:11 +0800",
+     "summary": "[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+     "source": "少数派",
+     "zh": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证"
+    },
+    {
+     "title": "Android 18’s dessert codename is a Japanese treat you’ve probably never tried",
+     "link": "https://www.androidauthority.com/android-18-dessert-codename-daifuku-3743212/",
+     "pubDate": "Sat, 05 Dec 2026 08:48:51 +0000",
+     "summary": "The alphabetical dessert tradition lives on behind the scenes.",
+     "source": "Android Authority",
+     "zh": "Android 18’s dessert codename is a Japanese treat you’ve probably never tried"
+    },
+    {
+     "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+     "link": "https://sspai.com/post/120053",
+     "pubDate": "Sat, 05 Dec 2026 15:57:37 +0800",
+     "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。 查看全文",
+     "source": "少数派",
+     "zh": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款"
+    },
+    {
+     "title": "Google just changed how Android 18 will be released, and here’s the full timeline",
+     "link": "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/",
+     "pubDate": "Sat, 05 Dec 2026 07:33:51 +0000",
+     "summary": "Biweekly Betas, Platform Stability in February, and a stable release in Q2 2027.",
+     "source": "Android Authority",
+     "zh": "Google just changed how Android 18 will be released, and here’s the full timeline"
     }
    ]
   },
@@ -2241,6 +2241,54 @@
    "total": 13,
    "items": [
     {
+     "title": "摩尔线程迎来超500亿元限售股解禁 盘中成交额超73亿元",
+     "link": "https://finance.eastmoney.com/news/11134,202612073948760979.html",
+     "pubDate": "Mon, 07 Dec 2026 11:01:30 +0800",
+     "summary": "12月7日，摩尔线程迎来上市一周年后的限售股解禁，涉及约1.86亿股，占总股本的39.55%，按上一交易日收盘价计算，解禁市值超500亿元。当天早盘，公司股价一度上涨超8%，截至发稿成交额超过73亿元。 此前，多家央国资股东表态继续持有。12月6日，摩尔线程披露，MTT S5000首次实现单体智算集群2万卡交付，相关集群已完成上架、点亮，后续将主要用于大模型训练。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "摩尔线程迎来超500亿元限售股解禁 盘中成交额超73亿元"
+    },
+    {
+     "title": "算力芯片概念局部回暖 沐曦股份涨超12%",
+     "link": "https://finance.eastmoney.com/news/11134,202612073948761180.html",
+     "pubDate": "Mon, 07 Dec 2026 11:01:17 +0800",
+     "summary": "算力 芯片概念 盘中局部回暖，沐曦股份涨超12%，此前 盛视科技 涨停，摩尔线程、燧原科技、 华东重机 、 寒武纪 涨幅靠前。消息面上，摩尔线程公告称，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现20000卡交付。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "算力芯片概念局部回暖 沐曦股份涨超12%"
+    },
+    {
+     "title": "旅游强国建设规划引关注！旅游酒店板块蓄势 机构预测这3股明年净利接近翻倍(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612073948759848.html",
+     "pubDate": "Mon, 07 Dec 2026 10:59:12 +0800",
+     "summary": "人民日报刊发报道解码\"十五五\"旅游专项规划，到2030年国内居民出游人次将达83亿。政策东风之下， 旅游酒店 板块明年的业绩增长路径逐渐清晰。 \"十五五\"规划：2030年国内居民出游83亿人次、总花费7.7万亿元 12月7日，人民日报刊发报道《到2030年国内居民出游人次将达 83亿 让旅游更舒心更自在（解码\"十五五\"专项规划）》。报道指出，\"十五五\"规划纲要提出\"推进旅游强国建设\"，这是\"旅游强国建设\"首次写入国家五年规划。文化和旅游部印发的《旅游强国建设\"十五五\"规划》明确，到2030年国内居民出游人次达到 83亿 ，国内出游总花费达到 7.7万亿元 。 《规划》着眼建设现代化产业体系，坚",
+     "source": "东方财富股票",
+     "zh": "旅游强国建设规划引关注！旅游酒店板块蓄势 机构预测这3股明年净利接近翻倍(名单)"
+    },
+    {
+     "title": "威腾电气、晶澳科技等成立新材料科技公司 注册资本1亿元",
+     "link": "https://finance.eastmoney.com/news/11134,202612073948760560.html",
+     "pubDate": "Mon, 07 Dec 2026 10:59:06 +0800",
+     "summary": "企查查APP显示，近日，无锡经成 新材料 科技有限公司成立，法定代表人为冷小红，注册资本为1亿元，经营范围包含： 新材料 技术研发； 光伏设备 及元器件制造； 电子 专用材料制造； 电子 专用材料研发； 太阳能 发电技术服务等。企查查股权穿透显示，该公司由 威腾电气 旗下江苏威腾 新材料 科技有限公司、 晶澳科技 旗下晶澳（无锡）光伏科技有限公司等共同持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "威腾电气、晶澳科技等成立新材料科技公司 注册资本1亿元"
+    },
+    {
+     "title": "海信家电、海信视像在上海新公司 含通信设备销售业务",
+     "link": "https://finance.eastmoney.com/news/11219,202612073948760092.html",
+     "pubDate": "Mon, 07 Dec 2026 10:58:41 +0800",
+     "summary": "企查查APP显示，近日，海信（上海）营销管理有限公司成立，法定代表人为顾士娟，注册资本为3000万元，经营范围包含：市场营销策划； 家用电器 销售；日用家电零售； 通信设备 销售；移动 通信设备 销售；供应链管理服务等。企查查股权穿透显示，该公司由海信营销管理有限公司全资持股，后者由 海信家电 、 海信视像 共同持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "海信家电、海信视像在上海新公司 含通信设备销售业务"
+    },
+    {
+     "title": "2026贺岁档总票房破4亿",
+     "link": "https://finance.eastmoney.com/news/1350,202612073948759514.html",
+     "pubDate": "Mon, 07 Dec 2026 10:58:19 +0800",
+     "summary": "据灯塔专业版，截至12月7日，2026年贺岁档（11月27日—12月31日）档期总票房（含预售）突破4亿，《复仇者联盟5》《泥面人》《魔法秘境》暂列档期票房前三。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "2026贺岁档总票房破4亿"
+    },
+    {
      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
      "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
      "pubDate": "Mon, 07 Dec 2026 02:47:29 GMT",
@@ -2249,12 +2297,28 @@
      "zh": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
     },
     {
-     "title": "Minimax伙伴日：闫俊杰称M4自评“只有50分”、在国产算力上推理速度快2-3倍，团队透露将发最大安全模型",
-     "link": "https://wallstreetcn.com/articles/3787470",
-     "pubDate": "Mon, 07 Dec 2026 10:42:52 +0800",
-     "summary": "MiniMax举办2026伙伴日，创始人闫俊杰正面复盘M3失利，并详述M4技术路径与下一步计划。 MiniMax创始人闫俊杰周日在上海西岸举办的2026伙伴日上发表主旨演讲，题为“Dare to Dream, Build in the Open”。他坦承旗下上一代语言模型M3“做得不好”，并披露M4的研发过程。 他表示，M4目前“在我们内部认为可能只做到了50分”，但认定这是国内当前最好的语言模型。在 国产算力上的推理吞吐“几乎是超过了所有国内其他量级的模型在最先进芯片上推理的速度，基本上是2-3倍的关系”。 他说道： 过去一年在 IO 看来跌宕起伏， 现在整个公司在一起优化“把智能推向更前沿",
-     "source": "华尔街见闻",
-     "zh": "Minimax伙伴日：闫俊杰称M4自评“只有50分”、在国产算力上推理速度快2-3倍，团队透露将发最大安全模型"
+     "title": "美国证券交易所开启“23/5”交易模式",
+     "link": "http://www.eeo.com.cn/2026/1207/1116037.shtml",
+     "pubDate": "Mon, 07 Dec 2026 10:41:31 +0800",
+     "summary": "美东时间6日21时，美国纳斯达克股票交易所和纽交所旗下电子交易所Arca正式转向“23/5”交易模式，即每周5天、每天23小时交易。",
+     "source": "经济观察网",
+     "zh": "美国证券交易所开启“23/5”交易模式"
+    },
+    {
+     "title": "最高法发布司法服务黄河流域生态保护和高质量发展典型案例",
+     "link": "http://www.eeo.com.cn/2026/1207/1116036.shtml",
+     "pubDate": "Mon, 07 Dec 2026 10:41:18 +0800",
+     "summary": "最高人民法院今天发布十件司法服务黄河流域生态保护和高质量发展典型案例，涉及祁连山水源涵养地保护、鄂陵湖生物多样性保护、贺兰山生态修复与产业焕新、乌梁素海湖滨草原禁牧、壶口瀑布生态保护与旅游开发、黄河滩区耕地保护，涵盖黄河流域生态保护修复、水资源节约集约利用、绿色低碳发展、文化保护传承弘扬等重点领域。",
+     "source": "经济观察网",
+     "zh": "最高法发布司法服务黄河流域生态保护和高质量发展典型案例"
+    },
+    {
+     "title": "网安威胁正烧向银行？渣打升级防护引发大规模服务中断",
+     "link": "https://bank.eastmoney.com/news/1174,202612073948753242.html",
+     "pubDate": "Mon, 07 Dec 2026 10:38:00 +0800",
+     "summary": "渣打 银行 上周末突然采取措施加强安全防护，导致其在多个市场的数字 银行 服务暂停，并造成亚洲和非洲各地的客户无法使用相关服务。 “作为预防措施，我们在实施额外安全措施期间，已暂时暂停了多个市场的网上 银行 和手机银行服务，”该银行一位发言人周日表示。“我们已开始以循序渐进且协调一致的方式逐步恢复服务，并对给客户带来的不便表示歉意。” 该发言人未详细说明实施新安全限制的具体原因，也未透露受影响的市场数量。新加坡金融监管机构则表示，该行在实施新的 网络安全 措施后暂停了部分服务。 据悉，该行在中国香港、印度、巴基斯坦、新加坡、肯尼亚、尼日利亚和博茨瓦纳等市场的网站早前发布了关于数字服务维护的通知",
+     "source": "东方财富资讯",
+     "zh": "网安威胁正烧向银行？渣打升级防护引发大规模服务中断"
     },
     {
      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
@@ -2263,6 +2327,14 @@
      "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
      "source": "MarketWatch",
      "zh": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip"
+    },
+    {
+     "title": "张朝阳谈AI短剧：就是电子榨菜 看多了也有点烦",
+     "link": "https://finance.eastmoney.com/news/1373,202612073948749548.html",
+     "pubDate": "Mon, 07 Dec 2026 10:36:36 +0800",
+     "summary": "在2026 搜狐 视频关注流国风盛典上， 搜狐 创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了AI短剧对真人影视剧的冲击。他表示，AI短剧火爆和参与的人数有关系，AI降低了制作门槛，平台可以从十几万人里面选出有创意、有故事的剧，几十万人里的聪明人肯定比几百人里的聪明人要多。 张朝阳表示，AI短剧制作是更大范围的市场选择，特别能够抓住人的爽点。“就是多巴胺、 电子 榨菜，看多了也有点烦。” （文章来源：界面新闻）",
+     "source": "东方财富资讯",
+     "zh": "张朝阳谈AI短剧：就是电子榨菜 看多了也有点烦"
     },
     {
      "title": "Bitcoin security fears spur push for cryptographic overhaul",
@@ -2279,6 +2351,14 @@
      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
      "source": "CNBC",
      "zh": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead"
+    },
+    {
+     "title": "忧心英伟达主导地位削弱 SK海力士和台积电拟降低对其依赖",
+     "link": "https://stock.eastmoney.com/news/11231,202612073948747777.html",
+     "pubDate": "Mon, 07 Dec 2026 10:26:00 +0800",
+     "summary": "英伟达 的治理问题已经成为 半导体 行业的一块“心病”，面对越来越大的政治压力，一些芯片制造商正在寻求 降低对 英伟达 的依赖 ，比如 台积电 和 SK海力士 。 其中， SK海力士 是业内最大的HBM供应商。HBM是 英伟达 GPU的关键组件，据文件和业内估算， SK海力士 今年第三季度总收入的 15% 来自于英伟达的订单。 里昂证券北亚 半导体 研究主管Sanjeev Rana进一步指出，如果仅计算HBM部门收入，英伟达订单贡献额可能高达 70% 。 台积电 则是英伟达芯片的主要制造商，业内估计，去年英伟达订单占到 台积电 总收入的约 19% 。不过相比SK海力士，台积电拥有 先进封装 技",
+     "source": "东方财富资讯",
+     "zh": "忧心英伟达主导地位削弱 SK海力士和台积电拟降低对其依赖"
     },
     {
      "title": "GTA6大卖，游戏公司还敢冒险吗？",
@@ -2305,6 +2385,30 @@
      "zh": "Musk says SpaceX shares could reach Trump Accounts within a week"
     },
     {
+     "title": "小米卢伟冰：内存涨价远未结束 手机价格还会继续上涨",
+     "link": "https://finance.eastmoney.com/news/11262,202612073948730256.html",
+     "pubDate": "Mon, 07 Dec 2026 10:06:10 +0800",
+     "summary": "小米集团合伙人、总裁，手机部总裁，小米品牌总经理卢伟冰今日在社交平台发文称，小米18不是一台Pro级的标准版，而是一台“标准版Pro”。“2026年马上就要过去了，它会刻在智能手机和整个 消费电子 行业的记忆中。‘数十年未有之大变局’，这不仅仅是这一年内存价格暴涨400%，而是当行业价格不得不剧烈上涨后，该如何面对用户的期待。” 卢伟冰表示，“我也要为我的同行们说一句，这一年来，每家厂商都非常努力、竭尽全力。但行业里每个从业者都清楚， 这一轮内存涨价远未结束，手机价格接下来还会继续上涨。” （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "小米卢伟冰：内存涨价远未结束 手机价格还会继续上涨"
+    },
+    {
+     "title": "病理AI进院之后：医生是否愿意用？医院如何算账？",
+     "link": "https://stock.eastmoney.com/news/11134,202612073948726447.html",
+     "pubDate": "Mon, 07 Dec 2026 09:54:24 +0800",
+     "summary": "病理AI企业正通过设备联动销售、 按病例计费 及云端服务等方式推进 医院 应用。 安必平 （688393.SH）披露，今年前三季度数字病理相关 设备销售台数增长63% ，已有 150多家 医院 使用其扫描仪及AI产品； 迪安诊断 （300244.SZ）则表示，宫颈细胞病理AI已完成从装机试用到 按病例计费 的流程验证。 12月5日，希诺智能医学在杭州举行FuxiMind伏羲病理AI推理大模型发布会，首批发布涉及六个癌种的相关能力，并推出云端按需付费方案。公司董事长方润向财联社记者表示，公司正在重庆市第五人民 医院 开展试点。 当日，希诺智能医学还举行了病理AI研讨会，病理AI产品推广、医生是否",
+     "source": "东方财富资讯",
+     "zh": "病理AI进院之后：医生是否愿意用？医院如何算账？"
+    },
+    {
+     "title": "什么信号？AI交易波动剧烈 华尔街正悄悄转向",
+     "link": "https://stock.eastmoney.com/news/11215,202612073948722394.html",
+     "pubDate": "Mon, 07 Dec 2026 09:52:22 +0800",
+     "summary": "投资者们正试图理解波动剧烈的 人工智能 交易，其中一个问题迫在眉睫： 人工智能 （AI）泡沫是否正在破裂，还是仍有上涨空间？ 科技股的疲软态势已持续数周。媒体汇编数据显示， 科技板块在过去一个月下跌了约9% 。与此同时，必需消费品、 公用事业 、工业和 通信服务 板块则保持了涨幅。 上周五，科技股为主的 纳斯达克 指数继续下跌，主要受 人工智能 实验室OpenAI业绩增长前景的冲击。“AI龙头” 英伟达 的股价也承压，此前CEO黄仁勋上周出席了国会听证会，且该公司已确认推迟提交10-Q季度报告。 与此同时，对加密风险的持续担忧导致加密货币市场暴跌。疲软的就业报告使美联储加息50个基点的计划落空",
+     "source": "东方财富资讯",
+     "zh": "什么信号？AI交易波动剧烈 华尔街正悄悄转向"
+    },
+    {
      "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
      "link": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
      "pubDate": "Mon, 07 Dec 2026 01:40:27 GMT",
@@ -2329,52 +2433,12 @@
      "zh": "那些从不检查作业的妈妈，养出的孩子怎么样了？"
     },
     {
-     "title": "LG新能源遭网络攻击：全球IT系统先行关停，两小时后全球工厂停产",
-     "link": "https://wallstreetcn.com/articles/3787466",
-     "pubDate": "Mon, 07 Dec 2026 09:26:23 +0800",
-     "summary": "LG Energy Solution（LG新能源）在检测到外部网络攻击后，选择先切断全球IT系统，再让全球工厂停产。 据彭博报道，该公司于12月6日凌晨检测到网络攻击， 约两小时三十分钟后封锁了韩国及海外的网络系统，随后暂停了包括忠清北道梧仓1、2号工厂在内的所有全球生产基地的运转 。公司在一份声明和监管文件中表示， 主动下线系统是为了防止损害进一步扩散。 公司称已获得应对此次网络事件的技术方案，并完成了在所有系统上的部署，目前正进行系统恢复与安全验证。复产将按各厂区安全检查结果分阶段推进，具体重启时间表待确认后公布。公司预计可在较短时间内恢复正常生产。 事件已上报韩国互联网与安全局等相关机构",
-     "source": "华尔街见闻",
-     "zh": "LG新能源遭网络攻击：全球IT系统先行关停，两小时后全球工厂停产"
-    },
-    {
-     "title": "比特币“量子崩盘”、黄金的机会来了？高盛、瑞银齐声看多：想卖金的都已卖完",
-     "link": "https://wallstreetcn.com/articles/3787467",
-     "pubDate": "Mon, 07 Dec 2026 09:26:13 +0800",
-     "summary": "美国国家安全局（NSA）上周发出“立即转向后量子”的紧急指令，直接点燃市场对比特币加密安全性的担忧。比特币自通知发出后累计下跌26%，上周五夜间跌破4.2万美元，本周一最低触及4.08万美元。与此同时，黄金期货从周二夜间约3600美元的低点回升，周末收于3783美元，涨幅约5%。 资金面的信号同样鲜明。据美银首席策略师Michael Hartnett的数据，截至周三当周，加密基金净流出创纪录的32亿美元，而此后卖压仍在加剧。高盛黄金期货分析师Robert Quinn的报告则将这段时间量化为：12月1日至4日，2月黄金期货上涨4.3%，同期12月比特币期货下跌19.3%。 高盛和瑞银认为，经历长",
-     "source": "华尔街见闻",
-     "zh": "比特币“量子崩盘”、黄金的机会来了？高盛、瑞银齐声看多：想卖金的都已卖完"
-    },
-    {
      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
      "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
      "source": "CNBC",
      "zh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’"
-    },
-    {
-     "title": "美股23小时交易，对A股影响几何？",
-     "link": "https://wallstreetcn.com/articles/3787465",
-     "pubDate": "Mon, 07 Dec 2026 08:49:45 +0800",
-     "summary": "美国证券交易委员会已批准五家交易所（Nasdaq、NYSEArca、CboeEDGX、MEMX、24X）实施“23/5”交易制度，计划于当地时间2026年12月6日晚正式启动：每周5天、每日23小时连续开放交易，仅保留20:00-21:00一小时维护窗口。 美股交易时段将大幅延伸至亚洲交易时间。 以美东冬令时计，A股交易时段（北京时间9:30–15:00，对应美东前一日20:30至次日2:00）将与美股交易所开放时段高度重叠。 市场上有不少声音将其解读为美国争夺全球流动性、强化资金虹吸效应的又一步棋，担心对A股造成冲击。我们认为从交易机制、市场微观结构和历史经验出发，美股延长交易时段对A股流动",
-     "source": "华尔街见闻",
-     "zh": "美股23小时交易，对A股影响几何？"
-    },
-    {
-     "title": "艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治",
-     "link": "https://wallstreetcn.com/articles/3787464",
-     "pubDate": "Mon, 07 Dec 2026 08:38:30 +0800",
-     "summary": "以色列前军方负责人艾森科特已正式向以色列总统通报其成功组建新一届政府，这一历史性动作标志着内塔尼亚胡长达数十年的政治主导地位即将终结。 据 新华社 报道，在午夜最后期限到来的前几小时， 获授权组阁的正直党领导人艾森科特于12月6日晚间正式通知总统赫尔佐格，他已完成组阁任务，并将于未来一周内提交议会进行信任投票。 艾森科特在声明中指责即将卸任的内塔尼亚胡政府将政治利益置于国家利益之上，并表示现在是“拉下紧急制动闸”的时候。赫尔佐格则回应呼吁，必须避免再次举行选举，以防止国家陷入分裂。 据媒体报道，如果议会投票通过，这将是以色列历史上首次由少数派政府在议会任期伊始就直接掌权。 目前，该联盟的生存完",
-     "source": "华尔街见闻",
-     "zh": "艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治"
-    },
-    {
-     "title": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作",
-     "link": "https://wallstreetcn.com/articles/3787463",
-     "pubDate": "Mon, 07 Dec 2026 08:35:12 +0800",
-     "summary": "美国国家安全局（NSA）正考虑对人工智能企业开展密码学研究施加全面限制，涉及安全许可、成果预审等多项要求。 12月7日，据路透社援引两名知情人士报道，此前谷歌、OpenAI和Anthropic已应NSA要求暂停相关研究。若相关规则落地，将是美国自上世纪90年代以来对密码技术最严格的管控。 知情人士称，NSA拟议的规则包括： 要求从事敏感密码学研究的AI行业人员取得美国政府签发的安全许可；限制商业AI用户发现加密算法弱点的能力；AI辅助破译工作若取得重大发现，NSA有权先行审阅。 谷歌、OpenAI和Anthropic已暂停AI驱动的密码学研究。 实际上，据知情人士，谷歌的相关研究在11月基本停",
-     "source": "华尔街见闻",
-     "zh": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作"
     },
     {
      "title": "DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny",
@@ -2415,70 +2479,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls"
-    },
-    {
-     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 23:15:00 GMT",
-     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-     "source": "MarketWatch",
-     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
-    },
-    {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 23:00:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 22:46:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
-    },
-    {
-     "title": "Israel’s Eisenkot says he can form government",
-     "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-     "pubDate": "Sun, 06 Dec 2026 21:30:14 GMT",
-     "summary": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
-     "source": "Financial Times",
-     "zh": "Israel’s Eisenkot says he can form government"
-    },
-    {
-     "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-     "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-     "pubDate": "Sun, 06 Dec 2026 20:23:06 GMT",
-     "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-     "source": "CNBC",
-     "zh": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
-    },
-    {
-     "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-     "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 18:41:00 GMT",
-     "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-     "source": "MarketWatch",
-     "zh": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine."
-    },
-    {
-     "title": "StanChart suffers digital outage while upgrading security systems",
-     "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
-     "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
-     "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
-     "source": "Financial Times",
-     "zh": "StanChart suffers digital outage while upgrading security systems"
-    },
-    {
-     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-     "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-     "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
-     "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
-     "source": "CNBC",
-     "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 14:32:03",
+ "generated_at": "2026/12/7 14:52:12",
  "recent_days": 7,
  "industries": [
   {
@@ -306,22 +306,6 @@ window.INDUSTRY_DATA = {
      "zh": "Intel begins mass-producing 9x-mask-area AI packages with HBM cleared"
     },
     {
-     "title": "Ed Spots The Tech Sovereignty Angle",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ed-the-serial-ceo/ed-spots-the-tech-sovereignty-angle-2026-12/",
-     "pubDate": "Mon, 07 Dec 2026 01:01:18 +0000",
-     "summary": "There’s money to be made out of this National Technological Sovereignty bollox, Ed confides to his diary. Most of the chips we use come from abroad, our frontier AI models […] The post Ed Spots The Tech Sovereignty Angle appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Ed Spots The Tech Sovereignty Angle"
-    },
-    {
-     "title": "The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
-     "link": "https://www.electronicsweekly.com/certification-and-test/general-certification-and-test/the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
-     "pubDate": "Mon, 07 Dec 2026 00:01:56 +0000",
-     "summary": "This is where electric mobility comes in. The aim is to retain the benefits of the car whilst simultaneously reducing emissions and dependence on fossil fuels. The post The challenge of electromobility – Efficient soldering solutions for modern automotive technology appeared first on Electronics Wee",
-     "source": "Electronics Weekly",
-     "zh": "The challenge of electromobility – Efficient soldering solutions for modern automotive technology"
-    },
-    {
      "title": "CEO Interview with Cameron Khorsandi of Bucket Labs",
      "link": "https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/",
      "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
@@ -344,14 +328,6 @@ window.INDUSTRY_DATA = {
      "summary": "Niroj Sri is the CEO of Helppli, which ranked number 23 on the AFR’s 2026 Fast Starters list. Its HelppliX platform builds AI agents and growth tools for businesses in Australia, New Zealand and the US. He previously founded and exited childcare technology company KinderM8, and began his career in s",
      "source": "SemiWiki",
      "zh": "CEO Interview with Niroj Sri of Helppli"
-    },
-    {
-     "title": "Can you wash electronics?",
-     "link": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:19 +0000",
-     "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash electronics? appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Can you wash electronics?"
     },
     {
      "title": "Teaching Robots to Read the Room",
@@ -378,14 +354,6 @@ window.INDUSTRY_DATA = {
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
-     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
-     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
-     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
-     "source": "Electronics Weekly",
-     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
-    },
-    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -402,14 +370,6 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
     },
     {
-     "title": "DRAM Doldrums",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
-     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "DRAM Doldrums"
-    },
-    {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/",
      "pubDate": "Fri, 04 Dec 2026 14:00:16 +0000",
@@ -424,14 +384,6 @@ window.INDUSTRY_DATA = {
      "summary": "Tokyo-based Mitsubishi Electric Corp has started shipping samples of two new high-frequency devices for use in airborne, maritime, ground-based and weather observation radar systems: the S-band 200W internally matched field-effect transistor (IMFET) gallium nitride (GaN) amplifier and the L/S-band 2",
      "source": "Semiconductor Today",
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
-    },
-    {
-     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
-     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
-     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
     },
     {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
+    },
+    {
+     "title": "Polar Light launches first commercial micro-LED development kit",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
+     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
+     "source": "Semiconductor Today",
+     "zh": "Polar Light launches first commercial micro-LED development kit"
+    },
+    {
+     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
+     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
+     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
+     "source": "Semiconductor Today",
+     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Securing Ethernet All The Way To The Automotive Edge"
+    },
+    {
+     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
+     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
+    },
+    {
+     "title": "The Peripheral Challenge Of Physical AI",
+     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
+     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1746,12 +1746,52 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "ATT 后素材归因窗口调整，北美投放素材迭代节奏该怎么改？",
+     "link": "https://www.baijing.cn/question/639230",
+     "pubDate": "Mon, 07 Dec 2026 06:34:57 +0000",
+     "summary": "我们做北美休闲益智手游，iOS 端月买量预算大概 12 万美元，主要跑 Meta 和 Google UAC。最近一次 SKAdNetwork 归因窗口和隐私清单要求更新后，素材后台显示的转化数据延迟明显变长，同一批素材第三天 ROAS 只有 0.6，之前能到 0.9，导致我们不敢像以前那样两天一换素材。已经试过拉长观察期到 7 天、把素材分批次小预算测，但判断不了到底是素材衰退还是归因回传慢。现在卡在素材迭代节奏和预算分配上：在归因数据滞后的情况下，你们是按什么标准判断一条素材该继续跑还是该砍掉？",
+     "source": "白鲸出海",
+     "zh": "ATT 后素材归因窗口调整，北美投放素材迭代节奏该怎么改？"
+    },
+    {
+     "title": "数据中心融资与审批承压，研究称 AI 新云厂商资本开支预期下调四成",
+     "link": "https://www.ithome.com/1/037/958.htm",
+     "pubDate": "Mon, 07 Dec 2026 06:28:27 GMT",
+     "summary": "IT之家 12 月 7 日消息，彭博行业研究最新分析显示，为微软、Meta、Anthropic 等科技巨头提供人工智能算力的新兴云算力企业，到 2030 年的总支出预计将较此前预期缩减约四成，背后原因是数据中心在融资、审批和建设环节接连遭遇难题。 CoreWeave Inc.、Nebius Group NV、Nscale Plc、Iren Ltd.这类新兴云算力企业，2027 至 2030 年的资本支出总额预计为 7,548 亿美元 （IT之家注：现汇率约合 5.04 万亿元人民币） ，早前预测值为 1.27 万亿美元 （现汇率约合 8.48 万亿元人民币） 。该估算涵盖专门建造 AI 高性能",
+     "source": "IT之家",
+     "zh": "数据中心融资与审批承压，研究称 AI 新云厂商资本开支预期下调四成"
+    },
+    {
+     "title": "消费IPO寒冬里的第一声钟响：为什么是袁记云饺？",
+     "link": "https://www.tmtpost.com/8231212.html",
+     "pubDate": "Mon, 07 Dec 2026 14:25:41 +0800",
+     "summary": "这早已不是凭借热门赛道便能获得高估值的年代了。",
+     "source": "钛媒体",
+     "zh": "消费IPO寒冬里的第一声钟响：为什么是袁记云饺？"
+    },
+    {
+     "title": "人生是一场从意识看肉体的野蛮告别演习",
+     "link": "https://www.huxiu.com/article/4911472.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 14:25:41 +0800",
+     "summary": "本文来自微信公众号： 潮汐不灭灯 ，作者：谢扬，题图来自：AI生成 2026 年 11 月 22 日晚上，时隔多年，我再次清醒地开始看自己。 结论不太好看。我的专注力大打折扣，一件事很难从头想到尾；决策力和系统思维大幅下滑，过去能一眼看清的结构，现在要绕很多弯；思考力也大不如前。甚至有一种感觉：大脑里负责规划和自控的那一块，好像很久没有真正工作过了。 这一年，我过得蹉跎、手足无措，也很狼狈。 那天晚上我决定跟这一年告别。不是换个心情，是把自己刷新一遍，重新成为一个清醒的人。 重新拿起纸和笔 第一件事，看起来有点反潮流。 在 AI 大行其道的今天，我决定把自己的想法交还给手。我开始用纸和笔写字，",
+     "source": "虎嗅",
+     "zh": "人生是一场从意识看肉体的野蛮告别演习"
+    },
+    {
      "title": "Israel-based Mint Security, which monitors and secures AI agents across corporate systems, emerges from stealth with a $27M Series A round led by Accel and Dell (Sophie Shulman/CTech)",
      "link": "https://www.techmeme.com/261207/p6#a261207p6",
      "pubDate": "Mon, 07 Dec 2026 01:25:00 -0500",
      "summary": "Sophie Shulman / CTech : Israel-based Mint Security, which monitors and secures AI agents across corporate systems, emerges from stealth with a $27M Series A round led by Accel and Dell &nbsp; &mdash;&nbsp; Mint Security, founded by two Talpiot graduates, is emerging from stealth with a platform des",
      "source": "Techmeme",
      "zh": "Israel-based Mint Security, which monitors and secures AI agents across corporate systems, emerges from stealth with a $27M Series A round led by Accel and Dell (Sophie Shulman/CTech)"
+    },
+    {
+     "title": "曜越推出处理器 AIO 液冷 WB360-S，冷头与风扇拥有木纹质感装饰",
+     "link": "https://www.ithome.com/1/037/953.htm",
+     "pubDate": "Mon, 07 Dec 2026 06:21:13 GMT",
+     "summary": "IT之家 12 月 7 日消息，曜越 (Thermaltake, Tt) 近日在官网上线了处理器 AIO 液冷散热器 WB360-S。其 冷头与风扇采用木纹质感设计 ，为装机注入自然质感。 WB360-S 配备高纯度铜底板、800~2500 RPM 水泵、460mm 橡胶水管、铝制 27mm 厚度冷排、360×120×24 (mm) 一体式连框风扇， 具有 360W TDP 的解热能力 。此外，其 冷头集成段码数显 LCD 屏幕 ，可实时监控处理器状态。 IT之家注意到，曜越在 WB360-S 液冷散热器上提供黑 / 白 2 种配色版本， 价格均为 3,480 新台币 （IT之家注：现汇率约合",
+     "source": "IT之家",
+     "zh": "曜越推出处理器 AIO 液冷 WB360-S，冷头与风扇拥有木纹质感装饰"
     },
     {
      "title": "Temu 欧洲半托管入驻后，德国站广告 CPA 涨到 12 欧正常吗？",
@@ -1784,6 +1824,30 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 19号商研社 ，编辑：黎倩，作者：林心林 临近年末，珠海万达商管的一些员工正在担心今年的年终奖能否正常发放。 “去年的年终奖是在（今年）1月发的，但目前还没收到消息。”有员工如是反映。与此同时，过去一年频繁发生的人员优化动作，也加剧了员工的担忧。 “裁了许多领导级岗位。”北方某座万达广场项目营运员工陶虹对时代财经透露，今年珠海万达商管有不少项目的管理层岗位被裁撤。 在珠海万达商管负责工程物业的李威也指出，过去大区、城市公司层级叠加，架构臃肿；而今年以来，随着架构与管理层级的调整，一线项目层面亦开始精简人员，部分广场的工程物业副总、招商营运副总等岗位出现裁撤。 不过，令一线",
      "source": "虎嗅",
      "zh": "一批万达广场年底开业，但员工担心没有年终奖"
+    },
+    {
+     "title": "因担心 AI 破解风险，《富爸爸穷爸爸》作者清崎清仓全部加密货币",
+     "link": "https://www.ithome.com/1/037/951.htm",
+     "pubDate": "Mon, 07 Dec 2026 06:11:01 GMT",
+     "summary": "IT之家 12 月 7 日消息，《富爸爸穷爸爸》的作者罗伯特 · 清崎（Robert Kiyosaki）表示，他已经卖掉了手里所有加密货币。就在 16 天前，他还告诉粉丝，自己正等着逢低加仓比特币（BTC）。他称，促使他做出这个决定的，是一则有关人工智能可能攻破加密货币的风险警示。 清崎当初喊出买入口号时，比特币价格略高于 6 万美元。BeInCrypto 的数据显示，如今比特币价格在 44300 美元附近。 IT之家注意到，当地时间 12 月 6 日，清崎在 X 平台写道：“我已经百分之百清仓加密货币。好在我入场很早，还是赚了不少。在得知 AI 有可能入侵加密货币之后，我就卖出了。现在我继续",
+     "source": "IT之家",
+     "zh": "因担心 AI 破解风险，《富爸爸穷爸爸》作者清崎清仓全部加密货币"
+    },
+    {
+     "title": "全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布",
+     "link": "https://www.ithome.com/1/037/950.htm",
+     "pubDate": "Mon, 07 Dec 2026 06:07:42 GMT",
+     "summary": "IT之家 12 月 7 日消息，据小米智能生态消息，全新小米 AI 眼镜 Pro 登场， 定档 12 月 10 日晚 7 点发布 。 第一人称 Vlog 相机， 搭载 1/2.75″大底传感器 支持 4K 全场景录制 ，运动防抖画面稳定 据IT之家此前报道，小米 AI 眼镜旗舰新品已于 12 月 3 日在官网开启 1 元预定。公众号“XR Vision”爆料称小米 AI 眼镜 Pro 外观与一代产品差别不大，支持 4 阵列麦克风 + 骨传导麦克风，采用 USB Type-C 接口充电。 这款智能眼镜的升级核心是影像能力提升，搭载眼动追踪及 5000 万像素的摄像头。主控芯片或为 BES2800",
+     "source": "IT之家",
+     "zh": "全新小米 AI 眼镜 Pro 登场：搭载 1/2.75″大底传感器、支持 4K 全场景录制，12 月 10 日发布"
+    },
+    {
+     "title": "1699 → 841 元：华为智能眼镜 2 国补直降，支持 AI 语音助手 + 双耳立体声 + 手势控制",
+     "link": "https://www.ithome.com/1/037/949.htm",
+     "pubDate": "Mon, 07 Dec 2026 06:07:23 GMT",
+     "summary": "华为智能眼镜 2 于 2023 年上市（至今无系列迭代新款），扬声器镜腿较上代更纤细，配备同向双振膜澎湃单元。 各款售价如下（京东配镜服务低至 1 元）： 无框光学镜 / 飞行员光学镜 / 方形半框光学镜 首发价 1699 元，今日 841 元。 钛空光学镜 / 圆框光学镜 首发价 2299 元，今日 1172 元。 方框太阳镜 首发价 2299 元，今日 1189 元。 京东 华为 智能眼镜 2 多款可选 国补后 841 元起 直达链接 外观方面，华为智能眼镜 2 新增了钛空、金丝两个新款式，前者采用仅重 4.7g 的 β 钛镜框，流线型浮空设计。 后者采用 18K 镀金、时尚百搭细边框。此",
+     "source": "IT之家",
+     "zh": "1699 → 841 元：华为智能眼镜 2 国补直降，支持 AI 语音助手 + 双耳立体声 + 手势控制"
     },
     {
      "title": "日本站FBA入库延迟两周，广告CPA涨到3800日元，该继续投放还是先清库存？",
@@ -1866,14 +1930,6 @@ window.INDUSTRY_DATA = {
      "zh": "Dario Amodei proposes pacing AI development globally, with democracies introducing regulation while curbing chip exports and distillation to slow down China (Dario Amodei/@darioamodei)"
     },
     {
-     "title": "倍思推出七合一超薄充电站：2C+1A+2AC、集成华为手表无线充电器，349 元",
-     "link": "https://www.ithome.com/1/037/946.htm",
-     "pubDate": "Mon, 07 Dec 2026 05:39:34 GMT",
-     "summary": "IT之家 12 月 7 日消息，倍思现已在京东上架七合一超薄充电站，该产品采用 2C+1A+2AC 规格，集成了华为手表无线充电器，并支持华为手机 66W SCP 充电，定价为 349 元。 京东 倍思 100W 桌面充电站七合一 349 元 直达链接 该机顶部配备手表充电区，可为华为手表提供 2.5W 无线充电。同时具备 2 个 AC 2500W 接口；正面提供一根 USB-C 67W 伸缩线、1 个 USB-C 67W 接口、1 个 USB-A 30W 接口。产品兼容 UFCS、PD 3.0、PPS、QC 3.0、FCP、SCP、DCP、AFC 协议。 IT之家附产品参数：",
-     "source": "IT之家",
-     "zh": "倍思推出七合一超薄充电站：2C+1A+2AC、集成华为手表无线充电器，349 元"
-    },
-    {
      "title": "一个中国厨师之死，震动美国",
      "link": "https://www.huxiu.com/article/4911467.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 13:38:02 +0800",
@@ -1882,36 +1938,12 @@ window.INDUSTRY_DATA = {
      "zh": "一个中国厨师之死，震动美国"
     },
     {
-     "title": "TikTok Shop 日本站直播选品，3人团队一周三播的排期该怎么定？",
-     "link": "https://www.baijing.cn/question/639224",
-     "pubDate": "Mon, 07 Dec 2026 05:35:24 +0000",
-     "summary": "我们做日本站 TikTok Shop 直播，团队一共3个人（1个主播、1个场控兼剪辑、1个选品兼客服），起量阶段，目前一周播3场、每场4小时，月投放预算大概8万日元。问题是选品和排期互相打架：上周测了12个SKU，只有2个转化率过1.5%，其余都在0.3%左右，但备货和脚本占掉了选品同事大半时间，直播复盘只能拖到第二天。已经试过提前一周定品、按转化率砍SKU，也试过把场控拉来帮忙选品，结果直播中控台响应慢、掉线补位跟不上。现在卡在人力就这么多，到底是先缩SKU数量保直播节奏，还是加播一场换更多测品机会？这个取舍你们怎么判断？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop 日本站直播选品，3人团队一周三播的排期该怎么定？"
-    },
-    {
-     "title": "东方红五号卫星平台亮相航展：卫星移动通信能力再升级，数亿规模手机未来可在偏远地区等稳定通信",
-     "link": "https://www.ithome.com/1/037/945.htm",
-     "pubDate": "Mon, 07 Dec 2026 05:34:37 GMT",
-     "summary": "IT之家 12 月 7 日消息，第十六届中国国际航空航天博览会（以下简称中国航展）今日在广东珠海开幕。中国空间技术研究院今日宣布， 本届航展上，五院展出了东方红五号卫星平台 。 据介绍，东方红五号卫星平台是面向下一代移动通信需求研制的我国新一代超大型地球同步轨道卫星平台，具备高承载、大功率、高散热、长寿命、可扩展优势， 可支撑通信、导航、微波遥感等多类型载荷，是构建新型空间信息基础设施的核心底座 。 全球移动通信卫星依托东方红五号卫星平台研制，其 1:2 模型在航展精彩亮相， 该卫星将进一步增强手机直连卫星能力 。 未来，数亿规模普通智能手机用户可以在偏远地区、海洋、灾害救援等场景实现稳定通信",
-     "source": "IT之家",
-     "zh": "东方红五号卫星平台亮相航展：卫星移动通信能力再升级，数亿规模手机未来可在偏远地区等稳定通信"
-    },
-    {
      "title": "Analysis: SoftBank&apos;s credit risk hits its highest level since 2009 as OpenAI&apos;s slowing revenue growth raises concerns about its ability to recoup big AI bets (Takahiko Hyuga/Bloomberg)",
      "link": "https://www.techmeme.com/261207/p2#a261207p2",
      "pubDate": "Mon, 07 Dec 2026 00:30:01 -0500",
      "summary": "Takahiko Hyuga / Bloomberg : Analysis: SoftBank's credit risk hits its highest level since 2009 as OpenAI's slowing revenue growth raises concerns about its ability to recoup big AI bets &nbsp; &mdash;&nbsp; SoftBank Group Corp.'s credit risk has surged to its highest level since 2009 as slowing rev",
      "source": "Techmeme",
      "zh": "Analysis: SoftBank&apos;s credit risk hits its highest level since 2009 as OpenAI&apos;s slowing revenue growth raises concerns about its ability to recoup big AI bets (Takahiko Hyuga/Bloomberg)"
-    },
-    {
-     "title": "航嘉推出高能 G140 屏显桌面充电站：4C+2A+4AC，499 元",
-     "link": "https://www.ithome.com/1/037/944.htm",
-     "pubDate": "Mon, 07 Dec 2026 05:28:25 GMT",
-     "summary": "IT之家 12 月 7 日消息，航嘉现已在京东上架高能 G140 屏显桌面充电站，该产品采用 4C+2A+4AC 设计，定价为 499 元。 京东 航嘉高能 G140 桌面充电站 499 元 直达链接 该机采用深灰配色，正面配备一块 2.26 英寸倾斜式 TFT 彩屏，下方为 4 个 USB-C 接口（2 个 140W 和 2 个 120W）、顶部带有旋钮与两组 AC 插座。背面为两组 AC 插座，侧面为 2 个 USB-A 22.5W 接口，支持 UFCS、QC2.0、PD3.2、PPS、QC5、DCP、Apple 2.4A 等协议。 IT之家附参数：",
-     "source": "IT之家",
-     "zh": "航嘉推出高能 G140 屏显桌面充电站：4C+2A+4AC，499 元"
     },
     {
      "title": "李想拨慢理想汽车换代时钟，蔚来小鹏比亚迪们要不要跟？",
@@ -1938,44 +1970,12 @@ window.INDUSTRY_DATA = {
      "zh": "PICO赢下苹果，但字节硬件又一次放了空枪"
     },
     {
-     "title": "中国商飞：未来 20 年中国客机机队规模将达到 10306 架，中国有望成为全球最大的单一航空运输市场",
-     "link": "https://www.ithome.com/1/037/943.htm",
-     "pubDate": "Mon, 07 Dec 2026 05:22:58 GMT",
-     "summary": "IT之家 12 月 7 日消息，据财联社今日报道，中国商飞发布《中国商飞公司市场预测年报（2026—2045）》（下称《年报》）。 《年报》分析认为， 未来 20 年，中国客机机队规模将达到 10306 架，占全球客机机队 19.9% ；喷气客机机队年均增长率为 4.4%，将有 9706 架喷气客机交付，其中支线客机 756 架、单通道客机 7300 架、双通道客机 1650 架，中国旅客周转量（RPKs）将以每年 5.8% 的速度增长。 《年报》还提到，到 2045 年，预计中国货机机队规模将达到 587 架， 约占全球货机机队的 16.0% ，将有 185 架喷气货机交付。 《年报》认为，",
-     "source": "IT之家",
-     "zh": "中国商飞：未来 20 年中国客机机队规模将达到 10306 架，中国有望成为全球最大的单一航空运输市场"
-    },
-    {
-     "title": "内存涨价下，小米先拿低价机开刀",
-     "link": "https://www.huxiu.com/article/4911459.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 13:20:38 +0800",
-     "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 12月7日，小米18标准版定档12月10日。卢伟冰在预热长文里同时放下两句话：一句是“标准版Pro”，一句是“手机价格接下来还会继续上涨”。前者谈配置，后者预告价格，看似都是新机营销，实则暴露了小米此刻最重要的经营变化。（信源：卢伟冰12月7日社交平台发文、小米手机官方定档信息） 我的判断是，存储涨价对小米最深的影响，不是把同款手机卖贵几百元，而是让它加快放弃“用低价机换规模”的旧算法。所谓“标准版Pro”，首先是产品组合保收入、保毛利的办法，其次才是配置升级。 少卖近三成，收入却几乎没动 小米2026年三季度财报有一组近乎拧巴的数据：手机出货30",
-     "source": "虎嗅",
-     "zh": "内存涨价下，小米先拿低价机开刀"
-    },
-    {
      "title": "重构还是消亡，传统商超生存全景研判",
      "link": "https://www.tmtpost.com/8231091.html",
      "pubDate": "Mon, 07 Dec 2026 13:18:46 +0800",
      "summary": "同样的传统商超基因，有的持续失血，有的依然业绩优良。",
      "source": "钛媒体",
      "zh": "重构还是消亡，传统商超生存全景研判"
-    },
-    {
-     "title": "新一代机器人走进了果园",
-     "link": "https://www.tmtpost.com/8231053.html",
-     "pubDate": "Mon, 07 Dec 2026 13:16:12 +0800",
-     "summary": "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。",
-     "source": "钛媒体",
-     "zh": "新一代机器人走进了果园"
-    },
-    {
-     "title": "中国商飞 2026 珠海航展再拿多个飞机大单：包含上百架 C919，以及 C909、C919 高原型等",
-     "link": "https://www.ithome.com/1/037/941.htm",
-     "pubDate": "Mon, 07 Dec 2026 05:13:52 GMT",
-     "summary": "IT之家 12 月 7 日消息，据财联社报道，在今日的第十六届中国国际航空航天博览会（2026 珠海航展）上，中国商飞再拿多个飞机大单。 华夏航空与中国商飞签署 30 架 C909 飞机 机型确认意向书，这将进一步扩大华夏航空 C909 机队规模。据中国商飞方面介绍，早在 2020 年，双方签署了 100 架飞机购机协议，包含 50 架 C909 订单和 50 架可选机型订单，此次签约是华夏航空行使选购权，确认可选机型订单中的 30 架为 C909 飞机。 浦银金租与中国商飞签署 100 架 C919 飞机 买卖协议，浦银金租因此成为国内首家签署 C919 飞机买卖协议的金融租赁公司。 四川航",
-     "source": "IT之家",
-     "zh": "中国商飞 2026 珠海航展再拿多个飞机大单：包含上百架 C919，以及 C909、C919 高原型等"
     },
     {
      "title": "Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy&apos;s stock fell ~20% in a week (Jason Shubnell/The Block)",
@@ -2242,6 +2242,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "China has the world’s highest carbon emissions. It’s also the world&apos;s biggest exporter of green technology — by miles",
+     "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+     "pubDate": "Mon, 07 Dec 2026 06:47:44 GMT",
+     "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+     "source": "CNBC",
+     "zh": "China has the world’s highest carbon emissions. It’s also the world&apos;s biggest exporter of green technology — by miles"
+    },
+    {
+     "title": "《富爸爸穷爸爸》作者宣布清仓加密货币",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948847256.html",
+     "pubDate": "Mon, 07 Dec 2026 14:43:11 +0800",
+     "summary": "《富爸爸穷爸爸》作者罗伯特·清崎（Robert Kiyosaki）于2026年12月6日在社交平台发文宣布，已100%清仓全部加密货币，理由是得知 人工智能 可能入侵加密货币系统。此前，罗伯特·清崎曾建议投资者远离现金，转而配置 黄金 、 白银 、比特币、以太坊和 房地产 等他认为的“硬资产”。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "《富爸爸穷爸爸》作者宣布清仓加密货币"
+    },
+    {
+     "title": "杰富瑞：将雪佛龙(CVX.N)目标价从253美元下调至245美元",
+     "link": "https://stock.eastmoney.com/news/1611,202612073948847628.html",
+     "pubDate": "Mon, 07 Dec 2026 14:41:27 +0800",
+     "summary": "杰富瑞：将 雪佛龙 (CVX.N)目标价从253美元下调至245美元。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "杰富瑞：将雪佛龙(CVX.N)目标价从253美元下调至245美元"
+    },
+    {
+     "title": "分析师：美联储最新预测比预期中的加息更值得关注",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948847049.html",
+     "pubDate": "Mon, 07 Dec 2026 14:41:06 +0800",
+     "summary": "EisnerAmper合伙人尼克·察 福斯 在一份报告中表示，市场预计美联储将在周三公布的货币政策决议中加息25个基点，但比加息决定更值得关注的是美联储更新后的2027年经济预测。他表示，这些预测将显示美联储是否认为12月将是本轮加息周期的终点，还是更长一轮紧缩周期的开端。察 福斯 说：“我关注的是，官员们是否预计通胀将回落，同时经济增 长和 就业保持韧性；还是认为通胀将持续高企，即使经济走弱，也仍需要进一步加息。” （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "分析师：美联储最新预测比预期中的加息更值得关注"
+    },
+    {
+     "title": "网络攻击冲击亚洲企业，LG新能源停产、日本公司撤回IPO",
+     "link": "https://finance.eastmoney.com/news/1416,202612073948847722.html",
+     "pubDate": "Mon, 07 Dec 2026 14:38:20 +0800",
+     "summary": "12月7日，财闻海外资讯援引路透社报道， 网络攻击正在阻碍亚洲各地公司的运营 ，从一家韩国 电池 制造商在全球范围内停止工厂运营，到一家日本软件公司撤回上市计划，因为公司防御系统难以抵御 人工智能 驱动的黑客攻击。 在韩国， 特斯拉 （TSLA.US） 供应商LG能源表示，由于前一天遭受网络攻击， 已停止国内外 电池 生产 ，导致其股价下跌3%。在日本，贝恩资本支持的WHI Holdings该公司表示，由于正集中精力应对网络攻击， 已撤回首次公开募股计划 。 此类攻击破坏了企业现实运营与筹款。美国主要科技公司上周敦促各组织“尽快”采用更先进加密技术。东京 网络安全 公司S&J Corp总裁三轮",
+     "source": "东方财富股票",
+     "zh": "网络攻击冲击亚洲企业，LG新能源停产、日本公司撤回IPO"
+    },
+    {
+     "title": "英特尔李锡熙：9倍光罩尺寸封装已启动量产，正推进14倍与面板级",
+     "link": "https://stock.eastmoney.com/news/1611,202612073948847178.html",
+     "pubDate": "Mon, 07 Dec 2026 14:38:10 +0800",
+     "summary": "英特尔 代工举行 先进封装 媒体圆桌会， 英特尔 代工 先进封装 与后道制造执行副总裁李锡熙（Seok-Hee Lee）介绍了封装尺寸的扩展路线与量产进展。李锡熙称，行业主流此前停留在4至5倍光罩尺寸，物理尺寸约80毫米×80毫米，采用EMIB方案时通常需要10到12颗硅桥连接不同裸片； 英特尔 正在推进的是9倍光罩尺寸，面积约120毫米×120毫米，内部部署了超过20颗EMIB-T硅桥，该产品已由终端客户完成流片，并已启动首批生产。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "英特尔李锡熙：9倍光罩尺寸封装已启动量产，正推进14倍与面板级"
+    },
+    {
+     "title": "国债期货涨幅扩大 30年期主力合约涨0.55%",
+     "link": "https://finance.eastmoney.com/news/11440,202612073948845628.html",
+     "pubDate": "Mon, 07 Dec 2026 14:37:35 +0800",
+     "summary": "国债 期货 涨幅扩大，30年期主力合约涨0.55%，10年期主力合约涨0.10%，5年期主力合约涨0.05%，2年期主力合约涨0.03%。",
+     "source": "东方财富股票",
+     "zh": "国债期货涨幅扩大 30年期主力合约涨0.55%"
+    },
+    {
+     "title": "OpenAI增长放缓，ChatGPT广告却在加速",
+     "link": "http://www.eeo.com.cn/2026/1207/1116298.shtml",
+     "pubDate": "Mon, 07 Dec 2026 14:31:41 +0800",
+     "summary": "作者 现代广告杂志社 在OpenAI整体营收增长不及预期之际，广告业务正在成为其商业化进程中的一个亮点。 近日，OpenAI首席财务官Sarah Friar在旧金山举行的Axios AI+峰会上透露，ChatGPT广告业务的年化收入规模已达到30亿美元，约为今年8月披露的10亿美元的三倍。自今年2月启动广告业务以来，ChatGPT已将广告服务拓展至全球90个国家，累计吸引超过10万家广告主。 <p ...",
+     "source": "经济观察网",
+     "zh": "OpenAI增长放缓，ChatGPT广告却在加速"
+    },
+    {
      "title": "BAE Systems unit secures $1.69M U.S. Navy ship repair contract",
      "link": "https://seekingalpha.com/news/4679823-bae-systems-unit-secures-169m-us-navy-ship-repair-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 01:20:07 -0500",
@@ -2280,54 +2344,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Musk says first SpaceX shares could reach Trump Accounts within a week"
-    },
-    {
-     "title": "【调研快报】潮宏基接待广州瑞民私募基金等6家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612073948826890.html",
-     "pubDate": "Mon, 07 Dec 2026 13:56:30 +0800",
-     "summary": "潮宏基 12月7日公告称， 12月4日 接待广州瑞民私募基金 等6家机构 调研。 接待人员包括董事会秘书 林育昊,证券事务代表 江佳娜。 公司就以下问题进行了回复： 一、参观臻宝博物馆 二、参观企业展厅 三、问答环节: 各方就公司三季报经营数据、 潮宏基 珠宝今年以来国内及海外门店拓展节奏、现有店型的定位、产品结构变化、新品规划、女包业务等内容进行了交流,可参阅公司已披露公告、互动平台问答和前次活动记录表之问答。 交流过程中严格按照有关制度规... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立",
-     "source": "东方财富股票",
-     "zh": "【调研快报】潮宏基接待广州瑞民私募基金等6家机构调研"
-    },
-    {
-     "title": "豆包：剪映官方插件上线豆包一周使用次数超1000万",
-     "link": "https://finance.eastmoney.com/news/1360,202612073948825681.html",
-     "pubDate": "Mon, 07 Dec 2026 13:53:50 +0800",
-     "summary": "12月7日，豆包官方公布最新数据：自剪映官方插件独家上线豆包工作以来，一周内使用次数已超过1000万，位居豆包工作插件前列。目前，该插件已支持通过一句话调用剪映，完成视频剪辑与多轨编辑。此前，豆包工作已陆续上线首批覆盖21个专业场景的“工作台”功能，接入Kimi、GLM、DeepSeek等第三方模型，并于11月30日独家接入“即梦插件”与“即梦短剧创作插件”。 （文章来源：科创板日报）",
-     "source": "东方财富股票",
-     "zh": "豆包：剪映官方插件上线豆包一周使用次数超1000万"
-    },
-    {
-     "title": "均衡量化主动ETF天弘（158908）：采取基本面投资与量化模型相结合的方法构建投资组合",
-     "link": "https://stock.eastmoney.com/news/11622,202612073948827374.html",
-     "pubDate": "Mon, 07 Dec 2026 13:53:19 +0800",
-     "summary": "12月7日，截至13点11分，上证指数跌0.75%，深证成指跌1.02%，中证800跌0.60%。在指数震荡走低的行情中，主动量化策略的灵活优势值得关注。 均衡量化主动ETF天弘（158908）将在有效控制风险的前提下，采取 基本面投资与量化模型相结合 的方法构建投资组合，力争实现基金资产的长期稳健增值。天弘基金自研本土化风险模型，事前把约束写进优化器；构建多层次事前风控体系，分散风险，提升组合反脆弱性；每日再平衡，保持进攻性与均衡性。该模型结合Barra因子体系和本土投资实际，新增拥挤度、国企持股、下行风险、敏感度等风格因子；增加创业板、科创板、港股通等板块因子；成长、盈利质量等因子算法升级",
-     "source": "东方财富股票",
-     "zh": "均衡量化主动ETF天弘（158908）：采取基本面投资与量化模型相结合的方法构建投资组合"
-    },
-    {
-     "title": "AI产业链利空消息冲击 台股重挫逾5%失守年线",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948826913.html",
-     "pubDate": "Mon, 07 Dec 2026 13:53:16 +0800",
-     "summary": "受AI产业链负面消息冲击，台湾加权指数收盘重挫5.07%，报38886.28点，跌破约39980点的年线水平。市场分析人士表示， 英伟达 推迟发布季度报告，并称正在重新评估中国台湾地区的发货安排，加之有报道称OpenAI未能达到第四季度内部营收目标，引发市场对AI产业链前景的担忧， 半导体 及AI供应链相关股票遭到抛售。随着市场对AI交易的担忧加剧，中国台湾股市成为亚洲新兴市场中跌幅较大的市场之一。不过分析师表示，OpenAI营收不及内部预期，主要与 数据中心 建设进度较慢有关，并不意味着市场需求不足。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "AI产业链利空消息冲击 台股重挫逾5%失守年线"
-    },
-    {
-     "title": "从场景到产业再到全球化，豫园股份要用非遗下一盘大棋",
-     "link": "https://finance.eastmoney.com/news/11216,202612073948825956.html",
-     "pubDate": "Mon, 07 Dec 2026 13:53:04 +0800",
-     "summary": "历时58天的2026“非遗大豫园·音乐季”于11月15日落下帷幕。这场豫园商城与BFC外滩金融中心双区联动的文化活动，最终交出了一份超出文化范畴的答卷： 累计客流突破931万人次 ，相关话题19次冲上热搜，豫园商城非 黄金 珠宝业态 GMV同比增长18.39% ，并在国庆假期与收官阶段两度点燃 黄金 消费热潮。 对 豫园股份 而言，“非遗大豫园·音乐季”的意义远不止于一次成功的活动营销。它是公司以非遗为核心的东方生活美学置顶战略的一次落地实践，实践的内容是：稀缺的文化资源能否被稳定地转化为可复用、可增值的经营能力。 非遗融入消费生态 把非遗“搬进”商场并不新鲜，难的是让它真正与消费生态融为一体",
-     "source": "东方财富股票",
-     "zh": "从场景到产业再到全球化，豫园股份要用非遗下一盘大棋"
-    },
-    {
-     "title": "医保钱包2.0跨省结算功能上线，就医购药场景进一步扩大",
-     "link": "https://stock.eastmoney.com/news/11622,202612073948826096.html",
-     "pubDate": "Mon, 07 Dec 2026 13:52:57 +0800",
-     "summary": "截至12月7日13时19分， 医药ETF华安（512120）跟踪指数上涨0.44% 。相关个股方面， 九州通 上涨3.37%， 智飞生物 上涨3.33%， 益丰药房 上涨3.18%， 恩华药业 上涨2.67%， 康龙化成 上涨2.35%， 新和成 上涨2.15%。 消息面上，国家医保局正式在全国上线 医保钱包2.0跨省结算功能 ，职工医保个人账户跨省共济资金全面支持跨省使用，覆盖所有省份、所有统筹地区。医保钱包2.0就医购药使用场景进一步扩大。 研究机构表示，医疗消费领域正迎来 供应侧出清带来的结构性机遇 。院外市场虽受宏观周期扰动，但高端可选品类探底过程中孕育新需求，家用 医疗器械 大单品放",
-     "source": "东方财富股票",
-     "zh": "医保钱包2.0跨省结算功能上线，就医购药场景进一步扩大"
     },
     {
      "title": "TikTok&apos;s $300 million settlement reportedly used for Trump&apos;s D.C. makeover, NYT says",
@@ -2410,14 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "The bond yield that rules the world"
     },
     {
-     "title": "蔚来冲刺2026全年盈利目标，李斌称明年将是“关键之年”",
-     "link": "http://www.eeo.com.cn/2026/1207/1116210.shtml",
-     "pubDate": "Mon, 07 Dec 2026 12:45:04 +0800",
-     "summary": "“只要聚焦纯电、聚焦高端、聚焦核心市场、聚焦经营效率，我们就非常有信心在竞争最激烈的阶段留在赛场上。”李斌表示。",
-     "source": "经济观察网",
-     "zh": "蔚来冲刺2026全年盈利目标，李斌称明年将是“关键之年”"
-    },
-    {
      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
      "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
      "pubDate": "Mon, 07 Dec 2026 04:36:05 GMT",
@@ -2426,60 +2434,52 @@ window.INDUSTRY_DATA = {
      "zh": "Wall Street is no longer going to sleep. What does that mean for global investors?"
     },
     {
-     "title": "300741，开盘3分钟涨停！商业航天投资热度高涨 机构密集调研概念股揭晓",
-     "link": "https://finance.eastmoney.com/news/1344,202612073948793192.html",
-     "pubDate": "Mon, 07 Dec 2026 12:19:30 +0800",
-     "summary": "多重因素助推下， 商业航天 正迎来从政策驱动转向市场驱动的关键拐点。 今日（12月7日）早盘，A股消费类板块大幅走强， 酒店餐饮 、日用化工、 食品饮料 、旅游、商业连锁、 家居用品 等指数涨幅领先。 食品饮料 行业中， 华宝股份 （300741 ）早盘大幅高开，开盘3分钟即“20cm”涨停。 公开资料显示， 华宝股份 主要从事香精与配料的研发、生产、销售及服务，旗下拥有“华宝”“孔雀”“奕方”“嘉萃”“嘉品嘉味”“喜登”“澳华达”“琥珀”等一系列知名品牌。2026年前三季度，公司实现净利润1.84亿元，同比增长139.45%。 涨幅靠前的 食品饮料 股还有 贝因美 、 保龄宝 、 南方乳业 ",
-     "source": "东方财富资讯",
-     "zh": "300741，开盘3分钟涨停！商业航天投资热度高涨 机构密集调研概念股揭晓"
-    },
-    {
-     "title": "公募增配+边际反转？大消费集体走强 融资客最新抢筹股曝光",
-     "link": "https://finance.eastmoney.com/news/11139,202612073948787725.html",
-     "pubDate": "Mon, 07 Dec 2026 12:09:37 +0800",
-     "summary": "大消费板块12月7日早盘表现强势，其中食品添加剂与配料方向的 华宝股份 强势封死20%涨停 ；预调酒与 啤酒 板块表现抢眼， 百润股份 涨停， 重庆啤酒 、 燕京啤酒 等拉升；黄酒板块同样强势， 会稽山 涨停， 古越龙山 跟涨。此外， 涪陵榨菜 、 伊利股份 、 中炬高新 等龙头也集体走高。 年底旺季+成本红利 在市场人士看来，近期大消费的走强，核心在于“年底旺季预期”与“成本红利兑现”的共振。 临近春节备货期， 休闲食品 、乳制品及调味品等必选消费需求刚性凸显， 啤酒 也迎来消费场景的恢复；同时，今年以来大豆、包材、大麦等上游原材料价格处于低位，直接推动了相关企业的毛利率修复。相比于高端 白",
-     "source": "东方财富资讯",
-     "zh": "公募增配+边际反转？大消费集体走强 融资客最新抢筹股曝光"
-    },
-    {
-     "title": "黄金多重利好催化！瑞银维持明年5000美元目标(附股)",
-     "link": "https://finance.eastmoney.com/news/11139,202612073948787289.html",
-     "pubDate": "Mon, 07 Dec 2026 12:08:28 +0800",
-     "summary": "周一 黄金概念 大涨，截至午间收盘， 晓程科技 涨超5%， 赤峰黄金 、 招金黄金 、 山金国际 等涨超4%。 消息方面，美国于上周五公布的11月非农就业报告显著不及市场预期，彻底扭转了 贵金属 市场此前因利率担忧而承压的局面。现货 黄金 盘中上演剧烈“深V”反转，在日内跌幅一度扩大至2.5%后迅速拉升逾100美元，最终收涨1.65%，报3794.61美元/盎司；至此， 现货 黄金 上周累计上涨3.85% ，成功实现周线两连阳。 除了宏观数据催化，技术安全层面的突发事件也加速了上周的跨资产轮动。上周，美国国家安全局NSA发布“立即转向后量子加密”的紧急指令，引发投资者对加密资产底层安全性的集中",
-     "source": "东方财富资讯",
-     "zh": "黄金多重利好催化！瑞银维持明年5000美元目标(附股)"
-    },
-    {
-     "title": "盘中直线涨停！黄金赛道集体异动！",
-     "link": "https://finance.eastmoney.com/news/1344,202612073948785031.html",
-     "pubDate": "Mon, 07 Dec 2026 11:56:41 +0800",
-     "summary": "过去几个交易日， 黄金 短期迎来了反弹行情。 COMEX 黄金 价格一度从3500美元每盎司以下反弹至3800美元每盎司附近，连续收复了3500美元、3600美元和3700美元几个重要关口。市场信心也有所恢复，不少分析师认为， 黄金 的短期低点已经过去。 12月7日早盘，A股黄金板块周一迎来集体大涨， 株冶集团 盘中直线涨停。截至午间收盘， 晓程科技 大涨5.42%， 赤峰黄金 涨4.99%， 招金黄金 涨4.68%。黄金ETF前海开源领涨3.42%，金ETF南方涨3.41%，金ETF嘉实涨3.4%。 消息面上，美国非农数据疲软，导致市场对美联储加息的预期降温，从而降低了明年美联储加息的预期。",
-     "source": "东方财富资讯",
-     "zh": "盘中直线涨停！黄金赛道集体异动！"
-    },
-    {
-     "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
-     "link": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
-     "pubDate": "Mon, 07 Dec 2026 03:54:38 GMT",
-     "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+     "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+     "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+     "pubDate": "Mon, 07 Dec 2026 03:22:58 GMT",
+     "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
      "source": "CNBC",
-     "zh": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says"
+     "zh": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead"
     },
     {
-     "title": "美国安全局据悉将限制AI密码学 比特币周一反弹至47000美元",
-     "link": "https://finance.eastmoney.com/news/1352,202612073948778316.html",
-     "pubDate": "Mon, 07 Dec 2026 11:39:23 +0800",
-     "summary": "OpenAI和 Anthropic 在上周六发布了一份罕见的联合声明，称 人工智能 可能攻击传统互联网密码学中的数字弱点，这进一步加剧了市场对加密资产和技术的担忧。 比特币在上周六一度下挫至 41200美元 附近，过去24小时内跌幅超过20%。但该资产在周一出现反弹，目前价格回升至近 47000美元 左右，日内上涨1.27%。 分析师表示，加密货币在上周跌至有史以来最严重的超卖水平后，有望出现短期反弹，但波动性以及 人工智能 驱动的加密风险带来的阴影可能会抑制其涨幅，使其难以反弹至6万美元。 交易公司Miller Tabak + Co.首席市场策略师Matthew Maley在上周日的一份报告",
-     "source": "东方财富资讯",
-     "zh": "美国安全局据悉将限制AI密码学 比特币周一反弹至47000美元"
+     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+     "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+     "pubDate": "Mon, 07 Dec 2026 02:47:29 GMT",
+     "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+     "source": "CNBC",
+     "zh": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
     },
     {
-     "title": "创业板指下跌1.53% 两市半日缩量超3300亿 化妆品、贵金属走强",
-     "link": "https://finance.eastmoney.com/news/1345,202612073948774794.html",
-     "pubDate": "Mon, 07 Dec 2026 11:30:01 +0800",
-     "summary": "A股三大指数缩量下跌，创业板指跌逾1.5%。盘面上， 化妆品 、 贵金属 、 酒店餐饮 、非 白酒 、 美容护理 、 调味品概念 涨幅居前， 光刻机 、 民爆概念 、 航天航空 、 地面兵装、 3D摄像头 、 元件 表现不佳，领跌市场。 截至午间收盘，沪指下跌0.46%，报3601.98点；深成指下跌0.52%，报10644.95点；创业板指下跌1.53%，报2318.08点；科创50指数下跌0.62%，报1352.65点；北证50指数下跌2.66%，报807.04点。全市场上涨个股有1746家，下跌个股有3666家，50只股涨停。两市半日合计成交9628亿。 今日要闻 政策底已明确 情绪与资",
-     "source": "东方财富资讯",
-     "zh": "创业板指下跌1.53% 两市半日缩量超3300亿 化妆品、贵金属走强"
+     "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+     "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 02:37:00 GMT",
+     "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+     "source": "MarketWatch",
+     "zh": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip"
+    },
+    {
+     "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+     "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+     "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
+     "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+     "source": "CNBC",
+     "zh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’"
+    },
+    {
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:15:00 GMT",
+     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+     "source": "MarketWatch",
+     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
     }
    ]
   },

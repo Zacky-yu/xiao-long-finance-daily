@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 09:11:47",
+ "generated_at": "2026/12/7 09:22:10",
  "recent_days": 7,
  "industries": [
   {
@@ -1313,6 +1313,14 @@
      "zh": "Do black holes destroy information?"
     },
     {
+     "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+     "pubDate": "Sun, 06 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
+    },
+    {
      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
      "pubDate": "Sun, 06 Dec 2026 02:37:57 +0000",
@@ -1345,12 +1353,28 @@
      "zh": "Where do fast radio bursts come from?"
     },
     {
+     "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+     "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+     "pubDate": "Sat, 05 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writte",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 5 – MESSENGER’s First Day"
+    },
+    {
      "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
      "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
      "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
      "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
+    },
+    {
+     "title": "Sols 5091-5096: The Little Camera That Could",
+     "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+     "pubDate": "Sat, 05 Dec 2026 00:20:06 +0000",
+     "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the desce",
+     "source": "NASA",
+     "zh": "Sols 5091-5096: The Little Camera That Could"
     },
     {
      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
@@ -1367,6 +1391,30 @@
      "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for… The post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Ship 43 set for static fire as Booster 24 preps for KSC"
+    },
+    {
+     "title": "Artemis III Crew Inspects Orion",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+     "pubDate": "Fri, 04 Dec 2026 17:19:39 +0000",
+     "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
+     "source": "NASA",
+     "zh": "Artemis III Crew Inspects Orion"
+    },
+    {
+     "title": "NASA, Italy to Provide Update on Moon Base Plans",
+     "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+     "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
+     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
+     "source": "NASA",
+     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
+    },
+    {
+     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+     "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+     "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
+     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
+     "source": "NASA",
+     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1479,38 +1527,6 @@
      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Basalt Space: Why we’re here."
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
-    },
-    {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1729,6 +1745,30 @@
    "total": 18,
    "items": [
     {
+     "title": "2026年汽车圈最狠的真相：人走了，椅子也没了",
+     "link": "https://www.huxiu.com/article/4911383.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 09:12:20 +0800",
+     "summary": "本文来自微信公众号： BusinessCars ，作者：匹诺 市场不再增长，甚至在萎缩，蛋糕不仅不变大，还在变小。 2026年的中国车市，谁年初还在盼“温和复苏”，到年中基本都醒过来了。特别是在上半年成绩单出来的时候，行业里很多人都傻了。产销双双往下掉，零售端同比直接萎缩超21%，全行业平均利润率跌破3.4%，创了近十年的最低纪录。 更难看的是什么？十大汽车集团，年度目标完成率普遍才35%到41%。也就是说上半年都过完了，全年任务连一半都没摸到。 这种局面谁扛得住，目标完不成，后面就是产能放空、渠道崩盘、现金流吃紧，再往下滑就是系统性风险。 而没等来回暖，年底还有一场停不下来的人事地震在等着。",
+     "source": "虎嗅",
+     "zh": "2026年汽车圈最狠的真相：人走了，椅子也没了"
+    },
+    {
+     "title": "2026年的硅谷，新一代华人上桌",
+     "link": "https://www.huxiu.com/article/4911382.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 09:08:45 +0800",
+     "summary": "本文来自微信公众号： 动察Beating ，作者：Sleepy 沿着101号公路一路向南，从旧金山开到圣何塞，大概要五十分钟。 左边是旧金山湾冷灰色的水面，右边是低矮的丘陵、玻璃幕墙的低层办公楼，还有一串名字听上去像热带水果的郊区小城。这条路两边的风景，几十年没怎么变过。 十年前，硅谷的华人很安静，无处不在，又很少抢镜。他们住在库比蒂诺、弗里蒙特和帕洛阿尔托的学区房里，开实用省油的日本车，在大厂写代码，周末把孩子送去奥数班和中文学校。 那时提起硅谷成功的华人，人们想到的是更早的故事。九岁的黄仁勋被家人送进肯塔基州的寄宿学校，每天放学后独自刷完所有男厕所；十五岁随母亲赴美与父亲团聚的李飞飞，整个",
+     "source": "虎嗅",
+     "zh": "2026年的硅谷，新一代华人上桌"
+    },
+    {
+     "title": "周沅帆：中国低利率环境与境内外利率鸿沟研究",
+     "link": "https://www.huxiu.com/article/4911381.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 09:07:20 +0800",
+     "summary": "本文来自微信公众号： 北大汇丰PFR ，作者：周沅帆 随着全球低利率周期持续演变以及国内经济结构性转型的不断深化，我国已经正式迈入历史性低利率运行阶段。2018年以来，我国各主要政策利率均显著下行。进入2026年，我国债券市场利率债收益率延续低位徘徊，短端利率快速回落，收益率曲线趋陡。 安融（香港）信用评级有限公司董事局主席周沅帆在《北大金融评论》发文指出，我国当前低利率环境是多因素叠加的结果。在宏观经济层面，我国经济增长进入高质量发展的“新常态”，经济增速回落至中速增长区间，带动利率中枢下移。在市场价格层面，通胀预期持续低迷，对长期名义利率形成明显压制。在结构转型层面，人口老龄化加剧、房地产",
+     "source": "虎嗅",
+     "zh": "周沅帆：中国低利率环境与境内外利率鸿沟研究"
+    },
+    {
      "title": "黄仁勋的“不记得”把议员们整不会了",
      "link": "https://www.huxiu.com/article/4911380.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 08:58:22 +0800",
@@ -1809,36 +1849,12 @@
      "zh": "Edge AI Daily 早报（12月7日）"
     },
     {
-     "title": "AI与密码学危机始末",
-     "link": "https://www.huxiu.com/article/4911371.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 08:23:30 +0800",
-     "summary": "本文来自微信公众号： 数字生命卡兹克 ，作者：数字生命卡兹克，题图来自：AI生成 过去的这一周，大家应该听过无数关于AI与密码学的传闻了。 再加上，比特币崩了，这一下子，热度更高了。 从12月3号开始，整个加密货币市场就进入了一种极度恐慌的状态，到了12月5号，比特币一度跌破了42000美元。 而引爆这一轮恐慌的重要导火索，又是AI。 这几天的新闻实在是太乱了，Anthropic发论文，美国国家安全局发公告，白宫发公告，9家科技巨头集体发联合声明，Cloudflare的老板在推特上疯狂预警，Google和Mozilla宣布调整浏览器的安全策略，然后各种各样的数学家、密码学家、爆料人士，又都开始",
-     "source": "虎嗅",
-     "zh": "AI与密码学危机始末"
-    },
-    {
      "title": "越南判处全球最大盗版影音网站 HiAnime 主犯 10 年有期徒刑，创该国数字盗版案件最高刑期纪录",
      "link": "https://www.ithome.com/1/037/818.htm",
      "pubDate": "Mon, 07 Dec 2026 00:21:45 GMT",
      "summary": "IT之家 12 月 7 日消息，越南河内人民法院于 2026 年 12 月 2 日对全球最大盗版影音网站之一 HiAnime 的运营团伙作出判决。主犯 Nguyen Dinh Minh Khoa 因侵犯著作权及洗钱罪，被判处有期徒刑共计 10 年。 据当地媒体 kiemsat 援引检方调查结果报道，该团伙在 2019 年年中至 2026 年 3 月期间，非法提供约 3.35 万部电影、电视节目及动画作品，并通过网站广告获得价值 1,285 万美元 （IT之家注：现汇率约合 8,576.1 万元人民币） 的加密货币收入。 越南检方公布的信息显示，HiAnime 团伙曾运营超过 100 个盗版网站",
      "source": "IT之家",
      "zh": "越南判处全球最大盗版影音网站 HiAnime 主犯 10 年有期徒刑，创该国数字盗版案件最高刑期纪录"
-    },
-    {
-     "title": "美国智库：华为能在2030年前追上英伟达吗？",
-     "link": "https://www.huxiu.com/article/4911373.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 08:20:52 +0800",
-     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：趋势研究组 日前，Epoch AI发布了一份报告，标题是《华为能在2030年前追上英伟达吗？》。报告上线又根据华为公布的昇腾路线图做了更新。 作者是Venkat Somala，此人非常年轻，但已经在产业界(google mind,meta)以及美国众议院下的中美特别竞争研究项目（SCSP）有过经验积累，从他的分析视角看，答案是： 几乎肯定不会。 过去很多关于中国AI芯片的讨论，经常停在两个极端： 一边盯着单点突破，一款新芯片、一项新封装技术，就足以推导出“很快追平”； 另一边盯着光刻机和制程差距，又容易得出“长期没戏”。 Epoch的这份报告把",
-     "source": "虎嗅",
-     "zh": "美国智库：华为能在2030年前追上英伟达吗？"
-    },
-    {
-     "title": "1500亿“煤老板”不等了，9.7亿买连亏四年的“壳”",
-     "link": "https://www.huxiu.com/article/4911372.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 08:14:20 +0800",
-     "summary": "本文来自微信公众号： 中国企业家杂志 ，作者：苗诗雨 他的这笔逆周期操作，究竟是卡位还是“接飞刀”，尚待时间验证。 “西北首富”、宝丰集团（以下简称“宝丰”）董事长党彦宝花了近10亿元买的“壳”，究竟值不值钱？宝丰与英力特的交易披露后，成了近期雪球等投资平台的热点话题。 前不久，英力特连发两则资本动态。宝丰拟以9.74亿元受让英力特39.41%股份，同时，英力特筹划向宝丰发行股份，购买宝丰光伏100%股权。前者指向控制权，后者指向资产注入。若交易完成，党彦宝将再握一家A股上市公司。 来源：公告截图 市场反馈来得很直接。11月24日复牌后，英力特一字跌停，随后3个交易日继续下跌；截至12月4日，",
-     "source": "虎嗅",
-     "zh": "1500亿“煤老板”不等了，9.7亿买连亏四年的“壳”"
     },
     {
      "title": "奥斯卡最佳动画长片系列回归：《蜘蛛侠：超越宇宙》明年 6 月上映，号称影史首部 IMAX「特制」拍摄动画电影",
@@ -1860,7 +1876,7 @@
      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
      "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
      "pubDate": "Sun, 06 Dec 2026 23:51:36 +0000",
-     "summary": "Article URL: http://fyne.io/blog/2026/12/06/fyshos-0.1/ Comments URL: https://news.ycombinator.com/item?id=50789171 Points: 6 # Comments: 9",
+     "summary": "Article URL: http://fyne.io/blog/2026/12/06/fyshos-0.1/ Comments URL: https://news.ycombinator.com/item?id=50789171 Points: 7 # Comments: 10",
      "source": "Hacker News",
      "zh": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash"
     },
@@ -1868,7 +1884,7 @@
      "title": "\"ARR\" Stands for \"Fraud\"",
      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
      "pubDate": "Sun, 06 Dec 2026 23:45:32 +0000",
-     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 31 # Comments: 6",
+     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 45 # Comments: 10",
      "source": "Hacker News",
      "zh": "\"ARR\" Stands for \"Fraud\""
     },
@@ -1884,7 +1900,7 @@
      "title": "French chateau owner takes Google to court over fake reviews",
      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
      "pubDate": "Sun, 06 Dec 2026 23:06:06 +0000",
-     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 51 # Comments: 15",
+     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 54 # Comments: 19",
      "source": "Hacker News",
      "zh": "French chateau owner takes Google to court over fake reviews"
     },
@@ -1892,7 +1908,7 @@
      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
      "pubDate": "Sun, 06 Dec 2026 22:59:51 +0000",
-     "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool"
     },
@@ -1900,7 +1916,7 @@
      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
      "link": "https://twitter.com/game00dev/status/2129709935953076495",
      "pubDate": "Sun, 06 Dec 2026 22:53:09 +0000",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 92 # Comments: 26",
+     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 100 # Comments: 29",
      "source": "Hacker News",
      "zh": "Claude now burns your own tokens preparing bug reports for Anthropic"
     },
@@ -1908,7 +1924,7 @@
      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
      "pubDate": "Sun, 06 Dec 2026 22:32:45 +0000",
-     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 76 # Comments: 28",
+     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 87 # Comments: 30",
      "source": "Hacker News",
      "zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
     },
@@ -2225,52 +2241,52 @@
    "total": 13,
    "items": [
     {
-     "title": "台交所加权股价指数下跌1.2%至40,456.67点",
-     "link": "https://hk.eastmoney.com/news/11223,202612073948688580.html",
-     "pubDate": "Mon, 07 Dec 2026 09:00:53 +0800",
-     "summary": "台交所加权股价指数下跌1.2%至40,456.67点。 （文章来源：财联社）",
+     "title": "台交所加权股价指数下跌4%至39315.85点",
+     "link": "https://stock.eastmoney.com/news/1439,202612073948692142.html",
+     "pubDate": "Mon, 07 Dec 2026 09:09:07 +0800",
+     "summary": "台交所加权股价指数下跌4%至39315.85点。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "台交所加权股价指数下跌1.2%至40,456.67点"
+     "zh": "台交所加权股价指数下跌4%至39315.85点"
     },
     {
-     "title": "融资余额减少147.71亿，杠杆资金最新动态曝光",
-     "link": "https://stock.eastmoney.com/news/11754,202612073948688122.html",
-     "pubDate": "Mon, 07 Dec 2026 09:00:27 +0800",
-     "summary": "12月04日A股三大指数 集体收跌， 杠杆资金 呈净卖出之势，当天融资余额2.19万亿，较上一交易日减少147.71亿。 常山北明 为当日融资净买入最多个股，为3.06亿， 源杰科技 融资净买入2.92亿， 长光华芯 2.49亿。 新易盛 为当日融资净卖出最多个股，为5.48亿， 中际旭创 融资净卖出4.63亿， 比亚迪 4.03亿。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内",
+     "title": "【调研快报】京东方A接待长盛基金管理有限公司等3家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612073948691526.html",
+     "pubDate": "Mon, 07 Dec 2026 09:08:23 +0800",
+     "summary": "京东方A 12月7日公告称， 12月4日 接待长盛基金管理有限公司 等3家机构 调研。 接待人员包括董事会秘书室工作人员 张妍,董事会秘书室工作人员 吴易霖。 公司就以下问题进行了回复： 讨论的主要内容为回答投资者提问,问答情况如下: 1、 显示行业近况及未来趋势? 答:2026 年第三季度以来,存储短缺和涨价影响持续冲击 消费电子 行业,相应成本压力传导到消费端,引发部分产品因售价上涨导致销量同比、环比大幅回落,中小尺寸显示产品出货明显承压。 LCD 方面,根据咨询机... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容",
      "source": "东方财富股票",
-     "zh": "融资余额减少147.71亿，杠杆资金最新动态曝光"
+     "zh": "【调研快报】京东方A接待长盛基金管理有限公司等3家机构调研"
     },
     {
-     "title": "富时中国A50指数期货开盘下跌0.14%",
-     "link": "https://stock.eastmoney.com/news/11233,202612073948688485.html",
-     "pubDate": "Mon, 07 Dec 2026 09:00:22 +0800",
-     "summary": "富时中国A50指数 期货 开盘下跌0.14%。 （文章来源：财联社）",
+     "title": "美联储利率路径上演罕见多空对决：明年加息至5%以上，还是年底重启降息？",
+     "link": "https://stock.eastmoney.com/news/1768,202612073948692052.html",
+     "pubDate": "Mon, 07 Dec 2026 09:08:19 +0800",
+     "summary": "美联储下一步利率路径正成为美国债券市场最大的分歧来源。随着通胀压力再度抬头、伊朗战争推高能源价格，同时AI投资热潮、就业市场降温和股市下跌增加经济前景的不确定性，投资者对美联储未来数月究竟会持续加息，还是被迫转向降息，出现了 自2023年以来最明显的分歧 。 据彭博社报道，交易员目前几乎确定，美联储将在周三的会议上再次加息25个基点。这将是凯文·沃什（Kevin Warsh）今年5月接任美联储主席以来的第二次同幅度加息。 市场关注焦点因此转向会后新闻发布会、官员最新经济预测，以及周四公布的美国消费者价格指数（CPI），以判断紧缩政策还将持续多久、力度有多大。 利率 期货 市场目前计入未来数月累",
      "source": "东方财富股票",
-     "zh": "富时中国A50指数期货开盘下跌0.14%"
+     "zh": "美联储利率路径上演罕见多空对决：明年加息至5%以上，还是年底重启降息？"
     },
     {
-     "title": "国家级基金中网投领投 柘飞航空完成新一轮融资",
-     "link": "https://finance.eastmoney.com/news/1416,202612073948688388.html",
-     "pubDate": "Mon, 07 Dec 2026 08:59:50 +0800",
-     "summary": "航空核心机载系统厂商柘飞航空宣布完成新一轮融资，由国家级基金中国互联网投资基金领投，白云金控、顺为资本、浦东 创投 等新老股东跟投。本轮融资金额数千万元，为2026年国内航空核心机载系统民营企业最大单笔融资之一。珠海航展期间，柘飞航空首次披露技术品牌XZEPHYR INSIDE，携飞控、飞管、智能飞行及能源管理四大核心系统亮相，展出适航级真实飞控系统软件体验，并与多家eVTOL公司等产业链明星企业完成签约。 （科创板日报记者黄心怡） （文章来源：科创板日报）",
+     "title": "仁宝、华硕澄清：伺服器业务营运正常",
+     "link": "https://finance.eastmoney.com/news/1416,202612073948690360.html",
+     "pubDate": "Mon, 07 Dec 2026 09:07:07 +0800",
+     "summary": "12月6日，仁宝在交易所发布澄清公告称，截至目前公司伺服器业务营运正常。同日，华硕澄清公告称，公司伺服器营运与出货均遵循相关规范并正常进行中。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "国家级基金中网投领投 柘飞航空完成新一轮融资"
+     "zh": "仁宝、华硕澄清：伺服器业务营运正常"
     },
     {
-     "title": "华硕、仁宝6日发布澄清公告称，服务器业务营运及出货均正常",
-     "link": "https://stock.eastmoney.com/news/1611,202612073948688256.html",
-     "pubDate": "Mon, 07 Dec 2026 08:59:04 +0800",
-     "summary": "英伟达 被传要求中国台湾服务器组装厂商华硕和仁宝暂停搭载其先进芯片的AI服务器出货，并加强针对相关产品的全球贸易合规（GTC）审查，以进一步核查产品最终目的地及最终用户。对此传闻，华硕和仁宝12月6日均发布公告，否认相关报道，强调公司服务器业务运营及出货正常。华硕表示，公司服务器运营与出货均遵循相关规范并正常进行，并无该外国网络媒体报道所述情形。仁宝随后也发布公告，明确指出相关报道内容并非事实。仁宝表示，公司一向严格遵循各国出口管制相关法规，并与客户及供应链伙伴紧密合作，落实合规审查。截至目前，公司服务器业务运营正常。 （文章来源：金十数据快讯）",
+     "title": "台湾加权股价指数跌幅扩大至3%",
+     "link": "https://stock.eastmoney.com/news/1439,202612073948690544.html",
+     "pubDate": "Mon, 07 Dec 2026 09:07:07 +0800",
+     "summary": "台湾加权股价指数跌幅扩大至3%，报39723.44点。 （文章来源：界面新闻）",
      "source": "东方财富股票",
-     "zh": "华硕、仁宝6日发布澄清公告称，服务器业务营运及出货均正常"
+     "zh": "台湾加权股价指数跌幅扩大至3%"
     },
     {
-     "title": "平潭发展：截至11月30日最新股东户数30.25万户，较上期减少4.23%",
-     "link": "https://stock.eastmoney.com/news/11111,202612073948687782.html",
-     "pubDate": "Mon, 07 Dec 2026 08:58:26 +0800",
-     "summary": "平潭发展 最新披露数据显示，截至11月30日公司股东户数为30.25万户，较上期(2026年11月20日) 减少1.34万户，降幅为4.23% 。户均持有流通股数量 由上期的6063股上升至6331股， 户均持股金额 由上期的3.30万元增加至3.89万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
+     "title": "纳斯达克100指数期货跌幅扩大至1.1%",
+     "link": "https://stock.eastmoney.com/news/1439,202612073948691287.html",
+     "pubDate": "Mon, 07 Dec 2026 09:06:39 +0800",
+     "summary": "纳斯达克 100指数 期货 跌幅扩大至1.1%。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "平潭发展：截至11月30日最新股东户数30.25万户，较上期减少4.23%"
+     "zh": "纳斯达克100指数期货跌幅扩大至1.1%"
     },
     {
      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
@@ -2287,14 +2303,6 @@
      "summary": "美国证券交易委员会已批准五家交易所（Nasdaq、NYSEArca、CboeEDGX、MEMX、24X）实施“23/5”交易制度，计划于当地时间2026年12月6日晚正式启动：每周5天、每日23小时连续开放交易，仅保留20:00-21:00一小时维护窗口。 美股交易时段将大幅延伸至亚洲交易时间。 以美东冬令时计，A股交易时段（北京时间9:30–15:00，对应美东前一日20:30至次日2:00）将与美股交易所开放时段高度重叠。 市场上有不少声音将其解读为美国争夺全球流动性、强化资金虹吸效应的又一步棋，担心对A股造成冲击。我们认为从交易机制、市场微观结构和历史经验出发，美股延长交易时段对A股流动",
      "source": "华尔街见闻",
      "zh": "美股23小时交易，对A股影响几何？"
-    },
-    {
-     "title": "美联储议息周市场最大悬念：明年究竟加息多少？降不降息？",
-     "link": "https://futures.eastmoney.com/news/11233,202612073948681664.html",
-     "pubDate": "Mon, 07 Dec 2026 08:41:33 +0800",
-     "summary": "随着市场步入美联储年内最后一个议息周，债券投资者对美国利率走势的 分歧达到了2023年以来的最高水平 ，这反映出人们对美联储能否在不破坏经济的前提下抑制通胀的疑虑正在加剧。 交易员目前普遍预计，美联储在周三加息25个基点已几无悬念——这将是凯文·沃什自5月出任美联储主席以来的第二次加息。这也使得不少投资者正将更多目光聚焦于沃什在会议后的新闻发布会、利率点阵图预测以及即将发布的CPI报告，以从中寻找线索，判断美联储未来几个月是否可能采取更多紧缩行动。 然而，对许多市场人士而言，洞悉政策路径正变得前所未有地棘手。 出于避免政策受缚的考虑，沃什打破了历任主席提供明确市场前瞻指引的惯例。这种政策转向，",
-     "source": "东方财富资讯",
-     "zh": "美联储议息周市场最大悬念：明年究竟加息多少？降不降息？"
     },
     {
      "title": "艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治",
@@ -2329,52 +2337,12 @@
      "zh": "纵火者来卖灭火器！银行业怒斥AI巨头"
     },
     {
-     "title": "A股热点前瞻丨字节Seed明确国产卡训练路线；国家航天局发布重复使用火箭标准体系",
-     "link": "https://finance.eastmoney.com/news/11822,202612073948675777.html",
-     "pubDate": "Mon, 07 Dec 2026 08:23:48 +0800",
-     "summary": "①摩尔线程2万卡点亮，国产算力供给迈上新台阶； ②国家航天局发布重复使用火箭标准体系， 商业航天 加速规范化； ③科技巨头联署后量子密码声明， 网络安全 关注度抬升； ④珠海航展今日开幕， 军工 板块迎年内重要催化； ⑤储能产品海外爆单按小时发货，需求高景气延续； ⑥国家级 脑机接口 数据中心 启动筹建，产业数据底座夯实。 盘面回顾 上周五，沪指跌1.24%报3618.69点，深成指跌3.03%，创业板指跌4.48%，沪深京三市成交约2.04万亿元。家电、 白酒 、 银行 等板块领涨， 电子 化学品、 元件 、 通信设备 等板块调整。 字节Seed明确国产卡训练路线摩尔线程2万卡集群点亮 字节",
-     "source": "东方财富资讯",
-     "zh": "A股热点前瞻丨字节Seed明确国产卡训练路线；国家航天局发布重复使用火箭标准体系"
-    },
-    {
-     "title": "IPO周报｜本周1只新股申购 富士康、立讯精密“小伙伴”来了",
-     "link": "https://stock.eastmoney.com/news/11134,202612073948671628.html",
-     "pubDate": "Mon, 07 Dec 2026 08:12:37 +0800",
-     "summary": "本周新股申购迎来富士康、 立讯精密 、 亿纬锂能 的合作商。 澎湃新闻根据Wind及公开信息梳理统计，本周（12月7日至12月11日）有1只新股安排申购，为东莞优邦材料科技股份有限公司（下称“ 优邦科技 ”，301639）。 招股书显示， 优邦科技 主要供应 电子 制造中用于粘接、焊接和表面处理的材料及配套 自动化设备 。富士康是 优邦科技 第一大客户，同时，公司还与台达集团、和硕集团、 立讯精密 、 亿纬锂能 等企业建立了合作关系。 一、本周新股申购 从时间表看，优邦科技将在本周四（12月10日）申购。优邦科技拟在创业板上市，计划发行2666.67万股，其中网上初始发行680万股，网上申购上",
-     "source": "东方财富资讯",
-     "zh": "IPO周报｜本周1只新股申购 富士康、立讯精密“小伙伴”来了"
-    },
-    {
-     "title": "AI或将攻破加密体系？美国安局拟出台限制新规 多家巨头叫停研究！",
-     "link": "https://finance.eastmoney.com/news/1354,202612073948671542.html",
-     "pubDate": "Mon, 07 Dec 2026 08:12:12 +0800",
-     "summary": "据两位知情人士透露，由于人们越来越担心 人工智能 （AI）能够发现支撑 数字经济 的加密算法中的漏洞， 美国国家安全局（NSA）正在考虑对 人工智能 公司开展的AI驱动型密码学研究实施全面限制 。 据上述匿名消息人士透露， NSA可能出台的规则包括要求 人工智能 行业人员从事敏感密码工作时必须获得美国政府颁发的安全许可，以及限制商业人工智能用户发现密码算法漏洞的能力。 消息人士称，作为这项工作的一部分， 美国国家安全局正在考虑一项要求，即对于AI辅助的密码破解工作所取得的任何重大发现，必须先由该机构进行审查。 据悉， 谷歌、OpenAI和 Anthropic 已经应NSA的要求，暂停了AI驱动",
-     "source": "东方财富资讯",
-     "zh": "AI或将攻破加密体系？美国安局拟出台限制新规 多家巨头叫停研究！"
-    },
-    {
      "title": "今天，美股开始“23小时交易”",
      "link": "https://wallstreetcn.com/articles/3787459",
      "pubDate": "Mon, 07 Dec 2026 08:05:40 +0800",
      "summary": "美国东部时间12月6日晚9时（ 北京时间12月7日上午10时 ）起，纽约证券交易所和纳斯达克将把美股和ETF的交易时间拉长到每周五天、每天23小时，只在晚8点休市一小时。这是全球最大的股票市场第一次把交易时段延伸到深夜，也是美股向“随时可交易”迈出的最大一步。 按北京时间计算，美股新的交易时段从本周一上午10点开始，一直持续到周六上午9点，其间每天上午9点至10点休市一小时。而A股常规交易时间为北京时间 09:30–11:30 和 13:00–15:00 （共 4 小时）。 每天两个市场的重叠时间合计3.5小时 ，均落在美股隔夜交易时段。 这一安排已获美国证券交易委员会（SEC）今年批准。纽交",
      "source": "华尔街见闻",
      "zh": "今天，美股开始“23小时交易”"
-    },
-    {
-     "title": "美联储利率决议前夕 特朗普再催大幅降息：美国利率太高了！",
-     "link": "https://stock.eastmoney.com/news/11722,202612073948669550.html",
-     "pubDate": "Mon, 07 Dec 2026 08:03:42 +0800",
-     "summary": "美联储政策制定者本周将召开利率决议，市场普遍预计该央行届时将加息。在这场会议即将到来之际， 美国总统特朗普加大了对美联储的施压力度，要求大幅降低借贷成本 。 “ 美国利率太高了！美联储难辞其咎！ 我们支付的利率比那些如果没有我们的贸易支持就可能破产的国家还要高。根本没有真正的通货膨胀，只有通货紧缩。由于美联储的政策， 房地产 市场已经‘死亡’，其他行业也将步其后尘。”特朗普周日在社交媒体上写道。 “ 我们不需要小幅降息，而是一次大幅降息 ，这样省下来的钱才能用来偿还债务，而不是让利息越滚越多。美联储必须迅速行动。时间至关重要！”特朗普补充称。 市场普遍预期，联邦公开市场委员会（FOMC） 本周",
-     "source": "东方财富资讯",
-     "zh": "美联储利率决议前夕 特朗普再催大幅降息：美国利率太高了！"
-    },
-    {
-     "title": "12月7日投资日历 | 第十六届中国国际航空航天博览会举办",
-     "link": "https://finance.eastmoney.com/news/11848,202612073948668249.html",
-     "pubDate": "Mon, 07 Dec 2026 08:03:29 +0800",
-     "summary": "（1）12月7日有2230亿元隔夜逆回购、5000亿元3个月期买断式逆回购到期。 （2）国家卫生健康委于12月7日15时在委机关2号楼新闻发布厅召开新闻发布会，介绍时令节气与健康（大雪）有关情况，并回答记者提问。 （3） 第十六届 中国国际航空航天博览会将于12月7日至13日在广东珠海举办，中国 航天科技 集团按“进出空间、利用空间、探索空间、天空地一体化防务、 低空经济 ”五大主题联动布展，海军将实装参展，并首次拓展海上维度，增加高栏海上装备展示区。 （4）2026北京 半导体 设备、核心部件和材料国产化大会将于12月7日至9日在北京举办，以“聚力攻坚?自主可控——构建 半导体 设备与材料国",
-     "source": "东方财富资讯",
-     "zh": "12月7日投资日历 | 第十六届中国国际航空航天博览会举办"
     },
     {
      "title": "DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny",
@@ -2463,6 +2431,54 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Verastem reports tumor responses in early lung cancer trial"
+    },
+    {
+     "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
+     "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+     "pubDate": "Sun, 06 Dec 2026 21:30:14 GMT",
+     "summary": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
+     "source": "Financial Times",
+     "zh": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu"
+    },
+    {
+     "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+     "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+     "pubDate": "Sun, 06 Dec 2026 20:23:06 GMT",
+     "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+     "source": "CNBC",
+     "zh": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
+    },
+    {
+     "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+     "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 18:41:00 GMT",
+     "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
+     "source": "MarketWatch",
+     "zh": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine."
+    },
+    {
+     "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+     "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 18:39:00 GMT",
+     "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+     "source": "MarketWatch",
+     "zh": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda."
+    },
+    {
+     "title": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms",
+     "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+     "pubDate": "Sun, 06 Dec 2026 17:21:36 GMT",
+     "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+     "source": "CNBC",
+     "zh": "Senate Democratic leader Chuck Schumer won&apos;t seek reelection in 2028, ending long run on his own terms"
+    },
+    {
+     "title": "Senate Democratic leader Schumer to step down in 2028",
+     "link": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 17:10:06 GMT",
+     "summary": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
+     "source": "Financial Times",
+     "zh": "Senate Democratic leader Schumer to step down in 2028"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 07:12:09",
+ "generated_at": "2026/12/8 07:32:00",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Instinct and DoorDash team up for agent-led deliveries",
+     "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+     "pubDate": "Mon, 07 Dec 2026 23:21:34 +0000",
+     "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+     "source": "TechCrunch AI",
+     "zh": "Instinct and DoorDash team up for agent-led deliveries"
+    },
     {
      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
@@ -72,14 +80,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 王涵 编辑 | 心缘 特斯拉与SpaceX的合并谈判，告吹了 。 智东西12月7日消息，特斯拉今日向美国证券交易委员会（SEC）提交的Form 8-K文件显示，双方未能就潜在合并交易的具体条款达成一致，其中包括估值问题，因此 决定终止谈判 。特斯拉为此次交易成立的特别委员会也随之解散，聘请的顾问团队同步终止合作。 ▲Form 8-K文件原文 特斯拉成立于2003年，最初由Martin Eberhard和Marc Tarpenning创立，埃隆·马斯克（Elon Musk）于2004年作为早期投资人加入，后在2008年出任特斯拉CEO。 最初特斯拉以电动汽车起家，目前业务已覆盖",
      "source": "智东西",
      "zh": "史上最大并购案，黄了！"
-    },
-    {
-     "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-     "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-     "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
-     "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-     "source": "TechCrunch AI",
-     "zh": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety"
     },
     {
      "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
@@ -306,6 +306,14 @@ window.INDUSTRY_DATA = {
      "zh": "Huang tells Congress DeepSeek 'by itself is not dangerous,' prefers US-made open models"
     },
     {
+     "title": "Airbus, Toshiba agree MoU on electric propulsion for hydrogen-powered aircraft",
+     "link": "https://www.electronicsweekly.com/news/business/airbus-toshiba-agree-mou-on-electric-propulsion-for-hydrogen-powered-aircraft-2026-12/",
+     "pubDate": "Mon, 07 Dec 2026 17:11:18 +0000",
+     "summary": "Airbus and Toshiba are expanding their work on superconducting electric propulsion technologies for future hydrogen-powered aircraft. The two companies signed a Memorandum of Understanding (MoU) to increase their collobaroation. And […] The post Airbus, Toshiba agree MoU on electric propulsion for h",
+     "source": "Electronics Weekly",
+     "zh": "Airbus, Toshiba agree MoU on electric propulsion for hydrogen-powered aircraft"
+    },
+    {
      "title": "A Singapore cloud firm came up more than Nvidia's chips in Jensen Huang's 12-hour grilling",
      "link": "https://www.digitimes.com/news/a20261207VL227/nvidia-jensen-huang-chips-ceo-digitimes.html",
      "pubDate": "Mon, 7 Dec 2026 16:24:00 GMT",
@@ -330,6 +338,14 @@ window.INDUSTRY_DATA = {
      "zh": "Opto-TRIAC Operation and Design Guide"
     },
     {
+     "title": "Government gives advance POs for UK chip companies",
+     "link": "https://www.electronicsweekly.com/news/business/government-gives-advance-pos-for-uk-chip-companies-2026-12/",
+     "pubDate": "Mon, 07 Dec 2026 14:03:44 +0000",
+     "summary": "The government has given contracts worth £146.8 million to Fractile, OLIX, and Lumai under an Advanced Market Commitment which acts as an early customer to support the development of the […] The post Government gives advance POs for UK chip companies appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Government gives advance POs for UK chip companies"
+    },
+    {
      "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
      "link": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/",
      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
@@ -346,6 +362,14 @@ window.INDUSTRY_DATA = {
      "zh": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures"
     },
     {
+     "title": "Testiculating",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/genius/testiculating-2026-12/",
+     "pubDate": "Mon, 07 Dec 2026 13:12:33 +0000",
+     "summary": "The great PR man Bob Jones has taught me a new word: Testiculating. In Bob’s own words, the definition of Testiculating is: “Throwing your arms around while talking bollox.” There’s […] The post Testiculating appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Testiculating"
+    },
+    {
      "title": "Tesla's SEC filing ends SpaceX merger talks, but disclosed business ties remain",
      "link": "https://www.digitimes.com/news/a20261207VL231/tesla-spacex-business-merger.html",
      "pubDate": "Mon, 7 Dec 2026 12:32:39 GMT",
@@ -354,12 +378,36 @@ window.INDUSTRY_DATA = {
      "zh": "Tesla's SEC filing ends SpaceX merger talks, but disclosed business ties remain"
     },
     {
+     "title": "Congatec’s conga-PC300 Pico-ITX SBC targets industrial edge AI",
+     "link": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/congatecs-conga-pc300-pico-itx-sbc-targets-industrial-edge-ai-2026-12/",
+     "pubDate": "Mon, 07 Dec 2026 11:04:54 +0000",
+     "summary": "Congatec’s conga-PC300 Pico-ITX single board computer, for industrial edge AI applications, features the Intel “Wildcat Lake” Core Series 3 processor. Featuring Xe3 graphics and a neural processing unit (NPU), to […] The post Congatec’s conga-PC300 Pico-ITX SBC targets industrial edge AI appeared fi",
+     "source": "Electronics Weekly",
+     "zh": "Congatec’s conga-PC300 Pico-ITX SBC targets industrial edge AI"
+    },
+    {
      "title": "Adata expects DRAM supply to remain short throughout 2027, NAND to recover in 2Q27",
      "link": "https://www.digitimes.com/news/a20261207PD237/adata-dram-nand-flash-revenue-2027.html",
      "pubDate": "Mon, 7 Dec 2026 10:58:26 GMT",
      "summary": "Memory module maker Adata Technology reported consolidated revenue of NT$15.69 billion (approx. US$476.39 million) in November 2026, up 180.2% year-over-year. Consolidated revenue for the first 11 months of 2026 totaled NT$150.06 billion, up 217.7% year over year, setting a new record.",
      "source": "DIGITIMES",
      "zh": "Adata expects DRAM supply to remain short throughout 2027, NAND to recover in 2Q27"
+    },
+    {
+     "title": "Earth Observation satellite market to reach $6.9 billion by 2034",
+     "link": "https://www.electronicsweekly.com/news/business/earth-observation-satellite-market-to-reach-6-9-billion-by-2034-2026-12/",
+     "pubDate": "Mon, 07 Dec 2026 10:08:14 +0000",
+     "summary": "Research suggests the value of the Earth Observation (EO) small satellite market will reach $6.9 billion by 2034. This is up from $1.85 billion in 2025. The findings – from […] The post Earth Observation satellite market to reach $6.9 billion by 2034 appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Earth Observation satellite market to reach $6.9 billion by 2034"
+    },
+    {
+     "title": "What caught your eye? ASML interests, Terafab prototype, BEECORE robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/what-caught-your-eye-asml-interests-terafab-prototype-beecore-robotics-2026-12/",
+     "pubDate": "Mon, 07 Dec 2026 10:06:32 +0000",
+     "summary": "There's a possible clash of national interests around ASML, contingency plans for Intel to make chips for Tesla in Intel foundries, and whether an AI model can guide a free-flying robot to help astronauts on the ISS... The post What caught your eye? ASML interests, Terafab prototype, BEECORE robotic",
+     "source": "Electronics Weekly",
+     "zh": "What caught your eye? ASML interests, Terafab prototype, BEECORE robotics"
     },
     {
      "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
      "source": "IEEE Spectrum 半导体",
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
-    },
-    {
-     "title": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishi-electric-041226.shtml",
-     "pubDate": "Fri, 4 Dec 2026 13:33:33 GMT",
-     "summary": "Tokyo-based Mitsubishi Electric Corp has started shipping samples of two new high-frequency devices for use in airborne, maritime, ground-based and weather observation radar systems: the S-band 200W internally matched field-effect transistor (IMFET) gallium nitride (GaN) amplifier and the L/S-band 2",
-     "source": "Semiconductor Today",
-     "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
-    },
-    {
-     "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
-     "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
-     "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
-     "source": "Semiconductor Today",
-     "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-     "link": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
-     "pubDate": "Fri, 04 Dec 2026 08:01:51 +0000",
-     "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems"
-    },
-    {
-     "title": "Chip Industry Week In Review",
-     "link": "https://semiengineering.com/chip-industry-week-in-review-166/",
-     "pubDate": "Fri, 04 Dec 2026 08:01:46 +0000",
-     "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip ",
-     "source": "Semiconductor Engineering",
-     "zh": "芯片行业周回顾"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
     }
    ]
   },
@@ -925,7 +925,7 @@ window.INDUSTRY_DATA = {
      "title": "Texas has a plan to commercialize advanced nuclear",
      "link": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/",
      "pubDate": "Mon, 07 Dec 2026 11:15:05 -0500",
-     "summary": "The Texas Advanced Nuclear Energy Office has $350M in grant funding for advanced nuclear developers, and received 78 applications requesting a total of $1.66 billion, it said.",
+     "summary": "The Texas Advanced Nuclear Energy Office received applications requesting a total of $1.66 billion for advanced nuclear development, it said &mdash; far beyond its initial $350 million grant funding.",
      "source": "Utility Dive",
      "zh": "Texas has a plan to commercialize advanced nuclear"
     },
@@ -1290,6 +1290,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "NASA’s Roman Space Telescope First Images Revealed",
+     "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+     "pubDate": "Mon, 07 Dec 2026 23:12:16 +0000",
+     "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed",
+     "source": "NASA",
+     "zh": "NASA’s Roman Space Telescope First Images Revealed"
+    },
+    {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
      "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
      "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
@@ -1352,14 +1360,6 @@ window.INDUSTRY_DATA = {
      "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
      "source": "NASA",
      "zh": "In Single New Image, NASA’s Roman Captures Galaxy in Flux"
-    },
-    {
-     "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-     "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-     "pubDate": "Mon, 07 Dec 2026 20:31:28 +0000",
-     "summary": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-     "source": "NASA",
-     "zh": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae"
     },
     {
      "title": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
@@ -1746,6 +1746,30 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "车企写好了剧本，网友改了结局",
+     "link": "https://www.huxiu.com/article/4911663.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 07:14:44 +0800",
+     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：张南，作者：推动新汽车向前进 2026年11月，雷军少写了一个“万”字，把一条普通的小米汽车金融促销信息变成了新闻；阿维塔取消了一场新车发布会，随后却忙了半个月；东风日产开启新车预售，直到两周后正式上市才公布订单总数。 与此同时，广州车展迎来了115款首发新车，比上届增加22款，1106辆展车争夺媒体和消费者的注意力。享界汽车甚至在一天之内连发100条微博，介绍一款新车的设计细节。 据全国乘用车市场信息联席会（乘联分会）数据，10月中国乘用车零售164.3万辆，同比下降27.1%。乘联分会秘书长崔东树依据国家统计局数据所作的分析显示，10月汽车行 业",
+     "source": "虎嗅",
+     "zh": "车企写好了剧本，网友改了结局"
+    },
+    {
+     "title": "许昌DL调研：“求真”是投资者最重要的品质",
+     "link": "https://www.huxiu.com/article/4911662.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 07:13:18 +0800",
+     "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “我完全不在乎别人怎么看，我只想找到事物的本质到底是什么。我只是在跟自己聊天，帮助自己思考，不在乎别人怎么看的哈。” ——段永平 这周花了3天时间，买了张高铁票就去了许昌，验证了我本来就大概率能够推导出来的假设。 先声明一下： DL不是上市公司，我也不是要投资，对其进行实地调研，主要目的是完善我在零售业的知识体系，我既没有踩的动机，也没有捧他的动机。而且，我们这个号是写给价值投资者的，不是什么八卦媒体号，我也不需要什么夺眼球的流量，如果你做不到实事求是讲道理，讲科学，讲事实，建议你绕道而行，谢谢。 我最开始的能力圈在中美互联网科技行业，大概是",
+     "source": "虎嗅",
+     "zh": "许昌DL调研：“求真”是投资者最重要的品质"
+    },
+    {
+     "title": "真正的信息时代也许即将结束",
+     "link": "https://www.huxiu.com/article/4911661.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 07:10:25 +0800",
+     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起，原文标题：《孙立平｜真正的信息时代也许即将结束》 题目中的判断可能很多人不同意。我们不是应当欢呼知识平权吗？我们不是正处于信息爆炸的黄金时刻吗？ 事情并不是这么简单。 一个杂糅着真实与胡编乱造的故事 我原来曾经讲过一件事。我在搜集资料的时候，AI给我讲了一个很有趣的故事。而且这故事编得有鼻有眼有汗毛 世界上有一个叫作索马里兰的地方。索马里兰是一个独特的存在，它位于非洲之角，已经宣布独立，但到目前为止，世界上只有以色列一个国家正式承认索马里兰为独立主权国家。现在的索马里兰是这样一个非常特殊的地区，虽然宣布独立，但没有正式的中央政府，没有中央银",
+     "source": "虎嗅",
+     "zh": "真正的信息时代也许即将结束"
+    },
+    {
      "title": "UK says that its social media ban for children under the age of 16 will start on May 26 and estimates around 200 services in total could meet its criteria (Zoe Kleinman/BBC)",
      "link": "https://www.techmeme.com/261207/p60#a261207p60",
      "pubDate": "Mon, 07 Dec 2026 18:05:14 -0500",
@@ -1853,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
      "pubDate": "Mon, 07 Dec 2026 21:20:41 +0000",
-     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 60 # Comments: 15",
+     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 94 # Comments: 16",
      "source": "Hacker News",
      "zh": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets"
     },
@@ -1861,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
      "pubDate": "Mon, 07 Dec 2026 21:06:26 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 235 # Comments: 44",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 288 # Comments: 52",
      "source": "Hacker News",
      "zh": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11"
     },
@@ -1885,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
      "link": "https://cohere.com/blog/transcribe-2",
      "pubDate": "Mon, 07 Dec 2026 19:49:54 +0000",
-     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 168 # Comments: 60",
+     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 185 # Comments: 66",
      "source": "Hacker News",
      "zh": "Cohere Transcribe 2: Open-Weight Speech Recognition"
     },
@@ -1901,9 +1925,17 @@ window.INDUSTRY_DATA = {
      "title": "Disruption with GitHub Actions",
      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
      "pubDate": "Mon, 07 Dec 2026 19:30:37 +0000",
-     "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 81 # Comments: 48",
+     "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 86 # Comments: 50",
      "source": "Hacker News",
      "zh": "Disruption with GitHub Actions"
+    },
+    {
+     "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+     "link": "https://defyallchallenges.com/",
+     "pubDate": "Mon, 07 Dec 2026 19:11:24 +0000",
+     "summary": "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 31 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it"
     },
     {
      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
@@ -1917,25 +1949,9 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: A map of where your savings would last a lifetime",
      "link": "https://wheretoretire.app",
      "pubDate": "Mon, 07 Dec 2026 18:50:29 +0000",
-     "summary": "Article URL: https://wheretoretire.app Comments URL: https://news.ycombinator.com/item?id=50798894 Points: 37 # Comments: 29",
+     "summary": "Article URL: https://wheretoretire.app Comments URL: https://news.ycombinator.com/item?id=50798894 Points: 49 # Comments: 37",
      "source": "Hacker News",
      "zh": "Show HN: A map of where your savings would last a lifetime"
-    },
-    {
-     "title": "Thank You HN: Six Years of Mathematics",
-     "link": "https://news.ycombinator.com/item?id=50798828",
-     "pubDate": "Mon, 07 Dec 2026 18:46:09 +0000",
-     "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby",
-     "source": "Hacker News",
-     "zh": "Thank You HN: Six Years of Mathematics"
-    },
-    {
-     "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-     "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-     "pubDate": "Mon, 07 Dec 2026 18:37:57 +0000",
-     "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-     "source": "TechCrunch",
-     "zh": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street"
     },
     {
      "title": "苹果 visionOS 27.3 RC 发布：扩展 Siri AI 视频能力",
@@ -1968,22 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS / iPadOS 27.3 RC 更新（内部版本号：24C65），本次更新距离上次发布 Beta / RC 间隔 7 天。 IT之家查询公开资料，附上 iOS 27.3 RC 候选版更新内容如下： 升级 Safari 体验 Safari 新增垂直标签页布局，用户可将标签页移至屏幕左侧，便于在浏览多个网页时更直观地管理和切换；同时引入自适应深色模式，当系统开启深色模式后，原本浅色的网页也会被自动调暗，提升夜间浏览的舒适度。 扩展 Siri AI 能力 Siri AI 的跨应用操作",
      "source": "IT之家",
      "zh": "苹果 iOS / iPadOS 27.3 RC 发布：Safari 浏览器支持垂直标签页等"
-    },
-    {
-     "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-     "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-     "pubDate": "Mon, 07 Dec 2026 17:52:54 +0000",
-     "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-     "source": "Ars Technica",
-     "zh": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious"
-    },
-    {
-     "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
-     "link": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
-     "pubDate": "Mon, 07 Dec 2026 17:17:43 +0000",
-     "summary": "The 2026 season delivered some good racing despite flawed technical regulations.",
-     "source": "Ars Technica",
-     "zh": "F1 in Abu Dhabi: Now no one has to drive these cars again"
     }
    ]
   },
@@ -1994,12 +1994,36 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Vibe coding platform Anything is shutting down, hosted apps to go offline soon",
+     "link": "https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/",
+     "pubDate": "Mon, 07 Dec 2026 23:18:10 +0000",
+     "summary": "In an email to users over the weekend, Anything confirmed that it is shutting down its AI-powered app builder and will discontinue its hosting services in January, recommending that users migrate their projects to rival platform Replit. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Vibe coding platform Anything is shutting down, hosted apps to go offline soon"
+    },
+    {
+     "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+     "link": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+     "pubDate": "Mon, 07 Dec 2026 23:08:48 +0000",
+     "summary": "Huang repeatedly told Congress the US should have \"first and most\" access to NVIDIA's AI chips.",
+     "source": "Engadget",
+     "zh": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on"
+    },
+    {
      "title": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors",
      "link": "https://9to5mac.com/2026/12/07/daily-december-7-2026/",
      "pubDate": "Mon, 07 Dec 2026 23:03:59 +0000",
      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with co",
      "source": "9to5Mac",
      "zh": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors"
+    },
+    {
+     "title": "You no longer need to brace yourself for a reboot after a Windows 11 update",
+     "link": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
+     "pubDate": "Mon, 07 Dec 2026 23:00:00 +0000",
+     "summary": "Why does Windows 11 still force a reboot after major updates? Learn how Patch Tuesday, locked files and kernel changes work.",
+     "source": "Engadget",
+     "zh": "You no longer need to brace yourself for a reboot after a Windows 11 update"
     },
     {
      "title": "Google’s preparing big changes to the web browser in its Android app, with tabs and more",
@@ -2090,14 +2114,6 @@ window.INDUSTRY_DATA = {
      "zh": "CarPlay’s growing AI app lineup now includes Muse"
     },
     {
-     "title": "Raycast can now automate tasks across websites and your Mac",
-     "link": "https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/",
-     "pubDate": "Mon, 07 Dec 2026 21:01:37 +0000",
-     "summary": "In a recent update, Raycast’s browser extension got the ability to take control of browser tabs and carry out multi-step workflows on the user’s behalf. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Raycast can now automate tasks across websites and your Mac"
-    },
-    {
      "title": "How to change the lock screen shortcuts on your Samsung Galaxy phone",
      "link": "https://www.engadget.com/2335282/how-to-change-samsung-galaxy-lock-screen-shortcuts/",
      "pubDate": "Mon, 07 Dec 2026 21:00:00 +0000",
@@ -2178,22 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "Chasing shadows: what’s going on with the Leica Q3 43 Monochrom?"
     },
     {
-     "title": "Intel's rumored 52-core CPU could beat AMD at its own game",
-     "link": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
-     "pubDate": "Mon, 07 Dec 2026 19:00:00 +0000",
-     "summary": "Rumors about Intel's Nova Lake desktop chips are heating up ahead of CES, and the leaked specs have PC gamers wondering what AMD will do next.",
-     "source": "Engadget",
-     "zh": "Intel's rumored 52-core CPU could beat AMD at its own game"
-    },
-    {
-     "title": "Why your gaming monitor's refresh rate matters, and how fast does it need to be?",
-     "link": "https://www.engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed/",
-     "pubDate": "Mon, 07 Dec 2026 18:15:00 +0000",
-     "summary": "Wondering if a 144Hz or 240Hz gaming monitor is worth it? See how refresh rates, GPU limits and Windows 11 settings affect your games.",
-     "source": "Engadget",
-     "zh": "Why your gaming monitor's refresh rate matters, and how fast does it need to be?"
-    },
-    {
      "title": "‘Old’ Galaxy phones are a better deal; here’s what you should buy",
      "link": "https://9to5google.com/2026/12/07/old-galaxy-phones-are-a-better-deal-heres-what-you-should-buy/",
      "pubDate": "Mon, 07 Dec 2026 18:15:00 +0000",
@@ -2242,6 +2242,62 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "与SpaceX合并交易告吹 特斯拉股价重挫10%！Cybercab与Optimus能否撑起估值？",
+     "link": "https://stock.eastmoney.com/news/1611,202612083949375533.html",
+     "pubDate": "Tue, 08 Dec 2026 07:19:55 +0800",
+     "summary": "SpaceX 与 特斯拉 合并谈判意外告吹，马斯克旗下两大核心企业的资本整合计划暂时搁浅， 特斯拉 股价随即遭遇重挫。随着合并预期消退，市场开始重新审视这家全球市值最高的 汽车 制造商，能否凭借尚未大规模商业化的无人驾驶出租车和人形 机器人 支撑高企的估值。 据路透社12月7日报道， SpaceX 表示，双方未能就合并价格及其他条款达成一致，负责评估交易的特别委员会已经解散。消息公布后， 特斯拉 股价一度下跌13%，当日收跌10.4%； SpaceX 股价也下跌约2.9%。 这笔潜在交易原本有望成为史上规模最大的企业合并之一。马斯克希望通过整合两家公司，更好地协调和融资AI基础设施、自动驾驶 ",
+     "source": "东方财富股票",
+     "zh": "与SpaceX合并交易告吹 特斯拉股价重挫10%！Cybercab与Optimus能否撑起估值？"
+    },
+    {
+     "title": "理想汽车：董事、持股10%以上股东王兴减持619.81万股 套现约3539.91万美元",
+     "link": "https://finance.eastmoney.com/news/11223,202612083949376882.html",
+     "pubDate": "Tue, 08 Dec 2026 07:19:00 +0800",
+     "summary": "理想汽车 （LiAutoInc.， 纳斯达克 ：LI）董事、持股10%以上股东王兴提交 Form4 持股变动声明。12月3日至12月4日，王兴通过2笔交易合计减持6198100股普通股，成交价格区间5.69至5.75美元，加权均价约5.71美元，套现约3539.91万美元。减持后，王兴间接持有公司普通股98668776股。 （文章来源：南方财经网）",
+     "source": "东方财富股票",
+     "zh": "理想汽车：董事、持股10%以上股东王兴减持619.81万股 套现约3539.91万美元"
+    },
+    {
+     "title": "菲利普莫里斯国际：20亿美元及15亿欧元两笔循环信贷协议展期",
+     "link": "https://finance.eastmoney.com/news/1416,202612083949376671.html",
+     "pubDate": "Tue, 08 Dec 2026 07:19:00 +0800",
+     "summary": "菲利普莫里斯国际 （PhilipMorrisInternationalInc.，纽约证券交易所：PM）提交8-K报告，披露12月7日签署协议，将两笔循环信贷协议期限延长。其中，2025年12月11日签署的20亿美元循环信贷协议到期日由2031年1月29日延长至2032年1月29日；2024年12月17日签署的15亿欧元循环信贷协议到期日由2029年1月29日延长至2030年1月29日。两笔展期均自2027年1月29日起生效，除展期安排外，两份信贷协议其他条款保持不变。 （文章来源：南方财经网）",
+     "source": "东方财富股票",
+     "zh": "菲利普莫里斯国际：20亿美元及15亿欧元两笔循环信贷协议展期"
+    },
+    {
+     "title": "究竟｜AI攻破密码学是“狼来了”吗，安全风险有多大？如何防范？",
+     "link": "https://finance.eastmoney.com/news/11134,202612083949376113.html",
+     "pubDate": "Tue, 08 Dec 2026 07:18:49 +0800",
+     "summary": "高速发展的AI技术宛如“双刃剑”，如何应对其带来的安全挑战？ 当地时间12月2日，美国国家安全局（NSA）发布声明称， 人工智能 企业近期披露的研究发现，对部分现有加密系统构成“ 重大威胁 ”（significant threat），并敦促美国国家安全系统相关机构立即加快向后量子密码（PQC）迁移。 所谓后量子密码学，指的是能够在现有 电子 计算机 上实现、并抵抗未来量子 计算机 攻击的数学密码系统。后量子加密技术的算法，建立在量子 计算机 也难以快速求解的数学难题上，主要包括基于格的密码学（利用高维点阵“格”上的难题来加密，是目前最主流、最被看好的一类）、多变量多项式、编码理论、哈希签名和同",
+     "source": "东方财富股票",
+     "zh": "究竟｜AI攻破密码学是“狼来了”吗，安全风险有多大？如何防范？"
+    },
+    {
+     "title": "硅光芯片厂商羲禾科技开启招股",
+     "link": "https://finance.eastmoney.com/news/11134,202612083949376771.html",
+     "pubDate": "Tue, 08 Dec 2026 07:18:00 +0800",
+     "summary": "上证报中国证券网讯（记者何昕怡）12月7日晚间， 羲禾科技 发布《首次公开发行股票并在科创板上市招股意向书提示性公告》， 正式启动科创板招股工作 。公司拟发行股票数量约为3254.74万股，占本次发行后总股本的25%，由 国泰海通 证券担任保荐人。 招股书显示， 羲禾科技 专注于硅光集成技术的研发及商业化，主要产品为 高性能硅光集成芯片 。公司是全球硅光集成芯片的主要供应商之一，下游用户涵盖全球头部光模块厂商及云服务厂商，当前主要产品已在AI集群及超大型 数据中心 中实现大规模供应，并已拓展跨 数据中心 互连及硅光传感。 本次IPO，公司计划将募集资金投向AI算力及 数据中心 硅光集成芯片产业",
+     "source": "东方财富股票",
+     "zh": "硅光芯片厂商羲禾科技开启招股"
+    },
+    {
+     "title": "风语筑互动影游作品《记忆追缉》亮相 业内人士共探AI原生内容商业化",
+     "link": "https://finance.eastmoney.com/news/11219,202612083949375893.html",
+     "pubDate": "Tue, 08 Dec 2026 07:18:00 +0800",
+     "summary": "上证报中国证券网讯（记者杨翔菲）12月7日， 风语筑 主办的“从生成到交互—— 风语筑 互动影游作品展示暨产业圆桌交流会”在 风语筑 设计大楼举办。活动现场重点呈现原创悬疑AI互动影游 《记忆追缉》Demo ，并首次对外展示其背后的互动创作平台 INVERSE 。 活动上，风语筑WorldX Forge空间智能实验室完成原创悬疑AI互动影游《记忆追缉》Demo现场演示。该作品以超现实世界观构建悬疑叙事体系，玩家决策将直接推动剧情演进，是风语筑在AI原生交互内容领域的重要实践。该作品 抖音小程序版本预计于年底前上线 ，Steam版本计划明年第二季度推出，同时风语筑公布2027年一季度即将上线的另",
+     "source": "东方财富股票",
+     "zh": "风语筑互动影游作品《记忆追缉》亮相 业内人士共探AI原生内容商业化"
+    },
+    {
+     "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 23:15:00 GMT",
+     "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+     "source": "MarketWatch",
+     "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
+    },
+    {
      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
      "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
      "pubDate": "Mon, 07 Dec 2026 23:07:17 GMT",
@@ -2282,6 +2338,14 @@ window.INDUSTRY_DATA = {
      "zh": "以下是周二开盘前的主要财报"
     },
     {
+     "title": "多地智驾新政密集落地 机构紧盯多只智能驾驶概念股(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612083949366050.html",
+     "pubDate": "Tue, 08 Dec 2026 06:59:47 +0800",
+     "summary": "广东、山东、浙江、重庆密集出台智能网联 汽车 新政，智驾产业链有望迎来规模放量。多家机构认为， L3、L4高阶智驾商业化提速 ，将带动产业链价值加速重构。 多地密集出台智能网联 汽车 产业新政 《广东省智能网联 汽车 发展促进条例（征求意见稿）》听证会将于12月8日召开， 小马智行 、 文远知行 、小鹏汽车、 广汽集团 等将出席。 不仅广东，近期全国多地密集发布支持智能网联汽车产业发展的新政。山东发布《山东省智能网联 新能源 汽车产业高质量发展行动计划（2026-2030年）》，提出提升L2级智能网联整车规模化供给能力，加快L3、L4级高阶自动驾驶技术方案研发布局，积极争取L3、L4级全新车型",
+     "source": "东方财富资讯",
+     "zh": "多地智驾新政密集落地 机构紧盯多只智能驾驶概念股(名单)"
+    },
+    {
      "title": "Ximen Mining announces up to $1.5M in two private placements",
      "link": "https://seekingalpha.com/news/4680170-ximen-mining-announces-up-to-1_5m-in-two-private-placements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 17:58:55 -0500",
@@ -2290,60 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "Ximen Mining announces up to $1.5M in two private placements"
     },
     {
-     "title": "稳政策强改革 提振资本市场发展信心",
-     "link": "https://finance.eastmoney.com/news/11215,202612083949365630.html",
-     "pubDate": "Tue, 08 Dec 2026 06:57:39 +0800",
-     "summary": "12月7日召开的中共中央政治局会议指出，明年经济工作要坚持稳中求进、以进促稳，保持宏观政策基本稳定，强化宏观政策与改革举措协同配合。实施更加积极有效的财政政策，实施适度宽松的货币政策，强化就业优先政策，加强各类政策协调配合。 完善资本市场稳市机制，促进资本市场平稳健康发展 。 一系列部署为资本市场稳定运行注入确定性，也为市场生态持续向好厚植发展土壤。 宏观政策“稳”字筑基 做好明年经济工作，会议明确把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，加力稳就业、稳企业、稳市场、稳预期。在具体政策取向上，实施更加积极有效的财政政策，实施适度宽松的货币政策，强化就业优先政策，加强",
-     "source": "东方财富股票",
-     "zh": "稳政策强改革 提振资本市场发展信心"
-    },
-    {
-     "title": "浙商证券首席经济学家李超：完善考核机制 促进“长钱长投”",
-     "link": "https://finance.eastmoney.com/news/11215,202612083949365540.html",
-     "pubDate": "Tue, 08 Dec 2026 06:57:37 +0800",
-     "summary": "11月27日召开的国务院常务会议研究持续深化资本市场投融资 综合 改革工作，提出 加力发挥“国家队”稳市作用 ，推动上市公司加大分红回购力度，完善中长期资金入市支持引导政策。从稳定市场预期到增强市场内生动力，会议对资本市场改革发展作出进一步部署。 日前， 浙商证券 首席经济学家李超在接受中国证券报记者专访时表示，当前稳市政策已逐步形成制度体系，下一步，需着力推动政策工具落地见效， 完善中长期资金考核机制，促进“长钱长投” ；同时，要围绕企业全生命周期完善资本市场制度，以改革持续增强市场内生动力。 推动稳市政策转化为实际买入力度 谈及现有稳市政策的实施效果，李超表示，上市公司回购增持和金融机构互",
-     "source": "东方财富股票",
-     "zh": "浙商证券首席经济学家李超：完善考核机制 促进“长钱长投”"
-    },
-    {
-     "title": "以旧换新提质 消费动能增强",
-     "link": "https://finance.eastmoney.com/news/11219,202612083949364190.html",
-     "pubDate": "Tue, 08 Dec 2026 06:57:28 +0800",
-     "summary": "● 本报记者熊彦莎 北京居民张先生近日将使用近十年的旧车，替换为带有智驾系统的 新能源 车。这份消费选择的背后，是政策红利与市场让利的双向加持：标价约18万元的 新能源 汽车 ，用上 新能源 车置换更新补贴，叠加品牌年底活动和门店补贴、旧车回收价格等，省下近4万元。 这是张先生的一笔“明白账”，也是促消费相关政策提升消费意愿、激活消费潜力的一笔“民生账”。从连续三年实施消费品以旧换新政策，到财政金融协同促内需一揽子政策落地，一系列政策工具，正为消费扩容升级提供支撑。 以旧换新转向提质增效 以旧换新政策行至第三年，政策重心从此前的“加力扩围”走向“提质增效”，政策带动作用持续释放。商务部10月2",
-     "source": "东方财富股票",
-     "zh": "以旧换新提质 消费动能增强"
-    },
-    {
-     "title": "券商首席论道 | 长江证券王鹤涛：健全资本市场稳市机制 夯实长期向好发展基础",
-     "link": "https://finance.eastmoney.com/news/11383,202612083949365381.html",
-     "pubDate": "Tue, 08 Dec 2026 06:57:13 +0800",
-     "summary": "投融资两端均衡协同，是资本市场高质量发展的核心命题。券商研究业务立足市场一线，连接宏观政策、产业实体与投资者预期。本专栏邀请券商首席，结合市场运行、产业趋势与机构视角，解读相关政策的内在逻辑，研判政策落地路径，探讨如何更好发挥资本市场枢纽功能，引导资金支持新质生产力，培育长期投资生态，为市场的平稳健康发展注入专业智慧。 ● 本报记者林倩 11月27日，国务院常务会议研究持续深化资本市场投融资 综合 改革工作，明确“ 资本市场事关经济发展大局 ”，围绕健全稳市机制、分红回购、中长期资金入市及输入性风险防范等作出重要部署。 日前， 长江证券 研究所所长王鹤涛在接受中国证券报记者专访时表示，随着各项",
-     "source": "东方财富股票",
-     "zh": "券商首席论道 | 长江证券王鹤涛：健全资本市场稳市机制 夯实长期向好发展基础"
-    },
-    {
      "title": "AIAI receives Nasdaq notice for delayed quarterly report filing",
      "link": "https://seekingalpha.com/news/4680158-aiai-receives-nasdaq-notice-for-delayed-quarterly-report-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 17:56:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "AIAI receives Nasdaq notice for delayed quarterly report filing"
-    },
-    {
-     "title": "融资资金持续流入 机构建议保持均衡配置",
-     "link": "https://finance.eastmoney.com/news/11215,202612083949365083.html",
-     "pubDate": "Tue, 08 Dec 2026 06:55:39 +0800",
-     "summary": "● 本报记者吴玉华 12月7日，A股市场震荡调整，深证成指跌近1%，创业板指、科创综指均跌逾2%。A股市场超1500只股票上涨，逾50只股票涨停，市场呈现结构性行情， 白酒 、 白色家电 、 航运 等板块表现活跃， 光刻机 、六氟化 钨 、电路板等板块调整明显。A股市场成交额为 1.59万亿元 ，较前一交易日缩量。 资金面上，上周为融资保证金比例调整政策落地首周，融资资金积极加仓，A股市场融资余额增加 784.64亿元 。12月7日尾盘，创业板ETF易方达、沪深300ETF华泰柏瑞均明显放量。 分析人士认为，上周杠杆资金回流带动市场交投回暖，市场政策底或已出现，反弹的高斜率阶段或告一段落，短期",
-     "source": "东方财富股票",
-     "zh": "融资资金持续流入 机构建议保持均衡配置"
-    },
-    {
-     "title": "年内超130家公司成功登陆港交所 硬科技集群效应凸显",
-     "link": "https://finance.eastmoney.com/news/1351,202612083949362915.html",
-     "pubDate": "Tue, 08 Dec 2026 06:55:37 +0800",
-     "summary": "12月7日， 袁记食品 、 贝斯特材 两家公司成功登陆港交所。至此，2026年IPO登陆港交所的公司数量超过130家。Wind数据显示，2026年以来，港股IPO募资总额合计约为4089.2亿港元，同比增长55.31%。截至目前，共有338家公司处于聆讯处理中，12家聆讯通过但未上市。 展望2027年港股IPO市场，多位受访人士预计，2027年港股IPO市场有望呈现先稳后升、提质择优的格局。依托上市制度持续优化、互联互通机制深化，优质项目储备充足，“A+H”、硬科技与新经济企业仍是重要供给主线。 募资总额同比大幅增长 Wind数据显示，截至12月7日，今年以来港股股权融资总金额约7959.64",
-     "source": "东方财富股票",
-     "zh": "年内超130家公司成功登陆港交所 硬科技集群效应凸显"
     },
     {
      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
@@ -2362,12 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "Western Gold raises non-brokered private placement to C$2.43M"
     },
     {
-     "title": "科技股领跌纳指，特斯拉跌超10%，芯片指数跌4%，存储股大跌，比特币反弹",
+     "title": "科技股领跌纳指，特斯拉跌10%，芯片指数跌4%，存储股大跌，比特币反弹",
      "link": "https://wallstreetcn.com/articles/3787480",
      "pubDate": "Tue, 08 Dec 2026 06:53:14 +0800",
      "summary": "周一美股全线收低，大型科技股遭到集中抛售，带动纳斯达克100指数与标普500指数显著走弱。与此同时，加密货币市场出现反弹，信贷利差则大幅走阔，大宗商品与美债收益率表现分化。 美股三大指数连续第二个交易日收跌，标普500报7,222.20点，跌1.03%；纳斯达克综合指数报23,826.04点，跌1.49%；道琼斯工业平均指数报50,420.61点，跌0.67%。费城半导体指数跌3.96%，通信服务板块由Meta支撑逆势走强。 科技巨头方面， 特斯拉与SpaceX的合并谈判破裂导致其股价暴跌逾10% ，英伟达则因延迟提交季度财报及内控重大缺陷引发的治理担忧重挫，抹去此前涨幅。 标普500剔除AI",
      "source": "华尔街见闻",
-     "zh": "科技股领跌纳指，特斯拉跌超10%，芯片指数跌4%，存储股大跌，比特币反弹"
+     "zh": "科技股领跌纳指，特斯拉跌10%，芯片指数跌4%，存储股大跌，比特币反弹"
     },
     {
      "title": "Core Critical Metals announces up to $7M flow-through private placement",
@@ -2376,6 +2392,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Core Critical Metals announces up to $7M flow-through private placement"
+    },
+    {
+     "title": "与SpaceX合并交易告吹，特斯拉股价重挫10%！Cybercab与Optimus能否撑起估值？",
+     "link": "https://wallstreetcn.com/articles/3787544",
+     "pubDate": "Tue, 08 Dec 2026 06:33:46 +0800",
+     "summary": "SpaceX与特斯拉合并谈判意外告吹，马斯克旗下两大核心企业的资本整合计划暂时搁浅，特斯拉股价随即遭遇重挫。随着合并预期消退，市场开始重新审视这家全球市值最高的汽车制造商，能否凭借尚未大规模商业化的无人驾驶出租车和人形机器人支撑高企的估值。 据路透社12月7日报道， SpaceX表示，双方未能就合并价格及其他条款达成一致，负责评估交易的特别委员会已经解散。消息公布后，特斯拉股价一度下跌13%，当日收跌10.4%；SpaceX股价也下跌约2.9%。 这笔潜在交易原本有望成为史上规模最大的企业合并之一。马斯克希望通过整合两家公司，更好地协调和融资AI基础设施、自动驾驶汽车及人形机器人等项目。但双方",
+     "source": "华尔街见闻",
+     "zh": "与SpaceX合并交易告吹，特斯拉股价重挫10%！Cybercab与Optimus能否撑起估值？"
     },
     {
      "title": "Bitcoin is bottoming. Here&apos;s how Mike Khouw is playing it",
@@ -2450,36 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound"
     },
     {
-     "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-     "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 21:24:00 GMT",
-     "summary": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
-     "source": "MarketWatch",
-     "zh": "Two reasons why CoreWeave and other neocloud stocks fell on Monday"
-    },
-    {
      "title": "万斯为游说英伟达董事会复聘黄仁勋辩护：强调对方未受联邦调查",
      "link": "https://wallstreetcn.com/articles/3787542",
      "pubDate": "Tue, 08 Dec 2026 05:10:47 +0800",
      "summary": "美国副总统万斯就其介入并促成英伟达重新聘任首席执行官黄仁勋一事作出公开辩护， 强调黄仁勋并非联邦调查的目标，美国政府仅向公司如实说明了情况。 周一，美国副总统万斯在的一场医疗主题活动上向记者表示， 他与美国司法部长Todd Blanche均可证实，黄仁勋目前及此前均未受到联邦调查。 万斯表示： 我们告诉黄仁勋的是，他没有受到调查，因为事实确实如此，我们只是说出了真相。 此外万斯强调将敦促美国国会尽快推进出口管制立法，以确保美国顶尖技术不会落入错误之手。 此前，美国高层直接介入科技巨头高管任免，不仅引发国会对英伟达公司治理与出口合规前景的密集审查，也让市场高度关注地缘政治与监管因素对这家全球人工",
      "source": "华尔街见闻",
      "zh": "万斯为游说英伟达董事会复聘黄仁勋辩护：强调对方未受联邦调查"
-    },
-    {
-     "title": "AI债务狂潮颠覆美国债市40年格局：投资级公司债规模超过抵押贷款支持证券",
-     "link": "https://wallstreetcn.com/articles/3787540",
-     "pubDate": "Tue, 08 Dec 2026 05:06:31 +0800",
-     "summary": "美国债券市场的结构性版图正在被人工智能改写。投资级公司债在彭博美国综合指数中的存量已反超抵押贷款支持证券（MBS），这是1986年以来首次。科技巨头为建设数据中心大举发债，正在从整个经济体中虹吸资本，并可能推高美国政府与购房者的融资成本。 据彭博数据，今年以来科技企业数百亿美元的巨量发行， 推动投资级公司债在该指数中的面值规模升至约8.2万亿美元；受房贷高利率压制，MBS规模约为8.1万亿美元。 上一季度成为1986年以来公司债存量首次在该指数中占据上风的时点。 华尔街预计这一趋势短期难见缓和。谷歌、亚马逊、Meta、微软等超大规模云服务商仍在筹措资金以满足AI雄心。 摩根大通预计， 美国高等",
-     "source": "华尔街见闻",
-     "zh": "AI债务狂潮颠覆美国债市40年格局：投资级公司债规模超过抵押贷款支持证券"
-    },
-    {
-     "title": "刚果（金）重启出口禁令，巨量库存成定价权“拦路虎”",
-     "link": "https://wallstreetcn.com/articles/3787539",
-     "pubDate": "Tue, 08 Dec 2026 05:06:19 +0800",
-     "summary": "全球最大钴供应国刚果（金）正加倍押注出口管控以争夺市场定价权，但面对境内不断膨胀的巨量库存以及内外复杂的政治博弈，这一尝试正变得愈发棘手。 12月7日，据路透社报道，刚果（金）战略矿产监管机构ARECOMS已宣布再次全面禁止钴出口，直至另行通知。 此举旨在遏制近期因需求疲软与高库存引发的价格回调，此前钴价在11月初再次跌破每磅20美元大关。 尽管去年的出口限制曾成功推动价格翻倍，但 供应链此前囤积的大量库存以及当地头部矿业巨头持续积累的未售出库存，正在削弱出口禁令对市场的提振效果。 此外，全球围绕关键矿产资源的地缘政治竞争，以及刚果（金）国内手工采矿工人群体的不满情绪，进一步压缩了金沙萨当局在",
-     "source": "华尔街见闻",
-     "zh": "刚果（金）重启出口禁令，巨量库存成定价权“拦路虎”"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 08:24:22",
+ "generated_at": "2026/12/7 08:31:50",
  "recent_days": 7,
  "industries": [
   {
@@ -1817,6 +1817,14 @@
      "zh": "二代接班以后，为什么总想推翻父辈的做法"
     },
     {
+     "title": "Data Centers in Space Don't Work",
+     "link": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+     "pubDate": "Mon, 07 Dec 2026 00:02:37 +0000",
+     "summary": "Article URL: https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/ Comments URL: https://news.ycombinator.com/item?id=50789257 Points: 31 # Comments: 10",
+     "source": "Hacker News",
+     "zh": "Data Centers in Space Don't Work"
+    },
+    {
      "title": "《黑袍纠察队》衍生剧《沃特崛起》正式预告发布，明年登陆 Prime Video",
      "link": "https://www.ithome.com/1/037/812.htm",
      "pubDate": "Sun, 06 Dec 2026 23:56:16 GMT",
@@ -1852,9 +1860,17 @@
      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
      "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
      "pubDate": "Sun, 06 Dec 2026 23:51:36 +0000",
-     "summary": "Article URL: http://fyne.io/blog/2026/12/06/fyshos-0.1/ Comments URL: https://news.ycombinator.com/item?id=50789171 Points: 4 # Comments: 2",
+     "summary": "Article URL: http://fyne.io/blog/2026/12/06/fyshos-0.1/ Comments URL: https://news.ycombinator.com/item?id=50789171 Points: 6 # Comments: 6",
      "source": "Hacker News",
      "zh": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash"
+    },
+    {
+     "title": "\"ARR\" Stands for \"Fraud\"",
+     "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+     "pubDate": "Sun, 06 Dec 2026 23:45:32 +0000",
+     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "\"ARR\" Stands for \"Fraud\""
     },
     {
      "title": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询",
@@ -1868,7 +1884,7 @@
      "title": "French chateau owner takes Google to court over fake reviews",
      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
      "pubDate": "Sun, 06 Dec 2026 23:06:06 +0000",
-     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 18 # Comments: 0",
+     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 33 # Comments: 1",
      "source": "Hacker News",
      "zh": "French chateau owner takes Google to court over fake reviews"
     },
@@ -1876,7 +1892,7 @@
      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
      "link": "https://twitter.com/game00dev/status/2129709935953076495",
      "pubDate": "Sun, 06 Dec 2026 22:53:09 +0000",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 60 # Comments: 17",
+     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 70 # Comments: 17",
      "source": "Hacker News",
      "zh": "Claude now burns your own tokens preparing bug reports for Anthropic"
     },
@@ -1884,7 +1900,7 @@
      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
      "pubDate": "Sun, 06 Dec 2026 22:32:45 +0000",
-     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 47 # Comments: 6",
+     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 60 # Comments: 17",
      "source": "Hacker News",
      "zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
     },
@@ -1895,22 +1911,6 @@
      "summary": "Satya Nadella / sn scratchpad : AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence &nbsp; &mdash;&nbsp; There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of b",
      "source": "Techmeme",
      "zh": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)"
-    },
-    {
-     "title": "Show HN: German Enigma Machine Walkthrough",
-     "link": "https://raemond.com/enigma/",
-     "pubDate": "Sun, 06 Dec 2026 21:36:50 +0000",
-     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 63 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "Show HN: German Enigma Machine Walkthrough"
-    },
-    {
-     "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-     "link": "https://github.com/matu6968/open-mt7601u-fw",
-     "pubDate": "Sun, 06 Dec 2026 21:33:36 +0000",
-     "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 50 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Open source firmware for MediaTek MT7601U USB WiFi cards"
     },
     {
      "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
@@ -1993,6 +1993,14 @@
    "total": 7,
    "items": [
     {
+     "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
+     "link": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
+     "pubDate": "Mon, 07 Dec 2026 00:15:00 +0000",
+     "summary": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.",
+     "source": "Engadget",
+     "zh": "10 of the coolest Meta Quest apps that could change how you use the headset"
+    },
+    {
      "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
      "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
      "pubDate": "Mon, 07 Dec 2026 00:00:00 +0000",
@@ -2017,6 +2025,14 @@
      "zh": "iOS vs. Android: How their security approaches differ"
     },
     {
+     "title": "派早报：特斯拉 FSD 在中国落地",
+     "link": "https://sspai.com/post/120108",
+     "pubDate": "Mon, 07 Dec 2026 07:28:19 +0800",
+     "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+     "source": "少数派",
+     "zh": "派早报：特斯拉 FSD 在中国落地"
+    },
+    {
      "title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix",
      "link": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
      "pubDate": "Sun, 06 Dec 2026 23:00:00 +0000",
@@ -2031,14 +2047,6 @@
      "summary": "Your older iPad might be a bit slower, but it doesn't have to be painfully slow when you put a few tips into practice.",
      "source": "Engadget",
      "zh": "4 ways to make your old iPad feel faster"
-    },
-    {
-     "title": "5 cool apps you should try out on your iPhone Duo",
-     "link": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/",
-     "pubDate": "Sun, 06 Dec 2026 22:15:00 +0000",
-     "summary": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
-     "source": "Engadget",
-     "zh": "5 cool apps you should try out on your iPhone Duo"
     },
     {
      "title": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted",
@@ -2223,14 +2231,6 @@
      "summary": "The AULUMU Aramid Fiber case uses simple thermodynamics to keep Fold 8 cooler.",
      "source": "Android Authority",
      "zh": "This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested"
-    },
-    {
-     "title": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera",
-     "link": "https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/",
-     "pubDate": "Sat, 05 Dec 2026 11:00:05 +0000",
-     "summary": "I expected my Sony camera to be my go-to for safari photography. Instead, the vivo X500 Pro Max captured my favorite shots.",
-     "source": "Android Authority",
-     "zh": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera"
     }
    ]
   },
@@ -2240,6 +2240,22 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "今日看点｜第十六届中国航展将举行",
+     "link": "http://www.eeo.com.cn/2026/1207/1115948.shtml",
+     "pubDate": "Mon, 07 Dec 2026 08:27:10 +0800",
+     "summary": "12月7日至13日，第十六届中国国际航空航天博览会将在广东珠海举办。届时，一批代表我国航空航天和国防科技领域的最新自主创新成果将集中亮相，嫦娥五号、嫦娥六号分别从月球正面和背面采回的珍贵月壤将同框展出。",
+     "source": "经济观察网",
+     "zh": "今日看点｜第十六届中国航展将举行"
+    },
+    {
+     "title": "纵火者来卖灭火器！银行业怒斥AI巨头",
+     "link": "https://wallstreetcn.com/articles/3787462",
+     "pubDate": "Mon, 07 Dec 2026 08:24:06 +0800",
+     "summary": "摩根大通CEO戴蒙（Jamie Dimon）把当下银行业的处境比作“从纵火犯手里买灭火器”。 据英国《金融时报》12月6日报道，知情人士透露，Dimon在上月一次活动上作出上述表态，而就在几天前，摩根大通刚发生一起影响消费者业务的重大系统故障。另有两家大型银行的高管私下表示，他们同样对为修补AI暴露出的漏洞而向前沿模型厂商付费感到不满。 据报道，这已形成一种模式： AI先制造问题，科技公司再以收费方式提供解决方案。 一位资深银行顾问形容，银行高管们的情绪 “用恼火来形容都算轻的” 。 事态在上周进一步升温。 美国国家安全局（NSA）表示，科技公司披露的新发现对加密系统构成“重大威胁”。 银行业",
+     "source": "华尔街见闻",
+     "zh": "纵火者来卖灭火器！银行业怒斥AI巨头"
+    },
     {
      "title": "今天，美股开始“23小时交易”",
      "link": "https://wallstreetcn.com/articles/3787459",
@@ -2463,22 +2479,6 @@
      "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
      "source": "MarketWatch",
      "zh": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda."
-    },
-    {
-     "title": "房地产市场持续修复 二手房成交放量",
-     "link": "http://www.eeo.com.cn/2026/1207/1115921.shtml",
-     "pubDate": "Mon, 07 Dec 2026 01:52:27 +0800",
-     "summary": "11月份，房地产市场延续结构性分化态势，新房市场成交量延续回落，二手房市场则保持较高成交规模。与此同时，新房价格小幅上涨，二手房价格跌幅有所收窄。 从价格看，据中指研究院统计，2026年11月份，全国100个城市（中指研究院基于房地产市场变化情况及市场活跃度选择的100个样本城市）新建住宅平均价格为17338元/平方米，环比上涨0.13%，同比上涨1.77%。二手住宅平均价格为12303元/平方米，环比下跌0.59%，跌幅较10月...",
-     "source": "经济观察网",
-     "zh": "房地产市场持续修复 二手房成交放量"
-    },
-    {
-     "title": "运输服务数据高增凸显外贸活力与韧性",
-     "link": "http://www.eeo.com.cn/2026/1207/1115920.shtml",
-     "pubDate": "Mon, 07 Dec 2026 01:52:24 +0800",
-     "summary": "■刘萌 商务部最新数据显示，1月份至10月份，我国服务进出口总额63993.9亿元，同比增长8.7%。在这份成绩单中，一项结构性变化值得关注：运输服务进出口14531.1亿元，同比增长36.9%，成为我国服务进出口规模第二大领域。其中，运输服务出口5419.3亿元，同比增长31.5%；运输服务进口9111.8亿元，同比增长40.3%。 运输服务进出口两端同步高增，背后是我国货物贸易持续扩张带来的真实需求。一方面，大量商品“扬帆出海...",
-     "source": "经济观察网",
-     "zh": "运输服务数据高增凸显外贸活力与韧性"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 08:12:12",
+ "generated_at": "2026/12/7 08:24:22",
  "recent_days": 7,
  "industries": [
   {
@@ -361,6 +361,14 @@
      "zh": "The Future of Transistor Wires Is the Topological Conductor"
     },
     {
+     "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+     "link": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 15:48:45 +0000",
+     "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly",
+     "source": "Electronics Weekly",
+     "zh": "Astrobase Space raises $75 million Series A for Indian launch capacity"
+    },
+    {
      "title": "Building Smarter, More Efficient AMRs with Integrated AI Compute and Software",
      "link": "https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/",
      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
@@ -375,6 +383,14 @@
      "summary": "Manufacturing hiring and new orders accelerate in November, keeping industrial growth steady. The post U.S. Manufacturing Activity Sustains Expansion in November appeared first on EE Times .",
      "source": "EE Times",
      "zh": "U.S. Manufacturing Activity Sustains Expansion in November"
+    },
+    {
+     "title": "DRAM Doldrums",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dram-doldrums-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 14:21:30 +0000",
+     "summary": "30years ago, the DRAM scene was the mirror image of the one we have today – Korea was cutting back production, TI was in talks to pull out of memories […] The post DRAM Doldrums appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "DRAM Doldrums"
     },
     {
      "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC",
@@ -393,12 +409,36 @@
      "zh": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers"
     },
     {
+     "title": "Proteus Space gets backing for AI-enabled spacecraft engineering",
+     "link": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 11:14:27 +0000",
+     "summary": "Lockheed Martin Ventures is investing in Proteus Space to boost work on “rapid custom spacecraft engineering” via the company’s AI-enabled Proteus system. Proteus Space designs for custom payloads rather than […] The post Proteus Space gets backing for AI-enabled spacecraft engineering appeared firs",
+     "source": "Electronics Weekly",
+     "zh": "Proteus Space gets backing for AI-enabled spacecraft engineering"
+    },
+    {
+     "title": "OKW customises its Art-Case plastic enclosures",
+     "link": "https://www.electronicsweekly.com/news/products/emech-enclosures/okw-customises-its-art-case-plastic-enclosures-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:30:35 +0000",
+     "summary": "OKW, the enclosure for electronics specialist, is highlighting that its Art-Case enclosures can now be configured for handheld, desktop and wall or ceiling-mount electronics. They are aimed at indoor electronic […] The post OKW customises its Art-Case plastic enclosures appeared first on Electronics",
+     "source": "Electronics Weekly",
+     "zh": "OKW customises its Art-Case plastic enclosures"
+    },
+    {
      "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
      "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
+    },
+    {
+     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
+     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
+     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -455,54 +495,6 @@
      "summary": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for tech",
      "source": "Semiconductor Today",
      "zh": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices"
-    },
-    {
-     "title": "Polar Light launches first commercial micro-LED development kit",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/polarlight-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 12:03:58 GMT",
-     "summary": "Polar Light Technologies AB — which stems from research by founder professor Per-Olof Holtz and his team at Linköping University (with support from Sweden’s innovation agency Vinnova) — has launched PLT Green DK-1, the first commercial development kit based on the company’s pyramidal micro-LED techn",
-     "source": "Semiconductor Today",
-     "zh": "Polar Light launches first commercial micro-LED development kit"
-    },
-    {
-     "title": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/avicena-ennostar-031226.shtml",
-     "pubDate": "Thu, 3 Dec 2026 09:57:14 GMT",
-     "summary": "A partnership has been agree in which Ennostar Corp of Hsinchu, Taiwan will manufacture and supply micro-LED-based products for use in the LightBundle optical interconnect solutions of Avicena Tech Corp of Sunnyvale, CA, USA...",
-     "source": "Semiconductor Today",
-     "zh": "Avicena and Ennostar partner on LightBundle micro-LED-based optical interconnect products"
-    },
-    {
-     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
-     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Designing Automotive SoCs For The AI-Defined Vehicle"
-    },
-    {
-     "title": "Securing Ethernet All The Way To The Automotive Edge",
-     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
-     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
-     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Securing Ethernet All The Way To The Automotive Edge"
-    },
-    {
-     "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
-     "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-     "pubDate": "Thu, 03 Dec 2026 08:04:06 +0000",
-     "summary": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0"
-    },
-    {
-     "title": "The Peripheral Challenge Of Physical AI",
-     "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-     "pubDate": "Thu, 03 Dec 2026 08:03:36 +0000",
-     "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action. The post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Peripheral Challenge Of Physical AI"
     }
    ]
   },
@@ -1753,6 +1745,46 @@
    "total": 18,
    "items": [
     {
+     "title": "1500亿“煤老板”不等了，9.7亿买连亏四年的“壳”",
+     "link": "https://www.huxiu.com/article/4911372.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 08:14:20 +0800",
+     "summary": "本文来自微信公众号： 中国企业家杂志 ，作者：苗诗雨 他的这笔逆周期操作，究竟是卡位还是“接飞刀”，尚待时间验证。 “西北首富”、宝丰集团（以下简称“宝丰”）董事长党彦宝花了近10亿元买的“壳”，究竟值不值钱？宝丰与英力特的交易披露后，成了近期雪球等投资平台的热点话题。 前不久，英力特连发两则资本动态。宝丰拟以9.74亿元受让英力特39.41%股份，同时，英力特筹划向宝丰发行股份，购买宝丰光伏100%股权。前者指向控制权，后者指向资产注入。若交易完成，党彦宝将再握一家A股上市公司。 来源：公告截图 市场反馈来得很直接。11月24日复牌后，英力特一字跌停，随后3个交易日继续下跌；截至12月4日，",
+     "source": "虎嗅",
+     "zh": "1500亿“煤老板”不等了，9.7亿买连亏四年的“壳”"
+    },
+    {
+     "title": "AI与密码学危机始末。",
+     "link": "https://www.huxiu.com/article/4911371.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 08:12:43 +0800",
+     "summary": "本文来自微信公众号： 数字生命卡兹克 ，作者：数字生命卡兹克 过去的这一周，大家应该听过无数关于AI与密码学的传闻了。 再加上，比特币崩了，这一下子，热度更高了。 从12月3号开始，整个加密货币市场就进入了一种极度恐慌的状态，到了12月5号，比特币一度跌破了42000美元。 而引爆这一轮恐慌的重要导火索，又是AI。 这几天的新闻实在是太乱了，Anthropic发论文，美国国家安全局发公告，白宫发公告，9家科技巨头集体发联合声明，Cloudflare的老板在推特上疯狂预警，Google和Mozilla宣布调整浏览器的安全策略，然后各种各样的数学家、密码学家、爆料人士，又都开始出来说话。 甚至连过",
+     "source": "虎嗅",
+     "zh": "AI与密码学危机始末。"
+    },
+    {
+     "title": "不临江，海岸线不到九公里，它把工业做到了长江以北第一",
+     "link": "https://www.huxiu.com/article/4911364.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 08:10:38 +0800",
+     "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看江苏海安。 海安在南通最北边，是南通七个板块里唯一不临长江的。沿江的如皋、通州、崇川、海门都有长江岸线，海门、如东、启东还临海。海安也临海——东边就是黄海，但海岸线只有8.55公里，是江苏沿海县市里最短的那一档。 海安市自己的说法是“缺江少海”。这四个字很准：不是没有，是有而不足。8.55公里的海岸线，摆不开一个像样的港口，所以海安有海，海用不上。海安市人民政府网站上一篇文章写得更",
+     "source": "虎嗅",
+     "zh": "不临江，海岸线不到九公里，它把工业做到了长江以北第一"
+    },
+    {
+     "title": "小米米家智能洗碗机台式 6 套上架：号称一次能够洗净 46 件餐具，预售价 2704 元",
+     "link": "https://www.ithome.com/1/037/815.htm",
+     "pubDate": "Mon, 07 Dec 2026 00:10:16 GMT",
+     "summary": "IT之家 12 月 7 日消息，小米现已在京东上架米家智能洗碗机台式 6 套，该产品号称一次能够洗净 46 件餐具，支持碗锅同洗，将于 12 月 13 日首销， 预售价为 2704 元 ，部分地区国补后低至 2299 元。 京东 米家米家智能洗碗机 台式 6 套 2704 元 直达链接 官方强调，该产品采用薄机身设计，尺寸为 550 x 598 x 350mm，净重 18.5kg，开门深度为 60cm，适合放置在水槽旁进行侧面或正面摆放。机身配备半隐一体化 LED 显示屏，内部拥有照明灯设计，碗篮采用食品接触级材质，滤网支持可拆洗，并设有童锁功能。 该洗碗机提供 6 套装载容量，可容纳 46 ",
+     "source": "IT之家",
+     "zh": "小米米家智能洗碗机台式 6 套上架：号称一次能够洗净 46 件餐具，预售价 2704 元"
+    },
+    {
+     "title": "谁在爆炒九阳股份？",
+     "link": "https://www.huxiu.com/article/4911370.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 08:10:00 +0800",
+     "summary": "本文来自微信公众号： 斑马消费 ，作者：范建 针对九阳股份的炒作，真是越来越离谱了。 不仅有AI、华为、机器人、算力等各类热门概念轮番上，甚至国内两大互联网巨头都在言传中，纳入到了整合范围。 “董秘您好，近期公司股价持续上涨，市场传言公司计划发起并购，收购腾讯控股、阿里巴巴集团，开展互联网产业布局整合。” 投资者“无脑”提问，九阳股份一本正经地回复，媒体据此密集刊发报道，居然又将这家公司送上了热搜。 今年以来，九阳股份业绩全面承压，公司股价却连续涨停，攀上历史巅峰。背后，到底是谁在炒作？ 一波波缺乏理由的上涨 九阳股份股价的这一波非正常异动，是从9月开始的。 起因是，2027年是农历羊年，资金",
+     "source": "虎嗅",
+     "zh": "谁在爆炒九阳股份？"
+    },
+    {
      "title": "Medicare难以拯救GLP-1的增速",
      "link": "https://www.huxiu.com/article/4911369.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 08:09:11 +0800",
@@ -1761,28 +1793,28 @@
      "zh": "Medicare难以拯救GLP-1的增速"
     },
     {
+     "title": "荣耀 X10 Note 阔直板官宣月底见，消息称新机属“能当手机用的入门级平板”",
+     "link": "https://www.ithome.com/1/037/814.htm",
+     "pubDate": "Mon, 07 Dec 2026 00:05:56 GMT",
+     "summary": "IT之家 12 月 7 日消息， 荣耀中国区出现人事调整 ，两位当事人 12 月 5 日通过个人微博披露新职务：@荣耀平板利用哥 调任荣耀中国区全场景业务部部长，接替林林此前负责的工作。林林新职务为“中国区电商部长”。 IT之家注意到，荣耀终端股份有限公司平板与 IOT 产品领域总经理 @荣耀平板利用哥 昨日在微博评论区里官宣， 荣耀 X10 Note 阔直板“月底见” 。 据博主 @体验more 透露，这款产品搭载 7.45± 英寸 1080P LCD 屏，摄像头 50MP，可插卡，将于 12 月中下旬发布， 属于“能当手机用的入门级平板” 。 博主 @数码闲聊站 也在 12 月 5 日曝光",
+     "source": "IT之家",
+     "zh": "荣耀 X10 Note 阔直板官宣月底见，消息称新机属“能当手机用的入门级平板”"
+    },
+    {
+     "title": "R 星谈《GTA 6》真实感取舍：砍掉上厕所、柜台结账等无意义细节",
+     "link": "https://www.ithome.com/1/037/813.htm",
+     "pubDate": "Mon, 07 Dec 2026 00:03:54 GMT",
+     "summary": "IT之家 12 月 7 日消息，Rockstar Games 尽力让《GTA 6》拥有极高真实感，从 NPC 行为到主角之间的互动，开发团队打磨了大量微小细节。但即便如此重视写实，R 星还是主动砍掉了一些功能，他们认为这些内容只会增添麻烦，而不会提升游玩乐趣。 IT之家注意到，在《华盛顿邮报》近期采访中，R 星开发主管 Rob Nelson 谈到了团队在“真实感”上划下的界限：设计目标是加入能丰富杰森与露西娅故事体验的内容，而不是原样复刻现实里所有琐事。 Nelson 举例说，团队觉得让角色上厕所没有太大意义；同样，当玩家从商店购买物品时，公司决定不设计让玩家亲自走到收银员那里付款的环节。 “",
+     "source": "IT之家",
+     "zh": "R 星谈《GTA 6》真实感取舍：砍掉上厕所、柜台结账等无意义细节"
+    },
+    {
      "title": "二代接班以后，为什么总想推翻父辈的做法",
      "link": "https://www.huxiu.com/article/4911368.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 08:02:48 +0800",
      "summary": "本文来自微信公众号： 洞见学堂 ，作者：董伊帆 导读 宗馥莉接班娃哈哈后，第一件事是换掉合作了20年的品牌代言人；刘畅执掌新希望后，大规模引入职业经理人并推动数字化转型；周立宸从父亲周建平手中接下海澜之家，第一件事是推动品牌年轻化，类似的剧本，在中国家族企业传承中反复上演。 二代接班后想推翻父辈做法，表面上简单看可能是代际冲突，深层其实是权力合法性、战略再定位、组织再证明和时代更替共同作用的结果。 一、推翻，是权力的再确认 一代在企业中的权威往往来自从零到一的创业史，来自没有我就没有这家企业的事实。这种权威是天然的、不可复制的，甚至不需要制度来背书。在此背景下，二代接班的困境在于即使继承了职位",
      "source": "虎嗅",
      "zh": "二代接班以后，为什么总想推翻父辈的做法"
-    },
-    {
-     "title": "李想拨慢理想汽车换代时钟，蔚来小鹏比亚迪们要不要跟？",
-     "link": "https://www.huxiu.com/article/4911367.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 07:59:43 +0800",
-     "summary": "本文来自微信公众号： 锦缎 ，作者：耀华 商业社会看似成熟的“共识”，总能在历史的尘埃中找到人为设计的影子。 上世纪五十年代，通用汽车总裁，与杰克韦尔奇并称为20世纪最伟大的企业家阿尔弗雷德·斯隆提出了“计划废止制”的商业逻辑。他认为设计新汽车造型时须有计划地考虑样式更新，使汽车样式“每两年一小变，三到四年一大变”，通过人为造成产品的样式老化来刺激消费。 这条行业共识影响了一代又一代汽车人，从丰田大众降价和增配两条路线，到滑板底盘概念的问世，再到现如今各家车企以年份甚至半年计数的车型款式，追根溯源的理论逻辑均来自于此。 而就在汽车换代的始终越拨越快时，2026年11月底，理想Q3电话会上，李想",
-     "source": "虎嗅",
-     "zh": "李想拨慢理想汽车换代时钟，蔚来小鹏比亚迪们要不要跟？"
-    },
-    {
-     "title": "今天10点起，部分美股迎来新交易时段",
-     "link": "https://www.huxiu.com/article/4911366.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 07:59:28 +0800",
-     "summary": "本文来自微信公众号： 中国证券报 ，作者：葛瑶 北京时间12月7日上午10点起，部分美股将迎来新的交易时段。 根据安排，纳斯达克、纽交所旗下NYSE Arca、Cboe EDGX、MEMX及24X五家美股主流交易所，将启动每周五天、每天23小时的交易机制。 值得注意的是，此次新增的约7小时的隔夜交易时段，恰好覆盖亚洲主要股市的大部分交易时间。 为迎接这一变化，日本、韩国多家券商加紧调整交易系统，部分券商计划提供24小时不间断交易服务，而花旗、贝莱德等华尔街金融机构的态度则相对谨慎。 美股新增交易时间 北京时间今日10点，纳斯达克等五家美股交易所将开始施行23小时交易机制。 这五家交易所合计占据",
-     "source": "虎嗅",
-     "zh": "今天10点起，部分美股迎来新交易时段"
     },
     {
      "title": "《黑袍纠察队》衍生剧《沃特崛起》正式预告发布，明年登陆 Prime Video",
@@ -1817,44 +1849,12 @@
      "zh": "法国团队开发新型超声成像技术，首次实现完整人体肾脏内部血流三维成像"
     },
     {
-     "title": "六千家汽配厂和一家八百亿的化工巨头，长在同一个县级市",
-     "link": "https://www.huxiu.com/article/4911365.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 07:51:50 +0800",
-     "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明“城市产业资本观察”每期看一座城市、一个区县或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。本期是县级市篇，看浙江瑞安。 把瑞安2025年的三个数并排放，会出现一个不太舒服的画面。 规上工业总产值1671.0亿元，比上年涨8.8%；规模以上工业企业利润总额94.0亿元，比上年下降7.1%；制造业投资增长36.0%。 产值在涨，利润在掉，投资在猛加。三件事发生在同一年、同一座县级市身上。 这就是这篇要拆的账：瑞安不是不知道利润在掉，它是选择在这个时候把钱压上去。 先看这三个数有多硬 三个数都",
-     "source": "虎嗅",
-     "zh": "六千家汽配厂和一家八百亿的化工巨头，长在同一个县级市"
-    },
-    {
-     "title": "《GTA6》设计之初便充分考虑 NPC 角色体型多样性，开发团队为此制作数量惊人的动画内容",
-     "link": "https://www.ithome.com/1/037/809.htm",
-     "pubDate": "Sun, 06 Dec 2026 23:48:11 GMT",
-     "summary": "IT之家 12 月 7 日消息，Rockstar Games 动画部门副总裁 Mark Tennant 在接受 TechRadar Gaming 采访时透露，为了给《GTA6》添加大量独特的 NPC 角色和环境动画，让游戏世界更加生动，开发团队需要制作数量惊人的动画内容，因此从开发早期就决定进一步提升角色体型、身材以及动画表现的多样性。 Mark Tennant 表示，Rockstar 很早就决定扩大游戏角色在身高、体型和身体特征方面的差异。这一设计方向也带来了新的技术挑战。开发团队需要建立一套更加完善的动画共享机制，让不同体型的角色能够使用相同的动画，同时确保多个身体接触点能够正确匹配。 这",
-     "source": "IT之家",
-     "zh": "《GTA6》设计之初便充分考虑 NPC 角色体型多样性，开发团队为此制作数量惊人的动画内容"
-    },
-    {
-     "title": "性早熟的中国孩子，越来越多了",
-     "link": "https://www.huxiu.com/article/4910895.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 07:46:17 +0800",
-     "summary": "本文来自微信公众号： 网易数读 ，作者：网易数读，题图来自：视觉中国 为了让孩子赢在起跑线上，家长们恨不得把成长路上的每一步都安排妥当。 可青春期这件事，有时候偏偏不按计划来&mdash;&mdash;孩子才六七岁，身体却出现了本该几年后才有的发育信号。 不少家长带着疑问上网一搜，还没弄明白是怎么回事，就先被&ldquo;性早熟&rdquo;三个字吓够呛。再往下翻，骨龄、激素、抑制针&hellip;&hellip;一连串陌生名词接踵而至，科普解读看了又看，心里的问号却越攒越多。 孩子好端端的，怎么就性早熟了呢？ 每四十个孩子，就有一个性早熟 其实，这已经不是青春期第一次来敲门了。 在生命的最初",
-     "source": "虎嗅",
-     "zh": "性早熟的中国孩子，越来越多了"
-    },
-    {
-     "title": "曝微信 iOS 版在直板 iPhone 也能实现液态玻璃，即将开启灰度",
-     "link": "https://www.ithome.com/1/037/808.htm",
-     "pubDate": "Sun, 06 Dec 2026 23:42:16 GMT",
-     "summary": "IT之家 12 月 7 日消息，据多位博主分享， 微信 iOS 版在直板 iPhone 也能实现液态玻璃效果 。 据IT之家此前报道， 微信 iOS 版在 12 月 3 日发布了最新的 8.0.81 更新 ，官方更新日志为“解决了一些已知问题”。经实测，最新版微信全面适配了 iPhone Duo，并率先在该机型支持液态玻璃特性。 而直板 iPhone 目前暂未启用液态玻璃特性。不过网友也发现了在直板 iPhone 上强开液态玻璃的方法， 原理是通过 iOS 27.2 以下的沙盒漏洞修改配置文件 ，最新 iOS Beta 版不支持（漏洞已修复）。 而据博主 @熠熠玩数码 透露， iPhone 直",
-     "source": "IT之家",
-     "zh": "曝微信 iOS 版在直板 iPhone 也能实现液态玻璃，即将开启灰度"
-    },
-    {
-     "title": "SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师",
-     "link": "https://www.ithome.com/1/037/807.htm",
-     "pubDate": "Sun, 06 Dec 2026 23:39:33 GMT",
-     "summary": "IT之家 12 月 7 日消息，AI 企业争相建造支撑大模型的数据中心，SpaceX 总裁格温妮 · 肖特韦尔（Gwynne Shotwell）表示，美国现在急需这类劳动者，至少 SpaceX 愿意支付高额薪酬。 当地时间 2026 年 12 月 5 日，她在里根国防论坛的采访中说，SpaceX 的技术工人收入常常高于刚毕业的工程师。“这应该成为新的美国常态，”她说，“我们需要焊工、管道工、电工。” 虽然开发聊天机器人的人并不是蓝领，但大模型背后的大量代码只是整个链条里很小的一环。要支撑 Grok、Claude、ChatGPT 每天海量的请求，AI 公司需要一座座足球场规模的数据中心，配套电力",
-     "source": "IT之家",
-     "zh": "SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师"
+     "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+     "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
+     "pubDate": "Sun, 06 Dec 2026 23:51:36 +0000",
+     "summary": "Article URL: http://fyne.io/blog/2026/12/06/fyshos-0.1/ Comments URL: https://news.ycombinator.com/item?id=50789171 Points: 4 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash"
     },
     {
      "title": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询",
@@ -1868,7 +1868,7 @@
      "title": "French chateau owner takes Google to court over fake reviews",
      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
      "pubDate": "Sun, 06 Dec 2026 23:06:06 +0000",
-     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 18 # Comments: 0",
      "source": "Hacker News",
      "zh": "French chateau owner takes Google to court over fake reviews"
     },
@@ -1876,7 +1876,7 @@
      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
      "link": "https://twitter.com/game00dev/status/2129709935953076495",
      "pubDate": "Sun, 06 Dec 2026 22:53:09 +0000",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 51 # Comments: 8",
+     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 60 # Comments: 17",
      "source": "Hacker News",
      "zh": "Claude now burns your own tokens preparing bug reports for Anthropic"
     },
@@ -1884,7 +1884,7 @@
      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
      "pubDate": "Sun, 06 Dec 2026 22:32:45 +0000",
-     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 29 # Comments: 2",
+     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 47 # Comments: 6",
      "source": "Hacker News",
      "zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
     },
@@ -1900,23 +1900,15 @@
      "title": "Show HN: German Enigma Machine Walkthrough",
      "link": "https://raemond.com/enigma/",
      "pubDate": "Sun, 06 Dec 2026 21:36:50 +0000",
-     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 60 # Comments: 6",
+     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 63 # Comments: 6",
      "source": "Hacker News",
      "zh": "Show HN: German Enigma Machine Walkthrough"
-    },
-    {
-     "title": "Lisp machines refuse to stay consigned to the parentheses of history",
-     "link": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
-     "pubDate": "Sun, 06 Dec 2026 21:36:40 +0000",
-     "summary": "Article URL: https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377 Comments URL: https://news.ycombinator.com/item?id=50788056 Points: 33 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Lisp machines refuse to stay consigned to the parentheses of history"
     },
     {
      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
      "link": "https://github.com/matu6968/open-mt7601u-fw",
      "pubDate": "Sun, 06 Dec 2026 21:33:36 +0000",
-     "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 44 # Comments: 3",
+     "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 50 # Comments: 5",
      "source": "Hacker News",
      "zh": "Open source firmware for MediaTek MT7601U USB WiFi cards"
     },
@@ -2001,6 +1993,14 @@
    "total": 7,
    "items": [
     {
+     "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+     "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+     "pubDate": "Mon, 07 Dec 2026 00:00:00 +0000",
+     "summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
+     "source": "Engadget",
+     "zh": "This open-source alternative could give NVIDIA's DLSS a run for its money"
+    },
+    {
      "title": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
      "link": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
      "pubDate": "Sun, 06 Dec 2026 23:45:00 +0000",
@@ -2039,14 +2039,6 @@
      "summary": "Apple's first foldable is only as good as its software. These five iPhone Duo apps go beyond bigger layouts to make the most of the hinge and inner screen.",
      "source": "Engadget",
      "zh": "5 cool apps you should try out on your iPhone Duo"
-    },
-    {
-     "title": "This Pixel Camera feature will make sure you look your best in every photo",
-     "link": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
-     "pubDate": "Sun, 06 Dec 2026 22:00:00 +0000",
-     "summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
-     "source": "Engadget",
-     "zh": "This Pixel Camera feature will make sure you look your best in every photo"
     },
     {
      "title": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted",

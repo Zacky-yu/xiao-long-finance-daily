@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 08:31:50",
+ "generated_at": "2026/12/7 08:51:53",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "The challenge of electromobility – Efficient soldering solutions for modern automotive technology",
+     "link": "https://www.electronicsweekly.com/certification-and-test/general-certification-and-test/the-challenge-of-electromobility-efficient-soldering-solutions-for-modern-automotive-technology-2026-12/",
+     "pubDate": "Mon, 07 Dec 2026 00:01:56 +0000",
+     "summary": "This is where electric mobility comes in. The aim is to retain the benefits of the car whilst simultaneously reducing emissions and dependence on fossil fuels. The post The challenge of electromobility – Efficient soldering solutions for modern automotive technology appeared first on Electronics Wee",
+     "source": "Electronics Weekly",
+     "zh": "The challenge of electromobility – Efficient soldering solutions for modern automotive technology"
+    },
+    {
      "title": "India roundup: India's AI and EV ambitions gain traction as electronics profitability comes under pressure",
      "link": "https://www.digitimes.com/news/a20261204VL211/electronics-infrastructure-government-samsung-profit.html",
      "pubDate": "Sun, 6 Dec 2026 22:00:00 GMT",
@@ -432,14 +440,6 @@ window.INDUSTRY_DATA = {
      "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
      "source": "Semiconductor Today",
      "zh": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response"
-    },
-    {
-     "title": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-nuvacore-raise-terafab-hitch-samsung-robotics-2026-12/",
-     "pubDate": "Fri, 04 Dec 2026 10:06:55 +0000",
-     "summary": "A world’s first for a 3GPP standards-based NB-IoT service, Arm-backed Nuvacore achieving a $2.2bn valuation, and a Terafab hitch sending Tesla to Intel for foundry talks. The post Most Read – Nuvacore raise, Terafab hitch, Samsung robotics appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Nuvacore raise, Terafab hitch, Samsung robotics"
     },
     {
      "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "New GM patent extends winter range by using brakes to heat the cabin",
+     "link": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+     "pubDate": "Mon, 07 Dec 2026 00:45:24 +0000",
+     "summary": "Electric vehicles tend to lose range in extreme cold weather – but most of that loss is due to the energy spent trying to heat the car’s cabin. A new patent from General Motors claims to slash that range loss by harnessing the heat generated during braking to keep the cabin warm. more…",
+     "source": "Electrek",
+     "zh": "New GM patent extends winter range by using brakes to heat the cabin"
+    },
+    {
      "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
      "link": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
      "pubDate": "Sun, 06 Dec 2026 23:02:56 +0000",
@@ -728,14 +736,6 @@ window.INDUSTRY_DATA = {
      "summary": "Buick opened the order books for the all-new GL8 ENCASA plug-in hybrid minivan at China’s Auto Guangzhou this week, and its 738 hp, long-range PHEV powertrain is a painful reminder of all the nice things we can’t have. more…",
      "source": "Electrek",
      "zh": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range"
-    },
-    {
-     "title": "Why NYC is trying to ban street-legal e-bikes",
-     "link": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
-     "pubDate": "Sat, 05 Dec 2026 18:18:16 +0000",
-     "summary": "New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street legal. more…",
-     "source": "Electrek",
-     "zh": "Why NYC is trying to ban street-legal e-bikes"
     },
     {
      "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
@@ -1746,6 +1746,46 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Edge AI Daily 早报（12月7日）",
+     "link": "https://www.tmtpost.com/8230962.html",
+     "pubDate": "Mon, 07 Dec 2026 08:30:00 +0800",
+     "summary": "后量子密码迁移与AI密码审计升温：OpenAI、Anthropic提前迁移，NSA设定2027/2030节点；Claude黎曼猜想证明引发署名争议；谷歌Antigravity周活破500万，OpenAI年化营收500亿美元增长停滞；英伟达GPU租赁分层与出口限制、特斯拉220万辆召回裁决重塑算力与监管；银行AI集中度风险、Odyssey世界模型与Python开发栈。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月7日）"
+    },
+    {
+     "title": "AI与密码学危机始末",
+     "link": "https://www.huxiu.com/article/4911371.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 08:23:30 +0800",
+     "summary": "本文来自微信公众号： 数字生命卡兹克 ，作者：数字生命卡兹克，题图来自：AI生成 过去的这一周，大家应该听过无数关于AI与密码学的传闻了。 再加上，比特币崩了，这一下子，热度更高了。 从12月3号开始，整个加密货币市场就进入了一种极度恐慌的状态，到了12月5号，比特币一度跌破了42000美元。 而引爆这一轮恐慌的重要导火索，又是AI。 这几天的新闻实在是太乱了，Anthropic发论文，美国国家安全局发公告，白宫发公告，9家科技巨头集体发联合声明，Cloudflare的老板在推特上疯狂预警，Google和Mozilla宣布调整浏览器的安全策略，然后各种各样的数学家、密码学家、爆料人士，又都开始",
+     "source": "虎嗅",
+     "zh": "AI与密码学危机始末"
+    },
+    {
+     "title": "越南判处全球最大盗版影音网站 HiAnime 主犯 10 年有期徒刑，创该国数字盗版案件最高刑期纪录",
+     "link": "https://www.ithome.com/1/037/818.htm",
+     "pubDate": "Mon, 07 Dec 2026 00:21:45 GMT",
+     "summary": "IT之家 12 月 7 日消息，越南河内人民法院于 2026 年 12 月 2 日对全球最大盗版影音网站之一 HiAnime 的运营团伙作出判决。主犯 Nguyen Dinh Minh Khoa 因侵犯著作权及洗钱罪，被判处有期徒刑共计 10 年。 据当地媒体 kiemsat 援引检方调查结果报道，该团伙在 2019 年年中至 2026 年 3 月期间，非法提供约 3.35 万部电影、电视节目及动画作品，并通过网站广告获得价值 1,285 万美元 （IT之家注：现汇率约合 8,576.1 万元人民币） 的加密货币收入。 越南检方公布的信息显示，HiAnime 团伙曾运营超过 100 个盗版网站",
+     "source": "IT之家",
+     "zh": "越南判处全球最大盗版影音网站 HiAnime 主犯 10 年有期徒刑，创该国数字盗版案件最高刑期纪录"
+    },
+    {
+     "title": "美国智库：华为能在2030年前追上英伟达吗？",
+     "link": "https://www.huxiu.com/article/4911373.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 08:20:52 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：趋势研究组 日前，Epoch AI发布了一份报告，标题是《华为能在2030年前追上英伟达吗？》。报告上线又根据华为公布的昇腾路线图做了更新。 作者是Venkat Somala，此人非常年轻，但已经在产业界(google mind,meta)以及美国众议院下的中美特别竞争研究项目（SCSP）有过经验积累，从他的分析视角看，答案是： 几乎肯定不会。 过去很多关于中国AI芯片的讨论，经常停在两个极端： 一边盯着单点突破，一款新芯片、一项新封装技术，就足以推导出“很快追平”； 另一边盯着光刻机和制程差距，又容易得出“长期没戏”。 Epoch的这份报告把",
+     "source": "虎嗅",
+     "zh": "美国智库：华为能在2030年前追上英伟达吗？"
+    },
+    {
+     "title": "英特尔发现影响 Raptor Lake 处理器的超线程问题，暂无直接修复方案",
+     "link": "https://www.ithome.com/1/037/817.htm",
+     "pubDate": "Mon, 07 Dec 2026 00:14:58 GMT",
+     "summary": "IT之家 12 月 7 日消息，Raptor Lake 系列 CPU 的稳定性风波还没结束，英特尔又披露了一项和超线程（Hyper‑Threading）有关的新问题。官方文档写到：开启超线程时，软件可能出现异常行为。 根源属于微架构层面：同一物理核心的其中一个逻辑线程执行长延迟指令，在特定微架构条件下，会拖慢另一个逻辑线程。英特尔没有给出直接的修复方案，只提到 BIOS 调整有可能改善；最直接的规避方式就是在 BIOS 里关闭超线程。 IT之家注意到，该问题表现和当年 Raptor Lake 著名的电压稳定性故障有相似之处。几年前，13、14 代酷睿大量爆出稳定性问题，英特尔陆续推送更新，在 ",
+     "source": "IT之家",
+     "zh": "英特尔发现影响 Raptor Lake 处理器的超线程问题，暂无直接修复方案"
+    },
+    {
      "title": "1500亿“煤老板”不等了，9.7亿买连亏四年的“壳”",
      "link": "https://www.huxiu.com/article/4911372.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 08:14:20 +0800",
@@ -1754,12 +1794,12 @@ window.INDUSTRY_DATA = {
      "zh": "1500亿“煤老板”不等了，9.7亿买连亏四年的“壳”"
     },
     {
-     "title": "AI与密码学危机始末。",
-     "link": "https://www.huxiu.com/article/4911371.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 08:12:43 +0800",
-     "summary": "本文来自微信公众号： 数字生命卡兹克 ，作者：数字生命卡兹克 过去的这一周，大家应该听过无数关于AI与密码学的传闻了。 再加上，比特币崩了，这一下子，热度更高了。 从12月3号开始，整个加密货币市场就进入了一种极度恐慌的状态，到了12月5号，比特币一度跌破了42000美元。 而引爆这一轮恐慌的重要导火索，又是AI。 这几天的新闻实在是太乱了，Anthropic发论文，美国国家安全局发公告，白宫发公告，9家科技巨头集体发联合声明，Cloudflare的老板在推特上疯狂预警，Google和Mozilla宣布调整浏览器的安全策略，然后各种各样的数学家、密码学家、爆料人士，又都开始出来说话。 甚至连过",
-     "source": "虎嗅",
-     "zh": "AI与密码学危机始末。"
+     "title": "奥斯卡最佳动画长片系列回归：《蜘蛛侠：超越宇宙》明年 6 月上映，号称影史首部 IMAX「特制」拍摄动画电影",
+     "link": "https://www.ithome.com/1/037/816.htm",
+     "pubDate": "Mon, 07 Dec 2026 00:12:58 GMT",
+     "summary": "IT之家 12 月 7 日消息，蜘蛛侠系列电影官微宣布，奥斯卡最佳动画长片系列回归 —— 蜘蛛侠动画电影三部曲终章《蜘蛛侠：超越宇宙》 定档 2027 年 6 月全球献映 。 本片号称影史首部 IMAX「特制」拍摄动画电影 ，故事发生在《蜘蛛侠：纵横宇宙》之后，并与《纵横宇宙》《平行宇宙》构成“蜘蛛宇宙”三部曲。 制片人克里斯・米勒透露，《蜘蛛侠：超越宇宙》中还会有新的蜘蛛侠。另外，蜘蛛侠系列电影官方微博今年 4 月还公开了本片全新剧照，蜘蛛侠 2099、朋克蜘蛛侠等确认回归。 两条相悖的人生轨迹，陷入同一场宿命抉择，跨越多元宇宙的终局故事将会走向何处？ IT之家小伙伴记得用 最会买购买电影票",
+     "source": "IT之家",
+     "zh": "奥斯卡最佳动画长片系列回归：《蜘蛛侠：超越宇宙》明年 6 月上映，号称影史首部 IMAX「特制」拍摄动画电影"
     },
     {
      "title": "不临江，海岸线不到九公里，它把工业做到了长江以北第一",
@@ -1810,36 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "R 星谈《GTA 6》真实感取舍：砍掉上厕所、柜台结账等无意义细节"
     },
     {
-     "title": "二代接班以后，为什么总想推翻父辈的做法",
-     "link": "https://www.huxiu.com/article/4911368.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 08:02:48 +0800",
-     "summary": "本文来自微信公众号： 洞见学堂 ，作者：董伊帆 导读 宗馥莉接班娃哈哈后，第一件事是换掉合作了20年的品牌代言人；刘畅执掌新希望后，大规模引入职业经理人并推动数字化转型；周立宸从父亲周建平手中接下海澜之家，第一件事是推动品牌年轻化，类似的剧本，在中国家族企业传承中反复上演。 二代接班后想推翻父辈做法，表面上简单看可能是代际冲突，深层其实是权力合法性、战略再定位、组织再证明和时代更替共同作用的结果。 一、推翻，是权力的再确认 一代在企业中的权威往往来自从零到一的创业史，来自没有我就没有这家企业的事实。这种权威是天然的、不可复制的，甚至不需要制度来背书。在此背景下，二代接班的困境在于即使继承了职位",
-     "source": "虎嗅",
-     "zh": "二代接班以后，为什么总想推翻父辈的做法"
-    },
-    {
-     "title": "Data Centers in Space Don't Work",
+     "title": "Data centers in space don't work",
      "link": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
      "pubDate": "Mon, 07 Dec 2026 00:02:37 +0000",
-     "summary": "Article URL: https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/ Comments URL: https://news.ycombinator.com/item?id=50789257 Points: 31 # Comments: 10",
+     "summary": "Article URL: https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/ Comments URL: https://news.ycombinator.com/item?id=50789257 Points: 61 # Comments: 51",
      "source": "Hacker News",
-     "zh": "Data Centers in Space Don't Work"
-    },
-    {
-     "title": "《黑袍纠察队》衍生剧《沃特崛起》正式预告发布，明年登陆 Prime Video",
-     "link": "https://www.ithome.com/1/037/812.htm",
-     "pubDate": "Sun, 06 Dec 2026 23:56:16 GMT",
-     "summary": "IT之家 12 月 7 日消息，《黑袍纠察队》前传剧《沃特崛起》正式版预告已公开。詹森・阿克斯回归饰演士兵男孩，此外还有三名新角色：Bombsight、Torpedo 和 Private Ange。分别由梅森・戴伊、威尔・霍克、伊丽莎白・波西饰演。 据介绍，前传剧集《沃特崛起》将翻开《黑袍纠察队》宇宙新篇章，故事背景设定在上世纪 50 年代，讲述了沃特公司的起源以及士兵男孩、风暴女（阿雅・卡什饰）的早期故事。同时，本片也将延续《黑袍纠察队》的反极端主义风格， 将于明年 3 月 3 日在亚马逊 Prime Video 开播 。 据IT之家此前报道，今年 5 月，亚马逊 Prime Video 旗",
-     "source": "IT之家",
-     "zh": "《黑袍纠察队》衍生剧《沃特崛起》正式预告发布，明年登陆 Prime Video"
-    },
-    {
-     "title": "里程碑：欧盟纯电动汽车全年销量首次超过汽油车",
-     "link": "https://www.ithome.com/1/037/811.htm",
-     "pubDate": "Sun, 06 Dec 2026 23:55:42 GMT",
-     "summary": "IT之家 12 月 7 日消息，据英国《卫报》报道，能源智库 Ember 数据显示，截至 2026 年 10 月的过去 12 个月里，欧盟纯电动汽车（BEV）占新车注册量的 23%，汽油车降至 22%，这是欧盟史上第一次全年统计中电动汽车销量超过汽油车，分析师称这是全球向清洁能源汽车转型的标志性节点。 数据还显示，自今年 8 月起，纯电车型单月销量已经超过汽油与柴油车之和；按当前趋势，2027 年纯电汽车全年销量有望超过全部传统燃油车。 Ember 分析师尤安 · 格雷厄姆（Euan Graham）表示：“今年欧盟电动汽车销量大涨的趋势和东南亚、拉美等全球各地一致。全球汽车电动化浪潮正在推进，",
-     "source": "IT之家",
-     "zh": "里程碑：欧盟纯电动汽车全年销量首次超过汽油车"
+     "zh": "Data centers in space don't work"
     },
     {
      "title": "Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent (Sarah N. Lynch/CBS News)",
@@ -1848,14 +1864,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sarah N. Lynch / CBS News : Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent &nbsp; &mdash;&nbsp; Alice Huang, the former Megaspeed executive who became the focus of a national security contr",
      "source": "Techmeme",
      "zh": "Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent (Sarah N. Lynch/CBS News)"
-    },
-    {
-     "title": "法国团队开发新型超声成像技术，首次实现完整人体肾脏内部血流三维成像",
-     "link": "https://www.ithome.com/1/037/810.htm",
-     "pubDate": "Sun, 06 Dec 2026 23:54:25 GMT",
-     "summary": "IT之家 12 月 7 日消息，据外媒 Scitechdaily 报道，法国巴黎的研究人员开发出一种新型超声成像技术，首次实现了对完整人体肾脏内部血流的三维成像，能够实时追踪直径仅约 50 微米的微小血管中的血流，分辨能力远超传统超声设备，有望帮助医生更早发现肾脏微血管损伤。 相关研究成果于 11 月 25 日发表在《The Lancet Medical Imaging &amp; Theranostics》期刊上。研究人员表示，这项技术能够帮助科学家观察肾脏微小血管的血流变化，进一步了解这些血管受损后，肾脏过滤血液的能力为何会逐渐下降。 这项技术主要通过追踪注入血液中的微小气泡来观察血流情况",
-     "source": "IT之家",
-     "zh": "法国团队开发新型超声成像技术，首次实现完整人体肾脏内部血流三维成像"
     },
     {
      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
@@ -1869,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "\"ARR\" Stands for \"Fraud\"",
      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
      "pubDate": "Sun, 06 Dec 2026 23:45:32 +0000",
-     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 6 # Comments: 0",
+     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 23 # Comments: 3",
      "source": "Hacker News",
      "zh": "\"ARR\" Stands for \"Fraud\""
     },
@@ -1885,25 +1893,25 @@ window.INDUSTRY_DATA = {
      "title": "French chateau owner takes Google to court over fake reviews",
      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
      "pubDate": "Sun, 06 Dec 2026 23:06:06 +0000",
-     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 33 # Comments: 1",
+     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 43 # Comments: 10",
      "source": "Hacker News",
      "zh": "French chateau owner takes Google to court over fake reviews"
+    },
+    {
+     "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+     "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+     "pubDate": "Sun, 06 Dec 2026 22:59:51 +0000",
+     "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool"
     },
     {
      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
      "link": "https://twitter.com/game00dev/status/2129709935953076495",
      "pubDate": "Sun, 06 Dec 2026 22:53:09 +0000",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 70 # Comments: 17",
+     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 79 # Comments: 25",
      "source": "Hacker News",
      "zh": "Claude now burns your own tokens preparing bug reports for Anthropic"
-    },
-    {
-     "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-     "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-     "pubDate": "Sun, 06 Dec 2026 22:32:45 +0000",
-     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 60 # Comments: 17",
-     "source": "Hacker News",
-     "zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
     },
     {
      "title": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
      "source": "TechCrunch",
      "zh": "Done obsessing over Spotify Wrapped? Meet the copycats"
-    },
-    {
-     "title": "Linux 5.x 系列内核终止支持",
-     "link": "https://www.solidot.org/story?sid=86089",
-     "pubDate": "Sun, 06 Dec 2026 23:46:29 +0800",
-     "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议、IGMPv3/MLDv2 等的支持；Linux 5.15 LTS 于 2021 年 10 月释出，引入了新的 NTFS 文件系统实现、内核 SMB3 服务器 ksmbd，修正 XFS",
-     "source": "Solidot",
-     "zh": "Linux 5.x 系列内核终止支持"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
+     "link": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+     "pubDate": "Mon, 07 Dec 2026 00:30:00 +0000",
+     "summary": "Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up.",
+     "source": "Engadget",
+     "zh": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?"
+    },
     {
      "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
      "link": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
@@ -2040,14 +2048,6 @@ window.INDUSTRY_DATA = {
      "summary": "Did Samsung's One UI 9 update leave your Galaxy phone lagging? Find out why post-update slowdowns happen and how to restore smooth performance.",
      "source": "Engadget",
      "zh": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix"
-    },
-    {
-     "title": "4 ways to make your old iPad feel faster",
-     "link": "https://www.engadget.com/2334804/ways-make-old-ipad-feel-faster/",
-     "pubDate": "Sun, 06 Dec 2026 22:30:00 +0000",
-     "summary": "Your older iPad might be a bit slower, but it doesn't have to be painfully slow when you put a few tips into practice.",
-     "source": "Engadget",
-     "zh": "4 ways to make your old iPad feel faster"
     },
     {
      "title": "Deals: Galaxy Z Fold8 on sale and iPad mini (2026), Moto and Google foldables discounted",
@@ -2242,6 +2242,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治",
+     "link": "https://wallstreetcn.com/articles/3787464",
+     "pubDate": "Mon, 07 Dec 2026 08:38:30 +0800",
+     "summary": "以色列前军方负责人艾森科特已正式向以色列总统通报其成功组建新一届政府，这一历史性动作标志着内塔尼亚胡长达数十年的政治主导地位即将终结。 据 新华社 报道，在午夜最后期限到来的前几小时， 获授权组阁的正直党领导人艾森科特于12月6日晚间正式通知总统赫尔佐格，他已完成组阁任务，并将于未来一周内提交议会进行信任投票。 艾森科特在声明中指责即将卸任的内塔尼亚胡政府将政治利益置于国家利益之上，并表示现在是“拉下紧急制动闸”的时候。赫尔佐格则回应呼吁，必须避免再次举行选举，以防止国家陷入分裂。 据媒体报道，如果议会投票通过，这将是以色列历史上首次由少数派政府在议会任期伊始就直接掌权。 目前，该联盟的生存完",
+     "source": "华尔街见闻",
+     "zh": "艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治"
+    },
+    {
+     "title": "澳大利亚11月季调后ANZ总招聘广告月率 -3.2%",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948679421.html",
+     "pubDate": "Mon, 07 Dec 2026 08:36:13 +0800",
+     "summary": "澳大利亚11月季调后ANZ总招聘广告月率 -3.2%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "澳大利亚11月季调后ANZ总招聘广告月率 -3.2%"
+    },
+    {
+     "title": "中信证券：美国爆冷非农数据未改市场加息预期",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948679677.html",
+     "pubDate": "Mon, 07 Dec 2026 08:36:12 +0800",
+     "summary": "中信证券 研报指出，2026年11月美国新增非农就业人数大幅低于预期，休闲 酒店 和运输仓储拖累私人部门增长， 快递 业本月回落可能受到旺季招聘前置影响。商品生产部门连续第9个月增加就业，反映了 数据中心 建设持续需求。整体上，美国招聘降温、裁员仍低，失业率下降至4.0%主要反映劳动参与率回落。研报仍预计美联储今年12月加息25bps后，明年至多加息一次。美股方面，AI产业逻辑在现阶段大于美联储货币政策预期的影响，OpenAI营收增长未能达到内部目标或再次打击美股风偏。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "中信证券：美国爆冷非农数据未改市场加息预期"
+    },
+    {
+     "title": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作",
+     "link": "https://wallstreetcn.com/articles/3787463",
+     "pubDate": "Mon, 07 Dec 2026 08:35:12 +0800",
+     "summary": "美国国家安全局（NSA）正考虑对人工智能企业开展密码学研究施加全面限制，涉及安全许可、成果预审等多项要求。 12月7日，据路透社援引两名知情人士报道，此前谷歌、OpenAI和Anthropic已应NSA要求暂停相关研究。若相关规则落地，将是美国自上世纪90年代以来对密码技术最严格的管控。 知情人士称，NSA拟议的规则包括： 要求从事敏感密码学研究的AI行业人员取得美国政府签发的安全许可；限制商业AI用户发现加密算法弱点的能力；AI辅助破译工作若取得重大发现，NSA有权先行审阅。 谷歌、OpenAI和Anthropic已暂停AI驱动的密码学研究。 实际上，据知情人士，谷歌的相关研究在11月基本停",
+     "source": "华尔街见闻",
+     "zh": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作"
+    },
+    {
+     "title": "消息称美国安局考虑限制AI密码学研究；摩尔线程完成两万卡GPU交付；小鹏无人出租车计划本月向公众开放｜AI早班车",
+     "link": "https://finance.eastmoney.com/news/1354,202612073948678854.html",
+     "pubDate": "Mon, 07 Dec 2026 08:33:43 +0800",
+     "summary": "凤凰网科技讯 路透称美国正考虑限制AI密码学研究；奥特曼谈AI能力上限；摩尔线程宣布完成两万卡GPU交付。 今日 13 条核心 AI 动态 ? 30 秒速览 01消息称美国安局考虑限制 AI 密码学研究 02奥特曼谈 AI 能力上限：人类需要保持对未来的控制 03摩尔线程完成两万卡 GPU 交付，集群已上架点亮 04 苹果 据报讨论 AI 智能体商店，或与应用一起安装 05公安部网安局通报：超六成受检企业训练数据环节存在问题 06 微软 Copilot Fusion 登顶编程智能体榜，靠多模型协作完成任务 07韩国计划 明年 3 月 起让部分大学生免费使用付费 AI 08YouTube 将取消",
+     "source": "东方财富股票",
+     "zh": "消息称美国安局考虑限制AI密码学研究；摩尔线程完成两万卡GPU交付；小鹏无人出租车计划本月向公众开放｜AI早班车"
+    },
+    {
+     "title": "韩国KOSPI指数转跌 此前涨近2%",
+     "link": "https://stock.eastmoney.com/news/1439,202612073948679326.html",
+     "pubDate": "Mon, 07 Dec 2026 08:33:37 +0800",
+     "summary": "韩国KOSPI指数转跌，此前涨近2%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "韩国KOSPI指数转跌 此前涨近2%"
+    },
+    {
+     "title": "美债市场波动恐将加剧 交易员对美联储2027年利率走向分歧显著",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948679210.html",
+     "pubDate": "Mon, 07 Dec 2026 08:32:56 +0800",
+     "summary": "债券投资者对美国利率新一年走向的看法分歧达到2023年以来最大程度，反映出市场对美联储能否在不冲击经济的情况下压低通胀的疑虑加深。交易员预计，几乎可以肯定美联储周三将把基准利率上调0.25个百分点 ，将是自主席凯文·沃什5月就任以来的第二次加息。投资者将关注焦点集中在沃什会后的新闻发布会、决策者预期以及即将到来的消费者价格指数报告上，将寻找线索以了解美联储在未来几个月可能采取的行动力度。然而，这项工作变得难度更大，因为沃什打破了以往美联储主席为市场提供指引的政策，不愿给自己设限。这种转变，再加上伊朗战争带来的不确定性， 人工智能 投资热潮显现裂痕，及其给就业市场带来的风险，导致美国国债市场出现",
+     "source": "东方财富股票",
+     "zh": "美债市场波动恐将加剧 交易员对美联储2027年利率走向分歧显著"
+    },
+    {
+     "title": "韩国KOSPI指数转跌，此前涨近2%",
+     "link": "https://finance.eastmoney.com/news/1351,202612073948678724.html",
+     "pubDate": "Mon, 07 Dec 2026 08:32:11 +0800",
+     "summary": "韩国KOSPI指数转跌，此前涨近2%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "韩国KOSPI指数转跌，此前涨近2%"
+    },
+    {
      "title": "今日看点｜第十六届中国航展将举行",
      "link": "http://www.eeo.com.cn/2026/1207/1115948.shtml",
      "pubDate": "Mon, 07 Dec 2026 08:27:10 +0800",
@@ -2274,92 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny"
     },
     {
-     "title": "别忘记打新！本周1只新股申购",
-     "link": "https://finance.eastmoney.com/news/1344,202612073948665687.html",
-     "pubDate": "Mon, 07 Dec 2026 07:56:56 +0800",
-     "summary": "据目前安排，本周（12月7日到11日）有1只新股申购，为创业板新股 优邦科技 。 优邦科技 是一家主营 电子 装联材料及配套 自动化设备 的研发、生产与销售的高新技术企业，主要拥有 电子 胶粘剂、 电子 焊接材料、湿化学品、 自动化设备 四大业务板块，为客户提供粘接、焊接、表面处理等电子装联解决方案，产品最终广泛应用于智能终端、 通信 、 新能源 、 半导体 等领域。 优邦科技 申购代码为301639，12月10日启动网上申购。本次公开发行股票数量为2666.67万股，网上发行申购上限为6500股，顶格申购需配深市市值6.5万元。 根据中国胶粘剂和胶粘带工业协会出具的《证明》，公司电子胶粘剂产",
-     "source": "东方财富资讯",
-     "zh": "别忘记打新！本周1只新股申购"
-    },
-    {
-     "title": "超强厄尔尼诺加剧极端天气 有望开启农产品新一轮上行周期",
-     "link": "https://finance.eastmoney.com/news/11219,202612073948665349.html",
-     "pubDate": "Mon, 07 Dec 2026 07:55:29 +0800",
-     "summary": "12月6日，上海市区 徐家汇 站的实况气温在10时18分达到25.2℃，平了5日刚创下的新纪录；仅仅3分钟后，气温又升至 25.3℃ ，申城百年多来的历史同期最热纪录再次诞生；11时35分，市区 徐家汇 的气温已达26.2℃，全市多个站点实况气温甚至超过30 ℃。 世界气象组织报告指出，2026年，全球气温异常偏高、冰川融化及海平面上升的长期态势仍在持续。 超强厄尔尼诺预计将进一步加剧高温与极端天气 ，其影响将持续至2027年。 厄尔尼诺将导致东南亚、南亚高温干旱，南美西岸降水增多，影响全球农作物生产；同时，中美洲干旱压低巴拿马运河加通湖水位，吃水与通行限制趋严，美国至亚洲谷物航线的到岸成本随",
-     "source": "东方财富股票",
-     "zh": "超强厄尔尼诺加剧极端天气 有望开启农产品新一轮上行周期"
-    },
-    {
-     "title": "我国为重复使用火箭设立标准体系 商业火箭产业奇点渐行渐近",
-     "link": "https://finance.eastmoney.com/news/11134,202612073948665595.html",
-     "pubDate": "Mon, 07 Dec 2026 07:55:24 +0800",
-     "summary": "国家航天局发布首批 商业航天 公共试验与中试验证平台目录。首批平台聚焦商业液体运载火箭动力系统及发动机试验、商业运载火箭和卫星 综合 环境试验两个方面，涵盖商业液体运载火箭动力系统、商业液体运载火箭发动机、商业液体运载火箭力学环境等7个公共试验与中试验证平台。 此外，为充分发挥标准化引领带动作用，推动重复使用运载火箭高质量发展和高水平安全，12月6日，国家航天局正式发布 《重复使用运载火箭标准体系（1.0版）》 。 银河 军工 李良团队指出， 2026年是商业火箭由技术验证迈向产品定型的关键之年 ：7月10日长征十号乙完成全球首次一子级海上网系回收，8月19日朱雀三号完成一子级陆上着陆腿回收，",
-     "source": "东方财富股票",
-     "zh": "我国为重复使用火箭设立标准体系 商业火箭产业奇点渐行渐近"
-    },
-    {
-     "title": "多地出台智能网联汽车产业新政 智驾产业链有望迎来规模放量",
-     "link": "https://finance.eastmoney.com/news/11219,202612073948665219.html",
-     "pubDate": "Mon, 07 Dec 2026 07:55:19 +0800",
-     "summary": "《广东省智能网联 汽车 发展促进条例（征求意见稿）》听证会12月8日将召开， 小马智行 、 文远知行 、小鹏 汽车 、 广汽集团 等将出席。除了广东，近期，全国多地发布支持智能网联 汽车 产业发展的新政。其中，山东发布《山东省智能网联 新能源 汽车产业高质量发展行动计划（2026-2030年）》，提出提升L2级智能网联整车规模化供给能力，加快L3、L4级高阶自动驾驶技术方案研发布局，积极争取L3、L4级全新车型省内排产。同时，《浙江省 新能源 汽车产业集群发展三年行动计划（2026—2028年）》近期出台。另外，重庆在《支持智能网联 新能源 汽车产业发展政策措施（征求意见稿）》中提出，支持开展",
-     "source": "东方财富股票",
-     "zh": "多地出台智能网联汽车产业新政 智驾产业链有望迎来规模放量"
-    },
-    {
-     "title": "纽约期金突破3840美元/盎司 日内涨1.50%",
-     "link": "https://finance.eastmoney.com/news/11253,202612073948665034.html",
-     "pubDate": "Mon, 07 Dec 2026 07:54:57 +0800",
-     "summary": "12月7日消息，纽约期金突破3840美元/盎司，日内涨1.50%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "纽约期金突破3840美元/盎司 日内涨1.50%"
-    },
-    {
-     "title": "牛市早报｜证监会：今年累计督促37家公司大股东归还占用资金超196亿元",
-     "link": "https://finance.eastmoney.com/news/11215,202612073948665446.html",
-     "pubDate": "Mon, 07 Dec 2026 07:53:44 +0800",
-     "summary": "【市场数据】 截至12月4日收盘，上证综指跌1.24%，报3618.69点；深证成指跌3.03%，报10701.06点；创业板指跌4.48%，报2354.09点。 纽约股市三大股指4日显著下跌。截至当天收盘，道琼斯工业平均指数比前一交易日下跌396.08点，收于50760.79点，跌幅为0.77%； 标准普尔 500种股票指数下跌108.91点，收于7297.07点，跌幅为1.47%； 纳斯达克 综合 指数下跌586.24点，收于24186.78点，跌幅为2.37%。 【财经要闻】 1、国家税务总局税费服务平台网站12月4日发布二手交易个人所得税相关问答称，虽然按照个人所得税法规定，纳税人通过",
-     "source": "东方财富股票",
-     "zh": "牛市早报｜证监会：今年累计督促37家公司大股东归还占用资金超196亿元"
-    },
-    {
-     "title": "光大证券：国内托底与海外扰动交织 市场或震荡蓄势 结构上建议沿三条主线布局",
-     "link": "https://stock.eastmoney.com/news/11215,202612073948664895.html",
-     "pubDate": "Mon, 07 Dec 2026 07:53:42 +0800",
-     "summary": "光大证券 研报称，国内托底与海外扰动交织，市场或震荡蓄势。目前国内政策对于市场整体表态积极，市场下行风险相对有限。不过海外扰动目前仍在，一方面，市场对于加息的预期持续升温，另一方面，AI资本开支持续性担忧问题对于市场也有持续扰动。 综合 来看，在国内政策积极托底与海外扰动未散的背景下，市场整体或将以震荡蓄势为主。结构上建议沿三条主线布局。 贝塔方向聚焦科创主线。科创50自7月以来跌幅居各宽基指数之首，根据以往规律来看，在反弹期弹性也会更加明显。政策方向关注基建与消费。基建受益于财政前置与“六张网”等重大项目推进，消费则受益于未来消费补贴以及服务消费发力。 此外，建议自下而上关注超跌个股，其中不",
-     "source": "东方财富股票",
-     "zh": "光大证券：国内托底与海外扰动交织 市场或震荡蓄势 结构上建议沿三条主线布局"
-    },
-    {
-     "title": "固态电池标准将“开工”！产业化提速 绩优高增长潜力股曝光",
-     "link": "https://finance.eastmoney.com/news/1344,202612073948655927.html",
-     "pubDate": "Mon, 07 Dec 2026 07:36:32 +0800",
-     "summary": "从工信部 锂 离子 电池 及类似产品标准工作组获悉，根据国家标准委相关通知，推荐性国家标准《固态 锂 离子 电池 和 电池 组安全技术规范》正式下达制定计划。经研究，现定于2026年12月10日在北京召开固态 锂电池 和电池组安全技术规范国家标准启动会。 固态电池 加速产业化 根据规定，上述国家标准由工业和信息化部（ 电子 ）提出并归口，委托中国 电子 技术标准化研究院组织起草， 宁德时代 、中国 电子 技术标准化研究院、深圳赛西信息技术有限公司为起草单位。 固态电池 安全国标的立项，是 固态电池 从研发走向产业化的重要标志。相关数据显示，我国向全球供应七成以上的电池材料和六成以上的动力电池，",
-     "source": "东方财富资讯",
-     "zh": "固态电池标准将“开工”！产业化提速 绩优高增长潜力股曝光"
-    },
-    {
-     "title": "美股开启“通宵”模式！对A股影响几何？",
-     "link": "https://finance.eastmoney.com/news/11822,202612073948654688.html",
-     "pubDate": "Mon, 07 Dec 2026 07:36:20 +0800",
-     "summary": "美东时间12月6日21时（北京时间12月7日周一上午10时）， 纳斯达克 将正式启用夜间交易时段，进入每周5天、每天23小时的“ 23/5 ”时代。这是 纳斯达克 1971年成立以来交易框架的最大幅度调整。 每天只留1小时“换气” 据 纳斯达克 官网及SEC批准文件，新制度新增夜间交易时段（美东21时至次日4时），叠加既有日间时段（4时至20时），每天交易23小时；每日仅在20时至21时休市一小时，用于维护、清算及公司行为处理，交易周自周日21时持续至周五20时。 常规时段（9:30-16:00）及开盘、收盘竞价机制不变，官方收盘价仍由收盘竞价决定。风控方面，夜盘仅接受限价订单并设上下20%价",
-     "source": "东方财富资讯",
-     "zh": "美股开启“通宵”模式！对A股影响几何？"
-    },
-    {
      "title": "Oil holds steady as Middle East attacks offset supply glut concerns",
      "link": "https://seekingalpha.com/news/4679810-oil-holds-steady-as-middle-east-attacks-offset-supply-glut-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 18:36:06 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Oil holds steady as Middle East attacks offset supply glut concerns"
-    },
-    {
-     "title": "美股重磅！今日10点 纳斯达克等开启23小时交易 影响几何？",
-     "link": "https://finance.eastmoney.com/news/1344,202612073948654059.html",
-     "pubDate": "Mon, 07 Dec 2026 07:30:54 +0800",
-     "summary": "12月7日，美国 纳斯达克 等5家交易所正式启动每周5天、每天23小时交易制度。港交所、日本交易所集团等也在考虑延长交易时间。 中国社会科学院金融研究所研究员、国家金融与发展实验室理事胡志浩接受证券时报记者采访时表示，交易所延长交易时间是一种趋势，全球金融市场的外溢效应会进一步扩大，各市场间的影响交织将更加紧密。同时，他认为，交易时间延长与成交量提升并非线性关系，真正值得关注的是信息传导、定价机制和新增时段的流动性管理等。 为何纷纷延长交易时间？ 北京时间12月7日上午10点， 纳斯达克 、纽交所Arca、Cboe旗下EDGX、MEMX及24X等美国证券交易所正式启动“23/5”交易制度，全天",
-     "source": "东方财富资讯",
-     "zh": "美股重磅！今日10点 纳斯达克等开启23小时交易 影响几何？"
     },
     {
      "title": "Rising NFL costs test fans’ loyalty and spending limits",
@@ -2378,28 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     },
     {
-     "title": "深夜！英伟达、黄仁勋传出大消息！",
-     "link": "https://finance.eastmoney.com/news/1344,202612073948652527.html",
-     "pubDate": "Mon, 07 Dec 2026 07:21:56 +0800",
-     "summary": "英伟达 及黄仁勋，有新消息传出！ 北京时间6日深夜至7日清晨， 英伟达 在暗盘市场的股价剧烈波动：盘中涨幅一度超过4%，随后大幅收窄；截至发稿，涨幅约为0.45%。同期， 迈威尔科技 、 超威半导体 、 英特尔 、 美光科技 等AI硬件股的涨幅也均有所回落。 消息面上，北京时间6日深夜，据央视新闻报道，美国司法部长托德·布兰奇当地时间6日在接受媒体采访时表示，美国司法部目前没有证据表明 英伟达 或其首席执行官黄仁勋涉嫌犯罪。 布兰奇表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，但英伟达一直在配合相关调查。 针对特朗普此前表示司法部已对黄仁勋进行调查、并认为其本人已被证明清白的说",
-     "source": "东方财富资讯",
-     "zh": "深夜！英伟达、黄仁勋传出大消息！"
-    },
-    {
      "title": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls",
      "link": "https://seekingalpha.com/news/4679808-lawmakers-press-lutnick-on-nvidia-exports-weigh-tighter-chip-controls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 18:21:55 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls"
-    },
-    {
-     "title": "下修超70%！多家头部公募 下调港股停牌股估值",
-     "link": "https://hk.eastmoney.com/news/11223,202612073948652756.html",
-     "pubDate": "Mon, 07 Dec 2026 07:18:00 +0800",
-     "summary": "多家头部公募调整港股标的估值，多只停牌的消费股 估值下修幅度超70% 。 证券时报记者注意到，近期港股低价 题材股 、低估值消费股的合规风险持续暴露，多只个股受监管调查、审计问题影响长期停牌，公募基金陆续对相关标的下调估值。不少停牌且被调出港股通的股票成为估值下调重点对象，也倒逼基金在南下投资时更加苛刻、审慎提高选股标准。 知名消费股遭基金杀估值 12月4日，汇添富基金发布估值调整公告，对旗下基金持有的港股上市公司 茶百道 调整估值，最新估值定为 每股1.02港元 。汇添富表示，将持续跟踪 茶百道 后续进展，结合市场情况开展合理评估，并与基金托管人沟通，必要时进一步调整估值。 茶百道 曾是消费",
-     "source": "东方财富资讯",
-     "zh": "下修超70%！多家头部公募 下调港股停牌股估值"
     },
     {
      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
@@ -2480,6 +2448,38 @@ window.INDUSTRY_DATA = {
      "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
      "source": "MarketWatch",
      "zh": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda."
+    },
+    {
+     "title": "房地产市场持续修复 二手房成交放量",
+     "link": "http://www.eeo.com.cn/2026/1207/1115921.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:27 +0800",
+     "summary": "11月份，房地产市场延续结构性分化态势，新房市场成交量延续回落，二手房市场则保持较高成交规模。与此同时，新房价格小幅上涨，二手房价格跌幅有所收窄。 从价格看，据中指研究院统计，2026年11月份，全国100个城市（中指研究院基于房地产市场变化情况及市场活跃度选择的100个样本城市）新建住宅平均价格为17338元/平方米，环比上涨0.13%，同比上涨1.77%。二手住宅平均价格为12303元/平方米，环比下跌0.59%，跌幅较10月...",
+     "source": "经济观察网",
+     "zh": "房地产市场持续修复 二手房成交放量"
+    },
+    {
+     "title": "运输服务数据高增凸显外贸活力与韧性",
+     "link": "http://www.eeo.com.cn/2026/1207/1115920.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:24 +0800",
+     "summary": "■刘萌 商务部最新数据显示，1月份至10月份，我国服务进出口总额63993.9亿元，同比增长8.7%。在这份成绩单中，一项结构性变化值得关注：运输服务进出口14531.1亿元，同比增长36.9%，成为我国服务进出口规模第二大领域。其中，运输服务出口5419.3亿元，同比增长31.5%；运输服务进口9111.8亿元，同比增长40.3%。 运输服务进出口两端同步高增，背后是我国货物贸易持续扩张带来的真实需求。一方面，大量商品“扬帆出海...",
+     "source": "经济观察网",
+     "zh": "运输服务数据高增凸显外贸活力与韧性"
+    },
+    {
+     "title": "多家地方性中小银行下调存款利率",
+     "link": "http://www.eeo.com.cn/2026/1207/1115919.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:20 +0800",
+     "summary": "近期，多家地方性中小银行对存款利率进行下调。 例如，辽宁振兴银行自12月4日起调整存款利率，该行三个月、半年期整存整取利率分别调整为1.05%、1.20%，均较此前下调20个基点；一年期利率下调5个基点至1.45%；二年期、三年期、五年期利率统一调整为1.55%，均下调5个基点。 昌吉国民村镇银行近日发布公告称，自12月2日起，该行二年期、三年期、五年期整存整取利率分别调整至1.2%、1.25%、1.25%，较此前分别下调5个、...",
+     "source": "经济观察网",
+     "zh": "多家地方性中小银行下调存款利率"
+    },
+    {
+     "title": "自贸离岸债扩容提质兼具多重意义",
+     "link": "http://www.eeo.com.cn/2026/1207/1115918.shtml",
+     "pubDate": "Mon, 07 Dec 2026 01:52:19 +0800",
+     "summary": "■杜雨萌 近日，先正达集团（香港）控股有限公司成功发行20亿元上海自贸区离岸债券（以下简称“自贸离岸债”）。该笔债券为全市场首单央企自贸离岸债，获得全球多地投资机构超5倍认购。本笔债券的成功落地，既折射出我国扩大金融高水平对外开放的坚实步伐，也再次印证着全球投资者对人民币资产的信任。 自贸离岸债指境外主体依托境内登记托管基础设施，主要面向境外投资主体发行、按期还本付息、可转让的债务融资工...",
+     "source": "经济观察网",
+     "zh": "自贸离岸债扩容提质兼具多重意义"
     }
    ]
   },

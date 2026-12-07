@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 06:52:07",
+ "generated_at": "2026/12/8 07:02:18",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,12 +1746,12 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "Shady spreadsheets, altered Scantrons: Arkansas bar exam scandal blows wide open",
+     "title": "Recovered files expose years of bar exam tampering in Arkansas",
      "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
      "pubDate": "Mon, 07 Dec 2026 22:30:19 +0000",
      "summary": "Alleged tampering went on for 5 years.",
      "source": "Ars Technica",
-     "zh": "Shady spreadsheets, altered Scantrons: Arkansas bar exam scandal blows wide open"
+     "zh": "Recovered files expose years of bar exam tampering in Arkansas"
     },
     {
      "title": "Transcript: Tim Teter said he told Jensen Huang \"right away\" of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned \"quite a bit later\" (Dan Mangan/CNBC)",
@@ -1829,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
      "pubDate": "Mon, 07 Dec 2026 21:20:41 +0000",
-     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 54 # Comments: 13",
+     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 60 # Comments: 15",
      "source": "Hacker News",
      "zh": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets"
     },
@@ -1837,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
      "pubDate": "Mon, 07 Dec 2026 21:06:26 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 208 # Comments: 36",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/07/3 Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 235 # Comments: 44",
      "source": "Hacker News",
      "zh": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11"
     },
@@ -1861,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
      "link": "https://cohere.com/blog/transcribe-2",
      "pubDate": "Mon, 07 Dec 2026 19:49:54 +0000",
-     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 162 # Comments: 58",
+     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 168 # Comments: 60",
      "source": "Hacker News",
      "zh": "Cohere Transcribe 2: Open-Weight Speech Recognition"
     },
@@ -1877,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Disruption with GitHub Actions",
      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
      "pubDate": "Mon, 07 Dec 2026 19:30:37 +0000",
-     "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 81 # Comments: 44",
+     "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 81 # Comments: 48",
      "source": "Hacker News",
      "zh": "Disruption with GitHub Actions"
     },
@@ -1901,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: A map of where your savings would last a lifetime",
      "link": "https://wheretoretire.app",
      "pubDate": "Mon, 07 Dec 2026 18:50:29 +0000",
-     "summary": "Article URL: https://wheretoretire.app Comments URL: https://news.ycombinator.com/item?id=50798894 Points: 31 # Comments: 27",
+     "summary": "Article URL: https://wheretoretire.app Comments URL: https://news.ycombinator.com/item?id=50798894 Points: 37 # Comments: 29",
      "source": "Hacker News",
      "zh": "Show HN: A map of where your savings would last a lifetime"
     },
@@ -1954,12 +1954,12 @@ window.INDUSTRY_DATA = {
      "zh": "苹果 iOS/iPadOS 27.3 RC 发布"
     },
     {
-     "title": "苹果 iPadOS 26.7.4 正式版发布",
+     "title": "苹果 iPadOS 26.7.4 发布，距上次发布间隔 28 天",
      "link": "https://www.ithome.com/1/038/308.htm",
      "pubDate": "Mon, 07 Dec 2026 18:24:02 GMT",
-     "summary": "IT之家 12 月 8 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.4 更新，本次更新距离上次发布正式版间隔 28 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 iOS/iPadOS 26 发布历史： 2026-11-10：iPadOS 26.7.3 (23H131) 2026-10-27：iPadOS 26.7.2 (23H128) 2026-09-29：iPadOS 26.7.1 (23H30) 2026-09-10：iPadOS",
+     "summary": "IT之家 12 月 8 日消息，苹果今日向 iPad 用户推送了 iPadOS 26.7.4 更新（内部版本号 23H226）， 本次更新距离上次发布正式版间隔 28 天。 该更新面向所有支持 iPadOS 26 的 iPad，可在“设置 → 通用 → 软件更新”中检查并安装。Apple Developer 的发布页面已列出 iPadOS 26.7.4（23H226），但页面摘要未显示具体变更条目，应该是继 26.7.3 之后的紧急维护更新，重点预计是稳定性、错误修复及安全修补。 在 iPadOS 26 系统中，新增变化包含 Apple Music 的“演唱会”与“环境音乐”小组件、辅助功能改",
      "source": "IT之家",
-     "zh": "苹果 iPadOS 26.7.4 正式版发布"
+     "zh": "苹果 iPadOS 26.7.4 发布，距上次发布间隔 28 天"
     },
     {
      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google’s preparing big changes to the web browser in its Android app, with tabs and more",
+     "link": "https://www.androidauthority.com/google-app-browser-3743685/",
+     "pubDate": "Mon, 07 Dec 2026 22:56:34 +0000",
+     "summary": "Google gets ready to bring tabs, pinning, and AI Mode to the in-app browser.",
+     "source": "Android Authority",
+     "zh": "Google’s preparing big changes to the web browser in its Android app, with tabs and more"
+    },
     {
      "title": "iOS 27.3 has four exciting new features for iPhone Duo",
      "link": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
@@ -2138,14 +2146,6 @@ window.INDUSTRY_DATA = {
      "zh": "Last week's DoorDash data breach reportedly impacted more than 273 million people"
     },
     {
-     "title": "CUKTECH’s 65W power bank with a built-in plug is half off",
-     "link": "https://www.androidauthority.com/cuktech-65w-power-bank-deal-3743660/",
-     "pubDate": "Mon, 07 Dec 2026 19:37:09 +0000",
-     "summary": "Save $40 on CUKTECH's 2-in-1 65W power bank and wall charger on Amazon, its lowest price yet.",
-     "source": "Android Authority",
-     "zh": "CUKTECH’s 65W power bank with a built-in plug is half off"
-    },
-    {
      "title": "Google Voice continues to build out RCS support in latest updates",
      "link": "https://9to5google.com/2026/12/07/google-voice-continues-to-build-out-rcs-support-in-latest-updates/",
      "pubDate": "Mon, 07 Dec 2026 19:36:00 +0000",
@@ -2242,52 +2242,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "超微电脑盘后一度跌超4% 此前英伟达总法律顾问表示英伟达叫停了与超微的多项潜在交易",
-     "link": "https://finance.eastmoney.com/news/1351,202612083949359089.html",
-     "pubDate": "Tue, 08 Dec 2026 06:43:54 +0800",
-     "summary": "超微电脑 盘后一度跌超4%，此前 英伟达 总法律顾问表示 英伟达 叫停了与超微的多项潜在交易。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "超微电脑盘后一度跌超4% 此前英伟达总法律顾问表示英伟达叫停了与超微的多项潜在交易"
+     "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+     "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+     "pubDate": "Mon, 07 Dec 2026 22:55:00 GMT",
+     "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+     "source": "CNBC",
+     "zh": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript"
     },
     {
-     "title": "国富量子：接获港深创科园建议项目发展投标接纳书",
-     "link": "https://finance.eastmoney.com/news/11223,202612083949358946.html",
-     "pubDate": "Tue, 08 Dec 2026 06:41:45 +0800",
-     "summary": "21财经12月8日电， 国富量子 （00290.HK）发布内幕消息公告，于2026年12月7日，投标人接获港深创科园公司发出的投标接纳书，通知投标人港深创科园公司已接纳投标人响应有关开发位于香港河套地区港深创科园第2及第3批的地块P4及地块P20的公开招标之招标邀请而提交的投标。根据招标邀请的条款，投标人须于接纳书日期后14日内签立分租 租赁 协议，并须根据分租 租赁 协议的条款，于分租 租赁 协议日期或之前向港深创科园公司支付或交付总额付款、金额为1亿港元的见索即付保证金、由担保人就投标人的履约义务签立之担保及确认担保已签立之法律意见。投标人仅于投标成功且已于股东特别大会上取得股东批准的情况",
-     "source": "东方财富股票",
-     "zh": "国富量子：接获港深创科园建议项目发展投标接纳书"
+     "title": "Western Gold raises non-brokered private placement to C$2.43M",
+     "link": "https://seekingalpha.com/news/4680167-western-gold-raises-non-brokered-private-placement-to-c243m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 17:54:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Western Gold raises non-brokered private placement to C$2.43M"
     },
     {
-     "title": "星空华文：12月7日斥资1656.20港元回购2100股",
-     "link": "https://finance.eastmoney.com/news/11223,202612083949358897.html",
-     "pubDate": "Tue, 08 Dec 2026 06:41:45 +0800",
-     "summary": "21财经12月8日电， 星空华文 （06698.HK）发布翌日披露报表，12月7日，公司回购2100股，每股最高回购价0.79港元，每股最低回购价0.71港元，付出的总代价为1656.20港元，回购股份拟持作库存股份。 （文章来源：南方财经网）",
+     "title": "【环球财经】行业协会预计2027年德国机械制造业产量将增长3%",
+     "link": "https://finance.eastmoney.com/news/1355,202612083949361723.html",
+     "pubDate": "Tue, 08 Dec 2026 06:53:51 +0800",
+     "summary": "新华财经法兰克福12月7日电（记者尹亮） 德国 机械设备 制造业联合会7日在法兰克福举行的年度新闻发布会上表示，预计 2027年德国机械和设备制造业产量将实际增长3% ，有望结束连续四年下降的局面。 德国 机械设备 制造业联合会当日发布的新闻公报数据显示，今年前10个月，德国机械和设备制造业 订单量同比实际增长5% 。由于订单增长尚未反映在今年的产量上，该联合会预计今年德国机械和设备制造业产量将实际下降2%。随着海外订单增加， 预计2027年行业将迎来周期性复苏 。 该联合会公布的调查结果显示，2026年和2027年，德国机械制造企业在欧洲以外地区的名义投资增幅最大，其他欧盟国家次之，德国国内",
      "source": "东方财富股票",
-     "zh": "星空华文：12月7日斥资1656.20港元回购2100股"
+     "zh": "【环球财经】行业协会预计2027年德国机械制造业产量将增长3%"
     },
     {
-     "title": "礼来：季度股息上调15%至每股1.99美元，批准至多300亿美元新回购计划",
-     "link": "https://finance.eastmoney.com/news/11228,202612083949358797.html",
-     "pubDate": "Tue, 08 Dec 2026 06:41:45 +0800",
-     "summary": "21财经12月8日电， 礼来 （EliLillyandCompany，纽约证券交易所：LLY）提交8-K报告，披露12月7日宣布的季度股息与股票回购安排。公司宣布2027年第一季度季度现金股息为每股1.99美元，较此前每股1.73美元的季度股息上调15%。股息将于2027年3月10日支付，截至2027年2月12日营业结束时在册的股东可获派息。同时，公司董事会批准一项新的股票 回购计划 ，回购金额至多300亿美元。新计划将在2024年12月批准的150亿美元 回购计划 剩余约60亿美元额度执行完毕后启动，无到期日，不强制公司回购特定数量或金额的股份，可随时暂停或恢复。 （文章来源：南方财经网）",
+     "title": "兰生股份：每10股派1.80元，股权登记日为12月14日",
+     "link": "https://finance.eastmoney.com/news/11215,202612083949362262.html",
+     "pubDate": "Tue, 08 Dec 2026 06:52:00 +0800",
+     "summary": "上证智讯 12月7日， 兰生股份 发布2026年第二次中期权益分派实施公告称，本次利润分配以方案实施前的公司总股本约7.24亿股为基数，每股派发现金红利0.18元（含税），共计派发现金红利约1.30亿元。 股权登记日为2026年12月14日，除权（息）日为2026年12月15日，现金红利发放日为2026年12月15日。本次不涉及差异化分红送转。公司自行发放红利的对象为上海兰生（集团）有限公司、东浩兰生（集团）有限公司。 （文章来源：上海证券报·中国证券网）",
      "source": "东方财富股票",
-     "zh": "礼来：季度股息上调15%至每股1.99美元，批准至多300亿美元新回购计划"
+     "zh": "兰生股份：每10股派1.80元，股权登记日为12月14日"
     },
     {
-     "title": "【环球财经】伦敦股市7日上涨",
-     "link": "https://stock.eastmoney.com/news/1438,202612083949358590.html",
-     "pubDate": "Tue, 08 Dec 2026 06:36:56 +0800",
-     "summary": "新华财经伦敦12月7日电（记者赵小娜） 英国伦敦股市《金融时报》100种股票平均价格指数7日报收于10976.93点，较前一交易日上涨0.67点，涨幅为0.01%。欧洲三大股指当天涨跌不一。 当天伦敦股市成分股中位于涨幅前五位的个股分别为： 汽车 交易商集团股价上涨3.13%， 英国电信集团 股价上涨2.39%，游戏工坊集团股价上涨2.17%， 沃达丰 集团股价上涨2.12%，邦瑞地产股价上涨1.83%。 当天伦敦股市成分股中位于跌幅前五位的个股分别为：英国奢侈品集团 博柏利 股价下跌3.38%，极地资本科技 信托 公司股价下跌2.99%，信息技术服务公司康普塔森特股价下跌2.41%，罗尔斯罗",
+     "title": "国产卡训练万亿大模型 巨头集体“换芯”",
+     "link": "https://finance.eastmoney.com/news/11134,202612083949361549.html",
+     "pubDate": "Tue, 08 Dec 2026 06:49:00 +0800",
+     "summary": "近日，DeepSeek正式开源 华为昇腾 平台生产级推理代码，MiniMax披露新一代模型在国产算力平台上的推理运行表现， 中国电信 发布基于8192张昇腾NPU训练的大模型，摩尔线程首次实现单体智算集群2万卡交付…… “国芯配国模”在训练、推理等环节正加快落地 。 上海证券报记者近日调研发现，面对高端算力、 高带宽内存 等资源约束，国内大模型厂商通过模型架构、存储系统及异构计算等方面的创新，提高算力使用效率。新的计算需求也在向上游传导，推动国产芯片及基础软件加快迭代，产业链上下游合作逐步从模型适配向联合研发延伸。 国产算力加快向训练环节拓展 “ 2027年和2028年可能是国内算力供应最为紧",
      "source": "东方财富股票",
-     "zh": "【环球财经】伦敦股市7日上涨"
+     "zh": "国产卡训练万亿大模型 巨头集体“换芯”"
     },
     {
-     "title": "国产PCB设备订单放量 部分排单至2027年底",
-     "link": "https://stock.eastmoney.com/news/11134,202612083949322183.html",
-     "pubDate": "Tue, 08 Dec 2026 06:36:07 +0800",
-     "summary": "◎记者杨子晏 AI算力建设带来的 PCB 需求，正向上游设备环节传导。近日，上海证券报记者调研 PCB 产业链了解到，随着板厂增加设备采购、 PCB 工艺持续升级，国产PCB设备订单升温，其中钻孔、曝光设备需求增长较快，部分电镀设备订单已排至2027年底。 同时，部分海外设备厂商产能受限、交付趋紧，也给国产设备商带来更多供货机会。随着技术进步和交付优势显现，国产设备已进入更多生产工序，但部分高精度背钻、激光钻孔、压合和检测设备仍需进口。 国产PCB设备景气度提升 今年以来， 鹏鼎控股 、 广合科技 、 兴森科技 、 胜宏科技 、 科翔股份 等PCB厂商陆续加码产能建设。记者梳理发现，面向AI算",
+     "title": "Core Critical Metals announces up to $7M flow-through private placement",
+     "link": "https://seekingalpha.com/news/4680169-core-critical-metals-announces-up-to-7m-flow-through-private-placement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 17:48:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Core Critical Metals announces up to $7M flow-through private placement"
+    },
+    {
+     "title": "报道：美国国务院支付系统遭黑客入侵后仍处于关闭状态",
+     "link": "https://finance.eastmoney.com/news/1351,202612083949362344.html",
+     "pubDate": "Tue, 08 Dec 2026 06:48:02 +0800",
+     "summary": "NBC援引两名知情人士报道称，美国国务院一套支付工具两周前遭到入侵，目前仍处于关闭状态。在国务院修补系统漏洞期间，名为SHIFTS的系统仍未恢复运行。国务院正在寻找向外国供应商付款的替代方式。一名消息人士表示，此次入侵事件可能对美国海外情报机构产生影响。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "国产PCB设备订单放量 部分排单至2027年底"
+     "zh": "报道：美国国务院支付系统遭黑客入侵后仍处于关闭状态"
+    },
+    {
+     "title": "昔日10倍大牛股 将被ST！今日停牌",
+     "link": "https://finance.eastmoney.com/news/1354,202612083949361322.html",
+     "pubDate": "Tue, 08 Dec 2026 06:48:00 +0800",
+     "summary": "重要新闻提示 国晟科技 ：公司股票12月8日停牌一日，12月9日起复牌并被实施其他风险警示（ST），股票简称变更为“ST国晟” 美晨科技 ：拟1元挂牌转让赛石园林100%股权，预计将构成重大资产重组 财经新闻 1. 新华社消息，中共中央政治局12月7日召开会议，分析研究2027年经济工作。会议指出，明年经济工作要坚持稳中求进、以进促稳，保持宏观政策基本稳定，强化宏观政策与改革举措协同配合。实施更加积极有效的财政政策，实施适度宽松的货币政策，强化就业优先政策，加强各类政策协调配合。培育和激发内需潜力，推动消费扩容提质，促进投资止跌回稳。推动经济转型发展，加快建设现代化产业体系。推动 房地产 发展",
+     "source": "东方财富股票",
+     "zh": "昔日10倍大牛股 将被ST！今日停牌"
+    },
+    {
+     "title": "担忧AI投资集中美国第五大养老金削减股票持仓",
+     "link": "https://finance.eastmoney.com/news/1351,202612083949362185.html",
+     "pubDate": "Tue, 08 Dec 2026 06:47:46 +0800",
+     "summary": "因担忧投资过度集中于 人工智能 相关企业，美国第五大公共 养老金 基金——佛罗里达州公共 养老金 基金于10月底将全球股票持仓削减约2%。佛罗里达州行政委员会执行董事克里斯·斯宾塞表示，该基金出售了约34亿美元股票，并将所得资金转入固定收益资产。他指出，此举源于基金长期评估发现，少数 人工智能 和科技企业的持仓集中度不断上升。这些公司面临收入增长难以匹配高估值、资本支出压力增加以及债务融资规模扩大的风险。斯宾塞认为，此次调整时机恰当，使该 养老金 得以规避美国中期选举后 人工智能 相关股票的部分抛售压力。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "担忧AI投资集中美国第五大养老金削减股票持仓"
     },
     {
      "title": "GameStop Q3 2027 Preview: Collectibles business in focus",
@@ -2322,36 +2346,12 @@ window.INDUSTRY_DATA = {
      "zh": "Navan, Inc. Q3 2027 Earnings Preview"
     },
     {
-     "title": "Barnes &amp; Noble Education Q2 2027 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4680112-barnes-and-noble-education-q2-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 17:35:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Barnes &amp; Noble Education Q2 2027 Earnings Preview"
-    },
-    {
-     "title": "Veru FY 2026 Earnings Preview",
-     "link": "https://seekingalpha.com/news/4680057-veru-fy-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 17:35:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Veru FY 2026 Earnings Preview"
-    },
-    {
      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
      "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
      "pubDate": "Mon, 07 Dec 2026 22:27:44 GMT",
      "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
      "source": "CNBC",
      "zh": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats"
-    },
-    {
-     "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-     "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-     "pubDate": "Mon, 07 Dec 2026 22:22:11 GMT",
-     "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-     "source": "CNBC",
-     "zh": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript"
     },
     {
      "title": "Bitcoin is bottoming. Here&apos;s how Mike Khouw is playing it",

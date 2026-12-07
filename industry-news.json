@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/7 10:31:49",
+ "generated_at": "2026/12/7 10:52:00",
  "recent_days": 7,
  "industries": [
   {
@@ -1745,6 +1745,54 @@
    "total": 18,
    "items": [
     {
+     "title": "金融时差消失了，一觉醒来美股已开盘",
+     "link": "https://www.huxiu.com/article/4911411.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:34:34 +0800",
+     "summary": "本文来自微信公众号： 来咖智库 ，作者：AA \"每周5天、每天23小时，1971年以来的最大变革\" 北京时间今天上午10点，华尔街的钟声在东亚的白昼敲响了。 这不是普通的开盘。随着纳斯达克正式进入\"每周5天、每天23小时\"的交易模式，全球金融秩序迎来了一次沉默却剧烈的地震。这是自1971年纳斯达克成立以来，对交易框架最激进的一次重构，也是\"金融永不眠\"从一句口号变成物理现实的临界点。 过去几十年，全球资产定价有着严格的地理分工——伦敦定清晨，纽约定白天，亚洲只能看着盘后的尾流发呆。但这种默契被打破了。当美股交易时段与A股、港股的交易时间产生长达3.5小时的直接重叠，隔夜这个概念消失了，取而代之",
+     "source": "虎嗅",
+     "zh": "金融时差消失了，一觉醒来美股已开盘"
+    },
+    {
+     "title": "OpenAI claims to have refuted the smooth 4D Poincaré conjecture, a longstanding topology problem; Anthropic&apos;s Levent Alpöge reportedly obtained similar results (Davide Castelvecchi/Nature)",
+     "link": "https://www.techmeme.com/261206/p17#a261206p17",
+     "pubDate": "Sun, 06 Dec 2026 21:30:01 -0500",
+     "summary": "Davide Castelvecchi / Nature : OpenAI claims to have refuted the smooth 4D Poincar&eacute; conjecture, a longstanding topology problem; Anthropic's Levent Alp&ouml;ge reportedly obtained similar results &nbsp; &mdash;&nbsp; - Davide Castelvecchi&nbsp; &mdash;&nbsp; Search author on:&nbsp; &mdash;&nb",
+     "source": "Techmeme",
+     "zh": "OpenAI claims to have refuted the smooth 4D Poincaré conjecture, a longstanding topology problem; Anthropic&apos;s Levent Alpöge reportedly obtained similar results (Davide Castelvecchi/Nature)"
+    },
+    {
+     "title": "阿里云：AgentLoop 记忆库、经验库及优化任务功能今起收费，按 AI Credits 实际消耗量计费",
+     "link": "https://www.ithome.com/1/037/873.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:28:34 GMT",
+     "summary": "IT之家 12 月 7 日消息，综合阿里云公告，阿里云 AgentLoop 今起对记忆库、经验库及优化任务三项功能正式开启收费。 IT之家附上述三项功能的简介如下： 记忆库：使用模型从对话等数据中提取可跨会话使用的长期记忆。 经验库：使用模型分析 Agent 的执行轨迹，提炼可在后续任务中复用的经验。 优化任务：使用模型对提示词（Prompt）、技能（Skill）等 Agent 资产进行调优。 自今日起，用户使用上述功能产生的模型资源消耗，将按 AI Credits 实际消耗量计费。阿里云建议用户根据业务需要做好费用预算。",
+     "source": "IT之家",
+     "zh": "阿里云：AgentLoop 记忆库、经验库及优化任务功能今起收费，按 AI Credits 实际消耗量计费"
+    },
+    {
+     "title": "FBI 警告 AI 网络攻击加速蔓延，敦促机构启用自动化响应",
+     "link": "https://www.ithome.com/1/037/872.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:28:08 GMT",
+     "summary": "IT之家 12 月 7 日消息，美国联邦调查局（FBI）称，越来越多网络攻击借助人工智能实现攻击流程自动化，该局因此敦促各类机构同样采用自动化方式开展事件响应工作。 IT之家注意到，在当地时间 12 月 5 日最新发布的公共安全公告中，美国联邦调查局介绍，网络犯罪分子正在持续调整攻击战术、手段和流程，利用人工智能实施恶意活动。 公告提到，至少从 2026 年 10 月起，威胁主体就已经在全球范围内针对各类机构开展人工智能赋能的攻击行动，其中包括政府与执法部门。网络安全圈子将这一现象称为“黑色十月”，受攻击事件数量冲击，多家安全事件响应公司因已无承接能力而拒绝求助的黑客攻击受害者及潜在新客户。 ",
+     "source": "IT之家",
+     "zh": "FBI 警告 AI 网络攻击加速蔓延，敦促机构启用自动化响应"
+    },
+    {
+     "title": "PICO赢下苹果，但字节硬件又一次放了空枪",
+     "link": "https://www.huxiu.com/article/4911408.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:27:52 +0800",
+     "summary": "本文来自微信公众号： 识礁Farsight ，作者：识礁团队 沉寂两年后，PICO向苹果开了一枪。 2026年12月2日，字节跳动旗下PICO举办新品发布会，推出MR头显PICO Space Pro，16GB+256GB版售价15999元，将于明年登陆海外市场。 12月6日凌晨，PICO Space Pro正式开售，全平台限量1000台，抖音、京东及天猫等电商平台官方旗舰店均在10秒内售罄，PICO官方商城也在2分钟内告罄。 相较苹果的Vision Pro，采用分体式设计的PICO Space Pro头显本体重量更轻，只有264克，并且显示效果也不落下风，配备两块1.35英寸定制Micro-O",
+     "source": "虎嗅",
+     "zh": "PICO赢下苹果，但字节硬件又一次放了空枪"
+    },
+    {
+     "title": "贾跃亭回应“法拉第未来被通知退市”：已按期向纳斯达克申请听证，积极推进整改",
+     "link": "https://www.ithome.com/1/037/871.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:25:02 GMT",
+     "summary": "IT之家 12 月 7 日消息，法拉第未来（FFAI）于当地时间 12 月 4 日宣布已收到纳斯达克工作人员出具的认定函，告知公司“已不再满足纳斯达克上市规则第 5550 (a)(2) 条的持续上市要求”，该规则要求上市证券须维持每股最低买盘价不低于 1 美元 （IT之家注：现汇率约合 6.7 元人民币） 。 对此，贾跃亭于今天发布投资者周报，回应称，在收到由于未满足一美元合规的问题导致的纳斯达克退市通知后，公司已经按期向纳斯达克申请听证并积极整改，尽全力维持上市地位。同时持续推进 Physical AI 投资控股平台、Robotaxi 及 AI 视舱业务，相关进展官方将会及时向大家披露。",
+     "source": "IT之家",
+     "zh": "贾跃亭回应“法拉第未来被通知退市”：已按期向纳斯达克申请听证，积极推进整改"
+    },
+    {
      "title": "小米 18 手机新色「碎冰紫」官图发布，卢伟冰称其为绝美标准版旗舰",
      "link": "https://www.ithome.com/1/037/870.htm",
      "pubDate": "Mon, 07 Dec 2026 02:22:41 GMT",
@@ -1759,6 +1807,14 @@
      "summary": "IT之家 12 月 7 日消息，ID-COOLING（酷凛）本月 3 日公布了其下压式风冷散热器 IS 系列的 2027 年更新计划， 预计将有 4 款新品面世 。 IT之家注意到，ID-COOLING 今日对这四款尚未公布的新品进行了简要介绍： IS-67-XT V2 ：现有 67mm 高度型号 IS-67-XT 的继任者，原版为 6 热管铜底 + 正面安装； IS-67-XT CORE ：IS-67-XT V2 的“青春”减配版； IS-60-XT ：60mm 高度上的新尝试； IS-50-XT ：现有 56mm 高度型号 IS-50-XT V3 的继任者，原版为 5 热管直触 + 背锁安",
      "source": "IT之家",
      "zh": "酷凛公布 2027 年 IS 系列下压风冷更新计划：60mm 新尝试，共 4 款新品"
+    },
+    {
+     "title": "闲鱼卖个人闲置品要交税？官方回应：具体看交易情况",
+     "link": "https://www.huxiu.com/article/4911406.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:21:11 +0800",
+     "summary": "本文来自： 界面新闻 ，作者：宋佳楠，题图来自：视觉中国 近期，不少网友在个税APP内发现新增了&ldquo;平台内的经营&rdquo;收入明细栏目，闲鱼、千岛等二手平台的交易数据被展示出来。 有网友晒出截图，相关栏目内出现几百元到数万元不等的平台销售货物收入记录。有人疑惑，自己只是偶尔转手旧衣物、旧数码产品等，折价卖出难道也要报税缴税？也有网友担心，平台上报数据之后会自动产生税款，后续面临补税、滞纳金的风险。 网友在社交平台上晒出的涉及二手平台的税款信息 12月4日，界面新闻就此向闲鱼方面求证。一名客服人员告诉界面新闻记者，根据2025年6月20日国务院发布的《互联网平台企业涉税信息报送规定",
+     "source": "虎嗅",
+     "zh": "闲鱼卖个人闲置品要交税？官方回应：具体看交易情况"
     },
     {
      "title": "奥斯卡影后杨紫琼加盟网易《燕云十六声》，武侠破界连接全球玩家",
@@ -1785,22 +1841,6 @@
      "zh": "演唱会周边为何能卖千万？"
     },
     {
-     "title": "OpenAI 营收增速放缓，软银信用风险飙升至 2009 年以来最高水平",
-     "link": "https://www.ithome.com/1/037/865.htm",
-     "pubDate": "Mon, 07 Dec 2026 02:09:03 GMT",
-     "summary": "IT之家 12 月 7 日消息，据彭博社报道，软银集团的信用风险已飙升至 2009 年以来的最高水平，原因是 OpenAI 的营收增长放缓，市场对这家日本科技投资机构能否收回在人工智能领域的巨额投资再度产生担忧。 彭博汇总的数据显示，截至 12 月 5 日东京时间早上 6 点 30 分，软银五年期债务违约保险成本升至约 585 个基点，为 2009 年 8 月之后的最高值。该信用违约互换利差自 11 月 25 日突破 500 个基点后大幅扩大。 软银不断在国内外举债，为其人工智能投资提供资金，但 OpenAI 增长放缓令市场担忧其未来收益。随着债券价格下跌，软银美元债与日元债的利差持续扩大，投",
-     "source": "IT之家",
-     "zh": "OpenAI 营收增速放缓，软银信用风险飙升至 2009 年以来最高水平"
-    },
-    {
-     "title": "撼讯预热新款红魔显卡：有望配备 UV 变色象形文字主题背板，12 月 18 日揭晓",
-     "link": "https://www.ithome.com/1/037/864.htm",
-     "pubDate": "Mon, 07 Dec 2026 02:06:01 GMT",
-     "summary": "IT之家 12 月 7 日消息，AMD AIB 合作伙伴撼讯 (PowerColor) 昨日发布预热，宣布新款 Red Devil（红魔）显卡将于 2026 年 12 月 18 日揭晓。 IT之家注意到， 撼讯的预热短片以石板上的象形文字为主题 。而该企业在今年的 COMPUTEX 台北国际电脑展上就秀出过类似主题的 UV 变色背板方案 ，相信下周五推出的新品将与此有关。 相关阅读： 《 撼讯展出 UV 定制 RX 9070 XT 原型卡：背板雕刻被紫外灯照射即显形，提供四种图案可选 》",
-     "source": "IT之家",
-     "zh": "撼讯预热新款红魔显卡：有望配备 UV 变色象形文字主题背板，12 月 18 日揭晓"
-    },
-    {
      "title": "被家养熟的胃，比什么都诚实",
      "link": "https://www.huxiu.com/article/4911375.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 10:05:44 +0800",
@@ -1809,12 +1849,12 @@
      "zh": "被家养熟的胃，比什么都诚实"
     },
     {
-     "title": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
-     "link": "https://www.ithome.com/1/037/853.htm",
-     "pubDate": "Mon, 07 Dec 2026 02:00:39 GMT",
-     "summary": "IT之家 12 月 7 日消息，成都人形机器人创新中心（以下简称创新中心）今日宣布推出面向工业、工程级的全尺寸人形机器人 —— 鸿鹄贰号 。 创新中心介绍称，作为全球最高全尺寸双足人形机器人整机， 鸿鹄贰号高度达 2.05 米 。凭借自研“最强大脑”、高自由度本体架构、高精度触觉感知，一举突破多项全国、全球纪录。 鸿鹄贰号搭载创新中心自研人形机器人 “最强大脑” ，能够实现环境认知、记忆更新、任务规划与操作执行的端到端协同。接收任务指令后，机器人能够实现连续理解、连续决策、连续执行，在非结构化的复杂工业、工程场景中全自主作业，摆脱预设程序的局限。 在本体运动能力方面，鸿鹄贰号自重 100kg，",
-     "source": "IT之家",
-     "zh": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布"
+     "title": "Anonymous Lean proof of resolution of singularities",
+     "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+     "pubDate": "Mon, 07 Dec 2026 01:58:58 +0000",
+     "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 32 # Comments: 8",
+     "source": "Hacker News",
+     "zh": "Anonymous Lean proof of resolution of singularities"
     },
     {
      "title": "阿联酋独立站 COD 拒收率 30%，备货和退货该怎么配？",
@@ -1857,44 +1897,12 @@
      "zh": "卫星造得越来越便宜，为什么数据还是贵 |商业航天"
     },
     {
-     "title": "中国留学生推人致死后，人们重新认识那个19岁日本女孩",
-     "link": "https://www.huxiu.com/article/4911396.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 09:41:55 +0800",
-     "summary": "本文来自微信公众号： 新周刊 ，作者：张文曦，编辑：桃子酱 一周前发生在东京的中国留学生推人致死案件，嫌疑人张雨轩被日本警方以涉嫌杀人罪移送检方。然而，围绕案件展开的讨论并没有平息。人们自发到事发地悼念无辜的受害者，一位在日华人写下这样的句子：“我热爱这个世界，热爱每一个人。对不起，以这样的方式认识你。” 11月30日18时40分左右的东京，夜幕已经降临，清冷的风吹过街道。19岁的大一学生簗濑遥来到马喰町站2号站台，站在最后一节车厢候车队伍的最前方，准备踏上从东京市区开往千叶县方向的列车。 马喰町站位于东京都中央区，是JR东日本总武快速线的一个站点，附近有不少中小型写字楼、商铺，还有几所语言学",
-     "source": "虎嗅",
-     "zh": "中国留学生推人致死后，人们重新认识那个19岁日本女孩"
-    },
-    {
-     "title": "同仁堂医养 · 一手好牌，打得没章法",
-     "link": "https://www.huxiu.com/article/4911394.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 09:40:54 +0800",
-     "summary": "本文来自微信公众号： 张琨随笔 ，作者：张琨，原文标题：《张琨｜同仁堂医养 · 一手好牌，打得没章法》 张琨随笔2026.12 同仁堂医养·一手好牌，打得没章法 从上市公司公开资料看战略规划到经营执行的4处断层 深度分析案例复盘 朋友把同仁堂医养的招股书和上市后的第一份中期报告发给我，想听我的意见。读完，我的感觉是：一手好牌，打得没章法。 同仁堂357年的品牌，「医养结合」，分级服务网络，标准化管理，战略一眼看上去没有不对的内容。可结果是：收入三年基本原地踏步，2025年毛利率不到19%、净利率2.9%，上市首日收盘较发行价跌39%，到12月初，股价较5.5港元的发行价已跌去约七成。 同仁堂医",
-     "source": "虎嗅",
-     "zh": "同仁堂医养 · 一手好牌，打得没章法"
-    },
-    {
-     "title": "电商已死，死于“利润”而不是“交易”",
-     "link": "https://www.huxiu.com/article/4911393.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 09:39:19 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 一个判断如果只停留在“电商遇到困难”，那等于什么都没说。困难年年有，哪个行业没有困难。但如果说“电商已死”，很多人第一反应是交易没了、平台关了、没人网购了。不是这个意思。交易还在，2025年全国网上零售额接近16万亿，实物商品网上零售额还增长了5.2%。死掉的不是交易，是超额利润——商家在平台上靠流量红利和信息差赚到的那部分钱，以及平台靠“卖希望”收上来的那部分租，同时枯竭了。 这个判断来自几个交叉的观察点，不是从某一份财报里推出来的。先把边界划清楚：这里说的电商，是阿里、京东、拼多多、亚马逊这类纯货架平台，搜索、比价、下单，不是抖音快手那种内",
-     "source": "虎嗅",
-     "zh": "电商已死，死于“利润”而不是“交易”"
-    },
-    {
      "title": "日本短剧App投放跑量后，充值回款周期多少天算正常？",
      "link": "https://www.baijing.cn/question/639212",
      "pubDate": "Mon, 07 Dec 2026 01:25:07 +0000",
      "summary": "日本短剧App起量中，投TikTok和Google UAC为主，月投放预算约15万美元，团队8人。用户充值走App Store/Google Play内购加本地运营商代扣，现在内购回款到公司账户约45天，运营商代扣要60天以上，现金流压得很紧。试过接入第三方支付聚合缩短到T+7，但日本用户对内购外支付信任度低，转化率掉了约18%。卡在回款周期和转化率之间怎么取舍——日本市场短剧App内购回款45天是否已经算正常水平，还是该继续压运营商代扣这条线？",
      "source": "白鲸出海",
      "zh": "日本短剧App投放跑量后，充值回款周期多少天算正常？"
-    },
-    {
-     "title": "How is this not a war",
-     "link": "https://ai-watch.live/event/hk-water-supplies-department-e-application-breach",
-     "pubDate": "Mon, 07 Dec 2026 01:03:34 +0000",
-     "summary": "Article URL: https://ai-watch.live/event/hk-water-supplies-department-e-application-breach Comments URL: https://news.ycombinator.com/item?id=50789720 Points: 5 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "How is this not a war"
     },
     {
      "title": "北美独立站 Shopify 转化率卡在 0.9%，三人团队该先动哪一环？",
@@ -1932,7 +1940,7 @@
      "title": "\"ARR\" Stands for \"Fraud\"",
      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
      "pubDate": "Sun, 06 Dec 2026 23:45:32 +0000",
-     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 75 # Comments: 23",
+     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 84 # Comments: 30",
      "source": "Hacker News",
      "zh": "\"ARR\" Stands for \"Fraud\""
     },
@@ -1948,7 +1956,7 @@
      "title": "French chateau owner takes Google to court over fake reviews",
      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
      "pubDate": "Sun, 06 Dec 2026 23:06:06 +0000",
-     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 65 # Comments: 25",
+     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 68 # Comments: 29",
      "source": "Hacker News",
      "zh": "French chateau owner takes Google to court over fake reviews"
     },
@@ -1956,7 +1964,7 @@
      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
      "pubDate": "Sun, 06 Dec 2026 22:59:51 +0000",
-     "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 26 # Comments: 3",
+     "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 32 # Comments: 5",
      "source": "Hacker News",
      "zh": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool"
     },
@@ -1964,7 +1972,7 @@
      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
      "link": "https://twitter.com/game00dev/status/2129709935953076495",
      "pubDate": "Sun, 06 Dec 2026 22:53:09 +0000",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 144 # Comments: 36",
+     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 164 # Comments: 41",
      "source": "Hacker News",
      "zh": "Claude now burns your own tokens preparing bug reports for Anthropic"
     },
@@ -1972,17 +1980,9 @@
      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
      "pubDate": "Sun, 06 Dec 2026 22:32:45 +0000",
-     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 119 # Comments: 46",
+     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 135 # Comments: 51",
      "source": "Hacker News",
      "zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
-    },
-    {
-     "title": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
-     "link": "https://www.techmeme.com/261206/p13#a261206p13",
-     "pubDate": "Sun, 06 Dec 2026 17:10:01 -0500",
-     "summary": "Satya Nadella / sn scratchpad : AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence &nbsp; &mdash;&nbsp; There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of b",
-     "source": "Techmeme",
-     "zh": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)"
     }
    ]
   },
@@ -2241,12 +2241,60 @@
    "total": 13,
    "items": [
     {
+     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+     "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+     "pubDate": "Mon, 07 Dec 2026 02:47:29 GMT",
+     "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+     "source": "CNBC",
+     "zh": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
+    },
+    {
+     "title": "Minimax伙伴日：闫俊杰称M4自评“只有50分”、在国产算力上推理速度快2-3倍，团队透露将发最大安全模型",
+     "link": "https://wallstreetcn.com/articles/3787470",
+     "pubDate": "Mon, 07 Dec 2026 10:42:52 +0800",
+     "summary": "MiniMax举办2026伙伴日，创始人闫俊杰正面复盘M3失利，并详述M4技术路径与下一步计划。 MiniMax创始人闫俊杰周日在上海西岸举办的2026伙伴日上发表主旨演讲，题为“Dare to Dream, Build in the Open”。他坦承旗下上一代语言模型M3“做得不好”，并披露M4的研发过程。 他表示，M4目前“在我们内部认为可能只做到了50分”，但认定这是国内当前最好的语言模型。在 国产算力上的推理吞吐“几乎是超过了所有国内其他量级的模型在最先进芯片上推理的速度，基本上是2-3倍的关系”。 他说道： 过去一年在 IO 看来跌宕起伏， 现在整个公司在一起优化“把智能推向更前沿",
+     "source": "华尔街见闻",
+     "zh": "Minimax伙伴日：闫俊杰称M4自评“只有50分”、在国产算力上推理速度快2-3倍，团队透露将发最大安全模型"
+    },
+    {
+     "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+     "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 02:37:00 GMT",
+     "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+     "source": "MarketWatch",
+     "zh": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip"
+    },
+    {
+     "title": "Bitcoin security fears spur push for cryptographic overhaul",
+     "link": "https://seekingalpha.com/news/4679813-bitcoin-security-fears-spur-push-for-cryptographic-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 21:31:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Bitcoin security fears spur push for cryptographic overhaul"
+    },
+    {
+     "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+     "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+     "pubDate": "Mon, 07 Dec 2026 02:30:31 GMT",
+     "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+     "source": "CNBC",
+     "zh": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead"
+    },
+    {
      "title": "GTA6大卖，游戏公司还敢冒险吗？",
      "link": "http://www.eeo.com.cn/2026/1207/1116020.shtml",
      "pubDate": "Mon, 07 Dec 2026 10:25:51 +0800",
      "summary": "《侠盗猎车手6》（GTA6）创商业神话背后，是超过八年的开发周期和十亿美元级别的成本估算。当一款游戏的投入达到如此规模，还有多少公司玩得起超级大作？",
      "source": "经济观察网",
      "zh": "GTA6大卖，游戏公司还敢冒险吗？"
+    },
+    {
+     "title": "Taiwan shares slide as Nvidia shipment review deepens AI concerns",
+     "link": "https://seekingalpha.com/news/4679812-taiwan-shares-slide-as-nvidia-shipment-review-deepens-ai-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 21:25:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Taiwan shares slide as Nvidia shipment review deepens AI concerns"
     },
     {
      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
@@ -2257,68 +2305,12 @@
      "zh": "Musk says SpaceX shares could reach Trump Accounts within a week"
     },
     {
-     "title": "萨比赫遇袭身亡",
-     "link": "https://finance.eastmoney.com/news/1959,202612073948723876.html",
-     "pubDate": "Mon, 07 Dec 2026 09:55:40 +0800",
-     "summary": "哈马斯军事负责人死于以军空袭，另有多人死伤。 巴勒斯坦消息人士6日告诉新华社记者，以色列军方当天凌晨对加沙城中部一处公寓发动空袭，造成6人死亡、多人受伤。死者中包括巴勒斯坦伊斯兰抵抗运动（哈马斯）军事负责人纳菲兹·萨比赫。 加沙城希法 医院 消息人士告诉新华社记者，空袭共造成包括2名儿童在内的6人死亡，另有多人受伤。 哈马斯消息人士对新华社记者证实，死者中包括萨比赫和哈马斯下属武装派别卡桑旅高级指挥官马利克·舒贝尔。 萨比赫今年接替此前死于以方空袭的穆罕默德·奥达，成为哈马斯军事负责人；舒贝尔是卡桑旅监督机构的负责人。 来源：新华社 （文章来源：中国能源报）",
-     "source": "东方财富股票",
-     "zh": "萨比赫遇袭身亡"
-    },
-    {
-     "title": "三星电子、SK海力士再次提高通用DRAM基板采购价格",
-     "link": "https://finance.eastmoney.com/news/1354,202612073948721914.html",
-     "pubDate": "Mon, 07 Dec 2026 09:54:27 +0800",
-     "summary": "继韩国两大存储龙头上半年先后上调通用DRAM基板采购价格之后，近期又启动新一轮涨价。据业内人士消息，三星 电子 已与主要存储基板供应商达成协议，将PC和服务器用DDR5封装基板采购价格上调约15%。继今年上半年平均涨价10%至15%后，三星在下半年再次提价。据悉，此次涨幅较上半年略有扩大。 SK海力士 也正在与基板厂商协商采购价进一步涨价的幅度。一位基板厂商相关人士表示：“过去所谓的价格谈判，大多数时候都是要求降价。”而此次则是由于供应极度紧张，厂商得以提价，是一种非常罕见的情况。 （韩国ETNews） （文章来源：科创板日报）",
-     "source": "东方财富股票",
-     "zh": "三星电子、SK海力士再次提高通用DRAM基板采购价格"
-    },
-    {
-     "title": "港股生物医药股走强 康方生物涨超3%",
-     "link": "https://finance.eastmoney.com/news/11223,202612073948723592.html",
-     "pubDate": "Mon, 07 Dec 2026 09:53:36 +0800",
-     "summary": "12月7日，港股生物医药股走强， 康方生物 涨超3%， 药明生物 、 百济神州 、 荣昌生物 、 药明合联 等个股跟涨。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "港股生物医药股走强 康方生物涨超3%"
-    },
-    {
-     "title": "光刻机板块持续走低 波长光电、茂莱光学、联合化学跌超10%",
-     "link": "https://finance.eastmoney.com/news/11134,202612073948723697.html",
-     "pubDate": "Mon, 07 Dec 2026 09:53:35 +0800",
-     "summary": "12月7日， 光刻机 板块持续走低， 波长光电 、 茂莱光学 、 联合化学 跌超10%， 福光股份 、 张江高科 、 蓝英装备 、 百傲化学 、 东方嘉盛 跟跌。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "光刻机板块持续走低 波长光电、茂莱光学、联合化学跌超10%"
-    },
-    {
-     "title": "MINIMAX续涨，现涨幅扩大至逾10%",
-     "link": "https://hk.eastmoney.com/news/1797,202612073948720738.html",
-     "pubDate": "Mon, 07 Dec 2026 09:53:29 +0800",
-     "summary": "MINIMAX续涨，现涨幅扩大至逾10%，上一交易日收涨超17%；MINIMAX日前发布3T级开源旗舰M4，已在 华为昇腾 950DT和阿里平头哥真武M890超节点上超推理部署。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "MINIMAX续涨，现涨幅扩大至逾10%"
-    },
-    {
-     "title": "美容护理板块震荡反弹 丸美生物涨停",
-     "link": "https://finance.eastmoney.com/news/11215,202612073948721883.html",
-     "pubDate": "Mon, 07 Dec 2026 09:53:17 +0800",
-     "summary": "美容护理 板块震荡反弹， 丸美生物 涨停， 嘉亨家化 涨超12%， 维琪科技 、 依依股份 、 水羊股份 、 华业香料 、 润本股份 等跟涨。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "美容护理板块震荡反弹 丸美生物涨停"
-    },
-    {
      "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
      "link": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
      "pubDate": "Mon, 07 Dec 2026 01:40:27 GMT",
      "summary": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration",
      "source": "Financial Times",
      "zh": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher"
-    },
-    {
-     "title": "特斯拉FSD入华迈出实质性一步 智驾产业迎鲇鱼时刻？(附股)",
-     "link": "https://finance.eastmoney.com/news/11822,202612073948708341.html",
-     "pubDate": "Mon, 07 Dec 2026 09:39:46 +0800",
-     "summary": "特斯拉 辅助驾驶功能正式向中国车主分批推送， 智能驾驶 正迎来政策与产业共振。机构认为，FSD入华将形成“ 鲇鱼效应 ”，倒逼本土智驾加速迭代。 特斯拉 辅助驾驶分批推送，多地新政密集加码L3/L4 12月4日晚， 特斯拉 开始向中国大陆符合条件的车辆分批推送“特斯拉辅助驾驶”功能，软件版本对应海外FSD V14（有车主界面显示版本为V14.3.8），首批覆盖搭载AI4硬件的Model 3、Model Y、Model S、Model X四个车系约10款车型，套件一次性买断价格为 6.4万元 ，预计2-6周完成开通准备。 据悉，该功能按GB/T 40429-2021《 汽车 驾驶自动化分级》属L",
-     "source": "东方财富资讯",
-     "zh": "特斯拉FSD入华迈出实质性一步 智驾产业迎鲇鱼时刻？(附股)"
     },
     {
      "title": "从治水共主到礼治分封：中华文明动力结构的γ编码层",
@@ -2353,38 +2345,6 @@
      "zh": "比特币“量子崩盘”、黄金的机会来了？高盛、瑞银齐声看多：想卖金的都已卖完"
     },
     {
-     "title": "12月7日集合竞价：华映科技、格尔软件4连板",
-     "link": "https://stock.eastmoney.com/news/11752,202612073948701365.html",
-     "pubDate": "Mon, 07 Dec 2026 09:26:10 +0800",
-     "summary": "12月7日，三大指数集体低开，上证指数低开0.35%，深证成指低开0.9%，创业板指低开1.28%。板块方面， 白银 领涨， 兴业银锡 涨4.83%， 贵金属 、 黄金 等开盘涨幅居前。 个股方面，5股竞价涨停，其中 华映科技 4连板、 格尔软件 4连板、 中电鑫龙 2连板、 华立股份 2连板、 四通股份 2连板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任",
-     "source": "东方财富资讯",
-     "zh": "12月7日集合竞价：华映科技、格尔软件4连板"
-    },
-    {
-     "title": "什么信号？德银一口气下调八家半导体股目标价 光刻机龙头在列",
-     "link": "https://finance.eastmoney.com/news/1355,202612073948696110.html",
-     "pubDate": "Mon, 07 Dec 2026 09:15:25 +0800",
-     "summary": "德意志银行 日前 下调了八只欧洲芯片及芯片设备股的目标价，包括荷兰 光刻机 龙头 阿斯麦 （ASML），最高下调幅度达24% 。 该行认为，随着市场对 人工智能 的担忧加剧，该行业在经历一年的过热后，正走向“ 消化期 ”。 该行将 阿斯麦 目标价从2150欧元下调至1750欧元，下调幅度超18%。 其他遭德银下调目标价的股票包括：荷兰 半导体 沉积设备厂商 ASM International （从1100欧元降至900欧元，下调幅度为约18%）；荷兰 先进封装 设备厂商 BE Semiconductor （从220欧元降至180欧元，下调幅度为约18%）；奥地利高端IC载板厂商 AT&S （从",
-     "source": "东方财富资讯",
-     "zh": "什么信号？德银一口气下调八家半导体股目标价 光刻机龙头在列"
-    },
-    {
-     "title": "政策底已明确 情绪与资金如何回应？关注两场重要会议",
-     "link": "https://stock.eastmoney.com/news/11215,202612073948697044.html",
-     "pubDate": "Mon, 07 Dec 2026 09:12:00 +0800",
-     "summary": "11 月下旬以来，稳市政策密集落地，市场在缩量调整之后出现反弹，12月是否延续成为市场关注重点。 券商12月策略观点普遍认为 政策底已经确立 ，情绪与资金面正在修复，跨年行情的条件初步具备，分歧则集中在幅度与节奏。配置上，科技成长成为共识，红利资产未被放弃，选股标准从股息率转向分红可持续性；时间点上，12月的验证窗口也相对明确，年底政治局会议与中央经济工作会议定调，月内美联储议息会议确认利率路径。 政策底已明确，情绪与资金如何回应？ 机构普遍认为，11月27日国常会对稳定资本市场的表态已经确立了政策底，情绪与资金能否跟上，才是反弹能否延续的关键。 中信建投 用情绪指数刻画了这轮反转。研报分析显",
-     "source": "东方财富资讯",
-     "zh": "政策底已明确 情绪与资金如何回应？关注两场重要会议"
-    },
-    {
-     "title": "刚刚全线拉升！两大消息引爆！比特币、黄金、白银上涨",
-     "link": "https://futures.eastmoney.com/news/11233,202612073948690164.html",
-     "pubDate": "Mon, 07 Dec 2026 08:57:00 +0800",
-     "summary": "资产价格集体异动！ 北京时间7日上午，加密货币市场大幅反弹，截至发稿， 比特币24小时内上涨7.66% ，价格报4.65万美元；以太坊、SolanaBNB涨幅均涨超7%，HYPE涨超5%，XRP涨超4%。 金银价格也出现拉升， 现货 黄金 涨0.63%，现货 白银 涨近2% 。 市场分析人士指出，以下两大消息对风险资产构成提振： 一是， 美国国家安全局考虑限制AI辅助的密码学研究 。据外媒援引知情人士报道，美国国家安全局（NSA）正在考虑对 人工智能 企业开展的密码学研究实施一系列广泛限制。该机构考虑的措施包括：要求从事敏感研究的人员取得美国政府安全许可，对利用AI破解密码的重大研究成果实施强",
-     "source": "东方财富资讯",
-     "zh": "刚刚全线拉升！两大消息引爆！比特币、黄金、白银上涨"
-    },
-    {
      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
      "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
@@ -2401,14 +2361,6 @@
      "zh": "美股23小时交易，对A股影响几何？"
     },
     {
-     "title": "十大券商看后市｜A股仍在反弹周期中 行情或以结构性为主",
-     "link": "https://stock.eastmoney.com/news/11215,202612073948683178.html",
-     "pubDate": "Mon, 07 Dec 2026 08:42:32 +0800",
-     "summary": "上周，A股先扬后稳。随着重要会议临近，反弹能否延续？ 澎湃新闻收集了10家券商的观点，大部分券商认为，当前A股 政策底基本明朗 ，国内政策对于市场整体表态积极，因此市场下行风险相对有限，主要指数的走势仍在 反弹周期 之中。但由于海外扰动仍在，因此市场整体或将以 震荡蓄势 为主。 中信建投 证券表示，国常会强化稳市机制，政策底基本明朗，叠加年底重要经济会议临近，相关表述有望对市场形成支撑。但海外流动性及AI产业不确定性仍存， 行情或以结构性为主 。 “‘国家队’稳市机制已在此前国常会层面得到确认，资本市场投融资 综合 改革有望持续深化，政策预期对下方空间形成有效支撑。但反弹持续性仍受外部变量扰动",
-     "source": "东方财富资讯",
-     "zh": "十大券商看后市｜A股仍在反弹周期中 行情或以结构性为主"
-    },
-    {
      "title": "艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治",
      "link": "https://wallstreetcn.com/articles/3787464",
      "pubDate": "Mon, 07 Dec 2026 08:38:30 +0800",
@@ -2423,14 +2375,6 @@
      "summary": "美国国家安全局（NSA）正考虑对人工智能企业开展密码学研究施加全面限制，涉及安全许可、成果预审等多项要求。 12月7日，据路透社援引两名知情人士报道，此前谷歌、OpenAI和Anthropic已应NSA要求暂停相关研究。若相关规则落地，将是美国自上世纪90年代以来对密码技术最严格的管控。 知情人士称，NSA拟议的规则包括： 要求从事敏感密码学研究的AI行业人员取得美国政府签发的安全许可；限制商业AI用户发现加密算法弱点的能力；AI辅助破译工作若取得重大发现，NSA有权先行审阅。 谷歌、OpenAI和Anthropic已暂停AI驱动的密码学研究。 实际上，据知情人士，谷歌的相关研究在11月基本停",
      "source": "华尔街见闻",
      "zh": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作"
-    },
-    {
-     "title": "纵火者来卖灭火器！银行业怒斥AI巨头",
-     "link": "https://wallstreetcn.com/articles/3787462",
-     "pubDate": "Mon, 07 Dec 2026 08:24:06 +0800",
-     "summary": "摩根大通CEO戴蒙（Jamie Dimon）把当下银行业的处境比作“从纵火犯手里买灭火器”。 据英国《金融时报》12月6日报道，知情人士透露，Dimon在上月一次活动上作出上述表态，而就在几天前，摩根大通刚发生一起影响消费者业务的重大系统故障。另有两家大型银行的高管私下表示，他们同样对为修补AI暴露出的漏洞而向前沿模型厂商付费感到不满。 据报道，这已形成一种模式： AI先制造问题，科技公司再以收费方式提供解决方案。 一位资深银行顾问形容，银行高管们的情绪 “用恼火来形容都算轻的” 。 事态在上周进一步升温。 美国国家安全局（NSA）表示，科技公司披露的新发现对加密系统构成“重大威胁”。 银行业",
-     "source": "华尔街见闻",
-     "zh": "纵火者来卖灭火器！银行业怒斥AI巨头"
     },
     {
      "title": "DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny",
@@ -2457,6 +2401,14 @@
      "zh": "Rising NFL costs test fans’ loyalty and spending limits"
     },
     {
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
+    },
+    {
      "title": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls",
      "link": "https://seekingalpha.com/news/4679808-lawmakers-press-lutnick-on-nvidia-exports-weigh-tighter-chip-controls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 18:21:55 -0500",
@@ -2465,20 +2417,68 @@
      "zh": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls"
     },
     {
-     "title": "Here are the major earnings before the open Monday",
-     "link": "https://seekingalpha.com/news/4679780-here-are-the-major-earnings-before-the-open-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 18:00:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "以下是周一开盘前的主要财报"
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:15:00 GMT",
+     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+     "source": "MarketWatch",
+     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
     },
     {
-     "title": "Verastem reports tumor responses in early lung cancer trial",
-     "link": "https://seekingalpha.com/news/4679805-verastem-reports-tumor-responses-in-early-lung-cancer-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 17:38:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Verastem reports tumor responses in early lung cancer trial"
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:00:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
+    },
+    {
+     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 22:46:00 GMT",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
+    },
+    {
+     "title": "Israel’s Eisenkot says he can form government",
+     "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+     "pubDate": "Sun, 06 Dec 2026 21:30:14 GMT",
+     "summary": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
+     "source": "Financial Times",
+     "zh": "Israel’s Eisenkot says he can form government"
+    },
+    {
+     "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+     "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+     "pubDate": "Sun, 06 Dec 2026 20:23:06 GMT",
+     "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+     "source": "CNBC",
+     "zh": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
+    },
+    {
+     "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+     "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 18:41:00 GMT",
+     "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
+     "source": "MarketWatch",
+     "zh": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine."
+    },
+    {
+     "title": "StanChart suffers digital outage while upgrading security systems",
+     "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+     "pubDate": "Sun, 06 Dec 2026 15:39:40 GMT",
+     "summary": "Bank suspended internet and mobile banking in countries across Asia and Africa",
+     "source": "Financial Times",
+     "zh": "StanChart suffers digital outage while upgrading security systems"
+    },
+    {
+     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+     "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+     "pubDate": "Sun, 06 Dec 2026 14:19:33 GMT",
+     "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+     "source": "CNBC",
+     "zh": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
     }
    ]
   },

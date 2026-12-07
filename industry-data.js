@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 11:31:53",
+ "generated_at": "2026/12/7 11:51:54",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,12 +1746,68 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "A股出现恐慌时刻后，后来都是怎样发展的？",
+     "link": "https://www.huxiu.com/article/4909042.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 11:35:00 +0800",
+     "summary": "恐慌一定带来触底？回头看，每次绝望后市场最终都会走出泥潭。",
+     "source": "虎嗅",
+     "zh": "A股出现恐慌时刻后，后来都是怎样发展的？"
+    },
+    {
+     "title": "Khadas 加推 Mind Pro 迷你主机 Ultra X9 388H + 96GB 配置，3799 美元",
+     "link": "https://www.ithome.com/1/037/907.htm",
+     "pubDate": "Mon, 07 Dec 2026 03:30:17 GMT",
+     "summary": "IT之家 12 月 7 日消息，开源硬件厂商 Khadas 本月初正式推出了 Mind Pro 迷你主机的英特尔酷睿 Ultra X9 处理器 388H + 96GB LPDDR5X-9600 + 2TB M.2 2230 PCIe Gen4 SSD 配置。 该款在本月的 预售价为 3,799 美元 （IT之家注：现汇率约合 25,355 元人民币） ，较此前的英特尔酷睿 Ultra X7 处理器 358H + 64GB LPDDR5X-8533 + 2TB 配置 高出 1,200 美元 （现汇率约合 8,009 元人民币） 。 Khadas Mind Pro 迷你主机三维 146×105×2",
+     "source": "IT之家",
+     "zh": "Khadas 加推 Mind Pro 迷你主机 Ultra X9 388H + 96GB 配置，3799 美元"
+    },
+    {
+     "title": "德国客户要求签数据处理协议，回款却卡了45天，SaaS订阅该先改哪头？",
+     "link": "https://www.baijing.cn/question/639217",
+     "pubDate": "Mon, 07 Dec 2026 03:28:40 +0000",
+     "summary": "我们做B2B SaaS工单系统，欧洲客户主要来自德国和法国，团队12人，月投放预算约3万欧元。上季度德国一家中型制造客户签约前要求我们签数据处理协议并出具子处理者清单，我们照做了，但对方财务以合规审查未完成为由，把首笔年费回款拖了45天；同期法国客户的订阅款走SEPA一般3天到账，对比下来现金流压力很明显。我们试过在合同里加提前开票条款、也换了本地支付服务商，卡在客户法务坚持先完成GDPR数据处理条款审核才放款。这种合规与回款绑定的情况，是该优先把数据处理协议模板标准化，还是先谈付款节点？",
+     "source": "白鲸出海",
+     "zh": "德国客户要求签数据处理协议，回款却卡了45天，SaaS订阅该先改哪头？"
+    },
+    {
+     "title": "地瓜机器人 CEO 王丛：芯片累计出货破 1000 万，明年将发三款“旭日 7”系列芯片",
+     "link": "https://www.ithome.com/1/037/903.htm",
+     "pubDate": "Mon, 07 Dec 2026 03:27:34 GMT",
+     "summary": "IT之家 12 月 7 日消息，据新浪科技报道，在今日的 DDC 2026 地瓜机器人开发者大会上，地瓜机器人 CEO 王丛公布了公司过去一年的业务进展，并披露了新一代芯片产品规划。按照计划，地瓜机器人将于明年上半年推出三款旭日 7 系列芯片，分别面向不同类型的机器人及智能硬件应用，最高算力达到 100 TOPS。 王丛介绍，过去一年地瓜机器人业务规模实现快速增长，芯片累计出货量突破 1000 万颗，覆盖的下游机器人品类超过 100 种，生态开发者数量达到 25 万人以上。与去年同期相比，公司芯片出货量增长 180%，客户数量增长 200%，营收和出货量均实现翻倍以上增长。 王丛透露，目前国内",
+     "source": "IT之家",
+     "zh": "地瓜机器人 CEO 王丛：芯片累计出货破 1000 万，明年将发三款“旭日 7”系列芯片"
+    },
+    {
+     "title": "AI时代的小国命运，形势比想象更严峻",
+     "link": "https://www.huxiu.com/article/4911432.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 11:26:57 +0800",
+     "summary": "本文来自微信公众号： 冰川思享号 ，作者：职场黄皮书 小国在经济、政治上，从来受制于大国。但似乎没有哪一项技术，像AI这样让小国受制得如此彻底。 最近看到一则消息： 南非总统西里尔·拉马福萨：“我们拒绝被甩在后面，也拒绝沦为消费者。我们希望跻身人工智能开发者的行列。”该国正投入570万美元，以与美国和中国竞争。 这条消息来自南非科技媒体及南非政府新闻署的报道。 背景是，拉马福萨总统率领南非代表团结束为期一周的硅谷工作访问后，宣布计划设立一项初始规模为1亿兰特的风险投资基金，重点支持本土AI初创企业，推动南非在快速发展的全球AI产业中占据更重要的位置。 但这1亿兰特（约合570万美元），在人工智",
+     "source": "虎嗅",
+     "zh": "AI时代的小国命运，形势比想象更严峻"
+    },
+    {
+     "title": "B站成为“童站”之后，最流行的事情是互相指责对方“够童”",
+     "link": "https://www.huxiu.com/article/4911422.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 11:25:42 +0800",
+     "summary": "本文来自微信公众号： 3DM游戏网 ，作者：子鲤，题图来自：视觉中国 &ldquo;童&rdquo;，《新华字典》中对这个字最核心的含义解释是&ldquo;小孩子、未成年的&rdquo;，属于标准的中性字。 不过，你可能不知道的是，在古人口中，&ldquo;童&rdquo;很多时候其实是个贬义词，意为&ldquo;愚昧、浅陋&rdquo;。比如出自《易经&middot;观卦》里的&ldquo;童观&rdquo;一词，代表见解幼稚浅薄；出自《国语&middot;晋语四》的&ldquo;童昏&rdquo;一词，被用来指代一个人愚昧无知&hellip;&hellip; 之所以突然提起这茬，其实是因为",
+     "source": "虎嗅",
+     "zh": "B站成为“童站”之后，最流行的事情是互相指责对方“够童”"
+    },
+    {
      "title": "让 AI 给最近 500 年的数万篇数学论文挑错，谷歌 DeepMind 开源 Formal Papers",
      "link": "https://www.ithome.com/1/037/898.htm",
      "pubDate": "Mon, 07 Dec 2026 03:25:11 GMT",
      "summary": "IT之家 12 月 7 日消息，据 X（推特）用户 Binkg 发现， 谷歌已经将自 1500 年到 2026 年的约 2 万 4 千篇数学与计算机科学论文用机器进行了形式化验证 。 Lean 形式化、文档以及逐篇论文说明均由 AI 系统自主生成，这一成果被谷歌在 12 月 2 日到 4 日之间上传到 Github 的 43 个仓库内。 其中 1,109 篇论文被标注为“关键结论证伪” ，即定理表述与原论文之间存在偏差。 这个过程中用到了微软研究院于 2021 年推出的 Lean 4，它既是一个编程语言，也是一个交互式定理证明器：数学家可以将数学定理转化成 C 代码后进行编译，以严格验证这些定",
      "source": "IT之家",
      "zh": "让 AI 给最近 500 年的数万篇数学论文挑错，谷歌 DeepMind 开源 Formal Papers"
+    },
+    {
+     "title": "GTA6大卖，游戏公司还敢冒险吗？",
+     "link": "https://www.huxiu.com/article/4911430.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 11:21:43 +0800",
+     "summary": "本文来自微信公众号： 经济观察网 ，作者：艾凌馨 《侠盗猎车手6》（GTA6）创商业神话背后，是超过八年的开发周期和十亿美元级别的成本估算。当一款游戏的投入达到如此规模，还有多少公司玩得起超级大作？ 等待了13年，《侠盗猎车手6》（GTA6）终于在11月19日正式发售。发行商Take-Two公布的估算显示，游戏首日全球零售销售额达到37.9亿美元，创下了娱乐产业有史以来规模最大的首发纪录。 但这场商业奇迹背后，是超过八年的开发周期和十亿美元级别的成本估算。《GTA6》的成功也让一些业内人士开始担心，超级大作正在成为少数游戏巨头才玩得起的生意。 八年研发靠什么支撑 一款游戏连续开发八年多，需要持",
+     "source": "虎嗅",
+     "zh": "GTA6大卖，游戏公司还敢冒险吗？"
     },
     {
      "title": "“湘财+大智慧”二度合并失败，双方董事长最新表态",
@@ -1794,6 +1850,14 @@ window.INDUSTRY_DATA = {
      "zh": "Slovenia-based Sunrise Robotics, which builds AI-powered robotic work cells to help factories in Europe automate tasks, raised a $40M Series A led by Atomico (John Reynolds/Tech.eu)"
     },
     {
+     "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+     "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+     "pubDate": "Mon, 07 Dec 2026 03:10:45 +0000",
+     "summary": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents Comments URL: https://news.ycombinator.com/item?id=50790538 Points: 19 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Sovereign Agents: The Pathway to Irreversible Loss of Control"
+    },
+    {
      "title": "《守望先锋》游戏宣布联动《猪猪侠》，全新输出英雄哈德逊本周上线",
      "link": "https://www.ithome.com/1/037/882.htm",
      "pubDate": "Mon, 07 Dec 2026 03:09:10 GMT",
@@ -1810,22 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "越南版号下来后，本地化素材的接受度为什么和预期差这么多？"
     },
     {
-     "title": "进一步打通苹果生态：华为鸿蒙 7 系统“130”版本再曝新特性，文件管理新增 iCloud 访问入口",
-     "link": "https://www.ithome.com/1/037/881.htm",
-     "pubDate": "Mon, 07 Dec 2026 03:07:39 GMT",
-     "summary": "IT之家 12 月 7 日消息， 华为鸿蒙 HarmonyOS 7.0.0.130 版本已开启陆续推送 ，首批适配机型覆盖 Mate 80 系列、Pura X Max、MatePad Mini 等。 ▲ IT之家开箱：华为 Mate 80 Pro Max 风驰版图赏 IT之家在实测过程中发现， 新版本进一步打通苹果生态，悄悄在文件管理 App 中新增了 iCloud 访问入口 （入口默认关闭，需要在文件管理 App 的“浏览”板块自行编辑打开）。 开启功能入口后，文件管理 App 会显示 iCloud，点击后会跳转至浏览器访问苹果 iCloud， 首次使用会要求登录苹果 Apple ID 。 ",
-     "source": "IT之家",
-     "zh": "进一步打通苹果生态：华为鸿蒙 7 系统“130”版本再曝新特性，文件管理新增 iCloud 访问入口"
-    },
-    {
-     "title": "高驰 COROS VERTIX 4 智能手表发售：内置冷白光手电筒、10ATM 防水，5499 元（国补后 4999 元）",
-     "link": "https://www.ithome.com/1/037/880.htm",
-     "pubDate": "Mon, 07 Dec 2026 03:06:01 GMT",
-     "summary": "IT之家 12 月 7 日消息，高驰旗下 COROS VERTIX 4 智能手表国行现已在京东发售，该产品主要面向户外探险与运动训练用途，主打手电筒、等高线地图及续航能力，定价 5499 元（标配 1+1 双表带），国补后 4999 元。 京东 高驰 COROS VERTIX 4 旗舰探险 5499 元 直达链接 该手表重量约 60g（不含表带），采用一块 1.47 英寸 466×466 分辨率 LTPO AMOLED 屏（局部峰值亮度 3500nits），匹配蓝宝石盖板。手表面圈、按键、表耳及底壳为 TC4 钛合金材质，目前在售的黑色款还带有 CDLC 耐磨镀层。 该手表 3 点钟方向内置 ",
-     "source": "IT之家",
-     "zh": "高驰 COROS VERTIX 4 智能手表发售：内置冷白光手电筒、10ATM 防水，5499 元（国补后 4999 元）"
-    },
-    {
      "title": "从硅谷到北京，双城智能大迁移，2026 T-EDGE完整时间表来啦",
      "link": "https://www.tmtpost.com/8230863.html",
      "pubDate": "Mon, 07 Dec 2026 11:00:32 +0800",
@@ -1834,28 +1882,12 @@ window.INDUSTRY_DATA = {
      "zh": "从硅谷到北京，双城智能大迁移，2026 T-EDGE完整时间表来啦"
     },
     {
-     "title": "四通股份追光：41亿市值与5.55亿股份",
-     "link": "https://www.huxiu.com/article/4911419.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 10:58:36 +0800",
-     "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清 2026年12月4日，四通股份开盘一字涨停，收盘报12.86元，按当日收盘计算总市值约41.15亿元。前一天，这家潮州陶瓷企业签下三份协议，拟现金收购光通信厂商胜创光电51%股权并剥离亏损业务，标的实控人方平辉则出资5.55亿元受让四通股份16.80%股份。 一字涨停直接推高了公司估值。 公告能看到，四通股份41.15亿元市值已是51%胜创光电股权情景对价的7.41倍，且51%静态并表后上市公司仍处于亏损状态，二级市场眼下定价的是重组预期，而不是已经摆在台面上的资产。 三份协议如何绑定5.55亿与51%股权 2026年12月3日，四通股份同步披露2",
-     "source": "虎嗅",
-     "zh": "四通股份追光：41亿市值与5.55亿股份"
-    },
-    {
-     "title": "一台车赚350万，法拉利凭啥这么赚钱？",
-     "link": "https://www.huxiu.com/article/4909945.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 10:54:05 +0800",
-     "summary": "全球车企亏钱的亏钱，裁员的裁员，可有那么一家车企却在逆风carry，大赚特赚。它，就是法拉利。它的营收只有保时捷的五分之一，利润却和后者几乎一样。放眼全球，这种赚钱能力都是独一档的。更夸张的是，法拉利在挣钱这件事上已经断档领先同行很多年，并且几乎不受市场波动的影响。所以，他凭啥呀？",
-     "source": "虎嗅",
-     "zh": "一台车赚350万，法拉利凭啥这么赚钱？"
-    },
-    {
-     "title": "山姆奥特曼最新访谈：作为技术加速派，为什么我现在主张给AI 智力设上限",
-     "link": "https://www.huxiu.com/article/4911417.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 10:49:50 +0800",
-     "summary": "本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《山姆奥特曼最新访谈：作为技术加速派，为什么我现在主张给 AI 智力设上限》 当硅谷最具代表性的技术加速主义者开始讨论“给AI设上限”，往往意味着行业底层已经发生了某种实质性变化。 2026年12月，OpenAI首席执行官山姆·奥特曼做客知名风投机构a16z的播客节目，与a16z联合创始人、《创业维艰》作者本·霍洛维茨及主持人埃里克·托伦伯格进行了一场深度对话。（下文“问”均为两位主持人，涉及投资与管理经验的互动主要由霍洛维茨展开。） 此次访谈的背景颇为微妙。此前几周，OpenAI连续做出几项引人关注的举动：联合七家科",
-     "source": "虎嗅",
-     "zh": "山姆奥特曼最新访谈：作为技术加速派，为什么我现在主张给AI 智力设上限"
+     "title": "Enough with the Implausible 'Alice Huang Might Not Be a Spy' Spin",
+     "link": "https://www.nationalreview.com/corner/enough-with-the-implausible-alice-huang-might-not-be-a-spy-spin",
+     "pubDate": "Mon, 07 Dec 2026 02:59:43 +0000",
+     "summary": "Article URL: https://www.nationalreview.com/corner/enough-with-the-implausible-alice-huang-might-not-be-a-spy-spin Comments URL: https://news.ycombinator.com/item?id=50790478 Points: 20 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "Enough with the Implausible 'Alice Huang Might Not Be a Spy' Spin"
     },
     {
      "title": "俄罗斯海外仓备货周转慢，3人运营团队怎么排期才不压货？",
@@ -1864,14 +1896,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们做汽配类目，主攻俄罗斯和哈萨克斯坦，去年在莫斯科租了第三方海外仓，团队一共3个人，一个管采购一个管 listing 一个管客服，没有专职计划员。现在的问题是备货节奏完全靠拍脑袋：热销的滤清器断货两周，滞销的保险杠库存周转180天以上，仓租和资金占用一起涨。试过用 Excel 拉三个月销量做安全库存，但俄语区需求波动大，加上哈萨克斯坦清关时效不稳定，算出来的补货点基本失效。现在卡在没人手天天盯库存和物流节点，想请教有同类小团队经验的同行，你们是按什么判断标准定补货周期和 SKU 取舍的？",
      "source": "白鲸出海",
      "zh": "俄罗斯海外仓备货周转慢，3人运营团队怎么排期才不压货？"
-    },
-    {
-     "title": "特斯拉FSD要取消买断？别急，一时半会儿砍不了",
-     "link": "https://www.huxiu.com/article/4911416.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 10:47:25 +0800",
-     "summary": "本文来自微信公众号： 超电实验室 ，作者：在洲 要不要花6.4万买断FSD？ 这恐怕是特斯拉车主最近纠结的问题，FSD入华确实激动人心，但这笔钱不是小数目。而且最迷的是，海外传来消息，特斯拉打算彻底取消买断选项，以后只留月付订阅。 巧的是李斌早前也说过类似的话，他称高阶智驾本质是持续迭代的服务，不是一锤子买卖的硬件配置，订阅制才更适配它的属性。 一边是国内刚上线买断制热火朝天，一边是海外激进转型，一进一退的反差，把很多人给整糊涂了。 其实答案没那么复杂，无论是从行业，还是生意账上来看，短期一两年内，特斯拉不大可能在中国砍掉FSD买断，但拉长到三五年看，慢慢往订阅制倾斜是必然趋势。 01 短期取",
-     "source": "虎嗅",
-     "zh": "特斯拉FSD要取消买断？别急，一时半会儿砍不了"
     },
     {
      "title": "OpenAI claims to have refuted the smooth 4D Poincaré conjecture, a longstanding topology problem; Anthropic&apos;s Levent Alpöge reportedly obtained similar results (Davide Castelvecchi/Nature)",
@@ -1890,10 +1914,18 @@ window.INDUSTRY_DATA = {
      "zh": "北美站广告ACOS从18%涨到34%，两个人怎么排期才能把优化做扎实？"
     },
     {
+     "title": "The Proof in the Code",
+     "link": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+     "pubDate": "Mon, 07 Dec 2026 02:03:46 +0000",
+     "summary": "Article URL: https://www.quantabooks.org/books/the-proof-in-the-code/ Comments URL: https://news.ycombinator.com/item?id=50790124 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The Proof in the Code"
+    },
+    {
      "title": "Anonymous Lean proof of resolution of singularities",
      "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
      "pubDate": "Mon, 07 Dec 2026 01:58:58 +0000",
-     "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 67 # Comments: 21",
+     "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 132 # Comments: 40",
      "source": "Hacker News",
      "zh": "Anonymous Lean proof of resolution of singularities"
     },
@@ -1938,14 +1970,6 @@ window.INDUSTRY_DATA = {
      "zh": "日本短剧App投放跑量后，充值回款周期多少天算正常？"
     },
     {
-     "title": "北美独立站 Shopify 转化率卡在 0.9%，三人团队该先动哪一环？",
-     "link": "https://www.baijing.cn/question/639211",
-     "pubDate": "Mon, 07 Dec 2026 00:57:53 +0000",
-     "summary": "我们做户外露营配件，北美独立站用 Shopify，刚起量三个月，月 GMV 大概 4 万美元。团队只有三个人，一个投 Facebook 和 Google，一个管客服和邮件，我自己兼选品和站点运营，基本没有专门的前端和 CRO 人力。现在加购率 6% 左右，但结账转化只有 0.9%，落地页到加购的流失也偏高。已经试过换主图、加信任徽章、把运费门槛写进顶部公告，效果都不明显。排期上两周内只能腾出一个人做优化，是先改结账流程还是先重做落地页？判断优先级该看哪几个数？",
-     "source": "白鲸出海",
-     "zh": "北美独立站 Shopify 转化率卡在 0.9%，三人团队该先动哪一环？"
-    },
-    {
      "title": "Filing: China&apos;s Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg)",
      "link": "https://www.techmeme.com/261206/p15#a261206p15",
      "pubDate": "Sun, 06 Dec 2026 19:55:02 -0500",
@@ -1960,30 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "后量子密码迁移与AI密码审计升温：OpenAI、Anthropic提前迁移，NSA设定2027/2030节点；Claude黎曼猜想证明引发署名争议；谷歌Antigravity周活破500万，OpenAI年化营收500亿美元增长停滞；英伟达GPU租赁分层与出口限制、特斯拉220万辆召回裁决重塑算力与监管；银行AI集中度风险、Odyssey世界模型与Python开发栈。",
      "source": "钛媒体",
      "zh": "Edge AI Daily 早报（12月7日）"
-    },
-    {
-     "title": "Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent (Sarah N. Lynch/CBS News)",
-     "link": "https://www.techmeme.com/261206/p14#a261206p14",
-     "pubDate": "Sun, 06 Dec 2026 18:55:00 -0500",
-     "summary": "Sarah N. Lynch / CBS News : Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent &nbsp; &mdash;&nbsp; Alice Huang, the former Megaspeed executive who became the focus of a national security contr",
-     "source": "Techmeme",
-     "zh": "Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent (Sarah N. Lynch/CBS News)"
-    },
-    {
-     "title": "\"ARR\" Stands for \"Fraud\"",
-     "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
-     "pubDate": "Sun, 06 Dec 2026 23:45:32 +0000",
-     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 92 # Comments: 41",
-     "source": "Hacker News",
-     "zh": "\"ARR\" Stands for \"Fraud\""
-    },
-    {
-     "title": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询",
-     "link": "https://www.tmtpost.com/8230842.html",
-     "pubDate": "Mon, 07 Dec 2026 07:20:00 +0800",
-     "summary": "今起恒生科技指数迎大调整，恒生科技指数成分股扩容至50只；微短剧强监管落地，红果清理“重生”“甜宠”“穿越”等分类标签；美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪；Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年；多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶；国内首个聚焦共享充电宝服务领域的湾区标准落地；摩尔线程：面向大模型训练的20000卡全功能GPU产品交付；“算力金属”爆发，铟价格大涨350%",
-     "source": "钛媒体",
-     "zh": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询"
     }
    ]
   },
@@ -1993,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "LaunchOS：原生的启动台，给念旧的你",
+     "link": "https://sspai.com/post/103701",
+     "pubDate": "Mon, 07 Dec 2026 10:32:45 +0800",
+     "summary": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文",
+     "source": "少数派",
+     "zh": "LaunchOS：原生的启动台，给念旧的你"
+    },
     {
      "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
      "link": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sony's high-res camera expanded its capabilities without compromising its existing strengths",
      "source": "DPReview",
      "zh": "2026 DPReview Awards: Sony a7R VI earns Honorable Mention for Best Enthusiast / High-end Camera"
-    },
-    {
-     "title": "This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested",
-     "link": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
-     "pubDate": "Sat, 05 Dec 2026 12:00:13 +0000",
-     "summary": "The AULUMU Aramid Fiber case uses simple thermodynamics to keep Fold 8 cooler.",
-     "source": "Android Authority",
-     "zh": "This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested"
     }
    ]
   },
@@ -2241,6 +2241,62 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "中国银河证券章俊：稳市场与深化改革要协同发力",
+     "link": "https://finance.eastmoney.com/news/1370,202612073948778682.html",
+     "pubDate": "Mon, 07 Dec 2026 11:40:51 +0800",
+     "summary": "（文章来源：中国证券报）",
+     "source": "东方财富股票",
+     "zh": "中国银河证券章俊：稳市场与深化改革要协同发力"
+    },
+    {
+     "title": "美国安全局据悉将限制AI密码学 比特币周一反弹至47000美元",
+     "link": "https://finance.eastmoney.com/news/1352,202612073948778316.html",
+     "pubDate": "Mon, 07 Dec 2026 11:39:23 +0800",
+     "summary": "财联社12月7日讯 OpenAI和 Anthropic 在上周六发布了一份罕见的联合声明，称 人工智能 可能攻击传统互联网密码学中的数字弱点，这进一步加剧了市场对加密资产和技术的担忧。 比特币在上周六一度下挫至 41200美元 附近，过去24小时内跌幅超过20%。但该资产在周一出现反弹，目前价格回升至近 47000美元 左右，日内上涨1.27%。 分析师表示，加密货币在上周跌至有史以来最严重的超卖水平后，有望出现短期反弹，但波动性以及 人工智能 驱动的加密风险带来的阴影可能会抑制其涨幅，使其难以反弹至6万美元。 交易公司Miller Tabak + Co.首席市场策略师Matthew Male",
+     "source": "东方财富股票",
+     "zh": "美国安全局据悉将限制AI密码学 比特币周一反弹至47000美元"
+    },
+    {
+     "title": "A股午评：创业板指跌1.53%，贵金属、旅游及酒店板块涨幅居前",
+     "link": "https://finance.eastmoney.com/news/11134,202612073948778590.html",
+     "pubDate": "Mon, 07 Dec 2026 11:38:03 +0800",
+     "summary": "12月7日，A股三大指数早盘集体下跌，截至午盘，上证指数跌0.46%，深证成指跌0.52%， 创业板指跌1.53% ，北证50指数跌2.66%，科创50指数跌0.62%。全市场成交额较9696亿元，上日缩量3399亿元，全市场 超3600只股下跌 。 板块题材上， 贵金属 、旅游及 酒店 、 造纸 、零售、 乳业 板块涨幅居前； 光刻机 、 民爆概念 、元素、CPO、 量子科技 板块跌幅居前。 盘面上， 贵金属 板块高开高走， 株冶集团 接近涨停， 晓程科技 、 赤峰黄金 、 招金黄金 、 山金国际 涨幅居前。 及 酒店 板块低开高走， 西安饮食 涨停， 峨眉山A 、 三峡旅游 、 九华旅游 ",
+     "source": "东方财富股票",
+     "zh": "A股午评：创业板指跌1.53%，贵金属、旅游及酒店板块涨幅居前"
+    },
+    {
+     "title": "ABB机器人中国创新大赛决赛将于12月17日在珠海举行",
+     "link": "https://finance.eastmoney.com/news/1355,202612073948774965.html",
+     "pubDate": "Mon, 07 Dec 2026 11:32:06 +0800",
+     "summary": "界面新闻从ABB 机器人 中国获悉，2026 ABB 机器人 中国创新大赛决赛将于12月17日在珠海举行。大赛面向C轮及以前的创新企业，征集适配动态工业环境的解决方案。8支团队从112个申报项目中晋级，优胜项目将获3万美元联合开发专项奖金。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "ABB机器人中国创新大赛决赛将于12月17日在珠海举行"
+    },
+    {
+     "title": "刚刚，直线拉升！美军，突然发动打击！乌军总司令：已制定俄境内纵深打击目标清单！",
+     "link": "https://finance.eastmoney.com/news/11233,202612073948777279.html",
+     "pubDate": "Mon, 07 Dec 2026 11:30:54 +0800",
+     "summary": "刚刚，国际油价直线拉升！ 消息面上，据新华社报道，美军中央司令部6日在社交媒体发文说，美军当天在阿曼湾对一艘“试图突破美海军封锁”的商用油轮发动打击，使其丧失航行能力。 帖文说，这艘油轮悬挂安哥拉国旗，“屡次无视美军指令”。一架美军战机随后使用精确制导武器对其发动打击，使其丧失航行能力。目前暂无船员受伤报告。 俄乌局势方面，据新华社报道，乌克兰武装部队总司令德拉帕特6日接受媒体采访时称，乌武装部队总参谋部和特勤部门已制定了一份包含俄本土123个关键设施和约500处其他设施的纵深打击清单，摧毁上述设施将大幅减少俄财政收入，并降低武器生产速度。 据乌克兰国际文传电讯社报道，德拉帕特当天向媒体表示，",
+     "source": "东方财富股票",
+     "zh": "刚刚，直线拉升！美军，突然发动打击！乌军总司令：已制定俄境内纵深打击目标清单！"
+    },
+    {
+     "title": "创业板指下跌1.53% 两市半日缩量超3300亿 化妆品、贵金属走强",
+     "link": "https://finance.eastmoney.com/news/1345,202612073948774794.html",
+     "pubDate": "Mon, 07 Dec 2026 11:30:01 +0800",
+     "summary": "A股三大指数缩量下跌，创业板指跌逾1.5%。盘面上， 化妆品 、 贵金属 、 酒店餐饮 、非 白酒 、 美容护理 、 调味品概念 涨幅居前， 光刻机 、 民爆概念 、 航天航空 、 地面兵装、 3D摄像头 、 元件 表现不佳，领跌市场。 截至午间收盘，沪指下跌0.46%，报3601.98点；深成指下跌0.52%，报10644.95点；创业板指下跌1.53%，报2318.08点；科创50指数下跌0.62%，报1352.65点；北证50指数下跌2.66%，报807.04点。全市场上涨个股有1746家，下跌个股有3666家，50只股涨停。两市半日合计成交9628亿。 今日要闻 政策底已明确 情绪与资",
+     "source": "东方财富股票",
+     "zh": "创业板指下跌1.53% 两市半日缩量超3300亿 化妆品、贵金属走强"
+    },
+    {
+     "title": "农业农村部召开“十五五”渔业高质量发展推进视频会",
+     "link": "http://www.eeo.com.cn/2026/1207/1116080.shtml",
+     "pubDate": "Mon, 07 Dec 2026 11:27:25 +0800",
+     "summary": "会议强调，加快推进水产养殖业转型升级，构建安全规范可持续的近海捕捞业，打造安全规范负责任的远洋渔业，提升渔业资源高水平保护能力，推进渔业科技创新和产业创新融合，建设高效能的渔业信息体系，推动渔业产业向新向优向好发展。",
+     "source": "经济观察网",
+     "zh": "农业农村部召开“十五五”渔业高质量发展推进视频会"
+    },
     {
      "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
      "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
@@ -2258,20 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "袁记食品正式在港交所上市，盘中一度涨4.17%"
     },
     {
-     "title": "2028年是AI拐点？高盛预警标普盈利放缓 增长仍依赖少数科技巨头！",
-     "link": "https://finance.eastmoney.com/news/1344,202612073948764449.html",
-     "pubDate": "Mon, 07 Dec 2026 11:10:13 +0800",
-     "summary": "高盛 预计，随着 人工智能 （AI）投资带来的增长势头减弱以及 半导体 利润率收窄， 标准普尔 500指数的盈利增长将在2028年放缓至11%。 高盛 策略师Ben Snider及其同事在最新报告中发布预测称，2028年每股收益为460美元，低于市场普遍预期的499美元。该行预计，2027年盈利增长18%，2026年增长约30%。上述测算均剔除了大型科技企业股权投资带来的会计扰动。 这些预测假设 人工智能 支出将继续支撑企业盈利，尽管其贡献会逐渐减弱。 高盛 策略师们表示，支出下降或芯片制造商利润率大幅下滑都可能导致更大的亏损。 2028年是拐点？ 据高盛称， 人工智能 投资约占标普500指数",
-     "source": "东方财富资讯",
-     "zh": "2028年是AI拐点？高盛预警标普盈利放缓 增长仍依赖少数科技巨头！"
-    },
-    {
-     "title": "一则消息引爆！脑机接口多股涨停 融资客提前押注这些票(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612073948763453.html",
-     "pubDate": "Mon, 07 Dec 2026 11:08:31 +0800",
-     "summary": "12月7日早盘， 脑机接口 概念逆势走强 ， 岩山科技 3分钟直线封板， 澳洋健康 、 麒盛科技 、 创新医疗 均强势涨停， 爱朋医疗 、 翔宇医疗 、 三博脑科 、 星网锐捷 等多股跟涨。 消息面上， 国家级 脑机接口 数据中心 启动筹建 ，近期海内外临床亦接连取得突破。有机构指出， 脑机接口 正迎来从实验室到临床的关键跃迁，商业化落地进程有望进一步提速。 国家级脑机数据底座落子上海 12月5日，在浦江创新论坛2026脑机接口大会开幕式上，国家级脑机接口 数据中心 正式启动筹建。 该 数据中心 由临港实验室牵头建设，是我国脑机接口领域首个国家级公益性数据核心基础设施，将依托高性能算力底座、自",
-     "source": "东方财富资讯",
-     "zh": "一则消息引爆！脑机接口多股涨停 融资客提前押注这些票(名单)"
+     "title": "Wall Street begins 23-hour trading",
+     "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+     "pubDate": "Mon, 07 Dec 2026 03:09:20 GMT",
+     "summary": "Start of US stock exchange activity moves up to Asia morning",
+     "source": "Financial Times",
+     "zh": "Wall Street begins 23-hour trading"
     },
     {
      "title": "大摩：M4比M3提价60%但仍有竞争力，维持增持MiniMax、目标价300港元",
@@ -2288,14 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国司法部长Todd Blanche当地时间12月6日表示， 司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。 这是美国司法部方面首次就这一问题作出明确表态，此前相关说法主要来自特朗普、副总统万斯以及国会听证场合。 据彭博7日报道，Blanche是在ABC《This Week》节目中作出上述表述的。他同时表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，英伟达一直在配合相关调查。 Blanche对英伟达的评价偏正面。他说：“我们视他们为合作伙伴。他们是一家良好的企业公民，到今天为止仍然如此。”他补充称：“我无法预测未来，但至少到今天为止是这样。” 针对特朗普此前表示司法部",
      "source": "华尔街见闻",
      "zh": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
-    },
-    {
-     "title": "旅游强国建设规划引关注！旅游酒店板块蓄势 机构预测这3股明年净利接近翻倍(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612073948759848.html",
-     "pubDate": "Mon, 07 Dec 2026 10:59:12 +0800",
-     "summary": "人民日报刊发报道解码\"十五五\"旅游专项规划，到2030年国内居民出游人次将达83亿。政策东风之下， 旅游酒店 板块明年的业绩增长路径逐渐清晰。 \"十五五\"规划：2030年国内居民出游83亿人次、总花费7.7万亿元 12月7日，人民日报刊发报道《到2030年国内居民出游人次将达 83亿 让旅游更舒心更自在（解码\"十五五\"专项规划）》。报道指出，\"十五五\"规划纲要提出\"推进旅游强国建设\"，这是\"旅游强国建设\"首次写入国家五年规划。文化和旅游部印发的《旅游强国建设\"十五五\"规划》明确，到2030年国内居民出游人次达到 83亿 ，国内出游总花费达到 7.7万亿元 。 《规划》着眼建设现代化产业体系，坚",
-     "source": "东方财富资讯",
-     "zh": "旅游强国建设规划引关注！旅游酒店板块蓄势 机构预测这3股明年净利接近翻倍(名单)"
     },
     {
      "title": "知名科技投资者Gavin Baker称“许多公司出价高于11月还租不到”，马斯克“大集群算力价格高的令人咋舌”",
@@ -2354,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "最高法发布司法服务黄河流域生态保护和高质量发展典型案例"
     },
     {
-     "title": "网安威胁正烧向银行？渣打升级防护引发大规模服务中断",
-     "link": "https://bank.eastmoney.com/news/1174,202612073948753242.html",
-     "pubDate": "Mon, 07 Dec 2026 10:38:00 +0800",
-     "summary": "渣打 银行 上周末突然采取措施加强安全防护，导致其在多个市场的数字 银行 服务暂停，并造成亚洲和非洲各地的客户无法使用相关服务。 “作为预防措施，我们在实施额外安全措施期间，已暂时暂停了多个市场的网上 银行 和手机银行服务，”该银行一位发言人周日表示。“我们已开始以循序渐进且协调一致的方式逐步恢复服务，并对给客户带来的不便表示歉意。” 该发言人未详细说明实施新安全限制的具体原因，也未透露受影响的市场数量。新加坡金融监管机构则表示，该行在实施新的 网络安全 措施后暂停了部分服务。 据悉，该行在中国香港、印度、巴基斯坦、新加坡、肯尼亚、尼日利亚和博茨瓦纳等市场的网站早前发布了关于数字服务维护的通知",
-     "source": "东方财富资讯",
-     "zh": "网安威胁正烧向银行？渣打升级防护引发大规模服务中断"
-    },
-    {
      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
      "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
      "pubDate": "Mon, 07 Dec 2026 02:37:00 GMT",
@@ -2370,36 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip"
     },
     {
-     "title": "张朝阳谈AI短剧：就是电子榨菜 看多了也有点烦",
-     "link": "https://finance.eastmoney.com/news/1373,202612073948749548.html",
-     "pubDate": "Mon, 07 Dec 2026 10:36:36 +0800",
-     "summary": "在2026 搜狐 视频关注流国风盛典上， 搜狐 创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了AI短剧对真人影视剧的冲击。他表示，AI短剧火爆和参与的人数有关系，AI降低了制作门槛，平台可以从十几万人里面选出有创意、有故事的剧，几十万人里的聪明人肯定比几百人里的聪明人要多。 张朝阳表示，AI短剧制作是更大范围的市场选择，特别能够抓住人的爽点。“就是多巴胺、 电子 榨菜，看多了也有点烦。” （文章来源：界面新闻）",
-     "source": "东方财富资讯",
-     "zh": "张朝阳谈AI短剧：就是电子榨菜 看多了也有点烦"
-    },
-    {
      "title": "Bitcoin security fears spur push for cryptographic overhaul",
      "link": "https://seekingalpha.com/news/4679813-bitcoin-security-fears-spur-push-for-cryptographic-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 21:31:34 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Bitcoin security fears spur push for cryptographic overhaul"
-    },
-    {
-     "title": "忧心英伟达主导地位削弱 SK海力士和台积电拟降低对其依赖",
-     "link": "https://stock.eastmoney.com/news/11231,202612073948747777.html",
-     "pubDate": "Mon, 07 Dec 2026 10:26:00 +0800",
-     "summary": "英伟达 的治理问题已经成为 半导体 行业的一块“心病”，面对越来越大的政治压力，一些芯片制造商正在寻求 降低对 英伟达 的依赖 ，比如 台积电 和 SK海力士 。 其中， SK海力士 是业内最大的HBM供应商。HBM是 英伟达 GPU的关键组件，据文件和业内估算， SK海力士 今年第三季度总收入的 15% 来自于英伟达的订单。 里昂证券北亚 半导体 研究主管Sanjeev Rana进一步指出，如果仅计算HBM部门收入，英伟达订单贡献额可能高达 70% 。 台积电 则是英伟达芯片的主要制造商，业内估计，去年英伟达订单占到 台积电 总收入的约 19% 。不过相比SK海力士，台积电拥有 先进封装 技",
-     "source": "东方财富资讯",
-     "zh": "忧心英伟达主导地位削弱 SK海力士和台积电拟降低对其依赖"
-    },
-    {
-     "title": "GTA6大卖，游戏公司还敢冒险吗？",
-     "link": "http://www.eeo.com.cn/2026/1207/1116020.shtml",
-     "pubDate": "Mon, 07 Dec 2026 10:25:51 +0800",
-     "summary": "《侠盗猎车手6》（GTA6）创商业神话背后，是超过八年的开发周期和十亿美元级别的成本估算。当一款游戏的投入达到如此规模，还有多少公司玩得起超级大作？",
-     "source": "经济观察网",
-     "zh": "GTA6大卖，游戏公司还敢冒险吗？"
     },
     {
      "title": "Taiwan shares slide as Nvidia shipment review deepens AI concerns",
@@ -2416,30 +2424,6 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
      "source": "CNBC",
      "zh": "Musk says SpaceX shares could reach Trump Accounts within a week"
-    },
-    {
-     "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
-     "link": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
-     "pubDate": "Mon, 07 Dec 2026 01:40:27 GMT",
-     "summary": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration",
-     "source": "Financial Times",
-     "zh": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher"
-    },
-    {
-     "title": "从治水共主到礼治分封：中华文明动力结构的γ编码层",
-     "link": "http://www.eeo.com.cn/2026/1207/1115990.shtml",
-     "pubDate": "Mon, 07 Dec 2026 09:39:03 +0800",
-     "summary": "本文系“中华文明的αβγδ动力结构解码”系列之二。治水催生跨氏族协作，α（生产要素组合动力）强启动；早期行政带宽不足，β（资源配置动力）借助血缘—服制代偿，形成松散共主耦合。周代分封并非否定原始编码，而是以礼乐搭建γ（创新网络动力）编码层，依靠礼制固化血缘秩序，使δ（耦合动力）达成“隔水舱式大一统”低穿透稳态。铁器牛耕改变α，分封体制僵化，礼乐秩序瓦解，孕育官僚律令体系，δ在战国陷入内爆。秦完成δ再编码：小农经济支撑α，郡县体系打通β基层通道，文书行政弱化血缘γ链接，构建皇帝—官僚—齐民高穿透耦合。周代是",
-     "source": "经济观察网",
-     "zh": "从治水共主到礼治分封：中华文明动力结构的γ编码层"
-    },
-    {
-     "title": "那些从不检查作业的妈妈，养出的孩子怎么样了？",
-     "link": "http://www.eeo.com.cn/2026/1207/1103812.shtml",
-     "pubDate": "Mon, 07 Dec 2026 09:30:01 +0800",
-     "summary": "每一个娃，不同的栓法，唯一不变就是，他们自己走过的每一个坑，都算数，父母不要试图用自己的能力帮绕坑。",
-     "source": "经济观察网",
-     "zh": "那些从不检查作业的妈妈，养出的孩子怎么样了？"
     },
     {
      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
@@ -2480,6 +2464,22 @@ window.INDUSTRY_DATA = {
      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
      "source": "MarketWatch",
      "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
+    },
+    {
+     "title": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls",
+     "link": "https://seekingalpha.com/news/4679808-lawmakers-press-lutnick-on-nvidia-exports-weigh-tighter-chip-controls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 06 Dec 2026 18:21:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls"
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:15:00 GMT",
+     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+     "source": "MarketWatch",
+     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
     }
    ]
   },

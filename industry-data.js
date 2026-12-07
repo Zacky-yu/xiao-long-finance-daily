@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 05:48:44",
+ "generated_at": "2026/12/8 05:52:16",
  "recent_days": 7,
  "industries": [
   {
@@ -2242,12 +2242,44 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Namib Minerals gets 180-day Nasdaq extension to regain $1 minimum bid price compliance",
+     "link": "https://seekingalpha.com/news/4680139-namib-minerals-gets-180-day-nasdaq-extension-to-regain-1-minimum-bid-price-compliance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:46:56 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Namib Minerals gets 180-day Nasdaq extension to regain $1 minimum bid price compliance"
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 21:45:00 GMT",
+     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+     "source": "MarketWatch",
+     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
+    },
+    {
+     "title": "Next Technology Holding launches $63.25M registered direct offering",
+     "link": "https://seekingalpha.com/news/4680146-next-technology-holding-launches-6325m-registered-direct-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:44:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Next Technology Holding launches $63.25M registered direct offering"
+    },
+    {
      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
      "pubDate": "Mon, 07 Dec 2026 21:44:32 GMT",
      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
      "source": "CNBC",
      "zh": "SpaceX and Tesla terminate merger talks after valuation clash"
+    },
+    {
+     "title": "SDI Group plc Non-GAAP EPS of 3.17p, revenue of £38.7M",
+     "link": "https://seekingalpha.com/news/4680150-sdi-group-plc-non-gaap-eps-of-317p-revenue-of-387m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 16:42:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SDI Group plc Non-GAAP EPS of 3.17p, revenue of £38.7M"
     },
     {
      "title": "Vail Resorts extends Telluride partnership; Oasis urges election of Chapek and Hudson to board",
@@ -2266,6 +2298,14 @@ window.INDUSTRY_DATA = {
      "zh": "Star Group GAAP EPS of -$0.10, revenue of $293.5M"
     },
     {
+     "title": "英伟达总法律顾问泰特：我没有安全许可",
+     "link": "https://stock.eastmoney.com/news/1611,202612083949342971.html",
+     "pubDate": "Tue, 08 Dec 2026 05:39:33 +0800",
+     "summary": "英伟达 总法律顾问泰特：我没有安全许可。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达总法律顾问泰特：我没有安全许可"
+    },
+    {
      "title": "Toll Brothers GAAP EPS of $4.11 misses by $0.74, revenue of $3.55B beats by $40M",
      "link": "https://seekingalpha.com/news/4680147-toll-brothers-gaap-eps-of-4_11-misses-by-0_74-revenue-of-3_55b-beats-by-40m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 16:37:25 -0500",
@@ -2282,28 +2322,36 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript"
     },
     {
-     "title": "Wall Street’s AI trade unwinds with a stable VIX, catalysts defined, says SA Analyst",
-     "link": "https://seekingalpha.com/news/4680145-wall-street-s-ai-trade-unwinds-with-a-stable-vix-catalysts-defined-says-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:36:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Wall Street’s AI trade unwinds with a stable VIX, catalysts defined, says SA Analyst"
+     "title": "胡塞武装称沙特空袭也门多地致6人死亡",
+     "link": "https://finance.eastmoney.com/news/1351,202612083949342819.html",
+     "pubDate": "Tue, 08 Dec 2026 05:35:14 +0800",
+     "summary": "萨那消息：也门胡塞武装控制的马西拉电视台7日报道说，沙特阿拉伯战机当天对也门多地发动空袭，造成至少6人死亡。 报道说，也门首都萨那南部哈达区一处市场当天遭到空袭，造成2名餐馆工作人员死亡，另有多人受伤。空袭还造成附近民宅和商业设施受损。此外，也门西南部塔伊兹省一座海水淡化厂和中部伊卜省的 通信 塔也遭到空袭，造成4死10伤。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "胡塞武装称沙特空袭也门多地致6人死亡"
     },
     {
-     "title": "JPMorgan adds former Speaker of the House Paul Ryan to its board",
-     "link": "https://seekingalpha.com/news/4680134-jpmorgan-adds-former-speaker-of-the-house-paul-ryan-to-its-board?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:34:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "JPMorgan adds former Speaker of the House Paul Ryan to its board"
+     "title": "美国银行建议逢低买入美元 预计美联储将连续加息三次",
+     "link": "https://finance.eastmoney.com/news/1351,202612083949342657.html",
+     "pubDate": "Tue, 08 Dec 2026 05:34:42 +0800",
+     "summary": "美国银行 策略师建议逢低买入美元，因为投资者仍不愿押注这一全球储备货币进一步上涨。该行预计美联储将连续加息三次，并认为美元强势将持续至2027年下半年。该行表示，当美联储结束加息周期、 人工智能 投资放缓以及能源价格下跌时，美元涨势可能逆转。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国银行建议逢低买入美元 预计美联储将连续加息三次"
     },
     {
-     "title": "Purple Biotech prices $3.25M public offering",
-     "link": "https://seekingalpha.com/news/4680137-purple-biotech-prices-3_25m-public-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 16:34:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Purple Biotech prices $3.25M public offering"
+     "title": "Nvidia shares fall 6% after delay to quarterly report",
+     "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+     "pubDate": "Mon, 07 Dec 2026 21:34:36 GMT",
+     "summary": "Chipmaker’s declines put pressure on US tech stocks",
+     "source": "Financial Times",
+     "zh": "Nvidia shares fall 6% after delay to quarterly report"
+    },
+    {
+     "title": "美媒：美军内部讨论如何认定对伊战争胜利的标准",
+     "link": "https://finance.eastmoney.com/news/1351,202612083949342738.html",
+     "pubDate": "Tue, 08 Dec 2026 05:33:32 +0800",
+     "summary": "据CNN报道，美国中央司令部司令布拉德·库珀上将上周要求幕僚研究白宫可能认定的对伊战争“胜利”标准及实现途径。多名美国官员透露，特朗普政府至今未明确结束战争的战略目标，美军近期多次准备恢复大规模军事行动，却又接到暂停命令，导致军事部署陷入战略不确定状态。美国官员表示，经济封锁和制裁尚未迫使伊朗作出实质让步，美国情报评估认为，伊朗领导层相信能够长期承受压力。此外，特朗普政府尚未明确下一步军事战略，恢复空袭可能引发伊朗报复，并冲击地区稳定。近期卡塔尔、阿联酋等国参与的外交斡旋也尚未取得实质进展。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美媒：美军内部讨论如何认定对伊战争胜利的标准"
     },
     {
      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
@@ -2320,6 +2368,22 @@ window.INDUSTRY_DATA = {
      "summary": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
      "source": "MarketWatch",
      "zh": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound"
+    },
+    {
+     "title": "英伟达总法律顾问Teter：黄仁勋和英伟达均未受到刑事调查",
+     "link": "https://stock.eastmoney.com/news/1611,202612083949342558.html",
+     "pubDate": "Tue, 08 Dec 2026 05:25:35 +0800",
+     "summary": "英伟达 总法律顾问Teter：黄仁勋和 英伟达 均未受到刑事调查。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达总法律顾问Teter：黄仁勋和英伟达均未受到刑事调查"
+    },
+    {
+     "title": "英伟达总法律顾问泰特：我和美国商务部长卢特尼克交谈过几次",
+     "link": "https://stock.eastmoney.com/news/1611,202612083949341853.html",
+     "pubDate": "Tue, 08 Dec 2026 05:25:07 +0800",
+     "summary": "英伟达 总法律顾问泰特：我和美国商务部长卢特尼克交谈过几次。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达总法律顾问泰特：我和美国商务部长卢特尼克交谈过几次"
     },
     {
      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
@@ -2344,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
      "source": "MarketWatch",
      "zh": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors"
-    },
-    {
-     "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-     "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 21:11:00 GMT",
-     "summary": "Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.",
-     "source": "MarketWatch",
-     "zh": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors"
     },
     {
      "title": "万斯为游说英伟达董事会复聘黄仁勋辩护：强调对方未受联邦调查",
@@ -2418,68 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "The Fed&apos;s looming interest rate increase is the easy part. What comes next will be harder"
     },
     {
-     "title": "Nvidia shares fall 7% after delay to quarterly report",
-     "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-     "pubDate": "Mon, 07 Dec 2026 19:58:36 GMT",
-     "summary": "Chipmaker’s declines put pressure on US tech stocks",
-     "source": "Financial Times",
-     "zh": "Nvidia shares fall 7% after delay to quarterly report"
-    },
-    {
      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
      "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
      "pubDate": "Mon, 07 Dec 2026 19:41:33 GMT",
      "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.",
      "source": "CNBC",
      "zh": "Vance says Jensen Huang hearing shows Congress should strengthen export controls"
-    },
-    {
-     "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-     "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-     "pubDate": "Mon, 07 Dec 2026 19:34:51 GMT",
-     "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-     "source": "CNBC",
-     "zh": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia"
-    },
-    {
-     "title": "Metro Bank business customers shut out of accounts for several days",
-     "link": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Mon, 07 Dec 2026 18:54:00 GMT",
-     "summary": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
-     "source": "Finextra",
-     "zh": "Metro Bank business customers shut out of accounts for several days"
-    },
-    {
-     "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-     "pubDate": "Mon, 07 Dec 2026 12:58:00 -0500",
-     "summary": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
-     "source": "SEC",
-     "zh": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme"
-    },
-    {
-     "title": "美股开启“23小时”交易时代 机构：初期夜盘流动性偏弱 对中国市场冲击有限",
-     "link": "https://hk.eastmoney.com/news/11362,202612083949322458.html",
-     "pubDate": "Tue, 08 Dec 2026 01:39:29 +0800",
-     "summary": "自北京时间12月7日10时起， 纳斯达克 等5家美国交易所正式启动 每周5天、每天23小时的交易机制 。从首日运行情况来看，美股夜盘平稳开局，包括 苹果 、 微软 、 特斯拉 和 SpaceX 在内的主要大型科技股表现稳定， 英伟达 股价波动相对较大。 对亚洲投资者而言，美股新增交易时段覆盖亚洲主要市场白天时段。部分业内人士认为，美股延长交易对中国市场的实质冲击有限，但可能改变突发事件定价的时间节奏，A股科技成长板块日内波动率或放大，港股定价“颗粒度”将更细。 初期隔夜时段流动性偏弱 当地时间12月6日， 纳斯达克 和纽约证券交易所旗下 电子 交易平台NYSE Arca推出隔夜交易时段，落地2",
-     "source": "东方财富资讯",
-     "zh": "美股开启“23小时”交易时代 机构：初期夜盘流动性偏弱 对中国市场冲击有限"
-    },
-    {
-     "title": "昨日黄金类基金净值纷纷走高",
-     "link": "http://www.eeo.com.cn/2026/1208/1116724.shtml",
-     "pubDate": "Tue, 08 Dec 2026 01:26:21 +0800",
-     "summary": "12月7日，多只黄金主题ETF（交易型开放式指数基金）净值走高，截至收盘，13只产品当日净值增长率均超3%；其中有12只产品成交额超过1亿元，黄金ETF华安成交额为44.37亿元，位居首位。此外，易方达黄金主题C美元和诺安全球黄金A等产品，月内净值增长率也都在2%以上，显示出持有贵金属类资产的基金在该阶段获得了较好的收益。 金价走势方面，12月7日，纽约商品交易所（COMEX）黄金期货2月份合约在3800美元/盎司一线震荡，整...",
-     "source": "经济观察网",
-     "zh": "昨日黄金类基金净值纷纷走高"
-    },
-    {
-     "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-     "pubDate": "Mon, 07 Dec 2026 12:09:00 -0500",
-     "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
-     "source": "SEC",
-     "zh": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors"
     }
    ]
   },
@@ -2489,6 +2489,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+     "link": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
+     "pubDate": "Mon, 07 Dec 2026 16:45:00 -0500",
+     "summary": "Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cognition.",
+     "source": "MIT News",
+     "zh": "Timely, far-reaching theta waves help organize cognition, study shows"
+    },
     {
      "title": "See the first images from NASA’s Roman space telescope",
      "link": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
@@ -2720,14 +2728,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new formulation improves the viability of therapeutic bacteria that could restore balance to the vaginal microbiome, reducing the risk of STIs and preterm birth.",
      "source": "MIT News",
      "zh": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally"
-    },
-    {
-     "title": "How new materials can beat copper for internal chip wiring",
-     "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-     "pubDate": "Wed, 02 Dec 2026 17:05:18 +0000",
-     "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-     "source": "Ars Technica Science",
-     "zh": "How new materials can beat copper for internal chip wiring"
     }
    ]
   }

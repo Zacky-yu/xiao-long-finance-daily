@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 13:12:11",
+ "generated_at": "2026/12/7 13:31:54",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,118 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "航嘉推出高能 G140 屏显桌面充电站：4C+2A+4AC，499 元",
+     "link": "https://www.ithome.com/1/037/944.htm",
+     "pubDate": "Mon, 07 Dec 2026 05:28:25 GMT",
+     "summary": "IT之家 12 月 7 日消息，航嘉现已在京东上架高能 G140 屏显桌面充电站，该产品采用 4C+2A+4AC 设计，定价为 499 元。 京东 航嘉高能 G140 桌面充电站 499 元 直达链接 该机采用深灰配色，正面配备一块 2.26 英寸倾斜式 TFT 彩屏，下方为 4 个 USB-C 接口（2 个 140W 和 2 个 120W）、顶部带有旋钮与两组 AC 插座。背面为两组 AC 插座，侧面为 2 个 USB-A 22.5W 接口，支持 UFCS、QC2.0、PD3.2、PPS、QC5、DCP、Apple 2.4A 等协议。 IT之家附参数：",
+     "source": "IT之家",
+     "zh": "航嘉推出高能 G140 屏显桌面充电站：4C+2A+4AC，499 元"
+    },
+    {
+     "title": "加拿大独立站刚起量，GST/HST注册门槛和平台代扣新规到底怎么算？",
+     "link": "https://www.baijing.cn/question/639223",
+     "pubDate": "Mon, 07 Dec 2026 05:26:11 +0000",
+     "summary": "独立站主站面向加拿大，月流水刚过3万加元，团队5人。去年底开始用Stripe收款，最近收到通知说部分省份要按买家所在地税率收税，同时Shopify后台的税务设置也提示要填GST/HST号。我们目前只注册了BC省的公司，联邦BN号还没申请。试过在CRA官网查小额供应商门槛，但独立站和平台代扣的判定逻辑对不上，卡在到底该先注册联邦税号还是等超过3万再补。想直接问：加拿大独立站卖家在什么节点必须注册GST/HST，平台代扣和自行申报的边界怎么划？",
+     "source": "白鲸出海",
+     "zh": "加拿大独立站刚起量，GST/HST注册门槛和平台代扣新规到底怎么算？"
+    },
+    {
+     "title": "中国商飞：未来 20 年中国客机机队规模将达到 10306 架，中国有望成为全球最大的单一航空运输市场",
+     "link": "https://www.ithome.com/1/037/943.htm",
+     "pubDate": "Mon, 07 Dec 2026 05:22:58 GMT",
+     "summary": "IT之家 12 月 7 日消息，据财联社今日报道，中国商飞发布《中国商飞公司市场预测年报（2026—2045）》（下称《年报》）。 《年报》分析认为， 未来 20 年，中国客机机队规模将达到 10306 架，占全球客机机队 19.9% ；喷气客机机队年均增长率为 4.4%，将有 9706 架喷气客机交付，其中支线客机 756 架、单通道客机 7300 架、双通道客机 1650 架，中国旅客周转量（RPKs）将以每年 5.8% 的速度增长。 《年报》还提到，到 2045 年，预计中国货机机队规模将达到 587 架， 约占全球货机机队的 16.0% ，将有 185 架喷气货机交付。 《年报》认为，",
+     "source": "IT之家",
+     "zh": "中国商飞：未来 20 年中国客机机队规模将达到 10306 架，中国有望成为全球最大的单一航空运输市场"
+    },
+    {
+     "title": "南非约翰内斯堡清关平均要等 11 天，中小团队该怎么排补货节奏？",
+     "link": "https://www.baijing.cn/question/639222",
+     "pubDate": "Mon, 07 Dec 2026 05:19:00 +0000",
+     "summary": "我们做消费电子配件，主站是 Takealot 加自有独立站，南非市场刚起量，月销约 40 万兰特。团队一共 5 个人，其中只有 1 个兼职物流，平时还要兼客服和上架。最近两批货走德班港清关，一批卡了 11 天、一批卡了 14 天，导致 Takealot 上两个爆款断货，断货期间排名掉得很明显。已经试过换清关行、提前准备商业发票和原产地证，也试过把部分 SKU 改走空运，但空运成本吃掉了大半毛利，人手也跟不上逐票盯。现在卡在：到底该按清关最差时效备安全库存，还是压缩 SKU 只保几个爆款？5 人团队怎么排补货节奏才不至于既压资金又断货？",
+     "source": "白鲸出海",
+     "zh": "南非约翰内斯堡清关平均要等 11 天，中小团队该怎么排补货节奏？"
+    },
+    {
+     "title": "中国商飞 2026 珠海航展再拿多个飞机大单：包含上百架 C919，以及 C909、C919 高原型等",
+     "link": "https://www.ithome.com/1/037/941.htm",
+     "pubDate": "Mon, 07 Dec 2026 05:13:52 GMT",
+     "summary": "IT之家 12 月 7 日消息，据财联社报道，在今日的第十六届中国国际航空航天博览会（2026 珠海航展）上，中国商飞再拿多个飞机大单。 华夏航空与中国商飞签署 30 架 C909 飞机 机型确认意向书，这将进一步扩大华夏航空 C909 机队规模。据中国商飞方面介绍，早在 2020 年，双方签署了 100 架飞机购机协议，包含 50 架 C909 订单和 50 架可选机型订单，此次签约是华夏航空行使选购权，确认可选机型订单中的 30 架为 C909 飞机。 浦银金租与中国商飞签署 100 架 C919 飞机 买卖协议，浦银金租因此成为国内首家签署 C919 飞机买卖协议的金融租赁公司。 四川航",
+     "source": "IT之家",
+     "zh": "中国商飞 2026 珠海航展再拿多个飞机大单：包含上百架 C919，以及 C909、C919 高原型等"
+    },
+    {
+     "title": "Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy&apos;s stock fell ~20% in a week (Jason Shubnell/The Block)",
+     "link": "https://www.techmeme.com/261207/p1#a261207p1",
+     "pubDate": "Mon, 07 Dec 2026 00:10:01 -0500",
+     "summary": "Jason Shubnell / The Block : Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy's stock fell ~20% in a week &nbsp; &mdash;&nbsp; Strategy's stock is down nearly 20% over the past week, while its unrealized bitcoin losses ",
+     "source": "Techmeme",
+     "zh": "Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy&apos;s stock fell ~20% in a week (Jason Shubnell/The Block)"
+    },
+    {
+     "title": "美国手游买量ATT后归因窗口缩到7天，我们该不该把预算全压到SKAdNetwork？",
+     "link": "https://www.baijing.cn/question/639221",
+     "pubDate": "Mon, 07 Dec 2026 05:07:59 +0000",
+     "summary": "我们做一款中度策略手游，北美（美国/加拿大）刚上线两个月，投放团队只有3个人，其中1个还兼着素材剪辑，月买量预算大概8万美元。ATT上线后iOS端SKAdNetwork回传的转化值延迟明显，我们按D7看ROI，结果发现Meta和TikTok后台显示的安装数和Adjust归因对不上，差了将近30%，导致每周排期会上根本没法判断该砍哪个渠道。已经试过把转化值改成粗粒度映射、也拉长了观察周期到14天，但人手不够，素材迭代和数据分析抢同一个人，节奏完全乱。现在纠结的是要不要干脆把iOS预算全压到SKAdNetwork能回传的campaign上，还是保留一部分做增量测试？想听判断标准，不是泛泛的“两边都",
+     "source": "白鲸出海",
+     "zh": "美国手游买量ATT后归因窗口缩到7天，我们该不该把预算全压到SKAdNetwork？"
+    },
+    {
+     "title": "OPPO 欧加电源助手 App 上架苹果 App Store，移动电源状态实时可查",
+     "link": "https://www.ithome.com/1/037/940.htm",
+     "pubDate": "Mon, 07 Dec 2026 05:07:56 GMT",
+     "summary": "IT之家 12 月 7 日消息，OPPO 宣布旗下“欧加电源助手”App 现已上架苹果 App Store，该 App 由广东欢太科技有限公司推出，是一款面向 OPPO / 一加移动电源的智能管理平台，将运行数据监测、历史记录查询及异常预警等功能整合到手机端。 OPPO 表示， 用户可以通过 App 查看充电宝的电流、电压、温度等关键实时数据，直观掌握设备运行状态 。设备数据管理方面，平台支持查询历史异常记录，方便用户回溯设备运行过程中出现的问题，了解设备状态变化。 此外， 欧加电源助手还具备智能异常预警能力，当设备出现异常情况时，可及时向用户推送提醒 ，帮助用户尽早发现潜在问题。",
+     "source": "IT之家",
+     "zh": "OPPO 欧加电源助手 App 上架苹果 App Store，移动电源状态实时可查"
+    },
+    {
+     "title": "消息称 Square Enix 计划在 TGA 2026 颁奖典礼公布新作《最终幻想 17》，游戏将于 2028 年发售",
+     "link": "https://www.ithome.com/1/037/939.htm",
+     "pubDate": "Mon, 07 Dec 2026 05:01:24 GMT",
+     "summary": "IT之家 12 月 7 日消息，据外媒 Tech4Gamers 报道，Square Enix 计划在即将举行的 TGA 2026 颁奖典礼上正式公布《最终幻想 17》，本作预计于 2028 年发售。 据爆料，本作将采用一名女性角色作为主角，她以细剑为武器，能够使用风属性能力，战斗风格主打高速与灵活。Square Enix 似乎有意将其打造成《最终幻想》系列新的代表性角色。 战斗系统方面，本作将在《最终幻想 16》的动作战斗基础上进一步拓展，延续类似《鬼泣》的战斗风格，同时引入可操控的队伍成员，支持玩家在战斗中即时切换角色。此外，游戏还将融入类似《最终幻想 7 重制版》的 ATB 战术系统，玩家",
+     "source": "IT之家",
+     "zh": "消息称 Square Enix 计划在 TGA 2026 颁奖典礼公布新作《最终幻想 17》，游戏将于 2028 年发售"
+    },
+    {
+     "title": "A股治理换尺子：过去数文件，现在数钱",
+     "link": "https://www.tmtpost.com/8230951.html",
+     "pubDate": "Mon, 07 Dec 2026 13:00:59 +0800",
+     "summary": "一家公司欠着上市公司的钱不还，制度再完善也是纸面；钱回到公司账上，治理才落了地。",
+     "source": "钛媒体",
+     "zh": "A股治理换尺子：过去数文件，现在数钱"
+    },
+    {
+     "title": "三星电机硬刚苹果压价，果链真的不香了吗？",
+     "link": "https://www.tmtpost.com/8231209.html",
+     "pubDate": "Mon, 07 Dec 2026 13:00:57 +0800",
+     "summary": "几分钱的电容，苹果这次没能压下价",
+     "source": "钛媒体",
+     "zh": "三星电机硬刚苹果压价，果链真的不香了吗？"
+    },
+    {
+     "title": "特斯拉股东大会隐藏信息：年营收2万亿、9千万台Optimus，马斯克惊人的野心",
+     "link": "https://www.tmtpost.com/8230868.html",
+     "pubDate": "Mon, 07 Dec 2026 13:00:56 +0800",
+     "summary": "拆解特斯拉2026股东大会",
+     "source": "钛媒体",
+     "zh": "特斯拉股东大会隐藏信息：年营收2万亿、9千万台Optimus，马斯克惊人的野心"
+    },
+    {
+     "title": "AI办公：当人人都能交出80分的成果，80分就不再值钱了",
+     "link": "https://www.tmtpost.com/8230891.html",
+     "pubDate": "Mon, 07 Dec 2026 13:00:53 +0800",
+     "summary": "人类投入数以千亿计的美元建设AI基础设施，理应有一个比制造更多PPT更宏大的目标。",
+     "source": "钛媒体",
+     "zh": "AI办公：当人人都能交出80分的成果，80分就不再值钱了"
+    },
+    {
+     "title": "世界第一跨钢拱桥：凤来大溪河特大桥主体完工，310 米高空完成毫米级“握手”",
+     "link": "https://www.ithome.com/1/037/938.htm",
+     "pubDate": "Mon, 07 Dec 2026 04:59:34 GMT",
+     "summary": "IT之家 12 月 7 日消息，据央视新闻报道，12 月 6 日，重庆武隆至两江新区高速公路凤来大溪河特大桥圆满完成全部 T 梁施工任务。这座主跨 580 米的上承式钢箱桁架拱桥， 以世界最大跨径飞越峡谷，主体工程宣告完工 。 凤来大溪河特大桥全长 1,136.7 米， 主桥为跨径 580 米的上承式钢箱桁架拱桥 ，桥面距河面高差逾 310 米。 580 米一跨过谷，意味着这里的每一个构件都偏离了常规尺度：全桥用钢 2.58 万吨，最大单节桁片长 39.5 米、高 18 米、重 425 吨，须在 310 米高空精准对接锁定。主拱肋由两岸拱脚固结段、26 个悬臂拼装节段和跨中合龙段组成。两岸各 ",
+     "source": "IT之家",
+     "zh": "世界第一跨钢拱桥：凤来大溪河特大桥主体完工，310 米高空完成毫米级“握手”"
+    },
+    {
      "title": "商业航天的战略断档",
      "link": "https://www.huxiu.com/article/4911461.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 12:56:48 +0800",
@@ -1770,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "美客多墨西哥本土店入驻后，选品备货和退货率怎么控？"
     },
     {
-     "title": "LG 电子官宣 CES 2027 举行 \"The Preview\" 活动，展示电视、音频、IT 设备",
-     "link": "https://www.ithome.com/1/037/936.htm",
-     "pubDate": "Mon, 07 Dec 2026 04:55:36 GMT",
-     "summary": "IT之家 12 月 7 日消息，LG 电子官方当地时间今日宣布将于 CES 2027 期间（1 月 4~8 日）在拉斯维加斯举行 \"The Preview\" 活动。 LG 电子旗下 MS（媒体娱乐解决方案）公司将在此次活动上 展示 2027 年款产品阵容 ，包括旗舰 OLED 与 Micro RGB 电视、音频、IT 设备。 LG 电子表示， AI 智能体是其 2027 款电视的关键创新重点 ，这一聚焦旨在推进公司打造更加个性化和主动式屏幕体验的愿景；另一方面，LG Shield 多层安全框架为安全可靠的体验奠定了基础。 相关阅读： 《 LG 电子官宣 CES 2027 前夕首发双足版本 LG",
-     "source": "IT之家",
-     "zh": "LG 电子官宣 CES 2027 举行 \"The Preview\" 活动，展示电视、音频、IT 设备"
-    },
-    {
      "title": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation (Nick Lichtenberg/Fortune)",
      "link": "https://www.techmeme.com/261206/p22#a261206p22",
      "pubDate": "Sun, 06 Dec 2026 23:55:01 -0500",
@@ -1786,36 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation (Nick Lichtenberg/Fortune)"
     },
     {
-     "title": "美国一初创公司把数据中心扔进太平洋：海浪供电，海水给显卡降温",
-     "link": "https://www.ithome.com/1/037/935.htm",
-     "pubDate": "Mon, 07 Dec 2026 04:52:18 GMT",
-     "summary": "IT之家 12 月 7 日消息，总部位于美国俄勒冈州的初创公司潘塔拉萨（Panthalassa）已于 11 月下旬用拖船和驳船将其“海洋三号”（Ocean 3）平台运至华盛顿州埃弗里特，在这里完成最后的检测，之后将投放至太平洋海域。该公司提出，可以利用波浪能在海上为人工智能算力提供电力，有望避开传统数据中心建设面临的土地征用、审批延期、电网接入排队以及电力短缺等制约因素。 波浪运动在平台内部完成类似水力发电的能量转化全过程 ，不需要燃料，也无需海底电缆。 海浪推动海水沿着管道向上，送入平台上部的压力储水舱。储水舱释放水流，带动连接发电机的涡轮运转，原理和水坝水力发电一致。 水线下方的船体结构相",
-     "source": "IT之家",
-     "zh": "美国一初创公司把数据中心扔进太平洋：海浪供电，海水给显卡降温"
-    },
-    {
      "title": "社交媒体正在改变儿童的大脑吗？",
      "link": "https://www.huxiu.com/article/4911458.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 12:51:05 +0800",
      "summary": "本文来自微信公众号： 自然系列 ，作者：Nature Portfolio 1972年，社会学家兼犯罪学家Stanley Cohen出版了《民间恶魔与道德恐慌》（Folk Devils and Moral Panics）一书，探讨了“道德恐慌”（moral panic）这一概念：社会时常将某种新出现的现象、行为、身份或群体视为对公众的威胁，并由此陷入集体性的焦虑。这种焦虑通常表现出三个特征：社会领袖“忧心忡忡”并呼吁采取行动；媒体报道呈现出某种特定的模式；以及专家对问题加以剖析，并提出诊断与解决方案。 如今，关于数字媒体和社交媒体对儿童与青少年影响的担忧频频见诸报端，但越来越多的证据表明，这并非",
      "source": "虎嗅",
      "zh": "社交媒体正在改变儿童的大脑吗？"
-    },
-    {
-     "title": "追觅锋行科技苏州公司所持 1300 万元股权被冻结",
-     "link": "https://www.ithome.com/1/037/934.htm",
-     "pubDate": "Mon, 07 Dec 2026 04:48:03 GMT",
-     "summary": "IT之家 12 月 7 日消息，国家企业信用信息公示系统网站显示，追觅锋行科技（苏州）有限公司新增 4 则股权冻结信息，被执行人为该公司，股权所在企业分别为平湖追觅锋行智造有限公司、武汉追觅锋行科技有限公司、平湖追觅锋行贸易有限公司、武汉追觅锋行贸易有限公司。 其中，冻结股权数额分别为 500 万人民币、600 万人民币、100 万人民币、100 万人民币， 合计 1300 万人民币，冻结期限均为三年，执行法院均为广东省深圳市宝安区人民法院 。 IT之家注意到，公开信息显示追觅锋行科技（苏州）有限公司成立于 2025 年 4 月，法定代表人为庾仁宗，注册资本 100 万人民币，经营范围包括家用",
-     "source": "IT之家",
-     "zh": "追觅锋行科技苏州公司所持 1300 万元股权被冻结"
-    },
-    {
-     "title": "联动《崭新之日》彩蛋：索尼《蜘蛛侠：超越宇宙》“位置已锁定”先导预告发布",
-     "link": "https://www.ithome.com/1/037/932.htm",
-     "pubDate": "Mon, 07 Dec 2026 04:43:39 GMT",
-     "summary": "IT之家 12 月 7 日消息，在院线下映约一个半月后，《蜘蛛侠：崭新之日》已于今年 11 月开启网播，登陆爱优腾、B站、华为视频等各大平台。 按照惯例，《崭新之日》的片尾也留下了一个彩蛋，用于承接后续作品剧情。本片彩蛋最初曝光时，一度被认为是联动了《复仇者联盟 5》，讲述其他宇宙蜘蛛侠穿越至 MCU 的剧情。 IT之家注意到，索尼《蜘蛛侠：超越宇宙》“位置已锁定”先导预告已发布。 从目前的信息可以看到，《崭新之日》的彩蛋衔接了《超越宇宙》 。 不过，此举也可能是《蜘蛛侠：超越宇宙》使用《崭新之日》的彩蛋用于新片宣发，最终剧情有待官方确认。多方信息显示，《超越宇宙》将在今日发布首支正式预告。 ",
-     "source": "IT之家",
-     "zh": "联动《崭新之日》彩蛋：索尼《蜘蛛侠：超越宇宙》“位置已锁定”先导预告发布"
     },
     {
      "title": "智能体国家：当国家成为一套操作系统",
@@ -1850,14 +1930,6 @@ window.INDUSTRY_DATA = {
      "zh": "Mercado Libre 墨西哥站入驻后，西语素材点击率只有英文版一半怎么办？"
     },
     {
-     "title": "消息称大疆 12 月中下旬或迎来第二波涨价，涉运动相机和无人机",
-     "link": "https://www.ithome.com/1/037/930.htm",
-     "pubDate": "Mon, 07 Dec 2026 04:32:26 GMT",
-     "summary": "IT之家 12 月 7 日消息，据新浪科技今日报道， 大疆或将在 12 月中下旬迎来今年第二波涨价 。 报道称消息人士透露，目前涨价通知已经下发，受涨价影响的产品为 无人机系列和部分运动相机产品 ，包括 Osmo Action6、Osmo 360 等，但涨价浮动尚未明确。 报道提到，接近大疆人士证实了上述消息，称涨价是受到全球半导体、存储等关键零部件成本持续大幅上涨的影响。目前大疆官方暂未回应此事。 综合IT之家此前报道，大疆官网曾发布关于 DJI 大疆部分产品建议零售价调整的说明，受全球半导体及存储等多项关键零部件成本持续大幅上涨的影响，经审慎评估，大疆于 2026 年 11 月 18 日 ",
-     "source": "IT之家",
-     "zh": "消息称大疆 12 月中下旬或迎来第二波涨价，涉运动相机和无人机"
-    },
-    {
      "title": "美股启动23/5交易：7小时加时，多大程度影响流动性厚度",
      "link": "https://www.tmtpost.com/8231245.html",
      "pubDate": "Mon, 07 Dec 2026 12:32:08 +0800",
@@ -1890,28 +1962,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT&apos;s Dots agent in everyday life (Lee Jae-eun/CHOSUNBIZ)"
     },
     {
-     "title": "OpenAI 下周在韩国开设其首家快闪店，推广 AI 智能体 Dots",
-     "link": "https://www.ithome.com/1/037/929.htm",
-     "pubDate": "Mon, 07 Dec 2026 04:23:08 GMT",
-     "summary": "IT之家 12 月 7 日消息，据韩联社报道，开发 ChatGPT 的 OpenAI 于当地时间周一宣布，下周将在韩国开设旗下第一家快闪店，推广其人工智能智能体 Dots。 这家快闪店将于当地时间 12 月 17 日开业，为期四天。这家美国科技企业表示，参观者可以体验这款能够处理日常事务的 AI 智能体，例如规划健身日程、为培养新爱好查找所需器材。 据IT之家了解，Dots 是内置在 ChatGPT 中的 AI 助手功能，可以调取用户在 ChatGPT 里的记忆和偏好，持续完成各项任务。该功能已于本月初在 ChatGPT Plus 等套餐中上线。 OpenAI 已经和八家韩国本土企业展开合作，",
-     "source": "IT之家",
-     "zh": "OpenAI 下周在韩国开设其首家快闪店，推广 AI 智能体 Dots"
-    },
-    {
      "title": "Vibe coding startup Anything says it is winding down its AI-powered app builder by January 4; Anything had raised funding at a $100M valuation in September 2025 (Jagmeet Singh/TechCrunch)",
      "link": "https://www.techmeme.com/261206/p19#a261206p19",
      "pubDate": "Sun, 06 Dec 2026 23:10:06 -0500",
      "summary": "Jagmeet Singh / TechCrunch : Vibe coding startup Anything says it is winding down its AI-powered app builder by January 4; Anything had raised funding at a $100M valuation in September 2025 &nbsp; &mdash;&nbsp; Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app ",
      "source": "Techmeme",
      "zh": "Vibe coding startup Anything says it is winding down its AI-powered app builder by January 4; Anything had raised funding at a $100M valuation in September 2025 (Jagmeet Singh/TechCrunch)"
-    },
-    {
-     "title": "LV、老铺黄金、山下有松，和0.1%的人",
-     "link": "https://www.tmtpost.com/8231174.html",
-     "pubDate": "Mon, 07 Dec 2026 12:03:53 +0800",
-     "summary": "阿诺特离开老铺门店的时候，不知道有没有回头看一眼。那家店里卖的东西，用的是他熟悉的材质，讲的是他不熟悉的故事。价格不到卡地亚的一半，客人兜里的卡，却和卡地亚的客人是同一张。",
-     "source": "钛媒体",
-     "zh": "LV、老铺黄金、山下有松，和0.1%的人"
     },
     {
      "title": "AI 写作工具在德国转化率只有法国的一半，是素材本地化没做到位吗？",
@@ -1925,65 +1981,9 @@ window.INDUSTRY_DATA = {
      "title": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired",
      "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
      "pubDate": "Mon, 07 Dec 2026 03:57:18 +0000",
-     "summary": "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246 Comments URL: https://news.ycombinator.com/item?id=50790856 Points: 51 # Comments: 10",
+     "summary": "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246 Comments URL: https://news.ycombinator.com/item?id=50790856 Points: 63 # Comments: 13",
      "source": "Hacker News",
      "zh": "Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired"
-    },
-    {
-     "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-     "link": "https://chetaslua.github.io/pelican-ride/",
-     "pubDate": "Mon, 07 Dec 2026 03:41:28 +0000",
-     "summary": "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 113 # Comments: 24",
-     "source": "Hacker News",
-     "zh": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>"
-    },
-    {
-     "title": "FreeCAD 26.3 released, moving to three releases a year",
-     "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-     "pubDate": "Mon, 07 Dec 2026 03:31:52 +0000",
-     "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 32 # Comments: 1",
-     "source": "Hacker News",
-     "zh": "FreeCAD 26.3 released, moving to three releases a year"
-    },
-    {
-     "title": "德国客户要求签数据处理协议，回款却卡了45天，SaaS订阅该先改哪头？",
-     "link": "https://www.baijing.cn/question/639217",
-     "pubDate": "Mon, 07 Dec 2026 03:28:40 +0000",
-     "summary": "我们做B2B SaaS工单系统，欧洲客户主要来自德国和法国，团队12人，月投放预算约3万欧元。上季度德国一家中型制造客户签约前要求我们签数据处理协议并出具子处理者清单，我们照做了，但对方财务以合规审查未完成为由，把首笔年费回款拖了45天；同期法国客户的订阅款走SEPA一般3天到账，对比下来现金流压力很明显。我们试过在合同里加提前开票条款、也换了本地支付服务商，卡在客户法务坚持先完成GDPR数据处理条款审核才放款。这种合规与回款绑定的情况，是该优先把数据处理协议模板标准化，还是先谈付款节点？",
-     "source": "白鲸出海",
-     "zh": "德国客户要求签数据处理协议，回款却卡了45天，SaaS订阅该先改哪头？"
-    },
-    {
-     "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-     "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-     "pubDate": "Mon, 07 Dec 2026 03:19:31 +0000",
-     "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 65 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus"
-    },
-    {
-     "title": "Slovenia-based Sunrise Robotics, which builds AI-powered robotic work cells to help factories in Europe automate tasks, raised a $40M Series A led by Atomico (John Reynolds/Tech.eu)",
-     "link": "https://www.techmeme.com/261206/p18#a261206p18",
-     "pubDate": "Sun, 06 Dec 2026 22:15:01 -0500",
-     "summary": "John Reynolds / Tech.eu : Slovenia-based Sunrise Robotics, which builds AI-powered robotic work cells to help factories in Europe automate tasks, raised a $40M Series A led by Atomico &nbsp; &mdash;&nbsp; Sunrise Robotics is looking to arrest a labour shortage in European manufacturing.&nbsp; &mdash",
-     "source": "Techmeme",
-     "zh": "Slovenia-based Sunrise Robotics, which builds AI-powered robotic work cells to help factories in Europe automate tasks, raised a $40M Series A led by Atomico (John Reynolds/Tech.eu)"
-    },
-    {
-     "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-     "link": "https://www.cnas.org/publications/reports/sovereign-agents",
-     "pubDate": "Mon, 07 Dec 2026 03:10:45 +0000",
-     "summary": "Article URL: https://www.cnas.org/publications/reports/sovereign-agents Comments URL: https://news.ycombinator.com/item?id=50790538 Points: 52 # Comments: 34",
-     "source": "Hacker News",
-     "zh": "Sovereign Agents: The Pathway to Irreversible Loss of Control"
-    },
-    {
-     "title": "越南版号下来后，本地化素材的接受度为什么和预期差这么多？",
-     "link": "https://www.baijing.cn/question/639216",
-     "pubDate": "Mon, 07 Dec 2026 03:08:26 +0000",
-     "summary": "我们是一款SLG手游，团队12人，去年Q4拿到越南版号后在当地正式上线，目前处于起量阶段，月投放预算大约8万美元。越南版号申请走的是越南信息与传媒部（MIC）的审批流程，这块已经跑通。问题出在素材上：同一套买量素材，印尼和泰国的CTR能到2.1%左右，越南只有0.9%，而且越南玩家对中式古风角色和龙纹元素的点击率明显偏低，反倒是本地历史题材和越语配音的素材转化更好。我们已经试过把素材里的角色换成东南亚面孔、加越语字幕，但CTR只回升到1.2%，CPA还是比印尼高40%。卡在不确定是继续按越南本地审美重做一套原创素材，还是先小预算测几个题材方向再决定。想问问做过越南市场的同行，判断素材要不要为单",
-     "source": "白鲸出海",
-     "zh": "越南版号下来后，本地化素材的接受度为什么和预期差这么多？"
     }
    ]
   },
@@ -2242,12 +2242,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Google, Mozilla move away from P-256 encryption after NSA warning",
+     "link": "https://seekingalpha.com/news/4679818-google-mozilla-move-away-from-p-256-encryption-after-nsa-warning?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 00:23:30 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Google, Mozilla move away from P-256 encryption after NSA warning"
+    },
+    {
      "title": "AMC stock in focus as CEO denies links to unauthorized meme coin",
      "link": "https://seekingalpha.com/news/4679814-amc-stock-in-focus-as-ceo-denies-links-to-unauthorized-meme-coin?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 00:02:22 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "AMC stock in focus as CEO denies links to unauthorized meme coin"
+    },
+    {
+     "title": "The case for collective defined contribution pension schemes",
+     "link": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1",
+     "pubDate": "Mon, 07 Dec 2026 05:00:25 GMT",
+     "summary": "Defined benefit schemes died because they required employers to bear all risks — but individuals should not shoulder them alone either",
+     "source": "Financial Times",
+     "zh": "The case for collective defined contribution pension schemes"
+    },
+    {
+     "title": "Republicans should lift the debt ceiling while they still can",
+     "link": "https://www.ft.com/content/e8062af8-e092-423e-8df7-d340ba21d77d",
+     "pubDate": "Mon, 07 Dec 2026 05:00:24 GMT",
+     "summary": "If they want to avoid default without spending increases, they must act while they still hold a majority",
+     "source": "Financial Times",
+     "zh": "Republicans should lift the debt ceiling while they still can"
+    },
+    {
+     "title": "UK will finally scrap paper shares next year in digital transformation",
+     "link": "https://www.ft.com/content/3af02ff4-2e0f-4468-8686-d31a0c927d39?syn-25a6b1a6=1",
+     "pubDate": "Mon, 07 Dec 2026 05:00:24 GMT",
+     "summary": "Regulators will lay out a timeline for introducing rules over the next two to three years to support the digitisation of markets",
+     "source": "Financial Times",
+     "zh": "UK will finally scrap paper shares next year in digital transformation"
+    },
+    {
+     "title": "The bond yield that rules the world",
+     "link": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+     "pubDate": "Mon, 07 Dec 2026 05:00:06 GMT",
+     "summary": "For a generation, the cost of money went steadily down. Now it’s on the rise.",
+     "source": "Financial Times",
+     "zh": "The bond yield that rules the world"
     },
     {
      "title": "Monday's Economic Calendar",
@@ -2258,60 +2298,12 @@ window.INDUSTRY_DATA = {
      "zh": "Monday's Economic Calendar"
     },
     {
-     "title": "杰富瑞将埃克森美孚石油(XOM.N)目标价从206美元下调至201美元",
-     "link": "https://finance.eastmoney.com/news/11228,202612073948800659.html",
-     "pubDate": "Mon, 07 Dec 2026 12:57:55 +0800",
-     "summary": "杰富瑞将 埃克森美孚 石油(XOM.N)目标价从206美元下调至201美元；将 康菲石油 (COP.N)目标价从174美元下调至170美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "杰富瑞将埃克森美孚石油(XOM.N)目标价从206美元下调至201美元"
-    },
-    {
-     "title": "杰富瑞：将康菲石油(COP.N)目标价从174美元下调至170美元",
-     "link": "https://stock.eastmoney.com/news/1611,202612073948800418.html",
-     "pubDate": "Mon, 07 Dec 2026 12:57:47 +0800",
-     "summary": "杰富瑞：将 康菲石油 (COP.N)目标价从174美元下调至170美元。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "杰富瑞：将康菲石油(COP.N)目标价从174美元下调至170美元"
-    },
-    {
      "title": "CenterPoint boosts dividend by 4.2% to $0.25 a share",
      "link": "https://seekingalpha.com/news/4679817-centerpoint-boosts-dividend-by-42-to-025-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 23:56:58 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "CenterPoint boosts dividend by 4.2% to $0.25 a share"
-    },
-    {
-     "title": "华明装备：目前原材料的影响处于可控范围",
-     "link": "https://finance.eastmoney.com/news/11219,202612073948800392.html",
-     "pubDate": "Mon, 07 Dec 2026 12:56:00 +0800",
-     "summary": "华明装备 在接受调研时表示， 铜 、 钨 等原材料及部分零部件价格上涨确实带来成本增加，但真空泡等部件国产化，还有其他一些零部件成本下降形成了对冲，叠加 海外业务 增 长和 收入结构改善，最终整体毛利率仍保持稳定，公司仍然认为目前原材料的影响处于可控范围。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "华明装备：目前原材料的影响处于可控范围"
-    },
-    {
-     "title": "杰富瑞：将Adobe(ADBE.O)目标价从275美元下调至250美元",
-     "link": "https://stock.eastmoney.com/news/1611,202612073948800771.html",
-     "pubDate": "Mon, 07 Dec 2026 12:53:48 +0800",
-     "summary": "杰富瑞：将Adobe(ADBE.O)目标价从275美元下调至250美元。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "杰富瑞：将Adobe(ADBE.O)目标价从275美元下调至250美元"
-    },
-    {
-     "title": "杰富瑞将Adobe(ADBE.O)目标价从275美元下调至250美元",
-     "link": "https://finance.eastmoney.com/news/11228,202612073948800253.html",
-     "pubDate": "Mon, 07 Dec 2026 12:52:11 +0800",
-     "summary": "杰富瑞将Adobe(ADBE.O)目标价从275美元下调至250美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "杰富瑞将Adobe(ADBE.O)目标价从275美元下调至250美元"
-    },
-    {
-     "title": "机构：澳大利亚央行将从2027年8月起转向降息",
-     "link": "https://finance.eastmoney.com/news/1351,202612073948800520.html",
-     "pubDate": "Mon, 07 Dec 2026 12:50:53 +0800",
-     "summary": "加皇资本市场利率策略主管Robert Thompson表示，澳大利亚央行将需要在明年晚些时候降息。目前看来，澳大利亚央行将于8月首次降息，官方隔夜拆款利率到2028年初将从目前的4.85%降至4.10%。失业率在过去三年平均为4.0%之后，可能逐步升向5.5%左右的峰值。需求疲软的前景意味着，通胀可能随着时间推移而回落。就业市场走软也让人有信心认为，通胀将在明年重返目标水平。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "机构：澳大利亚央行将从2027年8月起转向降息"
     },
     {
      "title": "Wall Street begins 23-hour trading",
@@ -2346,28 +2338,20 @@ window.INDUSTRY_DATA = {
      "zh": "Wall Street is no longer going to sleep. What does that mean for global investors?"
     },
     {
-     "title": "300741，开盘3分钟涨停！商业航天投资热度高涨 机构密集调研概念股揭晓",
-     "link": "https://finance.eastmoney.com/news/1344,202612073948793192.html",
-     "pubDate": "Mon, 07 Dec 2026 12:19:30 +0800",
-     "summary": "多重因素助推下， 商业航天 正迎来从政策驱动转向市场驱动的关键拐点。 今日（12月7日）早盘，A股消费类板块大幅走强， 酒店餐饮 、日用化工、 食品饮料 、旅游、商业连锁、 家居用品 等指数涨幅领先。 食品饮料 行业中， 华宝股份 （300741 ）早盘大幅高开，开盘3分钟即“20cm”涨停。 公开资料显示， 华宝股份 主要从事香精与配料的研发、生产、销售及服务，旗下拥有“华宝”“孔雀”“奕方”“嘉萃”“嘉品嘉味”“喜登”“澳华达”“琥珀”等一系列知名品牌。2026年前三季度，公司实现净利润1.84亿元，同比增长139.45%。 涨幅靠前的 食品饮料 股还有 贝因美 、 保龄宝 、 南方乳业 ",
-     "source": "东方财富资讯",
-     "zh": "300741，开盘3分钟涨停！商业航天投资热度高涨 机构密集调研概念股揭晓"
+     "title": "Altman：数学模型将攻破现有加密体系，我已经看不清2029年以后的样子，需对AI的智能设一个上限",
+     "link": "https://wallstreetcn.com/articles/3787472",
+     "pubDate": "Mon, 07 Dec 2026 12:34:10 +0800",
+     "summary": "OpenAI首席执行官Sam Altman在a16z播客中表示，人类正处在“奇点前夜”，而最反常的体验不是技术本身，是时间感的崩塌——他已经无法对2029年做出有把握的预测。他同时透露，OpenAI正在与其他实验室讨论为AI相对人类的智能设定共同上限，并已发布以“困惑度”为门槛的提案。 Altman在节目中称， 数学模型的快速进步改变了他对密码学的判断。他预计全球会有大量模型在数学上变得极强，而这些模型将发现现有加密体系的严重漏洞。 OpenAI已联合另外七家公司呼吁加快向后量子加密迁移。 Altman提到，华尔街在按“回报递减”定价，旧金山在讨论“递归自我改进前夜”，两种判断的分歧极端到难以",
+     "source": "华尔街见闻",
+     "zh": "Altman：数学模型将攻破现有加密体系，我已经看不清2029年以后的样子，需对AI的智能设一个上限"
     },
     {
-     "title": "公募增配+边际反转？大消费集体走强 融资客最新抢筹股曝光",
-     "link": "https://finance.eastmoney.com/news/11139,202612073948787725.html",
-     "pubDate": "Mon, 07 Dec 2026 12:09:37 +0800",
-     "summary": "大消费板块12月7日早盘表现强势，其中食品添加剂与配料方向的 华宝股份 强势封死20%涨停 ；预调酒与 啤酒 板块表现抢眼， 百润股份 涨停， 重庆啤酒 、 燕京啤酒 等拉升；黄酒板块同样强势， 会稽山 涨停， 古越龙山 跟涨。此外， 涪陵榨菜 、 伊利股份 、 中炬高新 等龙头也集体走高。 年底旺季+成本红利 在市场人士看来，近期大消费的走强，核心在于“年底旺季预期”与“成本红利兑现”的共振。 临近春节备货期， 休闲食品 、乳制品及调味品等必选消费需求刚性凸显， 啤酒 也迎来消费场景的恢复；同时，今年以来大豆、包材、大麦等上游原材料价格处于低位，直接推动了相关企业的毛利率修复。相比于高端 白",
-     "source": "东方财富资讯",
-     "zh": "公募增配+边际反转？大消费集体走强 融资客最新抢筹股曝光"
-    },
-    {
-     "title": "黄金多重利好催化！瑞银维持明年5000美元目标(附股)",
-     "link": "https://finance.eastmoney.com/news/11139,202612073948787289.html",
-     "pubDate": "Mon, 07 Dec 2026 12:08:28 +0800",
-     "summary": "周一 黄金概念 大涨，截至午间收盘， 晓程科技 涨超5%， 赤峰黄金 、 招金黄金 、 山金国际 等涨超4%。 消息方面，美国于上周五公布的11月非农就业报告显著不及市场预期，彻底扭转了 贵金属 市场此前因利率担忧而承压的局面。现货 黄金 盘中上演剧烈“深V”反转，在日内跌幅一度扩大至2.5%后迅速拉升逾100美元，最终收涨1.65%，报3794.61美元/盎司；至此， 现货 黄金 上周累计上涨3.85% ，成功实现周线两连阳。 除了宏观数据催化，技术安全层面的突发事件也加速了上周的跨资产轮动。上周，美国国家安全局NSA发布“立即转向后量子加密”的紧急指令，引发投资者对加密资产底层安全性的集中",
-     "source": "东方财富资讯",
-     "zh": "黄金多重利好催化！瑞银维持明年5000美元目标(附股)"
+     "title": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%",
+     "link": "https://wallstreetcn.com/articles/3787471",
+     "pubDate": "Mon, 07 Dec 2026 12:09:32 +0800",
+     "summary": "12月7日，A股早盘震荡下跌，三大股指盘中集体走低，创业板一度跌超1%，黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。 港股早盘冲高回落，恒指、恒科指盘初双双上涨，恒指盘中回落翻绿，恒科指盘中一度涨超1%，随后震荡收窄涨幅，权重科网股多数活跃，腾讯、百度、阿里、美团等上涨，芯片半导体等科技股亦拉升，AI大模型股MINIMAX再度暴涨超10%。债市方面，国债期货集体反弹。商品方面，国内商品期货多数下跌，金属期货逆势走高，核心市场走势： A股 ：截至发稿，沪指跌0.46%，",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%"
     },
     {
      "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
@@ -2378,36 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "教育部部署做好2027届全国普通高校毕业生就业工作"
     },
     {
-     "title": "盘中直线涨停！黄金赛道集体异动！",
-     "link": "https://finance.eastmoney.com/news/1344,202612073948785031.html",
-     "pubDate": "Mon, 07 Dec 2026 11:56:41 +0800",
-     "summary": "过去几个交易日， 黄金 短期迎来了反弹行情。 COMEX 黄金 价格一度从3500美元每盎司以下反弹至3800美元每盎司附近，连续收复了3500美元、3600美元和3700美元几个重要关口。市场信心也有所恢复，不少分析师认为， 黄金 的短期低点已经过去。 12月7日早盘，A股黄金板块周一迎来集体大涨， 株冶集团 盘中直线涨停。截至午间收盘， 晓程科技 大涨5.42%， 赤峰黄金 涨4.99%， 招金黄金 涨4.68%。黄金ETF前海开源领涨3.42%，金ETF南方涨3.41%，金ETF嘉实涨3.4%。 消息面上，美国非农数据疲软，导致市场对美联储加息的预期降温，从而降低了明年美联储加息的预期。",
-     "source": "东方财富资讯",
-     "zh": "盘中直线涨停！黄金赛道集体异动！"
-    },
-    {
      "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
      "link": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
      "pubDate": "Mon, 07 Dec 2026 03:54:38 GMT",
      "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
      "source": "CNBC",
      "zh": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says"
-    },
-    {
-     "title": "美国安全局据悉将限制AI密码学 比特币周一反弹至47000美元",
-     "link": "https://finance.eastmoney.com/news/1352,202612073948778316.html",
-     "pubDate": "Mon, 07 Dec 2026 11:39:23 +0800",
-     "summary": "OpenAI和 Anthropic 在上周六发布了一份罕见的联合声明，称 人工智能 可能攻击传统互联网密码学中的数字弱点，这进一步加剧了市场对加密资产和技术的担忧。 比特币在上周六一度下挫至 41200美元 附近，过去24小时内跌幅超过20%。但该资产在周一出现反弹，目前价格回升至近 47000美元 左右，日内上涨1.27%。 分析师表示，加密货币在上周跌至有史以来最严重的超卖水平后，有望出现短期反弹，但波动性以及 人工智能 驱动的加密风险带来的阴影可能会抑制其涨幅，使其难以反弹至6万美元。 交易公司Miller Tabak + Co.首席市场策略师Matthew Maley在上周日的一份报告",
-     "source": "东方财富资讯",
-     "zh": "美国安全局据悉将限制AI密码学 比特币周一反弹至47000美元"
-    },
-    {
-     "title": "创业板指下跌1.53% 两市半日缩量超3300亿 化妆品、贵金属走强",
-     "link": "https://finance.eastmoney.com/news/1345,202612073948774794.html",
-     "pubDate": "Mon, 07 Dec 2026 11:30:01 +0800",
-     "summary": "A股三大指数缩量下跌，创业板指跌逾1.5%。盘面上， 化妆品 、 贵金属 、 酒店餐饮 、非 白酒 、 美容护理 、 调味品概念 涨幅居前， 光刻机 、 民爆概念 、 航天航空 、 地面兵装、 3D摄像头 、 元件 表现不佳，领跌市场。 截至午间收盘，沪指下跌0.46%，报3601.98点；深成指下跌0.52%，报10644.95点；创业板指下跌1.53%，报2318.08点；科创50指数下跌0.62%，报1352.65点；北证50指数下跌2.66%，报807.04点。全市场上涨个股有1746家，下跌个股有3666家，50只股涨停。两市半日合计成交9628亿。 今日要闻 政策底已明确 情绪与资",
-     "source": "东方财富资讯",
-     "zh": "创业板指下跌1.53% 两市半日缩量超3300亿 化妆品、贵金属走强"
     },
     {
      "title": "农业农村部召开“十五五”渔业高质量发展推进视频会",
@@ -2432,6 +2392,38 @@ window.INDUSTRY_DATA = {
      "summary": "本文来源：时代财经 时代财经讯，12月7日，袁记食品（03364.HK）正式在港交所上市，开盘报25.26港元/股，随后股价持续飘红，截至发稿时，最高涨至25.50港元/股，较发行价24.48港元/股上涨4.17%。 袁记食品是2026年港股首家完成IPO的餐饮企业，此次全球发售1631.23万股H股，募资总额将近4亿港元，所得款项净额约3.31亿港元。其中，香港公开发售163.13万股股份，获约22.56倍认购。 袁记食品旗下拥有餐饮品牌“...",
      "source": "经济观察网",
      "zh": "袁记食品正式在港交所上市，盘中一度涨4.17%"
+    },
+    {
+     "title": "大摩：M4比M3提价60%但仍有竞争力，维持增持MiniMax、目标价300港元",
+     "link": "https://wallstreetcn.com/articles/3787474",
+     "pubDate": "Mon, 07 Dec 2026 11:05:37 +0800",
+     "summary": "摩根士丹利在12月4日发布的研报中指出，MiniMax新旗舰模型M4以2.74万亿总参数、660亿激活参数追平国内3万亿参数阵营，在反蒸馏后的基准测试中击败此前国内最强的K3.1。该行 维持MiniMax“增持”评级，目标价300港元不变 ，对应12月3日收盘价132.60港元有126%的上行空间。 报告称，M4定价较上一代旗舰M3 上调约60% ，但在国内前沿Pro级大模型中仍具竞争力：未命中缓存的输入价格为每百万tokens 5元，缓存读取0.3元，输出20元，低于K3.1 Pro的13元、1.3元和68元，也低于Qwen4-Max-Flash的10元和30元。 大摩将强化学习规模化和AI",
+     "source": "华尔街见闻",
+     "zh": "大摩：M4比M3提价60%但仍有竞争力，维持增持MiniMax、目标价300港元"
+    },
+    {
+     "title": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
+     "link": "https://wallstreetcn.com/articles/3787473",
+     "pubDate": "Mon, 07 Dec 2026 11:03:21 +0800",
+     "summary": "美国司法部长Todd Blanche当地时间12月6日表示， 司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。 这是美国司法部方面首次就这一问题作出明确表态，此前相关说法主要来自特朗普、副总统万斯以及国会听证场合。 据彭博7日报道，Blanche是在ABC《This Week》节目中作出上述表述的。他同时表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，英伟达一直在配合相关调查。 Blanche对英伟达的评价偏正面。他说：“我们视他们为合作伙伴。他们是一家良好的企业公民，到今天为止仍然如此。”他补充称：“我无法预测未来，但至少到今天为止是这样。” 针对特朗普此前表示司法部",
+     "source": "华尔街见闻",
+     "zh": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
+    },
+    {
+     "title": "知名科技投资者Gavin Baker称“许多公司出价高于11月还租不到”，马斯克“大集群算力价格高的令人咋舌”",
+     "link": "https://wallstreetcn.com/articles/3787469",
+     "pubDate": "Mon, 07 Dec 2026 10:56:22 +0800",
+     "summary": "全球人工智能算力租赁市场正经历剧烈的结构性分化， 大规模、高性能GPU集群的租赁溢价持续飙升，成为当前科技巨头与AI实验室争夺的核心资产 。 Atreides Management首席投资官Gavin Baker最新透露， 许多寻求1024个以上GPU集群的公司愿意支付高于11月的价格，但依然“什么都找不到” 。 特斯拉及SpaceX首席执行官马斯克对此予以证实，他感叹 具备出色网络连接的大型连贯GPU集群报价“高得令人咋舌”，甚至让人感觉“几乎是不合理的” 。 这一表态直接反映了AI模型训练支出的加速趋势。随着AI实验室对计算密集型实验的需求激增，高带宽GPU集群已成为绝对的溢价商品。 这种",
+     "source": "华尔街见闻",
+     "zh": "知名科技投资者Gavin Baker称“许多公司出价高于11月还租不到”，马斯克“大集群算力价格高的令人咋舌”"
+    },
+    {
+     "title": "2027见闻历，财经人的桌面必备“神历”",
+     "link": "https://wallstreetcn.com/articles/3782813",
+     "pubDate": "Mon, 07 Dec 2026 10:52:27 +0800",
+     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
+     "source": "华尔街见闻",
+     "zh": "2027见闻历，财经人的桌面必备“神历”"
     },
     {
      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
@@ -2474,12 +2466,20 @@ window.INDUSTRY_DATA = {
      "zh": "Musk says SpaceX shares could reach Trump Accounts within a week"
     },
     {
-     "title": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher",
-     "link": "https://www.ft.com/content/c84a5ee8-6498-4ff3-a26e-ea8bad804928?syn-25a6b1a6=1",
-     "pubDate": "Mon, 07 Dec 2026 01:40:27 GMT",
-     "summary": "Outgoing UN ambassador will need all his diplomatic skills as press secretary in the final fraught years of the administration",
-     "source": "Financial Times",
-     "zh": "‘Salute and move out’: Mike Waltz steps into the fray as Trump’s flak catcher"
+     "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+     "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+     "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
+     "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+     "source": "CNBC",
+     "zh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’"
+    },
+    {
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
     }
    ]
   },

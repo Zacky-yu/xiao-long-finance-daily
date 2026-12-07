@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 13:51:48",
+ "generated_at": "2026/12/7 14:12:21",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Samsung reportedly nears US$15 billion deal for cooling equipment maker Modexus",
+     "link": "https://www.digitimes.com/news/a20261207VL217/samsung-equipment-cooling-data-center-production.html",
+     "pubDate": "Mon, 7 Dec 2026 05:43:31 GMT",
+     "summary": "Samsung Electronics is in advanced talks to buy Modexus Solutions, a US maker of data center cooling equipment, for about US$15 billion in cash, Bloomberg reported, citing people familiar with the matter.",
+     "source": "DIGITIMES",
+     "zh": "Samsung reportedly nears US$15 billion deal for cooling equipment maker Modexus"
+    },
+    {
      "title": "Aveva targets semiconductor chemicals and decarbonization with simulation software",
      "link": "https://www.digitimes.com/news/a20261204PD232/software-taiwan-design-demand-carbon-emissions.html",
      "pubDate": "Mon, 7 Dec 2026 04:39:00 GMT",
@@ -296,14 +304,6 @@ window.INDUSTRY_DATA = {
      "summary": "As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification with the three major memory makers, underst",
      "source": "DIGITIMES",
      "zh": "Intel begins mass-producing 9x-mask-area AI packages with HBM cleared"
-    },
-    {
-     "title": "SK Hynix scraps plan for Solidigm's US$45 billion chip plant in New York",
-     "link": "https://www.digitimes.com/news/a20261207VL215/sk-hynix-plant-solidigm-nand-subsidiary.html",
-     "pubDate": "Mon, 7 Dec 2026 03:59:18 GMT",
-     "summary": "SK Hynix's US subsidiary Solidigm has dropped plans for a US$45 billion NAND flash manufacturing complex in upstate New York. Oneida County officials confirmed that the company had given up its option to lease the site. Solidigm had expected revenue from higher output at its Dalian plant in China to",
-     "source": "DIGITIMES",
-     "zh": "SK Hynix scraps plan for Solidigm's US$45 billion chip plant in New York"
     },
     {
      "title": "Ed Spots The Tech Sovereignty Angle",
@@ -1290,6 +1290,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "APOD: 2026 December 7 – Deep Andromeda",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+     "pubDate": "Mon, 07 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written ",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 7 – Deep Andromeda"
+    },
+    {
+     "title": "A Greener Anatahan",
+     "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+     "pubDate": "Mon, 07 Dec 2026 05:00:00 +0000",
+     "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+     "source": "NASA",
+     "zh": "A Greener Anatahan"
+    },
+    {
      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
      "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
      "pubDate": "Sun, 06 Dec 2026 15:00:00 +0000",
@@ -1400,22 +1416,6 @@ window.INDUSTRY_DATA = {
      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the",
      "source": "NASA",
      "zh": "Artemis III Crew Inspects Orion"
-    },
-    {
-     "title": "NASA, Italy to Provide Update on Moon Base Plans",
-     "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-     "pubDate": "Fri, 04 Dec 2026 15:22:27 +0000",
-     "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take par",
-     "source": "NASA",
-     "zh": "NASA, Italy to Provide Update on Moon Base Plans"
-    },
-    {
-     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-     "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-     "pubDate": "Fri, 04 Dec 2026 15:01:22 +0000",
-     "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around th",
-     "source": "NASA",
-     "zh": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1746,6 +1746,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "日本站FBA入库延迟两周，广告CPA涨到3800日元，该继续投放还是先清库存？",
+     "link": "https://www.baijing.cn/question/639228",
+     "pubDate": "Mon, 07 Dec 2026 06:07:23 +0000",
+     "summary": "日本站新品起量期，做的是小型厨房收纳用品，团队5人，月广告预算约60万日元。3月初发的一批货走海运到FBA仓，原计划7天入库，实际卡了16天才上架，期间广告还在跑，CPA从1800日元涨到3800日元，ACOS冲到65%，有几天直接断货但广告没停，白烧了十几万日元。已经试过调低竞价、暂停部分关键词、把预算挪到少数几个转化词，但入库时效不稳定导致库存信号一直不准，广告模型也学不到稳定数据。现在纠结的是：在日本站FBA入库时效没恢复前，是该继续按原预算投放等上架，还是先把广告压到最低保排名、等入库稳定再重新起量？判断标准应该看哪几个指标？",
+     "source": "白鲸出海",
+     "zh": "日本站FBA入库延迟两周，广告CPA涨到3800日元，该继续投放还是先清库存？"
+    },
+    {
+     "title": "头部企业暂停收果，槟榔行业这次为何又慌了？",
+     "link": "https://www.huxiu.com/article/4910982.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 14:00:00 +0800",
+     "summary": "头部槟榔企业因政策不确定性暂停收果：槟榔被移出食品目录，既不归药品也不算烟草，产品身份依然模糊，行业始终无法安心扩张。各地监管持续收紧，校园、儿童医院等未成年人场所禁止销售，广告也被全面限制。长期咀嚼槟榔有致癌风险，健康争议让行业始终处于舆论放大镜下。",
+     "source": "虎嗅",
+     "zh": "头部企业暂停收果，槟榔行业这次为何又慌了？"
+    },
+    {
+     "title": "TikTok 美区寄样红人内容本地化差，播放高转化低该怎么判断？",
+     "link": "https://www.baijing.cn/question/639227",
+     "pubDate": "Mon, 07 Dec 2026 05:58:37 +0000",
+     "summary": "我们做北美（美国/加拿大）家居收纳，TikTok Shop 美区刚起量两个月，团队 6 人，月寄样预算约 3000 美元。最近给 20 个美国中腰部红人寄样，其中 12 条视频播放量都过 5 万，但挂车点击率只有 0.8%，成交转化不到 0.3%。复盘发现红人自己拍的素材偏“开箱夸夸”，没有场景演示，评论区不少用户问尺寸和承重，红人也没回复。我们试过给红人发 brief 要求加使用场景和尺寸口播，但对方接受度低，成片还是原样；也试过自己剪二创素材投 Spark Ads，CTR 到 1.5% 但转化依旧起不来。现在卡在到底是继续换红人类型，还是先把素材本地化脚本和评论区运营补上。想请教：判断这类",
+     "source": "白鲸出海",
+     "zh": "TikTok 美区寄样红人内容本地化差，播放高转化低该怎么判断？"
+    },
+    {
+     "title": "Abu Dhabi-based trading platform Sarwa raised a $40M Series C led by Portage, with Tencent and Inovia Capital participating, sources say at a $100M+ valuation (Swetha Gopinath/Bloomberg)",
+     "link": "https://www.techmeme.com/261207/p4#a261207p4",
+     "pubDate": "Mon, 07 Dec 2026 00:55:02 -0500",
+     "summary": "Swetha Gopinath / Bloomberg : Abu Dhabi-based trading platform Sarwa raised a $40M Series C led by Portage, with Tencent and Inovia Capital participating, sources say at a $100M+ valuation &nbsp; &mdash;&nbsp; Middle Eastern trading platform Sarwa has secured additional capital from Canada-based Por",
+     "source": "Techmeme",
+     "zh": "Abu Dhabi-based trading platform Sarwa raised a $40M Series C led by Portage, with Tencent and Inovia Capital participating, sources say at a $100M+ valuation (Swetha Gopinath/Bloomberg)"
+    },
+    {
+     "title": "法国站 EPR 申报卡在包装类别，备货节奏该怎么排？",
+     "link": "https://www.baijing.cn/question/639226",
+     "pubDate": "Mon, 07 Dec 2026 05:52:32 +0000",
+     "summary": "去年底法国站一款带塑料内衬的厨房收纳盒卖得不错，月出 2000 单左右，结果今年 1 月收到平台合规通知，说我们的 UIN 还没覆盖包装品类，链接被临时下架了 11 天。我们团队 6 个人，之前只注册了电子品类，包装这一块一直没补。现在卡在两件事：一是包装 EPR 的申报周期和费用结构还没摸清，二是这批货已经备了 3 个月的量在海外仓，退货率又从 4% 涨到 7%，压着不敢补。想请教从选品和供应链角度，是不是该先把包装材质改成可回收单一材料再申报，还是先按现有 SKU 补注册、把库存清完再说？",
+     "source": "白鲸出海",
+     "zh": "法国站 EPR 申报卡在包装类别，备货节奏该怎么排？"
+    },
+    {
+     "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+     "link": "https://www.huxiu.com/article/4911470.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 13:49:46 +0800",
+     "summary": "本文来自微信公众号： InfoQ ，作者：褚杏娟 “Vibe Coding，这行太残酷了。”在Anything宣布停止AI应用构建和托管业务后，有网友发出了这样的感叹。 让用户措手不及的不只是业务关停，还有紧迫的迁移时间表：12月11日关闭编辑器，2027年1月4日关闭托管服务，届时运行在平台上的应用将下线；如果用户没有及时导出或迁移，项目代码、数据库、资源文件和密钥将在2027年3月4日被永久删除。公司建议用户将应用迁移至竞争对手Replit，也可以自行打包导出。 Anything在其网站上宣称拥有150万名开发者。不过，Anything并未宣布整个公司倒闭，而是决定停止AI应用构建业务，称",
+     "source": "虎嗅",
+     "zh": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码"
+    },
+    {
+     "title": "奥海更新充电设备配套管理软件 AOHI App，为桌充带来远程控制供电功能",
+     "link": "https://www.ithome.com/1/037/947.htm",
+     "pubDate": "Mon, 07 Dec 2026 05:45:17 GMT",
+     "summary": "IT之家 12 月 7 日消息，奥海现已更新旗下充电设备配套管理软件 AOHI App，为桌充带来了远程控制充电功能。 据介绍，用户登录 App 后，可通过 Wi-Fi 将手机与支持的桌面充电设备连接，完成配对后即可在手机端查看和管理设备， 之后在户外可通过手机 App 远程为桌充连接的设备供电 / 断电，灵活管理充电过程 。 此外，该 App 还支持移动电源数据实时监测，用户可以通过 App 查看手机实时充电电压，直观掌握当前充电状态，亦可查看移动电源的电流、电压、温度、电池健康等数据。",
+     "source": "IT之家",
+     "zh": "奥海更新充电设备配套管理软件 AOHI App，为桌充带来远程控制供电功能"
+    },
+    {
      "title": "巴西独立站接了Pix，广告CPA反而涨了40%，是支付方式的问题吗？",
      "link": "https://www.baijing.cn/question/639225",
      "pubDate": "Mon, 07 Dec 2026 05:44:23 +0000",
@@ -1762,6 +1818,14 @@ window.INDUSTRY_DATA = {
      "zh": "Dario Amodei proposes pacing AI development globally, with democracies introducing regulation while curbing chip exports and distillation to slow down China (Dario Amodei/@darioamodei)"
     },
     {
+     "title": "倍思推出七合一超薄充电站：2C+1A+2AC、集成华为手表无线充电器，349 元",
+     "link": "https://www.ithome.com/1/037/946.htm",
+     "pubDate": "Mon, 07 Dec 2026 05:39:34 GMT",
+     "summary": "IT之家 12 月 7 日消息，倍思现已在京东上架七合一超薄充电站，该产品采用 2C+1A+2AC 规格，集成了华为手表无线充电器，并支持华为手机 66W SCP 充电，定价为 349 元。 京东 倍思 100W 桌面充电站七合一 349 元 直达链接 该机顶部配备手表充电区，可为华为手表提供 2.5W 无线充电。同时具备 2 个 AC 2500W 接口；正面提供一根 USB-C 67W 伸缩线、1 个 USB-C 67W 接口、1 个 USB-A 30W 接口。产品兼容 UFCS、PD 3.0、PPS、QC 3.0、FCP、SCP、DCP、AFC 协议。 IT之家附产品参数：",
+     "source": "IT之家",
+     "zh": "倍思推出七合一超薄充电站：2C+1A+2AC、集成华为手表无线充电器，349 元"
+    },
+    {
      "title": "一个中国厨师之死，震动美国",
      "link": "https://www.huxiu.com/article/4911467.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 13:38:02 +0800",
@@ -1776,6 +1840,14 @@ window.INDUSTRY_DATA = {
      "summary": "我们做日本站 TikTok Shop 直播，团队一共3个人（1个主播、1个场控兼剪辑、1个选品兼客服），起量阶段，目前一周播3场、每场4小时，月投放预算大概8万日元。问题是选品和排期互相打架：上周测了12个SKU，只有2个转化率过1.5%，其余都在0.3%左右，但备货和脚本占掉了选品同事大半时间，直播复盘只能拖到第二天。已经试过提前一周定品、按转化率砍SKU，也试过把场控拉来帮忙选品，结果直播中控台响应慢、掉线补位跟不上。现在卡在人力就这么多，到底是先缩SKU数量保直播节奏，还是加播一场换更多测品机会？这个取舍你们怎么判断？",
      "source": "白鲸出海",
      "zh": "TikTok Shop 日本站直播选品，3人团队一周三播的排期该怎么定？"
+    },
+    {
+     "title": "东方红五号卫星平台亮相航展：卫星移动通信能力再升级，数亿规模手机未来可在偏远地区等稳定通信",
+     "link": "https://www.ithome.com/1/037/945.htm",
+     "pubDate": "Mon, 07 Dec 2026 05:34:37 GMT",
+     "summary": "IT之家 12 月 7 日消息，第十六届中国国际航空航天博览会（以下简称中国航展）今日在广东珠海开幕。中国空间技术研究院今日宣布， 本届航展上，五院展出了东方红五号卫星平台 。 据介绍，东方红五号卫星平台是面向下一代移动通信需求研制的我国新一代超大型地球同步轨道卫星平台，具备高承载、大功率、高散热、长寿命、可扩展优势， 可支撑通信、导航、微波遥感等多类型载荷，是构建新型空间信息基础设施的核心底座 。 全球移动通信卫星依托东方红五号卫星平台研制，其 1:2 模型在航展精彩亮相， 该卫星将进一步增强手机直连卫星能力 。 未来，数亿规模普通智能手机用户可以在偏远地区、海洋、灾害救援等场景实现稳定通信",
+     "source": "IT之家",
+     "zh": "东方红五号卫星平台亮相航展：卫星移动通信能力再升级，数亿规模手机未来可在偏远地区等稳定通信"
     },
     {
      "title": "Analysis: SoftBank&apos;s credit risk hits its highest level since 2009 as OpenAI&apos;s slowing revenue growth raises concerns about its ability to recoup big AI bets (Takahiko Hyuga/Bloomberg)",
@@ -1842,14 +1914,6 @@ window.INDUSTRY_DATA = {
      "zh": "内存涨价下，小米先拿低价机开刀"
     },
     {
-     "title": "南非约翰内斯堡清关平均要等 11 天，中小团队该怎么排补货节奏？",
-     "link": "https://www.baijing.cn/question/639222",
-     "pubDate": "Mon, 07 Dec 2026 05:19:00 +0000",
-     "summary": "我们做消费电子配件，主站是 Takealot 加自有独立站，南非市场刚起量，月销约 40 万兰特。团队一共 5 个人，其中只有 1 个兼职物流，平时还要兼客服和上架。最近两批货走德班港清关，一批卡了 11 天、一批卡了 14 天，导致 Takealot 上两个爆款断货，断货期间排名掉得很明显。已经试过换清关行、提前准备商业发票和原产地证，也试过把部分 SKU 改走空运，但空运成本吃掉了大半毛利，人手也跟不上逐票盯。现在卡在：到底该按清关最差时效备安全库存，还是压缩 SKU 只保几个爆款？5 人团队怎么排补货节奏才不至于既压资金又断货？",
-     "source": "白鲸出海",
-     "zh": "南非约翰内斯堡清关平均要等 11 天，中小团队该怎么排补货节奏？"
-    },
-    {
      "title": "重构还是消亡，传统商超生存全景研判",
      "link": "https://www.tmtpost.com/8231091.html",
      "pubDate": "Mon, 07 Dec 2026 13:18:46 +0800",
@@ -1890,38 +1954,6 @@ window.INDUSTRY_DATA = {
      "zh": "Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy&apos;s stock fell ~20% in a week (Jason Shubnell/The Block)"
     },
     {
-     "title": "美国手游买量ATT后归因窗口缩到7天，我们该不该把预算全压到SKAdNetwork？",
-     "link": "https://www.baijing.cn/question/639221",
-     "pubDate": "Mon, 07 Dec 2026 05:07:59 +0000",
-     "summary": "我们做一款中度策略手游，北美（美国/加拿大）刚上线两个月，投放团队只有3个人，其中1个还兼着素材剪辑，月买量预算大概8万美元。ATT上线后iOS端SKAdNetwork回传的转化值延迟明显，我们按D7看ROI，结果发现Meta和TikTok后台显示的安装数和Adjust归因对不上，差了将近30%，导致每周排期会上根本没法判断该砍哪个渠道。已经试过把转化值改成粗粒度映射、也拉长了观察周期到14天，但人手不够，素材迭代和数据分析抢同一个人，节奏完全乱。现在纠结的是要不要干脆把iOS预算全压到SKAdNetwork能回传的campaign上，还是保留一部分做增量测试？想听判断标准，不是泛泛的“两边都",
-     "source": "白鲸出海",
-     "zh": "美国手游买量ATT后归因窗口缩到7天，我们该不该把预算全压到SKAdNetwork？"
-    },
-    {
-     "title": "OPPO 欧加电源助手 App 上架苹果 App Store，移动电源状态实时可查",
-     "link": "https://www.ithome.com/1/037/940.htm",
-     "pubDate": "Mon, 07 Dec 2026 05:07:56 GMT",
-     "summary": "IT之家 12 月 7 日消息，OPPO 宣布旗下“欧加电源助手”App 现已上架苹果 App Store，该 App 由广东欢太科技有限公司推出，是一款面向 OPPO / 一加移动电源的智能管理平台，将运行数据监测、历史记录查询及异常预警等功能整合到手机端。 OPPO 表示， 用户可以通过 App 查看充电宝的电流、电压、温度等关键实时数据，直观掌握设备运行状态 。设备数据管理方面，平台支持查询历史异常记录，方便用户回溯设备运行过程中出现的问题，了解设备状态变化。 此外， 欧加电源助手还具备智能异常预警能力，当设备出现异常情况时，可及时向用户推送提醒 ，帮助用户尽早发现潜在问题。",
-     "source": "IT之家",
-     "zh": "OPPO 欧加电源助手 App 上架苹果 App Store，移动电源状态实时可查"
-    },
-    {
-     "title": "消息称 Square Enix 计划在 TGA 2026 颁奖典礼公布新作《最终幻想 17》，游戏将于 2028 年发售",
-     "link": "https://www.ithome.com/1/037/939.htm",
-     "pubDate": "Mon, 07 Dec 2026 05:01:24 GMT",
-     "summary": "IT之家 12 月 7 日消息，据外媒 Tech4Gamers 报道，Square Enix 计划在即将举行的 TGA 2026 颁奖典礼上正式公布《最终幻想 17》，本作预计于 2028 年发售。 据爆料，本作将采用一名女性角色作为主角，她以细剑为武器，能够使用风属性能力，战斗风格主打高速与灵活。Square Enix 似乎有意将其打造成《最终幻想》系列新的代表性角色。 战斗系统方面，本作将在《最终幻想 16》的动作战斗基础上进一步拓展，延续类似《鬼泣》的战斗风格，同时引入可操控的队伍成员，支持玩家在战斗中即时切换角色。此外，游戏还将融入类似《最终幻想 7 重制版》的 ATB 战术系统，玩家",
-     "source": "IT之家",
-     "zh": "消息称 Square Enix 计划在 TGA 2026 颁奖典礼公布新作《最终幻想 17》，游戏将于 2028 年发售"
-    },
-    {
-     "title": "世界第一跨钢拱桥：凤来大溪河特大桥主体完工，310 米高空完成毫米级“握手”",
-     "link": "https://www.ithome.com/1/037/938.htm",
-     "pubDate": "Mon, 07 Dec 2026 04:59:34 GMT",
-     "summary": "IT之家 12 月 7 日消息，据央视新闻报道，12 月 6 日，重庆武隆至两江新区高速公路凤来大溪河特大桥圆满完成全部 T 梁施工任务。这座主跨 580 米的上承式钢箱桁架拱桥， 以世界最大跨径飞越峡谷，主体工程宣告完工 。 凤来大溪河特大桥全长 1,136.7 米， 主桥为跨径 580 米的上承式钢箱桁架拱桥 ，桥面距河面高差逾 310 米。 580 米一跨过谷，意味着这里的每一个构件都偏离了常规尺度：全桥用钢 2.58 万吨，最大单节桁片长 39.5 米、高 18 米、重 425 吨，须在 310 米高空精准对接锁定。主拱肋由两岸拱脚固结段、26 个悬臂拼装节段和跨中合龙段组成。两岸各 ",
-     "source": "IT之家",
-     "zh": "世界第一跨钢拱桥：凤来大溪河特大桥主体完工，310 米高空完成毫米级“握手”"
-    },
-    {
      "title": "商业航天的战略断档",
      "link": "https://www.huxiu.com/article/4911461.html?f=rss",
      "pubDate": "Mon, 07 Dec 2026 12:56:48 +0800",
@@ -1938,14 +1970,6 @@ window.INDUSTRY_DATA = {
      "zh": "谁为商业航天付钱"
     },
     {
-     "title": "美客多墨西哥本土店入驻后，选品备货和退货率怎么控？",
-     "link": "https://www.baijing.cn/question/639220",
-     "pubDate": "Mon, 07 Dec 2026 04:55:57 +0000",
-     "summary": "刚拿到美客多墨西哥本土店入驻资格，团队5个人，主做3C配件，从中国直发小包转本土仓备货。首批选了手机壳和充电线，备了800件发到墨西哥城海外仓，结果手机壳动销只有三成，充电线退货率到12%，主要原因是插头规格和详情页描述不符。已经试过调低售价清库存、改详情页加规格图，但退货还是压不下来，备货资金也占住了。现在卡在选品和备货节奏上：本土店到底该按什么标准筛SKU、首批备多少量、退货率超过多少就该砍掉这个品？想听有墨西哥本土店实操经验的同行怎么定这条线。",
-     "source": "白鲸出海",
-     "zh": "美客多墨西哥本土店入驻后，选品备货和退货率怎么控？"
-    },
-    {
      "title": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation (Nick Lichtenberg/Fortune)",
      "link": "https://www.techmeme.com/261206/p22#a261206p22",
      "pubDate": "Sun, 06 Dec 2026 23:55:01 -0500",
@@ -1954,36 +1978,12 @@ window.INDUSTRY_DATA = {
      "zh": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation (Nick Lichtenberg/Fortune)"
     },
     {
-     "title": "社交媒体正在改变儿童的大脑吗？",
-     "link": "https://www.huxiu.com/article/4911458.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 12:51:05 +0800",
-     "summary": "本文来自微信公众号： 自然系列 ，作者：Nature Portfolio 1972年，社会学家兼犯罪学家Stanley Cohen出版了《民间恶魔与道德恐慌》（Folk Devils and Moral Panics）一书，探讨了“道德恐慌”（moral panic）这一概念：社会时常将某种新出现的现象、行为、身份或群体视为对公众的威胁，并由此陷入集体性的焦虑。这种焦虑通常表现出三个特征：社会领袖“忧心忡忡”并呼吁采取行动；媒体报道呈现出某种特定的模式；以及专家对问题加以剖析，并提出诊断与解决方案。 如今，关于数字媒体和社交媒体对儿童与青少年影响的担忧频频见诸报端，但越来越多的证据表明，这并非",
-     "source": "虎嗅",
-     "zh": "社交媒体正在改变儿童的大脑吗？"
-    },
-    {
      "title": "长三角多地刷新 12 月最高气温纪录",
      "link": "https://www.solidot.org/story?sid=86092",
      "pubDate": "Mon, 07 Dec 2026 12:43:01 +0800",
      "summary": "长三角多地上周末接连刷新 12 月最高气温纪录，其中浙江多地气温突破 30 摄氏度。浙江上周六（12 月 5 日）共有 40 个县（市、区）创下当地 12 月最高气温纪录，其中安吉以 30 摄氏度打破全省 12 月最高气温纪录；这一纪录仅维持一天，就被周日录得 31.7 摄氏度的松阳刷新。杭州上周六以 27.1 摄氏度的气温打破尘封 58 年的 12 月最高气温纪录，周日中午主城区气温进一步攀升至 30.7 摄氏度。上海徐家汇气象站周日也录得 26.7 摄氏度的最高气温，打破前一天刚创下的 25.2 摄氏度纪录，成为该站有气象记录以来 12 月气温最高的一天。此前 12 月的上海最高气温极值为",
      "source": "Solidot",
      "zh": "长三角多地刷新 12 月最高气温纪录"
-    },
-    {
-     "title": "智能体国家：当国家成为一套操作系统",
-     "link": "https://www.huxiu.com/article/4911456.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 12:42:57 +0800",
-     "summary": "本文来自微信公众号： 数旗智酷 ，作者：唐 鹏 如果以数字科技发展历程为坐标，我尝试将“技术不可知论“的境界分为五重境界，最底层的执行者通常利用技术去打造工具或应用，这是”数字乌托邦“的萌芽；往上一层的构建者则试图通过技术去打造平台或生态，事实上他们已经拥有了”权力思维“；第三层则是希望利用技术去驱动一座城市，这开始涉及基础设施、服务与治理；第四层则是利用技术构建国家的操作系统，它需要整合制度、权力与安全的可适配性；位于金字塔尖的则是试图通过技术重塑文明，去刻下可持续繁衍与传承的生存胎记，所谓故事、传说、文化与精神，目前似乎只有美国金融科技公司Strike曾经或现在继续怀有这样的野望。 在城市",
-     "source": "虎嗅",
-     "zh": "智能体国家：当国家成为一套操作系统"
-    },
-    {
-     "title": "Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M (Patrick Hatzis/FreightWaves)",
-     "link": "https://www.techmeme.com/261206/p21#a261206p21",
-     "pubDate": "Sun, 06 Dec 2026 23:40:01 -0500",
-     "summary": "Patrick Hatzis / FreightWaves : Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M &nbsp; &mdash;&nbsp; Augment, a San Francisco-based startup developing AI agents for freight and wholesale dis",
-     "source": "Techmeme",
-     "zh": "Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M (Patrick Hatzis/FreightWaves)"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "New Galaxy S27 Ultra leak points to welcome brightness upgrade",
+     "link": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-screen-brightness-leak-3743323/",
+     "pubDate": "Mon, 07 Dec 2026 06:03:53 +0000",
+     "summary": "This reported figure doesn't apply to outdoor scenarios, but it suggests a welcome improvement.",
+     "source": "Android Authority",
+     "zh": "New Galaxy S27 Ultra leak points to welcome brightness upgrade"
+    },
+    {
+     "title": "Motorola Razr Flex 2027 leak shows how the wide foldable could double as a desk companion",
+     "link": "https://www.androidauthority.com/motorola-razr-flex-2027-cover-screen-leak-3743305/",
+     "pubDate": "Mon, 07 Dec 2026 05:49:05 +0000",
+     "summary": "The upcoming foldable could be useful even when half-open.",
+     "source": "Android Authority",
+     "zh": "Motorola Razr Flex 2027 leak shows how the wide foldable could double as a desk companion"
+    },
     {
      "title": "Google Health 5.14 rolls out with customizable Today tab and sleep upgrades",
      "link": "https://www.androidauthority.com/google-health-5-14-update-customize-today-tab-sleep-upgrade-3743276/",
@@ -2216,22 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Widgets have been around on the iPhone for quite some time, allowing users to customize their home scree",
      "source": "9to5Mac",
      "zh": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone"
-    },
-    {
-     "title": "HomeView is great, but its widgets have room for improvement",
-     "link": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
-     "pubDate": "Sat, 05 Dec 2026 20:06:09 +0000",
-     "summary": "Apple released the HomeView last month, its first smart home display. I’ve been using mine for a handful of weeks, though admittedly I’m not an avid smart home user. For that reason, I’ve been moreso using it as a ambient display, digital photo frame, occasional FaceTime machine, and smart speaker. ",
-     "source": "9to5Mac",
-     "zh": "HomeView is great, but its widgets have room for improvement"
-    },
-    {
-     "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
-     "link": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
-     "pubDate": "Sat, 05 Dec 2026 18:53:27 +0000",
-     "summary": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros , HomeView, MacBook Neo , and so much more, it was an exciting time to be an Apple enthusiast. Despite all of those releases, there’s even more in the pipeline for the first few months of 2027 – and th",
-     "source": "9to5Mac",
-     "zh": "Apple just wrapped up an immense 2026, here’s what’s coming early next year"
     }
    ]
   },
@@ -2242,12 +2242,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack",
+     "link": "https://seekingalpha.com/news/4679825-lg-energy-solution-tesla-and-gm-battery-supplier-halts-global-production-after-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 01:06:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tesla and GM battery supplier LG Energy Solution halts global production after cyberattack"
+    },
+    {
+     "title": "Musk says first SpaceX shares could reach Trump Accounts within a week",
+     "link": "https://seekingalpha.com/news/4679822-musk-says-first-spacex-shares-could-reach-trump-accounts-within-a-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 00:59:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Musk says first SpaceX shares could reach Trump Accounts within a week"
+    },
+    {
+     "title": "TikTok&apos;s $300 million settlement reportedly used for Trump&apos;s D.C. makeover, NYT says",
+     "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+     "pubDate": "Mon, 07 Dec 2026 05:49:05 GMT",
+     "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+     "source": "CNBC",
+     "zh": "TikTok&apos;s $300 million settlement reportedly used for Trump&apos;s D.C. makeover, NYT says"
+    },
+    {
      "title": "CEL-SCI prices $3.85M public offering at $1.00 per share",
      "link": "https://seekingalpha.com/news/4679820-cel-sci-prices-385m-public-offering-at-100-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 00:47:55 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "CEL-SCI prices $3.85M public offering at $1.00 per share"
+    },
+    {
+     "title": "国华智能北上布局：在京建成机器人中试与组装基地",
+     "link": "http://www.eeo.com.cn/2026/1207/1116257.shtml",
+     "pubDate": "Mon, 07 Dec 2026 13:45:58 +0800",
+     "summary": "2026年12月6日，国华智能旗下公司建设的“具身智能共享中试平台”在北京海淀区正式建成投产。该基地总规划面积2万平方米，主要包括机器人的中试平台和组装基地，其中组装基地产能将达1万台以上。 2026年11月发布的《北京市具身智能机器人产业高质量发展行动方案（2026—2028年）》称，北京计划形成20万台/年的整机生产能力。此番国华智能北上布局，恰好契合北京市具身智能产业发展方向。",
+     "source": "经济观察网",
+     "zh": "国华智能北上布局：在京建成机器人中试与组装基地"
+    },
+    {
+     "title": "辽宁省博物馆：从红山到清宫，北方文明的完整链条",
+     "link": "http://www.eeo.com.cn/2026/1207/1116256.shtml",
+     "pubDate": "Mon, 07 Dec 2026 13:45:50 +0800",
+     "summary": "辽宁的历史，是多个文明体系在同一片土地上轮番生长的过程。",
+     "source": "经济观察网",
+     "zh": "辽宁省博物馆：从红山到清宫，北方文明的完整链条"
     },
     {
      "title": "Wall Street begins 23-hour trading",
@@ -2314,14 +2354,6 @@ window.INDUSTRY_DATA = {
      "zh": "Monday's Economic Calendar"
     },
     {
-     "title": "CenterPoint boosts dividend by 4.2% to $0.25 a share",
-     "link": "https://seekingalpha.com/news/4679817-centerpoint-boosts-dividend-by-42-to-025-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 23:56:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "CenterPoint boosts dividend by 4.2% to $0.25 a share"
-    },
-    {
      "title": "蔚来冲刺2026全年盈利目标，李斌称明年将是“关键之年”",
      "link": "http://www.eeo.com.cn/2026/1207/1116210.shtml",
      "pubDate": "Mon, 07 Dec 2026 12:45:04 +0800",
@@ -2330,28 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "蔚来冲刺2026全年盈利目标，李斌称明年将是“关键之年”"
     },
     {
-     "title": "伟伟道来 | 真实表述：伊朗从未离开谈判桌",
-     "link": "http://www.eeo.com.cn/2026/1207/1116209.shtml",
-     "pubDate": "Mon, 07 Dec 2026 12:37:00 +0800",
-     "summary": "美方不排除在某个时间点重启与伊朗的会谈，但不会仅仅为了促成会面而付出代价。",
-     "source": "经济观察网",
-     "zh": "伟伟道来 | 真实表述：伊朗从未离开谈判桌"
-    },
-    {
      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
      "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
      "pubDate": "Mon, 07 Dec 2026 04:36:05 GMT",
      "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
      "source": "CNBC",
      "zh": "Wall Street is no longer going to sleep. What does that mean for global investors?"
-    },
-    {
-     "title": "Altman：数学模型将攻破现有加密体系，我已经看不清2029年以后的样子，需对AI的智能设一个上限",
-     "link": "https://wallstreetcn.com/articles/3787472",
-     "pubDate": "Mon, 07 Dec 2026 12:34:10 +0800",
-     "summary": "OpenAI首席执行官Sam Altman在a16z播客中表示，人类正处在“奇点前夜”，而最反常的体验不是技术本身，是时间感的崩塌——他已经无法对2029年做出有把握的预测。他同时透露，OpenAI正在与其他实验室讨论为AI相对人类的智能设定共同上限，并已发布以“困惑度”为门槛的提案。 Altman在节目中称， 数学模型的快速进步改变了他对密码学的判断。他预计全球会有大量模型在数学上变得极强，而这些模型将发现现有加密体系的严重漏洞。 OpenAI已联合另外七家公司呼吁加快向后量子加密迁移。 Altman提到，华尔街在按“回报递减”定价，旧金山在讨论“递归自我改进前夜”，两种判断的分歧极端到难以",
-     "source": "华尔街见闻",
-     "zh": "Altman：数学模型将攻破现有加密体系，我已经看不清2029年以后的样子，需对AI的智能设一个上限"
     },
     {
      "title": "300741，开盘3分钟涨停！商业航天投资热度高涨 机构密集调研概念股揭晓",
@@ -2368,14 +2384,6 @@ window.INDUSTRY_DATA = {
      "summary": "大消费板块12月7日早盘表现强势，其中食品添加剂与配料方向的 华宝股份 强势封死20%涨停 ；预调酒与 啤酒 板块表现抢眼， 百润股份 涨停， 重庆啤酒 、 燕京啤酒 等拉升；黄酒板块同样强势， 会稽山 涨停， 古越龙山 跟涨。此外， 涪陵榨菜 、 伊利股份 、 中炬高新 等龙头也集体走高。 年底旺季+成本红利 在市场人士看来，近期大消费的走强，核心在于“年底旺季预期”与“成本红利兑现”的共振。 临近春节备货期， 休闲食品 、乳制品及调味品等必选消费需求刚性凸显， 啤酒 也迎来消费场景的恢复；同时，今年以来大豆、包材、大麦等上游原材料价格处于低位，直接推动了相关企业的毛利率修复。相比于高端 白",
      "source": "东方财富资讯",
      "zh": "公募增配+边际反转？大消费集体走强 融资客最新抢筹股曝光"
-    },
-    {
-     "title": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%",
-     "link": "https://wallstreetcn.com/articles/3787471",
-     "pubDate": "Mon, 07 Dec 2026 12:09:32 +0800",
-     "summary": "12月7日，A股早盘震荡下跌，三大股指盘中集体走低，创业板一度跌超1%，黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。 港股早盘冲高回落，恒指、恒科指盘初双双上涨，恒指盘中回落翻绿，恒科指盘中一度涨超1%，随后震荡收窄涨幅，权重科网股多数活跃，腾讯、百度、阿里、美团等上涨，芯片半导体等科技股亦拉升，AI大模型股MINIMAX再度暴涨超10%。债市方面，国债期货集体反弹。商品方面，国内商品期货多数下跌，金属期货逆势走高，核心市场走势： A股 ：截至发稿，沪指跌0.46%，",
-     "source": "华尔街见闻",
-     "zh": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%"
     },
     {
      "title": "黄金多重利好催化！瑞银维持明年5000美元目标(附股)",
@@ -2426,38 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead"
     },
     {
-     "title": "大摩：M4比M3提价60%但仍有竞争力，维持增持MiniMax、目标价300港元",
-     "link": "https://wallstreetcn.com/articles/3787474",
-     "pubDate": "Mon, 07 Dec 2026 11:05:37 +0800",
-     "summary": "摩根士丹利在12月4日发布的研报中指出，MiniMax新旗舰模型M4以2.74万亿总参数、660亿激活参数追平国内3万亿参数阵营，在反蒸馏后的基准测试中击败此前国内最强的K3.1。该行 维持MiniMax“增持”评级，目标价300港元不变 ，对应12月3日收盘价132.60港元有126%的上行空间。 报告称，M4定价较上一代旗舰M3 上调约60% ，但在国内前沿Pro级大模型中仍具竞争力：未命中缓存的输入价格为每百万tokens 5元，缓存读取0.3元，输出20元，低于K3.1 Pro的13元、1.3元和68元，也低于Qwen4-Max-Flash的10元和30元。 大摩将强化学习规模化和AI",
-     "source": "华尔街见闻",
-     "zh": "大摩：M4比M3提价60%但仍有竞争力，维持增持MiniMax、目标价300港元"
-    },
-    {
-     "title": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
-     "link": "https://wallstreetcn.com/articles/3787473",
-     "pubDate": "Mon, 07 Dec 2026 11:03:21 +0800",
-     "summary": "美国司法部长Todd Blanche当地时间12月6日表示， 司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。 这是美国司法部方面首次就这一问题作出明确表态，此前相关说法主要来自特朗普、副总统万斯以及国会听证场合。 据彭博7日报道，Blanche是在ABC《This Week》节目中作出上述表述的。他同时表示，司法部正在对多家可能违反美国出口管制法律的企业展开调查，英伟达一直在配合相关调查。 Blanche对英伟达的评价偏正面。他说：“我们视他们为合作伙伴。他们是一家良好的企业公民，到今天为止仍然如此。”他补充称：“我无法预测未来，但至少到今天为止是这样。” 针对特朗普此前表示司法部",
-     "source": "华尔街见闻",
-     "zh": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪"
-    },
-    {
-     "title": "知名科技投资者Gavin Baker称“许多公司出价高于11月还租不到”，马斯克“大集群算力价格高的令人咋舌”",
-     "link": "https://wallstreetcn.com/articles/3787469",
-     "pubDate": "Mon, 07 Dec 2026 10:56:22 +0800",
-     "summary": "全球人工智能算力租赁市场正经历剧烈的结构性分化， 大规模、高性能GPU集群的租赁溢价持续飙升，成为当前科技巨头与AI实验室争夺的核心资产 。 Atreides Management首席投资官Gavin Baker最新透露， 许多寻求1024个以上GPU集群的公司愿意支付高于11月的价格，但依然“什么都找不到” 。 特斯拉及SpaceX首席执行官马斯克对此予以证实，他感叹 具备出色网络连接的大型连贯GPU集群报价“高得令人咋舌”，甚至让人感觉“几乎是不合理的” 。 这一表态直接反映了AI模型训练支出的加速趋势。随着AI实验室对计算密集型实验的需求激增，高带宽GPU集群已成为绝对的溢价商品。 这种",
-     "source": "华尔街见闻",
-     "zh": "知名科技投资者Gavin Baker称“许多公司出价高于11月还租不到”，马斯克“大集群算力价格高的令人咋舌”"
-    },
-    {
-     "title": "2027见闻历，财经人的桌面必备“神历”",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Mon, 07 Dec 2026 10:52:27 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
      "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
      "pubDate": "Mon, 07 Dec 2026 02:47:29 GMT",
@@ -2466,20 +2442,44 @@ window.INDUSTRY_DATA = {
      "zh": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall"
     },
     {
-     "title": "Bitcoin security fears spur push for cryptographic overhaul",
-     "link": "https://seekingalpha.com/news/4679813-bitcoin-security-fears-spur-push-for-cryptographic-overhaul?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 06 Dec 2026 21:31:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bitcoin security fears spur push for cryptographic overhaul"
+     "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+     "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 02:37:00 GMT",
+     "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+     "source": "MarketWatch",
+     "zh": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip"
     },
     {
-     "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-     "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-     "pubDate": "Mon, 07 Dec 2026 02:20:00 GMT",
-     "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+     "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+     "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+     "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
+     "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
      "source": "CNBC",
-     "zh": "Musk says SpaceX shares could reach Trump Accounts within a week"
+     "zh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’"
+    },
+    {
+     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
+     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+     "source": "MarketWatch",
+     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
+    },
+    {
+     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:15:00 GMT",
+     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+     "source": "MarketWatch",
+     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
+    },
+    {
+     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Sun, 06 Dec 2026 23:00:00 GMT",
+     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+     "source": "MarketWatch",
+     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
     }
    ]
   },

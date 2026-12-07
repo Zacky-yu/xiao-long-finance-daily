@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/7 10:12:05",
+ "generated_at": "2026/12/7 10:31:49",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,78 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "小米 18 手机新色「碎冰紫」官图发布，卢伟冰称其为绝美标准版旗舰",
+     "link": "https://www.ithome.com/1/037/870.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:22:41 GMT",
+     "summary": "IT之家 12 月 7 日消息，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰刚刚公开了小米 18 手机的新色 —— 「碎冰紫」 官图。 卢伟冰称小米 18 为“绝美标准版旗舰”，并公布了新机的外观设计细节： 6.4″ 利落直屏，0.99mm 超窄四等边 小型化火山口 Deco，焕新经典美学 大微弧四曲中框，搭配超大 R 角 据IT之家今日早些时候，小米官方宣布， 全新小米 18 定档 12 月 10 日晚 7 点发布 。从官方放出的预热海报可以看到，小米 18 仍由小米与徕卡联合研发，主打“徕卡光学，传奇一瞬”。",
+     "source": "IT之家",
+     "zh": "小米 18 手机新色「碎冰紫」官图发布，卢伟冰称其为绝美标准版旗舰"
+    },
+    {
+     "title": "酷凛公布 2027 年 IS 系列下压风冷更新计划：60mm 新尝试，共 4 款新品",
+     "link": "https://www.ithome.com/1/037/869.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:22:05 GMT",
+     "summary": "IT之家 12 月 7 日消息，ID-COOLING（酷凛）本月 3 日公布了其下压式风冷散热器 IS 系列的 2027 年更新计划， 预计将有 4 款新品面世 。 IT之家注意到，ID-COOLING 今日对这四款尚未公布的新品进行了简要介绍： IS-67-XT V2 ：现有 67mm 高度型号 IS-67-XT 的继任者，原版为 6 热管铜底 + 正面安装； IS-67-XT CORE ：IS-67-XT V2 的“青春”减配版； IS-60-XT ：60mm 高度上的新尝试； IS-50-XT ：现有 56mm 高度型号 IS-50-XT V3 的继任者，原版为 5 热管直触 + 背锁安",
+     "source": "IT之家",
+     "zh": "酷凛公布 2027 年 IS 系列下压风冷更新计划：60mm 新尝试，共 4 款新品"
+    },
+    {
+     "title": "奥斯卡影后杨紫琼加盟网易《燕云十六声》，武侠破界连接全球玩家",
+     "link": "https://www.ithome.com/1/037/868.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:18:59 GMT",
+     "summary": "IT之家 12 月 7 日消息，网易自研开放世界武侠游戏《燕云十六声》于 12 月 4 日举办二周年发布会，正式提出“破界”核心概念，公布一系列体验优化与内容更新， 并宣布与奥斯卡影后杨紫琼展开合作 。 据官方介绍，从经典功夫电影到国际银幕，杨紫琼以兼具力量感与东方气韵的表演，塑造了多个深入人心的角色，她所展现的坚韧、勇气与侠义精神，与《燕云十六声》着力呈现的武侠气质高度契合。这次合作并非仅仅借助明星影响力扩大声量，更是在共同的文化表达基础上， 将观众熟悉的银幕武侠记忆，与玩家可以亲身探索、参与的数字江湖连接起来 。 发布会中呈现的杨紫琼相关画面，也预示着玩家有望在这片数字江湖中，获得更具深度",
+     "source": "IT之家",
+     "zh": "奥斯卡影后杨紫琼加盟网易《燕云十六声》，武侠破界连接全球玩家"
+    },
+    {
+     "title": "北美站广告ACOS从18%涨到34%，两个人怎么排期才能把优化做扎实？",
+     "link": "https://www.baijing.cn/question/639214",
+     "pubDate": "Mon, 07 Dec 2026 02:17:34 +0000",
+     "summary": "我们做宠物智能饮水机，北美（美国为主、加拿大同步）已经起量，月广告花费大概4万美元，ACOS从三个月前的18%涨到34%，加拿大站更差，接近41%。团队一共5个人，真正能碰广告的只有我和一个运营助理，每周还要分时间处理FBA补货和评论。已经试过把自动广告里高花费低转化的词做否定、把预算往手动精准挪，也调过竞价策略，但一改就掉曝光，两周内订单掉了12%，只好又调回去。现在卡在没人手做持续的分词和竞价迭代，改一次要等一周才有数据。像这种人力下，是应该先砍SKU集中预算，还是先按周固定节奏小步调？判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "北美站广告ACOS从18%涨到34%，两个人怎么排期才能把优化做扎实？"
+    },
+    {
+     "title": "演唱会周边为何能卖千万？",
+     "link": "https://www.huxiu.com/article/4910627.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:11:31 +0800",
+     "summary": "明星演唱会一票难求，粉丝抢不到门票，却在周边产品上疯狂消费。周边收入直接归艺人团队，不用和场馆分成，成为饭圈经济新金矿。粉丝反馈周边品控问题，更关注产品质量，身份展示与情感消费成为新趋势。",
+     "source": "虎嗅",
+     "zh": "演唱会周边为何能卖千万？"
+    },
+    {
+     "title": "OpenAI 营收增速放缓，软银信用风险飙升至 2009 年以来最高水平",
+     "link": "https://www.ithome.com/1/037/865.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:09:03 GMT",
+     "summary": "IT之家 12 月 7 日消息，据彭博社报道，软银集团的信用风险已飙升至 2009 年以来的最高水平，原因是 OpenAI 的营收增长放缓，市场对这家日本科技投资机构能否收回在人工智能领域的巨额投资再度产生担忧。 彭博汇总的数据显示，截至 12 月 5 日东京时间早上 6 点 30 分，软银五年期债务违约保险成本升至约 585 个基点，为 2009 年 8 月之后的最高值。该信用违约互换利差自 11 月 25 日突破 500 个基点后大幅扩大。 软银不断在国内外举债，为其人工智能投资提供资金，但 OpenAI 增长放缓令市场担忧其未来收益。随着债券价格下跌，软银美元债与日元债的利差持续扩大，投",
+     "source": "IT之家",
+     "zh": "OpenAI 营收增速放缓，软银信用风险飙升至 2009 年以来最高水平"
+    },
+    {
+     "title": "撼讯预热新款红魔显卡：有望配备 UV 变色象形文字主题背板，12 月 18 日揭晓",
+     "link": "https://www.ithome.com/1/037/864.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:06:01 GMT",
+     "summary": "IT之家 12 月 7 日消息，AMD AIB 合作伙伴撼讯 (PowerColor) 昨日发布预热，宣布新款 Red Devil（红魔）显卡将于 2026 年 12 月 18 日揭晓。 IT之家注意到， 撼讯的预热短片以石板上的象形文字为主题 。而该企业在今年的 COMPUTEX 台北国际电脑展上就秀出过类似主题的 UV 变色背板方案 ，相信下周五推出的新品将与此有关。 相关阅读： 《 撼讯展出 UV 定制 RX 9070 XT 原型卡：背板雕刻被紫外灯照射即显形，提供四种图案可选 》",
+     "source": "IT之家",
+     "zh": "撼讯预热新款红魔显卡：有望配备 UV 变色象形文字主题背板，12 月 18 日揭晓"
+    },
+    {
+     "title": "被家养熟的胃，比什么都诚实",
+     "link": "https://www.huxiu.com/article/4911375.html?f=rss",
+     "pubDate": "Mon, 07 Dec 2026 10:05:44 +0800",
+     "summary": "本文来自微信公众号： 定格MOMENT ，内容由 《长大以后我就成了你》 和 《我闻到了家的味道》 ，两篇文章组合而成，作者：摄影师YY同学，题图来自：定格MOMENT 《长大以后我就成了你》： 1 最近研究起了白案功夫。 白案确实是个力气活儿，烫面、半烫面、发面，和面、揉面、醒面、擀面，各项工序忙下来往往已经满头大汗。先是葱油饼，再是大馒头，随之而来的手擀面等一众面食都一通百通地在我手下做了出来。 葱油饼的面剂揉好后要尽量擀薄，抹匀油酥后均匀撒上翠绿的葱花和一层薄薄的面粉，再一层一层卷成生坯。这时如果着急，生坯会像抽筋的肌肉一样无论多用力都无法擀开。静置松弛十几分钟等面筋&ldquo;想开了",
+     "source": "虎嗅",
+     "zh": "被家养熟的胃，比什么都诚实"
+    },
+    {
+     "title": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
+     "link": "https://www.ithome.com/1/037/853.htm",
+     "pubDate": "Mon, 07 Dec 2026 02:00:39 GMT",
+     "summary": "IT之家 12 月 7 日消息，成都人形机器人创新中心（以下简称创新中心）今日宣布推出面向工业、工程级的全尺寸人形机器人 —— 鸿鹄贰号 。 创新中心介绍称，作为全球最高全尺寸双足人形机器人整机， 鸿鹄贰号高度达 2.05 米 。凭借自研“最强大脑”、高自由度本体架构、高精度触觉感知，一举突破多项全国、全球纪录。 鸿鹄贰号搭载创新中心自研人形机器人 “最强大脑” ，能够实现环境认知、记忆更新、任务规划与操作执行的端到端协同。接收任务指令后，机器人能够实现连续理解、连续决策、连续执行，在非结构化的复杂工业、工程场景中全自主作业，摆脱预设程序的局限。 在本体运动能力方面，鸿鹄贰号自重 100kg，",
+     "source": "IT之家",
+     "zh": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布"
+    },
+    {
      "title": "阿联酋独立站 COD 拒收率 30%，备货和退货该怎么配？",
      "link": "https://www.baijing.cn/question/639213",
      "pubDate": "Mon, 07 Dec 2026 01:57:21 +0000",
@@ -1776,30 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "Anton Shilov / Tom's Hardware : Micron CEO Sanjay Mehrotra says the company is &ldquo;pretty much out of&rdquo; NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs &nbsp; &mdash;&nbsp; Now way back? &hellip; In an attempt to maximize its earnings and profitabi",
      "source": "Techmeme",
      "zh": "Micron CEO Sanjay Mehrotra says the company is \"pretty much out of\" NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs (Anton Shilov/Tom&apos;s Hardware)"
-    },
-    {
-     "title": "国产高端微波武器系统亮相 2026 中国航展，专门反制蜂群无人机",
-     "link": "https://www.ithome.com/1/037/843.htm",
-     "pubDate": "Mon, 07 Dec 2026 01:53:33 GMT",
-     "summary": "IT之家 12 月 7 日消息，据央视军事 12 月 6 日晚报道，在第十六届中国航展现场， 专门反制蜂群无人机的国产高端微波武器系统亮相 。 报道称，它可以和激光武器、电子干扰设备相结合，形成一整套反无人机系统，更高效率地消灭无人机蜂群。 视频中可以看到一辆白色汽车，把微波、雷达、电子探测设备、操作方舱都集成在了车身底盘中，上面的白色“大平板”就是微波发射阵面。 第 16 届中国航展（2026 珠海航展）于 12 月 7 日至 13 日在广东珠海举办。据介绍，本届航展不仅是一场世界级航空航天盛会，也是一场国际性航空航天及防务盛会，中国空军、海军多型新型装备将同台亮相，新质战斗力建设成果成体系",
-     "source": "IT之家",
-     "zh": "国产高端微波武器系统亮相 2026 中国航展，专门反制蜂群无人机"
-    },
-    {
-     "title": "遇事不决问妈祖：开发者利用苹果 AirPods 陀螺仪打造闽南民俗掷筊 App“博杯”",
-     "link": "https://www.ithome.com/1/037/842.htm",
-     "pubDate": "Mon, 07 Dec 2026 01:53:01 GMT",
-     "summary": "IT之家 12 月 7 日消息，在闽南传统民间信仰中，人们经常通过“掷筊”的方式向妈祖等神明以及自家祖先请示。日常生活中，也有人使用硬币、橡皮擦、鞋子等物品代替传统筊杯。 如今，有开发者 @yetone 推出了一款名为《博杯》的 App，让 AirPods 用户可以直接将耳机掷出，模拟传统掷筊仪式，其实现原理与此前 利用 AirPods 模拟鞭子、鼠标 等玩法类似， 主要通过耳机内置的陀螺仪和运动传感器检测移动状态及变化 。 不过，由于 AirPods 的设计不支持分别读取左右两只耳机的运动传感器数据，最初版本只能使用单只耳机进行操作，无法满足传统掷筊需要同时使用两片筊杯的要求。 随后，@ye",
-     "source": "IT之家",
-     "zh": "遇事不决问妈祖：开发者利用苹果 AirPods 陀螺仪打造闽南民俗掷筊 App“博杯”"
-    },
-    {
-     "title": "华为 MatePad Pro Max 等平板 HarmonyOS 7.0.0.130 新版本详情公布，含 AI 快捷栏、待机屏保等",
-     "link": "https://www.ithome.com/1/037/840.htm",
-     "pubDate": "Mon, 07 Dec 2026 01:52:02 GMT",
-     "summary": "IT之家 12 月 7 日消息，华为 MatePad Pro Max 等平板已于本月初率先推送了鸿蒙 HarmonyOS 7.0.0.130 版本升级，实装了 AI 快捷栏功能，同时还带来了多屏协同解锁能力。 IT之家注意到，华为官方公布了 MatePad Pro Max 系列、MatePad Pro 12 英寸系列此次版本升级带来的新功能详情及演示。 需要注意的是，华为目前常采用分批的方式进行升级推送，未收到更新的用户需继续等待。",
-     "source": "IT之家",
-     "zh": "华为 MatePad Pro Max 等平板 HarmonyOS 7.0.0.130 新版本详情公布，含 AI 快捷栏、待机屏保等"
     },
     {
      "title": "卫星造得越来越便宜，为什么数据还是贵 |商业航天",
@@ -1834,52 +1882,20 @@ window.INDUSTRY_DATA = {
      "zh": "电商已死，死于“利润”而不是“交易”"
     },
     {
-     "title": "Rockstar 设计部门副总裁：《GTA6》各系统彼此关联，改动一个变量就可能引发连锁反应",
-     "link": "https://www.ithome.com/1/037/839.htm",
-     "pubDate": "Mon, 07 Dec 2026 01:37:48 GMT",
-     "summary": "IT之家 12 月 7 日消息，Rockstar Games 设计部门副总裁 Stephen Donkin 表示，《GTA 6》的莱昂尼达州（Leonida）由大量相互关联的游戏系统构成，因此开发团队在调整和优化游戏时面临着不小的挑战。任何一处改动都可能在其他地方引发意想不到的连锁反应，甚至影响原本看似毫不相关的游戏机制。 Stephen Donkin 解释称，开发团队无法通过简单修改某个参数来解决问题或改善游戏体验，因为游戏中的各个系统彼此关联。几乎每次调整都会在游戏其他部分产生一些意料之外的后果，因为所有系统之间都存在相互影响的关系。即使只修改一个变量，也可能导致其他看似无关的系统出现异常",
-     "source": "IT之家",
-     "zh": "Rockstar 设计部门副总裁：《GTA6》各系统彼此关联，改动一个变量就可能引发连锁反应"
-    },
-    {
-     "title": "英特尔第 4 代酷睿 Ultra / 酷睿处理器徽标曝光",
-     "link": "https://www.ithome.com/1/037/838.htm",
-     "pubDate": "Mon, 07 Dec 2026 01:35:15 GMT",
-     "summary": "IT之家 12 月 7 日消息，微博消息源 @笔电情报站 本月 4 日曝光了英特尔第 4 代酷睿 Ultra、第 4 代酷睿处理器的徽标资源： 可以看到，这两套徽标中包含两个有趣的情况： 第 4 代酷睿 Ultra X5 系列处理器 、 第 4 代酷睿 9 系列处理器 。 第 4 代酷睿 Ultra X5 系列处理器 英特尔在第 3 代酷睿 Ultra 处理器中推出了酷睿 Ultra 5 处理器 338H。这一型号是 \"Panther Lake 12Xe\" 大核显处理器的降级版本，其 10 个 Xe 核心的 GPU 虽然不如全规格的 X7 / X9 高阶型号，但规模仍远胜于其它 \"Panthe",
-     "source": "IT之家",
-     "zh": "英特尔第 4 代酷睿 Ultra / 酷睿处理器徽标曝光"
-    },
-    {
-     "title": "“吸金”超百亿后，脑机接口拼什么？",
-     "link": "https://www.huxiu.com/article/4911392.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 09:35:08 +0800",
-     "summary": "本文来自微信公众号： 财联社 ，作者：王俊仙 于淼 2026年被称为脑机接口“临床应用元年”。这一年，首款植入式脑机接口医疗器械获批上市并开出首张处方，赛道融资规模预估已突破百亿元，多家头部企业启动上市进程，脑机接口正加速从实验室走向临床和市场。 热度之下，“场景”仍然是行业的“终极命题”。严肃医疗是技术攻坚和资本投入最集中的方向，但周期长、兑现慢；消费级产品早已进入市场，数量最多，却良莠不齐；工业、军事等新场景也在起步。哪些场景能率先跑通商业闭环？不同场景的价值锚点又在哪里？ 从更长远看，脑机接口还被视作AI时代人机交互的关键桥梁，有专家将其比作AI时代的“文艺复兴”。但要走到那一步，行业仍",
-     "source": "虎嗅",
-     "zh": "“吸金”超百亿后，脑机接口拼什么？"
-    },
-    {
-     "title": "新一代机器人走进了果园",
-     "link": "https://www.huxiu.com/article/4911389.html?f=rss",
-     "pubDate": "Mon, 07 Dec 2026 09:34:32 +0800",
-     "summary": "本文来自微信公众号： 具身志 ，作者：仲庆元 报道提要 新一代机器人正在挑战传统农机难以承担的工作，而农业生产自身的规律，也可能改变机器人的技术路线、产品设计与经营方式。 机器可以等着水果成熟，成熟的水果却很难等着机器。 在云南澄江，一家拥有799亩蓝莓种植基地的农业公司，已经用上了滴灌、无土栽培等现代农业技术。 可到了蓝莓采摘旺季，这家公司的每日用工需求，仍然会从平时的70至80人增加到500多人。 过去几十年，农业机械已经接手了大量农活，但在许多果园里，寻找成熟的水果，再用手把它们一颗一颗摘下来，依然是机器不太擅长的工作。 如今，新一代机器人开始向这些工作发起挑战。 11月27日，央视报道",
-     "source": "虎嗅",
-     "zh": "新一代机器人走进了果园"
-    },
-    {
-     "title": "微软 Win11 改进文件夹被占用弹窗：将直接显示占用程序名称",
-     "link": "https://www.ithome.com/1/037/837.htm",
-     "pubDate": "Mon, 07 Dec 2026 01:33:01 GMT",
-     "summary": "IT之家 12 月 7 日消息，想必所有 Windows 用户都遇到过这个经典提示：文件资源管理器提示文件夹“正在被另一程序使用”，无法删除、移动或重命名。以往只能自己猜、在任务管理器里挨个排查，或者直接重启电脑。这个痛点会在后续 Windows 版本中得到改善，不再需要第三方工具查占用进程。 在新版预览版 Build 26340.10147 中，文件资源管理器悄悄加入了这项实用升级。微软说明：当文件夹因被其他程序占用而无法操作时，系统会尽可能显示对应的应用名称，方便用户关闭程序后重试。 Windows 早就有“文件夹正在使用”的提示，但旧弹窗的短板是： 经常不告诉你到底是哪个软件占用 。哪怕",
-     "source": "IT之家",
-     "zh": "微软 Win11 改进文件夹被占用弹窗：将直接显示占用程序名称"
-    },
-    {
      "title": "日本短剧App投放跑量后，充值回款周期多少天算正常？",
      "link": "https://www.baijing.cn/question/639212",
      "pubDate": "Mon, 07 Dec 2026 01:25:07 +0000",
      "summary": "日本短剧App起量中，投TikTok和Google UAC为主，月投放预算约15万美元，团队8人。用户充值走App Store/Google Play内购加本地运营商代扣，现在内购回款到公司账户约45天，运营商代扣要60天以上，现金流压得很紧。试过接入第三方支付聚合缩短到T+7，但日本用户对内购外支付信任度低，转化率掉了约18%。卡在回款周期和转化率之间怎么取舍——日本市场短剧App内购回款45天是否已经算正常水平，还是该继续压运营商代扣这条线？",
      "source": "白鲸出海",
      "zh": "日本短剧App投放跑量后，充值回款周期多少天算正常？"
+    },
+    {
+     "title": "How is this not a war",
+     "link": "https://ai-watch.live/event/hk-water-supplies-department-e-application-breach",
+     "pubDate": "Mon, 07 Dec 2026 01:03:34 +0000",
+     "summary": "Article URL: https://ai-watch.live/event/hk-water-supplies-department-e-application-breach Comments URL: https://news.ycombinator.com/item?id=50789720 Points: 5 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "How is this not a war"
     },
     {
      "title": "北美独立站 Shopify 转化率卡在 0.9%，三人团队该先动哪一环？",
@@ -1914,18 +1930,10 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent (Sarah N. Lynch/CBS News)"
     },
     {
-     "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
-     "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
-     "pubDate": "Sun, 06 Dec 2026 23:51:36 +0000",
-     "summary": "Article URL: http://fyne.io/blog/2026/12/06/fyshos-0.1/ Comments URL: https://news.ycombinator.com/item?id=50789171 Points: 11 # Comments: 14",
-     "source": "Hacker News",
-     "zh": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash"
-    },
-    {
      "title": "\"ARR\" Stands for \"Fraud\"",
      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
      "pubDate": "Sun, 06 Dec 2026 23:45:32 +0000",
-     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 67 # Comments: 19",
+     "summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 75 # Comments: 23",
      "source": "Hacker News",
      "zh": "\"ARR\" Stands for \"Fraud\""
     },
@@ -1941,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "French chateau owner takes Google to court over fake reviews",
      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
      "pubDate": "Sun, 06 Dec 2026 23:06:06 +0000",
-     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 62 # Comments: 24",
+     "summary": "Article URL: https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140 Comments URL: https://news.ycombinator.com/item?id=50788870 Points: 65 # Comments: 25",
      "source": "Hacker News",
      "zh": "French chateau owner takes Google to court over fake reviews"
     },
@@ -1949,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/",
      "pubDate": "Sun, 06 Dec 2026 22:59:51 +0000",
-     "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 21 # Comments: 1",
+     "summary": "Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/ Comments URL: https://news.ycombinator.com/item?id=50788834 Points: 26 # Comments: 3",
      "source": "Hacker News",
      "zh": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool"
     },
@@ -1957,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
      "link": "https://twitter.com/game00dev/status/2129709935953076495",
      "pubDate": "Sun, 06 Dec 2026 22:53:09 +0000",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 133 # Comments: 32",
+     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 144 # Comments: 36",
      "source": "Hacker News",
      "zh": "Claude now burns your own tokens preparing bug reports for Anthropic"
     },
@@ -1965,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
      "link": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
      "pubDate": "Sun, 06 Dec 2026 22:32:45 +0000",
-     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 113 # Comments: 43",
+     "summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 119 # Comments: 46",
      "source": "Hacker News",
      "zh": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
     },
@@ -1976,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Satya Nadella / sn scratchpad : AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence &nbsp; &mdash;&nbsp; There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of b",
      "source": "Techmeme",
      "zh": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)"
-    },
-    {
-     "title": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
-     "link": "https://www.techmeme.com/261206/p12#a261206p12",
-     "pubDate": "Sun, 06 Dec 2026 15:40:01 -0500",
-     "summary": "Raphael Satter / Reuters : Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research &nbsp; &mdash;&nbsp; The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography",
-     "source": "Techmeme",
-     "zh": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)"
     }
    ]
   },
@@ -2242,6 +2242,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "GTA6大卖，游戏公司还敢冒险吗？",
+     "link": "http://www.eeo.com.cn/2026/1207/1116020.shtml",
+     "pubDate": "Mon, 07 Dec 2026 10:25:51 +0800",
+     "summary": "《侠盗猎车手6》（GTA6）创商业神话背后，是超过八年的开发周期和十亿美元级别的成本估算。当一款游戏的投入达到如此规模，还有多少公司玩得起超级大作？",
+     "source": "经济观察网",
+     "zh": "GTA6大卖，游戏公司还敢冒险吗？"
+    },
+    {
+     "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+     "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+     "pubDate": "Mon, 07 Dec 2026 02:20:00 GMT",
+     "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+     "source": "CNBC",
+     "zh": "Musk says SpaceX shares could reach Trump Accounts within a week"
+    },
+    {
      "title": "萨比赫遇袭身亡",
      "link": "https://finance.eastmoney.com/news/1959,202612073948723876.html",
      "pubDate": "Mon, 07 Dec 2026 09:55:40 +0800",
@@ -2322,6 +2338,22 @@ window.INDUSTRY_DATA = {
      "zh": "那些从不检查作业的妈妈，养出的孩子怎么样了？"
     },
     {
+     "title": "LG新能源遭网络攻击：全球IT系统先行关停，两小时后全球工厂停产",
+     "link": "https://wallstreetcn.com/articles/3787466",
+     "pubDate": "Mon, 07 Dec 2026 09:26:23 +0800",
+     "summary": "LG Energy Solution（LG新能源）在检测到外部网络攻击后，选择先切断全球IT系统，再让全球工厂停产。 据彭博报道，该公司于12月6日凌晨检测到网络攻击， 约两小时三十分钟后封锁了韩国及海外的网络系统，随后暂停了包括忠清北道梧仓1、2号工厂在内的所有全球生产基地的运转 。公司在一份声明和监管文件中表示， 主动下线系统是为了防止损害进一步扩散。 公司称已获得应对此次网络事件的技术方案，并完成了在所有系统上的部署，目前正进行系统恢复与安全验证。复产将按各厂区安全检查结果分阶段推进，具体重启时间表待确认后公布。公司预计可在较短时间内恢复正常生产。 事件已上报韩国互联网与安全局等相关机构",
+     "source": "华尔街见闻",
+     "zh": "LG新能源遭网络攻击：全球IT系统先行关停，两小时后全球工厂停产"
+    },
+    {
+     "title": "比特币“量子崩盘”、黄金的机会来了？高盛、瑞银齐声看多：想卖金的都已卖完",
+     "link": "https://wallstreetcn.com/articles/3787467",
+     "pubDate": "Mon, 07 Dec 2026 09:26:13 +0800",
+     "summary": "美国国家安全局（NSA）上周发出“立即转向后量子”的紧急指令，直接点燃市场对比特币加密安全性的担忧。比特币自通知发出后累计下跌26%，上周五夜间跌破4.2万美元，本周一最低触及4.08万美元。与此同时，黄金期货从周二夜间约3600美元的低点回升，周末收于3783美元，涨幅约5%。 资金面的信号同样鲜明。据美银首席策略师Michael Hartnett的数据，截至周三当周，加密基金净流出创纪录的32亿美元，而此后卖压仍在加剧。高盛黄金期货分析师Robert Quinn的报告则将这段时间量化为：12月1日至4日，2月黄金期货上涨4.3%，同期12月比特币期货下跌19.3%。 高盛和瑞银认为，经历长",
+     "source": "华尔街见闻",
+     "zh": "比特币“量子崩盘”、黄金的机会来了？高盛、瑞银齐声看多：想卖金的都已卖完"
+    },
+    {
      "title": "12月7日集合竞价：华映科技、格尔软件4连板",
      "link": "https://stock.eastmoney.com/news/11752,202612073948701365.html",
      "pubDate": "Mon, 07 Dec 2026 09:26:10 +0800",
@@ -2362,12 +2394,44 @@ window.INDUSTRY_DATA = {
      "zh": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’"
     },
     {
+     "title": "美股23小时交易，对A股影响几何？",
+     "link": "https://wallstreetcn.com/articles/3787465",
+     "pubDate": "Mon, 07 Dec 2026 08:49:45 +0800",
+     "summary": "美国证券交易委员会已批准五家交易所（Nasdaq、NYSEArca、CboeEDGX、MEMX、24X）实施“23/5”交易制度，计划于当地时间2026年12月6日晚正式启动：每周5天、每日23小时连续开放交易，仅保留20:00-21:00一小时维护窗口。 美股交易时段将大幅延伸至亚洲交易时间。 以美东冬令时计，A股交易时段（北京时间9:30–15:00，对应美东前一日20:30至次日2:00）将与美股交易所开放时段高度重叠。 市场上有不少声音将其解读为美国争夺全球流动性、强化资金虹吸效应的又一步棋，担心对A股造成冲击。我们认为从交易机制、市场微观结构和历史经验出发，美股延长交易时段对A股流动",
+     "source": "华尔街见闻",
+     "zh": "美股23小时交易，对A股影响几何？"
+    },
+    {
      "title": "十大券商看后市｜A股仍在反弹周期中 行情或以结构性为主",
      "link": "https://stock.eastmoney.com/news/11215,202612073948683178.html",
      "pubDate": "Mon, 07 Dec 2026 08:42:32 +0800",
      "summary": "上周，A股先扬后稳。随着重要会议临近，反弹能否延续？ 澎湃新闻收集了10家券商的观点，大部分券商认为，当前A股 政策底基本明朗 ，国内政策对于市场整体表态积极，因此市场下行风险相对有限，主要指数的走势仍在 反弹周期 之中。但由于海外扰动仍在，因此市场整体或将以 震荡蓄势 为主。 中信建投 证券表示，国常会强化稳市机制，政策底基本明朗，叠加年底重要经济会议临近，相关表述有望对市场形成支撑。但海外流动性及AI产业不确定性仍存， 行情或以结构性为主 。 “‘国家队’稳市机制已在此前国常会层面得到确认，资本市场投融资 综合 改革有望持续深化，政策预期对下方空间形成有效支撑。但反弹持续性仍受外部变量扰动",
      "source": "东方财富资讯",
      "zh": "十大券商看后市｜A股仍在反弹周期中 行情或以结构性为主"
+    },
+    {
+     "title": "艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治",
+     "link": "https://wallstreetcn.com/articles/3787464",
+     "pubDate": "Mon, 07 Dec 2026 08:38:30 +0800",
+     "summary": "以色列前军方负责人艾森科特已正式向以色列总统通报其成功组建新一届政府，这一历史性动作标志着内塔尼亚胡长达数十年的政治主导地位即将终结。 据 新华社 报道，在午夜最后期限到来的前几小时， 获授权组阁的正直党领导人艾森科特于12月6日晚间正式通知总统赫尔佐格，他已完成组阁任务，并将于未来一周内提交议会进行信任投票。 艾森科特在声明中指责即将卸任的内塔尼亚胡政府将政治利益置于国家利益之上，并表示现在是“拉下紧急制动闸”的时候。赫尔佐格则回应呼吁，必须避免再次举行选举，以防止国家陷入分裂。 据媒体报道，如果议会投票通过，这将是以色列历史上首次由少数派政府在议会任期伊始就直接掌权。 目前，该联盟的生存完",
+     "source": "华尔街见闻",
+     "zh": "艾森科特宣布成功组建以色列政府，推翻内塔尼亚胡长期统治"
+    },
+    {
+     "title": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作",
+     "link": "https://wallstreetcn.com/articles/3787463",
+     "pubDate": "Mon, 07 Dec 2026 08:35:12 +0800",
+     "summary": "美国国家安全局（NSA）正考虑对人工智能企业开展密码学研究施加全面限制，涉及安全许可、成果预审等多项要求。 12月7日，据路透社援引两名知情人士报道，此前谷歌、OpenAI和Anthropic已应NSA要求暂停相关研究。若相关规则落地，将是美国自上世纪90年代以来对密码技术最严格的管控。 知情人士称，NSA拟议的规则包括： 要求从事敏感密码学研究的AI行业人员取得美国政府签发的安全许可；限制商业AI用户发现加密算法弱点的能力；AI辅助破译工作若取得重大发现，NSA有权先行审阅。 谷歌、OpenAI和Anthropic已暂停AI驱动的密码学研究。 实际上，据知情人士，谷歌的相关研究在11月基本停",
+     "source": "华尔街见闻",
+     "zh": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作"
+    },
+    {
+     "title": "纵火者来卖灭火器！银行业怒斥AI巨头",
+     "link": "https://wallstreetcn.com/articles/3787462",
+     "pubDate": "Mon, 07 Dec 2026 08:24:06 +0800",
+     "summary": "摩根大通CEO戴蒙（Jamie Dimon）把当下银行业的处境比作“从纵火犯手里买灭火器”。 据英国《金融时报》12月6日报道，知情人士透露，Dimon在上月一次活动上作出上述表态，而就在几天前，摩根大通刚发生一起影响消费者业务的重大系统故障。另有两家大型银行的高管私下表示，他们同样对为修补AI暴露出的漏洞而向前沿模型厂商付费感到不满。 据报道，这已形成一种模式： AI先制造问题，科技公司再以收费方式提供解决方案。 一位资深银行顾问形容，银行高管们的情绪 “用恼火来形容都算轻的” 。 事态在上周进一步升温。 美国国家安全局（NSA）表示，科技公司披露的新发现对加密系统构成“重大威胁”。 银行业",
+     "source": "华尔街见闻",
+     "zh": "纵火者来卖灭火器！银行业怒斥AI巨头"
     },
     {
      "title": "DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny",
@@ -2394,28 +2458,12 @@ window.INDUSTRY_DATA = {
      "zh": "Rising NFL costs test fans’ loyalty and spending limits"
     },
     {
-     "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-     "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 23:30:00 GMT",
-     "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-     "source": "MarketWatch",
-     "zh": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
-    },
-    {
      "title": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls",
      "link": "https://seekingalpha.com/news/4679808-lawmakers-press-lutnick-on-nvidia-exports-weigh-tighter-chip-controls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 18:21:55 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls"
-    },
-    {
-     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 23:15:00 GMT",
-     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-     "source": "MarketWatch",
-     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
     },
     {
      "title": "Here are the major earnings before the open Monday",
@@ -2426,60 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "以下是周一开盘前的主要财报"
     },
     {
-     "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 23:00:00 GMT",
-     "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-     "source": "MarketWatch",
-     "zh": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?"
-    },
-    {
-     "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-     "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 22:46:00 GMT",
-     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-     "source": "MarketWatch",
-     "zh": "Jensen Huang’s Senate performance was revealing — but not because of his answers"
-    },
-    {
      "title": "Verastem reports tumor responses in early lung cancer trial",
      "link": "https://seekingalpha.com/news/4679805-verastem-reports-tumor-responses-in-early-lung-cancer-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 06 Dec 2026 17:38:47 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Verastem reports tumor responses in early lung cancer trial"
-    },
-    {
-     "title": "Israel’s Eisenkot says he can form government",
-     "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-     "pubDate": "Sun, 06 Dec 2026 21:30:14 GMT",
-     "summary": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
-     "source": "Financial Times",
-     "zh": "Israel’s Eisenkot says he can form government"
-    },
-    {
-     "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-     "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-     "pubDate": "Sun, 06 Dec 2026 20:23:06 GMT",
-     "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-     "source": "CNBC",
-     "zh": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
-    },
-    {
-     "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-     "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 18:41:00 GMT",
-     "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-     "source": "MarketWatch",
-     "zh": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine."
-    },
-    {
-     "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-     "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-     "pubDate": "Sun, 06 Dec 2026 18:39:00 GMT",
-     "summary": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
-     "source": "MarketWatch",
-     "zh": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda."
     }
    ]
   },

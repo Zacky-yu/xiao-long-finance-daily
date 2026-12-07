@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 07:51:58",
+ "generated_at": "2026/12/8 07:56:07",
  "recent_days": 7,
  "industries": [
   {
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)",
+     "link": "https://www.techmeme.com/261207/p61#a261207p61",
+     "pubDate": "Mon, 07 Dec 2026 18:50:12 -0500",
+     "summary": "New York Times : Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA &nbsp; &mdash;&nbsp; Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm wit",
+     "source": "Techmeme",
+     "zh": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)"
+    },
+    {
      "title": "美团被撞了一下腰",
      "link": "https://www.huxiu.com/article/4911277.html?f=rss",
      "pubDate": "Tue, 08 Dec 2026 07:35:31 +0800",
@@ -1952,14 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
      "source": "TechCrunch",
      "zh": "Meet the quantum diamond microscope — it could soon peer inside your brain"
-    },
-    {
-     "title": "JD Vance says Jensen Huang was told he isn&apos;t under DOJ investigation, \"and he hasn&apos;t been\", and Huang&apos;s testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
-     "link": "https://www.techmeme.com/261207/p55#a261207p55",
-     "pubDate": "Mon, 07 Dec 2026 14:50:00 -0500",
-     "summary": "Kevin Breuninger / CNBC : JD Vance says Jensen Huang was told he isn't under DOJ investigation, &ldquo;and he hasn't been&rdquo;, and Huang's testimony shows Congress should tighten export controls &nbsp; &mdash;&nbsp; Nvidia CEO Jensen Huang's testimony last week underscored the need for Congress t",
-     "source": "Techmeme",
-     "zh": "JD Vance says Jensen Huang was told he isn&apos;t under DOJ investigation, \"and he hasn&apos;t been\", and Huang&apos;s testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)"
     },
     {
      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
@@ -2242,52 +2242,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "隆鑫通用：融资净偿还2067.68万元，融资余额1.41亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612083949459686.html",
-     "pubDate": "Tue, 08 Dec 2026 07:44:55 +0800",
-     "summary": "交易所最新数据显示，隆鑫通用于2026年12月7日获融资买入1377.43万元，融资偿还3445.12万元， 当日融资净偿还2067.68万元。 目前，该股融资余额1.41亿，占流通市值比例为0.41%。 该股当日融券卖出1.78万股，融券偿还1.93万股， 融券净偿还1500股。 目前，该股融券余量59.66万股，融券余额1007.66万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容",
+     "title": "斯瑞新材：融资净买入98.13万元，融资余额5.1亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612083949462145.html",
+     "pubDate": "Tue, 08 Dec 2026 07:45:09 +0800",
+     "summary": "交易所最新数据显示，斯瑞新材于2026年12月7日获融资买入2199.13万元，融资偿还2100.99万元， 当日融资净买入98.13万元。 目前，该股融资余额5.10亿，占流通市值比例为2.94%。 该股当日融券卖出8900股，融券偿还400股， 融券净卖出8500股。 目前，该股融券余量11.66万股，融券余额260.23万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
      "source": "东方财富股票",
-     "zh": "隆鑫通用：融资净偿还2067.68万元，融资余额1.41亿元"
+     "zh": "斯瑞新材：融资净买入98.13万元，融资余额5.1亿元"
     },
     {
-     "title": "金诚信：融资净买入1057.44万元，融资余额3.19亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612083949458625.html",
-     "pubDate": "Tue, 08 Dec 2026 07:44:50 +0800",
-     "summary": "交易所最新数据显示，金诚信于2026年12月7日获融资买入3192.90万元，融资偿还2135.47万元， 当日融资净买入1057.44万元。 目前，该股融资余额3.19亿，占流通市值比例为1.10%。 该股当日融券卖出1700股，融券偿还0股， 融券净卖出1700股。 目前，该股融券余量30.17万股，融券余额1353.96万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
+     "title": "合合信息：融资净买入348.81万元，融资余额5.91亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612083949461714.html",
+     "pubDate": "Tue, 08 Dec 2026 07:45:07 +0800",
+     "summary": "交易所最新数据显示，合合信息于2026年12月7日获融资买入1815.20万元，融资偿还1466.39万元， 当日融资净买入348.81万元。 目前，该股融资余额5.91亿，占流通市值比例为4.74%。 该股当日融券卖出1200股，融券偿还0股， 融券净卖出1200股。 目前，该股融券余量4.06万股，融券余额366.4万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任",
      "source": "东方财富股票",
-     "zh": "金诚信：融资净买入1057.44万元，融资余额3.19亿元"
+     "zh": "合合信息：融资净买入348.81万元，融资余额5.91亿元"
     },
     {
-     "title": "鲁抗医药：融资净偿还300.69万元，融资余额4.62亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612083949457598.html",
-     "pubDate": "Tue, 08 Dec 2026 07:44:36 +0800",
-     "summary": "交易所最新数据显示，鲁抗医药于2026年12月7日获融资买入948.30万元，融资偿还1248.98万元， 当日融资净偿还300.69万元。 目前，该股融资余额4.62亿，占流通市值比例为7.10%。 该股当日融券卖出1.38万股，融券偿还1.23万股， 融券净卖出1500股。 目前，该股融券余量36.82万股，融券余额237.12万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致",
+     "title": "品高股份：融资净买入602.67万元，融资余额3.51亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612083949461671.html",
+     "pubDate": "Tue, 08 Dec 2026 07:45:07 +0800",
+     "summary": "交易所最新数据显示，品高股份于2026年12月7日获融资买入3802.81万元，融资偿还3200.14万元， 当日融资净买入602.67万元。 目前，该股融资余额3.51亿，占流通市值比例为4.11%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "鲁抗医药：融资净偿还300.69万元，融资余额4.62亿元"
+     "zh": "品高股份：融资净买入602.67万元，融资余额3.51亿元"
     },
     {
-     "title": "中科飞测：融资净买入5609.86万元，融资余额4.68亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612083949457340.html",
-     "pubDate": "Tue, 08 Dec 2026 07:44:35 +0800",
-     "summary": "交易所最新数据显示， 中科飞测 于2026年12月7日获融资买入1.74亿元，融资偿还1.18亿元， 当日融资净买入5609.86万元。 目前，该股融资余额4.68亿，占流通市值比例为0.45%。 该股当日融券卖出4019股，融券偿还5.87万股， 融券净偿还5.47万股。 目前，该股融券余量18.26万股，融券余额5372.2万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内",
+     "title": "宏力达：融资净偿还25.07万元，融资余额1.94亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612083949461425.html",
+     "pubDate": "Tue, 08 Dec 2026 07:45:06 +0800",
+     "summary": "交易所最新数据显示，宏力达于2026年12月7日获融资买入649.96万元，融资偿还675.03万元， 当日融资净偿还25.07万元。 目前，该股融资余额1.94亿，占流通市值比例为4.94%。 该股当日无融券交易。目前，该股融券余量9769股，融券余额27.40万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
      "source": "东方财富股票",
-     "zh": "中科飞测：融资净买入5609.86万元，融资余额4.68亿元"
+     "zh": "宏力达：融资净偿还25.07万元，融资余额1.94亿元"
     },
     {
-     "title": "上港集团：融资净偿还605.76万元，融资余额7.44亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612083949457227.html",
-     "pubDate": "Tue, 08 Dec 2026 07:44:35 +0800",
-     "summary": "交易所最新数据显示，上港集团于2026年12月7日获融资买入1665.17万元，融资偿还2270.92万元， 当日融资净偿还605.76万元。 目前，该股融资余额7.44亿，占流通市值比例为0.53%。 该股当日融券卖出8500股，融券偿还7.59万股， 融券净偿还6.74万股。 目前，该股融券余量34.64万股，融券余额208.53万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引",
+     "title": "上纬新材：融资净偿还8802.37万元，融资余额8.27亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612083949461325.html",
+     "pubDate": "Tue, 08 Dec 2026 07:45:06 +0800",
+     "summary": "交易所最新数据显示，上纬新材于2026年12月7日获融资买入1.28亿元，融资偿还2.16亿元， 当日融资净偿还8802.37万元。 目前，该股融资余额8.27亿，占流通市值比例为1.18%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "上港集团：融资净偿还605.76万元，融资余额7.44亿元"
+     "zh": "上纬新材：融资净偿还8802.37万元，融资余额8.27亿元"
     },
     {
-     "title": "工业富联：融资净买入1.8亿元，融资余额59.01亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612083949456951.html",
-     "pubDate": "Tue, 08 Dec 2026 07:44:32 +0800",
-     "summary": "交易所最新数据显示，工业富联于2026年12月7日获融资买入4.58亿元，融资偿还2.78亿元， 当日融资净买入1.8亿元。 目前，该股融资余额59.01亿，占流通市值比例为0.78%。 该股当日融券卖出1.41万股，融券偿还15.67万股， 融券净偿还14.26万股。 目前，该股融券余量33.62万股，融券余额1286.97万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
+     "title": "江河集团：融资净买入50.19万元，融资余额5543.9万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612083949461251.html",
+     "pubDate": "Tue, 08 Dec 2026 07:45:05 +0800",
+     "summary": "交易所最新数据显示，江河集团于2026年12月7日获融资买入718.91万元，融资偿还668.73万元， 当日融资净买入50.19万元。 目前，该股融资余额5543.90万，占流通市值比例为0.35%。 该股当日融券卖出8000股，融券偿还7500股， 融券净卖出500股。 目前，该股融券余量6.29万股，融券余额87.43万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承",
      "source": "东方财富股票",
-     "zh": "工业富联：融资净买入1.8亿元，融资余额59.01亿元"
+     "zh": "江河集团：融资净买入50.19万元，融资余额5543.9万元"
     },
     {
      "title": "EQT CEO says permitting reforms could spark surge in pipeline construction to meet demand",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 02:32:10",
+ "generated_at": "2026/12/8 02:52:09",
  "recent_days": 7,
  "industries": [
   {
@@ -9,14 +9,6 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
-    {
-     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
-     "link": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-     "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
-     "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
-     "source": "KDnuggets",
-     "zh": "Scrape Images, PDFs, and Videos with Python in 2 Lines"
-    },
     {
      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
@@ -56,14 +48,6 @@ window.INDUSTRY_DATA = {
      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
      "source": "TechCrunch AI",
      "zh": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety"
-    },
-    {
-     "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
-     "link": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines",
-     "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
-     "summary": "Learn how Apache Iceberg handles adding, dropping, renaming, and widening columns across Apache Spark and BigQuery on Google Cloud, and how to build a schema gate that applies safe changes and blocks breaking ones.",
-     "source": "KDnuggets",
-     "zh": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines"
     },
     {
      "title": "GPT-6.3，曝光了！效果拉爆Gemini",
@@ -248,6 +232,22 @@ window.INDUSTRY_DATA = {
      "summary": "This was probably inevitable.",
      "source": "TechCrunch AI",
      "zh": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+    },
+    {
+     "title": "NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=3&sn=820a791c93e190f2322f493fefc80dfc",
+     "pubDate": "Sun, 06 Dec 2026 17:03:00 +0800",
+     "summary": "让 AI 在嘈杂中听清目标人声。",
+     "source": "机器之心",
+     "zh": "NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取"
+    },
+    {
+     "title": "GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=2&sn=93564b678b50e517ed0b8e95b5057763",
+     "pubDate": "Sun, 06 Dec 2026 17:03:00 +0800",
+     "summary": "通用模型也要改写3D视觉领域了吗？",
+     "source": "机器之心",
+     "zh": "GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项"
     }
    ]
   },
@@ -642,6 +642,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+     "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+     "pubDate": "Mon, 07 Dec 2026 18:39:09 +0000",
+     "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+     "source": "TechCrunch Transport",
+     "zh": "Wing and DoorDash ramp up as drone delivery goes mainstream"
+    },
+    {
      "title": "BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one",
      "link": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/",
      "pubDate": "Mon, 07 Dec 2026 17:47:43 +0000",
@@ -816,14 +824,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
      "source": "TechCrunch Transport",
      "zh": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck"
-    },
-    {
-     "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-     "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-     "pubDate": "Wed, 02 Dec 2026 21:41:32 +0000",
-     "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
-     "source": "TechCrunch Transport",
-     "zh": "Waymo is opening its robotaxi services to teens in 6 more cities"
     }
    ]
   },
@@ -833,6 +833,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Abu Dhabi's XRG, Aramco-Backed MidOcean Weigh Joint Bid for Santos",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Abu-Dhabis-XRG-Aramco-Backed-MidOcean-Weigh-Joint-Bid-for-Santos.html",
+     "pubDate": "Mon, 07 Dec 2026 12:30:00 -0600",
+     "summary": "Abu Dhabi's XRG and MidOcean Energy are in early talks over a joint takeover of Santos, Bloomberg reported on Monday. The report came five days after MidOcean bought 13.05% of the Australian gas producer and said it had no current intention of making a takeover offer. No bid has been made, and the t",
+     "source": "OilPrice",
+     "zh": "Abu Dhabi's XRG, Aramco-Backed MidOcean Weigh Joint Bid for Santos"
+    },
     {
      "title": "Tesla and SpaceX Call Off Merger Over Valuation",
      "link": "https://oilprice.com/Energy/Energy-General/Tesla-and-SpaceX-Call-Off-Merger-Over-Valuation.html",
@@ -904,14 +912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Warren Buffett, who died last Tuesday at 96, spent four decades arguing that a government can print money but cannot create oil, a conviction the war with Iran put to the test in his final year. In his 1979 letter to Berkshire Hathaway shareholders, Buffett measured the company's book value against ",
      "source": "OilPrice",
      "zh": "The Oil Lesson Warren Buffett Wrote in 1979"
-    },
-    {
-     "title": "Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Vestas-Shares-Plunge-15-as-Another-V236-Blade-Breaks-at-Sea.html",
-     "pubDate": "Mon, 07 Dec 2026 09:30:00 -0600",
-     "summary": "Shares in Vestas Wind Systems crashed by 15% in Copenhagen on Monday after one of the world’s biggest wind turbine manufacturers said a blade on a turbine broke during operation at an offshore wind park in the Netherlands. Vestas stock on Monday crumbled the most since February, following the second",
-     "source": "OilPrice",
-     "zh": "Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea"
     },
     {
      "title": "AI Is Upending Mathematics And Physics. Should We Be Concerned?",
@@ -1290,12 +1290,36 @@ window.INDUSTRY_DATA = {
      "zh": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)"
     },
     {
+     "title": "Satellites in the Thermosphere",
+     "link": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+     "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
+     "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth",
+     "source": "NASA",
+     "zh": "Satellites in the Thermosphere"
+    },
+    {
+     "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
+     "link": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
+     "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
+     "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth",
+     "source": "NASA",
+     "zh": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm"
+    },
+    {
      "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
      "pubDate": "Mon, 07 Dec 2026 16:10:08 +0000",
      "summary": "SpaceX launched 32 satellites to orbit from California on Monday (Dec. 7), kicking off the \"renewal\" of a European internet constellation.",
      "source": "Space.com",
      "zh": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)"
+    },
+    {
+     "title": "NASA Heliophysics Prize",
+     "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+     "pubDate": "Mon, 07 Dec 2026 15:19:57 +0000",
+     "summary": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes Preregistration Open Date: ",
+     "source": "NASA",
+     "zh": "NASA Heliophysics Prize"
     },
     {
      "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
@@ -1346,12 +1370,36 @@ window.INDUSTRY_DATA = {
      "zh": "NASA reveals 1st images from the Roman Space Telescope today: Watch it live"
     },
     {
+     "title": "APOD: 2026 December 7 – Deep Andromeda",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+     "pubDate": "Mon, 07 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written ",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 7 – Deep Andromeda"
+    },
+    {
+     "title": "A Greener Anatahan",
+     "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+     "pubDate": "Mon, 07 Dec 2026 05:00:00 +0000",
+     "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+     "source": "NASA",
+     "zh": "A Greener Anatahan"
+    },
+    {
      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
      "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
      "pubDate": "Sun, 06 Dec 2026 15:00:00 +0000",
      "summary": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
      "source": "Space.com",
      "zh": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew"
+    },
+    {
+     "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+     "pubDate": "Sun, 06 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
     },
     {
      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
@@ -1472,46 +1520,6 @@ window.INDUSTRY_DATA = {
      "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Latitude advances Zephyr second stage from factory to test stand"
-    },
-    {
-     "title": "Basalt Space: Why we’re here.",
-     "link": "https://spacenews.com/basalt-space-why-were-here/",
-     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
-     "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "Basalt Space: Why we’re here."
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
-    },
-    {
-     "title": "Starship V3 build and test timelines point toward rapid cadence",
-     "link": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-     "pubDate": "Tue, 01 Dec 2026 15:44:49 +0000",
-     "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Starship V3 build and test timelines point toward rapid cadence"
     }
    ]
   },
@@ -1730,6 +1738,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+     "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+     "pubDate": "Mon, 07 Dec 2026 18:37:57 +0000",
+     "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+     "source": "TechCrunch",
+     "zh": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street"
+    },
+    {
      "title": "苹果 watchOS 27.3 RC 发布",
      "link": "https://www.ithome.com/1/038/312.htm",
      "pubDate": "Mon, 07 Dec 2026 18:25:24 GMT",
@@ -1810,14 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "London-based Arondite, whose AI tools help militaries manage drones, ground robots, and sensors from different manufacturers, raised a $30M Series A (John Reynolds/Tech.eu)"
     },
     {
-     "title": "Ask HN: Is Learning a Waste of Time?",
-     "link": "https://news.ycombinator.com/item?id=50797973",
-     "pubDate": "Mon, 07 Dec 2026 17:37:36 +0000",
-     "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the t",
-     "source": "Hacker News",
-     "zh": "Ask HN: Is Learning a Waste of Time?"
-    },
-    {
      "title": "Israel-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8 (Lucas Ropek/TechCrunch)",
      "link": "https://www.techmeme.com/261207/p48#a261207p48",
      "pubDate": "Mon, 07 Dec 2026 12:25:00 -0500",
@@ -1834,12 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "F1 in Abu Dhabi: Now no one has to drive these cars again"
     },
     {
-     "title": "Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffett Died",
-     "link": "https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating",
-     "pubDate": "Mon, 07 Dec 2026 17:05:07 +0000",
-     "summary": "Article URL: https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating Comments URL: https://news.ycombinator.com/item?id=50797568 Points: 65 # Comments: 7",
+     "title": "This Month in Ladybird – November 2026",
+     "link": "https://ladybird.org/newsletter/2026-11-30/",
+     "pubDate": "Mon, 07 Dec 2026 17:10:00 +0000",
+     "summary": "Article URL: https://ladybird.org/newsletter/2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50797630 Points: 27 # Comments: 7",
      "source": "Hacker News",
-     "zh": "Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffett Died"
+     "zh": "This Month in Ladybird – November 2026"
     },
     {
      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
@@ -1853,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "They are vibecoding in the field",
      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
      "pubDate": "Mon, 07 Dec 2026 17:00:54 +0000",
-     "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 41 # Comments: 10",
+     "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 54 # Comments: 16",
      "source": "Hacker News",
      "zh": "They are vibecoding in the field"
     },
@@ -1893,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "GitHub needs collective moderation primitives",
      "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
      "pubDate": "Mon, 07 Dec 2026 16:54:26 +0000",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 59 # Comments: 9",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 70 # Comments: 17",
      "source": "Hacker News",
      "zh": "GitHub needs collective moderation primitives"
     },
@@ -1909,9 +1917,17 @@ window.INDUSTRY_DATA = {
      "title": "Small acts of kindness matter more than you think (2023)",
      "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
      "pubDate": "Mon, 07 Dec 2026 16:44:34 +0000",
-     "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 37 # Comments: 11",
+     "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 52 # Comments: 18",
      "source": "Hacker News",
      "zh": "Small acts of kindness matter more than you think (2023)"
+    },
+    {
+     "title": "Little Snitch 7 is available",
+     "link": "https://www.obdev.at/products/littlesnitch/index.html",
+     "pubDate": "Mon, 07 Dec 2026 16:35:15 +0000",
+     "summary": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 119 # Comments: 80",
+     "source": "Hacker News",
+     "zh": "Little Snitch 7 is available"
     },
     {
      "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT",
@@ -1960,14 +1976,6 @@ window.INDUSTRY_DATA = {
      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
      "source": "Ars Technica",
      "zh": "Ars Live: How to make sure AI benefits society"
-    },
-    {
-     "title": "巨细胞病毒感染后会终生留在大脑",
-     "link": "https://www.solidot.org/story?sid=86104",
-     "pubDate": "Mon, 07 Dec 2026 23:50:23 +0800",
-     "summary": "一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的小鼠的研究中，研究人员发现，即使巨细胞病毒在大脑中处于休眠状态，它也可能持续激活大脑免疫细胞，导致海马体中的神经连接丧失。研究显示，大脑免疫细胞在抑制病毒过程中可能会付出某种代价。这或许解释了为什么感染巨细胞病毒与痴呆症等神经退行性疾病的风险增加相关。",
-     "source": "Solidot",
-     "zh": "巨细胞病毒感染后会终生留在大脑"
     }
    ]
   },
@@ -1977,6 +1985,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Pixel Watch 2 users report broken heart rate tracking after end of support",
+     "link": "https://www.androidauthority.com/pixel-watch-2-broken-heart-rate-tracking-3743575/",
+     "pubDate": "Mon, 07 Dec 2026 18:38:25 +0000",
+     "summary": "Some have given up and just upgraded to a newer Pixel Watch.",
+     "source": "Android Authority",
+     "zh": "Pixel Watch 2 users report broken heart rate tracking after end of support"
+    },
+    {
+     "title": "Fourth RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out",
+     "link": "https://9to5mac.com/2026/12/07/fourth-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/",
+     "pubDate": "Mon, 07 Dec 2026 18:31:45 +0000",
+     "summary": "In addition to the first Release Candidate for macOS 27.3 , Apple is rolling out the fourth developer and public RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Fourth RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out"
+    },
     {
      "title": "Apple releases macOS 27.3 RC, here’s what’s coming",
      "link": "https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/",
@@ -2154,28 +2178,12 @@ window.INDUSTRY_DATA = {
      "zh": "Google Photos Recap drops today with your favorite memories from 2026"
     },
     {
-     "title": "Chrome for Android’s multi-profile support is starting to take shape",
-     "link": "https://www.androidauthority.com/chrome-android-multi-profile-support-3743555/",
-     "pubDate": "Mon, 07 Dec 2026 16:44:45 +0000",
-     "summary": "An experimental Chrome Canary flag offers an early look.",
-     "source": "Android Authority",
-     "zh": "Chrome for Android’s multi-profile support is starting to take shape"
-    },
-    {
      "title": "Deals: Pixel 11 Pro XL $450 off all-time low, Echo Dot Max 58% off, Echo Time $100 off, Anker charger, more",
      "link": "https://9to5google.com/2026/12/07/deals-pixel-11-pro-echo-time-anker-charger/",
      "pubDate": "Mon, 07 Dec 2026 16:43:52 +0000",
      "summary": "The Google Black Friday deals have now directly transitioned into the official holiday sale, but Amazon has better prices on a few key items. The most affordable Pixel Watch 5 models are $100 off there, alongside this seriously amazing $450 price drop on Google Pixel 11 Pro XL to deliver a new Amazo",
      "source": "9to5Google",
      "zh": "Deals: Pixel 11 Pro XL $450 off all-time low, Echo Dot Max 58% off, Echo Time $100 off, Anker charger, more"
-    },
-    {
-     "title": "Google Photos Recap 2026 rolling out on Android & iOS",
-     "link": "https://9to5google.com/2026/12/07/google-photos-recap-2026/",
-     "pubDate": "Mon, 07 Dec 2026 16:42:30 +0000",
-     "summary": "The 2026 Google Photos Recap marks the app’s third annual edition and is beginning to roll out today. more…",
-     "source": "9to5Mac",
-     "zh": "Google Photos Recap 2026 rolling out on Android & iOS"
     },
     {
      "title": "Apple is exploring a leather-like replacement for TechWoven cases",
@@ -2226,6 +2234,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+     "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+     "pubDate": "Mon, 07 Dec 2026 18:49:13 GMT",
+     "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
+     "source": "CNBC",
+     "zh": "Kalshi wants the Supreme Court to punt on sports prediction markets case"
+    },
+    {
+     "title": "Nvidia made 'secret agreement' with Beijing back in 2020: report",
+     "link": "https://seekingalpha.com/news/4680075-nvidia-made-secret-agreement-with-beijing-back-in-2020-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 13:39:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nvidia made 'secret agreement' with Beijing back in 2020: report"
+    },
+    {
+     "title": "Mattel gains on report Authentic Brands weighs partnering with Zuru in a deal",
+     "link": "https://seekingalpha.com/news/4680085-mattel-gains-on-report-authentic-brands-weighs-partnering-with-zuru-in-a-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 13:38:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mattel gains on report Authentic Brands weighs partnering with Zuru in a deal"
+    },
+    {
+     "title": "Volkswagen's Audi to cut 12,500 jobs by early 2030s",
+     "link": "https://seekingalpha.com/news/4680081-volkswagens-audi-to-cut-12500-jobs-by-early-2030s?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 13:37:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Volkswagen's Audi to cut 12,500 jobs by early 2030s"
+    },
+    {
+     "title": "伊朗外长阿拉格齐表示：解决核问题有“外交途径”",
+     "link": "https://finance.eastmoney.com/news/1356,202612083949326060.html",
+     "pubDate": "Tue, 08 Dec 2026 02:31:02 +0800",
+     "summary": "伊朗外长阿拉格齐表示，解决核问题有“外交途径”。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "伊朗外长阿拉格齐表示：解决核问题有“外交途径”"
+    },
+    {
+     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 18:30:00 GMT",
+     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+     "source": "MarketWatch",
+     "zh": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?"
+    },
+    {
      "title": "Uncle Nearest whiskey founders charged in $250M fraud",
      "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
      "pubDate": "Mon, 07 Dec 2026 18:28:22 GMT",
@@ -2240,6 +2296,14 @@ window.INDUSTRY_DATA = {
      "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
      "source": "CNBC",
      "zh": "SpaceX and Tesla terminate merger talks after valuation clash"
+    },
+    {
+     "title": "Eldorado Gold begins copper-gold shipments from Skouries mine",
+     "link": "https://seekingalpha.com/news/4680082-eldorado-gold-begins-copper-gold-shipments-from-skouries-mine?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 13:28:13 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Eldorado Gold begins copper-gold shipments from Skouries mine"
     },
     {
      "title": "Comcast CFO sees record wireless growth, billions in cost savings as company prepares for split",
@@ -2266,28 +2330,28 @@ window.INDUSTRY_DATA = {
      "zh": "Hello Group forecasts Q4 revenue of RMB 2.14B to RMB 2.24B amid ~30% domestic decline at midpoint while overseas grows low mid-30s"
     },
     {
-     "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-     "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-     "pubDate": "Mon, 07 Dec 2026 18:16:06 GMT",
-     "summary": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-     "source": "CNBC",
-     "zh": "Kalshi wants the Supreme Court to punt on sports prediction markets case"
+     "title": "雀巢就网络安全事件回应称：已聘请第三方网络安全专家与公司团队合作 调查正在进行中",
+     "link": "https://stock.eastmoney.com/news/1416,202612083949325596.html",
+     "pubDate": "Tue, 08 Dec 2026 02:13:15 +0800",
+     "summary": "雀巢就 网络安全 事件回应称，已聘请第三方 网络安全 专家与公司团队合作，调查正在进行中。现阶段，尚未发现 任何对公司的运营造成影响 ，运营一切正常。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "雀巢就网络安全事件回应称：已聘请第三方网络安全专家与公司团队合作 调查正在进行中"
     },
     {
-     "title": "Gold and silver won’t bottom until USD tops 110 – analyst",
-     "link": "https://seekingalpha.com/news/4680080-gold-and-silver-won-t-bottom-until-usd-tops-110-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 13:11:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Gold and silver won’t bottom until USD tops 110 – analyst"
+     "title": "美股三大指数集体下跌 纳指跌超1% 英伟达跌逾6%、特斯拉跌超10%",
+     "link": "https://finance.eastmoney.com/news/1345,202612073949255885.html",
+     "pubDate": "Tue, 08 Dec 2026 02:13:10 +0800",
+     "summary": "美东时间周一，美股三大指数集体下跌，截至发稿，道琼斯指数跌0.69%， 纳斯达克 综合 指数跌1.72% ， 标普500指数跌1.17%。 芯片股集体下挫， 闪迪 跌近12%， 美光科技 、Cerebras跌超7%， 希捷科技 、 英特尔 、 英伟达 跌超6%， 西部数据 跌近6%，AMD跌超5%，ARM、 台积电 跌近5%， 应用材料 跌超3%， 博通 跌超2%，海力士跌约1.5%。 特斯拉 大跌超10%， SpaceX 跌超2%， 特斯拉 与 SpaceX 宣布终止潜在合并谈判。 纳斯达克 中国金龙指数涨超1%，个股方面， 携程 涨超6%， 拼多多 、 京东 涨超3% ， 百度 涨超2%。",
+     "source": "东方财富股票",
+     "zh": "美股三大指数集体下跌 纳指跌超1% 英伟达跌逾6%、特斯拉跌超10%"
     },
     {
-     "title": "Carlyle-backed Avenrock to buy Artis Exploration in deal reportedly valued at C$800M",
-     "link": "https://seekingalpha.com/news/4680077-carlyle-backed-avenrock-to-buy-artis-exploration-in-deal-reportedly-valued-at-c-800m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 13:10:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Carlyle-backed Avenrock to buy Artis Exploration in deal reportedly valued at C$800M"
+     "title": "欧盟气候监测机构：今年南极臭氧空洞面积仍较大",
+     "link": "https://finance.eastmoney.com/news/1351,202612083949325410.html",
+     "pubDate": "Tue, 08 Dec 2026 02:10:28 +0800",
+     "summary": "欧盟哥白尼大气监测局当地时间12月7日发布公告称，今年南极臭氧空洞已于12月5日闭合。监测数据显示，今年南极臭氧空洞峰值面积达2744万平方公里，在该机构的记录中位居第三，峰值面积接近南极洲面积的两倍。监测机构指出，尽管全球在控制消耗臭氧层物质排放方面已取得成效，但今年南极臭氧空洞面积仍较大。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "欧盟气候监测机构：今年南极臭氧空洞面积仍较大"
     },
     {
      "title": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
@@ -2298,20 +2362,12 @@ window.INDUSTRY_DATA = {
      "zh": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments"
     },
     {
-     "title": "Meta steps up Muse expansion as it seeks a bigger role in consumer AI",
-     "link": "https://seekingalpha.com/news/4679956-meta-steps-up-muse-expansion-as-it-seeks-a-bigger-role-in-consumer-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 13:08:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Meta steps up Muse expansion as it seeks a bigger role in consumer AI"
-    },
-    {
-     "title": "Is Disney the winner from the Skydance-Warner Bros deal?",
-     "link": "https://seekingalpha.com/news/4680076-is-disney-the-winner-from-the-skydance-warner-bros-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 13:04:00 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Is Disney the winner from the Skydance-Warner Bros deal?"
+     "title": "佩斯科夫：俄美乌三方会谈进程已陷入停滞",
+     "link": "https://finance.eastmoney.com/news/11798,202612083949325679.html",
+     "pubDate": "Tue, 08 Dec 2026 02:01:55 +0800",
+     "summary": "据新华社报道，俄罗斯总统新闻秘书佩斯科夫7日在例行记者会上说，为解决乌克兰问题而举行的俄美乌三方会谈进程已陷入停滞，关于在新年到来前举行新一轮三方会谈的事宜，目前尚未达成协议。 最近一轮俄美乌三方会谈11月11日在阿联酋首都阿布扎比结束，各方就大规模交换被俘人员达成协议，但在结束冲突、领土争议、乌克兰安全保障及欧洲未来安全架构等关键问题上仍存“重大分歧”。佩斯科夫11月30日曾对俄新社说，俄方预计，新一轮俄美乌三方会谈将在年底前举行。 此前，据央视新闻报道，当地时间7日，乌克兰总统办公室主任布达诺夫表示，乌方希望于12月底前举行和平谈判框架下的新一轮会晤，具体日期暂未确定。他强调，结束冲突是一",
+     "source": "东方财富股票",
+     "zh": "佩斯科夫：俄美乌三方会谈进程已陷入停滞"
     },
     {
      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
@@ -2338,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme"
     },
     {
-     "title": "据报道：美国加州议员寻求在AI公司派驻安全审计员",
-     "link": "https://finance.eastmoney.com/news/1360,202612083949325212.html",
-     "pubDate": "Tue, 08 Dec 2026 01:57:09 +0800",
-     "summary": "据报道，美国加州议员寻求在AI公司派驻安全审计员。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据报道：美国加州议员寻求在AI公司派驻安全审计员"
-    },
-    {
      "title": "纽约联储调查：一年期通胀预期降至3.49%，创18个月最大降幅，失业担忧升至3月来最高",
      "link": "https://wallstreetcn.com/articles/3787534",
      "pubDate": "Tue, 08 Dec 2026 01:56:29 +0800",
@@ -2360,38 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "Elon Musk’s companies failed to agree on terms including valuation",
      "source": "Financial Times",
      "zh": "Tesla and SpaceX end talks over blockbuster merger"
-    },
-    {
-     "title": "礼来制药将回购高达300亿美元普通股",
-     "link": "https://finance.eastmoney.com/news/11228,202612083949323559.html",
-     "pubDate": "Tue, 08 Dec 2026 01:42:10 +0800",
-     "summary": "礼来 制药将回购高达300亿美元普通股。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "礼来制药将回购高达300亿美元普通股"
-    },
-    {
-     "title": "纳斯达克100指数下跌2%触及盘中低点",
-     "link": "https://stock.eastmoney.com/news/11228,202612083949323616.html",
-     "pubDate": "Tue, 08 Dec 2026 01:40:42 +0800",
-     "summary": "纳斯达克 100指数下跌2%触及盘中低点。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "纳斯达克100指数下跌2%触及盘中低点"
-    },
-    {
-     "title": "三个月内四度出手 香港证监会严打IPO“包盘”操纵",
-     "link": "https://finance.eastmoney.com/news/11223,202612083949322283.html",
-     "pubDate": "Tue, 08 Dec 2026 01:39:41 +0800",
-     "summary": "◎记者唐燕飞何漪 12月7日上午9时起， 汇舸环保 的股份交易被暂停 。香港证监会发布新闻稿称， 汇舸环保 IPO可能曾被人为操纵，以营造不真实的股份需求表象，招股文件披露的一些事项可能存在虚假或具有误导性的表述。孙然（女）及其相关公司曾参与有关安排。 这是香港证监会 三个月内第四次点名 港股公司涉嫌IPO人为操纵。此前， 拨康视云-B 、 茶百道 、天聚地合均因涉嫌操纵IPO被停牌。不仅如此， 汇舸环保 、 茶百道 、拨康视云均指向同一操盘方——以孙然为首的利益集团。 这四起事件将港股IPO多年顽疾——“包盘”产业链暴露于聚光灯下。 重拳打击港股“包盘”灰链 与过往个案一样，汇舸 环保 案的",
-     "source": "东方财富股票",
-     "zh": "三个月内四度出手 香港证监会严打IPO“包盘”操纵"
-    },
-    {
-     "title": "中证协：推行长期主义绩效导向",
-     "link": "https://stock.eastmoney.com/news/11215,202612083949324250.html",
-     "pubDate": "Tue, 08 Dec 2026 01:39:34 +0800",
-     "summary": "◎记者闫刘梦 中国证券业协会近日发布《中国证券业协会关于进一步深化证券行业文化建设与廉洁从业工作的意见》（下称“意见”），部署行业文化建设与廉洁从业一系列重点工作，并把 推行长期主义绩效导向 摆在重要位置。 意见要求，推行长期主义绩效导向，将稳健审慎作为重要经营原则。 建立长期卓越贡献荣誉制度 ，对在服务实体经济、助力关键领域攻关、做好金融“五篇大文章”等方面持续作出突出贡献的主体予以专项表彰。 构建多元价值评价体系 ，将长期价值贡献与考核晋升挂钩，对长期坚守合规稳健展业、严控风险的团队和人员给予适当激励。 意见还要求，坚守证券行业本源使命，正确认识功能性与营利性的关系，坚持深耕主业、久久为功",
-     "source": "东方财富股票",
-     "zh": "中证协：推行长期主义绩效导向"
     },
     {
      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
@@ -2424,14 +2440,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
      "source": "SEC",
      "zh": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors"
-    },
-    {
-     "title": "美股三大指数集体下跌 纳指跌超1% 英伟达跌逾5%、特斯拉跌超10%",
-     "link": "https://finance.eastmoney.com/news/1345,202612073949255885.html",
-     "pubDate": "Tue, 08 Dec 2026 01:00:10 +0800",
-     "summary": "美东时间周一，美股三大指数集体下跌，截至发稿，道琼斯指数跌0.69%， 纳斯达克 综合 指数跌1.72% ， 标普500指数跌1.17%。 芯片股集体下挫， 闪迪 跌近12%， 美光科技 、Cerebras跌超7%， 希捷科技 、 英特尔 、 英伟达 跌超6%， 西部数据 跌近6%，AMD跌超5%，ARM、 台积电 跌近5%， 应用材料 跌超3%， 博通 跌超2%，海力士跌约1.5%。 特斯拉 大跌超10%， SpaceX 跌超2%， 特斯拉 与 SpaceX 宣布终止潜在合并谈判。 纳斯达克 中国金龙指数涨超1%，个股方面， 携程 涨超6%， 拼多多 、 京东 涨超3% ， 百度 涨超2%。",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数集体下跌 纳指跌超1% 英伟达跌逾5%、特斯拉跌超10%"
     },
     {
      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",

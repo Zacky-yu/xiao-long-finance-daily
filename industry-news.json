@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/9 04:40:00",
+ "generated_at": "2026/12/9 04:52:14",
  "recent_days": 7,
  "industries": [
   {
@@ -89,14 +89,6 @@
      "zh": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版"
     },
     {
-     "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
-     "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
-     "pubDate": "Tue, 08 Dec 2026 15:00:50 +0000",
-     "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
-     "source": "KDnuggets",
-     "zh": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial"
-    },
-    {
      "title": "Nano Banana 3 brings precise creative control to your images",
      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
      "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
@@ -111,14 +103,6 @@
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月8日报道，今日凌晨，Codex推出Capture插件，用户使用该插件 可以一句话录制应用或项目的实际运行过程 ，并 对录制素材进行剪辑 ，制作出可以直接分享的演示视频。 用户只需要告诉Codex想要展示哪些内容，AI就可以自行规划演示流程、操作应用、录制画面，并在后期 添加字幕、局部放大、鼠标动画、隐私信息遮挡 等效果。 ▲Capture插件上线（图源：X） 比如下面这个模仿《纪念碑谷》风格开发的小游戏Demo，就是用Capture一句话搞定的。 智东西对Capture插件的本地安装文件进行拆解后发现，其中 ",
      "source": "智东西",
      "zh": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙"
-    },
-    {
-     "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
-     "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
-     "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
-     "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
-     "source": "KDnuggets",
-     "zh": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow"
     },
     {
      "title": "LibTV扛住压力，再迎重量级选手：阿里HappyWan首发",
@@ -217,14 +201,6 @@
      "zh": "AI’s cryptography scare exposed a communication problem that isn’t going away"
     },
     {
-     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
-     "link": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-     "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
-     "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
-     "source": "KDnuggets",
-     "zh": "Scrape Images, PDFs, and Videos with Python in 2 Lines"
-    },
-    {
      "title": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源",
      "link": "https://zhidx.com/p/618154.html",
      "pubDate": "Tue, 08 Dec 2026 00:01:28 +0800",
@@ -247,6 +223,30 @@
      "summary": "智东西 作者 | 王涵 编辑 | 心缘 特斯拉与SpaceX的合并谈判，告吹了 。 智东西12月7日消息，特斯拉今日向美国证券交易委员会（SEC）提交的Form 8-K文件显示，双方未能就潜在合并交易的具体条款达成一致，其中包括估值问题，因此 决定终止谈判 。特斯拉为此次交易成立的特别委员会也随之解散，聘请的顾问团队同步终止合作。 ▲Form 8-K文件原文 特斯拉成立于2003年，最初由Martin Eberhard和Marc Tarpenning创立，埃隆·马斯克（Elon Musk）于2004年作为早期投资人加入，后在2008年出任特斯拉CEO。 最初特斯拉以电动汽车起家，目前业务已覆盖",
      "source": "智东西",
      "zh": "史上最大并购案，黄了！"
+    },
+    {
+     "title": "GPT-6.3，曝光了！效果拉爆Gemini",
+     "link": "https://zhidx.com/p/617787.html",
+     "pubDate": "Mon, 07 Dec 2026 20:17:38 +0800",
+     "summary": "智东西 作者 | 毕伟豪 编辑｜心缘 对不起Gemini大人，我又要爬墙头了！ 智东西12月7日报道，这几天，社交媒体上忽然流窜出 一大批疑似GPT-6.3 Astra灰度测试的帖子 ，其中有一段由 AI纯代码生成的海上木船动画 ，引发热议。 这段动画的效果可谓是相当炸裂 ，能看到小木船在汹涌的海浪中浮浮沉沉，最终被拍散，整个画面非常生动。 更有意思的是，OpenAI官方虽然还没动静， 但Codex负责人Tibo却疑似已经下场“预热” ，他在深夜点赞了一条有关新模型灰测的帖子，还在另一条演示帖下留下了一个耐人寻味的“？”，引人遐想。 回顾刚刚过去的11月， OpenAI的风头确实被两位老对手抢",
+     "source": "智东西",
+     "zh": "GPT-6.3，曝光了！效果拉爆Gemini"
+    },
+    {
+     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "pubDate": "Mon, 07 Dec 2026 11:21:08 +0000",
+     "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
+     "source": "MIT Tech Review AI",
+     "zh": "OpenAI’s chief scientist: “We must establish a stopping point”"
+    },
+    {
+     "title": "Agent日常任务靠得住吗？斯坦福实测23款，最强只能完成一半",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747424&idx=3&sn=18995732ad439431fb4a78cdee4f41b9",
+     "pubDate": "Mon, 07 Dec 2026 17:33:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "Agent日常任务靠得住吗？斯坦福实测23款，最强只能完成一半"
     }
    ]
   },
@@ -505,6 +505,14 @@
    "total": 5,
    "items": [
     {
+     "title": "THG Fulfil ships 7.3 million units during peak week with fleet of 738 warehouse robots",
+     "link": "https://roboticsandautomationnews.com/2026/12/08/thg-fulfil-ships-7-3-million-units-during-peak-week-with-fleet-of-738-warehouse-robots/108308/",
+     "pubDate": "Tue, 08 Dec 2026 20:43:00 +0000",
+     "summary": "THG Fulfil shipped more than 7.3 million units across its UK and US warehouse network between November 25 and December 2, supported by a fleet of 738 AutoStore robots. The ecommerce fulfillment specialist shipped more than one million units a day for five consecutive days, with Cyber Monday its busi",
+     "source": "Robotics & Automation",
+     "zh": "THG Fulfil ships 7.3 million units during peak week with fleet of 738 warehouse robots"
+    },
+    {
      "title": "SICK launches expansion modules for intelligent safety light curtains",
      "link": "https://roboticsandautomationnews.com/2026/12/08/sick-launches-expansion-modules-for-intelligent-safety-light-curtains/108303/",
      "pubDate": "Tue, 08 Dec 2026 20:31:34 +0000",
@@ -551,14 +559,6 @@
      "summary": "Hai Robotics has secured contracts for more than 20,000 HaiClimber warehouse robots worldwide, doubling its August 2026 milestone in just months.",
      "source": "Robotics & Automation",
      "zh": "Hai Robotics doubles contracted HaiClimber robots to more than 20,000"
-    },
-    {
-     "title": "Low flow meter selection: Matching the meter to the fluid",
-     "link": "https://roboticsandautomationnews.com/2026/12/08/low-flow-meter-selection/108282/",
-     "pubDate": "Tue, 08 Dec 2026 16:27:52 +0000",
-     "summary": "Industrial dosing systems, laboratory equipment and pilot plants often operate at flow rates of just a few millilitres per minute or a few litres per hour. At these rates, fluid properties become an important part of meter selection. A viscous chemical creates different measurement conditions from a",
-     "source": "Robotics & Automation",
-     "zh": "Low flow meter selection: Matching the meter to the fluid"
     },
     {
      "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
@@ -849,6 +849,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Electric Heavy Trucks Have More Gears Than You Think",
+     "link": "https://cleantechnica.com/2026/12/08/electric-heavy-trucks-more-gears-than-you-think/",
+     "pubDate": "Tue, 08 Dec 2026 20:37:07 +0000",
+     "summary": "Of 123 current electric heavy-truck configurations surveyed, 74 have documented multi-speed transmissions. Manufacturing and duty cycles explain the variety. The post Electric Heavy Trucks Have More Gears Than You Think appeared first on CleanTechnica .",
+     "source": "CleanTechnica",
+     "zh": "Electric Heavy Trucks Have More Gears Than You Think"
+    },
+    {
      "title": "Saudi Arabia’s Siemens Deal Is About More Than Just Electricity",
      "link": "https://oilprice.com/Geopolitics/Middle-East/Saudi-Arabias-Siemens-Deal-Is-About-More-Than-Just-Electricity.html",
      "pubDate": "Tue, 08 Dec 2026 14:00:00 -0600",
@@ -1079,14 +1087,6 @@
      "summary": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
      "source": "Energy Storage News",
      "zh": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity"
-    },
-    {
-     "title": "Can North Carolina Democrats make progress on affordable clean energy?",
-     "link": "https://www.canarymedia.com/articles/politics/north-carolina-democrats-clean-energy",
-     "pubDate": "Tue, 08 Dec 2026 03:30:00 -0500",
-     "summary": "After stunning wins in last month’s elections, Democrats in North Carolina are poised to wield more power in the state legislature than they have in nearly two decades. That means they could have fresh opportunities to advance a clean energy agenda — so long as it aligns with the lower cost of livin",
-     "source": "Canary Media",
-     "zh": "Can North Carolina Democrats make progress on affordable clean energy?"
     }
    ]
   },
@@ -1097,12 +1097,12 @@
    "total": 7,
    "items": [
     {
-     "title": "STAT+: The U.K. struck a drug-pricing deal with the U.S. One European country thinks it was a lousy one",
+     "title": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
      "link": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss",
      "pubDate": "Tue, 08 Dec 2026 20:14:21 +0000",
      "summary": "Why Sweden thinks the U.K.'s deal on drug prices with the U.S. could backfire.",
      "source": "STAT News",
-     "zh": "STAT+: The U.K. struck a drug-pricing deal with the U.S. One European country thinks it was a lousy one"
+     "zh": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one"
     },
     {
      "title": "Protein Proximity Networks Uncover Disease-Specific Targets",
@@ -1753,6 +1753,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June (Mark Gurman/Bloomberg)",
+     "link": "https://www.techmeme.com/261208/p46#a261208p46",
+     "pubDate": "Tue, 08 Dec 2026 15:40:01 -0500",
+     "summary": "Mark Gurman / Bloomberg : Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June &nbsp; &mdash;&nbsp; Apple Inc. is pushing to introduce a robotic version of its new HomeView device next year, lo",
+     "source": "Techmeme",
+     "zh": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June (Mark Gurman/Bloomberg)"
+    },
+    {
      "title": "US government loosens block on wind power approvals",
      "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
      "pubDate": "Tue, 08 Dec 2026 20:14:43 +0000",
@@ -1828,17 +1836,9 @@
      "title": "Vega",
      "link": "https://www.nianticspatial.com/blog/vega",
      "pubDate": "Tue, 08 Dec 2026 19:19:10 +0000",
-     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 46 # Comments: 7",
+     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 65 # Comments: 11",
      "source": "Hacker News",
      "zh": "Vega"
-    },
-    {
-     "title": "Why I worry about superhuman AI persuasion",
-     "link": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-     "pubDate": "Tue, 08 Dec 2026 19:15:16 +0000",
-     "summary": "Article URL: https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion Comments URL: https://news.ycombinator.com/item?id=50813038 Points: 28 # Comments: 31",
-     "source": "Hacker News",
-     "zh": "Why I worry about superhuman AI persuasion"
     },
     {
      "title": "The Department of Labor finalizes a rule allowing crypto to be added among other new alternative investments to existing employer-provided 401(k) options (Jesse Hamilton/CoinDesk)",
@@ -1857,18 +1857,10 @@
      "zh": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)"
     },
     {
-     "title": "Reddit expands age prediction to the US and \"most other countries\", restricting users it estimates are 13 to 17, after EU, UK, Australia, and Brazil rollouts (Stevie Bonifield/The Verge)",
-     "link": "https://www.techmeme.com/261208/p40#a261208p40",
-     "pubDate": "Tue, 08 Dec 2026 14:00:42 -0500",
-     "summary": "Stevie Bonifield / The Verge : Reddit expands age prediction to the US and &ldquo;most other countries&rdquo;, restricting users it estimates are 13 to 17, after EU, UK, Australia, and Brazil rollouts &nbsp; &mdash;&nbsp; Reddit's teen restrictions will automatically apply to anyone it guesses is un",
-     "source": "Techmeme",
-     "zh": "Reddit expands age prediction to the US and \"most other countries\", restricting users it estimates are 13 to 17, after EU, UK, Australia, and Brazil rollouts (Stevie Bonifield/The Verge)"
-    },
-    {
      "title": "A.I. may threaten vital tool for digital security, NSA fears",
      "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
      "pubDate": "Tue, 08 Dec 2026 18:55:56 +0000",
-     "summary": "https://archive.ph/aWuLs Comments URL: https://news.ycombinator.com/item?id=50812735 Points: 15 # Comments: 13",
+     "summary": "https://archive.ph/aWuLs Comments URL: https://news.ycombinator.com/item?id=50812735 Points: 19 # Comments: 21",
      "source": "Hacker News",
      "zh": "A.I. may threaten vital tool for digital security, NSA fears"
     },
@@ -1884,7 +1876,7 @@
      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
      "pubDate": "Tue, 08 Dec 2026 17:50:55 +0000",
-     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 78 # Comments: 48",
+     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 86 # Comments: 53",
      "source": "Hacker News",
      "zh": "Copilot Fusion: #1 among coding agents, at one-third the cost"
     },
@@ -1892,7 +1884,7 @@
      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
      "pubDate": "Tue, 08 Dec 2026 17:19:39 +0000",
-     "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 22 # Comments: 12",
+     "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 31 # Comments: 15",
      "source": "Hacker News",
      "zh": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
     },
@@ -1900,9 +1892,17 @@
      "title": "Frank Miller, Comic Book Titan, Dies at 69",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
      "pubDate": "Tue, 08 Dec 2026 17:15:28 +0000",
-     "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 132 # Comments: 43",
+     "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 137 # Comments: 44",
      "source": "Hacker News",
      "zh": "Frank Miller, Comic Book Titan, Dies at 69"
+    },
+    {
+     "title": "Nano Banana 3",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "pubDate": "Tue, 08 Dec 2026 17:03:55 +0000",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 574 # Comments: 290",
+     "source": "Hacker News",
+     "zh": "Nano Banana 3"
     },
     {
      "title": "欧盟汽车新政瞄准中国，击中日本",
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Batman Arkham Shadow’s developer returns, plus 20 more announcements from the VR Games Showcase",
+     "link": "https://9to5google.com/2026/12/08/batman-arkham-shadows-developer-returns-plus-20-more-announcements-from-the-vr-games-showcase/",
+     "pubDate": "Tue, 08 Dec 2026 20:42:24 +0000",
+     "summary": "The list includes names like Postal 2 VR, Guardians Planetfall, Hellsplit Labarinth, Two Point Hospital, FlatOut 4 VR, Gunman Contracts, Lumines Arise, and more. more…",
+     "source": "9to5Google",
+     "zh": "Batman Arkham Shadow’s developer returns, plus 20 more announcements from the VR Games Showcase"
+    },
     {
      "title": "Moto G Power 2027 emerges in listing",
      "link": "https://www.gsmarena.com/moto_g_power_2027_emerges_in_listing_-news-75815.php",
@@ -2231,14 +2239,6 @@
      "summary": "Digital Chat Station has been posting specs for the vivo X500s for about a month and the leakster now has some additional details. However, the latest post also casts some doubt about the future of the phone. The “s” phone will have a flat 6.85” display with 2K resolution, a fast 144Hz LTPO panel. I",
      "source": "GSMArena",
      "zh": "The vivo X500s could have a bigger battery than the X500 Pro Max"
-    },
-    {
-     "title": "Nothing announces its Ear note AI note-taking earbuds for $199",
-     "link": "https://www.androidauthority.com/nothing-ear-note-launch-3744085/",
-     "pubDate": "Tue, 08 Dec 2026 17:33:25 +0000",
-     "summary": "Ear note sales start December 15 with a free year of unlimited transcriptions.",
-     "source": "Android Authority",
-     "zh": "Nothing announces its Ear note AI note-taking earbuds for $199"
     }
    ]
   },
@@ -2249,20 +2249,20 @@
    "total": 13,
    "items": [
     {
+     "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+     "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 20:40:00 GMT",
+     "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+     "source": "MarketWatch",
+     "zh": "How to stop money anxiety from ruining your holidays — without ignoring your finances"
+    },
+    {
      "title": "Nexstar gains after activist Anson discloses stake, pushes for deals",
      "link": "https://seekingalpha.com/news/4680487-nexstar-gains-after-activist-anson-discloses-stake-pushes-for-deals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 08 Dec 2026 15:34:20 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Nexstar gains after activist Anson discloses stake, pushes for deals"
-    },
-    {
-     "title": "伊朗与埃及两国外长通话，讨论缓和地区紧张局势",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950465135.html",
-     "pubDate": "Wed, 09 Dec 2026 04:29:58 +0800",
-     "summary": "伊朗与埃及两国外长通话，讨论缓和地区紧张局势。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "伊朗与埃及两国外长通话，讨论缓和地区紧张局势"
     },
     {
      "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
@@ -2273,30 +2273,6 @@
      "zh": "Congressional Republicans race to pass stock trading ban before Democrats take power"
     },
     {
-     "title": "美国司法部就华盛顿州联邦执法人员佩戴面罩禁令提起诉讼",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950464970.html",
-     "pubDate": "Wed, 09 Dec 2026 04:27:04 +0800",
-     "summary": "美国司法部就华盛顿州联邦执法人员佩戴面罩禁令提起诉讼。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国司法部就华盛顿州联邦执法人员佩戴面罩禁令提起诉讼"
-    },
-    {
-     "title": "EIA：随着人工智能使用量激增，2026年和2027年美国电力需求将突破历史最高纪录",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950464886.html",
-     "pubDate": "Wed, 09 Dec 2026 04:27:03 +0800",
-     "summary": "美国能源信息署（EIA）：随着 人工智能 使用量激增，2026年和2027年 美国电力 需求将突破历史最高纪录。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "EIA：随着人工智能使用量激增，2026年和2027年美国电力需求将突破历史最高纪录"
-    },
-    {
-     "title": "沃伦预计芯片管制条款将被纳入国防法案",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950464788.html",
-     "pubDate": "Wed, 09 Dec 2026 04:26:36 +0800",
-     "summary": "美国参议员沃伦表示， 英伟达 丑闻之后获得推进势头的三项法案，有望全部纳入国防政策法案。她说，如果国会能在年底前通过国防政策法案本体，预计因 英伟达 事件而热度上升的三项芯片出口管制措施，将会被写入这份必须通过的国防政策法案。沃伦向记者表示：“我预计这三项条款都会保留，三项全部保留，我会为之全力争取。” （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "沃伦预计芯片管制条款将被纳入国防法案"
-    },
-    {
      "title": "Korn Ferry forecasts Q3 fee revenue of $885M-$915M while targeting at least $40M of AMS adjusted EBITDA synergies",
      "link": "https://seekingalpha.com/news/4680490-korn-ferry-forecasts-q3-fee-revenue-of-885m-915m-while-targeting-at-least-40m-of-ams-adjusted?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 08 Dec 2026 15:26:24 -0500",
@@ -2305,28 +2281,20 @@
      "zh": "Korn Ferry forecasts Q3 fee revenue of $885M-$915M while targeting at least $40M of AMS adjusted EBITDA synergies"
     },
     {
-     "title": "美国国家情报总监克莱顿称，需要尽快转向后量子加密",
-     "link": "https://finance.eastmoney.com/news/1360,202612093950465089.html",
-     "pubDate": "Wed, 09 Dec 2026 04:21:33 +0800",
-     "summary": "美国国家情报总监克莱顿称，需要尽快转向后量子加密。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国国家情报总监克莱顿称，需要尽快转向后量子加密"
-    },
-    {
-     "title": "美国国家情报总监克莱顿：需要尽快转向后量子加密",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950464514.html",
-     "pubDate": "Wed, 09 Dec 2026 04:21:06 +0800",
-     "summary": "美国国家情报总监克莱顿：需要尽快转向后量子加密。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国国家情报总监克莱顿：需要尽快转向后量子加密"
-    },
-    {
      "title": "Citi said to have not made sufficient progress to lift regulatory consent order",
      "link": "https://seekingalpha.com/news/4680482-citi-said-to-have-not-made-sufficient-progress-to-lift-regulatory-consent-order?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 08 Dec 2026 15:12:31 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Citi said to have not made sufficient progress to lift regulatory consent order"
+    },
+    {
+     "title": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强",
+     "link": "https://finance.eastmoney.com/news/1345,202612083950407728.html",
+     "pubDate": "Wed, 09 Dec 2026 04:05:50 +0800",
+     "summary": "美东时间周二，美股三大指数震荡上涨，截至发稿， 纳斯达克 综合 指数涨0.82%，标普500指数涨0.52%，道琼斯指数涨0.64%。 科技七巨头走势分化，截至发稿， 微软 涨4.12%，Meta涨2.03%， 亚马逊 涨2.06%， 苹果 涨0.91%； 英伟达 跌0.32%， 谷歌-C 跌0.63%， 特斯拉 跌1.58%。消息面上， 英伟达 有望于当地时间9日最终提交延迟的季度报告。 芯片股多数下跌，截至发稿， SK海力士 涨2.92%， 应用材料 涨1.36%； 拉姆研究 跌0.86%，ARM跌0.42%， 美光科技 跌1.48%，AMD跌2.58%， 英特尔 跌1.18%。 网络安全",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强"
     },
     {
      "title": "Fed’s Wednesday hike to be the last in a while, says Morgan Stanley Wealth Management’s Lisa Shalett",
@@ -2353,12 +2321,28 @@
      "zh": "Sunbelt raises fiscal 2027 outlook with 10.5%-12.5% revenue growth and $5.15B-$5.27B adjusted EBITDA"
     },
     {
+     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+     "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 19:56:00 GMT",
+     "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+     "source": "MarketWatch",
+     "zh": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
+    },
+    {
      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
      "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
      "pubDate": "Tue, 08 Dec 2026 19:52:12 GMT",
      "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
      "source": "CNBC",
      "zh": "Anthropic restricts Claude AI models from being used to break cryptography"
+    },
+    {
+     "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
+     "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 19:43:00 GMT",
+     "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
+     "source": "MarketWatch",
+     "zh": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy"
     },
     {
      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
@@ -2385,12 +2369,20 @@
      "zh": "US regulators keep Citi under consent orders in blow to turnaround effort"
     },
     {
-     "title": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强",
-     "link": "https://finance.eastmoney.com/news/1345,202612083950407728.html",
-     "pubDate": "Wed, 09 Dec 2026 03:10:50 +0800",
-     "summary": "美东时间周二，美股三大指数震荡上涨，截至发稿， 纳斯达克 综合 指数涨0.82%，标普500指数涨0.52%，道琼斯指数涨0.64%。 科技七巨头走势分化，截至发稿， 微软 涨4.12%，Meta涨2.03%， 亚马逊 涨2.06%， 苹果 涨0.91%； 英伟达 跌0.32%， 谷歌-C 跌0.63%， 特斯拉 跌1.58%。消息面上， 英伟达 有望于当地时间9日最终提交延迟的季度报告。 芯片股多数下跌，截至发稿， SK海力士 涨2.92%， 应用材料 涨1.36%； 拉姆研究 跌0.86%，ARM跌0.42%， 美光科技 跌1.48%，AMD跌2.58%， 英特尔 跌1.18%。 网络安全",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强"
+     "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+     "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 19:12:00 GMT",
+     "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
+     "source": "MarketWatch",
+     "zh": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager."
+    },
+    {
+     "title": "4 reasons inflation may have peaked",
+     "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 19:05:00 GMT",
+     "summary": "Bond giant Pimco has made a bold contrarian call. Here’s what investors need to consider.",
+     "source": "MarketWatch",
+     "zh": "4 reasons inflation may have peaked"
     },
     {
      "title": "法国总理绕过议会表决强推社保预算，政府倒台风险再起，法德利差扩大2个基点",
@@ -2423,6 +2415,14 @@
      "summary": "算力短缺正在重塑AI基础设施的融资逻辑。OpenAI首席财务官（CFO）Sarah Friar近日在Axios Live频道的专访中表示，GPU的使用寿命被市场重新评估，这一资产类别正获得华尔街的正式认可，围绕GPU及下一代推理芯片的融资市场正在加速成形。 Friar透露，OpenAI资产负债表上现有约1300亿美元现金，公司刚刚完成一轮小规模顺势融资，目前暂无IPO时间表。与此同时，公司广告平台上线七个月内年化收入突破10亿美元，感恩节假期的黑色星期五到网络星期一，已攀升至30亿美元，企业级收入实现环比100%增长，订阅用户突破1亿。 对投资者而言，Friar的表态揭示了OpenAI在算力投",
      "source": "华尔街见闻",
      "zh": "重估GPU耐用性，OpenAI CFO：算力短缺正让GPU融资演变为一种成熟的资产类别"
+    },
+    {
+     "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+     "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 18:44:00 GMT",
+     "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+     "source": "MarketWatch",
+     "zh": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street"
     },
     {
      "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",

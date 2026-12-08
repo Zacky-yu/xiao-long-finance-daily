@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 14:10:15",
+ "generated_at": "2026/12/8 14:30:00",
  "recent_days": 7,
  "industries": [
   {
@@ -122,14 +122,6 @@ window.INDUSTRY_DATA = {
      "zh": "特斯拉与 SpaceX 因估值分歧取消合并"
     },
     {
-     "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-     "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-     "pubDate": "Mon, 07 Dec 2026 14:02:45 GMT",
-     "summary": "Who decides about the moon?",
-     "source": "Import AI",
-     "zh": "导入AI 484：半自主AI研究；谷歌的细胞法学硕士；和一封写给人工智能的情书"
-    },
-    {
      "title": "融资666亿！英伟达OpenAI，投了马斯克劲敌",
      "link": "https://zhidx.com/p/618052.html",
      "pubDate": "Mon, 07 Dec 2026 22:00:49 +0800",
@@ -248,6 +240,14 @@ window.INDUSTRY_DATA = {
      "summary": "大模型是怎样炼成的？",
      "source": "机器之心",
      "zh": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法"
+    },
+    {
+     "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+     "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+     "pubDate": "Sun, 06 Dec 2026 04:15:25 +0000",
+     "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared",
+     "source": "MarkTechPost",
+     "zh": "亚马逊发布 Chronos-3，一种由文本引导的 1.5B 时间序列模型"
     }
    ]
   },
@@ -271,7 +271,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 8 Dec 2026 05:49:35 GMT",
      "summary": "How is Huawei expanding its cloud infrastructure and server hardware footprint across Southeast Asia amid US export restrictions? This report examines Huawei Cloud's direct connection nodes, local data center partnerships, regional hardware transit hubs,",
      "source": "DIGITIMES",
-     "zh": "华为服务器和华为云拓展东盟布局，带动海外鲲鹏芯片服务器增长"
+     "zh": "华为服务器和华为云拓展东盟版图，带动海外鲲鹏芯片服务器增长"
     },
     {
      "title": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor",
@@ -482,20 +482,20 @@ window.INDUSTRY_DATA = {
      "zh": "Helppli 首席执行官 Niroj Sri 访谈"
     },
     {
-     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
-     "link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-     "pubDate": "Fri, 04 Dec 2026 22:19:30 GMT",
-     "summary": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
-     "source": "SemiAnalysis",
-     "zh": "没有危险信号：詹森回来了，但情况已经改变"
-    },
-    {
      "title": "The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or Diverging?",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/",
      "pubDate": "Fri, 04 Dec 2026 18:00:59 +0000",
      "summary": "For decades, semiconductor innovation was primarily associated with transistor scaling. Today, the increasing computational, memory and communication requirements of artificial intelligence infrastructure are driving a broader technological transformation. Advanced packaging is evolving from an inte",
      "source": "SemiWiki",
      "zh": "先进封装的转型：英特尔、台积电和三星是趋同还是分化？"
+    },
+    {
+     "title": "The Future of Transistor Wires Is the Topological Conductor",
+     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+     "pubDate": "Fri, 04 Dec 2026 18:00:01 +0000",
+     "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "晶体管线的未来是拓扑导体"
     }
    ]
   },
@@ -847,7 +847,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 08 Dec 2026 00:00:01 -0600",
      "summary": "Crude oil prices moved lower today, with Brent crude falling below $90 per barrel as optimism about supply security outweighed worry about continued attacks on tankers in the Strait of Hormuz. At the time of writing, Brent was trading at $89.81 per barrel, and West Texas Intermediate was trading at ",
      "source": "OilPrice",
-     "zh": "交易员对油轮袭击事件不以为意，布伦特原油跌破 90 美元"
+     "zh": "交易员对油轮袭击事件不以为然，布伦特原油跌破 90 美元"
     },
     {
      "title": "Japanese firms to turn old solar panels into building glass",
@@ -973,7 +973,7 @@ window.INDUSTRY_DATA = {
      "title": "Texas has a plan to commercialize advanced nuclear",
      "link": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/",
      "pubDate": "Mon, 07 Dec 2026 11:15:05 -0500",
-     "summary": "The Texas Advanced Nuclear Energy Office has $350M in grant funding for advanced nuclear developers, and received 78 applications requesting a total of $1.66 billion, it said.",
+     "summary": "The Texas Advanced Nuclear Energy Office received applications requesting a total of $1.66 billion for advanced nuclear development, it said &mdash; far beyond its initial $350 million grant funding.",
      "source": "Utility Dive",
      "zh": "德克萨斯州计划将先进核能商业化"
     },
@@ -1231,7 +1231,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 07 Dec 2026 08:23:00 -0500",
      "summary": "The FDA has called for an &ldquo;independent assessment&rdquo; of recent findings that suggested an Epkinly-based regimen could become a new treatment standard in a common blood cancer.&nbsp;",
      "source": "BioPharma Dive",
-     "zh": "艾伯维 (AbbVie) 和 Genmab 颠覆一线淋巴瘤治疗的计划因数据“差异”而推迟"
+     "zh": "艾伯维 (AbbVie) 和 Genmab 颠覆一线淋巴瘤护理的计划因数据“差异”而推迟"
     },
     {
      "title": "DEA limits kratom derivatives nationally",
@@ -1296,6 +1296,14 @@ window.INDUSTRY_DATA = {
      "summary": "Blue Origin has raised an unprecedented $10B+ Series A, with the goal of upping New Glenn’s flight cadence. The post Blue’s $10B+ Series A—And New Glenn’s Waitlist appeared first on Payload .",
      "source": "Payload",
      "zh": "Blue 的 $10B+ A 轮融资以及 New Glenn 的候补名单"
+    },
+    {
+     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
+     "summary": "On Aug. 31, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "美国宇航局公布了南希·格雷斯·罗马太空望远镜的第一张令人惊叹的图像"
     },
     {
      "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
@@ -1434,12 +1442,28 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX 为 NRO 发射情报收集卫星"
     },
     {
+     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
+     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Blue Origin 在历史悠久的 B-2 展台上启动了第一台 New Glenn GS2"
+    },
+    {
      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
      "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
      "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
      "source": "Spaceflight Now",
      "zh": "SpaceX 从卡纳维拉尔角发射加拿大雷达成像卫星"
+    },
+    {
+     "title": "Ship 43 static fires as Booster 24 heads to Port",
+     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
+     "summary": "Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16… The post Ship 43 static fires as Booster 24 heads to Port appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "当助推器 24 驶向港口时，43 艘船发生静电火灾"
     },
     {
      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
@@ -1474,6 +1498,14 @@ window.INDUSTRY_DATA = {
      "zh": "ICON 正在生产和销售模拟月球尘埃"
     },
     {
+     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
+     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
+     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "欧罗巴快船在前往木星系统的途中完成了对地球的飞越"
+    },
+    {
      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
      "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
@@ -1496,38 +1528,6 @@ window.INDUSTRY_DATA = {
      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy app",
      "source": "SpaceNews",
      "zh": "Terran Orbital 在意大利使用新的 S 和 X 波段天线扩展地面网络"
-    },
-    {
-     "title": "Basalt Space: Why we’re here.",
-     "link": "https://spacenews.com/basalt-space-why-were-here/",
-     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
-     "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "玄武岩空间：我们为什么在这里。"
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International 继在轨成功进行 5G 演示后完成 LIDE 任务"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "德国伊萨尔航空航天公司宣布可重复使用重型火箭的计划"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "买家在手机上看到的内容：对航天工业参展商和会员列表中 2,593 家公司网站的研究"
     }
    ]
   },
@@ -1746,6 +1746,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "TikTok Shop 英国本土店备货退货两头压，税务上到底怎么算才不踩坑？",
+     "link": "https://www.baijing.cn/question/639250",
+     "pubDate": "Tue, 08 Dec 2026 06:24:54 +0000",
+     "summary": "刚收到平台通知，说英国本土店要补充税务信息，逾期可能影响结算。我们做家居收纳小件，英国本土店起量中，团队6个人，主要从国内备货走海外仓，单月GMV大概8万英镑。现在卡在两块：一是备货周期长，压了约3万英镑库存，退货率一直在12%左右，退货入仓后部分没法二次销售；二是本土店涉及的VAT和平台代扣代缴，我们之前只让代理做了注册，没系统梳理过进项抵扣和退货冲减。已经试过找代理补申报、也调整了选品结构，但退货损耗这块的税务处理还是没底。想问的是：英国本土店在备货压库存、退货率偏高的情况下，VAT申报和进项抵扣的边界到底怎么判断？",
+     "source": "白鲸出海",
+     "zh": "TikTok Shop 英国本土店备货退货两头压，税务上到底怎么算才不踩坑？"
+    },
+    {
+     "title": "Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia (Financial Times)",
+     "link": "https://www.techmeme.com/261208/p5#a261208p5",
+     "pubDate": "Tue, 08 Dec 2026 01:15:02 -0500",
+     "summary": "Financial Times : Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase Nvidia AI chips after a US crackdown on illegal trading via SE Asia &nbsp; &mdash;&nbsp; US crackdown on illegal trading through south-east Asia has left Beijing's technology sector racing to",
+     "source": "Techmeme",
+     "zh": "资料来源：在美国打击通过东南亚的非法贸易后，中国走私者已转向英国、法国、德国和丹麦购买 Nvidia 人工智能芯片（《金融时报》）"
+    },
+    {
+     "title": "“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马",
+     "link": "https://www.tmtpost.com/8232302.html",
+     "pubDate": "Tue, 08 Dec 2026 14:11:28 +0800",
+     "summary": "“中国芯片首富”虞仁荣又一次出手了。",
+     "source": "钛媒体",
+     "zh": "“中国芯片首富”盯上AI算力，花84亿并购光芯片黑马"
+    },
+    {
+     "title": "留洋的代价，从来没人问起",
+     "link": "https://www.huxiu.com/article/4911777.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 14:11:20 +0800",
+     "summary": "本文来自微信公众号： 橘猫看球 ，作者：OrangeFootball，题图来自：视觉中国 2019年，留洋归来的王霜在一则专访中，讲述了自己身处法国时经历的种种困难。 首先是语言不通。 身边没有翻译，训练指令基本靠猜，更衣室里鲜有交流，曾因听不懂口头通知而错过会议、带错球鞋、错过治疗等等。 其次是自我管理的不适应。 国内长期实行集训模式，生活训练被集体安排得妥妥当当；国外俱乐部则实行走训制，两小时训练之外，所有时间都由自己安排。训练量骤然减少，若不主动加练，身体状态便可能下滑。 最后是生活上的孤独。 训练之外独来独往，坐公交往返；与父母视频，想哭却只能借口关掉电脑。语言障碍进一步放大了孤立感，",
+     "source": "虎嗅",
+     "zh": "留洋的代价，从来没人问起"
+    },
+    {
+     "title": "光伏企业出海扩产为何踩刹车？钧达股份叫停阿曼2.8亿美元项目，两年筹划落空",
+     "link": "https://www.tmtpost.com/8232688.html",
+     "pubDate": "Tue, 08 Dec 2026 14:08:57 +0800",
+     "summary": "一笔约20亿元的海外投资，最终没能等来开工。",
+     "source": "钛媒体",
+     "zh": "光伏企业出海扩产为何踩刹车？钧达股份叫停阿曼2.8亿美元项目，两年筹划落空"
+    },
+    {
+     "title": "雷军一年收获11个IPO，押中宇树、智谱、MiniMax",
+     "link": "https://www.tmtpost.com/8232693.html",
+     "pubDate": "Tue, 08 Dec 2026 14:08:52 +0800",
+     "summary": "雷军一年投出了11个IPO！",
+     "source": "钛媒体",
+     "zh": "雷军一年收获11个IPO，押中宇树、智谱、MiniMax"
+    },
+    {
      "title": "机械大师推出 C34PRO-4D 机箱：提供 4 个前置热插拔 SATA 盘位",
      "link": "https://www.ithome.com/1/038/503.htm",
      "pubDate": "Tue, 08 Dec 2026 06:07:24 GMT",
@@ -1762,12 +1810,36 @@ window.INDUSTRY_DATA = {
      "zh": "小米推出米家窗帘伴侣卷帘版：兼容罗马帘 / 百叶帘等帘型、4 个月续航，349 元"
     },
     {
+     "title": "梁文锋的作业，印度抄成了笑话",
+     "link": "https://www.tmtpost.com/8232653.html",
+     "pubDate": "Tue, 08 Dec 2026 14:06:03 +0800",
+     "summary": "印度“许愿式”编程平台关停，印度为何无法重新IT时代的辉煌？",
+     "source": "钛媒体",
+     "zh": "梁文锋的作业，印度抄成了笑话"
+    },
+    {
+     "title": "45秒一次成片，阿里HappyWan能平衡好效果与价格吗",
+     "link": "https://www.tmtpost.com/8232553.html",
+     "pubDate": "Tue, 08 Dec 2026 14:05:58 +0800",
+     "summary": "45秒直出，API低至0.3元/秒。",
+     "source": "钛媒体",
+     "zh": "45秒一次成片，阿里HappyWan能平衡好效果与价格吗"
+    },
+    {
      "title": "越南短剧上线两周，内容审核卡住投放，CPA涨到8.5万越南盾怎么办？",
      "link": "https://www.baijing.cn/question/639249",
      "pubDate": "Tue, 08 Dec 2026 06:05:29 +0000",
      "summary": "我们做越南语短剧，团队12人，3月刚上线，主要在TikTok和YouTube投预告引流。上线两周投了约1.2亿越南盾，CPA从最初4.3万越南盾涨到8.5万越南盾，付费转化只有0.9%。排查发现是内容审核环节拖慢节奏：部分剧集因暴力、情感尺度被平台限流，重新剪辑送审要等3-5天，错过投放窗口。已经试过提前批量送审、把敏感镜头前置删减，但审核标准不透明，卡在不知道哪些情节会被判违规。想直接问：越南短剧在TikTok和YouTube的内容审核红线，具体按什么标准判断？",
      "source": "白鲸出海",
      "zh": "越南短剧上线两周，内容审核卡住投放，CPA涨到8.5万越南盾怎么办？"
+    },
+    {
+     "title": "无印良品喊“欢迎光临”怎么了？",
+     "link": "https://www.huxiu.com/article/4911782.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 14:04:52 +0800",
+     "summary": "本文来自微信公众号： 李倩说品牌 ，作者：李倩说品牌 万万没想到，我在课上最喜欢引用的品牌案例自己翻车了！ 真是年度最让人错愕的一个“骚操作”！ 一、MUJI的“强运营”动作翻车了！ 事情的来龙去脉是这样的： 在过往的品牌课程上，每当讲到“品牌上下如一，清晰辨识”的时候，我喜欢顺手抬出一个案例：无印良品。 我还会现场互动一个小问题：为什么那么多零售品牌的导购都热情打招呼，可是无印良品就很“佛系”，没有听到此起彼伏的“欢迎光临”的声音呢？ 这时候，同学们往往会心照不宣地回答出正在讲的知识点：品牌一致性！ 可是！！！这么好的一个案例，亲手把自己搞“塌方”了。 2026年10月份开始，无印良品中国搞",
+     "source": "虎嗅",
+     "zh": "无印良品喊“欢迎光临”怎么了？"
     },
     {
      "title": "An analysis of 28K messages between the Tumbler Ridge shooting suspect and ChatGPT: the suspect pushed past ChatGPT&apos;s refusals hundreds of times to plan attacks (Wall Street Journal)",
@@ -1792,14 +1864,6 @@ window.INDUSTRY_DATA = {
      "summary": "&ldquo;北美豆包&rdquo;谷歌新模型neo爆火，全网口碑逆袭，AI圈一片叫好。你问它被老板骂要不要辞职，它不只劝你冷静，还懂你的委屈，教你摸鱼改简历、拿offer体面走人，简直真人同仇敌忾。",
      "source": "虎嗅",
      "zh": "“北美豆包”大胜利，口碑横扫AI圈"
-    },
-    {
-     "title": "Home Depot Promo Codes: 30% Off in December 2026",
-     "link": "https://www.wired.com/story/home-depot-promo-code/",
-     "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-     "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-     "source": "WIRED",
-     "zh": "Home Depot 促销代码：2026 年 12 月 30% 折扣"
     },
     {
      "title": "Dell Coupon Codes: 20% Off for December 2026",
@@ -1834,12 +1898,20 @@ window.INDUSTRY_DATA = {
      "zh": "Peacock 促销代码：2026 年 12 月 40% 折扣"
     },
     {
-     "title": "Wayfair Coupons: Up to 80% Off December 2026",
-     "link": "https://www.wired.com/story/wayfair-promo-code/",
+     "title": "LG Promo Code: 20% Off for December 2026",
+     "link": "https://www.wired.com/story/lg-promo-code/",
      "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
-     "summary": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
+     "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
      "source": "WIRED",
-     "zh": "Wayfair 优惠券：2026 年 12 月最高可享受 80% 折扣"
+     "zh": "LG 促销代码：2026 年 12 月 20% 折扣"
+    },
+    {
+     "title": "Home Depot Promo Codes: 30% Off in December 2026",
+     "link": "https://www.wired.com/story/home-depot-promo-code/",
+     "pubDate": "Tue, 08 Dec 2026 06:00:00 +0000",
+     "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+     "source": "WIRED",
+     "zh": "Home Depot 促销代码：2026 年 12 月 30% 折扣"
     },
     {
      "title": "瑞莎推出 CM-A7 核心板：基于全志 A733，兼容树莓派 CM5IO 载板",
@@ -1912,78 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "Abigail Williams / NBC News : Sources: the State Department shuts down SHIFTS, its unclassified payment system used by US embassies globally to process payments, after a breach two weeks ago &nbsp; &mdash;&nbsp; The cyber intrusion could have wide-ranging impact across federal agencies.&nbsp; &mdash",
      "source": "Techmeme",
      "zh": "资料来源：两周前发生违规事件后，美国国务院关闭了 SHIFTS，这是美国驻全球大使馆用来处理付款的非保密支付系统（Abigail Williams/NBC 新闻）"
-    },
-    {
-     "title": "日本亚马逊本土店开店后，回款周期和FBA入仓时效到底怎么卡？",
-     "link": "https://www.baijing.cn/question/639246",
-     "pubDate": "Tue, 08 Dec 2026 05:32:57 +0000",
-     "summary": "日本站本土店刚下来，团队5个人，做小家电配件，月GMV大概300万日元。现在卡在两个数上：一是回款，绑定日本本地银行账户后第一笔结算到账用了将近6周，比预想的久；二是FBA入仓，头程从国内发过去加上预约排队，前后花了18天，有两款补货直接断货掉到类目200名开外。已经试过改用海外仓中转和调整发货批次，但回款周期没压下来，入仓预约也还是不稳定。想确认在日本站做本土店，回款周期和FBA入仓时效的正常区间是多少，哪些环节是我们自己可控的？",
-     "source": "白鲸出海",
-     "zh": "日本亚马逊本土店开店后，回款周期和FBA入仓时效到底怎么卡？"
-    },
-    {
-     "title": "巴西站接入分期付款后转化只涨了1.2个点，是选错分期方案还是运营节奏没跟上？",
-     "link": "https://www.baijing.cn/question/639245",
-     "pubDate": "Tue, 08 Dec 2026 05:27:50 +0000",
-     "summary": "我们做拉美独立站，主推消费电子配件，巴西站月均订单约4000单，团队一共6个人，其中运营2人、客服1人，排期上每周只能挤出半天处理支付相关配置。上个月接入了本地分期付款（信用卡分期和boleto两种），本以为能拉动转化，结果两周下来整体转化率只从1.8%涨到3.0%出头，客单价几乎没动，分期订单占比不到15%。已经试过在商品页加分期月供提示、在结账页做分期文案，也对比过墨西哥站的同期数据（那边没接分期反而转化更稳）。现在卡在不确定是分期方案选得不对、还是我们人手不够没法做分渠道的A/B测试和客服话术培训。想直接问：在拉美这种分期渗透率高的市场，判断分期该不该继续投入的核心指标应该看哪个？",
-     "source": "白鲸出海",
-     "zh": "巴西站接入分期付款后转化只涨了1.2个点，是选错分期方案还是运营节奏没跟上？"
-    },
-    {
-     "title": "物理AI第一章，为什么是智驾？",
-     "link": "https://www.tmtpost.com/8232555.html",
-     "pubDate": "Tue, 08 Dec 2026 13:27:16 +0800",
-     "summary": "起底这门生意的真实成色，以及它走向物理AI新世界所面临的挑战。",
-     "source": "钛媒体",
-     "zh": "物理AI第一章，为什么是智驾？"
-    },
-    {
-     "title": "一年造 91 艘船，新接的订单比造完的还多出七成，这是个县级市",
-     "link": "https://www.tmtpost.com/8232546.html",
-     "pubDate": "Tue, 08 Dec 2026 13:27:10 +0800",
-     "summary": "靖江的产业是一条链上的三段：船、钢、配套，好处是三段互相喂饭，坏处是三段一起看船东的脸色。",
-     "source": "钛媒体",
-     "zh": "一年造 91 艘船，新接的订单比造完的还多出七成，这是个县级市"
-    },
-    {
-     "title": "管理费打六折、尾佣归零：T类份额改写公募投顾的收费规则",
-     "link": "https://www.tmtpost.com/8232481.html",
-     "pubDate": "Tue, 08 Dec 2026 13:27:06 +0800",
-     "summary": "T类份额落地，基金管理费打六折。",
-     "source": "钛媒体",
-     "zh": "管理费打六折、尾佣归零：T类份额改写公募投顾的收费规则"
-    },
-    {
-     "title": "酒店开始给“不打扫”发奖励",
-     "link": "https://www.huxiu.com/article/4911765.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 13:20:38 +0800",
-     "summary": "本文来自微信公众号： 酒店圈儿 ，作者：Martin 办理入住时，房卡套上多了一行字：连住期间不需要打扫，可以选择“绿色住”，获得相应回馈。 2023年11月，华住率先把“绿色住”服务放进会员App，覆盖全季、汉庭、星程、桔子、你好、海友等品牌，涉及当时约9000家门店。连住期间，客人可以选择不更换布草、不打扫房间。 客房每天有人整理，原本是房费里默认包含的服务。现在，它逐渐有选择地被单拿出来，成为客人可自主决策的一项安排。 酒店少打扫一次， 省的主要不是水■ 连住期间，住客可以选择不打扫。一些酒店已经把这个选项放进订房和入住流程。 根据华住公布的数据，截至2026年第三季度，相关订单覆盖近4",
-     "source": "虎嗅",
-     "zh": "酒店开始给“不打扫”发奖励"
-    },
-    {
-     "title": "探寻增长新范式：重画利润地图",
-     "link": "https://www.huxiu.com/article/4911772.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 13:17:53 +0800",
-     "summary": "本文来自微信公众号： 中国企业家杂志 ，编辑：李原，作者：李艳艳，原文标题：《探寻增长新范式：重画利润地图｜封面故事》 利润是起点，能力是半径，人是终点。“旧航线”失效后，中国企业家换了一种活法。 8月，胖东来创始人于东来在直播中宣布，年底关闭许昌生活广场店。 这家店开业24年，一年销售额20亿元，利润过亿元，是不折不扣的“现金奶牛”。公司公告解释了关店理由，称租金差异影响了“公平正义的底线”，物业设施老旧，达不到“国际一流品质”。 按胖东来创始人于东来的规划，2029年10月前达不到“国际一流品质”的项目，都会关停。 10月28日，江苏苏州。在中国汽车工程学会年会上，比亚迪集团董事长兼总裁王",
-     "source": "虎嗅",
-     "zh": "探寻增长新范式：重画利润地图"
-    },
-    {
-     "title": "Sources: US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography through the US government (Bloomberg)",
-     "link": "https://www.techmeme.com/261208/p1#a261208p1",
-     "pubDate": "Tue, 08 Dec 2026 00:10:07 -0500",
-     "summary": "Bloomberg : Sources: US officials have urged OpenAI and Anthropic to route their AI-driven mathematical discoveries that could affect cryptography through the US government &nbsp; &mdash;&nbsp; From spies to bankers, everyone is rushing to shore up their encryptions as AI models, quantum computing a",
-     "source": "Techmeme",
-     "zh": "资料来源：美国官员敦促 OpenAI 和 Anthropic 将其人工智能驱动的可能影响密码学的数学发现传递给美国政府（彭博社）"
-    },
-    {
-     "title": "Thrun Says the Future of Transportation Will Leave the Roads Behind",
-     "link": "https://www.tmtpost.com/8232680.html",
-     "pubDate": "Tue, 08 Dec 2026 13:09:05 +0800",
-     "summary": "The pioneer of Google's self-driving car programme believes autonomous vehicles could save millions of lives, while electric vertical take-off aircraft could fundamentally change how people move through cities.",
-     "source": "钛媒体",
-     "zh": "特龙表示，交通运输的未来将把道路抛在身后"
     }
    ]
   },
@@ -2015,7 +2015,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 08 Dec 2026 05:16:08 +0000",
      "summary": "Google's enterprise Wi-Fi fix is getting mixed feedback.",
      "source": "Android Authority",
-     "zh": "民意调查：Google 12 月 Pixel 更新解决了您的 Wi-Fi 问题吗？"
+     "zh": "民意调查：Google 12 月的 Pixel 更新解决了您的 Wi-Fi 问题吗？"
     },
     {
      "title": "Here's a look at Samsung's upcoming Dynamic Island",
@@ -2159,7 +2159,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 07 Dec 2026 23:30:00 +0000",
      "summary": "These laptop accessories can maximize your efficiency while you're on the go without adding too much bulk to your laptop bag.",
      "source": "Engadget",
-     "zh": "5 个您想要与笔记本电脑一起携带的便利小工具"
+     "zh": "您希望与笔记本电脑一起携带的 5 个方便的小工具"
     },
     {
      "title": "Vibe coding platform Anything is shutting down, hosted apps to go offline soon",
@@ -2242,6 +2242,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "GoDaddy prices upsized $2.2B convertible notes offering",
+     "link": "https://seekingalpha.com/news/4680201-godaddy-prices-upsized-2_2b-convertible-notes-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 01:21:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GoDaddy 提高了 $2.2B 可转换票据发行规模"
+    },
+    {
+     "title": "Bitcoin slump is testing its &apos;Tinkerbell effect,&apos; says Deutsche Bank. Here&apos;s what to watch",
+     "link": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+     "pubDate": "Tue, 08 Dec 2026 06:00:01 GMT",
+     "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
+     "source": "CNBC",
+     "zh": "德意志银行表示，比特币暴跌正在考验其“小叮当效应”。这是值得观看的内容"
+    },
+    {
      "title": "【环球财经】墨西哥股市连续第三个交易日下跌 墨西哥工业集团Orbia跌幅居前",
      "link": "https://stock.eastmoney.com/news/1439,202612083949960097.html",
      "pubDate": "Tue, 08 Dec 2026 13:58:33 +0800",
@@ -2288,6 +2304,14 @@ window.INDUSTRY_DATA = {
      "summary": "12月8日，“深圳市侨商会”微信公众号发布讣告：深圳市侨商国际联合会监事长、九天资本王红军董事长，于2026年12月5日凌晨2点50分因病辞世，享年64岁。 （文章来源：界面新闻）",
      "source": "东方财富股票",
      "zh": "九天资本董事长王红军因病辞世 享年64岁"
+    },
+    {
+     "title": "林嵩：打破低质量内卷、推动高质量消费，让价格优势建立在效率提升之上",
+     "link": "http://www.eeo.com.cn/2026/1208/1117374.shtml",
+     "pubDate": "Tue, 08 Dec 2026 13:41:18 +0800",
+     "summary": "林嵩强调，低质量内卷、高质量消费是社会现象的一体两面，应让价格下降建立在效率提升的基础上，让质量优势转化为市场回报。打破低质量内卷不是拒绝价格竞争，推动高质量消费也不是鼓励花更多的钱，而是让消费者以合理的支出获得真实可靠、可持续的价值。",
+     "source": "经济观察网",
+     "zh": "林嵩：打破低质量内卷、推动高质量消费，让价格优势建立在效率提升之上"
     },
     {
      "title": "Asia indexes in green as U.S. futures rebound",
@@ -2370,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "周二经济日历"
     },
     {
-     "title": "China’s trade surplus hits $1.16T as November exports rise 30.2%",
-     "link": "https://seekingalpha.com/news/4680192-chinas-trade-surplus-hits-116t-as-november-exports-rise-302?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 23:55:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "中国11月出口增长30.2%，贸易顺差达1.16吨"
-    },
-    {
      "title": "Indian carrier SpiceJet&apos;s auditor quits, flights grounded as Iran war takes a toll",
      "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
      "pubDate": "Tue, 08 Dec 2026 04:48:03 GMT",
@@ -2458,28 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "美国国务院支付系统遭黑客攻击并关闭：NBC"
     },
     {
-     "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-     "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-     "pubDate": "Tue, 08 Dec 2026 02:14:58 GMT",
-     "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
-     "source": "CNBC",
-     "zh": "随着量子恐惧的加剧，币安转移了 150 亿美元的比特币，早期矿工转移了 7.14 亿美元"
-    },
-    {
-     "title": "UAE investment platform Sarwa raises $40m",
-     "link": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Tue, 08 Dec 2026 00:01:00 GMT",
-     "summary": "UAE-based investment and trading platform Sarwa has raised $40 million in a Series C equity round led by Portage, with participation from Tencent and Inovia Capital.",
-     "source": "Finextra",
-     "zh": "阿联酋投资平台 Sarwa 融资 4000 万美元"
-    },
-    {
-     "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-     "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-     "pubDate": "Tue, 08 Dec 2026 00:00:31 GMT",
-     "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-     "source": "CNBC",
-     "zh": "Nvidia 律师蒂姆·泰特 (Tim Teter) 在 Megaspeed 销售区块上反驳黄仁勋 (Jensen Huang)：文字记录"
+     "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+     "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 00:38:00 GMT",
+     "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+     "source": "MarketWatch",
+     "zh": "一位分析师表示，苹果股票如何赢得投资组合中“超级”主力的称号"
     }
    ]
   },

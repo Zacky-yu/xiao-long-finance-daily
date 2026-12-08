@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 08:12:04",
+ "generated_at": "2026/12/8 08:32:05",
  "recent_days": 7,
  "industries": [
   {
@@ -48,6 +48,14 @@ window.INDUSTRY_DATA = {
      "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
      "source": "KDnuggets",
      "zh": "Scrape Images, PDFs, and Videos with Python in 2 Lines"
+    },
+    {
+     "title": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源",
+     "link": "https://zhidx.com/p/618154.html",
+     "pubDate": "Tue, 08 Dec 2026 00:01:28 +0800",
+     "summary": "智东西 作者 | 陈骏达 编辑 | 心缘 智东西12月8日报道，昨天，MiniMax宣布开源推理加速组件 MFlashKV ，并发布技术报告。该方案已应用于上周发布的MiniMax M4模型，目标是在长上下文、高并发的Agent服务中， 用SSD承接不断膨胀的KV Cache，降低系统对GPU HBM和DRAM的依赖。 按MiniMax以2026年11月存储产品均价计算的结果，与全HBM显存方案相比，采用国产SSD的方案 可降低约99.4%的单位存储容量成本。 MFlashKV 将完整KV历史存放在跨节点SSD池中，HBM只保留压缩索引和当前计算所需的热点数据。同时，系统还会提前两层确定并搬运",
+     "source": "智东西",
+     "zh": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源"
     },
     {
      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们正站在奇点的前夜。",
      "source": "机器之心",
      "zh": "奥特曼最新访谈：在AI行业，想成功就别把自己搞疯"
-    },
-    {
-     "title": "国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078752&idx=1&sn=dedbe4e81488ef1684307de2218b6d78",
-     "pubDate": "Mon, 07 Dec 2026 12:00:00 +0800",
-     "summary": "揭秘扫地僧模型的技术跨越",
-     "source": "机器之心",
-     "zh": "国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑"
     }
    ]
   },
@@ -925,7 +925,7 @@ window.INDUSTRY_DATA = {
      "title": "Texas has a plan to commercialize advanced nuclear",
      "link": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/",
      "pubDate": "Mon, 07 Dec 2026 11:15:05 -0500",
-     "summary": "The Texas Advanced Nuclear Energy Office received applications requesting a total of $1.66 billion for advanced nuclear development, it said &mdash; far beyond its initial $350 million grant funding.",
+     "summary": "The Texas Advanced Nuclear Energy Office has $350M in grant funding for advanced nuclear developers, and received 78 applications requesting a total of $1.66 billion, it said.",
      "source": "Utility Dive",
      "zh": "Texas has a plan to commercialize advanced nuclear"
     },
@@ -1746,6 +1746,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "巴菲特的一生，藏在这6张图里",
+     "link": "https://www.huxiu.com/article/4911671.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 08:17:29 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：人才研究组 巴菲特去世前15天，他捐出了55亿美元。 方式跟往年一样，他把6150股A类股换成922.5万股B类股，分给四个家族基金会，然后发了一封感恩节信。 如果你读过这封信，你会感觉到这位老人的慈悲， 他在信里几乎没谈市场，而是引导读者去谢谢生命里某个无私的人，再去做别人的贵人。他也点名感谢了几位老师：格雷厄姆、罗森菲尔德、汤姆·墨菲。 信里还有一句，可能只有他写得出来： 善意的复利，比他和芒格买过的任何东西都高。 \"A year later,I would only add that it compounds,and at a bette",
+     "source": "虎嗅",
+     "zh": "巴菲特的一生，藏在这6张图里"
+    },
+    {
+     "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+     "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+     "pubDate": "Tue, 08 Dec 2026 00:15:08 +0000",
+     "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
+     "source": "WIRED",
+     "zh": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight"
+    },
+    {
+     "title": "大悦城与华润：当商业竞争从作品走向体系",
+     "link": "https://www.huxiu.com/article/4911670.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 08:12:05 +0800",
+     "summary": "本文来自微信公众号： RET睿意德 ，作者：这里是，原文标题：《大悦城与华润：当商业竞争从作品走向体系｜RET资管研究》 2026年11月3日，中国证监会在同一天准予注册两只商业不动产REITs。一只来自华润置地，底层资产是南通万象城与临沂万象汇；另一只来自大悦城，底层资产是天津大悦城。这个巧合颇有意味。就在一年前，大悦城地产结束了长达12年的港股上市历程；而华润置地在2025年实现了一个重要的战略转折——经常性业务核心净利润占比首次超过50%，达到51.8%。 十年前，华润与大悦城同样是中国商业地产行业备受关注的企业。一个通过万象商业体系不断塑造城市商业中心，一个通过年轻客群、主题空间与消费",
+     "source": "虎嗅",
+     "zh": "大悦城与华润：当商业竞争从作品走向体系"
+    },
+    {
+     "title": "AI眼镜再添10亿美金独角兽，雷鸟刷新全彩光机最小尺寸｜独家",
+     "link": "https://www.tmtpost.com/8230929.html",
+     "pubDate": "Tue, 08 Dec 2026 08:12:00 +0800",
+     "summary": "AI眼镜行业再添一家10亿美金独角兽。",
+     "source": "钛媒体",
+     "zh": "AI眼镜再添10亿美金独角兽，雷鸟刷新全彩光机最小尺寸｜独家"
+    },
+    {
+     "title": "美国扩大算力管制是把双刃剑",
+     "link": "https://www.huxiu.com/article/4911669.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 08:09:27 +0800",
+     "summary": "本文来自微信公众号： TechSugar ，作者：谈芯 2026年11月16日，美国商务部工业与安全局（BIS）宣布临时最终规则《管控对先进半导体的远程访问》，三天后的11月19日在《联邦公报》刊载并即时生效。 与前几轮管制不同，这次被管的不只是芯片流向哪里，还有算力由谁使用、为谁训练。规则还设了一条线：任一数据中心或关联数据中心对总部位于中国等D:5国家的实体提供的总算力超过1200万TPP（约相当于七百余颗H200的体量）的，出口、再出口、境内转移都需申请许可；印尼、马来西亚、新加坡、泰国、巴西五国被新增许可证要求。 美国对华算力出口管制的进一步升级，是想要通过切断先进设备与技术流向中国，",
+     "source": "虎嗅",
+     "zh": "美国扩大算力管制是把双刃剑"
+    },
+    {
+     "title": "AI circular financing, mapped: is there an AI bubble?",
+     "link": "https://ai-circular-economy.com/",
+     "pubDate": "Tue, 08 Dec 2026 00:08:07 +0000",
+     "summary": "Article URL: https://ai-circular-economy.com/ Comments URL: https://news.ycombinator.com/item?id=50802529 Points: 15 # Comments: 8",
+     "source": "Hacker News",
+     "zh": "AI circular financing, mapped: is there an AI bubble?"
+    },
+    {
+     "title": "第一批攒金豆的年轻人，集体“退烧”",
+     "link": "https://www.huxiu.com/article/4911668.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 08:06:06 +0800",
+     "summary": "本文来自微信公众号： 中国企业家杂志 ，作者：李晓天 那些买金的年轻人，在金价的“过山车”后，算出了三本不同的账。 12月5日晚上，周遥盘腿坐在沙发上，把玻璃瓶里的金豆倒在茶几上，一颗一颗数了一遍——31颗。 这个习惯她保持了三年多。2023年8月，她在家附近的金店买下第一颗金豆，1克重。那时候她没想到，自己随手开始的这个“攒钱游戏”，会撞上一段罕见的黄金大行情。 此后三年，国际金价一路上涨，2024年涨了约27%，2025年更是一年内数十次刷新历史纪录，年末收于4319美元/盎司上方。2026年1月下旬，现货黄金价格盘中最高触及5598美元，国内金饰报价跟着冲上1700元/克——周遥最早买的",
+     "source": "虎嗅",
+     "zh": "第一批攒金豆的年轻人，集体“退烧”"
+    },
+    {
      "title": "Tims咖啡“要卖”，问题可能出在顾客心里",
      "link": "https://www.huxiu.com/article/4910672.html?f=rss",
      "pubDate": "Tue, 08 Dec 2026 08:00:00 +0800",
@@ -1762,14 +1818,6 @@ window.INDUSTRY_DATA = {
      "zh": "关于中国汽车、智能企业去阿联酋捞钱这个事，我和当地商会会长聊了聊"
     },
     {
-     "title": "物理AI第一章，为什么是智驾？",
-     "link": "https://www.huxiu.com/article/4911666.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 07:59:26 +0800",
-     "summary": "本文来自微信公众号： 锦缎 ，作者：海星 物理AI是今年最炙手可热的概念之一。 有多热？仅国内市场，上半年具身智能赛道的融资额就接近1000亿元，已经超过了2025年全年；百亿估值的独角兽，从3家膨胀到至少22家。 但真正同时做到\"大脑+本体\"一体化、还跑出规模化商业场景的玩家，几乎只有一类：智能驾驶。 智能驾驶是产业公认第一个规模落地的场景，世界模型、端到端、仿真、强化学习这些技术组件，与具身智能高度一致；往本体看，智驾的载体从普通汽车、Robotaxi、Robovan、Robotruck一路排到人形机器人。也正因此，智驾跨界玩家被市场寄予厚望。 本文希冀探讨的主旨恰是：智驾这门生意当下的真",
-     "source": "虎嗅",
-     "zh": "物理AI第一章，为什么是智驾？"
-    },
-    {
      "title": "特斯拉 FSD v15.0.3 版本在美国开启小范围推送",
      "link": "https://www.ithome.com/1/038/328.htm",
      "pubDate": "Mon, 07 Dec 2026 23:58:49 GMT",
@@ -1778,18 +1826,10 @@ window.INDUSTRY_DATA = {
      "zh": "特斯拉 FSD v15.0.3 版本在美国开启小范围推送"
     },
     {
-     "title": "i人吃出万亿级“一人食”",
-     "link": "https://www.huxiu.com/article/4911665.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 07:57:04 +0800",
-     "summary": "本文来自微信公众号： 斑马消费 ，作者：陈碧婷 12月7日，袁记食品在港交所敲钟，实现了2026年港股内地餐饮企业IPO“0的突破”。4773家门店，上市首日锁定32.73亿港元市值。 袁记卖的东西很常见：饺子、云吞、生面。堂食和外带在同一间店里，顾客坐下吃一碗馄饨，还顺手买一袋回家。这可能就是很多单身族的日常生活。 随着一人户家庭的增多，人与人之间的线下社交频率降低，“一人食”餐饮形态逐渐流行，已被一众i人们吃出一个万亿级的餐饮市场。 但是，餐厅集体进行一人化改造，就能解决全行业面临的增长难题吗？ 桌子在变小 中餐一人食的最早尝试，是在火锅业态。 1998年，贺光启把中国台湾的台式小火锅复制",
-     "source": "虎嗅",
-     "zh": "i人吃出万亿级“一人食”"
-    },
-    {
      "title": "Beyond the Theorem Economy",
      "link": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
      "pubDate": "Mon, 07 Dec 2026 23:56:19 +0000",
-     "summary": "Previous writing by David Bessis includes his article “The fall of the theorem economy” ( https://davidbessis.substack.com/p/the-fall-of-the-theorem-e... ) which was widely shared in mathematical circles. In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one ",
+     "summary": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles. In this time of upheaval in mathematics (speaking as a mathematician myself) I find Bessis one",
      "source": "Hacker News",
      "zh": "Beyond the Theorem Economy"
     },
@@ -1808,22 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "New York Times : Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA &nbsp; &mdash;&nbsp; Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm wit",
      "source": "Techmeme",
      "zh": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)"
-    },
-    {
-     "title": "91岁妻子照顾93岁丈夫：“老老照护”时代来临",
-     "link": "https://www.huxiu.com/article/4911404.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 07:49:19 +0800",
-     "summary": "本文来自微信公众号： 冷杉RECORD ，作者：高敏，编辑：雪梨王，题图来自：冷杉RECORD 北京一套租来的三居室里，91岁的闻波正在照护93岁的老伴老李。 3年前，老李确诊了阿尔茨海默病。没过多久，他开始隔三差五把大便拉在裤子里，甚至漏在卫生间的地板上。最不体面的一次，两人一起看着电视，老李突然站起来说要大便，并且当着屋里其他人的面，直接在客厅扒裤子。 闻波心疼又心酸：&ldquo;人怎么能活得这样不顾尊严？&rdquo;那之后，她开始小心翼翼帮老李守住体面：两人用同款刻度杯同步喝水，闻波自己一有尿意，就推老李去厕所；卫生间挂着壁挂小洗衣机，4块擦身毛巾轮番替换。 作为照护者，闻波本身也是",
-     "source": "虎嗅",
-     "zh": "91岁妻子照顾93岁丈夫：“老老照护”时代来临"
-    },
-    {
-     "title": "1971：美元和黄金离婚的那个周末",
-     "link": "https://www.huxiu.com/article/4911664.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 07:49:10 +0800",
-     "summary": "本文来自微信公众号： 战国财经 ，作者：战国财经 一个决定，五张账单，谁付了钱 那个星期五，飞机落在戴维营 1971年8月13日，星期五，下午两点半。华盛顿白宫南草坪，直升机等着。 白宫对外说，总统要去戴维营开一个经济会议。随行的人接到通知：不要往外打电话，不要告诉别人来干什么。为了不让人看出阵仗，一部分人被安排到另一个机场上飞机。 哈里·哈尔德曼在日记里写：让其他人从阿纳卡斯蒂亚坐另一架直升机走，免得引起不必要的议论。 飞机落地戴维营，门一关，电话线也等于掐了。哈尔德曼写得更直白：从现在到星期一，这里所有人都不许说话。 同一天，伦敦黄金市场，交易员盯着一个不对劲的价差。官方金价还是35美元一",
-     "source": "虎嗅",
-     "zh": "1971：美元和黄金离婚的那个周末"
     },
     {
      "title": "OpenAI 申请驳回校园枪击案诉讼，称没有义务向警方预警",
@@ -1957,33 +1981,9 @@ window.INDUSTRY_DATA = {
      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
      "pubDate": "Mon, 07 Dec 2026 21:20:41 +0000",
-     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 110 # Comments: 18",
+     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 120 # Comments: 27",
      "source": "Hacker News",
      "zh": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets"
-    },
-    {
-     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-     "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-     "pubDate": "Mon, 07 Dec 2026 21:06:26 +0000",
-     "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 310 # Comments: 60",
-     "source": "Hacker News",
-     "zh": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11"
-    },
-    {
-     "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-     "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-     "pubDate": "Mon, 07 Dec 2026 19:56:22 +0000",
-     "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-     "source": "TechCrunch",
-     "zh": "Meet the quantum diamond microscope — it could soon peer inside your brain"
-    },
-    {
-     "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-     "link": "https://cohere.com/blog/transcribe-2",
-     "pubDate": "Mon, 07 Dec 2026 19:49:54 +0000",
-     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 202 # Comments: 73",
-     "source": "Hacker News",
-     "zh": "Cohere Transcribe 2: Open-Weight Speech Recognition"
     }
    ]
   },
@@ -1993,6 +1993,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
+     "link": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
+     "pubDate": "Tue, 08 Dec 2026 00:01:40 +0000",
+     "summary": "NASA originally said that there likely wouldn't be images to share until 2027, so today's release is a welcome surprise.",
+     "source": "Engadget",
+     "zh": "The first images from the Nancy Grace Roman Space Telescope are incredible"
+    },
+    {
+     "title": "Studio drivers vs. Game Ready drivers for your PC: What's the difference?",
+     "link": "https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences/",
+     "pubDate": "Tue, 08 Dec 2026 00:00:00 +0000",
+     "summary": "Game Ready and Studio drivers both come from NVIDIA but they aren't built for the same job. Find out which one really deserves a spot on your PC.",
+     "source": "Engadget",
+     "zh": "Studio drivers vs. Game Ready drivers for your PC: What's the difference?"
+    },
     {
      "title": "What’s new in Android’s December 2026 Google System Updates",
      "link": "https://9to5google.com/2026/12/07/december-2026-google-system-updates/",
@@ -2122,28 +2138,12 @@ window.INDUSTRY_DATA = {
      "zh": "Google Messages may soon let you save one draft across multiple chats"
     },
     {
-     "title": "Amazon is beta testing Author Notes in the Kindle app",
-     "link": "https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app/",
-     "pubDate": "Mon, 07 Dec 2026 21:34:05 +0000",
-     "summary": "Think directors' commentaries in films, but for your ebooks.",
-     "source": "Engadget",
-     "zh": "Amazon is beta testing Author Notes in the Kindle app"
-    },
-    {
      "title": "CarPlay’s growing AI app lineup now includes Muse",
      "link": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
      "pubDate": "Mon, 07 Dec 2026 21:25:31 +0000",
      "summary": "In addition to launching in the EU today, Meta’s Muse AI assistant now works with Apple CarPlay. This brings another option for voice conversations to your car’s built-in display. more…",
      "source": "9to5Mac",
      "zh": "CarPlay’s growing AI app lineup now includes Muse"
-    },
-    {
-     "title": "How to change the lock screen shortcuts on your Samsung Galaxy phone",
-     "link": "https://www.engadget.com/2335282/how-to-change-samsung-galaxy-lock-screen-shortcuts/",
-     "pubDate": "Mon, 07 Dec 2026 21:00:00 +0000",
-     "summary": "Tired of your Samsung Galaxy phone's default lock screen shortcuts? Here's how to customize those corner buttons and add more options.",
-     "source": "Engadget",
-     "zh": "How to change the lock screen shortcuts on your Samsung Galaxy phone"
     },
     {
      "title": "Reddit’s teen crackdown expands to users everywhere",
@@ -2242,12 +2242,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+     "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 00:27:00 GMT",
+     "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+     "source": "MarketWatch",
+     "zh": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours"
+    },
+    {
      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
      "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
      "pubDate": "Tue, 08 Dec 2026 00:07:59 GMT",
      "summary": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
      "source": "CNBC",
      "zh": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats"
+    },
+    {
+     "title": "UAE investment platform Sarwa raises $40m",
+     "link": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Tue, 08 Dec 2026 00:01:00 GMT",
+     "summary": "UAE-based investment and trading platform Sarwa has raised $40 million in a Series C equity round led by Portage, with participation from Tencent and Inovia Capital.",
+     "source": "Finextra",
+     "zh": "UAE investment platform Sarwa raises $40m"
     },
     {
      "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
@@ -2362,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
     },
     {
-     "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-     "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 23:06:00 GMT",
-     "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
-     "source": "MarketWatch",
-     "zh": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours"
-    },
-    {
      "title": "Airbus delivered 88 planes last month, needs December delivery record to meet full-year target",
      "link": "https://seekingalpha.com/news/4680168-airbus-delivered-88-planes-last-month-needs-december-delivery-record-to-meet-full-year-target?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 18:05:19 -0500",
@@ -2472,14 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "每日精选 中共中央政治局会议 ： 继国常会11月内两度提及资本市场后，中共中央政治局也再度提及资本市场，政策面的信号更进一步。12月7日召开的中共中央政治局在分析研究2027年经济工作时提到，要“完善资本市场稳市机制，促进资本市场平稳健康发展”。 这也是“稳市机制”首次进入12月会议的年度经济部署 。有分析认为稳市基调再度明确，政策底的确立渐成共识。 社会保障基金境内投资管理： 财政部、人力资源社会保障部公布《全国社会保障基金境内投资管理办法》，股票、存托凭证、混合型证券投资基金、股票型证券投资基金、基础设施领域不动产投资 信托 基金、上市公司优先股， 合计不得高于40%。直接股权投资、非上市",
      "source": "东方财富资讯",
      "zh": "东方财富财经早餐 12月8日周二"
-    },
-    {
-     "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-     "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
-     "pubDate": "Mon, 07 Dec 2026 21:51:00 GMT",
-     "summary": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
-     "source": "MarketWatch",
-     "zh": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?"
     }
    ]
   },

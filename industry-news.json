@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/9 07:12:10",
+ "generated_at": "2026/12/9 07:32:06",
  "recent_days": 7,
  "industries": [
   {
@@ -105,6 +105,14 @@
      "zh": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版"
     },
     {
+     "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+     "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+     "pubDate": "Tue, 08 Dec 2026 15:00:50 +0000",
+     "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
+     "source": "KDnuggets",
+     "zh": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial"
+    },
+    {
      "title": "Nano Banana 3 brings precise creative control to your images",
      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
      "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
@@ -119,6 +127,14 @@
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月8日报道，今日凌晨，Codex推出Capture插件，用户使用该插件 可以一句话录制应用或项目的实际运行过程 ，并 对录制素材进行剪辑 ，制作出可以直接分享的演示视频。 用户只需要告诉Codex想要展示哪些内容，AI就可以自行规划演示流程、操作应用、录制画面，并在后期 添加字幕、局部放大、鼠标动画、隐私信息遮挡 等效果。 ▲Capture插件上线（图源：X） 比如下面这个模仿《纪念碑谷》风格开发的小游戏Demo，就是用Capture一句话搞定的。 智东西对Capture插件的本地安装文件进行拆解后发现，其中 ",
      "source": "智东西",
      "zh": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙"
+    },
+    {
+     "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+     "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+     "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
+     "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
+     "source": "KDnuggets",
+     "zh": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow"
     },
     {
      "title": "LibTV扛住压力，再迎重量级选手：阿里HappyWan首发",
@@ -217,36 +233,20 @@
      "zh": "AI’s cryptography scare exposed a communication problem that isn’t going away"
     },
     {
+     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+     "link": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+     "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
+     "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
+     "source": "KDnuggets",
+     "zh": "Scrape Images, PDFs, and Videos with Python in 2 Lines"
+    },
+    {
      "title": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源",
      "link": "https://zhidx.com/p/618154.html",
      "pubDate": "Tue, 08 Dec 2026 00:01:28 +0800",
      "summary": "智东西 作者 | 陈骏达 编辑 | 心缘 智东西12月8日报道，昨天，MiniMax宣布开源推理加速组件 MFlashKV ，并发布技术报告。该方案已应用于上周发布的MiniMax M4模型，目标是在长上下文、高并发的Agent服务中， 用SSD承接不断膨胀的KV Cache，降低系统对GPU HBM和DRAM的依赖。 按MiniMax以2026年11月存储产品均价计算的结果，与全HBM显存方案相比，采用国产SSD的方案 可降低约99.4%的单位存储容量成本。 MFlashKV 将完整KV历史存放在跨节点SSD池中，HBM只保留压缩索引和当前计算所需的热点数据。同时，系统还会提前两层确定并搬运",
      "source": "智东西",
      "zh": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源"
-    },
-    {
-     "title": "融资666亿！英伟达OpenAI，投了马斯克劲敌",
-     "link": "https://zhidx.com/p/618052.html",
-     "pubDate": "Mon, 07 Dec 2026 22:00:49 +0800",
-     "summary": "智东西 编译 | 程茜 编辑 | 心缘 智东西12月7日消息，刚刚，美国商业太空公司蓝色起源（Blue Origin）宣布完成 超100亿美元（约合人民币666亿元） 融资，估值超 1400亿美元（约合人民币9330亿元） ，投资者包括 亚马逊、英伟达、OpenAI 等。 蓝色起源由亚马逊创始人杰夫·贝索斯（Jeff Bezos）于 2000年 创办。 这是蓝色起源 首次引入外部融资 ，此次超额认购的A轮融资由美国投资公司Coatue和贝索斯领投，Accel、富达管理研究公司、富兰克林邓普顿、高盛、摩根大通、亚马逊、英伟达和OpenAI等参投。 该公司的公告称，本轮资金将推动New Glenn",
-     "source": "智东西",
-     "zh": "融资666亿！英伟达OpenAI，投了马斯克劲敌"
-    },
-    {
-     "title": "史上最大并购案，黄了！",
-     "link": "https://zhidx.com/p/618102.html",
-     "pubDate": "Mon, 07 Dec 2026 21:55:12 +0800",
-     "summary": "智东西 作者 | 王涵 编辑 | 心缘 特斯拉与SpaceX的合并谈判，告吹了 。 智东西12月7日消息，特斯拉今日向美国证券交易委员会（SEC）提交的Form 8-K文件显示，双方未能就潜在合并交易的具体条款达成一致，其中包括估值问题，因此 决定终止谈判 。特斯拉为此次交易成立的特别委员会也随之解散，聘请的顾问团队同步终止合作。 ▲Form 8-K文件原文 特斯拉成立于2003年，最初由Martin Eberhard和Marc Tarpenning创立，埃隆·马斯克（Elon Musk）于2004年作为早期投资人加入，后在2008年出任特斯拉CEO。 最初特斯拉以电动汽车起家，目前业务已覆盖",
-     "source": "智东西",
-     "zh": "史上最大并购案，黄了！"
-    },
-    {
-     "title": "GPT-6.3，曝光了！效果拉爆Gemini",
-     "link": "https://zhidx.com/p/617787.html",
-     "pubDate": "Mon, 07 Dec 2026 20:17:38 +0800",
-     "summary": "智东西 作者 | 毕伟豪 编辑｜心缘 对不起Gemini大人，我又要爬墙头了！ 智东西12月7日报道，这几天，社交媒体上忽然流窜出 一大批疑似GPT-6.3 Astra灰度测试的帖子 ，其中有一段由 AI纯代码生成的海上木船动画 ，引发热议。 这段动画的效果可谓是相当炸裂 ，能看到小木船在汹涌的海浪中浮浮沉沉，最终被拍散，整个画面非常生动。 更有意思的是，OpenAI官方虽然还没动静， 但Codex负责人Tibo却疑似已经下场“预热” ，他在深夜点赞了一条有关新模型灰测的帖子，还在另一条演示帖下留下了一个耐人寻味的“？”，引人遐想。 回顾刚刚过去的11月， OpenAI的风头确实被两位老对手抢",
-     "source": "智东西",
-     "zh": "GPT-6.3，曝光了！效果拉爆Gemini"
     }
    ]
   },
@@ -849,6 +849,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Victory: Court Reaffirms Ruling Against Trump’s Illegal Coal Plant Extension",
+     "link": "https://cleantechnica.com/2026/12/08/victory-court-reaffirms-ruling-against-trumps-illegal-coal-plant-extension/",
+     "pubDate": "Tue, 08 Dec 2026 23:08:41 +0000",
+     "summary": "Washington, D.C. — Last week, the full D.C. Circuit Court of Appeals rejected the Trump Administration’s petition for rehearing in People of the State of Michigan v. DOE. The case was originally decided in September, when a three-judge panel agreed with Sierra Club, Earthjustice, and other allies th",
+     "source": "CleanTechnica",
+     "zh": "Victory: Court Reaffirms Ruling Against Trump’s Illegal Coal Plant Extension"
+    },
+    {
      "title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
      "link": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
      "pubDate": "Tue, 08 Dec 2026 17:00:00 -0600",
@@ -929,6 +937,14 @@
      "zh": "JA launches European sales of 25.5% efficient back-contact modules"
     },
     {
+     "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+     "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
+     "pubDate": "Tue, 08 Dec 2026 12:34:46 -0500",
+     "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
+     "source": "Utility Dive",
+     "zh": "Carbon capture not financially viable without strict regulation, stakeholders say"
+    },
+    {
      "title": "Sustainability: Promising potential",
      "link": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential/",
      "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
@@ -945,12 +961,20 @@
      "zh": "Commercial Rooftop Solar Survives OBBB, Readies Self For Fresh Burst Of Activity"
     },
     {
-     "title": "Enhanced geothermal: too risky to finance, too important not to",
+     "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
+     "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
+     "pubDate": "Tue, 08 Dec 2026 11:42:00 -0500",
+     "summary": "The EV fast-charging network, created as part of Volkswagen&rsquo;s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
+     "source": "Utility Dive",
+     "zh": "Electrify America confirms life beyond VW’s 10-year funding commitment"
+    },
+    {
+     "title": "Enhanced geothermal is too risky to finance, but too important not to",
      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
      "pubDate": "Tue, 08 Dec 2026 10:59:59 -0500",
-     "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
+     "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
      "source": "Utility Dive",
-     "zh": "Enhanced geothermal: too risky to finance, too important not to"
+     "zh": "Enhanced geothermal is too risky to finance, but too important not to"
     },
     {
      "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
@@ -980,7 +1004,7 @@
      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
      "link": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
      "pubDate": "Tue, 08 Dec 2026 09:38:58 -0500",
-     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep seven power plants from retiring as scheduled.",
+     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep power plants from retiring as scheduled.",
      "source": "Utility Dive",
      "zh": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision"
     },
@@ -1063,30 +1087,6 @@
      "summary": "Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.",
      "source": "Energy Storage News",
      "zh": "Brazil’s government awards 3GW of battery storage power in first-ever auctions"
-    },
-    {
-     "title": "China’s PV prices remain stuck despite industry’s rebalancing efforts",
-     "link": "https://www.pv-tech.org/china-pv-supply-chain-prices-sluggish-december-2026/",
-     "pubDate": "Tue, 08 Dec 2026 10:59:27 +0000",
-     "summary": "December PV prices show polysilicon sellers holding to quotes with few transactions, while wafer and cell prices slide amid fierce price competition for modules.",
-     "source": "PV Tech",
-     "zh": "China’s PV prices remain stuck despite industry’s rebalancing efforts"
-    },
-    {
-     "title": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’",
-     "link": "https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/",
-     "pubDate": "Tue, 08 Dec 2026 10:14:35 +0000",
-     "summary": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
-     "source": "Energy Storage News",
-     "zh": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’"
-    },
-    {
-     "title": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity",
-     "link": "https://www.energy-storage.news/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity/",
-     "pubDate": "Tue, 08 Dec 2026 10:07:11 +0000",
-     "summary": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
-     "source": "Energy Storage News",
-     "zh": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity"
     }
    ]
   },
@@ -1753,6 +1753,46 @@
    "total": 18,
    "items": [
     {
+     "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+     "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+     "pubDate": "Tue, 08 Dec 2026 23:27:28 +0000",
+     "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+     "source": "Ars Technica",
+     "zh": "Man lands in ICU after eating bear meat salad riddled with sinister worms"
+    },
+    {
+     "title": "NY-based Mecka, which makes tactile gloves and body sensors to collect data for robotics models, raised a $126M Series C led by Lightspeed at a $1.4B valuation (Rashi Shrivastava/Forbes)",
+     "link": "https://www.techmeme.com/261208/p56#a261208p56",
+     "pubDate": "Tue, 08 Dec 2026 18:25:04 -0500",
+     "summary": "Rashi Shrivastava / Forbes : NY-based Mecka, which makes tactile gloves and body sensors to collect data for robotics models, raised a $126M Series C led by Lightspeed at a $1.4B valuation &nbsp; &mdash;&nbsp; New York-based Mecka is developing its own tactile gloves and body sensors to collect data",
+     "source": "Techmeme",
+     "zh": "NY-based Mecka, which makes tactile gloves and body sensors to collect data for robotics models, raised a $126M Series C led by Lightspeed at a $1.4B valuation (Rashi Shrivastava/Forbes)"
+    },
+    {
+     "title": "三败俱伤：一场奇葩战争的最终结局",
+     "link": "https://www.huxiu.com/article/4911985.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 07:09:11 +0800",
+     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起，原文标题：《孙立平｜三败俱伤：一场奇葩战争的最终结局》 这场战争确实有点奇葩。双方实力悬殊，甚至道义资源都不一样；本来可以碾压式打击，然后就速战速决；结果却成了没有赢家、三败俱伤，甚至如何善后都有点难度的灾难。 惨烈的战略生存，经济失血的不败 在伊朗一方，顶住了美以高密度的打击与斩首攻势，政权得以存续，这有点出乎人们的意料。但看似不败，实则耗尽国家的元气，付出了国运重伤的实质性代价。 到目前为止，经济的基本面已经近乎崩溃。战火叠加持续高压制裁，双重重压摧毁了伊朗经济根基。根据国际货币基金组织的研判，伊朗全年经济或将萎缩大约7.6%，通胀飙升",
+     "source": "虎嗅",
+     "zh": "三败俱伤：一场奇葩战争的最终结局"
+    },
+    {
+     "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+     "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+     "pubDate": "Tue, 08 Dec 2026 23:09:00 +0000",
+     "summary": "Microsoft hands migration control to IT administrators.",
+     "source": "Ars Technica",
+     "zh": "Outlook classic users will dodge a 2027 forced migration bullet"
+    },
+    {
+     "title": "摩托罗拉首款宽折叠手机 Razr Flex 27 宣传图曝光，支持手写笔",
+     "link": "https://www.ithome.com/1/038/958.htm",
+     "pubDate": "Tue, 08 Dec 2026 23:08:41 GMT",
+     "summary": "IT之家 12 月 9 日消息，消息源 @_evanblass_ 昨日（12 月 8 日）在 X 平台发布推文， 分享了一组疑似官方的宣传图，再次展示了摩托罗拉首款宽折叠手机 Razr Flex 27。 外观方面，根据曝光的宣传图，这款手机背面是布面质感，摄像头模组呈药丸形。最大的亮点是主屏支持手写笔，用户可以记笔记、画画。其中一张图展示了手机半折叠立在桌面的样子，可用于拍照、录像和自拍。 在尺寸方面，Razr Flex 27 配备 4.97 英寸外屏和 6.92 英寸可折叠内屏。作为对比， 三星 Galaxy Z Fold8 的外屏为 5.5 英寸，内屏为 7.6 英寸。 配置方面，传闻称该",
+     "source": "IT之家",
+     "zh": "摩托罗拉首款宽折叠手机 Razr Flex 27 宣传图曝光，支持手写笔"
+    },
+    {
      "title": "一夜之间，它凭啥从斩杀线翻红？",
      "link": "https://www.huxiu.com/article/4911354.html?f=rss",
      "pubDate": "Wed, 09 Dec 2026 07:07:16 +0800",
@@ -1769,12 +1809,28 @@
      "zh": "宇树科技对比群核科技：股权设计缘何不同"
     },
     {
+     "title": "Nothing 推出其首款 AI 设备 Ear (note)：199 美元耳机支持会议录音转录",
+     "link": "https://www.ithome.com/1/038/957.htm",
+     "pubDate": "Tue, 08 Dec 2026 23:05:00 GMT",
+     "summary": "IT之家 12 月 9 日消息，受内存及其他零部件价格上涨的影响，全球智能手机市场增速放缓。这迫使手机厂商提高产品售价并下调销售目标。在这一背景下，硬件制造商 Nothing 正通过推出其首款 AI 设备来丰富产品线：这是一款售价 199 美元 （IT之家注：现汇率约合 1,329 元人民币） 的耳机，具备会议录音和转录功能。 该公司首席执行官 Carl Pei 在简报会上表示，Nothing 希望为“专业消费者（prosumers）”打造一款具备上下文感知能力的产品。他透露，公司已经建立了成熟的供应链合作关系，并且具备足够的灵活性，可以在音频和智能手机之外探索新的硬件市场。 “我认为我们得出",
+     "source": "IT之家",
+     "zh": "Nothing 推出其首款 AI 设备 Ear (note)：199 美元耳机支持会议录音转录"
+    },
+    {
      "title": "Sources: Saudi Arabia&apos;s PIF is nearing a deal to fold EA into Savvy Games, possibly in the coming weeks, with EA CEO Andrew Wilson running the combined company (Financial Times)",
      "link": "https://www.techmeme.com/261208/p55#a261208p55",
      "pubDate": "Tue, 08 Dec 2026 18:01:35 -0500",
      "summary": "Financial Times : Sources: Saudi Arabia's PIF is nearing a deal to fold EA into Savvy Games, possibly in the coming weeks, with EA CEO Andrew Wilson running the combined company &nbsp; &mdash;&nbsp; Reorganisation would bring assets together after the Public Investment Fund completed its $55bn takeo",
      "source": "Techmeme",
      "zh": "Sources: Saudi Arabia&apos;s PIF is nearing a deal to fold EA into Savvy Games, possibly in the coming weeks, with EA CEO Andrew Wilson running the combined company (Financial Times)"
+    },
+    {
+     "title": "运营 17 年，音乐视频平台 Vevo 宣布将于 2027 年关停",
+     "link": "https://www.ithome.com/1/038/956.htm",
+     "pubDate": "Tue, 08 Dec 2026 22:55:24 GMT",
+     "summary": "IT之家 12 月 9 日消息，当地时间周二，音乐视频平台 Vevo 宣布将于 2027 年停止运营。Vevo 最广为人知的业务是代表各大唱片公司及其艺人分发音乐视频。该公司表示，艺人的音乐视频将继续通过其官方 YouTube 频道供观众观看。 Vevo 在一封邮件新闻稿中写道：“Vevo 将逐步停止运营，销售和视频业务的过渡工作将在 2027 年第一季度分阶段进行。” 据IT之家了解，Vevo 成立于 2009 年，是由环球音乐集团（Universal Music Group）、索尼音乐（Sony Music）和谷歌（Google）共同成立的合资企业。公司表示，索尼音乐和环球音乐集团将与 V",
+     "source": "IT之家",
+     "zh": "运营 17 年，音乐视频平台 Vevo 宣布将于 2027 年关停"
     },
     {
      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
@@ -1809,14 +1865,6 @@
      "zh": "Microsoft&apos;s December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI&apos;s Daybreak models (Greg Otto/CyberScoop)"
     },
     {
-     "title": "OpenAI 与微软联手出击，用最新 AI 模型成功化解 .NET 严重安全危机",
-     "link": "https://www.ithome.com/1/038/954.htm",
-     "pubDate": "Tue, 08 Dec 2026 22:38:37 GMT",
-     "summary": "IT之家 12 月 9 日消息，OpenAI 昨日（12 月 8 日）发布博文， 介绍其在关键软件漏洞协调响应方面的做法。 IT之家援引博文介绍，Searchlight Cyber 研究团队的 Adam Kues 借助 Codex 和 OpenAI 的 Daybreak 模型，在 Windows 平台的 .NET 中发现一个严重漏洞，代号 NemesIIS。 该漏洞涉及 Microsoft Exchange Server 与 SharePoint Server 共用软件中的一系列逻辑缺陷。OpenAI 使用 Codex 分析了两款产品的二进制文件，并在自有系统的受控环境中独立验证。 结果显示，",
-     "source": "IT之家",
-     "zh": "OpenAI 与微软联手出击，用最新 AI 模型成功化解 .NET 严重安全危机"
-    },
-    {
      "title": "Telegram messages: crypto casino Stake will stop registering new users in the US on Friday; at least four US government lawsuits accuse it of illegal gambling (Bloomberg)",
      "link": "https://www.techmeme.com/261208/p53#a261208p53",
      "pubDate": "Tue, 08 Dec 2026 17:35:08 -0500",
@@ -1849,14 +1897,6 @@
      "zh": "Dario Amodei says Anthropic is \"broadly happy to see\" state AI safety bills unveiled this week, expects \"movement on serious efforts in Congress\" next month (Dario Amodei/@darioamodei)"
     },
     {
-     "title": "The SEC proposes changes to let broker-dealers more easily hold customers&apos; crypto and tokenized securities, and to create protections for non-security crypto (Lydia Beyoud/Bloomberg)",
-     "link": "https://www.techmeme.com/261208/p50#a261208p50",
-     "pubDate": "Tue, 08 Dec 2026 16:55:00 -0500",
-     "summary": "Lydia Beyoud / Bloomberg : The SEC proposes changes to let broker-dealers more easily hold customers' crypto and tokenized securities, and to create protections for non-security crypto &nbsp; &mdash;&nbsp; The Securities and Exchange Commission proposed changes on Tuesday that would allow broker-dea",
-     "source": "Techmeme",
-     "zh": "The SEC proposes changes to let broker-dealers more easily hold customers&apos; crypto and tokenized securities, and to create protections for non-security crypto (Lydia Beyoud/Bloomberg)"
-    },
-    {
      "title": "Vevo is shutting down in 2027",
      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
      "pubDate": "Tue, 08 Dec 2026 21:26:35 +0000",
@@ -1876,7 +1916,7 @@
      "title": "After the Lead Detonation in Iowa",
      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
      "pubDate": "Tue, 08 Dec 2026 20:58:32 +0000",
-     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 176 # Comments: 65",
+     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 209 # Comments: 97",
      "source": "Hacker News",
      "zh": "After the Lead Detonation in Iowa"
     },
@@ -1908,7 +1948,7 @@
      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
      "pubDate": "Tue, 08 Dec 2026 19:57:30 +0000",
-     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 101 # Comments: 26",
+     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 121 # Comments: 30",
      "source": "Hacker News",
      "zh": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
     },
@@ -1929,34 +1969,18 @@
      "zh": "Microsoft president says AI models converse using \"language\" humans don't understand"
     },
     {
-     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-     "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-     "pubDate": "Tue, 08 Dec 2026 19:22:29 +0000",
-     "summary": "NYT wants all Grok models trained on its articles destroyed.",
-     "source": "Ars Technica",
-     "zh": "New York Times sues SpaceX to stop Grok from stealing news in real time"
-    },
-    {
      "title": "Vega",
      "link": "https://www.nianticspatial.com/blog/vega",
      "pubDate": "Tue, 08 Dec 2026 19:19:10 +0000",
-     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 211 # Comments: 43",
+     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 233 # Comments: 50",
      "source": "Hacker News",
      "zh": "Vega"
-    },
-    {
-     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-     "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-     "pubDate": "Tue, 08 Dec 2026 17:53:05 +0000",
-     "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-     "source": "Ars Technica",
-     "zh": "Car prices to tick up as AI data centers gobble up chips needed by automakers"
     },
     {
      "title": "Copilot Fusion",
      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
      "pubDate": "Tue, 08 Dec 2026 17:50:55 +0000",
-     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 131 # Comments: 91",
+     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 136 # Comments: 92",
      "source": "Hacker News",
      "zh": "Copilot Fusion"
     },
@@ -1964,33 +1988,9 @@
      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
      "pubDate": "Tue, 08 Dec 2026 17:19:39 +0000",
-     "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 80 # Comments: 42",
+     "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 88 # Comments: 49",
      "source": "Hacker News",
      "zh": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
-    },
-    {
-     "title": "谷歌发布 Nano Banana 3 图像模型：精准创作控制、支持分层编辑",
-     "link": "https://www.ithome.com/1/038/949.htm",
-     "pubDate": "Tue, 08 Dec 2026 17:16:49 GMT",
-     "summary": "IT之家 12 月 9 日消息，当地时间 12 月 8 日，谷歌正式推出了新一代图像模型 Nano Banana 3 ，主打更精细的创作控制能力，针对过去一年用户反馈的痛点进行了多项改进，包括更细粒度的编辑控制、透明背景输出、可靠的角色一致性以及高质量的多轮编辑能力。 Nano Banana 3 支持用户逐步调整、构建和优化作品：在不破坏海报版式的前提下更换标题、移动产品时自动匹配光照、使用十六进制色号精确调整资产颜色，或导出带透明背景的干净 Logo。 Nano Banana 3 对图像内容具备更强的理解能力，能够识别画面中的独立对象、主体与细节，并将其拆分为不同组件，用户可以单独修改某一部",
-     "source": "IT之家",
-     "zh": "谷歌发布 Nano Banana 3 图像模型：精准创作控制、支持分层编辑"
-    },
-    {
-     "title": "Frank Miller has died",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-     "pubDate": "Tue, 08 Dec 2026 17:15:28 +0000",
-     "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 196 # Comments: 81",
-     "source": "Hacker News",
-     "zh": "Frank Miller has died"
-    },
-    {
-     "title": "欧盟汽车新政瞄准中国，击中日本",
-     "link": "https://www.huxiu.com/article/4911979.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 01:00:04 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 欧盟推出《工业加速器法案》（IAA），本意是限制中国电动汽车，眼下最先被直接击中的，却是日本。 一、跑了大半年，日本车企白等了 12月5日，欧盟轮值主席国爱尔兰向各成员国提交了新的折中文本，再次收紧汽车整车和零部件的地理适用范围，并打算在12月9日敲定理事会立场，随后进入与欧洲议会的谈判。 不到两周前的11月23日，上一版草案原本还松了一点口：英国、瑞士及欧洲经济区国家的整车有望享受欧盟本土待遇，日韩零部件在满足互惠条件后也可能获认可。 即便如此，日本本土组装的整车和丰田设有工厂的土耳其，依然被挡在名单之外。 没想到，连零部件这一小块松动",
-     "source": "虎嗅",
-     "zh": "欧盟汽车新政瞄准中国，击中日本"
     }
    ]
   },
@@ -2249,60 +2249,108 @@
    "total": 13,
    "items": [
     {
+     "title": "美股三大股指集体上涨，英伟达连跌5个交易日",
+     "link": "http://www.eeo.com.cn/2026/1209/1118245.shtml",
+     "pubDate": "Wed, 09 Dec 2026 07:26:14 +0800",
+     "summary": "美东时间12月8日（周二），美股三大股指集体收涨，纳指涨0.84%，道指涨0.63%，标普500指数涨0.48%。 大型科技股涨跌不一，微软涨近4%，苹果、亚马逊、Meta涨超1%，谷歌跌超1%，特斯拉小幅下跌，英伟达股价连续5个交易日下跌。 半导体表现分化，AMD跌超2%，高通、博通小幅上涨。存储芯片股部分反弹，SK海力士涨超2%，闪迪、美光科技跌超1%。其他热门个股方面，SpaceX涨超5%，Anthropic涨近1%。 热门中概股涨跌...",
+     "source": "经济观察网",
+     "zh": "美股三大股指集体上涨，英伟达连跌5个交易日"
+    },
+    {
+     "title": "韩国财政部长表示，韩国今年GDP增速预计接近4%",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950505248.html",
+     "pubDate": "Wed, 09 Dec 2026 07:23:41 +0800",
+     "summary": "韩国财政部长表示，韩国今年GDP增速预计接近4%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "韩国财政部长表示，韩国今年GDP增速预计接近4%"
+    },
+    {
+     "title": "三星电子公告拟斥资145亿美元收购数据中心冷却设备公司",
+     "link": "https://stock.eastmoney.com/news/1611,202612093950505694.html",
+     "pubDate": "Wed, 09 Dec 2026 07:22:09 +0800",
+     "summary": "三星 电子 于9日发布公告称，将通过其美国子公司三星 电子 美国公司（SEA），以144.6亿美元（约19.02万亿韩元）现金收购Modexus 100%的股权。此次收购金额超过三星 电子 2017年以80亿美元收购美国 汽车 电子设备制造商哈曼的交易，成为三星电子历史上规模最大的一笔并购交易。位于美国威斯康星州的Modexus是一家暖通 空调 及冷却设备供应商，主要为北美大型 数据中心 供应冷却设备。该公司最近一个财年的营业收入为4.1838万亿韩元，净利润为1598亿韩元。三星电子计划在获得Modexus股东大会批准及各国企业合并审查通过后，于2027年第三季度完成收购。 （文章来源：金十",
+     "source": "东方财富股票",
+     "zh": "三星电子公告拟斥资145亿美元收购数据中心冷却设备公司"
+    },
+    {
+     "title": "美联储决策前夕 美股缩量反弹 网安及软件股大涨 英伟达五连跌 美债汇与金属集体观望",
+     "link": "https://stock.eastmoney.com/news/1611,202612083950015755.html",
+     "pubDate": "Wed, 09 Dec 2026 07:21:34 +0800",
+     "summary": "纳斯达克 期货 周二走高，AI交易企稳迹象重燃市场信心，但 英伟达 公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 周二美股盘初，道指上涨0.3%，纳指上涨0.6%，标普500上涨0.4%， 纳斯达克 100涨0.6%。 个股方面， 英伟达 涨0.3%， SK海力士 ADR、AMD、恩智浦、 英特尔 、美光等至多涨2.5%， Anthropic 跌2.2%。 特斯拉 跌2.4%，延续周一跌超10%的表现。AT&T跌5.3%，创10月23日以来最大盘中跌幅。TollBrothers跌5.2%，创一年来最大盘中跌幅。 半导体 ETF涨1.08%，在美股盘初领跑行业ET",
+     "source": "东方财富股票",
+     "zh": "美联储决策前夕 美股缩量反弹 网安及软件股大涨 英伟达五连跌 美债汇与金属集体观望"
+    },
+    {
+     "title": "美国宣布对伊朗施加新制裁 贝森特：伊朗本月底将失去所有石油收入 将继续确保它一滴石油都卖不出去；军事行动、封锁和经济施压是成功的",
+     "link": "https://finance.eastmoney.com/news/1959,202612093950504887.html",
+     "pubDate": "Wed, 09 Dec 2026 07:20:30 +0800",
+     "summary": "美国财政部外国资产控制办公室8日宣布对一个全球非法运输协助网络实施制裁，目标包括与伊朗相关网络有关联的个人、实体和船只。 美财政部在其网站发布的新闻稿中称，该网络通过一个由掩护公司和货运代理组成的隐秘网络，运输了价值数亿美元的伊朗石油。美财政部将对违反制裁的行为施以处罚。 美财政部长贝森特称，美方将继续摸清伊朗相关网络，“确保它一滴石油都卖不出去”。 此前，贝森特表示，伊朗47年来首次将在本月底失去所有石油收入。“该政权47年的石油收入，被47年来最强有力的领导层摧毁。” 贝森特当地时间8日还表示，经济行动的成功源于六周的大规模军事行动。“伊朗没有海军，也没有空军。他们的导弹和 无人机 库存已",
+     "source": "东方财富股票",
+     "zh": "美国宣布对伊朗施加新制裁 贝森特：伊朗本月底将失去所有石油收入 将继续确保它一滴石油都卖不出去；军事行动、封锁和经济施压是成功的"
+    },
+    {
+     "title": "AI加密攻防升级！网安需求再升温 杠杆资金加仓这些股(名单)",
+     "link": "https://finance.eastmoney.com/news/1349,202612093950504287.html",
+     "pubDate": "Wed, 09 Dec 2026 07:20:15 +0800",
+     "summary": "Anthropic 禁止Claude用于破解加密技术， 网络安全 支出预期再升温。 机构认为，密码基础设施正从阶段性改造转向持续迭代。 Anthropic 限制Claude破解加密 美东时间12月8日， Anthropic 宣布即日起 禁止所有用户使用Claude破解现实世界系统的加密算法 。公告称，新增安全限制面向旨在破解密码技术的研究，例如研究如何攻击现行标准算法、用于替代这些算法的后量子算法，或攻破安全 通信 协议的设计，亦禁止用Claude解决构成这些加密算法安全基础的数学问题。上述措施适用于所有用户，包括能够接触到未公开前沿模型的 网络安全 验证计划（Cyber Verificati",
+     "source": "东方财富股票",
+     "zh": "AI加密攻防升级！网安需求再升温 杠杆资金加仓这些股(名单)"
+    },
+    {
+     "title": "Mark Papermaster升任AMD总裁兼CTO，李飞飞任执行副总裁兼首席科学家",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950504065.html",
+     "pubDate": "Wed, 09 Dec 2026 07:19:55 +0800",
+     "summary": "AMD当地时间12月8日宣布一系列高管任命和组织架构调整，旨在加速下一阶段增长。Mark Papermaster晋升为总裁兼首席技术官，负责AMD长期技术方向和产品路线图的协同，以及与关键客户、行业和政策相关的重要事务。Dan McNamara晋升为执行副总裁兼 数据中心 解决方案事业部总经理，负责AMD的服务器和网络业务。现任执行副总裁兼 数据中心 解决方案事业部总经理Forrest Norrod和GPU技术与工程研发高级副总裁David Wang计划明年退休。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "Mark Papermaster升任AMD总裁兼CTO，李飞飞任执行副总裁兼首席科学家"
+    },
+    {
+     "title": "Lululemon says it will exit footwear category, reports declining sales",
+     "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+     "pubDate": "Tue, 08 Dec 2026 23:19:51 GMT",
+     "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+     "source": "CNBC",
+     "zh": "Lululemon says it will exit footwear category, reports declining sales"
+    },
+    {
+     "title": "Elanco upgraded, Zoetis downgraded at Morgan Stanley",
+     "link": "https://seekingalpha.com/news/4680569-elanco-upgraded-zoetis-downgraded-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 18:17:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Elanco upgraded, Zoetis downgraded at Morgan Stanley"
+    },
+    {
+     "title": "Congress scrambles to avoid government shutdown looming days away",
+     "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+     "pubDate": "Tue, 08 Dec 2026 23:16:52 GMT",
+     "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
+     "source": "CNBC",
+     "zh": "Congress scrambles to avoid government shutdown looming days away"
+    },
+    {
+     "title": "Kinder Morgan sees 2027 capex up, adjusted EPS down, dividend rising by a penny",
+     "link": "https://seekingalpha.com/news/4680576-kinder-morgan-sees-2027-capex-up-adjusted-eps-down-dividend-rising-by-a-penny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 18:15:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kinder Morgan sees 2027 capex up, adjusted EPS down, dividend rising by a penny"
+    },
+    {
+     "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+     "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 23:15:00 GMT",
+     "summary": "Tesla has shed more than $180 billion in market cap since talks with SpaceX were called off.",
+     "source": "MarketWatch",
+     "zh": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says"
+    },
+    {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月9日",
      "link": "https://wallstreetcn.com/articles/3787643",
      "pubDate": "Wed, 09 Dec 2026 07:09:05 +0800",
      "summary": "华见早安之声 要闻精选 中国 中国 11月出口同比增30.2% ， 进口 创逾五年新高、同比 增41.8% ，原油进口突破5000万吨，铜进口创近两年新高， 前11个月集成电路出口倍增 。 阿里巴巴 发布视频生成大模型HappyWan ，支持单次直出45秒视频，标准版API最低0.3元/秒。 海外 特朗普 警告若政府停摆将从全球撤军 ； 美防长 据称起草备忘录，准备暂停对乌援助并从欧洲撤出数千名美军。 市场完全定价 美联储 本周三加息25基点预期 ， 英伟达 同日补交10-Q季报 。 新“美联储通讯社” ：本周加息“板上钉钉”，问题是明年还加几次？ 美国政府 放宽401(k)退休金投资限制 ，",
      "source": "华尔街见闻",
      "zh": "华尔街见闻早餐FM-Radio | 2026年12月9日"
-    },
-    {
-     "title": "交易完成后，Modexus将作为三星旗下的独立子公司运营",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950496577.html",
-     "pubDate": "Wed, 09 Dec 2026 07:01:50 +0800",
-     "summary": "交易完成后，Modexus将作为三星旗下的独立子公司运营。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "交易完成后，Modexus将作为三星旗下的独立子公司运营"
-    },
-    {
-     "title": "三星与Modexus的交易预计将于2027年年中完成",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950496419.html",
-     "pubDate": "Wed, 09 Dec 2026 07:01:49 +0800",
-     "summary": "三星与Modexus的交易预计将于2027年年中完成。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "三星与Modexus的交易预计将于2027年年中完成"
-    },
-    {
-     "title": "美国证券交易委员会提议制定适用于加密资产的经纪交易商规则",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950495927.html",
-     "pubDate": "Wed, 09 Dec 2026 07:00:42 +0800",
-     "summary": "美国证券交易委员会提议制定适用于加密资产的经纪交易商规则。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国证券交易委员会提议制定适用于加密资产的经纪交易商规则"
-    },
-    {
-     "title": "三星与Modexus的交易已获双方董事会一致批准",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950495843.html",
-     "pubDate": "Wed, 09 Dec 2026 07:00:41 +0800",
-     "summary": "三星与Modexus的交易已获双方董事会一致批准。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "三星与Modexus的交易已获双方董事会一致批准"
-    },
-    {
-     "title": "三星预计动用现有现金储备来资助本次收购交易",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950495778.html",
-     "pubDate": "Wed, 09 Dec 2026 07:00:41 +0800",
-     "summary": "三星预计动用现有现金储备来资助本次收购交易。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "三星预计动用现有现金储备来资助本次收购交易"
-    },
-    {
-     "title": "BOSS直聘：4.95亿美元可换股优先票据初步转换价每股67.50港元",
-     "link": "https://finance.eastmoney.com/news/11223,202612093950496192.html",
-     "pubDate": "Wed, 09 Dec 2026 07:00:24 +0800",
-     "summary": "12月9日早间， BOSS直聘 在港交所公告，董事会宣布先前于2026年12月8日（香港交易时段后）公布于2027年到期本金总额为495百万美元的可换股优先票据的票据发售定价。发售价为票据本金金额的100%。初步转换价约为每股转换股份67.50港元。 在票据定价的同时，公司同意透过或经由账簿管理人或其联属人士（作为本公司的代理人），向若干并非本公司关连人士的票据买家回购约25,073,700股A类普通股。同步对冲回购的购买价为参考价，即A类普通股于2026年12月8日在香港联交所的收市价，即每股A类普通股56.25港元。同步对冲回购预期将于2026年12月16日或前后与票据发售交割同日结算。 ",
-     "source": "东方财富股票",
-     "zh": "BOSS直聘：4.95亿美元可换股优先票据初步转换价每股67.50港元"
     },
     {
      "title": "Samsung to acquire Modexus Solutions for $14.5B in all-cash deal",
@@ -2329,12 +2377,12 @@
      "zh": "Academy Sports raises FY2026 outlook to $6.33B-$6.39B in net sales and authorizes new $1B buyback"
     },
     {
-     "title": "美联储决策前夕，美股缩量反弹，网安股走强，英伟达五连跌，美债汇与金属市场集体观望",
+     "title": "美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望",
      "link": "https://wallstreetcn.com/articles/3787583",
      "pubDate": "Wed, 09 Dec 2026 06:51:54 +0800",
      "summary": "美国股市主要股指全线收高，在经历近期下跌后，资金重新流向科技板块，但市场整体交投保持谨慎，静待美联储即将公布的货币政策决议。 美股三大指数周二反弹，标普500报7,257.08点，涨0.48%；纳斯达克综合指数报24,026.10点，涨0.84%；道琼斯工业平均指数报50,738.80点，涨0.63%。网络安全与软件板块领涨，半导体和小盘股走弱，罗素2000跌0.32%，是主要指数中唯一下跌的。 12月8日的行情由两件还没落地的事决定：美联储的利率决议，以及英伟达能否在周三把延期的季报交上去。指数收涨，但涨得勉强。高盛交易台把当天的活跃度评为3分（满分10分），一周前华尔街还普遍愿意在年底保持",
      "source": "华尔街见闻",
-     "zh": "美联储决策前夕，美股缩量反弹，网安股走强，英伟达五连跌，美债汇与金属市场集体观望"
+     "zh": "美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望"
     },
     {
      "title": "Rio Tinto invests $2.9B in Kennecott copper mine",
@@ -2343,30 +2391,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Rio Tinto invests $2.9B in Kennecott copper mine"
-    },
-    {
-     "title": "Nu Holdings approves new $2B share repurchase program",
-     "link": "https://seekingalpha.com/news/4680574-nu-holdings-approves-new-2b-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 17:42:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nu Holdings approves new $2B share repurchase program"
-    },
-    {
-     "title": "Northrop Grumman wins $134M deal for EA-18, P-8A aircraft support work",
-     "link": "https://seekingalpha.com/news/4680572-northrop-grumman-wins-134m-deal-for-ea-18-p-8a-aircraft-support-work?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 17:41:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Northrop Grumman wins $134M deal for EA-18, P-8A aircraft support work"
-    },
-    {
-     "title": "Lululemon says it will exit footwear category, reports declining sales",
-     "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-     "pubDate": "Tue, 08 Dec 2026 22:40:47 GMT",
-     "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-     "source": "CNBC",
-     "zh": "Lululemon says it will exit footwear category, reports declining sales"
     },
     {
      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
@@ -2449,14 +2473,6 @@
      "zh": "东方财富财经早餐 12月9日周三"
     },
     {
-     "title": "Lululemon has gotten off to a tough start this holiday season",
-     "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 22:00:00 GMT",
-     "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
-     "source": "MarketWatch",
-     "zh": "Lululemon has gotten off to a tough start this holiday season"
-    },
-    {
      "title": "见过宏观图这样走、最后还能没事吗？美科技业资本开支占比已超互联网泡沫峰值",
      "link": "https://wallstreetcn.com/articles/3787641",
      "pubDate": "Wed, 09 Dec 2026 05:51:35 +0800",
@@ -2471,22 +2487,6 @@
      "summary": "知名 苹果 爆料人马克·古尔曼在最新文章中披露， 苹果 正争取在2027年底前推出一款由 人工智能 驱动的桌面 机器人 。这款设备是 苹果 智能显示器HomeView的 机器人 版本，配备一块约9英寸的屏幕，可以通过机械臂调整屏幕的位置和朝向。 知情人士称， 苹果 工程团队正以2027年底前达到上市条件为目标 ，营销团队也在为明年发布新品做准备。苹果内部讨论过最早在 明年6月的全球开发者大会（WWDC）上提前展示这款设备 ，但尚未作出决定。此前，软硬件研发遇阻，一度让部分员工认为产品可能推迟到2028年问世。 对于最新报道，苹果发言人拒绝置评。 今年10月亮相的首款 HomeView ，是苹果",
      "source": "东方财富资讯",
      "zh": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕"
-    },
-    {
-     "title": "全球库存重建与中东产能复苏，美国下调今明两年油价及汽油价格预期",
-     "link": "https://wallstreetcn.com/articles/3787637",
-     "pubDate": "Wed, 09 Dec 2026 05:06:00 +0800",
-     "summary": "全球原油库存加速累积以及中东地区供应逐步恢复，正在抵消地缘冲突带来的溢价。 12月8日周二，美国能源信息署（EIA）发布最新《短期能源展望》（STEO）报告， 微幅下调了2026年和2027年的布伦特原油价格预期，同时大幅调低了明年美国零售汽油价格预测。 根据最新报告， EIA预计2026年布伦特原油现货均价为96美元/桶，2027年将回落至85美元/桶，分别较此前预期下调1美元 。 与此同时，该机构将 2027年美国普通零售汽油均价预期从之前的3.73美元/加仑大幅下调至3.52美元/加仑，并预计油价下行趋势将持续至2027年2月。 尽管中东局势仍存变数，但全球石油市场已从前两个季度的去库存",
-     "source": "华尔街见闻",
-     "zh": "全球库存重建与中东产能复苏，美国下调今明两年油价及汽油价格预期"
-    },
-    {
-     "title": "政府与AI企业竞逐资本，全球债务总存量攀升至372万亿美元历史新高",
-     "link": "https://wallstreetcn.com/articles/3787640",
-     "pubDate": "Wed, 09 Dec 2026 05:05:24 +0800",
-     "summary": "在利率维持结构性高位的背景下，各国政府与AI企业正竞相争夺全球资金， 推动截至今年第三季度末的全球债务总存量攀升至372万亿美元的历史新高。 12月8日据路透报道，国际金融协会（IIF）数据显示， 今年第三季度全球债务增加逾6万亿美元 。 今年前三个季度，累计新增规模则超过16万亿美元，其中美国的借贷增幅居前。 随着AI融资需求激增与政府赤字高企并行，全球资本市场的资金争夺正趋于白热化。 IIF指出，明年AI相关融资规模可能达到1万亿美元，而目前各国政府赤字已吸纳了约五分之一的全球储蓄。 资金供需失衡与高利率环境正在重塑资产定价逻辑。 当前美国10年期国债收益率横盘于5% ，市场普遍预计美联储",
-     "source": "华尔街见闻",
-     "zh": "政府与AI企业竞逐资本，全球债务总存量攀升至372万亿美元历史新高"
     }
    ]
   },

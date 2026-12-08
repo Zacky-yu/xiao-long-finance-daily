@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/9 04:32:14",
+ "generated_at": "2026/12/9 04:40:00",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+     "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+     "pubDate": "Tue, 08 Dec 2026 20:32:13 +0000",
+     "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+     "source": "TechCrunch AI",
+     "zh": "Concept raises $18M to teach AI agents how to be good coworkers"
+    },
     {
      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
@@ -64,14 +72,6 @@ window.INDUSTRY_DATA = {
      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
      "source": "MIT Tech Review AI",
      "zh": "The creator of Pokémon Go has built an AI model that mirrors the real world"
-    },
-    {
-     "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-     "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-     "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
-     "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-     "source": "TechCrunch AI",
-     "zh": "Google’s Nano Banana 3 adds layers to take on pro image editing"
     },
     {
      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
@@ -338,6 +338,14 @@ window.INDUSTRY_DATA = {
      "zh": "Ceres emerges from stealth with $65m to deliver first CMOS-manufacturable silicon photonic AI computing chips"
     },
     {
+     "title": "AI-Induced Anxiety Over Job Losses",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/ai-induced-anxiety-over-job-losses-2026-12/",
+     "pubDate": "Tue, 08 Dec 2026 14:30:58 +0000",
+     "summary": "Most adults in major Western economies are worried about the impact of AI and automation on the job market, according to survey data from Statista Consumer Insights. Anxiety is particularly […] The post AI-Induced Anxiety Over Job Losses appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "AI-Induced Anxiety Over Job Losses"
+    },
+    {
      "title": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
      "link": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
      "pubDate": "Tue, 08 Dec 2026 14:00:47 +0000",
@@ -362,12 +370,36 @@ window.INDUSTRY_DATA = {
      "zh": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems"
     },
     {
+     "title": "Elektra Awards 2026 – Tonight’s the night!",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/elektra-awards/elektra-awards-2024-tonights-the-night-2026-12/",
+     "pubDate": "Tue, 08 Dec 2026 11:59:33 +0000",
+     "summary": "Tonight is the night for the Elektra Awards 2026 and hopefully we will see you this evening at the event itself, at the Hilton Bankside in Central London. The post Elektra Awards 2026 – Tonight’s the night! appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Elektra Awards 2026 – Tonight’s the night!"
+    },
+    {
+     "title": "Europa AIPU aims for AI inference within server and edge power budgets",
+     "link": "https://www.electronicsweekly.com/news/products/micros/europa-aipu-aims-for-ai-inference-within-server-and-edge-power-budgets-2026-12/",
+     "pubDate": "Tue, 08 Dec 2026 11:11:53 +0000",
+     "summary": "Astute Group is distributing Axelera AI’s Europa AI Processing Unit (AIPU), the AI acceleration hardware and software for embedded, industrial and server-based applications. According to the Dutch edge AI chip […] The post Europa AIPU aims for AI inference within server and edge power budgets appear",
+     "source": "Electronics Weekly",
+     "zh": "Europa AIPU aims for AI inference within server and edge power budgets"
+    },
+    {
      "title": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-081226.shtml",
      "pubDate": "Tue, 8 Dec 2026 10:24:34 GMT",
      "summary": "Infineon Technologies AG of Munich, Germany has joined the Dutch POLARIS ecosystem as an Associate Partner. POLARIS is a National Growth Fund initiative that aims to strengthen radio frequency (RF) technology capabilities in the Netherlands and Europe. Through its participation, Infineon contributes",
      "source": "Semiconductor Today",
      "zh": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem"
+    },
+    {
+     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
+     "pubDate": "Tue, 08 Dec 2026 09:59:02 +0000",
+     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
     },
     {
      "title": "The Demographics of Data Center Accelerators",
@@ -402,6 +434,14 @@ window.INDUSTRY_DATA = {
      "zh": "Photonics Qualification Faces High-Volume Test"
     },
     {
+     "title": "OQC, Riverlane and Phasecraft win ProQure contract to develop quantum  computing",
+     "link": "https://www.electronicsweekly.com/news/business/oqc-riverlane-and-phasecraft-win-proqure-contract-to-develop-quantum-computing-2026-12/",
+     "pubDate": "Tue, 08 Dec 2026 08:03:42 +0000",
+     "summary": "OQC (Oxford Quantum Circuits) has won a UK government contract under the ProQure initiative to work with Riverlane and Phasecraft on a testbed for fault-tolerant quantum computing. The UK National […] The post OQC, Riverlane and Phasecraft win ProQure contract to develop quantum computing appeared f",
+     "source": "Electronics Weekly",
+     "zh": "OQC, Riverlane and Phasecraft win ProQure contract to develop quantum  computing"
+    },
+    {
      "title": "New Frontiers In Multimodal Analytics",
      "link": "https://semiengineering.com/new-frontiers-in-multimodal-analytics/",
      "pubDate": "Tue, 08 Dec 2026 08:02:25 +0000",
@@ -426,6 +466,14 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond The Silicon Age: Part 1"
     },
     {
+     "title": "Phasecraft secures six partnerships with ProQure contract winners",
+     "link": "https://www.electronicsweekly.com/news/business/phasecraft-wins-proqure-algorithm-v-2026-12/",
+     "pubDate": "Tue, 08 Dec 2026 06:13:45 +0000",
+     "summary": "Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government’s […] The post Phasecraft secures six partnerships with ProQure contract winners appeared first on E",
+     "source": "Electronics Weekly",
+     "zh": "Phasecraft secures six partnerships with ProQure contract winners"
+    },
+    {
      "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
      "link": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
      "pubDate": "Mon, 07 Dec 2026 20:30:22 +0000",
@@ -448,54 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "It’s clear that chip design is now a critical part of system design. AI has certainly accelerated this trend. Every system now has an array of enabling silicon technology at its core. Monolithic chips, multi-chip designs, integrated optical communications and exotic power management technologies are",
      "source": "SemiWiki",
      "zh": "Find Your Path from Silicon to Intelligent Systems at Microelectronics US"
-    },
-    {
-     "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
-     "link": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
-     "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
-     "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project ",
-     "source": "EE Times",
-     "zh": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff"
-    },
-    {
-     "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
-     "pubDate": "Mon, 7 Dec 2026 10:05:00 GMT",
-     "summary": "The US Department of Energy’s Office of Critical Minerals and Energy Innovation (CMEI) says that PowerAmerica (a US Department of Energy Manufacturing USA Institute) has awarded $20.8m in total funding (including $11.3m in cost-share) to 24 different organizations across industry, academia and natio",
-     "source": "Semiconductor Today",
-     "zh": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects"
-    },
-    {
-     "title": "UCSB’s SSLEEC highlights advances in photonics and electronics for AI, energy and communications",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/ucsb-ssleec-071226.shtml",
-     "pubDate": "Mon, 7 Dec 2026 09:20:42 GMT",
-     "summary": "At its 2026 research conference, University of California Santa Barbara’s Solid State Lighting & Energy Electronics Center (SSLEEC) brought researchers and corporate partners together to explore advances in micro-LEDs, lasers and power electronics, including technologies with the potential to improv",
-     "source": "Semiconductor Today",
-     "zh": "UCSB’s SSLEEC highlights advances in photonics and electronics for AI, energy and communications"
-    },
-    {
-     "title": "CEO Interview with Cameron Khorsandi of Bucket Labs",
-     "link": "https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/",
-     "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
-     "summary": "Cameron Khorsandi is Co-Founder and CEO of Bucket Labs, which builds AI for single crystal growth, the first step of the semiconductor supply chain. He has spent nearly a decade in enterprise software and AI, most recently working with executives from various industries to turn AI into measurable bu",
-     "source": "SemiWiki",
-     "zh": "CEO Interview with Cameron Khorsandi of Bucket Labs"
-    },
-    {
-     "title": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package",
-     "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/",
-     "pubDate": "Sun, 06 Dec 2026 16:00:26 +0000",
-     "summary": "Intel Foundry says it has begun initial production of a 120 × 120 mm chip package in the nine-reticle class, a format designed to fit multiple processors and stacks of high-bandwidth memory into a single assembly. Intel was kind enough to to provide a packaging update. The company said it was the on",
-     "source": "SemiWiki",
-     "zh": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package"
-    },
-    {
-     "title": "The Future of Transistor Wires Is the Topological Conductor",
-     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
-     "pubDate": "Fri, 04 Dec 2026 18:00:01 +0000",
-     "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
-     "source": "IEEE Spectrum 半导体",
-     "zh": "The Future of Transistor Wires Is the Topological Conductor"
     }
    ]
   },
@@ -505,6 +505,22 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "SICK launches expansion modules for intelligent safety light curtains",
+     "link": "https://roboticsandautomationnews.com/2026/12/08/sick-launches-expansion-modules-for-intelligent-safety-light-curtains/108303/",
+     "pubDate": "Tue, 08 Dec 2026 20:31:34 +0000",
+     "summary": "Sensor specialist SICK has launched two expansion modules for its safety light curtains, designed to improve material flow through automated machinery while maintaining protection for workers. The DCM4 and DMM4 extend the capabilities of the deTec4 and deTem4 safety light curtain platform, with appl",
+     "source": "Robotics & Automation",
+     "zh": "SICK launches expansion modules for intelligent safety light curtains"
+    },
+    {
+     "title": "European competition seeks new manufacturing future for former French paper mill",
+     "link": "https://roboticsandautomationnews.com/2026/12/08/european-competition-seeks-new-manufacturing-future-for-former-french-paper-mill/108302/",
+     "pubDate": "Tue, 08 Dec 2026 20:30:56 +0000",
+     "summary": "European engineering students and startups are being invited to develop industrial redevelopment plans for the former Fibre Excellence Provence plant in Tarascon, France. The Renaissance Tarascon 2027 competition aims to identify viable new production activities for a 25-hectare site on the Rhône Ri",
+     "source": "Robotics & Automation",
+     "zh": "European competition seeks new manufacturing future for former French paper mill"
+    },
     {
      "title": "Subaru selects Siemens digital product passport for European vehicle portfolio",
      "link": "https://roboticsandautomationnews.com/2026/12/08/subaru-selects-siemens-digital-product-passport-for-european-vehicle-portfolio/108298/",
@@ -552,22 +568,6 @@ window.INDUSTRY_DATA = {
      "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers . Under the new rules, all data center op",
      "source": "IEEE Spectrum 机器人",
      "zh": "Russia Wants to Protect Its Data Centers from Drone Attacks"
-    },
-    {
-     "title": "ASRock Industrial strengthens cybersecurity for industrial automation systems",
-     "link": "https://roboticsandautomationnews.com/2026/12/08/asrock-industrial-strengthens-cybersecurity-for-industrial-automation-systems/108279/",
-     "pubDate": "Tue, 08 Dec 2026 12:38:21 +0000",
-     "summary": "ASRock Industrial works with ITRI and SGS to verify secure development and vulnerability management processes for industrial computing systems.",
-     "source": "Robotics & Automation",
-     "zh": "ASRock Industrial strengthens cybersecurity for industrial automation systems"
-    },
-    {
-     "title": "KiriSense develops predictive tactile intelligence for robots",
-     "link": "https://roboticsandautomationnews.com/2026/12/08/kirisense-develops-predictive-tactile-intelligence-for-robots/108275/",
-     "pubDate": "Tue, 08 Dec 2026 11:57:56 +0000",
-     "summary": "KiriSense develops predictive tactile sensing technology using optical sensors and machine learning to help robots anticipate changes in grip and contact.",
-     "source": "Robotics & Automation",
-     "zh": "KiriSense develops predictive tactile intelligence for robots"
     },
     {
      "title": "AMD acquires robotics simulation developer Robotec.ai",
@@ -906,14 +906,6 @@ window.INDUSTRY_DATA = {
      "zh": "JA launches European sales of 25.5% efficient back-contact modules"
     },
     {
-     "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
-     "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
-     "pubDate": "Tue, 08 Dec 2026 12:34:46 -0500",
-     "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
-     "source": "Utility Dive",
-     "zh": "Carbon capture not financially viable without strict regulation, stakeholders say"
-    },
-    {
      "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
      "pubDate": "Tue, 08 Dec 2026 11:30:00 -0600",
@@ -946,20 +938,12 @@ window.INDUSTRY_DATA = {
      "zh": "Commercial Rooftop Solar Survives OBBB, Readies Self For Fresh Burst Of Activity"
     },
     {
-     "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
-     "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
-     "pubDate": "Tue, 08 Dec 2026 11:42:00 -0500",
-     "summary": "The EV fast-charging network, created as part of Volkswagen&rsquo;s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
-     "source": "Utility Dive",
-     "zh": "Electrify America confirms life beyond VW’s 10-year funding commitment"
-    },
-    {
-     "title": "Enhanced geothermal is too risky to finance, but too important not to",
+     "title": "Enhanced geothermal: too risky to finance, too important not to",
      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
      "pubDate": "Tue, 08 Dec 2026 10:59:59 -0500",
-     "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
+     "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
      "source": "Utility Dive",
-     "zh": "Enhanced geothermal is too risky to finance, but too important not to"
+     "zh": "Enhanced geothermal: too risky to finance, too important not to"
     },
     {
      "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
@@ -989,7 +973,7 @@ window.INDUSTRY_DATA = {
      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
      "link": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
      "pubDate": "Tue, 08 Dec 2026 09:38:58 -0500",
-     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep power plants from retiring as scheduled.",
+     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep seven power plants from retiring as scheduled.",
      "source": "Utility Dive",
      "zh": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision"
     },
@@ -1088,6 +1072,22 @@ window.INDUSTRY_DATA = {
      "summary": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
      "source": "Energy Storage News",
      "zh": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’"
+    },
+    {
+     "title": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity",
+     "link": "https://www.energy-storage.news/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity/",
+     "pubDate": "Tue, 08 Dec 2026 10:07:11 +0000",
+     "summary": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
+     "source": "Energy Storage News",
+     "zh": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity"
+    },
+    {
+     "title": "Can North Carolina Democrats make progress on affordable clean energy?",
+     "link": "https://www.canarymedia.com/articles/politics/north-carolina-democrats-clean-energy",
+     "pubDate": "Tue, 08 Dec 2026 03:30:00 -0500",
+     "summary": "After stunning wins in last month’s elections, Democrats in North Carolina are poised to wield more power in the state legislature than they have in nearly two decades. That means they could have fresh opportunities to advance a clean energy agenda — so long as it aligns with the lower cost of livin",
+     "source": "Canary Media",
+     "zh": "Can North Carolina Democrats make progress on affordable clean energy?"
     }
    ]
   },
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
+     "link": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
+     "pubDate": "Tue, 08 Dec 2026 20:30:00 +0000",
+     "summary": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in!",
+     "source": "Space.com",
+     "zh": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope"
+    },
+    {
      "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
      "link": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
      "pubDate": "Tue, 08 Dec 2026 20:00:00 +0000",
@@ -1408,14 +1416,6 @@ window.INDUSTRY_DATA = {
      "summary": "A congressionally mandated assessment warns that workforce reductions and accelerated campus consolidation have weakened NASA Goddard's scientific and technical capabilities.",
      "source": "Space.com",
      "zh": "Future NASA missions face safety and success risks after Goddard cuts, report says"
-    },
-    {
-     "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
-     "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
-     "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
-     "summary": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
-     "source": "Space.com",
-     "zh": "James Webb Space Telescope reveals how the universe's most hellish worlds are made"
     },
     {
      "title": "Astrion Launches a Platform to Help Troops Make Quicker Decisions",
@@ -2002,6 +2002,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Moto G Power 2027 emerges in listing",
+     "link": "https://www.gsmarena.com/moto_g_power_2027_emerges_in_listing_-news-75815.php",
+     "pubDate": "Tue, 08 Dec 2026 21:31:02 +0100",
+     "summary": "A new Motorola phone emerged in a certification listing online. The Motorola XT2715V, which is believed to be the upcoming Moto G Power 2027, appeared on UL Solutions’ SPOT database. That’s a third-party registry that verifies environmental claims and we get to see live shots of the device from the ",
+     "source": "GSMArena",
+     "zh": "Moto G Power 2027 emerges in listing"
+    },
+    {
      "title": "LG’s new Apple Home indoor camera does something clever to protect your privacy",
      "link": "https://9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy/",
      "pubDate": "Tue, 08 Dec 2026 20:26:07 +0000",
@@ -2232,14 +2240,6 @@ window.INDUSTRY_DATA = {
      "summary": "Ear note sales start December 15 with a free year of unlimited transcriptions.",
      "source": "Android Authority",
      "zh": "Nothing announces its Ear note AI note-taking earbuds for $199"
-    },
-    {
-     "title": "Google expands AirDrop support on Android, now available on these 70+ devices",
-     "link": "https://9to5google.com/2026/12/08/android-airdrop-expansion-list-of-devices/",
-     "pubDate": "Tue, 08 Dec 2026 17:30:00 +0000",
-     "summary": "Google surprised everyone last year by adding support for Apple’s AirDrop to Quick Share on select Android devices, opening the door to wireless iPhone and Mac sharing. And, as of the end of 2026, Google has confirmed that over 70 Android devices support AirDrop – here’s the full list. more…",
-     "source": "9to5Google",
-     "zh": "Google expands AirDrop support on Android, now available on these 70+ devices"
     }
    ]
   },
@@ -2250,12 +2250,76 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Nexstar gains after activist Anson discloses stake, pushes for deals",
+     "link": "https://seekingalpha.com/news/4680487-nexstar-gains-after-activist-anson-discloses-stake-pushes-for-deals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 15:34:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Nexstar gains after activist Anson discloses stake, pushes for deals"
+    },
+    {
+     "title": "伊朗与埃及两国外长通话，讨论缓和地区紧张局势",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950465135.html",
+     "pubDate": "Wed, 09 Dec 2026 04:29:58 +0800",
+     "summary": "伊朗与埃及两国外长通话，讨论缓和地区紧张局势。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗与埃及两国外长通话，讨论缓和地区紧张局势"
+    },
+    {
+     "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+     "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+     "pubDate": "Tue, 08 Dec 2026 20:29:54 GMT",
+     "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
+     "source": "CNBC",
+     "zh": "Congressional Republicans race to pass stock trading ban before Democrats take power"
+    },
+    {
+     "title": "美国司法部就华盛顿州联邦执法人员佩戴面罩禁令提起诉讼",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950464970.html",
+     "pubDate": "Wed, 09 Dec 2026 04:27:04 +0800",
+     "summary": "美国司法部就华盛顿州联邦执法人员佩戴面罩禁令提起诉讼。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国司法部就华盛顿州联邦执法人员佩戴面罩禁令提起诉讼"
+    },
+    {
+     "title": "EIA：随着人工智能使用量激增，2026年和2027年美国电力需求将突破历史最高纪录",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950464886.html",
+     "pubDate": "Wed, 09 Dec 2026 04:27:03 +0800",
+     "summary": "美国能源信息署（EIA）：随着 人工智能 使用量激增，2026年和2027年 美国电力 需求将突破历史最高纪录。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "EIA：随着人工智能使用量激增，2026年和2027年美国电力需求将突破历史最高纪录"
+    },
+    {
+     "title": "沃伦预计芯片管制条款将被纳入国防法案",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950464788.html",
+     "pubDate": "Wed, 09 Dec 2026 04:26:36 +0800",
+     "summary": "美国参议员沃伦表示， 英伟达 丑闻之后获得推进势头的三项法案，有望全部纳入国防政策法案。她说，如果国会能在年底前通过国防政策法案本体，预计因 英伟达 事件而热度上升的三项芯片出口管制措施，将会被写入这份必须通过的国防政策法案。沃伦向记者表示：“我预计这三项条款都会保留，三项全部保留，我会为之全力争取。” （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "沃伦预计芯片管制条款将被纳入国防法案"
+    },
+    {
      "title": "Korn Ferry forecasts Q3 fee revenue of $885M-$915M while targeting at least $40M of AMS adjusted EBITDA synergies",
      "link": "https://seekingalpha.com/news/4680490-korn-ferry-forecasts-q3-fee-revenue-of-885m-915m-while-targeting-at-least-40m-of-ams-adjusted?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 08 Dec 2026 15:26:24 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Korn Ferry forecasts Q3 fee revenue of $885M-$915M while targeting at least $40M of AMS adjusted EBITDA synergies"
+    },
+    {
+     "title": "美国国家情报总监克莱顿称，需要尽快转向后量子加密",
+     "link": "https://finance.eastmoney.com/news/1360,202612093950465089.html",
+     "pubDate": "Wed, 09 Dec 2026 04:21:33 +0800",
+     "summary": "美国国家情报总监克莱顿称，需要尽快转向后量子加密。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国国家情报总监克莱顿称，需要尽快转向后量子加密"
+    },
+    {
+     "title": "美国国家情报总监克莱顿：需要尽快转向后量子加密",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950464514.html",
+     "pubDate": "Wed, 09 Dec 2026 04:21:06 +0800",
+     "summary": "美国国家情报总监克莱顿：需要尽快转向后量子加密。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国国家情报总监克莱顿：需要尽快转向后量子加密"
     },
     {
      "title": "Citi said to have not made sufficient progress to lift regulatory consent order",
@@ -2290,44 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "Sunbelt raises fiscal 2027 outlook with 10.5%-12.5% revenue growth and $5.15B-$5.27B adjusted EBITDA"
     },
     {
-     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-     "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 19:56:00 GMT",
-     "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-     "source": "MarketWatch",
-     "zh": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
-    },
-    {
      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
      "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
      "pubDate": "Tue, 08 Dec 2026 19:52:12 GMT",
      "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
      "source": "CNBC",
      "zh": "Anthropic restricts Claude AI models from being used to break cryptography"
-    },
-    {
-     "title": "Wiley raises fiscal 2027 AI revenue projection to $60M as research runs ahead of plan",
-     "link": "https://seekingalpha.com/news/4680483-wiley-raises-fiscal-2027-ai-revenue-projection-to-60m-as-research-runs-ahead-of-plan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 14:46:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Wiley raises fiscal 2027 AI revenue projection to $60M as research runs ahead of plan"
-    },
-    {
-     "title": "早知天下事|特朗普：杀害梁杰财凶手“必须付出代价”，拒接内塔尼亚胡电话；俄要求北约撤出东欧；德二战后首现极右翼州长；苏翊鸣获大奖",
-     "link": "https://finance.eastmoney.com/news/1438,202612093950462247.html",
-     "pubDate": "Wed, 09 Dec 2026 03:45:00 +0800",
-     "summary": "美国总统特朗普7日敦促国会尽快通过新的拨款法案，称若政府再次“停摆”，将撤回部署在全球各地的美军并停止对包括乌克兰在内的对外援助。 特朗普当天在社交媒体发文说：“如果民主党人执意导致政府‘停摆’，我们将被迫从亚洲、欧洲（包括乌克兰和北约组织）、非洲以及世界其他地区撤回我们的军队。此外，我们将无法再提供任何形式的对外援助，包括对乌克兰的援助。” 美国总统特朗普7日就中国公民梁杰财在纽约地铁遇袭身亡案件作出回应，称案件凶手是“禽兽”，必须予以严惩，使其付出“更大的代价”。 特朗普当天在华盛顿出席一场活动时对媒体说：“我认为这太可怕了，真的太可怕了。因为他年龄小，就有可能只坐很短时间的牢？这真的太荒",
-     "source": "东方财富股票",
-     "zh": "早知天下事|特朗普：杀害梁杰财凶手“必须付出代价”，拒接内塔尼亚胡电话；俄要求北约撤出东欧；德二战后首现极右翼州长；苏翊鸣获大奖"
-    },
-    {
-     "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
-     "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 19:43:00 GMT",
-     "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
-     "source": "MarketWatch",
-     "zh": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy"
     },
     {
      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
@@ -2338,44 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "Chinese CEO charged with conspiracy to divert Nvidia tech to China"
     },
     {
-     "title": "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术",
-     "link": "https://finance.eastmoney.com/news/1416,202612093950462161.html",
-     "pubDate": "Wed, 09 Dec 2026 03:35:12 +0800",
-     "summary": "面对AI威胁互联网加密基础设施的担忧， Anthropic 紧急宣布， 即日起禁止旗下AI工具Claude被用于破解现实世界系统中的加密算法 。 （来源： Anthropic 官网） 公告称，新增的安全限制面向 旨在破解密码技术的研究 ，例如研究如何攻击现行标准算法、用于替代这些算法的后量子算法，或如何攻破安全 通信 协议的设计，亦 禁止用Claude来解决构成这些加密算法安全基础的数学问题 。 这些措施适用于所有用户 ，包括能够接触到未公开前沿模型的 网络安全 验证计划（Cyber Verification Program）用户。 据悉，新增的安全限制已经应用于 Fable 5.2/Myth",
-     "source": "东方财富股票",
-     "zh": "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术"
-    },
-    {
-     "title": "国际原油期货结算价收涨WTI原油期货1月合约结算价报82.29美元/桶 涨幅0.86%",
-     "link": "https://finance.eastmoney.com/news/11233,202612093950461173.html",
-     "pubDate": "Wed, 09 Dec 2026 03:31:35 +0800",
-     "summary": "国际原油 期货 结算价收涨。WTI原油 期货 1月合约结算价报82.29美元/桶，涨幅0.86%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "国际原油期货结算价收涨WTI原油期货1月合约结算价报82.29美元/桶 涨幅0.86%"
-    },
-    {
      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
      "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
      "pubDate": "Tue, 08 Dec 2026 19:31:25 GMT",
      "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.",
      "source": "CNBC",
      "zh": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns"
-    },
-    {
-     "title": "据报道，美国监管机构维持对花旗集团的整改令 令其业务转型计划受挫",
-     "link": "https://finance.eastmoney.com/news/1416,202612093950461225.html",
-     "pubDate": "Wed, 09 Dec 2026 03:30:12 +0800",
-     "summary": "据报道，美国监管机构维持对 花旗集团 的整改令，令其业务转型计划受挫。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据报道，美国监管机构维持对花旗集团的整改令 令其业务转型计划受挫"
-    },
-    {
-     "title": "STEVEN CHEUNG宣布他将于2027年初离开白宫，将进入私营部门",
-     "link": "https://finance.eastmoney.com/news/1959,202612093950461383.html",
-     "pubDate": "Wed, 09 Dec 2026 03:26:08 +0800",
-     "summary": "STEVEN CHEUNG宣布他将于2027年初离开白宫，将进入私营部门。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "STEVEN CHEUNG宣布他将于2027年初离开白宫，将进入私营部门"
     },
     {
      "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
@@ -2386,44 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "US regulators keep Citi under consent orders in blow to turnaround effort"
     },
     {
-     "title": "“大空头”迈克尔·伯里：做空Palo Alto Networks和CrowdStrike的股票",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950460832.html",
-     "pubDate": "Wed, 09 Dec 2026 03:14:22 +0800",
-     "summary": "“大空头”迈克尔·伯里：做空Palo Alto Networks和CrowdStrike(CRWD.O)的股票。 （文章来源：金十数据）",
-     "source": "东方财富股票",
-     "zh": "“大空头”迈克尔·伯里：做空Palo Alto Networks和CrowdStrike的股票"
-    },
-    {
-     "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-     "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 19:12:00 GMT",
-     "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-     "source": "MarketWatch",
-     "zh": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager."
-    },
-    {
      "title": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强",
      "link": "https://finance.eastmoney.com/news/1345,202612083950407728.html",
      "pubDate": "Wed, 09 Dec 2026 03:10:50 +0800",
      "summary": "美东时间周二，美股三大指数震荡上涨，截至发稿， 纳斯达克 综合 指数涨0.82%，标普500指数涨0.52%，道琼斯指数涨0.64%。 科技七巨头走势分化，截至发稿， 微软 涨4.12%，Meta涨2.03%， 亚马逊 涨2.06%， 苹果 涨0.91%； 英伟达 跌0.32%， 谷歌-C 跌0.63%， 特斯拉 跌1.58%。消息面上， 英伟达 有望于当地时间9日最终提交延迟的季度报告。 芯片股多数下跌，截至发稿， SK海力士 涨2.92%， 应用材料 涨1.36%； 拉姆研究 跌0.86%，ARM跌0.42%， 美光科技 跌1.48%，AMD跌2.58%， 英特尔 跌1.18%。 网络安全",
      "source": "东方财富资讯",
      "zh": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强"
-    },
-    {
-     "title": "4 reasons inflation may have peaked",
-     "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 19:05:00 GMT",
-     "summary": "Bond giant Pimco has made a bold contrarian call. Here’s what investors need to consider.",
-     "source": "MarketWatch",
-     "zh": "4 reasons inflation may have peaked"
-    },
-    {
-     "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-     "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-     "pubDate": "Tue, 08 Dec 2026 19:01:06 GMT",
-     "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
-     "source": "CNBC",
-     "zh": "Congressional Republicans race to pass stock trading ban before Democrats take power"
     },
     {
      "title": "法国总理绕过议会表决强推社保预算，政府倒台风险再起，法德利差扩大2个基点",
@@ -2458,20 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "重估GPU耐用性，OpenAI CFO：算力短缺正让GPU融资演变为一种成熟的资产类别"
     },
     {
-     "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-     "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 18:44:00 GMT",
-     "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
-     "source": "MarketWatch",
-     "zh": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street"
-    },
-    {
-     "title": "US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+     "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
      "link": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
      "pubDate": "Tue, 08 Dec 2026 18:42:58 GMT",
      "summary": "Justice department accuses a Chinese businessman of conspiring to ship advanced AI chips in violation of US export rules",
      "source": "Financial Times",
-     "zh": "US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive"
+     "zh": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive"
     },
     {
      "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
@@ -2482,12 +2442,52 @@ window.INDUSTRY_DATA = {
      "zh": "NSA says foreign actors are ‘actively targeting’ leading US AI companies"
     },
     {
-     "title": "The right — and wrong — reasons to buy value stocks in 2027",
-     "link": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 18:30:00 GMT",
-     "summary": "Value stocks this year have beaten growth stocks by the most in decades. But that doesn’t mean much for what’ll happen next year.",
-     "source": "MarketWatch",
-     "zh": "The right — and wrong — reasons to buy value stocks in 2027"
+     "title": "能源产融协同发力推动绿色低碳转型",
+     "link": "http://www.eeo.com.cn/2026/1209/1118219.shtml",
+     "pubDate": "Wed, 09 Dec 2026 02:26:35 +0800",
+     "summary": "12月7日，中共中央政治局召开会议，分析研究2027年经济工作，明确提出“扎实推进经济社会绿色低碳转型”。记者注意到，今年以来，我国能源结构持续优化、产业绿色升级提速、金融支持力度也在加大，转型成效正在多个领域显现。 从能源结构看，我国已建成全球最大、发展最快的可再生能源体系。国家能源局新能源和可再生能源司副司长潘慧敏12月2日在2026新能源发展大会上介绍，截至今年10月底，全国可再生能源装机突破25亿千...",
+     "source": "经济观察网",
+     "zh": "能源产融协同发力推动绿色低碳转型"
+    },
+    {
+     "title": "八部门联合发文完善企业出海服务工作",
+     "link": "http://www.eeo.com.cn/2026/1209/1118218.shtml",
+     "pubDate": "Wed, 09 Dec 2026 02:26:33 +0800",
+     "summary": "据商务部12月8日消息，近日，商务部、外交部、司法部、海关总署、国家税务总局、国家市场监督管理总局、国家知识产权局、中国贸促会等八部门联合印发《关于推进企业出海服务“高效办成一件事”的通知》（以下简称《通知》），旨在通过跨部门沟通及协作联动，不断提升企业出海服务的标准化、规范化、便利化水平。 《通知》坚持问题和目标导向，从优化具体事项办理流程和推动关联事项办理集成等方面作出系统性安排，提出6项...",
+     "source": "经济观察网",
+     "zh": "八部门联合发文完善企业出海服务工作"
+    },
+    {
+     "title": "消费与投资良性互动畅通国内大循环",
+     "link": "http://www.eeo.com.cn/2026/1209/1118217.shtml",
+     "pubDate": "Wed, 09 Dec 2026 02:26:31 +0800",
+     "summary": "■刘钊 12月7日，中共中央政治局召开会议，分析研究2027年经济工作。会议强调，把实施扩大内需战略和就业优先战略摆在突出位置。 内需是拉动经济增长的重要引擎，稳就业是民生保障的根基。统筹扩大内需和稳定就业，体现了对经济发展和民生改善的系统考量。企业有订单、有销路，扩大生产和增加用工才有依托。居民就业稳定、对收入有预期，安排消费也更有底气。 依托超大规模市场优势，我国内需循环链条持续畅...",
+     "source": "经济观察网",
+     "zh": "消费与投资良性互动畅通国内大循环"
+    },
+    {
+     "title": "小贷行业优胜劣汰提速",
+     "link": "http://www.eeo.com.cn/2026/1209/1118216.shtml",
+     "pubDate": "Wed, 09 Dec 2026 02:26:28 +0800",
+     "summary": "12月7日，青海省地方金融管理局发布《关于撤销14家小额贷款公司业务资质的公告》，西宁金行小额贷款有限公司、西宁恒丰科技小额贷款有限公司、西宁金田小额贷款有限公司、西宁青融小额贷款有限公司等14家机构在列。公告明确，自发布之日起，名单所列机构不再具备小额贷款业务资质，不得继续或变相从事相关业务，原设立批复文件同时废止。这是年末地方金融组织风险出清的又一案例，也印证小贷行业“减量提质”主线持续深化。 ...",
+     "source": "经济观察网",
+     "zh": "小贷行业优胜劣汰提速"
+    },
+    {
+     "title": "16个部门印发通知开展服务业发展促就业行动",
+     "link": "http://www.eeo.com.cn/2026/1209/1118215.shtml",
+     "pubDate": "Wed, 09 Dec 2026 02:26:23 +0800",
+     "summary": "《证券日报》记者12月8日获悉，人力资源社会保障部等16个部门近日印发《关于开展服务业发展促就业行动的通知》（以下简称《通知》），坚持发展产业和促进就业同向发力，多措并举推动服务业就业质的有效提升和量的合理增长。 南开大学金融学教授田利辉对《证券日报》记者表示，发展服务业的意义在于它是连接产业升级与就业扩容的枢纽。“服务业一头连着产业、一头连着民生，这个枢纽作用是沿着两条链条展开的。” 国...",
+     "source": "经济观察网",
+     "zh": "16个部门印发通知开展服务业发展促就业行动"
+    },
+    {
+     "title": "期货市场保险资金开户规模稳步扩大",
+     "link": "http://www.eeo.com.cn/2026/1209/1118214.shtml",
+     "pubDate": "Wed, 09 Dec 2026 02:26:19 +0800",
+     "summary": "12月7日，中国期货市场监控中心发布的数据显示，截至2026年11月末，全市场有效客户总数达316万户，较2025年末增长约14%。 受访业内人士向《证券日报》记者表示，今年以来，期货市场有效客户数量增长较快，主要得益于期货市场工具供给增加、品种功能发挥良好和客户的风险管理需求提升等多重因素；未来，期货市场还应继续提升服务质效，围绕新质生产力、绿色低碳等领域加快服务供给。 中衍期货投资咨询部研究员李琦向...",
+     "source": "经济观察网",
+     "zh": "期货市场保险资金开户规模稳步扩大"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/8 12:51:57",
+ "generated_at": "2026/12/8 12:57:48",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "US$7.5B in US funding said to fuel Southeast Asia data centers serving Chinese AI firms",
+     "link": "https://www.digitimes.com/news/a20261208VL213/data-asia-data-center-investment-nvidia.html",
+     "pubDate": "Tue, 8 Dec 2026 04:41:07 GMT",
+     "summary": "US chip export controls meant to slow China's AI development have instead turned parts of Southeast Asia into a vast computing hub for Chinese tech firms, helped along by American investors, according to an investigation. The region's role as a gateway for Chinese companies to access remote advanced",
+     "source": "DIGITIMES",
+     "zh": "US$7.5B in US funding said to fuel Southeast Asia data centers serving Chinese AI firms"
+    },
+    {
      "title": "Magic Leap cuts more than 350 jobs as AR commercialization efforts falter",
      "link": "https://www.digitimes.com/news/a20261208PD223/ar-2026-startup-workforce-technology.html",
      "pubDate": "Tue, 8 Dec 2026 04:06:46 GMT",
@@ -296,14 +304,6 @@ window.INDUSTRY_DATA = {
      "summary": "Japan is expanding its semiconductor policy beyond subsidies for major wafer fabs to encompass materials, equipment, power semiconductors, workforce development, regional infrastructure, and environmental management. According to progress updates on the semiconductor and digital industry strategy fr",
      "source": "DIGITIMES",
      "zh": "Japan broadens semiconductor revival strategy, rebuilding materials, equipment, power chips, and regional clusters in tandem"
-    },
-    {
-     "title": "Malaysia says US AI chip controls have not slowed foreign investment",
-     "link": "https://www.digitimes.com/news/a20261208PD209/investment-government-chips-google-data-center.html",
-     "pubDate": "Tue, 8 Dec 2026 03:45:00 GMT",
-     "summary": "Malaysia's government said US restrictions on advanced computing chips had not significantly affected investment commitments in the country, including Google's US$15 billion project. The assessment was delivered in December 2026 as the US tightened export controls affecting companies that ship, re-e",
-     "source": "DIGITIMES",
-     "zh": "Malaysia says US AI chip controls have not slowed foreign investment"
     },
     {
      "title": "Diodes from Thomson-Houston",
@@ -949,7 +949,7 @@ window.INDUSTRY_DATA = {
      "title": "Texas has a plan to commercialize advanced nuclear",
      "link": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/",
      "pubDate": "Mon, 07 Dec 2026 11:15:05 -0500",
-     "summary": "The Texas Advanced Nuclear Energy Office received applications requesting a total of $1.66 billion for advanced nuclear development, it said &mdash; far beyond its initial $350 million grant funding.",
+     "summary": "The Texas Advanced Nuclear Energy Office has $350M in grant funding for advanced nuclear developers, and received 78 applications requesting a total of $1.66 billion, it said.",
      "source": "Utility Dive",
      "zh": "Texas has a plan to commercialize advanced nuclear"
     },
@@ -1314,14 +1314,6 @@ window.INDUSTRY_DATA = {
      "zh": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere"
     },
     {
-     "title": "NASA’s Roman Space Telescope First Images Revealed",
-     "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-     "pubDate": "Mon, 07 Dec 2026 23:12:16 +0000",
-     "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed",
-     "source": "NASA",
-     "zh": "NASA’s Roman Space Telescope First Images Revealed"
-    },
-    {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
      "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
      "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
@@ -1344,46 +1336,6 @@ window.INDUSTRY_DATA = {
      "summary": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
      "source": "Space.com",
      "zh": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'"
-    },
-    {
-     "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-     "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-     "pubDate": "Mon, 07 Dec 2026 20:37:09 +0000",
-     "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Ge",
-     "source": "NASA",
-     "zh": "NASA Releases First Images From Nancy Grace Roman Space Telescope"
-    },
-    {
-     "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-     "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-     "pubDate": "Mon, 07 Dec 2026 20:36:30 +0000",
-     "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-     "source": "NASA",
-     "zh": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth"
-    },
-    {
-     "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-     "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-     "pubDate": "Mon, 07 Dec 2026 20:36:13 +0000",
-     "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-     "source": "NASA",
-     "zh": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole"
-    },
-    {
-     "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-     "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-     "pubDate": "Mon, 07 Dec 2026 20:34:40 +0000",
-     "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-     "source": "NASA",
-     "zh": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster"
-    },
-    {
-     "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-     "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-     "pubDate": "Mon, 07 Dec 2026 20:32:40 +0000",
-     "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-     "source": "NASA",
-     "zh": "In Single New Image, NASA’s Roman Captures Galaxy in Flux"
     },
     {
      "title": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
@@ -1528,6 +1480,54 @@ window.INDUSTRY_DATA = {
      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy app",
      "source": "SpaceNews",
      "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
+    },
+    {
+     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
+     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals"
+    },
+    {
+     "title": "Latitude advances Zephyr second stage from factory to test stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
+     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Latitude advances Zephyr second stage from factory to test stand"
+    },
+    {
+     "title": "Basalt Space: Why we’re here.",
+     "link": "https://spacenews.com/basalt-space-why-were-here/",
+     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+     "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "Basalt Space: Why we’re here."
+    },
+    {
+     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
+     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
+     "source": "SpaceNews",
+     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
+    },
+    {
+     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
+     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
+     "source": "Spaceflight Now",
+     "zh": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket"
+    },
+    {
+     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
+     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
+     "source": "SpaceNews",
+     "zh": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists"
     }
    ]
   },
@@ -1746,6 +1746,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "DeepSeek，出手机器人公司",
+     "link": "https://www.huxiu.com/article/4911767.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 12:53:34 +0800",
+     "summary": "本文来自微信公众号： 科创板日报 ，作者：徐赐豪，原文标题：《DeepSeek，出手机器人公司！》 DeepSeek在具身智能领域的第三次出手浮出水面。 据科创日报——企查查信息显示，上海温宇瓦力科技有限公司近日发生工商变更，新增DeepSeek运营主体杭州深度求索人工智能基础技术研究有限公司为股东。该公司成立于2026年8月，法定代表人罗锟，经营范围涵盖人工智能软件开发、大数据服务及智能机器人研发等。 这是继1.41亿元参与宇树科技战略配售、联合红杉中国与砺思资本投资“大脑”公司理格万物（北京）科技有限公司之后，DeepSeek三个月内在具身赛道的第三次落子。 DeepSeek动作也并非孤例",
+     "source": "虎嗅",
+     "zh": "DeepSeek，出手机器人公司"
+    },
+    {
      "title": "南非独立站物流时效慢，本地化素材该不该主打配送承诺？",
      "link": "https://www.baijing.cn/question/639242",
      "pubDate": "Tue, 08 Dec 2026 04:39:21 +0000",
@@ -1920,14 +1928,6 @@ window.INDUSTRY_DATA = {
      "summary": "吃饭开始做减法，一日三餐缩成两餐，甚至两天只吃一顿。不是追求新养生，而是生活压力太大，物价飞涨，连饭团都从118日元涨到200日元，房租水电样样省不下，只能从胃里省。除了吃饭，还在取消洗澡、社交。越来越多20多岁的年轻人靠生活保护度日，孤独、压力叠加，成为经济困境下最先扛下苦果的一代。",
      "source": "虎嗅",
      "zh": "连吃饭都要做减法，日本年轻人进入“大取消”时代"
-    },
-    {
-     "title": "微信AI往事：14亿人的入口，用户却想关掉它",
-     "link": "https://www.huxiu.com/article/4911752.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 11:46:52 +0800",
-     "summary": "本文来自微信公众号： 产品狗聚集地 ，作者：John本人 二十个入口 2026年6月初，一条消息传出来：微信要做AI智能体。 腾讯股价当天涨了超过10.4%，近五年最大单日涨幅。 资本市场吃的不是产品，是想象空间。微信有超过14亿用户，是中国用户量最大的应用。它还有私人AI助理需要的一切：私密的上下文、完整的商业生态、支付闭环。 腾讯总裁刘炽平在财报会上说，这几乎是用户的理想助手。 半年后，故事没那么好讲了。 AI助手小微开始灰度测试，被塞进微信界面的二十多个位置，无处不在。网上求助最多的，变成了同一句话：怎么关掉它。 9月底的一次内部战略会上，微信高层坦白了灰测反馈：有人说特别好，有人说想关",
-     "source": "虎嗅",
-     "zh": "微信AI往事：14亿人的入口，用户却想关掉它"
     },
     {
      "title": "Suno says it agrees \"with the spirit\" of YouTube&apos;s move to demonetize AI tracks and plans a \"human-authored\" badge for songs with \"verifiable\" human creativity (Ivan Mehta/TechCrunch)",
@@ -2242,6 +2242,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Indian carrier SpiceJet&apos;s auditor quits, flights grounded as Iran war takes a toll",
+     "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+     "pubDate": "Tue, 08 Dec 2026 04:48:03 GMT",
+     "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
+     "source": "CNBC",
+     "zh": "Indian carrier SpiceJet&apos;s auditor quits, flights grounded as Iran war takes a toll"
+    },
+    {
+     "title": "Tripadvisor taps former McKinsey partner Alex Dichter as interim CEO",
+     "link": "https://seekingalpha.com/news/4680191-tripadvisor-taps-former-mckinsey-partner-alex-dichter-as-interim-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 23:47:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tripadvisor taps former McKinsey partner Alex Dichter as interim CEO"
+    },
+    {
      "title": "Saab secures $292M U.S. Navy contract for Marine training systems support",
      "link": "https://seekingalpha.com/news/4680189-saab-secures-292m-u-s-navy-contract-for-marine-training-systems-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 23:43:32 -0500",
@@ -2256,6 +2272,14 @@ window.INDUSTRY_DATA = {
      "summary": "经历五个月空窗，麦当劳中国正式敲定新任首席增长官。 12月7日，宣元到任，成为继何亚彬之后第二位担任这一职务的人。 何亚彬于今年7月1日调任麦当劳全球总部，出任全球用户互动平台副总裁，负责数字化营销。此前五个月，该职位相关业务由麦当劳中国首席执行官张家茵暂时代管。 宣元曾在宝洁任职20年，历任SK-II中国区品牌总经理、宝洁大中华区品牌副总裁、宝洁大中华区护肤事业部总裁，业务履历覆盖大中华区、东南亚和日本市场。 她在宝洁期间带领SK-II与OLAY成长为十亿美元级品牌。2016年，宣元主导推出品牌短片《她最后去了相亲角》，据SK-II当时披露，短片发布当月品牌销售总额同比增长36%。 和前任一",
      "source": "华尔街见闻",
      "zh": "同店连降两季，麦当劳中国请来一位宝洁老将管增长"
+    },
+    {
+     "title": "DeepSeek再投一家机器人公司 大模型厂商集体盯上具身智能",
+     "link": "https://finance.eastmoney.com/news/11134,202612083949910257.html",
+     "pubDate": "Tue, 08 Dec 2026 12:42:00 +0800",
+     "summary": "DeepSeek在具身智能领域的第三次出手浮出水面。 据科创日报——企查查信息显示，上海温宇瓦力科技有限公司近日发生工商变更，新增DeepSeek运营主体杭州深度求索 人工智能 基础技术研究有限公司为股东。 该公司成立于2026年8月，法定代表人罗锟，经营范围涵盖 人工智能 软件开发 、 大数据 服务及智能 机器人 研发等。 这是继1.41亿元参与宇树科技战略配售、联合红杉中国与砺思资本投资“大脑”公司理格万物（北京）科技有限公司之后，DeepSeek 三个月内在具身赛道的第三次落子 。 DeepSeek动作也并非孤例。MiniMax、阶跃星辰、月之暗面、 智谱 等国内基模公司，正分别以招聘、",
+     "source": "东方财富股票",
+     "zh": "DeepSeek再投一家机器人公司 大模型厂商集体盯上具身智能"
     },
     {
      "title": "Japan’s GDP misses estimates as falling exports deepen economic weakness",
@@ -2306,14 +2330,6 @@ window.INDUSTRY_DATA = {
      "zh": "耐克的跑步生意，不止于赛道之上"
     },
     {
-     "title": "吉利汽车：12月8日购股权获行使10000股",
-     "link": "https://finance.eastmoney.com/news/11219,202612083949907710.html",
-     "pubDate": "Tue, 08 Dec 2026 12:34:00 +0800",
-     "summary": "吉利汽车 （00175.HK）发布翌日披露报表，于2026年12月8日因本集团雇员根据认股权计划行使认股权而发行普通股股份10000股，每股发行价9.56港元。 （文章来源：南方财经网）",
-     "source": "东方财富股票",
-     "zh": "吉利汽车：12月8日购股权获行使10000股"
-    },
-    {
      "title": "Parsons subsidiary lands $149M U.S. Navy contract extending through 2034",
      "link": "https://seekingalpha.com/news/4680188-parsons-subsidiary-lands-149m-u-s-navy-contract-extending-through-2034?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 23:24:52 -0500",
@@ -2328,38 +2344,6 @@ window.INDUSTRY_DATA = {
      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
      "source": "CNBC",
      "zh": "China’s November import growth hit five-year high, outpacing exports for second month"
-    },
-    {
-     "title": "大模型公司集体下场！物理AI成必争之地 多股获机构扎堆调研(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612083949905034.html",
-     "pubDate": "Tue, 08 Dec 2026 12:17:09 +0800",
-     "summary": "12月8日早盘， 物理AI 概念重拾升势 ， 海天瑞声 、 华依科技 20cm涨停，奥比中光、 凡拓数创 、 凌云光 涨超10%， 瑞芯微 、 风语筑 亦强势涨停， 奥普特 、 东土科技 、 上纬新材 、 汉威科技 等多股跟涨。人形 机器人 概念同步回升，宇树科技大涨7.85%，总市值重回3000亿元上方。 消息面上，DeepSeek入股具身智能企业、多家大模型公司密集招聘 物理AI 人才，叠加 特斯拉 Optimus量产指引落地， 物理AI 赛道催化不断 。有机构认为， 机器人 主线正从硬件量产验证转向具身模型与数据，板块或重新迎来持续做多行情。 大模型公司争相押注物理AI 物理AI正成为大",
-     "source": "东方财富资讯",
-     "zh": "大模型公司集体下场！物理AI成必争之地 多股获机构扎堆调研(名单)"
-    },
-    {
-     "title": "重磅数据！AI金属爆拉 定价逻辑或重构(附股)",
-     "link": "https://finance.eastmoney.com/news/11139,202612083949904743.html",
-     "pubDate": "Tue, 08 Dec 2026 12:15:48 +0800",
-     "summary": "周二 AI金属大涨 ， 中洲特材 大涨超15%， 有研粉材 、 图南股份 等多股涨超10%。 自然资源部的最新数据显示，1—8月，全国探矿权出让成交金额 同比增长133.5% 。作为引领新一轮科技革命和产业变革的战略性技术，AI正在加速迭代，也成为 有色金属 新需求引擎。 中信证券 首席智库专家、金属行业首席分析师敖翀从AI产业链角度给出了具体的投资地图。 “AI产业发展是长期趋势，而其中材料的需求是实实在在的。”敖翀指出，大量流动性需要新的生产力载体，AI产业成为资本追逐的核心，这会改变市场对上游资源品的认知。 细分赛道中， PCB 产业链增长确定性较强 ； 锂 电 铜 箔产能已经相对过剩，",
-     "source": "东方财富资讯",
-     "zh": "重磅数据！AI金属爆拉 定价逻辑或重构(附股)"
-    },
-    {
-     "title": "12月8日港股午盘：恒指涨1.04% 药明生物领涨成分股",
-     "link": "https://stock.eastmoney.com/news/11770,202612083949902655.html",
-     "pubDate": "Tue, 08 Dec 2026 12:10:11 +0800",
-     "summary": "港股12月8日午盘走高，恒生指数收报22584.45点，涨232.59点，涨幅1.04%；恒生科技指数收报3558.69点，涨56.52点，涨幅1.61%。恒生指数成分股中 药明生物 、 药明康德 、 龙湖集团 涨幅居前， 宁德时代 、 蒙牛乳业 、 理想汽车-W 跌幅靠前。恒生科技指数成分股中 智谱 、 澜起科技 、 英诺赛科 涨幅居前， 海致科技集团 、 宁德时代 、 蔚来-SW 跌幅靠前。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定",
-     "source": "东方财富资讯",
-     "zh": "12月8日港股午盘：恒指涨1.04% 药明生物领涨成分股"
-    },
-    {
-     "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-     "link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-     "pubDate": "Tue, 08 Dec 2026 04:08:35 GMT",
-     "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
-     "source": "CNBC",
-     "zh": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows"
     },
     {
      "title": "A股三大股指临近午盘急拉，创业板涨2%，半导体、物理AI爆发，白酒调整，恒指、恒科指均涨超1%",
@@ -2394,44 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs"
     },
     {
-     "title": "美股搞通宵 港股开盘时也能买卖中国资产ETF 哪些品种最受影响？",
-     "link": "https://stock.eastmoney.com/news/1426,202612083949899936.html",
-     "pubDate": "Tue, 08 Dec 2026 11:50:00 +0800",
-     "summary": "北京时间上午10点，港股开盘半小时，美国东部刚过晚上9点。过去这个时间，香港上市的互联网公司已有实时股价，持有这些公司的美国上市ETF却主要依靠少数隔夜交易平台成交。如今，同一篮子中国资产，投资者可以一边看港股行情，一边在美国证券交易所买卖相应ETF。 按纽约证券交易所旗下NYSE Arca、 纳斯达克 等交易所公布的安排，自美国东部时间12月6日晚起，美股进入 每周五天、每天约23小时 的交易周期。以NYSE Arca为例，新增隔夜时段从美东时间晚9点至次日凌晨4点，对应冬令时北京时间上午10点至下午5点。美国市场多开的这七小时，覆盖了港股和A股的大部分日间交易。 延长交易时间，对不同品种意",
-     "source": "东方财富资讯",
-     "zh": "美股搞通宵 港股开盘时也能买卖中国资产ETF 哪些品种最受影响？"
-    },
-    {
      "title": "逢高就卖？甲骨文债单日大扩30个基点，十年期利差已像垃圾债",
      "link": "https://wallstreetcn.com/articles/3787551",
      "pubDate": "Tue, 08 Dec 2026 11:48:32 +0800",
      "summary": "市场对AI企业的定价，开始从行业增长预期转向对融资能力和偿债风险的审视。 周日据高盛信用交易部门的分析，甲骨文债券在上周五遭遇明显抛售， 五年期信用违约互换（CDS）利差升至年内新高，单日利差扩大30个基点， 十年期债券信用利差升至395个基点，已经接近高收益“垃圾”债券市场的水平。 与之形成对比的是，亚马逊、微软和英伟达的同期限债券利差仅分别扩大2个、4个和7个基点，甲骨文成为超大规模云服务商中表现最差的发行人。 高盛信用交易员Thomas Pescatore认为， 超大规模云服务商债券尤其可能在反弹时遭到抛售 。 这场抛售发生在AI融资预期面临重新评估之际。OpenAI年化收入约为500亿",
      "source": "华尔街见闻",
      "zh": "逢高就卖？甲骨文债单日大扩30个基点，十年期利差已像垃圾债"
-    },
-    {
-     "title": "Nexstar CEO sees ‘seminal’ moment for broadcast industry, says The CW reaches profitability",
-     "link": "https://seekingalpha.com/news/4680185-nexstar-ceo-sees-seminal-moment-for-broadcast-industry-says-the-cw-reaches-profitability?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 22:47:10 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nexstar CEO sees ‘seminal’ moment for broadcast industry, says The CW reaches profitability"
-    },
-    {
-     "title": "盘中直线涨停！一则消息引爆可控核聚变赛道",
-     "link": "https://stock.eastmoney.com/news/11134,202612083949898359.html",
-     "pubDate": "Tue, 08 Dec 2026 11:47:00 +0800",
-     "summary": "A股集体异动！ 今日（12月8日）盘中，A股各大指数集体拉升，截至午盘， 科创50指数涨超3% ，创业板指涨近2%，深证成指涨超1.70%，沪指涨0.90%。全市场上涨个股超过5100家。 其中， 可控核聚变 概念股盘中大幅异动 ， 兰石重装 、 合锻智能 、 王子新材 直线涨停， 中洲特材 、 西部超导 、 哈焊华通 、 中国核建 等纷纷大涨。 消息面上，据河南日报12月8日报道，近日，由中国科学院等离子体物理研究所承担研制的国际热核聚变实验堆（ITER）计划迎来关键节点， 首个诊断屏蔽模块（DSM）完成制造并交付 。该模块核心封堵盖板的焊接任务，由位于洛阳的 中国石油 天然气 第一建设有限",
-     "source": "东方财富资讯",
-     "zh": "盘中直线涨停！一则消息引爆可控核聚变赛道"
-    },
-    {
-     "title": "央行连续25个月增持！黄金资产迎配置资金流入(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612083949894930.html",
-     "pubDate": "Tue, 08 Dec 2026 11:39:51 +0800",
-     "summary": "中国央行 连续第25个月增持 黄金 ，国际金价自年内低点反弹超10%。机构认为，以 黄金 为代表的实物资产正迎来新一轮配置资金流入。 金价自年内低点反弹超10% 全球购金热潮延续 国家外汇管理局12月7日更新的数据显示，11月末 中国黄金 储备报7894万盎司（约2455.31吨），环比增加64万盎司（约19.91吨），为 连续第25个月增持 。 本轮增持始于2024年11月，已累计增持614万盎司（约190.98吨）。其中，10月单月增持83万盎司创年内新高，11月增持节奏有所回落。至此，中国官方 黄金 储备规模已超越法国和意大利，升至全球第三，仅次于美国和德国。 国际金价同步走强。12月7",
-     "source": "东方财富资讯",
-     "zh": "央行连续25个月增持！黄金资产迎配置资金流入(名单)"
     },
     {
      "title": "山东政商要情（11.30—12.6）",
@@ -2480,6 +2432,54 @@ window.INDUSTRY_DATA = {
      "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
      "source": "CNBC",
      "zh": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow"
+    },
+    {
+     "title": "UAE investment platform Sarwa raises $40m",
+     "link": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Tue, 08 Dec 2026 00:01:00 GMT",
+     "summary": "UAE-based investment and trading platform Sarwa has raised $40 million in a Series C equity round led by Portage, with participation from Tencent and Inovia Capital.",
+     "source": "Finextra",
+     "zh": "UAE investment platform Sarwa raises $40m"
+    },
+    {
+     "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+     "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+     "pubDate": "Tue, 08 Dec 2026 00:00:31 GMT",
+     "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+     "source": "CNBC",
+     "zh": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript"
+    },
+    {
+     "title": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
+     "link": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+     "pubDate": "Mon, 07 Dec 2026 23:53:27 GMT",
+     "summary": "Companies are racing to assess just how vulnerable they are to advances in hacking capabilities",
+     "source": "Financial Times",
+     "zh": "AI encryption warnings prompt ‘panic and confusion’ in corporate America"
+    },
+    {
+     "title": "Metro Bank business customers shut out of accounts for several days",
+     "link": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Mon, 07 Dec 2026 18:54:00 GMT",
+     "summary": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
+     "source": "Finextra",
+     "zh": "Metro Bank business customers shut out of accounts for several days"
+    },
+    {
+     "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+     "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+     "pubDate": "Mon, 07 Dec 2026 12:58:00 -0500",
+     "summary": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+     "source": "SEC",
+     "zh": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme"
+    },
+    {
+     "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+     "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+     "pubDate": "Mon, 07 Dec 2026 12:09:00 -0500",
+     "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+     "source": "SEC",
+     "zh": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/9 05:12:13",
+ "generated_at": "2026/12/9 05:32:16",
  "recent_days": 7,
  "industries": [
   {
@@ -97,6 +97,14 @@
      "zh": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版"
     },
     {
+     "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+     "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+     "pubDate": "Tue, 08 Dec 2026 15:00:50 +0000",
+     "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
+     "source": "KDnuggets",
+     "zh": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial"
+    },
+    {
      "title": "Nano Banana 3 brings precise creative control to your images",
      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
      "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
@@ -111,6 +119,14 @@
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月8日报道，今日凌晨，Codex推出Capture插件，用户使用该插件 可以一句话录制应用或项目的实际运行过程 ，并 对录制素材进行剪辑 ，制作出可以直接分享的演示视频。 用户只需要告诉Codex想要展示哪些内容，AI就可以自行规划演示流程、操作应用、录制画面，并在后期 添加字幕、局部放大、鼠标动画、隐私信息遮挡 等效果。 ▲Capture插件上线（图源：X） 比如下面这个模仿《纪念碑谷》风格开发的小游戏Demo，就是用Capture一句话搞定的。 智东西对Capture插件的本地安装文件进行拆解后发现，其中 ",
      "source": "智东西",
      "zh": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙"
+    },
+    {
+     "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+     "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+     "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
+     "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
+     "source": "KDnuggets",
+     "zh": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow"
     },
     {
      "title": "LibTV扛住压力，再迎重量级选手：阿里HappyWan首发",
@@ -209,6 +225,14 @@
      "zh": "AI’s cryptography scare exposed a communication problem that isn’t going away"
     },
     {
+     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+     "link": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+     "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
+     "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
+     "source": "KDnuggets",
+     "zh": "Scrape Images, PDFs, and Videos with Python in 2 Lines"
+    },
+    {
      "title": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源",
      "link": "https://zhidx.com/p/618154.html",
      "pubDate": "Tue, 08 Dec 2026 00:01:28 +0800",
@@ -223,30 +247,6 @@
      "summary": "智东西 编译 | 程茜 编辑 | 心缘 智东西12月7日消息，刚刚，美国商业太空公司蓝色起源（Blue Origin）宣布完成 超100亿美元（约合人民币666亿元） 融资，估值超 1400亿美元（约合人民币9330亿元） ，投资者包括 亚马逊、英伟达、OpenAI 等。 蓝色起源由亚马逊创始人杰夫·贝索斯（Jeff Bezos）于 2000年 创办。 这是蓝色起源 首次引入外部融资 ，此次超额认购的A轮融资由美国投资公司Coatue和贝索斯领投，Accel、富达管理研究公司、富兰克林邓普顿、高盛、摩根大通、亚马逊、英伟达和OpenAI等参投。 该公司的公告称，本轮资金将推动New Glenn",
      "source": "智东西",
      "zh": "融资666亿！英伟达OpenAI，投了马斯克劲敌"
-    },
-    {
-     "title": "史上最大并购案，黄了！",
-     "link": "https://zhidx.com/p/618102.html",
-     "pubDate": "Mon, 07 Dec 2026 21:55:12 +0800",
-     "summary": "智东西 作者 | 王涵 编辑 | 心缘 特斯拉与SpaceX的合并谈判，告吹了 。 智东西12月7日消息，特斯拉今日向美国证券交易委员会（SEC）提交的Form 8-K文件显示，双方未能就潜在合并交易的具体条款达成一致，其中包括估值问题，因此 决定终止谈判 。特斯拉为此次交易成立的特别委员会也随之解散，聘请的顾问团队同步终止合作。 ▲Form 8-K文件原文 特斯拉成立于2003年，最初由Martin Eberhard和Marc Tarpenning创立，埃隆·马斯克（Elon Musk）于2004年作为早期投资人加入，后在2008年出任特斯拉CEO。 最初特斯拉以电动汽车起家，目前业务已覆盖",
-     "source": "智东西",
-     "zh": "史上最大并购案，黄了！"
-    },
-    {
-     "title": "GPT-6.3，曝光了！效果拉爆Gemini",
-     "link": "https://zhidx.com/p/617787.html",
-     "pubDate": "Mon, 07 Dec 2026 20:17:38 +0800",
-     "summary": "智东西 作者 | 毕伟豪 编辑｜心缘 对不起Gemini大人，我又要爬墙头了！ 智东西12月7日报道，这几天，社交媒体上忽然流窜出 一大批疑似GPT-6.3 Astra灰度测试的帖子 ，其中有一段由 AI纯代码生成的海上木船动画 ，引发热议。 这段动画的效果可谓是相当炸裂 ，能看到小木船在汹涌的海浪中浮浮沉沉，最终被拍散，整个画面非常生动。 更有意思的是，OpenAI官方虽然还没动静， 但Codex负责人Tibo却疑似已经下场“预热” ，他在深夜点赞了一条有关新模型灰测的帖子，还在另一条演示帖下留下了一个耐人寻味的“？”，引人遐想。 回顾刚刚过去的11月， OpenAI的风头确实被两位老对手抢",
-     "source": "智东西",
-     "zh": "GPT-6.3，曝光了！效果拉爆Gemini"
-    },
-    {
-     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-     "pubDate": "Mon, 07 Dec 2026 11:21:08 +0000",
-     "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
-     "source": "MIT Tech Review AI",
-     "zh": "OpenAI’s chief scientist: “We must establish a stopping point”"
     }
    ]
   },
@@ -1097,6 +1097,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer’s Treatment",
+     "link": "https://www.genengnews.com/topics/translational-medicine/lab-grown-pericytes-restore-blood-brain-barrier-in-mice-offering-hope-for-alzheimers-treatment/",
+     "pubDate": "Tue, 08 Dec 2026 21:10:45 +0000",
+     "summary": "Researchers demonstrated that iPSC-derived pericytes have similar molecular machinery to cultured primary human brain pericytes, with mouse studies indicating that autologous iPSC-PCs may in the future be developed as cell therapies for neurological disorders conditions involving pericyte loss and B",
+     "source": "GEN",
+     "zh": "Lab-Grown Pericytes Restore Blood-Brain Barrier in Mice, Offering Hope for Alzheimer’s Treatment"
+    },
+    {
      "title": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
      "link": "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/?utm_campaign=rss",
      "pubDate": "Tue, 08 Dec 2026 20:14:21 +0000",
@@ -1273,14 +1281,6 @@
      "zh": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup"
     },
     {
-     "title": "Hv1-STING Axis Identified as Potential Therapeutic Target in Glioblastoma",
-     "link": "https://www.genengnews.com/topics/cancer/hv1-sting-axis-identified-as-potential-therapeutic-target-in-glioblastoma/",
-     "pubDate": "Mon, 07 Dec 2026 17:07:34 +0000",
-     "summary": "Removing a protein, Hv1 proton channel, from immune cells in glioma-bearing mice prolonged survival, and pointed to the Hv1-STING axis as a potential target for central nervous system cancers. The post Hv1-STING Axis Identified as Potential Therapeutic Target in Glioblastoma appeared first on GEN - ",
-     "source": "GEN",
-     "zh": "Hv1-STING Axis Identified as Potential Therapeutic Target in Glioblastoma"
-    },
-    {
      "title": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
      "link": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
      "pubDate": "Mon, 07 Dec 2026 11:36:00 -0500",
@@ -1296,14 +1296,6 @@
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
-    {
-     "title": "NASA Selects First Vendors for Space Weather Constellation",
-     "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-     "pubDate": "Tue, 08 Dec 2026 21:00:31 +0000",
-     "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scien",
-     "source": "NASA",
-     "zh": "NASA Selects First Vendors for Space Weather Constellation"
-    },
     {
      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
      "link": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
@@ -1399,6 +1391,14 @@
      "summary": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the ",
      "source": "NASA",
      "zh": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch"
+    },
+    {
+     "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+     "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+     "pubDate": "Tue, 08 Dec 2026 17:48:26 +0000",
+     "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the co",
+     "source": "NASA",
+     "zh": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance"
     },
     {
      "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
@@ -1753,6 +1753,22 @@
    "total": 18,
    "items": [
     {
+     "title": "Vevo is shutting down in 2027",
+     "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+     "pubDate": "Tue, 08 Dec 2026 21:26:35 +0000",
+     "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+     "source": "TechCrunch",
+     "zh": "Vevo is shutting down in 2027"
+    },
+    {
+     "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+     "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+     "pubDate": "Tue, 08 Dec 2026 21:20:00 +0000",
+     "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+     "source": "TechCrunch",
+     "zh": "Making sense of Silicon Valley’s fears of broken web encryption"
+    },
+    {
      "title": "Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta (Rebecca Torrence/Bloomberg)",
      "link": "https://www.techmeme.com/261208/p48#a261208p48",
      "pubDate": "Tue, 08 Dec 2026 16:00:54 -0500",
@@ -1764,7 +1780,7 @@
      "title": "After the Lead Detonation in Iowa",
      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
      "pubDate": "Tue, 08 Dec 2026 20:58:32 +0000",
-     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 42 # Comments: 4",
      "source": "Hacker News",
      "zh": "After the Lead Detonation in Iowa"
     },
@@ -1780,7 +1796,7 @@
      "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
      "link": "https://www.slcyber.io/research/nemesiis",
      "pubDate": "Tue, 08 Dec 2026 20:40:56 +0000",
-     "summary": "Article URL: https://www.slcyber.io/research/nemesiis Comments URL: https://news.ycombinator.com/item?id=50814270 Points: 18 # Comments: 2",
+     "summary": "Article URL: https://www.slcyber.io/research/nemesiis Comments URL: https://news.ycombinator.com/item?id=50814270 Points: 20 # Comments: 2",
      "source": "Hacker News",
      "zh": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET"
     },
@@ -1796,7 +1812,7 @@
      "title": "What are OnlyFans creators really selling?",
      "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
      "pubDate": "Tue, 08 Dec 2026 20:38:55 +0000",
-     "summary": "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 10 # Comments: 8",
+     "summary": "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 14 # Comments: 22",
      "source": "Hacker News",
      "zh": "What are OnlyFans creators really selling?"
     },
@@ -1823,6 +1839,14 @@
      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
      "source": "Ars Technica",
      "zh": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case"
+    },
+    {
+     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+     "pubDate": "Tue, 08 Dec 2026 19:57:30 +0000",
+     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 21 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
     },
     {
      "title": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance&apos;s founder forbade distillation (Claudia Chong/The Information)",
@@ -1876,7 +1900,7 @@
      "title": "Vega",
      "link": "https://www.nianticspatial.com/blog/vega",
      "pubDate": "Tue, 08 Dec 2026 19:19:10 +0000",
-     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 98 # Comments: 21",
+     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 124 # Comments: 26",
      "source": "Hacker News",
      "zh": "Vega"
     },
@@ -1884,7 +1908,7 @@
      "title": "A.I. may threaten vital tool for digital security, NSA fears",
      "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
      "pubDate": "Tue, 08 Dec 2026 18:55:56 +0000",
-     "summary": "https://archive.ph/aWuLs Comments URL: https://news.ycombinator.com/item?id=50812735 Points: 27 # Comments: 32",
+     "summary": "https://archive.ph/aWuLs Comments URL: https://news.ycombinator.com/item?id=50812735 Points: 28 # Comments: 37",
      "source": "Hacker News",
      "zh": "A.I. may threaten vital tool for digital security, NSA fears"
     },
@@ -1895,14 +1919,6 @@
      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
      "source": "Ars Technica",
      "zh": "Car prices to tick up as AI data centers gobble up chips needed by automakers"
-    },
-    {
-     "title": "Copilot Fusion",
-     "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-     "pubDate": "Tue, 08 Dec 2026 17:50:55 +0000",
-     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 99 # Comments: 59",
-     "source": "Hacker News",
-     "zh": "Copilot Fusion"
     },
     {
      "title": "欧盟汽车新政瞄准中国，击中日本",
@@ -1975,22 +1991,6 @@
      "summary": "IT之家 12 月 8 日消息，据外媒 TechRadar 报道，AI 音乐创作平台 Suno 最近公开支持 YouTube 限制 AI 生成音乐参与 Premium 订阅收入分成， 引发大量用户不满 ， 部分用户甚至威胁停止使用 Suno 。 据IT之家此前报道 ，YouTube 本月通过官方博客宣布，完全由 AI 生成的音乐将无法获得 YouTube Premium 订阅收入分成，上传这些歌曲的用户也因此无法从中获利。 随后 Suno 首席产品官 Jack Brody 等高管表示 ，公司认同 YouTube 新政策的初衷，称音乐盈利模式应该以奖励人类的艺术才华和创造力为核心。音乐的盈利能力",
      "source": "IT之家",
      "zh": "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满"
-    },
-    {
-     "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
-     "link": "https://www.ithome.com/1/038/944.htm",
-     "pubDate": "Tue, 08 Dec 2026 15:32:09 GMT",
-     "summary": "北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。但每趟运输的车辆和设备总重约 80 万磅，合 400 美制短吨、约 363 吨，是美国一辆合法卡车 8 万磅总重上限的十倍。州交通部门对沿途桥梁的承重能力提出疑虑，原定 11 月中旬开始的运输因此推迟。 变压器用于调整电压，让电网输送的电力适合数据中心及配套设施使用。据《芝加哥论坛报》报道，五台设备原计划从公用事业公司 NIPSCO 在瓦尔帕莱索的铁路支线卸下，分五批运往霍巴特工地，每批预计占用道路 4 至 6 小时。 波特县委员会 10 月 27 日有条件批准了一份道路使用协议，要求 NI",
-     "source": "IT之家",
-     "zh": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周"
-    },
-    {
-     "title": "雷克沙 BLUE SE 存储卡发售：读速 100MB/s，32GB 售价 49 元",
-     "link": "https://www.ithome.com/1/038/943.htm",
-     "pubDate": "Tue, 08 Dec 2026 15:27:22 GMT",
-     "summary": "IT之家 12 月 8 日消息，雷克沙 BLUE SE 存储卡（MicroSD）现已在京东开售，提供多个版本可选： 32GB：49 元，学生 47 元 64GB：69 元，学生 66 元 128GB：99 元，学生 96 元 京东 雷克沙（Lexar）32GB TF（MicroSD）存储卡 V10 A1 读 100MB/s 监控录像平板内存卡 录制高清视频 一卡多用 (蓝卡 SE) 49 元 直达链接 该产品符合 V10 视频速度等级标准，读取速度最高可达 100MB/s，具备 A1 应用性能等级，在兼容的手机、平板设备上，不仅可以存储照片、视频、文档类素材，还能流畅加载外置存储的应用程序，减",
-     "source": "IT之家",
-     "zh": "雷克沙 BLUE SE 存储卡发售：读速 100MB/s，32GB 售价 49 元"
     }
    ]
   },
@@ -2249,20 +2249,124 @@
    "total": 13,
    "items": [
     {
-     "title": "Weekly ETFs: Eight of 11 sectors record inflows; Bitcoin leads outflows",
-     "link": "https://seekingalpha.com/news/4680494-weekly-etfs-eight-of-11-sectors-record-inflows-bitcoin-leads-outflows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:07:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Weekly ETFs: Eight of 11 sectors record inflows; Bitcoin leads outflows"
+     "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
+     "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 21:26:00 GMT",
+     "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+     "source": "MarketWatch",
+     "zh": "Aside from tech, U.S. stocks are actually holding up this quarter"
     },
     {
-     "title": "Petco Health and Wellness Company GAAP EPS of $0.00 misses by $0.03, revenue of $1.46B misses by $10M",
-     "link": "https://seekingalpha.com/news/4680499-petco-health-and-wellness-company-gaap-eps-of-0_00-misses-by-0_03-revenue-of-1_46b-misses-by?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:07:02 -0500",
+     "title": "Jiade Limited announces 1-for-20 share consolidation to maintain Nasdaq listing",
+     "link": "https://seekingalpha.com/news/4680515-jiade-limited-announces-1-forminus-20-share-consolidation-to-maintain-nasdaq-listing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:25:08 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Petco Health and Wellness Company GAAP EPS of $0.00 misses by $0.03, revenue of $1.46B misses by $10M"
+     "zh": "Jiade Limited announces 1-for-20 share consolidation to maintain Nasdaq listing"
+    },
+    {
+     "title": "Mama's Creations GAAP EPS of -$0.03 misses by $0.09, revenue of $53.9M misses by $2.06M",
+     "link": "https://seekingalpha.com/news/4680518-mamas-creations-gaap-eps-of-0_03-misses-by-0_09-revenue-of-53_9m-misses-by-2_06m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:24:31 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mama's Creations GAAP EPS of -$0.03 misses by $0.09, revenue of $53.9M misses by $2.06M"
+    },
+    {
+     "title": "ServiceNow预计将于2027年第一季度推出后量子密码产品",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950474586.html",
+     "pubDate": "Wed, 09 Dec 2026 05:24:30 +0800",
+     "summary": "ServiceNow预计将于2027年第一季度推出后量子密码产品。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "ServiceNow预计将于2027年第一季度推出后量子密码产品"
+    },
+    {
+     "title": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS",
+     "link": "https://seekingalpha.com/news/4680517-earnings-snapshot-lululemon-athletica-q3-sales-top-234b-as-tariff-refunds-lift-eps?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:24:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS"
+    },
+    {
+     "title": "中概股涨跌不一，纳斯达克中国金龙指数涨0.06%",
+     "link": "https://finance.eastmoney.com/news/11228,202612093950474384.html",
+     "pubDate": "Wed, 09 Dec 2026 05:23:19 +0800",
+     "summary": "当地时间12月8日，中概股涨跌不一， 纳斯达克 中国金龙指数涨0.06%， 雾芯科技 涨超6%， 哔哩哔哩 、 好未来 涨超3%， 拼多多 、 富途控股 、 金山云 涨超2%， 理想汽车 跌超6%， 百胜中国 、 蔚来 跌超2%， 百度 集团、 携程 集团、小鹏 汽车 跌超1%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "中概股涨跌不一，纳斯达克中国金龙指数涨0.06%"
+    },
+    {
+     "title": "Diversified Healthcare Trust launches $50M share repurchase program",
+     "link": "https://seekingalpha.com/news/4680509-diversified-healthcare-trust-launches-50m-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:22:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Diversified Healthcare Trust launches $50M share repurchase program"
+    },
+    {
+     "title": "Navan, Inc. Non-GAAP EPS of $0.17 beats by $0.05, revenue of $273.5M beats by $19.13M",
+     "link": "https://seekingalpha.com/news/4680516-navan-inc-non-gaap-eps-of-0_17-beats-by-0_05-revenue-of-273_5m-beats-by-19_13m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:22:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Navan, Inc. Non-GAAP EPS of $0.17 beats by $0.05, revenue of $273.5M beats by $19.13M"
+    },
+    {
+     "title": "HII announces CFO transition",
+     "link": "https://seekingalpha.com/news/4680513-hii-announces-cfo-transition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:21:57 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "HII announces CFO transition"
+    },
+    {
+     "title": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕",
+     "link": "https://finance.eastmoney.com/news/11228,202612093950474488.html",
+     "pubDate": "Wed, 09 Dec 2026 05:20:57 +0800",
+     "summary": "知名 苹果 爆料人马克·古尔曼在最新文章中披露， 苹果 正争取在2027年底前推出一款由 人工智能 驱动的桌面 机器人 。这款设备是 苹果 智能显示器HomeView的 机器人 版本，配备一块约9英寸的屏幕，可以通过机械臂调整屏幕的位置和朝向。 知情人士称， 苹果 工程团队正以2027年底前达到上市条件为目标 ，营销团队也在为明年发布新品做准备。苹果内部讨论过最早在 明年6月的全球开发者大会（WWDC）上提前展示这款设备 ，但尚未作出决定。此前，软硬件研发遇阻，一度让部分员工认为产品可能推迟到2028年问世。 对于最新报道，苹果发言人拒绝置评。 今年10月亮相的首款 HomeView ，是苹果",
+     "source": "东方财富股票",
+     "zh": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕"
+    },
+    {
+     "title": "超微电脑回应美国司法部新起诉书 称未被指控有任何不当行为",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950473076.html",
+     "pubDate": "Wed, 09 Dec 2026 05:17:26 +0800",
+     "summary": "超微电脑 表示，该公司未被指控存在任何不当行为，也从未成为美国司法部针对前关联人员调查的对象。司法部修订后的起诉书涉及2026年3月对三名 超微电脑 前关联人员提出的指控。 超微电脑 称没有向受限制方销售受出口管制的产品，继续自愿配合美国政府对此事的调查。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "超微电脑回应美国司法部新起诉书 称未被指控有任何不当行为"
+    },
+    {
+     "title": "Nvidia&apos;s credit rating could be next casualty of Jensen Huang scandal",
+     "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+     "pubDate": "Tue, 08 Dec 2026 21:17:10 GMT",
+     "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
+     "source": "CNBC",
+     "zh": "Nvidia&apos;s credit rating could be next casualty of Jensen Huang scandal"
+    },
+    {
+     "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 21:15:00 GMT",
+     "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+     "source": "MarketWatch",
+     "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
+    },
+    {
+     "title": "新思科技Q4营收盈利同比大增，下季指引高于预期",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950472651.html",
+     "pubDate": "Wed, 09 Dec 2026 05:14:45 +0800",
+     "summary": "新 思科 技第四季度营收同比增长16%，至26.1亿美元；调整后每股收益4.42美元，上年同期为2.90美元。新 思科 技预计第一季度调整后每股收益5.24至5.30美元（市场预期4.47美元），营收28.3亿至28.8亿美元（市场预期26.4亿美元），均高于市场预期。公司维持2027年调整后每股收益指引19.04至19.12美元（市场预期18.80美元），营收111亿至112亿美元（市场预期109.6亿美元）。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "新思科技Q4营收盈利同比大增，下季指引高于预期"
+    },
+    {
+     "title": "也门政府谴责胡塞武装袭击沙特天然气设施",
+     "link": "https://finance.eastmoney.com/news/1959,202612093950474111.html",
+     "pubDate": "Wed, 09 Dec 2026 05:13:39 +0800",
+     "summary": "当地时间8日，也门外交部和侨民事务部发表声明，强烈谴责胡塞武装持续对沙特阿拉伯发动袭击。声明称，胡塞武装近期使用 无人机 袭击了沙特海米斯穆谢特的一处 天然气 设施，造成多人受伤，此次袭击严重侵犯沙特主权，违反国际法和国际人道主义法，威胁平民及重要基础设施安全。声明重申，也门共和国坚定支持沙特阿拉伯，支持沙特为维护国家主权、保障安全与稳定所采取的措施，并呼吁国际社会采取行动，制止此类袭击。声明同时强调，应尊重地区国家主权，遵守睦邻友好原则，并祝愿伤者早日康复。（央视新闻） （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "也门政府谴责胡塞武装袭击沙特天然气设施"
     },
     {
      "title": "全球库存重建与中东产能复苏，美国下调今明两年油价及汽油价格预期",
@@ -2271,22 +2375,6 @@
      "summary": "全球原油库存加速累积以及中东地区供应逐步恢复，正在抵消地缘冲突带来的溢价。 12月8日周二，美国能源信息署（EIA）发布最新《短期能源展望》（STEO）报告， 微幅下调了2026年和2027年的布伦特原油价格预期，同时大幅调低了明年美国零售汽油价格预测。 根据最新报告， EIA预计2026年布伦特原油现货均价为96美元/桶，2027年将回落至85美元/桶，分别较此前预期下调1美元 。 与此同时，该机构将 2027年美国普通零售汽油均价预期从之前的3.73美元/加仑大幅下调至3.52美元/加仑，并预计油价下行趋势将持续至2027年2月。 尽管中东局势仍存变数，但全球石油市场已从前两个季度的去库存",
      "source": "华尔街见闻",
      "zh": "全球库存重建与中东产能复苏，美国下调今明两年油价及汽油价格预期"
-    },
-    {
-     "title": "U.S. indexes rise; Dow breaks three-day losing streak ahead of Fed's decision",
-     "link": "https://seekingalpha.com/news/4680492-us-indexes-rise-dow-breaks-three-day-losing-streak-ahead-of-feds-decision?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:05:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U.S. indexes rise; Dow breaks three-day losing streak ahead of Fed's decision"
-    },
-    {
-     "title": "Hilton Grand Vacations most vulnerable among timeshare peers—J.P. Morgan",
-     "link": "https://seekingalpha.com/news/4680463-hilton-grand-vacations-most-vulnerable-among-timeshare-peersjp-morgan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:05:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hilton Grand Vacations most vulnerable among timeshare peers—J.P. Morgan"
     },
     {
      "title": "全球债务总存量攀升至372万亿美元历史新高",
@@ -2305,68 +2393,20 @@
      "zh": "谷歌改写AI成图创作逻辑：发布第三代图像模型Nano Banana 3，实现精准编辑与多轮一致性"
     },
     {
-     "title": "Veru Non-GAAP EPS of -$0.98 misses by $0.11",
-     "link": "https://seekingalpha.com/news/4680497-veru-non-gaap-eps-of-0_98-misses-by-0_11?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:04:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Veru Non-GAAP EPS of -$0.98 misses by $0.11"
-    },
-    {
-     "title": "Charter Communications股价上涨11%，创2024年以来单日最大涨幅",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950470397.html",
-     "pubDate": "Wed, 09 Dec 2026 05:03:25 +0800",
-     "summary": "Charter Communications股价上涨11%，创2024年以来单日最大涨幅。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "Charter Communications股价上涨11%，创2024年以来单日最大涨幅"
-    },
-    {
-     "title": "康卡斯特股价收盘上涨8.6%，创2023年以来最大单日涨幅",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950470259.html",
-     "pubDate": "Wed, 09 Dec 2026 05:03:25 +0800",
-     "summary": "康卡斯特 股价收盘上涨8.6%，创2023年以来最大单日涨幅。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "康卡斯特股价收盘上涨8.6%，创2023年以来最大单日涨幅"
-    },
-    {
-     "title": "3 things investors will look out for on Wednesday",
-     "link": "https://seekingalpha.com/news/4680488-3-things-investors-will-look-out-for-on-wednesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:02:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "3 things investors will look out for on Wednesday"
-    },
-    {
-     "title": "美国财政部：截至12月7日，美国政府距离41.1万亿美元的借款上限还有4783亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950470120.html",
-     "pubDate": "Wed, 09 Dec 2026 05:01:22 +0800",
-     "summary": "美国财政部：截至12月7日，美国政府距离41.1万亿美元的借款上限还有4783亿美元。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国财政部：截至12月7日，美国政府距离41.1万亿美元的借款上限还有4783亿美元"
-    },
-    {
-     "title": "特朗普：胡德堡军事基地枪击案凶手被认定实施恐怖主义行为",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950470035.html",
-     "pubDate": "Wed, 09 Dec 2026 05:01:22 +0800",
-     "summary": "当地时间12月8日，美国总统特朗普在其社交媒体平台“真实社交”上发文表示，出于多方面原因，并应众多人士的要求，他正式宣布将得克萨斯州胡德堡军事基地枪击案凶手尼达尔·哈桑实施的暴力袭击认定为恐怖主义行为。特朗普表示，即日起，该事件的死亡人数将被认定为14人，其中包括一名遇难者腹中尚未出生的孩子。 2009年11月，时任美国陆军精神科医生的哈桑在胡德堡军事基地开枪行凶，造成多人伤亡。他于2013年被判死刑，2026年12月5日被执行死刑。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "特朗普：胡德堡军事基地枪击案凶手被认定实施恐怖主义行为"
-    },
-    {
-     "title": "纳斯达克中国金龙指数收涨0.06%",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950469934.html",
-     "pubDate": "Wed, 09 Dec 2026 05:01:21 +0800",
-     "summary": "乐信 涨10.48%，亿航涨9.74%， 网易有道 涨6.48%， 雾芯科技 涨6.45%，诺亚财富涨4.86%。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "纳斯达克中国金龙指数收涨0.06%"
-    },
-    {
-     "title": "阿富汗称对巴基斯坦境内目标实施报复性空袭",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950469783.html",
+     "title": "美股三大指数集体收涨 纳指涨近1% SpaceX涨超5%",
+     "link": "https://finance.eastmoney.com/news/1345,202612083950407728.html",
      "pubDate": "Wed, 09 Dec 2026 05:00:50 +0800",
-     "summary": "阿富汗国防部9日凌晨在社交媒体发文称，阿军方于8日晚间对巴基斯坦俾路支省努什基地区发动报复性空袭，作为对巴基斯坦军方空袭阿富汗尼姆鲁兹省的回应。 阿国防部称，此次空袭造成24名巴基斯坦情报和军事人员伤亡。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "阿富汗称对巴基斯坦境内目标实施报复性空袭"
+     "summary": "美东时间周二，美股三大指数集体收涨，截止收盘，纳指涨0.84%，道指涨0.63%，标普500指数涨0.48%。 大型科技股涨跌不一， SpaceX 涨超5%， 微软 涨约4%， 苹果 、Meta、 亚马逊 涨超1%， 奈飞 、 Anthropic 小幅上涨。谷歌跌超1%， 特斯拉 、 英伟达 小幅下跌。其中 英伟达 连跌5日。 量子计算概念股走势分化， 昆腾 涨超7%，IBM涨超6%；Quantum X Labs跌超29%，SEALSQ跌超21%。 康卡斯特 涨超8%，创2023年以来最大单日涨幅，Wolfe根据NBCUniversal拆分而上调评级至超配。 特许通讯 涨超11%，创2024年",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体收涨 纳指涨近1% SpaceX涨超5%"
+    },
+    {
+     "title": "网络攻击惊魂！摩根大通被曝数据泄露，三大美股指“闪跌”",
+     "link": "https://wallstreetcn.com/articles/3787635",
+     "pubDate": "Wed, 09 Dec 2026 05:00:17 +0800",
+     "summary": "美东时间12月8日周二，美国最大银行摩根大通成为一场疑似网络攻击风波的核心。有关其数据可能泄露至暗网的消息突然传出，迅速引发美股早盘震荡。 消息传出后，摩根大通（JPM）股价跌幅迅速扩大，刷新日低时日内跌近3%；美股三大指数指均曾转跌，整体银行业指标KBW银行指数（BKX）跌幅一度扩大至逾1.3%。 随后，摩根大通回应称，尚未发现证据证明数据泄露属实。该行回应后，股价逐步收窄过半盘中跌幅，收盘时跌约1%；早盘尾声时已转涨的三大美股指涨幅进一步扩大，BKX持续反弹、尾盘微幅转涨。 周二这场盘中波动凸显了网络安全消息对金融市场的敏感性。在企业网络攻击频发、AI工具加剧市场对网络风险担忧的背景下，即",
+     "source": "华尔街见闻",
+     "zh": "网络攻击惊魂！摩根大通被曝数据泄露，三大美股指“闪跌”"
     },
     {
      "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
@@ -2383,14 +2423,6 @@
      "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
      "source": "CNBC",
      "zh": "Congressional Republicans race to pass stock trading ban before Democrats take power"
-    },
-    {
-     "title": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强",
-     "link": "https://finance.eastmoney.com/news/1345,202612083950407728.html",
-     "pubDate": "Wed, 09 Dec 2026 04:05:50 +0800",
-     "summary": "美东时间周二，美股三大指数震荡上涨，截至发稿， 纳斯达克 综合 指数涨0.82%，标普500指数涨0.52%，道琼斯指数涨0.64%。 科技七巨头走势分化，截至发稿， 微软 涨4.12%，Meta涨2.03%， 亚马逊 涨2.06%， 苹果 涨0.91%； 英伟达 跌0.32%， 谷歌-C 跌0.63%， 特斯拉 跌1.58%。消息面上， 英伟达 有望于当地时间9日最终提交延迟的季度报告。 芯片股多数下跌，截至发稿， SK海力士 涨2.92%， 应用材料 涨1.36%； 拉姆研究 跌0.86%，ARM跌0.42%， 美光科技 跌1.48%，AMD跌2.58%， 英特尔 跌1.18%。 网络安全",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强"
     },
     {
      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
@@ -2441,14 +2473,6 @@
      "zh": "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术"
     },
     {
-     "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-     "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-     "pubDate": "Tue, 08 Dec 2026 19:31:25 GMT",
-     "summary": "Look to tried-and-true, high-quality bonds to cushion the ride as stocks stumble in the fourth quarter.",
-     "source": "CNBC",
-     "zh": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns"
-    },
-    {
      "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
      "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
      "pubDate": "Tue, 08 Dec 2026 19:25:06 GMT",
@@ -2463,30 +2487,6 @@
      "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
      "source": "MarketWatch",
      "zh": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager."
-    },
-    {
-     "title": "4 reasons inflation may have peaked",
-     "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 19:05:00 GMT",
-     "summary": "Bond giant Pimco has made a bold contrarian call. Here’s what investors need to consider.",
-     "source": "MarketWatch",
-     "zh": "4 reasons inflation may have peaked"
-    },
-    {
-     "title": "法国总理绕过议会表决强推社保预算，政府倒台风险再起，法德利差扩大2个基点",
-     "link": "https://wallstreetcn.com/articles/3787636",
-     "pubDate": "Wed, 09 Dec 2026 02:59:55 +0800",
-     "summary": "法国总理Sébastien Lecornu宣布动用宪法第49.3条，不经国民议会表决直接通过2027年预算的关键部分。此举触发反对党提出的不信任动议，投票预计于本周五举行。 由于Marine Le Pen领导的极右翼国民联盟已暗示将弃权，政府倒台的可能性不大。 Lecornu周二在国民议会表示，在与社会保障预算相关的法案返回下议院时援引该条款。他在讲话中称\"与各部长的磋商表明，像去年那样付诸表决是困难的\"，并将当前局面形容为\"对那些纵容街头混乱、如今又准备纵容金融市场混乱的人而言的真相时刻\"。 市场反应平淡。由于动用49.3条早已被广泛预期，法国国债几乎未受影响，10年期国债收益率较德国同期国",
-     "source": "华尔街见闻",
-     "zh": "法国总理绕过议会表决强推社保预算，政府倒台风险再起，法德利差扩大2个基点"
-    },
-    {
-     "title": "华尔街担心市场重演2018年式崩盘，机构称：这一次经济基本面大不相同",
-     "link": "https://wallstreetcn.com/articles/3787633",
-     "pubDate": "Wed, 09 Dec 2026 02:58:35 +0800",
-     "summary": "市场正在将当下与2018年12月的美股暴跌相提并论，但多家大型银行认为，这一类比忽略了最关键的一点： AI热潮支撑下的经济基本面远比当年强韧。巴克莱、汇丰与瑞银均建议在回调中增持风险资产，押注市场能够承受美联储的进一步收紧。 美联储预计将于本周三再度加息，交易员预计到明年6月前还将有两次各25个基点的上调。这一路径令投资者联想到2018年——当时新任美联储主席持续紧缩、中期选举削弱总统权力、贸易战阴云笼罩，标普500指数自9月高点一度跌去近20%。 据彭博，多家机构认为当前经济增长明显更强。亚特兰大联储模型显示年化增速超过3%，而2018年第四季度实际增速仅为0.6%。企业盈利预期保持稳定，且",
-     "source": "华尔街见闻",
-     "zh": "华尔街担心市场重演2018年式崩盘，机构称：这一次经济基本面大不相同"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/9 04:52:14",
+ "generated_at": "2026/12/9 05:00:16",
  "recent_days": 7,
  "industries": [
   {
@@ -90,6 +90,14 @@ window.INDUSTRY_DATA = {
      "zh": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版"
     },
     {
+     "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+     "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+     "pubDate": "Tue, 08 Dec 2026 15:00:50 +0000",
+     "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
+     "source": "KDnuggets",
+     "zh": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial"
+    },
+    {
      "title": "Nano Banana 3 brings precise creative control to your images",
      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
      "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
@@ -104,6 +112,14 @@ window.INDUSTRY_DATA = {
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月8日报道，今日凌晨，Codex推出Capture插件，用户使用该插件 可以一句话录制应用或项目的实际运行过程 ，并 对录制素材进行剪辑 ，制作出可以直接分享的演示视频。 用户只需要告诉Codex想要展示哪些内容，AI就可以自行规划演示流程、操作应用、录制画面，并在后期 添加字幕、局部放大、鼠标动画、隐私信息遮挡 等效果。 ▲Capture插件上线（图源：X） 比如下面这个模仿《纪念碑谷》风格开发的小游戏Demo，就是用Capture一句话搞定的。 智东西对Capture插件的本地安装文件进行拆解后发现，其中 ",
      "source": "智东西",
      "zh": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙"
+    },
+    {
+     "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+     "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+     "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
+     "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
+     "source": "KDnuggets",
+     "zh": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow"
     },
     {
      "title": "LibTV扛住压力，再迎重量级选手：阿里HappyWan首发",
@@ -202,6 +218,14 @@ window.INDUSTRY_DATA = {
      "zh": "AI’s cryptography scare exposed a communication problem that isn’t going away"
     },
     {
+     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+     "link": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+     "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
+     "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
+     "source": "KDnuggets",
+     "zh": "Scrape Images, PDFs, and Videos with Python in 2 Lines"
+    },
+    {
      "title": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源",
      "link": "https://zhidx.com/p/618154.html",
      "pubDate": "Tue, 08 Dec 2026 00:01:28 +0800",
@@ -224,30 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 王涵 编辑 | 心缘 特斯拉与SpaceX的合并谈判，告吹了 。 智东西12月7日消息，特斯拉今日向美国证券交易委员会（SEC）提交的Form 8-K文件显示，双方未能就潜在合并交易的具体条款达成一致，其中包括估值问题，因此 决定终止谈判 。特斯拉为此次交易成立的特别委员会也随之解散，聘请的顾问团队同步终止合作。 ▲Form 8-K文件原文 特斯拉成立于2003年，最初由Martin Eberhard和Marc Tarpenning创立，埃隆·马斯克（Elon Musk）于2004年作为早期投资人加入，后在2008年出任特斯拉CEO。 最初特斯拉以电动汽车起家，目前业务已覆盖",
      "source": "智东西",
      "zh": "史上最大并购案，黄了！"
-    },
-    {
-     "title": "GPT-6.3，曝光了！效果拉爆Gemini",
-     "link": "https://zhidx.com/p/617787.html",
-     "pubDate": "Mon, 07 Dec 2026 20:17:38 +0800",
-     "summary": "智东西 作者 | 毕伟豪 编辑｜心缘 对不起Gemini大人，我又要爬墙头了！ 智东西12月7日报道，这几天，社交媒体上忽然流窜出 一大批疑似GPT-6.3 Astra灰度测试的帖子 ，其中有一段由 AI纯代码生成的海上木船动画 ，引发热议。 这段动画的效果可谓是相当炸裂 ，能看到小木船在汹涌的海浪中浮浮沉沉，最终被拍散，整个画面非常生动。 更有意思的是，OpenAI官方虽然还没动静， 但Codex负责人Tibo却疑似已经下场“预热” ，他在深夜点赞了一条有关新模型灰测的帖子，还在另一条演示帖下留下了一个耐人寻味的“？”，引人遐想。 回顾刚刚过去的11月， OpenAI的风头确实被两位老对手抢",
-     "source": "智东西",
-     "zh": "GPT-6.3，曝光了！效果拉爆Gemini"
-    },
-    {
-     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-     "pubDate": "Mon, 07 Dec 2026 11:21:08 +0000",
-     "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
-     "source": "MIT Tech Review AI",
-     "zh": "OpenAI’s chief scientist: “We must establish a stopping point”"
-    },
-    {
-     "title": "Agent日常任务靠得住吗？斯坦福实测23款，最强只能完成一半",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747424&idx=3&sn=18995732ad439431fb4a78cdee4f41b9",
-     "pubDate": "Mon, 07 Dec 2026 17:33:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "Agent日常任务靠得住吗？斯坦福实测23款，最强只能完成一半"
     }
    ]
   },
@@ -338,14 +338,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ceres emerges from stealth with $65m to deliver first CMOS-manufacturable silicon photonic AI computing chips"
     },
     {
-     "title": "AI-Induced Anxiety Over Job Losses",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/ai-induced-anxiety-over-job-losses-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 14:30:58 +0000",
-     "summary": "Most adults in major Western economies are worried about the impact of AI and automation on the job market, according to survey data from Statista Consumer Insights. Anxiety is particularly […] The post AI-Induced Anxiety Over Job Losses appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "AI-Induced Anxiety Over Job Losses"
-    },
-    {
      "title": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
      "link": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
      "pubDate": "Tue, 08 Dec 2026 14:00:47 +0000",
@@ -370,36 +362,12 @@ window.INDUSTRY_DATA = {
      "zh": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems"
     },
     {
-     "title": "Elektra Awards 2026 – Tonight’s the night!",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/elektra-awards/elektra-awards-2024-tonights-the-night-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 11:59:33 +0000",
-     "summary": "Tonight is the night for the Elektra Awards 2026 and hopefully we will see you this evening at the event itself, at the Hilton Bankside in Central London. The post Elektra Awards 2026 – Tonight’s the night! appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Elektra Awards 2026 – Tonight’s the night!"
-    },
-    {
-     "title": "Europa AIPU aims for AI inference within server and edge power budgets",
-     "link": "https://www.electronicsweekly.com/news/products/micros/europa-aipu-aims-for-ai-inference-within-server-and-edge-power-budgets-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 11:11:53 +0000",
-     "summary": "Astute Group is distributing Axelera AI’s Europa AI Processing Unit (AIPU), the AI acceleration hardware and software for embedded, industrial and server-based applications. According to the Dutch edge AI chip […] The post Europa AIPU aims for AI inference within server and edge power budgets appear",
-     "source": "Electronics Weekly",
-     "zh": "Europa AIPU aims for AI inference within server and edge power budgets"
-    },
-    {
      "title": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-081226.shtml",
      "pubDate": "Tue, 8 Dec 2026 10:24:34 GMT",
      "summary": "Infineon Technologies AG of Munich, Germany has joined the Dutch POLARIS ecosystem as an Associate Partner. POLARIS is a National Growth Fund initiative that aims to strengthen radio frequency (RF) technology capabilities in the Netherlands and Europe. Through its participation, Infineon contributes",
      "source": "Semiconductor Today",
      "zh": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem"
-    },
-    {
-     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 09:59:02 +0000",
-     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
     },
     {
      "title": "The Demographics of Data Center Accelerators",
@@ -434,14 +402,6 @@ window.INDUSTRY_DATA = {
      "zh": "Photonics Qualification Faces High-Volume Test"
     },
     {
-     "title": "OQC, Riverlane and Phasecraft win ProQure contract to develop quantum  computing",
-     "link": "https://www.electronicsweekly.com/news/business/oqc-riverlane-and-phasecraft-win-proqure-contract-to-develop-quantum-computing-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 08:03:42 +0000",
-     "summary": "OQC (Oxford Quantum Circuits) has won a UK government contract under the ProQure initiative to work with Riverlane and Phasecraft on a testbed for fault-tolerant quantum computing. The UK National […] The post OQC, Riverlane and Phasecraft win ProQure contract to develop quantum computing appeared f",
-     "source": "Electronics Weekly",
-     "zh": "OQC, Riverlane and Phasecraft win ProQure contract to develop quantum  computing"
-    },
-    {
      "title": "New Frontiers In Multimodal Analytics",
      "link": "https://semiengineering.com/new-frontiers-in-multimodal-analytics/",
      "pubDate": "Tue, 08 Dec 2026 08:02:25 +0000",
@@ -466,14 +426,6 @@ window.INDUSTRY_DATA = {
      "zh": "Beyond The Silicon Age: Part 1"
     },
     {
-     "title": "Phasecraft secures six partnerships with ProQure contract winners",
-     "link": "https://www.electronicsweekly.com/news/business/phasecraft-wins-proqure-algorithm-v-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 06:13:45 +0000",
-     "summary": "Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government’s […] The post Phasecraft secures six partnerships with ProQure contract winners appeared first on E",
-     "source": "Electronics Weekly",
-     "zh": "Phasecraft secures six partnerships with ProQure contract winners"
-    },
-    {
      "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
      "link": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
      "pubDate": "Mon, 07 Dec 2026 20:30:22 +0000",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "It’s clear that chip design is now a critical part of system design. AI has certainly accelerated this trend. Every system now has an array of enabling silicon technology at its core. Monolithic chips, multi-chip designs, integrated optical communications and exotic power management technologies are",
      "source": "SemiWiki",
      "zh": "Find Your Path from Silicon to Intelligent Systems at Microelectronics US"
+    },
+    {
+     "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
+     "link": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+     "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
+     "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project ",
+     "source": "EE Times",
+     "zh": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff"
+    },
+    {
+     "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+     "pubDate": "Mon, 7 Dec 2026 10:05:00 GMT",
+     "summary": "The US Department of Energy’s Office of Critical Minerals and Energy Innovation (CMEI) says that PowerAmerica (a US Department of Energy Manufacturing USA Institute) has awarded $20.8m in total funding (including $11.3m in cost-share) to 24 different organizations across industry, academia and natio",
+     "source": "Semiconductor Today",
+     "zh": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects"
+    },
+    {
+     "title": "UCSB’s SSLEEC highlights advances in photonics and electronics for AI, energy and communications",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/ucsb-ssleec-071226.shtml",
+     "pubDate": "Mon, 7 Dec 2026 09:20:42 GMT",
+     "summary": "At its 2026 research conference, University of California Santa Barbara’s Solid State Lighting & Energy Electronics Center (SSLEEC) brought researchers and corporate partners together to explore advances in micro-LEDs, lasers and power electronics, including technologies with the potential to improv",
+     "source": "Semiconductor Today",
+     "zh": "UCSB’s SSLEEC highlights advances in photonics and electronics for AI, energy and communications"
+    },
+    {
+     "title": "CEO Interview with Cameron Khorsandi of Bucket Labs",
+     "link": "https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/",
+     "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
+     "summary": "Cameron Khorsandi is Co-Founder and CEO of Bucket Labs, which builds AI for single crystal growth, the first step of the semiconductor supply chain. He has spent nearly a decade in enterprise software and AI, most recently working with executives from various industries to turn AI into measurable bu",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Cameron Khorsandi of Bucket Labs"
+    },
+    {
+     "title": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/",
+     "pubDate": "Sun, 06 Dec 2026 16:00:26 +0000",
+     "summary": "Intel Foundry says it has begun initial production of a 120 × 120 mm chip package in the nine-reticle class, a format designed to fit multiple processors and stacks of high-bandwidth memory into a single assembly. Intel was kind enough to to provide a packaging update. The company said it was the on",
+     "source": "SemiWiki",
+     "zh": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package"
+    },
+    {
+     "title": "The Future of Transistor Wires Is the Topological Conductor",
+     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+     "pubDate": "Fri, 04 Dec 2026 18:00:01 +0000",
+     "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Future of Transistor Wires Is the Topological Conductor"
     }
    ]
   },
@@ -505,6 +505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#14b8a6",
    "total": 5,
    "items": [
+    {
+     "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027",
+     "link": "https://roboticsandautomationnews.com/2026/12/08/beyond-the-humanoid-hype-five-ways-physical-ai-will-reshape-the-factory-floor-in-2027/108312/",
+     "pubDate": "Tue, 08 Dec 2026 20:56:55 +0000",
+     "summary": "By Will Healy III, director of product and industry marketing, Teradyne Robotics Manufacturers enter 2027 with demanding production goals but also more advanced technology choices than ever before. The practical question for these leaders is where and how these technologies can deliver real value he",
+     "source": "Robotics & Automation",
+     "zh": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027"
+    },
     {
      "title": "THG Fulfil ships 7.3 million units during peak week with fleet of 738 warehouse robots",
      "link": "https://roboticsandautomationnews.com/2026/12/08/thg-fulfil-ships-7-3-million-units-during-peak-week-with-fleet-of-738-warehouse-robots/108308/",
@@ -552,14 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "Operations leaders who run many sites, whether plants, warehouses, stores or service locations, spend a large part of every week assembling answers. Which sites are falling behind? What’s driving it? What should each manager do first? The data usually exists. Turning it into a clear next step is wha",
      "source": "Robotics & Automation",
      "zh": "AI in Operations Management: What an AI Analyst Can and Can’t Do for Multi-Site Teams"
-    },
-    {
-     "title": "Hai Robotics doubles contracted HaiClimber robots to more than 20,000",
-     "link": "https://roboticsandautomationnews.com/2026/12/08/hai-robotics-doubles-contracted-haiclimber-robots-to-more-than-20000/108290/",
-     "pubDate": "Tue, 08 Dec 2026 17:31:54 +0000",
-     "summary": "Hai Robotics has secured contracts for more than 20,000 HaiClimber warehouse robots worldwide, doubling its August 2026 milestone in just months.",
-     "source": "Robotics & Automation",
-     "zh": "Hai Robotics doubles contracted HaiClimber robots to more than 20,000"
     },
     {
      "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
@@ -914,6 +914,14 @@ window.INDUSTRY_DATA = {
      "zh": "JA launches European sales of 25.5% efficient back-contact modules"
     },
     {
+     "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+     "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
+     "pubDate": "Tue, 08 Dec 2026 12:34:46 -0500",
+     "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
+     "source": "Utility Dive",
+     "zh": "Carbon capture not financially viable without strict regulation, stakeholders say"
+    },
+    {
      "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
      "pubDate": "Tue, 08 Dec 2026 11:30:00 -0600",
@@ -946,12 +954,20 @@ window.INDUSTRY_DATA = {
      "zh": "Commercial Rooftop Solar Survives OBBB, Readies Self For Fresh Burst Of Activity"
     },
     {
-     "title": "Enhanced geothermal: too risky to finance, too important not to",
+     "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
+     "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
+     "pubDate": "Tue, 08 Dec 2026 11:42:00 -0500",
+     "summary": "The EV fast-charging network, created as part of Volkswagen&rsquo;s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
+     "source": "Utility Dive",
+     "zh": "Electrify America confirms life beyond VW’s 10-year funding commitment"
+    },
+    {
+     "title": "Enhanced geothermal is too risky to finance, but too important not to",
      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
      "pubDate": "Tue, 08 Dec 2026 10:59:59 -0500",
-     "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
+     "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
      "source": "Utility Dive",
-     "zh": "Enhanced geothermal: too risky to finance, too important not to"
+     "zh": "Enhanced geothermal is too risky to finance, but too important not to"
     },
     {
      "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
@@ -981,7 +997,7 @@ window.INDUSTRY_DATA = {
      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
      "link": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
      "pubDate": "Tue, 08 Dec 2026 09:38:58 -0500",
-     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep seven power plants from retiring as scheduled.",
+     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep power plants from retiring as scheduled.",
      "source": "Utility Dive",
      "zh": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision"
     },
@@ -1072,22 +1088,6 @@ window.INDUSTRY_DATA = {
      "summary": "December PV prices show polysilicon sellers holding to quotes with few transactions, while wafer and cell prices slide amid fierce price competition for modules.",
      "source": "PV Tech",
      "zh": "China’s PV prices remain stuck despite industry’s rebalancing efforts"
-    },
-    {
-     "title": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’",
-     "link": "https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/",
-     "pubDate": "Tue, 08 Dec 2026 10:14:35 +0000",
-     "summary": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
-     "source": "Energy Storage News",
-     "zh": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’"
-    },
-    {
-     "title": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity",
-     "link": "https://www.energy-storage.news/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity/",
-     "pubDate": "Tue, 08 Dec 2026 10:07:11 +0000",
-     "summary": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
-     "source": "Energy Storage News",
-     "zh": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity"
     }
    ]
   },
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "MDA Space Canadarm3 Tech Repurposed For Moon Base",
+     "link": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/",
+     "pubDate": "Tue, 08 Dec 2026 20:49:28 +0000",
+     "summary": "The robotic arm originally designed by Canada to support Gateway is moving from lunar orbit to the Moon’s surface. The post MDA Space Canadarm3 Tech Repurposed For Moon Base appeared first on Payload .",
+     "source": "Payload",
+     "zh": "MDA Space Canadarm3 Tech Repurposed For Moon Base"
+    },
+    {
      "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
      "link": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
      "pubDate": "Tue, 08 Dec 2026 20:30:00 +0000",
@@ -1506,14 +1514,6 @@ window.INDUSTRY_DATA = {
      "zh": "Ship 43 static fires as Booster 24 heads to Port"
     },
     {
-     "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
-     "link": "https://payloadspace.com/vardas-prescription-for-growth-from-ceo-will-bruey/",
-     "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
-     "summary": "“If we are crystallizing commercial drugs…with the platform to do this three times in 30 days, the cat's out of the bag that this thing is going to take off.” The post Varda’s Prescription for Growth, From CEO Will Bruey appeared first on Payload .",
-     "source": "Payload",
-     "zh": "Varda’s Prescription for Growth, From CEO Will Bruey"
-    },
-    {
      "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
      "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
      "pubDate": "Fri, 04 Dec 2026 01:38:38 +0000",
@@ -1545,6 +1545,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+     "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+     "pubDate": "Tue, 08 Dec 2026 15:55:48 -0500",
+     "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+     "source": "BleepingComputer",
+     "zh": "ExtendThemes supply chain attack creates rogue WordPress admins"
+    },
     {
      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
@@ -1600,14 +1608,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
      "source": "Dark Reading",
      "zh": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond"
-    },
-    {
-     "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-     "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-     "pubDate": "Tue, 08 Dec 2026 11:41:24 -0500",
-     "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-     "source": "BleepingComputer",
-     "zh": "Nestlé investigates cyberattack claimed by two hacking groups"
     },
     {
      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
@@ -1754,12 +1754,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z (Russell Brandom/TechCrunch)",
+     "link": "https://www.techmeme.com/261208/p47#a261208p47",
+     "pubDate": "Tue, 08 Dec 2026 15:50:02 -0500",
+     "summary": "Russell Brandom / TechCrunch : Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z &nbsp; &mdash;&nbsp; How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a ",
+     "source": "Techmeme",
+     "zh": "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z (Russell Brandom/TechCrunch)"
+    },
+    {
+     "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
+     "link": "https://www.slcyber.io/research/nemesiis",
+     "pubDate": "Tue, 08 Dec 2026 20:40:56 +0000",
+     "summary": "Article URL: https://www.slcyber.io/research/nemesiis Comments URL: https://news.ycombinator.com/item?id=50814270 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET"
+    },
+    {
+     "title": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey",
+     "link": "https://iis2bleed.com/",
+     "pubDate": "Tue, 08 Dec 2026 20:40:13 +0000",
+     "summary": "Article URL: https://iis2bleed.com/ Comments URL: https://news.ycombinator.com/item?id=50814259 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey"
+    },
+    {
      "title": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June (Mark Gurman/Bloomberg)",
      "link": "https://www.techmeme.com/261208/p46#a261208p46",
      "pubDate": "Tue, 08 Dec 2026 15:40:01 -0500",
      "summary": "Mark Gurman / Bloomberg : Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June &nbsp; &mdash;&nbsp; Apple Inc. is pushing to introduce a robotic version of its new HomeView device next year, lo",
      "source": "Techmeme",
      "zh": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June (Mark Gurman/Bloomberg)"
+    },
+    {
+     "title": "What are OnlyFans creators really selling?",
+     "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+     "pubDate": "Tue, 08 Dec 2026 20:38:55 +0000",
+     "summary": "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 6 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "What are OnlyFans creators really selling?"
     },
     {
      "title": "US government loosens block on wind power approvals",
@@ -1837,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Vega",
      "link": "https://www.nianticspatial.com/blog/vega",
      "pubDate": "Tue, 08 Dec 2026 19:19:10 +0000",
-     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 65 # Comments: 11",
+     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 77 # Comments: 15",
      "source": "Hacker News",
      "zh": "Vega"
     },
@@ -1850,18 +1882,10 @@ window.INDUSTRY_DATA = {
      "zh": "The Department of Labor finalizes a rule allowing crypto to be added among other new alternative investments to existing employer-provided 401(k) options (Jesse Hamilton/CoinDesk)"
     },
     {
-     "title": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)",
-     "link": "https://www.techmeme.com/261208/p41#a261208p41",
-     "pubDate": "Tue, 08 Dec 2026 14:10:01 -0500",
-     "summary": "OpenRouter : State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% &nbsp; &mdash;&nbsp; What 3.1 quadrillion tokens say about how the world used AI this year.&nbsp; &mdash;&nbsp; View as deckCopy",
-     "source": "Techmeme",
-     "zh": "State of AI in 2026: token use grew 25x to 3.1 quadrillion; agents accounted for 79% of tokens in Nov., vs. 19% in Dec. 2025, as average token prices fell 84% (OpenRouter)"
-    },
-    {
      "title": "A.I. may threaten vital tool for digital security, NSA fears",
      "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
      "pubDate": "Tue, 08 Dec 2026 18:55:56 +0000",
-     "summary": "https://archive.ph/aWuLs Comments URL: https://news.ycombinator.com/item?id=50812735 Points: 19 # Comments: 21",
+     "summary": "https://archive.ph/aWuLs Comments URL: https://news.ycombinator.com/item?id=50812735 Points: 21 # Comments: 28",
      "source": "Hacker News",
      "zh": "A.I. may threaten vital tool for digital security, NSA fears"
     },
@@ -1877,33 +1901,9 @@ window.INDUSTRY_DATA = {
      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
      "pubDate": "Tue, 08 Dec 2026 17:50:55 +0000",
-     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 86 # Comments: 53",
+     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 94 # Comments: 55",
      "source": "Hacker News",
      "zh": "Copilot Fusion: #1 among coding agents, at one-third the cost"
-    },
-    {
-     "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-     "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-     "pubDate": "Tue, 08 Dec 2026 17:19:39 +0000",
-     "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 31 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
-    },
-    {
-     "title": "Frank Miller, Comic Book Titan, Dies at 69",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-     "pubDate": "Tue, 08 Dec 2026 17:15:28 +0000",
-     "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 137 # Comments: 44",
-     "source": "Hacker News",
-     "zh": "Frank Miller, Comic Book Titan, Dies at 69"
-    },
-    {
-     "title": "Nano Banana 3",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-     "pubDate": "Tue, 08 Dec 2026 17:03:55 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 574 # Comments: 290",
-     "source": "Hacker News",
-     "zh": "Nano Banana 3"
     },
     {
      "title": "欧盟汽车新政瞄准中国，击中日本",
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google Meet’s automatic note-taker now supports 25 languages",
+     "link": "https://www.androidauthority.com/google-meet-take-notes-for-me-languages-3744139/",
+     "pubDate": "Tue, 08 Dec 2026 20:54:05 +0000",
+     "summary": "Meet expands ‘Take notes for me’ to Arabic, Chinese, Dutch, and more languages.",
+     "source": "Android Authority",
+     "zh": "Google Meet’s automatic note-taker now supports 25 languages"
+    },
     {
      "title": "Batman Arkham Shadow’s developer returns, plus 20 more announcements from the VR Games Showcase",
      "link": "https://9to5google.com/2026/12/08/batman-arkham-shadows-developer-returns-plus-20-more-announcements-from-the-vr-games-showcase/",
@@ -2232,14 +2240,6 @@ window.INDUSTRY_DATA = {
      "summary": "It also includes new stats, like your top time of day for listening.",
      "source": "Android Authority",
      "zh": "Audible’s Story of Your Year recap is back with video messages from authors and narrators"
-    },
-    {
-     "title": "The vivo X500s could have a bigger battery than the X500 Pro Max",
-     "link": "https://www.gsmarena.com/the_vivo_x500s_could_have_a_bigger_battery_than_the_x500_pro_max-news-75816.php",
-     "pubDate": "Tue, 08 Dec 2026 18:41:02 +0100",
-     "summary": "Digital Chat Station has been posting specs for the vivo X500s for about a month and the leakster now has some additional details. However, the latest post also casts some doubt about the future of the phone. The “s” phone will have a flat 6.85” display with 2K resolution, a fast 144Hz LTPO panel. I",
-     "source": "GSMArena",
-     "zh": "The vivo X500s could have a bigger battery than the X500 Pro Max"
     }
    ]
   },
@@ -2250,12 +2250,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Emerson, Eaton downgraded to neutral at Wolfe in valuation calls",
+     "link": "https://seekingalpha.com/news/4680491-emerson-eaton-downgraded-to-neutral-at-wolfe-in-valuation-calls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 15:53:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Emerson, Eaton downgraded to neutral at Wolfe in valuation calls"
+    },
+    {
+     "title": "国际油价8日微涨",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950468578.html",
+     "pubDate": "Wed, 09 Dec 2026 04:45:03 +0800",
+     "summary": "截至当天收盘，纽约商品交易所1月交货的轻质原油 期货 价格上涨70美分，收于每桶82.29美元，涨幅为0.86%；2月交货的伦敦布伦特原油 期货 价格上涨86美分，收于每桶90.75美元，涨幅为0.96%。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "国际油价8日微涨"
+    },
+    {
      "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
      "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
      "pubDate": "Tue, 08 Dec 2026 20:40:00 GMT",
      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
      "source": "MarketWatch",
      "zh": "How to stop money anxiety from ruining your holidays — without ignoring your finances"
+    },
+    {
+     "title": "工信部部署建设超高速骨干网络 推进卫星互联网与地面网络等深度融合",
+     "link": "https://finance.eastmoney.com/news/1352,202612093950466875.html",
+     "pubDate": "Wed, 09 Dec 2026 04:39:28 +0800",
+     "summary": "记者获悉，12月8日工业和信息化部召开新一代 通信 网建设推进会，部署落实《新一代 通信 网建设实施方案》（下称《实施方案》）重点工作。其中提出，要加快建设全球领先的信息基础设施体系，部署建设 超高速骨干网络 ，推进 卫星互联网 与地面网络等深度融合 ，构建海陆空协同的国际 通信 网络，体系化推进6G技术研发、标准制定、产业发展和应用培育，完善新一代通信网技术产业生态。 近日，经国务院同意，工业和信息化部联合国家网信办、国家发展改革委印发《实施方案》，提出 到2030年，建成覆盖完善、性能领先的新一代通信网 。适时开展6G网络建设，5G-A、万兆光网实现重点区域部署应用，基础网络发展水平持续领",
+     "source": "东方财富股票",
+     "zh": "工信部部署建设超高速骨干网络 推进卫星互联网与地面网络等深度融合"
+    },
+    {
+     "title": "重庆奉节：技术服务进果园 脐橙产业提质效",
+     "link": "https://finance.eastmoney.com/news/1355,202612093950466545.html",
+     "pubDate": "Wed, 09 Dec 2026 04:39:22 +0800",
+     "summary": "随着2026奉节脐橙全球订货会近日在重庆举行，今年奉节脐橙正式上市。在重庆市奉节县的一处果园里，奉节县脐橙产业发展中心专家工作室负责人丁永向正为果农讲解采摘脐橙的技术要领。 “采摘脐橙讲究‘一果两剪’。”丁永向边讲边动手示范。他第一剪剪断果枝，让果实从树上轻轻脱离，第二剪再仔细修平残留的果梗。随后，他拿起脐橙，将带有果梗的一侧在脸上蹭了蹭，说道：“像这样，果梗不扎脸，采下来的果子就算合格了。这样采摘，既能避免果实受损，又有利于果树健康生长。” 不仅是脐橙采摘，类似的专业技术指导贯穿奉节脐橙种植全过程。丁永向介绍，奉节脐橙中心产区种植面积达 38.65万亩 ，年产量 59.8万吨 ， 综合 产值",
+     "source": "东方财富股票",
+     "zh": "重庆奉节：技术服务进果园 脐橙产业提质效"
+    },
+    {
+     "title": "海南省卫健委主任李文秀：加快构建“医在乐城、养在全域”联动发展格局",
+     "link": "https://finance.eastmoney.com/news/1355,202612093950466637.html",
+     "pubDate": "Wed, 09 Dec 2026 04:39:16 +0800",
+     "summary": "12月3日，在海南博鳌举行的2026新华健康产业高质量发展大会上，海南省卫生健康委员会党委书记、主任李文秀在致辞中分享了海南在构建整合型医疗卫生服务体系、推动健康产业高质量发展方面的实践与思考。他表示，海南将加快构建 “医在乐城、养在全域” 的联动发展格局，让前沿医疗技术更快惠及国内外患者。 李文秀表示，“十五五”时期是实现到2035年建成健康中国目标的关键时期，要扬优势、固基础、补短板、强弱项，推动卫生与健康事业高质量发展，确保健康中国建设取得决定性进展。 “健康不仅仅是卫生健康部门的事，更是全社会的共同责任。”李文秀介绍说，研究表明，影响人群健康的因素中，超七成来自生活方式与社会环境。为此",
+     "source": "东方财富股票",
+     "zh": "海南省卫健委主任李文秀：加快构建“医在乐城、养在全域”联动发展格局"
+    },
+    {
+     "title": "青海春天董事长张雪峰：双激活赋能 听花探索酒饮健康化",
+     "link": "https://finance.eastmoney.com/news/11219,202612093950466218.html",
+     "pubDate": "Wed, 09 Dec 2026 04:39:16 +0800",
+     "summary": "12月3日，2026新华健康产业高质量发展大会在海南博鳌举行。 青海春天 药用资源科技股份有限公司董事长、听花酒首席科学家张雪峰在会上作题为《以人为本，让酒体与人体友好》的发言时表示，一直以来，“饮酒伤身”都是全球酒业要共同面对的命题，酒业想要赢得下一个十年，必须把“酒体与人体友好”摆在台前探讨。听花不是药品，也不以治疗为目的。近些年来，依托“定向成分编辑”和“双激活”技术路径，让酒体和人体更友好，降低酒精带来的伤害，这是整个听花技术创新的出发点，也是落脚点，也就是追求“好喝与健康化”。 今年以来，《酿酒产业提质升级指导意见（2026—2030年）》《关于推动历史经典产业高质量发展的意见》等政",
+     "source": "东方财富股票",
+     "zh": "青海春天董事长张雪峰：双激活赋能 听花探索酒饮健康化"
+    },
+    {
+     "title": "李国梁：推动“健康+”融合 打造国际医疗旅游优选目的地",
+     "link": "https://finance.eastmoney.com/news/1355,202612093950466416.html",
+     "pubDate": "Wed, 09 Dec 2026 04:39:13 +0800",
+     "summary": "全岛封关运作近一年， 海南自贸 港如何为健康产业注入新动能？12月4日，在海南博鳌举行的2026新华健康产业高质量发展大会上，海南省政协副主席、党组副书记李国梁在致辞中表示，海南将持续用好自贸港政策，整合全省资源，以高水平开放赋能健康产业高质量发展，携手各方共建高水平国际健康岛。 李国梁介绍，全岛封关运作近一年来， 海南自贸 港总体运行平稳有序，实现了物畅其流、人享其行、流量集聚的良好开局。在医疗健康方面，海南紧扣自贸港战略定位，坚定实施健康优先发展战略，以“建设高水平国际健康岛”为核心目标，全力打造健康中国建设海南样板。 博鳌乐城国际医疗旅游先行区是全国唯一的“医疗特区”。据介绍，近年来，先",
+     "source": "东方财富股票",
+     "zh": "李国梁：推动“健康+”融合 打造国际医疗旅游优选目的地"
     },
     {
      "title": "Nexstar gains after activist Anson discloses stake, pushes for deals",
@@ -2312,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SailPoint outlines Q4 revenue of $353M while raising FY 2027 ARR guidance to $1.39B"
-    },
-    {
-     "title": "Sunbelt raises fiscal 2027 outlook with 10.5%-12.5% revenue growth and $5.15B-$5.27B adjusted EBITDA",
-     "link": "https://seekingalpha.com/news/4680485-sunbelt-raises-fiscal-2027-outlook-with-10_5-percentminus-12_5-percent-revenue-growth-and?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 14:56:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Sunbelt raises fiscal 2027 outlook with 10.5%-12.5% revenue growth and $5.15B-$5.27B adjusted EBITDA"
     },
     {
      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
@@ -2440,54 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "Statement comes amid growing concerns over robustness of the technology that underpins cyber security",
      "source": "Financial Times",
      "zh": "NSA says foreign actors are ‘actively targeting’ leading US AI companies"
-    },
-    {
-     "title": "能源产融协同发力推动绿色低碳转型",
-     "link": "http://www.eeo.com.cn/2026/1209/1118219.shtml",
-     "pubDate": "Wed, 09 Dec 2026 02:26:35 +0800",
-     "summary": "12月7日，中共中央政治局召开会议，分析研究2027年经济工作，明确提出“扎实推进经济社会绿色低碳转型”。记者注意到，今年以来，我国能源结构持续优化、产业绿色升级提速、金融支持力度也在加大，转型成效正在多个领域显现。 从能源结构看，我国已建成全球最大、发展最快的可再生能源体系。国家能源局新能源和可再生能源司副司长潘慧敏12月2日在2026新能源发展大会上介绍，截至今年10月底，全国可再生能源装机突破25亿千...",
-     "source": "经济观察网",
-     "zh": "能源产融协同发力推动绿色低碳转型"
-    },
-    {
-     "title": "八部门联合发文完善企业出海服务工作",
-     "link": "http://www.eeo.com.cn/2026/1209/1118218.shtml",
-     "pubDate": "Wed, 09 Dec 2026 02:26:33 +0800",
-     "summary": "据商务部12月8日消息，近日，商务部、外交部、司法部、海关总署、国家税务总局、国家市场监督管理总局、国家知识产权局、中国贸促会等八部门联合印发《关于推进企业出海服务“高效办成一件事”的通知》（以下简称《通知》），旨在通过跨部门沟通及协作联动，不断提升企业出海服务的标准化、规范化、便利化水平。 《通知》坚持问题和目标导向，从优化具体事项办理流程和推动关联事项办理集成等方面作出系统性安排，提出6项...",
-     "source": "经济观察网",
-     "zh": "八部门联合发文完善企业出海服务工作"
-    },
-    {
-     "title": "消费与投资良性互动畅通国内大循环",
-     "link": "http://www.eeo.com.cn/2026/1209/1118217.shtml",
-     "pubDate": "Wed, 09 Dec 2026 02:26:31 +0800",
-     "summary": "■刘钊 12月7日，中共中央政治局召开会议，分析研究2027年经济工作。会议强调，把实施扩大内需战略和就业优先战略摆在突出位置。 内需是拉动经济增长的重要引擎，稳就业是民生保障的根基。统筹扩大内需和稳定就业，体现了对经济发展和民生改善的系统考量。企业有订单、有销路，扩大生产和增加用工才有依托。居民就业稳定、对收入有预期，安排消费也更有底气。 依托超大规模市场优势，我国内需循环链条持续畅...",
-     "source": "经济观察网",
-     "zh": "消费与投资良性互动畅通国内大循环"
-    },
-    {
-     "title": "小贷行业优胜劣汰提速",
-     "link": "http://www.eeo.com.cn/2026/1209/1118216.shtml",
-     "pubDate": "Wed, 09 Dec 2026 02:26:28 +0800",
-     "summary": "12月7日，青海省地方金融管理局发布《关于撤销14家小额贷款公司业务资质的公告》，西宁金行小额贷款有限公司、西宁恒丰科技小额贷款有限公司、西宁金田小额贷款有限公司、西宁青融小额贷款有限公司等14家机构在列。公告明确，自发布之日起，名单所列机构不再具备小额贷款业务资质，不得继续或变相从事相关业务，原设立批复文件同时废止。这是年末地方金融组织风险出清的又一案例，也印证小贷行业“减量提质”主线持续深化。 ...",
-     "source": "经济观察网",
-     "zh": "小贷行业优胜劣汰提速"
-    },
-    {
-     "title": "16个部门印发通知开展服务业发展促就业行动",
-     "link": "http://www.eeo.com.cn/2026/1209/1118215.shtml",
-     "pubDate": "Wed, 09 Dec 2026 02:26:23 +0800",
-     "summary": "《证券日报》记者12月8日获悉，人力资源社会保障部等16个部门近日印发《关于开展服务业发展促就业行动的通知》（以下简称《通知》），坚持发展产业和促进就业同向发力，多措并举推动服务业就业质的有效提升和量的合理增长。 南开大学金融学教授田利辉对《证券日报》记者表示，发展服务业的意义在于它是连接产业升级与就业扩容的枢纽。“服务业一头连着产业、一头连着民生，这个枢纽作用是沿着两条链条展开的。” 国...",
-     "source": "经济观察网",
-     "zh": "16个部门印发通知开展服务业发展促就业行动"
-    },
-    {
-     "title": "期货市场保险资金开户规模稳步扩大",
-     "link": "http://www.eeo.com.cn/2026/1209/1118214.shtml",
-     "pubDate": "Wed, 09 Dec 2026 02:26:19 +0800",
-     "summary": "12月7日，中国期货市场监控中心发布的数据显示，截至2026年11月末，全市场有效客户总数达316万户，较2025年末增长约14%。 受访业内人士向《证券日报》记者表示，今年以来，期货市场有效客户数量增长较快，主要得益于期货市场工具供给增加、品种功能发挥良好和客户的风险管理需求提升等多重因素；未来，期货市场还应继续提升服务质效，围绕新质生产力、绿色低碳等领域加快服务供给。 中衍期货投资咨询部研究员李琦向...",
-     "source": "经济观察网",
-     "zh": "期货市场保险资金开户规模稳步扩大"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/8 16:09:59",
+ "generated_at": "2026/12/8 16:18:04",
  "recent_days": 7,
  "industries": [
   {
@@ -297,60 +297,12 @@
      "zh": "明基医疗通过综合医疗保健解决方案瞄准全球增长"
     },
     {
-     "title": "Phasecraft secures six partnerships with ProQure contract winners",
-     "link": "https://www.electronicsweekly.com/news/business/phasecraft-wins-proqure-algorithm-v-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 06:13:45 +0000",
-     "summary": "Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government’s […] The post Phasecraft secures six partnerships with ProQure contract winners appeared first on E",
-     "source": "Electronics Weekly",
-     "zh": "Phasecraft 与 ProQure 合同获奖者建立了六项合作伙伴关系"
-    },
-    {
-     "title": "Compound semis driving Physical AI",
-     "link": "https://www.electronicsweekly.com/news/business/compound-driving-physical-ai-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 06:12:22 +0000",
-     "summary": "Physical AI is driving demand for power compound semiconductors, says Yole, Physical AI needs sensors, processors, memory and power at the edge, where machines meet the physical world. From humanoid […] The post Compound semis driving Physical AI appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "复合半导体驱动物理人工智能"
-    },
-    {
-     "title": "October semi sales up 150% YoY",
-     "link": "https://www.electronicsweekly.com/news/business/october-semi-sales-up-150-yoy-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 06:11:18 +0000",
-     "summary": "October semiconductor sales of $182.7 billion were 5.9% up on September’s $172.6 billion and up 149.9% on the October 2025 total of $73.1 billion, says the SIA. SIA today endorsed […] The post October semi sales up 150% YoY appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "10月半成品销量同比增长150%"
-    },
-    {
-     "title": "2026 UK semiconductor funding up 6x YoY",
-     "link": "https://www.electronicsweekly.com/news/business/uk-semiconductor-funding-up-6x-yoy-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 06:11:13 +0000",
-     "summary": "UK semiconductor funding rose 6.1x to $1.8 billion in 2026, from $298 million in 2025 and up 11.6x from $156 million in 2024, across 25 rounds, up 14% from 22.m, […] The post 2026 UK semiconductor funding up 6x YoY appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "2026 年英国半导体融资额同比增长 6 倍"
-    },
-    {
-     "title": "Q3 NAND revenue up 25% QoQ to $86bn",
-     "link": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 06:08:07 +0000",
-     "summary": "Q3 NAND revenue for the top five producers grew 25.2% QoQ to top $86.25 billion, according to TrendForce. Evolving AI inference architectures and the widespread adoption of agentic AI applications […] The post Q3 NAND revenue up 25% QoQ to $86bn appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "第三季度 NAND 收入环比增长 25% 至 860 亿美元"
-    },
-    {
      "title": "Samsung clears regulatory milestone for MD310 CXL memory ahead of 2027 sampling",
      "link": "https://www.digitimes.com/news/a20261208PD206/samsung-cxl-2027-dram-2026.html",
      "pubDate": "Tue, 8 Dec 2026 05:50:00 GMT",
      "summary": "Samsung Electronics completed South Korea's radio-wave conformity registration for its MD310 Compute Express Link (CXL) memory module on November 26, 2026, moving the product closer to commercialization as it prepares to provide customer samples in early 2027. The company is completing the required ",
      "source": "DIGITIMES",
      "zh": "三星在 2027 年采样之前突破了 MD310 CXL 内存的监管里程碑"
-    },
-    {
-     "title": "Diodes from Thomson-Houston",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/memory-lane/diodes-from-thomson-houston-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 01:01:07 +0000",
-     "summary": "65 years ago this ad appeared in Electronics Weekly’s issue of May 3rd 1961: The post Diodes from Thomson-Houston appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Thomson-Houston 的二极管"
     },
     {
      "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
@@ -495,6 +447,54 @@
      "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
      "source": "IEEE Spectrum 半导体",
      "zh": "晶体管线的未来是拓扑导体"
+    },
+    {
+     "title": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishi-electric-041226.shtml",
+     "pubDate": "Fri, 4 Dec 2026 13:33:33 GMT",
+     "summary": "Tokyo-based Mitsubishi Electric Corp has started shipping samples of two new high-frequency devices for use in airborne, maritime, ground-based and weather observation radar systems: the S-band 200W internally matched field-effect transistor (IMFET) gallium nitride (GaN) amplifier and the L/S-band 2",
+     "source": "Semiconductor Today",
+     "zh": "三菱电机发货 S 波段 200W 和 L/S 波段 20W GaN 放大器样品"
+    },
+    {
+     "title": "Marktech and Optrans launch Gen 3 2.6µm InGaAs photodiodes with lower dark current and improved spectral response",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/marktech-041226.shtml",
+     "pubDate": "Fri, 4 Dec 2026 10:23:14 GMT",
+     "summary": "Marktech Optoelectronics Inc of Latham, NY, USA and its device manufacturing partner Optrans America Corp have introduced their next-generation (Gen 3) indium gallium arsenide (InGaAs) PIN photodiodes with an extended wavelength cutoff of 2.6µm for spectroscopy, biosensing, and short-wave infrared (",
+     "source": "Semiconductor Today",
+     "zh": "Marktech 和 Optrans 推出第三代 2.6μm InGaAs 光电二极管，具有更低的暗电流和改进的光谱响应"
+    },
+    {
+     "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+     "link": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+     "pubDate": "Fri, 04 Dec 2026 08:01:51 +0000",
+     "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "验证 UCIe.mem：基于 Chiplet 的计算和内存系统的可扩展框架"
+    },
+    {
+     "title": "Chip Industry Week In Review",
+     "link": "https://semiengineering.com/chip-industry-week-in-review-166/",
+     "pubDate": "Fri, 04 Dec 2026 08:01:46 +0000",
+     "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip ",
+     "source": "Semiconductor Engineering",
+     "zh": "芯片行业周回顾"
+    },
+    {
+     "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+     "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+     "pubDate": "Thu, 03 Dec 2026 08:06:29 +0000",
+     "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "为人工智能定义的车辆设计汽车 SoC"
+    },
+    {
+     "title": "Securing Ethernet All The Way To The Automotive Edge",
+     "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+     "pubDate": "Thu, 03 Dec 2026 08:05:01 +0000",
+     "summary": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing Ethernet All The Way To The Automotive Edge appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "保护以太网直至汽车边缘"
     }
    ]
   },
@@ -1020,7 +1020,7 @@
      "title": "Texas has a plan to commercialize advanced nuclear",
      "link": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/",
      "pubDate": "Mon, 07 Dec 2026 11:15:05 -0500",
-     "summary": "The Texas Advanced Nuclear Energy Office has $350M in grant funding for advanced nuclear developers, and received 78 applications requesting a total of $1.66 billion, it said.",
+     "summary": "The Texas Advanced Nuclear Energy Office received applications requesting a total of $1.66 billion for advanced nuclear development, it said &mdash; far beyond its initial $350 million grant funding.",
      "source": "Utility Dive",
      "zh": "德克萨斯州计划将先进核能商业化"
     },
@@ -1313,6 +1313,14 @@
      "zh": "如何在线观看《克拉拉与太阳》——从任何地方观看石黑一雄的改编作品"
     },
     {
+     "title": "NASA’s Roman Space Telescope First Images Revealed",
+     "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+     "pubDate": "Mon, 07 Dec 2026 23:12:16 +0000",
+     "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed",
+     "source": "NASA",
+     "zh": "美国宇航局罗马太空望远镜首张图像揭晓"
+    },
+    {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
      "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
      "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
@@ -1335,6 +1343,46 @@
      "summary": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
      "source": "Space.com",
      "zh": "美国宇航局公布了南希·格雷斯·罗马太空望远镜拍摄的第一张令人惊叹的图像，揭示了“宇宙到底有多么美丽”"
+    },
+    {
+     "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+     "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+     "pubDate": "Mon, 07 Dec 2026 20:37:09 +0000",
+     "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Ge",
+     "source": "NASA",
+     "zh": "美国宇航局发布南希·格雷斯·罗马太空望远镜的第一张图像"
+    },
+    {
+     "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+     "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+     "pubDate": "Mon, 07 Dec 2026 20:36:30 +0000",
+     "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+     "source": "NASA",
+     "zh": "美国宇航局的猎户座星云罗马图像展示了广泛的恒星诞生"
+    },
+    {
+     "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+     "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+     "pubDate": "Mon, 07 Dec 2026 20:36:13 +0000",
+     "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+     "source": "NASA",
+     "zh": "美国宇航局的罗马揭示了银河系之心，怪物黑洞的故乡"
+    },
+    {
+     "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+     "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+     "pubDate": "Mon, 07 Dec 2026 20:34:40 +0000",
+     "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+     "source": "NASA",
+     "zh": "美国宇航局的罗马揭示了撒在遥远星系团中的宇宙五彩纸屑"
+    },
+    {
+     "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+     "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+     "pubDate": "Mon, 07 Dec 2026 20:32:40 +0000",
+     "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+     "source": "NASA",
+     "zh": "在一张新图像中，美国宇航局的罗马捕捉到了流动的星系"
     },
     {
      "title": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
@@ -1479,54 +1527,6 @@
      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy app",
      "source": "SpaceNews",
      "zh": "Terran Orbital 在意大利使用新的 S 和 X 波段天线扩展地面网络"
-    },
-    {
-     "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-     "link": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
-     "pubDate": "Wed, 02 Dec 2026 22:06:02 +0000",
-     "summary": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between… The post Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Expedition 75 完成 iROSA 动力升级，监督货运车辆到达"
-    },
-    {
-     "title": "Latitude advances Zephyr second stage from factory to test stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-     "pubDate": "Wed, 02 Dec 2026 21:48:23 +0000",
-     "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Latitude 将 Zephyr 第二阶段从工厂推进到测试台"
-    },
-    {
-     "title": "Basalt Space: Why we’re here.",
-     "link": "https://spacenews.com/basalt-space-why-were-here/",
-     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
-     "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "玄武岩空间：我们为什么在这里。"
-    },
-    {
-     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
-     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
-     "source": "SpaceNews",
-     "zh": "Tyvak International 继在轨成功进行 5G 演示后完成 LIDE 任务"
-    },
-    {
-     "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-     "link": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
-     "pubDate": "Tue, 01 Dec 2026 15:47:48 +0000",
-     "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets.",
-     "source": "Spaceflight Now",
-     "zh": "德国伊萨尔航空航天公司宣布可重复使用重型火箭的计划"
-    },
-    {
-     "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-     "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-     "pubDate": "Tue, 01 Dec 2026 15:45:53 +0000",
-     "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […] The post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeare",
-     "source": "SpaceNews",
-     "zh": "买家在手机上看到的内容：对航天工业参展商和会员列表中 2,593 家公司网站的研究"
     }
    ]
   },
@@ -1745,6 +1745,86 @@
    "total": 18,
    "items": [
     {
+     "title": "QQ 音乐简洁版登陆苹果 App Store：绿钻权益互通，主打极简操作等",
+     "link": "https://www.ithome.com/1/038/703.htm",
+     "pubDate": "Tue, 08 Dec 2026 08:17:21 GMT",
+     "summary": "IT之家 12 月 8 日消息，去年 8 月，QQ 音乐简洁版官宣回归，并通过「波点音乐」 App 提供服务。今年 11 月， QQ 音乐简洁版脱离波点音乐重新独立上线 ，更新日志显示为“迈出了小小的一步”。 IT之家注意到，QQ 音乐简洁版现已登陆苹果 App Store，适配 iPhone 和 iPad 设备，Slogan 为“让听歌更简单”。 App 详情页显示，新版 App 回归了 QQ 音乐的设计语言，支持横屏播放，主打极简操作等特性。IT之家实测， 苹果端的 QQ 音乐简洁版也支持使用原账号的绿钻会员权益 （此前波点音乐并不继承 QQ 音乐会员）。",
+     "source": "IT之家",
+     "zh": "QQ 音乐简洁版登陆苹果 App Store：绿钻权益互通，主打极简操作等"
+    },
+    {
+     "title": "今年AI行业投资的钱都去哪儿了",
+     "link": "https://www.huxiu.com/article/4911823.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 16:13:59 +0800",
+     "summary": "本文来自： 橘AI ，题图来自：AI生成 昨天群里大家聊到说，今年 AI 赛道体感上挺冷清的，国内好像没啥大融资。 其实今年冒出来三个新晋独角兽，都偏 neolab 路线，钱融得一点不少，只是在大众 AI 圈子里相对低调，今天刚好可以科普一下。 这三个新晋独角兽都很有意思： 名气最大的是林俊旸的语用科技。3 月从辉煌的 Qwen 离职之后，8 月零产品零收入就融到 2.2 亿美元、估值 20 亿，11 月直接跳到 50 亿美元，是三个独角兽里估值最高的了。他们具体做的事情大家还不太清楚，因为至今还没发产品，只说是个数字加物理世界 Agent。 融资最多的是代季峰的 Naive AI。这是清华副",
+     "source": "虎嗅",
+     "zh": "今年AI行业投资的钱都去哪儿了"
+    },
+    {
+     "title": "雀巢调查潜在网络安全事件，消息称勒索软件组织对其勒索 8000 万美元",
+     "link": "https://www.ithome.com/1/038/702.htm",
+     "pubDate": "Tue, 08 Dec 2026 08:13:57 GMT",
+     "summary": "IT之家 12 月 8 日消息，据路透社当地时间昨日报道， 食品巨头 Nestlé（雀巢）正就一起潜在的网络安全事件进行调查 。该企业的运营暂未受到影响，调查结论暂未得出。 早些时候报道这件事情的法国媒体 Cyberattaque.org 表示， 勒索软件组织 Emperador 宣称其获取了数十万份雀巢内部文件 ，索要价值 8,000 万美元 （IT之家注：现汇率约合 5.34 亿元人民币） 的加密货币。 Cyberattaque.org 获取的数据样本包括姓名、电子邮件地址、微软账户唯一标识符、电话号码、邮件地址、所在地，此外还有身份识别照片、电子支付日志等内容。 参考 https://w",
+     "source": "IT之家",
+     "zh": "雀巢调查潜在网络安全事件，消息称勒索软件组织对其勒索 8000 万美元"
+    },
+    {
+     "title": "车企收钱、用户背锅：智驾，德不配位的尴尬",
+     "link": "https://www.huxiu.com/article/4911741.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 16:13:06 +0800",
+     "summary": "出品｜虎嗅汽车组 作者｜杨杰 题图｜视觉中国 2026年的最后一个月，#多家车企智驾要收费了#冲上热搜。 乍看之下，买断的、订阅的与继续免费的，已然形成一次明显的商业模式分流。 但是，仔细看背后的利益纠纷点，这件事就拧巴了： 软件订阅的利润记在车企报表里，事故的第一责任却仍压在驾驶员肩上。 虎嗅制图 用户替车企承担成本付费买到的智驾，至今是一个需要自己全程盯着、随时准备接管的L2级辅助工具。 究其背后根本，车企收费本身不是问题，能力到没到那个价，责任配没配得上那份钱，用户又凭什么买单，才是大问题。 钱归车企，锅归司机 对于多数用户而言，针对智驾收费真正的分歧就一句话： 付了钱，出事算谁的？ 这",
+     "source": "虎嗅",
+     "zh": "车企收钱、用户背锅：智驾，德不配位的尴尬"
+    },
+    {
+     "title": "《雷曼：传奇再叙》藏彩蛋，暗讽某些游戏公司大量使用 AI",
+     "link": "https://www.ithome.com/1/038/701.htm",
+     "pubDate": "Tue, 08 Dec 2026 08:11:26 GMT",
+     "summary": "IT之家 12 月 8 日消息，据游戏媒体 PC Gamer 今天报道，最近有玩家发现，育碧新作《雷曼：传奇再叙》暗藏一段语音彩蛋， 暗中讽刺某些游戏公司大量使用生成式 AI ，并裁掉开发人员。 IT之家从原报道获悉，要触发这个彩蛋首先要打开游戏的语音朗读功能（仅限英语），然后在暂停菜单中用手柄输入以下按键：→ → ← ← ↑ ↓ ↑ ↑ ↑ → → ← ← ↑ ↓ ↑ ↑ ↑。 输入这组按键组合后，屏幕右下角会出现“Shintaro”一词，或许是在影射《赛博朋克 2077》的高山慎太郎，他曾拒绝使用义体技术。 同时，游戏会播放一段语音：“调试字符串。仅供开发使用。既然你已经听到了这段话，那么",
+     "source": "IT之家",
+     "zh": "《雷曼：传奇再叙》藏彩蛋，暗讽某些游戏公司大量使用 AI"
+    },
+    {
+     "title": "唯一入选《自然》2026年度科学人物的中国人，黄燕萍到底发现了个啥？",
+     "link": "https://www.huxiu.com/article/4911825.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 16:09:12 +0800",
+     "summary": "本文来自微信公众号： 果壳 ，作者：冷杉，编辑：吴欧 今天，《自然》杂志公布年度十大科学人物，十位中有一位中国科学家：中国科学院高能物理研究所研究员黄燕萍，报道给她的称呼是“胶球猎人”。 黄燕萍入选《自然》2026年度十大科学人物丨摄影：Jessica Grace/Nature 这不是一个奖项，也不是排名，它更像是顶级学术期刊的年度科学事件记录：编辑挑出十个人，用他们的故事标记这一年科学走到了哪里。这十个人里，有硬刚AI巨头的数学家，有奔赴刚果（金）抗击埃博拉疫情的流行病学家，有在喜马拉雅山洪后第一时间赶赴现场的冰川学家。 黄燕萍在其中，是因为一个追了近半个世纪的粒子。 屏幕上出现了三个峰 2",
+     "source": "虎嗅",
+     "zh": "唯一入选《自然》2026年度科学人物的中国人，黄燕萍到底发现了个啥？"
+    },
+    {
+     "title": "市场将迎“超级星期三”",
+     "link": "https://www.huxiu.com/article/4911824.html?f=rss",
+     "pubDate": "Tue, 08 Dec 2026 16:09:05 +0800",
+     "summary": "本文来自微信公众号： 财联社 ，作者：潇湘 对于过去两个交易日市值剧烈蒸发、股价累计重挫逾13%的英伟达而言，眼下正陷入一场前所未有的“生死时速”。 据知名海外科技媒体Semafor援引知情人士披露，英伟达财务团队目前仍在加班加点赶制上周五推迟披露的10-Q季报，并预计将于美东时间周三敲定递交。 之所以迫切要卡在这一天，逻辑并不难理解——各公司只能申请一次为期5天的延期来提交季度申报文件，逾期则属于违反美国证券交易委员会(SEC)规定的行为。未能按时完成合规申报的企业，在后续资本筹集及股份回购方面可能面临限制。而对于英伟达而言，这可能将给其9月份宣布的高达1500亿美元的新增回购计划平添阻碍。",
+     "source": "虎嗅",
+     "zh": "市场将迎“超级星期三”"
+    },
+    {
+     "title": "阶跃终端 STEPX Neo 手机官宣支持微信 A2A 能力，支持一句话发消息、打电话",
+     "link": "https://www.ithome.com/1/038/695.htm",
+     "pubDate": "Tue, 08 Dec 2026 08:07:33 GMT",
+     "summary": "IT之家 12 月 8 日消息，阶跃终端今日宣布， 旗下 STEPX Neo 手机正式支持微信 A2A 能力 。 经用户授权并确认后， 个人智能体阶跃 Amoo 可实现一句话向微信联系人发送消息、发起语音或视频通话 ，为 STEPX Neo 智能体手机用户带来更加丰富与便捷的社交沟通体验。 据IT之家此前报道，今年 10 月，阶跃终端首款大模型原生智能体手机 STEPX Neo 先行版 正式发布，搭载骁龙 8 系芯片，采用 16GB+256GB 规格方案，并提供碳黑、硅银两种配色，软硬模三位一体全栈价（包含 STEPX Neo 手机本体、StepAOS+Step Studio、Step 系列模",
+     "source": "IT之家",
+     "zh": "阶跃终端 STEPX Neo 手机官宣支持微信 A2A 能力，支持一句话发消息、打电话"
+    },
+    {
+     "title": "“首款第三方品牌星闪真无线耳机”漫步者 Lolli Spark 耳机上架：支持星闪 / 蓝牙双模连接，379 元",
+     "link": "https://www.ithome.com/1/038/694.htm",
+     "pubDate": "Tue, 08 Dec 2026 08:06:13 GMT",
+     "summary": "IT之家 12 月 8 日消息，漫步者现已在京东上架 Lolli Spark 耳机，该产品支持星闪与蓝牙双模连接，号称是“首款第三方品牌星闪真无线耳机”， 定价为 379 元 。 京东 漫步者 Lolli Spark 星闪真无线降噪蓝牙耳机 379 元 直达链接 该产品提供黑、白、蓝三种配色可选，充电仓整体造型呈圆润鹅卵石状，采用珠光肌理搭配水晶莹辉工艺，耳机为带柄入耳式结构，针对入耳角度进行了优化以贴合耳道，并配备抗菌率达 99.9% 的防耳垢耳帽。 该耳机搭载海思谛听音频芯片，集成 DSP 与双 MCU 三核协同架构，通过 HWA Lossless 认证，在 2.3Mbps 传输带宽下可实",
+     "source": "IT之家",
+     "zh": "“首款第三方品牌星闪真无线耳机”漫步者 Lolli Spark 耳机上架：支持星闪 / 蓝牙双模连接，379 元"
+    },
+    {
+     "title": "全球首艘风帆助力甲醇双燃料汽车滚装船“沪荣”轮在南通交付，首航将装载近 6000 辆车驶往巴西",
+     "link": "https://www.ithome.com/1/038/687.htm",
+     "pubDate": "Tue, 08 Dec 2026 08:02:28 GMT",
+     "summary": "IT之家 12 月 8 日消息，据央视新闻今日报道，全球首艘风帆助力甲醇双燃料动力汽车滚装船“沪荣”轮在江苏南通命名交付。 “沪荣”轮总长 199.9 米、型宽 37.7 米，设计载量为 7800 个标准车位，实际可装载 8102 辆车。全船有 13 层装载甲板，总装车面积 67076 平方米，相当于 9 个多标准足球场。该船可运输乘用车、纯电动汽车、卡车，以及各类轮式、履带式工程机械设备。 “沪荣”轮由招商局船舶工业集团海门基地建造，搭载甲醇双燃料动力系统，可在燃油和甲醇两种燃料模式之间切换，符合国际海事组织（IMO）Tier Ⅲ 排放标准。使用绿色甲醇航行时，该船全生命周期温室气体减排幅度",
+     "source": "IT之家",
+     "zh": "全球首艘风帆助力甲醇双燃料汽车滚装船“沪荣”轮在南通交付，首航将装载近 6000 辆车驶往巴西"
+    },
+    {
      "title": "特斯拉FSD V14国内正式推送，它到底是个啥水平？",
      "link": "https://www.huxiu.com/article/4911495.html?f=rss",
      "pubDate": "Tue, 08 Dec 2026 16:00:00 +0800",
@@ -1767,86 +1847,6 @@
      "summary": "本文来自微信公众号： 金角财经 ，作者：麦麦颖 波司登也想学安踏。 11月30日，上海市市场监管局经营者集中公示栏披露，波司登创始人高德康及其关联实体，拟收购运动品牌乐卡克（Le Coq Sportif）中国运营主体的55%股权。 交易完成后，高德康方面将与日本运动服饰巨头迪桑特公司（下称“日本迪桑特”）分别持有55%和45%的股权，共同掌控乐卡克的中国业务。 |上海市市场监督管理局 乐卡克在中国有一个更为人熟悉的名字，叫“法国公鸡”。这个诞生于1882年的法国运动品牌，曾为环法自行车赛打造过经典的领骑衫，也在2024年巴黎奥运会上为东道主法国代表团提供过官方装备。 收购海外老品牌，再借中国市",
      "source": "虎嗅",
      "zh": "“中国羽绒服之王”，盯上了夏天的生意"
-    },
-    {
-     "title": "光荣特库摩公布《卡莉亚的炼金工房》25 分钟实机演示，2027 年 2 月 25 日发售",
-     "link": "https://www.ithome.com/1/038/645.htm",
-     "pubDate": "Tue, 08 Dec 2026 07:41:22 GMT",
-     "summary": "IT之家 12 月 8 日消息，光荣特库摩与旗下 Gust 工作室公布了一段长达 25 分钟的《卡莉亚的炼金工房 ～夜之王国与追忆之道标～》实机演示视频。 此次公开的内容主要为特别节目中的实机游玩片段，玩家可以通过视频了解游戏的实际运行画面。光荣特库摩表示，此次发布英文字幕版，旨在让海外玩家也能了解游戏内容。 游戏故事发生在阿拉迪斯大陆。大陆地下存在着一片广袤且充满谜团的世界，失去记忆的主人公卡莉亚将在这里展开冒险，并与形形色色的角色相遇。 《卡莉亚的炼金工房 ～夜之王国与追忆之道标～》由 Gust 开发、光荣特库摩发行，属于《炼金工房》系列作品。 IT之家注：该作将于 2027 年 2 月 ",
-     "source": "IT之家",
-     "zh": "光荣特库摩公布《卡莉亚的炼金工房》25 分钟实机演示，2027 年 2 月 25 日发售"
-    },
-    {
-     "title": "苹果 iOS 27.3 RC 将升级“背景音”品牌，Soundscapes 界面图标首度曝光",
-     "link": "https://www.ithome.com/1/038/644.htm",
-     "pubDate": "Tue, 08 Dec 2026 07:40:47 GMT",
-     "summary": "IT之家 12 月 8 日消息，开发者 Andreas Storm 今天（12 月 8 日）在 X 平台发布推文，通过挖掘 iOS 27.3 RC 候选版代码， 发现苹果正在酝酿 Soundscapes（直译为音景）全新应用。 该开发者在 iOS 27.3 RC 版 Home 应用中，设置音频自动化时发现 Soundscapes 图标，及对应的 SF Symbol 图标。该图标采用白色圆形设计，背景为红色至深紫色渐变；在深色模式下，背景则会变为黑色。 从目前掌握的信息看，“音景”很可能取代此前的“环境音”（Ambient Sounds）和“背景音”（Background Sounds），成为苹",
-     "source": "IT之家",
-     "zh": "苹果 iOS 27.3 RC 将升级“背景音”品牌，Soundscapes 界面图标首度曝光"
-    },
-    {
-     "title": "汽车人作死清单",
-     "link": "https://www.huxiu.com/article/4911806.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 15:38:42 +0800",
-     "summary": "本文来自微信公众号： autocarweekly ，作者：贾维斯，题图来自：AI生成 12月了，2026快结束了。当汽车行业的空气里全年弥漫着一股焦灼气息时，大家终于不得不承认：靠着粗放式扩张和盲目砸钱躺着数钱的黄金年代，已经成了考古化石。 这是盘子萎缩、刺刀见红的一年。在这样一个高度挤压、充满不确定性的周期里，过去那些理所当然的捷径、顺理成章的投机、甚至看似高明的自作聪明，似乎稍有不慎，就会成为推着你加速坠落的断头台。 江湖险恶，自省为安。近来网络上流行各种作死清单，说的就是在如今这个时代周期里，一不小心就容易产生严重后果。今天咱不妨也来聊聊，当下汽车圈里最容易把自己&ldquo;作死&rd",
-     "source": "虎嗅",
-     "zh": "汽车人作死清单"
-    },
-    {
-     "title": "Personal Agent：哪些需求跑通了，哪些问题还没解决？| AI 100 闭门会",
-     "link": "https://www.huxiu.com/article/4911809.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 15:38:12 +0800",
-     "summary": "11月24日，豆包旗下的个人AI助理&ldquo;小豆&rdquo;开启公测。用户授权后，它可以连上飞书和日历，跟进待办、主动提醒。12月2日，ChatGPT也开始向英国和欧盟的付费用户开放个人智能体Dots。即使用户关掉对话，它也能在后台继续工作。 2026年下半年，Personal Agent（个人智能体）成为模型公司、互联网平台和创业团队共同探索的方向。各家团队尝试的产品形态各不相同，却都要回答同一个问题：什么事，用户做过一次之后，愿意长期交给AI？用户又愿意为哪部分服务持续付费？ 12月17日（周四），虎嗅AI100闭门会将围绕&ldquo;Personal Agent：哪些需求跑通了",
-     "source": "虎嗅",
-     "zh": "Personal Agent：哪些需求跑通了，哪些问题还没解决？| AI 100 闭门会"
-    },
-    {
-     "title": "鸿蒙智行问界新 M7 定档 12 月 15 日上市：搭载华为乾崑智驾 ADS 5，全国试驾车陆续到店",
-     "link": "https://www.ithome.com/1/038/642.htm",
-     "pubDate": "Tue, 08 Dec 2026 07:37:48 GMT",
-     "summary": "IT之家 12 月 8 日消息，问界汽车官方今日宣布， 鸿蒙智行问界新 M7 定档 12 月 15 日正式上市 ，发布会地点位于深圳。 问界汽车官方今日还宣布， 问界新 M7 试驾车陆续抵达全国 228 座城市，936 家门店 。 鸿蒙智行问界新 M7 设计细节已公开。新车拥有全新迎宾电动踏板、HUAWEI Sound 音响系统等，并延续了家族鲲鹏展翼设计。据IT之家此前报道，该车已于 11 月 23 日首发登场，带来了「翡冷翠」和「暖阳金」两款新配色， 并升级了面向 L3 的全域冗余架构、华为乾崑智驾 ADS 5 。 内饰方面，问界新 M7 内饰布局延续前代方案，采用环抱式座舱对称美学设计，",
-     "source": "IT之家",
-     "zh": "鸿蒙智行问界新 M7 定档 12 月 15 日上市：搭载华为乾崑智驾 ADS 5，全国试驾车陆续到店"
-    },
-    {
-     "title": "AYANEO 预热其首款专业级拉伸手柄，预计 12 月 12 日 20:00 产品分享会发布",
-     "link": "https://www.ithome.com/1/038/641.htm",
-     "pubDate": "Tue, 08 Dec 2026 07:37:47 GMT",
-     "summary": "IT之家 12 月 8 日消息，AYANEO 昨日宣布将于 12 月 12 日 20:00 举行新一期的产品分享会，届时将有一款全新产品亮相。 而根据该品牌今日发布的预热，这一新品应该就是 AYANEO 首款专业级拉伸手柄 AYANEO CONTROLLER FLEX。 IT之家注意到，这款拉伸手柄 采用非对称设计 ，配备十字形 D-Pad 方向键，两个摇杆配套光效灯环。",
-     "source": "IT之家",
-     "zh": "AYANEO 预热其首款专业级拉伸手柄，预计 12 月 12 日 20:00 产品分享会发布"
-    },
-    {
-     "title": "为什么国货难处品牌——品牌不是被竞争杀死的：国货的两个自毁动作",
-     "link": "https://www.huxiu.com/article/4911812.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 15:36:38 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业，原文标题：《为什么国货难处品牌——品牌不是被竞争杀死的：国货的两个自毁动作》 今天我在广州出去逛了你个商场，货架上的国货密度不低，但能让人不假思索掏钱的品牌不多。这个落差不是货架落差，是心智落差。先把账本摊开。 据壹览商业梳理16家化妆品上市公司/拟上市公司财报，营销费用率远高于研发费用率，而且在逐年增加。丸美2025年销售费用20.57亿元，占营收比重59.45%，研发费用率不到3%；敷尔佳营销费用率从2022年的20%升到2025年的44%，营收增速却从7%转为-6%。线下也不轻松：中购联铱星云商与来客地图的报告显示，2025年7月全国商场",
-     "source": "虎嗅",
-     "zh": "为什么国货难处品牌——品牌不是被竞争杀死的：国货的两个自毁动作"
-    },
-    {
-     "title": "一句“饭桌寒暄”，暴露了小红书的商业IP焦虑",
-     "link": "https://www.huxiu.com/article/4911813.html?f=rss",
-     "pubDate": "Tue, 08 Dec 2026 15:35:16 +0800",
-     "summary": "本文来自微信公众号： 惊蛰研究所 ，作者：惊蛰研究所科技组 12月2日，真实故事计划联合创始人雷军（非小米创始人）发布的一封公开信，引发行业关注。按照公开信里的说法，雷军随口询问合作方沈燕妮（爱奇艺身边工作室总监）为何未到场时，遭到小红书公关负责人王卓的厉声质问，而对方误以为雷军是在暗示小红书写作大赛抄袭爱奇艺“身边工作室”的IP，因此发生冲突。 表面上看，这或许只是一次由寒暄引发的饭局风波。但也不由令人疑惑，到底是什么原因，能让一个内容社区的公关负责人反应如此激烈？而当事双方发生冲突时提及的相关人员以及身边写作大赛的活动背景，则似乎将这场风波产生的根源指向了小红书的商业IP。 谁在定义商业I",
-     "source": "虎嗅",
-     "zh": "一句“饭桌寒暄”，暴露了小红书的商业IP焦虑"
-    },
-    {
-     "title": "酷冷至尊冰神 G360 龙影 2 代水冷散热器性能版无光版发售，659 元",
-     "link": "https://www.ithome.com/1/038/635.htm",
-     "pubDate": "Tue, 08 Dec 2026 07:34:50 GMT",
-     "summary": "IT之家 12 月 8 日消息，酷冷至尊现已在京东上架冰神 G360 龙影 2 代性能版无光版一体式水冷散热器，定价为 659 元。 京东 酷冷至尊冰神 G360 龙影 2 代 CPU 水冷散热器 659 元 直达链接 该产品采用白色主色调，兼容 Intel LGA 1851/1700/1200/1150/1151/1155/1156 与 AMD AM5/AM4 平台。冷头尺寸为 92.5 x 87 x 39 mm，水泵厚度为 30 mm，外形纤薄。产品配备可互换的磁吸顶盖，包含白色基础顶盖、金属质感顶盖及白色 VRM 风扇款顶盖（尺寸 85.0 x 78.5 x 25.5 mm），并附带 2",
-     "source": "IT之家",
-     "zh": "酷冷至尊冰神 G360 龙影 2 代水冷散热器性能版无光版发售，659 元"
-    },
-    {
-     "title": "卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到",
-     "link": "https://www.ithome.com/1/038/634.htm",
-     "pubDate": "Tue, 08 Dec 2026 07:34:41 GMT",
-     "summary": "IT之家 12 月 8 日消息，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰今日在微博发文，谈到小米 18 手机的定价、开售时间等问题。 卢伟冰表示，从目前行业趋势来看，明年内存等成本还会涨，所以觉得有需要就可以买新机，不必一直等。小米 18 将在 12 月 10 日发布后立刻开售。 谈到该机的定价策略时卢伟冰表示，目前行业内基本所有 2nm 旗舰机，补贴前的最低售价都是 5699，并且产品配置上多少都有取舍。 而小米 18 定位是一台“标准版 Pro”，拥有 2nm 旗舰平台、双两亿双大底影像、大电池、超级像素屏等，马达、扬声器等配置都是“行业顶级”。最终的定价他们还在讨论， ",
-     "source": "IT之家",
-     "zh": "卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到"
     },
     {
      "title": "美国可再生能源新增发电量十倍于化石燃料和核能",
@@ -2337,22 +2337,6 @@
      "zh": "11月燃油车零售47万辆，同比少卖43万辆"
     },
     {
-     "title": "机票价格跳水！从1355元降到400元 降幅超七成 网友：赶紧捡漏",
-     "link": "https://finance.eastmoney.com/news/1345,202612083950028191.html",
-     "pubDate": "Tue, 08 Dec 2026 15:52:06 +0800",
-     "summary": "全国民航已正式进入冬春航季，新航季将持续至2027年3月27日。每次航班换季都是航空公司放出低价票的时刻，眼下的机票价格，已经迎来了“大跳水”，网友直呼抓紧“捡漏”。 在机票销售平台上，杭州出发前往揭阳、乌鲁木齐、芒市、敦煌、广州等地机票降幅很大。杭州出发前往揭阳原机票价格为670元，直降到200元，降幅70.15%。还有不少机票价格降至“2”字头，更有机票价格从1355元降到400元，降幅超七成。 此外，厦门出发前往杭州、南京、兰州、西安、榆林等地的机票，价格降幅也很大。 12月开启，随着多地秋假陆续落幕，文旅市场迎来新一轮错峰出行窗口期。 同程旅行 数据显示，受季节性淡季与预订节奏递减双重",
-     "source": "东方财富资讯",
-     "zh": "机票价格跳水！从1355元降到400元 降幅超七成 网友：赶紧捡漏"
-    },
-    {
-     "title": "小鹏、蔚来、比亚迪、问界、理想回应“智驾收费”",
-     "link": "https://finance.eastmoney.com/news/1345,202612083950024961.html",
-     "pubDate": "Tue, 08 Dec 2026 15:49:44 +0800",
-     "summary": "8日，“多家车企智驾要收费了”冲上热搜。 针对车主关心的收费细则、免费期限等问题，8日，中新经纬以消费者的身份分别致电多家车企客服。 小鹏 汽车 客服人员表示，品牌图灵AI智驾预计 将 从 2027年第二季度 起 对新购车用户开放订阅收费模式，目前订阅的具体收费细则、价格标准尚未对外公布，后续一切以官方发布信息为准； 在该订阅服务上线前已购车、已下订的老用户，智驾权益维持不变。 上述客服指出，虽然智驾硬件已经预埋到位，但高阶智驾涉及大模型训练、场景拓展、功能持续更新，存在长期运维投入，推出订阅模式意在反哺智驾功能迭代升级。 蔚来 客服人员介绍，ES6车型搭载的NOP+全域高阶智驾当前仅提供按月",
-     "source": "东方财富资讯",
-     "zh": "小鹏、蔚来、比亚迪、问界、理想回应“智驾收费”"
-    },
-    {
      "title": "Elbit Systems wins $150M contracts to supply tactical communications solutions",
      "link": "https://seekingalpha.com/news/4680204-elbit-systems-wins-150m-contracts-to-supply-tactical-communications-solutions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 08 Dec 2026 02:46:10 -0500",
@@ -2361,36 +2345,12 @@
      "zh": "Elbit Systems 赢得价值 1.5 亿美元的战术通信解决方案合同"
     },
     {
-     "title": "超5200家上涨！A股暂时“卖盘枯竭” 本周是行情关键验证周",
-     "link": "https://stock.eastmoney.com/news/11134,202612083950028725.html",
-     "pubDate": "Tue, 08 Dec 2026 15:44:19 +0800",
-     "summary": "12月8日，市场震荡反弹， 三大指数均涨超1% ，科创50指数涨超2.5%。截至收盘，沪指涨1.08%，深成指涨1.59%，创业板指涨1.51%。 盘面上，热点快速轮动，大消费板块表现活跃， 大飞机 概念震荡拉升， 可控核聚变 概念走强， 黄金 、 机器人 概念震荡走高。下跌方面， 银行 板块走势较弱。 全市场 超5200只个股上涨 ，超百股涨停。黄白线分化明显，中 小盘股 走势较强。沪深两市 成交额1.56万亿元 ，较上一个交易日 缩量166亿元 。 提起“卖盘枯竭”，大家不难想到，这是下跌接近尾声的信号。 但至少有两件事，实操起来并不简单： （1）如何（尽早）识别卖盘的枯竭？ （2）就算卖",
-     "source": "东方财富资讯",
-     "zh": "超5200家上涨！A股暂时“卖盘枯竭” 本周是行情关键验证周"
-    },
-    {
-     "title": "美方称中方在太空使用武器的行为令人惊讶 天基武器的面纱已被揭开 国防部回应",
-     "link": "https://finance.eastmoney.com/news/1345,202612083950021131.html",
-     "pubDate": "Tue, 08 Dec 2026 15:44:14 +0800",
-     "summary": "12月8日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。 记者： 有外媒报道称，今年10月中国在近地轨道实施太空武器试验，请问能否予以证实？美方称中方在太空使用武器的行为令人惊讶，天基武器的面纱已被揭开；有分析认为，中方此举是针对美方今年9月宣称拥有太空武器而进行的回应。请问对此有何评论？ 蒋斌： 我们反对任何无端渲染所谓“中国太空威胁”的行为。需要强调的是，中方一向倡导和平利用太空，积极开展太空国际合作，反对太空武器化和太空军备竞赛，推动在太空领域构建人类命运共同体。有关国家应摒弃冷战思维，停止将太空武器化、战场化，以实际行动维护太空持久和平与安全。 （文章来源：国防部发布）",
-     "source": "东方财富资讯",
-     "zh": "美方称中方在太空使用武器的行为令人惊讶 天基武器的面纱已被揭开 国防部回应"
-    },
-    {
      "title": "KNOP shares rise as partnership reports full Q4 contract coverage, urges unitholders to reject 683 Capital Proxy",
      "link": "https://seekingalpha.com/news/4680208-knop-shares-rise-as-partnership-reports-full-q4-contract-coverage-urges-unitholders-to-reject-683-capital-proxy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 08 Dec 2026 02:36:06 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "KNOP 股价上涨，因合伙企业报告第四季度合同全面覆盖，敦促单位持有人拒绝 683 资本代理"
-    },
-    {
-     "title": "中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应",
-     "link": "https://finance.eastmoney.com/news/1345,202612083950010158.html",
-     "pubDate": "Tue, 08 Dec 2026 15:22:57 +0800",
-     "summary": "12月8日，外交部发言人毛宁主持例行记者会。 彭博社记者提问，美国 人工智能 企业 Anthropic 的CEO达里奥·阿莫迪表示，他不支持美国 人工智能 行业单方面暂停AI开发；但如果能够建立一项真正覆盖全球、可以核查执行情况且中国参与其中的暂停机制，各方就应该采取行动。请问中方是否同意采取这种协作措施来减缓AI发展的速度？ “我们注意到有关言论。”毛宁表示， 人工智能 技术的发展要坚持向上向善、造福人类的方向，要精准把握监管治理的尺度，及时完善防范失控的措施。人工智能的发展和治理需要践行真正的多边主义。 “中方支持在联合国等多边平台围绕人工智能安全问题进行深入交流，开展务实合作，推动形成具",
-     "source": "东方财富资讯",
-     "zh": "中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应"
     },
     {
      "title": "Treasury yields little changed ahead of Fed’s December meeting",
@@ -2479,6 +2439,46 @@
      "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
      "source": "CNBC",
      "zh": "美国国务院支付系统遭黑客攻击并关闭：NBC"
+    },
+    {
+     "title": "Trump threatens to cut military aid to Ukraine",
+     "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+     "pubDate": "Tue, 08 Dec 2026 02:06:05 GMT",
+     "summary": "The Republican-led Congress must pass bills funding the government by the end of the week",
+     "source": "Financial Times",
+     "zh": "特朗普威胁要削减对乌克兰的军事援助"
+    },
+    {
+     "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+     "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 00:38:00 GMT",
+     "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+     "source": "MarketWatch",
+     "zh": "一位分析师表示，苹果股票如何赢得投资组合中“超级”主力的称号"
+    },
+    {
+     "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+     "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 00:27:00 GMT",
+     "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+     "source": "MarketWatch",
+     "zh": "纳斯达克和纽约证券交易所 Arca 隔夜营业时间推出 23/5 股票交易进展如何"
+    },
+    {
+     "title": "UAE investment platform Sarwa raises $40m",
+     "link": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Tue, 08 Dec 2026 00:01:00 GMT",
+     "summary": "UAE-based investment and trading platform Sarwa has raised $40 million in a Series C equity round led by Portage, with participation from Tencent and Inovia Capital.",
+     "source": "Finextra",
+     "zh": "阿联酋投资平台 Sarwa 融资 4000 万美元"
+    },
+    {
+     "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+     "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+     "pubDate": "Tue, 08 Dec 2026 00:00:31 GMT",
+     "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
+     "source": "CNBC",
+     "zh": "Nvidia 律师蒂姆·泰特 (Tim Teter) 在 Megaspeed 销售区块上反驳黄仁勋 (Jensen Huang)：文字记录"
     }
    ]
   },

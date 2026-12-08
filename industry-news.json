@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/8 12:57:48",
+ "generated_at": "2026/12/8 13:12:06",
  "recent_days": 7,
  "industries": [
   {
@@ -121,6 +121,14 @@
      "zh": "Tesla, SpaceX call off merger over disagreements on valuation"
     },
     {
+     "title": "融资666亿！英伟达OpenAI，投了马斯克劲敌",
+     "link": "https://zhidx.com/p/618052.html",
+     "pubDate": "Mon, 07 Dec 2026 22:00:49 +0800",
+     "summary": "智东西 编译 | 程茜 编辑 | 心缘 智东西12月7日消息，刚刚，美国商业太空公司蓝色起源（Blue Origin）宣布完成 超100亿美元（约合人民币666亿元） 融资，估值超 1400亿美元（约合人民币9330亿元） ，投资者包括 亚马逊、英伟达、OpenAI 等。 蓝色起源由亚马逊创始人杰夫·贝索斯（Jeff Bezos）于 2000年 创办。 这是蓝色起源 首次引入外部融资 ，此次超额认购的A轮融资由美国投资公司Coatue和贝索斯领投，Accel、富达管理研究公司、富兰克林邓普顿、高盛、摩根大通、亚马逊、英伟达和OpenAI等参投。 该公司的公告称，本轮资金将推动New Glenn",
+     "source": "智东西",
+     "zh": "融资666亿！英伟达OpenAI，投了马斯克劲敌"
+    },
+    {
      "title": "Cohere updates its open source transcription model, launches a nano version",
      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
@@ -177,62 +185,6 @@
      "zh": "或波及1.5万人！AI掀起SaaS裁员风暴"
     },
     {
-     "title": "红星二锅头背后的国资巨头，投了一家AI材料创企",
-     "link": "https://zhidx.com/p/617883.html",
-     "pubDate": "Mon, 07 Dec 2026 16:27:05 +0800",
-     "summary": "智东西 作者 | 江宇 编辑 | 心缘 智东西12月7日报道，今日，北京AI材料创企开物纪（Kairos Materials）宣布完成 近 1亿美元 （约合人民币6.67亿元）Pre-A轮融资。 本轮融资由北京市人工智能基金和北京市新材料产业基金领投，中关村科学城基金、临港科创、信宸资本、中金资本旗下基金、中科创星、元禾控股、普洛斯隐山、华夏领投、领阳投资等机构跟投，老股东Monolith砺思资本、光合创投、BV百度风投持续加注，光源资本担任独家财务顾问。 此外，旗下拥有红星二锅头、北冰洋等知名品牌的 北京国资企业北京一轻控股 ，作为产业战略投资方，通过股权投资及合资共建参与开物纪的产业布局，",
-     "source": "智东西",
-     "zh": "红星二锅头背后的国资巨头，投了一家AI材料创企"
-    },
-    {
-     "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-     "link": "https://arxiv.org/abs/2612.06323",
-     "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully regi",
-     "source": "arXiv cs.AI",
-     "zh": "Why Personalized LLM Agents Fail at Implicit Preference Updates"
-    },
-    {
-     "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-     "link": "https://arxiv.org/abs/2612.06327",
-     "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation ",
-     "source": "arXiv cs.AI",
-     "zh": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram"
-    },
-    {
-     "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-     "link": "https://arxiv.org/abs/2612.06334",
-     "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows ",
-     "source": "arXiv cs.AI",
-     "zh": "SWO: Structured Workflow Optimization for Self-Improving AI Agents"
-    },
-    {
-     "title": "OwnPI: Your Own Principal Investigator",
-     "link": "https://arxiv.org/abs/2612.06341",
-     "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an ",
-     "source": "arXiv cs.AI",
-     "zh": "OwnPI: Your Own Principal Investigator"
-    },
-    {
-     "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-     "link": "https://arxiv.org/abs/2612.06345",
-     "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of obser",
-     "source": "arXiv cs.AI",
-     "zh": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages"
-    },
-    {
-     "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-     "link": "https://arxiv.org/abs/2612.06351",
-     "pubDate": "Mon, 07 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect,",
-     "source": "arXiv cs.AI",
-     "zh": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift"
-    },
-    {
      "title": "LoomFormer：当Transformer学会逐Token重织回路",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078752&idx=3&sn=68799fae734093826e46f6784327fe77",
      "pubDate": "Mon, 07 Dec 2026 12:00:00 +0800",
@@ -247,6 +199,54 @@
      "summary": "我们正站在奇点的前夜。",
      "source": "机器之心",
      "zh": "奥特曼最新访谈：在AI行业，想成功就别把自己搞疯"
+    },
+    {
+     "title": "国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078752&idx=1&sn=dedbe4e81488ef1684307de2218b6d78",
+     "pubDate": "Mon, 07 Dec 2026 12:00:00 +0800",
+     "summary": "揭秘扫地僧模型的技术跨越",
+     "source": "机器之心",
+     "zh": "国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑"
+    },
+    {
+     "title": "Harness Adapters for All, Now!",
+     "link": "https://huggingface.co/blog/harness-adapters-for-all",
+     "pubDate": "Mon, 07 Dec 2026 00:00:00 GMT",
+     "summary": "",
+     "source": "Hugging Face",
+     "zh": "Harness Adapters for All, Now!"
+    },
+    {
+     "title": "NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=3&sn=820a791c93e190f2322f493fefc80dfc",
+     "pubDate": "Sun, 06 Dec 2026 17:03:00 +0800",
+     "summary": "让 AI 在嘈杂中听清目标人声。",
+     "source": "机器之心",
+     "zh": "NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取"
+    },
+    {
+     "title": "GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=2&sn=93564b678b50e517ed0b8e95b5057763",
+     "pubDate": "Sun, 06 Dec 2026 17:03:00 +0800",
+     "summary": "通用模型也要改写3D视觉领域了吗？",
+     "source": "机器之心",
+     "zh": "GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项"
+    },
+    {
+     "title": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=1&sn=c1c48be47234a1b1e51212aefe9f77a2",
+     "pubDate": "Sun, 06 Dec 2026 17:03:00 +0800",
+     "summary": "大模型是怎样炼成的？",
+     "source": "机器之心",
+     "zh": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法"
+    },
+    {
+     "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+     "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+     "pubDate": "Sun, 06 Dec 2026 04:15:25 +0000",
+     "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared",
+     "source": "MarkTechPost",
+     "zh": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text"
     }
    ]
   },
@@ -256,6 +256,14 @@
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor",
+     "link": "https://www.digitimes.com/news/a20261208PD221/tsmc-automotive-chips-data-center-demand.html",
+     "pubDate": "Tue, 8 Dec 2026 04:51:25 GMT",
+     "summary": "As the global build-out of AI data centers triggers a new warning of automotive semiconductor supply-chain disruptions, TSMC has emerged as an unseen anchor for the industry. The company's pursuit of advanced process technologies has positioned it well as the auto industry faces renewed pressure on ",
+     "source": "DIGITIMES",
+     "zh": "Commentary: AI data center demand squeezes automotive chips, but TSMC remains industry's hidden anchor"
+    },
     {
      "title": "US$7.5B in US funding said to fuel Southeast Asia data centers serving Chinese AI firms",
      "link": "https://www.digitimes.com/news/a20261208VL213/data-asia-data-center-investment-nvidia.html",
@@ -295,14 +303,6 @@
      "summary": "With memory prices surging and supply remaining tight, Astera Labs is pushing its Leo memory controller chip line to help cloud providers reconnect retiring DDR4 memory to next-generation servers over CXL, turning soon-to-be-scrapped modules into a cost-cutting tool. The company expects revenue from",
      "source": "DIGITIMES",
      "zh": "Astera Labs bets on CXL to extend DDR4 lifespan, eyes Leo revenue by 2027"
-    },
-    {
-     "title": "Japan broadens semiconductor revival strategy, rebuilding materials, equipment, power chips, and regional clusters in tandem",
-     "link": "https://www.digitimes.com/news/a20261207PD231/japan-power-semiconductors-equipment-materials-policy-subsidies-wafer.html",
-     "pubDate": "Tue, 8 Dec 2026 03:51:33 GMT",
-     "summary": "Japan is expanding its semiconductor policy beyond subsidies for major wafer fabs to encompass materials, equipment, power semiconductors, workforce development, regional infrastructure, and environmental management. According to progress updates on the semiconductor and digital industry strategy fr",
-     "source": "DIGITIMES",
-     "zh": "Japan broadens semiconductor revival strategy, rebuilding materials, equipment, power chips, and regional clusters in tandem"
     },
     {
      "title": "Diodes from Thomson-Houston",
@@ -649,6 +649,14 @@
    "total": 5,
    "items": [
     {
+     "title": "US solar just hit 300 GW. It could double in five years.",
+     "link": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/",
+     "pubDate": "Tue, 08 Dec 2026 05:01:00 +0000",
+     "summary": "The US topped 300 gigawatts (GW) of installed solar capacity in Q3 2026, and Texas passed California to become the US’s largest solar state by total capacity. more…",
+     "source": "Electrek",
+     "zh": "US solar just hit 300 GW. It could double in five years."
+    },
+    {
      "title": "TSMC, Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls",
      "link": "https://cnevpost.com/2026/12/08/tsmc-samsung-halt-some-chinese-automotive-chip-projects-report/",
      "pubDate": "Tue, 08 Dec 2026 04:31:19 +0000",
@@ -727,14 +735,6 @@
      "summary": "Leading this week’s first Green Deals edition is the newly launched Bluetti Christmas Power Sale , with offers like the 900Wh Pioneer Na(Sodium) Portable Power Station at an exclusive $759 , with other top picks starting from $399. We’ve also got the Aventon Holiday e-bike Sale following right behin",
      "source": "Electrek",
      "zh": "Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more"
-    },
-    {
-     "title": "These 10 EVs have had the biggest price cuts over the past year",
-     "link": "https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/",
-     "pubDate": "Mon, 07 Dec 2026 18:59:08 +0000",
-     "summary": "The $7,500 tax credit is gone, but some electric vehicles are thousands of dollars cheaper than they were a year ago. Hyundai’s IONIQ 5 leads the pack with a $7,350 drop, nearly matching the credit. more…",
-     "source": "Electrek",
-     "zh": "These 10 EVs have had the biggest price cuts over the past year"
     },
     {
      "title": "Tesla And SpaceX Aren't Merging After All",
@@ -840,6 +840,22 @@
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "US installed solar PV surpasses 300GW milestone as it adds 10.4GW in Q3",
+     "link": "https://www.pv-tech.org/us-solar-installations-reach-300gw-q3-2026/",
+     "pubDate": "Tue, 08 Dec 2026 05:02:00 +0000",
+     "summary": "Cumulative US solar installations have reached 310GW in the third quarter of 2026, according to recent data from Wood Mackenzie and the Solar Energy Industries Association (SEIA).",
+     "source": "PV Tech",
+     "zh": "US installed solar PV surpasses 300GW milestone as it adds 10.4GW in Q3"
+    },
+    {
+     "title": "BESS: Scaling up and praising continuity",
+     "link": "https://www.pv-magazine.com/2026/12/08/bess-scaling-up-and-praising-continuity/",
+     "pubDate": "Tue, 08 Dec 2026 05:00:00 +0000",
+     "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for BESS. Keep an eye out for the other categories being shared this week. The post BESS: Scaling up and praising continuity appeared first on pv ",
+     "source": "pv magazine",
+     "zh": "BESS: Scaling up and praising continuity"
+    },
     {
      "title": "Libya’s Oil Revival Threatened by Spillover From the Ukraine War",
      "link": "https://oilprice.com/Geopolitics/Africa/Libyas-Oil-Revival-Threatened-by-Spillover-From-the-Ukraine-War.html",
@@ -1041,28 +1057,12 @@
      "zh": "Brazil’s storage auctions secure 3 GW of capacity, confirm competitiveness of local content"
     },
     {
-     "title": "French Senate rejects terminating legacy solar PV contracts",
-     "link": "https://www.pv-tech.org/french-senate-rejects-terminating-solar-pv-contracts/",
-     "pubDate": "Mon, 07 Dec 2026 12:42:25 +0000",
-     "summary": "The French Senate has unanimously rejected the early termination of 3.5GW of legacy solar PV contracts established in 2006 and 2010, and dubbed “S6/S10”.",
-     "source": "PV Tech",
-     "zh": "French Senate rejects terminating legacy solar PV contracts"
-    },
-    {
      "title": "Agrivoltaics could generate 32.8 TW using 1% of global agricultural land",
      "link": "https://www.pv-magazine.com/2026/12/07/agrivoltaics-could-generate-32-8-tw-using-1-of-global-agricultural-land/",
      "pubDate": "Mon, 07 Dec 2026 12:17:22 +0000",
      "summary": "A Global Solar Council position paper says agrivoltaics, which currently account for up to 7% of global installed PV capacity, could scale up to a theoretical 32.8 TW, with Africa offering the greatest regional potential. The post Agrivoltaics could generate 32.8 TW using 1% of global agricultural l",
      "source": "pv magazine",
      "zh": "Agrivoltaics could generate 32.8 TW using 1% of global agricultural land"
-    },
-    {
-     "title": "India’s Websol expands into independent power production",
-     "link": "https://www.pv-magazine.com/2026/12/07/websol-sets-up-ipp-subsidiary/",
-     "pubDate": "Mon, 07 Dec 2026 11:53:32 +0000",
-     "summary": "Websol Energy System, a manufacturer of solar cells and modules, has incorporated Websol Power Infra as a wholly owned subsidiary to undertake the business of independent power production (IPP). The post India’s Websol expands into independent power production appeared first on pv magazine Global .",
-     "source": "pv magazine",
-     "zh": "India’s Websol expands into independent power production"
     },
     {
      "title": "Speed to plan: how utilities can accelerate planning without losing confidence in the results",
@@ -1745,6 +1745,30 @@
    "total": 18,
    "items": [
     {
+     "title": "日本本地支付回款要45天，物流时效拖累周转该怎么算？",
+     "link": "https://www.baijing.cn/question/639244",
+     "pubDate": "Tue, 08 Dec 2026 05:05:42 +0000",
+     "summary": "我们做出海日本市场的独立站工具类订阅产品，团队8人，起量阶段月流水约3万美元。日本用户习惯用Konbini便利店付款和PayPay，但Konbini回款周期长达30-45天，加上从国内发货到日本用户签收平均7-10天，现金流压得很紧。已经试过接入Stripe信用卡和PayPal，但日本用户信用卡拒付率偏高，PayPal又拉低转化。现在纠结是该为了回款速度牺牲本地支付方式的转化，还是继续扛着长账期。想请教在日本市场做订阅或实物履约的同行，你们怎么在支付方式选择和回款周期之间做取舍？",
+     "source": "白鲸出海",
+     "zh": "日本本地支付回款要45天，物流时效拖累周转该怎么算？"
+    },
+    {
+     "title": "Temu 美国全托管选品，国内爆款素材直接搬过去点击率腰斩怎么办？",
+     "link": "https://www.baijing.cn/question/639243",
+     "pubDate": "Tue, 08 Dec 2026 04:57:36 +0000",
+     "summary": "Temu 美国站全托管，团队 7 人，主做厨房小工具，起量中，日均出单 600 单左右。选品时把 1688 和抖音上验证过的爆款短视频素材直接翻译字幕就投，结果同款产品在美国站点击率只有 1.2%，比国内版本低了将近一半，主图换过三轮也没什么起色。试过找本地留学生重拍开箱，成本高但转化略有回升，只是没法批量复制。现在卡在选品判断上：到底该先看素材在北美本地的接受度再定品，还是先按供应链价格优势铺品、素材后面再补？这个先后顺序怎么取舍？",
+     "source": "白鲸出海",
+     "zh": "Temu 美国全托管选品，国内爆款素材直接搬过去点击率腰斩怎么办？"
+    },
+    {
+     "title": "曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品",
+     "link": "https://www.ithome.com/1/038/490.htm",
+     "pubDate": "Tue, 08 Dec 2026 04:53:45 GMT",
+     "summary": "IT之家 12 月 8 日消息，据财联社今日报道，接近海光信息人士透露， 海光信息将于本月发布新一代国产高端 GPU 深算四号（DCU-4G） 。 该人士透露，基于该款 GPU 打造的新一代超节点， 综合性能有望对标国际主流旗舰级超节点产品 ，具体产品规格及性能表现尚待正式发布。 IT之家查询公开资料获悉，海光信息技术股份有限公司成立于 2014 年，主要从事高端处理器、加速器等计算芯片产品和系统的研究、开发。 海光深度计算处理器基于主流通用并行计算架构，可搭配海光 CPU 使用，应用于科学计算、人工智能模型训练和推理。 在今年 11 月举行的上海证券交易所国际投资者大会上， 海光信息董事、总",
+     "source": "IT之家",
+     "zh": "曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品"
+    },
+    {
      "title": "DeepSeek，出手机器人公司",
      "link": "https://www.huxiu.com/article/4911767.html?f=rss",
      "pubDate": "Tue, 08 Dec 2026 12:53:34 +0800",
@@ -1905,14 +1929,6 @@
      "zh": "Jumia尼日利亚站投放CPA 8美元，是选品问题还是平台流量本身就这样？"
     },
     {
-     "title": "索尼新专利曝光：PS6 有望靠 AI 实现 4K 120FPS 游戏体验",
-     "link": "https://www.ithome.com/1/038/482.htm",
-     "pubDate": "Tue, 08 Dec 2026 03:53:28 GMT",
-     "summary": "IT之家 12 月 8 日消息，科技媒体 Wccftech 昨日（12 月 7 日）发布博文，报道称索尼互动娱乐（SIE）获批公示一项新专利， 描述了自适应超分辨率技术系统，未来有望让 PlayStation 6 游戏主机实现 4K 120FPS。 该专利编号为 US 2026/0388001 A1，描述构想了名为“自适应超分辨率”的图像增强技术。IT之家翻译专利摘要内容如下： 本文描述了一种利用计算机提升游戏画面资源清晰度的方法。该方法包括：接收场景信息，例如摄像机位置，以及图像或视频帧中一个或多个物体的可见性数据。 系统会根据这些场景信息，预测渲染至少一个物体所需的图形资源，例如纹理和模型",
-     "source": "IT之家",
-     "zh": "索尼新专利曝光：PS6 有望靠 AI 实现 4K 120FPS 游戏体验"
-    },
-    {
      "title": "Binance moved ~$15B in bitcoin to fresh wallets this weekend; estimates: ~6.5M BTC sit in older addresses with public keys already exposed on-chain (Shikhar Gupta/CNBC)",
      "link": "https://www.techmeme.com/261207/p68#a261207p68",
      "pubDate": "Mon, 07 Dec 2026 22:50:28 -0500",
@@ -1951,22 +1967,6 @@
      "summary": "Rohan Goswami / Semafor : Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete the filing on Dec. 9 &nbsp; &mdash;&nbsp; Some Nvidia board members are wary of racing to meet a regulatory deadline to submit the com",
      "source": "Techmeme",
      "zh": "Sources: as Nvidia races to meet an earnings report deadline, some board members mull a further delay; the finance team expects to complete the filing on Dec. 9 (Rohan Goswami/Semafor)"
-    },
-    {
-     "title": "沙特手游买量 CPI 从 0.6 美元涨到 1.4 美元，是素材疲劳还是竞价环境变了？",
-     "link": "https://www.baijing.cn/question/639238",
-     "pubDate": "Tue, 08 Dec 2026 03:02:13 +0000",
-     "summary": "我们是一支 8 人小团队，做中东休闲益智手游，目前处于起量阶段，主攻沙特和阿联酋，月投放预算大约 6 万美元。上个月在 Meta 和 Google UAC 上跑，沙特 Android 端 CPI 从 0.6 美元一路涨到 1.4 美元，阿联酋也从 0.9 涨到 1.7，付费率没掉但首日 ROI 从 32% 掉到 19%。已经换过三批素材、把出价从 tCPI 改成 tCPA、也试过把预算往 Snapchat 挪了一部分，但沙特这边量一放就贵，卡在放量和成本之间。想直接问：在沙特这种高竞价市场，CPI 涨到这个水平，是先收缩预算保 ROI，还是接受更高 CPI 继续抢量？判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "沙特手游买量 CPI 从 0.6 美元涨到 1.4 美元，是素材疲劳还是竞价环境变了？"
-    },
-    {
-     "title": "南非站支付页素材本地化后转化反而降了，是文案还是支付方式排序的问题？",
-     "link": "https://www.baijing.cn/question/639237",
-     "pubDate": "Tue, 08 Dec 2026 02:37:48 +0000",
-     "summary": "我们做的是面向南非市场的独立站工具类订阅产品，起量阶段，团队6个人，月投放预算大概1.5万美元。上个月把支付页素材从英文通用版换成本地化版本，加了南非本地语系文案和本地支付方式的图标展示，结果支付页到下单的转化率从4.2%掉到2.9%，七天没回升。已经试过A/B测试只换图标不换文案、也试过把卡支付放回首位，都没回到原来的水平。现在卡在判断到底是本地化文案让用户觉得不专业，还是支付方式排序打乱了用户预期。想问下做南非站的同行，你们判断支付页素材本地化是否有效的核心指标是什么，是看支付方式点击分布还是看弃单原因反馈？",
-     "source": "白鲸出海",
-     "zh": "南非站支付页素材本地化后转化反而降了，是文案还是支付方式排序的问题？"
     },
     {
      "title": "Anthropic&apos;s Levent Alpöge claims he and an unnamed colleague, using Claude, have proven the abc conjecture, effective Mordell, Vojta&apos;s conjecture, and more (Levent/@__alpoge__)",
@@ -2241,6 +2241,70 @@
    "total": 13,
    "items": [
     {
+     "title": "Tuesday's Economic Calendar",
+     "link": "https://seekingalpha.com/news/4679916-tuesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 00:00:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tuesday's Economic Calendar"
+    },
+    {
+     "title": "一品红：知识产权诉讼一审胜诉 原告全部诉讼请求被驳回",
+     "link": "https://finance.eastmoney.com/news/11215,202612083949911422.html",
+     "pubDate": "Tue, 08 Dec 2026 12:57:55 +0800",
+     "summary": "一品红 (300723)12月8日午间公告，公司此前披露汇友国际就 知识产权 纠纷起诉公司及子公司等一案，近日收到广东省高级人民法院《民事判决书》，一审判决驳回原告汇友国际的全部诉讼请求，案件受理费268.48万元由原告负担(已缴纳)。公司及子公司无需就本案承担赔偿责任，本次判决不会对公司本期利润或期后利润产生负面影响。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "一品红：知识产权诉讼一审胜诉 原告全部诉讼请求被驳回"
+    },
+    {
+     "title": "双鹭药业：达沙替尼和伊布替尼由于获批时间较晚 目前对业绩贡献较小",
+     "link": "https://finance.eastmoney.com/news/11215,202612083949911331.html",
+     "pubDate": "Tue, 08 Dec 2026 12:56:00 +0800",
+     "summary": "双鹭药业 在互动平台表示，达沙替尼和伊布替尼由于获批时间较晚，伊布替尼专利将于本月月底到期，目前对业绩贡献较小。公司将通过各种措施扩大并获得市场份额。 （文章来源：南方财经网）",
+     "source": "东方财富股票",
+     "zh": "双鹭药业：达沙替尼和伊布替尼由于获批时间较晚 目前对业绩贡献较小"
+    },
+    {
+     "title": "China’s trade surplus hits $1.16T as November exports rise 30.2%",
+     "link": "https://seekingalpha.com/news/4680192-chinas-trade-surplus-hits-116t-as-november-exports-rise-302?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Mon, 07 Dec 2026 23:55:03 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "China’s trade surplus hits $1.16T as November exports rise 30.2%"
+    },
+    {
+     "title": "市场早盘回升，超5100只个股上涨，A500ETF易方达（159361）获资金关注",
+     "link": "https://stock.eastmoney.com/news/11622,202612083949910663.html",
+     "pubDate": "Tue, 08 Dec 2026 12:50:47 +0800",
+     "summary": "12月8日早盘，市场低开回升，A股三大指数集体上涨，全市场半日成交额9682亿元，超5100只个股上涨。板块题材上， 贵金属 、金属 新材料 、 半导体 、 自动化设备 板块涨幅居前， 银行 、保险板块保险较弱。港股主要指数亦集体飘红， 医疗服务 、IT服务、 半导体 板块涨幅居前。 截至午间收盘，中证A500指数上涨1.1%，沪深300指数上涨0.5%，创业板指数上涨2.0%，科创50指数上涨3.1%， 恒生中国企业 指数上涨0.9%。 同花顺 iFinD数据显示，A500ETF易方达（159361，联接基金A/C/Y：022459/022460/022930）昨日逆势获约1.5亿元资金净流",
+     "source": "东方财富股票",
+     "zh": "市场早盘回升，超5100只个股上涨，A500ETF易方达（159361）获资金关注"
+    },
+    {
+     "title": "创业板指低开高走半日涨2%，资金连续布局创业板ETF易方达（159915）",
+     "link": "https://stock.eastmoney.com/news/11622,202612083949910563.html",
+     "pubDate": "Tue, 08 Dec 2026 12:50:42 +0800",
+     "summary": "截至午间收盘，创业板200指数上涨3.6%，创业板成长指数上涨2.3%，创业板指数上涨2.0%。 同花顺 iFinD数据显示，截至昨日，创业板ETF易方达（159915，联接基金A/C/Y：110026/004744/022907）连续2日获资金净流入，合计约51.3亿元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "创业板指低开高走半日涨2%，资金连续布局创业板ETF易方达（159915）"
+    },
+    {
+     "title": "半导体板块早盘震荡走强，半导体设备ETF易方达（159558）连续4日获资金净流入",
+     "link": "https://stock.eastmoney.com/news/11622,202612083949910483.html",
+     "pubDate": "Tue, 08 Dec 2026 12:50:37 +0800",
+     "summary": "半导体 板块震荡走强，截至午间收盘，上证科创板芯片设计主题指数上涨4.3%，上证科创板芯片指数上涨3.5%，中证 半导体 材料设备主题指数上涨3.5%，中证芯片产业指数上涨3.3%。 同花顺 iFinD数据显示，截至昨日， 半导体 设备ETF易方达（159558，联接基金A/C：021893/021894）连续4日获资金净流入，合计约6.8亿元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "半导体板块早盘震荡走强，半导体设备ETF易方达（159558）连续4日获资金净流入"
+    },
+    {
+     "title": "重复使用运载火箭标准体系落地，卫星ETF易方达（563530）标的指数涨超5%",
+     "link": "https://stock.eastmoney.com/news/11622,202612083949910981.html",
+     "pubDate": "Tue, 08 Dec 2026 12:49:47 +0800",
+     "summary": "截至午间收盘，中证卫星产业指数上涨5.1%，国证 通用航空 产业指数上涨4.1%。 同花顺 iFinD数据显示，卫星ETF易方达（563530，联接基金A/C：029424/029425）昨日获超1000万元资金净流入。 消息面上，日前，国家航天局正式发布《重复使用运载火箭标准体系（1.0版）》。该体系遵循全链统筹、规范实施、继承创新、稳妥复用等原则，以设计分析、试验验证、生产制造、发射与测控、回收、复用6个任务板块为主线，共涵盖10个一级板块、65个二级分支，为重复使用运载火箭研制、发射、回收、复用全链条提供标准支撑，推动规模化进入空间能力提升，助力 商业航天 产业高质量发展。 （文章来源：",
+     "source": "东方财富股票",
+     "zh": "重复使用运载火箭标准体系落地，卫星ETF易方达（563530）标的指数涨超5%"
+    },
+    {
      "title": "Indian carrier SpiceJet&apos;s auditor quits, flights grounded as Iran war takes a toll",
      "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
      "pubDate": "Tue, 08 Dec 2026 04:48:03 GMT",
@@ -2265,68 +2329,12 @@
      "zh": "Saab secures $292M U.S. Navy contract for Marine training systems support"
     },
     {
-     "title": "同店连降两季，麦当劳中国请来一位宝洁老将管增长",
-     "link": "https://wallstreetcn.com/articles/3787569",
-     "pubDate": "Tue, 08 Dec 2026 12:43:26 +0800",
-     "summary": "经历五个月空窗，麦当劳中国正式敲定新任首席增长官。 12月7日，宣元到任，成为继何亚彬之后第二位担任这一职务的人。 何亚彬于今年7月1日调任麦当劳全球总部，出任全球用户互动平台副总裁，负责数字化营销。此前五个月，该职位相关业务由麦当劳中国首席执行官张家茵暂时代管。 宣元曾在宝洁任职20年，历任SK-II中国区品牌总经理、宝洁大中华区品牌副总裁、宝洁大中华区护肤事业部总裁，业务履历覆盖大中华区、东南亚和日本市场。 她在宝洁期间带领SK-II与OLAY成长为十亿美元级品牌。2016年，宣元主导推出品牌短片《她最后去了相亲角》，据SK-II当时披露，短片发布当月品牌销售总额同比增长36%。 和前任一",
-     "source": "华尔街见闻",
-     "zh": "同店连降两季，麦当劳中国请来一位宝洁老将管增长"
-    },
-    {
-     "title": "DeepSeek再投一家机器人公司 大模型厂商集体盯上具身智能",
-     "link": "https://finance.eastmoney.com/news/11134,202612083949910257.html",
-     "pubDate": "Tue, 08 Dec 2026 12:42:00 +0800",
-     "summary": "DeepSeek在具身智能领域的第三次出手浮出水面。 据科创日报——企查查信息显示，上海温宇瓦力科技有限公司近日发生工商变更，新增DeepSeek运营主体杭州深度求索 人工智能 基础技术研究有限公司为股东。 该公司成立于2026年8月，法定代表人罗锟，经营范围涵盖 人工智能 软件开发 、 大数据 服务及智能 机器人 研发等。 这是继1.41亿元参与宇树科技战略配售、联合红杉中国与砺思资本投资“大脑”公司理格万物（北京）科技有限公司之后，DeepSeek 三个月内在具身赛道的第三次落子 。 DeepSeek动作也并非孤例。MiniMax、阶跃星辰、月之暗面、 智谱 等国内基模公司，正分别以招聘、",
-     "source": "东方财富股票",
-     "zh": "DeepSeek再投一家机器人公司 大模型厂商集体盯上具身智能"
-    },
-    {
      "title": "Japan’s GDP misses estimates as falling exports deepen economic weakness",
      "link": "https://seekingalpha.com/news/4680190-japans-gdp-misses-estimates-as-falling-exports-deepen-economic-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Mon, 07 Dec 2026 23:41:19 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Japan’s GDP misses estimates as falling exports deepen economic weakness"
-    },
-    {
-     "title": "中国通号在雄安成立智联科技公司",
-     "link": "https://finance.eastmoney.com/news/11134,202612083949909798.html",
-     "pubDate": "Tue, 08 Dec 2026 12:38:33 +0800",
-     "summary": "企查查APP显示，近日，通号智联科技（雄安）有限公司成立，法定代表人为孙亮，注册资本为2000万元，经营范围包含： 人工智能 行业应用系统集成服务；智能控制系统集成； 大数据 服务；数据处理服务；卫星遥感数据处理等。企查查股权穿透显示，该公司由 中国通号 （688009）间接全资持股。 （文章来源：科创板日报）",
-     "source": "东方财富股票",
-     "zh": "中国通号在雄安成立智联科技公司"
-    },
-    {
-     "title": "存在多项不规范，海信家电被青岛证监局责令改正",
-     "link": "https://finance.eastmoney.com/news/11215,202612083949910014.html",
-     "pubDate": "Tue, 08 Dec 2026 12:37:02 +0800",
-     "summary": "本文自南都·湾财社 采写 | 南都·湾财社记者孔学劭 12月6日晚间， 海信家电 集团股份有限公司发布公告披露，公司近日收到中国证券监督管理委员会青岛监管局出具的行政监管措施决定书，因在财务核算、关联资金往来管理及公司治理层面存在多项不规范情形，被监管部门采取 责令改正 的监管措施。 海信家电 表示将严格按照监管要求积极整改，加强内部控制体系建设，依法规范财务核算，提升信息披露质量，提高公司治理水平，切实维护公司及股东利益。本次行政监管措施不会影响公司正常的经营管理活动。 多项合规漏洞曝光， 涉及会计核算、公司治理等问题 青岛证监局在《决定书》中指出，在应收票据会计核算环节，监管核查发现， 海",
-     "source": "东方财富股票",
-     "zh": "存在多项不规范，海信家电被青岛证监局责令改正"
-    },
-    {
-     "title": "海光信息本月将发布国产高端GPU深算四号 性能有望对标海外大厂旗舰产品",
-     "link": "https://finance.eastmoney.com/news/11134,202612083949907660.html",
-     "pubDate": "Tue, 08 Dec 2026 12:36:33 +0800",
-     "summary": "财联社记者从接近 海光信息 人士处获悉， 海光信息 将于本月发布新一代国产高端GPU深算四号（DCU-4G）。该人士透露，基于该款GPU打造的新一代超节点， 综合 性能有望对标国际主流旗舰级超节点产品，具体产品规格及性能表现尚待正式发布。 （财联社记者王碧微） （文章来源：科创板日报）",
-     "source": "东方财富股票",
-     "zh": "海光信息本月将发布国产高端GPU深算四号 性能有望对标海外大厂旗舰产品"
-    },
-    {
-     "title": "美股三大指数下跌！存储板块遭“见顶”预警，闪迪跌超11%；特斯拉跌超10%领跌科技七巨头",
-     "link": "https://finance.eastmoney.com/news/11228,202612083949908664.html",
-     "pubDate": "Tue, 08 Dec 2026 12:36:25 +0800",
-     "summary": "中经记者张漫游北京报道 截至北京时间12月8日凌晨5:00， 美股三大指数全线下跌 。道琼斯工业平均指数报50420.61点，跌0.67%； 纳斯达克 指数报23826.04点，跌1.49%；标普500指数报7222.54点，跌1.02%。 费城 半导体 指数下跌3.96% 。SITIME跌69.34%，其在12月7日实施了3拆1的拆股，拆股调整后的交易从当日开始，拆股本身不改变市值，但行情软件在拆股生效前后若仍以未调整的旧价格作为参照，就会出现机械性的“跌幅”假象。ASTERA LABS跌7.36%，TOWER 半导体 跌7.19%，CREDO跌7.10%， 泰瑞达 跌5.85%，格罗方德跌",
-     "source": "东方财富股票",
-     "zh": "美股三大指数下跌！存储板块遭“见顶”预警，闪迪跌超11%；特斯拉跌超10%领跌科技七巨头"
-    },
-    {
-     "title": "耐克的跑步生意，不止于赛道之上",
-     "link": "https://finance.eastmoney.com/news/1373,202612083949909171.html",
-     "pubDate": "Tue, 08 Dec 2026 12:35:48 +0800",
-     "summary": "再续上马五年合作， 耐克 进一步加码中国跑步市场。 12月3日， 耐克 与上海马拉松（以下简称“上马”）宣布 续签2027年至2031年的合作 。自2012年首次携手以来， 耐克 已连续14年参与上马的装备支持、跑者训练及赛事服务。新一轮合作以上海马拉松为核心，同时覆盖上海赛艇公开赛、上海帆船公开赛。 续约上马前一周，耐克跑步店（上海新乐路）于11月27日焕新开业，试穿试跑、跑姿评估、训练指导以及产品定制成为门店服务的重要内容。产品端，一款根据中国跑者需求开发的竞速跑鞋Swooshfly，计划明年2月率先在中国上市，随后推向全球。 赛前的上海马拉松博览会，被业内人士称为“全球最卷的马拉松博览会",
-     "source": "东方财富股票",
-     "zh": "耐克的跑步生意，不止于赛道之上"
     },
     {
      "title": "Parsons subsidiary lands $149M U.S. Navy contract extending through 2034",
@@ -2345,12 +2353,28 @@
      "zh": "China’s November import growth hit five-year high, outpacing exports for second month"
     },
     {
-     "title": "A股三大股指临近午盘急拉，创业板涨2%，半导体、物理AI爆发，白酒调整，恒指、恒科指均涨超1%",
-     "link": "https://wallstreetcn.com/articles/3787558",
-     "pubDate": "Tue, 08 Dec 2026 12:05:13 +0800",
-     "summary": "12月8日，A股早间低开高走，三大指数集体反弹，临近午盘，三大股指急拉，创业板涨近2%，科创50、北证50涨超3%。物理AI、航天军工、贵金属、半导体、生物科技等板块大涨，白酒、银行等板块调整。半导体硅片、MCU芯片、模拟芯片等概念股活跃，光模块、电路板、光通信、光芯片等算力硬件午盘前异动拉升。 港股恒指、恒科指早盘一度纷纷回落，恒科指翻绿跌近1%，随后恒指、恒科指双双走高，权重股科网股多数走高，小米涨4%，腾讯、快手、网易、联想等走高，芯片、光模块等科技股纷纷拉升，长飞光纤光缆、东山精密、鸿腾精密、澜起科技等走高。AI大模型股一度集体下挫，智谱拉升大涨超10%，MINIMAX跌1.5%。 债",
-     "source": "华尔街见闻",
-     "zh": "A股三大股指临近午盘急拉，创业板涨2%，半导体、物理AI爆发，白酒调整，恒指、恒科指均涨超1%"
+     "title": "大模型公司集体下场！物理AI成必争之地 多股获机构扎堆调研(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612083949905034.html",
+     "pubDate": "Tue, 08 Dec 2026 12:17:09 +0800",
+     "summary": "12月8日早盘， 物理AI 概念重拾升势 ， 海天瑞声 、 华依科技 20cm涨停，奥比中光、 凡拓数创 、 凌云光 涨超10%， 瑞芯微 、 风语筑 亦强势涨停， 奥普特 、 东土科技 、 上纬新材 、 汉威科技 等多股跟涨。人形 机器人 概念同步回升，宇树科技大涨7.85%，总市值重回3000亿元上方。 消息面上，DeepSeek入股具身智能企业、多家大模型公司密集招聘 物理AI 人才，叠加 特斯拉 Optimus量产指引落地， 物理AI 赛道催化不断 。有机构认为， 机器人 主线正从硬件量产验证转向具身模型与数据，板块或重新迎来持续做多行情。 大模型公司争相押注物理AI 物理AI正成为大",
+     "source": "东方财富资讯",
+     "zh": "大模型公司集体下场！物理AI成必争之地 多股获机构扎堆调研(名单)"
+    },
+    {
+     "title": "重磅数据！AI金属爆拉 定价逻辑或重构(附股)",
+     "link": "https://finance.eastmoney.com/news/11139,202612083949904743.html",
+     "pubDate": "Tue, 08 Dec 2026 12:15:48 +0800",
+     "summary": "周二 AI金属大涨 ， 中洲特材 大涨超15%， 有研粉材 、 图南股份 等多股涨超10%。 自然资源部的最新数据显示，1—8月，全国探矿权出让成交金额 同比增长133.5% 。作为引领新一轮科技革命和产业变革的战略性技术，AI正在加速迭代，也成为 有色金属 新需求引擎。 中信证券 首席智库专家、金属行业首席分析师敖翀从AI产业链角度给出了具体的投资地图。 “AI产业发展是长期趋势，而其中材料的需求是实实在在的。”敖翀指出，大量流动性需要新的生产力载体，AI产业成为资本追逐的核心，这会改变市场对上游资源品的认知。 细分赛道中， PCB 产业链增长确定性较强 ； 锂 电 铜 箔产能已经相对过剩，",
+     "source": "东方财富资讯",
+     "zh": "重磅数据！AI金属爆拉 定价逻辑或重构(附股)"
+    },
+    {
+     "title": "12月8日港股午盘：恒指涨1.04% 药明生物领涨成分股",
+     "link": "https://stock.eastmoney.com/news/11770,202612083949902655.html",
+     "pubDate": "Tue, 08 Dec 2026 12:10:11 +0800",
+     "summary": "港股12月8日午盘走高，恒生指数收报22584.45点，涨232.59点，涨幅1.04%；恒生科技指数收报3558.69点，涨56.52点，涨幅1.61%。恒生指数成分股中 药明生物 、 药明康德 、 龙湖集团 涨幅居前， 宁德时代 、 蒙牛乳业 、 理想汽车-W 跌幅靠前。恒生科技指数成分股中 智谱 、 澜起科技 、 英诺赛科 涨幅居前， 海致科技集团 、 宁德时代 、 蔚来-SW 跌幅靠前。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定",
+     "source": "东方财富资讯",
+     "zh": "12月8日港股午盘：恒指涨1.04% 药明生物领涨成分股"
     },
     {
      "title": "Australia charges man who allegedly hired private investigator to spy for China",
@@ -2361,28 +2385,28 @@
      "zh": "Australia charges man who allegedly hired private investigator to spy for China"
     },
     {
-     "title": "Outfront Media CEO sees stronger operating leverage in 2027, calls AI a ‘massive tailwind’",
-     "link": "https://seekingalpha.com/news/4680187-outfront-media-ceo-sees-stronger-operating-leverage-in-2027-calls-ai-a-massive-tailwind?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 22:54:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Outfront Media CEO sees stronger operating leverage in 2027, calls AI a ‘massive tailwind’"
+     "title": "美股搞通宵 港股开盘时也能买卖中国资产ETF 哪些品种最受影响？",
+     "link": "https://stock.eastmoney.com/news/1426,202612083949899936.html",
+     "pubDate": "Tue, 08 Dec 2026 11:50:00 +0800",
+     "summary": "北京时间上午10点，港股开盘半小时，美国东部刚过晚上9点。过去这个时间，香港上市的互联网公司已有实时股价，持有这些公司的美国上市ETF却主要依靠少数隔夜交易平台成交。如今，同一篮子中国资产，投资者可以一边看港股行情，一边在美国证券交易所买卖相应ETF。 按纽约证券交易所旗下NYSE Arca、 纳斯达克 等交易所公布的安排，自美国东部时间12月6日晚起，美股进入 每周五天、每天约23小时 的交易周期。以NYSE Arca为例，新增隔夜时段从美东时间晚9点至次日凌晨4点，对应冬令时北京时间上午10点至下午5点。美国市场多开的这七小时，覆盖了港股和A股的大部分日间交易。 延长交易时间，对不同品种意",
+     "source": "东方财富资讯",
+     "zh": "美股搞通宵 港股开盘时也能买卖中国资产ETF 哪些品种最受影响？"
     },
     {
-     "title": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs",
-     "link": "https://seekingalpha.com/news/4680186-ast-spacemobile-reaffirms-1b-revenue-target-sees-in-house-rockets-halving-satellite-costs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Mon, 07 Dec 2026 22:50:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "AST SpaceMobile reaffirms $1B revenue target, sees in-house rockets halving satellite costs"
+     "title": "盘中直线涨停！一则消息引爆可控核聚变赛道",
+     "link": "https://stock.eastmoney.com/news/11134,202612083949898359.html",
+     "pubDate": "Tue, 08 Dec 2026 11:47:00 +0800",
+     "summary": "A股集体异动！ 今日（12月8日）盘中，A股各大指数集体拉升，截至午盘， 科创50指数涨超3% ，创业板指涨近2%，深证成指涨超1.70%，沪指涨0.90%。全市场上涨个股超过5100家。 其中， 可控核聚变 概念股盘中大幅异动 ， 兰石重装 、 合锻智能 、 王子新材 直线涨停， 中洲特材 、 西部超导 、 哈焊华通 、 中国核建 等纷纷大涨。 消息面上，据河南日报12月8日报道，近日，由中国科学院等离子体物理研究所承担研制的国际热核聚变实验堆（ITER）计划迎来关键节点， 首个诊断屏蔽模块（DSM）完成制造并交付 。该模块核心封堵盖板的焊接任务，由位于洛阳的 中国石油 天然气 第一建设有限",
+     "source": "东方财富资讯",
+     "zh": "盘中直线涨停！一则消息引爆可控核聚变赛道"
     },
     {
-     "title": "逢高就卖？甲骨文债单日大扩30个基点，十年期利差已像垃圾债",
-     "link": "https://wallstreetcn.com/articles/3787551",
-     "pubDate": "Tue, 08 Dec 2026 11:48:32 +0800",
-     "summary": "市场对AI企业的定价，开始从行业增长预期转向对融资能力和偿债风险的审视。 周日据高盛信用交易部门的分析，甲骨文债券在上周五遭遇明显抛售， 五年期信用违约互换（CDS）利差升至年内新高，单日利差扩大30个基点， 十年期债券信用利差升至395个基点，已经接近高收益“垃圾”债券市场的水平。 与之形成对比的是，亚马逊、微软和英伟达的同期限债券利差仅分别扩大2个、4个和7个基点，甲骨文成为超大规模云服务商中表现最差的发行人。 高盛信用交易员Thomas Pescatore认为， 超大规模云服务商债券尤其可能在反弹时遭到抛售 。 这场抛售发生在AI融资预期面临重新评估之际。OpenAI年化收入约为500亿",
-     "source": "华尔街见闻",
-     "zh": "逢高就卖？甲骨文债单日大扩30个基点，十年期利差已像垃圾债"
+     "title": "央行连续25个月增持！黄金资产迎配置资金流入(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612083949894930.html",
+     "pubDate": "Tue, 08 Dec 2026 11:39:51 +0800",
+     "summary": "中国央行 连续第25个月增持 黄金 ，国际金价自年内低点反弹超10%。机构认为，以 黄金 为代表的实物资产正迎来新一轮配置资金流入。 金价自年内低点反弹超10% 全球购金热潮延续 国家外汇管理局12月7日更新的数据显示，11月末 中国黄金 储备报7894万盎司（约2455.31吨），环比增加64万盎司（约19.91吨），为 连续第25个月增持 。 本轮增持始于2024年11月，已累计增持614万盎司（约190.98吨）。其中，10月单月增持83万盎司创年内新高，11月增持节奏有所回落。至此，中国官方 黄金 储备规模已超越法国和意大利，升至全球第三，仅次于美国和德国。 国际金价同步走强。12月7",
+     "source": "东方财富资讯",
+     "zh": "央行连续25个月增持！黄金资产迎配置资金流入(名单)"
     },
     {
      "title": "山东政商要情（11.30—12.6）",
@@ -2391,30 +2415,6 @@
      "summary": "12月4日，山东先进制造业大会在济南召开。会议分析形势、交流经验、部署任务，以更加务实举措推动先进制造业高质量发展，为现代化强省建设提供坚实支撑。",
      "source": "经济观察网",
      "zh": "山东政商要情（11.30—12.6）"
-    },
-    {
-     "title": "中国11月出口同比增30.2%，进口同比增41.8%，创逾五年新高，前11个月集成电路出口实现倍增",
-     "link": "https://wallstreetcn.com/articles/3787563",
-     "pubDate": "Tue, 08 Dec 2026 11:16:01 +0800",
-     "summary": "周二（12月8日），中国海关总署公布的统计数据显示，中国11月出口（以美元计价）同比增30.2%，前值增35.2%；进口增41.8%， 为2021年5月以来最高 ，前值增41.6%；贸易顺差1175.4亿美元，前值1052.8亿美元。 今年前11个月，中国累计贸易顺差达1.16万亿美元，同比增长7.8%。 结构上， 出口动能正在向高技术产品集中。 前11个月高技术产品出口增长超过四成，集成电路、3D打印机出口实现倍增。与此同时，进口增速持续快于出口，机电产品、金属矿砂及农食产品进口均保持两位数增长。 前11个月，中国对全球近130个国家和地区进出口均实现增长，东盟、欧盟、美国以及共建“一带一路",
-     "source": "华尔街见闻",
-     "zh": "中国11月出口同比增30.2%，进口同比增41.8%，创逾五年新高，前11个月集成电路出口实现倍增"
-    },
-    {
-     "title": "又一“大肉签”！猎奇智能开盘大涨超400%，中一签浮盈约20万元",
-     "link": "https://wallstreetcn.com/articles/3787564",
-     "pubDate": "Tue, 08 Dec 2026 11:12:41 +0800",
-     "summary": "12月8日，国内光模块智能制造装备供应商猎奇智能（301661.SZ）正式登陆深交所创业板，首日股价表现强劲，成为近期A股市场备受关注的高收益新股。 受高速光模块产业链高景气度带动， 猎奇智能上市首日开盘报478元/股，较97.53元/股的发行价大涨361.4%。开盘后资金买盘持续涌入，股价进一步冲高，盘中涨幅一度突破400%。 按创业板每签500股计算，投资者若按盘中497元/股的价格卖出，中一签浮盈约19.97万元； 若按盘中最高价499.98元/股测算，单签最高浮盈超20万元 。 作为今日A股市场唯一上市的新股，其首日赚钱效应显著提振了市场对高端制造与光通信设备板块的关注度。 资本市场对",
-     "source": "华尔街见闻",
-     "zh": "又一“大肉签”！猎奇智能开盘大涨超400%，中一签浮盈约20万元"
-    },
-    {
-     "title": "后量子迁移倒计时：约两成美国园区网络设备、四成以上服务器面临更换",
-     "link": "https://wallstreetcn.com/articles/3787562",
-     "pubDate": "Tue, 08 Dec 2026 10:56:26 +0800",
-     "summary": "摩根大通在最新一份行业研究中说，随着量子计算和AI推动的网络攻击压力同时上升，美国企业园区网络的硬件更新周期正在拉长，原本被看作12到18个月的一轮替换，现在可能延续到2027年和2028年。 据摩根大通12月8日发布的报告，该行邀请研究机构650 Group联合创始人兼分析师Alan Weckel就后量子密码（PQC）对硬件与网络行业的影响进行讨论。 他们认为，美国园区网存量设备中约20%至25%需要更换，年初这一比例约为15%；企业数据中心的情况更差，四成以上服务器要么被替换，要么需要在前端加装设备。 Joseph Cardoso等人在文中写道： “企业已经不能再靠技术债和选择性升级来应付",
-     "source": "华尔街见闻",
-     "zh": "后量子迁移倒计时：约两成美国园区网络设备、四成以上服务器面临更换"
     },
     {
      "title": "U.S. State Department payment system hacked, shut down: NBC",
@@ -2431,6 +2431,22 @@
      "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
      "source": "CNBC",
      "zh": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow"
+    },
+    {
+     "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+     "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 00:38:00 GMT",
+     "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+     "source": "MarketWatch",
+     "zh": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst"
+    },
+    {
+     "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+     "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 00:27:00 GMT",
+     "summary": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+     "source": "MarketWatch",
+     "zh": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours"
     },
     {
      "title": "UAE investment platform Sarwa raises $40m",
@@ -2457,28 +2473,12 @@
      "zh": "AI encryption warnings prompt ‘panic and confusion’ in corporate America"
     },
     {
-     "title": "Metro Bank business customers shut out of accounts for several days",
-     "link": "https://www.finextra.com/newsarticle/48869/metro-bank-business-customers-shut-out-of-accounts-for-several-days?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Mon, 07 Dec 2026 18:54:00 GMT",
-     "summary": "Metro Bank says that it has finally fixed an outage that saw thousands of business customers locked out their accounts for several days.",
-     "source": "Finextra",
-     "zh": "Metro Bank business customers shut out of accounts for several days"
-    },
-    {
-     "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-     "pubDate": "Mon, 07 Dec 2026 12:58:00 -0500",
-     "summary": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
-     "source": "SEC",
-     "zh": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme"
-    },
-    {
-     "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-     "pubDate": "Mon, 07 Dec 2026 12:09:00 -0500",
-     "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
-     "source": "SEC",
-     "zh": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors"
+     "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+     "pubDate": "Mon, 07 Dec 2026 23:15:00 GMT",
+     "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+     "source": "MarketWatch",
+     "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
     }
    ]
   },

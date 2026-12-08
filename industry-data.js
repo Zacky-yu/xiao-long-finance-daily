@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/9 05:32:16",
+ "generated_at": "2026/12/9 05:52:18",
  "recent_days": 7,
  "industries": [
   {
@@ -922,6 +922,14 @@ window.INDUSTRY_DATA = {
      "zh": "JA launches European sales of 25.5% efficient back-contact modules"
     },
     {
+     "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+     "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
+     "pubDate": "Tue, 08 Dec 2026 12:34:46 -0500",
+     "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
+     "source": "Utility Dive",
+     "zh": "Carbon capture not financially viable without strict regulation, stakeholders say"
+    },
+    {
      "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
      "pubDate": "Tue, 08 Dec 2026 11:30:00 -0600",
@@ -946,12 +954,20 @@ window.INDUSTRY_DATA = {
      "zh": "Commercial Rooftop Solar Survives OBBB, Readies Self For Fresh Burst Of Activity"
     },
     {
-     "title": "Enhanced geothermal: too risky to finance, too important not to",
+     "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
+     "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
+     "pubDate": "Tue, 08 Dec 2026 11:42:00 -0500",
+     "summary": "The EV fast-charging network, created as part of Volkswagen&rsquo;s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
+     "source": "Utility Dive",
+     "zh": "Electrify America confirms life beyond VW’s 10-year funding commitment"
+    },
+    {
+     "title": "Enhanced geothermal is too risky to finance, but too important not to",
      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
      "pubDate": "Tue, 08 Dec 2026 10:59:59 -0500",
-     "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
+     "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
      "source": "Utility Dive",
-     "zh": "Enhanced geothermal: too risky to finance, too important not to"
+     "zh": "Enhanced geothermal is too risky to finance, but too important not to"
     },
     {
      "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
@@ -981,7 +997,7 @@ window.INDUSTRY_DATA = {
      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
      "link": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
      "pubDate": "Tue, 08 Dec 2026 09:38:58 -0500",
-     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep seven power plants from retiring as scheduled.",
+     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep power plants from retiring as scheduled.",
      "source": "Utility Dive",
      "zh": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision"
     },
@@ -1072,22 +1088,6 @@ window.INDUSTRY_DATA = {
      "summary": "December PV prices show polysilicon sellers holding to quotes with few transactions, while wafer and cell prices slide amid fierce price competition for modules.",
      "source": "PV Tech",
      "zh": "China’s PV prices remain stuck despite industry’s rebalancing efforts"
-    },
-    {
-     "title": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’",
-     "link": "https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/",
-     "pubDate": "Tue, 08 Dec 2026 10:14:35 +0000",
-     "summary": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
-     "source": "Energy Storage News",
-     "zh": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’"
-    },
-    {
-     "title": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity",
-     "link": "https://www.energy-storage.news/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity/",
-     "pubDate": "Tue, 08 Dec 2026 10:07:11 +0000",
-     "summary": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
-     "source": "Energy Storage News",
-     "zh": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity"
     }
    ]
   },
@@ -1298,6 +1298,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+     "pubDate": "Tue, 08 Dec 2026 21:37:02 +0000",
+     "summary": "Two private American Earth-observing satellites have captured imagery of the interior of China's robotic Shenlong space plane, whose activities are shrouded in secrecy.",
+     "source": "Space.com",
+     "zh": "American satellites capture interior of China's mysterious Shenlong space plane (photos)"
+    },
+    {
+     "title": "NASA Selects First Vendors for Space Weather Constellation",
+     "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+     "pubDate": "Tue, 08 Dec 2026 21:00:31 +0000",
+     "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scien",
+     "source": "NASA",
+     "zh": "NASA Selects First Vendors for Space Weather Constellation"
+    },
+    {
      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
      "link": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
      "pubDate": "Tue, 08 Dec 2026 21:00:00 +0000",
@@ -1394,14 +1410,6 @@ window.INDUSTRY_DATA = {
      "zh": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch"
     },
     {
-     "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
-     "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-     "pubDate": "Tue, 08 Dec 2026 17:48:26 +0000",
-     "summary": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the co",
-     "source": "NASA",
-     "zh": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance"
-    },
-    {
      "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
      "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
@@ -1416,14 +1424,6 @@ window.INDUSTRY_DATA = {
      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
      "source": "SpaceNews",
      "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
-    },
-    {
-     "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
-     "link": "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
-     "pubDate": "Tue, 08 Dec 2026 15:00:00 +0000",
-     "summary": "The first images from the Roman Space Telescope have been dropped and this one of the Carina Nebula Complex really blew our minds.",
-     "source": "Space.com",
-     "zh": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026"
     },
     {
      "title": "Astrion Launches a Platform to Help Troops Make Quicker Decisions",
@@ -1545,6 +1545,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+     "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+     "pubDate": "Tue, 08 Dec 2026 21:19:05 GMT",
+     "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+     "source": "Dark Reading",
+     "zh": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months"
+    },
     {
      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
      "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
@@ -1730,14 +1738,6 @@ window.INDUSTRY_DATA = {
      "zh": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk"
     },
     {
-     "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-     "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-     "pubDate": "Mon, 07 Dec 2026 15:55:18 GMT",
-     "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
-     "source": "Dark Reading",
-     "zh": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw"
-    },
-    {
      "title": "Lawmakers Probe Data Security at ID Verification Firms",
      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
      "pubDate": "Wed, 02 Dec 2026 15:17:48 +0000",
@@ -1753,6 +1753,14 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Obin, which deploys AI agents inside financial institutions&apos; existing tech stacks, raised a $28M Series A led by Peak XV, bringing its total funding to $35M (Natalie Breymeyer/Axios)",
+     "link": "https://www.techmeme.com/261208/p49#a261208p49",
+     "pubDate": "Tue, 08 Dec 2026 16:30:01 -0500",
+     "summary": "Natalie Breymeyer / Axios : Obin, which deploys AI agents inside financial institutions' existing tech stacks, raised a $28M Series A led by Peak XV, bringing its total funding to $35M &nbsp; &mdash;&nbsp; Obin, which builds AI agents for financial institutions, raised $28 million in Series A fundin",
+     "source": "Techmeme",
+     "zh": "Obin, which deploys AI agents inside financial institutions&apos; existing tech stacks, raised a $28M Series A led by Peak XV, bringing its total funding to $35M (Natalie Breymeyer/Axios)"
+    },
     {
      "title": "Vevo is shutting down in 2027",
      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
@@ -1781,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "After the Lead Detonation in Iowa",
      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
      "pubDate": "Tue, 08 Dec 2026 20:58:32 +0000",
-     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 42 # Comments: 4",
+     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 66 # Comments: 11",
      "source": "Hacker News",
      "zh": "After the Lead Detonation in Iowa"
     },
@@ -1792,14 +1800,6 @@ window.INDUSTRY_DATA = {
      "summary": "Russell Brandom / TechCrunch : Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z &nbsp; &mdash;&nbsp; How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a ",
      "source": "Techmeme",
      "zh": "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z (Russell Brandom/TechCrunch)"
-    },
-    {
-     "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET",
-     "link": "https://www.slcyber.io/research/nemesiis",
-     "pubDate": "Tue, 08 Dec 2026 20:40:56 +0000",
-     "summary": "Article URL: https://www.slcyber.io/research/nemesiis Comments URL: https://news.ycombinator.com/item?id=50814270 Points: 20 # Comments: 2",
-     "source": "Hacker News",
-     "zh": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET"
     },
     {
      "title": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June (Mark Gurman/Bloomberg)",
@@ -1813,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "What are OnlyFans creators really selling?",
      "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
      "pubDate": "Tue, 08 Dec 2026 20:38:55 +0000",
-     "summary": "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 14 # Comments: 22",
+     "summary": "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 21 # Comments: 34",
      "source": "Hacker News",
      "zh": "What are OnlyFans creators really selling?"
     },
@@ -1845,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
      "pubDate": "Tue, 08 Dec 2026 19:57:30 +0000",
-     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 21 # Comments: 1",
+     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 29 # Comments: 8",
      "source": "Hacker News",
      "zh": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
     },
@@ -1890,28 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "New York Times sues SpaceX to stop Grok from stealing news in real time"
     },
     {
-     "title": "YouTube CEO Neal Mohan urges lawmakers to extend a proposed federal film and TV tax credit to creator-led studios, make \"creator\" an official job category, more (Neal Mohan/Variety)",
-     "link": "https://www.techmeme.com/261208/p43#a261208p43",
-     "pubDate": "Tue, 08 Dec 2026 14:20:01 -0500",
-     "summary": "Neal Mohan / Variety : YouTube CEO Neal Mohan urges lawmakers to extend a proposed federal film and TV tax credit to creator-led studios, make &ldquo;creator&rdquo; an official job category, more &nbsp; &mdash;&nbsp; YouTube CEO Neal Mohan urges lawmakers to extend production tax incentive programs ",
-     "source": "Techmeme",
-     "zh": "YouTube CEO Neal Mohan urges lawmakers to extend a proposed federal film and TV tax credit to creator-led studios, make \"creator\" an official job category, more (Neal Mohan/Variety)"
-    },
-    {
      "title": "Vega",
      "link": "https://www.nianticspatial.com/blog/vega",
      "pubDate": "Tue, 08 Dec 2026 19:19:10 +0000",
-     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 124 # Comments: 26",
+     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 139 # Comments: 27",
      "source": "Hacker News",
      "zh": "Vega"
-    },
-    {
-     "title": "A.I. may threaten vital tool for digital security, NSA fears",
-     "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
-     "pubDate": "Tue, 08 Dec 2026 18:55:56 +0000",
-     "summary": "https://archive.ph/aWuLs Comments URL: https://news.ycombinator.com/item?id=50812735 Points: 28 # Comments: 37",
-     "source": "Hacker News",
-     "zh": "A.I. may threaten vital tool for digital security, NSA fears"
     },
     {
      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
@@ -1920,6 +1904,22 @@ window.INDUSTRY_DATA = {
      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
      "source": "Ars Technica",
      "zh": "Car prices to tick up as AI data centers gobble up chips needed by automakers"
+    },
+    {
+     "title": "Copilot Fusion",
+     "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "pubDate": "Tue, 08 Dec 2026 17:50:55 +0000",
+     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 110 # Comments: 69",
+     "source": "Hacker News",
+     "zh": "Copilot Fusion"
+    },
+    {
+     "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+     "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+     "pubDate": "Tue, 08 Dec 2026 17:19:39 +0000",
+     "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 49 # Comments: 29",
+     "source": "Hacker News",
+     "zh": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
     },
     {
      "title": "欧盟汽车新政瞄准中国，击中日本",
@@ -2001,6 +2001,38 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Firefox expands its free built-in VPN to iOS, no account required",
+     "link": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/",
+     "pubDate": "Tue, 08 Dec 2026 21:45:48 +0000",
+     "summary": "Mozilla today announced that it has started rolling out its free built-in VPN to Firefox users on iOS, offering 5GB of free VPN browsing per month without requiring an account. Here are the details. more…",
+     "source": "9to5Mac",
+     "zh": "Firefox expands its free built-in VPN to iOS, no account required"
+    },
+    {
+     "title": "Apple Intelligence has 20+ brand new features in iOS 27, here’s the full list",
+     "link": "https://9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/",
+     "pubDate": "Tue, 08 Dec 2026 21:42:07 +0000",
+     "summary": "iOS 27 includes many new features powered by the next generation of Apple Intelligence. Here are 20+ new Apple Intelligence features in iOS 27. more…",
+     "source": "9to5Mac",
+     "zh": "Apple Intelligence has 20+ brand new features in iOS 27, here’s the full list"
+    },
+    {
+     "title": "macOS 27.3 RC makes more changes to the new privacy Live Activity",
+     "link": "https://9to5mac.com/2026/12/08/macos-27-3-rc-makes-more-changes-to-the-new-privacy-live-activity/",
+     "pubDate": "Tue, 08 Dec 2026 21:38:19 +0000",
+     "summary": "macOS 27.3 includes new privacy controls for Full Disk Access and System & App Protection Override. One part of this is a new indicator that appears when an app is controlling another app. This has annoyed many Mac users throughout the macOS 27.3 beta cycle (me included), and this week’s RC brings m",
+     "source": "9to5Mac",
+     "zh": "macOS 27.3 RC makes more changes to the new privacy Live Activity"
+    },
+    {
+     "title": "The Ghost of Tsushima anime's first trailer delivers brief brutality",
+     "link": "https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/",
+     "pubDate": "Tue, 08 Dec 2026 21:26:13 +0000",
+     "summary": "The series is coming to Crunchyroll in 2028.",
+     "source": "Engadget",
+     "zh": "The Ghost of Tsushima anime's first trailer delivers brief brutality"
+    },
     {
      "title": "Pixel 11 Pro XL’s lowest price ever now includes the 1TB model, too",
      "link": "https://9to5google.com/2026/12/08/pixel-11-pro-xl-lowest-price/",
@@ -2114,14 +2146,6 @@ window.INDUSTRY_DATA = {
      "zh": "Today’s Android app deals and freebies: Grand Theft Auto Vice City, Drinking Game, more"
     },
     {
-     "title": "iPadOS 27.3 adds powerful new reason to use an Apple Pencil",
-     "link": "https://9to5mac.com/2026/12/08/ipados-27-3-adds-powerful-new-reason-to-use-an-apple-pencil/",
-     "pubDate": "Tue, 08 Dec 2026 19:58:54 +0000",
-     "summary": "iPadOS 27.3 launches next week packed with many new features, one of which is a clever new power that expands the Apple Pencil’s usefulness beyond art and note-taking. more…",
-     "source": "9to5Mac",
-     "zh": "iPadOS 27.3 adds powerful new reason to use an Apple Pencil"
-    },
-    {
      "title": "WHOOP’s 2026 recap reveals how over 3 million users slept, trained, and recovered",
      "link": "https://www.androidauthority.com/whoop-2026-year-in-review-3744128/",
      "pubDate": "Tue, 08 Dec 2026 19:55:07 +0000",
@@ -2154,22 +2178,6 @@ window.INDUSTRY_DATA = {
      "zh": "How easy is it to build your own speakers?"
     },
     {
-     "title": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
-     "link": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
-     "pubDate": "Tue, 08 Dec 2026 19:22:20 +0000",
-     "summary": "Meanwhile, Alice Huang reportedly wasn't the only Megaspeed executive in contact with China's spy agency.",
-     "source": "Engadget",
-     "zh": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China"
-    },
-    {
-     "title": "Apple 2026 holiday deals: The best prices still live on AirPods, MacBook Air, Apple Watch, much more",
-     "link": "https://9to5mac.com/2026/12/08/apple-2026-holiday-deals-now-live/",
-     "pubDate": "Tue, 08 Dec 2026 19:11:58 +0000",
-     "summary": "With the Amazon 2026 Holiday Sale now rolling and special Apple events live this week, we wanted to touch down this afternoon to make sure you get a shot to score AirPods Pro 3 at the wild $100 off (selling out quick!), AirPods 5 at the $89 shipped all-time low, and the new Silver (RED) AirPods Max ",
-     "source": "9to5Mac",
-     "zh": "Apple 2026 holiday deals: The best prices still live on AirPods, MacBook Air, Apple Watch, much more"
-    },
-    {
      "title": "Samsung cuts its 2027 smartphone production plan and the A series is most impacted",
      "link": "https://www.gsmarena.com/samsung_cuts_its_2027_smartphone_production_plan_and_the_a_series_is_most_impacted-news-75818.php",
      "pubDate": "Tue, 08 Dec 2026 20:03:02 +0100",
@@ -2184,14 +2192,6 @@ window.INDUSTRY_DATA = {
      "summary": "The TTArtisan TS 24mm F5.6 ASPH. is a manual-focus tilt-shift lens for full-frame and medium format mirrorless mounts priced at $329.",
      "source": "DPReview",
      "zh": "TTArtisan expands its tilt-shift range with a compact 24mm F5.6"
-    },
-    {
-     "title": "Mophie’s imperfect charging stand fixes my biggest frustration with AirPods Max 2",
-     "link": "https://9to5mac.com/2026/12/08/mophie-charging-stand-fixes-my-biggest-frustration-airpods-max-2/",
-     "pubDate": "Tue, 08 Dec 2026 19:00:00 +0000",
-     "summary": "Last year, I featured Mophie’s Max Charging Stand ($110.22, reg. $149.95) as a promising solution to my biggest complaint about AirPods Max: the lack of wireless charging. After using it for a while, I now consider it an essential accessory for my USB-C AirPods Max 2 ($449, reg. $549). If you apprec",
-     "source": "9to5Mac",
-     "zh": "Mophie’s imperfect charging stand fixes my biggest frustration with AirPods Max 2"
     },
     {
      "title": "UGREEN’s Maxidok Thunderbolt 5 dock hits a record low, $180 off",
@@ -2250,6 +2250,118 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Tariff refund flatters lululemon's margins, but heavy markdowns cut net income",
+     "link": "https://seekingalpha.com/news/4680526-tariff-refund-flatters-lululemons-margins-but-heavy-markdowns-cut-net-income?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:46:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tariff refund flatters lululemon's margins, but heavy markdowns cut net income"
+    },
+    {
+     "title": "Applied Aerospace names new COO",
+     "link": "https://seekingalpha.com/news/4680520-applied-aerospace-names-new-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:45:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Applied Aerospace names new COO"
+    },
+    {
+     "title": "TJX declares $0.48 dividend",
+     "link": "https://seekingalpha.com/news/4680538-tjx-declares-0_48-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:45:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "TJX declares $0.48 dividend"
+    },
+    {
+     "title": "PACCAR declares $1.80 dividend",
+     "link": "https://seekingalpha.com/news/4680537-paccar-declares-1_80-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:44:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "PACCAR declares $1.80 dividend"
+    },
+    {
+     "title": "Allstate Corporation 7.375% DEP PFD J declares $0.4609 dividend",
+     "link": "https://seekingalpha.com/news/4680535-allstate-corporation-7_375-percent-dep-pfd-j-declares-0_4609-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:43:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Allstate Corporation 7.375% DEP PFD J declares $0.4609 dividend"
+    },
+    {
+     "title": "GameStop sees collectibles account for more than half its quarterly revenue",
+     "link": "https://seekingalpha.com/news/4680493-gamestop-sees-collectibles-account-for-more-than-half-its-quarterly-revenue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 16:43:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GameStop sees collectibles account for more than half its quarterly revenue"
+    },
+    {
+     "title": "北约秘书长吕特：在我任期内，我深知预算谈判的艰难以及达成协议的艰辛",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950475636.html",
+     "pubDate": "Wed, 09 Dec 2026 05:39:37 +0800",
+     "summary": "北约秘书长吕特：（就美国总统特朗普威胁从欧洲撤军一事）在我任期内，我深知预算谈判的艰难以及达成协议的艰辛。但我也了解本届美国政府、这位总统及其团队，他们为北约和乌克兰所做的一切令人惊叹，非常了不起。因此，我对本届美国政府充满信心。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "北约秘书长吕特：在我任期内，我深知预算谈判的艰难以及达成协议的艰辛"
+    },
+    {
+     "title": "Congress scrambles to avoid government shutdown looming days away",
+     "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+     "pubDate": "Tue, 08 Dec 2026 21:38:30 GMT",
+     "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
+     "source": "CNBC",
+     "zh": "Congress scrambles to avoid government shutdown looming days away"
+    },
+    {
+     "title": "Lululemon says it will exit footwear category, reports declining sales",
+     "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+     "pubDate": "Tue, 08 Dec 2026 21:36:51 GMT",
+     "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+     "source": "CNBC",
+     "zh": "Lululemon says it will exit footwear category, reports declining sales"
+    },
+    {
+     "title": "纽约期金失守3780美元/盎司，日内跌0.14%",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950475282.html",
+     "pubDate": "Wed, 09 Dec 2026 05:36:08 +0800",
+     "summary": "纽约期金失守3780美元/盎司，日内跌0.14%。 （文章来源： 东方财富 (国际)快讯）",
+     "source": "东方财富股票",
+     "zh": "纽约期金失守3780美元/盎司，日内跌0.14%"
+    },
+    {
+     "title": "金德摩根预测2027年资本支出将增加",
+     "link": "https://stock.eastmoney.com/news/1611,202612093950475117.html",
+     "pubDate": "Wed, 09 Dec 2026 05:35:12 +0800",
+     "summary": "金德摩根 （KMI）预计，受 天然气 基础设施及扩建项目需求强劲的推动，2027年的资本支出将有所增加。 美国管道公司正受益于二叠纪盆地强劲的石油和 天然气 产量，而霍尔木兹海峡 航运 的不确定性则助推了对美国产燃料的需求。 金德摩根 表示，计划在可自由支配的资本支出上投资约44亿美元，包括扩建项目和对合资企业的出资，而2026年的预测为34亿美元。 不过，该公司预计2027年经调整后每股收益为1.50美元，而2026年的预测值约为1.56美元。 这家管道运营商预计，2027年的调整后息税折旧及摊销前利润（EBITDA）将达到近92亿美元，而2026年为91亿美元。 （文章来源：华尔街见闻）",
+     "source": "东方财富股票",
+     "zh": "金德摩根预测2027年资本支出将增加"
+    },
+    {
+     "title": "美股大类资产类ETF涨跌各异",
+     "link": "https://stock.eastmoney.com/news/1436,202612093950475026.html",
+     "pubDate": "Wed, 09 Dec 2026 05:35:12 +0800",
+     "summary": "周二（12月8日），恐慌指数做多收跌4.17%， 黄金 ETF跌0.51%， 农产品 基金、罗素2000指数ETF至少跌0.35%，美国 房地产 ETF、美国国债20+年ETF至少跌0.31%，日元做多跌0.25%，欧元做多跌0.05%。 做多美元指数收涨0.07%，大豆基金涨0.27%，标普500 ETF涨0.45%，导致ETF涨0.61%，新兴市场ETF涨0.67%， 纳斯达克 100 ETF涨0.86%，美国布伦特油价基金涨1.4%。 （文章来源：华尔街见闻）",
+     "source": "东方财富股票",
+     "zh": "美股大类资产类ETF涨跌各异"
+    },
+    {
+     "title": "ServiceNow预计将于2027年第一季度推出后量子密码学产品",
+     "link": "https://finance.eastmoney.com/news/1416,202612093950475525.html",
+     "pubDate": "Wed, 09 Dec 2026 05:33:39 +0800",
+     "summary": "ServiceNow预计将于2027年第一季度推出后量子密码学产品。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "ServiceNow预计将于2027年第一季度推出后量子密码学产品"
+    },
+    {
+     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 21:30:00 GMT",
+     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+     "source": "MarketWatch",
+     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
+    },
+    {
      "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
      "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
      "pubDate": "Tue, 08 Dec 2026 21:26:00 GMT",
@@ -2258,92 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "Aside from tech, U.S. stocks are actually holding up this quarter"
     },
     {
-     "title": "Jiade Limited announces 1-for-20 share consolidation to maintain Nasdaq listing",
-     "link": "https://seekingalpha.com/news/4680515-jiade-limited-announces-1-forminus-20-share-consolidation-to-maintain-nasdaq-listing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:25:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Jiade Limited announces 1-for-20 share consolidation to maintain Nasdaq listing"
-    },
-    {
-     "title": "Mama's Creations GAAP EPS of -$0.03 misses by $0.09, revenue of $53.9M misses by $2.06M",
-     "link": "https://seekingalpha.com/news/4680518-mamas-creations-gaap-eps-of-0_03-misses-by-0_09-revenue-of-53_9m-misses-by-2_06m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:24:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Mama's Creations GAAP EPS of -$0.03 misses by $0.09, revenue of $53.9M misses by $2.06M"
-    },
-    {
-     "title": "ServiceNow预计将于2027年第一季度推出后量子密码产品",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950474586.html",
-     "pubDate": "Wed, 09 Dec 2026 05:24:30 +0800",
-     "summary": "ServiceNow预计将于2027年第一季度推出后量子密码产品。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "ServiceNow预计将于2027年第一季度推出后量子密码产品"
-    },
-    {
-     "title": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS",
-     "link": "https://seekingalpha.com/news/4680517-earnings-snapshot-lululemon-athletica-q3-sales-top-234b-as-tariff-refunds-lift-eps?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:24:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Earnings Snapshot: Lululemon Athletica Q3 sales top $2.34B as tariff refunds lift EPS"
-    },
-    {
-     "title": "中概股涨跌不一，纳斯达克中国金龙指数涨0.06%",
-     "link": "https://finance.eastmoney.com/news/11228,202612093950474384.html",
-     "pubDate": "Wed, 09 Dec 2026 05:23:19 +0800",
-     "summary": "当地时间12月8日，中概股涨跌不一， 纳斯达克 中国金龙指数涨0.06%， 雾芯科技 涨超6%， 哔哩哔哩 、 好未来 涨超3%， 拼多多 、 富途控股 、 金山云 涨超2%， 理想汽车 跌超6%， 百胜中国 、 蔚来 跌超2%， 百度 集团、 携程 集团、小鹏 汽车 跌超1%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "中概股涨跌不一，纳斯达克中国金龙指数涨0.06%"
-    },
-    {
-     "title": "Diversified Healthcare Trust launches $50M share repurchase program",
-     "link": "https://seekingalpha.com/news/4680509-diversified-healthcare-trust-launches-50m-share-repurchase-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:22:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Diversified Healthcare Trust launches $50M share repurchase program"
-    },
-    {
-     "title": "Navan, Inc. Non-GAAP EPS of $0.17 beats by $0.05, revenue of $273.5M beats by $19.13M",
-     "link": "https://seekingalpha.com/news/4680516-navan-inc-non-gaap-eps-of-0_17-beats-by-0_05-revenue-of-273_5m-beats-by-19_13m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:22:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Navan, Inc. Non-GAAP EPS of $0.17 beats by $0.05, revenue of $273.5M beats by $19.13M"
-    },
-    {
-     "title": "HII announces CFO transition",
-     "link": "https://seekingalpha.com/news/4680513-hii-announces-cfo-transition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:21:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "HII announces CFO transition"
-    },
-    {
      "title": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕",
-     "link": "https://finance.eastmoney.com/news/11228,202612093950474488.html",
+     "link": "https://stock.eastmoney.com/news/11228,202612093950474488.html",
      "pubDate": "Wed, 09 Dec 2026 05:20:57 +0800",
      "summary": "知名 苹果 爆料人马克·古尔曼在最新文章中披露， 苹果 正争取在2027年底前推出一款由 人工智能 驱动的桌面 机器人 。这款设备是 苹果 智能显示器HomeView的 机器人 版本，配备一块约9英寸的屏幕，可以通过机械臂调整屏幕的位置和朝向。 知情人士称， 苹果 工程团队正以2027年底前达到上市条件为目标 ，营销团队也在为明年发布新品做准备。苹果内部讨论过最早在 明年6月的全球开发者大会（WWDC）上提前展示这款设备 ，但尚未作出决定。此前，软硬件研发遇阻，一度让部分员工认为产品可能推迟到2028年问世。 对于最新报道，苹果发言人拒绝置评。 今年10月亮相的首款 HomeView ，是苹果",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕"
-    },
-    {
-     "title": "超微电脑回应美国司法部新起诉书 称未被指控有任何不当行为",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950473076.html",
-     "pubDate": "Wed, 09 Dec 2026 05:17:26 +0800",
-     "summary": "超微电脑 表示，该公司未被指控存在任何不当行为，也从未成为美国司法部针对前关联人员调查的对象。司法部修订后的起诉书涉及2026年3月对三名 超微电脑 前关联人员提出的指控。 超微电脑 称没有向受限制方销售受出口管制的产品，继续自愿配合美国政府对此事的调查。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "超微电脑回应美国司法部新起诉书 称未被指控有任何不当行为"
-    },
-    {
-     "title": "Nvidia&apos;s credit rating could be next casualty of Jensen Huang scandal",
-     "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-     "pubDate": "Tue, 08 Dec 2026 21:17:10 GMT",
-     "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
-     "source": "CNBC",
-     "zh": "Nvidia&apos;s credit rating could be next casualty of Jensen Huang scandal"
     },
     {
      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
@@ -2354,22 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
     },
     {
-     "title": "新思科技Q4营收盈利同比大增，下季指引高于预期",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950472651.html",
-     "pubDate": "Wed, 09 Dec 2026 05:14:45 +0800",
-     "summary": "新 思科 技第四季度营收同比增长16%，至26.1亿美元；调整后每股收益4.42美元，上年同期为2.90美元。新 思科 技预计第一季度调整后每股收益5.24至5.30美元（市场预期4.47美元），营收28.3亿至28.8亿美元（市场预期26.4亿美元），均高于市场预期。公司维持2027年调整后每股收益指引19.04至19.12美元（市场预期18.80美元），营收111亿至112亿美元（市场预期109.6亿美元）。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "新思科技Q4营收盈利同比大增，下季指引高于预期"
-    },
-    {
-     "title": "也门政府谴责胡塞武装袭击沙特天然气设施",
-     "link": "https://finance.eastmoney.com/news/1959,202612093950474111.html",
-     "pubDate": "Wed, 09 Dec 2026 05:13:39 +0800",
-     "summary": "当地时间8日，也门外交部和侨民事务部发表声明，强烈谴责胡塞武装持续对沙特阿拉伯发动袭击。声明称，胡塞武装近期使用 无人机 袭击了沙特海米斯穆谢特的一处 天然气 设施，造成多人受伤，此次袭击严重侵犯沙特主权，违反国际法和国际人道主义法，威胁平民及重要基础设施安全。声明重申，也门共和国坚定支持沙特阿拉伯，支持沙特为维护国家主权、保障安全与稳定所采取的措施，并呼吁国际社会采取行动，制止此类袭击。声明同时强调，应尊重地区国家主权，遵守睦邻友好原则，并祝愿伤者早日康复。（央视新闻） （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "也门政府谴责胡塞武装袭击沙特天然气设施"
-    },
-    {
      "title": "全球库存重建与中东产能复苏，美国下调今明两年油价及汽油价格预期",
      "link": "https://wallstreetcn.com/articles/3787637",
      "pubDate": "Wed, 09 Dec 2026 05:06:00 +0800",
@@ -2378,12 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "全球库存重建与中东产能复苏，美国下调今明两年油价及汽油价格预期"
     },
     {
-     "title": "全球债务总存量攀升至372万亿美元历史新高",
+     "title": "政府与AI企业竞逐资本，全球债务总存量攀升至372万亿美元历史新高",
      "link": "https://wallstreetcn.com/articles/3787640",
      "pubDate": "Wed, 09 Dec 2026 05:05:24 +0800",
      "summary": "在利率维持结构性高位的背景下，各国政府与AI企业正竞相争夺全球资金， 推动截至今年第三季度末的全球债务总存量攀升至372万亿美元的历史新高。 12月8日据路透报道，国际金融协会（IIF）数据显示， 今年第三季度全球债务增加逾6万亿美元 。 今年前三个季度，累计新增规模则超过16万亿美元，其中美国的借贷增幅居前。 随着AI融资需求激增与政府赤字高企并行，全球资本市场的资金争夺正趋于白热化。 IIF指出，明年AI相关融资规模可能达到1万亿美元，而目前各国政府赤字已吸纳了约五分之一的全球储蓄。 资金供需失衡与高利率环境正在重塑资产定价逻辑。 当前美国10年期国债收益率横盘于5% ，市场普遍预计美联储",
      "source": "华尔街见闻",
-     "zh": "全球债务总存量攀升至372万亿美元历史新高"
+     "zh": "政府与AI企业竞逐资本，全球债务总存量攀升至372万亿美元历史新高"
     },
     {
      "title": "谷歌改写AI成图创作逻辑：发布第三代图像模型Nano Banana 3，实现精准编辑与多轮一致性",
@@ -2472,22 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "面对AI威胁互联网加密基础设施的担忧， Anthropic 紧急宣布， 即日起禁止旗下AI工具Claude被用于破解现实世界系统中的加密算法 。 （来源： Anthropic 官网） 公告称，新增的安全限制面向 旨在破解密码技术的研究 ，例如研究如何攻击现行标准算法、用于替代这些算法的后量子算法，或如何攻破安全 通信 协议的设计，亦 禁止用Claude来解决构成这些加密算法安全基础的数学问题 。 这些措施适用于所有用户 ，包括能够接触到未公开前沿模型的 网络安全 验证计划（Cyber Verification Program）用户。 据悉，新增的安全限制已经应用于 Fable 5.2/Myth",
      "source": "东方财富资讯",
      "zh": "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术"
-    },
-    {
-     "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
-     "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
-     "pubDate": "Tue, 08 Dec 2026 19:25:06 GMT",
-     "summary": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
-     "source": "Financial Times",
-     "zh": "US regulators keep Citi under consent orders in blow to turnaround effort"
-    },
-    {
-     "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-     "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 19:12:00 GMT",
-     "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-     "source": "MarketWatch",
-     "zh": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager."
     }
    ]
   },

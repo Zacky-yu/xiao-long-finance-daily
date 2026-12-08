@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/9 05:52:18",
+ "generated_at": "2026/12/9 06:12:06",
  "recent_days": 7,
  "industries": [
   {
@@ -97,14 +97,6 @@
      "zh": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版"
     },
     {
-     "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
-     "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
-     "pubDate": "Tue, 08 Dec 2026 15:00:50 +0000",
-     "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
-     "source": "KDnuggets",
-     "zh": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial"
-    },
-    {
      "title": "Nano Banana 3 brings precise creative control to your images",
      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
      "pubDate": "Tue, 08 Dec 2026 14:20:38 +0000",
@@ -119,14 +111,6 @@
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月8日报道，今日凌晨，Codex推出Capture插件，用户使用该插件 可以一句话录制应用或项目的实际运行过程 ，并 对录制素材进行剪辑 ，制作出可以直接分享的演示视频。 用户只需要告诉Codex想要展示哪些内容，AI就可以自行规划演示流程、操作应用、录制画面，并在后期 添加字幕、局部放大、鼠标动画、隐私信息遮挡 等效果。 ▲Capture插件上线（图源：X） 比如下面这个模仿《纪念碑谷》风格开发的小游戏Demo，就是用Capture一句话搞定的。 智东西对Capture插件的本地安装文件进行拆解后发现，其中 ",
      "source": "智东西",
      "zh": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙"
-    },
-    {
-     "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
-     "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
-     "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
-     "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
-     "source": "KDnuggets",
-     "zh": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow"
     },
     {
      "title": "LibTV扛住压力，再迎重量级选手：阿里HappyWan首发",
@@ -225,14 +209,6 @@
      "zh": "AI’s cryptography scare exposed a communication problem that isn’t going away"
     },
     {
-     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
-     "link": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-     "pubDate": "Mon, 07 Dec 2026 17:00:00 +0000",
-     "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
-     "source": "KDnuggets",
-     "zh": "Scrape Images, PDFs, and Videos with Python in 2 Lines"
-    },
-    {
      "title": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源",
      "link": "https://zhidx.com/p/618154.html",
      "pubDate": "Tue, 08 Dec 2026 00:01:28 +0800",
@@ -247,6 +223,30 @@
      "summary": "智东西 编译 | 程茜 编辑 | 心缘 智东西12月7日消息，刚刚，美国商业太空公司蓝色起源（Blue Origin）宣布完成 超100亿美元（约合人民币666亿元） 融资，估值超 1400亿美元（约合人民币9330亿元） ，投资者包括 亚马逊、英伟达、OpenAI 等。 蓝色起源由亚马逊创始人杰夫·贝索斯（Jeff Bezos）于 2000年 创办。 这是蓝色起源 首次引入外部融资 ，此次超额认购的A轮融资由美国投资公司Coatue和贝索斯领投，Accel、富达管理研究公司、富兰克林邓普顿、高盛、摩根大通、亚马逊、英伟达和OpenAI等参投。 该公司的公告称，本轮资金将推动New Glenn",
      "source": "智东西",
      "zh": "融资666亿！英伟达OpenAI，投了马斯克劲敌"
+    },
+    {
+     "title": "史上最大并购案，黄了！",
+     "link": "https://zhidx.com/p/618102.html",
+     "pubDate": "Mon, 07 Dec 2026 21:55:12 +0800",
+     "summary": "智东西 作者 | 王涵 编辑 | 心缘 特斯拉与SpaceX的合并谈判，告吹了 。 智东西12月7日消息，特斯拉今日向美国证券交易委员会（SEC）提交的Form 8-K文件显示，双方未能就潜在合并交易的具体条款达成一致，其中包括估值问题，因此 决定终止谈判 。特斯拉为此次交易成立的特别委员会也随之解散，聘请的顾问团队同步终止合作。 ▲Form 8-K文件原文 特斯拉成立于2003年，最初由Martin Eberhard和Marc Tarpenning创立，埃隆·马斯克（Elon Musk）于2004年作为早期投资人加入，后在2008年出任特斯拉CEO。 最初特斯拉以电动汽车起家，目前业务已覆盖",
+     "source": "智东西",
+     "zh": "史上最大并购案，黄了！"
+    },
+    {
+     "title": "GPT-6.3，曝光了！效果拉爆Gemini",
+     "link": "https://zhidx.com/p/617787.html",
+     "pubDate": "Mon, 07 Dec 2026 20:17:38 +0800",
+     "summary": "智东西 作者 | 毕伟豪 编辑｜心缘 对不起Gemini大人，我又要爬墙头了！ 智东西12月7日报道，这几天，社交媒体上忽然流窜出 一大批疑似GPT-6.3 Astra灰度测试的帖子 ，其中有一段由 AI纯代码生成的海上木船动画 ，引发热议。 这段动画的效果可谓是相当炸裂 ，能看到小木船在汹涌的海浪中浮浮沉沉，最终被拍散，整个画面非常生动。 更有意思的是，OpenAI官方虽然还没动静， 但Codex负责人Tibo却疑似已经下场“预热” ，他在深夜点赞了一条有关新模型灰测的帖子，还在另一条演示帖下留下了一个耐人寻味的“？”，引人遐想。 回顾刚刚过去的11月， OpenAI的风头确实被两位老对手抢",
+     "source": "智东西",
+     "zh": "GPT-6.3，曝光了！效果拉爆Gemini"
+    },
+    {
+     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "pubDate": "Mon, 07 Dec 2026 11:21:08 +0000",
+     "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
+     "source": "MIT Tech Review AI",
+     "zh": "OpenAI’s chief scientist: “We must establish a stopping point”"
     }
    ]
   },
@@ -849,6 +849,14 @@
    "total": 9,
    "items": [
     {
+     "title": "5 Energy Stocks to Watch as a Record El Niño Warms the Winter",
+     "link": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-a-Record-El-Nio-Warms-the-Winter.html",
+     "pubDate": "Tue, 08 Dec 2026 16:00:00 -0600",
+     "summary": "The U.S. snow season was running at 51% of average in late November, and meteorologist Ben Noll, writing about New York's Hudson Valley, advised that \"Patience will be required for the first snow day.\" The cause is an El Niño that the World Meteorological Organization says is the strongest since mod",
+     "source": "OilPrice",
+     "zh": "5 Energy Stocks to Watch as a Record El Niño Warms the Winter"
+    },
+    {
      "title": "Electrified Homes Could Cut Energy Bills by up to 76%, Study Finds",
      "link": "https://oilprice.com/Energy/Energy-General/Electrified-Homes-Could-Cut-Energy-Bills-by-up-to-76-Study-Finds.html",
      "pubDate": "Tue, 08 Dec 2026 15:00:00 -0600",
@@ -921,22 +929,6 @@
      "zh": "JA launches European sales of 25.5% efficient back-contact modules"
     },
     {
-     "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
-     "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
-     "pubDate": "Tue, 08 Dec 2026 12:34:46 -0500",
-     "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
-     "source": "Utility Dive",
-     "zh": "Carbon capture not financially viable without strict regulation, stakeholders say"
-    },
-    {
-     "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
-     "pubDate": "Tue, 08 Dec 2026 11:30:00 -0600",
-     "summary": "The United States sanctioned an international shipping network Tuesday that it says transported hundreds of millions of dollars' worth of Iranian oil, including shipments involving vessels linked to Iran's Revolutionary Guards. The man allegedly running the operation, Viktor Baranskyi, is a former U",
-     "source": "OilPrice",
-     "zh": "U.S. Sanctions Oil Smuggling Network With Russian Ties"
-    },
-    {
      "title": "Sustainability: Promising potential",
      "link": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential/",
      "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
@@ -953,20 +945,12 @@
      "zh": "Commercial Rooftop Solar Survives OBBB, Readies Self For Fresh Burst Of Activity"
     },
     {
-     "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
-     "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
-     "pubDate": "Tue, 08 Dec 2026 11:42:00 -0500",
-     "summary": "The EV fast-charging network, created as part of Volkswagen&rsquo;s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
-     "source": "Utility Dive",
-     "zh": "Electrify America confirms life beyond VW’s 10-year funding commitment"
-    },
-    {
-     "title": "Enhanced geothermal is too risky to finance, but too important not to",
+     "title": "Enhanced geothermal: too risky to finance, too important not to",
      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
      "pubDate": "Tue, 08 Dec 2026 10:59:59 -0500",
-     "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
+     "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
      "source": "Utility Dive",
-     "zh": "Enhanced geothermal is too risky to finance, but too important not to"
+     "zh": "Enhanced geothermal: too risky to finance, too important not to"
     },
     {
      "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
@@ -996,7 +980,7 @@
      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
      "link": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
      "pubDate": "Tue, 08 Dec 2026 09:38:58 -0500",
-     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep power plants from retiring as scheduled.",
+     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep seven power plants from retiring as scheduled.",
      "source": "Utility Dive",
      "zh": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision"
     },
@@ -1087,6 +1071,22 @@
      "summary": "December PV prices show polysilicon sellers holding to quotes with few transactions, while wafer and cell prices slide amid fierce price competition for modules.",
      "source": "PV Tech",
      "zh": "China’s PV prices remain stuck despite industry’s rebalancing efforts"
+    },
+    {
+     "title": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’",
+     "link": "https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/",
+     "pubDate": "Tue, 08 Dec 2026 10:14:35 +0000",
+     "summary": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
+     "source": "Energy Storage News",
+     "zh": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’"
+    },
+    {
+     "title": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity",
+     "link": "https://www.energy-storage.news/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity/",
+     "pubDate": "Tue, 08 Dec 2026 10:07:11 +0000",
+     "summary": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support.",
+     "source": "Energy Storage News",
+     "zh": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity"
     }
    ]
   },
@@ -1545,6 +1545,22 @@
    "total": 5,
    "items": [
     {
+     "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+     "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+     "pubDate": "Tue, 08 Dec 2026 16:55:55 -0500",
+     "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+     "source": "BleepingComputer",
+     "zh": "AGCO cyberattack disrupts manufacturing, delays customer orders"
+    },
+    {
+     "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+     "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+     "pubDate": "Tue, 08 Dec 2026 21:38:32 GMT",
+     "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+     "source": "Dark Reading",
+     "zh": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem"
+    },
+    {
      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
      "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
      "pubDate": "Tue, 08 Dec 2026 21:19:05 GMT",
@@ -1599,14 +1615,6 @@
      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
      "source": "BleepingComputer",
      "zh": "New macOS malware hides remote access behind virtual display"
-    },
-    {
-     "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-     "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-     "pubDate": "Tue, 08 Dec 2026 13:41:02 -0500",
-     "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-     "source": "BleepingComputer",
-     "zh": "Windows 11 KB5135566 & KB5131087 cumulative updates released"
     },
     {
      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
@@ -1729,14 +1737,6 @@
      "zh": "FBI: Artex Won't Wait for Human-Speed Containment Measures"
     },
     {
-     "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-     "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-     "pubDate": "Mon, 07 Dec 2026 18:20:28 GMT",
-     "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-     "source": "Dark Reading",
-     "zh": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk"
-    },
-    {
      "title": "Lawmakers Probe Data Security at ID Verification Firms",
      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
      "pubDate": "Wed, 02 Dec 2026 15:17:48 +0000",
@@ -1752,6 +1752,22 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Dario Amodei says Anthropic is \"broadly happy to see\" state AI safety bills unveiled this week, expects \"movement on serious efforts in Congress\" next month (Dario Amodei/@darioamodei)",
+     "link": "https://www.techmeme.com/261208/p51#a261208p51",
+     "pubDate": "Tue, 08 Dec 2026 17:05:00 -0500",
+     "summary": "Dario Amodei / @darioamodei : Dario Amodei says Anthropic is &ldquo;broadly happy to see&rdquo; state AI safety bills unveiled this week, expects &ldquo;movement on serious efforts in Congress&rdquo; next month &nbsp; &mdash;&nbsp; We're starting to see state AI safety bills this week, and I expect ",
+     "source": "Techmeme",
+     "zh": "Dario Amodei says Anthropic is \"broadly happy to see\" state AI safety bills unveiled this week, expects \"movement on serious efforts in Congress\" next month (Dario Amodei/@darioamodei)"
+    },
+    {
+     "title": "The SEC proposes changes to let broker-dealers more easily hold customers&apos; crypto and tokenized securities, and to create protections for non-security crypto (Lydia Beyoud/Bloomberg)",
+     "link": "https://www.techmeme.com/261208/p50#a261208p50",
+     "pubDate": "Tue, 08 Dec 2026 16:55:00 -0500",
+     "summary": "Lydia Beyoud / Bloomberg : The SEC proposes changes to let broker-dealers more easily hold customers' crypto and tokenized securities, and to create protections for non-security crypto &nbsp; &mdash;&nbsp; The Securities and Exchange Commission proposed changes on Tuesday that would allow broker-dea",
+     "source": "Techmeme",
+     "zh": "The SEC proposes changes to let broker-dealers more easily hold customers&apos; crypto and tokenized securities, and to create protections for non-security crypto (Lydia Beyoud/Bloomberg)"
+    },
     {
      "title": "Obin, which deploys AI agents inside financial institutions&apos; existing tech stacks, raised a $28M Series A led by Peak XV, bringing its total funding to $35M (Natalie Breymeyer/Axios)",
      "link": "https://www.techmeme.com/261208/p49#a261208p49",
@@ -1788,7 +1804,7 @@
      "title": "After the Lead Detonation in Iowa",
      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
      "pubDate": "Tue, 08 Dec 2026 20:58:32 +0000",
-     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 66 # Comments: 11",
+     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 87 # Comments: 18",
      "source": "Hacker News",
      "zh": "After the Lead Detonation in Iowa"
     },
@@ -1807,14 +1823,6 @@
      "summary": "Mark Gurman / Bloomberg : Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June &nbsp; &mdash;&nbsp; Apple Inc. is pushing to introduce a robotic version of its new HomeView device next year, lo",
      "source": "Techmeme",
      "zh": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June (Mark Gurman/Bloomberg)"
-    },
-    {
-     "title": "What are OnlyFans creators really selling?",
-     "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
-     "pubDate": "Tue, 08 Dec 2026 20:38:55 +0000",
-     "summary": "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 21 # Comments: 34",
-     "source": "Hacker News",
-     "zh": "What are OnlyFans creators really selling?"
     },
     {
      "title": "US government loosens block on wind power approvals",
@@ -1844,17 +1852,9 @@
      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
      "pubDate": "Tue, 08 Dec 2026 19:57:30 +0000",
-     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 29 # Comments: 8",
+     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 42 # Comments: 16",
      "source": "Hacker News",
      "zh": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
-    },
-    {
-     "title": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance&apos;s founder forbade distillation (Claudia Chong/The Information)",
-     "link": "https://www.techmeme.com/261208/p45#a261208p45",
-     "pubDate": "Tue, 08 Dec 2026 14:55:15 -0500",
-     "summary": "Claudia Chong / The Information : Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance's founder forbade distillation &nbsp; &mdash;&nbsp; ByteDance CEO Rubo Liang is taking charge of AI development for the company as it tr",
-     "source": "Techmeme",
-     "zh": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance&apos;s founder forbade distillation (Claudia Chong/The Information)"
     },
     {
      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
@@ -1873,14 +1873,6 @@
      "zh": "Microsoft president says AI models converse using \"language\" humans don't understand"
     },
     {
-     "title": "Mottu, which runs a fleet of about 250K rental motorcycles for delivery drivers in Brazil and Mexico, raised $125M led by Uber at a $1.2B post-money valuation (Jagmeet Singh/TechCrunch)",
-     "link": "https://www.techmeme.com/261208/p44#a261208p44",
-     "pubDate": "Tue, 08 Dec 2026 14:40:01 -0500",
-     "summary": "Jagmeet Singh / TechCrunch : Mottu, which runs a fleet of about 250K rental motorcycles for delivery drivers in Brazil and Mexico, raised $125M led by Uber at a $1.2B post-money valuation &nbsp; &mdash;&nbsp; Uber is backing Brazilian motorcycle rental startup Mottu as the U.S. ride-hailing giant lo",
-     "source": "Techmeme",
-     "zh": "Mottu, which runs a fleet of about 250K rental motorcycles for delivery drivers in Brazil and Mexico, raised $125M led by Uber at a $1.2B post-money valuation (Jagmeet Singh/TechCrunch)"
-    },
-    {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
      "pubDate": "Tue, 08 Dec 2026 19:22:29 +0000",
@@ -1892,7 +1884,7 @@
      "title": "Vega",
      "link": "https://www.nianticspatial.com/blog/vega",
      "pubDate": "Tue, 08 Dec 2026 19:19:10 +0000",
-     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 139 # Comments: 27",
+     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 158 # Comments: 31",
      "source": "Hacker News",
      "zh": "Vega"
     },
@@ -1908,7 +1900,7 @@
      "title": "Copilot Fusion",
      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
      "pubDate": "Tue, 08 Dec 2026 17:50:55 +0000",
-     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 110 # Comments: 69",
+     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 117 # Comments: 75",
      "source": "Hacker News",
      "zh": "Copilot Fusion"
     },
@@ -1916,9 +1908,17 @@
      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
      "pubDate": "Tue, 08 Dec 2026 17:19:39 +0000",
-     "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 49 # Comments: 29",
+     "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 53 # Comments: 32",
      "source": "Hacker News",
      "zh": "Updates to our Usage Policy and cyber safeguards for cryptanalysis"
+    },
+    {
+     "title": "Frank Miller has died",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+     "pubDate": "Tue, 08 Dec 2026 17:15:28 +0000",
+     "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 169 # Comments: 69",
+     "source": "Hacker News",
+     "zh": "Frank Miller has died"
     },
     {
      "title": "欧盟汽车新政瞄准中国，击中日本",
@@ -2000,6 +2000,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "AAWireless NEXUS and NANO Android Auto adapters go on sale for $70 each",
+     "link": "https://www.androidauthority.com/aawireless-nexus-nano-on-sale-3744161/",
+     "pubDate": "Tue, 08 Dec 2026 22:01:22 +0000",
+     "summary": "Both tiny adapters also bring wireless CarPlay to cars that already support the wired version.",
+     "source": "Android Authority",
+     "zh": "AAWireless NEXUS and NANO Android Auto adapters go on sale for $70 each"
+    },
+    {
+     "title": "WhatsApp introduces a new feature to warn users about scams",
+     "link": "https://www.gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php",
+     "pubDate": "Tue, 08 Dec 2026 23:01:02 +0100",
+     "summary": "WhatsApp has announced a new feature designed to warn users about potential scams involving messages from unknown contacts. The feature, called Scam Alert, is currently rolling out on iOS and Android in regions where English is widely spoken. To enable it, users need to open WhatsApp Settings and na",
+     "source": "GSMArena",
+     "zh": "WhatsApp introduces a new feature to warn users about scams"
+    },
+    {
+     "title": "Download NASA’s beautiful new Roman telescope wallpapers for your Apple devices",
+     "link": "https://9to5mac.com/2026/12/08/nasa-roman-wallpapers-iphone-ipad-mac/",
+     "pubDate": "Tue, 08 Dec 2026 21:58:08 +0000",
+     "summary": "NASA’s newest space telescope delivered never-before-seen images of the universe this week. The best way to celebrate this human achievement is downloading these images as wallpapers for your iPhone, iPad, and Mac. more…",
+     "source": "9to5Mac",
+     "zh": "Download NASA’s beautiful new Roman telescope wallpapers for your Apple devices"
+    },
     {
      "title": "Firefox expands its free built-in VPN to iOS, no account required",
      "link": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/",
@@ -2103,14 +2127,6 @@
      "summary": "As part of the recently released Apple Home Collection lineup of smart home accessories, Apple and LG developed an indoor security camera with a clever feature that protects your privacy when you’re home. Here are the details. more…",
      "source": "9to5Mac",
      "zh": "LG’s new Apple Home indoor camera does something clever to protect your privacy"
-    },
-    {
-     "title": "Samsung’s Dynamic Island clone gets a hands-on leak [Video]",
-     "link": "https://9to5google.com/2026/12/08/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video/",
-     "pubDate": "Tue, 08 Dec 2026 20:24:42 +0000",
-     "summary": "As rumored, Samsung is preparing to bring its own take on Apple’s Dynamic Island feature in One UI 9.5 and, now, a hands-on leak shows off how it works. more…",
-     "source": "9to5Mac",
-     "zh": "Samsung’s Dynamic Island clone gets a hands-on leak [Video]"
     },
     {
      "title": "Comic book legend Frank Miller has died",
@@ -2217,28 +2233,12 @@
      "zh": "Early Galaxy S28 battery rumor suggests Samsung’s flagships might soon hit 6,000mAh"
     },
     {
-     "title": "Android Auto’s Google Maps black screen problem has a potential fix",
-     "link": "https://www.androidauthority.com/android-auto-maps-black-screen-fix-3744102/",
-     "pubDate": "Tue, 08 Dec 2026 18:26:50 +0000",
-     "summary": "Google Maps showing a black screen on Android Auto? The latest beta update may fix it.",
-     "source": "Android Authority",
-     "zh": "Android Auto’s Google Maps black screen problem has a potential fix"
-    },
-    {
      "title": "What does the Fujifilm X-T6 offer over the already-very good X-T5?",
      "link": "https://www.dpreview.com/articles/what-does-the-fujifilm-x-t6-offer-over-the-already-very-good-x-t5/",
      "pubDate": "Tue, 08 Dec 2026 18:19:57 +0000",
      "summary": "It's an update rather than a rethink, but the differences add up.",
      "source": "DPReview",
      "zh": "What does the Fujifilm X-T6 offer over the already-very good X-T5?"
-    },
-    {
-     "title": "Bad forecasts, long drives and sleepless nights: the stories behind 2026’s best aurora photos",
-     "link": "https://www.dpreview.com/photography/bad-forecasts-long-drives-and-sleepless-nights-the-stories-behind-2026s-best-aurora-photos/",
-     "pubDate": "Tue, 08 Dec 2026 18:15:06 +0000",
-     "summary": "Capture the Atlas has named its 25 best aurora photos of 2026, with shots from Kansas, South Carolina, Australia and beyond.",
-     "source": "DPReview",
-     "zh": "Bad forecasts, long drives and sleepless nights: the stories behind 2026’s best aurora photos"
     }
    ]
   },
@@ -2249,60 +2249,148 @@
    "total": 13,
    "items": [
     {
-     "title": "Tariff refund flatters lululemon's margins, but heavy markdowns cut net income",
-     "link": "https://seekingalpha.com/news/4680526-tariff-refund-flatters-lululemons-margins-but-heavy-markdowns-cut-net-income?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:46:02 -0500",
+     "title": "Orchid Island Capital declares $0.10 dividend",
+     "link": "https://seekingalpha.com/news/4680565-orchid-island-capital-declares-0_10-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 17:08:17 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Tariff refund flatters lululemon's margins, but heavy markdowns cut net income"
+     "zh": "Orchid Island Capital declares $0.10 dividend"
     },
     {
-     "title": "Applied Aerospace names new COO",
-     "link": "https://seekingalpha.com/news/4680520-applied-aerospace-names-new-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:45:59 -0500",
+     "title": "Casey's General Stores declares $0.65 dividend",
+     "link": "https://seekingalpha.com/news/4680564-caseys-general-stores-declares-0_65-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 17:07:21 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Applied Aerospace names new COO"
+     "zh": "Casey's General Stores declares $0.65 dividend"
     },
     {
-     "title": "TJX declares $0.48 dividend",
-     "link": "https://seekingalpha.com/news/4680538-tjx-declares-0_48-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:45:17 -0500",
+     "title": "Qnity Electronics declares $0.08 dividend",
+     "link": "https://seekingalpha.com/news/4680563-qnity-electronics-declares-0_08-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 17:06:48 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "TJX declares $0.48 dividend"
+     "zh": "Qnity Electronics declares $0.08 dividend"
     },
     {
-     "title": "PACCAR declares $1.80 dividend",
-     "link": "https://seekingalpha.com/news/4680537-paccar-declares-1_80-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:44:20 -0500",
+     "title": "Morgan Stanley India Investment Fund Inc declares $1.0049 dividend",
+     "link": "https://seekingalpha.com/news/4680562-morgan-stanley-india-investment-fund-inc-declares-1_0049-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 17:06:09 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "PACCAR declares $1.80 dividend"
+     "zh": "Morgan Stanley India Investment Fund Inc declares $1.0049 dividend"
     },
     {
-     "title": "Allstate Corporation 7.375% DEP PFD J declares $0.4609 dividend",
-     "link": "https://seekingalpha.com/news/4680535-allstate-corporation-7_375-percent-dep-pfd-j-declares-0_4609-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:43:32 -0500",
+     "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+     "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 22:06:00 GMT",
+     "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+     "source": "MarketWatch",
+     "zh": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why."
+    },
+    {
+     "title": "Morgan Stanley Emerging Mrkt Domestic Debt Fd Inc decreases dividend by 33.3% to $0.14",
+     "link": "https://seekingalpha.com/news/4680561-morgan-stanley-emerging-mrkt-domestic-debt-fd-inc-decreases-dividend-by-333-to-014?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 17:05:29 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Allstate Corporation 7.375% DEP PFD J declares $0.4609 dividend"
+     "zh": "Morgan Stanley Emerging Mrkt Domestic Debt Fd Inc decreases dividend by 33.3% to $0.14"
     },
     {
-     "title": "GameStop sees collectibles account for more than half its quarterly revenue",
-     "link": "https://seekingalpha.com/news/4680493-gamestop-sees-collectibles-account-for-more-than-half-its-quarterly-revenue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 16:43:20 -0500",
+     "title": "17 Education &amp; Technology GAAP EPADS of $0.04 beats by $0.04, revenue of $16.6M",
+     "link": "https://seekingalpha.com/news/4680559-17-education-amp-technology-gaap-epads-of-004-beats-by-004-revenue-of-166m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Tue, 08 Dec 2026 17:04:02 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "GameStop sees collectibles account for more than half its quarterly revenue"
+     "zh": "17 Education &amp; Technology GAAP EPADS of $0.04 beats by $0.04, revenue of $16.6M"
     },
     {
-     "title": "北约秘书长吕特：在我任期内，我深知预算谈判的艰难以及达成协议的艰辛",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950475636.html",
-     "pubDate": "Wed, 09 Dec 2026 05:39:37 +0800",
-     "summary": "北约秘书长吕特：（就美国总统特朗普威胁从欧洲撤军一事）在我任期内，我深知预算谈判的艰难以及达成协议的艰辛。但我也了解本届美国政府、这位总统及其团队，他们为北约和乌克兰所做的一切令人惊叹，非常了不起。因此，我对本届美国政府充满信心。 （文章来源：新浪财经快讯）",
+     "title": "Lululemon says it will exit footwear category, reports declining sales",
+     "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+     "pubDate": "Tue, 08 Dec 2026 22:01:48 GMT",
+     "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+     "source": "CNBC",
+     "zh": "Lululemon says it will exit footwear category, reports declining sales"
+    },
+    {
+     "title": "伊朗议会副议长：伊朗与乌兹别克斯坦的贸易额有望达到7亿美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950479898.html",
+     "pubDate": "Wed, 09 Dec 2026 06:00:19 +0800",
+     "summary": "伊朗议会副议长：伊朗与乌兹别克斯坦的贸易额有望达到7亿美元。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "北约秘书长吕特：在我任期内，我深知预算谈判的艰难以及达成协议的艰辛"
+     "zh": "伊朗议会副议长：伊朗与乌兹别克斯坦的贸易额有望达到7亿美元"
+    },
+    {
+     "title": "Lululemon首席执行官：削减SKU（库存）工作将于2027年春季启动",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950479749.html",
+     "pubDate": "Wed, 09 Dec 2026 06:00:19 +0800",
+     "summary": "Lululemon首席执行官：削减SKU（库存）工作将于2027年春季启动。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "Lululemon首席执行官：削减SKU（库存）工作将于2027年春季启动"
+    },
+    {
+     "title": "Lululemon has gotten off to a tough start this holiday season",
+     "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 22:00:00 GMT",
+     "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
+     "source": "MarketWatch",
+     "zh": "Lululemon has gotten off to a tough start this holiday season"
+    },
+    {
+     "title": "Lululemon首席财务官：将于3月公布三年期框架",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950478790.html",
+     "pubDate": "Wed, 09 Dec 2026 05:57:03 +0800",
+     "summary": "Lululemon首席财务官：将于3月公布三年期框架。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "Lululemon首席财务官：将于3月公布三年期框架"
+    },
+    {
+     "title": "Lululemon首席财务官：预计2027年将是重置之年，增长将在之后到来",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950478696.html",
+     "pubDate": "Wed, 09 Dec 2026 05:56:37 +0800",
+     "summary": "Lululemon首席财务官：预计2027年将是重置之年，增长将在之后到来。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "Lululemon首席财务官：预计2027年将是重置之年，增长将在之后到来"
+    },
+    {
+     "title": "Has inflation peaked? This bond giant says yes.",
+     "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 21:56:00 GMT",
+     "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
+     "source": "MarketWatch",
+     "zh": "Has inflation peaked? This bond giant says yes."
+    },
+    {
+     "title": "惠誉评级称人工智能资本支出增长惠及半导体和IT硬件",
+     "link": "https://finance.eastmoney.com/news/1355,202612093950478878.html",
+     "pubDate": "Wed, 09 Dec 2026 05:54:56 +0800",
+     "summary": "惠誉评级称 人工智能 资本支出增长惠及 半导体 和IT硬件。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "惠誉评级称人工智能资本支出增长惠及半导体和IT硬件"
+    },
+    {
+     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+     "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+     "pubDate": "Tue, 08 Dec 2026 21:54:50 GMT",
+     "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+     "source": "CNBC",
+     "zh": "Chinese CEO charged with conspiracy to divert Nvidia tech to China"
+    },
+    {
+     "title": "Lululemon首席财务官：2026财年中国地区营收预计将增长13%至15%",
+     "link": "https://finance.eastmoney.com/news/1351,202612093950477979.html",
+     "pubDate": "Wed, 09 Dec 2026 05:52:18 +0800",
+     "summary": "Lululemon首席财务官：2026财年中国地区营收预计将增长13%至15%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "Lululemon首席财务官：2026财年中国地区营收预计将增长13%至15%"
+    },
+    {
+     "title": "见过宏观图这样走、最后还能没事吗？美科技业资本开支占比已超互联网泡沫峰值",
+     "link": "https://wallstreetcn.com/articles/3787641",
+     "pubDate": "Wed, 09 Dec 2026 05:51:35 +0800",
+     "summary": "随着 美国科技行业资本开支占GDP比重攀升至3.1%的历史高位 ，GlobalData TS Lombard警告称，过去三年主导全球盈利增长的美国市场正面临周期性与结构性的双重挤压， 2027年全球股市或将迎来向欧洲、英国及中国等非美市场的盈利轮动 。 GlobalData TS Lombard全球研究团队在12月全球宏观月报中指出， 即便人工智能热潮不发生剧烈崩盘，美国劳动力市场重新趋紧引发的利润率压缩，叠加竞争对手带来的AI低成本化冲击，也足以终结美国资产的超额收益。 该机构预计，美联储将在2027年持续按季加息25个基点，进一步遏制资本开支回报，而近期已处于盈利周期底部的欧洲和英国企业则",
+     "source": "华尔街见闻",
+     "zh": "见过宏观图这样走、最后还能没事吗？美科技业资本开支占比已超互联网泡沫峰值"
     },
     {
      "title": "Congress scrambles to avoid government shutdown looming days away",
@@ -2311,46 +2399,6 @@
      "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
      "source": "CNBC",
      "zh": "Congress scrambles to avoid government shutdown looming days away"
-    },
-    {
-     "title": "Lululemon says it will exit footwear category, reports declining sales",
-     "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-     "pubDate": "Tue, 08 Dec 2026 21:36:51 GMT",
-     "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-     "source": "CNBC",
-     "zh": "Lululemon says it will exit footwear category, reports declining sales"
-    },
-    {
-     "title": "纽约期金失守3780美元/盎司，日内跌0.14%",
-     "link": "https://finance.eastmoney.com/news/1351,202612093950475282.html",
-     "pubDate": "Wed, 09 Dec 2026 05:36:08 +0800",
-     "summary": "纽约期金失守3780美元/盎司，日内跌0.14%。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "纽约期金失守3780美元/盎司，日内跌0.14%"
-    },
-    {
-     "title": "金德摩根预测2027年资本支出将增加",
-     "link": "https://stock.eastmoney.com/news/1611,202612093950475117.html",
-     "pubDate": "Wed, 09 Dec 2026 05:35:12 +0800",
-     "summary": "金德摩根 （KMI）预计，受 天然气 基础设施及扩建项目需求强劲的推动，2027年的资本支出将有所增加。 美国管道公司正受益于二叠纪盆地强劲的石油和 天然气 产量，而霍尔木兹海峡 航运 的不确定性则助推了对美国产燃料的需求。 金德摩根 表示，计划在可自由支配的资本支出上投资约44亿美元，包括扩建项目和对合资企业的出资，而2026年的预测为34亿美元。 不过，该公司预计2027年经调整后每股收益为1.50美元，而2026年的预测值约为1.56美元。 这家管道运营商预计，2027年的调整后息税折旧及摊销前利润（EBITDA）将达到近92亿美元，而2026年为91亿美元。 （文章来源：华尔街见闻）",
-     "source": "东方财富股票",
-     "zh": "金德摩根预测2027年资本支出将增加"
-    },
-    {
-     "title": "美股大类资产类ETF涨跌各异",
-     "link": "https://stock.eastmoney.com/news/1436,202612093950475026.html",
-     "pubDate": "Wed, 09 Dec 2026 05:35:12 +0800",
-     "summary": "周二（12月8日），恐慌指数做多收跌4.17%， 黄金 ETF跌0.51%， 农产品 基金、罗素2000指数ETF至少跌0.35%，美国 房地产 ETF、美国国债20+年ETF至少跌0.31%，日元做多跌0.25%，欧元做多跌0.05%。 做多美元指数收涨0.07%，大豆基金涨0.27%，标普500 ETF涨0.45%，导致ETF涨0.61%，新兴市场ETF涨0.67%， 纳斯达克 100 ETF涨0.86%，美国布伦特油价基金涨1.4%。 （文章来源：华尔街见闻）",
-     "source": "东方财富股票",
-     "zh": "美股大类资产类ETF涨跌各异"
-    },
-    {
-     "title": "ServiceNow预计将于2027年第一季度推出后量子密码学产品",
-     "link": "https://finance.eastmoney.com/news/1416,202612093950475525.html",
-     "pubDate": "Wed, 09 Dec 2026 05:33:39 +0800",
-     "summary": "ServiceNow预计将于2027年第一季度推出后量子密码学产品。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "ServiceNow预计将于2027年第一季度推出后量子密码学产品"
     },
     {
      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -2377,12 +2425,28 @@
      "zh": "苹果据悉力争2027年底前推出桌面机器人 机械臂托起9英寸屏幕"
     },
     {
+     "title": "全球市场：美股三大指数收涨 网络安全板块集体走强 防特网涨9.60%",
+     "link": "https://stock.eastmoney.com/news/11784,202612093950472876.html",
+     "pubDate": "Wed, 09 Dec 2026 05:15:27 +0800",
+     "summary": "美股市场： 美股三大指数12月08日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨318.19点，收于50738.8点，涨幅为0.63%； 标准普尔 500种股票指数上涨34.54点，收于7257.08点，涨幅为0.48%； 纳斯达克 综合 指数上涨200.06点，收于24026.1点，涨幅为0.84%。 大型科技股涨跌不一， SpaceX 涨5.40%， 微软 涨3.99%， 苹果 涨1.31%， 亚马逊 涨1.63%，Meta涨1.54%， 奈飞 涨0.81%， Anthropic 涨0.97%；谷歌跌1.11%， 特斯拉 跌0.93%， 英伟达 跌0.77%（连跌5日）。消息",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数收涨 网络安全板块集体走强 防特网涨9.60%"
+    },
+    {
      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
      "pubDate": "Tue, 08 Dec 2026 21:15:00 GMT",
      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
      "source": "MarketWatch",
      "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
+    },
+    {
+     "title": "东方财富财经早餐 12月9日周三",
+     "link": "https://finance.eastmoney.com/news/1345,202612083950432758.html",
+     "pubDate": "Wed, 09 Dec 2026 05:09:48 +0800",
+     "summary": "每日精选 通信 网建设 ： 工信部召开新一代 通信 网建设推进会。会议强调， 要加快建设全球领先的信息基础设施体系，部署建设超高速骨干网络，推进 卫星互联网 与地面网络等深度融合 ，构建海陆空协同的国际 通信 网络，体系化推进6G技术研发、标准制定、产业发展和应用培育，完善新一代通信网技术产业生态。要主动适应和赋能 人工智能 发展，全面推进网络智能化升级，推动网络架构向以支持 人工智能 应用为中心演进，加快构建适配 人工智能 时代的 网络安全 防御体系，强化 网络安全 韧性。 外交部回应 ： 12月8日，外交部发言人毛宁主持例行记者会。彭博社记者提问，美国人工智能企业 Anthropic 的C",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 12月9日周三"
     },
     {
      "title": "全球库存重建与中东产能复苏，美国下调今明两年油价及汽油价格预期",
@@ -2423,70 +2487,6 @@
      "summary": "美东时间12月8日周二，美国最大银行摩根大通成为一场疑似网络攻击风波的核心。有关其数据可能泄露至暗网的消息突然传出，迅速引发美股早盘震荡。 消息传出后，摩根大通（JPM）股价跌幅迅速扩大，刷新日低时日内跌近3%；美股三大指数指均曾转跌，整体银行业指标KBW银行指数（BKX）跌幅一度扩大至逾1.3%。 随后，摩根大通回应称，尚未发现证据证明数据泄露属实。该行回应后，股价逐步收窄过半盘中跌幅，收盘时跌约1%；早盘尾声时已转涨的三大美股指涨幅进一步扩大，BKX持续反弹、尾盘微幅转涨。 周二这场盘中波动凸显了网络安全消息对金融市场的敏感性。在企业网络攻击频发、AI工具加剧市场对网络风险担忧的背景下，即",
      "source": "华尔街见闻",
      "zh": "网络攻击惊魂！摩根大通被曝数据泄露，三大美股指“闪跌”"
-    },
-    {
-     "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
-     "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 20:40:00 GMT",
-     "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
-     "source": "MarketWatch",
-     "zh": "How to stop money anxiety from ruining your holidays — without ignoring your finances"
-    },
-    {
-     "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-     "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-     "pubDate": "Tue, 08 Dec 2026 20:29:54 GMT",
-     "summary": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
-     "source": "CNBC",
-     "zh": "Congressional Republicans race to pass stock trading ban before Democrats take power"
-    },
-    {
-     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-     "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 19:56:00 GMT",
-     "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-     "source": "MarketWatch",
-     "zh": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
-    },
-    {
-     "title": "Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法",
-     "link": "https://wallstreetcn.com/articles/3787634",
-     "pubDate": "Wed, 09 Dec 2026 03:52:46 +0800",
-     "summary": "Anthropic正在进一步收紧其人工智能模型在密码学领域的使用边界。 当地时间12月8日，Anthropic宣布更新Claude使用政策，禁止所有客户利用Claude开发新的或改进现有的密码破解方法，以及求解用于保障广泛应用密码技术安全的数学问题。 新规已在Claude Opus 5.5、Fable 5.2和Mythos 5.2模型上线，甚至覆盖参与Anthropic网络安全验证计划的用户，预计影响不到0.006%的Opus会话。 这一调整反映出AI模型数学推理能力提升正在带来新的网络安全风险。此前美国国家安全局（NSA）已在考虑对AI驱动的密码学研究实施限制。Anthropic与OpenA",
-     "source": "华尔街见闻",
-     "zh": "Anthropic收紧Claude使用规则：禁止所有用户利用AI开发密码破解方法"
-    },
-    {
-     "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-     "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-     "pubDate": "Tue, 08 Dec 2026 19:52:12 GMT",
-     "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-     "source": "CNBC",
-     "zh": "Anthropic restricts Claude AI models from being used to break cryptography"
-    },
-    {
-     "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
-     "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 19:43:00 GMT",
-     "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
-     "source": "MarketWatch",
-     "zh": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy"
-    },
-    {
-     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-     "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-     "pubDate": "Tue, 08 Dec 2026 19:42:28 GMT",
-     "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-     "source": "CNBC",
-     "zh": "Chinese CEO charged with conspiracy to divert Nvidia tech to China"
-    },
-    {
-     "title": "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术",
-     "link": "https://stock.eastmoney.com/news/1416,202612093950462161.html",
-     "pubDate": "Wed, 09 Dec 2026 03:35:12 +0800",
-     "summary": "面对AI威胁互联网加密基础设施的担忧， Anthropic 紧急宣布， 即日起禁止旗下AI工具Claude被用于破解现实世界系统中的加密算法 。 （来源： Anthropic 官网） 公告称，新增的安全限制面向 旨在破解密码技术的研究 ，例如研究如何攻击现行标准算法、用于替代这些算法的后量子算法，或如何攻破安全 通信 协议的设计，亦 禁止用Claude来解决构成这些加密算法安全基础的数学问题 。 这些措施适用于所有用户 ，包括能够接触到未公开前沿模型的 网络安全 验证计划（Cyber Verification Program）用户。 据悉，新增的安全限制已经应用于 Fable 5.2/Myth",
-     "source": "东方财富资讯",
-     "zh": "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术"
     }
    ]
   },

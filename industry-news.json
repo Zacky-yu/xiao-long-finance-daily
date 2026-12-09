@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/9 11:51:53",
+ "generated_at": "2026/12/9 12:12:08",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,38 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "实测Nanano Banana 3：真“杀死”PS了！连图层都能拆",
+     "link": "https://zhidx.com/p/618588.html",
+     "pubDate": "Wed, 09 Dec 2026 11:53:58 +0800",
+     "summary": "智东西 作者 | 毕伟豪 程茜 编辑｜心缘 智东西12月9日报道，今日凌晨， 谷歌正式发布新一代图像生成与编辑模型Nano Banana 3 ，称其为谷歌迄今能力最强、编辑最精准的图像模型。 ▲谷歌CEO桑德拉发文介绍Nano Banana 3（图源：X） 有趣的是，谷歌CEO桑德拉为自家模型卖力宣传，一口气发了20张图片，拼起来是“NANO BANANA 3 IS NOW LIVE”。 这款模型最大的亮点，是 提升了用户对图像中各种元素的控制能力 。 例如，Nano Banana 3可以直接选中图片中的某个物体，对其进行 移动、缩放、颜色及材质修改等操作 ，其他部分不受影响。 ▲精确编辑图中",
+     "source": "智东西",
+     "zh": "实测Nanano Banana 3：真“杀死”PS了！连图层都能拆"
+    },
+    {
+     "title": "Meta最小模型斩杀GPT-6 Luna！比DeepSeek更便宜，网友直呼能打",
+     "link": "https://zhidx.com/p/618654.html",
+     "pubDate": "Wed, 09 Dec 2026 11:40:08 +0800",
+     "summary": "智东西 作者 | 王涵 编辑 | 心缘 智东西12月9日报道，今天凌晨，Meta推出其 最小、效率最高模型Muse Ember 1.1 ，基于Muse Ember 1.0构建，采用更高效的架构。官方称，新版本可将单次任务成本 降至Muse Ember的一半左右 。 一个月前，2026年11月10日，Meta发布Muse Ember，该模型有 100万Token上下文窗口 。彼时Meta创始人兼CEO马克·扎克伯格（Mark Zuckerberg）称该模型为Meta目前最小的模型。 在Artificial Analysis Intelligence Index上，Muse Ember 1.1 得",
+     "source": "智东西",
+     "zh": "Meta最小模型斩杀GPT-6 Luna！比DeepSeek更便宜，网友直呼能打"
+    },
+    {
+     "title": "千问创作上线HappyWan，首次生成限时免费",
+     "link": "https://www.qbitai.com/2026/12/516091.html",
+     "pubDate": "Wed, 09 Dec 2026 02:36:50 +0000",
+     "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+     "source": "量子位",
+     "zh": "千问创作上线HappyWan，首次生成限时免费"
+    },
+    {
+     "title": "字节组织调整：梁汝波亲抓大模型，多位高管换位",
+     "link": "https://zhidx.com/p/618602.html",
+     "pubDate": "Wed, 09 Dec 2026 09:44:56 +0800",
+     "summary": "智东西 作者 | ZeR0 编辑 | 漠影 智东西12月9日报道，昨日，字节跳动进行一轮新的组织架构调整，由公司CEO 梁汝波 兼任大模型部门负责人，同时加强AI to B协同，并将部分管理力量AI新业务探索。 大模型Seed Model部门由公司CEO梁汝波兼任负责人，吴永辉、项亮、时光、朱文佳等人向梁汝波汇报。 创造力服务平台由谭待担任负责人，向梁汝波汇报，同时虚线汇报给北京字节跳动董事长张利东、TikTok CEO 周受资 。调整意图是加强该平台与公司各职能部门的协同，推动AI to B业务发展。 抖音原业务负责人韩尚佑转向AI新业务孵化。剪映 CapCut 业务原负责人张楠转为管理顾问",
+     "source": "智东西",
+     "zh": "字节组织调整：梁汝波亲抓大模型，多位高管换位"
+    },
     {
      "title": "Anthropic下令：全面封禁Claude破解密码！",
      "link": "https://zhidx.com/p/618587.html",
@@ -161,14 +193,6 @@
      "zh": "倒计时1天！明天一起MEET2027！"
     },
     {
-     "title": "硬刚DeepSeek！蚂蚁560B模型开源，AA评分赶超V4.1 Flash",
-     "link": "https://zhidx.com/p/618231.html",
-     "pubDate": "Tue, 08 Dec 2026 17:15:09 +0800",
-     "summary": "智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月8日报道，今日，蚂蚁百灵开源原生多模态模型Ling-3.2-flash，该模型 总参数量为560B ，每个Token 激活参数为25B ，支持 1M原生长上下文 窗口。 在第三方评测机构Artificial Analysis智能指数评测中，Ling-3.2-flash获得33分，较前代模型Ling-3.1-flash-1019（30分）提升3分，略 低于Grok 4.7（xhigh）、Hy4 的35分， 领先DeepSeek V4.1 Flash 1017和ERNIE 5.5 Flash Preview 等模型。 ▲Ling-3.2-fl",
-     "source": "智东西",
-     "zh": "硬刚DeepSeek！蚂蚁560B模型开源，AA评分赶超V4.1 Flash"
-    },
-    {
      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
      "link": "https://www.qbitai.com/2026/12/515980.html",
      "pubDate": "Tue, 08 Dec 2026 08:12:21 +0000",
@@ -199,30 +223,6 @@
      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
      "source": "OpenAI",
      "zh": "Millennium expands access to OpenAI models and expertise"
-    },
-    {
-     "title": "Claude再封神！攻破19个数学500大未解难题，网友：现代数论史上最重要的一天",
-     "link": "https://zhidx.com/p/618264.html",
-     "pubDate": "Tue, 08 Dec 2026 11:34:09 +0800",
-     "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月8日消息，今早，Anthropic数学家 莱文特·阿尔珀格（Levent Alpöge） 声称，他与一位匿名的合作者借助Claude，一次性解决了abc猜想等 八类重大数学问题 ，而这些突破都源于同一个关键定义。 外网AI博主@AISafetyMemes总结了省流版本：刚刚，Claude几乎解决了数论中所有主要的待解决问题。 这些难题有多重要？ 硅谷风投机构Menlo Ventures合伙人Deedy发文称，人们只需要知道，“其中部分问题的阶段性进展，催生过5枚菲尔兹奖”。 波兰数论学者、AI数学评测FrontierMath最高难度Tier",
-     "source": "智东西",
-     "zh": "Claude再封神！攻破19个数学500大未解难题，网友：现代数论史上最重要的一天"
-    },
-    {
-     "title": "又一深圳AI眼镜独角兽诞生！出货量突破百万",
-     "link": "https://zhidx.com/p/618212.html",
-     "pubDate": "Tue, 08 Dec 2026 11:29:35 +0800",
-     "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月8日消息，今天，深圳消费级AR公司 雷鸟创新（RayNeo） 宣布完成数亿元人民币C轮融资，并称 跻身全球科技独角兽 行列。按一般口径，这意味着其估值达到10亿美元。 本轮融资由意大利眼镜集团德礼高（DE RIGO）、广发证券旗下广发信德、文化央企旗下香江智景等机构共同投资。多家老股东追投，包括中国联通旗下联通创新、TCL等产业资本，以及北大系的燕创资本、清华系的英诺天使基金等。 其中，新入局的德礼高曾被称为 世界三大眼镜制造商之一 。该集团旗下拥有Police等品牌，并持有FILA、萧邦等品牌的眼镜业务授权。 雷鸟创新由TCL孵化，在国内",
-     "source": "智东西",
-     "zh": "又一深圳AI眼镜独角兽诞生！出货量突破百万"
-    },
-    {
-     "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-     "link": "https://www.qbitai.com/2026/12/515936.html",
-     "pubDate": "Tue, 08 Dec 2026 02:58:28 +0000",
-     "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-     "source": "量子位",
-     "zh": "当算力狂奔，谁来调度数据中心的”算电热冷”？"
     },
     {
      "title": "NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys",
@@ -257,68 +257,52 @@
    "total": 9,
    "items": [
     {
-     "title": "Drone industry will trend toward modularization and vertical integration, says ITRI",
-     "link": "https://www.digitimes.com/news/a20261209PD216/itri-market-vertical-integration-forecast-taiwan.html",
-     "pubDate": "Wed, 9 Dec 2026 02:55:00 GMT",
-     "summary": "On December 8, the Industrial Technology Research Institute (ITRI) released its forecast for Taiwan's manufacturing sector along with observations on industry trends, including recent developments in the unmanned vehicle industry. ITRI expects the global unmanned vehicle market to reach US$47 billio",
+     "title": "China weighs NAND tech export curbs that could hit Samsung, SK Hynix",
+     "link": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
+     "pubDate": "Wed, 9 Dec 2026 03:55:00 GMT",
+     "summary": "China is weighing export restrictions on NAND flash design technology that could affect Samsung Electronics and SK Hynix, both of which have reportedly licensed patents from Chinese rival Yangtze Memory Technologies (YMTC). The proposal covers wafer bonding, a technique Samsung has adopted for its n",
      "source": "DIGITIMES",
-     "zh": "Drone industry will trend toward modularization and vertical integration, says ITRI"
+     "zh": "China weighs NAND tech export curbs that could hit Samsung, SK Hynix"
     },
     {
-     "title": "Intel says Intel 3 supply, not roadmap, will set the pace of its 2027 server growth",
-     "link": "https://www.digitimes.com/news/a20261209VL209/intel-2027-intel-3-roadmap-growth.html",
-     "pubDate": "Wed, 9 Dec 2026 02:47:33 GMT",
-     "summary": "Intel's ability to ride a fast-growing server CPU market in 2027 will depend less on its product roadmap than on how quickly it can add Intel 3 wafers and advanced packaging substrates, according to John Pitzer, Intel's corporate vice president of global treasury and investor relations. Speaking at ",
+     "title": "Applied Materials hires 1,000 service staff a quarter as fab build-out stretches support teams",
+     "link": "https://www.digitimes.com/news/a20261209VL211/applied-materials-fab-equipment-online-capacity.html",
+     "pubDate": "Wed, 9 Dec 2026 03:45:48 GMT",
+     "summary": "Applied Materials is adding about 1,000 people a quarter to its services arm and would hire more if it could, suggesting the wave of new fab capacity coming online in 2027 is straining equipment support as much as equipment supply. \"If I could hire 1,300, I would at the moment because there's so muc",
      "source": "DIGITIMES",
-     "zh": "Intel says Intel 3 supply, not roadmap, will set the pace of its 2027 server growth"
+     "zh": "Applied Materials hires 1,000 service staff a quarter as fab build-out stretches support teams"
     },
     {
-     "title": "Taiwan advances radiation-resistant chips as AI computing heads into space",
-     "link": "https://www.digitimes.com/news/a20261209PD214/data-taiwan-spacex-nvidia-infrastructure.html",
-     "pubDate": "Wed, 9 Dec 2026 02:45:00 GMT",
-     "summary": "AI data centers have become increasingly unwelcome in local communities due to their enormous power consumption and limited contribution to job creation. Following the US congressional elections, lawmakers could introduce legislation restricting the construction of AI data centers.",
+     "title": "BIS controls accelerate on-premises AI growth as Phison prepares for 2Q27 orders",
+     "link": "https://www.digitimes.com/news/a20261209PD213/phison-growth-inventory-supply-chain-market.html",
+     "pubDate": "Wed, 9 Dec 2026 03:20:00 GMT",
+     "summary": "The US Department of Commerce's Bureau of Industry and Security (BIS) has recently launched investigations into the AI server supply chain, placing both Southeast Asia and China under tighter scrutiny and sparking concerns over NAND flash pricing.",
      "source": "DIGITIMES",
-     "zh": "Taiwan advances radiation-resistant chips as AI computing heads into space"
+     "zh": "BIS controls accelerate on-premises AI growth as Phison prepares for 2Q27 orders"
     },
     {
-     "title": "Nan Pao's revenue tops 2025 full-year total, targets new high in 2027",
-     "link": "https://www.digitimes.com/news/a20261209PD205/revenue-2027-2025-materials-development.html",
-     "pubDate": "Wed, 9 Dec 2026 02:39:06 GMT",
-     "summary": "Nan Pao Resins Chemical posted November revenue of NT$2.251 billion (about US$68.3 million), up 16.3% year-over-year and a record high for the month, as it continued developing new products and applications, expanding its customer base and increasing market share.",
+     "title": "Samsung to buy data center cooling firm Modexus for US$14.5 billion",
+     "link": "https://www.digitimes.com/news/a20261209VL215/samsung-data-center-cooling-business-growth.html",
+     "pubDate": "Wed, 9 Dec 2026 03:15:00 GMT",
+     "summary": "Samsung Electronics has agreed to buy Modexus Solutions for about US$14.5 billion in cash. The deal, Samsung's largest to date, would expand its business supplying cooling equipment to North American cloud companies as they build out AI data centers.",
      "source": "DIGITIMES",
-     "zh": "Nan Pao's revenue tops 2025 full-year total, targets new high in 2027"
+     "zh": "Samsung to buy data center cooling firm Modexus for US$14.5 billion"
     },
     {
-     "title": "Synopsys tells analysts AI models need its chip design tools rather than replace them",
-     "link": "https://www.digitimes.com/news/a20261209VL208/synopsys-design-eda-earnings-ip.html",
-     "pubDate": "Wed, 9 Dec 2026 02:33:33 GMT",
-     "summary": "Synopsys used its fourth-quarter earnings call on December 8 to answer a question hanging over the chip design software industry: whether large language models could make its tools redundant. Chief executive Sassine Ghazi argued the opposite. He said AI is increasing customers' use of Synopsys softw",
+     "title": "Supermicro says export curbs on Southeast Asia, Brazil touch only a small share of sales",
+     "link": "https://www.digitimes.com/news/a20261209VL210/supermicro-sales-business-brazil-asia.html",
+     "pubDate": "Wed, 9 Dec 2026 03:13:36 GMT",
+     "summary": "Super Micro Computer is downplaying the business impact of tightened US export rules and investigations into former employees, telling investors its exposure to the newly restricted markets is low and that customer screening is built into how it sells AI servers. Speaking at the Raymond James TMT an",
      "source": "DIGITIMES",
-     "zh": "Synopsys tells analysts AI models need its chip design tools rather than replace them"
+     "zh": "Supermicro says export curbs on Southeast Asia, Brazil touch only a small share of sales"
     },
     {
-     "title": "Nvidia to equip open AI-RAN research hub at Yonsei under South Korea government deal",
-     "link": "https://www.digitimes.com/news/a20261209VL205/nvidia-government-hardware-equipment-ericsson.html",
-     "pubDate": "Wed, 9 Dec 2026 02:08:13 GMT",
-     "summary": "South Korea has secured in-kind hardware from Nvidia to build a shared testbed for AI-powered base stations. The deal gives smaller Korean equipment and software firms access to infrastructure they could not easily afford alone. The agreement turns the country's AI radio access network (AI-RAN) targ",
+     "title": "AMD's China exposure: why its 22% revenue share doesn't carry Nvidia's export risk",
+     "link": "https://www.digitimes.com/news/a20261209PD215/amd-nvidia-revenue-business-pc.html",
+     "pubDate": "Wed, 9 Dec 2026 03:00:21 GMT",
+     "summary": "Congressional scrutiny of Nvidia's export-control compliance has drawn attention to AMD's large China business, but analysts say AMD's China exposure differs materially from Nvidia's. AMD says most of its China and Hong Kong revenue comes from PC, game console and CPU products that export controls d",
      "source": "DIGITIMES",
-     "zh": "Nvidia to equip open AI-RAN research hub at Yonsei under South Korea government deal"
-    },
-    {
-     "title": "Top Ten Smartphone Vendors In Q3",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-smartphone-vendors-in-q3-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 01:01:21 +0000",
-     "summary": "Thanks to IDC for this one – the top 10 mobile phone vendors in Q3 2026 Samsung Apple Xiaomi OPPO Vivo Transsion Honor Motorola (Lenovo) Realme Huawei / Google The post Top Ten Smartphone Vendors In Q3 appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Top Ten Smartphone Vendors In Q3"
-    },
-    {
-     "title": "Elektra Awards 2026 – The Winners",
-     "link": "https://www.electronicsweekly.com/news/elektra-awards-2026-the-winners-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 00:14:36 +0000",
-     "summary": "The Elektra Awards 2026 – marking the twenty-fourth anniversary of the industry’s prestigious awards event – were presented at a Gala Dinner at the Hilton Bankside, Central London last night. […] The post Elektra Awards 2026 – The Winners appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Elektra Awards 2026 – The Winners"
+     "zh": "AMD's China exposure: why its 22% revenue share doesn't carry Nvidia's export risk"
     },
     {
      "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
@@ -361,14 +345,6 @@
      "zh": "Ceres emerges from stealth with $65m to deliver first CMOS-manufacturable silicon photonic AI computing chips"
     },
     {
-     "title": "AI-Induced Anxiety Over Job Losses",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/ai-induced-anxiety-over-job-losses-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 14:30:58 +0000",
-     "summary": "Most adults in major Western economies are worried about the impact of AI and automation on the job market, according to survey data from Statista Consumer Insights. Anxiety is particularly […] The post AI-Induced Anxiety Over Job Losses appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "AI-Induced Anxiety Over Job Losses"
-    },
-    {
      "title": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
      "link": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
      "pubDate": "Tue, 08 Dec 2026 14:00:47 +0000",
@@ -393,36 +369,12 @@
      "zh": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems"
     },
     {
-     "title": "Elektra Awards 2026 – Tonight’s the night!",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/elektra-awards/elektra-awards-2024-tonights-the-night-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 11:59:33 +0000",
-     "summary": "Tonight is the night for the Elektra Awards 2026 and hopefully we will see you this evening at the event itself, at the Hilton Bankside in Central London. The post Elektra Awards 2026 – Tonight’s the night! appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Elektra Awards 2026 – Tonight’s the night!"
-    },
-    {
-     "title": "Europa AIPU aims for AI inference within server and edge power budgets",
-     "link": "https://www.electronicsweekly.com/news/products/micros/europa-aipu-aims-for-ai-inference-within-server-and-edge-power-budgets-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 11:11:53 +0000",
-     "summary": "Astute Group is distributing Axelera AI’s Europa AI Processing Unit (AIPU), the AI acceleration hardware and software for embedded, industrial and server-based applications. According to the Dutch edge AI chip […] The post Europa AIPU aims for AI inference within server and edge power budgets appear",
-     "source": "Electronics Weekly",
-     "zh": "Europa AIPU aims for AI inference within server and edge power budgets"
-    },
-    {
      "title": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-081226.shtml",
      "pubDate": "Tue, 8 Dec 2026 10:24:34 GMT",
      "summary": "Infineon Technologies AG of Munich, Germany has joined the Dutch POLARIS ecosystem as an Associate Partner. POLARIS is a National Growth Fund initiative that aims to strengthen radio frequency (RF) technology capabilities in the Netherlands and Europe. Through its participation, Infineon contributes",
      "source": "Semiconductor Today",
      "zh": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem"
-    },
-    {
-     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 09:59:02 +0000",
-     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
     },
     {
      "title": "The Demographics of Data Center Accelerators",
@@ -495,6 +447,54 @@
      "summary": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027"
+    },
+    {
+     "title": "Find Your Path from Silicon to Intelligent Systems at Microelectronics US",
+     "link": "https://semiwiki.com/events/377049-find-your-path-from-silicon-to-intelligent-systems-at-microelectronics-us/",
+     "pubDate": "Mon, 07 Dec 2026 18:00:26 +0000",
+     "summary": "It’s clear that chip design is now a critical part of system design. AI has certainly accelerated this trend. Every system now has an array of enabling silicon technology at its core. Monolithic chips, multi-chip designs, integrated optical communications and exotic power management technologies are",
+     "source": "SemiWiki",
+     "zh": "Find Your Path from Silicon to Intelligent Systems at Microelectronics US"
+    },
+    {
+     "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
+     "link": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+     "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
+     "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project ",
+     "source": "EE Times",
+     "zh": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff"
+    },
+    {
+     "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+     "pubDate": "Mon, 7 Dec 2026 10:05:00 GMT",
+     "summary": "The US Department of Energy’s Office of Critical Minerals and Energy Innovation (CMEI) says that PowerAmerica (a US Department of Energy Manufacturing USA Institute) has awarded $20.8m in total funding (including $11.3m in cost-share) to 24 different organizations across industry, academia and natio",
+     "source": "Semiconductor Today",
+     "zh": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects"
+    },
+    {
+     "title": "CEO Interview with Cameron Khorsandi of Bucket Labs",
+     "link": "https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/",
+     "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
+     "summary": "Cameron Khorsandi is Co-Founder and CEO of Bucket Labs, which builds AI for single crystal growth, the first step of the semiconductor supply chain. He has spent nearly a decade in enterprise software and AI, most recently working with executives from various industries to turn AI into measurable bu",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Cameron Khorsandi of Bucket Labs"
+    },
+    {
+     "title": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/",
+     "pubDate": "Sun, 06 Dec 2026 16:00:26 +0000",
+     "summary": "Intel Foundry says it has begun initial production of a 120 × 120 mm chip package in the nine-reticle class, a format designed to fit multiple processors and stacks of high-bandwidth memory into a single assembly. Intel was kind enough to to provide a packaging update. The company said it was the on",
+     "source": "SemiWiki",
+     "zh": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package"
+    },
+    {
+     "title": "The Future of Transistor Wires Is the Topological Conductor",
+     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+     "pubDate": "Fri, 04 Dec 2026 18:00:01 +0000",
+     "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Future of Transistor Wires Is the Topological Conductor"
     }
    ]
   },
@@ -1753,12 +1753,132 @@
    "total": 18,
    "items": [
     {
+     "title": "消息称大众内部爆发“权力斗争”：要不要把小鹏的软件引入欧洲",
+     "link": "https://www.ithome.com/1/039/113.htm",
+     "pubDate": "Wed, 09 Dec 2026 04:09:14 GMT",
+     "summary": "IT之家 12 月 9 日消息，据路透社报道，两位知情人士透露，大众汽车高管层就将其在中国开发的低成本软件引入欧洲的计划存在分歧，这暴露出该汽车制造商在技术战略上的内部裂痕，尤其是在其急于削减成本的当下。 这场争议也是对大众汽车首席执行官（CEO）奥博穆（Oliver Blume）的一次考验。此前，他押注 58 亿美元 （IT之家注：现汇率约合 387.72 亿元人民币） 与美国电动汽车制造商 Rivian 建立了软件合作伙伴关系，旨在服务于大众的西方市场。 知情人士称， 大众乘用车品牌负责人施文韬（Thomas Schaefer）希望扩大使用与中国电动汽车制造商小鹏汽车共同开发的“中国电子电",
+     "source": "IT之家",
+     "zh": "消息称大众内部爆发“权力斗争”：要不要把小鹏的软件引入欧洲"
+    },
+    {
+     "title": "纯稚CP涨粉百万，观众厌倦了“高情商”？",
+     "link": "https://www.huxiu.com/article/4912075.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 12:06:55 +0800",
+     "summary": "本文来自微信公众号： 印客美学 ，作者：小印 《后会友期》播出之前，大概没有多少人把电竞组当成重点。 毕竟这节目四组嘉宾里，有许飞厉娜这种自带话题的，有文王这种吵得热火朝天的，有马蒙那种成年人之间的体面拉扯，怎么看都轮不到两个打游戏的小男生当主角。 但结果就是这么打脸——纯稚CP，成了整个节目涨粉最猛的两个人。 纯稚CP，粉丝暴涨？ 第三方平台数据显示，白小纯30天涨粉75.1万、青稚涨粉74.4万，双双从几万粉的小体量冲进百万俱乐部。 直播间更夸张，开播前日常在线几百到几千人，节目播出后两个人同时段均破10万+在线，合计超20万人。PEL官方账号直接空降直播间刷礼物，两人一度冲到游戏主播热度",
+     "source": "虎嗅",
+     "zh": "纯稚CP涨粉百万，观众厌倦了“高情商”？"
+    },
+    {
+     "title": "华为官宣成为电影《流浪地球 3》「手机行业独家合作伙伴」，Mate 90 RS 联动海报发布",
+     "link": "https://www.ithome.com/1/039/112.htm",
+     "pubDate": "Wed, 09 Dec 2026 04:05:11 GMT",
+     "summary": "IT之家 12 月 9 日消息，电影《流浪地球》官方微博今日宣布，华为终端官宣成为了其「手机行业独家合作伙伴」， 并同步发布了 Mate 90 RS 联动海报 。 电影《流浪地球》官方微博“小尾巴”已变更为 Mate 90 RS 。 据IT之家今日早些时候报道，国产科幻大片《流浪地球》官方微博发布了《流浪地球 3》首支片段 ——「蚂蚁」，时长约 5 分 55 秒，“感官投影”“丘脑”等设定首次曝光，也为第三部的故事带来更多关键线索。 故事发生在 2066 年，承接《流浪地球 2》结尾，也早于《流浪地球》的故事时间。片段中，陈敏萱（杨紫琼饰）、郝晓晞（朱颜曼滋饰）、迈克（安地饰）等人在南极屏蔽区",
+     "source": "IT之家",
+     "zh": "华为官宣成为电影《流浪地球 3》「手机行业独家合作伙伴」，Mate 90 RS 联动海报发布"
+    },
+    {
+     "title": "甄子丹确认将出席 TGA 2026 典礼，并担任颁奖嘉宾",
+     "link": "https://www.ithome.com/1/039/111.htm",
+     "pubDate": "Wed, 09 Dec 2026 04:02:04 GMT",
+     "summary": "IT之家 12 月 9 日消息，北京时间今天（9 日）凌晨，The Game Awards 官方账号通过 X 平台宣布，武术家、电影制作人及动作片巨星甄子丹将 作为颁奖嘉宾 出席本届 TGA 颁奖典礼。 值得一提的是，在国产 3A 游戏大作《影之刃零》中，甄子丹自 2023 年起就担任了监制，并为“暗魔天堡之主：魔渊”进行面捕及动捕。甄家班深度参与了游戏的研发工作。 今年的 TGA 将于当地时间 12 月 10 日（北京时间 12 月 11 日）在洛杉矶举行，和往年一样也将进行全程现场直播。 据IT之家了解，就在昨天，TGA 2026「玩家之声」奖第三轮、也是最终一轮投票正式开启，最终五强名单",
+     "source": "IT之家",
+     "zh": "甄子丹确认将出席 TGA 2026 典礼，并担任颁奖嘉宾"
+    },
+    {
+     "title": "易速马追风 E03 头戴式游戏耳机上市：53mm 单元，冰丝网布耳罩，到手价 199 元",
+     "link": "https://www.ithome.com/1/039/109.htm",
+     "pubDate": "Wed, 09 Dec 2026 04:01:29 GMT",
+     "summary": "IT之家 12 月 9 日消息，EasySMX（易速马）昨日发售了头戴式耳机新品追风 E03。其面向游戏玩家市场， 支持 USB / 2.4GHz / 蓝牙 6.0 三模连接 ，到手价 199 元。 追风 E03 基于杰理 JL7106M 芯片， 搭载 53mm 三层 PET 振膜单元 ，结合独立音腔设计和前腔风管结构，保障游戏中的枪声高清立体；此外，其配备可拆卸的全向收音吊杆麦克风，支持 ENC 环境降噪。 该耳机拥有耐弯折铝合金头梁、可伸缩铝合金支臂， 耳罩由冰丝网布、低仿皮、记忆海绵构成 ；徽标支持 RGB 光效；内置 1000mAh 电池，无线续航 30hr；三维 200×160×80",
+     "source": "IT之家",
+     "zh": "易速马追风 E03 头戴式游戏耳机上市：53mm 单元，冰丝网布耳罩，到手价 199 元"
+    },
+    {
+     "title": "往年的“保命”羽绒服，今年成了他们的“送命款”",
+     "link": "https://www.huxiu.com/article/4912074.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 12:00:21 +0800",
+     "summary": "本文来自微信公众号： 显微故事 ，编辑：方园婧，作者：显微故事编辑部 2026年12月上旬，强冷空气自北向南席卷中东部。 不少城市刚经历破纪录的暖，随即迎来剧烈断崖降温，武汉、长沙、南京、合肥等地累计降幅超过20℃，江南多地单日温差可达十几度，冷暖切换猝不及防。 气温急转直下，很多人的第一反应，就是赶紧入手一件扛寒的羽绒服。但谁能想到，今年羽绒服主战场，不在商场，而在超市里。 往年入冬添置冬衣，大家习惯直奔商场专柜，或是线上认准熟悉的品牌。而这一季，越来越多人绕开传统服装门店，转向会员超市挑选羽绒服。 山姆一款女款羽绒服，400克白鸭绒、80%绒子含量，定价499元，在多地门店卖到断货。 南京",
+     "source": "虎嗅",
+     "zh": "往年的“保命”羽绒服，今年成了他们的“送命款”"
+    },
+    {
+     "title": "市市通机场，这些经济大省，出手了",
+     "link": "https://www.huxiu.com/article/4912072.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 11:58:46 +0800",
+     "summary": "本文来自微信公众号： 国民经略 ，作者：凯风，原文标题：《市市通机场！这些经济大省，出手了》 不只是“市市通高铁”，“市市通机场”也来了。 01 北方第一大省，剑指“市市通机场”。 近日，山东枣庄翼云机场正式通航，以4C级支线机场为定位，成为山东第11座民用运输机场。 这是继安徽蚌埠、新疆轮台、呼和浩特之后，今年开通的又一座新机场。 自此，山东16个地市坐拥11座机场，鲁南地区完成全覆盖，总量稳居华东乃至东部地区之首，力压粤苏浙。 值得一提的是，尚未实现“市市通高铁”的山东，早已擘画出“市市通机场”的时间表。 根据2035交通网规划，山东提出到2035年，运输机场达到16个，覆盖所有设区市行政",
+     "source": "虎嗅",
+     "zh": "市市通机场，这些经济大省，出手了"
+    },
+    {
+     "title": "华尔街彻夜无眠：一天23小时的纳斯达克",
+     "link": "https://www.tmtpost.com/8233957.html",
+     "pubDate": "Wed, 09 Dec 2026 11:53:43 +0800",
+     "summary": "从这一刻起，这家1971年成立的交易所每周5天、每天交易23小时，只在美东时间20:00到21:00闭眼一小时。",
+     "source": "钛媒体",
+     "zh": "华尔街彻夜无眠：一天23小时的纳斯达克"
+    },
+    {
+     "title": "中国经济的下一程：破局",
+     "link": "https://www.huxiu.com/article/4912036.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 11:53:11 +0800",
+     "summary": "本文来自微信公众号： 青黎台 ，作者：钧清，题图来自：视觉中国 一、土地繁荣留下了什么 中国过去几十年的城市化从土地上展开。 今天我们回头看，一座城市最显著的变化是高楼、道路、地铁、园区和新区，但在这些建筑背后，有一套较为隐秘的经济关系。地方政府需要建设资金，银行需要可以抵押和定价的资产，企业需要厂房和工业用地，居民进入城市以后需要住房，这些需求因土地而紧密联系。 理解中国过去的增长绕不开这件事。 上世纪90年代以后，分税制、住房制度改革、土地市场发展相继推进，大规模工业化和城镇化开始加速，地方要修路、建桥、铺设管网，要建学校、医院和产业园区，而当时许多地方财政并不宽裕，土地由此远超一般生产要",
+     "source": "虎嗅",
+     "zh": "中国经济的下一程：破局"
+    },
+    {
+     "title": "成长型企业如何管好复杂生意？佳慧许愿依托SAP ERP云走稳出海路",
+     "link": "https://www.tmtpost.com/8233951.html",
+     "pubDate": "Wed, 09 Dec 2026 11:52:34 +0800",
+     "summary": "“SAP ERP 云不适合我们这样的成长型企业。”这一顾虑背后，是企业对系统灵活性、投入成本与部署效率的现实考量。然而，随着产品品类增加、市场版图扩大，成长型企业同样需要应对复杂的管理挑战。",
+     "source": "钛媒体",
+     "zh": "成长型企业如何管好复杂生意？佳慧许愿依托SAP ERP云走稳出海路"
+    },
+    {
+     "title": "小众赛道，全球生意：让声音“被看见”的兆华电子，用SAP算清全球经济账",
+     "link": "https://www.tmtpost.com/8233945.html",
+     "pubDate": "Wed, 09 Dec 2026 11:51:59 +0800",
+     "summary": "功能丰富、覆盖广泛，常常让SAP ERP云被贴上“上手门槛高、适应难”的标签。但对成长型企业而言，一套成熟的ERP系统，恰恰可以成为简化复杂业务、提升管理效率的助力。",
+     "source": "钛媒体",
+     "zh": "小众赛道，全球生意：让声音“被看见”的兆华电子，用SAP算清全球经济账"
+    },
+    {
+     "title": "阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队",
+     "link": "https://www.ithome.com/1/039/100.htm",
+     "pubDate": "Wed, 09 Dec 2026 03:51:35 GMT",
+     "summary": "IT之家 12 月 9 日消息，阿里巴巴宣布在 ATH 成立企业 AI 事业部（Enterprise AI）， 整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品 ，面向未来 AI 时代打造统一的解决方案，服务企业客户的 AI 业务升级。企业 AI 事业部由陈宇森整体统筹业务，丁宇、朋新宇向陈宇森汇报。 IT之家注：阿里巴巴 ATH 是阿里巴巴集团于 2026 年 3 月 16 日宣布成立的 Alibaba Token Hub 事业群，由 CEO 吴泳铭直接负责。此前千问办公主打企业办公 Agent，Qoder 侧重 AI 编程产品，瓴羊聚焦企业数据智能。 在组织安排上，丁宇负责",
+     "source": "IT之家",
+     "zh": "阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队"
+    },
+    {
+     "title": "别人还在犹豫，字节跳动已经把FDE装进组织图",
+     "link": "https://www.huxiu.com/article/4912067.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 11:50:32 +0800",
+     "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中 当大家还在围绕FDE争论时，字节跳动已经把它写进了组织图。企业的组织调整，通常看三件事：谁向谁汇报、哪条线被收走、谁被提拔。12月8日这封全员信，三件事都齐。但它真正改变的是另一件事：字节把Palantir式FDE的三件套，也就是Echo定义问题、Delta现场落地、Dev沉淀平台，装进了自己的组织图：Seed是Dev，职能中台是Echo，业务线是Delta。这套结构能不能跑通，不看汇报线，看现场经验有没有一条制度化路径回到Seed。要查的只有这一条路。 一、一封全员信，把三件事放到了同一张图上 12月8日，字节跳动发出全员信。CEO梁汝波兼任S",
+     "source": "虎嗅",
+     "zh": "别人还在犹豫，字节跳动已经把FDE装进组织图"
+    },
+    {
+     "title": "价值判断：涨停板的机会与风险（12月8日）｜上市公司观察",
+     "link": "https://www.tmtpost.com/8233938.html",
+     "pubDate": "Wed, 09 Dec 2026 11:47:38 +0800",
+     "summary": "本期5只标的分处两端：2只首次涨停且处折价一端，瑞鹄模具按济安定价折价45.28%、上海机电折价30.50%；3只连续涨停且处溢价一端，电科网安4连板、基于济安定价溢价85.83%，捷荣技术3连板、溢价428.21%，绿康生化2连板、溢价156.43%。",
+     "source": "钛媒体",
+     "zh": "价值判断：涨停板的机会与风险（12月8日）｜上市公司观察"
+    },
+    {
      "title": "为圆特朗普制造回流梦，赴美六年的台积电经历了什么？",
      "link": "https://www.huxiu.com/article/4912068.html?f=rss",
      "pubDate": "Wed, 09 Dec 2026 11:47:19 +0800",
      "summary": "本文来自微信公众号： 底线思维 ，作者：世界科先声 亚利桑那州凤凰城北部，索诺拉沙漠的阳光终年充沛，夏季尤为炽烈。这里降雨稀少，水资源向来珍贵。然而，随着台积电的晶圆厂在这片土地上不断扩建，一种对水资源有着巨大需求的工业生产方式，正在沙漠中扎下根来。 根据亚利桑那州当地媒体今年8月的报道，台积电凤凰城工厂每天需要约475万美制加仑的水，相当于1.8万立方米。为了满足生产需要，工厂建设了专门的水资源处理和循环系统，目前约65%的用水可以在厂内回收利用。台积电还在建设新的工业水再生设施，希望到2028年将水资源回用率提高到90%以上。 Arizona's Family于8月25日报道：“亚利桑那州",
      "source": "虎嗅",
      "zh": "为圆特朗普制造回流梦，赴美六年的台积电经历了什么？"
+    },
+    {
+     "title": "微星：已注意到会员服务系统疑似遭遇入侵，正进行调查",
+     "link": "https://www.ithome.com/1/039/097.htm",
+     "pubDate": "Wed, 09 Dec 2026 03:45:49 GMT",
+     "summary": "IT之家 12 月 9 日消息，微星 (MSI) 本月 7 日发布声明，表示 该企业已注意到其会员服务系统疑似遭遇未经授权访问的情况 ，正就此事展开调查。 微星表示此次疑似入侵 可能涉及部分会员数据 。该企业在发觉疑似网络安全事件后立即采取了必要的安全措施，并关闭了疑似与该事件相关的访问通道，以减轻潜在风险并防止事态进一步恶化。 微星将通过调查确定原因及潜在影响的范围，必要时将实施额外的安全措施；后续将根据调查结果及适用的监管要求进行进一步的披露。",
+     "source": "IT之家",
+     "zh": "微星：已注意到会员服务系统疑似遭遇入侵，正进行调查"
     },
     {
      "title": "Temu 欧洲半托管刚开德国站，两个人怎么排得过来？",
@@ -1769,44 +1889,20 @@
      "zh": "Temu 欧洲半托管刚开德国站，两个人怎么排得过来？"
     },
     {
-     "title": "投流的问题不是贵，是付了钱却没法验证买到了什么",
-     "link": "https://www.huxiu.com/article/4912062.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 11:40:25 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月9日消费者第一视角一致性营销 先看两组数字，得放在一起读。 巨量千川的平均CPM从2023年的80元推到2026年的120元，涨幅50%；同一时期，抖音的广告加载率已经在15%上下、逼近上限。加载率见顶的意思不是“没人刷了”，是“能插进用户时间线里的广告格子，数量已经被锁死了”。格子不增，价格还在涨，只能说明抢格子的人在变多，每个格子卖得更贵。 另一组：派代2026年1月覆盖1056位卖家的调查里，30.1%的商家净利润为负，另有超过30%的利润率卡在0到5%之间；问到“什么最侵蚀利润”，78%指向流",
-     "source": "虎嗅",
-     "zh": "投流的问题不是贵，是付了钱却没法验证买到了什么"
-    },
-    {
-     "title": "中国具身智能需要直面房间里的大象",
-     "link": "https://www.huxiu.com/article/4912065.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 11:40:16 +0800",
-     "summary": "本文来自微信公众号： 巨潮WAVE ，编辑：Rango，作者：Dax，原文标题：《中国具身智能需要直面房间里的大象｜巨潮》 今年9月，OpenAI的GPT-6 Astra展示了直接操控机器人的能力。 Anthropic发布Claude Fable 5.2之后也有类似动作。根据该公司公布的内部测试结果，这款模型在RoboDojo双臂机器人仿真评测中取得64.9%的平均得分，甚至达到了GPT-6 Astra（29.8%）的两倍多，同时超过了多数机器人专用模型。 尽管仿真测试不等于真机交付，但演示画面里，通用大模型在未经专门训练的情况下，已经能指挥机械臂拧瓶盖、解魔方。 过去两年，具身智能行业经历了",
-     "source": "虎嗅",
-     "zh": "中国具身智能需要直面房间里的大象"
-    },
-    {
-     "title": "印度阿达尼集团计划未来 5 年在该国特伦甘纳邦建成 1.5GW 数据中心",
-     "link": "https://www.ithome.com/1/039/085.htm",
-     "pubDate": "Wed, 09 Dec 2026 03:36:55 GMT",
-     "summary": "IT之家 12 月 9 日消息，印度企业巨头 Adani（阿达尼）的代表当地时间本周一在印度特伦甘纳邦 2026 全球投资论坛上表示， 计划未来 5 年在该邦建成 1.5GW 数据中心 。 这一投资将通过阿达尼与数据中心运营商 EdgeConneX 的合资企业 AdaniConneX 进行， 总额达 1 万亿印度卢比 （IT之家注：现汇率约合 719.13 亿元人民币） 。阿达尼集团目前已在特伦甘纳邦 Shadnagar 运营着一座 406MW 的数据中心园区。 IT之家注意到，阿达尼在今年 2 月宣布将在 10 年内于印度投资 1,000 亿美元 （现汇率约合 6,684.9 亿元人民币） ",
-     "source": "IT之家",
-     "zh": "印度阿达尼集团计划未来 5 年在该国特伦甘纳邦建成 1.5GW 数据中心"
-    },
-    {
-     "title": "梁杰财的枉死，不该演化成一场道德绑架",
-     "link": "https://www.huxiu.com/article/4912061.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 11:35:50 +0800",
-     "summary": "本文来自微信公众号： 冰川思享号 ，作者：老凤1974 每个人都有不表态的权利：有人跟死者素不相识，有人不了解案情，有人就是觉得，人刚死、情绪最热的时候，不该急着说话。这些都不犯法，也不缺德。 感恩节前夜，42岁的广东厨师梁杰财下班坐纽约地铁回家，在站台上被两名少年打倒，9天后人没了。消息传出，舆论哗然。 这次海外华人办成了不少事：捐款、集会、发声，10万多笔小额捐款堆到690多万美元（截至北京时间12月8日19时），韩裔群体这次走在前面。 可这几天中文互联网上最让人不堪的一幕，是挨个翻评论区，查谁没出声、谁还没掏钱。这太让人遗憾了。 01 梁杰财在布鲁克林一家粤菜馆掌勺，一周干6天，一天11",
-     "source": "虎嗅",
-     "zh": "梁杰财的枉死，不该演化成一场道德绑架"
-    },
-    {
      "title": "Edge AI Daily 早报（12月9日）",
      "link": "https://www.tmtpost.com/8233620.html",
      "pubDate": "Wed, 09 Dec 2026 11:34:27 +0800",
      "summary": "前沿模型安全治理从内容审核转向能力设限：Anthropic封堵Claude破解加密捷径，微软呼吁管控高风险私有AI。算力合规进入刑事与追踪阶段，英伟达GPU转售案将出口管制延伸至服务器整机与最终部署地。谷歌推Nano Banana 3使图像成为可编辑资产、并为Gemini搭建对话广告系统，OpenAI筹备AI硬件入口，微软借Qwen3.5开源安卓Agent、NVIDIA开放研究栈。NYT诉xAI版权、RSA后量子迁移、跨平台上下文互通标准同步推进。",
      "source": "钛媒体",
      "zh": "Edge AI Daily 早报（12月9日）"
+    },
+    {
+     "title": "Anneal – Formal verification for Rust programs in Lean 4",
+     "link": "https://github.com/google/anneal",
+     "pubDate": "Wed, 09 Dec 2026 03:30:24 +0000",
+     "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 22 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Anneal – Formal verification for Rust programs in Lean 4"
     },
     {
      "title": "合并黄了，问询来了：马斯克的“AI大一统”，卡在最后一公里",
@@ -1817,14 +1913,6 @@
      "zh": "合并黄了，问询来了：马斯克的“AI大一统”，卡在最后一公里"
     },
     {
-     "title": "消息称理想考虑拆分 AI 眼镜业务，明年初启动独立融资",
-     "link": "https://www.ithome.com/1/039/077.htm",
-     "pubDate": "Wed, 09 Dec 2026 03:25:21 GMT",
-     "summary": "IT之家 12 月 9 日消息，今天（9 日）上午，雷峰网爆料称，理想汽车正考虑 独立拆分 AI 眼镜业务 ，或将于 2027 年初启动融资，范皓宇担任负责人。 这一调整的基础，是第一代 Livis 已经取得的市场进展。目前，理想第一代 AI 眼镜 Livis 累计出货量超过 10 万套，已完成产品从 0 到 1 的验证。接下来，该业务将 面向理想车主之外更广泛的用户群体 ，提供产品和服务。 消息称理想第二代 Livis 眼镜目前正在筹备，预计 2027 年底推出 ，将搭载全新的芯片并支持 显示功能 。理想此前公开披露，二代产品预计在 2027 年下半年亮相，并强调换代应取决于技术条件下能否提",
-     "source": "IT之家",
-     "zh": "消息称理想考虑拆分 AI 眼镜业务，明年初启动独立融资"
-    },
-    {
      "title": "Howard Lutnick faces scrutiny over USPTO policy changes that could benefit his family-controlled firm, which sued DraftKings and FanDuel for patent infringement (Bloomberg)",
      "link": "https://www.techmeme.com/261208/p68#a261208p68",
      "pubDate": "Tue, 08 Dec 2026 22:25:02 -0500",
@@ -1833,60 +1921,12 @@
      "zh": "Howard Lutnick faces scrutiny over USPTO policy changes that could benefit his family-controlled firm, which sued DraftKings and FanDuel for patent infringement (Bloomberg)"
     },
     {
-     "title": "消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室",
-     "link": "https://www.ithome.com/1/039/076.htm",
-     "pubDate": "Wed, 09 Dec 2026 03:19:53 GMT",
-     "summary": "IT之家 12 月 9 日消息，据“创智记”公众号消息，从多位内部人士处了解，今年 10 月左右，华为常务董事、产品投资评审委员会主任、终端 BG 董事长 余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室 。 据IT之家此前报道，6 月 12 日，在华为开发者大会 HDC 2026 主题演讲中， 余承东正式发布开源盘古 openPangu 2.0 。 11 月 15 日，华为云宣布，华为云 MaaS 模型即服务平台上线开源盘古模型 openPangu-2.1-Pro。 该模型围绕 Agent 开发、AI 编码和推理优化 三大方向进行能力升级，在深度研究、鸿蒙系统操控",
-     "source": "IT之家",
-     "zh": "消息称余承东已不再直接负责华为 AI 大模型业务，盘古大模型重回 2012 实验室"
-    },
-    {
-     "title": "卖汽车之后，小米之家变了",
-     "link": "https://www.huxiu.com/article/4912054.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 11:18:45 +0800",
-     "summary": "本文来自微信公众号： 奇帆商业 ，编辑：陆垚，制图：奇帆商业，作者：钱喆 12月6日，全国首家小米城市旗舰店在武汉光谷万象天地开启试营业。独栋双层建筑，超过1800平方米，汽车、手机、大家电被摆进同一家店，消费者甚至可以在这里定制全屋智能方案。 另一边，今年以来，已有多家媒体报道小米部分经销商关闭亏损门店、调整人员配置的消息。 小米正在处理那些赚不到钱的门店，却仍在为汽车和大家电腾出更多的零售空间。十年前，雷军用互联网的方式改造手机零售；十年后，汽车正在改变小米的开店逻辑。 01 为了卖汽车，先开手机店 2016年，小米加快线下零售布局。OPPO、vivo依靠遍布全国的经销商网络抢占市场，小米",
-     "source": "虎嗅",
-     "zh": "卖汽车之后，小米之家变了"
-    },
-    {
-     "title": "一句话生成电影声景，昆仑万维发布全球首个全音频一体化模型 SkyAudio",
-     "link": "https://www.ithome.com/1/039/075.htm",
-     "pubDate": "Wed, 09 Dec 2026 03:18:23 GMT",
-     "summary": "IT之家 12 月 9 日消息，昆仑万维今日宣布，正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。 据介绍，SkyAudio 把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖 74 种音频编辑功能、支持 400 多种语言和 26 种中文方言。 IT之家附官方详细介绍如下： 过去做一段声音，要在配音、音效、配乐几个工具之间来回切换，改一句台词往往要重录整段。SkyAudio 试图把这件事拉回到一句话：哪一句要改、哪个声音该出现、哪些内容要留下，由创作者说清楚，模型负责实现。 核心评测结果与开源 按 Hugging Face ",
-     "source": "IT之家",
-     "zh": "一句话生成电影声景，昆仑万维发布全球首个全音频一体化模型 SkyAudio"
-    },
-    {
-     "title": "开源项目解锁新玩法：让 Win11 电脑模拟 iPhone Duo 运行苹果 iOS 27",
-     "link": "https://www.ithome.com/1/039/073.htm",
-     "pubDate": "Wed, 09 Dec 2026 03:17:42 GMT",
-     "summary": "IT之家 12 月 9 日消息，科技媒体 TechRadar 今天（12 月 9 日）发布博文，介绍名为 vphone-windows 的开源项目，用户无需任何苹果硬件， 即可在 Windows 10、Windows 11 电脑上运行苹果完整版 iOS 27。 该项目基于已有的 vphone-linux 成果开发，通过在英特尔和 AMD 的主流 64 位处理器上模拟 iPhone，运行苹果官方的正版系统软件，需要 16GB 以上内存。 技术上，项目借助 QEMU 模拟苹果的 Arm64 处理器，并通过 Vulkan 转换 Metal 图形指令，从而在 Windows 环境下运行苹果专属指令。 ",
-     "source": "IT之家",
-     "zh": "开源项目解锁新玩法：让 Win11 电脑模拟 iPhone Duo 运行苹果 iOS 27"
-    },
-    {
      "title": "孟加拉支付通道接入卡在本地钱包，备货和退货怎么算这笔账？",
      "link": "https://www.baijing.cn/question/639262",
      "pubDate": "Wed, 09 Dec 2026 03:14:50 +0000",
      "summary": "我们在达卡做快消小家电，月出 4000 单左右，客单价 12 美元上下。接入 bKash 和 Nagad 时被要求提供本地实体注册和结算账户，走代理通道费率报到 4.5%，回款 T+7，拒付和退货件还要从保证金里扣。现在备货压在吉大港仓 30 天库存，退货率 8%，现金流周转从 45 天拉到 70 天。已经试过换两家聚合服务商、把预付比例提到 60%，仍卡在结算周期和退货冲抵对不上。这种量级下该优先压库存还是先谈低费率通道？",
      "source": "白鲸出海",
      "zh": "孟加拉支付通道接入卡在本地钱包，备货和退货怎么算这笔账？"
-    },
-    {
-     "title": "一加 Turbo 7 Pro 确认有“终极大招”，李杰放话超越同档所有 Turbo 机型",
-     "link": "https://www.ithome.com/1/039/072.htm",
-     "pubDate": "Wed, 09 Dec 2026 03:13:00 GMT",
-     "summary": "IT之家 12 月 9 日消息，今天（9 日）上午，一加中国区总裁 @李杰Louis 在微博发文预热一加 Turbo 7 Pro 手机：此次不只是屏幕、影像全面升档，性能还有个「终极大招」—— 直接超越同档所有 Turbo 机型 ，游戏体验也能比肩 当代电竞旗舰 。“放眼整个 Turbo 档历史，这都是头一次。” 李杰此前已确认新机支持全局 165Hz 超高刷，并称其“不仅会是 Turbo 档首个，而且还会是未来一段时间唯一支持全局 165Hz 超高刷的手机”。 一加手机 12 月 1 日宣布， 一加 Turbo 7 系列将于本月登场 ，官方宣传语为“掀起 Turbo 性能新风暴”。这是继数字",
-     "source": "IT之家",
-     "zh": "一加 Turbo 7 Pro 确认有“终极大招”，李杰放话超越同档所有 Turbo 机型"
-    },
-    {
-     "title": "贝壳更名：想换掉地产周期这套估值框架",
-     "link": "https://www.huxiu.com/article/4912052.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 11:12:14 +0800",
-     "summary": "本文来自微信公众号： 财报纪 ，作者：专注财报分析的 11月中旬，贝壳找房宣布把APP名称里的“找房”两个字拿掉了，中介标识被淡化，多业务平台的定位浮上来。很明显，贝壳想让市场记住的，不再是一个和地产强绑定的交易平台。 同期，贝壳发布了第三季度的业绩报表，总交易额7697亿元，同比增长4.5%，营收209.9亿元，同比下降8.9%。经营利润从6.1亿元增至24.6亿元，经调整净利润26.1亿元，同比增长102.6%，经调整净利率12.4%，当然利润翻倍的主要原因是去年同期的基数较低。 本文之中，我们从财报出发来聊一聊贝壳仅仅是改名，还是说业务侧有实际的变化。先说结论： 贝壳确实在寻求主动变轻，",
-     "source": "虎嗅",
-     "zh": "贝壳更名：想换掉地产周期这套估值框架"
     },
     {
      "title": "日本手游预约期买量，素材备货和渠道退货怎么算进成本？",
@@ -1903,38 +1943,6 @@
      "summary": "我们做日本独立站，家居杂货类目，团队8人，刚起量阶段，月订单约1200单。日语客服原来由国内会日语的运营兼职回复，响应慢，平均首次回复要6小时，差评率升到4%。两个月前改用日本本地外包客服团队，同时把FAQ和自动回复素材按日本用户习惯重写，结果咨询转化率从18%掉到11%，客诉里“回答太生硬”“像机器翻译”的反馈占了近三成。我们试过调整话术敬语等级、加表情符号、缩短回复长度，但本地用户对自动回复素材的接受度还是上不去，尤其退换货场景。想确认：日本市场独立站的客服素材到底该按“人工感优先”还是“效率优先”来设计，判断标准是什么？",
      "source": "白鲸出海",
      "zh": "日本独立站日语客服外包后，为什么本地用户对FAQ和自动回复素材的接受度反而更低？"
-    },
-    {
-     "title": "MiniMax，疯狂补课",
-     "link": "https://www.tmtpost.com/8233734.html",
-     "pubDate": "Wed, 09 Dec 2026 10:27:52 +0800",
-     "summary": "市值回升，需要新故事",
-     "source": "钛媒体",
-     "zh": "MiniMax，疯狂补课"
-    },
-    {
-     "title": "字节大重构 大厂等不起了",
-     "link": "https://www.tmtpost.com/8233577.html",
-     "pubDate": "Wed, 09 Dec 2026 10:27:50 +0800",
-     "summary": "张一鸣：字节有能力与OpenAI、Anthropic 展开竞争。",
-     "source": "钛媒体",
-     "zh": "字节大重构 大厂等不起了"
-    },
-    {
-     "title": "台积电、英特尔、长电，齐赌四大封装路线",
-     "link": "https://www.tmtpost.com/8233341.html",
-     "pubDate": "Wed, 09 Dec 2026 10:27:49 +0800",
-     "summary": "台积电、英特尔和长电科技，同步发力先进封装。",
-     "source": "钛媒体",
-     "zh": "台积电、英特尔、长电，齐赌四大封装路线"
-    },
-    {
-     "title": "梁汝波亲自直管大模型，字节跳动为何大改组织架构",
-     "link": "https://www.tmtpost.com/8233786.html",
-     "pubDate": "Wed, 09 Dec 2026 10:24:09 +0800",
-     "summary": "从这封全员信来看，职能化是手段，提升“计算换智能”的效率是目的，“勇攀高峰”是目标。",
-     "source": "钛媒体",
-     "zh": "梁汝波亲自直管大模型，字节跳动为何大改组织架构"
     },
     {
      "title": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap (Ellie Zolfagharifard/BBC)",
@@ -1983,14 +1991,6 @@
      "summary": "Bloomberg : Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers &nbsp; &mdash;&nbsp; - Thrive Capital set to lead $300 million funding round&nbsp; &mdash; Brad Lightcap to focus on AI energy supp",
      "source": "Techmeme",
      "zh": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers (Bloomberg)"
-    },
-    {
-     "title": "Sources: the CIA is sharing some top-secret intelligence on China&apos;s AI work with leading US AI companies to help them maintain their lead over China (Warren P. Strobel/Washington Post)",
-     "link": "https://www.techmeme.com/261208/p63#a261208p63",
-     "pubDate": "Tue, 08 Dec 2026 19:35:01 -0500",
-     "summary": "Warren P. Strobel / Washington Post : Sources: the CIA is sharing some top-secret intelligence on China's AI work with leading US AI companies to help them maintain their lead over China &nbsp; &mdash;&nbsp; The unusual policy shift aims to maintain the U.S. edge in technology critical to national s",
-     "source": "Techmeme",
-     "zh": "Sources: the CIA is sharing some top-secret intelligence on China&apos;s AI work with leading US AI companies to help them maintain their lead over China (Warren P. Strobel/Washington Post)"
     }
    ]
   },
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google launches Nano Banana 3 with precise object editing and layered images",
+     "link": "https://www.gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php",
+     "pubDate": "Wed, 09 Dec 2026 04:45:02 +0100",
+     "summary": "Google last updated its Nano Banana image model back in October with Nano Banana 2.1, and the company has been bringing the AI image generator to more of its products throughout the year. Now Google introduced Nano Banana 3, which it calls its best and most precise image model yet. The focus this ti",
+     "source": "GSMArena",
+     "zh": "Google launches Nano Banana 3 with precise object editing and layered images"
+    },
     {
      "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
      "link": "https://sspai.com/post/120073",
@@ -2231,14 +2239,6 @@
      "summary": "This Samsung Galaxy Watch 8 deal eclipses Black Friday/Cyber Monday prices, making it the cheapest we’ve ever seen the larger version of the Watch 8. more…",
      "source": "9to5Google",
      "zh": "Samsung Galaxy Watch 8 44mm is down to $207 in this electronics liquidation sale"
-    },
-    {
-     "title": "Samsung cuts its 2027 smartphone production plan and the A series is most impacted",
-     "link": "https://www.gsmarena.com/samsung_cuts_its_2027_smartphone_production_plan_and_the_a_series_is_most_impacted-news-75818.php",
-     "pubDate": "Tue, 08 Dec 2026 20:03:02 +0100",
-     "summary": "Samsung has been scaling back its smartphone production in recent months because of high memory prices, and a report from late October said the company would also make at least 10% fewer Galaxy A phones next year. Today, a new report out of Korea says Samsung's mobile division has shared its 2027 pr",
-     "source": "GSMArena",
-     "zh": "Samsung cuts its 2027 smartphone production plan and the A series is most impacted"
     }
    ]
   },
@@ -2248,6 +2248,62 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "A股三大股指集体走低，创业板跌1.8%，算力芯片、光刻机活跃，恒指、恒科指齐跌超1%，科网股普跌",
+     "link": "https://wallstreetcn.com/articles/3787665",
+     "pubDate": "Wed, 09 Dec 2026 12:03:18 +0800",
+     "summary": "12月9日，A股三大指数早盘低开后弱势震荡，创业板指盘初一度翻红，随后持续回落，三大股指再度下跌，创业板跌1.8%。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。生物科技、零售、房地产等板块陷入调整。 港股低开低走，恒指、恒科指双双下跌超1%，权重科网股多数下跌，芯片、光纤、电路板、光模块等科技股普遍下跌，剑桥科技、中际旭创等跌幅居前。债市方面，国债期货多数下跌，商品方面，国内商品期货涨跌参半。核心市场走势： A股 ：截至发稿，沪指跌0.57%，深成指跌1.39%，创业板指跌1.81%。 港股 ：截至发稿，恒指跌1.01%，恒科指跌跌1.40%。 债",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指集体走低，创业板跌1.8%，算力芯片、光刻机活跃，恒指、恒科指齐跌超1%，科网股普跌"
+    },
+    {
+     "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+     "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+     "pubDate": "Wed, 09 Dec 2026 03:58:35 GMT",
+     "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
+     "source": "CNBC",
+     "zh": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business"
+    },
+    {
+     "title": "美联储决议前夕，特朗普“急了”！助手直接发邮件给理事要求降息",
+     "link": "https://wallstreetcn.com/articles/3787669",
+     "pubDate": "Wed, 09 Dec 2026 11:54:35 +0800",
+     "summary": "美国总统特朗普在美联储议息会议前夕再度施压货币政策。 周三，据CNBC援引两名知情人士报道，特朗普的助手Natalie Harp上周末直接向美联储理事会成员发送电子邮件，转达特朗普要求降息的信息。 这一非常规举动发生在美联储周三公布利率决议前数日，被视为特朗普对央行施压的进一步升级。 市场预期，美联储主席沃什将于周三下午宣布加息25个基点，将联邦基金利率目标区间上调至4%-4.25%，以遏制高于目标的通胀。美联储偏好的通胀指标10月加速至3.8%，远高于2%的目标水平。 特朗普周二晚间在Truth Social发布“致美联储理事会成员”的帖文，称美国应享有“全球最低利率”。他写道：“这些数字对",
+     "source": "华尔街见闻",
+     "zh": "美联储决议前夕，特朗普“急了”！助手直接发邮件给理事要求降息"
+    },
+    {
+     "title": "大众加速减员，靠卖资产上调现金流预期",
+     "link": "https://wallstreetcn.com/articles/3787673",
+     "pubDate": "Wed, 09 Dec 2026 11:54:28 +0800",
+     "summary": "大众在欧洲接到的订单里，纯电车占比升得比预想更快。等这些车加快交付，大众却把利润率预期往下调了。 当地时间12月8日，大众汽车集团更新全年指引，剔除特殊项目后的营业利润率预期从约4%降至3.5%。公司给出的主要原因是，四季度欧洲纯电动车明显加快上量。大众同时把全年收入预期下调至约3100亿欧元，上调汽车业务净现金流指引，并加快德国减员。 这个时间差在10月底已有苗头。当时大众欧洲在手订单中，纯电车占到约四成，包括大众ID. Polo、斯柯达Epiq在内的四款小型纯电车共收到约15万份订单。大众汽车集团首席财务官兼首席运营官阿诺·安特利茨在业绩会上说，纯电车在欧洲达到四成，是集团原先为2029年",
+     "source": "华尔街见闻",
+     "zh": "大众加速减员，靠卖资产上调现金流预期"
+    },
+    {
+     "title": "第二十一届金扳手奖发布：服务成为车企竞争主课题",
+     "link": "http://www.eeo.com.cn/2026/1209/1118622.shtml",
+     "pubDate": "Wed, 09 Dec 2026 11:53:23 +0800",
+     "summary": "新车增量收缩、存量车辆老化，售后由卖车之后的收尾事项，转为需要在损益表上站得住的业务。",
+     "source": "经济观察网",
+     "zh": "第二十一届金扳手奖发布：服务成为车企竞争主课题"
+    },
+    {
+     "title": "刚刚，11月物价数据出炉！",
+     "link": "http://www.eeo.com.cn/2026/1209/1118616.shtml",
+     "pubDate": "Wed, 09 Dec 2026 11:52:13 +0800",
+     "summary": "12月9日，国家统计局发布数据显示，11月份，居民消费价格指数（CPI）环比由上月持平转为下降0.2%；同比上涨0.6%，涨幅比上月小幅回落0.1个百分点；扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。工业生产者出厂价格指数（PPI）环比由上月上涨0.7%转为下降0.3%，同比上涨5.3%，涨幅比上月回落0.4个百分点。 CPI环比由平转降 同比涨幅略有回落 从环比看，全国CPI由上月持平转为下降0.2%。 ...",
+     "source": "经济观察网",
+     "zh": "刚刚，11月物价数据出炉！"
+    },
+    {
+     "title": "爱康集团张黎刚：让预防融入日常，借助AI更早发现疾病隐患",
+     "link": "http://www.eeo.com.cn/2026/1209/1118613.shtml",
+     "pubDate": "Wed, 09 Dec 2026 11:49:31 +0800",
+     "summary": "“在长寿时代，不能等到生病了再去治。”爱康集团创始人、首席执行官张黎刚认为，预防应成为日常健康管理的一部分，让疾病隐患尽可能早地被发现。AI为此提供了新的可能。他提出，“AI最大的价值是复制医生的经验”，让专业能力突破地域和资源限制，应用到更多医疗场景。从基因检测、癌症早筛到AI赋能体检、检后管理和治疗建议，爱康如何借助AI推动预防医疗向前一步？",
+     "source": "经济观察网",
+     "zh": "爱康集团张黎刚：让预防融入日常，借助AI更早发现疾病隐患"
+    },
     {
      "title": "戴绪龙：利润是当下的成绩单，劳动者收入才是长远的压舱石",
      "link": "http://www.eeo.com.cn/2026/1209/1118592.shtml",
@@ -2265,60 +2321,12 @@
      "zh": "价值观决定算法——AI时代，管理者如何守住价值底线"
     },
     {
-     "title": "粉笔旗下公司被执行6.28万元，今年5月曾被列为被执行人",
-     "link": "https://finance.eastmoney.com/news/11223,202612093951015615.html",
-     "pubDate": "Wed, 09 Dec 2026 11:36:00 +0800",
-     "summary": "12月9日，天眼查收录的司法信息显示，北京 粉笔 蓝天科技有限公司新增一则被执行人信息，执行标的为62805元，执行法院为吉林省四平市铁西区人民法院，立案日期为12月2日。 这并非该公司今年首次被列为被执行人。今年5月20日，该公司曾被北京互联网法院列为被执行人。截至12月9日上午，天眼查收录该公司当前被执行人信息1条，暂无失信被执行人及限制消费令记录。 天眼查收录的该公司1309条司法案件记录中，其作为原告的记录有1258条，占比96.1%，作为被告的记录有29条，侵害作品发行权纠纷是占比最高的案由。 北京 粉笔 蓝天科技有限公司成立于2015年2月，注册资本1000万元，系港股上市公司 粉",
-     "source": "东方财富股票",
-     "zh": "粉笔旗下公司被执行6.28万元，今年5月曾被列为被执行人"
-    },
-    {
      "title": "主体性成长指南｜07　一平米的主权",
      "link": "http://www.eeo.com.cn/2026/1209/1118564.shtml",
      "pubDate": "Wed, 09 Dec 2026 11:34:57 +0800",
      "summary": "很多时候，不是想通透之后才付诸行动，而是身体先行动起来，内心才慢慢安定。情绪不只存在于思维之中，也藏在身体感受里：肩膀紧绷的程度、呼吸的深浅、周遭环境的杂乱，都在影响你的心境。",
      "source": "经济观察网",
      "zh": "主体性成长指南｜07　一平米的主权"
-    },
-    {
-     "title": "勇毅前行开新局——2026年中国经济回望丨我国持续推进高水平对外开放",
-     "link": "https://finance.eastmoney.com/news/1352,202612093951014354.html",
-     "pubDate": "Wed, 09 Dec 2026 11:34:08 +0800",
-     "summary": "今年以来，国际形势变乱交织，各种风险挑战层出不穷，中国持续推进高水平对外开放，不断深化国际合作，以自身高质量发展为世界注入更多确定性和新动能。 不久前，中国—东盟自贸区3.0版升级议定书正式生效，绿色能源、 数字经济 等新兴领域成为新的合作重点，中国—东盟自贸区建设进入规则标准融合的新阶段。 开放之路，并非一路坦途。 今年以来，一些经济体违反世贸组织规则，频频对中国发起贸易限制措施，与之形成鲜明对比的是，中国把开放大门越开越大，不断织密高标准自由贸易区网络， 中国签署的自贸协定已达到26个 。与此同时，国内自贸试验区持续扩围， 总数增加到23个 ，覆盖东西南北中，为更高水平对外开放先行探路。 ",
-     "source": "东方财富股票",
-     "zh": "勇毅前行开新局——2026年中国经济回望丨我国持续推进高水平对外开放"
-    },
-    {
-     "title": "趋同交易有了基准 惩治内幕交易与“老鼠仓”新规拟出台",
-     "link": "https://stock.eastmoney.com/news/11215,202612093951014440.html",
-     "pubDate": "Wed, 09 Dec 2026 11:34:08 +0800",
-     "summary": "将违法认定标准、处罚裁量尺度逐一细化成文 惩治内幕交易与“老鼠仓”新规拟出台 目前，中国证监会正在就两份相关行政处罚实施规则对外征求意见， 意见反馈截止时间为2027年1月4日 。其中，《利用未公开信息交易案件行政处罚实施规则(征求意见稿)》(以下简称利用未公开信息交易规则)总篇幅二十四条，分为认定、裁量两大板块；《证券市场内幕交易案件行政处罚实施规则(征求意见稿)》(以下简称内幕交易实施规则)设置八章三十六条，覆盖内幕信息界定、交易主体划分、交易行为认定、成交金额核算、裁量阶次、裁量情节等内容。 专家表示，两份规则分别瞄准内幕交易与俗称“老鼠仓”(利用未公开信息交易)的利用未公开信息交易行为",
-     "source": "东方财富股票",
-     "zh": "趋同交易有了基准 惩治内幕交易与“老鼠仓”新规拟出台"
-    },
-    {
-     "title": "人形机器人“安全门槛”要来了，核心部件开始拼“批量交付”",
-     "link": "https://finance.eastmoney.com/news/1355,202612093951014853.html",
-     "pubDate": "Wed, 09 Dec 2026 11:31:55 +0800",
-     "summary": "人形 机器人 离“批量上岗”还有多远？答案或许就藏在正在完善的标准体系里。本月，工业和信息化部科技司发布公示，就 《人形 机器人 电气安全要求》等9项强制性国家标准 制修订计划项目公开征求意见，公示期为12月3日至9日。这批拟制定的标准覆盖电气安全、机械安全和伦理设计等环节，直指人形 机器人 规模化应用中的安全与合规门槛。 随着 人形机器人 从展台演示走向工业制造、商业服务等真实场景，标准体系的完善正把产业链竞争焦点从“能不能造出来”，推向 “能否稳定、合规地批量交付” 。 批量交付，对核心部件提出了更高要求。 关节模组 作为 机器人 的核心运动部件，其集成度、装配一致性与规格标准化程度，直接",
-     "source": "东方财富股票",
-     "zh": "人形机器人“安全门槛”要来了，核心部件开始拼“批量交付”"
-    },
-    {
-     "title": "出口管制趋严背景下国产芯片关注度提升，科创芯片ETF嘉实(588200)连续4天净流入",
-     "link": "https://stock.eastmoney.com/news/11622,202612093951014153.html",
-     "pubDate": "Wed, 09 Dec 2026 11:31:15 +0800",
-     "summary": "截至2026年12月9日 10:24，上证科创板芯片指数上涨0.37%，成分股摩尔线程上涨9.91%， 海光信息 上涨5.78%，盛科 通信 上涨5.28%， 峰岹科技 上涨4.09%， 燕东微 上涨3.32%。 日前， 澜起科技 发布投资者关系活动记录表公告，公司旗下的DDR5第五子代RCD芯片、第二子代MRCD/MDD芯片、PCIe6.x/CXL 3.x Retimer芯片及CXL 3.2 MXC芯片均已在第六代AMD EPYC CPU（Venice）上完成了互操作性测试与验证。这标志着公司的高速互连芯片解决方案已与AMD最新一代服务器处理器实现深度协同，可为 数据中心 客户提供经过充分验",
-     "source": "东方财富股票",
-     "zh": "出口管制趋严背景下国产芯片关注度提升，科创芯片ETF嘉实(588200)连续4天净流入"
-    },
-    {
-     "title": "国产替代空间广阔，行业基本面呈现量价齐升态势，科创芯片设计ETF嘉实(589480)标的指数聚焦芯片设计环节",
-     "link": "https://stock.eastmoney.com/news/11622,202612093951015320.html",
-     "pubDate": "Wed, 09 Dec 2026 11:31:05 +0800",
-     "summary": "截至2026年12月9日 10:51，上证科创板芯片设计主题指数下跌0.15%。成分股方面涨跌互现，摩尔线程领涨8.90%， 概伦电子 上涨7.61%， 海光信息 上涨6.22%； 思瑞浦 领跌， 纳芯微 、 恒玄科技 跟跌。 国联民生 证券认为， 华为昇腾 960DT芯片预计将于2027Q1提前发布，较原规划提前三个季度，单卡具备288GB HBM显存及FP8算力2 PFLOPS，延续“一年一代、算力翻倍”节奏。目前基于昇腾+CANN的原生训练模型已超过40个，且深圳河套学院联合多家单位依托昇腾910C已完成1.6万亿参数DeepSeek-V4-Pro全参数后训练，并在客户真实业务场景中实现",
-     "source": "东方财富股票",
-     "zh": "国产替代空间广阔，行业基本面呈现量价齐升态势，科创芯片设计ETF嘉实(589480)标的指数聚焦芯片设计环节"
     },
     {
      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
@@ -2335,30 +2343,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Synopsys expects FY 2027 revenue of $11.1B-$11.2B while targeting $400M cost synergy run rate in 2027"
-    },
-    {
-     "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
-     "link": "http://www.eeo.com.cn/2026/1209/1118541.shtml",
-     "pubDate": "Wed, 09 Dec 2026 11:22:59 +0800",
-     "summary": "2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。",
-     "source": "经济观察网",
-     "zh": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%"
-    },
-    {
-     "title": "宇伟观察｜财散、量宽、律己、身先，共创共享做增量——读楼仲平《裂变式经营》一书有感",
-     "link": "http://www.eeo.com.cn/2026/1209/1118538.shtml",
-     "pubDate": "Wed, 09 Dec 2026 11:20:14 +0800",
-     "summary": "义乌是一个神奇的地方，户籍人口只有95万，而实有人口342万；出口总量、市场经营主体数、城乡居民人均可支配收入保持全国县（市）第一位。它是典型的移民城市，当您到达义乌机场、义乌火车站，映入眼帘的是“有情有义、世界义乌”。",
-     "source": "经济观察网",
-     "zh": "宇伟观察｜财散、量宽、律己、身先，共创共享做增量——读楼仲平《裂变式经营》一书有感"
-    },
-    {
-     "title": "2026年11月份居民消费价格同比上涨0.6%",
-     "link": "http://www.eeo.com.cn/2026/1209/1118537.shtml",
-     "pubDate": "Wed, 09 Dec 2026 11:19:32 +0800",
-     "summary": "2026年11月份，全国居民消费价格同比上涨0.6%。1—11月平均，全国居民消费价格比上年同期上涨0.9%。",
-     "source": "经济观察网",
-     "zh": "2026年11月份居民消费价格同比上涨0.6%"
     },
     {
      "title": "Amgen lifts dividend by 5% to $2.64",
@@ -2433,14 +2417,6 @@
      "zh": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
     },
     {
-     "title": "A股三大股指低开高走，创业板早盘一度翻红，算力芯片、光刻机拉升，恒指、恒科指齐跌，半导体股活跃",
-     "link": "https://wallstreetcn.com/articles/3787665",
-     "pubDate": "Wed, 09 Dec 2026 10:16:23 +0800",
-     "summary": "12月9日，A股早盘集体低开，三大股指盘初震荡回升，跌幅持续收窄，科创综指、科创50转涨。光刻机、GPU、服务器、人形机器人等概念股集体反弹，生物科技、零售、地产、贵金属等板块陷入调整。 港股低开低走，恒指、恒科指双双下跌，恒指一度跌超1%，权重科网股多数下跌，半导体股活跃，中芯国际、华虹宏力等回升，光纤、电路板、光模块等科技股下跌。债市方面，国债期货多数下跌，商品方面，国内商品期货多数走低。核心市场走势： A股 ：截至发稿，沪指跌0.36%，深成指跌0.53%，创业板指跌0.78%。 港股 ：截至发稿，恒指跌1.06%，恒科指跌跌0.76%。 债市 ：国债期货全线下跌，截至发稿，30年期主力",
-     "source": "华尔街见闻",
-     "zh": "A股三大股指低开高走，创业板早盘一度翻红，算力芯片、光刻机拉升，恒指、恒科指齐跌，半导体股活跃"
-    },
-    {
      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
      "pubDate": "Wed, 09 Dec 2026 02:15:00 GMT",
@@ -2473,20 +2449,44 @@
      "zh": "历史性时刻！德国极右翼政党赢下州长，二战以来第一次"
     },
     {
-     "title": "2027见闻历，财经人的桌面必备“神历”",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Wed, 09 Dec 2026 09:35:03 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "2027见闻历，财经人的桌面必备“神历”"
+     "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+     "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 01:03:00 GMT",
+     "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
+     "source": "MarketWatch",
+     "zh": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’"
     },
     {
-     "title": "千亿市值解禁压顶：SpaceX下一批限售股周二释放",
-     "link": "https://wallstreetcn.com/articles/3787656",
-     "pubDate": "Wed, 09 Dec 2026 09:31:27 +0800",
-     "summary": "SpaceX新一批内部持股即将进入公开交易市场，但股价回落可能限制实际抛售规模。 周二SpaceX股价上涨超过5%，收复前一交易日的跌幅，收于135.13美元，略高于135美元的IPO发行价，但仍明显低于225.64美元的早期高点。 而在昨日美股常规交易结束后， 最多7.976亿股SpaceX股票将解除交易限制，按周二收盘价计算，价值约1077亿美元 。 此次解禁涉及员工、早期投资者及其他内部人士持有的股份。 与传统IPO通常在上市约180天后集中解除锁定不同，SpaceX采用分阶段解禁安排，试图降低大规模内部持股流入市场带来的波动。 瑞穗分析师Brett Linzey指出，解禁并不意味着所有",
-     "source": "华尔街见闻",
-     "zh": "千亿市值解禁压顶：SpaceX下一批限售股周二释放"
+     "title": "Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’",
+     "link": "https://www.ft.com/content/1fa0453e-6c7c-4057-a78b-6ae33618f001?syn-25a6b1a6=1",
+     "pubDate": "Wed, 09 Dec 2026 00:48:47 GMT",
+     "summary": "New York representative’s decision to run for the Senate leaves progressives without an obvious national champion",
+     "source": "Financial Times",
+     "zh": "Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’"
+    },
+    {
+     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+     "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+     "pubDate": "Wed, 09 Dec 2026 00:43:18 GMT",
+     "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+     "source": "CNBC",
+     "zh": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
+    },
+    {
+     "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+     "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 00:31:00 GMT",
+     "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+     "source": "MarketWatch",
+     "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
+    },
+    {
+     "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
+     "link": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Wed, 09 Dec 2026 00:01:00 GMT",
+     "summary": "With debate raging about the threat that AI is posing to cryptography, payments blockchain Tempo has brought together the likes of BitGo, Coinbase and Stripe to a post-quantum readiness group.",
+     "source": "Finextra",
+     "zh": "Stripe-backed blockchain Tempo launches post-quantum security group"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/9 13:52:02",
+ "generated_at": "2026/12/9 13:58:33",
  "recent_days": 7,
  "industries": [
   {
@@ -977,14 +977,6 @@
      "zh": "JA launches European sales of 25.5% efficient back-contact modules"
     },
     {
-     "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
-     "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
-     "pubDate": "Tue, 08 Dec 2026 12:34:46 -0500",
-     "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
-     "source": "Utility Dive",
-     "zh": "Carbon capture not financially viable without strict regulation, stakeholders say"
-    },
-    {
      "title": "Sustainability: Promising potential",
      "link": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential/",
      "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
@@ -993,20 +985,12 @@
      "zh": "Sustainability: Promising potential"
     },
     {
-     "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
-     "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
-     "pubDate": "Tue, 08 Dec 2026 11:42:00 -0500",
-     "summary": "The EV fast-charging network, created as part of Volkswagen&rsquo;s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
-     "source": "Utility Dive",
-     "zh": "Electrify America confirms life beyond VW’s 10-year funding commitment"
-    },
-    {
-     "title": "Enhanced geothermal is too risky to finance, but too important not to",
+     "title": "Enhanced geothermal: too risky to finance, too important not to",
      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
      "pubDate": "Tue, 08 Dec 2026 10:59:59 -0500",
-     "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
+     "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
      "source": "Utility Dive",
-     "zh": "Enhanced geothermal is too risky to finance, but too important not to"
+     "zh": "Enhanced geothermal: too risky to finance, too important not to"
     },
     {
      "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
@@ -1036,7 +1020,7 @@
      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
      "link": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
      "pubDate": "Tue, 08 Dec 2026 09:38:58 -0500",
-     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep power plants from retiring as scheduled.",
+     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep seven power plants from retiring as scheduled.",
      "source": "Utility Dive",
      "zh": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision"
     },
@@ -1079,6 +1063,22 @@
      "summary": "Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.",
      "source": "Energy Storage News",
      "zh": "Brazil’s government awards 3GW of battery storage power in first-ever auctions"
+    },
+    {
+     "title": "China’s PV prices remain stuck despite industry’s rebalancing efforts",
+     "link": "https://www.pv-tech.org/china-pv-supply-chain-prices-sluggish-december-2026/",
+     "pubDate": "Tue, 08 Dec 2026 10:59:27 +0000",
+     "summary": "December PV prices show polysilicon sellers holding to quotes with few transactions, while wafer and cell prices slide amid fierce price competition for modules.",
+     "source": "PV Tech",
+     "zh": "China’s PV prices remain stuck despite industry’s rebalancing efforts"
+    },
+    {
+     "title": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’",
+     "link": "https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/",
+     "pubDate": "Tue, 08 Dec 2026 10:14:35 +0000",
+     "summary": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
+     "source": "Energy Storage News",
+     "zh": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’"
     }
    ]
   },
@@ -1289,6 +1289,22 @@
    "total": 6,
    "items": [
     {
+     "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+     "pubDate": "Wed, 09 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation w",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets"
+    },
+    {
+     "title": "Hunting for Hidden Fires in the Amazon",
+     "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+     "pubDate": "Wed, 09 Dec 2026 05:01:00 +0000",
+     "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+     "source": "NASA",
+     "zh": "Hunting for Hidden Fires in the Amazon"
+    },
+    {
      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
      "pubDate": "Wed, 09 Dec 2026 02:03:37 +0000",
@@ -1399,22 +1415,6 @@
      "summary": "The brain drain comes at a time when the missile-defense program’s support on Capitol Hill is being thrown into question as Democrats take over both chambers of Congress. The post Golden Dome Caucus Will Lose ⅓ of Members Next Month appeared first on Payload .",
      "source": "Payload",
      "zh": "Golden Dome Caucus Will Lose ⅓ of Members Next Month"
-    },
-    {
-     "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-     "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-     "pubDate": "Tue, 08 Dec 2026 18:04:11 +0000",
-     "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Persever",
-     "source": "NASA",
-     "zh": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’"
-    },
-    {
-     "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-     "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-     "pubDate": "Tue, 08 Dec 2026 18:00:51 +0000",
-     "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and pa",
-     "source": "NASA",
-     "zh": "NASA’s IMAP Reveals New Structures at Solar System’s Edge"
     },
     {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
@@ -1753,6 +1753,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Flipkart founder Sachin Bansal&apos;s Bengaluru-based fintech Navi raised a $100M Series B led by Elevation Capital and Prosus; it raised $100M from Prosus in August (Harsh Upadhyay/Entrackr)",
+     "link": "https://www.techmeme.com/261209/p2#a261209p2",
+     "pubDate": "Wed, 09 Dec 2026 00:50:01 -0500",
+     "summary": "Harsh Upadhyay / Entrackr : Flipkart founder Sachin Bansal's Bengaluru-based fintech Navi raised a $100M Series B led by Elevation Capital and Prosus; it raised $100M from Prosus in August &nbsp; &mdash;&nbsp; Navi Limited has raised an additional $100 million in a Series B funding round led by Elev",
+     "source": "Techmeme",
+     "zh": "Flipkart founder Sachin Bansal&apos;s Bengaluru-based fintech Navi raised a $100M Series B led by Elevation Capital and Prosus; it raised $100M from Prosus in August (Harsh Upadhyay/Entrackr)"
+    },
+    {
      "title": "喊着一年卖10亿美元，折腾4年彻底认输，“中产神裤”不卖鞋了",
      "link": "https://www.huxiu.com/article/4912093.html?f=rss",
      "pubDate": "Wed, 09 Dec 2026 13:45:35 +0800",
@@ -1983,14 +1991,6 @@
      "summary": "Ellie Zolfagharifard / BBC : How security analysts are using AI to detect the &ldquo;shadow fleet&rdquo; of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap &nbsp; &mdash;&nbsp; Since Russia's 2022 invasion of Ukraine, a shadow fleet of tankers has defied Wes",
      "source": "Techmeme",
      "zh": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap (Ellie Zolfagharifard/BBC)"
-    },
-    {
-     "title": "The House&apos;s annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act (Bloomberg)",
-     "link": "https://www.techmeme.com/261208/p66#a261208p66",
-     "pubDate": "Tue, 08 Dec 2026 20:25:14 -0500",
-     "summary": "Bloomberg : The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act &nbsp; &mdash;&nbsp; Congress is on track to to pass new export controls in the coming days as lawmakers in both parties seek to ",
-     "source": "Techmeme",
-     "zh": "The House&apos;s annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act (Bloomberg)"
     }
    ]
   },
@@ -2000,6 +2000,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Here’s a good look at the Moto G Power 2027 and its updated camera island",
+     "link": "https://www.androidauthority.com/motorola-moto-g-power-2027-certification-3744277/",
+     "pubDate": "Wed, 09 Dec 2026 05:53:31 +0000",
+     "summary": "Another battery powerhouse from Motorola is gearing up for launch.",
+     "source": "Android Authority",
+     "zh": "Here’s a good look at the Moto G Power 2027 and its updated camera island"
+    },
     {
      "title": "Google Photos could soon handle your photo cleanup on a schedule",
      "link": "https://www.androidauthority.com/google-photos-ask-photos-scheduled-tasks-3744280/",
@@ -2193,14 +2201,6 @@
      "zh": "Pixel 11 Pro XL’s lowest price ever now includes the 1TB model, too"
     },
     {
-     "title": "OnePlus 12R starts getting ColorOS 17 ahead of schedule",
-     "link": "https://www.androidauthority.com/coloros-17-oneplus-12r-3744144/",
-     "pubDate": "Tue, 08 Dec 2026 20:58:15 +0000",
-     "summary": "Early access has started in batches in India, with December 15 listed as the wider rollout date.",
-     "source": "Android Authority",
-     "zh": "OnePlus 12R starts getting ColorOS 17 ahead of schedule"
-    },
-    {
      "title": "Batman Arkham Shadow’s developer returns, plus 20 more announcements from the VR Games Showcase",
      "link": "https://9to5google.com/2026/12/08/batman-arkham-shadows-developer-returns-plus-20-more-announcements-from-the-vr-games-showcase/",
      "pubDate": "Tue, 08 Dec 2026 20:42:24 +0000",
@@ -2249,6 +2249,30 @@
    "total": 13,
    "items": [
     {
+     "title": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports",
+     "link": "https://seekingalpha.com/news/4680607-trump-presses-fed-governors-by-email-for-rate-cuts-ahead-of-expected-hike---reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 00:49:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports"
+    },
+    {
+     "title": "香港证监会：禁止潘迪生参与上市公司管理及买卖证券三年",
+     "link": "https://finance.eastmoney.com/news/1416,202612093951050231.html",
+     "pubDate": "Wed, 09 Dec 2026 13:44:39 +0800",
+     "summary": "香港证监会昨日发文，继此前裁定著名商人、 迪生创建 (00113.HK)创办人兼前集团执行主席潘迪生爵士就 迪生创建 股份进行内幕交易及蓄意促致 迪生创建 违反其披露责任后，市场失当行为审裁处命令他不得参与上市公司管理及禁止他进行证券交易，为期三年。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "香港证监会：禁止潘迪生参与上市公司管理及买卖证券三年"
+    },
+    {
+     "title": "LG Innotek已开始向英特尔供应PC CPU用FC-BGA基板",
+     "link": "https://finance.eastmoney.com/news/1416,202612093951050156.html",
+     "pubDate": "Wed, 09 Dec 2026 13:44:11 +0800",
+     "summary": "LG Innotek今日宣布，已开始向 英特尔 供应用于PC CPU的倒装芯片球栅格阵列（FC-BGA）基板。这是LG Innotek自2022年2月宣布投资FC-BGA新业务以来，历时约4年半取得的一项重要进展。LG Innotek表示，“公司正以龟尾厂为中心，扩大FC-BGA基板的量产规模。今年第三季度，我们已启动量产PC CPU用基板，目标是在2027年实现AI服务器用产品的量产。” （文章来源：科创板日报）",
+     "source": "东方财富股票",
+     "zh": "LG Innotek已开始向英特尔供应PC CPU用FC-BGA基板"
+    },
+    {
      "title": "SOLV Energy prices 10M share public offering at $27.00 per share",
      "link": "https://seekingalpha.com/news/4680602-solv-energy-prices-10m-share-public-offering-at-2700-per-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 09 Dec 2026 00:42:00 -0500",
@@ -2289,28 +2313,20 @@
      "zh": "腾讯视频独家引进HBO原创系列剧集《哈利·波特》"
     },
     {
-     "title": "11月我国集成电路出口同比大涨122.05%，创业板算力ETF天弘（158061）标的指数盘中跌1.56%，换手率超40%为同标的第一",
-     "link": "https://stock.eastmoney.com/news/11622,202612093951049397.html",
-     "pubDate": "Wed, 09 Dec 2026 13:37:05 +0800",
-     "summary": "盘面上，两市低开震荡，算力板块下跌。相关ETF方面，创业板算力ETF天弘（158061）标的指数盘中跌1.56%，申购额达9400万份；成交额达1.47亿元； 换手率达43.42%，为同标的第一 。成分股中， 先进数通 、 四会富仕 、 威尔高 、 满坤科技 、 本川智能 跌超5%， 新易盛 、 金禄电子 、 弘信电子 等多股跟跌。 创业板算力ETF天弘（158061）最近30个交易日累计获资金净流入6373.73万元。截至2026年12月8日，该基金最新规模为3.43亿元。 创业板算力ETF天弘（158061）紧密跟踪创业板算力指数，其行业配置主要包括 通信设备 （21.18%）、 IT服务",
-     "source": "东方财富股票",
-     "zh": "11月我国集成电路出口同比大涨122.05%，创业板算力ETF天弘（158061）标的指数盘中跌1.56%，换手率超40%为同标的第一"
-    },
-    {
-     "title": "外贸向好，算力发力，科创创业50ETF华夏（159783）近两个月净流入3.29亿元",
-     "link": "https://stock.eastmoney.com/news/11622,202612093951049231.html",
-     "pubDate": "Wed, 09 Dec 2026 13:36:18 +0800",
-     "summary": "截至2026年12月9日13:11，A股三大指数集体下跌，上证指数跌0.44%，深证成指跌1.22%，创业板指跌1.64%。 科创创业50板块震荡回调，科创创业50ETF华夏（159783）盘中震荡走低， 成交额0.78亿元 ，成分股方面涨跌互现， 摩尔线程-U 上涨6.67%， 海光信息 上涨4.88%， 屹唐股份 上涨3.89%， 寒武纪 上涨2.52%， 盛美上海 上涨1.74%； 生益电子 下跌6.37%， 新易盛 下跌4.86%， 源杰科技 下跌4.78%， 天孚通信 下跌4.11%， 三环集团 下跌3.96%。 跟踪精度方面，截至2026年12月8日，科创创业50ETF华夏（159",
-     "source": "东方财富股票",
-     "zh": "外贸向好，算力发力，科创创业50ETF华夏（159783）近两个月净流入3.29亿元"
-    },
-    {
      "title": "China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%",
      "link": "https://seekingalpha.com/news/4680604-chinas-november-cpi-moderates-to-06-yy-ppi-eases-to-53?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 09 Dec 2026 00:31:49 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "China's November CPI moderates to 0.6% Y/Y, PPI eases to 5.3%"
+    },
+    {
+     "title": "智驾收费需直面“值不值”之问",
+     "link": "http://www.eeo.com.cn/2026/1209/1118822.shtml",
+     "pubDate": "Wed, 09 Dec 2026 13:27:00 +0800",
+     "summary": "收费能不能跑通，最终要回到三个朴素的问题：功能是不是真的值这个价，规则是不是真的透明公平，承诺是不是真的能长期兑现。",
+     "source": "经济观察网",
+     "zh": "智驾收费需直面“值不值”之问"
     },
     {
      "title": "国家医保局：长护险覆盖超3.4亿人，累计超460万人享受待遇",
@@ -2351,14 +2367,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gloo outlines $206M FY2026 revenue outlook as it targets cash flow positive in 2H 2027"
-    },
-    {
-     "title": "Apple Music, TV and iTunes outages resolved; App Store still down",
-     "link": "https://seekingalpha.com/news/4680597-apple-music-tv-and-itunes-outages-resolved-app-store-still-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 00:16:18 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Apple Music, TV and iTunes outages resolved; App Store still down"
     },
     {
      "title": "China shock 2.0 is shaking global trade",
@@ -2471,14 +2479,6 @@
      "summary": "大众在欧洲接到的订单里，纯电车占比升得比预想更快。等这些车加快交付，大众却把利润率预期往下调了。 当地时间12月8日，大众汽车集团更新全年指引，剔除特殊项目后的营业利润率预期从约4%降至3.5%。公司给出的主要原因是，四季度欧洲纯电动车明显加快上量。大众同时把全年收入预期下调至约3100亿欧元，上调汽车业务净现金流指引，并加快德国减员。 这个时间差在10月底已有苗头。当时大众欧洲在手订单中，纯电车占到约四成，包括大众ID. Polo、斯柯达Epiq在内的四款小型纯电车共收到约15万份订单。大众汽车集团首席财务官兼首席运营官阿诺·安特利茨在业绩会上说，纯电车在欧洲达到四成，是集团原先为2029年",
      "source": "华尔街见闻",
      "zh": "大众加速减员，靠卖资产上调现金流预期"
-    },
-    {
-     "title": "第二十一届金扳手奖发布：服务成为车企竞争主课题",
-     "link": "http://www.eeo.com.cn/2026/1209/1118622.shtml",
-     "pubDate": "Wed, 09 Dec 2026 11:53:23 +0800",
-     "summary": "新车增量收缩、存量车辆老化，售后由卖车之后的收尾事项，转为需要在损益表上站得住的业务。",
-     "source": "经济观察网",
-     "zh": "第二十一届金扳手奖发布：服务成为车企竞争主课题"
     },
     {
      "title": "字节的权力从不过夜",

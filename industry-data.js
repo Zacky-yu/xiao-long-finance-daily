@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/9 07:52:04",
+ "generated_at": "2026/12/9 08:12:20",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+     "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+     "pubDate": "Tue, 08 Dec 2026 23:54:44 +0000",
+     "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+     "source": "TechCrunch AI",
+     "zh": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
+    },
     {
      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
@@ -72,14 +80,6 @@ window.INDUSTRY_DATA = {
      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
      "source": "OpenAI",
      "zh": "Scaling a coordinated response to critical vulnerabilities"
-    },
-    {
-     "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-     "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-     "pubDate": "Tue, 08 Dec 2026 18:00:00 +0000",
-     "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-     "source": "TechCrunch AI",
-     "zh": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
     },
     {
      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Interview with OLO Robotics COO: ‘We’re still seeing far more demos than deployments’",
+     "link": "https://roboticsandautomationnews.com/2026/12/09/interview-with-olo-robotics-coo-were-still-seeing-far-more-demos-than-deployments/108336/",
+     "pubDate": "Wed, 09 Dec 2026 00:06:20 +0000",
+     "summary": "As investment in physical AI accelerates, one of the most important challenges facing the robotics industry is translating performance in simulated environments into reliable operations in the real world. For Eleanor Tang-Smith, COO and co-founder of OLO Robotics, the difference between a successful",
+     "source": "Robotics & Automation",
+     "zh": "Interview with OLO Robotics COO: ‘We’re still seeing far more demos than deployments’"
+    },
+    {
      "title": "Opinion: Why operators should take charge of their charging infrastructure",
      "link": "https://roboticsandautomationnews.com/2026/12/08/opinion-why-operators-should-take-charge-of-their-charging-infrastructure/108331/",
      "pubDate": "Tue, 08 Dec 2026 23:47:42 +0000",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Businesses risk missing out on the full benefits of artificial intelligence by pursuing isolated projects rather than integrating AI across the customer journey, according to a new report from management consultancy Arthur D. Little. The December 2026 report, Scaling AI across the customer journey, ",
      "source": "Robotics & Automation",
      "zh": "Businesses risk missing AI opportunity by focusing on isolated projects, says Arthur D. Little"
-    },
-    {
-     "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027",
-     "link": "https://roboticsandautomationnews.com/2026/12/08/beyond-the-humanoid-hype-five-ways-physical-ai-will-reshape-the-factory-floor-in-2027/108312/",
-     "pubDate": "Tue, 08 Dec 2026 20:56:55 +0000",
-     "summary": "By Will Healy III, director of product and industry marketing, Teradyne Robotics Manufacturers enter 2027 with demanding production goals but also more advanced technology choices than ever before. The practical question for these leaders is where and how these technologies can deliver real value he",
-     "source": "Robotics & Automation",
-     "zh": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027"
     },
     {
      "title": "Burro’s mobile robots finding new fields of work",
@@ -832,14 +832,6 @@ window.INDUSTRY_DATA = {
      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
      "source": "TechCrunch Transport",
      "zh": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’"
-    },
-    {
-     "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-     "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-     "pubDate": "Thu, 03 Dec 2026 19:02:41 +0000",
-     "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-     "source": "TechCrunch Transport",
-     "zh": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain"
     }
    ]
   },
@@ -849,6 +841,22 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
+     "link": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
+     "pubDate": "Tue, 08 Dec 2026 18:00:00 -0600",
+     "summary": "Refiners have been among the few winners from the oil crunch caused by the latest war in the Middle East. Record-high margins resulting from supply shortages drove unprecedented profits—but not for everyone. In Asia, some refiners are making fuels at a loss because of the exorbitant cost of transpor",
+     "source": "OilPrice",
+     "zh": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits"
+    },
+    {
+     "title": "Sierra Club Reacts to TECO’s Plans to Retire Coal at Big Bend Power Plant",
+     "link": "https://cleantechnica.com/2026/12/08/sierra-club-reacts-to-tecos-plans-to-retire-coal-at-big-bend-power-plant/",
+     "pubDate": "Tue, 08 Dec 2026 23:54:11 +0000",
+     "summary": "TAMPA, Fla. — The Tampa Electric Company (TECO) plans to stop burning coal at the utility’s last remaining coal-fired unit at Big Bend Station by 2032, according to reports. The local Tampa utility cited the high cost of burning coal as a key motivating factor behind plans to retire the coal ... [co",
+     "source": "CleanTechnica",
+     "zh": "Sierra Club Reacts to TECO’s Plans to Retire Coal at Big Bend Power Plant"
+    },
     {
      "title": "Gov. DeWine Cements His Legacy of Siding with Coal Industry Over Ohio with SB 151 Signage",
      "link": "https://cleantechnica.com/2026/12/08/gov-dewine-cements-his-legacy-of-siding-with-coal-industry-over-ohio-with-sb-151-signage/",
@@ -920,14 +928,6 @@ window.INDUSTRY_DATA = {
      "summary": "Taliban rule in Afghanistan faces growing challenges in the coming months amid conflict with Pakistan and a burgeoning humanitarian crisis. Deteriorating conditions call into question the viability of Central Asian connectivity projects over the near and medium term. A geopolitical forecast covering",
      "source": "OilPrice",
      "zh": "Central Asia’s Trade and Energy Dreams Collide With Afghan Instability"
-    },
-    {
-     "title": "India Eases Chinese Tanker Ban as Shipping Costs Soar",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/India-Eases-Chinese-Tanker-Ban-as-Shipping-Costs-Soar.html",
-     "pubDate": "Tue, 08 Dec 2026 12:30:00 -0600",
-     "summary": "India has temporarily lifted restrictions on Chinese and Hong Kong tankers for three of its largest state-owned refiners, giving them another option for hauling oil and gas out of the Persian Gulf. The exemption, issued Monday, lasts six months or until the Middle East crisis ends, whichever comes f",
-     "source": "OilPrice",
-     "zh": "India Eases Chinese Tanker Ban as Shipping Costs Soar"
     },
     {
      "title": "TXU Energy taps Enphase for battery-based retail choice plan",
@@ -1008,14 +1008,6 @@ window.INDUSTRY_DATA = {
      "summary": "A roundup of solar and energy storage project news from Eastern Europe, with developments from Statkraft, Eurowind and Energix.",
      "source": "PV Tech",
      "zh": "PROJECT ROUND-UP: Statkraft, Eurowind & Energix advance solar, energy storage in Eastern Europe"
-    },
-    {
-     "title": "250 Gigawatts — That’s Gigawatts — Of Solar Power Unleashed By New BAAJA Reforms",
-     "link": "https://cleantechnica.com/2026/12/08/solar-power-capacity-doubles-us-baaja-seia-report/",
-     "pubDate": "Tue, 08 Dec 2026 13:18:31 +0000",
-     "summary": "Solar power advocates are looking forward to a fresh burst of activity once the new BAAJA permitting reforms kick in. The post 250 Gigawatts — That’s Gigawatts — Of Solar Power Unleashed By New BAAJA Reforms appeared first on CleanTechnica .",
-     "source": "CleanTechnica",
-     "zh": "250 Gigawatts — That’s Gigawatts — Of Solar Power Unleashed By New BAAJA Reforms"
     },
     {
      "title": "Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage",
@@ -1298,14 +1290,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
-    },
-    {
      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
      "pubDate": "Tue, 08 Dec 2026 22:09:10 +0000",
@@ -1378,14 +1362,6 @@ window.INDUSTRY_DATA = {
      "zh": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space"
     },
     {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
-    },
-    {
      "title": "Mars was habitable multiple times in its history. Could life still be there?",
      "link": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
      "pubDate": "Tue, 08 Dec 2026 19:00:00 +0000",
@@ -1450,14 +1426,6 @@ window.INDUSTRY_DATA = {
      "zh": "Blue’s $10B+ Series A—And New Glenn’s Waitlist"
     },
     {
-     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
-     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
-     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
-     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
-    },
-    {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
      "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
      "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
@@ -1498,28 +1466,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
     },
     {
-     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
-     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
-    },
-    {
      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
      "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
      "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
-    },
-    {
-     "title": "Ship 43 static fires as Booster 24 heads to Port",
-     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
-     "summary": "Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16… The post Ship 43 static fires as Booster 24 heads to Port appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ship 43 static fires as Booster 24 heads to Port"
     },
     {
      "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
@@ -1530,12 +1482,44 @@ window.INDUSTRY_DATA = {
      "zh": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral"
     },
     {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+     "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+     "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+     "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
+     "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeare",
+     "source": "SpaceNews",
+     "zh": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware"
+    },
+    {
+     "title": "The threats to space and the space industry in 2027",
+     "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+     "pubDate": "Thu, 03 Dec 2026 16:44:38 +0000",
+     "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the space industry in 2027 appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The threats to space and the space industry in 2027"
+    },
+    {
+     "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+     "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+     "pubDate": "Thu, 03 Dec 2026 02:00:00 +0000",
+     "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy app",
+     "source": "SpaceNews",
+     "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
+    },
+    {
+     "title": "Basalt Space: Why we’re here.",
+     "link": "https://spacenews.com/basalt-space-why-were-here/",
+     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+     "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "Basalt Space: Why we’re here."
+    },
+    {
+     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
+     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
+     "source": "SpaceNews",
+     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
     }
    ]
   },
@@ -1754,6 +1738,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "薛定谔尘封80年的手稿被发现，还原一场被遗忘的量子物理交锋",
+     "link": "https://www.huxiu.com/article/4911991.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 08:07:19 +0800",
+     "summary": "本文来自微信公众号： 返朴 ，作者：一根弦 近日，一份尘封八十余年的薛定谔手稿重回学术视野。日内瓦大学科学史家弗拉维奥·德尔桑托在维也纳大学档案中，发掘出薛定谔一份未发表的三页草稿。针对当时《自然》杂志关于量子力学是否终结决定论的论战，薛定谔提出了一种连续隐变量模型，可以重现经典的马吕斯定律。德尔桑托指出，薛定谔并非转向决定论，而是借此例反驳“决定论已被彻底排除”的断言。这份手稿也让我们回到了那个激荡的时代，重现了物理学家对量子力学随机性本质的思考。 本文收录于合集科学史 引言 提起薛定谔（Erwin Schrödinger，1887-1961），多数人首先想到的是那只以他命名的猫。1935年",
+     "source": "虎嗅",
+     "zh": "薛定谔尘封80年的手稿被发现，还原一场被遗忘的量子物理交锋"
+    },
+    {
+     "title": "普通人理财指南：如何建立自己的金钱观？",
+     "link": "https://www.huxiu.com/article/4911604.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 08:00:01 +0800",
+     "summary": "普通人到底适不适合自己理财炒股？手握不同资金体量的人，又该如何配置资产？这期我邀请的朋友，是前华尔街基金经理、千万册畅销书《金钱心理学》译者朱莉娅。这期我们会从投资策略到财富陷阱，一起聊聊普通人如何建立好自己的财富观，从而真正驾驭财富。",
+     "source": "虎嗅",
+     "zh": "普通人理财指南：如何建立自己的金钱观？"
+    },
+    {
+     "title": "Samsung agrees to buy Modexus, a US maker of cooling systems for data centers, for ~$14.5B in cash, an 87% premium to Friday&apos;s close; MOD jumps 23%+ after hours (Bloomberg)",
+     "link": "https://www.techmeme.com/261208/p59#a261208p59",
+     "pubDate": "Tue, 08 Dec 2026 18:55:01 -0500",
+     "summary": "Bloomberg : Samsung agrees to buy Modexus, a US maker of cooling systems for data centers, for ~$14.5B in cash, an 87% premium to Friday's close; MOD jumps 23%+ after hours &nbsp; &mdash;&nbsp; Samsung Electronics Co. has agreed to acquire cooling-systems maker Modexus Solutions Inc. for an equity v",
+     "source": "Techmeme",
+     "zh": "Samsung agrees to buy Modexus, a US maker of cooling systems for data centers, for ~$14.5B in cash, an 87% premium to Friday&apos;s close; MOD jumps 23%+ after hours (Bloomberg)"
+    },
+    {
+     "title": "从电动机到Personal Agent，其实我们还没学会如何使用AI",
+     "link": "https://www.huxiu.com/article/4911980.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 07:54:37 +0800",
+     "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹，题图来自：AI生成 一天早晨，你打开电脑，发现一组 Agent 已经替你完成了市场扫描、竞品分析、产品原型、用户邮件分类和项目计划。 它们没有只给你一段聊天回复，而是给了你二十四项待确认结果：三份报告、五个原型、几条风险提示、两项需要授权的操作，以及七个建议继续推进的实验。 但你很快会发现，自己的工作并没有消失。 你仍然要判断：哪些信息可信？哪些原型值得投入？哪些任务应该叫停？哪些动作不能授权？哪些看似漂亮的结论，其实建立在错误前提上？ 接下来更棘手的问题就成了： 当 AI 能做越来越多事情，人类是否已经学会了如何组织这些工作？ 这才是 ",
+     "source": "虎嗅",
+     "zh": "从电动机到Personal Agent，其实我们还没学会如何使用AI"
+    },
+    {
      "title": "奥迪拟在德国裁员 1.25 万人，员工怒斥“这是毁灭行动”",
      "link": "https://www.ithome.com/1/038/968.htm",
      "pubDate": "Tue, 08 Dec 2026 23:46:25 GMT",
@@ -1818,22 +1834,6 @@ window.INDUSTRY_DATA = {
      "zh": "摩托罗拉 Moto G Power（2027）手机证件照曝光：5000 万像素主摄"
     },
     {
-     "title": "亚裔困境：政治裸机",
-     "link": "https://www.huxiu.com/article/4911983.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 07:32:14 +0800",
-     "summary": "本文来自微信公众号： 诗翰 ，作者：卢诗翰的赞赏小号，题图来自：视觉中国 说一下华人厨师纽约遇害案。 一个辛勤劳动的华人厨师在纽约地铁上被多名黑人青年围殴至死，由此引爆社媒，无数明星下场发声。 很多人的困惑可能在于，为什么一个简单的案件，会闹这么大，为什么闹到这么大，还无法处罚过错方，为什么华人这边有些明星保持沉默，反而是曾经反移民的特朗普马斯克那边下场发声。 一些人的版本还停在国内治安如何好，美国治安如何差上，觉得和自己无关。 其实这次风波，非常直观地体现了身份政治时代，亚裔作为&ldquo;政治裸机&rdquo;的困境。 所谓身份政治，简单来说就是按闹分配。 不过你一个人闹，叫按闹分配。 ",
-     "source": "虎嗅",
-     "zh": "亚裔困境：政治裸机"
-    },
-    {
-     "title": "抑郁的第一和快乐的倒数",
-     "link": "https://www.huxiu.com/article/4911987.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 07:32:13 +0800",
-     "summary": "本文来自微信公众号： 唐僧的碎碎念 ，作者：唐二僧 并非互斥 看到一个育儿博主说了一句似乎很有道理的话“我宁愿孩子快乐的倒数，也不愿意孩子抑郁的第一”。 我知道他想表达什么意思，但是这句话本身就是有语病的：基本上在任何教育的环境下，不存在抑郁的第一，也不存在快乐的倒数。 如果你没常年第一过，那第一的快乐你是感受不到的。要靠逼才能逼出来的第一，基本上也不太可能是长久的持续的第一。如果一个孩子在专心致志快乐的干他喜欢的事情，大概率在这件事情上头他能够感受到正向循环，他也不大可能是倒数。如果孩子在一件事情上面能够感受到快乐，他喜欢长时间的投入这件事情，成为第一的他肯定也不会是抑郁的。 但凡你家娃多考",
-     "source": "虎嗅",
-     "zh": "抑郁的第一和快乐的倒数"
-    },
-    {
      "title": "145 亿美元！三星将收购散热巨头 Modexus，布局数据中心制冷领域",
      "link": "https://www.ithome.com/1/038/964.htm",
      "pubDate": "Tue, 08 Dec 2026 23:30:46 GMT",
@@ -1882,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "【钛晨报】16部门印发通知，部署开展服务业发展促就业行动；马斯克：SpaceX有望在2028年载人登月，未来五至六年内星舰将登陆火星；东山精密：拟51亿元投建总部及光电集群项目"
     },
     {
-     "title": "三败俱伤：一场奇葩战争的最终结局",
-     "link": "https://www.huxiu.com/article/4911985.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 07:09:11 +0800",
-     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起，原文标题：《孙立平｜三败俱伤：一场奇葩战争的最终结局》 这场战争确实有点奇葩。双方实力悬殊，甚至道义资源都不一样；本来可以碾压式打击，然后就速战速决；结果却成了没有赢家、三败俱伤，甚至如何善后都有点难度的灾难。 惨烈的战略生存，经济失血的不败 在伊朗一方，顶住了美以高密度的打击与斩首攻势，政权得以存续，这有点出乎人们的意料。但看似不败，实则耗尽国家的元气，付出了国运重伤的实质性代价。 到目前为止，经济的基本面已经近乎崩溃。战火叠加持续高压制裁，双重重压摧毁了伊朗经济根基。根据国际货币基金组织的研判，伊朗全年经济或将萎缩大约7.6%，通胀飙升",
-     "source": "虎嗅",
-     "zh": "三败俱伤：一场奇葩战争的最终结局"
-    },
-    {
      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
      "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
      "pubDate": "Tue, 08 Dec 2026 23:09:00 +0000",
@@ -1922,14 +1914,6 @@ window.INDUSTRY_DATA = {
      "zh": "Microsoft&apos;s December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI&apos;s Daybreak models (Greg Otto/CyberScoop)"
     },
     {
-     "title": "Telegram messages: crypto casino Stake will stop registering new users in the US on Friday; at least four US government lawsuits accuse it of illegal gambling (Bloomberg)",
-     "link": "https://www.techmeme.com/261208/p53#a261208p53",
-     "pubDate": "Tue, 08 Dec 2026 17:35:08 -0500",
-     "summary": "Bloomberg : Telegram messages: crypto casino Stake will stop registering new users in the US on Friday; at least four US government lawsuits accuse it of illegal gambling &nbsp; &mdash;&nbsp; Multibillion-dollar crypto casino operator Stake will stop registering users in the US after months of scrut",
-     "source": "Techmeme",
-     "zh": "Telegram messages: crypto casino Stake will stop registering new users in the US on Friday; at least four US government lawsuits accuse it of illegal gambling (Bloomberg)"
-    },
-    {
      "title": "Vevo is shutting down in 2027",
      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
      "pubDate": "Tue, 08 Dec 2026 21:26:35 +0000",
@@ -1949,17 +1933,17 @@ window.INDUSTRY_DATA = {
      "title": "After the Lead Detonation in Iowa",
      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
      "pubDate": "Tue, 08 Dec 2026 20:58:32 +0000",
-     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 220 # Comments: 114",
+     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 231 # Comments: 125",
      "source": "Hacker News",
      "zh": "After the Lead Detonation in Iowa"
     },
     {
-     "title": "What are OnlyFans creators really selling?",
-     "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
-     "pubDate": "Tue, 08 Dec 2026 20:38:55 +0000",
-     "summary": "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 35 # Comments: 67",
+     "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+     "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+     "pubDate": "Tue, 08 Dec 2026 20:39:37 +0000",
+     "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 26 # Comments: 0",
      "source": "Hacker News",
-     "zh": "What are OnlyFans creators really selling?"
+     "zh": "Cloudflare CLI (cf) 1.0 is now generally available"
     },
     {
      "title": "US government loosens block on wind power approvals",
@@ -1989,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
      "pubDate": "Tue, 08 Dec 2026 19:57:30 +0000",
-     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 131 # Comments: 31",
+     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 139 # Comments: 43",
      "source": "Hacker News",
      "zh": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
     }
@@ -2001,6 +1985,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Your iPhone has a flashing notification light — here's how to enable it",
+     "link": "https://www.engadget.com/2335608/iphone-flashing-notification-light-how-to-enable/",
+     "pubDate": "Wed, 09 Dec 2026 00:00:00 +0000",
+     "summary": "Take control of your iPhone's flashing notification light, from switching it on for silent alerts to stopping your phone flashing at the wrong moments.",
+     "source": "Engadget",
+     "zh": "Your iPhone has a flashing notification light — here's how to enable it"
+    },
     {
      "title": "Apple’s experimental AI model lets users interact with video as it is generated",
      "link": "https://9to5mac.com/2026/12/08/apples-experimental-ai-model-lets-users-interact-with-video-as-it-is-generated/",
@@ -2072,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connecting your inbox to ChatGPT. more…",
      "source": "9to5Mac",
      "zh": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up"
-    },
-    {
-     "title": "The photographer of the Windows XP Bliss wallpaper has died",
-     "link": "https://www.engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died/",
-     "pubDate": "Tue, 08 Dec 2026 22:13:45 +0000",
-     "summary": "Charles O'Rear captured the famous image of Northern California in 1996.",
-     "source": "Engadget",
-     "zh": "The photographer of the Windows XP Bliss wallpaper has died"
     },
     {
      "title": "Apple’s 2026 iPhone App of the Year is a camera app: (Not Boring) Camera",
@@ -2250,52 +2234,116 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "苏垦农发：融资净偿还150.11万元，融资余额1.88亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612093950544228.html",
-     "pubDate": "Wed, 09 Dec 2026 07:44:07 +0800",
-     "summary": "交易所最新数据显示，苏垦农发于2026年12月8日获融资买入652.40万元，融资偿还802.51万元， 当日融资净偿还150.11万元。 目前，该股融资余额1.88亿，占流通市值比例为1.68%。 该股当日融券卖出7700股，融券偿还1.41万股， 融券净偿还6400股。 目前，该股融券余量37.38万股，融券余额302.4万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
-     "source": "东方财富股票",
-     "zh": "苏垦农发：融资净偿还150.11万元，融资余额1.88亿元"
+     "title": "新CEO首份财报即下调全年预期，Lululemon三季度可比销售降13%",
+     "link": "https://wallstreetcn.com/articles/3787649",
+     "pubDate": "Wed, 09 Dec 2026 08:06:14 +0800",
+     "summary": "Lululemon的复苏之路正面临严峻挑战，新任首席执行官交出的首份季度财报揭示了全面下调的全年业绩指引与创纪录的销售下滑，促使该公司决定彻底退出鞋履市场。 在新任CEO Heidi O’Neill执掌的首个季度，Lululemon将本财年净营收预期下调至102.6亿至103.6亿美元， 同比下降7%至8% ，低于分析师一致预期的104.6亿美元。同时， 第三季度可比销售额大幅下降13% ，创下自新冠疫情期间暂停公布该指标以来的最大降幅。 疲软的业绩数据与悲观的指引直接冲击了市场信心。 在美股延长交易时段，Lululemon股价下跌近7%。该股今年以来已累计下跌54%，正迈向连续第三年下跌的颓",
+     "source": "华尔街见闻",
+     "zh": "新CEO首份财报即下调全年预期，Lululemon三季度可比销售降13%"
     },
     {
-     "title": "齐鲁银行：融资净买入254.67万元，融资余额13.04亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612093950541653.html",
-     "pubDate": "Wed, 09 Dec 2026 07:43:47 +0800",
-     "summary": "交易所最新数据显示，齐鲁银行于2026年12月8日获融资买入6029.58万元，融资偿还5774.91万元， 当日融资净买入254.67万元。 目前，该股融资余额13.04亿，占流通市值比例为3.10%。 该股当日融券卖出2.34万股，融券偿还1.24万股， 融券净卖出1.1万股。 目前，该股融券余量268.87万股，融券余额1839.07万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内",
-     "source": "东方财富股票",
-     "zh": "齐鲁银行：融资净买入254.67万元，融资余额13.04亿元"
+     "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
+     "link": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Wed, 09 Dec 2026 00:01:00 GMT",
+     "summary": "With debate raging about the threat that AI is posing to cryptography, payments blockchain Tempo has brought together the likes of BitGo, Coinbase and Stripe to a post-quantum readiness group.",
+     "source": "Finextra",
+     "zh": "Stripe-backed blockchain Tempo launches post-quantum security group"
     },
     {
-     "title": "巍华新材：融资净买入16.29万元，融资余额9299.7万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612093950541547.html",
-     "pubDate": "Wed, 09 Dec 2026 07:43:47 +0800",
-     "summary": "交易所最新数据显示， 巍华新材 于2026年12月8日获融资买入145.46万元，融资偿还129.17万元， 当日融资净买入16.29万元。 目前，该股融资余额9299.70万，占流通市值比例为4.09%。 该股当日融券卖出3200股，融券偿还0股， 融券净卖出3200股。 目前，该股融券余量1.7万股，融券余额19.91万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引",
-     "source": "东方财富股票",
-     "zh": "巍华新材：融资净买入16.29万元，融资余额9299.7万元"
+     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+     "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+     "pubDate": "Tue, 08 Dec 2026 23:58:53 GMT",
+     "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+     "source": "CNBC",
+     "zh": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave"
     },
     {
-     "title": "福建高速：融资净偿还42.44万元，融资余额2.99亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612093950541436.html",
-     "pubDate": "Wed, 09 Dec 2026 07:43:47 +0800",
-     "summary": "交易所最新数据显示， 福建高速 于2026年12月8日获融资买入2431.32万元，融资偿还2473.76万元， 当日融资净偿还42.44万元。 目前，该股融资余额2.99亿，占流通市值比例为3.04%。 该股当日融券卖出11.54万股，融券偿还3.01万股， 融券净卖出8.53万股。 目前，该股融券余量87.26万股，融券余额312.39万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料",
+     "title": "光明地产：融资净买入839.98万元，融资余额2.14亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612093950631996.html",
+     "pubDate": "Wed, 09 Dec 2026 07:56:51 +0800",
+     "summary": "交易所最新数据显示，光明地产于2026年12月8日获融资买入1411.99万元，融资偿还572.01万元， 当日融资净买入839.98万元。 目前，该股融资余额2.14亿，占流通市值比例为4.52%。 该股当日无融券交易。目前，该股融券余量7.29万股，融券余额15.53万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此",
      "source": "东方财富股票",
-     "zh": "福建高速：融资净偿还42.44万元，融资余额2.99亿元"
+     "zh": "光明地产：融资净买入839.98万元，融资余额2.14亿元"
     },
     {
-     "title": "交控科技：融资净偿还33.8万元，融资余额1.02亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612093950540890.html",
-     "pubDate": "Wed, 09 Dec 2026 07:43:35 +0800",
-     "summary": "交易所最新数据显示， 交控科技 于2026年12月8日获融资买入209.27万元，融资偿还243.07万元， 当日融资净偿还33.8万元。 目前，该股融资余额1.02亿，占流通市值比例为4.18%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "南网储能：融资净偿还111.18万元，融资余额2.95亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612093950631788.html",
+     "pubDate": "Wed, 09 Dec 2026 07:56:50 +0800",
+     "summary": "交易所最新数据显示，南网储能于2026年12月8日获融资买入644.96万元，融资偿还756.14万元， 当日融资净偿还111.18万元。 目前，该股融资余额2.95亿，占流通市值比例为0.82%。 该股当日融券卖出4700股，融券偿还2.18万股， 融券净偿还1.71万股。 目前，该股融券余量49.77万股，融券余额562.95万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的",
      "source": "东方财富股票",
-     "zh": "交控科技：融资净偿还33.8万元，融资余额1.02亿元"
+     "zh": "南网储能：融资净偿还111.18万元，融资余额2.95亿元"
     },
     {
-     "title": "福光股份：融资净偿还1266.69万元，融资余额2.11亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612093950540594.html",
-     "pubDate": "Wed, 09 Dec 2026 07:43:32 +0800",
-     "summary": "交易所最新数据显示，福光股份于2026年12月8日获融资买入1265.43万元，融资偿还2532.12万元， 当日融资净偿还1266.69万元。 目前，该股融资余额2.11亿，占流通市值比例为5.63%。 该股当日无融券交易。目前，该股融券余量1.02万股，融券余额23.79万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富",
+     "title": "永臻股份：融资净偿还288.29万元，融资余额9425.65万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612093950631522.html",
+     "pubDate": "Wed, 09 Dec 2026 07:56:47 +0800",
+     "summary": "交易所最新数据显示，永臻股份于2026年12月8日获融资买入836.18万元，融资偿还1124.47万元， 当日融资净偿还288.29万元。 目前，该股融资余额9425.65万，占流通市值比例为4.76%。 该股当日融券卖出0股，融券偿还800股， 融券净偿还800股。 目前，该股融券余量1.43万股，融券余额19.93万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任",
      "source": "东方财富股票",
-     "zh": "福光股份：融资净偿还1266.69万元，融资余额2.11亿元"
+     "zh": "永臻股份：融资净偿还288.29万元，融资余额9425.65万元"
+    },
+    {
+     "title": "步长制药：融资净买入124.92万元，融资余额4.89亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612093950631288.html",
+     "pubDate": "Wed, 09 Dec 2026 07:56:44 +0800",
+     "summary": "交易所最新数据显示，步长制药于2026年12月8日获融资买入616.38万元，融资偿还491.46万元， 当日融资净买入124.92万元。 目前，该股融资余额4.89亿，占流通市值比例为3.12%。 该股当日融券卖出2000股，融券偿还8900股， 融券净偿还6900股。 目前，该股融券余量29.19万股，融券余额433.52万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
+     "source": "东方财富股票",
+     "zh": "步长制药：融资净买入124.92万元，融资余额4.89亿元"
+    },
+    {
+     "title": "迎驾贡酒：融资净买入840.62万元，融资余额1.42亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612093950631069.html",
+     "pubDate": "Wed, 09 Dec 2026 07:56:35 +0800",
+     "summary": "交易所最新数据显示， 迎驾贡酒 于2026年12月8日获融资买入3663.05万元，融资偿还2822.44万元， 当日融资净买入840.62万元。 目前，该股融资余额1.42亿，占流通市值比例为0.38%。 该股当日融券卖出1100股，融券偿还9800股， 融券净偿还8700股。 目前，该股融券余量4.14万股，融券余额192.92万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部",
+     "source": "东方财富股票",
+     "zh": "迎驾贡酒：融资净买入840.62万元，融资余额1.42亿元"
+    },
+    {
+     "title": "马斯克20天4次点赞中国：中国真了不起 美国需要迎头赶上",
+     "link": "https://finance.eastmoney.com/news/1344,202612093950642020.html",
+     "pubDate": "Wed, 09 Dec 2026 07:56:32 +0800",
+     "summary": "当地时间8日，埃隆·马斯克在社交媒体平台发帖点赞中国，直言“中国真是太棒了”，并称美国需要“在很多领域迎头赶上”，而 太阳能 “尤其关键”。 马斯克转发了一则贴文，贴文内容介绍道：“尽管今年中国 太阳能 装机量大幅放缓，但2026年前九个月，中国新增 太阳能 发电装机容量几乎是美国的5倍。”并配有详细数据对比： 一是中国光伏装机扩张速度远超美国。今年前9个月，中国新增光伏装机容量接近美国的5倍。 二是中国已经形成巨大的光伏装机规模优势。 截至今年9月底，中国光伏总装机容量约为美国的5.6倍。 三是中国的光伏装机规模优势超过了整体发电规模优势。 中国总发电量约为美国的2.3倍，但光伏总装机容量达",
+     "source": "东方财富资讯",
+     "zh": "马斯克20天4次点赞中国：中国真了不起 美国需要迎头赶上"
+    },
+    {
+     "title": "金博股份：融资净买入305.15万元，融资余额4.55亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612093950630892.html",
+     "pubDate": "Wed, 09 Dec 2026 07:56:27 +0800",
+     "summary": "交易所最新数据显示， 金博股份 于2026年12月8日获融资买入1378.31万元，融资偿还1073.17万元， 当日融资净买入305.15万元。 目前，该股融资余额4.55亿，占流通市值比例为9.85%。 该股当日无融券交易。目前，该股融券余量2.36万股，融券余额53.13万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担",
+     "source": "东方财富股票",
+     "zh": "金博股份：融资净买入305.15万元，融资余额4.55亿元"
+    },
+    {
+     "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+     "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+     "pubDate": "Tue, 08 Dec 2026 23:55:00 GMT",
+     "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
+     "source": "MarketWatch",
+     "zh": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’"
+    },
+    {
+     "title": "最后的买家要变最先的卖家？高盛：Strategy持币溢价近乎归零，发股买币已无增厚效应",
+     "link": "https://wallstreetcn.com/articles/3787644",
+     "pubDate": "Wed, 09 Dec 2026 07:50:12 +0800",
+     "summary": "高盛数字资产部门在最新周报中指出，人工智能在密码学领域的新进展正成为加密货币市场特有的核心阻力，不仅击穿了比特币全网平均持仓成本线，更可能迫使原本作为结构性买家的企业财库转变为顺周期卖家。 华尔街见闻提及 ，Anthropic和OpenAI的模型在椭圆曲线密码学中发现了弱点，该数学体系正是签署比特币和以太坊交易的核心基础。 受此恐慌情绪冲击，比特币上周在跌破约5.3万美元的全网平均持仓成本后，周末一度下探至4.08万美元，创下2024年1月以来新低， 周一反弹至4.77万美元附近，七日跌幅约21%。 期权市场剧烈震荡，Volmex比特币隐含波动率指数飙升至146的历史新高，超越2022年FTX",
+     "source": "华尔街见闻",
+     "zh": "最后的买家要变最先的卖家？高盛：Strategy持币溢价近乎归零，发股买币已无增厚效应"
+    },
+    {
+     "title": "字节跳动组织架构调整 CEO梁汝波兼任大模型部门负责人",
+     "link": "https://finance.eastmoney.com/news/1344,202612093950593347.html",
+     "pubDate": "Wed, 09 Dec 2026 07:48:57 +0800",
+     "summary": "为适应AI时代变革，字节跳动宣布进行组织变阵。 12月8日，澎湃新闻记者获悉，字节跳动进行了一轮新的组织架构调整，称在保持业务线相对独立的同时，强调产品与技术驱动，推行产品与技术职能化，以适应技术变革的高速发展。 具体调整为：信息平台业务方面，将抖音、TikTok、头条、番茄小说和红果短剧等信息平台业务的产品战略、研发、算法团队整合到一起，分别由支颖、梁宇明、刘作涛负责。AI业务方面，由公司CEO梁汝波兼任大模型部门负责人，“创造力服务平台”负责人谭待向梁汝波汇报。 字节跳动CEO梁汝波在全员邮件中表示，职能化是字节跳动一贯的组织模式，过去几年曾因业务扩张以及应对复杂的外部挑战，在组织上做了一",
+     "source": "东方财富资讯",
+     "zh": "字节跳动组织架构调整 CEO梁汝波兼任大模型部门负责人"
+    },
+    {
+     "title": "碰撞后60分钟内电池不应爆炸、起火！又一电动汽车安全强制性国标征求意见",
+     "link": "https://finance.eastmoney.com/news/1344,202612093950569273.html",
+     "pubDate": "Wed, 09 Dec 2026 07:46:17 +0800",
+     "summary": "监管部门正进一步收紧碰撞后安全的国家标准要求。 12月8日，工业和信息化部就《电动 汽车 碰撞后安全要求》强制性国家标准征求意见。 本次标准修订针对的是电动 汽车 碰撞后的特殊安全风险。传统燃油 汽车 的碰撞安全关注碰撞发生后物理挤压和惯性冲击对乘员造成的机械伤害，而电动汽车因搭载动力 电池 及高压电气系统，除需关注上述机械伤害外，还必须重点防范碰撞后可能引发的人员触电、电解液泄漏以及起火、爆炸等风险。 此前的GB/T 31498-2021《电动汽车碰撞后安全要求》作为我国电动汽车安全领域的重要基础性标准，聚焦碰撞后的电气安全要求。本征求意见稿着重解决以下四方面新的挑战： 一是碰撞后车辆负载端",
+     "source": "东方财富资讯",
+     "zh": "碰撞后60分钟内电池不应爆炸、起火！又一电动汽车安全强制性国标征求意见"
     },
     {
      "title": "603038，三连板热门股，紧急提示风险！马斯克公布新目标，商业航天板块热度高企",
@@ -2320,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "美东时间12月8日（周二），美股三大股指集体收涨，纳指涨0.84%，道指涨0.63%，标普500指数涨0.48%。 大型科技股涨跌不一，微软涨近4%，苹果、亚马逊、Meta涨超1%，谷歌跌超1%，特斯拉小幅下跌，英伟达股价连续5个交易日下跌。 半导体表现分化，AMD跌超2%，高通、博通小幅上涨。存储芯片股部分反弹，SK海力士涨超2%，闪迪、美光科技跌超1%。其他热门个股方面，SpaceX涨超5%，Anthropic涨近1%。 热门中概股涨跌...",
      "source": "经济观察网",
      "zh": "美股三大股指集体上涨，英伟达连跌5个交易日"
-    },
-    {
-     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-     "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-     "pubDate": "Tue, 08 Dec 2026 23:26:02 GMT",
-     "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-     "source": "CNBC",
-     "zh": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave"
     },
     {
      "title": "AI加密攻防升级！网安需求再升温 杠杆资金加仓这些股(名单)",
@@ -2432,62 +2472,6 @@ window.INDUSTRY_DATA = {
      "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
      "source": "MarketWatch",
      "zh": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says"
-    },
-    {
-     "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-     "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 22:24:00 GMT",
-     "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
-     "source": "MarketWatch",
-     "zh": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration."
-    },
-    {
-     "title": "美股抄底资金退潮：高盛称标普期货融资成本降至七个月低点，野村称市场“买家罢工”",
-     "link": "https://wallstreetcn.com/articles/3787642",
-     "pubDate": "Wed, 09 Dec 2026 06:21:12 +0800",
-     "summary": "美股市场的抄底交易正在失去动力。此前每逢市场回调便积极买入的期货投资者，近期开始减少多头敞口，部分机构甚至重新建立空头头寸。 高盛最新数据显示，截至12月7日，标普500指数三个月期货融资成本下降5个基点，降至七个月低点。同期，E-mini标普期货未平仓合约规模增加超过200亿美元。融资成本走低与未平仓合约增加同时出现， 可能反映新的空头头寸正在建立，而非多头需求回升。 野村证券衍生品策略师Charlie McElligott也指出， 连续的负面消息正在削弱投资者重新入场的意愿。 尽管市场仍存在年末反弹的潜在条件，但机构投资者受到业绩表现、风险管理及年末风险预算等因素约束，市场参与度明显下降。",
-     "source": "华尔街见闻",
-     "zh": "美股抄底资金退潮：高盛称标普期货融资成本降至七个月低点，野村称市场“买家罢工”"
-    },
-    {
-     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-     "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 22:20:00 GMT",
-     "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-     "source": "MarketWatch",
-     "zh": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
-    },
-    {
-     "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-     "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 22:16:00 GMT",
-     "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
-     "source": "MarketWatch",
-     "zh": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter"
-    },
-    {
-     "title": "全球市场：美股三大指数收涨 网络安全板块集体走强 SpaceX涨超5%",
-     "link": "https://stock.eastmoney.com/news/11784,202612093950472876.html",
-     "pubDate": "Wed, 09 Dec 2026 06:15:27 +0800",
-     "summary": "美股市场： 美股三大指数12月08日收盘全线上涨。截至收盘，道琼斯工业平均指数比前一交易日上涨318.19点，收于50738.8点，涨幅为0.63%； 标准普尔 500种股票指数上涨34.54点，收于7257.08点，涨幅为0.48%； 纳斯达克 综合 指数上涨200.06点，收于24026.1点，涨幅为0.84%。 大型科技股涨跌不一， SpaceX 涨5.40%， 微软 涨3.99%， 苹果 涨1.31%， 亚马逊 涨1.63%，Meta涨1.54%， 奈飞 涨0.81%， Anthropic 涨0.97%；谷歌跌1.11%， 特斯拉 跌0.93%， 英伟达 跌0.77%（连跌5日）。消息",
-     "source": "东方财富资讯",
-     "zh": "全球市场：美股三大指数收涨 网络安全板块集体走强 SpaceX涨超5%"
-    },
-    {
-     "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-     "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-     "pubDate": "Tue, 08 Dec 2026 22:06:00 GMT",
-     "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
-     "source": "MarketWatch",
-     "zh": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why."
-    },
-    {
-     "title": "12月9日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "https://finance.eastmoney.com/news/1345,202612093950468828.html",
-     "pubDate": "Wed, 09 Dec 2026 06:03:00 +0800",
-     "summary": "12月9日(星期三)，今日报刊头条主要内容精华如下： 中国证券报 美联储今年最后一次利率决议将至：加息路径再起分歧 北京时间12月10日凌晨3点，美联储将公布今年最后一次利率决议。目前，市场普遍预计，美联储本次将加息25个基点，将联邦基金利率目标区间上调至4.00%—4.25%。但芝加哥大学一项最新调查显示，超过四成受访经济学家主张美联储本周应加息50个基点。 约51亿元拟投向五个方向 千亿PCB龙头拟大手笔加码“追光” 12月8日晚， PCB 龙头 东山精密 公告称，公司当日与苏州市吴中区人民政府签署《 东山精密 集团总部及光电集群项目合作框架协议》，拟意向性在吴中区规划布局 东山精密 集团",
-     "source": "东方财富资讯",
-     "zh": "12月9日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
     }
    ]
   },
@@ -2504,6 +2488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
      "source": "MIT News",
      "zh": "Data centers can produce pollution that is detectable from space, MIT study finds"
+    },
+    {
+     "title": "Carrier snails are picky decorators",
+     "link": "https://www.sciencenews.org/article/carrier-snails-picky-decorators-shells",
+     "pubDate": "Wed, 09 Dec 2026 00:01:00 +0000",
+     "summary": "Captured carrier snails and samples of their surroundings reveal the critters have preferences for the objects to affix permanently to their shells.",
+     "source": "Science News",
+     "zh": "Carrier snails are picky decorators"
     },
     {
      "title": "Watch a deep-sea 'black devil' anglerfish slurp up its prey in first-of-its-kind footage",
@@ -2712,14 +2704,6 @@ window.INDUSTRY_DATA = {
      "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
      "source": "Ars Technica Science",
      "zh": "An unprecedented El Niño is making a bad climate situation worse"
-    },
-    {
-     "title": "Can a Planet X2 explain the oddities of the outer solar system?",
-     "link": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
-     "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
-     "summary": "Astronomers’ latest idea for a planet hiding in the outer solar system and messing with objects’ orbits is a relatively small world dubbed Planet X2.",
-     "source": "Science News",
-     "zh": "Can a Planet X2 explain the oddities of the outer solar system?"
     },
     {
      "title": "How working toward climate goals might affect housing affordability",

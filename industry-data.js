@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/9 12:45:59",
+ "generated_at": "2026/12/9 12:51:58",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "EXTRA Computer 推出“尽可能欧洲制造”迷你主机：机身、主板、内存、存储均在欧生产",
+     "link": "https://www.ithome.com/1/039/116.htm",
+     "pubDate": "Wed, 09 Dec 2026 04:40:48 GMT",
+     "summary": "IT之家 12 月 9 日消息，德国企业 EXTRA Computer 近日推出了 exone Business Mini EUROPA X15 fanless 迷你主机。这一机型的机身、主板、内存、存储均在欧生产， 实现了“尽可能欧洲制造” 。 IT之家了解到，该设备的机身由德国企业用铝材铣削而成；内部 Mini-STX 主板由 Kontron（控创）在德国开发并在斯洛文尼亚加工；Goodram 品牌持有方 Wilk Elektronik 在波兰为其生产 DDR5 内存模块；Swissbit 则在德国工厂制造固态硬盘；组装也在德国境内完成。 不过 exone Business Mini EU",
+     "source": "IT之家",
+     "zh": "EXTRA Computer 推出“尽可能欧洲制造”迷你主机：机身、主板、内存、存储均在欧生产"
+    },
+    {
      "title": "尼日利亚站接入 Paystack 后回款要 14 天，物流时效又拖后腿，该换渠道吗？",
      "link": "https://www.baijing.cn/question/639265",
      "pubDate": "Wed, 09 Dec 2026 04:30:29 +0000",
@@ -1834,6 +1842,14 @@ window.INDUSTRY_DATA = {
      "zh": "发射市场的四道关，复飞成功只是第一道"
     },
     {
+     "title": "遭网络攻击后，LG 新能源预计全球 15 家电池工厂即将全部复工",
+     "link": "https://www.ithome.com/1/039/114.htm",
+     "pubDate": "Wed, 09 Dec 2026 04:15:28 GMT",
+     "summary": "IT之家 12 月 9 日消息，据韩联社报道，韩国电池巨头 LG 新能源（LG Energy Solution）当地时间周三表示，在周末遭遇网络攻击后，预计其全球 15 家工厂将在周三下午前全面恢复运营。 该公司称，截至当地时间周二晚间，其 15 家电池工厂中已有 14 家恢复生产，预计其在中国的 3 家工厂中的最后一家也将在周三下午恢复运营。 据IT之家了解，LG 新能源在韩国、波兰、加拿大、中国、印度尼西亚和美国均设有电池生产基地，该公司主要生产电动汽车（EV）电池和储能系统（ESS）。上周日凌晨，公司在检测到网络遭受外部攻击后，立即暂停了所有工厂的运营，以作为预防性措施。 据报道，该公司",
+     "source": "IT之家",
+     "zh": "遭网络攻击后，LG 新能源预计全球 15 家电池工厂即将全部复工"
+    },
+    {
      "title": "对话8亿播放AI创作者：让动物做主角的漫剧为何让人上头？",
      "link": "https://www.huxiu.com/article/4912078.html?f=rss",
      "pubDate": "Wed, 09 Dec 2026 12:13:06 +0800",
@@ -1898,28 +1914,28 @@ window.INDUSTRY_DATA = {
      "zh": "易速马追风 E03 头戴式游戏耳机上市：53mm 单元，冰丝网布耳罩，到手价 199 元"
     },
     {
-     "title": "阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队",
-     "link": "https://www.ithome.com/1/039/100.htm",
-     "pubDate": "Wed, 09 Dec 2026 03:51:35 GMT",
-     "summary": "IT之家 12 月 9 日消息，阿里巴巴宣布在 ATH 成立企业 AI 事业部（Enterprise AI）， 整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品 ，面向未来 AI 时代打造统一的解决方案，服务企业客户的 AI 业务升级。企业 AI 事业部由陈宇森整体统筹业务，丁宇、朋新宇向陈宇森汇报。 IT之家注：阿里巴巴 ATH 是阿里巴巴集团于 2026 年 3 月 16 日宣布成立的 Alibaba Token Hub 事业群，由 CEO 吴泳铭直接负责。此前千问办公主打企业办公 Agent，Qoder 侧重 AI 编程产品，瓴羊聚焦企业数据智能。 在组织安排上，丁宇负责",
-     "source": "IT之家",
-     "zh": "阿里巴巴成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊团队"
-    },
-    {
-     "title": "微星：已注意到会员服务系统疑似遭遇入侵，正进行调查",
-     "link": "https://www.ithome.com/1/039/097.htm",
-     "pubDate": "Wed, 09 Dec 2026 03:45:49 GMT",
-     "summary": "IT之家 12 月 9 日消息，微星 (MSI) 本月 7 日发布声明，表示 该企业已注意到其会员服务系统疑似遭遇未经授权访问的情况 ，正就此事展开调查。 微星表示此次疑似入侵 可能涉及部分会员数据 。该企业在发觉疑似网络安全事件后立即采取了必要的安全措施，并关闭了疑似与该事件相关的访问通道，以减轻潜在风险并防止事态进一步恶化。 微星将通过调查确定原因及潜在影响的范围，必要时将实施额外的安全措施；后续将根据调查结果及适用的监管要求进行进一步的披露。",
-     "source": "IT之家",
-     "zh": "微星：已注意到会员服务系统疑似遭遇入侵，正进行调查"
-    },
-    {
      "title": "Temu 欧洲半托管刚开德国站，两个人怎么排得过来？",
      "link": "https://www.baijing.cn/question/639263",
      "pubDate": "Wed, 09 Dec 2026 03:41:05 +0000",
      "summary": "团队一共两个人，一个盯选品一个盯发货，上周刚把德国站半托管店铺开起来，西班牙和法国站还挂着没动。平台要求48小时内发货，我们对接的海外仓在波兰，周一到周五能出库，周末订单一压就到周一才走，上周有11单超时被记了延迟发货。现在纠结的是：是先集中人力把德国站跑稳再开法国，还是三个站点一起上、把发货时效外包给第三方？两个人实在排不开，想听听同样小团队做半托管的同行是怎么定开站节奏的。",
      "source": "白鲸出海",
      "zh": "Temu 欧洲半托管刚开德国站，两个人怎么排得过来？"
+    },
+    {
+     "title": "Apple launches iPhone which can be restricted remotely for missed payments",
+     "link": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
+     "pubDate": "Wed, 09 Dec 2026 03:39:24 +0000",
+     "summary": "Article URL: https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/ Comments URL: https://news.ycombinator.com/item?id=50818115 Points: 23 # Comments: 16",
+     "source": "Hacker News",
+     "zh": "Apple launches iPhone which can be restricted remotely for missed payments"
+    },
+    {
+     "title": "Anneal – Formal verification for Rust programs in Lean 4",
+     "link": "https://github.com/google/anneal",
+     "pubDate": "Wed, 09 Dec 2026 03:30:24 +0000",
+     "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 82 # Comments: 24",
+     "source": "Hacker News",
+     "zh": "Anneal – Formal verification for Rust programs in Lean 4"
     },
     {
      "title": "Howard Lutnick faces scrutiny over USPTO policy changes that could benefit his family-controlled firm, which sued DraftKings and FanDuel for patent infringement (Bloomberg)",
@@ -1976,22 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Cade Metz / New York Times : Inside OpenAI's effort to stop rogue AI agents in training, including an automated &ldquo;Control Room&rdquo; that halts runs on its own if engineers are slow to respond &nbsp; &mdash;&nbsp; The company is trying to better understand what happens inside an A.I. model and",
      "source": "Techmeme",
      "zh": "Inside OpenAI&apos;s effort to stop rogue AI agents in training, including an automated \"Control Room\" that halts runs on its own if engineers are slow to respond (Cade Metz/New York Times)"
-    },
-    {
-     "title": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers (Bloomberg)",
-     "link": "https://www.techmeme.com/261208/p64#a261208p64",
-     "pubDate": "Tue, 08 Dec 2026 19:50:04 -0500",
-     "summary": "Bloomberg : Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers &nbsp; &mdash;&nbsp; - Thrive Capital set to lead $300 million funding round&nbsp; &mdash; Brad Lightcap to focus on AI energy supp",
-     "source": "Techmeme",
-     "zh": "Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers (Bloomberg)"
-    },
-    {
-     "title": "Sources: the CIA is sharing some top-secret intelligence on China&apos;s AI work with leading US AI companies to help them maintain their lead over China (Warren P. Strobel/Washington Post)",
-     "link": "https://www.techmeme.com/261208/p63#a261208p63",
-     "pubDate": "Tue, 08 Dec 2026 19:35:01 -0500",
-     "summary": "Warren P. Strobel / Washington Post : Sources: the CIA is sharing some top-secret intelligence on China's AI work with leading US AI companies to help them maintain their lead over China &nbsp; &mdash;&nbsp; The unusual policy shift aims to maintain the U.S. edge in technology critical to national s",
-     "source": "Techmeme",
-     "zh": "Sources: the CIA is sharing some top-secret intelligence on China&apos;s AI work with leading US AI companies to help them maintain their lead over China (Warren P. Strobel/Washington Post)"
     }
    ]
   },
@@ -2250,6 +2250,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "中国石油等在新疆成立综合能源公司",
+     "link": "https://finance.eastmoney.com/news/11219,202612093951028240.html",
+     "pubDate": "Wed, 09 Dec 2026 12:40:34 +0800",
+     "summary": "企查查APP显示，近日，新疆准东经济技术开发区中石油 综合 能源有限责任公司成立，法定代表人为刘俊杰，注册资本为5000万元，经营范围包含：石油 天然气 技术服务； 汽车 零配件批发； 电子 产品销售；光 通信设备 销售等。企查查股权穿透显示，该公司由 中国石油 旗下中石油新疆销售有限公司等共同持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "中国石油等在新疆成立综合能源公司"
+    },
+    {
      "title": "Apple looks to launch robotic version of new HomeView device next year, Bloomberg reports",
      "link": "https://seekingalpha.com/news/4680598-apple-looks-to-launch-robotic-version-of-new-homeview-device-next-year-bloomberg-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 08 Dec 2026 23:35:35 -0500",
@@ -2306,12 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "汉阳科技Yarbo完成近2亿元融资"
     },
     {
-     "title": "逾22万手封单！人气龙头，6天4板",
-     "link": "https://finance.eastmoney.com/news/11134,202612093951027110.html",
-     "pubDate": "Wed, 09 Dec 2026 12:22:59 +0800",
-     "summary": "12月9日上午，A股震荡调整，全市场逾4800只个股下跌，半日成交额为9115亿元。 乳业 、 房地产 、农业概念、 军工 等板块下跌，电机、 旅游酒店 、 光刻机 等板块上涨。 旅游酒店 板块上涨 12月9日上午， 旅游酒店 板块上涨， 西安饮食 、 峨眉山A 涨停。 消息面上，文化和旅游部印发的《旅游强国建设“十五五”规划》明确，到2030年人民群众的旅游获得感、幸福感明显增强，旅游公共服务体系不断完善，人民群众旅游满意度持续提升，国内居民出游达到83亿人次，国内出游总花费达到7.7万亿元。 此外，12月8日， 同程旅行 发布的《2027元旦假期旅行趋势预测报告》显示，截至12月8日， 同",
-     "source": "东方财富股票",
-     "zh": "逾22万手封单！人气龙头，6天4板"
+     "title": "部分对标GB300！国产算力新品扎堆 资金抢先埋伏多股(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612093951025826.html",
+     "pubDate": "Wed, 09 Dec 2026 12:14:41 +0800",
+     "summary": "12月9日早盘，AI 芯片概念 局部活跃， 摩尔线程一度涨超10% ，在大额解禁的压力下本周累涨约23%； 海光信息 涨6%， 禾盛新材 、 安博通 涨逾4%；燧原科技、 寒武纪 、 复旦微电 等多股逆势飘红。 消息面上， 中科曙光 被曝将发布 部分对标 英伟达 GB300的超节点新品 ， 海光信息 高端GPU也有望本月登场。有机构认为，国产算力正从推理走向训练，替代进程或持续深化。 国产算力“新品月”来了 国产算力圈，这个12月格外热闹。 据财联社报道，记者从接近 中科曙光 的人士处获悉，公司即将发布搭载国产全新GPU的系列超节点产品。其中，旗舰产品在峰值算力、HBM带宽等核心维度上，可部分",
+     "source": "东方财富资讯",
+     "zh": "部分对标GB300！国产算力新品扎堆 资金抢先埋伏多股(名单)"
     },
     {
      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
@@ -2322,12 +2330,28 @@ window.INDUSTRY_DATA = {
      "zh": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges"
     },
     {
+     "title": "国产GPU龙头要放大招！机构看好三重核心逻辑(附股)",
+     "link": "https://finance.eastmoney.com/news/11139,202612093951025631.html",
+     "pubDate": "Wed, 09 Dec 2026 12:12:30 +0800",
+     "summary": "周三国产GPU概念表现活跃，截至午间收盘，摩尔线程、 概伦电子 、 海光信息 等多股逆势拉升。 据财联社，从接近 中科曙光 的人士处获悉， 中科曙光 即将发布搭载国产全新GPU的系列超节点产品。其中，旗舰产品在峰值算力、HBM带宽等核心维度上，可部分对标 英伟达 GB300 NVL72。相关产品的具体规格及性能表现尚待正式发布。 另据证券时报， 海光信息 计划于本月发布新一代国产高端GPU深算四号（DCU-4G）。基于该芯片打造的新一代超节点， 综合 性能有望对标国际主流旗舰级产品。深算四号的具体规格和性能数据尚未正式公布，后续发布情况及实际测试表现将是判断其算力水平和应用能力的关键。 NVL",
+     "source": "东方财富资讯",
+     "zh": "国产GPU龙头要放大招！机构看好三重核心逻辑(附股)"
+    },
+    {
      "title": "How to stop money anxiety from ruining your holidays",
      "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
      "pubDate": "Wed, 09 Dec 2026 04:08:00 GMT",
      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
      "source": "MarketWatch",
      "zh": "How to stop money anxiety from ruining your holidays"
+    },
+    {
+     "title": "西安饮食3连板！旅游强国“十五五”规划明确 多股明年业绩有望高增长(名单)",
+     "link": "https://finance.eastmoney.com/news/11822,202612093951023297.html",
+     "pubDate": "Wed, 09 Dec 2026 12:06:08 +0800",
+     "summary": "《旅游强国建设\"十五五\"规划》明确2030年国内出游总花费达 7.7万亿元 ， 旅游酒店 板块持续走强， 西安饮食 3连板。机构一致预测显示，多只概念股2027年业绩有望高增长。 规划锚定2030年：国内出游83亿人次、总花费7.7万亿元 12月9日， 旅游酒店 板块延续强势， 西安饮食 盘中封上涨停，实现 3连板 ，近6个交易日录得4个涨停， 峨眉山A 、 长白山 、 桂林旅游 、 华天酒店 等个股跟涨。 消息面上，经国务院批复同意，文化和旅游部印发的《旅游强国建设\"十五五\"规划》明确，到2030年，国内居民出游人次达到 83亿 ，国内出游总花费达到 7.7万亿元 ，旅游的普惠性进一步凸显；",
+     "source": "东方财富资讯",
+     "zh": "西安饮食3连板！旅游强国“十五五”规划明确 多股明年业绩有望高增长(名单)"
     },
     {
      "title": "A股三大股指集体走低，创业板跌1.8%，算力芯片、光刻机活跃，恒指、恒科指齐跌超1%，科网股普跌",
@@ -2346,6 +2370,14 @@ window.INDUSTRY_DATA = {
      "zh": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business"
     },
     {
+     "title": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚",
+     "link": "https://finance.eastmoney.com/news/1344,202612093951019975.html",
+     "pubDate": "Wed, 09 Dec 2026 11:58:14 +0800",
+     "summary": "据媒体援引美国政府官员的话报道， 美国总统特朗普的 人工智能 特别工作组将于当地时间周三下午在白宫举办一场有关 网络安全 与关键基础设施的圆桌会议 。 届时来自 银行 、 公用事业 及其他关键基础设施领域的私营企业高管将与联邦高级官员齐聚一堂。这是自特朗普政府将AI政策与国家安全议题绑定起来以来， 一场涵盖金融、能源、 物流 和化工领域的罕见跨行业会面 。 据报道，会议将由美国国家情报总监Jay Clayton和人事管理局局长Scott Kupor主持，两人均为该特别工作组的副主席，美国副总统万斯也将出席。 参会的私营企业CEO包括 摩根大通 的杰米·戴蒙和 高盛 的大卫·所罗门。 面对突如其",
+     "source": "东方财富资讯",
+     "zh": "事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚"
+    },
+    {
      "title": "美联储决议前夕，特朗普“急了”！助手直接发邮件给理事要求降息",
      "link": "https://wallstreetcn.com/articles/3787669",
      "pubDate": "Wed, 09 Dec 2026 11:54:35 +0800",
@@ -2360,6 +2392,14 @@ window.INDUSTRY_DATA = {
      "summary": "大众在欧洲接到的订单里，纯电车占比升得比预想更快。等这些车加快交付，大众却把利润率预期往下调了。 当地时间12月8日，大众汽车集团更新全年指引，剔除特殊项目后的营业利润率预期从约4%降至3.5%。公司给出的主要原因是，四季度欧洲纯电动车明显加快上量。大众同时把全年收入预期下调至约3100亿欧元，上调汽车业务净现金流指引，并加快德国减员。 这个时间差在10月底已有苗头。当时大众欧洲在手订单中，纯电车占到约四成，包括大众ID. Polo、斯柯达Epiq在内的四款小型纯电车共收到约15万份订单。大众汽车集团首席财务官兼首席运营官阿诺·安特利茨在业绩会上说，纯电车在欧洲达到四成，是集团原先为2029年",
      "source": "华尔街见闻",
      "zh": "大众加速减员，靠卖资产上调现金流预期"
+    },
+    {
+     "title": "出口亮眼+国产GPU将上新！算力概念相对走强 融资客抢筹14股过亿",
+     "link": "https://finance.eastmoney.com/news/11139,202612093951019340.html",
+     "pubDate": "Wed, 09 Dec 2026 11:53:32 +0800",
+     "summary": "算力概念 12月9日早盘相对强势，板块中 中科金财 涨停， 万马科技 、 盛视科技 、摩尔线程、 海光信息 、 中科曙光 等跟涨。 出口数据表现亮眼 消息面上，12月8日，海关总署公布的外贸数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长 20.8% 。 具体来看，11月， 集成电路出口保持高增，金额同比大涨122.05% ，环比提升3.50%； 自动数据处理 设备及其零部件同比增长82.27%。 业内人士普遍认为，全球AI算力投资持续升温，正在把中国推到算力硬件和中间品供给的关键位置上。 事实上，从变压器出口数据来看，也能感受到全球算力建设的高景气。 中国电力 企业联",
+     "source": "东方财富资讯",
+     "zh": "出口亮眼+国产GPU将上新！算力概念相对走强 融资客抢筹14股过亿"
     },
     {
      "title": "第二十一届金扳手奖发布：服务成为车企竞争主课题",
@@ -2384,6 +2424,14 @@ window.INDUSTRY_DATA = {
      "summary": "“在长寿时代，不能等到生病了再去治。”爱康集团创始人、首席执行官张黎刚认为，预防应成为日常健康管理的一部分，让疾病隐患尽可能早地被发现。AI为此提供了新的可能。他提出，“AI最大的价值是复制医生的经验”，让专业能力突破地域和资源限制，应用到更多医疗场景。从基因检测、癌症早筛到AI赋能体检、检后管理和治疗建议，爱康如何借助AI推动预防医疗向前一步？",
      "source": "经济观察网",
      "zh": "爱康集团张黎刚：让预防融入日常，借助AI更早发现疾病隐患"
+    },
+    {
+     "title": "突发！苹果近期第二起大范围故障：App Store等多项线上服务中断",
+     "link": "https://stock.eastmoney.com/news/11228,202612093951019143.html",
+     "pubDate": "Wed, 09 Dec 2026 11:47:00 +0800",
+     "summary": "美东时间周二， 苹果 公司通报多项数字服务出现故障，主要包括 App Store、Apple Music、Apple TV 以及 iTunes Store 。 据 苹果 公司系统状态页面显示，自 北京时间9日8:37 起，包括App Store、Apple Music、Apple TV、iTunes Store及Apple Podcasts在内的多项服务出现异常，部分用户受到影响。 据媒体观察， 苹果 曾在美东时间21:00（北京时间10:00）标记面向普通用户的故障已全部修复，但后来， 苹果 又将相关服务状态改回仍存在故障 。 截至发稿（北京时间11:20），上述服务仍处于 服务中断 状态。",
+     "source": "东方财富资讯",
+     "zh": "突发！苹果近期第二起大范围故障：App Store等多项线上服务中断"
     },
     {
      "title": "戴绪龙：利润是当下的成绩单，劳动者收入才是长远的压舱石",
@@ -2440,54 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Barnes & Noble Education lifts dividend by 25% to $0.10"
-    },
-    {
-     "title": "APA declares $0.25 dividend",
-     "link": "https://seekingalpha.com/news/4680592-apa-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 21:59:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "APA declares $0.25 dividend"
-    },
-    {
-     "title": "Colliers International declares CAD 0.15 dividend",
-     "link": "https://seekingalpha.com/news/4680591-colliers-international-declares-cad-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 21:58:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Colliers International declares CAD 0.15 dividend"
-    },
-    {
-     "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-     "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 02:30:00 GMT",
-     "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-     "source": "MarketWatch",
-     "zh": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?"
-    },
-    {
-     "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-     "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-     "pubDate": "Wed, 09 Dec 2026 02:19:47 GMT",
-     "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-     "source": "CNBC",
-     "zh": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
-    },
-    {
-     "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-     "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 02:15:00 GMT",
-     "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-     "source": "MarketWatch",
-     "zh": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?"
-    },
-    {
-     "title": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13",
-     "link": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
-     "pubDate": "Wed, 09 Dec 2026 02:00:27 GMT",
-     "summary": "Strike is latest to target skyscrapers in the heart of Riyadh",
-     "source": "Financial Times",
-     "zh": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13"
     }
    ]
   },
@@ -2504,6 +2504,30 @@ window.INDUSTRY_DATA = {
      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
      "source": "MIT News",
      "zh": "Data centers can produce pollution that is detectable from space, MIT study finds"
+    },
+    {
+     "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
+     "pubDate": "Tue, 08 Dec 2026 23:48:25 EST",
+     "summary": "A clinical trial found that chewable fish oil supplements delivered 25% greater overall omega-3 absorption and 50% higher peak blood levels than conventional soft-gel capsules. The findings suggest that a simple change in supplement format could help the body absorb omega-3s faster and more efficien",
+     "source": "ScienceDaily",
+     "zh": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s"
+    },
+    {
+     "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+     "pubDate": "Tue, 08 Dec 2026 23:22:14 EST",
+     "summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechan",
+     "source": "ScienceDaily",
+     "zh": "Man starts seeing his cat’s eyes on human faces after brain surgery"
+    },
+    {
+     "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+     "link": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+     "pubDate": "Tue, 08 Dec 2026 21:50:20 EST",
+     "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos p",
+     "source": "ScienceDaily",
+     "zh": "The universe’s ghostliest particles expose a hidden limit of quantum physics"
     },
     {
      "title": "Carrier snails are picky decorators",
@@ -2594,14 +2618,6 @@ window.INDUSTRY_DATA = {
      "zh": "Near-identical twin spirals spin side by side in Canadian fjord"
     },
     {
-     "title": "Popular sweeteners may have hidden effects that last for generations",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
-     "pubDate": "Mon, 07 Dec 2026 23:37:14 EST",
-     "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes linked to inflammation and impaired blood sugar regulation, raising questions about i",
-     "source": "ScienceDaily",
-     "zh": "Popular sweeteners may have hidden effects that last for generations"
-    },
-    {
      "title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
      "link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
      "pubDate": "Mon, 07 Dec 2026 22:20:21 EST",
@@ -2616,22 +2632,6 @@ window.INDUSTRY_DATA = {
      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\"",
      "source": "Ars Technica Science",
      "zh": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders"
-    },
-    {
-     "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-     "pubDate": "Mon, 07 Dec 2026 19:42:14 EST",
-     "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a h",
-     "source": "ScienceDaily",
-     "zh": "MIT physicists push a surprisingly large object to the brink of the quantum world"
-    },
-    {
-     "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-     "link": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-     "pubDate": "Mon, 07 Dec 2026 19:25:16 EST",
-     "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
-     "source": "ScienceDaily",
-     "zh": "Four tiny molecular changes reveal a new way to rewire living cells"
     },
     {
      "title": "Timely, far-reaching theta waves help organize cognition, study shows",

@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-09T23:29:21.277Z",
+  "generatedAt": "2026-12-09T23:49:21.777Z",
   "count": 40,
   "items": [
+    {
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "pubDate": "Wed, 09 Dec 2026 23:41:00 GMT",
+      "content": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "source": "US",
+      "category": "半导体"
+    },
     {
       "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
       "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
@@ -73,14 +81,6 @@
       "content": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
       "source": "FED",
       "category": "美联储"
-    },
-    {
-      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-      "pubDate": "Wed, 09 Dec 2026 21:55:00 GMT",
-      "content": "Software maker’s revenue projections, growth rate are red flags for investors.",
-      "source": "US",
-      "category": "美股市场"
     },
     {
       "title": "Jobless claims fall to lowest level since mid-May",

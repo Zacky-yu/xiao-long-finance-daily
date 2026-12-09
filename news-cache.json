@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-09T22:29:22.131Z",
+  "generatedAt": "2026-12-09T22:49:21.289Z",
   "count": 40,
   "items": [
+    {
+      "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+      "pubDate": "Wed, 09 Dec 2026 22:47:00 GMT",
+      "content": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+      "source": "US",
+      "category": "半导体"
+    },
+    {
+      "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+      "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+      "pubDate": "Wed, 09 Dec 2026 22:38:00 GMT",
+      "content": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+      "source": "US",
+      "category": "美股市场"
+    },
+    {
+      "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+      "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+      "pubDate": "Wed, 09 Dec 2026 22:33:00 GMT",
+      "content": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+      "source": "US",
+      "category": "美股市场"
+    },
+    {
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "pubDate": "Wed, 09 Dec 2026 22:27:00 GMT",
+      "content": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+      "source": "FED",
+      "category": "美联储"
+    },
+    {
+      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+      "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+      "pubDate": "Wed, 09 Dec 2026 22:27:00 GMT",
+      "content": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
+      "source": "US",
+      "category": "全球综合"
+    },
+    {
+      "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
+      "link": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
+      "pubDate": "Wed, 09 Dec 2026 22:27:00 GMT",
+      "content": "Historically, more than 100% of the S&P 500’s return has been produced overnight",
+      "source": "US",
+      "category": "美股市场"
+    },
     {
       "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
       "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
@@ -33,54 +81,6 @@
       "content": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
       "source": "US",
       "category": "半导体"
-    },
-    {
-      "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
-      "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-      "pubDate": "Wed, 09 Dec 2026 21:41:00 GMT",
-      "content": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
-      "source": "US",
-      "category": "全球综合"
-    },
-    {
-      "title": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
-      "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
-      "pubDate": "Wed, 09 Dec 2026 21:36:00 GMT",
-      "content": "The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
-      "source": "US",
-      "category": "半导体"
-    },
-    {
-      "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-      "pubDate": "Wed, 09 Dec 2026 21:23:00 GMT",
-      "content": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-      "source": "FED",
-      "category": "美联储"
-    },
-    {
-      "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-      "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-      "pubDate": "Wed, 09 Dec 2026 21:06:00 GMT",
-      "content": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
-      "source": "US",
-      "category": "美股市场"
-    },
-    {
-      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
-      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-      "pubDate": "Wed, 09 Dec 2026 21:03:00 GMT",
-      "content": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t absorbed.",
-      "source": "US",
-      "category": "美股市场"
-    },
-    {
-      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "pubDate": "Wed, 09 Dec 2026 21:00:00 GMT",
-      "content": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-      "source": "US",
-      "category": "全球综合"
     },
     {
       "title": "Jobless claims fall to lowest level since mid-May",

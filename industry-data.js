@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/10 06:32:16",
+ "generated_at": "2026/12/10 06:52:16",
  "recent_days": 7,
  "industries": [
   {
@@ -29,7 +29,7 @@ window.INDUSTRY_DATA = {
      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
      "pubDate": "Wed, 09 Dec 2026 21:48:56 +0000",
-     "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+     "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
      "source": "TechCrunch AI",
      "zh": "Nvidia has reduced CEO Jensen Huang’s salary to $1"
     },
@@ -274,14 +274,6 @@ window.INDUSTRY_DATA = {
      "zh": "FeFET-based time-domain in-memory computing achieves 1,887 TOPS/W in 28nm CMOS"
     },
     {
-     "title": "Elektra After-Party in picture form – Gallery",
-     "link": "https://www.electronicsweekly.com/news/elektra-after-party-in-picture-form-gallery-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 16:20:46 +0000",
-     "summary": "As we always say, even though the night has ended, the party’s not quite over! Check out our shots of the 2026 Elektra Awards after-party below, and see if you […] The post Elektra After-Party in picture form – Gallery appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Elektra After-Party in picture form – Gallery"
-    },
-    {
      "title": "CTO Interview with Said Akar of PDF Solutions",
      "link": "https://semiwiki.com/eda/pdf-solutions/377112-cto-interview-with-said-akar-of-pdf-solutions/",
      "pubDate": "Wed, 09 Dec 2026 16:00:17 +0000",
@@ -296,30 +288,6 @@ window.INDUSTRY_DATA = {
      "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications"
-    },
-    {
-     "title": "Elektra Reception in picture form – Gallery",
-     "link": "https://www.electronicsweekly.com/news/elektra-reception-in-picture-form-gallery-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 14:39:45 +0000",
-     "summary": "We hope everyone had a great evening at the Elektra Awards this year, and it’s now time to see if you can spot yourself or a colleague! Take a look […] The post Elektra Reception in picture form – Gallery appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Elektra Reception in picture form – Gallery"
-    },
-    {
-     "title": "Anthropic & Garbage",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/anthropic-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 14:23:16 +0000",
-     "summary": "A study by Anthropic identifies the 10 U.S. occupations most exposed to robotic replacement, with garbage workers particularly at risk. Many drivers, machinery operators and garbage workers are among the most […] The post Anthropic & Garbage appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Anthropic & Garbage"
-    },
-    {
-     "title": "Elektra Winners in picture form – Gallery",
-     "link": "https://www.electronicsweekly.com/news/elektra-winners-in-picture-form-gallery-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 14:23:05 +0000",
-     "summary": "We had a great evening at the Bankside Hilton last night for the 2026 Elektra Awards, with the excellent host Jess Robinson. Below you can see a gallery of all […] The post Elektra Winners in picture form – Gallery appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Elektra Winners in picture form – Gallery"
     },
     {
      "title": "Nanometer Precision at Production Speed",
@@ -346,28 +314,12 @@ window.INDUSTRY_DATA = {
      "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
     },
     {
-     "title": "Semi cycle has peaked, says Penn",
-     "link": "https://www.electronicsweekly.com/news/business/semi-cycle-has-peaked-says-penn-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 12:05:31 +0000",
-     "summary": "Future Horizons sees August’s annualised semi market growth of 156.3% as the peak of the cycle, “Whilst the absolute value of this growth was clearly impressive, the quality was far […] The post Semi cycle has peaked, says Penn appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Semi cycle has peaked, says Penn"
-    },
-    {
      "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
      "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
      "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
      "source": "Semiconductor Today",
      "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
-    },
-    {
-     "title": "Airbus opens Belfast in-house aerospace training centre",
-     "link": "https://www.electronicsweekly.com/news/design/stem/airbus-opens-belfast-in-house-aerospace-training-centre-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 10:36:37 +0000",
-     "summary": "Airbus has officially opened an in-house training centre in Belfast, designed to work alongside its A220 production teams. It will give trainees hands-on, production-ready experience before transitioning onto the shop […] The post Airbus opens Belfast in-house aerospace training centre appeared firs",
-     "source": "Electronics Weekly",
-     "zh": "Airbus opens Belfast in-house aerospace training centre"
     },
     {
      "title": "SK Hynix shelves sale of stake in China packaging plant",
@@ -496,6 +448,54 @@ window.INDUSTRY_DATA = {
      "summary": "Beacon Photonics of Arlington, VA, USA (which is developing the manufacturing of high-performance lasers on silicon) has emerged from stealth with $20m in seed financing led by Playground Global with participation from DCVC. Led by former leaders from the US Defense Advanced Research Projects Agency",
      "source": "Semiconductor Today",
      "zh": "Beacon raises $20m to deliver chip-scale laser systems on silicon"
+    },
+    {
+     "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
+     "link": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
+     "pubDate": "Tue, 08 Dec 2026 19:00:00 +0000",
+     "summary": "The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips"
+    },
+    {
+     "title": "PQShield Opens Early Access to PQInsight for Post-Quantum Migration",
+     "link": "https://semiwiki.com/security/pqshield/377187-pqshield-opens-early-access-to-pqinsight-for-post-quantum-migration/",
+     "pubDate": "Tue, 08 Dec 2026 18:00:43 +0000",
+     "summary": "PQShield has opened early access to PQInsight, an enterprise platform that assesses where organizations rely on vulnerable cryptography, how quickly they could replace it and which systems they should tackle first. The London-based company says the platform combines evidence from an organization’s o",
+     "source": "SemiWiki",
+     "zh": "PQShield Opens Early Access to PQInsight for Post-Quantum Migration"
+    },
+    {
+     "title": "Ceres emerges from stealth with $65m to deliver first CMOS-manufacturable silicon photonic AI computing chips",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/ceres-081226.shtml",
+     "pubDate": "Tue, 8 Dec 2026 15:58:25 GMT",
+     "summary": "Ceres of Berkeley, CA, USA (formerly Opticore), which designs photonic computing for high-performance, power-efficient AI workloads, has raised $65m in funding to deliver the first CMOS-manufacturable silicon photonic AI computing chips that eliminate the energy bottlenecks present in today’s electr",
+     "source": "Semiconductor Today",
+     "zh": "Ceres emerges from stealth with $65m to deliver first CMOS-manufacturable silicon photonic AI computing chips"
+    },
+    {
+     "title": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
+     "link": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
+     "pubDate": "Tue, 08 Dec 2026 14:00:47 +0000",
+     "summary": "Choosing the wrong approach to integrating chiplets in a package can unnecessarily drive up costs through overdesign, or put schedules at risk and add respin costs if margins fall out of specification. UCIe simplifies the physical chip-to-chip interconnect, but packaging architecture becomes increas",
+     "source": "SemiWiki",
+     "zh": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?"
+    },
+    {
+     "title": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/aixtron-081226.shtml",
+     "pubDate": "Tue, 8 Dec 2026 13:06:44 GMT",
+     "summary": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany has received a repeat order for multiple gallium nitride (GaN) metal-organic chemical vapor deposition (MOCVD) systems from Renesas Electronics Corp of Tokyo, Japan, including its first G10-GaN cluster. It underscores Renesa",
+     "source": "Semiconductor Today",
+     "zh": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems"
+    },
+    {
+     "title": "The Future of Transistor Wires Is the Topological Conductor",
+     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+     "pubDate": "Fri, 04 Dec 2026 18:00:01 +0000",
+     "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Future of Transistor Wires Is the Topological Conductor"
     }
    ]
   },
@@ -1245,7 +1245,7 @@ window.INDUSTRY_DATA = {
      "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
      "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
      "pubDate": "Wed, 09 Dec 2026 11:24:00 -0500",
-     "summary": "The company is trimming about a fifth of its clinical research, won&rsquo;t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
+     "summary": "The company is trimming about a fifth of its clinical research, won&rsquo;t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
      "source": "BioPharma Dive",
      "zh": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
     },
@@ -1305,6 +1305,14 @@ window.INDUSTRY_DATA = {
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
+     "link": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video",
+     "pubDate": "Wed, 09 Dec 2026 22:37:30 +0000",
+     "summary": "\"It does feel like we could really win an award with this one\"",
+     "source": "Space.com",
+     "zh": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)"
+    },
     {
      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
      "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
@@ -1400,14 +1408,6 @@ window.INDUSTRY_DATA = {
      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Finding the gaps in space situational awareness"
-    },
-    {
-     "title": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today",
-     "link": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
-     "pubDate": "Wed, 09 Dec 2026 17:00:00 +0000",
-     "summary": "The two spacecraft that comprise the BepiColombo mission are scheduled to separate in orbit around Mercury today (Dec. 9), marking another big milestone for the European-Japanese project.",
-     "source": "Space.com",
-     "zh": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today"
     },
     {
      "title": "True Anomaly Unveils Flight Autonomy Software",
@@ -1762,12 +1762,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "10-Q: Nvidia discloses SEC, DOJ, Commerce, and state probes into matters including Megaspeed, export controls, Jensen Huang&apos;s relationships, and board decisions (Kif Leswing/CNBC)",
+     "title": "Nvidia 8-K: Jensen Huang&apos;s salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint (Russell Brandom/TechCrunch)",
+     "link": "https://www.techmeme.com/261209/p49#a261209p49",
+     "pubDate": "Wed, 09 Dec 2026 17:30:01 -0500",
+     "summary": "Russell Brandom / TechCrunch : Nvidia 8-K: Jensen Huang's salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint &nbsp; &mdash;&nbsp; As the world waits for Nvidia's delayed earnings report, the company has slipped in a surpr",
+     "source": "Techmeme",
+     "zh": "Nvidia 8-K: Jensen Huang&apos;s salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint (Russell Brandom/TechCrunch)"
+    },
+    {
+     "title": "In software, anime tits are a good sign",
+     "link": "https://blog.vaxry.net/articles/2026-animeTits",
+     "pubDate": "Wed, 09 Dec 2026 22:28:01 +0000",
+     "summary": "Article URL: https://blog.vaxry.net/articles/2026-animeTits Comments URL: https://news.ycombinator.com/item?id=50830002 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "In software, anime tits are a good sign"
+    },
+    {
+     "title": "10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang&apos;s affairs, and board decisions (Kif Leswing/CNBC)",
      "link": "https://www.techmeme.com/261209/p48#a261209p48",
      "pubDate": "Wed, 09 Dec 2026 17:27:33 -0500",
-     "summary": "Kif Leswing / CNBC : 10-Q: Nvidia discloses SEC, DOJ, Commerce, and state probes into matters including Megaspeed, export controls, Jensen Huang's relationships, and board decisions &nbsp; &mdash;&nbsp; Nvidia on Wednesday filed its highly-anticipated Form 10-Q report with the Securities and Exchang",
+     "summary": "Kif Leswing / CNBC : 10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang's affairs, and board decisions &nbsp; &mdash;&nbsp; Nvidia on Wednesday filed its highly-anticipated Form 10-Q report with the Securities and Exchange Co",
      "source": "Techmeme",
-     "zh": "10-Q: Nvidia discloses SEC, DOJ, Commerce, and state probes into matters including Megaspeed, export controls, Jensen Huang&apos;s relationships, and board decisions (Kif Leswing/CNBC)"
+     "zh": "10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang&apos;s affairs, and board decisions (Kif Leswing/CNBC)"
     },
     {
      "title": "Microsoft finally addresses years of complaints about Windows Search",
@@ -1778,18 +1794,34 @@ window.INDUSTRY_DATA = {
      "zh": "Microsoft finally addresses years of complaints about Windows Search"
     },
     {
-     "title": "Nvidia files its 10-Q before the SEC&apos;s final deadline, days after saying it would miss the initial one and citing \"material weaknesses\" in reporting safeguards (Nicola M White/Bloomberg)",
+     "title": "Zerostack Client SDK – the Unix-like library for building agents",
+     "link": "https://crates.io/crates/zerostack-client-sdk",
+     "pubDate": "Wed, 09 Dec 2026 22:15:10 +0000",
+     "summary": "Article URL: https://crates.io/crates/zerostack-client-sdk Comments URL: https://news.ycombinator.com/item?id=50829799 Points: 5 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Zerostack Client SDK – the Unix-like library for building agents"
+    },
+    {
+     "title": "Nvidia 10Q",
+     "link": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+     "pubDate": "Wed, 09 Dec 2026 22:07:02 +0000",
+     "summary": "Article URL: https://www.sec.gov/edgar/browse/?CIK=1045810 Comments URL: https://news.ycombinator.com/item?id=50829695 Points: 21 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Nvidia 10Q"
+    },
+    {
+     "title": "Nvidia files its 10-Q before the SEC&apos;s final deadline, days after saying it would miss the initial one and citing \"material weaknesses\" in reporting safeguards (Bloomberg)",
      "link": "https://www.techmeme.com/261209/p47#a261209p47",
      "pubDate": "Wed, 09 Dec 2026 17:02:58 -0500",
-     "summary": "Nicola M White / Bloomberg : Nvidia files its 10-Q before the SEC's final deadline, days after saying it would miss the initial one and citing &ldquo;material weaknesses&rdquo; in reporting safeguards &nbsp; &mdash;&nbsp; Nvidia Corp. filed its mandatory quarterly financial statement with the US Sec",
+     "summary": "Bloomberg : Nvidia files its 10-Q before the SEC's final deadline, days after saying it would miss the initial one and citing &ldquo;material weaknesses&rdquo; in reporting safeguards &nbsp; &mdash;&nbsp; Nvidia Corp. warned that the company is facing potentially &ldquo;material&rdquo; fines tied to",
      "source": "Techmeme",
-     "zh": "Nvidia files its 10-Q before the SEC&apos;s final deadline, days after saying it would miss the initial one and citing \"material weaknesses\" in reporting safeguards (Nicola M White/Bloomberg)"
+     "zh": "Nvidia files its 10-Q before the SEC&apos;s final deadline, days after saying it would miss the initial one and citing \"material weaknesses\" in reporting safeguards (Bloomberg)"
     },
     {
      "title": "Last Boring Slide",
      "link": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
      "pubDate": "Wed, 09 Dec 2026 22:02:28 +0000",
-     "summary": "Article URL: https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah Comments URL: https://news.ycombinator.com/item?id=50829626 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah Comments URL: https://news.ycombinator.com/item?id=50829626 Points: 29 # Comments: 22",
      "source": "Hacker News",
      "zh": "Last Boring Slide"
     },
@@ -1810,12 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "Howard Lutnick Is About to Sit in the Hot Seat"
     },
     {
-     "title": "Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)",
-     "link": "https://github.com/RemergentSky/ergotamine",
-     "pubDate": "Wed, 09 Dec 2026 21:55:39 +0000",
-     "summary": "Article URL: https://github.com/RemergentSky/ergotamine Comments URL: https://news.ycombinator.com/item?id=50829535 Points: 6 # Comments: 1",
+     "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+     "link": "https://nearauth.ai/continuous-authentication",
+     "pubDate": "Wed, 09 Dec 2026 21:57:34 +0000",
+     "summary": "Article URL: https://nearauth.ai/continuous-authentication Comments URL: https://news.ycombinator.com/item?id=50829555 Points: 6 # Comments: 4",
      "source": "Hacker News",
-     "zh": "Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)"
+     "zh": "Show HN: NearAuth – Your phone being next to your laptop is the second factor"
     },
     {
      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
@@ -1845,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
      "link": "https://olo-desktop.com/",
      "pubDate": "Wed, 09 Dec 2026 21:29:44 +0000",
-     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 42 # Comments: 16",
+     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 84 # Comments: 34",
      "source": "Hacker News",
      "zh": "Olo – A whole desktop for Linux, in the spirit of BeOS"
     },
@@ -1874,14 +1906,6 @@ window.INDUSTRY_DATA = {
      "zh": "Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads (Aisha Malik/TechCrunch)"
     },
     {
-     "title": "After Oakland installed classroom air purifiers, kids missed less school",
-     "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-     "pubDate": "Wed, 09 Dec 2026 21:16:45 +0000",
-     "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 34 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "After Oakland installed classroom air purifiers, kids missed less school"
-    },
-    {
      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
      "pubDate": "Wed, 09 Dec 2026 21:15:28 +0000",
@@ -1890,28 +1914,12 @@ window.INDUSTRY_DATA = {
      "zh": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China"
     },
     {
-     "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-     "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-     "pubDate": "Wed, 09 Dec 2026 21:12:15 +0000",
-     "summary": "Article URL: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/ Comments URL: https://news.ycombinator.com/item?id=50828924 Points: 50 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn"
-    },
-    {
      "title": "Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%",
      "link": "https://www.ithome.com/1/039/575.htm",
      "pubDate": "Wed, 09 Dec 2026 21:11:20 GMT",
      "summary": "IT之家 12 月 10 日消息，Adobe今日发布 2026 财年（2025年11月29日～2026年11月27日）全年及第四财季（2026年8月29日～2026年11月27日）报告： 2026 财年全年 营业总收入 ：266.42 亿美元 （IT之家注：现汇率约合 1781 亿元人民币） ，同比增长 12% 毛利润 ：236.87 亿美元 （现汇率约合 1583.46 亿元人民币） ，同比增长 11.64% 毛利率 ：88.91%，同比下降 0.36 个百分点 归母净利润 ：72.93 亿美元 （现汇率约合 487.53 亿元人民币） ，同比增长 2.29% 经营现金流 ：104.5 亿美",
      "source": "IT之家",
      "zh": "Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%"
-    },
-    {
-     "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
-     "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-     "pubDate": "Wed, 09 Dec 2026 21:04:49 +0000",
-     "summary": "Article URL: https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds Comments URL: https://news.ycombinator.com/item?id=50828826 Points: 65 # Comments: 40",
-     "source": "Hacker News",
-     "zh": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds"
     },
     {
      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
@@ -1952,14 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
      "source": "WIRED",
      "zh": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy"
-    },
-    {
-     "title": "Tencent will invest €448M in Ubisoft, mostly in Vantage Studios at a €3.8B pre-money valuation, as Ubisoft must repay €675M to its creditors in November 2027 (Benoit Berthelot/Bloomberg)",
-     "link": "https://www.techmeme.com/261209/p43#a261209p43",
-     "pubDate": "Wed, 09 Dec 2026 14:25:03 -0500",
-     "summary": "Benoit Berthelot / Bloomberg : Tencent will invest &euro;448M in Ubisoft, mostly in Vantage Studios at a &euro;3.8B pre-money valuation, as Ubisoft must repay &euro;675M to its creditors in November 2027 &nbsp; &mdash;&nbsp; Chinese gaming firm Tencent Holdings Ltd. will invest &euro;448 million ($4",
-     "source": "Techmeme",
-     "zh": "Tencent will invest €448M in Ubisoft, mostly in Vantage Studios at a €3.8B pre-money valuation, as Ubisoft must repay €675M to its creditors in November 2027 (Benoit Berthelot/Bloomberg)"
     },
     {
      "title": "Creative coding from algoraves to quantum computing",
@@ -2009,6 +2009,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple takes its $2 billion EU fine to court",
+     "link": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+     "pubDate": "Wed, 09 Dec 2026 22:30:07 +0000",
+     "summary": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
+     "source": "Engadget",
+     "zh": "Apple takes its $2 billion EU fine to court"
+    },
     {
      "title": "GrapheneOS releases experimental builds for all four Pixel 11 models",
      "link": "https://www.androidauthority.com/grapheneos-experimental-builds-pixel-11-3744837/",
@@ -2218,14 +2226,6 @@ window.INDUSTRY_DATA = {
      "zh": "Americans have majorly soured on AI this year, Pew poll finds"
     },
     {
-     "title": "Rivian owners can start using the Point to Point assisted driving system as soon as next week",
-     "link": "https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/",
-     "pubDate": "Wed, 09 Dec 2026 18:25:58 +0000",
-     "summary": "The company also unveiled a robotaxi it's making for Uber.",
-     "source": "Engadget",
-     "zh": "Rivian owners can start using the Point to Point assisted driving system as soon as next week"
-    },
-    {
      "title": "GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming",
      "link": "https://www.gsmarena.com/gta_vi_comes_to_samsung_smart_tvs_via_xbox_cloud_gaming-news-75831.php",
      "pubDate": "Wed, 09 Dec 2026 18:49:02 +0100",
@@ -2257,6 +2257,166 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+     "pubDate": "Wed, 09 Dec 2026 22:47:47 GMT",
+     "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+     "source": "CNBC",
+     "zh": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others"
+    },
+    {
+     "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+     "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 22:47:00 GMT",
+     "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+     "source": "MarketWatch",
+     "zh": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on"
+    },
+    {
+     "title": "美国众议院通过临时拨款方案以避免停摆，与参议院“巨无霸”方案现分歧",
+     "link": "https://wallstreetcn.com/articles/3787740",
+     "pubDate": "Thu, 10 Dec 2026 06:45:30 +0800",
+     "summary": "美国国会众议院与参议院正围绕短期支出法案展开博弈，双方截然不同的立法路径令本周末联邦政府陷入短暂停摆的风险显著上升。 12月9日周三， 美国众议院以压倒性多数通过了一项临时拨款决议，旨在将现有政府资金水平基本维持至3月19日。 与此同时，参议院正酝酿推动一项规模更庞大、更具雄心的综合法案，计划将国防授权及农业政策等重磅一揽子方案纳入其中。 联邦政府现有资金将于美东时间周五晚上11点59分正式耗尽。若两院无法在此之前弥合分歧并将最终法案送交签署生效，美国政府双休日短暂停摆将不可避免 ，这也为第119届国会任期结束前的立法议程与市场预期增添了直接的不确定性。 众议院议长Mike Johnson与参",
+     "source": "华尔街见闻",
+     "zh": "美国众议院通过临时拨款方案以避免停摆，与参议院“巨无霸”方案现分歧"
+    },
+    {
+     "title": "英伟达盘后股价涨幅扩大至3%",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951630724.html",
+     "pubDate": "Thu, 10 Dec 2026 06:43:48 +0800",
+     "summary": "英伟达 盘后股价涨幅扩大至3%。 （文章来源： 东方财富 (国际)快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达盘后股价涨幅扩大至3%"
+    },
+    {
+     "title": "新西兰联储助理主席Silk：持续的低汇率将影响通胀，新西兰联储始终关注低汇率",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951630864.html",
+     "pubDate": "Thu, 10 Dec 2026 06:42:53 +0800",
+     "summary": "新西兰联储助理主席Silk：持续的低汇率将影响通胀，新西兰联储始终关注低汇率，汇率疲软反映了新西兰自身的经济基本面疲弱，以及美元走强。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "新西兰联储助理主席Silk：持续的低汇率将影响通胀，新西兰联储始终关注低汇率"
+    },
+    {
+     "title": "新西兰联储助理行长西尔克：新西兰联储始终关注低汇率",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951630611.html",
+     "pubDate": "Thu, 10 Dec 2026 06:42:14 +0800",
+     "summary": "新西兰联储助理行长西尔克：新西兰联储始终关注低汇率。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "新西兰联储助理行长西尔克：新西兰联储始终关注低汇率"
+    },
+    {
+     "title": "新西兰联储助理行长西尔克：低汇率反映了新西兰的基本面和美元走强",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951630542.html",
+     "pubDate": "Thu, 10 Dec 2026 06:42:13 +0800",
+     "summary": "新西兰联储助理行长西尔克：低汇率反映了新西兰的基本面和美元走强。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "新西兰联储助理行长西尔克：低汇率反映了新西兰的基本面和美元走强"
+    },
+    {
+     "title": "新西兰联储助理行长西尔克：持续低汇率将影响通胀",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951630486.html",
+     "pubDate": "Thu, 10 Dec 2026 06:42:13 +0800",
+     "summary": "新西兰联储助理行长西尔克：持续低汇率将影响通胀。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "新西兰联储助理行长西尔克：持续低汇率将影响通胀"
+    },
+    {
+     "title": "55 North Gold signs exploration agreement with Marcel Colomb First Nation",
+     "link": "https://seekingalpha.com/news/4681020-55-north-gold-signs-exploration-agreement-with-marcel-colomb-first-nation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:41:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "55 North Gold signs exploration agreement with Marcel Colomb First Nation"
+    },
+    {
+     "title": "英伟达补交季度报告，黄仁勋年薪降至1美元",
+     "link": "https://finance.eastmoney.com/news/11228,202612103951630279.html",
+     "pubDate": "Thu, 10 Dec 2026 06:40:44 +0800",
+     "summary": "当地时间12月9日， 英伟达 补交季度报告（10-Q），同时披露的还有一则重大事项公告。 公告显示，黄仁勋辞职时放弃了价值1.89亿美元的未归属股权奖励。重新获任后，公司薪酬委员会决定，在截至2028财年期间，黄仁勋 年度基本薪酬降至1美元 ，且不会获得现金激励或新的股权奖励。 （文章来源：经纬科创）",
+     "source": "东方财富股票",
+     "zh": "英伟达补交季度报告，黄仁勋年薪降至1美元"
+    },
+    {
+     "title": "申遗成功，中餐故事还要好好讲",
+     "link": "http://www.eeo.com.cn/2026/1210/1119577.shtml",
+     "pubDate": "Thu, 10 Dec 2026 06:39:14 +0800",
+     "summary": "更多内容 扫码观看 “了不起的中餐”正被世界上更多人看见。此次申遗成功，不是中餐的某个菜系或某道菜，而是一套“中国人关于食物烹饪及享...",
+     "source": "经济观察网",
+     "zh": "申遗成功，中餐故事还要好好讲"
+    },
+    {
+     "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+     "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 22:38:00 GMT",
+     "summary": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+     "source": "MarketWatch",
+     "zh": "Microsoft’s stock just had its worst day since June. Here’s why."
+    },
+    {
+     "title": "Mitek Systems Q4 2026 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4680846-mitek-systems-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:35:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mitek Systems Q4 2026 Earnings Preview"
+    },
+    {
+     "title": "Planet Labs Q3 2027 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4680844-planet-labs-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:35:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Planet Labs Q3 2027 Earnings Preview"
+    },
+    {
+     "title": "Lakeland Q3 2027 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4680839-lakeland-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:35:23 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lakeland Q3 2027 Earnings Preview"
+    },
+    {
+     "title": "RH Q3 2027 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4680837-rh-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:35:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "RH Q3 2027 Earnings Preview"
+    },
+    {
+     "title": "Stitch Fix Q1 2027 Earnings Preview",
+     "link": "https://seekingalpha.com/news/4680838-stitch-fix-q1-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:35:08 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Stitch Fix Q1 2027 Earnings Preview"
+    },
+    {
+     "title": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
+     "link": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+     "pubDate": "Wed, 09 Dec 2026 22:35:00 GMT",
+     "summary": "US secretary of state casts doubt on quick end to Russia’s war in Ukraine days after FBI director visits Moscow",
+     "source": "Financial Times",
+     "zh": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal"
+    },
+    {
+     "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+     "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 22:33:00 GMT",
+     "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+     "source": "MarketWatch",
+     "zh": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’"
+    },
+    {
+     "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+     "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+     "pubDate": "Wed, 09 Dec 2026 22:29:12 GMT",
+     "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of CEO Jensen Huang’s affairs",
+     "source": "Financial Times",
+     "zh": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing"
+    },
     {
      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
@@ -2290,76 +2450,20 @@ window.INDUSTRY_DATA = {
      "zh": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy"
     },
     {
-     "title": "Affinor Growers completes first tranche of unit financing",
-     "link": "https://seekingalpha.com/news/4681014-affinor-growers-completes-first-tranche-of-unit-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 17:26:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Affinor Growers completes first tranche of unit financing"
-    },
-    {
-     "title": "Pulse names Elmien Wingert as CFO",
-     "link": "https://seekingalpha.com/news/4681017-pulse-names-elmien-wingert-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 17:25:22 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Pulse names Elmien Wingert as CFO"
-    },
-    {
-     "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-     "pubDate": "Wed, 09 Dec 2026 22:25:19 GMT",
-     "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-     "source": "CNBC",
-     "zh": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others"
-    },
-    {
-     "title": "Trump says Fed has inflation 'yips,' wants to 'kill' economy",
-     "link": "https://seekingalpha.com/news/4681021-trump-says-fed-has-inflation-yips-wants-to-kill-economy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 17:25:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trump says Fed has inflation 'yips,' wants to 'kill' economy"
-    },
-    {
-     "title": "Colgate-Palmolive declares $0.53 dividend",
-     "link": "https://seekingalpha.com/news/4681025-colgate-palmolive-declares-0_53-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 17:24:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Colgate-Palmolive declares $0.53 dividend"
-    },
-    {
-     "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-     "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 22:24:00 GMT",
-     "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-     "source": "MarketWatch",
-     "zh": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q"
-    },
-    {
-     "title": "West Fraser Timber declares $0.32 dividend",
-     "link": "https://seekingalpha.com/news/4681024-west-fraser-timber-declares-0_32-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 17:23:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "West Fraser Timber declares $0.32 dividend"
-    },
-    {
-     "title": "SIR Royalty Income Fund declares CAD 0.105 dividend",
-     "link": "https://seekingalpha.com/news/4681023-sir-royalty-income-fund-declares-cad-0_105-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 17:22:54 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "SIR Royalty Income Fund declares CAD 0.105 dividend"
-    },
-    {
      "title": "沃什：通胀过高但并未恶化，美联储未落后于曲线，金融条件难言紧缩（附全文）",
      "link": "https://wallstreetcn.com/articles/3787734",
      "pubDate": "Thu, 10 Dec 2026 06:21:17 +0800",
      "summary": "美联储12月利率决议全票通过加息25个基点至4.25%，美联储主席沃什重申抗击通胀的底线，并强硬捍卫货币政策独立性，明确表示当前美国经济依然强劲且整体金融条件难言紧缩。 此次加息是沃什接任主席以来的第二次收紧动作，此前市场已对此充分定价。最新发布的点阵图中位数显示，明年底联邦基金利率预期达到4.6%，外界据此解读2027年美联储可能还有两次加息空间。 12月9日，美联储主席沃什在随后新闻发布会上表示， 美国经济增长势头依然强劲，但通胀仍处于过高水平。 沃什表示，第四季度美国经济增长看起来相当强劲，企业固定资产投资正以惊人的速度扩张，科技行业仍是经济增长的最大推动力。 就业方面，沃什认为，最新就",
      "source": "华尔街见闻",
      "zh": "沃什：通胀过高但并未恶化，美联储未落后于曲线，金融条件难言紧缩（附全文）"
+    },
+    {
+     "title": "全球市场：美股三大指数近乎平收 半导体、加密货币概念股走强 美光科技涨超11%",
+     "link": "https://stock.eastmoney.com/news/11784,202612103951605359.html",
+     "pubDate": "Thu, 10 Dec 2026 06:15:33 +0800",
+     "summary": "美股市场： 美股三大指数12月09日收盘涨跌不一。截至收盘，道琼斯工业平均指数比前一交易日下跌3.63点，收于50735.17点，跌幅为0.01%； 标准普尔 500种股票指数上涨0.99点，收于7258.07点，涨幅为0.01%； 纳斯达克 综合 指数上涨37.28点，收于24063.38点，涨幅为0.16%。 大型科技股涨跌不一， 英伟达 涨2.28%， SpaceX 涨2.11%， Anthropic 涨1.43%， 苹果 跌0.50%， 谷歌-A 跌0.71%， 亚马逊 跌0.72%，Meta跌1.43%， 微软 跌3.98%， 特斯拉 跌4.30%。其中， 微软 创6月份以来最差单日",
+     "source": "东方财富资讯",
+     "zh": "全球市场：美股三大指数近乎平收 半导体、加密货币概念股走强 美光科技涨超11%"
     },
     {
      "title": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference",
@@ -2370,12 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference"
     },
     {
-     "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-     "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 22:10:00 GMT",
-     "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
-     "source": "MarketWatch",
-     "zh": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes"
+     "title": "Principal outage: What to know as some customers can&apos;t access funds",
+     "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+     "pubDate": "Wed, 09 Dec 2026 22:06:30 GMT",
+     "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+     "source": "CNBC",
+     "zh": "Principal outage: What to know as some customers can&apos;t access funds"
     },
     {
      "title": "Congressional stock trading bans with GOP support up for House votes",
@@ -2386,116 +2490,12 @@ window.INDUSTRY_DATA = {
      "zh": "Congressional stock trading bans with GOP support up for House votes"
     },
     {
-     "title": "巴西央行：将密切关注事态发展，以保持货币政策足够紧缩，确保通胀向目标水平收敛",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951614491.html",
-     "pubDate": "Thu, 10 Dec 2026 05:56:58 +0800",
-     "summary": "巴西央行：将密切关注事态发展，以保持货币政策足够紧缩，确保通胀向目标水平收敛。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "巴西央行：将密切关注事态发展，以保持货币政策足够紧缩，确保通胀向目标水平收敛"
-    },
-    {
-     "title": "英伟达：自第三季度结束后至 12 月 7 日，已买入或承诺投入合计 110 亿美元的有价与非有价投资",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951614320.html",
-     "pubDate": "Thu, 10 Dec 2026 05:56:57 +0800",
-     "summary": "英伟达 ：自第三季度结束后至 12 月 7 日，已买入或承诺投入合计 110 亿美元的有价与非有价投资。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "英伟达：自第三季度结束后至 12 月 7 日，已买入或承诺投入合计 110 亿美元的有价与非有价投资"
-    },
-    {
-     "title": "美媒：美联邦调查局局长秘访俄罗斯",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951614169.html",
-     "pubDate": "Thu, 10 Dec 2026 05:56:57 +0800",
-     "summary": "据美国阿克西奥斯新闻网站9日报道，美国联邦调查局局长帕特尔日前访问俄罗斯，并与俄官员会晤。 报道援引消息人士的话说，帕特尔于6日乘坐美国政府专机抵达莫斯科，并于8日离开。帕特尔在俄期间会见了俄罗斯联邦安全局局长博尔特尼科夫。 报道说，美联邦调查局局长上次访问莫斯科还是2013年。联邦调查局或美司法部未对外公布此次访问，访问的具体目的也不明确。 联邦调查局发言人在一份声明中说，帕特尔“刚刚结束了一系列旨在推进美国国家安全和保卫国土的对口会晤。我们没有其他评论”。 此外，美国务卿鲁比奥9日在新闻发布会上也拒绝就上述报道作出评论，但他表示，美国执法机构与其他国家的执法机构进行互动并不罕见，并称“有些",
-     "source": "东方财富股票",
-     "zh": "美媒：美联邦调查局局长秘访俄罗斯"
-    },
-    {
-     "title": "英伟达正在审查员工的美国安全许可要求",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951613848.html",
-     "pubDate": "Thu, 10 Dec 2026 05:56:56 +0800",
-     "summary": "英伟达 正在审查员工的美国安全许可要求。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "英伟达正在审查员工的美国安全许可要求"
-    },
-    {
-     "title": "巴西央行：该决定为一致通过",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951613534.html",
-     "pubDate": "Thu, 10 Dec 2026 05:56:56 +0800",
-     "summary": "巴西央行：该决定为一致通过。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "巴西央行：该决定为一致通过"
-    },
-    {
-     "title": "巴西至12月9日Selic利率13.75%，预期13.75%，前值13.75%",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951613452.html",
-     "pubDate": "Thu, 10 Dec 2026 05:56:55 +0800",
-     "summary": "巴西至12月9日Selic利率13.75%，预期13.75%，前值13.75%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "巴西至12月9日Selic利率13.75%，预期13.75%，前值13.75%"
-    },
-    {
-     "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-     "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 21:55:00 GMT",
-     "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
-     "source": "MarketWatch",
-     "zh": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom"
-    },
-    {
-     "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
-     "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
-     "pubDate": "Wed, 09 Dec 2026 21:48:49 GMT",
-     "summary": "Central bank increases borrowing costs for second time in 2026 despite president’s demands for deep cuts",
-     "source": "Financial Times",
-     "zh": "Fed defies Trump with interest rate rise and ‘hawkish’ projections"
-    },
-    {
-     "title": "Nvidia files quarterly financials after missing first deadline",
-     "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
-     "pubDate": "Wed, 09 Dec 2026 21:47:32 GMT",
-     "summary": "Chip giant delayed its 10-Q filing after flagging ‘material weaknesses’ following revelations of CEO Jensen Huang’s affairs",
-     "source": "Financial Times",
-     "zh": "Nvidia files quarterly financials after missing first deadline"
-    },
-    {
-     "title": "英伟达文件披露黄仁勋曾辞去CEO职务后重新获任 薪酬降至每年1美元",
-     "link": "https://stock.eastmoney.com/news/11228,202612103951611073.html",
-     "pubDate": "Thu, 10 Dec 2026 05:43:13 +0800",
-     "summary": "英伟达 提交美国证券交易委员会（SEC）的文件显示，黄仁勋于2026年11月11日辞去公司总裁兼首席执行官职务，随后重新获任。在截至2028财年的期间，其年度基本薪酬将降至1美元，且不会获得现金激励或新的股权奖励。文件还显示，黄仁勋放弃了价值1.89亿美元的未归属股权奖励。此外， 英伟达 每位高管将获得价值1500万美元的限制性股票单位（RSU）留任奖励。科莱特·克雷斯（Colette M. Kress）因担任临时CEO，将获得25万美元现金津贴及价值2000万美元的RSU奖励。 英伟达 美股盘后涨超2%，此前一度跌超3%。 （文章来源：财联社）",
+     "title": "12月10日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1345,202612103951600568.html",
+     "pubDate": "Thu, 10 Dec 2026 06:03:12 +0800",
+     "summary": "12月10日(星期四)，今日报刊头条主要内容精华如下： 中国证券报 上交所最新发声 就当前资本市场形势充分听取意见建议 12月9日，上交所召开市场专家座谈会，与证券公司、基金公司、保险公司、外资机构及专家学者代表深入交流，就当前资本市场形势充分听取意见建议。与会人员认为，今年以来，中国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，资本市场投融资 综合 改革持续推进，A股市场经受多轮外部风险冲击考验，总体保持了稳健运行。展望明年，我国宏观政策持续发力显效，高水平科技自立自强加快推进，低利率环境下权益类投资的吸引力凸显，资本市场保持高质量发展态势具备坚实支撑，对A股市场",
      "source": "东方财富资讯",
-     "zh": "英伟达文件披露黄仁勋曾辞去CEO职务后重新获任 薪酬降至每年1美元"
-    },
-    {
-     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-     "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-     "pubDate": "Wed, 09 Dec 2026 21:40:03 GMT",
-     "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
-     "source": "CNBC",
-     "zh": "OpenAI announces ChatGPT interventions to limit potentially harmful situations"
-    },
-    {
-     "title": "The closely watched CPI inflation report will be released Thursday. Here&apos;s what to expect",
-     "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-     "pubDate": "Wed, 09 Dec 2026 21:38:45 GMT",
-     "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-     "source": "CNBC",
-     "zh": "The closely watched CPI inflation report will be released Thursday. Here&apos;s what to expect"
-    },
-    {
-     "title": "英伟达已向美国证券交易委员会提交10-Q季度报告",
-     "link": "https://finance.eastmoney.com/news/1345,202612103951609423.html",
-     "pubDate": "Thu, 10 Dec 2026 05:33:45 +0800",
-     "summary": "北京时间周四清晨， 英伟达 赶在延期提交财报的最后时刻补上了10-Q季度报告。公司也在另一份公告中宣布，重新回归公司的CEO黄仁勋年薪降至1美元，同时丧失价值上亿美元的期权。 受相关消息反复摇摆影响， 英伟达 股价盘后巨震，截至发稿已经转涨。 对于资本市场最关心的问题，公司表示， 已发现的财务报告内控重大缺陷未导致本季度或此前公布的合并财务报表出现错报。 公司同时披露披露，董事会在决定黄仁勋复职前，曾通过外部法律顾问获得白宫高级工作人员的保证。据 英伟达 转述， 美方当时没有证据表明黄仁勋违反了任何法律，对其恢复原职也没有国家安全方面的顾虑。 经过多轮会谈，董事会认定， 黄仁勋此前在披露个人关",
-     "source": "东方财富资讯",
-     "zh": "英伟达已向美国证券交易委员会提交10-Q季度报告"
-    },
-    {
-     "title": "全球市场：美股三大指数近乎平收 半导体、光通信板块走强 美光科技涨超11%",
-     "link": "https://stock.eastmoney.com/news/11784,202612103951605359.html",
-     "pubDate": "Thu, 10 Dec 2026 05:15:33 +0800",
-     "summary": "美股市场： 美股三大指数12月09日收盘涨跌不一。截至收盘，道琼斯工业平均指数比前一交易日下跌3.63点，收于50735.17点，跌幅为0.01%； 标准普尔 500种股票指数上涨0.99点，收于7258.07点，涨幅为0.01%； 纳斯达克 综合 指数上涨37.28点，收于24063.38点，涨幅为0.16%。 大型科技股涨跌不一， 英伟达 涨2.28%， SpaceX 涨2.11%， Anthropic 涨1.43%， 苹果 跌0.50%， 谷歌-A 跌0.71%， 亚马逊 跌0.72%，Meta跌1.43%， 微软 跌3.98%， 特斯拉 跌4.30%。其中， 微软 创6月份以来最差单日",
-     "source": "东方财富资讯",
-     "zh": "全球市场：美股三大指数近乎平收 半导体、光通信板块走强 美光科技涨超11%"
+     "zh": "12月10日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
     }
    ]
   },

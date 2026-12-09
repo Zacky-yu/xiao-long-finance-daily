@@ -361,14 +361,6 @@
      "zh": "Ceres emerges from stealth with $65m to deliver first CMOS-manufacturable silicon photonic AI computing chips"
     },
     {
-     "title": "AI-Induced Anxiety Over Job Losses",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/ai-induced-anxiety-over-job-losses-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 14:30:58 +0000",
-     "summary": "Most adults in major Western economies are worried about the impact of AI and automation on the job market, according to survey data from Statista Consumer Insights. Anxiety is particularly […] The post AI-Induced Anxiety Over Job Losses appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "AI-Induced Anxiety Over Job Losses"
-    },
-    {
      "title": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
      "link": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
      "pubDate": "Tue, 08 Dec 2026 14:00:47 +0000",
@@ -393,36 +385,12 @@
      "zh": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems"
     },
     {
-     "title": "Elektra Awards 2026 – Tonight’s the night!",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/elektra-awards/elektra-awards-2024-tonights-the-night-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 11:59:33 +0000",
-     "summary": "Tonight is the night for the Elektra Awards 2026 and hopefully we will see you this evening at the event itself, at the Hilton Bankside in Central London. The post Elektra Awards 2026 – Tonight’s the night! appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Elektra Awards 2026 – Tonight’s the night!"
-    },
-    {
-     "title": "Europa AIPU aims for AI inference within server and edge power budgets",
-     "link": "https://www.electronicsweekly.com/news/products/micros/europa-aipu-aims-for-ai-inference-within-server-and-edge-power-budgets-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 11:11:53 +0000",
-     "summary": "Astute Group is distributing Axelera AI’s Europa AI Processing Unit (AIPU), the AI acceleration hardware and software for embedded, industrial and server-based applications. According to the Dutch edge AI chip […] The post Europa AIPU aims for AI inference within server and edge power budgets appear",
-     "source": "Electronics Weekly",
-     "zh": "Europa AIPU aims for AI inference within server and edge power budgets"
-    },
-    {
      "title": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-081226.shtml",
      "pubDate": "Tue, 8 Dec 2026 10:24:34 GMT",
      "summary": "Infineon Technologies AG of Munich, Germany has joined the Dutch POLARIS ecosystem as an Associate Partner. POLARIS is a National Growth Fund initiative that aims to strengthen radio frequency (RF) technology capabilities in the Netherlands and Europe. Through its participation, Infineon contributes",
      "source": "Semiconductor Today",
      "zh": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem"
-    },
-    {
-     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 09:59:02 +0000",
-     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
     },
     {
      "title": "The Demographics of Data Center Accelerators",
@@ -495,6 +463,54 @@
      "summary": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027"
+    },
+    {
+     "title": "Find Your Path from Silicon to Intelligent Systems at Microelectronics US",
+     "link": "https://semiwiki.com/events/377049-find-your-path-from-silicon-to-intelligent-systems-at-microelectronics-us/",
+     "pubDate": "Mon, 07 Dec 2026 18:00:26 +0000",
+     "summary": "It’s clear that chip design is now a critical part of system design. AI has certainly accelerated this trend. Every system now has an array of enabling silicon technology at its core. Monolithic chips, multi-chip designs, integrated optical communications and exotic power management technologies are",
+     "source": "SemiWiki",
+     "zh": "Find Your Path from Silicon to Intelligent Systems at Microelectronics US"
+    },
+    {
+     "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
+     "link": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+     "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
+     "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project ",
+     "source": "EE Times",
+     "zh": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff"
+    },
+    {
+     "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+     "pubDate": "Mon, 7 Dec 2026 10:05:00 GMT",
+     "summary": "The US Department of Energy’s Office of Critical Minerals and Energy Innovation (CMEI) says that PowerAmerica (a US Department of Energy Manufacturing USA Institute) has awarded $20.8m in total funding (including $11.3m in cost-share) to 24 different organizations across industry, academia and natio",
+     "source": "Semiconductor Today",
+     "zh": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects"
+    },
+    {
+     "title": "CEO Interview with Cameron Khorsandi of Bucket Labs",
+     "link": "https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/",
+     "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
+     "summary": "Cameron Khorsandi is Co-Founder and CEO of Bucket Labs, which builds AI for single crystal growth, the first step of the semiconductor supply chain. He has spent nearly a decade in enterprise software and AI, most recently working with executives from various industries to turn AI into measurable bu",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Cameron Khorsandi of Bucket Labs"
+    },
+    {
+     "title": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/",
+     "pubDate": "Sun, 06 Dec 2026 16:00:26 +0000",
+     "summary": "Intel Foundry says it has begun initial production of a 120 × 120 mm chip package in the nine-reticle class, a format designed to fit multiple processors and stacks of high-bandwidth memory into a single assembly. Intel was kind enough to to provide a packaging update. The company said it was the on",
+     "source": "SemiWiki",
+     "zh": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package"
+    },
+    {
+     "title": "The Future of Transistor Wires Is the Topological Conductor",
+     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+     "pubDate": "Fri, 04 Dec 2026 18:00:01 +0000",
+     "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Future of Transistor Wires Is the Topological Conductor"
     }
    ]
   },

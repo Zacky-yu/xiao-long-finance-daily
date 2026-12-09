@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/9 12:51:58",
+ "generated_at": "2026/12/9 13:11:34",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Counterpoint Research: memory crunch reshapes 3Q26 smartphone and chipset markets",
+     "link": "https://www.digitimes.com/news/a20261209VL224/2026-dram-chipset-nand-shipments.html",
+     "pubDate": "Wed, 9 Dec 2026 04:57:42 GMT",
+     "summary": "An acute global shortage of DRAM and NAND memory sent component costs surging in the third quarter of 2026, pushing global smartphone shipments down roughly 20% year-on-year to their lowest third-quarter level since 2012, according to Counterpoint Research.",
+     "source": "DIGITIMES",
+     "zh": "Counterpoint Research: memory crunch reshapes 3Q26 smartphone and chipset markets"
+    },
+    {
+     "title": "DeepSeek reportedly takes small stake in months-old robotics startup, widening its embodied AI bets",
+     "link": "https://www.digitimes.com/news/a20261209VL219/deepseek-startup-shanghai-robot.html",
+     "pubDate": "Wed, 9 Dec 2026 04:45:00 GMT",
+     "summary": "DeepSeek has reportedly taken a stake in a Shanghai robotics startup registered only in August, its latest move in a string of embodied AI deals since the summer. The new stake is small, but STAR Market Daily said the deals mean DeepSeek has now backed both robot hardware and robot \"brain\" model tea",
+     "source": "DIGITIMES",
+     "zh": "DeepSeek reportedly takes small stake in months-old robotics startup, widening its embodied AI bets"
+    },
+    {
      "title": "Japan's 20GW-plus AI data center push by fiscal 2035 hinges on power",
      "link": "https://www.digitimes.com/news/a20261209VL221/data-center-capacity-2035-government-investment.html",
      "pubDate": "Wed, 9 Dec 2026 04:30:00 GMT",
@@ -287,38 +303,6 @@
      "summary": "China is weighing export restrictions on NAND flash design technology that could affect Samsung Electronics and SK Hynix, both of which have reportedly licensed patents from Chinese rival Yangtze Memory Technologies (YMTC). The proposal covers wafer bonding, a technique Samsung has adopted for its n",
      "source": "DIGITIMES",
      "zh": "China weighs NAND tech export curbs that could hit Samsung, SK Hynix"
-    },
-    {
-     "title": "Applied Materials hires 1,000 service staff a quarter as fab build-out stretches support teams",
-     "link": "https://www.digitimes.com/news/a20261209VL211/applied-materials-fab-equipment-online-capacity.html",
-     "pubDate": "Wed, 9 Dec 2026 03:45:48 GMT",
-     "summary": "Applied Materials is adding about 1,000 people a quarter to its services arm and would hire more if it could, suggesting the wave of new fab capacity coming online in 2027 is straining equipment support as much as equipment supply. \"If I could hire 1,300, I would at the moment because there's so muc",
-     "source": "DIGITIMES",
-     "zh": "Applied Materials hires 1,000 service staff a quarter as fab build-out stretches support teams"
-    },
-    {
-     "title": "BIS controls accelerate on-premises AI growth as Phison prepares for 2Q27 orders",
-     "link": "https://www.digitimes.com/news/a20261209PD213/phison-growth-inventory-supply-chain-market.html",
-     "pubDate": "Wed, 9 Dec 2026 03:20:00 GMT",
-     "summary": "The US Department of Commerce's Bureau of Industry and Security (BIS) has recently launched investigations into the AI server supply chain, placing both Southeast Asia and China under tighter scrutiny and sparking concerns over NAND flash pricing.",
-     "source": "DIGITIMES",
-     "zh": "BIS controls accelerate on-premises AI growth as Phison prepares for 2Q27 orders"
-    },
-    {
-     "title": "Top Ten Smartphone Vendors In Q3",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/ten-best/top-ten-smartphone-vendors-in-q3-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 01:01:21 +0000",
-     "summary": "Thanks to IDC for this one – the top 10 mobile phone vendors in Q3 2026 Samsung Apple Xiaomi OPPO Vivo Transsion Honor Motorola (Lenovo) Realme Huawei / Google The post Top Ten Smartphone Vendors In Q3 appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Top Ten Smartphone Vendors In Q3"
-    },
-    {
-     "title": "Elektra Awards 2026 – The Winners",
-     "link": "https://www.electronicsweekly.com/news/elektra-awards-2026-the-winners-2026-12/",
-     "pubDate": "Wed, 09 Dec 2026 00:14:36 +0000",
-     "summary": "The Elektra Awards 2026 – marking the twenty-fourth anniversary of the industry’s prestigious awards event – were presented at a Gala Dinner at the Hilton Bankside, Central London last night. […] The post Elektra Awards 2026 – The Winners appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Elektra Awards 2026 – The Winners"
     },
     {
      "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
@@ -361,14 +345,6 @@
      "zh": "Ceres emerges from stealth with $65m to deliver first CMOS-manufacturable silicon photonic AI computing chips"
     },
     {
-     "title": "AI-Induced Anxiety Over Job Losses",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/ai-induced-anxiety-over-job-losses-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 14:30:58 +0000",
-     "summary": "Most adults in major Western economies are worried about the impact of AI and automation on the job market, according to survey data from Statista Consumer Insights. Anxiety is particularly […] The post AI-Induced Anxiety Over Job Losses appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "AI-Induced Anxiety Over Job Losses"
-    },
-    {
      "title": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
      "link": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
      "pubDate": "Tue, 08 Dec 2026 14:00:47 +0000",
@@ -393,36 +369,12 @@
      "zh": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems"
     },
     {
-     "title": "Elektra Awards 2026 – Tonight’s the night!",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/elektra-awards/elektra-awards-2024-tonights-the-night-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 11:59:33 +0000",
-     "summary": "Tonight is the night for the Elektra Awards 2026 and hopefully we will see you this evening at the event itself, at the Hilton Bankside in Central London. The post Elektra Awards 2026 – Tonight’s the night! appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Elektra Awards 2026 – Tonight’s the night!"
-    },
-    {
-     "title": "Europa AIPU aims for AI inference within server and edge power budgets",
-     "link": "https://www.electronicsweekly.com/news/products/micros/europa-aipu-aims-for-ai-inference-within-server-and-edge-power-budgets-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 11:11:53 +0000",
-     "summary": "Astute Group is distributing Axelera AI’s Europa AI Processing Unit (AIPU), the AI acceleration hardware and software for embedded, industrial and server-based applications. According to the Dutch edge AI chip […] The post Europa AIPU aims for AI inference within server and edge power budgets appear",
-     "source": "Electronics Weekly",
-     "zh": "Europa AIPU aims for AI inference within server and edge power budgets"
-    },
-    {
      "title": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-081226.shtml",
      "pubDate": "Tue, 8 Dec 2026 10:24:34 GMT",
      "summary": "Infineon Technologies AG of Munich, Germany has joined the Dutch POLARIS ecosystem as an Associate Partner. POLARIS is a National Growth Fund initiative that aims to strengthen radio frequency (RF) technology capabilities in the Netherlands and Europe. Through its participation, Infineon contributes",
      "source": "Semiconductor Today",
      "zh": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem"
-    },
-    {
-     "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
-     "pubDate": "Tue, 08 Dec 2026 09:59:02 +0000",
-     "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form"
     },
     {
      "title": "The Demographics of Data Center Accelerators",
@@ -495,6 +447,54 @@
      "summary": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027"
+    },
+    {
+     "title": "Find Your Path from Silicon to Intelligent Systems at Microelectronics US",
+     "link": "https://semiwiki.com/events/377049-find-your-path-from-silicon-to-intelligent-systems-at-microelectronics-us/",
+     "pubDate": "Mon, 07 Dec 2026 18:00:26 +0000",
+     "summary": "It’s clear that chip design is now a critical part of system design. AI has certainly accelerated this trend. Every system now has an array of enabling silicon technology at its core. Monolithic chips, multi-chip designs, integrated optical communications and exotic power management technologies are",
+     "source": "SemiWiki",
+     "zh": "Find Your Path from Silicon to Intelligent Systems at Microelectronics US"
+    },
+    {
+     "title": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff",
+     "link": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+     "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
+     "summary": "Signal and power integrity problems are expensive when they surface after fabrication, and they often trace back to setup errors, unenforced constraints, or analysis done too late. This design guide presents a practical workflow that moves from stackup to signoff. It shows how to verify the project ",
+     "source": "EE Times",
+     "zh": "Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to Signoff"
+    },
+    {
+     "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+     "pubDate": "Mon, 7 Dec 2026 10:05:00 GMT",
+     "summary": "The US Department of Energy’s Office of Critical Minerals and Energy Innovation (CMEI) says that PowerAmerica (a US Department of Energy Manufacturing USA Institute) has awarded $20.8m in total funding (including $11.3m in cost-share) to 24 different organizations across industry, academia and natio",
+     "source": "Semiconductor Today",
+     "zh": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects"
+    },
+    {
+     "title": "CEO Interview with Cameron Khorsandi of Bucket Labs",
+     "link": "https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/",
+     "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
+     "summary": "Cameron Khorsandi is Co-Founder and CEO of Bucket Labs, which builds AI for single crystal growth, the first step of the semiconductor supply chain. He has spent nearly a decade in enterprise software and AI, most recently working with executives from various industries to turn AI into measurable bu",
+     "source": "SemiWiki",
+     "zh": "CEO Interview with Cameron Khorsandi of Bucket Labs"
+    },
+    {
+     "title": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/",
+     "pubDate": "Sun, 06 Dec 2026 16:00:26 +0000",
+     "summary": "Intel Foundry says it has begun initial production of a 120 × 120 mm chip package in the nine-reticle class, a format designed to fit multiple processors and stacks of high-bandwidth memory into a single assembly. Intel was kind enough to to provide a packaging update. The company said it was the on",
+     "source": "SemiWiki",
+     "zh": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package"
+    },
+    {
+     "title": "The Future of Transistor Wires Is the Topological Conductor",
+     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+     "pubDate": "Fri, 04 Dec 2026 18:00:01 +0000",
+     "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "The Future of Transistor Wires Is the Topological Conductor"
     }
    ]
   },
@@ -649,6 +649,14 @@
    "total": 5,
    "items": [
     {
+     "title": "VW leaders split over bringing Xpeng-developed architecture to Europe",
+     "link": "https://cnevpost.com/2026/12/09/vw-leaders-split-bringing-xpeng-architecture-europe/",
+     "pubDate": "Wed, 09 Dec 2026 05:00:16 +0000",
+     "summary": "Expanding the use of the CEA developed with Xpeng could save Volkswagen 4 billion to 5 billion euros, but CEO Oliver Blume is skeptical of the proposal. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "VW leaders split over bringing Xpeng-developed architecture to Europe"
+    },
+    {
      "title": "Li Auto reportedly weighs making AI glasses business independent, with funding possible in early 2027",
      "link": "https://cnevpost.com/2026/12/09/li-auto-weighs-ai-glasses-business-independent-funding-early-2027/",
      "pubDate": "Wed, 09 Dec 2026 03:31:53 +0000",
@@ -785,14 +793,6 @@
      "zh": "Nio November deliveries breakdown: ES8 and ES9 see sequential declines, Firefly becomes group's best-selling model"
     },
     {
-     "title": "Zeekr surpasses 1 million global deliveries as year-to-date volume surges over 80%",
-     "link": "https://cnevpost.com/2026/12/08/zeekr-surpasses-1-million-global-deliveries/",
-     "pubDate": "Tue, 08 Dec 2026 10:24:01 +0000",
-     "summary": "The 1 million delivery milestone comes just over 5 years after Zeekr began deliveries of its first model in October 2021. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "Zeekr surpasses 1 million global deliveries as year-to-date volume surges over 80%"
-    },
-    {
      "title": "VW Developed EV Tech For China. The Electric Golf Could Use It, Too",
      "link": "https://insideevs.com/news/818048/vw-golf-ev-china-tech/",
      "pubDate": "Tue, 08 Dec 2026 08:59:05 +0000",
@@ -840,6 +840,14 @@
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Manufacturing: Framing an industry need",
+     "link": "https://www.pv-magazine.com/2026/12/09/manufacturing-framing-an-industry-need/",
+     "pubDate": "Wed, 09 Dec 2026 05:00:00 +0000",
+     "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today the manufacturing category is up. Keep an eye out for the other categories being shared this week. The post Manufacturing: Framing an industry need appeared",
+     "source": "pv magazine",
+     "zh": "Manufacturing: Framing an industry need"
+    },
     {
      "title": "Western OEMs Are Most Of China’s Overcapacity Problem",
      "link": "https://cleantechnica.com/2026/12/08/western-oems-are-most-of-chinas-overcapacity-problem/",
@@ -953,6 +961,14 @@
      "zh": "JA launches European sales of 25.5% efficient back-contact modules"
     },
     {
+     "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+     "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
+     "pubDate": "Tue, 08 Dec 2026 12:34:46 -0500",
+     "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
+     "source": "Utility Dive",
+     "zh": "Carbon capture not financially viable without strict regulation, stakeholders say"
+    },
+    {
      "title": "Sustainability: Promising potential",
      "link": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential/",
      "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
@@ -961,12 +977,20 @@
      "zh": "Sustainability: Promising potential"
     },
     {
-     "title": "Enhanced geothermal: too risky to finance, too important not to",
+     "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
+     "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
+     "pubDate": "Tue, 08 Dec 2026 11:42:00 -0500",
+     "summary": "The EV fast-charging network, created as part of Volkswagen&rsquo;s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
+     "source": "Utility Dive",
+     "zh": "Electrify America confirms life beyond VW’s 10-year funding commitment"
+    },
+    {
+     "title": "Enhanced geothermal is too risky to finance, but too important not to",
      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
      "pubDate": "Tue, 08 Dec 2026 10:59:59 -0500",
-     "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
+     "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
      "source": "Utility Dive",
-     "zh": "Enhanced geothermal: too risky to finance, too important not to"
+     "zh": "Enhanced geothermal is too risky to finance, but too important not to"
     },
     {
      "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
@@ -996,7 +1020,7 @@
      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
      "link": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
      "pubDate": "Tue, 08 Dec 2026 09:38:58 -0500",
-     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep seven power plants from retiring as scheduled.",
+     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep power plants from retiring as scheduled.",
      "source": "Utility Dive",
      "zh": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision"
     },
@@ -1049,36 +1073,12 @@
      "zh": "SSI joins ResponsibleGlass amid growing demand for robust solar module recycling"
     },
     {
-     "title": "Chile to combine solar, batteries, green hydrogen for data center backup",
-     "link": "https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup/",
-     "pubDate": "Tue, 08 Dec 2026 11:30:00 +0000",
-     "summary": "German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and provide backup power. The post Chile to combine solar, batteries, green hydrogen for ",
-     "source": "pv magazine",
-     "zh": "Chile to combine solar, batteries, green hydrogen for data center backup"
-    },
-    {
      "title": "Brazil’s government awards 3GW of battery storage power in first-ever auctions",
      "link": "https://www.energy-storage.news/brazils-government-awards-3gw-of-battery-storage-power-in-first-ever-auctions/",
      "pubDate": "Tue, 08 Dec 2026 11:13:18 +0000",
      "summary": "Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.",
      "source": "Energy Storage News",
      "zh": "Brazil’s government awards 3GW of battery storage power in first-ever auctions"
-    },
-    {
-     "title": "China’s PV prices remain stuck despite industry’s rebalancing efforts",
-     "link": "https://www.pv-tech.org/china-pv-supply-chain-prices-sluggish-december-2026/",
-     "pubDate": "Tue, 08 Dec 2026 10:59:27 +0000",
-     "summary": "December PV prices show polysilicon sellers holding to quotes with few transactions, while wafer and cell prices slide amid fierce price competition for modules.",
-     "source": "PV Tech",
-     "zh": "China’s PV prices remain stuck despite industry’s rebalancing efforts"
-    },
-    {
-     "title": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’",
-     "link": "https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/",
-     "pubDate": "Tue, 08 Dec 2026 10:14:35 +0000",
-     "summary": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
-     "source": "Energy Storage News",
-     "zh": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’"
     }
    ]
   },
@@ -1537,6 +1537,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+     "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+     "pubDate": "Wed, 09 Dec 2026 10:22:38 +0530",
+     "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved ",
+     "source": "The Hacker News",
+     "zh": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography"
+    },
+    {
      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
      "pubDate": "Wed, 09 Dec 2026 02:00:00 GMT",
@@ -1729,14 +1737,6 @@
      "zh": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw"
     },
     {
-     "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-     "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-     "pubDate": "Tue, 08 Dec 2026 16:19:13 +0530",
-     "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay a",
-     "source": "The Hacker News",
-     "zh": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec"
-    },
-    {
      "title": "Lawmakers Probe Data Security at ID Verification Firms",
      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
      "pubDate": "Wed, 02 Dec 2026 15:17:48 +0000",
@@ -1752,6 +1752,14 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "澳新本地支付方式素材转化差，该换素材还是换通道？",
+     "link": "https://www.baijing.cn/question/639266",
+     "pubDate": "Wed, 09 Dec 2026 04:51:50 +0000",
+     "summary": "我们做独立站收单，主打澳新市场，团队6人，月流水约30万澳币，主要接信用卡和Afterpay。最近一个月在Facebook和Google投放，素材里直接突出Afterpay分期和本地银行卡标识，结果澳洲CTR约1.8%，新西兰只有0.7%，落地页支付方式点击率从4.2%掉到2.1%。已经试过换素材主图、把Afterpay logo放大、加本地俚语文案，都没起色。现在卡在不知道是素材对澳新用户支付习惯的呈现方式不对，还是该换支付通道组合。想直接问：澳新两地素材里支付方式的展示重点，判断标准到底看转化还是看支付方式点击？",
+     "source": "白鲸出海",
+     "zh": "澳新本地支付方式素材转化差，该换素材还是换通道？"
+    },
     {
      "title": "EXTRA Computer 推出“尽可能欧洲制造”迷你主机：机身、主板、内存、存储均在欧生产",
      "link": "https://www.ithome.com/1/039/116.htm",
@@ -1924,7 +1932,7 @@
      "title": "Apple launches iPhone which can be restricted remotely for missed payments",
      "link": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
      "pubDate": "Wed, 09 Dec 2026 03:39:24 +0000",
-     "summary": "Article URL: https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/ Comments URL: https://news.ycombinator.com/item?id=50818115 Points: 23 # Comments: 16",
+     "summary": "Article URL: https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/ Comments URL: https://news.ycombinator.com/item?id=50818115 Points: 28 # Comments: 18",
      "source": "Hacker News",
      "zh": "Apple launches iPhone which can be restricted remotely for missed payments"
     },
@@ -1932,7 +1940,7 @@
      "title": "Anneal – Formal verification for Rust programs in Lean 4",
      "link": "https://github.com/google/anneal",
      "pubDate": "Wed, 09 Dec 2026 03:30:24 +0000",
-     "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 82 # Comments: 24",
+     "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 105 # Comments: 31",
      "source": "Hacker News",
      "zh": "Anneal – Formal verification for Rust programs in Lean 4"
     },
@@ -1959,14 +1967,6 @@
      "summary": "我们是一款二次元卡牌手游，刚进日本预约期两周，团队8人，投放预算按CPI 800日元跑，Meta和X上预约转化率1.2%，比预期低三成。素材端现在按每周30条备货，但日本本地化立绘和CV外包周期要两周，常出现爆量素材补不上、冷门素材堆着用不掉。渠道侧X的预约表单退货率约15%，LINE预约页跳失四成。已经试过砍掉低效素材组、把预算压到3个核心人群，还是卡在素材周转和渠道退货对不上账。想请教：预约期素材该按什么标准备货，退货率要不要提前摊进CPI？",
      "source": "白鲸出海",
      "zh": "日本手游预约期买量，素材备货和渠道退货怎么算进成本？"
-    },
-    {
-     "title": "日本独立站日语客服外包后，为什么本地用户对FAQ和自动回复素材的接受度反而更低？",
-     "link": "https://www.baijing.cn/question/639260",
-     "pubDate": "Wed, 09 Dec 2026 02:33:21 +0000",
-     "summary": "我们做日本独立站，家居杂货类目，团队8人，刚起量阶段，月订单约1200单。日语客服原来由国内会日语的运营兼职回复，响应慢，平均首次回复要6小时，差评率升到4%。两个月前改用日本本地外包客服团队，同时把FAQ和自动回复素材按日本用户习惯重写，结果咨询转化率从18%掉到11%，客诉里“回答太生硬”“像机器翻译”的反馈占了近三成。我们试过调整话术敬语等级、加表情符号、缩短回复长度，但本地用户对自动回复素材的接受度还是上不去，尤其退换货场景。想确认：日本市场独立站的客服素材到底该按“人工感优先”还是“效率优先”来设计，判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "日本独立站日语客服外包后，为什么本地用户对FAQ和自动回复素材的接受度反而更低？"
     },
     {
      "title": "How security analysts are using AI to detect the \"shadow fleet\" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap (Ellie Zolfagharifard/BBC)",
@@ -2249,12 +2249,92 @@
    "total": 13,
    "items": [
     {
-     "title": "中国石油等在新疆成立综合能源公司",
-     "link": "https://finance.eastmoney.com/news/11219,202612093951028240.html",
-     "pubDate": "Wed, 09 Dec 2026 12:40:34 +0800",
-     "summary": "企查查APP显示，近日，新疆准东经济技术开发区中石油 综合 能源有限责任公司成立，法定代表人为刘俊杰，注册资本为5000万元，经营范围包含：石油 天然气 技术服务； 汽车 零配件批发； 电子 产品销售；光 通信设备 销售等。企查查股权穿透显示，该公司由 中国石油 旗下中石油新疆销售有限公司等共同持股。 （文章来源：人民财讯）",
+     "title": "Lockheed Martin's unit wins $40.8M U.S. Navy contract for multi-function towed arrays",
+     "link": "https://seekingalpha.com/news/4680601-lockheed-martins-unit-wins-408m-us-navy-contract-for-multi-function-towed-arrays?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 00:08:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lockheed Martin's unit wins $40.8M U.S. Navy contract for multi-function towed arrays"
+    },
+    {
+     "title": "Senate Appropriations Committee releases government funding bill ahead of shutdown deadline",
+     "link": "https://seekingalpha.com/news/4680599-senate-appropriations-committee-releases-government-funding-bill-ahead-of-shutdown-deadline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 00:02:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Senate Appropriations Committee releases government funding bill ahead of shutdown deadline"
+    },
+    {
+     "title": "Wednesday’s Economic Calendar",
+     "link": "https://seekingalpha.com/news/4680307-wednesdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Wednesday’s Economic Calendar"
+    },
+    {
+     "title": "China&apos;s inflation boost is losing steam as economists warn of return to producer deflation next year",
+     "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+     "pubDate": "Wed, 09 Dec 2026 04:59:38 GMT",
+     "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+     "source": "CNBC",
+     "zh": "China&apos;s inflation boost is losing steam as economists warn of return to producer deflation next year"
+    },
+    {
+     "title": "中保投资、泰康人寿等成立股权投资合伙企业 出资额约30亿元",
+     "link": "https://finance.eastmoney.com/news/1416,202612093951029555.html",
+     "pubDate": "Wed, 09 Dec 2026 12:59:25 +0800",
+     "summary": "企查查APP显示，近日，中保投智汇新（嘉兴）股权投资合伙企业（有限合伙）成立，出资额约30亿元，经营范围包含：股权投资、以私募基金从事创业投资活动。企查查股权穿透显示，该合伙企业由瑞众人寿保险有限责任公司、泰康人寿保险有限责任公司、中保投资有限责任公司等共同出资。 （文章来源：人民财讯）",
      "source": "东方财富股票",
-     "zh": "中国石油等在新疆成立综合能源公司"
+     "zh": "中保投资、泰康人寿等成立股权投资合伙企业 出资额约30亿元"
+    },
+    {
+     "title": "印度投资与公共资产管理部秘书称 印度国有企业可以与私营部门成立合资企业或设立子公司 以促进经济增长和创新",
+     "link": "https://finance.eastmoney.com/news/1351,202612093951029420.html",
+     "pubDate": "Wed, 09 Dec 2026 12:58:31 +0800",
+     "summary": "印度投资与公共 资产管理 部秘书称，印度国有企业可以与私营部门成立合资企业或设立子公司，以促进经济增 长和 创新。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "印度投资与公共资产管理部秘书称 印度国有企业可以与私营部门成立合资企业或设立子公司 以促进经济增长和创新"
+    },
+    {
+     "title": "电气风电、华润电力等成立风力发电公司",
+     "link": "https://finance.eastmoney.com/news/11134,202612093951029336.html",
+     "pubDate": "Wed, 09 Dec 2026 12:57:25 +0800",
+     "summary": "企查查APP显示，近日，宿松恒润 风力发电 有限公司成立，法定代表人为陆洋，经营范围包含：发电业务、输电业务、供（配）电业务； 风力发电 技术服务；发电技术服务。企查查股权穿透显示，该公司由 电气风电 旗下上海之恒 新能源 有限公司、 华润电力 新能源 投资有限公司等共同持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "电气风电、华润电力等成立风力发电公司"
+    },
+    {
+     "title": "国家移民管理局：明起恢复签发前往西藏自治区日喀则市电子边境管理区通行证",
+     "link": "https://finance.eastmoney.com/news/1350,202612093951029193.html",
+     "pubDate": "Wed, 09 Dec 2026 12:55:21 +0800",
+     "summary": "国家移民管理局决定，自2026年12月10日零时起，恢复签发前往西藏自治区日喀则市 电子 边境管理区通行证。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "国家移民管理局：明起恢复签发前往西藏自治区日喀则市电子边境管理区通行证"
+    },
+    {
+     "title": "传理想AI眼镜或将独立融资，高级副总裁范皓宇担任负责人",
+     "link": "https://hk.eastmoney.com/news/1535,202612093951029689.html",
+     "pubDate": "Wed, 09 Dec 2026 12:55:18 +0800",
+     "summary": "今日有报道称，理想正考虑将 AI眼镜 业务拆分独立，由 理想汽车 高级副总裁范皓宇担任负责人，或将于2027年初启动融资。2025年12月，理想正式发布第一代 AI眼镜 Livis，售价1999元起。数据显示，目前理想第一代 AI眼镜 Livis累计出货量超过10万套，已完成产品从0到1的验证。消息称，理想第二代AI眼镜Livis正在筹备中，预计将在2027年底推出。新产品拥有显示功能，将搭载全新芯片。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "传理想AI眼镜或将独立融资，高级副总裁范皓宇担任负责人"
+    },
+    {
+     "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+     "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+     "pubDate": "Wed, 09 Dec 2026 04:51:58 GMT",
+     "summary": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House",
+     "source": "Financial Times",
+     "zh": "Trump aide Natalie Harp emailed Fed officials to demand rate cut"
+    },
+    {
+     "title": "红果撤下“重生”“穿越”标签 短剧团队重构流量逻辑",
+     "link": "http://www.eeo.com.cn/2026/1209/1118769.shtml",
+     "pubDate": "Wed, 09 Dec 2026 12:36:00 +0800",
+     "summary": "观众搜索短剧的入口正在发生变化，对靠上述题材接单的制作团队来说，过往依赖的流量优势也要随之重新衡量。",
+     "source": "经济观察网",
+     "zh": "红果撤下“重生”“穿越”标签 短剧团队重构流量逻辑"
     },
     {
      "title": "Apple looks to launch robotic version of new HomeView device next year, Bloomberg reports",
@@ -2265,52 +2345,12 @@
      "zh": "Apple looks to launch robotic version of new HomeView device next year, Bloomberg reports"
     },
     {
-     "title": "12月9日午间涨停复盘：32股涨停 神州信息9天5板",
-     "link": "https://stock.eastmoney.com/news/11781,202612093951027984.html",
-     "pubDate": "Wed, 09 Dec 2026 12:34:11 +0800",
-     "summary": "今日午盘沪指 跌 0.57%，深成指 跌 1.39%，创业板指 跌 1.81%，今日午盘大盘成交额9051.97亿，较上个交易日缩量561.67亿。 涨停个股数量方面，今日午盘共计32股涨停，另有28只个股盘中一度触及涨停，封板率53.33%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "12月9日午间涨停复盘：32股涨停 神州信息9天5板"
-    },
-    {
-     "title": "周红波、李忠军会见国网江苏电力董事长谢永胜、总经理叶洪波",
-     "link": "https://finance.eastmoney.com/news/1416,202612093951028081.html",
-     "pubDate": "Wed, 09 Dec 2026 12:32:00 +0800",
-     "summary": "据 南京日报 消息，12月8日，南京市委书记周红波、市长李忠军会见国网江苏省 电力 有限公司董事长、党委书记谢永胜，总经理叶洪波一行，并共同见证市政府与国网江苏 电力 签订合作备忘录。 周红波说，希望双方以此次签约为契机，进一步深化合作，促进产业链、供应链、创新链深度融合，推动合作由“项目对接”迈向“战略协同”。一体谋划电网建设与产业布局、片区开发、城市更新，提升城市能源承载力；以科产融合、供需融合、招商融合等为抓手，做强 智能电网 产业；聚焦零碳园区、绿色工厂等领域，加快推动绿色低碳转型；做实项目服务、供电保障、惠民利企等方面要素保障，持续优化 电力 营商环境。南京将强化与国网江苏电力的工作",
-     "source": "东方财富股票",
-     "zh": "周红波、李忠军会见国网江苏电力董事长谢永胜、总经理叶洪波"
-    },
-    {
-     "title": "新交所11月证券市场总成交额达462.2亿新元 环比增长3.2%",
-     "link": "https://stock.eastmoney.com/news/1439,202612093951027847.html",
-     "pubDate": "Wed, 09 Dec 2026 12:27:24 +0800",
-     "summary": "新加坡交易所（SGX）公布，11月证券市场总成交额为462.2亿新元，而10月为448.0亿新元，环比增长3.2%，截至11月总市值1.06万亿新元。11月衍生品成交量3666万份合约，环比增长17%；衍生品日均成交量179万份合约，环比增长9%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "新交所11月证券市场总成交额达462.2亿新元 环比增长3.2%"
-    },
-    {
      "title": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开",
      "link": "http://www.eeo.com.cn/2026/1209/1118691.shtml",
      "pubDate": "Wed, 09 Dec 2026 12:26:14 +0800",
      "summary": "本报讯 （记者刘琪）12月8日，中国人民银行发布消息，当日，上海票据交易所（以下简称“票交所”）召开“十五五”票据市场基础设施建设与高质量发展座谈会。中国人民银行副行长邹澜、上海市副市长贺青出席会议并讲话。 邹澜指出，票交所成立十年来，在相关部门、市场各方的共同努力下，票据领域制度规范不断健全、市场运行总体稳健、市场生态显著改善、服务中小企业质效持续增强，票据市场已走向集中统一、高效透明、规范...",
      "source": "经济观察网",
      "zh": "“十五五”票据市场基础设施建设与高质量发展座谈会在沪召开"
-    },
-    {
-     "title": "加码光模块，剑桥科技拟变更近17.69亿港元H股募资用途",
-     "link": "https://finance.eastmoney.com/news/11215,202612093951027790.html",
-     "pubDate": "Wed, 09 Dec 2026 12:23:31 +0800",
-     "summary": "12月8日晚间， 剑桥科技 （HK06166，股价：56.000港元）披露2026年第一次临时股东会通函，将审议变更H股发售所得款项用途议案。三项议案中最受关注的，是变更H股发售所得款项用途——合计 17.685亿港元 原定投向宽带产品、无线产品产能及部分研发营销的资金，将全部“改道”用于 光模块产品产能扩张 。临时股东会定于12月29日下午在上海召开。A股股东股权登记日为12月23日。 原计划额度已花光，17.69亿港元转投光模块 剑桥科技 H股于2025年10月28日在港交所主板挂牌上市，同年11月10日悉数行使超额配股权，发售所得款项总额约53.08亿港元，扣除相关开支后净额约51.57",
-     "source": "东方财富股票",
-     "zh": "加码光模块，剑桥科技拟变更近17.69亿港元H股募资用途"
-    },
-    {
-     "title": "汉阳科技Yarbo完成近2亿元融资",
-     "link": "https://finance.eastmoney.com/news/1373,202612093951026955.html",
-     "pubDate": "Wed, 09 Dec 2026 12:23:12 +0800",
-     "summary": "近日，深圳汉阳科技股份有限公司完成近2亿元新一轮融资，本轮由孚腾资本、元禾璞华、张科垚坤、谷雨嘉禾资本共同投资。公司成立于2015年，为欧美市场提供庭院维护 机器人 及扫雪 机器人 ，是 专精特新 “小巨人”企业。根据财联社 创投 通—执中数据，以2026年12月为预测基准时间，后续2年的融资预测概率为83.89%。 （文章来源：科创板日报）",
-     "source": "东方财富股票",
-     "zh": "汉阳科技Yarbo完成近2亿元融资"
     },
     {
      "title": "部分对标GB300！国产算力新品扎堆 资金抢先埋伏多股(名单)",
@@ -2441,52 +2481,12 @@
      "zh": "戴绪龙：利润是当下的成绩单，劳动者收入才是长远的压舱石"
     },
     {
-     "title": "价值观决定算法——AI时代，管理者如何守住价值底线",
-     "link": "http://www.eeo.com.cn/2026/1209/1118579.shtml",
-     "pubDate": "Wed, 09 Dec 2026 11:39:04 +0800",
-     "summary": "之前我们聊过AI时代的决策、授权、激励。今天，我们把目光投向一个更深层的问题——价值观。当算法可以自主推荐、自动决策时，谁来为算法的选择负责？这篇文章，我们回到管理的常识，聊聊AI时代管理者的价值底线。",
-     "source": "经济观察网",
-     "zh": "价值观决定算法——AI时代，管理者如何守住价值底线"
-    },
-    {
      "title": "Synopsys expects FY 2027 revenue of $11.1B-$11.2B while targeting $400M cost synergy run rate in 2027",
      "link": "https://seekingalpha.com/news/4680596-synopsys-expects-fy-2027-revenue-of-11_1b-11_2b-while-targeting-400m-cost-synergy-run-rate-in?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Tue, 08 Dec 2026 22:26:03 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Synopsys expects FY 2027 revenue of $11.1B-$11.2B while targeting $400M cost synergy run rate in 2027"
-    },
-    {
-     "title": "Amgen lifts dividend by 5% to $2.64",
-     "link": "https://seekingalpha.com/news/4680594-amgen-lifts-dividend-by-5-to-264?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 22:01:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Amgen lifts dividend by 5% to $2.64"
-    },
-    {
-     "title": "字节的权力从不过夜",
-     "link": "https://wallstreetcn.com/articles/3787668",
-     "pubDate": "Wed, 09 Dec 2026 11:01:25 +0800",
-     "summary": "字节跳动以一份措辞简洁的全员信，完成了一次触及权力核心的组织重构。字节将信息平台与AI业务的核心职能横向抽离，同时让多位功勋高管交出实权，折射出其在AI时代对组织形态的系统性重新定义。 此次调整最具象征意义的两项变化，一是把抖音、TikTok、头条、番茄小说、红果短剧、剪映的产品战略，与数万人的工程研发、算法能力横向抽出，分别由支颖、梁宇明、刘作涛统一收口；AI侧更彻底，梁汝波亲自兼任Seed Model负责人，吴永辉、项亮等人直接向他汇报。 二是抖音的核心缔造者张楠正式卸任，仅参与公司文化与管理工作，彻底退出具体业务运营。这位2014年带着图吧加入字节、2016年从零做出抖音、一度担任抖音集",
-     "source": "华尔街见闻",
-     "zh": "字节的权力从不过夜"
-    },
-    {
-     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-     "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-     "pubDate": "Wed, 09 Dec 2026 03:01:08 GMT",
-     "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-     "source": "CNBC",
-     "zh": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts"
-    },
-    {
-     "title": "Barnes & Noble Education lifts dividend by 25% to $0.10",
-     "link": "https://seekingalpha.com/news/4680593-barnes-noble-education-lifts-dividend-by-25-to-010?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Tue, 08 Dec 2026 22:00:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Barnes & Noble Education lifts dividend by 25% to $0.10"
     }
    ]
   },
@@ -2503,6 +2503,14 @@
      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
      "source": "MIT News",
      "zh": "Data centers can produce pollution that is detectable from space, MIT study finds"
+    },
+    {
+     "title": "Designing deep-learning models that require less memory and power when deployed",
+     "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+     "pubDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+     "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+     "source": "MIT News",
+     "zh": "Designing deep-learning models that require less memory and power when deployed"
     },
     {
      "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
@@ -2727,14 +2735,6 @@
      "summary": "A new study suggests that while building energy codes help reduce carbon emissions, the financial burden falls disproportionately on low-income communities.",
      "source": "MIT News",
      "zh": "How working toward climate goals might affect housing affordability"
-    },
-    {
-     "title": "Could AI be used to predict pregnancy complications?",
-     "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-     "pubDate": "Thu, 03 Dec 2026 17:00:00 -0500",
-     "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-     "source": "MIT News",
-     "zh": "Could AI be used to predict pregnancy complications?"
     }
    ]
   }

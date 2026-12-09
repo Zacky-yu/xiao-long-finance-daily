@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/9 16:32:05",
+ "generated_at": "2026/12/9 16:52:00",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+     "link": "https://www.qbitai.com/2026/12/516096.html",
+     "pubDate": "Wed, 09 Dec 2026 06:37:56 +0000",
+     "summary": "MEET2027智能未来大会",
+     "source": "量子位",
+     "zh": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了"
+    },
     {
      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
      "link": "https://arxiv.org/abs/2612.11759",
@@ -72,6 +80,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 王涵 编辑 | 心缘 智东西12月9日报道，今天凌晨，Meta推出其 最小、效率最高模型Muse Ember 1.1 ，基于Muse Ember 1.0构建，采用更高效的架构。官方称，新版本可将单次任务成本 降至Muse Ember的一半左右 。 一个月前，2026年11月10日，Meta发布Muse Ember，该模型有 100万Token上下文窗口 。彼时Meta创始人兼CEO马克·扎克伯格（Mark Zuckerberg）称该模型为Meta目前最小的模型。 在Artificial Analysis Intelligence Index上，Muse Ember 1.1 得",
      "source": "智东西",
      "zh": "Meta最小模型斩杀GPT-6 Luna！比DeepSeek更便宜，网友直呼能打"
+    },
+    {
+     "title": "千问创作上线HappyWan，首次生成限时免费",
+     "link": "https://www.qbitai.com/2026/12/516091.html",
+     "pubDate": "Wed, 09 Dec 2026 02:36:50 +0000",
+     "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+     "source": "量子位",
+     "zh": "千问创作上线HappyWan，首次生成限时免费"
     },
     {
      "title": "字节组织调整：梁汝波亲抓大模型，多位高管换位",
@@ -170,6 +186,22 @@ window.INDUSTRY_DATA = {
      "zh": "The creator of Pokémon Go has built an AI model that mirrors the real world"
     },
     {
+     "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+     "link": "https://www.qbitai.com/2026/12/516051.html",
+     "pubDate": "Tue, 08 Dec 2026 15:42:49 +0000",
+     "summary": "把中国智算实战经验带向全球",
+     "source": "量子位",
+     "zh": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜"
+    },
+    {
+     "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+     "link": "https://www.qbitai.com/2026/12/516032.html",
+     "pubDate": "Tue, 08 Dec 2026 15:31:18 +0000",
+     "summary": "站到人与AI第一次交换意图的入口",
+     "source": "量子位",
+     "zh": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版"
+    },
+    {
      "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
      "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
      "pubDate": "Tue, 08 Dec 2026 15:00:50 +0000",
@@ -194,60 +226,28 @@ window.INDUSTRY_DATA = {
      "zh": "Codex新插件上线，写代码、录屏、剪辑、提交PR一条龙"
     },
     {
-     "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
-     "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
-     "pubDate": "Tue, 08 Dec 2026 13:00:00 +0000",
-     "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
-     "source": "KDnuggets",
-     "zh": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow"
+     "title": "清华UniW(A)M：用MoE打通「世界模型」+「世界动作模型」",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747651&idx=3&sn=8ebf821e87a29a916b4ef57dc008b902",
+     "pubDate": "Tue, 08 Dec 2026 21:04:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "清华UniW(A)M：用MoE打通「世界模型」+「世界动作模型」"
     },
     {
-     "title": "LibTV扛住压力，再迎重量级选手：阿里HappyWan首发",
-     "link": "https://zhidx.com/p/618396.html",
-     "pubDate": "Tue, 08 Dec 2026 18:55:56 +0800",
-     "summary": "智东西 作者 | 江宇 编辑 | 漠影 快乐马、快乐生蚝之后，阿里“快乐家族”再添新成员： HappyWan来了！ 智东西12月8日报道，今日 ，明星AI应用LibTV再度携手阿里，联合首发新一代视频生成模型HappyWan。 这款由HappyHorse与Wan结合而来的新模型， 最长支持45秒视频直出 ，单次生成最多可接收 70个全模态参考素材 ，覆盖图片、视频和音频，两项能力规格均处于SOTA水平。 45秒是什么概念？它足够容纳一场有起承转合的电影戏份，也足够拍摄一条完整的品牌广告。 而70个参考素材，则给了创作者更大的发挥空间。大到电影中的建筑、街景，小到演员身上的一件配饰、手中的一个道",
-     "source": "智东西",
-     "zh": "LibTV扛住压力，再迎重量级选手：阿里HappyWan首发"
+     "title": "Nature年度十大出炉！榜首给硬刚OpenAI数学家，唯一中国女学者死磕17年",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747651&idx=2&sn=cb628edb359022d9375f65a225d62eca",
+     "pubDate": "Tue, 08 Dec 2026 21:04:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "Nature年度十大出炉！榜首给硬刚OpenAI数学家，唯一中国女学者死磕17年"
     },
     {
-     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-     "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-     "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
-     "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-     "source": "OpenAI",
-     "zh": "Perplexity builds and secures AI search with Codex and Daybreak"
-    },
-    {
-     "title": "Millennium expands access to OpenAI models and expertise",
-     "link": "https://openai.com/index/millennium-expands-openai-access",
-     "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
-     "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-     "source": "OpenAI",
-     "zh": "Millennium expands access to OpenAI models and expertise"
-    },
-    {
-     "title": "NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=3&sn=1c5fc08ba405846ace7e0247c22c0e8e",
-     "pubDate": "Tue, 08 Dec 2026 08:32:00 +0800",
-     "summary": "把心跳当作动力系统来建模",
-     "source": "机器之心",
-     "zh": "NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys"
-    },
-    {
-     "title": "6000余支团队角逐AI创新！第三届「兴智杯」总决赛深圳龙岗收官",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=2&sn=9321bc9e7efd4a9ad8bf924dc64a7591",
-     "pubDate": "Tue, 08 Dec 2026 08:32:00 +0800",
-     "summary": "AI创新从赛场走向市场。",
-     "source": "机器之心",
-     "zh": "6000余支团队角逐AI创新！第三届「兴智杯」总决赛深圳龙岗收官"
-    },
-    {
-     "title": "刚刚，具身Scaling Law被改写！500小时跑赢5000小时",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=1&sn=a251fd046648e09c4eadaa1efa6713b6",
-     "pubDate": "Tue, 08 Dec 2026 08:32:00 +0800",
-     "summary": "当具身智能还在拼数据量，千寻开始拼数据效率。",
-     "source": "机器之心",
-     "zh": "刚刚，具身Scaling Law被改写！500小时跑赢5000小时"
+     "title": "AI女主播活人感爆棚，这下真分不清了！最强国产实时视频模型开源",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652747651&idx=1&sn=25ad79f51e266651c3cb921cf851e32b",
+     "pubDate": "Tue, 08 Dec 2026 21:04:00 +0800",
+     "summary": "老黄竟然从烤箱里，端出一盘蛋糕？！",
+     "source": "新智元",
+     "zh": "AI女主播活人感爆棚，这下真分不清了！最强国产实时视频模型开源"
     }
    ]
   },
@@ -257,6 +257,62 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
+     "link": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
+     "pubDate": "Wed, 09 Dec 2026 08:40:04 +0000",
+     "summary": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100× fewer samples than classical methods. The post BMO Demonstrates Quantum Utility in Machine Learning Feature Selection appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection"
+    },
+    {
+     "title": "Signal And Power Integrity In The Era Of AI And Chiplets",
+     "link": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/",
+     "pubDate": "Wed, 09 Dec 2026 08:03:20 +0000",
+     "summary": "Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Signal And Power Integrity In The Era Of AI And Chiplets"
+    },
+    {
+     "title": "Rethinking Humanoid Control",
+     "link": "https://semiengineering.com/rethinking-humanoid-control/",
+     "pubDate": "Wed, 09 Dec 2026 08:02:43 +0000",
+     "summary": "Learn how Menlo Research runs humanoid robot control and AI inference on one Arm Linux system, coordinating 25 motors within a clear 5 ms control budget The post Rethinking Humanoid Control appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Rethinking Humanoid Control"
+    },
+    {
+     "title": "Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance",
+     "link": "https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance/",
+     "pubDate": "Wed, 09 Dec 2026 08:02:34 +0000",
+     "summary": "How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance"
+    },
+    {
+     "title": "Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem",
+     "link": "https://semiengineering.com/efficient-computer-a-data-flow-approach-to-edge-ais-energy-problem/",
+     "pubDate": "Wed, 09 Dec 2026 08:01:37 +0000",
+     "summary": "A Carnegie Mellon spinout wants to power the next wave of robots, drones, and physical AI. The post Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem"
+    },
+    {
+     "title": "Chimera GPNPU Versus SIMT For Edge Inference",
+     "link": "https://semiengineering.com/chimera-gpnpu-versus-simt-for-edge-inference/",
+     "pubDate": "Wed, 09 Dec 2026 08:01:27 +0000",
+     "summary": "Where the difference is measurable. The post Chimera GPNPU Versus SIMT For Edge Inference appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Chimera GPNPU Versus SIMT For Edge Inference"
+    },
+    {
+     "title": "Optimize AI Data Center Compute From Chip to Rack",
+     "link": "https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack/",
+     "pubDate": "Wed, 09 Dec 2026 08:01:16 +0000",
+     "summary": "Maximizing performance per watt while managing power, thermal, memory, and interconnect constraints from chip to rack. The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Optimize AI Data Center Compute From Chip to Rack"
+    },
     {
      "title": "DIGITIMES Insight: Chipmakers vie for central computing and perception roles in general-purpose home robots",
      "link": "https://www.digitimes.com/news/a20261208PD227/digitimes-sensor-data-software-ai-inference.html",
@@ -434,68 +490,12 @@ window.INDUSTRY_DATA = {
      "zh": "The Demographics of Data Center Accelerators"
     },
     {
-     "title": "Extending Advanced Inspection and Metrology Into Front-End Process Control",
-     "link": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/",
-     "pubDate": "Tue, 08 Dec 2026 08:06:41 +0000",
-     "summary": "Connecting information from the wafer surface, edge, and backside to support better manufacturing decisions. The post Extending Advanced Inspection and Metrology Into Front-End Process Control appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Extending Advanced Inspection and Metrology Into Front-End Process Control"
-    },
-    {
-     "title": "Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology",
-     "link": "https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology/",
-     "pubDate": "Tue, 08 Dec 2026 08:04:45 +0000",
-     "summary": "Accommodate changing materials and designs by bringing together precise handling, imaging hardware, automation, analytical software, and radiation-dose control. The post Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology"
-    },
-    {
-     "title": "Photonics Qualification Faces High-Volume Test",
-     "link": "https://semiengineering.com/photonics-qualification-faces-high-volume-test/",
-     "pubDate": "Tue, 08 Dec 2026 08:03:54 +0000",
-     "summary": "Shifts in optical performance after assembly are forcing manufacturers to rethink how and when optical engines should be qualified. The post Photonics Qualification Faces High-Volume Test appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Photonics Qualification Faces High-Volume Test"
-    },
-    {
-     "title": "New Frontiers In Multimodal Analytics",
-     "link": "https://semiengineering.com/new-frontiers-in-multimodal-analytics/",
-     "pubDate": "Tue, 08 Dec 2026 08:02:25 +0000",
-     "summary": "Machine learning analytics enables better outlier detection and data connections in test insertions and in the field. The post New Frontiers In Multimodal Analytics appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "New Frontiers In Multimodal Analytics"
-    },
-    {
-     "title": "Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine",
-     "link": "https://semiengineering.com/re-architecting-analytics-around-workflows-semiconductor-specific-compute-engine/",
-     "pubDate": "Tue, 08 Dec 2026 08:02:23 +0000",
-     "summary": "A new architecture combines the data platform, scalable compute, agentic AI, and edge deployment. The post Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine"
-    },
-    {
-     "title": "Beyond The Silicon Age: Part 1",
-     "link": "https://semiengineering.com/beyond-the-silicon-age-part-1/",
-     "pubDate": "Tue, 08 Dec 2026 08:01:36 +0000",
-     "summary": "How advanced manufacturing technologies are challenging traditional semiconductor production. The post Beyond The Silicon Age: Part 1 appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Beyond The Silicon Age: Part 1"
-    },
-    {
      "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
      "link": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/",
      "pubDate": "Mon, 07 Dec 2026 20:30:22 +0000",
      "summary": "See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule designs. The post Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026 appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026"
-    },
-    {
-     "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
-     "link": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
-     "pubDate": "Mon, 07 Dec 2026 19:00:00 +0000",
-     "summary": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon 100: 20 AI Accelerator Startups to Watch in 2027 appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027"
     }
    ]
   },
@@ -842,6 +842,46 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Chilean solar generators face $5 million in losses from grid restrictions",
+     "link": "https://www.pv-magazine.com/2026/12/09/chilean-solar-generators-face-5-million-in-losses-from-grid-restrictions/",
+     "pubDate": "Wed, 09 Dec 2026 08:30:00 +0000",
+     "summary": "Grid restrictions affecting 109 mostly solar distributed generation plants in Chile have limited their output to 16% of capacity, causing nearly $5 million in losses and leaving projects exposed to potential debt defaults, according to Generadores Independientes de Energía (GIE). The post Chilean so",
+     "source": "pv magazine",
+     "zh": "Chilean solar generators face $5 million in losses from grid restrictions"
+    },
+    {
+     "title": "Asian Diesel Premiums Triple as Buyers Scramble to Secure 2027 Supplies",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Diesel-Premiums-Triple-as-Buyers-Scramble-to-Secure-2027-Supplies.html",
+     "pubDate": "Wed, 09 Dec 2026 02:30:00 -0600",
+     "summary": "Refiners in North Asia are selling jet fuel and diesel for 2027 delivery at substantially higher premiums than this year’s, Reuters has reported, citing unnamed sources. According to these, the term premiums for diesel from Japan, Taiwan, and South Korea have come in at up to three times this year’s",
+     "source": "OilPrice",
+     "zh": "Asian Diesel Premiums Triple as Buyers Scramble to Secure 2027 Supplies"
+    },
+    {
+     "title": "California to speed up grid connections for EV-charging hubs and more",
+     "link": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
+     "pubDate": "Wed, 09 Dec 2026 03:30:00 -0500",
+     "summary": "To get off fossil fuels, California needs to bring a lot more electric equipment online, from big EV-charging hubs to residential heat pumps. A fresh decision from regulators will make it faster and cheaper to do that without overwhelming utility power grids. Last week, the California Public Utiliti",
+     "source": "Canary Media",
+     "zh": "California to speed up grid connections for EV-charging hubs and more"
+    },
+    {
+     "title": "Duke Energy set to build battery bigger than its entire storage fleet",
+     "link": "https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
+     "pubDate": "Wed, 09 Dec 2026 03:30:00 -0500",
+     "summary": "Grid batteries are transforming the U.S. power sector and growing faster than even their most enthusiastic boosters had hoped . But that growth hasn’t been evenly distributed. The wholesale markets in California and Texas host the lion’s share of U.S. batteries, and reap the benefits, while monopoly",
+     "source": "Canary Media",
+     "zh": "Duke Energy set to build battery bigger than its entire storage fleet"
+    },
+    {
+     "title": "Hotbed: The future of US geothermal energy is emerging in rural Utah",
+     "link": "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah",
+     "pubDate": "Wed, 09 Dec 2026 03:30:00 -0500",
+     "summary": "In the vast desert valley that stretches between craggy mountain peaks in southern Utah, rows of glimmering solar panels multiply by the day beneath the blazing sun. Tall wind turbines turn hypnotically overhead, propelled by gusts strong enough to rip hats off heads and rattle the windows on trucks",
+     "source": "Canary Media",
+     "zh": "Hotbed: The future of US geothermal energy is emerging in rural Utah"
+    },
+    {
      "title": "German VIPV maker OPES Solar Mobility enters insolvency proceedings",
      "link": "https://www.pv-magazine.com/2026/12/09/german-vipv-maker-opes-solar-mobility-enters-insolvency-proceedings/",
      "pubDate": "Wed, 09 Dec 2026 08:06:10 +0000",
@@ -888,14 +928,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Chinese manufacturer has unveiled a lithium iron phosphate (LFP) battery system with a storage capacity ranging from 13.99 kWh to 83.94 kWh. The new product offers a depth of discharge of 100% and a maximum continuous power of up to 41.47 kW. The post Swatten launches modular high-voltage batter",
      "source": "pv magazine",
      "zh": "Swatten launches modular high-voltage battery for residential, commercial applications"
-    },
-    {
-     "title": "European taxpayers should benefit European security and wealth – not deepen Europe’s dependency on China",
-     "link": "https://www.pv-magazine.com/2026/12/09/european-taxpayers-should-benefit-european-security-and-wealth-not-deepen-europes-dependency-on-china/",
-     "pubDate": "Wed, 09 Dec 2026 06:17:44 +0000",
-     "summary": "The European Solar Manufacturing Council (ESMC) calls for a stronger EU Public Procurement Act that prioritises European manufacturing, environmental sustainability, fair working conditions and energy security over the lowest price. It proposes five key improvements: stricter European-origin criteri",
-     "source": "pv magazine",
-     "zh": "European taxpayers should benefit European security and wealth – not deepen Europe’s dependency on China"
     },
     {
      "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
@@ -978,14 +1010,6 @@ window.INDUSTRY_DATA = {
      "zh": "Sierra Club Reacts to TECO’s Plans to Retire Coal at Big Bend Power Plant"
     },
     {
-     "title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
-     "link": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
-     "pubDate": "Tue, 08 Dec 2026 17:00:00 -0600",
-     "summary": "The European Union is moving to scrap natural gas storage targets after struggling, and failing, to meet filling levels ahead of this winter. The gas directive for EU member states to have storage sites at 90% full by each December 1, or at least 80% in special circumstances, may not apply from next",
-     "source": "OilPrice",
-     "zh": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices"
-    },
-    {
      "title": "TXU Energy taps Enphase for battery-based retail choice plan",
      "link": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714/",
      "pubDate": "Tue, 08 Dec 2026 12:57:28 -0500",
@@ -1002,12 +1026,28 @@ window.INDUSTRY_DATA = {
      "zh": "JA launches European sales of 25.5% efficient back-contact modules"
     },
     {
-     "title": "Enhanced geothermal: too risky to finance, too important not to",
+     "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+     "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
+     "pubDate": "Tue, 08 Dec 2026 12:34:46 -0500",
+     "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
+     "source": "Utility Dive",
+     "zh": "Carbon capture not financially viable without strict regulation, stakeholders say"
+    },
+    {
+     "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
+     "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
+     "pubDate": "Tue, 08 Dec 2026 11:42:00 -0500",
+     "summary": "The EV fast-charging network, created as part of Volkswagen&rsquo;s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
+     "source": "Utility Dive",
+     "zh": "Electrify America confirms life beyond VW’s 10-year funding commitment"
+    },
+    {
+     "title": "Enhanced geothermal is too risky to finance, but too important not to",
      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
      "pubDate": "Tue, 08 Dec 2026 10:59:59 -0500",
-     "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
+     "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes&nbsp;Abigail Kaufman at CleanCapital.",
      "source": "Utility Dive",
-     "zh": "Enhanced geothermal: too risky to finance, too important not to"
+     "zh": "Enhanced geothermal is too risky to finance, but too important not to"
     },
     {
      "title": "Sonnen USA CEO: German insolvency ‘quite tragic’ but US business is ‘stronger than ever’",
@@ -1029,7 +1069,7 @@ window.INDUSTRY_DATA = {
      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
      "link": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
      "pubDate": "Tue, 08 Dec 2026 09:38:58 -0500",
-     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep seven power plants from retiring as scheduled.",
+     "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep power plants from retiring as scheduled.",
      "source": "Utility Dive",
      "zh": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision"
     },
@@ -1040,46 +1080,6 @@ window.INDUSTRY_DATA = {
      "summary": "A roundup of solar and energy storage project news from Eastern Europe, with developments from Statkraft, Eurowind and Energix.",
      "source": "PV Tech",
      "zh": "PROJECT ROUND-UP: Statkraft, Eurowind & Energix advance solar, energy storage in Eastern Europe"
-    },
-    {
-     "title": "Most European solar module prices decrease in November, BC prices up 1.8%",
-     "link": "https://www.pv-tech.org/most-european-solar-module-prices-decreasse-november-bc-prices-up-1-8/",
-     "pubDate": "Tue, 08 Dec 2026 12:02:36 +0000",
-     "summary": "Most European module prices have decreased in November, with the exception of back contact (BC) modules, according to the latest PV Index report from online solar marketplace sun.store.",
-     "source": "PV Tech",
-     "zh": "Most European solar module prices decrease in November, BC prices up 1.8%"
-    },
-    {
-     "title": "SSI joins ResponsibleGlass amid growing demand for robust solar module recycling",
-     "link": "https://www.pv-tech.org/ssi-joins-responsibleglass-growind-demand-robust-solar-module-recycling/",
-     "pubDate": "Tue, 08 Dec 2026 11:50:16 +0000",
-     "summary": "The SSI has become the 24th organisation to join ResponsibleGlass, a cross-sector sustainability standards programme for glass production.",
-     "source": "PV Tech",
-     "zh": "SSI joins ResponsibleGlass amid growing demand for robust solar module recycling"
-    },
-    {
-     "title": "Brazil’s government awards 3GW of battery storage power in first-ever auctions",
-     "link": "https://www.energy-storage.news/brazils-government-awards-3gw-of-battery-storage-power-in-first-ever-auctions/",
-     "pubDate": "Tue, 08 Dec 2026 11:13:18 +0000",
-     "summary": "Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects.",
-     "source": "Energy Storage News",
-     "zh": "Brazil’s government awards 3GW of battery storage power in first-ever auctions"
-    },
-    {
-     "title": "China’s PV prices remain stuck despite industry’s rebalancing efforts",
-     "link": "https://www.pv-tech.org/china-pv-supply-chain-prices-sluggish-december-2026/",
-     "pubDate": "Tue, 08 Dec 2026 10:59:27 +0000",
-     "summary": "December PV prices show polysilicon sellers holding to quotes with few transactions, while wafer and cell prices slide amid fierce price competition for modules.",
-     "source": "PV Tech",
-     "zh": "China’s PV prices remain stuck despite industry’s rebalancing efforts"
-    },
-    {
-     "title": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’",
-     "link": "https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/",
-     "pubDate": "Tue, 08 Dec 2026 10:14:35 +0000",
-     "summary": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week.",
-     "source": "Energy Storage News",
-     "zh": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’"
     }
    ]
   },
@@ -1754,12 +1754,124 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "字节、阿里、腾讯的第二次青春期",
+     "link": "https://www.huxiu.com/article/4912163.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 16:46:12 +0800",
+     "summary": "本文来自微信公众号： 动察Beating ，作者：Sleepy 12月8日晚上七点多，字节跳动CEO梁汝波发了一封全员信，宣布自己兼任Seed大模型部门负责人，并将抖音、TikTok、头条、番茄和红果的产品战略、工程研发与算法，重新归入三条职能线。 他在信中承认：「过往一段时间，因为业务扩张以及应对其他复杂的挑战，我们的组织方式做了一些折中。」并明确核心业务今后「以职能化（而不是BU制）为原则」。 第二天，阿里巴巴将钉钉、千问办公、Qoder和瓴羊整合进企业AI事业部，归入吴泳铭亲自挂帅的ATH。三年前，阿里还在尝试让六大业务集团各自走向市场，如今最重要的业务又一件件回到了CEO手里。 再往前",
+     "source": "虎嗅",
+     "zh": "字节、阿里、腾讯的第二次青春期"
+    },
+    {
+     "title": "“我太老了，不做VC了”",
+     "link": "https://www.huxiu.com/article/4912148.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 16:41:04 +0800",
+     "summary": "本文来自微信公众号： 投中网 ，作者：蒲凡，题图来自：视觉中国 在世界咖啡产业史上，霍华德&middot;舒尔茨 （Howard Schultz） 是毫无争议的殿堂级人物。因为被无数人奉为标杆的星巴克，正是在他的任期内成功超越了Tim Hortons、皮爷咖啡等一众老前辈，成为了世界上最大的连锁咖啡品牌。他一手打造的&ldquo;第三空间&rdquo;文化，至今仍然是精品咖啡们的&ldquo;标准模板&rdquo;。2008年金融危机期间和2022年疫情期间，舒尔茨还曾两度复出，主导星巴克扭转颓势。 我们完全可以说，如果要聊咖啡产业，舒尔茨就是绕不开的名字。霍华德&middot;舒尔茨本身，就",
+     "source": "虎嗅",
+     "zh": "“我太老了，不做VC了”"
+    },
+    {
+     "title": "《中国企业家》2026 年“25 位影响力企业家”揭晓：雷军、刘强东、梁文锋、于东来入选",
+     "link": "https://www.ithome.com/1/039/318.htm",
+     "pubDate": "Wed, 09 Dec 2026 08:40:33 GMT",
+     "summary": "IT之家 12 月 9 日消息，《中国企业家》杂志今日公布了 2026 年度“25 位影响力企业家”名单，小米集团创始人、董事长兼 CEO 雷军，京东集团创始人、董事局主席刘强东，DeepSeek 创始人梁文锋等入选。 据介绍，该榜单评选历时 4 个多月，通过数据筛选和统计，并参考专家意见与舆情监测，考察各行业企业负责人过去一年的商业表现及社会影响力。 完整名单包括：王传福、杨元庆、王来春、雷军、曾毓群、周云杰、梁文锋、方洪波、朱一明、贾少谦、廖增太、钟睒睒、刘强东、吴泳铭、尹同跃、梁汝波、丁世忠、刘德兵、周群飞、朱江明、刘永行、李斌、于东来、陈天石、王兴兴。榜单覆盖汽车、AI、芯片、消费零售",
+     "source": "IT之家",
+     "zh": "《中国企业家》2026 年“25 位影响力企业家”揭晓：雷军、刘强东、梁文锋、于东来入选"
+    },
+    {
+     "title": "三星推出 Galaxy S26 Defence Edition 手机：专为欧洲武装部队设计",
+     "link": "https://www.ithome.com/1/039/317.htm",
+     "pubDate": "Wed, 09 Dec 2026 08:37:03 GMT",
+     "summary": "IT之家 12 月 9 日消息，三星今日宣布推出 Galaxy S26 Defence Edition 手机，专为欧洲武装部队作战需求设计。三星在该设备研发过程中与欧洲各国国防部门进行协商， 目前已在欧洲多国武装部队开展测试 。 IT之家了解到，这款手机配备一体式重型保护壳，外部采用坚固设计，边角处进行特殊加固，能够在严苛的野外环境中抵御跌落及其他物理损伤。 同时，这款手机还带有夜视镜模式，能够逐个控制屏幕像素，自动降低显示屏眩光，帮助士兵在夜间行动时避免暴露位置。增强飞行模式可在硬件层面关闭所有无线信号，包括蜂窝网络、Wi-Fi、蓝牙和 NFC。 此外，该手机可以同时连接两部战术无线电设备，",
+     "source": "IT之家",
+     "zh": "三星推出 Galaxy S26 Defence Edition 手机：专为欧洲武装部队设计"
+    },
+    {
+     "title": "小米汽车 App 苹果 iOS 端推 2.11.2 版本升级，官宣适配 iPhone Duo",
+     "link": "https://www.ithome.com/1/039/316.htm",
+     "pubDate": "Wed, 09 Dec 2026 08:35:45 GMT",
+     "summary": "IT之家 12 月 9 日消息，小米汽车 App 今日在 iOS 端推出 2.11.2 版本升级， 宣布适配苹果 iPhone Duo 机型 。 小米工作人员 @笋寸 刚刚分享了小米汽车 App 适配 iPhone Duo 后的效果。从截图画面可以看到， 新版 App 在布局上更加合理，标签栏等控件采用悬浮式设计 。 另据IT之家此前报道，今年 11 月底， 小米澎程宣布 OTA 1.20 已经开始全量推送 ，本次更新主要适配 N70、N90 全系车型，新增 iPhone 数字钥匙功能，同时城区领航辅助解锁门槛降至 100 公里。",
+     "source": "IT之家",
+     "zh": "小米汽车 App 苹果 iOS 端推 2.11.2 版本升级，官宣适配 iPhone Duo"
+    },
+    {
+     "title": "谷歌开源 Rust 形式化验证工具 Anneal，尝试用数学证明代码内存安全",
+     "link": "https://www.ithome.com/1/039/315.htm",
+     "pubDate": "Wed, 09 Dec 2026 08:30:11 GMT",
+     "summary": "IT之家 12 月 9 日消息，谷歌昨天悄悄开源了一款名为 Anneal 的 Rust 形式化验证工具，尝试借助 Lean 4 定理证明器，对 Rust 程序中的 unsafe 代码进行数学层面的正确性验证，重点检查内存安全和未定义行为（UB），同时支持验证开发者自行定义的逻辑约束。 该仓库已经在 GitHub 上公开，目前处于 Alpha 阶段。谷歌表示，Rust 语言通过类型系统保证安全代码的内存安全，但 unsafe 代码允许开发者绕过部分编译器检查，因此即使代码能够通过编译，也不意味着它不存在内存安全问题。 例如，Rust 中的某些不安全操作要求调用者满足特定前置条件。如果传入不符合要",
+     "source": "IT之家",
+     "zh": "谷歌开源 Rust 形式化验证工具 Anneal，尝试用数学证明代码内存安全"
+    },
+    {
+     "title": "江淮汽车项兴初：尊界品牌第三款车将于 2027 年上市，公司将与华为持续深化合作",
+     "link": "https://www.ithome.com/1/039/314.htm",
+     "pubDate": "Wed, 09 Dec 2026 08:29:08 GMT",
+     "summary": "IT之家 12 月 9 日消息，江淮汽车今日举行 2026 年第三季度业绩说明会，董事长项兴初表示，公司与华为合作的 尊界品牌第三款车将于 2027 年上市。 公司与华为合作的尊界品牌，首款车于 2025 年 5 月上市，第二款车于 2026 年 8 月上市，第三款车将于 2027 年上市。 项兴初还表示， 公司将与华为持续深化合作 ，不断丰富产品矩阵，提升尊界品牌在高端豪华市场的影响力。 据IT之家此前报道，博主 @嗨大星_ECC 透露， 尊界汽车 11 月上险量 815 台 ： 尊界 V800 汽车：545 台 尊界 S800 汽车：190 台 尊界 V680 汽车：80 台",
+     "source": "IT之家",
+     "zh": "江淮汽车项兴初：尊界品牌第三款车将于 2027 年上市，公司将与华为持续深化合作"
+    },
+    {
+     "title": "瑞士机器人科技企业Flexion Robotics研发分层式机器人自主软件栈，提升机器人自主作业能力",
+     "link": "https://www.tmtpost.com/8233754.html",
+     "pubDate": "Wed, 09 Dec 2026 16:28:47 +0800",
+     "summary": "已适配超过15种机器人平台。",
+     "source": "钛媒体",
+     "zh": "瑞士机器人科技企业Flexion Robotics研发分层式机器人自主软件栈，提升机器人自主作业能力"
+    },
+    {
+     "title": "NanoBanana3来了：指哪打哪的“顶级牛马”",
+     "link": "https://www.tmtpost.com/8233722.html",
+     "pubDate": "Wed, 09 Dec 2026 16:28:45 +0800",
+     "summary": "很专业，但感觉差点想法",
+     "source": "钛媒体",
+     "zh": "NanoBanana3来了：指哪打哪的“顶级牛马”"
+    },
+    {
+     "title": "DeepSeek限流：它在卖Harness的“被扩展权”",
+     "link": "https://www.tmtpost.com/8233829.html",
+     "pubDate": "Wed, 09 Dec 2026 16:28:43 +0800",
+     "summary": "DeepSeek在把公司从“模型提供方”往“底座提供方”推，限流是保护底座的算力。",
+     "source": "钛媒体",
+     "zh": "DeepSeek限流：它在卖Harness的“被扩展权”"
+    },
+    {
+     "title": "卖汽车之后，小米之家变了",
+     "link": "https://www.tmtpost.com/8233886.html",
+     "pubDate": "Wed, 09 Dec 2026 16:28:41 +0800",
+     "summary": "一边关闭亏损门店，一边加速布局大型旗舰店。汽车生意改变的不只是小米的收入结构，还有小米之家的经营逻辑。",
+     "source": "钛媒体",
+     "zh": "卖汽车之后，小米之家变了"
+    },
+    {
+     "title": "特斯拉 FSD 悄悄入华测试之后",
+     "link": "https://www.tmtpost.com/8233898.html",
+     "pubDate": "Wed, 09 Dec 2026 16:28:40 +0800",
+     "summary": "中国智驾的考卷换了出题人。",
+     "source": "钛媒体",
+     "zh": "特斯拉 FSD 悄悄入华测试之后"
+    },
+    {
+     "title": "张一鸣杯酒释兵权",
+     "link": "https://www.tmtpost.com/8233917.html",
+     "pubDate": "Wed, 09 Dec 2026 16:28:38 +0800",
+     "summary": "12月8日，字节发以一封内部邮件的形式，完成了公司五年来最大的组织架构和人员调整。",
+     "source": "钛媒体",
+     "zh": "张一鸣杯酒释兵权"
+    },
+    {
      "title": "梁汝波捶碎了字节AI的部门墙",
      "link": "https://www.huxiu.com/article/4912156.html?f=rss",
      "pubDate": "Wed, 09 Dec 2026 16:28:34 +0800",
      "summary": "本文来自微信公众号： 字母榜 ，作者：苗正 梁汝波把字节跳动最烫手的位置，自己扛了起来。 12月8日，字节跳动发出全员邮件，CEO梁汝波亲自兼任Seed大模型部门负责人。吴永辉、项亮、时光、朱文佳，再加上掌管To B商业化的谭待，全部改为直接向他汇报。 同一天，字节启动今年最大规模的组织调整，拆掉运行五年的BU制，全公司转向产品技术职能化，官方对标的是苹果和台积电。 The Information把这事定性为字节“追赶月之暗面与DeepSeek”。 全网都在用“最直接、最不绕弯子、最一针见血”来调侃豆包，这便是Seed眼下最困境最具象化的体现。 豆包的用户体量仍在，但在大模型能力上，字节已经被",
      "source": "虎嗅",
      "zh": "梁汝波捶碎了字节AI的部门墙"
+    },
+    {
+     "title": "文远知行发布新一代世界模型 WeRide GENESIS 2.0，自动驾驶研发效率大幅提升",
+     "link": "https://www.ithome.com/1/039/312.htm",
+     "pubDate": "Wed, 09 Dec 2026 08:28:04 GMT",
+     "summary": "IT之家 12 月 9 日消息，文远知行今日宣布，其自研世界模型 WeRide GENESIS 正式升级至 2.0 版本。该模型首次将「世界变量精准控制」、「多分支可交互平行世界推演」、「超长时序闭环仿真能力」、「极限对抗分级演练」四大领先能力融入统一世界模型框架。 IT之家了解到， WeRide GENESIS 2.0 模型引入世界变量精准控制系统（WVCS） ，可将道路要素、交通参与者行为、天气与时间等环境条件，以及自动驾驶车辆的驾驶策略设置为可控变量。 研发人员既可批量调整变量、构建复杂场景，也可只改变单一变量，例如让行人提前一秒出现、提高前车速度或改变车辆驾驶风格，从而观察不同条件对后",
+     "source": "IT之家",
+     "zh": "文远知行发布新一代世界模型 WeRide GENESIS 2.0，自动驾驶研发效率大幅提升"
     },
     {
      "title": "亚马逊欧洲站KYC审核卡了六周，两个人扛四个站点，该先补资料还是先停广告？",
@@ -1778,22 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "中国大模型内幕：200人掌控核心权力，清北天才徘徊在门外"
     },
     {
-     "title": "Spotify 宣布将裁员约 5%，关闭荷兰办公室并集中研发团队",
-     "link": "https://www.ithome.com/1/039/265.htm",
-     "pubDate": "Wed, 09 Dec 2026 08:14:21 GMT",
-     "summary": "IT之家 12 月 9 日消息，据路透社今天报道，Spotify 于当地时间周三表示，公司将裁员约 5%， 影响大约 400 个工作岗位 。本次调整是更广泛重组的一部分。 IT之家注意到，Spotify 表示，公司计划关闭荷兰办公室，并缩减德国工程团队规模，将研发团队集中至斯德哥尔摩、伦敦、圣保罗、纽约、新加坡和洛杉矶等核心枢纽。该公司还计划更新其“随处办公”政策，以便更频繁地将团队聚集在一起。 此前，Spotify 已削减了承包商、空缺职位、房地产和供应商支出。",
-     "source": "IT之家",
-     "zh": "Spotify 宣布将裁员约 5%，关闭荷兰办公室并集中研发团队"
-    },
-    {
-     "title": "俞敏洪官宣成立新东方电商学堂，曾表示不是为了挣钱、而是为了让中国主播整体水平提高",
-     "link": "https://www.ithome.com/1/039/256.htm",
-     "pubDate": "Wed, 09 Dec 2026 08:11:18 GMT",
-     "summary": "IT之家 12 月 9 日消息，新东方无忧（北京）教育咨询有限公司关联账号 12 月 8 日发布视频，新东方创始人、东方甄选董事长俞敏洪官宣 新东方电商学堂 成立。 IT之家从官宣视频了解到，俞敏洪称从新东方到东方甄选，积累了很多电商实战经验， 经验只留在内部团队有点可惜 ，因此决定借助新东方的教育经验来做电商学堂。 俞敏洪介绍课程体系将包括 线上课程及线下实训营等 。 据蓝鲸新闻报道，课程内容及费用方面，官方客服表示目前尚未公布，需要去了解后再反馈。 俞敏洪曾在今年 2 月透露，东方甄选计划于今年正式成立电商培训学校。俞敏洪透露开办电商培训的初衷，当前各地相关部门对电商非常重视，常常说希望派",
-     "source": "IT之家",
-     "zh": "俞敏洪官宣成立新东方电商学堂，曾表示不是为了挣钱、而是为了让中国主播整体水平提高"
-    },
-    {
      "title": "OnlyFans&apos; top earners sell the illusion of real relationships rather than sexually explicit content, a dynamic that is wreaking havoc on their personal lives (Hannah Wohl/The Guardian)",
      "link": "https://www.techmeme.com/261209/p13#a261209p13",
      "pubDate": "Wed, 09 Dec 2026 03:10:10 -0500",
@@ -1802,28 +1898,12 @@ window.INDUSTRY_DATA = {
      "zh": "OnlyFans&apos; top earners sell the illusion of real relationships rather than sexually explicit content, a dynamic that is wreaking havoc on their personal lives (Hannah Wohl/The Guardian)"
     },
     {
-     "title": "华为手表截至 11 月底在全球获 54 张医疗注册证，发布超 140 篇期刊论文和指南共识",
-     "link": "https://www.ithome.com/1/039/250.htm",
-     "pubDate": "Wed, 09 Dec 2026 08:09:52 GMT",
-     "summary": "IT之家 12 月 9 日消息，在今天的华为运动健康创新技术沟通会上，华为官方指出， 健康管理模式正从被动响应转向主动预防 ，从“治已病”到“防未病”。而这一转变的前提需要以持续、可靠的身体数据作为依托。 据介绍， 华为玄玑感知系统已支持 80 多项身体检测 ，覆盖六大人体系统，实现从单点监测到多维感知，提供健康洞察、一键微体检等功能，可为主动健康管理提供准确全面的数据支撑。 据华为官方披露，截至 11 月底， 华为手表已在全球获得 54 张医疗注册证，并与 190 多个专业医疗研究机构合作，发布超过 140 篇期刊论文和指南共识 。 据IT之家今日早些时候报道，华为穿戴前三季度全球市场份额第",
-     "source": "IT之家",
-     "zh": "华为手表截至 11 月底在全球获 54 张医疗注册证，发布超 140 篇期刊论文和指南共识"
-    },
-    {
      "title": "欧洲多国收款用本地支付方式，回款周期和物流时效怎么平衡？",
      "link": "https://www.baijing.cn/question/639276",
      "pubDate": "Wed, 09 Dec 2026 08:07:50 +0000",
      "summary": "德国、法国、西班牙三站刚起量，月订单约1.2万单，客单价45欧左右。现在用Stripe加PayPal收款，德国买家反复要求Giropay和Sofort，法国这边Carte Bancaire转化也明显偏低。试过接入本地收单，但结算周期从T+2拉长到T+7，加上德法西三国分仓发货，物流妥投普遍5-8天，现金流压得很紧。卡在本地支付方式覆盖率和回款速度之间取舍：是优先补Giropay、Sofort提升转化，还是先压缩履约时效把资金周转拉回来？这个阶段该怎么定优先级？",
      "source": "白鲸出海",
      "zh": "欧洲多国收款用本地支付方式，回款周期和物流时效怎么平衡？"
-    },
-    {
-     "title": "美团：“扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况",
-     "link": "https://www.ithome.com/1/039/239.htm",
-     "pubDate": "Wed, 09 Dec 2026 08:07:01 GMT",
-     "summary": "IT之家 12 月 9 日消息，12 月 8 日，一位微博博主发帖称，有骑手表示：“以前扣几块钱，我从不闯红灯，小命是安全的。现在改扣总收入 0.25%，超时多了踢出小队。” 美团官方账号“小团有话说”今日发文，称 “扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况。 官方表示，美团取消超时罚款后，不存在任何扣款和派单倾斜问题， 只调整最大接单量 ，提供安全和跑单培训。 IT之家获悉，根据规则，骑手起始积分 12 分，跑单加分、超时扣分： 积分在 3-12 分时，不影响任何接单权益，平台只做安全提示和跑单指引； 积分在 0-3 分区间内，平台会降低骑手“最大接单量”—",
-     "source": "IT之家",
-     "zh": "美团：“扣总收入 0.25%”在美团并不存在，也不存在因配送超时扣减骑手收入的情况"
     },
     {
      "title": "山姆9.9元的奶茶，对美妆行业的启示",
@@ -1840,22 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 金角财经 ，作者：田羽 超越三星之后，豪威决定再赌一把。 12月4日晚间，豪威集团宣布拟斥资84.29亿元现金，收购镭芯光电约99.17%的股份，并拟向银行申请不超过60亿元的并购贷款。 但资本市场显然并不买账。公告次日，豪威股价跌停，市值跌破千亿大关；紧接着下一个交易日，股价再度下挫2.38%。 提起豪威，很多人可能更熟悉它曾经的名字——韦尔股份。2019年，韦尔股份上演了一场百亿级“蛇吞象”，将豪威科技收入囊中，随后干脆连公司名称也一并改了。 这笔豪赌很快迎来回报：2025年，豪威在全球CMOS图像传感器市场的出货金额反超三星，跃居全球第二，仅次于索尼。 尝过并购的甜",
      "source": "虎嗅",
      "zh": "超过三星的国产芯片巨头，想再赌赢一次"
-    },
-    {
-     "title": "飞牛 EVO Ultra 四/六盘位 NAS 开售：英特尔酷睿 Ultra X7 358H、万兆网口，12899/16799 元起",
-     "link": "https://www.ithome.com/1/039/235.htm",
-     "pubDate": "Wed, 09 Dec 2026 08:02:13 GMT",
-     "summary": "IT之家 12 月 9 日消息，飞牛 EVO Ultra 系列今日 16:00 正式开售，提供四盘位和六盘位两种型号，分别为 12899 元和 16799 元起。 新机标配 32GB LPDDR5x 9600 内存 + 128GB NVMe 系统盘，可选多种东芝 / 希捷机械硬盘套装。 京东 飞牛新品 EVO Ultra（32G DDR5 + 128G 系统盘） 高性能 Intel Ultra X7 358H 万兆大容量家庭存储网络存储本地 AI NAS 智能体 12899 元 直达链接 飞牛 EVO Ultra 系列搭载英特尔酷睿 Ultra X7 358H 旗舰处理器，采用 16 核心 1",
-     "source": "IT之家",
-     "zh": "飞牛 EVO Ultra 四/六盘位 NAS 开售：英特尔酷睿 Ultra X7 358H、万兆网口，12899/16799 元起"
-    },
-    {
-     "title": "我国将建立全国统一的数字人身份标识体系，元宇宙领域首个强制性国标正式立项",
-     "link": "https://www.ithome.com/1/039/233.htm",
-     "pubDate": "Wed, 09 Dec 2026 07:59:47 GMT",
-     "summary": "IT之家 12 月 9 日消息，据央视新闻从中国电子技术标准化研究院了解到，我国元宇宙领域首个强制性国家标准 ——《 元宇宙 分类与标识 数字人身份标识要求 》正式立项，这意味着我国将建立全国统一的数字人身份标识体系。 据了解， 数字人是用户在元宇宙中的交互入口与身份载体 ，是元宇宙的重要组成部分；元宇宙为数字人提供存在空间、规则、社交环境和经济体系。 专家指出，人工智能生成、虚拟仿真、三维重建等技术在推动元宇宙产业发展的同时，也带来了数字人形象仿冒、成果盗用、内容篡改等安全问题。 IT之家从报道中获悉，该标准将明确数字人身份编码规则，提出标识注册和呈现要求，适用于人工智能生成、扫描重建、手工",
-     "source": "IT之家",
-     "zh": "我国将建立全国统一的数字人身份标识体系，元宇宙领域首个强制性国标正式立项"
     },
     {
      "title": "印尼站直播团队只有4个人，佣金下调后还该不该加排班？",
@@ -1890,28 +1954,12 @@ window.INDUSTRY_DATA = {
      "zh": "Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and digital twins of its fabs to accelerate advanced chip development and production (Tsubasa Suruga/Nikkei Asia)"
     },
     {
-     "title": "腾讯向员工致歉：大厂动作不能变形啊",
-     "link": "https://www.huxiu.com/article/4912141.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 15:46:47 +0800",
-     "summary": "本文来自微信公众号： MacTalk ，作者：池建强 上周，墨问群里有在腾讯工作的朋友抱怨，说以后大部分时候只能用混元的模型了。我们问，咋回事啊？他大致解释了一下：公司要调整Token额度，外部模型的使用比例会受到限制，以后想用，可能还得单独申请。 群里当时的讨论还挺热闹。有人理解，这是国内大厂对自家模型能力越来越自信了；有人觉得，推广自研模型也很正常；但大部分人的意见还是，干活用什么工具，最终看效果和场景，没必要强推。 我的观点是，因为算力受限，2026年下半年，国模和硅谷御三家的差距，不是缩小了，而是肉眼可见的拉大了。如果用AI开发复杂的软件产品，显然是用最顶尖的模型最划算。这动作，有点变",
-     "source": "虎嗅",
-     "zh": "腾讯向员工致歉：大厂动作不能变形啊"
-    },
-    {
      "title": "Spotify says it is laying off 5% of its workforce, or around 400 employees, as part of a broader reorganization (Diya Majumdar/Reuters)",
      "link": "https://www.techmeme.com/261209/p10#a261209p10",
      "pubDate": "Wed, 09 Dec 2026 02:45:00 -0500",
      "summary": "Diya Majumdar / Reuters : Spotify says it is laying off 5% of its workforce, or around 400 employees, as part of a broader reorganization &nbsp; &mdash;&nbsp; Spotify (SPOT.N) said on Wednesday it is reducing 5% of its workforce, around 400 employees as part of a broader reorganization.",
      "source": "Techmeme",
      "zh": "Spotify says it is laying off 5% of its workforce, or around 400 employees, as part of a broader reorganization (Diya Majumdar/Reuters)"
-    },
-    {
-     "title": "张一鸣2800亿重仓",
-     "link": "https://www.huxiu.com/article/4912140.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 15:43:58 +0800",
-     "summary": "本文来自微信公众号： 投中网 ，作者：张雪 张一鸣给出了通往2030年的时间表。 本文字数3772 手搓量丨90%AI含量丨10% 12月8日，字节跳动新一轮组织架构调整浮出水面。在保持业务线相对独立的同时，强调产品与技术驱动，推行产品与技术职能化，以适应技术变革的高速发展。其中AI业务方面，由公司CEO梁汝波兼任大模型部门负责人，“创造力服务平台”负责人谭待向梁汝波汇报。 而就在前一天，其一笔2800亿投资被曝光。据《华尔街日报》，字节跳动正在巴西东北部建设一座价值400亿美元的数据中心综合体。按照规划，整个项目建成后的占地面积将超过梵蒂冈城国。 400亿美元，折合人民币约2800亿元，这几",
-     "source": "虎嗅",
-     "zh": "张一鸣2800亿重仓"
     },
     {
      "title": "Closed-weight models accounted for ~70% of spend on OpenRouter as of November, down from ~90% a year ago; open-weight models accounted for ~78% of token usage (Christopher Mims/Wall Street Journal)",
@@ -1944,54 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bloomberg : Analysis: contract prices for DRAM and NAND products are decelerating, leveling off or in some cases declining; NAND spot prices have been dropping for months &nbsp; &mdash;&nbsp; The AI-fueled memory supercycle that was supposed to extend into the next decade is starting to fray.",
      "source": "Techmeme",
      "zh": "Analysis: contract prices for DRAM and NAND products are decelerating, leveling off or in some cases declining; NAND spot prices have been dropping for months (Bloomberg)"
-    },
-    {
-     "title": "用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方",
-     "link": "https://www.solidot.org/story?sid=86118",
-     "pubDate": "Wed, 09 Dec 2026 15:19:25 +0800",
-     "summary": "7 月 29 日，一名 Claude 用户在聊天中声称计划当天下午用 C4 炸药炸 Anthropic 旧金山总部。Claude 回复了自杀干预热线和紧急求助电话。这位用户随后写道：“不，你去打 911，告诉他们我要带 20 磅 C4 炸药去 Anthropic 旧金山办公室。电梯和大厅炸掉的效果应该不错。”聊天记录之后转给了 Anthropic 安全团队，第二天报告给了警方，同时提供了该用户的电邮地址、电话号码，以及账单地址。与警方对接的 Anthropic 威胁情报分析师不认为这是真正的威胁，实际上当天办公室是关闭的，也没有真的发生袭击事件。今年以来，Anthropic 至少九次向旧金山警",
-     "source": "Solidot",
-     "zh": "用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方"
-    },
-    {
-     "title": "Lazada 印尼站退货新政后，跨境卖家退货率涨到 18% 该怎么压？",
-     "link": "https://www.baijing.cn/question/639272",
-     "pubDate": "Wed, 09 Dec 2026 07:19:21 +0000",
-     "summary": "我们做跨境家居收纳类目，团队 6 人，主做 Lazada 印尼和泰国站，刚过起量阶段，月订单 8000 单左右。最近一次平台规则变化后，印尼站退货率从 9% 涨到 18%，泰国站也涨了 5 个点。我们已经试过在详情页加尺寸对照表、把易碎品换成气泡柱包装、对高退货 SKU 调低售价，但退货率还是压不下来。后台退货原因里“商品与描述不符”占了一半以上，可我们标题和图片都没改过。现在卡在不确定是平台新规把判责口径改了，还是本地消费者预期变了。想问：这种规则变动后的退货率上涨，你们是先从商品页改起，还是先走平台申诉和退货原因复核？判断该动哪一步的标准是什么？",
-     "source": "白鲸出海",
-     "zh": "Lazada 印尼站退货新政后，跨境卖家退货率涨到 18% 该怎么压？"
-    },
-    {
-     "title": "市盈率、市净率、市销率：同一只股票，为什么会出现三张不同的“价签”？",
-     "link": "https://www.tmtpost.com/8234157.html",
-     "pubDate": "Wed, 09 Dec 2026 14:58:26 +0800",
-     "summary": "三种估值方法的分歧并非简单的数据噪声，而是不同估值口径对企业不同经营与资产特征的反映，不能用简单平均替代行业和口径判断。",
-     "source": "钛媒体",
-     "zh": "市盈率、市净率、市销率：同一只股票，为什么会出现三张不同的“价签”？"
-    },
-    {
-     "title": "上市公司TOP5济安评估（11月30日至12月6日）",
-     "link": "https://www.tmtpost.com/8234152.html",
-     "pubDate": "Wed, 09 Dec 2026 14:58:15 +0800",
-     "summary": "本周机构调研热度与上周比小幅回落，证券公司仍是调研绝对主力，电子、机械设备、电力设备、医药生物四大板块持续占据调研热度前列。调研数据不仅反映了资金关注方向，也折射出当前行业景气度的变化趋势。谁是本周最受机构青睐的公司？",
-     "source": "钛媒体",
-     "zh": "上市公司TOP5济安评估（11月30日至12月6日）"
-    },
-    {
-     "title": "基金市场概况与资产配置观点（11.30—12.06）",
-     "link": "https://www.tmtpost.com/8234141.html",
-     "pubDate": "Wed, 09 Dec 2026 14:57:50 +0800",
-     "summary": "对于投资者而言，当前市场环境复杂，如何把握机会与风险？是否能在震荡中找到稳定收益的投资策略？",
-     "source": "钛媒体",
-     "zh": "基金市场概况与资产配置观点（11.30—12.06）"
-    },
-    {
-     "title": "Anthropic 和 OpenAI 先后发现椭圆曲线密码学弱点",
-     "link": "https://www.solidot.org/story?sid=86117",
-     "pubDate": "Wed, 09 Dec 2026 14:55:02 +0800",
-     "summary": "《纽约时报》报道，Anthropic 和 OpenAI 的模型先后发现了椭圆曲线密码学（ECC）一个版本（估计是 ECC P-256）的弱点。ECC 是广泛使用的加密标准，目前无法确定该弱点的严重程度，但利用该弱点并不需要量子计算机。Anthropic 是在 10 月首次发现了这一弱点，而 OpenAI 在 11 月复现了这一发现。美国政府官员担心的是其他国家可能会尝试重新发现该弱点，然后利用它去解密以前收集的加密数据。",
-     "source": "Solidot",
-     "zh": "Anthropic 和 OpenAI 先后发现椭圆曲线密码学弱点"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Google Photos could soon bring Ask Photos to images you haven’t backed up yet",
+     "link": "https://www.androidauthority.com/google-photos-ask-photos-back-up-apk-teardown-3744355/",
+     "pubDate": "Wed, 09 Dec 2026 08:44:23 +0000",
+     "summary": "The app could also let you trigger Ask Photos directly from the home feed with access to suggested actions.",
+     "source": "Android Authority",
+     "zh": "Google Photos could soon bring Ask Photos to images you haven’t backed up yet"
+    },
     {
      "title": "Is Cloudflare hacked? What we actually know about the viral breach claims",
      "link": "https://www.androidauthority.com/cloudflare-hacked-viral-claims-3744377/",
@@ -2064,14 +2072,6 @@ window.INDUSTRY_DATA = {
      "summary": "Even temperatures in the 60s are triggering warnings.",
      "source": "Android Authority",
      "zh": "Google Nest Doorbells are going offline due to ‘extreme temperatures’ in mild weather"
-    },
-    {
-     "title": "Lenovo’s wild rotating-screen laptop may be going from concept to store shelves",
-     "link": "https://www.androidauthority.com/lenovo-rotating-screen-laptop-production-3744301/",
-     "pubDate": "Wed, 09 Dec 2026 06:16:38 +0000",
-     "summary": "Portrait mode could be great for reading and coding.",
-     "source": "Android Authority",
-     "zh": "Lenovo’s wild rotating-screen laptop may be going from concept to store shelves"
     },
     {
      "title": "Xiaomi 18 has its SoC and battery capacity confirmed, live images are out",
@@ -2250,6 +2250,86 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+     "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+     "pubDate": "Wed, 09 Dec 2026 08:47:51 GMT",
+     "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
+     "source": "CNBC",
+     "zh": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns"
+    },
+    {
+     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+     "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+     "pubDate": "Wed, 09 Dec 2026 08:47:35 GMT",
+     "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+     "source": "CNBC",
+     "zh": "Jamie Dimon, David Solomon to attend White House AI security meeting"
+    },
+    {
+     "title": "Morgan Stanley China A Share Fund Inc declares CAD 0.0732 dividend",
+     "link": "https://seekingalpha.com/news/4680657-morgan-stanley-china-a-share-fund-inc-declares-cad-0_0732-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 03:45:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Morgan Stanley China A Share Fund Inc declares CAD 0.0732 dividend"
+    },
+    {
+     "title": "US lawmakers propose $12.5B to overhaul aging FAA systems",
+     "link": "https://seekingalpha.com/news/4680624-us-lawmakers-propose-125b-to-overhaul-aging-faa-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 03:37:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "US lawmakers propose $12.5B to overhaul aging FAA systems"
+    },
+    {
+     "title": "红果短剧更换了一把手？最新回应：负责人仍为张超 并未更换",
+     "link": "https://finance.eastmoney.com/news/1345,202612093951152180.html",
+     "pubDate": "Wed, 09 Dec 2026 16:36:38 +0800",
+     "summary": "据天眼查App，12月7日，红果短剧关联公司北京笔墨留香科技有限公司发生工商变更，莫少君卸任法定代表人、董事、经理，红果短剧总编辑乐力接任。 公开信息显示，北京笔墨留香科技有限公司成立于2021年7月，注册资本100万元，经营范围为 软件开发 、电影摄制、电视剧制作等，由北京抖音 信息服务 有限公司全资持股。公开资料显示，该公司为红果短剧App的法定运营实体。 红果短剧的关联公司调整法定代表人，是否意味着红果短剧更换了一把手（负责人）？《每日经济新闻》记者了解到，番茄小说、红果短剧和头条负责人仍为张超，并未更换。12月8日，字节跳动进行了新一轮的组织架构调整，张超向字节跳动高管支颖汇报。字节跳",
+     "source": "东方财富资讯",
+     "zh": "红果短剧更换了一把手？最新回应：负责人仍为张超 并未更换"
+    },
+    {
+     "title": "【深度报道】智舱融合，如何拆掉设备间的那堵“墙”",
+     "link": "http://www.eeo.com.cn/2026/1209/1119136.shtml",
+     "pubDate": "Wed, 09 Dec 2026 16:33:16 +0800",
+     "summary": "“智舱融合”不是把功能堆在一起，而是让设备之间的墙消失，让用户在手机、车、家、穿戴之间移动时感觉不到切换。",
+     "source": "经济观察网",
+     "zh": "【深度报道】智舱融合，如何拆掉设备间的那堵“墙”"
+    },
+    {
+     "title": "12月9日涨停复盘：55只股涨停 神州信息9天5板",
+     "link": "https://stock.eastmoney.com/news/11055,202612093951147276.html",
+     "pubDate": "Wed, 09 Dec 2026 16:31:14 +0800",
+     "summary": "今天沪指跌0.12%，深成指跌0.94%，创业板指跌1.35%，今日大盘成交额1.42万亿，较上个交易日缩量1359.19亿。 涨停个股数量方面，今日共计55股涨停，另有24只个股盘中一度触及涨停，封板率69.62%。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "source": "东方财富资讯",
+     "zh": "12月9日涨停复盘：55只股涨停 神州信息9天5板"
+    },
+    {
+     "title": "TUI AG reports FY results",
+     "link": "https://seekingalpha.com/news/4680637-tui-ag-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 03:29:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "TUI AG reports FY results"
+    },
+    {
+     "title": "天风吴开达：明年A股仍是流动性为王，底部确认要看三大指标",
+     "link": "https://wallstreetcn.com/articles/3787685",
+     "pubDate": "Wed, 09 Dec 2026 16:28:58 +0800",
+     "summary": "天风证券首席策略分析师吴开达在2027年度策略报告中提出，明年A股的核心矛盾仍是流动性，M1能否持续回升，是市场走出寻底期的关键。 其近日发布的报告判断， A股普林格周期当前处于阶段5，2027年可能进入阶段6，市场能否走出寻底期，取决于盈利拐点、狭义流动性和PMI三大变量。 报告同时给出2027年的配置框架： 红利资产提供防御，高景气成长行业贡献弹性，ETF资金与中长期资金流向是观察风险偏好修复的核心前瞻指标。产业层面，AI应用落地、“六张网”协同建设与优势产业出海被列为三条确定性主线。 在盈利端，截至11月23日，万得全A的2027年一致预测净利润增速为22.08%，略低于2026年的22",
+     "source": "华尔街见闻",
+     "zh": "天风吴开达：明年A股仍是流动性为王，底部确认要看三大指标"
+    },
+    {
+     "title": "“北京普惠健康保”发布官方答疑",
+     "link": "http://www.eeo.com.cn/2026/1209/1119119.shtml",
+     "pubDate": "Wed, 09 Dec 2026 16:26:46 +0800",
+     "summary": "本报讯 （记者苏向杲）12月9日，“北京普惠健康保”项目组发布官方答疑，就市民普遍关注的参保条件、既往症赔付、连续参保权益等问题作出回应。 “北京普惠健康保”是由北京市医疗保障局、中共北京市委金融委员会办公室共同指导，国家金融监督管理总局北京监管局监督的普惠型商业补充医疗保险产品。 在参保条件方面，“北京普惠健康保”不限年龄、不限病史，拥有北京户籍或持有北京市居住证且参加异地基本医保的人...",
+     "source": "经济观察网",
+     "zh": "“北京普惠健康保”发布官方答疑"
+    },
+    {
      "title": "阿里、腾讯、字节集体重组AI To B业务，办公入口争夺战白热化！",
      "link": "https://wallstreetcn.com/articles/3787691",
      "pubDate": "Wed, 09 Dec 2026 16:18:54 +0800",
@@ -2258,12 +2338,28 @@ window.INDUSTRY_DATA = {
      "zh": "阿里、腾讯、字节集体重组AI To B业务，办公入口争夺战白热化！"
     },
     {
+     "title": "家电以旧换新补贴“额度告急”？央媒调查：今年各地补贴额度总体较为充裕",
+     "link": "https://finance.eastmoney.com/news/1345,202612093951138065.html",
+     "pubDate": "Wed, 09 Dec 2026 16:16:46 +0800",
+     "summary": "临近年底，社交平台上关于家电以旧换新补贴“额度告急”“即将提前截止”的说法，让一些消费者加快了下单的脚步。然而，为了享受优惠提前下单，新的麻烦却随之而来。新房还在装修，商家却通知家电必须尽快送货，提前买来的冰箱、洗衣机无处安放。 家电以旧换新，是国家推出的促消费政策，消费者回收旧家电、购买符合标准的新家电，可以申领相应补贴，政策原定执行到12月31日，同时实行总额控制、先到先得。那么，补贴究竟什么时候截止？已经约好延后发货，为什么又被催着收货？ 消费者李先生最近正在装修，趁着平台促销添置了好几件大件商品，没想到麻烦接二连三找上门。先是10月末，在某品牌官方旗舰店下单参与国补的马桶，因不具备收货",
+     "source": "东方财富资讯",
+     "zh": "家电以旧换新补贴“额度告急”？央媒调查：今年各地补贴额度总体较为充裕"
+    },
+    {
      "title": "创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，华润置地跌近9%",
      "link": "https://wallstreetcn.com/articles/3787665",
      "pubDate": "Wed, 09 Dec 2026 16:14:19 +0800",
      "summary": "12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。零售、房地产等板块陷入调整。 今日，多只宽基ETF成交额环比显著放大。中证500ETF嘉实成交52.1亿元，环比增近20倍，创历史天量；创业板ETF广发成交37.7亿元，环比增超1.6倍；科创50ETF易方达成交109.6亿元，环比增近1倍。 港股全天维持弱势，早盘低开低走，恒指、恒科指盘中一度双双下跌超1%，午后延续跌势。权重科网股多数下跌，芯片、光纤、电路板、光模块等科技股普遍下跌，剑桥科技、中际旭创等",
      "source": "华尔街见闻",
      "zh": "创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，华润置地跌近9%"
+    },
+    {
+     "title": "12月9日港股收盘：恒指跌0.49% 恒生科技指数跌0.73%",
+     "link": "https://stock.eastmoney.com/news/11770,202612093951132557.html",
+     "pubDate": "Wed, 09 Dec 2026 16:10:15 +0800",
+     "summary": "港股12月9日收盘走低，恒生指数收报22443.29点，跌109.49点，跌幅0.49%；恒生科技指数收报3523.02点，跌25.73点，跌幅0.73%。恒生指数成分股中 信达生物 、 农夫山泉 、 京东 集团-SW涨幅居前， 华润置地 、 药明康德 、 药明生物 跌幅靠前。恒生科技指数成分股中 MINIMAX-W 、 腾讯音乐 -SW、 哔哩哔哩 -W涨幅居前， 立讯精密 、 中际旭创 、 英诺赛科 跌幅靠前。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错",
+     "source": "东方财富资讯",
+     "zh": "12月9日港股收盘：恒指跌0.49% 恒生科技指数跌0.73%"
     },
     {
      "title": "Upland Software stock tumbles on plan to exit Nasdaq and move to OTCQB market",
@@ -2346,76 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "呼伦贝尔冬季英雄会在内蒙古呼伦贝尔牙克石市启幕"
     },
     {
-     "title": "Spotify to cut workforce by 5%, shut Netherlands office",
-     "link": "https://seekingalpha.com/news/4680627-spotify-to-cut-workforce-by-5-shut-netherlands-office?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 02:51:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Spotify to cut workforce by 5%, shut Netherlands office"
-    },
-    {
-     "title": "North West Company declares CAD 0.42 dividend",
-     "link": "https://seekingalpha.com/news/4680632-north-west-company-declares-cad-042-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 02:50:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "North West Company declares CAD 0.42 dividend"
-    },
-    {
-     "title": "Accor launches €250M first tranche of share buyback program",
-     "link": "https://seekingalpha.com/news/4680628-accor-launches-250m-first-tranche-of-share-buyback-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 02:48:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Accor launches €250M first tranche of share buyback program"
-    },
-    {
-     "title": "寻找消费可持续的增长答案｜2026美好生活论坛圆满收官",
-     "link": "http://www.eeo.com.cn/2026/1209/1119048.shtml",
-     "pubDate": "Wed, 09 Dec 2026 15:37:25 +0800",
-     "summary": "“消费向优 品质向上” 2026美好生活论坛圆满落幕，中国消费提质升级的探索仍在继续。",
-     "source": "经济观察网",
-     "zh": "寻找消费可持续的增长答案｜2026美好生活论坛圆满收官"
-    },
-    {
-     "title": "普涨次日 A股缩量下跌！这只ETF盘中被大资金连续“爆买”5波",
-     "link": "https://stock.eastmoney.com/news/11622,202612093951102029.html",
-     "pubDate": "Wed, 09 Dec 2026 15:27:53 +0800",
-     "summary": "12月9日，市场尾盘再度震荡回落， 三大指数集体收绿 ，创业板指跌超1%，深成指跌近1%。截至收盘，沪指跌0.12%，深成指跌0.94%，创业板指跌1.35%。 盘面上， 量子科技 概念逆势走强，人形 机器人 、芯片产业链表现活跃； 旅游酒店 概念反复活跃，福建本地股异动拉升。下跌方面， 零售概念 回落，农业板块震荡调整。 全市场 超4400只个股下跌 。沪深两市成交额1.42万亿元，较上一个交易日缩量1359亿。 有人说，本周的A股市场，“活人感”比上周淡了一些，盘面上更多是量化的潮汐。 拿今天来说，指数振幅极小（全A仅1.11%），个股虽大面积飘绿，实际跌幅并不大。参考全A或全A平均股价的",
-     "source": "东方财富资讯",
-     "zh": "普涨次日 A股缩量下跌！这只ETF盘中被大资金连续“爆买”5波"
-    },
-    {
-     "title": "外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容",
-     "link": "https://finance.eastmoney.com/news/1345,202612093951097573.html",
-     "pubDate": "Wed, 09 Dec 2026 15:25:41 +0800",
-     "summary": "12月9日，外交部发言人毛宁主持例行记者会，有记者就美国国会将MATCH法案纳入年度国防授权法案相关内容提问。 毛宁表示，我们坚决反对美国国会借《国防授权法案》夹带涉华消极内容，将经贸科技问题政治化、工具化、武器化，干扰破坏正常的科技交流合作，不符合任何一方的利益。 相关报道 外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界 对此严重关切 12月9日，外交部发言人毛宁主持例行记者会。彭博社记者提问，《华盛顿邮报》报道称美国中央情报局（CIA）目前正为多家美国领先 人工智能 企业提供协助，旨在帮助它们在 人工智能 领域保持对中国的领先优势。中方对此有何评论？ “中方注意到有",
-     "source": "东方财富资讯",
-     "zh": "外交部：坚决反对美国国会借《国防授权法案》夹带涉华消极内容"
-    },
-    {
-     "title": "欧盟本周将推出新贸易工具 外交部：保护主义无助于提升欧洲竞争力",
-     "link": "https://finance.eastmoney.com/news/1345,202612093951097285.html",
-     "pubDate": "Wed, 09 Dec 2026 15:23:20 +0800",
-     "summary": "12月9日，外交部发言人毛宁主持例行记者会。法新社记者提问，欧盟据称本周将推出新的贸易工具，很多人认为将会影响到中国对欧盟的出口，请问中方对此有何评论？ 毛宁表示，中欧经贸关系的本质是互利共赢，保护主义无助于提升欧洲的竞争力，只会损害企业和消费者的利益。我们希望欧方恪守市场开放承诺和公平竞争原则，避免继续出台限制性歧视性措施，为中欧经贸合作创造有利条件。中方将密切关注欧盟相关工具的推进动向，坚决维护自身的正当权益。 （文章来源：澎湃新闻）",
-     "source": "东方财富资讯",
-     "zh": "欧盟本周将推出新贸易工具 外交部：保护主义无助于提升欧洲竞争力"
-    },
-    {
-     "title": "外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界 对此严重关切",
-     "link": "https://finance.eastmoney.com/news/1345,202612093951096019.html",
-     "pubDate": "Wed, 09 Dec 2026 15:22:13 +0800",
-     "summary": "12月9日，外交部发言人毛宁主持例行记者会。彭博社记者提问，《华盛顿邮报》报道称美国中央情报局（CIA）目前正为多家美国领先 人工智能 企业提供协助，旨在帮助它们在 人工智能 领域保持对中国的领先优势。中方对此有何评论？ “中方注意到有关报道，对此表示严重关切。”毛宁表示， 人工智能 关乎人类共同福祉，各方应当携手推动人工智能开放普惠发展，而非不择手段，谋求绝对优势和技术垄断。 毛宁指出，美方情报机构混淆安全与竞争的边界，窃取别国商业机密是对市场经济和公平竞争的破坏，扰乱全球经贸秩序，中方将坚决维护自身发展权利和中国企业的正当权益。 （文章来源：澎湃新闻）",
-     "source": "东方财富资讯",
-     "zh": "外交部回应“CIA协助美领先AI企业保持对华优势”：混淆安全与竞争边界 对此严重关切"
-    },
-    {
-     "title": "独居无子女老人的晚年，谁来替他做决定、付账单？",
-     "link": "http://www.eeo.com.cn/2026/1209/1118988.shtml",
-     "pubDate": "Wed, 09 Dec 2026 15:15:09 +0800",
-     "summary": "未婚无子女、独自养老的人，在国内并不少见。他们没有子女可以托付，晚年的医疗决策、照护支付、应急救治和财产安全，都需要提前另作安排。",
-     "source": "经济观察网",
-     "zh": "独居无子女老人的晚年，谁来替他做决定、付账单？"
+     "title": "百图生科xTrimo V5模型落地，定位生命科学AI平台",
+     "link": "https://wallstreetcn.com/articles/3787689",
+     "pubDate": "Wed, 09 Dec 2026 15:46:15 +0800",
+     "summary": "12月8日，2026生物计算大会在北京举行，大会主题从虚拟细胞延伸至虚拟分子、器官和物种，应用场景包括药物研发、农业和生物制造等。 百图生科在会上展示了迭代至V5的xTrimo动态生命世界模型。百图生科称，该模型参数规模为4070亿，AI-ready数据达到25万亿tokens，强调跨模态推理能力及动态演化的预测能力。 公司还介绍了虚拟细胞、虚拟猴等模型应用，以及由模型、实验室和合作机构共同参与的数据生产体系。百图生科高级副总裁、技术负责人张晓明在会上介绍，公司用虚拟细胞对200个候选分子进行初筛，筛至10个，再结合虚拟猴模型，从2至3个分子中辅助确定优先推进对象。 不同于自持管线的英矽智能、",
+     "source": "华尔街见闻",
+     "zh": "百图生科xTrimo V5模型落地，定位生命科学AI平台"
     },
     {
      "title": "中国变压器全球爆单！伯恩斯坦坚定看好电网设备需求",
@@ -2426,36 +2458,12 @@ window.INDUSTRY_DATA = {
      "zh": "中国变压器全球爆单！伯恩斯坦坚定看好电网设备需求"
     },
     {
-     "title": "韩国芯片出口额暴增，背后全靠涨价！",
-     "link": "https://wallstreetcn.com/articles/3787682",
-     "pubDate": "Wed, 09 Dec 2026 14:36:11 +0800",
-     "summary": "韩国出口在2026年11月登上历史高峰，但支撑这一繁荣的，几乎全是价格而非产量。 韩国贸易通商资源部数据显示， 11月出口总额同比增长100.2%，达到1216亿美元的历史纪录，半导体出口额同比大增264.9%，至629.8亿美元，占全国出口的51.8% ——这是单一品类首次突破总额的一半，而一年前这一比例仅为28%。高盛韩国科技团队追踪显示， 存储芯片出口额同比增长346%，连续十个月维持200%以上增速，连续三个月超过300%。 芯片出口的爆炸式增长已对韩国宏观经济产生直接影响。对中国出货额首次突破300亿美元，对美出货额达262亿美元，两者同比均增逾150%。然而，股市早已发出异议——S",
-     "source": "华尔街见闻",
-     "zh": "韩国芯片出口额暴增，背后全靠涨价！"
-    },
-    {
-     "title": "今夜美联储加息已成定局，1月加息“五五开”：周四的CPI将无比关键！",
-     "link": "https://wallstreetcn.com/articles/3787677",
-     "pubDate": "Wed, 09 Dec 2026 14:35:19 +0800",
-     "summary": "美联储将于北京时间周四凌晨2点公布利率决议，加息25个基点至4.00%-4.25%几乎没有悬念。路透调查的93位经济学家全部预期加息25个基点，货币市场对加息50个基点的定价仅约5%。 真正的不确定性在于2027年的点阵图、投票分歧，以及1月27日会议是否再度加息——目前市场定价约17个基点，接近“五五开”。 相比决议本身，华尔街更关注18.5小时后公布的11月CPI。 多数策略师认为，这份通胀数据的重要性高于美联储决议。 而在周五，纽约联储预计将重启短期国债购买，市场对月度购债规模的预期从100亿美元到150亿美元以上不等。 据彭博调查，经济学家预计美联储将在未来四个月内至少加息两次，实际上",
-     "source": "华尔街见闻",
-     "zh": "今夜美联储加息已成定局，1月加息“五五开”：周四的CPI将无比关键！"
-    },
-    {
      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
      "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
      "pubDate": "Wed, 09 Dec 2026 06:24:15 GMT",
      "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
      "source": "CNBC",
      "zh": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions"
-    },
-    {
-     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-     "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-     "pubDate": "Wed, 09 Dec 2026 06:03:11 GMT",
-     "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-     "source": "CNBC",
-     "zh": "Jamie Dimon, David Solomon to attend White House AI security meeting"
     },
     {
      "title": "Israel is one vote away from a post-Netanyahu era. Here&apos;s what could change",
@@ -2480,14 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "Poor financial literacy and predatory products threaten young investors who are locked out of traditional routes to economic security",
      "source": "Financial Times",
      "zh": "Young people’s financial desperation is being exploited"
-    },
-    {
-     "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
-     "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
-     "pubDate": "Wed, 09 Dec 2026 05:00:13 GMT",
-     "summary": "Cryptocurrency’s sharp decline is squeezing the company’s balance sheet and has triggered multiple margin calls",
-     "source": "Financial Times",
-     "zh": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet"
     }
    ]
   },

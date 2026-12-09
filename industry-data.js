@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/10 03:07:54",
+ "generated_at": "2026/12/10 03:12:16",
  "recent_days": 7,
  "industries": [
   {
@@ -1106,6 +1106,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for Medicare for All",
+     "link": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss",
+     "pubDate": "Wed, 09 Dec 2026 19:06:21 +0000",
+     "summary": "Two top Democrats are building the case for Medicare for All as they prepare to take power.",
+     "source": "STAT News",
+     "zh": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for Medicare for All"
+    },
+    {
      "title": "Head of congressional panel plans new lobbying firm in 2027",
      "link": "https://endpoints.news/head-of-congressional-panel-plans-new-lobbying-firm-in-2027/",
      "pubDate": "Wed, 09 Dec 2026 19:00:32 +0000",
@@ -1256,14 +1264,6 @@ window.INDUSTRY_DATA = {
      "summary": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that&rsquo;s the focus of at least three other recent pharma acquisitions of MASH therapies.",
      "source": "BioPharma Dive",
      "zh": "A gene therapy biotech debuts with a MASH-targeting treatment"
-    },
-    {
-     "title": "STAT+: Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more",
-     "link": "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss",
-     "pubDate": "Wed, 09 Dec 2026 14:24:27 +0000",
-     "summary": "A legal challenge to a Tennessee law that prohibits companies that ‌own PBMs and issue health insurance from operating pharmacies can continue, a judge ruled",
-     "source": "STAT News",
-     "zh": "STAT+: Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more"
     },
     {
      "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
@@ -2258,6 +2258,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Perma-Pipe outlines plan to exceed $0.5B annual revenue by 2029 as Ohio reaches targeted run rate in Q4",
+     "link": "https://seekingalpha.com/news/4680913-perma-pipe-outlines-plan-to-exceed-0_5b-annual-revenue-by-2029-as-ohio-reaches-targeted-run?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 14:06:33 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Perma-Pipe outlines plan to exceed $0.5B annual revenue by 2029 as Ohio reaches targeted run rate in Q4"
+    },
+    {
+     "title": "Fed sees two rate hikes in 2027 - December dot plot",
+     "link": "https://seekingalpha.com/news/4680909-fed-sees-two-rate-hikes-in-2027---december-dot-plot?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 14:02:46 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Fed sees two rate hikes in 2027 - December dot plot"
+    },
+    {
+     "title": "美股三大指数短线下挫",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951567988.html",
+     "pubDate": "Thu, 10 Dec 2026 03:01:46 +0800",
+     "summary": "美股三大指数短线下挫，截至目前，道琼斯指数跌0.51%，标普500指数跌0.52%， 纳斯达克 综合 指数跌0.40%。",
+     "source": "东方财富股票",
+     "zh": "美股三大指数短线下挫"
+    },
+    {
      "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
      "link": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
      "pubDate": "Wed, 09 Dec 2026 19:01:25 GMT",
@@ -2266,18 +2290,58 @@ window.INDUSTRY_DATA = {
      "zh": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings"
     },
     {
-     "title": "Federal Reserve hikes again, bringing rate to highest in over a year",
+     "title": "美联储以12比0的投票结果决定将基准利率上调25个基点至4%-4.25%区间",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951568185.html",
+     "pubDate": "Thu, 10 Dec 2026 03:01:09 +0800",
+     "summary": "美联储以12比0的投票结果决定将基准利率上调25个基点至4%-4.25%区间。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美联储以12比0的投票结果决定将基准利率上调25个基点至4%-4.25%区间"
+    },
+    {
+     "title": "美联储如期加息25个基点",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951568097.html",
+     "pubDate": "Thu, 10 Dec 2026 03:01:08 +0800",
+     "summary": "美联储加息25个基点，将基准利率上调至4.00%-4.25%区间，为该行年内第二次加息，符合市场预期。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美联储如期加息25个基点"
+    },
+    {
+     "title": "美国至12月9日美联储利率决定(上限) 4.25%，预期4.25%，前值4.00%",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951567822.html",
+     "pubDate": "Thu, 10 Dec 2026 03:01:07 +0800",
+     "summary": "美国至12月9日美联储利率决定(上限)4.25%，预期4.25%，前值4.00%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国至12月9日美联储利率决定(上限) 4.25%，预期4.25%，前值4.00%"
+    },
+    {
+     "title": "美国至12月10日储备余额利率 4.15%，预期4.15%，前值3.90%",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951567788.html",
+     "pubDate": "Thu, 10 Dec 2026 03:01:07 +0800",
+     "summary": "美国至12月10日储备余额利率4.15%，预期4.15%，前值3.90%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国至12月10日储备余额利率 4.15%，预期4.15%，前值3.90%"
+    },
+    {
+     "title": "美国至12月9日美联储利率决定(下限) 4%，预期4.00%，前值3.75%",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951567624.html",
+     "pubDate": "Thu, 10 Dec 2026 03:01:06 +0800",
+     "summary": "美国至12月9日美联储利率决定(下限)4%，预期4.00%，前值3.75%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国至12月9日美联储利率决定(下限) 4%，预期4.00%，前值3.75%"
+    },
+    {
+     "title": "Federal Reserve hikes again, with a hint of more to come",
      "link": "https://seekingalpha.com/news/4680908-federal-reserve-hikes-again-bringing-rate-to-highest-in-over-a-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 09 Dec 2026 14:00:54 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Federal Reserve hikes again, bringing rate to highest in over a year"
+     "zh": "Federal Reserve hikes again, with a hint of more to come"
     },
     {
      "title": "美联储宣布加息25个基点",
      "link": "https://finance.eastmoney.com/news/1345,202612103951567365.html",
      "pubDate": "Thu, 10 Dec 2026 03:00:04 +0800",
-     "summary": "美联储结束年内最后一次货币政策会议，宣布将联邦基金利率目标区间上调25个基点至4.00%-4.25%。这是美联储继9月加息、10月暂停后再次收紧货币政策。 （文章来源：财联社）",
+     "summary": "美联储结束年内最后一次货币政策会议，宣布将联邦基金利率目标区间上调25个基点至4.00%-4.25%。这是美联储继9月加息、10月暂停后再次收紧货币政策。 美联储预测中值显示，2027年将加息50个基点。 美联储FOMC声明显示，今日加息将有助于支持通胀及时回归2%。 美联储FOMC经济预期显示，2026年至2029年实际GDP增速预期中值分别为2.9%、2.5%、2.2%、2.3%。9月预期分别为2.3%、2.4%、2.2%、2.1%。 （文章来源：财联社）",
      "source": "东方财富资讯",
      "zh": "美联储宣布加息25个基点"
     },
@@ -2296,54 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
      "source": "Federal Reserve",
      "zh": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
-    },
-    {
-     "title": "Claude：隆重推出Explore，这是Claude中的一个新页面",
-     "link": "https://stock.eastmoney.com/news/1611,202612103951566846.html",
-     "pubDate": "Thu, 10 Dec 2026 02:56:40 +0800",
-     "summary": "Claude：隆重推出Explore，这是Claude中的一个新页面，用于查找人们分享的物品并创建自己的版本。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "Claude：隆重推出Explore，这是Claude中的一个新页面"
-    },
-    {
-     "title": "法兴银行美国研究主管拉贾帕：短端将大体锚定，长端可能上涨",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951566773.html",
-     "pubDate": "Thu, 10 Dec 2026 02:56:39 +0800",
-     "summary": "法兴 银行 美国研究主管拉贾帕：短端将大体锚定，长端可能上涨。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "法兴银行美国研究主管拉贾帕：短端将大体锚定，长端可能上涨"
-    },
-    {
-     "title": "法兴银行美国研究主管拉贾帕：利率将不得不在更长时间内维持在较高水平",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951566680.html",
-     "pubDate": "Thu, 10 Dec 2026 02:56:39 +0800",
-     "summary": "法兴 银行 美国研究主管拉贾帕：利率将不得不在更长时间内维持在较高水平。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "法兴银行美国研究主管拉贾帕：利率将不得不在更长时间内维持在较高水平"
-    },
-    {
-     "title": "城堡证券警告AI使用量激增未能带动支出增长，杰文斯悖论效应或在减弱",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951566523.html",
-     "pubDate": "Thu, 10 Dec 2026 02:56:11 +0800",
-     "summary": "城堡证券表示，随着 人工智能 (AI)服务价格大幅下跌，AI使用量的激增并未转化为更高的支出，这让AI技术研发企业的盈利能力受到质疑。 城堡证券宏观策略主管Frank Flight在与企业支出平台Ramp联合开展的一项研究中表示，以每词元(token)使用成本衡量，AI执行任务的价格自7月下旬以来下降了47%，而使用量激增89%。由于价格下降抵消了使用量增长，AI整体支出基本持平。 研究结果表明，所谓的“杰文斯悖论”(Jevons Paradox)可能正在失去动力。这一悖论认为，成本下降会刺激足够多的需求增长，从而推动整体支出增加。Flight表示，这一变化一直是“市场担忧的核心”。自去年De",
-     "source": "东方财富股票",
-     "zh": "城堡证券警告AI使用量激增未能带动支出增长，杰文斯悖论效应或在减弱"
-    },
-    {
-     "title": "法兴银行美国研究主管拉贾帕：更广泛的担忧在于通胀，通胀一直处于高位且具有粘性",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951566447.html",
-     "pubDate": "Thu, 10 Dec 2026 02:54:39 +0800",
-     "summary": "法兴 银行 美国研究主管拉贾帕：更广泛的担忧在于通胀，通胀一直处于高位且具有粘性。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "法兴银行美国研究主管拉贾帕：更广泛的担忧在于通胀，通胀一直处于高位且具有粘性"
-    },
-    {
-     "title": "摩根大通全球固收主管米歇尔：后续仍存在价格压力",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951566336.html",
-     "pubDate": "Thu, 10 Dec 2026 02:54:39 +0800",
-     "summary": "摩根大通 全球固收主管米歇尔：后续仍存在价格压力。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "摩根大通全球固收主管米歇尔：后续仍存在价格压力"
     },
     {
      "title": "Ciena Q4 likely strong on AI demand despite supply constraints",
@@ -2378,6 +2394,14 @@ window.INDUSTRY_DATA = {
      "zh": "Palo Alto CEO calls post-quantum cryptography shift a &apos;Y2K event&apos; as AI strains cyber teams"
     },
     {
+     "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+     "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 18:46:00 GMT",
+     "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t absorbed.",
+     "source": "MarketWatch",
+     "zh": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet"
+    },
+    {
      "title": "AI基建遇阻：美国参议员霍利拟提议禁止新建数据中心，为期一年",
      "link": "https://wallstreetcn.com/articles/3787726",
      "pubDate": "Thu, 10 Dec 2026 02:45:22 +0800",
@@ -2392,22 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Academy Sports and Outdoors is expected to face sales challenges with its key customers"
-    },
-    {
-     "title": "Oil-Dri Corporation of America climbs 8% alongside dividend declaration",
-     "link": "https://seekingalpha.com/news/4680907-oil-dri-corporation-of-america-climbs-8-alongside-dividend-declaration?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 13:44:34 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Oil-Dri Corporation of America climbs 8% alongside dividend declaration"
-    },
-    {
-     "title": "A sour reset: lululemon's new CEO faces daunting turnaround task",
-     "link": "https://seekingalpha.com/news/4680866-a-sour-reset-lululemons-new-ceo-faces-daunting-turnaround-task?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 13:42:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "A sour reset: lululemon's new CEO faces daunting turnaround task"
     },
     {
      "title": "美国众议院通过临时拨款法案 向避免政府停摆迈进一步",
@@ -2426,12 +2434,28 @@ window.INDUSTRY_DATA = {
      "zh": "AI交易正在脱离风控！前纽约联储主席达德利领衔工作组警告：金融市场面临羊群效应"
     },
     {
+     "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+     "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 18:30:00 GMT",
+     "summary": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+     "source": "MarketWatch",
+     "zh": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no."
+    },
+    {
      "title": "11月份CPI同比温和上涨 PPI涨幅有所回落",
      "link": "http://www.eeo.com.cn/2026/1210/1119548.shtml",
      "pubDate": "Thu, 10 Dec 2026 02:26:12 +0800",
      "summary": "12月9日，国家统计局发布数据显示，11月份，居民消费价格指数（CPI）环比由10月份持平转为下降0.2%；同比上涨0.6%，涨幅比10月份小幅回落0.1个百分点；扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与10月份相同。工业生产者出厂价格指数（PPI）环比由10月份上涨0.7%转为下降0.3%，同比上涨5.3%，涨幅比10月份回落0.4个百分点。 “11月份物价运行呈现出消费价格温和上涨、工业品价格高位回落的组合特征。”中国首席经济...",
      "source": "经济观察网",
      "zh": "11月份CPI同比温和上涨 PPI涨幅有所回落"
+    },
+    {
+     "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
+     "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 18:21:00 GMT",
+     "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
+     "source": "MarketWatch",
+     "zh": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027"
     },
     {
      "title": "美股三大指数震荡下跌 加密货币概念股走强 美光科技涨超9%",
@@ -2458,44 +2482,20 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia prioritized growth over governance. Now it&apos;s paying the price"
     },
     {
-     "title": "房地产宜着力下好三步“稳”棋",
-     "link": "http://www.eeo.com.cn/2026/1210/1119544.shtml",
-     "pubDate": "Thu, 10 Dec 2026 01:52:22 +0800",
-     "summary": "■王丽新 12月7日召开的中共中央政治局会议指出，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。两个“稳”字明确了房地产行业的发展主线，房地产行业相关各方落实上述部署，宜着力下好三步“稳”棋。 第一步棋是渐进式推进商品房现房销售制度，助力楼市稳健发展。 推动房地产发展新模式基础制度平稳落地的关键之一，是逐步落实现房销售制。今年8月28日，住房城乡建设部、自然资源部、国家金融...",
-     "source": "经济观察网",
-     "zh": "房地产宜着力下好三步“稳”棋"
-    },
-    {
-     "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
-     "link": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
-     "pubDate": "Wed, 09 Dec 2026 17:39:41 GMT",
-     "summary": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power",
+     "title": "Fed raises rates for second time in 2026 in bid to tame inflation",
+     "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+     "pubDate": "Wed, 09 Dec 2026 17:59:42 GMT",
+     "summary": "Decision defies Donald Trump’s calls for central bank to slash borrowing costs",
      "source": "Financial Times",
-     "zh": "Apollo chief warns Nvidia turmoil could undermine AI investment boom"
+     "zh": "Fed raises rates for second time in 2026 in bid to tame inflation"
     },
     {
-     "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-     "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
-     "pubDate": "Wed, 09 Dec 2026 17:22:45 GMT",
-     "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
-     "source": "CNBC",
-     "zh": "Southwest Airlines to build largest airport lounge in the U.S. in Denver"
-    },
-    {
-     "title": "美国参议员霍利将提议禁止新建人工智能数据中心 为期一年",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951543434.html",
-     "pubDate": "Thu, 10 Dec 2026 01:19:22 +0800",
-     "summary": "据报道，美国共和党参议员乔什·霍利拟提出一项法案，要求在全美范围内暂停AI 数据中心 建设一年。根据该法案，新建或升级现有AI 数据中心 必须满足五项条件：承担 公用事业 成本、向土地所有者提供补偿、举行公开论坛听取当地社区意见、公开披露所有财政激励措施，以及禁止签署保密协议。 相关报道 美国AI基建遭遇新阻力：共和党参议员拟推动数据中心停建一年 当地时间周三（12月9日）有消息称，美国国会共和党参议员乔希·霍利（Josh Hawley）准备提出一项新法案，拟在全美范围内暂停 人工智能 （AI） 数据中心 建设，为期一年。 随着美国科技巨头竞相扩大AI基础设施投资，数据中心建设引发的 电力 消",
-     "source": "东方财富资讯",
-     "zh": "美国参议员霍利将提议禁止新建人工智能数据中心 为期一年"
-    },
-    {
-     "title": "南财法治通 | 三千名消费者预付卡踩雷 充值余额如何追回？",
-     "link": "http://www.eeo.com.cn/2026/1210/1119540.shtml",
-     "pubDate": "Thu, 10 Dec 2026 01:13:11 +0800",
-     "summary": "12月2日最高法发布典型案例，佛山市顺德区人民法院审理八家混同关联企业合并破产和解案，六年分期清偿，明确预付卡消费者破产受偿规则。",
-     "source": "经济观察网",
-     "zh": "南财法治通 | 三千名消费者预付卡踩雷 充值余额如何追回？"
+     "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
+     "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 17:59:00 GMT",
+     "summary": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn’t appear to be cooling, according to a key executive.",
+     "source": "MarketWatch",
+     "zh": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down"
     }
    ]
   },

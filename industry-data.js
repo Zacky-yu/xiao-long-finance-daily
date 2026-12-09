@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/10 06:12:31",
+ "generated_at": "2026/12/10 06:32:16",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,22 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Former product chief at X launches trust infrastructure startup called Foil",
+     "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+     "pubDate": "Wed, 09 Dec 2026 22:26:39 +0000",
+     "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+     "source": "TechCrunch AI",
+     "zh": "Former product chief at X launches trust infrastructure startup called Foil"
+    },
+    {
+     "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+     "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+     "pubDate": "Wed, 09 Dec 2026 22:19:32 +0000",
+     "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+     "source": "TechCrunch AI",
+     "zh": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
+    },
     {
      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
@@ -50,28 +66,12 @@ window.INDUSTRY_DATA = {
      "zh": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
     },
     {
-     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-     "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-     "pubDate": "Wed, 09 Dec 2026 19:00:00 +0000",
-     "summary": "Anthropic is also releasing a curated page of public artifacts.",
-     "source": "TechCrunch AI",
-     "zh": "Claude’s new explore page will let you find artifacts created by your colleagues"
-    },
-    {
      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
      "pubDate": "Wed, 09 Dec 2026 18:00:00 GMT",
      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
      "source": "OpenAI",
      "zh": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
-    },
-    {
-     "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-     "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-     "pubDate": "Wed, 09 Dec 2026 17:50:19 +0000",
-     "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-     "source": "TechCrunch AI",
-     "zh": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
     },
     {
      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -1245,7 +1245,7 @@ window.INDUSTRY_DATA = {
      "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
      "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
      "pubDate": "Wed, 09 Dec 2026 11:24:00 -0500",
-     "summary": "The company is trimming about a fifth of its clinical research, won&rsquo;t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
+     "summary": "The company is trimming about a fifth of its clinical research, won&rsquo;t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
      "source": "BioPharma Dive",
      "zh": "Sanofi cuts down drug pipeline in an ‘R&D reset’"
     },
@@ -1762,12 +1762,36 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "10-Q: Nvidia discloses SEC, DOJ, Commerce, and state probes into matters including Megaspeed, export controls, Jensen Huang&apos;s relationships, and board decisions (Kif Leswing/CNBC)",
+     "link": "https://www.techmeme.com/261209/p48#a261209p48",
+     "pubDate": "Wed, 09 Dec 2026 17:27:33 -0500",
+     "summary": "Kif Leswing / CNBC : 10-Q: Nvidia discloses SEC, DOJ, Commerce, and state probes into matters including Megaspeed, export controls, Jensen Huang's relationships, and board decisions &nbsp; &mdash;&nbsp; Nvidia on Wednesday filed its highly-anticipated Form 10-Q report with the Securities and Exchang",
+     "source": "Techmeme",
+     "zh": "10-Q: Nvidia discloses SEC, DOJ, Commerce, and state probes into matters including Megaspeed, export controls, Jensen Huang&apos;s relationships, and board decisions (Kif Leswing/CNBC)"
+    },
+    {
+     "title": "Microsoft finally addresses years of complaints about Windows Search",
+     "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+     "pubDate": "Wed, 09 Dec 2026 22:18:23 +0000",
+     "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+     "source": "Ars Technica",
+     "zh": "Microsoft finally addresses years of complaints about Windows Search"
+    },
+    {
      "title": "Nvidia files its 10-Q before the SEC&apos;s final deadline, days after saying it would miss the initial one and citing \"material weaknesses\" in reporting safeguards (Nicola M White/Bloomberg)",
      "link": "https://www.techmeme.com/261209/p47#a261209p47",
      "pubDate": "Wed, 09 Dec 2026 17:02:58 -0500",
      "summary": "Nicola M White / Bloomberg : Nvidia files its 10-Q before the SEC's final deadline, days after saying it would miss the initial one and citing &ldquo;material weaknesses&rdquo; in reporting safeguards &nbsp; &mdash;&nbsp; Nvidia Corp. filed its mandatory quarterly financial statement with the US Sec",
      "source": "Techmeme",
      "zh": "Nvidia files its 10-Q before the SEC&apos;s final deadline, days after saying it would miss the initial one and citing \"material weaknesses\" in reporting safeguards (Nicola M White/Bloomberg)"
+    },
+    {
+     "title": "Last Boring Slide",
+     "link": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+     "pubDate": "Wed, 09 Dec 2026 22:02:28 +0000",
+     "summary": "Article URL: https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah Comments URL: https://news.ycombinator.com/item?id=50829626 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Last Boring Slide"
     },
     {
      "title": "‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else",
@@ -1784,6 +1808,14 @@ window.INDUSTRY_DATA = {
      "summary": "Congressional investigators want to know if the Commerce Department gave Nvidia sensitive information.",
      "source": "WIRED",
      "zh": "Howard Lutnick Is About to Sit in the Hot Seat"
+    },
+    {
+     "title": "Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)",
+     "link": "https://github.com/RemergentSky/ergotamine",
+     "pubDate": "Wed, 09 Dec 2026 21:55:39 +0000",
+     "summary": "Article URL: https://github.com/RemergentSky/ergotamine Comments URL: https://news.ycombinator.com/item?id=50829535 Points: 6 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)"
     },
     {
      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
@@ -1813,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
      "link": "https://olo-desktop.com/",
      "pubDate": "Wed, 09 Dec 2026 21:29:44 +0000",
-     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 19 # Comments: 3",
+     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 42 # Comments: 16",
      "source": "Hacker News",
      "zh": "Olo – A whole desktop for Linux, in the spirit of BeOS"
     },
@@ -1845,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "After Oakland installed classroom air purifiers, kids missed less school",
      "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
      "pubDate": "Wed, 09 Dec 2026 21:16:45 +0000",
-     "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 34 # Comments: 7",
      "source": "Hacker News",
      "zh": "After Oakland installed classroom air purifiers, kids missed less school"
     },
@@ -1861,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
      "pubDate": "Wed, 09 Dec 2026 21:12:15 +0000",
-     "summary": "Article URL: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/ Comments URL: https://news.ycombinator.com/item?id=50828924 Points: 34 # Comments: 7",
+     "summary": "Article URL: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/ Comments URL: https://news.ycombinator.com/item?id=50828924 Points: 50 # Comments: 9",
      "source": "Hacker News",
      "zh": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn"
     },
@@ -1877,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
      "pubDate": "Wed, 09 Dec 2026 21:04:49 +0000",
-     "summary": "Article URL: https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds Comments URL: https://news.ycombinator.com/item?id=50828826 Points: 55 # Comments: 32",
+     "summary": "Article URL: https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds Comments URL: https://news.ycombinator.com/item?id=50828826 Points: 65 # Comments: 40",
      "source": "Hacker News",
      "zh": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds"
     },
@@ -1888,14 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
      "source": "WIRED",
      "zh": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use"
-    },
-    {
-     "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
-     "link": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
-     "pubDate": "Wed, 09 Dec 2026 20:56:23 +0000",
-     "summary": "Article URL: https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l Comments URL: https://news.ycombinator.com/item?id=50828710 Points: 48 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting"
     },
     {
      "title": "Sources: at a December 2 briefing, Anthropic said cracking ECC would cost hundreds of millions to billions and China was likely close to finding ECC weaknesses (New York Times)",
@@ -1922,22 +1946,6 @@ window.INDUSTRY_DATA = {
      "zh": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations"
     },
     {
-     "title": "You might be able to get an iPhone Duo for the holidays after all",
-     "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
-     "pubDate": "Wed, 09 Dec 2026 20:21:26 +0000",
-     "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
-     "source": "TechCrunch",
-     "zh": "You might be able to get an iPhone Duo for the holidays after all"
-    },
-    {
-     "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-     "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-     "pubDate": "Wed, 09 Dec 2026 19:50:20 +0000",
-     "summary": "Has the sleeping giant of the US space industry finally awoken?",
-     "source": "Ars Technica",
-     "zh": "The catastrophic New Glenn failure appears to have transformed Blue Origin"
-    },
-    {
      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
      "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
      "pubDate": "Wed, 09 Dec 2026 19:45:00 +0000",
@@ -1952,14 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "Benoit Berthelot / Bloomberg : Tencent will invest &euro;448M in Ubisoft, mostly in Vantage Studios at a &euro;3.8B pre-money valuation, as Ubisoft must repay &euro;675M to its creditors in November 2027 &nbsp; &mdash;&nbsp; Chinese gaming firm Tencent Holdings Ltd. will invest &euro;448 million ($4",
      "source": "Techmeme",
      "zh": "Tencent will invest €448M in Ubisoft, mostly in Vantage Studios at a €3.8B pre-money valuation, as Ubisoft must repay €675M to its creditors in November 2027 (Benoit Berthelot/Bloomberg)"
-    },
-    {
-     "title": "The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access (Upmanyu Trivedi/Bloomberg)",
-     "link": "https://www.techmeme.com/261209/p42#a261209p42",
-     "pubDate": "Wed, 09 Dec 2026 14:15:06 -0500",
-     "summary": "Upmanyu Trivedi / Bloomberg : The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access &nbsp; &mdash;&nbsp; Meta Platforms Inc. is being investigated for allegedly abusing of its dominant position ",
-     "source": "Techmeme",
-     "zh": "The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access (Upmanyu Trivedi/Bloomberg)"
     },
     {
      "title": "Creative coding from algoraves to quantum computing",
@@ -2009,6 +2009,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "GrapheneOS releases experimental builds for all four Pixel 11 models",
+     "link": "https://www.androidauthority.com/grapheneos-experimental-builds-pixel-11-3744837/",
+     "pubDate": "Wed, 09 Dec 2026 22:07:31 +0000",
+     "summary": "It wasn't long ago that the developers were considering skipping this generation altogether.",
+     "source": "Android Authority",
+     "zh": "GrapheneOS releases experimental builds for all four Pixel 11 models"
+    },
+    {
+     "title": "Spotify brings unlimited audiobook listening to its Audiobooks+ subscribers",
+     "link": "https://www.gsmarena.com/spotify_brings_unlimited_audiobook_listening_to_its_audiobooks_subscribers-news-75838.php",
+     "pubDate": "Wed, 09 Dec 2026 23:07:02 +0100",
+     "summary": "Spotify announced in October that it would expand its audiobooks to more than 180 markets by the end of 2026, but listening time has always been capped. Eligible Premium subscribers get 15 hours of audiobook listening per month, and the Audiobooks+ add-on, which costs $11.99 per month in the US, add",
+     "source": "GSMArena",
+     "zh": "Spotify brings unlimited audiobook listening to its Audiobooks+ subscribers"
+    },
     {
      "title": "WhatsApp is working on letting users schedule status updates up to 27 days in advance",
      "link": "https://www.androidauthority.com/whatsapp-status-scheduling-3744816/",
@@ -2162,14 +2178,6 @@ window.INDUSTRY_DATA = {
      "zh": "Flighty Passport recaps your year of travel and compares it with others"
     },
     {
-     "title": "Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet",
-     "link": "https://www.androidauthority.com/samsung-p7-wanderer-ssd-3744746/",
-     "pubDate": "Wed, 09 Dec 2026 19:26:04 +0000",
-     "summary": "Samsung solves mobile filmmakers’ storage headaches with the magnetic P7 Wanderer.",
-     "source": "Android Authority",
-     "zh": "Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet"
-    },
-    {
      "title": "New Google Home Speaker and Nest Wifi Pro firmware updates rolling out",
      "link": "https://9to5google.com/2026/12/09/nest-wifi-pro-firmware-update-dec-26/",
      "pubDate": "Wed, 09 Dec 2026 19:18:23 +0000",
@@ -2240,14 +2248,6 @@ window.INDUSTRY_DATA = {
      "summary": "Details about the successor to the Infinix Note 60 Pro first surfaced online in October, when the alleged Note 70 Pro appeared on the EEC database and Geekbench. Now, a new leak has given us our first look at the upcoming phone through a set of purported renders. The leaked renders show the front an",
      "source": "GSMArena",
      "zh": "Here's your first look at the upcoming Infinix Note 70 Pro"
-    },
-    {
-     "title": "Global personal audio device market falls in Q3 2026, but headphones surge",
-     "link": "https://www.gsmarena.com/global_personal_audio_device_market_falls_in_q3_2026_yearoveryear_but_demand_for_headphones_surges-news-75835.php",
-     "pubDate": "Wed, 09 Dec 2026 16:26:02 +0100",
-     "summary": "According to the latest market data from Omdia, the global market for personal audio devices has shrunk 3.5% year-over-year in Q3 2026, but not all segments are performing poorly. In fact, the entry-level truly wireless stereo (TWS) earbuds are offsetting the strong growth in other segments. For ins",
-     "source": "GSMArena",
-     "zh": "Global personal audio device market falls in Q3 2026, but headphones surge"
     }
    ]
   },
@@ -2258,28 +2258,132 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+     "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+     "pubDate": "Wed, 09 Dec 2026 22:27:03 GMT",
+     "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+     "source": "CNBC",
+     "zh": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
+    },
+    {
+     "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+     "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 22:27:00 GMT",
+     "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+     "source": "MarketWatch",
+     "zh": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation."
+    },
+    {
+     "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+     "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 22:27:00 GMT",
+     "summary": "Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?",
+     "source": "MarketWatch",
+     "zh": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?"
+    },
+    {
+     "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
+     "link": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 22:27:00 GMT",
+     "summary": "Historically, more than 100% of the S&P 500’s return has been produced overnight",
+     "source": "MarketWatch",
+     "zh": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy"
+    },
+    {
+     "title": "Affinor Growers completes first tranche of unit financing",
+     "link": "https://seekingalpha.com/news/4681014-affinor-growers-completes-first-tranche-of-unit-financing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:26:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Affinor Growers completes first tranche of unit financing"
+    },
+    {
+     "title": "Pulse names Elmien Wingert as CFO",
+     "link": "https://seekingalpha.com/news/4681017-pulse-names-elmien-wingert-as-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:25:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Pulse names Elmien Wingert as CFO"
+    },
+    {
+     "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
      "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-     "pubDate": "Wed, 09 Dec 2026 22:07:57 GMT",
+     "pubDate": "Wed, 09 Dec 2026 22:25:19 GMT",
      "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
      "source": "CNBC",
-     "zh": "Nvidia files delayed 10-Q report after missing last week’s deadline"
+     "zh": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others"
     },
     {
-     "title": "Pinnacle Food Group Limited GAAP EPS of -$0.12, revenue of $1.22M",
-     "link": "https://seekingalpha.com/news/4681015-pinnacle-food-group-limited-gaap-eps-of-0_12-revenue-of-1_22m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:58:51 -0500",
+     "title": "Trump says Fed has inflation 'yips,' wants to 'kill' economy",
+     "link": "https://seekingalpha.com/news/4681021-trump-says-fed-has-inflation-yips-wants-to-kill-economy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:25:17 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Pinnacle Food Group Limited GAAP EPS of -$0.12, revenue of $1.22M"
+     "zh": "Trump says Fed has inflation 'yips,' wants to 'kill' economy"
     },
     {
-     "title": "Cohu expands thermal portfolio by acquiring Oasis Materials",
-     "link": "https://seekingalpha.com/news/4681008-cohu-expands-thermal-portfolio-by-acquiring-oasis-materials?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:57:03 -0500",
+     "title": "Colgate-Palmolive declares $0.53 dividend",
+     "link": "https://seekingalpha.com/news/4681025-colgate-palmolive-declares-0_53-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:24:41 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Cohu expands thermal portfolio by acquiring Oasis Materials"
+     "zh": "Colgate-Palmolive declares $0.53 dividend"
+    },
+    {
+     "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+     "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 22:24:00 GMT",
+     "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+     "source": "MarketWatch",
+     "zh": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q"
+    },
+    {
+     "title": "West Fraser Timber declares $0.32 dividend",
+     "link": "https://seekingalpha.com/news/4681024-west-fraser-timber-declares-0_32-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:23:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "West Fraser Timber declares $0.32 dividend"
+    },
+    {
+     "title": "SIR Royalty Income Fund declares CAD 0.105 dividend",
+     "link": "https://seekingalpha.com/news/4681023-sir-royalty-income-fund-declares-cad-0_105-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 17:22:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SIR Royalty Income Fund declares CAD 0.105 dividend"
+    },
+    {
+     "title": "沃什：通胀过高但并未恶化，美联储未落后于曲线，金融条件难言紧缩（附全文）",
+     "link": "https://wallstreetcn.com/articles/3787734",
+     "pubDate": "Thu, 10 Dec 2026 06:21:17 +0800",
+     "summary": "美联储12月利率决议全票通过加息25个基点至4.25%，美联储主席沃什重申抗击通胀的底线，并强硬捍卫货币政策独立性，明确表示当前美国经济依然强劲且整体金融条件难言紧缩。 此次加息是沃什接任主席以来的第二次收紧动作，此前市场已对此充分定价。最新发布的点阵图中位数显示，明年底联邦基金利率预期达到4.6%，外界据此解读2027年美联储可能还有两次加息空间。 12月9日，美联储主席沃什在随后新闻发布会上表示， 美国经济增长势头依然强劲，但通胀仍处于过高水平。 沃什表示，第四季度美国经济增长看起来相当强劲，企业固定资产投资正以惊人的速度扩张，科技行业仍是经济增长的最大推动力。 就业方面，沃什认为，最新就",
+     "source": "华尔街见闻",
+     "zh": "沃什：通胀过高但并未恶化，美联储未落后于曲线，金融条件难言紧缩（附全文）"
+    },
+    {
+     "title": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference",
+     "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+     "pubDate": "Wed, 09 Dec 2026 22:10:57 GMT",
+     "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+     "source": "CNBC",
+     "zh": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference"
+    },
+    {
+     "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+     "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 22:10:00 GMT",
+     "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
+     "source": "MarketWatch",
+     "zh": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes"
+    },
+    {
+     "title": "Congressional stock trading bans with GOP support up for House votes",
+     "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+     "pubDate": "Wed, 09 Dec 2026 22:04:49 GMT",
+     "summary": "Congressional Republicans are racing to pass legislation to curb members of Congress and other government officials from profiting off the stock market.",
+     "source": "CNBC",
+     "zh": "Congressional stock trading bans with GOP support up for House votes"
     },
     {
      "title": "巴西央行：将密切关注事态发展，以保持货币政策足够紧缩，确保通胀向目标水平收敛",
@@ -2338,52 +2442,12 @@ window.INDUSTRY_DATA = {
      "zh": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom"
     },
     {
-     "title": "LSL Pharma Group launches private placement worth about $6M",
-     "link": "https://seekingalpha.com/news/4680987-lsl-pharma-group-launches-private-placement-worth-about-6m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:51:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "LSL Pharma Group launches private placement worth about $6M"
-    },
-    {
-     "title": "U-Haul Holding declares $0.05 dividend",
-     "link": "https://seekingalpha.com/news/4681013-u-haul-holding-declares-0_05-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:51:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "U-Haul Holding declares $0.05 dividend"
-    },
-    {
-     "title": "BAB raises dividend by 100% to  $0.02/share & special cash distribution of $0.02/share",
-     "link": "https://seekingalpha.com/news/4681012-bab-raises-dividend-by-100-to-002share-special-cash-distribution-of-002share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:49:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BAB raises dividend by 100% to  $0.02/share & special cash distribution of $0.02/share"
-    },
-    {
-     "title": "Hawaiian Electric offered $3B federal loan for grid upgrades",
-     "link": "https://seekingalpha.com/news/4681011-hawaiian-electric-offered-3b-federal-loan-for-grid-upgrades?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:49:36 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hawaiian Electric offered $3B federal loan for grid upgrades"
-    },
-    {
      "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
      "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
      "pubDate": "Wed, 09 Dec 2026 21:48:49 GMT",
      "summary": "Central bank increases borrowing costs for second time in 2026 despite president’s demands for deep cuts",
      "source": "Financial Times",
      "zh": "Fed defies Trump with interest rate rise and ‘hawkish’ projections"
-    },
-    {
-     "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-     "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 21:48:00 GMT",
-     "summary": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
-     "source": "MarketWatch",
-     "zh": "Broadcom’s stock rises as the chip maker expects revenue to double"
     },
     {
      "title": "Nvidia files quarterly financials after missing first deadline",
@@ -2397,25 +2461,9 @@ window.INDUSTRY_DATA = {
      "title": "英伟达文件披露黄仁勋曾辞去CEO职务后重新获任 薪酬降至每年1美元",
      "link": "https://stock.eastmoney.com/news/11228,202612103951611073.html",
      "pubDate": "Thu, 10 Dec 2026 05:43:13 +0800",
-     "summary": "英伟达 提交美国证券交易委员会（SEC）的文件显示，黄仁勋于2026年11月11日辞去公司总裁兼首席执行官职务，随后重新获任。在截至2028财年的期间，其年度基本薪酬将降至1美元，且不会获得现金激励或新的股权奖励。文件还显示，黄仁勋放弃了价值1.89亿美元的未归属股权奖励。此外， 英伟达 每位高管将获得价值1500万美元的限制性股票单位（RSU）留任奖励。科莱特·克雷斯（Colette M. Kress）因担任临时CEO，将获得25万美元现金津贴及价值2000万美元的RSU奖励。 英伟达 美股盘后涨超2%，此前一度跌超5%。 （文章来源：财联社）",
+     "summary": "英伟达 提交美国证券交易委员会（SEC）的文件显示，黄仁勋于2026年11月11日辞去公司总裁兼首席执行官职务，随后重新获任。在截至2028财年的期间，其年度基本薪酬将降至1美元，且不会获得现金激励或新的股权奖励。文件还显示，黄仁勋放弃了价值1.89亿美元的未归属股权奖励。此外， 英伟达 每位高管将获得价值1500万美元的限制性股票单位（RSU）留任奖励。科莱特·克雷斯（Colette M. Kress）因担任临时CEO，将获得25万美元现金津贴及价值2000万美元的RSU奖励。 英伟达 美股盘后涨超2%，此前一度跌超3%。 （文章来源：财联社）",
      "source": "东方财富资讯",
      "zh": "英伟达文件披露黄仁勋曾辞去CEO职务后重新获任 薪酬降至每年1美元"
-    },
-    {
-     "title": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference",
-     "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-     "pubDate": "Wed, 09 Dec 2026 21:42:42 GMT",
-     "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-     "source": "CNBC",
-     "zh": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference"
-    },
-    {
-     "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
-     "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 21:41:00 GMT",
-     "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
-     "source": "MarketWatch",
-     "zh": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle"
     },
     {
      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
@@ -2434,36 +2482,12 @@ window.INDUSTRY_DATA = {
      "zh": "The closely watched CPI inflation report will be released Thursday. Here&apos;s what to expect"
     },
     {
-     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-     "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-     "pubDate": "Wed, 09 Dec 2026 21:38:39 GMT",
-     "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-     "source": "CNBC",
-     "zh": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
-    },
-    {
-     "title": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
-     "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 21:36:00 GMT",
-     "summary": "The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
-     "source": "MarketWatch",
-     "zh": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff"
-    },
-    {
      "title": "英伟达已向美国证券交易委员会提交10-Q季度报告",
      "link": "https://finance.eastmoney.com/news/1345,202612103951609423.html",
      "pubDate": "Thu, 10 Dec 2026 05:33:45 +0800",
-     "summary": "英伟达 已向美国证券交易委员会提交10-Q季度报告。 英伟达 首席执行官黄仁勋的年薪将降至1美元，该安排持续至2028财年。 英伟达 ：黄仁勋因辞职放弃约1.89亿美元未归属股权。 英伟达首席财务官科莱特·克雷斯将因担任临时首席执行官获得2000万美元限制性股票单位奖励。 英伟达首席财务官科莱特·克雷斯在担任临时职务期间将获得25万美元现金津贴。 英伟达在2028财年高管薪酬方案流程中不会授予股权奖励。 （文章来源：新浪财经）",
+     "summary": "北京时间周四清晨， 英伟达 赶在延期提交财报的最后时刻补上了10-Q季度报告。公司也在另一份公告中宣布，重新回归公司的CEO黄仁勋年薪降至1美元，同时丧失价值上亿美元的期权。 受相关消息反复摇摆影响， 英伟达 股价盘后巨震，截至发稿已经转涨。 对于资本市场最关心的问题，公司表示， 已发现的财务报告内控重大缺陷未导致本季度或此前公布的合并财务报表出现错报。 公司同时披露披露，董事会在决定黄仁勋复职前，曾通过外部法律顾问获得白宫高级工作人员的保证。据 英伟达 转述， 美方当时没有证据表明黄仁勋违反了任何法律，对其恢复原职也没有国家安全方面的顾虑。 经过多轮会谈，董事会认定， 黄仁勋此前在披露个人关",
      "source": "东方财富资讯",
      "zh": "英伟达已向美国证券交易委员会提交10-Q季度报告"
-    },
-    {
-     "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-     "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 21:23:00 GMT",
-     "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-     "source": "MarketWatch",
-     "zh": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year"
     },
     {
      "title": "全球市场：美股三大指数近乎平收 半导体、光通信板块走强 美光科技涨超11%",
@@ -2472,30 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "美股市场： 美股三大指数12月09日收盘涨跌不一。截至收盘，道琼斯工业平均指数比前一交易日下跌3.63点，收于50735.17点，跌幅为0.01%； 标准普尔 500种股票指数上涨0.99点，收于7258.07点，涨幅为0.01%； 纳斯达克 综合 指数上涨37.28点，收于24063.38点，涨幅为0.16%。 大型科技股涨跌不一， 英伟达 涨2.28%， SpaceX 涨2.11%， Anthropic 涨1.43%， 苹果 跌0.50%， 谷歌-A 跌0.71%， 亚马逊 跌0.72%，Meta跌1.43%， 微软 跌3.98%， 特斯拉 跌4.30%。其中， 微软 创6月份以来最差单日",
      "source": "东方财富资讯",
      "zh": "全球市场：美股三大指数近乎平收 半导体、光通信板块走强 美光科技涨超11%"
-    },
-    {
-     "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-     "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 21:06:00 GMT",
-     "summary": "Petco’s stock is sinking after the company acknowledged that animal owners “skipped nonessential tests” and “stretched the time between visits” to the vet.",
-     "source": "MarketWatch",
-     "zh": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says"
-    },
-    {
-     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-     "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-     "pubDate": "Wed, 09 Dec 2026 20:57:44 GMT",
-     "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-     "source": "CNBC",
-     "zh": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead"
-    },
-    {
-     "title": "美联储如期加息，美债收益率与美股双双下跌，美元指数走弱，黄金走强",
-     "link": "https://wallstreetcn.com/articles/3787729",
-     "pubDate": "Thu, 10 Dec 2026 04:54:16 +0800",
-     "summary": "华尔街见闻提及 ，美东时间12月9日周三，美联储公布加息25个基点，将联邦基金利率的目标区间从3.75%至4.00%提高到4.00%至4.25%。这意味着美联储在10月货币政策会议暂停行动后重启利率调整，是联储三个月内第二次、也是今年内第二次加息。 本次加息完全符合市场预期。到本周二收盘，芝商所（CME）工具显示，联邦基金利率期货市场预计，本周有95%的概率加息25个基点，另有5%的概率加息50个基点。 但有“新美联储通讯社”之称的记者Nick Timiraos评论称，本次点阵图呈现的美联储政策立场比市场预期的更偏鹰派，因为大多数联储官员预计2027年还将有两次或三次加息。 决议公布后，两年期",
-     "source": "华尔街见闻",
-     "zh": "美联储如期加息，美债收益率与美股双双下跌，美元指数走弱，黄金走强"
     }
    ]
   },

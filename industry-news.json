@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/10 05:32:20",
+ "generated_at": "2026/12/10 05:52:19",
  "recent_days": 7,
  "industries": [
   {
@@ -9,8 +9,16 @@
    "total": 16,
    "items": [
     {
+     "title": "Nvidia has reduced Jensen Huang’s salary to $1",
+     "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "pubDate": "Wed, 09 Dec 2026 21:48:56 +0000",
+     "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+     "source": "TechCrunch AI",
+     "zh": "Nvidia has reduced Jensen Huang’s salary to $1"
+    },
+    {
      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-     "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+     "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
      "pubDate": "Wed, 09 Dec 2026 21:17:22 +0000",
      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
      "source": "TechCrunch AI",
@@ -63,14 +71,6 @@
      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
      "source": "TechCrunch AI",
      "zh": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
-    },
-    {
-     "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-     "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-     "pubDate": "Wed, 09 Dec 2026 17:47:47 +0000",
-     "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-     "source": "TechCrunch AI",
-     "zh": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US"
     },
     {
      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -1105,6 +1105,14 @@
    "total": 7,
    "items": [
     {
+     "title": "Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury",
+     "link": "https://www.genengnews.com/topics/translational-medicine/ion-cloud-nanostructures-give-neurons-a-boost-support-functional-recovery-in-mice-with-spinal-cord-injury/",
+     "pubDate": "Wed, 09 Dec 2026 21:35:20 +0000",
+     "summary": "Researchers developed a nanostructured biomaterial, surrounded by a dense ion cloud, that in lab experiments helped support neuronal growth and electrical activity, sustained neuronal firing in slices of rat brain kept alive in culture, increased neuron survival, and improved functional recovery in ",
+     "source": "GEN",
+     "zh": "Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury"
+    },
+    {
      "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
      "link": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
      "pubDate": "Wed, 09 Dec 2026 19:49:21 +0000",
@@ -1225,14 +1233,6 @@
      "zh": "Exosome-Based Therapy Pioneer Quests for High Quality"
     },
     {
-     "title": "Function-First Cytotoxicity Screening Cuts Antibody ID Time",
-     "link": "https://www.genengnews.com/topics/bioprocessing/function-first-cytotoxicity-screening-cuts-antibody-id-time/",
-     "pubDate": "Wed, 09 Dec 2026 17:00:09 +0000",
-     "summary": "By bypassing the conventional binding-based preselection process, the researchers reduced the time required for antibody screening from approximately five weeks to two weeks, while allowing more candidates to be evaluated directly for cytotoxic activity. The post Function-First Cytotoxicity Screenin",
-     "source": "GEN",
-     "zh": "Function-First Cytotoxicity Screening Cuts Antibody ID Time"
-    },
-    {
      "title": "Exclusive: Siddhartha Mukherjee steps down as Manas CEO",
      "link": "https://endpoints.news/exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo/",
      "pubDate": "Wed, 09 Dec 2026 16:44:05 +0000",
@@ -1329,12 +1329,44 @@
      "zh": "NASA taps Italian Space Agency to build Moon Base habitat module"
     },
     {
+     "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+     "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+     "pubDate": "Wed, 09 Dec 2026 19:47:42 +0000",
+     "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. Th",
+     "source": "NASA",
+     "zh": "NASA Invites Media to Artemis III Short Stack Tanking Test"
+    },
+    {
+     "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+     "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+     "pubDate": "Wed, 09 Dec 2026 19:46:11 +0000",
+     "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of a",
+     "source": "NASA",
+     "zh": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair"
+    },
+    {
+     "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+     "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+     "pubDate": "Wed, 09 Dec 2026 19:26:45 +0000",
+     "summary": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building",
+     "source": "NASA",
+     "zh": "Texas A&M University Opens Space Institute Near NASA Johnson"
+    },
+    {
      "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
      "pubDate": "Wed, 09 Dec 2026 19:00:00 +0000",
      "summary": "SpaceX is sending a Super Heavy booster to Florida ahead of Starship's first launch from the Sunshine State, which is targeted for January 2027.",
      "source": "Space.com",
      "zh": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)"
+    },
+    {
+     "title": "A Colorful View from the International Space Station",
+     "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+     "pubDate": "Wed, 09 Dec 2026 18:50:48 +0000",
+     "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NAS",
+     "source": "NASA",
+     "zh": "A Colorful View from the International Space Station"
     },
     {
      "title": "'Magic: The Gathering' and 'Star Wars' will unite for an epic trading card crossover in 2027 (video)",
@@ -1345,12 +1377,28 @@
      "zh": "'Magic: The Gathering' and 'Star Wars' will unite for an epic trading card crossover in 2027 (video)"
     },
     {
+     "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+     "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+     "pubDate": "Wed, 09 Dec 2026 18:14:54 +0000",
+     "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment o",
+     "source": "NASA",
+     "zh": "NASA Missions Benefit US Economy with Jobs, New Technologies"
+    },
+    {
      "title": "Finding the gaps in space situational awareness",
      "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
      "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews .",
      "source": "SpaceNews",
      "zh": "Finding the gaps in space situational awareness"
+    },
+    {
+     "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+     "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+     "pubDate": "Wed, 09 Dec 2026 17:33:54 +0000",
+     "summary": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using ",
+     "source": "NASA",
+     "zh": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon"
     },
     {
      "title": "Watch live: BepiColombo's 2 orbiters to separate at Mercury today",
@@ -1495,54 +1543,6 @@
      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
-    },
-    {
-     "title": "Ship 43 static fires as Booster 24 heads to Port",
-     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
-     "summary": "Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16… The post Ship 43 static fires as Booster 24 heads to Port appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ship 43 static fires as Booster 24 heads to Port"
-    },
-    {
-     "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-     "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-     "pubDate": "Fri, 04 Dec 2026 01:38:38 +0000",
-     "summary": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
-     "source": "Spaceflight Now",
-     "zh": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral"
-    },
-    {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
-    },
-    {
-     "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-     "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-     "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
-     "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeare",
-     "source": "SpaceNews",
-     "zh": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware"
-    },
-    {
-     "title": "The threats to space and the space industry in 2027",
-     "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-     "pubDate": "Thu, 03 Dec 2026 16:44:38 +0000",
-     "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the space industry in 2027 appeared first on SpaceNews .",
-     "source": "SpaceNews",
-     "zh": "The threats to space and the space industry in 2027"
-    },
-    {
-     "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-     "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
-     "pubDate": "Thu, 03 Dec 2026 02:00:00 +0000",
-     "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy app",
-     "source": "SpaceNews",
-     "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
     }
    ]
   },
@@ -1761,6 +1761,30 @@
    "total": 18,
    "items": [
     {
+     "title": "Broadcom reports Q4 revenue up 97% YoY to $35.4B, vs. $34.9B est., AI chip revenue up 245% to $22.3B, vs. $21.3B est., and forecasts Q1 revenue above estimates (Ari Levy/CNBC)",
+     "link": "https://www.techmeme.com/261209/p46#a261209p46",
+     "pubDate": "Wed, 09 Dec 2026 16:45:01 -0500",
+     "summary": "Ari Levy / CNBC : Broadcom reports Q4 revenue up 97% YoY to $35.4B, vs. $34.9B est., AI chip revenue up 245% to $22.3B, vs. $21.3B est., and forecasts Q1 revenue above estimates &nbsp; &mdash;&nbsp; Broadcom reported better-than-expected fiscal fourth-quarter results on Wednesday and issued a foreca",
+     "source": "Techmeme",
+     "zh": "Broadcom reports Q4 revenue up 97% YoY to $35.4B, vs. $34.9B est., AI chip revenue up 245% to $22.3B, vs. $21.3B est., and forecasts Q1 revenue above estimates (Ari Levy/CNBC)"
+    },
+    {
+     "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+     "link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+     "pubDate": "Wed, 09 Dec 2026 21:43:58 +0000",
+     "summary": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+     "source": "TechCrunch",
+     "zh": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman"
+    },
+    {
+     "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+     "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+     "pubDate": "Wed, 09 Dec 2026 21:29:30 +0000",
+     "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
+     "source": "Ars Technica",
+     "zh": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar"
+    },
+    {
      "title": "博通 2026 财年全年归母净利润 454.66 亿美元，同比增长 97%",
      "link": "https://www.ithome.com/1/039/576.htm",
      "pubDate": "Wed, 09 Dec 2026 21:21:09 GMT",
@@ -1793,12 +1817,28 @@
      "zh": "Adobe 2026 财年全年归母净利润 72.93 亿美元，同比增长 2.29%"
     },
     {
-     "title": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
+     "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+     "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+     "pubDate": "Wed, 09 Dec 2026 21:04:49 +0000",
+     "summary": "Article URL: https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds Comments URL: https://news.ycombinator.com/item?id=50828826 Points: 39 # Comments: 23",
+     "source": "Hacker News",
+     "zh": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds"
+    },
+    {
+     "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
      "pubDate": "Wed, 09 Dec 2026 21:00:00 +0000",
      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
      "source": "WIRED",
-     "zh": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use"
+     "zh": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use"
+    },
+    {
+     "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+     "link": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+     "pubDate": "Wed, 09 Dec 2026 20:56:23 +0000",
+     "summary": "Article URL: https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l Comments URL: https://news.ycombinator.com/item?id=50828710 Points: 35 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting"
     },
     {
      "title": "Sources: at a December 2 briefing, Anthropic said cracking ECC would cost hundreds of millions to billions and China was likely close to finding ECC weaknesses (New York Times)",
@@ -1820,7 +1860,7 @@
      "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
      "pubDate": "Wed, 09 Dec 2026 20:34:25 +0000",
-     "summary": "Article URL: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/ Comments URL: https://news.ycombinator.com/item?id=50828392 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/ Comments URL: https://news.ycombinator.com/item?id=50828392 Points: 25 # Comments: 7",
      "source": "Hacker News",
      "zh": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day"
     },
@@ -1828,7 +1868,7 @@
      "title": "Plants That Live Off Fungi",
      "link": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
      "pubDate": "Wed, 09 Dec 2026 20:29:36 +0000",
-     "summary": "Article URL: https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html Comments URL: https://news.ycombinator.com/item?id=50828344 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html Comments URL: https://news.ycombinator.com/item?id=50828344 Points: 12 # Comments: 1",
      "source": "Hacker News",
      "zh": "Plants That Live Off Fungi"
     },
@@ -1847,14 +1887,6 @@
      "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
      "source": "TechCrunch",
      "zh": "You might be able to get an iPhone Duo for the holidays after all"
-    },
-    {
-     "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-     "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-     "pubDate": "Wed, 09 Dec 2026 19:55:07 +0000",
-     "summary": "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 128 # Comments: 28",
-     "source": "Hacker News",
-     "zh": "LibreOffice downloads and donations surge as Europe grows wary of US tech"
     },
     {
      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
@@ -1897,30 +1929,6 @@
      "zh": "The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access (Upmanyu Trivedi/Bloomberg)"
     },
     {
-     "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-     "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-     "pubDate": "Wed, 09 Dec 2026 19:11:57 +0000",
-     "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
-     "source": "Ars Technica",
-     "zh": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages"
-    },
-    {
-     "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-     "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-     "pubDate": "Wed, 09 Dec 2026 19:11:23 +0000",
-     "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-     "source": "TechCrunch",
-     "zh": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months"
-    },
-    {
-     "title": "GPUI Has Its Own Repository",
-     "link": "https://zed.dev/blog/gpui-own-repository",
-     "pubDate": "Wed, 09 Dec 2026 19:05:35 +0000",
-     "summary": "Article URL: https://zed.dev/blog/gpui-own-repository Comments URL: https://news.ycombinator.com/item?id=50827147 Points: 48 # Comments: 10",
-     "source": "Hacker News",
-     "zh": "GPUI Has Its Own Repository"
-    },
-    {
      "title": "Sources: Anduril has been selected to build autonomous \"wingman\" drones for the British Army&apos;s Apache helicopters, beating European rivals like BAE Systems (Sylvia Pfeifer/Financial Times)",
      "link": "https://www.techmeme.com/261209/p41#a261209p41",
      "pubDate": "Wed, 09 Dec 2026 14:00:53 -0500",
@@ -1929,36 +1937,12 @@
      "zh": "Sources: Anduril has been selected to build autonomous \"wingman\" drones for the British Army&apos;s Apache helicopters, beating European rivals like BAE Systems (Sylvia Pfeifer/Financial Times)"
     },
     {
-     "title": "France bill would jail Monero and crypto-mixer users for five years",
-     "link": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-     "pubDate": "Wed, 09 Dec 2026 18:48:27 +0000",
-     "summary": "Article URL: https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s Comments URL: https://news.ycombinator.com/item?id=50826852 Points: 164 # Comments: 139",
-     "source": "Hacker News",
-     "zh": "France bill would jail Monero and crypto-mixer users for five years"
-    },
-    {
-     "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-     "link": "https://twitter.com/i/trending/2130681329087906197",
-     "pubDate": "Wed, 09 Dec 2026 18:43:50 +0000",
-     "summary": "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 135 # Comments: 53",
-     "source": "Hacker News",
-     "zh": "Anthropic CEO Approved Torrenting Pirated Books for AI Training"
-    },
-    {
      "title": "Creative coding from algoraves to quantum computing",
      "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
      "pubDate": "Wed, 09 Dec 2026 18:29:37 +0000",
      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
      "source": "GitHub Blog",
      "zh": "Creative coding from algoraves to quantum computing"
-    },
-    {
-     "title": "Hercules, which lets businesses use AI to create applications for CRM, ERP, and supply chain management systems, raised a $41M Series A led by General Catalyst (Jagmeet Singh/TechCrunch)",
-     "link": "https://www.techmeme.com/261209/p40#a261209p40",
-     "pubDate": "Wed, 09 Dec 2026 12:50:01 -0500",
-     "summary": "Jagmeet Singh / TechCrunch : Hercules, which lets businesses use AI to create applications for CRM, ERP, and supply chain management systems, raised a $41M Series A led by General Catalyst &nbsp; &mdash;&nbsp; Years after selling his developer tools startup Fig to Amazon, Brendan Falk (pictured abov",
-     "source": "Techmeme",
-     "zh": "Hercules, which lets businesses use AI to create applications for CRM, ERP, and supply chain management systems, raised a $41M Series A led by General Catalyst (Jagmeet Singh/TechCrunch)"
     },
     {
      "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
@@ -1999,6 +1983,22 @@
      "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 一件售价413.75元的汽车零部件，制造成本是438.68元。 今年10月16日，北交所上市公司通领科技在半年报问询函回复中，披露了新能源内饰件项目D21F的定价与成本明细：上半年该项目毛利率为-6.03%，每交付一套产品，仅制造成本就比售价高出24.93元。 申万宏源11月16日发布的报告显示，2026年第三季度，A股汽车零部件板块实现营业收入4318亿元，同比增长6.9%；归母净利润177亿元，同比下降33%。 盈利收缩在第四季度开局仍在延续。 11月28日，乘联分会秘书长崔东树发布的数据显示，10月全国汽车行业（含整车及零部件）收入",
      "source": "虎嗅",
      "zh": "汽车供应商，利润为何集体失速？"
+    },
+    {
+     "title": "入世25年，世界改变中国，中国改变世界",
+     "link": "https://www.huxiu.com/article/4912303.html?f=rss",
+     "pubDate": "Thu, 10 Dec 2026 00:10:15 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：朱兆一 2001年12月11日，经过15年谈判，中国正式成为世贸组织第143个成员。那一年，中国经济总量约占全球4%，货物贸易规模居世界第六，国内还在担心汽车、农业和金融等产业能否承受国际竞争。 25年后，中国已成为世界第二大经济体、第一大货物贸易国和第一大制造业国家。2025年，中国货物贸易总额超过6万亿美元，约为2001年的12倍；国内生产总值突破140万亿元，制造业增加值约占全球三成。 25年前，世界讨论的是中国能否适应全球化；今天，世界讨论的是如何适应中国。中国的发展为何会让当初接纳它的多边贸易体系承压？一个深刻改变了世界经济格局的中国，又该如",
+     "source": "虎嗅",
+     "zh": "入世25年，世界改变中国，中国改变世界"
+    },
+    {
+     "title": "国际水务巨头为何接连收购中国膜企？",
+     "link": "https://www.huxiu.com/article/4912301.html?f=rss",
+     "pubDate": "Thu, 10 Dec 2026 00:08:47 +0800",
+     "summary": "本文来自微信公众号： 青山产业评论 ，作者：青山研究院 2026年12月1日，全球环境服务巨头威立雅宣布，拟收购中国膜制造企业恩泰环保科技（以下简称“恩泰”）90%的控股权，标的整体企业价值约2亿欧元，折合人民币约14.4亿元。 最近几天，这一消息引发了广泛关注和讨论，其中涉及诸多深入话题，不少青友希望青山产业评论对此解读，这的确是一个反映当前膜技术领域的典型收购案例。 根据威立雅披露的信息，此次交易完成后，其在全球及亚洲的膜制造布局和产能将实现翻倍。 恩泰成立于2016年，是一家仅有十年发展历史的国产膜企，其背后有星源材质、新宙邦、格林美、雄韬股份四家上市公司，以及江苏常州、四川德阳两地国资",
+     "source": "虎嗅",
+     "zh": "国际水务巨头为何接连收购中国膜企？"
     }
    ]
   },
@@ -2008,6 +2008,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3",
+     "link": "https://9to5mac.com/2026/12/09/daily-december-9-2026/",
+     "pubDate": "Wed, 09 Dec 2026 21:49:03 +0000",
+     "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with co",
+     "source": "9to5Mac",
+     "zh": "9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3"
+    },
+    {
+     "title": "Gemini climbs to number 2 spot on Apple’s top downloads of 2026 as Siri frustration lingers",
+     "link": "https://www.androidauthority.com/gemini-top-free-iphone-apps-3744784/",
+     "pubDate": "Wed, 09 Dec 2026 21:26:45 +0000",
+     "summary": "Gemini joins three other Google apps in the top 10.",
+     "source": "Android Authority",
+     "zh": "Gemini climbs to number 2 spot on Apple’s top downloads of 2026 as Siri frustration lingers"
+    },
+    {
+     "title": "Google TV reveals what 2026 movies, shows, and music we streamed the most",
+     "link": "https://www.androidauthority.com/google-tv-best-of-2026-3744790/",
+     "pubDate": "Wed, 09 Dec 2026 21:26:00 +0000",
+     "summary": "The Best of 2026 collections will roll out on the Home page of Google TV.",
+     "source": "Android Authority",
+     "zh": "Google TV reveals what 2026 movies, shows, and music we streamed the most"
+    },
     {
      "title": "Google wants your feedback on Android Scam Detection in Messages, Phone app",
      "link": "https://9to5google.com/2026/12/09/android-scam-detection-feedback/",
@@ -2193,14 +2217,6 @@
      "zh": "Rivian owners can start using the Point to Point assisted driving system as soon as next week"
     },
     {
-     "title": "Spotify is working on playlist stats that track listening hours, unique listeners, and saves",
-     "link": "https://www.androidauthority.com/spotify-playlist-stats-feature-3744719/",
-     "pubDate": "Wed, 09 Dec 2026 18:20:08 +0000",
-     "summary": "Both public and shared playlists appear to qualify.",
-     "source": "Android Authority",
-     "zh": "Spotify is working on playlist stats that track listening hours, unique listeners, and saves"
-    },
-    {
      "title": "GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming",
      "link": "https://www.gsmarena.com/gta_vi_comes_to_samsung_smart_tvs_via_xbox_cloud_gaming-news-75831.php",
      "pubDate": "Wed, 09 Dec 2026 18:49:02 +0100",
@@ -2215,22 +2231,6 @@
      "summary": "As photographers, we often take hundreds, if not thousands, of photos every year. Most are never seen again, but some are diamonds in the rough we cherish. Here's yours.",
      "source": "DPReview",
      "zh": "The DPReview community shares their most memorable photos"
-    },
-    {
-     "title": "Microsoft Outlook isn’t letting users send emails right now",
-     "link": "https://www.androidauthority.com/microsoft-outlook-outage-dec-2026-3744739/",
-     "pubDate": "Wed, 09 Dec 2026 17:27:25 +0000",
-     "summary": "Microsoft Outlook is having problems today.",
-     "source": "Android Authority",
-     "zh": "Microsoft Outlook isn’t letting users send emails right now"
-    },
-    {
-     "title": "Apple releases beautiful new wallpaper for iPhone and Mac, download here",
-     "link": "https://9to5mac.com/2026/12/09/apple-releases-beautiful-new-wallpaper-for-iphone-and-mac-download-here/",
-     "pubDate": "Wed, 09 Dec 2026 16:59:29 +0000",
-     "summary": "Apple periodically releases new iPhone wallpapers to celebrate an Apple Store opening or another special occasion, and today the latest wallpaper has arrived. more…",
-     "source": "9to5Mac",
-     "zh": "Apple releases beautiful new wallpaper for iPhone and Mac, download here"
     },
     {
      "title": "Here's your first look at the upcoming Infinix Note 70 Pro",
@@ -2257,60 +2257,164 @@
    "total": 13,
    "items": [
     {
+     "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+     "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+     "pubDate": "Wed, 09 Dec 2026 21:47:54 GMT",
+     "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+     "source": "CNBC",
+     "zh": "Nvidia files delayed 10-Q report after missing last week’s deadline"
+    },
+    {
+     "title": "Blend receives NYSE non-compliance notice",
+     "link": "https://seekingalpha.com/news/4680983-blend-receives-nyse-non-compliance-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 16:45:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Blend receives NYSE non-compliance notice"
+    },
+    {
+     "title": "abrdn Asia-Pacific Income Fund VCC declares CAD 0.0225 dividend",
+     "link": "https://seekingalpha.com/news/4681010-abrdn-asia-pacific-income-fund-vcc-declares-cad-0_0225-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 16:45:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "abrdn Asia-Pacific Income Fund VCC declares CAD 0.0225 dividend"
+    },
+    {
+     "title": "Galmed GAAP EPS of -$3.22",
+     "link": "https://seekingalpha.com/news/4681009-galmed-gaap-eps-of-3_22?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 16:44:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Galmed GAAP EPS of -$3.22"
+    },
+    {
+     "title": "Abrdn Income Credit Strategies Fund 5.250% PER PFD A declares $0.3281 dividend",
+     "link": "https://seekingalpha.com/news/4681007-abrdn-income-credit-strategies-fund-5_250-percent-per-pfd-a-declares-0_3281-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 16:43:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Abrdn Income Credit Strategies Fund 5.250% PER PFD A declares $0.3281 dividend"
+    },
+    {
+     "title": "英伟达首席财务官科莱特·克雷斯在担任临时职务期间将获得25万美元现金津贴",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951610661.html",
+     "pubDate": "Thu, 10 Dec 2026 05:43:15 +0800",
+     "summary": "英伟达 首席财务官科莱特·克雷斯在担任临时职务期间将获得25万美元现金津贴。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达首席财务官科莱特·克雷斯在担任临时职务期间将获得25万美元现金津贴"
+    },
+    {
+     "title": "英伟达首席财务官科莱特·克雷斯将因担任临时首席执行官获得2000万美元限制性股票单位奖励",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951610527.html",
+     "pubDate": "Thu, 10 Dec 2026 05:43:14 +0800",
+     "summary": "英伟达 首席财务官科莱特·克雷斯将因担任临时首席执行官获得2000万美元限制性股票单位奖励。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达首席财务官科莱特·克雷斯将因担任临时首席执行官获得2000万美元限制性股票单位奖励"
+    },
+    {
+     "title": "英伟达：黄仁勋因辞职放弃约1.89亿美元未归属股权",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951610451.html",
+     "pubDate": "Thu, 10 Dec 2026 05:43:13 +0800",
+     "summary": "英伟达 ：黄仁勋因辞职放弃约1.89亿美元未归属股权。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达：黄仁勋因辞职放弃约1.89亿美元未归属股权"
+    },
+    {
+     "title": "Exzeo takes an equity stake in wildfire technology firm Pinepeak",
+     "link": "https://seekingalpha.com/news/4680989-exzeo-takes-an-equity-stake-in-wildfire-technology-firm-pinepeak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 16:42:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Exzeo takes an equity stake in wildfire technology firm Pinepeak"
+    },
+    {
+     "title": "Royal Caribbean Cruises declares $1.50 dividend",
+     "link": "https://seekingalpha.com/news/4681006-royal-caribbean-cruises-declares-1_50-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 16:42:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Royal Caribbean Cruises declares $1.50 dividend"
+    },
+    {
+     "title": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference",
+     "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+     "pubDate": "Wed, 09 Dec 2026 21:42:42 GMT",
+     "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+     "source": "CNBC",
+     "zh": "Here are the five key takeaways from the Fed rate decision and Warsh&apos;s press conference"
+    },
+    {
+     "title": "英伟达美股盘后一度跌5%",
+     "link": "https://finance.eastmoney.com/news/11228,202612103951610762.html",
+     "pubDate": "Thu, 10 Dec 2026 05:41:34 +0800",
+     "summary": "英伟达 美股盘后一度跌5%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "英伟达美股盘后一度跌5%"
+    },
+    {
+     "title": "英伟达：黄仁勋薪酬降至1美元",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951610272.html",
+     "pubDate": "Thu, 10 Dec 2026 05:41:33 +0800",
+     "summary": "英伟达 ：黄仁勋薪酬降至1美元。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "英伟达：黄仁勋薪酬降至1美元"
+    },
+    {
+     "title": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle",
+     "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 21:41:00 GMT",
+     "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
+     "source": "MarketWatch",
+     "zh": "Microsoft security chief says frontier AI labs won’t win the cybersecurity battle"
+    },
+    {
+     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+     "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+     "pubDate": "Wed, 09 Dec 2026 21:40:03 GMT",
+     "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+     "source": "CNBC",
+     "zh": "OpenAI announces ChatGPT interventions to limit potentially harmful situations"
+    },
+    {
+     "title": "鲁比奥两个半小时记者会：强硬回应伊朗问题，称愿与民主党合作",
+     "link": "https://finance.eastmoney.com/news/1351,202612103951610355.html",
+     "pubDate": "Thu, 10 Dec 2026 05:39:54 +0800",
+     "summary": "美国国务卿鲁比奥结束其年度新闻发布会。他接受记者提问的时间比去年长了约20分钟。在这场涵盖广泛议题的记者会上，鲁比奥为美国对伊朗的战争辩护、称乌克兰总统泽连斯基近期的言论\"不知感恩\"，并要求对美国芯片贸易展开全面调查。面对国内政治问题，他大多采取回避态度，同时强调自己对特朗普及其外交政策议程的忠诚，尽管共和党在中期选举中遭遇重大挫败。当记者询问他是否会在特朗普整个总统任期内继续担任国务卿，以及是否考虑2028年总统选举时，鲁比奥表示，不回答有关2028年的问题。他说：\"我热爱自己目前的工作，但你们这种提问方式，确实很有创意。\"他表示，随着民主党掌握国会主导权，自己与国会的关系将发生变化，\"但这",
+     "source": "东方财富股票",
+     "zh": "鲁比奥两个半小时记者会：强硬回应伊朗问题，称愿与民主党合作"
+    },
+    {
+     "title": "The closely watched CPI inflation report will be released Thursday. Here&apos;s what to expect",
+     "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+     "pubDate": "Wed, 09 Dec 2026 21:38:45 GMT",
+     "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+     "source": "CNBC",
+     "zh": "The closely watched CPI inflation report will be released Thursday. Here&apos;s what to expect"
+    },
+    {
      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-     "pubDate": "Wed, 09 Dec 2026 21:28:54 GMT",
+     "pubDate": "Wed, 09 Dec 2026 21:38:39 GMT",
      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
      "source": "CNBC",
      "zh": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
     },
     {
-     "title": "Anthropic initiated with Outperform rating at Evercore",
-     "link": "https://seekingalpha.com/news/4680967-anthropic-initiated-with-outperform-rating-at-evercore?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:26:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Anthropic initiated with Outperform rating at Evercore"
+     "title": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
+     "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
+     "pubDate": "Wed, 09 Dec 2026 21:36:00 GMT",
+     "summary": "The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
+     "source": "MarketWatch",
+     "zh": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff"
     },
     {
-     "title": "Annaly Capital Management declares $0.75 dividend",
-     "link": "https://seekingalpha.com/news/4680978-annaly-capital-management-declares-0_75-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:26:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Annaly Capital Management declares $0.75 dividend"
-    },
-    {
-     "title": "Sentage Holdings GAAP EPS of -$0.26",
-     "link": "https://seekingalpha.com/news/4680977-sentage-holdings-gaap-eps-of-0_26?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:26:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Sentage Holdings GAAP EPS of -$0.26"
-    },
-    {
-     "title": "Independent Bank declares $0.64 dividend",
-     "link": "https://seekingalpha.com/news/4680976-independent-bank-declares-0_64-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:25:47 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Independent Bank declares $0.64 dividend"
-    },
-    {
-     "title": "BRT Apartments declares $0.25 dividend",
-     "link": "https://seekingalpha.com/news/4680975-brt-apartments-declares-0_25-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:25:16 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BRT Apartments declares $0.25 dividend"
-    },
-    {
-     "title": "BNY Mellon High Yield Strategies Fund declares $0.0175 dividend",
-     "link": "https://seekingalpha.com/news/4680974-bny-mellon-high-yield-strategies-fund-declares-0_0175-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 16:24:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BNY Mellon High Yield Strategies Fund declares $0.0175 dividend"
+     "title": "英伟达已向美国证券交易委员会提交10-Q季度报告",
+     "link": "https://finance.eastmoney.com/news/1345,202612103951609423.html",
+     "pubDate": "Thu, 10 Dec 2026 05:33:45 +0800",
+     "summary": "英伟达 已向美国证券交易委员会提交10-Q季度报告。 英伟达 首席执行官黄仁勋的年薪将降至1美元，该安排持续至2028财年。 英伟达 ：黄仁勋因辞职放弃约1.89亿美元未归属股权。 英伟达首席财务官科莱特·克雷斯将因担任临时首席执行官获得2000万美元限制性股票单位奖励。 英伟达首席财务官科莱特·克雷斯在担任临时职务期间将获得25万美元现金津贴。 英伟达在2028财年高管薪酬方案流程中不会授予股权奖励。 （文章来源：新浪财经）",
+     "source": "东方财富资讯",
+     "zh": "英伟达已向美国证券交易委员会提交10-Q季度报告"
     },
     {
      "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
@@ -2319,54 +2423,6 @@
      "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
      "source": "MarketWatch",
      "zh": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year"
-    },
-    {
-     "title": "摩根大通策略师看到美国博彩热潮的阴暗面",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951607066.html",
-     "pubDate": "Thu, 10 Dec 2026 05:20:34 +0800",
-     "summary": "摩根大通 资产管理 首席市场策略师Michael Cembalest在其最新报告《罪恶的代价》（The Wages of Sin）中警告，美国体育博彩合法化的快速扩张正引发严重的社会与经济成本，可能招致监管机构的严厉整顿。研究显示，线上体育博彩合法化显著增加了个人破产、信用卡违约、 汽车 贷款违约、离婚、财产犯罪及男性自杀的风险。Cembalest指出，尽管博彩业利润丰厚，但其负面外部性正积累政治风险，投资者需警惕潜在的监管反噬。 （文章来源：华尔街见闻）",
-     "source": "东方财富股票",
-     "zh": "摩根大通策略师看到美国博彩热潮的阴暗面"
-    },
-    {
-     "title": "博通董事会批准，截至 2027 年 12 月 31 日，合计最高可回购 200 亿美元股份",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951606327.html",
-     "pubDate": "Thu, 10 Dec 2026 05:20:22 +0800",
-     "summary": "博通 董事会批准，截至 2027 年 12 月 31 日，合计最高可回购 200 亿美元股份。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "博通董事会批准，截至 2027 年 12 月 31 日，合计最高可回购 200 亿美元股份"
-    },
-    {
-     "title": "美国天然气期货涨超3.00%，现报3.716美元/百万英热",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951606231.html",
-     "pubDate": "Thu, 10 Dec 2026 05:20:07 +0800",
-     "summary": "美国 天然气 期货 涨超3.00%，现报3.716美元/百万英热。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国天然气期货涨超3.00%，现报3.716美元/百万英热"
-    },
-    {
-     "title": "博通：预计第一季度AI半导体收入为260亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951605933.html",
-     "pubDate": "Thu, 10 Dec 2026 05:19:46 +0800",
-     "summary": "博通 ：预计第一季度AI 半导体 收入为260亿美元。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "博通：预计第一季度AI半导体收入为260亿美元"
-    },
-    {
-     "title": "博通预计第一季度营收约为387亿美元，高于市场预期的375.9亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951605683.html",
-     "pubDate": "Thu, 10 Dec 2026 05:18:45 +0800",
-     "summary": "博通 预计第一季度营收约为387亿美元，高于市场预期的375.9亿美元。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "博通预计第一季度营收约为387亿美元，高于市场预期的375.9亿美元"
-    },
-    {
-     "title": "波音裁员影响332名员工",
-     "link": "https://finance.eastmoney.com/news/1351,202612103951605434.html",
-     "pubDate": "Thu, 10 Dec 2026 05:18:44 +0800",
-     "summary": "波音 工程师与技术人员专业协会（SPEEA）工会表示， 波音 此次裁员共影响332名员工，其中326人在华盛顿州，6人在俄勒冈州。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "波音裁员影响332名员工"
     },
     {
      "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
@@ -2393,36 +2449,12 @@
      "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
     },
     {
-     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 21:00:00 GMT",
-     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-     "source": "MarketWatch",
-     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
-    },
-    {
      "title": "美联储加息25个基点 美股三大指数收盘涨跌不一 存储、加密货币板块表现强势 美光科技涨超11%",
      "link": "https://finance.eastmoney.com/news/1345,202612093951478252.html",
      "pubDate": "Thu, 10 Dec 2026 05:00:00 +0800",
      "summary": "美东时间周三， 美股三大指数收盘涨跌不一， 截止收盘，纳指涨0.16%，标普500指数涨0.01%，道指跌0.01%。 美联储如期宣布加息25个基点，预计2027年将继续加息。 存储股表现强劲， 美光科技 涨超11%， 西部数据 涨逾5%， 希捷科技 、 SK海力士 、 闪迪 涨超4%。 大型科技股涨跌不一， 特斯拉 跌超4%， 微软 跌近4%，Meta跌超1%， 亚马逊 、谷歌、 苹果 小幅下跌。 英伟达 、 SpaceX 涨超2%， Anthropic 涨超1%。 加密货币板块收涨，Coinbase、Strategy涨超8%，Circle涨超5%。 纳斯达克 中国金龙指数收涨0.69%，热",
      "source": "东方财富资讯",
      "zh": "美联储加息25个基点 美股三大指数收盘涨跌不一 存储、加密货币板块表现强势 美光科技涨超11%"
-    },
-    {
-     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-     "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-     "pubDate": "Wed, 09 Dec 2026 20:57:44 GMT",
-     "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-     "source": "CNBC",
-     "zh": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead"
-    },
-    {
-     "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-     "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-     "pubDate": "Wed, 09 Dec 2026 20:55:00 GMT",
-     "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
-     "source": "MarketWatch",
-     "zh": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’"
     },
     {
      "title": "美联储如期加息，美债收益率与美股双双下跌，美元指数走弱，黄金走强",
@@ -2441,22 +2473,6 @@
      "zh": "ClearBank agrees Inmar Services acquisition for US push"
     },
     {
-     "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-     "link": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-     "pubDate": "Wed, 09 Dec 2026 20:26:38 GMT",
-     "summary": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
-     "source": "CNBC",
-     "zh": "Rubio warns Venezuela opposition against cancelling U.S. oil deals"
-    },
-    {
-     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-     "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-     "pubDate": "Wed, 09 Dec 2026 20:04:11 GMT",
-     "summary": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
-     "source": "CNBC",
-     "zh": "OpenAI announces ChatGPT interventions to limit potentially harmful situations"
-    },
-    {
      "title": "Nvidia prioritized growth over governance. Now it&apos;s paying the price",
      "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
      "pubDate": "Wed, 09 Dec 2026 19:51:39 GMT",
@@ -2473,28 +2489,12 @@
      "zh": "美联储12月声明全文对比：删除“等待更多信息”表述，12名委员全票支持加息25基点"
     },
     {
-     "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-     "link": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-     "pubDate": "Wed, 09 Dec 2026 19:41:29 GMT",
-     "summary": "The Fed's December rate hike will impact a range of consumer borrowing and savings costs, including mortgages, credit cards, car loans and deposit rates.",
-     "source": "CNBC",
-     "zh": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings"
-    },
-    {
-     "title": "美联储如期加息25个基点 点阵图显示明年还会加息两次",
-     "link": "https://finance.eastmoney.com/news/1345,202612103951567365.html",
-     "pubDate": "Thu, 10 Dec 2026 03:00:04 +0800",
-     "summary": "在通胀压力持续、美国经济展现韧性的背景下，美联储年内最后一次货币政策会议释放出明显的鹰派信号：不仅再次上调利率，最新点阵图还显示，美联储官员预计明年年底前再加息50个基点。 北京时间周四(12月10日)凌晨3点，美联储宣布加息25个基点，将联邦基金利率目标区间上调至4.00%—4.25%，符合市场普遍预期。 这是美联储今年以来第二次加息。此前，美联储在9月加息25个基点，10月则暂停加息。至此，今年以来美联储累计加息50个基点。 联邦公开市场委员会(FOMC)声明显示，委员们以12-0的投票比例通过此次的利率决定。 在政策声明中，美联储对美国经济表现给出了相对积极的评价。委员会认为，美国经济活",
-     "source": "东方财富资讯",
-     "zh": "美联储如期加息25个基点 点阵图显示明年还会加息两次"
-    },
-    {
-     "title": "Federal Reserve issues FOMC statement",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-     "pubDate": "Wed, 9 Dec 2026 19:00:00 GMT",
-     "summary": "Federal Reserve issues FOMC statement",
-     "source": "Federal Reserve",
-     "zh": "Federal Reserve issues FOMC statement"
+     "title": "“新美联储通讯社”：点阵图比市场预期鹰派，联储官员准备打更持久的抗通胀战",
+     "link": "https://wallstreetcn.com/articles/3787731",
+     "pubDate": "Thu, 10 Dec 2026 03:11:07 +0800",
+     "summary": "美联储本周会议如期加息25个基点，真正值得关注的是未来利率路径。有“新美联储通讯社”之称的记者Nick Timiraos指出，最新点阵图比市场预期更加鹰派，面对迟迟不退的通胀、人工智能（AI）投资热潮带来的需求支撑，以及企业可能进一步转嫁成本的风险，联储官员准备打一场更持久的抗通胀之战。 美东时间12月9日周三，美联储会后宣布三个月内第二次加息25个基点，获得联邦公开市场委员会（FOMC）12名委员全票支持。Timiraos在12月9日美联储决议后的报道中，将这次政策转向概括为： “美联储官员释放信号，表明他们正在为一场更持久的抗通胀之战做准备。” 相比本次加息，Timiraos更关注的是联储",
+     "source": "华尔街见闻",
+     "zh": "“新美联储通讯社”：点阵图比市场预期鹰派，联储官员准备打更持久的抗通胀战"
     }
    ]
   },
@@ -2505,12 +2505,28 @@
    "total": 8,
    "items": [
     {
+     "title": "Making mRNA vaccines look 'young' can trick older immune systems into working better",
+     "link": "https://www.livescience.com/health/medicine-drugs/making-mrna-vaccines-look-young-can-trick-older-immune-systems-into-working-better",
+     "pubDate": "Wed, 09 Dec 2026 21:45:00 +0000",
+     "summary": "A new proof-of-concept study explores a potential way to make mRNA vaccines work better for older adults.",
+     "source": "Live Science",
+     "zh": "Making mRNA vaccines look 'young' can trick older immune systems into working better"
+    },
+    {
      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
      "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
      "pubDate": "Wed, 09 Dec 2026 14:20:00 -0500",
      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
      "source": "MIT News",
      "zh": "Data centers can produce pollution that is detectable from space, MIT study finds"
+    },
+    {
+     "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+     "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+     "pubDate": "Wed, 09 Dec 2026 19:11:57 +0000",
+     "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
+     "source": "Ars Technica Science",
+     "zh": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages"
     },
     {
      "title": "NASA shuts down Mars Odyssey orbiter after historic 25-year mission",
@@ -2681,14 +2697,6 @@
      "zh": "Carrier snails are picky decorators"
     },
     {
-     "title": "Watch a deep-sea 'black devil' anglerfish slurp up its prey in first-of-its-kind footage",
-     "link": "https://www.livescience.com/animals/fish/watch-a-deep-sea-black-devil-anglerfish-slurp-up-its-prey-in-first-of-its-kind-footage",
-     "pubDate": "Tue, 08 Dec 2026 22:11:20 +0000",
-     "summary": "Scientists have recorded the first-ever footage of a deep-sea anglerfish feeding, revealing how the elusive predator uses its enormous jaws and powerful suction mechanism to swallow its meals.",
-     "source": "Live Science",
-     "zh": "Watch a deep-sea 'black devil' anglerfish slurp up its prey in first-of-its-kind footage"
-    },
-    {
      "title": "US government loosens block on wind power approvals",
      "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
      "pubDate": "Tue, 08 Dec 2026 20:14:43 +0000",
@@ -2735,14 +2743,6 @@
      "summary": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine",
      "source": "Quanta Magazine",
      "zh": "What Can We Learn From the Absurdity of Boltzmann Brains?"
-    },
-    {
-     "title": "Ask AI the same question in another language and its energy use can soar",
-     "link": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
-     "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
-     "summary": "In some languages, AI used more than 100 times as much energy as in English and tended to get more answers wrong.",
-     "source": "Science News",
-     "zh": "Ask AI the same question in another language and its energy use can soar"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/9 09:52:05",
+ "generated_at": "2026/12/9 10:04:58",
  "recent_days": 7,
  "industries": [
   {
@@ -1289,14 +1289,6 @@
    "total": 6,
    "items": [
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
-    },
-    {
      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
      "pubDate": "Tue, 08 Dec 2026 22:09:10 +0000",
@@ -1369,14 +1361,6 @@
      "zh": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space"
     },
     {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
-    },
-    {
      "title": "Mars was habitable multiple times in its history. Could life still be there?",
      "link": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
      "pubDate": "Tue, 08 Dec 2026 19:00:00 +0000",
@@ -1441,14 +1425,6 @@
      "zh": "Blue’s $10B+ Series A—And New Glenn’s Waitlist"
     },
     {
-     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
-     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
-     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
-     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
-    },
-    {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
      "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
      "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
@@ -1489,28 +1465,12 @@
      "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
     },
     {
-     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
-     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
-    },
-    {
      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
      "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
      "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
      "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
-    },
-    {
-     "title": "Ship 43 static fires as Booster 24 heads to Port",
-     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
-     "summary": "Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16… The post Ship 43 static fires as Booster 24 heads to Port appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Ship 43 static fires as Booster 24 heads to Port"
     },
     {
      "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
@@ -1521,12 +1481,44 @@
      "zh": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral"
     },
     {
-     "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-     "link": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-     "pubDate": "Thu, 03 Dec 2026 21:01:59 +0000",
-     "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Europa Clipper completes flyby of Earth on way to Jupiter system"
+     "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+     "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+     "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
+     "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeare",
+     "source": "SpaceNews",
+     "zh": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware"
+    },
+    {
+     "title": "The threats to space and the space industry in 2027",
+     "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+     "pubDate": "Thu, 03 Dec 2026 16:44:38 +0000",
+     "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the space industry in 2027 appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "The threats to space and the space industry in 2027"
+    },
+    {
+     "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+     "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+     "pubDate": "Thu, 03 Dec 2026 02:00:00 +0000",
+     "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital […] The post Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy app",
+     "source": "SpaceNews",
+     "zh": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy"
+    },
+    {
+     "title": "Basalt Space: Why we’re here.",
+     "link": "https://spacenews.com/basalt-space-why-were-here/",
+     "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+     "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as […] The post Basalt Space: Why we’re here. appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "Basalt Space: Why we’re here."
+    },
+    {
+     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+     "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+     "pubDate": "Wed, 02 Dec 2026 04:08:48 +0000",
+     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). […] The post Tyvak International Completes LIDE Mission Following Succes",
+     "source": "SpaceNews",
+     "zh": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit"
     }
    ]
   },
@@ -1753,6 +1745,46 @@
    "total": 18,
    "items": [
     {
+     "title": "Nature同时选中了医生和举报人",
+     "link": "https://www.huxiu.com/article/4912022.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 09:56:00 +0800",
+     "summary": "本文来自微信公众号： 西直门洞健 ，作者：医研堂堂主 12月7日，美国丹娜-法伯癌症研究院在官网报喜：该院肿瘤学家布莱恩·沃尔平入选《自然》（Nature）2026年度十大人物。 同一份名单上，还有英国分子生物学博士肖尔托·戴维。 丹娜-法伯癌症研究院对这个名字应该不陌生。 差不多一年前，因为戴维的举报，这家世界顶级癌症研究机构同意支付1500万美元，与美国司法部达成民事和解。戴维个人拿到了262.5万美元的举报人分成。 一年之后，一位为这家研究院挣得学术声誉的医生，一位曾让这家研究院付出高昂代价的举报人，同时成了Nature年度人物。 01 20多年前，还在接受医学训练的沃尔平接诊过几位胰腺",
+     "source": "虎嗅",
+     "zh": "Nature同时选中了医生和举报人"
+    },
+    {
+     "title": "字节，不再需要那么多小字节",
+     "link": "https://www.huxiu.com/article/4912021.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 09:52:29 +0800",
+     "summary": "本文来自微信公众号： 象限Trine ，作者：罗伯特 12月2日，字节跳动再次调整组织架构。 据36氪报道，剪映、CapCut、即梦、Dreamina、醒图等业务，整体交由TikTok产品与运营负责人支颖管理。原剪映业务负责人张楠转任内部顾问，支持即梦的模型算法团队，则被划入Seedance模型负责人曾妍的管理体系。 值得注意的是，这已经不是今年字节第一次拆解一个成熟业务的组织体系。 7月30日，飞书产品团队被整合进豆包，市场、销售及客户服务团队并入火山引擎。8月，字节大模型部门Seed完成重组，原本分散在不同研究方向的数据和后训练团队被重新整合。 飞书、Seed、剪映，三个业务，三次调整。 ",
+     "source": "虎嗅",
+     "zh": "字节，不再需要那么多小字节"
+    },
+    {
+     "title": "Meta追求“AI原生”，扎克伯格的“组织理想国”",
+     "link": "https://www.huxiu.com/article/4912024.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 09:51:52 +0800",
+     "summary": "本文来自微信公众号： 穆胜咨询 ，作者：穆胜，原文标题：《观点 | Meta追求“AI原生”，扎克伯格的“组织理想国”》 当下的AI时代里，为“AI化”而高喊组织变革的企业比比皆是，但除去空喊的口号和浮躁的运动，真正有启发意义的却并不多。我们关注到Meta，不仅是因为它是硅谷巨头企业，也不仅是因为它裁掉了8000人，更是因为它是一家营收仍在高速增长、利润仍处历史高位的公司。这样的企业愿意在组织这个问题上动刀，绝对不可能是跟风，而是因为看到了未来。 Meta原名Facebook，由马克·扎克伯格创立于2004年2月4日，是美国代表性的互联网科技公司，总部位于美国加州。其核心业务主要是社交网络，主",
+     "source": "虎嗅",
+     "zh": "Meta追求“AI原生”，扎克伯格的“组织理想国”"
+    },
+    {
+     "title": "大疆“小将”，冲刺97亿港元市值",
+     "link": "https://www.huxiu.com/article/4912016.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 09:49:14 +0800",
+     "summary": "本文来自微信公众号： 凤凰网科技 ，作者：凤凰网科技，编辑：董雨晴 摘要： 十五年前，三个复旦校友在张江的一间办公室里，接下了大厂不屑一顾的订单，从此成了大疆背后的“御用芯片厂”。十五年后，他们带着近百亿港元的估值敲响港交所的钟，虽然早已摆脱了对大疆的依赖，却又陷入了对另一家大客户的深度绑定。酷芯的上市，固然是一场阶段性的胜利，但钟声散去之后，真正的考验才刚刚开始。 大疆背后的男人：从御用供应商到被抛弃 今天，主做无人机和AR/AI眼镜的“眼睛”的酷芯，正式登陆港交所，发行价131.2港元，开盘报261.6港元，收盘报283港元，涨幅115.7%。按此计算，中签的人，一手赚了7590港元。 图",
+     "source": "虎嗅",
+     "zh": "大疆“小将”，冲刺97亿港元市值"
+    },
+    {
+     "title": "字节跳动大调整，AI正在改变大厂的组织逻辑",
+     "link": "https://www.huxiu.com/article/4912019.html?f=rss",
+     "pubDate": "Wed, 09 Dec 2026 09:48:37 +0800",
+     "summary": "本文来自微信公众号： 凤凰网科技 ，作者：凤凰网科技 摘要： 从事业部各自为战，到核心技术集中投入，字节跳动正在重新调整AI时代的组织逻辑。 12月8日晚间，字节跳动发布内部全员信，宣布组织架构调整。最值得关注的其实不是梁汝波亲自挂帅大模型业务，而是字节正在弱化各事业部独立建设技术团队的模式，将更多研发资源集中到公司层面。 这背后是字节对AI时代企业竞争方式的重新判断。 2021年11月，梁汝波正式接任字节跳动CEO时，曾进行过一次大规模的组织架构调整，将公司划分为抖音、大力教育、飞书、火山引擎、朝夕光年和TikTok六大业务板块。 当时这么做是有道理的。 字节的业务处于高速扩张阶段，不同业务",
+     "source": "虎嗅",
+     "zh": "字节跳动大调整，AI正在改变大厂的组织逻辑"
+    },
+    {
      "title": "加拿大独立站广告CPA涨到42加元，税务合规投入该不该先缓一缓？",
      "link": "https://www.baijing.cn/question/639258",
      "pubDate": "Wed, 09 Dec 2026 01:46:21 +0000",
@@ -1769,44 +1801,12 @@
      "zh": "对话纽约华人：我们已沉默太久，梁杰财的遭遇可能发生在任何人身上"
     },
     {
-     "title": "NanoBanana3来了：指哪打哪的“顶级牛马”",
-     "link": "https://www.huxiu.com/article/4912015.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 09:39:38 +0800",
-     "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥 几个小时前，Gemini官方账号卖了个关子：“有什么比两根香蕉更好呢？” 答案当然是三根香蕉。 北京时间12月9日凌晨，谷歌正式发布了新一代生图模型Nano Banana 3。 精准抠图、透明背景、分图层保存……这次谷歌专门冲着精细控制发力，角色一致性和多轮编辑能力也有了进一步提升。以后用AI抠个玻璃杯，也许不用再担心连杯子带背景一块儿抠下来了。 而且加量不加价，API基础定价和Nano Banana 2.1完全一致。新模型已面向全球陆续推送，Gemini免费用户也能用。 值得注意的是，Gemini都已经更新到第四代了，新香蕉的底子居然还是Gem",
-     "source": "虎嗅",
-     "zh": "NanoBanana3来了：指哪打哪的“顶级牛马”"
-    },
-    {
-     "title": "卖贴牌机器人，股票退市，贾跃亭的梦又该醒了",
-     "link": "https://www.huxiu.com/article/4912014.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 09:34:10 +0800",
-     "summary": "本文来自微信公众号： BusinessCars ，作者：黄云杰 权利赋予的财富终将被新的权利没收。 造梦十几年，贾跃亭又到了该醒的时候了。 2026年12月4日，FF收到纳斯达克退市认定函。官方表示，计划通过申请听证会进行申诉，并采取其他主动补救措施，力争维持持续上市地位。 据法拉第未来提交的文件内容显示，此次退市的主要是因为法拉第未来股票在10月15日至11月27日期间，连续30个交易日收盘买入价低于1美元，不符合纳斯达克持续上市要求。 要知道，今年7月FF才刚刚做完1:150的反向拆股，按照纳斯达克规则，一年内做过反向拆股的公司，不再享有180天的整改宽限期。 如果这次听证会贾跃亭拿不出更",
-     "source": "虎嗅",
-     "zh": "卖贴牌机器人，股票退市，贾跃亭的梦又该醒了"
-    },
-    {
-     "title": "欧盟给中国汽车设配额，转头发现自己才是“产能过剩”的主角",
-     "link": "https://www.huxiu.com/article/4912013.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 09:33:48 +0800",
-     "summary": "本文来自微信公众号： BusinessCars ，作者：袁英杰 欧洲汽车工业正在迎来一个历史性的转折点。 12月的第一天，欧盟对中国出口的汽车开始执行临时保障措施，也就是所谓的配额制，200天的时间中仅给中国制造的混合动力车型191,780辆的配额。 欧盟委员会的理由也很简单，为保护本国汽车制造业，而且长期以来欧盟委员会都称中国是汽车产能过剩。 然而，很快这顶产能过剩的帽子就被欧洲本土汽车制造商捡起来了。 12月1日，福特宣布将在2028年年中停止德国科隆工厂的整车生产，结束在德国近百年的汽车制造历史，约2300个工作岗位将受到影响。 12月5日，奔驰与德国工会达成协议，以员工每周增加2.5小",
-     "source": "虎嗅",
-     "zh": "欧盟给中国汽车设配额，转头发现自己才是“产能过剩”的主角"
-    },
-    {
      "title": "西部数据推出 TrackFlex 技术：一条指令让机械硬盘在 CMR 与 SMR 间切换",
      "link": "https://www.ithome.com/1/038/997.htm",
      "pubDate": "Wed, 09 Dec 2026 01:33:05 GMT",
      "summary": "IT之家 12 月 9 日消息，西部数据 (WD) 当地时间 8 日宣布推出 TrackFlex 技术：客户仅需一条标准 ATA 指令就可让一块机械硬盘在 CMR（传统磁记录）和 SMR（叠瓦磁记录）间切换。 SMR 通过重叠写入磁轨改善了记录介质的面积利用效率，提升了最大容量，但这也意味着 SMR 只适合顺序写入负载。 客户需要调整存储管理软件栈以适应 SMR 的特性 ，在这种情况下，SMR 也被称为 HM-SMR（主机管理 SMR）。 而 TrackFlex 则提供了一种折中的解决方案：客户可先购买机械硬盘并将其配置为 CMR 模式， 待配套生态成熟后再切换为 SMR ；客户还能更灵活地调",
      "source": "IT之家",
      "zh": "西部数据推出 TrackFlex 技术：一条指令让机械硬盘在 CMR 与 SMR 间切换"
-    },
-    {
-     "title": "芯片流向失控？英伟达法务官183页国会证词曝光",
-     "link": "https://www.huxiu.com/article/4912012.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 09:29:51 +0800",
-     "summary": "本文来自微信公众号： 芯智讯 ，编辑：芯智讯-浪客剑，作者：芯智讯-浪客剑 当地时间12月7日，美国众议院外交事务委员会和中国问题特别委员会公布了英伟达（NVIDIA）首席法务官蒂姆·泰特（Tim Teter）于12月2日接受闭门问询的183页逐字稿。 这份在宣誓后进行的听证会，涉及英伟达对超微电脑（Super Micro Computer）相关交易的拦截、对新加坡云服务商Megaspeed的客户审查、GPU出货后的追踪能力，以及H200对华销售的许可条件沟通等多个敏感问题。 泰特的证词不仅披露了英伟达此前拦截部分潜在高风险交易的情况，也暴露出公司在客户尽职调查、芯片流向追踪和出口管制责任划分",
-     "source": "虎嗅",
-     "zh": "芯片流向失控？英伟达法务官183页国会证词曝光"
     },
     {
      "title": "澳大利亚邮政遭数据泄露，黑客窃取 500 万名客户姓名、地址等信息",
@@ -1865,14 +1865,6 @@
      "zh": "尼日利亚奈拉结算的支付通道，备货和退货成本怎么算进定价？"
     },
     {
-     "title": "热搜里的南京大屠杀记忆",
-     "link": "https://www.huxiu.com/article/4912011.html?f=rss",
-     "pubDate": "Wed, 09 Dec 2026 09:08:33 +0800",
-     "summary": "本文来自微信公众号： 新潮 ，指导老师：白净，编辑：|王笑童，作者：十二岁的新潮 在第十三个南京大屠杀死难者国家公祭日到来之际，我们梳理了2020年至2025年六年间南京大屠杀相关微博热搜记录，共找到246条记录。 在246条热搜中，有一些词语反复出现。从遇难者、幸存者，到照片、史料，再到南京照相馆、紫金草，这些词语串联起不同的讲述，也让我们看见，这段历史始终以不同的方式被人们记起。 热搜不断更替，回望一再发生。关于这段历史的讲述与纪念，在不同的时间节点一次次进入公众视野，成为当下集体记忆的一部分。 我们希望从这些热搜的轨迹中，观察这段历史记忆如何在当下不断被唤起，又如何在一次次回望中延续。 ",
-     "source": "虎嗅",
-     "zh": "热搜里的南京大屠杀记忆"
-    },
-    {
      "title": "巴西玩家对葡语素材的接受度差异，是文案问题还是配音问题？",
      "link": "https://www.baijing.cn/question/639256",
      "pubDate": "Wed, 09 Dec 2026 00:57:47 +0000",
@@ -1897,10 +1889,18 @@
      "zh": "Sources: the CIA is sharing some top-secret intelligence on China&apos;s AI work with leading US AI companies to help them maintain their lead over China (Warren P. Strobel/Washington Post)"
     },
     {
+     "title": "AI made me quit my developer career",
+     "link": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+     "pubDate": "Wed, 09 Dec 2026 00:33:18 +0000",
+     "summary": "Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/ Comments URL: https://news.ycombinator.com/item?id=50816789 Points: 7 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "AI made me quit my developer career"
+    },
+    {
      "title": "GameStop exits its entire Bitcoin position at below purchase price",
      "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
      "pubDate": "Wed, 09 Dec 2026 00:32:14 +0000",
-     "summary": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 84 # Comments: 37",
+     "summary": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 104 # Comments: 41",
      "source": "Hacker News",
      "zh": "GameStop exits its entire Bitcoin position at below purchase price"
     },
@@ -1924,7 +1924,7 @@
      "title": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
      "link": "https://ipinfo.io/blog/state-of-the-internet-2026",
      "pubDate": "Wed, 09 Dec 2026 00:03:49 +0000",
-     "summary": "Article URL: https://ipinfo.io/blog/state-of-the-internet-2026 Comments URL: https://news.ycombinator.com/item?id=50816582 Points: 27 # Comments: 12",
+     "summary": "Article URL: https://ipinfo.io/blog/state-of-the-internet-2026 Comments URL: https://news.ycombinator.com/item?id=50816582 Points: 33 # Comments: 13",
      "source": "Hacker News",
      "zh": "Amazon, Microsoft and Google now hold more IPv4 addresses than the US military"
     },
@@ -1980,17 +1980,9 @@
      "title": "After the Lead Detonation in Iowa",
      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
      "pubDate": "Tue, 08 Dec 2026 20:58:32 +0000",
-     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 284 # Comments: 176",
+     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 287 # Comments: 178",
      "source": "Hacker News",
      "zh": "After the Lead Detonation in Iowa"
-    },
-    {
-     "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-     "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-     "pubDate": "Tue, 08 Dec 2026 20:39:37 +0000",
-     "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 65 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "Cloudflare CLI (cf) 1.0 is now generally available"
     }
    ]
   },
@@ -2249,6 +2241,54 @@
    "total": 13,
    "items": [
     {
+     "title": "港股黄金股走弱，中国黄金国际、中国白银集团跌超3%",
+     "link": "https://hk.eastmoney.com/news/1535,202612093950961376.html",
+     "pubDate": "Wed, 09 Dec 2026 09:54:53 +0800",
+     "summary": "港股 黄金 股走弱， 中国黄金国际 (02099.HK)、 中国白银集团 (00815.HK)跌超3%， 灵宝黄金 (03330.HK)、 招金矿业 (01818.HK)跌超2%， 紫金矿业 (02899.HK)跌超1%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "港股黄金股走弱，中国黄金国际、中国白银集团跌超3%"
+    },
+    {
+     "title": "港股银行股震荡走低，渣打集团跌超3%",
+     "link": "https://hk.eastmoney.com/news/1535,202612093950961560.html",
+     "pubDate": "Wed, 09 Dec 2026 09:54:52 +0800",
+     "summary": "港股 银行 股震荡走低， 渣打集团 (02888.HK)跌超3%， 汇丰控股 (00005.HK)、 中信银行 (00998.HK)、 交通银行 (03328.HK)、 工商银行 (01398.HK)跌超2%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "港股银行股震荡走低，渣打集团跌超3%"
+    },
+    {
+     "title": "侨源股份在四川成立特种气体科技公司",
+     "link": "https://finance.eastmoney.com/news/11219,202612093950961254.html",
+     "pubDate": "Wed, 09 Dec 2026 09:53:01 +0800",
+     "summary": "企查查APP显示，近日，四川侨源汇特种气体科技有限公司成立，经营范围包含：金属材料销售；气体压缩机械销售；实验分析仪器销售；危险化学品应急救援服务等。企查查股权穿透显示，该公司由 侨源股份 全资持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "侨源股份在四川成立特种气体科技公司"
+    },
+    {
+     "title": "招商局集团与中国国新签署战略合作协议",
+     "link": "https://finance.eastmoney.com/news/1416,202612093950961131.html",
+     "pubDate": "Wed, 09 Dec 2026 09:53:00 +0800",
+     "summary": "招商局集团消息，12月7日，招商局集团与中国国新在北京签署战略合作协议。根据协议，双方将在 海外业务 、科创产业、 综合 金融、ESG与地产园区等领域进行战略合作，构建双赢、可持续发展的战略合作伙伴关系。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "招商局集团与中国国新签署战略合作协议"
+    },
+    {
+     "title": "港股内房股多数下跌，华润置地跌超13%",
+     "link": "https://hk.eastmoney.com/news/1535,202612093950960830.html",
+     "pubDate": "Wed, 09 Dec 2026 09:52:52 +0800",
+     "summary": "港股内房股多数下跌， 华润置地 (01109.HK)跌超13%， 中国金茂 (00817.HK)跌超9%， 中国海外发展 (00688.HK)跌超7%， 远洋集团 (03377.HK)、 绿城中国 (03900.HK)跌超6%， 龙湖集团 (00960.HK)跌超3%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "港股内房股多数下跌，华润置地跌超13%"
+    },
+    {
+     "title": "国家统计局：2026年11月份CPI温和上涨 PPI涨幅有所回落",
+     "link": "https://finance.eastmoney.com/news/1352,202612093950959717.html",
+     "pubDate": "Wed, 09 Dec 2026 09:52:00 +0800",
+     "summary": "新华财经北京12月9日电 国家统计局12月9日发布2026年11月份CPI和PPI数据。对此，国家统计局城市司首席统计师董莉娟表示，11月份，居民消费价格指数（CPI）环比由上月持平转为下降0.2%；同比上涨0.6%，涨幅比上月小幅回落0.1个百分点；扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。工业生产者出厂价格指数（PPI）环比由上月上涨0.7%转为下降0.3%，同比上涨5.3%，涨幅比上月回落0.4个百分点。 CPI环比由平转降，同比涨幅略有回落 从环比看，全国CPI由上月持平转为下降0.2%。其中，食品价格下降0.6%，降幅比上月收窄0.4个百分点，影响CPI环比下降",
+     "source": "东方财富股票",
+     "zh": "国家统计局：2026年11月份CPI温和上涨 PPI涨幅有所回落"
+    },
+    {
      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
      "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
      "pubDate": "Wed, 09 Dec 2026 01:48:55 GMT",
@@ -2257,20 +2297,20 @@
      "zh": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
     },
     {
-     "title": "2026年1至11月医保基金预付927亿元",
-     "link": "http://www.eeo.com.cn/2026/1209/1118361.shtml",
-     "pubDate": "Wed, 09 Dec 2026 09:42:53 +0800",
-     "summary": "2026年1至11月，全国339个统筹地区医保部门累计向各定点医药机构预付医保基金927亿元。",
-     "source": "经济观察网",
-     "zh": "2026年1至11月医保基金预付927亿元"
+     "title": "历史性时刻！德国极右翼政党赢下州长，二战以来第一次",
+     "link": "https://wallstreetcn.com/articles/3787658",
+     "pubDate": "Wed, 09 Dec 2026 09:40:21 +0800",
+     "summary": "德国选择党（AfD）候选人Ulrich Siegmund于12月8日在萨克森-安哈尔特州议会秘密投票中以44票当选州长，成为二战结束以来德国首位极右翼州长。战后延续七十余年的政治“防火墙”就此实质性瓦解，柏林执政联盟的改革议程与欧洲资产定价都面临重新审视。 据环球时报，Siegmund在当选后随即宣誓就职。虽然德国选择党是萨安州议会第一大党，他的当选还是出现波折。在首轮投票中Siegmund获得41票，差一票达到当选所需的绝对多数（42票）。在随后的第二轮投票中，他获得44票。 ING全球宏观主管Carsten Brzeski对此评价称，德国政治的所谓防火墙已经倒下，AfD将首次获得证明自己究",
+     "source": "华尔街见闻",
+     "zh": "历史性时刻！德国极右翼政党赢下州长，二战以来第一次"
     },
     {
-     "title": "汇川技术刘东旭：制造系统如生命体，智能需贯通“大脑”到“末梢”",
-     "link": "http://www.eeo.com.cn/2026/1209/1118355.shtml",
-     "pubDate": "Wed, 09 Dec 2026 09:39:40 +0800",
-     "summary": "汇川技术刘东旭发表演讲指出，新一代智能制造要建设的就是一套能够持续感知、判断、执行和优化的生产系统，对于工业技术企业来说，持续创新也需要理解这些系统的问题，让技术的突破能够帮助我们的客户形成更稳定、更有韧性的制造能力。",
-     "source": "经济观察网",
-     "zh": "汇川技术刘东旭：制造系统如生命体，智能需贯通“大脑”到“末梢”"
+     "title": "谁在批量制造“AI卖家秀”？低质内容充斥电商平台 只生成、不标识乱象待解",
+     "link": "https://finance.eastmoney.com/news/1355,202612093950947665.html",
+     "pubDate": "Wed, 09 Dec 2026 09:34:00 +0800",
+     "summary": "一张商品图，有多少是真实的？ 近日，《科创板日报》记者注意到，社交平台上关于电商AI商品图的讨论逐渐增多。从AI模特图、商品场景图到营销视频，AI正被商家用于商品展示的不同环节。不少消费者发现，商品详情页的图片难以分辨是否经过AI加工，甚至连买家秀也出现了疑似AI生成的内容。 商家获得了更低成本的素材制作方式，消费者却面临一个更实际的问题：当一张商品图越来越难分辨是实拍还是AI生成，它还能在多大程度上作为购买依据？ 当消费者开始不相信商品图：卖家秀、买家秀都可能是AI？ 近日，《科创板日报》记者在小红书等社交媒体上注意到，越来越多消费者开始吐槽电商平台上商家滥用AI生成商品图。 据记者观察，消",
+     "source": "东方财富资讯",
+     "zh": "谁在批量制造“AI卖家秀”？低质内容充斥电商平台 只生成、不标识乱象待解"
     },
     {
      "title": "千亿市值解禁压顶：SpaceX下一批限售股周二释放",
@@ -2289,12 +2329,12 @@
      "zh": "American Tower CEO expects faster growth in 2027, eyes opportunities from SpaceX and AI"
     },
     {
-     "title": "一个孩子被养废的标志：能力弱、脾气大、说不得",
-     "link": "http://www.eeo.com.cn/2026/1209/1105394.shtml",
-     "pubDate": "Wed, 09 Dec 2026 09:31:01 +0800",
-     "summary": "真正的教育从不是替孩子做好一切，而是让孩子学会自己撑伞，去面对难题、面对风雨。",
-     "source": "经济观察网",
-     "zh": "一个孩子被养废的标志：能力弱、脾气大、说不得"
+     "title": "中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%",
+     "link": "https://wallstreetcn.com/articles/3787661",
+     "pubDate": "Wed, 09 Dec 2026 09:30:54 +0800",
+     "summary": "国家统计局周一（12月9日）公布数据显示，11月全国居民消费价格指数（CPI）同比上涨0.6%，涨幅较上月收窄0.1个百分点，环比下降0.2%。扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。 同比来看，数据存储设备、平板电脑、计算机和移动电话机价格本月分别上涨40.3%、27.6%、22.9%和18.3%，四项合计影响CPI同比上涨约0.28个百分点；黄金饰品价格由上月上涨4.5%转为下降8.5%，为2022年3月以来首次转降。 数据还显示，工业生产者出厂价格指数（PPI）同比上涨5.3%，涨幅比上月回落0.4个百分点；环比由上月上涨0.7%转为下降0.3%。 有色金属冶炼和",
+     "source": "华尔街见闻",
+     "zh": "中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%"
     },
     {
      "title": "国家统计局：11月CPI同比上涨0.6% PPI同比上涨5.3%",
@@ -2305,12 +2345,12 @@
      "zh": "国家统计局：11月CPI同比上涨0.6% PPI同比上涨5.3%"
     },
     {
-     "title": "马斯克在Terafab建了一台粒子加速器？大摩：他可能想自己造EUV光源",
+     "title": "一个“神秘圆环”暴露马斯克的芯片野心：自建光刻机光源？",
      "link": "https://wallstreetcn.com/articles/3787657",
      "pubDate": "Wed, 09 Dec 2026 09:30:10 +0800",
-     "summary": "马斯克可能要在得克萨斯建一台粒子加速器，用来给芯片制造提供光源。摩根士丹利在12月7日发布的研报中提出这一推测，SpaceX 的 Terafab 芯片工厂效果图上出现了一个环形结构，多位观察者据此猜测园区地下将安装加速器，公司尚未公开回应。 马斯克本人曾在2026年8月于 X 平台回复用户提问。当时有用户写道“效果图下面是不是有个粒子加速器？”以及“看起来像一台同步加速器，马斯克是要造一台基于自由电子激光器的 EUV 设备吗？”马斯克只回了三个字母加三个词：“FEL FTW”（Free Electron Lasers For The Win，即自由电子激光赢了）。 摩根士丹利维持对 Space",
+     "summary": "马斯克可能要在得克萨斯建一台粒子加速器，用来给芯片制造提供光源。摩根士丹利在12月7日发布的研报中提出这一推测，SpaceX 的 Terafab 芯片工厂效果图上出现了一个环形结构，多位观察者据此猜测园区地下将安装加速器，公司尚未公开回应。 马斯克本人曾在2026年8月于 X 平台回复用户提问。当时有用户写道“效果图下面是不是有个粒子加速器？”以及“看起来像一台同步加速器，马斯克是要造一台基于自由电子激光器的 EUV 光刻机设备吗？”马斯克只回了三个字母加三个词：“FEL FTW”（Free Electron Lasers For The Win，即自由电子激光赢了）。 摩根士丹利维持对 Sp",
      "source": "华尔街见闻",
-     "zh": "马斯克在Terafab建了一台粒子加速器？大摩：他可能想自己造EUV光源"
+     "zh": "一个“神秘圆环”暴露马斯克的芯片野心：自建光刻机光源？"
     },
     {
      "title": "12月9日集合竞价：长虹美菱4连板 西安饮食3连板",
@@ -2385,14 +2425,6 @@
      "zh": "Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’"
     },
     {
-     "title": "中科曙光将发布新品 部分性能参数对标英伟达NVL72",
-     "link": "https://stock.eastmoney.com/news/11219,202612093950734211.html",
-     "pubDate": "Wed, 09 Dec 2026 08:48:27 +0800",
-     "summary": "财联社记者从接近 中科曙光 的人士处获悉， 中科曙光 即将发布搭载国产全新GPU的系列超节点产品。其中，旗舰产品在峰值算力、HBM带宽等核心维度上，可部分对标 英伟达 GB300 NVL72。相关产品的具体规格及性能表现尚待正式发布。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "中科曙光将发布新品 部分性能参数对标英伟达NVL72"
-    },
-    {
      "title": "美光酝酿千亿美元级回购？市场却“无人相信”",
      "link": "https://wallstreetcn.com/articles/3787654",
      "pubDate": "Wed, 09 Dec 2026 08:47:10 +0800",
@@ -2433,14 +2465,6 @@
      "zh": "Petco expects Q4 adjusted EBITDA of $94M-$98M as full-year EBITDA outlook narrows to $415M-$419M"
     },
     {
-     "title": "AOC放弃竞选总统，美国民主党2028之争格局大变",
-     "link": "https://wallstreetcn.com/articles/3787652",
-     "pubDate": "Wed, 09 Dec 2026 08:32:15 +0800",
-     "summary": "纽约众议员Alexandria Ocasio-Cortez宣布竞选参议员席位而非角逐总统宝座，这一决定在民主党2028年总统初选正式启动之前，已令其格局骤然洞开。 据华尔街日报周二报道，Ocasio-Cortez长期被视为民主党左翼在下届大选中的领跑者，民调持续将其列于预期参选人的前列。她在2026年中期选举期间走遍全国、举办大规模集会、为党内候选人募集数百万美元资金，进一步扩大了自己的全国影响力。如今她转战参议院，左翼选民的争夺随即陷入真空。 这一空缺对整个民主党初选格局均产生了重塑效应。民主党战略人士指出， AOC的退出一方面为温和派候选人打开了争取进步选民的空间，另一方面也在左翼内部引发",
-     "source": "华尔街见闻",
-     "zh": "AOC放弃竞选总统，美国民主党2028之争格局大变"
-    },
-    {
      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
      "pubDate": "Wed, 09 Dec 2026 00:31:00 GMT",
@@ -2449,44 +2473,12 @@
      "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
     },
     {
-     "title": "力拓计划投资29亿美元扩建犹他州肯尼科特铜矿，矿山寿命将延至2041年",
-     "link": "https://wallstreetcn.com/articles/3787646",
-     "pubDate": "Wed, 09 Dec 2026 08:28:31 +0800",
-     "summary": "在工业金属需求攀升及美国政府推动本土供应链安全的背景下，力拓集团宣布了一项扩大美国本土铜产能的重大投资。 北京时间12月9日，全球矿业巨头力拓（Rio Tinto Group） 宣布计划斥资29亿美元扩建位于美国犹他州的Kennecott铜矿。 这项扩建计划将该矿山的开采寿命延长至2041年，并为该矿区额外增加200万吨的铜产量。 随着电气化进程加快和人工智能的兴起不断推高铜需求， 该项目也有望成为首批受益于新许可法案的本土采矿项目之一。 美国国家能源主导委员会执行主任Jarrod Agen表示，力拓对该矿山扩建的投资将创造新的就业机会，推动当地社区发展，并强化美国的供应链。他同时指出， 得益",
-     "source": "华尔街见闻",
-     "zh": "力拓计划投资29亿美元扩建犹他州肯尼科特铜矿，矿山寿命将延至2041年"
-    },
-    {
      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
      "pubDate": "Wed, 09 Dec 2026 00:23:14 GMT",
      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
      "source": "CNBC",
      "zh": "Chinese CEO charged with conspiracy to divert Nvidia tech to China"
-    },
-    {
-     "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
-     "link": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Wed, 09 Dec 2026 00:01:00 GMT",
-     "summary": "With debate raging about the threat that AI is posing to cryptography, payments blockchain Tempo has brought together the likes of BitGo, Coinbase and Stripe to a post-quantum readiness group.",
-     "source": "Finextra",
-     "zh": "Stripe-backed blockchain Tempo launches post-quantum security group"
-    },
-    {
-     "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-     "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-     "pubDate": "Tue, 08 Dec 2026 23:41:07 GMT",
-     "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-     "source": "CNBC",
-     "zh": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
-    },
-    {
-     "title": "Congress scrambles to avoid government shutdown looming days away",
-     "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-     "pubDate": "Tue, 08 Dec 2026 23:16:52 GMT",
-     "summary": "The House and Senate are on different pages with the U.S. government just days away from shutting down.",
-     "source": "CNBC",
-     "zh": "Congress scrambles to avoid government shutdown looming days away"
     }
    ]
   },

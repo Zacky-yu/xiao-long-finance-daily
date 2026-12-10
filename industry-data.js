@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/10 14:10:05",
+ "generated_at": "2026/12/10 14:29:42",
  "recent_days": 7,
  "industries": [
   {
@@ -658,6 +658,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Xpeng GX hits 40,000 deliveries as flagship SUV ramps up at home and abroad",
+     "link": "https://cnevpost.com/2026/12/10/xpeng-gx-hits-40000-deliveries/",
+     "pubDate": "Thu, 10 Dec 2026 06:15:58 +0000",
+     "summary": "The 6-seat full-size SUV reached the milestone in less than 7 months after launch, less than 2 months after surpassing 30,000 deliveries. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "小鹏GX交付4万辆 旗舰SUV国内外发力"
+    },
+    {
      "title": "CATL begins batch production of sodium-ion energy storage systems, ships first products",
      "link": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/",
      "pubDate": "Thu, 10 Dec 2026 05:06:39 +0000",
@@ -802,14 +810,6 @@ window.INDUSTRY_DATA = {
      "zh": "吉利银河推出M8 5座插电式混合动力SUV，扩大旗舰阵容"
     },
     {
-     "title": "Nio, Xpeng and Li Auto address chip supply concerns, say key products remain on track",
-     "link": "https://cnevpost.com/2026/12/09/nio-xpeng-li-auto-address-chip-supply-concerns/",
-     "pubDate": "Wed, 09 Dec 2026 13:02:30 +0000",
-     "summary": "Xpeng and Li Auto said production and supply of their driver-assistance chips remain normal, following similar comments from Nio last week. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "蔚来、小鹏和理想汽车解决芯片供应问题，表示关键产品仍处于正轨"
-    },
-    {
      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
      "pubDate": "Tue, 08 Dec 2026 23:54:44 +0000",
@@ -857,6 +857,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "South Korea launches final solar tender under RPS scheme with no capacity cap",
+     "link": "https://www.pv-magazine.com/2026/12/10/south-korea-launches-final-solar-tender-under-rps-scheme-with-no-capacity-cap/",
+     "pubDate": "Thu, 10 Dec 2026 06:27:38 +0000",
+     "summary": "South Korea has launched its second solar tender of 2026 without a procurement capacity limit. The government has set a ceiling price of KRW 146.915 ($0.10)/kWh for new installations and will apply higher price ceilings to older operational PV plants to encourage their transition to long-term contra",
+     "source": "pv magazine",
+     "zh": "韩国根据 RPS 计划启动最终太阳能招标，无容量上限"
+    },
     {
      "title": "China completes full-load testing of 8 MW high-temperature heat pump with molten salt storage",
      "link": "https://www.pv-magazine.com/2026/12/10/china-completes-full-load-testing-of-8-mw-high-temperature-heat-pump-with-molten-salt-storage/",
@@ -1064,14 +1072,6 @@ window.INDUSTRY_DATA = {
      "summary": "US nonprofit organisation Siting Solutions for America has launched a campaign targeting energy siting and permitting policy reforms at the state level.",
      "source": "PV Tech",
      "zh": "BAAJA 之后，美国非营利组织发起州级能源选址改革"
-    },
-    {
-     "title": "Germany expects renewables to supply 59% of electricity in 2026",
-     "link": "https://www.pv-magazine.com/2026/12/09/germany-expects-renewables-to-supply-59-of-electricity-in-2026-2/",
-     "pubDate": "Wed, 09 Dec 2026 15:00:00 +0000",
-     "summary": "The German government forecasts 314.5 TWh of renewable electricity generation in 2026, up 7.9% year over year, with solar power output expected to reach 105.6 TWh and photovoltaic installations to add 18.5 GW. The post Germany expects renewables to supply 59% of electricity in 2026 appeared first on",
-     "source": "pv magazine",
-     "zh": "德国预计2026年可再生能源将供应59%的电力"
     },
     {
      "title": "NextPower Energy Storage targets 20-30% growth, standalone division gaining traction post-acquisition",
@@ -1554,6 +1554,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+     "pubDate": "Thu, 10 Dec 2026 11:50:08 +0530",
+     "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS S",
+     "source": "The Hacker News",
+     "zh": "黑客利用思科安全电子邮件网关漏洞授予完全根访问权限"
+    },
+    {
      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
      "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
      "pubDate": "Wed, 09 Dec 2026 18:05:10 -0500",
@@ -1722,14 +1730,6 @@ window.INDUSTRY_DATA = {
      "zh": "2027 年 AI 渗透测试的 5 大预测"
     },
     {
-     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-     "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-     "pubDate": "Wed, 09 Dec 2026 16:56:24 +0530",
-     "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micro",
-     "source": "The Hacker News",
-     "zh": "关键的 ASP.NET NemesIIS 漏洞在披露后数小时内就引发了利用尝试"
-    },
-    {
      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
      "pubDate": "Wed, 09 Dec 2026 02:00:00 GMT",
@@ -1761,6 +1761,70 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "英伟达回应 1.17TB 数据泄露：绝大部分信息来自第三方供应商",
+     "link": "https://www.ithome.com/1/039/770.htm",
+     "pubDate": "Thu, 10 Dec 2026 06:24:38 GMT",
+     "summary": "IT之家 12 月 10 日消息，路透社今天（12 月 10 日）发布博文，针对近期某网络勒索组织公布的数据泄露，英伟达回应称大部分来自第三方供应商网络， 目前没有迹象显示黑客掌握了英伟达的客户或员工数据。 据网络犯罪研究平台 eCrime.ch 梳理的时间线，该事件关联名为 The Gentlemen 的组织，该组织 11 月 18 日在其网站发帖，声称窃取了 321,050 个文件，约 1.17TB 的英伟达数据。而该组织自 2025 年 9 月出现以来，已攻击超过 1200 家机构。 IT之家翻译英伟达发言人回应如下： 攻击者提供的大部分英伟达信息都是来自第三方供应商环境的技术信息。我们",
+     "source": "IT之家",
+     "zh": "英伟达回应 1.17TB 数据泄露：绝大部分信息来自第三方供应商"
+    },
+    {
+     "title": "英国公司推出“颠覆性”电动汽车架构：前后排背对背，小车也能塞下 100 度电池",
+     "link": "https://www.ithome.com/1/039/769.htm",
+     "pubDate": "Thu, 10 Dec 2026 06:22:40 GMT",
+     "summary": "IT之家 12 月 10 日消息，当地时间 9 日，据英媒 Autocar 报道，英国研究公司 Prism 推出了一套颠覆性电动汽车架构，将电池移至底盘中央，并反向布置后排座椅，让后排乘客 背对行驶方向乘坐 。这套设计有望推动电动小车进一步普及，同时显著提升能效。 这套设计能够降低车身重量、延长续航里程并削减制造成本。Prism 创始人兼出资人弗雷迪 · 佩奇-罗伯茨说：“电动汽车转型至今，对小型车而言反倒像是在倒退。高速巡航时续航里程很短，后排空间不如以往，售价还远高于油车（IT之家注：在当地）。我们相信，这些问题都可以改变。” 整套设计的关键在于中置梯形电池组。电池横向安装在一体式钢制车身",
+     "source": "IT之家",
+     "zh": "英国公司推出“颠覆性”电动汽车架构：前后排背对背，小车也能塞下 100 度电池"
+    },
+    {
+     "title": "越来越多的科技公司开始把摩天大楼横着放了……",
+     "link": "https://www.huxiu.com/article/4912326.html?f=rss",
+     "pubDate": "Thu, 10 Dec 2026 14:20:02 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：创新区研究组 最近我们发现， 长度超过高度的楼，开始在全球最繁忙的城市里纷纷冒出来。 最典型的一栋，是谷歌在伦敦国王十字区建的那座新总部，也是谷歌和DeepMind的新总部，今年3月正式定名：Platform 37。 名字一半是玩笑，楼旁边就是国王十字车站的站台；另一半是致敬：2016年AlphaGo对李世石的第二局，第37手。那一手落下时，现场的职业棋手解说都以为是失误。 后来它赢了。 这栋楼本身，就是建筑界的“第37手”。 它站在欧洲最贵的地皮之一上，高72米，只有11层，却长达330米。把它竖起来，比伦敦第一高楼碎片大厦（310米）还要高",
+     "source": "虎嗅",
+     "zh": "越来越多的科技公司开始把摩天大楼横着放了……"
+    },
+    {
+     "title": "一加 Turbo 7 系列手机上架官网：设有 PIN 接口，决胜紫等多款配色",
+     "link": "https://www.ithome.com/1/039/768.htm",
+     "pubDate": "Thu, 10 Dec 2026 06:18:36 GMT",
+     "summary": "IT之家 12 月 10 日消息，一加 Turbo 7 系列手机将于本月发布，目前已上架官网并开启预约，分为标准版和 Pro。 其中，一加 Turbo 7 Pro 提供决胜紫、曜影灰、追光白三款配色，采用矩形相机 DECO 设计并设有风道， 机型右侧设有 PIN 接口 ，可以连接风扇装置，相当于将内置风扇修改为外置风扇，从而提高手机的散热能力。此外，一加 Turbo 7 标准版目前仅公布一款极速黑配色。 ▲ 一加 Turbo 7 Pro ▲ 一加 Turbo 7 Pro ▲ 一加 Turbo 7 今日早些时候，一加 Turbo 7 Pro 已官宣全新「风神战甲散热系统」，明天 10:00 举行",
+     "source": "IT之家",
+     "zh": "一加 Turbo 7 系列手机上架官网：设有 PIN 接口，决胜紫等多款配色"
+    },
+    {
+     "title": "Omdia 称 MacBook Neo 撬动 2026Q3 美国 PC 市场，助推苹果登顶第一宝座",
+     "link": "https://www.ithome.com/1/039/767.htm",
+     "pubDate": "Thu, 10 Dec 2026 06:14:55 GMT",
+     "summary": "IT之家 12 月 10 日消息，市场调查机构 Omdia 昨日（12 月 9 日）发布博文，2026 年第三季度美国 PC 出货量（不含平板）为 1,530 万台，同比下降 13.6%。但受内存成本上涨推高售价影响，营收达 190 亿美元 （IT之家注：现汇率约合 1,270.24 亿元人民币） ，逆势增长 17.0%。 Omdia 预测，2026 年美国 PC 出货量将下降 9.9%，2027 年再降 8.1%，年出货量跌破 6,000 万台，市场有望在 2028 年恢复增长。其中，2026 年第四季度预计下滑 20.2%，2027 年上半年下滑 15.7%。 报告指出，供应商优先保障 A",
+     "source": "IT之家",
+     "zh": "Omdia 称 MacBook Neo 撬动 2026Q3 美国 PC 市场，助推苹果登顶第一宝座"
+    },
+    {
+     "title": "分形工艺推出 Torrent 2 机箱：双 200mm 风扇 + 导流结构，1249 元起",
+     "link": "https://www.ithome.com/1/039/766.htm",
+     "pubDate": "Thu, 10 Dec 2026 06:14:21 GMT",
+     "summary": "IT之家 12 月 10 日消息，Fractal Design（分形工艺）昨日正式推出了机箱新品 Torrent 2。这一型号采用以气流散热为核心的设计， 出厂配备两把 200mm 风扇 ，结合内部导流结构，打造顺畅的横向风道。 该机箱三维 494×246×512 (mm)，体积 60.3L，拥有 7 条扩展槽。其 兼容 E-ATX 主板 ，留有 35mm 理线空间，支持背插款式；扩展卡限长 378mm、ATX 电源限长 251mm、处理器散热器限高 188mm；提供 2 个 3.5\" / 2.5\" 盘位、2 个 2.5\" 盘位。 除前方外，Torrent 2 还可在后方安装 1 颗 120m",
+     "source": "IT之家",
+     "zh": "分形工艺推出 Torrent 2 机箱：双 200mm 风扇 + 导流结构，1249 元起"
+    },
+    {
+     "title": "EU Employment Commissioner Roxana Mînzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules (Barbara Moens/Financial Times)",
+     "link": "https://www.techmeme.com/261210/p5#a261210p5",
+     "pubDate": "Thu, 10 Dec 2026 01:10:13 -0500",
+     "summary": "Barbara Moens / Financial Times : EU Employment Commissioner Roxana M&icirc;nzatu says companies should not delegate HR processes to AI without human oversight as the EC prepares workplace AI rules &nbsp; &mdash;&nbsp; Employment commissioner Roxana M&icirc;nzatu says companies should not delegate H",
+     "source": "Techmeme",
+     "zh": "欧盟就业专员 Roxana Mînzatu 表示，在欧盟委员会制定工作场所人工智能规则之际，公司不应在没有人工监督的情况下将人力资源流程委托给人工智能（Barbara Moens/金融时报）"
+    },
+    {
+     "title": "我国汽车 1 至 11 月出口量首次突破千万辆，新能源汽车占比过半",
+     "link": "https://www.ithome.com/1/039/765.htm",
+     "pubDate": "Thu, 10 Dec 2026 06:07:23 GMT",
+     "summary": "IT之家 12 月 10 日消息，据央视新闻报道，记者今天（10 日）从中国汽车工业协会获悉， 今年 1 至 11 月，我国汽车出口量首次突破 1000 万辆 ，其中新能源汽车出口占比过半，我国汽车出海实现了数量和结构的双突破。 IT之家从最新数据获悉，今年 1 至 11 月，我国汽车出口 1030.3 万辆，同比增长 62.4%。 从整体规模看，五年前的 2021 年，我国汽车出口首次突破 200 万辆后，随后年度出口量接连突破 300 万辆、400 万辆、500 万辆、700 万辆大关。 从类型上看，2026 年 1 至 11 月，新能源汽车出口 517.4 万辆，同比增长 1.2 倍，占",
+     "source": "IT之家",
+     "zh": "我国汽车 1 至 11 月出口量首次突破千万辆，新能源汽车占比过半"
+    },
     {
      "title": "Sam's Club Promo Codes and Membership Deals for December 2026",
      "link": "https://www.wired.com/story/sams-club-coupon/",
@@ -1794,20 +1858,20 @@ window.INDUSTRY_DATA = {
      "zh": "Ruggable 折扣代码：30% 折扣2026年12月"
     },
     {
-     "title": "Chirp Discount Codes: 67% Off",
-     "link": "https://www.wired.com/story/chirp-discount-code/",
+     "title": "Factor Promo Code: 50% Off Off Meal Prep",
+     "link": "https://www.wired.com/story/factor-promo-code/",
      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
-     "summary": "Use these verified Chirp coupon codes and shopping tips to score up to 67% off wheels, up to 50% off refurbished products, and more.",
+     "summary": "Make meal prep easier for any dietary need while enjoying great savings with our hand-picked Factor discount codes this December 2026.",
      "source": "WIRED",
-     "zh": "Chirp 折扣代码：67% 折扣"
+     "zh": "Factor 促销代码：Meal Prep 50% 折扣"
     },
     {
-     "title": "Barkbox Promo Codes and Discounts: Up to 50% Off",
-     "link": "https://www.wired.com/story/barkbox-promo-code/",
+     "title": "Vivid Seats Promo Codes and Deals: Get 10% Off",
+     "link": "https://www.wired.com/story/vivid-seats-promo-code/",
      "pubDate": "Thu, 10 Dec 2026 06:00:00 +0000",
-     "summary": "Save on Barkbox subscriptions, including monthly themed collections of plush toys, tough chews, and healthy snacks designed to keep your pup’s tail wagging.",
+     "summary": "Whether you are heading to a sold-out concert or a championship game, use a Vivid Seats discount code to secure your seats for less this December 2026.",
      "source": "WIRED",
-     "zh": "Barkbox 促销代码和折扣：最高 50% 折扣"
+     "zh": "Vivid Seats 促销代码和优惠：享受 10% 折扣"
     },
     {
      "title": "中国厨师纽约遇害",
@@ -1850,30 +1914,6 @@ window.INDUSTRY_DATA = {
      "zh": "俄罗斯和哈萨克斯坦的客服多语言合规新规下，我们这种小团队该怎么调整？"
     },
     {
-     "title": "微软 12 月更新修复 SQL Server 问题，曾承认 10 月 Win11 更新拖慢性能",
-     "link": "https://www.ithome.com/1/039/756.htm",
-     "pubDate": "Thu, 10 Dec 2026 05:49:05 GMT",
-     "summary": "IT之家 12 月 10 日消息，科技媒体 bleepingcomputer 昨日（12 月 9 日）发布博文，报道称微软更新官方支持文档， 确认 12 月 Windows 11 更新已修复 SQL Server 性能问题。 IT之家援引微软官方文档信息，微软承认部分 Windows 11 用户安装 10 月 13 日发布的 KB5127648 更新后，为 SQL Server 链接服务器查询而创建的连接，在查询完成后可能仍保持打开状态。随着执行更多查询，与外部数据库的连接可能会不断累积，长时间运行后，这可能会降低服务器性能。 微软周二确认，安装 2026 年 12 月累积更新后，问题已得到解",
-     "source": "IT之家",
-     "zh": "微软 12 月更新修复 SQL Server 问题，曾承认 10 月 Win11 更新拖慢性能"
-    },
-    {
-     "title": "因检测到“可疑活动”，日本国税厅官网暂停服务",
-     "link": "https://www.ithome.com/1/039/755.htm",
-     "pubDate": "Thu, 10 Dec 2026 05:47:04 GMT",
-     "summary": "IT之家 12 月 10 日消息，当地时间 12 月 9 日晚上 11 时后，日本国税厅宣布官方网站暂时停止服务，电子申报系统 e-Tax 的综合门户网站“e-Tax 主页”也无法访问。 当地时间今天（10 日）上午 10 时许，日本国税厅公布的原因是 检测到了可疑通信 ，目前正对设备进行维护。 不过，纳税申报表制作工具和网页版 e-Tax 软件仍可使用。用户可以通过替代页面提供的直达链接登录系统、制作申报表。受到影响的是国税厅官网和 e-Tax 网站上的信息内容，各项工具的 FAQ 目前均无法查看。 在正式停止服务之前，日本国税厅网站从 9 日上午起就出现了部分站内搜索结果无法正常显示的情况",
-     "source": "IT之家",
-     "zh": "因检测到“可疑活动”，日本国税厅官网暂停服务"
-    },
-    {
-     "title": "Slimbook 发布第 3 代 EVO 笔记本电脑，搭载 AMD 锐龙 AI 9 HX 470 处理器",
-     "link": "https://www.ithome.com/1/039/754.htm",
-     "pubDate": "Thu, 10 Dec 2026 05:41:33 GMT",
-     "summary": "IT之家 12 月 10 日消息，西班牙 Linux 兼容硬件制造商 Slimbook 当地时间昨日宣布推出第 3 代 EVO 笔记本电脑。其基于 AMD 锐龙 AI 9 HX 470 处理器，提供 14\" / 15.3\" 双版本。 IT之家了解到，上代 EVO 笔电采用的是 AMD 锐龙 AI 9 365 处理器，这意味着第三代产品 在 CPU、GPU、NPU 性能上实现了小幅而全面的升级 。 第三代 EVO 采用铝合金机身，配备 2 个 DDR5 SO-DIMM 内存插槽、2 个 M.2 PCIe Gen4 NVMe SSD 盘位，提供丰富的扩展性。 14\" 机型配备 2880×1800 ",
-     "source": "IT之家",
-     "zh": "Slimbook 发布第 3 代 EVO 笔记本电脑，搭载 AMD 锐龙 AI 9 HX 470 处理器"
-    },
-    {
      "title": "巨头收权AI：阿里押办公，字节追SOTA",
      "link": "https://www.huxiu.com/article/4912420.html?f=rss",
      "pubDate": "Thu, 10 Dec 2026 13:41:31 +0800",
@@ -1906,14 +1946,6 @@ window.INDUSTRY_DATA = {
      "zh": "巴基斯坦 COD 覆盖到二三线城市，人手不够该怎么排？"
     },
     {
-     "title": "台积电 2026 年 11 月营收 5619.07 亿新台币，同比增长 63.5%",
-     "link": "https://www.ithome.com/1/039/752.htm",
-     "pubDate": "Thu, 10 Dec 2026 05:34:47 GMT",
-     "summary": "IT之家 12 月 10 日消息，台积电 12 月 10 日公布的数据显示，公司 2026 年 11 月营收为 5,619.1 亿新台币 （IT之家注：现汇率约合 1,136.74 亿元人民币） ，上年同期为 3,436.1 亿新台币 （现汇率约合 695.12 亿元人民币） ，同比增幅约为 63.5%，延续了强劲的增长势头。 从增量来看，单月营收较上年同期增加约 2,183 亿新台币 （现汇率约合 441.62 亿元人民币） 。在人工智能与高性能计算领域的持续拉动下，全球市场对先进制程芯片的需求依然旺盛。 业界普遍认为，随着 AI 服务器、数据中心及高端智能终端对先进制程产能的需求不断攀升，",
-     "source": "IT之家",
-     "zh": "台积电 2026 年 11 月营收 5619.07 亿新台币，同比增长 63.5%"
-    },
-    {
      "title": "Coupang 入驻三个月，回款周期比结算说明多出两周，是物流签收节点卡住了吗？",
      "link": "https://www.baijing.cn/question/639296",
      "pubDate": "Thu, 10 Dec 2026 05:32:53 +0000",
@@ -1930,14 +1962,6 @@ window.INDUSTRY_DATA = {
      "zh": "巴基斯坦素材本地化后付费率反降，是内容调性不对还是支付引导出问题？"
     },
     {
-     "title": "微软 DirectX 12 神经渲染实测：新接口让游戏 AI 推理最高提速 9.6 倍",
-     "link": "https://www.ithome.com/1/039/750.htm",
-     "pubDate": "Thu, 10 Dec 2026 05:26:37 GMT",
-     "summary": "IT之家 12 月 10 日消息，基准测试软件 Evolve 的开发商 Traverse Research 于 12 月 7 日发布报告，测试了微软 DirectX 12 着色器模型 6.10 版本中引入的“线性代数”（LinAlg）接口， 结果显示在 AI 神经网络推理这一环节，相比较传统方式，新接口最高可以提升 9.6 倍。 IT之家注：“线性代数”是微软 DirectX 12 新增的接口， 随 1.621 版 Agility SDK 和 6.10 版着色器模型（Shader Model）一同发布 ，让游戏在着色器里直接调用显卡的专用矩阵运算硬件，去跑神经网络。 神经网络的核心是大量矩阵乘",
-     "source": "IT之家",
-     "zh": "微软 DirectX 12 神经渲染实测：新接口让游戏 AI 推理最高提速 9.6 倍"
-    },
-    {
      "title": "房地产，互联网AI，一个猎头的八年",
      "link": "https://www.huxiu.com/article/4912407.html?f=rss",
      "pubDate": "Thu, 10 Dec 2026 13:26:18 +0800",
@@ -1949,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
      "link": "https://awill.co/uwb-pt1",
      "pubDate": "Thu, 10 Dec 2026 05:26:16 +0000",
-     "summary": "an introduction to magical technology known as ultra-wideband(uwb). Comments URL: https://news.ycombinator.com/item?id=50833907 Points: 5 # Comments: 2",
+     "summary": "an introduction to magical technology known as ultra-wideband(uwb). Comments URL: https://news.ycombinator.com/item?id=50833907 Points: 8 # Comments: 3",
      "source": "Hacker News",
      "zh": "显示 HN：超宽带点。 1 – 工作原理"
     },
@@ -1960,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白，原文标题：《个人 AI 助手要亡了还是要狂了？》 个人AI助手还在起步。过去一年，降温的是靠一个助手打通各个应用、把交代的事从头办到尾的预期。我的长期判断是，每个人都会有几个常用的AI搭子。工作、生活里的事可以交给不同角色，想商量专业问题或聊心事也有熟悉的对象。它们各有名字、性格和固定的声线，凭长期记忆接得上以前的事。第二次遇到类似的事，人还愿不愿意回来找同一个助手，会决定这些产品怎么进入日常。 12月1日，京东的JoyAI开启邀请制公测。之后，《每日经济新闻》记者请它预约洗衣机清洗，助手追问需求后，在对话里生成了带默认地址的待支付订单。试到滴",
      "source": "虎嗅",
      "zh": "个人 AI 助手要亡了还是要狂了？"
-    },
-    {
-     "title": "美联储，正在制造一个更大的风险",
-     "link": "https://www.huxiu.com/article/4912371.html?f=rss",
-     "pubDate": "Thu, 10 Dec 2026 13:21:20 +0800",
-     "summary": "出品 | 妙投APP 作者 | 丁萍 头图 | 视觉中国 美联储加息的靴子落地了，但更大的风险可能还在后面。 北京时间12月10日凌晨，美联储宣布加息25个基点，将联邦基金利率目标区间上调至4.00%&mdash;4.25%。这一结果早已被市场消化，沃什在会议上也释放了一些偏鸽言论，但整体仍然偏鹰，主要体现在以下几点： （1） 紧缩方向形成高度共识 。此次加息获得了所有投票委员的一致支持； （2） 2027年仍有加息3次的可能 。在提交利率预测的18位美联储官员中，有9位认为明年需要净加息两次，8位认为需要净加息三次。这意味着，虽然市场已经基本交易了明年加息两次的预期，但美联储内部已有接近一半",
-     "source": "虎嗅",
-     "zh": "美联储，正在制造一个更大的风险"
     },
     {
      "title": "阿语短剧在沙特投放，为什么方言配音素材的完播率反而低于原声字幕版？",
@@ -1984,22 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "Angus Whitley / Bloomberg : Australia eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban &nbsp; &mdash;&nbsp; More Australian children are using Tiktok and Meta Platforms Inc.-owned Instagram and Facebo",
      "source": "Techmeme",
      "zh": "澳大利亚电子安全专员调查：16 岁以下社交媒体禁令后，更多 10 至 15 岁儿童报告访问 10 个受限平台中的 8 个（Angus Whitley/Bloomberg）"
-    },
-    {
-     "title": "再战热力追踪：开发者翻新 28 年前《极品飞车 3》游戏，4K 画质重温警匪追逐",
-     "link": "https://www.ithome.com/1/039/749.htm",
-     "pubDate": "Thu, 10 Dec 2026 05:08:55 GMT",
-     "summary": "IT之家 12 月 10 日消息，科技媒体 computerbase 昨日（12 月 9 日）发布博文，介绍由开发者 Onur Büyükçağlar 打造的开源项目， 全面升级《极品飞车 3：热力追踪》游戏体验。 IT之家注：《极品飞车 3：热力追踪》（Need for Speed III: Hot Pursuit）是 EA 旗下极品飞车系列的第三部正作，1998 年发售（距今约 28 年），主打跑车竞速与警匪追逐。 开发者通过调用 Claude AI 模型，以 VEG 的 Modern Patch 1.6.1 为基础， 让这款 1998 年的经典赛车游戏支持 4K、力反馈方向盘，还能在 P",
-     "source": "IT之家",
-     "zh": "再战热力追踪：开发者翻新 28 年前《极品飞车 3》游戏，4K 画质重温警匪追逐"
-    },
-    {
-     "title": "Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products (Jared Perlo/NBC News)",
-     "link": "https://www.techmeme.com/261209/p66#a261209p66",
-     "pubDate": "Wed, 09 Dec 2026 23:55:04 -0500",
-     "summary": "Jared Perlo / NBC News : Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products &nbsp; &mdash;&nbsp; The Barbie and Hot Wheels maker had planned to unveil its first AI-powered product by the end of 2",
-     "source": "Techmeme",
-     "zh": "美泰表示，出于安全考虑，该公司尚未开发任何人工智能玩具；美泰 (Mattel) 于 2025 年 6 月宣布与 OpenAI 合作，打造人工智能产品（Jared Perlo/NBC 新闻）"
     }
    ]
   },
@@ -2009,6 +2009,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Xiaomi 18 could get a smaller battery outside China",
+     "link": "https://www.gsmarena.com/xiaomi_18_could_get_a_smaller_battery_outside_china-news-75843.php",
+     "pubDate": "Thu, 10 Dec 2026 07:05:02 +0100",
+     "summary": "The Xiaomi 18 is set to debut in China later today, and the company has already confirmed several of its key specifications, including the battery capacity. Ahead of the launch, a new leak has revealed details about the global variant's battery, and it's not good news. According to tipster Kacper Sk",
+     "source": "GSMArena",
+     "zh": "小米 18 在中国以外地区可能会配备更小的电池"
+    },
     {
      "title": "Gemini for Home can now remember things for you and is available in more countries",
      "link": "https://www.androidauthority.com/gemini-for-home-expansion-new-features-3744913/",
@@ -2240,14 +2248,6 @@ window.INDUSTRY_DATA = {
      "summary": "The prediction market platform argues it is actually a publisher.",
      "source": "Engadget",
      "zh": "Polymarket 正在针对犹他州的禁令发起第一修正案辩护"
-    },
-    {
-     "title": "New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name",
-     "link": "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/",
-     "pubDate": "Wed, 09 Dec 2026 20:05:00 +0000",
-     "summary": "The latest Google Home update is now rolling out with more Gemini, Nest, and app updates, with two notable inclusions being saved information in Gemini as well as fixes for the all-too-common “Live video unavailable” error Nest Cam users run into. more…",
-     "source": "9to5Google",
-     "zh": "新的 Google Home 更新修复了“实时视频不可用”错误，让 Gemini 记住你的狗的名字"
     }
    ]
   },
@@ -2257,6 +2257,46 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Mag Mile Capital reports Q3 results",
+     "link": "https://seekingalpha.com/news/4681054-mag-mile-capital-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 01:26:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mag Mile Capital 报告第三季度业绩"
+    },
+    {
+     "title": "U.S. Air Force taps multiple companies for $16.1B propulsion program",
+     "link": "https://seekingalpha.com/news/4681049-us-air-force-taps-multiple-companies-for-161b-propulsion-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 01:19:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "美国空军与多家公司合作开发价值 16.1B 美元的推进项目"
+    },
+    {
+     "title": "台积电11月营收5619亿新台币，同比增63.5%、环比降4.3%，四季度目标进入最后冲刺",
+     "link": "https://wallstreetcn.com/articles/3787771",
+     "pubDate": "Thu, 10 Dec 2026 14:14:42 +0800",
+     "summary": "台积电2026年11月营收同比增长63.5%，延续了此前数月的高速增长态势。尽管月度环比出现小幅回落，但绝对规模仍创下历史单月第二高，全年累计收入亦刷新同期纪录。 12月10日，台积电公布营收报告显示， 11月合并营收约为新台币5619亿元，年增63.5%，月减4.3%。 这一数字与市场此前预期基本吻合，分析师普遍预计第四季度整体销售年增幅约63%。 前11个月累计营收达新台币50475.24 亿元，续创历年同期新高。随着10月与11月营收合计已达新台币11488亿元，台积电第四季财测达成率约介于66.5%至69.1%之间。这家全球最大晶圆代工厂此前预测第四季合并营收将在523亿至543亿美元",
+     "source": "华尔街见闻",
+     "zh": "台积电11月营收5619亿新台币，同比增63.5%、环比降4.3%，四季度目标进入最后冲刺"
+    },
+    {
+     "title": "Nscale halts key West Virginia data center construction for Anthropic amid cash crunch",
+     "link": "https://seekingalpha.com/news/4681051-nscale-halts-key-west-virginia-data-center-construction-for-anthropic-amid-cash-crunch?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 01:12:50 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "由于现金短缺，Nscale 停止了 Anthropic 西弗吉尼亚州主要数据中心的建设"
+    },
+    {
+     "title": "TSMC’s November sales jump 64% as AI chip demand remains strong",
+     "link": "https://seekingalpha.com/news/4681050-tsmcs-november-sales-jump-64-as-ai-chip-demand-remains-strong?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 01:05:53 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AI芯片需求依然强劲，台积电11月销售额大增64%"
+    },
     {
      "title": "TSMC’s November sales jump as AI chip demand stays strong",
      "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
@@ -2298,14 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "投资者摆脱美联储担忧，亚洲股市上涨"
     },
     {
-     "title": "Thrive Holdings affiliate Abode Parent prices $3.45B in notes",
-     "link": "https://seekingalpha.com/news/4681046-thrive-holdings-affiliate-abode-parent-prices-345b-in-notes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 00:36:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Thrive Holdings 附属公司 Abode Parent 在票据中定价 $3.45B"
-    },
-    {
      "title": "存储“超级周期”见顶了？手机闪存合约价两年来首次下跌",
      "link": "https://wallstreetcn.com/articles/3787770",
      "pubDate": "Thu, 10 Dec 2026 13:35:48 +0800",
@@ -2336,46 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
      "source": "Financial Times",
      "zh": "英伟达称其因延迟提交财务文件而因 Megaspeed 问题而被传唤"
-    },
-    {
-     "title": "“白宫股神”将成往事？美众议院通过法案：禁止议员和高官买股！",
-     "link": "https://finance.eastmoney.com/news/1959,202612103952187944.html",
-     "pubDate": "Thu, 10 Dec 2026 13:21:43 +0800",
-     "summary": "美国众议院周三通过了一项 扩大股票交易限制的法案 ， 旨在防止议员、总统、副总统和最高法院大法官利用其职位牟利 。 这项由威斯康星州共和党众议员Bryan Steil提出的法案以 296票赞成、126票反对 获得通过。 而佛罗里达州众议员Anna Paulina Luna提出的一项影响更为深远的股票交易法案以 242票赞成、177 票反对 未能获得通过。 由于两项议案都使用了快速审议程序，要求获得三分之二多数票，所以这两份共和党议员提出的议案，需要获得民主党支持才能通过。 Steil的法案将禁止国会议员、总统、副总统、最高法院大法官及其配偶和受抚养子女买入股票，但对通过 信托 方式炒股或以股票",
-     "source": "东方财富资讯",
-     "zh": "“白宫股神”将成往事？美众议院通过法案：禁止议员和高官买股！"
-    },
-    {
-     "title": "AI网络风险升温？特朗普牵头行业领袖开会 呼吁合力保护关键基础设施！",
-     "link": "https://stock.eastmoney.com/news/1416,202612103952188288.html",
-     "pubDate": "Thu, 10 Dec 2026 13:17:01 +0800",
-     "summary": "当地时间周三，在与美国总统特朗普及白宫 人工智能 （AI）工作组举行的会议上， 摩根大通 CEO杰米·戴蒙和 高盛 CEO大卫·所罗门等企业高管强调政府与企业必须密切合作，共同保护关键基础设施。 此次圆桌会议的与会者包括企业和金融界的领导人，会议召开之际，人们越来越担心黑客会利用 人工智能 （或特朗普所说的“超级智能”）来增强网络攻击。 该小组讨论了如何减轻 人工智能 对所谓“关键基础设施”构成的威胁。“关键基础设施”指的是对美国经济和安全至关重要的行业，例如 银行 业、能源和应急服务。这些系统一旦遭到成功入侵，可能会造成大范围的混乱，在某些情况下，还会对公共安全构成直接威胁。 据白宫发布的消",
-     "source": "东方财富资讯",
-     "zh": "AI网络风险升温？特朗普牵头行业领袖开会 呼吁合力保护关键基础设施！"
-    },
-    {
-     "title": "Sportsman's Warehouse raises FY2026 outlook to 1%-2% same-store sales and $32M-$35M adjusted EBITDA amid store closures",
-     "link": "https://seekingalpha.com/news/4681045-sportsmans-warehouse-raises-fy2026-outlook-to-1-percentminus-2-percent-same-store-sales-and?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 00:09:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Sportsman's Warehouse 将 2026 财年同店销售额展望上调至 1%-2%，因门店关闭而调整后 EBITDA 为 3200 万至 3500 万美元"
-    },
-    {
-     "title": "Adobe targets FY 2027 revenue of $27.9B-$28.1B while expecting ~3% ending ARR growth",
-     "link": "https://seekingalpha.com/news/4681044-adobe-targets-fy-2027-revenue-of-27_9b-28_1b-while-expecting-3-percent-ending-arr-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 00:09:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Adobe 的 2027 财年收入目标为 $27.9B-$28.1B，同时预计最终 ARR 增长约 3%"
-    },
-    {
-     "title": "Tesla Cybercab rides in Miami to begin Thursday at 11 a.m. ET",
-     "link": "https://seekingalpha.com/news/4681042-tesla-cybercab-rides-in-miami-to-begin-thursday-at-11-am-et?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 00:04:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Tesla Cyber​​cab 将于美国东部时间周四上午 11 点在迈阿密开始运营"
     },
     {
      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
@@ -2418,22 +2410,6 @@ window.INDUSTRY_DATA = {
      "zh": "小米公开约7000亿参数循环模型研究，大模型竞争延伸至参数复用"
     },
     {
-     "title": "海力士、华为连发“大招”！存储国产化空间充足(附股)",
-     "link": "https://finance.eastmoney.com/news/11139,202612103952170885.html",
-     "pubDate": "Thu, 10 Dec 2026 12:11:51 +0800",
-     "summary": "周四 高带宽内存 (HBM)概念大涨，截至午间收盘，个股方面， 香农芯创 、 盛美上海 等多股涨超10%； 北方华创 、 雅克科技 等涨停。 海力士、华为连发“大招” 消息面上，据界面新闻， SK海力士 正在研究下一代 高带宽内存 （HBM）设计思路，计划在HBM最底层的基底芯片中集成部分计算功能。公司内部越来越多观点认为，该设计可以同步提升能效与处理速度，同时缓解日益棘手的散热难题。 据了解， SK海力士 正探索分工架构：由内存承担简单运算，GPU负责复杂运算。其逻辑在于，HBM承载的大部分AI推理运算都属于简单的乘累加（MAC）运算。乘累加顾名思义，即乘法后求和，也是AI生成输出结果的推理",
-     "source": "东方财富资讯",
-     "zh": "海力士、华为连发“大招”！存储国产化空间充足(附股)"
-    },
-    {
-     "title": "罕见，白酒、半导体板块“齐飞”！机器人关键部件或现供给缺口，A股概念股稀缺",
-     "link": "https://stock.eastmoney.com/news/11134,202612103952171369.html",
-     "pubDate": "Thu, 10 Dec 2026 12:11:40 +0800",
-     "summary": "早盘大消费与大科技齐涨。 白酒 、 半导体 板块集体大涨 今日（12月10日）上午，A股市场出现近期罕见的一幕： 半导体 与 白酒 板块双双飙涨 。截至上午收盘， 白酒 指数大涨超3%，位居概念板块涨幅榜前列； 半导体 设备指数大涨超6%，居涨幅榜首位。 个股方面，白酒股中， 青海春天 、 酒鬼酒 、 舍得酒业 等个股涨停。 半导体设备 方面， 托伦斯 “20cm”涨停， 快克智能 、 北方华创 涨停， 拓荆科技 、 联动科技 等个股涨幅居前。 两大A股热门板块齐涨，各自逻辑并不相同。其中， 白酒板块博弈的是景气度见底。 德邦证券表示，白酒板块周期底部出清，龙头公司经营及现金流逐步企稳，叠加机",
-     "source": "东方财富资讯",
-     "zh": "罕见，白酒、半导体板块“齐飞”！机器人关键部件或现供给缺口，A股概念股稀缺"
-    },
-    {
      "title": "创业板涨超3%，科创50飙涨4%，半导体、算力硬件大爆发，恒科指涨1%，芯片股拉升",
      "link": "https://wallstreetcn.com/articles/3787757",
      "pubDate": "Thu, 10 Dec 2026 12:06:19 +0800",
@@ -2448,30 +2424,6 @@ window.INDUSTRY_DATA = {
      "summary": "英伟达在提交给美国证券交易委员会（SEC）的文件中披露， 公司薪酬委员会已将黄仁勋的年度基本工资下调至1美元，现金奖金暂停至2028财年结束，2028财年的年度高管薪酬评估中也不再授予新的股权奖励。这项决定由薪酬委员会提出，黄仁勋本人同意。 据路透社12月9日报道，这份文件同时包含一份延迟提交的季报，披露了内部调查中发现的财务报告内控缺陷。降薪与延迟披露发生在黄仁勋婚外情曝光之后。 降薪的账面力度不止于1美元年薪。文件显示，黄仁勋在11月11日辞去总裁兼CEO职务时，放弃了全部尚未归属的股权奖励，按当日收盘价计算价值约1.89亿美元。 英伟达股价的任何波动，对黄仁勋个人财富的影响都远超薪酬本身",
      "source": "华尔街见闻",
      "zh": "黄仁勋遭“断崖式”降薪！年薪降至1美元，未来一年也没有现金和股权激励"
-    },
-    {
-     "title": "底部拐点来临？多只白酒股涨停 板块业绩望持续向好",
-     "link": "https://finance.eastmoney.com/news/11139,202612103952163939.html",
-     "pubDate": "Thu, 10 Dec 2026 11:51:12 +0800",
-     "summary": "白酒 股12月10日早盘表现强势，板块中 酒鬼酒 、 舍得酒业 涨停 ； 水井坊 、 口子窖 、 老白干酒 、 泸州老窖 等跟涨。 白酒 已到底部拐点附近？ 综合 市场观点来看， 白酒 板块近期的走强，原因之一是行业悲观预期逐步释放。随着三季报披露结束，行业业绩压力、渠道调整等利空出清，板块已经走到周期底部拐点附近。 白酒股走出与基本面表现相反的行情在10月底尤其明显。2026年前三季度，19家A股白酒上市公司合计实现营业收入2655.08亿元， 同比下滑7.63% ；归母净利润973.68亿元， 同比下滑9.55% 。 这份行业近年来“最差”三季报集中披露后，市场并未因业绩下滑进一步抛售，反",
-     "source": "东方财富资讯",
-     "zh": "底部拐点来临？多只白酒股涨停 板块业绩望持续向好"
-    },
-    {
-     "title": "宇树科技王兴兴：具身智能“GPT时刻”基本接近临界点",
-     "link": "https://stock.eastmoney.com/news/11134,202612103952163561.html",
-     "pubDate": "Thu, 10 Dec 2026 11:46:28 +0800",
-     "summary": "12月10日，在杭州举办的国际 人工智能 开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示，具身智能 机器人 的“GPT 时刻”基本已接近临界点，最直接的证据是什么？大家可以关注海外头部的几家大模型公司——他们在 机器人 相关领域大规模、甚至可以说是疯狂地投入，自己造 机器人 、采集 海量数据 ，国内的大模型公司也在跟进。所以很大概率明年会给大家带来很多惊喜。 （文章来源：每日经济新闻）",
-     "source": "东方财富资讯",
-     "zh": "宇树科技王兴兴：具身智能“GPT时刻”基本接近临界点"
-    },
-    {
-     "title": "“任何让AI慢下来的事都是好事！”Gavin Baker：美债若飙至6%将非常棒，晶圆缺、电力紧将放缓AI泡沫",
-     "link": "https://wallstreetcn.com/articles/3787764",
-     "pubDate": "Thu, 10 Dec 2026 11:37:15 +0800",
-     "summary": "Atreides Management管理合伙人兼首席投资官Gavin Baker在摩根士丹利衍生品团队的对谈节目《Break the Playbook》中表示， 眼下制约AI扩张的晶圆短缺、电力短缺、监管阻力和融资成本上升，恰恰是防止行业滑向真正泡沫的力量。“任何让AI慢下来的事都是好事。” 他把当前与“真正的泡沫”划清界限：真正的泡沫出现在没有任何约束的环境里——十年期美债收益率不在5%，信用利差没有扩大，台积电和存储厂商疯狂扩产、涡轮机的叶片和导叶想造多少造多少。那种环境下才会出现过度建设，而“那不是我们的世界”。 该访谈于12月8日上线，由Iliana Bouzali主持，录制于纽约。",
-     "source": "华尔街见闻",
-     "zh": "“任何让AI慢下来的事都是好事！”Gavin Baker：美债若飙至6%将非常棒，晶圆缺、电力紧将放缓AI泡沫"
     },
     {
      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
@@ -2496,6 +2448,54 @@ window.INDUSTRY_DATA = {
      "summary": "The deflationary era is over and costs are rising everywhere",
      "source": "Financial Times",
      "zh": "日本在几十年的廉价生活后努力应对“全面通胀”"
+    },
+    {
+     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 02:00:00 GMT",
+     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+     "source": "MarketWatch",
+     "zh": "我今年 55 岁，继承了 850,000 美元的 IRA，并以 5.5% 的利率欠下 300,000 美元的房屋贷款。我应该还清抵押贷款吗？"
+    },
+    {
+     "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+     "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 01:45:00 GMT",
+     "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+     "source": "MarketWatch",
+     "zh": "我今年 68 岁，退休了，每年靠 98,000 美元生活。 400,000 美元的一次性和解会毁掉我的税金吗？"
+    },
+    {
+     "title": "Nscale halts construction of $45bn Anthropic data centre",
+     "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+     "pubDate": "Thu, 10 Dec 2026 01:44:48 GMT",
+     "summary": "Pause comes as UK start-up races to secure financing for flagship project",
+     "source": "Financial Times",
+     "zh": "Nscale 停止建造 450 亿美元的 Anthropic 数据中心"
+    },
+    {
+     "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+     "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 01:05:00 GMT",
+     "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+     "source": "MarketWatch",
+     "zh": "英伟达最终提交 10 季度财报，对股票波动和投资者诉讼发出警告"
+    },
+    {
+     "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+     "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 01:04:00 GMT",
+     "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+     "source": "MarketWatch",
+     "zh": "芯片制造商博通预计营收将翻倍，股价上涨"
+    },
+    {
+     "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+     "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 01:03:00 GMT",
+     "summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+     "source": "MarketWatch",
+     "zh": "Adobe 股价下跌，前景疲弱加剧软件行业的低迷"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/10 16:09:51",
+ "generated_at": "2026/12/10 16:14:16",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "浪潮信息发布GW级集装箱AIDC方案：开放的MW级算力单元，分期建设GW级智算中心",
+     "link": "https://zhidx.com/p/619235.html",
+     "pubDate": "Thu, 10 Dec 2026 16:11:37 +0800",
+     "summary": "预制化集装箱式建设模式已成为全球算力行业的重要发展方向。集装箱式AIDC解决了单体智算中心快速落地的难题，但当建设规模迈向GW级，新的挑战随之而来：如何组织数百乃至上千个算力单元，在多年分期建设中实现规模化部署与持续扩容。由于各期电力条件、业务需求和技术配置存在差异，如何让新增单元快速部署、单元间兼容协同，并适应后续技术迭代，成为GW级智算中心建设需要攻克的核心课题。 对此， 浪潮信息发布GW级全预制化集装箱式AIDC方案 ，以3MW为最小独立交付标准算力单元，采用开放架构和统一接口，支持不同算力配置灵活部署，并将IT、供电、制冷系统进行一体化设计、工厂预制和协同验证。通过MW级标准单元的灵活",
+     "source": "智东西",
+     "zh": "浪潮信息发布GW级集装箱AIDC方案：开放的MW级算力单元，分期建设GW级智算中心"
+    },
     {
      "title": "网易LobsterAI，加入DeepSeek阵营了！",
      "link": "https://zhidx.com/p/619108.html",
@@ -39,7 +47,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 02:00:00 +0000",
      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
      "source": "TechCrunch AI",
-     "zh": "Carl Pei 表示，没有什么计划比人工智能可穿戴设备的挑战者更重要"
+     "zh": "Carl Pei 表示，没有什么比成为人工智能可穿戴设备领域的挑战者更重要的了"
     },
     {
      "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -87,7 +95,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 21:17:22 +0000",
      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
      "source": "TechCrunch AI",
-     "zh": "World Mechanics 斥资 3000 万美元启动，旨在深入研究为机器人提供动力的人工智能"
+     "zh": "World Mechanics 斥资 3000 万美元启动，深入探究为机器人提供动力的人工智能"
     },
     {
      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
      "source": "OpenAI",
      "zh": "AI用了多少水和电？"
-    },
-    {
-     "title": "李飞飞的3D世界模型，要开源了",
-     "link": "https://zhidx.com/p/618739.html",
-     "pubDate": "Wed, 09 Dec 2026 13:49:12 +0800",
-     "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月9日消息，今天凌晨，“AI教母”李飞飞创办的空间智能公司World Labs宣布将于2027年初开放 世界模型Atlas的 代码和模型权重 ，并公布其 完整技术报告 。 Atlas是World Labs于今年9月发布的新一代世界模型，11月向用户开放，可执行世界生成、重建和模拟等任务。 它类似一款 “世界模拟器” ，能够理解现实世界的空间结构，并模拟其随时间而演变。例如，根据一张或多张图像生成图像和视频，实现像素级精准的摄像机控制，重建真实世界的三维场景，或仅根据文字描述，从零生成场景。 ▲Atlas根据单张图片生成不同视角的场景画面（图源",
-     "source": "智东西",
-     "zh": "李飞飞的3D世界模型，要开源了"
     }
    ]
   },
@@ -335,7 +335,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 14:59:26 +0000",
      "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
      "source": "EE Times",
-     "zh": "Alpha 和 Omega Semiconductor 的碳化硅 (SiC) MOSFET 和 GaN FET 适用于 AI PSU 应用"
+     "zh": "Alpha 和 Omega Semiconductor 的碳化硅 (SiC) MOSFET 和 GaN FET 用于 AI PSU 应用"
     },
     {
      "title": "Nanometer Precision at Production Speed",
@@ -559,7 +559,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 11:30:48 +0000",
      "summary": "ABB Robotics and Meltio are expanding their partnership to help US manufacturers produce and repair metal parts on-site, using a US-assembled robot cell that combines industrial robotics with metal 3D printing. The companies say the Meltio Robot Cell can cut production time for many parts from three",
      "source": "Robotics & Automation",
-     "zh": "ABB Robotics 和 Meltio 将按需金属零件生产引入美国工厂"
+     "zh": "ABB Robotics 和 Meltio 为美国工厂带来按需金属零件生产"
     },
     {
      "title": "Logic wins $1 million defense logistics contract for warehouse robotics",
@@ -575,7 +575,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 10:52:31 +0000",
      "summary": "Flip-top lids are widely used on foodstuffs, personal care and domestic items. Good functioning of this type of lid includes a functional hinge, correct lid to body fit and non-marking demoulding. All the cavities of a multi-cavity mould must exhibit these properties. In-mould closing enables the mo",
      "source": "Robotics & Automation",
-     "zh": "模内封闭自动化如何提高翻盖生产"
+     "zh": "模内封口自动化如何提高翻盖生产"
     },
     {
      "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
@@ -727,7 +727,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 22:09:17 +0000",
      "summary": "The new Volkswagen ID. Cross toCargo is now available to order starting at about $26,000 (€23,995), a fully electric “minivan” based on its compact SUV. more…",
      "source": "Electrek",
-     "zh": "大众汽车将其紧凑型电动 SUV 改造成小型货车"
+     "zh": "大众汽车将其紧凑型电动 SUV 改造成小型小型货车"
     },
     {
      "title": "Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes",
@@ -839,7 +839,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 07 Dec 2026 14:09:15 +0000",
      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
      "source": "TechCrunch Transport",
-     "zh": "特斯拉和 SpaceX 因估值分歧取消合并"
+     "zh": "特斯拉与 SpaceX 因估值分歧取消合并"
     },
     {
      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
@@ -863,7 +863,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 07:45:00 +0000",
      "summary": "Germany's Bundestag is scheduled to vote on amendments to the 2027 Renewable Energy Sources Act and a separate grid-connection package on Dec. 10, following committee approval of the revised bills. The post German parliament set to vote on 2027 renewables law and grid package appeared first on pv ma",
      "source": "pv magazine",
-     "zh": "德国议会将对 2027 年可再生能源法和电网一揽子计划进行投票"
+     "zh": "德国议会将对2027年可再生能源法和电网一揽子计划进行投票"
     },
     {
      "title": "Shell Eyes Revival of Idled Louisiana Oil Refinery",
@@ -1327,7 +1327,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 03:02:41 +0000",
      "summary": "NASA selected Rocket Lab and Impulse Space to build spacecraft for its Geospace Dynamics Constellation (GDC). The post NASA Picks Rocket Lab, Impulse Space for Space Weather Mission appeared first on Payload .",
      "source": "Payload",
-     "zh": "NASA 选择脉冲空间火箭实验室执行太空天气任务"
+     "zh": "美国宇航局选择脉冲空间火箭实验室执行太空天气任务"
     },
     {
      "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
@@ -1762,6 +1762,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "美债已经越过拐点",
+     "link": "https://www.huxiu.com/article/4912459.html?f=rss",
+     "pubDate": "Thu, 10 Dec 2026 16:03:38 +0800",
+     "summary": "本文来自微信公众号： 沧海一土狗 ，作者：沧海一土狗 12月议息会议及特殊现象 北京时间12月10日凌晨，2026年12月FOMC议息会议决议落地，美联储以12:0全票通过加息25个基点，将联邦基金利率目标区间上调至4.00%~4.25%。这是继9月重启加息后的第二次加息，年内累计加息50个基点。 这是一次“鹰派加息”，一方面，沃什的表态很鹰派；另一方面，点阵图隐含了2027年至少有2次加息。 更加有趣的是，新闻发布会落地之后，十年美债利率总体是下行的，如下图所示，十年美债利率已经回落至4.95%附近。 这个现象十分令人费解。一方面，联邦基金利率上调了25bp；另一方面，FED给了十分丰满的加",
+     "source": "虎嗅",
+     "zh": "美债已经越过拐点"
+    },
+    {
      "title": "保险AI步入“产出期”，阳光保险长期布局价值开始兑现",
      "link": "https://www.tmtpost.com/8235748.html",
      "pubDate": "Thu, 10 Dec 2026 16:02:07 +0800",
@@ -1805,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "为年射 20 次火箭铺路：韩国第二航天中心规划出炉，2034 年建成",
      "link": "https://www.ithome.com/1/039/902.htm",
      "pubDate": "Thu, 10 Dec 2026 07:58:43 GMT",
-     "summary": "IT之家 12 月 10 日消息，韩国宇宙航空厅（KASA）昨日（12 月 9 日）发布公告，在第六次国家宇宙委员会会议上， 审议通过了“第二航天中心建设规划”议案，作为韩国新的“太空运输枢纽”，计划 2034 年建成。 在发射目标方面，韩国宇宙航空厅预估到 2035 年国内公共卫星发射需求将达到 470 余颗。不过韩国国产火箭承担的公共卫星发射任务仅占一成左右，与航天发达国家差距明显。 随着韩国型低轨卫星通信网（K-LEO）等项目推进，发射需求还将继续增长。韩方因此在《扩大太空运输能力战略》提案中， 到 2030 年代中期形成年发射 20 次的运载能力。 为缩小这一差距，韩方计划在“努里”号",
+     "summary": "IT之家 12 月 10 日消息，韩国宇宙航空厅（KASA）昨日（12 月 9 日）发布公告，在第六次国家宇宙委员会会议上， 审议通过了“第二航天中心建设规划”议案，作为韩国新的“太空运输枢纽”，计划 2034 年建成。 在发射目标方面，韩国宇宙航空厅预估到 2035 年国内公共卫星发射需求将达到 470 余颗。不过韩国国产火箭承担的公共卫星发射任务仅占一成左右，与航天发达国家差距明显。 随着韩国型低轨卫星通信网（K-LEO）等项目推进，发射需求还将继续增长。韩方因此在《扩大太空运输能力战略》提案中， 计划 到 2030 年代中期形成年发射 20 次的运载能力。 为缩小这一差距，韩方计划在“努",
      "source": "IT之家",
      "zh": "为年射 20 次火箭铺路：韩国第二航天中心规划出炉，2034 年建成"
     },
@@ -1880,14 +1888,6 @@ window.INDUSTRY_DATA = {
      "summary": "大约 7.4 万年前，苏门答腊岛 Toba 火山口发生了一次导致地球温度下降数摄氏度的超级火山喷发，这次喷发被认为是过去 260 万年规模最大的一次火山喷发。这次喷发喷出了约 5,300 立方公里的岩浆，东南亚大部分地区被火山灰和火山岩浮石覆盖，它留下了一个 100 公里长、30 公里宽的浅坑——今天这里是地球上最大的火山湖 Toba 湖。过去 160 万年 Toba 火山至少爆发了四次超大规模喷发。发表在《科学》期刊上的最新研究调查了这座超级火山是否有再次爆发的潜力。研究发现，Toba 火山大部分区域的熔体含量都相对较低。Toba 湖中央 Samosir 岛下方的岩床平均熔体含量仅为 15%",
      "source": "Solidot",
      "zh": "Toba 超级火山部分区域有再次爆发潜力"
-    },
-    {
-     "title": "黄仁勋的1美元年薪背后，英伟达还有哪些麻烦？",
-     "link": "https://www.huxiu.com/article/4912448.html?f=rss",
-     "pubDate": "Thu, 10 Dec 2026 15:31:28 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：徐美慧 重返英伟达CEO岗位半个多月后，黄仁勋迎来了新的薪酬安排。未来一年多，他的基本年薪将只有1美元。 当地时间12月9日美股盘后，英伟达向美国证券交易委员会（SEC）提交了2027财年第三季度报告（Form 10-Q），并在同日提交的8-K文件中披露了最新高管薪酬调整方案。 黄仁勋上一财年的基本年薪约为150万美元。根据最新安排，他同意将年度基本薪资降至1美元，直至2028财年结束，其间不参与任何现金激励计划，也不会在明年3月的年度高管薪酬评定中获得新的股权奖励。 此外，黄仁勋在11月辞职时已失去所有尚未归属的股权奖励。按照其辞职当天的股价及相关业绩",
-     "source": "虎嗅",
-     "zh": "黄仁勋的1美元年薪背后，英伟达还有哪些麻烦？"
     },
     {
      "title": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn&apos;t reliably remove them (Anthropic)",
@@ -2258,6 +2258,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "China's auto downturn persists despite record NEV sales",
+     "link": "https://seekingalpha.com/news/4681069-chinas-auto-downturn-persists-despite-record-nev-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 03:09:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "尽管新能源汽车销量创纪录，但中国汽车市场持续低迷"
+    },
+    {
      "title": "加入世贸组织以来中国货物进口增长9倍多",
      "link": "http://www.eeo.com.cn/2026/1210/1120524.shtml",
      "pubDate": "Thu, 10 Dec 2026 15:57:44 +0800",
@@ -2362,6 +2370,14 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX扫清关键障碍：亚利桑那州6吉瓦、500亿美元数据中心项目获批"
     },
     {
+     "title": "美国会提出法案要求平台登记下载中国AI工具的人员 外交部回应",
+     "link": "https://finance.eastmoney.com/news/1345,202612103952271267.html",
+     "pubDate": "Thu, 10 Dec 2026 15:28:09 +0800",
+     "summary": "12月10日，外交部发言人毛宁主持例行记者会。 法新社记者提问，美国国会昨天提出《TRACE》法案，该法案如果通过，将要求美国的网络平台对下载中国AI工具的人员进行登记。提出该法案的议员表示，之所以这么做是因为有中国政府支持的黑客已经在利用开源 人工智能 工具攻击美国目标。请问中方对此有何回应？ 毛宁表示， 人工智能 是一种关乎全人类福祉的新兴技术，世界各国应该就 人工智能 的治理加强合作，而不是以意识形态划线，泛化国家安全概念，任意出台各种措施打压其他国家。 （文章来源：澎湃新闻）",
+     "source": "东方财富资讯",
+     "zh": "美国会提出法案要求平台登记下载中国AI工具的人员 外交部回应"
+    },
+    {
      "title": "国家发展改革委：12月10日国内成品油价格不作调整",
      "link": "http://www.eeo.com.cn/2026/1210/1120446.shtml",
      "pubDate": "Thu, 10 Dec 2026 15:26:16 +0800",
@@ -2370,12 +2386,28 @@ window.INDUSTRY_DATA = {
      "zh": "国家发展改革委：12月10日国内成品油价格不作调整"
     },
     {
+     "title": "给黄仁勋“代班”11天 英伟达CFO获超1亿元奖励",
+     "link": "https://finance.eastmoney.com/news/1345,202612103952271175.html",
+     "pubDate": "Thu, 10 Dec 2026 15:25:46 +0800",
+     "summary": "当地时间12月9日， 英伟达 在延期提交第三财季10-Q季报的同时，以一份8-K公告披露了高管薪酬调整方案。 其中，首席执行官黄仁勋复职后基本年薪被降至1美元。与之形成鲜明对照的是，此前的代理CEO与总法律顾问等另外三名高管，获得了丰厚的留任奖励。 黄仁勋辞职后，首席财务官科莱特·克雷斯出任临时首席执行官，直至黄仁勋在11天后复职。 在本次公告中， 英伟达 薪酬委员会表示，克雷斯在11月担任公司临时首席执行官期间承担了重大的额外责任。作为对这段临时代班经历的奖励， 英伟达 授予克雷斯25万美元现金津贴，以及目标价值2000万美元的限制性股票单位（RSU），在两年内按季度归属。据此计算， 克雷斯",
+     "source": "东方财富资讯",
+     "zh": "给黄仁勋“代班”11天 英伟达CFO获超1亿元奖励"
+    },
+    {
      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
      "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
      "pubDate": "Thu, 10 Dec 2026 07:24:51 GMT",
      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
      "source": "CNBC",
      "zh": "随着美国竞争对手在性能上占据主导地位并克服成本差距，中国人工智能模型节节败退"
+    },
+    {
+     "title": "美众院通过禁止所有中国汽车进口的法案 外交部：损害的是美国消费者利益",
+     "link": "https://finance.eastmoney.com/news/1345,202612103952265894.html",
+     "pubDate": "Thu, 10 Dec 2026 15:21:33 +0800",
+     "summary": "12月10日，外交部发言人毛宁主持例行记者会。 法新社记者提问，美国众议院昨天通过一项法案，将禁止所有中国 汽车 进口到美国。请问中方对此有何回应？ 毛宁表示，这种保护主义措施损害的是美国消费者的利益，将经贸问题政治化、泛安全化，也无助于美国产业的发展，只会破坏全球产供链的稳定。 （文章来源：澎湃新闻）",
+     "source": "东方财富资讯",
+     "zh": "美众院通过禁止所有中国汽车进口的法案 外交部：损害的是美国消费者利益"
     },
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -2392,6 +2424,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "德国11月通胀率降至2.6%，为6月以来最低"
+    },
+    {
+     "title": "【风口研报】全球扩产与国产替代双重共振 半导体设备有望迎来订单爆发",
+     "link": "https://stock.eastmoney.com/news/1405,202612103952262731.html",
+     "pubDate": "Thu, 10 Dec 2026 15:10:00 +0800",
+     "summary": "A股三大指数今日集体反弹，截止收盘，沪指涨0.49%，收报3652.71点；深证成指涨1.20%，收报10795.10点；创业板指涨1.52%，收报2339.31点。沪深京三市成交额1.68万亿，较昨日放量2474亿。行业板块全线上扬， 旅游及景区 、 医疗美容 、 酒店餐饮 、 白酒 、 食品饮料 、 一般零售 等消费板块涨幅居前。个股方面，上涨股票数量接近4700只，60只股票涨停。 12月9日，国际 半导体 产业协会SEMI发布《年终全球 半导体 设备预测报告》，预测2026年全球原始设备制造商的 半导体 制造设备销售额将达到创纪录的1820亿美元，较上一年1347亿美元的历史纪录增长3",
+     "source": "东方财富资讯",
+     "zh": "【风口研报】全球扩产与国产替代双重共振 半导体设备有望迎来订单爆发"
+    },
+    {
+     "title": "2027年大变局！美联储恐挥别利率“点阵图”时代？",
+     "link": "https://stock.eastmoney.com/news/11722,202612103952266397.html",
+     "pubDate": "Thu, 10 Dec 2026 15:08:20 +0800",
+     "summary": "在年内的最后一场美联储议息会议上，美联储政策制定者如期 加息25个基点 ，且预计明年或将再加息两到三次。这一意外的“ 鹰派 ”信号促使多家华尔街机构纷纷上调各自的利率预期，也再次印证了涵盖利率点阵图的美联储季度经济预测摘要(SEP)的强大市场影响力。 然而，美联储主席凯文·沃什却暗示，这份备受瞩目的预测可能很快就要被扫进“历史档案馆”了。 “我预计2027年美联储的沟通方式将会有所调整，” 沃什在宣布将短期政策利率上调25个基点后的新闻发布会上表示，“六个月前，我向同事们承诺，在我们确定新的做法之前，我会尽责地向各位介绍他们提交的点阵图。我预计，新的一年里，做法会有所调整。” 自今年5月掌舵美",
+     "source": "东方财富资讯",
+     "zh": "2027年大变局！美联储恐挥别利率“点阵图”时代？"
     },
     {
      "title": "今晚CPI考验市场，美股期货走弱，纳指期货跌1.1%，美债上涨，黄金跌超1%",
@@ -2418,6 +2466,14 @@ window.INDUSTRY_DATA = {
      "zh": "超七成浮亏 浮动费率基金业绩迎考"
     },
     {
+     "title": "A股三大指数收涨 近4700只股飘红 大消费板块领涨",
+     "link": "https://finance.eastmoney.com/news/1345,202612103952248435.html",
+     "pubDate": "Thu, 10 Dec 2026 15:00:06 +0800",
+     "summary": "A股三大指数今日集体反弹，截止收盘，沪指涨0.49%，收报3652.71点；深证成指涨1.20%，收报10795.10点；创业板指涨1.52%，收报2339.31点。沪深京三市成交额1.68万亿，较昨日放量2474亿。 行业板块全线上扬，旅游及景区、医疗美容、酒店餐饮、白酒、食品饮料、一般零售等消费板块涨幅居前。 个股方面，上涨股票数量接近4700只，60只股票涨停。大消费板块走强，旅游酒店、食品饮料方向领涨，西安饮食7天5板，会稽山4连板，峨眉山A、西藏旅游2连板，一鸣食品、舍得酒业、酒鬼酒、百洋股份、南宁百货、桂林旅游、云南旅游、朗姿股份、千禾味业涨停；芯片产业链表现活跃，臻宝科技20CM",
+     "source": "东方财富资讯",
+     "zh": "A股三大指数收涨 近4700只股飘红 大消费板块领涨"
+    },
+    {
      "title": "美联储“超预期鹰派”，下一步是“1月和3月连续加息”？野村：不可能",
      "link": "https://wallstreetcn.com/articles/3787774",
      "pubDate": "Thu, 10 Dec 2026 14:57:17 +0800",
@@ -2440,62 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国11月CPI数据将于北京时间周四晚上21:30公布。在美联储刚刚完成一次鹰派加息之后，这份通胀报告被华尔街普遍视为本周真正的“决定性事件”，其重要性甚至超过议息会议本身。 据彭博调查， 市场共识预期11月整体CPI环比下降0.1%，低于10月的+0.35%，主要受汽油价格大幅回落拖累。 若兑现，这将是6月（-0.42%）以来最弱的月度读数。核心CPI预期环比上涨0.2%（分项调查隐含0.22%），此前三次读数分别为0.29%、0.33%和0.30%。同比方面，整体CPI预期为3.7%，核心为2.9%，高于9月的2.56%。 数据的分量在时间顺序上被进一步放大。周四凌晨，美联储一致通过的25",
      "source": "华尔街见闻",
      "zh": "今晚，美国CPI有望降温，但难扭转1月加息预期？"
-    },
-    {
-     "title": "USDA launches antitrust probe into Brazilian-owned meatpackers JBS, National Beef",
-     "link": "https://seekingalpha.com/news/4681060-usda-launches-antitrust-probe-into-brazilian-owned-meatpackers-jbs-national-beef?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 01:51:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "美国农业部对巴西肉类加工企业 JBS、National Beef 发起反垄断调查"
-    },
-    {
-     "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-     "link": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
-     "pubDate": "Thu, 10 Dec 2026 06:34:35 GMT",
-     "summary": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
-     "source": "CNBC",
-     "zh": "在人工智能波动的背景下，对冲基金连续亏损。投资者会继续支持他们吗？"
-    },
-    {
-     "title": "2027见闻历，财经人的桌面必备“神历”",
-     "link": "https://wallstreetcn.com/articles/3782813",
-     "pubDate": "Thu, 10 Dec 2026 14:19:27 +0800",
-     "summary": "本文来自华尔街见闻，欢迎下载APP查看更多",
-     "source": "华尔街见闻",
-     "zh": "2027见闻历，财经人的桌面必备“神历”"
-    },
-    {
-     "title": "US stocks set to fall as forecasts show more rate rises to come",
-     "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 05:29:00 GMT",
-     "summary": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections",
-     "source": "Financial Times",
-     "zh": "由于预测未来还会有更多加息，美国股市将下跌"
-    },
-    {
-     "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-     "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-     "pubDate": "Thu, 10 Dec 2026 05:27:47 GMT",
-     "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
-     "source": "CNBC",
-     "zh": "黄金正面临2013年以来最糟糕的一年，市场正在寻找底部"
-    },
-    {
-     "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-     "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 05:27:33 GMT",
-     "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
-     "source": "Financial Times",
-     "zh": "英伟达称其因延迟提交财务文件而因 Megaspeed 问题而被传唤"
-    },
-    {
-     "title": "How the plan to topple Iran’s regime fell apart",
-     "link": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 05:00:12 GMT",
-     "summary": "What really happened in Kurdistan when Israel and the US launched their assault on the Islamic Republic?",
-     "source": "Financial Times",
-     "zh": "推翻伊朗政权的计划是如何失败的"
     }
    ]
   },
@@ -2711,7 +2711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 08 Dec 2026 16:52:35 +0000",
      "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
      "source": "Ars Technica Science",
-     "zh": "多巴超级火山有喷发燃料，但规模不如过去"
+     "zh": "多巴超级火山有喷发燃料，但不像过去那么大"
     },
     {
      "title": "You’re never home alone thanks to these common critters",

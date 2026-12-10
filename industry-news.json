@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/11 07:12:06",
+ "generated_at": "2026/12/11 07:32:04",
  "recent_days": 7,
  "industries": [
   {
@@ -20,7 +20,7 @@
      "title": "Google engineer resigns over ‘reckless pace of AI development’",
      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
      "pubDate": "Thu, 10 Dec 2026 21:14:59 +0000",
-     "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+     "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
      "source": "TechCrunch AI",
      "zh": "Google engineer resigns over ‘reckless pace of AI development’"
     },
@@ -657,6 +657,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Uber Is Putting EV Charging Features Right In Its Driver App",
+     "link": "https://insideevs.com/news/818424/uber-electric-ea-partnership-discount/",
+     "pubDate": "Thu, 10 Dec 2026 23:12:58 +0000",
+     "summary": "Uber says that access to charging is now the biggest barrier keeping its drivers from going electric.",
+     "source": "InsideEVs",
+     "zh": "Uber Is Putting EV Charging Features Right In Its Driver App"
+    },
+    {
      "title": "US wind power jumped 9.4% – here’s what to expect in 2027",
      "link": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/",
      "pubDate": "Thu, 10 Dec 2026 22:42:52 +0000",
@@ -801,14 +809,6 @@
      "zh": "China November NEV sales rise 12.5% to record 2.05 million, CAAM data shows"
     },
     {
-     "title": "The Rivian R2 Will Finally Get Lidar In The First Half Of 2027",
-     "link": "https://insideevs.com/news/818259/rivian-r2-lidar-six-months/",
-     "pubDate": "Wed, 09 Dec 2026 19:39:56 +0000",
-     "summary": "Rivian is already building R2s with its next-generation autonomy hardware, but customers will need to wait a little bit longer.",
-     "source": "InsideEVs",
-     "zh": "The Rivian R2 Will Finally Get Lidar In The First Half Of 2027"
-    },
-    {
      "title": "I Tried Rivian's Answer To Tesla Full Self-Driving. It's Smooth, But Still Learning",
      "link": "https://insideevs.com/news/818135/rivian-point-to-point-fsd-drive/",
      "pubDate": "Wed, 09 Dec 2026 14:01:00 +0000",
@@ -856,6 +856,22 @@
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale",
+     "link": "https://cleantechnica.com/2026/12/10/over-220-million-miles-later-new-swiss-re-study-shows-waymos-safety-advantage-sharpened-at-commercial-scale/",
+     "pubDate": "Thu, 10 Dec 2026 23:16:06 +0000",
+     "summary": "Today, Swiss Re is publishing its third, largest, and most comprehensive independent safety study of the Waymo Driver, analyzing audited third-party auto liability claims across 220.7 million fully autonomous miles driven between January 1, 2019 and March 31, 2026 in Atlanta, Austin, Los Angeles, Ph",
+     "source": "CleanTechnica",
+     "zh": "Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale"
+    },
+    {
+     "title": "Port & Maritime Logistics Sector and T&E Call for Meaningful Action to Prevent Relay Transhipment Relocation, Maintain the Environmental Integrity of EU ETS, and Preserve the Level Playing Field in the Internal Market",
+     "link": "https://cleantechnica.com/2026/12/10/port-maritime-logistics-sector-and-te-call-for-meaningful-action-to-prevent-relay-transhipment-relocation-maintain-the-environmental-integrity-of-eu-ets-and-preserve-the-level-playing-field-in-th/",
+     "pubDate": "Thu, 10 Dec 2026 23:04:29 +0000",
+     "summary": "On December 7, the ENVI Committee of the European Parliament adopted its report on the ETS revision. The text acknowledges the risk that ports face: shipping lines could relocate certain activities to non-EU ports to avoid ETS exposure. The undersigned organisations welcome this recognition as diver",
+     "source": "CleanTechnica",
+     "zh": "Port & Maritime Logistics Sector and T&E Call for Meaningful Action to Prevent Relay Transhipment Relocation, Maintain the Environmental Integrity of EU ETS, and Preserve the Level Playing Field in the Internal Market"
+    },
     {
      "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
      "link": "https://oilprice.com/Energy/Crude-Oil/Five-Oil-Stocks-to-Watch-as-the-2027-Glut-Forecasts-Pile-Up.html",
@@ -913,12 +929,12 @@
      "zh": "U.S. Claims Iran Has Lost $35 Billion in Oil Revenue"
     },
     {
-     "title": "‘The most detailed utility data ever made public’ could level playing field, experts say",
+     "title": "‘The most detailed utility data ever made public’ could change everything",
      "link": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
      "pubDate": "Thu, 10 Dec 2026 12:00:00 -0500",
-     "summary": "Virginia is the first state to require detailed grid utilization data. Publishing such data could inform better decision-making by utilities &mdash; but by allowing greater public scrutiny, it&rsquo;s potentially a threat to their profits.",
+     "summary": "Virginia is the first state to require utilities to report detailed grid utilization data. Publishing such data could inform better decision-making by utilities, experts say, but it&rsquo;s also&nbsp;a powerful tool of public scrutiny and potentially a threat to their profits.",
      "source": "Utility Dive",
-     "zh": "‘The most detailed utility data ever made public’ could level playing field, experts say"
+     "zh": "‘The most detailed utility data ever made public’ could change everything"
     },
     {
      "title": "Publisher’s pick: Building a global brand",
@@ -937,14 +953,6 @@
      "zh": "Republicans go after California’s clean ports rules"
     },
     {
-     "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
-     "link": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
-     "pubDate": "Thu, 10 Dec 2026 11:59:31 -0500",
-     "summary": "NYPA said renewables development is facing &ldquo;significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist.&rdquo;",
-     "source": "Utility Dive",
-     "zh": "NYPA proposes 3.8 GW of new renewables projects, mostly storage"
-    },
-    {
      "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
      "link": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
      "pubDate": "Thu, 10 Dec 2026 16:15:00 +0000",
@@ -953,12 +961,12 @@
      "zh": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027"
     },
     {
-     "title": "The AP1000 is ready. No one wants to go first after Vogtle.",
+     "title": "The AP1000 Is ready. No one wants to go first after Vogtle.",
      "link": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
      "pubDate": "Thu, 10 Dec 2026 10:47:45 -0500",
-     "summary": "The financial risk is lopsided: A regulated utility earns nothing extra for building a reactor on budget, but it can lose billions in disallowed costs if it runs over, writes&nbsp;Joy Jiang, an analyst at the Breakthrough Institute.",
+     "summary": "The AP1000 is ready. No one wants to go first after Vogtle because the financial risk is lopsided, writes&nbsp;Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
      "source": "Utility Dive",
-     "zh": "The AP1000 is ready. No one wants to go first after Vogtle."
+     "zh": "The AP1000 Is ready. No one wants to go first after Vogtle."
     },
     {
      "title": "PV Chart of the Week: Vietnam accounts for more than half of wafers outside China",
@@ -1087,14 +1095,6 @@
      "summary": "US IPP Arevon Energy has commenced commercial operations at its 124MWdc Big Muddy Solar Project in Jackson County, Illinois.",
      "source": "PV Tech",
      "zh": "Arevon puts 124MWdc Illinois solar project into commercial operation"
-    },
-    {
-     "title": "Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland",
-     "link": "https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland/",
-     "pubDate": "Thu, 10 Dec 2026 10:13:24 +0000",
-     "summary": "IPPs Kyon Energy and Alight have launched construction on large-scale BESS projects in Germany and Finland.",
-     "source": "Energy Storage News",
-     "zh": "Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland"
     }
    ]
   },
@@ -1553,6 +1553,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+     "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+     "pubDate": "Thu, 10 Dec 2026 18:15:51 -0500",
+     "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+     "source": "BleepingComputer",
+     "zh": "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
+    },
+    {
      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
      "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
      "pubDate": "Thu, 10 Dec 2026 17:37:40 -0500",
@@ -1647,14 +1655,6 @@
      "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
      "source": "BleepingComputer",
      "zh": "Threat hunting with Wazuh: Finding threats that evade detection"
-    },
-    {
-     "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-     "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-     "pubDate": "Thu, 10 Dec 2026 12:14:11 -0500",
-     "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-     "source": "BleepingComputer",
-     "zh": "Fortinet warns of critical FortiManager flaw exploited in attacks"
     },
     {
      "title": "Emperador Ransomware Attack Spills From One Company to Another",
@@ -1760,6 +1760,38 @@
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "粤省四线，父母爷奶都是体制内，自己是大专，感到就业很难",
+     "link": "https://www.huxiu.com/article/4912612.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 07:25:57 +0800",
+     "summary": "本文来自微信公众号： 蔡雅奇刑法 ，作者：蔡雅奇，题图来自：视觉中国 蔡老师您好，我是一名来自广东四线城市的专科毕业生，在B站看了很多您的视频，很喜欢您直言不讳敢于表达的性格，您是我敬佩的法律人。我也想给您投个稿分享分享我的一些个人的想法和经历。 我出生于一个公职人员家庭，父亲是一名帽子机关的科级干部，原本想升个副处待遇貌似是没升上去，目前是在管辖辅警做教导员。 母亲呢，则是事业单位的一个科员，两人的薪资水平在我们这边是有个一万左右。 爷爷是我们地方退休的处级干部，交通方面的，奶奶银行职工，一家子都没一个从商的。 照他们的说法我的家境在身边人来说是优渥的，家里不需要我负担什么，只需要管好我自己",
+     "source": "虎嗅",
+     "zh": "粤省四线，父母爷奶都是体制内，自己是大专，感到就业很难"
+    },
+    {
+     "title": "独家｜李笛炮轰沈向洋：小冰是怎样湮灭的",
+     "link": "https://www.huxiu.com/article/4912579.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 07:25:36 +0800",
+     "summary": "出品｜虎嗅科技组 作者｜宋思杭 编辑｜苗正卿 头图｜AI生成 2022年下半年，ChatGPT尚未发布。时任小冰CEO、被外界称为&ldquo;小冰之父&rdquo;的李笛，想给小冰买一批GPU。据他回忆，公司账上有钱，但小冰董事长沈向洋不同意。李笛说，沈向洋给出的解释是，他不认为小冰是大模型公司。 几个月后，沈向洋找李笛谈起另一批GPU。这次，需要算力的是正在筹建中的阶跃星辰。李笛说，沈希望他同意由小冰借出6000万元，为阶跃星辰购置这批GPU。李笛拒绝了，钱没借出去。 2014年就开始陪中国用户聊天的小冰，等来了大模型热潮，也等来了一道奇怪的难题：它的&ldquo;话事人&rdquo;，究",
+     "source": "虎嗅",
+     "zh": "独家｜李笛炮轰沈向洋：小冰是怎样湮灭的"
+    },
+    {
+     "title": "让我们捧杀字节吧",
+     "link": "https://www.huxiu.com/article/4912613.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 07:24:24 +0800",
+     "summary": "本文来自微信公众号： 25号观察 ，作者：Mr.25，题图来自：视觉中国 前两天，字节调整组织，我写了篇《字节无功臣》。 转头发现全网都在激烈讨论&ldquo;字节没有功臣&rdquo;的文化，字里行间全是称赞，就差开庆功会了。你们啊，要么是too young，要么是恒科股东，等着在这捧杀字节。 年末将至，字节换上了一批新人，阿里发了全员信，腾讯早就围绕AI做了几轮重组， 为什么大家都在调整组织？那还不是因为焦虑吗？越焦虑，动作越大 ，不焦虑的是拼多多，你看拼多多需要调整组织吗？ 我花了点时间，把三家围绕AI的组织架构画了一遍，特地分别问过豆包、混元和千问，大致应该是准确的。看完组织架构，焦虑",
+     "source": "虎嗅",
+     "zh": "让我们捧杀字节吧"
+    },
+    {
+     "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+     "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+     "pubDate": "Thu, 10 Dec 2026 23:21:20 +0000",
+     "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+     "source": "WIRED",
+     "zh": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee"
+    },
     {
      "title": "It shouldn’t be this easy to launch an online smear campaign",
      "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
@@ -1868,7 +1900,7 @@
      "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
      "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
      "pubDate": "Thu, 10 Dec 2026 22:24:02 +0000",
-     "summary": "Article URL: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/ Comments URL: https://news.ycombinator.com/item?id=50845570 Points: 17 # Comments: 2",
+     "summary": "Article URL: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/ Comments URL: https://news.ycombinator.com/item?id=50845570 Points: 34 # Comments: 3",
      "source": "Hacker News",
      "zh": "Foreign Hackers Reportedly Breached U.S. Cyber Command"
     },
@@ -1924,7 +1956,7 @@
      "title": "Bring back netbooks please",
      "link": "https://jetgirl.art/bring-back-netbooks-please/",
      "pubDate": "Thu, 10 Dec 2026 20:48:43 +0000",
-     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 57 # Comments: 72",
+     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 78 # Comments: 90",
      "source": "Hacker News",
      "zh": "Bring back netbooks please"
     },
@@ -1940,7 +1972,7 @@
      "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
      "link": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
      "pubDate": "Thu, 10 Dec 2026 20:38:34 +0000",
-     "summary": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime... Comments URL: https://news.ycombinator.com/item?id=50844068 Points: 180 # Comments: 94",
+     "summary": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime... Comments URL: https://news.ycombinator.com/item?id=50844068 Points: 212 # Comments: 107",
      "source": "Hacker News",
      "zh": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel"
     },
@@ -1967,38 +1999,6 @@
      "summary": "Chris Metinko / Axios : ZaiNar, which turns wireless networks into 3D spatial sensors for robots, raised a $190M Series A2 at a $3.5B post-money valuation, up from $1B+ in February &nbsp; &mdash;&nbsp; ZaiNar, which uses existing internet infrastructure to support physical AI, raised $190 million at",
      "source": "Techmeme",
      "zh": "ZaiNar, which turns wireless networks into 3D spatial sensors for robots, raised a $190M Series A2 at a $3.5B post-money valuation, up from $1B+ in February (Chris Metinko/Axios)"
-    },
-    {
-     "title": "Visualizing code helps a lot",
-     "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-     "pubDate": "Thu, 10 Dec 2026 20:24:57 +0000",
-     "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 74 # Comments: 41",
-     "source": "Hacker News",
-     "zh": "Visualizing code helps a lot"
-    },
-    {
-     "title": "GitLab pushes a prompt injection to every instance",
-     "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-     "pubDate": "Thu, 10 Dec 2026 20:13:06 +0000",
-     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 269 # Comments: 134",
-     "source": "Hacker News",
-     "zh": "GitLab pushes a prompt injection to every instance"
-    },
-    {
-     "title": "Is Nvidia Too Big to Fail?",
-     "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
-     "pubDate": "Thu, 10 Dec 2026 19:58:19 +0000",
-     "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
-     "source": "WIRED",
-     "zh": "Is Nvidia Too Big to Fail?"
-    },
-    {
-     "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-     "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-     "pubDate": "Thu, 10 Dec 2026 19:48:22 +0000",
-     "summary": "Panos Panay hints at smart glasses and various form factors.",
-     "source": "Ars Technica",
-     "zh": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
     }
    ]
   },
@@ -2257,6 +2257,110 @@
    "total": 13,
    "items": [
     {
+     "title": "Flaherty & Crumrine Preferred and Inc Opp Fund Inc declares $0.0567 dividend",
+     "link": "https://seekingalpha.com/news/4681451-flaherty-and-crumrine-preferred-and-inc-opp-fund-inc-declares-0_0567-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 18:24:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Flaherty & Crumrine Preferred and Inc Opp Fund Inc declares $0.0567 dividend"
+    },
+    {
+     "title": "Flaherty & Crumrine Preferred and Income Fund Inc declares $0.0703 dividend",
+     "link": "https://seekingalpha.com/news/4681450-flaherty-and-crumrine-preferred-and-income-fund-inc-declares-0_0703-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 18:24:25 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Flaherty & Crumrine Preferred and Income Fund Inc declares $0.0703 dividend"
+    },
+    {
+     "title": "Flaherty & Crumrine Dynamic Preferred and Income Fund declares $0.1314 dividend",
+     "link": "https://seekingalpha.com/news/4681449-flaherty-and-crumrine-dynamic-preferred-and-income-fund-declares-0_1314-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 18:24:01 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Flaherty & Crumrine Dynamic Preferred and Income Fund declares $0.1314 dividend"
+    },
+    {
+     "title": "Flaherty & Crumrine Total Return Fund Inc declares $0.1067 dividend",
+     "link": "https://seekingalpha.com/news/4681448-flaherty-and-crumrine-total-return-fund-inc-declares-0_1067-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 18:23:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Flaherty & Crumrine Total Return Fund Inc declares $0.1067 dividend"
+    },
+    {
+     "title": "Flaherty & Crumrine Preferred and Income Securities Fund Incorporated declares $0.1046 dividend",
+     "link": "https://seekingalpha.com/news/4681447-flaherty-and-crumrine-preferred-and-income-securities-fund-incorporated-declares-0_1046?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 18:23:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Flaherty & Crumrine Preferred and Income Securities Fund Incorporated declares $0.1046 dividend"
+    },
+    {
+     "title": "OpenAI聘请Uber高管乔治·杰弗里斯担任营销主管",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952808286.html",
+     "pubDate": "Fri, 11 Dec 2026 07:21:53 +0800",
+     "summary": "据媒体查阅的一份内部备忘录显示，OpenAI已聘请Uber Technologies Inc.的资深营销高管乔治·杰弗里斯（Georgie Jeffreys）出任下一任首席营销官。知情人士透露，杰弗里斯将向OpenAI首席企业事务官吉尔·哈泽尔贝克（Jill Hazelbaker）汇报工作。该人士因讨论私人事务而要求匿名。哈泽尔贝克同样曾是一名Uber高管，负责这家初创公司的公关与声誉管理，以及提升公众信任度的相关工作。OpenAI证实了这一任命，并分享了总裁格雷格·布罗克曼（Greg Brockman）宣布该消息的备忘录。布罗克曼表示，杰弗里斯“罕见地兼具创意直觉与对实际增长 驱动力 的严谨",
+     "source": "东方财富股票",
+     "zh": "OpenAI聘请Uber高管乔治·杰弗里斯担任营销主管"
+    },
+    {
+     "title": "美国德州电力可靠性委员会（ERCOT） 推迟了18个德克萨斯州项目，之前州长ABBOTT要求开展审计",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952807742.html",
+     "pubDate": "Fri, 11 Dec 2026 07:20:13 +0800",
+     "summary": "美国德州 电力 可靠性委员会（ERCOT） 推迟了18个德克萨斯州项目，之前州长ABBOTT要求开展审计。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国德州电力可靠性委员会（ERCOT） 推迟了18个德克萨斯州项目，之前州长ABBOTT要求开展审计"
+    },
+    {
+     "title": "拉皮德称他和鲁比奥同意很快见面",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952807639.html",
+     "pubDate": "Fri, 11 Dec 2026 07:20:12 +0800",
+     "summary": "拉皮德称他和鲁比奥同意很快见面。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "拉皮德称他和鲁比奥同意很快见面"
+    },
+    {
+     "title": "以色列外交部长拉皮德表示，他与美国国务卿鲁比奥通了电话",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952807520.html",
+     "pubDate": "Fri, 11 Dec 2026 07:20:11 +0800",
+     "summary": "以色列外交部长拉皮德表示，他与美国国务卿鲁比奥通了电话。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "以色列外交部长拉皮德表示，他与美国国务卿鲁比奥通了电话"
+    },
+    {
+     "title": "美国财政部在其网站发布2026年金融稳定监督委员会(FSOC)年度报告",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952807485.html",
+     "pubDate": "Fri, 11 Dec 2026 07:18:41 +0800",
+     "summary": "美国财政部在其网站发布2026年金融稳定监督委员会(FSOC)年度报告。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国财政部在其网站发布2026年金融稳定监督委员会(FSOC)年度报告"
+    },
+    {
+     "title": "美国财长贝森特：理事会仍将网络安全作为重点关注领域",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952807333.html",
+     "pubDate": "Fri, 11 Dec 2026 07:18:07 +0800",
+     "summary": "美国财长贝森特：理事会仍将 网络安全 作为重点关注领域。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国财长贝森特：理事会仍将网络安全作为重点关注领域"
+    },
+    {
+     "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+     "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+     "pubDate": "Thu, 10 Dec 2026 23:14:15 GMT",
+     "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+     "source": "CNBC",
+     "zh": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing"
+    },
+    {
+     "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;",
+     "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+     "pubDate": "Thu, 10 Dec 2026 23:09:59 GMT",
+     "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
+     "source": "CNBC",
+     "zh": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;"
+    },
+    {
      "title": "美国大型银行股跌入熊市：美联储加息预期升温，金融板块全线承压",
      "link": "https://wallstreetcn.com/articles/3787849",
      "pubDate": "Fri, 11 Dec 2026 07:04:49 +0800",
@@ -2268,25 +2372,9 @@
      "title": "华尔街见闻早餐 | 2026年12月11日",
      "link": "https://wallstreetcn.com/articles/3787848",
      "pubDate": "Fri, 11 Dec 2026 07:04:03 +0800",
-     "summary": "华见早安之声 要闻精选 中国 中央经济工作会议在北京举行， 习近平 发表重要讲话。会议指出，要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 美众院通过禁止所有中国汽车进口的法案，中国外交部：损害的是美国消费者利益。 报道：DeepSeek拟在2月初前提交IPO申请，目标估值2500亿美元。 小米18正式发布、5499元起售，雷军首次缺席线下发布会。 海外 美国11月CPI环比下降0.1%符合预期，核心CPI同比升至2.9%创14个月新高。美11月CPI降温主要靠能源跌价，华",
+     "summary": "华见早安之声 要闻精选 中国 中央经济工作会议 在北京举行， 习近平 发表重要讲话。会议指出， 要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 美众院 通过禁止所有中国汽车进口的法案， 中国外交部 ： 损害的是美国消费者利益。 报道： DeepSeek 拟在2月初前提交IPO申请，目标估值2500亿美元。 小米 18正式发布、5499元起售 ，雷军首次缺席线下发布会。 海外 美国11月CPI 环比下降0.1%符合预期， 核心CPI同比升至2.9%创14个月新高 。美11月C",
      "source": "华尔街见闻",
      "zh": "华尔街见闻早餐 | 2026年12月11日"
-    },
-    {
-     "title": "W. P. Carey raises quarterly dividend by 1.1% to  $0.96/share",
-     "link": "https://seekingalpha.com/news/4681434-w-p-carey-raises-quarterly-dividend-by-11-to-096share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 18:03:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "W. P. Carey raises quarterly dividend by 1.1% to  $0.96/share"
-    },
-    {
-     "title": "美股股指期货低开 其中纳指期货跌0.4%",
-     "link": "https://stock.eastmoney.com/news/11228,202612113952798861.html",
-     "pubDate": "Fri, 11 Dec 2026 07:01:26 +0800",
-     "summary": "美股股指 期货 低开，其中纳指 期货 跌0.4%，标普500指数 期货 跌0.28%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美股股指期货低开 其中纳指期货跌0.4%"
     },
     {
      "title": "AI担忧叠加美联储加息前景，美股指重挫3%，英伟达跌超5%，美元创21个月新高，金银大跌",
@@ -2297,92 +2385,12 @@
      "zh": "AI担忧叠加美联储加息前景，美股指重挫3%，英伟达跌超5%，美元创21个月新高，金银大跌"
     },
     {
-     "title": "Zoetis raises quarterly dividend by 3.8% to  $0.55/share",
-     "link": "https://seekingalpha.com/news/4681433-zoetis-raises-quarterly-dividend-by-38-to-055share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 17:59:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Zoetis raises quarterly dividend by 3.8% to  $0.55/share"
-    },
-    {
-     "title": "伊朗称霍尔木兹海峡又一艘油轮起火",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952797189.html",
-     "pubDate": "Fri, 11 Dec 2026 06:58:49 +0800",
-     "summary": "当地时间11日凌晨，伊朗军队海军表示，不久前，一艘油轮在霍尔木兹海峡以东进入限制区域，在触雷后起火并停航。该船此前曾试图通过关闭定位系统来隐瞒其航行路线。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗称霍尔木兹海峡又一艘油轮起火"
-    },
-    {
-     "title": "Erie Indemnity raises quarterly dividend by 7.2% to  $1.5675/share",
-     "link": "https://seekingalpha.com/news/4681432-erie-indemnity-raises-quarterly-dividend-by-72-to-15675share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 17:58:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Erie Indemnity raises quarterly dividend by 7.2% to  $1.5675/share"
-    },
-    {
-     "title": "比特币跌破47000美元，日内跌6.81%",
-     "link": "https://stock.eastmoney.com/news/1439,202612113952798129.html",
-     "pubDate": "Fri, 11 Dec 2026 06:58:23 +0800",
-     "summary": "每经AI快讯，12月11日，比特币跌破47000美元，日内跌6.81%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "比特币跌破47000美元，日内跌6.81%"
-    },
-    {
-     "title": "新型生物降解材料有望替代部分塑料",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952797024.html",
-     "pubDate": "Fri, 11 Dec 2026 06:58:15 +0800",
-     "summary": "据最新一期《先进科学》杂志发表的一项研究，英国伦敦大学学院科学家研制出一种可生物降解的混合材料，有望取代某些 塑料 ，例如一次性纸杯中常见的 塑料 涂层。 塑料 已成为21世纪最严峻的环境挑战之一。英国2024年产生了约216万吨 塑料包装 垃圾，其中仅53.5%被回收。这些数据凸显了研发创新且可持续的替代品的迫切性。 为应对这一挑战，团队利用纳米技术，将天然植物基物质与微小多孔结构（金属有机框架生物聚合物）相结合，创造出这种新型混合功能材料。 新材料 为阻隔液体和气体渗透提供了更可持续的方案。研究发现，涂有这种材料的纸张，其液体储存能力优于传统的塑料涂层纸杯。涂有该材料的纸质瓶子可盛水28天",
-     "source": "东方财富股票",
-     "zh": "新型生物降解材料有望替代部分塑料"
-    },
-    {
-     "title": "自由电子与光子首次实现量子纠缠",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952796942.html",
-     "pubDate": "Fri, 11 Dec 2026 06:57:41 +0800",
-     "summary": "开辟量子光学与新型 电子 显微成像研究新方向 由德国马克斯·普朗克学会多学科科学研究所领衔的研究团队，首次在 电子 显微镜中实现自由 电子 与光子的量子纠缠，并重建了二者共享的量子态。这项成果填补了自由电子与光子纠缠的实验证据空白，为量子光学和新型电子显微成像研究开辟了新方向。相关研究发表于最新一期《自然·物理学》杂志。 光子是光的基本粒子，电子是构成物质的基本粒子之一。被束缚在原子或固体中的电子能够与光子形成量子纠缠，但对于在真空中自由运动的电子，这一现象此前一直未能得到实验证实。 量子纠缠的特殊之处可以用一双手套来打个比方：把一双手套分别装进两个盒子，打开其中一个盒子，就能立即知道另一个盒",
-     "source": "东方财富股票",
-     "zh": "自由电子与光子首次实现量子纠缠"
-    },
-    {
-     "title": "美股成交额前20：英伟达跌超5% AI基建融资担忧重挫芯片股",
-     "link": "https://stock.eastmoney.com/news/1768,202612113952797789.html",
-     "pubDate": "Fri, 11 Dec 2026 06:57:25 +0800",
-     "summary": "周四美股三大指数集体大跌，道指跌1586.58点或3.13%，标普500指数跌2.91%， 纳斯达克 指数跌3.03%。 英伟达 支持的Nscale因融资问题暂停西弗吉尼亚州 数据中心 建设，叠加美联储鹰派立场，AI与 半导体 板块遭重挫，费城 半导体 指数跌4.69%。 周四美股成交额第1名 美光科技 跌3.97%至709.77美元，以341.06亿美元成交额高居榜首。Bernstein将其评级下调至\"与大市同步\"，目标价由1300美元下调至760美元，担忧存储价格或将见顶。 第2名 英伟达 大跌5.46%至125.57美元，成交额337.66亿美元。公司已提交此前延期的10-Q季报，并将\"",
-     "source": "东方财富股票",
-     "zh": "美股成交额前20：英伟达跌超5% AI基建融资担忧重挫芯片股"
-    },
-    {
-     "title": "Trinity Industries raises quarterly dividend by 32% to  $0.32/share",
-     "link": "https://seekingalpha.com/news/4681431-trinity-industries-raises-quarterly-dividend-by-32-to-032share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 17:56:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Trinity Industries raises quarterly dividend by 32% to  $0.32/share"
-    },
-    {
-     "title": "TFI International Inc. raises quarterly dividend by 6.4% to  $0.50/share",
-     "link": "https://seekingalpha.com/news/4681430-tfi-international-inc-raises-quarterly-dividend-by-64-to-050share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 17:55:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "TFI International Inc. raises quarterly dividend by 6.4% to  $0.50/share"
-    },
-    {
      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
      "pubDate": "Thu, 10 Dec 2026 22:53:34 GMT",
      "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
      "source": "CNBC",
      "zh": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing"
-    },
-    {
-     "title": "Andersons raises quarterly dividend by 2.5% to  $0.205/share",
-     "link": "https://seekingalpha.com/news/4681429-andersons-raises-quarterly-dividend-by-25-to-0205share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 17:53:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Andersons raises quarterly dividend by 2.5% to  $0.205/share"
     },
     {
      "title": "关税净收入同比降37%，美国2027财年前两个月赤字扩大28%至5866亿美元",
@@ -2407,6 +2415,14 @@
      "summary": "美国11月CPI报告未能动摇市场对美联储继续加息的押注，美元在CPI公布当天强势上行。 美东时间12月10日周四汇市尾盘，ICE美元指数（DXY）报105.71，日内涨约1%，创2025年5月以来最大单日涨幅，并且在周三美联储宣布加息后，连续第二日刷新2025年3月以来盘中高位。 美元周四的走势颇为曲折：美国CPI公布时，美元指数一度快速跳水，刷新日内低点104.444，随后迅速反弹至105上方，美股开盘后涨势进一步扩大，午盘涨幅达到约1%，尾盘涨破150.70，日内涨幅略超1%。 CPI降温美元仍走强表明，市场最终更看重美联储释放的鹰派政策信号，而非单月通胀数据的温和表现。此外，周四当天AI",
      "source": "华尔街见闻",
      "zh": "CPI降温无碍加息押注、避险风潮加把火，美元大涨1%创一年多最佳表现"
+    },
+    {
+     "title": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破 多股获融资客青睐(名单)",
+     "link": "https://finance.eastmoney.com/news/1349,202612113952794913.html",
+     "pubDate": "Fri, 11 Dec 2026 06:50:34 +0800",
+     "summary": "Meta公布大脑感知解码器，可凭约30秒脑部活动重建视频、声音和语言。 机构认为， 脑机接口 正从临床验证迈向商业化起步。 Meta公布大脑感知解码器 美东时间12月10日，Meta公布了一项名为\" 大脑感知解码器 \"（Brain Perception Decoder）的AI研究，其基础 人工智能 研究团队（FAIR）利用4名志愿者观看约60小时电影时采集的功能性磁共振成像（fMRI）数据训练模型，测试阶段每次读取约30秒脑部扫描信号，就能重建对应的视频、声音和对话文本，并同步上线了交互式演示。 从研究细节看，团队使用的是Courtois NeuroMod项目此前公开的Friends和Movi",
+     "source": "东方财富资讯",
+     "zh": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破 多股获融资客青睐(名单)"
     },
     {
      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
@@ -2479,22 +2495,6 @@
      "summary": "美股市场： 美股三大指数12月10日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌1586.58点，收于49148.59点，跌幅为3.13%； 标准普尔 500种股票指数下跌211.5点，收于7046.57点，跌幅为2.91%； 纳斯达克 综合 指数下跌729.04点，收于23334.34点，跌幅为3.03%。 科技股抛售加剧， 英伟达 跌5.46%，逼近年内低点，几乎回吐黄仁勋重返CEO职位以来的所有涨幅； 英特尔 跌7.42%，AMD跌6.94%， 高通 跌5.60%， 台积电 跌4.73%； 微软 跌3.56%， 谷歌-A 跌3.74%， 苹果 跌3.08%， 亚马逊 跌2.",
      "source": "东方财富资讯",
      "zh": "全球市场：道指、纳指均跌超3% 费城半导体指数跌逾4% 国际金银价格重挫"
-    },
-    {
-     "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-     "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 22:15:00 GMT",
-     "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-     "source": "MarketWatch",
-     "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
-    },
-    {
-     "title": "These investors didn’t blink when their retirement accounts fell 30%",
-     "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 22:13:00 GMT",
-     "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
-     "source": "MarketWatch",
-     "zh": "These investors didn’t blink when their retirement accounts fell 30%"
     }
    ]
   },

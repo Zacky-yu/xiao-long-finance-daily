@@ -1,11 +1,19 @@
 {
-  "generatedAt": "2026-12-10T11:49:16.916Z",
+  "generatedAt": "2026-12-10T12:09:23.424Z",
   "count": 40,
   "items": [
     {
+      "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+      "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+      "pubDate": "Thu, 10 Dec 2026 12:01:00 GMT",
+      "content": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
+      "source": "FED",
+      "category": "美联储"
+    },
+    {
       "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
       "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-      "pubDate": "Thu, 10 Dec 2026 11:06:00 GMT",
+      "pubDate": "Thu, 10 Dec 2026 11:50:00 GMT",
       "content": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
       "source": "US",
       "category": "半导体"
@@ -27,14 +35,6 @@
       "category": "全球综合"
     },
     {
-      "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-      "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-      "pubDate": "Thu, 10 Dec 2026 10:09:00 GMT",
-      "content": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
-      "source": "FED",
-      "category": "美联储"
-    },
-    {
       "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
       "link": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
       "pubDate": "Thu, 10 Dec 2026 10:03:00 GMT",
@@ -54,7 +54,7 @@
       "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
       "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
       "pubDate": "Thu, 10 Dec 2026 09:28:00 GMT",
-      "content": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "content": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
       "source": "US",
       "category": "半导体"
     },

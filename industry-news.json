@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/11 02:12:18",
+ "generated_at": "2026/12/11 02:32:12",
  "recent_days": 7,
  "industries": [
   {
@@ -1761,6 +1761,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms (Google)",
+     "link": "https://www.techmeme.com/261210/p38#a261210p38",
+     "pubDate": "Thu, 10 Dec 2026 13:25:01 -0500",
+     "summary": "Google : Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms &nbsp; &mdash;&nbsp; Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agent",
+     "source": "Techmeme",
+     "zh": "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms (Google)"
+    },
+    {
      "title": "Trump appears to confirm that the US will get a ~$10B fee from TikTok&apos;s US investors for the US&apos; role in brokering a deal; sources: only $2.5B was paid so far (Dan Primack/Axios)",
      "link": "https://www.techmeme.com/261210/p37#a261210p37",
      "pubDate": "Thu, 10 Dec 2026 12:46:05 -0500",
@@ -1788,17 +1796,9 @@
      "title": "Gemini Transcribe 1",
      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
      "pubDate": "Thu, 10 Dec 2026 17:17:34 +0000",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ Comments URL: https://news.ycombinator.com/item?id=50841026 Points: 93 # Comments: 22",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ Comments URL: https://news.ycombinator.com/item?id=50841026 Points: 107 # Comments: 34",
      "source": "Hacker News",
      "zh": "Gemini Transcribe 1"
-    },
-    {
-     "title": "GitHub Issues, Again",
-     "link": "https://news.ycombinator.com/item?id=50840975",
-     "pubDate": "Thu, 10 Dec 2026 17:14:05 +0000",
-     "summary": "Github is having issues with actions again, no official reports from them but everything has stopped at my company. EDIT: The status page has been updated Comments URL: https://news.ycombinator.com/item?id=50840975 Points: 42 # Comments: 19",
-     "source": "Hacker News",
-     "zh": "GitHub Issues, Again"
     },
     {
      "title": "Sources: two US Cyber Command networks, used for internal purposes, were recently hacked by a foreign adversary; DoD took all software development work offline (NBC News)",
@@ -1839,14 +1839,6 @@
      "summary": "Windowslatest 的一篇文章回顾了 Windows 操作系统曾经预装的休闲游戏蜘蛛纸牌过去三十多年的变迁。蜘蛛纸牌最早是捆绑在 Windows 3.0 中于 1990 年发布的 ，一直到 Windows 7 时代纸牌游戏一直免费且预装在操作系统中。但 Windows 8 微软决定不再预装游戏，而是通过其应用商店发布名为 Solitaire Collection 的纸牌游戏合集。它有广告，用户可通过付费移除广告。Windows 11 的纸牌游戏 Premium 版本是订阅制付费，其费用为每月 2.99 美元或每年 19.99 美元。有用户抱怨，即使付过费游戏中仍然看到广告。但暂时不清楚",
      "source": "Solidot",
      "zh": "蜘蛛纸牌从免费应用变成订阅应用"
-    },
-    {
-     "title": "Meta adds new Muse integrations with business tools from Adobe, HubSpot, and others, and will test Muse in Meta One professional plans with higher usage limits (Aisha Malik/TechCrunch)",
-     "link": "https://www.techmeme.com/261210/p32#a261210p32",
-     "pubDate": "Thu, 10 Dec 2026 11:40:06 -0500",
-     "summary": "Aisha Malik / TechCrunch : Meta adds new Muse integrations with business tools from Adobe, HubSpot, and others, and will test Muse in Meta One professional plans with higher usage limits &nbsp; &mdash;&nbsp; Meta announced on Thursday that Muse is gaining new integrations with more business tools, i",
-     "source": "Techmeme",
-     "zh": "Meta adds new Muse integrations with business tools from Adobe, HubSpot, and others, and will test Muse in Meta One professional plans with higher usage limits (Aisha Malik/TechCrunch)"
     },
     {
      "title": "The 2027 Rivian R2 more than lives up to the hype",
@@ -1892,7 +1884,7 @@
      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
      "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
-     "summary": "Meta video editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+     "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
      "source": "TechCrunch",
      "zh": "Meta adds paid plan to Edits with more storage and higher AI limits"
     },
@@ -1985,20 +1977,28 @@
      "zh": "Linux 基金会宣布面向太空的发行版 Space Grade Linux"
     },
     {
+     "title": "AI板块抛售潮让Booking及其他成长股出现了买入机会",
+     "link": "https://www.tmtpost.com/8236523.html",
+     "pubDate": "Thu, 10 Dec 2026 22:42:24 +0800",
+     "summary": "围绕人工智能的担忧情绪让不少科技股大幅下跌。一些成长股如今看起来几乎和价值股一样便宜。",
+     "source": "钛媒体",
+     "zh": "AI板块抛售潮让Booking及其他成长股出现了买入机会"
+    },
+    {
+     "title": "纽约市的亚马逊法案，挡不住摩根大通喊出“卖出UPS”",
+     "link": "https://www.tmtpost.com/8236519.html",
+     "pubDate": "Thu, 10 Dec 2026 22:41:47 +0800",
+     "summary": "摩根大通分析师布莱恩·奥森贝克将UPS股票评级从“持有”下调至“卖出”。",
+     "source": "钛媒体",
+     "zh": "纽约市的亚马逊法案，挡不住摩根大通喊出“卖出UPS”"
+    },
+    {
      "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
      "link": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
      "pubDate": "Thu, 10 Dec 2026 14:31:13 +0000",
-     "summary": "Article URL: https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50838714 Points: 89 # Comments: 19",
+     "summary": "Article URL: https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50838714 Points: 93 # Comments: 19",
      "source": "Hacker News",
      "zh": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff"
-    },
-    {
-     "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-     "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
-     "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
-     "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-     "source": "WIRED",
-     "zh": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps"
     }
    ]
   },
@@ -2008,6 +2008,30 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple releases HomeView 27.3 software update",
+     "link": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
+     "pubDate": "Thu, 10 Dec 2026 18:20:23 +0000",
+     "summary": "Apple today released HomeView Software 27.3. The update comes as we expect iOS 27.3 to be released soon, but there’s no word yet on what’s new in today’s HomeView update. more…",
+     "source": "9to5Mac",
+     "zh": "Apple releases HomeView 27.3 software update"
+    },
+    {
+     "title": "Google launches topic-based plugins in Gemini for productivity, travel, and business",
+     "link": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
+     "pubDate": "Thu, 10 Dec 2026 18:16:04 +0000",
+     "summary": "The first wave of plugins is available now.",
+     "source": "Android Authority",
+     "zh": "Google launches topic-based plugins in Gemini for productivity, travel, and business"
+    },
+    {
+     "title": "YouTube has a new page entirely dedicated to books",
+     "link": "https://9to5google.com/2026/12/10/youtube-adds-book-section/",
+     "pubDate": "Thu, 10 Dec 2026 18:11:38 +0000",
+     "summary": "No, you can’t actually buy or read books in YouTube’s new section, but there are already plenty of audiobooks and reviews live on the page. more…",
+     "source": "9to5Google",
+     "zh": "YouTube has a new page entirely dedicated to books"
+    },
     {
      "title": "Gemini in Chrome can now use your saved skills automatically",
      "link": "https://www.androidauthority.com/gemini-chrome-skills-updates-3745151/",
@@ -2129,14 +2153,6 @@
      "zh": "Google Chrome teases new tab page layouts and widgets in Canary"
     },
     {
-     "title": "Soundcore Q31i headphones fall to $59.98, their lowest price yet",
-     "link": "https://www.androidauthority.com/soundcore-q31i-deal-3745289/",
-     "pubDate": "Thu, 10 Dec 2026 16:54:28 +0000",
-     "summary": "Save $30 on the Soundcore Q31i, noise canceling headphones with up to 50 hours of ANC battery.",
-     "source": "Android Authority",
-     "zh": "Soundcore Q31i headphones fall to $59.98, their lowest price yet"
-    },
-    {
      "title": "Deals: Pixel Watch 5 $170 off, Galaxy Watch 9 up to $117 off, Echo Spot 60% off, Amazon Android Alexa Tablet, more",
      "link": "https://9to5google.com/2026/12/10/deals-pixel-watch-5-galaxy-watch-9-echo-spot/",
      "pubDate": "Thu, 10 Dec 2026 16:52:33 +0000",
@@ -2185,14 +2201,6 @@
      "zh": "Xiaomi Watch 6 unveiled with 1,200mAh battery, Xiaomi AI Glasses also launch"
     },
     {
-     "title": "Philips Hue doorbell and cameras just got more useful with Apple Home",
-     "link": "https://9to5mac.com/2026/12/10/philips-hue-doorbell-and-cameras-just-got-more-useful-with-apple-home/",
-     "pubDate": "Thu, 10 Dec 2026 16:04:26 +0000",
-     "summary": "Philips Hue’s wired Secure cameras and video doorbells now work with Apple Home, bringing live video and notifications to Apple’s smart home platform. more…",
-     "source": "9to5Mac",
-     "zh": "Philips Hue doorbell and cameras just got more useful with Apple Home"
-    },
-    {
      "title": "What actually happens when you mark an email as spam in Gmail?",
      "link": "https://www.engadget.com/2342102/gmail-mark-email-as-spam-what-actually-happens/",
      "pubDate": "Thu, 10 Dec 2026 15:45:00 +0000",
@@ -2215,14 +2223,6 @@
      "summary": "DPReview community member Alan Young shares the Nikon Z8 lenses he uses in Yorkshire hides and throughout Asia, plus his advice for photographing fleeting wildlife.",
      "source": "DPReview",
      "zh": "What 40 years of photography taught this British bird photographer"
-    },
-    {
-     "title": "Galaxy Z Fold 9 getting a bigger battery in a thinner design, report",
-     "link": "https://9to5google.com/2026/12/10/galaxy-z-fold-9-getting-a-bigger-battery-in-a-thinner-design-report/",
-     "pubDate": "Thu, 10 Dec 2026 15:10:00 +0000",
-     "summary": "According to a new report, Samsung’s Galaxy Z Fold 9 is getting a bigger battery but a thinner design, and it might not be alone. more…",
-     "source": "9to5Google",
-     "zh": "Galaxy Z Fold 9 getting a bigger battery in a thinner design, report"
     },
     {
      "title": "The Game Awards 2026: Live updates on winners and whether GTA 6 will nab GOTY",
@@ -2257,52 +2257,68 @@
    "total": 13,
    "items": [
     {
-     "title": "Skydance is the leader gainer in the S&P 500 after insider buying lifts sentiment",
-     "link": "https://seekingalpha.com/news/4681305-skydance-is-the-leader-gainer-in-the-sp-500-after-insider-buying-lifts-sentiment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 13:05:27 -0500",
+     "title": "Fed board approves new rules that lower banks' capital requirements",
+     "link": "https://seekingalpha.com/news/4681283-fed-board-approves-new-rules-that-lower-banks-capital-requirements?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 13:25:07 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Skydance is the leader gainer in the S&P 500 after insider buying lifts sentiment"
+     "zh": "Fed board approves new rules that lower banks' capital requirements"
     },
     {
-     "title": "Lumen Technologies sheds 9% amid broader market pullback",
-     "link": "https://seekingalpha.com/news/4681318-lumen-technologies-sheds-9-amid-broader-market-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 13:00:58 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lumen Technologies sheds 9% amid broader market pullback"
+     "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+     "pubDate": "Thu, 10 Dec 2026 18:22:55 GMT",
+     "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
+     "source": "CNBC",
+     "zh": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days"
     },
     {
-     "title": "Schwab Fundamental Emerging Markets Equity ETF declares monthly distribution of $1.0630",
-     "link": "https://seekingalpha.com/news/4681317-schwab-fundamental-emerging-markets-equity-etf-declares-monthly-distribution-of-10630?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 12:54:50 -0500",
+     "title": "SunCar Technology Group reports 9M results",
+     "link": "https://seekingalpha.com/news/4681324-suncar-technology-group-reports-9m-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 13:20:30 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Schwab Fundamental Emerging Markets Equity ETF declares monthly distribution of $1.0630"
+     "zh": "SunCar Technology Group reports 9M results"
     },
     {
-     "title": "Schwab Fundamental International Small Equity ETF declares monthly distribution of $1.1804",
-     "link": "https://seekingalpha.com/news/4681316-schwab-fundamental-international-small-equity-etf-declares-monthly-distribution-of-11804?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 12:54:14 -0500",
+     "title": "FBS Global Limited GAAP EPS of -$0.39, revenue of $18.85M",
+     "link": "https://seekingalpha.com/news/4681323-fbs-global-limited-gaap-eps-of-0_39-revenue-of-18_85m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 13:18:28 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Schwab Fundamental International Small Equity ETF declares monthly distribution of $1.1804"
+     "zh": "FBS Global Limited GAAP EPS of -$0.39, revenue of $18.85M"
     },
     {
-     "title": "Schwab Fundamental International Equity ETF declares monthly distribution of $1.1410",
-     "link": "https://seekingalpha.com/news/4681315-schwab-fundamental-international-equity-etf-declares-monthly-distribution-of-11410?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 12:53:50 -0500",
+     "title": "ADF Group GAAP EPS of C$0.33, revenue of C$96.4M",
+     "link": "https://seekingalpha.com/news/4681322-adf-group-gaap-eps-of-c033-revenue-of-c964m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 13:16:46 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Schwab Fundamental International Equity ETF declares monthly distribution of $1.1410"
+     "zh": "ADF Group GAAP EPS of C$0.33, revenue of C$96.4M"
     },
     {
-     "title": "Schwab Crypto Thematic ETF declares monthly distribution of $1.1360",
-     "link": "https://seekingalpha.com/news/4681314-schwab-crypto-thematic-etf-declares-monthly-distribution-of-11360?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 12:53:18 -0500",
+     "title": "Corning slides 7% amid broad market sell-off",
+     "link": "https://seekingalpha.com/news/4681319-corning-slides-7-percent-amid-broad-market-sell-off?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 13:13:06 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Schwab Crypto Thematic ETF declares monthly distribution of $1.1360"
+     "zh": "Corning slides 7% amid broad market sell-off"
+    },
+    {
+     "title": "GoGold Resources Inc. GAAP EPS of $0.12, revenue of $120.06M",
+     "link": "https://seekingalpha.com/news/4681321-gogold-resources-inc-gaap-eps-of-0_12-revenue-of-120_06m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 13:11:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GoGold Resources Inc. GAAP EPS of $0.12, revenue of $120.06M"
+    },
+    {
+     "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+     "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+     "pubDate": "Thu, 10 Dec 2026 18:06:57 GMT",
+     "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
+     "source": "Financial Times",
+     "zh": "Stocks slide and dollar surges after Fed signals further rate rises"
     },
     {
      "title": "Rowan暂停美国得克萨斯州300兆瓦数据中心项目 等待电网审计结果",
@@ -2369,12 +2385,12 @@
      "zh": "现货黄金失守3720美元/盎司，日内跌3.02%"
     },
     {
-     "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
-     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-     "pubDate": "Thu, 10 Dec 2026 17:25:08 GMT",
-     "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
-     "source": "CNBC",
-     "zh": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days"
+     "title": "Jensen Huang to face intelligence committee grilling",
+     "link": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+     "pubDate": "Thu, 10 Dec 2026 17:19:08 GMT",
+     "summary": "Lawmakers will demand answers from Nvidia boss after 15 hours of questioning last week",
+     "source": "Financial Times",
+     "zh": "Jensen Huang to face intelligence committee grilling"
     },
     {
      "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
@@ -2465,14 +2481,6 @@
      "zh": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system"
     },
     {
-     "title": "Stocks slide and dollar surges after Fed signals further rate rises",
-     "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 16:30:11 GMT",
-     "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
-     "source": "Financial Times",
-     "zh": "Stocks slide and dollar surges after Fed signals further rate rises"
-    },
-    {
      "title": "存储涨价周期，小米18标准版起售价上探至5499元",
      "link": "https://wallstreetcn.com/articles/3787829",
      "pubDate": "Thu, 10 Dec 2026 23:56:47 +0800",
@@ -2487,14 +2495,6 @@
      "summary": "美股科技板块近期的调整，正在反映市场对AI硬件周期和云厂商资本开支的重新评估。一个值得关注的现象是，股价持续下跌，但卖方盈利预测仍在上修，两者之间的背离不断扩大。 华泰研究策略团队近日发布的深度报告指出，截至12月4日，费城半导体指数隐含的2027年EPS增速仅为28.7%，远低于卖方一致预期的61.6%；股价隐含的云厂商2028年资本开支也已转为负增长，而卖方仍预计小幅增长。 这意味着，买方已经开始按照AI硬件景气度回落、云厂商削减投资的情景定价，而卖方预测尚未充分反映这一变化。即使半导体板块前瞻市盈率大幅压缩，投资者仍对盈利预期能否兑现存疑。 报告通过股价反推买方隐含的盈利增速、ROE和云",
      "source": "华尔街见闻",
      "zh": "美股计价了多少Capex和盈利下修？"
-    },
-    {
-     "title": "尊界能救玛莎拉蒂？",
-     "link": "https://wallstreetcn.com/articles/3787828",
-     "pubDate": "Thu, 10 Dec 2026 23:56:28 +0800",
-     "summary": "玛莎拉蒂这家有112年历史的意大利超豪华品牌，打算让在华新能源合作车挂上中国车标。 12月10日，Stellantis公布玛莎拉蒂新战略，确认与鸿蒙智行、江淮汽车及引望签署战略合作协议。中国大陆的合作纯电与增程新车拟挂尊界（MAEXTRO）标，玛莎拉蒂主导设计与底盘调校，并探索借用尊界销售网络。中国大陆以外市场仍由玛莎拉蒂主导关键属性定义。 传了大半年的合作有了眉目，只是样子和外界原先猜的不太一样。 传闻中2027年量产的纯电GT没有出现，官方时间表保守得多。玛莎拉蒂重回占豪华车约40%的E级车，拟把豪华车市场覆盖率从35%提至75%。新Levante SUV排在2028年，汲取“总裁”（Qu",
-     "source": "华尔街见闻",
-     "zh": "尊界能救玛莎拉蒂？"
     }
    ]
   },

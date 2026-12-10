@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 03:52:19",
+ "generated_at": "2026/12/11 04:12:18",
  "recent_days": 7,
  "industries": [
   {
@@ -82,6 +82,14 @@ window.INDUSTRY_DATA = {
      "zh": "Investing in San Francisco"
     },
     {
+     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+     "link": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+     "pubDate": "Thu, 10 Dec 2026 15:00:00 +0000",
+     "summary": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
+     "source": "KDnuggets",
+     "zh": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama"
+    },
+    {
      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
      "pubDate": "Thu, 10 Dec 2026 14:58:02 +0000",
@@ -120,6 +128,14 @@ window.INDUSTRY_DATA = {
      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
      "source": "TechCrunch AI",
      "zh": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
+    },
+    {
+     "title": "7 Real-Time AI Models for Natural Voice Conversations",
+     "link": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
+     "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
+     "summary": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost.",
+     "source": "KDnuggets",
+     "zh": "7 Real-Time AI Models for Natural Voice Conversations"
     },
     {
      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
@@ -232,22 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation",
      "source": "arXiv cs.AI",
      "zh": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations"
-    },
-    {
-     "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-     "link": "https://arxiv.org/abs/2612.13814",
-     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a techniqu",
-     "source": "arXiv cs.AI",
-     "zh": "SDGYM Benchmarking generative relational models for synthetic data generation"
-    },
-    {
-     "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
-     "link": "https://arxiv.org/abs/2612.13878",
-     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes ",
-     "source": "arXiv cs.AI",
-     "zh": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference"
     }
    ]
   },
@@ -1554,6 +1554,14 @@ window.INDUSTRY_DATA = {
      "zh": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people"
     },
     {
+     "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+     "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+     "pubDate": "Thu, 10 Dec 2026 19:38:50 GMT",
+     "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+     "source": "Dark Reading",
+     "zh": "Sharing Isn't Caring: Break One System, Chill a Whole Industry"
+    },
+    {
      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
      "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
      "pubDate": "Fri, 11 Dec 2026 00:14:25 +0530",
@@ -1730,14 +1738,6 @@ window.INDUSTRY_DATA = {
      "zh": "'Dolos' AI Attack Hides Malicious Instructions Inside Images"
     },
     {
-     "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-     "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-     "pubDate": "Wed, 09 Dec 2026 15:41:45 GMT",
-     "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-     "source": "Dark Reading",
-     "zh": "Linux Bug Enables Sandbox Escape in Claude Cowork"
-    },
-    {
      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
      "pubDate": "Wed, 09 Dec 2026 00:42:14 +0000",
@@ -1753,6 +1753,38 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Is Nvidia Too Big to Fail?",
+     "link": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/",
+     "pubDate": "Thu, 10 Dec 2026 19:58:19 +0000",
+     "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
+     "source": "WIRED",
+     "zh": "Is Nvidia Too Big to Fail?"
+    },
+    {
+     "title": "Sources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed (Financial Times)",
+     "link": "https://www.techmeme.com/261210/p45#a261210p45",
+     "pubDate": "Thu, 10 Dec 2026 14:50:01 -0500",
+     "summary": "Financial Times : Sources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed &nbsp; &mdash;&nbsp; Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial u",
+     "source": "Techmeme",
+     "zh": "Sources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed (Financial Times)"
+    },
+    {
+     "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+     "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+     "pubDate": "Thu, 10 Dec 2026 19:48:22 +0000",
+     "summary": "Panos Panay hints at smart glasses and various form factors.",
+     "source": "Ars Technica",
+     "zh": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+    },
+    {
+     "title": "How to Build a Jet Engine from Scratch [video]",
+     "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+     "pubDate": "Thu, 10 Dec 2026 19:46:01 +0000",
+     "summary": "Article URL: https://www.youtube.com/watch?v=-ieJwYq4j-o Comments URL: https://news.ycombinator.com/item?id=50843262 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "How to Build a Jet Engine from Scratch [video]"
+    },
     {
      "title": "Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ (Aaron Holmes/The Information)",
      "link": "https://www.techmeme.com/261210/p44#a261210p44",
@@ -1789,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
      "link": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
      "pubDate": "Thu, 10 Dec 2026 19:17:07 +0000",
-     "summary": "Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf Comments URL: https://news.ycombinator.com/item?id=50842801 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf Comments URL: https://news.ycombinator.com/item?id=50842801 Points: 36 # Comments: 23",
      "source": "Hacker News",
      "zh": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]"
     },
@@ -1805,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
      "link": "https://maccus.fr/en/deepseek-ipo-250-billion/",
      "pubDate": "Thu, 10 Dec 2026 19:11:45 +0000",
-     "summary": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/ Comments URL: https://news.ycombinator.com/item?id=50842707 Points: 63 # Comments: 17",
+     "summary": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/ Comments URL: https://news.ycombinator.com/item?id=50842707 Points: 154 # Comments: 83",
      "source": "Hacker News",
      "zh": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO"
     },
@@ -1829,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
      "link": "https://twitter.com/superalesha/status/2130956967006908910",
      "pubDate": "Thu, 10 Dec 2026 18:59:11 +0000",
-     "summary": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 26 # Comments: 6",
+     "summary": "Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 74 # Comments: 44",
      "source": "Hacker News",
      "zh": "Two House bills target open-weight AI with KYC checks and weight-release bans"
     },
@@ -1837,23 +1869,15 @@ window.INDUSTRY_DATA = {
      "title": "Claude likes to silently change your contracts",
      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
      "pubDate": "Thu, 10 Dec 2026 18:55:46 +0000",
-     "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165 Comments URL: https://news.ycombinator.com/item?id=50842439 Points: 15 # Comments: 0",
+     "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165 Comments URL: https://news.ycombinator.com/item?id=50842439 Points: 43 # Comments: 6",
      "source": "Hacker News",
      "zh": "Claude likes to silently change your contracts"
-    },
-    {
-     "title": "Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code (Reuters)",
-     "link": "https://www.techmeme.com/261210/p39#a261210p39",
-     "pubDate": "Thu, 10 Dec 2026 13:50:01 -0500",
-     "summary": "Reuters : Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code &nbsp; &mdash;&nbsp; The Air Force has locked down its flagship software delivery platform, Platform One, after an AI firm discover",
-     "source": "Techmeme",
-     "zh": "Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code (Reuters)"
     },
     {
      "title": "CSS Wrapped 2026",
      "link": "https://developer.chrome.com/blog/css-wrapped-2026",
      "pubDate": "Thu, 10 Dec 2026 18:42:38 +0000",
-     "summary": "Article URL: https://developer.chrome.com/blog/css-wrapped-2026 Comments URL: https://news.ycombinator.com/item?id=50842243 Points: 17 # Comments: 3",
+     "summary": "Article URL: https://developer.chrome.com/blog/css-wrapped-2026 Comments URL: https://news.ycombinator.com/item?id=50842243 Points: 21 # Comments: 6",
      "source": "Hacker News",
      "zh": "CSS Wrapped 2026"
     },
@@ -1872,14 +1896,6 @@ window.INDUSTRY_DATA = {
      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
      "source": "WIRED",
      "zh": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans"
-    },
-    {
-     "title": "Private equity is making pet care worse, vets and owners say",
-     "link": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-     "pubDate": "Thu, 10 Dec 2026 18:25:25 +0000",
-     "summary": "Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care Comments URL: https://news.ycombinator.com/item?id=50842022 Points: 199 # Comments: 153",
-     "source": "Hacker News",
-     "zh": "Private equity is making pet care worse, vets and owners say"
     },
     {
      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
@@ -1976,22 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 10 日消息，华为鸿蒙 HarmonyOS 系统的应用市场（App Gallery）数据显示， 小艺输入法累计安装量已突破 1 亿次 ，成为首款“破亿”鸿蒙应用。 官方介绍显示，小艺输入法是由华为开发的免费的键盘应用，全面支持 26 键、9 键、笔画、双拼、五笔输入；语音转文字，识别准确率高达 98%；手写输入，支持自由写、多字叠写、多字连写；拍摄输入，拍照识别文字让用户快速输入；拼音云输入，从云端匹配候选词。 据IT之家此前报道，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东在“鸿蒙生态集体大功连表彰大会”上发表讲话。他表示， 鸿蒙要走向世界，成为源自中国",
      "source": "IT之家",
      "zh": "华为小艺输入法安装量突破 1 亿次，成为首款“破亿”鸿蒙应用"
-    },
-    {
-     "title": "InkLeaf 推出可折叠墨水屏平板：双 10.3 英寸屏幕",
-     "link": "https://www.ithome.com/1/040/194.htm",
-     "pubDate": "Thu, 10 Dec 2026 15:40:16 GMT",
-     "summary": "IT之家 12 月 10 日消息，初创公司 InkLeaf 近日在其官网展示了一款可折叠墨水屏平板，该产品配备两块 10.3 英寸 E-Ink Carta 屏幕。 据介绍，这款平板的铰链支持 180 度开合，机身重量约 480g，展开后机身厚度 4.2mm。硬件方面，该平板搭载四核 Cortex-A35 处理器， 配备 4GB 内存和 64GB 存储空间 ，支持 Wi-Fi、蓝牙和 4G 网络，内置 4300mAh 电池。 同时，该设备随附一支触控笔， 支持 4096 级压感 。兼容 PDF、EPUB 和 DOCX 等 23 种文件格式。不过 Creative Bloq 近期发布的一篇体验文章",
-     "source": "IT之家",
-     "zh": "InkLeaf 推出可折叠墨水屏平板：双 10.3 英寸屏幕"
-    },
-    {
-     "title": "华为 MatePad Pro Max 平板推鸿蒙 7“130”补丁升级，新增三分屏窗口功能",
-     "link": "https://www.ithome.com/1/040/193.htm",
-     "pubDate": "Thu, 10 Dec 2026 15:38:51 GMT",
-     "summary": "IT之家 12 月 10 日消息，据用户反馈，华为 MatePad Pro Max 平板今日推送了鸿蒙 HarmonyOS 7.0.0.130 SP9 Patch06 补丁包升级。 更新日志显示，该补丁包罕见地带来了一项新功能 —— 三分屏窗口 ，可并列打开三个应用同时进行多项任务。 IT之家附三分屏窗口效果如下： 据华为官方描述，三分屏窗口功能可通过分屏方式开启或通过唤醒小艺开启。进入三分屏窗口后，可实现全屏窗口、替换窗口、切换全景多窗、调节窗口比例、保存组合、调整窗口位置、关闭窗口等操作，并支持在应用间拖拽图片、文字或文档。",
-     "source": "IT之家",
-     "zh": "华为 MatePad Pro Max 平板推鸿蒙 7“130”补丁升级，新增三分屏窗口功能"
     }
    ]
   },
@@ -2001,6 +2001,38 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Motorola Signature 27 review: The OnePlus 16 we’ll never get",
+     "link": "https://9to5google.com/2026/12/10/motorola-signature-27-review/",
+     "pubDate": "Thu, 10 Dec 2026 20:01:00 +0000",
+     "summary": "Guess who’s back, back again? Moto’s back! Tell a friend (about the Motorola Signature 27). more…",
+     "source": "9to5Google",
+     "zh": "Motorola Signature 27 review: The OnePlus 16 we’ll never get"
+    },
+    {
+     "title": "The best tech gift deals under $200",
+     "link": "https://www.androidauthority.com/tech-gift-deals-under-200-3745318/",
+     "pubDate": "Thu, 10 Dec 2026 19:59:37 +0000",
+     "summary": "Here's our regularly updated pick of the best gadget deals under $200 for everyone on your holiday list.",
+     "source": "Android Authority",
+     "zh": "The best tech gift deals under $200"
+    },
+    {
+     "title": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]",
+     "link": "https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/",
+     "pubDate": "Thu, 10 Dec 2026 19:59:24 +0000",
+     "summary": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures. The users who have reported this bug claim conditions are anything but. more…",
+     "source": "9to5Google",
+     "zh": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]"
+    },
+    {
+     "title": "Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball",
+     "link": "https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/",
+     "pubDate": "Thu, 10 Dec 2026 19:55:00 +0000",
+     "summary": "Google is rolling out a new Fitbit Air update that adds a dozen new workout types – including pickleball – as well as improving overall stat accuracy. more…",
+     "source": "9to5Google",
+     "zh": "Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball"
+    },
     {
      "title": "Adobe announces integration with Meta's Muse AI agent",
      "link": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
@@ -2138,14 +2170,6 @@ window.INDUSTRY_DATA = {
      "zh": "YouTube has a new page entirely dedicated to books"
     },
     {
-     "title": "Gemini in Chrome can now use your saved skills automatically",
-     "link": "https://www.androidauthority.com/gemini-chrome-skills-updates-3745151/",
-     "pubDate": "Thu, 10 Dec 2026 18:00:47 +0000",
-     "summary": "It's now also easier to create new skills.",
-     "source": "Android Authority",
-     "zh": "Gemini in Chrome can now use your saved skills automatically"
-    },
-    {
      "title": "Apple ramps up iPhone Duo marketing as in-store stock arrives",
      "link": "https://9to5mac.com/2026/12/10/apple-ramps-up-iphone-duo-marketing-as-in-store-stock-improves/",
      "pubDate": "Thu, 10 Dec 2026 18:00:30 +0000",
@@ -2170,22 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "5 handy car gadgets that are just as useful in your home"
     },
     {
-     "title": "Google partially modernizes what appears after tapping the Pixel Launcher search bar",
-     "link": "https://9to5google.com/2026/12/10/pixel-google-search-bar/",
-     "pubDate": "Thu, 10 Dec 2026 17:34:43 +0000",
-     "summary": "Last December , the Google app replaced Pixel Launcher device search. The interface you get when tapping the search bar at the bottom of your Pixel’s homescreen is finally getting a slight modernization. more…",
-     "source": "9to5Google",
-     "zh": "Google partially modernizes what appears after tapping the Pixel Launcher search bar"
-    },
-    {
-     "title": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
-     "link": "https://9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music/",
-     "pubDate": "Thu, 10 Dec 2026 17:32:40 +0000",
-     "summary": "Music generated with AI will no longer be eligible for subscription payouts on YouTube and YouTube Music. The change is accompanied by a new voice detection tool to prevent artist dupes. more…",
-     "source": "9to5Google",
-     "zh": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection"
-    },
-    {
      "title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
      "link": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
      "pubDate": "Thu, 10 Dec 2026 17:21:03 +0000",
@@ -2200,14 +2208,6 @@ window.INDUSTRY_DATA = {
      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with co",
      "source": "9to5Mac",
      "zh": "9to5Mac Daily: December 10, 2026 – iPhone 20 Pro rumors, more"
-    },
-    {
-     "title": "Android Auto update tests redesign for when you talk to Gemini, and you might not like it",
-     "link": "https://9to5google.com/2026/12/10/android-auto-gemini-redesign-test/",
-     "pubDate": "Thu, 10 Dec 2026 17:15:00 +0000",
-     "summary": "Google is giving Android Auto a new look for when you’re talking to Gemini, with a new waveform popping up to show the assistant hears you. more…",
-     "source": "9to5Google",
-     "zh": "Android Auto update tests redesign for when you talk to Gemini, and you might not like it"
     },
     {
      "title": "Xiaomi Watch 6 unveiled with 1,200mAh battery, Xiaomi AI Glasses also launch",
@@ -2250,20 +2250,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "AI-assisted shopping drives higher online engagement during Cyber Week",
+     "link": "https://seekingalpha.com/news/4681339-ai-assisted-shopping-drives-higher-online-engagement-during-cyber-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 14:59:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AI-assisted shopping drives higher online engagement during Cyber Week"
+    },
+    {
+     "title": "黎巴嫩总理发表电视讲话 强调维护国家安全",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952764357.html",
+     "pubDate": "Fri, 11 Dec 2026 03:57:23 +0800",
+     "summary": "当地时间10日20时，黎巴嫩总理纳瓦夫·萨拉姆向全国发表电视讲话。萨拉姆重申政府的坚定立场，强调战争与和平的决定权必须完全掌握在国家手中，并依靠国家自身力量，将国家权力延伸至黎巴嫩全境。 关于涉及黎真主党的爆炸物案，萨拉姆表示，内阁会议决定将此案移交司法委员会，是基于涉案行为的严重性及其对国家安全的影响。他强调，案件移交并不意味着预先认定任何人有罪，只有司法机关有权调查事实并作出裁决。 萨拉姆强调，政府保障民众和平抗议的权利，但在公共安全问题上绝不妥协，也绝不容忍骚乱和袭击行为。他呼吁抗议者及活动组织者不要封锁道路，并敦促民众，特别是贝鲁特居民保持克制，避免街头局势进一步升级。 萨拉姆还重申，",
+     "source": "东方财富股票",
+     "zh": "黎巴嫩总理发表电视讲话 强调维护国家安全"
+    },
+    {
+     "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+     "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+     "pubDate": "Thu, 10 Dec 2026 19:51:51 GMT",
+     "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+     "source": "CNBC",
+     "zh": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden"
+    },
+    {
+     "title": "美股三大指数均跌超2% 半导体板块下挫 美元指数创2025年4月以来最高水平",
+     "link": "https://finance.eastmoney.com/news/1345,202612103952677231.html",
+     "pubDate": "Fri, 11 Dec 2026 03:51:19 +0800",
+     "summary": "美东时间周四，美股三大指数集体下跌， 截至发稿， 道琼斯指数跌2.77%，标普500指数跌2.57%， 纳斯达克 综合 指数跌2.67%。 半导体 板块下挫，截至发稿， 应用材料 跌6.77%， 闪迪 跌6.33%， 英特尔 跌5.75%，AMD跌5.04%， 英伟达 跌5.01%， SK海力士 跌4.69%， 希捷科技 跌4.66%， 西部数据 跌4.26%， 高通 跌3.97%， 美光科技 跌0.86%； 博通 涨2.68%。消息面上， 博通 此前公布第四财季营收355.4亿美元、同比增长97%，AI 半导体 收入223亿美元、同比增长245%，并将2027财年AI收入指引由1150亿美元",
+     "source": "东方财富股票",
+     "zh": "美股三大指数均跌超2% 半导体板块下挫 美元指数创2025年4月以来最高水平"
+    },
+    {
+     "title": "Lee enterprises expects low single-digit FY 2027 adjusted EBITDA growth, excluding prior-year insurance proceeds",
+     "link": "https://seekingalpha.com/news/4681340-lee-enterprises-expects-low-single-digit-fy-2027-adjusted-ebitda-growth-excluding-prior-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 14:47:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Lee enterprises expects low single-digit FY 2027 adjusted EBITDA growth, excluding prior-year insurance proceeds"
+    },
+    {
      "title": "New Era Energy & Digital tumbles 22% as one-month gains cool",
      "link": "https://seekingalpha.com/news/4681336-new-era-energy-and-digital-tumbles-22-percent-as-one-month-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 14:42:54 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "New Era Energy & Digital tumbles 22% as one-month gains cool"
-    },
-    {
-     "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
-     "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 19:40:00 GMT",
-     "summary": "It might be easier than you think to get your money back on impulse buys.",
-     "source": "MarketWatch",
-     "zh": "I used to avoid returning things. These 3 tips helped me get $135 back this fall."
     },
     {
      "title": "Nvidia plans to retain ownership of systems to crack down on smuggling: CEO",
@@ -2306,28 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "TKO, Formula 1 have held takeover talks, Semafor reports"
     },
     {
-     "title": "Intercontinental Exchange chooses Clear Street as clearing broker for NYSE Digital ATS",
-     "link": "https://seekingalpha.com/news/4681330-intercontinental-exchange-chooses-clear-street-as-clearing-broker-for-nyse-digital-ats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 14:30:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Intercontinental Exchange chooses Clear Street as clearing broker for NYSE Digital ATS"
-    },
-    {
      "title": "Nscale board considers selling off flagship West Virginia site",
      "link": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
      "pubDate": "Thu, 10 Dec 2026 19:29:53 GMT",
      "summary": "Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty",
      "source": "Financial Times",
      "zh": "Nscale board considers selling off flagship West Virginia site"
-    },
-    {
-     "title": "Lowe's plans to sell appliances through Walmart Marketplace",
-     "link": "https://seekingalpha.com/news/4681338-lowes-plans-to-sell-appliances-through-walmart-marketplace?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 14:28:21 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Lowe's plans to sell appliances through Walmart Marketplace"
     },
     {
      "title": "微软针对互联网信息服务（IIS）发布非计划安全更新 称已监测到IIS漏洞正被实际利用",
@@ -2338,44 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "微软针对互联网信息服务（IIS）发布非计划安全更新 称已监测到IIS漏洞正被实际利用"
     },
     {
-     "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
-     "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 19:25:00 GMT",
-     "summary": "Time chose Amodei ‘for pioneering a new form of intelligence’ and ‘giving voice to the promise and the risks of this new age;’ Editor-in-Chief Sam Jacobs wrote in a letter to readers",
-     "source": "MarketWatch",
-     "zh": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI"
-    },
-    {
      "title": "据报道 伊朗因天然气短缺关闭而所有学校和大学",
      "link": "https://finance.eastmoney.com/news/1351,202612113952763437.html",
      "pubDate": "Fri, 11 Dec 2026 03:23:25 +0800",
      "summary": "据报道，伊朗因 天然气 短缺关闭而所有学校和大学。 （文章来源：财联社）",
      "source": "东方财富股票",
      "zh": "据报道 伊朗因天然气短缺关闭而所有学校和大学"
-    },
-    {
-     "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-     "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 19:21:00 GMT",
-     "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-     "source": "MarketWatch",
-     "zh": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse."
-    },
-    {
-     "title": "滴滴、首汽约车等，要治理车内“异味”了！",
-     "link": "https://finance.eastmoney.com/news/1354,202612113952763168.html",
-     "pubDate": "Fri, 11 Dec 2026 03:16:12 +0800",
-     "summary": "针对 网约车 “异味”问题，北京市交通委指导滴滴、首汽约车、火箭出行、旗妙出行等 网约车 平台开展冬季 网约车 “异味”治理，将改善车内环境与保障司机权益一体考虑，从正向激励、帮扶支持、规则管控、权益保障等方面多维推进，持续提升司机改善车内环境的意愿和能力，优化乘客出行体验。 北京市交通部门倡导司机在运营过程中勤开窗通风、保持车内空气流通，营造整洁、清爽的工作和乘车环境，保障司机健康；倡导乘客共同维护车厢环境，不在车内食用有异味的食物，禁止吸烟。同时指导平台企业合理研判相关投诉，通过向多名乘客核实、剔除偶发投诉、识别误操作评价等方式，避免误评误伤司机。 （文章来源：央视财经）",
-     "source": "东方财富股票",
-     "zh": "滴滴、首汽约车等，要治理车内“异味”了！"
-    },
-    {
-     "title": "特朗普将美国股市下跌归咎于美联储 重申美联储应该降息",
-     "link": "https://stock.eastmoney.com/news/11722,202612113952763088.html",
-     "pubDate": "Fri, 11 Dec 2026 03:13:19 +0800",
-     "summary": "特朗普将美国股市下跌归咎于美联储，重申美国应该支付最低的利率。特朗普表示，美联储刚刚导致股市下跌了1500点，相当于2.3万亿美元的市值蒸发。美联储的利率政策简直荒唐，如果美联储降息，每降低一个百分点就能为美国节省6600亿美元，还能重新激活住房市场，让美国经济开始创造大量财富，并立即将这些收入用于偿还国债。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "特朗普将美国股市下跌归咎于美联储 重申美联储应该降息"
     },
     {
      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
@@ -2394,22 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "Here&apos;s the inflation breakdown for November 2026 — in one chart"
     },
     {
-     "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-     "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 19:03:00 GMT",
-     "summary": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion",
-     "source": "MarketWatch",
-     "zh": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?"
-    },
-    {
-     "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-     "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-     "pubDate": "Thu, 10 Dec 2026 19:00:10 GMT",
-     "summary": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
-     "source": "CNBC",
-     "zh": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden"
-    },
-    {
      "title": "Why Trump’s targeted tariffs are needed",
      "link": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c",
      "pubDate": "Thu, 10 Dec 2026 18:49:07 GMT",
@@ -2418,36 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "Why Trump’s targeted tariffs are needed"
     },
     {
-     "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-     "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 18:47:00 GMT",
-     "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-     "source": "MarketWatch",
-     "zh": "Over 65? You have 2 years left to convert to a Roth with this tax break."
-    },
-    {
-     "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
-     "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 18:41:00 GMT",
-     "summary": "Latest stumble hits “already uneasy” investors, with Caterpillar’s stock down 50% from its June high.",
-     "source": "MarketWatch",
-     "zh": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech"
-    },
-    {
      "title": "Stocks slide and dollar surges after Fed signals further rate rises",
      "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
      "pubDate": "Thu, 10 Dec 2026 18:06:57 GMT",
      "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
      "source": "Financial Times",
      "zh": "Stocks slide and dollar surges after Fed signals further rate rises"
-    },
-    {
-     "title": "美股三大指数均跌超2% 半导体板块下挫 美元指数创2025年4月以来最高水平",
-     "link": "https://finance.eastmoney.com/news/1345,202612103952677231.html",
-     "pubDate": "Fri, 11 Dec 2026 02:02:00 +0800",
-     "summary": "美东时间周四，美股三大指数集体下跌， 截至发稿， 道琼斯指数跌2.67%，标普500指数跌2.36%， 纳斯达克 综合 指数跌2.39%。 半导体 板块下挫，截至发稿， 应用材料 跌6.77%， 闪迪 跌6.33%， 英特尔 跌5.75%，AMD跌5.04%， 英伟达 跌5.01%， SK海力士 跌4.69%， 希捷科技 跌4.66%， 西部数据 跌4.26%， 高通 跌3.97%， 美光科技 跌0.86%； 博通 涨2.68%。消息面上， 博通 此前公布第四财季营收355.4亿美元、同比增长97%，AI 半导体 收入223亿美元、同比增长245%，并将2027财年AI收入指引由1150亿美元",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数均跌超2% 半导体板块下挫 美元指数创2025年4月以来最高水平"
     },
     {
      "title": "Nvidia’s China problem: A map through the indictments",
@@ -2474,20 +2418,76 @@ window.INDUSTRY_DATA = {
      "zh": "Congress tries to squeeze chip export controls through year-end logjam"
     },
     {
-     "title": "多地借力票根经济拉长消费周期",
-     "link": "http://www.eeo.com.cn/2026/1211/1121059.shtml",
-     "pubDate": "Fri, 11 Dec 2026 00:52:36 +0800",
-     "summary": "随着2027年元旦临近，横跨元旦、寒假、春节、元宵的超长消费窗口正在打开。今年，多地推出以“票根经济”为载体的系列促消费举措，推动节日消费由“短期脉冲”向“长周期释放”转变。 比如，江苏日前正式发布冬季文旅产品与惠民举措，串联元旦、寒假、春节、元宵四大节点推出多项主题活动，其中，“票根在手·江苏惠游”计划持续扩容，春节前合作商户增至5000家，13个设区市票根互通互认。 苏商银行特约研究员付一...",
-     "source": "经济观察网",
-     "zh": "多地借力票根经济拉长消费周期"
+     "title": "US inflation lodged at 3.7% as price rises pulse across American economy",
+     "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+     "pubDate": "Thu, 10 Dec 2026 16:51:44 GMT",
+     "summary": "Persistent cost pressures bolster bets on further interest rate increases by Federal Reserve",
+     "source": "Financial Times",
+     "zh": "US inflation lodged at 3.7% as price rises pulse across American economy"
     },
     {
-     "title": "11月份电商物流指数稳中有升",
-     "link": "http://www.eeo.com.cn/2026/1211/1121058.shtml",
-     "pubDate": "Fri, 11 Dec 2026 00:52:31 +0800",
-     "summary": "12月10日，中国物流与采购联合会和京东集团联合发布数据显示，2026年11月份中国电商物流指数为112.3点，环比回升0.2点。 中国物流信息中心分析师表示，2026年双11促销活动，延续“拉长促销周期、拓展消费渠道”的经营策略，需求前置叠加高基数效应，11月份电商物流总业务量指数和农村业务量指数均小幅回落，大促对业务量的拉动效应有所减弱。 具体来看，电商物流总业务量指数小幅回落，需求基本盘仍保持稳定。11月...",
-     "source": "经济观察网",
-     "zh": "11月份电商物流指数稳中有升"
+     "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+     "pubDate": "Thu, 10 Dec 2026 16:45:00 GMT",
+     "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+     "source": "Federal Reserve",
+     "zh": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system"
+    },
+    {
+     "title": "存储涨价周期，小米18标准版起售价上探至5499元",
+     "link": "https://wallstreetcn.com/articles/3787829",
+     "pubDate": "Thu, 10 Dec 2026 23:56:47 +0800",
+     "summary": "12月10日，小米发布小米18标准版，12GB+256GB版本起售价5499元，发布即开售。这一价格较小米17首发时的4499元上涨1000元。 发布会公布的价格为，12GB+256GB版本5499元，国补后到手价4999元；12GB+512GB版本5999元，首销优惠价5799元，叠加国补后到手价5299元；16GB+512GB版本6499元，首销优惠价6299元。18标准版首销权益将持续至2027年1月3日。 顶配16GB+1TB版本7499元，较小米17标准版同存储版本首发时的5299元上涨2200元，该版本无首销优惠，不享受国补。以旧换新另有400元补贴。 配置方面，小米介绍，小米18",
+     "source": "华尔街见闻",
+     "zh": "存储涨价周期，小米18标准版起售价上探至5499元"
+    },
+    {
+     "title": "美股计价了多少Capex和盈利下修？",
+     "link": "https://wallstreetcn.com/articles/3787825",
+     "pubDate": "Thu, 10 Dec 2026 23:56:37 +0800",
+     "summary": "美股科技板块近期的调整，正在反映市场对AI硬件周期和云厂商资本开支的重新评估。一个值得关注的现象是，股价持续下跌，但卖方盈利预测仍在上修，两者之间的背离不断扩大。 华泰研究策略团队近日发布的深度报告指出，截至12月4日，费城半导体指数隐含的2027年EPS增速仅为28.7%，远低于卖方一致预期的61.6%；股价隐含的云厂商2028年资本开支也已转为负增长，而卖方仍预计小幅增长。 这意味着，买方已经开始按照AI硬件景气度回落、云厂商削减投资的情景定价，而卖方预测尚未充分反映这一变化。即使半导体板块前瞻市盈率大幅压缩，投资者仍对盈利预期能否兑现存疑。 报告通过股价反推买方隐含的盈利增速、ROE和云",
+     "source": "华尔街见闻",
+     "zh": "美股计价了多少Capex和盈利下修？"
+    },
+    {
+     "title": "尊界能救玛莎拉蒂？",
+     "link": "https://wallstreetcn.com/articles/3787828",
+     "pubDate": "Thu, 10 Dec 2026 23:56:28 +0800",
+     "summary": "玛莎拉蒂这家有112年历史的意大利超豪华品牌，打算让在华新能源合作车挂上中国车标。 12月10日，Stellantis公布玛莎拉蒂新战略，确认与鸿蒙智行、江淮汽车及引望签署战略合作协议。中国大陆的合作纯电与增程新车拟挂尊界（MAEXTRO）标，玛莎拉蒂主导设计与底盘调校，并探索借用尊界销售网络。中国大陆以外市场仍由玛莎拉蒂主导关键属性定义。 传了大半年的合作有了眉目，只是样子和外界原先猜的不太一样。 传闻中2027年量产的纯电GT没有出现，官方时间表保守得多。玛莎拉蒂重回占豪华车约40%的E级车，拟把豪华车市场覆盖率从35%提至75%。新Levante SUV排在2028年，汲取“总裁”（Qu",
+     "source": "华尔街见闻",
+     "zh": "尊界能救玛莎拉蒂？"
+    },
+    {
+     "title": "库存回升，豪华与合资品牌面临年末去库存考验",
+     "link": "https://wallstreetcn.com/articles/3787827",
+     "pubDate": "Thu, 10 Dec 2026 23:56:19 +0800",
+     "summary": "年末冲量之前，经销商先要消化更多库存。 12月10日，中国汽车流通协会公布数据显示，11月汽车经销商综合库存系数为1.59，环比上升15.2%，同比上升1.3%。协会测算，11月末经销商库存总量约273万辆。 压力更多集中在豪华与合资阵营。高端豪华及进口品牌库存系数升至1.89，环比增长37%；合资品牌为1.76，环比增长15.8%；自主品牌为1.45，环比增长10.7%。库存深度超过两个月的主流品牌增至12个。 库存系数反映期末库存相对于当期销量的规模。销售放缓时，即使库存车辆没有同比例增加，周转压力也会加大。对于经销商，车辆停留时间延长，意味着资金占用和融资成本上升，也意味着未来可能需要付",
+     "source": "华尔街见闻",
+     "zh": "库存回升，豪华与合资品牌面临年末去库存考验"
+    },
+    {
+     "title": "数据中心债务危机要来了吗？马斯克：已经来了",
+     "link": "https://wallstreetcn.com/articles/3787824",
+     "pubDate": "Thu, 10 Dec 2026 23:47:25 +0800",
+     "summary": "算力基础设施的融资寒冬正在加速到来。马斯克近日明确表态，AI数据中心的债务危机\"已经来了\"，而Nscale暂停为Anthropic建设大型算力中心的消息，恰好为这一判断提供了注脚。 据彭博新闻报道，新云公司Nscale已暂停西弗吉尼亚Monarch算力中心的关键项目建设，原因是融资出现障碍。 马斯克在社交平台X上对此回应称，即便是Meta这样拥有\"尼亚加拉瀑布级自由现金流\"的广告巨头举债都已不易，对于那些既非投资级、又缺乏独立主营收入的纯算力公司而言，融资前景更加黯淡。 当有用户追问\"债务危机要来了吗\"，马斯克的回答只有四个字：\"已经来了。\" 这一表态对AI基础设施赛道的投资者具有直接警示意义",
+     "source": "华尔街见闻",
+     "zh": "数据中心债务危机要来了吗？马斯克：已经来了"
+    },
+    {
+     "title": "借雷诺的“船”，吉利再啃拉美与韩国市场",
+     "link": "https://wallstreetcn.com/articles/3787826",
+     "pubDate": "Thu, 10 Dec 2026 23:26:05 +0800",
+     "summary": "12月10日，雷诺集团与吉利汽车集团签下新一轮国际合作协议。待相关反垄断审批落地后，雷诺将在巴西、韩国和阿根廷为吉利系品牌卖车。 按协议，雷诺吉利巴西公司将新增官方授权分销领克与极氪；雷诺韩国和雷诺阿根廷将分别成为吉利汽车品牌、吉利新能源车在当地的官方授权分销商。 就在上个月，吉利海外累计销量刚刚破百万。这一次，它把与雷诺的合作，从幕后的技术与产线共享，直接推向了前台渠道复用。 最先跑通的是巴西。2025年11月，吉利入股雷诺巴西公司26.4%，把新能源技术装进雷诺在库里提巴的埃尔顿·塞纳工业园区。2026年9月，首款本地化车型Geely EX5 EM-i下线，纯电小车EX2也计划于12月在当",
+     "source": "华尔街见闻",
+     "zh": "借雷诺的“船”，吉利再啃拉美与韩国市场"
+    },
+    {
+     "title": "PayPal brings BNPL options to Apple Pay",
+     "link": "https://www.finextra.com/newsarticle/48885/paypal-brings-bnpl-options-to-apple-pay?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Thu, 10 Dec 2026 15:19:00 GMT",
+     "summary": "PayPal is bringing its buy now, pay later service to US customers checking out online and in-store with Apple Pay.",
+     "source": "Finextra",
+     "zh": "PayPal brings BNPL options to Apple Pay"
     }
    ]
   },

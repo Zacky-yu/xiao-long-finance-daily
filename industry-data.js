@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 05:32:15",
+ "generated_at": "2026/12/11 05:52:28",
  "recent_days": 7,
  "industries": [
   {
@@ -154,14 +154,6 @@ window.INDUSTRY_DATA = {
      "zh": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance"
     },
     {
-     "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-     "link": "https://www.qbitai.com/2026/12/516410.html",
-     "pubDate": "Thu, 10 Dec 2026 10:39:10 +0000",
-     "summary": "激辩Agent时代",
-     "source": "量子位",
-     "zh": "21位AI一线大牛在北京分享的年度认知，已被300万人围观"
-    },
-    {
      "title": "曝DeepSeek冲刺IPO！估值1.67万亿，超过阿里市值",
      "link": "https://zhidx.com/p/619262.html",
      "pubDate": "Thu, 10 Dec 2026 18:35:48 +0800",
@@ -194,22 +186,6 @@ window.INDUSTRY_DATA = {
      "zh": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
     },
     {
-     "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-     "link": "https://www.qbitai.com/2026/12/516403.html",
-     "pubDate": "Thu, 10 Dec 2026 09:09:23 +0000",
-     "summary": "奖金和新股票也暂停了",
-     "source": "量子位",
-     "zh": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了"
-    },
-    {
-     "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-     "link": "https://www.qbitai.com/2026/12/516393.html",
-     "pubDate": "Thu, 10 Dec 2026 08:54:39 +0000",
-     "summary": "触觉训练数据暴涨近10倍",
-     "source": "量子位",
-     "zh": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2"
-    },
-    {
      "title": "Reconstructing molecular structures with AI",
      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
@@ -218,36 +194,60 @@ window.INDUSTRY_DATA = {
      "zh": "Reconstructing molecular structures with AI"
     },
     {
-     "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-     "link": "https://www.qbitai.com/2026/12/516330.html",
-     "pubDate": "Thu, 10 Dec 2026 07:23:45 +0000",
-     "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
-     "source": "量子位",
-     "zh": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光"
-    },
-    {
-     "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-     "link": "https://www.qbitai.com/2026/12/516326.html",
-     "pubDate": "Thu, 10 Dec 2026 07:10:13 +0000",
-     "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-     "source": "量子位",
-     "zh": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！"
-    },
-    {
-     "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-     "link": "https://www.qbitai.com/2026/12/516318.html",
-     "pubDate": "Thu, 10 Dec 2026 06:13:21 +0000",
-     "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
-     "source": "量子位",
-     "zh": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声"
-    },
-    {
      "title": "网易LobsterAI，加入DeepSeek阵营了！",
      "link": "https://zhidx.com/p/619108.html",
      "pubDate": "Thu, 10 Dec 2026 13:56:40 +0800",
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月10日报道，刚刚，网易旗下AI办公智能体LobsterAI正式官宣发布3.0版本， 将核心引擎从OpenClaw切换为DeepSeek Harness （以下简称DSH），这也是 国内首款基于DSH打造的AI办公产品 。 相比升级前，LobsterAI 3.0的 运行速度提升了64%、任务交付率提升10.7%、任务Token消耗降低21.8% 。 与此同时， LobsterAI移动端APP也正式发布 ，iOS和Android端均已全量上线，用户可以通过手机向电脑端远程派发任务。 有意思的是，早在11月24日，",
      "source": "智东西",
      "zh": "网易LobsterAI，加入DeepSeek阵营了！"
+    },
+    {
+     "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+     "link": "https://arxiv.org/abs/2612.13797",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moise",
+     "source": "arXiv cs.AI",
+     "zh": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation"
+    },
+    {
+     "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+     "link": "https://arxiv.org/abs/2612.13798",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation",
+     "source": "arXiv cs.AI",
+     "zh": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations"
+    },
+    {
+     "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+     "link": "https://arxiv.org/abs/2612.13814",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a techniqu",
+     "source": "arXiv cs.AI",
+     "zh": "SDGYM Benchmarking generative relational models for synthetic data generation"
+    },
+    {
+     "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+     "link": "https://arxiv.org/abs/2612.13878",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes ",
+     "source": "arXiv cs.AI",
+     "zh": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference"
+    },
+    {
+     "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+     "link": "https://arxiv.org/abs/2612.13894",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human over",
+     "source": "arXiv cs.AI",
+     "zh": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research"
+    },
+    {
+     "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+     "link": "https://arxiv.org/abs/2612.13901",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quali",
+     "source": "arXiv cs.AI",
+     "zh": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum"
     }
    ]
   },
@@ -1306,6 +1306,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
+     "link": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
+     "pubDate": "Thu, 10 Dec 2026 21:46:26 +0000",
+     "summary": "SpaceX wants to start launching its Starship megarocket more than 10,000 times per year by 2030, a bold cadence that the company says won't interfere with air travel.",
+     "source": "Space.com",
+     "zh": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says"
+    },
+    {
+     "title": "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026",
+     "pubDate": "Thu, 10 Dec 2026 21:46:02 +0000",
+     "summary": "On Dec. 10, 1977, the Soviet union launched the first crew to complete a long-duration mission to the Salyut 6 space station. Here's why it mattered.",
+     "source": "Space.com",
+     "zh": "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station"
+    },
+    {
      "title": "'Galileo' the Musical: Neil deGrasse Tyson says 'I wept' during emotional telescope scene",
      "link": "https://www.space.com/entertainment/galileo-the-musical-neil-degrasse-tyson-says-i-wept-during-emotional-telescope-scene",
      "pubDate": "Thu, 10 Dec 2026 21:00:00 +0000",
@@ -1370,28 +1386,12 @@ window.INDUSTRY_DATA = {
      "zh": "A new test for Space Force acquisition"
     },
     {
-     "title": "China's Tiangong space station photobombs Jupiter | Space photo of the day for Dec. 10, 2026",
-     "link": "https://www.space.com/stargazing/astrophotography/chinas-space-station-photobombs-jupiter-space-photo-of-the-day-for-dec-10-2026",
-     "pubDate": "Thu, 10 Dec 2026 15:00:00 +0000",
-     "summary": "An image showing both Tiangong and Jupiter in the night sky \"together,\" captured by astrophotographer Kwan Tam.",
-     "source": "Space.com",
-     "zh": "China's Tiangong space station photobombs Jupiter | Space photo of the day for Dec. 10, 2026"
-    },
-    {
      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
      "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
      "pubDate": "Thu, 10 Dec 2026 14:40:16 +0000",
      "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a ",
      "source": "NASA",
      "zh": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies"
-    },
-    {
-     "title": "The Geminid meteor shower is a cosmic mystery — and its days may be numbered",
-     "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
-     "pubDate": "Thu, 10 Dec 2026 14:00:20 +0000",
-     "summary": "Unlike most meteor showers, the Geminids originate from an asteroid rather than a comet. But how did they form, and how much longer will they grace our skies?",
-     "source": "Space.com",
-     "zh": "The Geminid meteor shower is a cosmic mystery — and its days may be numbered"
     },
     {
      "title": "What Dueling NDAA Bills Mean for Space",
@@ -1554,6 +1554,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+     "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+     "pubDate": "Thu, 10 Dec 2026 16:38:10 -0500",
+     "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+     "source": "BleepingComputer",
+     "zh": "New TurnTag ICS malware changed settings in attacks on water utilities"
+    },
+    {
+     "title": "Who Knew DNA Could Secure Data Storage?",
+     "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+     "pubDate": "Thu, 10 Dec 2026 20:38:29 GMT",
+     "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+     "source": "Dark Reading",
+     "zh": "Who Knew DNA Could Secure Data Storage?"
+    },
+    {
      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
      "pubDate": "Thu, 10 Dec 2026 15:18:19 -0500",
@@ -1690,14 +1706,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says"
     },
     {
-     "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-     "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-     "pubDate": "Thu, 10 Dec 2026 07:15:11 -0500",
-     "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
-     "source": "BleepingComputer",
-     "zh": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix"
-    },
-    {
      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
      "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
      "pubDate": "Thu, 10 Dec 2026 12:14:25 +0000",
@@ -1736,14 +1744,6 @@ window.INDUSTRY_DATA = {
      "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
      "source": "Dark Reading",
      "zh": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack"
-    },
-    {
-     "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-     "pubDate": "Wed, 09 Dec 2026 16:58:35 GMT",
-     "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-     "source": "Dark Reading",
-     "zh": "'Dolos' AI Attack Hides Malicious Instructions Inside Images"
     },
     {
      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -1802,14 +1802,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg)"
     },
     {
-     "title": "Bring Back Netbooks Please",
-     "link": "https://jetgirl.art/bring-back-netbooks-please/",
-     "pubDate": "Thu, 10 Dec 2026 20:48:43 +0000",
-     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 36 # Comments: 27",
-     "source": "Hacker News",
-     "zh": "Bring Back Netbooks Please"
-    },
-    {
      "title": "Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in Q2 2027; Cboe explores bringing its listed ETFs and stocks on chain with Ondo (Tanaya Macheel/CNBC)",
      "link": "https://www.techmeme.com/261210/p48#a261210p48",
      "pubDate": "Thu, 10 Dec 2026 15:45:01 -0500",
@@ -1845,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Visualizing Code Helps a Lot",
      "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
      "pubDate": "Thu, 10 Dec 2026 20:24:57 +0000",
-     "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 26 # Comments: 4",
+     "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 35 # Comments: 9",
      "source": "Hacker News",
      "zh": "Visualizing Code Helps a Lot"
     },
@@ -1853,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "GitLab Pushes a Prompt Injection to Every Instance",
      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
      "pubDate": "Thu, 10 Dec 2026 20:13:06 +0000",
-     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 146 # Comments: 61",
+     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 177 # Comments: 89",
      "source": "Hacker News",
      "zh": "GitLab Pushes a Prompt Injection to Every Instance"
     },
@@ -1861,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "MyTcl Is a Tcl/Tk IDE",
      "link": "https://wiki.tcl-lang.org/page/MyTcl+2",
      "pubDate": "Thu, 10 Dec 2026 20:06:35 +0000",
-     "summary": "Article URL: https://wiki.tcl-lang.org/page/MyTcl+2 Comments URL: https://news.ycombinator.com/item?id=50843623 Points: 29 # Comments: 3",
+     "summary": "Article URL: https://wiki.tcl-lang.org/page/MyTcl+2 Comments URL: https://news.ycombinator.com/item?id=50843623 Points: 35 # Comments: 6",
      "source": "Hacker News",
      "zh": "MyTcl Is a Tcl/Tk IDE"
     },
@@ -1869,9 +1861,17 @@ window.INDUSTRY_DATA = {
      "title": "German restaurant serves up the full grandma experience",
      "link": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
      "pubDate": "Thu, 10 Dec 2026 20:05:21 +0000",
-     "summary": "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9 Comments URL: https://news.ycombinator.com/item?id=50843600 Points: 29 # Comments: 8",
+     "summary": "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9 Comments URL: https://news.ycombinator.com/item?id=50843600 Points: 33 # Comments: 13",
      "source": "Hacker News",
      "zh": "German restaurant serves up the full grandma experience"
+    },
+    {
+     "title": "Attention (Really) Is All You Need",
+     "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
+     "pubDate": "Thu, 10 Dec 2026 20:01:47 +0000",
+     "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 107 # Comments: 58",
+     "source": "Hacker News",
+     "zh": "Attention (Really) Is All You Need"
     },
     {
      "title": "Is Nvidia Too Big to Fail?",
@@ -2010,6 +2010,46 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Bitrig gives you another reason to team up with a Mac mini",
+     "link": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
+     "pubDate": "Thu, 10 Dec 2026 21:37:35 +0000",
+     "summary": "Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac , giving the Mac mini more work to do. more…",
+     "source": "9to5Mac",
+     "zh": "Bitrig gives you another reason to team up with a Mac mini"
+    },
+    {
+     "title": "Your Fitbit Air is getting tracking for 12 more sports, including football, soccer, and cricket",
+     "link": "https://www.androidauthority.com/fitbit-air-update-12-new-sports-better-accuracy-3745411/",
+     "pubDate": "Thu, 10 Dec 2026 21:36:37 +0000",
+     "summary": "Swimmers are also getting heart rate tracking, and your everyday fitness stats should be more accurate.",
+     "source": "Android Authority",
+     "zh": "Your Fitbit Air is getting tracking for 12 more sports, including football, soccer, and cricket"
+    },
+    {
+     "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
+     "link": "https://9to5mac.com/2026/12/10/happy-hour-620/",
+     "pubDate": "Thu, 10 Dec 2026 21:33:20 +0000",
+     "summary": "Benjamin and Chance talk about the latest round of 27.3 betas, including the latest policy decisions for the app activity indicators on macOS, and how it is still an over-reach. Also, the HomeView might be getting a new Soundscapes app, Mark Gurman questions whether iOS is ready for the AI era, and ",
+     "source": "9to5Mac",
+     "zh": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories"
+    },
+    {
+     "title": "YouTube launches dedicated books hub that includes free audiobooks",
+     "link": "https://www.androidauthority.com/youtube-books-hub-3745387/",
+     "pubDate": "Thu, 10 Dec 2026 21:28:45 +0000",
+     "summary": "Opens up a new chapter for BookTube.",
+     "source": "Android Authority",
+     "zh": "YouTube launches dedicated books hub that includes free audiobooks"
+    },
+    {
+     "title": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
+     "link": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/",
+     "pubDate": "Thu, 10 Dec 2026 21:23:25 +0000",
+     "summary": "A developer created a social media app for the teeny console.",
+     "source": "Engadget",
+     "zh": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds"
+    },
+    {
      "title": "Google’s new and improved transcription models are rolling out to YouTube, Chrome, and Gemini",
      "link": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/",
      "pubDate": "Thu, 10 Dec 2026 21:16:46 +0000",
@@ -2122,22 +2162,6 @@ window.INDUSTRY_DATA = {
      "zh": "Adobe announces integration with Meta's Muse AI agent"
     },
     {
-     "title": "First look: Compact Calling Cards and Nano Banana Remix in Google’s Phone app",
-     "link": "https://www.androidauthority.com/calling-card-nano-banana-remix-3745325/",
-     "pubDate": "Thu, 10 Dec 2026 19:35:24 +0000",
-     "summary": "Here’s an early preview of how Nano Banana Remix for Calling Cards in Google Phone and the new compact option will work.",
-     "source": "Android Authority",
-     "zh": "First look: Compact Calling Cards and Nano Banana Remix in Google’s Phone app"
-    },
-    {
-     "title": "Gemini adds support for new Connected Apps and will soon integrate Apple Health",
-     "link": "https://www.androidauthority.com/gemini-connected-apps-december-rollout-3745334/",
-     "pubDate": "Thu, 10 Dec 2026 19:32:08 +0000",
-     "summary": "Gemini’s Connected Apps ecosystem continues to grow.",
-     "source": "Android Authority",
-     "zh": "Gemini adds support for new Connected Apps and will soon integrate Apple Health"
-    },
-    {
      "title": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
      "link": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
      "pubDate": "Thu, 10 Dec 2026 19:11:08 +0000",
@@ -2178,36 +2202,12 @@ window.INDUSTRY_DATA = {
      "zh": "My favorite Xreal XR glasses are back down to their $254 Black Friday price"
     },
     {
-     "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
-     "link": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
-     "pubDate": "Thu, 10 Dec 2026 18:44:27 +0000",
-     "summary": "HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "HomeView adds ChatGPT, Claude, Gemini apps with new update"
-    },
-    {
      "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
      "link": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/",
      "pubDate": "Thu, 10 Dec 2026 18:40:18 +0000",
      "summary": "Hackers can't use AI to access documents on film that's locked in a cold storage vault.",
      "source": "Engadget",
      "zh": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks"
-    },
-    {
-     "title": "Claude Duet drops waitlist, expands to more than 150 countries",
-     "link": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
-     "pubDate": "Thu, 10 Dec 2026 18:39:59 +0000",
-     "summary": "Anthropic is expanding access to Claude Duet, its proactive AI agent for work, to more than 150 countries. The company says it is lifting the waitlist for Pro, Max, Ultra, and Team subscribers starting today. more…",
-     "source": "9to5Mac",
-     "zh": "Claude Duet drops waitlist, expands to more than 150 countries"
-    },
-    {
-     "title": "YouTube made a dedicated hub for free audiobooks and book content",
-     "link": "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
-     "pubDate": "Thu, 10 Dec 2026 18:28:52 +0000",
-     "summary": "The company is investing in the BookTube Community.",
-     "source": "Engadget",
-     "zh": "YouTube made a dedicated hub for free audiobooks and book content"
     },
     {
      "title": "YouTube has a new page entirely dedicated to books",
@@ -2258,44 +2258,124 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "American Eagle Outfitters declares $0.125 dividend",
-     "link": "https://seekingalpha.com/news/4681399-american-eagle-outfitters-declares-0_125-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:26:23 -0500",
+     "title": "Earthwise Minerals plans C$400K private placement offering",
+     "link": "https://seekingalpha.com/news/4681382-earthwise-minerals-plans-c400k-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:44:35 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "American Eagle Outfitters declares $0.125 dividend"
+     "zh": "Earthwise Minerals plans C$400K private placement offering"
     },
     {
-     "title": "Sandisk slumps 9% amid a broad market decline",
-     "link": "https://seekingalpha.com/news/4681387-sandisk-slumps-9-amid-a-broad-market-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:25:26 -0500",
+     "title": "Stitch Fix climbs 15% after hours amid Q1 earnings beat and Q2 guidance",
+     "link": "https://seekingalpha.com/news/4681405-stitch-fix-climbs-15-percent-after-hours-amid-q1-earnings-beat-and-q2-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:43:28 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Sandisk slumps 9% amid a broad market decline"
+     "zh": "Stitch Fix climbs 15% after hours amid Q1 earnings beat and Q2 guidance"
     },
     {
-     "title": "Tidewater appoints new CEO",
-     "link": "https://seekingalpha.com/news/4681391-tidewater-appoints-new-ceo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:25:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Tidewater appoints new CEO"
+     "title": "调查显示日本央行下周和明年3月将加息 终点利率预估升至2%",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952776974.html",
+     "pubDate": "Fri, 11 Dec 2026 05:43:00 +0800",
+     "summary": "观察人士普遍预计日本央行将在下周和明年3月加息，并上调了对于本轮紧缩周期终点利率的预测。对54位经济学家的调查结果显示，除一人外，受访者均预计日本央行将在12月18日上调基准利率25个基点。约四分之三的受访者预计明年3月将再次加息，只有一人预计央行将在明年1月连续第二次加息。对于本轮加息周期终点利率的预测中值升至2%，为三年前该调查开始询问这一问题以来的最高水平，也是2024年3月日本央行行长植田和男开始推动货币政策正常化时预测水平的四倍。这将意味着日本的基准借贷成本将达到1993年以来最高水平，标志着日本央行退出持续数十年的超宽松货币政策取得重大进展。最新调查结果显示受访者预计日本央行未来几",
+     "source": "东方财富股票",
+     "zh": "调查显示日本央行下周和明年3月将加息 终点利率预估升至2%"
     },
     {
-     "title": "John Hancock Financial Opportunities Fund declares $0.715 dividend",
-     "link": "https://seekingalpha.com/news/4681397-john-hancock-financial-opportunities-fund-declares-0_715-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:25:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "John Hancock Financial Opportunities Fund declares $0.715 dividend"
+     "title": "【图解财报】开市客一季报盈利25.14亿美元，同比增加25.64%",
+     "link": "https://stock.eastmoney.com/news/11837,202612113952776885.html",
+     "pubDate": "Fri, 11 Dec 2026 05:42:22 +0800",
+     "summary": "开市客 12月10日发布 一季报 业绩，截至2026年11月22日的 3 个月内，该公司营业收入757.67亿美元，同比 增长12.57%； 公司权益持有人应占溢利（归母净利润）25.14亿美元， 同比增长25.64% 。 开市客 一季报 分红方案为 不分配不转增， 上年同期为 不分配不转增 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服",
+     "source": "东方财富股票",
+     "zh": "【图解财报】开市客一季报盈利25.14亿美元，同比增加25.64%"
     },
     {
-     "title": "First Trust Enhanced Equity Income Fund declares $0.425 dividend",
-     "link": "https://seekingalpha.com/news/4681396-first-trust-enhanced-equity-income-fund-declares-0_425-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:24:25 -0500",
+     "title": "图解财报：开市客一季报盈利25.14亿美元，同比增加25.64%",
+     "link": "https://stock.eastmoney.com/news/11836,202612113952776766.html",
+     "pubDate": "Fri, 11 Dec 2026 05:42:15 +0800",
+     "summary": "开市客 12月10日发布 一季报 业绩，截至2026年11月22日的 3 个月内，该公司营业收入757.67亿美元，同比 增长12.57%； 公司权益持有人应占溢利（归母净利润）25.14亿美元， 同比增长25.64% 。 开市客 一季报 分红方案为 不分配不转增， 上年同期为 不分配不转增 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服",
+     "source": "东方财富股票",
+     "zh": "图解财报：开市客一季报盈利25.14亿美元，同比增加25.64%"
+    },
+    {
+     "title": "全球多行业网络安全警报频传，一文梳理本季度重大故障与数据泄露事件",
+     "link": "https://wallstreetcn.com/articles/3787838",
+     "pubDate": "Fri, 11 Dec 2026 05:41:51 +0800",
+     "summary": "人工智能驱动的新型网络攻击与密集的系统安全警报，正将全球金融、航空、零售及公共基础设施推向严峻的运营风险之中。 据彭博报道，今年第四季度，全球多国企业与政府机构接连遭遇黑客入侵与技术系统故障，从加密资产巨额被盗、银行暂停线上服务，到大型零售商与跨国公司紧急断网止损，网络威胁已直接冲击实体业务运作与资本市场进程。 其中，加密货币交易所币安遭窃63亿美元创下行业纪录，日本软件供应商WHI因数据泄露被迫推迟1050亿日元（约合6.55亿美元）的IPO，显示出安全事件对市场资金与交易的直接冲击。 面对配备开源及免费AI工具的黑客，越来越多机构选择以中断关键业务为代价抢先应对潜在威胁，传统IT系统升级滞",
+     "source": "华尔街见闻",
+     "zh": "全球多行业网络安全警报频传，一文梳理本季度重大故障与数据泄露事件"
+    },
+    {
+     "title": "Global-E to acquire UK-based cross-border logistics provider Starlinks Global for £52.7M",
+     "link": "https://seekingalpha.com/news/4681409-global-e-to-acquire-uk-based-cross-border-logistics-provider-starlinks-global-for-527m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:41:30 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "First Trust Enhanced Equity Income Fund declares $0.425 dividend"
+     "zh": "Global-E to acquire UK-based cross-border logistics provider Starlinks Global for £52.7M"
+    },
+    {
+     "title": "RH sheds 11% after hours as Q3 results miss estimates",
+     "link": "https://seekingalpha.com/news/4681406-rh-sheds-11-percent-after-hours-as-q3-results-miss-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:41:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "RH sheds 11% after hours as Q3 results miss estimates"
+    },
+    {
+     "title": "市场消息：五角大楼正考虑削减一项军人使用的学费补助项目",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952776694.html",
+     "pubDate": "Fri, 11 Dec 2026 05:41:25 +0800",
+     "summary": "市场消息：五角大楼正考虑削减一项军人使用的学费补助项目。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "市场消息：五角大楼正考虑削减一项军人使用的学费补助项目"
+    },
+    {
+     "title": "以色列政坛迎重大变局：埃森科特就任总理 内塔尼亚胡誓言反攻",
+     "link": "https://finance.eastmoney.com/news/1959,202612113952777125.html",
+     "pubDate": "Fri, 11 Dec 2026 05:41:05 +0800",
+     "summary": "财联社12月11日讯 综合 央视新闻等媒体报道，以色列议会10日以 58票赞成、50票反对、12票弃权或缺席 的投票结果通过了正直党领导人埃森科特提出的新政府组建方案。 这意味着以色列第38届政府正式成立，曾于2015年至2019年担任以色列国防军总参谋长的埃森科特成为该国第15任总理。 投票结束后，埃森科特及其来自不同政治派别的新内阁成员于周四晚间宣誓就职。这也标志着 累计执政约19年的内塔尼亚胡正式结束其第三段总理任期 。在他最近一个任期内，发生了2023年10月7日的哈马斯袭击事件，由此引发的多线战争一直持续到今天。 在议会举行新政府信任投票前，埃森科特发表演讲，承诺 开启以色列政治“修",
+     "source": "东方财富股票",
+     "zh": "以色列政坛迎重大变局：埃森科特就任总理 内塔尼亚胡誓言反攻"
+    },
+    {
+     "title": "FS Specialty Lending Fund to merge into FS Credit Opportunities in NAV-for-NAV deal",
+     "link": "https://seekingalpha.com/news/4681386-fs-specialty-lending-fund-to-merge-into-fs-credit-opportunities-in-nav-for-nav-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:40:55 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "FS Specialty Lending Fund to merge into FS Credit Opportunities in NAV-for-NAV deal"
+    },
+    {
+     "title": "Tech decline pushes Lam Research lower by 7%",
+     "link": "https://seekingalpha.com/news/4681403-tech-decline-pushes-lam-research-lower-by-7?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:39:41 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tech decline pushes Lam Research lower by 7%"
+    },
+    {
+     "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+     "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 21:39:00 GMT",
+     "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+     "source": "MarketWatch",
+     "zh": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so."
+    },
+    {
+     "title": "黄金ETF收跌4.13%，领跌美股大类资产类ETF",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952775920.html",
+     "pubDate": "Fri, 11 Dec 2026 05:38:55 +0800",
+     "summary": "周四（12月10日）， 黄金 ETF收跌4.13%，新兴市场ETF跌3.39%， 纳斯达克 100 ETF跌3.23%，道指ETF跌3.16%，罗素2000指数ETF跌3.05%，标普500 ETF跌2.93%，美国 房地产 ETF、 巴克莱 美国可转债ETF、欧元做多至多跌1.92%，日元做多、美国布伦特油价基金、 农产品 基金至多跌0.44%。大豆基金收涨0.25%，美国国债20+年ETF涨0.59%，做多美元指数涨1.17%，恐慌指数做多涨13.9%。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "黄金ETF收跌4.13%，领跌美股大类资产类ETF"
+    },
+    {
+     "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+     "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 21:28:00 GMT",
+     "summary": "Nscale announced it would be delaying construction of a major data center in West Virginia.",
+     "source": "MarketWatch",
+     "zh": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction"
     },
     {
      "title": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
@@ -2306,20 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks."
     },
     {
-     "title": "Adamas Trust, Inc. 7% SER G PFD declares $0.4375 dividend",
-     "link": "https://seekingalpha.com/news/4681395-adamas-trust-inc-7-percent-ser-g-pfd-declares-0_4375-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:23:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Adamas Trust, Inc. 7% SER G PFD declares $0.4375 dividend"
-    },
-    {
-     "title": "特朗普直呼“离谱”！将美股下跌归咎于美联储，批评沃什不愿与理事会交锋以降低利率",
+     "title": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储",
      "link": "https://wallstreetcn.com/articles/3787832",
      "pubDate": "Fri, 11 Dec 2026 05:22:08 +0800",
      "summary": "美联储本周顶住白宫施压，12比0全票通过今年第二次加息。 特朗普随即将矛头转向其亲自提名的主席沃什，指责他不敢对抗其他政策委员以争取降息。这是特朗普对沃什最直接、最具体的一次公开批评。特朗普还将股市的下跌归咎于美联储。 特朗普周四对记者表示，沃什\"不愿意挑战委员会\"，尽管他补充称沃什是\"好人\"，\"我大概也料到他会这样做，但他不应该这样\"。 同日晚些时候，特朗普还在社交平台发文称： 美联储理事会刚刚令股市下跌1500点，市值蒸发2.3万亿美元。他们的利率政策简直离谱！ 如果降息，每下调一个基点就能节省6600亿美元，激活房地产市场，让国家开始赚取可观收入，并且立刻用这笔资金偿还债务。 他们仿佛巴",
      "source": "华尔街见闻",
-     "zh": "特朗普直呼“离谱”！将美股下跌归咎于美联储，批评沃什不愿与理事会交锋以降低利率"
+     "zh": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储"
     },
     {
      "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
@@ -2338,60 +2410,12 @@ window.INDUSTRY_DATA = {
      "zh": "Why the bull market is likely to survive the Fed’s latest interest-rate hike"
     },
     {
-     "title": "富时A50期指连续夜盘收跌0.81%",
-     "link": "https://finance.eastmoney.com/news/11233,202612113952772679.html",
-     "pubDate": "Fri, 11 Dec 2026 05:16:34 +0800",
-     "summary": "富时A50期指连续夜盘收跌0.81%，报12565点。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收跌0.81%"
-    },
-    {
-     "title": "富时A50期指连续夜盘收跌0.81%，报12565点",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952772231.html",
-     "pubDate": "Fri, 11 Dec 2026 05:16:04 +0800",
-     "summary": "富时A50期指连续夜盘收跌0.81%，报12565点。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "富时A50期指连续夜盘收跌0.81%，报12565点"
-    },
-    {
-     "title": "开市客公司第一季度总营收757.7亿美元，预估749.2亿美元",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952772130.html",
-     "pubDate": "Fri, 11 Dec 2026 05:16:04 +0800",
-     "summary": "开市客 公司第一季度总营收757.7亿美元，预估749.2亿美元。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "开市客公司第一季度总营收757.7亿美元，预估749.2亿美元"
-    },
-    {
      "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
      "pubDate": "Thu, 10 Dec 2026 21:15:52 GMT",
      "summary": "Lawmakers on the House Intelligence Committee are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy.",
      "source": "CNBC",
      "zh": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales"
-    },
-    {
-     "title": "开市客公司第一财季总营收757.7亿美元 高于市场预期",
-     "link": "https://finance.eastmoney.com/news/1416,202612113952772593.html",
-     "pubDate": "Fri, 11 Dec 2026 05:15:50 +0800",
-     "summary": "开市客 公司第一财季总营收757.7亿美元，预估749.2亿美元；第一财季每股收益5.66美元，预估4.96美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "开市客公司第一财季总营收757.7亿美元 高于市场预期"
-    },
-    {
-     "title": "国际原油期货结算价涨跌不一 WTI原油期货1月合约结算价报81.91美元/桶",
-     "link": "https://finance.eastmoney.com/news/11233,202612113952772356.html",
-     "pubDate": "Fri, 11 Dec 2026 05:15:49 +0800",
-     "summary": "每经AI快讯，12月11日，国际原油 期货 结算价涨跌不一。WTI原油 期货 1月合约结算价报81.91美元/桶，跌幅0.12%。布伦特原油 期货 2月合约结算价报90.18美元/桶，涨幅0.54%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "国际原油期货结算价涨跌不一 WTI原油期货1月合约结算价报81.91美元/桶"
-    },
-    {
-     "title": "现货黄金失守3690美元/盎司，日内跌3.73%",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952772022.html",
-     "pubDate": "Fri, 11 Dec 2026 05:15:46 +0800",
-     "summary": "现货 黄金 失守3690美元/盎司，日内跌3.73%。 （文章来源： 东方财富 (国际)快讯）",
-     "source": "东方财富股票",
-     "zh": "现货黄金失守3690美元/盎司，日内跌3.73%"
     },
     {
      "title": "Who’s who in Israel’s new government",
@@ -2408,14 +2432,6 @@ window.INDUSTRY_DATA = {
      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
      "source": "MarketWatch",
      "zh": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?"
-    },
-    {
-     "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-     "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 21:15:00 GMT",
-     "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-     "source": "MarketWatch",
-     "zh": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?"
     },
     {
      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;",
@@ -2474,28 +2490,12 @@ window.INDUSTRY_DATA = {
      "zh": "Michigan auto industry under pressure from China, Southern states"
     },
     {
-     "title": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
-     "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 21:00:00 GMT",
-     "summary": "Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
-     "source": "MarketWatch",
-     "zh": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal."
-    },
-    {
      "title": "全球基金经理普遍看涨2027年美股，转向行业多元化配置，AI泡沫是最大威胁",
      "link": "https://wallstreetcn.com/articles/3787840",
      "pubDate": "Fri, 11 Dec 2026 04:55:44 +0800",
      "summary": "尽管人工智能投资热潮的可持续性、估值压力以及宏观经济不确定性正在加剧，全球基金经理对2027年股市前景依然保持乐观。 彭博对全球50位基金经理和策略师的调查显示，只有两人预计全球股市明年将收跌，多数受访者押注全球股市有望实现连续第五年上涨。 美国仍是投资者最看好的市场。企业盈利增长、科技行业领先地位以及近期市场回调带来的估值改善，被视为支撑美股继续上涨的主要因素。与此同时，新兴市场和日本股市也获得部分投资者青睐，欧洲市场则相对不受欢迎。 不过，AI热潮本身正在成为牛市最大的潜在威胁。随着市场从关注AI资本开支转向追问投资回报，投资者越来越担心，巨额基础设施投入能否真正转化为企业利润。 一旦AI",
      "source": "华尔街见闻",
      "zh": "全球基金经理普遍看涨2027年美股，转向行业多元化配置，AI泡沫是最大威胁"
-    },
-    {
-     "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-     "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-     "pubDate": "Thu, 10 Dec 2026 20:48:22 GMT",
-     "summary": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
-     "source": "CNBC",
-     "zh": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm"
     }
    ]
   },
@@ -2505,6 +2505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "NASA may have just discovered an unknown structure at the edge of the solar system",
+     "link": "https://www.livescience.com/space/astronomy/nasa-may-have-just-discovered-an-unknown-structure-at-the-edge-of-the-solar-system-and-its-protecting-us-from-deep-space",
+     "pubDate": "Thu, 10 Dec 2026 21:42:20 +0000",
+     "summary": "Scientists using NASA's IMAP satellite think they've spotted a long-predicted 'filament' at our solar system's edge, but more observations are needed to confirm it.",
+     "source": "Live Science",
+     "zh": "NASA may have just discovered an unknown structure at the edge of the solar system"
+    },
     {
      "title": "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds",
      "link": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds",
@@ -2560,14 +2568,6 @@ window.INDUSTRY_DATA = {
      "summary": "In February, the Trump administration rescinded a rule to regulate greenhouse gas emissions if they pose a health threat. This is researchers’ response.",
      "source": "Science News",
      "zh": "Evidence for climate change’s impact on health continues to mount"
-    },
-    {
-     "title": "World’s oldest known wild bird, Wisdom the albatross, returns to breeding grounds for 70th year in a row with a new beau in tow",
-     "link": "https://www.livescience.com/animals/birds/worlds-oldest-known-wild-bird-wisdom-the-albatross-returns-to-breeding-grounds-for-70th-year-in-a-row-with-a-new-beau-in-tow",
-     "pubDate": "Thu, 10 Dec 2026 13:56:40 +0000",
-     "summary": "Wisdom the albatross was first tagged at the Midway Atoll National Wildlife Refuge in 1956 and shows no signs of slowing down.",
-     "source": "Live Science",
-     "zh": "World’s oldest known wild bird, Wisdom the albatross, returns to breeding grounds for 70th year in a row with a new beau in tow"
     },
     {
      "title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",

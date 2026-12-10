@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/11 06:04:22",
+ "generated_at": "2026/12/11 06:12:14",
  "recent_days": 7,
  "industries": [
   {
@@ -97,14 +97,6 @@
      "zh": "Investing in San Francisco"
     },
     {
-     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-     "link": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
-     "pubDate": "Thu, 10 Dec 2026 15:00:00 +0000",
-     "summary": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
-     "source": "KDnuggets",
-     "zh": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama"
-    },
-    {
      "title": "Honoring human rights defenders",
      "link": "https://openai.com/index/honoring-human-rights-defenders",
      "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
@@ -127,14 +119,6 @@
      "summary": "智东西 作者 | 云鹏 编辑 | 心缘 2026年最后一款旗舰手机新品， 来了。 智东西12月10日北京现场报道，刚刚， 小米18标准版 正式发布，其叠加各种补贴后的 最低到手价直接杀到了3199元， 在今天旗舰机普遍五六千元起步的情况下，可以说是 一个“掀桌子”的价格。 小米18标准版搭载了高通最新 2nm旗舰芯第六代骁龙8至尊版， 其搭载了2亿像素主摄和 标准版上首个潜望式长焦镜头， 电池容量7250mAh，满电 一次能刷884集AI短剧。 这次主持发布新品的是小米集团总裁、手机部总裁卢伟冰，而非雷军。 卢伟冰一开场先“吐苦水”，他说，手机行业正面临前所未有的挑战，这是 他从业20多年来压",
      "source": "智东西",
      "zh": "雷军掀桌！3199元旗舰机到手，小米史上最强AI眼镜登场，卢伟冰称压力最大的一年"
-    },
-    {
-     "title": "7 Real-Time AI Models for Natural Voice Conversations",
-     "link": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
-     "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
-     "summary": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost.",
-     "source": "KDnuggets",
-     "zh": "7 Real-Time AI Models for Natural Voice Conversations"
     },
     {
      "title": "Additional privacy information for Australian users",
@@ -247,6 +231,22 @@
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月10日报道，刚刚，网易旗下AI办公智能体LobsterAI正式官宣发布3.0版本， 将核心引擎从OpenClaw切换为DeepSeek Harness （以下简称DSH），这也是 国内首款基于DSH打造的AI办公产品 。 相比升级前，LobsterAI 3.0的 运行速度提升了64%、任务交付率提升10.7%、任务Token消耗降低21.8% 。 与此同时， LobsterAI移动端APP也正式发布 ，iOS和Android端均已全量上线，用户可以通过手机向电脑端远程派发任务。 有意思的是，早在11月24日，",
      "source": "智东西",
      "zh": "网易LobsterAI，加入DeepSeek阵营了！"
+    },
+    {
+     "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+     "link": "https://arxiv.org/abs/2612.13797",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moise",
+     "source": "arXiv cs.AI",
+     "zh": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation"
+    },
+    {
+     "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+     "link": "https://arxiv.org/abs/2612.13798",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation",
+     "source": "arXiv cs.AI",
+     "zh": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations"
     }
    ]
   },
@@ -513,6 +513,14 @@
      "zh": "Pfannenberg introduces connected signaling devices for smart factories"
     },
     {
+     "title": "Black Forest Labs acquires mimic robotics",
+     "link": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+     "pubDate": "Thu, 10 Dec 2026 21:46:09 +0000",
+     "summary": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
+     "source": "The Robot Report",
+     "zh": "Black Forest Labs acquires mimic robotics"
+    },
+    {
      "title": "Noble Machines opens pre-orders for Moby industrial humanoid robot",
      "link": "https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/",
      "pubDate": "Thu, 10 Dec 2026 21:23:18 +0000",
@@ -601,14 +609,6 @@
      "zh": "Why biomechanical accuracy matters more than photorealism in humanoid training"
     },
     {
-     "title": "Burro’s mobile robots finding new fields of work",
-     "link": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
-     "pubDate": "Tue, 08 Dec 2026 18:44:41 +0000",
-     "summary": "Burro is putting its robots to work in rail yards and car lots while continuing to serve growers. It’s investing in simulation to help test its robots across a wider range of environments. The post Burro’s mobile robots finding new fields of work appeared first on The Robot Report .",
-     "source": "The Robot Report",
-     "zh": "Burro’s mobile robots finding new fields of work"
-    },
-    {
      "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
      "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
      "pubDate": "Tue, 08 Dec 2026 13:00:01 +0000",
@@ -657,6 +657,14 @@
    "total": 5,
    "items": [
     {
+     "title": "BYD is overhauling the Dolphin with ‘cutting-edge’ technology",
+     "link": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/",
+     "pubDate": "Thu, 10 Dec 2026 22:02:18 +0000",
+     "summary": "BYD is updating its popular electric hatch, which starts at about $15,000 in China, with a new look and its latest “cutting-edge” technologies. Here’s our first look at the new Dolphin. more…",
+     "source": "Electrek",
+     "zh": "BYD is overhauling the Dolphin with ‘cutting-edge’ technology"
+    },
+    {
      "title": "This new no-defrost heat pump can heat down to −31F (−35C)",
      "link": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/",
      "pubDate": "Thu, 10 Dec 2026 21:02:41 +0000",
@@ -695,14 +703,6 @@
      "summary": "Although it’s banned from sale in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK, starting at about $62,000. more…",
      "source": "Electrek",
      "zh": "BYD launches its controversial ‘Defender clone’ in the UK at a cheaper price"
-    },
-    {
-     "title": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
-     "link": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
-     "pubDate": "Thu, 10 Dec 2026 17:24:38 +0000",
-     "summary": "California’s utility regulator now requires more robotaxi operators to publish where and when their vehicles can drive themselves, brushing aside Tesla’s argument that this information is a trade secret. But Tesla doesn’t have to publish anything. Nearly two years after getting a ride-hailing permit",
-     "source": "Electrek",
-     "zh": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet"
     },
     {
      "title": "Chinese Auto Giant Geely Picks E5 SUV for Canadian Debut",
@@ -1305,6 +1305,14 @@
    "total": 6,
    "items": [
     {
+     "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
+     "link": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
+     "pubDate": "Thu, 10 Dec 2026 22:00:00 +0000",
+     "summary": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
+     "source": "Space.com",
+     "zh": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question"
+    },
+    {
      "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
      "link": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
      "pubDate": "Thu, 10 Dec 2026 21:46:26 +0000",
@@ -1359,14 +1367,6 @@
      "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event,",
      "source": "NASA",
      "zh": "Replica Spacesuit at Embassy of Italy"
-    },
-    {
-     "title": "Monster solar storms may be triggered by colliding sunspots, study suggests",
-     "link": "https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests",
-     "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
-     "summary": "Have researchers found the key to forecasting solar storms?",
-     "source": "Space.com",
-     "zh": "Monster solar storms may be triggered by colliding sunspots, study suggests"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -2009,6 +2009,30 @@
    "total": 7,
    "items": [
     {
+     "title": "Today’s Android app deals and freebies: STAR WARS KOTOR 1 and 2, MEGA MAN X, Ace Attorney, more",
+     "link": "https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/",
+     "pubDate": "Thu, 10 Dec 2026 22:09:13 +0000",
+     "summary": "Just after the Star Wars: Knights of the Old Republic remake officially leaked this morning, today’s best Google Play app and game deals are headlined by mobile versions of Star Wars: KOTOR and STAR WARS: KOTOR II. But we also have Ace Attorney Trilogy, Apollo Justice Ace Attorney, Spirit of Justice",
+     "source": "9to5Google",
+     "zh": "Today’s Android app deals and freebies: STAR WARS KOTOR 1 and 2, MEGA MAN X, Ace Attorney, more"
+    },
+    {
+     "title": "T-Mobile brings back early upgrades for T-Mix plans, with a catch",
+     "link": "https://www.gsmarena.com/tmobile_brings_back_early_upgrades_for_tmix_plans_with_a_catch-news-75854.php",
+     "pubDate": "Thu, 10 Dec 2026 23:02:02 +0100",
+     "summary": "When T-Mobile launched its T-Mix plans back in October, the big idea was choice, with each plan (except T-Mix Saver) coming with a number of \"Picks\" that you can spend on perks like streaming services or on financing a new phone. What the new lineup no longer included, though, was a way to trade in ",
+     "source": "GSMArena",
+     "zh": "T-Mobile brings back early upgrades for T-Mix plans, with a catch"
+    },
+    {
+     "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+     "link": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+     "pubDate": "Thu, 10 Dec 2026 21:52:47 +0000",
+     "summary": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
+     "source": "Engadget",
+     "zh": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China"
+    },
+    {
      "title": "Bitrig gives you another reason to team up with a Mac mini",
      "link": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
      "pubDate": "Thu, 10 Dec 2026 21:37:35 +0000",
@@ -2201,22 +2225,6 @@
      "zh": "My favorite Xreal XR glasses are back down to their $254 Black Friday price"
     },
     {
-     "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
-     "link": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/",
-     "pubDate": "Thu, 10 Dec 2026 18:40:18 +0000",
-     "summary": "Hackers can't use AI to access documents on film that's locked in a cold storage vault.",
-     "source": "Engadget",
-     "zh": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks"
-    },
-    {
-     "title": "YouTube has a new page entirely dedicated to books",
-     "link": "https://9to5google.com/2026/12/10/youtube-adds-book-section/",
-     "pubDate": "Thu, 10 Dec 2026 18:11:38 +0000",
-     "summary": "No, you can’t actually buy or read books in YouTube’s new section, but there are already plenty of audiobooks and reviews live on the page. more…",
-     "source": "9to5Google",
-     "zh": "YouTube has a new page entirely dedicated to books"
-    },
-    {
      "title": "Samsung's Intelligent Eyewear glasses are available in the US and Korea again",
      "link": "https://www.gsmarena.com/samsungs_intelligent_eyewear_glasses_are_available_in_the_us_and_korea_again-news-75847.php",
      "pubDate": "Thu, 10 Dec 2026 18:51:02 +0100",
@@ -2239,14 +2247,6 @@
      "summary": "Huawei unveiled the Watch Air in China in late November, and now it has made it official for international markets alongside the Pura X Max smartphone. As the name implies, the Watch Air's main claim to fame is its 6.9mm thin titanium case (though that number conveniently \"excludes the sensor area\" ",
      "source": "GSMArena",
      "zh": "Huawei launches the thin and light Watch Air internationally"
-    },
-    {
-     "title": "What 40 years of photography taught this British bird photographer",
-     "link": "https://www.dpreview.com/articles/what-40-years-of-photography-taught-this-british-bird-photographer/",
-     "pubDate": "Thu, 10 Dec 2026 15:28:31 +0000",
-     "summary": "DPReview community member Alan Young shares the Nikon Z8 lenses he uses in Yorkshire hides and throughout Asia, plus his advice for photographing fleeting wildlife.",
-     "source": "DPReview",
-     "zh": "What 40 years of photography taught this British bird photographer"
     }
    ]
   },
@@ -2256,6 +2256,22 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "National Beverage GAAP EPS of $0.36 misses by $0.09, revenue of $310.88M beats by $3.81M",
+     "link": "https://seekingalpha.com/news/4681417-national-beverage-gaap-eps-of-0_36-misses-by-0_09-revenue-of-310_88m-beats-by-3_81m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 17:03:32 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "National Beverage GAAP EPS of $0.36 misses by $0.09, revenue of $310.88M beats by $3.81M"
+    },
+    {
+     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 22:01:00 GMT",
+     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+     "source": "MarketWatch",
+     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
+    },
     {
      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
@@ -2279,6 +2295,14 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Vertex to cut about 8% of global workforce through voluntary exit program"
+    },
+    {
+     "title": "调查：日本央行终端利率预期升至2%",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952780538.html",
+     "pubDate": "Fri, 11 Dec 2026 05:54:51 +0800",
+     "summary": "日本央行观察人士普遍预计，该行将在下周加息，并于明年3月再次加息。同时，经济学家上调了对本轮政策紧缩周期内利率峰值的预期。调查显示，54名受访经济学家中，除1人外，均预计日本央行将在12月18日加息25个基点。约四分之三的受访者预计，该行将在明年3月再次加息，只有1人预计日本央行会在明年1月连续加息。本轮加息周期的终端利率预期中值已升至2%，创下该调查三年前开始询问这一问题以来的最高水平。这一最新预测是日本央行行长植田和男于2024年3月启动货币政策正常化时市场预期水平的四倍。如果利率升至2%，日本基准借贷成本将达到1993年以来的最高水平，标志着日本央行数十年来超宽松货币政策的退出进程迈出重",
+     "source": "东方财富股票",
+     "zh": "调查：日本央行终端利率预期升至2%"
     },
     {
      "title": "美国劳工部在对克罗格进行调查期间暂停其永久劳工证申请",
@@ -2321,6 +2345,22 @@
      "zh": "美国众议院Perry：英伟达CEO黄仁勋今天的听证会已经结束"
     },
     {
+     "title": "据两位以色列高级官员透露，以色列驻华盛顿大使耶希尔·莱特预计将于今晚辞职；大使拒绝回应",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952780343.html",
+     "pubDate": "Fri, 11 Dec 2026 05:50:51 +0800",
+     "summary": "据Axios：据两位以色列高级官员透露，以色列驻华盛顿大使耶希尔·莱特预计将于今晚辞职；大使拒绝回应。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "据两位以色列高级官员透露，以色列驻华盛顿大使耶希尔·莱特预计将于今晚辞职；大使拒绝回应"
+    },
+    {
+     "title": "美国众议员克伦肖：黄仁勋此次给出的回答并不比以往听证会时更多",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952780253.html",
+     "pubDate": "Fri, 11 Dec 2026 05:50:51 +0800",
+     "summary": "美国众议员克伦肖：黄仁勋此次给出的回答并不比以往听证会时更多。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "美国众议员克伦肖：黄仁勋此次给出的回答并不比以往听证会时更多"
+    },
+    {
      "title": "Planet Labs shares plunge as company cuts revenue outlook",
      "link": "https://seekingalpha.com/news/4681413-planet-labs-shares-plunge-as-company-cuts-revenue-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 16:50:27 -0500",
@@ -2329,44 +2369,12 @@
      "zh": "Planet Labs shares plunge as company cuts revenue outlook"
     },
     {
-     "title": "现货白银价格跌超8%",
-     "link": "https://finance.eastmoney.com/news/1362,202612113952779465.html",
-     "pubDate": "Fri, 11 Dec 2026 05:50:07 +0800",
-     "summary": "现货 黄金 价格跌3.91%，报3682.57美元/盎司；现货 白银 价格跌8.18%，报43.13美元/盎司。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "现货白银价格跌超8%"
-    },
-    {
      "title": "UEC anticipates 110,000 to 125,000 pounds of fiscal Q2 production while advancing spot-priced utility contracts",
      "link": "https://seekingalpha.com/news/4681414-uec-anticipates-110000-to-125000-pounds-of-fiscal-q2-production-while-advancing-spot-priced?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 16:49:36 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "UEC anticipates 110,000 to 125,000 pounds of fiscal Q2 production while advancing spot-priced utility contracts"
-    },
-    {
-     "title": "北英格兰政商界期待把握对华合作“新窗口”",
-     "link": "https://finance.eastmoney.com/news/1438,202612113952779688.html",
-     "pubDate": "Fri, 11 Dec 2026 05:49:33 +0800",
-     "summary": "中新社曼彻斯特12月10日电 (记者欧阳开宇)“我们积极拓展对华合作，正是因为看好中国庞大的市场潜力。”大曼彻斯特企业发展中心执行董事贾宁·史密斯10日表示，希望持续搭建对接通道，发掘对华合作红利。 曼彻斯特是英格兰北部重镇。 中国—北英格兰合作论坛暨英国中国商会北英格兰分会 当天在这里成立。新平台落地，为英格兰北部打通对华经贸通道架起桥梁。 当地政商界人士表示，期待依托区域科创与产业优势，把握对华合作“新窗口”，深化各领域对接，挖掘合作潜力，实现优势互补。 主动走近中国市场，已经成为不少当地机构的实际行动。史密斯讲述了不久前带团赴深圳经贸考察的故事。此行在制造业、绿色技术、数字创意产业等赛道",
-     "source": "东方财富股票",
-     "zh": "北英格兰政商界期待把握对华合作“新窗口”"
-    },
-    {
-     "title": "开市客公司第一财季总营收757.7亿美元",
-     "link": "https://finance.eastmoney.com/news/11228,202612113952778343.html",
-     "pubDate": "Fri, 11 Dec 2026 05:49:31 +0800",
-     "summary": "开市客 公司第一财季总营收757.7亿美元，预估749.2亿美元；第一财季每股收益5.66美元，预估4.96美元；第一财季总体同店销售（含汽油价格、汇率因素）增长11%，分析师预期增长9.72%；第一财季总体同店销售（剔除汽油价格、汇率因素）增长7.7%，分析师预期增长7.07%。 （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "开市客公司第一财季总营收757.7亿美元"
-    },
-    {
-     "title": "Quanex Building Products adds 7% after hours, Q4 revenue rises nearly 5%",
-     "link": "https://seekingalpha.com/news/4681412-quanex-building-products-adds-7-percent-after-hours-q4-revenue-rises-nearly-5-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:48:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Quanex Building Products adds 7% after hours, Q4 revenue rises nearly 5%"
     },
     {
      "title": "美联储敲定巴塞尔协议最终规则，华尔街大行获600亿美元松绑，分红与放贷空间扩大",
@@ -2463,14 +2471,6 @@
      "summary": "美股市场： 美股三大指数12月10日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌1586.58点，收于49148.59点，跌幅为3.13%； 标准普尔 500种股票指数下跌211.5点，收于7046.57点，跌幅为2.91%； 纳斯达克 综合 指数下跌729.04点，收于23334.34点，跌幅为3.03%。 科技股抛售加剧， 英伟达 跌5.46%，逼近年内低点；几乎回吐黄仁勋重返CEO职位以来的所有涨幅； 英特尔 跌7.42%，AMD跌6.94%， 高通 跌5.60%， 台积电 跌4.73%； 微软 跌3.56%， 谷歌-A 跌3.74%， 苹果 跌3.08%， 亚马逊 跌2.",
      "source": "东方财富资讯",
      "zh": "全球市场：道指、纳指均跌超3% 费城半导体指数跌超4% 国际金银价格重挫"
-    },
-    {
-     "title": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-     "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 21:15:00 GMT",
-     "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-     "source": "MarketWatch",
-     "zh": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?"
     },
     {
      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/10 12:49:44",
+ "generated_at": "2026/12/10 13:09:55",
  "recent_days": 7,
  "industries": [
   {
@@ -242,12 +242,12 @@ window.INDUSTRY_DATA = {
      "zh": "李飞飞的3D世界模型，要开源了"
     },
     {
-     "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-     "link": "https://arxiv.org/abs/2612.11759",
-     "pubDate": "Wed, 09 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, an",
-     "source": "arXiv cs.AI",
-     "zh": "值得信赖的医疗保健法学硕士：临床安全性、同理心和阿谀奉承的基准"
+     "title": "长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079314&idx=3&sn=4957744bfe273206f7b4e1cff505009b",
+     "pubDate": "Wed, 09 Dec 2026 12:00:00 +0800",
+     "summary": "机器人密室逃脱，最强模型也犯难。",
+     "source": "机器之心",
+     "zh": "长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%"
     }
    ]
   },
@@ -258,52 +258,52 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Acer subsidiaries cushion PC market headwinds",
+     "link": "https://www.digitimes.com/news/a20261209PD230/acer-pc-revenue-market-monitor.html",
+     "pubDate": "Thu, 10 Dec 2026 04:49:44 GMT",
+     "summary": "Amid strong headwinds in the PC market, Acer's subsidiaries are providing support. All 16 publicly listed subsidiaries under Acer Group have reported their November revenue, with combined revenue for the first 11 months rising 48.1% year-over-year, while revenue from the overall PC and monitor busin",
+     "source": "DIGITIMES",
+     "zh": "宏碁子公司缓解个人电脑市场逆风"
+    },
+    {
+     "title": "Google to install its first on-premise quantum computer at MIT",
+     "link": "https://www.digitimes.com/news/a20261210VL223/mit-google-quantum-computer-commercial-quantum.html",
+     "pubDate": "Thu, 10 Dec 2026 04:29:18 GMT",
+     "summary": "The Massachusetts Institute of Technology (MIT) will host Google's first on-premises commercial quantum computer, according to an announcement on December 9. This marks a change from Google's existing model of only giving users access to its quantum capabilities through the cloud, putting it closer ",
+     "source": "DIGITIMES",
+     "zh": "谷歌将在麻省理工学院安装第一台本地量子计算机"
+    },
+    {
+     "title": "Neousys Technology eyes 2027 growth from defense, semiconductor applications",
+     "link": "https://www.digitimes.com/news/a20261209PD240/growth-business-price-2027-2026.html",
+     "pubDate": "Thu, 10 Dec 2026 04:17:57 GMT",
+     "summary": "Driven by business growth and price adjustments following component price increases, rugged embedded systems maker Neousys Technology posted revenue of NT$1.932 billion (US$58.6 million) in the first three quarters of 2026, with earnings per share (EPS) of NT$10.63. Cumulative revenue for January to",
+     "source": "DIGITIMES",
+     "zh": "Neousys Technology 展望 2027 年国防、半导体应用的增长"
+    },
+    {
+     "title": "Taiwan opts for specialized small language models built on open-weight models, says digital minister",
+     "link": "https://www.digitimes.com/news/a20261210PD220/taiwan-language-data-funding-market.html",
+     "pubDate": "Thu, 10 Dec 2026 04:02:23 GMT",
+     "summary": "Taiwan has both the capability and the funding to build large language models (LLMs) from scratch, but has chosen instead to develop small, specialized language models (SLMs) on top of international open-weight models, adapting them with local Taiwanese language data and domain expertise to suit the",
+     "source": "DIGITIMES",
+     "zh": "数字部长表示，台湾选择基于开放权重模型构建的专门小语言模型"
+    },
+    {
+     "title": "China's smart EV ambitions confront a new bottleneck as US chip controls threaten to disrupt its automotive innovation cycle",
+     "link": "https://www.digitimes.com/news/a20261210VL214/automotive-automakers-manufacturing-chips-production.html",
+     "pubDate": "Thu, 10 Dec 2026 04:00:14 GMT",
+     "summary": "China's smart EV manufacturers are confronting the potential spillover effects of US semiconductor export controls after the Bureau of Industry and Security (BIS) tightened restrictions on advanced computing chips on November 19.",
+     "source": "DIGITIMES",
+     "zh": "美国芯片管制可能扰乱中国汽车创新周期，中国智能电动汽车雄心面临新瓶颈"
+    },
+    {
      "title": "ROHM starts mass production of silicon capacitors for AI optical transceivers",
      "link": "https://www.digitimes.com/news/a20261210VL220/silicon-production-capacitor-communications-demand.html",
      "pubDate": "Thu, 10 Dec 2026 03:51:37 GMT",
      "summary": "ROHM has begun mass production of ultra-compact silicon capacitors for high-speed optical transceivers, and major transceiver manufacturers have already decided to adopt the product. The Japanese chipmaker is targeting growing demand for components that can withstand higher temperatures and operate ",
      "source": "DIGITIMES",
      "zh": "ROHM开始量产AI光收发器用硅电容器"
-    },
-    {
-     "title": "Malaysia splits sovereign AI infrastructure as US, China compete for tech dominance",
-     "link": "https://www.digitimes.com/news/a20261210VL219/infrastructure-government-huawei-data-technology.html",
-     "pubDate": "Thu, 10 Dec 2026 03:51:34 GMT",
-     "summary": "Malaysia is restructuring its national artificial intelligence strategy into two distinct sovereign systems, one powered by American technology and the other by Chinese hardware, as Prime Minister Anwar Ibrahim navigates intensifying geopolitical pressure from Washington and Beijing.",
-     "source": "DIGITIMES",
-     "zh": "随着中美争夺技术主导地位，马来西亚分割主权人工智能基础设施"
-    },
-    {
-     "title": "Amtran lifts high-value products above 90%, starts SiPh shipments in 4Q26",
-     "link": "https://www.digitimes.com/news/a20261210PD216/revenue-2026-siph-optimization-growth.html",
-     "pubDate": "Thu, 10 Dec 2026 03:49:42 GMT",
-     "summary": "Amtran Technology reported self-calculated consolidated revenue of NT$2.848 billion (US$86.3 million) for November 2026, up 48.47% from the same month a year earlier, as monthly operations remained strong.",
-     "source": "DIGITIMES",
-     "zh": "Amtran 将高价值产品提升至 90% 以上，并于 2026 年第四季度开始 SiPh 出货"
-    },
-    {
-     "title": "LG denies TV business sale to China's BOE, but not outsourcing",
-     "link": "https://www.digitimes.com/news/a20261210VL208/lg-boe-tv-business-outsourcing.html",
-     "pubDate": "Thu, 10 Dec 2026 03:46:47 GMT",
-     "summary": "BOE and LG Electronics have both rejected reports of a tie-up in LG's TV business. Each denial is narrowly worded, though, and the pressures pushing LG towards Chinese manufacturing remain: heavy reliance on Chinese panels, rising panel prices, and Japanese rivals that have already sold.",
-     "source": "DIGITIMES",
-     "zh": "LG否认将电视业务出售给中国京东方，但不否认将其外包"
-    },
-    {
-     "title": "41% of Malaysia's data centers have ties to China",
-     "link": "https://www.digitimes.com/news/a20261210PD207.html",
-     "pubDate": "Thu, 10 Dec 2026 03:44:14 GMT",
-     "summary": "The US has tightened chip export controls to prevent Chinese companies from remotely accessing large amounts of advanced computing resources through overseas data centers, with Malaysia's data centers seen as among the most affected. Kenanga Investment Bank estimates that more than 40% of Malaysia's",
-     "source": "DIGITIMES",
-     "zh": "马来西亚41%的数据中心与中国有联系"
-    },
-    {
-     "title": "NXP taps in-house capacity as AI, auto, industry drive chip demand",
-     "link": "https://www.digitimes.com/news/a20261209PD239/demand-nxp-capacity-2026-automotive.html",
-     "pubDate": "Thu, 10 Dec 2026 03:39:47 GMT",
-     "summary": "Chip demand continues to rise and lead times are getting longer. This is driven not only by AI infrastructure, but also by the automotive sector's shift toward software-defined vehicles (SDVs) and the growing use of smart functions in industrial and IoT systems, according to Andrew Hardy, executive ",
-     "source": "DIGITIMES",
-     "zh": "随着人工智能、汽车和工业驱动芯片需求，恩智浦利用内部产能"
     },
     {
      "title": "Funding The BBC",
@@ -658,6 +658,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "CATL begins batch production of sodium-ion energy storage systems, ships first products",
+     "link": "https://cnevpost.com/2026/12/10/catl-begins-batch-production-sodium-energy-storage-systems/",
+     "pubDate": "Thu, 10 Dec 2026 05:06:39 +0000",
+     "summary": "CATL has shipped its first sodium-ion energy storage systems to a 100 MW/400 MWh pilot project in China combining LFP and sodium-ion batteries. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "宁德时代钠离子储能系统批量生产并出货首批产品"
+    },
+    {
      "title": "Nio previews roof cargo box for refreshed ET5 Touring, touting low drag and smart integration",
      "link": "https://cnevpost.com/2026/12/10/nio-previews-roof-cargo-box-refreshed-et5t/",
      "pubDate": "Thu, 10 Dec 2026 03:11:46 +0000",
@@ -802,14 +810,6 @@ window.INDUSTRY_DATA = {
      "zh": "蔚来、小鹏和理想汽车解决芯片供应问题，表示关键产品仍处于正轨"
     },
     {
-     "title": "Automakers' November shares of China's NEV exports: BYD leads with 30.7%, Tesla falls to 5.7%",
-     "link": "https://cnevpost.com/2026/12/09/automakers-nov-2026-shares-china-nev-exports/",
-     "pubDate": "Wed, 09 Dec 2026 11:21:39 +0000",
-     "summary": "BYD exported 168,429 NEVs in November, with its market share rising 2.4 percentage points from October. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "11月车企占中国新能源汽车出口份额：比亚迪领先30.7% 特斯拉跌至5.7%"
-    },
-    {
      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
      "pubDate": "Tue, 08 Dec 2026 23:54:44 +0000",
@@ -857,6 +857,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Tesla’s Flawed FSD Referral Program",
+     "link": "https://cleantechnica.com/2026/12/09/teslas-flawed-fsd-referral-program/",
+     "pubDate": "Thu, 10 Dec 2026 04:57:39 +0000",
+     "summary": "I’ve been driving electric for 15 years, and I’m a Tesla shareholder, so I pay attention when Tesla tries a new way to get owners onto Full Self-Driving (FSD). This year, Tesla rolled out an FSD referral program that lets existing owners hand out free FSD trials. I joined in, ... [continued] The pos",
+     "source": "CleanTechnica",
+     "zh": "特斯拉有缺陷的 FSD 推荐计划"
+    },
     {
      "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
      "link": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders/",
@@ -1048,14 +1056,6 @@ window.INDUSTRY_DATA = {
      "summary": "Italian independent energy storage operator PLT energia has announced financial close of a 240MW/480MWh energy storage project in Fisher County, Texas, US.",
      "source": "Energy Storage News",
      "zh": "意大利 BESS 运营商 PLT energia 德克萨斯州 480MWh 项目完成财务交割"
-    },
-    {
-     "title": "Is Tesla’s Sky-High Valuation The Reason Tesla & SpaceX Aren’t Merging? Or Is It SpaceX’s?",
-     "link": "https://cleantechnica.com/2026/12/09/is-wild-tesla-valuation-the-reason-tesla-spacex-arent-merging-or-spacexs/",
-     "pubDate": "Wed, 09 Dec 2026 14:55:41 +0000",
-     "summary": "Foolishly, apparently, I wrote on Sunday that I couldn’t see the Tesla–SpaceX merger not going through. That’s what Elon Musk wanted, and Elon typically gets his way at the companies he runs. Yes, he was supposedly not aware at all of the details of the discussions taking place amongst five ... [con",
-     "source": "CleanTechnica",
-     "zh": "特斯拉的天价估值是特斯拉和 SpaceX 不合并的原因吗？还是 SpaceX 的？"
     },
     {
      "title": "Canadian Solar BESS backlog hits US$3.1 billion, shipments rise 29% but developer subsidiary’s challenges take toll",
@@ -1762,6 +1762,62 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "以色列 SaaS 进德国，本地化素材点击率比英文版低一半怎么办？",
+     "link": "https://www.baijing.cn/question/639293",
+     "pubDate": "Thu, 10 Dec 2026 05:06:40 +0000",
+     "summary": "以色列 SaaS 工具刚进德国市场，团队 8 人，月投放预算 1.5 万美元，主要在 LinkedIn 和 Google 投放。英文版素材在德国点击率 0.9%，换成德语版后跌到 0.4%，但英国市场同素材点击率有 1.2%。试过直译落地页、加德国客户 logo、改成本地案例，效果都不明显；目前卡在不知道是文案语气问题还是素材视觉风格问题。德国 B2B 用户对素材的接受度到底和英美差在哪，判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "以色列 SaaS 进德国，本地化素材点击率比英文版低一半怎么办？"
+    },
+    {
+     "title": "TikTok Shop 巴西站达人佣金开到 18% 还是带不动 GMV，是佣金结构问题还是达人筛选问题？",
+     "link": "https://www.baijing.cn/question/639292",
+     "pubDate": "Thu, 10 Dec 2026 05:00:30 +0000",
+     "summary": "上个季度在巴西站做美妆个护，团队 6 人，达人合作预算每月约 4 万雷亚尔。我们给中腰部达人开到 18% 佣金加固定坑位费，单条视频 CPA 算下来接近 35 雷亚尔，但挂车转化率只有 0.9%，同期墨西哥站同样佣金结构 CPA 能压到 22 雷亚尔左右。已经试过把佣金提到 22%、换成纯佣模式、也筛过粉丝画像，效果都不明显，卡在不知道是巴西本地达人带货习惯的问题，还是我们的佣金阶梯设计没对上达人的预期。想直接问：在巴西站，达人佣金到底该按 GMV 阶梯给还是按视频播放量给，判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "TikTok Shop 巴西站达人佣金开到 18% 还是带不动 GMV，是佣金结构问题还是达人筛选问题？"
+    },
+    {
+     "title": "Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products (Jared Perlo/NBC News)",
+     "link": "https://www.techmeme.com/261209/p66#a261209p66",
+     "pubDate": "Wed, 09 Dec 2026 23:55:04 -0500",
+     "summary": "Jared Perlo / NBC News : Mattel says it has no AI toys in development, amid safety concerns; Mattel announced a collaboration with OpenAI in June 2025 to create AI-powered products &nbsp; &mdash;&nbsp; The Barbie and Hot Wheels maker had planned to unveil its first AI-powered product by the end of 2",
+     "source": "Techmeme",
+     "zh": "美泰表示，出于安全考虑，该公司尚未开发任何人工智能玩具；美泰 (Mattel) 于 2025 年 6 月宣布与 OpenAI 合作，打造人工智能产品（Jared Perlo/NBC 新闻）"
+    },
+    {
+     "title": "An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and energy used in a query (Molly Taft/Wired)",
+     "link": "https://www.techmeme.com/261209/p65#a261209p65",
+     "pubDate": "Wed, 09 Dec 2026 23:50:01 -0500",
+     "summary": "Molly Taft / Wired : An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and energy used in a query &nbsp; &mdash;&nbsp; A new report reveals the resource cost of individual queries, but the company still hasn't disclo",
+     "source": "Techmeme",
+     "zh": "OpenAI 对 0.1% ChatGPT 查询的分析发现，高级用户和复杂的编码请求大大增加了查询中使用的平均水和能源 (Molly Taft/Wired)"
+    },
+    {
+     "title": "消息称小米正研发代号 Leeds 的新机，将首发高通 Firewheel AI 协处理器",
+     "link": "https://www.ithome.com/1/039/748.htm",
+     "pubDate": "Thu, 10 Dec 2026 04:49:20 GMT",
+     "summary": "IT之家 12 月 10 日消息，本月初，Notebookcheck 曾报道过高通正在研发代号为“Firewheel”的 CPN3050 芯片。这是一款专为手机打造的 AI 协处理器，配备了协同封装的内存，高通称其具备“HBM 级内部带宽”。当时还不知道哪些手机会采用这款芯片，但现在看来，小米似乎将成为首个吃螃蟹的厂商。 据 Notebookcheck 掌握的消息，小米正在研发一款代号为“Leeds”的新机，该机将搭载 Firewheel 协处理器与骁龙 8 Elite Extreme Gen 6 处理器。据悉，这将是首款使用该协处理器的智能手机。此外，一款面向全球市场的版本似乎也在筹备中，这",
+     "source": "IT之家",
+     "zh": "消息称小米正研发代号 Leeds 的新机，将首发高通 Firewheel AI 协处理器"
+    },
+    {
+     "title": "独立站欧美支付拒付率从0.4%涨到1.8%，本地化素材差异会影响风控判定吗？",
+     "link": "https://www.baijing.cn/question/639291",
+     "pubDate": "Thu, 10 Dec 2026 04:48:25 +0000",
+     "summary": "欧洲站独立站做户外储能配件，起量中，月流水约12万欧元，团队6人。用Stripe收单，三个月拒付率从0.4%爬到1.8%，同期客服收到德国和荷兰用户反馈说付款页文案像机翻、退货政策链接指向英文页，转化掉了一截。我们试过换本地支付方式、加3DS、把结账页翻译成德语和荷兰语，但拒付没降。现在卡在分不清这是纯风控问题还是本地化素材让用户不信任导致的争议付款。想直接问：欧美市场里，素材和落地页的本地化程度到底会不会被收单行纳入拒付风险评估？判断该先修内容还是先调风控策略的标准是什么？",
+     "source": "白鲸出海",
+     "zh": "独立站欧美支付拒付率从0.4%涨到1.8%，本地化素材差异会影响风控判定吗？"
+    },
+    {
+     "title": "503.17km/h 全球最快极速量产车，比亚迪仰望 U9X 入驻游戏《跑车浪漫旅 7》",
+     "link": "https://www.ithome.com/1/039/746.htm",
+     "pubDate": "Thu, 10 Dec 2026 04:43:53 GMT",
+     "summary": "IT之家 12 月 10 日消息，比亚迪仰望汽车宣布，今天（10 日），全球玩家都可以在《Gran Turismo 7（GT 赛车 7 / 跑车浪漫旅 7）》中，驾驭仰望 U9X。这台 503.17km/h 纪录超跑，以极致空气动力学，把地表极速力量带到 GT 赛道。 仰望 U9X 是全球最快极速量产车。据IT之家了解，今年 11 月，仰望 U9X 在阿布扎比公共道路进行极速挑战， 以 503.17km/h 的成绩再创全球极速新纪录 。 延伸阅读 仰望 U9X（U9 Xtreme）是比亚迪旗下仰望品牌的性能旗舰。其 503.17km/h 纪录于 2026 年 11 月 1 日在阿布扎比 Al ",
+     "source": "IT之家",
+     "zh": "503.17km/h 全球最快极速量产车，比亚迪仰望 U9X 入驻游戏《跑车浪漫旅 7》"
+    },
+    {
      "title": "悦己消费升至44%，品牌却在关掉加盟店",
      "link": "https://www.huxiu.com/article/4912412.html?f=rss",
      "pubDate": "Thu, 10 Dec 2026 12:42:00 +0800",
@@ -1784,6 +1840,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 界面新闻 ，作者：蔡星卓 在湖南娄底新化县，残疾人居家托养服务是一项有财政补助的服务项目，承接该项目的是一家家政服务公司。按当地标准，每名服务对象每年补助不少于2000元，要求累计服务不少于48小时。然而，不止一位当地残障人士向界面新闻反映，其存在实际服务时长不足的情况，部分上门服务仅为摆拍。 新化助残服务被指造假一事，并非孤例。界面新闻调查发现，从伪造残疾证挂靠企业，到虚报服务时长套取补贴，再到考核环节流于形式，助残资金在资格、服务、结算、评价等多个节点上，都存在灰色操作的空间。 新化县敬老助残协会与关联家政公司，被指居家托养服务造假 与新化县敬老助残协会（下称“新化助",
      "source": "虎嗅",
      "zh": "湖南新化一助残协会被指服务摆拍、冒领工资：助残领域“漏洞”不止一处"
+    },
+    {
+     "title": "小米米家洗衣机“护衣洗 Pro 热泵洗烘 12kg”今晚开售，国补到手价 5499 元",
+     "link": "https://www.ithome.com/1/039/745.htm",
+     "pubDate": "Thu, 10 Dec 2026 04:31:11 GMT",
+     "summary": "IT之家 12 月 10 日消息，小米米家洗衣机“护衣洗 Pro 热泵洗烘 12kg”将于今晚 20 时开售，建议零售价 6499 元，国补到手价 5499 元。 京东 小米米家洗衣机 双风机热泵洗烘一体 12KG 6499 元 直达链接 这款产品采用 12kg 洗涤 + 9kg 烘干容量，同时具备衣物护理能力；首创双风机热泵技术，实现 216m³/h 超大风量，最大风速可达 34.7m/s，飓风级强劲气流可充分穿透衣物带走水汽；支持 40min 极速洗烘，洗烘 1kg 衣物（含 8 件 T 恤、3 件运动套装、5 件衬衫）仅需 40 分钟。 产品搭载三变频节能系统，洗净比达到 1.30；支持",
+     "source": "IT之家",
+     "zh": "小米米家洗衣机“护衣洗 Pro 热泵洗烘 12kg”今晚开售，国补到手价 5499 元"
     },
     {
      "title": "NextDC says it is in talks with potential suitors and is seeking a $6.1B+ valuation, after Goodman Group and Digital Realty raised their combined stake to 19.9% (Keira Wright/Bloomberg)",
@@ -1837,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
      "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
      "pubDate": "Thu, 10 Dec 2026 04:24:35 +0000",
-     "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 33 # Comments: 4",
      "source": "Hacker News",
      "zh": "美国法律草案可能限制公开权重人工智能模型的发布 [pdf]"
     },
@@ -1930,76 +1994,12 @@ window.INDUSTRY_DATA = {
      "zh": "保时捷首款纯电动双门公路跑车，718 Boxster 路测图曝光"
     },
     {
-     "title": "宇树科技王兴兴：具身智能机器人的“GPT 时刻”基本已接近临界点",
-     "link": "https://www.ithome.com/1/039/716.htm",
-     "pubDate": "Thu, 10 Dec 2026 04:04:37 GMT",
-     "summary": "IT之家 12 月 10 日消息，据每日经济新闻报道，今日在杭州举办的国际人工智能开放创新会议上，宇树科技创始人、董事长兼首席执行官王兴兴表示，具身智能机器人的“GPT 时刻”基本已接近临界点。 王兴兴称，最直接的证据是海外头部的几家大模型公司在机器人相关领域大规模、甚至可以说是疯狂地投入，自己造机器人、采集海量数据，国内的大模型公司也在跟进。所以很大概率明年会给大家带来很多惊喜。 何谓具身智能的“GPT 时刻”？王兴兴此前给出的判断标准是：机器人能进入任意陌生环境，凭语音或文字指令自主完成约 80% 的日常任务，这被视为通用机器人产业真正爆发的临界点。IT之家注意到，王兴兴此前已多次调整这一",
-     "source": "IT之家",
-     "zh": "宇树科技王兴兴：具身智能机器人的“GPT 时刻”基本已接近临界点"
-    },
-    {
-     "title": "探索小米汽车海外车险产品模式，法巴天星保险与天星数科、中国人保财险签约",
-     "link": "https://www.ithome.com/1/039/711.htm",
-     "pubDate": "Thu, 10 Dec 2026 04:02:28 GMT",
-     "summary": "IT之家 12 月 10 日消息，法巴天星保险公众号今天（10 日）上午发文宣布，北京法巴天星财产保险股份有限公司与小米旗下数字科技服务平台 —— 天星数科科技有限公司、中国人民财产保险股份有限公司签署战略合作协议。 IT之家从官方声明获悉，根据协议，三方将重点围绕以下几个方向推进合作： 深化车险生态协同： 重点在于推动车险智能理赔服务落地。依托天星数科在小米科技生态与智能技术方面的积累，结合中国人保财险在车险承保、理赔服务方面的能力，推动车险智能理赔落地与保险服务的创新体验。 共建非车险创新与保障体系： 围绕非车险创新探索、小米生态服务保障等，整合三方在产品设计、渠道服务能力、生态保障等方面",
-     "source": "IT之家",
-     "zh": "探索小米汽车海外车险产品模式，法巴天星保险与天星数科、中国人保财险签约"
-    },
-    {
      "title": "英国站 FBA 仓储费涨后，自发货时效和回款怎么平衡？",
      "link": "https://www.baijing.cn/question/639289",
      "pubDate": "Thu, 10 Dec 2026 04:01:12 +0000",
      "summary": "英国站 FBA 月度仓储费上调后，我们把 40% 的 SKU 切到自发货，结果英国本地配送从 2 天变成 4-5 天，差评率一周涨到 3.8%，回款周期也从 14 天拉长到 21 天。团队 6 人，月发货约 800 单，试过用第三方海外仓做英国境内次日达，但头程和仓储叠加后单件成本反而高了 1.2 英镑。现在卡在继续压 FBA 比例还是咬牙扛自发货时效上，想直接问：在英国站，你们判断自发货时效和资金周转的取舍线是怎么定的？",
      "source": "白鲸出海",
      "zh": "英国站 FBA 仓储费涨后，自发货时效和回款怎么平衡？"
-    },
-    {
-     "title": "经典美剧《双峰》要做游戏了：大卫・林奇的遗产委员会参与，玩法类初代《生化危机》",
-     "link": "https://www.ithome.com/1/039/702.htm",
-     "pubDate": "Thu, 10 Dec 2026 03:56:49 GMT",
-     "summary": "IT之家 12 月 10 日消息，据 Game Informer 报道，在 12 月 9 日的 Day of the Devs 直播活动上，英国工作室 Observer Interactive 公布了《 双峰：游戏 》（Twin Peaks: The Game）。 本作将由 PM Studios、Paramount Game Studios 以及大卫・林奇的遗产委员会合作开发，剧情时间线将设定在剧集第二季与第三季之间。 故事从库珀探员的困境开始。他被困在黑色小屋，要弄清自己身上发生了什么，同时也要重新面对劳拉・帕尔默的案子。开发团队表示，电视剧里出现的角色都将悉数出现在游戏里，游戏的一位美术师",
-     "source": "IT之家",
-     "zh": "经典美剧《双峰》要做游戏了：大卫・林奇的遗产委员会参与，玩法类初代《生化危机》"
-    },
-    {
-     "title": "Lawsuit: a former Supermicro employee says he was fired in 2023 after raising concerns about the sale of Nvidia chip-equipped equipment to a Chinese university (Gretchen Morgenson/NBC News)",
-     "link": "https://www.techmeme.com/261209/p60#a261209p60",
-     "pubDate": "Wed, 09 Dec 2026 22:55:03 -0500",
-     "summary": "Gretchen Morgenson / NBC News : Lawsuit: a former Supermicro employee says he was fired in 2023 after raising concerns about the sale of Nvidia chip-equipped equipment to a Chinese university &nbsp; &mdash;&nbsp; A former sales director says he warned executives in 2023 that a deal with a Chinese un",
-     "source": "Techmeme",
-     "zh": "诉讼：一名前 Supermicro 员工表示，他因对向中国大学出售配备 Nvidia 芯片的设备表示担忧而于 2023 年被解雇（Gretchen Morgenson/NBC 新闻）"
-    },
-    {
-     "title": "北美独立站 Shopify 转化率卡在 1.2%，是不是选品和备货节奏拖累了？",
-     "link": "https://www.baijing.cn/question/639288",
-     "pubDate": "Thu, 10 Dec 2026 03:49:07 +0000",
-     "summary": "我们做北美独立站，Shopify 建站，家居收纳类目，团队 6 人，美国、加拿大都发货。去年 Q4 起量，月广告预算 1.5 万美元左右，主推一款折叠收纳箱，落地页转化率从 2.1% 掉到 1.2%，加购率还行但结账环节流失明显。选品上我们是从 1688 找的现货，备货周期 35 天，走海运拼柜，SKU 压了 40 多个，退货率 8% 左右，主要是尺寸和色差问题。已经试过优化详情页、加买家秀、装 Hotjar 看录屏，也调整过运费门槛，但转化还是没起来。现在卡在不确定是该先砍 SKU 集中备货爆款，还是先解决退货带来的差评和信任问题。想直接问：北美家居独立站这个阶段，选品宽度和备货深度怎么取舍",
-     "source": "白鲸出海",
-     "zh": "北美独立站 Shopify 转化率卡在 1.2%，是不是选品和备货节奏拖累了？"
-    },
-    {
-     "title": "日本手游预约期买量，5人团队怎么排投放节奏才不白烧？",
-     "link": "https://www.baijing.cn/question/639287",
-     "pubDate": "Thu, 10 Dec 2026 03:38:03 +0000",
-     "summary": "我们是一款二次元卡牌手游，刚进日本预约期，团队总共5个人，投放只有1个优化师兼素材。上线前两个月试过Meta和X（原Twitter）做预约，CPI从最初380日元涨到720日元，预约转化率只有4%左右，预算每月约300万日元。现在卡在素材产能跟不上，优化师还要盯韩国预约页本地化，排期已经排到两周后。想请教在日本预约期，5人规模该把预算集中在少数渠道还是分散测试，判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "日本手游预约期买量，5人团队怎么排投放节奏才不白烧？"
-    },
-    {
-     "title": "巴基斯坦 COD 覆盖到二三线城市，回款周期拉长到多少天算正常？",
-     "link": "https://www.baijing.cn/question/639286",
-     "pubDate": "Thu, 10 Dec 2026 03:30:52 +0000",
-     "summary": "我们做的是南亚市场的服饰独立站，主攻巴基斯坦，团队 6 人，日均 200 单左右，其中 COD 占比约 85%。目前用 Leopards 和 TCS 两家派送，卡拉奇、拉合尔市区签收率能到 70%，但发往木尔坦、白沙瓦这些二三线城市后，签收率掉到 45% 左右，回款周期从原来的 7 天拉长到 15-20 天，现金流压力很大。已经试过在拉合尔周边自建一个小分拣点、也调整过下单页的地址校验，但偏远地区拒收和回款慢的问题还是没解决。想确认在巴基斯坦做 COD，二三线城市的回款周期普遍在什么区间，以及覆盖和回款速度之间该怎么取舍？",
-     "source": "白鲸出海",
-     "zh": "巴基斯坦 COD 覆盖到二三线城市，回款周期拉长到多少天算正常？"
-    },
-    {
-     "title": "10-Q: Nvidia faces three class-action lawsuits and five shareholder lawsuits filed in the last month over Jensen Huang, Megaspeed, and its public disclosures (Ayah Ali-Ahmad/The Washington Sun)",
-     "link": "https://www.techmeme.com/261209/p59#a261209p59",
-     "pubDate": "Wed, 09 Dec 2026 22:20:01 -0500",
-     "summary": "Ayah Ali-Ahmad / The Washington Sun : 10-Q: Nvidia faces three class-action lawsuits and five shareholder lawsuits filed in the last month over Jensen Huang, Megaspeed, and its public disclosures &nbsp; &mdash;&nbsp; The company's delayed quarterly report also discloses a grand jury subpoena over Me",
-     "source": "Techmeme",
-     "zh": "10-Q：Nvidia 面临上个月针对 Jensen Huang、Megaspeed 及其公开披露信息提起的三起集体诉讼和五起股东诉讼（Ayah Ali-Ahmad/华盛顿太阳报）"
     }
    ]
   },
@@ -2258,60 +2258,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Tesla Cybercab rides in Miami to begin Thursday at 11 a.m. ET",
+     "link": "https://seekingalpha.com/news/4681042-tesla-cybercab-rides-in-miami-to-begin-thursday-at-11-am-et?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 00:04:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Tesla Cyber​​cab 将于美国东部时间周四上午 11 点在迈阿密开始运营"
+    },
+    {
+     "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+     "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+     "pubDate": "Thu, 10 Dec 2026 05:01:40 GMT",
+     "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
+     "source": "CNBC",
+     "zh": "尼帕病毒在印度造成 5 人死亡，近 700 人被隔离——是什么让它如此致命？"
+    },
+    {
+     "title": "千问与阿里健康达成战略合作",
+     "link": "https://finance.eastmoney.com/news/11231,202612103952177985.html",
+     "pubDate": "Thu, 10 Dec 2026 13:00:22 +0800",
+     "summary": "北京商报讯（记者何倩毛思怡）12月10日，千问宣布与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。据介绍，阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、 保健品 和 医疗器械 。目前，每月有超过4000万用户在千问咨询健康问题。 未来，千问还将与阿里健康共同打造AI健康管家，基于家庭与个人健康档案，为用户提供 疫苗 接种提醒、体检异常指标解读等主动健康服务。同时，双方也将探索新药首发、健康设备生态等方向。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "千问与阿里健康达成战略合作"
+    },
+    {
+     "title": "杰富瑞将博通(AVGO.O)目标价从550美元下调至500美元",
+     "link": "https://finance.eastmoney.com/news/11228,202612103952176446.html",
+     "pubDate": "Thu, 10 Dec 2026 13:00:13 +0800",
+     "summary": "杰富瑞将 博通 (AVGO.O)目标价从550美元下调至500美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "杰富瑞将博通(AVGO.O)目标价从550美元下调至500美元"
+    },
+    {
+     "title": "Thursday’s Economic Calendar",
+     "link": "https://seekingalpha.com/news/4680738-thursdays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "周四经济日历"
+    },
+    {
+     "title": "Mamdani, NYC Council reach deal on bill to regulate Amazon delivery services: report",
+     "link": "https://seekingalpha.com/news/4681043-mamdani-nyc-council-reach-deal-on-bill-to-regulate-amazon-delivery-services-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Wed, 09 Dec 2026 23:58:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Mamdani 与纽约市议会就监管亚马逊送货服务的法案达成协议：报告"
+    },
+    {
+     "title": "我国科研团队成功破解“拉德克利夫波”起源之谜",
+     "link": "https://finance.eastmoney.com/news/1360,202612103952176171.html",
+     "pubDate": "Thu, 10 Dec 2026 12:58:19 +0800",
+     "summary": "北京时间2026年12月10日，中国科学院国家天文台、北京师范大学等单位，基于国家重大科技基础设施郭守敬望远镜（LAMOST）和欧空局盖亚空间望远镜（Gaia）巡天观测数据重构了银河系高精度三维尘埃消光图，在距太阳4 kpc 的范围内识别出30个突破银盘的开放超泡，成功破解“拉德克利夫波”起源。相关成果12月10日以封面论文的形式在国际学术期刊《自然》发表。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "我国科研团队成功破解“拉德克利夫波”起源之谜"
+    },
+    {
+     "title": "美的集团子公司新增AI及民用航空器业务",
+     "link": "https://finance.eastmoney.com/news/11219,202612103952176264.html",
+     "pubDate": "Thu, 10 Dec 2026 12:57:47 +0800",
+     "summary": "企查查APP显示，近日，广东美的 白色家电 技术创新中心有限公司发生工商变更，企业名称更名为广东美的创新科技有限公司，经营范围变更为“ 人工智能 基础 软件开发 ； 人工智能 应用 软件开发 ；光 电子 器件制造；民用航空器维修；民用航空器零部件设计和生产等”。企查查显示，该公司成立于2017年1月，法定代表人为XU JUN，由 美的集团 全资持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "美的集团子公司新增AI及民用航空器业务"
+    },
+    {
+     "title": "千问办公上线餐饮版",
+     "link": "https://finance.eastmoney.com/news/11231,202612103952177857.html",
+     "pubDate": "Thu, 10 Dec 2026 12:55:35 +0800",
+     "summary": "北京商报讯（记者魏蔚鲁芹）12月10日，千问办公正式发布面向 餐饮 商家的AI生产力工具“千问办公 餐饮 版”。产品通过一个Agent（智能体）帮商家管理跨平台、多门店生意，原生打通淘宝闪购、客如云等 餐饮 门店常用的经营平台和SaaS（软件即服务）软件。 据官方介绍，餐饮版提供老板、财务、督导、店长、运营等角色入口，首批上线八大专家套件，覆盖经营分析、外卖运营、会员营销、团购管理、店铺选址等高频场景。用户登录千问办公，在“行业模式”中切换至“餐饮经营”即可体验。 （文章来源：北京商报）",
+     "source": "东方财富股票",
+     "zh": "千问办公上线餐饮版"
+    },
+    {
+     "title": "58只股上午收盘涨停(附股)",
+     "link": "https://finance.eastmoney.com/news/11134,202612103952177746.html",
+     "pubDate": "Thu, 10 Dec 2026 12:55:00 +0800",
+     "summary": "截至上午收盘，上证指数报收3673.08点，上涨1.05%；深证成指收于10917.48点，上涨2.34%；创业板指上涨3.28%；科创50指数上涨4.15%。 不含当日上市新股，今日可交易A股中，上涨个股有5115只，占比91.67%，下跌个股有388只，平盘个股77只。其中，收盘股价涨停的有58只，跌停股有6只。 证券时报·数据宝统计显示，涨停个股中，主板有53只，创业板1只，科创板4只。以所属行业来看，上榜个股居前的行业有 电子 、 机械设备 、 基础化工 行业，上榜个股分别有10只、6只、4只。 涨停股中， *ST启环 等1只股为 ST股 。连续涨停天数看， 西安饮食 已连收4个涨停板",
+     "source": "东方财富股票",
+     "zh": "58只股上午收盘涨停(附股)"
+    },
+    {
      "title": "SEALSQ shares rally after securing long-term agreement with Texas Instruments",
      "link": "https://seekingalpha.com/news/4681041-sealsq-shares-rally-after-securing-long-term-agreement-with-texas-instruments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Wed, 09 Dec 2026 23:47:31 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "与德州仪器 (TI) 达成长期协议后 SEALSQ 股价上涨"
-    },
-    {
-     "title": "据马来西亚棕榈油局MPOB 马来西亚11月棕榈油产量为1879567吨 环比减少12.73%",
-     "link": "https://finance.eastmoney.com/news/1355,202612103952174724.html",
-     "pubDate": "Thu, 10 Dec 2026 12:36:50 +0800",
-     "summary": "据马来西亚棕榈油局MPOB，马来西亚11月棕榈油产量为1879567吨，环比减少12.73%；11月棕榈油出口为1431132吨，环比减少16.41%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据马来西亚棕榈油局MPOB 马来西亚11月棕榈油产量为1879567吨 环比减少12.73%"
-    },
-    {
-     "title": "张国华调研雄安新区6G产业发展情况并主持召开专题会",
-     "link": "https://finance.eastmoney.com/news/1360,202612103952174577.html",
-     "pubDate": "Thu, 10 Dec 2026 12:34:00 +0800",
-     "summary": "据雄安发布消息，12月9日， 雄安新区 党工委书记、管委会主任张国华调研 雄安新区 6G产业发展情况并主持召开专题会。他强调，要大力实施重点产业建圈强链筑基行动，打造6G+空天信息和 卫星互联网 创新发展示范区。 张国华强调，创新发展6G产业是落实省第十一次党代会部署的具体行动，要系统谋划6G产业建圈强链筑基行动，在全省“一核引领、多点联动、全链条协同”的6G创新发展格局中彰显雄安担当、发挥雄安作用，更好服务全国6G“一盘棋”发展。要充分发挥雄安作为河北获批全国首批6G创新发展部省协同试点核心 承载载体 的优势，聚焦雄安星地融合产业和新型城市数字化场景等，一体推进项目建设、平台培育、中试验证、",
-     "source": "东方财富股票",
-     "zh": "张国华调研雄安新区6G产业发展情况并主持召开专题会"
-    },
-    {
-     "title": "英联股份：截至11月20日最新股东户数3.61万户，较上期减少2.66%",
-     "link": "https://stock.eastmoney.com/news/11111,202612103952174457.html",
-     "pubDate": "Thu, 10 Dec 2026 12:32:07 +0800",
-     "summary": "英联股份 最新披露数据显示，截至11月20日公司股东户数为3.61万户，较上期(2026年11月10日) 减少987户，降幅为2.66% 。户均持有流通股数量 由上期的7315股上升至7515股， 户均持股金额 由上期的7.02万元减少至6.18万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的",
-     "source": "东方财富股票",
-     "zh": "英联股份：截至11月20日最新股东户数3.61万户，较上期减少2.66%"
-    },
-    {
-     "title": "清水源：截至11月30日最新股东户数2.69万户，较上期增加0.32%",
-     "link": "https://stock.eastmoney.com/news/11111,202612103952174326.html",
-     "pubDate": "Thu, 10 Dec 2026 12:31:57 +0800",
-     "summary": "清水源 最新披露数据显示，截至11月30日公司股东户数为2.69万户，较上期(2026年11月20日) 增加87户，增幅为0.32% 。户均持有流通股数量 由上期的6484股下降至6463股， 户均持股金额 由上期的5.32万元增加至5.43万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保",
-     "source": "东方财富股票",
-     "zh": "清水源：截至11月30日最新股东户数2.69万户，较上期增加0.32%"
-    },
-    {
-     "title": "硅光芯片厂商羲禾科技开启招股，今日询价12月16日进行申购",
-     "link": "https://finance.eastmoney.com/news/11134,202612103952174258.html",
-     "pubDate": "Thu, 10 Dec 2026 12:26:00 +0800",
-     "summary": "日前，上海 羲禾科技 股份有限公司(下称： 羲禾科技 ）披露了招股意向书，正式启动了科创板上市发行工作，发行初步询价时间为12月10日9:30-15:00，12月15日进行网上路演，定于 12月16日进行申购 。 公开资料显示， 羲禾科技 专注于硅光集成技术的研发及商业化，主要产品为高性能硅光集成芯片，产品速率覆盖400G、800G及1.6T，并已拓展3.2T及6.4TNPO/CPO收发集成芯片。根据弗若斯特沙利文统计数据，2025年，发行人硅光集成芯片 全球市场占有率约为13% ，系全球头部硅光集成芯片厂商，成为全球最主要的独立第三方硅光集成芯片设计公司之一。 近年来，羲禾科技业绩实现快速增",
-     "source": "东方财富股票",
-     "zh": "硅光芯片厂商羲禾科技开启招股，今日询价12月16日进行申购"
-    },
-    {
-     "title": "【涨停直击】突然拉升！半导体板块多股涨停",
-     "link": "https://finance.eastmoney.com/news/11134,202612103952173763.html",
-     "pubDate": "Thu, 10 Dec 2026 12:25:19 +0800",
-     "summary": "12月10日盘中， 存储芯片 、 半导体 、CPO等科技成长股突然直线拉升， 臻宝科技 、 托伦斯 、 恒运昌 20CM涨停 ， 北方华创 、 先导基电 等涨停。 消息面上， 高盛 最新发布的研报将2026年全球晶圆制造设备（WFE）支出预测上调至 1550亿美元 ，维持2027年2180亿美元和2028年2810亿美元的预测，预计三年同比增速分别约为40%、40%和30%。 此外，SEMI发布的《年终全球 半导体 设备预测报告》预测，2026年全球原始设备制造商（OEM）的 半导体 制造设备销售额将达到创纪录的 1820亿美元 ，较上一年1347亿美元的历史纪录同比增长35.1%。预计半导体",
-     "source": "东方财富股票",
-     "zh": "【涨停直击】突然拉升！半导体板块多股涨停"
     },
     {
      "title": "小米公开约7000亿参数循环模型研究，大模型竞争延伸至参数复用",
@@ -2346,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "创业板涨超3%，科创50飙涨4%，半导体、算力硬件大爆发，恒科指涨1%，芯片股拉升"
     },
     {
-     "title": "Frequency Electronics signals $150m fiscal 2029 revenue target remains on track as it expects backlog to grow over the next year",
-     "link": "https://seekingalpha.com/news/4681038-frequency-electronics-signals-150m-fiscal-2029-revenue-target-remains-on-track-as-it-expects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 23:06:17 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Frequency Electronics 表示 2029 财年 1.5 亿美元的收入目标仍有望实现，因为预计明年积压订单将增加"
-    },
-    {
      "title": "黄仁勋遭“断崖式”降薪！年薪降至1美元，未来一年也没有现金和股权激励",
      "link": "https://wallstreetcn.com/articles/3787765",
      "pubDate": "Thu, 10 Dec 2026 11:51:49 +0800",
@@ -2362,28 +2386,12 @@ window.INDUSTRY_DATA = {
      "zh": "黄仁勋遭“断崖式”降薪！年薪降至1美元，未来一年也没有现金和股权激励"
     },
     {
-     "title": "Skillsoft targets $116M-$120M adjusted EBITDA in FY2027 while reiterating $380M-$390M revenue range",
-     "link": "https://seekingalpha.com/news/4681037-skillsoft-targets-116m-120m-adjusted-ebitda-in-fy2027-while-reiterating-380m-390m-revenue?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 22:46:15 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Skillsoft 2027 财年调整后 EBITDA 的目标为 1.16 亿至 1.2 亿美元，同时重申收入范围为 3.8 亿至 3.9 亿美元"
-    },
-    {
      "title": "“任何让AI慢下来的事都是好事！”Gavin Baker：美债若飙至6%将非常棒，晶圆缺、电力紧将放缓AI泡沫",
      "link": "https://wallstreetcn.com/articles/3787764",
      "pubDate": "Thu, 10 Dec 2026 11:37:15 +0800",
      "summary": "Atreides Management管理合伙人兼首席投资官Gavin Baker在摩根士丹利衍生品团队的对谈节目《Break the Playbook》中表示， 眼下制约AI扩张的晶圆短缺、电力短缺、监管阻力和融资成本上升，恰恰是防止行业滑向真正泡沫的力量。“任何让AI慢下来的事都是好事。” 他把当前与“真正的泡沫”划清界限：真正的泡沫出现在没有任何约束的环境里——十年期美债收益率不在5%，信用利差没有扩大，台积电和存储厂商疯狂扩产、涡轮机的叶片和导叶想造多少造多少。那种环境下才会出现过度建设，而“那不是我们的世界”。 该访谈于12月8日上线，由Iliana Bouzali主持，录制于纽约。",
      "source": "华尔街见闻",
      "zh": "“任何让AI慢下来的事都是好事！”Gavin Baker：美债若飙至6%将非常棒，晶圆缺、电力紧将放缓AI泡沫"
-    },
-    {
-     "title": "Bristol Myers Squibb reportedly close to $2B acquisition of blood cancer biotech",
-     "link": "https://seekingalpha.com/news/4681036-bristol-myers-squibb-reportedly-close-to-2b-acquisition-of-blood-cancer-biotech?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Wed, 09 Dec 2026 22:34:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "据报道，百时美施贵宝接近以 20 亿美元收购血癌生物技术公司"
     },
     {
      "title": "450亿美元算力大单悬了！英伟达信贷迟迟未落地，Nscale暂停Anthropic数据中心建设",
@@ -2474,14 +2482,6 @@ window.INDUSTRY_DATA = {
      "zh": "Adobe 股价下跌，前景疲弱加剧软件行业的低迷"
     },
     {
-     "title": "Senate stumbles on funding proposal, as shutdown looms",
-     "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-     "pubDate": "Thu, 10 Dec 2026 00:08:43 GMT",
-     "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
-     "source": "CNBC",
-     "zh": "由于政府关门迫在眉睫，参议院在拨款提案上陷入困境"
-    },
-    {
      "title": "JPMorgan creates AI lab to develop foundation models for financial markets",
      "link": "https://www.finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Thu, 10 Dec 2026 00:01:00 GMT",
@@ -2505,6 +2505,22 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+     "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+     "source": "MIT News",
+     "zh": "推理系统指导法学硕士选择最佳的解决问题策略"
+    },
+    {
+     "title": "No GPS? No problem.",
+     "link": "https://news.mit.edu/2026/no-gps-no-problem-1210",
+     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+     "summary": "The new “Meridian” navigation system helps robots lock in on their location by matching aerial images with what they see from the ground.",
+     "source": "MIT News",
+     "zh": "没有GPS？没问题。"
+    },
     {
      "title": "Fierce Spinosaurus dinosaurs bit each other's faces, rare jawbone riddled with bite marks reveals",
      "link": "https://www.livescience.com/animals/dinosaurs/fierce-spinosaurus-dinosaurs-bit-each-others-faces-rare-jawbone-riddled-with-bite-marks-reveals",
@@ -2650,28 +2666,12 @@ window.INDUSTRY_DATA = {
      "zh": "微型芯片创造出新颜色的光并解决了长期存在的物理问题"
     },
     {
-     "title": "A better way to identify unknown molecules",
-     "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-     "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
-     "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
-     "source": "MIT News",
-     "zh": "识别未知分子的更好方法"
-    },
-    {
      "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
      "link": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
      "pubDate": "Wed, 09 Dec 2026 04:46:59 EST",
      "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these dysfunctional cells a",
      "source": "ScienceDaily",
      "zh": "突破性药物可逆转皮肤衰老迹象并显着加速愈合"
-    },
-    {
-     "title": "Designing deep-learning models that require less memory and power when deployed",
-     "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-     "pubDate": "Wed, 09 Dec 2026 00:00:00 -0500",
-     "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-     "source": "MIT News",
-     "zh": "设计部署时需要更少内存和功耗的深度学习模型"
     },
     {
      "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",

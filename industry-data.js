@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 05:52:28",
+ "generated_at": "2026/12/11 06:04:22",
  "recent_days": 7,
  "industries": [
   {
@@ -154,6 +154,14 @@ window.INDUSTRY_DATA = {
      "zh": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance"
     },
     {
+     "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+     "link": "https://www.qbitai.com/2026/12/516410.html",
+     "pubDate": "Thu, 10 Dec 2026 10:39:10 +0000",
+     "summary": "激辩Agent时代",
+     "source": "量子位",
+     "zh": "21位AI一线大牛在北京分享的年度认知，已被300万人围观"
+    },
+    {
      "title": "曝DeepSeek冲刺IPO！估值1.67万亿，超过阿里市值",
      "link": "https://zhidx.com/p/619262.html",
      "pubDate": "Thu, 10 Dec 2026 18:35:48 +0800",
@@ -186,6 +194,22 @@ window.INDUSTRY_DATA = {
      "zh": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
     },
     {
+     "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+     "link": "https://www.qbitai.com/2026/12/516403.html",
+     "pubDate": "Thu, 10 Dec 2026 09:09:23 +0000",
+     "summary": "奖金和新股票也暂停了",
+     "source": "量子位",
+     "zh": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了"
+    },
+    {
+     "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+     "link": "https://www.qbitai.com/2026/12/516393.html",
+     "pubDate": "Thu, 10 Dec 2026 08:54:39 +0000",
+     "summary": "触觉训练数据暴涨近10倍",
+     "source": "量子位",
+     "zh": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2"
+    },
+    {
      "title": "Reconstructing molecular structures with AI",
      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
@@ -194,60 +218,36 @@ window.INDUSTRY_DATA = {
      "zh": "Reconstructing molecular structures with AI"
     },
     {
+     "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+     "link": "https://www.qbitai.com/2026/12/516330.html",
+     "pubDate": "Thu, 10 Dec 2026 07:23:45 +0000",
+     "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+     "source": "量子位",
+     "zh": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光"
+    },
+    {
+     "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+     "link": "https://www.qbitai.com/2026/12/516326.html",
+     "pubDate": "Thu, 10 Dec 2026 07:10:13 +0000",
+     "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+     "source": "量子位",
+     "zh": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！"
+    },
+    {
+     "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+     "link": "https://www.qbitai.com/2026/12/516318.html",
+     "pubDate": "Thu, 10 Dec 2026 06:13:21 +0000",
+     "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+     "source": "量子位",
+     "zh": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声"
+    },
+    {
      "title": "网易LobsterAI，加入DeepSeek阵营了！",
      "link": "https://zhidx.com/p/619108.html",
      "pubDate": "Thu, 10 Dec 2026 13:56:40 +0800",
      "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月10日报道，刚刚，网易旗下AI办公智能体LobsterAI正式官宣发布3.0版本， 将核心引擎从OpenClaw切换为DeepSeek Harness （以下简称DSH），这也是 国内首款基于DSH打造的AI办公产品 。 相比升级前，LobsterAI 3.0的 运行速度提升了64%、任务交付率提升10.7%、任务Token消耗降低21.8% 。 与此同时， LobsterAI移动端APP也正式发布 ，iOS和Android端均已全量上线，用户可以通过手机向电脑端远程派发任务。 有意思的是，早在11月24日，",
      "source": "智东西",
      "zh": "网易LobsterAI，加入DeepSeek阵营了！"
-    },
-    {
-     "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-     "link": "https://arxiv.org/abs/2612.13797",
-     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moise",
-     "source": "arXiv cs.AI",
-     "zh": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation"
-    },
-    {
-     "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-     "link": "https://arxiv.org/abs/2612.13798",
-     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation",
-     "source": "arXiv cs.AI",
-     "zh": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations"
-    },
-    {
-     "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-     "link": "https://arxiv.org/abs/2612.13814",
-     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a techniqu",
-     "source": "arXiv cs.AI",
-     "zh": "SDGYM Benchmarking generative relational models for synthetic data generation"
-    },
-    {
-     "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
-     "link": "https://arxiv.org/abs/2612.13878",
-     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes ",
-     "source": "arXiv cs.AI",
-     "zh": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference"
-    },
-    {
-     "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
-     "link": "https://arxiv.org/abs/2612.13894",
-     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human over",
-     "source": "arXiv cs.AI",
-     "zh": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research"
-    },
-    {
-     "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
-     "link": "https://arxiv.org/abs/2612.13901",
-     "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quali",
-     "source": "arXiv cs.AI",
-     "zh": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum"
     }
    ]
   },
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Pfannenberg introduces connected signaling devices for smart factories",
+     "link": "https://roboticsandautomationnews.com/2026/12/10/pfannenberg-introduces-connected-signaling-devices-for-smart-factories/108445/",
+     "pubDate": "Thu, 10 Dec 2026 22:00:53 +0000",
+     "summary": "Pfannenberg USA has introduced five IO-Link-enabled industrial signaling devices designed to provide real-time machine status information, remote configuration and diagnostics in connected manufacturing environments. Traditional industrial signaling devices use lights and audible alerts to communica",
+     "source": "Robotics & Automation",
+     "zh": "Pfannenberg introduces connected signaling devices for smart factories"
+    },
+    {
      "title": "Noble Machines opens pre-orders for Moby industrial humanoid robot",
      "link": "https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/",
      "pubDate": "Thu, 10 Dec 2026 21:23:18 +0000",
@@ -552,14 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "In a 100 by 150 foot steel building, the layout of a robotic production line depends less on the 15,000 square feet of floor than on two things: the guarded space each robot cell needs, and whether an overhead crane will run above the line. Both shape the building itself, so both need to be […]",
      "source": "Robotics & Automation",
      "zh": "Planning robot cells and an overhead crane in a steel production building"
-    },
-    {
-     "title": "Top 5 Las Vegas car accident lawyers, NV (2027)",
-     "link": "https://roboticsandautomationnews.com/2026/12/10/top-5-las-vegas-car-accident-lawyers-nv-2027/108407/",
-     "pubDate": "Thu, 10 Dec 2026 14:11:16 +0000",
-     "summary": "Las Vegas car accident lawyers represent drivers, passengers, pedestrians and riders hurt in crashes across Clark County, from the Strip and downtown to Summerlin and Henderson. Nevada follows a modified comparative negligence rule, so how fault is divided between the drivers can decide whether an i",
-     "source": "Robotics & Automation",
-     "zh": "Top 5 Las Vegas car accident lawyers, NV (2027)"
     },
     {
      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
@@ -858,6 +858,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Can Macron's Nuclear Push Keep France Ahead of China?",
+     "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Can-Macrons-Nuclear-Push-Keep-France-Ahead-of-China.html",
+     "pubDate": "Thu, 10 Dec 2026 16:00:00 -0600",
+     "summary": "This week, the world’s second-largest nuclear power producer announced a large expansion of its sector. French president Emmanuel Macron revealed a plan to build up to 20 new reactors in the coming years, many of which will be next-gen models that he claims will constitute a “real revolution” in the",
+     "source": "OilPrice",
+     "zh": "Can Macron's Nuclear Push Keep France Ahead of China?"
+    },
+    {
      "title": "Higher Costs Could Derail The Next U.S. LNG Expansion Wave",
      "link": "https://oilprice.com/Energy/Crude-Oil/Higher-Costs-Could-Derail-The-Next-US-LNG-Expansion-Wave.html",
      "pubDate": "Thu, 10 Dec 2026 15:00:00 -0600",
@@ -896,14 +904,6 @@ window.INDUSTRY_DATA = {
      "summary": "Germany has answered one of the most important questions in the energy transition: who will keep the lights on when neither the wind nor the sun cooperates? In its first backup-power auction, the answer was gas. All 11 winning projects in Germany’s first auction for long-duration capacity were gas-f",
      "source": "OilPrice",
      "zh": "Germany Needs Backup Power. It Does Not Need 15 Years of Gas Lock-In"
-    },
-    {
-     "title": "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Venezuela-Nears-Deal-to-Hand-Major-Oilfield-to-Foreign-Operators.html",
-     "pubDate": "Thu, 10 Dec 2026 11:30:00 -0600",
-     "summary": "Spain's Repsol and India's Reliance Industries and ONGC Videsh are close to signing an agreement to take over operations at Venezuela's Petrocarabobo 1 oil project, according to anonymous sources who spoke to Bloomberg. The deal could be announced before the end of December, although the terms are s",
-     "source": "OilPrice",
-     "zh": "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators"
     },
     {
      "title": "‘The most detailed utility data ever made public’ could change everything",
@@ -1554,6 +1554,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+     "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+     "pubDate": "Thu, 10 Dec 2026 21:43:49 GMT",
+     "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+     "source": "Dark Reading",
+     "zh": "Researchers Trick Offensive AI Agents Into Playing Video Games"
+    },
+    {
      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
      "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
      "pubDate": "Thu, 10 Dec 2026 16:38:10 -0500",
@@ -1738,14 +1746,6 @@ window.INDUSTRY_DATA = {
      "zh": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation"
     },
     {
-     "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-     "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-     "pubDate": "Wed, 09 Dec 2026 21:14:07 GMT",
-     "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-     "source": "Dark Reading",
-     "zh": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack"
-    },
-    {
      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
      "pubDate": "Wed, 09 Dec 2026 00:42:14 +0000",
@@ -1761,6 +1761,14 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+     "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+     "pubDate": "Thu, 10 Dec 2026 21:58:08 +0000",
+     "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+     "source": "TechCrunch",
+     "zh": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims"
+    },
     {
      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
      "link": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
@@ -1810,6 +1818,14 @@ window.INDUSTRY_DATA = {
      "zh": "Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in Q2 2027; Cboe explores bringing its listed ETFs and stocks on chain with Ondo (Tanaya Macheel/CNBC)"
     },
     {
+     "title": "Benjamin Netanyahu Ousted As Gadi Eisenkot Becomes Prime Minister Of Israel",
+     "link": "https://deadline.com/2026/12/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-1237246527/",
+     "pubDate": "Thu, 10 Dec 2026 20:38:34 +0000",
+     "summary": "Article URL: https://deadline.com/2026/12/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-1237246527/ Comments URL: https://news.ycombinator.com/item?id=50844068 Points: 82 # Comments: 17",
+     "source": "Hacker News",
+     "zh": "Benjamin Netanyahu Ousted As Gadi Eisenkot Becomes Prime Minister Of Israel"
+    },
+    {
      "title": "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini (Ryan Christoffel/9to5Mac)",
      "link": "https://www.techmeme.com/261210/p47#a261210p47",
      "pubDate": "Thu, 10 Dec 2026 15:35:01 -0500",
@@ -1837,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "Visualizing Code Helps a Lot",
      "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
      "pubDate": "Thu, 10 Dec 2026 20:24:57 +0000",
-     "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 35 # Comments: 9",
+     "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 43 # Comments: 20",
      "source": "Hacker News",
      "zh": "Visualizing Code Helps a Lot"
     },
@@ -1845,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "GitLab Pushes a Prompt Injection to Every Instance",
      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
      "pubDate": "Thu, 10 Dec 2026 20:13:06 +0000",
-     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 177 # Comments: 89",
+     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 198 # Comments: 100",
      "source": "Hacker News",
      "zh": "GitLab Pushes a Prompt Injection to Every Instance"
     },
@@ -1853,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "MyTcl Is a Tcl/Tk IDE",
      "link": "https://wiki.tcl-lang.org/page/MyTcl+2",
      "pubDate": "Thu, 10 Dec 2026 20:06:35 +0000",
-     "summary": "Article URL: https://wiki.tcl-lang.org/page/MyTcl+2 Comments URL: https://news.ycombinator.com/item?id=50843623 Points: 35 # Comments: 6",
+     "summary": "Article URL: https://wiki.tcl-lang.org/page/MyTcl+2 Comments URL: https://news.ycombinator.com/item?id=50843623 Points: 42 # Comments: 8",
      "source": "Hacker News",
      "zh": "MyTcl Is a Tcl/Tk IDE"
     },
@@ -1861,17 +1877,9 @@ window.INDUSTRY_DATA = {
      "title": "German restaurant serves up the full grandma experience",
      "link": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
      "pubDate": "Thu, 10 Dec 2026 20:05:21 +0000",
-     "summary": "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9 Comments URL: https://news.ycombinator.com/item?id=50843600 Points: 33 # Comments: 13",
+     "summary": "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9 Comments URL: https://news.ycombinator.com/item?id=50843600 Points: 41 # Comments: 16",
      "source": "Hacker News",
      "zh": "German restaurant serves up the full grandma experience"
-    },
-    {
-     "title": "Attention (Really) Is All You Need",
-     "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
-     "pubDate": "Thu, 10 Dec 2026 20:01:47 +0000",
-     "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 107 # Comments: 58",
-     "source": "Hacker News",
-     "zh": "Attention (Really) Is All You Need"
     },
     {
      "title": "Is Nvidia Too Big to Fail?",
@@ -1992,14 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 10 日消息， 华为今日在海外市场推出 Pura X Max 阔折叠手机的全球版 。 华为全球官网显示，这款手机预装 EMUI 16.0 系统， 单 SIM 卡和双 SIM 卡型号均支持 5G 通信 ，并提供冰晶白、午夜黑、波尔多红等配色，但处理器等信息配置暂未公布。 综合外媒 GSMArena 和 Notebookcheck 报道， 华为 Pura X Max 阔折叠手机全球版也搭载了麒麟 9030 Pro 处理器 。相比麒麟 9020 处理器，其 CPU 性能提升 25 %、GPU 性能提升 40 %、NPU 性能提升 70 %。 参考IT之家今日早些时候报道，华为 P",
      "source": "IT之家",
      "zh": "海内外同芯：曝华为 Pura X Max 阔折叠手机全球版搭载麒麟 9030 Pro 芯片"
-    },
-    {
-     "title": "很多现代犬源于千年前",
-     "link": "https://www.solidot.org/story?sid=86137",
-     "pubDate": "Thu, 10 Dec 2026 23:51:59 +0800",
-     "summary": "根据发表在《自然》期刊上的一项研究，惠比特犬、腊肠犬等现代欧洲犬的遗传谱系出现在约 1000 年前。这一结论来自对古代犬类基因组的分析，表明一些现代犬种的基础犬种比其正式培育还要早几百年。研究人员对来自西班牙、德国、匈牙利的 51 只古代犬的基因组进行测序，这些犬的年代距今约 5800 年至 127年。他们将这些基因组与其他古代犬基因组以及 331 个现代种的犬只进行比较显示，欧洲犬的遗传背景自约 4000 年前起基本稳定，但在追溯至公元 1200 年以后的 10 只犬中，有 6 只与特定现代犬种或类群的相似度更高。",
-     "source": "Solidot",
-     "zh": "很多现代犬源于千年前"
     }
    ]
   },
@@ -2258,44 +2258,124 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Earthwise Minerals plans C$400K private placement offering",
-     "link": "https://seekingalpha.com/news/4681382-earthwise-minerals-plans-c400k-private-placement-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:44:35 -0500",
+     "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+     "pubDate": "Thu, 10 Dec 2026 22:00:39 GMT",
+     "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+     "source": "CNBC",
+     "zh": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing"
+    },
+    {
+     "title": "China’s expanding space arsenal raises stakes for defense investors",
+     "link": "https://seekingalpha.com/news/4681415-china-s-expanding-space-arsenal-raises-stakes-for-defense-investors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:59:05 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Earthwise Minerals plans C$400K private placement offering"
+     "zh": "China’s expanding space arsenal raises stakes for defense investors"
     },
     {
-     "title": "Stitch Fix climbs 15% after hours amid Q1 earnings beat and Q2 guidance",
-     "link": "https://seekingalpha.com/news/4681405-stitch-fix-climbs-15-percent-after-hours-amid-q1-earnings-beat-and-q2-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:43:28 -0500",
+     "title": "Vertex to cut about 8% of global workforce through voluntary exit program",
+     "link": "https://seekingalpha.com/news/4681410-vertex-to-cut-about-8-of-global-workforce-through-voluntary-exit-program?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:55:19 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Stitch Fix climbs 15% after hours amid Q1 earnings beat and Q2 guidance"
+     "zh": "Vertex to cut about 8% of global workforce through voluntary exit program"
     },
     {
-     "title": "调查显示日本央行下周和明年3月将加息 终点利率预估升至2%",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952776974.html",
-     "pubDate": "Fri, 11 Dec 2026 05:43:00 +0800",
-     "summary": "观察人士普遍预计日本央行将在下周和明年3月加息，并上调了对于本轮紧缩周期终点利率的预测。对54位经济学家的调查结果显示，除一人外，受访者均预计日本央行将在12月18日上调基准利率25个基点。约四分之三的受访者预计明年3月将再次加息，只有一人预计央行将在明年1月连续第二次加息。对于本轮加息周期终点利率的预测中值升至2%，为三年前该调查开始询问这一问题以来的最高水平，也是2024年3月日本央行行长植田和男开始推动货币政策正常化时预测水平的四倍。这将意味着日本的基准借贷成本将达到1993年以来最高水平，标志着日本央行退出持续数十年的超宽松货币政策取得重大进展。最新调查结果显示受访者预计日本央行未来几",
+     "title": "美国劳工部在对克罗格进行调查期间暂停其永久劳工证申请",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952778730.html",
+     "pubDate": "Fri, 11 Dec 2026 05:52:43 +0800",
+     "summary": "美国劳工部在对 克罗格 进行调查期间暂停其永久劳工证申请。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "调查显示日本央行下周和明年3月将加息 终点利率预估升至2%"
+     "zh": "美国劳工部在对克罗格进行调查期间暂停其永久劳工证申请"
     },
     {
-     "title": "【图解财报】开市客一季报盈利25.14亿美元，同比增加25.64%",
-     "link": "https://stock.eastmoney.com/news/11837,202612113952776885.html",
-     "pubDate": "Fri, 11 Dec 2026 05:42:22 +0800",
-     "summary": "开市客 12月10日发布 一季报 业绩，截至2026年11月22日的 3 个月内，该公司营业收入757.67亿美元，同比 增长12.57%； 公司权益持有人应占溢利（归母净利润）25.14亿美元， 同比增长25.64% 。 开市客 一季报 分红方案为 不分配不转增， 上年同期为 不分配不转增 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服",
-     "source": "东方财富股票",
-     "zh": "【图解财报】开市客一季报盈利25.14亿美元，同比增加25.64%"
+     "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
+     "link": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+     "pubDate": "Thu, 10 Dec 2026 21:51:37 GMT",
+     "summary": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu’s grip on power",
+     "source": "Financial Times",
+     "zh": "Gadi Eisenkot wins confidence vote to form new government in Israel"
     },
     {
-     "title": "图解财报：开市客一季报盈利25.14亿美元，同比增加25.64%",
-     "link": "https://stock.eastmoney.com/news/11836,202612113952776766.html",
-     "pubDate": "Fri, 11 Dec 2026 05:42:15 +0800",
-     "summary": "开市客 12月10日发布 一季报 业绩，截至2026年11月22日的 3 个月内，该公司营业收入757.67亿美元，同比 增长12.57%； 公司权益持有人应占溢利（归母净利润）25.14亿美元， 同比增长25.64% 。 开市客 一季报 分红方案为 不分配不转增， 上年同期为 不分配不转增 。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服",
+     "title": "黄仁勋在众议院情报委员会听证会后离开国会大厦",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952778571.html",
+     "pubDate": "Fri, 11 Dec 2026 05:51:33 +0800",
+     "summary": "黄仁勋在众议院情报委员会听证会后离开国会大厦。 （文章来源：新浪财经快讯）",
      "source": "东方财富股票",
-     "zh": "图解财报：开市客一季报盈利25.14亿美元，同比增加25.64%"
+     "zh": "黄仁勋在众议院情报委员会听证会后离开国会大厦"
+    },
+    {
+     "title": "AllianceBernstein AUM falls in November on market declines and outflows",
+     "link": "https://seekingalpha.com/news/4681411-alliancebernstein-aum-falls-in-november-on-market-declines-and-outflows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:51:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AllianceBernstein AUM falls in November on market declines and outflows"
+    },
+    {
+     "title": "美国众议院Perry：英伟达CEO黄仁勋今天的听证会已经结束",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952778445.html",
+     "pubDate": "Fri, 11 Dec 2026 05:51:17 +0800",
+     "summary": "美国众议院Perry： 英伟达 CEO黄仁勋今天的听证会已经结束。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国众议院Perry：英伟达CEO黄仁勋今天的听证会已经结束"
+    },
+    {
+     "title": "Planet Labs shares plunge as company cuts revenue outlook",
+     "link": "https://seekingalpha.com/news/4681413-planet-labs-shares-plunge-as-company-cuts-revenue-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:50:27 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Planet Labs shares plunge as company cuts revenue outlook"
+    },
+    {
+     "title": "现货白银价格跌超8%",
+     "link": "https://finance.eastmoney.com/news/1362,202612113952779465.html",
+     "pubDate": "Fri, 11 Dec 2026 05:50:07 +0800",
+     "summary": "现货 黄金 价格跌3.91%，报3682.57美元/盎司；现货 白银 价格跌8.18%，报43.13美元/盎司。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "现货白银价格跌超8%"
+    },
+    {
+     "title": "UEC anticipates 110,000 to 125,000 pounds of fiscal Q2 production while advancing spot-priced utility contracts",
+     "link": "https://seekingalpha.com/news/4681414-uec-anticipates-110000-to-125000-pounds-of-fiscal-q2-production-while-advancing-spot-priced?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:49:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "UEC anticipates 110,000 to 125,000 pounds of fiscal Q2 production while advancing spot-priced utility contracts"
+    },
+    {
+     "title": "北英格兰政商界期待把握对华合作“新窗口”",
+     "link": "https://finance.eastmoney.com/news/1438,202612113952779688.html",
+     "pubDate": "Fri, 11 Dec 2026 05:49:33 +0800",
+     "summary": "中新社曼彻斯特12月10日电 (记者欧阳开宇)“我们积极拓展对华合作，正是因为看好中国庞大的市场潜力。”大曼彻斯特企业发展中心执行董事贾宁·史密斯10日表示，希望持续搭建对接通道，发掘对华合作红利。 曼彻斯特是英格兰北部重镇。 中国—北英格兰合作论坛暨英国中国商会北英格兰分会 当天在这里成立。新平台落地，为英格兰北部打通对华经贸通道架起桥梁。 当地政商界人士表示，期待依托区域科创与产业优势，把握对华合作“新窗口”，深化各领域对接，挖掘合作潜力，实现优势互补。 主动走近中国市场，已经成为不少当地机构的实际行动。史密斯讲述了不久前带团赴深圳经贸考察的故事。此行在制造业、绿色技术、数字创意产业等赛道",
+     "source": "东方财富股票",
+     "zh": "北英格兰政商界期待把握对华合作“新窗口”"
+    },
+    {
+     "title": "开市客公司第一财季总营收757.7亿美元",
+     "link": "https://finance.eastmoney.com/news/11228,202612113952778343.html",
+     "pubDate": "Fri, 11 Dec 2026 05:49:31 +0800",
+     "summary": "开市客 公司第一财季总营收757.7亿美元，预估749.2亿美元；第一财季每股收益5.66美元，预估4.96美元；第一财季总体同店销售（含汽油价格、汇率因素）增长11%，分析师预期增长9.72%；第一财季总体同店销售（剔除汽油价格、汇率因素）增长7.7%，分析师预期增长7.07%。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "开市客公司第一财季总营收757.7亿美元"
+    },
+    {
+     "title": "Quanex Building Products adds 7% after hours, Q4 revenue rises nearly 5%",
+     "link": "https://seekingalpha.com/news/4681412-quanex-building-products-adds-7-percent-after-hours-q4-revenue-rises-nearly-5-percent?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 16:48:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Quanex Building Products adds 7% after hours, Q4 revenue rises nearly 5%"
+    },
+    {
+     "title": "美联储敲定巴塞尔协议最终规则，华尔街大行获600亿美元松绑，分红与放贷空间扩大",
+     "link": "https://wallstreetcn.com/articles/3787839",
+     "pubDate": "Fri, 11 Dec 2026 05:44:40 +0800",
+     "summary": "美国监管机构正式敲定巴塞尔III终局规则，为华尔街大型银行释放约600亿美元资本，标志着2008年金融危机后最严资本约束的一次系统性松绑。 美联储、货币监理署和联邦存款保险公司于周四先后通过这一备受期待的方案。 美联储以4比3的投票结果予以批准，三家机构同步落地，规则将于2028年1月1日生效。与其他近期改革措施合并计算，美国最大银行的资本要求将下降4.1%。 这一结果为华尔街银行业历时数年的游说战画上阶段性句号。银行团体成功阻击了2023年那份会令资本要求上升19%的提案，如今基本拿到了它们想要的东西。释放的资本可用于股票回购、分红，也可用于放贷。 对市场而言，直接影响是大型银行的资本回报空",
+     "source": "华尔街见闻",
+     "zh": "美联储敲定巴塞尔协议最终规则，华尔街大行获600亿美元松绑，分红与放贷空间扩大"
     },
     {
      "title": "全球多行业网络安全警报频传，一文梳理本季度重大故障与数据泄露事件",
@@ -2306,54 +2386,6 @@ window.INDUSTRY_DATA = {
      "zh": "全球多行业网络安全警报频传，一文梳理本季度重大故障与数据泄露事件"
     },
     {
-     "title": "Global-E to acquire UK-based cross-border logistics provider Starlinks Global for £52.7M",
-     "link": "https://seekingalpha.com/news/4681409-global-e-to-acquire-uk-based-cross-border-logistics-provider-starlinks-global-for-527m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:41:30 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Global-E to acquire UK-based cross-border logistics provider Starlinks Global for £52.7M"
-    },
-    {
-     "title": "RH sheds 11% after hours as Q3 results miss estimates",
-     "link": "https://seekingalpha.com/news/4681406-rh-sheds-11-percent-after-hours-as-q3-results-miss-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:41:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "RH sheds 11% after hours as Q3 results miss estimates"
-    },
-    {
-     "title": "市场消息：五角大楼正考虑削减一项军人使用的学费补助项目",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952776694.html",
-     "pubDate": "Fri, 11 Dec 2026 05:41:25 +0800",
-     "summary": "市场消息：五角大楼正考虑削减一项军人使用的学费补助项目。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "市场消息：五角大楼正考虑削减一项军人使用的学费补助项目"
-    },
-    {
-     "title": "以色列政坛迎重大变局：埃森科特就任总理 内塔尼亚胡誓言反攻",
-     "link": "https://finance.eastmoney.com/news/1959,202612113952777125.html",
-     "pubDate": "Fri, 11 Dec 2026 05:41:05 +0800",
-     "summary": "财联社12月11日讯 综合 央视新闻等媒体报道，以色列议会10日以 58票赞成、50票反对、12票弃权或缺席 的投票结果通过了正直党领导人埃森科特提出的新政府组建方案。 这意味着以色列第38届政府正式成立，曾于2015年至2019年担任以色列国防军总参谋长的埃森科特成为该国第15任总理。 投票结束后，埃森科特及其来自不同政治派别的新内阁成员于周四晚间宣誓就职。这也标志着 累计执政约19年的内塔尼亚胡正式结束其第三段总理任期 。在他最近一个任期内，发生了2023年10月7日的哈马斯袭击事件，由此引发的多线战争一直持续到今天。 在议会举行新政府信任投票前，埃森科特发表演讲，承诺 开启以色列政治“修",
-     "source": "东方财富股票",
-     "zh": "以色列政坛迎重大变局：埃森科特就任总理 内塔尼亚胡誓言反攻"
-    },
-    {
-     "title": "FS Specialty Lending Fund to merge into FS Credit Opportunities in NAV-for-NAV deal",
-     "link": "https://seekingalpha.com/news/4681386-fs-specialty-lending-fund-to-merge-into-fs-credit-opportunities-in-nav-for-nav-merger?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:40:55 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FS Specialty Lending Fund to merge into FS Credit Opportunities in NAV-for-NAV deal"
-    },
-    {
-     "title": "Tech decline pushes Lam Research lower by 7%",
-     "link": "https://seekingalpha.com/news/4681403-tech-decline-pushes-lam-research-lower-by-7?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:39:41 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Tech decline pushes Lam Research lower by 7%"
-    },
-    {
      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
      "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
      "pubDate": "Thu, 10 Dec 2026 21:39:00 GMT",
@@ -2362,12 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so."
     },
     {
-     "title": "黄金ETF收跌4.13%，领跌美股大类资产类ETF",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952775920.html",
-     "pubDate": "Fri, 11 Dec 2026 05:38:55 +0800",
-     "summary": "周四（12月10日）， 黄金 ETF收跌4.13%，新兴市场ETF跌3.39%， 纳斯达克 100 ETF跌3.23%，道指ETF跌3.16%，罗素2000指数ETF跌3.05%，标普500 ETF跌2.93%，美国 房地产 ETF、 巴克莱 美国可转债ETF、欧元做多至多跌1.92%，日元做多、美国布伦特油价基金、 农产品 基金至多跌0.44%。大豆基金收涨0.25%，美国国债20+年ETF涨0.59%，做多美元指数涨1.17%，恐慌指数做多涨13.9%。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "黄金ETF收跌4.13%，领跌美股大类资产类ETF"
+     "title": "东方财富财经早餐 12月11日周五",
+     "link": "https://finance.eastmoney.com/news/1344,202612103952674688.html",
+     "pubDate": "Fri, 11 Dec 2026 05:31:05 +0800",
+     "summary": "每日精选 中央经济工作会议举行 ： 中央经济工作会议12月9日至10日在北京举行。会议认为，做好明年经济工作，要把握好几个重大问题。培育和激发内需潜力。我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势能。 要整体优化扩大内需政策，推动消费扩容提质，促进投资止跌回稳 。制定实施以高质量发展促进居民增收的政策措施。优化财政金融协同促内需政策。 此外会议指出，统筹发展和安全。要确保融资平台按时退出，优化完善相关金融支持政策。稳妥推进中小金融机构改革化险，统筹用好各类风险处置资源。 完善资本市场稳市机制，促进资本市场平稳健康发展 。防范重大自然灾害风险，做好超强厄尔尼诺应对，全面排查和及时清除基础设",
+     "source": "东方财富资讯",
+     "zh": "东方财富财经早餐 12月11日周五"
     },
     {
      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
@@ -2384,6 +2416,14 @@ window.INDUSTRY_DATA = {
      "summary": "Nvidia’s delayed 10-Q included a more expansive discussion of governance and regulatory risks, and analysts are split on how manageable these issues will be.",
      "source": "MarketWatch",
      "zh": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks."
+    },
+    {
+     "title": "12月11日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1344,202612113952754668.html",
+     "pubDate": "Fri, 11 Dec 2026 05:22:43 +0800",
+     "summary": "12月11日(星期五)，今日报刊头条主要内容精华如下： 上海证券报 中央经济工作会议五大看点权威解读 中央经济工作会议12月9日至10日在北京举行。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作。会议传递了哪些重要信息和政策信号？上海证券报记者连线专家进行权威解读。看点1 “AI美元”讨论升温 全球央行关注相关融资 近期，全球范围内关于“AI美元”的讨论升温。“AI美元时代”已至——德银已将这一判断写入报告标题。分析人士认为，这反映了美元资本循环路径的迁移：全球芯片贸易额大幅抬升，资金流向美国科技股与AI基础设施，而非传统意义上的美国国债。 穿越“L”形磨底期 光伏企业重",
+     "source": "东方财富资讯",
+     "zh": "12月11日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
     },
     {
      "title": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储",
@@ -2410,20 +2450,20 @@ window.INDUSTRY_DATA = {
      "zh": "Why the bull market is likely to survive the Fed’s latest interest-rate hike"
     },
     {
-     "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-     "pubDate": "Thu, 10 Dec 2026 21:15:52 GMT",
-     "summary": "Lawmakers on the House Intelligence Committee are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy.",
-     "source": "CNBC",
-     "zh": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales"
-    },
-    {
      "title": "Who’s who in Israel’s new government",
      "link": "https://www.ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1",
      "pubDate": "Thu, 10 Dec 2026 21:15:28 GMT",
      "summary": "Ex-military chief Gadi Eisenkot has managed to form a five-party coalition that spans the country’s political spectrum",
      "source": "Financial Times",
      "zh": "Who’s who in Israel’s new government"
+    },
+    {
+     "title": "全球市场：道指、纳指均跌超3% 费城半导体指数跌超4% 国际金银价格重挫",
+     "link": "https://stock.eastmoney.com/news/11784,202612113952771810.html",
+     "pubDate": "Fri, 11 Dec 2026 05:15:12 +0800",
+     "summary": "美股市场： 美股三大指数12月10日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌1586.58点，收于49148.59点，跌幅为3.13%； 标准普尔 500种股票指数下跌211.5点，收于7046.57点，跌幅为2.91%； 纳斯达克 综合 指数下跌729.04点，收于23334.34点，跌幅为3.03%。 科技股抛售加剧， 英伟达 跌5.46%，逼近年内低点；几乎回吐黄仁勋重返CEO职位以来的所有涨幅； 英特尔 跌7.42%，AMD跌6.94%， 高通 跌5.60%， 台积电 跌4.73%； 微软 跌3.56%， 谷歌-A 跌3.74%， 苹果 跌3.08%， 亚马逊 跌2.",
+     "source": "东方财富资讯",
+     "zh": "全球市场：道指、纳指均跌超3% 费城半导体指数跌超4% 国际金银价格重挫"
     },
     {
      "title": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
@@ -2456,46 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "美国11月CPI报告公布后，有“新美联储通讯社”之称的记者Nick Timiraos给出了一个明确判断：这份报告不会改变美联储对明年1月再次加息的判断。 Timiraos在美东时间10日周四发表的评论文章中指出，整体CPI回落主要由汽油价格下跌推动，剔除食品和能源后的通胀改善幅度有限；更重要的是，单月数据不足以扭转通胀走势，更难以动摇美联储前一天刚刚释放出的鹰派政策信号。 Timiraos认为，市场不应过度关注这份CPI报告带来的短期通胀缓和，而应重视美联储本周三公布的最新利率预测：18名官员中有17人预计明年还将加息两到三次，显示联储内部已经形成了相当广泛的进一步收紧货币政策共识。 汽油价格",
      "source": "华尔街见闻",
      "zh": "1月加息预期无碍！“新美联储通讯社”：11月CPI不会改变美联储转鹰共识"
-    },
-    {
-     "title": "美11月CPI降温主要靠能源跌价，华尔街仍警惕通胀顽固，1月加息概率升至八成",
-     "link": "https://wallstreetcn.com/articles/3787831",
-     "pubDate": "Fri, 11 Dec 2026 05:11:08 +0800",
-     "summary": "美国11月CPI通胀数据整体降温，但华尔街并未放松警惕。市场人士认为，单月数据不足以证明潜在通胀压力已经消退，美联储仍有必要保持抗通胀的警觉。 美国劳工统计局（BLS）于9日周四公布，11月整体CPI由10月的环比涨0.4%转为环比负增长、环比降0.1%，为6月以来首次环比下降，同比则涨3.7%；剔除食品和能源价格的核心CPI环比上涨0.2%、较10月涨幅0.3%放缓，为四个月来最小环比涨幅，同比则涨2.9%。 11月CPI与核心CPI的环比涨跌幅均符合市场预期。CPI报告显示，CPI环比增长转负主要得益于汽油价格大幅下跌。食品、住房等日常开支仍在上涨，酒店住宿和电话服务价格也出现明显跳涨。核",
-     "source": "华尔街见闻",
-     "zh": "美11月CPI降温主要靠能源跌价，华尔街仍警惕通胀顽固，1月加息概率升至八成"
-    },
-    {
-     "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
-     "link": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 21:08:24 GMT",
-     "summary": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu’s grip on power",
-     "source": "Financial Times",
-     "zh": "Gadi Eisenkot wins confidence vote to form new government in Israel"
-    },
-    {
-     "title": "Stocks slide and dollar surges after Fed signals further rate rises",
-     "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 21:07:25 GMT",
-     "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
-     "source": "Financial Times",
-     "zh": "Stocks slide and dollar surges after Fed signals further rate rises"
-    },
-    {
-     "title": "Michigan auto industry under pressure from China, Southern states",
-     "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-     "pubDate": "Thu, 10 Dec 2026 21:00:01 GMT",
-     "summary": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
-     "source": "CNBC",
-     "zh": "Michigan auto industry under pressure from China, Southern states"
-    },
-    {
-     "title": "全球基金经理普遍看涨2027年美股，转向行业多元化配置，AI泡沫是最大威胁",
-     "link": "https://wallstreetcn.com/articles/3787840",
-     "pubDate": "Fri, 11 Dec 2026 04:55:44 +0800",
-     "summary": "尽管人工智能投资热潮的可持续性、估值压力以及宏观经济不确定性正在加剧，全球基金经理对2027年股市前景依然保持乐观。 彭博对全球50位基金经理和策略师的调查显示，只有两人预计全球股市明年将收跌，多数受访者押注全球股市有望实现连续第五年上涨。 美国仍是投资者最看好的市场。企业盈利增长、科技行业领先地位以及近期市场回调带来的估值改善，被视为支撑美股继续上涨的主要因素。与此同时，新兴市场和日本股市也获得部分投资者青睐，欧洲市场则相对不受欢迎。 不过，AI热潮本身正在成为牛市最大的潜在威胁。随着市场从关注AI资本开支转向追问投资回报，投资者越来越担心，巨额基础设施投入能否真正转化为企业利润。 一旦AI",
-     "source": "华尔街见闻",
-     "zh": "全球基金经理普遍看涨2027年美股，转向行业多元化配置，AI泡沫是最大威胁"
     }
    ]
   },
@@ -2505,6 +2505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
+     "link": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210",
+     "pubDate": "Thu, 10 Dec 2026 16:55:00 -0500",
+     "summary": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
+     "source": "MIT News",
+     "zh": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards"
+    },
     {
      "title": "NASA may have just discovered an unknown structure at the edge of the solar system",
      "link": "https://www.livescience.com/space/astronomy/nasa-may-have-just-discovered-an-unknown-structure-at-the-edge-of-the-solar-system-and-its-protecting-us-from-deep-space",
@@ -2704,14 +2712,6 @@ window.INDUSTRY_DATA = {
      "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
      "source": "MIT News",
      "zh": "An AI sensor can tell from thin air when someone is taking an antidepressant"
-    },
-    {
-     "title": "How a soil microbe defends itself in a toxin-filled environment",
-     "link": "https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209",
-     "pubDate": "Wed, 09 Dec 2026 11:00:00 -0500",
-     "summary": "MIT researchers discovered a molecular pump that soil bacteria use to expel harmful compounds, offering a clue into how root microbiomes take shape.",
-     "source": "MIT News",
-     "zh": "How a soil microbe defends itself in a toxin-filled environment"
     },
     {
      "title": "Using apps to detect skin cancer? Proceed with caution",

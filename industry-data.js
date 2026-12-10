@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 06:32:14",
+ "generated_at": "2026/12/11 06:52:09",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,22 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Gebrüder Weiss increases warehouse throughput fivefold with automation",
+     "link": "https://roboticsandautomationnews.com/2026/12/10/gebruder-weiss-increases-warehouse-throughput-fivefold-with-automation/108454/",
+     "pubDate": "Thu, 10 Dec 2026 22:33:53 +0000",
+     "summary": "Logistics provider Gebrüder Weiss has consolidated Hilti’s logistics operations in Vorarlberg, Austria, at an automated facility that the company says achieves five times the throughput per square meter of conventional logistics facilities with the same staffing levels. The new Logistics Center Vora",
+     "source": "Robotics & Automation",
+     "zh": "Gebrüder Weiss increases warehouse throughput fivefold with automation"
+    },
+    {
+     "title": "Interview with Amazon Robotics engineer: ‘A robot is a physical system first’",
+     "link": "https://roboticsandautomationnews.com/2026/12/10/interview-with-amazon-robotics-engineer-a-robot-is-a-physical-system-first/108453/",
+     "pubDate": "Thu, 10 Dec 2026 22:31:51 +0000",
+     "summary": "As investment in physical AI accelerates, much of the discussion about the future of robotics centers on foundation models and the ability of machines to learn new tasks. But the hardware that translates those decisions into physical movement remains a fundamental engineering challenge. Santosh Yada",
+     "source": "Robotics & Automation",
+     "zh": "Interview with Amazon Robotics engineer: ‘A robot is a physical system first’"
+    },
+    {
      "title": "Robotic lung biopsy system achieves 97 percent diagnostic accuracy in comparative study",
      "link": "https://roboticsandautomationnews.com/2026/12/10/robotic-lung-biopsy-system-achieves-97-percent-diagnostic-accuracy-in-comparative-study/108450/",
      "pubDate": "Thu, 10 Dec 2026 22:16:04 +0000",
@@ -544,22 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "Canadian technology companies InDro Robotics and ENVO Drive Systems are developing a modular autonomous ground vehicle for applications ranging from emergency response and agriculture to industrial logistics. The companies will unveil their first robotic version of ENVO’s UPT electric vehicle platfo",
      "source": "Robotics & Automation",
      "zh": "InDro Robotics and ENVO to unveil modular robotic utility vehicle at CES 2027"
-    },
-    {
-     "title": "Beyond the memory shortage: How AI demand could reshape electronics design in 2027",
-     "link": "https://roboticsandautomationnews.com/2026/12/10/beyond-the-memory-shortage-how-ai-demand-could-reshape-electronics-design-in-2027/108433/",
-     "pubDate": "Thu, 10 Dec 2026 18:50:35 +0000",
-     "summary": "The rapid expansion of artificial intelligence infrastructure is creating an increasingly difficult environment for electronics manufacturers, with rising component costs and competition for semiconductor production capacity threatening to disrupt product development across a range of industries. Wh",
-     "source": "Robotics & Automation",
-     "zh": "Beyond the memory shortage: How AI demand could reshape electronics design in 2027"
-    },
-    {
-     "title": "Physical Turing puts robot dogs through intensive training ahead of construction site operations",
-     "link": "https://roboticsandautomationnews.com/2026/12/10/physical-turing-puts-robot-dogs-through-intensive-training-ahead-of-construction-site-operations/108066/",
-     "pubDate": "Thu, 10 Dec 2026 18:00:46 +0000",
-     "summary": "Physical Turing, a robotics company backed by startup accelerator Y Combinator, has launched a Construction Canine Testing Program at Industry City, a 35-acre technology and innovation campus in Brooklyn, New York. The program will prepare the company’s autonomous quadruped robots for operations on ",
-     "source": "Robotics & Automation",
-     "zh": "Physical Turing puts robot dogs through intensive training ahead of construction site operations"
     },
     {
      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
@@ -658,6 +658,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "US wind power jumped 9.4% – here’s what to expect in 2027",
+     "link": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/",
+     "pubDate": "Thu, 10 Dec 2026 22:42:52 +0000",
+     "summary": "US wind farms generated 9.4% more electricity in the first nine months of 2026 than they did a year earlier. And the US Energy Information Administration (EIA) expects the country to add nearly 10 gigawatts (GW) of wind capacity in 2027, bringing the total to 179 GW by year-end. That’s about 20 GW m",
+     "source": "Electrek",
+     "zh": "US wind power jumped 9.4% – here’s what to expect in 2027"
+    },
+    {
      "title": "BYD is overhauling the Dolphin with ‘cutting-edge’ technology",
      "link": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/",
      "pubDate": "Thu, 10 Dec 2026 22:02:18 +0000",
@@ -696,14 +704,6 @@ window.INDUSTRY_DATA = {
      "summary": "Leading our pack of today’s deals is the Heybike Christmas Sale with up to $858 savings on e-bikes, including the continuing exclusive deals led by the 100-mile Hybrid Longest-Range Commuter e-bike at a $1,199 low . We also spotted the Anker SoloCam E42 4K Solar Security Camera down at a $100 low , ",
      "source": "Electrek",
      "zh": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more"
-    },
-    {
-     "title": "BYD launches its controversial ‘Defender clone’ in the UK at a cheaper price",
-     "link": "https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk/",
-     "pubDate": "Thu, 10 Dec 2026 17:36:58 +0000",
-     "summary": "Although it’s banned from sale in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK, starting at about $62,000. more…",
-     "source": "Electrek",
-     "zh": "BYD launches its controversial ‘Defender clone’ in the UK at a cheaper price"
     },
     {
      "title": "Chinese Auto Giant Geely Picks E5 SUV for Canadian Debut",
@@ -857,6 +857,14 @@ window.INDUSTRY_DATA = {
    "accent": "#84cc16",
    "total": 9,
    "items": [
+    {
+     "title": "Rheem’s New Torin Central Heat Pump Water Heater",
+     "link": "https://cleantechnica.com/2026/12/10/rheems-new-torin-central-heat-pump-water-heater/",
+     "pubDate": "Thu, 10 Dec 2026 22:39:35 +0000",
+     "summary": "At AWHI, we love seeing new heat pump water heater (HPWH) products hit the market. Especially when those products make switching to a heat pump easier than ever. So, in this article, we’re highlighting the brand-new Rheem Torin. Look familiar? That’s because Rheem repurposed its existing cabinet des",
+     "source": "CleanTechnica",
+     "zh": "Rheem’s New Torin Central Heat Pump Water Heater"
+    },
     {
      "title": "Can Macron's Nuclear Push Keep France Ahead of China?",
      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Can-Macrons-Nuclear-Push-Keep-France-Ahead-of-China.html",
@@ -1088,14 +1096,6 @@ window.INDUSTRY_DATA = {
      "summary": "Developer AMEA Power has secured US$326 million in financing for two large-scale battery projects in Egypt, the North African country’s first.",
      "source": "Energy Storage News",
      "zh": "AMEA Power closes financing for Egypt’s first standalone battery storage projects"
-    },
-    {
-     "title": "East Coast states are searching for the way forward on offshore wind",
-     "link": "https://www.canarymedia.com/articles/offshore-wind/east-coast-states-forward-offshore-wind",
-     "pubDate": "Thu, 10 Dec 2026 03:30:00 -0500",
-     "summary": "At the tail end of 2016, America’s first commercial offshore wind farm started spinning near the Rhode Island coast. The five-turbine Block Island project was heralded as a symbol of a cleaner future for the East Coast power grid. That vision has become more complicated in the 10 years since Block I",
-     "source": "Canary Media",
-     "zh": "East Coast states are searching for the way forward on offshore wind"
     }
    ]
   },
@@ -1306,6 +1306,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
+     "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer",
+     "pubDate": "Thu, 10 Dec 2026 22:34:43 +0000",
+     "summary": "The sequel to the 1987 sci-fi spoof has \"Dune\", \"Avatar\", the \"Star Wars\" sequels, and more in its sights.",
+     "source": "Space.com",
+     "zh": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer"
+    },
+    {
      "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
      "link": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
      "pubDate": "Thu, 10 Dec 2026 22:00:00 +0000",
@@ -1346,30 +1354,6 @@ window.INDUSTRY_DATA = {
      "zh": "Is Canon’s mirrorless video camera a stellar choice for astrophotography?"
     },
     {
-     "title": "James Webb Space Telescope discovers some planets might flare like stars: 'We're seeing a lot of things that we've never seen before'",
-     "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-discovers-some-planets-might-flare-like-stars-were-seeing-a-lot-of-things-that-weve-never-seen-before",
-     "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
-     "summary": "Using the James Webb Space Telescope, astronomers have made the surprise discovery of young planets flaring like stars.",
-     "source": "Space.com",
-     "zh": "James Webb Space Telescope discovers some planets might flare like stars: 'We're seeing a lot of things that we've never seen before'"
-    },
-    {
-     "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-     "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-     "pubDate": "Thu, 10 Dec 2026 16:30:00 +0000",
-     "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective",
-     "source": "NASA",
-     "zh": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure"
-    },
-    {
-     "title": "Replica Spacesuit at Embassy of Italy",
-     "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-     "pubDate": "Thu, 10 Dec 2026 16:12:40 +0000",
-     "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event,",
-     "source": "NASA",
-     "zh": "Replica Spacesuit at Embassy of Italy"
-    },
-    {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
      "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
@@ -1386,36 +1370,12 @@ window.INDUSTRY_DATA = {
      "zh": "A new test for Space Force acquisition"
     },
     {
-     "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-     "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-     "pubDate": "Thu, 10 Dec 2026 14:40:16 +0000",
-     "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a ",
-     "source": "NASA",
-     "zh": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies"
-    },
-    {
      "title": "What Dueling NDAA Bills Mean for Space",
      "link": "https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/",
      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
      "summary": "The House and Senate each released text of the FY27 NDAA—providing an outlook on the future of the Space Force's big programs. The post What Dueling NDAA Bills Mean for Space appeared first on Payload .",
      "source": "Payload",
      "zh": "What Dueling NDAA Bills Mean for Space"
-    },
-    {
-     "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-     "pubDate": "Thu, 10 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 10 – Toward the Galactic Center Roman"
-    },
-    {
-     "title": "A Wet Turnaround for the Four Corners",
-     "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-     "pubDate": "Thu, 10 Dec 2026 05:01:00 +0000",
-     "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-     "source": "NASA",
-     "zh": "A Wet Turnaround for the Four Corners"
     },
     {
      "title": "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission",
@@ -1432,14 +1392,6 @@ window.INDUSTRY_DATA = {
      "summary": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
      "source": "Spaceflight Now",
      "zh": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office"
-    },
-    {
-     "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-     "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-     "pubDate": "Wed, 09 Dec 2026 23:16:19 +0000",
-     "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based",
-     "source": "NASA",
-     "zh": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life"
     },
     {
      "title": "Finding the gaps in space situational awareness",
@@ -1544,6 +1496,38 @@ window.INDUSTRY_DATA = {
      "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+    },
+    {
+     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
+     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
+    },
+    {
+     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
+     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
+    },
+    {
+     "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+     "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+     "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
+     "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
+    },
+    {
+     "title": "Ship 43 static fires as Booster 24 heads to Port",
+     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
+     "summary": "Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16… The post Ship 43 static fires as Booster 24 heads to Port appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ship 43 static fires as Booster 24 heads to Port"
     }
    ]
   },
@@ -1553,6 +1537,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+     "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+     "pubDate": "Thu, 10 Dec 2026 17:37:40 -0500",
+     "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+     "source": "BleepingComputer",
+     "zh": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks"
+    },
     {
      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
@@ -1682,14 +1674,6 @@ window.INDUSTRY_DATA = {
      "zh": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV"
     },
     {
-     "title": "Nestlé confirms cyberattack impacting customer, partner data",
-     "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-     "pubDate": "Thu, 10 Dec 2026 09:04:41 -0500",
-     "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-     "source": "BleepingComputer",
-     "zh": "Nestlé confirms cyberattack impacting customer, partner data"
-    },
-    {
      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
      "pubDate": "Thu, 10 Dec 2026 19:30:57 +0530",
@@ -1762,12 +1746,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "At a hearing, Trump&apos;s cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive)",
+     "link": "https://www.techmeme.com/261210/p51#a261210p51",
+     "pubDate": "Thu, 10 Dec 2026 17:40:02 -0500",
+     "summary": "Eric Geller / Cybersecurity Dive : At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more &nbsp; &mdash;&nbsp; Kirsten Davies endorsed a reporting requirement for rogue AI incidents but otherwise ",
+     "source": "Techmeme",
+     "zh": "At a hearing, Trump&apos;s cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive)"
+    },
+    {
+     "title": "网友为博流量编造“无人机打药坑害百姓”谣言，被公安机关依法行政处罚",
+     "link": "https://www.ithome.com/1/040/202.htm",
+     "pubDate": "Thu, 10 Dec 2026 22:37:08 GMT",
+     "summary": "IT之家 12 月 11 日消息，据央视新闻报道，近期有民众在网络上发布所谓“无人机打药坑害老百姓”的视频，相应视频中一侧是无人机的画面，另一侧是水面上漂着死鱼死虾的画面，引发部分网友关注讨论，造成了一定社会影响。 对此，合肥市肥东县公安局白龙派出所迅速开展核查工作，并联系了视频发布人王某某。 经查，视频中无人机的画面为王某某自己在小区拍到的画面，而水面上漂着死鱼死虾的画面，则是王某某在网上找的画面，两个画面之间没有必然联系。王某某在视频中加上“无人机撒农药”“坑害老百姓”等字幕标题，就是为了吸引他人点赞评论，获取流量。目前，王某某因虚构事实扰乱公共秩序，已被公安机关依法行政处罚。",
+     "source": "IT之家",
+     "zh": "网友为博流量编造“无人机打药坑害百姓”谣言，被公安机关依法行政处罚"
+    },
+    {
+     "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+     "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+     "pubDate": "Thu, 10 Dec 2026 22:31:22 +0000",
+     "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+     "source": "Ars Technica",
+     "zh": "NIH director says \"Havana syndrome\" research was manipulated, unethical"
+    },
+    {
      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
      "pubDate": "Thu, 10 Dec 2026 22:26:15 +0000",
      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
      "source": "TechCrunch",
      "zh": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman"
+    },
+    {
+     "title": "Netanyahu is ousted as prime minister of Israel",
+     "link": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc",
+     "pubDate": "Thu, 10 Dec 2026 22:11:26 +0000",
+     "summary": "Article URL: https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc Comments URL: https://news.ycombinator.com/item?id=50845418 Points: 20 # Comments: 7",
+     "source": "Hacker News",
+     "zh": "Netanyahu is ousted as prime minister of Israel"
     },
     {
      "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch)",
@@ -1869,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Visualizing Code Helps a Lot",
      "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
      "pubDate": "Thu, 10 Dec 2026 20:24:57 +0000",
-     "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 60 # Comments: 39",
+     "summary": "Article URL: https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot Comments URL: https://news.ycombinator.com/item?id=50843876 Points: 67 # Comments: 41",
      "source": "Hacker News",
      "zh": "Visualizing Code Helps a Lot"
     },
@@ -1877,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "GitLab Pushes a Prompt Injection to Every Instance",
      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
      "pubDate": "Thu, 10 Dec 2026 20:13:06 +0000",
-     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 238 # Comments: 119",
+     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 257 # Comments: 126",
      "source": "Hacker News",
      "zh": "GitLab Pushes a Prompt Injection to Every Instance"
     },
@@ -1885,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "MyTcl Is a Tcl/Tk IDE",
      "link": "https://wiki.tcl-lang.org/page/MyTcl+2",
      "pubDate": "Thu, 10 Dec 2026 20:06:35 +0000",
-     "summary": "Article URL: https://wiki.tcl-lang.org/page/MyTcl+2 Comments URL: https://news.ycombinator.com/item?id=50843623 Points: 56 # Comments: 10",
+     "summary": "Article URL: https://wiki.tcl-lang.org/page/MyTcl+2 Comments URL: https://news.ycombinator.com/item?id=50843623 Points: 60 # Comments: 14",
      "source": "Hacker News",
      "zh": "MyTcl Is a Tcl/Tk IDE"
     },
@@ -1893,17 +1909,9 @@ window.INDUSTRY_DATA = {
      "title": "German restaurant serves up the full grandma experience",
      "link": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
      "pubDate": "Thu, 10 Dec 2026 20:05:21 +0000",
-     "summary": "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9 Comments URL: https://news.ycombinator.com/item?id=50843600 Points: 49 # Comments: 18",
+     "summary": "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9 Comments URL: https://news.ycombinator.com/item?id=50843600 Points: 56 # Comments: 24",
      "source": "Hacker News",
      "zh": "German restaurant serves up the full grandma experience"
-    },
-    {
-     "title": "Attention (Really) Is All You Need",
-     "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
-     "pubDate": "Thu, 10 Dec 2026 20:01:47 +0000",
-     "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 155 # Comments: 65",
-     "source": "Hacker News",
-     "zh": "Attention (Really) Is All You Need"
     },
     {
      "title": "Is Nvidia Too Big to Fail?",
@@ -1912,14 +1920,6 @@ window.INDUSTRY_DATA = {
      "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.",
      "source": "WIRED",
      "zh": "Is Nvidia Too Big to Fail?"
-    },
-    {
-     "title": "Sources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed (Financial Times)",
-     "link": "https://www.techmeme.com/261210/p45#a261210p45",
-     "pubDate": "Thu, 10 Dec 2026 14:50:01 -0500",
-     "summary": "Financial Times : Sources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed &nbsp; &mdash;&nbsp; Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial u",
-     "source": "Techmeme",
-     "zh": "Sources: Nscale is holding talks on urgently raising capital, including the option of selling its flagship West Virginia site, as its $35B IPO is delayed (Financial Times)"
     },
     {
      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
@@ -1970,14 +1970,6 @@ window.INDUSTRY_DATA = {
      "zh": "蜘蛛纸牌从免费应用变成订阅应用"
     },
     {
-     "title": "The 2027 Rivian R2 more than lives up to the hype",
-     "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
-     "pubDate": "Thu, 10 Dec 2026 16:19:39 +0000",
-     "summary": "The electric midsize SUV goes right to the head of the pack.",
-     "source": "Ars Technica",
-     "zh": "The 2027 Rivian R2 more than lives up to the hype"
-    },
-    {
      "title": "混乱即阶梯：AI时代正是年轻人上位的好时候",
      "link": "https://www.huxiu.com/article/4912605.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 00:12:07 +0800",
@@ -1992,14 +1984,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 这两年，我发现身边的人，都有一种隐隐约约的焦虑。 明明每天都在看文章，听播客，刷各种科普视频，按理说，信息和知识接收得不少。可真要跟人聊点深入的话题，或者自己动笔写点东西时，脑子就像生了锈一样，转得特别慢。 有时候甚至更离谱，一个很熟悉的演员名字、一个平时常说的词，明明就在嘴边，怎么都想不起来。稍微长一点的文字，看两行就开始走神了。 很多人跟我聊起过这种感受，说到最后，常常会自嘲一句：“可能是年纪大了，脑子不够用了。” 我完全理解这种感觉，因为我自己，也经历过很长一段类似的时期。那段时间，我每天接收的信息量极大，但总",
      "source": "虎嗅",
      "zh": "分享一些能让大脑变聪明的小习惯"
-    },
-    {
-     "title": "时代的浪头打过来，你拿到的是什么牌",
-     "link": "https://www.huxiu.com/article/4912603.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 00:08:43 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：石破道 每一个时代的浪头打过来，所有玩家的牌都要重新发一次。 过去二十年，有哪些钱，你以为是凭本事挣的，其实是顺着大势挣的？ 这个问题比“下一个风口在哪里”更要紧。因为重新发牌，并不意味着大家回到同一条起跑线。房子还在，工厂还在，客户也还在，变的是同一份资产、同一套能力，在新环境里还能换回多少现金流。 放在今天的中国，我看到的是三股浪：AI在改变生产成本，房地产在改变资产负债表，人口变化在改变需求结构。 三股浪叠在一起，浪潮汹涌，其实问的是同一件事：利润还会流向原来的地方吗？ 第一股浪：AI把成本打下来，省下的钱归谁？ 过去，一个团队要扩张业务，往往得",
-     "source": "虎嗅",
-     "zh": "时代的浪头打过来，你拿到的是什么牌"
     }
    ]
   },
@@ -2258,6 +2242,94 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+     "pubDate": "Thu, 10 Dec 2026 22:47:37 GMT",
+     "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+     "source": "CNBC",
+     "zh": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing"
+    },
+    {
+     "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+     "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 22:45:00 GMT",
+     "summary": "The Moneyist shares his five rules for downsizing.",
+     "source": "MarketWatch",
+     "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
+    },
+    {
+     "title": "美国众议院支持一项限制美国总统特朗普对伊朗动武权力的决议",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952793330.html",
+     "pubDate": "Fri, 11 Dec 2026 06:41:26 +0800",
+     "summary": "美国众议院支持一项限制美国总统特朗普对伊朗动武权力的决议。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国众议院支持一项限制美国总统特朗普对伊朗动武权力的决议"
+    },
+    {
+     "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+     "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 22:41:00 GMT",
+     "summary": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+     "source": "MarketWatch",
+     "zh": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return"
+    },
+    {
+     "title": "游戏驿站(GME.N)盘后下跌13%，公司计划出售股票",
+     "link": "https://stock.eastmoney.com/news/1611,202612113952793280.html",
+     "pubDate": "Fri, 11 Dec 2026 06:39:18 +0800",
+     "summary": "游戏驿站 (GME.N)盘后下跌13%，公司计划出售股票。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "游戏驿站(GME.N)盘后下跌13%，公司计划出售股票"
+    },
+    {
+     "title": "扩内需促消费释放潜力",
+     "link": "http://www.eeo.com.cn/2026/1211/1121107.shtml",
+     "pubDate": "Fri, 11 Dec 2026 06:39:13 +0800",
+     "summary": "更多报道请扫二维码 “坚持内需主导，建设强大国内市场”是“十五五”开局之年经济工作重点任务之首。今年以来，内需拉动经济增...",
+     "source": "经济观察网",
+     "zh": "扩内需促消费释放潜力"
+    },
+    {
+     "title": "WSP Global names Shannon Miller as global chief growth officer",
+     "link": "https://seekingalpha.com/news/4681420-wsp-global-names-shannon-miller-as-global-chief-growth-officer?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 17:36:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "WSP Global names Shannon Miller as global chief growth officer"
+    },
+    {
+     "title": "又有机构取得资格 QDII业务格局多元化发展",
+     "link": "https://stock.eastmoney.com/news/11215,202612113952756248.html",
+     "pubDate": "Fri, 11 Dec 2026 06:34:01 +0800",
+     "summary": "近日，青岛证监局发布公告称， 核准国联证券资管作为合格境内机构投资者（QDII） ，从事境外证券投资管理业务。至此， 今年以来取得QDII业务资格的机构合计达到5家 。业内人士认为，随着QDII产品规模站上1万亿元，相关新品持续落地，跨境投资赛道竞争逐步深化，差异化布局、打造全球配置方案突围或成为行业发展新方向。 除了国联证券资管，今年以来取得QDII业务资格的机构还包括银河基金、路博迈基金、鑫元基金和 贝莱德 基金。多家基金公司在取得QDII业务资格后快速行动。以鑫元基金为例，公司已在8月拿到1亿美元的QDII投资额度。鑫元基金提前从外部引入王丽军担任全球资产投资部总经理，目前她管理公司旗下",
+     "source": "东方财富股票",
+     "zh": "又有机构取得资格 QDII业务格局多元化发展"
+    },
+    {
+     "title": "前11个月 纯电乘用车累计销量首超燃油车",
+     "link": "https://finance.eastmoney.com/news/11262,202612103952650027.html",
+     "pubDate": "Fri, 11 Dec 2026 06:33:44 +0800",
+     "summary": "12月10日，中汽协发布的最新数据显示，11月，中国品牌 乘用车 销量约217.6万辆，同比增长0.3%， 销量占比达80% ，较去年同期提升8.6个百分点，创 历史新高 。 纵观前11个月，有9个月中国品牌 乘用车 月度销量占比都超过了70%，其中有8个月超过75%。从今年前11个月累计销量来看，中国品牌 乘用车 累计销售1903万辆 ，同比增长0.3%， 销量占比超过75% ，达到75.1%，较去年同期提升5.5个百分点。 值得注意的是，中国品牌乘用车取得上述成绩，是在 整体乘用车市场出现下滑 的情况下完成的。数据显示，今年前11个月，我国乘用车销量为2534.1万辆， 同比下降7% 。其",
+     "source": "东方财富资讯",
+     "zh": "前11个月 纯电乘用车累计销量首超燃油车"
+    },
+    {
+     "title": "西贝累计超61%股权被出质；滴滴自动驾驶启用新品牌“沃芽”｜未来商业早参",
+     "link": "https://finance.eastmoney.com/news/11231,202612113952793116.html",
+     "pubDate": "Fri, 11 Dec 2026 06:30:14 +0800",
+     "summary": "｜2026年12月11日星期五｜ NO.1 千问办公发布 餐饮 版 12月10日，千问办公发布 餐饮 商家的AI（ 人工智能 ）生产力工具——千问办公 餐饮 版。产品围绕餐饮商家的日常工作场景重新设计，帮助商家利用Agent（智能体）管理跨平台、多门店生意。其原生打通淘宝闪购、客如云等餐饮门店常用的经营平台和SaaS（软件即服务）软件，商家一句话即可调数据、做分析、出方案。 点评： 继电商版之后，千问办公把行业化的下一步押在餐饮上。餐饮行业门店规模差异大、系统使用深度参差不齐，标准化工具能否适配从单店到连锁的不同经营复杂度，还有待验证。 NO.2 西贝累计超61%股权被出质 12月10日消息，",
+     "source": "东方财富股票",
+     "zh": "西贝累计超61%股权被出质；滴滴自动驾驶启用新品牌“沃芽”｜未来商业早参"
+    },
+    {
+     "title": "微软上线Xbox动态背景测试功能；《GT赛车7》大型版本更新，比亚迪仰望U9X入驻丨游戏早参",
+     "link": "https://finance.eastmoney.com/news/11219,202612113952793061.html",
+     "pubDate": "Fri, 11 Dec 2026 06:30:13 +0800",
+     "summary": "丨2026年12月11日星期五丨 NO.1 微软 上线Xbox动态背景测试功能 当地时间12月9日， 微软 面向Alpha Skip-Ahead、Alpha测试通道的Xbox Insider用户，开放“动态背景”（Dynamic Backgrounds）Win11应用内测。玩家可在PC端上传、编辑图片自制动态壁纸，成品存入U盘后导入Xbox Series X|S主机，主机个性化设置页新增“自定义”背景入口。 点评： 本次更新属于主机系统层面的轻度功能迭代，短期不直接带来硬件出货增量，对整体业绩拉动有限。其核心意义在于延续主机个性化、玩家社区运营逻辑，提升存量用户黏性与账号体系归属感。 NO.2",
+     "source": "东方财富股票",
+     "zh": "微软上线Xbox动态背景测试功能；《GT赛车7》大型版本更新，比亚迪仰望U9X入驻丨游戏早参"
+    },
+    {
      "title": "Nscale董事会考虑出售西弗吉尼亚旗舰数据中心，知情人士称出售是最后手段",
      "link": "https://wallstreetcn.com/articles/3787842",
      "pubDate": "Fri, 11 Dec 2026 06:27:24 +0800",
@@ -2266,12 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "Nscale董事会考虑出售西弗吉尼亚旗舰数据中心，知情人士称出售是最后手段"
     },
     {
-     "title": "Anthropic CEO点名黄仁勋、扎克伯格“不懂AI”：AI安全不是修Bug那么简单，网友质疑：自我高估？",
-     "link": "https://wallstreetcn.com/articles/3787843",
-     "pubDate": "Fri, 11 Dec 2026 06:27:16 +0800",
-     "summary": "Anthropic CEO Dario Amodei再度将AI安全问题推向舆论焦点。这一次，他将英伟达CEO黄仁勋和Meta CEO马克·扎克伯格列为例，称传统科技行业的领导者并不真正理解AI系统的复杂性，误以为AI出现安全问题时，只需要像修复普通软件Bug一样找到问题并加以解决。 在美媒哥伦比亚广播公司（CBS）旗下王牌新闻节目《60 Minutes》将于12月13日周日播出的专访预告中，Amodei强调，AI是一种性质不同的技术，其运行机制更加复杂、难以预测，安全防范必须得到认真对待。 这番言论迅速引发社交媒体争论。不少网友质疑，Amodei是否过于自信，甚至是在暗示，除了他自己，其他科技",
-     "source": "华尔街见闻",
-     "zh": "Anthropic CEO点名黄仁勋、扎克伯格“不懂AI”：AI安全不是修Bug那么简单，网友质疑：自我高估？"
+     "title": "美国众议院情报委员会主席克劳福德表示，对黄仁勋无法回答部分问题感到失望",
+     "link": "https://finance.eastmoney.com/news/1351,202612113952791023.html",
+     "pubDate": "Fri, 11 Dec 2026 06:26:57 +0800",
+     "summary": "美国众议院情报委员会主席克劳福德表示，对 英伟达 首席执行官黄仁勋无法回答部分问题感到失望。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "美国众议院情报委员会主席克劳福德表示，对黄仁勋无法回答部分问题感到失望"
     },
     {
      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
@@ -2290,6 +2362,14 @@ window.INDUSTRY_DATA = {
      "zh": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more"
     },
     {
+     "title": "明年金价怎么走？世界黄金协会最新预测",
+     "link": "https://finance.eastmoney.com/news/11253,202612103952716089.html",
+     "pubDate": "Fri, 11 Dec 2026 06:24:14 +0800",
+     "summary": "当地时间10日，世界 黄金 协会发布2027年全球 黄金 市场展望报告，显示2027年国际金价的上行潜力大于下行风险。 报告指出，截至11月底，国际金价年内下跌约16%。投资者情绪变化、美元走强及美国国债收益率上升是主要影响因素。但在央行购金等因素的推动下，国际金价表现出韧性。 △图片来源：世界 黄金 协会 展望2027年，利率、美元、地缘政治风险、央行购金是值得关注的四项因素，而黄金的表现将在很大程度上取决于全球宏观经济环境的演变。若全球经济走弱或金融市场出现明显回调，可能推动利率下行、美元走弱，进而支撑金价回升。 基于今年11月的平均水平，黄金价格2027年将迎来10%至20%上涨空间；若",
+     "source": "东方财富资讯",
+     "zh": "明年金价怎么走？世界黄金协会最新预测"
+    },
+    {
      "title": "AI融资链告急，美股三大指数重挫3%，英伟达跌超5%，美元创21个月新高，黄金大跌",
      "link": "https://wallstreetcn.com/articles/3787760",
      "pubDate": "Fri, 11 Dec 2026 06:23:12 +0800",
@@ -2306,20 +2386,28 @@ window.INDUSTRY_DATA = {
      "zh": "Metalero proposes $2M private placement"
     },
     {
-     "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-     "pubDate": "Thu, 10 Dec 2026 22:21:10 GMT",
-     "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-     "source": "CNBC",
-     "zh": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing"
-    },
-    {
      "title": "Peabody Energy appoints Bryan Quinn COO",
      "link": "https://seekingalpha.com/news/4681416-peabody-energy-appoints-bryan-quinn-coo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 17:16:19 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Peabody Energy appoints Bryan Quinn COO"
+    },
+    {
+     "title": "亚马逊高管勾勒AI硬件路线图：2027年起公司将陆续推出多款移动AI设备",
+     "link": "https://stock.eastmoney.com/news/11228,202612103952676327.html",
+     "pubDate": "Fri, 11 Dec 2026 06:16:17 +0800",
+     "summary": "亚马逊 要把旗下AI语音助手Alexa从家中带进用户的口袋。公司设备业务负责人近日透露， 亚马逊 将从2027年起陆续推出多款移动AI设备，并称厂商须为芯片长期供应紧张做好准备。 据媒体当地时间12月10日报道， 亚马逊 负责设备与Alexa业务的高级副总裁帕诺斯·帕奈在一档科技播客中表示，公司未来几年将陆续推出多种形态的移动AI设备，满足用户的不同需求。 Alexa从家中走进口袋 亚马逊AI语音助手Alexa此前主要搭载于 智能音箱 等家用设备。2025年推出的升级版Alexa+已在家庭场景中加入智能体和深度推理能力，帕奈认为，这些能力“现在需要延伸到口袋里”。 不过，与OpenAI旗下Do",
+     "source": "东方财富资讯",
+     "zh": "亚马逊高管勾勒AI硬件路线图：2027年起公司将陆续推出多款移动AI设备"
+    },
+    {
+     "title": "全球市场：道指、纳指均跌超3% 费城半导体指数跌逾4% 国际金银价格重挫",
+     "link": "https://stock.eastmoney.com/news/11784,202612113952771810.html",
+     "pubDate": "Fri, 11 Dec 2026 06:15:12 +0800",
+     "summary": "美股市场： 美股三大指数12月10日收盘全线下跌。截至收盘，道琼斯工业平均指数比前一交易日下跌1586.58点，收于49148.59点，跌幅为3.13%； 标准普尔 500种股票指数下跌211.5点，收于7046.57点，跌幅为2.91%； 纳斯达克 综合 指数下跌729.04点，收于23334.34点，跌幅为3.03%。 科技股抛售加剧， 英伟达 跌5.46%，逼近年内低点；几乎回吐黄仁勋重返CEO职位以来的所有涨幅； 英特尔 跌7.42%，AMD跌6.94%， 高通 跌5.60%， 台积电 跌4.73%； 微软 跌3.56%， 谷歌-A 跌3.74%， 苹果 跌3.08%， 亚马逊 跌2.",
+     "source": "东方财富资讯",
+     "zh": "全球市场：道指、纳指均跌超3% 费城半导体指数跌逾4% 国际金银价格重挫"
     },
     {
      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -2362,6 +2450,14 @@ window.INDUSTRY_DATA = {
      "zh": "Eisenkot’s next test: ‘repair’ Israel"
     },
     {
+     "title": "12月11日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+     "link": "https://finance.eastmoney.com/news/1344,202612113952754668.html",
+     "pubDate": "Fri, 11 Dec 2026 06:03:43 +0800",
+     "summary": "12月11日(星期五)，今日报刊头条主要内容精华如下： 上海证券报 中央经济工作会议五大看点权威解读 中央经济工作会议12月9日至10日在北京举行。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作。会议传递了哪些重要信息和政策信号？上海证券报记者连线专家进行权威解读。看点1 “AI美元”讨论升温 全球央行关注相关融资 近期，全球范围内关于“AI美元”的讨论升温。“AI美元时代”已至——德银已将这一判断写入报告标题。分析人士认为，这反映了美元资本循环路径的迁移：全球芯片贸易额大幅抬升，资金流向美国科技股与AI基础设施，而非传统意义上的美国国债。 穿越“L”形磨底期 光伏企业重",
+     "source": "东方财富资讯",
+     "zh": "12月11日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
+    },
+    {
      "title": "National Beverage GAAP EPS of $0.36 misses by $0.09, revenue of $310.88M beats by $3.81M",
      "link": "https://seekingalpha.com/news/4681417-national-beverage-gaap-eps-of-0_36-misses-by-0_09-revenue-of-310_88m-beats-by-3_81m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 17:03:32 -0500",
@@ -2370,132 +2466,20 @@ window.INDUSTRY_DATA = {
      "zh": "National Beverage GAAP EPS of $0.36 misses by $0.09, revenue of $310.88M beats by $3.81M"
     },
     {
-     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 22:01:00 GMT",
-     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-     "source": "MarketWatch",
-     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
-    },
-    {
-     "title": "China’s expanding space arsenal raises stakes for defense investors",
-     "link": "https://seekingalpha.com/news/4681415-china-s-expanding-space-arsenal-raises-stakes-for-defense-investors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 16:59:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "China’s expanding space arsenal raises stakes for defense investors"
-    },
-    {
-     "title": "调查：日本央行终端利率预期升至2%",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952780538.html",
-     "pubDate": "Fri, 11 Dec 2026 05:54:51 +0800",
-     "summary": "日本央行观察人士普遍预计，该行将在下周加息，并于明年3月再次加息。同时，经济学家上调了对本轮政策紧缩周期内利率峰值的预期。调查显示，54名受访经济学家中，除1人外，均预计日本央行将在12月18日加息25个基点。约四分之三的受访者预计，该行将在明年3月再次加息，只有1人预计日本央行会在明年1月连续加息。本轮加息周期的终端利率预期中值已升至2%，创下该调查三年前开始询问这一问题以来的最高水平。这一最新预测是日本央行行长植田和男于2024年3月启动货币政策正常化时市场预期水平的四倍。如果利率升至2%，日本基准借贷成本将达到1993年以来的最高水平，标志着日本央行数十年来超宽松货币政策的退出进程迈出重",
-     "source": "东方财富股票",
-     "zh": "调查：日本央行终端利率预期升至2%"
-    },
-    {
-     "title": "美国劳工部在对克罗格进行调查期间暂停其永久劳工证申请",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952778730.html",
-     "pubDate": "Fri, 11 Dec 2026 05:52:43 +0800",
-     "summary": "美国劳工部在对 克罗格 进行调查期间暂停其永久劳工证申请。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国劳工部在对克罗格进行调查期间暂停其永久劳工证申请"
-    },
-    {
-     "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
-     "link": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 21:51:37 GMT",
-     "summary": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu’s grip on power",
-     "source": "Financial Times",
-     "zh": "Gadi Eisenkot wins confidence vote to form new government in Israel"
-    },
-    {
-     "title": "黄仁勋在众议院情报委员会听证会后离开国会大厦",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952778571.html",
-     "pubDate": "Fri, 11 Dec 2026 05:51:33 +0800",
-     "summary": "黄仁勋在众议院情报委员会听证会后离开国会大厦。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "黄仁勋在众议院情报委员会听证会后离开国会大厦"
-    },
-    {
-     "title": "美国众议院Perry：英伟达CEO黄仁勋今天的听证会已经结束",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952778445.html",
-     "pubDate": "Fri, 11 Dec 2026 05:51:17 +0800",
-     "summary": "美国众议院Perry： 英伟达 CEO黄仁勋今天的听证会已经结束。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国众议院Perry：英伟达CEO黄仁勋今天的听证会已经结束"
-    },
-    {
-     "title": "据两位以色列高级官员透露，以色列驻华盛顿大使耶希尔·莱特预计将于今晚辞职；大使拒绝回应",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952780343.html",
-     "pubDate": "Fri, 11 Dec 2026 05:50:51 +0800",
-     "summary": "据Axios：据两位以色列高级官员透露，以色列驻华盛顿大使耶希尔·莱特预计将于今晚辞职；大使拒绝回应。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "据两位以色列高级官员透露，以色列驻华盛顿大使耶希尔·莱特预计将于今晚辞职；大使拒绝回应"
-    },
-    {
-     "title": "美国众议员克伦肖：黄仁勋此次给出的回答并不比以往听证会时更多",
-     "link": "https://finance.eastmoney.com/news/1351,202612113952780253.html",
-     "pubDate": "Fri, 11 Dec 2026 05:50:51 +0800",
-     "summary": "美国众议员克伦肖：黄仁勋此次给出的回答并不比以往听证会时更多。 （文章来源：金十数据快讯）",
-     "source": "东方财富股票",
-     "zh": "美国众议员克伦肖：黄仁勋此次给出的回答并不比以往听证会时更多"
-    },
-    {
-     "title": "美联储敲定巴塞尔协议最终规则，华尔街大行获600亿美元松绑，分红与放贷空间扩大",
-     "link": "https://wallstreetcn.com/articles/3787839",
-     "pubDate": "Fri, 11 Dec 2026 05:44:40 +0800",
-     "summary": "美国监管机构正式敲定巴塞尔III终局规则，为华尔街大型银行释放约600亿美元资本，标志着2008年金融危机后最严资本约束的一次系统性松绑。 美联储、货币监理署和联邦存款保险公司于周四先后通过这一备受期待的方案。 美联储以4比3的投票结果予以批准，三家机构同步落地，规则将于2028年1月1日生效。与其他近期改革措施合并计算，美国最大银行的资本要求将下降4.1%。 这一结果为华尔街银行业历时数年的游说战画上阶段性句号。银行团体成功阻击了2023年那份会令资本要求上升19%的提案，如今基本拿到了它们想要的东西。释放的资本可用于股票回购、分红，也可用于放贷。 对市场而言，直接影响是大型银行的资本回报空",
-     "source": "华尔街见闻",
-     "zh": "美联储敲定巴塞尔协议最终规则，华尔街大行获600亿美元松绑，分红与放贷空间扩大"
-    },
-    {
-     "title": "全球多行业网络安全警报频传，一文梳理本季度重大故障与数据泄露事件",
-     "link": "https://wallstreetcn.com/articles/3787838",
-     "pubDate": "Fri, 11 Dec 2026 05:41:51 +0800",
-     "summary": "人工智能驱动的新型网络攻击与密集的系统安全警报，正将全球金融、航空、零售及公共基础设施推向严峻的运营风险之中。 据彭博报道，今年第四季度，全球多国企业与政府机构接连遭遇黑客入侵与技术系统故障，从加密资产巨额被盗、银行暂停线上服务，到大型零售商与跨国公司紧急断网止损，网络威胁已直接冲击实体业务运作与资本市场进程。 其中，加密货币交易所币安遭窃63亿美元创下行业纪录，日本软件供应商WHI因数据泄露被迫推迟1050亿日元（约合6.55亿美元）的IPO，显示出安全事件对市场资金与交易的直接冲击。 面对配备开源及免费AI工具的黑客，越来越多机构选择以中断关键业务为代价抢先应对潜在威胁，传统IT系统升级滞",
-     "source": "华尔街见闻",
-     "zh": "全球多行业网络安全警报频传，一文梳理本季度重大故障与数据泄露事件"
-    },
-    {
-     "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-     "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 21:39:00 GMT",
-     "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
-     "source": "MarketWatch",
-     "zh": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so."
-    },
-    {
-     "title": "东方财富财经早餐 12月11日周五",
-     "link": "https://finance.eastmoney.com/news/1344,202612103952674688.html",
-     "pubDate": "Fri, 11 Dec 2026 05:31:05 +0800",
-     "summary": "每日精选 中央经济工作会议举行 ： 中央经济工作会议12月9日至10日在北京举行。会议认为，做好明年经济工作，要把握好几个重大问题。培育和激发内需潜力。我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势能。 要整体优化扩大内需政策，推动消费扩容提质，促进投资止跌回稳 。制定实施以高质量发展促进居民增收的政策措施。优化财政金融协同促内需政策。 此外会议指出，统筹发展和安全。要确保融资平台按时退出，优化完善相关金融支持政策。稳妥推进中小金融机构改革化险，统筹用好各类风险处置资源。 完善资本市场稳市机制，促进资本市场平稳健康发展 。防范重大自然灾害风险，做好超强厄尔尼诺应对，全面排查和及时清除基础设",
+     "title": "汽油价格大跌拉低美国11月整体CPI 核心通胀却持续升温 明年加息预期再起",
+     "link": "https://forex.eastmoney.com/news/11142,202612103952694246.html",
+     "pubDate": "Fri, 11 Dec 2026 06:02:06 +0800",
+     "summary": "美国11月通胀数据呈现出喜忧参半的局面。受汽油价格大幅回落影响，美国整体消费者价格指数(CPI)环比下降，但剔除食品和能源价格后的核心CPI仍保持增长，显示基础通胀压力尚未完全消退。 当地时间周四，美国劳工部公布的数据显示，美国11月CPI 环比下降0.1% ，扭转了10月环比上涨0.4%的走势，与市场预期一致。 同比涨幅则为3.7% ，同样符合经济学家预期。 能源价格是拉低整体通胀的主要因素。美国能源信息署(EIA)的数据显示，11月美国全国平均汽油价格下降约11%。与此同时，国际油价也在当月出现回落，为能源相关消费价格降温提供了支撑。 根据美国劳工统计局的数据，经季节性调整后，11月汽油价",
      "source": "东方财富资讯",
-     "zh": "东方财富财经早餐 12月11日周五"
+     "zh": "汽油价格大跌拉低美国11月整体CPI 核心通胀却持续升温 明年加息预期再起"
     },
     {
-     "title": "12月11日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-     "link": "https://finance.eastmoney.com/news/1344,202612113952754668.html",
-     "pubDate": "Fri, 11 Dec 2026 05:22:43 +0800",
-     "summary": "12月11日(星期五)，今日报刊头条主要内容精华如下： 上海证券报 中央经济工作会议五大看点权威解读 中央经济工作会议12月9日至10日在北京举行。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作。会议传递了哪些重要信息和政策信号？上海证券报记者连线专家进行权威解读。看点1 “AI美元”讨论升温 全球央行关注相关融资 近期，全球范围内关于“AI美元”的讨论升温。“AI美元时代”已至——德银已将这一判断写入报告标题。分析人士认为，这反映了美元资本循环路径的迁移：全球芯片贸易额大幅抬升，资金流向美国科技股与AI基础设施，而非传统意义上的美国国债。 穿越“L”形磨底期 光伏企业重",
-     "source": "东方财富资讯",
-     "zh": "12月11日国内四大证券报纸、重要财经媒体头版头条内容精华摘要"
-    },
-    {
-     "title": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储",
-     "link": "https://wallstreetcn.com/articles/3787832",
-     "pubDate": "Fri, 11 Dec 2026 05:22:08 +0800",
-     "summary": "美联储本周顶住白宫施压，12比0全票通过今年第二次加息。 特朗普随即将矛头转向其亲自提名的主席沃什，指责他不敢对抗其他政策委员以争取降息。这是特朗普对沃什最直接、最具体的一次公开批评。特朗普还将股市的下跌归咎于美联储。 特朗普周四对记者表示，沃什\"不愿意挑战委员会\"，尽管他补充称沃什是\"好人\"，\"我大概也料到他会这样做，但他不应该这样\"。 同日晚些时候，特朗普还在社交平台发文称： 美联储理事会刚刚令股市下跌1500点，市值蒸发2.3万亿美元。他们的利率政策简直离谱！ 如果降息，每下调一个基点就能节省6600亿美元，激活房地产市场，让国家开始赚取可观收入，并且立刻用这笔资金偿还债务。 他们仿佛巴",
+     "title": "Anthropic CEO点名黄仁勋、扎克伯格“不懂AI”：AI安全不是修Bug那么简单，网友质疑：自我高估？",
+     "link": "https://wallstreetcn.com/articles/3787843",
+     "pubDate": "Fri, 11 Dec 2026 05:54:30 +0800",
+     "summary": "Anthropic CEO Dario Amodei再度将AI安全问题推向舆论焦点。这一次，他将英伟达CEO黄仁勋和Meta CEO马克·扎克伯格列为例，称传统科技行业的领导者并不真正理解AI系统的复杂性，误以为AI出现安全问题时，只需要像修复普通软件Bug一样找到问题并加以解决。 在美媒哥伦比亚广播公司（CBS）旗下王牌新闻节目《60 Minutes》将于12月13日周日播出的专访预告中，Amodei强调，AI是一种性质不同的技术，其运行机制更加复杂、难以预测，安全防范必须得到认真对待。 这番言论迅速引发社交媒体争论。不少网友质疑，Amodei是否过于自信，甚至是在暗示，除了他自己，其他科技",
      "source": "华尔街见闻",
-     "zh": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储"
-    },
-    {
-     "title": "Who’s who in Eisenkot’s cabinet",
-     "link": "https://www.ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 21:15:28 GMT",
-     "summary": "The new prime minister has managed to form a five-party coalition that spans the country’s political spectrum",
-     "source": "Financial Times",
-     "zh": "Who’s who in Eisenkot’s cabinet"
+     "zh": "Anthropic CEO点名黄仁勋、扎克伯格“不懂AI”：AI安全不是修Bug那么简单，网友质疑：自我高估？"
     }
    ]
   },

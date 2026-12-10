@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/10 16:21:22",
+ "generated_at": "2026/12/10 16:29:54",
  "recent_days": 7,
  "industries": [
   {
@@ -9,14 +9,6 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
-    {
-     "title": "浪潮信息发布GW级集装箱AIDC方案：开放的MW级算力单元，分期建设GW级智算中心",
-     "link": "https://zhidx.com/p/619235.html",
-     "pubDate": "Thu, 10 Dec 2026 16:11:37 +0800",
-     "summary": "预制化集装箱式建设模式已成为全球算力行业的重要发展方向。集装箱式AIDC解决了单体智算中心快速落地的难题，但当建设规模迈向GW级，新的挑战随之而来：如何组织数百乃至上千个算力单元，在多年分期建设中实现规模化部署与持续扩容。由于各期电力条件、业务需求和技术配置存在差异，如何让新增单元快速部署、单元间兼容协同，并适应后续技术迭代，成为GW级智算中心建设需要攻克的核心课题。 对此， 浪潮信息发布GW级全预制化集装箱式AIDC方案 ，以3MW为最小独立交付标准算力单元，采用开放架构和统一接口，支持不同算力配置灵活部署，并将IT、供电、制冷系统进行一体化设计、工厂预制和协同验证。通过MW级标准单元的灵活",
-     "source": "智东西",
-     "zh": "浪潮信息发布GW级集装箱AIDC方案：开放的MW级算力单元，分期建设GW级智算中心"
-    },
     {
      "title": "网易LobsterAI，加入DeepSeek阵营了！",
      "link": "https://zhidx.com/p/619108.html",
@@ -47,7 +39,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 02:00:00 +0000",
      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
      "source": "TechCrunch AI",
-     "zh": "Carl Pei 表示，没有什么计划比人工智能可穿戴设备的挑战者更重要"
+     "zh": "Carl Pei 表示，没有什么比成为人工智能可穿戴设备领域的挑战者更重要的了"
     },
     {
      "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -95,7 +87,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 21:17:22 +0000",
      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
      "source": "TechCrunch AI",
-     "zh": "World Mechanics 斥资 3000 万美元启动，旨在深入研究为机器人提供动力的人工智能"
+     "zh": "World Mechanics 斥资 3000 万美元启动，深入探究为机器人提供动力的人工智能"
     },
     {
      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -248,6 +240,14 @@ window.INDUSTRY_DATA = {
      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
      "source": "OpenAI",
      "zh": "AI用了多少水和电？"
+    },
+    {
+     "title": "李飞飞的3D世界模型，要开源了",
+     "link": "https://zhidx.com/p/618739.html",
+     "pubDate": "Wed, 09 Dec 2026 13:49:12 +0800",
+     "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月9日消息，今天凌晨，“AI教母”李飞飞创办的空间智能公司World Labs宣布将于2027年初开放 世界模型Atlas的 代码和模型权重 ，并公布其 完整技术报告 。 Atlas是World Labs于今年9月发布的新一代世界模型，11月向用户开放，可执行世界生成、重建和模拟等任务。 它类似一款 “世界模拟器” ，能够理解现实世界的空间结构，并模拟其随时间而演变。例如，根据一张或多张图像生成图像和视频，实现像素级精准的摄像机控制，重建真实世界的三维场景，或仅根据文字描述，从零生成场景。 ▲Atlas根据单张图片生成不同视角的场景画面（图源",
+     "source": "智东西",
+     "zh": "李飞飞的3D世界模型，要开源了"
     }
    ]
   },
@@ -383,7 +383,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 14:59:26 +0000",
      "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
      "source": "EE Times",
-     "zh": "Alpha 和 Omega Semiconductor 的碳化硅 (SiC) MOSFET 和 GaN FET 适用于 AI PSU 应用"
+     "zh": "Alpha 和 Omega Semiconductor 的碳化硅 (SiC) MOSFET 和 GaN FET 用于 AI PSU 应用"
     },
     {
      "title": "Nanometer Precision at Production Speed",
@@ -400,22 +400,6 @@ window.INDUSTRY_DATA = {
      "summary": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference. The post Your AI Inference Architecture Is Probably Built for the Wrong Workload appeared first on EE Times .",
      "source": "EE Times",
      "zh": "您的人工智能推理架构可能是为错误的工作负载构建的"
-    },
-    {
-     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
-     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
-     "source": "Semiconductor Today",
-     "zh": "Modulight 成为三大半导体设备制造商之一的生产供应商"
-    },
-    {
-     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
-     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
-     "source": "Semiconductor Today",
-     "zh": "NIMS 和 NGK 报告 α 相氧化镓的电子迁移率创纪录"
     },
     {
      "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
@@ -482,20 +466,36 @@ window.INDUSTRY_DATA = {
      "zh": "从芯片到机架优化 AI 数据中心计算"
     },
     {
-     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
-     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
-     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
-     "source": "Semiconductor Today",
-     "zh": "Scintil 和 SemiNex 合作开发用于 DWDM 光计算互连的高功率集成激光器"
+     "title": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips",
+     "link": "https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/",
+     "pubDate": "Tue, 08 Dec 2026 19:00:00 +0000",
+     "summary": "The photonic compute startup claims technical advantages over earlier approaches. The post OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "OptiCore 更名为 Ceres，为光子计算芯片筹集 6500 万美元"
     },
     {
-     "title": "Beacon raises $20m to deliver chip-scale laser systems on silicon",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/beacon-081226.shtml",
-     "pubDate": "Tue, 8 Dec 2026 20:20:37 GMT",
-     "summary": "Beacon Photonics of Arlington, VA, USA (which is developing the manufacturing of high-performance lasers on silicon) has emerged from stealth with $20m in seed financing led by Playground Global with participation from DCVC. Led by former leaders from the US Defense Advanced Research Projects Agency",
-     "source": "Semiconductor Today",
-     "zh": "Beacon 筹集了 2000 万美元，用于提供芯片级硅激光系统"
+     "title": "PQShield Opens Early Access to PQInsight for Post-Quantum Migration",
+     "link": "https://semiwiki.com/security/pqshield/377187-pqshield-opens-early-access-to-pqinsight-for-post-quantum-migration/",
+     "pubDate": "Tue, 08 Dec 2026 18:00:43 +0000",
+     "summary": "PQShield has opened early access to PQInsight, an enterprise platform that assesses where organizations rely on vulnerable cryptography, how quickly they could replace it and which systems they should tackle first. The London-based company says the platform combines evidence from an organization’s o",
+     "source": "SemiWiki",
+     "zh": "PQShield 开放 PQInsight 早期访问以实现后量子迁移"
+    },
+    {
+     "title": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
+     "link": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
+     "pubDate": "Tue, 08 Dec 2026 14:00:47 +0000",
+     "summary": "Choosing the wrong approach to integrating chiplets in a package can unnecessarily drive up costs through overdesign, or put schedules at risk and add respin costs if margins fall out of specification. UCIe simplifies the physical chip-to-chip interconnect, but packaging architecture becomes increas",
+     "source": "SemiWiki",
+     "zh": "网络研讨会：有机中介层能否通过 32 GT/s UCIe？"
+    },
+    {
+     "title": "The Future of Transistor Wires Is the Topological Conductor",
+     "link": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+     "pubDate": "Fri, 04 Dec 2026 18:00:01 +0000",
+     "summary": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels",
+     "source": "IEEE Spectrum 半导体",
+     "zh": "晶体管线的未来是拓扑导体"
     }
    ]
   },
@@ -559,7 +559,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 11:30:48 +0000",
      "summary": "ABB Robotics and Meltio are expanding their partnership to help US manufacturers produce and repair metal parts on-site, using a US-assembled robot cell that combines industrial robotics with metal 3D printing. The companies say the Meltio Robot Cell can cut production time for many parts from three",
      "source": "Robotics & Automation",
-     "zh": "ABB Robotics 和 Meltio 将按需金属零件生产引入美国工厂"
+     "zh": "ABB Robotics 和 Meltio 为美国工厂带来按需金属零件生产"
     },
     {
      "title": "Logic wins $1 million defense logistics contract for warehouse robotics",
@@ -575,7 +575,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 10:52:31 +0000",
      "summary": "Flip-top lids are widely used on foodstuffs, personal care and domestic items. Good functioning of this type of lid includes a functional hinge, correct lid to body fit and non-marking demoulding. All the cavities of a multi-cavity mould must exhibit these properties. In-mould closing enables the mo",
      "source": "Robotics & Automation",
-     "zh": "模内封闭自动化如何提高翻盖生产"
+     "zh": "模内封口自动化如何提高翻盖生产"
     },
     {
      "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
@@ -727,7 +727,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 22:09:17 +0000",
      "summary": "The new Volkswagen ID. Cross toCargo is now available to order starting at about $26,000 (€23,995), a fully electric “minivan” based on its compact SUV. more…",
      "source": "Electrek",
-     "zh": "大众汽车将其紧凑型电动 SUV 改造成小型货车"
+     "zh": "大众汽车将其紧凑型电动 SUV 改造成小型小型货车"
     },
     {
      "title": "Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes",
@@ -839,7 +839,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Mon, 07 Dec 2026 14:09:15 +0000",
      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
      "source": "TechCrunch Transport",
-     "zh": "特斯拉和 SpaceX 因估值分歧取消合并"
+     "zh": "特斯拉与 SpaceX 因估值分歧取消合并"
     },
     {
      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
@@ -871,7 +871,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 07:45:00 +0000",
      "summary": "Germany's Bundestag is scheduled to vote on amendments to the 2027 Renewable Energy Sources Act and a separate grid-connection package on Dec. 10, following committee approval of the revised bills. The post German parliament set to vote on 2027 renewables law and grid package appeared first on pv ma",
      "source": "pv magazine",
-     "zh": "德国议会将对 2027 年可再生能源法和电网一揽子计划进行投票"
+     "zh": "德国议会将对2027年可再生能源法和电网一揽子计划进行投票"
     },
     {
      "title": "Shell Eyes Revival of Idled Louisiana Oil Refinery",
@@ -1327,7 +1327,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 03:02:41 +0000",
      "summary": "NASA selected Rocket Lab and Impulse Space to build spacecraft for its Geospace Dynamics Constellation (GDC). The post NASA Picks Rocket Lab, Impulse Space for Space Weather Mission appeared first on Payload .",
      "source": "Payload",
-     "zh": "NASA 选择脉冲空间火箭实验室执行太空天气任务"
+     "zh": "美国宇航局选择脉冲空间火箭实验室执行太空天气任务"
     },
     {
      "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
@@ -1762,6 +1762,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "门槛崩塌之后：AI游戏纷纷卡位产业链，产品却还是不好玩",
+     "link": "https://www.tmtpost.com/8235651.html",
+     "pubDate": "Thu, 10 Dec 2026 16:16:07 +0800",
+     "summary": "技术兴奋，布局狂奔，产品萎靡。",
+     "source": "钛媒体",
+     "zh": "门槛崩塌之后：AI游戏纷纷卡位产业链，产品却还是不好玩"
+    },
+    {
+     "title": "电商巨头争相入局，打酒铺是不是一门好生意？",
+     "link": "https://www.huxiu.com/article/4912463.html?f=rss",
+     "pubDate": "Thu, 10 Dec 2026 16:13:50 +0800",
+     "summary": "本文来自微信公众号： 亿邦动力 ，编辑：黄俊峰，作者：姜琪 去品牌化的酒生意有没有持续性？ 天气渐寒，本应迎来旺季的白酒行业提前入冬。10月底，上市酒企财报密集披露，交出近年“最差三季报”——19家白酒上市公司前三季度合计营收2678亿元，同比下降7.6%；归母净利润973亿元，缩水近一成。放到更长的时间线上看，2016到2026年，十年间国内白酒整体产量暴跌超七成，相当于三座茅台镇的全年产能直接蒸发。 高端白酒卖不动，但一种更古老、更轻盈的饮酒方式正在悄悄复活。散打酒铺，这个几乎被时代遗忘的业态，正以惊人的速度重新长满社区街巷。有数据统计，2025年，国内散酒市场规模已达800亿元，增速超1",
+     "source": "虎嗅",
+     "zh": "电商巨头争相入局，打酒铺是不是一门好生意？"
+    },
+    {
      "title": "美债已经越过拐点",
      "link": "https://www.huxiu.com/article/4912459.html?f=rss",
      "pubDate": "Thu, 10 Dec 2026 16:03:38 +0800",
@@ -1810,6 +1826,30 @@ window.INDUSTRY_DATA = {
      "zh": "AI、自动驾驶、具身智能 ，为什么都需要世界模型？"
     },
     {
+     "title": "为年射 20 次火箭铺路：韩国第二航天中心规划出炉，2034 年建成",
+     "link": "https://www.ithome.com/1/039/902.htm",
+     "pubDate": "Thu, 10 Dec 2026 07:58:43 GMT",
+     "summary": "IT之家 12 月 10 日消息，韩国宇宙航空厅（KASA）昨日（12 月 9 日）发布公告，在第六次国家宇宙委员会会议上， 审议通过了“第二航天中心建设规划”议案，作为韩国新的“太空运输枢纽”，计划 2034 年建成。 在发射目标方面，韩国宇宙航空厅预估到 2035 年国内公共卫星发射需求将达到 470 余颗。不过韩国国产火箭承担的公共卫星发射任务仅占一成左右，与航天发达国家差距明显。 随着韩国型低轨卫星通信网（K-LEO）等项目推进，发射需求还将继续增长。韩方因此在《扩大太空运输能力战略》提案中， 计划 到 2030 年代中期形成年发射 20 次的运载能力。 为缩小这一差距，韩方计划在“努",
+     "source": "IT之家",
+     "zh": "为年射 20 次火箭铺路：韩国第二航天中心规划出炉，2034 年建成"
+    },
+    {
+     "title": "北汽 L3 试点运营订单里程突破 20 万公里，163 天 0 违章、0 事故",
+     "link": "https://www.ithome.com/1/039/901.htm",
+     "pubDate": "Thu, 10 Dec 2026 07:57:06 GMT",
+     "summary": "IT之家 12 月 10 日消息，据“大北汽”公众号今日更新，北汽 L3 级自动驾驶上路通行试点运营累计订单里程突破 20 万公里（达 203,663 公里），累计服务订单 6,967 单。 IT之家注意到， 北汽称其自动驾驶系统在 163 天常态化自动驾驶运行中 ， 保持全程“0 违章、0 事故” 。在“主驾有人”的运营机制下，L3 自动驾驶能够实现更高水平的安全可控与运行可靠。",
+     "source": "IT之家",
+     "zh": "北汽 L3 试点运营订单里程突破 20 万公里，163 天 0 违章、0 事故"
+    },
+    {
+     "title": "SpaceX 亚利桑那 6GW 超算园区获土地用途许可：投资约 500 亿美元，2027 年动工",
+     "link": "https://www.ithome.com/1/039/900.htm",
+     "pubDate": "Thu, 10 Dec 2026 07:56:06 GMT",
+     "summary": "IT之家 12 月 10 日消息，当地时间 12 月 9 日，SpaceX 位于美国亚利桑那州科奇斯县的超算园区项目通过该县规划与分区委员会的特别用途许可审批，SpaceX 于 12 月 10 日在其官网确认了这一进展。 据官方公布信息，该项目位于 Apache 发电站附近、美国 191 号公路沿线，占地约 1351 英亩，计划分四期建设最多 9 栋计算楼宇。全部建成后，园区电力负荷最高可达 6GW ，并配套 24GWh 电池储能与由 SpaceX 出资的 36 亿美元 （IT之家注：现汇率约合 240.68 亿元人民币） 电网升级工程。 SpaceX 称，科奇斯县项目投资约 500 亿美元 ",
+     "source": "IT之家",
+     "zh": "SpaceX 亚利桑那 6GW 超算园区获土地用途许可：投资约 500 亿美元，2027 年动工"
+    },
+    {
      "title": "Anthropic总裁最新访谈：90%代码已由Claude编写，我们为何还在大量招工程师？",
      "link": "https://www.huxiu.com/article/4912453.html?f=rss",
      "pubDate": "Thu, 10 Dec 2026 15:51:15 +0800",
@@ -1850,22 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "今年 11 月“史上最暖”，全球单月平均气温首次较工业化前高出 2℃"
     },
     {
-     "title": "职能化、平台化、扁平化：字节、阿里、腾讯的三种AI变革路径",
-     "link": "https://www.huxiu.com/article/4912450.html?f=rss",
-     "pubDate": "Thu, 10 Dec 2026 15:37:04 +0800",
-     "summary": "本文来自微信公众号： 独立思考 ，作者：潘大叔 12月8日，字节跳动CEO梁汝波发布全员信宣布公司将以职能化（而不是BU制）为原则进行组织架构变革。设置“产品战略”部门，统筹信息平台的产品工作，并由CEO梁汝波亲自兼任Seed Model部门。 12月9日，阿里巴巴CEO吴泳铭发布全员信宣布在吴泳铭直接负责的ATH事业群新设企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队以及对应的企业软件产品。 11月11日，腾讯成立28周年的LinkTIme全员沟通会上，腾讯创始人马化腾讲话也显示腾讯在谋求打破过去的管理流程、加快组织变革。 中国互联网三大巨头不约而同的指向了组织变革。三家公司调整方",
-     "source": "虎嗅",
-     "zh": "职能化、平台化、扁平化：字节、阿里、腾讯的三种AI变革路径"
-    },
-    {
-     "title": "消息称小红书内测社交新产品 PhaseNow，主打成长陪伴、找搭子",
-     "link": "https://www.ithome.com/1/039/893.htm",
-     "pubDate": "Thu, 10 Dec 2026 07:35:14 GMT",
-     "summary": "IT之家 12 月 10 日消息，据《科创板日报》今天报道，小红书正在孵化一款成长陪伴产品“PhaseNow”。用户先设定自己的阶段目标，再通过打卡、动态和主动匹配，找到正在经历相同事情的人。 IT之家从原报道获悉，PhaseNow 是小红书社交团队围绕找搭子、一起打卡做的一项站内社交功能探索。 目前正通过小红书站内小程序相对轻量的方式 ， 测试用户需求和习惯 。",
-     "source": "IT之家",
-     "zh": "消息称小红书内测社交新产品 PhaseNow，主打成长陪伴、找搭子"
-    },
-    {
      "title": "Toba 超级火山部分区域有再次喷发潜力",
      "link": "https://www.solidot.org/story?sid=86131",
      "pubDate": "Thu, 10 Dec 2026 15:34:36 +0800",
@@ -1874,28 +1898,12 @@ window.INDUSTRY_DATA = {
      "zh": "Toba 超级火山部分区域有再次喷发潜力"
     },
     {
-     "title": "AI 攻击应接不暇，派拓网络 CEO 阿罗拉称企业密码系统将迎“千年虫”级大考",
-     "link": "https://www.ithome.com/1/039/892.htm",
-     "pubDate": "Thu, 10 Dec 2026 07:32:55 GMT",
-     "summary": "IT之家 12 月 10 日消息，派拓网络 CEO 尼凯什 · 阿罗拉呼吁企业协同 推进加密体系升级 ，以符合后量子加密标准。随着 AI 驱动的网络攻击不断增加，网络安全行业正面临日益增长的服务需求，各家公司都在努力跟上这一趋势。 当地时间 9 日，阿罗拉在 CNBC 节目中表示，密码技术升级将是一场 类似“千年虫”事件的大规模变革 ，并将这轮升级潮比作世纪之交人们因担心计算机系统崩溃而陷入的普遍恐慌。“需要投入大量精力，几乎涉及所有领域，包括你拥有的 每一件面向互联网的硬件设备和软件 。” IT之家注：2000 年的“千年虫”事件中，部分计算机程序只采用两位十进制数表示年份（如 98、99）",
-     "source": "IT之家",
-     "zh": "AI 攻击应接不暇，派拓网络 CEO 阿罗拉称企业密码系统将迎“千年虫”级大考"
-    },
-    {
      "title": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn&apos;t reliably remove them (Anthropic)",
      "link": "https://www.techmeme.com/261210/p8#a261210p8",
      "pubDate": "Thu, 10 Dec 2026 02:30:02 -0500",
      "summary": "Anthropic : Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them &nbsp; &mdash;&nbsp; Authors&nbsp; &mdash;&nbsp; Affiliations&nbsp; &mdash;&nbsp; Not published yet.&nbsp; &mdash;&nbsp; DOI &he",
      "source": "Techmeme",
      "zh": "Anthropic 发现 Claude 模型可以从预训练数据中学习一些不一致的行为，而标准的后训练并不能可靠地消除它们 (Anthropic)"
-    },
-    {
-     "title": "联想小新 14 元气版确认搭载 AMD 锐龙 5 216 处理器，12 月 16 日上线",
-     "link": "https://www.ithome.com/1/039/891.htm",
-     "pubDate": "Thu, 10 Dec 2026 07:26:03 GMT",
-     "summary": "IT之家 12 月 10 日消息，联想小新官方今日早些时候确认，将于 12 月 16 日上线的 小新 14 元气版笔记本电脑将搭载 AMD 锐龙 5 216 处理器 ，同时标配 512GB 存储。 这意味着小新 14 元气版的 对应全球型号即 IdeaPad Vibe 14AHP12 。该机型搭载 14\" 1920×1200 显示面板，屏占比达 90%；提供 2 个 DDR5-5600 SO-DIMM 内存插槽、2 个 M.2 2242 (PCIe Gen4 ×4) SSD 插槽。 可以确认的是，小新 14 元气版将提供 2 个 USB-A 5Gbps、2 个 USB-C 5Gbps、HDMI",
-     "source": "IT之家",
-     "zh": "联想小新 14 元气版确认搭载 AMD 锐龙 5 216 处理器，12 月 16 日上线"
     },
     {
      "title": "Nvidia&apos;s stock rally after Jensen Huang&apos;s reinstatement was driven by Trump&apos;s backing rather than Huang&apos;s return, as gains faded during congressional hearings (Robert Armstrong/Financial Times)",
@@ -1954,14 +1962,6 @@ window.INDUSTRY_DATA = {
      "zh": "字节的远虑，阿里的近忧"
     },
     {
-     "title": "阿里HappyWan，打到了字节的商业腹地",
-     "link": "https://www.tmtpost.com/8235590.html",
-     "pubDate": "Thu, 10 Dec 2026 14:47:17 +0800",
-     "summary": "阿里不必抢走抖音的用户，也不必复制字节的内容生态。HappyWan瞄准的，是每一条视频背后的生产成本与模型收入。",
-     "source": "钛媒体",
-     "zh": "阿里HappyWan，打到了字节的商业腹地"
-    },
-    {
      "title": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
      "link": "https://www.solidot.org/story?sid=86130",
      "pubDate": "Thu, 10 Dec 2026 14:29:36 +0800",
@@ -2009,6 +2009,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Gemini Notebook gets a big Gemini 4 upgrade for faster answers, fewer hallucinations",
+     "link": "https://www.androidauthority.com/gemini-notebook-gemini-4-upgrade-3744972/",
+     "pubDate": "Thu, 10 Dec 2026 08:17:04 +0000",
+     "summary": "It also gets a dedicated toggle to disable web search entirely.",
+     "source": "Android Authority",
+     "zh": "Gemini Notebook 获得 Gemini 4 重大升级，答案更快，幻觉更少"
+    },
     {
      "title": "ChatGPT Dots may soon make phone calls for you, and OpenAI is already testing it",
      "link": "https://www.androidauthority.com/chatgpt-calls-on-your-behal-3744968/",
@@ -2072,14 +2080,6 @@ window.INDUSTRY_DATA = {
      "summary": "Save preferences will be exclusive to mobile devices.",
      "source": "Android Authority",
      "zh": "Spotify 终于可以让你将歌曲直接保存到你喜欢的播放列表中"
-    },
-    {
-     "title": "Google is making Gemini easier to use one-handed on Android and iPhone",
-     "link": "https://www.androidauthority.com/gemini-side-panel-redesign-chat-button-3744892/",
-     "pubDate": "Thu, 10 Dec 2026 05:07:57 +0000",
-     "summary": "No more stretching your thumb just to start a new chat.",
-     "source": "Android Authority",
-     "zh": "谷歌正在让 Gemini 在 Android 和 iPhone 上更容易单手使用"
     },
     {
      "title": "Redmi Pad 3 renders leak showing a familiar design and new colors",
@@ -2258,6 +2258,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "ChipMOS November revenue up 28.6% Y/Y",
+     "link": "https://seekingalpha.com/news/4681071-chipmos-november-revenue-up-286-yy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 03:17:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "ChipMOS 11月营收同比增长28.6%"
+    },
+    {
+     "title": "US stocks set to fall as forecasts show more rate rises to come",
+     "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+     "pubDate": "Thu, 10 Dec 2026 08:15:33 GMT",
+     "summary": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections",
+     "source": "Financial Times",
+     "zh": "由于预测未来还会有更多加息，美国股市将下跌"
+    },
+    {
+     "title": "今晚CPI考验市场，美股期货走弱，纳指期货跌1.1%，美债上涨，黄金跌超1%",
+     "link": "https://wallstreetcn.com/articles/3787760",
+     "pubDate": "Thu, 10 Dec 2026 16:14:58 +0800",
+     "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 周四，美股期货走弱，纳斯达克100指数期货转跌1.1%；MSCI亚太股指早盘涨幅收窄至0.5%。美国国债延续涨势，10年期美债收益率下行1个基点至4.94%。沃什的言论令投资者相信，通胀有望在无需大幅进一步紧缩的情况下得到控制。 日经225指数收盘上涨0.8%，报59814.04点。日本东证指数收盘上涨0.6%，报3894.61点。韩国首尔综指收盘上涨1.7%，报5351.09点。风险资产整体承压：比特币跌2.9%至约48560美元，黄金跌1.3%至每盎司约3785美元。 投资者将于晚间获得更",
+     "source": "华尔街见闻",
+     "zh": "今晚CPI考验市场，美股期货走弱，纳指期货跌1.1%，美债上涨，黄金跌超1%"
+    },
+    {
      "title": "China's auto downturn persists despite record NEV sales",
      "link": "https://seekingalpha.com/news/4681069-chinas-auto-downturn-persists-despite-record-nev-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 03:09:39 -0500",
@@ -2280,6 +2304,54 @@ window.INDUSTRY_DATA = {
      "summary": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
      "source": "CNBC",
      "zh": "尼帕病毒在印度造成 5 人死亡，近 700 人被隔离——是什么让它如此致命？"
+    },
+    {
+     "title": "【调研快报】京源环保接待长添私募基金等17家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612103952294525.html",
+     "pubDate": "Thu, 10 Dec 2026 15:55:00 +0800",
+     "summary": "京源环保 12月10日公告称， 12月9日 接待长添私募基金 等17家机构 调研。 接待人员包括公司董事、副总经理 季献华,公司董事、副总经理、董事会秘书 苏海娟,南通京源 云计算 科技有限公司业务负责人 秦宝亮,公司证券事务代表 张学进。 公司就以下问题进行了回复： 一、展厅参观 二、公司介绍 三、投资者互动交流 1、公司算力业务目前的布局和经营情况如何? 算力业务是公司新增的重要非主营业务。为开展算力业务,分别成立了南通京源 云计算 科技有限公司、江苏源捷科技有限公司。京源 云计算 主要负责云计算服务,包括通过“自采服务器+云平台交付”模式为客户提供算力,并且... 点击查看PDF原文 免",
+     "source": "东方财富股票",
+     "zh": "【调研快报】京源环保接待长添私募基金等17家机构调研"
+    },
+    {
+     "title": "拓日新能：截至11月30日最新股东户数12.69万户，较上期减少0.79%",
+     "link": "https://stock.eastmoney.com/news/11111,202612103952294060.html",
+     "pubDate": "Thu, 10 Dec 2026 15:54:09 +0800",
+     "summary": "拓日新能 最新披露数据显示，截至11月30日公司股东户数为12.69万户，较上期(2026年11月20日) 减少1005户，降幅为0.79% 。户均持有流通股数量 为1.09万股， 与上期基本持平， 户均持股金额 由上期的3.15万元增加至3.41万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
+     "source": "东方财富股票",
+     "zh": "拓日新能：截至11月30日最新股东户数12.69万户，较上期减少0.79%"
+    },
+    {
+     "title": "万憬能源：截至11月30日最新股东户数1.68万户，较上期减少1.10%",
+     "link": "https://stock.eastmoney.com/news/11111,202612103952293943.html",
+     "pubDate": "Thu, 10 Dec 2026 15:54:09 +0800",
+     "summary": "万憬能源 最新披露数据显示，截至11月30日公司股东户数为1.68万户，较上期(2026年11月20日) 减少187户，降幅为1.10% 。户均持有流通股数量 由上期的2.41万股上升至2.43万股， 户均持股金额 由上期的11.07万元增加至11.39万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "万憬能源：截至11月30日最新股东户数1.68万户，较上期减少1.10%"
+    },
+    {
+     "title": "盛帮股份：截至11月30日最新股东户数6658户，较上期减少0.78%",
+     "link": "https://stock.eastmoney.com/news/11111,202612103952293020.html",
+     "pubDate": "Thu, 10 Dec 2026 15:53:56 +0800",
+     "summary": "盛帮股份 最新披露数据显示，截至11月30日公司股东户数为6658户，较上期(2026年11月20日) 减少52户，降幅为0.78% 。户均持有流通股数量 由上期的5803股上升至5848股， 户均持股金额 由上期的13.94万元增加至15.12万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的",
+     "source": "东方财富股票",
+     "zh": "盛帮股份：截至11月30日最新股东户数6658户，较上期减少0.78%"
+    },
+    {
+     "title": "科远智慧：截至11月30日最新股东户数2.55万户，较上期减少0.45%",
+     "link": "https://stock.eastmoney.com/news/11111,202612103952291185.html",
+     "pubDate": "Thu, 10 Dec 2026 15:52:57 +0800",
+     "summary": "科远智慧 最新披露数据显示，截至11月30日公司股东户数为2.55万户，较上期(2026年11月20日) 减少116户，降幅为0.45% 。户均持有流通股数量 由上期的5541股上升至5567股， 户均持股金额 由上期的11.63万元增加至13.56万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
+     "source": "东方财富股票",
+     "zh": "科远智慧：截至11月30日最新股东户数2.55万户，较上期减少0.45%"
+    },
+    {
+     "title": "【调研快报】沃尔德接待中信建投等17家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612103952291058.html",
+     "pubDate": "Thu, 10 Dec 2026 15:52:57 +0800",
+     "summary": "沃尔德 12月10日公告称， 12月8日至12月9日 接待 中信建投 等17家机构 调研。 接待人员包括副总经理、董事会秘书 陈焕超。 公司就以下问题进行了回复： 风险提示 : 本次交流涉及的行业预测、公司发展战略和经营计划、新产品研发及产业化安排、客户验证及订单预期等内容均为前瞻性陈述,不构成公司或公司管理层对投资者的业绩承诺或投资建议。相关事项受宏观环境、行业周期、技术迭代、市场需求、客户认证及竞争格局等多重因素影响,存在不确定性,敬请广大投资者理性决策,... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更",
+     "source": "东方财富股票",
+     "zh": "【调研快报】沃尔德接待中信建投等17家机构调研"
     },
     {
      "title": "供给向好 11月份电商物流指数稳中有升",
@@ -2354,22 +2426,6 @@ window.INDUSTRY_DATA = {
      "zh": "德国11月通胀率降至2.6%，为6月以来最低"
     },
     {
-     "title": "今晚CPI考验市场，美股期货走弱，纳指期货跌1.1%，美债上涨，黄金跌超1%",
-     "link": "https://wallstreetcn.com/articles/3787760",
-     "pubDate": "Thu, 10 Dec 2026 15:04:54 +0800",
-     "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 周四，美股期货走弱，纳斯达克100指数期货转跌1.1%；MSCI亚太股指早盘涨幅收窄至0.5%。美国国债延续涨势，10年期美债收益率下行1个基点至4.94%。沃什的言论令投资者相信，通胀有望在无需大幅进一步紧缩的情况下得到控制。 日经225指数收盘上涨0.8%，报59814.04点。日本东证指数收盘上涨0.6%，报3894.61点。韩国首尔综指收盘上涨1.7%，报5351.09点。风险资产整体承压：比特币跌2.9%至约48560美元，黄金跌1.3%至每盎司约3785美元。 投资者将于晚间获得更",
-     "source": "华尔街见闻",
-     "zh": "今晚CPI考验市场，美股期货走弱，纳指期货跌1.1%，美债上涨，黄金跌超1%"
-    },
-    {
-     "title": "Neoclouds slide as Nvidia flags risks to partners in 10-Q filing",
-     "link": "https://seekingalpha.com/news/4681055-neoclouds-slide-as-nvidia-flags-risks-to-partners-in-10-q-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 02:03:52 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "随着 Nvidia 在 10 季度文件中向合作伙伴指出风险，Neoclouds 下滑"
-    },
-    {
      "title": "超七成浮亏 浮动费率基金业绩迎考",
      "link": "http://www.eeo.com.cn/2026/1210/1120441.shtml",
      "pubDate": "Thu, 10 Dec 2026 15:02:00 +0800",
@@ -2418,14 +2474,6 @@ window.INDUSTRY_DATA = {
      "zh": "2027见闻历，财经人的桌面必备“神历”"
     },
     {
-     "title": "US stocks set to fall as forecasts show more rate rises to come",
-     "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 05:29:00 GMT",
-     "summary": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections",
-     "source": "Financial Times",
-     "zh": "由于预测未来还会有更多加息，美国股市将下跌"
-    },
-    {
      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
      "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
      "pubDate": "Thu, 10 Dec 2026 05:27:47 GMT",
@@ -2448,54 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "What really happened in Kurdistan when Israel and the US launched their assault on the Islamic Republic?",
      "source": "Financial Times",
      "zh": "推翻伊朗政权的计划是如何失败的"
-    },
-    {
-     "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
-     "link": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 05:00:12 GMT",
-     "summary": "Nvidia’s share price fall shows how easy it is to pierce the image of the indispensable CEO",
-     "source": "Financial Times",
-     "zh": "黄仁勋还没有大到不能倒的地步。人工智能贸易也不是"
-    },
-    {
-     "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-     "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
-     "pubDate": "Thu, 10 Dec 2026 03:25:23 GMT",
-     "summary": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
-     "source": "CNBC",
-     "zh": "特朗普称美国不能撤军，因为伊朗不能拥有核武器"
-    },
-    {
-     "title": "Japan grapples with ‘omni-flation’ after decades of cheap living",
-     "link": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 02:28:17 GMT",
-     "summary": "The deflationary era is over and costs are rising everywhere",
-     "source": "Financial Times",
-     "zh": "日本在几十年的廉价生活后努力应对“全面通胀”"
-    },
-    {
-     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 02:00:00 GMT",
-     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-     "source": "MarketWatch",
-     "zh": "我今年 55 岁，继承了 850,000 美元的 IRA，并以 5.5% 的利率欠下 300,000 美元的房屋贷款。我应该还清抵押贷款吗？"
-    },
-    {
-     "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-     "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 01:45:00 GMT",
-     "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
-     "source": "MarketWatch",
-     "zh": "我今年 68 岁，退休了，每年靠 98,000 美元生活。 400,000 美元的一次性和解会毁掉我的税金吗？"
-    },
-    {
-     "title": "Nscale halts construction of $45bn Anthropic data centre",
-     "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
-     "pubDate": "Thu, 10 Dec 2026 01:44:48 GMT",
-     "summary": "Pause comes as UK start-up races to secure financing for flagship project",
-     "source": "Financial Times",
-     "zh": "Nscale 停止建造 450 亿美元的 Anthropic 数据中心"
     }
    ]
   },
@@ -2711,7 +2711,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 08 Dec 2026 16:52:35 +0000",
      "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
      "source": "Ars Technica Science",
-     "zh": "多巴超级火山有喷发燃料，但规模不如过去"
+     "zh": "多巴超级火山有喷发燃料，但不像过去那么大"
     },
     {
      "title": "You’re never home alone thanks to these common critters",

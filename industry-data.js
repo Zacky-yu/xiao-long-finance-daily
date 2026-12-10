@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/10 16:36:41",
+ "generated_at": "2026/12/10 16:49:53",
  "recent_days": 7,
  "industries": [
   {
@@ -24,6 +24,14 @@ window.INDUSTRY_DATA = {
      "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTech",
      "source": "MarkTechPost",
      "zh": "MiniMax 开源 MFlashKV，一种 HBM 速度的 SSD KV 缓存引擎"
+    },
+    {
+     "title": "罗福莉再曝重大进展！剧透小米MiMo-V3",
+     "link": "https://zhidx.com/p/619074.html",
+     "pubDate": "Thu, 10 Dec 2026 11:24:04 +0800",
+     "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月10日报道，昨晚，小米MiMo大模型负责人罗福莉公布了MiMo-V3发布前的又一项基础研究成果——循环语言模型架构 MiMiMo ，并将循环语言模型的受控实验规模 首次 从 数百亿参数 扩展至 7000亿参数 。 ▲罗福莉公布MiMiMo研究成果（图源：X） MiMiMo在此前公布的HySparse2架构基础上，将 前半部分的22个 网络层循环计算两次，通过共享专家权重，仅 增加0.74% 的参数量，就将模型的实际计算深度 从47层增至69层 。 两轮计算 仅共享占参数量大头的 专家网络，其余模块各自保留独立参数，既增加了实际计算深度，也保",
+     "source": "智东西",
+     "zh": "罗福莉再曝重大进展！剧透小米MiMo-V3"
     },
     {
      "title": "1.5亿！智谱拿下Token工厂大单",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
      "source": "OpenAI",
      "zh": "AI用了多少水和电？"
-    },
-    {
-     "title": "李飞飞的3D世界模型，要开源了",
-     "link": "https://zhidx.com/p/618739.html",
-     "pubDate": "Wed, 09 Dec 2026 13:49:12 +0800",
-     "summary": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月9日消息，今天凌晨，“AI教母”李飞飞创办的空间智能公司World Labs宣布将于2027年初开放 世界模型Atlas的 代码和模型权重 ，并公布其 完整技术报告 。 Atlas是World Labs于今年9月发布的新一代世界模型，11月向用户开放，可执行世界生成、重建和模拟等任务。 它类似一款 “世界模拟器” ，能够理解现实世界的空间结构，并模拟其随时间而演变。例如，根据一张或多张图像生成图像和视频，实现像素级精准的摄像机控制，重建真实世界的三维场景，或仅根据文字描述，从零生成场景。 ▲Atlas根据单张图片生成不同视角的场景画面（图源",
-     "source": "智东西",
-     "zh": "李飞飞的3D世界模型，要开源了"
     }
    ]
   },
@@ -402,6 +402,14 @@ window.INDUSTRY_DATA = {
      "zh": "SIA要求美国国会延长AMIC"
     },
     {
+     "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+     "link": "https://newsletter.semianalysis.com/p/vlsi2026",
+     "pubDate": "Thu, 10 Dec 2026 02:40:53 GMT",
+     "summary": "VLSI 2026 Roundup",
+     "source": "SemiAnalysis",
+     "zh": "TSMC A16 与 Intel 18A-P 和 Samsung SF2P、高数值孔径 EUV 拼接、CFET、1000L NAND、3D 和 Z 角 DRAM 等"
+    },
+    {
      "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
      "link": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
      "pubDate": "Wed, 09 Dec 2026 22:00:00 +0000",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
      "source": "Semiconductor Today",
      "zh": "Scintil 和 SemiNex 合作开发用于 DWDM 光计算互连的高功率集成激光器"
-    },
-    {
-     "title": "Beacon raises $20m to deliver chip-scale laser systems on silicon",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/beacon-081226.shtml",
-     "pubDate": "Tue, 8 Dec 2026 20:20:37 GMT",
-     "summary": "Beacon Photonics of Arlington, VA, USA (which is developing the manufacturing of high-performance lasers on silicon) has emerged from stealth with $20m in seed financing led by Playground Global with participation from DCVC. Led by former leaders from the US Defense Advanced Research Projects Agency",
-     "source": "Semiconductor Today",
-     "zh": "Beacon 筹集了 2000 万美元，用于提供芯片级硅激光系统"
     }
    ]
   },
@@ -882,6 +882,22 @@ window.INDUSTRY_DATA = {
      "zh": "中国面临有记录以来最严重的石油需求下滑"
     },
     {
+     "title": "East Coast states are searching for the way forward on offshore wind",
+     "link": "https://www.canarymedia.com/articles/offshore-wind/east-coast-states-forward-offshore-wind",
+     "pubDate": "Thu, 10 Dec 2026 03:30:00 -0500",
+     "summary": "At the tail end of 2016, America’s first commercial offshore wind farm started spinning near the Rhode Island coast. The five-turbine Block Island project was heralded as a symbol of a cleaner future for the East Coast power grid. That vision has become more complicated in the 10 years since Block I",
+     "source": "Canary Media",
+     "zh": "东海岸各州正在寻找海上风电的前进方向"
+    },
+    {
+     "title": "Connectivity: The hidden ingredient in energy storage success",
+     "link": "https://www.canarymedia.com/articles/sponsored/connectivity-the-hidden-ingredient-in-energy-storage-success",
+     "pubDate": "Thu, 10 Dec 2026 03:30:00 -0500",
+     "summary": "Andy Bowman heard plenty of skepticism when he founded Jupiter Power as a stand-alone utility-scale grid storage developer in 2017. At the time, he said, the conventional wisdom was that storage made sense only when co-located with solar. That way, it could access a 30 percent federal tax credit. Pe",
+     "source": "Canary Media",
+     "zh": "连接性：储能成功的隐藏因素"
+    },
+    {
      "title": "Australian researchers report bismuth semiconductor materials  breakthrough",
      "link": "https://www.pv-magazine.com/2026/12/10/rmit-researchers-report-bismuth-semiconductor-materials-breakthrough/",
      "pubDate": "Thu, 10 Dec 2026 08:17:55 +0000",
@@ -1080,22 +1096,6 @@ window.INDUSTRY_DATA = {
      "summary": "Energy-Storage.news Premium catches up with Tom Cornell, CEO of Energy Storage at solar and battery energy storage system (BESS) solutions provider NextPower, at RE+ 2026, in Las Vegas, Nevada, US.",
      "source": "Energy Storage News",
      "zh": "NextPower Energy Storage 目标增长 20-30%，独立部门在收购后获得关注"
-    },
-    {
-     "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
-     "link": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/",
-     "pubDate": "Wed, 09 Dec 2026 09:57:14 -0500",
-     "summary": "The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
-     "source": "Utility Dive",
-     "zh": "NextEra、Dominion 与南卡罗来纳州利益相关者就 66.8B 美元合并达成协议"
-    },
-    {
-     "title": "Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project",
-     "link": "https://www.energy-storage.news/italy-based-bess-operator-plt-energia-reaches-financial-close-on-480mwh-texas-project/",
-     "pubDate": "Wed, 09 Dec 2026 14:55:54 +0000",
-     "summary": "Italian independent energy storage operator PLT energia has announced financial close of a 240MW/480MWh energy storage project in Fisher County, Texas, US.",
-     "source": "Energy Storage News",
-     "zh": "意大利 BESS 运营商 PLT energia 德克萨斯州 480MWh 项目完成财务交割"
     }
    ]
   },
@@ -1245,7 +1245,7 @@ window.INDUSTRY_DATA = {
      "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
      "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
      "pubDate": "Wed, 09 Dec 2026 11:24:00 -0500",
-     "summary": "The company is trimming about a fifth of its clinical research, won&rsquo;t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
+     "summary": "The company is trimming about a fifth of its clinical research, won&rsquo;t pursue new investments in common brain diseases or cancer and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
      "source": "BioPharma Dive",
      "zh": "赛诺菲通过“研发重置”削减药品管道"
     },
@@ -1474,14 +1474,6 @@ window.INDUSTRY_DATA = {
      "zh": "ESPI 数据显示，欧洲载人航天提案得到民众支持"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech 和 APL 在 NASA 更新之前加入 SR-1 Freedom"
-    },
-    {
      "title": "MDA Space Canadarm3 Tech Repurposed For Moon Base",
      "link": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/",
      "pubDate": "Tue, 08 Dec 2026 20:49:28 +0000",
@@ -1490,28 +1482,12 @@ window.INDUSTRY_DATA = {
      "zh": "MDA Space Canadaarm3 技术重新用于月球基地"
     },
     {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "发射预览：Falcon 9、CZ-4B 和 Electron 计划发射"
-    },
-    {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
      "source": "SpaceNews",
      "zh": "Craft Prospect 构建智能、安全、空间的基础"
-    },
-    {
-     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
-     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
-     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
-     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "美国宇航局公布了南希·格雷斯·罗马太空望远镜的第一张令人惊叹的图像"
     },
     {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
@@ -1538,12 +1514,28 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX 为 NRO 发射情报收集卫星"
     },
     {
-     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
-     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Blue Origin 在历史悠久的 B-2 展台上启动了第一台 New Glenn GS2"
+     "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+     "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+     "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
+     "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 从卡纳维拉尔角发射加拿大雷达成像卫星"
+    },
+    {
+     "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+     "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+     "pubDate": "Thu, 03 Dec 2026 18:19:00 +0000",
+     "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeare",
+     "source": "SpaceNews",
+     "zh": "Cimarron 选择 AdaCore 的 SPARK Pro 作为 AURORA 弹性空间中间件"
+    },
+    {
+     "title": "The threats to space and the space industry in 2027",
+     "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+     "pubDate": "Thu, 03 Dec 2026 16:44:38 +0000",
+     "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […] The post The threats to space and the space industry in 2027 appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "2027 年太空和航天工业面临的威胁"
     }
    ]
   },
@@ -1762,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "车企酝酿智驾收费，车主们愿意买单吗？",
+     "link": "https://www.huxiu.com/article/4912393.html?f=rss",
+     "pubDate": "Thu, 10 Dec 2026 16:42:00 +0800",
+     "summary": "特斯拉FSD登陆国内，激起了车企智驾收费新风潮。钱烧不动，研发开支巨大，只有收费才能循环下去。车企纷纷拆分高阶智驾单独售卖，既保价格竞争力，又为后续开发输血。但智驾收费能否行得通，还得看能力、责任与定价是否拎得清。",
+     "source": "虎嗅",
+     "zh": "车企酝酿智驾收费，车主们愿意买单吗？"
+    },
+    {
      "title": "9家大厂、40次换将丨互联网正在告别事业群时代？",
      "link": "https://www.huxiu.com/article/4912466.html?f=rss",
      "pubDate": "Thu, 10 Dec 2026 16:30:20 +0800",
@@ -1898,14 +1898,6 @@ window.INDUSTRY_DATA = {
      "zh": "AI、自动驾驶、具身智能 ，为什么都需要世界模型？"
     },
     {
-     "title": "Anthropic总裁最新访谈：90%代码已由Claude编写，我们为何还在大量招工程师？",
-     "link": "https://www.huxiu.com/article/4912453.html?f=rss",
-     "pubDate": "Thu, 10 Dec 2026 15:51:15 +0800",
-     "summary": "本文来自微信公众号： AGI 2050 ，编译：AGI 2050，头图来自：AI生成 2026年底，Anthropic刚刚完成史上最大规模的IPO，并成为全球市值最高的大模型公司。 外界对Anthropic的印象，往往来自CEO达里奥&middot;阿莫代伊对AI风险的反复预警。但维持这家近6000人公司日常运转的，是他的妹妹、联合创始人兼总裁丹妮拉&middot;阿莫代伊。她曾先后在支付公司Stripe负责风控与合规、在OpenAI担任安全与政策副总裁，在Anthropic内部负责商业化落地、组织运营与安全治理。 本文整理自《大西洋月刊》CEO尼古拉斯&middot;汤普森对Anthropi",
-     "source": "虎嗅",
-     "zh": "Anthropic总裁最新访谈：90%代码已由Claude编写，我们为何还在大量招工程师？"
-    },
-    {
      "title": "Toba 超级火山部分区域有再次喷发潜力",
      "link": "https://www.solidot.org/story?sid=86131",
      "pubDate": "Thu, 10 Dec 2026 15:34:36 +0800",
@@ -1949,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
      "link": "https://lapcatsoftware.com/articles/2026/12/3.html",
      "pubDate": "Thu, 10 Dec 2026 06:51:04 +0000",
-     "summary": "Article URL: https://lapcatsoftware.com/articles/2026/12/3.html Comments URL: https://news.ycombinator.com/item?id=50834526 Points: 42 # Comments: 1",
+     "summary": "Article URL: https://lapcatsoftware.com/articles/2026/12/3.html Comments URL: https://news.ycombinator.com/item?id=50834526 Points: 49 # Comments: 1",
      "source": "Hacker News",
      "zh": "尽管共享 Mac 分析被禁用，macOS Golden Gate 似乎仍会发送分析"
     },
@@ -1973,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
      "link": "https://github.com/apple-aiml-research/ml-simplefold",
      "pubDate": "Thu, 10 Dec 2026 06:20:01 +0000",
-     "summary": "Article URL: https://github.com/apple-aiml-research/ml-simplefold Comments URL: https://news.ycombinator.com/item?id=50834275 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://github.com/apple-aiml-research/ml-simplefold Comments URL: https://news.ycombinator.com/item?id=50834275 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "Simplefold2：利用 Transformers 实现高效生物分子共折叠"
     },
@@ -2258,6 +2250,78 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "European stocks slip as hawkish Fed signals weigh on sentiment; Germany inflation eases",
+     "link": "https://seekingalpha.com/news/4681068-european-stocks-slip-as-hawkish-fed-signals-weigh-on-sentiment-germany-inflation-eases?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 03:48:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "美联储鹰派信号打压市场情绪，欧洲股市下滑；德国通胀放缓"
+    },
+    {
+     "title": "新研股份：控股股东拟增持7900万元至1.58亿元股份",
+     "link": "https://finance.eastmoney.com/news/11215,202612103952345120.html",
+     "pubDate": "Thu, 10 Dec 2026 16:42:16 +0800",
+     "summary": "新研股份 12月10日公告称，公司控股股东新疆商贸 物流 集团计划自公告披露之日起6个月内，以集中竞价方式增持公司股份，增持金额不低于7900万元且不超过1.58亿元。资金来源为自有资金及自筹资金，其中自筹资金来源于 建设银行 新疆分行提供的1.42亿元专项贷款，贷款期限3年。本次增持不设价格区间，控股股东承诺增持期间及法定期限内不减持公司股份。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "新研股份：控股股东拟增持7900万元至1.58亿元股份"
+    },
+    {
+     "title": "【调研快报】海尔智家接待线上参与“海尔智家2026年第三季度业绩说明会”活动的全体投资者调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612103952341939.html",
+     "pubDate": "Thu, 10 Dec 2026 16:40:00 +0800",
+     "summary": "海尔智家 12月10日公告称， 12月8日 接待线上参与“ 海尔智家 2026年第三季度业绩说明会”活动的全体投资者 调研。 接待人员包括董事长、总裁 李华刚,独立董事 萧耀熙,首席财务官、副总裁 孙佳程,董事会秘书 刘晓梅,投资者关系总监、证券事务代表 刘涛。 公司就以下问题进行了回复： 1、贵司欧洲暖通业务保持高速增长,并提出加强暖通渠道领域的产业投资,未来拓展欧洲热泵市场时,会更侧重自建服务网络,还是考虑通过产业投资整合具备成熟安装及运维能力的当地企业? 答:尊敬的投资者,您好!2026年1-9月,公司欧洲暖通业务持续快速增长。从当地市场来看,安装与运维服务能力是竞争壁垒之一,... 点",
+     "source": "东方财富股票",
+     "zh": "【调研快报】海尔智家接待线上参与“海尔智家2026年第三季度业绩说明会”活动的全体投资者调研"
+    },
+    {
+     "title": "A股三大股指齐涨，大消费走强，科创50冲高回落仅涨0.4%，半导体拉升、北方华创一度涨停，恒指微跌，AI大模型股反弹",
+     "link": "https://wallstreetcn.com/articles/3787757",
+     "pubDate": "Thu, 10 Dec 2026 16:39:26 +0800",
+     "summary": "12月10日，A股全天震荡上涨，三大股指早盘一度快速拉升，沪指涨1%，创业板一度涨4%，午后涨幅显著收窄，三大股指仍集体走高，科创50涨幅收窄至1%以内，此前一度涨近7%，半导体产业链、存储芯片、光模块、电路板等算力硬件冲高回落，量子技术午后活跃。白酒、饮料、餐饮旅游等大消费股拉升，银行、海运、油气、煤炭等陷入调整。 港股全天震荡分化，恒指微跌，恒科指涨幅收窄至1%以内，权重科网股多数反弹，芯片、光模块、光芯片等科技股午后回落，天数智芯涨8%，此前一度涨12%，AI大模型股集体反弹，MINIMAX涨5%。债市方面，国债期货全线上涨。商品方面，国内商品期货多数上。 A股： 截至收盘，沪指涨0.4",
+     "source": "华尔街见闻",
+     "zh": "A股三大股指齐涨，大消费走强，科创50冲高回落仅涨0.4%，半导体拉升、北方华创一度涨停，恒指微跌，AI大模型股反弹"
+    },
+    {
+     "title": "明天起，A股多家银行实施分红，国有四大行合计超549亿元",
+     "link": "https://wallstreetcn.com/articles/3787787",
+     "pubDate": "Thu, 10 Dec 2026 16:39:04 +0800",
+     "summary": "上市银行即将进入中期分红实施高峰。 11日（本周五）至14日（下周一），中国银行、交通银行、邮储银行、建设银行将相继完成2026年半年度A股分红派息。据中新经纬统计， 四家国有大行合计分红1217.43亿元（含税，下同），其中A股549.45亿元。 Wind数据显示，截至9日，A股42家上市银行中，已有27家公告中期分红方案，合计分红金额约2986.6亿元。 四家大行发“红包” 近日，中国银行、交通银行、邮储银行先后公告称，将于12月11日完成2026年半年度A股分红派息。 根据公告，今年中期，三家大行分别派发现金红利（A股和H股）383.43亿元、148.45亿元、159.73亿元，其中A股",
+     "source": "华尔街见闻",
+     "zh": "明天起，A股多家银行实施分红，国有四大行合计超549亿元"
+    },
+    {
+     "title": "湘佳股份：公司总裁拟1000万元—1500万元增持公司股份",
+     "link": "https://finance.eastmoney.com/news/11215,202612103952344466.html",
+     "pubDate": "Thu, 10 Dec 2026 16:39:00 +0800",
+     "summary": "湘佳股份 (002982)12月10日公告，公司董事、总裁赵柯程计划以集中竞价、大宗交易等方式增持公司股票，增持金额合计不低于1000万元且不超过1500万元。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "湘佳股份：公司总裁拟1000万元—1500万元增持公司股份"
+    },
+    {
+     "title": "汇顶科技：截至11月30日最新股东户数6.61万户，较上期减少4.63%",
+     "link": "https://stock.eastmoney.com/news/11111,202612103952340235.html",
+     "pubDate": "Thu, 10 Dec 2026 16:38:01 +0800",
+     "summary": "汇顶科技 最新披露数据显示，截至11月30日公司股东户数为6.61万户，较上期(2026年10月31日) 减少3206户，降幅为4.63% 。户均持有流通股数量 由上期的6727股上升至7052股， 户均持股金额 由上期的38.17万元增加至38.82万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
+     "source": "东方财富股票",
+     "zh": "汇顶科技：截至11月30日最新股东户数6.61万户，较上期减少4.63%"
+    },
+    {
+     "title": "【调研快报】东材科技接待投资者调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612103952340135.html",
+     "pubDate": "Thu, 10 Dec 2026 16:38:01 +0800",
+     "summary": "东材科技 12月3日公告称， 12月2日 接待投资者 调研。 接待人员包括公司董事长 唐安斌,董事、总经理 李刚,独立董事 曹麒麟,董事会秘书 陈杰,副总经理、财务负责人 赵学伟。 公司就以下问题进行了回复： 问题1:眉山工厂是否有后续建设规划?后续如果扩建,主要建设方向是什么? 回复:尊敬的投资者,您好!公司将根据市场需求及客户订单情况、产能利用情况以及未来发展规划,统筹安排眉山项目后续建设。如涉及后续扩建,公司将履行相应的审议程序,并及时履行信息披露义务。感谢您的关注! 问题2:眉山工厂放... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担",
+     "source": "东方财富股票",
+     "zh": "【调研快报】东材科技接待投资者调研"
+    },
+    {
+     "title": "乘联分会：12月1-6日全国乘用车市场新能源零售17.4万辆 同比去年12月同期增长10%",
+     "link": "https://finance.eastmoney.com/news/11262,202612103952343796.html",
+     "pubDate": "Thu, 10 Dec 2026 16:37:59 +0800",
+     "summary": "乘联分会发布数据，12月1-6日，全国 乘用车 市场零售23.3万辆，同比去年12月同期下降9%，较上月同期增长6%，今年累计零售1,693.3万辆，同比下降22%； 12月1-6日，全国 乘用车 市场 新能源 零售17.4万辆，同比去年12月同期增长10%，较上月同期增长6%，今年累计零售1,029.4万辆，同比下降12%； 12月1-6日，全国 乘用车 市场 新能源 零售渗透率74.6%；12月1-6日，全国乘用车厂商 新能源 批发渗透率78.1%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "乘联分会：12月1-6日全国乘用车市场新能源零售17.4万辆 同比去年12月同期增长10%"
+    },
+    {
      "title": "SpaceX cleared to use land in Arizona for 6 GW Colossus 3 site",
      "link": "https://seekingalpha.com/news/4681072-spacex-cleared-to-use-land-in-arizona-for-6-gw-colossus-3-site?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 03:33:20 -0500",
@@ -2280,6 +2344,14 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "众议院投票禁止总统和议员购买新股"
+    },
+    {
+     "title": "黄金年度表现将创2013年来最惨 以史为鉴：距触底还有多远？",
+     "link": "https://finance.eastmoney.com/news/11253,202612103952338874.html",
+     "pubDate": "Thu, 10 Dec 2026 16:27:24 +0800",
+     "summary": "黄金 或将创下十多年来最差的年度表现，不过这轮惨烈的抛售可能已接近极限。 根据世界 黄金 协会（WGC）的数据， 2026年前11个月， 黄金 累计下跌了16.4%，极大可能会录得自2013年大跌27%以来的最差年度表现 。 在今年1月份金价突破每盎司5500美元之后，美元走强、利率上升以及投资者情绪的转变令这场多年的上涨行情戛然而止。11月下旬，金价一度短暂跌破3500美元。周四金价交投于约每盎司3800美元附近。 世界黄金协会在周四发布的2027年展望中表示：“黄金已从1月份的峰值 回落近35% ——自20世纪70年代以来，这样的回撤幅度仅出现过三次。” 历史经验表明，黄金进一步下跌的空间",
+     "source": "东方财富资讯",
+     "zh": "黄金年度表现将创2013年来最惨 以史为鉴：距触底还有多远？"
     },
     {
      "title": "勇冠三军：商朝将军亚长的铁血传奇",
@@ -2314,12 +2386,44 @@ window.INDUSTRY_DATA = {
      "zh": "今晚CPI考验市场，美股期货走弱，纳指期货跌1.1%，美债上涨，黄金跌超1%"
     },
     {
+     "title": "机器人进厂“打工”升级！智元A股朋友圈扩容",
+     "link": "https://stock.eastmoney.com/news/11219,202612103952320958.html",
+     "pubDate": "Thu, 10 Dec 2026 16:12:46 +0800",
+     "summary": "【导读】智元A股朋友圈扩容， 领益智造 产线自主部署智元精灵G2 机器人 中国基金报记者邱德坤 12月10日，中国基金报记者获悉， 首批智元精灵G2 机器人 已在 领益智造 AOI（自动光学检测）尺寸检测产线上并线 ，承担料盘上下料任务。 据悉， 领益智造 自主完成了首批智元精灵G2 机器人 的部署，标志着具身智能 机器人 的部署模式转变为 用户自主实施 ，成为解决具身智能 机器人 规模化落地难点的重要实践案例。 智元加速推进具身智能 机器人 进厂“打工”的进程，也在不断扩大其 A股朋友圈 ，合作方包括 龙旗科技 、 蓝思科技 、 长电科技 、 华天科技 等。 打破规模化落地难点 目前，首批智",
+     "source": "东方财富资讯",
+     "zh": "机器人进厂“打工”升级！智元A股朋友圈扩容"
+    },
+    {
+     "title": "A股突变！一篇小作文搅动市场 科创板尾盘冲高回落",
+     "link": "https://stock.eastmoney.com/news/11134,202612103952320770.html",
+     "pubDate": "Thu, 10 Dec 2026 16:12:38 +0800",
+     "summary": "【导读】为何盘中回落？ 中国基金报记者 泰勒 大家好啊，今天的市场，又是让人意外的一天，尤其是科创板，盘中一度直线爆拉，但尾盘竟然冲高回落，几乎抹去了盘中的涨幅，追高的小伙伴估计很难受，一起看看怎么回事吧。 12月10日，市场全天冲高回落，三大指数集体上扬， 科创50指数盘中一度涨近7% ，尾盘涨幅收窄至不足1%。截至收盘，沪指涨0.49%，深成指涨1.2%，创业板指涨1.52%。 市场共4671只个股上涨，60只个股涨停，786只个股下跌。 大消费板块走强， 西安饮食 4连板， 桂林旅游 、 张家界 、 酒鬼酒 、 舍得酒业 等多股涨停。 半导体 芯片股冲高回落， 诚邦股份 3连板， 臻宝科",
+     "source": "东方财富资讯",
+     "zh": "A股突变！一篇小作文搅动市场 科创板尾盘冲高回落"
+    },
+    {
+     "title": "12月10日港股收盘：恒指跌0.08% 恒生科技指数涨0.74%",
+     "link": "https://stock.eastmoney.com/news/11770,202612103952315858.html",
+     "pubDate": "Thu, 10 Dec 2026 16:10:14 +0800",
+     "summary": "12月10日，恒生指数收报22424.43点，跌18.86点，跌幅0.08%；恒生科技指数收报3549.1点，涨26.08点，涨幅0.74%。恒生指数成分股中 海底捞 、 李宁 、 携程 集团-S涨幅居前， 友邦保险 、 东方海外国际 、 药明康德 跌幅靠前。恒生科技指数成分股中 天数智芯 、 小鹏集团 -W、 MINIMAX-W 涨幅居前， 联想集团 、 立讯精密 、 小米集团-W 跌幅靠前。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定",
+     "source": "东方财富资讯",
+     "zh": "12月10日港股收盘：恒指跌0.08% 恒生科技指数涨0.74%"
+    },
+    {
      "title": "China's auto downturn persists despite record NEV sales",
      "link": "https://seekingalpha.com/news/4681069-chinas-auto-downturn-persists-despite-record-nev-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 03:09:39 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "尽管新能源汽车销量创纪录，但中国汽车市场持续低迷"
+    },
+    {
+     "title": "A股大手笔“红包雨”来了 多家银行实施分红 国有四大行合计超549亿元",
+     "link": "https://finance.eastmoney.com/news/1345,202612103952315982.html",
+     "pubDate": "Thu, 10 Dec 2026 16:08:37 +0800",
+     "summary": "上市 银行 即将进入中期分红实施高峰。 11日（本周五）至14日（下周一）， 中国银行 、 交通银行 、 邮储银行 、 建设银行 将相继完成2026年半年度A股分红派息。据中新经纬统计，四家国有大行合计分红1217.43亿元（含税，下同），其中A股549.45亿元。 数据显示，截至9日，A股42家上市 银行 中，已有27家公告中期分红方案，合计分红金额约2986.6亿元。 四家大行发“红包” 近日， 中国银行 、 交通银行 、 邮储银行 先后公告称，将于12月11日完成2026年半年度A股分红派息。 根据公告，今年中期，三家大行分别派发现金红利（A股和H股）383.43亿元、148.45亿元、",
+     "source": "东方财富资讯",
+     "zh": "A股大手笔“红包雨”来了 多家银行实施分红 国有四大行合计超549亿元"
     },
     {
      "title": "加入世贸组织以来中国货物进口增长9倍多",
@@ -2338,54 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "尼帕病毒在印度造成 5 人死亡，近 700 人被隔离——是什么让它如此致命？"
     },
     {
-     "title": "【调研快报】京源环保接待长添私募基金等17家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612103952294525.html",
-     "pubDate": "Thu, 10 Dec 2026 15:55:00 +0800",
-     "summary": "京源环保 12月10日公告称， 12月9日 接待长添私募基金 等17家机构 调研。 接待人员包括公司董事、副总经理 季献华,公司董事、副总经理、董事会秘书 苏海娟,南通京源 云计算 科技有限公司业务负责人 秦宝亮,公司证券事务代表 张学进。 公司就以下问题进行了回复： 一、展厅参观 二、公司介绍 三、投资者互动交流 1、公司算力业务目前的布局和经营情况如何? 算力业务是公司新增的重要非主营业务。为开展算力业务,分别成立了南通京源 云计算 科技有限公司、江苏源捷科技有限公司。京源 云计算 主要负责云计算服务,包括通过“自采服务器+云平台交付”模式为客户提供算力,并且... 点击查看PDF原文 免",
-     "source": "东方财富股票",
-     "zh": "【调研快报】京源环保接待长添私募基金等17家机构调研"
-    },
-    {
-     "title": "拓日新能：截至11月30日最新股东户数12.69万户，较上期减少0.79%",
-     "link": "https://stock.eastmoney.com/news/11111,202612103952294060.html",
-     "pubDate": "Thu, 10 Dec 2026 15:54:09 +0800",
-     "summary": "拓日新能 最新披露数据显示，截至11月30日公司股东户数为12.69万户，较上期(2026年11月20日) 减少1005户，降幅为0.79% 。户均持有流通股数量 为1.09万股， 与上期基本持平， 户均持股金额 由上期的3.15万元增加至3.41万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
-     "source": "东方财富股票",
-     "zh": "拓日新能：截至11月30日最新股东户数12.69万户，较上期减少0.79%"
-    },
-    {
-     "title": "万憬能源：截至11月30日最新股东户数1.68万户，较上期减少1.10%",
-     "link": "https://stock.eastmoney.com/news/11111,202612103952293943.html",
-     "pubDate": "Thu, 10 Dec 2026 15:54:09 +0800",
-     "summary": "万憬能源 最新披露数据显示，截至11月30日公司股东户数为1.68万户，较上期(2026年11月20日) 减少187户，降幅为1.10% 。户均持有流通股数量 由上期的2.41万股上升至2.43万股， 户均持股金额 由上期的11.07万元增加至11.39万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
-     "source": "东方财富股票",
-     "zh": "万憬能源：截至11月30日最新股东户数1.68万户，较上期减少1.10%"
-    },
-    {
-     "title": "盛帮股份：截至11月30日最新股东户数6658户，较上期减少0.78%",
-     "link": "https://stock.eastmoney.com/news/11111,202612103952293020.html",
-     "pubDate": "Thu, 10 Dec 2026 15:53:56 +0800",
-     "summary": "盛帮股份 最新披露数据显示，截至11月30日公司股东户数为6658户，较上期(2026年11月20日) 减少52户，降幅为0.78% 。户均持有流通股数量 由上期的5803股上升至5848股， 户均持股金额 由上期的13.94万元增加至15.12万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的",
-     "source": "东方财富股票",
-     "zh": "盛帮股份：截至11月30日最新股东户数6658户，较上期减少0.78%"
-    },
-    {
-     "title": "科远智慧：截至11月30日最新股东户数2.55万户，较上期减少0.45%",
-     "link": "https://stock.eastmoney.com/news/11111,202612103952291185.html",
-     "pubDate": "Thu, 10 Dec 2026 15:52:57 +0800",
-     "summary": "科远智慧 最新披露数据显示，截至11月30日公司股东户数为2.55万户，较上期(2026年11月20日) 减少116户，降幅为0.45% 。户均持有流通股数量 由上期的5541股上升至5567股， 户均持股金额 由上期的11.63万元增加至13.56万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类",
-     "source": "东方财富股票",
-     "zh": "科远智慧：截至11月30日最新股东户数2.55万户，较上期减少0.45%"
-    },
-    {
-     "title": "【调研快报】沃尔德接待中信建投等17家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612103952291058.html",
-     "pubDate": "Thu, 10 Dec 2026 15:52:57 +0800",
-     "summary": "沃尔德 12月10日公告称， 12月8日至12月9日 接待 中信建投 等17家机构 调研。 接待人员包括副总经理、董事会秘书 陈焕超。 公司就以下问题进行了回复： 风险提示 : 本次交流涉及的行业预测、公司发展战略和经营计划、新产品研发及产业化安排、客户验证及订单预期等内容均为前瞻性陈述,不构成公司或公司管理层对投资者的业绩承诺或投资建议。相关事项受宏观环境、行业周期、技术迭代、市场需求、客户认证及竞争格局等多重因素影响,存在不确定性,敬请广大投资者理性决策,... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更",
-     "source": "东方财富股票",
-     "zh": "【调研快报】沃尔德接待中信建投等17家机构调研"
-    },
-    {
      "title": "供给向好 11月份电商物流指数稳中有升",
      "link": "http://www.eeo.com.cn/2026/1210/1120507.shtml",
      "pubDate": "Thu, 10 Dec 2026 15:50:45 +0800",
@@ -2394,12 +2450,12 @@ window.INDUSTRY_DATA = {
      "zh": "供给向好 11月份电商物流指数稳中有升"
     },
     {
-     "title": "Michael Burry adds to Adobe stake, makes it one of his four largest holdings",
-     "link": "https://seekingalpha.com/news/4681048-michael-burry-adds-to-adobe-stake-makes-it-one-of-his-four-largest-holdings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 02:44:51 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Michael Burry 增持 Adob​​e 股份，使其成为他最大的四大持股之一"
+     "title": "上午惊呼“大奇迹日” 下午默念“追高有风险”！A股发生了什么？",
+     "link": "https://stock.eastmoney.com/news/11622,202612103952290853.html",
+     "pubDate": "Thu, 10 Dec 2026 15:47:35 +0800",
+     "summary": "12月10日，市场冲高回落，主要指数午后涨幅明显收窄， 科创50指数此前一度涨超6% 。截至收盘，沪指涨0.49%，深成指涨1.2%，创业板指涨1.52%。 盘面上，大消费板块走强，芯片产业链表现活跃， 量子科技 继续表现。下跌方面，部分人气股走弱。 全市场超4600只个股上涨。 沪深两市成交额1.67万亿元，较上一个交易日放量2455亿元 。 今天，12月10日，只要你在A股有持仓，大概率心情都坐了趟过山车。 上午的行情，说是“大奇迹日”并不为过。 毕竟，随着美联储议息会议、 英伟达 提交财报两件大事平稳落地，部分观望资金终于选择返场；叠加宽基ETF适时爆量，多方在10:30后持续发力，大盘",
+     "source": "东方财富资讯",
+     "zh": "上午惊呼“大奇迹日” 下午默念“追高有风险”！A股发生了什么？"
     },
     {
      "title": "SpaceX扫清关键障碍：亚利桑那州6吉瓦、500亿美元数据中心项目获批",
@@ -2410,44 +2466,12 @@ window.INDUSTRY_DATA = {
      "zh": "SpaceX扫清关键障碍：亚利桑那州6吉瓦、500亿美元数据中心项目获批"
     },
     {
-     "title": "美国会提出法案要求平台登记下载中国AI工具的人员 外交部回应",
-     "link": "https://finance.eastmoney.com/news/1345,202612103952271267.html",
-     "pubDate": "Thu, 10 Dec 2026 15:28:09 +0800",
-     "summary": "12月10日，外交部发言人毛宁主持例行记者会。 法新社记者提问，美国国会昨天提出《TRACE》法案，该法案如果通过，将要求美国的网络平台对下载中国AI工具的人员进行登记。提出该法案的议员表示，之所以这么做是因为有中国政府支持的黑客已经在利用开源 人工智能 工具攻击美国目标。请问中方对此有何回应？ 毛宁表示， 人工智能 是一种关乎全人类福祉的新兴技术，世界各国应该就 人工智能 的治理加强合作，而不是以意识形态划线，泛化国家安全概念，任意出台各种措施打压其他国家。 （文章来源：澎湃新闻）",
-     "source": "东方财富资讯",
-     "zh": "美国会提出法案要求平台登记下载中国AI工具的人员 外交部回应"
-    },
-    {
-     "title": "国家发展改革委：12月10日国内成品油价格不作调整",
-     "link": "http://www.eeo.com.cn/2026/1210/1120446.shtml",
-     "pubDate": "Thu, 10 Dec 2026 15:26:16 +0800",
-     "summary": "上证报中国证券网讯 据国家发展改革委12月10日消息，11月26日国内成品油价格调整以来，国际市场原油价格震荡运行，按现行国内成品油价格机制测算，本次调价的前10个工作日平均价格与上次调价前10个工作日平均价格相比，调价金额每吨不足50元。根据《石油价格管理办法》第七条规定，本次汽、柴油价格不作调整，未调金额纳入下次调价时累加或冲抵。",
-     "source": "经济观察网",
-     "zh": "国家发展改革委：12月10日国内成品油价格不作调整"
-    },
-    {
-     "title": "给黄仁勋“代班”11天 英伟达CFO获超1亿元奖励",
-     "link": "https://finance.eastmoney.com/news/1345,202612103952271175.html",
-     "pubDate": "Thu, 10 Dec 2026 15:25:46 +0800",
-     "summary": "当地时间12月9日， 英伟达 在延期提交第三财季10-Q季报的同时，以一份8-K公告披露了高管薪酬调整方案。 其中，首席执行官黄仁勋复职后基本年薪被降至1美元。与之形成鲜明对照的是，此前的代理CEO与总法律顾问等另外三名高管，获得了丰厚的留任奖励。 黄仁勋辞职后，首席财务官科莱特·克雷斯出任临时首席执行官，直至黄仁勋在11天后复职。 在本次公告中， 英伟达 薪酬委员会表示，克雷斯在11月担任公司临时首席执行官期间承担了重大的额外责任。作为对这段临时代班经历的奖励， 英伟达 授予克雷斯25万美元现金津贴，以及目标价值2000万美元的限制性股票单位（RSU），在两年内按季度归属。据此计算， 克雷斯",
-     "source": "东方财富资讯",
-     "zh": "给黄仁勋“代班”11天 英伟达CFO获超1亿元奖励"
-    },
-    {
      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
      "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
      "pubDate": "Thu, 10 Dec 2026 07:24:51 GMT",
      "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
      "source": "CNBC",
      "zh": "随着美国竞争对手在性能上占据主导地位并克服成本差距，中国人工智能模型节节败退"
-    },
-    {
-     "title": "美众院通过禁止所有中国汽车进口的法案 外交部：损害的是美国消费者利益",
-     "link": "https://finance.eastmoney.com/news/1345,202612103952265894.html",
-     "pubDate": "Thu, 10 Dec 2026 15:21:33 +0800",
-     "summary": "12月10日，外交部发言人毛宁主持例行记者会。 法新社记者提问，美国众议院昨天通过一项法案，将禁止所有中国 汽车 进口到美国。请问中方对此有何回应？ 毛宁表示，这种保护主义措施损害的是美国消费者的利益，将经贸问题政治化、泛安全化，也无助于美国产业的发展，只会破坏全球产供链的稳定。 （文章来源：澎湃新闻）",
-     "source": "东方财富资讯",
-     "zh": "美众院通过禁止所有中国汽车进口的法案 外交部：损害的是美国消费者利益"
     },
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -2458,44 +2482,12 @@ window.INDUSTRY_DATA = {
      "zh": "前超微销售总监提起诉讼，称他因举报涉及英伟达芯片的中国交易而被解雇"
     },
     {
-     "title": "【风口研报】全球扩产与国产替代双重共振 半导体设备有望迎来订单爆发",
-     "link": "https://stock.eastmoney.com/news/1405,202612103952262731.html",
-     "pubDate": "Thu, 10 Dec 2026 15:10:00 +0800",
-     "summary": "A股三大指数今日集体反弹，截止收盘，沪指涨0.49%，收报3652.71点；深证成指涨1.20%，收报10795.10点；创业板指涨1.52%，收报2339.31点。沪深京三市成交额1.68万亿，较昨日放量2474亿。行业板块全线上扬， 旅游及景区 、 医疗美容 、 酒店餐饮 、 白酒 、 食品饮料 、 一般零售 等消费板块涨幅居前。个股方面，上涨股票数量接近4700只，60只股票涨停。 12月9日，国际 半导体 产业协会SEMI发布《年终全球 半导体 设备预测报告》，预测2026年全球原始设备制造商的 半导体 制造设备销售额将达到创纪录的1820亿美元，较上一年1347亿美元的历史纪录增长3",
-     "source": "东方财富资讯",
-     "zh": "【风口研报】全球扩产与国产替代双重共振 半导体设备有望迎来订单爆发"
-    },
-    {
-     "title": "2027年大变局！美联储恐挥别利率“点阵图”时代？",
-     "link": "https://stock.eastmoney.com/news/11722,202612103952266397.html",
-     "pubDate": "Thu, 10 Dec 2026 15:08:20 +0800",
-     "summary": "在年内的最后一场美联储议息会议上，美联储政策制定者如期 加息25个基点 ，且预计明年或将再加息两到三次。这一意外的“ 鹰派 ”信号促使多家华尔街机构纷纷上调各自的利率预期，也再次印证了涵盖利率点阵图的美联储季度经济预测摘要(SEP)的强大市场影响力。 然而，美联储主席凯文·沃什却暗示，这份备受瞩目的预测可能很快就要被扫进“历史档案馆”了。 “我预计2027年美联储的沟通方式将会有所调整，” 沃什在宣布将短期政策利率上调25个基点后的新闻发布会上表示，“六个月前，我向同事们承诺，在我们确定新的做法之前，我会尽责地向各位介绍他们提交的点阵图。我预计，新的一年里，做法会有所调整。” 自今年5月掌舵美",
-     "source": "东方财富资讯",
-     "zh": "2027年大变局！美联储恐挥别利率“点阵图”时代？"
-    },
-    {
-     "title": "A股三大指数收涨 近4700只股飘红 大消费板块领涨",
-     "link": "https://finance.eastmoney.com/news/1345,202612103952248435.html",
-     "pubDate": "Thu, 10 Dec 2026 15:00:06 +0800",
-     "summary": "A股三大指数今日集体反弹，截止收盘，沪指涨0.49%，收报3652.71点；深证成指涨1.20%，收报10795.10点；创业板指涨1.52%，收报2339.31点。沪深京三市成交额1.68万亿，较昨日放量2474亿。 行业板块全线上扬，旅游及景区、医疗美容、酒店餐饮、白酒、食品饮料、一般零售等消费板块涨幅居前。 个股方面，上涨股票数量接近4700只，60只股票涨停。大消费板块走强，旅游酒店、食品饮料方向领涨，西安饮食7天5板，会稽山4连板，峨眉山A、西藏旅游2连板，一鸣食品、舍得酒业、酒鬼酒、百洋股份、南宁百货、桂林旅游、云南旅游、朗姿股份、千禾味业涨停；芯片产业链表现活跃，臻宝科技20CM",
-     "source": "东方财富资讯",
-     "zh": "A股三大指数收涨 近4700只股飘红 大消费板块领涨"
-    },
-    {
      "title": "美联储“超预期鹰派”，下一步是“1月和3月连续加息”？野村：不可能",
      "link": "https://wallstreetcn.com/articles/3787774",
      "pubDate": "Thu, 10 Dec 2026 14:57:17 +0800",
      "summary": "野村认为，尽管最新的联邦公开市场委员会（FOMC）会议展现出鹰派基调，但这并未超出市场此前的充分定价，美联储在1月和3月连续加息的概率微乎其微。 据追风交易台最新消息，野村分析师Naka Matsuzawa表示， FOMC会议结束后，美国国债收益率与美元双双下跌，表明利率市场在会前对美联储的鹰派程度定价过高。目前，市场定价显示1月和3月加息的概率高达70%至80%，但会议结果并未提供支持连续加息的依据。 美国股市在收益率下降的背景下依然缺乏方向，最终几乎平盘报收。这表明， 自10月以来的股市下跌并非单纯由美联储加息和流动性收紧担忧所驱动。 展望未来， 野村认为由于经济数据短期内难以大幅走弱以支",
      "source": "华尔街见闻",
      "zh": "美联储“超预期鹰派”，下一步是“1月和3月连续加息”？野村：不可能"
-    },
-    {
-     "title": "宇树王兴兴：具身智能“GPT时刻”基本接近临界点，非常看好太空算力",
-     "link": "https://wallstreetcn.com/articles/3787775",
-     "pubDate": "Thu, 10 Dec 2026 14:53:43 +0800",
-     "summary": "通用机器人产业的爆发窗口或许比外界预期的更近。 宇树科技创始人、董事长兼首席执行官王兴兴12月10日表示， 具身智能的\"GPT时刻\"已接近临界点，而太空算力有望在未来数年内推动人类文明迈入\"星际文明\"阶段。 在当日于杭州举办的国际人工智能开放创新会议上，王兴兴将海外头部大模型公司在机器人领域的大规模投入列为最直接的证据，称这些企业正\"疯狂地\"自建机器人、采集海量数据，国内大模型公司也在跟进。他判断， \"大概率明年会给大家带来很多惊喜\"。 这一表态将他此前\"快则两到三年\"的预期大幅提前。 消息对宇树科技股价形成提振，截至发稿，该股涨0.79%，总市值超2900亿元。值得注意的是，12月9日，王兴",
-     "source": "华尔街见闻",
-     "zh": "宇树王兴兴：具身智能“GPT时刻”基本接近临界点，非常看好太空算力"
     }
    ]
   },

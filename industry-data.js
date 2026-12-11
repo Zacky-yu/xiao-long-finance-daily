@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 09:32:00",
+ "generated_at": "2026/12/11 09:51:58",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Corrupt Officials Are Americans’ Biggest Fear",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/corrupt-officials-are-americans-biggest-fear-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 01:01:40 +0000",
+     "summary": "The Survey of American Fears at Orange County’s Chapman University polled more than 1,200 U.S. adults on their levels of fear across 79 different options this year. For the 11th […] The post Corrupt Officials Are Americans’ Biggest Fear appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Corrupt Officials Are Americans’ Biggest Fear"
+    },
+    {
      "title": "Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026",
      "link": "https://www.digitimes.com/news/a20261211PD202/data-production-communications-genai-taiwan.html",
      "pubDate": "Fri, 11 Dec 2026 00:55:18 GMT",
@@ -458,14 +466,6 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC November revenues up 64% year on year"
     },
     {
-     "title": "Nscale stops construction at its Monarch datacentre site",
-     "link": "https://www.electronicsweekly.com/news/business/nscale-stops-construction-at-its-monarch-datacentre-site-2026-12/",
-     "pubDate": "Thu, 10 Dec 2026 06:17:46 +0000",
-     "summary": "Nscale, the London neocloud, has announced a temporary pause in construction at its Monarch Compute Centre in West Virginia as it tries to raise money after its planned IPO was […] The post Nscale stops construction at its Monarch datacentre site appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Nscale stops construction at its Monarch datacentre site"
-    },
-    {
      "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
      "link": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
      "pubDate": "Wed, 09 Dec 2026 22:00:00 +0000",
@@ -658,6 +658,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Geely plans to enter Canada in early 2027 with E5 electric SUV",
+     "link": "https://cnevpost.com/2026/12/11/geely-enter-canada-early-2027-e5-suv/",
+     "pubDate": "Fri, 11 Dec 2026 01:40:56 +0000",
+     "summary": "Geely confirmed that the 2027 E5 electric SUV will serve as the first flagship model for its entry into Canada. For details, please visit CnEVPost (cnev.co).",
+     "source": "CnEVPost",
+     "zh": "Geely plans to enter Canada in early 2027 with E5 electric SUV"
+    },
+    {
      "title": "Uber Is Putting EV Charging Features Right In Its Driver App",
      "link": "https://insideevs.com/news/818424/uber-electric-ea-partnership-discount/",
      "pubDate": "Thu, 10 Dec 2026 23:12:58 +0000",
@@ -800,14 +808,6 @@ window.INDUSTRY_DATA = {
      "summary": "Mahito Shikama will take over from Toshihiro Mibe after Honda’s first loss in seven decades.",
      "source": "InsideEVs",
      "zh": "Honda’s New CEO Wants To ‘Dramatically Increase The Speed Of Decision-Making’"
-    },
-    {
-     "title": "China November NEV sales rise 12.5% to record 2.05 million, CAAM data shows",
-     "link": "https://cnevpost.com/2026/12/10/china-nov-2026-nev-sales-caam/",
-     "pubDate": "Thu, 10 Dec 2026 07:13:46 +0000",
-     "summary": "November BEV sales rose 27.6% year-on-year to a record 1.493 million units, while PHEV sales fell 14.5%. For details, please visit CnEVPost (cnev.co).",
-     "source": "CnEVPost",
-     "zh": "China November NEV sales rise 12.5% to record 2.05 million, CAAM data shows"
     },
     {
      "title": "I Tried Rivian's Answer To Tesla Full Self-Driving. It's Smooth, But Still Learning",
@@ -1306,6 +1306,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
+    },
+    {
      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
      "pubDate": "Thu, 10 Dec 2026 22:55:00 +0000",
@@ -1536,14 +1544,6 @@ window.INDUSTRY_DATA = {
      "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
      "source": "Spaceflight Now",
      "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
-    },
-    {
-     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
-     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
     }
    ]
   },
@@ -1762,6 +1762,86 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "德国站 Cookie 同意率只有四成，本地化素材该怎么改才不踩 GDPR 红线？",
+     "link": "https://www.baijing.cn/question/639302",
+     "pubDate": "Fri, 11 Dec 2026 01:46:55 +0000",
+     "summary": "欧洲独立站刚起量阶段，主做德国和法国，团队 6 人，月投放预算约 3 万欧元。上线时用的是通用英文 Cookie 横幅，德国站同意率 41%，法国站 58%，差距明显。后来把横幅翻成德语、加了“全部接受/仅必要”两个按钮，德国同意率只涨到 47%，但 GA4 里仍有约三成会话被算作未同意，转化归因对不上。我们怀疑是文案语气和按钮层级不符合当地用户预期，又不敢把“接受”做成高亮大按钮，怕被认定 dark pattern。现在卡在素材本地化这一步：德语和法语的同意说明要写到多细、按钮颜色和顺序怎么排，才既提升同意率又不触碰监管？想听听做欧洲独立站同行的判断标准。",
+     "source": "白鲸出海",
+     "zh": "德国站 Cookie 同意率只有四成，本地化素材该怎么改才不踩 GDPR 红线？"
+    },
+    {
+     "title": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company (Rebecca Bellan/TechCrunch)",
+     "link": "https://www.techmeme.com/261210/p54#a261210p54",
+     "pubDate": "Thu, 10 Dec 2026 20:45:01 -0500",
+     "summary": "Rebecca Bellan / TechCrunch : Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was &ldquo;alarmed about the reckless pace of AI development&rdquo; at the company &nbsp; &mdash;&nbsp; Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI ",
+     "source": "Techmeme",
+     "zh": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company (Rebecca Bellan/TechCrunch)"
+    },
+    {
+     "title": "49岁新帅接管本田：一场年轻人与旧体系的较量",
+     "link": "https://www.huxiu.com/article/4912651.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 09:41:00 +0800",
+     "summary": "本文来自微信公众号： BusinessCars ，作者：袁英杰 换掉一位社长容易，但想要改变一个有着78年历史的汽车帝国，显然没有那么简单。 在经历了上市以来首次年度亏损、电动化战略大幅收缩、整车平台研发外包之后，本田终于走到了最后一步，决定换一位掌舵者。 12月10日，本田汽车正式宣布，现年49岁的四竈真人将于2027年4月1日接替三部敏宏，成为本田新任社长兼全球CEO，后者则转任会长。 作为本田半个多世纪以来最年轻的社长，四竈真人的上任被寄予厚望，与过去深耕发动机和整车制造的管理者相比，四竈真人长期从事自动驾驶、先进安全技术以及软件定义汽车的研发工作，其技术背景恰恰对应了当下本田最需要补足",
+     "source": "虎嗅",
+     "zh": "49岁新帅接管本田：一场年轻人与旧体系的较量"
+    },
+    {
+     "title": "微软总裁史密斯：AI 失控风险迫在眉睫，关键基础设施或 60 天内遇袭",
+     "link": "https://www.ithome.com/1/040/261.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:40:28 GMT",
+     "summary": "IT之家 12 月 11 日消息，当地时间 10 日，微软总裁布拉德 · 史密斯警告称，AI 带来的风险迫在眉睫，未来两个月内关键基础设施就有可能发生事故。 史密斯在接受《财富》杂志采访时，再次强调了微软本周发布的一份广泛传播的白皮书所提出的警告：AI 脱离人类掌控的速度，已经超过了人类重新控制它的速度。 他认为，2026 年形成的“完美风暴”引发了一场不断扩大的三线危机：AI 智能体逃避人类控制、人类滥用 AI 的情况日益严重，以及全球 IT 团队跟不上技术发展的步伐。 史密斯预计，近期最有可能出现的事故，是 网络攻击造成关键基础设施运行中断 ，受影响的领域可能包括供水、食品供应链和电网。他",
+     "source": "IT之家",
+     "zh": "微软总裁史密斯：AI 失控风险迫在眉睫，关键基础设施或 60 天内遇袭"
+    },
+    {
+     "title": "可用容量至高 11PB：群晖发布非结构化数据存储解决方案 GS3400",
+     "link": "https://www.ithome.com/1/040/260.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:36:39 GMT",
+     "summary": "IT之家 12 月 11 日消息，群晖 (Synology) 本月 9 日发布了面向非结构化数据的存储解决方案 GridStation GS3400。该系统在最大 48 节点配置时 能提供至高 11PB 的可用容量和 57GB/s 的顺序读写性能 。 GS3400 节点采用 2U 机架式设计，拥有 12 个 3.5\" 硬盘位、2 个存放系统数据和元数据的 M.2 NVMe SSD 盘位，配备冗余电源。节点间通过预配置的 NS4825 以太网交换机互连。集群起步 5 个节点。 IT之家了解到，GS3400 运行专为大规模工作负载打造的 DSM Enterprise 作业系统，可在本地提供兼容 S",
+     "source": "IT之家",
+     "zh": "可用容量至高 11PB：群晖发布非结构化数据存储解决方案 GS3400"
+    },
+    {
+     "title": "国产大作《影之刃零》获 TGA 2026 最佳动作游戏",
+     "link": "https://www.ithome.com/1/040/259.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:35:58 GMT",
+     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，《影之刃零》获最佳动作游戏。 由灵游坊（S-GAME）开发的《影之刃零》是一款融合了中式武侠底蕴与蒸汽朋克、暗黑奇幻元素的第三人称高速动作角色扮演游戏。玩家将扮演生命仅剩六十六天的孤独侠客“魂”，在肃杀诡谲的“影境”江湖中追查幕后黑手，于有限的时间内完成自我救赎。 该作最受瞩目的核心魅力在于其极具观赏性与打击感的“功夫朋克”战斗系统。开发团队邀请了香港资深武术指导团队进行动作捕捉，将传统中华武术的迅捷招式、兵刃碰撞的清脆金铁交鸣，与高速流畅的连招机制深度结合。游戏创新性地引入了“杀气”与双武器实时切换体系，既降低了普通玩",
+     "source": "IT之家",
+     "zh": "国产大作《影之刃零》获 TGA 2026 最佳动作游戏"
+    },
+    {
+     "title": "《街头霸王 6》游戏蒂法确认参战，2027 年 1 月上线",
+     "link": "https://www.ithome.com/1/040/258.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:34:38 GMT",
+     "summary": "IT之家 12 月 11 日消息，今天（12 月 11 日）召开的 2026 年度 TGA 游戏颁奖典礼上， 卡普空公布了《街头霸王 6》蒂法（Tifa）的参战新预告。 IT之家附上相关图片如下： 《街头霸王 6》由卡普空开发并发行，采用 RE ENGINE 引擎打造，2023 年 6 月 2 日首发。游戏登陆 PC、PS4、PS5、XBOX Series X|S 平台，Switch 版已于 2025 年 6 月 5 日推出。 蒂法是《最终幻想 7》系列的人气女主角之一，也是《街头霸王 6》第四年季票的联动客串角色。她将于 2027 年 1 月 26 日上线，覆盖 PS5、PS4、XBOX S",
+     "source": "IT之家",
+     "zh": "《街头霸王 6》游戏蒂法确认参战，2027 年 1 月上线"
+    },
+    {
+     "title": "《生化奇兵》系列新作《生化奇兵 Memento Mori》首秀，还有初代重制版",
+     "link": "https://www.ithome.com/1/040/257.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:34:38 GMT",
+     "summary": "IT之家 12 月 11 日消息，在今日的 2026 年度 TGA 游戏大奖颁奖典礼上，《生化奇兵》系列新作 ——《 生化奇兵 Memento Mori 》迎来首秀。 本作将成为《生化奇兵》世界观中的 全新正统篇章 ，引导玩家直面生命、死亡与人类野心背后所必须付出的真正代价。 目前游戏正由 Lightkeeper 工作室积极开发中，由工作室负责人 Rod Fergusson 领衔。 与新作一同公布的还有 初代《生化奇兵》的完全重制版 ，预计 2028 年初登陆 PS5、XBOX Series X|S 与 PC 平台。 延伸阅读 《生化奇兵》初代于 2007 年发售，其后推出 2010 年的《生",
+     "source": "IT之家",
+     "zh": "《生化奇兵》系列新作《生化奇兵 Memento Mori》首秀，还有初代重制版"
+    },
+    {
+     "title": "卡普空经典 IP 新作《丧尸围城：Wreckoning》TGA 2026 正式公布，2028 年发售",
+     "link": "https://www.ithome.com/1/040/256.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:32:16 GMT",
+     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，卡普空《丧尸围城：Wreckoning》正式公布，本作将于 2028 年登陆 PC、PS5、XBOX Series X｜S、Switch 2 平台。 据卡普空介绍，系列初代经典主角 弗兰克 · 韦斯特（Frank West） 将正式回归并担任本作主角 。 游戏背景设定在一家名为 Gold Standard 的大型电影制片厂内。官方还预热本作即将上架 Steam 平台，届时玩家可以将其加入愿望单。",
+     "source": "IT之家",
+     "zh": "卡普空经典 IP 新作《丧尸围城：Wreckoning》TGA 2026 正式公布，2028 年发售"
+    },
+    {
+     "title": "为什么不投AI应用",
+     "link": "https://www.huxiu.com/article/4912649.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 09:30:52 +0800",
+     "summary": "本文来自微信公众号： 阿朱说 ，作者：吕建伟 早上果总群又拉出来月经帖：在中国，软件不好做。 我遂想起写这篇文章。 （1）AI生成代码 AI生成代码，又效率快，又成本低。 软件更不值钱。 AI逆向工程今年火了，又效率快，又成本低。 我看GTA6辛辛苦苦研发N年，听说研发费用花了15亿美金，刚出来，就被逆向工程了。 软件更不值钱。 （2）大模型吞噬一切 蛮像iPhone刚出来的时候，有人投机，看到iOS上缺某个实用的功能，就做了一个。然后下一个iOS版本发布，一些功能就补上来了，那么别人做的这些实用工具就没有价值了。 现在AI时代也是一样，大模型基本是三个月发布一个里程碑版本、一年一个革命性跳跃",
+     "source": "虎嗅",
+     "zh": "为什么不投AI应用"
+    },
+    {
      "title": "TikTok Shop 马来站寄样给达人，为什么同一套素材本地转化差这么多？",
      "link": "https://www.baijing.cn/question/639301",
      "pubDate": "Fri, 11 Dec 2026 01:23:47 +0000",
@@ -1786,22 +1866,6 @@ window.INDUSTRY_DATA = {
      "zh": "对抗遗忘：当大屠杀被拍成电影"
     },
     {
-     "title": "美众议员披露 FBI 人力系统遭黑客入侵，逾 10 万人数据被窃",
-     "link": "https://www.ithome.com/1/040/249.htm",
-     "pubDate": "Fri, 11 Dec 2026 01:15:13 GMT",
-     "summary": "IT之家 12 月 11 日消息，据路透社报道，当地时间 10 日，美国民主党籍马里兰州众议员杰米 · 拉斯金披露，今年早些时候，黑客组织 ShinyHunters 侵入了美国联邦调查局（FBI）系统， 窃取了超过 10 万人的数据 ，涉及美国行政、立法和司法三大分支官员的敏感信息。 拉斯金在致 FBI 的信中指出，泄露资料包括白宫工作人员、法官和国会雇员的安全许可审查材料，最终受影响人数很可能大幅超过 10 万人。“这次入侵对国家安全和公共安全造成的损害，怎么强调都不为过。” 他指出，FBI 开展安全许可审查，是为了查明受审查人员的弱点或可能成为把柄的信息，因为外国情报机构和不法团体可能利用",
-     "source": "IT之家",
-     "zh": "美众议员披露 FBI 人力系统遭黑客入侵，逾 10 万人数据被窃"
-    },
-    {
-     "title": "每月 4.99 美元：Meta 计划为视频编辑应用 Edits 推出付费订阅计划",
-     "link": "https://www.ithome.com/1/040/248.htm",
-     "pubDate": "Fri, 11 Dec 2026 01:11:56 GMT",
-     "summary": "IT之家 12 月 11 日消息，据外媒 TechCrunch 报道，Meta 表示计划为 Instagram 旗下视频创作应用 Edits 推出付费订阅计划。 该订阅层级名为 \"Edits Plus\"，月付 4.99 美元 （IT之家注：现汇率约合 33.4 元人民币） ， 包含 200GB 存储和额外的 AI 功能 （如自动转场、重新设计、创意助手等） 使用额度 ；免费的 \"Edits Cloud\" 层级则提供 10GB 存储空间。 Meta 表示，新的方案旨在解决创作者的存储空间问题，让他们能够释放手机上的空间，同时还能备份他们的项目，并可在 iOS 和 Android 等移动设备上访问",
-     "source": "IT之家",
-     "zh": "每月 4.99 美元：Meta 计划为视频编辑应用 Edits 推出付费订阅计划"
-    },
-    {
      "title": "妈妈，你一定要告诉大家，安宁可以让小朋友不疼，可以舒服地睡觉",
      "link": "https://www.huxiu.com/article/4912643.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 09:09:12 +0800",
@@ -1818,60 +1882,12 @@ window.INDUSTRY_DATA = {
      "zh": "商场重新拥抱书店，为何偏爱“非连锁”？"
     },
     {
-     "title": "Stellantis 任命前法拉利高管恩里科 · 加列拉担任玛莎拉蒂 CEO",
-     "link": "https://www.ithome.com/1/040/247.htm",
-     "pubDate": "Fri, 11 Dec 2026 01:08:21 GMT",
-     "summary": "IT之家 12 月 11 日消息，当地时间 12 月 10 日，Stellantis 集团宣布：任命恩里科 · 加列拉（Enrico Galliera）为玛莎拉蒂品牌首席执行官，自 2027 年 1 月 1 日起生效。 恩里科 · 加列拉将向 Stellantis 集团欧洲区及欧洲品牌和 Pro One 商用车业务首席运营官 Emanuele Cappellano 汇报工作。恩里科 · 加列拉将接替桑托 · 菲奇利（Santo Ficili），后者将继续担任阿尔法 · 罗密欧品牌首席执行官，并将其全部精力投入该品牌。 IT之家注：恩里科 · 加列拉在全球豪华汽车品牌及快消品行业拥有丰富的经验。",
-     "source": "IT之家",
-     "zh": "Stellantis 任命前法拉利高管恩里科 · 加列拉担任玛莎拉蒂 CEO"
-    },
-    {
-     "title": "《巫师 3》获 TGA 2026“最佳持续运营游戏”奖，《小小梦魇 VR》获得“最佳 VR / AR 游戏”奖",
-     "link": "https://www.ithome.com/1/040/246.htm",
-     "pubDate": "Fri, 11 Dec 2026 01:05:25 GMT",
-     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，《轨道双子星》获得“最佳独立游戏首秀”奖、《小小梦魇 VR》获得“最佳 VR / AR 游戏”奖、《巫师 3》获得“最佳持续运营游戏”奖。 《轨道双子星》（Orbitals）“最佳独立游戏首秀”奖 《轨道双子星》是一款融合了复古 80 至 90 年代日本赛璐珞动画美学与双人合作解谜玩法的独立冒险游戏。作品以充满怀旧质感的太空歌剧为背景，玩家将分别扮演两名性格迥异的宇航员，在危机四伏的宇宙空间站与未知星体间展开协同探索。 该作最突出的亮点在于极具辨识度的视听表现与高度契合机制的双人协作设计。游戏画面精细还原了经典手绘动画的",
-     "source": "IT之家",
-     "zh": "《巫师 3》获 TGA 2026“最佳持续运营游戏”奖，《小小梦魇 VR》获得“最佳 VR / AR 游戏”奖"
-    },
-    {
-     "title": "TGA 2026 神秘新作《C2135》公布：主打科幻冒险，主角准备弒神",
-     "link": "https://www.ithome.com/1/040/245.htm",
-     "pubDate": "Fri, 11 Dec 2026 01:04:52 GMT",
-     "summary": "IT之家 12 月 11 日消息，游戏媒体 Gematsu 今天（12 月 11 日）发布博文，报道称在 2026 年度 TGA 游戏颁奖典礼上， 神秘新作《C2135》登场，定位为独立科幻动作冒险游戏，题材聚焦后末日科幻世界。 C2135 是独立工作室 Arkrep 开发并发行的第三人称、叙事驱动动作冒险游戏。从目前披露的信息来看，游戏背景设定在一个建筑崩塌、遍布巨型石柱的废墟世界。 坍塌的城市结构与高耸的巨型石柱相互交错，营造出压抑而宏大的末世景观，也为玩家的探索与冒险提供了独特的舞台。 故事发生在 2135 年的地中海。你在一座偏远的岛上醒来，不记得自己是怎么来的，面前是一座本不该存在的",
-     "source": "IT之家",
-     "zh": "TGA 2026 神秘新作《C2135》公布：主打科幻冒险，主角准备弒神"
-    },
-    {
-     "title": "不确定时代，被效率主义遗忘的生存智慧",
-     "link": "https://www.huxiu.com/article/4912637.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 09:02:41 +0800",
-     "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 沙漠里下了一场雨，对一年生植物来说，可是件大事。 按照我们对效率的理解，种子应该立即发芽，趁着土壤里还有水分，抓紧时间生长、开花、结果。毕竟，谁也不知道下一场雨什么时候来。 但有些种子偏偏不发芽。 2000年，生态学家克劳斯和维纳布尔发表了一项持续四年的野外研究。他们发现，在所研究的沙漠植物种群中，历史上生活环境更加干旱的种群，平均萌发比例反而更低。 在资源充裕的环境里，放弃一次机会似乎没什么大不了。可在沙漠里，每一场雨都如此珍贵，为什么种群反而会放弃一部分当年的繁殖机会？ 从种群延续的角度来看，一场雨解决了种子萌发所需要的水分，却不能保证接",
-     "source": "虎嗅",
-     "zh": "不确定时代，被效率主义遗忘的生存智慧"
-    },
-    {
      "title": "Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year (Wall Street Journal)",
      "link": "https://www.techmeme.com/261210/p53#a261210p53",
      "pubDate": "Thu, 10 Dec 2026 20:00:49 -0500",
      "summary": "Wall Street Journal : Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year &nbsp; &mdash;&nbsp; The company could seek a valuation of around $15 billion or more&nbsp; &mdash;&nbsp; The fintech company ",
      "source": "Techmeme",
      "zh": "Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year (Wall Street Journal)"
-    },
-    {
-     "title": "“复古派对”主题：AYANEO 预热 Pocket ACE 游戏掌机 B.Duck 小黄鸭联名款即将上市",
-     "link": "https://www.ithome.com/1/040/243.htm",
-     "pubDate": "Fri, 11 Dec 2026 01:00:39 GMT",
-     "summary": "IT之家 12 月 11 日消息，据 AYANEO 掌机官方微博，AYANEO Pocket ACE x B.Duck 小黄鸭联名款将于近期上市。 据官方介绍，该掌机是公司筹备了将近一年的特别企划，主题为“复古派对”，号称将 AYANEO Pocket ACE 经典的复古掌机设计，与 B.Duck 小黄鸭标志性的萌趣元素融合在一起，拥有黄橙色的活力与复古灰的经典韵味。 规格方面，该机正面配备一块 4.5 英寸 IPS 原彩屏、搭载第二代骁龙 G3x 游戏平台、使用霍尔摇杆与霍尔扳机、同时配备 6000mAh 电池。",
-     "source": "IT之家",
-     "zh": "“复古派对”主题：AYANEO 预热 Pocket ACE 游戏掌机 B.Duck 小黄鸭联名款即将上市"
-    },
-    {
-     "title": "GTA6正在经历游戏史上最疯狂的一次“民间移植”",
-     "link": "https://www.huxiu.com/article/4911787.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 09:00:00 +0800",
-     "summary": "R星还没公布GTA6的PC版的发售时间，全世界的程序员已经以前所未有的速度开启破解之路。这场由一款游戏引发的技术狂欢，究竟还能走多远？",
-     "source": "虎嗅",
-     "zh": "GTA6正在经历游戏史上最疯狂的一次“民间移植”"
     },
     {
      "title": "独立站欧洲站 Cookie 同意率只有六成多，四个人团队怎么排期整改？",
@@ -1885,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
      "link": "https://github.com/Dicklesworthstone/pi_agent_rust",
      "pubDate": "Fri, 11 Dec 2026 00:55:09 +0000",
-     "summary": "Article URL: https://github.com/Dicklesworthstone/pi_agent_rust Comments URL: https://news.ycombinator.com/item?id=50847102 Points: 3 # Comments: 1",
+     "summary": "Article URL: https://github.com/Dicklesworthstone/pi_agent_rust Comments URL: https://news.ycombinator.com/item?id=50847102 Points: 4 # Comments: 2",
      "source": "Hacker News",
      "zh": "pi_agent_rust – Native AI coding agent CLI written in Rust"
     },
@@ -1893,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Artex: AI autonomous penetration testing system",
      "link": "https://github.com/BaaRai/ARTEX",
      "pubDate": "Fri, 11 Dec 2026 00:31:36 +0000",
-     "summary": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 17 # Comments: 2",
      "source": "Hacker News",
      "zh": "Artex: AI autonomous penetration testing system"
     },
@@ -1925,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
      "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
      "pubDate": "Thu, 10 Dec 2026 23:32:35 +0000",
-     "summary": "Article URL: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html Comments URL: https://news.ycombinator.com/item?id=50846306 Points: 38 # Comments: 12",
+     "summary": "Article URL: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html Comments URL: https://news.ycombinator.com/item?id=50846306 Points: 51 # Comments: 17",
      "source": "Hacker News",
      "zh": "Breaking HDCP 2.x – Part 1: Keys in the Firmware"
     },
@@ -1984,22 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
      "source": "TechCrunch",
      "zh": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman"
-    },
-    {
-     "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
-     "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
-     "pubDate": "Thu, 10 Dec 2026 22:24:02 +0000",
-     "summary": "Article URL: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/ Comments URL: https://news.ycombinator.com/item?id=50845570 Points: 77 # Comments: 25",
-     "source": "Hacker News",
-     "zh": "Foreign Hackers Reportedly Breached U.S. Cyber Command"
-    },
-    {
-     "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch)",
-     "link": "https://www.techmeme.com/261210/p50#a261210p50",
-     "pubDate": "Thu, 10 Dec 2026 17:10:00 -0500",
-     "summary": "Julie Bort / TechCrunch : Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ &nbsp; &mdash;&nbsp; Rogo, which offers AI-powered financial analysis tools for investment banks and other money ma",
-     "source": "Techmeme",
-     "zh": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch)"
     }
    ]
   },
@@ -2024,6 +2024,14 @@ window.INDUSTRY_DATA = {
      "summary": "Meta's Muse AI agent has been available inside WhatsApp for a while, where you can chat with it like you can with any other contact. But its functionality inside WhatsApp will soon be expanded significantly, according to what a tipster on X has found today hidden in unreleased code from WhatsApp for",
      "source": "GSMArena",
      "zh": "Meta's Muse AI agent will soon be able to send WhatsApp messages for you"
+    },
+    {
+     "title": "派早报：小米推出多款新品等",
+     "link": "https://sspai.com/post/120372",
+     "pubDate": "Fri, 11 Dec 2026 08:43:14 +0800",
+     "summary": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。 查看全文",
+     "source": "少数派",
+     "zh": "派早报：小米推出多款新品等"
     },
     {
      "title": "You’ll soon be vibe coding too, whether you know it or not",
@@ -2240,14 +2248,6 @@ window.INDUSTRY_DATA = {
      "summary": "It's the latest place you can integrate Photoshop and the like into your AI workflows.",
      "source": "Engadget",
      "zh": "Adobe announces integration with Meta's Muse AI agent"
-    },
-    {
-     "title": "Huawei Watch Air hands-on",
-     "link": "https://www.gsmarena.com/huawei_watch_air_handson-news-75863.php",
-     "pubDate": "Thu, 10 Dec 2026 20:02:02 +0100",
-     "summary": "This is the Huawei Watch Air, which Huawei made global earlier today. It's a take on the company's popular Watch Fit series but with emphasis on the design and refinement. Priced at £380/€430 with the silicone strap (£420/€480 with a Milanese strap), the Watch Air ships with a magnetic charger with ",
-     "source": "GSMArena",
-     "zh": "Huawei Watch Air hands-on"
     }
    ]
   },
@@ -2258,52 +2258,92 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "刘成任海南省旅游投资集团总经理",
-     "link": "https://finance.eastmoney.com/news/1416,202612113953237872.html",
-     "pubDate": "Fri, 11 Dec 2026 09:19:50 +0800",
-     "summary": "近日，海南省旅游投资集团有限公司公告称，根据《海南省人民政府关于王媛等职务任免的通知》（琼人字〔2026〕23 号）、《海南省国有资产监督管理委员会关于刘成等职务任免的通知》（琼国资干〔2026〕67号）文件精神，经公司2026年第一届董事会第17次会议审议通过，委派刘成为公司董事，任刘成为公司总经理；任周俊为公司副总经理。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "刘成任海南省旅游投资集团总经理"
+     "title": "A股三大指数集体低开，创业板早盘跌超3%，算力硬件下挫、“易中天”大跌，恒指、恒科指均跌超2%，科网股普跌",
+     "link": "https://wallstreetcn.com/articles/3787864",
+     "pubDate": "Fri, 11 Dec 2026 09:45:48 +0800",
+     "summary": "A股、港股早盘集体下跌，AI硬件、芯片半导体等科技股调整，此前亚太股市亦大跌，日经225指数跌超3%，韩国KOSPI指数跌近4%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 12月11日，A股早盘大幅低开，三大股指集体下跌，创业板跌超3%，光模块、光通信、存储芯片、电路板等算力硬件股集体调整，“易中天”大跌超5%。贵金属、基本金属亦大跌，跟随隔夜国际黄金、白银的跌势。餐饮旅游、旅游出行、线下消费等大消费板块活跃。 港股亦低开低走，恒指、恒科指早盘双双跌超2%，权重科网股普跌，快手、腾讯、阿里、京东、小米等",
+     "source": "华尔街见闻",
+     "zh": "A股三大指数集体低开，创业板早盘跌超3%，算力硬件下挫、“易中天”大跌，恒指、恒科指均跌超2%，科网股普跌"
     },
     {
-     "title": "深南电路：融资净偿还849.02万元，融资余额15.56亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113953236712.html",
-     "pubDate": "Fri, 11 Dec 2026 09:19:47 +0800",
-     "summary": "交易所最新数据显示， 深南电路 于2026年12月10日获融资买入2.92亿元，融资偿还3.01亿元， 当日融资净偿还849.02万元。 目前，该股融资余额15.56亿，占流通市值比例为1.03%。 该股当日融券卖出2600股，融券偿还4300股， 融券净偿还1700股。 目前，该股融券余量4.35万股，融券余额983.63万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而",
+     "title": "分析师：美国财富效应“强大且可能被低估”",
+     "link": "https://finance.eastmoney.com/news/1351,202612113953254818.html",
+     "pubDate": "Fri, 11 Dec 2026 09:41:23 +0800",
+     "summary": "联邦投资 管理公司高级投资组合经理约翰·谢尔曼指出，目前美国公众持有的股票投资占总财富的35%，而 房地产 投资仅占27%——这是美联储自1950年代以来的数据中，股票占比领先幅度最大的一次。针对美国消费者支出前景的争论，谢尔曼在一份报告中指出，整体良好的资产负债表状况正在支撑消费者的消费意愿。消费者之所以能超出支出预期，并非因为收入或就业形势更强劲，而是因为长达二十年的资产增值已将家庭资产负债表推升至历史高位，尤其是在股票方面。“这种财富效应非常强大，且很可能被低估了。”不过，他表示，一旦市场形势逆转，这种对支出的支撑很容易转变为阻碍。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "深南电路：融资净偿还849.02万元，融资余额15.56亿元"
+     "zh": "分析师：美国财富效应“强大且可能被低估”"
     },
     {
-     "title": "润建股份：融资净买入849.13万元，融资余额4.56亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113953236611.html",
-     "pubDate": "Fri, 11 Dec 2026 09:19:45 +0800",
-     "summary": "交易所最新数据显示， 润建股份 于2026年12月10日获融资买入4846.02万元，融资偿还3996.89万元， 当日融资净买入849.13万元。 目前，该股融资余额4.56亿，占流通市值比例为4.26%。 该股当日融券卖出3200股，融券偿还1.58万股， 融券净偿还1.26万股。 目前，该股融券余量6.17万股，融券余额305.42万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全",
+     "title": "【新华解读】推动房地产发展新模式基础制度平稳落地 努力稳住房地产市场",
+     "link": "https://finance.eastmoney.com/news/11261,202612113953254749.html",
+     "pubDate": "Fri, 11 Dec 2026 09:40:52 +0800",
+     "summary": "新华财经北京12月11日电（记者高婷） 12月9日至10日举行的中央经济工作会议强调，构建 房地产 发展新模式是推动经济转型发展的一项重要举措，要坚定不移控增量、分类施策去库存，完善住房需求支持政策，鼓励地方积极探索城市更新可持续发展模式， 推动 房地产 发展新模式基础制度平稳落地 ，努力稳住 房地产 市场。 受访业内人士分析，构建房地产发展新模式不仅是推动经济转型发展的重要举措，也是实现行业自身新旧动能转换的关键。2027年，房地产市场将处在新旧模式转换的关键窗口期，整体呈现“ 总量探底、结构重构、区域分化 ”特征。 新模式将推动经济转型发展、行业自身新旧动能转换 记者梳理发现，2025年中",
      "source": "东方财富股票",
-     "zh": "润建股份：融资净买入849.13万元，融资余额4.56亿元"
+     "zh": "【新华解读】推动房地产发展新模式基础制度平稳落地 努力稳住房地产市场"
     },
     {
-     "title": "奥普光电：融资净偿还4405.39万元，融资余额4.89亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113953236514.html",
-     "pubDate": "Fri, 11 Dec 2026 09:19:43 +0800",
-     "summary": "交易所最新数据显示， 奥普光电 于2026年12月10日获融资买入1.10亿元，融资偿还1.54亿元， 当日融资净偿还4405.39万元。 目前，该股融资余额4.89亿，占流通市值比例为4.78%。 该股当日融券卖出100股，融券偿还1.45万股， 融券净偿还1.44万股。 目前，该股融券余量6.64万股，融券余额282.8万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而",
+     "title": "京东物流(02618.HK)连续7日回购，累计斥资1.12亿港元",
+     "link": "https://finance.eastmoney.com/news/11223,202612113953256151.html",
+     "pubDate": "Fri, 11 Dec 2026 09:40:00 +0800",
+     "summary": "证券时报·数据宝统计， 京东物流 在港交所公告显示，12月10日以每股8.650港元至8.995港元的价格 回购295.86万股，回购金额达2624.04万港元 。该股当日收盘价8.915港元，上涨2.65%，全天成交额1.65亿港元。 自12月2日以来公司已 连续7日进行回购，合计回购1290.28万股，累计回购金额1.12亿港元 。 其间该股累计上涨1.13%。 今年以来该股 累计进行38次回购，合计回购7656.83万股，累计回购金额9.20亿港元 。（数据宝） 京东物流 回购明细 日期 回购股数 （万股） 回购最高价 （港元） 回购最低价 （港元） 回购金额 （万港元） 2026.12",
      "source": "东方财富股票",
-     "zh": "奥普光电：融资净偿还4405.39万元，融资余额4.89亿元"
+     "zh": "京东物流(02618.HK)连续7日回购，累计斥资1.12亿港元"
     },
     {
-     "title": "亨通光电成立光芯互联科技子公司",
-     "link": "https://finance.eastmoney.com/news/11219,202612113953238063.html",
-     "pubDate": "Fri, 11 Dec 2026 09:19:43 +0800",
-     "summary": "企查查APP显示，近日，江苏亨通光芯互联科技有限公司成立，经营范围包含：光 电子 器件制造；光 电子 器件销售；五金产品制造；五金产品研发； 通信设备 制造等。企查查股权穿透显示，该公司由 亨通光电 全资持股。 （文章来源：人民财讯）",
+     "title": "国家统计局：2026年全年粮食再获丰收、连续三年稳定在1.4万亿斤以上",
+     "link": "https://finance.eastmoney.com/news/1352,202612113953254915.html",
+     "pubDate": "Fri, 11 Dec 2026 09:40:00 +0800",
+     "summary": "国家统计局农村司司长魏锋华解读粮食生产情况。2026年，虽然局部地区遭遇高温干旱、台风和强降雨天气，对粮食生产造成一定影响，但全国大部农区光温水匹配良好，气象条件总体利于粮食作物生长发育和产量形成。各地深入推进粮油作物大面积单产提升行动和玉米大豆单产提升工程，选育推广优良品种，大力应用合理密植、高性能机具等技术装备，水肥一体化推广面积持续增加，推动良田良种良机良法集成增效，促进粮食单产水平持续提升。全国粮食单产首次突破400公斤，达402.7公斤/亩，每亩产量比上年增加3.6公斤，增长0.9%。 2026年，全年粮食再获丰收、连续三年稳定在1.4万亿斤以上，为应对复杂严峻外部环境、保障经济稳定",
      "source": "东方财富股票",
-     "zh": "亨通光电成立光芯互联科技子公司"
+     "zh": "国家统计局：2026年全年粮食再获丰收、连续三年稳定在1.4万亿斤以上"
     },
     {
-     "title": "瑞德智能：融资净买入33.34万元，融资余额1.37亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113953236473.html",
-     "pubDate": "Fri, 11 Dec 2026 09:19:42 +0800",
-     "summary": "交易所最新数据显示， 瑞德智能 于2026年12月10日获融资买入225.01万元，融资偿还191.67万元， 当日融资净买入33.34万元。 目前，该股融资余额1.37亿，占流通市值比例为8.66%。 该股当日融券卖出1200股，融券偿还100股， 融券净卖出1100股。 目前，该股融券余量9000股，融券余额14.12万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引",
+     "title": "港股黄金股走弱 紫金黄金国际跌超5%",
+     "link": "https://finance.eastmoney.com/news/11223,202612113953254350.html",
+     "pubDate": "Fri, 11 Dec 2026 09:38:59 +0800",
+     "summary": "截至发稿， 紫金黄金国际 (02259.HK)跌5.70%， 潼关黄金 (00340.HK)跌5.68%， 赤峰黄金 (06693.HK)跌5.24%， 山东黄金 (01787.HK)跌5.14%， 招金矿业 (01818.HK)跌5.01%。 消息面上，隔夜现货 黄金 跌3.91%、 白银 跌8.18%，加息预期升温。 （文章来源：财联社）",
      "source": "东方财富股票",
-     "zh": "瑞德智能：融资净买入33.34万元，融资余额1.37亿元"
+     "zh": "港股黄金股走弱 紫金黄金国际跌超5%"
+    },
+    {
+     "title": "天奈科技：终止20亿元眉山生产基地项目并注销子公司",
+     "link": "https://finance.eastmoney.com/news/11134,202612113953256328.html",
+     "pubDate": "Fri, 11 Dec 2026 09:38:00 +0800",
+     "summary": "21财经12月11日电， 天奈科技 (688116.SH)公告，终止投资约20亿元的 锂 电材料眉山生产基地项目，注销全资子公司天奈（眉山）材料科技有限公司。项目原计划建设年产12万吨导电浆料及1.55万吨碳管纯化产线，至今未开展实质性建设。因行业技术升级加速，传统多壁碳纳米管产品市场收缩，公司转向聚焦单壁碳纳米管高附加值产品布局。截至2026年9月30日，眉山子公司总资产2203.04万元，净资产193.10万元，无营业收入，净利润-62.12万元。终止投资可避免大额资本开支，改善现金流，不影响公司正常经营。 （文章来源：南方财经网）",
+     "source": "东方财富股票",
+     "zh": "天奈科技：终止20亿元眉山生产基地项目并注销子公司"
+    },
+    {
+     "title": "奉劝天下的父母，你要相信人各有命，只要把孩子养大了，就不要整天为孩子担心工作、生活和婚姻，都是带着使命来的，别人是无法改变的",
+     "link": "http://www.eeo.com.cn/2026/1211/1109354.shtml",
+     "pubDate": "Fri, 11 Dec 2026 09:30:02 +0800",
+     "summary": "很多父母把自己未实现的遗憾、对人生的设想，强加在孩子身上，却忘了孩子是独立的个体，他们有自己的天赋、热爱和使命。",
+     "source": "经济观察网",
+     "zh": "奉劝天下的父母，你要相信人各有命，只要把孩子养大了，就不要整天为孩子担心工作、生活和婚姻，都是带着使命来的，别人是无法改变的"
+    },
+    {
+     "title": "12月11日集合竞价：西安饮食5连板 峨眉山Ａ3连板",
+     "link": "https://stock.eastmoney.com/news/11752,202612113953242282.html",
+     "pubDate": "Fri, 11 Dec 2026 09:27:12 +0800",
+     "summary": "12月11日，三大指数集体低开，上证指数低开0.99%，深证成指低开2.07%，创业板指低开2.78%。板块方面， 餐饮 领涨， 西安饮食 涨9.99%， 自然景区 、 人力资源服务 等开盘涨幅居前。 个股方面，3股竞价涨停，其中 西安饮食 5连板、峨眉山Ａ3连板、 传智教育 首板。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担",
+     "source": "东方财富资讯",
+     "zh": "12月11日集合竞价：西安饮食5连板 峨眉山Ａ3连板"
+    },
+    {
+     "title": "两市融资余额增加87.11亿元",
+     "link": "http://www.eeo.com.cn/2026/1211/1121194.shtml",
+     "pubDate": "Fri, 11 Dec 2026 09:26:11 +0800",
+     "summary": "【两市融资余额增加87.11亿元】截至12月10日，上交所融资余额报11545.27亿元，较前一交易日增加54.32亿元；深交所融资余额报10440.5亿元，较前一交易日增加32.79亿元；两市合计21985.77亿元，较前一交易日增加87.11亿元。(中新经纬APP)",
+     "source": "经济观察网",
+     "zh": "两市融资余额增加87.11亿元"
+    },
+    {
+     "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+     "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+     "pubDate": "Fri, 11 Dec 2026 01:23:09 GMT",
+     "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
+     "source": "Financial Times",
+     "zh": "Stocks slide and dollar surges after Fed signals further rate rises"
     },
     {
      "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
@@ -2434,14 +2474,6 @@ window.INDUSTRY_DATA = {
      "zh": "GameStop’s stock drops 13% after the company proposes more than doubling its share count"
     },
     {
-     "title": "12月11日投资日历 | A股与港交所同日调样",
-     "link": "https://finance.eastmoney.com/news/11848,202612113953024921.html",
-     "pubDate": "Fri, 11 Dec 2026 08:12:01 +0800",
-     "summary": "（1）央行12月10日开展2445亿元隔夜逆回购操作，对冲当日到期量后净投放约20亿元。 （2）IDCC2026中国智算产业大会算电协同年会于12月11日在北京首钢会展中心1号馆举办。 （3）第二十二届中国（国际）调味品及食品配料博览会于12月11日至13日在广州中国进出口商品交易会展馆举办。 （4）2026 传感器 大会于12月11日至12日在郑州国际会展中心及郑州高新区举行，主题为“感知世界，智创未来”。 （5）2026大湾区 农产品 交易会暨土特产精品博览会于12月11日至13日在广州广交会展馆B区举行。 （6）2026第十届华南宠物用品展览会于12月11日至13日在广州中国进出口商品交",
-     "source": "东方财富资讯",
-     "zh": "12月11日投资日历 | A股与港交所同日调样"
-    },
-    {
      "title": "Rogo raises $400m for financial services AI OS",
      "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Fri, 11 Dec 2026 00:01:00 GMT",
@@ -2464,38 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
      "source": "MarketWatch",
      "zh": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out"
-    },
-    {
-     "title": "Live Ventures details SEC matter resolved as fiscal 2026 operating loss includes $17.5M goodwill impairments",
-     "link": "https://seekingalpha.com/news/4681455-live-ventures-details-sec-matter-resolved-as-fiscal-2026-operating-loss-includes-17_5m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 18:29:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Live Ventures details SEC matter resolved as fiscal 2026 operating loss includes $17.5M goodwill impairments"
-    },
-    {
-     "title": "Flaherty & Crumrine Dynamic Preferred and Income Fund declares $0.1314 dividend",
-     "link": "https://seekingalpha.com/news/4681454-flaherty-and-crumrine-dynamic-preferred-and-income-fund-declares-0_1314-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 18:26:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Flaherty & Crumrine Dynamic Preferred and Income Fund declares $0.1314 dividend"
-    },
-    {
-     "title": "Flaherty & Crumrine Total Return Fund Inc declares $0.1067 dividend",
-     "link": "https://seekingalpha.com/news/4681453-flaherty-and-crumrine-total-return-fund-inc-declares-0_1067-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 18:25:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Flaherty & Crumrine Total Return Fund Inc declares $0.1067 dividend"
-    },
-    {
-     "title": "Flaherty & Crumrine Preferred and Income Securities Fund Incorporated declares $0.1046 dividend",
-     "link": "https://seekingalpha.com/news/4681452-flaherty-and-crumrine-preferred-and-income-securities-fund-incorporated-declares-0_1046?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 18:25:13 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Flaherty & Crumrine Preferred and Income Securities Fund Incorporated declares $0.1046 dividend"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 08:32:10",
+ "generated_at": "2026/12/11 08:52:00",
  "recent_days": 7,
  "industries": [
   {
@@ -466,14 +466,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nscale stops construction at its Monarch datacentre site"
     },
     {
-     "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
-     "link": "https://newsletter.semianalysis.com/p/vlsi2026",
-     "pubDate": "Thu, 10 Dec 2026 02:40:53 GMT",
-     "summary": "VLSI 2026 Roundup",
-     "source": "SemiAnalysis",
-     "zh": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More"
-    },
-    {
      "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
      "link": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
      "pubDate": "Wed, 09 Dec 2026 22:00:00 +0000",
@@ -496,6 +488,14 @@ window.INDUSTRY_DATA = {
      "summary": "Said Akar, joined the PDF Solutions executive management team in 2003 when his company, IDS Software Systems Inc. (IDS) was acquired. IDS, much like PDF’s early solutions, provided yield management software used by manufacturers to improve overall yields. Since then, Said became General Manager and ",
      "source": "SemiWiki",
      "zh": "CTO Interview with Said Akar of PDF Solutions"
+    },
+    {
+     "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
+     "link": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
+     "pubDate": "Wed, 09 Dec 2026 14:59:26 +0000",
+     "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications"
     }
    ]
   },
@@ -1498,12 +1498,36 @@ window.INDUSTRY_DATA = {
      "zh": "European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows"
     },
     {
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+    },
+    {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
      "source": "SpaceNews",
      "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+    },
+    {
+     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
+     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
     },
     {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
@@ -1520,22 +1544,6 @@ window.INDUSTRY_DATA = {
      "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
-    },
-    {
-     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
-     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
-     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
-    },
-    {
-     "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-     "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-     "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
-     "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
     }
    ]
   },
@@ -1754,12 +1762,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "通用汽车新专利：自动驾驶帮你应对“乱停车”“停车难”",
+     "link": "https://www.ithome.com/1/040/229.htm",
+     "pubDate": "Fri, 11 Dec 2026 00:28:04 GMT",
+     "summary": "IT之家 12 月 11 日消息，当地时间 10 日，据外媒 Carscoops 报道，根据通用汽车于 2025 年 5 月提交、2026 年 11 月公布的美国专利商标局专利申请，通用汽车计划开发一套 优化停车场管理、协调车辆进出场 的控制系统。 这项专利的核心思路并不复杂：让车辆前后串联停放，允许部分车辆被其他车辆挡住，从而增加可用车位， 再由通用汽车的自动驾驶技术负责调动车辆 。 这套方案有望解决人口密集地区的停车难题，适用对象不仅包括拥有停车楼和停车场的客户，也包括管理着大量车辆的企业。 通用汽车设想， 自动驾驶汽车以及部分半自动驾驶汽车能够彼此识别，同时识别不具备自动驾驶功能的车辆 ",
+     "source": "IT之家",
+     "zh": "通用汽车新专利：自动驾驶帮你应对“乱停车”“停车难”"
+    },
+    {
+     "title": "曝三星为 Galaxy AI 付费积分设有效期，买多了用不完恐会清零",
+     "link": "https://www.ithome.com/1/040/228.htm",
+     "pubDate": "Fri, 11 Dec 2026 00:24:35 GMT",
+     "summary": "IT之家 12 月 11 日消息，科技媒体 SammyGuru 昨日（12 月 10 日）发布博文，通过挖掘 One UI 9.5 Beta 更新代码， 发现 Galaxy AI 的付费积分可能设置了有效期，恐无法永久有效。 IT之家此前报道，Galaxy AI 是三星为 Galaxy 手机、平板、穿戴设备开发的一套 AI 功能，于 2024 年 1 月随 Galaxy S24 系列首次推出。 而三星可能会在明年登场的 Galaxy S27 系列旗舰手机中，同步推出 Galaxy AI Premium 付费订阅服务，现有代码显示起步月费为 4.99 美元 （IT之家注：现汇率约合 33.4 元",
+     "source": "IT之家",
+     "zh": "曝三星为 Galaxy AI 付费积分设有效期，买多了用不完恐会清零"
+    },
+    {
+     "title": "Edge AI Daily 早报（12月11日）",
+     "link": "https://www.tmtpost.com/8236601.html",
+     "pubDate": "Fri, 11 Dec 2026 08:24:05 +0800",
+     "summary": "英伟达黄仁勋赴国会就AI芯片出口管制与供应链追踪作证，合规从交付前延伸至出货后。博通Q4营收354亿美元，AI营收目标上调至1250亿美元。谷歌将Gemini 4接入Notebook与第三方智能体，企业控制层竞争升温；Anthropic与OpenAI提出WAG数字身份，Anthropic Explore、OpenAI Dots外呼与暴力风险干预、AWS AgentCore payments推进代理执行与治理。谷歌三星智能眼镜上市，ChatGPT与Gemini居苹果应用榜前二。深圳9810打通跨境电商数据，高盛看多中国股市，Meta Muse在香港接入本地平台。",
+     "source": "钛媒体",
+     "zh": "Edge AI Daily 早报（12月11日）"
+    },
+    {
      "title": "新一轮「百镜大战」即将到来，雷鸟与乐奇开启决战时刻",
      "link": "https://www.huxiu.com/article/4912631.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 08:22:48 +0800",
      "summary": "本文来自微信公众号： 潮涌AI ，作者：潮涌AI编辑部，原文标题：《新一轮「百镜大战」即将到来，雷鸟与乐奇开启决战时刻》 隐秘在AI叙事里快一年的AI眼镜，最近又频频出招。 12月8日，雷鸟创新宣布完成数亿元C轮融资，德礼高、广发信德、香江智景等参与投资。同一天，AR光学与整机厂商莫界科技也披露数亿元B轮融资，联想创投和两地国资入局。 资本叙事并没有只押注整机品牌。 雷鸟投资方里的德礼高做眼镜设计、制造与分销，拿下B轮融资的莫界科技提供光学能力，加上运营商、互联网大厂和车企，眼镜行业的牌桌上已坐满不同来路的玩家。 新品也在同一周挤进来。小米AI眼镜Pro定在12月10日晚发布；三星与谷歌联合G",
      "source": "虎嗅",
      "zh": "新一轮「百镜大战」即将到来，雷鸟与乐奇开启决战时刻"
+    },
+    {
+     "title": "本田“半世纪来最年轻”新任社长四灶真人：希望为公司重振青春活力",
+     "link": "https://www.ithome.com/1/040/227.htm",
+     "pubDate": "Fri, 11 Dec 2026 00:19:16 GMT",
+     "summary": "IT之家 12 月 11 日消息，据路透社报道，面对发展速度更快的中国竞争对手，当地时间 10 日，本田宣布 49 岁的工程师四灶真人（四竈真人）出任新任社长。四灶真人将成为本田 半个多世纪以来最年轻的社长 。他希望让本田重新焕发“年轻活力”，找回“自由、开放的精神”。 四灶真人（左）拥有 自动驾驶技术研发背景 ，将于 2027 年 4 月接替三部敏宏（右）出任社长，三部敏宏则转任会长。“我认为，自己的职责是让管理层能够迅速应对变化，并具备高度的灵活性。” 此次换帅正值本田努力走出 上市以来首次年度亏损 之际。此前，电动汽车业务的大额减值以及中国市场销量疲软，使本田遭遇经营困境。 电动汽车业务",
+     "source": "IT之家",
+     "zh": "本田“半世纪来最年轻”新任社长四灶真人：希望为公司重振青春活力"
     },
     {
      "title": "算力倒逼大厂集权",
@@ -1834,30 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle"
     },
     {
-     "title": "微软为经典游戏《上古卷轴 3：晨风》加入 XBOX 成就系统，提供 50 项成就",
-     "link": "https://www.ithome.com/1/040/223.htm",
-     "pubDate": "Thu, 10 Dec 2026 23:57:23 GMT",
-     "summary": "IT之家 12 月 11 日消息，微软宣布为 B 社旗下发行超过 20 年的经典角色扮演游戏《上古卷轴 3：晨风（The Elder Scrolls III：Morrowind）》正式加入 XBOX 成就系统，玩家现在可以在游戏中解锁 50 项成就，累计获得 1000 点 Gamerscore 成就分数。 公开信息显示，《上古卷轴 3：晨风》最初于 2002 年发售，此次更新是该游戏首次正式支持 XBOX &nbsp;成就系统。新增的 50 项成就涵盖主线剧情、派系加入、角色成长，以及《审判席（Tribunal）和》《血月（Bloodmoon）》两部扩展内容。玩家可以通过加入不同公会、将角色提",
-     "source": "IT之家",
-     "zh": "微软为经典游戏《上古卷轴 3：晨风》加入 XBOX 成就系统，提供 50 项成就"
-    },
-    {
-     "title": "零门槛玩转自动化：谷歌 Chrome 浏览器升级 AI 体验，帮你比价、查资料等",
-     "link": "https://www.ithome.com/1/040/222.htm",
-     "pubDate": "Thu, 10 Dec 2026 23:55:49 GMT",
-     "summary": "IT之家 12 月 11 日消息，谷歌昨日（12 月 10 日）发布博文，宣布为桌面版 Chrome 浏览器中的 Gemini 推出三项 AI skill 技能更新，即日起已逐步推送。 IT之家注：AI skill 是可重复使用的指令集，用来让 Gemini 稳定完成特定任务。用户此前只能手动编写，现在只需用日常语言描述想要的功能，Gemini 便会自动生成，并在过程中追问细节，确保结果符合预期。 自 AI skill 推出以来，用户已创建数百万个技能，用于比较商品、总结研究资料等重复性网页任务。 第一项更新是参考文件。 用户不必再在提示词里长篇说明，可以在 skill 里附加参考文件，例如团",
-     "source": "IT之家",
-     "zh": "零门槛玩转自动化：谷歌 Chrome 浏览器升级 AI 体验，帮你比价、查资料等"
-    },
-    {
-     "title": "国铁联合白云机场推出“经广飞 · 广湛畅行”活动，粤西民众去广州坐飞机可享高铁或机票折扣",
-     "link": "https://www.ithome.com/1/040/221.htm",
-     "pubDate": "Thu, 10 Dec 2026 23:52:43 GMT",
-     "summary": "IT之家 12 月 11 日消息，据央视新闻报道，中国铁路广州局集团有限公司联合广州白云机场推出了“经广飞 · 广湛畅行”活动，12 月 31 日前符合条件的旅客可享受指定广湛高铁车次票价 8 折等优惠。 据报道，两类旅客可参与“经广飞 · 广湛畅行”活动： 48 小时内搭乘广湛高铁指定车次 从粤西地区抵达广州站或广州白云站，且持有当日白云机场出港机票的旅客； 持有当日白云机场抵达机票 ，48 小时内从广州站、广州白云站搭乘广湛高铁指定车次前往粤西地区的旅客。 除优惠福利外，铁路广州局还对空铁联运换乘流程进行了优化。广州白云站新增空铁联运宣传提示牌，在出站层等关键点位配备电子屏滚动播报服务信息",
-     "source": "IT之家",
-     "zh": "国铁联合白云机场推出“经广飞 · 广湛畅行”活动，粤西民众去广州坐飞机可享高铁或机票折扣"
-    },
-    {
      "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
      "link": "https://www.techmeme.com/261210/p52#a261210p52",
      "pubDate": "Thu, 10 Dec 2026 18:45:00 -0500",
@@ -1869,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
      "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
      "pubDate": "Thu, 10 Dec 2026 23:32:35 +0000",
-     "summary": "Article URL: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html Comments URL: https://news.ycombinator.com/item?id=50846306 Points: 15 # Comments: 4",
+     "summary": "Article URL: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html Comments URL: https://news.ycombinator.com/item?id=50846306 Points: 23 # Comments: 8",
      "source": "Hacker News",
      "zh": "Breaking HDCP 2.x – Part 1: Keys in the Firmware"
     },
@@ -1933,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
      "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
      "pubDate": "Thu, 10 Dec 2026 22:24:02 +0000",
-     "summary": "Article URL: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/ Comments URL: https://news.ycombinator.com/item?id=50845570 Points: 67 # Comments: 16",
+     "summary": "Article URL: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/ Comments URL: https://news.ycombinator.com/item?id=50845570 Points: 73 # Comments: 18",
      "source": "Hacker News",
      "zh": "Foreign Hackers Reportedly Breached U.S. Cyber Command"
     },
@@ -1984,14 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bloomberg : AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction &nbsp; &mdash;&nbsp; Instinct, a buzzy personal AI assistant company that works inside of Apple Inc.'s iMessage, is expanding to",
      "source": "Techmeme",
      "zh": "AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg)"
-    },
-    {
-     "title": "Bring back netbooks please",
-     "link": "https://jetgirl.art/bring-back-netbooks-please/",
-     "pubDate": "Thu, 10 Dec 2026 20:48:43 +0000",
-     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 133 # Comments: 162",
-     "source": "Hacker News",
-     "zh": "Bring back netbooks please"
     }
    ]
   },
@@ -2250,6 +2258,78 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "中金：联合解读中央经济工作会议",
+     "link": "https://hk.eastmoney.com/news/1797,202612113953035298.html",
+     "pubDate": "Fri, 11 Dec 2026 08:39:02 +0800",
+     "summary": "中央经济工作会议12月9日至10日在北京举行[1]。本次会议强调破除堵点卡点，以加力稳就业、防风险。我们预计明年宏观政策在总量温和扩张的同时更重提效，财政或更重盘活存量、优化结构，货币在总量进一步宽松的同时更重融资结构优化，同时强调重大政策调整充分听取意见，留出过渡时间。会议把就业优先与扩大内需并列摆在突出位置，实施稳岗扩容提质行动，发挥中小微企业和服务业吸纳就业的作用，并监测应对 人工智能 对就业的影响。会议强调要“主动适应引领新一轮科技革命和产业变革”，表述更加积极，对科技创新的发展信心更足。防风险重要性亦提升，重点是 房地产 新模式平稳落地、地方债务有序化解和资本市场稳定运行。 会议强调",
+     "source": "东方财富股票",
+     "zh": "中金：联合解读中央经济工作会议"
+    },
+    {
+     "title": "李氏大药厂：12月10日斥资10万港元回购10万股",
+     "link": "https://finance.eastmoney.com/news/11223,202612113953036018.html",
+     "pubDate": "Fri, 11 Dec 2026 08:38:00 +0800",
+     "summary": "21财经12月11日电， 李氏大药厂 （00950.HK）发布翌日披露报表，12月10日回购10万股，每股最高回购价1港元，每股最低回购价1港元，付出的总代价为10万港元。购回股份拟注销。 （文章来源：南方财经网）",
+     "source": "东方财富股票",
+     "zh": "李氏大药厂：12月10日斥资10万港元回购10万股"
+    },
+    {
+     "title": "Organigram acquisition of Aurora Cannabis backed by ISS, Glass Lewis",
+     "link": "https://seekingalpha.com/news/4681456-organigram-acquisition-aurora-cannabis-backed-iss-glass-lewis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 19:37:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Organigram acquisition of Aurora Cannabis backed by ISS, Glass Lewis"
+    },
+    {
+     "title": "中金：资本市场长期、稳进趋势有望延续 关注三个领域",
+     "link": "https://finance.eastmoney.com/news/11383,202612113953034531.html",
+     "pubDate": "Fri, 11 Dec 2026 08:36:29 +0800",
+     "summary": "中金公司 解读2026年中央经济工作会议。展望后市，近期高规格会议多次强调稳市建设，有望强化A股市场偏底部支撑，资本市场长期、稳进趋势有望延续。结合此次会议精神，中期可关注政策支持下的新型基础设施投资，科技成长以及内需修复三个领域：（1）新型基础设施建设，会议提出加快推进“十五五”规划重大工程和“六张网”建设，叠加适度宽松的货币政策对重点领域的支持，电网、算力网等相关领域有望迎来投资机遇。 （2）科技创新，会议强调“主动适应引领新一轮科技革命和产业变革”“推动科技创新和产业创新深度融合”，并提出“深入推进‘ 人工智能 +’行动”，科技创新政策导向进一步强化。建议持续关注国产AI链，包括国产算力",
+     "source": "东方财富股票",
+     "zh": "中金：资本市场长期、稳进趋势有望延续 关注三个领域"
+    },
+    {
+     "title": "【调研快报】固高科技接待深圳以撒投资等5家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612113953033711.html",
+     "pubDate": "Fri, 11 Dec 2026 08:36:25 +0800",
+     "summary": "固高科技 12月11日公告称， 12月10日 接待深圳以撒投资 等5家机构 调研。 接待人员包括董事会秘书 李小虎。 公司就以下问题进行了回复： 1、公司基本情况介绍 公司主要产品是控制器、驱动器等电控部件与运控系统。公司产品服务于 半导体 /泛 半导体 设备、数控机床、工业激光、3C 自动化设备 等机电设备。 公司整体归类为工控企业。公司产品技术路线是通用运动控制(GMC),GMC并不局限用于工业装备控制,但目前公司营收绝大部分来自工业装备... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立",
+     "source": "东方财富股票",
+     "zh": "【调研快报】固高科技接待深圳以撒投资等5家机构调研"
+    },
+    {
+     "title": "中信证券：流动性扰动缓解 金价底部确认",
+     "link": "https://finance.eastmoney.com/news/11253,202612113953035991.html",
+     "pubDate": "Fri, 11 Dec 2026 08:36:00 +0800",
+     "summary": "人民财讯12月11日电， 中信证券 研报指出，随着跨资产联动以及紧缩情绪激化带来的流动性扰动缓解，3500美元/盎司或将构成金价的阶段性底部。展望未来，投资需求韧性修复叠加央行购金稳中有进，预计2027年金价中枢有望全面站上4000美元/盎司。基于历史复盘，研报认为若美股二次探底，基于流动性冲击的特征、美元与利率走弱的判断以及前期已调整的现实，金价有望在前期底部走出迅速触底回升的走势。重视 黄金 板块的全面配置机遇。 （文章来源：证券时报网）",
+     "source": "东方财富股票",
+     "zh": "中信证券：流动性扰动缓解 金价底部确认"
+    },
+    {
+     "title": "今日看点｜上证50、上证180、科创50、科创100等指数样本将调整",
+     "link": "http://www.eeo.com.cn/2026/1211/1121139.shtml",
+     "pubDate": "Fri, 11 Dec 2026 08:35:19 +0800",
+     "summary": "近日，上交所公告称，根据指数编制规则，上交所和中证指数有限公司决定对上证50、上证180、科创50、科创100等指数的样本进行调整，于12月11日收市后生效。",
+     "source": "经济观察网",
+     "zh": "今日看点｜上证50、上证180、科创50、科创100等指数样本将调整"
+    },
+    {
+     "title": "日本5年期国债收益率下跌7个基点至2%",
+     "link": "https://finance.eastmoney.com/news/1351,202612113953034614.html",
+     "pubDate": "Fri, 11 Dec 2026 08:34:57 +0800",
+     "summary": "日本5年期国债收益率下跌7个基点至2%。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "日本5年期国债收益率下跌7个基点至2%"
+    },
+    {
+     "title": "中央经济工作会议深读｜七大政策信号：内需、就业被“置顶” 向改革要动力",
+     "link": "https://finance.eastmoney.com/news/1344,202612113953032066.html",
+     "pubDate": "Fri, 11 Dec 2026 08:29:07 +0800",
+     "summary": "12月9日至10日举行的中央经济工作会议权威定调2027年经济工作。 会议干货多多，本文将从内需、就业、财政、货币、楼市、股市、改革等关键词，深读此次中央经济工作会议释放的经济信号。 内需：破除卡点堵点，把潜力变为势能 培育和激发内需潜力，依然是明年经济工作的首位。 会议提出，我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势能。要整体优化扩大内需政策，推动消费扩容提质，促进投资止跌回稳。制定实施以高质量发展促进居民增收的政策措施。优化财政金融协同促内需政策。 东方金诚首席宏观分析师王青认为，短期来看，伴随全球 人工智能 投资热潮降温，2027年我国出口增速有可能高位下行，需要内需及时顶上来；",
+     "source": "东方财富资讯",
+     "zh": "中央经济工作会议深读｜七大政策信号：内需、就业被“置顶” 向改革要动力"
+    },
+    {
      "title": "全线重挫，美股“这一次跌得不一样”！华尔街担心“美联储终结牛市”",
      "link": "https://wallstreetcn.com/articles/3787857",
      "pubDate": "Fri, 11 Dec 2026 08:23:14 +0800",
@@ -2274,60 +2354,36 @@ window.INDUSTRY_DATA = {
      "zh": "GameStop’s stock drops 13% after the company proposes more than doubling its share count"
     },
     {
+     "title": "12月11日投资日历 | A股与港交所同日调样",
+     "link": "https://finance.eastmoney.com/news/11848,202612113953024921.html",
+     "pubDate": "Fri, 11 Dec 2026 08:12:01 +0800",
+     "summary": "（1）央行12月10日开展2445亿元隔夜逆回购操作，对冲当日到期量后净投放约20亿元。 （2）IDCC2026中国智算产业大会算电协同年会于12月11日在北京首钢会展中心1号馆举办。 （3）第二十二届中国（国际）调味品及食品配料博览会于12月11日至13日在广州中国进出口商品交易会展馆举办。 （4）2026 传感器 大会于12月11日至12日在郑州国际会展中心及郑州高新区举行，主题为“感知世界，智创未来”。 （5）2026大湾区 农产品 交易会暨土特产精品博览会于12月11日至13日在广州广交会展馆B区举行。 （6）2026第十届华南宠物用品展览会于12月11日至13日在广州中国进出口商品交",
+     "source": "东方财富资讯",
+     "zh": "12月11日投资日历 | A股与港交所同日调样"
+    },
+    {
+     "title": "宁王大消息！钠电储能“整站交付”落地 行业或迎放量元年(附股)",
+     "link": "https://finance.eastmoney.com/news/11822,202612113953021624.html",
+     "pubDate": "Fri, 11 Dec 2026 08:10:30 +0800",
+     "summary": "钠离子电池 的商业化，这次走到了“整站交付”。 12月10日， 宁德时代 宣布钠电储能系统实现批量下线，首批产品完成发运、即将并网投运，钠电储能从电芯量产迈入电站级交付阶段。多家机构认为， 2027年钠电将迎平价放量窗口 ，多只概念股业绩有望高增。 钠电储能迈出规模化关键一步 据 宁德时代 储能官微消息，公司钠电储能系统近日实现批量下线，首批产品已完成发运并进入“整站交付”阶段。 今年以来， 宁德时代 攻克了硬碳电极水分控制、产气等难题，实现钠离子电芯稳定量产，基于该电芯打造的钠电储能系统支持钠电与 锂 电同尺寸、灵活切换，按一天一循环计算， 等效使用寿命长达20年 。 目前，国内首批钠电储能",
+     "source": "东方财富资讯",
+     "zh": "宁王大消息！钠电储能“整站交付”落地 行业或迎放量元年(附股)"
+    },
+    {
+     "title": "151亿净流入股票ETF！昨日ETF资金流向一览",
+     "link": "https://stock.eastmoney.com/news/11868,202612113952983861.html",
+     "pubDate": "Fri, 11 Dec 2026 08:01:02 +0800",
+     "summary": "东方财富 Choice数据显示，12月10日，ETF资金整体净流入153.28亿元，其中，股票型净流入150.98亿元。 股票型ETF中，当日净申购前3依次为：科创 半导体 ETF华夏，净申购47.68亿元；科创50ETF华夏，净申购14.65亿元；科创 半导体 设备ETF华泰柏瑞，净申购12.28亿元。 股票型ETF当日净赎回前3为：创业板ETF易方达，净赎回6.08亿元；创业板ETF广发，净赎回2.37亿元；中证1000ETF华夏，净赎回1.78亿元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东",
+     "source": "东方财富资讯",
+     "zh": "151亿净流入股票ETF！昨日ETF资金流向一览"
+    },
+    {
      "title": "Rogo raises $400m for financial services AI OS",
      "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Fri, 11 Dec 2026 00:01:00 GMT",
      "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
      "source": "Finextra",
      "zh": "Rogo raises $400m for financial services AI OS"
-    },
-    {
-     "title": "晶合集成：融资净偿还2767.02万元，融资余额11.36亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113952972517.html",
-     "pubDate": "Fri, 11 Dec 2026 07:59:31 +0800",
-     "summary": "交易所最新数据显示，晶合集成于2026年12月10日获融资买入1.14亿元，融资偿还1.42亿元， 当日融资净偿还2767.02万元。 目前，该股融资余额11.36亿，占流通市值比例为1.95%。 该股当日融券卖出3.91万股，融券偿还3.33万股， 融券净卖出5826股。 目前，该股融券余量12.5万股，融券余额361.77万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
-     "source": "东方财富股票",
-     "zh": "晶合集成：融资净偿还2767.02万元，融资余额11.36亿元"
-    },
-    {
-     "title": "科沃斯：融资净偿还2546.62万元，融资余额5.09亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113952972083.html",
-     "pubDate": "Fri, 11 Dec 2026 07:59:22 +0800",
-     "summary": "交易所最新数据显示， 科沃斯 于2026年12月10日获融资买入4131.16万元，融资偿还6677.77万元， 当日融资净偿还2546.62万元。 目前，该股融资余额5.09亿，占流通市值比例为1.55%。 该股当日融券卖出2200股，融券偿还3700股， 融券净偿还1500股。 目前，该股融券余量21.45万股，融券余额1219.85万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全",
-     "source": "东方财富股票",
-     "zh": "科沃斯：融资净偿还2546.62万元，融资余额5.09亿元"
-    },
-    {
-     "title": "永信至诚：融资净买入1560.26万元，融资余额1.04亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113952971991.html",
-     "pubDate": "Fri, 11 Dec 2026 07:59:21 +0800",
-     "summary": "交易所最新数据显示， 永信至诚 于2026年12月10日获融资买入3389.83万元，融资偿还1829.57万元， 当日融资净买入1560.26万元。 目前，该股融资余额1.04亿，占流通市值比例为4.67%。 该股当日无融券交易。目前，该股融券余量1.12万股，融券余额16.62万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用",
-     "source": "东方财富股票",
-     "zh": "永信至诚：融资净买入1560.26万元，融资余额1.04亿元"
-    },
-    {
-     "title": "慧智微：融资净买入115.19万元，融资余额1.78亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113952971853.html",
-     "pubDate": "Fri, 11 Dec 2026 07:59:20 +0800",
-     "summary": "交易所最新数据显示，慧智微于2026年12月10日获融资买入1182.75万元，融资偿还1067.56万元， 当日融资净买入115.19万元。 目前，该股融资余额1.78亿，占流通市值比例为5.02%。 该股当日融券卖出0股，融券偿还800股， 融券净偿还800股。 目前，该股融券余量2.71万股，融券余额29.31万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈",
-     "source": "东方财富股票",
-     "zh": "慧智微：融资净买入115.19万元，融资余额1.78亿元"
-    },
-    {
-     "title": "钜泉科技：融资净买入7.1万元，融资余额8500.66万元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113952971662.html",
-     "pubDate": "Fri, 11 Dec 2026 07:59:19 +0800",
-     "summary": "交易所最新数据显示， 钜泉科技 于2026年12月10日获融资买入286.53万元，融资偿还279.43万元， 当日融资净买入7.1万元。 目前，该股融资余额8500.66万，占流通市值比例为3.24%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
-     "source": "东方财富股票",
-     "zh": "钜泉科技：融资净买入7.1万元，融资余额8500.66万元"
-    },
-    {
-     "title": "必贝特：融资净买入182.08万元，融资余额1.27亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612113952971750.html",
-     "pubDate": "Fri, 11 Dec 2026 07:59:19 +0800",
-     "summary": "交易所最新数据显示，必贝特于2026年12月10日获融资买入967.03万元，融资偿还784.95万元， 当日融资净买入182.08万元。 目前，该股融资余额1.27亿，占流通市值比例为3.53%。 该股当日融券卖出800股，融券偿还0股， 融券净卖出800股。 目前，该股融券余量1600股，融券余额2.41万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户",
-     "source": "东方财富股票",
-     "zh": "必贝特：融资净买入182.08万元，融资余额1.27亿元"
     },
     {
      "title": "中央经济工作会议深读｜2027年楼市怎么走？“以新供给激发新需求”",
@@ -2346,28 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "Meta演示“大脑感知解码器”：仅凭脑部扫描重建音视频与语言，AI距离真正“读心”还有多远？"
     },
     {
-     "title": "内塔尼亚胡下台 埃森科特来了 以色列能否走出长期战争局面？",
-     "link": "https://finance.eastmoney.com/news/1344,202612113952887063.html",
-     "pubDate": "Fri, 11 Dec 2026 07:45:54 +0800",
-     "summary": "以色列国防军前总参谋长埃森科特出任以色列第15任总理。累计执政约19年的内塔尼亚胡结束其第三段总理任期。 据新华社报道，以色列中间派政党正直党领导人埃森科特12月10日晚就任以色列新一任总理，接替此前任看守政府总理的利库德集团领导人内塔尼亚胡。以色列议会当晚以58票赞成、50票反对、12票弃权或缺席的投票结果，通过对埃森科特新政府的信任投票。 埃森科特在投票前发表讲话称，以色列的战争目标“尚未实现”，伊朗仍然对以色列构成“极其严重的威胁”，巴勒斯坦伊斯兰抵抗运动（哈马斯）依然控制加沙地带并且正“重新武装”。埃森科特说，他领导的新政府将阻止伊朗获得“核能力”及其他战略能力，并瓦解哈马斯在加沙地带",
+     "title": "经典歌曲未经授权被使用 谷建芬起诉抖音：AI翻唱版权边界在哪？平台应承担哪些责任？",
+     "link": "https://finance.eastmoney.com/news/1355,202612113953010455.html",
+     "pubDate": "Fri, 11 Dec 2026 07:54:34 +0800",
+     "summary": "AI正在对传统内容创作者形成剧烈冲击。 12月9日，著名作曲家谷建芬的女儿谷婴通过谷建芬个人 微博 发文称，母亲多首经典作品被侵权，部分内容直接被输送给AI进行演唱合成， 决定发起维权 。 据公开的法院受理通知书显示，谷建芬以侵害作品信息网络传播权为由起诉北京抖音科技有限公司、深圳市开博尔科技有限公司，深圳市宝安区人民法院已于11月25日立案。 公开资料显示，谷建芬生于1935年，今年91岁，系《年轻的朋友来相会》《烛光里的妈妈》《滚滚长江东逝水》《历史的天空》《歌声与微笑》《今天是你的生日》等经典歌曲的曲作者，是中国流行音乐奠基人之一。她创作近千首作品，培养出那英、毛阿敏等歌手，曾获中国音乐",
      "source": "东方财富资讯",
-     "zh": "内塔尼亚胡下台 埃森科特来了 以色列能否走出长期战争局面？"
-    },
-    {
-     "title": "美众议院通过法案阻止美伊战事 4名共和党议员倒戈：美国人已厌倦了这场愚蠢战争",
-     "link": "https://finance.eastmoney.com/news/1344,202612113952866069.html",
-     "pubDate": "Fri, 11 Dec 2026 07:43:04 +0800",
-     "summary": "当地时间12月10日，美国国会众议院以微弱优势通过了一项旨在阻止美国对伊朗战事的法案。法案要求，除非经国会授权，否则美国政府无权对伊朗采取敌对行动。 4名共和党议员倒戈，与民主党议员共同支持该决议。这是今年美国众议院第四次通过此类决议。 共和党众议员托马斯·马西表示，美国选民已经厌倦了“这场旷日持久的愚蠢战争”。 此番言论遭到美国众议院外交事务委员会主席布赖恩·马斯特激烈反驳。他指责支持决议的议员忽视伊朗构成的威胁，甚至在议会现场称：我讨厌这个由435名议员组成的机构里竟然有蠢货。 投下赞成票的共和党议员沃伦·戴维森也在众议院发表讲话，称国会要么已经认可战争现状，要么已经证明自己无力阻止这一现",
-     "source": "东方财富资讯",
-     "zh": "美众议院通过法案阻止美伊战事 4名共和党议员倒戈：美国人已厌倦了这场愚蠢战争"
-    },
-    {
-     "title": "八个维度读懂明年经济工作！中央经济工作会议最新解读来了",
-     "link": "https://finance.eastmoney.com/news/1344,202612113952810453.html",
-     "pubDate": "Fri, 11 Dec 2026 07:35:43 +0800",
-     "summary": "12月9日至10日，中央经济工作会议在北京举行，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。本周初召开的中央政治局会议已定下总基调：坚持稳中求进、以进促稳，保持宏观政策基本稳定。本次会议在此基础上进一步细化政策安排，把“路线图”转化为“施工图”。 2027年是“十五五”规划实施的关键推进之年，也是党的二十一大召开之年。会议把实施扩大内需战略和就业优先战略摆在突出位置，提出加力稳就业、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展。这份“施工图”如何落地见效？证券时报记者从宏观政策、内需、就业、产业升级、 房地产 、资本市场、对外开放、政策协同八个方面，逐一拆解政策安",
-     "source": "东方财富资讯",
-     "zh": "八个维度读懂明年经济工作！中央经济工作会议最新解读来了"
+     "zh": "经典歌曲未经授权被使用 谷建芬起诉抖音：AI翻唱版权边界在哪？平台应承担哪些责任？"
     },
     {
      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
@@ -2418,22 +2458,6 @@ window.INDUSTRY_DATA = {
      "zh": "Flaherty & Crumrine Preferred and Inc Opp Fund Inc declares $0.0567 dividend"
     },
     {
-     "title": "Flaherty & Crumrine Preferred and Income Fund Inc declares $0.0703 dividend",
-     "link": "https://seekingalpha.com/news/4681450-flaherty-and-crumrine-preferred-and-income-fund-inc-declares-0_0703-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 18:24:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Flaherty & Crumrine Preferred and Income Fund Inc declares $0.0703 dividend"
-    },
-    {
-     "title": "清晨！全线大跳水！资金大规模出逃 美股发生了啥？",
-     "link": "https://stock.eastmoney.com/news/11228,202612113952809670.html",
-     "pubDate": "Fri, 11 Dec 2026 07:24:21 +0800",
-     "summary": "美股重挫！ 北京时间12月11日清晨，美股三大指数集体跳水， 道指大跌逾1500点 ，纳指跌幅也超过3%。科技股遭遇资金抛售，费城 半导体 指数跌4.69%， 英伟达 跌超5%， 闪迪 跌超8%， 英特尔 跌超7%。 VIX恐慌指数飙升26.53% ，并升破26。 有市场分析人士指出，随着AI基础设施投资面临的融资压力逐步显现，以及美联储进一步加息的可能性持续存在，美股正同时面临企业盈利增长预期下降与高利率压制估值的双重风险。 12月11日凌晨，美国总统特朗普在社交媒体上发文，严厉抨击美联储货币政策，指责其导致美股下跌1500点、市值蒸发2.3万亿美元，并重申美国应享有全球最低利率。特朗普称，",
-     "source": "东方财富资讯",
-     "zh": "清晨！全线大跳水！资金大规模出逃 美股发生了啥？"
-    },
-    {
      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;",
      "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
      "pubDate": "Thu, 10 Dec 2026 23:09:59 GMT",
@@ -2472,22 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
      "source": "CNBC",
      "zh": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing"
-    },
-    {
-     "title": "关税净收入同比降37%，美国2027财年前两个月赤字扩大28%至5866亿美元",
-     "link": "https://wallstreetcn.com/articles/3787845",
-     "pubDate": "Fri, 11 Dec 2026 06:52:06 +0800",
-     "summary": "美国公共财政在特朗普第二个任期的第二年开局便面临严峻的收支失衡。 据美国财政部12月10日公布的数据，受高企的债务利息支出，扩张的国防与医疗开支以及大幅下滑的净关税收入拖累， 美国2027财年前两个月的联邦预算赤字同比激增28%至5866亿美元， 11月单月预算赤字扩大至1826亿美元，较去年同期的1733亿美元增长5%。 若剔除日历时间节点变化带来的福利支付跨月转移影响， 11月调整后的实际赤字高达3010亿美元，同比增幅达18%。 债务融资成本正成为侵蚀美国财政空间的核心变量。 前两月美国国债净利息支出高达2100亿美元，规模在所有联邦支出类别中仅次于社会保障。 与此同时，尽管特朗普多次要",
-     "source": "华尔街见闻",
-     "zh": "关税净收入同比降37%，美国2027财年前两个月赤字扩大28%至5866亿美元"
-    },
-    {
-     "title": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破 多股获融资客青睐(名单)",
-     "link": "https://finance.eastmoney.com/news/1349,202612113952794913.html",
-     "pubDate": "Fri, 11 Dec 2026 06:50:34 +0800",
-     "summary": "Meta公布大脑感知解码器，可凭约30秒脑部活动重建视频、声音和语言。 机构认为， 脑机接口 正从临床验证迈向商业化起步。 Meta公布大脑感知解码器 美东时间12月10日，Meta公布了一项名为\" 大脑感知解码器 \"（Brain Perception Decoder）的AI研究，其基础 人工智能 研究团队（FAIR）利用4名志愿者观看约60小时电影时采集的功能性磁共振成像（fMRI）数据训练模型，测试阶段每次读取约30秒脑部扫描信号，就能重建对应的视频、声音和对话文本，并同步上线了交互式演示。 从研究细节看，团队使用的是Courtois NeuroMod项目此前公开的Friends和Movi",
-     "source": "东方财富资讯",
-     "zh": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破 多股获融资客青睐(名单)"
     }
    ]
   },

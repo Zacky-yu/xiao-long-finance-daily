@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 00:30:01",
+ "generated_at": "2026/12/12 00:49:56",
  "recent_days": 7,
  "industries": [
   {
@@ -50,6 +50,22 @@ window.INDUSTRY_DATA = {
      "zh": "缓解电网拥堵"
     },
     {
+     "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+     "link": "https://www.qbitai.com/2026/12/516661.html",
+     "pubDate": "Fri, 11 Dec 2026 14:12:47 +0000",
+     "summary": "两款语音模型，一并放送",
+     "source": "量子位",
+     "zh": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的"
+    },
+    {
+     "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+     "link": "https://www.qbitai.com/2026/12/516571.html",
+     "pubDate": "Fri, 11 Dec 2026 13:53:48 +0000",
+     "summary": "SenseNova Realita",
+     "source": "量子位",
+     "zh": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜"
+    },
+    {
      "title": "万元级国产AI眼镜王炸！雷鸟iO+用上芯片光刻工艺、自研4B大模型，联合腾讯阿里字节搞定生态",
      "link": "https://zhidx.com/p/619693.html",
      "pubDate": "Fri, 11 Dec 2026 21:00:09 +0800",
@@ -72,6 +88,14 @@ window.INDUSTRY_DATA = {
      "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Acti",
      "source": "MarkTechPost",
      "zh": "Zyphra 发布 ZAYA1.5-8B-Diffusion：具有 1.3B 活动参数和高达 2.1 倍解码速度的自推测 MoE Diffusion LLM"
+    },
+    {
+     "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+     "link": "https://www.qbitai.com/2026/12/516558.html",
+     "pubDate": "Fri, 11 Dec 2026 10:59:39 +0000",
+     "summary": "“部分前沿研究能力超出预期”",
+     "source": "量子位",
+     "zh": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放"
     },
     {
      "title": "深耕生态 中兴通讯全智算场景适配RISC-V",
@@ -98,6 +122,22 @@ window.INDUSTRY_DATA = {
      "zh": "前字节工程师创业，做出“唇语”打字机，2300元一套"
     },
     {
+     "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+     "link": "https://www.qbitai.com/2026/12/516554.html",
+     "pubDate": "Fri, 11 Dec 2026 08:36:54 +0000",
+     "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+     "source": "量子位",
+     "zh": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点"
+    },
+    {
+     "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+     "link": "https://www.qbitai.com/2026/12/516549.html",
+     "pubDate": "Fri, 11 Dec 2026 08:31:46 +0000",
+     "summary": "攻坚整机推理、端云协同与内生安全三道关",
+     "source": "量子位",
+     "zh": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地"
+    },
+    {
      "title": "OpenAI悄悄在中国成立子公司，设在上海",
      "link": "https://zhidx.com/p/619606.html",
      "pubDate": "Fri, 11 Dec 2026 15:56:41 +0800",
@@ -120,6 +160,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 李水青 编辑 | 心缘 智东西12月11日消息，今日，北京AI编程厂商 硅心科技（aiXcoder） 开源4B决策模型 aiXdecision-4B。 ▲项目GitHub页面截图 在覆盖20类 软件工程决策任务 的SWE Decision Bench上，该模型以92.50%的准确率拿下 10款参评模型第一 ，超过闭源模型 Jev 1.14和GPT-6 Luna Decisions 。其背后，是基于近 200个 开源软件工程项目构建的专项训练数据，以及监督微调（SFT）与决策分布蒸馏相结合的训练方法。 同时，软件工程专项强化并没有牺牲 通用能力 ，在包含两万多道跨领域公开题的第",
      "source": "智东西",
      "zh": "超越GPT-6 Luna！北大系创企开源4B决策模型"
+    },
+    {
+     "title": "刚刚，OpenAI被曝解散了数学团队",
+     "link": "https://www.qbitai.com/2026/12/516523.html",
+     "pubDate": "Fri, 11 Dec 2026 05:29:48 +0000",
+     "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+     "source": "量子位",
+     "zh": "刚刚，OpenAI被曝解散了数学团队"
     },
     {
      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
@@ -200,54 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared fi",
      "source": "MarkTechPost",
      "zh": "Sakana AI AutoSim 将物理数据转化为可执行的仿真代码"
-    },
-    {
-     "title": "Nvidia’s stock gives back its Huang bump entirely",
-     "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-     "pubDate": "Fri, 11 Dec 2026 00:55:42 +0000",
-     "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-     "source": "TechCrunch AI",
-     "zh": "英伟达的股价完全回吐了黄涨的涨幅"
-    },
-    {
-     "title": "不采真机数据，VLM直接上真机，零样本成功率56%！南洋理工开源",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=3&sn=a8507be6a0466ea5e7d0ceb3a981a767",
-     "pubDate": "Fri, 11 Dec 2026 08:11:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "不采真机数据，VLM直接上真机，零样本成功率56%！南洋理工开源"
-    },
-    {
-     "title": "OpenAI震撼出手：AI攻破一半杨振宁世纪悬念，诺奖得主亲自盖章!",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=2&sn=5d4d2473aa3135968accb9987c81b754",
-     "pubDate": "Fri, 11 Dec 2026 08:11:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "OpenAI震撼出手：AI攻破一半杨振宁世纪悬念，诺奖得主亲自盖章!"
-    },
-    {
-     "title": "刚刚，Anthropic内部模型Model 7曝光！28年AI或干完人类10万年任务",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=1&sn=1fe6a100ec3700d9833d87e2dc15654b",
-     "pubDate": "Fri, 11 Dec 2026 08:11:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "刚刚，Anthropic内部模型Model 7曝光！28年AI或干完人类10万年任务"
-    },
-    {
-     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-     "link": "https://huggingface.co/blog/training-swarms-part-2",
-     "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？"
-    },
-    {
-     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-     "link": "https://huggingface.co/blog/hf-s3ream",
-     "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-     "summary": "",
-     "source": "Hugging Face",
-     "zh": "从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制"
     }
    ]
   },
@@ -1106,6 +1106,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
+     "link": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
+     "pubDate": "Fri, 11 Dec 2026 11:32:00 -0500",
+     "summary": "The deal will stock the startup with $202 million to advance a one-time genetic medicine for a common form of muscular dystrophy.",
+     "source": "BioPharma Dive",
+     "zh": "表观遗传学公司 Epicrispr 将通过 SPAC 交易上市"
+    },
+    {
      "title": "Novo Nordisk Foundation’s incoming CEO on its cardiometabolic focus and moving beyond the lab",
      "link": "https://endpoints.news/novo-nordisk-foundations-incoming-ceo-on-its-cardiometabolic-focus-and-moving-beyond-the-lab/",
      "pubDate": "Fri, 11 Dec 2026 16:23:08 +0000",
@@ -1288,14 +1296,6 @@ window.INDUSTRY_DATA = {
      "summary": "New study results suggested to some analysts that Dianthus&rsquo; autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech&rsquo;s shares collapsed and GSK formed a major academic alliance.",
      "source": "BioPharma Dive",
      "zh": "Dianthus 挑战 Argenx； Cytokinetics 因合作协议而陷入困境"
-    },
-    {
-     "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
-     "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
-     "pubDate": "Wed, 09 Dec 2026 11:24:00 -0500",
-     "summary": "The company is trimming about a fifth of its clinical research, won&rsquo;t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
-     "source": "BioPharma Dive",
-     "zh": "赛诺菲通过“研发重置”削减药品管道"
     }
    ]
   },
@@ -1306,52 +1306,52 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "P-V and T-S Diagrams",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/p-v-and-t-s-diagrams/",
-     "pubDate": "Fri, 11 Dec 2026 16:11:42 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS P-V and T-S Diagrams Gas Propulsion The propulsion system of an aircraft generates thrust by accelerating a working fluid, usually a heated gas. In response to Newton’s third law of motion, the propulsion system and the aircraft are accelerated in the opposite directi",
+     "title": "Student Airfoil Interactive",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/student-airfoil-interactive/",
+     "pubDate": "Fri, 11 Dec 2026 16:42:30 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Student Airfoil Interactive With this simulator you can investigate how an aircraft wing produces lift and drag by changing the values of different factors that affect lift and the factors that affect drag. General Instructions This program is designed to be interacti",
      "source": "NASA",
-     "zh": "P-V 和 T-S 图"
+     "zh": "学生机翼互动"
     },
     {
-     "title": "Carnot Cycle",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/carnot-cycle/",
-     "pubDate": "Fri, 11 Dec 2026 16:11:26 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Carnot Cycle Gases have various properties that we can observe with our senses, including the gas pressure \\(p\\), temperature \\(T\\), and volume \\(V\\) that contains the gas. Careful, scientific observation has determined that these variables are related to one another,",
+     "title": "Flaps and Slats Interactive",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/flaps-and-slats-interactive/",
+     "pubDate": "Fri, 11 Dec 2026 16:41:31 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Flaps and Slats Interactive Lift of a Wing The amount of lift generated by a wing depends on the shape of the airfoil, the wing area, and the aircraft velocity. Flaps and Slats During takeoff and landing the airplane’s velocity is relatively low. To keep the lift high",
      "source": "NASA",
-     "zh": "卡诺循环"
+     "zh": "襟翼和缝翼互动"
     },
     {
-     "title": "Range Games Interactive Simulator",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-games-interactive/",
-     "pubDate": "Fri, 11 Dec 2026 16:07:42 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Range Games Interactive Simulator Screen The program screen is divided into four main parts: General Instructions OPTIONS: Aircraft Type, Problem Type, Answer Type, Program Mode, Units Intermediate Calculations For some problems, you may have to perform several interm",
+     "title": "Objects with Lift Interactive",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/objects-with-lift-interactive/",
+     "pubDate": "Fri, 11 Dec 2026 16:41:14 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Objects with Lift Interactive Lift Lift is a force generated by turning a flow. Many different objects can generate a lift force and there many factors which influence the generation of lift. The left window shows a flow of air going by an object. You can select the s",
      "source": "NASA",
-     "zh": "范围游戏互动模拟器"
+     "zh": "带有电梯互动的物体"
     },
     {
-     "title": "Excess Thrust (Thrust – Drag)",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/excess-thrust/",
-     "pubDate": "Fri, 11 Dec 2026 16:07:26 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Excess Thrust (Thrust-Drag) Propulsion System The propulsion system of an aircraft must perform two important roles: Vector Quantities Thrust T and drag D are forces and are vector quantities which have a magnitude and a direction associated with them. The thrust minu",
+     "title": "Fluid Dynamics Interactive",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/",
+     "pubDate": "Fri, 11 Dec 2026 16:40:35 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fluid Dynamics Interactive Angle of Attack As a wing moves through the air, the wing is inclined to the flight direction at some angle. The angle between the chord line and the flight direction is called the angle of attack and has a large effect on the lift generated",
      "source": "NASA",
-     "zh": "超额推力（推力 - 阻力）"
+     "zh": "流体动力学互动"
     },
     {
-     "title": "Vectored Thrust",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust/",
-     "pubDate": "Fri, 11 Dec 2026 16:07:07 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Vectored Thrust Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. The motion of the aircraft through the air depends on the relative size of the various forces and the orientation of the aircraft. For an aircraft in c",
+     "title": "Aircraft Force Interactive",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-force-interactive/",
+     "pubDate": "Fri, 11 Dec 2026 16:40:17 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Force Interactive This simulation calculates both the lift and drag of the Joukowsky family of airfoils, elliptical foils, flat surfaces, rotating cylinders and balls. These panels are made available so that you can study the details of the conformal mapping ",
      "source": "NASA",
-     "zh": "矢量推力"
+     "zh": "飞机部队互动"
     },
     {
-     "title": "Thrust-to-Weight Ratio",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio/",
-     "pubDate": "Fri, 11 Dec 2026 16:06:53 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Thrust to Weight Ratio Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. Forces are vector quantities having both a magnitude and a direction. The motion of the aircraft through the air depends on the relative magnitu",
+     "title": "Equal Transit Theory Interactive",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/equal-transit-theory-interactive/",
+     "pubDate": "Fri, 11 Dec 2026 16:39:35 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Equal Transit Theory Interactive There are many theories of how lift is generated. Unfortunately, many of the theories found in encyclopedias, on web sites, and even in some textbooks are incorrect, causing unnecessary confusion for students. Incorrect Airfoil Theory ",
      "source": "NASA",
-     "zh": "推重比"
+     "zh": "平等传输理论互动"
     },
     {
      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
@@ -1770,12 +1770,28 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "Mosquitoes seem to have a taste for people who party hard",
+     "title": "HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems (Sinisa Markovic/Help Net Security)",
+     "link": "https://www.techmeme.com/261211/p14#a261211p14",
+     "pubDate": "Fri, 11 Dec 2026 11:35:51 -0500",
+     "summary": "Sinisa Markovic / Help Net Security : HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems &nbsp; &mdash;&nbsp; Unauthorized access inside HCP Terraform has led IBM subsidiary HashiCorp to suspe",
+     "source": "Techmeme",
+     "zh": "HashiCorp 在未经授权访问后暂停其 HCP Terraform 云服务，几天前限制了其构建系统中恶意活动的新版本（Sinisa Markovic/Help Net Security）"
+    },
+    {
+     "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
      "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
      "pubDate": "Fri, 11 Dec 2026 16:25:10 +0000",
      "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
      "source": "Ars Technica",
-     "zh": "蚊子似乎很喜欢狂欢的人"
+     "zh": "想避免蚊虫叮咬吗？不喝啤酒，独自睡觉。"
+    },
+    {
+     "title": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三",
+     "link": "https://www.ithome.com/1/040/783.htm",
+     "pubDate": "Fri, 11 Dec 2026 16:12:10 GMT",
+     "summary": "IT之家 12 月 12 日消息，国际数据公司 IDC 于 12 月 10 日发布报告，2026 年第三季度全球服务器厂商收入达到 2,276 亿美元 （IT之家注：现汇率约合 1.52 万亿元人民币） ， 同比增长 97.3%，是该机构统计以来的最高单季数字 ，比第二季度的 1,663 亿美元 （现汇率约合 1.11 万亿元人民币） 又涨了 36.8%。 按加速类型拆分，GPU 加速服务器贡献 1,304 亿美元 （现汇率约合 8,721.41 亿元人民币） ，占总收入的 57.3%；采用其他加速芯片的服务器为 273 亿美元 （现汇率约合 1,825.88 亿元人民币） ，同比涨幅 134",
+     "source": "IT之家",
+     "zh": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三"
     },
     {
      "title": "梁杰财与吴继明",
@@ -1813,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Ask HN: Technical Books for Learning AI?",
      "link": "https://news.ycombinator.com/item?id=50854831",
      "pubDate": "Fri, 11 Dec 2026 15:57:15 +0000",
-     "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 15 # Comments: 12",
+     "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 25 # Comments: 24",
      "source": "Hacker News",
      "zh": "问 HN：学习 AI 的技术书籍？"
     },
@@ -1821,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
      "link": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
      "pubDate": "Fri, 11 Dec 2026 15:56:55 +0000",
-     "summary": "Article URL: https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/ Comments URL: https://news.ycombinator.com/item?id=50854826 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/ Comments URL: https://news.ycombinator.com/item?id=50854826 Points: 7 # Comments: 1",
      "source": "Hacker News",
      "zh": "芝加哥大学和西北大学在二维材料表面构建分子量子位"
     },
@@ -1829,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Stop the STOP CSAM Act",
      "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
      "pubDate": "Fri, 11 Dec 2026 15:49:40 +0000",
-     "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 131 # Comments: 10",
+     "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 228 # Comments: 38",
      "source": "Hacker News",
      "zh": "停止 STOP CSAM 法案"
     },
@@ -1901,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Radius",
      "link": "https://earendil.com/posts/radius/",
      "pubDate": "Fri, 11 Dec 2026 14:57:28 +0000",
-     "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 98 # Comments: 64",
+     "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 120 # Comments: 75",
      "source": "Hacker News",
      "zh": "半径"
     },
@@ -1912,14 +1928,6 @@ window.INDUSTRY_DATA = {
      "summary": "William Wilkes / Bloomberg : Volkswagen plans to develop custom chips to power functions like driver assistance, turning a factory in Dresden, Germany into a semiconductor research hub &nbsp; &mdash;&nbsp; Volkswagen AG plans to develop custom chips with technology partners for its next generation o",
      "source": "Techmeme",
      "zh": "大众汽车计划开发定制芯片来支持驾驶辅助等功能，将德国德累斯顿的一家工厂转变为半导体研究中心（William Wilkes/彭博社）"
-    },
-    {
-     "title": "高途教育：部分业务系统数据遭未授权获取，可能包括用户手机号等",
-     "link": "https://www.ithome.com/1/040/767.htm",
-     "pubDate": "Fri, 11 Dec 2026 14:50:57 GMT",
-     "summary": "IT之家 12 月 11 日消息，中国在线教育公司高途今日发布网络安全事件声明，公司部分业务系统发生网络安全事件。初步调查显示，未经授权的第三方获取了大量数据， 可能包括用户手机号、自选昵称、课程及订单信息 。 IT之家从声明获悉，该公司于 12 月 9 日发现部分业务系统出现异常活动，当天即阻断未授权访问、修复已发现的漏洞，并隔离和保护受影响系统；公司同时聘请具备专业资质的第三方网络安全机构取证并开展全面评估，已向国内有关部门报告并配合调查。 根据目前调查结果，公司认为此次事件 未涉及账户密码、邮寄地址、支付账户标识或身份证号码 等敏感个人信息。受影响人数及事件涉及的数据范围仍在调查中。 高",
-     "source": "IT之家",
-     "zh": "高途教育：部分业务系统数据遭未授权获取，可能包括用户手机号等"
     },
     {
      "title": "NASA 火星轨道器燃料耗尽，结束 25 年的任务",
@@ -1949,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "HashiCorp hasn't updated about the breach since 44 hours",
      "link": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
      "pubDate": "Fri, 11 Dec 2026 13:44:03 +0000",
-     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 117 # Comments: 38",
+     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 132 # Comments: 43",
      "source": "Hacker News",
      "zh": "HashiCorp 自 44 小时以来尚未更新有关泄露事件的信息"
     },
@@ -1989,7 +1997,7 @@ window.INDUSTRY_DATA = {
      "title": "A Statement from Cryptography Researchers",
      "link": "https://cryptography-letter.ai",
      "pubDate": "Fri, 11 Dec 2026 13:13:34 +0000",
-     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 40 # Comments: 3",
+     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 58 # Comments: 6",
      "source": "Hacker News",
      "zh": "密码学研究人员的声明"
     },
@@ -2000,14 +2008,6 @@ window.INDUSTRY_DATA = {
      "summary": "Reuters : A survey of 5,000 Europeans in six countries shows 52% support Tesla's self-driving software and 33% oppose, as the EU prepares to vote to approve its rollout &nbsp; &mdash;&nbsp; Europeans are divided over Tesla's (TSLA.O) self-driving software, according to a new survey, as EU countries ",
      "source": "Techmeme",
      "zh": "一项针对六个国家 5,000 名欧洲人的调查显示，52% 的人支持特斯拉的自动驾驶软件，33% 的人反对，因为欧盟准备投票批准该软件的推出（路透社）"
-    },
-    {
-     "title": "Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot Ventures at a $1.6B valuation (Micah Barkley/Bloomberg)",
-     "link": "https://www.techmeme.com/261211/p8#a261211p8",
-     "pubDate": "Fri, 11 Dec 2026 07:50:29 -0500",
-     "summary": "Micah Barkley / Bloomberg : Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot Ventures at a $1.6B valuation &nbsp; &mdash;&nbsp; Karman Industries Inc., a hardware company that builds data center cooling technology, has r",
-     "source": "Techmeme",
-     "zh": "Karman Industries 正在为冷却数据中心建造热处理装置，在 Interlagos 和 Riot Ventures 的共同领投下筹集了 3.2 亿美元，估值为 1.6B 美元（Micah Barkley/彭博社）"
     }
    ]
   },
@@ -2017,6 +2017,46 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple’s new iPhone lineup next year is huge, here’s what’s coming",
+     "link": "https://9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming/",
+     "pubDate": "Fri, 11 Dec 2026 16:49:03 +0000",
+     "summary": "Apple is reportedly planning its biggest iPhone lineup ever for next year, with as many as eight new models set to launch throughout 2027. Here’s what’s coming. more…",
+     "source": "9to5Mac",
+     "zh": "苹果明年的新款 iPhone 产品阵容庞大，以下是即将推出的产品"
+    },
+    {
+     "title": "First look: Motorola is working on camera-equipped earbuds",
+     "link": "https://www.androidauthority.com/motorola-camera-equipped-earbuds-3745722/",
+     "pubDate": "Fri, 11 Dec 2026 16:44:56 +0000",
+     "summary": "Apple’s camera-equipped AirPods could get some competition from Motorola.",
+     "source": "Android Authority",
+     "zh": "第一眼：摩托罗拉正在开发配备摄像头的耳机"
+    },
+    {
+     "title": "Deals: Google Home Speaker $80, Galaxy Z Fold 8 up to $610 off, ASUS Googlebook $400 off, Nothing, more",
+     "link": "https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/",
+     "pubDate": "Fri, 11 Dec 2026 16:43:49 +0000",
+     "summary": "Amazon has now dropped the price on the 2026 Google Home Speaker down to the lowest it has ever offered it for at $80 today, we still have Pixel Watch 5 at up to $170 off , and Google Pixel 11 Pro models at up to $450 off in new condition. Best Buy has now launched a giant gifting sale with up to 50",
+     "source": "9to5Google",
+     "zh": "优惠：Google Home音箱80美元，Galaxy Z Fold 8最高折扣610美元，华硕Googlebook折扣400美元，仅此而已"
+    },
+    {
+     "title": "CMF Watch 3 Pro returns to its lowest price, now 30% off",
+     "link": "https://www.androidauthority.com/cmf-watch-3-pro-offer-3745709/",
+     "pubDate": "Fri, 11 Dec 2026 16:37:58 +0000",
+     "summary": "Save $24 on the CMF Watch 3 Pro, a budget fitness watch with dual-band GPS and long battery life.",
+     "source": "Android Authority",
+     "zh": "CMF Watch 3 Pro 恢复最低价，现折扣 30%"
+    },
+    {
+     "title": "Nothing Phone 3 512GB is back to $599 with $200 off",
+     "link": "https://www.androidauthority.com/nothing-phone-3-512gb-deal-3745707/",
+     "pubDate": "Fri, 11 Dec 2026 16:30:26 +0000",
+     "summary": "Nothing's standout flagship is 25% off on Amazon, back at its Black Friday price.",
+     "source": "Android Authority",
+     "zh": "Nothing Phone 3 512GB 回到 599 美元，立减 200 美元"
+    },
     {
      "title": "Google Home Speaker goes on sale one more time this year",
      "link": "https://9to5google.com/2026/12/11/google-home-speaker-back-on-sale/",
@@ -2090,36 +2130,12 @@ window.INDUSTRY_DATA = {
      "zh": "Pixel 11 Pro XL 1TB 降价 450 美元创历史新低"
     },
     {
-     "title": "Samsung is prepping the Galaxy Buds 4 series for sleep detection",
-     "link": "https://www.androidauthority.com/galaxy-buds-4-prepped-for-sleep-detection-3745678/",
-     "pubDate": "Fri, 11 Dec 2026 15:33:37 +0000",
-     "summary": "The Galaxy Buds 4 series could adopt a feature from the Galaxy Buds On.",
-     "source": "Android Authority",
-     "zh": "三星正在为 Galaxy Buds 4 系列做好睡眠检测准备"
-    },
-    {
      "title": "Google Messages says ‘group chats require RCS,’ but MMS isn’t going away",
      "link": "https://9to5google.com/2026/12/11/google-messages-rcs-group-chat-mms-error/",
      "pubDate": "Fri, 11 Dec 2026 15:30:00 +0000",
      "summary": "An errant banner in the Google Messages app says that group chats now require RCS, but Google says MMS groups aren’t going away. more…",
      "source": "9to5Google",
      "zh": "谷歌消息称“群聊需要RCS”，但彩信并没有消失"
-    },
-    {
-     "title": "Nothing Ear (a) earbuds are 30% off at their Black Friday price",
-     "link": "https://www.androidauthority.com/nothing-ear-a-amazon-deal-3745710/",
-     "pubDate": "Fri, 11 Dec 2026 15:28:16 +0000",
-     "summary": "The Nothing Ear (a) earbuds are down to $55 on Amazon, matching their Black Friday price.",
-     "source": "Android Authority",
-     "zh": "Nothing Ear (a) 耳塞按黑色星期五价格享受 30% 折扣"
-    },
-    {
-     "title": "Samsung Galaxy Z Fold 8 drops $400 back to its lowest price",
-     "link": "https://www.androidauthority.com/galaxy-z-fold-8-amazon-deal-3745705/",
-     "pubDate": "Fri, 11 Dec 2026 15:24:49 +0000",
-     "summary": "Samsung's lightest Fold yet is 21% off on Amazon, matching its lowest price so far.",
-     "source": "Android Authority",
-     "zh": "三星 Galaxy Z Fold 8 降价 400 美元回到最低价"
     },
     {
      "title": "Apple TV’s hit new thriller series is free for everyone on 12/12",
@@ -2152,14 +2168,6 @@ window.INDUSTRY_DATA = {
      "summary": "Players are using the game's Photo Studio mode to frame, shoot and share virtual street portraits of cultures they don't see represented as often in real life.",
      "source": "DPReview",
      "zh": "通过虚拟镜头：游戏玩家如何使用 GTA VI 的 Photo Studio 进行社交记录"
-    },
-    {
-     "title": "Amex’s new ChatGPT integration could help you find savings before you buy",
-     "link": "https://9to5mac.com/2026/12/11/amex-offers-chatgpt-integration/",
-     "pubDate": "Fri, 11 Dec 2026 14:53:08 +0000",
-     "summary": "American Express announced today that eligible U.S. cardholders can now discover and enroll in Amex Offers directly in ChatGPT. more…",
-     "source": "9to5Mac",
-     "zh": "Amex 的新 ChatGPT 集成可以帮助您在购买前节省费用"
     },
     {
      "title": "7 of the best tech gifts that deserve a spot under the tree",
@@ -2248,14 +2256,6 @@ window.INDUSTRY_DATA = {
      "summary": "Yesterday Huawei introduced a plethora of devices for the global market, including its Pura X Max foldable, Watch Air and three pairs of wireless earbuds. But those were not the only devices that took the stage, as we also got the global launch of the MatePad Air Z tablet. This one was previously an",
      "source": "GSMArena",
      "zh": "华为MatePad Air Z走向全球"
-    },
-    {
-     "title": "Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor",
-     "link": "https://www.gsmarena.com/xiaomi_to_be_the_first_to_use_qualcomms_firewheel_ai_coprocessor-news-75864.php",
-     "pubDate": "Fri, 11 Dec 2026 10:36:02 +0100",
-     "summary": "Earlier this month, Qualcomm CEO Cristiano Amon revealed that the company will announce a dedicated AI coprocessor for phones and tablets at Mobile World Congress in March. Leaks have since named it CPN3050, codenamed \"Firewheel\", and said it comes with its own co-packaged memory that offers what Qu",
-     "source": "GSMArena",
-     "zh": "小米率先采用高通Firewheel AI协处理器"
     }
    ]
   },
@@ -2266,52 +2266,108 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Anterix slides 11%, extending Thursday's decline",
-     "link": "https://seekingalpha.com/news/4681707-anterix-slides-11-extending-thursdays-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:26:40 -0500",
+     "title": "Southwest Airlines adds 9% alongside gains among airline peers",
+     "link": "https://seekingalpha.com/news/4681714-southwest-airlines-adds-9-percent-alongside-gains-among-airline-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 11:47:20 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Anterix 下跌 11%，延续周四的跌势"
-    },
-    {
-     "title": "Funko advances 10% as shares rebound from a monthly decline",
-     "link": "https://seekingalpha.com/news/4681705-funko-advances-10-percent-as-shares-rebound-from-a-monthly-decline?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:26:25 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Funko 股价从月度跌势中反弹，上涨 10%"
+     "zh": "西南航空股价上涨 9%，与其他航空公司齐头并进"
     },
     {
      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
      "link": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
-     "pubDate": "Fri, 11 Dec 2026 16:26:00 GMT",
+     "pubDate": "Fri, 11 Dec 2026 16:44:49 GMT",
      "summary": "Anthropic co-founder Tom Brown will donate shares to nearly 20 million children via Trump Accounts. Here's what families need to know.",
      "source": "CNBC",
      "zh": "Anthrotic 联合创始人汤姆·布朗将通过特朗普账户向近 2000 万儿童捐赠股票"
     },
     {
-     "title": "Sea Limited adds 8% as shares stage sharp intraday rebound",
-     "link": "https://seekingalpha.com/news/4681722-sea-limited-adds-8-percent-as-shares-stage-sharp-intraday-rebound?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:25:08 -0500",
+     "title": "Asset managers'  AUM slides amid volatile markets, some outflows",
+     "link": "https://seekingalpha.com/news/4681724-asset-managers-aum-slides-amid-volatile-markets-some-outflows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 11:44:39 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Sea Limited 股价盘中大幅反弹，股价上涨 8%"
+     "zh": "市场波动导致资产管理公司资产管理规模下滑，部分资金外流"
     },
     {
-     "title": "Controladora Vuela climbs nearly 12% alongside airline peers’ gains",
-     "link": "https://seekingalpha.com/news/4681711-controladora-vuela-climbs-nearly-12-alongside-airline-peers-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:24:46 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Controladora Vuela 与其他航空公司一起上涨近 12%"
+     "title": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
+     "link": "https://www.marketwatch.com/story/how-tesla-and-waymo-threaten-to-topple-uber-and-lyfts-rideshare-duopoly-747743d8?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 16:42:00 GMT",
+     "summary": "Wells Fargo has turned bearish on the stocks of both Uber and Lyft, with the market share of rideshare rivals expected to surge next year.",
+     "source": "MarketWatch",
+     "zh": "特斯拉和 Waymo 如何威胁推翻 Uber 和 Lyft 的拼车“双头垄断”"
     },
     {
-     "title": "Equinor retreats 7% as energy stocks slide alongside sector ETF downturn",
-     "link": "https://seekingalpha.com/news/4681713-equinor-retreats-7-percent-as-energy-stocks-slide-alongside-sector-etf-downturn?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:24:21 -0500",
+     "title": "索马里一架直升机坠毁 致11人死亡",
+     "link": "https://finance.eastmoney.com/news/11790,202612123953922428.html",
+     "pubDate": "Sat, 12 Dec 2026 00:40:34 +0800",
+     "summary": "索马里官方当地时间11日发布消息称，一架直升机当天在索马里南部坠毁，导致11人死亡。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "索马里一架直升机坠毁 致11人死亡"
+    },
+    {
+     "title": "Sasol retreats 9%, falling 22% over one month",
+     "link": "https://seekingalpha.com/news/4681701-sasol-retreats-9-falling-22-over-one-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 11:38:33 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "能源股随着行业 ETF 低迷而下滑，Equinor 下跌 7%"
+     "zh": "沙索尔股价下跌 9%，一个月内下跌 22%"
+    },
+    {
+     "title": "GameStop drops 10% amid filing for share sales of up to 600M shares",
+     "link": "https://seekingalpha.com/news/4681693-gamestop-drops-10-amid-filing-for-share-sales-of-up-to-600m-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 11:35:58 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "GameStop 因申请出售多达 6 亿股股票而下跌 10%"
+    },
+    {
+     "title": "Ascendis granted EU nod for achondroplasia therapy",
+     "link": "https://seekingalpha.com/news/4681742-ascendis-wins-eu-nod-achondroplasia-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 11:35:09 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ascendis 软骨发育不全治疗获得欧盟认可"
+    },
+    {
+     "title": "美股三大指数集体走高 纳指涨超1% 费城半导体指数涨超4% 国际油价重挫",
+     "link": "https://finance.eastmoney.com/news/1345,202612113953878725.html",
+     "pubDate": "Sat, 12 Dec 2026 00:33:37 +0800",
+     "summary": "美东时间周五，美股三大指数集体走高，截至发稿，道琼斯指数涨0.59%，标普500指数涨0.96%， 纳斯达克 综合 指数涨1.52%。 芯片股走强， 截至发稿， 费城 半导体 指数涨4.25%。个股方面， 美光科技 涨7.24%， 博通 涨6.84%， 阿斯麦 涨5.13%，Cerebras涨5.09%， 应用材料 涨4.99%， 高通 涨2.56%， 闪迪 涨2.03%。 航空板块大涨，截至发稿， 阿拉斯加航空 涨12.66%，联合大陆航空涨10.07%，南美航空集团涨9.98%， 美国航空 涨9.22%，美国 西南航空 涨8.82%，Ryanair涨8.59%， 科帕控股 涨7.64%， ",
+     "source": "东方财富股票",
+     "zh": "美股三大指数集体走高 纳指涨超1% 费城半导体指数涨超4% 国际油价重挫"
+    },
+    {
+     "title": "Brighthouse Financial loses 13% amid Moody's debt downgrade",
+     "link": "https://seekingalpha.com/news/4681692-brighthouse-financial-loses-13-percent-amid-moodys-debt-downgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 11:33:20 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Brighthouse Financial因穆迪债务评级下调而下跌13%"
+    },
+    {
+     "title": "摩根大通将SK海力士的目标价从260美元下调至175美元",
+     "link": "https://finance.eastmoney.com/news/11228,202612123953922331.html",
+     "pubDate": "Sat, 12 Dec 2026 00:30:41 +0800",
+     "summary": "摩根大通 将 SK海力士 的目标价从260美元下调至175美元。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "摩根大通将SK海力士的目标价从260美元下调至175美元"
+    },
+    {
+     "title": "费城半导体指数日内涨幅扩大至4%",
+     "link": "https://finance.eastmoney.com/news/1351,202612123953922260.html",
+     "pubDate": "Sat, 12 Dec 2026 00:29:33 +0800",
+     "summary": "费城 半导体 指数日内涨幅扩大至4%。 英伟达 股价上涨1.2%， 博通 股价上涨6.75%， 超威半导体 股价上涨3.69%， 阿斯麦 股价上涨4.78%， 英特尔 股价上涨2.74%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "费城半导体指数日内涨幅扩大至4%"
+    },
+    {
+     "title": "纳斯达克100指数涨幅扩大至1.5%",
+     "link": "https://finance.eastmoney.com/news/1439,202612123953922094.html",
+     "pubDate": "Sat, 12 Dec 2026 00:23:55 +0800",
+     "summary": "纳斯达克 100指数涨幅扩大至1.5%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "纳斯达克100指数涨幅扩大至1.5%"
     },
     {
      "title": "Chicago Fed President Goolsbee worries that inflation is &apos;getting worse&apos;",
@@ -2322,12 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "芝加哥联储主席古尔斯比担心通胀“变得更糟”"
     },
     {
-     "title": "First Trust Japan AlphaDEX® Fund declares $2.255 dividend",
-     "link": "https://seekingalpha.com/news/4681739-first-trust-japan-alphadex-fund-declares-2_255-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:22:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "First Trust Japan AlphaDEX® 基金宣布股息 2.255 美元"
+     "title": "云南楚雄州武定县附近发生3.7级左右地震",
+     "link": "https://finance.eastmoney.com/news/11790,202612123953922182.html",
+     "pubDate": "Sat, 12 Dec 2026 00:23:27 +0800",
+     "summary": "中国地震台网自动测定：12月12日00时21分在云南楚雄州武定县附近（北纬25.53度，东经102.05度）发生3.7级左右地震，最终结果以正式速报为准。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "云南楚雄州武定县附近发生3.7级左右地震"
     },
     {
      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
@@ -2336,6 +2392,14 @@ window.INDUSTRY_DATA = {
      "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
      "source": "SEC",
      "zh": "SEC 任命 Steven D. Laughton 连任 PCAOB 委员"
+    },
+    {
+     "title": "交易员基本撤销对美联储2027年加息超过两次的押注",
+     "link": "https://finance.eastmoney.com/news/1345,202612123953921253.html",
+     "pubDate": "Sat, 12 Dec 2026 00:16:09 +0800",
+     "summary": "交易员基本撤销对美联储2027年加息超过两次的押注。 相关报道 美联储加息是否过头？AI债券与高收益债券市场敲响警钟 美联储最新一次加息虽然早已被市场广泛预期，但金融市场随后的剧烈反应正引发投资者对货币政策是否过度紧缩的担忧。 当地时间周四（12月10日），即美联储加息次日， 美股遭遇一个多月以来最大单日跌幅 ，信用债市场也释放出值得警惕的信号。随着市场对AI基础设施建设融资前景的担忧加剧，多家科技巨头的债券信用利差面临进一步走阔的压力，一只主要高收益债券ETF的收盘价则跌至2025年4月以来的最低水平。 道指周四下跌逾1500点，跌幅达3.1% ，创11月5日以来最大单日点数跌幅， 英伟达 ",
+     "source": "东方财富资讯",
+     "zh": "交易员基本撤销对美联储2027年加息超过两次的押注"
     },
     {
      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
@@ -2362,60 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "美联储对 BancFirst 前雇员、夏威夷银行前雇员和 Frost 银行前雇员采取执法行动"
     },
     {
-     "title": "募集资金现金管理违规 乐创技术及董事长等收警示函",
-     "link": "https://finance.eastmoney.com/news/11215,202612113953918376.html",
-     "pubDate": "Fri, 11 Dec 2026 23:57:58 +0800",
-     "summary": "12月11日，成 都乐 创自动化技术股份有限公司（简称“ 乐创技术 ”，920425.BJ）公告称，公司于近日收到四川证监局下发的《行政监管措施决定书》。因募集资金现金管理存在超出董事会审议有效期限、未经董事会审议以及未及时披露等情形，公司及相关责任人被采取 出具警示函的行政监管措施 ，并记入证券 期货 市场诚信档案。 公告显示，经查，2025年2月至2026年3月期间， 乐创技术 存在募集资金现金管理超出董事会审议有效期限、未经董事会审议以及未及时披露的情形。上述行为 违反了《上市公司募集资金监管规则》《上市公司信息披露管理办法》相关规定 。 责任人方面， 乐创技术 董事长赵钧、时任董事会秘",
-     "source": "东方财富股票",
-     "zh": "募集资金现金管理违规 乐创技术及董事长等收警示函"
-    },
-    {
      "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
      "link": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
      "pubDate": "Fri, 11 Dec 2026 15:56:00 GMT",
      "summary": "Buy now, pay later provider Affirm has received regulatory approval for an industrial bank charter.",
      "source": "Finextra",
      "zh": "BNPL 提供商 Affirm 获得 FDIC 批准设立银行"
-    },
-    {
-     "title": "卢放辞任岚图汽车董事长，此前已升任东风集团副总经理",
-     "link": "https://finance.eastmoney.com/news/11223,202612113953917536.html",
-     "pubDate": "Fri, 11 Dec 2026 23:53:45 +0800",
-     "summary": "北京商报讯（记者蔺雨葳）12月11日晚间， 岚图汽车 在港交所发布公告称，因工作安排调整，卢放已辞任公司董事长、执行董事等职务，自2026年12月11日起生效。经董事会审议通过，执行董事蒋焘获选举为董事会董事长，自2026年12月11日生效。 公告显示，蒋焘，47岁，现任公司的董事长、党委书记、执行董事、总经理、首席执行官。蒋焘于2021年6月公司成立以来一直担任公司的首席运营官，全权负责集团的生产、质量、供应链及经营系统管理。蒋焘于2025年9月获委任为公司的执行董事，于2025年12月获委任为公司的首席执行官，同时卸任首席运营官，并于2026年12月获委任为公司党委书记。 11月2日，东风",
-     "source": "东方财富股票",
-     "zh": "卢放辞任岚图汽车董事长，此前已升任东风集团副总经理"
-    },
-    {
-     "title": "成都华微两大募投项目达产延后两年，芯片项目投入刚过半，公司前三季度由盈转亏",
-     "link": "https://finance.eastmoney.com/news/11134,202612113953918588.html",
-     "pubDate": "Fri, 11 Dec 2026 23:52:28 +0800",
-     "summary": "12月11日，成都 华微电子 科技股份有限公司（688709.SH，以下简称“ 成都华微 ”）召开第二届董事会第十三次会议，审议通过募投项目延期议案， 将“芯片研发及产业化”“高端集成电路研发及产业基地”两个项目达到预定可使用状态的时间，由原定2027年2月延长至2029年2月，整体延后两年。 根据公告，经中国证监会注册批复， 成都华微 首次向社会公众发行人民币普通股(A股)股票9560万股，每股面值1.00元，每股发行价格为人民币15.69元，募集资金总额为人民币149,996.40万元，扣除全部发行费用(不含增值税)后，募集资金净额为人民币141,592.59万元。 公司募投项目主要包括三",
-     "source": "东方财富股票",
-     "zh": "成都华微两大募投项目达产延后两年，芯片项目投入刚过半，公司前三季度由盈转亏"
-    },
-    {
-     "title": "ST国晟：截至目前光伏业务板块的主要子公司业务仍未正式恢复生产",
-     "link": "https://finance.eastmoney.com/news/11215,202612113953917986.html",
-     "pubDate": "Fri, 11 Dec 2026 23:52:06 +0800",
-     "summary": "ST国晟 (603778.SH)公告称，公司股票于2026年12月9日至12月11日连续三个交易日内收盘价格跌幅偏离值累计超过20%，属于股票交易异常波动。公司光伏业务板块的主要子公司安徽国晟 新能源 、江苏国晟 新能源 、安徽宇辰 新能源 因没有正在生产的订单，已于2026年9月8日停产。截至本公告披露日，上述子公司业务仍未正式恢复生产。 2026年12月9日，公司股票被上交所 实施其他风险警示的风险 ，实施其他风险警示后公司股票在风险警示板交易，敬请广大投资者注意投资风险。 此外，因公司控股股东国晟能源所持公司股份涉及质押、冻结、轮候冻结及司法标记等情况，不排除存在未来将被司法处置的情况，",
-     "source": "东方财富股票",
-     "zh": "ST国晟：截至目前光伏业务板块的主要子公司业务仍未正式恢复生产"
-    },
-    {
-     "title": "DeepSeek概念掀涨停潮，2连板浙大网新业绩承压，回应：正尽力进行一些业务调整",
-     "link": "https://finance.eastmoney.com/news/11215,202612113953917223.html",
-     "pubDate": "Fri, 11 Dec 2026 23:52:05 +0800",
-     "summary": "受 DeepSeek概念 催动， 浙大网新 (600797.SH)走出 2连板 。 12月11日， 浙大网新 报收8.13元/股，总市值83.54亿元。此前一日，有报道称DeepSeek计划2027年2月初之前提交上市申请文件，并寻求在首次公开募股中取得约2500亿美元估值。 DeepSeek的上市进展备受市场关注，受此消息影响，11日多只概念股涨停。12月11日晚间， 浙大网新 发布股价异动公告称，股票连续2个交易日内收盘价格涨幅偏离值累计超过20%，提示投资者注意二级市场交易风险。 浙大网新主营数智化技术整合服务业务。11月25日，浙大网新业绩说明会表示，公司已为金融、 教育 等行业提供一",
-     "source": "东方财富股票",
-     "zh": "DeepSeek概念掀涨停潮，2连板浙大网新业绩承压，回应：正尽力进行一些业务调整"
-    },
-    {
-     "title": "中国官方就电信网络诈骗问题约谈哔哩哔哩平台",
-     "link": "https://finance.eastmoney.com/news/11231,202612113953917785.html",
-     "pubDate": "Fri, 11 Dec 2026 23:50:43 +0800",
-     "summary": "中新社北京12月11日电 中国工信部11日公布，近期，针对 哔哩哔哩 平台反诈主体责任落实不力、涉诈风险持续外溢的突出问题，上海市 通信 管理局依据反电信网络诈骗法等相关规定，对平台开展现场检查，并会同上海市公安局反诈中心约谈平台相关负责人，责令平台限期整改。 公开信息显示， 哔哩哔哩 平台以ACG(动画、漫画、游戏)文化起家，拓展为涵盖动画、游戏、科技、生活等 综合 性视频社区，主要面向“Z世代”年轻用户，依靠增值服务、广告、游戏与电商实现商业化。2026年一季度该平台日活跃用户达1.15亿，月活跃用户突破3.76亿。 约谈中，上海市 通信 管理局向 哔哩哔哩 平台通报了检查发现的有关问题，",
-     "source": "东方财富股票",
-     "zh": "中国官方就电信网络诈骗问题约谈哔哩哔哩平台"
     },
     {
      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
@@ -2432,14 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
      "source": "MarketWatch",
      "zh": "国会似乎准备避免政府关门，但要为明年更多的预算战做好准备"
-    },
-    {
-     "title": "美股三大指数震荡上涨 芯片股走强 航空板块大涨 国际油价跌超6%",
-     "link": "https://finance.eastmoney.com/news/1345,202612113953878725.html",
-     "pubDate": "Fri, 11 Dec 2026 23:39:29 +0800",
-     "summary": "美东时间周五，美股三大指数震荡上涨，截至发稿，道琼斯指数涨0.45%，标普500指数涨0.63%， 纳斯达克 综合 指数涨0.98%。 芯片股走强， 截至发稿， 费城 半导体 指数涨2.68%。个股方面， 博通 涨6.47%， 美光科技 涨5.84%， 阿斯麦 涨3.84%，Cerebras涨3.54%， 应用材料 涨2.65%， 高通 涨1.46%。 航空板块大涨，截至发稿， 阿拉斯加航空 涨12.78%，联合大陆航空涨10.27%， 美国航空 涨9.90%，南美航空集团涨9.24%，美国 西南航空 涨8.94%，Ryanair涨8.64%， 科帕控股 涨8.19%， 达美航空 涨7.09%",
-     "source": "东方财富资讯",
-     "zh": "美股三大指数震荡上涨 芯片股走强 航空板块大涨 国际油价跌超6%"
     },
     {
      "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
@@ -2496,14 +2504,6 @@ window.INDUSTRY_DATA = {
      "summary": "美股本周遭遇广泛抛售，但市场下跌的背后，可能并非投资者急于离场，而是买盘不足导致交易流动性收缩。 12月11日，贝莱德全球首席投资策略师李薇在接受彭博电视采访时表示， 此轮下跌呈现出一种“诡异的平静”，市场“没有恐慌，更像是一场买盘罢工，流动性的缺失又进一步放大了跌势”。 她认为，投资者的集体观望而非恐慌性抛售，是理解当前市场调整的关键。 这一判断也得到市场数据的印证。周四，标普500指数所有板块跌幅均超过1%，为2025年4月以来首次。与此同时，VIX收于26.23，仍低于11月的峰值。 高盛交易台在报告中将此次下跌形容为资金流向上“极为有序”，资产管理公司和对冲基金仅录得小幅净卖出，显示机",
      "source": "华尔街见闻",
      "zh": "美股跌势蔓延，贝莱德却称“没有恐慌”：真正的问题是买家不出手"
-    },
-    {
-     "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-     "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 14:55:00 GMT",
-     "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
-     "source": "MarketWatch",
-     "zh": "五年前我继承了我父亲的罗斯个人退休账户。我什么时候开始清空它？"
     }
    ]
   },

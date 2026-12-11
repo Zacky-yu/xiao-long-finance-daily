@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 03:32:18",
+ "generated_at": "2026/12/12 03:52:12",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,30 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Siemens brings industrial AI agents into Designcenter engineering software",
+     "link": "https://roboticsandautomationnews.com/2026/12/11/siemens-brings-industrial-ai-agents-into-designcenter-engineering-software/108551/",
+     "pubDate": "Fri, 11 Dec 2026 19:35:37 +0000",
+     "summary": "Siemens has introduced industrial AI capabilities across its Designcenter engineering software portfolio, including specialized agents designed to help engineers understand designs, validate work and automate documentation. The updates include an open Model Context Protocol (MCP) architecture that e",
+     "source": "Robotics & Automation",
+     "zh": "Siemens brings industrial AI agents into Designcenter engineering software"
+    },
+    {
+     "title": "RoboDK adds robotic 3D printing and cladding tools to CAM software",
+     "link": "https://roboticsandautomationnews.com/2026/12/11/robodk-adds-robotic-3d-printing-and-cladding-tools-to-cam-software/108550/",
+     "pubDate": "Fri, 11 Dec 2026 19:34:39 +0000",
+     "summary": "RoboDK has introduced robotic 3D printing and multi-axis cladding tools as part of an update to its computer-aided manufacturing software. The new features allow users to design robotic workcells, plan additive manufacturing toolpaths, simulate operations and generate robot programs within the same ",
+     "source": "Robotics & Automation",
+     "zh": "RoboDK adds robotic 3D printing and cladding tools to CAM software"
+    },
+    {
+     "title": "Adient automates Swedish automotive seat factory with 32 mobile robots",
+     "link": "https://roboticsandautomationnews.com/2026/12/11/adient-automates-swedish-automotive-seat-factory-with-32-mobile-robots/108549/",
+     "pubDate": "Fri, 11 Dec 2026 19:33:38 +0000",
+     "summary": "Adient has automated material transport at its automotive seat manufacturing plant in Torslanda, Sweden, using a fleet of 32 mobile robots supplied by SAFELOG. The system transports material trolleys between the warehouse and production lines, replacing manual transport using forklifts and industria",
+     "source": "Robotics & Automation",
+     "zh": "Adient automates Swedish automotive seat factory with 32 mobile robots"
+    },
+    {
      "title": "LatentWorlds raises $31 million to build data infrastructure for physical AI",
      "link": "https://roboticsandautomationnews.com/2026/12/11/latentworlds-raises-31-million-to-build-data-infrastructure-for-physical-ai/108546/",
      "pubDate": "Fri, 11 Dec 2026 19:25:22 +0000",
@@ -536,30 +560,6 @@ window.INDUSTRY_DATA = {
      "summary": "By Andrew Crackett, managing director at Yaskawa Southern Africa Food manufacturers are increasingly expected to offer consumers more choice, from different product sizes and flavours to multipacks, promotional editions and alternative packaging formats. While product diversification creates opportu",
      "source": "Robotics & Automation",
      "zh": "Why food manufacturers need a different approach to palletizing"
-    },
-    {
-     "title": "Dürr cuts detailed engineering design time by up to 60 percent",
-     "link": "https://roboticsandautomationnews.com/2026/12/11/durr-cuts-detailed-engineering-design-time-by-up-to-60-percent/108532/",
-     "pubDate": "Fri, 11 Dec 2026 18:43:22 +0000",
-     "summary": "Automotive production equipment manufacturer Dürr has reduced detailed design time by up to 60 percent through rule-based engineering automation, according to software integration specialist Lino. Dürr supplies complete paint shops and final assembly systems. Although its equipment is modular, adapt",
-     "source": "Robotics & Automation",
-     "zh": "Dürr cuts detailed engineering design time by up to 60 percent"
-    },
-    {
-     "title": "Memories.ai launches video labeling models for robot training",
-     "link": "https://roboticsandautomationnews.com/2026/12/11/memories-ai-launches-video-labeling-models-for-robot-training/108531/",
-     "pubDate": "Fri, 11 Dec 2026 18:41:34 +0000",
-     "summary": "Memories.ai has introduced Memories Replay, a collection of five vision models designed to turn first-person video into training data for robots. The company, founded by former Meta researchers, says its action-labeling model matches the accuracy of GPT-6 Astra on its long-video benchmark while oper",
-     "source": "Robotics & Automation",
-     "zh": "Memories.ai launches video labeling models for robot training"
-    },
-    {
-     "title": "How 5-axis CNC machining enables lighter and more compact robotic designs",
-     "link": "https://roboticsandautomationnews.com/2026/12/11/how-5-axis-cnc-machining-enables-lighter-and-more-compact-robotic-designs/108528/",
-     "pubDate": "Fri, 11 Dec 2026 18:25:12 +0000",
-     "summary": "Each gram of a robot arm will cost him/she energy, speed, and accuracy. Each additional mm of the joint restricts the movement possible of the robot. Engineers who are looking to make lighter and smaller robots simply want parts that will remove some material, without sacrificing strength. The parts",
-     "source": "Robotics & Automation",
-     "zh": "How 5-axis CNC machining enables lighter and more compact robotic designs"
     },
     {
      "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Kalmar electric straddle carriers get to work at New Zealand port",
+     "link": "https://electrek.co/2026/12/11/kalmar-electric-straddle-carriers-get-to-work-at-new-zealand-port/",
+     "pubDate": "Fri, 11 Dec 2026 19:37:10 +0000",
+     "summary": "The greening of global container ports continues at Port of Tauranga Limited in New Zealand, where the nation’s first-ever electric straddle carriers are being put to work, marking another milestone on the path toward cleaner freight. more…",
+     "source": "Electrek",
+     "zh": "Kalmar electric straddle carriers get to work at New Zealand port"
+    },
+    {
      "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
      "link": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
      "pubDate": "Fri, 11 Dec 2026 19:22:20 +0000",
@@ -720,14 +728,6 @@ window.INDUSTRY_DATA = {
      "summary": "Hyundai Motor Group wants its next EVs to do a whole lot more than get you from A to B. From tackling tough terrain to delivering some serious performance, Hyundai , Kia, and Genesis are putting their electric vehicles through the paces. more…",
      "source": "Electrek",
      "zh": "Hyundai wants its next EVs to be tougher, faster, and more capable"
-    },
-    {
-     "title": "Wheel-E Podcast: StepRanger review, NYC bans Class 3 e-bikes, more",
-     "link": "https://electrek.co/2026/12/11/wheel-e-podcast-stepranger-review-nyc-bans-class-3-e-bikes-more/",
-     "pubDate": "Fri, 11 Dec 2026 13:50:05 +0000",
-     "summary": "This week on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a test of the StepRanger 60V electric wagon, NYC’s new ban on Class 3 e-bikes, and an up-close look at the latest A",
-     "source": "Electrek",
-     "zh": "Wheel-E Podcast: StepRanger review, NYC bans Class 3 e-bikes, more"
     },
     {
      "title": "CATL, Changan sign deal in another million-vehicle battery swap partnership",
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "U.S. Oil Drilling Inches Up Just as Prices Crash",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
+     "pubDate": "Fri, 11 Dec 2026 13:30:00 -0600",
+     "summary": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country's competition watchdog found that margins have increased and some stations are charging motorists considerably more simply because they can. Chancellor John Healey told retailers on Friday to \"drop their prices,",
+     "source": "OilPrice",
+     "zh": "U.S. Oil Drilling Inches Up Just as Prices Crash"
+    },
+    {
      "title": "Inside the New Law Designed to Unlock America’s Energy Potential",
      "link": "https://oilprice.com/Energy/Energy-General/Inside-the-New-Law-Designed-to-Unlock-Americas-Energy-Potential.html",
      "pubDate": "Fri, 11 Dec 2026 13:00:00 -0600",
@@ -904,14 +912,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wholesale electricity prices in New York are expected to plunge 38% this winter. New York City residents, meanwhile, are being told to expect higher electric bills. According to the Energy Information Administration's latest forecast, wholesale electricity prices in New York will average $71 per meg",
      "source": "OilPrice",
      "zh": "Electricity Prices Are Falling, But Household Bills Keep Climbing"
-    },
-    {
-     "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-     "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
-     "pubDate": "Fri, 11 Dec 2026 10:00:11 -0600",
-     "summary": "1. Iran’s Crude Export Network Comes Under Fresh US Attack - The US Treasury Department has tightened sanctions on Iranian crude oil exports, targeting an alleged network of shipping facilitators as part of Operation ‘Economic Outcast’. - This week’s sanctions involved 11 people and 21 companies lin",
-     "source": "OilPrice",
-     "zh": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions"
     },
     {
      "title": "Governments Extend Long-Haul Flight Tax Exemptions Following Airline Lobbying",
@@ -1098,6 +1098,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "CDC measles death tally now matches what’s been reported by states",
+     "link": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+     "pubDate": "Fri, 11 Dec 2026 19:36:43 +0000",
+     "summary": "The CDC on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+     "source": "STAT News",
+     "zh": "CDC measles death tally now matches what’s been reported by states"
+    },
+    {
      "title": "EU committee recommends against authorization for Merck KGaA drug",
      "link": "https://endpoints.news/eu-committee-recommends-against-authorization-for-merck-kgaa-drug/",
      "pubDate": "Fri, 11 Dec 2026 18:55:23 +0000",
@@ -1202,14 +1210,6 @@ window.INDUSTRY_DATA = {
      "zh": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug"
     },
     {
-     "title": "CMS delays consequential rule on trans youth care",
-     "link": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
-     "pubDate": "Fri, 11 Dec 2026 12:47:37 +0000",
-     "summary": "CMS will delay a final rule requiring most hospitals to end certain gender-affirming care procedures for minors. The new deadline is Dec. 31, 2027.",
-     "source": "STAT News",
-     "zh": "CMS delays consequential rule on trans youth care"
-    },
-    {
      "title": "Emil Kakkis takes a final bow at Ultragenyx; Zealand Pharma, Alumis CMOs to step down",
      "link": "https://endpoints.news/emil-kakkis-takes-a-final-bow-at-ultragenyx-zealand-pharma-alumis-cmos-to-step-down/",
      "pubDate": "Fri, 11 Dec 2026 12:00:53 +0000",
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "Historical Wind Tunnel Gallery",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+     "pubDate": "Fri, 11 Dec 2026 19:22:28 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright ",
+     "source": "NASA",
+     "zh": "Historical Wind Tunnel Gallery"
+    },
+    {
      "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
      "link": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
      "pubDate": "Fri, 11 Dec 2026 19:00:00 +0000",
@@ -1354,14 +1362,6 @@ window.INDUSTRY_DATA = {
      "zh": "Aircraft Motion – Newton’s first law"
     },
     {
-     "title": "Aircraft Translations",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-     "pubDate": "Fri, 11 Dec 2026 17:03:11 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or chan",
-     "source": "NASA",
-     "zh": "Aircraft Translations"
-    },
-    {
      "title": "Not guilty! Black holes may not kill their galaxies after all",
      "link": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all",
      "pubDate": "Fri, 11 Dec 2026 17:00:00 +0000",
@@ -1394,6 +1394,14 @@ window.INDUSTRY_DATA = {
      "zh": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026"
     },
     {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
+    },
+    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1424,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1498,36 +1514,28 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+    },
+    {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
      "source": "SpaceNews",
      "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
-    },
-    {
-     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
-     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
-     "source": "Spaceflight Now",
-     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
-    },
-    {
-     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
-     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
-    },
-    {
-     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
-     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
-     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
     }
    ]
   },
@@ -1552,6 +1560,14 @@ window.INDUSTRY_DATA = {
      "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
      "source": "Dark Reading",
      "zh": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys"
+    },
+    {
+     "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+     "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+     "pubDate": "Fri, 11 Dec 2026 18:24:17 GMT",
+     "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+     "source": "Dark Reading",
+     "zh": "GitHub Tightens Security For Development Workflows, But Threats Persist"
     },
     {
      "title": "Czech government shuts down IT systems to contain cyberattack",
@@ -1730,14 +1746,6 @@ window.INDUSTRY_DATA = {
      "zh": "Emperador Ransomware Attack Spills From One Company to Another"
     },
     {
-     "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-     "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-     "pubDate": "Thu, 10 Dec 2026 11:20:00 GMT",
-     "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
-     "source": "Dark Reading",
-     "zh": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses"
-    },
-    {
      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
      "pubDate": "Wed, 09 Dec 2026 00:42:14 +0000",
@@ -1754,12 +1762,36 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "Rise of US delivery drones spurs record noise complaints, DIY flight trackers",
+     "title": "Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios)",
+     "link": "https://www.techmeme.com/261211/p25#a261211p25",
+     "pubDate": "Fri, 11 Dec 2026 14:45:01 -0500",
+     "summary": "Axios : Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts &nbsp; &mdash;&nbsp; Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares ",
+     "source": "Techmeme",
+     "zh": "Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios)"
+    },
+    {
+     "title": "Anthropic study that includes \"Model 7\" data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028 (Anthropic)",
+     "link": "https://www.techmeme.com/261211/p24#a261211p24",
+     "pubDate": "Fri, 11 Dec 2026 14:40:01 -0500",
+     "summary": "Anthropic : Anthropic study that includes &ldquo;Model 7&rdquo; data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028 &nbsp; &mdash;&nbsp; Demis Hassabis has argued recently that humanity is in the &ldquo;foothills of the singularity&rdquo;&m",
+     "source": "Techmeme",
+     "zh": "Anthropic study that includes \"Model 7\" data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028 (Anthropic)"
+    },
+    {
+     "title": "GPT-6.3 Astra matches 6.2 Astra&apos;s API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users (Carl Franzen/VentureBeat)",
+     "link": "https://www.techmeme.com/261211/p23#a261211p23",
+     "pubDate": "Fri, 11 Dec 2026 14:30:01 -0500",
+     "summary": "Carl Franzen / VentureBeat : GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users &nbsp; &mdash;&nbsp; The single biggest architectural addition in GPT-6.3 Astra is native audio and video compre",
+     "source": "Techmeme",
+     "zh": "GPT-6.3 Astra matches 6.2 Astra&apos;s API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users (Carl Franzen/VentureBeat)"
+    },
+    {
+     "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
      "pubDate": "Fri, 11 Dec 2026 19:25:36 +0000",
      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
      "source": "Ars Technica",
-     "zh": "Rise of US delivery drones spurs record noise complaints, DIY flight trackers"
+     "zh": "Noise complaints soar as delivery drones reach more US cities, FAA data shows"
     },
     {
      "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)",
@@ -1805,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "GPT-6.3 Astra",
      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
      "pubDate": "Fri, 11 Dec 2026 18:57:48 +0000",
-     "summary": "Article URL: https://openai.com/index/introducing-gpt-6-3-astra/ Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 218 # Comments: 86",
+     "summary": "Article URL: https://openai.com/index/introducing-gpt-6-3-astra/ Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 318 # Comments: 147",
      "source": "Hacker News",
      "zh": "GPT-6.3 Astra"
     },
@@ -1813,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Jank is being renamed to ClojureNative",
      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
      "pubDate": "Fri, 11 Dec 2026 18:53:40 +0000",
-     "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 47 # Comments: 2",
      "source": "Hacker News",
      "zh": "Jank is being renamed to ClojureNative"
     },
@@ -1821,17 +1853,9 @@ window.INDUSTRY_DATA = {
      "title": "What insurance claims say about Waymo safety",
      "link": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
      "pubDate": "Fri, 11 Dec 2026 18:51:46 +0000",
-     "summary": "Article URL: https://www.swissre.com/reinsurance/insights/waymo-safety.html Comments URL: https://news.ycombinator.com/item?id=50857341 Points: 19 # Comments: 3",
+     "summary": "Article URL: https://www.swissre.com/reinsurance/insights/waymo-safety.html Comments URL: https://news.ycombinator.com/item?id=50857341 Points: 37 # Comments: 15",
      "source": "Hacker News",
      "zh": "What insurance claims say about Waymo safety"
-    },
-    {
-     "title": "Gavin Newsom signs his fifth AI EO this year on his way out of office, ordering emergency AI shutoff guidance, RSI monitoring metrics, and stronger encryption (Politico)",
-     "link": "https://www.techmeme.com/261211/p19#a261211p19",
-     "pubDate": "Fri, 11 Dec 2026 13:45:02 -0500",
-     "summary": "Politico : Gavin Newsom signs his fifth AI EO this year on his way out of office, ordering emergency AI shutoff guidance, RSI monitoring metrics, and stronger encryption &nbsp; &mdash;&nbsp; SAN FRANCISCO &mdash; California Gov. Gavin Newsom is using his final weeks in office to fast-track the state",
-     "source": "Techmeme",
-     "zh": "Gavin Newsom signs his fifth AI EO this year on his way out of office, ordering emergency AI shutoff guidance, RSI monitoring metrics, and stronger encryption (Politico)"
     },
     {
      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
@@ -1853,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
      "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
      "pubDate": "Fri, 11 Dec 2026 18:23:01 +0000",
-     "summary": "Article URL: https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/ Comments URL: https://news.ycombinator.com/item?id=50856949 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/ Comments URL: https://news.ycombinator.com/item?id=50856949 Points: 17 # Comments: 1",
      "source": "Hacker News",
      "zh": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards"
     },
@@ -1861,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Dark Mode for HN (Request)",
      "link": "https://news.ycombinator.com/item?id=50856923",
      "pubDate": "Fri, 11 Dec 2026 18:20:53 +0000",
-     "summary": "Can we have the dark mode for the HN Comments URL: https://news.ycombinator.com/item?id=50856923 Points: 89 # Comments: 47",
+     "summary": "Can we have the dark mode for the HN Comments URL: https://news.ycombinator.com/item?id=50856923 Points: 112 # Comments: 56",
      "source": "Hacker News",
      "zh": "Dark Mode for HN (Request)"
     },
@@ -1874,28 +1898,12 @@ window.INDUSTRY_DATA = {
      "zh": "Why I didn’t miss CarPlay while driving the Rivian R2"
     },
     {
-     "title": "Sources: US officials and AI labs discuss \"soft nationalization\", like classifying frontier research, but many top researchers would struggle to get clearances (Axios)",
-     "link": "https://www.techmeme.com/261211/p18#a261211p18",
-     "pubDate": "Fri, 11 Dec 2026 13:10:02 -0500",
-     "summary": "Axios : Sources: US officials and AI labs discuss &ldquo;soft nationalization&rdquo;, like classifying frontier research, but many top researchers would struggle to get clearances &nbsp; &mdash;&nbsp; Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive",
-     "source": "Techmeme",
-     "zh": "Sources: US officials and AI labs discuss \"soft nationalization\", like classifying frontier research, but many top researchers would struggle to get clearances (Axios)"
-    },
-    {
      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
      "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
      "pubDate": "Fri, 11 Dec 2026 18:09:45 +0000",
-     "summary": "Article URL: https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/ Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 41 # Comments: 3",
+     "summary": "Article URL: https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/ Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 70 # Comments: 6",
      "source": "Hacker News",
      "zh": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead"
-    },
-    {
-     "title": "Source: Netflix won the US rights to the 2030 and 2034 men&apos;s World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026 (New York Post)",
-     "link": "https://www.techmeme.com/261211/p17#a261211p17",
-     "pubDate": "Fri, 11 Dec 2026 13:01:43 -0500",
-     "summary": "New York Post : Source: Netflix won the US rights to the 2030 and 2034 men's World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026 &nbsp; &mdash;&nbsp; Netflix has won the rights to stream the FIFA World Cup, sources told The Post - in a deal that rival Fox ",
-     "source": "Techmeme",
-     "zh": "Source: Netflix won the US rights to the 2030 and 2034 men&apos;s World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026 (New York Post)"
     },
     {
      "title": "2026.50: Apple, Apps, and AI",
@@ -2001,6 +2009,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that",
+     "link": "https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/",
+     "pubDate": "Fri, 11 Dec 2026 19:38:54 +0000",
+     "summary": "It’s a 5,000mAh power bank from Quad Lock, with 18W wired charging and Quad Lock MAG compatibility. more…",
+     "source": "9to5Google",
+     "zh": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that"
+    },
     {
      "title": "3 eye-catching Kindle deals just dropped, including the new Paperwhite’s first discount",
      "link": "https://www.androidauthority.com/kindle-paperwhite-colorsoft-deals-3745795/",
@@ -2202,14 +2218,6 @@ window.INDUSTRY_DATA = {
      "zh": "New leak fills in the camera specs of the Huawei Pura 100 Pro and Pro Max"
     },
     {
-     "title": "Deals: Google Home Speaker $80, Galaxy Z Fold 8 up to $610 off, ASUS Googlebook $400 off, Nothing, more",
-     "link": "https://9to5google.com/2026/12/11/deals-google-home-speaker-galaxy-z-fold-8-googlebook/",
-     "pubDate": "Fri, 11 Dec 2026 16:43:49 +0000",
-     "summary": "Amazon has now dropped the price on the 2026 Google Home Speaker down to the lowest it has ever offered it for at $80 today, we still have Pixel Watch 5 at up to $170 off , and Google Pixel 11 Pro models at up to $450 off in new condition. Best Buy has now launched a giant gifting sale with up to 50",
-     "source": "9to5Google",
-     "zh": "Deals: Google Home Speaker $80, Galaxy Z Fold 8 up to $610 off, ASUS Googlebook $400 off, Nothing, more"
-    },
-    {
      "title": "Google brings 12 more workouts and swim heart rate tracking to the Fitbit Air",
      "link": "https://www.engadget.com/2343394/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air/",
      "pubDate": "Fri, 11 Dec 2026 15:49:41 +0000",
@@ -2250,12 +2258,116 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version",
-     "link": "https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 14:17:12 -0500",
+     "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+     "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+     "pubDate": "Fri, 11 Dec 2026 19:48:24 GMT",
+     "summary": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+     "source": "CNBC",
+     "zh": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups"
+    },
+    {
+     "title": "TRex Bio slumps 16% as recent gains cool",
+     "link": "https://seekingalpha.com/news/4681811-trex-bio-slumps-16-percent-as-recent-gains-cool?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 14:43:27 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version"
+     "zh": "TRex Bio slumps 16% as recent gains cool"
+    },
+    {
+     "title": "Agility Robotics gains 14% as recent upswing continues",
+     "link": "https://seekingalpha.com/news/4681810-agility-robotics-gains-14-as-recent-upswing-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 14:41:49 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Agility Robotics gains 14% as recent upswing continues"
+    },
+    {
+     "title": "AI cited as top risk to financial stability: Fed's Lisa Cook",
+     "link": "https://seekingalpha.com/news/4681802-ai-cited-as-top-risk-to-financial-stability-feds-lisa-cook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 14:38:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AI cited as top risk to financial stability: Fed's Lisa Cook"
+    },
+    {
+     "title": "Aterian climbs 16% to new 52-week high",
+     "link": "https://seekingalpha.com/news/4681807-aterian-climbs-16-to-new-52-week-high?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 14:38:11 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aterian climbs 16% to new 52-week high"
+    },
+    {
+     "title": "NIO climbs 7% as Chinese EV stocks rise",
+     "link": "https://seekingalpha.com/news/4681794-nio-climbs-7-as-chinese-ev-stocks-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 14:36:54 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NIO climbs 7% as Chinese EV stocks rise"
+    },
+    {
+     "title": "Congress gets closer to averting government shutdown after Senate vote",
+     "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+     "pubDate": "Fri, 11 Dec 2026 19:31:42 GMT",
+     "summary": "House and Senate Republicans had been at odds over whether to include additional priorities, like the NDAA and the farm bill, in the funding package.",
+     "source": "CNBC",
+     "zh": "Congress gets closer to averting government shutdown after Senate vote"
+    },
+    {
+     "title": "国际原油期货结算价大幅收跌WTI原油期货1月合约结算价报77.2美元/桶",
+     "link": "https://finance.eastmoney.com/news/11233,202612123953940813.html",
+     "pubDate": "Sat, 12 Dec 2026 03:31:32 +0800",
+     "summary": "国际原油 期货 结算价大幅收跌。WTI原油 期货 1月合约结算价报77.2美元/桶，跌幅5.75%，本周累跌7.15%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "国际原油期货结算价大幅收跌WTI原油期货1月合约结算价报77.2美元/桶"
+    },
+    {
+     "title": "Veradermics gains new Overweight at Piper on lead hair-loss therapy",
+     "link": "https://seekingalpha.com/news/4681806-veradermics-stock-gains-new-overweight-piper?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 14:31:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Veradermics gains new Overweight at Piper on lead hair-loss therapy"
+    },
+    {
+     "title": "美国劳工部称 联邦网络基础设施未遭入侵",
+     "link": "https://finance.eastmoney.com/news/1959,202612123953940589.html",
+     "pubDate": "Sat, 12 Dec 2026 03:30:25 +0800",
+     "summary": "美国劳工部称，联邦网络基础设施未遭入侵。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国劳工部称 联邦网络基础设施未遭入侵"
+    },
+    {
+     "title": "据报道 白宫希望推动重启与伊朗的谈判",
+     "link": "https://finance.eastmoney.com/news/1356,202612123953940478.html",
+     "pubDate": "Sat, 12 Dec 2026 03:25:26 +0800",
+     "summary": "据报道，美国拟借人道援助重启对伊谈判，但遭革命卫队拒绝。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "据报道 白宫希望推动重启与伊朗的谈判"
+    },
+    {
+     "title": "美联储理事沃勒：美联储可以“进行几次”加息 看看通胀是否会下降",
+     "link": "https://finance.eastmoney.com/news/1351,202612123953941026.html",
+     "pubDate": "Sat, 12 Dec 2026 03:21:30 +0800",
+     "summary": "美联储理事沃勒表示，美联储可以“进行几次”加息，看看通胀是否会下降；如果通胀不降，美联储可能不得不采取更多行动。只要美联储向市场释放偏向加息的信号，就能产生美联储所需的影响；这表明沟通是有帮助的。CPI报告显示通胀降温，但仍未达到应有水平。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美联储理事沃勒：美联储可以“进行几次”加息 看看通胀是否会下降"
+    },
+    {
+     "title": "美联储理事沃勒：已阅读并删除特朗普致美联储理事会的邮件",
+     "link": "https://finance.eastmoney.com/news/1351,202612123953941187.html",
+     "pubDate": "Sat, 12 Dec 2026 03:18:30 +0800",
+     "summary": "美联储理事沃勒表示，“确实”收到了美国总统特朗普的 电子 邮件，“读了之后删掉了”，美国总统特朗普的邮件中没有任何不同或新内容，因此未影响任何人的想法。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美联储理事沃勒：已阅读并删除特朗普致美联储理事会的邮件"
+    },
+    {
+     "title": "美联储理事库克：美联储将于5月21日召开金融稳定会议",
+     "link": "https://finance.eastmoney.com/news/1351,202612123953941276.html",
+     "pubDate": "Sat, 12 Dec 2026 03:17:51 +0800",
+     "summary": "美联储理事库克表示，美联储将于5月21日召开金融稳定会议。AI相关金融稳定风险考量包括基础设施建设和 网络安全 风险。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美联储理事库克：美联储将于5月21日召开金融稳定会议"
     },
     {
      "title": "US stocks recover after sell-off",
@@ -2264,14 +2376,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
      "source": "Financial Times",
      "zh": "US stocks recover after sell-off"
-    },
-    {
-     "title": "Midday Markets Need to Know: Anthropic co-founder pledges shares, Netflix wins FIFA rights, and more",
-     "link": "https://seekingalpha.com/news/4681800-midday-markets-need-to-know-anthropic-co-founder-pledges-shares-netflix-wins-fifa-rights-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 14:04:37 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Midday Markets Need to Know: Anthropic co-founder pledges shares, Netflix wins FIFA rights, and more"
     },
     {
      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
@@ -2290,44 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year"
     },
     {
-     "title": "Micron Technology climbs 7% as semiconductor stocks move higher",
-     "link": "https://seekingalpha.com/news/4681793-micron-technology-climbs-7-percent-as-semiconductor-stocks-move-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 13:53:09 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Micron Technology climbs 7% as semiconductor stocks move higher"
-    },
-    {
      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
      "pubDate": "Fri, 11 Dec 2026 18:52:51 GMT",
      "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
      "source": "CNBC",
      "zh": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue"
-    },
-    {
-     "title": "Medtronic weighs exiting lower-growth segments in China: Reuters",
-     "link": "https://seekingalpha.com/news/4681798-medtronic-weighs-exiting-lower-growth-china-units?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 13:51:35 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Medtronic weighs exiting lower-growth segments in China: Reuters"
-    },
-    {
-     "title": "National Beverage drops 12% as Q2 EPS misses estimates",
-     "link": "https://seekingalpha.com/news/4681796-national-beverage-drops-12-as-q2-eps-misses-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 13:49:11 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "National Beverage drops 12% as Q2 EPS misses estimates"
-    },
-    {
-     "title": "Serve Robotics and T-Mobile enter a physical AI partnership",
-     "link": "https://seekingalpha.com/news/4681593-serve-robotics-and-t-mobile-enter-a-physical-ai-partnership?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 13:47:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Serve Robotics and T-Mobile enter a physical AI partnership"
     },
     {
      "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
@@ -2344,30 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "Also in Weekend Reads: A possible bottom for bitcoin, year-end tax moves and advice from the Moneyist.",
      "source": "MarketWatch",
      "zh": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?"
-    },
-    {
-     "title": "据报道 AI热潮推动日本独角兽企业数量创纪录 达到19家",
-     "link": "https://finance.eastmoney.com/news/1355,202612123953940296.html",
-     "pubDate": "Sat, 12 Dec 2026 02:30:58 +0800",
-     "summary": "据报道，AI热潮推动日本 独角兽 企业数量创纪录，达到19家。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据报道 AI热潮推动日本独角兽企业数量创纪录 达到19家"
-    },
-    {
-     "title": "欧盟成员国代表就第22轮对俄制裁方案达成一致",
-     "link": "https://stock.eastmoney.com/news/1438,202612123953940177.html",
-     "pubDate": "Sat, 12 Dec 2026 02:28:41 +0800",
-     "summary": "欧盟轮值主席国爱尔兰方面当地时间12月11日表示，欧盟成员国代表已就第22轮对俄罗斯制裁方案达成一致，同时同意将现有对俄行业性制裁措施延长36个月。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "欧盟成员国代表就第22轮对俄制裁方案达成一致"
-    },
-    {
-     "title": "纳斯达克中国金龙指数扩大涨幅至4%",
-     "link": "https://finance.eastmoney.com/news/11223,202612123953940098.html",
-     "pubDate": "Sat, 12 Dec 2026 02:27:23 +0800",
-     "summary": "纳斯达克 中国金龙指数扩大涨幅至4%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "纳斯达克中国金龙指数扩大涨幅至4%"
     },
     {
      "title": "科技部：努力抢占科技和产业发展制高点",
@@ -2394,14 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "工业和信息化部：全力保持工业经济平稳增长 激发企业活力动力"
     },
     {
-     "title": "周五（12月11日） 美联储隔夜逆回购协议（RRP）使用规模为3.76亿美元",
-     "link": "https://stock.eastmoney.com/news/11722,202612123953940397.html",
-     "pubDate": "Sat, 12 Dec 2026 02:21:22 +0800",
-     "summary": "周五（12月11日），美联储隔夜逆回购协议（RRP）使用规模为3.76亿美元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "周五（12月11日） 美联储隔夜逆回购协议（RRP）使用规模为3.76亿美元"
-    },
-    {
      "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
      "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
      "pubDate": "Fri, 11 Dec 2026 18:20:58 GMT",
@@ -2410,28 +2450,12 @@ window.INDUSTRY_DATA = {
      "zh": "Bessent’s market interventions fade as investors bet against ‘the house’"
     },
     {
-     "title": "跨境支付通（内地-澳门）将上线 首批22家机构参与",
-     "link": "https://stock.eastmoney.com/news/11219,202612113953917369.html",
-     "pubDate": "Sat, 12 Dec 2026 02:17:41 +0800",
-     "summary": "中国人民 银行 和澳门金融管理局11日联合发布公告，共同推动开展内地与澳门快速支付系统互联互通合作， 跨境支付 通(内地-澳门)将于12月14日上线。 跨境支付 通(内地-澳门)是指通过内地网上支付跨行清算系统与澳门快速支付系统连接，在遵从两地相关法律法规的前提下，为两地居民提供实时 跨境支付 服务，进一步提升跨境支付效率和服务水平，便利两地经贸活动和人员往来。 图为6月7日拍摄的位于北京的中国人民 银行 。中新社记者 蒋启明 摄 据悉，跨境支付通(内地-澳门)支持两地快速支付系统参与机构为两地居民提供经常项下人民币、澳门元(后续将支持澳门地区使用港币)便利化汇款服务，支持参与机构在落实相关政",
-     "source": "东方财富股票",
-     "zh": "跨境支付通（内地-澳门）将上线 首批22家机构参与"
-    },
-    {
      "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
      "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
      "pubDate": "Fri, 11 Dec 2026 18:15:00 GMT",
      "summary": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
      "source": "MarketWatch",
      "zh": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war"
-    },
-    {
-     "title": "机构热议中央经济工作会议 积极有为推动经济发展 进一步增强资本市场信心",
-     "link": "https://finance.eastmoney.com/news/11215,202612123953938337.html",
-     "pubDate": "Sat, 12 Dec 2026 02:13:23 +0800",
-     "summary": "证券时报记者孙翔峰 12月9日至10日，中央经济工作会议（以下简称“会议”）在北京举行，分析当前经济形势，部署2027年经济工作。接受证券时报记者采访的券商分析师表示，此次会议坚持稳中求进工作总基调，以扩大内需、就业优先为核心抓手，随着各项举措持续落地，内需潜力有望加速释放，发展动力持续增强，在守住安全底线的前提下推动经济持续向新向优向好发展。 积极有为争取发展主动权 会议提出，“我国经济处在转型发展的关键时期”“我们要把握新情况，争取主动权”。 中国银河 证券首席经济学家章俊表示，会议强调“我国经济处在转型发展的关键时期，稳增长、调结构、防风险、惠民生需要克服不少困难”。这表明，当前经济工作",
-     "source": "东方财富股票",
-     "zh": "机构热议中央经济工作会议 积极有为推动经济发展 进一步增强资本市场信心"
     },
     {
      "title": "美股三大指数集体走高 纳指涨超1% 费城半导体指数涨超4% 国际油价重挫",
@@ -2456,22 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
      "source": "MarketWatch",
      "zh": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?"
-    },
-    {
-     "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-     "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-     "pubDate": "Fri, 11 Dec 2026 17:59:51 GMT",
-     "summary": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
-     "source": "CNBC",
-     "zh": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups"
-    },
-    {
-     "title": "Congress gets closer to averting government shutdown after Senate vote",
-     "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-     "pubDate": "Fri, 11 Dec 2026 17:57:33 GMT",
-     "summary": "House and Senate Republicans had been at odds over whether to include additional priorities, like the NDAA and the farm bill, in the funding package.",
-     "source": "CNBC",
-     "zh": "Congress gets closer to averting government shutdown after Senate vote"
     },
     {
      "title": "商务部：优化利用外资结构 稳步扩大服务业开放",

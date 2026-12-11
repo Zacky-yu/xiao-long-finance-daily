@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 04:52:15",
+ "generated_at": "2026/12/12 05:12:13",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+     "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+     "pubDate": "Fri, 11 Dec 2026 20:57:05 +0000",
+     "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+     "source": "TechCrunch AI",
+     "zh": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+    },
     {
      "title": "Introducing GPT‑6.3 Astra",
      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplin",
      "source": "arXiv cs.AI",
      "zh": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI"
-    },
-    {
-     "title": "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=3&sn=f37cbf59c6063f28ac55143b62e52b7e",
-     "pubDate": "Fri, 11 Dec 2026 12:04:00 +0800",
-     "summary": "Agent 自主构建高保真的仿真世界，在其中采集数据、训练和迭代策略。",
-     "source": "机器之心",
-     "zh": "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real"
     }
    ]
   },
@@ -257,6 +257,22 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Why Materials Will Decide the Next Chip Era",
+     "link": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
+     "pubDate": "Fri, 11 Dec 2026 21:02:24 +0000",
+     "summary": "As AI pushes chips past $1T, atomic-pure materials and advanced packaging define the next era—watch how Merck KGaA is shaping it. The post Why Materials Will Decide the Next Chip Era appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Why Materials Will Decide the Next Chip Era"
+    },
+    {
+     "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
+     "link": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
+     "pubDate": "Fri, 11 Dec 2026 20:53:28 +0000",
+     "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip"
+    },
     {
      "title": "Column: How quantum computing accelerates and where it applies",
      "link": "https://www.digitimes.com/news/a20261208PD215/columns-quantum-computing-data.html",
@@ -448,22 +464,6 @@ window.INDUSTRY_DATA = {
      "summary": "Big Tech will spend close to a trillion dollars a year on AI infrastructure by 2027. Most of that money ends up with our industry, in GPUs, memory, networking chips and advanced packaging. The question I keep asking from my seat in physical verification is simple: where does the money come from to p",
      "source": "SemiWiki",
      "zh": "The AI Spending Boom, Seen from Inside Semiconductors"
-    },
-    {
-     "title": "3C Datalec Merger Drives Americas Expansion from Canada",
-     "link": "https://www.eetimes.com/3c-datalec-merger-drives-americas-expansion-from-canada/",
-     "pubDate": "Thu, 10 Dec 2026 15:18:13 +0000",
-     "summary": "3D Datalec sees skilled labor as the biggest constraint on data center growth, so it plans to train its own engineers in Calgary to serve international customers. The post 3C Datalec Merger Drives Americas Expansion from Canada appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "3C Datalec Merger Drives Americas Expansion from Canada"
-    },
-    {
-     "title": "Connector Selection for Safety and Security Systems",
-     "link": "https://www.eetimes.com/connector-selection-for-safety-and-security-systems/",
-     "pubDate": "Thu, 10 Dec 2026 15:00:00 +0000",
-     "summary": "Safety and security equipment depends on connections that maintain power, communications, and fault reporting despite moisture, vibration, temperature changes, and physical interference. Engineers must also accommodate compact installation spaces, exposed cable routes, moving doors, and maintenance ",
-     "source": "EE Times",
-     "zh": "Connector Selection for Safety and Security Systems"
     },
     {
      "title": "Can AI Preprocessing Improve Video Without an Encoder Redesign?",
@@ -1298,6 +1298,22 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+     "pubDate": "Fri, 11 Dec 2026 21:01:24 +0000",
+     "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
+     "source": "Space.com",
+     "zh": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century"
+    },
+    {
+     "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
+     "link": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
+     "pubDate": "Fri, 11 Dec 2026 21:00:00 +0000",
+     "summary": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
+     "source": "Space.com",
+     "zh": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you"
+    },
+    {
      "title": "Historical Wind Tunnel Gallery",
      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
      "pubDate": "Fri, 11 Dec 2026 19:22:28 +0000",
@@ -1376,22 +1392,6 @@ window.INDUSTRY_DATA = {
      "summary": "After unexpectedly going quiet last month, NASA's intrepid Voyager 1 probe has phoned home from interstellar space.",
      "source": "Space.com",
      "zh": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence"
-    },
-    {
-     "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
-     "link": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
-     "pubDate": "Fri, 11 Dec 2026 15:00:00 +0000",
-     "summary": "The Rossetta 3D Galaxy Star Projector trades laser stars and static images for spinning planets, colliding asteroids and swirling trips through space",
-     "source": "Space.com",
-     "zh": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review"
-    },
-    {
-     "title": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026",
-     "link": "https://www.space.com/astronomy/earth/europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-photo-of-the-day-for-dec-11-2026",
-     "pubDate": "Fri, 11 Dec 2026 15:00:00 +0000",
-     "summary": "NASA's Europa Clipper mission captured these images of Earth during its gravity assist maneuver on Dec. 3, 2026.",
-     "source": "Space.com",
-     "zh": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026"
     },
     {
      "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
@@ -1762,6 +1762,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)",
+     "link": "https://www.techmeme.com/261211/p29#a261211p29",
+     "pubDate": "Fri, 11 Dec 2026 15:55:02 -0500",
+     "summary": "OpenAI : OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement &nbsp; &mdash;&nbsp; We're introducing GPT-6.3 Astra, our new flagship model for your hardest work.&nbsp; It's smarter, faster, and a bette",
+     "source": "Techmeme",
+     "zh": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)"
+    },
+    {
+     "title": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis)",
+     "link": "https://www.techmeme.com/261211/p28#a261211p28",
+     "pubDate": "Fri, 11 Dec 2026 15:51:02 -0500",
+     "summary": "Artificial Analysis : Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task &nbsp; &mdash;&nbsp; OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fabl",
+     "source": "Techmeme",
+     "zh": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis)"
+    },
+    {
      "title": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House&apos;s stopgap bill gives DOD $2B for cybersecurity and AI (Politico)",
      "link": "https://www.techmeme.com/261211/p27#a261211p27",
      "pubDate": "Fri, 11 Dec 2026 15:21:03 -0500",
@@ -1773,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "IBM banning communications about HashiCorp incident",
      "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
      "pubDate": "Fri, 11 Dec 2026 20:17:24 +0000",
-     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 30 # Comments: 4",
      "source": "Hacker News",
      "zh": "IBM banning communications about HashiCorp incident"
     },
@@ -1789,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way",
      "link": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
      "pubDate": "Fri, 11 Dec 2026 19:56:12 +0000",
-     "summary": "Article URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn Comments URL: https://news.ycombinator.com/item?id=50858350 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn Comments URL: https://news.ycombinator.com/item?id=50858350 Points: 4 # Comments: 0",
      "source": "Hacker News",
      "zh": "Fault-Tolerant Industrial Networks: Lessons Senior Engineers Learn the Hard Way"
     },
@@ -1826,28 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "Anthropic study that includes \"Model 7\" data: absent more pacing, AI will likely far surpass the best humans at most cognitive tasks by the end of 2028 (Anthropic)"
     },
     {
-     "title": "GPT-6.3 Astra matches 6.2 Astra&apos;s API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users (Carl Franzen/VentureBeat)",
-     "link": "https://www.techmeme.com/261211/p23#a261211p23",
-     "pubDate": "Fri, 11 Dec 2026 14:30:01 -0500",
-     "summary": "Carl Franzen / VentureBeat : GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users &nbsp; &mdash;&nbsp; The single biggest architectural addition in GPT-6.3 Astra is native audio and video compre",
-     "source": "Techmeme",
-     "zh": "GPT-6.3 Astra matches 6.2 Astra&apos;s API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users (Carl Franzen/VentureBeat)"
-    },
-    {
      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
      "pubDate": "Fri, 11 Dec 2026 19:25:36 +0000",
      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
      "source": "Ars Technica",
      "zh": "Noise complaints soar as delivery drones reach more US cities, FAA data shows"
-    },
-    {
-     "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)",
-     "link": "https://www.techmeme.com/261211/p22#a261211p22",
-     "pubDate": "Fri, 11 Dec 2026 14:25:01 -0500",
-     "summary": "Zac Hall / 9to5Mac : GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day &nbsp; &mdash;&nbsp; OpenAI has officially detailed its new model, GPT-6.3 Astra.&nbsp; OpenAI says it's smarter, faster, ",
-     "source": "Techmeme",
-     "zh": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)"
     },
     {
      "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "GPT-6.3 Astra",
      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
      "pubDate": "Fri, 11 Dec 2026 18:57:48 +0000",
-     "summary": "Article URL: https://openai.com/index/introducing-gpt-6-3-astra/ Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 555 # Comments: 282",
+     "summary": "Article URL: https://openai.com/index/introducing-gpt-6-3-astra/ Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 598 # Comments: 299",
      "source": "Hacker News",
      "zh": "GPT-6.3 Astra"
     },
@@ -1877,7 +1877,7 @@ window.INDUSTRY_DATA = {
      "title": "Jank is being renamed to ClojureNative",
      "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
      "pubDate": "Fri, 11 Dec 2026 18:53:40 +0000",
-     "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 126 # Comments: 17",
+     "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 136 # Comments: 18",
      "source": "Hacker News",
      "zh": "Jank is being renamed to ClojureNative"
     },
@@ -1885,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "What insurance claims say about Waymo safety",
      "link": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
      "pubDate": "Fri, 11 Dec 2026 18:51:46 +0000",
-     "summary": "Article URL: https://www.swissre.com/reinsurance/insights/waymo-safety.html Comments URL: https://news.ycombinator.com/item?id=50857341 Points: 107 # Comments: 64",
+     "summary": "Article URL: https://www.swissre.com/reinsurance/insights/waymo-safety.html Comments URL: https://news.ycombinator.com/item?id=50857341 Points: 113 # Comments: 80",
      "source": "Hacker News",
      "zh": "What insurance claims say about Waymo safety"
     },
@@ -1909,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
      "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
      "pubDate": "Fri, 11 Dec 2026 18:23:01 +0000",
-     "summary": "Article URL: https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/ Comments URL: https://news.ycombinator.com/item?id=50856949 Points: 30 # Comments: 7",
+     "summary": "Article URL: https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/ Comments URL: https://news.ycombinator.com/item?id=50856949 Points: 35 # Comments: 7",
      "source": "Hacker News",
      "zh": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards"
     },
@@ -2009,6 +2009,46 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets",
+     "link": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
+     "pubDate": "Fri, 11 Dec 2026 21:06:05 +0000",
+     "summary": "The new chip could bring more powerful on-device AI to smartphones.",
+     "source": "Android Authority",
+     "zh": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets"
+    },
+    {
+     "title": "Apple explains why the new Custom EQ feature on AirPods is so simple",
+     "link": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
+     "pubDate": "Fri, 11 Dec 2026 21:01:33 +0000",
+     "summary": "With iOS 27 this year, Apple added a long-awaited feature for AirPods users: Custom EQ. This gives you more control over how your AirPods sound, with the ability to adjust the highs, the mids, and the lows. Apple’s implementation of Custom EQ is basic, but in a new interview the company says that wa",
+     "source": "9to5Mac",
+     "zh": "Apple explains why the new Custom EQ feature on AirPods is so simple"
+    },
+    {
+     "title": "YouTube Music’s new lyrics view keeps playback controls within reach",
+     "link": "https://www.androidauthority.com/youtube-music-split-screen-lyrics-3745802/",
+     "pubDate": "Fri, 11 Dec 2026 21:00:16 +0000",
+     "summary": "Full-screen lyrics aren't going away.",
+     "source": "Android Authority",
+     "zh": "YouTube Music’s new lyrics view keeps playback controls within reach"
+    },
+    {
+     "title": "10 white elephant gadget gifts under $50 that are too good not to steal",
+     "link": "https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/",
+     "pubDate": "Fri, 11 Dec 2026 21:00:00 +0000",
+     "summary": "Here are some gadgets everyone will actually love.",
+     "source": "Engadget",
+     "zh": "10 white elephant gadget gifts under $50 that are too good not to steal"
+    },
+    {
+     "title": "Android TV box maker releases firmware update to get rid of malware",
+     "link": "https://www.androidauthority.com/android-tv-box-maker-firmware-update-3745805/",
+     "pubDate": "Fri, 11 Dec 2026 20:49:38 +0000",
+     "summary": "The update fully factory resets the streaming hardware, removing apps and data.",
+     "source": "Android Authority",
+     "zh": "Android TV box maker releases firmware update to get rid of malware"
+    },
     {
      "title": "Everything you need to know about the Android Auto redesign hitting beta users today",
      "link": "https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790/",
@@ -2122,30 +2162,6 @@ window.INDUSTRY_DATA = {
      "zh": "Netflix will stream the next two FIFA World Cups in the US"
     },
     {
-     "title": "NBA fans fuming as YouTube TV blocks 4K Plus subscribers from 4K broadcasts",
-     "link": "https://www.androidauthority.com/youtube-tv-locking-nba-4k-content-3745762/",
-     "pubDate": "Fri, 11 Dec 2026 18:40:53 +0000",
-     "summary": "YouTube TV is playing defense against 4K Plus subscribers who want to watch NBA games in 4K.",
-     "source": "Android Authority",
-     "zh": "NBA fans fuming as YouTube TV blocks 4K Plus subscribers from 4K broadcasts"
-    },
-    {
-     "title": "Apple TV has two of its biggest hit shows returning early next year",
-     "link": "https://9to5mac.com/2026/12/11/apple-tv-has-two-of-its-biggest-hit-shows-returning-early-next-year/",
-     "pubDate": "Fri, 11 Dec 2026 18:40:04 +0000",
-     "summary": "Apple TV has a strong lineup of shows in early 2027 , including the return of two of its biggest hit series. Here’s what’s coming. more…",
-     "source": "9to5Mac",
-     "zh": "Apple TV has two of its biggest hit shows returning early next year"
-    },
-    {
-     "title": "Running iOS on your Android phone is now as simple as sideloading an APK",
-     "link": "https://www.androidauthority.com/idroid-run-ios-on-android-3745743/",
-     "pubDate": "Fri, 11 Dec 2026 18:28:02 +0000",
-     "summary": "iDroid lets you set up iOS 27 on your Android in minutes.",
-     "source": "Android Authority",
-     "zh": "Running iOS on your Android phone is now as simple as sideloading an APK"
-    },
-    {
      "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
      "link": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
      "pubDate": "Fri, 11 Dec 2026 18:25:15 +0000",
@@ -2194,14 +2210,6 @@ window.INDUSTRY_DATA = {
      "zh": "New iPhone Duo ad arrives as supply catches up just in time for the holidays"
     },
     {
-     "title": "Sonos Arc Ultra is $250 off, back at its lowest price",
-     "link": "https://www.androidauthority.com/sonos-arc-ultra-offer-3745760/",
-     "pubDate": "Fri, 11 Dec 2026 17:34:07 +0000",
-     "summary": "The Sonos Arc Ultra is down to $849 on Amazon, matching its lowest price.",
-     "source": "Android Authority",
-     "zh": "Sonos Arc Ultra is $250 off, back at its lowest price"
-    },
-    {
      "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]",
      "link": "https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/",
      "pubDate": "Fri, 11 Dec 2026 17:31:00 +0000",
@@ -2224,14 +2232,6 @@ window.INDUSTRY_DATA = {
      "summary": "Huawei unveiled the Pura 90 Pro and Pura 90 Pro Max back in April, and rumors about their successors have been picking up lately. Last week, the Pura 100 Pro Max was said to get two periscope telephoto cameras, one of them a 50MP unit with up to 10x optical zoom. Today, a tipster on Weibo has shared",
      "source": "GSMArena",
      "zh": "New leak fills in the camera specs of the Huawei Pura 100 Pro and Pro Max"
-    },
-    {
-     "title": "Google brings 12 more workouts and swim heart rate tracking to the Fitbit Air",
-     "link": "https://www.engadget.com/2343394/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air/",
-     "pubDate": "Fri, 11 Dec 2026 15:49:41 +0000",
-     "summary": "The latest update enables more consistent step counting, Google said.",
-     "source": "Engadget",
-     "zh": "Google brings 12 more workouts and swim heart rate tracking to the Fitbit Air"
     },
     {
      "title": "WhatsApp is letting some beta users on Android share media in original quality without compression",
@@ -2258,12 +2258,140 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Generate Biomedicines extends slide, falling 11%",
-     "link": "https://seekingalpha.com/news/4681839-generate-biomedicines-extends-slide-falling-11?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 15:45:16 -0500",
+     "title": "时隔四个月再出手，美联储重启储备管理购债，1月14日前将购入100亿美元国库券",
+     "link": "https://wallstreetcn.com/articles/3787936",
+     "pubDate": "Sat, 12 Dec 2026 05:08:00 +0800",
+     "summary": "美联储宣布将在本操作周期内购入约100亿美元国库券，这是自8月初以来的首次购买，旨在充实银行准备金以防范潜在的年底市场失衡。 12月11日周五，纽约联储公开市场操作台在其网站上公布， 计划在截至1月14日的月度周期内实施上述储备管理购买（RMPs），并计划在同期进行约124亿美元的再投资购买。 尽管美联储对融资市场的平稳运行抱有信心，但此次重启表明决策者正采取预防性措施，以提前化解年底可能出现的任何扰动。这一调整并不代表货币政策或资产负债表战略发生任何转向。 道明证券美国利率策略主管Gennadiy Goldberg表示， 这是一项预防性举措，旨在确保不会出现问题 。他指出，重启购债也向市场表",
+     "source": "华尔街见闻",
+     "zh": "时隔四个月再出手，美联储重启储备管理购债，1月14日前将购入100亿美元国库券"
+    },
+    {
+     "title": "美元或迎七周连涨，创特朗普胜选以来最长周线连涨记录",
+     "link": "https://wallstreetcn.com/articles/3787931",
+     "pubDate": "Sat, 12 Dec 2026 05:07:57 +0800",
+     "summary": "美元正迎来特朗普2024年赢得总统大选以来最长的一轮周线连涨行情。美国通胀数据强化了市场对美联储明年进一步加息的预期，美联储近期鹰派加息决定、AI投资热潮带来的经济增长优势，以及市场避险需求，共同推动美元走强。 彭博美元现货指数本周有望上涨约0.5%，实现连续第七周上涨。尽管周五美元有所回落，部分交易员开始平仓了结获利，但此前的连续上涨势头已接近2024年11月22日结束的八周连涨纪录。 本轮美元上涨也推动彭博美元现货指数升至2025年4月以来最高水平。周四，美联储宣布今年第二次加息25个基点，推动美元创下今年以来最大单日涨幅。与此同时，美国通胀数据进一步强化了利率可能在明年继续上行的预期。 ",
+     "source": "华尔街见闻",
+     "zh": "美元或迎七周连涨，创特朗普胜选以来最长周线连涨记录"
+    },
+    {
+     "title": "美国会调查英伟达矛头转向特朗普政府：民主党领袖承诺彻查商务部长角色，要求SEC查黄仁勋复职",
+     "link": "https://wallstreetcn.com/articles/3787934",
+     "pubDate": "Sat, 12 Dec 2026 05:07:45 +0800",
+     "summary": "英伟达风波正在从黄仁勋个人及公司治理问题，进一步演变为对特朗普政府的政治和监管审查。民主、共和两党议员均计划进一步审视特朗普政府处理这场风波的方式，调查焦点正从英伟达延伸至白宫及联邦政府官员。 美东时间12月11日周五，众议院民主党领袖、明年有望出任众议院议长的杰弗里斯（Hakeem Jeffries）接受美媒采访时表示，民主党将查明商务部长卢特尼克在英伟达风波中扮演的角色。他强调，国会必须弄清卢特尼克知道什么、何时知道，以及其参与了哪些相关决策。 同日，明年有望任众议院金融服务委员会主席的另一名民主党众议员沃特斯（Maxine Waters）要求美国证券交易委员会（SEC），调查黄仁勋重新出",
+     "source": "华尔街见闻",
+     "zh": "美国会调查英伟达矛头转向特朗普政府：民主党领袖承诺彻查商务部长角色，要求SEC查黄仁勋复职"
+    },
+    {
+     "title": "“很不寻常”！盖茨批特朗普插手英伟达董事会，指黄仁勋并非不可替代",
+     "link": "https://wallstreetcn.com/articles/3787932",
+     "pubDate": "Sat, 12 Dec 2026 05:07:42 +0800",
+     "summary": "微软联合创始人比尔·盖茨公开质疑特朗普政府介入英伟达董事会决策，同时淡化黄仁勋对英伟达的不可替代性，称公司拥有足够人才，即使黄仁勋不再担任CEO，也有人能够延续公司的成功。 美东时间12月11日周五，盖茨在接受CNBC采访时表示，共和党政府直接要求企业董事会采取某种行动“很不寻常”（very unusual）。这番话直指特朗普此前推动英伟达董事会让黄仁勋复职的举动，也将争议延伸至政府与企业治理的边界。 盖茨质疑白宫介入企业决策：不应该这样运作 盖茨表示：“特朗普政府正在打电话介入董事会、影响企业决策。” 他随即补充说，自己并不了解英伟达事件的全部细节，但不认为事情应该这样运作。 盖茨还指出，共",
+     "source": "华尔街见闻",
+     "zh": "“很不寻常”！盖茨批特朗普插手英伟达董事会，指黄仁勋并非不可替代"
+    },
+    {
+     "title": "GE Aerospace declares $0.47 dividend",
+     "link": "https://seekingalpha.com/news/4681858-ge-aerospace-declares-0_47-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 16:07:41 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "Generate Biomedicines extends slide, falling 11%"
+     "zh": "GE Aerospace declares $0.47 dividend"
+    },
+    {
+     "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
+     "link": "https://wallstreetcn.com/articles/3787929",
+     "pubDate": "Sat, 12 Dec 2026 05:07:28 +0800",
+     "summary": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。 周五，芝加哥联储主席Austan Goolsbee表示， 服务价格涨势令人\"不安\"，通胀不仅未能持续降温，甚至可能正在重新升温。他警告，若当前局面未能改善，美联储\"前进的路径将更加陡峭\"。 同日，里士满联储主席Tom Barkin指出， 企业正面临广泛的成本上涨压力，且有意将其转嫁给消费者，这一趋势预计将在明年一季度对价格产生显著冲击。不过，Barkin在节奏上持较为审慎的立场，倾向于\"缓慢而稳健\"的加息方式。 市场对上述表态高度关注。美联储本周三将基准利率上调25个基点至4",
+     "source": "华尔街见闻",
+     "zh": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧"
+    },
+    {
+     "title": "内塔尼亚胡刚下台就谋划东山再起：社媒简介自称“下任总理”，誓言每天瓦解新政府",
+     "link": "https://wallstreetcn.com/articles/3787930",
+     "pubDate": "Sat, 12 Dec 2026 05:07:24 +0800",
+     "summary": "以色列政坛刚刚迎来权力更迭，前总理内塔尼亚胡已经将目光投向下一场权力争夺。 当地时间12月11日，多家媒体报道称，在被以色列前军方总参谋长艾森科特领导的新政府取代后，内塔尼亚胡迅速转入反对党领袖角色，公开释放重返总理职位的信号。他不仅将社交媒体X的个人简介改为“以色列下一任总理”，还号召支持者走上街头，并向亲信媒体表示，重返权力的道路“不会太漫长”。 这位执政累计约19年的以色列政坛老将，显然并不打算接受政治生涯的落幕。不过，他能否再次东山再起，既取决于新政府能否维持脆弱的执政联盟，也取决于即将启动的三年前哈马斯袭击事件的“10月7日”调查会给他带来多大压力。 反对党领袖只是临时角色 据报道，",
+     "source": "华尔街见闻",
+     "zh": "内塔尼亚胡刚下台就谋划东山再起：社媒简介自称“下任总理”，誓言每天瓦解新政府"
+    },
+    {
+     "title": "3 things investors will look out for on Monday",
+     "link": "https://seekingalpha.com/news/4681854-3-things-investors-will-look-out-for-on-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 16:06:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "3 things investors will look out for on Monday"
+    },
+    {
+     "title": "Aurora Cannabis rebounds after six-day decline as investors assess Organigram acquisition",
+     "link": "https://seekingalpha.com/news/4681803-aurora-cannabis-rebounds-after-six-day-decline-as-investors-assess-organigram-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 16:05:47 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Aurora Cannabis rebounds after six-day decline as investors assess Organigram acquisition"
+    },
+    {
+     "title": "Eli Lilly raises quarterly dividend by 15% to  $1.99/share",
+     "link": "https://seekingalpha.com/news/4681855-eli-lilly-raises-quarterly-dividend-by-15-to-199share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 16:04:06 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Eli Lilly raises quarterly dividend by 15% to  $1.99/share"
+    },
+    {
+     "title": "Citigroup extends decline for seventh straight session",
+     "link": "https://seekingalpha.com/news/4681749-citigroup-extends-decline-for-seventh-straight-session?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 16:03:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Citigroup extends decline for seventh straight session"
+    },
+    {
+     "title": "Uber continues losses for seven straight sessions",
+     "link": "https://seekingalpha.com/news/4681795-uber-continues-losses-for-seven-straight-sessions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 16:02:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Uber continues losses for seven straight sessions"
+    },
+    {
+     "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+     "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 21:00:00 GMT",
+     "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+     "source": "MarketWatch",
+     "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
+    },
+    {
+     "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+     "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 20:59:00 GMT",
+     "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+     "source": "MarketWatch",
+     "zh": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year"
+    },
+    {
+     "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+     "link": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 20:56:00 GMT",
+     "summary": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
+     "source": "MarketWatch",
+     "zh": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts."
+    },
+    {
+     "title": "礼来公司：Foundayo现已在美国上市 适用于2型糖尿病和肥胖症治疗",
+     "link": "https://finance.eastmoney.com/news/1416,202612123953943598.html",
+     "pubDate": "Sat, 12 Dec 2026 04:50:10 +0800",
+     "summary": "礼来 公司称，Foundayo现已在美国上市，适用于2型糖尿病和肥胖症治疗。符合条件的参保患者每月只需支付 25 美元即可使用 Foundayo。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "礼来公司：Foundayo现已在美国上市 适用于2型糖尿病和肥胖症治疗"
+    },
+    {
+     "title": "泽连斯基表示 乌克兰支持特朗普提出的假日停火方案",
+     "link": "https://finance.eastmoney.com/news/1959,202612123953943445.html",
+     "pubDate": "Sat, 12 Dec 2026 04:47:15 +0800",
+     "summary": "泽连斯基表示，乌克兰支持特朗普提出的假日停火方案。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "泽连斯基表示 乌克兰支持特朗普提出的假日停火方案"
     },
     {
      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
@@ -2274,52 +2402,12 @@ window.INDUSTRY_DATA = {
      "zh": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it."
     },
     {
-     "title": "IQM Quantum Computers advances 10%, renewing gains after a recent swoon",
-     "link": "https://seekingalpha.com/news/4681831-iqm-quantum-computers-advances-10-renewing-gains-after-a-recent-swoon?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 15:43:19 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "IQM Quantum Computers advances 10%, renewing gains after a recent swoon"
-    },
-    {
      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
      "pubDate": "Fri, 11 Dec 2026 20:43:00 GMT",
      "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
      "source": "MarketWatch",
      "zh": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began"
-    },
-    {
-     "title": "IREN drops 10% as post-Nvidia filing slide continues",
-     "link": "https://seekingalpha.com/news/4681838-iren-drops-10-percent-as-post-nvidia-filing-slide-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 15:42:33 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "IREN drops 10% as post-Nvidia filing slide continues"
-    },
-    {
-     "title": "Nexstar Media falls as court extends pause on Tegna deal",
-     "link": "https://seekingalpha.com/news/4681825-nexstar-media-falls-as-court-extends-paause-on-tegna-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 15:42:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Nexstar Media falls as court extends pause on Tegna deal"
-    },
-    {
-     "title": "Penguin Solutions falls 9%, extending recent slide",
-     "link": "https://seekingalpha.com/news/4681832-penguin-solutions-falls-9-extending-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 15:40:20 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Penguin Solutions falls 9%, extending recent slide"
-    },
-    {
-     "title": "Kosmos Energy declines 10% amid broad pullback in energy shares",
-     "link": "https://seekingalpha.com/news/4681830-kosmos-energy-declines-10-amid-broad-pullback-in-energy-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 15:37:53 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Kosmos Energy declines 10% amid broad pullback in energy shares"
     },
     {
      "title": "知名投资者Chanos做空多家私募股权公司 但认为标普500指数估值合理",
@@ -2354,14 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?"
     },
     {
-     "title": "CFTC：截至12月8日当周 投机者将WTI原油期货净多头头寸减少20,366份合约",
-     "link": "https://finance.eastmoney.com/news/11233,202612123953942336.html",
-     "pubDate": "Sat, 12 Dec 2026 04:30:35 +0800",
-     "summary": "据美国商品 期货 交易委员会（CFTC），截至12月8日当周，投机者将WTI原油 期货 净多头头寸减少20,366份合约，至45,139份合约。四大NYMEX、ICE市场的 天然气 投机者将净空头头寸增加24,530份合约，至289,740份合约。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "CFTC：截至12月8日当周 投机者将WTI原油期货净多头头寸减少20,366份合约"
-    },
-    {
      "title": "日本决定将临时国会会期延长至12月23日",
      "link": "https://finance.eastmoney.com/news/1351,202612123953942287.html",
      "pubDate": "Sat, 12 Dec 2026 04:25:15 +0800",
@@ -2376,14 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
      "source": "CNBC",
      "zh": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue"
-    },
-    {
-     "title": "美联储理事库克：美联储加息幅度仍不够 至少还应加息两到三次",
-     "link": "https://finance.eastmoney.com/news/1351,202612123953942113.html",
-     "pubDate": "Sat, 12 Dec 2026 04:05:27 +0800",
-     "summary": "美联储理事库克表示，迄今为止的美联储加息幅度仍不够，至少还应加息两到三次。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美联储理事库克：美联储加息幅度仍不够 至少还应加息两到三次"
     },
     {
      "title": "美股三大指数走势分化 纳指涨超1% 费城半导体指数涨超4% 国际油价重挫",
@@ -2424,78 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
      "source": "Financial Times",
      "zh": "US stocks recover after sell-off"
-    },
-    {
-     "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-     "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-     "pubDate": "Fri, 11 Dec 2026 19:00:01 GMT",
-     "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
-     "source": "CNBC",
-     "zh": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model"
-    },
-    {
-     "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-     "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 18:56:00 GMT",
-     "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-     "source": "MarketWatch",
-     "zh": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year"
-    },
-    {
-     "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-     "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 18:35:00 GMT",
-     "summary": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
-     "source": "MarketWatch",
-     "zh": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds"
-    },
-    {
-     "title": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
-     "link": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 18:34:00 GMT",
-     "summary": "Also in Weekend Reads: A possible bottom for bitcoin, year-end tax moves and advice from the Moneyist.",
-     "source": "MarketWatch",
-     "zh": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?"
-    },
-    {
-     "title": "科技部：努力抢占科技和产业发展制高点",
-     "link": "http://www.eeo.com.cn/2026/1212/1122625.shtml",
-     "pubDate": "Sat, 12 Dec 2026 02:26:39 +0800",
-     "summary": "12月11日，科技部党组书记、部长阴和俊主持召开党组会，传达学习中央经济工作会议精神，研究部署贯彻落实举措。部党组成员、驻部纪检监察组有关负责同志、部系统各单位主要负责同志参加会议。 会议指出，习近平总书记在中央经济工作会议上的重要讲话系统总结了党和国家事业取得的新进展、新成效，深入分析了内外部环境和形势，明确了2027年经济工作的总体要求和政策取向，深刻阐述了推动经济转型发展、统筹发展和安全、推...",
-     "source": "经济观察网",
-     "zh": "科技部：努力抢占科技和产业发展制高点"
-    },
-    {
-     "title": "海关总署：推动绿色贸易、数字贸易创新发展",
-     "link": "http://www.eeo.com.cn/2026/1212/1122624.shtml",
-     "pubDate": "Sat, 12 Dec 2026 02:26:34 +0800",
-     "summary": "12月11日，海关总署党委召开扩大会议，传达学习中央经济工作会议精神，研究部署海关系统贯彻落实工作。海关总署党委书记、署长孙梅君主持会议并讲话，在京总署党委委员参加会议。 会议强调，“十五五”开局之年我国经济发展取得的显著成绩来之不易、弥足珍贵，根本在于以习近平同志为核心的党中央领航掌舵，在于习近平新时代中国特色社会主义思想的科学指引。全国海关要更加深刻领悟“两个确立”的决定性意义，坚决做到“...",
-     "source": "经济观察网",
-     "zh": "海关总署：推动绿色贸易、数字贸易创新发展"
-    },
-    {
-     "title": "工业和信息化部：全力保持工业经济平稳增长 激发企业活力动力",
-     "link": "http://www.eeo.com.cn/2026/1212/1122623.shtml",
-     "pubDate": "Sat, 12 Dec 2026 02:26:26 +0800",
-     "summary": "12月11日，工业和信息化部召开党组会议，传达学习中央经济工作会议精神，研究贯彻落实举措。 会议指出，习近平总书记的重要讲话，高瞻远瞩、统揽全局、把握大势，具有很强的政治性、思想性、战略性、指导性，为做好明年及今后一个时期经济工作指明了前进方向、提供了根本遵循。要深入学习贯彻习近平总书记重要讲话精神，切实把思想和行动统一到党中央对经济形势的科学判断和决策部署上来，保持战略定力，坚定信心决心，坚...",
-     "source": "经济观察网",
-     "zh": "工业和信息化部：全力保持工业经济平稳增长 激发企业活力动力"
-    },
-    {
-     "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
-     "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-     "pubDate": "Fri, 11 Dec 2026 18:20:58 GMT",
-     "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
-     "source": "Financial Times",
-     "zh": "Bessent’s market interventions fade as investors bet against ‘the house’"
-    },
-    {
-     "title": "商务部：优化利用外资结构 稳步扩大服务业开放",
-     "link": "http://www.eeo.com.cn/2026/1212/1122620.shtml",
-     "pubDate": "Sat, 12 Dec 2026 01:52:10 +0800",
-     "summary": "12月11日，商务部党组书记、部长王文涛主持召开党组会议，传达学习中央经济工作会议精神，研究部署贯彻落实工作。 会议认为，习近平总书记的重要讲话高屋建瓴、内涵丰富、谋远谋实，具有很强的政治性、思想性、指导性，系统总结2026年经济工作，深入分析当前经济形势，全面部署2027年经济工作，为做好商务工作指明了方向、提供了根本遵循。要深刻领悟“两个确立”的决定性意义，不断增强做到“两个维护”的自觉性和坚定性...",
-     "source": "经济观察网",
-     "zh": "商务部：优化利用外资结构 稳步扩大服务业开放"
     }
    ]
   },

@@ -1306,14 +1306,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
-    },
-    {
      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
      "pubDate": "Thu, 10 Dec 2026 22:55:00 +0000",
@@ -1506,22 +1498,6 @@ window.INDUSTRY_DATA = {
      "zh": "European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
-    },
-    {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
@@ -1530,20 +1506,36 @@ window.INDUSTRY_DATA = {
      "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     },
     {
-     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
-     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
-     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
-     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
-    },
-    {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
      "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
      "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
      "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
      "source": "Spaceflight Now",
      "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+    },
+    {
+     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
+     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
+    },
+    {
+     "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+     "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+     "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
+     "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
     }
    ]
   },
@@ -1888,6 +1880,22 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 阿朱说 ，作者：吕建伟 早上果总群又拉出来月经帖：在中国，软件不好做。 我遂想起写这篇文章。 （1）AI生成代码 AI生成代码，又效率快，又成本低。 软件更不值钱。 AI逆向工程今年火了，又效率快，又成本低。 我看GTA6辛辛苦苦研发N年，听说研发费用花了15亿美金，刚出来，就被逆向工程了。 软件更不值钱。 （2）大模型吞噬一切 蛮像iPhone刚出来的时候，有人投机，看到iOS上缺某个实用的功能，就做了一个。然后下一个iOS版本发布，一些功能就补上来了，那么别人做的这些实用工具就没有价值了。 现在AI时代也是一样，大模型基本是三个月发布一个里程碑版本、一年一个革命性跳跃",
      "source": "虎嗅",
      "zh": "为什么不投AI应用"
+    },
+    {
+     "title": "IBM：未来 10 年量子计算业务年潜力收入有望达到 300 亿美元",
+     "link": "https://www.ithome.com/1/040/255.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:27:08 GMT",
+     "summary": "IT之家 12 月 11 日消息，IBM 在当地时间昨日的企业 2026 量子日上发布预测：其量子业务有望到 2030 年实现接近 50 亿美元 （现汇率约合 334.41 亿元人民币） 的年签约规模，并 在 10 年内将年潜力收入规模提升至 300 亿美元 （IT之家注：现汇率约合 2,006.46 亿元人民币） 。 随着基于逻辑量子比特的容错量子计算逐步走向现实，量子计算的大规模商业化正加速到来。 IBM 今年五月宣布计划在 5 年内向量子计算领域投资超 100 亿美元 （现汇率约合 668.82 亿元人民币） ，八月收购了量子等领域研发机构 HRL Laboratories，八月末发布了",
+     "source": "IT之家",
+     "zh": "IBM：未来 10 年量子计算业务年潜力收入有望达到 300 亿美元"
+    },
+    {
+     "title": "经典物理沙盒游戏《Besiege》多人合作续作《围攻小队》公布，2027 年发售",
+     "link": "https://www.ithome.com/1/040/254.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:26:31 GMT",
+     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，物理沙盒建戏《围攻（Besiege）》迎来多人合作续作《Besiege Together（围攻小队）》，本作支持最多 4 人合作，预计 2027 年登陆 PC 平台。 与前作以单人物理拼装玩法为核心、后续才加入多人模式的设计不同，《Besiege Together》从开发之初便围绕最多 4 名玩家的合作体验打造。玩家不再以上帝视角操控战场，而是化身一群笨手笨脚的骑士，驾驶各种战争机器展开一场永无止境的破坏之旅。 在核心玩法方面，本作延续了系列标志性的中世纪积木与机械零件系统。玩家可以利用各种零件打造巨型攻城锤、投石车甚至",
+     "source": "IT之家",
+     "zh": "经典物理沙盒游戏《Besiege》多人合作续作《围攻小队》公布，2027 年发售"
     },
     {
      "title": "TikTok Shop 马来站寄样给达人，为什么同一套素材本地转化差这么多？",

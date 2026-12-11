@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/12 06:12:14",
+ "generated_at": "2026/12/12 06:32:15",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,22 @@
    "total": 5,
    "items": [
     {
+     "title": "Interview with Wells Fargo’s John Huber: ‘We need to distinguish between technological progress and commercial readiness’",
+     "link": "https://roboticsandautomationnews.com/2026/12/11/interview-with-wells-fargos-john-huber-we-need-to-distinguish-between-technological-progress-and-commercial-readiness/108589/",
+     "pubDate": "Fri, 11 Dec 2026 22:24:27 +0000",
+     "summary": "As physical AI attracts increasing attention, the technologies that enable robots to operate are becoming an important focus for investors, according to a new report from Wells Fargo. The report, Physical AI and Robotics: Where Capital Is Going and Returns Are Emerging, examines the commercial evide",
+     "source": "Robotics & Automation",
+     "zh": "Interview with Wells Fargo’s John Huber: ‘We need to distinguish between technological progress and commercial readiness’"
+    },
+    {
+     "title": "Researchers develop approach to keep language models from controlling robots directly",
+     "link": "https://roboticsandautomationnews.com/2026/12/11/researchers-develop-approach-to-keep-language-models-from-controlling-robots-directly/108588/",
+     "pubDate": "Fri, 11 Dec 2026 22:18:22 +0000",
+     "summary": "Researchers at Rensselaer Polytechnic Institute are developing a robotic decision-making architecture that separates language processing from decisions about physical actions. The approach, called HARMONIC, uses a reasoning agent known as OntoAgent to assess whether it has sufficient knowledge to ac",
+     "source": "Robotics & Automation",
+     "zh": "Researchers develop approach to keep language models from controlling robots directly"
+    },
+    {
      "title": "DHL, Oxa and Applied EV advance autonomous baggage handling at Heathrow",
      "link": "https://roboticsandautomationnews.com/2026/12/11/dhl-oxa-and-applied-ev-advance-autonomous-baggage-handling-at-heathrow/108583/",
      "pubDate": "Fri, 11 Dec 2026 21:42:41 +0000",
@@ -535,22 +551,6 @@
      "summary": "Si-Ware Systems has launched Hyperception, a sensing platform designed to help robots and other intelligent devices identify the materials they encounter. The technology combines a compact sensor with AI trained for specific applications, allowing machines to distinguish materials, estimate their co",
      "source": "Robotics & Automation",
      "zh": "Si-Ware introduces material sensing technology for physical AI"
-    },
-    {
-     "title": "Humanoid CEO outlines predictions for humanoid robotics in 2027",
-     "link": "https://roboticsandautomationnews.com/2026/12/11/humanoid-ceo-outlines-five-predictions-for-humanoid-robotics-in-2027/108571/",
-     "pubDate": "Fri, 11 Dec 2026 20:18:58 +0000",
-     "summary": "Artem Sokolov, founder and CEO of London-based robotics company Humanoid, expects wheeled humanoids to lead early industrial adoption in 2027. Sokolov identifies five trends that he believes will shape the industry over the coming year, with commercial requirements increasingly influencing robot des",
-     "source": "Robotics & Automation",
-     "zh": "Humanoid CEO outlines predictions for humanoid robotics in 2027"
-    },
-    {
-     "title": "More than half of surveyed US businesses have largely automated physical processes",
-     "link": "https://roboticsandautomationnews.com/2026/12/11/more-than-half-of-surveyed-us-businesses-have-largely-automated-physical-processes/108561/",
-     "pubDate": "Fri, 11 Dec 2026 19:57:52 +0000",
-     "summary": "More than half of US businesses surveyed for the 2026 RobCo Automation Readiness Index report that their physical processes are mostly or fully automated. The study, commissioned by Munich-based robotics company RobCo, surveyed 400 automation decision-makers across the United States. Some 51 percent",
-     "source": "Robotics & Automation",
-     "zh": "More than half of surveyed US businesses have largely automated physical processes"
     },
     {
      "title": "Why cataract surgery is an eye-opening challenge for robots",
@@ -1297,14 +1297,6 @@
    "total": 6,
    "items": [
     {
-     "title": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
-     "link": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/",
-     "pubDate": "Fri, 11 Dec 2026 21:39:41 +0000",
-     "summary": "NASA’s historic Artemis II mission, which took place in April 2026, flew astronauts around the Moon for the first time since NASA’s Apollo program ended more than fifty years ago. These crew members included NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch and CSA (Canadian Space Agen",
-     "source": "NASA",
-     "zh": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot"
-    },
-    {
      "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
      "pubDate": "Fri, 11 Dec 2026 21:01:24 +0000",
@@ -1375,6 +1367,14 @@
      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object",
      "source": "NASA",
      "zh": "Falling Object with Air Resistance"
+    },
+    {
+     "title": "Aircraft Motion – Newton’s first law",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+     "pubDate": "Fri, 11 Dec 2026 17:03:30 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a strai",
+     "source": "NASA",
+     "zh": "Aircraft Motion – Newton’s first law"
     },
     {
      "title": "Not guilty! Black holes may not kill their galaxies after all",
@@ -1761,6 +1761,30 @@
    "total": 18,
    "items": [
     {
+     "title": "Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week&apos;s hearing (Wall Street Journal)",
+     "link": "https://www.techmeme.com/261211/p34#a261211p34",
+     "pubDate": "Fri, 11 Dec 2026 17:25:02 -0500",
+     "summary": "Wall Street Journal : Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing &nbsp; &mdash;&nbsp; Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as h",
+     "source": "Techmeme",
+     "zh": "Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week&apos;s hearing (Wall Street Journal)"
+    },
+    {
+     "title": "Discord is ditching Electron for a new Rust-based client",
+     "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+     "pubDate": "Fri, 11 Dec 2026 22:24:07 +0000",
+     "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+     "source": "Ars Technica",
+     "zh": "Discord is ditching Electron for a new Rust-based client"
+    },
+    {
+     "title": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic&apos;s market cap as a \"comparable\" (Katie Roof/Business Insider)",
+     "link": "https://www.techmeme.com/261211/p33#a261211p33",
+     "pubDate": "Fri, 11 Dec 2026 17:21:11 -0500",
+     "summary": "Katie Roof / Business Insider : Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a &ldquo;comparable&rdquo; &nbsp; &mdash;&nbsp; On the heels of Anthropic's public debut last month, ChatGPT-maker OpenAI is now tel",
+     "source": "Techmeme",
+     "zh": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic&apos;s market cap as a \"comparable\" (Katie Roof/Business Insider)"
+    },
+    {
      "title": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)",
      "link": "https://www.techmeme.com/261211/p32#a261211p32",
      "pubDate": "Fri, 11 Dec 2026 16:55:03 -0500",
@@ -1777,10 +1801,18 @@
      "zh": "Ars is looking to hire a senior AI reporter—apply if that's you!"
     },
     {
+     "title": "Detecting unreported random number generation in scientific papers",
+     "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+     "pubDate": "Fri, 11 Dec 2026 21:40:53 +0000",
+     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 6 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Detecting unreported random number generation in scientific papers"
+    },
+    {
      "title": "Portable Markdown – A PDF Alternative",
      "link": "https://portablemarkdown.com",
      "pubDate": "Fri, 11 Dec 2026 21:32:56 +0000",
-     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 32 # Comments: 11",
      "source": "Hacker News",
      "zh": "Portable Markdown – A PDF Alternative"
     },
@@ -1793,12 +1825,28 @@
      "zh": "A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy (Reuters)"
     },
     {
+     "title": "A Kind Thing More People Should Do",
+     "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+     "pubDate": "Fri, 11 Dec 2026 21:23:24 +0000",
+     "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "A Kind Thing More People Should Do"
+    },
+    {
      "title": "VMware now requires “entitlement-verified logins” to access support articles",
      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
      "pubDate": "Fri, 11 Dec 2026 21:21:37 +0000",
      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
      "source": "Ars Technica",
      "zh": "VMware now requires “entitlement-verified logins” to access support articles"
+    },
+    {
+     "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+     "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "pubDate": "Fri, 11 Dec 2026 21:12:51 +0000",
+     "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 23 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task"
     },
     {
      "title": "The US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems (Maggie Eastland/Bloomberg)",
@@ -1817,26 +1865,10 @@
      "zh": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)"
     },
     {
-     "title": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis)",
-     "link": "https://www.techmeme.com/261211/p28#a261211p28",
-     "pubDate": "Fri, 11 Dec 2026 15:51:02 -0500",
-     "summary": "Artificial Analysis : Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task &nbsp; &mdash;&nbsp; OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fabl",
-     "source": "Techmeme",
-     "zh": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis)"
-    },
-    {
-     "title": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House&apos;s stopgap bill gives DOD $2B for cybersecurity and AI (Politico)",
-     "link": "https://www.techmeme.com/261211/p27#a261211p27",
-     "pubDate": "Fri, 11 Dec 2026 15:21:03 -0500",
-     "summary": "Politico : Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI &nbsp; &mdash;&nbsp; Lawmakers on Capitol Hill left classified briefings on artificial intelligence and its ability to crack encry",
-     "source": "Techmeme",
-     "zh": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House&apos;s stopgap bill gives DOD $2B for cybersecurity and AI (Politico)"
-    },
-    {
      "title": "IBM banning communications about HashiCorp incident",
      "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
      "pubDate": "Fri, 11 Dec 2026 20:17:24 +0000",
-     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 118 # Comments: 31",
+     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 164 # Comments: 46",
      "source": "Hacker News",
      "zh": "IBM banning communications about HashiCorp incident"
     },
@@ -1852,7 +1884,7 @@
      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
      "link": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
      "pubDate": "Fri, 11 Dec 2026 19:56:12 +0000",
-     "summary": "Article URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn Comments URL: https://news.ycombinator.com/item?id=50858350 Points: 24 # Comments: 1",
+     "summary": "Article URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn Comments URL: https://news.ycombinator.com/item?id=50858350 Points: 31 # Comments: 1",
      "source": "Hacker News",
      "zh": "Designing fault-tolerant industrial networks: Lessons learned the hard way"
     },
@@ -1879,38 +1911,6 @@
      "summary": "This time of year provides ideal conditions to observe our galactic neighbor, which on dark nights such as those this weekend, can appear in the sky as large as the full moon.",
      "source": "WIRED",
      "zh": "Here’s How to Observe the Andromeda Galaxy This Weekend"
-    },
-    {
-     "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
-     "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
-     "pubDate": "Fri, 11 Dec 2026 19:05:47 +0000",
-     "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
-     "source": "Ars Technica",
-     "zh": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request"
-    },
-    {
-     "title": "GPT-6.3 Astra",
-     "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-     "pubDate": "Fri, 11 Dec 2026 18:57:48 +0000",
-     "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 754 # Comments: 420",
-     "source": "Hacker News",
-     "zh": "GPT-6.3 Astra"
-    },
-    {
-     "title": "Jank is being renamed to ClojureNative",
-     "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-     "pubDate": "Fri, 11 Dec 2026 18:53:40 +0000",
-     "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 180 # Comments: 32",
-     "source": "Hacker News",
-     "zh": "Jank is being renamed to ClojureNative"
-    },
-    {
-     "title": "What insurance claims say about Waymo safety",
-     "link": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-     "pubDate": "Fri, 11 Dec 2026 18:51:46 +0000",
-     "summary": "Article URL: https://www.swissre.com/reinsurance/insights/waymo-safety.html Comments URL: https://news.ycombinator.com/item?id=50857341 Points: 145 # Comments: 125",
-     "source": "Hacker News",
-     "zh": "What insurance claims say about Waymo safety"
     },
     {
      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
@@ -2257,12 +2257,44 @@
    "total": 13,
    "items": [
     {
+     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+     "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:27:00 GMT",
+     "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+     "source": "MarketWatch",
+     "zh": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
+    },
+    {
      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
      "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-     "pubDate": "Fri, 11 Dec 2026 22:09:05 GMT",
+     "pubDate": "Fri, 11 Dec 2026 22:25:40 GMT",
      "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
      "source": "CNBC",
      "zh": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada"
+    },
+    {
+     "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+     "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:23:00 GMT",
+     "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
+     "source": "MarketWatch",
+     "zh": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans"
+    },
+    {
+     "title": "J-Star receives Nasdaq minimum shares deficiency notice",
+     "link": "https://seekingalpha.com/news/4681894-j-star-receives-nasdaq-minimum-shares-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:18:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "J-Star receives Nasdaq minimum shares deficiency notice"
+    },
+    {
+     "title": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall",
+     "link": "https://seekingalpha.com/news/4681895-kairos-pharma-gets-nyse-non-compliance-notice-over-equity-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:16:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall"
     },
     {
      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
@@ -2271,6 +2303,14 @@
      "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
      "source": "MarketWatch",
      "zh": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began"
+    },
+    {
+     "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
+     "link": "https://wallstreetcn.com/articles/3787929",
+     "pubDate": "Sat, 12 Dec 2026 06:05:35 +0800",
+     "summary": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。 周五，芝加哥联储主席Austan Goolsbee表示， 服务价格涨势令人\"不安\"，通胀不仅未能持续降温，甚至可能正在重新升温。他警告，若当前局面未能改善，美联储\"前进的路径将更加陡峭\"。 同日，里士满联储主席Tom Barkin指出， 企业正面临广泛的成本上涨压力，且有意将其转嫁给消费者，这一趋势预计将在明年一季度对价格产生显著冲击。不过，Barkin在节奏上持较为审慎的立场，倾向于\"缓慢而稳健\"的加息方式。 市场对上述表态高度关注。美联储本周三将基准利率上调25个基点至4",
+     "source": "华尔街见闻",
+     "zh": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧"
     },
     {
      "title": "Greenridge to raise C$750K via 3.95M flow-through shares",
@@ -2329,12 +2369,12 @@
      "zh": "马斯克：未来两至三年AI智能体Token消耗量将达人类1000倍"
     },
     {
-     "title": "Hoyne Bancorp announces share repurchase program of up to 801,596 shares",
-     "link": "https://seekingalpha.com/news/4681890-hoyne-bancorp-announces-repurchases-of-up-to-801596-shares?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 16:43:16 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Hoyne Bancorp announces share repurchase program of up to 801,596 shares"
+     "title": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+     "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+     "pubDate": "Fri, 11 Dec 2026 21:43:24 GMT",
+     "summary": "The agency first cleared Foundayo for weight management in April.",
+     "source": "CNBC",
+     "zh": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity"
     },
     {
      "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
@@ -2359,14 +2399,6 @@
      "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
      "source": "MarketWatch",
      "zh": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear"
-    },
-    {
-     "title": "RadNet discloses three cybersecurity incidents in October, November, and December 2026",
-     "link": "https://seekingalpha.com/news/4681887-radnet-discloses-three-cybersecurity-incidents-in-october-november-and-december-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 16:40:49 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "RadNet discloses three cybersecurity incidents in October, November, and December 2026"
     },
     {
      "title": "政府机构遭网络攻击 美国马里兰州进入紧急状态",
@@ -2463,38 +2495,6 @@
      "summary": "美元正迎来特朗普2024年赢得总统大选以来最长的一轮周线连涨行情。美国通胀数据强化了市场对美联储明年进一步加息的预期，美联储近期鹰派加息决定、AI投资热潮带来的经济增长优势，以及市场避险需求，共同推动美元走强。 彭博美元现货指数本周有望上涨约0.5%，实现连续第七周上涨。尽管周五美元有所回落，部分交易员开始平仓了结获利，但此前的连续上涨势头已接近2024年11月22日结束的八周连涨纪录。 本轮美元上涨也推动彭博美元现货指数升至2025年4月以来最高水平。周四，美联储宣布今年第二次加息25个基点，推动美元创下今年以来最大单日涨幅。与此同时，美国通胀数据进一步强化了利率可能在明年继续上行的预期。 ",
      "source": "华尔街见闻",
      "zh": "美元或迎七周连涨，创特朗普胜选以来最长周线连涨记录"
-    },
-    {
-     "title": "美国会调查英伟达矛头转向特朗普政府：民主党领袖承诺彻查商务部长角色，要求SEC查黄仁勋复职",
-     "link": "https://wallstreetcn.com/articles/3787934",
-     "pubDate": "Sat, 12 Dec 2026 05:07:45 +0800",
-     "summary": "英伟达风波正在从黄仁勋个人及公司治理问题，进一步演变为对特朗普政府的政治和监管审查。民主、共和两党议员均计划进一步审视特朗普政府处理这场风波的方式，调查焦点正从英伟达延伸至白宫及联邦政府官员。 美东时间12月11日周五，众议院民主党领袖、明年有望出任众议院议长的杰弗里斯（Hakeem Jeffries）接受美媒采访时表示，民主党将查明商务部长卢特尼克在英伟达风波中扮演的角色。他强调，国会必须弄清卢特尼克知道什么、何时知道，以及其参与了哪些相关决策。 同日，明年有望任众议院金融服务委员会主席的另一名民主党众议员沃特斯（Maxine Waters）要求美国证券交易委员会（SEC），调查黄仁勋重新出",
-     "source": "华尔街见闻",
-     "zh": "美国会调查英伟达矛头转向特朗普政府：民主党领袖承诺彻查商务部长角色，要求SEC查黄仁勋复职"
-    },
-    {
-     "title": "“很不寻常”！盖茨批特朗普插手英伟达董事会，指黄仁勋并非不可替代",
-     "link": "https://wallstreetcn.com/articles/3787932",
-     "pubDate": "Sat, 12 Dec 2026 05:07:42 +0800",
-     "summary": "微软联合创始人比尔·盖茨公开质疑特朗普政府介入英伟达董事会决策，同时淡化黄仁勋对英伟达的不可替代性，称公司拥有足够人才，即使黄仁勋不再担任CEO，也有人能够延续公司的成功。 美东时间12月11日周五，盖茨在接受CNBC采访时表示，共和党政府直接要求企业董事会采取某种行动“很不寻常”（very unusual）。这番话直指特朗普此前推动英伟达董事会让黄仁勋复职的举动，也将争议延伸至政府与企业治理的边界。 盖茨质疑白宫介入企业决策：不应该这样运作 盖茨表示：“特朗普政府正在打电话介入董事会、影响企业决策。” 他随即补充说，自己并不了解英伟达事件的全部细节，但不认为事情应该这样运作。 盖茨还指出，共",
-     "source": "华尔街见闻",
-     "zh": "“很不寻常”！盖茨批特朗普插手英伟达董事会，指黄仁勋并非不可替代"
-    },
-    {
-     "title": "Oil tumbles to four-month low over Iran peace hopes",
-     "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
-     "pubDate": "Fri, 11 Dec 2026 21:04:24 GMT",
-     "summary": "Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement",
-     "source": "Financial Times",
-     "zh": "Oil tumbles to four-month low over Iran peace hopes"
-    },
-    {
-     "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-     "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 21:00:00 GMT",
-     "summary": "“He was with a man in a black suit, asking her to sign a document.”",
-     "source": "MarketWatch",
-     "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
     }
    ]
   },
@@ -2504,6 +2504,14 @@
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints",
+     "link": "https://www.livescience.com/health/immune-system/inflammation-linked-to-mitochondria-may-explain-lupus-and-crohns-disease-early-study-hints",
+     "pubDate": "Fri, 11 Dec 2026 22:10:00 +0000",
+     "summary": "A protein in mitochondria, the powerhouses of cells, has a second job that may explain inflammation in autoimmune diseases.",
+     "source": "Live Science",
+     "zh": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints"
+    },
     {
      "title": "From Earth, a new view of the universe",
      "link": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
@@ -2631,14 +2639,6 @@
      "summary": "Scientists using NASA's IMAP satellite think they've spotted a long-predicted 'filament' at our solar system's edge, but more observations are needed to confirm it.",
      "source": "Live Science",
      "zh": "NASA may have just discovered an unknown structure at the edge of the solar system"
-    },
-    {
-     "title": "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds",
-     "link": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds",
-     "pubDate": "Thu, 10 Dec 2026 21:00:00 +0000",
-     "summary": "In a new study, whole-genome testing identified a genetic cause of epilepsy in nearly half of babies with the disorder.",
-     "source": "Live Science",
-     "zh": "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds"
     },
     {
      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",

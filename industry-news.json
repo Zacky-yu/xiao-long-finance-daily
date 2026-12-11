@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/12 01:12:10",
+ "generated_at": "2026/12/12 01:32:16",
  "recent_days": 7,
  "industries": [
   {
@@ -505,6 +505,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Eight Computers in Your Hand: The Engineering Behind a Screen-Covered Puzzle Cube",
+     "link": "https://roboticsandautomationnews.com/2026/12/11/eight-computers-in-your-hand-the-engineering-behind-a-screen-covered-puzzle-cube/108505/",
+     "pubDate": "Fri, 11 Dec 2026 17:12:01 +0000",
+     "summary": "Most handheld games ask very little of your hands. Your thumbs tap and swipe while everything else stays still. WOWCube, a puzzle gaming device from Cubios Inc., takes a different route. It has no buttons at all. You play by twisting its layers, tilting it and giving it a shake. The result looks lik",
+     "source": "Robotics & Automation",
+     "zh": "Eight Computers in Your Hand: The Engineering Behind a Screen-Covered Puzzle Cube"
+    },
+    {
      "title": "How to Select the Right Healthcare Workflow Automation Consulting Partner",
      "link": "https://roboticsandautomationnews.com/2026/12/11/how-to-select-the-right-healthcare-workflow-automation-consulting-partner/108504/",
      "pubDate": "Fri, 11 Dec 2026 17:08:53 +0000",
@@ -551,14 +559,6 @@
      "summary": "Unplanned downtime now costs the world’s 500 largest companies $1.4 trillion a year, about 11% of total revenue. On the plant floor, that number shows up as halted lines, delayed orders, overtime shifts, and rushed shipping. A growing number of manufacturers now use custom AI software development to",
      "source": "Robotics & Automation",
      "zh": "How Manufacturers Reduce Downtime with Custom AI Software Development"
-    },
-    {
-     "title": "Five Shopify B2B Shifts Manufacturers Should Plan For in 2027: Pricing Rules, ERP Costs, Dealer Ordering and AI Buyers",
-     "link": "https://roboticsandautomationnews.com/2026/12/11/five-shopify-b2b-shifts-manufacturers-should-plan-for-in-2027-pricing-rules-erp-costs-dealer-ordering-and-ai-buyers/108478/",
-     "pubDate": "Fri, 11 Dec 2026 11:23:26 +0000",
-     "summary": "What manufacturers, distributors and wholesale brands should plan for next year, with Netalico founder Mark Lewis. December 2026. For years, selling wholesale online meant a separate portal bolted onto the side of the business: plain order forms, PDF price sheets and a sales rep on the phone for any",
-     "source": "Robotics & Automation",
-     "zh": "Five Shopify B2B Shifts Manufacturers Should Plan For in 2027: Pricing Rules, ERP Costs, Dealer Ordering and AI Buyers"
     },
     {
      "title": "How Hai Robotics doubled its contracted robots in three months",
@@ -1097,6 +1097,14 @@
    "total": 7,
    "items": [
     {
+     "title": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO",
+     "link": "https://www.biopharmadive.com/news/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-new-ceo/877071/",
+     "pubDate": "Fri, 11 Dec 2026 12:12:00 -0500",
+     "summary": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug.",
+     "source": "BioPharma Dive",
+     "zh": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
+    },
+    {
      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
      "link": "https://www.genengnews.com/topics/translational-medicine/parkinsons-related-protein-changes-linked-to-early-cognitive-decline-and-potential-drug-targets/",
      "pubDate": "Fri, 11 Dec 2026 16:51:15 +0000",
@@ -1279,14 +1287,6 @@
      "summary": "Described by one analyst as a &ldquo;savvy&rdquo; move, Bristol Myers&rsquo; first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes.",
      "source": "BioPharma Dive",
      "zh": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug"
-    },
-    {
-     "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
-     "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
-     "pubDate": "Thu, 10 Dec 2026 08:52:00 -0500",
-     "summary": "New study results suggested to some analysts that Dianthus&rsquo; autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech&rsquo;s shares collapsed and GSK formed a major academic alliance.",
-     "source": "BioPharma Dive",
-     "zh": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal"
     }
    ]
   },
@@ -1297,60 +1297,60 @@
    "total": 6,
    "items": [
     {
+     "title": "Basic Object Motion",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+     "pubDate": "Fri, 11 Dec 2026 17:05:34 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its ",
+     "source": "NASA",
+     "zh": "Basic Object Motion"
+    },
+    {
+     "title": "Motion of Free Falling Object",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+     "pubDate": "Fri, 11 Dec 2026 17:04:57 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free ",
+     "source": "NASA",
+     "zh": "Motion of Free Falling Object"
+    },
+    {
+     "title": "Free Fall without Air Resistance",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+     "pubDate": "Fri, 11 Dec 2026 17:04:40 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the obje",
+     "source": "NASA",
+     "zh": "Free Fall without Air Resistance"
+    },
+    {
+     "title": "Falling Object with Air Resistance",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+     "pubDate": "Fri, 11 Dec 2026 17:04:24 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object",
+     "source": "NASA",
+     "zh": "Falling Object with Air Resistance"
+    },
+    {
+     "title": "Aircraft Motion – Newton’s first law",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+     "pubDate": "Fri, 11 Dec 2026 17:03:30 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a strai",
+     "source": "NASA",
+     "zh": "Aircraft Motion – Newton’s first law"
+    },
+    {
+     "title": "Aircraft Translations",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+     "pubDate": "Fri, 11 Dec 2026 17:03:11 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or chan",
+     "source": "NASA",
+     "zh": "Aircraft Translations"
+    },
+    {
      "title": "Not guilty! Black holes may not kill their galaxies after all",
      "link": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all",
      "pubDate": "Fri, 11 Dec 2026 17:00:00 +0000",
      "summary": "Everyone loves a twist in a murder mystery, and this one is a doozy! Black holes may not cut off star formation, thus \"killing\" their host galaxies at all, 13 years of astronomical data have shown.",
      "source": "Space.com",
      "zh": "Not guilty! Black holes may not kill their galaxies after all"
-    },
-    {
-     "title": "Shed Vorticity",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/shed-vorticity/",
-     "pubDate": "Fri, 11 Dec 2026 16:51:42 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Shed Vorticity Lift Lift is the force which holds an aircraft in the air. From a Newtonian perspective, lift is generated by turning a flow of air. The flow turning creates a downwash from the wing which can be observed in flight. Bound Vorticity The flow turning that",
-     "source": "NASA",
-     "zh": "Shed Vorticity"
-    },
-    {
-     "title": "Venturi Theory",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/venturi-theory/",
-     "pubDate": "Fri, 11 Dec 2026 16:51:00 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Venturi Theory There are many theories of how lift is generated. Unfortunately, many of the theories found in encyclopedias, on web sites, and even in some textbooks are incorrect, causing unnecessary confusion for students. The theory described on this slide is often",
-     "source": "NASA",
-     "zh": "Venturi Theory"
-    },
-    {
-     "title": "Factors That Affect Lift",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-lift/",
-     "pubDate": "Fri, 11 Dec 2026 16:49:36 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Factors That Affect Lift Lift All that is necessary to create lift is to turn a flow of air. An aerodynamic, curved airfoil will turn a flow. But so will a simple flat plate, if it is inclined to the flow. The fuselage of an airplane will also generate lift if it is i",
-     "source": "NASA",
-     "zh": "Factors That Affect Lift"
-    },
-    {
-     "title": "Downwash Effects on Lift",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/",
-     "pubDate": "Fri, 11 Dec 2026 16:48:46 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Downwash Effects on Lift Aerodynamic Lift There are many factors which influence the amount of aerodynamic lift which a body generates. Lift depends on the shape, size, inclination, and flow conditions of the air passing the object. For a three dimensional wing, there",
-     "source": "NASA",
-     "zh": "Downwash Effects on Lift"
-    },
-    {
-     "title": "Factors that Affect Drag",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-drag/",
-     "pubDate": "Fri, 11 Dec 2026 16:47:52 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Factors that Affect Drag Aerodynamic Force When a solid body is moved through a fluid (gas or liquid), the fluid resists the motion. The object is subjected to an aerodynamic force in a direction opposed to the motion which we call drag. As with aircraft lift, there a",
-     "source": "NASA",
-     "zh": "Factors that Affect Drag"
-    },
-    {
-     "title": "Size Effects on Drag",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/size-effects-on-drag/",
-     "pubDate": "Fri, 11 Dec 2026 16:47:19 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Size Effects on Drag Drag The amount of drag generated by an object depends on the size of the object. Drag is an aerodynamic force and therefore depends on the pressure variation of the air around the body as it moves through the air. The total aerodynamic force is e",
-     "source": "NASA",
-     "zh": "Size Effects on Drag"
     },
     {
      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
@@ -1553,6 +1553,14 @@
      "zh": "Police seize Chaos ransomware sites, confirm link to BlackSuit"
     },
     {
+     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+     "pubDate": "Fri, 11 Dec 2026 22:11:37 +0530",
+     "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 ",
+     "source": "The Hacker News",
+     "zh": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
+    },
+    {
      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
      "link": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
      "pubDate": "Fri, 11 Dec 2026 15:25:18 +0000",
@@ -1681,14 +1689,6 @@
      "zh": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls"
     },
     {
-     "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-     "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-     "pubDate": "Fri, 11 Dec 2026 12:49:57 +0530",
-     "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to su",
-     "source": "The Hacker News",
-     "zh": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates"
-    },
-    {
      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
      "pubDate": "Fri, 11 Dec 2026 02:04:46 -0500",
@@ -1761,6 +1761,30 @@
    "total": 18,
    "items": [
     {
+     "title": "What Counts As a Measles Death?",
+     "link": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+     "pubDate": "Fri, 11 Dec 2026 17:23:37 +0000",
+     "summary": "After RFK Jr. claimed two measles deaths may have been “fabricated,” the CDC changed the way it counts them. Now state-level experts are pushing back.",
+     "source": "WIRED",
+     "zh": "What Counts As a Measles Death?"
+    },
+    {
+     "title": "Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others (Business Insider)",
+     "link": "https://www.techmeme.com/261211/p15#a261211p15",
+     "pubDate": "Fri, 11 Dec 2026 12:10:02 -0500",
+     "summary": "Business Insider : Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others &nbsp; &mdash;&nbsp; It's called Perfect.&nbsp; The internet seems to think it's anything but.&nbsp; &mdash;&nbsp; A fledg",
+     "source": "Techmeme",
+     "zh": "Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others (Business Insider)"
+    },
+    {
+     "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+     "link": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+     "pubDate": "Fri, 11 Dec 2026 17:03:34 +0000",
+     "summary": "Article URL: https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to Comments URL: https://news.ycombinator.com/item?id=50855832 Points: 9 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "I asked my agent for a Kubernetes cluster. It built me Buubernetes"
+    },
+    {
      "title": "It’s Time for Nvidia to Grow Up—For Better or Worse",
      "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
      "pubDate": "Fri, 11 Dec 2026 16:50:02 +0000",
@@ -1772,7 +1796,7 @@
      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
      "link": "https://twitter.com/jcenters/status/2131159012800626885",
      "pubDate": "Fri, 11 Dec 2026 16:36:22 +0000",
-     "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 27 # Comments: 10",
+     "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 56 # Comments: 28",
      "source": "Hacker News",
      "zh": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down"
     },
@@ -1783,14 +1807,6 @@
      "summary": "Sinisa Markovic / Help Net Security : HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems &nbsp; &mdash;&nbsp; Unauthorized access inside HCP Terraform has led IBM subsidiary HashiCorp to suspe",
      "source": "Techmeme",
      "zh": "HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems (Sinisa Markovic/Help Net Security)"
-    },
-    {
-     "title": "Gumtree Data Security Incident",
-     "link": "https://www.gumtree.com/info/safety/protecting-users/",
-     "pubDate": "Fri, 11 Dec 2026 16:31:13 +0000",
-     "summary": "Article URL: https://www.gumtree.com/info/safety/protecting-users/ Comments URL: https://news.ycombinator.com/item?id=50855316 Points: 14 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Gumtree Data Security Incident"
     },
     {
      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
@@ -1844,7 +1860,7 @@
      "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
      "link": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
      "pubDate": "Fri, 11 Dec 2026 15:58:02 +0000",
-     "summary": "Article URL: https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/ Comments URL: https://news.ycombinator.com/item?id=50854844 Points: 36 # Comments: 6",
+     "summary": "Article URL: https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/ Comments URL: https://news.ycombinator.com/item?id=50854844 Points: 56 # Comments: 10",
      "source": "Hacker News",
      "zh": "France24 Proves Iran Is Using Starlink to Target U.S. Troops"
     },
@@ -1852,7 +1868,7 @@
      "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
      "link": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
      "pubDate": "Fri, 11 Dec 2026 15:56:55 +0000",
-     "summary": "Article URL: https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/ Comments URL: https://news.ycombinator.com/item?id=50854826 Points: 11 # Comments: 2",
+     "summary": "Article URL: https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/ Comments URL: https://news.ycombinator.com/item?id=50854826 Points: 17 # Comments: 2",
      "source": "Hacker News",
      "zh": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material"
     },
@@ -1860,7 +1876,7 @@
      "title": "Stop the STOP CSAM Act",
      "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
      "pubDate": "Fri, 11 Dec 2026 15:49:40 +0000",
-     "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 406 # Comments: 105",
+     "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 446 # Comments: 132",
      "source": "Hacker News",
      "zh": "Stop the STOP CSAM Act"
     },
@@ -1905,14 +1921,6 @@
      "zh": "福特公布全新中型皮卡 Frontline：计划 2027 年亮相，材料成本比 Ranger 低两成"
     },
     {
-     "title": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login",
-     "link": "https://github-unwrapped.netlify.app",
-     "pubDate": "Fri, 11 Dec 2026 15:19:34 +0000",
-     "summary": "Article URL: https://github-unwrapped.netlify.app Comments URL: https://news.ycombinator.com/item?id=50854266 Points: 5 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login"
-    },
-    {
      "title": "特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐",
      "link": "https://www.ithome.com/1/040/779.htm",
      "pubDate": "Fri, 11 Dec 2026 15:19:33 GMT",
@@ -1935,6 +1943,14 @@
      "summary": "IT之家 12 月 11 日消息，据IT之家小伙伴反馈， 汇丰香港 App 鸿蒙版上架华为应用市场 ，名称为“香港汇丰流动理财应用程序尝鲜版”。 应用介绍称，香港汇丰流动理财应用程序尝鲜版（汇丰香港 App）为汇丰客户而设，让您便捷、安全地随时随地处理日常理财需要。主要功能： 新客户可以通过应用程序开立账户，无需亲身前往分行（只限香港客户）； 以应用程序内置的流动保安编码及生物认证功能，安全地登录及确认交易； 轻松付款及转账到亲友和自己的账户； 账户余额、信用卡结欠、保单详情及强积金，一目了然； 一站式查阅投资表现及快速处理交易。 该应用采用 鸿蒙版全新首页 ，为在香港使用而设计，由香港上海汇",
      "source": "IT之家",
      "zh": "汇丰香港 App 鸿蒙版上架华为应用市场"
+    },
+    {
+     "title": "Radius",
+     "link": "https://earendil.com/posts/radius/",
+     "pubDate": "Fri, 11 Dec 2026 14:57:28 +0000",
+     "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 154 # Comments: 103",
+     "source": "Hacker News",
+     "zh": "Radius"
     },
     {
      "title": "Volkswagen plans to develop custom chips to power functions like driver assistance, turning a factory in Dresden, Germany into a semiconductor research hub (William Wilkes/Bloomberg)",
@@ -1983,22 +1999,6 @@
      "summary": "英国气象局警告 2027 年极有可能是有记录以来最热的一年。2027 年全球平均气温预计将比 1850-1900 年平均水平高 1.58°C-1.82°C，中值为高 1.70°C。如果这一预计正确，这将是全球气温连续第五年比 1850 年以来的 50 年平均水平高至少 1.4°C。自工业革命以来，地球全球平均气温上升的主要原因是大气温室气体浓度不断增加。今年发生的厄尔尼诺现象也是导致目前全球平均气温偏高的因素之一，与温室气体的长期影响相比，厄尔尼诺现象的影响是暂时的，且幅度较小。英国气象局气温预测团队负责人 Adam Scaife 教授称，厄尔尼诺现象每增强 1 度，次年全球平均气温会升高约 ",
      "source": "Solidot",
      "zh": "2027 年极有可能是有记录以来最热的一年"
-    },
-    {
-     "title": "池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线",
-     "link": "https://www.tmtpost.com/8237630.html",
-     "pubDate": "Fri, 11 Dec 2026 21:22:38 +0800",
-     "summary": "宝利国际的第二曲线就在眼前。",
-     "source": "钛媒体",
-     "zh": "池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线"
-    },
-    {
-     "title": "告别规模安慰，出行市场进入盈利验证期",
-     "link": "https://www.tmtpost.com/8237674.html",
-     "pubDate": "Fri, 11 Dec 2026 21:14:09 +0800",
-     "summary": "2026年出行行业并没有变坏，只是回到了更真实的经营环境。",
-     "source": "钛媒体",
-     "zh": "告别规模安慰，出行市场进入盈利验证期"
     }
    ]
   },
@@ -2008,6 +2008,38 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Marshall Emberton III speaker drops to $119.99 with $60 off",
+     "link": "https://www.androidauthority.com/marshall-emberton-iii-amazon-deal-3745759/",
+     "pubDate": "Fri, 11 Dec 2026 17:26:00 +0000",
+     "summary": "Marshall's rugged Emberton III speaker is 33% off on Amazon, with 32+ hours of battery life.",
+     "source": "Android Authority",
+     "zh": "Marshall Emberton III speaker drops to $119.99 with $60 off"
+    },
+    {
+     "title": "iOS 27.3 gives you a new reason to try Apple Fitness+",
+     "link": "https://9to5mac.com/2026/12/11/apple-fitness-plus-gym-strength-ios-27-3/",
+     "pubDate": "Fri, 11 Dec 2026 17:23:30 +0000",
+     "summary": "Apple Fitness+ is about to get a big strength training upgrade. With iOS 27.3, the service is adding Gym Strength, a new feature that creates a lifting plan around your goals, schedule, and available equipment. Apple released the iOS 27.3 release candidate this week , and the update is coming to eve",
+     "source": "9to5Mac",
+     "zh": "iOS 27.3 gives you a new reason to try Apple Fitness+"
+    },
+    {
+     "title": "PSA: AirPods Pro 3 are back in stock at $149, last chance for Christmas delivery",
+     "link": "https://9to5mac.com/2026/12/11/psa-airpods-pro-3-are-back-in-stock-at-149-last-chance-for-christmas-delivery/",
+     "pubDate": "Fri, 11 Dec 2026 17:16:07 +0000",
+     "summary": "Just when it seemed as though it might be gone for good, Amazon has now brought back the wild $100 price drop on Apple’s AirPods Pro 3 . You might want to jump in sooner rather than later if you’re after the latest Pro set. Currently, Amazon is showing delivery before Christmas in most areas … but t",
+     "source": "9to5Mac",
+     "zh": "PSA: AirPods Pro 3 are back in stock at $149, last chance for Christmas delivery"
+    },
+    {
+     "title": "iPhone Duo Diary: This purchase decision is simple, but not easy",
+     "link": "https://9to5mac.com/2026/12/11/iphone-duo-diary-this-purchase-decision-is-simple-but-not-easy/",
+     "pubDate": "Fri, 11 Dec 2026 17:00:00 +0000",
+     "summary": "Warren Buffett famously said that “investing is simple, but it’s not easy.” By this, he meant that his own personal rules were very simple to understand, but it isn’t always easy to ensure you have both the information and the emotional detachment needed to follow them. I feel the same way about an ",
+     "source": "9to5Mac",
+     "zh": "iPhone Duo Diary: This purchase decision is simple, but not easy"
+    },
     {
      "title": "CMF Headphone Pro hits a record low with 38% off",
      "link": "https://www.androidauthority.com/cmf-headphone-pro-amazon-deal-3745712/",
@@ -2129,22 +2161,6 @@
      "zh": "The simple way to fix the brightness problem on your Samsung TV"
     },
     {
-     "title": "Nothing Headphone (1) is $130 off, matching its record low",
-     "link": "https://www.androidauthority.com/nothing-headphone-1-offer-3745711/",
-     "pubDate": "Fri, 11 Dec 2026 15:41:17 +0000",
-     "summary": "Nothing Headphone (1) is 43% off on Amazon, matching its lowest price yet.",
-     "source": "Android Authority",
-     "zh": "Nothing Headphone (1) is $130 off, matching its record low"
-    },
-    {
-     "title": "iOS 27.2’s clever new Messages feature can be tailored to your needs",
-     "link": "https://9to5mac.com/2026/12/11/ios-27-2s-clever-new-messages-feature-can-be-tailored-to-your-needs/",
-     "pubDate": "Fri, 11 Dec 2026 15:37:41 +0000",
-     "summary": "iOS 27.2 launched recently with a convenient new Messages feature called ‘Suggested Actions.’ Here’s how you can customize the feature to your liking. more…",
-     "source": "9to5Mac",
-     "zh": "iOS 27.2’s clever new Messages feature can be tailored to your needs"
-    },
-    {
      "title": "Google Messages says ‘group chats require RCS,’ but MMS isn’t going away",
      "link": "https://9to5google.com/2026/12/11/google-messages-rcs-group-chat-mms-error/",
      "pubDate": "Fri, 11 Dec 2026 15:30:00 +0000",
@@ -2153,28 +2169,12 @@
      "zh": "Google Messages says ‘group chats require RCS,’ but MMS isn’t going away"
     },
     {
-     "title": "Apple TV’s hit new thriller series is free for everyone on 12/12",
-     "link": "https://9to5mac.com/2026/12/11/apple-tvs-hit-new-thriller-series-is-free-for-everyone-on-12-12/",
-     "pubDate": "Fri, 11 Dec 2026 15:20:04 +0000",
-     "summary": "Apple TV’s heist thriller series 12 12 12 , starring Anthony Mackie and Jamie Dornan, will make all of its current episodes available free for everyone on Saturday, December 12. Here are the details. more…",
-     "source": "9to5Mac",
-     "zh": "Apple TV’s hit new thriller series is free for everyone on 12/12"
-    },
-    {
      "title": "WhatsApp is letting some beta users on Android share media in original quality without compression",
      "link": "https://www.gsmarena.com/whatsapp_original_quality_media_uploads_android_beta_users-news-75869.php",
      "pubDate": "Fri, 11 Dec 2026 16:01:02 +0100",
      "summary": "Right now, WhatsApp users can share photos and videos in \"Standard quality\" or \"HD quality,\" which compress the files when sending. However, some beta users on Android now have the option to share media in \"Original quality\" without compression. WABetaInfo discovered this development in beta version",
      "source": "GSMArena",
      "zh": "WhatsApp is letting some beta users on Android share media in original quality without compression"
-    },
-    {
-     "title": "2026 tech gift guide for Apple users",
-     "link": "https://9to5mac.com/2026/12/11/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended/",
-     "pubDate": "Fri, 11 Dec 2026 15:00:08 +0000",
-     "summary": "Christmas Day is two weeks away, and if you’re still shopping for an Apple user, I’ve got a few ideas. My gift guide is built around the things I’ve enjoyed using this year, from Beats cables that keep CarPlay connected to the Birdbuddy that sends bird photos to my iPhone. I’ve refreshed the prices ",
-     "source": "9to5Mac",
-     "zh": "2026 tech gift guide for Apple users"
     },
     {
      "title": "Through a virtual lens: how gamers are using GTA VI’s Photo Studio for social documentation",
@@ -2257,12 +2257,140 @@
    "total": 13,
    "items": [
     {
-     "title": "The Fed will hike rates just once more in January – JPMorgan’s Phil Camporeale",
-     "link": "https://seekingalpha.com/news/4681747-the-fed-will-hike-rates-just-once-more-in-january-jpmorgan-s-phil-camporeale?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 12:07:02 -0500",
+     "title": "First Trust RBA American Industrial Renaissance ETF declares $0.0453 dividend",
+     "link": "https://seekingalpha.com/news/4681771-first-trust-rba-american-industrial-renaissance-etf-declares-0_0453-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 12:26:55 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "The Fed will hike rates just once more in January – JPMorgan’s Phil Camporeale"
+     "zh": "First Trust RBA American Industrial Renaissance ETF declares $0.0453 dividend"
+    },
+    {
+     "title": "First Trust NASDAQ-100 Ex-Technology Sector Idx Fd ETF declares $0.3185 dividend",
+     "link": "https://seekingalpha.com/news/4681770-first-trust-nasdaqminus-100-ex-technology-sector-idx-fd-etf-declares-0_3185-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 12:26:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "First Trust NASDAQ-100 Ex-Technology Sector Idx Fd ETF declares $0.3185 dividend"
+    },
+    {
+     "title": "First Trust NASDAQ-100 Select Equal Weight ETF declares $0.0226 dividend",
+     "link": "https://seekingalpha.com/news/4681769-first-trust-nasdaqminus-100-select-equal-weight-etf-declares-0_0226-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 12:26:18 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "First Trust NASDAQ-100 Select Equal Weight ETF declares $0.0226 dividend"
+    },
+    {
+     "title": "First Trust Nasdaq Transportation ETF declares $0.059 dividend",
+     "link": "https://seekingalpha.com/news/4681768-first-trust-nasdaq-transportation-etf-declares-0_059-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 12:26:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "First Trust Nasdaq Transportation ETF declares $0.059 dividend"
+    },
+    {
+     "title": "First Trust NASDAQ Technology Dividend Index Fund ETF declares $0.6197 dividend",
+     "link": "https://seekingalpha.com/news/4681767-first-trust-nasdaq-technology-dividend-index-fund-etf-declares-0_6197-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 12:25:45 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "First Trust NASDAQ Technology Dividend Index Fund ETF declares $0.6197 dividend"
+    },
+    {
+     "title": "First Trust Nasdaq Pharmaceuticals ETF declares $0.1072 dividend",
+     "link": "https://seekingalpha.com/news/4681766-first-trust-nasdaq-pharmaceuticals-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 12:25:22 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "First Trust Nasdaq Pharmaceuticals ETF declares $0.1072 dividend"
+    },
+    {
+     "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+     "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 17:24:00 GMT",
+     "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
+     "source": "MarketWatch",
+     "zh": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now"
+    },
+    {
+     "title": "Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead",
+     "link": "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 17:24:00 GMT",
+     "summary": "Anthropic co-founder Tom Brown said he and his wife would give some of their stock to nearly 20 million American children through the tax-deferred investment accounts.",
+     "source": "MarketWatch",
+     "zh": "Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead"
+    },
+    {
+     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+     "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+     "pubDate": "Fri, 11 Dec 2026 17:19:37 GMT",
+     "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+     "source": "CNBC",
+     "zh": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
+    },
+    {
+     "title": "纳斯达克中国金龙指数涨幅扩大",
+     "link": "https://finance.eastmoney.com/news/1439,202612123953932254.html",
+     "pubDate": "Sat, 12 Dec 2026 01:18:20 +0800",
+     "summary": "纳斯达克 中国金龙指数涨幅扩大，现涨3.5%，最新报5536.78点。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "纳斯达克中国金龙指数涨幅扩大"
+    },
+    {
+     "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+     "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 17:15:00 GMT",
+     "summary": "“My wife loves it and calls it her happy place.”",
+     "source": "MarketWatch",
+     "zh": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it."
+    },
+    {
+     "title": "“芯片美元”撑起强势美元，也埋下新软肋：一旦AI股票回调，资金流向或逆转",
+     "link": "https://wallstreetcn.com/articles/3787926",
+     "pubDate": "Sat, 12 Dec 2026 01:10:28 +0800",
+     "summary": "美元的支撑逻辑正在发生变化，半导体产业链与AI投资热潮带来的资本流动，正成为支撑美元需求的重要力量。 德意志银行在近日发布的报告中提出“芯片美元”概念，指出传统石油美元正在部分让位于由半导体产业链驱动的资本循环。 外国投资者购买美国股票的规模已超过购买美国国债的两倍，亚洲投资者是新增资金的主要来源。这一趋势既为美元提供了支撑，也为美国AI投资热潮带来了资金。 但与主要流向固定收益资产的石油美元不同，芯片美元与美国股市表现和AI投资预期联系更加紧密。 如果AI企业盈利不及预期，科技股估值出现调整，海外资金可能减少对美股的配置，甚至转向其他市场。与此同时，亚洲出口商和机构投资者也在调整美元收入的结",
+     "source": "华尔街见闻",
+     "zh": "“芯片美元”撑起强势美元，也埋下新软肋：一旦AI股票回调，资金流向或逆转"
+    },
+    {
+     "title": "戴尔大跌8%！英伟达调整AI硬件供应模式，Nscale数据中心停建影响订单",
+     "link": "https://wallstreetcn.com/articles/3787928",
+     "pubDate": "Sat, 12 Dec 2026 01:10:24 +0800",
+     "summary": "戴尔股价再度承压。当地时间12月11日，戴尔科技盘中一度跌超8%，此前一个交易日已下跌6.8%。 据巴伦周刊，英伟达调整AI计算系统供应模式，以及AI数据中心开发商Nscale融资受阻，正对戴尔形成双重打击。过去三个月，戴尔股价累计下跌超过40%。 两项风险分别指向戴尔AI服务器业务的需求和下游客户的投资能力。 一方面，英伟达计划改变向部分海外区域云服务商提供AI计算设备的方式，从传统硬件销售转向保留设备所有权、提供计算系统的模式，可能削弱戴尔等服务器厂商在相关供应链中的角色。 另一方面，Nscale暂停美国西弗吉尼亚州大型数据中心项目建设，暴露出AI基础设施行业融资压力上升的问题，而戴尔与N",
+     "source": "华尔街见闻",
+     "zh": "戴尔大跌8%！英伟达调整AI硬件供应模式，Nscale数据中心停建影响订单"
+    },
+    {
+     "title": "特朗普称：普京同意12月31日至1月2日假期停火 1月6日至8日再次停火",
+     "link": "https://finance.eastmoney.com/news/1959,202612123953932081.html",
+     "pubDate": "Sat, 12 Dec 2026 01:08:13 +0800",
+     "summary": "特朗普称，普京同意12月31日至1月2日假期停火，1月6日至8日再次停火。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "特朗普称：普京同意12月31日至1月2日假期停火 1月6日至8日再次停火"
+    },
+    {
+     "title": "【调研快报】三旺通信接待信达澳亚基金管理有限公司等12家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612123953931826.html",
+     "pubDate": "Sat, 12 Dec 2026 01:06:15 +0800",
+     "summary": "三旺通信12月3日公告称， 11月30日至12月1日 接待信达澳亚基金管理有限公司 等12家机构 调研。 接待人员包括董事长、总经理 熊伟,董事会秘书 熊莹莹,财务总监 冯秀芳,独立董事 陈庆前,证券事务代表 邹榕容。 公司就以下问题进行了回复： 问题1:公司在 ESG 方面有哪些成果? 回复:关于公司 ESG 工作成果请查阅公司于 2026 年 4 月 30 日在上海证券交易所网站披露的《深圳市三旺通信股份有限公司 2025 年环境、社会和公司治理(ESG)报告》。 问题2:\"公司之前向智擎云际增资布局具身智能,市场十分关注。请问目前该业... 点击查看PDF原文 免责声明：本文基于AI生产",
+     "source": "东方财富股票",
+     "zh": "【调研快报】三旺通信接待信达澳亚基金管理有限公司等12家机构调研"
+    },
+    {
+     "title": "【调研快报】铂力特接待宝盈基金等144家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612123953931917.html",
+     "pubDate": "Sat, 12 Dec 2026 01:06:15 +0800",
+     "summary": "铂力特12月3日公告称， 11月2日 接待宝盈基金 等144家机构 调研。 接待人员包括董事会秘书 贾恒霁,投资者关系经理 李浩轩。 公司就以下问题进行了回复： 问题1:市场关注公司与个别大客户的合作及设备订单进展,公司有何回应? 答:公司关注到市场上有关个别大客户订单的相关信息。基于客户保密要求及公司相关信息管理制度,公司目前不单独披露特定客户的设备订单金额、交付节奏或排产安排。 公司是国内金属增材制造领域的领先企业,长期深耕工业级金属3D打印,已形成... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与",
+     "source": "东方财富股票",
+     "zh": "【调研快报】铂力特接待宝盈基金等144家机构调研"
+    },
+    {
+     "title": "【调研快报】行云科技接待鹏华基金等11家机构调研",
+     "link": "https://stock.eastmoney.com/news/11064,202612123953931760.html",
+     "pubDate": "Sat, 12 Dec 2026 01:06:15 +0800",
+     "summary": "行云科技 12月6日公告称， 12月5日 接待鹏华基金 等11家机构 调研。 接待人员包括董事会秘书 夏亦才,IR经理 余志伟, 物流 运营部负责人 黄江夏, 物流 运营部 李玉民。 公司就以下问题进行了回复： 一、公司基本情况介绍 行云科技 总部位于湖南长沙,业务覆盖长沙、深圳、杭州、北京及海外多地。依托控股股东行 云集 团的全球化产业底盘,公司完成从传统产业互联网企业向“全球跨境数字贸易+AI 算力基础设施”双主业硬科技企业的战略转型,形成四大协同板块。一是跨境数字贸易,持续贡献稳定现金流;二是 AI ... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据",
+     "source": "东方财富股票",
+     "zh": "【调研快报】行云科技接待鹏华基金等11家机构调研"
     },
     {
      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
@@ -2273,52 +2401,12 @@
      "zh": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts"
     },
     {
-     "title": "VSE advances 10%, recovering previous session's losses",
-     "link": "https://seekingalpha.com/news/4681695-vse-advances-10-recovering-previous-sessions-losses?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 12:02:27 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "VSE advances 10%, recovering previous session's losses"
-    },
-    {
      "title": "议会不信任投票未通过 法国现政府继续执政",
      "link": "https://finance.eastmoney.com/news/1351,202612123953930717.html",
      "pubDate": "Sat, 12 Dec 2026 01:01:48 +0800",
      "summary": "法国国民议会11日就在野党对政府提出的两项不信任动议投票表决，两项动议均未通过，总理勒科尔尼领导的政府继续履职。 （文章来源：央视新闻）",
      "source": "东方财富股票",
      "zh": "议会不信任投票未通过 法国现政府继续执政"
-    },
-    {
-     "title": "Capitol Hill now turns focus on Trump Administration over Nvidia - report",
-     "link": "https://seekingalpha.com/news/4681745-capitol-hill-now-turns-focus-on-trump-administration-over-nvidia---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:55:32 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Capitol Hill now turns focus on Trump Administration over Nvidia - report"
-    },
-    {
-     "title": "Sports shocker: Netflix may have the next two Men's World Cups behind a paywall",
-     "link": "https://seekingalpha.com/news/4681743-sports-shocker-netflix-may-have-the-next-two-mens-world-cups-behind-a-paywall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:51:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Sports shocker: Netflix may have the next two Men's World Cups behind a paywall"
-    },
-    {
-     "title": "Allegiant Travel climbs 13% as airline peers rally",
-     "link": "https://seekingalpha.com/news/4681697-allegiant-travel-climbs-13-percent-as-airline-peers-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:51:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Allegiant Travel climbs 13% as airline peers rally"
-    },
-    {
-     "title": "Ryanair Holdings climbs 9% as airline peers also move higher",
-     "link": "https://seekingalpha.com/news/4681710-ryanair-holdings-climbs-9-percent-as-airline-peers-also-move-higher?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 11:50:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ryanair Holdings climbs 9% as airline peers also move higher"
     },
     {
      "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
@@ -2329,22 +2417,6 @@
      "zh": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war"
     },
     {
-     "title": "奈飞出价超过福克斯 赢得下一届世界杯转播权",
-     "link": "https://finance.eastmoney.com/news/1373,202612123953923630.html",
-     "pubDate": "Sat, 12 Dec 2026 00:44:44 +0800",
-     "summary": "奈飞 出价超过福克斯，赢得下一届世界杯转播权。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "奈飞出价超过福克斯 赢得下一届世界杯转播权"
-    },
-    {
-     "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.17%",
-     "link": "https://finance.eastmoney.com/news/1438,202612123953923567.html",
-     "pubDate": "Sat, 12 Dec 2026 00:43:57 +0800",
-     "summary": "欧洲主要股指集体收跌，德国DAX30指数跌1.17%，本周累跌约2.5%；英国富时100指数跌0.79%，本周累跌约1.7%；法国CAC40指数跌0.37%，本周累跌约1.4%；欧洲斯托克50指数跌0.83%，本周累跌约2.4%。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "欧洲主要股指集体收跌 德国DAX30指数跌1.17%"
-    },
-    {
      "title": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’",
      "link": "https://www.marketwatch.com/story/how-tesla-and-waymo-threaten-to-topple-uber-and-lyfts-rideshare-duopoly-747743d8?mod=mw_rss_topstories",
      "pubDate": "Fri, 11 Dec 2026 16:42:00 GMT",
@@ -2353,27 +2425,11 @@
      "zh": "How Tesla and Waymo threaten to topple Uber and Lyft’s rideshare ‘duopoly’"
     },
     {
-     "title": "SABI开发用于脑机接口的端侧AI模型 由AMD提供算力支持",
-     "link": "https://finance.eastmoney.com/news/1416,202612123953922555.html",
-     "pubDate": "Sat, 12 Dec 2026 00:41:22 +0800",
-     "summary": "SABI开发用于 脑机接口 的端侧AI模型，由AMD提供算力支持。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "SABI开发用于脑机接口的端侧AI模型 由AMD提供算力支持"
-    },
-    {
-     "title": "索马里一架直升机坠毁 致11人死亡",
-     "link": "https://finance.eastmoney.com/news/11790,202612123953922428.html",
-     "pubDate": "Sat, 12 Dec 2026 00:40:34 +0800",
-     "summary": "索马里官方当地时间11日发布消息称，一架直升机当天在索马里南部坠毁，导致11人死亡。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "索马里一架直升机坠毁 致11人死亡"
-    },
-    {
      "title": "美股三大指数集体走高 纳指涨超1% 费城半导体指数涨超4% 国际油价重挫",
      "link": "https://finance.eastmoney.com/news/1345,202612113953878725.html",
      "pubDate": "Sat, 12 Dec 2026 00:33:37 +0800",
      "summary": "美东时间周五，美股三大指数集体走高，截至发稿，道琼斯指数涨0.59%，标普500指数涨0.96%， 纳斯达克 综合 指数涨1.52%。 芯片股走强， 截至发稿， 费城 半导体 指数涨4.25%。个股方面， 美光科技 涨7.24%， 博通 涨6.84%， 阿斯麦 涨5.13%，Cerebras涨5.09%， 应用材料 涨4.99%， 高通 涨2.56%， 闪迪 涨2.03%。 航空板块大涨，截至发稿， 阿拉斯加航空 涨12.66%，联合大陆航空涨10.07%，南美航空集团涨9.98%， 美国航空 涨9.22%，美国 西南航空 涨8.82%，Ryanair涨8.59%， 科帕控股 涨7.64%， ",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "美股三大指数集体走高 纳指涨超1% 费城半导体指数涨超4% 国际油价重挫"
     },
     {
@@ -2391,6 +2447,14 @@
      "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
      "source": "SEC",
      "zh": "SEC Appoints Steven D. Laughton to Second Term on PCAOB"
+    },
+    {
+     "title": "交易员基本撤销对美联储2027年加息超过两次的押注",
+     "link": "https://finance.eastmoney.com/news/1345,202612123953921253.html",
+     "pubDate": "Sat, 12 Dec 2026 00:16:09 +0800",
+     "summary": "交易员基本撤销对美联储2027年加息超过两次的押注。 相关报道 美联储加息是否过头？AI债券与高收益债券市场敲响警钟 美联储最新一次加息虽然早已被市场广泛预期，但金融市场随后的剧烈反应正引发投资者对货币政策是否过度紧缩的担忧。 当地时间周四（12月10日），即美联储加息次日， 美股遭遇一个多月以来最大单日跌幅 ，信用债市场也释放出值得警惕的信号。随着市场对AI基础设施建设融资前景的担忧加剧，多家科技巨头的债券信用利差面临进一步走阔的压力，一只主要高收益债券ETF的收盘价则跌至2025年4月以来的最低水平。 道指周四下跌逾1500点，跌幅达3.1% ，创11月5日以来最大单日点数跌幅， 英伟达 ",
+     "source": "东方财富资讯",
+     "zh": "交易员基本撤销对美联储2027年加息超过两次的押注"
     },
     {
      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
@@ -2431,70 +2495,6 @@
      "summary": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed",
      "source": "Financial Times",
      "zh": "Dude, where’s my Santa rally?"
-    },
-    {
-     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-     "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-     "pubDate": "Fri, 11 Dec 2026 15:49:38 GMT",
-     "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-     "source": "CNBC",
-     "zh": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
-    },
-    {
-     "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-     "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 15:47:00 GMT",
-     "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-     "source": "MarketWatch",
-     "zh": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year"
-    },
-    {
-     "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
-     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 15:30:00 GMT",
-     "summary": "“I have a $700,000 investment account.”",
-     "source": "MarketWatch",
-     "zh": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes."
-    },
-    {
-     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 15:30:00 GMT",
-     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-     "source": "MarketWatch",
-     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
-    },
-    {
-     "title": "Visa picks France for new European data centre",
-     "link": "https://www.finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 11 Dec 2026 15:29:00 GMT",
-     "summary": "Visa says it will establish a European data centre in the Greater Paris area by the summer of 2028 in a move designed to boost the resilience and security of payments across the region.",
-     "source": "Finextra",
-     "zh": "Visa picks France for new European data centre"
-    },
-    {
-     "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
-     "pubDate": "Fri, 11 Dec 2026 10:20:46 -0500",
-     "summary": "The Securities and Exchange Commission’s&nbsp;Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its&nbsp;2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
-     "source": "SEC",
-     "zh": "SEC Publishes Staff Report on Capital-Raising Dynamics"
-    },
-    {
-     "title": "晶华微涉嫌欺诈发行，国泰海通拟联合两家中介机构先行赔付",
-     "link": "https://wallstreetcn.com/articles/3787927",
-     "pubDate": "Fri, 11 Dec 2026 22:58:16 +0800",
-     "summary": "12月11日，晶华微（688130.SH）收到浙江证监局下发的《行政处罚事先告知书》，因涉嫌欺诈发行及信息披露违法违规，面临重大违法强制退市风险。 成立于2005年的晶华微主要从事高性能模拟及数模混合集成电路的研发与销售，于2022年7月29日登陆科创板，IPO募集资金总额达10.48亿元。 监管调查发现，早在上市之前，晶华微便已涉嫌通过虚构业务虚增营业收入及利润。 2022年一季度，晶华微通过与正大科技、品信智能、天晟电子、群芯微4家公司开展虚假业务，虚增营业收入1271.99万元、利润总额1102.82万元，分别占当期营业收入、利润总额的23.65%、41.94%。 上述财务数据被纳入晶华",
-     "source": "华尔街见闻",
-     "zh": "晶华微涉嫌欺诈发行，国泰海通拟联合两家中介机构先行赔付"
-    },
-    {
-     "title": "美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块",
-     "link": "https://wallstreetcn.com/articles/3787924",
-     "pubDate": "Fri, 11 Dec 2026 22:58:10 +0800",
-     "summary": "英伟达股价已跌破黄仁勋重获CEO职位前的低点，引发市场对AI算力融资循环是否正在出现裂缝的担忧。与此同时，标普500指数全部板块单日跌幅均超1%，创逾一年来最大范围抛售。信贷市场同步承压，表明此次波动已不限于股票投资者。 英伟达信用违约互换利差持续走阔，显示债券市场投资者的不安情绪正在加剧。 据高盛交易台数据，本轮标普500指数抛售波及所有板块，是自2025年4月以来首次出现此类全面下跌，意味着这是一年多来美国股市最大范围的系统性抛售。 市场流动性状况同样令人担忧。ETF成交量占全市场比例维持在38.5%的高位，而买卖盘口深度极为薄弱，据高盛交易台估算，当前最优报价处的流动性仅约300万美元，",
-     "source": "华尔街见闻",
-     "zh": "美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块"
     }
    ]
   },
@@ -2504,6 +2504,22 @@
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'",
+     "link": "https://www.livescience.com/space/extraterrestrial-life/2-trillion-stars-and-no-one-home-largest-ever-search-for-alien-intelligence-turns-up-empty-but-leaves-astronomers-hopeful",
+     "pubDate": "Fri, 11 Dec 2026 17:25:54 +0000",
+     "summary": "Astronomers searched 2 trillion stars in thousands of galaxies for signs of alien intelligence in the largest-ever SETI survey of its kind. Despite a null result, the survey left researchers hopeful.",
+     "source": "Live Science",
+     "zh": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'"
+    },
+    {
+     "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
+     "link": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
+     "pubDate": "Fri, 11 Dec 2026 17:07:15 +0000",
+     "summary": "Archaeologists have uncovered what is likely China's oldest complete suit of iron armor, raising questions about how the first emperor's real soldiers were equipped for battle.",
+     "source": "Live Science",
+     "zh": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb"
+    },
     {
      "title": "The AI Avalanche Continues to Sweep Over Math",
      "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
@@ -2599,22 +2615,6 @@
      "summary": "In a new study, whole-genome testing identified a genetic cause of epilepsy in nearly half of babies with the disorder.",
      "source": "Live Science",
      "zh": "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds"
-    },
-    {
-     "title": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic",
-     "link": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic",
-     "pubDate": "Thu, 10 Dec 2026 19:08:21 +0000",
-     "summary": "Archaeologists have unearthed traces of two military camps that may date to Charlemagne's early-ninth-century invasions to bring the pagan Bohemians under his Christian rule.",
-     "source": "Live Science",
-     "zh": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic"
-    },
-    {
-     "title": "November's 2 C of global warming is a 'stark preview of where our climate is heading'",
-     "link": "https://www.livescience.com/planet-earth/climate-change/novembers-2-c-of-global-warming-is-a-stark-preview-of-where-our-climate-is-heading",
-     "pubDate": "Thu, 10 Dec 2026 19:07:00 +0000",
-     "summary": "November was a historic month for global warming as El Niño continues to inject extra heat into our already baking world.",
-     "source": "Live Science",
-     "zh": "November's 2 C of global warming is a 'stark preview of where our climate is heading'"
     },
     {
      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 08:12:05",
+ "generated_at": "2026/12/11 08:32:10",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,12 +1754,68 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "12.5亿杯伯牙绝弦，撑不起张俊杰的野心",
-     "link": "https://www.huxiu.com/article/4912624.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 08:04:35 +0800",
-     "summary": "本文来自微信公众号： 中国企业家杂志 ，编辑：米娜，作者：张文静 张俊杰让出CEO，把扩张留下的账单交给了尹登峰。 接触过张俊杰的投资人，曾评价他“最大的优点是驾驭人”。他擅长“让正确的人做正确的事”，一旦被他选中，他会给予充分的信任，充分放权。 这次，被张俊杰选中的是50岁的尹登峰。近日，霸王茶姬宣布，尹登峰自2026年11月30日起正式出任全球CEO，全面负责公司业务与日常经营；创始人张俊杰继续担任董事长，聚焦长期战略规划、组织发展与公司治理。 过去两年，霸王茶姬日子不好过——门店业绩持续下滑，加盟商从“排队入局”变成“亏损离场”，股价一路下跌，市值较最高点蒸发超七成……最近，张俊杰终于看",
+     "title": "新一轮「百镜大战」即将到来，雷鸟与乐奇开启决战时刻",
+     "link": "https://www.huxiu.com/article/4912631.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 08:22:48 +0800",
+     "summary": "本文来自微信公众号： 潮涌AI ，作者：潮涌AI编辑部，原文标题：《新一轮「百镜大战」即将到来，雷鸟与乐奇开启决战时刻》 隐秘在AI叙事里快一年的AI眼镜，最近又频频出招。 12月8日，雷鸟创新宣布完成数亿元C轮融资，德礼高、广发信德、香江智景等参与投资。同一天，AR光学与整机厂商莫界科技也披露数亿元B轮融资，联想创投和两地国资入局。 资本叙事并没有只押注整机品牌。 雷鸟投资方里的德礼高做眼镜设计、制造与分销，拿下B轮融资的莫界科技提供光学能力，加上运营商、互联网大厂和车企，眼镜行业的牌桌上已坐满不同来路的玩家。 新品也在同一周挤进来。小米AI眼镜Pro定在12月10日晚发布；三星与谷歌联合G",
      "source": "虎嗅",
-     "zh": "12.5亿杯伯牙绝弦，撑不起张俊杰的野心"
+     "zh": "新一轮「百镜大战」即将到来，雷鸟与乐奇开启决战时刻"
+    },
+    {
+     "title": "算力倒逼大厂集权",
+     "link": "https://www.huxiu.com/article/4912625.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 08:19:09 +0800",
+     "summary": "本文来自微信公众号： 牌桌 Poker Table ，作者：李戛，题图来自：视觉中国 AI可能是有史以来最考验组织熵值的业务。 2026年底，短短一个月内，中国三家最大的互联网公司相继动了大刀。 先是腾讯。28周年司庆的总办LinkTime上，管理层罕见喊出&ldquo;生死存亡&rdquo;：核心业务不能再只是&ldquo;陆军死守&rdquo;，要一半人守旧土、一半人用AI打新仗，并预警&ldquo;未来不一定要那么多管理岗位&rdquo;。 紧接着是字节。12月8日，梁汝波发全员信，拆掉运行五年的BU制，亲自兼任大模型部门Seed Model负责人；张楠、韩尚佑等旧周期的一号位集体换防。",
+     "source": "虎嗅",
+     "zh": "算力倒逼大厂集权"
+    },
+    {
+     "title": "赫赛汀之父：在美国凑不齐病人，只能来瑞金做试验",
+     "link": "https://www.huxiu.com/article/4912630.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 08:17:37 +0800",
+     "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：趋势研究组 今年10月底，临港的一场孵化器对话上，我们注意到一位美国科学家讲了这么一件事情。 这位科学家叫迈克尔·谢帕德(Micheal Shepard)。上世纪80年代，他在基因泰克带队研究HER2，这项工作后来变成了赫赛汀，大名鼎鼎的最早一批真正意义上的乳腺癌靶向药之一。2019年，他和合作者因此拿到拉斯克临床医学研究奖，这个奖常被叫作“美国的诺贝尔奖”。 2026世界顶尖科学家论坛上的迈克尔·谢帕德 现在，他是上海交通大学的讲席教授，在瑞金医院做急性髓系白血病的新疗法。 有人问，教授啊，你为什么来上海？ 他的原话是：“在美国，我们的患者数",
+     "source": "虎嗅",
+     "zh": "赫赛汀之父：在美国凑不齐病人，只能来瑞金做试验"
+    },
+    {
+     "title": "这道小学生能解的题，让很多数学博士犯了错",
+     "link": "https://www.huxiu.com/article/4912629.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 08:16:29 +0800",
+     "summary": "本文来自微信公众号： 返朴 ，作者：陈小美 2026年11月10日，《纽约时报》为不久前去世的美国生物统计学家史蒂夫·塞尔文刊出一篇少见的互动讣告：点开页面，读者先看到的不是逝者生平，而是三扇紧闭的门。他最为人知的，正是1975年写在一封读者来信里的“三门问题”。 半个世纪来，这道题难倒过大批数学博士，他自己却一度称它“微不足道”。这个当年高中只拿C的男孩，在伯克利教了一辈子统计，又把大半生投入癌症与儿童白血病研究。一道看似简单的选门游戏，何以让那么多聪明人栽了跟头？而随手写下这道题的塞尔文，又在真实世界里帮人们看穿了哪些同样反直觉的陷阱？ 假设你站在三扇关着的门前，其中一扇门后藏着大奖汽车，",
+     "source": "虎嗅",
+     "zh": "这道小学生能解的题，让很多数学博士犯了错"
+    },
+    {
+     "title": "密码学变革，正在席卷芯片行业",
+     "link": "https://www.huxiu.com/article/4912628.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 08:12:25 +0800",
+     "summary": "本文来自微信公众号： 电子工程世界 ，作者：付斌 最近一阵子，大家都在恐慌一件事儿，就是密码学大厦要塌了吗？ 12月2日，美国国家安全局（NSA）发布了一份措辞罕见的技术通告，要求国家安全系统的运营方和供应商立即加速向后量子密码（PQC，Post-Quantum Cryptography）过渡；同日，美国白宫国家网络总监办公室、NSA和CISA发布联合声明称，美国科技公司的前沿超级智能（SI）模型已经解决了一些悬而未决的数学难题，相关发现可能影响部分现有密码系统的安全性。 紧接着，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI",
+     "source": "虎嗅",
+     "zh": "密码学变革，正在席卷芯片行业"
+    },
+    {
+     "title": "微星预热 MPG Z990 CARBON 主板：RGB 龙盾徽标灯效迎更新",
+     "link": "https://www.ithome.com/1/040/226.htm",
+     "pubDate": "Fri, 11 Dec 2026 00:11:03 GMT",
+     "summary": "IT之家 12 月 11 日消息，继此前的 MAG Z990 TOMAHAWK WIFI7 后，微星 (MSI) 官方昨日又对 MPG Z990 CARBON 主板进行了预热。 遗憾的是，此次预热视频中包含的产品细节相对较少，仅可确认该主板延续了传统的“暗黑”风格设计， 右上角散热装甲上的龙盾徽标灯区从仅有轮廓升级到更丰富细节 ，配备 2 条金属加固 PCIe 插槽。",
+     "source": "IT之家",
+     "zh": "微星预热 MPG Z990 CARBON 主板：RGB 龙盾徽标灯效迎更新"
+    },
+    {
+     "title": "小红书也要下场开诊所，互联网平台为何屡败屡战",
+     "link": "https://www.huxiu.com/article/4912627.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 08:10:11 +0800",
+     "summary": "本文来自微信公众号： 动脉网 ，作者：张晓旭，原文标题：《小红书也要下场开诊所！互联网平台为何屡败屡战》 近日，小红书关联公司行吟信息科技全资成立广州南枝门诊部有限公司，经营范围包括医疗服务、远程健康管理服务、依托实体医院的互联网医院服务等。 截至发稿，尚未在卫健部门查询到该门诊的执业登记，关于门诊实际筹备进展，小红书也未对外披露。不过，外界已经开始讨论：一个以内容和消费决策见长的平台，能否经营好一家医疗机构？ 毕竟，过去十几年里，互联网平台开诊所并不新鲜，成为匆匆过客的也不在少数。诊所经营远比线上业务复杂，流量和资本并没有自动转化为稳定的客流和医疗服务能力。 小红书此次入局，面对的正是这道已",
+     "source": "虎嗅",
+     "zh": "小红书也要下场开诊所，互联网平台为何屡败屡战"
+    },
+    {
+     "title": "小米 REDMI Pad 3 平板渲染图首曝：10000mAh 电池，3 种配色抢先看",
+     "link": "https://www.ithome.com/1/040/225.htm",
+     "pubDate": "Fri, 11 Dec 2026 00:10:08 GMT",
+     "summary": "IT之家 12 月 11 日消息，科技媒体 YtechB 昨日（12 月 10 日）发布博文，分享了一组渲染图，展示了小米 REDMI Pad 3 平板， 并首次曝光了银色、灰色和粉色 3 种配色。 小米 REDMI Pad 3 平板近期已通过印度标准局（BIS）机构认证，显示该平板会推出 WiFi 和 LTE 两个版本。 爆料称， 该平板将搭载 10000mAh 大电池 ，支持 15W 充电，最高配备 8GB 内存和 256GB 存储，并具备 IP52 级防尘防水能力。 外观方面，根据曝光的渲染图，小米 REDMI Pad 3 平板沿用前代设计，机身背部仍为单摄方案，摄像头位于一条竖向长条形",
+     "source": "IT之家",
+     "zh": "小米 REDMI Pad 3 平板渲染图首曝：10000mAh 电池，3 种配色抢先看"
     },
     {
      "title": "14 年谷歌老兵杰夫 · 克林格纳离职：AI 发展太快，难以阻止这种疯狂",
@@ -1770,52 +1826,12 @@ window.INDUSTRY_DATA = {
      "zh": "14 年谷歌老兵杰夫 · 克林格纳离职：AI 发展太快，难以阻止这种疯狂"
     },
     {
-     "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
+     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
      "pubDate": "Fri, 11 Dec 2026 00:00:13 +0000",
      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
      "source": "WIRED",
-     "zh": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China"
-    },
-    {
-     "title": "政治局会议对明年经济和资本市场有哪些期待？",
-     "link": "https://www.huxiu.com/article/4911974.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 08:00:00 +0800",
-     "summary": "2027年经济预判，中央政治局会议定调：稳中求进，以进促稳，加力稳就业、企业、市场和预期。外需强、内需弱，明年要靠内需拉动增长，扩大内需和就业优先战略成重点。",
-     "source": "虎嗅",
-     "zh": "政治局会议对明年经济和资本市场有哪些期待？"
-    },
-    {
-     "title": "宇树的王：王兴兴的逆袭之路",
-     "link": "https://www.huxiu.com/article/4911577.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 08:00:00 +0800",
-     "summary": "创业初期险些破产，最窘迫时账上只剩10万，靠坚持和开源精神让宇树机器人卖到52国，斯坦福、MIT等顶尖高校都用他的硬件做研究。王兴兴，一个天才极客，用机器人和世界对话，带着宇树科技逆袭全球。",
-     "source": "虎嗅",
-     "zh": "宇树的王：王兴兴的逆袭之路"
-    },
-    {
-     "title": "美国电池初创企业，发起战争财",
-     "link": "https://www.huxiu.com/article/4912623.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 07:59:26 +0800",
-     "summary": "本文来自微信公众号： 电动汽车观察家 ，作者：邱锴俊，编辑：王凌方 俄乌战争，让美国初创电池企业获得意外之喜。 12月9日，美国科技媒体The Information披露了两笔电池交易： 一是，纽约电池初创公司Natrion签下一笔为乌克兰对俄作战无人机供货的合同； 二是，Amprius Technologies，与美国同行Group14签下多年供货协议，以确保拿到军方的无人机合同。 这两家公司还有两个共同点。 一是都在探索有前景的新兴电池技术方向，前者专注锂金属负极，后者专攻硅碳负极电池。 二是，他们都和中国供应商切割。前者声明不含任何中国产材料；后者放弃了长期合作的中国硅碳负极供应商。 借",
-     "source": "虎嗅",
-     "zh": "美国电池初创企业，发起战争财"
-    },
-    {
-     "title": "海南的商业航天雄心，远不止一座发射场",
-     "link": "https://www.huxiu.com/article/4912620.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 07:59:13 +0800",
-     "summary": "本文来自微信公众号： 反熵 ，作者：司马大大 一枚在江苏制造的火箭，可以搭载上海生产的卫星，从海南飞向太空。那么，海南为什么还要自己造火箭、造卫星？ 12月9日，《海南日报》刊载了《海南自由贸易港商业航天促进条例》。这部于12月2日获审议通过的地方性法规，将于2027年1月1日起施行，涉及发射保障、产业培育、科技创新及安全治理等领域。 今年8月，文昌国际航天城管理局提出一个颇具雄心的发展目标，力争到2035年，由文昌航天人利用当地发射场，用文昌制造的火箭发射文昌制造的卫星。 拥有稀缺发射资源的海南，正在争取更多航天工业附加值。当商业航天走向规模化生产，发射场在整个工业体系中的地位将发生怎样的变",
-     "source": "虎嗅",
-     "zh": "海南的商业航天雄心，远不止一座发射场"
-    },
-    {
-     "title": "内需搞起来，得学胖东来",
-     "link": "https://www.huxiu.com/article/4912622.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 07:58:00 +0800",
-     "summary": "本文来自微信公众号： 锦缎 ，作者：耀华 “扩大内需”毫无疑问是未来数年中国经济的题眼。然而，“扩内需”三个字背后，连接的是一张庞大而精密的网络，既关系着供给体系的适配与创新，也关联着消费意愿与能力的冷暖，其间更贯穿着分配机制、社会保障、市场信心等千丝万缕的脉络。 在这张复杂图景中，最简洁的落脚点只有一个：居民收入。 毕竟对于大多数普通人而言，有钱是消费的必要条件，因此如果从切面入手，我们可以将“扩内需”这一系统性工程，拆解并聚焦到“扩收入”这一根本动力上。 沿着“扩收入”这一线索，将视线投向更广阔的国际经验与制度比较，常能获得深刻的启发。日本经济学家野口悠纪雄在其著作《如何提高日本人收入》的",
-     "source": "虎嗅",
-     "zh": "内需搞起来，得学胖东来"
+     "zh": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle"
     },
     {
      "title": "微软为经典游戏《上古卷轴 3：晨风》加入 XBOX 成就系统，提供 50 项成就",
@@ -1842,28 +1858,20 @@ window.INDUSTRY_DATA = {
      "zh": "国铁联合白云机场推出“经广飞 · 广湛畅行”活动，粤西民众去广州坐飞机可享高铁或机票折扣"
     },
     {
-     "title": "铭瑄 MS-iCraft Z990 Vertex 主板亮相：万兆网口，双 USB 80Gbps",
-     "link": "https://www.ithome.com/1/040/220.htm",
-     "pubDate": "Thu, 10 Dec 2026 23:50:15 GMT",
-     "summary": "IT之家 12 月 11 日消息，主板制造商铭瑄 (Maxsun) 昨日放出了其旗舰“电竞之心”主板 MS-iCraft Z990 Vertex“珠峰”的预告。这一型号延续了此前的内存超频优化设计，同时拥有不俗的扩展性。 可以看到，这款主板配备 2L-ILM 双杠杆处理器固定结构， 拥有 2 条 DDR5 内存插槽 、4 条 PCIe 插槽（其中 2 个为全长 PCIe Gen5，主 PCIe 插槽配备释放结构），内存插槽右侧设有 M.2 SSD 盘位。 该主板的右上方装甲处延续了前代产品的无限镜美学设计，而后置 I/O 面板除 HDMI、DisplayPort、多个 USB-A、Wi-Fi ",
-     "source": "IT之家",
-     "zh": "铭瑄 MS-iCraft Z990 Vertex 主板亮相：万兆网口，双 USB 80Gbps"
-    },
-    {
-     "title": "奔驰纯电 E 级原型车现身瑞典冬测：传统三厢轿车轮廓，提供两款门把手",
-     "link": "https://www.ithome.com/1/040/219.htm",
-     "pubDate": "Thu, 10 Dec 2026 23:47:20 GMT",
-     "summary": "IT之家 12 月 11 日消息，当地时间 10 日，外媒 Carscoops 发布了两张奔驰纯电 E 级原型车的谍照，车辆当前正在瑞典接受严寒考验。 与今年 4 月推出的纯电 C 级相比，纯电 E 级采用了更加庄重、挺拔的车身设计，保留传统三厢车轮廓，没有沿用溜背式车尾。车头是一副尺寸可观的发光格栅，两侧搭配星形日间行车灯，车尾则由两条精致的 LED 灯带收尾。 门把手则是目前仍未揭晓的一个细节。此次曝光的两辆测试车采用了不同方案：其中一辆延续此前原型车使用的隐藏式弹出门把手，另一辆则换上了传统拉手式门把手。 从底层技术来看，作为 EQE 继任者的纯电 E 级，与纯电 C 级的关系反而比与燃",
-     "source": "IT之家",
-     "zh": "奔驰纯电 E 级原型车现身瑞典冬测：传统三厢轿车轮廓，提供两款门把手"
-    },
-    {
      "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
      "link": "https://www.techmeme.com/261210/p52#a261210p52",
      "pubDate": "Thu, 10 Dec 2026 18:45:00 -0500",
      "summary": "Mark Stenberg / Adweek : OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December &nbsp; &mdash;&nbsp; Jeffreys will report to Jill Hazelbaker, another longtime Uber executive who joined OpenAI as ",
      "source": "Techmeme",
      "zh": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)"
+    },
+    {
+     "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+     "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+     "pubDate": "Thu, 10 Dec 2026 23:32:35 +0000",
+     "summary": "Article URL: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html Comments URL: https://news.ycombinator.com/item?id=50846306 Points: 15 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Breaking HDCP 2.x – Part 1: Keys in the Firmware"
     },
     {
      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
@@ -1925,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
      "link": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
      "pubDate": "Thu, 10 Dec 2026 22:24:02 +0000",
-     "summary": "Article URL: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/ Comments URL: https://news.ycombinator.com/item?id=50845570 Points: 54 # Comments: 10",
+     "summary": "Article URL: https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/ Comments URL: https://news.ycombinator.com/item?id=50845570 Points: 67 # Comments: 16",
      "source": "Hacker News",
      "zh": "Foreign Hackers Reportedly Breached U.S. Cyber Command"
     },
@@ -1981,17 +1989,9 @@ window.INDUSTRY_DATA = {
      "title": "Bring back netbooks please",
      "link": "https://jetgirl.art/bring-back-netbooks-please/",
      "pubDate": "Thu, 10 Dec 2026 20:48:43 +0000",
-     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 107 # Comments: 113",
+     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 133 # Comments: 162",
      "source": "Hacker News",
      "zh": "Bring back netbooks please"
-    },
-    {
-     "title": "Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in Q2 2027; Cboe explores bringing its listed ETFs and stocks on chain with Ondo (Tanaya Macheel/CNBC)",
-     "link": "https://www.techmeme.com/261210/p48#a261210p48",
-     "pubDate": "Thu, 10 Dec 2026 15:45:01 -0500",
-     "summary": "Tanaya Macheel / CNBC : Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in Q2 2027; Cboe explores bringing its listed ETFs and stocks on chain with Ondo &nbsp; &mdash;&nbsp; Wall Street's push into tokenized securities is gaining momentum, with Nasdaq and Cboe announcing i",
-     "source": "Techmeme",
-     "zh": "Nasdaq plans to launch Latitude ATS, a trading venue for tokenized stocks, in Q2 2027; Cboe explores bringing its listed ETFs and stocks on chain with Ondo (Tanaya Macheel/CNBC)"
     }
    ]
   },
@@ -2250,12 +2250,36 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "GameStop’s stock drops 13% after the company floats more than double its share count",
+     "title": "全线重挫，美股“这一次跌得不一样”！华尔街担心“美联储终结牛市”",
+     "link": "https://wallstreetcn.com/articles/3787857",
+     "pubDate": "Fri, 11 Dec 2026 08:23:14 +0800",
+     "summary": "美股周四大幅下跌， 标普500指数跌2.9%，为11月20日以来最大单日跌幅，道指重挫逾1500点，纳斯达克指数跌3%。 与此前数周由人工智能板块引发的回调不同， 此次跌势覆盖零售、银行、科技全线板块，标普500指数11个板块无一幸免。 市场恐慌情绪急剧升温，每个板块跌幅均至少达1.5%，连消费必需品和公用事业等传统避险板块也未能幸免，标普500成分股中上涨的个股不足30只。 市场恐慌情绪急剧升温，芝加哥期权交易所波动率指数（VIX）突破25，为两周来首次。 据《华尔街日报》报道，周四公布的通胀数据显示，美国消费者价格指数同比上涨3.7%，冷却幅度未超出经济学家预期。 这份数据进一步强化了市场",
+     "source": "华尔街见闻",
+     "zh": "全线重挫，美股“这一次跌得不一样”！华尔街担心“美联储终结牛市”"
+    },
+    {
+     "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+     "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+     "pubDate": "Fri, 11 Dec 2026 00:22:24 GMT",
+     "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+     "source": "CNBC",
+     "zh": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing"
+    },
+    {
+     "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
      "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 00:06:00 GMT",
+     "pubDate": "Fri, 11 Dec 2026 00:16:00 GMT",
      "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
      "source": "MarketWatch",
-     "zh": "GameStop’s stock drops 13% after the company floats more than double its share count"
+     "zh": "GameStop’s stock drops 13% after the company proposes more than doubling its share count"
+    },
+    {
+     "title": "Rogo raises $400m for financial services AI OS",
+     "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Fri, 11 Dec 2026 00:01:00 GMT",
+     "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
+     "source": "Finextra",
+     "zh": "Rogo raises $400m for financial services AI OS"
     },
     {
      "title": "晶合集成：融资净偿还2767.02万元，融资余额11.36亿元",
@@ -2410,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "清晨！全线大跳水！资金大规模出逃 美股发生了啥？"
     },
     {
-     "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-     "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-     "pubDate": "Thu, 10 Dec 2026 23:14:15 GMT",
-     "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
-     "source": "CNBC",
-     "zh": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing"
-    },
-    {
      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;",
      "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
      "pubDate": "Thu, 10 Dec 2026 23:09:59 GMT",
@@ -2442,12 +2458,12 @@ window.INDUSTRY_DATA = {
      "zh": "华尔街见闻早餐FM-Radio | 2026年12月11日"
     },
     {
-     "title": "AI担忧叠加美联储加息前景，美股指重挫3%，英伟达跌超5%，美元创21个月新高，金银大跌",
+     "title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
      "link": "https://wallstreetcn.com/articles/3787760",
      "pubDate": "Fri, 11 Dec 2026 07:00:22 +0800",
      "summary": "受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设，当天晚些时候报道称，Nscale董事会正在考虑出售这处站点。融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。 美股三大指数在尾盘集体跳水。标普500报7,046.54点，跌2.91%；纳斯达克综合指数报23,334.34点，跌3.03%；道琼斯工业平均指数报49,148.47点，跌3.13%。英伟达与卡特彼勒跌幅居前。纳斯达克100跌3.25%，罗素2000跌2.99%。 AI数",
      "source": "华尔街见闻",
-     "zh": "AI担忧叠加美联储加息前景，美股指重挫3%，英伟达跌超5%，美元创21个月新高，金银大跌"
+     "zh": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌"
     },
     {
      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
@@ -2466,28 +2482,12 @@ window.INDUSTRY_DATA = {
      "zh": "关税净收入同比降37%，美国2027财年前两个月赤字扩大28%至5866亿美元"
     },
     {
-     "title": "卡特彼勒重挫7.8%！Nscale停工事件动摇AI基建叙事",
-     "link": "https://wallstreetcn.com/articles/3787846",
-     "pubDate": "Fri, 11 Dec 2026 06:51:45 +0800",
-     "summary": "卡特彼勒（Caterpillar）周四股价大跌7.8%，收于530.20美元。此前，一家数据中心开发商暂停了西弗吉尼亚州项目的建设，这令市场对人工智能支出热潮能否持续产生新的怀疑。这轮支出热潮曾在今年早些时候推动工业类股票创下新高。 卡特彼勒已为Monarch Compute Campus项目宣布了2吉瓦发电机的订单，而云计算公司Nscale Plc已以融资延迟为由暂停了该项目的建设。据Baird估算，环境监管文件中披露的设备，可能占卡特彼勒781亿美元订单积压中的至多14亿美元。 尽管直接冲击或许可控，但分析师表示，更大的担忧在于Nscale的停工可能只是数据中心建设更广泛放缓的开端。 Bl",
-     "source": "华尔街见闻",
-     "zh": "卡特彼勒重挫7.8%！Nscale停工事件动摇AI基建叙事"
-    },
-    {
      "title": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破 多股获融资客青睐(名单)",
      "link": "https://finance.eastmoney.com/news/1349,202612113952794913.html",
      "pubDate": "Fri, 11 Dec 2026 06:50:34 +0800",
      "summary": "Meta公布大脑感知解码器，可凭约30秒脑部活动重建视频、声音和语言。 机构认为， 脑机接口 正从临床验证迈向商业化起步。 Meta公布大脑感知解码器 美东时间12月10日，Meta公布了一项名为\" 大脑感知解码器 \"（Brain Perception Decoder）的AI研究，其基础 人工智能 研究团队（FAIR）利用4名志愿者观看约60小时电影时采集的功能性磁共振成像（fMRI）数据训练模型，测试阶段每次读取约30秒脑部扫描信号，就能重建对应的视频、声音和对话文本，并同步上线了交互式演示。 从研究细节看，团队使用的是Courtois NeuroMod项目此前公开的Friends和Movi",
      "source": "东方财富资讯",
      "zh": "Meta大脑解码器仅凭30秒脑电重建视频！脑机接口再突破 多股获融资客青睐(名单)"
-    },
-    {
-     "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-     "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-     "pubDate": "Thu, 10 Dec 2026 22:45:00 GMT",
-     "summary": "The Moneyist shares his five rules for downsizing.",
-     "source": "MarketWatch",
-     "zh": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?"
     }
    ]
   },

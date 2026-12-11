@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 02:24:48",
+ "generated_at": "2026/12/12 02:29:44",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "How 5-axis CNC machining enables lighter and more compact robotic designs",
+     "link": "https://roboticsandautomationnews.com/2026/12/11/how-5-axis-cnc-machining-enables-lighter-and-more-compact-robotic-designs/108528/",
+     "pubDate": "Fri, 11 Dec 2026 18:25:12 +0000",
+     "summary": "Each gram of a robot arm will cost him/she energy, speed, and accuracy. Each additional mm of the joint restricts the movement possible of the robot. Engineers who are looking to make lighter and smaller robots simply want parts that will remove some material, without sacrificing strength. The parts",
+     "source": "Robotics & Automation",
+     "zh": "5 轴 CNC 加工如何实现更轻、更紧凑的机器人设计"
+    },
+    {
      "title": "GITEX announces dedicated robotics and mobility show for September 2027",
      "link": "https://roboticsandautomationnews.com/2026/12/11/gitex-announces-dedicated-robotics-and-mobility-show-for-september-2027/108477/",
      "pubDate": "Fri, 11 Dec 2026 18:07:57 +0000",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Most handheld games ask very little of your hands. Your thumbs tap and swipe while everything else stays still. WOWCube, a puzzle gaming device from Cubios Inc., takes a different route. It has no buttons at all. You play by twisting its layers, tilting it and giving it a shake. The result looks lik",
      "source": "Robotics & Automation",
      "zh": "你手中的八台电脑：屏幕覆盖的拼图立方体背后的工程"
-    },
-    {
-     "title": "How to Select the Right Healthcare Workflow Automation Consulting Partner",
-     "link": "https://roboticsandautomationnews.com/2026/12/11/how-to-select-the-right-healthcare-workflow-automation-consulting-partner/108504/",
-     "pubDate": "Fri, 11 Dec 2026 17:08:53 +0000",
-     "summary": "Many denied claims and delayed approvals stem from preventable workflow breakdowns. Four in ten survey respondents say at least one in ten of their claims is denied, while 43% of providers attribute 5% to 15% or more of denials to inaccurate data captured during registration and intake, according to",
-     "source": "Robotics & Automation",
-     "zh": "如何选择合适的医疗保健工作流程自动化咨询合作伙伴"
     },
     {
      "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
@@ -2093,7 +2093,7 @@ window.INDUSTRY_DATA = {
      "title": "PSA: AirPods Pro 3 are back in stock at $149, last chance for Christmas delivery",
      "link": "https://9to5mac.com/2026/12/11/psa-airpods-pro-3-are-back-in-stock-at-149-last-chance-for-christmas-delivery/",
      "pubDate": "Fri, 11 Dec 2026 17:16:07 +0000",
-     "summary": "Just when it seemed as though it might be gone for good, Amazon has now brought back the wild $100 price drop on Apple’s AirPods Pro 3 . You might want to jump in sooner rather than later if you’re after the latest Pro set. Currently, Amazon is showing delivery before Christmas in most areas … but t",
+     "summary": "Update : AirPods Pro 3 are, once again, sold out. We’ll keep an eye on the listing to let you know if they come back. Just when it seemed as though it might be gone for good, Amazon has now brought back the wild $100 price drop on Apple’s AirPods Pro 3 . You might want to jump in sooner rather than ",
      "source": "9to5Mac",
      "zh": "PSA：AirPods Pro 3 重新有货，售价 149 美元，圣诞节发货的最后机会"
     },
@@ -2258,6 +2258,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Fanatics continues to expand with sports betting now live in Arkansas",
+     "link": "https://seekingalpha.com/news/4681790-fanatics-continues-to-expand-with-sports-betting-now-live-in-arkansas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 13:26:15 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Fanatics 继续扩张，体育博彩现已在阿肯色州上线"
+    },
+    {
      "title": "Johnson Outdoors details Minn Kota brand integration while emphasizing inventory normalization in fiscal 2027",
      "link": "https://seekingalpha.com/news/4681789-johnson-outdoors-details-minn-kota-brand-integration-while-emphasizing-inventory?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 11 Dec 2026 13:20:04 -0500",
@@ -2383,7 +2391,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 17:48:00 GMT",
      "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
      "source": "MarketWatch",
-     "zh": "罗斯的这种“巨型后门”策略让高收入者在 2027 年将 75,000 美元存入 401(k) 计划中"
+     "zh": "罗斯的这一“巨型后门”策略让高收入者在 2027 年将 75,000 美元存入 401(k) 计划中"
     },
     {
      "title": "证监会重拳出击 对杨龚轶凡、中昊芯英、尤建义立案",
@@ -2408,14 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s&nbsp;Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
      "source": "SEC",
      "zh": "SEC 寻找投资者咨询委员会成员候选人"
-    },
-    {
-     "title": "U.S. stocks on track to end week with losses amid inflation and AI funding fears",
-     "link": "https://seekingalpha.com/news/4681664-sp500-dow-jones-nasdaq-composite-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 12:37:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "由于通胀和人工智能融资担忧，美国股市本周有望下跌"
     },
     {
      "title": "避免政府停摆的法案在美国参议院扫清关键障碍",

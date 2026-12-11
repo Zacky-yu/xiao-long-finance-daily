@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 06:32:15",
+ "generated_at": "2026/12/12 06:52:04",
  "recent_days": 7,
  "industries": [
   {
@@ -506,6 +506,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’",
+     "link": "https://roboticsandautomationnews.com/2026/12/11/interview-with-amc-robotics-ceo-wed-rather-be-measured-on-deployments-than-demos/108590/",
+     "pubDate": "Fri, 11 Dec 2026 22:37:47 +0000",
+     "summary": "AMC Robotics is preparing to demonstrate its autonomous quadruped robot and AI-powered robotic arm at CES 2027 in Las Vegas as the company works to expand its commercial robotics operations. The company’s Kyro robot combines wheels and legs to address the different terrain encountered during industr",
+     "source": "Robotics & Automation",
+     "zh": "Interview with AMC Robotics CEO: ‘We’d rather be measured on deployments than demos’"
+    },
+    {
      "title": "Interview with Wells Fargo’s John Huber: ‘We need to distinguish between technological progress and commercial readiness’",
      "link": "https://roboticsandautomationnews.com/2026/12/11/interview-with-wells-fargos-john-huber-we-need-to-distinguish-between-technological-progress-and-commercial-readiness/108589/",
      "pubDate": "Fri, 11 Dec 2026 22:24:27 +0000",
@@ -544,14 +552,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wing and Walmart have started drone delivery services across Greater Tampa, Florida, offering deliveries from multiple Walmart Supercenters in as little as 30 minutes. The service began on December 9 and extends the companies’ existing Florida delivery network to tens of thousands of local household",
      "source": "Robotics & Automation",
      "zh": "Wing and Walmart launch drone delivery across Greater Tampa"
-    },
-    {
-     "title": "Si-Ware introduces material sensing technology for physical AI",
-     "link": "https://roboticsandautomationnews.com/2026/12/11/si-ware-introduces-material-sensing-technology-for-physical-ai/108572/",
-     "pubDate": "Fri, 11 Dec 2026 20:22:38 +0000",
-     "summary": "Si-Ware Systems has launched Hyperception, a sensing platform designed to help robots and other intelligent devices identify the materials they encounter. The technology combines a compact sensor with AI trained for specific applications, allowing machines to distinguish materials, estimate their co",
-     "source": "Robotics & Automation",
-     "zh": "Si-Ware introduces material sensing technology for physical AI"
     },
     {
      "title": "Why cataract surgery is an eye-opening challenge for robots",
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+     "link": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+     "pubDate": "Fri, 11 Dec 2026 22:48:30 +0000",
+     "summary": "For the first time in China , fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months. And in November alone, more than half of the new cars sold in the world’s biggest auto market were fully electric. more…",
+     "source": "Electrek",
+     "zh": "Fully electric cars just outsold ICE cars in China over 12 months"
+    },
+    {
      "title": "Toyota’s bigger electric SUV gets up to $6,500 off in some places",
      "link": "https://electrek.co/2026/12/11/toyotas-bigger-electric-suv-up-to-6500-off/",
      "pubDate": "Fri, 11 Dec 2026 21:55:49 +0000",
@@ -688,14 +696,6 @@ window.INDUSTRY_DATA = {
      "summary": "Although it’s banned from being sold in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK and Mexico, where it’s cheaper and more powerful than the real thing. more…",
      "source": "Electrek",
      "zh": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range"
-    },
-    {
-     "title": "Navee NT5 Ultra X scooter $850 low ($1,150 off), Anker security devices 61% off, Yozma IN 10 Pro e-dirt bike low ends soon, more",
-     "link": "https://electrek.co/2026/12/11/navee-nt5-ultra-x-scooter-anker-security-devices-yozma-in-10-pro-e-dirt-bike-more/",
-     "pubDate": "Fri, 11 Dec 2026 19:00:00 +0000",
-     "summary": "Closing out this week’s collection of deals is the Navee Christmas EV Sale with up to 60% savings and two varying extra savings codes, like for the NT5 Ultra X Dual-Motor Performance Scooter at a new $850 low ($1,150 off), and more from $400. We’ve also got the Anker eufy Christmas Security Sale lin",
-     "source": "Electrek",
-     "zh": "Navee NT5 Ultra X scooter $850 low ($1,150 off), Anker security devices 61% off, Yozma IN 10 Pro e-dirt bike low ends soon, more"
     },
     {
      "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
@@ -1762,6 +1762,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system (New York Times)",
+     "link": "https://www.techmeme.com/261211/p35#a261211p35",
+     "pubDate": "Fri, 11 Dec 2026 17:45:02 -0500",
+     "summary": "New York Times : Maryland Governor Wes Moore declares a state of emergency, saying a &ldquo;coordinated, AI driven&rdquo; cyberattack had caused outages in its unemployment benefits system &nbsp; &mdash;&nbsp; The number of states affected grew to at least 25 and some attributed the attacks to artif",
+     "source": "Techmeme",
+     "zh": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system (New York Times)"
+    },
+    {
+     "title": "Report: Healthcare CEOs made $17M on average last year, a 19% increase",
+     "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+     "pubDate": "Fri, 11 Dec 2026 22:44:19 +0000",
+     "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+     "source": "Ars Technica",
+     "zh": "Report: Healthcare CEOs made $17M on average last year, a 19% increase"
+    },
+    {
      "title": "Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week&apos;s hearing (Wall Street Journal)",
      "link": "https://www.techmeme.com/261211/p34#a261211p34",
      "pubDate": "Fri, 11 Dec 2026 17:25:02 -0500",
@@ -1805,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Detecting unreported random number generation in scientific papers",
      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
      "pubDate": "Fri, 11 Dec 2026 21:40:53 +0000",
-     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 9 # Comments: 1",
      "source": "Hacker News",
      "zh": "Detecting unreported random number generation in scientific papers"
     },
@@ -1813,7 +1829,7 @@ window.INDUSTRY_DATA = {
      "title": "Portable Markdown – A PDF Alternative",
      "link": "https://portablemarkdown.com",
      "pubDate": "Fri, 11 Dec 2026 21:32:56 +0000",
-     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 32 # Comments: 11",
+     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 50 # Comments: 16",
      "source": "Hacker News",
      "zh": "Portable Markdown – A PDF Alternative"
     },
@@ -1829,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "A Kind Thing More People Should Do",
      "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
      "pubDate": "Fri, 11 Dec 2026 21:23:24 +0000",
-     "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 7 # Comments: 0",
+     "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 13 # Comments: 1",
      "source": "Hacker News",
      "zh": "A Kind Thing More People Should Do"
     },
@@ -1845,7 +1861,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
      "pubDate": "Fri, 11 Dec 2026 21:12:51 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 23 # Comments: 2",
+     "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 44 # Comments: 11",
      "source": "Hacker News",
      "zh": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task"
     },
@@ -1858,18 +1874,10 @@ window.INDUSTRY_DATA = {
      "zh": "The US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems (Maggie Eastland/Bloomberg)"
     },
     {
-     "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)",
-     "link": "https://www.techmeme.com/261211/p29#a261211p29",
-     "pubDate": "Fri, 11 Dec 2026 15:55:02 -0500",
-     "summary": "OpenAI : OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement &nbsp; &mdash;&nbsp; We're introducing GPT-6.3 Astra, our new flagship model for your hardest work.&nbsp; It's smarter, faster, and a bette",
-     "source": "Techmeme",
-     "zh": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)"
-    },
-    {
      "title": "IBM banning communications about HashiCorp incident",
      "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
      "pubDate": "Fri, 11 Dec 2026 20:17:24 +0000",
-     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 164 # Comments: 46",
+     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 183 # Comments: 51",
      "source": "Hacker News",
      "zh": "IBM banning communications about HashiCorp incident"
     },
@@ -1885,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
      "link": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
      "pubDate": "Fri, 11 Dec 2026 19:56:12 +0000",
-     "summary": "Article URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn Comments URL: https://news.ycombinator.com/item?id=50858350 Points: 31 # Comments: 1",
+     "summary": "Article URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn Comments URL: https://news.ycombinator.com/item?id=50858350 Points: 38 # Comments: 2",
      "source": "Hacker News",
      "zh": "Designing fault-tolerant industrial networks: Lessons learned the hard way"
     },
@@ -1896,14 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "This week, state epidemiologists announced a unified definition for measles deaths.",
      "source": "Ars Technica",
      "zh": "CDC finally reports all measles deaths after RFK Jr. deleted some from data"
-    },
-    {
-     "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-     "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-     "pubDate": "Fri, 11 Dec 2026 19:25:36 +0000",
-     "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
-     "source": "Ars Technica",
-     "zh": "Noise complaints soar as delivery drones reach more US cities, FAA data shows"
     },
     {
      "title": "Here’s How to Observe the Andromeda Galaxy This Weekend",
@@ -2009,6 +2009,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple Pay gets you 35% off Domino’s pizza and more this weekend",
+     "link": "https://9to5mac.com/2026/12/11/apple-pay-dominos-pizza-35-percent-off/",
+     "pubDate": "Fri, 11 Dec 2026 22:44:09 +0000",
+     "summary": "Looking to save some money on a meal this weekend? Domino’s is offering 35% off your menu-priced order when you check out with Apple Pay. Details below. more…",
+     "source": "9to5Mac",
+     "zh": "Apple Pay gets you 35% off Domino’s pizza and more this weekend"
+    },
     {
      "title": "Ultrahuman scores major victory in its legal fight with Oura over smart ring patents",
      "link": "https://www.gsmarena.com/ultrahuman_scores_major_victory_in_its_legal_fight_with_oura_over_smart_ring_patents-news-75859.php",
@@ -2128,14 +2136,6 @@ window.INDUSTRY_DATA = {
      "summary": "A pair of AI glasses with dual-color displays and a smart ring that enables gesture input. Seems like an ideal combo. more…",
      "source": "9to5Google",
      "zh": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas"
-    },
-    {
-     "title": "iOS 27.3 launches next week: Here are my three favorite new features",
-     "link": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/",
-     "pubDate": "Fri, 11 Dec 2026 20:23:05 +0000",
-     "summary": "iOS 27.3 is almost here, with a launch coming on iPhone in the next few days. Here are my three favorite new features after a month of testing. more…",
-     "source": "9to5Mac",
-     "zh": "iOS 27.3 launches next week: Here are my three favorite new features"
     },
     {
      "title": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that",
@@ -2258,6 +2258,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack",
+     "link": "https://seekingalpha.com/news/4681898-pan-american-energy-defines-nearly-12m-tonnes-of-lithium-resources-at-big-mack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:43:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack"
+    },
+    {
+     "title": "特朗普和普京通话，敲定俄乌新年圣诞停火，特朗普：我准备多要三天",
+     "link": "https://finance.eastmoney.com/news/1959,202612123953957024.html",
+     "pubDate": "Sat, 12 Dec 2026 06:36:00 +0800",
+     "summary": "俄罗斯总统助理尤里·乌沙科夫表示，俄总统弗拉基米尔·普京11日与美国总统唐纳德·特朗普举行电话交谈，商定在俄乌整条战斗接触线上实施 新年和圣诞停火 。 新年停火将从莫斯科时间 12月31日零时01分至1月2日零时01分 。圣诞停火将从 1月6日零时01分至1月8日零时01分 。 乌沙科夫对记者说：“此外，普京提议，大约在12月15日至16日进行 大规模交换俘虏 。” 12月11日，普京与俄罗斯总统人权委员会成员举行会议。普京在会议上说：“在召开会议前，我与美国总统特朗普举行了交谈。” 普京向特朗普通报了战场客观形势，并指出这波优势在俄。普京强调， 如果乌克兰 无人机 对加里宁格勒州构成实际威胁",
+     "source": "东方财富股票",
+     "zh": "特朗普和普京通话，敲定俄乌新年圣诞停火，特朗普：我准备多要三天"
+    },
+    {
+     "title": "特朗普签署国家安全总统备忘录 要求利用人工智能强化美国网络安全",
+     "link": "https://finance.eastmoney.com/news/1351,202612123953958063.html",
+     "pubDate": "Sat, 12 Dec 2026 06:34:19 +0800",
+     "summary": "美国白宫12月12日发布第19号国家安全总统备忘录（NSPM-19），旨在利用超级 人工智能 （SI）加强联邦政府及关键基础设施的 网络安全 。特朗普要求各联邦民事机构在30天内完成对接入互联网的信息技术及运营技术系统的全面清查，90天内完成风险评估并按风险优先级修复漏洞，最迟在12个月内淘汰或更换老旧系统。此外，特朗普要求相关部门在60天内就与美国领先 人工智能 及 网络安全 企业开展技术合作提交报告，推动关键基础设施运营商利用 人工智能 开展漏洞检测，并考虑将落实最低 网络安全 标准作为获得联邦资金支持的条件。备忘录还要求监管机构适当减轻主动披露并及时修复网络安全漏洞的企业所面临的处罚，以",
+     "source": "东方财富股票",
+     "zh": "特朗普签署国家安全总统备忘录 要求利用人工智能强化美国网络安全"
+    },
+    {
+     "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+     "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:33:00 GMT",
+     "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+     "source": "MarketWatch",
+     "zh": "19 stocks that were up at least 5% as the S&P 500 sank this week"
+    },
+    {
+     "title": "NeoTerrex closes $630.04K in first tranche of offering",
+     "link": "https://seekingalpha.com/news/4681896-neoterrex-closes-63004k-in-first-tranche-of-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:32:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NeoTerrex closes $630.04K in first tranche of offering"
+    },
+    {
+     "title": "解·析｜年度入境游客首破千万后，上海如何拓展“中国入境旅游第一站”功能？",
+     "link": "https://finance.eastmoney.com/news/1352,202612123953956324.html",
+     "pubDate": "Sat, 12 Dec 2026 06:30:03 +0800",
+     "summary": "中央经济工作会议12月9日至10日在北京举行。会议提出，做好明年经济工作要把握好几个重大问题，第四项是“推进百年变局下高水平对外开放”，其中明确提出“大力发展服务贸易”。 今年是中国加入世界贸易组织25周年。近日，商务部等8部门印发《服务贸易发展“十五五”规划》（以下简称《规划》），提出实施“旅行服务出口倍增计划”。按照世贸组织《服务贸易总协定》的分类，旅行服务属于“境外消费”：消费者跨境而来，服务在本地交付。 今年12月2日，上海首次实现年度入境游客破千万人次大关。与此同时，我们也要看到，入境旅游的竞争早已不止于景点和资源本身，更在于一座城市能否把资源变成全球消费者提前订得到、到访后用得上的",
+     "source": "东方财富股票",
+     "zh": "解·析｜年度入境游客首破千万后，上海如何拓展“中国入境旅游第一站”功能？"
+    },
+    {
+     "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+     "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+     "pubDate": "Fri, 11 Dec 2026 22:29:18 GMT",
+     "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+     "source": "CNBC",
+     "zh": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens"
+    },
+    {
+     "title": "BioMarin wins FDA nod to expand Pompe therapy in adolescents",
+     "link": "https://seekingalpha.com/news/4681897-biomarin-wins-fda-nod-to-expand-pompe-therapy-in-adolescents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:27:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BioMarin wins FDA nod to expand Pompe therapy in adolescents"
+    },
+    {
      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
      "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
      "pubDate": "Fri, 11 Dec 2026 22:27:00 GMT",
@@ -2282,6 +2346,14 @@ window.INDUSTRY_DATA = {
      "zh": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans"
     },
     {
+     "title": "加拿大就韦恩赖特军事基地火灾事故成立调查委员会",
+     "link": "https://finance.eastmoney.com/news/11790,202612123953951336.html",
+     "pubDate": "Sat, 12 Dec 2026 06:20:08 +0800",
+     "summary": "加拿大国防部长戴维·麦金蒂11日宣布成立一个公共调查委员会，对今年10月造成5名军人死亡及多人受伤的韦恩赖特军事基地火灾事故展开调查。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "加拿大就韦恩赖特军事基地火灾事故成立调查委员会"
+    },
+    {
      "title": "J-Star receives Nasdaq minimum shares deficiency notice",
      "link": "https://seekingalpha.com/news/4681894-j-star-receives-nasdaq-minimum-shares-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 11 Dec 2026 17:18:44 -0500",
@@ -2298,12 +2370,36 @@ window.INDUSTRY_DATA = {
      "zh": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall"
     },
     {
+     "title": "俄总统助理：普京提议在新年期间实施停火",
+     "link": "https://finance.eastmoney.com/news/1959,202612123953956614.html",
+     "pubDate": "Sat, 12 Dec 2026 06:16:11 +0800",
+     "summary": "当地时间12月11日，俄罗斯总统助理乌沙科夫证实，俄总统普京当天与美国总统特朗普通电话。通话由俄方提议举行，持续约45分钟。乌沙科夫表示，普京“提议在俄乌冲突前线实施新年停火”，时间为2026年12月31日至2027年1月2日，以及2027年1月6日至1月8日。 乌沙科夫称，普京还建议在2026年12月15日至16日与乌方开展大规模战俘交换活动。 乌沙科夫称，两国领导人讨论了双方各机构间，包括通过军事和安全部门渠道开展的沟通。普京在通话中表示，俄方愿意接待欧洲国家代表，以了解对方在相关问题上的立场。 此前，特朗普在社交媒体发文说，普京已同意于2026年12月31日至2027年1月2日，以及20",
+     "source": "东方财富股票",
+     "zh": "俄总统助理：普京提议在新年期间实施停火"
+    },
+    {
+     "title": "美国至12月11日当周石油钻井总数472口",
+     "link": "https://finance.eastmoney.com/news/1356,202612123953956788.html",
+     "pubDate": "Sat, 12 Dec 2026 06:10:19 +0800",
+     "summary": "12月12日消息，美国至12月11日当周石油钻井总数472口，前值470口。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "美国至12月11日当周石油钻井总数472口"
+    },
+    {
      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
      "pubDate": "Fri, 11 Dec 2026 22:08:00 GMT",
      "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
      "source": "MarketWatch",
      "zh": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began"
+    },
+    {
+     "title": "据悉OpenAI着眼2027年初进行IPO",
+     "link": "https://finance.eastmoney.com/news/1351,202612123953950625.html",
+     "pubDate": "Sat, 12 Dec 2026 06:05:48 +0800",
+     "summary": "据报道，OpenAI已私下向IPO行业人士透露，公司对2027年上半年实现上市持乐观态度，并力争最早于2027年初做好上市准备。此前，OpenAI首席财务官萨拉·弗莱尔及总裁格雷格·布罗克曼均曾公开表示，公司可能于2027年上市。 （文章来源：财联社）",
+     "source": "东方财富资讯",
+     "zh": "据悉OpenAI着眼2027年初进行IPO"
     },
     {
      "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
@@ -2328,38 +2424,6 @@ window.INDUSTRY_DATA = {
      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
      "source": "MarketWatch",
      "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
-    },
-    {
-     "title": "微软发布针对两个严重漏洞的补丁",
-     "link": "https://finance.eastmoney.com/news/1416,202612123953944893.html",
-     "pubDate": "Sat, 12 Dec 2026 05:55:18 +0800",
-     "summary": "微软 发布针对两个严重漏洞的补丁，该公司正追踪两个严重漏洞的活跃利用情况。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "微软发布针对两个严重漏洞的补丁"
-    },
-    {
-     "title": "Alerus Financial declares $0.22 dividend",
-     "link": "https://seekingalpha.com/news/4681892-alerus-financial-declares-0_22-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 16:52:45 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Alerus Financial declares $0.22 dividend"
-    },
-    {
-     "title": "Advent Convertible and Income Fund declares supplemental dividend of  $0.28201/share",
-     "link": "https://seekingalpha.com/news/4681891-advent-convertible-and-income-fund-declares-supplemental-dividend-of-028201share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 16:51:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Advent Convertible and Income Fund declares supplemental dividend of  $0.28201/share"
-    },
-    {
-     "title": "Brightstar Global Solutions signs 10-year contract for Texas lottery",
-     "link": "https://seekingalpha.com/news/4681889-brightstar-global-solutions-signs-10-year-contract-for-texas-lottery?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 16:51:03 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Brightstar Global Solutions signs 10-year contract for Texas lottery"
     },
     {
      "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类1000倍",
@@ -2402,54 +2466,6 @@ window.INDUSTRY_DATA = {
      "zh": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear"
     },
     {
-     "title": "政府机构遭网络攻击 美国马里兰州进入紧急状态",
-     "link": "https://finance.eastmoney.com/news/1959,202612123953944715.html",
-     "pubDate": "Sat, 12 Dec 2026 05:38:19 +0800",
-     "summary": "美国马里兰州州长韦斯·摩尔当地时间12月11日宣布该州进入紧急状态，以应对近期政府机构遭到的网络攻击。马里兰州也成为美国首个因政府机构遭受网络攻击而进入紧急状态的州。目前，美国已有十多个州的失业救济系统或支付系统受到影响。马里兰州的失业保险 门户网站 已被关闭。据悉，有关部门已对此事展开调查。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "政府机构遭网络攻击 美国马里兰州进入紧急状态"
-    },
-    {
-     "title": "据悉英伟达正向新入职员工提供额外股票",
-     "link": "https://finance.eastmoney.com/news/11228,202612123953944626.html",
-     "pubDate": "Sat, 12 Dec 2026 05:37:19 +0800",
-     "summary": "据Business Insider援引知情人士报道， 英伟达 (NVDA.O)正向部分新入职员工发放额外股票奖励，以弥补其入职时股票奖励因股价下跌而缩水的损失。 英伟达 股价自11月有关CEO黄仁勋接受调查的消息曝光以来已下跌约32%。此举是公司一系列留才措施的一部分，包括提前开展年度绩效评估及加薪。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "据悉英伟达正向新入职员工提供额外股票"
-    },
-    {
-     "title": "以色列防长称将恢复针对极端犹太定居者的行政拘留令",
-     "link": "https://finance.eastmoney.com/news/1351,202612123953944548.html",
-     "pubDate": "Sat, 12 Dec 2026 05:30:47 +0800",
-     "summary": "当地时间12月11日，以色列国防部长利伯曼在与以军总参谋部成员举行会议时宣布，将恢复对极端犹太定居者使用行政拘留令，以遏制针对约旦河西岸巴勒斯坦人的袭击。 以色列国防部表示，利伯曼当天与以军总参谋长扎米尔、军事检察长伊泰·奥菲尔举行会谈，讨论征兵法相关问题。 利伯曼宣布，已任命前空军司令埃利泽·沙凯迪牵头成立委员会，负责起草新征兵法案。以国防部表示，将于13日举行由利伯曼主持的首次工作会议，扎米尔、以军和国防部高级官员等将出席，确定委员会的工作框架。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "以色列防长称将恢复针对极端犹太定居者的行政拘留令"
-    },
-    {
-     "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-     "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 21:29:00 GMT",
-     "summary": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
-     "source": "MarketWatch",
-     "zh": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’"
-    },
-    {
-     "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案",
-     "link": "https://finance.eastmoney.com/news/1351,202612123953944413.html",
-     "pubDate": "Sat, 12 Dec 2026 05:28:40 +0800",
-     "summary": "当地时间12月11日，欧盟委员会主席冯德莱恩表示，欧盟成员国政府常驻欧盟代表委员会已就第22轮对俄罗斯制裁方案达成一致。欧盟外长将于14日在比利时布鲁塞尔举行的会议上对该方案进行正式表决。 根据该方案，欧盟将把对俄现有全部经济制裁的有效期延长36个月，并进一步限制俄罗斯战争经济及其资金来源。 冯德莱恩说，新一轮制裁将进一步切断俄罗斯资金来源，限制俄方重建能源基础设施和获取武器零部件的能力，并封堵更多规避制裁的渠道。她还表示，欧盟将针对俄罗斯在欧洲的宣传活动采取措施，禁止俄罗斯代表队和运动员在欧盟境内使用俄罗斯国旗参加比赛。 欧盟委员会于11月23日提出第22轮对俄罗斯制裁方案，在金融、能源和体",
-     "source": "东方财富股票",
-     "zh": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案"
-    },
-    {
-     "title": "世贸组织：今年第四季度全球货物贸易保持韧性",
-     "link": "https://finance.eastmoney.com/news/1351,202612123953944344.html",
-     "pubDate": "Sat, 12 Dec 2026 05:27:34 +0800",
-     "summary": "当地时间12月11日，世界贸易组织发布最新一期《货物贸易晴雨表》。报告显示，今年第四季度全球货物贸易景气指数为103.2，高于100的趋势基准线，全球货物贸易预计保持韧性。 报告显示，分项指数全部高于趋势，其中集装箱 航运 指数为104.0，表现最强； 电子 元器件指数为103.3；新出口订单指数为103.1。 世界贸易组织表示，尽管中东冲突持续对贸易造成拖累，但 人工智能 相关商品贸易的增长抵消了负面影响。 根据全球货物贸易景气指数的编制规则，数值100为基准点，如果指数大于100，表示全球货物贸易增长高于预期水平，反之则表示增长低于预期水平。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "世贸组织：今年第四季度全球货物贸易保持韧性"
-    },
-    {
      "title": "Principal遭网络攻击，致美国运通等企业员工无法访问401(k)退休账户",
      "link": "https://wallstreetcn.com/articles/3787935",
      "pubDate": "Sat, 12 Dec 2026 05:26:02 +0800",
@@ -2480,22 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
      "source": "Financial Times",
      "zh": "US stocks recover after sell-off"
-    },
-    {
-     "title": "时隔四个月再出手，美联储重启储备管理购债，1月14日前将购入100亿美元国库券",
-     "link": "https://wallstreetcn.com/articles/3787936",
-     "pubDate": "Sat, 12 Dec 2026 05:08:00 +0800",
-     "summary": "美联储宣布将在本操作周期内购入约100亿美元国库券，这是自8月初以来的首次购买，旨在充实银行准备金以防范潜在的年底市场失衡。 12月11日周五，纽约联储公开市场操作台在其网站上公布， 计划在截至1月14日的月度周期内实施上述储备管理购买（RMPs），并计划在同期进行约124亿美元的再投资购买。 尽管美联储对融资市场的平稳运行抱有信心，但此次重启表明决策者正采取预防性措施，以提前化解年底可能出现的任何扰动。这一调整并不代表货币政策或资产负债表战略发生任何转向。 道明证券美国利率策略主管Gennadiy Goldberg表示， 这是一项预防性举措，旨在确保不会出现问题 。他指出，重启购债也向市场表",
-     "source": "华尔街见闻",
-     "zh": "时隔四个月再出手，美联储重启储备管理购债，1月14日前将购入100亿美元国库券"
-    },
-    {
-     "title": "美元或迎七周连涨，创特朗普胜选以来最长周线连涨记录",
-     "link": "https://wallstreetcn.com/articles/3787931",
-     "pubDate": "Sat, 12 Dec 2026 05:07:57 +0800",
-     "summary": "美元正迎来特朗普2024年赢得总统大选以来最长的一轮周线连涨行情。美国通胀数据强化了市场对美联储明年进一步加息的预期，美联储近期鹰派加息决定、AI投资热潮带来的经济增长优势，以及市场避险需求，共同推动美元走强。 彭博美元现货指数本周有望上涨约0.5%，实现连续第七周上涨。尽管周五美元有所回落，部分交易员开始平仓了结获利，但此前的连续上涨势头已接近2024年11月22日结束的八周连涨纪录。 本轮美元上涨也推动彭博美元现货指数升至2025年4月以来最高水平。周四，美联储宣布今年第二次加息25个基点，推动美元创下今年以来最大单日涨幅。与此同时，美国通胀数据进一步强化了利率可能在明年继续上行的预期。 ",
-     "source": "华尔街见闻",
-     "zh": "美元或迎七周连涨，创特朗普胜选以来最长周线连涨记录"
     }
    ]
   },

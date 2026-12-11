@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-11T11:49:19.389Z",
+  "generatedAt": "2026-12-11T12:09:20.756Z",
   "count": 40,
   "items": [
+    {
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+      "pubDate": "Fri, 11 Dec 2026 12:04:00 GMT",
+      "content": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
+      "source": "US",
+      "category": "半导体"
+    },
+    {
+      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+      "pubDate": "Fri, 11 Dec 2026 11:51:00 GMT",
+      "content": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
+      "source": "FED",
+      "category": "美联储"
+    },
     {
       "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
       "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
@@ -11,7 +27,7 @@
       "category": "美股市场"
     },
     {
-      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
       "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
       "pubDate": "Fri, 11 Dec 2026 11:28:00 GMT",
       "content": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
@@ -65,22 +81,6 @@
       "content": "The Moneyist shares his five rules for downsizing.",
       "source": "US",
       "category": "全球综合"
-    },
-    {
-      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-      "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-      "pubDate": "Thu, 10 Dec 2026 22:41:00 GMT",
-      "content": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
-      "source": "US",
-      "category": "半导体"
-    },
-    {
-      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-      "pubDate": "Thu, 10 Dec 2026 22:26:00 GMT",
-      "content": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
-      "source": "US",
-      "category": "黄金白银"
     },
     {
       "title": "Jobless claims fall to lowest level since mid-May",

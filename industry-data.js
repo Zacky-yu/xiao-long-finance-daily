@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 12:51:56",
+ "generated_at": "2026/12/11 13:12:06",
  "recent_days": 7,
  "industries": [
   {
@@ -13,7 +13,7 @@ window.INDUSTRY_DATA = {
      "title": "对话猎聘CEO戴科彬：智能体是我们未来的业务核心",
      "link": "https://zhidx.com/p/619326.html",
      "pubDate": "Fri, 11 Dec 2026 12:28:43 +0800",
-     "summary": "智东西12月11日报道，近日，同道猎聘集团董事会主席兼CEO戴科彬接受了智东西等少数几家媒体的采访，围绕猎聘的智能体战略、垂直Agent的核心竞争力，以及AI时代招聘行业的变革等话题展开交流。 从筛选简历、匹配岗位，到主动寻访人才、沟通候选人，AI正在进入招聘行业的各个环节。 海外，LinkedIn、Indeed等招聘平台已相继推出面向招聘方的AI助手或智能体。求职一侧也已经出现了能够自动寻找岗位、优化简历、投递申请的AI工具。 招聘市场的两端，都在随着AI发展而变化 。 就在11月20日， 猎聘旗下招聘智能体Lily 作为独立产品正式上线。 与侧重简历筛选、职位匹配的AI招聘工具不同， Li",
+     "summary": "智东西 作者 | 毕伟豪 编辑｜心缘 智东西12月11日报道，近日，同道猎聘集团董事会主席兼CEO戴科彬接受了智东西等少数几家媒体的采访，围绕猎聘的智能体战略、垂直Agent的核心竞争力，以及AI时代招聘行业的变革等话题展开交流。 从筛选简历、匹配岗位，到主动寻访人才、沟通候选人，AI正在进入招聘行业的各个环节。 海外，LinkedIn、Indeed等招聘平台已相继推出面向招聘方的AI助手或智能体。求职一侧也已经出现了能够自动寻找岗位、优化简历、投递申请的AI工具。 招聘市场的两端，都在随着AI发展而变化 。 就在11月20日， 猎聘旗下招聘智能体Lily 作为独立产品正式上线。 与侧重简历筛",
      "source": "智东西",
      "zh": "对话猎聘CEO戴科彬：智能体是我们未来的业务核心"
     },
@@ -466,6 +466,14 @@ window.INDUSTRY_DATA = {
      "zh": "TSMC November revenues up 64% year on year"
     },
     {
+     "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+     "link": "https://newsletter.semianalysis.com/p/vlsi2026",
+     "pubDate": "Thu, 10 Dec 2026 02:40:53 GMT",
+     "summary": "VLSI 2026 Roundup",
+     "source": "SemiAnalysis",
+     "zh": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More"
+    },
+    {
      "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
      "link": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
      "pubDate": "Wed, 09 Dec 2026 22:00:00 +0000",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Said Akar, joined the PDF Solutions executive management team in 2003 when his company, IDS Software Systems Inc. (IDS) was acquired. IDS, much like PDF’s early solutions, provided yield management software used by manufacturers to improve overall yields. Since then, Said became General Manager and ",
      "source": "SemiWiki",
      "zh": "CTO Interview with Said Akar of PDF Solutions"
-    },
-    {
-     "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
-     "link": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
-     "pubDate": "Wed, 09 Dec 2026 14:59:26 +0000",
-     "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
-     "source": "EE Times",
-     "zh": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications"
     }
    ]
   },
@@ -858,6 +858,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "In search of a battery business model",
+     "link": "https://www.pv-magazine.com/2026/12/11/in-search-of-a-battery-business-model/",
+     "pubDate": "Fri, 11 Dec 2026 05:00:00 +0000",
+     "summary": "Battery storage is gaining significant momentum in France to meet growing electricity system flexibility needs. While projects are multiplying and revenues remain attractive, the market still needs to find the right balance between standalone and hybrid installations, energy arbitrage and ancillary ",
+     "source": "pv magazine",
+     "zh": "In search of a battery business model"
+    },
+    {
      "title": "Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
      "link": "https://oilprice.com/Energy/Crude-Oil/Standard-Chartered-Strategic-Stockpiling-Putting-a-Floor-Under-Oil-in-2027.html",
      "pubDate": "Thu, 10 Dec 2026 19:00:00 -0600",
@@ -1080,14 +1088,6 @@ window.INDUSTRY_DATA = {
      "summary": "The UK’s Octopus Energy and its Ukrainian counterpart, DTEK, have received EC approval for a programme to deliver rooftop solar and battery storage systems to businesses and public institutions in the war-torn country.",
      "source": "PV Tech",
      "zh": "Octopus, DTEK receive EC approval for Ukraine solar and storage JV"
-    },
-    {
-     "title": "EU targets solar inverters in push to cut high-risk dependencies",
-     "link": "https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/",
-     "pubDate": "Thu, 10 Dec 2026 11:35:37 +0000",
-     "summary": "The European Commission has named inverters as one of two supply chains needing faster action under its new DiversifyEU package, citing dependency of 80% for solar inverters and 60% for battery storage inverters. The post EU targets solar inverters in push to cut high-risk dependencies appeared firs",
-     "source": "pv magazine",
-     "zh": "EU targets solar inverters in push to cut high-risk dependencies"
     },
     {
      "title": "Utility PPC Group brings Greece’s first 4-hour duration large-scale BESS online",
@@ -1314,14 +1314,6 @@ window.INDUSTRY_DATA = {
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
     },
     {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
-    },
-    {
      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
      "pubDate": "Thu, 10 Dec 2026 22:55:00 +0000",
@@ -1514,22 +1506,6 @@ window.INDUSTRY_DATA = {
      "zh": "European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
-    },
-    {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
@@ -1538,12 +1514,28 @@ window.INDUSTRY_DATA = {
      "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     },
     {
-     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
-     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
-     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
-     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+    },
+    {
+     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
+     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
     }
    ]
   },
@@ -1762,12 +1754,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "人类世到底算不算新纪元？地质学家还在吵个不休",
+     "link": "https://www.huxiu.com/article/4912711.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 12:50:40 +0800",
+     "summary": "本文来自微信公众号： 自然系列 ，作者：Nature Portfolio 研究人员指出，否决人类世提案的投票程序存在违规，呼吁公开相关文件。 两年过去了，关于地球是否正式进入了名为“人类世”（Anthropocene）的地质纪元，两年前的投票争议再次浮出水面。 2024年，国际地质科学联合会（IUGS）维持原有决定，反对将当今时代——人类改造地球的时代——作为岩石记录中的一个新纪元。而如今，一些学者指出，未公开的文件显示，对该提案的否决涉嫌违规，并且官方从未对否决的依据做出合理解释。 “这绝对是历史性的决定，”德国马克斯·普朗克地理人类学研究所的科学史学家Jürgen Renn表示，“应该向全",
+     "source": "虎嗅",
+     "zh": "人类世到底算不算新纪元？地质学家还在吵个不休"
+    },
+    {
+     "title": "俄罗斯和哈萨克斯坦的AI订阅工具，支付失败率居高不下该怎么排期处理？",
+     "link": "https://www.baijing.cn/question/639309",
+     "pubDate": "Fri, 11 Dec 2026 04:49:53 +0000",
+     "summary": "我们做AI写作辅助工具独立站，主攻俄罗斯和哈萨克斯坦，团队5人，其中只有1个后端兼支付对接，运营排期按周做。上线3个月，月流水约1.8万美元，订阅续费率只有六成出头。接的是当地收单和银行卡通道，后台看到首次扣款失败率接近三成，续费扣款失败更多，集中在哈萨克斯坦的银行卡和部分俄罗斯用户。已经试过换通道、加失败重试邮件，但人手有限，重试逻辑和本地支付方式接入一直排不上。现在该优先补哪种本地支付方式，还是先做扣款失败后的挽回流程？",
+     "source": "白鲸出海",
+     "zh": "俄罗斯和哈萨克斯坦的AI订阅工具，支付失败率居高不下该怎么排期处理？"
+    },
+    {
      "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
      "link": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
      "pubDate": "Fri, 11 Dec 2026 04:42:52 +0000",
      "summary": "The single biggest video game ever took home the industry's top prize. What a shock.",
      "source": "WIRED",
      "zh": "‘GTA VI’ Wins Game of the Year Because of Course It Does"
+    },
+    {
+     "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+     "link": "https://seg6.space/underlay/",
+     "pubDate": "Fri, 11 Dec 2026 04:39:47 +0000",
+     "summary": "Article URL: https://seg6.space/underlay/ Comments URL: https://news.ycombinator.com/item?id=50848651 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting"
+    },
+    {
+     "title": "中国纯电超跑“开进东京”！比亚迪仰望 U9 将加入《极限竞速：地平线 6》",
+     "link": "https://www.ithome.com/1/040/374.htm",
+     "pubDate": "Fri, 11 Dec 2026 04:32:35 GMT",
+     "summary": "IT之家 12 月 11 日消息，今天（11 日）午间，比亚迪仰望汽车官微宣布：仰望 U9，确认加入《极限竞速：地平线 6》。这是该作首次亮相的中国纯电超跑。2027 年年初，全球玩家就能在游戏里开上这台中国纯电超跑。更多信息敬请期待。 据IT之家了解，就在昨天，仰望 U9X 官宣正式入驻《Gran Turismo 7（GT 赛车 7 / 跑车浪漫旅 7）》游戏。官方表示，这台 503.17km/h 纪录超跑，以极致空气动力学，把地表极速力量带到 GT 赛道。 而在刚刚落下帷幕的 TGA 2026 颁奖典礼中，微软 XBOX 宣布，《极限竞速：地平线 6》首个 DLC「赛车手乐园」将于 202",
+     "source": "IT之家",
+     "zh": "中国纯电超跑“开进东京”！比亚迪仰望 U9 将加入《极限竞速：地平线 6》"
     },
     {
      "title": "TikTok Shop 马来站短视频挂车，3人团队一周产几条才撑得住转化？",
@@ -1866,22 +1890,6 @@ window.INDUSTRY_DATA = {
      "zh": "鱼油一瓶贵了100元，厄尔尼诺把小鱼怎么了？"
     },
     {
-     "title": "vivo S70 旗舰版手机官宣搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0",
-     "link": "https://www.ithome.com/1/040/367.htm",
-     "pubDate": "Fri, 11 Dec 2026 04:08:22 GMT",
-     "summary": "IT之家 12 月 11 日消息，vivo S70 系列新品发布会将于 12 月 14 日 19:00 举行。 ▲ IT之家开箱：vivo S70 旗舰版图赏 vivo 官方今日宣布，vivo S70 旗舰版手机搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0。 vivo 官方此前还宣布，vivo S70 系列手机的人像套装上线，宣称“告别暗光出片困扰，开启「4K 闪光原相机」的创作拍摄自由”。 IT之家附 vivo S70 旗舰版已经曝光的参数（仅供参考，以实际发布为准）： 骁龙 8s Gen 4 处理器 8000mAh 电池，支持 90W 有线充电 金属中框、玻璃后盖",
-     "source": "IT之家",
-     "zh": "vivo S70 旗舰版手机官宣搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0"
-    },
-    {
-     "title": "科研实验室里的机器人学徒",
-     "link": "https://www.huxiu.com/article/4912698.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 12:07:25 +0800",
-     "summary": "本文来自微信公众号： 具身志 ，作者：越十三 报道提要 从为机器人改造实验设备，到让机器人从实验中积累操作经验，具身智能正在改变科学家与机器人的工作关系。 为了让机器人学会做实验，中国科学技术大学的一群科学家，曾经改造过一台烘干机。 那是在2023年，在中科大的机器化学家实验室里，机器人的手臂无法将样品架放进烘干机，于是科研人员索性改造了烘干机，让它像洗碗机一样，能够主动弹出托盘。 到了2024年10月，中科大发布了第二代机器化学家“小临”。相比第一代机器化学家“小来”，它多了一条机械臂。科学家希望让机器人像人一样，用两只手完成更多实验操作，减少对实验平台的定制开发。 而随着具身智能技术的发展",
-     "source": "虎嗅",
-     "zh": "科研实验室里的机器人学徒"
-    },
-    {
      "title": "美联储加息路径博弈与全球资产再定价",
      "link": "https://www.tmtpost.com/8236792.html",
      "pubDate": "Fri, 11 Dec 2026 12:05:58 +0800",
@@ -1946,6 +1954,14 @@ window.INDUSTRY_DATA = {
      "zh": "韩国独立站红人种草素材，为什么本土博主那套在我们站上转化差一半？"
     },
     {
+     "title": "据花旗集团称，值得买入的5只防御性芯片股",
+     "link": "https://www.tmtpost.com/8236869.html",
+     "pubDate": "Fri, 11 Dec 2026 10:55:55 +0800",
+     "summary": "费城半导体指数（SOX）自6月22日触及高点以来已下跌37%，花旗认为芯片股将持续承压，直到2027年上半年。",
+     "source": "钛媒体",
+     "zh": "据花旗集团称，值得买入的5只防御性芯片股"
+    },
+    {
      "title": "Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup (Naureen S Malik/Bloomberg)",
      "link": "https://www.techmeme.com/261210/p55#a261210p55",
      "pubDate": "Thu, 10 Dec 2026 21:45:01 -0500",
@@ -1962,36 +1978,12 @@ window.INDUSTRY_DATA = {
      "zh": "TikTok Shop 巴西站达人佣金给到 18% 还是 12%，备货和退货怎么算得过账？"
     },
     {
-     "title": "钛媒体「最佳企业服务创新公司」| 2026 EDGE AWARDS",
-     "link": "https://www.tmtpost.com/8235581.html",
-     "pubDate": "Fri, 11 Dec 2026 10:40:21 +0800",
-     "summary": "企业服务行业正褪去浮华，进入以实效论英雄的深水区。",
-     "source": "钛媒体",
-     "zh": "钛媒体「最佳企业服务创新公司」| 2026 EDGE AWARDS"
-    },
-    {
      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
      "pubDate": "Fri, 11 Dec 2026 02:39:54 +0000",
-     "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 175 # Comments: 69",
+     "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 208 # Comments: 87",
      "source": "Hacker News",
      "zh": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models"
-    },
-    {
-     "title": "亚马逊欧洲站VAT递延后，广告投放成本反而涨了40%，这正常吗？",
-     "link": "https://www.baijing.cn/question/639303",
-     "pubDate": "Fri, 11 Dec 2026 02:10:04 +0000",
-     "summary": "欧洲站做家居收纳类目，德国和法国两个站点刚起量三个月，团队5个人。上个月把德国站的VAT递延申报理顺后，本来想释放现金流加大广告，结果同一批ASIN的CPC从0.42欧涨到0.58欧，ACoS从28%拉到39%，法国站也跟着涨。已经试过压竞价、砍掉低转化词、把预算往西班牙站挪，但德国站单量没起来，广告花费反而多烧了约2000欧。现在卡在到底是VAT递延后平台代扣逻辑变了影响回款节奏，还是欧洲站本身竞价环境在涨，不确定该先调预算结构还是先查税务申报口径，想问问有经验的朋友这个涨幅在德国站算正常波动吗？",
-     "source": "白鲸出海",
-     "zh": "亚马逊欧洲站VAT递延后，广告投放成本反而涨了40%，这正常吗？"
-    },
-    {
-     "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-     "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
-     "pubDate": "Fri, 11 Dec 2026 01:58:35 +0000",
-     "summary": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 42 # Comments: 36",
-     "source": "Hacker News",
-     "zh": "An Anthropic AI tried to hide its thinking in a made-up language"
     },
     {
      "title": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company (Rebecca Bellan/TechCrunch)",
@@ -2009,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Android 17 QPR3 Beta 5.1 rolls out to Pixel with stability fixes",
+     "link": "https://www.androidauthority.com/android-17-qpr3-beta-5-1-3745467/",
+     "pubDate": "Fri, 11 Dec 2026 05:07:25 +0000",
+     "summary": "The latest beta is all about stability.",
+     "source": "Android Authority",
+     "zh": "Android 17 QPR3 Beta 5.1 rolls out to Pixel with stability fixes"
+    },
     {
      "title": "itel unveils the A300x with a 6.6-inch display and a 5,000mAh battery",
      "link": "https://www.gsmarena.com/itel_unveils_the_new_a300x_with_a_66inch_display_and_a_5000mah_battery-news-75860.php",
@@ -2210,14 +2210,6 @@ window.INDUSTRY_DATA = {
      "zh": "Google’s new and improved transcription models are rolling out to YouTube, Chrome, and Gemini"
     },
     {
-     "title": "ChatGPT spots signs of a mini-stroke from user’s garbled messages",
-     "link": "https://www.androidauthority.com/chatgpt-stroke-3745395/",
-     "pubDate": "Thu, 10 Dec 2026 21:11:15 +0000",
-     "summary": "Doctors later confirmed he did indeed experience a transient ischemic attack.",
-     "source": "Android Authority",
-     "zh": "ChatGPT spots signs of a mini-stroke from user’s garbled messages"
-    },
-    {
      "title": "Android's Quick Share can automatically back up photos to Windows PCs",
      "link": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
      "pubDate": "Thu, 10 Dec 2026 21:00:00 +0000",
@@ -2258,36 +2250,84 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "浙江宁波一厂房发生火灾 造成3人死亡、33人受伤",
-     "link": "https://finance.eastmoney.com/news/11790,202612113953337992.html",
-     "pubDate": "Fri, 11 Dec 2026 12:38:36 +0800",
-     "summary": "12月10日14时52分，浙江宁波北仑区大碶街道宁波德业科技有限公司一车间和宁波睿诺 包装材料 有限公司起火。火情发生后，当地成立现场应急指挥部，全力开展人员搜救、现场排险等工作，迅速组织医疗专家开展伤员救治。火灾现场为单层大跨度 钢结构 厂房，堆放珍珠棉等大量易燃可燃材料，燃烧蔓延快、处置难度大。经全力扑救，火情于11日3时39分扑灭。截至目前，火灾造成3人死亡、33人受伤，伤者正在 医院 接受救治。起火原因正在进一步调查核实中，已对相关企业涉事人员进行控制。北仑区已立即组织开展安全生产专项排查整治，全力防范化解重大安全风险。 （文章来源：财联社）",
+     "title": "渣打银行：预计英国央行将在2026年12月加息25个基点，而此前预测为2027年2月加息",
+     "link": "https://finance.eastmoney.com/news/1351,202612113953338760.html",
+     "pubDate": "Fri, 11 Dec 2026 13:00:18 +0800",
+     "summary": "渣打 银行 ：预计英国央行将在2026年12月加息25个基点，而此前预测为2027年2月加息。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "浙江宁波一厂房发生火灾 造成3人死亡、33人受伤"
+     "zh": "渣打银行：预计英国央行将在2026年12月加息25个基点，而此前预测为2027年2月加息"
     },
     {
-     "title": "蒂森克虏伯预计2026/2027财年集团销售额将增长1%至4%",
-     "link": "https://finance.eastmoney.com/news/1416,202612113953337860.html",
-     "pubDate": "Fri, 11 Dec 2026 12:34:00 +0800",
-     "summary": "12月11日，据“蒂森克虏伯中国”公众号消息，2025/2026财年（截至9月30日），蒂森克虏伯集团订单额同比增长3%，至389亿欧元；集团销售额为328亿欧元，与上一财年基本持平；调整后息税前利润同比增加1.64亿欧元，达到8.04亿欧元；调整后息税前利润率相应提升至2.5%，上年同期为1.9%。并购前自由现金流为负3.98亿欧元，处于此前预测区间内。 尽管市场环境依然充满挑战，蒂森克虏伯预期，2026/2027财年集团销售额将增长1%至4%；调整后息税前利润将达到6亿至10亿欧元，主要贡献将来自持续推进的重组，以及APEX绩效计划框架下实施的其他措施。并购前自由现金流预期为负7亿至负4亿",
-     "source": "东方财富股票",
-     "zh": "蒂森克虏伯预计2026/2027财年集团销售额将增长1%至4%"
+     "title": "Friday's Economic Calendar",
+     "link": "https://seekingalpha.com/news/4681159-fridays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 00:00:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Friday's Economic Calendar"
     },
     {
-     "title": "常州市召开重点拟上市企业座谈会",
-     "link": "https://finance.eastmoney.com/news/1416,202612113953337328.html",
-     "pubDate": "Fri, 11 Dec 2026 12:33:00 +0800",
-     "summary": "据常州发布消息，12月10日，常州市召开第二期重点拟上市企业座谈会，会议指出，资本市场正在把最稀缺的资源，配置给最需要耐心的科技创新领域。各级各相关部门和广大企业要把握形势，增强发展信心。精准把握资本市场政策、区域创新生态，找准薄弱项和发力点，做到因势而谋、顺势而为，依靠科技创新持续提升发展质效。 要凝聚合力，抓好上市工作。广大企业要提升关键核心技术自主可控水平，持续深化现代企业治理，借助资本市场推动企业高质量发展再上台阶。中介机构要在规范辅导、资源导入、战略规划上提供全周期 专业服务 ，帮助更多企业成功上市。政府部门要健全企业梯度培育体系，加强耐心资本投入、产业场景对接、要素资源供给，全力推",
-     "source": "东方财富股票",
-     "zh": "常州市召开重点拟上市企业座谈会"
+     "title": "Balchem boosts annual dividend by 10.4% to $1.06 a share",
+     "link": "https://seekingalpha.com/news/4681468-balchem-boosts-annual-dividend-by-104-to-106-a-share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 23:56:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Balchem boosts annual dividend by 10.4% to $1.06 a share"
     },
     {
-     "title": "中粮资本：截至12月10日最新股东户数9.35万户，较上期减少0.43%",
-     "link": "https://stock.eastmoney.com/news/11111,202612113953336789.html",
-     "pubDate": "Fri, 11 Dec 2026 12:32:47 +0800",
-     "summary": "中粮资本 最新披露数据显示，截至12月10日公司股东户数为9.35万户，较上期(2026年11月30日) 减少400户，降幅为0.43% 。户均持有流通股数量 由上期的2.45万股上升至2.46万股， 户均持股金额 由上期的21.96万元增加至22.28万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "title": "日本2年期国债收益率下跌1.5个基点至1.805%",
+     "link": "https://finance.eastmoney.com/news/1351,202612113953338949.html",
+     "pubDate": "Fri, 11 Dec 2026 12:54:18 +0800",
+     "summary": "日本2年期国债收益率下跌1.5个基点至1.805%。 （文章来源：金十数据快讯）",
      "source": "东方财富股票",
-     "zh": "中粮资本：截至12月10日最新股东户数9.35万户，较上期减少0.43%"
+     "zh": "日本2年期国债收益率下跌1.5个基点至1.805%"
+    },
+    {
+     "title": "印尼盾或将创下自六月以来最长连跌纪录",
+     "link": "https://finance.eastmoney.com/news/1351,202612113953338877.html",
+     "pubDate": "Fri, 11 Dec 2026 12:52:52 +0800",
+     "summary": "印尼盾兑美元汇率将连续第五周走弱，这将是自6月初以来最长的连跌纪录。美元/印尼盾周五上涨0.3%至18,423。该货币对本周有望上涨近0.1%。雅加达 综合 股指一度下跌2.1%，为11月6日以来最大跌幅。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "印尼盾或将创下自六月以来最长连跌纪录"
+    },
+    {
+     "title": "南兴股份、索菲亚成立新公司 含智能机器人的研发业务",
+     "link": "https://finance.eastmoney.com/news/11219,202612113953338642.html",
+     "pubDate": "Fri, 11 Dec 2026 12:52:11 +0800",
+     "summary": "企查查APP显示，近日，广东锐智新程工业技术有限公司成立，法定代表人为蔡建发，经营范围包含：工业 机器人 销售；工业 机器人 安装、维修； 人工智能 行业应用系统集成服务；智能 机器人 的研发等。企查查股权穿透显示，该公司由 南兴股份 旗下东莞市遥遥领先智能科技有限公司、 索菲亚 全资子公司广州宁基智能系统有限公司共同持股。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "南兴股份、索菲亚成立新公司 含智能机器人的研发业务"
+    },
+    {
+     "title": "因生产、销售不合格产品，斯凯奇太仓公司被罚没4.5万余元",
+     "link": "https://finance.eastmoney.com/news/1416,202612113953338474.html",
+     "pubDate": "Fri, 11 Dec 2026 12:51:25 +0800",
+     "summary": "天眼查信息显示，近日，斯凯奇（太仓）商贸 物流 有限公司因生产、销售不符合保障人体健康和人身、财产安全的国家标准、行业标准的产品行为，被太仓市市场监督管理局罚款3.1万元，没收违法所得1.4万余元。该公司成立于2017年4月，法定代表人为陈昭明，注册资本2.2亿美元，经营范围包括普通货物仓储服务、国际货物运输代理、鞋帽零售等，由斯凯奇中国有限公司全资持股。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "因生产、销售不合格产品，斯凯奇太仓公司被罚没4.5万余元"
+    },
+    {
+     "title": "珠海港控股集团有限公司增资至64.3亿",
+     "link": "https://finance.eastmoney.com/news/1416,202612113953338510.html",
+     "pubDate": "Fri, 11 Dec 2026 12:51:15 +0800",
+     "summary": "天眼查App显示，近日， 珠海港 控股集团有限公司发生工商变更，注册资本由44.3亿元增至约64.3亿元。 珠海港 控股集团有限公司成立于2008年12月，法定代表人为刘海涛，经营范围包括企业总部管理、以自有资金从事投资活动、 港口 货物装卸搬运活动等。股东信息显示，该公司由珠海交通控股集团有限公司、广东省财政厅共同持股。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "珠海港控股集团有限公司增资至64.3亿"
+    },
+    {
+     "title": "Costco outlines plan for 33 fiscal 2027 warehouse openings while targeting 1,000 by fiscal 2028 end",
+     "link": "https://seekingalpha.com/news/4681467-costco-outlines-plan-for-33-fiscal-2027-warehouse-openings-while-targeting-1000-by-fiscal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 23:48:52 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Costco outlines plan for 33 fiscal 2027 warehouse openings while targeting 1,000 by fiscal 2028 end"
+    },
+    {
+     "title": "Gadi Eisenkot to succeed Netanyahu as Israel’s prime minister",
+     "link": "https://seekingalpha.com/news/4681466-gadi-eisenkot-to-succeed-netanyahu-as-israels-prime-minister?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 23:47:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gadi Eisenkot to succeed Netanyahu as Israel’s prime minister"
     },
     {
      "title": "James Cameron’s Lightstorm strikes exclusive deal with Skydance",
@@ -2298,28 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "James Cameron’s Lightstorm strikes exclusive deal with Skydance"
     },
     {
-     "title": "珠海港控股集团增资至约64.3亿",
-     "link": "https://finance.eastmoney.com/news/1416,202612113953336032.html",
-     "pubDate": "Fri, 11 Dec 2026 12:29:36 +0800",
-     "summary": "天眼查App显示，近日， 珠海港 控股集团有限公司发生工商变更，注册资本由44.3亿人民币增至约64.3亿人民币。 珠海港 控股集团有限公司成立于2008年12月，法定代表人为刘海涛，经营范围包括企业总部管理、以自有资金从事投资活动、 港口 货物装卸搬运活动等。股东信息显示，该公司由珠海交通控股集团有限公司、广东省财政厅共同持股。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "珠海港控股集团增资至约64.3亿"
-    },
-    {
      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
      "pubDate": "Fri, 11 Dec 2026 04:27:19 GMT",
      "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
      "source": "CNBC",
      "zh": "U.S. House advances resolution to halt Iran war as government shutdown looms"
-    },
-    {
-     "title": "斯凯奇因生产不合格产品被罚没4.5万",
-     "link": "https://finance.eastmoney.com/news/1416,202612113953336935.html",
-     "pubDate": "Fri, 11 Dec 2026 12:27:12 +0800",
-     "summary": "天眼查经营风险信息显示，近日，斯凯奇（太仓）商贸 物流 有限公司因生产、销售不符合保障人体健康和人身、财产安全的国家标准、行业标准的产品行为，被太仓市市场监督管理局罚款3.1万元，没收违法所得1.4万余元。该公司成立于2017年4月，法定代表人为陈昭明，注册资本2.2亿美元，经营范围包括普通货物仓储服务、国际货物运输代理、鞋帽零售等，由斯凯奇中国有限公司全资持股。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "斯凯奇因生产不合格产品被罚没4.5万"
     },
     {
      "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
@@ -2386,14 +2410,6 @@ window.INDUSTRY_DATA = {
      "zh": "加息已被定价！日本央行下周的议息会议该看什么?"
     },
     {
-     "title": "Huntington Bancshares shares fall after report of cyber incident",
-     "link": "https://seekingalpha.com/news/4681462-huntington-bancshares-shares-fall-after-report-of-cyber-incident?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 22:56:31 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Huntington Bancshares shares fall after report of cyber incident"
-    },
-    {
      "title": "得州放行180吉瓦数据中心，伯恩斯坦只认约43吉瓦：审计过关不等于能建成",
      "link": "https://wallstreetcn.com/articles/3787869",
      "pubDate": "Fri, 11 Dec 2026 11:31:42 +0800",
@@ -2434,30 +2450,6 @@ window.INDUSTRY_DATA = {
      "zh": "Instinct首发独立App，Noah Shinn：算力问题“基本解决”，广告模式在Agent时代将终结"
     },
     {
-     "title": "Comtech anticipates $17M-$19M annual cost savings as it targets January 2027 close of Gilat sale",
-     "link": "https://seekingalpha.com/news/4681461-comtech-anticipates-17m-19m-annual-cost-savings-as-it-targets-january-2027-close-of-gilat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 20:59:48 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Comtech anticipates $17M-$19M annual cost savings as it targets January 2027 close of Gilat sale"
-    },
-    {
-     "title": "Mitek outlines FY 2027 revenue of $209M-$219M while targeting 18%-22% Fraud and Identity SaaS growth",
-     "link": "https://seekingalpha.com/news/4681460-mitek-outlines-fy-2027-revenue-of-209m-219m-while-targeting-18-percentminus-22-percent-fraud?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 20:59:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Mitek outlines FY 2027 revenue of $209M-$219M while targeting 18%-22% Fraud and Identity SaaS growth"
-    },
-    {
-     "title": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M",
-     "link": "https://seekingalpha.com/news/4681459-stitch-fix-outlines-q2-revenue-of-340m-345m-while-maintaining-fy-2027-adjusted-ebitda-of-27m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 20:59:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M"
-    },
-    {
      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
      "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
      "pubDate": "Fri, 11 Dec 2026 00:22:24 GMT",
@@ -2474,14 +2466,6 @@ window.INDUSTRY_DATA = {
      "zh": "GameStop’s stock drops 13% after the company proposes more than doubling its share count"
     },
     {
-     "title": "Rogo raises $400m for financial services AI OS",
-     "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 11 Dec 2026 00:01:00 GMT",
-     "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
-     "source": "Finextra",
-     "zh": "Rogo raises $400m for financial services AI OS"
-    },
-    {
      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
      "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
      "pubDate": "Thu, 10 Dec 2026 23:32:00 GMT",
@@ -2496,6 +2480,14 @@ window.INDUSTRY_DATA = {
      "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
      "source": "CNBC",
      "zh": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;"
+    },
+    {
+     "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+     "pubDate": "Thu, 10 Dec 2026 22:53:34 GMT",
+     "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+     "source": "CNBC",
+     "zh": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 19:32:08",
+ "generated_at": "2026/12/11 19:43:54",
  "recent_days": 7,
  "industries": [
   {
@@ -858,6 +858,22 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Taiwan eases permitting requirements for building-mounted solar",
+     "link": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar/",
+     "pubDate": "Fri, 11 Dec 2026 11:30:00 +0000",
+     "summary": "The Taiwanese government is exempting exterior wall-mounted solar PV systems from miscellaneous building licenses providing installations meet clearance and structural safety rules. The post Taiwan eases permitting requirements for building-mounted solar appeared first on pv magazine Global .",
+     "source": "pv magazine",
+     "zh": "Taiwan eases permitting requirements for building-mounted solar"
+    },
+    {
+     "title": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-to-Pay-18-Billion-to-End-Decade-Long-Indian-Gas-Dispute.html",
+     "pubDate": "Fri, 11 Dec 2026 05:30:00 -0600",
+     "summary": "India’s conglomerate Reliance Industries on Friday said it had settled a long-standing dispute with the Indian government over gas migration claims in the KG-D6 offshore block, agreeing to pay India $1.8 billion (163.7 billion Indian rupees) to resolve the dispute in a mediated settlement. The settl",
+     "source": "OilPrice",
+     "zh": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute"
+    },
+    {
      "title": "The next evolution for solar cells",
      "link": "https://www.pv-magazine.com/2026/12/11/the-next-evolution-for-solar-cells/",
      "pubDate": "Fri, 11 Dec 2026 11:15:00 +0000",
@@ -938,14 +954,6 @@ window.INDUSTRY_DATA = {
      "zh": "Peru approves distributed generation rules for systems up to 200 kW"
     },
     {
-     "title": "Calcium and strontium can improve sodium-ion battery performance",
-     "link": "https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance/",
-     "pubDate": "Fri, 11 Dec 2026 08:44:15 +0000",
-     "summary": "Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhances air and moisture resistance, while strontium improves sodium-ion transport and",
-     "source": "pv magazine",
-     "zh": "Calcium and strontium can improve sodium-ion battery performance"
-    },
-    {
      "title": "Virtual power plants may finally take off under new permitting law",
      "link": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
      "pubDate": "Fri, 11 Dec 2026 03:30:00 -0500",
@@ -1016,14 +1024,6 @@ window.INDUSTRY_DATA = {
      "summary": "Standard Chartered expects oil and copper prices to keep falling into 2027, yet the bank's analysts see refiners and metal importers still paying heavily to get physical supply. Saudi Aramco has given Asian buyers its deepest discount on Arab Light since 2003, at $8 a barrel under the Oman/Dubai ave",
      "source": "OilPrice",
      "zh": "Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027"
-    },
-    {
-     "title": "U.S. Gas Pipeline Boom Fuels Billions in New Investment",
-     "link": "https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html",
-     "pubDate": "Thu, 10 Dec 2026 18:00:00 -0600",
-     "summary": "Booming LNG exports from everywhere but the Middle East have become one of the hallmarks of the year. Nowhere is this trend more pronounced than in the United States, the world’s top exporter, which is currently building some 400 billion cu m in new gas pipeline capacity to feed its LNG exports. Thi",
-     "source": "OilPrice",
-     "zh": "U.S. Gas Pipeline Boom Fuels Billions in New Investment"
     },
     {
      "title": "Sierra Club Argues for Less Fossil Fuels, Lower Costs in Court",
@@ -1106,6 +1106,30 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Pain biotech with assets from Korea, China aims to outdo Vertex's Journavx with $195M",
+     "link": "https://endpoints.news/pain-biotech-with-assets-from-korea-china-aims-to-outdo-vertexs-journavx-with-195m/",
+     "pubDate": "Fri, 11 Dec 2026 11:30:58 +0000",
+     "summary": "A pain biotech from the team that put together the obesity specialist Metsera broke cover on Friday with $195 million in funding across Series A and B rounds. The New York-based company ...",
+     "source": "Endpoints News",
+     "zh": "Pain biotech with assets from Korea, China aims to outdo Vertex's Journavx with $195M"
+    },
+    {
+     "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+     "link": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
+     "pubDate": "Fri, 11 Dec 2026 11:30:00 +0000",
+     "summary": "Niroda Therapeutics, a biotech looking to develop non-opioid forms of pain relief, launched on Friday",
+     "source": "STAT News",
+     "zh": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs"
+    },
+    {
+     "title": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
+     "link": "https://www.biopharmadive.com/news/niroda-pain-sodium-ion-channels-clive-meanwell/876987/",
+     "pubDate": "Fri, 11 Dec 2026 06:30:00 -0500",
+     "summary": "Formed by Clive Meanwell&rsquo;s firm Population Health Partners, the young biotech has multiple types of non-opioid drugs in development for acute and chronic forms of pain.",
+     "source": "BioPharma Dive",
+     "zh": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex"
+    },
+    {
      "title": "Novo Nordisk Foundation names new CEO as Krogsgaard Thomsen moves to chair",
      "link": "https://endpoints.news/novo-nordisk-foundation-names-new-ceo-as-krogsgaard-thomsen-moves-to-chair/",
      "pubDate": "Fri, 11 Dec 2026 11:01:19 +0000",
@@ -1168,14 +1192,6 @@ window.INDUSTRY_DATA = {
      "summary": "Tissue profiling and an early trial using the IL-1β-neutralizing antibody, canakinumab, explore whether targeting inflammation could help intercept lung cancer before invasive disease develops. The post Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer appeared first on GEN - Genetic",
      "source": "GEN",
      "zh": "Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer"
-    },
-    {
-     "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
-     "link": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
-     "pubDate": "Thu, 10 Dec 2026 22:51:21 +0000",
-     "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
-     "source": "STAT News",
-     "zh": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending"
     },
     {
      "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
@@ -1250,14 +1266,6 @@ window.INDUSTRY_DATA = {
      "zh": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results"
     },
     {
-     "title": "Vanda says no to Bausch Health’s M&A offer",
-     "link": "https://endpoints.news/vanda-says-no-to-bausch-healths-ma-offer/",
-     "pubDate": "Thu, 10 Dec 2026 16:45:07 +0000",
-     "summary": "Bausch Health wants to acquire Vanda Pharmaceuticals, but the DC drugmaker does not want to be bought. At least not for the price Bausch is offering. Bausch Health revealed Thursday morning ...",
-     "source": "Endpoints News",
-     "zh": "Vanda says no to Bausch Health’s M&A offer"
-    },
-    {
      "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
      "link": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
      "pubDate": "Thu, 10 Dec 2026 11:04:00 -0500",
@@ -1288,14 +1296,6 @@ window.INDUSTRY_DATA = {
      "summary": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that&rsquo;s the focus of at least three other recent pharma acquisitions of MASH therapies.",
      "source": "BioPharma Dive",
      "zh": "A gene therapy biotech debuts with a MASH-targeting treatment"
-    },
-    {
-     "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
-     "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
-     "pubDate": "Wed, 09 Dec 2026 07:18:00 -0500",
-     "summary": "The Progentos&nbsp;deal, which could be worth up to $1.45 billion,&nbsp;continues a trend of back-half-of-the-year acquisitions for Roche.",
-     "source": "BioPharma Dive",
-     "zh": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal"
     }
    ]
   },
@@ -1344,14 +1344,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
@@ -1514,22 +1506,6 @@ window.INDUSTRY_DATA = {
      "zh": "Exclusive: AnySignal Unveils AstroModem S1, SDN-Compatible Radio"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
-    },
-    {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
@@ -1538,12 +1514,28 @@ window.INDUSTRY_DATA = {
      "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     },
     {
-     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
-     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
-     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
-     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+    },
+    {
+     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
+     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
     }
    ]
   },
@@ -1762,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "根据学龄人口变化合理配置教育资源，不能仅靠教育部门",
+     "link": "https://www.huxiu.com/article/4912854.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 19:33:11 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：蔡星卓 中央经济工作会议2026年12月9日至10日在北京举行。会议认为，做好明年经济工作，要把握好几个重大问题。在加强民生保障和促进共同富裕方面，会议提出，根据学龄人口变化合理配置教育资源。 教育学博士、北京教育科学研究院高等教育科学研究所助理研究员沈敬轩告诉界面新闻，近些年，教育领域的统领性文件《教育强国建设规划纲要（2024-2035年）》明确，健全与人口变化相适应的基础教育资源统筹调配机制。《教育发展“十五五”规划》提到“完善适应学龄人口变化的教育资源前瞻布局”。中共中央办公厅、国务院办公厅印发的《关于深入推进基础教育高质量发展的意见》中也提出“",
+     "source": "虎嗅",
+     "zh": "根据学龄人口变化合理配置教育资源，不能仅靠教育部门"
+    },
+    {
      "title": "蒙牛、雀巢背后的牛奶盒供应商，退市了",
      "link": "https://www.huxiu.com/article/4912853.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 19:28:21 +0800",
@@ -1810,12 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "从8万家到3.2万家，称重模式退潮"
     },
     {
-     "title": "微软.NET Framework 远程代码执行漏洞已遭利用，国家互联网应急中心发布提醒",
+     "title": "微软 .NET Framework 远程代码执行漏洞已遭利用，国家互联网应急中心发布提醒",
      "link": "https://www.ithome.com/1/040/723.htm",
      "pubDate": "Fri, 11 Dec 2026 11:07:13 GMT",
      "summary": "IT之家 12 月 11 日消息，微软 .NET Framework 高危远程代码执行漏洞 CVE-2026-142748（又称 NemesIIS）已出现实际攻击活动，未经身份验证的攻击者可通过发送特制 HTTP 请求，在目标服务器执行任意代码。 国家信息安全漏洞共享平台（CNVD）已收录该漏洞，提醒受影响单位立即升级至微软发布的安全版本。由于漏洞技术细节和概念验证程序（PoC）已经公开，相关服务器面临进一步攻击风险。 根据安全公告 CNTA-2026-0009，CNVD 于 2026 年 12 月 9 日收录该漏洞，编号为 CNVD-2026-50953，对应 CVE-2026-142748",
      "source": "IT之家",
-     "zh": "微软.NET Framework 远程代码执行漏洞已遭利用，国家互联网应急中心发布提醒"
+     "zh": "微软 .NET Framework 远程代码执行漏洞已遭利用，国家互联网应急中心发布提醒"
     },
     {
      "title": "OpenAI establishes a supply chain management company in Shanghai, its first subsidiary in mainland China, as it expands into consumer electronics (Eduardo Baptista/Reuters)",
@@ -1858,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns"
     },
     {
-     "title": "我国这个县有近700种鸟，但这里的人拍鸟，为啥偏偏用我们一直反对的方式？",
-     "link": "https://www.huxiu.com/article/4912846.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 18:59:12 +0800",
-     "summary": "本文来自微信公众号： 格致论道讲坛 ，作者：花蚀，原文标题：《我国这个县有近700种鸟，但这里的人拍鸟，为啥偏偏用我们一直反对的方式？| 花蚀》 什么样的鸟塘能够保护鸟类？ 其实重点核心不是鸟塘是什么建的， 重点核心在于人。 花蚀·自然科普作家 格致论道第119期|2025年6月7日北京 大家好，我是花蚀。 我是个写科普文章的，以前在科普网站果壳网工作，后来开始做自媒体。我吃自然科普这份饭已经14年了，做科普之前我做的研究方向比较冷门，我是研究啥的呢——我是研究鸟叫的。 我们这些研究鸟叫的人如果对自己研究的类群特别熟悉，做了很多年的话，我们大致上是能够猜出来一只鸟在我们面前叫的什么意思。 有一",
-     "source": "虎嗅",
-     "zh": "我国这个县有近700种鸟，但这里的人拍鸟，为啥偏偏用我们一直反对的方式？"
-    },
-    {
      "title": "大众官宣与合作伙伴联合开发下一代汽车定制芯片，命名 Lambda 51°",
      "link": "https://www.ithome.com/1/040/689.htm",
      "pubDate": "Fri, 11 Dec 2026 10:57:21 GMT",
@@ -1877,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Anthropic CEO 达里奥谈减压秘诀：把重大决定讲给自己的马听",
      "link": "https://www.ithome.com/1/040/688.htm",
      "pubDate": "Fri, 11 Dec 2026 10:52:28 GMT",
-     "summary": "IT之家 12 月 11 日消息，Anthropic CEO 达里奥 · 阿莫代伊当选《时代》杂志 2026 年年度人物。 在《时代》为其撰写的长篇人物特写中，达里奥透露了他自身一个不同寻常的习惯：每当前往意大利的度假屋时，他会把一些重大决定讲给自己的马“卡利普索”听，和它商量一番。 “马有一种奇妙的特性，那就是能够帮助人降低心率。它们会让自己的心率与你同步，所以当你和它们交谈时，你很快就会平静下来。”他表示，然后可以把决定讲给它们听，问问它们怎么看，再观察它们脸上的表情，“这听起来有些疯狂，但效果出奇地好”。 IT之家注：马匹心率同步是指人与马互动时，马的心率会趋于与人类接近，这种生理现象被",
+     "summary": "IT之家 12 月 11 日消息，Anthropic CEO 达里奥 · 阿莫代伊当选《时代》杂志 2026 年年度人物。 在《时代》为其撰写的长篇人物特写中，达里奥透露了他自身一个不同寻常的习惯：每当前往意大利的度假屋时，他会把一些重大决定讲给自己的马“卡利普索”（Calypso）听，和它商量一番。 “马有一种奇妙的特性，那就是能够帮助人降低心率。它们会让自己的心率与你同步，所以当你和它们交谈时，你很快就会平静下来。”他表示，然后可以把决定讲给它们听，问问它们怎么看，再观察它们脸上的表情，“这听起来有些疯狂，但效果出奇地好”。 IT之家注：马匹心率同步是指人与马互动时，马的心率会趋于与人类接",
      "source": "IT之家",
      "zh": "Anthropic CEO 达里奥谈减压秘诀：把重大决定讲给自己的马听"
     },
@@ -2258,6 +2250,110 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+     "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+     "pubDate": "Fri, 11 Dec 2026 11:34:51 GMT",
+     "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+     "source": "CNBC",
+     "zh": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates"
+    },
+    {
+     "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+     "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+     "pubDate": "Fri, 11 Dec 2026 11:34:34 GMT",
+     "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
+     "source": "CNBC",
+     "zh": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?"
+    },
+    {
+     "title": "游戏驿站(GME.N)盘前下跌13.1%，此前公司计划出售6亿股股票",
+     "link": "https://stock.eastmoney.com/news/1611,202612113953659287.html",
+     "pubDate": "Fri, 11 Dec 2026 19:32:55 +0800",
+     "summary": "游戏驿站 (GME.N)盘前下跌13.1%，此前公司计划出售6亿股股票。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "游戏驿站(GME.N)盘前下跌13.1%，此前公司计划出售6亿股股票"
+    },
+    {
+     "title": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行",
+     "link": "https://finance.eastmoney.com/news/1345,202612113953658419.html",
+     "pubDate": "Fri, 11 Dec 2026 19:31:17 +0800",
+     "summary": "12月11日，中国人民 银行 党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。中国人民 银行 各党委成员出席会议。 会议认为， 习近平总书记在中央经济工作会议上的重要讲话，全面总结一年来经济工作和所取得的成绩，科学分析当前国际国内经济形势，系统部署明年经济工作的总体要求和政策取向，明确提出需要把握的若干重大问题，为做好明年经济工作提供了战略指引。李强总理的总结讲话，对贯彻落实习近平总书记重要讲话精神提出要求。国务院常务会议和全国金融系统工作会议对明年重点工作作出部署安排。中国人民 银行 系统要认真学习领会，",
+     "source": "东方财富股票",
+     "zh": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行"
+    },
+    {
+     "title": "捷佳伟创：截至12月10日最新股东户数7.04万户，较上期减少2.26%",
+     "link": "https://stock.eastmoney.com/news/11111,202612113953658122.html",
+     "pubDate": "Fri, 11 Dec 2026 19:31:01 +0800",
+     "summary": "捷佳伟创 最新披露数据显示，截至12月10日公司股东户数为7.04万户，较上期(2026年11月30日) 减少1625户，降幅为2.26% 。户均持有流通股数量 由上期的4031股上升至4124股， 户均持股金额 由上期的20.86万元减少至20.47万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何",
+     "source": "东方财富股票",
+     "zh": "捷佳伟创：截至12月10日最新股东户数7.04万户，较上期减少2.26%"
+    },
+    {
+     "title": "经合组织：生产率提升幅度弱于AI市场估值所暗示的水平",
+     "link": "https://finance.eastmoney.com/news/1351,202612113953660719.html",
+     "pubDate": "Fri, 11 Dec 2026 19:30:55 +0800",
+     "summary": "经合组织：生产率提升幅度弱于AI市场估值所暗示的水平。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "经合组织：生产率提升幅度弱于AI市场估值所暗示的水平"
+    },
+    {
+     "title": "经合组织：五分之一用户将人工智能用于关键任务",
+     "link": "https://finance.eastmoney.com/news/1351,202612113953659174.html",
+     "pubDate": "Fri, 11 Dec 2026 19:30:55 +0800",
+     "summary": "经合组织：五分之一用户将 人工智能 用于关键任务。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "经合组织：五分之一用户将人工智能用于关键任务"
+    },
+    {
+     "title": "经合组织：调查显示，仅6%的成年人每日在工作中使用人工智能",
+     "link": "https://finance.eastmoney.com/news/1351,202612113953659090.html",
+     "pubDate": "Fri, 11 Dec 2026 19:30:55 +0800",
+     "summary": "经合组织：调查显示，仅6%的成年人每日在工作中使用 人工智能 。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "经合组织：调查显示，仅6%的成年人每日在工作中使用人工智能"
+    },
+    {
+     "title": "日本央行释放持续加息信号：下周料升息至1.5%，最终利率或达2%",
+     "link": "https://wallstreetcn.com/articles/3787905",
+     "pubDate": "Fri, 11 Dec 2026 19:30:35 +0800",
+     "summary": "日本央行正为进一步收紧货币政策铺路。尽管日本经济近期出现收缩迹象，但央行认为金融环境仍然宽松，后续仍有加息空间，部分官员甚至认为政策利率最终可能升至2%。 12月11日，据彭博援引多名知情人士， 日本央行对金融条件的评估与10月会议时基本一致，仍将其定性为宽松。由行长植田和男（Kazuo Ueda）领导的政策委员会预计将在下周会议上把政策利率从1.25%上调至1.5%，并为后续加息保留空间。 不过，央行内部并非意见一致。少数官员认为，日本经济在7月至9月季度出现萎缩，目前尚不具备进一步加息的条件。本次会议是否出现反对票，也将成为市场判断央行政策立场的重要依据。 金融环境仍宽松，利率终点或指向2",
+     "source": "华尔街见闻",
+     "zh": "日本央行释放持续加息信号：下周料升息至1.5%，最终利率或达2%"
+    },
+    {
+     "title": "山东辖区召开上市公司股票回购增持座谈会",
+     "link": "https://finance.eastmoney.com/news/1345,202612113953656661.html",
+     "pubDate": "Fri, 11 Dec 2026 19:28:40 +0800",
+     "summary": "日前，山东证监局联合省委金融办、省国资委、人民 银行 山东省分行召开山东辖区上市公司股票回购增持座谈会，引导辖区上市公司、大股东及董事高管加大股票回购增持力度，用好股票回购增持再贷款政策工具，提升上市公司投资价值。辖区上市公司、 银行 机构代表通过现场和线上方式参会。 会议传达学习了11月27日国务院常务会议精神，对股票回购增持再贷款政策进行系统解读，明确信息披露、专用证券账户管理等实操层面监管要求，鼓励符合条件的上市公司、主要股东以及董事高管积极实施股份回购增持，以真金 白银 向市场传递发展信心。 银行 机构代表在会上分享股票回购增持贷款业务落地实践，介绍专项贷款产品、授信方案以及审批流程。",
+     "source": "东方财富资讯",
+     "zh": "山东辖区召开上市公司股票回购增持座谈会"
+    },
+    {
+     "title": "Baseball battle: Bally's sues the A's over stadium plaza funding issues",
+     "link": "https://seekingalpha.com/news/4681350-baseball-battle-ballys-sues-the-as-over-stadium-plaza-funding-issues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 06:28:02 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Baseball battle: Bally's sues the A's over stadium plaza funding issues"
+    },
+    {
+     "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+     "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 11:28:00 GMT",
+     "summary": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
+     "source": "MarketWatch",
+     "zh": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans"
+    },
+    {
+     "title": "AM Markets Need to Know: AI grid delays, Nscale sale, and more",
+     "link": "https://seekingalpha.com/news/4681540-am-markets-need-to-know-ai-grid-delays-nscale-sale-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 06:27:36 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "AM Markets Need to Know: AI grid delays, Nscale sale, and more"
+    },
+    {
      "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
      "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
      "pubDate": "Fri, 11 Dec 2026 11:24:00 GMT",
@@ -2266,35 +2362,11 @@ window.INDUSTRY_DATA = {
      "zh": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow"
     },
     {
-     "title": "【调研快报】英科再生接待投资者调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612113953649611.html",
-     "pubDate": "Fri, 11 Dec 2026 19:23:03 +0800",
-     "summary": "英科再生 12月11日公告称， 12月11日 接待投资者 调研。 接待人员包括董事、总经理 金喆,独立董事 张彦博,独立董事 刘玉玉,财务负责人 李寒铭,董事会秘书 徐纹纹。 公司就以下问题进行了回复： 投资者提出的问题及公司回复情况 公司于2026年12月11日通过上证路演中心举办2026年第三季度业绩说明会,就投资者在本次说明会中提出的问题进行了回复: 1、越南和马来西亚基地是公司全球化的关键。想请教一下,两个基地目前的产能利用率和盈利情况如何,美国对东南亚再生制品的关税变化对订单有什么影响... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自",
-     "source": "东方财富股票",
-     "zh": "【调研快报】英科再生接待投资者调研"
-    },
-    {
-     "title": "【调研快报】欧康医药接待上海申银万国证券研究所有限公司等15家机构调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612113953648585.html",
-     "pubDate": "Fri, 11 Dec 2026 19:22:11 +0800",
-     "summary": "欧康医药 12月11日公告称， 12月10日 接待上海申银万国证券研究所有限公司 等15家机构 调研。 接待人员包括董事会秘书 贾秀蓉,内审部 彭武锐,证券部 赵文静。 公司就以下问题进行了回复： 投资者关系活动主要内容 问题1:请问公司主要产品量价趋势如何?下游需求结构分布情况? 回答:2026年1—9月,在全球消费市场增速放缓和市场竞争持续加剧的背景下,公司主要产品价格也受到一定冲击处于下降趋势,但销量整体有一定幅度增长,价格下降幅度较大导致收入降低。公司持续稳固境内外存量客户... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富",
-     "source": "东方财富股票",
-     "zh": "【调研快报】欧康医药接待上海申银万国证券研究所有限公司等15家机构调研"
-    },
-    {
-     "title": "新宁物流：截至12月10日最新股东户数1.90万户，较上期增加0.27%",
-     "link": "https://stock.eastmoney.com/news/11111,202612113953647416.html",
-     "pubDate": "Fri, 11 Dec 2026 19:21:59 +0800",
-     "summary": "新宁物流 最新披露数据显示，截至12月10日公司股东户数为1.90万户，较上期(2026年11月30日) 增加51户，增幅为0.27% 。户均持有流通股数量 由上期的2.95万股下降至2.94万股， 户均持股金额 由上期的9.74万元减少至9.71万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
-     "source": "东方财富股票",
-     "zh": "新宁物流：截至12月10日最新股东户数1.90万户，较上期增加0.27%"
-    },
-    {
      "title": "美的集团回购超1.48亿股 全部注销",
      "link": "https://finance.eastmoney.com/news/1345,202612113953648432.html",
      "pubDate": "Fri, 11 Dec 2026 19:20:41 +0800",
      "summary": "11日， 美的集团 公告称，公司已完成回购股份注销事宜，本次注销回购A股股份1.48亿股，占注销前总股本的1.95%。注销完成后，公司总股本由76.31亿股变更为74.82亿股。本次回购累计支付总金额121.06亿元，回购均价81.52元/股。 美的集团 表示，本次回购股份注销，不会对公司的债务履行能力、持续经营能力、财务状况及股东权益等产生重大影响，不会导致公司的股权分布不符合上市条件，亦不会影响公司的上市地位。 （文章来源：中新经纬）",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "美的集团回购超1.48亿股 全部注销"
     },
     {
@@ -2306,28 +2378,12 @@ window.INDUSTRY_DATA = {
      "zh": "Strawberry Fields REIT buys 99-bed Indiana nursing facility for $15M"
     },
     {
-     "title": "ST云城：截至12月10日最新股东户数3.82万户，较上期减少0.20%",
-     "link": "https://stock.eastmoney.com/news/11111,202612113953646470.html",
-     "pubDate": "Fri, 11 Dec 2026 19:18:00 +0800",
-     "summary": "ST云城 最新披露数据显示，截至12月10日公司股东户数为3.82万户，较上期(2026年11月30日) 减少78户，降幅为0.20% 。户均持有流通股数量 由上期的4.19万股上升至4.20万股， 户均持股金额 由上期的5.08万元减少至5.00万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
-     "source": "东方财富股票",
-     "zh": "ST云城：截至12月10日最新股东户数3.82万户，较上期减少0.20%"
-    },
-    {
-     "title": "【调研快报】中海达接待国新证券调研",
-     "link": "https://stock.eastmoney.com/news/11064,202612113953646372.html",
-     "pubDate": "Fri, 11 Dec 2026 19:18:00 +0800",
-     "summary": "中海达 12月11日公告称， 12月11日 接待国新证券 调研。 接待人员包括证券事务代表 张赟,投资者关系主管 俞志洁,证券事务主管 王东冉。 公司就以下问题进行了回复： 本次与国新证券组织投资者走进上市公司,前往公司总部进行参观交流,本次交流内容摘要如下: 1、公司主营业务简介 答:公司专注于高精度导航定位技术产业链相关软硬件产品及服务的研发、生产与销售,深耕北斗精准位置服务场景,持续推进北斗技术多行业融合应用,专注打造一体化的高精度时空信息整体解决方案... 点击查看PDF原文 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多",
-     "source": "东方财富股票",
-     "zh": "【调研快报】中海达接待国新证券调研"
-    },
-    {
-     "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-     "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-     "pubDate": "Fri, 11 Dec 2026 11:16:20 GMT",
-     "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
-     "source": "CNBC",
-     "zh": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?"
+     "title": "数据中心噪音惹上官司，马斯克要筑一堵近20米高的墙",
+     "link": "https://wallstreetcn.com/articles/3787906",
+     "pubDate": "Fri, 11 Dec 2026 19:19:55 +0800",
+     "summary": "SpaceXSI在密西西比州的数据中心因噪音扰民引发多起诉讼，马斯克计划建造一堵高达64英尺（约19.5米）的隔音墙作为应对。这堵墙将成为德索托县有史以来最高的围墙，高度超越美墨边境墙、中国长城最高段和芬威球场\"绿色怪兽\"的总和。 据《华尔街日报》报道， SpaceXSI的数据中心园区横跨田纳西州孟菲斯和密西西比州南黑文，占地逾600英亩，附近居民长期饱受噪音困扰。居民Jason Haley将这种噪音形容为\"折磨\"，称声音如同飞机引擎轰鸣却始终不见飞机降落。他已参与至少两起居民对SpaceXSI提起的诉讼，诉状中指控居民因此出现睡眠剥夺和耳鸣症状。 南黑文市长Darren Musselwhit",
+     "source": "华尔街见闻",
+     "zh": "数据中心噪音惹上官司，马斯克要筑一堵近20米高的墙"
     },
     {
      "title": "Constellium calls for $75M partial redemption of 2028 senior notes",
@@ -2354,20 +2410,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI sets up first mainland China subsidiary with supply chain focus - report"
     },
     {
-     "title": "HUTCHMED appoints Johnny Cheng CEO, promotes Lorenso Chiu to CFO",
-     "link": "https://seekingalpha.com/news/4681537-hutchmed-appoints-johnny-cheng-ceo-promotes-lorenso-chiu-to-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 06:04:44 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "HUTCHMED appoints Johnny Cheng CEO, promotes Lorenso Chiu to CFO"
-    },
-    {
-     "title": "Bullish sentiment falls sharply while bearish views rise. The AAII survey shows",
-     "link": "https://seekingalpha.com/news/4681539-bullish-sentiment-falls-sharply-while-bearish-views-rise-aaii-survey-shows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 06:04:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Bullish sentiment falls sharply while bearish views rise. The AAII survey shows"
+     "title": "灵巧手价格战持续？因时机器人CMO房海南：卡点在于产品没法完全满足下游需求",
+     "link": "https://finance.eastmoney.com/news/1345,202612113953626949.html",
+     "pubDate": "Fri, 11 Dec 2026 19:05:05 +0800",
+     "summary": "具身智能赛道的热度，正在向上游核心零部件传导，而灵巧手市场的价格竞争也愈发激烈。 作为人形 机器人 实现精细化操作的关键零部件，灵巧手一度被视为具身智能产业链中技术壁垒较高、价值量较大的环节。但随着越来越多企业涌入，产品价格持续下探，行业竞争也从技术研发逐渐延伸至成本和市场争夺。 “这个过程从业者都很难受。”12月10日，在杭州举办的中国 机器人 行业年会上，因时 机器人 CMO房海南向财闻表示。她说，资本热钱涌入后，一些企业资金充裕，试图通过降价，甚至不计成本降价的方式抢占市场。 她透露，过去几年，灵巧手的价格已经出现明显变化，2020年、2023年前后，灵巧手单支价格还处于大几万元至接近1",
+     "source": "东方财富资讯",
+     "zh": "灵巧手价格战持续？因时机器人CMO房海南：卡点在于产品没法完全满足下游需求"
     },
     {
      "title": "战争与流动性双重挤压，沙特1万亿美元对美投资承诺恐成空头支票",
@@ -2418,12 +2466,12 @@ window.INDUSTRY_DATA = {
      "zh": "国常会：听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》"
     },
     {
-     "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
-     "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 10:47:00 GMT",
-     "summary": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
-     "source": "MarketWatch",
-     "zh": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans"
+     "title": "国常会：要靠前发力保持明年经济平稳运行 对已经明确的举措抓紧推动实施",
+     "link": "https://finance.eastmoney.com/news/1345,202612113953616118.html",
+     "pubDate": "Fri, 11 Dec 2026 18:50:20 +0800",
+     "summary": "国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置 综合 改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》。 会议强调，要自觉把思想和行动统一到党中央关于经济形势的科学判断和对明年经济工作的决策部署上来，对发展环境中的新情况新变化做到心中有数，对经济运行中的风险挑战保持清醒认识，进一步增强责任感、紧迫感，不折不扣抓好贯彻落实，确保各项工作符合党中央决策意图。国务院各部门要准确把握经济工作中的重大问题，结合自身职责，找准工作切口，围绕突出矛盾、",
+     "source": "东方财富资讯",
+     "zh": "国常会：要靠前发力保持明年经济平稳运行 对已经明确的举措抓紧推动实施"
     },
     {
      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
@@ -2434,68 +2482,12 @@ window.INDUSTRY_DATA = {
      "zh": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
     },
     {
-     "title": "更加积极有效、增收节支、严肃查处虚假化债……2027年中国财政政策前瞻",
-     "link": "http://www.eeo.com.cn/2026/1211/1122376.shtml",
-     "pubDate": "Fri, 11 Dec 2026 18:36:47 +0800",
-     "summary": "此次中央经济工作会议提出保持适当的财政赤字、债务规模和财政支出强度，是“更加积极有效”财政政策的体现，“适当”的核心是把握稳增长与财政可持续之间平衡。",
-     "source": "经济观察网",
-     "zh": "更加积极有效、增收节支、严肃查处虚假化债……2027年中国财政政策前瞻"
-    },
-    {
-     "title": "明年继续“国补”",
-     "link": "http://www.eeo.com.cn/2026/1211/1122374.shtml",
-     "pubDate": "Fri, 11 Dec 2026 18:36:28 +0800",
-     "summary": "会议提出“要整体优化扩大内需政策，推动消费扩容提质”，从“基础商品消费—耐用品消费—服务消费”的消费结构升级路径来看，我国正处在从商品消费转向服务消费并重的阶段，考虑到目前商品更新需求释放空间收窄、补贴效应递减，叠加财政金融协同促内需的政策部署，2027年国补将顺应这一演变方向，从补商品逐步向商品与服务、居民并重延伸，范围进一步拓宽优化。",
-     "source": "经济观察网",
-     "zh": "明年继续“国补”"
-    },
-    {
-     "title": "Emerging markets aren’t what you think",
-     "link": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1",
-     "pubDate": "Fri, 11 Dec 2026 10:33:49 GMT",
-     "summary": "Just three chip stocks account for the entire return in the benchmark index this year",
-     "source": "Financial Times",
-     "zh": "Emerging markets aren’t what you think"
-    },
-    {
-     "title": "算力融资担忧暂缓，纳指100期货转涨，油价重挫5%，金银走高",
-     "link": "https://wallstreetcn.com/articles/3787870",
-     "pubDate": "Fri, 11 Dec 2026 18:26:20 +0800",
-     "summary": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。 周五，美股期货走高，纳斯达克100指数期货转涨，此前一度跌超1%。欧洲股市低开，韩国综合股价指数收盘大跌5.4%。贵金属价格走高，WTI原油日内跌幅达到5.0%。 市场抛售主要受到两方面因素冲击。一方面，AI基础设施投资的融资风险持续发酵。Nscale暂停与Anthropic相关的西弗吉尼亚州数据中心园区建设，引发市场对AI融资链条稳定性的担忧。与此同时，得克萨斯州推迟18个相关项目，以及英伟达收紧技术控制，进一步加剧了投资者对AI产业扩张节奏和资金可持续性的疑虑。 另一方面，美国通胀黏性令货币政",
-     "source": "华尔街见闻",
-     "zh": "算力融资担忧暂缓，纳指100期货转涨，油价重挫5%，金银走高"
-    },
-    {
-     "title": "聚焦“四老”区域补缺口 重庆中心城区停车设施专项规划纾解停车难",
-     "link": "http://www.eeo.com.cn/2026/1211/1122351.shtml",
-     "pubDate": "Fri, 11 Dec 2026 18:26:16 +0800",
-     "summary": "<img src=\"https://jg-app.obs.cn-north-4.myhuaweicloud.com/prod/upload/0/jpg/5C2157BD513DEDFC8E68C08AE30B232C.jpg\" alt=\"桥下公共停车场。第1眼TV-华龙网记者 辛飞 摄\" data-title=\"桥下公共停车场。第1眼TV-华龙网记者 辛飞 摄\" data-target=\"2108851164296253442\" data-origin=\"https://res.cqhlw.cn/contentcloud/1/ORIGINAL/MEDIA/PICTURE/2026/10/10/",
-     "source": "经济观察网",
-     "zh": "聚焦“四老”区域补缺口 重庆中心城区停车设施专项规划纾解停车难"
-    },
-    {
-     "title": "美股大跌却没人买债，美银：市场低估了硬着陆的风险",
-     "link": "https://wallstreetcn.com/articles/3787901",
-     "pubDate": "Fri, 11 Dec 2026 18:12:20 +0800",
-     "summary": "美股抛售压力加大，债券市场却迟迟没有出现明显的避险买盘，市场对经济硬着陆的担忧与实际资金配置之间出现背离。 美银证券首席投资策略师Michael Hartnett及其团队在12月10日发布的最新一期《Flow Show》周报中指出， 当前美股已进入下行趋势，但投资者尚未充分计入硬着陆风险，股票仓位也远未完成调整。与此同时，资金正集中涌入少数大盘防御性股票，形成拥挤交易。一旦投资者开始从股票转向债券，这些抱团股可能面临补跌压力。 美银建议继续维持防御性配置，做多美元、押注收益率曲线平坦化，同时降低对近期表现强势的大盘防御股的敞口。团队认为，当前市场虽然情绪转弱，但距离历史底部所需的仓位出清、盈利",
-     "source": "华尔街见闻",
-     "zh": "美股大跌却没人买债，美银：市场低估了硬着陆的风险"
-    },
-    {
-     "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
-     "link": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 10:02:00 GMT",
-     "summary": "“Jurassic World” star Chris Pratt and his wife, Katherine Schwarzenegger have sold their sprawling California megamansion for $17 million—nearly $3 million under their initial asking price.",
-     "source": "MarketWatch",
-     "zh": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million"
-    },
-    {
-     "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-     "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 10:00:00 GMT",
-     "summary": "“My wife loves it and calls it her happy place.”",
-     "source": "MarketWatch",
-     "zh": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it."
+     "title": "乳业拐点或现！一图梳理产业链个股",
+     "link": "https://finance.eastmoney.com/news/11137,202612113953612983.html",
+     "pubDate": "Fri, 11 Dec 2026 18:43:39 +0800",
+     "summary": "周五 乳业 股逆势走强， 青岛食品 、 一鸣食品 等多股涨停 ； 妙可蓝多 、 阳光乳业 、 西部牧业 等跟涨。 消息面上，五部门发布 《乳制品产业提质升级指导意见》 ， 乳业 供需两端边际改善预期持续升温，机构称，当前行业处于周期向上确立阶段，看好高股息、盈利修复及结构性成长三条主线。 过去五年一路下行的原奶行业，正在迎来周期反转的关键时刻。 中信证券 最新研报判断， 2026年原奶供需拐点已经显现 ，2027~2028年行业将正式步入上行周期。 中信证券 研报显示，从测算数据看，这轮反转的路径清晰可见：2026年原奶供给仍过剩约1%，2027年转为紧缺1%， 2028年缺口扩大至4% ——",
+     "source": "东方财富资讯",
+     "zh": "乳业拐点或现！一图梳理产业链个股"
     }
    ]
   },

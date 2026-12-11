@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-11T11:09:24.128Z",
+  "generatedAt": "2026-12-11T11:29:21.647Z",
   "count": 40,
   "items": [
+    {
+      "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+      "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+      "pubDate": "Fri, 11 Dec 2026 11:24:00 GMT",
+      "content": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018.",
+      "source": "FED",
+      "category": "美联储"
+    },
     {
       "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
       "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
@@ -73,14 +81,6 @@
       "content": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
       "source": "US",
       "category": "黄金白银"
-    },
-    {
-      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-      "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-      "pubDate": "Thu, 10 Dec 2026 22:25:00 GMT",
-      "content": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
-      "source": "US",
-      "category": "半导体"
     },
     {
       "title": "Jobless claims fall to lowest level since mid-May",

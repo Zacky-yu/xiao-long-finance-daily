@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-10T23:49:19.553Z",
+  "generatedAt": "2026-12-11T00:09:26.290Z",
   "count": 40,
   "items": [
+    {
+      "title": "GameStop’s stock drops 13% after the company floats more than double its share count",
+      "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "pubDate": "Fri, 11 Dec 2026 00:06:00 GMT",
+      "content": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+      "source": "US",
+      "category": "美股市场"
+    },
     {
       "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
       "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
@@ -73,14 +81,6 @@
       "content": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
       "source": "FED",
       "category": "美联储"
-    },
-    {
-      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-      "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-      "pubDate": "Thu, 10 Dec 2026 21:28:00 GMT",
-      "content": "Nscale announced it would be delaying construction of a major data center in West Virginia.",
-      "source": "US",
-      "category": "半导体"
     },
     {
       "title": "Jobless claims fall to lowest level since mid-May",

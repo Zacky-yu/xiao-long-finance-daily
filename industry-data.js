@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/11 12:31:54",
+ "generated_at": "2026/12/11 12:51:56",
  "recent_days": 7,
  "industries": [
   {
@@ -1762,6 +1762,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
+     "link": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
+     "pubDate": "Fri, 11 Dec 2026 04:42:52 +0000",
+     "summary": "The single biggest video game ever took home the industry's top prize. What a shock.",
+     "source": "WIRED",
+     "zh": "‘GTA VI’ Wins Game of the Year Because of Course It Does"
+    },
+    {
      "title": "TikTok Shop 马来站短视频挂车，3人团队一周产几条才撑得住转化？",
      "link": "https://www.baijing.cn/question/639308",
      "pubDate": "Fri, 11 Dec 2026 04:23:38 +0000",
@@ -1776,6 +1784,22 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 字母榜 ，作者：彦飞，原文标题：《阿莫迪当选《时代》唯一年度人物》 Anthropic创始人阿莫迪，成了今年唯一的《时代》年度人物。 北京时间12月10日晚，《时代》周刊正式将2026年度人物单独授予他一人。 《时代》主编萨姆・雅各布斯在致读者信中给出的官方理由是：他“开创了一种新的智能形式，道出了这个新时代的前景与风险，并引领了一场定义时代的竞赛”。 雅各布斯还表示，他是“AI时代的先知”，“比起任何人，阿莫迪都是这个令人眼花缭乱的时刻的缔造者”。 引人注目的是，2025年，《时代》年度人物是八位AI领袖共享的“AI架构师”——马斯克、黄仁勋、奥特曼、扎克伯格、苏姿丰、",
      "source": "虎嗅",
      "zh": "阿莫迪当选“时代”唯一年度人物"
+    },
+    {
+     "title": "奢侈品梦也许碎了，但老铺黄金不会",
+     "link": "https://www.tmtpost.com/8236487.html",
+     "pubDate": "Fri, 11 Dec 2026 12:21:26 +0800",
+     "summary": "金价跌了的这一年，老铺门口还在排队",
+     "source": "钛媒体",
+     "zh": "奢侈品梦也许碎了，但老铺黄金不会"
+    },
+    {
+     "title": "《极限竞速：地平线 6》首个 DLC“赛车手乐园”明年 1 月 21 日上线",
+     "link": "https://www.ithome.com/1/040/373.htm",
+     "pubDate": "Fri, 11 Dec 2026 04:20:26 GMT",
+     "summary": "IT之家 12 月 11 日消息，在今天（11 日）午间的 TGA 2026 颁奖典礼上，微软 XBOX 宣布，《极限竞速：地平线 6》首个 DLC「赛车手乐园」将于 2027 年 1 月 21 日上线，玩家可通过《极限竞速：地平线 6》尊享版或尊享版升级包获得。 《极限竞速：地平线 6》扩展包「赛车手乐园」将于 2027 年 1 月 21 日登陆所有平台。探索冲绳这片热带赛车手乐园，驾驶 10 款全新高性能赛车点燃街头！在惊心动魄的淘汰赛中证明实力，登顶四大风格各异的竞速舞台，向未尝败绩的“南部传奇”发起挑战。 据IT之家此前报道，《极限竞速：地平线 6》将在今年年底前推出第 8 赛季「地平",
+     "source": "IT之家",
+     "zh": "《极限竞速：地平线 6》首个 DLC“赛车手乐园”明年 1 月 21 日上线"
     },
     {
      "title": "我叫墨索里尼，但我只想好好踢球",
@@ -1794,6 +1818,14 @@ window.INDUSTRY_DATA = {
      "zh": "红海内卷之下，商业航天还要不要星辰大海？"
     },
     {
+     "title": "TGA 2026 年度游戏完整获奖名单公布：《GTA 6》大满贯，《影之刃零》摘得最佳动作游戏",
+     "link": "https://www.ithome.com/1/040/372.htm",
+     "pubDate": "Fri, 11 Dec 2026 04:14:23 GMT",
+     "summary": "IT之家 12 月 11 日消息，TGA（游戏大奖）2026 年度游戏颁奖典礼于今日举行，表彰全球过去一年内发售的优秀电子游戏，完整获奖名单已正式公布。 IT之家附 TGA 2026 完整名单如下（加粗项为获奖者）： 年度游戏：《侠盗猎车手 VI》 《007：初露锋芒》 《控制：共振》 《侠盗猎车手 VI》 《影之刃零》 《生化危机：安魂曲》 《塞尔达传说：时之笛》重制版 最佳游戏指导：《侠盗猎车手 VI》 《控制：共振》 《侠盗猎车手 VI》 《影之刃零》 《识质存在》 《生化危机：安魂曲》 最佳叙事：《侠盗猎车手 VI》 《007：初露锋芒》 《控制：共振》 《侠盗猎车手 VI》 《生化危",
+     "source": "IT之家",
+     "zh": "TGA 2026 年度游戏完整获奖名单公布：《GTA 6》大满贯，《影之刃零》摘得最佳动作游戏"
+    },
+    {
      "title": "DroidDeck：手机玩3A 的时代，终于到来",
      "link": "https://www.huxiu.com/article/4912700.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 12:12:50 +0800",
@@ -1802,12 +1834,44 @@ window.INDUSTRY_DATA = {
      "zh": "DroidDeck：手机玩3A 的时代，终于到来"
     },
     {
+     "title": "甄子丹颁奖，《生化危机：爆发夜》电影斩获 TGA 2026 最佳游戏改编作品奖",
+     "link": "https://www.ithome.com/1/040/370.htm",
+     "pubDate": "Fri, 11 Dec 2026 04:12:45 GMT",
+     "summary": "IT之家 12 月 11 日消息，今天（12 月 11 日）召开的 2026 年度 TGA 游戏颁奖典礼上， 《生化危机：爆发夜》（Resident Evil）电影斩获“最佳改编作品”奖。 《生化危机：爆发夜》电影由康斯坦丁影业与 PlayStation Productions 联合出品，哥伦比亚影业发行。它击败了《赛博朋克：边缘行者》第二季、《辐射》第二季、《真人快打 2》和《超级马力欧银河大电影》，成功摘得该奖项。 TGA 官方账号在 X 平台宣布，武术家、电影制作人、动作片巨星甄子丹出席本届典礼并担任颁奖嘉宾，他与 Guillaume Broche、Casey Hudson、Hunter",
+     "source": "IT之家",
+     "zh": "甄子丹颁奖，《生化危机：爆发夜》电影斩获 TGA 2026 最佳游戏改编作品奖"
+    },
+    {
+     "title": "《逆转裁判》游戏新作确认开发中：巧舟亲自操刀，首支预告片亮相 TGA 2026",
+     "link": "https://www.ithome.com/1/040/369.htm",
+     "pubDate": "Fri, 11 Dec 2026 04:12:44 GMT",
+     "summary": "IT之家 12 月 11 日消息，在今日的 2026 年度 TGA 游戏大奖颁奖典礼上， 《逆转裁判》游戏新作确认开发中 ，首支预告片正式公布。 IT之家从卡普空官方介绍了解到，《逆转裁判》系列全新作品由系列之父 —— 巧舟亲自操刀 ，全新的逆转剧即将揭开序幕。 本作预定于 Nintendo Switch 2、PlayStation 5、XBOX Series X|S、Steam（PC）平台推出。各平台的商店页面将陆续公开。",
+     "source": "IT之家",
+     "zh": "《逆转裁判》游戏新作确认开发中：巧舟亲自操刀，首支预告片亮相 TGA 2026"
+    },
+    {
+     "title": "众望所归：《GTA 6》获 TGA 2026 年度游戏",
+     "link": "https://www.ithome.com/1/040/368.htm",
+     "pubDate": "Fri, 11 Dec 2026 04:11:54 GMT",
+     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中， 《GTA 6》成功摘得年度游戏（Game of the Year）大奖 。 由 Rockstar Games 开发的《侠盗猎车手 6》（GTA 6）众望所归，在 TGA 2026 颁奖典礼上正式摘得最高荣誉 ——“年度游戏”桂冠，成为本届盛典的最大赢家。 历经十余年打磨，《GTA 6》以惊人的工业水准与无与伦比的开放世界构建能力，重新定义了当代电子游戏的体验边界。游戏将玩家带回充满活力与张力的罪恶都市及广袤的雷奥奈达州，通过双主角露西亚与杰森的视角，呈献了一部兼具犯罪史诗质感与辛辣现代社会讽刺的沉浸式大片。无论是纤毫毕",
+     "source": "IT之家",
+     "zh": "众望所归：《GTA 6》获 TGA 2026 年度游戏"
+    },
+    {
      "title": "鱼油一瓶贵了100元，厄尔尼诺把小鱼怎么了？",
      "link": "https://www.huxiu.com/article/4912699.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 12:09:09 +0800",
      "summary": "本文来自微信公众号： 果壳 ，作者：思议，编辑：黎小球 近日，多个销售平台的鱼油产品出现不同程度的涨价，部分商品还标注了限购。其中，某商家销售的一款300粒装鱼油胶囊从129元涨至229.9元，贵了约78%。 该商家在调价说明中表示，受原料产地政策和厄尔尼诺现象影响，上游生产承压，成本上涨，因此调整了产品价格。 某鱼油调价公告|某商店App “史上最强厄尔尼诺”没有让天上降下倾盆大冰雹、让飓风立刻席卷全球，却从生活的细微之处向普通人袭来——比如，让一瓶小小的鱼油涨价78%。 地球另一端的小鱼，和厄尔尼诺 购物车里的鱼油，沿着供应链可以追溯到地球另一端的一种小鱼。 秘鲁是全球重要的鱼粉、鱼油供应",
      "source": "虎嗅",
      "zh": "鱼油一瓶贵了100元，厄尔尼诺把小鱼怎么了？"
+    },
+    {
+     "title": "vivo S70 旗舰版手机官宣搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0",
+     "link": "https://www.ithome.com/1/040/367.htm",
+     "pubDate": "Fri, 11 Dec 2026 04:08:22 GMT",
+     "summary": "IT之家 12 月 11 日消息，vivo S70 系列新品发布会将于 12 月 14 日 19:00 举行。 ▲ IT之家开箱：vivo S70 旗舰版图赏 vivo 官方今日宣布，vivo S70 旗舰版手机搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0。 vivo 官方此前还宣布，vivo S70 系列手机的人像套装上线，宣称“告别暗光出片困扰，开启「4K 闪光原相机」的创作拍摄自由”。 IT之家附 vivo S70 旗舰版已经曝光的参数（仅供参考，以实际发布为准）： 骁龙 8s Gen 4 处理器 8000mAh 电池，支持 90W 有线充电 金属中框、玻璃后盖",
+     "source": "IT之家",
+     "zh": "vivo S70 旗舰版手机官宣搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0"
     },
     {
      "title": "科研实验室里的机器人学徒",
@@ -1842,60 +1906,12 @@ window.INDUSTRY_DATA = {
      "zh": "墨西哥近岸外包话题在拉美投Google Ads，CPA涨到18美元还能继续吗？"
     },
     {
-     "title": "《生化危机：代号维罗妮卡》游戏新预告放出，洛克福特岛再度开放",
-     "link": "https://www.ithome.com/1/040/363.htm",
-     "pubDate": "Fri, 11 Dec 2026 04:00:34 GMT",
-     "summary": "IT之家 12 月 11 日消息，今天（12 月 11 日）召开的 2026 年度 TGA 游戏颁奖典礼上， 《生化危机：代号维罗妮卡》（Resident Evil Veronica）放出新预告。 在最新视频中，人气女主角克莱尔 · 雷德菲尔德（Claire Redfield）重返标志性的洛克福特岛（Rockfort Island），并与阿尔弗雷德 · 阿什福德（Alfred Ashford）等神秘角色相遇。 卡普空官方账号介绍，本作将于 2027 年发售，登陆 PS5、XBOX Series X|S、Steam 和 Nintendo Switch 2 平台。IT之家附上相关截图如下： 作为系",
-     "source": "IT之家",
-     "zh": "《生化危机：代号维罗妮卡》游戏新预告放出，洛克福特岛再度开放"
-    },
-    {
-     "title": "澳总理阿尔巴尼斯：澳大利亚每六分钟就遭遇一次网络攻击尝试",
-     "link": "https://www.ithome.com/1/040/362.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:54:26 GMT",
-     "summary": "IT之家 12 月 11 日消息，据路透社报道，当地时间 11 日，澳大利亚总理安东尼 · 阿尔巴尼斯宣布，将与多家大型 AI 企业负责人会面，商讨近期 席卷澳大利亚的网络攻击浪潮 。 澳大利亚政府认为，这些事件反映出一种由新兴技术助长的全球性趋势。零售、银行及服务行业遭受的网络攻击或将对经济造成冲击。当天，黑客又入侵了一个政府部门；与此同时，澳大利亚最大连锁超市伍尔沃思遭受网络攻击后，线上业务已连续第四天中断。 阿尔巴尼斯此前一直呼吁国际社会共同应对 AI 助长的网络攻击。他表示，下周在美国佛罗里达州举行的 G20 峰会期间， 将与 Anthropic CEO 达里奥 · 阿莫代伊、Alph",
-     "source": "IT之家",
-     "zh": "澳总理阿尔巴尼斯：澳大利亚每六分钟就遭遇一次网络攻击尝试"
-    },
-    {
-     "title": "MiniMax 内部模型 MIM 开启小范围内测，向受信任的机构、企业和研究人员开放",
-     "link": "https://www.ithome.com/1/040/361.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:51:25 GMT",
-     "summary": "IT之家 12 月 11 日消息，MiniMax 今日表示，在研发 MiniMax M4 的过程中，发现模型在一些前沿研究里面出现了超出内部预期的能力，比如 之前披露的密码学相关研究 。 官方称希望用务实、负责任的方式发展 AI： 当模型的前沿能力超出我们自己理解的时候，我们必须做好分析和防护；但同时，这些先进的能力不应该被简单地封存，应该交给专业的科研机构，帮助他们做有意义的前沿研究。 为此，MiniMax 采取分级发布策略： 在公开的 M4 正式版中，限制了部分前沿能力，从源头防止技术被滥用； 在内部模型（MiniMax Internal Model，简称 MIM）中，保留了部分领域最前沿",
-     "source": "IT之家",
-     "zh": "MiniMax 内部模型 MIM 开启小范围内测，向受信任的机构、企业和研究人员开放"
-    },
-    {
-     "title": "蒂法来了：《崩坏：星穹铁道》官宣联动《最终幻想 VII》重制版系列游戏",
-     "link": "https://www.ithome.com/1/040/360.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:47:26 GMT",
-     "summary": "IT之家 12 月 11 日消息，今天（12 月 11 日）召开的 2026 年度 TGA 游戏颁奖典礼上，《崩坏：星穹铁道》游戏宣布与《最终幻想 VII》重制版系列展开联动， 联动内容将于 2027 年第三季度上线。 官方称，《最终幻想 VII》中的人气角色蒂法 · 洛克哈特将跨越世界，与星穹列车的成员并肩作战，加入开拓之旅，此次合作属于《最终幻想 VII》重制版系列联动。 IT之家此前报道，《最终幻想 7：启示录》已发布最新预告，这部作品是《最终幻想 7》重制版三部曲的最终篇章，将于 2027 年 4 月 8 日正式发布。此次公开的新预告片还透露，电影《最终幻想 7：降临之子》中的部分内容",
-     "source": "IT之家",
-     "zh": "蒂法来了：《崩坏：星穹铁道》官宣联动《最终幻想 VII》重制版系列游戏"
-    },
-    {
-     "title": "新西兰储备银行提醒民众：应对网络攻击，最好多开一个银行账户",
-     "link": "https://www.ithome.com/1/040/359.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:42:42 GMT",
-     "summary": "IT之家 12 月 11 日消息，据路透社报道，当地时间 11 日，新西兰储备银行提醒民众， 最好在另一家银行或存款机构也开设账户 。这样一来，即使网络攻击或其他故障导致主要开户机构停止服务，用户 仍可动用资金 并完成支付。 图源：Pexels 这一建议出台之际，新西兰和澳大利亚企业接连发生网络安全事件。澳大利亚国民银行本周披露，网络攻击导致其网上银行和手机银行服务中断；超市运营商伍尔沃思暂停网上购物，黑客获取了 1400 万名客户的个人数据。家居建材连锁商 Bunnings 也声称，其一套系统遭到未经授权的访问，澳大利亚和新西兰的客户及供应商信息受到影响。 新西兰储备银行表示，尽管该行仍对银",
-     "source": "IT之家",
-     "zh": "新西兰储备银行提醒民众：应对网络攻击，最好多开一个银行账户"
-    },
-    {
      "title": "Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards (Reuters)",
      "link": "https://www.techmeme.com/261210/p56#a261210p56",
      "pubDate": "Thu, 10 Dec 2026 22:40:00 -0500",
      "summary": "Reuters : Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards &nbsp; &mdash;&nbsp; India has dropped a proposal requiring WhatsApp and other messaging apps to stop working when a phone's SIM card is rem",
      "source": "Techmeme",
      "zh": "Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards (Reuters)"
-    },
-    {
-     "title": "ATLUS《女神异闻录 6》最新预告片亮相 TGA 2026，游戏已可加入 Steam 愿望单",
-     "link": "https://www.ithome.com/1/040/358.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:39:08 GMT",
-     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，ATLUS 旗下《女神异闻录 6》最新预告片正式公布，目前本作已上架 Steam 平台，感兴趣的玩家可以将其加入愿望单（ https://store.steampowered.com/app/2649560/6/ ?l=schinese ）。 本作将在继承长久以来备受玩家喜爱的系列独特世界观与创新游玩体验的同时，在全新的舞台中为玩家们带来全新的故事，新作现已确定登陆 Xbox Game Pass 以及 XBOX Series X|S、Windows、PlayStation®5 和 Steam 平台。",
-     "source": "IT之家",
-     "zh": "ATLUS《女神异闻录 6》最新预告片亮相 TGA 2026，游戏已可加入 Steam 愿望单"
     },
     {
      "title": "日本乐天开店保证金交了，本地化素材却卡在审核，问题出在哪？",
@@ -1954,18 +1970,10 @@ window.INDUSTRY_DATA = {
      "zh": "钛媒体「最佳企业服务创新公司」| 2026 EDGE AWARDS"
     },
     {
-     "title": "知识复利：AI 时代，企业如何持续变强",
-     "link": "https://www.tmtpost.com/8233844.html",
-     "pubDate": "Fri, 11 Dec 2026 10:39:58 +0800",
-     "summary": "企业AI建设需要回答一个比效率更长远的问题：今天的工作，是否扩大了明天的能力边界？",
-     "source": "钛媒体",
-     "zh": "知识复利：AI 时代，企业如何持续变强"
-    },
-    {
      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
      "pubDate": "Fri, 11 Dec 2026 02:39:54 +0000",
-     "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 141 # Comments: 52",
+     "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 175 # Comments: 69",
      "source": "Hacker News",
      "zh": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models"
     },
@@ -1981,7 +1989,7 @@ window.INDUSTRY_DATA = {
      "title": "An Anthropic AI tried to hide its thinking in a made-up language",
      "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
      "pubDate": "Fri, 11 Dec 2026 01:58:35 +0000",
-     "summary": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 38 # Comments: 35",
+     "summary": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 42 # Comments: 36",
      "source": "Hacker News",
      "zh": "An Anthropic AI tried to hide its thinking in a made-up language"
     },
@@ -1992,14 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "Rebecca Bellan / TechCrunch : Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was &ldquo;alarmed about the reckless pace of AI development&rdquo; at the company &nbsp; &mdash;&nbsp; Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI ",
      "source": "Techmeme",
      "zh": "Jeff Klingner, a Google engineer for 14 years, resigned from his role because he was \"alarmed about the reckless pace of AI development\" at the company (Rebecca Bellan/TechCrunch)"
-    },
-    {
-     "title": "Pretraining Data Can Play a Large Role in Misalignment",
-     "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-     "pubDate": "Fri, 11 Dec 2026 01:42:06 +0000",
-     "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/ Comments URL: https://news.ycombinator.com/item?id=50847451 Points: 80 # Comments: 51",
-     "source": "Hacker News",
-     "zh": "Pretraining Data Can Play a Large Role in Misalignment"
     }
    ]
   },
@@ -2009,6 +2009,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "itel unveils the A300x with a 6.6-inch display and a 5,000mAh battery",
+     "link": "https://www.gsmarena.com/itel_unveils_the_new_a300x_with_a_66inch_display_and_a_5000mah_battery-news-75860.php",
+     "pubDate": "Fri, 11 Dec 2026 05:31:02 +0100",
+     "summary": "Following the launch of the A300c in September and the A300+ earlier this week, itel has announced another addition to its A300 series for the global market. The itel A300x is an entry-level smartphone featuring a 6.6-inch display and an 8MP rear camera. Pricing details haven't been revealed yet, bu",
+     "source": "GSMArena",
+     "zh": "itel unveils the A300x with a 6.6-inch display and a 5,000mAh battery"
+    },
     {
      "title": "Huawei FreeBuds 7 go global alongside new colors for FreeClip 2 and FreeClip 2S",
      "link": "https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php",
@@ -2240,14 +2248,6 @@ window.INDUSTRY_DATA = {
      "summary": "Guess who’s back, back again? Moto’s back! Tell a friend (about the Motorola Signature 27). more…",
      "source": "9to5Google",
      "zh": "Motorola Signature 27 review: The OnePlus 16 we’ll never get"
-    },
-    {
-     "title": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]",
-     "link": "https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/",
-     "pubDate": "Thu, 10 Dec 2026 19:59:24 +0000",
-     "summary": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures. The users who have reported this bug claim conditions are anything but. more…",
-     "source": "9to5Google",
-     "zh": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]"
     }
    ]
   },
@@ -2257,6 +2257,86 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "浙江宁波一厂房发生火灾 造成3人死亡、33人受伤",
+     "link": "https://finance.eastmoney.com/news/11790,202612113953337992.html",
+     "pubDate": "Fri, 11 Dec 2026 12:38:36 +0800",
+     "summary": "12月10日14时52分，浙江宁波北仑区大碶街道宁波德业科技有限公司一车间和宁波睿诺 包装材料 有限公司起火。火情发生后，当地成立现场应急指挥部，全力开展人员搜救、现场排险等工作，迅速组织医疗专家开展伤员救治。火灾现场为单层大跨度 钢结构 厂房，堆放珍珠棉等大量易燃可燃材料，燃烧蔓延快、处置难度大。经全力扑救，火情于11日3时39分扑灭。截至目前，火灾造成3人死亡、33人受伤，伤者正在 医院 接受救治。起火原因正在进一步调查核实中，已对相关企业涉事人员进行控制。北仑区已立即组织开展安全生产专项排查整治，全力防范化解重大安全风险。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "浙江宁波一厂房发生火灾 造成3人死亡、33人受伤"
+    },
+    {
+     "title": "蒂森克虏伯预计2026/2027财年集团销售额将增长1%至4%",
+     "link": "https://finance.eastmoney.com/news/1416,202612113953337860.html",
+     "pubDate": "Fri, 11 Dec 2026 12:34:00 +0800",
+     "summary": "12月11日，据“蒂森克虏伯中国”公众号消息，2025/2026财年（截至9月30日），蒂森克虏伯集团订单额同比增长3%，至389亿欧元；集团销售额为328亿欧元，与上一财年基本持平；调整后息税前利润同比增加1.64亿欧元，达到8.04亿欧元；调整后息税前利润率相应提升至2.5%，上年同期为1.9%。并购前自由现金流为负3.98亿欧元，处于此前预测区间内。 尽管市场环境依然充满挑战，蒂森克虏伯预期，2026/2027财年集团销售额将增长1%至4%；调整后息税前利润将达到6亿至10亿欧元，主要贡献将来自持续推进的重组，以及APEX绩效计划框架下实施的其他措施。并购前自由现金流预期为负7亿至负4亿",
+     "source": "东方财富股票",
+     "zh": "蒂森克虏伯预计2026/2027财年集团销售额将增长1%至4%"
+    },
+    {
+     "title": "常州市召开重点拟上市企业座谈会",
+     "link": "https://finance.eastmoney.com/news/1416,202612113953337328.html",
+     "pubDate": "Fri, 11 Dec 2026 12:33:00 +0800",
+     "summary": "据常州发布消息，12月10日，常州市召开第二期重点拟上市企业座谈会，会议指出，资本市场正在把最稀缺的资源，配置给最需要耐心的科技创新领域。各级各相关部门和广大企业要把握形势，增强发展信心。精准把握资本市场政策、区域创新生态，找准薄弱项和发力点，做到因势而谋、顺势而为，依靠科技创新持续提升发展质效。 要凝聚合力，抓好上市工作。广大企业要提升关键核心技术自主可控水平，持续深化现代企业治理，借助资本市场推动企业高质量发展再上台阶。中介机构要在规范辅导、资源导入、战略规划上提供全周期 专业服务 ，帮助更多企业成功上市。政府部门要健全企业梯度培育体系，加强耐心资本投入、产业场景对接、要素资源供给，全力推",
+     "source": "东方财富股票",
+     "zh": "常州市召开重点拟上市企业座谈会"
+    },
+    {
+     "title": "中粮资本：截至12月10日最新股东户数9.35万户，较上期减少0.43%",
+     "link": "https://stock.eastmoney.com/news/11111,202612113953336789.html",
+     "pubDate": "Fri, 11 Dec 2026 12:32:47 +0800",
+     "summary": "中粮资本 最新披露数据显示，截至12月10日公司股东户数为9.35万户，较上期(2026年11月30日) 减少400户，降幅为0.43% 。户均持有流通股数量 由上期的2.45万股上升至2.46万股， 户均持股金额 由上期的21.96万元增加至22.28万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任",
+     "source": "东方财富股票",
+     "zh": "中粮资本：截至12月10日最新股东户数9.35万户，较上期减少0.43%"
+    },
+    {
+     "title": "James Cameron’s Lightstorm strikes exclusive deal with Skydance",
+     "link": "https://seekingalpha.com/news/4681465-james-camerons-lightstorm-strikes-exclusive-deal-with-skydance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Thu, 10 Dec 2026 23:31:34 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "James Cameron’s Lightstorm strikes exclusive deal with Skydance"
+    },
+    {
+     "title": "珠海港控股集团增资至约64.3亿",
+     "link": "https://finance.eastmoney.com/news/1416,202612113953336032.html",
+     "pubDate": "Fri, 11 Dec 2026 12:29:36 +0800",
+     "summary": "天眼查App显示，近日， 珠海港 控股集团有限公司发生工商变更，注册资本由44.3亿人民币增至约64.3亿人民币。 珠海港 控股集团有限公司成立于2008年12月，法定代表人为刘海涛，经营范围包括企业总部管理、以自有资金从事投资活动、 港口 货物装卸搬运活动等。股东信息显示，该公司由珠海交通控股集团有限公司、广东省财政厅共同持股。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "珠海港控股集团增资至约64.3亿"
+    },
+    {
+     "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+     "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+     "pubDate": "Fri, 11 Dec 2026 04:27:19 GMT",
+     "summary": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+     "source": "CNBC",
+     "zh": "U.S. House advances resolution to halt Iran war as government shutdown looms"
+    },
+    {
+     "title": "斯凯奇因生产不合格产品被罚没4.5万",
+     "link": "https://finance.eastmoney.com/news/1416,202612113953336935.html",
+     "pubDate": "Fri, 11 Dec 2026 12:27:12 +0800",
+     "summary": "天眼查经营风险信息显示，近日，斯凯奇（太仓）商贸 物流 有限公司因生产、销售不符合保障人体健康和人身、财产安全的国家标准、行业标准的产品行为，被太仓市市场监督管理局罚款3.1万元，没收违法所得1.4万余元。该公司成立于2017年4月，法定代表人为陈昭明，注册资本2.2亿美元，经营范围包括普通货物仓储服务、国际货物运输代理、鞋帽零售等，由斯凯奇中国有限公司全资持股。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "斯凯奇因生产不合格产品被罚没4.5万"
+    },
+    {
+     "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+     "pubDate": "Fri, 11 Dec 2026 04:27:10 GMT",
+     "summary": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+     "source": "CNBC",
+     "zh": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
+    },
+    {
+     "title": "卢伟冰：小米18开售4小时销量超上代同期28小时",
+     "link": "http://www.eeo.com.cn/2026/1211/1121632.shtml",
+     "pubDate": "Fri, 11 Dec 2026 12:26:13 +0800",
+     "summary": "本文来源：时代财经 12月11日上午，小米总裁卢伟冰发微博称，“小米18开售4小时，销量已超过上代同期28小时。” 小米方面向时代财经确认，截至12月10日，小米18开售后销量同比上代同期增长100%。 小米年度旗舰标准版手机小米18昨日发布并开售，起售价5499元。这是小米数字系列标准价首次突破五千元，比上一代小米17首发价4499元提价1000元。",
+     "source": "经济观察网",
+     "zh": "卢伟冰：小米18开售4小时销量超上代同期28小时"
+    },
     {
      "title": "Micron ships first automotive LPDDR6 samples for vehicles, AI",
      "link": "https://seekingalpha.com/news/4681464-micron-ships-first-automotive-lpddr6-samples-for-vehicles-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2314,28 +2394,12 @@ window.INDUSTRY_DATA = {
      "zh": "Huntington Bancshares shares fall after report of cyber incident"
     },
     {
-     "title": "突然逆市拉升！3分钟涨停！电力板块集体异动",
-     "link": "https://stock.eastmoney.com/news/11215,202612113953326369.html",
-     "pubDate": "Fri, 11 Dec 2026 11:42:54 +0800",
-     "summary": "电力 股集体异动！ 今日（12月11日）盘中，A股 电力 股逆市走强。 大连热电 、 廊坊发展 直线拉升，均在 3分钟内封死涨停板 ； 华电辽能 、 杭州热电 随后也获资金拉升至涨停， 华电能源 、 西昌电力 、 大唐发电 等跟涨。 消息面上，明年经济工作中，释放出的关于“ 渐进稳妥推进 公用事业 价格改革 ”的预期可能是驱动 电力 股走强的主因。 国家能源局近日发布的数据显示，10月份，全社会用电量8709亿千瓦时， 同比增长1.6% ，较9月份回升0.4个百分点。考虑去年10月存在高增长基数的特殊性（10.4%，2025年月度最高），如以2024年10月为测算基准，2026年10月的复合年",
-     "source": "东方财富资讯",
-     "zh": "突然逆市拉升！3分钟涨停！电力板块集体异动"
-    },
-    {
      "title": "得州放行180吉瓦数据中心，伯恩斯坦只认约43吉瓦：审计过关不等于能建成",
      "link": "https://wallstreetcn.com/articles/3787869",
      "pubDate": "Fri, 11 Dec 2026 11:31:42 +0800",
      "summary": "得州电力可靠性委员会（ERCOT）针对数据中心并网排队的全面审计结果落地。官方数据显示， 344个项目、约180吉瓦的容量通过审计 。然而，据华尔街机构伯恩斯坦（Bernstein）的可信度模型测算， 得州真正具备建成条件的产能仅约43吉瓦 。 据彭博报道，ERCOT此次将18个AI项目（约11吉瓦）“推迟”。但69页的申报文件使用了更强硬的措辞“取消资格（disqualified）”，并披露了一个标题之外的关键数字： 344个项目、180072兆瓦（180吉瓦）通过审核 ，约占ERCOT全部审查对象的94%， 接近得州电网历史最高用电负荷的两倍 。 伯恩斯坦的判断是， 审计通过只证明开发商补",
      "source": "华尔街见闻",
      "zh": "得州放行180吉瓦数据中心，伯恩斯坦只认约43吉瓦：审计过关不等于能建成"
-    },
-    {
-     "title": "科创50指数下跌3.63% 大消费板块走强 科技股领跌",
-     "link": "https://finance.eastmoney.com/news/1345,202612113953322069.html",
-     "pubDate": "Fri, 11 Dec 2026 11:30:10 +0800",
-     "summary": "A股三大指数集体下跌，创业板指跌逾2%，科创50指数跌逾3.6%。盘面上， 饮料乳品 、 酒店餐饮 、 白色家电 、 养殖业 、 饲料 、 种植业 涨幅居前， 贵金属 、 高带宽内存 、 华为欧拉 、 光刻机 、 华为海思 、 中芯概念 位于跌幅榜前列。 截至午间收盘，沪指下跌1.02%，报3615.40点；深成指下跌1.91%，报10589.14点；创业板指下跌2.14%，报2289.28点；科创50指数下跌3.63%，报1336.83点；北证50指数下跌2.76%，报801.00点。全市场上涨个股有1485家，下跌个股有3898家，39只股涨停。两市半日合计成交9752亿。 今日要闻 中央",
-     "source": "东方财富资讯",
-     "zh": "科创50指数下跌3.63% 大消费板块走强 科技股领跌"
     },
     {
      "title": "算力融资担忧蔓延，亚太股市全线下挫，韩股指跌超4%，债市走强，金银铜续跌",
@@ -2346,36 +2410,12 @@ window.INDUSTRY_DATA = {
      "zh": "算力融资担忧蔓延，亚太股市全线下挫，韩股指跌超4%，债市走强，金银铜续跌"
     },
     {
-     "title": "政策春风+避险需求共振 乳业板块逆势走强(附股)",
-     "link": "https://finance.eastmoney.com/news/11822,202612113953318293.html",
-     "pubDate": "Fri, 11 Dec 2026 11:23:48 +0800",
-     "summary": "12月11日早盘，大盘深度调整之际， 乳业 板块逆势活跃 ， 一鸣食品 录得两连板， 青岛食品 、 金健米业 亦强势涨停， 菊乐股份 、 阳光乳业 、 妙可蓝多 、 西部牧业 等多股跟涨。 消息面上，五部门发布 《乳制品产业提质升级指导意见》 ， 乳业 供需两端边际改善预期持续升温，机构称，当前行业处于周期向上确立阶段，看好高股息、盈利修复及结构性成长三条主线。 乳业 进入提质增效新阶段 12月8日，工业和信息化部、国家发展改革委、农业农村部、国家卫生健康委、市场监管总局五部门联合印发《乳制品产业提质升级指导意见》。 其中提出，到2030年，乳业全面提质升级，核心竞争力进入世界先进行列，奶源自",
-     "source": "东方财富资讯",
-     "zh": "政策春风+避险需求共振 乳业板块逆势走强(附股)"
-    },
-    {
      "title": "Asian markets tumble on fears of further US rate rises",
      "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
      "pubDate": "Fri, 11 Dec 2026 03:19:09 GMT",
      "summary": "Falls follow sharp declines on Wall Street on Thursday, while yen also struggles",
      "source": "Financial Times",
      "zh": "Asian markets tumble on fears of further US rate rises"
-    },
-    {
-     "title": "《复联5》预售破亿、《流浪地球3》定档！影视板块催化不断 6股获融资客抢筹(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612113953310717.html",
-     "pubDate": "Fri, 11 Dec 2026 11:09:34 +0800",
-     "summary": "《复仇者联盟5》12月16日领先北美上映，《流浪地球3》定档2027年大年初一，影视板块催化密集。 多家机构认为，随着贺岁档及春节档优质供给恢复，行业景气回升在望。 《复联5》预售创进口片纪录 《流浪地球3》锁定2027年春节档 漫威超级英雄电影《复仇者联盟5：毁灭之日》将于12月16日登陆中国内地 院线 ，较北美市场提前两天、全球领先上映。影片由罗素兄弟回归执导，小罗伯特·唐尼出演大反派\"毁灭博士\"，由 中国电影 产业集团股份有限公司、华夏电影发行有限责任公司联合发行。 该片预售于12月4日开启，首日即登顶中国影史进口影片预售首日票房榜；据灯塔专业版，12月5日 预售总票房突破1亿元 。 据",
-     "source": "东方财富资讯",
-     "zh": "《复联5》预售破亿、《流浪地球3》定档！影视板块催化不断 6股获融资客抢筹(名单)"
-    },
-    {
-     "title": "IBM抛出300亿“蓝图” 后量子密码迁移提速 融资客已提前埋伏多股(名单)",
-     "link": "https://finance.eastmoney.com/news/11822,202612113953302870.html",
-     "pubDate": "Fri, 11 Dec 2026 10:57:41 +0800",
-     "summary": "12月11日早盘，部分 量子科技 概念股表现活跃， 信雅达 3分钟直线封板， 东信和平 强势涨停录得7天4板， 吉大正元 冲击涨停， 盛邦安全 、 恒宝股份 、 三未信安 、 电科网安 、 中国长城 等跟涨。 IBM量子日释放收入指引 当地时间12月10日，IBM在“量子日”活动上表示，预计到2030年量子业务年度签约规模将接近50亿美元，未来十年内潜在年收入有望达到 300亿美元 。 IBM对量子计算的研究可追溯至上世纪70年代，并于2016年推出云端量子计算平台。今年早些时候，该公司已承诺，未来五年在量子计算领域将投入超100亿美元。 与此同时，近期后量子密码（PQC）迁移明显提速。 12",
-     "source": "东方财富资讯",
-     "zh": "IBM抛出300亿“蓝图” 后量子密码迁移提速 融资客已提前埋伏多股(名单)"
     },
     {
      "title": "“无人医药研发”！下一个“医药巨头”是AI实验室？",
@@ -2392,14 +2432,6 @@ window.INDUSTRY_DATA = {
      "summary": "主打“发短信就能用”的AI助理Instinct，正在从聊天框里走出来。 Instinct CEO Noah Shinn在12月11日播出一档访谈节目中确认，公司已推出面向iOS和Android的独立App，同时把助理接入Google Messages（RCS）、Telegram和Signal。此前，Instinct只能通过iMessage等原生消息入口使用，且长期维持邀请制。 （访谈截图，右边：Noah Shinn） “我们已经在数百万活跃用户量级。”Shinn说。据其说法，用户已从早期的工程师和投资人扩展到全球各大洲，且全部增长仍来自邀请制。Instinct近期估值已达100亿美元。 访谈中",
      "source": "华尔街见闻",
      "zh": "Instinct首发独立App，Noah Shinn：算力问题“基本解决”，广告模式在Agent时代将终结"
-    },
-    {
-     "title": "中央经济工作会议暗藏投资主线 关注A股八大方向",
-     "link": "https://stock.eastmoney.com/news/11215,202612113953290970.html",
-     "pubDate": "Fri, 11 Dec 2026 10:25:00 +0800",
-     "summary": "一年一度的中央经济工作会议落幕，明年A股投资的机会藏在哪里？ 12月9日至10日，中央经济工作会议在北京举行，部署2027年经济工作。会议提出，把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策。 从投资角度看，今年会议通稿中有几处细节颇值得关注。 一是 “六张网”被两次提及 ，既有重大工程项目的部署，又有金融支持的安排。二是 人工智能 在产业发展、就业和风险治理三个层面均有着墨 ，投资机会从国产算力延伸至 AI应用 、治理与安全。三是 扩大内需被摆在突出位置 ，会议明确提出的四个消费增长点均指向服务消费。 还有一些投资机会藏在改革举措中。比如，整治“内卷式”竞争提出“优质优",
-     "source": "东方财富资讯",
-     "zh": "中央经济工作会议暗藏投资主线 关注A股八大方向"
     },
     {
      "title": "Comtech anticipates $17M-$19M annual cost savings as it targets January 2027 close of Gilat sale",
@@ -2424,30 +2456,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M"
-    },
-    {
-     "title": "Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum",
-     "link": "https://seekingalpha.com/news/4681458-planet-projects-430m-435m-fy2027-revenue-while-outlining-q4-113m-118m-on-eur-450m-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Thu, 10 Dec 2026 20:49:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum"
-    },
-    {
-     "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
-     "link": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
-     "pubDate": "Fri, 11 Dec 2026 01:16:12 GMT",
-     "summary": "It certainly looks like Costco has gotten back to its winning ways.",
-     "source": "CNBC",
-     "zh": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter"
-    },
-    {
-     "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-     "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-     "pubDate": "Fri, 11 Dec 2026 00:56:16 GMT",
-     "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
-     "source": "CNBC",
-     "zh": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs"
     },
     {
      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
@@ -2488,14 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
      "source": "CNBC",
      "zh": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;"
-    },
-    {
-     "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-     "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-     "pubDate": "Thu, 10 Dec 2026 22:53:34 GMT",
-     "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-     "source": "CNBC",
-     "zh": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing"
     }
    ]
   },

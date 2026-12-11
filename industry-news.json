@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/11 23:29:57",
+ "generated_at": "2026/12/11 23:49:55",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,14 @@
    "total": 9,
    "items": [
     {
+     "title": "Antaris space AI company raises $3m investment for expansion",
+     "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 15:35:45 +0000",
+     "summary": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
+     "source": "Electronics Weekly",
+     "zh": "Antaris 太空人工智能公司筹集 300 万美元投资用于扩张"
+    },
+    {
      "title": "Sabi and AMD Control AI with Your Thoughts",
      "link": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
      "pubDate": "Fri, 11 Dec 2026 15:07:30 +0000",
@@ -342,7 +350,7 @@
      "pubDate": "Fri, 11 Dec 2026 09:18:22 GMT",
      "summary": "Nvidia CEO Jensen Huang faced off with Democratic Senator Elizabeth Warren in public for the first time on December 3 (US time), at a Senate Banking Committee hearing on Capitol Hill. Warren, known for her aggressive regulatory stance, told reporters that investigators should examine whether Huang's",
      "source": "DIGITIMES",
-     "zh": "分析：英伟达分手电话呼应了特朗普曾经提出的想法"
+     "zh": "分析：英伟达分手电话呼应了特朗普曾经提出的一个想法"
     },
     {
      "title": "GPU demand surges across Asia-Pacific as Taiwan's AI supply chain faces mounting compliance risks",
@@ -407,14 +415,6 @@
      "summary": "Jensen Huang testified before the US House Intelligence Committee yesterday in a closed door session with no transcript or reports of the session. After the hearing Congressmen expressed their dissatisfaction […] The post Congressmen dissatisfied with Jensen Huang’s appearance before US House Intell",
      "source": "Electronics Weekly",
      "zh": "国会议员对黄仁勋出席美国众议院情报委员会会议表示不满"
-    },
-    {
-     "title": "£50m boost for Scaling Inference Lab",
-     "link": "https://www.electronicsweekly.com/news/business/50m-boost-for-scaling-inference-lab-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 06:13:25 +0000",
-     "summary": "The UK Semiconductor Centre (UKSC) and CommonAI have announced a new partnership aimed at attracting international partners to the UK’s Scaling Inference Lab (SIL). Backed by an initial £50 million […] The post £50m boost for Scaling Inference Lab appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "为扩展推理实验室增加 5000 万英镑"
     },
     {
      "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
@@ -518,7 +518,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
-     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian"
+     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian 合作"
     },
     {
      "title": "How Manufacturers Reduce Downtime with Custom AI Software Development",
@@ -857,6 +857,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+     "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+     "pubDate": "Fri, 11 Dec 2026 09:36:00 -0600",
+     "summary": "Brent fell 7% to $84 as political shifts turned bearish, while the IEA trimmed its 2027 surplus forecast and Dangote planned a 700,000 b/d Egypt refinery. Geopolitics has been a bullish factor for oil prices for most of 2026, yet this week’s political developments were overwhelmingly bearish. The ou",
+     "source": "OilPrice",
+     "zh": "和平希望战胜海湾风险，油价下跌 7%"
+    },
+    {
+     "title": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
+     "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
+     "pubDate": "Fri, 11 Dec 2026 09:30:00 -0600",
+     "summary": "Nigeria raised its crude oil and condensate sales in October, amid essentially flat production compared with the previous month, data by the Nigerian National Petroleum Company (NNPC) showed. Nigeria’s crude oil production inched down to 1.44 million barrels per day (bpd) in October from 1.45 millio",
+     "source": "OilPrice",
+     "zh": "尼日利亚石油销量增加，但产量仍低于 200 万桶/日"
+    },
+    {
      "title": "5. Russia’s Military Maps Paint a Misleading Picture of the Ukraine War",
      "link": "https://oilprice.com/Geopolitics/Europe/5-Russias-Military-Maps-Paint-a-Misleading-Picture-of-the-Ukraine-War.html",
      "pubDate": "Fri, 11 Dec 2026 09:00:00 -0600",
@@ -934,7 +950,7 @@
      "pubDate": "Fri, 11 Dec 2026 12:30:00 +0000",
      "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that Washington, Oregon, Nevada and Florida each recorded their lowest November irradiance in 20 years. The post Atmospheric rivers, Super El Niño bring 20-year irradiance lows to four US states appeared first on pv magazine Gl",
      "source": "pv magazine",
-     "zh": "大气河流、超级厄尔尼诺现象给美国四个州带来20年来的辐照度低点"
+     "zh": "大气河流和超级厄尔尼诺现象给美国四个州带来20年来的辐照度低点"
     },
     {
      "title": "Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears",
@@ -945,20 +961,12 @@
      "zh": "海湾出口复苏缓解供应担忧，油价下滑"
     },
     {
-     "title": "Europe’s Gas Prices Slide as LNG Imports Near Record Highs",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Slide-as-LNG-Imports-Near-Record-Highs.html",
-     "pubDate": "Fri, 11 Dec 2026 06:30:00 -0600",
-     "summary": "Europe’s benchmark natural gas prices slumped by 2.8% on Friday morning in Amsterdam and were on track for their fourth consecutive weekly decline, as European LNG imports soared to near record highs. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas tr",
-     "source": "OilPrice",
-     "zh": "液化天然气进口量接近历史新高，欧洲天然气价格下滑"
-    },
-    {
      "title": "Australia ROUND-UP: NSW tender results, Frontier’s financing close and Vertis invests AU$400m in distributed energy",
      "link": "https://www.pv-tech.org/australia-solar-roundup-nsw-awards-1-8gw-pv-bess-tender/",
      "pubDate": "Fri, 11 Dec 2026 12:29:13 +0000",
      "summary": "News round-up of the Australian solar market with tender results from NSW awarding 1.8GW solar PV, Frontier Energy's financial close on Waroona solar-plus-storage project and Vertis Energy distributed energy partnership.",
      "source": "PV Tech",
-     "zh": "澳大利亚综述：新南威尔士州招标结果、Frontier 融资完成、Vertis 投资 4 亿澳元发展分布式能源"
+     "zh": "澳大利亚综述：新南威尔士州招标结果、Frontier 融资结束、Vertis 投资 4 亿澳元发展分布式能源"
     },
     {
      "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
@@ -983,14 +991,6 @@
      "summary": "The Taiwanese government is exempting exterior wall-mounted solar PV systems from miscellaneous building licenses providing installations meet clearance and structural safety rules. The post Taiwan eases permitting requirements for building-mounted solar appeared first on pv magazine Global .",
      "source": "pv magazine",
      "zh": "台湾放宽了建筑太阳能的许可要求"
-    },
-    {
-     "title": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute",
-     "link": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-to-Pay-18-Billion-to-End-Decade-Long-Indian-Gas-Dispute.html",
-     "pubDate": "Fri, 11 Dec 2026 05:30:00 -0600",
-     "summary": "India’s conglomerate Reliance Industries on Friday said it had settled a long-standing dispute with the Indian government over gas migration claims in the KG-D6 offshore block, agreeing to pay India $1.8 billion (163.7 billion Indian rupees) to resolve the dispute in a mediated settlement. The settl",
-     "source": "OilPrice",
-     "zh": "Reliance 将支付 18 亿美元来结束长达十年的印度天然气争端"
     },
     {
      "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
@@ -1105,6 +1105,14 @@
    "total": 7,
    "items": [
     {
+     "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+     "link": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
+     "pubDate": "Fri, 11 Dec 2026 15:39:10 +0000",
+     "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+     "source": "STAT News",
+     "zh": "STAT+：BioNTech 与创始人新初创公司的交易破裂"
+    },
+    {
      "title": "STAT+: Up and down the ladder: The latest comings and goings",
      "link": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
      "pubDate": "Fri, 11 Dec 2026 14:53:36 +0000",
@@ -1201,14 +1209,6 @@
      "zh": "诺和诺德基金会任命新首席执行官，克罗格斯加德·汤姆森 (Krogsgaard Thomsen) 出任主席"
     },
     {
-     "title": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
-     "link": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
-     "pubDate": "Fri, 11 Dec 2026 09:30:00 +0000",
-     "summary": "Some two dozen groups have formed with the goal of forging a plan for the next era of American science.",
-     "source": "STAT News",
-     "zh": "科学家们正在策划特朗普后的卷土重来。他们能就自己的“2029计划”达成一致吗？"
-    },
-    {
      "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
      "link": "https://endpoints.news/priothera-gets-90m-for-leukemia-candidate-shelved-by-novartis/",
      "pubDate": "Fri, 11 Dec 2026 08:00:08 +0000",
@@ -1270,7 +1270,7 @@
      "pubDate": "Thu, 10 Dec 2026 11:58:00 -0500",
      "summary": "Voyager&rsquo;s &ldquo;VY7523,&rdquo; a tau-directed antibody,&nbsp;didn&rsquo;t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that&rsquo;s just entered human testing.",
      "source": "BioPharma Dive",
-     "zh": "由于结果令人失望，Voyager 搁置了针对 tau 蛋白的阿尔茨海默病药物"
+     "zh": "由于结果令人失望，Voyager 搁置了针对 tau 蛋白的阿尔茨海默氏症药物"
     },
     {
      "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
@@ -1305,52 +1305,12 @@
    "total": 6,
    "items": [
     {
-     "title": "High Supersonic",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/high-supersonic/",
-     "pubDate": "Fri, 11 Dec 2026 15:21:32 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS High Supersonic Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound th",
-     "source": "NASA",
-     "zh": "高超音速"
-    },
-    {
-     "title": "Hypersonic Cruise",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-cruise/",
-     "pubDate": "Fri, 11 Dec 2026 15:21:15 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Cruise Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of sound ",
-     "source": "NASA",
-     "zh": "高超音速巡航"
-    },
-    {
-     "title": "Spacecraft Re-Entry",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spacecraft-re-entry/",
-     "pubDate": "Fri, 11 Dec 2026 15:20:58 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Spacecraft Re-Entry Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. Exactly how the air reacts to the aircraft depends upon the ratio of the speed of the aircraft to the speed of soun",
-     "source": "NASA",
-     "zh": "航天器重返大气层"
-    },
-    {
-     "title": "Mach Number Interactive",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mach-number-interactive/",
-     "pubDate": "Fri, 11 Dec 2026 15:20:39 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mach Number Interactive Speed of Sound As an aircraft moves through the air, the air molecules near the aircraft are disturbed and move around the aircraft. If the aircraft passes at a low speed, typically less than 250 mph, the density of the air remains constant. Bu",
-     "source": "NASA",
-     "zh": "马赫数互动"
-    },
-    {
-     "title": "Mass Flow Choking",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/mass-flow-choking/",
-     "pubDate": "Fri, 11 Dec 2026 15:19:52 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Mass Flow Choking Conservation of Mass The conservation of mass is a fundamental concept of physics. Within some problem domains, the amount of mass remains constant; mass is neither created nor destroyed. The mass of any object is simply the volume that the object oc",
-     "source": "NASA",
-     "zh": "质量流量窒息"
-    },
-    {
-     "title": "Compressible Area Ratio Interactive",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/compressible-area-ratio-interactive/",
-     "pubDate": "Fri, 11 Dec 2026 15:19:22 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Compressible Area Ratio Interactive Calorically Perfect Gas Conservation of Mass and Mass Flow Rate The conservation of mass is a fundamental concept of physics. Within some problem domain, the amount of mass remains constant; mass is neither created nor destroyed. Th",
-     "source": "NASA",
-     "zh": "可压缩面积比 互动"
+     "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
+     "link": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
+     "pubDate": "Fri, 11 Dec 2026 15:33:42 +0000",
+     "summary": "After unexpectedly going quiet last month, NASA's intrepid Voyager 1 probe has phoned home from interstellar space.",
+     "source": "Space.com",
+     "zh": "美国国家航空航天局 (NASA) 航海者 1 号探测器在沉寂 4 周后从星际空间打电话回家"
     },
     {
      "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
@@ -1407,14 +1367,6 @@
      "summary": "Space Force officials gathered in Orlando, FL this week for the annual Spacepower Conference among budget fights on the Hill. The post Space Force Lays Out War Plans as Budget Fight Drags On appeared first on Payload .",
      "source": "Payload",
      "zh": "随着预算之争的拖延，太空部队制定了战争计划"
-    },
-    {
-     "title": "Wow! Japanese space-junk probe gets within 50 feet of discarded rocket body (video)",
-     "link": "https://www.space.com/space-exploration/satellites/wow-japanese-space-junk-probe-gets-within-50-feet-of-discarded-rocket-body-video",
-     "pubDate": "Fri, 11 Dec 2026 13:00:00 +0000",
-     "summary": "Astroscale just released stunning new imagery of the close approach its ADRAS-J probe made to a defunct rocket body in 2024, as a salute to the recently deceased spacecraft.",
-     "source": "Space.com",
-     "zh": "哇！日本太空垃圾探测器进入废弃火箭主体 50 英尺范围内（视频）"
     },
     {
      "title": "Amazon Leo Signs Launch Deal with Relativity Space",
@@ -1543,6 +1495,46 @@
      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
      "source": "SpaceNews",
      "zh": "Craft Prospect 构建智能、安全、空间的基础"
+    },
+    {
+     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
+     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "美国宇航局公布了南希·格雷斯·罗马太空望远镜的第一张令人惊叹的图像"
+    },
+    {
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "美国宇航局罗马望远镜的第一张图像捕捉到了前所未有的宇宙细节"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 猎鹰 9 号发射拉开了卫星互联网竞争对手 Eutelsat 星座更新的序幕"
+    },
+    {
+     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
+     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX 为 NRO 发射情报收集卫星"
+    },
+    {
+     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
+     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Blue Origin 在历史悠久的 B-2 展台上启动了第一台 New Glenn GS2"
     }
    ]
   },
@@ -1606,7 +1598,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
      "source": "Krebs on Security",
-     "zh": "受制裁的交易所 Cryptomus 重塑品牌，拥抱僵尸网络模式"
+     "zh": "受制裁的交易所 Cryptomus 重塑品牌，采用僵尸网络模式"
     },
     {
      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
@@ -1670,7 +1662,7 @@
      "pubDate": "Fri, 11 Dec 2026 03:23:15 -0500",
      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
      "source": "BleepingComputer",
-     "zh": "微软确认 12 月更新后出现 Windows Hello 问题"
+     "zh": "微软确认 12 月更新后 Windows Hello 问题"
     },
     {
      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
@@ -1769,6 +1761,38 @@
    "total": 18,
    "items": [
     {
+     "title": "Anthropic&apos;s Risk Report update: misalignment risk is still \"low\" but has risen as its more capable \"Model 7\" is harder to assess, AI R&D risk is now \"uncertain\" (Anthropic)",
+     "link": "https://www.techmeme.com/261211/p12#a261211p12",
+     "pubDate": "Fri, 11 Dec 2026 10:30:01 -0500",
+     "summary": "Anthropic : Anthropic's Risk Report update: misalignment risk is still &ldquo;low&rdquo; but has risen as its more capable &ldquo;Model 7&rdquo; is harder to assess, AI R&D risk is now &ldquo;uncertain&rdquo; &nbsp; &mdash;&nbsp; In August 2026, we published our most recent Risk Report, a regular as",
+     "source": "Techmeme",
+     "zh": "Anthropic 的风险报告更新：错位风险仍然“低”，但随着其功能更强大的“Model 7”更难评估而有所上升，人工智能研发风险现在“不确定”（Anthropic）"
+    },
+    {
+     "title": "Dario Amodei 想要杀死开放权重模型",
+     "link": "https://www.solidot.org/story?sid=86148",
+     "pubDate": "Fri, 11 Dec 2026 23:23:29 +0800",
+     "summary": "美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub 等平台必须对其托管的特定模型及工具的用户进行注册登记。该法案显然针对开放权重模型。提出法案的两名议员——新泽西民主党众议员 Josh Gottheimer 以及密歇根州共和党众议员 John Moolenaar——都接受过 Anthropic 公司的巨额资助。名叫 Public First Action 的组织也是 Gottheimer 的支持者，而 Anthropic 向该组织捐赠了至少 4000 万美元。",
+     "source": "Solidot",
+     "zh": "Dario Amodei 想要杀死开放权重模型"
+    },
+    {
+     "title": "特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐",
+     "link": "https://www.ithome.com/1/040/779.htm",
+     "pubDate": "Fri, 11 Dec 2026 15:19:33 GMT",
+     "summary": "IT之家 12 月 11 日消息，据特斯拉 Robotaxi 官方 X 账号，Cybercab 无人驾驶出租车于当地时间 12 月 10 日 11 时在美国佛罗里达州迈阿密上线，为该车型第三座运营城市，也是首个得州以外城市。 据官方账号及早期乘客应用报价，目前迈阿密 Cybercab 行程为 5 美元 （IT之家注：现汇率约合 33.4 元人民币） 。官方未说明该价格持续时间，也未公布迈阿密车队规模。Cybercab 为两座车型，无方向盘、无踏板，专为无人驾驶载客设计。 IT之家注意到，Model Y 版 Robotaxi 自 7 月 3 日起在迈阿密运营；12 月 7 日，特斯拉将当地服务区",
+     "source": "IT之家",
+     "zh": "特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐"
+    },
+    {
+     "title": "寒冷的天气有助于缓解忧郁症",
+     "link": "https://www.solidot.org/story?sid=86147",
+     "pubDate": "Fri, 11 Dec 2026 23:10:28 +0800",
+     "summary": "最近发表在《Molecular Psychiatry》和《Neuron》的两项研究调查了低温刺激/寒冷暴露对情绪的影响。前者认为寒冷暴露作为一种情绪调节的辅助手段具有一定潜力，而后者通过小鼠研究发现鼠脑中存在一个能对寒冷做出反应的神经回路，激活该回路有助于减轻抑郁等症状。第二项研究中，研究人员还对 40 名抑郁症患者展开初步的临床试验：实验组两周内每天对头部进行两小时寒冷​​刺激。结果显示，实验组相对于对照组，抑郁症状减轻更为明显。研究人员强调需要更大规模的研究去判断效果。",
+     "source": "Solidot",
+     "zh": "寒冷的天气有助于缓解忧郁症"
+    },
+    {
      "title": "汇丰香港 App 鸿蒙版上架华为应用市场",
      "link": "https://www.ithome.com/1/040/768.htm",
      "pubDate": "Fri, 11 Dec 2026 14:59:19 GMT",
@@ -1780,7 +1804,7 @@
      "title": "Radius",
      "link": "https://earendil.com/posts/radius/",
      "pubDate": "Fri, 11 Dec 2026 14:57:28 +0000",
-     "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 12 # Comments: 3",
+     "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 58 # Comments: 29",
      "source": "Hacker News",
      "zh": "半径"
     },
@@ -1807,6 +1831,14 @@
      "summary": "IT之家 12 月 11 日消息，腾讯云今日发布安全通告，就 HashiCorp 安全事件（HCSEC-2026-64）的影响作出说明。 腾讯云表示，其官方维护的 Terraform Provider 不受本次事件直接影响，但使用 HCP Terraform 管理腾讯云资源的客户，需立即排查并轮换相关凭据。 此次事件源于 HashiCorp 在 12 月 5 日监测到其 CI 系统存在未授权活动，随后于 12 月 7 日发布安全通告 HCSEC-2026-64。 12 月 9 日的后续通报进一步确认，HCP Terraform（原 Terraform Cloud）环境存在未授权访问，Hashi",
      "source": "IT之家",
      "zh": "腾讯云通报 HashiCorp 安全事件：Terraform Provider不受影响，但客户需立即轮换HCP Terraform凭据"
+    },
+    {
+     "title": "NASA 火星轨道器燃料耗尽，结束 25 年的任务",
+     "link": "https://www.solidot.org/story?sid=86146",
+     "pubDate": "Fri, 11 Dec 2026 22:31:00 +0800",
+     "summary": "NASA 火星轨道器 Mars Odyssey 燃料耗尽，结束了逾 25 年的轨道探测任务，它创下环绕地球以外天体运行时间最长的飞行器纪录。Mars Odyssey 的名字致敬了库布里克（Stanley Kubrick）的电影《2001: A Space Odyssey》，于 2001 年 4 月 7 日搭乘波音的 Delta II 火箭从佛罗里达州卡纳维拉尔角发射升空，当年 10 月 24 日抵达火星，最终进入了一条距离火星表面 450 公里的极地轨道。在逾 25 年服役期间，它发现了火星极地附近大量的冰沉积物，为火星地表的漫游车提供了与地球通信的中继通信链路。Mars Odyssey 配有",
+     "source": "Solidot",
+     "zh": "NASA 火星轨道器燃料耗尽，结束 25 年的任务"
     },
     {
      "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
@@ -1849,14 +1881,6 @@
      "zh": "上了福布斯精英榜，离“坐牢”就不远了"
     },
     {
-     "title": "长城魏建军谈摩托车 13 年报废：老规则束缚市场影响国际竞争力，问题在危险骑行",
-     "link": "https://www.ithome.com/1/040/762.htm",
-     "pubDate": "Fri, 11 Dec 2026 13:59:22 GMT",
-     "summary": "IT之家 12 月 11 日消息，长城汽车董事长魏建军今日发布视频，表示自己作为一名骑车近 40 年的摩友，就摩托车和产业政策，有些心里话和大家分享。 魏建军回顾了建国后摩托车从进口到国产的历程，1986 年成为摩托车 13 年报废政策的重要起点。（IT之家注：1986 年，国家经委、计委等部委联合发布了 《关于加速老旧汽车报废更新的暂行规定》（经机〔1986〕560 号），这被普遍视为国内机动车强制报废制度的早期框架。） 魏建军指出，在新时代下，摩托车不再只是生产资料，更是体育娱乐和新生活方式的表达。他引用数据称，2025 年中国摩托车出口达 800 亿元，本田摩托车板块年收入 1900 亿",
-     "source": "IT之家",
-     "zh": "长城魏建军谈摩托车 13 年报废：老规则束缚市场影响国际竞争力，问题在危险骑行"
-    },
-    {
      "title": "憋屈的陆战之王",
      "link": "https://www.huxiu.com/article/4912886.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 21:59:11 +0800",
@@ -1876,7 +1900,7 @@
      "title": "HashiCorp hasn't updated about the breach since 44 hours",
      "link": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
      "pubDate": "Fri, 11 Dec 2026 13:44:03 +0000",
-     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 54 # Comments: 12",
+     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 91 # Comments: 21",
      "source": "Hacker News",
      "zh": "HashiCorp 自 44 小时以来尚未更新有关泄露事件的信息"
     },
@@ -1913,6 +1937,14 @@
      "zh": "告别规模安慰，出行市场进入盈利验证期"
     },
     {
+     "title": "A Statement from Cryptography Researchers",
+     "link": "https://cryptography-letter.ai",
+     "pubDate": "Fri, 11 Dec 2026 13:13:34 +0000",
+     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 18 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "密码学研究人员的声明"
+    },
+    {
      "title": "医美不再造“茅”",
      "link": "https://www.huxiu.com/article/4912877.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 21:03:47 +0800",
@@ -1945,68 +1977,28 @@
      "zh": "一项针对六个国家 5,000 名欧洲人的调查显示，52% 的人支持特斯拉的自动驾驶软件，33% 的人反对，因为欧盟准备投票批准该软件的推出（路透社）"
     },
     {
-     "title": "Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot at a $1.6B valuation (Micah Barkley/Bloomberg)",
+     "title": "Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot Ventures at a $1.6B valuation (Micah Barkley/Bloomberg)",
      "link": "https://www.techmeme.com/261211/p8#a261211p8",
      "pubDate": "Fri, 11 Dec 2026 07:50:29 -0500",
-     "summary": "Micah Barkley / Bloomberg : Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot at a $1.6B valuation &nbsp; &mdash;&nbsp; Karman Industries Inc., a hardware company that builds data center cooling technology, has raised $32",
+     "summary": "Micah Barkley / Bloomberg : Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot Ventures at a $1.6B valuation &nbsp; &mdash;&nbsp; Karman Industries Inc., a hardware company that builds data center cooling technology, has r",
      "source": "Techmeme",
-     "zh": "Karman Industries 正在为冷却数据中心建造热处理装置，由 Interlagos 和 Riot 共同领投，筹集了 3.2 亿美元，估值为 1.6B 美元（Micah Barkley/彭博社）"
+     "zh": "Karman Industries 正在为冷却数据中心建造热处理装置，在 Interlagos 和 Riot Ventures 的共同领投下筹集了 3.2 亿美元，估值为 1.6B 美元（Micah Barkley/彭博社）"
     },
     {
-     "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
      "pubDate": "Fri, 11 Dec 2026 12:28:05 +0000",
-     "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 991 # Comments: 412",
+     "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1181 # Comments: 491",
      "source": "Hacker News",
-     "zh": "Anthropic 首席执行官 Dario Amodei 希望通过 TRACE 法案摧毁开放的法学硕士"
+     "zh": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的法学硕士？"
     },
     {
      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
      "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
      "pubDate": "Fri, 11 Dec 2026 12:16:48 +0000",
-     "summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 253 # Comments: 97",
+     "summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 280 # Comments: 114",
      "source": "Hacker News",
      "zh": "哎呀，我们都依赖微软，结果又被烧了"
-    },
-    {
-     "title": "全季大观落地一周年；PANE获红杉中国与真格基金投资；坦博尔冲刺港股IPO；雅戈尔集团举办2027品牌发布会｜消研所周报",
-     "link": "https://www.tmtpost.com/8237589.html",
-     "pubDate": "Fri, 11 Dec 2026 20:08:15 +0800",
-     "summary": "橘朵携手明星化妆师金鹤龙共创「灵巧」彩妆系列；欧莱雅“一代耀一代”科技女生赋能计划全年成果亮相科学之夜。",
-     "source": "钛媒体",
-     "zh": "全季大观落地一周年；PANE获红杉中国与真格基金投资；坦博尔冲刺港股IPO；雅戈尔集团举办2027品牌发布会｜消研所周报"
-    },
-    {
-     "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
-     "link": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
-     "pubDate": "Fri, 11 Dec 2026 12:00:00 +0000",
-     "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
-     "source": "WIRED",
-     "zh": "联邦政府刚刚禁止您最喜欢的大麻 THC 饮料和软糖"
-    },
-    {
-     "title": "Australia says AI is contributing to the wave of cyberattacks hitting the country&apos;s banks, government agencies, and more, with authorities struggling to respond (Laura Chung/New York Times)",
-     "link": "https://www.techmeme.com/261211/p7#a261211p7",
-     "pubDate": "Fri, 11 Dec 2026 06:45:01 -0500",
-     "summary": "Laura Chung / New York Times : Australia says AI is contributing to the wave of cyberattacks hitting the country's banks, government agencies, and more, with authorities struggling to respond &nbsp; &mdash;&nbsp; Prime Minister Anthony Albanese said he would raise concerns with artificial intelligen",
-     "source": "Techmeme",
-     "zh": "澳大利亚表示，人工智能正在助长针对该国银行、政府机构等的网络攻击浪潮，而当局却难以应对（Laura Chung/纽约时报）"
-    },
-    {
-     "title": "年轻人的闲置经济学：一场2万亿的消费转向",
-     "link": "https://www.tmtpost.com/8237091.html",
-     "pubDate": "Fri, 11 Dec 2026 19:38:54 +0800",
-     "summary": "聪明消费，算的是行情账、捡漏账、回血账、情绪账。",
-     "source": "钛媒体",
-     "zh": "年轻人的闲置经济学：一场2万亿的消费转向"
-    },
-    {
-     "title": "山姆美团阿里，猛攻前置仓",
-     "link": "https://www.tmtpost.com/8237375.html",
-     "pubDate": "Fri, 11 Dec 2026 19:38:52 +0800",
-     "summary": "前置仓为何成了商业巨头争抢的香饽饽？‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍",
-     "source": "钛媒体",
-     "zh": "山姆美团阿里，猛攻前置仓"
     }
    ]
   },
@@ -2016,6 +2008,62 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "The simple way to fix the brightness problem on your Samsung TV",
+     "link": "https://www.engadget.com/2342110/how-to-fix-brightness-problem-samsung-smart-tv/",
+     "pubDate": "Fri, 11 Dec 2026 15:45:00 +0000",
+     "summary": "When a TV is too bright or too dim, it can hinder the user experience and make shows unwatchable. Luckily, for Samsung TVs, there's a few fixes.",
+     "source": "Engadget",
+     "zh": "解决三星电视亮度问题的简单方法"
+    },
+    {
+     "title": "Nothing Headphone (1) is $130 off, matching its record low",
+     "link": "https://www.androidauthority.com/nothing-headphone-1-offer-3745711/",
+     "pubDate": "Fri, 11 Dec 2026 15:41:17 +0000",
+     "summary": "Nothing Headphone (1) is 43% off on Amazon, matching its lowest price yet.",
+     "source": "Android Authority",
+     "zh": "Nothing Headphone (1) 立减 130 美元，创历史新低"
+    },
+    {
+     "title": "iOS 27.2’s clever new Messages feature can be tailored to your needs",
+     "link": "https://9to5mac.com/2026/12/11/ios-27-2s-clever-new-messages-feature-can-be-tailored-to-your-needs/",
+     "pubDate": "Fri, 11 Dec 2026 15:37:41 +0000",
+     "summary": "iOS 27.2 launched recently with a convenient new Messages feature called ‘Suggested Actions.’ Here’s how you can customize the feature to your liking. more…",
+     "source": "9to5Mac",
+     "zh": "iOS 27.2 巧妙的新消息功能可以根据您的需求进行定制"
+    },
+    {
+     "title": "Pixel 11 Pro XL 1TB hits a record low with $450 off",
+     "link": "https://www.androidauthority.com/pixel-11-pro-xl-1tb-amazon-deal-3745706/",
+     "pubDate": "Fri, 11 Dec 2026 15:36:15 +0000",
+     "summary": "The 1TB Google Pixel 11 Pro XL is down to $1,199 on Amazon, a new record low.",
+     "source": "Android Authority",
+     "zh": "Pixel 11 Pro XL 1TB 降价 450 美元创历史新低"
+    },
+    {
+     "title": "Samsung is prepping the Galaxy Buds 4 series for sleep detection",
+     "link": "https://www.androidauthority.com/galaxy-buds-4-prepped-for-sleep-detection-3745678/",
+     "pubDate": "Fri, 11 Dec 2026 15:33:37 +0000",
+     "summary": "The Galaxy Buds 4 series could adopt a feature from the Galaxy Buds On.",
+     "source": "Android Authority",
+     "zh": "三星正在为 Galaxy Buds 4 系列准备睡眠检测"
+    },
+    {
+     "title": "Google Messages says ‘group chats require RCS,’ but MMS isn’t going away",
+     "link": "https://9to5google.com/2026/12/11/google-messages-rcs-group-chat-mms-error/",
+     "pubDate": "Fri, 11 Dec 2026 15:30:00 +0000",
+     "summary": "An errant banner in the Google Messages app says that group chats now require RCS, but Google says MMS groups aren’t going away. more…",
+     "source": "9to5Google",
+     "zh": "谷歌消息称“群聊需要RCS”，但彩信并没有消失"
+    },
+    {
+     "title": "Nothing Ear (a) earbuds are 30% off at their Black Friday price",
+     "link": "https://www.androidauthority.com/nothing-ear-a-amazon-deal-3745710/",
+     "pubDate": "Fri, 11 Dec 2026 15:28:16 +0000",
+     "summary": "The Nothing Ear (a) earbuds are down to $55 on Amazon, matching their Black Friday price.",
+     "source": "Android Authority",
+     "zh": "Nothing Ear (a) 耳塞按黑色星期五价格享受 30% 折扣"
+    },
     {
      "title": "Samsung Galaxy Z Fold 8 drops $400 back to its lowest price",
      "link": "https://www.androidauthority.com/galaxy-z-fold-8-amazon-deal-3745705/",
@@ -2094,7 +2142,7 @@
      "pubDate": "Fri, 11 Dec 2026 14:12:35 +0000",
      "summary": "If you really want an official strap for your Fitbit Air, these sale prices are hard to argue with. On Amazon right now, the sweat- and water-resistant silicone Fitbit Air Active Bands, normally $34.99, are down to $16.75 in Berry and $19.88 in Fog for the “Small” size. more…",
      "source": "9to5Google",
-     "zh": "部分 Fitbit Air 官方手环现在在亚马逊上大幅打折"
+     "zh": "一些官方 Fitbit Air 手环现在在亚马逊上大幅折扣"
     },
     {
      "title": "Google starts rolling out major Android Auto redesign [Gallery]",
@@ -2129,30 +2177,6 @@
      "zh": "使用我们的特别折扣代码，您可以享受 UltraHuman Ring Air 高达 46% 的折扣"
     },
     {
-     "title": "Here’s an early preview of Samsung One UI 9.5’s WhatsApp call recording feature",
-     "link": "https://www.androidauthority.com/samsung-one-ui-9-5-whatsapp-call-recording-3745610/",
-     "pubDate": "Fri, 11 Dec 2026 13:48:12 +0000",
-     "summary": "Other apps like Google Meet, Facebook Messenger, Telegram, and Instagram could also be supported.",
-     "source": "Android Authority",
-     "zh": "这是 Samsung One UI 9.5 WhatsApp 通话录音功能的早期预览"
-    },
-    {
-     "title": "Android 18 Beta 1 lays groundwork for a standard wireless charging interface for any Android phone",
-     "link": "https://www.androidauthority.com/android-18-beta-1-wireless-charging-hal-apk-teardown-3745638/",
-     "pubDate": "Fri, 11 Dec 2026 13:41:11 +0000",
-     "summary": "A new HAL in Android 18 could bring Pixel-style slow-charging alerts and fan controls to other Android phones.",
-     "source": "Android Authority",
-     "zh": "Android 18 Beta 1 为任何 Android 手机的标准无线充电接口奠定了基础"
-    },
-    {
-     "title": "9to5Mac Daily: December 11, 2026 – HomeView software update, new features",
-     "link": "https://9to5mac.com/2026/12/11/daily-december-11-2026/",
-     "pubDate": "Fri, 11 Dec 2026 13:35:53 +0000",
-     "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with co",
-     "source": "9to5Mac",
-     "zh": "9to5Mac Daily：2026 年 12 月 11 日 – HomeView 软件更新、新功能"
-    },
-    {
      "title": "Boox Palma 3 review: A snappy smartphone-sized ereader with Android versatility",
      "link": "https://www.engadget.com/2343173/boox-palma-3-review/",
      "pubDate": "Fri, 11 Dec 2026 13:30:00 +0000",
@@ -2169,14 +2193,6 @@
      "zh": "如何在 TikTok 上屏蔽某人"
     },
     {
-     "title": "This free and open-source app lets you use your Galaxy Watch 7 with an iPhone",
-     "link": "https://www.androidauthority.com/galaxy-watch-iphone-support-3745594/",
-     "pubDate": "Fri, 11 Dec 2026 12:55:33 +0000",
-     "summary": "Who says your smartwatch has to pick a side?",
-     "source": "Android Authority",
-     "zh": "这款免费的开源应用程序可让您将 Galaxy Watch 7 与 iPhone 配合使用"
-    },
-    {
      "title": "iPhone Duo crosses the 1 million-fold mark in durability test",
      "link": "https://www.gsmarena.com/iphone_duo_crosses_the_1_millionfold_mark_in_durability_test-news-75868.php",
      "pubDate": "Fri, 11 Dec 2026 13:47:02 +0100",
@@ -2185,20 +2201,12 @@
      "zh": "iPhone Duo 耐用性测试突破 100 万次大关"
     },
     {
-     "title": "Google begins rolling out redesigned Android Auto UI to beta users",
-     "link": "https://www.androidauthority.com/google-rolling-out-redesigned-android-auto-ui-beta-3745600/",
-     "pubDate": "Fri, 11 Dec 2026 12:07:18 +0000",
-     "summary": "Reddit users running the latest Android Auto beta are spotting the refreshed interface with light and dark themes.",
-     "source": "Android Authority",
-     "zh": "谷歌开始向测试版用户推出重新设计的 Android Auto UI"
-    },
-    {
      "title": "Prices and chipsets for the entire Realme 17 series leak",
      "link": "https://www.gsmarena.com/prices_and_chipsets_for_the_entire_realme_17_series_leak-news-75867.php",
      "pubDate": "Fri, 11 Dec 2026 12:43:02 +0100",
      "summary": "Realme officially confirmed the Realme 17 Ultra a couple of days ago, and a leak from the same day pointed to a January 2027 India launch for the standard Realme 17 5G. Today, a tipster on X has shared how much he expects the three main members of the Realme 17 series to cost in India, along with th",
      "source": "GSMArena",
-     "zh": "Realme 17全系列的价格和芯片组泄露"
+     "zh": "整个Realme 17系列的价格和芯片组泄露"
     },
     {
      "title": "本周看什么 | 最近值得一看的 11 部作品",
@@ -2239,22 +2247,6 @@
      "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
      "source": "少数派",
      "zh": "AI 时代，孩子还需要培养阅读能力吗？"
-    },
-    {
-     "title": "派早报：小米推出多款新品等",
-     "link": "https://sspai.com/post/120372",
-     "pubDate": "Fri, 11 Dec 2026 08:43:14 +0800",
-     "summary": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。 查看全文",
-     "source": "少数派",
-     "zh": "派早报：小米推出多款新品等"
-    },
-    {
-     "title": "Meike’s new 35mm F1.2 gives Nikon Z shooters a fast prime for less",
-     "link": "https://www.dpreview.com/news/meikes-new-35mm-f1-2-gives-nikon-z-shooters-a-fast-prime-for-less/",
-     "pubDate": "Thu, 10 Dec 2026 23:55:10 +0000",
-     "summary": "The Chinese lens maker expands its Z-mount lineup with a wide-aperture 35mm aimed at photographers who want a bright prime without paying Nikon or Sigma prices.",
-     "source": "DPReview",
-     "zh": "美科的新款 35mm F1.2 为尼康 Z 射手提供了快速的拍摄体验"
     }
    ]
   },
@@ -2265,44 +2257,132 @@
    "total": 13,
    "items": [
     {
+     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+     "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+     "pubDate": "Fri, 11 Dec 2026 15:47:09 GMT",
+     "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+     "source": "CNBC",
+     "zh": "主要中断：美国运通、麦考密克警告 401(k) 提供商持续中断"
+    },
+    {
+     "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+     "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 15:47:00 GMT",
+     "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+     "source": "MarketWatch",
+     "zh": "国会似乎准备避免政府关门，但要为明年更多的预算战做好准备"
+    },
+    {
+     "title": "U.S. stocks on track to end week with losses amid inflation and AI funding fears",
+     "link": "https://seekingalpha.com/news/4681664-sp500-dow-jones-nasdaq-composite-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 10:45:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "由于通胀和人工智能融资担忧，美国股市本周有望下跌"
+    },
+    {
+     "title": "以色列驻美国大使将在未来几周内离任",
+     "link": "https://finance.eastmoney.com/news/1356,202612113953915614.html",
+     "pubDate": "Fri, 11 Dec 2026 23:42:17 +0800",
+     "summary": "以色列驻美国大使将在未来几周内离任。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "以色列驻美国大使将在未来几周内离任"
+    },
+    {
+     "title": "美股三大指数震荡上涨 芯片股走强 航空板块大涨 国际油价跌超6%",
+     "link": "https://finance.eastmoney.com/news/1345,202612113953878725.html",
+     "pubDate": "Fri, 11 Dec 2026 23:39:29 +0800",
+     "summary": "美东时间周五，美股三大指数震荡上涨，截至发稿，道琼斯指数涨0.40%，标普500指数涨0.43%， 纳斯达克 综合 指数涨0.70%。 芯片股走强， 截至发稿， 费城 半导体 指数涨2.39%。个股方面， 美光科技 涨5.30%， 博通 涨4.45%，Cerebras涨4.13%， 阿斯麦 涨3.58%， 应用材料 涨2.60%， 高通 涨1.39%， 闪迪 涨0.57%。 航空板块大涨，截至发稿， 阿拉斯加航空 涨14.15%，联合大陆航空涨10.99%， 美国航空 涨9.86%，美国 西南航空 涨9.67%，南美航空集团涨9.27%，Ryanair涨8.53%， 科帕控股 涨8.34%， ",
+     "source": "东方财富股票",
+     "zh": "美股三大指数震荡上涨 芯片股走强 航空板块大涨 国际油价跌超6%"
+    },
+    {
+     "title": "OECD调查：每天用AI工作的人仅占6% 全球AI应用仍停留在浅层",
+     "link": "https://finance.eastmoney.com/news/1352,202612113953913567.html",
+     "pubDate": "Fri, 11 Dec 2026 23:38:12 +0800",
+     "summary": "人工智能 (AI)热潮正在席卷全球，但一项覆盖62个国家、超过7万人的最新调查显示，AI在日常工作中的实际应用程度远不及市场想象。 当地时间周五，经济合作与发展组织(OECD)发布最新研究报告指出，在大多数OECD成员国，约60%至75%的成年人已经使用生成式AI，但 每天将AI用于工作的成年人平均仅占6% 。与此同时，就业受访者中，只有约五分之一将AI用于工作中的核心任务。 这意味着，尽管AI技术正在迅速普及，但从个人尝鲜到企业生产流程的深度变革，仍然存在明显距离。 个人使用广泛，工作场景渗透仍然有限 OECD此次调查覆盖62个国家，共收集71652名成年人的反馈，调查时间为2026年2月底",
+     "source": "东方财富股票",
+     "zh": "OECD调查：每天用AI工作的人仅占6% 全球AI应用仍停留在浅层"
+    },
+    {
+     "title": "纳斯达克中国金龙指数涨幅扩大至3%",
+     "link": "https://stock.eastmoney.com/news/1439,202612113953912126.html",
+     "pubDate": "Fri, 11 Dec 2026 23:35:28 +0800",
+     "summary": "中概股延续强势表现， 纳斯达克 中国金龙指数涨幅扩大至3%，盘中多数走高， 百度 涨7.02%， 理想汽车 涨7.70%， 亚玛芬体育 涨5.20%， BOSS直聘 涨4.95%，小鹏 汽车 涨4.16%， 蔚来 涨4.23%， 哔哩哔哩 涨4.25%， 拼多多 涨3.44%， 携程 涨3.50%， 京东 涨2.99%， 阿里巴巴 涨2.61%。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "纳斯达克中国金龙指数涨幅扩大至3%"
+    },
+    {
+     "title": "涉嫌欺诈发行！晶华微拟被罚1.1亿元 或面临强制退市|速读公告",
+     "link": "https://finance.eastmoney.com/news/11134,202612113953910929.html",
+     "pubDate": "Fri, 11 Dec 2026 23:32:46 +0800",
+     "summary": "财联社12月11日讯（记者罗祎辰） 上市4年多， 半导体 厂商 晶华微 （688130.SH）不仅股价破发，更深陷信披违规风波。 今日晚间，浙江证监局下发的《行政处罚事先告知书》显示，公司上市招股书及财报均存在虚增业绩的问题，证监局拟决定对 晶华微 处以 1.1亿元罚款 ，并对实控人等主要负责人处以350万元至2300 万元不等的罚款。受此影响，公司股票将停牌一天并被实施 退市风险警示 。 晶华微 的信披违规风波开始于今年11月2日，公司及控股股东吕汉泉均因涉嫌信息披露违法违规等收到中国证监会出具的《立案告知书》，受此影响，公司多个募款账户被冻结。消息一出，公司股价隔日跌停，此后持续在底部震荡",
+     "source": "东方财富股票",
+     "zh": "涉嫌欺诈发行！晶华微拟被罚1.1亿元 或面临强制退市|速读公告"
+    },
+    {
+     "title": "Anthropic co-founder Brown confirms donation of shares to Trump accounts",
+     "link": "https://seekingalpha.com/news/4681679-anthropic-co-founder-brown-confirms-donation-of-shares-to-trump-accounts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 10:32:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Anthropic联合创始人布朗确认向特朗普账户捐赠股票"
+    },
+    {
+     "title": "欧盟各成员国特使据悉已同意将对俄罗斯的制裁期限延长36个月",
+     "link": "https://finance.eastmoney.com/news/1959,202612113953911170.html",
+     "pubDate": "Fri, 11 Dec 2026 23:31:11 +0800",
+     "summary": "欧盟各成员国特使据悉已同意将对俄罗斯的制裁期限延长36个月。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "欧盟各成员国特使据悉已同意将对俄罗斯的制裁期限延长36个月"
+    },
+    {
+     "title": "First Trust Germany AlphaDEX® Fund declares $2.4021 dividend",
+     "link": "https://seekingalpha.com/news/4681683-first-trust-germany-alphadex-fund-declares-2_4021-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 10:31:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "First Trust 德国 AlphaDEX® 基金宣布股息 2.4021 美元"
+    },
+    {
+     "title": "Suja Life gains after PE owner says evaluating take-private",
+     "link": "https://seekingalpha.com/news/4681676-suja-life-gains-after-pe-owner-says-evaluating-take-private?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 10:30:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "私募股权公司所有者表示正在评估私有化，Suja Life 上涨"
+    },
+    {
+     "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+     "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 15:30:00 GMT",
+     "summary": "“I have a $700,000 investment account.”",
+     "source": "MarketWatch",
+     "zh": "我是否应该在 12 月 31 日之前开始收取税收损失并出售我的共同基金？我的财务顾问说是的。"
+    },
+    {
+     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 15:30:00 GMT",
+     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+     "source": "MarketWatch",
+     "zh": "我今年 55 岁，继承了 850,000 美元的 IRA，并以 5.5% 的利率欠下 300,000 美元的房屋贷款。我应该还清抵押贷款吗？"
+    },
+    {
+     "title": "First Trust Eurozone AlphaDEX® ETF declares $0.3592 dividend",
+     "link": "https://seekingalpha.com/news/4681681-first-trust-eurozone-alphadex-etf-declares-0_3592-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 10:29:05 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "First Trust Eurozone AlphaDEX® ETF 宣布股息 0.3592 美元"
+    },
+    {
      "title": "First Trust Europe AlphaDEX Fund ETF declares $0.3398 dividend",
      "link": "https://seekingalpha.com/news/4681680-first-trust-europe-alphadex-fund-etf-declares-0_3398-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 11 Dec 2026 10:28:03 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "First Trust Europe AlphaDEX 基金 ETF 宣布股息 0.3398 美元"
-    },
-    {
-     "title": "First Trust Enhanced Equity Income Fund declares $0.425 dividend",
-     "link": "https://seekingalpha.com/news/4681678-first-trust-enhanced-equity-income-fund-declares-0_425-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 10:27:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "First Trust 增强型股权收益基金宣布股息 0.425 美元"
-    },
-    {
-     "title": "First Trust Emerging Markets Sm Cap AlphaDEX Fund ETF declares $0.3413 dividend",
-     "link": "https://seekingalpha.com/news/4681677-first-trust-emerging-markets-sm-cap-alphadex-fund-etf-declares-0_3413-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 10:25:57 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "First Trust Emerging Markets Sm Cap AlphaDEX 基金 ETF 宣布股息 0.3413 美元"
-    },
-    {
-     "title": "Regeneron, Moderna, Merck among winners of EU drug recommendations this month",
-     "link": "https://seekingalpha.com/news/4681674-regeneron-moderna-among-winners-eu-drug-recommendations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 10:23:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "再生元 (Regeneron)、Moderna、默克 (Merck) 荣获本月欧盟药物推荐奖"
-    },
-    {
-     "title": "美国众议院民主党领袖杰弗里斯表示：特朗普已同意在医疗保健和移民问题上开展合作",
-     "link": "https://finance.eastmoney.com/news/1959,202612113953908997.html",
-     "pubDate": "Fri, 11 Dec 2026 23:20:54 +0800",
-     "summary": "美国众议院民主党领袖杰弗里斯表示，特朗普已同意在医疗保健和移民问题上开展合作。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国众议院民主党领袖杰弗里斯表示：特朗普已同意在医疗保健和移民问题上开展合作"
     },
     {
      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
@@ -2313,68 +2393,12 @@
      "zh": "SEC 发布有关融资动态的员工报告"
     },
     {
-     "title": "StoneX维持对英伟达的买入评级",
-     "link": "https://stock.eastmoney.com/news/1611,202612113953909081.html",
-     "pubDate": "Fri, 11 Dec 2026 23:19:57 +0800",
-     "summary": "StoneX维持对 英伟达 的买入评级，将 英伟达 的目标价从270.00美元下调至200.00美元。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "StoneX维持对英伟达的买入评级"
-    },
-    {
-     "title": "美国众议院民主党领袖Jeffries表示：将在新一届国会推动结束伊朗战争",
-     "link": "https://finance.eastmoney.com/news/1959,202612113953908746.html",
-     "pubDate": "Fri, 11 Dec 2026 23:19:01 +0800",
-     "summary": "美国众议院民主党领袖Jeffries表示，将在新一届国会推动结束伊朗战争。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "美国众议院民主党领袖Jeffries表示：将在新一届国会推动结束伊朗战争"
-    },
-    {
      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
      "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
      "pubDate": "Fri, 11 Dec 2026 15:18:52 GMT",
      "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
      "source": "CNBC",
      "zh": "现在是添加绳索的季节。为什么一些电视观众现在又重新开始观看电视了？"
-    },
-    {
-     "title": "全部注入教育基金！宁德时代：控股股东拟无偿捐赠3亿元股份",
-     "link": "https://finance.eastmoney.com/news/11215,202612113953909734.html",
-     "pubDate": "Fri, 11 Dec 2026 23:18:46 +0800",
-     "summary": "12月11日晚， 宁德时代 （300750.SZ，股价206.34元）发布公告，公司接到控股股东厦门瑞庭投资有限公司通知，其与上海交通大学 教育 发展基金会签订捐赠协议，拟向该基金会无偿捐赠 150万股A股无限售流通股 ，全部收益将注入“曾毓群 教育 基金”。 截至12月11日收盘， 宁德时代 股价报206.34元/股，据此计算，厦门瑞庭拟捐赠的股份市值 约为3亿元 。 在控股股东出资支持 教育 事业的同时， 宁德时代 在二级市场的大额回购也在持续推进。面对今年以来股价震荡下行以及三季度利润增速放缓的行业现实，这家动力 电池 巨头正通过“注销式”回购等多项举措稳定市场预期。 厦门瑞庭拟捐赠15",
-     "source": "东方财富股票",
-     "zh": "全部注入教育基金！宁德时代：控股股东拟无偿捐赠3亿元股份"
-    },
-    {
-     "title": "众议院民主党领袖杰弗里斯：新一届国会将推动提高最低工资",
-     "link": "https://finance.eastmoney.com/news/1351,202612113953909157.html",
-     "pubDate": "Fri, 11 Dec 2026 23:18:40 +0800",
-     "summary": "众议院民主党领袖杰弗里斯：新一届国会将推动提高最低工资。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "众议院民主党领袖杰弗里斯：新一届国会将推动提高最低工资"
-    },
-    {
-     "title": "美国上诉法院阻止特朗普政府因参议员马克·凯利呼吁军人不服从非法命令而对其作出惩罚",
-     "link": "https://finance.eastmoney.com/news/1351,202612113953909340.html",
-     "pubDate": "Fri, 11 Dec 2026 23:18:20 +0800",
-     "summary": "美国上诉法院阻止特朗普政府因参议员马克·凯利呼吁军人不服从非法命令而对其作出惩罚。 （文章来源：新浪财经快讯）",
-     "source": "东方财富股票",
-     "zh": "美国上诉法院阻止特朗普政府因参议员马克·凯利呼吁军人不服从非法命令而对其作出惩罚"
-    },
-    {
-     "title": "BTIG sees more downside for S&P 500 as complacency returns",
-     "link": "https://seekingalpha.com/news/4681672-btig-sees-more-downside-for-sp-500-as-complacency-returns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 10:15:06 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "BTIG 认为随着自满情绪卷土重来，标准普尔 500 指数将面临更多下行空间"
-    },
-    {
-     "title": "Unisync GAAP EPS of C$0.23, revenue of C$94.3M",
-     "link": "https://seekingalpha.com/news/4681673-unisync-gaap-eps-of-c023-revenue-of-c943m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 10:11:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Unisync GAAP 每股收益为 0.23 加元，收入为 9,430 万加元"
     },
     {
      "title": "晶华微涉嫌欺诈发行，国泰海通拟联合两家中介机构先行赔付",
@@ -2391,14 +2415,6 @@
      "summary": "英伟达股价已跌破黄仁勋重获CEO职位前的低点，引发市场对AI算力融资循环是否正在出现裂缝的担忧。与此同时，标普500指数全部板块单日跌幅均超1%，创逾一年来最大范围抛售。信贷市场同步承压，表明此次波动已不限于股票投资者。 英伟达信用违约互换利差持续走阔，显示债券市场投资者的不安情绪正在加剧。 据高盛交易台数据，本轮标普500指数抛售波及所有板块，是自2025年4月以来首次出现此类全面下跌，意味着这是一年多来美国股市最大范围的系统性抛售。 市场流动性状况同样令人担忧。ETF成交量占全市场比例维持在38.5%的高位，而买卖盘口深度极为薄弱，据高盛交易台估算，当前最优报价处的流动性仅约300万美元，",
      "source": "华尔街见闻",
      "zh": "美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块"
-    },
-    {
-     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-     "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-     "pubDate": "Fri, 11 Dec 2026 14:56:54 GMT",
-     "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-     "source": "CNBC",
-     "zh": "主要中断：美国运通、麦考密克警告 401(k) 提供商持续中断"
     },
     {
      "title": "美股跌势蔓延，贝莱德却称“没有恐慌”：真正的问题是买家不出手",
@@ -2473,36 +2489,12 @@
      "zh": "参议院将在政府关门截止日期前几小时审议拨款法案"
     },
     {
-     "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-     "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 14:30:00 GMT",
-     "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-     "source": "MarketWatch",
-     "zh": "“他想打高尔夫球”：我丈夫违背了在海边退休的诺言。我要为此而战吗？"
-    },
-    {
      "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
      "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
      "pubDate": "Fri, 11 Dec 2026 14:28:19 GMT",
      "summary": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
      "source": "CNBC",
      "zh": "以色列新任总理加迪·艾森科特是谁？"
-    },
-    {
-     "title": "国家税务总局：科学精准纠治“开票经济”及违规招商引资涉税问题",
-     "link": "http://www.eeo.com.cn/2026/1211/1122561.shtml",
-     "pubDate": "Fri, 11 Dec 2026 22:27:06 +0800",
-     "summary": "12月11日，国家税务总局发布消息称，国家税务总局召开党委（扩大）会议传达学习中央经济工作会议精神。 会议强调，要全面对标会议部署的各项重点任务，紧扣税务部门职能责任，逐一研究落实举措，主动靠前积极作为，抓紧抓早加快推进。特别是要坚决扛牢税务主责主业，依法依规征税收费，巩固国家财力基础；科学精准纠治“开票经济”及违规招商引资涉税问题，助力深入整治“内卷式”竞争，更好服务全国统一大市场建设；着力...",
-     "source": "经济观察网",
-     "zh": "国家税务总局：科学精准纠治“开票经济”及违规招商引资涉税问题"
-    },
-    {
-     "title": "永贵智能：控股子公司江苏永贵签订货物买卖合同",
-     "link": "http://www.eeo.com.cn/2026/1211/1122560.shtml",
-     "pubDate": "Fri, 11 Dec 2026 22:26:52 +0800",
-     "summary": "证券日报网讯12月11日，永贵智能发布公告称，近日，中车大同电力机车有限公司与公司控股子公司江苏永贵新能源科技有限公司签订了一份货物买卖合同，合同项目为中车大同电力机车有限公司动力电池采购项目，合同标的为换电动力电池柜，合同金额合计为21,450,000.07元（含税）。 （编辑 赵思卓）",
-     "source": "经济观察网",
-     "zh": "永贵智能：控股子公司江苏永贵签订货物买卖合同"
     }
    ]
   },
@@ -2718,7 +2710,7 @@
      "pubDate": "Wed, 09 Dec 2026 12:00:00 -0500",
      "summary": "The approach, called QPA, reduces quantum errors and could advance the development of practical quantum computers.",
      "source": "MIT News",
-     "zh": "新协议“净化”量子位以保持其脆弱状态"
+     "zh": "一项新协议“净化”量子位以保持其脆弱状态"
     },
     {
      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",

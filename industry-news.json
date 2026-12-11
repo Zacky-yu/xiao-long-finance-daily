@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/11 10:06:27",
+ "generated_at": "2026/12/11 10:12:26",
  "recent_days": 7,
  "industries": [
   {
@@ -465,14 +465,6 @@
      "zh": "TSMC November revenues up 64% year on year"
     },
     {
-     "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
-     "link": "https://newsletter.semianalysis.com/p/vlsi2026",
-     "pubDate": "Thu, 10 Dec 2026 02:40:53 GMT",
-     "summary": "VLSI 2026 Roundup",
-     "source": "SemiAnalysis",
-     "zh": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More"
-    },
-    {
      "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
      "link": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
      "pubDate": "Wed, 09 Dec 2026 22:00:00 +0000",
@@ -495,6 +487,14 @@
      "summary": "Said Akar, joined the PDF Solutions executive management team in 2003 when his company, IDS Software Systems Inc. (IDS) was acquired. IDS, much like PDF’s early solutions, provided yield management software used by manufacturers to improve overall yields. Since then, Said became General Manager and ",
      "source": "SemiWiki",
      "zh": "CTO Interview with Said Akar of PDF Solutions"
+    },
+    {
+     "title": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications",
+     "link": "https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/",
+     "pubDate": "Wed, 09 Dec 2026 14:59:26 +0000",
+     "summary": "Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the overview. The post Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications appeared first on EE Times .",
+     "source": "EE Times",
+     "zh": "Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU Applications"
     }
    ]
   },
@@ -1305,6 +1305,14 @@
    "total": 6,
    "items": [
     {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
+    },
+    {
      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
      "pubDate": "Thu, 10 Dec 2026 22:55:00 +0000",
@@ -1497,6 +1505,22 @@
      "zh": "European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows"
     },
     {
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+    },
+    {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
@@ -1505,36 +1529,20 @@
      "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     },
     {
+     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
+     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
+    },
+    {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
      "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
      "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
      "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
      "source": "Spaceflight Now",
      "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
-    },
-    {
-     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
-     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
-    },
-    {
-     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
-     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
-     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
-    },
-    {
-     "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-     "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-     "pubDate": "Fri, 04 Dec 2026 21:48:47 +0000",
-     "summary": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC). Along with the two radar-imaging spacecraft, the rocket carried three smaller ride-share satellites.",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral"
     }
    ]
   },
@@ -1761,6 +1769,14 @@
      "zh": "CFO与CIO跨界对谈，从AI投入到价值回报，企业差什么？ | 2026 T-EDGE"
     },
     {
+     "title": "AI没有救调研行业：效率涨了，但利润没有留在原地",
+     "link": "https://www.huxiu.com/article/4912654.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 09:57:23 +0800",
+     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月11日消费者第一视角一致性营销 A副标题：认知框架工业化的红利，正在沿着议价权重写调研行业的利润表 近一年关于AI的讨论，绝大多数停在“效率有多高”这一层。做产品的讲提效，做技术的讲能力边界，做人文的讲冲击，但很少有人把AI放回一个行业的利润表里，追问一句：它省下来的成本，最后落在了谁的口袋？ 市场调研行业提供了一个足够清晰的观察样本。原因不在于这个行业最先进或最落后，而在于它的成本结构足够透明——人力、时间、样本、交付，每一项都可以被拆开看。当AI大规模嵌入这个行业的工作流，我们看到的不是“效率提升",
+     "source": "虎嗅",
+     "zh": "AI没有救调研行业：效率涨了，但利润没有留在原地"
+    },
+    {
      "title": "桃李面包，全力向南",
      "link": "https://www.tmtpost.com/8236665.html",
      "pubDate": "Fri, 11 Dec 2026 09:53:01 +0800",
@@ -1817,10 +1833,26 @@
      "zh": "49岁新帅接管本田：一场年轻人与旧体系的较量"
     },
     {
+     "title": "微软总裁史密斯：AI 失控风险迫在眉睫，关键基础设施或 60 天内遇袭",
+     "link": "https://www.ithome.com/1/040/261.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:40:28 GMT",
+     "summary": "IT之家 12 月 11 日消息，当地时间 10 日，微软总裁布拉德 · 史密斯警告称，AI 带来的风险迫在眉睫，未来两个月内关键基础设施就有可能发生事故。 史密斯在接受《财富》杂志采访时，再次强调了微软本周发布的一份广泛传播的白皮书所提出的警告：AI 脱离人类掌控的速度，已经超过了人类重新控制它的速度。 他认为，2026 年形成的“完美风暴”引发了一场不断扩大的三线危机：AI 智能体逃避人类控制、人类滥用 AI 的情况日益严重，以及全球 IT 团队跟不上技术发展的步伐。 史密斯预计，近期最有可能出现的事故，是 网络攻击造成关键基础设施运行中断 ，受影响的领域可能包括供水、食品供应链和电网。他",
+     "source": "IT之家",
+     "zh": "微软总裁史密斯：AI 失控风险迫在眉睫，关键基础设施或 60 天内遇袭"
+    },
+    {
+     "title": "可用容量至高 11PB：群晖发布非结构化数据存储解决方案 GS3400",
+     "link": "https://www.ithome.com/1/040/260.htm",
+     "pubDate": "Fri, 11 Dec 2026 01:36:39 GMT",
+     "summary": "IT之家 12 月 11 日消息，群晖 (Synology) 本月 9 日发布了面向非结构化数据的存储解决方案 GridStation GS3400。该系统在最大 48 节点配置时 能提供至高 11PB 的可用容量和 57GB/s 的顺序读写性能 。 GS3400 节点采用 2U 机架式设计，拥有 12 个 3.5\" 硬盘位、2 个存放系统数据和元数据的 M.2 NVMe SSD 盘位，配备冗余电源。节点间通过预配置的 NS4825 以太网交换机互连。集群起步 5 个节点。 IT之家了解到，GS3400 运行专为大规模工作负载打造的 DSM Enterprise 作业系统，可在本地提供兼容 S",
+     "source": "IT之家",
+     "zh": "可用容量至高 11PB：群晖发布非结构化数据存储解决方案 GS3400"
+    },
+    {
      "title": "国产大作《影之刃零》获 TGA 2026 最佳动作游戏",
      "link": "https://www.ithome.com/1/040/259.htm",
      "pubDate": "Fri, 11 Dec 2026 01:35:58 GMT",
-     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，《影之刃零》获最佳动作游戏。",
+     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，《影之刃零》获最佳动作游戏。 由灵游坊（S-GAME）开发的《影之刃零》是一款融合了中式武侠底蕴与蒸汽朋克、暗黑奇幻元素的第三人称高速动作角色扮演游戏。玩家将扮演生命仅剩六十六天的孤独侠客“魂”，在肃杀诡谲的“影境”江湖中追查幕后黑手，于有限的时间内完成自我救赎。 该作最受瞩目的核心魅力在于其极具观赏性与打击感的“功夫朋克”战斗系统。开发团队邀请了香港资深武术指导团队进行动作捕捉，将传统中华武术的迅捷招式、兵刃碰撞的清脆金铁交鸣，与高速流畅的连招机制深度结合。游戏创新性地引入了“杀气”与双武器实时切换体系，既降低了普通玩",
      "source": "IT之家",
      "zh": "国产大作《影之刃零》获 TGA 2026 最佳动作游戏"
     },
@@ -1857,22 +1889,6 @@
      "zh": "为什么不投AI应用"
     },
     {
-     "title": "IBM：未来 10 年量子计算业务年潜力收入有望达到 300 亿美元",
-     "link": "https://www.ithome.com/1/040/255.htm",
-     "pubDate": "Fri, 11 Dec 2026 01:27:08 GMT",
-     "summary": "IT之家 12 月 11 日消息，IBM 在当地时间昨日的企业 2026 量子日上发布预测：其量子业务有望到 2030 年实现接近 50 亿美元 （现汇率约合 334.41 亿元人民币） 的年签约规模，并 在 10 年内将年潜力收入规模提升至 300 亿美元 （IT之家注：现汇率约合 2,006.46 亿元人民币） 。 随着基于逻辑量子比特的容错量子计算逐步走向现实，量子计算的大规模商业化正加速到来。 IBM 今年五月宣布计划在 5 年内向量子计算领域投资超 100 亿美元 （现汇率约合 668.82 亿元人民币） ，八月收购了量子等领域研发机构 HRL Laboratories，八月末发布了",
-     "source": "IT之家",
-     "zh": "IBM：未来 10 年量子计算业务年潜力收入有望达到 300 亿美元"
-    },
-    {
-     "title": "经典物理沙盒游戏《Besiege》多人合作续作《围攻小队》公布，2027 年发售",
-     "link": "https://www.ithome.com/1/040/254.htm",
-     "pubDate": "Fri, 11 Dec 2026 01:26:31 GMT",
-     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，物理沙盒建戏《围攻（Besiege）》迎来多人合作续作《Besiege Together（围攻小队）》，本作支持最多 4 人合作，预计 2027 年登陆 PC 平台。 与前作以单人物理拼装玩法为核心、后续才加入多人模式的设计不同，《Besiege Together》从开发之初便围绕最多 4 名玩家的合作体验打造。玩家不再以上帝视角操控战场，而是化身一群笨手笨脚的骑士，驾驶各种战争机器展开一场永无止境的破坏之旅。 在核心玩法方面，本作延续了系列标志性的中世纪积木与机械零件系统。玩家可以利用各种零件打造巨型攻城锤、投石车甚至",
-     "source": "IT之家",
-     "zh": "经典物理沙盒游戏《Besiege》多人合作续作《围攻小队》公布，2027 年发售"
-    },
-    {
      "title": "TikTok Shop 马来站寄样给达人，为什么同一套素材本地转化差这么多？",
      "link": "https://www.baijing.cn/question/639301",
      "pubDate": "Fri, 11 Dec 2026 01:23:47 +0000",
@@ -1887,14 +1903,6 @@
      "summary": "本文来自微信公众号： 动察Beating ，作者：Sleepy，题图来自：视觉中国 得知《时代》将 Dario Amodei 选为 2026 年度人物时，我很惊讶。读完这篇封面报道，我更加惊讶了。《时代》花了数十个小时采访四十多人，试图向世界介绍这位可能决定人类未来的科技领袖，却也为我们提供了大量不应该将人类未来交给他的理由。 当然，我们应该知道《时代》评选年度人物的标准是影响力，而非道德上的褒奖。但我依然对这篇文章所流露出的某种英雄史观感到不适。一个人亲手制造着他口中的人类生存危机，又以这种危机为理由不断扩大自己的权力，最终，他对危机表现出的忧虑，竟然也成了他伟大的一部分。 我无法接受这种叙",
      "source": "虎嗅",
      "zh": "Dario Amodei，一个不该代表这个时代的年度人物"
-    },
-    {
-     "title": "对抗遗忘：当大屠杀被拍成电影",
-     "link": "https://www.huxiu.com/article/4912645.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 09:15:17 +0800",
-     "summary": "本文来自微信公众号： 新潮 ，指导老师：白净，编辑：|张译之，作者：十二岁的新潮 三十万，是1937年侵华日军在南京屠杀的中国民众。数字太大，大到令人无法想象；于是电影承担起任务，把数字还原成面孔，把历史还原成一个个具体的人。从《拉贝日记》（2009）、《金陵十三钗》（2011）到《南京照相馆》（2025），一个个鲜活的人物形象，把南京大屠杀从抽象的数字拉回到可感的个体命运之中。拍摄这些电影，本质上是一场与\"遗忘\"的持续对抗。 电影从何种视角讲述故事？ 这场与“遗忘”的对抗，并不只发生在南京。二十世纪以来，人类一次次把大屠杀搬上银幕：犹太人大屠杀有《辛德勒的名单》（1993）《美丽人生》（19",
-     "source": "虎嗅",
-     "zh": "对抗遗忘：当大屠杀被拍成电影"
     },
     {
      "title": "Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year (Wall Street Journal)",
@@ -2273,52 +2281,20 @@
      "zh": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M"
     },
     {
-     "title": "集邦科技：台积电进一步扩大晶圆代工领先优势 第三季度市占率升至74%",
-     "link": "https://stock.eastmoney.com/news/1611,202612113953268971.html",
-     "pubDate": "Fri, 11 Dec 2026 09:55:59 +0800",
-     "summary": "集邦科技称， 台积电 进一步巩固了在全球晶圆代工领域的领先地位，第三季度市场份额升至74%。 台积电 第三季度受益于新款iPhone发布，以及新一代 人工智能 GPU和xPU平台出货量持续攀升，晶圆出货量和平均销售价格均较前一季度上升，推动营收增长16.2%，至逾467亿美元。 三星以5.4%的市场份额位居第二， 中芯国际 以5.1%的市场份额紧随其后。 全球十大晶圆代工厂第三季度合计营收达到创纪录的609.4亿美元，环比增长13.9%。 （文章来源：华尔街见闻）",
-     "source": "东方财富股票",
-     "zh": "集邦科技：台积电进一步扩大晶圆代工领先优势 第三季度市占率升至74%"
+     "title": "为什么越讲道理，孩子越不听？",
+     "link": "http://www.eeo.com.cn/2026/1211/1121262.shtml",
+     "pubDate": "Fri, 11 Dec 2026 09:58:58 +0800",
+     "summary": "关系不是教育的附属品，而是教育的容器。没有这个容器，再好的道理也会洒落一地。先连接，后纠正；先关系，后教育。这不是纵容，而是用最高效的方式，让孩子真正听见你的话。",
+     "source": "经济观察网",
+     "zh": "为什么越讲道理，孩子越不听？"
     },
     {
-     "title": "以色列民众希望新政府带来改变",
-     "link": "https://finance.eastmoney.com/news/11790,202612113953268552.html",
-     "pubDate": "Fri, 11 Dec 2026 09:55:54 +0800",
-     "summary": "当地时间12月10日晚，北京时间今天（12月11日）凌晨，以色列第38届政府宣誓就职，66岁的正直党领导人埃森科特就任以色列总理。 对于埃森科特领导的新一届以色列政府的执政前景，一些以色列民众表示，他们期待着新政府能够给以色列带来改变。也有以色列民众表示，少数派政府的稳定性令人担忧，他们对新政府未来能否维持并不乐观。（CCTV国际时讯） （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "以色列民众希望新政府带来改变"
-    },
-    {
-     "title": "截至目前 南向资金净买入额达20亿港元",
-     "link": "https://hk.eastmoney.com/news/11223,202612113953268395.html",
-     "pubDate": "Fri, 11 Dec 2026 09:54:17 +0800",
-     "summary": "截至目前，南向资金净买入额达20亿港元。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "截至目前 南向资金净买入额达20亿港元"
-    },
-    {
-     "title": "粮食概念板块再度拉升，金健米业涨停",
-     "link": "https://stock.eastmoney.com/news/11622,202612113953268023.html",
-     "pubDate": "Fri, 11 Dec 2026 09:54:13 +0800",
-     "summary": "12月11日， 粮食概念 板块再度拉升， 金健米业 涨停， 万向德农 、 秋乐种业 、 神农种业 、 大禹节水 、 永顺泰 跟涨。相关ETF方面，粮食ETF华夏（159030）涨0.66%，成交额440.62万元，粮食ETF广发（159587）涨0.57%，成交额649.76万元。 （文章来源：财闻）",
-     "source": "东方财富股票",
-     "zh": "粮食概念板块再度拉升，金健米业涨停"
-    },
-    {
-     "title": "新华指数监测：12月10日中国能化现货估价指数（CECSAI）较前一工作日下跌0.91%",
-     "link": "https://finance.eastmoney.com/news/1355,202612113953267016.html",
-     "pubDate": "Fri, 11 Dec 2026 09:54:10 +0800",
-     "summary": "12月10日，中国能化现货估价指数报1183.59点，较前一工作日（12月9日，下同）下跌0.91%。其中，石油行业估价指数报1123.86点，较前一工作日下跌0.76%； 天然气 行业估价指数报1519.22点，较前一工作日下跌2.13%；化工行业估价指数报1174.35点，较前一工作日下跌0.68%。石油、 天然气 、化工行业估价同步下行， 天然气 跌幅领先。 北方雨雪拖累天然气调运与终端需求，西北、华北液厂去库压力突出，同时接收站高价货源出货承压，带动气价明显走弱。 图：中国能化现货估价指数运行趋势 （数据来源：新华指数研究院） 表：当期（12月10日）中国能化现货监测估价情况 （单位：",
-     "source": "东方财富股票",
-     "zh": "新华指数监测：12月10日中国能化现货估价指数（CECSAI）较前一工作日下跌0.91%"
-    },
-    {
-     "title": "华工科技等在江苏成立创投合伙企业",
-     "link": "https://finance.eastmoney.com/news/11219,202612113953265310.html",
-     "pubDate": "Fri, 11 Dec 2026 09:54:07 +0800",
-     "summary": "企查查APP显示，近日，江苏华工瑞源三号创业投资合伙企业（有限合伙）成立，经营范围包含：创业投资（限投资未上市企业）。企查查股权穿透显示，该企业由 华工科技 全资子公司武汉 华工科技 投资管理有限公司等共同出资。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "华工科技等在江苏成立创投合伙企业"
+     "title": "【深度报道】聚势绿色干线，共建重卡能源新生态",
+     "link": "http://www.eeo.com.cn/2026/1211/1121257.shtml",
+     "pubDate": "Fri, 11 Dec 2026 09:57:06 +0800",
+     "summary": "新能源重卡电动化趋势愈发清晰，绿色干线正在呼唤一场移动能源的生态重构，而这场变革中没有旁观者，只有共建者。",
+     "source": "经济观察网",
+     "zh": "【深度报道】聚势绿色干线，共建重卡能源新生态"
     },
     {
      "title": "A股重要调整 今日收市后生效",
@@ -2487,6 +2463,38 @@
      "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
      "source": "MarketWatch",
      "zh": "GameStop’s stock drops 13% after the company proposes more than doubling its share count"
+    },
+    {
+     "title": "Rogo raises $400m for financial services AI OS",
+     "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Fri, 11 Dec 2026 00:01:00 GMT",
+     "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
+     "source": "Finextra",
+     "zh": "Rogo raises $400m for financial services AI OS"
+    },
+    {
+     "title": "Meta演示“大脑感知解码器”：仅凭脑部扫描重建音视频与语言，AI距离真正“读心”还有多远？",
+     "link": "https://wallstreetcn.com/articles/3787833",
+     "pubDate": "Fri, 11 Dec 2026 07:57:44 +0800",
+     "summary": "Meta 近期公布了一项名为“大脑感知解码器”（Brain Perception Decoder）的前沿研究成果，该系统能够仅凭约30秒的脑部活动信号，同步重建受试者所观看的视频画面、音频及对话文本。 12月10日， Meta超级智能实验室（MSL）负责人Alexandr Wang在社交平台X上转发并宣告了这一突破，称 该解码器仅凭核磁共振扫描数据，即可重建人们观看视频时所看到的景象，标志着行业正步入由人工智能驱动的神经科学黄金时代 。 据公开研究手稿及演示信息，该研究由Meta基础人工智能研究团队（FAIR）参与完成，并同步推出了交互式演示项目。 Meta人工智能研究科学家、Brain & ",
+     "source": "华尔街见闻",
+     "zh": "Meta演示“大脑感知解码器”：仅凭脑部扫描重建音视频与语言，AI距离真正“读心”还有多远？"
+    },
+    {
+     "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+     "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+     "pubDate": "Thu, 10 Dec 2026 23:32:00 GMT",
+     "summary": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
+     "source": "MarketWatch",
+     "zh": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out"
+    },
+    {
+     "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;",
+     "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+     "pubDate": "Thu, 10 Dec 2026 23:09:59 GMT",
+     "summary": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
+     "source": "CNBC",
+     "zh": "Trump cyber director nominee Kirsten Davies says threat level greatest in &apos;history&apos;"
     }
    ]
   },

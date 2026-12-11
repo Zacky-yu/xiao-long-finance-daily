@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/11 18:09:53",
+ "generated_at": "2026/12/11 18:29:50",
  "recent_days": 7,
  "industries": [
   {
@@ -657,6 +657,14 @@
    "total": 5,
    "items": [
     {
+     "title": "Tesla Launches Driverless Cybercab Rides In Miami",
+     "link": "https://insideevs.com/news/818487/tesla-cybercab-robotaxi-miami-launch/",
+     "pubDate": "Fri, 11 Dec 2026 10:25:46 +0000",
+     "summary": "Over 200 steering-wheel-less taxis are now available in Vice City, marking the autonomous taxi service’s entry into its second state.",
+     "source": "InsideEVs",
+     "zh": "特斯拉在迈阿密推出无人驾驶出租车"
+    },
+    {
      "title": "The Most Expensive Tesla Model Y Just Got Even More Expensive",
      "link": "https://insideevs.com/news/818478/tesla-model-y-l-price-increase/",
      "pubDate": "Fri, 11 Dec 2026 09:38:05 +0000",
@@ -807,14 +815,6 @@
      "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
      "source": "TechCrunch Transport",
      "zh": "Uber推出电动汽车充电功能，让更多司机使用电动汽车"
-    },
-    {
-     "title": "Why The Back Seats In This Little EV Face The Wrong Way",
-     "link": "https://insideevs.com/news/818350/prism-central-battery-rear-facing/",
-     "pubDate": "Thu, 10 Dec 2026 12:25:07 +0000",
-     "summary": "There’s a battery where you’d expect the rear passengers’ knees to go. Turning them around also lets Prism build a lower, more aerodynamic car.",
-     "source": "InsideEVs",
-     "zh": "为什么这款小型电动汽车的后座面向错误的方向"
     },
     {
      "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
@@ -1569,6 +1569,14 @@
      "zh": "英特尔的 Etherscape 攻击将网卡变成虚拟机逃生路线"
     },
     {
+     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+     "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+     "pubDate": "Fri, 11 Dec 2026 14:49:37 +0530",
+     "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and",
+     "source": "The Hacker News",
+     "zh": "SharePoint 0 天漏洞在补丁发布前 2 个月被利用，NetScaler 遭遇固件抵抗 Bootkit"
+    },
+    {
      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
      "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
      "pubDate": "Fri, 11 Dec 2026 08:56:38 +0000",
@@ -1689,14 +1697,6 @@
      "zh": "分享不是关爱：破坏一个系统，让整个行业降温"
     },
     {
-     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-     "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-     "pubDate": "Fri, 11 Dec 2026 00:14:25 +0530",
-     "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authent",
-     "source": "The Hacker News",
-     "zh": "Fortinet 严重缺陷允许在主动利用下执行未经身份验证的代码"
-    },
-    {
      "title": "Emperador Ransomware Attack Spills From One Company to Another",
      "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
      "pubDate": "Thu, 10 Dec 2026 16:33:02 GMT",
@@ -1761,28 +1761,92 @@
    "total": 18,
    "items": [
     {
-     "title": "卖校、化债、摘牌：民办高教集团下一步咋走",
-     "link": "https://www.huxiu.com/article/4912819.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 18:07:17 +0800",
-     "summary": "本文来自微信公众号： 橡树实验室 ，作者：橡树作者 民办高教，走到分岔路口。 近期，国内头部民办教育集团之一的新高教集团（新高教）宣布，出售郑州城市职业学院相关资产，交易总价5.94亿元。随着交易落地，郑州城市职业学院的财务业绩将不再并入新高教集团的综合财务报表。 这并不是新高教首次卖校。今年7月，该集团已出售广西英华国际职业学院及附属中学等教育相关资产，交易总价约3.595亿元，同样不再并表。 不到半年，新高教靠出售教育相关资产回笼现金超过9亿元。 作者杜一兰|编辑木木|头图·视觉中国|橡树实验室 一直以来，民办教育是推动我国教育事业发展的重要力量。高峰时期，我国民办学校总数达到19.15万",
+     "title": "当Goyard溢价超过爱马仕，谁在决定奢侈品的价格？",
+     "link": "https://www.huxiu.com/article/4912831.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 18:27:54 +0800",
+     "summary": "本文来自微信公众号： LADYMAX ，作者：Drizzie，原文标题：《深度 | 当Goyard溢价超过爱马仕，谁在决定奢侈品的价格？》 中国消费者现在买奢侈品越来越像做投资 Goyard把爱马仕挤下了二手保值率榜首。 根据奢侈品交易平台Rebag发布的2026年报告，Goyard手袋的平均保值率达到121%，略高于爱马仕的120%，The Row则达到102%，Jacquemus也首次进入保值率至少达到零售价85%的独角兽类别。 小众品牌Goyard的二手保值率，意外超过了爱马仕，这个结果放在中国，恐怕会令人疑惑，因为在很多中国消费者心里，爱马仕几乎就是手袋保值的标杆。 看这类榜单，首先要",
      "source": "虎嗅",
-     "zh": "卖校、化债、摘牌：民办高教集团下一步咋走"
+     "zh": "当Goyard溢价超过爱马仕，谁在决定奢侈品的价格？"
+    },
+    {
+     "title": "从奶茶到潮玩，音乐IP进入年轻人的购物车",
+     "link": "https://www.huxiu.com/article/4912830.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 18:27:50 +0800",
+     "summary": "本文来自微信公众号： 新音乐产业观察 ，作者：益佰 一首新歌上线，过去最重要的宣传阵地可能是音乐平台、短视频和社交媒体。如今，它也可能出现在一杯奶茶的包装上、一家主题门店的打卡装置里，甚至变成可以带回家的收藏品。 2026年，爷爷不泡茶与BLACKPINK成员JISOO的新单曲《CLICK》推出联名活动，全国3000多家门店参与，部分门店升级为主题店，品牌同步推出特别款饮品和音乐主题周边。消费者购买的不只是饮品，还可以获得透卡、镜子、黑胶唱片造型挂件等商品。一次单曲宣传，由此拥有了线下消费和粉丝互动的入口。 类似的合作正在增多。K-pop艺人进入茶饮和潮玩市场，虚拟歌手初音未来与茶饮品牌推出联",
+     "source": "虎嗅",
+     "zh": "从奶茶到潮玩，音乐IP进入年轻人的购物车"
+    },
+    {
+     "title": "分享5个我觉得非常有用的思维方式",
+     "link": "https://www.huxiu.com/article/4912583.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 18:27:37 +0800",
+     "summary": "本文来自微信公众号： L先生说 ，作者：李睿秋Lachel 今天的文章，我想跟你分享5个很有用的思维方式。 它们都曾经使我获益匪浅，帮我克服了很多困难，让我能更好地投入到生活之中。也很希望这些思维方式，能对你有所帮助和启发。 1.概率思维：用概率面对结果和得失 很多人容易有一种心态：辛辛苦苦为一件事情做了很多准备，但最后结果不如人意，就会感到很沮丧：我已经付出这么多了，为什么没有得到想要的结果？ 于是，很容易耿耿于怀，甚至久久不能放下，导致对很多事情都不敢再全力投入，怕再遭到落差和打击。 也就是我之前讨论过的这种心态：因为害怕失望，从而不敢对事情有所期待。 （见：如何既享受期待，又避免失望） ",
+     "source": "虎嗅",
+     "zh": "分享5个我觉得非常有用的思维方式"
     },
     {
      "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
      "link": "https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/",
-     "pubDate": "Fri, 11 Dec 2026 10:07:15 +0000",
+     "pubDate": "Fri, 11 Dec 2026 10:27:17 +0000",
      "summary": "Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.",
      "source": "WIRED",
      "zh": "这款中国“山寨”电动汽车被欧洲禁止"
     },
     {
-     "title": "5亿户外人，3万亿大市场，户外品牌准备好了吗？",
-     "link": "https://www.huxiu.com/article/4912815.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 18:04:43 +0800",
-     "summary": "户外热度不断升高，但从&ldquo;想去&rdquo;到&ldquo;敢出发&rdquo;，普通人需要的不只是专业装备，也需要清晰的指引、可靠的陪伴，以及对路线和自身状态的充分了解。可隆所坚持的&ldquo;准备之道&rdquo;，正是把专业经验转化为普通人能感受到的支持。",
+     "title": "AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE",
+     "link": "https://www.tmtpost.com/8237373.html",
+     "pubDate": "Fri, 11 Dec 2026 18:17:05 +0800",
+     "summary": "从弱化语音、强调主动多模态交互的情绪陪伴机器人bibo，到以塔罗、解梦等场景切入的OraOrb，两支团队选择了不同的产品入口，也面临着共同的考验：如何把用户最初的新鲜感，转化为长期的陪伴关系。",
+     "source": "钛媒体",
+     "zh": "AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE"
+    },
+    {
+     "title": "HappyWan，还是来迟了",
+     "link": "https://www.huxiu.com/article/4912825.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 18:16:07 +0800",
+     "summary": "本文来自微信公众号： 壹娱观察 ，作者：壹叔团队 阿里终于放弃了视频大模型的赛马。 12月8日，阿里发布新一代视频生成模型HappyWan。 光看这个名字其实就已经相当直白：HappyHorse加上了Wan，两条并行了大半年的视频模型路线，总算在模型层面合到了一起。 HappyWan官网截图 按照官方说法，这款模型由ATH多模态生成实验室在两条路线的基础上，集中人才和算力打造。与此同时，HappyHorse也宣布迁移到新平台，这匹4月匿名登顶、风光一时的“欢乐马”，算是正式退场了。 今年8月Wan 3.0发布时，壹娱观察（ID：yiyuguancha）就在《赛马过时了，Wan 3.0还是越早和",
      "source": "虎嗅",
-     "zh": "5亿户外人，3万亿大市场，户外品牌准备好了吗？"
+     "zh": "HappyWan，还是来迟了"
+    },
+    {
+     "title": "AI把电影的开机门槛打下来了吗？",
+     "link": "https://www.huxiu.com/article/4912792.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 18:11:35 +0800",
+     "summary": "本文来自微信公众号： 骨朵 ，作者：GuDuo骨朵编辑部，原文标题：《现场观察丨AI把电影的开机门槛打下来了吗？》 电影行业最现实的时刻，叫开机。 这个词意味着剧本终于不再躺在电脑里，投资款到账，主创团队集结，演员进组，摄影机开始运转。对于电影人来说，开机是一个项目从想象走向现实的分界线。可这几年，越来越多电影项目卡在了这条线前面。剧本改了一轮又一轮，预算算了一遍又一遍，投资人迟迟没有出现，项目就只能继续等待。 AI出现之后，事情似乎有了转机。过去需要搭景、置景、调动大量人力才能完成的画面，如今可以通过生成工具实现；过去需要专业团队才能完成的制作环节，开始向小团队开放；甚至一个没有影视科班背景",
+     "source": "虎嗅",
+     "zh": "AI把电影的开机门槛打下来了吗？"
+    },
+    {
+     "title": "政策定调、消费股走强，朱云来、陆挺、李迅雷谈扩内需",
+     "link": "https://www.huxiu.com/article/4912822.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 18:09:37 +0800",
+     "summary": "本文来自微信公众号： 和讯 ，作者：李悦 12月11日，A股三大指数集体收跌，大消费板块逆势突围：白色家电、冰雪旅游等Wind热门概念轮番活跃，青岛食品、安记食品、一鸣食品等多只个股涨停，西安饮食走出“8天6板”。 政策面上，12月7日召开的政治局会议以及随后召开中央经济工作会议先后定调扩内需。政策信号密集释放，资金闻风而动，率先用真金白银为明年的内需扩张投下赞成票。 然而，把视线从火热的K线图拉回现实账本，迎面而来的却是一阵体感温差：截至今年9月末，我国住户存款余额已达到175.3万亿元，而前10个月社会消费品零售总额同比增长仅为1.0%。庞大的居民储蓄与偏弱的消费增长形成反差。 政策方向已",
+     "source": "虎嗅",
+     "zh": "政策定调、消费股走强，朱云来、陆挺、李迅雷谈扩内需"
+    },
+    {
+     "title": "腾讯游戏告别“洋枪队”",
+     "link": "https://www.tmtpost.com/8237296.html",
+     "pubDate": "Fri, 11 Dec 2026 18:03:16 +0800",
+     "summary": "走不出战术竞技的“功劳簿”。",
+     "source": "钛媒体",
+     "zh": "腾讯游戏告别“洋枪队”"
+    },
+    {
+     "title": "GLP-1竞争存在一条“暗线”",
+     "link": "https://www.tmtpost.com/8237299.html",
+     "pubDate": "Fri, 11 Dec 2026 18:03:14 +0800",
+     "summary": "当所有人都在盯着效率这条明线时，GLP-1其实还隐藏了一条竞争暗线。",
+     "source": "钛媒体",
+     "zh": "GLP-1竞争存在一条“暗线”"
+    },
+    {
+     "title": "机器人赛道，突然挤满了大模型公司",
+     "link": "https://www.tmtpost.com/8237183.html",
+     "pubDate": "Fri, 11 Dec 2026 18:03:12 +0800",
+     "summary": "DeepSeek、Kimi、阶跃星辰、MiniMax争相入局。",
+     "source": "钛媒体",
+     "zh": "机器人赛道，突然挤满了大模型公司"
     },
     {
      "title": "微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音",
@@ -1799,14 +1863,6 @@
      "summary": "A rival group is planning a new Fyre Fest next year, but its fraudster cofounder tells WIRED he can compete—under a different name.",
      "source": "WIRED",
      "zh": "Fyre Fest 使比利·麦克法兰入狱。他想把它跑回来"
-    },
-    {
-     "title": "教科书级的资源诅咒是什么样的？",
-     "link": "https://www.huxiu.com/article/4912146.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 18:00:00 +0800",
-     "summary": "两个同样贫穷的国家，一个地下埋满了矿产油气，一个连煤都不够烧，五十年后，谁能笑到最后？南美洲用惨痛现实告诉你，有矿不等于有前途。矿多地肥，牛羊满地跑，但三分之一的人依然吃不饱。资源诅咒真正的根源，不在矿石本身，而在治理与分配上。",
-     "source": "虎嗅",
-     "zh": "教科书级的资源诅咒是什么样的？"
     },
     {
      "title": "抖音：2026 年以来月均处置涉色情低俗内容 38.2 万条",
@@ -1833,14 +1889,6 @@
      "zh": "消息称英特尔计划于 \"Razor Lake\" 世代导入 Wi-Fi 8 支持，\"AX\" 变体首发"
     },
     {
-     "title": "巴菲特和索罗斯，给投资者的两剂清醒药",
-     "link": "https://www.huxiu.com/article/4912796.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 17:51:47 +0800",
-     "summary": "出品 | 妙投APP 作者 | 张博 编辑 | 丁萍 头图 | AI生图 很多人学巴菲特，学会了死扛；学索罗斯，学会了下注，却没有学到两位投资大师最重要的东西。 1930年8月，沃伦&middot;巴菲特与乔治&middot;索罗斯相隔18天出生。 一个在美国奥马哈长大，很早就对商品、利润和复利感兴趣；一个少年时在纳粹占领下的布达佩斯逃生，很早便意识到，规则并不永远可靠，稳定的秩序也可能突然崩塌。后来，他们成为投资世界的两极。巴菲特购买企业，索罗斯交易市场；巴菲特寻找可以延续的价值，索罗斯捕捉共识与现实之间的裂缝。 普通投资者所处环境虽然和他们不同，但是不妨碍从他们身上学到最重要的东西。 普通",
-     "source": "虎嗅",
-     "zh": "巴菲特和索罗斯，给投资者的两剂清醒药"
-    },
-    {
      "title": "成都警方打掉电竞陪玩圈“蝎门”团伙：靠开盒网暴敛财 200 万元，对未成年女性裸聊威胁",
      "link": "https://www.ithome.com/1/040/648.htm",
      "pubDate": "Fri, 11 Dec 2026 09:51:29 GMT",
@@ -1865,12 +1913,12 @@
      "zh": "实测Nano Banana 3：生图模型开始交“源文件”，设计师要爽翻了？"
     },
     {
-     "title": "不想变老的打工人，把山姆399元的抗炎三件套买火了",
-     "link": "https://www.tmtpost.com/8237357.html",
-     "pubDate": "Fri, 11 Dec 2026 17:48:21 +0800",
-     "summary": "硬币也有另一面。",
-     "source": "钛媒体",
-     "zh": "不想变老的打工人，把山姆399元的抗炎三件套买火了"
+     "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+     "link": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+     "pubDate": "Fri, 11 Dec 2026 09:42:28 +0000",
+     "summary": "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 21 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "《美国派》和《文森特》创作歌手唐·麦克莱恩去世，享年 81 岁"
     },
     {
      "title": "为无人驾驶低空飞行汽车铺路，中国民航局就五项行业标准公开征求意见",
@@ -1887,46 +1935,6 @@
      "summary": "微软本周二释出的例行安全更新修复了一个高危漏洞 CVE-2026-142748 aka NemesIIS。该漏洞影响基于 .NET Framework 的 Web 框架 Microsoft IIS ASP.NET——被用于构建自定义应用。作为 .NET Framework 的一部分，ASP.NET 包含在几乎所有版本的 Windows 中。攻击者可利用漏洞将恶意 Visual Basic 代码注入到 ASP.NET 生成的源代码中。该漏洞的风险评分为 9.8/10 分，安全公司 Searchlight Security 利用 OpenAI 的 Daybreak 模型发现了该漏洞。在微软释出补丁",
      "source": "Solidot",
      "zh": "一高危 Windows 漏洞正被大规模利用"
-    },
-    {
-     "title": "顺丰代收货款潜行1460天",
-     "link": "https://www.huxiu.com/article/4912805.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 17:40:00 +0800",
-     "summary": "本文来自微信公众号： 市象 ，作者：王铁梅 2022年6月，微博CEO王高飞收到一份需要货到付款的顺丰快递，到付金额一千多。寄件人的电话打不通，类似的包裹他已经拒收过一次，又来了一次。 他公开喊话顺丰，质问这种不看货就要付钱的包裹是不是骗局。第二天，顺丰迅速反馈，称已停发该客户的配送和结算，并向警方报案。 四年后，顺丰再次卷入“到付骗局”。 这次的收件人是一位85岁的独居老人。媒体调查发现，他半年内签收了107个顺丰到付快递，用4万多元养老钱买回了一堆三无保健品。 在随后对多家顺丰网点的暗访中，部分网点负责人对如何模糊寄件地址、填写虚假联系电话，表现得相当熟悉。 12月9日晚，顺丰回应：涉事人",
-     "source": "虎嗅",
-     "zh": "顺丰代收货款潜行1460天"
-    },
-    {
-     "title": "疯狂给玩家发快递的游戏，是怎么月入过亿的？",
-     "link": "https://www.huxiu.com/article/4912807.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 17:39:40 +0800",
-     "summary": "本文来自微信公众号： 游戏茶馆 ，作者：茶馆小二儿 导语 当游戏奖励从线上走到线下 在玩《奇幻果园》刚满一个月的这天，小月收到了游戏团队寄来的一份快递，里面是一整箱新鲜水果。而这已经不是小月第一次收到来自游戏世界的礼物了。在此之前，她还曾在《我的花园世界》中，收获过一束真正的鲜花。 在虚拟世界里种花、种水果，在现实生活中收获对应的奖励，这样的游戏体验正在变得越来越常见。 自去年《我的花园世界》将“玩游戏送真花”的套路发扬光大后，游戏厂商们似乎找到了新的流量密码。这款看似休闲的种花游戏，吸金能力却不容小觑，不仅一度登顶微信、抖音小游戏畅销双榜，还曾冲上国内iOS游戏畅销榜第4名。据Sensor ",
-     "source": "虎嗅",
-     "zh": "疯狂给玩家发快递的游戏，是怎么月入过亿的？"
-    },
-    {
-     "title": "吃大红果长大的AI短剧们，也想拿IP复利的大结果",
-     "link": "https://www.tmtpost.com/8237203.html",
-     "pubDate": "Fri, 11 Dec 2026 17:34:27 +0800",
-     "summary": "“做剧的目的就是做IP”",
-     "source": "钛媒体",
-     "zh": "吃大红果长大的AI短剧们，也想拿IP复利的大结果"
-    },
-    {
-     "title": "一个警告AI会毁灭人类的人，成了《时代》年度人物",
-     "link": "https://www.tmtpost.com/8237195.html",
-     "pubDate": "Fri, 11 Dec 2026 17:34:25 +0800",
-     "summary": "加冕、倒计时、秘密语言。三件事挤在72小时里，像有人把同一个人的三张面孔同时摊在了桌上。",
-     "source": "钛媒体",
-     "zh": "一个警告AI会毁灭人类的人，成了《时代》年度人物"
-    },
-    {
-     "title": "2027WAIC香港：AI产业的竞争，已经从\"生成可能\"转向\"选择方向\"",
-     "link": "https://www.tmtpost.com/8237348.html",
-     "pubDate": "Fri, 11 Dec 2026 17:28:30 +0800",
-     "summary": "12月10日，2027 WAIC HONG KONG全球启新盛会在香港科学园开幕。",
-     "source": "钛媒体",
-     "zh": "2027WAIC香港：AI产业的竞争，已经从\"生成可能\"转向\"选择方向\""
     },
     {
      "title": "TSMC&apos;s expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area (Cheng Ting-Fang/Nikkei Asia)",
@@ -1991,14 +1999,6 @@
      "summary": "我们做印度站家居收纳，团队8人，刚起量阶段，月投放预算约3万美元。最近一条印地语短视频素材在北方邦转化率2.1%，换成英语素材直接掉到0.6%，但平台审核又提示部分本地节日元素涉及宗教敏感需下架。已经试过找本地配音和重剪节日场景，卡在不确定哪些内容元素能过审、哪些会触发外资电商合规限制。想直接问：在印度做素材本地化，判断元素能不能用的标准到底卡在哪几条？",
      "source": "白鲸出海",
      "zh": "印度站素材本地化踩坑，外资电商合规限制下内容该怎么做？"
-    },
-    {
-     "title": "Coupang 韩国站主图直接搬国内素材，点击率差一截，本地化素材到底该改到什么程度？",
-     "link": "https://www.baijing.cn/question/639356",
-     "pubDate": "Fri, 11 Dec 2026 07:44:44 +0000",
-     "summary": "做小家电配件，去年底入驻 Coupang 韩国站，现在起量阶段，团队 7 人，月投放预算大概 3 万人民币。主图和详情页基本是把国内天猫那套素材翻译成韩文直接上，跑了一个月发现点击率只有 1.1%，同类目头部韩国卖家能到 3% 左右。试过换主图背景色、加韩文促销角标，CTR 只涨到 1.3%，详情页跳出率还是 70% 以上。卡在不知道问题出在模特、场景还是文案语气上，也判断不了是素材本身不行还是类目竞争太挤。想直接问：韩国消费者对家电配件类素材，最敏感的是哪几个元素，改素材的优先级怎么排？",
-     "source": "白鲸出海",
-     "zh": "Coupang 韩国站主图直接搬国内素材，点击率差一截，本地化素材到底该改到什么程度？"
     }
    ]
   },
@@ -2257,6 +2257,22 @@
    "total": 13,
    "items": [
     {
+     "title": "美股大跌却没人买债，美银：硬着陆风险仍被低估，抱团防御股或补跌",
+     "link": "https://wallstreetcn.com/articles/3787901",
+     "pubDate": "Fri, 11 Dec 2026 18:21:23 +0800",
+     "summary": "美股抛售压力加大，债券市场却迟迟没有出现明显的避险买盘，市场对经济硬着陆的担忧与实际资金配置之间出现背离。 美银证券首席投资策略师Michael Hartnett及其团队在12月10日发布的最新一期《Flow Show》周报中指出， 当前美股已进入下行趋势，但投资者尚未充分计入硬着陆风险，股票仓位也远未完成调整。与此同时，资金正集中涌入少数大盘防御性股票，形成拥挤交易。一旦投资者开始从股票转向债券，这些抱团股可能面临补跌压力。 美银建议继续维持防御性配置，做多美元、押注收益率曲线平坦化，同时降低对近期表现强势的大盘防御股的敞口。团队认为，当前市场虽然情绪转弱，但距离历史底部所需的仓位出清、盈利",
+     "source": "华尔街见闻",
+     "zh": "美股大跌却没人买债，美银：硬着陆风险仍被低估，抱团防御股或补跌"
+    },
+    {
+     "title": "Stellantis scraps plant sale after Canada, Ontario offer support",
+     "link": "https://seekingalpha.com/news/4681533-stellantis-scraps-plant-sale-after-canada-ontario-offer-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 05:13:48 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "加拿大、安大略省提供支持后，Stellantis 取消工厂出售"
+    },
+    {
      "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
      "link": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
      "pubDate": "Fri, 11 Dec 2026 10:02:00 GMT",
@@ -2287,6 +2303,14 @@
      "summary": "文娱内容合理占用算力具备产业层面的合理性，内容业务的商业价值应当得到认可。但如果大量算力持续投入感官娱乐供给，受众长期依赖算法接收信息、依靠AI替代思考，损失的就不只是稀缺计算资源，更是独立思辨的能力。算力应当向着底层创新持续投入，人应当持续掌握思考的主动权，在技术演进的过程之中维持思维自觉。",
      "source": "经济观察网",
      "zh": "娱乐未至死，思考不能先退场 | 数智之道"
+    },
+    {
+     "title": "费差锁死、利差缩水 健康险公司如何突围",
+     "link": "http://www.eeo.com.cn/2026/1211/1122310.shtml",
+     "pubDate": "Fri, 11 Dec 2026 17:52:00 +0800",
+     "summary": "健康险公司加码保障型险种业务，已是刻不容缓。究其原因，“报行合一”锁住了费差收益（保险公司实际经营费用与产品定价时预估费用之间的差额），近期股市债市波动加大导致利差收益（保险公司实际投资收益率与保单预定利率之间的差额）明显受损，使得健康险公司只能通过保障型险种的死差收益（保险业务因实际死亡人数与预定死亡人数出现差异，所产生的损益）实现业务可持续发展。",
+     "source": "经济观察网",
+     "zh": "费差锁死、利差缩水 健康险公司如何突围"
     },
     {
      "title": "大摩相信AI的“最差情景”已不会发生！但“抄底时间尚早”",
@@ -2369,14 +2393,6 @@
      "zh": "FT Vest 道琼斯互联网和目标收入 ETF 宣布股息 0.1371 美元"
     },
     {
-     "title": "FT Cboe Vest S&P 500® Dividend Aristocrats Target Income ETF® declares $0.3705 dividend",
-     "link": "https://seekingalpha.com/news/4681529-ft-cboe-vest-sp-500-dividend-aristocrats-target-income-etf-declares-03705-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 04:02:26 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "FT Cboe Vest S&P 500® Dividend Aristocrats Target Income ETF® 宣布派息 0.3705 美元"
-    },
-    {
      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
      "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
      "pubDate": "Fri, 11 Dec 2026 09:00:01 GMT",
@@ -2425,28 +2441,12 @@
      "zh": "油价重挫！内塔尼亚胡下台、美国会施压，伊朗战事降级预期重燃"
     },
     {
-     "title": "12.01%的表决份额：东方基金百亿债基涨费搁浅",
-     "link": "http://www.eeo.com.cn/2026/1211/1122184.shtml",
-     "pubDate": "Fri, 11 Dec 2026 16:43:00 +0800",
-     "summary": "在公募基金行业持续降费的背景下，东方基金为何选择在此时上调一只百亿债基的管理费率？从东方基金提前征询意见到持有人大会未能有效召开，机构投资者在此次费率调整中扮演了怎样的角色？后续东方基金是否会再度召集基金份额持有人大会？",
-     "source": "经济观察网",
-     "zh": "12.01%的表决份额：东方基金百亿债基涨费搁浅"
-    },
-    {
      "title": "高盛谈“算力债务危机”：Nscale若只是“英伟达AI央行”关闭的第一个牺牲品，AI产业链将“再跌8-10%”",
      "link": "https://wallstreetcn.com/articles/3787860",
      "pubDate": "Fri, 11 Dec 2026 16:38:34 +0800",
      "summary": "高盛最新警告， 英伟达主导的AI基础设施融资模式正出现结构性裂缝。 Nscale暂停在西弗吉尼亚州为Anthropic建设的数据中心，并放弃16.5亿美元的Anyscale收购案，表面上是一起孤立的资金事件，但在高盛看来，这可能是整个“英伟达AI央行”开始失速的第一个可观测信号。若这一判断成立，AI板块估值倍数还将面临 8%至10%的进一步压缩 。 据追风交易台，高盛新加坡FICC及股票部门分析师Peter Sheren指出， Nscale事件的核心不在于项目停工本身，而在于英伟达的信用担保迟迟未到位。 他将此定性为“供应商支持的项目融资循环陷入停滞的首个可观测案例”。就在同一周，英伟达自身的",
      "source": "华尔街见闻",
      "zh": "高盛谈“算力债务危机”：Nscale若只是“英伟达AI央行”关闭的第一个牺牲品，AI产业链将“再跌8-10%”"
-    },
-    {
-     "title": "创业板V型反弹跌幅收窄至不足1%，Deepseek概念逆势大涨，算力硬件下跌，恒科指午后转涨，MINIMAX暴涨22%",
-     "link": "https://wallstreetcn.com/articles/3787864",
-     "pubDate": "Fri, 11 Dec 2026 16:17:33 +0800",
-     "summary": "今天，A股和H股的AI硬件、芯片半导体等科技股调整，午后跌幅有所收窄，此前亚太股市大跌，日经225指数跌超3%，韩国KOSPI指数跌5%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 12月11日，A股全天低开回升，三大指数集体收跌，早盘跌幅较深，午后震荡回升，创业板指尾盘一度翻红，万得微盘股指数涨超1%。光模块、光通信、存储芯片、电路板等算力硬件股局部陷入调整。贵金属、基本金属大跌，跟随隔夜国际黄金、白银的跌势。餐饮旅游、旅游出行、线下消费等大消费板块活跃。Deepseek概念股盘中异动拉升。 多股尾盘集",
-     "source": "华尔街见闻",
-     "zh": "创业板V型反弹跌幅收窄至不足1%，Deepseek概念逆势大涨，算力硬件下跌，恒科指午后转涨，MINIMAX暴涨22%"
     },
     {
      "title": "Can Netanyahu make a comeback?",
@@ -2481,20 +2481,20 @@
      "zh": "中国瞄准欧洲最后的造船据点"
     },
     {
-     "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-     "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-     "pubDate": "Fri, 11 Dec 2026 00:56:16 GMT",
-     "summary": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
-     "source": "CNBC",
-     "zh": "Costco首席执行官表示，技术中断期间的恐慌性抢购提振了销量，其中包括价值1,300美元的按摩椅"
+     "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+     "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 00:16:00 GMT",
+     "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+     "source": "MarketWatch",
+     "zh": "GameStop 提议将其股票数量增加一倍以上，股价下跌 13%"
     },
     {
-     "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-     "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-     "pubDate": "Fri, 11 Dec 2026 00:22:24 GMT",
-     "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
-     "source": "CNBC",
-     "zh": "听证会前，白宫与丽莎·库克律师就证据共享问题发生冲突"
+     "title": "Rogo raises $400m for financial services AI OS",
+     "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "pubDate": "Fri, 11 Dec 2026 00:01:00 GMT",
+     "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
+     "source": "Finextra",
+     "zh": "我要求为金融服务 AI OS 筹集 4 亿美元"
     }
    ]
   },

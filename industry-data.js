@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 02:21:43",
+ "generated_at": "2026/12/12 02:24:48",
  "recent_days": 7,
  "industries": [
   {
@@ -15,7 +15,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 17:00:02 +0000",
      "summary": "Health & Bioscience",
      "source": "Google Research",
-     "zh": "10年：从里程碑式的论文到百万次AI眼部筛查"
+     "zh": "10年：从一篇里程碑式的论文到百万次AI眼部筛查"
     },
     {
      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -58,6 +58,22 @@ window.INDUSTRY_DATA = {
      "zh": "缓解电网拥堵"
     },
     {
+     "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+     "link": "https://www.qbitai.com/2026/12/516661.html",
+     "pubDate": "Fri, 11 Dec 2026 14:12:47 +0000",
+     "summary": "两款语音模型，一并放送",
+     "source": "量子位",
+     "zh": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的"
+    },
+    {
+     "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+     "link": "https://www.qbitai.com/2026/12/516571.html",
+     "pubDate": "Fri, 11 Dec 2026 13:53:48 +0000",
+     "summary": "SenseNova Realita",
+     "source": "量子位",
+     "zh": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜"
+    },
+    {
      "title": "万元级国产AI眼镜王炸！雷鸟iO+用上芯片光刻工艺、自研4B大模型，联合腾讯阿里字节搞定生态",
      "link": "https://zhidx.com/p/619693.html",
      "pubDate": "Fri, 11 Dec 2026 21:00:09 +0800",
@@ -80,6 +96,14 @@ window.INDUSTRY_DATA = {
      "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Acti",
      "source": "MarkTechPost",
      "zh": "Zyphra 发布 ZAYA1.5-8B-Diffusion：具有 1.3B 活动参数和高达 2.1 倍解码速度的自推测 MoE Diffusion LLM"
+    },
+    {
+     "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+     "link": "https://www.qbitai.com/2026/12/516558.html",
+     "pubDate": "Fri, 11 Dec 2026 10:59:39 +0000",
+     "summary": "“部分前沿研究能力超出预期”",
+     "source": "量子位",
+     "zh": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放"
     },
     {
      "title": "深耕生态 中兴通讯全智算场景适配RISC-V",
@@ -106,6 +130,22 @@ window.INDUSTRY_DATA = {
      "zh": "前字节工程师创业，做出“唇语”打字机，2300元一套"
     },
     {
+     "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+     "link": "https://www.qbitai.com/2026/12/516554.html",
+     "pubDate": "Fri, 11 Dec 2026 08:36:54 +0000",
+     "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+     "source": "量子位",
+     "zh": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点"
+    },
+    {
+     "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+     "link": "https://www.qbitai.com/2026/12/516549.html",
+     "pubDate": "Fri, 11 Dec 2026 08:31:46 +0000",
+     "summary": "攻坚整机推理、端云协同与内生安全三道关",
+     "source": "量子位",
+     "zh": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地"
+    },
+    {
      "title": "OpenAI悄悄在中国成立子公司，设在上海",
      "link": "https://zhidx.com/p/619606.html",
      "pubDate": "Fri, 11 Dec 2026 15:56:41 +0800",
@@ -128,6 +168,14 @@ window.INDUSTRY_DATA = {
      "summary": "智东西 作者 | 李水青 编辑 | 心缘 智东西12月11日消息，今日，北京AI编程厂商 硅心科技（aiXcoder） 开源4B决策模型 aiXdecision-4B。 ▲项目GitHub页面截图 在覆盖20类 软件工程决策任务 的SWE Decision Bench上，该模型以92.50%的准确率拿下 10款参评模型第一 ，超过闭源模型 Jev 1.14和GPT-6 Luna Decisions 。其背后，是基于近 200个 开源软件工程项目构建的专项训练数据，以及监督微调（SFT）与决策分布蒸馏相结合的训练方法。 同时，软件工程专项强化并没有牺牲 通用能力 ，在包含两万多道跨领域公开题的第",
      "source": "智东西",
      "zh": "超越GPT-6 Luna！北大系创企开源4B决策模型"
+    },
+    {
+     "title": "刚刚，OpenAI被曝解散了数学团队",
+     "link": "https://www.qbitai.com/2026/12/516523.html",
+     "pubDate": "Fri, 11 Dec 2026 05:29:48 +0000",
+     "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+     "source": "量子位",
+     "zh": "刚刚，OpenAI被曝解散了数学团队"
     },
     {
      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
@@ -175,7 +223,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 00:00:00 -0500",
      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplin",
      "source": "arXiv cs.AI",
-     "zh": "人工智能成为主流：规模化时代和生成式人工智能的兴起"
+     "zh": "人工智能成为主流：扩展时代和生成式人工智能的兴起"
     },
     {
      "title": "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real",
@@ -200,54 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "兼顾专项决策能力与轻量化部署的新选择。",
      "source": "机器之心",
      "zh": "aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型"
-    },
-    {
-     "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
-     "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
-     "pubDate": "Fri, 11 Dec 2026 03:32:19 +0000",
-     "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared fi",
-     "source": "MarkTechPost",
-     "zh": "Sakana AI AutoSim 将物理数据转化为可执行的仿真代码"
-    },
-    {
-     "title": "Nvidia’s stock gives back its Huang bump entirely",
-     "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-     "pubDate": "Fri, 11 Dec 2026 00:55:42 +0000",
-     "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-     "source": "TechCrunch AI",
-     "zh": "英伟达的股价完全回吐了黄涨的涨幅"
-    },
-    {
-     "title": "不采真机数据，VLM直接上真机，零样本成功率56%！南洋理工开源",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=3&sn=a8507be6a0466ea5e7d0ceb3a981a767",
-     "pubDate": "Fri, 11 Dec 2026 08:11:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "不采真机数据，VLM直接上真机，零样本成功率56%！南洋理工开源"
-    },
-    {
-     "title": "OpenAI震撼出手：AI攻破一半杨振宁世纪悬念，诺奖得主亲自盖章!",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=2&sn=5d4d2473aa3135968accb9987c81b754",
-     "pubDate": "Fri, 11 Dec 2026 08:11:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "OpenAI震撼出手：AI攻破一半杨振宁世纪悬念，诺奖得主亲自盖章!"
-    },
-    {
-     "title": "刚刚，Anthropic内部模型Model 7曝光！28年AI或干完人类10万年任务",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748306&idx=1&sn=1fe6a100ec3700d9833d87e2dc15654b",
-     "pubDate": "Fri, 11 Dec 2026 08:11:00 +0800",
-     "summary": "",
-     "source": "新智元",
-     "zh": "刚刚，Anthropic内部模型Model 7曝光！28年AI或干完人类10万年任务"
-    },
-    {
-     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-     "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-     "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-     "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-     "source": "OpenAI",
-     "zh": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug"
     }
    ]
   },
@@ -863,7 +863,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 11:30:00 -0600",
      "summary": "An accelerated shift toward electric vehicles amid the spike in oil prices in the Iran war means China likely saw peak oil demand last year, according to the think tank of the biggest Chinese and Asian refiner by capacity, Sinopec. “Last year, we still thought China's oil consumption would peak in 2",
      "source": "OilPrice",
-     "zh": "顶级炼油商中石化表示，中国石油需求高峰已经过去"
+     "zh": "顶级炼油商中石化表示，中国石油需求高峰已过"
     },
     {
      "title": "Residential solar is down in the US, but a rebound could be coming",
@@ -919,7 +919,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 14:59:28 +0000",
      "summary": "The European Parliament still has the opportunity to ensure that international airlines pay for their pollution, when it votes early next year. The EU government’s vote to delay the scope extension of the EU’s Emissions Trading System (ETS) to long-haul flights will let millions of tonnes of CO2 off",
      "source": "CleanTechnica",
-     "zh": "政府在航空公司游说后延长长途飞行税豁免"
+     "zh": "在航空公司游说后，各国政府延长长途飞行税豁免"
     },
     {
      "title": "US Army Testing More Driverless EVs Than Ever Before",
@@ -983,7 +983,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 12:30:00 +0000",
      "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that Washington, Oregon, Nevada and Florida each recorded their lowest November irradiance in 20 years. The post Atmospheric rivers, Super El Niño bring 20-year irradiance lows to four US states appeared first on pv magazine Gl",
      "source": "pv magazine",
-     "zh": "大气河流、超级厄尔尼诺现象给美国四个州带来20年来的辐照度低点"
+     "zh": "大气河流和超级厄尔尼诺现象给美国四个州带来20年来的辐照度低点"
     },
     {
      "title": "Australia ROUND-UP: NSW tender results, Frontier’s financing close and Vertis invests AU$400m in distributed energy",
@@ -991,7 +991,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 12:29:13 +0000",
      "summary": "News round-up of the Australian solar market with tender results from NSW awarding 1.8GW solar PV, Frontier Energy's financial close on Waroona solar-plus-storage project and Vertis Energy distributed energy partnership.",
      "source": "PV Tech",
-     "zh": "澳大利亚综述：新南威尔士州招标结果、Frontier 融资完成、Vertis 投资 4 亿澳元发展分布式能源"
+     "zh": "澳大利亚综述：新南威尔士州招标结果、Frontier 融资结束、Vertis 投资 4 亿澳元发展分布式能源"
     },
     {
      "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
@@ -1111,7 +1111,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 16:51:15 +0000",
      "summary": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links with kinase enzymes and pointing to potential therapeutic targets. The post Parkins",
      "source": "GEN",
-     "zh": "帕金森病相关蛋白质变化与早期认知能力下降和潜在药物靶点有关"
+     "zh": "帕金森病相关蛋白质变化与早期认知能力下降和潜在药物靶点相关"
     },
     {
      "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
@@ -1127,7 +1127,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 16:23:08 +0000",
      "summary": "Flemming Konradsen intends to keep a steady hand on the tiller of the Novo Nordisk Foundation when he moves into the corner office as CEO at the start of next year. “We ...",
      "source": "Endpoints News",
-     "zh": "诺和诺德基金会即将上任的首席执行官谈其心脏代谢重点和超越实验室"
+     "zh": "诺和诺德基金会即将上任的首席执行官谈其心脏代谢重点并超越实验室"
     },
     {
      "title": "FDA delays Corcept's review; AstraZeneca details Phase 3 miss in breast cancer",
@@ -1279,7 +1279,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 11:58:00 -0500",
      "summary": "Voyager&rsquo;s &ldquo;VY7523,&rdquo; a tau-directed antibody,&nbsp;didn&rsquo;t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that&rsquo;s just entered human testing.",
      "source": "BioPharma Dive",
-     "zh": "由于结果令人失望，Voyager 搁置了针对 tau 蛋白的阿尔茨海默病药物"
+     "zh": "由于结果令人失望，Voyager 搁置了针对 tau 蛋白的阿尔茨海默氏症药物"
     },
     {
      "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
@@ -1471,7 +1471,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 03:02:41 +0000",
      "summary": "NASA selected Rocket Lab and Impulse Space to build spacecraft for its Geospace Dynamics Constellation (GDC). The post NASA Picks Rocket Lab, Impulse Space for Space Weather Mission appeared first on Payload .",
      "source": "Payload",
-     "zh": "NASA 选择脉冲空间火箭实验室执行太空天气任务"
+     "zh": "美国宇航局选择脉冲空间火箭实验室执行太空天气任务"
     },
     {
      "title": "SpaceX launches classified payload for the National Reconnaissance Office",
@@ -1821,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics? – Galileo Unbound",
      "link": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
      "pubDate": "Fri, 11 Dec 2026 17:36:09 +0000",
-     "summary": "Article URL: https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/ Comments URL: https://news.ycombinator.com/item?id=50856305 Points: 12 # Comments: 2",
+     "summary": "Article URL: https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/ Comments URL: https://news.ycombinator.com/item?id=50856305 Points: 18 # Comments: 5",
      "source": "Hacker News",
      "zh": "秘密平方：为什么二次形式统治物理学？ – 伽利略无界"
     },
@@ -1837,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
      "link": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
      "pubDate": "Fri, 11 Dec 2026 17:16:55 +0000",
-     "summary": "Article URL: https://zeteo.uk/p/revealed-how-uk-police-use-phone Comments URL: https://news.ycombinator.com/item?id=50856029 Points: 28 # Comments: 2",
+     "summary": "Article URL: https://zeteo.uk/p/revealed-how-uk-police-use-phone Comments URL: https://news.ycombinator.com/item?id=50856029 Points: 90 # Comments: 27",
      "source": "Hacker News",
      "zh": "揭秘：英国警方正在使用电话提取技术来对付活动人士"
     },
@@ -1853,7 +1853,7 @@ window.INDUSTRY_DATA = {
      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
      "link": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
      "pubDate": "Fri, 11 Dec 2026 17:03:34 +0000",
-     "summary": "Article URL: https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to Comments URL: https://news.ycombinator.com/item?id=50855832 Points: 36 # Comments: 24",
+     "summary": "Article URL: https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to Comments URL: https://news.ycombinator.com/item?id=50855832 Points: 41 # Comments: 34",
      "source": "Hacker News",
      "zh": "我向我的代理询问了 Kubernetes 集群。它让我成为了Buubernetes"
     },
@@ -1869,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
      "link": "https://twitter.com/jcenters/status/2131159012800626885",
      "pubDate": "Fri, 11 Dec 2026 16:36:22 +0000",
-     "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 144 # Comments: 97",
+     "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 165 # Comments: 124",
      "source": "Hacker News",
      "zh": "克劳德怀疑我正在从 Kindle 图书（我拥有的）中删除 DRM 并自行关闭"
     },
@@ -1933,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
      "link": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
      "pubDate": "Fri, 11 Dec 2026 15:58:02 +0000",
-     "summary": "Article URL: https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/ Comments URL: https://news.ycombinator.com/item?id=50854844 Points: 112 # Comments: 36",
+     "summary": "Article URL: https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/ Comments URL: https://news.ycombinator.com/item?id=50854844 Points: 131 # Comments: 45",
      "source": "Hacker News",
      "zh": "France24 证明伊朗正在利用星链瞄准美军"
     },
@@ -1941,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
      "link": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
      "pubDate": "Fri, 11 Dec 2026 15:56:55 +0000",
-     "summary": "Article URL: https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/ Comments URL: https://news.ycombinator.com/item?id=50854826 Points: 24 # Comments: 2",
+     "summary": "Article URL: https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/ Comments URL: https://news.ycombinator.com/item?id=50854826 Points: 26 # Comments: 2",
      "source": "Hacker News",
      "zh": "芝加哥大学和西北大学在二维材料表面构建分子量子位"
     },
@@ -2258,6 +2258,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Johnson Outdoors details Minn Kota brand integration while emphasizing inventory normalization in fiscal 2027",
+     "link": "https://seekingalpha.com/news/4681789-johnson-outdoors-details-minn-kota-brand-integration-while-emphasizing-inventory?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 13:20:04 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Johnson Outdoors 详细介绍了 Minn Kota 品牌整合，同时强调 2027 财年库存正常化"
+    },
+    {
+     "title": "CDC confirms 17 measles-linked deaths this year in line with state figures",
+     "link": "https://seekingalpha.com/news/4681786-cdc-confirmed-measles-deaths-hit-17-this-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 13:19:39 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "CDC 确认今年有 17 例与麻疹相关的死亡，与州数据一致"
+    },
+    {
+     "title": "Korea Fund Inc declares $16.96 dividend",
+     "link": "https://seekingalpha.com/news/4681788-korea-fund-inc-declares-16_96-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 13:19:17 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "韩国基金公司宣布股息 16.96 美元"
+    },
+    {
      "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
      "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
      "pubDate": "Fri, 11 Dec 2026 18:15:00 GMT",
@@ -2322,12 +2346,28 @@ window.INDUSTRY_DATA = {
      "zh": "参议院投票后国会更接近避免政府关闭"
     },
     {
+     "title": "商务部：优化利用外资结构 稳步扩大服务业开放",
+     "link": "http://www.eeo.com.cn/2026/1212/1122620.shtml",
+     "pubDate": "Sat, 12 Dec 2026 01:52:10 +0800",
+     "summary": "12月11日，商务部党组书记、部长王文涛主持召开党组会议，传达学习中央经济工作会议精神，研究部署贯彻落实工作。 会议认为，习近平总书记的重要讲话高屋建瓴、内涵丰富、谋远谋实，具有很强的政治性、思想性、指导性，系统总结2026年经济工作，深入分析当前经济形势，全面部署2027年经济工作，为做好商务工作指明了方向、提供了根本遵循。要深刻领悟“两个确立”的决定性意义，不断增强做到“两个维护”的自觉性和坚定性...",
+     "source": "经济观察网",
+     "zh": "商务部：优化利用外资结构 稳步扩大服务业开放"
+    },
+    {
+     "title": "Anthropic承销行下周将发布研报 华尔街看涨情绪面临考验",
+     "link": "https://finance.eastmoney.com/news/1354,202612123953935688.html",
+     "pubDate": "Sat, 12 Dec 2026 01:49:43 +0800",
+     "summary": "Anthropic PBC首次公开募股(IPO)承销 银行 的分析师将于下周一发布投资建议，考验此前推动该公司创纪录上市的投资者热情。该股此前曾短暂受到AI股抛售潮波及。牵头这家Claude Code平台开发商1195亿美元IPO的 高盛 集团和 摩根士丹利 等 银行 预计将结束上市后的静默期，并发布有关该公司的研究报告，可能延续其他分析师此前纷纷给出的看涨建议。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "Anthropic承销行下周将发布研报 华尔街看涨情绪面临考验"
+    },
+    {
      "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
      "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
      "pubDate": "Fri, 11 Dec 2026 17:49:00 GMT",
      "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
      "source": "MarketWatch",
-     "zh": "随着市场下跌，税收损失是否值得？现在正是这种税收策略发挥作用的时候。"
+     "zh": "随着市场下跌，税收损失值得吗？现在正是这种税收策略发挥作用的时候。"
     },
     {
      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
@@ -2344,6 +2384,14 @@ window.INDUSTRY_DATA = {
      "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
      "source": "MarketWatch",
      "zh": "罗斯的这种“巨型后门”策略让高收入者在 2027 年将 75,000 美元存入 401(k) 计划中"
+    },
+    {
+     "title": "证监会重拳出击 对杨龚轶凡、中昊芯英、尤建义立案",
+     "link": "https://stock.eastmoney.com/news/11215,202612123953921721.html",
+     "pubDate": "Sat, 12 Dec 2026 01:47:53 +0800",
+     "summary": "一家传统 汽车零部件 企业，就因“所谓”的 人工智能 芯片企业入主，一度创下15连板的纪录，跻身2025年A股十大牛股前列。如今，一年多过去，公司主业未发生重大变化，业绩却已由盈转亏，上市公司及现任、原实际控制人和收购方更相继被证监会立案调查。 12月11日， 天普股份 （605255）公告称，公司实际控制人、董事长杨龚轶凡，控股股东一致行动人中昊芯英，以及原实际控制人尤建义收到证监会下发的《立案告知书》。 因涉嫌信息披露违法违规，证监会决定对上述三方立案 。 此前，今年1月9日， 天普股份 已因股票交易异常波动公告涉嫌重大遗漏等被证监会立案调查。 早在去年公司易主方案披露之初，上海证券报便持",
+     "source": "东方财富股票",
+     "zh": "证监会重拳出击 对杨龚轶凡、中昊芯英、尤建义立案"
     },
     {
      "title": "Lisa Cook lawyer questions DOJ&apos;s role in Trump committee&apos;s hearing",
@@ -2370,28 +2418,28 @@ window.INDUSTRY_DATA = {
      "zh": "由于通胀和人工智能融资担忧，美国股市本周有望下跌"
     },
     {
-     "title": "Midday Need to Know: Anthropic’s Brown donates shares to Trump Accounts, Bill Gates warns of cyberattacks, & more",
-     "link": "https://seekingalpha.com/news/4681782-midday-need-to-know-anthropics-brown-donates-shares-to-trump-accounts-bill-gates-warns-of-cyberattacks-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 12:34:24 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "中午需要知道：Anthropic 的布朗向特朗普账户捐赠股票、比尔·盖茨警告网络攻击等等"
+     "title": "避免政府停摆的法案在美国参议院扫清关键障碍",
+     "link": "https://finance.eastmoney.com/news/1959,202612123953933447.html",
+     "pubDate": "Sat, 12 Dec 2026 01:32:43 +0800",
+     "summary": "美国参议院举行关键的程序性投票，允许全体表决临时拨款草案，若获得通过，有望允许美国政府有充足资金运作至2027年3月19日。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "避免政府停摆的法案在美国参议院扫清关键障碍"
     },
     {
-     "title": "First Trust Nasdaq Artificial Intelligence and Robotics ETF declares $0.0219 dividend",
-     "link": "https://seekingalpha.com/news/4681783-first-trust-nasdaq-artificial-intelligence-and-robotics-etf-declares-0_0219-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 12:32:56 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "First Trust 纳斯达克人工智能和机器人 ETF 宣布派息 0.0219 美元"
+     "title": "普京提议新年停火",
+     "link": "https://finance.eastmoney.com/news/11790,202612123953933396.html",
+     "pubDate": "Sat, 12 Dec 2026 01:30:39 +0800",
+     "summary": "据俄罗斯克里姆林宫方面证实，当地时间12月11日，俄罗斯总统普京与美国总统特朗普通电话。通话由俄方发起，持续了大约45分钟。普京“提议在俄乌冲突前线实施新年停火”，时间为今年12月31日至明年1月2日，以及1月6日至1月8日。克宫方面称，此次通话“具有建设性且真诚”，两国领导人讨论了俄方与美国总统特使威特科夫的接触，以及军方和特勤部门的沟通情况。普京重申，俄罗斯已准备好在莫斯科与欧洲代表会面。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "普京提议新年停火"
     },
     {
-     "title": "First Trust Latin America AlphaDEX Fund ETF declares $0.1843 dividend",
-     "link": "https://seekingalpha.com/news/4681781-first-trust-latin-america-alphadex-fund-etf-declares-0_1843-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 12:32:08 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "First Trust Latin America AlphaDEX 基金 ETF 宣布股息 0.1843 美元"
+     "title": "畅通科技产融循环 夯实产业发展根基",
+     "link": "https://finance.eastmoney.com/news/11215,202612123953934011.html",
+     "pubDate": "Sat, 12 Dec 2026 01:27:00 +0800",
+     "summary": "■贾丽 12月9日至10日召开的中央经济工作会议提出，要因地制宜发展新质生产力，加快建设现代化产业体系。推动科技创新和产业创新深度融合， 畅通科技、产业、金融循环 。强化原始创新和关键核心技术攻关。完善适应科技创新规律的金融服务模式。深入推进“ 人工智能 +”行动。 科技创新、资本赋能和产业创新相辅相成、相互成就，促进三者良性循环是资本市场高质量发展的必由之路。 推动科技创新和产业创新融合发展，需要 更好发挥资本市场枢纽功能 。在深入实施创新驱动发展战略、加快构建现代化产业体系的引领下，我国科技创新正在从点状突破向系统集成加快推进，技术突破向市场应用加快转化，诸多领域都涌现出一批新兴科技企业。",
+     "source": "东方财富股票",
+     "zh": "畅通科技产融循环 夯实产业发展根基"
     },
     {
      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
@@ -2410,12 +2458,20 @@ window.INDUSTRY_DATA = {
      "zh": "美股大幅抛售后反弹"
     },
     {
+     "title": "纳斯达克中国金龙指数涨幅扩大",
+     "link": "https://finance.eastmoney.com/news/1439,202612123953932254.html",
+     "pubDate": "Sat, 12 Dec 2026 01:18:20 +0800",
+     "summary": "纳斯达克 中国金龙指数涨幅扩大，现涨3.5%，最新报5536.78点。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "纳斯达克中国金龙指数涨幅扩大"
+    },
+    {
      "title": "In the rough: small vendors burned by collapse of LIV golf league",
      "link": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
      "pubDate": "Fri, 11 Dec 2026 17:10:32 GMT",
      "summary": "Saudi-backed venture has set aside just $30mn for unsecured creditors while paying millions to advisers",
      "source": "Financial Times",
-     "zh": "处境艰难：小商贩因 LIV 高尔夫联盟崩溃而遭受损失"
+     "zh": "困境：小商贩因 LIV 高尔夫联盟崩溃而遭受损失"
     },
     {
      "title": "“芯片美元”撑起强势美元，也埋下新软肋：一旦AI股票回调，资金流向或逆转",
@@ -2434,68 +2490,12 @@ window.INDUSTRY_DATA = {
      "zh": "戴尔大跌8%！英伟达调整AI硬件供应模式，Nscale数据中心停建影响订单"
     },
     {
-     "title": "Chicago Fed President Goolsbee worries that inflation is &apos;getting worse&apos;",
-     "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-     "pubDate": "Fri, 11 Dec 2026 16:23:44 GMT",
-     "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-     "source": "CNBC",
-     "zh": "芝加哥联储主席古尔斯比担心通胀“变得更糟”"
-    },
-    {
-     "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
-     "pubDate": "Fri, 11 Dec 2026 11:18:00 -0500",
-     "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
-     "source": "SEC",
-     "zh": "SEC 任命 Steven D. Laughton 连任 PCAOB 委员"
-    },
-    {
-     "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-     "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-     "pubDate": "Fri, 11 Dec 2026 16:00:00 GMT",
-     "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-     "source": "Federal Reserve",
-     "zh": "美联储对 BancFirst 前雇员、夏威夷银行前雇员和 Frost 银行前雇员采取执法行动"
-    },
-    {
-     "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
-     "link": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 11 Dec 2026 15:56:00 GMT",
-     "summary": "Buy now, pay later provider Affirm has received regulatory approval for an industrial bank charter.",
-     "source": "Finextra",
-     "zh": "BNPL 提供商 Affirm 获得 FDIC 批准设立银行"
-    },
-    {
-     "title": "Dude, where’s my Santa rally?",
-     "link": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
-     "pubDate": "Fri, 11 Dec 2026 15:52:09 GMT",
-     "summary": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed",
-     "source": "Financial Times",
-     "zh": "老兄，我的圣诞老人集会在哪里？"
-    },
-    {
-     "title": "Visa picks France for new European data centre",
-     "link": "https://www.finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre?utm_medium=rssfinextra&utm_source=finextrafeed",
-     "pubDate": "Fri, 11 Dec 2026 15:29:00 GMT",
-     "summary": "Visa says it will establish a European data centre in the Greater Paris area by the summer of 2028 in a move designed to boost the resilience and security of payments across the region.",
-     "source": "Finextra",
-     "zh": "Visa 选择法国作为新的欧洲数据中心"
-    },
-    {
-     "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
-     "link": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
-     "pubDate": "Fri, 11 Dec 2026 10:20:46 -0500",
-     "summary": "The Securities and Exchange Commission’s&nbsp;Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its&nbsp;2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
-     "source": "SEC",
-     "zh": "SEC 发布有关融资动态的员工报告"
-    },
-    {
-     "title": "晶华微涉嫌欺诈发行，国泰海通拟联合两家中介机构先行赔付",
-     "link": "https://wallstreetcn.com/articles/3787927",
-     "pubDate": "Fri, 11 Dec 2026 22:58:16 +0800",
-     "summary": "12月11日，晶华微（688130.SH）收到浙江证监局下发的《行政处罚事先告知书》，因涉嫌欺诈发行及信息披露违法违规，面临重大违法强制退市风险。 成立于2005年的晶华微主要从事高性能模拟及数模混合集成电路的研发与销售，于2022年7月29日登陆科创板，IPO募集资金总额达10.48亿元。 监管调查发现，早在上市之前，晶华微便已涉嫌通过虚构业务虚增营业收入及利润。 2022年一季度，晶华微通过与正大科技、品信智能、天晟电子、群芯微4家公司开展虚假业务，虚增营业收入1271.99万元、利润总额1102.82万元，分别占当期营业收入、利润总额的23.65%、41.94%。 上述财务数据被纳入晶华",
-     "source": "华尔街见闻",
-     "zh": "晶华微涉嫌欺诈发行，国泰海通拟联合两家中介机构先行赔付"
+     "title": "美股三大指数集体走高 纳指涨超1% 费城半导体指数涨超4% 国际油价重挫",
+     "link": "https://finance.eastmoney.com/news/1345,202612113953878725.html",
+     "pubDate": "Sat, 12 Dec 2026 00:33:37 +0800",
+     "summary": "美东时间周五，美股三大指数集体走高，截至发稿，道琼斯指数涨0.33%，标普500指数涨0.82%， 纳斯达克 综合 指数涨1.31%。 芯片股走强， 截至发稿， 费城 半导体 指数涨4.46%。个股方面， 博通 涨8.01%， 美光科技 涨7.44%， 阿斯麦 涨5.08%，Cerebras涨4.90%， 应用材料 涨4.66%， 高通 涨3.21%， 闪迪 涨0.75%。 航空板块大涨，截至发稿， 阿拉斯加航空 涨11.69%，联合大陆航空涨10.30%， 美国航空 涨9.56%，南美航空集团涨9.41%，Ryanair涨8.28%， 达美航空 涨8.05%，美国 西南航空 涨7.71%， ",
+     "source": "东方财富资讯",
+     "zh": "美股三大指数集体走高 纳指涨超1% 费城半导体指数涨超4% 国际油价重挫"
     }
    ]
   },
@@ -2535,7 +2535,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 16:00:00 +0000",
      "summary": "New research reveals how treatments that block male hormones fight prostate cancer.",
      "source": "Live Science",
-     "zh": "一项新研究表明雄性激素如何保护前列腺——它可能有助于改善癌症治疗"
+     "zh": "一项新研究揭示了雄性激素如何保护前列腺——它可能有助于改善癌症治疗"
     },
     {
      "title": "This gene makes roller pigeons do backflips",
@@ -2543,7 +2543,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 16:00:00 +0000",
      "summary": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
      "source": "Science News",
-     "zh": "这个基因让滚轴鸽子能够后空翻"
+     "zh": "这个基因使滚轴鸽子能够后空翻"
     },
     {
      "title": "An AI ‘smellorator’ serves up made-to-order scents",

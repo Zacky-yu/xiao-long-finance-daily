@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/11 11:31:58",
+ "generated_at": "2026/12/11 11:51:53",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+     "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+     "pubDate": "Fri, 11 Dec 2026 03:32:19 +0000",
+     "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared fi",
+     "source": "MarkTechPost",
+     "zh": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code"
+    },
     {
      "title": "Nvidia’s stock gives back its Huang bump entirely",
      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
@@ -239,14 +247,6 @@
      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
      "source": "量子位",
      "zh": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声"
-    },
-    {
-     "title": "网易LobsterAI，加入DeepSeek阵营了！",
-     "link": "https://zhidx.com/p/619108.html",
-     "pubDate": "Thu, 10 Dec 2026 13:56:40 +0800",
-     "summary": "AI应用风向标（公众号：ZhidxcomAI） 作者｜毕伟豪 编辑｜漠影 智东西12月10日报道，刚刚，网易旗下AI办公智能体LobsterAI正式官宣发布3.0版本， 将核心引擎从OpenClaw切换为DeepSeek Harness （以下简称DSH），这也是 国内首款基于DSH打造的AI办公产品 。 相比升级前，LobsterAI 3.0的 运行速度提升了64%、任务交付率提升10.7%、任务Token消耗降低21.8% 。 与此同时， LobsterAI移动端APP也正式发布 ，iOS和Android端均已全量上线，用户可以通过手机向电脑端远程派发任务。 有意思的是，早在11月24日，",
-     "source": "智东西",
-     "zh": "网易LobsterAI，加入DeepSeek阵营了！"
     }
    ]
   },
@@ -1321,14 +1321,6 @@
      "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
-     "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-     "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-     "pubDate": "Thu, 10 Dec 2026 22:55:00 +0000",
-     "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible con",
-     "source": "NASA",
-     "zh": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers"
-    },
-    {
      "title": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
      "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer",
      "pubDate": "Thu, 10 Dec 2026 22:34:43 +0000",
@@ -1377,22 +1369,6 @@
      "zh": "Is Canon’s mirrorless video camera a stellar choice for astrophotography?"
     },
     {
-     "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-     "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-     "pubDate": "Thu, 10 Dec 2026 16:30:00 +0000",
-     "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective",
-     "source": "NASA",
-     "zh": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure"
-    },
-    {
-     "title": "Replica Spacesuit at Embassy of Italy",
-     "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-     "pubDate": "Thu, 10 Dec 2026 16:12:40 +0000",
-     "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event,",
-     "source": "NASA",
-     "zh": "Replica Spacesuit at Embassy of Italy"
-    },
-    {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
      "pubDate": "Thu, 10 Dec 2026 15:36:06 +0000",
@@ -1409,36 +1385,12 @@
      "zh": "A new test for Space Force acquisition"
     },
     {
-     "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-     "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-     "pubDate": "Thu, 10 Dec 2026 14:40:16 +0000",
-     "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a ",
-     "source": "NASA",
-     "zh": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies"
-    },
-    {
      "title": "What Dueling NDAA Bills Mean for Space",
      "link": "https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/",
      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
      "summary": "The House and Senate each released text of the FY27 NDAA—providing an outlook on the future of the Space Force's big programs. The post What Dueling NDAA Bills Mean for Space appeared first on Payload .",
      "source": "Payload",
      "zh": "What Dueling NDAA Bills Mean for Space"
-    },
-    {
-     "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-     "pubDate": "Thu, 10 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 10 – Toward the Galactic Center Roman"
-    },
-    {
-     "title": "A Wet Turnaround for the Four Corners",
-     "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-     "pubDate": "Thu, 10 Dec 2026 05:01:00 +0000",
-     "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-     "source": "NASA",
-     "zh": "A Wet Turnaround for the Four Corners"
     },
     {
      "title": "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission",
@@ -1543,6 +1495,46 @@
      "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
+    },
+    {
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+    },
+    {
+     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
+     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
+    },
+    {
+     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
+     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
+    },
+    {
+     "title": "Ship 43 static fires as Booster 24 heads to Port",
+     "link": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "pubDate": "Fri, 04 Dec 2026 21:08:03 +0000",
+     "summary": "Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16… The post Ship 43 static fires as Booster 24 heads to Port appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Ship 43 static fires as Booster 24 heads to Port"
     }
    ]
   },
@@ -1761,6 +1753,70 @@
    "total": 18,
    "items": [
     {
+     "title": "潘通（Pantone）：一家卖色卡的公司，如何成为全球色彩标准制定者？",
+     "link": "https://www.huxiu.com/article/4912689.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 11:41:51 +0800",
+     "summary": "本文来自微信公众号： 时光笔记簿 ，作者：Hanni，原文标题：《品牌故事｜潘通（Pantone）：一家卖色卡的公司，如何成为全球色彩标准制定者？》 每年12月都会发布下一年的流行色。刚刚揭晓的2027水漾蓝，轻盈有活力，很有流动感，看着就想去度假。 2026年“云上舞白”、2025年“摩卡慕斯”，也极具诗意。仿佛在用色彩替我们回答：“新的一年，该用怎样的心情去面对？” 这家预测年度流行颜色的公司就是Pantone（潘通，中文公司名称叫彩通）。很多人了解它是因为这本色卡。 我刚刚成为品牌经理那一年，广告公司把设计稿和色卡一起快递给我。厚厚的一本，各种色彩让人心旷神怡，顺便也“选择困难”。 不过",
+     "source": "虎嗅",
+     "zh": "潘通（Pantone）：一家卖色卡的公司，如何成为全球色彩标准制定者？"
+    },
+    {
+     "title": "Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards (Reuters)",
+     "link": "https://www.techmeme.com/261210/p56#a261210p56",
+     "pubDate": "Thu, 10 Dec 2026 22:40:00 -0500",
+     "summary": "Reuters : Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards &nbsp; &mdash;&nbsp; India has dropped a proposal requiring WhatsApp and other messaging apps to stop working when a phone's SIM card is rem",
+     "source": "Techmeme",
+     "zh": "Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards (Reuters)"
+    },
+    {
+     "title": "日本乐天开店保证金交了，本地化素材却卡在审核，问题出在哪？",
+     "link": "https://www.baijing.cn/question/639306",
+     "pubDate": "Fri, 11 Dec 2026 03:38:09 +0000",
+     "summary": "刚交了乐天开店保证金，店铺下来两周，主图素材被打回三次，说“表现不充分”。我们做小家电，团队6人，起量阶段，月投放预算约30万日元，素材是拿国内爆款图直接翻译日文，商品页跳出率78%，加购率不到1.2%。试过找日本本地摄影师重拍主图、把说明文案改成敬语体，审核过了但转化没起来。现在卡在不知道该按日本用户习惯重做整套素材，还是先小批量测几版再放量。想问问做过日本乐天的人，本地化素材的接受度差异主要体现在哪些细节上，判断标准是什么？",
+     "source": "白鲸出海",
+     "zh": "日本乐天开店保证金交了，本地化素材却卡在审核，问题出在哪？"
+    },
+    {
+     "title": "投身于AI基建的青年Founder们，正试图解决AI“算不动”和“不敢算”难题",
+     "link": "https://www.tmtpost.com/8236819.html",
+     "pubDate": "Fri, 11 Dec 2026 11:35:00 +0800",
+     "summary": "这是他们交出第一张答卷的真正内容：做的不是模型，而是让模型被用起来的那层底座。",
+     "source": "钛媒体",
+     "zh": "投身于AI基建的青年Founder们，正试图解决AI“算不动”和“不敢算”难题"
+    },
+    {
+     "title": "AI能替人写作业，但不能取代他们思考的能力丨2026 T-EDGE",
+     "link": "https://www.tmtpost.com/8236707.html",
+     "pubDate": "Fri, 11 Dec 2026 11:34:08 +0800",
+     "summary": "AI到底改变了教育的什么？",
+     "source": "钛媒体",
+     "zh": "AI能替人写作业，但不能取代他们思考的能力丨2026 T-EDGE"
+    },
+    {
+     "title": "英伟达：财报没雷，治理才是大问题？",
+     "link": "https://www.huxiu.com/article/4912687.html?f=rss",
+     "pubDate": "Fri, 11 Dec 2026 11:33:13 +0800",
+     "summary": "本文来自微信公众号： 海豚研究 ，作者：海豚君 美东时间12月9日傍晚（北京时间12月10日凌晨），英伟达（NVDA.US）提交了2027财年第三季度10-Q。当天是12b-25规则规定的五天宽限期最后一天，距离法定期限已晚五天。这也是英伟达自2006年以来首次延迟提交季报。 10-Q的财务数据与11月17日发布的业绩稿一致，没有重述。 新增信息主要有三项： ①管理层认定披露控制（上市公司为确保对外披露的信息真实、完整、及时，建立的一套内部信息收集、核查、上报和审批机制）无效，并确认两项重大缺陷； ②公司首次确认SEC、司法部、商务部及多个州正在调查，并披露2025年12月已收到大陪审团传票；",
+     "source": "虎嗅",
+     "zh": "英伟达：财报没雷，治理才是大问题？"
+    },
+    {
+     "title": "XBOX 晒 DOOMBOX 主机：“毁灭博士”主题 XBOX Series X",
+     "link": "https://www.ithome.com/1/040/354.htm",
+     "pubDate": "Fri, 11 Dec 2026 03:30:05 GMT",
+     "summary": "IT之家 12 月 11 日消息，为庆祝电影《复仇者联盟 5：毁灭之日》即将上映，Microsoft（微软）XBOX 官方当地时间昨日公布了以角色“毁灭博士”为主题的 XBOX Series X 主机 DOOMBOX 。 DOOMBOX 身披毁灭博士标志性的雕琢盔甲，搭配腰带和银色徽章，银色面具镶嵌着绿色双眼。而在面具之下，特别款手柄控制器采用玻璃彩绘主题设计，动作按键也从 ABXY 调整为 DOOM。 IT之家了解到， DOOMBOX 仅有一台 ，不会销售，而是将通过抽奖活动赠出。 ▲ DOOMBOX 而对于普通玩家，XBOX 合作伙伴 Nacon 推出了 Revolution Pro X ",
+     "source": "IT之家",
+     "zh": "XBOX 晒 DOOMBOX 主机：“毁灭博士”主题 XBOX Series X"
+    },
+    {
+     "title": "时隔 18 年首款新作，动视《小龙斯派罗：天外国度》明年 4 月 2 日发售",
+     "link": "https://www.ithome.com/1/040/347.htm",
+     "pubDate": "Fri, 11 Dec 2026 03:27:05 GMT",
+     "summary": "IT之家 12 月 11 日消息，动视公布了《小龙斯派罗：天外国度》的实机演示，并确认游戏将于 2027 年 4 月 2 日发售。 作为《小龙斯派罗》系列第九款正传作品，本作也是该系列 时隔 18 年推出的首款全新原创游戏 ，由曾开发 2018 年《小龙斯派罗：重燃三部曲》的 Toys for Bob 负责制作。 IT之家获悉，游戏将登陆 XBOX Series X/S、PlayStation 5、任天堂 Switch 2 和 PC，并在发售首日加入 XBOX Game Pass。 《小龙斯派罗：天外国度》的故事发生在充满魅力的埃梅斯特里亚国度，玩家可以按照自己的节奏探索这片广阔而绚丽的世界。",
+     "source": "IT之家",
+     "zh": "时隔 18 年首款新作，动视《小龙斯派罗：天外国度》明年 4 月 2 日发售"
+    },
+    {
      "title": "P=NP，世上最难的数学题，还能在AI手下坚持多久？",
      "link": "https://www.huxiu.com/article/4911788.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 11:25:00 +0800",
@@ -1777,20 +1833,36 @@
      "zh": "骂不还口，打不还手？我们如何捍卫最基本的师道尊严"
     },
     {
+     "title": "《赛博朋克 2077》衍生动画《Night City Stories》公布：八个独立篇章，2027 年登陆 Netflix",
+     "link": "https://www.ithome.com/1/040/346.htm",
+     "pubDate": "Fri, 11 Dec 2026 03:23:42 GMT",
+     "summary": "IT之家 12 月 11 日消息，在今天（12 月 11 日）召开的 2026 年度 TGA 游戏颁奖典礼上，CD PROJEKT RED 公布了《赛博朋克 2077》衍生动画《赛博朋克：Night City Stories》预告，将于 2027 年登陆 Netflix。 在夜之城，每具身躯都背负着一段故事。 从希望与梦想，到亲密与毁灭 —— 八个独立篇章 ，以各具特色的叙事视角与视觉风格，带你重新窥探这座梦想之城的百态人生。 据介绍，本作由极具创意与远见的导演、来自世界各地的动画工作室，以及雨果奖获奖编剧 Bartosz Sztybor 联袂打造。每一集都将呈现独树一帜的视觉风格，带领观众以",
+     "source": "IT之家",
+     "zh": "《赛博朋克 2077》衍生动画《Night City Stories》公布：八个独立篇章，2027 年登陆 Netflix"
+    },
+    {
+     "title": "卡普空《生化危机》全新动画《Resident Evil Fragments》亮相 TGA 2026，明年上线",
+     "link": "https://www.ithome.com/1/040/345.htm",
+     "pubDate": "Fri, 11 Dec 2026 03:23:20 GMT",
+     "summary": "IT之家 12 月 11 日消息，卡普空在今天的 TGA 2026 中正式公布《生化危机（Resident Evil）》全新动画作品《Resident Evil Fragments》。这是一部围绕《生化危机》系列世界观打造的动画选集，共收录 9 篇独立故事，每篇均采用不同的动画表现形式，讲述系列过去与现在发生的各种事件及角色故事，预计于 2027 年推出。 从首支预告片来看，本作采用了多种动画制作技术，既有接近系列 CG 动画电影《生化危机：恶化》（Degeneration）的 3D 动画，也包含采用定格动画技术制作的片段。此外，预告中还能看到《生化危机 4》中的萨拉扎，以及《生化危机：村庄》",
+     "source": "IT之家",
+     "zh": "卡普空《生化危机》全新动画《Resident Evil Fragments》亮相 TGA 2026，明年上线"
+    },
+    {
+     "title": "《黎明行者之血》斩获 TGA 2026 最佳角色扮演游戏",
+     "link": "https://www.ithome.com/1/040/344.htm",
+     "pubDate": "Fri, 11 Dec 2026 03:21:04 GMT",
+     "summary": "IT之家 12 月 11 日消息，今天（12 月 11 日）召开的 2026 年度 TGA 游戏颁奖典礼上，波兰工作室 Rebel Wolves 开发的黑暗奇幻动作 RPG《黎明行者之血》击败多部强劲对手， 斩获最佳角色扮演游戏奖项。 《黎明行者之血》由万代南梦宫发行，登陆 PC、PS5 和 Xbox Series X|S 平台。游戏是一款以剧情和叙事为核心的单人开放世界作品，故事设定在充满瘟疫与诅咒的黑暗奇幻世界。玩家将扮演主角，在昼夜交替之间做出抉择，不同选择会影响剧情走向。 此次获奖之前，游戏已在年终评选中收获不少认可。IGN 近日将其评为年度最佳 RPG，游戏还入围了金摇杆奖年度终极游",
+     "source": "IT之家",
+     "zh": "《黎明行者之血》斩获 TGA 2026 最佳角色扮演游戏"
+    },
+    {
      "title": "高德地图“分屏导航”功能官宣支持华为鸿蒙折叠屏手机：左看车道、右看前路",
      "link": "https://www.ithome.com/1/040/343.htm",
      "pubDate": "Fri, 11 Dec 2026 03:15:48 GMT",
      "summary": "IT之家 12 月 11 日消息，高德地图官方今日宣布， 鸿蒙折叠屏，也能用高德分屏导航了 。 展开手机，横过来，两边的导航信息可以一起看： 左边看车道 ：快到高速出口，该提前走哪条道？看左边的车道级指引 右边看路况 ：出了匝道往哪儿走，前面哪段路在堵？右边的地图同步显示 据IT之家此前报道，12 月 7 日， 高德地图“分屏导航”功能率先官宣适配 iPhone Duo ，官方当时称针对鸿蒙和安卓的折叠屏适配也即将上线。",
      "source": "IT之家",
      "zh": "高德地图“分屏导航”功能官宣支持华为鸿蒙折叠屏手机：左看车道、右看前路"
-    },
-    {
-     "title": "《指环王》新游戏官宣，玩家将扮演精灵王子莱戈拉斯",
-     "link": "https://www.ithome.com/1/040/342.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:12:35 GMT",
-     "summary": "IT之家 12 月 11 日消息，今天（12 月 11 日）召开的 2026 年度 TGA 游戏颁奖典礼上， 《指环王》系列新作《指环王：莱戈拉斯》（The Lord of the Rings Legolas）放出新预告片。 该游戏由 Crystal Dynamics 负责开发，官方尚未公布游戏的发售日期。从发布的预告片来看，宣传语强调玩家将“谱写他的传奇”，主角即精灵王子莱戈拉斯。 据此前报道，这是一款第三人称动作游戏，开发工作得到阿布扎比投资办公室（ADIO）的支持，投资规模约为 1 亿美元 （IT之家注：现汇率约合 6.69 亿元人民币） 。参与项目的还包括 Embracer、Reven",
-     "source": "IT之家",
-     "zh": "《指环王》新游戏官宣，玩家将扮演精灵王子莱戈拉斯"
     },
     {
      "title": "机器人玩命变得静悄悄",
@@ -1801,22 +1873,6 @@
      "zh": "机器人玩命变得静悄悄"
     },
     {
-     "title": "《喋血复仇 2》官宣明年 5 月 27 日发售，实机画面首度公开",
-     "link": "https://www.ithome.com/1/040/340.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:09:58 GMT",
-     "summary": "IT之家 12 月 11 日消息，曾打造 2021 年《求生之路》精神续作《喋血复仇》及 2015 年《进化》的龟岩工作室，在今天（11 日）上午的 2026 年 TGA 颁奖典礼上正式公布新作《喋血复仇 2》。官方发布的首支预告片初步展示了游戏内容，并确认新作将于 2027 年 5 月 27 日发售 。 预告片首次公开了游戏的实机画面，展示了全新的可自定义角色、游戏场景以及回归的敌人，片中还出现了疑似冲刺等角色技能。 本周早些时候，在龟岩工作室按计划公布《喋血复仇 2》前，游戏的 Steam 封闭测试页面便提前曝光，泄露了少量游戏信息和主视觉图。 此前的《喋血复仇》首发登陆 Steam、PS",
-     "source": "IT之家",
-     "zh": "《喋血复仇 2》官宣明年 5 月 27 日发售，实机画面首度公开"
-    },
-    {
-     "title": "0.02ms 灰阶响应时间 QD-OLED 将至：泰坦军团公开 6 款显示器新品",
-     "link": "https://www.ithome.com/1/040/339.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:09:40 GMT",
-     "summary": "IT之家 12 月 11 日消息，泰坦军团 (Titan Army) 今日正式公开了其在上月中国区电竞沙龙上发布的 6 款显示器新品。 QD-OLED 在 QD-OLED 方面，泰坦军团带来了 G2785T ULTRA 和 U2585L-GFX。两者均采用 Penta Tandem + RGB V-Strip 方案；获得 VESA DisplayHDR True Black 600 认证； 灰阶 (GtG) 响应时间低至 0.02ms ，持平 LG Display 旗舰面板。 G2785T ULTRA 为 26.5\" 规格，支持 QHD 400Hz / FHD 520Hz / HD 750Hz",
-     "source": "IT之家",
-     "zh": "0.02ms 灰阶响应时间 QD-OLED 将至：泰坦军团公开 6 款显示器新品"
-    },
-    {
      "title": "韩国独立站红人种草素材，为什么本土博主那套在我们站上转化差一半？",
      "link": "https://www.baijing.cn/question/639305",
      "pubDate": "Fri, 11 Dec 2026 03:06:47 +0000",
@@ -1825,44 +1881,12 @@
      "zh": "韩国独立站红人种草素材，为什么本土博主那套在我们站上转化差一半？"
     },
     {
-     "title": "《红色沙漠》获 TGA 2026“最佳社区支援”奖，《GTA6》获得“最佳叙事”奖",
-     "link": "https://www.ithome.com/1/040/338.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:05:18 GMT",
-     "summary": "IT之家 12 月 11 日消息，在目前正在进行的 TGA 2026 中，《红色沙漠》获得“最佳社区支援”奖；《GTA6》获得“最佳叙事”奖。 《红色沙漠》（ Crimson Desert ） “ 最佳社区支援 ” 奖 由韩国开发商 Pearl Abyss 打造的开放世界动作冒险游戏《红色沙漠》，凭借发售前后对玩家社区反馈的敏捷响应与扎实的内容维护，荣膺“最佳社区支援”奖。游戏以广袤残酷的帕卫尔大陆为舞台，玩家将扮演雇佣兵团长克里夫，在纷争不断的乱世中集结伙伴、揭开危机真相。 在游戏上线后，开发团队展现出极高的透明度和倾听诚意，围绕操作手感微调、战斗镜头优化、主机版帧率稳定性以及菜单交互便利性",
-     "source": "IT之家",
-     "zh": "《红色沙漠》获 TGA 2026“最佳社区支援”奖，《GTA6》获得“最佳叙事”奖"
-    },
-    {
      "title": "沦为“坑老”帮凶，顺丰太让人失望了",
      "link": "https://www.huxiu.com/article/4912677.html?f=rss",
      "pubDate": "Fri, 11 Dec 2026 11:03:37 +0800",
      "summary": "本文来自微信公众号： 冰川思享号 ，作者：职场黄皮书 如果顺丰想把这门生意平平安安地做下去，就应该强化网点管理，不能让网点钻了空子。 《潇湘晨报》最近报道了一起离奇精巧的诈骗案。 李先生数月前发现，独居广东梅州的85岁父亲工资卡里面只剩下3.33元，家中则多出许多如羊奶粉、三七粉等保健品或食品，有的“连生产许可都没有”。核查账单后发现，账户内大额取款记录多为1000元、2000元不等。 原来，从2025年9月至2026年3月，李先生的父亲累计收取107个顺丰货到付款快递，通过货到付款的方式，买了4万多元的保健品。 据李先生介绍，商家多是通过电话推销模式，接触独居老人，全程不告知公司真实信息。交",
      "source": "虎嗅",
      "zh": "沦为“坑老”帮凶，顺丰太让人失望了"
-    },
-    {
-     "title": "网易《燕云十六声》拿下 TGA 2026 最佳手游",
-     "link": "https://www.ithome.com/1/040/337.htm",
-     "pubDate": "Fri, 11 Dec 2026 03:01:31 GMT",
-     "summary": "IT之家 12 月 11 日消息，2026 年度 TGA 游戏大奖颁奖典礼于今日举行， 网易《燕云十六声》拿下 TGA 2026 最佳手游 。 IT之家附提名名单如下： 《明日方舟：终末地》 《怪物猎人：旅人》 《异环》 《宝可梦冠军》 《燕云十六声》 延伸阅读 公开资料显示，《燕云十六声》英文名为 Where Winds Meet，由 Everstone 工作室开发、网易发行，是一款以 10 世纪古代中国为背景的武侠开放世界动作角色扮演游戏。该作于 2024 年 12 月 27 日开启 PC 端公测，2025 年 1 月 9 日移动端不删档上线，并与 PC 端数据互通，此后还陆续登陆 PS5",
-     "source": "IT之家",
-     "zh": "网易《燕云十六声》拿下 TGA 2026 最佳手游"
-    },
-    {
-     "title": "好莱坞最新航站楼，建设速度创纪录",
-     "link": "https://www.huxiu.com/article/4912673.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 10:53:39 +0800",
-     "summary": "本文来自微信公众号： CITY来不 ，作者：准备登机的 好莱坞伯班克机场（Hollywood Burbank Airport）于今年10月启用了全新的航站楼，项目耗资13亿美元。这次扩建为这座建于20世纪30年代的机场增加了不少设施，同时也保留了原有建筑中一些颇具特色的元素。 乘客依然要走出航站楼，在南加州的天空下通过室外登机梯上下飞机，而不是使用封闭式廊桥。这种登机方式在当地更受欢迎。不过，行李提取区已经移到了室内。新航站楼的可用空间比原来增加了50%以上，登机口数量却没有变化，仍然是14个。机场依旧保持着小巧、紧凑的规模。 设计团队表示，新航站楼保留了旧机场广受喜爱的独特氛围，同时也解决了",
-     "source": "虎嗅",
-     "zh": "好莱坞最新航站楼，建设速度创纪录"
-    },
-    {
-     "title": "英伟达和黄仁勋的风雨沉浮30年",
-     "link": "https://www.huxiu.com/article/4912349.html?f=rss",
-     "pubDate": "Fri, 11 Dec 2026 10:52:55 +0800",
-     "summary": "从一间濒临破产的企业，到力压苹果的超级巨头。黄仁勋，英伟达传奇CEO，在最风光时被扫地出门，却在11天后临危受命，带领重挫的英伟达股票大涨30%。 从亚洲少年到硅谷巨头，一个华人如何在美国科技圈留下自己的传说？",
-     "source": "虎嗅",
-     "zh": "英伟达和黄仁勋的风雨沉浮30年"
     },
     {
      "title": "Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup (Naureen S Malik/Bloomberg)",
@@ -1900,7 +1924,7 @@
      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
      "pubDate": "Fri, 11 Dec 2026 02:39:54 +0000",
-     "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 33 # Comments: 7",
+     "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 55 # Comments: 11",
      "source": "Hacker News",
      "zh": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models"
     },
@@ -1929,28 +1953,12 @@
      "zh": "红果赢下了短剧入口，但赢不下视频时代"
     },
     {
-     "title": "马斯克跟马斯克谈崩了",
-     "link": "https://www.tmtpost.com/8236147.html",
-     "pubDate": "Fri, 11 Dec 2026 10:04:53 +0800",
-     "summary": "有心无力，各自安好也是成全",
-     "source": "钛媒体",
-     "zh": "马斯克跟马斯克谈崩了"
-    },
-    {
      "title": "An Anthropic AI tried to hide its thinking in a made-up language",
      "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
      "pubDate": "Fri, 11 Dec 2026 01:58:35 +0000",
-     "summary": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 20 # Comments: 23",
+     "summary": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 27 # Comments: 26",
      "source": "Hacker News",
      "zh": "An Anthropic AI tried to hide its thinking in a made-up language"
-    },
-    {
-     "title": "CFO与CIO跨界对谈，从AI投入到价值回报，企业差什么？ | 2026 T-EDGE",
-     "link": "https://www.tmtpost.com/8234442.html",
-     "pubDate": "Fri, 11 Dec 2026 09:57:38 +0800",
-     "summary": "智能大迁移——企业价值重构，CFO与CIO结合研发、制造和服务场景的实践，讨论了AI回报如何衡量、试点如何复制，以及组织如何随之调整。",
-     "source": "钛媒体",
-     "zh": "CFO与CIO跨界对谈，从AI投入到价值回报，企业差什么？ | 2026 T-EDGE"
     },
     {
      "title": "德国站 Cookie 同意率只有四成，本地化素材该怎么改才不踩 GDPR 红线？",
@@ -1972,7 +1980,7 @@
      "title": "Pretraining Data Can Play a Large Role in Misalignment",
      "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
      "pubDate": "Fri, 11 Dec 2026 01:42:06 +0000",
-     "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/ Comments URL: https://news.ycombinator.com/item?id=50847451 Points: 42 # Comments: 25",
+     "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/ Comments URL: https://news.ycombinator.com/item?id=50847451 Points: 47 # Comments: 28",
      "source": "Hacker News",
      "zh": "Pretraining Data Can Play a Large Role in Misalignment"
     },
@@ -1983,22 +1991,6 @@
      "summary": "同一个美妆个护品牌，马来站刚起量阶段，团队 6 人，月寄样预算大概 8000 马币。我们把国内跑得不错的短视频素材直接配了马来语字幕投给达人二次剪辑，结果达人们发出来的内容播放量看着还行，但挂车点击率只有 1.2%，比我们预期低一半，评论区还有本地用户说看不懂产品用法。后来改成让达人自己拍开箱和上脸实测，点击率回到 2.8%，但寄样成本翻了一倍，寄了 40 份只有 11 个达人按时出片。现在卡在到底是继续用模板素材铺量，还是只挑会自己拍本地化内容的达人少寄一点。想直接问：在马来站判断一个达人值不值得寄样，你们主要看哪几个指标？",
      "source": "白鲸出海",
      "zh": "TikTok Shop 马来站寄样给达人，为什么同一套素材本地转化差这么多？"
-    },
-    {
-     "title": "Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year (Wall Street Journal)",
-     "link": "https://www.techmeme.com/261210/p53#a261210p53",
-     "pubDate": "Thu, 10 Dec 2026 20:00:49 -0500",
-     "summary": "Wall Street Journal : Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year &nbsp; &mdash;&nbsp; The company could seek a valuation of around $15 billion or more&nbsp; &mdash;&nbsp; The fintech company ",
-     "source": "Techmeme",
-     "zh": "Sources: Plaid has hired bankers for an IPO that could come in Q1 2027 and could seek a valuation of around $15B or more, up from $8B earlier this year (Wall Street Journal)"
-    },
-    {
-     "title": "A Show HN with 2 points and no comments got 60 cold emails",
-     "link": "https://eskibars.github.io/eskibars/HN-50694644/",
-     "pubDate": "Fri, 11 Dec 2026 01:00:30 +0000",
-     "summary": "Article URL: https://eskibars.github.io/eskibars/HN-50694644/ Comments URL: https://news.ycombinator.com/item?id=50847154 Points: 44 # Comments: 30",
-     "source": "Hacker News",
-     "zh": "A Show HN with 2 points and no comments got 60 cold emails"
     }
    ]
   },
@@ -2015,6 +2007,14 @@
      "summary": "Huawei held a big launch conference in Istanbul today where we got to see the global debut of its Pura X Max foldable and Watch Air smartwatch. Alongside those, the brand also brought over three pairs of wireless earbuds to the global market with the FreeBuds 7, FreeClip 2 Color Play and FreeClip 2 ",
      "source": "GSMArena",
      "zh": "Huawei FreeBuds 7 go global alongside new colors for FreeClip 2 and FreeClip 2S"
+    },
+    {
+     "title": "AI 时代，孩子还需要培养阅读能力吗？",
+     "link": "https://sspai.com/post/118462",
+     "pubDate": "Fri, 11 Dec 2026 10:45:51 +0800",
+     "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
+     "source": "少数派",
+     "zh": "AI 时代，孩子还需要培养阅读能力吗？"
     },
     {
      "title": "Four-part docuseries ‘TIMBERLAKE’ premieres on Apple TV",
@@ -2239,14 +2239,6 @@
      "summary": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures. The users who have reported this bug claim conditions are anything but. more…",
      "source": "9to5Google",
      "zh": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]"
-    },
-    {
-     "title": "Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball",
-     "link": "https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/",
-     "pubDate": "Thu, 10 Dec 2026 19:55:00 +0000",
-     "summary": "Google is rolling out a new Fitbit Air update that adds a dozen new workout types – including pickleball – as well as improving overall stat accuracy. more…",
-     "source": "9to5Google",
-     "zh": "Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball"
     }
    ]
   },
@@ -2257,6 +2249,70 @@
    "total": 13,
    "items": [
     {
+     "title": "神工股份：硅零部件产品已全面导入国产等离子刻蚀机设备厂商及集成电路制造厂商",
+     "link": "https://finance.eastmoney.com/news/11134,202612113953324433.html",
+     "pubDate": "Fri, 11 Dec 2026 11:41:10 +0800",
+     "summary": "神工股份 在2026年第三季度业绩说明会上表示，公司硅零部件产品已全面导入国产等离子刻蚀机设备厂商及 集成电路制造 厂商，客户结构持续优化。海外客户认证及导入工作正按客户流程有序推进。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "神工股份：硅零部件产品已全面导入国产等离子刻蚀机设备厂商及集成电路制造厂商"
+    },
+    {
+     "title": "午间涨跌停股分析：39只涨停股、11只跌停股，农业种植概念活跃，金健米业、天山生物涨停",
+     "link": "https://finance.eastmoney.com/news/11215,202612113953324397.html",
+     "pubDate": "Fri, 11 Dec 2026 11:38:47 +0800",
+     "summary": "12月11日午间，A股半日下来共有39只涨停股、11只跌停股。 乳业 奶粉概念走强， 一鸣食品 4天3板； 农业种植 概念活跃， 金健米业 、 天山生物 涨停。 连板股方面， 西安饮食 8天6板， 红太阳 9天5板， 华翔股份 5天3板， 南宁百货 、 百洋股份 4天3板， 东信和平 、 华新精科 3连板， 冰山冷热 、 浙大网新 等2连板， 九安医疗 、 杭钢股份 等涨停。 *ST东珠 连续6日跌停， *ST瑞茂 连续4日跌停， ST国晟 连续3日跌停， *ST发展 、 博菲电气 连续2日跌停， *ST华西 、 华东数控 等跌停。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "午间涨跌停股分析：39只涨停股、11只跌停股，农业种植概念活跃，金健米业、天山生物涨停"
+    },
+    {
+     "title": "国家统计局发布最新数据，粮食稳产保供筑牢农业产业链基本盘",
+     "link": "https://stock.eastmoney.com/news/11622,202612113953323764.html",
+     "pubDate": "Fri, 11 Dec 2026 11:34:07 +0800",
+     "summary": "截至12月11日11时08分， 食品ETF华安（159043）跟踪指数上涨0.39% 。相关个股方面， 华宝股份 上涨15.00%， 青岛食品 ， 一鸣食品 涨停， 品渥食品 上涨7.18%， 日辰股份 上涨7.12%， 汤臣倍健 上涨6.95%。 消息面上，国家统计局公告，根据对全国31个省（区、市）的调查。全国粮食播种面积119592千公顷（179388万亩），比2025年增加183千公顷（275万亩），增长0.2%。全国粮食单位面积产量6040公斤/公顷（403公斤/亩），比2025年增加53.3公斤/公顷（3.6公斤/亩），增长0.9%。 全国粮食总产量72235万吨（14447亿斤）",
+     "source": "东方财富股票",
+     "zh": "国家统计局发布最新数据，粮食稳产保供筑牢农业产业链基本盘"
+    },
+    {
+     "title": "【中经社信号】稳增长如何加力",
+     "link": "https://finance.eastmoney.com/news/11261,202612113953323950.html",
+     "pubDate": "Fri, 11 Dec 2026 11:34:01 +0800",
+     "summary": "明年经济工作仍将坚持稳中求进总基调。稳增长政策将持续发力，稳楼市、稳股市等举措也将不断完善。 “稳”的政策力度将加大。中央经济工作会议提出， 加力稳就业、稳企业、稳市场、稳预期 ，推动经济持续向新向优向好发展。加力既体现在把实施扩大内需战略和就业优先战略摆在突出位置上，也体现在实施更加积极有效的财政政策、实施适度宽松的货币政策等方面。总量上，保持足够的政策力度，财政政策将保持适当的财政赤字、债务规模和财政支出强度，货币政策将 综合 运用降准降息等多种货币政策工具，保持流动性充裕。结构上，将更加强调工具的组合协同、长短搭配，注重加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支",
+     "source": "东方财富股票",
+     "zh": "【中经社信号】稳增长如何加力"
+    },
+    {
+     "title": "我国成功发射高分七号02星",
+     "link": "https://finance.eastmoney.com/news/1360,202612113953322471.html",
+     "pubDate": "Fri, 11 Dec 2026 11:32:59 +0800",
+     "summary": "北京时间2026年12月11日11时11分，我国在太原卫星发射中心使用长征四号乙运载火箭，成功将高分七号02星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。此次任务是长征系列运载火箭的第685次飞行。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "我国成功发射高分七号02星"
+    },
+    {
+     "title": "港股大模型股持续拉升 MINIMAX-W涨超17%",
+     "link": "https://finance.eastmoney.com/news/11223,202612113953322310.html",
+     "pubDate": "Fri, 11 Dec 2026 11:32:47 +0800",
+     "summary": "港股大模型股持续拉升， MINIMAX-W 涨超17%， 智谱 涨超7%。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "港股大模型股持续拉升 MINIMAX-W涨超17%"
+    },
+    {
+     "title": "得州放行180吉瓦数据中心，伯恩斯坦只认约43吉瓦：审计过关不等于能建成",
+     "link": "https://wallstreetcn.com/articles/3787869",
+     "pubDate": "Fri, 11 Dec 2026 11:31:42 +0800",
+     "summary": "得州电力可靠性委员会（ERCOT）针对数据中心并网排队的全面审计结果落地。官方数据显示， 344个项目、约180吉瓦的容量通过审计 。然而，据华尔街机构伯恩斯坦（Bernstein）的可信度模型测算， 得州真正具备建成条件的产能仅约43吉瓦 。 据彭博报道，ERCOT此次将18个AI项目（约11吉瓦）“推迟”。但69页的申报文件使用了更强硬的措辞“取消资格（disqualified）”，并披露了一个标题之外的关键数字： 344个项目、180072兆瓦（180吉瓦）通过审核 ，约占ERCOT全部审查对象的94%， 接近得州电网历史最高用电负荷的两倍 。 伯恩斯坦的判断是， 审计通过只证明开发商补",
+     "source": "华尔街见闻",
+     "zh": "得州放行180吉瓦数据中心，伯恩斯坦只认约43吉瓦：审计过关不等于能建成"
+    },
+    {
+     "title": "科创50指数下跌3.63% 大消费板块走强 科技股领跌",
+     "link": "https://finance.eastmoney.com/news/1345,202612113953322069.html",
+     "pubDate": "Fri, 11 Dec 2026 11:30:10 +0800",
+     "summary": "A股三大指数集体下跌，创业板指跌逾2%，科创50指数跌逾3.6%。盘面上， 饮料乳品 、 酒店餐饮 、 白色家电 、 养殖业 、 饲料 、 种植业 涨幅居前， 贵金属 、 高带宽内存 、 华为欧拉 、 光刻机 、 华为海思 、 中芯概念 位于跌幅榜前列。 截至午间收盘，沪指下跌1.02%，报3615.40点；深成指下跌1.91%，报10589.14点；创业板指下跌2.14%，报2289.28点；科创50指数下跌3.63%，报1336.83点；北证50指数下跌2.76%，报801.00点。全市场上涨个股有1485家，下跌个股有3898家，39只股涨停。两市半日合计成交9752亿。 今日要闻 中央",
+     "source": "东方财富资讯",
+     "zh": "科创50指数下跌3.63% 大消费板块走强 科技股领跌"
+    },
+    {
      "title": "我国新承担三个国际标准组织技术机构秘书处",
      "link": "http://www.eeo.com.cn/2026/1211/1121422.shtml",
      "pubDate": "Fri, 11 Dec 2026 11:27:58 +0800",
@@ -2265,52 +2321,28 @@
      "zh": "我国新承担三个国际标准组织技术机构秘书处"
     },
     {
-     "title": "贵州：支持贵阳贵安拓展低空物流等应用场景 构建低空飞行器整机制造等全产业链",
-     "link": "https://finance.eastmoney.com/news/1355,202612113953317857.html",
-     "pubDate": "Fri, 11 Dec 2026 11:20:47 +0800",
-     "summary": "近日，贵州省人民政府印发《贵州省进一步支持贵阳贵安高质量发展的若干政策措施》。其中指出，支持贵阳贵安布局发展低空产业。依托省级低空智能网联系统，强化贵阳贵安低空飞行活动保障能力，拓展低空 物流 、低空公共服务等应用场景。构建低空飞行器整机制造、发动机研发、核心零部件制造等全产业链。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "贵州：支持贵阳贵安拓展低空物流等应用场景 构建低空飞行器整机制造等全产业链"
+     "title": "算力融资担忧蔓延，亚太股市全线下挫，韩股指跌超4%，债市走强，金银铜续跌",
+     "link": "https://wallstreetcn.com/articles/3787870",
+     "pubDate": "Fri, 11 Dec 2026 11:23:50 +0800",
+     "summary": "由于市场对AI基建的可持续性产生严重担忧，同时美国顽固的通胀数据强化了美联储进一步加息的预期，周五亚太股市全线下挫，避险买盘推动主权债券价格走高。 周五MSCI亚太指数下跌3.1%，韩国、日本及中国台湾地区股市领跌，其中作为AI交易风向标的 韩国综合指数跌幅4% 。盘中韩国交易所一度启动“SIDECAR”机制，暂停KOSPI程序化卖盘， 日经225指数早盘收盘下跌3.2%。 市场情绪恶化源于多重利空交织。 一方面 ，Nscale暂停了与Anthropic PBC相关的西弗吉尼亚州数据中心园区建设，引发外界对人工智能融资链条断裂的恐慌，得克萨斯州推迟18个相关项目以及英伟达收紧技术控制进一步加剧",
+     "source": "华尔街见闻",
+     "zh": "算力融资担忧蔓延，亚太股市全线下挫，韩股指跌超4%，债市走强，金银铜续跌"
     },
     {
-     "title": "网友写歌捧红“千问大小姐”，播放破百万，如今愿望成真了",
-     "link": "https://finance.eastmoney.com/news/11231,202612113953317745.html",
-     "pubDate": "Fri, 11 Dec 2026 11:20:26 +0800",
-     "summary": "12月11日，由社区创作者和网友共同塑造的虚拟形象“千问大小姐”正式上线千问APP。用户。 值得注意的是，这位在年轻网友中颇受欢迎的“大小姐”，并非由千问官方独立设计，而是由网友通过一系列二创作品共同塑造的。 明明是“大小姐”，怎么还要天天“上班”？ 蓝紫色长发、中式礼裙、折扇、精致的口金包，是千问大小姐颇具辨识度的外形特征。 不过，在网友创作的故事里，这位“阿里家的大小姐”并没有过着养尊处优的生活，反而每天忙着帮大家干活。写文档、做攻略、点外卖，只要听到一句“千问帮我”，就会接上一句“好呀好呀”。 千问此前请网友喝奶茶的活动，也被融入二创作品，爱喝奶茶、喜欢请客逐渐成为大小姐的经典设定。 “",
-     "source": "东方财富股票",
-     "zh": "网友写歌捧红“千问大小姐”，播放破百万，如今愿望成真了"
+     "title": "政策春风+避险需求共振 乳业板块逆势走强(附股)",
+     "link": "https://finance.eastmoney.com/news/11822,202612113953318293.html",
+     "pubDate": "Fri, 11 Dec 2026 11:23:48 +0800",
+     "summary": "12月11日早盘，大盘深度调整之际， 乳业 板块逆势活跃 ， 一鸣食品 录得两连板， 青岛食品 、 金健米业 亦强势涨停， 菊乐股份 、 阳光乳业 、 妙可蓝多 、 西部牧业 等多股跟涨。 消息面上，五部门发布 《乳制品产业提质升级指导意见》 ， 乳业 供需两端边际改善预期持续升温，机构称，当前行业处于周期向上确立阶段，看好高股息、盈利修复及结构性成长三条主线。 乳业 进入提质增效新阶段 12月8日，工业和信息化部、国家发展改革委、农业农村部、国家卫生健康委、市场监管总局五部门联合印发《乳制品产业提质升级指导意见》。 其中提出，到2030年，乳业全面提质升级，核心竞争力进入世界先进行列，奶源自",
+     "source": "东方财富资讯",
+     "zh": "政策春风+避险需求共振 乳业板块逆势走强(附股)"
     },
     {
-     "title": "贵州：支持贵阳贵安打造数智产业集群 加快发展壮大电子信息制造业",
-     "link": "https://finance.eastmoney.com/news/1355,202612113953317173.html",
-     "pubDate": "Fri, 11 Dec 2026 11:18:47 +0800",
-     "summary": "近日，贵州省人民政府印发《贵州省进一步支持贵阳贵安高质量发展的若干政策措施》。其中指出，支持贵阳贵安打造数智产业集群、优势矿产资源精深加工产业集群、先进装备制造产业集群、 新能源 新材料 产业集群，发展壮大特色轻工产业，培育壮大新兴产业和前瞻布局未来产业，省工业和信息化发展等专项资金按规定给予积极支持，做大产业规模。支持贵阳贵安加快发展壮大 电子 信息制造业。用好现有基金支持贵阳贵安 新能源 汽车 及 电池 产业发展。围绕基金牵引、场景开放、人才供给，统筹各类资金、基金支持贵阳贵安加快园区配套基础设施建设，打造一批高质量特色园区。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "贵州：支持贵阳贵安打造数智产业集群 加快发展壮大电子信息制造业"
-    },
-    {
-     "title": "从零售市场到高技术赛道 外资加码中国的“新流向”",
-     "link": "https://finance.eastmoney.com/news/1352,202612113953317370.html",
-     "pubDate": "Fri, 11 Dec 2026 11:18:30 +0800",
-     "summary": "2026年，尽管全球经济增长不确定性增大、地缘政治局势复杂多变，导致全球投资复苏动力不足，中国吸引外资总量也有所收缩，但是，在中国持续开放创新生态的吸引下，中国仍然成为全球投资主要目的地， 引资结构持续优化 。今年以来，外资流向发生了哪些新变化呢？ 临近年底，多家全球零售企业加快在中国布局，来自美国的 沃尔玛 、德国的奥乐齐等接连开出新店。和过去传统大卖场扩张不同，这一批外资零售商更多选择社区食品 超市 、仓储会员店等新业态。 山姆会员商店业态总裁刘鹏：中国其实是一个非常巨大的消费市场，即使每一个分类，它的规模都依然巨大。未来，我们希望继续加大在线上、在线下的一些投资。 正是看到国内持续增长的",
-     "source": "东方财富股票",
-     "zh": "从零售市场到高技术赛道 外资加码中国的“新流向”"
-    },
-    {
-     "title": "11月份居民消费价格同比上涨0.6%，港股通消费ETF华夏（513230）早盘震荡",
-     "link": "https://stock.eastmoney.com/news/11622,202612113953315859.html",
-     "pubDate": "Fri, 11 Dec 2026 11:17:40 +0800",
-     "summary": "截至2026年12月11日11:02，港股三大指数集体下跌，恒生指数跌1.76%，恒生科技指数跌1.74%，恒生国企指数跌1.11%。 港股消费板块早盘震荡回调， 港股通消费ETF华夏（513230）盘中震荡走低 ，成交额0.35亿元，成分股方面涨跌互现， 上美股份 上涨4.82%， 中国飞鹤 上涨3.15%， 海尔智家 上涨3.06%， 蜜雪集团 上涨2.51%， TCL电子 上涨2.34%；卧安 机器人 下跌4.73%， 老铺黄金 下跌4.46%， 高鑫零售 下跌3.41%， 新秀丽 下跌2.79%， 康耐特光学 下跌2.68%。 据国家统计局数据，2026年11月份， 全国居民消费价格同",
-     "source": "东方财富股票",
-     "zh": "11月份居民消费价格同比上涨0.6%，港股通消费ETF华夏（513230）早盘震荡"
-    },
-    {
-     "title": "中国科学院上海光机所在拉盖尔—高斯激光驱动软组织边界增强质子成像研究中取得重要进展",
-     "link": "https://finance.eastmoney.com/news/1360,202612113953317094.html",
-     "pubDate": "Fri, 11 Dec 2026 11:17:00 +0800",
-     "summary": "上海光机所消息，近日，中国科学院上海光学精密机械研究所超强激光科学与技术全国重点实验室联合上海交通大学医学院单位，在激光驱动软组织边界增强质子成像研究方面取得重要进展。研究团队利用相对论强度拉盖尔—高斯（Laguerre—Gaussian，LG）激光与纳米级碳氢（CH）薄膜靶相互作用，获得了具有环形空间分布的质子束，并实现了生物样品软组织边界的高对比度成像。 研究验证了环形质子束在生物软组织边界增强成像中的独特优势，为激光驱动质子束的空间结构调控及高对比度质子成像提供了新的实验依据。同时，该研究为发展与传统X射线成像互补的新型辐射成像技术开辟了新的途径。相关成果在生物组织成像、医学影像诊断和质",
-     "source": "东方财富股票",
-     "zh": "中国科学院上海光机所在拉盖尔—高斯激光驱动软组织边界增强质子成像研究中取得重要进展"
+     "title": "Asian markets tumble on fears of further US rate rises",
+     "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+     "pubDate": "Fri, 11 Dec 2026 03:19:09 GMT",
+     "summary": "Falls follow sharp declines on Wall Street on Thursday, while yen also struggles",
+     "source": "Financial Times",
+     "zh": "Asian markets tumble on fears of further US rate rises"
     },
     {
      "title": "《复联5》预售破亿、《流浪地球3》定档！影视板块催化不断 6股获融资客抢筹(名单)",
@@ -2401,22 +2433,6 @@
      "zh": "Stitch Fix outlines Q2 revenue of $340M-$345M while maintaining FY 2027 adjusted EBITDA of $27M-$42M"
     },
     {
-     "title": "A股重要调整 今日收市后生效",
-     "link": "https://finance.eastmoney.com/news/1344,202612113953264364.html",
-     "pubDate": "Fri, 11 Dec 2026 09:51:16 +0800",
-     "summary": "今天A股收盘后，多个指数样本进行重大调整。 11月27日，中证指数公司发布公告称，决定调整沪深300、 中证500 、中证1000、中证A50、中证A100、中证A500等指数样本，于12月11日收市后生效。 沪深300指数更换30只样本， 宏桥控股 、 惠科股份 等调入指数； 中证500 指数更换50只样本， 豪迈科技 、 云天化 等调入指数；中证1000指数更换100只样本， 三瑞智能 、 新潮能源 等调入指数；中证A50指数更换5只样本， 寒武纪 、 中国巨石 等调入指数；中证A100指数更换12只样本， 中信证券 、 东山精密 等调入指数；中证A500指数更换40只样本， 国瓷材料 、",
-     "source": "东方财富资讯",
-     "zh": "A股重要调整 今日收市后生效"
-    },
-    {
-     "title": "什么信号？马斯克重磅警告：AI数据中心债务危机已至！",
-     "link": "https://finance.eastmoney.com/news/1344,202612113953262826.html",
-     "pubDate": "Fri, 11 Dec 2026 09:50:10 +0800",
-     "summary": "人工智能 （AI）算力扩张基础—— 数据中心 ——的融资寒冬似乎正在加速来临。 SpaceX 首席执行官兼 特斯拉 首席执行官、全球首富马斯克也发出了相关警告。 马斯克周四警告称， 如果连现金充裕的Meta在债务融资方面也面临困难，那么对于缺乏投资级信用评级、又没有其他主要收入来源的企业，融资前景将更加严峻。 “如果连Meta这样一家广告自由现金流堪比尼亚加拉大瀑布的公司都难以筹集债务，那么那些既非投资级也没有其他主要收入来源的公司就更没有希望了。”他写道。 他是在回复一条用户关于Nscale的帖子时发表了上述评论。该帖子写道：“酷毙了！ 数据中心 融资没了。趁现在还有钱赶紧建吧。” 不过，马",
-     "source": "东方财富资讯",
-     "zh": "什么信号？马斯克重磅警告：AI数据中心债务危机已至！"
-    },
-    {
      "title": "Planet projects $430M-$435M FY2027 revenue while outlining Q4 $113M-$118M on EUR 450M contract momentum",
      "link": "https://seekingalpha.com/news/4681458-planet-projects-430m-435m-fy2027-revenue-while-outlining-q4-113m-118m-on-eur-450m-contract?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 20:49:29 -0500",
@@ -2431,14 +2447,6 @@
      "summary": "It certainly looks like Costco has gotten back to its winning ways.",
      "source": "CNBC",
      "zh": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter"
-    },
-    {
-     "title": "Anthropic上调两项核心AI风险评级，推迟下一代模型预训练至明年1月",
-     "link": "https://wallstreetcn.com/articles/3787861",
-     "pubDate": "Fri, 11 Dec 2026 09:05:43 +0800",
-     "summary": "Anthropic将其AI失调（misalignment）风险评估从“极低”上调至“低”，并将自动化AI研发风险从“低”调整为“不确定”，理由是其最新内部模型的能力出现显著提升，令现有评估方法的可靠性下降。 据彭博社报道，上述更新于2026年12月10日发布，系对该公司今年8月风险报告的两项专项修订。Anthropic表示，此次调整并非源于任何内部事故，而是因为其当前最强模型——内部代号“Model 7”——能力大幅超越此前版本，导致公司难以像过去一样对风险作出有把握的判断。 对齐风险：从“极低”上调至“低” Anthropic在8月时认为AI失调风险为“极低”，但出于谨慎，将其标注为“低”，",
-     "source": "华尔街见闻",
-     "zh": "Anthropic上调两项核心AI风险评级，推迟下一代模型预训练至明年1月"
     },
     {
      "title": "Lakeland reiterates high single-digit fiscal 2027 revenue growth while targeting $30M-$40M Watchmen services run rate over 2 years",
@@ -2457,14 +2465,6 @@
      "zh": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs"
     },
     {
-     "title": "狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链",
-     "link": "https://wallstreetcn.com/articles/3787852",
-     "pubDate": "Fri, 11 Dec 2026 08:47:01 +0800",
-     "summary": "全球AI基础设施扩张正遭遇实质性阻力，从融资受阻、政策封锁到资产退出停滞，多重风险在短短一个交易周期内集中爆发，“资本开支收缩”的阴霾开始笼罩整个AI产业链。 短短数小时内，全球算力基建领域接连传出三记重锤： 英国新云服务商Nscale 暂停了美国西弗吉尼亚州450亿美元数据中心园区施工； 东南亚多国数据中心 因美国芯片管制新规陷入停工潮； 另类资产管理巨头Blue Owl Capital 则搁置了规模高达250亿美元的亚太数据中心资产出售计划。 这一系列突发事件迅速传导至二级市场。受利空消息叠加影响，周四 纳指大跌超3% ，Blue Owl股价下挫4.3%，英伟达自11月4日以来累计跌幅已扩",
-     "source": "华尔街见闻",
-     "zh": "狼真的来了！Nscale拉响算力债务危机警报，“资本开支收缩”叙事冲击AI产业链"
-    },
-    {
      "title": "Organigram acquisition of Aurora Cannabis backed by ISS, Glass Lewis",
      "link": "https://seekingalpha.com/news/4681456-organigram-acquisition-aurora-cannabis-backed-iss-glass-lewis?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Thu, 10 Dec 2026 19:37:34 -0500",
@@ -2479,14 +2479,6 @@
      "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
      "source": "CNBC",
      "zh": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing"
-    },
-    {
-     "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
-     "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 00:16:00 GMT",
-     "summary": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
-     "source": "MarketWatch",
-     "zh": "GameStop’s stock drops 13% after the company proposes more than doubling its share count"
     },
     {
      "title": "Rogo raises $400m for financial services AI OS",

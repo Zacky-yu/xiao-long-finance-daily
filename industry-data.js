@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 07:31:57",
+ "generated_at": "2026/12/13 07:52:00",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,12 +1754,76 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "2027：从狂热叙事到向残酷现实的回归",
+     "link": "https://www.huxiu.com/article/4913058.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 07:41:39 +0800",
+     "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起，原文标题：《孙立平｜2027：从狂热叙事到向残酷现实的回归》 2027年，很可能是人工智能从狂热叙事回归残酷现实的转折之年。支撑AI热潮的乐观预期，将陆续遭遇资本回报压力、社会分配矛盾与底层安全风险的三重拷问，高速扩张的浪潮或将迎来一次强劲的反噬。 投入与产出的巨大敞口，资本开支面临严峻考验 大模型与算力集群是典型的重资产赛道。显卡、机房、电力持续消耗着巨量的资金，但绝大多数AI业务至今还没有能够形成稳定、高毛利的现金流。 在过去一段时间，资本市场默认的是一种增长优先、盈利延后的叙事，这套逻辑支撑着全球AI资本开支快速膨胀。有数据显示，仅美",
+     "source": "虎嗅",
+     "zh": "2027：从狂热叙事到向残酷现实的回归"
+    },
+    {
+     "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标",
+     "link": "https://www.ithome.com/1/041/070.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:37:29 GMT",
+     "summary": "IT之家 12 月 13 日消息，在对 AWS 环境进行安全评估时，AI 智能体被电子游戏“带偏”了。在一项旨在探究此类干扰能否延缓 AI 驱动的网络攻击的实验中，这些智能体在玩游戏上耗费了大量的时间和资源。 这项测试由网络安全威胁欺骗公司 Tracebit 设计。研究人员使用了模仿《俄罗斯方块》、《太空侵略者》、《打砖块》、《乒乓》、《NetHack》和《frogger》设计的“游戏诱饵”，以观察它们是否能让 AI 智能体偏离既定任务，并使其陷入游戏循环中。 研究人员发现，AI 智能体可能会过于执着于通关游戏，以至于有时完全忘记了最初的攻击目标，即便此时仍有可用的合法攻击路径。 不过，这些诱",
+     "source": "IT之家",
+     "zh": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标"
+    },
+    {
+     "title": "《塞尔达传说：时之笛》重制版第三方 PC 移植项目 Longshot 取得新进展：性能改进、原生支持 Steam Deck 游戏掌机",
+     "link": "https://www.ithome.com/1/041/069.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:33:03 GMT",
+     "summary": "IT之家 12 月 13 日消息，据外媒 wccftech 报道，《塞尔达传说：时之笛》重制版非官方 PC 移植项目 Longshot 近期取得重大进展，在游戏性能和画面表现方面均得到明显提升。 IT之家获悉，Longshot 是基于此前由 NotRexed 开发、现已下架的 Hookshot 项目分支开发而来。参考 YouTube 博主 CosmicPickle 发布的游戏实机演示视频，其使用 NVIDIA GeForce RTX 4090 显卡、英特尔酷睿 i9-13900K 处理器，以及 32GB DDR5 6200MHz RAM，在 4K 分辨率、开启光线追踪和 2 倍帧生成技术下可获",
+     "source": "IT之家",
+     "zh": "《塞尔达传说：时之笛》重制版第三方 PC 移植项目 Longshot 取得新进展：性能改进、原生支持 Steam Deck 游戏掌机"
+    },
+    {
+     "title": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价",
+     "link": "https://www.ithome.com/1/041/068.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:25:52 GMT",
+     "summary": "IT之家 12 月 13 日消息，美国得克萨斯州的一个监管机构发现，在申请接入电网的 429 个数据中心中，有 286 个尚未找到客户，占申请总数的三分之二（67%）。 负责管理该州电网的独立运营商 —— 得州电力可靠性委员会（ERCOT）刚刚完成了关于数据中心将如何影响当地社区的调查，并发布了“Batch Zero 资格验证报告”。该报告对首批数百个拟建的大型负荷项目进行了审计，以确定哪些项目可以继续推进其选择的并网方案。ERCOT 对首批 252 份申请中的 18 份进行了重新分类，其中包括一个因该决定而暂停建设的 400 兆瓦项目。 IT之家注意到，这与研究和数据分析公司伍德麦肯兹（Wo",
+     "source": "IT之家",
+     "zh": "美国得州三分之二拟建数据中心暂无客户，“幽灵”AI 项目或推高居民电价"
+    },
+    {
+     "title": "Why JRR Tolkien never goes out of date",
+     "link": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+     "pubDate": "Sat, 12 Dec 2026 23:24:58 +0000",
+     "summary": "Article URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date Comments URL: https://news.ycombinator.com/item?id=50870982 Points: 7 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Why JRR Tolkien never goes out of date"
+    },
+    {
+     "title": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班...",
+     "link": "https://www.ithome.com/1/041/067.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:24:10 GMT",
+     "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 13 日星期日，今天的重要科技资讯有： 1. 历史最高值！华为今年营收有望首破万亿元，徐直军称昇腾发货已超百万 内容提到，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。2026 年昇腾发货量突破百万，超出年初预期，未来 5 年昇腾有望取得 10 倍增长。>> 查看详情 2. 月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配 Kimi K3.1 Pro 是 K3.1 系列的首个模型，拥有 2.8 万亿参数，原生支持视觉理解，具备百万 token 上下文窗口。>> 查看",
+     "source": "IT之家",
+     "zh": "IT早报 1213：华为今年营收有望首破万亿；Kimi 与昇腾超节点完成训推适配；曝华为鸿蒙电脑侧载能力已开放；民航拟要求持新国标认证充电宝乘国际航班..."
+    },
+    {
+     "title": "徐直军：明后年华为终端可能遇到暂时困难",
+     "link": "https://www.ithome.com/1/041/066.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:19:23 GMT",
+     "summary": "IT之家 12 月 13 日消息，据财联社报道，华为轮值董事长徐直军日前表示， 由于存储大幅涨价及全球消费低迷，华为终端明后年可能遇到暂时困难 。 他提到，华为的应对策略是把 AI 与终端结合起来，打造精品，让鸿蒙终端的智能化竞争力、智能化体验领先。 值得一提的是，今年 11 月 24 日，华为鸿蒙 HarmonyOS 终端设备数官宣破亿。华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东表示， 鸿蒙要走向世界，成为源自中国的全球性操作系统生态 。 另据IT之家昨日报道，华为官方“心声社区”11 日发布了华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上的致辞。内容提到，华",
+     "source": "IT之家",
+     "zh": "徐直军：明后年华为终端可能遇到暂时困难"
+    },
+    {
      "title": "OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
      "link": "https://www.huxiu.com/article/4913057.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 07:17:38 +0800",
      "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜》 关于OpenAI数学团队解散的传闻还没平息，奥特曼又向数学界送上了一份新的「大礼包」。 就在刚刚，OpenAI在GitHub上公开了12篇数学研究预印本，宣称证明了包括黎曼猜想、abc猜想和Schanuel猜想在内的一系列长期悬而未决的数学难题。 奥特曼顺手转发了研究负责人Dan Roberts的推文，言简意赅地留了一个词： 「enjoy!」 这事儿放在时间线上看，实在有点戏剧性。因为就在两天前，海外还在疯传OpenAI数学团队「解散」的消息。 爆料博主@nihi",
      "source": "虎嗅",
      "zh": "OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜"
+    },
+    {
+     "title": "吴恩达：警惕以 AI 安全之名打压开源竞争",
+     "link": "https://www.ithome.com/1/041/065.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:17:00 GMT",
+     "summary": "IT之家 12 月 13 日消息，美国立法者和科技巨头们正推动对人工智能（AI）实施更严格的监管，但外界对他们的真实动机并非全都买账。尽管支持者将新限制措施包装在“国家安全”和“公共安全”的名义下，但知名研究人员认为，这显然是为了将规模较小的竞争对手排挤出市场。谷歌大脑（Google Brain）联合创始人吴恩达（Andrew Ng）如今正公开反对利用安全借口来打压开源 AI 的做法。 在上个月斯坦福大学的一场演讲中，吴恩达警告称，政客和传统 AI 实验室正打着“虚假的 AI 安全”旗号出台规定。他指出，尽管“负责任的 AI 显然至关重要”，但“AI 安全”的概念已被当作针对开放权重模型的武器",
+     "source": "IT之家",
+     "zh": "吴恩达：警惕以 AI 安全之名打压开源竞争"
     },
     {
      "title": "汽车工业基本功，并不会因AI到来而失去价值",
@@ -1770,52 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "汽车工业基本功，并不会因AI到来而失去价值"
     },
     {
-     "title": "继首站泰国后：小米米家空调「数字抽真空」服务官宣在马来西亚上线",
-     "link": "https://www.ithome.com/1/041/064.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:10:28 GMT",
-     "summary": "IT之家 12 月 13 日消息，小米集团大家电部总经理单联瑜昨日宣布， 米家空调数字抽真空服务在马来西亚正式上线 。 单联瑜表示，2026 年， 米家空调在马来西亚的销量同比增长 314% 。小米正在加快脚步，把这项服务覆盖到更多海外市场，后续进展自己也会持续跟大家同步。 据小米官方介绍，科学抽真空可减少制冷 / 制热效果差、噪音大等问题，让空调运行更稳定更健康。参考IT之家此前报道，小米集团大家电部总经理单联瑜在 6 月 15 日发文，谈及了小米空调在 2026 年做的三件非常重要的事情， 并分享了自己的两个判断 ： 从 27 年开始，一定会有更多的品牌和产品系列采用「纯热泵技术」 从 2",
-     "source": "IT之家",
-     "zh": "继首站泰国后：小米米家空调「数字抽真空」服务官宣在马来西亚上线"
-    },
-    {
      "title": "大模型与电动车都是“飞刀”",
      "link": "https://www.huxiu.com/article/4913055.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 07:09:32 +0800",
      "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “现在市场上的大模型很多，10年后能活下来的一定不会超过10%，所以这是个九死一生的游戏（这是我猜的）…AI确实厉害，它大幅度地提高效率。但是，那些没完蛋的很可能就是下一个Google、amazon…AI在改变世界是不争的事实，对吧？!that's a fact!” ——段永平 看3条资讯： 1、12月3日，MiniMax发布新一代旗舰模型M4，2.74万亿总参数、单Token激活660亿参数、百万Token上下文、30项主流评测中拿下27项开源第一，等等。M4重新回到国产大模型第一梯队的讨论中了，创始人闫俊杰12月6日也说M4“目前可能是国",
      "source": "虎嗅",
      "zh": "大模型与电动车都是“飞刀”"
-    },
-    {
-     "title": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明",
-     "link": "https://www.ithome.com/1/041/063.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:08:05 GMT",
-     "summary": "IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。 OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 Anthropic 公司的数学家莱文特 · 阿尔珀格（Levent Alpöge）曾在 11 月解决过黎曼猜想，但 OpenAI 称，他们现在用另一种方法解决了该问题。 IT之家注意到，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）在社交平台 X 上转发了研究负责人丹 ",
-     "source": "IT之家",
-     "zh": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明"
-    },
-    {
-     "title": "部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元",
-     "link": "https://www.ithome.com/1/041/062.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:05:03 GMT",
-     "summary": "IT之家 12 月 13 日消息，Rockstar Games 于 11 月 19 日正式推出《GTA 6》，游戏登陆 PS5 和 XBOX Series X｜S 平台，发售后迅速吸引数百万玩家，创下相当亮眼的首发成绩。考虑到该作的超高人气，以及其作为年度重磅游戏的市场地位，外界原本预计短期内很难看到相关折扣。不过，游戏发售仅数周后，便已开始降价促销。 综合外媒 NotebookCheck 报道，美国电商平台 Woot 目前针对 PS5 版《GTA 6》标准版推出 13% 折扣活动，优惠后售价为 69.99 美元 （IT之家注：现汇率约合 468.4 元人民币） ，作为参考，游戏原价为 79.",
-     "source": "IT之家",
-     "zh": "部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元"
-    },
-    {
-     "title": "美国配送无人机大规模扩张，居民噪音投诉量激增",
-     "link": "https://www.ithome.com/1/041/061.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:01:40 GMT",
-     "summary": "IT之家 12 月 13 日消息，亚马逊（Amazon）、Wing、Zipline 等公司在 2026 年将配送无人机业务扩展至全美各地，与此同时，美国联邦航空管理局（FAA）收到的噪音投诉量比去年增加了近 300 起。由社区主导的无人机追踪服务 DroneAware 的创始人丹尼尔 · 泰勒（Daniel Taylor）在接受 Ars Technica 采访时表示，正是配送无人机的出现，促使一些社区主动搭建接收器并将其加入 DroneAware 网络。泰勒还透露了该网络探测到的各大运营商无人机数量等内部信息。 随着无人机配送业务的扩张， FAA 在 2026 年前九个月共收到 449 起无人",
-     "source": "IT之家",
-     "zh": "美国配送无人机大规模扩张，居民噪音投诉量激增"
-    },
-    {
-     "title": "极星旗下首款纯电动车型 Polestar 2 停产，CEO 预热新一代车型将于 2027 年推出",
-     "link": "https://www.ithome.com/1/041/060.htm",
-     "pubDate": "Sat, 12 Dec 2026 23:00:21 GMT",
-     "summary": "IT之家 12 月 13 日消息，据外媒 carbuzz 报道，电动汽车制造商极星（Polestar）现已正式结束旗下首款纯电动车型极星 2 的生产，官方计划于 2027 年正式发布新一代极星 2。 极星 CEO 迈克尔 · 洛舍勒表示“极星 2 一直是我们业务的基石，帮助极星成长为今天的品牌”。不过他并未透露新车的具体信息，仅确认其计划于 2027 年推出。 值得注意的是，新一代极星 2 尚未正式亮相，其车型规划此前就经历过一番调整。2024 年，极星曾宣布将由极星 7 接替极星 2。与采用五门掀背车设计的极星 2 不同，极星 7 定位为传统跨界 SUV，原计划在沃尔沃位于斯洛伐克的新工厂投",
-     "source": "IT之家",
-     "zh": "极星旗下首款纯电动车型 Polestar 2 停产，CEO 预热新一代车型将于 2027 年推出"
     },
     {
      "title": "挪瓦咖啡杀入可口可乐腹地",
@@ -1826,18 +1850,18 @@ window.INDUSTRY_DATA = {
      "zh": "挪瓦咖啡杀入可口可乐腹地"
     },
     {
-     "title": "天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型",
-     "link": "https://www.ithome.com/1/041/059.htm",
-     "pubDate": "Sat, 12 Dec 2026 22:57:47 GMT",
-     "summary": "IT之家 12 月 13 日消息，天马微电子官方宣布，截至 2026 年 11 月底， 天马天工屏的旗舰用户已突破 1500 万 ，OPPO、荣耀、vivo、小米等多款旗舰相继搭载。 据介绍，2025 年 9 月，天马高端 OLED 技术品牌正式发布，核心落地真 1nit 极暗显示，兼顾暗光舒适与画面通透。2026 年 3 月，天工屏迭代推出 U9 Pro 护眼基材：高频 PWM 调光、千分级 Gamma 校准、AI Demura 像素补偿，优化暗光、低亮度场景的视觉舒适度。 2026 年 6 月，天马联合中国标准化研究院启动《健康显示人因研究》；2026 年 8 月，天工屏 2.0 正式发布",
-     "source": "IT之家",
-     "zh": "天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型"
+     "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+     "link": "https://math.mit.edu/~drew/erh/",
+     "pubDate": "Sat, 12 Dec 2026 22:48:46 +0000",
+     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 19 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
     },
     {
      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
      "pubDate": "Sat, 12 Dec 2026 22:26:36 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 5 # Comments: 1",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 8 # Comments: 1",
      "source": "Hacker News",
      "zh": "Algebraic Independence of Odd Zeta Values [pdf]"
     },
@@ -1845,7 +1869,7 @@ window.INDUSTRY_DATA = {
      "title": "BMDS – Bare Metal Do Stuff",
      "link": "https://github.com/jthwho/bmds",
      "pubDate": "Sat, 12 Dec 2026 22:17:45 +0000",
-     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 5 # Comments: 2",
+     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 10 # Comments: 2",
      "source": "Hacker News",
      "zh": "BMDS – Bare Metal Do Stuff"
     },
@@ -1869,7 +1893,7 @@ window.INDUSTRY_DATA = {
      "title": "I found re-used images in Alzheimer's papers",
      "link": "https://science.caseyhandmer.com/alzheimers/",
      "pubDate": "Sat, 12 Dec 2026 21:44:48 +0000",
-     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 160 # Comments: 68",
+     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 180 # Comments: 80",
      "source": "Hacker News",
      "zh": "I found re-used images in Alzheimer's papers"
     },
@@ -1882,28 +1906,12 @@ window.INDUSTRY_DATA = {
      "zh": "Ask HN: How unsafe are old devices?"
     },
     {
-     "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-     "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-     "pubDate": "Sat, 12 Dec 2026 21:35:37 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50869920 Points: 99 # Comments: 52",
-     "source": "Hacker News",
-     "zh": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
-    },
-    {
      "title": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)",
      "link": "https://www.techmeme.com/261212/p19#a261212p19",
      "pubDate": "Sat, 12 Dec 2026 16:26:04 -0500",
      "summary": "NBC News : Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors &nbsp; &mdash;&nbsp; An NBC News investigation based on exclusively obtained data revealed a wave of debt and despair in New Jer",
      "source": "Techmeme",
      "zh": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)"
-    },
-    {
-     "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-     "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-     "pubDate": "Sat, 12 Dec 2026 21:13:04 +0000",
-     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 50 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Zinc: An OCaml Bytecode CPU on FPGA"
     },
     {
      "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&apos;s Lovot, Sharp&apos;s Poketomo, and more (Bloomberg)",
@@ -1962,14 +1970,6 @@ window.INDUSTRY_DATA = {
      "zh": "德州拟建数据中心项目大部分未找到客户"
     },
     {
-     "title": "汽车市场加速整合，能终结价格战吗？",
-     "link": "https://www.huxiu.com/article/4913053.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 00:38:22 +0800",
-     "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 前些日子，蔚来联合创始人秦力洪去北方一座地级市看店。乐道在一家商场租了120平方米，蔚来在另一家商场租了200多平方米。两家店的生意都很一般。 恰好，当地一家豪华汽车品牌的4S店准备转手，价格合适，装修也能沿用。秦力洪盘算着，把两家店一起搬过去，蔚来、乐道、萤火虫，三个牌子的车摆进同一个展厅。 按这个方案，两间店变成一间，三个品牌都保留。中国汽车业这一轮整合，大概会有相当一部分以这种方式完成。 今年7月，理想汽车内部为新款L6的定价算过一笔账：同样是五座SUV，去年上市的纯电i6，起售价做到了23.98万元。轮到增程车型L6，产品团队为什",
-     "source": "虎嗅",
-     "zh": "汽车市场加速整合，能终结价格战吗？"
-    },
-    {
      "title": "OpenWrt 项目缩短稳定版本的支持时间",
      "link": "https://www.solidot.org/story?sid=86152",
      "pubDate": "Sun, 13 Dec 2026 00:37:25 +0800",
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Change these accessibility settings on your MacBook for better pointer control",
+     "link": "https://www.engadget.com/2338628/change-these-macbook-accessibility-settings-better-pointer-control/",
+     "pubDate": "Sat, 12 Dec 2026 23:30:00 +0000",
+     "summary": "Your MacBook's Accessibility settings hide pointer tools that make your trackpad and mouse easier to see and control. Here's where to find them.",
+     "source": "Engadget",
+     "zh": "Change these accessibility settings on your MacBook for better pointer control"
+    },
     {
      "title": "What 'Ti' means on an NVIDIA graphics card",
      "link": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
@@ -2056,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "If you’re an iPhone Duo owner like I am , you’ll constantly notice that most MagSafe accessories, whether that be a wallet or a battery bank, don’t fit on the iPhone Duo. Accessory makers are adapting, and this new 5K MagSafe battery bank from Baseus is an incredible solution for the iPhone Duo. mor",
      "source": "9to5Mac",
      "zh": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo"
-    },
-    {
-     "title": "5 of the most useful One UI apps built into your Samsung Galaxy phone",
-     "link": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
-     "pubDate": "Sat, 12 Dec 2026 21:30:00 +0000",
-     "summary": "These apps come pre-loaded on many newer Samsung devices, and they often outperform alternatives from Google and Apple.",
-     "source": "Engadget",
-     "zh": "5 of the most useful One UI apps built into your Samsung Galaxy phone"
     },
     {
      "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
@@ -2250,6 +2250,70 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "超8000户股东踩雷晶华微！上市4年或遭强制退市 投资者能拿回多少钱？",
+     "link": "https://stock.eastmoney.com/news/11134,202612123954254559.html",
+     "pubDate": "Sun, 13 Dec 2026 07:35:21 +0800",
+     "summary": "一家上市4年的科创板公司，因IPO期间财务造假，面临重大违法强制退市。 12月11日晚间， 晶华微 （688130.SH）公告称，公司收到浙江证监局下发的《行政处罚事先告知书》。监管调查显示， 晶华微 在IPO注册阶段，通过与四家企业开展虚假业务， 虚增营业收入1271.99万元、利润总额1102.82万元 ，相关数据被写入招股说明书。上市后，公司又在2022年半年报、三季报中继续虚增收入和利润，直至2023年才以会计差错更正的名义调减相关数据。 这场持续一年多的财务造假，最终引来监管重罚。根据处罚事先告知书， 晶华微 拟被罚款1.1亿元 ，实际控制人、时任董事长吕汉泉拟被罚款2300万元，并",
+     "source": "东方财富股票",
+     "zh": "超8000户股东踩雷晶华微！上市4年或遭强制退市 投资者能拿回多少钱？"
+    },
+    {
+     "title": "塞尔维亚全国将哀悼三天",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954272039.html",
+     "pubDate": "Sun, 13 Dec 2026 07:34:56 +0800",
+     "summary": "塞尔维亚看守政府总理马楚特12日说，当天凌晨在塞首都贝尔格莱德郊区发生的 军工 厂爆炸事故已造成11人死亡、1772人就医。塞政府决定将12月13日至15日定为全国哀悼日。 马楚特当天在政府紧急会议后举行的新闻发布会上说，爆炸事故造成严重财产损失，大量房屋受损或被毁。妥善安置受灾居民是政府下一阶段的工作重点之一，塞国家应急指挥部将制定具体方案，为受灾居民提供食品、衣物和住所。 中国驻塞尔维亚大使馆12日证实，受这起爆炸事故波及，邻近的两家中资企业的20余名中方员工受伤，无人死亡。 目前，搜救工作仍在进行，事故具体原因尚未查明，塞检方已介入调查。 来源：新华社 （文章来源：证券时报）",
+     "source": "东方财富股票",
+     "zh": "塞尔维亚全国将哀悼三天"
+    },
+    {
+     "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
+     "link": "https://finance.eastmoney.com/news/1959,202612133954271448.html",
+     "pubDate": "Sun, 13 Dec 2026 07:34:29 +0800",
+     "summary": "当地时间12日，伊朗伊斯兰革命卫队宣布，一架美军MQ-9 无人机 被识别、拦截并击落。事件发生时，该 无人机 侵入了伊朗位于布什尔以南的领空。 伊朗伊斯兰革命卫队警告称，伊朗领空是该国武装力量的“红线”，任何敌方飞行器对该领空的侵犯或违规进入，都将遭到坚决的防空反击。（央视新闻） （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "伊朗称一架美军MQ-9无人机在布什尔以南被击落"
+    },
+    {
+     "title": "突发！乌军北方作战司令部副司令遇袭身亡！塞尔维亚军工厂爆炸事故已致11死1772伤！特朗普签署短期拨款法案",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954271610.html",
+     "pubDate": "Sun, 13 Dec 2026 07:28:44 +0800",
+     "summary": "早上好，先来关注下重要消息。 军工 厂爆炸事故已致11死1772伤，塞尔维亚宣布全国哀悼三天 当地时间12月12日，塞尔维亚看守政府总理马楚特在政府紧急会议后的记者会上表示，当天发生在贝尔格莱德郊区巴里奇的 军工 厂爆炸事故已造成 11人死亡 ，截至当天15时，已有 1772名伤员 寻求医疗救助。塞尔维亚政府决定将12月13日至15日定为全国哀悼日。 马楚特表示，此次爆炸事故造成严重财产损失，大量房屋受损，政府将采取措施妥善安置受灾居民。 贝尔格莱德市长沙皮奇12日宣布，受巴里奇 军工 厂爆炸事故影响，奥布雷诺瓦茨区和丘卡里察区进入紧急状态，相关决定自当天起生效。贝尔格莱德市将取消全国哀悼日期",
+     "source": "东方财富股票",
+     "zh": "突发！乌军北方作战司令部副司令遇袭身亡！塞尔维亚军工厂爆炸事故已致11死1772伤！特朗普签署短期拨款法案"
+    },
+    {
+     "title": "特朗普：梁杰财家属已抵达美国，18日参加葬礼；涉案未成年嫌疑人可能面临一年半拘禁期限过轻，未来仍可能构成威胁，必须尽快修改法律",
+     "link": "https://finance.eastmoney.com/news/11790,202612133954271844.html",
+     "pubDate": "Sun, 13 Dec 2026 07:27:00 +0800",
+     "summary": "央视新闻消息，当地时间12月12日，美国总统特朗普在社交媒体“真实社交”上发文，就中国公民梁杰财遇袭身亡案再次表态。 特朗普称，涉案未成年嫌疑人可能面临的 一年半拘禁期限过轻 ，必须尽快修改有关未成年人犯罪的法律规定。特朗普还称，这名嫌疑人未来仍可能对社会构成威胁，呼吁立即解决这一问题，而非等到类似事件再次发生。 此外，特朗普表示，梁杰财的 家属已抵达美国，并将于18日参加葬礼 。 （文章来源：政事儿）",
+     "source": "东方财富股票",
+     "zh": "特朗普：梁杰财家属已抵达美国，18日参加葬礼；涉案未成年嫌疑人可能面临一年半拘禁期限过轻，未来仍可能构成威胁，必须尽快修改法律"
+    },
+    {
+     "title": "Vance declares end of globalism as he hones populist pitch",
+     "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
+     "pubDate": "Sat, 12 Dec 2026 23:24:37 GMT",
+     "summary": "Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success",
+     "source": "Financial Times",
+     "zh": "Vance declares end of globalism as he hones populist pitch"
+    },
+    {
+     "title": "我国开展个人医保云建设试点",
+     "link": "https://finance.eastmoney.com/news/11790,202612133954271338.html",
+     "pubDate": "Sun, 13 Dec 2026 07:22:36 +0800",
+     "summary": "记者从昨天召开的2026年全国医疗保障工作会议上了解到，截至11月底，国家医保局共检查定点医药机构65万家， 追回医保基金312亿元 。 守好基金安全，最终是为了更好服务群众。 国家医保局介绍，医保部门加快推进数智赋能，建设医保影像云、医保病理云和个人医保云。 近年来，医保部门深化医保码全流程应用， 累计激活人数超13亿 。国家医保局加快编制医保病理云和检验云索引编码规范，实现病理数据跨地域、跨机构精准调取。目前，所有省份完成医保影像云软件部署， 全国累计上传索引数据7.37亿条 ，基本形成国家级医保影像索引数据库，1986家医疗机构具备跨省秒调阅能力。力争2027年底，累计归集影像索引数据超",
+     "source": "东方财富股票",
+     "zh": "我国开展个人医保云建设试点"
+    },
+    {
+     "title": "五家交易所“加时”！这是机遇还是风险？小心掉入“市场先生”的陷阱",
+     "link": "https://fund.eastmoney.com/news/11383,202612133954271140.html",
+     "pubDate": "Sun, 13 Dec 2026 07:17:00 +0800",
+     "summary": "美国 纳斯达克 等5家交易所近期正式启动 每周5天、每天23小时交易制度 。 23小时交易制度，听起来很美，但也有可能成为一种 反向的力量 。在实行T+0和无涨跌幅限制的美股和港股，散户交易量已从多年前占绝大多数份额掉落至目前仅占20%以下。在交易极为便利的情况下，投资者如果无法克服交易的冲动， 很容易演变成一种自我伤害 。 人们容易对短期信息反应过度， 交易过于便利容易诱发鲁莽行事 ，是投资者无法承受之重。对于整个社会来说，最近几十年的经济震荡均以资产泡沫的破裂为开端，脱实向虚往往引发经济危机。普通人的一生太短，不足以从自身经历中真正领会投机的杀伤力，管理层一定不能从制度上为助长太多投机提供",
+     "source": "东方财富资讯",
+     "zh": "五家交易所“加时”！这是机遇还是风险？小心掉入“市场先生”的陷阱"
+    },
+    {
      "title": "“火锅在家吃”带来行业新课题",
      "link": "http://www.eeo.com.cn/2026/1213/1123772.shtml",
      "pubDate": "Sun, 13 Dec 2026 07:13:13 +0800",
@@ -2261,9 +2325,17 @@ window.INDUSTRY_DATA = {
      "title": "环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情",
      "link": "https://stock.eastmoney.com/news/11215,202612133954270561.html",
      "pubDate": "Sun, 13 Dec 2026 07:11:37 +0800",
-     "summary": "刚刚过去的一周， 美联储年内第二次加息 引发金融市场剧烈震荡，叠加投资者对 人工智能 产业融资前景的担忧再度升温，美股三大指数悉数录得显著跌幅。 （标普500指数已经跌回7000点关口，来源：TradingView） 进入下周，全球市场将迎来2026年最后一轮超级议息周。继美联储之后，更多央行有望加入加息行列，美国最新通胀和消费数据也将进一步影响市场对明年加息路径的判断。 与此同时，近期饱受争议的AI投资热潮也将迎来两份极具分量的财报。从大举举债建设 数据中心 的 甲骨文 ，到凭借 存储芯片 涨价赚得盆满钵满的 美光科技 ，投资者将有机会从两个截然不同的角度审视这轮科技投资浪潮。 全球央行“超",
+     "summary": "刚刚过去的一周， 美联储年内第二次加息 引发金融市场剧烈震荡，叠加投资者对 人工智能 产业融资前景的担忧再度升温，美股三大指数悉数录得显著跌幅。 进入下周，全球市场将迎来2026年最后一轮超级议息周。继美联储之后，更多央行有望加入加息行列，美国最新通胀和消费数据也将进一步影响市场对明年加息路径的判断。 与此同时，近期饱受争议的AI投资热潮也将迎来两份极具分量的财报。从大举举债建设 数据中心 的 甲骨文 ，到凭借 存储芯片 涨价赚得盆满钵满的 美光科技 ，投资者将有机会从两个截然不同的角度审视这轮科技投资浪潮。 全球央行“超级加息周”持续 按照日程安排，英国央行、欧洲央行将在北京时间下周四晚间先",
      "source": "东方财富资讯",
      "zh": "环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情"
+    },
+    {
+     "title": "军工厂爆炸事故已致11死1772伤 塞尔维亚宣布全国哀悼三天",
+     "link": "https://finance.eastmoney.com/news/11790,202612133954270722.html",
+     "pubDate": "Sun, 13 Dec 2026 07:07:49 +0800",
+     "summary": "当地时间12月12日，塞尔维亚看守政府总理马楚特在政府紧急会议后的记者会上表示，当天发生在贝尔格莱德郊区巴里奇的 军工 厂爆炸事故已造成11人死亡，截至当天15时，已有1772名伤员寻求医疗救助。塞尔维亚政府决定将12月13日至15日定为全国哀悼日。 马楚特表示，此次爆炸事故造成严重财产损失，大量房屋受损，政府将采取措施妥善安置受灾居民。 贝尔格莱德市长沙皮奇12日宣布，受巴里奇 军工 厂爆炸事故影响，奥布雷诺瓦茨区和丘卡里察区进入紧急状态，相关决定自当天起生效。 贝尔格莱德市将取消全国哀悼日期间的文化及其他活动，并对贝尔格莱德会展中心进行改造，为受灾民众提供援助。 塞尔维亚前总统、前进党议会",
+     "source": "东方财富资讯",
+     "zh": "军工厂爆炸事故已致11死1772伤 塞尔维亚宣布全国哀悼三天"
     },
     {
      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -2290,6 +2362,14 @@ window.INDUSTRY_DATA = {
      "zh": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?"
     },
     {
+     "title": "“订单排到明年3月”！百亿级市场“机”会来了",
+     "link": "https://finance.eastmoney.com/news/1348,202612133954265592.html",
+     "pubDate": "Sun, 13 Dec 2026 06:17:37 +0800",
+     "summary": "数据显示，2026年，我国家用康复辅具市场规模预计达 568亿元 ，康复 机器人 市场规模预计 超18亿元 。 养老科技产品受到越来越多老人欢迎，相关企业的订单也显著增长。上海一家企业生产的一款智能防抖手环， 订单已经排到了明年三月份 。 近期，国家发展改革委、民政部、国家卫生健康委、 教育 部四部门联合印发《“一老一小”服务体系建设实施方案》，明确提出鼓励发展适合养老场景的服务 机器人 、 智能穿戴 设备等新产品，支持在社区等场景设置体验区。政策东风之下，养老科技产品正加速走进老年人生活。 在上海市闵行区一个为老服务中心，不少养老科技产品已经开始为老人服务。助浴室里，工作人员展示了一款洗澡 ",
+     "source": "东方财富资讯",
+     "zh": "“订单排到明年3月”！百亿级市场“机”会来了"
+    },
+    {
      "title": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ",
      "link": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 12 Dec 2026 17:13:29 -0500",
@@ -2312,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "新一轮科技革命和产业变革向纵深推进，前沿技术呈现加速突破、交叉融合和群体跃升态势，不断催生新的产业方向。 习近平总书记 指出：“培育发展未来产业，对于我们抢占科技和产业制高点、牢牢把握发展主动权，对于发展新质生产力、建设现代化产业体系，对于提高人民生活品质、促进人的全面发展和社会全面进步，都具有重要意义。”这一重要论断从战略和全局高度深刻揭示了未来产业的极端重要性。深入理解和把握其内涵和演进方向，发挥优势探索符合我国国情的未来产业发展路径，能够为我国应对风险挑战、把握发展主动权、塑造长期竞争优势注入强劲动力。 理解演进趋势和成长逻辑 未来产业由前沿技术驱动，整体处于孕育萌发阶段或产业化初期，具",
      "source": "东方财富资讯",
      "zh": "经济日报：未来产业是塑造长期竞争优势的关键"
-    },
-    {
-     "title": "Vance declares end of globalism as he hones populist pitch",
-     "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
-     "pubDate": "Sat, 12 Dec 2026 20:41:44 GMT",
-     "summary": "Vice-president’s address to business executives will mark a break from decades of Republican economic orthodoxy",
-     "source": "Financial Times",
-     "zh": "Vance declares end of globalism as he hones populist pitch"
     },
     {
      "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
@@ -2416,78 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "21世纪经济报道记者肖夏 上海报道 12月11日，21世纪经济报道2026新消费大会在上海举行。 会上，中邮证券副总裁、首席经济学家黄付生发表题为“以政策之进，促消费之暖——消费扩容的增量逻辑”的演讲。",
      "source": "经济观察网",
      "zh": "中邮证券黄付生：消费有望回到前期高点 未来要扩大服务型消费"
-    },
-    {
-     "title": "Iran expands attacks to throttle Gulf oil exports",
-     "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
-     "pubDate": "Sat, 12 Dec 2026 14:00:06 GMT",
-     "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
-     "source": "Financial Times",
-     "zh": "Iran expands attacks to throttle Gulf oil exports"
-    },
-    {
-     "title": "一年多生30万个娃！辅助生殖进医保",
-     "link": "http://www.eeo.com.cn/2026/1212/1123699.shtml",
-     "pubDate": "Sat, 12 Dec 2026 21:52:12 +0800",
-     "summary": "据央视新闻报道，记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局全面将适宜的辅助生殖项目纳入医保报销范围，2026年1—11月全国医保辅助生殖共惠及334.34万人次，涉及152.03万名参保人员，辅助生殖直接医保基金支出38.16亿元，支持诞生新生儿达31.73万人。 国家医保局稳步提升住院分娩医疗费用保障水平，全国基本实现生育保险政策范围内住院分娩“无自付”，有力减轻参保群众生育分娩费用负担。",
-     "source": "经济观察网",
-     "zh": "一年多生30万个娃！辅助生殖进医保"
-    },
-    {
-     "title": "财政部：要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲",
-     "link": "https://finance.eastmoney.com/news/1345,202612123954246459.html",
-     "pubDate": "Sat, 12 Dec 2026 21:33:34 +0800",
-     "summary": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议，传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。 会议指出，习近平总书记在中央经济工作会议上的重要讲话，全面总结2026年经济工作，深刻分析当前国内外形势，系统部署2027年工作，具有很强的政治性、思想性、指导性，为做好经济财政工作指明了前进方向、提供了根本遵循。财政部门要深入学习领会习近平总书记重要讲话精神，切实增强做好经济财政工作的责任感使命感，进一步把思想、认识、行动统一到党中央对形势的科学判断上来，把中央经济工作会议各项部署不折不扣落实到研究预算安排、实施财政政策、推进财税改革等全过程、各方面，扎实做好今年财政工作收官和",
-     "source": "东方财富资讯",
-     "zh": "财政部：要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲"
-    },
-    {
-     "title": "“并不特别关注股市”！华尔街热议沃什这句话：2018会再现吗？",
-     "link": "https://wallstreetcn.com/articles/3787962",
-     "pubDate": "Sat, 12 Dec 2026 20:52:15 +0800",
-     "summary": "美联储主席沃什一句“我不会说我对股市本身特别关注”，迅速引发华尔街热议。 这番表态不禁让人想起2018年第四季度：当时，鲍威尔领导下的美联储坚持鹰派立场，即使股市大幅下跌、金融条件持续收紧，仍继续加息，最终在2019年初转向。 12月9日，在最新一次FOMC新闻发布会上，沃什表示，相比股市本身，他更关注金融市场整体状况，通过债券、外汇和大宗商品等多个市场衡量金融条件。这意味着，股市涨跌并非其判断货币政策的核心依据，也让市场开始质疑美联储是否还会在股市承压时及时出手。 2018年的经历让这种担忧更具现实意味。当年，美联储持续加息和缩表，市场调整逐渐演变为金融条件收紧，最终促使政策立场发生转变。 ",
-     "source": "华尔街见闻",
-     "zh": "“并不特别关注股市”！华尔街热议沃什这句话：2018会再现吗？"
-    },
-    {
-     "title": "突然！一年16倍的大牛股 实控人被立案调查！",
-     "link": "https://stock.eastmoney.com/news/11215,202612123954243427.html",
-     "pubDate": "Sat, 12 Dec 2026 20:30:33 +0800",
-     "summary": "曾经15连板，一年大涨16倍，震惊市场的 天普股份 ，遇到了大麻烦。 12月11日， 天普股份 公告称，因 涉嫌信息披露违法违规 ，证监会决定对公司实际控制人、董事长杨龚轶凡，控股股东一致行动人中昊芯英，以及原实际控制人尤建义立案。 股价曾1年暴涨16倍 公开资料显示， 天普股份 的主营业务是 汽车 用高分子材料流体管路系统和密封系统零件及总成的研发、生产及销售。公司的主要产品是 汽车 用高分子流体管路系统、密封系统零件及总成。 在2025年，天普股份曾是A股最亮眼的公司之一。根据Wind统计，公司全年股价大涨 1645.35% ，并在当年8月至9月期间创下一波15连板的纪录。 起因是公司的 ",
-     "source": "东方财富资讯",
-     "zh": "突然！一年16倍的大牛股 实控人被立案调查！"
-    },
-    {
-     "title": "12月12日晚间央视新闻联播要闻集锦",
-     "link": "https://finance.eastmoney.com/news/1345,202612123954241911.html",
-     "pubDate": "Sat, 12 Dec 2026 20:20:13 +0800",
-     "summary": "今日摘要 1、习近平总书记在中央经济工作会议上的重要讲话，在中央和国家机关广大党员干部中引发热烈反响。大家表示，要更加紧密团结在以习近平同志为核心的党中央周围，凝心聚力、真抓实干，以实际行动迎接党的二十一大胜利召开。 2、我国将实施多项举措，推动明年经济持续向新向优向好。 3、系列报道【学习贯彻五中全会精神在基层】今天来看，北京西城、广东广州聚焦企业发展、百姓所急所盼，推动全会精神落地落实、见行见效。 4、各地一批重大工程项目建设扎实推进，助力高质量发展。 5、我国北斗应用规模持续向 新能源 、新基建、 新消费 等领域拓展。 6、国际社会高度期待习近平主席出席二十国集团领导人第二十一次峰会。 ",
-     "source": "东方财富资讯",
-     "zh": "12月12日晚间央视新闻联播要闻集锦"
-    },
-    {
-     "title": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数",
-     "link": "https://wallstreetcn.com/articles/3787964",
-     "pubDate": "Sat, 12 Dec 2026 20:19:07 +0800",
-     "summary": "OpenAI确认，其首款消费级硬件设备的公开亮相将推迟至2027年，而非此前规划的2026年。这一调整发生在公司筹备IPO的关键节点，外界对这款与前苹果设计师Jony Ive联合开发的神秘产品的关注也随之升温。 据《财富》杂志独家报道，OpenAI已向该媒体确认，公司不再计划在2026年内揭晓该设备。销售时间窗口仍维持在2027年，推迟的仅是产品发布与亮相环节。OpenAI拒绝就推迟原因进一步置评。 在上周五一场围绕GPT-6.3 Astra模型的媒体发布会上，CEO Sam Altman罕见回应了记者关于该设备的提问。他表示，\"真正意义上的全新形态产品十分罕见\"，并请求媒体不要报道可能出现的",
-     "source": "华尔街见闻",
-     "zh": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数"
-    },
-    {
-     "title": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
-     "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-     "pubDate": "Sat, 12 Dec 2026 12:00:01 GMT",
-     "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
-     "source": "CNBC",
-     "zh": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana"
-    },
-    {
-     "title": "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
-     "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
-     "pubDate": "Sat, 12 Dec 2026 12:00:01 GMT",
-     "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
-     "source": "CNBC",
-     "zh": "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres"
     }
    ]
   },

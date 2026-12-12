@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 05:52:08",
+ "generated_at": "2026/12/13 06:12:00",
  "recent_days": 7,
  "industries": [
   {
@@ -258,14 +258,6 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
-     "title": "Is the US Running Out of People to Build Datacenters?",
-     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
-     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
-     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
-     "source": "SemiAnalysis",
-     "zh": "Is the US Running Out of People to Build Datacenters?"
-    },
-    {
      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
      "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
      "pubDate": "Sat, 12 Dec 2026 06:20:59 GMT",
@@ -346,28 +338,12 @@ window.INDUSTRY_DATA = {
      "zh": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip"
     },
     {
-     "title": "ecsn predicts growth for early 2027 but slow in second half",
-     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 17:01:10 +0000",
-     "summary": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "ecsn predicts growth for early 2027 but slow in second half"
-    },
-    {
      "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
      "pubDate": "Fri, 11 Dec 2026 16:00:55 +0000",
      "summary": "An AI accelerator can perform enormous numbers of calculations, but it can only work as fast as its memory supplies the data. Making the transistors smaller can improve the compute engine. Moving memory closer and giving it a wider connection can improve how much of that engine gets used. That secon",
      "source": "SemiWiki",
      "zh": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race"
-    },
-    {
-     "title": "Antaris space AI company raises $3m investment for expansion",
-     "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 15:35:45 +0000",
-     "summary": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
-     "source": "Electronics Weekly",
-     "zh": "Antaris space AI company raises $3m investment for expansion"
     },
     {
      "title": "Sabi and AMD Control AI with Your Thoughts",
@@ -378,44 +354,12 @@ window.INDUSTRY_DATA = {
      "zh": "Sabi and AMD Control AI with Your Thoughts"
     },
     {
-     "title": "Dissension In Comms",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dissension-in-comms-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 14:20:12 +0000",
-     "summary": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Dissension In Comms"
-    },
-    {
      "title": "Panther Lake: Intel’s First Chip on 18A",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/",
      "pubDate": "Fri, 11 Dec 2026 14:00:26 +0000",
      "summary": "A processor launch makes years of engineering look like a single event. Intel Technology’s Talking Tech documentary The Making of Panther Lake stretches that moment back out, following the chip that became Intel Core Ultra Series 3 from product planning to its first customer shipment. Interviews rec",
      "source": "SemiWiki",
      "zh": "Panther Lake: Intel’s First Chip on 18A"
-    },
-    {
-     "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
-     "link": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 11:20:12 +0000",
-     "summary": "Raytheon has completed a 23,000 square-foot expansion of its radar manufacturing facility in Andover, Massachusetts. Supported by a $53 million capital investment, it will speed production of its Lower Tier […] The post Raytheon completes radar manufacturing facility expansion for LTAMDS appeared fi",
-     "source": "Electronics Weekly",
-     "zh": "Raytheon completes radar manufacturing facility expansion for LTAMDS"
-    },
-    {
-     "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
-     "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:52 +0000",
-     "summary": "The UK Space Agency (UKSA) is making a call for proposals to deliver what it describes as a critical PNT (Position, Navigation and Timing) capability for hydrographic studies. For example, […] The post UK Space Agency calls for proposals to update hydrographic PNT capability appeared first on Electr",
-     "source": "Electronics Weekly",
-     "zh": "UK Space Agency calls for proposals to update hydrographic PNT capability"
-    },
-    {
-     "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:37 +0000",
-     "summary": "The most popular articles on the site cover electric propulsion for hydrogen-powered aircraft, UK semiconductor funding increasing sixfold, and Nscale postponing its IPO to Q1 2027. The post Most Read – Elektra winners, TSMC fab, Airbus and Toshiba appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba"
     },
     {
      "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
@@ -496,6 +440,54 @@ window.INDUSTRY_DATA = {
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
+    },
+    {
+     "title": "Closing The Silicon Photonics Verification Gap",
+     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
+     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
+     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Closing The Silicon Photonics Verification Gap"
+    },
+    {
+     "title": "A Little AI Goes A Long Way",
+     "link": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
+     "pubDate": "Thu, 10 Dec 2026 08:04:39 +0000",
+     "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "A Little AI Goes A Long Way"
+    },
+    {
+     "title": "Scaling Data Centers Exposes An Interconnect Gap",
+     "link": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
+     "pubDate": "Thu, 10 Dec 2026 08:02:49 +0000",
+     "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Scaling Data Centers Exposes An Interconnect Gap"
+    },
+    {
+     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
+     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
+     "source": "Semiconductor Today",
+     "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
+    },
+    {
+     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
+     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
+     "source": "Semiconductor Today",
+     "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
+    },
+    {
+     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
+     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
+     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
+     "source": "Semiconductor Today",
+     "zh": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects"
     }
    ]
   },
@@ -1394,6 +1386,14 @@ window.INDUSTRY_DATA = {
      "zh": "Falling Object with Air Resistance"
     },
     {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
+    },
+    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1424,6 +1424,14 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1498,28 +1506,20 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
-     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
-     "source": "SpaceNews",
-     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
     },
     {
-     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
-     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
-     "source": "Spaceflight Now",
-     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
-    },
-    {
-     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
-     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
     }
    ]
   },
@@ -1746,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "I found re-used images in Alzheimer's papers",
+     "link": "https://science.caseyhandmer.com/alzheimers/",
+     "pubDate": "Sat, 12 Dec 2026 21:44:48 +0000",
+     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 10 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "I found re-used images in Alzheimer's papers"
+    },
+    {
+     "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+     "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+     "pubDate": "Sat, 12 Dec 2026 21:35:37 +0000",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50869920 Points: 8 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
+    },
+    {
      "title": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)",
      "link": "https://www.techmeme.com/261212/p19#a261212p19",
      "pubDate": "Sat, 12 Dec 2026 16:26:04 -0500",
@@ -1757,15 +1773,23 @@ window.INDUSTRY_DATA = {
      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
      "pubDate": "Sat, 12 Dec 2026 21:13:04 +0000",
-     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 15 # Comments: 0",
      "source": "Hacker News",
      "zh": "Zinc: An OCaml Bytecode CPU on FPGA"
+    },
+    {
+     "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+     "link": "https://100toolkit.com/blog/uvb-76/",
+     "pubDate": "Sat, 12 Dec 2026 21:12:56 +0000",
+     "summary": "Article URL: https://100toolkit.com/blog/uvb-76/ Comments URL: https://news.ycombinator.com/item?id=50869673 Points: 16 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "AI has cracked Russia's doomsday radio, the most famous numbers station"
     },
     {
      "title": "Claude Ultra Plan now only 10x Pro",
      "link": "https://claude.com/pricing",
      "pubDate": "Sat, 12 Dec 2026 21:12:15 +0000",
-     "summary": "Article URL: https://claude.com/pricing Comments URL: https://news.ycombinator.com/item?id=50869666 Points: 10 # Comments: 1",
+     "summary": "Article URL: https://claude.com/pricing Comments URL: https://news.ycombinator.com/item?id=50869666 Points: 28 # Comments: 13",
      "source": "Hacker News",
      "zh": "Claude Ultra Plan now only 10x Pro"
     },
@@ -1773,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "The Making of a Market Maker (2025)",
      "link": "https://colossus.com/article/thomas-peterffy-market-maker/",
      "pubDate": "Sat, 12 Dec 2026 20:57:52 +0000",
-     "summary": "Article URL: https://colossus.com/article/thomas-peterffy-market-maker/ Comments URL: https://news.ycombinator.com/item?id=50869526 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://colossus.com/article/thomas-peterffy-market-maker/ Comments URL: https://news.ycombinator.com/item?id=50869526 Points: 5 # Comments: 0",
      "source": "Hacker News",
      "zh": "The Making of a Market Maker (2025)"
     },
@@ -1786,36 +1810,12 @@ window.INDUSTRY_DATA = {
      "zh": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&apos;s Lovot, Sharp&apos;s Poketomo, and more (Bloomberg)"
     },
     {
-     "title": "Is your son giving his computer an allowance?",
-     "link": "https://dennis.text-incubation.com/",
-     "pubDate": "Sat, 12 Dec 2026 20:15:32 +0000",
-     "summary": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 36 # Comments: 14",
-     "source": "Hacker News",
-     "zh": "Is your son giving his computer an allowance?"
-    },
-    {
-     "title": "Deconstructing Creativity [pdf]",
-     "link": "https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf",
-     "pubDate": "Sat, 12 Dec 2026 20:03:57 +0000",
-     "summary": "Article URL: https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf Comments URL: https://news.ycombinator.com/item?id=50869011 Points: 7 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Deconstructing Creativity [pdf]"
-    },
-    {
      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
      "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
      "pubDate": "Sat, 12 Dec 2026 20:00:00 +0000",
      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
      "source": "TechCrunch",
      "zh": "Done obsessing over Spotify Wrapped? Meet the copycats"
-    },
-    {
-     "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
-     "link": "https://github.com/victorcarrico/oiapeda",
-     "pubDate": "Sat, 12 Dec 2026 19:07:04 +0000",
-     "summary": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol Comments URL: https://news.ycombinator.com/item?id=50868442 Points: 16 # Comments: 8",
-     "source": "Hacker News",
-     "zh": "Show HN: OiaPeda, a tiny jukebox on your home WiFi"
     },
     {
      "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
@@ -1994,6 +1994,30 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Android Auto's new redesign is available in a limited beta",
+     "link": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
+     "pubDate": "Sat, 12 Dec 2026 23:02:02 +0100",
+     "summary": "Back in May this year, Google showed a teaser for a major UI overhaul of Android Auto, dubbed by some Cielo (although we can't say for sure that name will officially stick). Well, eager users can technically now test the pretty new UX if they want to and meet certain criteria. We'll cover that in a ",
+     "source": "GSMArena",
+     "zh": "Android Auto's new redesign is available in a limited beta"
+    },
+    {
+     "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
+     "link": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
+     "pubDate": "Sat, 12 Dec 2026 22:00:00 +0000",
+     "summary": "Is your MacBook Pro's battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.",
+     "source": "Engadget",
+     "zh": "How much does it cost to replace an out-of-warranty MacBook Pro battery?"
+    },
+    {
+     "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
+     "link": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
+     "pubDate": "Sat, 12 Dec 2026 21:45:00 +0000",
+     "summary": "In the early '00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.",
+     "source": "Engadget",
+     "zh": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how"
+    },
+    {
      "title": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
      "link": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/",
      "pubDate": "Sat, 12 Dec 2026 21:33:21 +0000",
@@ -2034,28 +2058,12 @@ window.INDUSTRY_DATA = {
      "zh": "What is considered a midrange graphics card?"
     },
     {
-     "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
-     "link": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
-     "pubDate": "Sat, 12 Dec 2026 20:30:00 +0000",
-     "summary": "Don't forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.",
-     "source": "Engadget",
-     "zh": "Your iPhone can work with CarPlay to track your parking spots — here's how"
-    },
-    {
      "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
      "link": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/",
      "pubDate": "Sat, 12 Dec 2026 20:30:00 +0000",
      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Let’s say you’re driving home from a long day at the office. Your drive is 30 minutes, but your playlist",
      "source": "9to5Mac",
      "zh": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute"
-    },
-    {
-     "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
-     "link": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
-     "pubDate": "Sat, 12 Dec 2026 20:15:00 +0000",
-     "summary": "The Windows Settings app and Control Panel have always felt at odds, but there's a way to get the most useful settings in one place.",
-     "source": "Engadget",
-     "zh": "Windows has a hidden \"God Mode\" you can access from your desktop"
     },
     {
      "title": "Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware",
@@ -2210,14 +2218,6 @@ window.INDUSTRY_DATA = {
      "zh": "2026 全球主流 AI 大模型实测盘点"
     },
     {
-     "title": "Motorola Signature 27 gets taken apart on video, here's how repairable it is",
-     "link": "https://www.gsmarena.com/motorola_signature_27_gets_taken_apart_on_video_heres_how_repairable_it_is-news-75882.php",
-     "pubDate": "Sat, 12 Dec 2026 07:07:02 +0100",
-     "summary": "The Motorola Signature 27 has been available for a few weeks now, so it's time for the YouTube channel PBKreviews to take it apart on video to show what's inside and how easy it is to repair. Spoiler alert: the phone gets a repairability score of 6.5 out of 10. It gets 1.5/2 for organization and len",
-     "source": "GSMArena",
-     "zh": "Motorola Signature 27 gets taken apart on video, here's how repairable it is"
-    },
-    {
      "title": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video",
      "link": "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
      "pubDate": "Fri, 11 Dec 2026 23:15:20 +0000",
@@ -2241,6 +2241,38 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "pubDate": "Sat, 12 Dec 2026 22:01:53 GMT",
+     "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+     "source": "CNBC",
+     "zh": "Trump signs funding bill to avoid government shutdown"
+    },
+    {
+     "title": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954259886.html",
+     "pubDate": "Sun, 13 Dec 2026 05:58:47 +0800",
+     "summary": "也门海岸警卫队12日发表声明说，胡塞武装当天下午袭击其位于亚丁市塔瓦希区的总部及巡逻艇码头，造成人员伤亡和“严重财产损失”。 声明说，也门海岸警卫队此前拦截并扣押一艘涉嫌关联走私网络的船只。该走私网络涉嫌向胡塞武装走私燃料、武器、军事装备和导弹零部件。 一名也门政府消息人士12日表示，胡塞武装当天对也门海岸警卫队总部的袭击造成4名士兵死亡、7名士兵受伤，另有2人失踪。另据亚丁当地一名安全部门消息人士透露，胡塞武装对亚丁总统府和海岸警卫队总部发动弹道导弹袭击。 2014年，胡塞武装夺取也门首都萨那，也门政府被迫迁至南部城市亚丁。2015年，沙特主导的多国联军介入也门冲突，支持也门政府打击胡塞武装",
+     "source": "东方财富股票",
+     "zh": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡"
+    },
+    {
+     "title": "以色列总理任命新任驻美大使",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954259656.html",
+     "pubDate": "Sun, 13 Dec 2026 05:52:08 +0800",
+     "summary": "当地时间12月12日，据美国方面消息，以色列总理埃森科特当天任命现任以色列驻德国大使罗恩·普罗索尔为新任驻美国大使。以色列官员表示，这项任命由埃森科特和新任外交部长拉皮德共同决定。 据悉，普罗索尔现年68岁，是一名资深职业外交官，曾担任以色列外交部总司长、以色列常驻联合国代表及驻英国大使。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "以色列总理任命新任驻美大使"
+    },
+    {
+     "title": "“有奖发票+票根联动”密集落地 财政资金撬动持续消费循环",
+     "link": "https://finance.eastmoney.com/news/1352,202612123954252933.html",
+     "pubDate": "Sun, 13 Dec 2026 05:12:05 +0800",
+     "summary": "近期，广西、河南、江苏、海南、重庆、福建、四川等多地密集启动 “有奖发票+票根经济”联动促消费活动 。与以往一次性发钱拉动短期消费不同，这轮政策以数电发票作为开票依据，用红包和票根把激励导入下一次实体消费，让财政补贴变成持续的消费循环。 此前，财政部、商务部、税务总局联合发布的《关于开展有奖发票试点工作的通知》明确，试点城市从地市级及以上城市中产生，各省按名额推荐，直辖市单列，实施期为6个月；个人消费者凭票面金额不低于100元的发票参与抽奖，单张发票奖项金额原则上不超过800元。中央财政对试点城市分档安排奖补资金。 随着试点时间的结束，各地根据实际情况对政策进行了细化，持续带动消费。比如，四川",
+     "source": "东方财富股票",
+     "zh": "“有奖发票+票根联动”密集落地 财政资金撬动持续消费循环"
+    },
     {
      "title": "青海果洛玛沁来沪推介文旅好物 现场签约采购额618万元",
      "link": "https://finance.eastmoney.com/news/1373,202612123954254991.html",
@@ -2290,14 +2322,6 @@ window.INDUSTRY_DATA = {
      "zh": "国家统计局：防治统计造假 加强对扩大内需、就业、经济转型等方面的统计监测"
     },
     {
-     "title": "轻资产狂奔 行业加速分层 机构展望2026年券业成绩单",
-     "link": "https://stock.eastmoney.com/news/11215,202612123954255252.html",
-     "pubDate": "Sun, 13 Dec 2026 03:58:00 +0800",
-     "summary": "2026年收官在即，证券行业将交出一份怎样的成绩单？已有券商分析师进行了展望。 此前，中证协未经审计数据显示，上半年150家券商合计实现营业收入3298.10亿元，同比增长31.38%；净利润1386.64亿元，同比增长23.5%。 东吴证券 非银首席分析师孙婷预计，中性假设下2026年行业 净利润将同比增长26% ，轻资产业务增长确定性更强，自营仍是最大不确定性来源。 轻资产业务增长确定性强 从收入结构看，孙婷预计2026年经纪业务收入同比增长28%，投行业务增长29%，资本中介业务收入增长29%，资管业务增长20%，自营同比增长15%。 “总体来看， 轻资产业务增长确定性更强，自营业务仍是",
-     "source": "东方财富股票",
-     "zh": "轻资产狂奔 行业加速分层 机构展望2026年券业成绩单"
-    },
-    {
      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 19:50:00 GMT",
@@ -2314,14 +2338,6 @@ window.INDUSTRY_DATA = {
      "zh": "SA Asks: What should Tesla investors be watching for near term?"
     },
     {
-     "title": "肯尼亚举行国家独立日庆典活动",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954259526.html",
-     "pubDate": "Sun, 13 Dec 2026 03:18:37 +0800",
-     "summary": "当日是肯尼亚国家独立日，肯尼亚政府在首都内罗毕尼亚约体育场举行庆典活动，庆祝肯独立63周年。1963年12月12日，肯尼亚脱离英国殖民统治获得独立。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "肯尼亚举行国家独立日庆典活动"
-    },
-    {
      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 19:16:00 GMT",
@@ -2336,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "U.S. govt. shutdown averted as Trump signs short-term funding bill"
-    },
-    {
-     "title": "特朗普签署短期拨款法案 避免美国政府停摆",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954259413.html",
-     "pubDate": "Sun, 13 Dec 2026 02:58:56 +0800",
-     "summary": "当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。 美国国会参议院11日晚在午夜拨款截止期限前数小时通过该法案。随着民主党在11月中期选举中赢得国会两院多数席位，新一轮政府拨款谈判将在民主党掌控国会后展开。 根据该法案，美国退伍军人事务部、军事建设项目及国会立法部门将获得本财年全年拨款，其余政府部门的拨款将于明年3月到期。特朗普当天对记者表示，美国政府不会停摆。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "特朗普签署短期拨款法案 避免美国政府停摆"
     },
     {
      "title": "These investors didn’t blink when their retirement accounts fell 30%",
@@ -2472,14 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "今日摘要 1、习近平总书记在中央经济工作会议上的重要讲话，在中央和国家机关广大党员干部中引发热烈反响。大家表示，要更加紧密团结在以习近平同志为核心的党中央周围，凝心聚力、真抓实干，以实际行动迎接党的二十一大胜利召开。 2、我国将实施多项举措，推动明年经济持续向新向优向好。 3、系列报道【学习贯彻五中全会精神在基层】今天来看，北京西城、广东广州聚焦企业发展、百姓所急所盼，推动全会精神落地落实、见行见效。 4、各地一批重大工程项目建设扎实推进，助力高质量发展。 5、我国北斗应用规模持续向 新能源 、新基建、 新消费 等领域拓展。 6、国际社会高度期待习近平主席出席二十国集团领导人第二十一次峰会。 ",
      "source": "东方财富资讯",
      "zh": "12月12日晚间央视新闻联播要闻集锦"
-    },
-    {
-     "title": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数",
-     "link": "https://wallstreetcn.com/articles/3787964",
-     "pubDate": "Sat, 12 Dec 2026 20:19:07 +0800",
-     "summary": "OpenAI确认，其首款消费级硬件设备的公开亮相将推迟至2027年，而非此前规划的2026年。这一调整发生在公司筹备IPO的关键节点，外界对这款与前苹果设计师Jony Ive联合开发的神秘产品的关注也随之升温。 据《财富》杂志独家报道，OpenAI已向该媒体确认，公司不再计划在2026年内揭晓该设备。销售时间窗口仍维持在2027年，推迟的仅是产品发布与亮相环节。OpenAI拒绝就推迟原因进一步置评。 在上周五一场围绕GPT-6.3 Astra模型的媒体发布会上，CEO Sam Altman罕见回应了记者关于该设备的提问。他表示，\"真正意义上的全新形态产品十分罕见\"，并请求媒体不要报道可能出现的",
-     "source": "华尔街见闻",
-     "zh": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/13 07:12:08",
+ "generated_at": "2026/12/13 07:31:57",
  "recent_days": 7,
  "industries": [
   {
@@ -257,14 +257,6 @@
    "total": 9,
    "items": [
     {
-     "title": "Is the US Running Out of People to Build Datacenters?",
-     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
-     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
-     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
-     "source": "SemiAnalysis",
-     "zh": "Is the US Running Out of People to Build Datacenters?"
-    },
-    {
      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
      "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
      "pubDate": "Sat, 12 Dec 2026 06:20:59 GMT",
@@ -495,6 +487,14 @@
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
+    },
+    {
+     "title": "Closing The Silicon Photonics Verification Gap",
+     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
+     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
+     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Closing The Silicon Photonics Verification Gap"
     }
    ]
   },
@@ -1393,6 +1393,14 @@
      "zh": "Falling Object with Air Resistance"
     },
     {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
+    },
+    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1423,6 +1431,14 @@
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1497,28 +1513,20 @@
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
-     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
-     "source": "SpaceNews",
-     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
     },
     {
-     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
-     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
-     "source": "Spaceflight Now",
-     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
-    },
-    {
-     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
-     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
     }
    ]
   },
@@ -1745,6 +1753,38 @@
    "total": 18,
    "items": [
     {
+     "title": "OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
+     "link": "https://www.huxiu.com/article/4913057.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 07:17:38 +0800",
+     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜》 关于OpenAI数学团队解散的传闻还没平息，奥特曼又向数学界送上了一份新的「大礼包」。 就在刚刚，OpenAI在GitHub上公开了12篇数学研究预印本，宣称证明了包括黎曼猜想、abc猜想和Schanuel猜想在内的一系列长期悬而未决的数学难题。 奥特曼顺手转发了研究负责人Dan Roberts的推文，言简意赅地留了一个词： 「enjoy!」 这事儿放在时间线上看，实在有点戏剧性。因为就在两天前，海外还在疯传OpenAI数学团队「解散」的消息。 爆料博主@nihi",
+     "source": "虎嗅",
+     "zh": "OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜"
+    },
+    {
+     "title": "汽车工业基本功，并不会因AI到来而失去价值",
+     "link": "https://www.huxiu.com/article/4913056.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 07:11:16 +0800",
+     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 过去几年，中国汽车产业最引以为傲的是速度。 新车开发周期不断缩短，智能驾驶功能加速迭代，新能源汽车迅速走向海外。如今，随着人工智能进入汽车研发、制造乃至经营管理的各个环节，这种速度还有进一步提升的可能。 但如果越来越多的汽车企业都能够借助AI加快技术创新，那么速度本身还能在多大程度上构成竞争优势？ 2026年12月10日，第五届汽车技术与装备发展论坛“智见对话”CTO技术领航者访谈在北京举行，主题是“AI时代，中国汽车靠什么赢下半场”。 来自监管指导机构、检测机构以及赛力斯、小鹏、长城、理想、广汽、长安、小米、零跑等汽",
+     "source": "虎嗅",
+     "zh": "汽车工业基本功，并不会因AI到来而失去价值"
+    },
+    {
+     "title": "继首站泰国后：小米米家空调「数字抽真空」服务官宣在马来西亚上线",
+     "link": "https://www.ithome.com/1/041/064.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:10:28 GMT",
+     "summary": "IT之家 12 月 13 日消息，小米集团大家电部总经理单联瑜昨日宣布， 米家空调数字抽真空服务在马来西亚正式上线 。 单联瑜表示，2026 年， 米家空调在马来西亚的销量同比增长 314% 。小米正在加快脚步，把这项服务覆盖到更多海外市场，后续进展自己也会持续跟大家同步。 据小米官方介绍，科学抽真空可减少制冷 / 制热效果差、噪音大等问题，让空调运行更稳定更健康。参考IT之家此前报道，小米集团大家电部总经理单联瑜在 6 月 15 日发文，谈及了小米空调在 2026 年做的三件非常重要的事情， 并分享了自己的两个判断 ： 从 27 年开始，一定会有更多的品牌和产品系列采用「纯热泵技术」 从 2",
+     "source": "IT之家",
+     "zh": "继首站泰国后：小米米家空调「数字抽真空」服务官宣在马来西亚上线"
+    },
+    {
+     "title": "大模型与电动车都是“飞刀”",
+     "link": "https://www.huxiu.com/article/4913055.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 07:09:32 +0800",
+     "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “现在市场上的大模型很多，10年后能活下来的一定不会超过10%，所以这是个九死一生的游戏（这是我猜的）…AI确实厉害，它大幅度地提高效率。但是，那些没完蛋的很可能就是下一个Google、amazon…AI在改变世界是不争的事实，对吧？!that's a fact!” ——段永平 看3条资讯： 1、12月3日，MiniMax发布新一代旗舰模型M4，2.74万亿总参数、单Token激活660亿参数、百万Token上下文、30项主流评测中拿下27项开源第一，等等。M4重新回到国产大模型第一梯队的讨论中了，创始人闫俊杰12月6日也说M4“目前可能是国",
+     "source": "虎嗅",
+     "zh": "大模型与电动车都是“飞刀”"
+    },
+    {
      "title": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明",
      "link": "https://www.ithome.com/1/041/063.htm",
      "pubDate": "Sat, 12 Dec 2026 23:08:05 GMT",
@@ -1793,12 +1833,20 @@
      "zh": "天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型"
     },
     {
-     "title": "《GTA6》演员：如果 Rockstar 延后新版《GTAOL》上线时间，开发团队有望获得更多精力投入单人 DLC",
-     "link": "https://www.ithome.com/1/041/058.htm",
-     "pubDate": "Sat, 12 Dec 2026 22:53:39 GMT",
-     "summary": "IT之家 12 月 13 日消息，Rockstar 可能要到 2027 年夏季甚至更晚才会推出新一代《GTA Online》。这一消息令部分玩家感到失望，但也有不少玩家更希望 Rockstar 为《GTA 6》推出单人剧情 DLC。对此，在《GTA 6》中饰演毒品交易角色 Raymond 的 Jaime Lincoln Smith 在接受内容创作者 andersonburak 采访时，对此进行了讨论。 Smith 透露，自己在大约 3 年时间里参与了 7 次配音录制。相比之下，饰演主角 Jason 和 Lucia 的演员在游戏正式推出前，参与项目的时间长达约 7 年。考虑到 Raymond 在",
-     "source": "IT之家",
-     "zh": "《GTA6》演员：如果 Rockstar 延后新版《GTAOL》上线时间，开发团队有望获得更多精力投入单人 DLC"
+     "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+     "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+     "pubDate": "Sat, 12 Dec 2026 22:26:36 +0000",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 5 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Algebraic Independence of Odd Zeta Values [pdf]"
+    },
+    {
+     "title": "BMDS – Bare Metal Do Stuff",
+     "link": "https://github.com/jthwho/bmds",
+     "pubDate": "Sat, 12 Dec 2026 22:17:45 +0000",
+     "summary": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 5 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "BMDS – Bare Metal Do Stuff"
     },
     {
      "title": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&apos;d spent a lot or all their free time differently (Derek Thompson)",
@@ -1820,7 +1868,7 @@
      "title": "I found re-used images in Alzheimer's papers",
      "link": "https://science.caseyhandmer.com/alzheimers/",
      "pubDate": "Sat, 12 Dec 2026 21:44:48 +0000",
-     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 119 # Comments: 46",
+     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 160 # Comments: 68",
      "source": "Hacker News",
      "zh": "I found re-used images in Alzheimer's papers"
     },
@@ -1836,7 +1884,7 @@
      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
      "pubDate": "Sat, 12 Dec 2026 21:35:37 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50869920 Points: 84 # Comments: 32",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50869920 Points: 99 # Comments: 52",
      "source": "Hacker News",
      "zh": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
     },
@@ -1852,17 +1900,9 @@
      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
      "pubDate": "Sat, 12 Dec 2026 21:13:04 +0000",
-     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 43 # Comments: 0",
+     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 50 # Comments: 0",
      "source": "Hacker News",
      "zh": "Zinc: An OCaml Bytecode CPU on FPGA"
-    },
-    {
-     "title": "Solid PODS – Open standard file system to solve Major Data Breaches",
-     "link": "https://solidcommunity.au/",
-     "pubDate": "Sat, 12 Dec 2026 20:27:23 +0000",
-     "summary": "Article URL: https://solidcommunity.au/ Comments URL: https://news.ycombinator.com/item?id=50869237 Points: 10 # Comments: 4",
-     "source": "Hacker News",
-     "zh": "Solid PODS – Open standard file system to solve Major Data Breaches"
     },
     {
      "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&apos;s Lovot, Sharp&apos;s Poketomo, and more (Bloomberg)",
@@ -1937,14 +1977,6 @@
      "zh": "OpenWrt 项目缩短稳定版本的支持时间"
     },
     {
-     "title": "印度能有什么好东西？",
-     "link": "https://www.huxiu.com/article/4913050.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 00:09:57 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：钱鸣 近期上博东馆的《环宇璀璨：大都会艺术博物馆珠宝珍藏展》人气极旺。这批在纽约大都会（MET）本馆与香港巡展均需购票的重磅馆藏，到了上海免票又免预约，实打实省下一笔“沪币”，即便是周三的早晨馆里依旧人潮汹涌。 因为关注南亚纺织史与广义伊斯兰文化圈（Islamicate），穿过人群后，我的脚步很自然停在了莫卧儿风韵那组暗调玻璃柜前。 ｜上海博物馆东馆展出的19世纪印度带鞘玉柄匕首（纽约大都会艺术博物馆藏，图片由作者拍摄） 正贴着玻璃细看那柄19世纪软玉卷柄嵌宝匕首与同柜的印度金饰时，耳边飘来旁边两位观众的闲聊。 其中一位凑近瞄了眼展签上“19世纪，印度",
-     "source": "虎嗅",
-     "zh": "印度能有什么好东西？"
-    },
-    {
      "title": "捷克政府因网络攻击关闭 IT 系统",
      "link": "https://www.solidot.org/story?sid=86151",
      "pubDate": "Sun, 13 Dec 2026 00:07:24 +0800",
@@ -1959,30 +1991,6 @@
      "summary": "根据发表在《PLOS Neglected Tropical Diseases》期刊上的一项研究，参加音乐节等大型活动的人为减少被蚊子叮咬，可能需要少喝啤酒或者少与人同床共枕，虽然这么做可能会减少生活的乐趣。研究人员邀请荷兰 Lowlands 音乐节的成年参与者填写匿名问卷，内容包括从个人卫生到物质使用等。然后研究人员要求每位参与者向一个装有蚊子和糖喂食器的有机玻璃盒吹气。通过这种方式激活蚊子后，参与者将右臂贴在笼子侧面，笼壁上的小孔能让参与者身上的气味分子飘进去，同时能防止蚊子叮咬。盒子下方架设的摄像头记录下了每只蚊子试图落在参与者手臂上的次数。有 524 名参与者参与研究，在剔除了使用驱蚊剂",
      "source": "Solidot",
      "zh": "在音乐节上蚊子对缺少责任感的人更感兴趣"
-    },
-    {
-     "title": "科学家揭示灯塔水母返老还童的秘密",
-     "link": "https://www.solidot.org/story?sid=86149",
-     "pubDate": "Sat, 12 Dec 2026 23:29:27 +0800",
-     "summary": "灯塔水母（Turritopsis dohrnii）当遭遇环境压力或自身衰老时，成年的水母体会停止正常生命进程，身体萎缩并变成一个包囊，最终重新生长出幼年的水螅体群体，完成一次返老还童的逆向发育，理论上可以不老不死。研究团队从意大利海域采集了灯塔水母群体，在实验室里成功连续培育了 8 年，借助多组学测序和显微成像技术，研究人员追踪了灯塔水母逆转的每一个阶段。在外观上，成年水母体会依次经历“四叶期”和“气泡期”，随后缩成一团，表面分泌出一层起保护作用的几丁质外壳，并在附着基底后长出匍匐茎和全新的幼年水螅体。整个过程通常只需约一周时间。而在微观层面，水母的细胞总数骤减了约 8 倍，原本高度特化的肌肉",
-     "source": "Solidot",
-     "zh": "科学家揭示灯塔水母返老还童的秘密"
-    },
-    {
-     "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-     "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-     "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
-     "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-     "source": "WIRED",
-     "zh": "AI Security Risks Have Created a ‘Closing Window of Peril’"
-    },
-    {
-     "title": "For sale: Custom space program, ready to launch",
-     "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-     "pubDate": "Sat, 12 Dec 2026 12:11:14 +0000",
-     "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
-     "source": "Ars Technica",
-     "zh": "For sale: Custom space program, ready to launch"
     }
    ]
   },
@@ -2241,6 +2249,22 @@
    "total": 13,
    "items": [
     {
+     "title": "“火锅在家吃”带来行业新课题",
+     "link": "http://www.eeo.com.cn/2026/1213/1123772.shtml",
+     "pubDate": "Sun, 13 Dec 2026 07:13:13 +0800",
+     "summary": "数据来源 京东消费及产业发展研究院 寒风一起，火锅便成了中国人餐桌上的“顶流”。从川渝的麻辣红汤到潮汕的鲜切牛肉，从老北京的铜锅涮肉...",
+     "source": "经济观察网",
+     "zh": "“火锅在家吃”带来行业新课题"
+    },
+    {
+     "title": "环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情",
+     "link": "https://stock.eastmoney.com/news/11215,202612133954270561.html",
+     "pubDate": "Sun, 13 Dec 2026 07:11:37 +0800",
+     "summary": "刚刚过去的一周， 美联储年内第二次加息 引发金融市场剧烈震荡，叠加投资者对 人工智能 产业融资前景的担忧再度升温，美股三大指数悉数录得显著跌幅。 （标普500指数已经跌回7000点关口，来源：TradingView） 进入下周，全球市场将迎来2026年最后一轮超级议息周。继美联储之后，更多央行有望加入加息行列，美国最新通胀和消费数据也将进一步影响市场对明年加息路径的判断。 与此同时，近期饱受争议的AI投资热潮也将迎来两份极具分量的财报。从大举举债建设 数据中心 的 甲骨文 ，到凭借 存储芯片 涨价赚得盆满钵满的 美光科技 ，投资者将有机会从两个截然不同的角度审视这轮科技投资浪潮。 全球央行“超",
+     "source": "东方财富资讯",
+     "zh": "环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情"
+    },
+    {
      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 23:00:00 GMT",
@@ -2257,36 +2281,12 @@
      "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
     },
     {
-     "title": "特朗普：必须尽快修改有关未成年人犯罪的法律规定",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954268529.html",
-     "pubDate": "Sun, 13 Dec 2026 06:43:47 +0800",
-     "summary": "当地时间12月12日，美国总统特朗普在社交媒体“真实社交”上发文，就中国公民梁杰财遇袭身亡案再次表态。 特朗普称，涉案未成年嫌疑人可能面临的一年半拘禁期限过轻，必须尽快修改有关未成年人犯罪的法律规定。特朗普还称，这名嫌疑人未来仍可能对社会构成威胁，呼吁立即解决这一问题，而非等到类似事件再次发生。 此外，特朗普表示，梁杰财的家属已抵达美国，并将于18日参加葬礼。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "特朗普：必须尽快修改有关未成年人犯罪的法律规定"
-    },
-    {
-     "title": "塞尔维亚加紧开展军工厂爆炸事故伤员救治和善后工作",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954267096.html",
-     "pubDate": "Sun, 13 Dec 2026 06:32:35 +0800",
-     "summary": "塞尔维亚看守政府总理马楚特12日说，当天凌晨在塞首都贝尔格莱德郊区发生的 军工 厂爆炸事故已造成11人死亡、1772人就医。塞政府决定将12月13日至15日定为全国哀悼日。 马楚特当天在政府紧急会议后举行的新闻发布会上说，爆炸事故造成严重财产损失，大量房屋受损或被毁。妥善安置受灾居民是政府下一阶段的工作重点之一，塞国家应急指挥部将制定具体方案，为受灾居民提供食品、衣物和住所。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "塞尔维亚加紧开展军工厂爆炸事故伤员救治和善后工作"
-    },
-    {
      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 22:30:00 GMT",
      "summary": "“I finally decided on two separate brokerage accounts.”",
      "source": "MarketWatch",
      "zh": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?"
-    },
-    {
-     "title": "“订单排到明年3月”！百亿级市场，“机”会来了→",
-     "link": "https://finance.eastmoney.com/news/1348,202612133954265592.html",
-     "pubDate": "Sun, 13 Dec 2026 06:17:37 +0800",
-     "summary": "数据显示，2026年，我国家用康复辅具市场规模预计达 568亿元 ，康复 机器人 市场规模预计 超18亿元 。 养老科技产品受到越来越多老人欢迎，相关企业的订单也显著增长。上海一家企业生产的一款智能防抖手环， 订单已经排到了明年三月份 。 近期，国家发展改革委、民政部、国家卫生健康委、 教育 部四部门联合印发《“一老一小”服务体系建设实施方案》，明确提出鼓励发展适合养老场景的服务 机器人 、 智能穿戴 设备等新产品，支持在社区等场景设置体验区。政策东风之下，养老科技产品正加速走进老年人生活。 在上海市闵行区一个为老服务中心，不少养老科技产品已经开始为老人服务。助浴室里，工作人员展示了一款洗澡 ",
-     "source": "东方财富股票",
-     "zh": "“订单排到明年3月”！百亿级市场，“机”会来了→"
     },
     {
      "title": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ",
@@ -2297,22 +2297,6 @@
      "zh": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ"
     },
     {
-     "title": "也门胡塞武装称对沙特实施五次军事行动",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954262795.html",
-     "pubDate": "Sun, 13 Dec 2026 06:13:18 +0800",
-     "summary": "当地时间12日，也门胡塞武装发表声明称，对沙特阿拉伯多处目标发动了打击。 同一天，沙特主导的多国联军发言人发表声明称，沙特防空系统当天拦截并摧毁了胡塞武装发射的导弹和 无人机 。 也门胡塞武装发表的声明称，胡塞武装实施了五次军事行动，分别打击了沙特能源设施、 港口 以及部队驻地等，所有军事行动均实现预定目标。沙特方面暂无回应。胡塞武装当天还表示，沙特此前对也门北部萨达省一座由胡塞武装安全情报机构管理的监狱发动空袭，已造成超过55人死亡。 12日，沙特主导的多国联军发言人发表声明称，沙特防空系统当天拦截并摧毁了两架由胡塞武装发射的 无人机 ，这两架 无人机 分别飞向沙特首都利雅得所在地区及沙特西",
-     "source": "东方财富股票",
-     "zh": "也门胡塞武装称对沙特实施五次军事行动"
-    },
-    {
-     "title": "全球优质农品来华为何首选上海？",
-     "link": "https://finance.eastmoney.com/news/1355,202612133954265881.html",
-     "pubDate": "Sun, 13 Dec 2026 06:05:02 +0800",
-     "summary": "2.2吨南非樱桃 ，从航班落地到发往各地商超，需要多久？近日，在上海浦东国际 机场 海关查验现场，全国首批南非樱桃的进口商这样描述通关效率：“ 锁住了果鲜，有效填补国内冬季鲜果供应空档 。”今年9月，南非樱桃获准输华，此番首次正式进入中国市场。 这样的“首发”故事，正在上海口岸密集上演。乌干达干辣椒、秘鲁香蕉、韩国甜柿、挪威棕色奶酪，南非西梅…… 全球优质 农产品 为何纷纷将上海作为叩开中国市场的“第一站”？ 通关提速 樱桃易腐、温控要求高、保鲜窗口期短。对这类生鲜产品来说，通关每快一分钟，鲜果品质就多一分保障。对海关而言，快是在守住安全底线的前提下，将流程衔接得更加紧凑。 浦东 机场 海关跨",
-     "source": "东方财富股票",
-     "zh": "全球优质农品来华为何首选上海？"
-    },
-    {
      "title": "Trump signs funding bill to avoid government shutdown",
      "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
      "pubDate": "Sat, 12 Dec 2026 22:01:53 GMT",
@@ -2321,12 +2305,12 @@
      "zh": "Trump signs funding bill to avoid government shutdown"
     },
     {
-     "title": "科技早新闻丨我国发现新物种粉花石莲；“马东铁”开通运营",
-     "link": "https://finance.eastmoney.com/news/1360,202612133954265641.html",
-     "pubDate": "Sun, 13 Dec 2026 06:00:00 +0800",
-     "summary": "早新闻来了 12日，由我国自主研发建造的全球首艘11.4万吨阿芙拉型甲醇双燃料油船“赋能北京”轮，从扬州中远海运重工有限公司码头启航前往韩国，开启首航之旅。（来源：中国新闻网） 中国科学院武汉植物园研究团队在四川省九龙县、康定市发现一种景天科石莲属新物种，根据其花色特征命名为粉花石莲。相关成果11日在线发表于《植物分类》。（来源：新华社） 图片来源：中国科学院武汉植物园 截至12日，南水北调东中线一期工程已通水十二年，累计向北方调水929亿立方米，为7省市近1.99亿人提供稳定可靠的水资源保障。（来源：央视新闻） 甘肃省博物馆12日发布消息称，该馆的“镇馆之宝” 铜 奔马，将于14日撤下“甘肃",
-     "source": "东方财富股票",
-     "zh": "科技早新闻丨我国发现新物种粉花石莲；“马东铁”开通运营"
+     "title": "经济日报：未来产业是塑造长期竞争优势的关键",
+     "link": "https://finance.eastmoney.com/news/1350,202612133954265131.html",
+     "pubDate": "Sun, 13 Dec 2026 05:47:46 +0800",
+     "summary": "新一轮科技革命和产业变革向纵深推进，前沿技术呈现加速突破、交叉融合和群体跃升态势，不断催生新的产业方向。 习近平总书记 指出：“培育发展未来产业，对于我们抢占科技和产业制高点、牢牢把握发展主动权，对于发展新质生产力、建设现代化产业体系，对于提高人民生活品质、促进人的全面发展和社会全面进步，都具有重要意义。”这一重要论断从战略和全局高度深刻揭示了未来产业的极端重要性。深入理解和把握其内涵和演进方向，发挥优势探索符合我国国情的未来产业发展路径，能够为我国应对风险挑战、把握发展主动权、塑造长期竞争优势注入强劲动力。 理解演进趋势和成长逻辑 未来产业由前沿技术驱动，整体处于孕育萌发阶段或产业化初期，具",
+     "source": "东方财富资讯",
+     "zh": "经济日报：未来产业是塑造长期竞争优势的关键"
     },
     {
      "title": "Vance declares end of globalism as he hones populist pitch",
@@ -2479,6 +2463,30 @@
      "summary": "今日摘要 1、习近平总书记在中央经济工作会议上的重要讲话，在中央和国家机关广大党员干部中引发热烈反响。大家表示，要更加紧密团结在以习近平同志为核心的党中央周围，凝心聚力、真抓实干，以实际行动迎接党的二十一大胜利召开。 2、我国将实施多项举措，推动明年经济持续向新向优向好。 3、系列报道【学习贯彻五中全会精神在基层】今天来看，北京西城、广东广州聚焦企业发展、百姓所急所盼，推动全会精神落地落实、见行见效。 4、各地一批重大工程项目建设扎实推进，助力高质量发展。 5、我国北斗应用规模持续向 新能源 、新基建、 新消费 等领域拓展。 6、国际社会高度期待习近平主席出席二十国集团领导人第二十一次峰会。 ",
      "source": "东方财富资讯",
      "zh": "12月12日晚间央视新闻联播要闻集锦"
+    },
+    {
+     "title": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数",
+     "link": "https://wallstreetcn.com/articles/3787964",
+     "pubDate": "Sat, 12 Dec 2026 20:19:07 +0800",
+     "summary": "OpenAI确认，其首款消费级硬件设备的公开亮相将推迟至2027年，而非此前规划的2026年。这一调整发生在公司筹备IPO的关键节点，外界对这款与前苹果设计师Jony Ive联合开发的神秘产品的关注也随之升温。 据《财富》杂志独家报道，OpenAI已向该媒体确认，公司不再计划在2026年内揭晓该设备。销售时间窗口仍维持在2027年，推迟的仅是产品发布与亮相环节。OpenAI拒绝就推迟原因进一步置评。 在上周五一场围绕GPT-6.3 Astra模型的媒体发布会上，CEO Sam Altman罕见回应了记者关于该设备的提问。他表示，\"真正意义上的全新形态产品十分罕见\"，并请求媒体不要报道可能出现的",
+     "source": "华尔街见闻",
+     "zh": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数"
+    },
+    {
+     "title": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
+     "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+     "pubDate": "Sat, 12 Dec 2026 12:00:01 GMT",
+     "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+     "source": "CNBC",
+     "zh": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana"
+    },
+    {
+     "title": "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
+     "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+     "pubDate": "Sat, 12 Dec 2026 12:00:01 GMT",
+     "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+     "source": "CNBC",
+     "zh": "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres"
     }
    ]
   },

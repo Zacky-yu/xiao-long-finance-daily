@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 10:31:54",
+ "generated_at": "2026/12/12 10:51:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1762,6 +1762,134 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "海外钨矿加快开发，中国钨产业为何难以被替代？",
+     "link": "https://www.tmtpost.com/8237704.html",
+     "pubDate": "Sat, 12 Dec 2026 10:46:00 +0800",
+     "summary": "找到钨矿不难，难的是搬走中国从矿石到刀具的整条产业链。",
+     "source": "钛媒体",
+     "zh": "海外钨矿加快开发，中国钨产业为何难以被替代？"
+    },
+    {
+     "title": "“不为挣钱”教别人卖货，俞敏洪走上罗永浩的“老路”？",
+     "link": "https://www.tmtpost.com/8237703.html",
+     "pubDate": "Sat, 12 Dec 2026 10:42:00 +0800",
+     "summary": "随着俞敏洪亲自下场创办新东方电商学堂，电商培训赛道或再起风云。",
+     "source": "钛媒体",
+     "zh": "“不为挣钱”教别人卖货，俞敏洪走上罗永浩的“老路”？"
+    },
+    {
+     "title": "小红书的社交能力实验",
+     "link": "https://www.huxiu.com/article/4912931.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 10:37:52 +0800",
+     "summary": "本文来自微信公众号： 全天候科技 ，作者：全天候科技 小红书正在孵化一款名为PhaseNow的成长陪伴产品，尝试将找搭子需求进一步产品化。 12月10日，小红书回应称，PhaseNow属于站内社交功能探索，目前通过站内小程序测试用户需求和习惯，仍在持续孵化、迭代和验证，并非已经推出的独立App。 这并不是小红书第一次探索社交。此前，平台已经出现找搭子、兴趣群聊等功能，用户也习惯通过笔记和评论寻找共同爱好的人。 过去，用户在小红书发笔记找人，再通过评论、私信逐个确认。PhaseNow把阶段、目标和活动安排单独收集起来，尝试缩短这段过程。把内容推给感兴趣的人，与促成一次双方都愿意参与的邀约，并不是",
+     "source": "虎嗅",
+     "zh": "小红书的社交能力实验"
+    },
+    {
+     "title": "OpenAI和Anthropic的ARR，已经不够用了",
+     "link": "https://www.huxiu.com/article/4912923.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 10:35:03 +0800",
+     "summary": "本文来自微信公众号： 25号观察 ，作者：Mr.25，头图来自：AI生成 OpenAI的商业化，似乎遇到了一点麻烦。 12月4日，彭博报道OpenAI的11月ARR约500亿美元，比内部目标低了20%。消息一出，美股大跌，半导体、存储等AI产业链股票集体承压。 一直以来，资本市场观察AI商业化的指标就是OpenAI和Anthropic的ARR，但最近的一些报告，提供了不同的观察角度： 开源模型，在美国合规托管的模式下持续抢占企业的Token消费份额。 这个变化足够重要。 因为这意味着我们过去观察AI商业化的方式，已经不完整了：即使OpenAI、Anthropic的收入增长和市场份额承压，也不代",
+     "source": "虎嗅",
+     "zh": "OpenAI和Anthropic的ARR，已经不够用了"
+    },
+    {
+     "title": "Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn&apos;t finalized; Iconiq closed a $5.75B fund in 2024, its largest ever (Natasha Mascarenhas/Bloomberg)",
+     "link": "https://www.techmeme.com/261211/p42#a261211p42",
+     "pubDate": "Fri, 11 Dec 2026 21:35:01 -0500",
+     "summary": "Natasha Mascarenhas / Bloomberg : Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn't finalized; Iconiq closed a $5.75B fund in 2024, its largest ever &nbsp; &mdash;&nbsp; Iconiq, an investment firm with more than $100 billion in assets under management, ha",
+     "source": "Techmeme",
+     "zh": "Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn&apos;t finalized; Iconiq closed a $5.75B fund in 2024, its largest ever (Natasha Mascarenhas/Bloomberg)"
+    },
+    {
+     "title": "AI to C不赚钱，大厂为什么还是放不下？",
+     "link": "https://www.tmtpost.com/8237694.html",
+     "pubDate": "Sat, 12 Dec 2026 10:35:00 +0800",
+     "summary": "办公AI硝烟未散，个人Agent战端再起。",
+     "source": "钛媒体",
+     "zh": "AI to C不赚钱，大厂为什么还是放不下？"
+    },
+    {
+     "title": "元戎启行赌上物理AI：一家智驾公司为什么要做基座模型",
+     "link": "https://www.tmtpost.com/8237004.html",
+     "pubDate": "Sat, 12 Dec 2026 10:33:32 +0800",
+     "summary": "物理AI对智驾行业既是一次打开边界的机会，也是一场更严格的商业筛选。",
+     "source": "钛媒体",
+     "zh": "元戎启行赌上物理AI：一家智驾公司为什么要做基座模型"
+    },
+    {
+     "title": "消息称苹果将在后年 iPhone 21 Pro 手机中带来隐私显示屏功能，可仅针对屏幕特定区域启用",
+     "link": "https://www.ithome.com/1/040/837.htm",
+     "pubDate": "Sat, 12 Dec 2026 02:32:44 GMT",
+     "summary": "IT之家 12 月 12 日消息，消息源 @i冰宇宙 发文，透露苹果有望在 2028 年推出的 iPhone 21 Pro 系列上引入“隐私显示屏”特性，相应功能支持仅针对屏幕特定区域启用（例如灵动岛实时活动区域）。 外媒 NoteBookCheck 解读认为，对于 iPhone 这类大规模量产产品，苹果通常倾向于为每种关键零部件至少配备两家供应商，以降低供应链中断的风险。 目前 LG Display 目前尚未具备生产同类屏幕的能力，因此苹果可能不会急于将隐私显示技术引入新款 iPhone 。",
+     "source": "IT之家",
+     "zh": "消息称苹果将在后年 iPhone 21 Pro 手机中带来隐私显示屏功能，可仅针对屏幕特定区域启用"
+    },
+    {
+     "title": "苹果和台积电，梁汝波想要兼得",
+     "link": "https://www.tmtpost.com/8237419.html",
+     "pubDate": "Sat, 12 Dec 2026 10:32:00 +0800",
+     "summary": "梁汝波走到字节AI台前，但不能什么事都等他拍板。",
+     "source": "钛媒体",
+     "zh": "苹果和台积电，梁汝波想要兼得"
+    },
+    {
+     "title": "亚马逊欧洲站 KYC 审核要求法人地址证明后，德国法国老账号会被批量触发吗？",
+     "link": "https://www.baijing.cn/question/639366",
+     "pubDate": "Sat, 12 Dec 2026 02:31:39 +0000",
+     "summary": "上周德国站和法国站两个经营两年多的账号同时收到审核通知，要求补充法人居住地址证明和公司受益人信息，其中一个账号后台还弹出“账户信息不完整”的黄色提示。我们做的是家居收纳类目，欧洲站月销约 12 万欧元，团队 6 人，平时用卖家平台自带的账单地址和营业执照扫描件过审。这次按提示上传了法人水电账单和公司章程，结果德国站被驳回两次，理由是地址证明上的姓名拼写与注册信息不一致，法国站则卡在受益人股权比例那一栏一直显示“审核中”超过 9 个工作日。现在不敢乱改后台信息，怕触发二次审核。想确认这轮欧洲站 KYC 收紧后，老账号补受益人资料的正确顺序是什么，先改后台还是先开 case 报备？",
+     "source": "白鲸出海",
+     "zh": "亚马逊欧洲站 KYC 审核要求法人地址证明后，德国法国老账号会被批量触发吗？"
+    },
+    {
+     "title": "蓝戟 MXM 外形规格 Arc Pro B70 专业显卡首展，面向紧凑型工作站",
+     "link": "https://www.ithome.com/1/040/836.htm",
+     "pubDate": "Sat, 12 Dec 2026 02:31:37 GMT",
+     "summary": "IT之家 12 月 12 日消息，蓝戟 (GUNNIR) 在本月 9~10 日的 2026 英特尔 AI 与工作站年度创新发展大会上首次展出了其 基于 Arc Pro B70 的 MXM 外形规格独立显卡模块 。 蓝戟表示，该形态便于整机厂商快速集成，灵活打造差异化的紧凑算力产品，助力边缘 AI、嵌入式视觉、移动工作站等方案快速落地，丰富工作站生态的形态边界。与 B70 MXM 一道亮相的 还有同形态的 B50 和 B60 。 蓝戟还展出了 内置 B60 和 B70 专业显卡的小型工作站 。其可在紧凑的机身内提供强大 AI 算力，处理大模型本地推理、视频特效、工业设计等重载任务。",
+     "source": "IT之家",
+     "zh": "蓝戟 MXM 外形规格 Arc Pro B70 专业显卡首展，面向紧凑型工作站"
+    },
+    {
+     "title": "奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手",
+     "link": "https://www.ithome.com/1/040/835.htm",
+     "pubDate": "Sat, 12 Dec 2026 02:31:03 GMT",
+     "summary": "IT之家 12 月 12 日消息，《财富》杂志今天（12 月 12 日）发布博文，报道称在 GPT-6.3 Astra 旗舰 AI 模型发布后的记者会上， OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）明确公司未来发展路线：不再做“专才”模型，主打“一个模型包打天下”。 奥尔特曼表示 OpenAI 后续不再单独打造专用模型，会聚焦打造通用 AI 模型，让其驾驭多种任务。在谈及 GPT-6.3 Astra 时，奥尔特曼表示：“这是一个可以做很多不同事情的模型，而且这正体现了我们未来的发展方向”。 OpenAI 的 ChatGPT 和 Codex 项目负责人 Thibault ",
+     "source": "IT之家",
+     "zh": "奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手"
+    },
+    {
+     "title": "涨价与失速，音乐 App 的中场战事",
+     "link": "https://www.tmtpost.com/8237877.html",
+     "pubDate": "Sat, 12 Dec 2026 10:27:20 +0800",
+     "summary": "听歌，为什么越来越贵？",
+     "source": "钛媒体",
+     "zh": "涨价与失速，音乐 App 的中场战事"
+    },
+    {
+     "title": "华擎 Z990 ATX 主板全面配备 3 组 EPS 8-Pin 处理器供电接口，多个型号曝光",
+     "link": "https://www.ithome.com/1/040/833.htm",
+     "pubDate": "Sat, 12 Dec 2026 02:24:33 GMT",
+     "summary": "IT之家 12 月 12 日消息，华擎 (ASRock) 昨日宣布，其面向第 4 代英特尔酷睿 Ultra 处理器 \"Nova Lake\" 开发的 Z990 芯片组 ATX 板型主板将全面配备 3 组 EPS 8-Pin 处理器供电接口 ，以应对供电需求显著增长的旗舰 CPU。 ▲ 左上：白色太极；右上：白色钢铁传奇 左下：黑色挑战者；右下：白色匠心 (Pro) IT之家注意到，华擎的预热短片中出现了多款主板新品，覆盖系列产品线，具体可参看图注。 ▲ 左：黑色幻影电竞；右：黑色太极 相关阅读： 《 两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板 》",
+     "source": "IT之家",
+     "zh": "华擎 Z990 ATX 主板全面配备 3 组 EPS 8-Pin 处理器供电接口，多个型号曝光"
+    },
+    {
+     "title": "OpenAI 开始算“性价比”：GPT-6.3 Astra 跑分表首次标注 AI 单任务成本",
+     "link": "https://www.ithome.com/1/040/832.htm",
+     "pubDate": "Sat, 12 Dec 2026 02:21:20 GMT",
+     "summary": "IT之家 12 月 12 日消息，《财富》今天（12 月 12 日）发布博文，报道称在今天发布的 GPT-6.3 Astra 旗舰 AI 模型中， OpenAI 首次在基准测试对比表中加入“每项任务的预估成本”，按模型最高工作量设置计算。 该媒体指出，GPT-6.3 Astra 是 OpenAI 新任首席企业事务官 Jill Hazelbaker 上任后的首个重要模型，在记者会上 Hazelbaker 表示通过新注释，让普通用户更能理解基准测试结果。相比晦涩的跑分，成本数字更直观，也更贴近实际使用。 基准测试 GPT-6.3 Astra Claude Opus 5.5 Claude Fable",
+     "source": "IT之家",
+     "zh": "OpenAI 开始算“性价比”：GPT-6.3 Astra 跑分表首次标注 AI 单任务成本"
+    },
+    {
+     "title": "历史最高值！华为今年营收有望首破万亿元，徐直军称昇腾发货已超百万",
+     "link": "https://www.ithome.com/1/040/831.htm",
+     "pubDate": "Sat, 12 Dec 2026 02:19:51 GMT",
+     "summary": "IT之家 12 月 12 日消息，华为官方“心声社区”11 日发布了华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上的致辞。 内容提到，华为经受住了最严峻的考验，今年公司经营稳健， 规模有望突破历史最高值，超过万亿人民币 ，整体好于预期。此外，徐直军还表示，2026 年 昇腾发货量突破百万 ，超出年初预期，未来 5 年昇腾有望取得 10 倍增长。昇腾芯片将以几乎一年一代算力翻倍的速度持续演进。 资料显示， 华为 2025 年全球销售收入 8809 亿元 ：研发投入 1923 亿元占比约 21.8%，智能汽车业务营收 450.18 亿元同比增长 72.1%。 IT之家附徐直军致辞全文如",
+     "source": "IT之家",
+     "zh": "历史最高值！华为今年营收有望首破万亿元，徐直军称昇腾发货已超百万"
+    },
+    {
      "title": "世界经济论坛：如何避开AI 的知识债务陷阱",
      "link": "https://www.huxiu.com/article/4912913.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 10:19:00 +0800",
@@ -1786,52 +1914,12 @@ window.INDUSTRY_DATA = {
      "zh": "沙特红人联盟佣金给到15%还倒亏，独立站投放成本该怎么算？"
     },
     {
-     "title": "丰田赛那，不下牌桌",
-     "link": "https://www.tmtpost.com/8237770.html",
-     "pubDate": "Sat, 12 Dec 2026 10:07:41 +0800",
-     "summary": "MPV一直是块难啃的骨头。",
-     "source": "钛媒体",
-     "zh": "丰田赛那，不下牌桌"
-    },
-    {
-     "title": "中国短剧出海，好莱坞才是最终BOSS？",
-     "link": "https://www.tmtpost.com/8237705.html",
-     "pubDate": "Sat, 12 Dec 2026 10:07:36 +0800",
-     "summary": "当国内“去产能”打断旧循环，短剧的“大航海”则打开了一个新窗口。",
-     "source": "钛媒体",
-     "zh": "中国短剧出海，好莱坞才是最终BOSS？"
-    },
-    {
-     "title": "零售巨头在中国失速了？Costco七年仅开7家店,老对手山姆已开70家",
-     "link": "https://www.tmtpost.com/8237519.html",
-     "pubDate": "Sat, 12 Dec 2026 10:07:31 +0800",
-     "summary": "一个季度卖出近5000亿元的零售巨头，为何在中国跑不赢山姆？",
-     "source": "钛媒体",
-     "zh": "零售巨头在中国失速了？Costco七年仅开7家店,老对手山姆已开70家"
-    },
-    {
-     "title": "酷比魔方预热旗下首款自研 7.45 英寸 1080P+ 高刷 LCD 阔平板“在路上了”，有望明年 Q1 发布",
-     "link": "https://www.ithome.com/1/040/827.htm",
-     "pubDate": "Sat, 12 Dec 2026 02:02:47 GMT",
-     "summary": "IT之家 12 月 12 日消息，酷比魔方官方微博发文，透露酷比魔方首款自研 7.45 英寸 1080P+ 高刷 LCD 阔平板“在路上了”。 具体来看，该产品采用一块 16:10 LCD 面板，配备侧边指纹、顶部听筒，官方号称自研自产非贴牌。其中普通版搭载“入门处理器（明年 Q1 发布）”，高配版搭载天玑 8400 处理器（有望明年 Q4 发布）。 IT之家注意到，目前酷比魔方最新产品 iPlay 80E 于上月上市，该机配备一块 10.95 英寸 2560x1600 分辨率 90Hz LCD 面板（支持 4096 级手写笔压感，亮度 470 尼特），匹配 5Mp 自拍摄像头，平板背面配备 ",
-     "source": "IT之家",
-     "zh": "酷比魔方预热旗下首款自研 7.45 英寸 1080P+ 高刷 LCD 阔平板“在路上了”，有望明年 Q1 发布"
-    },
-    {
-     "title": "通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？",
-     "link": "https://www.tmtpost.com/8237716.html",
-     "pubDate": "Sat, 12 Dec 2026 10:00:44 +0800",
-     "summary": "通用大模型加速向物理世界渗透，具身大脑独角兽的技术溢价开始松动。千亿资本豪赌之下，一场关乎生存的行业洗牌即将上演。",
-     "source": "钛媒体",
-     "zh": "通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？"
-    },
-    {
-     "title": "年进口超一亿吨大豆，中国如何与四大粮商争夺话语权？",
-     "link": "https://www.tmtpost.com/8237707.html",
-     "pubDate": "Sat, 12 Dec 2026 10:00:38 +0800",
-     "summary": "大豆贸易的话语权，不在于决定价格，而在于拥有采购选择权。",
-     "source": "钛媒体",
-     "zh": "年进口超一亿吨大豆，中国如何与四大粮商争夺话语权？"
+     "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+     "link": "https://blue-continuum.com/the-invention-of-immortality",
+     "pubDate": "Sat, 12 Dec 2026 02:04:11 +0000",
+     "summary": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?id=50861843 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection"
     },
     {
      "title": "被挤压的中腰部茶饮：坚守已是胜利",
@@ -1845,41 +1933,9 @@ window.INDUSTRY_DATA = {
      "title": "梁杰财与吴继明",
      "link": "https://www.huxiu.com/article/4912901.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 09:58:00 +0800",
-     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 2026年11月25日21时20分许，纽约迎来了感恩节前夜最匆忙的归家潮。 曼哈顿与布鲁克林地面之上，千万扇窗户透出暖黄的灯光，烤箱里的火鸡渐渐飘出焦香，城北大学校园与中城写字楼的机房里，万亿参数的大模型正昼夜不息地推演着人类的明日； 可在柏油马路往下20英尺的地底隧道，直至钻出地面、架在布鲁克林半空运转了110年的地铁D线露天高架轨道上，初冬的寒风正裹着铁锈、潮气与刺耳的刹车啸叫呼啸而过。 42岁的广东厨师梁杰财刚在布鲁克林的粤菜馆后厨站满11个小时，拖着一身油烟与疲惫坐上夜班D线列车，再也没能平安走出汉密尔顿堡公园道站冰冷的月台。 几天后纽约",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐，头图来自：AI生成 一 2026年11月25日21时20分许，纽约迎来了感恩节前夜最匆忙的归家潮。 曼哈顿与布鲁克林地面之上，千万扇窗户透出暖黄的灯光，烤箱里的火鸡渐渐飘出焦香，城北大学校园与中城写字楼的机房里，万亿参数的大模型正昼夜不息地推演着人类的明日； 可在柏油马路往下20英尺的地底隧道，直至钻出地面、架在布鲁克林半空运转了110年的地铁D线露天高架轨道上，初冬的寒风正裹着铁锈、潮气与刺耳的刹车啸叫呼啸而过。 42岁的广东厨师梁杰财刚在布鲁克林的粤菜馆后厨站满11个小时，拖着一身油烟与疲惫坐上夜班D线列车，再也没能平安走出汉密尔顿堡公园道站",
      "source": "虎嗅",
      "zh": "梁杰财与吴继明"
-    },
-    {
-     "title": "从卖系统到按需付费，AI大厂能跑通医院生意吗？",
-     "link": "https://www.tmtpost.com/8237743.html",
-     "pubDate": "Sat, 12 Dec 2026 09:55:21 +0800",
-     "summary": "医疗场景用户可直接调用云知声模型，按需付费。",
-     "source": "钛媒体",
-     "zh": "从卖系统到按需付费，AI大厂能跑通医院生意吗？"
-    },
-    {
-     "title": "小米 SU7&YU7 双车 OTA 1.20 全量推送，升级覆盖领航辅助、iPhone 数字钥匙等",
-     "link": "https://www.ithome.com/1/040/825.htm",
-     "pubDate": "Sat, 12 Dec 2026 01:50:29 GMT",
-     "summary": "IT之家 12 月 12 日消息，小米汽车官微今天（12 日）上午宣布，小米 SU7&amp;YU7 OTA 1.20 已开启全量推送。本次升级覆盖 领航辅助、泊车体验、iPhone 数字钥匙、音效设置 等多项功能，萌宠玩法也有新变化：全新萌宠垂耳兔 Bobi 加入，支持自定义萌宠添加至小米天际屏，还有专属音效，为萌宠定制独一无二的互动体验。 IT之家简要汇总此次 OTA 功能如下： 智能座舱方面，此次 新增组队出行功能 、 目的地停车推荐 ，同时优化地图卡片与途经点信息：1/3 地图卡片新增抽屉交互以展示全功能及信息，搜索和路线规划时自动扩展至 2/3 屏。 影音娱乐方面， 新增「小米声成」",
-     "source": "IT之家",
-     "zh": "小米 SU7&YU7 双车 OTA 1.20 全量推送，升级覆盖领航辅助、iPhone 数字钥匙等"
-    },
-    {
-     "title": "10 天内第三场：英伟达黄仁勋再赴国会，多名议员要求其再次辞职",
-     "link": "https://www.ithome.com/1/040/824.htm",
-     "pubDate": "Sat, 12 Dec 2026 01:47:28 GMT",
-     "summary": "IT之家 12 月 12 日消息，CNBC 昨日（12 月 11 日）发布博文，报道称英伟达首席执行官黄仁勋于当地时间 12 月 10 日出席众议院情报委员会的闭门机密听证会遭到猛烈抨击， 多名议员要求其再次辞职。 IT之家援引博文介绍，黄仁勋分别于当地时间 12 月 1 日（闭门）、12 月 3 日（公开）和 12 月 10 日出席听证会， 本次闭门机密听证会是他 10 天内第三次到国会作证。 报道称在听证会结束后，多名议员公开表达不满，其中共和党众议员帕特 · 法伦称，他认为黄仁勋不应继续担任首席执行官。 在书面证词中，黄仁勋宣布调整英伟达的海外 AI 系统销售模式。针对中小云服务商，英伟",
-     "source": "IT之家",
-     "zh": "10 天内第三场：英伟达黄仁勋再赴国会，多名议员要求其再次辞职"
-    },
-    {
-     "title": "一场直播卖六亿，“女装界泡泡玛特”成新顶流",
-     "link": "https://www.huxiu.com/article/4912922.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 09:43:22 +0800",
-     "summary": "本文来自微信公众号： 界面新闻 ，作者：朱咏玲 从淘品牌起家的TWOI，正在成为当下新晋的“顶流”网红女装。 TWOI爆火的端倪在2025年出现。当年8月TWOI在上海开设首店时，因线下新开门店人多混乱、体验感不佳而公开道歉。 此后，随着TWOI加快线下开店步伐，大排长龙的情形又在各地上演。继北京和上海店后，2026年，TWOI又在成都和阿那亚落地了两家正式门店，并在深圳和杭州开出为期一周的快闪店。截至目前，TWOI在深圳、苏州、无锡又围挡了新店。 店铺越开越多，但TWOI的“稀缺性”不减，甚至有黄牛和代购从中发现了商机。 0.01元的快闪店入场资格，被炒到几十元到几百元不等；仅在直播间销售的",
-     "source": "虎嗅",
-     "zh": "一场直播卖六亿，“女装界泡泡玛特”成新顶流"
     },
     {
      "title": "Shopify 北美站转化率卡在 1.2%，结账页弃单六成是运费时效问题吗？",
@@ -1890,28 +1946,12 @@ window.INDUSTRY_DATA = {
      "zh": "Shopify 北美站转化率卡在 1.2%，结账页弃单六成是运费时效问题吗？"
     },
     {
-     "title": "三星云办公系统被“跳板”攻击，数千份内部 Office 文件疑遭泄露",
-     "link": "https://www.ithome.com/1/040/823.htm",
-     "pubDate": "Sat, 12 Dec 2026 01:38:48 GMT",
-     "summary": "IT之家 12 月 12 日消息，韩媒 IT Chosun 昨日（12 月 11 日）报道， 三星电子的云端办公系统出现遭黑客入侵的迹象，数千份内部文件疑似外泄。 IT之家援引博文介绍，攻击者并未直接攻入三星自身网络。他们先攻破了一家负责管理三星云端办公系统的韩国国内外包合作伙伴，再借此获取访问权限，进入三星的云环境。 泄露内容主要为与工作相关的文件，其中包括 Office 文档，泄露的数据量预估可能达到数十 GB。 这家外包商的名称目前尚未公开，文件中具体包含哪些信息，是否涉及敏感商业数据，同样不明。三星表示，正在调查事件的具体经过，尚未公布攻击和涉事文件的更多细节。",
-     "source": "IT之家",
-     "zh": "三星云办公系统被“跳板”攻击，数千份内部 Office 文件疑遭泄露"
-    },
-    {
      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
      "link": "https://eraofai.org/",
      "pubDate": "Sat, 12 Dec 2026 01:34:36 +0000",
-     "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 3 # Comments: 1",
+     "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 5 # Comments: 1",
      "source": "Hacker News",
      "zh": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
-    },
-    {
-     "title": "价值约 24 亿美元：Anthropic 联合创始人宣布向近 2000 万美国儿童赠股",
-     "link": "https://www.ithome.com/1/040/821.htm",
-     "pubDate": "Sat, 12 Dec 2026 01:30:06 GMT",
-     "summary": "IT之家 12 月 12 日消息，Anthropic 联合创始人、首席算力官汤姆 · 布朗（Tom Brown）昨日（12 月 11 日周五）在 X 平台发布推文， 宣布与妻子米歇尔将捐出部分个人持有的 Anthropic 股票，受益美国儿童近 2,000 万名。 根据计划，2022 年至 2026 年出生的所有美国儿童，每年约 360 万人，都将通过“特朗普账户”获得一份赠股。 按周五股价计算，这笔捐赠价值约 24 亿美元 （IT之家注：现汇率约合 160.61 亿元人民币） ，约占布朗上市后所持约 2.41 亿股的 8%。布朗表示，这只是捐赠的开始，希望更多领导者加入。 “特朗普账户”是依",
-     "source": "IT之家",
-     "zh": "价值约 24 亿美元：Anthropic 联合创始人宣布向近 2000 万美国儿童赠股"
     },
     {
      "title": "Sources: top Commerce Department officials say Jensen Huang&apos;s clout with Trump led the agency to slow export control probes involving China (Josh Boswell/CBS News)",
@@ -1922,26 +1962,10 @@ window.INDUSTRY_DATA = {
      "zh": "Sources: top Commerce Department officials say Jensen Huang&apos;s clout with Trump led the agency to slow export control probes involving China (Josh Boswell/CBS News)"
     },
     {
-     "title": "厦门翔安国际机场已具备投用条件，计划明年 1 月 21 日投入运营",
-     "link": "https://www.ithome.com/1/040/820.htm",
-     "pubDate": "Sat, 12 Dec 2026 01:26:15 GMT",
-     "summary": "IT之家 12 月 12 日消息，厦门翔业集团有限公司今天（12 日）上午通过公众号宣布，厦门翔安国际机场已具备投用条件，目前正有序推进转场工作，计划于 2027 年 1 月 21 日零时起 投入运营。 届时厦门高崎国际机场将同步关闭 。 据央视新闻报道，厦门翔安国际机场作为国家“十四五”重大交通枢纽工程，位于厦门市翔安区大嶝岛，核心区规划面积 20.16 平方公里，定位为 我国重要的国际机场、区域枢纽机场、两岸交流门户机场 。 IT之家从报道中获悉，一期建成投运后，可满足年旅客吞吐量 4500 万人次、货邮吞吐量 75 万吨、飞机起降 38 万架次的使用需求，约为厦门高崎国际机场的两倍。",
-     "source": "IT之家",
-     "zh": "厦门翔安国际机场已具备投用条件，计划明年 1 月 21 日投入运营"
-    },
-    {
-     "title": "什么叫舱门卡死打不开？",
-     "link": "https://www.huxiu.com/article/4912919.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 09:24:32 +0800",
-     "summary": "本文来自微信公众号： 停机坪 ，作者：停机坪大表哥 12月9日，龙江航空由哈尔滨飞往济宁的LT6629航班，在济宁机场进近过程中出现机械故障，随后备降济南遥墙机场。 据华商报大风新闻报道，机上一位旅客回忆—— “快落地的时候，飞机突然又加油门，不知道什么原因，我们多次询问后，乘务人员才说飞机出现了机械故障。” 另有旅客表示，飞机在济南落地后，舱门约半小时无法打开，乘客一度无法下机。 “后来乘务员都准备开逃生门了，钥匙都插进去了。” 且慢。 什么叫舱门打不开？ 什么钥匙？ 以前飞航班的时候，乘务长在航前准备会上经常会抽查一些业务知识，包括各种应急设备的数量、位置、使用方法等等——唯独没有人问过我",
-     "source": "虎嗅",
-     "zh": "什么叫舱门卡死打不开？"
-    },
-    {
      "title": "Biology · Left to Solve",
      "link": "https://lefttosolve.com/biology",
      "pubDate": "Sat, 12 Dec 2026 01:22:24 +0000",
-     "summary": "Article URL: https://lefttosolve.com/biology Comments URL: https://news.ycombinator.com/item?id=50861594 Points: 21 # Comments: 7",
+     "summary": "Article URL: https://lefttosolve.com/biology Comments URL: https://news.ycombinator.com/item?id=50861594 Points: 26 # Comments: 8",
      "source": "Hacker News",
      "zh": "Biology · Left to Solve"
     },
@@ -1957,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "How Diplomats See the World",
      "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
      "pubDate": "Sat, 12 Dec 2026 01:09:04 +0000",
-     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 8 # Comments: 0",
      "source": "Hacker News",
      "zh": "How Diplomats See the World"
     },
@@ -1965,7 +1989,7 @@ window.INDUSTRY_DATA = {
      "title": "Pesto – free, open-source desktop client for Kubernetes",
      "link": "https://pesto.pt/",
      "pubDate": "Sat, 12 Dec 2026 01:08:24 +0000",
-     "summary": "Article URL: https://pesto.pt/ Comments URL: https://news.ycombinator.com/item?id=50861492 Points: 8 # Comments: 2",
+     "summary": "Article URL: https://pesto.pt/ Comments URL: https://news.ycombinator.com/item?id=50861492 Points: 8 # Comments: 3",
      "source": "Hacker News",
      "zh": "Pesto – free, open-source desktop client for Kubernetes"
     },
@@ -1976,30 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "Emily Forlini / Fortune : OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 &nbsp; &mdash;&nbsp; OpenAI will not reveal what its mysterious consumer hardware device is until 2027, rather than provide a first look in 2026 as initially ",
      "source": "Techmeme",
      "zh": "OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune)"
-    },
-    {
-     "title": "加拿大站尾程派送时效连续两周下滑，是承运商调整还是我们仓位没跟上？",
-     "link": "https://www.baijing.cn/question/639362",
-     "pubDate": "Sat, 12 Dec 2026 00:57:56 +0000",
-     "summary": "最近两周加拿大站尾程派送明显变慢：同一批货发往安大略，Canada Post 的妥投时效从 3 天拉到 5-6 天，准时妥投率从 92% 掉到 78%，后台的配送绩效提示也开始变黄。我们做户外小件，团队 15 人，月发加拿大 2000 单左右，目前用 FBA 加少量自发的 Canada Post 和 Purolator。已经试过换承运商、把偏远地区单独拆出来走慢线，但成本反而涨了 8%，卡在不知道该继续压时效还是先保利润。想确认这次时效下滑到底是承运商网络调整带来的普遍现象，还是我们仓位和发货节奏没跟上？判断标准该怎么定？",
-     "source": "白鲸出海",
-     "zh": "加拿大站尾程派送时效连续两周下滑，是承运商调整还是我们仓位没跟上？"
-    },
-    {
-     "title": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government&apos;s approach to incident response (Eric Geller/Cybersecurity Dive)",
-     "link": "https://www.techmeme.com/261211/p39#a261211p39",
-     "pubDate": "Fri, 11 Dec 2026 19:00:14 -0500",
-     "summary": "Eric Geller / Cybersecurity Dive : Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response &nbsp; &mdash;&nbsp; Many efforts outlined in Trump's directive are already underway and remain mostly unful",
-     "source": "Techmeme",
-     "zh": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government&apos;s approach to incident response (Eric Geller/Cybersecurity Dive)"
-    },
-    {
-     "title": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)",
-     "link": "https://www.techmeme.com/261211/p38#a261211p38",
-     "pubDate": "Fri, 11 Dec 2026 18:48:35 -0500",
-     "summary": "Wall Street Journal : Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% &nbsp; &mdash;&nbsp; Executives acknowledge poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with",
-     "source": "Techmeme",
-     "zh": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)"
     }
    ]
   },
@@ -2258,6 +2258,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "地方国资招标生变",
+     "link": "http://www.eeo.com.cn/2026/1212/1122751.shtml",
+     "pubDate": "Sat, 12 Dec 2026 10:37:01 +0800",
+     "summary": "过去，企业参加建设工程投标，可凭地方信用评价获得额外加分。依据上海市住房和城乡建设管理委员会（下称“上海市住建委”）2026年12月1日发布通知，自当日起，自当日起，在上海市建设市场信息服务平台（上海市公共资源交易平台建设工程招投标分平台）发布招标公告、资格预审公告的建设工程项目，暂停应用勘察、设计、监理、建筑业企业信用评价结果；招标文件或资格预审文件中设置的信用评价评审得分，统一按该项分值满分计取。",
+     "source": "经济观察网",
+     "zh": "地方国资招标生变"
+    },
+    {
+     "title": "170 套荒废别墅流拍，泰禾债务残局待解",
+     "link": "http://www.eeo.com.cn/2026/1212/1122809.shtml",
+     "pubDate": "Sat, 12 Dec 2026 10:35:46 +0800",
+     "summary": "北京顺义枫桥别墅170套房产第三次法拍流拍，起拍价10.9亿元、单价约1.13万元/平方米，较周边别墅折价明显。该资产涉及泰禾集团16亿元重组债务违约，存在土地证废止、产权分割受阻、部分建筑拆除及历史预售纠纷等硬伤，整体打包与高保证金门槛进一步劝退买家。泰禾逾期债务超666亿元，退市后资产处置艰难，折射出大宗问题资产在法拍市场中的去化困境。",
+     "source": "经济观察网",
+     "zh": "170 套荒废别墅流拍，泰禾债务残局待解"
+    },
+    {
+     "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+     "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 02:30:00 GMT",
+     "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+     "source": "MarketWatch",
+     "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
+    },
+    {
+     "title": "拟禁止在飞机上使用充电宝，民航局公开征求意见",
+     "link": "http://www.eeo.com.cn/2026/1212/1122788.shtml",
+     "pubDate": "Sat, 12 Dec 2026 10:26:12 +0800",
+     "summary": "12月11日，据中国民用航空局消息，中国民航局在征求有关单位意见的基础上，形成了《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》，现向社会公开征求意见。 其中提到，充电宝只能在手提行李中携带或随身携带，严禁在托运行李中携带；禁止携带未标明额定能量的充电宝；禁止携带漏液、鼓包、破损、变形等存在安全缺陷的充电宝；旅客所持境内购买的列入3C 认证范围的充电宝须取得 CCC 强制性产品认证；不得在机上...",
+     "source": "经济观察网",
+     "zh": "拟禁止在飞机上使用充电宝，民航局公开征求意见"
+    },
+    {
+     "title": "华为轮值董事长徐直军：2026年昇腾发货量突破百万 未来5年昇腾有望取得10倍增长",
+     "link": "https://finance.eastmoney.com/news/1345,202612123954165168.html",
+     "pubDate": "Sat, 12 Dec 2026 10:24:25 +0800",
+     "summary": "华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，2026年昇腾发货量突破百万，发货大幅增长，超出年初预期，未来5年昇腾有望取得10倍增长。昇腾芯片将以几乎一年一代算力翻倍的速度持续演进，为中国乃至世界的AI算力构筑坚固根基。但未来几年制约我们发展的主要短板还是供应不足，有供应才有格局。 华为今年营收有望首次突破万亿元 12月12日，据来自华为官方“心声社区”的信息显示，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上表示，华为经受住了最严峻的考验，今年（2026年）公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。 ",
+     "source": "东方财富资讯",
+     "zh": "华为轮值董事长徐直军：2026年昇腾发货量突破百万 未来5年昇腾有望取得10倍增长"
+    },
+    {
      "title": "英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累",
      "link": "https://wallstreetcn.com/articles/3787943",
      "pubDate": "Sat, 12 Dec 2026 10:24:14 +0800",
@@ -2314,36 +2354,12 @@ window.INDUSTRY_DATA = {
      "zh": "卢放辞任岚图汽车董事长 蒋焘接棒"
     },
     {
-     "title": "旨在避免美国政府于周六停摆的法案在参议院获得足够通过的票数",
-     "link": "https://finance.eastmoney.com/news/1352,202612123954160570.html",
-     "pubDate": "Sat, 12 Dec 2026 09:54:24 +0800",
-     "summary": "据报道，旨在避免美国政府于周六停摆的法案在参议院获得足够通过的票数，目前投票仍在继续。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "旨在避免美国政府于周六停摆的法案在参议院获得足够通过的票数"
-    },
-    {
      "title": "储能电站为何不能资产证券化",
      "link": "http://www.eeo.com.cn/2026/1212/1122732.shtml",
      "pubDate": "Sat, 12 Dec 2026 09:52:57 +0800",
      "summary": "REITs不是给存量项目解套的工具，未来资产端将呈现清晰分层格局：符合REITs发行条件的优质资产，可接入标准化公开资本市场通道；不满足标准化要求的资产，继续在成熟的非标并购市场实现流通与盘活。",
      "source": "经济观察网",
      "zh": "储能电站为何不能资产证券化"
-    },
-    {
-     "title": "碳排放双控下，高载能产业如何有序转移",
-     "link": "http://www.eeo.com.cn/2026/1212/1122725.shtml",
-     "pubDate": "Sat, 12 Dec 2026 09:52:08 +0800",
-     "summary": "此前多次高层经济会议也曾提及产业转移的内容，但不同的是，此次中央经济工作会议提及产业转移，位于“扎实推进经济社会绿色低碳转型”部分，以往相关表述多在区域经济协调发展部分。",
-     "source": "经济观察网",
-     "zh": "碳排放双控下，高载能产业如何有序转移"
-    },
-    {
-     "title": "我国居民医保个人缴费三年不涨",
-     "link": "https://finance.eastmoney.com/news/1352,202612123954159243.html",
-     "pubDate": "Sat, 12 Dec 2026 09:47:02 +0800",
-     "summary": "据央视新闻从12月12日召开的2026年全国医疗保障工作会议上获悉，1—11月，基本医保统筹基金（含生育保险）总收入2.81万亿元、总支出2.14万亿元，当期结存6656.18亿元，累计结存4.96万亿元，基金运行总体安全平稳，既为广大参保人看病就医提供了坚实保障，也为医疗机构和医药行业发展提供了有力支撑。 居民医保个人缴费三年不涨 财政补助三年连涨 国家医保局表示，2027年居民医保个人缴费标准明确为400元，在财政补助持续增长（2024年670元、2025年700元、2026年724元）的同时实现 个人缴费标准连续3年保持400元不变 。 灵活就业人员等参加职工医保人数持续增长 国家医保局",
-     "source": "东方财富股票",
-     "zh": "我国居民医保个人缴费三年不涨"
     },
     {
      "title": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点",
@@ -2358,32 +2374,8 @@ window.INDUSTRY_DATA = {
      "link": "https://finance.eastmoney.com/news/1344,202612123954158140.html",
      "pubDate": "Sat, 12 Dec 2026 09:43:20 +0800",
      "summary": "近日，中证协就《证券行业专业人员水平评价测试实施细则（2026年修订征求意见稿）》（下称《意见稿》）公开征求意见，本次是在此前规定基础上进行修订。征求意见截止日期为12月28日。 据悉，本次修订，一方面优化了成绩管理机制，新增失效测试成绩恢复制度。另一方面，新增细化了对机构违规处罚的规定。通过发送提醒函、约谈、限制十二个月或三十六个月测试报名或测试组织、采取相应自律措施，压实机构主体责任。此前旧规定的处罚主要是针对考生。 原规则在执行过程中逐步显现短板 为进一步完善证券行业专业人员水平评价测试制度，规范测试组织实施工作，压实各方主体责任，优化成绩管理机制，细化测试违规处理规则，中证协对《证券行",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "金融圈大事件！证券从业考试将迎重大调整！失效成绩可恢复、对机构处罚加重"
-    },
-    {
-     "title": "未来5年逐步实现集采药“定额报销”",
-     "link": "https://finance.eastmoney.com/news/1352,202612123954158049.html",
-     "pubDate": "Sat, 12 Dec 2026 09:40:10 +0800",
-     "summary": "记者12月12日从2026年全国医疗保障工作会议上获悉，国家医保局将大力推进集采药品医保支付标准落地，用5年左右时间实现目录内集采药品医保支付标准实施到位。也就是说，未来集采药将按照集采中选价“定额报销”，超出部分由个人自付。 医保支付标准俗称“医保支付价”，是医保基金对药品费用的支付基准。按照相关文件，对于确定支付标准的竞价药品、国家集采中选药品，其实际市场价格超出支付标准的，超出部分由参保人员承担；实际市场价格低于支付标准的，按照实际价格和医保规定报销。 这一政策此前已在上海等地进行探索。举例来说，若集采中选药品价格为5元，医保支付标准即为5元；若选择同通用名、同剂型、同规格的非中选药品，",
-     "source": "东方财富股票",
-     "zh": "未来5年逐步实现集采药“定额报销”"
-    },
-    {
-     "title": "国家医保局：“三高”和乙肝患者初步实现“每年百元控慢病”",
-     "link": "https://finance.eastmoney.com/news/1355,202612123954157928.html",
-     "pubDate": "Sat, 12 Dec 2026 09:39:16 +0800",
-     "summary": "2026年全国医疗保障工作会议12月12日举行。据会议介绍， “三高”、乙肝患者使用集采药的年费用不足100元 ，部分病种初步实现“ 每年百元控慢病 ”目标。 据介绍，以高血脂患者常用的阿托伐他汀钙片（10mg）为例，按每日1次、每次1片服用， 集采前年费用约1100元，集采后约50元 ；慢性乙肝患者常用的恩替卡韦分散片（0.5mg），同样每日1片， 集采前年费用约4700元，集采后约70元 ；高血压患者常用的苯磺酸氨氯地平片（5mg），每日1片， 集采前年费用200余元，集采后约40元 ；糖尿病患者常用的盐酸二甲双胍片（0.5g），按每日2次、一次1片测算， 集采前年费用300余元，集采后约",
-     "source": "东方财富股票",
-     "zh": "国家医保局：“三高”和乙肝患者初步实现“每年百元控慢病”"
-    },
-    {
-     "title": "纳斯达克100指数调整，纳入Anthropic等5家公司（12月21日生效）",
-     "link": "https://finance.eastmoney.com/news/11228,202612123954158382.html",
-     "pubDate": "Sat, 12 Dec 2026 09:38:21 +0800",
-     "summary": "中新经纬12月12日电 美东时间12月11日， 纳斯达克 公布 纳斯达克 100指数年度重组结果，该结果将于2026年12月21日(周一)开盘前生效。 Anthropic 、 通用汽车 、希尔顿、 金佰利 、Medline获纳入 纳斯达克 100指数，Alnylam、CoreWeave、Dexcom、Microchip、Old Dominion被移出。 （文章来源：中新经纬）",
-     "source": "东方财富股票",
-     "zh": "纳斯达克100指数调整，纳入Anthropic等5家公司（12月21日生效）"
     },
     {
      "title": "看看谁是庄家？贝森特的日元、美债干预全都失败了",
@@ -2392,6 +2384,14 @@ window.INDUSTRY_DATA = {
      "summary": "美国财政部长贝森特试图通过政策干预和强硬表态影响市场走势，但事实证明，政策操作难以扭转由利率和资金流动所决定的市场方向。 三个月前，贝森特曾以“我现在是庄家”向日元空头发出警告，并试图通过扩大美债回购计划稳定债券市场。 然而，日元和美债收益率如今双双回到甚至突破干预前水平：日元重新跌至161附近，10年期美债收益率升至4.9%左右。 两场干预接连失效，暴露出贝森特政策操作的局限。无论是直接入场买入日元，还是通过回购改善美债市场流动性，都无法从根本上改变市场对美日利差、美国利率前景和财政风险的判断。 “这从一开始就像堂吉诃德大战风车。” Ninety One多资产收益主管John Stopfor",
      "source": "华尔街见闻",
      "zh": "看看谁是庄家？贝森特的日元、美债干预全都失败了"
+    },
+    {
+     "title": "2027年新增107种药品可由医保报销",
+     "link": "https://finance.eastmoney.com/news/1350,202612123954156712.html",
+     "pubDate": "Sat, 12 Dec 2026 09:35:33 +0800",
+     "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉， 国家医保局完成2026年国家医保药品目录调整，新增107个品种，调出34个品种，新版基本医保药品目录内药品达3331个。 2026版商保 创新药 目录品种增至28个，2个原商保 创新药 目录品种转入基本医保，实现“双目录”有效衔接。 支持医保商保同步结算 在个人充分授权和确保 数据安全 基础上，国家医保局将为符合条件的商业健康保险产品提供医保商保同步结算服务。优先对纳入商保 创新药 目录的产品提供同步结算支持。 34万家 医院 药店配备现行版医保目录新药 此前，国家医保局全面落地执行2025年版医保药品目录，34万家定点医药机构配备协议期",
+     "source": "东方财富资讯",
+     "zh": "2027年新增107种药品可由医保报销"
     },
     {
      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
@@ -2410,12 +2410,20 @@ window.INDUSTRY_DATA = {
      "zh": "野村：Nscale停工触发AI循环融资反向运转，做多超大规模云做空新兴云"
     },
     {
-     "title": "一枚笔帽引发的医药专利战，有了新进展",
-     "link": "http://www.eeo.com.cn/2026/1212/1122700.shtml",
-     "pubDate": "Sat, 12 Dec 2026 09:21:00 +0800",
-     "summary": "翟振轶认为，药企有必要将知识产权风险管理延伸至供应链。对药企而言，即便是一枚外购的笔帽、一个针头出现知识产权纠纷，也可能影响整款药品的销售。",
-     "source": "经济观察网",
-     "zh": "一枚笔帽引发的医药专利战，有了新进展"
+     "title": "宗馥莉现身宏胜集团颁奖现场",
+     "link": "https://stock.eastmoney.com/news/1416,202612123954155241.html",
+     "pubDate": "Sat, 12 Dec 2026 09:21:06 +0800",
+     "summary": "昨日晚间，宏胜集团微信公众号发文称，12月10日~11日，宏胜集团召开 2026年度总结暨表彰大会 。 从微信公众号披露的图片来看，宏胜集团董事长 宗馥莉 现场参与颁奖。 图片来源：宏胜集团微信公众号 在公众号文章中，宏胜集团披露， 高速水线、大包装水线项目如期落地 。今年以来，多项产线新项目从图纸走向稳定运行，多品类、小批量、快切换的 柔性生产能力 逐步成为现实。 同时，宏胜集团还透露，新的一年，宏胜集团把重心放在三件体系之事上：一是夯实基本盘、做强增量，深化直营模式与终端建设，把资源向贡献度高、成长性好的区域和品类集中； 二是推动“标准+数字+知识”三位一体管理升级，沉淀管理资产与运营规则",
+     "source": "东方财富资讯",
+     "zh": "宗馥莉现身宏胜集团颁奖现场"
+    },
+    {
+     "title": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954146482.html",
+     "pubDate": "Sat, 12 Dec 2026 09:06:01 +0800",
+     "summary": "美东时间周五，埃隆·马斯克在X平台发文称，未来2至3年内， AI智能体 （AI Agents）消耗的token量将达到人类用户的1000倍。 他引用了a16z基于OpenRouter数据制作的图表：截至11月30日， AI智能体 类API密钥每周消耗token规模达203万亿，而人类用户仅为24.4万亿。 按当前数据计算， AI智能体 token消耗量约为人类的8.3倍。这意味着要兑现马斯克的预测，二者之间的差距还需要再扩大约120倍。不过，马斯克并未给出支撑该判断的配套数据，仅仅是做出预测。 a16z发表该图表并配文：“今年2月，AI智能体超越人类，成为AI最大使用方，目前其消耗token量",
+     "source": "东方财富资讯",
+     "zh": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍"
     },
     {
      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
@@ -2426,12 +2434,12 @@ window.INDUSTRY_DATA = {
      "zh": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff"
     },
     {
-     "title": "一觉醒来，国际油价重挫6%，黄金白银反弹",
-     "link": "http://www.eeo.com.cn/2026/1212/1122678.shtml",
-     "pubDate": "Sat, 12 Dec 2026 08:52:11 +0800",
-     "summary": "北京时间12月12日，21财经雷达数据显示，国际油价大幅收跌。美油、布油双双跌超6%，美油价格跌破77美元/桶，布油跌破85美元/桶。国际油价本周累跌超7%。 黄金白银反弹，现货黄金涨超1.2%，报3729美元/盎司，现货白银涨超1.5%，报43.81美元/盎司。 比特币深夜大跌，一度跌破46000美元，截至北京时间12月12日7:23，跌破47000美元关口，加密货币市场最近24小时近10万人爆仓。 消息面上，俄乌冲突传来最新消息。<...",
-     "source": "经济观察网",
-     "zh": "一觉醒来，国际油价重挫6%，黄金白银反弹"
+     "title": "历时近五年 海康威视宣布终止分拆海康机器人至创业板上市",
+     "link": "https://stock.eastmoney.com/news/11215,202612123954145540.html",
+     "pubDate": "Sat, 12 Dec 2026 08:55:08 +0800",
+     "summary": "历时近五年， 海康威视 （002415.SZ）决定 终止分拆海康 机器人 上市计划 。 12月11日晚， 海康威视 公告称，董事会审议通过终止分拆所属子公司杭州海康 机器人 股份有限公司（简称“海康 机器人 ”）至深交所创业板上市的议案，并拟撤回相关上市申请文件。 该议案在提交董事会审议前，已经公司董事会审计委员会及独立董事专门会议审议通过。目前，该议案尚需提交公司股东会审议。 海康 机器人 的独立上市计划可追溯至2021年。 2021年12月30日，公司召开第五届董事会第七次会议，审议通过《关于授权公司经营层启动分拆子公司杭州海康 机器人 技术有限公司境内上市前期筹备工作的议案》，同意授权公",
+     "source": "东方财富资讯",
+     "zh": "历时近五年 海康威视宣布终止分拆海康机器人至创业板上市"
     },
     {
      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
@@ -2488,14 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "BioMarin wins FDA nod to expand Pompe therapy in adolescents"
-    },
-    {
-     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-     "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 22:27:00 GMT",
-     "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-     "source": "MarketWatch",
-     "zh": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
     }
    ]
   },

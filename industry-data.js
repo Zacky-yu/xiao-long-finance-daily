@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 06:51:59",
+ "generated_at": "2026/12/13 07:12:08",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Is the US Running Out of People to Build Datacenters?",
+     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
+     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
+     "source": "SemiAnalysis",
+     "zh": "Is the US Running Out of People to Build Datacenters?"
+    },
+    {
      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
      "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
      "pubDate": "Sat, 12 Dec 2026 06:20:59 GMT",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
-    },
-    {
-     "title": "Closing The Silicon Photonics Verification Gap",
-     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
-     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Closing The Silicon Photonics Verification Gap"
     }
    ]
   },
@@ -1090,6 +1090,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+     "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+     "pubDate": "Sat, 12 Dec 2026 22:49:42 +0000",
+     "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
+     "source": "STAT News",
+     "zh": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma"
+    },
+    {
      "title": "#ASH26: J&J touts Talvey, Tecvayli combination data in earlier-line multiple myeloma",
      "link": "https://endpoints.news/ash26-jj-touts-talvey-tecvayli-combination-data-in-earlier-line-multiple-myeloma/",
      "pubDate": "Sat, 12 Dec 2026 15:20:36 +0000",
@@ -1208,14 +1216,6 @@ window.INDUSTRY_DATA = {
      "summary": "Flemming Konradsen intends to keep a steady hand on the tiller of the Novo Nordisk Foundation when he moves into the corner office as CEO at the start of next year. “We ...",
      "source": "Endpoints News",
      "zh": "Novo Nordisk Foundation’s incoming CEO on its cardiometabolic focus and moving beyond the lab"
-    },
-    {
-     "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
-     "link": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
-     "pubDate": "Fri, 11 Dec 2026 15:39:10 +0000",
-     "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
-     "source": "STAT News",
-     "zh": "STAT+: BioNTech’s deal with founders’ new startup falls apart"
     },
     {
      "title": "This week in charts: the year in biotech M&A and IPOs",
@@ -1394,14 +1394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Falling Object with Air Resistance"
     },
     {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
-    },
-    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1432,14 +1424,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1514,20 +1498,28 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     },
     {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
     }
    ]
   },
@@ -1754,12 +1746,60 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "《巫师 4》TGA 2026 公布首支剧情预告片后愿望单突破百万，Lady Gaga 确认参演游戏",
-     "link": "https://www.ithome.com/1/041/055.htm",
-     "pubDate": "Sat, 12 Dec 2026 22:39:56 GMT",
-     "summary": "IT之家 12 月 13 日消息，据外媒 insider-gaming 报道，自 TGA2026 公布首支剧情预告片后，目前《巫师 4》（The Witcher 4）的愿望单数量已经突破 100 万份。 相应预告片不仅展示了全新的实机画面，还在结尾透露美国歌手 Lady Gaga 将参与游戏演出，其声音和形象都会出现在这款新作中。 关于 Lady Gaga 参与游戏制作的更多细节，预计官方将在 12 月 14 日发布的 Variety 专访中披露。此外 CD Projekt Red 还确认，此次 TGA 公布的《巫师 4》预告片全部采用游戏引擎实时渲染画面制作。 IT之家注意到，本次预告片展示",
+     "title": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明",
+     "link": "https://www.ithome.com/1/041/063.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:08:05 GMT",
+     "summary": "IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。 OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 Anthropic 公司的数学家莱文特 · 阿尔珀格（Levent Alpöge）曾在 11 月解决过黎曼猜想，但 OpenAI 称，他们现在用另一种方法解决了该问题。 IT之家注意到，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）在社交平台 X 上转发了研究负责人丹 ",
      "source": "IT之家",
-     "zh": "《巫师 4》TGA 2026 公布首支剧情预告片后愿望单突破百万，Lady Gaga 确认参演游戏"
+     "zh": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明"
+    },
+    {
+     "title": "部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元",
+     "link": "https://www.ithome.com/1/041/062.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:05:03 GMT",
+     "summary": "IT之家 12 月 13 日消息，Rockstar Games 于 11 月 19 日正式推出《GTA 6》，游戏登陆 PS5 和 XBOX Series X｜S 平台，发售后迅速吸引数百万玩家，创下相当亮眼的首发成绩。考虑到该作的超高人气，以及其作为年度重磅游戏的市场地位，外界原本预计短期内很难看到相关折扣。不过，游戏发售仅数周后，便已开始降价促销。 综合外媒 NotebookCheck 报道，美国电商平台 Woot 目前针对 PS5 版《GTA 6》标准版推出 13% 折扣活动，优惠后售价为 69.99 美元 （IT之家注：现汇率约合 468.4 元人民币） ，作为参考，游戏原价为 79.",
+     "source": "IT之家",
+     "zh": "部分经销商开始打折销售《GTA6》兑换码，游戏标准版价格从 79.99 美元降至 69.99 美元"
+    },
+    {
+     "title": "美国配送无人机大规模扩张，居民噪音投诉量激增",
+     "link": "https://www.ithome.com/1/041/061.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:01:40 GMT",
+     "summary": "IT之家 12 月 13 日消息，亚马逊（Amazon）、Wing、Zipline 等公司在 2026 年将配送无人机业务扩展至全美各地，与此同时，美国联邦航空管理局（FAA）收到的噪音投诉量比去年增加了近 300 起。由社区主导的无人机追踪服务 DroneAware 的创始人丹尼尔 · 泰勒（Daniel Taylor）在接受 Ars Technica 采访时表示，正是配送无人机的出现，促使一些社区主动搭建接收器并将其加入 DroneAware 网络。泰勒还透露了该网络探测到的各大运营商无人机数量等内部信息。 随着无人机配送业务的扩张， FAA 在 2026 年前九个月共收到 449 起无人",
+     "source": "IT之家",
+     "zh": "美国配送无人机大规模扩张，居民噪音投诉量激增"
+    },
+    {
+     "title": "极星旗下首款纯电动车型 Polestar 2 停产，CEO 预热新一代车型将于 2027 年推出",
+     "link": "https://www.ithome.com/1/041/060.htm",
+     "pubDate": "Sat, 12 Dec 2026 23:00:21 GMT",
+     "summary": "IT之家 12 月 13 日消息，据外媒 carbuzz 报道，电动汽车制造商极星（Polestar）现已正式结束旗下首款纯电动车型极星 2 的生产，官方计划于 2027 年正式发布新一代极星 2。 极星 CEO 迈克尔 · 洛舍勒表示“极星 2 一直是我们业务的基石，帮助极星成长为今天的品牌”。不过他并未透露新车的具体信息，仅确认其计划于 2027 年推出。 值得注意的是，新一代极星 2 尚未正式亮相，其车型规划此前就经历过一番调整。2024 年，极星曾宣布将由极星 7 接替极星 2。与采用五门掀背车设计的极星 2 不同，极星 7 定位为传统跨界 SUV，原计划在沃尔沃位于斯洛伐克的新工厂投",
+     "source": "IT之家",
+     "zh": "极星旗下首款纯电动车型 Polestar 2 停产，CEO 预热新一代车型将于 2027 年推出"
+    },
+    {
+     "title": "挪瓦咖啡杀入可口可乐腹地",
+     "link": "https://www.huxiu.com/article/4913028.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 07:00:02 +0800",
+     "summary": "出品｜虎嗅商业消费组 作者｜刘纾含 编辑｜苗正卿 题图｜挪瓦咖啡 一杯现磨咖啡卖3块9，能赚多少钱？ 今年，为了算清这笔账，挪瓦创始人郭星君几乎调动了挪瓦所有核心业务部门，从原料、配送费到运营费用，一分钱一分钱地算成本。 经历了三年真刀真枪的价格战，在国内大量消费者眼中，咖啡早就脱离&ldquo;优雅&rdquo;&ldquo;情调&rdquo;，变成了打工人提神续命的&ldquo;牛马饮料&rdquo;。但如果想成为每天都要喝一两杯的饮料，9.9元一杯也不算便宜。 在挪瓦创始人郭星君看来，咖啡价格还能进一步让消费者不需要犹豫：进入3.9-5.9元的常态化定价。他做了个类比：&ldquo;我们",
+     "source": "虎嗅",
+     "zh": "挪瓦咖啡杀入可口可乐腹地"
+    },
+    {
+     "title": "天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型",
+     "link": "https://www.ithome.com/1/041/059.htm",
+     "pubDate": "Sat, 12 Dec 2026 22:57:47 GMT",
+     "summary": "IT之家 12 月 13 日消息，天马微电子官方宣布，截至 2026 年 11 月底， 天马天工屏的旗舰用户已突破 1500 万 ，OPPO、荣耀、vivo、小米等多款旗舰相继搭载。 据介绍，2025 年 9 月，天马高端 OLED 技术品牌正式发布，核心落地真 1nit 极暗显示，兼顾暗光舒适与画面通透。2026 年 3 月，天工屏迭代推出 U9 Pro 护眼基材：高频 PWM 调光、千分级 Gamma 校准、AI Demura 像素补偿，优化暗光、低亮度场景的视觉舒适度。 2026 年 6 月，天马联合中国标准化研究院启动《健康显示人因研究》；2026 年 8 月，天工屏 2.0 正式发布",
+     "source": "IT之家",
+     "zh": "天马天工屏用户突破 1500 万，覆盖 OPPO、荣耀、vivo、小米等旗舰机型"
+    },
+    {
+     "title": "《GTA6》演员：如果 Rockstar 延后新版《GTAOL》上线时间，开发团队有望获得更多精力投入单人 DLC",
+     "link": "https://www.ithome.com/1/041/058.htm",
+     "pubDate": "Sat, 12 Dec 2026 22:53:39 GMT",
+     "summary": "IT之家 12 月 13 日消息，Rockstar 可能要到 2027 年夏季甚至更晚才会推出新一代《GTA Online》。这一消息令部分玩家感到失望，但也有不少玩家更希望 Rockstar 为《GTA 6》推出单人剧情 DLC。对此，在《GTA 6》中饰演毒品交易角色 Raymond 的 Jaime Lincoln Smith 在接受内容创作者 andersonburak 采访时，对此进行了讨论。 Smith 透露，自己在大约 3 年时间里参与了 7 次配音录制。相比之下，饰演主角 Jason 和 Lucia 的演员在游戏正式推出前，参与项目的时间长达约 7 年。考虑到 Raymond 在",
+     "source": "IT之家",
+     "zh": "《GTA6》演员：如果 Rockstar 延后新版《GTAOL》上线时间，开发团队有望获得更多精力投入单人 DLC"
     },
     {
      "title": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&apos;d spent a lot or all their free time differently (Derek Thompson)",
@@ -1781,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "I found re-used images in Alzheimer's papers",
      "link": "https://science.caseyhandmer.com/alzheimers/",
      "pubDate": "Sat, 12 Dec 2026 21:44:48 +0000",
-     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 91 # Comments: 33",
+     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 119 # Comments: 46",
      "source": "Hacker News",
      "zh": "I found re-used images in Alzheimer's papers"
     },
@@ -1797,7 +1837,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
      "pubDate": "Sat, 12 Dec 2026 21:35:37 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50869920 Points: 64 # Comments: 20",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50869920 Points: 84 # Comments: 32",
      "source": "Hacker News",
      "zh": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
     },
@@ -1813,23 +1853,15 @@ window.INDUSTRY_DATA = {
      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
      "pubDate": "Sat, 12 Dec 2026 21:13:04 +0000",
-     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 36 # Comments: 0",
+     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 43 # Comments: 0",
      "source": "Hacker News",
      "zh": "Zinc: An OCaml Bytecode CPU on FPGA"
-    },
-    {
-     "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-     "link": "https://100toolkit.com/blog/uvb-76/",
-     "pubDate": "Sat, 12 Dec 2026 21:12:56 +0000",
-     "summary": "Article URL: https://100toolkit.com/blog/uvb-76/ Comments URL: https://news.ycombinator.com/item?id=50869673 Points: 35 # Comments: 9",
-     "source": "Hacker News",
-     "zh": "AI has cracked Russia's doomsday radio, the most famous numbers station"
     },
     {
      "title": "Solid PODS – Open standard file system to solve Major Data Breaches",
      "link": "https://solidcommunity.au/",
      "pubDate": "Sat, 12 Dec 2026 20:27:23 +0000",
-     "summary": "Article URL: https://solidcommunity.au/ Comments URL: https://news.ycombinator.com/item?id=50869237 Points: 8 # Comments: 4",
+     "summary": "Article URL: https://solidcommunity.au/ Comments URL: https://news.ycombinator.com/item?id=50869237 Points: 10 # Comments: 4",
      "source": "Hacker News",
      "zh": "Solid PODS – Open standard file system to solve Major Data Breaches"
     },
@@ -1938,46 +1970,6 @@ window.INDUSTRY_DATA = {
      "zh": "科学家揭示灯塔水母返老还童的秘密"
     },
     {
-     "title": "领克预告首款量产性能 SUV，配车顶激光雷达",
-     "link": "https://www.ithome.com/1/041/054.htm",
-     "pubDate": "Sat, 12 Dec 2026 15:23:23 GMT",
-     "summary": "IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 今晚发布，本次发布会还预告了一款新车 —— 首款量产性能 SUV。 预告视频显示了车身侧面设计，可以看到新车采用较为低趴的造型设计，车顶搭载激光雷达，预计支持高阶辅助驾驶功能。此外，该车前脸预计采用家族式设计语言。 目前，官方暂未公布新车的命名以及上市时间，IT之家也会持续关注并带来跟进报道。",
-     "source": "IT之家",
-     "zh": "领克预告首款量产性能 SUV，配车顶激光雷达"
-    },
-    {
-     "title": "FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录",
-     "link": "https://www.ithome.com/1/041/053.htm",
-     "pubDate": "Sat, 12 Dec 2026 15:06:26 GMT",
-     "summary": "IT之家 12 月 12 日消息，12 月 12 日，2026 FIA 国际汽联年度颁奖盛典（FIA Awards）在上海西岸国际会展中心举行，这是该盛典首次落地中国。 据比亚迪官方透露，活动现场，FIA 主席穆罕默德 · 本 · 苏拉耶姆（ H.E . Mohammed Ben Sulayem）向比亚迪集团品牌及公关处总经理李云飞、仰望汽车总经理胡晓庆颁发仰望 U9X 极速纪录徽章和认证证书。11 月，仰望 U9X 以 503.17km/h 的极速成绩，刷新全球量产纯电汽车单向极速纪录，展现中国新能源汽车在极致性能领域的技术突破。 ▲ 穆罕默德 · 本 · 苏拉耶姆与比亚迪集团品牌及公关处总",
-     "source": "IT之家",
-     "zh": "FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录"
-    },
-    {
-     "title": "科学家首次实现自由电子与光子之间的量子纠缠",
-     "link": "https://www.ithome.com/1/041/052.htm",
-     "pubDate": "Sat, 12 Dec 2026 15:05:05 GMT",
-     "summary": "IT之家 12 月 12 日消息，德国马克斯 · 普朗克多学科科学研究所与哥廷根大学的研究人员近日实现了一项量子物理领域的新突破：首次在实验中实现自由电子与光子之间的量子纠缠，并利用电子显微镜对这一纠缠态进行了制备和测量。相关成果已于当地时间 12 月 9 日发表于《自然 · 物理学》。 ▲ 一个自由电子（绿色）在量子力学叠加态下沿纳米棱镜的两条路径运动。在通过过程中，它会产生一个光子（红色），其偏振取决于电子的运动路径。曲线（从红色到绿色）表示电子与光子之间的纠缠。 量子纠缠是指两个或多个粒子形成一种特殊的量子关联，使其中一个粒子的状态无法脱离其他粒子的状态单独描述。即使粒子之间相隔较远，这",
-     "source": "IT之家",
-     "zh": "科学家首次实现自由电子与光子之间的量子纠缠"
-    },
-    {
-     "title": "AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元",
-     "link": "https://www.ithome.com/1/041/051.htm",
-     "pubDate": "Sat, 12 Dec 2026 15:02:09 GMT",
-     "summary": "IT之家 12 月 12 日消息，AYANEO Controller FLEX 拉伸手柄今晚正式发布，提供曜石黑、冰魄白两种配色，定价 599 元， 首发价 399 元 。 据介绍，作为 AYANEO 首款专业级拉伸手柄，Controller FLEX 采用 140mm-220mm 超大伸缩空间设计，支持约 20mm 厚度设备安装，兼容主流 6 英寸至 9 英寸手机与小平板设备。 Controller FLEX 搭载双 TMR 摇杆，支持 1000Hz 回报率，摇杆外圈配备 RGB 氛围灯可自由调节；同时配备双霍尔线性扳机，支持双切扳机锁，可在微动与线性模式间自由切换；手柄内置双磁悬浮马达。 ",
-     "source": "IT之家",
-     "zh": "AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元"
-    },
-    {
-     "title": "马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入",
-     "link": "https://www.ithome.com/1/041/050.htm",
-     "pubDate": "Sat, 12 Dec 2026 14:58:27 GMT",
-     "summary": "IT之家 12 月 12 日消息，埃隆 · 马斯克旗下隧道挖掘公司 The Boring Company 今日宣布，已完成拉斯维加斯 Vegas Loop 地下交通网络的一段新隧道施工。 这条隧道未来投入使用后，将为 Vegas Loop 新增两个车站，其中包括内华达大学拉斯维加斯分校（UNLV）首个设在校园内的车站。 The Boring Company 今日发文称，其 Prufrock-1 隧道掘进设备已在拉斯维加斯完成贯通，这是该设备在当地完成的第 8 条隧道。马斯克随后转发了这条消息，并表示公司将在拉斯维加斯新增两个车站。 公开报道显示，这座校园车站的建设计划此前经历过波折。内华达大学",
-     "source": "IT之家",
-     "zh": "马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入"
-    },
-    {
      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
      "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
@@ -2001,6 +1993,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What 'Ti' means on an NVIDIA graphics card",
+     "link": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
+     "pubDate": "Sat, 12 Dec 2026 23:00:00 +0000",
+     "summary": "That small label on NVIDIA's graphics cards says more than you might think. Here's how to read it so you can pick the right GPU for your budget.",
+     "source": "Engadget",
+     "zh": "What 'Ti' means on an NVIDIA graphics card"
+    },
     {
      "title": "How to recognize and stop spam Calendar invites on your Apple devices",
      "link": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
@@ -2056,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "These apps come pre-loaded on many newer Samsung devices, and they often outperform alternatives from Google and Apple.",
      "source": "Engadget",
      "zh": "5 of the most useful One UI apps built into your Samsung Galaxy phone"
-    },
-    {
-     "title": "The pros and cons of using DDR4 RAM over DDR5 for your next PC",
-     "link": "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
-     "pubDate": "Sat, 12 Dec 2026 21:15:00 +0000",
-     "summary": "With the memory market continuing to price out users, some are considering going with older hardware like DDR4 RAM, but are the savings worth it?",
-     "source": "Engadget",
-     "zh": "The pros and cons of using DDR4 RAM over DDR5 for your next PC"
     },
     {
      "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
@@ -2250,6 +2242,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+     "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 23:00:00 GMT",
+     "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+     "source": "MarketWatch",
+     "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
+    },
+    {
      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 22:45:00 GMT",
@@ -2400,14 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Trump to dine with Xi after G20 summit next week"
-    },
-    {
-     "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-     "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 18:28:00 GMT",
-     "summary": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
-     "source": "MarketWatch",
-     "zh": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now"
     },
     {
      "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",

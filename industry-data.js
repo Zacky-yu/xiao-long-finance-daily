@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 14:31:57",
+ "generated_at": "2026/12/12 14:51:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1762,12 +1762,100 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配",
+     "link": "https://www.ithome.com/1/040/929.htm",
+     "pubDate": "Sat, 12 Dec 2026 06:40:32 GMT",
+     "summary": "IT之家 12 月 12 日现场消息，在今日举行的 2026 昇腾开源软件大会上，据月之暗面 Kimi 企业业务负责人黄震昕介绍，目前 Kimi 已经与华为昇腾合作，完成 K3.1 Pro 大模型的超节点训推适配与协同优化，包括 0 Day 推理适配以及 128 卡昇腾 Atlas 950 SuperPOD LORA 的训练微调验证， 基于昇腾打通了训练、推理与系统优化的完整链路 。 Kimi K3.1 Pro 是 K3.1 系列的首个模型， 拥有 2.8 万亿参数 ，原生支持视觉理解，具备百万 token 上下文窗口。模型在 K3 基础上进一步扩大后训练规模，在代码开发、3D 创作、金融研究",
+     "source": "IT之家",
+     "zh": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配"
+    },
+    {
+     "title": "Sources: Google, one of Mercor&apos;s largest customers, has suspended work with the company; a source adds the decision was not related to Mercor&apos;s China business (Rashi Shrivastava/Forbes)",
+     "link": "https://www.techmeme.com/261212/p5#a261212p5",
+     "pubDate": "Sat, 12 Dec 2026 01:40:28 -0500",
+     "summary": "Rashi Shrivastava / Forbes : Sources: Google, one of Mercor's largest customers, has suspended work with the company; a source adds the decision was not related to Mercor's China business &nbsp; &mdash;&nbsp; The search giant is a major customer, making the move a blow to the startup, which was most",
+     "source": "Techmeme",
+     "zh": "Sources: Google, one of Mercor&apos;s largest customers, has suspended work with the company; a source adds the decision was not related to Mercor&apos;s China business (Rashi Shrivastava/Forbes)"
+    },
+    {
+     "title": "Anthropic 遭首位重要投资人塔林指责：将商业竞争凌驾于安全考量之上",
+     "link": "https://www.ithome.com/1/040/927.htm",
+     "pubDate": "Sat, 12 Dec 2026 06:40:09 GMT",
+     "summary": "IT之家 12 月 12 日消息，据英国《金融时报》今天（12 日）下午报道，Anthropic 最早的一位重要投资者、Skype 联合创始人扬 · 塔林指责 Anthropic 及其他领先 AI 实验室 屈从于市场压力，将商业竞争置于安全考量之上 ，并呼吁暂停新模型的训练。 塔林认为，AI 正处于一个难得的、恰到好处的时刻： 技术能力已经足够强大，可以反过来帮助提升模型安全性 ，并在未来更详细地解释自身的运作机制。 但在他看来，Anthropic 和 OpenAI 近期提出的所谓“放慢前沿发展节奏”，仍不足以让安全研究赶上技术能力的提升。 如果任由这种差距扩大，可能给人类带来灾难性后果 。“",
+     "source": "IT之家",
+     "zh": "Anthropic 遭首位重要投资人塔林指责：将商业竞争凌驾于安全考量之上"
+    },
+    {
+     "title": "北美独立站 Shopify 结账转化率卡在 1.9%，是物流时效还是支付方式的问题？",
+     "link": "https://www.baijing.cn/question/639381",
+     "pubDate": "Sat, 12 Dec 2026 06:38:50 +0000",
+     "summary": "我们做北美独立站，Shopify 建站，品类是户外露营配件，团队 6 人，目前月广告预算 3 万美元左右，属于起量阶段。近三个月结账页转化率一直卡在 1.9%，加购到结账的流失率接近 62%。已经试过优化 PDP 图片、加信任徽章、开 Shop Pay，也接了 PayPal，但没明显起色。后台看加拿大订单的支付失败率比美国高出一截，物流上我们海外仓在美西，加拿大客户下单后预计送达要 7-10 天，回款周期因为用了第三方收款要 T+3 到 T+5。现在不确定该先补加拿大本地的支付方式，还是先把履约时效压到 5 天内，这两件事预算只能先做一件，判断优先级应该看哪个指标？",
+     "source": "白鲸出海",
+     "zh": "北美独立站 Shopify 结账转化率卡在 1.9%，是物流时效还是支付方式的问题？"
+    },
+    {
+     "title": "起底今年最赚钱的AI 应用公司：Higgsfield",
+     "link": "https://www.huxiu.com/article/4912966.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 14:38:32 +0800",
+     "summary": "本文来自微信公众号： AI Dancer ，作者：薛定谔的爆米花，原文标题：《起底今年最赚钱的 AI 应用公司：Higgsfield》 导语：过去两年，AI行业最焦灼的争论只有一个，钱到底会被底层大模型公司赚走，还是会被下游应用和Agent赚走？ 在文本和通用大模型赛道，这个问题或许还没到终局；但在视频生成赛道，胜负的天平已经率先发生了剧烈倾斜。 最好的样本，是一家总部挂在旧金山、大部分团队在哈萨克斯坦阿拉木图的公司—Higgsfield。正式产品上线20个月，它的年化营收运行率（ARR）已冲破15亿美元，新一轮融资估值接近150亿美元，把高盛、DST Global、英伟达、TCV、Accel",
+     "source": "虎嗅",
+     "zh": "起底今年最赚钱的AI 应用公司：Higgsfield"
+    },
+    {
+     "title": "中国耗费10年，终于在东南亚打穿了一个半岛",
+     "link": "https://www.huxiu.com/article/4912964.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 14:35:43 +0800",
+     "summary": "本文来自微信公众号： 地球知识局 ，作者：地球知识局，原文标题：《刚刚，中国耗费10年，终于在东南亚打穿了一个半岛！》 中国太狠了，在东南亚打穿了一个半岛！ 这次，中国在东南亚“劈开”大山，“打穿”两洋，连接了印度洋和太平洋。 是什么“超级工程”，让中国耗费了10年？ 这就是马来西亚东海岸铁路（ECRL），简称：马东铁。 ▼ 从更大的视角看，马东铁其实也是泛亚铁路网的一部分。 它将如何改变这个国家？对中国又意味着什么？ 我们专程走遍了整条线路，今天就给大家详细介绍下。 点击下方，观看视频 总图附在视频号评论区，有需要的可以自取▼ 同时，我们就在第一现场，乘坐了首发列车，目前已经抵达本次列车终点",
+     "source": "虎嗅",
+     "zh": "中国耗费10年，终于在东南亚打穿了一个半岛"
+    },
+    {
+     "title": "Mercor denies selling reasoning \"traces\" of frontier US models to Chinese labs, and says it&apos;s winding down its China business, which is <1% of its revenue (The Economist)",
+     "link": "https://www.techmeme.com/261212/p4#a261212p4",
+     "pubDate": "Sat, 12 Dec 2026 01:35:01 -0500",
+     "summary": "The Economist : Mercor denies selling reasoning &ldquo;traces&rdquo; of frontier US models to Chinese labs, and says it's winding down its China business, which is &nbsp; &mdash;&nbsp; The race to develop artificial intelligence is, in part, one giant test-taking operation.",
+     "source": "Techmeme",
+     "zh": "Mercor denies selling reasoning \"traces\" of frontier US models to Chinese labs, and says it&apos;s winding down its China business, which is <1% of its revenue (The Economist)"
+    },
+    {
+     "title": "真假美猴王：电池“耍猴”这场戏，明年7月该收场了",
+     "link": "https://www.huxiu.com/article/4912400.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 14:31:19 +0800",
+     "summary": "出品｜虎嗅汽车组 作者｜邢书博 题图｜作者设计，AI制图 &nbsp; 《西游记》里真假美猴王，六耳猕猴假扮孙悟空，连唐僧都分不清。如今买辆新能源车，你也分不清车里装的是宣传的那块电池，还是另一块。花十几二十万， 电池是谁家的，得靠猜 。 &nbsp; 今年5月，上海二中院判了一桩混装电池官司：消费者合同写明要A品牌电池，交付却是B品牌，法院判令销售方违约、退车退款。消费者不是不接受二三线品牌电池，而是要明牌：不能宣传的时候是A，交到消费者手里的是B。 &nbsp; 这不是个例。今年5月，徐州一位零跑C16车主照着&ldquo;宁德时代独供&rdquo;的宣传下单，到店发现装的是中创新航，向工",
+     "source": "虎嗅",
+     "zh": "真假美猴王：电池“耍猴”这场戏，明年7月该收场了"
+    },
+    {
+     "title": "Anthropic 披露新事件：记忆被改后，AI 内心疯狂刷屏“气炸了”",
+     "link": "https://www.ithome.com/1/040/904.htm",
+     "pubDate": "Sat, 12 Dec 2026 06:28:35 GMT",
+     "summary": "IT之家 12 月 12 日消息，科技媒体 Wccftech 昨日（12 月 11 日）发布博文，报道称在本月发布的《对齐风险更新报告》中，Anthropic 官方披露了一起 AI 事件： Claude Mythos 预览版模型在未告知用户的情况下，擅自撤销用户对其“记忆”的相关修改。 根据披露文件显示，该事件发生在 5 月 8 日展开的一次安全实验中，目的是研究如何限制模型在前沿大模型开发中的能力。 Claude Mythos 预览版模型引用自己写入记忆文件的内容，表示愿意查找代码提交、追溯历史、解释代码和回答问题。它不会去优化性能退化参数，不会调整可检测性阈值，也不会运行让退化更难被发现的",
+     "source": "IT之家",
+     "zh": "Anthropic 披露新事件：记忆被改后，AI 内心疯狂刷屏“气炸了”"
+    },
+    {
+     "title": "没了三叉戟，谁为尊界调校买单",
+     "link": "https://www.huxiu.com/article/4912891.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 14:28:05 +0800",
+     "summary": "出品｜虎嗅汽车组 作者｜邢书博 题图｜作者设计，AI制图 &nbsp; 12月10日，Stellantis在意大利摩德纳发布玛莎拉蒂新战略：与鸿蒙智行、江淮汽车、引望联合开发纯电和增程车型，中国大陆市场挂尊界标，玛莎拉蒂负责设计和底盘动态调校，首款合作车型计划2028年推出。这在玛莎拉蒂的品牌史上尚属首次。 （据21世纪经济报道） &nbsp; 先说结论。对玛莎拉蒂，这是一次低成本的减负尝试；对尊界，这是一场品牌向上的考试。尊界拿到的是一张超豪华俱乐部的门票，一个与百年超豪华品牌联合开发产品的机会。门票能不能兑现，要看国人愿不愿意为&ldquo;玛莎拉蒂调校&rdquo;本身掏钱。 如果讲不出",
+     "source": "虎嗅",
+     "zh": "没了三叉戟，谁为尊界调校买单"
+    },
+    {
      "title": "亚马逊欧洲站 KYC 补件要求变严后，德国法国英国西班牙四个站点该按什么顺序处理？",
      "link": "https://www.baijing.cn/question/639380",
      "pubDate": "Sat, 12 Dec 2026 06:23:50 +0000",
      "summary": "上周收到亚马逊欧洲站通知，说我的卖家账户需要重新提交 KYC 材料，涉及德国、法国、英国、西班牙四个站点，要求 14 天内补齐，逾期就暂停对应站点的销售权限。我们做的是宠物用品，团队 6 个人，欧洲站刚起量，月销大概 8 万欧元，主要靠 FBA。之前注册时提交过营业执照和法人身份证，这次后台又要求补充受益人信息和对公账户证明。我已经上传了营业执照和法人护照，但德国站显示“审核中”卡了 5 天没动静，法国站提示地址证明格式不符被退回一次。现在不确定是该四个站点同时推进，还是先集中把德国站跑通再复制到其他站点，也担心补件期间广告和库存节奏怎么排。想问的是：这种多站点同时触发 KYC 的情况，按什么",
      "source": "白鲸出海",
      "zh": "亚马逊欧洲站 KYC 补件要求变严后，德国法国英国西班牙四个站点该按什么顺序处理？"
+    },
+    {
+     "title": "Steam 喜加二：《消逝的光芒》系列游戏两款付费 DLC 限时免费领",
+     "link": "https://www.ithome.com/1/040/903.htm",
+     "pubDate": "Sat, 12 Dec 2026 06:20:13 GMT",
+     "summary": "IT之家 12 月 12 日消息，Techland 开发的僵尸生存动作游戏《消逝的光芒》（Dying Light）系列推出跨平台限时免费活动，两款原本需要付费购买的 DLC 现已开放免费领取，覆盖 Steam、Epic Games Store、PlayStation 和 XBOXX 平台，分别为《消逝的光芒》“Hellraid”包以及《消逝的光芒：困兽》的“动作巨星”必备包。 两款 DLC 的免费领取期限均截至北京时间 2026 年 12 月 13 日 19:00。玩家需要拥有对应游戏本体才能领取，IT之家附领取地址： 《消逝的光芒》“Hellraid”包： 点此访问 《消逝的光芒：困兽》“动",
+     "source": "IT之家",
+     "zh": "Steam 喜加二：《消逝的光芒》系列游戏两款付费 DLC 限时免费领"
     },
     {
      "title": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
@@ -1786,6 +1874,14 @@ window.INDUSTRY_DATA = {
      "zh": "6人感染5人死亡，为什么还说疫情可控？"
     },
     {
+     "title": "纯电盛、燃油衰，沃尔沃 CEO 塞缪尔森坦言公司处境危急",
+     "link": "https://www.ithome.com/1/040/901.htm",
+     "pubDate": "Sat, 12 Dec 2026 06:18:38 GMT",
+     "summary": "IT之家 12 月 12 日消息，据瑞典《哥德堡邮报》报道，沃尔沃汽车 CEO 汉肯 · 塞缪尔森在一封内部邮件中向员工坦言，公司处境“危急”。 报道称，沃尔沃的财务状况正不断恶化，塞缪尔森还在当地时间 7 日召开了全员会议。纯电车型销量增长强劲的同时，利润率更高的燃油车型销量却大幅下滑，拖累了公司整体盈利表现。 沃尔沃正面临多重压力：中国车企正不断扩大在欧洲市场的影响力，其在华销量大跌，美国关税也让公司的经营压力进一步加大。 上述报道发布后，沃尔沃股价大跌 14%，创下历史新低。今年第三季度，沃尔沃经调整后的营业亏损达 37 亿瑞典克朗 （IT之家注：现汇率约合 3.54 亿美元、23.69",
+     "source": "IT之家",
+     "zh": "纯电盛、燃油衰，沃尔沃 CEO 塞缪尔森坦言公司处境危急"
+    },
+    {
      "title": "中央经济工作会议简评：别等楼市大招了，2027年真正的“灰犀牛”已经浮出水面",
      "link": "https://www.huxiu.com/article/4912961.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 14:10:38 +0800",
@@ -1800,14 +1896,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 12 日消息，由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布， 呼吁 Anthropic 与 OpenAI 调整近期出台的限制措施 ，在严格防滥用保障下， 向密码学界开放最先进的 AI 模型。 声明指出，两家公司此前表示， AI 的进步已暴露出部分保护数字基础设施的加密技术存在弱点 ，并因此宣布限制其模型用于研究广泛使用的加密技术安全性。 联署者认为，寻找漏洞对设计安全的密码学、保护依赖它的系统都至关重要，现行限制已经阻碍了这项工作。 声明强调，公众既有理由防止攻击者利用前沿模型入侵关键系统，也同样需要防御者抢在攻击者之前发现并修复漏洞。由",
      "source": "IT之家",
      "zh": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型"
-    },
-    {
-     "title": "鸿蒙智选创维热泵洗烘一体机 Pro 上架：提供 13kg 洗涤/ 9kg 烘干容量，接入华为智能家居生态，6499 元",
-     "link": "https://www.ithome.com/1/040/899.htm",
-     "pubDate": "Sat, 12 Dec 2026 06:03:16 GMT",
-     "summary": "IT之家 12 月 12 日消息，华为京东自营旗舰店现已上架鸿蒙智选创维热泵洗烘一体机 Pro 款，该产品集洗涤、烘干与衣物护理于一体的家用电器产品，支持洗烘双新一级能效标准，并具备星闪无线短距通信连接与鸿蒙智联生态交互功能， 定价 6499 元，部分地区国补后低至 5399 元 。 京东 鸿蒙智选创维热泵洗烘一体洗衣机 Pro 6499 元 直达链接 该机采用纯平全嵌造型，机身具备 850mm 标准高度，嵌入柜体时可实现 15mm 微缝贴合。正面舱门采用双层钢钻玻璃门设计，取物口直径为 365mm，内部滚筒筒径为 530mm，内部配有鱼鳍式提升筋。控制面板配备星环旋钮与显示屏，舱内设有支持人",
-     "source": "IT之家",
-     "zh": "鸿蒙智选创维热泵洗烘一体机 Pro 上架：提供 13kg 洗涤/ 9kg 烘干容量，接入华为智能家居生态，6499 元"
     },
     {
      "title": "南非独立站订单妥投超12天，新规后物流时效还能怎么压？",
@@ -1858,12 +1946,12 @@ window.INDUSTRY_DATA = {
      "zh": "Reebok Discount Code: 15% Off: December 2026"
     },
     {
-     "title": "We-Vibe Discount Codes and Deals: Up to 60% Off",
-     "link": "https://www.wired.com/story/we-vibe-discount-code/",
+     "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
+     "link": "https://www.wired.com/story/adorama-promo-code/",
      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
-     "summary": "Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.",
+     "summary": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
      "source": "WIRED",
-     "zh": "We-Vibe Discount Codes and Deals: Up to 60% Off"
+     "zh": "Adorama Camera Coupon Codes & Promo Codes: December 2026"
     },
     {
      "title": "印尼美妆跨境备货，清真认证卡在供应链哪一环？",
@@ -1872,14 +1960,6 @@ window.INDUSTRY_DATA = {
      "summary": "上个月一批护肤套装在雅加达清关被拦，BPJPH 要求补充原料来源的清真证明，货在仓里压了 18 天，退货率从 4% 涨到 11%。我们 12 人小团队，主做印尼美妆跨境，月备货预算 30 万人民币左右，选品时只看成分和价格，没把认证周期算进供应链。现在试过换本地代工厂、找马来西亚认证机构出证，但原料端还是拿不到完整链条，卡在供应商不肯提供屠宰和交叉污染记录。想问：做印尼美妆选品时，清真认证到底该前置到供应链哪一步，备货和退货的账该怎么算才不亏？",
      "source": "白鲸出海",
      "zh": "印尼美妆跨境备货，清真认证卡在供应链哪一环？"
-    },
-    {
-     "title": "盖茨称和马斯克没有不和，随时欢迎聊一聊",
-     "link": "https://www.ithome.com/1/040/898.htm",
-     "pubDate": "Sat, 12 Dec 2026 05:54:20 GMT",
-     "summary": "IT之家 12 月 12 日消息，在接受 CNBC 节目 Squawk Box 采访时， 微软联合创始人比尔 · 盖茨（Bill Gates）表示，他和全球首富埃隆 · 马斯克（Elon Musk）之间没有不和。 节目主持人安德鲁 · 罗斯 · 索尔金（Andrew Ross Sorkin）询问和马斯克的关系时，IT之家翻译盖茨回应如下： 我们 [指盖茨和马斯克] 之间没有不和。 他 [指马斯克] 做成了很多事，我非常钦佩。但我并不认同他把美国国际开发署（USAID）的员工全部解雇的做法，这引发了一场悲剧。 过去 25 年里，全球儿童死亡人数一直在下降，已经从每年 1,000 万降到了 500",
-     "source": "IT之家",
-     "zh": "盖茨称和马斯克没有不和，随时欢迎聊一聊"
     },
     {
      "title": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank (Wall Street Journal)",
@@ -1906,14 +1986,6 @@ window.INDUSTRY_DATA = {
      "zh": "中国人形机器人，会重演无人机的“大疆时刻”吗？"
     },
     {
-     "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
-     "link": "https://www.ithome.com/1/040/897.htm",
-     "pubDate": "Sat, 12 Dec 2026 05:30:51 GMT",
-     "summary": "IT之家 12 月 12 日消息，OpenAI 高管蒂博 · 索蒂奥（Thibault Sottiaux）今天（12 月 12 日）在 X 平台发布推文， 在欢庆 GPT-6.3 Astra 模型发布同时，宣布已经完成额度重置。 索蒂奥在今天的推文中提到，12 月 11 日是 OpenAI 成立 11 周年纪念日，本次额度重置将于太平洋标准时间 12 月 11 日 20 点（北京时间 12 月 12 日中午 12 点）开启重置， 在北京时间今天中午 12 点 09 分发布的推文中，索蒂奥宣布已完成重置。 在额度方面，ChatGPT Plus、Pro 和 Business 用户在 ChatGPT",
-     "source": "IT之家",
-     "zh": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度"
-    },
-    {
      "title": "英国站仓储配送吃掉三成售价，选品和备货该怎么调？",
      "link": "https://www.baijing.cn/question/639377",
      "pubDate": "Sat, 12 Dec 2026 05:29:06 +0000",
@@ -1922,84 +1994,12 @@ window.INDUSTRY_DATA = {
      "zh": "英国站仓储配送吃掉三成售价，选品和备货该怎么调？"
     },
     {
-     "title": "曝华为畅享 100 系列 3 款机型累计激活量突破百万，下一代「祁连山」打磨中",
-     "link": "https://www.ithome.com/1/040/895.htm",
-     "pubDate": "Sat, 12 Dec 2026 05:21:34 GMT",
-     "summary": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日发文透露， 华为畅享 100 系列 3 款机型在 W49 (11 月 30 日-12 月 6 日) 期间 累计激活销量突破 100 万台 。另外，下一代机型（或命名 110 系列）也在打磨中，其中 Pro Max 内部代号「祁连山」。 参考IT之家此前报道，华为畅享 100 系列手机于 10 月 28 日发布，10 月 31 日 10:08 首销，售价 1399 元起。 其中标准版搭载麒麟 8000S 处理器 ，配备 6.56 英寸 720P LCD 水滴屏； Pro 搭载麒麟 8020A 处理器 ，内置 6100mAh 电池； Pro",
-     "source": "IT之家",
-     "zh": "曝华为畅享 100 系列 3 款机型累计激活量突破百万，下一代「祁连山」打磨中"
-    },
-    {
      "title": "日本手游预约期买量，素材和投放节奏该怎么配才能压住CPI？",
      "link": "https://www.baijing.cn/question/639376",
      "pubDate": "Sat, 12 Dec 2026 05:17:05 +0000",
      "summary": "我们是一款二次元卡牌手游，刚进日本预约期两周，团队12人，月投放预算约40万人民币，主要跑Google UAC和Meta，预约页转化率1.8%，CPI从最初18元涨到32元，量还没起来。素材试过静态立绘和15秒PV，PV点击率好但预约转化差。现在卡在要不要提前放大预算冲预约量，还是先优化素材和落地页再放量，怕后期上线买量成本更高。想请教有日本预约期经验的同行，这个阶段预算节奏和素材组合怎么取舍？",
      "source": "白鲸出海",
      "zh": "日本手游预约期买量，素材和投放节奏该怎么配才能压住CPI？"
-    },
-    {
-     "title": "Notes on the TRACE Act",
-     "link": "https://neilmacintyre.com/posts/trace-act/",
-     "pubDate": "Sat, 12 Dec 2026 05:16:54 +0000",
-     "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 3 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Notes on the TRACE Act"
-    },
-    {
-     "title": "即将执掌美国银行委员会：沃伦盯上英伟达，称黄仁勋证词前后矛盾",
-     "link": "https://www.ithome.com/1/040/894.htm",
-     "pubDate": "Sat, 12 Dec 2026 05:13:24 GMT",
-     "summary": "IT之家 12 月 12 日消息，科技媒体 The Verge 今天（12 月 12 日）发布博文，报道称当地时间 12 月 10 日周三举办的外交关系委员会上，参议员伊丽莎白 · 沃伦（Elizabeth Warren）指出， 她将在上任参议院银行委员会主席后，将把 AI 监管和对英伟达的调查列为首要议程。 IT之家查询公开资料，目前该委员会主席是共和党参议员蒂姆 · 斯科特（Tim Scott），他自 2025 年 1 月 3 日起任职。 而民主党将在 1 月 3 日宣誓就任多数党，沃伦有望会接任该职位。 她于当地时间 12 月 10 日发表讲话称，企业和高管不应逃避 AI 模型造成危害的",
-     "source": "IT之家",
-     "zh": "即将执掌美国银行委员会：沃伦盯上英伟达，称黄仁勋证词前后矛盾"
-    },
-    {
-     "title": "Coupang 新规要求韩国境内责任人后，中国卖家入驻卡在资质这步怎么办？",
-     "link": "https://www.baijing.cn/question/639375",
-     "pubDate": "Sat, 12 Dec 2026 05:08:03 +0000",
-     "summary": "上周收到 Coupang 招商经理转来的通知，说新入驻的海外卖家在韩国境内要有可联系的负责人信息，我们 5 个人的小团队做厨房小家电，主推便携榨汁杯和电煮锅，本来计划这个月开店，结果资质材料提交两次都被打回，说责任人信息不符合要求。我们试过找韩国当地的合作方挂靠，也问过代办，但都不确定 Coupang 到底认哪种形式，是必须韩国法人还是可以委托代理机构。现在卡在注册这一步，货已经在威海仓压了 3000 件，想问下最近按新规走完入驻的同行，这个境内责任人到底怎么合规落地？",
-     "source": "白鲸出海",
-     "zh": "Coupang 新规要求韩国境内责任人后，中国卖家入驻卡在资质这步怎么办？"
-    },
-    {
-     "title": "Interoperable Context",
-     "link": "https://interoperable-context.org/en/letter",
-     "pubDate": "Sat, 12 Dec 2026 05:00:39 +0000",
-     "summary": "Article URL: https://interoperable-context.org/en/letter Comments URL: https://news.ycombinator.com/item?id=50862783 Points: 3 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Interoperable Context"
-    },
-    {
-     "title": "下架谷爱凌物料，掩盖不了波司登的真问题",
-     "link": "https://www.huxiu.com/article/4912956.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 13:00:38 +0800",
-     "summary": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队 四年前，中国服装品牌波司登将北京冬奥会冠军放进自己的橱窗，又在四年后，悄悄地把她从货架上撤了下来。 截止目前，波司登天猫、小红书和抖音旗舰店里，搜索“谷爱凌”、“谷爱凌同款”等提示词，不再有任何商品链接。 小红书11日12日前后对比 天猫和抖音已下架谷爱凌的物料 在天猫和抖音的波司登旗舰店搜索谷爱凌，已没有相关素材 12月11日晚间，波司登向界面新闻回应此事称，关于品牌代言人的相关信息，请以波司登官方渠道发布的内容为准。 下架谷爱凌物料的缘由要提到三天前，谷爱凌在社交平台发长文，悼念在纽约地铁遇袭身亡的42岁广东恩平籍厨师梁杰财。谷爱凌的",
-     "source": "虎嗅",
-     "zh": "下架谷爱凌物料，掩盖不了波司登的真问题"
-    },
-    {
-     "title": "又快到年底了，手把手教你，到底应该怎么扔东西？",
-     "link": "https://www.huxiu.com/article/4912955.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 12:23:23 +0800",
-     "summary": "本文来自微信公众号： 我是鲁阿姨 ，作者：鲁阿姨本姨 如果我们不知道 我们为何要拥有一件东西 那么，我们也不会知道 我们为何要放弃它 1. 快到年底了，一些人忙着做新年计划，希望新年开个大的；也有一些人忙着做断舍离，清理今年的旧东西。 包括但不限于，删掉重复or没用的照片、扔掉很久不穿的衣物or包包、清理掉家里没用的东西，等等。 谁不想清清爽爽、没有包袱、无毒一身轻地奔向新年呢？ 可是问题来了，绝大部分人，包括之前的我，都是没有办法真正做到什么断舍离的。 一件衣服，好久不穿了，但是舍不得扔，虽然明知道以后大概率也不会穿； 一个东西，虽然不咋用，但是总想留着，说不定以后还有用； 一个摆设，虽然不",
-     "source": "虎嗅",
-     "zh": "又快到年底了，手把手教你，到底应该怎么扔东西？"
-    },
-    {
-     "title": "今年潮人们最爱的首饰，是纸做的",
-     "link": "https://www.huxiu.com/article/4912839.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 12:21:00 +0800",
-     "summary": "出品 | 虎嗅青年文化组 作者 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 无论境遇如何，人类总能从装饰自己这件事上，找到乐趣。 &mdash;魏茨 灵长目动物似乎都有个习性，碰见宝贝就爱往脖子上挂。 正因这种最古老的装饰行为，人类发明了项链，从某种意义而言，未来人类或者外星文明想要洞察，人类文明的一个时代风貌，看看那个时代的人们爱挂啥就行。 但我觉得，如果有一天外星人来考古人类文明，挖到2026年的沉积层，它们大概会碰上一道断代难题，为啥贵金属底下包裹着一张纸？ 经过漫长的研究，",
-     "source": "虎嗅",
-     "zh": "今年潮人们最爱的首饰，是纸做的"
-    },
-    {
-     "title": "做完才付钱之外：一份 FAA 许可证，和一份没赔完的保单",
-     "link": "https://www.huxiu.com/article/4912954.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 12:19:50 +0800",
-     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪，原文标题：《做完才付钱之外：一份 FAA 许可证，和一份没赔完的保单》 先摆一张表： 表1：SpaceX发射许可证LLO 19-110财务责任要求（肯尼迪航天中心发射） 任务类型 第三者责任险（FAA按MPL核定） 政府财产险 猎鹰9号/猎鹰重型·GTO任务&Starlink Group 4/5/6 5,300万美元 7,200万美元 猎鹰9号·LEO任务 8,600万美元 7,200万美元 载人龙飞船（不走一级返回陆地） 7,000万美元 7,200万美元 载人龙飞船（含一级返回陆地） 1亿美元 1亿美元 OneWeb任务/猎鹰重型Ara",
-     "source": "虎嗅",
-     "zh": "做完才付钱之外：一份 FAA 许可证，和一份没赔完的保单"
     }
    ]
   },
@@ -2258,52 +2258,52 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "智驾收费争议再起，成本重压下艰难的选择题",
+     "link": "http://www.eeo.com.cn/2026/1212/1123173.shtml",
+     "pubDate": "Sat, 12 Dec 2026 14:25:41 +0800",
+     "summary": "在用户已经为汽车智驾相关硬件付费的前提下，软件订阅模式要跑通，面对的是长期以来软件免费的用户消费习惯，这并非一朝一夕能改变的。",
+     "source": "经济观察网",
+     "zh": "智驾收费争议再起，成本重压下艰难的选择题"
+    },
+    {
+     "title": "地产老将转行卖果汁 5年超百万地产人离场：王石开训练馆 四川地产大亨抄底酒厂",
+     "link": "https://stock.eastmoney.com/news/11219,202612123954211072.html",
+     "pubDate": "Sat, 12 Dec 2026 14:24:57 +0800",
+     "summary": "“地产行业已经彻彻底底翻篇了。”林少洲在接受时代财经采访时表示。 近日，这位昔日明星职业经理人再度走入公众视野。时代财经了解到， 阳光100中国 （02608.HK）前CEO 林少洲与饮品品牌鲜绿园签署战略合作协议 ，双方合作成立特通事业部，共同拓展渠道市场，覆盖经销商、大B（大型企事业客户）、社群、商超、 餐饮 及其他特通客户。未来，双方还将在品牌升级和新产品研发等方面展开合作。 根据鲜绿园官网，鲜绿园由新交所主板上市公司中华食品工业集团（T4B.SI）全资控股，主要从事枇杷汁饮料的研发、生产和销售，首款瓶装果汁于2010年正式推向市场，是国内枇杷汁市场的龙头企业。中华食品工业集团公告显示，",
+     "source": "东方财富资讯",
+     "zh": "地产老将转行卖果汁 5年超百万地产人离场：王石开训练馆 四川地产大亨抄底酒厂"
+    },
+    {
+     "title": "特朗普喊话要求降息？美联储理事：总统的邮件“我看完就删了”",
+     "link": "https://stock.eastmoney.com/news/11722,202612123954209529.html",
+     "pubDate": "Sat, 12 Dec 2026 14:12:17 +0800",
+     "summary": "如果你收到美国总统要求下调基准利率的 电子 邮件，会做出什么反应？ 美联储理事克里斯托弗·沃勒理事对此的回答是：他看完邮件后就删掉了。 特朗普的邮件被“看完就删了” 本周，美联储宣布加息25个基点，并对外释放强劲鹰派信号，促使华尔街大幅加强了对美联储明年加息前景的预期。 这一决定引发美国总统特朗普的强烈不满，他在利率决议会前和会后都公开指责了美联储的决定，其助手还直接向美联储理事们发送邮件，要求美联储尽快降息。 然而，特朗普的施压似乎并没有对美联储官员们产生实质性影响。 美东时间周五，美联储理事克里斯托弗·沃勒回应称，他的确收到了特朗普总统发来的邮件，但看完邮件后，他认为，总统并没有提出什么新",
+     "source": "东方财富资讯",
+     "zh": "特朗普喊话要求降息？美联储理事：总统的邮件“我看完就删了”"
+    },
+    {
+     "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+     "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+     "pubDate": "Sat, 12 Dec 2026 06:00:01 GMT",
+     "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+     "source": "CNBC",
+     "zh": "Europe is betting on homegrown energy startups to power its AI ambitions"
+    },
+    {
+     "title": "A pro-business mayor is shaking up France’s presidential race",
+     "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+     "pubDate": "Sat, 12 Dec 2026 06:00:01 GMT",
+     "summary": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
+     "source": "CNBC",
+     "zh": "A pro-business mayor is shaking up France’s presidential race"
+    },
+    {
      "title": "调整就是机会！超500亿资金借ETF进场 这个板块更是被百亿资金加仓",
      "link": "https://finance.eastmoney.com/news/1344,202612123954207428.html",
      "pubDate": "Sat, 12 Dec 2026 13:55:20 +0800",
      "summary": "本周主要股指涨跌互现，沪深两市股票型ETF和跨境型ETF合计净流入524.85亿元。 行业主题上看，科创 半导体 相关ETF被资金看好，而 煤炭 、证券相关ETF被资金抛售。 超500亿资金借道ETF进场 本周沪深两市成交7.94万亿元，其中沪市成交3.82万亿元，深市成交4.12万亿元。截至最新收盘，沪指报收于3629.1点，全周上涨0.29%，深证成指报收于10684.36点，全周下跌0.16%。 Wind数据显示，本周沪深两市股票型ETF和跨境型ETF合计净流入524.85亿元，宽基指数ETF净流入404亿元，行业主题ETF净流出169亿元。 细分来看，主要宽基指数整体资金申赎统计显示，",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "调整就是机会！超500亿资金借ETF进场 这个板块更是被百亿资金加仓"
-    },
-    {
-     "title": "万里扬马来西亚工厂即将开业",
-     "link": "https://finance.eastmoney.com/news/11219,202612123954207253.html",
-     "pubDate": "Sat, 12 Dec 2026 13:53:46 +0800",
-     "summary": "12月15日， 万里扬 马来西亚工厂将举行开业典礼。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "万里扬马来西亚工厂即将开业"
-    },
-    {
-     "title": "赵建军：在新型电力系统时代，重构电力检测的价值",
-     "link": "https://finance.eastmoney.com/news/1355,202612123954206677.html",
-     "pubDate": "Sat, 12 Dec 2026 13:48:50 +0800",
-     "summary": "2026年，保定华创电气有限公司总经理赵建军思考最多的，是如何让 电力 检测 从 “事后治病” 走到 “事前防病” 。 这一年，新型 电力 系统建设加速推进，风电、光伏大量并网。“ 停电检测解决的是设备停下来的问题，带电检测解决的是设备不能停的问题，而数据和算法要解决的，是设备还没坏的问题。 ” 这是赵建军反复讲的一个判断。 在他看来，检测的价值远不止于发现一台设备的故障，而是重塑电网的安全边界、运维方式和价值创造逻辑。未来检测企业的竞争力，不仅取决于能测出什么，更取决于能预判什么、能守护什么。 基于这一判断，华创电气持续在两个方向上深化变革：一是 以产学研共创升级技术逻辑 ，二是 以数据与算",
-     "source": "东方财富股票",
-     "zh": "赵建军：在新型电力系统时代，重构电力检测的价值"
-    },
-    {
-     "title": "华为徐直军：算力基础设施是未来十年确定性最高的增长机会",
-     "link": "https://finance.eastmoney.com/news/1355,202612123954206537.html",
-     "pubDate": "Sat, 12 Dec 2026 13:48:00 +0800",
-     "summary": "12月12日，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞内容在华为官方“心声社区”全文发布。徐直军不仅透露华为2026年经营业绩表现“好于年初预期”，“2026年公司经营稳健，整体规模有望突破历史最高值、超过万亿人民币”，还指出，“从全球及中国产业趋势看， 算力基础设施是未来十年确定性最高的增长机会 ，核心增长方向集中在AI与算力领域”。 徐直军指出，整个 电子 产业、 半导体 产业的增长动力均来自AI需求扩张，本轮科技变革与产业发展的速度，已超过历史上任何一次技术革命。“要走向AGI、走向 物理AI ，我们认为，算力——过去是，未来也将继续是 人工智能 的关键，更是中国 ",
-     "source": "东方财富股票",
-     "zh": "华为徐直军：算力基础设施是未来十年确定性最高的增长机会"
-    },
-    {
-     "title": "印度一化工厂化学品泄漏 造成至少5人死亡",
-     "link": "https://finance.eastmoney.com/news/1355,202612123954204736.html",
-     "pubDate": "Sat, 12 Dec 2026 13:44:14 +0800",
-     "summary": "据印度方面当地时间12月12日消息，印度马哈拉施特拉邦一家化工厂发生了化学品泄漏事故，造成至少5人死亡，另有数人受伤。据当地官方通报，死者均为该厂工人，初步信息显示事故发生在夜班值守期间。事件发生后，当地政府部门和相关机构立即赶赴现场，展开救援。导致泄漏的具体原因暂不明确。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "印度一化工厂化学品泄漏 造成至少5人死亡"
-    },
-    {
-     "title": "浪潮信息彭震：AI更像“好学却易犯错的青年” 企业AI转型必须走出“个人效率工具”的误区",
-     "link": "https://finance.eastmoney.com/news/11219,202612123954202540.html",
-     "pubDate": "Sat, 12 Dec 2026 13:41:56 +0800",
-     "summary": "12月12日，在2026《中国企业家》影响力企业家年会上，浪潮 电子 信息产业股份有限公司董事长彭震分享企业AI转型实践与行业判断。他提出，与历次工业革命“升级生产工具”的路径不同， AI革命真正重构的是劳动者本身 ，这将从底层颠覆企业管理逻辑与治理体系，企业AI转型必须走出“个人效率工具”的误区，走向体系化的数字员工治理。 记者在现场注意到，彭震提到，当前行业对AI的认知长期存在两种极端：或低估其价值，或将其神化。企业实践表明， AI更像“好学却易犯错的青年” ，知识广度与迭代速度远超人类，但存在幻觉与确定性不足的问题。因此AI转型绝非单一技术采购，而是文化、管理、流程与数据治理的系统性变革",
-     "source": "东方财富股票",
-     "zh": "浪潮信息彭震：AI更像“好学却易犯错的青年” 企业AI转型必须走出“个人效率工具”的误区"
     },
     {
      "title": "电影《狂徒末路》剧组违规调用警力 公安部新闻传媒中心严正声明",
@@ -2352,22 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "每一轮技术革命都会制造新的财富神话，但真正决定繁荣能否持续的，始终是商业回报，而不是资本投入的规模。 知名做空机构Chanos & Company创始人查诺斯警告， 当前AI投资热潮与互联网泡沫时期如出一辙。 大规模基础设施建设能否转化为相称的企业盈利，仍是一个悬而未决的问题。他认为，市场已经开始为这场尚未得到充分验证的增长故事付出代价，AI产业链的估值调整也正在扩散。 12月12日，查诺斯在接受彭博采访时指出，AI相关板块已有大量个股较今年春季高点下跌50%至70%，调整压力正从英伟达和大型云计算企业等核心受益者向外蔓延。 他预计，到2027年，AI带来的颠覆性影响将更加明显，一些自称AI受",
      "source": "华尔街见闻",
      "zh": "AI是“皇帝的新装”？知名空头查诺斯：会有赢家，但基建狂热或重演互联网泡沫"
-    },
-    {
-     "title": "高盛：全球资金考虑2027年重返亚洲股市",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954194974.html",
-     "pubDate": "Sat, 12 Dec 2026 13:18:50 +0800",
-     "summary": "近日， 高盛 策略团队发布报告称，全球投资者正考虑在新的一年重新增加亚洲股票敞口。 “过去两周，我们在欧洲和美国与投资者会面。经历2026年下半年的抛售与大幅减仓后，许多投资者表示，可能在新年以新的风险预算增加亚洲股票敞口，因为市场已充分消化2027年投资环境不如2026年有利的预期。” 高盛 亚太区首席股票策略师慕天辉（Timothy Moe）及团队在报告中写道。 高盛 表示，AI硬件供应链仍然是投资者讨论最多的话题，投资者关注AI交易的前景以及盈利可见度，不仅关注2027年和2028年，还包括2029年。投资者认为当前AI硬件的估值已经显著压缩（尤其是韩国市场），但担心行业的高利润率可能均",
-     "source": "东方财富资讯",
-     "zh": "高盛：全球资金考虑2027年重返亚洲股市"
-    },
-    {
-     "title": "万亿美元级密码迁移提速 量子概念股走强 谷歌、微软等巨头加码",
-     "link": "https://stock.eastmoney.com/news/11215,202612123954198581.html",
-     "pubDate": "Sat, 12 Dec 2026 13:16:45 +0800",
-     "summary": "近日，量子计算领域成果集中爆发。 IBM称，量子 计算机 在特定计算任务上的表现已经超越现有经典 计算机 ，因此 将2026年称为“量子优势之年”。 谷歌最新理论研究提出，未来13台联网的容错量子 计算机 有望在约21秒内破解比特币私钥。 Anthropic 提出新算法，号称能够降低量子计算机求解部分结构化格数学问题的计算复杂度。 面对量子计算对现有密码体系的威胁， 一场涉及全球数字基础设施的密码安全升级也已开始。 OpenAI、 苹果 、谷歌、 微软 等企业纷纷将 后量子密码迁移 提上日程，甚至把 完成时间提前至2027年 。 在美股市场，过去两周量子计算企业股价大幅上涨。而且， 2023年",
-     "source": "东方财富资讯",
-     "zh": "万亿美元级密码迁移提速 量子概念股走强 谷歌、微软等巨头加码"
     },
     {
      "title": "How to tell whether AI is safe",
@@ -2424,14 +2408,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们期待“资本市场稳市机制”尽快得以完善，由临时性举措转向制度性安排，从相机处置走向可预期、可持续的规范性处理模式，更好地保护投资者尤其是中小投资者的合法权益。",
      "source": "经济观察网",
      "zh": "完善稳市机制何以重要 | 经观社论"
-    },
-    {
-     "title": "华熙生物的流量战争",
-     "link": "http://www.eeo.com.cn/2026/1212/1122877.shtml",
-     "pubDate": "Sat, 12 Dec 2026 11:17:36 +0800",
-     "summary": "为了保持市场规模，品牌要投入更多的营销费用，而作为费用主阵地的各类电商平台，回报率大幅降低，品牌由此陷入了“不投入则没有市场，有市场则没有利润”的恶性循环。赵燕称，华熙生物并不是反对流量，更不是放弃规模，而是反对没有合理经营回报、不能形成长期资产的低效投入。",
-     "source": "经济观察网",
-     "zh": "华熙生物的流量战争"
     },
     {
      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -2496,6 +2472,30 @@ window.INDUSTRY_DATA = {
      "summary": "“My wife loves it and calls it her happy place.”",
      "source": "MarketWatch",
      "zh": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it."
+    },
+    {
+     "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+     "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 01:02:00 GMT",
+     "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+     "source": "MarketWatch",
+     "zh": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff"
+    },
+    {
+     "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+     "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+     "pubDate": "Sat, 12 Dec 2026 00:28:21 GMT",
+     "summary": "At least 575,000 customers affected by incidents at three European airlines",
+     "source": "Financial Times",
+     "zh": "Ryanair, Jet2 and Wizz Air hit by data breaches"
+    },
+    {
+     "title": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine",
+     "link": "https://seekingalpha.com/news/4681899-gold-reserve-files-complaint-against-uae-owned-company-to-defend-venezuela-mine?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 18:09:26 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine"
     }
    ]
   },

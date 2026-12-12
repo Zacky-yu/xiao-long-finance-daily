@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 22:09:43",
+ "generated_at": "2026/12/12 22:29:47",
  "recent_days": 7,
  "industries": [
   {
@@ -119,7 +119,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 17:00:02 +0000",
      "summary": "Health & Bioscience",
      "source": "Google Research",
-     "zh": "10年：从里程碑式的论文到百万次AI眼部筛查"
+     "zh": "10年：从一篇里程碑式的论文到百万次AI眼部筛查"
     },
     {
      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -271,7 +271,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 06:20:59 GMT",
      "summary": "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence",
      "source": "DIGITIMES",
-     "zh": "日本北海道太空港在亚洲商业太空竞赛中开辟了新前沿"
+     "zh": "日本北海道太空港在亚洲商业太空竞赛中找到了新前沿"
     },
     {
      "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
@@ -295,7 +295,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 06:19:29 GMT",
      "summary": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the st",
      "source": "DIGITIMES",
-     "zh": "三星、台积电、特斯拉在德克萨斯州争夺工程师"
+     "zh": "三星、台积电、特斯拉争夺德克萨斯州工程师"
     },
     {
      "title": "Open-cell monitor panels edge up while notebook panels slip in December",
@@ -343,7 +343,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 20:53:28 +0000",
      "summary": "Hear Wolfspeed CEO Robert Feurle explain how crystal-to-chip integration positions silicon carbide for AI data centers, EVs, and power electronics. The post Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip appeared first on EE Times .",
      "source": "EE Times",
-     "zh": "Wolfspeed 首席执行官 Robert Feurle 谈垂直整合的力量（从晶体到芯片）"
+     "zh": "Wolfspeed 首席执行官 Robert Feurle 谈从晶体到芯片的垂直整合的力量"
     },
     {
      "title": "ecsn predicts growth for early 2027 but slow in second half",
@@ -570,20 +570,12 @@ window.INDUSTRY_DATA = {
      "zh": "为什么白内障手术对机器人来说是一个令人大开眼界的挑战"
     },
     {
-     "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
-     "link": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
-     "pubDate": "Fri, 11 Dec 2026 17:30:02 +0000",
-     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July ",
-     "source": "IEEE Spectrum 机器人",
-     "zh": "周五视频：袋鼠到海滩享受阳光下的乐趣"
-    },
-    {
      "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
      "link": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
-     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian"
+     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian 合作"
     },
     {
      "title": "How Hai Robotics doubled its contracted robots in three months",
@@ -855,7 +847,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 10:00:00 +0000",
      "summary": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. The post The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain appeared first on pv magazine Global .",
      "source": "pv magazine",
-     "zh": "氢气流：Reolum 选择 EH2 用于西班牙 200 MW 电解槽"
+     "zh": "氢流：Reolum 选择 EH2 用于西班牙 200 MW 电解槽"
     },
     {
      "title": "Greece passes law letting households, businesses share renewable power",
@@ -991,7 +983,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 11:30:00 -0600",
      "summary": "An accelerated shift toward electric vehicles amid the spike in oil prices in the Iran war means China likely saw peak oil demand last year, according to the think tank of the biggest Chinese and Asian refiner by capacity, Sinopec. “Last year, we still thought China's oil consumption would peak in 2",
      "source": "OilPrice",
-     "zh": "顶级炼油商中石化表示，中国石油需求高峰已经过去"
+     "zh": "顶级炼油商中石化表示，中国石油需求高峰已过"
     },
     {
      "title": "Residential solar is down in the US, but a rebound could be coming",
@@ -1031,7 +1023,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 12:29:13 +0000",
      "summary": "News round-up of the Australian solar market with tender results from NSW awarding 1.8GW solar PV, Frontier Energy's financial close on Waroona solar-plus-storage project and Vertis Energy distributed energy partnership.",
      "source": "PV Tech",
-     "zh": "澳大利亚综述：新南威尔士州招标结果、Frontier 融资完成、Vertis 投资 4 亿澳元发展分布式能源"
+     "zh": "澳大利亚综述：新南威尔士州招标结果、Frontier 融资结束、Vertis 投资 4 亿澳元发展分布式能源"
     },
     {
      "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
@@ -1127,7 +1119,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 02:04:17 +0000",
      "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay…",
      "source": "STAT News",
-     "zh": "STAT+：国会通过了带有“瘦身”医疗计划的权宜之计的资金法案。这是里面的内容"
+     "zh": "STAT+：国会通过了带有“瘦身”医疗计划的权宜之计的拨款法案。这是里面的内容"
     },
     {
      "title": "Takeda outlines ambitions to maintain leadership in orexin space",
@@ -1175,7 +1167,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 16:51:15 +0000",
      "summary": "Preclinical study results indicate that Parkinson’s disease may be altering around 1,000 proteins involved in how neurons fire electrical signals in the brain’s cortex to cause cortical dysfunction, identifying links with kinase enzymes and pointing to potential therapeutic targets. The post Parkins",
      "source": "GEN",
-     "zh": "帕金森病相关蛋白质变化与早期认知能力下降和潜在药物靶点有关"
+     "zh": "帕金森病相关蛋白质变化与早期认知能力下降和潜在药物靶点相关"
     },
     {
      "title": "Epicrispr, an epigenetics company, to go public via SPAC deal",
@@ -1279,7 +1271,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 11:58:00 -0500",
      "summary": "Voyager&rsquo;s &ldquo;VY7523,&rdquo; a tau-directed antibody,&nbsp;didn&rsquo;t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that&rsquo;s just entered human testing.",
      "source": "BioPharma Dive",
-     "zh": "由于结果令人失望，Voyager 搁置了针对 tau 蛋白的阿尔茨海默病药物"
+     "zh": "由于结果令人失望，Voyager 搁置了针对 tau 蛋白的阿尔茨海默氏症药物"
     },
     {
      "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
@@ -1297,6 +1289,14 @@ window.INDUSTRY_DATA = {
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+     "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
+     "pubDate": "Sat, 12 Dec 2026 14:28:24 +0000",
+     "summary": "On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.",
+     "source": "Space.com",
+     "zh": "在太空的这一天！ 1967 年 12 月 12 日：美国宇航局 (NASA) 准备发射先锋 8 号航天器，执行研究太阳的任务"
+    },
     {
      "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
      "link": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
@@ -1360,14 +1360,6 @@ window.INDUSTRY_DATA = {
      "summary": "Happy Hanukkah!",
      "source": "Space.com",
      "zh": "太空中的光明节！美国宇航局宇航员在国际空间站上旋转陀螺（视频）"
-    },
-    {
-     "title": "Watch the Geminid meteor shower peak online with these free livestreams",
-     "link": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
-     "pubDate": "Fri, 11 Dec 2026 18:00:00 +0000",
-     "summary": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
-     "source": "Space.com",
-     "zh": "通过这些免费直播在线观看双子座流星雨高峰"
     },
     {
      "title": "Basic Object Motion",
@@ -1463,7 +1455,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 03:02:41 +0000",
      "summary": "NASA selected Rocket Lab and Impulse Space to build spacecraft for its Geospace Dynamics Constellation (GDC). The post NASA Picks Rocket Lab, Impulse Space for Space Weather Mission appeared first on Payload .",
      "source": "Payload",
-     "zh": "NASA 选择脉冲空间火箭实验室执行太空天气任务"
+     "zh": "美国宇航局选择脉冲空间火箭实验室执行太空天气任务"
     },
     {
      "title": "SpaceX launches classified payload for the National Reconnaissance Office",
@@ -1545,6 +1537,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ef4444",
    "total": 5,
    "items": [
+    {
+     "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+     "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+     "pubDate": "Sat, 12 Dec 2026 09:10:19 -0500",
+     "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+     "source": "BleepingComputer",
+     "zh": "移动应用程序处于金融网络犯罪的前线"
+    },
     {
      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
@@ -1650,20 +1650,12 @@ window.INDUSTRY_DATA = {
      "zh": "FL Studio 告诉用户“请更新”以修复代码执行缺陷"
     },
     {
-     "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-     "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-     "pubDate": "Fri, 11 Dec 2026 12:09:20 -0500",
-     "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-     "source": "BleepingComputer",
-     "zh": "警方查获 Chaos 勒索软件网站，确认与 BlackSuit 的链接"
-    },
-    {
      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
      "pubDate": "Fri, 11 Dec 2026 22:11:37 +0530",
      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 ",
      "source": "The Hacker News",
-     "zh": "黑客利用关键的 Vite 漏洞通过隐藏在电池化学数据中的 Shellcode 部署 Havoc"
+     "zh": "黑客利用关键的 Vite 缺陷通过隐藏在电池化学数据中的 Shellcode 部署 Havoc"
     },
     {
      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
@@ -1711,7 +1703,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
      "source": "Krebs on Security",
-     "zh": "受制裁的交易所 Cryptomus 重塑品牌，拥抱僵尸网络模式"
+     "zh": "受制裁的交易所 Cryptomus 重塑品牌，采用僵尸网络模式"
     },
     {
      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
@@ -1761,6 +1753,22 @@ window.INDUSTRY_DATA = {
    "accent": "#3b82f6",
    "total": 18,
    "items": [
+    {
+     "title": "为爱豆挥金如土的人，半夜都在偷偷抢“剩菜”",
+     "link": "https://www.huxiu.com/article/4913041.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 22:12:40 +0800",
+     "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 只花40元，能在一线城市的五星级酒店自助餐厅吃到什么？ 答案是：一盒刚出炉的惠灵顿牛排、烤大虾、三块提拉米苏，外加一大份意面。 唯一的条件是，你必须在餐厅晚上打烊前的半小时到场，像特工接头一样，拿着号码牌去门口交货。 这就是最近在年轻人圈子里很火的“剩菜盲盒”。 从几块钱一袋的网红面包，到几十块钱一份的星级自助，这届打工人正在把吃剩饭玩成一场拼手速、拼运气的都市寻宝游戏。 01、一代人有一代人的鸡蛋要领 这个城市里藏着很多每天靠吃剩菜维生的人。 白天，他们是出入CBD写字楼的光鲜白领，晚上，他们准时打开线上平台，抢购第二天的“剩菜盲盒”。 ",
+     "source": "虎嗅",
+     "zh": "为爱豆挥金如土的人，半夜都在偷偷抢“剩菜”"
+    },
+    {
+     "title": "下载中国开源模型要实名？美国开发者怒了：这是帮Anthropic垄断",
+     "link": "https://www.huxiu.com/article/4913040.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 22:07:34 +0800",
+     "summary": "本文来自微信公众号： 大橘财经 ，作者：汤普济 “存好。” 12月11日，MiniMax开源负责人Ryan Lee在社交平台X上一口气贴出11条磁力链接。排在自家模型前面的5条，指向的都是阿里千问Qwen4-35B-A3B的不同版本。 前一天，他在社交媒体上对美国议员的相关法案提出质疑，记下谁下载过模型，能拦得住黑客吗？ 当地时间12月9日，美国众议员乔希·戈特海默和约翰·穆勒纳尔联合提出《追踪法案》（TRACE Act），拟要求Hugging Face、GitHub等平台登记上传、下载特定AI模型、智能体及相关工具的用户身份，以便在发生网络攻击后追查。 “如果他们托管了一款中国模型，就得知道",
+     "source": "虎嗅",
+     "zh": "下载中国开源模型要实名？美国开发者怒了：这是帮Anthropic垄断"
+    },
     {
      "title": "“马东铁”开通运营，中国标准轨距客运动车组首次在马来西亚投入商用",
      "link": "https://www.ithome.com/1/041/046.htm",
@@ -1858,20 +1866,12 @@ window.INDUSTRY_DATA = {
      "zh": "失速的OpenAI，引爆AI投入见顶的悲观叙事"
     },
     {
-     "title": "Costco：降价抢份额，零售“蜗牛” 又赢了",
-     "link": "https://www.huxiu.com/article/4913027.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 20:46:01 +0800",
-     "summary": "本文来自微信公众号： 海豚研究 ，作者：海豚君，原文标题：《Costco：降价抢份额，零售 “蜗牛” 又赢了！》 全球折扣零售王者—Costco 12月10日美股盘后，发布了截至11月22日的2027财年1季度财报（12周）。 整体来看，业绩依然很稳健，收入稍好于预期，剔除一次性项目后的利润与预期基本一致，且公司继续把收到的关税退税大部分以降价形式还给会员，具体来看： 1、同店加速，客流继续回升。核心经营指标上，整体同店销售本季同比增长11%，较上季（9.4%）提速，剔除油气和汇率后的同店7.7%，3%的增长来自汽油价格上涨。 价量拆分上，本季同店客流量同比增长4.5pct，连续第二个季度提速",
-     "source": "虎嗅",
-     "zh": "Costco：降价抢份额，零售“蜗牛” 又赢了"
-    },
-    {
-     "title": "谷爱凌和部分舆论，都病了",
-     "link": "https://www.huxiu.com/article/4913026.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 20:46:01 +0800",
-     "summary": "本文来自微信公众号： 独立思考 ，作者：潘大叔 1、梁杰财遇害事件，谷爱凌翻车了。我从来不是很喜欢谷爱凌这个人，当然也谈不上有多反感她。 2、这次事件中，谷爱凌的应对肯定是有她自己问题的，但是也算不上原则问题。我觉得主要是四个问题：其一是她发声确实晚了；其二她在评论区里应对舆论的“对抗性”态度是失当的；其三是她那为梁杰财发声的文字给人的感觉是悼念为辅、自辩为主，这不合适；其四是她在悼念梁杰财的ins下居然评论了一个“Wow”，难以理解，属实有点儿缺心眼了。 3、至于说部分舆论说她悼念太晚、被迫捐款就是不爱华人、不关心同胞这类指责就属于道德绑架了。但是，并不是所有舆论都如此，谷爱凌显然是把正常的",
-     "source": "虎嗅",
-     "zh": "谷爱凌和部分舆论，都病了"
+     "title": "Which UK city leaves you with the most money after rent?",
+     "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+     "pubDate": "Sat, 12 Dec 2026 12:44:34 +0000",
+     "summary": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 Comments URL: https://news.ycombinator.com/item?id=50865159 Points: 14 # Comments: 10",
+     "source": "Hacker News",
+     "zh": "哪个英国城市给你留下的租金后最多的钱？"
     },
     {
      "title": "For sale: Custom space program, ready to launch",
@@ -1901,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "What the Old Internet Was and Why It Was Better",
      "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
      "pubDate": "Sat, 12 Dec 2026 11:29:24 +0000",
-     "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 12 # Comments: 5",
+     "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 31 # Comments: 19",
      "source": "Hacker News",
      "zh": "旧互联网是什么以及为什么它更好"
     },
@@ -1909,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Majority of proposed data centres in Texas do not have customers",
      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
      "pubDate": "Sat, 12 Dec 2026 11:27:47 +0000",
-     "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 31 # Comments: 10",
+     "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 45 # Comments: 20",
      "source": "Hacker News",
      "zh": "德克萨斯州拟建的大多数数据中心都没有客户"
     },
@@ -1933,7 +1933,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Building a Peer to Peer \"Internet\"",
      "link": "https://github.com/plainprince/pwb",
      "pubDate": "Sat, 12 Dec 2026 10:35:10 +0000",
-     "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 43 # Comments: 20",
+     "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 55 # Comments: 24",
      "source": "Hacker News",
      "zh": "Show HN：构建点对点“互联网”"
     },
@@ -1957,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
      "pubDate": "Sat, 12 Dec 2026 10:20:18 +0000",
-     "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 24 # Comments: 11",
+     "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 37 # Comments: 11",
      "source": "Hacker News",
      "zh": "LakeFS 在 MLPerf 存储上的性能优于 Amazon S3 的挂载点"
     },
@@ -1965,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
      "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
      "pubDate": "Sat, 12 Dec 2026 10:14:16 +0000",
-     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 65 # Comments: 42",
+     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 107 # Comments: 70",
      "source": "Hacker News",
      "zh": "Apple Store 员工未经同意为顾客注册自动续订试用"
     },
@@ -1992,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "量子计算机还没来，AI先动手了。",
      "source": "钛媒体",
      "zh": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁"
-    },
-    {
-     "title": "腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台",
-     "link": "https://www.tmtpost.com/8237989.html",
-     "pubDate": "Sat, 12 Dec 2026 17:55:14 +0800",
-     "summary": "字节接流量，腾讯挖存量。",
-     "source": "钛媒体",
-     "zh": "腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台"
     }
    ]
   },
@@ -2009,6 +2001,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple @ Work: AI is coming to Apple device management the same way it came to everything else",
+     "link": "https://9to5mac.com/2026/12/12/ai-is-coming-to-apple-device-management-the-same-way-it-came-to-everything-else/",
+     "pubDate": "Sat, 12 Dec 2026 14:19:00 +0000",
+     "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organ",
+     "source": "9to5Mac",
+     "zh": "Apple @ Work：人工智能正以同样的方式进入苹果设备管理领域，就像它进入其他一切领域一样"
+    },
+    {
+     "title": "4 new Googlebook features coming in the December 2026 software update",
+     "link": "https://www.engadget.com/2338954/googlebook-december-2026-software-update-features/",
+     "pubDate": "Sat, 12 Dec 2026 14:15:00 +0000",
+     "summary": "Google's new Googlebooks didn't get off to the best start, but the company is quickly addressing some big issues with a December 2026 update.",
+     "source": "Engadget",
+     "zh": "2026 年 12 月软件更新中推出 4 项 Googlebook 新功能"
+    },
     {
      "title": "Huawei MatePad Air Z hands-on",
      "link": "https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php",
@@ -2023,7 +2031,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 14:00:00 +0000",
      "summary": "If you've ever been suspicious about what the TSA can see, the truth is much less obscene than you might think.",
      "source": "Engadget",
-     "zh": "TSA 机场安检人体扫描仪上到底显示了什么？"
+     "zh": "TSA 机场安检人体扫描仪实际上会显示什么？"
     },
     {
      "title": "The DPReview team discusses our picks for our 2026 Annual Awards",
@@ -2186,14 +2194,6 @@ window.INDUSTRY_DATA = {
      "zh": "本周末，Apple Pay 可让您享受 Domino’s 披萨​​ 35% 的折扣及更多优惠"
     },
     {
-     "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
-     "link": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
-     "pubDate": "Fri, 11 Dec 2026 21:50:15 +0000",
-     "summary": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
-     "source": "Engadget",
-     "zh": "在创作者拍摄自己骚扰他人的视频后，Meta 的监督委员会介入了“蠕变眼镜”的争论"
-    },
-    {
      "title": "How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend",
      "link": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/",
      "pubDate": "Fri, 11 Dec 2026 21:46:03 +0000",
@@ -2234,14 +2234,6 @@ window.INDUSTRY_DATA = {
      "zh": "高通专用人工智能芯片可能在面向全球市场的小米手机中首次亮相"
     },
     {
-     "title": "Apple explains why the new Custom EQ feature on AirPods is so simple",
-     "link": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
-     "pubDate": "Fri, 11 Dec 2026 21:01:33 +0000",
-     "summary": "With iOS 27 this year, Apple added a long-awaited feature for AirPods users: Custom EQ. This gives you more control over how your AirPods sound, with the ability to adjust the highs, the mids, and the lows. Apple’s implementation of Custom EQ is basic, but in a new interview the company says that wa",
-     "source": "9to5Mac",
-     "zh": "Apple 解释为何 AirPods 上的新自定义 EQ 功能如此简单"
-    },
-    {
      "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
      "link": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
      "pubDate": "Fri, 11 Dec 2026 20:29:26 +0000",
@@ -2257,6 +2249,46 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+     "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 14:23:00 GMT",
+     "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+     "source": "MarketWatch",
+     "zh": "国会避免了政府关闭——但为明年新的预算战做好准备"
+    },
+    {
+     "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+     "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 14:22:00 GMT",
+     "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+     "source": "MarketWatch",
+     "zh": "Netflix 的世界杯交易表明它对体育越来越重视，但分析师质疑其回报"
+    },
+    {
+     "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+     "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 14:16:00 GMT",
+     "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
+     "source": "MarketWatch",
+     "zh": "我想愤怒地辞职并靠我的 401(k) 生活。 30岁了这是一个坏主意吗？"
+    },
+    {
+     "title": "Buffett&apos;s death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+     "link": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+     "pubDate": "Sat, 12 Dec 2026 14:07:16 GMT",
+     "summary": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
+     "source": "CNBC",
+     "zh": "据《华尔街日报》报道，巴菲特的去世可能会让伯克希尔·哈撒韦公司更容易受到激进分子的攻击"
+    },
+    {
+     "title": "Iran expands attacks to throttle Gulf oil exports",
+     "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+     "pubDate": "Sat, 12 Dec 2026 14:00:06 GMT",
+     "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+     "source": "Financial Times",
+     "zh": "伊朗扩大袭击以遏制海湾石油出口"
+    },
     {
      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
@@ -2362,14 +2394,6 @@ window.INDUSTRY_DATA = {
      "zh": "下一个股市赢家已经显现。这是哪里可以看。"
     },
     {
-     "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-     "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 13:17:00 GMT",
-     "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-     "source": "MarketWatch",
-     "zh": "本周标普 500 指数下跌期间 19 只股票上涨至少 5%"
-    },
-    {
      "title": "Trump&apos;s approval rating on inflation just hit a new all-time low, CNBC survey shows",
      "link": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
      "pubDate": "Sat, 12 Dec 2026 13:01:01 GMT",
@@ -2434,22 +2458,6 @@ window.INDUSTRY_DATA = {
      "zh": "为什么维加斯赌场再次投注 3:2 二十一点"
     },
     {
-     "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-     "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 12:30:00 GMT",
-     "summary": "“My wife loves it and calls it her happy place.”",
-     "source": "MarketWatch",
-     "zh": "15 年前，我和妻子在奥兰治县买了一栋海滨别墅。这就是我后悔的原因。"
-    },
-    {
-     "title": "Congress avoided a government shutdown — but get ready for more budget battles next year",
-     "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 12:30:00 GMT",
-     "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-     "source": "MarketWatch",
-     "zh": "国会避免了政府关闭——但为明年更多的预算战做好准备"
-    },
-    {
      "title": "12月12日晚间央视新闻联播要闻集锦",
      "link": "https://finance.eastmoney.com/news/1345,202612123954241911.html",
      "pubDate": "Sat, 12 Dec 2026 20:20:13 +0800",
@@ -2466,12 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数"
     },
     {
-     "title": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
-     "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-     "pubDate": "Sat, 12 Dec 2026 12:00:01 GMT",
-     "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
-     "source": "CNBC",
-     "zh": "为什么美国最大的二手车拍卖会不担心 Carvana"
+     "title": "Hundreds injured as Serbian arms factory rocked by explosions",
+     "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+     "pubDate": "Sat, 12 Dec 2026 12:09:52 GMT",
+     "summary": "Authorities are not ruling out sabotage as incident devastates small town south-west of Belgrade",
+     "source": "Financial Times",
+     "zh": "塞尔维亚军工厂发生爆炸 数百人受伤"
     },
     {
      "title": "就业优先政策关键词：提高“两个比重”",
@@ -2480,22 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "今年中央经济工作会议在就业与收入方面的表述密度明显高于往年，就业不再是民生段落里的附属内容，首次被单列为一条独立政策，与财政、货币等宏观政策并列。这一变化说明，在经济增速目标外，增长能否转化为实实在在的岗位和工资，正成为衡量政策成效的重要标准。",
      "source": "经济观察网",
      "zh": "就业优先政策关键词：提高“两个比重”"
-    },
-    {
-     "title": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马",
-     "link": "https://wallstreetcn.com/articles/3787959",
-     "pubDate": "Sat, 12 Dec 2026 19:38:07 +0800",
-     "summary": "当全球最受关注的AI公司CEO，面对重大决策时选择向一匹马征求意见，事情就变得有趣起来了。 如果你是一家全球顶级AI公司的CEO，手里掌握着当今最先进的大模型之一，身边聚集着世界上最聪明的一批工程师和科学家，那么遇到重大决策时，你会找谁商量？ Claude？公司的顶级研究员？董事会？还是华尔街的投资人？ Anthropic CEO Dario Amodei给出的答案，可能会让所有人意外：一匹马。 这匹马名叫Calypso，住在他位于意大利的度假住所。Amodei说，每当自己面临棘手的重大决定时，就会把问题讲给Calypso听，问问它怎么看，再观察它脸上的表情。 听起来有点像《动物庄园》里的情节",
-     "source": "华尔街见闻",
-     "zh": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马"
-    },
-    {
-     "title": "今年AI领域的两大“核心变化”：Agent“真正跑通”与资本开支“爆表”",
-     "link": "https://wallstreetcn.com/articles/3787961",
-     "pubDate": "Sat, 12 Dec 2026 19:24:23 +0800",
-     "summary": "AI行业正在从技术能力的快速提升，走向商业价值的兑现。Agent编程的突破让AI开始真正参与复杂工作，而巨额基础设施投入也让行业不得不面对一个更现实的问题：钱投进去之后，究竟能赚回来多少？ 知名科技分析师Benedict Evans在2026年12月11日播出的a16z Show节目中指出， 今年AI行业出现了两个重要变化：一是Agent编程取得突破，AI不再只是回答问题、辅助写代码，而是开始具备完成复杂任务的能力；二是大型科技平台公司的资本开支持续攀升，AI基础设施投资已成为资本市场无法回避的议题。 Evans认为，这两项变化虽然分别发生在应用端和基础设施端，但最终都指向同一个问题：AI能否",
-     "source": "华尔街见闻",
-     "zh": "今年AI领域的两大“核心变化”：Agent“真正跑通”与资本开支“爆表”"
     }
    ]
   },

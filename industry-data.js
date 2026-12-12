@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 13:11:54",
+ "generated_at": "2026/12/12 13:17:42",
  "recent_days": 7,
  "industries": [
   {
@@ -858,6 +858,14 @@ window.INDUSTRY_DATA = {
      "zh": "Tracker evolution"
     },
     {
+     "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
+     "link": "https://cleantechnica.com/2026/12/11/xpeng-establishes-hong-kong-rd-centre-for-physical-ai-research-poised-to-be-its-largest-international-rd-centre-and-to-accelerate-global-strategy/",
+     "pubDate": "Sat, 12 Dec 2026 04:51:57 +0000",
+     "summary": "XPENG officially establishes its Hong Kong R&D Centre at Hong Kong Science Park, aiming to build its largest international R&D hub, leveraging Hong Kong’s advantages as an international research and business hub to anchor its global Physical AI layout. Moving beyond smart EVs toward broader Physical",
+     "source": "CleanTechnica",
+     "zh": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy"
+    },
+    {
      "title": "Sunrise Wind Powers On!",
      "link": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/",
      "pubDate": "Sat, 12 Dec 2026 04:48:26 +0000",
@@ -960,14 +968,6 @@ window.INDUSTRY_DATA = {
      "summary": "After announcing our 2026 pv magazine Award winners last week, we’re taking a closer look at the winners and runners up in each category. Today the Projects category is up. Keep an eye out for the other categories being shared this week. The post Projects: Rapid rollout appeared first on pv magazine",
      "source": "pv magazine",
      "zh": "Projects: Rapid rollout"
-    },
-    {
-     "title": "Governments Extend Long-Haul Flight Tax Exemptions Following Airline Lobbying",
-     "link": "https://cleantechnica.com/2026/12/11/governments-extend-long-haul-flight-tax-exemptions-following-airline-lobbying/",
-     "pubDate": "Fri, 11 Dec 2026 14:59:28 +0000",
-     "summary": "The European Parliament still has the opportunity to ensure that international airlines pay for their pollution, when it votes early next year. The EU government’s vote to delay the scope extension of the EU’s Emissions Trading System (ETS) to long-haul flights will let millions of tonnes of CO2 off",
-     "source": "CleanTechnica",
-     "zh": "Governments Extend Long-Haul Flight Tax Exemptions Following Airline Lobbying"
     },
     {
      "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
@@ -1762,6 +1762,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Coupang 新规要求韩国境内责任人后，中国卖家入驻卡在资质这步怎么办？",
+     "link": "https://www.baijing.cn/question/639375",
+     "pubDate": "Sat, 12 Dec 2026 05:08:03 +0000",
+     "summary": "上周收到 Coupang 招商经理转来的通知，说新入驻的海外卖家在韩国境内要有可联系的负责人信息，我们 5 个人的小团队做厨房小家电，主推便携榨汁杯和电煮锅，本来计划这个月开店，结果资质材料提交两次都被打回，说责任人信息不符合要求。我们试过找韩国当地的合作方挂靠，也问过代办，但都不确定 Coupang 到底认哪种形式，是必须韩国法人还是可以委托代理机构。现在卡在注册这一步，货已经在威海仓压了 3000 件，想问下最近按新规走完入驻的同行，这个境内责任人到底怎么合规落地？",
+     "source": "白鲸出海",
+     "zh": "Coupang 新规要求韩国境内责任人后，中国卖家入驻卡在资质这步怎么办？"
+    },
+    {
      "title": "Coupang火箭配送入仓后回款周期拉长，韩国站还能不能做？",
      "link": "https://www.baijing.cn/question/639374",
      "pubDate": "Sat, 12 Dec 2026 05:02:02 +0000",
@@ -1778,12 +1786,28 @@ window.INDUSTRY_DATA = {
      "zh": "下架谷爱凌物料，掩盖不了波司登的真问题"
     },
     {
+     "title": "暴力熊推出追风者联名款 WireView II，给 16 针显卡供电加上负载均衡",
+     "link": "https://www.ithome.com/1/040/891.htm",
+     "pubDate": "Sat, 12 Dec 2026 04:58:03 GMT",
+     "summary": "IT之家 12 月 12 日消息，科技媒体 TechPowerUp 今天（12 月 12 日）发布博文，报道称暴力熊（Thermal Grizzly）联合追风者（Phanteks）， 推出 WireView II Phanteks Edition 显卡供电监控与保护设备。 IT之家援引博文介绍，这款配件是 Phanteks EX6 Ultra 套装的专属配件，为 12V-2x6（16 针）供电接口加入被动负载均衡功能。 它可以实时读取 12V-2x6 接口六条 +12V 供电线各自的电流，同时监测电压、温度和总功率。读数可通过 NexLinq 应用显示在机箱自带的 10 英寸 1600x720",
+     "source": "IT之家",
+     "zh": "暴力熊推出追风者联名款 WireView II，给 16 针显卡供电加上负载均衡"
+    },
+    {
      "title": "Temu 美国全托管备货前，怎么用广告测款把 CPA 压在多少才敢下单？",
      "link": "https://www.baijing.cn/question/639373",
      "pubDate": "Sat, 12 Dec 2026 04:56:57 +0000",
      "summary": "上个月给一款厨房硅胶垫做全托管测款，在 Facebook 和 TikTok 各投了 300 美金，落地页点击率 2.1%，加购率 4.7%，但后台核出来的单次购买成本到了 11 美金，比同类目其他款高出近一倍。团队就 3 个人，没有专职投手，素材是手机拍的。现在卡在要不要按这个 CPA 继续备货：如果按 Temu 的核价利润倒推，广告成本最多只能吃到 6 美金左右，可眼下素材和人群都还没跑开。想问问做过全托管测款的人，你们判断一个款能不能放量，是看 CPA 绝对值，还是看加购到下单的转化拐点？",
      "source": "白鲸出海",
      "zh": "Temu 美国全托管备货前，怎么用广告测款把 CPA 压在多少才敢下单？"
+    },
+    {
+     "title": "英特尔开源 TSNC：游戏贴图最高可缩小至 1/18",
+     "link": "https://www.ithome.com/1/040/890.htm",
+     "pubDate": "Sat, 12 Dec 2026 04:47:43 GMT",
+     "summary": "IT之家 12 月 12 日消息，科技媒体 phoronix 昨日（12 月 11 日）发布博文，报道称英特尔给开发者送上“圣诞礼物”， 开源推出纹理集神经压缩技术 TSNC。 IT之家注：TSNC 全称为 Texture Set Neural Compression，主要用于优化实时渲染，针对基于物理的渲染材质占用资源过多的问题，解决降低存储、流传输、显存和 GPU 内存带宽的开销。 英特尔称，与未压缩的原始纹理相比，TSNC 最多可将显存占用缩小至 18 分之一。 通俗地说，游戏里一块材质往往由多张贴图叠加而成，体积很大。TSNC 借助神经网络压缩整套贴图，利用同一材质内各贴图之间的相关性",
+     "source": "IT之家",
+     "zh": "英特尔开源 TSNC：游戏贴图最高可缩小至 1/18"
     },
     {
      "title": "法国配音排期卡住上线，4人本地化组该怎么排？",
@@ -1858,14 +1882,6 @@ window.INDUSTRY_DATA = {
      "zh": "做完才付钱之外：一份 FAA 许可证，和一份没赔完的保单"
     },
     {
-     "title": "Steam 喜加一：休闲跑酷游戏《Farmer Pug Dash》转付费前免费领",
-     "link": "https://www.ithome.com/1/040/883.htm",
-     "pubDate": "Sat, 12 Dec 2026 04:16:17 GMT",
-     "summary": "IT之家 12 月 12 日消息，由 OneTonSkeleton 开发并发行的休闲跑酷游戏《Farmer Pug Dash》将于 2026 年 12 月 24 日起结束免费游玩，转为付费游戏，售价为 2.99 美元 （IT之家注：现汇率约合 20 元人民币） 。玩家只需在转为付费前将游戏添加至 Steam 游戏库，即可永久保留。IT之家附游戏商品页（ https://store.steampowered.com/app/1221830/Farmer_Pug_Dash/ ）。 《Farmer Pug Dash》最初于 2020 年 1 月 31 日推出，此后一直保持免费游玩。游戏采用无尽跑酷玩",
-     "source": "IT之家",
-     "zh": "Steam 喜加一：休闲跑酷游戏《Farmer Pug Dash》转付费前免费领"
-    },
-    {
      "title": "美妆市场57%的份额，买不到一张“用错了有人认账”的收据",
      "link": "https://www.huxiu.com/article/4912950.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 12:15:10 +0800",
@@ -1882,28 +1898,12 @@ window.INDUSTRY_DATA = {
      "zh": "170套荒废别墅流拍，泰禾债务残局待解"
     },
     {
-     "title": "索尼 PlayStation CTO 维列加斯：AI 有望缓解游戏开发成本危机",
-     "link": "https://www.ithome.com/1/040/882.htm",
-     "pubDate": "Sat, 12 Dec 2026 04:13:19 GMT",
-     "summary": "IT之家 12 月 12 日消息，今天（12 日）上午，据外媒 Gamesradar+ 报道，过去几年，游戏行业的一个明显趋势是，大大小小的游戏公司都在积极押注 AI，希望借此解决行业面临的种种难题。其中最突出的问题之一就是 开发预算危机 ：尽管游戏仍然能够创造巨额收入，但现代游戏的 开发成本和周期却越来越高 ，3A 大作尤甚。 这一困境并非个别公司的问题，PlayStation 同样如此。PS5 推出以来，PlayStation 虽然打造过不少热门作品，在持续推出能够保持长期热度、证明巨额开发投入物有所值并带来回报的游戏方面，表现却并不总是理想。 索尼 PlayStation CTO 路易斯",
-     "source": "IT之家",
-     "zh": "索尼 PlayStation CTO 维列加斯：AI 有望缓解游戏开发成本危机"
-    },
-    {
      "title": "GPSR 责任人信息卡在德国清关环节，回款周期被拖到 45 天该怎么算？",
      "link": "https://www.baijing.cn/question/639370",
      "pubDate": "Sat, 12 Dec 2026 04:08:28 +0000",
      "summary": "做欧盟独立站家居收纳品类，起量阶段，团队 6 人，月 GMV 约 12 万欧元，主要发德国、法国。GPSR 生效后我们在包装和详情页都挂了欧盟责任人信息，但最近一批到德国的货被承运商要求补充责任人资质文件，清关多压了 5 天，原本 30 天的平台回款周期实际拖到 45 天，现金流一下紧了。已经换了两个海外仓服务商、也试过提前预审资料，卡在承运商和平台对责任人信息核验口径不一致这一步，不知道时效损耗该算进定价还是换履约路径。你们判断合规成本时，是按回款周期折算资金占用，还是只看单票物流加价？",
      "source": "白鲸出海",
      "zh": "GPSR 责任人信息卡在德国清关环节，回款周期被拖到 45 天该怎么算？"
-    },
-    {
-     "title": "TikTok Shop 英国本土店刚起量，VAT 注册和申报排期该由谁盯？",
-     "link": "https://www.baijing.cn/question/639369",
-     "pubDate": "Sat, 12 Dec 2026 03:46:16 +0000",
-     "summary": "团队 5 个人，3 月刚把 TikTok Shop 英国本土店跑起来，现在日均 60 单左右，客单价 18 英镑上下，货从国内发到英国海外仓再本地履约。上周收到平台通知要求补充英国 VAT 号，否则影响店铺流量和结算。现在的问题是没人专门盯税务：运营 2 人排期满，财务是兼职按周来一次，注册 VAT 和后续季度申报的节奏完全排不进去。已经问过两家代理，报价差一倍，也试过自己看 HMRC 的注册流程，卡在需要本地地址和后续申报责任划分上。像我们这种 5 人小团队、月 GMV 三万多英镑的阶段，VAT 注册和申报是外包给代理还是内部兼着做更稳？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop 英国本土店刚起量，VAT 注册和申报排期该由谁盯？"
     },
     {
      "title": "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场",
@@ -1930,6 +1930,14 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI 计划于 2027 年初进行 IPO"
     },
     {
+     "title": "半导体股成为焦点：留意这只ETF还可能跌多深",
+     "link": "https://www.tmtpost.com/8237986.html",
+     "pubDate": "Sat, 12 Dec 2026 10:54:31 +0800",
+     "summary": "在科技行业整体起起落落的大背景下，半导体股票可能正逼近一个关键点位。请警惕这些信号。",
+     "source": "钛媒体",
+     "zh": "半导体股成为焦点：留意这只ETF还可能跌多深"
+    },
+    {
      "title": "2025 年泰州第二，2026 年前三季度第五，兴化掉在哪一步",
      "link": "https://www.tmtpost.com/8237812.html",
      "pubDate": "Sat, 12 Dec 2026 10:50:00 +0800",
@@ -1944,14 +1952,6 @@ window.INDUSTRY_DATA = {
      "summary": "找到钨矿不难，难的是搬走中国从矿石到刀具的整条产业链。",
      "source": "钛媒体",
      "zh": "海外钨矿加快开发，中国钨产业为何难以被替代？"
-    },
-    {
-     "title": "“不为挣钱”教别人卖货，俞敏洪走上罗永浩的“老路”？",
-     "link": "https://www.tmtpost.com/8237703.html",
-     "pubDate": "Sat, 12 Dec 2026 10:42:00 +0800",
-     "summary": "随着俞敏洪亲自下场创办新东方电商学堂，电商培训赛道或再起风云。",
-     "source": "钛媒体",
-     "zh": "“不为挣钱”教别人卖货，俞敏洪走上罗永浩的“老路”？"
     },
     {
      "title": "Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn&apos;t finalized; Iconiq closed a $5.75B fund in 2024, its largest ever (Natasha Mascarenhas/Bloomberg)",
@@ -2258,6 +2258,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "炬芯科技将携手艾聆科技 推动端侧AI产业创新与规模化应用",
+     "link": "https://finance.eastmoney.com/news/11134,202612123954194669.html",
+     "pubDate": "Sat, 12 Dec 2026 13:04:35 +0800",
+     "summary": "12月12日，低功耗端侧 AI芯片 设计厂商 炬芯科技 与个人AI硬件领域头部Infra企业深圳市艾聆科技有限公司（简称“艾聆科技”）宣布深化战略合作关系。双方将聚焦个人AI硬件赛道，以 炬芯科技 低功耗端侧 AI芯片 平台ATS3085S4、ATS3089C、ATW6095系列为核心，携手艾聆科技面向AI Note便携录音、Always-On可穿戴记忆硬件和Personal Agent随身智能助手三大终端形态的方案落地，推进芯片平台与终端设计的深度协同，加速个人AI硬件的系列化开发与产业规模化应用。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "炬芯科技将携手艾聆科技 推动端侧AI产业创新与规模化应用"
+    },
+    {
+     "title": "美国贸易代表办公室就墨西哥301调查作出裁定",
+     "link": "https://finance.eastmoney.com/news/1959,202612123954194519.html",
+     "pubDate": "Sat, 12 Dec 2026 13:02:11 +0800",
+     "summary": "美国贸易代表办公室（USTR）宣布，已完成针对墨西哥相关贸易问题的301条款调查并作出裁定。USTR表示，将在后续日期公布针对本次调查的拟议行动方案。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "美国贸易代表办公室就墨西哥301调查作出裁定"
+    },
+    {
      "title": "中国建筑模块化数据中心智能工厂在南京投产",
      "link": "https://finance.eastmoney.com/news/11219,202612123954194483.html",
      "pubDate": "Sat, 12 Dec 2026 12:56:10 +0800",
@@ -2272,14 +2288,6 @@ window.INDUSTRY_DATA = {
      "summary": "以“十年·引领·创变”为主题的和铂医药2026全球创新日日前在沪举行，与会嘉宾共同探讨生物医药创新的发展方向与产业机遇。 会场之内，AI制药仍是聚焦热点。当下，AI已能优化分子，但行业真正卡点在临床验证。大家更关心的是，当疾病复杂性远超单一分子通路时， AI和平台技术究竟能帮药企走多远 。 从引入到输出 过去十年，中国 创新药 产业加速从技术积累迈向全球创新，而和铂医药作为这一进程的参与者与推动者，依托自有抗体技术平台、差异化研发管线及全球合作网络，持续推动技术创新向临床价值转化。 “十年前一提到国际合作，肯定想如何引进、如何对接国外的先进技术、先进理念和先进人才。”和铂医药创始人、董事长兼首",
      "source": "东方财富股票",
      "zh": "底座已建好 AI和平台技术究竟能帮药企走多远"
-    },
-    {
-     "title": "2026传感器大会在河南郑州开幕",
-     "link": "http://www.eeo.com.cn/2026/1212/1123025.shtml",
-     "pubDate": "Sat, 12 Dec 2026 12:52:13 +0800",
-     "summary": "本报讯 （记者肖艳青）12月12日，2026传感器大会在河南郑州开幕。 据悉，本届大会以“感知世界 智创未来”为主题，围绕“强产业、强合作、强品牌”目标，汇聚传感器领域两院院士、知名科学家、领军企业家暨政府主管部门代表，聚焦传感技术前沿方向、产业变革趋势暨生态建设热点，开展主旨演讲、高端对话与深度对接，共谋传感器赋能新质生产力发展新路径。 （编辑 李家琪）",
-     "source": "经济观察网",
-     "zh": "2026传感器大会在河南郑州开幕"
     },
     {
      "title": "抚顺特钢：全球首个25吨级GH3535镍基高温合金自耗锭通过现场鉴证",
@@ -2298,70 +2306,6 @@ window.INDUSTRY_DATA = {
      "zh": "伊朗缴获三架美军红龙无人机"
     },
     {
-     "title": "中国铁建承建的世界级洗选煤厂项目开工",
-     "link": "https://finance.eastmoney.com/news/11219,202612123954193184.html",
-     "pubDate": "Sat, 12 Dec 2026 12:30:00 +0800",
-     "summary": "当地时间12月10日，由中铁二十局承建的雷武博埃矿区洗选煤场EPC项目正式开工。该项目规划年洗原煤2800万吨， 焦煤 洗选规模位居全球第二。 项目地处莫桑比克太特省莫阿蒂泽煤盆地，是保障 钢铁 产业炼 焦煤 供给的关键配套项目。项目采用EPC模式，占地约4000公顷，其中洗选煤场占地约200公顷。中铁二十局承担设计、采购、施工一体化建设任务。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "中国铁建承建的世界级洗选煤厂项目开工"
-    },
-    {
-     "title": "油价跳水送来反弹窗口？费半指数涨超4%，存储芯片集体“回血”，英伟达也反弹了",
-     "link": "https://finance.eastmoney.com/news/11228,202612123954193892.html",
-     "pubDate": "Sat, 12 Dec 2026 12:26:19 +0800",
-     "summary": "北京时间12月12日凌晨，美股三大指数收盘涨跌不一。 道琼斯工业平均指数报48993.88点，跌0.31%； 纳斯达克 指数报23587.96点，涨1.09%；标普500指数报7066.17点，涨0.28% 。 国际油价周五大幅跳水： 布伦特原油一度跌破85美元/桶，WTI跌幅超过5% 。油价回落带动通胀预期降温，市场对美联储进一步激进加息的担忧边际缓解，对利率更敏感的科技成长股获得估值端喘息空间。 费城 半导体 指数大涨4.24% ，成分股全线上涨。 莱迪思半导体 涨8.98%； 博通 涨8.72%，其四季度AI 半导体 收入同比增长245% ，业绩超出预期；SITIME涨8.68%，COH",
-     "source": "东方财富股票",
-     "zh": "油价跳水送来反弹窗口？费半指数涨超4%，存储芯片集体“回血”，英伟达也反弹了"
-    },
-    {
-     "title": "宜家用992个单词，写了一本给AI看的产品目录",
-     "link": "http://www.eeo.com.cn/2026/1212/1122976.shtml",
-     "pubDate": "Sat, 12 Dec 2026 12:15:06 +0800",
-     "summary": "当其他品牌还在研究如何用AI生产广告时，宜家却研究出如何用一条AI指令帮助消费者购物。",
-     "source": "经济观察网",
-     "zh": "宜家用992个单词，写了一本给AI看的产品目录"
-    },
-    {
-     "title": "严禁只签不保、违规入股、AI代做尽调！保代执业规范落地",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954191575.html",
-     "pubDate": "Sat, 12 Dec 2026 12:05:17 +0800",
-     "summary": "保荐代表人执业进一步规范。 12月11日，中国证券业协会（下称“中证协”）表示，为进一步加强保荐代表人管理，规范保荐代表人执业行为，促进廉洁从业，在中国证监会指导下，制定了《保荐代表人执业行为规范》（下称“《规范》”）并已经协会第八届理事会第九次会议表决通过，并向中国证监会备案。现予发布，自发布之日起施行。 整体来看，《规范》共六章32条，主要内容包括四方面，一是基本执业要求，二是廉洁从业基本规范，三是保荐机构的管理责任，四是自律管理。 新规聚焦了当前保荐代表人执业中的哪些突出问题？提出了哪些针对性细化要求？又明确了保荐机构的哪些管理责任？澎湃新闻记者梳理五方面要点。 要点一：严禁“只签不保”",
-     "source": "东方财富资讯",
-     "zh": "严禁只签不保、违规入股、AI代做尽调！保代执业规范落地"
-    },
-    {
-     "title": "OpenAI时隔24天发布GPT-6.3 奥特曼为上一代模型致歉",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954190837.html",
-     "pubDate": "Sat, 12 Dec 2026 11:59:53 +0800",
-     "summary": "OpenAI在成立11周年之际推出新一代旗舰模型。 当地时间12月11日，OpenAI发布GPT-6.3 Astra。OpenAI CEO山姆·奥特曼（Sam Altman）在社交平台X上表示：“请原谅我们上一款模型的表现。我们真的回来了。” 距离OpenAI上一次发布GPT-6.2 Astra和Sol，仅过去24天。对于此次两代模型发布时间间隔较短，OpenAI否认是因为GPT-6.2市场反响平淡而赶着推出新模型。 GPT-6.3 Astra 据外媒报道，奥特曼在当天的记者会上坦言，GPT-6.2在某些任务上的突出表现受到用户肯定，但也有一些地方让人不满意。用户希望模型更容易配合、写得更清楚",
-     "source": "东方财富资讯",
-     "zh": "OpenAI时隔24天发布GPT-6.3 奥特曼为上一代模型致歉"
-    },
-    {
-     "title": "天桥资本创始人：若历史模式重演 比特币可能跌至3万美元出头",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954190585.html",
-     "pubDate": "Sat, 12 Dec 2026 11:51:11 +0800",
-     "summary": "12月12日，财闻援引韩联社消息，美国对冲基金天桥资本（SkyBridge Capital）创始人安东尼·斯卡拉穆奇（Anthony Scaramucci）警告，若历史模式重演，比特币可能跌至3万美元初期水平。 斯卡拉穆奇在11日接受采访时表示：\"比特币正遭受市场厌弃，投资者恐慌性抛售可能导致其进入3万美元区间。\" 比特币去年10月曾创下12.6万美元历史高点，目前已较高点腰斩，近期维持在约4.7万美元。若要跌至3万美元初期，还需额外下跌约30%。考虑到比特币历史上曾多次经历高点回落超75%的剧烈调整，这一预测并非危言耸听。 彭博社指出，本轮下跌持续时间已为历史最长。比特币上次跌破4万美元为2",
-     "source": "东方财富资讯",
-     "zh": "天桥资本创始人：若历史模式重演 比特币可能跌至3万美元出头"
-    },
-    {
-     "title": "华为徐直军：要有底线思维 提前做好AI关键供应产能准备和国产化替代",
-     "link": "https://finance.eastmoney.com/news/1355,202612123954190423.html",
-     "pubDate": "Sat, 12 Dec 2026 11:47:48 +0800",
-     "summary": "华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国 人工智能 战略落地。但面对未来技术发展和地缘政治的不确定性，若要实现共同的战略目标，我们还要面对三个关键挑战： 第一是供应资源挑战。AI需求大爆发，关键物料的用量倍速甚至几倍速增长，全球供应资源准备不足，物料、先进制程、底层装备等持续紧张，同时地缘政治和竞争还在不断加剧资源争夺，大家一定要有底线思维，提前做好产能准备和国产化替代，尤其是供应关键要素的持续、规模化供应能力和国产化替代，体系化构建端到端的产业链管理能力。供应未来将是我们的核心竞争力。 第二是先进性挑战。与西方大",
-     "source": "东方财富资讯",
-     "zh": "华为徐直军：要有底线思维 提前做好AI关键供应产能准备和国产化替代"
-    },
-    {
-     "title": "一周4家券商被监管点名 涉及适当性管理、客户尽调等问题",
-     "link": "https://stock.eastmoney.com/news/11215,202612123954190214.html",
-     "pubDate": "Sat, 12 Dec 2026 11:31:37 +0800",
-     "summary": "一周内，至少4家券商因合规问题被监管部门点名，涉及 投资者适当性管理、投资顾问业务管控、客户尽职调查及未勤勉尽责 等问题。 12月11日，青岛证监局对 中国银河 证券股份有限公司（下称“ 中国银河 证券”，601881.SH）青岛即墨区墨城路证券营业部出具警示函。 同日，中国人民 银行 吉林省分行公示的行政处罚信息显示，恒泰长财证券有限责任公司（下称“恒泰长财证券”）因未按规定开展客户尽职调查被给予警告。 澎湃新闻记者梳理公开信息发现，本周（12月6日至11日）披露的券商相关监管信息至少涉及4家券商。 其中，青岛证监局披露1份行政监管措施决定，中国人民 银行 吉林省分行、浙江省分行公示2项行政",
-     "source": "东方财富资讯",
-     "zh": "一周4家券商被监管点名 涉及适当性管理、客户尽调等问题"
-    },
-    {
      "title": "“23*5”交易第一周，美股有哪些特点？",
      "link": "https://wallstreetcn.com/articles/3787945",
      "pubDate": "Sat, 12 Dec 2026 11:29:20 +0800",
@@ -2370,52 +2314,12 @@ window.INDUSTRY_DATA = {
      "zh": "“23*5”交易第一周，美股有哪些特点？"
     },
     {
-     "title": "从“备选”走向“主桌” RISC-V竞逐AI增量市场",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954189321.html",
-     "pubDate": "Sat, 12 Dec 2026 11:28:59 +0800",
-     "summary": "从 物联网 到 人工智能 、通用服务器，RISC-V（第五代精简指令集）正在向更广阔的应用空间拓展。在近日于上海张江举行的2026 RISC-V产业发展大会上，除了传统嵌入式系统，端侧AI与具身智能、服务器与高性能计算成为今年大会的一大亮点。 近年来，全球RISC-V芯片出货量正持续高速增长，产业正处于从标准确立走向规模落地的关键窗口期。数据显示，2025年全球RISC-V芯片出货达70亿颗、中国占46%，而中国RISC-V芯片产值仅占全国IC设计业销售额的3.1%。 多位业内人士认为， AI应用 的多样化需求，正为具备开放、可定制等特点的RISC-V打开增量空间，推动其从成本替代迈向高价值创",
-     "source": "东方财富资讯",
-     "zh": "从“备选”走向“主桌” RISC-V竞逐AI增量市场"
-    },
-    {
-     "title": "完善稳市机制何以重要 | 经观社论",
-     "link": "http://www.eeo.com.cn/2026/1212/1122908.shtml",
-     "pubDate": "Sat, 12 Dec 2026 11:27:00 +0800",
-     "summary": "我们期待“资本市场稳市机制”尽快得以完善，由临时性举措转向制度性安排，从相机处置走向可预期、可持续的规范性处理模式，更好地保护投资者尤其是中小投资者的合法权益。",
-     "source": "经济观察网",
-     "zh": "完善稳市机制何以重要 | 经观社论"
-    },
-    {
-     "title": "华熙生物的流量战争",
-     "link": "http://www.eeo.com.cn/2026/1212/1122877.shtml",
-     "pubDate": "Sat, 12 Dec 2026 11:17:36 +0800",
-     "summary": "为了保持市场规模，品牌要投入更多的营销费用，而作为费用主阵地的各类电商平台，回报率大幅降低，品牌由此陷入了“不投入则没有市场，有市场则没有利润”的恶性循环。赵燕称，华熙生物并不是反对流量，更不是放弃规模，而是反对没有合理经营回报、不能形成长期资产的低效投入。",
-     "source": "经济观察网",
-     "zh": "华熙生物的流量战争"
-    },
-    {
      "title": "欧盟供应链去风险升级，哪些产品最先受到影响",
      "link": "https://wallstreetcn.com/articles/3787948",
      "pubDate": "Sat, 12 Dec 2026 10:53:22 +0800",
      "summary": "12月9日，欧盟委员会公布“多元化欧盟”（DiversifyEU）一揽子方案，计划加快识别和应对欧洲经济对外部供应商的依赖，增强关键产业的供应链韧性。 这一方案聚焦关键原材料、清洁能源、数字技术和国防等领域，将通过贸易措施、资金支持和国际伙伴关系等举措来降低对单一供应来源的依赖。根据欧盟委员会截至今年11月的最新统计，欧盟有941项产品高度依赖外部供应商，且在欧盟内部缺乏足够的替代供应来源。这些产品占欧盟进口产品总数的17%，占自欧盟以外地区进口总额的17.5%。 在这些高度依赖外部供应商的产品中，441项涉及能源密集型产业、数字技术、航空航天与国防、医疗健康和可再生能源等五个战略领域，占总体",
      "source": "华尔街见闻",
      "zh": "欧盟供应链去风险升级，哪些产品最先受到影响"
-    },
-    {
-     "title": "地方国资招标生变",
-     "link": "http://www.eeo.com.cn/2026/1212/1122751.shtml",
-     "pubDate": "Sat, 12 Dec 2026 10:37:01 +0800",
-     "summary": "过去，企业参加建设工程投标，可凭地方信用评价获得额外加分。依据上海市住房和城乡建设管理委员会（下称“上海市住建委”）2026年12月1日发布通知，自当日起，自当日起，在上海市建设市场信息服务平台（上海市公共资源交易平台建设工程招投标分平台）发布招标公告、资格预审公告的建设工程项目，暂停应用勘察、设计、监理、建筑业企业信用评价结果；招标文件或资格预审文件中设置的信用评价评审得分，统一按该项分值满分计取。",
-     "source": "经济观察网",
-     "zh": "地方国资招标生变"
-    },
-    {
-     "title": "170 套荒废别墅流拍，泰禾债务残局待解",
-     "link": "http://www.eeo.com.cn/2026/1212/1122809.shtml",
-     "pubDate": "Sat, 12 Dec 2026 10:35:46 +0800",
-     "summary": "北京顺义枫桥别墅170套房产第三次法拍流拍，起拍价10.9亿元、单价约1.13万元/平方米，较周边别墅折价明显。该资产涉及泰禾集团16亿元重组债务违约，存在土地证废止、产权分割受阻、部分建筑拆除及历史预售纠纷等硬伤，整体打包与高保证金门槛进一步劝退买家。泰禾逾期债务超666亿元，退市后资产处置艰难，折射出大宗问题资产在法拍市场中的去化困境。",
-     "source": "经济观察网",
-     "zh": "170 套荒废别墅流拍，泰禾债务残局待解"
     },
     {
      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -2496,6 +2400,102 @@ window.INDUSTRY_DATA = {
      "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
      "source": "CNBC",
      "zh": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada"
+    },
+    {
+     "title": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine",
+     "link": "https://seekingalpha.com/news/4681899-gold-reserve-files-complaint-against-uae-owned-company-to-defend-venezuela-mine?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 18:09:26 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine"
+    },
+    {
+     "title": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack",
+     "link": "https://seekingalpha.com/news/4681898-pan-american-energy-defines-nearly-12m-tonnes-of-lithium-resources-at-big-mack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:43:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack"
+    },
+    {
+     "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+     "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:33:00 GMT",
+     "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+     "source": "MarketWatch",
+     "zh": "19 stocks that were up at least 5% as the S&P 500 sank this week"
+    },
+    {
+     "title": "NeoTerrex closes $630.04K in first tranche of offering",
+     "link": "https://seekingalpha.com/news/4681896-neoterrex-closes-63004k-in-first-tranche-of-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:32:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NeoTerrex closes $630.04K in first tranche of offering"
+    },
+    {
+     "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+     "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+     "pubDate": "Fri, 11 Dec 2026 22:29:18 GMT",
+     "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+     "source": "CNBC",
+     "zh": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens"
+    },
+    {
+     "title": "BioMarin wins FDA nod to expand Pompe therapy in adolescents",
+     "link": "https://seekingalpha.com/news/4681897-biomarin-wins-fda-nod-to-expand-pompe-therapy-in-adolescents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:27:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BioMarin wins FDA nod to expand Pompe therapy in adolescents"
+    },
+    {
+     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+     "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:27:00 GMT",
+     "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+     "source": "MarketWatch",
+     "zh": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
+    },
+    {
+     "title": "J-Star receives Nasdaq minimum shares deficiency notice",
+     "link": "https://seekingalpha.com/news/4681894-j-star-receives-nasdaq-minimum-shares-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:18:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "J-Star receives Nasdaq minimum shares deficiency notice"
+    },
+    {
+     "title": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall",
+     "link": "https://seekingalpha.com/news/4681895-kairos-pharma-gets-nyse-non-compliance-notice-over-equity-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:16:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall"
+    },
+    {
+     "title": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+     "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+     "pubDate": "Fri, 11 Dec 2026 21:43:24 GMT",
+     "summary": "The agency first cleared Foundayo for weight management in April.",
+     "source": "CNBC",
+     "zh": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity"
+    },
+    {
+     "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+     "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+     "pubDate": "Fri, 11 Dec 2026 21:42:31 GMT",
+     "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+     "source": "CNBC",
+     "zh": "Principal outage: What to know as millions of customers can’t access 401(k)s"
+    },
+    {
+     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+     "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+     "pubDate": "Fri, 11 Dec 2026 21:41:41 GMT",
+     "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+     "source": "CNBC",
+     "zh": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 19:31:51",
+ "generated_at": "2026/12/12 19:51:52",
  "recent_days": 7,
  "industries": [
   {
@@ -653,7 +653,7 @@ window.INDUSTRY_DATA = {
      "title": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
      "link": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/",
      "pubDate": "Sat, 12 Dec 2026 11:13:21 +0000",
-     "summary": "The move is intended to gain insight into a US bill and to remind US automakers not to undermine the stability of US-China economic and trade relations. For details, please visit CnEVPost (cnev.co).",
+     "summary": "The move is intended to gain insight into a US bill and to remind US automakers not to undermine the stability of US-China economic and trade relations. Read the full article on CnEVPost : China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks",
      "source": "CnEVPost",
      "zh": "China summons GM and other US automakers, criticizing firms that benefit from ties yet make harmful remarks"
     },
@@ -741,7 +741,7 @@ window.INDUSTRY_DATA = {
      "title": "CATL, Changan sign deal in another million-vehicle battery swap partnership",
      "link": "https://cnevpost.com/2026/12/11/catl-changan-deal-million-vehicle-battery-swap/",
      "pubDate": "Fri, 11 Dec 2026 13:13:37 +0000",
-     "summary": "The two will focus on models including the Changan Nevo Q05 to develop battery-swap lineups and unify swap interface standards based on CATL's Choco swap system. For details, please visit CnEVPost (cnev.co).",
+     "summary": "The two will focus on models including the Changan Nevo Q05 to develop battery-swap lineups and unify swap interface standards based on CATL's Choco swap system. Read the full article on CnEVPost : CATL, Changan sign deal in another million-vehicle battery swap partnership",
      "source": "CnEVPost",
      "zh": "CATL, Changan sign deal in another million-vehicle battery swap partnership"
     },
@@ -749,7 +749,7 @@ window.INDUSTRY_DATA = {
      "title": "Nio Firefly unveils new 'glow rod' edition limited to only 3 units",
      "link": "https://cnevpost.com/2026/12/11/nio-firefly-unveils-glow-rod-edition/",
      "pubDate": "Fri, 11 Dec 2026 11:55:34 +0000",
-     "summary": "The model will go on sale in China on December 12, with a price of 181,800 yuan ($27,100) — a 51.8% premium over the base model. For details, please visit CnEVPost (cnev.co).",
+     "summary": "The model will go on sale in China on December 12, with a price of 181,800 yuan ($27,100) — a 51.8% premium over the base model. Read the full article on CnEVPost : Nio Firefly unveils new 'glow rod' edition limited to only 3 units",
      "source": "CnEVPost",
      "zh": "Nio Firefly unveils new 'glow rod' edition limited to only 3 units"
     },
@@ -773,7 +773,7 @@ window.INDUSTRY_DATA = {
      "title": "BYD to launch third-gen Qin Plus EV on December 16",
      "link": "https://cnevpost.com/2026/12/11/byd-to-launch-3rd-gen-qin-plus-ev-dec-16/",
      "pubDate": "Fri, 11 Dec 2026 08:31:32 +0000",
-     "summary": "The hybrid version of the third-generation Qin Plus already launched in China in October, with a starting price of about $11,910. For details, please visit CnEVPost (cnev.co).",
+     "summary": "The hybrid version of the third-generation Qin Plus already launched in China in October, with a starting price of about $11,910. Read the full article on CnEVPost : BYD to launch third-gen Qin Plus EV on December 16",
      "source": "CnEVPost",
      "zh": "BYD to launch third-gen Qin Plus EV on December 16"
     },
@@ -781,7 +781,7 @@ window.INDUSTRY_DATA = {
      "title": "Xpeng launches Mona L05 in Thailand as first overseas stop, set to enter Europe in January",
      "link": "https://cnevpost.com/2026/12/11/xpeng-launches-mona-l05-thailand-to-enter-europe-jan/",
      "pubDate": "Fri, 11 Dec 2026 06:36:26 +0000",
-     "summary": "Mona L05 orders reached 554 units in its first week on sale in Thailand, setting a first-week sales record for Xpeng in the local market. For details, please visit CnEVPost (cnev.co).",
+     "summary": "Mona L05 orders reached 554 units in its first week on sale in Thailand, setting a first-week sales record for Xpeng in the local market. Read the full article on CnEVPost : Xpeng launches Mona L05 in Thailand as first overseas stop, set to enter Europe in January",
      "source": "CnEVPost",
      "zh": "Xpeng launches Mona L05 in Thailand as first overseas stop, set to enter Europe in January"
     },
@@ -789,7 +789,7 @@ window.INDUSTRY_DATA = {
      "title": "Geely and Renault expand cooperation with new distribution deals in Brazil, South Korea, and Argentina",
      "link": "https://cnevpost.com/2026/12/11/geely-renault-expand-cooperation-brazil-korea-argentina/",
      "pubDate": "Fri, 11 Dec 2026 04:02:27 +0000",
-     "summary": "Renault Geely do Brasil will add the Zeekr and Lynk & Co brands to its distribution lineup, while Renault Korea and Renault Argentina will distribute Geely brand vehicles. For details, please visit CnEVPost (cnev.co).",
+     "summary": "Renault Geely do Brasil will add the Zeekr and Lynk & Co brands to its distribution lineup, while Renault Korea and Renault Argentina will distribute Geely brand vehicles. Read the full article on CnEVPost : Geely and Renault expand cooperation with new distribution deals in Brazil, South Korea, and",
      "source": "CnEVPost",
      "zh": "Geely and Renault expand cooperation with new distribution deals in Brazil, South Korea, and Argentina"
     },
@@ -1762,6 +1762,38 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "2元面包工厂火成“景点”？一批烘焙工厂开始卖新鲜",
+     "link": "https://www.huxiu.com/article/4913015.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 19:39:16 +0800",
+     "summary": "本文来自微信公众号： 红餐网 ，作者：红餐编辑部，编辑：倩君 低价是吸引力，现烤和短保才是面包工厂想讲的新故事。 近期，河南漯河一家面包工厂成了一个意想不到的“新景点”。 临颍物流园区里，豫A、豫B、皖S、鄂A等各地车牌挤在一起，车后备箱全敞着。有人坐在露营椅上啃可颂，有人举着手机拍视频，排队队伍在厂房外蜿蜒。排上一小时，就为买一个三块多的黄油可颂。 被围住的这家工厂叫漯河元粒食品，主做贝果、恰巴塔、碱水、三明治，它原本并不直接面向消费者售卖，而是以线上电商和代工为主。 转折出现在11月，元粒食品因为网友分享的“好吃、便宜”种草视频受到关注。随后，工厂通过线上直播进一步扩大声量，吸引了不少消费",
+     "source": "虎嗅",
+     "zh": "2元面包工厂火成“景点”？一批烘焙工厂开始卖新鲜"
+    },
+    {
+     "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
+     "link": "https://www.ithome.com/1/041/029.htm",
+     "pubDate": "Sat, 12 Dec 2026 11:36:05 GMT",
+     "summary": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野，缺点是不好贴膜。 IT之家注意到，此前爆料显示京东方 / 华星 / 天马 / 维信诺等面板厂商都在积极送测阔直板，不仅是华为，安卓阵营的阔直板也会在明年迎来集中爆发。 爆料显示，安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀紧随其后，剩下几家进度较缓慢，目前立项阶段有影像阔直板手机、中端阔直板手机、性能阔直板手机等。2027 年国产 TOP5 厂商都会上阔直板新机，目前全都立项完成并加速测试中，各种定义都有。 据IT之家此前报道， 华为 Pura X View",
+     "source": "IT之家",
+     "zh": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野"
+    },
+    {
+     "title": "《堕落之主 2》2027 年 4 月 29 日发售，登陆 PC、PS5、Xbox 和任天堂 Switch 2",
+     "link": "https://www.ithome.com/1/041/028.htm",
+     "pubDate": "Sat, 12 Dec 2026 11:32:02 GMT",
+     "summary": "IT之家 12 月 12 日消息，由 CI Games 开发的黑暗奇幻动作角色扮演游戏《堕落之主 2》（Lords of the Fallen II）在 2026 年 TGA 颁奖典礼上正式公布了其发售日期，确认游戏将于 2027 年 4 月 29 日 登陆 PC、PS5、Xbox Series X|S 和 Nintendo Switch 2 平台。 该作原计划于 2026 年推出，后调整至 2027 年。新预告片展示了游戏战斗系统的进一步扩展，包括威力更强的终结技、新增的完美闪避机制，以及名为 Umbral Grapple 的全新技能。玩家可以利用该技能迅速拉近与敌人的距离，在敌人发动攻击时",
+     "source": "IT之家",
+     "zh": "《堕落之主 2》2027 年 4 月 29 日发售，登陆 PC、PS5、Xbox 和任天堂 Switch 2"
+    },
+    {
+     "title": "The Arctic Gets a Failing Report Card for 2026",
+     "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+     "pubDate": "Sat, 12 Dec 2026 11:30:00 +0000",
+     "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
+     "source": "WIRED",
+     "zh": "The Arctic Gets a Failing Report Card for 2026"
+    },
+    {
      "title": "英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动",
      "link": "https://www.ithome.com/1/041/027.htm",
      "pubDate": "Sat, 12 Dec 2026 11:22:56 GMT",
@@ -1834,14 +1866,6 @@ window.INDUSTRY_DATA = {
      "zh": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing"
     },
     {
-     "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
-     "link": "https://www.ithome.com/1/041/022.htm",
-     "pubDate": "Sat, 12 Dec 2026 10:56:31 GMT",
-     "summary": "IT之家 12 月 12 日消息，据 Windows Latest 报道，曾在微软工作 15 年、并担任过 CEO 萨提亚 · 纳德拉（Satya Nadella）顾问的马特 · 维洛索（Mat Velloso）近日公开指责微软， 称其正借“AI 安全计划”之名打压开放权重模型 。维洛索直言，微软之所以欢迎这类模型，前提仅仅是它们“永远强不到能与闭源模型竞争”。 IT之家注意到，这场风波的导火索，源于微软近期力推的 AI 安全议程及美国国会正在审议的一项相关法案。该法案要求像 Hugging Face 和微软旗下的 GitHub 等平台，必须对下载特定“开放权重”模型的人员进行登记注册； 而微",
-     "source": "IT之家",
-     "zh": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型"
-    },
-    {
      "title": "年末发旗舰手机，小米让人记住的却是眼镜和手表",
      "link": "https://www.huxiu.com/article/4912798.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 18:43:59 +0800",
@@ -1856,22 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "出品 | 虎嗅科技组 作者 | 梁卡尔 编辑 | 苗正卿 头图 | 视觉中国 &ldquo;重置已落地。&rdquo; 今天（ 12月11日 ）是OpenAI的11岁生日。GPT-6.3 Astra的用量是原来的3倍。两个值得庆祝的理由，&ldquo;赛博义父Tibo&rdquo;在社交媒体上大方宣布，这一消息。几小时后，他又宣布，额度完成重置。 &ldquo;好好享受吧&rdquo;，他说。作为OpenAI编程工具Codex的核心负责人，&ldquo;Tibo&rdquo;本名蒂博&middot;索蒂奥（ Thibault Sottiaux ）。北京时间12月12日凌晨3点11分（ 太平洋时",
      "source": "虎嗅",
      "zh": "GPT-6.3 Astra实测：更快、更能做，但也有做不完的事"
-    },
-    {
-     "title": "起底“大Bench 理论”生意经",
-     "link": "https://www.huxiu.com/article/4913011.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 18:42:16 +0800",
-     "summary": "本文来自微信公众号： Z Finance ，作者：Aaron Shen，原文标题：《深度丨起底「大 Bench 理论」生意经》 2026年12月初的一天，北京一家星巴克角落里，一位刚从国内头部大模型团队离开的评测研究员把手机屏幕亮了出来。他随身背着的包里还塞着一盆打算送给朋友乔迁新办公室的竹子，但让他更挂心的，是手机里存着的这张截图。 那是一款国产主力大模型在解答DeepSWE编程考题时留下的内部思考链（Chain-of-Thought）。面对一道因为底层环境缺失、在物理意义上根本“不可解”的代码修复任务，这个千亿参数的模型没有像正常人类工程师那样报错或排查依赖，而是在思考链里冷静地盘算：“等",
-     "source": "虎嗅",
-     "zh": "起底“大Bench 理论”生意经"
-    },
-    {
-     "title": "微星 27 英寸 2K 白色显示器 MAG 274QRDW27 发售：275/360/500Hz 三模切换，售 1199 元",
-     "link": "https://www.ithome.com/1/041/021.htm",
-     "pubDate": "Sat, 12 Dec 2026 10:38:16 GMT",
-     "summary": "IT之家 12 月 12 日消息，微星 MAG 274QRDW27 显示器已于本月初开售，定价为 1199 元。 京东 微星（MSI）27 英寸 2K 游戏电竞显示器 MAG 274QRDW27 0.5ms 快速液晶 IPS 护眼技术 电竞小金刚 笔记本外接电脑显示屏幕 三模白刃 2K275Hz 1199 元 直达链接 该显示器采用 27 英寸 Rapid IPS 快速液晶面板，具备 2560 × 1440 分辨率，像素密度达 109 PPI；支持 Adaptive-Sync 自适应同步技术，可兼容 G-Sync 与 FreeSync。作为一款三模显示器，它支持 2K 275Hz（OC）、FH",
-     "source": "IT之家",
-     "zh": "微星 27 英寸 2K 白色显示器 MAG 274QRDW27 发售：275/360/500Hz 三模切换，售 1199 元"
     },
     {
      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
@@ -1893,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
      "pubDate": "Sat, 12 Dec 2026 10:20:18 +0000",
-     "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 10 # Comments: 1",
+     "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 13 # Comments: 2",
      "source": "Hacker News",
      "zh": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage"
     },
@@ -1992,14 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "Bryan Chou / Taiwan News : Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices &nbsp; &mdash;&nbsp; Qualcomm to acquire all shares of Taiwan-based startup, whose eye-tracking technology is designed ",
      "source": "Techmeme",
      "zh": "Taiwan approves Qualcomm&apos;s ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News)"
-    },
-    {
-     "title": "TikTok Shop 英国本土店放量后，VAT 和广告投放成本怎么一起算才不亏？",
-     "link": "https://www.baijing.cn/question/639382",
-     "pubDate": "Sat, 12 Dec 2026 06:53:54 +0000",
-     "summary": "我们做英国本土店，团队 6 个人，主推家居收纳，月广告预算约 1.2 万英镑，TikTok Ads 的 CPA 从 8 英镑涨到 14 英镑，起量后单量翻倍但利润反而变薄。已经试过把预算往 Spark Ads 和达人短视频倾斜，也核算过 VAT 注册后的进项抵扣，但卡在广告费、平台佣金和进口 VAT 三者叠加后，到底该按含税还是不含税口径算单件毛利。现在放量就亏、不放量又压不住 CPA，想直接问：英国本土店在投放成本上升阶段，判断一个 SKU 是否继续放量的税务与成本核算标准是什么？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop 英国本土店放量后，VAT 和广告投放成本怎么一起算才不亏？"
     }
    ]
   },
@@ -2258,6 +2258,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马",
+     "link": "https://wallstreetcn.com/articles/3787959",
+     "pubDate": "Sat, 12 Dec 2026 19:38:07 +0800",
+     "summary": "当全球最受关注的AI公司CEO，面对重大决策时选择向一匹马征求意见，事情就变得有趣起来了。 如果你是一家全球顶级AI公司的CEO，手里掌握着当今最先进的大模型之一，身边聚集着世界上最聪明的一批工程师和科学家，那么遇到重大决策时，你会找谁商量？ Claude？公司的顶级研究员？董事会？还是华尔街的投资人？ Anthropic CEO Dario Amodei给出的答案，可能会让所有人意外：一匹马。 这匹马名叫Calypso，住在他位于意大利的度假住所。Amodei说，每当自己面临棘手的重大决定时，就会把问题讲给Calypso听，问问它怎么看，再观察它脸上的表情。 听起来有点像《动物庄园》里的情节",
+     "source": "华尔街见闻",
+     "zh": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马"
+    },
+    {
+     "title": "网络攻击致欧洲两家廉航超50万乘客信息泄露",
+     "link": "https://finance.eastmoney.com/news/1351,202612123954235839.html",
+     "pubDate": "Sat, 12 Dec 2026 19:35:35 +0800",
+     "summary": "欧洲两家廉价航空公司11日说，因一家第三方支付处理商遭网络攻击，这两家航司共计超过57.5万名乘客的个人信息泄露。另一家欧洲廉航同日也报告了网络攻击事件。 据路透社报道，欧洲最大廉价航空运营商爱尔兰瑞安航空表示，总部设在英国伦敦的支付处理商阿佩克斯公司遭网络攻击，导致该航司约50万名乘客个人数据泄露，包括姓名、联系方式和预订编号，但未涉及支付信息。 英国捷特二航空公司表示同样受到该网络攻击事件影响，涉及约7.5万名乘客的个人信息，包括20余人的支付信息。 匈牙利威兹航空公司说，该航司10日发现，多名乘客的账户遭未经授权访问，其 电子 邮箱地址泄露，但密码和 银行 卡信息未失窃。该航司未披露受影",
+     "source": "东方财富股票",
+     "zh": "网络攻击致欧洲两家廉航超50万乘客信息泄露"
+    },
+    {
+     "title": "地方先进制造业大会密集召开 各地绘就产业升级路线图",
+     "link": "https://finance.eastmoney.com/news/11219,202612123954235537.html",
+     "pubDate": "Sat, 12 Dec 2026 19:27:27 +0800",
+     "summary": "中经记者孙丽朝北京报道 今年9月16日至17日，全国先进制造业大会在北京召开，这是我国首次以先进制造业为主题召开的全国性会议。此后不到三个月，广东、天津、上海、安徽、河南、山西、山东七省份先后召开省级先进制造业大会。各地高规格集中传达全国会议精神，发布配套实施意见，明确产业集群、技术攻关、企业梯度培育任务。 将国家方向变成地方清单 在全国先进制造业大会召开之后不到一个月，10月9日，广东在全国率先召开省级先进制造业大会；随后天津、上海、安徽接续部署；进入12月，山东、河南、山西陆续召开会议，形成一波集中落地的高峰。一个共同特征是，这些会议普遍由省级主要领导出席，各市和省直有关部门负责人及企业代",
+     "source": "东方财富股票",
+     "zh": "地方先进制造业大会密集召开 各地绘就产业升级路线图"
+    },
+    {
+     "title": "五部门划定乳业升级路线图 目标到2030年培育2—3家千亿乳企",
+     "link": "https://finance.eastmoney.com/news/11219,202612123954235666.html",
+     "pubDate": "Sat, 12 Dec 2026 19:27:24 +0800",
+     "summary": "中经记者孙丽朝北京报道 一杯牛奶，一头连着广大农牧民的生计，一头牵着城乡居民的餐桌。作为事关全民营养健康、保障百姓福祉的基础民生产业，我国 乳业 发展迎来一份顶层设计的“升级路线图”。 近日，工业和信息化部、国家发展改革委等五部门联合发布的《乳制品产业提质升级指导意见》（以下简称《指导意见》）以推动高质量发展为主题，以供需高效适配为主线，以优化产业布局、强化创新驱动、推动绿色转型、深化品牌赋能、增进全链协同、筑牢安全底线为重点，聚焦建设现代化 乳业 体系作出了系统部署。 2030年核心竞争力进入世界先进行列 《指导意见》提出，到2030年， 乳业 全面提质升级，核心竞争力进入世界先进行列，产业",
+     "source": "东方财富股票",
+     "zh": "五部门划定乳业升级路线图 目标到2030年培育2—3家千亿乳企"
+    },
+    {
+     "title": "证监会开出1.1亿元巨额罚单",
+     "link": "https://finance.eastmoney.com/news/11134,202612123954235724.html",
+     "pubDate": "Sat, 12 Dec 2026 19:25:26 +0800",
+     "summary": "据中国证监会官网12月11日消息，近日，中国证监会对杭州晶 华微电子 股份有限公司（简称 晶华微 ）财务造假案件作出行政处罚事先告知。 经查， 晶华微 2022年相关披露文件虚增收入和利润，涉嫌欺诈发行、定期报告信息披露违法违规等。中国证监会拟对上市公司 罚款1.1亿元 ，对5名责任人员合计罚款4200万元并采取3-10年证券市场禁入措施。 晶华微 涉嫌触及 重大违法强制退市 情形，上交所将依法启动退市程序。 中国证监会已 冻结 晶华微 募集资金相关账户 。对可能涉及的犯罪线索，中国证监会将坚持应移尽移原则，严格按照《刑法》《最高人民检察院公安部关于公安机关管辖的刑事案件立案追诉标准的规定（二",
+     "source": "东方财富股票",
+     "zh": "证监会开出1.1亿元巨额罚单"
+    },
+    {
      "title": "今年AI领域的两大“核心变化”：Agent“真正跑通”与资本开支“爆表”",
      "link": "https://wallstreetcn.com/articles/3787961",
      "pubDate": "Sat, 12 Dec 2026 19:24:23 +0800",
@@ -2282,36 +2322,12 @@ window.INDUSTRY_DATA = {
      "zh": "存储超级周期分化：DRAM涨势趋缓 NAND价格承压"
     },
     {
-     "title": "塞尔维亚军工厂爆炸事故已致超1000人受伤",
-     "link": "https://finance.eastmoney.com/news/1351,202612123954235079.html",
-     "pubDate": "Sat, 12 Dec 2026 19:11:16 +0800",
-     "summary": "当地时间12月12日，塞尔维亚卫生部通报，贝尔格莱德各医疗机构已接诊巴里奇 军工 厂爆炸事故伤者超过1000人，其中122人留院接受治疗和观察，包括41名儿童，1名儿童正在接受重症监护治疗。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "塞尔维亚军工厂爆炸事故已致超1000人受伤"
-    },
-    {
-     "title": "王老吉发布自然禾方系列天然植物养生水",
-     "link": "https://finance.eastmoney.com/news/11219,202612123954234874.html",
-     "pubDate": "Sat, 12 Dec 2026 19:09:01 +0800",
-     "summary": "12月11日，2026广药集团科技创新大会在北京举行，会上王老吉饮料集团正式发布王老吉自然禾方系列天然植物养生水，并与澳门科技大学、 京东 超市 、中国农业大学分别签署合作协议。据悉，在销售布局上，自然禾方系列将覆盖 京东 、天猫、 拼多多 等主流电商平台，借助多元线上渠道触达不同消费群体，推动天然植物养生水进一步融入日常生活。 （文章来源：北京商报）",
-     "source": "东方财富股票",
-     "zh": "王老吉发布自然禾方系列天然植物养生水"
-    },
-    {
-     "title": "股价涨近八成，净利降98%，长虹美菱的上涨靠什么支撑？",
-     "link": "https://finance.eastmoney.com/news/11215,202612123954234910.html",
-     "pubDate": "Sat, 12 Dec 2026 19:08:03 +0800",
-     "summary": "12月11日， 长虹美菱 （000521）报收于7元/股，单日上涨10.06%，成交17.58亿元，换手率达30.07%，12月以来累计上涨42.86%，近30个交易日 累计涨幅达79.49% ，公司本月已三次登上龙虎榜。需要提及的是，机构资金在龙虎榜上呈现快速进出的特征：12月4日至12月7日期间机构席位净买入3073.44万元，12月9日转为净卖出2678.87万元，机构资金进出节奏较快。 主力资金单日净流入9746万元 Wind数据显示，12月11日， 长虹美菱 主力资金净流入9745.99万元，净流入额创2022年9月29日以来新高，占当日成交金额的5.54%。但近5个交易日主力资金累",
-     "source": "东方财富股票",
-     "zh": "股价涨近八成，净利降98%，长虹美菱的上涨靠什么支撑？"
-    },
-    {
-     "title": "688115、301312，同日宣布加码“追光”",
-     "link": "https://finance.eastmoney.com/news/1354,202612123954234490.html",
-     "pubDate": "Sat, 12 Dec 2026 19:05:56 +0800",
-     "summary": "两家A股上市公司同日宣布加码“追光”。 12月11日， 思林杰 (688115.SH)公告称，公司拟以现金方式收购深圳市威湃创新科技有限公司（下称“深圳威湃”）90%股权，交易总金额为 2.16亿元 。 公告显示，深圳威湃是光 通信 测试 仪器仪表 与方案提供商，专注于光 通信 领域测试解决方案、测试仪器及测试服务，覆盖100G至1.6T光模块测试、有源/无源测试系统、OTN/OLT/ONU系统测试、OCS测试，以及VCSEL、硅光、薄膜铌酸 锂 等新型光芯片测试能力，是国内少数同时覆盖光模块测试、光芯片测试及系统解决方案的企业之一。 思林杰 表示，本次交易完成后，公司将在现有测试测量业务基础",
-     "source": "东方财富股票",
-     "zh": "688115、301312，同日宣布加码“追光”"
+     "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+     "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+     "pubDate": "Sat, 12 Dec 2026 11:00:08 GMT",
+     "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
+     "source": "Financial Times",
+     "zh": "US consumers stockpile goods and cancel flights in response to tech mayhem"
     },
     {
      "title": "运价跳涨超七成 欧线集运本轮行情能走多远？",
@@ -2418,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "Britain’s fatal laughter"
     },
     {
-     "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
-     "link": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
-     "pubDate": "Sat, 12 Dec 2026 05:00:27 GMT",
-     "summary": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, accuses AI companies of putting profits over safety",
-     "source": "Financial Times",
-     "zh": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’"
-    },
-    {
      "title": "The booming business of being alone",
      "link": "https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1",
      "pubDate": "Sat, 12 Dec 2026 05:00:09 GMT",
@@ -2488,14 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine"
-    },
-    {
-     "title": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack",
-     "link": "https://seekingalpha.com/news/4681898-pan-american-energy-defines-nearly-12m-tonnes-of-lithium-resources-at-big-mack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 17:43:14 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack"
     }
    ]
   },

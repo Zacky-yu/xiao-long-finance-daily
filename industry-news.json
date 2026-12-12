@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/13 00:49:52",
+ "generated_at": "2026/12/13 01:09:56",
  "recent_days": 7,
  "industries": [
   {
@@ -15,6 +15,22 @@
      "summary": "I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying.",
      "source": "KDnuggets",
      "zh": "增强 Claude 代码性能的 10 项技能、插件和 MCP 服务器"
+    },
+    {
+     "title": "Qwen-SVG离大谱，连声音都能Coding了",
+     "link": "https://www.qbitai.com/2026/12/516721.html",
+     "pubDate": "Sat, 12 Dec 2026 06:51:10 +0000",
+     "summary": "纯代码Coding出有声视频",
+     "source": "量子位",
+     "zh": "Qwen-SVG离大谱，连声音都能Coding了"
+    },
+    {
+     "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+     "link": "https://www.qbitai.com/2026/12/516713.html",
+     "pubDate": "Sat, 12 Dec 2026 04:21:43 +0000",
+     "summary": "机器人必须及时应对变化",
+     "source": "量子位",
+     "zh": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027"
     },
     {
      "title": "不建图谱、不用向量库，9B开源模型写代码读懂一周长视频",
@@ -39,6 +55,22 @@
      "summary": "代码动作统一表征，让纯仿真训练的 27B 模型零样本、实时操控双臂真机。",
      "source": "机器之心",
      "zh": "速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式"
+    },
+    {
+     "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+     "link": "https://www.qbitai.com/2026/12/516705.html",
+     "pubDate": "Sat, 12 Dec 2026 02:52:20 +0000",
+     "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+     "source": "量子位",
+     "zh": "听懂，正在成为端侧智能的“第一瓶颈”"
+    },
+    {
+     "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+     "link": "https://www.qbitai.com/2026/12/516677.html",
+     "pubDate": "Sat, 12 Dec 2026 02:40:24 +0000",
+     "summary": "把自家生态整闭环了…",
+     "source": "量子位",
+     "zh": "京东这个Personal Agent，已经进化到替我尽孝了"
     },
     {
      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
@@ -201,14 +233,6 @@
      "zh": "Zyphra 发布 ZAYA1.5-8B-Diffusion：具有 1.3B 活动参数和高达 2.1 倍解码速度的自推测 MoE Diffusion LLM"
     },
     {
-     "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-     "link": "https://www.qbitai.com/2026/12/516558.html",
-     "pubDate": "Fri, 11 Dec 2026 10:59:39 +0000",
-     "summary": "“部分前沿研究能力超出预期”",
-     "source": "量子位",
-     "zh": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放"
-    },
-    {
      "title": "深耕生态 中兴通讯全智算场景适配RISC-V",
      "link": "https://zhidx.com/p/619665.html",
      "pubDate": "Fri, 11 Dec 2026 18:49:28 +0800",
@@ -223,30 +247,6 @@
      "summary": "智东西 作者 | 杨京丽 编辑 | 李水青 随着智能体加速普及，围绕智能体扩展专业能力的Skill（技能包）生态正在迅速扩大。据Vercel旗下的公开技能目录skills.sh统计，目前该平台收录的公开Skill已 超过171万个 ，头部skill安装量 高达470万次 。 ▲公开技能目录skills.sh收录的Skill（图源：skills.sh） Skill数量不断增加，使用痛点也随之暴露。为了防止AI犯错，开发者习惯往SKILL.md里不断打补丁、加规矩，结果 文档越写越长，执行效果反而变差了 。几千字的文档里混杂着各种规则，每轮对话都要消耗大量Token，还容易让Agent抓不住重点、",
      "source": "智东西",
      "zh": "全球首个！电信开源Skill优化独家秘方，复杂任务慌啥子嘛"
-    },
-    {
-     "title": "前字节工程师创业，做出“唇语”打字机，2300元一套",
-     "link": "https://zhidx.com/p/619626.html",
-     "pubDate": "Fri, 11 Dec 2026 17:50:17 +0800",
-     "summary": "智东西 编译 | 孙小雯 编辑 | 云鹏 纳尼，语音输入已经进化到无声级别了？ 智东西12月11日消息，今天，美国无声输入初创公司Beyond Human Labs发布了其首款产品、夹在眼镜腿上的智能配件Telepath，并开放预定， 预售价350美元（约合人民币2335元） 。它通过无线电波采集信号，用户不用出声，动动嘴皮就能打字，在办公室、图书馆也能实现无声交流。 Telepath的用法类似语音听写的麦克风。只不过麦克风需要采集声音，Telepath可以直接采集口型，再通过机器学习模型将信号转成文字。目前，这款产品可连接电脑输入，该公司创始人阿尤什·库马尔（Ayush Kumar）透露，未",
-     "source": "智东西",
-     "zh": "前字节工程师创业，做出“唇语”打字机，2300元一套"
-    },
-    {
-     "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-     "link": "https://www.qbitai.com/2026/12/516554.html",
-     "pubDate": "Fri, 11 Dec 2026 08:36:54 +0000",
-     "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-     "source": "量子位",
-     "zh": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点"
-    },
-    {
-     "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-     "link": "https://www.qbitai.com/2026/12/516549.html",
-     "pubDate": "Fri, 11 Dec 2026 08:31:46 +0000",
-     "summary": "攻坚整机推理、端云协同与内生安全三道关",
-     "source": "量子位",
-     "zh": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地"
     }
    ]
   },
@@ -1753,6 +1753,14 @@
    "total": 18,
    "items": [
     {
+     "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
+     "link": "https://www.techmeme.com/261212/p15#a261212p15",
+     "pubDate": "Sat, 12 Dec 2026 12:05:01 -0500",
+     "summary": "Eli Tan / New York Times : Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work &nbsp; &mdash;&nbsp; As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, ",
+     "source": "Techmeme",
+     "zh": "一些美国农民将人工智能工具和机器人视为摆脱债务引发的危机的出路；农业软件公司 Bushel 表示，只有 14% 的农民在工作中使用人工智能（Eli Tan/纽约时报）"
+    },
+    {
      "title": "汽车市场加速整合，能终结价格战吗？",
      "link": "https://www.huxiu.com/article/4913053.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 00:38:22 +0800",
@@ -1836,7 +1844,7 @@
      "title": "Where We Live, and Where We Don't",
      "link": "https://wherewelive.bogachev.fr/",
      "pubDate": "Sat, 12 Dec 2026 15:10:30 +0000",
-     "summary": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 36 # Comments: 10",
+     "summary": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 45 # Comments: 14",
      "source": "Hacker News",
      "zh": "我们居住的地方和不居住的地方"
     },
@@ -1892,7 +1900,7 @@
      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
      "link": "https://github.com/dadanobel/ptolemy",
      "pubDate": "Sat, 12 Dec 2026 14:46:13 +0000",
-     "summary": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 23 # Comments: 7",
+     "summary": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 33 # Comments: 10",
      "source": "Hacker News",
      "zh": "Ptolemy – 适用于 Apple Silicon 的 3D 加速 Mac OS 9 和 X 模拟器"
     },
@@ -1908,7 +1916,7 @@
      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
      "link": "https://github.com/Azzurriii/egron",
      "pubDate": "Sat, 12 Dec 2026 14:06:24 +0000",
-     "summary": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 28 # Comments: 10",
+     "summary": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 29 # Comments: 10",
      "source": "Hacker News",
      "zh": "Show HN：Egron，一款秉承 Little Snitch 精神的开源 macOS 防火墙"
     },
@@ -1927,14 +1935,6 @@
      "summary": "Nature : Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more &nbsp; &mdash;&nbsp; - Nisha Gaind&nbsp; &mdash;&nbsp; Search author on:&nbsp; &mdash;&nbsp; PubMed Google Scholar&nbsp; &mdash; Davide Cast",
      "source": "Techmeme",
      "zh": "与 Anthropic 首席科学家 Jared Kaplan 就公司对生物医学研究的关注、选择要研究的科学问题等进行问答（《自然》）"
-    },
-    {
-     "title": "Which UK city leaves you with the most money after rent?",
-     "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
-     "pubDate": "Sat, 12 Dec 2026 12:44:34 +0000",
-     "summary": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 Comments URL: https://news.ycombinator.com/item?id=50865159 Points: 53 # Comments: 51",
-     "source": "Hacker News",
-     "zh": "哪个英国城市给你留下的租金后最多的钱？"
     },
     {
      "title": "For sale: Custom space program, ready to launch",
@@ -1964,7 +1964,7 @@
      "title": "Majority of proposed data centres in Texas do not have customers",
      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
      "pubDate": "Sat, 12 Dec 2026 11:27:47 +0000",
-     "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 85 # Comments: 44",
+     "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 90 # Comments: 45",
      "source": "Hacker News",
      "zh": "德克萨斯州拟建的大多数数据中心都没有客户"
     },
@@ -1985,12 +1985,12 @@
      "zh": "宇航员，其他人写给亚瑟·C·克拉克的信需要你帮助数字化"
     },
     {
-     "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-     "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
-     "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-     "source": "WIRED",
-     "zh": "Cosy Earth 拥抱毛毯促销：节省 25%"
+     "title": "Show HN: Building a Peer to Peer \"Internet\"",
+     "link": "https://github.com/plainprince/pwb",
+     "pubDate": "Sat, 12 Dec 2026 10:35:10 +0000",
+     "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 116 # Comments: 66",
+     "source": "Hacker News",
+     "zh": "Show HN：构建点对点“互联网”"
     }
    ]
   },
@@ -2000,6 +2000,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Apple Pay gets another way to buy now and pay later",
+     "link": "https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/",
+     "pubDate": "Sat, 12 Dec 2026 17:03:02 +0000",
+     "summary": "Apple Pay is gaining another buy now, pay later option for iPhone and iPad users in the US. more…",
+     "source": "9to5Mac",
+     "zh": "Apple Pay 提供了另一种先购买后付款的方式"
+    },
+    {
+     "title": "Motorola's next earbuds have built-in cameras, here's what they look like",
+     "link": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
+     "pubDate": "Sat, 12 Dec 2026 18:02:02 +0100",
+     "summary": "Motorola introduced the Moto Buds Loop, its first open-ear earbuds, back in April 2025. Now, an image of what looks like their successor has surfaced, and this pair reportedly comes with a camera built into each earbud. Motorola hasn't named the new earbuds yet, but they could end up being called th",
+     "source": "GSMArena",
+     "zh": "摩托罗拉的下一代耳机有内置摄像头，这是它们的样子"
+    },
     {
      "title": "What's the difference between casting and screen mirroring on your TV?",
      "link": "https://www.engadget.com/2337957/casting-vs-screen-mirroring-to-tv-differences/",
@@ -2201,28 +2217,12 @@
      "zh": "vivo S70旗舰版的主要规格在发布前已确定"
     },
     {
-     "title": "Google Fitbit Air gets 12 new sports modes and improved tracking",
-     "link": "https://www.gsmarena.com/google_fitbit_air_gets_12_new_sports_modes_and_improved_tracking-news-75875.php",
-     "pubDate": "Sat, 12 Dec 2026 02:01:02 +0100",
-     "summary": "Google's screenless fitness tracker, the Fitbit Air, is getting several new sports modes and improved activity tracking with its latest software update. The update adds 12 new sports modes, including badminton, basketball, baseball, boxing, cricket, mountain biking, padel, pickleball, and soccer, am",
-     "source": "GSMArena",
-     "zh": "Google Fitbit Air 新增 12 种运动模式并改进追踪功能"
-    },
-    {
      "title": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video",
      "link": "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
      "pubDate": "Fri, 11 Dec 2026 23:15:20 +0000",
      "summary": "OpenAI calls new GPT-6.3 Astra its fastest frontier model yet.",
      "source": "Android Authority",
      "zh": "OpenAI 推出 GPT-6.3 Astra，提供理解声音和视频的新方法"
-    },
-    {
-     "title": "Apple Pay gets you 35% off Domino’s pizza and more this weekend",
-     "link": "https://9to5mac.com/2026/12/11/apple-pay-dominos-pizza-35-percent-off/",
-     "pubDate": "Fri, 11 Dec 2026 22:44:09 +0000",
-     "summary": "Looking to save some money on a meal this weekend? Domino’s is offering 35% off your menu-priced order when you check out with Apple Pay. Details below. more…",
-     "source": "9to5Mac",
-     "zh": "本周末，Apple Pay 可让您享受 Domino’s 披萨​​ 35% 的折扣及更多优惠"
     },
     {
      "title": "Pixel 11 Pro 512GB is still $350 off at its Black Friday price",
@@ -2249,12 +2249,60 @@
    "total": 13,
    "items": [
     {
+     "title": "Microsoft 365 outage hits desktop clients, company says",
+     "link": "https://seekingalpha.com/news/4681911-microsoft-365-outage-hits-desktop-clients?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 12:01:42 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "公司称 Microsoft 365 中断影响桌面客户端"
+    },
+    {
+     "title": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation",
+     "link": "https://seekingalpha.com/news/4681877-real-estate-stocks-decline-on-fed-rate-hike-2027-could-see-slowing-housing-inflation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 12:00:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "美联储加息导致房地产股下跌； 2027 年住房通胀可能放缓"
+    },
+    {
+     "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+     "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 17:00:00 GMT",
+     "summary": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
+     "source": "MarketWatch",
+     "zh": "随着市场下跌，税收损失值得吗？现在正是这种税收策略发挥作用的时候。"
+    },
+    {
+     "title": "重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应",
+     "link": "https://finance.eastmoney.com/news/11790,202612133954258714.html",
+     "pubDate": "Sun, 13 Dec 2026 00:45:21 +0800",
+     "summary": "12月12日，重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应。重庆市气象台预计，12月14日至16日，受北方冷空气和西南暖湿气流共同影响，重庆有新一轮降温降雨（雪）天气，中东部海拔800米以上山区有雨夹雪或小到中雪，局地大到暴雪，最强降雪时段为14日夜间至15日夜间；海拔800米以上地区最低气温将降至-2℃以下，部分路段将有道路结冰；南川、涪陵、丰都、开州、奉节、城口、巫溪、巫山、武隆、彭水、石柱、黔江、酉阳、秀山14个区县低温雨雪冰冻灾害风险高。中东部海拔800米以上局地有大到暴雪。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应"
+    },
+    {
      "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
      "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 16:35:00 GMT",
      "summary": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
      "source": "MarketWatch",
      "zh": "罗斯的这一“巨型后门”策略让高收入者在 2027 年将 75,000 美元存入 401(k) 计划中"
+    },
+    {
+     "title": "新疆阿克苏地区沙雅县发生3.4级地震",
+     "link": "https://finance.eastmoney.com/news/11790,202612133954258640.html",
+     "pubDate": "Sun, 13 Dec 2026 00:33:18 +0800",
+     "summary": "中国地震台网正式测定：12月13日00时14分在新疆阿克苏地区沙雅县（北纬41.03度，东经82.91度）发生3.4级地震，震源深度20千米。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "新疆阿克苏地区沙雅县发生3.4级地震"
+    },
+    {
+     "title": "11 dead and over 1,000 injured in Serbian arms factory explosions",
+     "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+     "pubDate": "Sat, 12 Dec 2026 16:32:56 GMT",
+     "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
+     "source": "Financial Times",
+     "zh": "塞尔维亚军工厂爆炸造成11人死亡、1000多人受伤"
     },
     {
      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
@@ -2321,22 +2369,6 @@
      "zh": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天"
     },
     {
-     "title": "入世25年，读懂开放的价值",
-     "link": "https://finance.eastmoney.com/news/1352,202612123954258087.html",
-     "pubDate": "Sat, 12 Dec 2026 23:53:58 +0800",
-     "summary": "25年前 ，加入世贸组织前最后一场双边谈判，中方团队遍翻词典，才弄清墨西哥代表口中的“阿沃卡多”究竟是什么； 25年后 ，牛油果进入更多中国家庭。一颗小小的果实，一头连着中国消费者的味蕾，一头连着地球另一端农户的生计。它串起的不只是中国开放与全球民生的双向奔赴，更微缩了四分之一个世纪里全球经济版图的深刻变革。 2001年12月11日 ，历经15年谈判的中国正式成为世贸组织 第143个成员 。那时候，“狼来了”的说法不少，很多人捏了把汗，担心中国扛不住所谓“入世冲击”。25年后的今天，逆全球化思潮涌动，脱钩断链、阵营对抗的杂音不断，以世贸组织为核心、以规则为基础的多边贸易体制面临不少挑战，“开放",
-     "source": "东方财富股票",
-     "zh": "入世25年，读懂开放的价值"
-    },
-    {
-     "title": "天奇股份拟以近800万元转让子公司股权给员工持股平台，处置收益增值率约75%",
-     "link": "https://finance.eastmoney.com/news/11215,202612123954258225.html",
-     "pubDate": "Sat, 12 Dec 2026 23:52:12 +0800",
-     "summary": "12月11日， 天奇股份 （002009）发布公告，为聚焦公司主业发展，优化资源配置、提升公司整体经营质量，公司拟以约 792.19万元 的对价将天奇力帝（湖北） 环保 科技集团有限公司（以下简称“天奇力帝集团”）100% 股权转让 给湖北奇帝资源循环有限公司（以下简称“奇帝循环”）。 奇帝循环为天奇力帝集团及下属各子公司的核心管理人员、核心技术人员组建的员工持股平台，周勇为天奇力帝集团实际控制人，持有奇帝循环78%的股权，其余核心管理、技术人员合计持股 22%。 交易完成后，公司不再持有天奇力帝集团股权，天奇力帝集团不再纳入公司合并报表范围。本次交易尚需公司股东会审议，不涉及关联交易，也不构",
-     "source": "东方财富股票",
-     "zh": "天奇股份拟以近800万元转让子公司股权给员工持股平台，处置收益增值率约75%"
-    },
-    {
      "title": "中邮证券黄付生：消费有望回到前期高点 未来要扩大服务型消费",
      "link": "http://www.eeo.com.cn/2026/1212/1123726.shtml",
      "pubDate": "Sat, 12 Dec 2026 23:52:09 +0800",
@@ -2377,36 +2409,12 @@
      "zh": "本周值得注意的科技头条新闻：Nvidia、Broadcom 和 Adob​​e 成为焦点"
     },
     {
-     "title": "Notable analyst calls this week: Netflix, Target and Uber among top picks",
-     "link": "https://seekingalpha.com/news/4681668-notable-analyst-calls-this-week-netflix-target-and-uber-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 10:05:29 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "本周著名分析师电话会议：Netflix、Target 和 Uber 名列首选"
-    },
-    {
-     "title": "Large banks, Principal Financial, IREN, Brighthouse lead losers: week's financials wrap",
-     "link": "https://seekingalpha.com/news/4681826-large-banks-principal-financial-iren-brighthouse-lead-losers-weeks-financials-wrap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 10:00:38 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "大型银行、信安金融、IREN、Brighthouse 领跌：本周财务数据总结"
-    },
-    {
      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 14:45:00 GMT",
      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
      "source": "MarketWatch",
      "zh": "“我全职工作”：我每月收入 4,000 美元，负债 146,000 美元。 69岁了，如何才能摆脱困境？"
-    },
-    {
-     "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-     "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 14:30:00 GMT",
-     "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-     "source": "MarketWatch",
-     "zh": "“我厌倦了被骗”：购买 SUV 可以打破我的“费率锁定”，并使我 1,700 美元的汽车保险翻倍。我能做些什么？"
     },
     {
      "title": "Buffett&apos;s death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
@@ -2479,14 +2487,6 @@
      "summary": "OpenAI确认，其首款消费级硬件设备的公开亮相将推迟至2027年，而非此前规划的2026年。这一调整发生在公司筹备IPO的关键节点，外界对这款与前苹果设计师Jony Ive联合开发的神秘产品的关注也随之升温。 据《财富》杂志独家报道，OpenAI已向该媒体确认，公司不再计划在2026年内揭晓该设备。销售时间窗口仍维持在2027年，推迟的仅是产品发布与亮相环节。OpenAI拒绝就推迟原因进一步置评。 在上周五一场围绕GPT-6.3 Astra模型的媒体发布会上，CEO Sam Altman罕见回应了记者关于该设备的提问。他表示，\"真正意义上的全新形态产品十分罕见\"，并请求媒体不要报道可能出现的",
      "source": "华尔街见闻",
      "zh": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数"
-    },
-    {
-     "title": "11 dead and over 1,000 injured in Serbian arms factory explosions",
-     "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
-     "pubDate": "Sat, 12 Dec 2026 12:09:52 GMT",
-     "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
-     "source": "Financial Times",
-     "zh": "塞尔维亚军工厂爆炸造成11人死亡、1000多人受伤"
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 04:52:08",
+ "generated_at": "2026/12/13 05:00:11",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Google may have paused its work with data labeling startup Mercor",
+     "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+     "pubDate": "Sat, 12 Dec 2026 20:50:56 +0000",
+     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+     "source": "TechCrunch AI",
+     "zh": "Google may have paused its work with data labeling startup Mercor"
+    },
     {
      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -176,14 +184,6 @@ window.INDUSTRY_DATA = {
      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
      "source": "TechCrunch AI",
      "zh": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
-    },
-    {
-     "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-     "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-     "pubDate": "Fri, 11 Dec 2026 16:05:06 +0000",
-     "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-     "source": "TechCrunch AI",
-     "zh": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
     },
     {
      "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
@@ -1770,28 +1770,12 @@ window.INDUSTRY_DATA = {
      "zh": "Done obsessing over Spotify Wrapped? Meet the copycats"
     },
     {
-     "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
-     "link": "https://github.com/victorcarrico/oiapeda",
-     "pubDate": "Sat, 12 Dec 2026 19:07:04 +0000",
-     "summary": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol Comments URL: https://news.ycombinator.com/item?id=50868442 Points: 12 # Comments: 7",
-     "source": "Hacker News",
-     "zh": "Show HN: OiaPeda, a tiny jukebox on your home WiFi"
-    },
-    {
      "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
      "link": "https://www.techmeme.com/261212/p17#a261212p17",
      "pubDate": "Sat, 12 Dec 2026 14:00:01 -0500",
      "summary": "Dietrich Knauth / Reuters : Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog &nbsp; &mdash;&nbsp; Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18,",
      "source": "Techmeme",
      "zh": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)"
-    },
-    {
-     "title": "Fi.net is a P2P messenger of new gen",
-     "link": "https://github.com/ficecompany/finet",
-     "pubDate": "Sat, 12 Dec 2026 18:26:32 +0000",
-     "summary": "Article URL: https://github.com/ficecompany/finet Comments URL: https://news.ycombinator.com/item?id=50868034 Points: 21 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Fi.net is a P2P messenger of new gen"
     },
     {
      "title": "是时候对谷爱凌祛魅了",
@@ -1802,44 +1786,12 @@ window.INDUSTRY_DATA = {
      "zh": "是时候对谷爱凌祛魅了"
     },
     {
-     "title": "The abc conjecture [pdf]",
-     "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-     "pubDate": "Sat, 12 Dec 2026 18:11:14 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 319 # Comments: 306",
-     "source": "Hacker News",
-     "zh": "The abc conjecture [pdf]"
-    },
-    {
-     "title": "Show HN: Hacker News Power Tools",
-     "link": "https://veeragoni.github.io/hackernews-powertools/",
-     "pubDate": "Sat, 12 Dec 2026 17:58:30 +0000",
-     "summary": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and hugging face type view ke",
-     "source": "Hacker News",
-     "zh": "Show HN: Hacker News Power Tools"
-    },
-    {
      "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)",
      "link": "https://www.techmeme.com/261212/p16#a261212p16",
      "pubDate": "Sat, 12 Dec 2026 12:56:08 -0500",
      "summary": "Will Maddox / Axios : Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst &nbsp; &mdash;&nbsp; Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logis",
      "source": "Techmeme",
      "zh": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)"
-    },
-    {
-     "title": "QEMU is wasting your time",
-     "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-     "pubDate": "Sat, 12 Dec 2026 17:52:08 +0000",
-     "summary": "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 78 # Comments: 28",
-     "source": "Hacker News",
-     "zh": "QEMU is wasting your time"
-    },
-    {
-     "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-     "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-     "pubDate": "Sat, 12 Dec 2026 17:42:47 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 144 # Comments: 20",
-     "source": "Hacker News",
-     "zh": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more"
     },
     {
      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
@@ -1880,14 +1832,6 @@ window.INDUSTRY_DATA = {
      "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
      "source": "TechCrunch",
      "zh": "The best apps for tracking your reading and discovering new books"
-    },
-    {
-     "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-     "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
-     "pubDate": "Sat, 12 Dec 2026 16:12:00 +0000",
-     "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
-     "source": "TechCrunch",
-     "zh": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game"
     },
     {
      "title": "印度能有什么好东西？",
@@ -1992,6 +1936,62 @@ window.INDUSTRY_DATA = {
      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
      "source": "WIRED",
      "zh": "AI Security Risks Have Created a ‘Closing Window of Peril’"
+    },
+    {
+     "title": "For sale: Custom space program, ready to launch",
+     "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+     "pubDate": "Sat, 12 Dec 2026 12:11:14 +0000",
+     "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+     "source": "Ars Technica",
+     "zh": "For sale: Custom space program, ready to launch"
+    },
+    {
+     "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+     "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+     "pubDate": "Sat, 12 Dec 2026 12:00:00 +0000",
+     "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+     "source": "WIRED",
+     "zh": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion"
+    },
+    {
+     "title": "The Arctic Gets a Failing Report Card for 2026",
+     "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+     "pubDate": "Sat, 12 Dec 2026 11:30:00 +0000",
+     "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
+     "source": "WIRED",
+     "zh": "The Arctic Gets a Failing Report Card for 2026"
+    },
+    {
+     "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+     "link": "https://www.wired.com/story/gifts-for-book-lovers/",
+     "pubDate": "Sat, 12 Dec 2026 11:04:00 +0000",
+     "summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
+     "source": "WIRED",
+     "zh": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets"
+    },
+    {
+     "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+     "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+     "pubDate": "Sat, 12 Dec 2026 11:00:57 +0000",
+     "summary": "95,000 pages: A transcription odyssey.",
+     "source": "Ars Technica",
+     "zh": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing"
+    },
+    {
+     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+     "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
+     "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+     "source": "WIRED",
+     "zh": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works"
+    },
+    {
+     "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+     "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
+     "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+     "source": "WIRED",
+     "zh": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What is considered a midrange graphics card?",
+     "link": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
+     "pubDate": "Sat, 12 Dec 2026 20:45:00 +0000",
+     "summary": "Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.",
+     "source": "Engadget",
+     "zh": "What is considered a midrange graphics card?"
+    },
     {
      "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
      "link": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
@@ -2064,14 +2072,6 @@ window.INDUSTRY_DATA = {
      "summary": "Got an email from your own address claiming you were hacked? Don't panic - here's how spoofing works and how to check if your account is safe.",
      "source": "Engadget",
      "zh": "How do cybercriminals send spam emails from your own email address?"
-    },
-    {
-     "title": "How to find and launch Googlebook's hidden Glowbar Disco app",
-     "link": "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
-     "pubDate": "Sat, 12 Dec 2026 19:15:00 +0000",
-     "summary": "Light up the world's nerdiest disco inferno.",
-     "source": "Engadget",
-     "zh": "How to find and launch Googlebook's hidden Glowbar Disco app"
     },
     {
      "title": "Gemini Live redesign now lets you talk and type in real time",
@@ -2250,6 +2250,22 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "临港集团“基金+基地”加码生物医药 力争2030年产业投资达150亿元",
+     "link": "https://finance.eastmoney.com/news/1355,202612123954253777.html",
+     "pubDate": "Sun, 13 Dec 2026 04:47:11 +0800",
+     "summary": "近日，在上海漕河泾举行的“产融共生，同心共拓——生物医药与前沿产业创新发展对接会暨2026年临港蓝湾基金LP大会”上，临港蓝湾基金与赛炜科技、纽瑞特、佳量脑科学、商汤医疗、纳米维景、金珵科技、星翼芯能、沛塬 电子 、弓望传感、士泽生物、霖鼎光学共11家创新企业签约，项目涵盖生物医药、脑机智能等前沿赛道。 临港集团副总裁陈浩在会上透露，临港集团于2026年上半年正式布局建设的专业投资平台——临港投资公司，正着力构建“PE+VC+母基金+生态圈基金”全生命周期产业投资体系，推动“基金+直投”双轮驱动。力争到2030年，集团整体产业投资规模达到 150亿元 ，其中超过一半投向三大先导产业。 陈浩表示",
+     "source": "东方财富股票",
+     "zh": "临港集团“基金+基地”加码生物医药 力争2030年产业投资达150亿元"
+    },
+    {
+     "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+     "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
+     "pubDate": "Sat, 12 Dec 2026 20:40:15 GMT",
+     "summary": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
+     "source": "Financial Times",
+     "zh": "Trump accuses Zelenskyy of obstructing peace efforts in tense call"
+    },
+    {
      "title": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
      "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
      "pubDate": "Sat, 12 Dec 2026 20:28:14 GMT",
@@ -2354,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now"
     },
     {
-     "title": "超8000户股东踩雷晶华微！上市4年或遭强制退市 投资者能拿回多少钱？",
-     "link": "https://stock.eastmoney.com/news/11134,202612123954254559.html",
-     "pubDate": "Sun, 13 Dec 2026 02:24:15 +0800",
-     "summary": "一家上市4年的科创板公司，因IPO期间财务造假，面临重大违法强制退市。 12月11日晚间， 晶华微 （688130.SH）公告称，公司收到浙江证监局下发的《行政处罚事先告知书》。监管调查显示， 晶华微 在IPO注册阶段，通过与四家企业开展虚假业务， 虚增营业收入1271.99万元、利润总额1102.82万元 ，相关数据被写入招股说明书。上市后，公司又在2022年半年报、三季报中继续虚增收入和利润，直至2023年才以会计差错更正的名义调减相关数据。 这场持续一年多的财务造假，最终引来监管重罚。根据处罚事先告知书， 晶华微 拟被罚款1.1亿元 ，实际控制人、时任董事长吕汉泉拟被罚款2300万元，并",
-     "source": "东方财富股票",
-     "zh": "超8000户股东踩雷晶华微！上市4年或遭强制退市 投资者能拿回多少钱？"
-    },
-    {
      "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
      "pubDate": "Sat, 12 Dec 2026 18:00:01 GMT",
@@ -2392,14 +2400,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers"
-    },
-    {
-     "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
-     "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
-     "pubDate": "Sat, 12 Dec 2026 17:11:14 GMT",
-     "summary": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
-     "source": "Financial Times",
-     "zh": "Trump accuses Zelenskyy of obstructing peace efforts in tense call"
     },
     {
      "title": "Microsoft 365 outage hits desktop clients, company says",

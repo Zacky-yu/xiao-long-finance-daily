@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/13 04:32:06",
+ "generated_at": "2026/12/13 04:52:08",
  "recent_days": 7,
  "industries": [
   {
@@ -782,7 +782,7 @@
      "pubDate": "Fri, 11 Dec 2026 11:55:34 +0000",
      "summary": "The model will go on sale in China on December 12, with a price of 181,800 yuan ($27,100) — a 51.8% premium over the base model. Read the full article on CnEVPost : Nio Firefly unveils new 'Glow Rod' edition limited to only 3 units",
      "source": "CnEVPost",
-     "zh": "Nio Firefly 推出全新“Glow Rod”版本，限量 3 台"
+     "zh": "Nio Firefly unveils new 'Glow Rod' edition limited to only 3 units"
     },
     {
      "title": "BYD to launch third-gen Qin Plus EV on December 16",
@@ -790,7 +790,7 @@
      "pubDate": "Fri, 11 Dec 2026 08:31:32 +0000",
      "summary": "The hybrid version of the third-generation Qin Plus already launched in China in October, with a starting price of about $11,910. Read the full article on CnEVPost : BYD to launch third-gen Qin Plus EV on December 16",
      "source": "CnEVPost",
-     "zh": "比亚迪第三代秦Plus电动车将于12月16日上市"
+     "zh": "BYD to launch third-gen Qin Plus EV on December 16"
     },
     {
      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
@@ -910,7 +910,7 @@
      "pubDate": "Sat, 12 Dec 2026 08:00:00 +0000",
      "summary": "Agrivoltaics consultancy AgRadiance has expanded its global database, leading to a fourfold increase in estimated operational and planned agrivoltaics capacity mapped worldwide. The company announced the figure as it launched a free project-screening tool for agrivoltaics developers. The post AgRadi",
      "source": "pv magazine",
-     "zh": "AgRadiance 使用人工智能绘制 284 吉瓦的全球农业光伏发电容量图，并推出网络工具"
+     "zh": "AgRadiance uses AI to map 284 GW of global agrivoltaics capacity, launches web tool"
     },
     {
      "title": "France considers 25 MW grid connections for hybrid solar and storage",
@@ -974,7 +974,7 @@
      "pubDate": "Fri, 11 Dec 2026 16:00:00 -0600",
      "summary": "The United States has just enacted a major permitting reform law designed to cut the red tape and speed up energy project development around the country. The bipartisan bill aims to address problematically long and complex bureaucratic processings, lowering costs and easing the way for much-needed d",
      "source": "OilPrice",
-     "zh": "美国新的许可法真的会降低你的电费吗？"
+     "zh": "Will America's New Permitting Law Actually Lower Your Power Bill?"
     },
     {
      "title": "U.S. Oil Drilling Inches Up Just as Prices Crash",
@@ -1166,7 +1166,7 @@
      "pubDate": "Fri, 11 Dec 2026 18:55:23 +0000",
      "summary": "On Friday, Europe's drug regulator recommended against approving Merck KGaA's pimicotinib for rare noncancerous joint tumors. The opinion is a disappointment for the Germany-based drugmaker, which has invested in rare disease products ...",
      "source": "Endpoints News",
-     "zh": "欧盟委员会建议不要批准默克公司的药物"
+     "zh": "EU committee recommends against authorization for Merck KGaA drug"
     },
     {
      "title": "STAT+: NIH to study Ozempic as long Covid treatment",
@@ -1558,7 +1558,7 @@
      "pubDate": "Sat, 12 Dec 2026 09:10:19 -0500",
      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
      "source": "BleepingComputer",
-     "zh": "移动应用程序处于金融网络犯罪的前线"
+     "zh": "Mobile Apps Are on the Front Line of Financial Cybercrime"
     },
     {
      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
@@ -1646,7 +1646,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:20:25 -0500",
      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
      "source": "BleepingComputer",
-     "zh": "捷克政府关闭 IT 系统以遏制网络攻击"
+     "zh": "Czech government shuts down IT systems to contain cyberattack"
     },
     {
      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
@@ -1694,7 +1694,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:32:50 +0000",
      "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "GitHub 确认客户数据在 5 月份网络攻击中被盗"
+     "zh": "GitHub Confirms Customer Data Stolen in May Cyberattack"
     },
     {
      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -1710,7 +1710,7 @@
      "pubDate": "Fri, 11 Dec 2026 12:15:28 +0000",
      "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "当局拆除混乱的勒索软件基础设施"
+     "zh": "Authorities Dismantle Chaos Ransomware Infrastructure"
     },
     {
      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
@@ -1769,18 +1769,10 @@
      "zh": "Done obsessing over Spotify Wrapped? Meet the copycats"
     },
     {
-     "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
-     "link": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
-     "pubDate": "Sat, 12 Dec 2026 19:23:53 +0000",
-     "summary": "Article URL: https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks Comments URL: https://news.ycombinator.com/item?id=50868625 Points: 40 # Comments: 6",
-     "source": "Hacker News",
-     "zh": "柯达恢复微缩胶卷制造以对抗网络攻击"
-    },
-    {
      "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
      "link": "https://github.com/victorcarrico/oiapeda",
      "pubDate": "Sat, 12 Dec 2026 19:07:04 +0000",
-     "summary": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol Comments URL: https://news.ycombinator.com/item?id=50868442 Points: 8 # Comments: 6",
+     "summary": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol Comments URL: https://news.ycombinator.com/item?id=50868442 Points: 12 # Comments: 7",
      "source": "Hacker News",
      "zh": "Show HN: OiaPeda, a tiny jukebox on your home WiFi"
     },
@@ -1790,29 +1782,13 @@
      "pubDate": "Sat, 12 Dec 2026 14:00:01 -0500",
      "summary": "Dietrich Knauth / Reuters : Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog &nbsp; &mdash;&nbsp; Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18,",
      "source": "Techmeme",
-     "zh": "根据破产法院指定的隐私监管机构的数据，自 2021 年以来，Character.AI 已收集了 1.9 亿用户的数据，其中超过 1 亿用户可能未满 18 岁（Dietrich Knauth/路透社）"
-    },
-    {
-     "title": "Introducing Powercore | Tesla Megapack",
-     "link": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
-     "pubDate": "Sat, 12 Dec 2026 18:53:49 +0000",
-     "summary": "Article URL: https://www.youtube.com/watch?v=ttP8a-bwyMs Comments URL: https://news.ycombinator.com/item?id=50868312 Points: 20 # Comments: 5",
-     "source": "Hacker News",
-     "zh": "Introducing Powercore | Tesla Megapack"
-    },
-    {
-     "title": "Using ESP32 and MicroPython for Low-Cost Industrial Sensor Prototyping",
-     "link": "https://iiotjob.com/blog/using-esp32-and-micropython-for-low-cost-industrial-sensor-prototyping",
-     "pubDate": "Sat, 12 Dec 2026 18:50:08 +0000",
-     "summary": "Article URL: https://iiotjob.com/blog/using-esp32-and-micropython-for-low-cost-industrial-sensor-prototyping Comments URL: https://news.ycombinator.com/item?id=50868281 Points: 6 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "Using ESP32 and MicroPython for Low-Cost Industrial Sensor Prototyping"
+     "zh": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)"
     },
     {
      "title": "Fi.net is a P2P messenger of new gen",
      "link": "https://github.com/ficecompany/finet",
      "pubDate": "Sat, 12 Dec 2026 18:26:32 +0000",
-     "summary": "Article URL: https://github.com/ficecompany/finet Comments URL: https://news.ycombinator.com/item?id=50868034 Points: 15 # Comments: 14",
+     "summary": "Article URL: https://github.com/ficecompany/finet Comments URL: https://news.ycombinator.com/item?id=50868034 Points: 21 # Comments: 15",
      "source": "Hacker News",
      "zh": "Fi.net is a P2P messenger of new gen"
     },
@@ -1828,9 +1804,17 @@
      "title": "The abc conjecture [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
      "pubDate": "Sat, 12 Dec 2026 18:11:14 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 300 # Comments: 292",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 319 # Comments: 306",
      "source": "Hacker News",
      "zh": "The abc conjecture [pdf]"
+    },
+    {
+     "title": "Show HN: Hacker News Power Tools",
+     "link": "https://veeragoni.github.io/hackernews-powertools/",
+     "pubDate": "Sat, 12 Dec 2026 17:58:30 +0000",
+     "summary": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and hugging face type view ke",
+     "source": "Hacker News",
+     "zh": "Show HN: Hacker News Power Tools"
     },
     {
      "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)",
@@ -1839,6 +1823,22 @@
      "summary": "Will Maddox / Axios : Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst &nbsp; &mdash;&nbsp; Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logis",
      "source": "Techmeme",
      "zh": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)"
+    },
+    {
+     "title": "QEMU is wasting your time",
+     "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+     "pubDate": "Sat, 12 Dec 2026 17:52:08 +0000",
+     "summary": "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 78 # Comments: 28",
+     "source": "Hacker News",
+     "zh": "QEMU is wasting your time"
+    },
+    {
+     "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+     "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+     "pubDate": "Sat, 12 Dec 2026 17:42:47 +0000",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 144 # Comments: 20",
+     "source": "Hacker News",
+     "zh": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more"
     },
     {
      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
@@ -1990,7 +1990,7 @@
      "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
      "source": "WIRED",
-     "zh": "人工智能安全风险已造成“危险之窗正在关闭”"
+     "zh": "AI Security Risks Have Created a ‘Closing Window of Peril’"
     }
    ]
   },
@@ -2000,6 +2000,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
+     "link": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
+     "pubDate": "Sat, 12 Dec 2026 20:30:00 +0000",
+     "summary": "Don't forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.",
+     "source": "Engadget",
+     "zh": "Your iPhone can work with CarPlay to track your parking spots — here's how"
+    },
+    {
+     "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
+     "link": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/",
+     "pubDate": "Sat, 12 Dec 2026 20:30:00 +0000",
+     "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Let’s say you’re driving home from a long day at the office. Your drive is 30 minutes, but your playlist",
+     "source": "9to5Mac",
+     "zh": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute"
+    },
     {
      "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
      "link": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
@@ -2065,14 +2081,6 @@
      "zh": "Gemini Live redesign now lets you talk and type in real time"
     },
     {
-     "title": "What does the toggle switch do on your GPU?",
-     "link": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
-     "pubDate": "Sat, 12 Dec 2026 19:00:00 +0000",
-     "summary": "Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it's best to understand what you may be changing when you press it.",
-     "source": "Engadget",
-     "zh": "What does the toggle switch do on your GPU?"
-    },
-    {
      "title": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk",
      "link": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/",
      "pubDate": "Sat, 12 Dec 2026 18:50:24 +0000",
@@ -2119,14 +2127,6 @@
      "summary": "December isn’t even halfway over, and Apple Watch ( currently on sale from $179) has already picked up three popular apps this month. more…",
      "source": "9to5Mac",
      "zh": "Apple Watch keeps getting smarter with three December app launches"
-    },
-    {
-     "title": "CarPlay now has two different Claude apps",
-     "link": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/",
-     "pubDate": "Sat, 12 Dec 2026 15:27:06 +0000",
-     "summary": "Anthropic now has two iPhone apps that work with Apple CarPlay. more…",
-     "source": "9to5Mac",
-     "zh": "CarPlay now has two different Claude apps"
     },
     {
      "title": "Huawei MatePad Air Z hands-on",
@@ -2249,6 +2249,30 @@
    "total": 13,
    "items": [
     {
+     "title": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
+     "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+     "pubDate": "Sat, 12 Dec 2026 20:28:14 GMT",
+     "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+     "source": "CNBC",
+     "zh": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit"
+    },
+    {
+     "title": "国家统计局：防治统计造假 加强对扩大内需、就业、经济转型等方面的统计监测",
+     "link": "https://finance.eastmoney.com/news/1352,202612123954252879.html",
+     "pubDate": "Sun, 13 Dec 2026 04:18:39 +0800",
+     "summary": "12月11日，国家统计局党组召开扩大会议，传达学 习中央 经济工作会议精神。 会议强调，统计部门要紧紧围绕明年经济工作的总体要求、政策取向和重点任务，履职尽责、担当作为，更好发挥统计职能作用。 一是坚定不移防治统计造假，进一步提升统计督察效能，健全防治统计造假长效机制，持续提升统计数据质量。 二是认真开展第四次全国农业普查和各项常规统计调查，优化高质量发展 综合 绩效评价，强化对经济运行的监测分析，加强对扩大内需、就业、经济转型等方面的统计监测。 三是持续深化统计重点领域改革，健全现代化产业统计，完善有利于全国 统一大市场 建设的统计制度，强化科技创新统计，完善碳排放统计核算。 四是做优统计数",
+     "source": "东方财富股票",
+     "zh": "国家统计局：防治统计造假 加强对扩大内需、就业、经济转型等方面的统计监测"
+    },
+    {
+     "title": "轻资产狂奔 行业加速分层 机构展望2026年券业成绩单",
+     "link": "https://stock.eastmoney.com/news/11215,202612123954255252.html",
+     "pubDate": "Sun, 13 Dec 2026 03:58:00 +0800",
+     "summary": "2026年收官在即，证券行业将交出一份怎样的成绩单？已有券商分析师进行了展望。 此前，中证协未经审计数据显示，上半年150家券商合计实现营业收入3298.10亿元，同比增长31.38%；净利润1386.64亿元，同比增长23.5%。 东吴证券 非银首席分析师孙婷预计，中性假设下2026年行业 净利润将同比增长26% ，轻资产业务增长确定性更强，自营仍是最大不确定性来源。 轻资产业务增长确定性强 从收入结构看，孙婷预计2026年经纪业务收入同比增长28%，投行业务增长29%，资本中介业务收入增长29%，资管业务增长20%，自营同比增长15%。 “总体来看， 轻资产业务增长确定性更强，自营业务仍是",
+     "source": "东方财富股票",
+     "zh": "轻资产狂奔 行业加速分层 机构展望2026年券业成绩单"
+    },
+    {
      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 19:50:00 GMT",
@@ -2263,6 +2287,14 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "SA Asks: What should Tesla investors be watching for near term?"
+    },
+    {
+     "title": "肯尼亚举行国家独立日庆典活动",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954259526.html",
+     "pubDate": "Sun, 13 Dec 2026 03:18:37 +0800",
+     "summary": "当日是肯尼亚国家独立日，肯尼亚政府在首都内罗毕尼亚约体育场举行庆典活动，庆祝肯独立63周年。1963年12月12日，肯尼亚脱离英国殖民统治获得独立。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "肯尼亚举行国家独立日庆典活动"
     },
     {
      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
@@ -2329,14 +2361,6 @@
      "zh": "超8000户股东踩雷晶华微！上市4年或遭强制退市 投资者能拿回多少钱？"
     },
     {
-     "title": "筹划半年多后 王力安防终止定增！股价较年内高点腰斩",
-     "link": "https://stock.eastmoney.com/news/11215,202612123954256756.html",
-     "pubDate": "Sun, 13 Dec 2026 02:04:15 +0800",
-     "summary": "12月11日晚间， 王力安防 （605268）公告，公司决定 终止2026年度向特定对象发行A股股票事项 ，并向上海证券交易所申请撤回相关文件。 此前，今年5月25日晚间， 王力安防 公告，公司拟向王健恺在内的不超过35名（含35名）特定投资者发行不超过1.34亿股（含本数）股票， 募集资金总额不超过3亿元 （含本数）。扣除发行费用后的募集资金净额将用于湖北 王力安防 产品有限公司智能门窗系列产品项目、补充流动资金。 王力安防表示，自披露本次向特定对象发行A股股票事项以来，公司与相关中介机构积极推进各项工作。现 综合 考虑当前市场和环境的变化及公司实际情况等诸多因素，经与相关各方充分沟通、审慎",
-     "source": "东方财富股票",
-     "zh": "筹划半年多后 王力安防终止定增！股价较年内高点腰斩"
-    },
-    {
      "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
      "pubDate": "Sat, 12 Dec 2026 18:00:01 GMT",
@@ -2361,28 +2385,12 @@
      "zh": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it."
     },
     {
-     "title": "“丑鞋”风靡全球 高端系列卖到1500欧元 勃肯净利润却下降 CEO坦言扩张过快",
-     "link": "https://stock.eastmoney.com/news/11228,202612133954259245.html",
-     "pubDate": "Sun, 13 Dec 2026 01:44:19 +0800",
-     "summary": "宽大的鞋头、绒面皮革、软木鞋底，搭配白袜、牛仔裤，从超模肯达尔·詹娜、凯雅·杰柏到好莱坞演员达科塔·约翰逊，一双曾被调侃为“丑鞋”的勃肯（Birkenstock）鞋频频出现在明星街拍中，成为时尚圈松弛感穿搭的代表单品。 2024年天猫“双11”首波销售期间，勃肯鞋品类成交同比增长近40%，彼时勃肯官方旗舰店一款售价1299元的Boston包头拖鞋已有超2万人加购。然而，《每日经济新闻》记者（以下简称“每经记者”）注意到，这款曾让消费者争相购买的爆款鞋，如今却给勃肯带来了经营难题。 最新财报显示， 截至9月30日的财年内 ，勃肯 净利润同比下降6% 。北京时间12月10日晚间，勃肯CEO（首席执",
-     "source": "东方财富股票",
-     "zh": "“丑鞋”风靡全球 高端系列卖到1500欧元 勃肯净利润却下降 CEO坦言扩张过快"
-    },
-    {
      "title": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers",
      "link": "https://seekingalpha.com/news/4681912-ryanair-wizz-air-jet2-report-data-breaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 12 Dec 2026 12:29:12 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers"
-    },
-    {
-     "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954259082.html",
-     "pubDate": "Sun, 13 Dec 2026 01:24:52 +0800",
-     "summary": "当地时间12月12日，中国驻塞尔维亚大使馆发布安全提醒。当天凌晨，贝尔格莱德郊区奥布雷诺瓦茨区一家 军工 厂发生爆炸，附近两家中资企业受到波及， 20余名中方员工不同程度受伤，均无生命危险。 塞消防、警察、医务人员赴现场救援，火势已得到控制，善后工作正平稳有序进行。塞内务部发布紧急安全警报，封锁附近道路交通，提醒居民采取相应防范措施。 中国驻塞尔维亚大使馆迅速启动应急处置机制，紧急联系塞内务部、卫生部、外交部、 医院 等部门机构，全力做好受伤中国公民救援、医治和安置工作。 目前所有受伤中企员工均已得到妥善救治安排。 使馆并赴贝尔格莱德急救中心、泽蒙 医院 等医疗机构看望慰问受伤人员，组织协调中",
-     "source": "东方财富股票",
-     "zh": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险"
     },
     {
      "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
@@ -2439,14 +2447,6 @@
      "summary": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议，传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。 会议指出，习近平总书记在中央经济工作会议上的重要讲话，全面总结2026年经济工作，深刻分析当前国内外形势，系统部署2027年工作，具有很强的政治性、思想性、指导性，为做好经济财政工作指明了前进方向、提供了根本遵循。财政部门要深入学习领会习近平总书记重要讲话精神，切实增强做好经济财政工作的责任感使命感，进一步把思想、认识、行动统一到党中央对形势的科学判断上来，把中央经济工作会议各项部署不折不扣落实到研究预算安排、实施财政政策、推进财税改革等全过程、各方面，扎实做好今年财政工作收官和",
      "source": "东方财富资讯",
      "zh": "财政部：要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲"
-    },
-    {
-     "title": "Trump&apos;s approval rating on inflation just hit a new all-time low, CNBC survey shows",
-     "link": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-     "pubDate": "Sat, 12 Dec 2026 13:01:01 GMT",
-     "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
-     "source": "CNBC",
-     "zh": "Trump&apos;s approval rating on inflation just hit a new all-time low, CNBC survey shows"
     },
     {
      "title": "“并不特别关注股市”！华尔街热议沃什这句话：2018会再现吗？",
@@ -2638,7 +2638,7 @@
      "pubDate": "Fri, 11 Dec 2026 06:19:31 EST",
      "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of",
      "source": "ScienceDaily",
-     "zh": "地球的存在可能归功于垂死恒星上的巨大磁暴"
+     "zh": "Earth may owe its existence to giant magnetic storms on dying stars"
     },
     {
      "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
@@ -2694,7 +2694,7 @@
      "pubDate": "Wed, 09 Dec 2026 23:04:03 +0000",
      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
      "source": "Ars Technica Science",
-     "zh": "NASA 的火星奥德赛轨道飞行器在 25 年后耗尽燃料"
+     "zh": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years"
     },
     {
      "title": "Google will spin up quantum computer at MIT in 2028",
@@ -2710,7 +2710,7 @@
      "pubDate": "Wed, 09 Dec 2026 14:20:00 -0500",
      "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
      "source": "MIT News",
-     "zh": "麻省理工学院的研究发现，数据中心可能产生可从太空检测到的污染"
+     "zh": "Data centers can produce pollution that is detectable from space, MIT study finds"
     },
     {
      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
@@ -2718,7 +2718,7 @@
      "pubDate": "Wed, 09 Dec 2026 19:11:57 +0000",
      "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
      "source": "Ars Technica Science",
-     "zh": "直到中世纪，古代 DNA 才显示出现代犬种的迹象"
+     "zh": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages"
     },
     {
      "title": "AI found a weakness in internet security. Here’s what that could mean",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 09:51:54",
+ "generated_at": "2026/12/12 10:11:55",
  "recent_days": 7,
  "industries": [
   {
@@ -298,14 +298,6 @@ window.INDUSTRY_DATA = {
      "zh": "Column: How quantum computing accelerates and where it applies"
     },
     {
-     "title": "ecsn predicts growth for early 2027 but slow in second half",
-     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 17:01:10 +0000",
-     "summary": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "ecsn predicts growth for early 2027 but slow in second half"
-    },
-    {
      "title": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain",
      "link": "https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html",
      "pubDate": "Fri, 11 Dec 2026 17:01:00 GMT",
@@ -322,28 +314,12 @@ window.INDUSTRY_DATA = {
      "zh": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race"
     },
     {
-     "title": "Antaris space AI company raises $3m investment for expansion",
-     "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 15:35:45 +0000",
-     "summary": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
-     "source": "Electronics Weekly",
-     "zh": "Antaris space AI company raises $3m investment for expansion"
-    },
-    {
      "title": "Sabi and AMD Control AI with Your Thoughts",
      "link": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
      "pubDate": "Fri, 11 Dec 2026 15:07:30 +0000",
      "summary": "Sabi's vision is a direct interface between the user's brain and an AI model. The post Sabi and AMD Control AI with Your Thoughts appeared first on EE Times .",
      "source": "EE Times",
      "zh": "Sabi and AMD Control AI with Your Thoughts"
-    },
-    {
-     "title": "Dissension In Comms",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dissension-in-comms-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 14:20:12 +0000",
-     "summary": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Dissension In Comms"
     },
     {
      "title": "Panther Lake: Intel’s First Chip on 18A",
@@ -354,36 +330,12 @@ window.INDUSTRY_DATA = {
      "zh": "Panther Lake: Intel’s First Chip on 18A"
     },
     {
-     "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
-     "link": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 11:20:12 +0000",
-     "summary": "Raytheon has completed a 23,000 square-foot expansion of its radar manufacturing facility in Andover, Massachusetts. Supported by a $53 million capital investment, it will speed production of its Lower Tier […] The post Raytheon completes radar manufacturing facility expansion for LTAMDS appeared fi",
-     "source": "Electronics Weekly",
-     "zh": "Raytheon completes radar manufacturing facility expansion for LTAMDS"
-    },
-    {
      "title": "Taiwan notebook industry, 3Q 2026",
      "link": "https://www.digitimes.com/news/a20261211RS400/notebooks-shipments-demand-2026-taiwan.html?chid=2",
      "pubDate": "Fri, 11 Dec 2026 10:31:00 GMT",
      "summary": "This report tracks global notebook (NB) shipments and Taiwan-based NB ODM shipments for the third quarter of 2026 and the outlook for the fourth quarter, examining supply-side and demand-side factors, major NB vendor plans, global Chromebook shipments, CP",
      "source": "DIGITIMES",
      "zh": "Taiwan notebook industry, 3Q 2026"
-    },
-    {
-     "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
-     "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:52 +0000",
-     "summary": "The UK Space Agency (UKSA) is making a call for proposals to deliver what it describes as a critical PNT (Position, Navigation and Timing) capability for hydrographic studies. For example, […] The post UK Space Agency calls for proposals to update hydrographic PNT capability appeared first on Electr",
-     "source": "Electronics Weekly",
-     "zh": "UK Space Agency calls for proposals to update hydrographic PNT capability"
-    },
-    {
-     "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:37 +0000",
-     "summary": "The most popular articles on the site cover electric propulsion for hydrogen-powered aircraft, UK semiconductor funding increasing sixfold, and Nscale postponing its IPO to Q1 2027. The post Most Read – Elektra winners, TSMC fab, Airbus and Toshiba appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba"
     },
     {
      "title": "SK chairman sees AI agents, humanoid robots driving memory demand",
@@ -496,6 +448,46 @@ window.INDUSTRY_DATA = {
      "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Closing The Silicon Photonics Verification Gap"
+    },
+    {
+     "title": "A Little AI Goes A Long Way",
+     "link": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
+     "pubDate": "Thu, 10 Dec 2026 08:04:39 +0000",
+     "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "A Little AI Goes A Long Way"
+    },
+    {
+     "title": "Scaling Data Centers Exposes An Interconnect Gap",
+     "link": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
+     "pubDate": "Thu, 10 Dec 2026 08:02:49 +0000",
+     "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Scaling Data Centers Exposes An Interconnect Gap"
+    },
+    {
+     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
+     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
+     "source": "Semiconductor Today",
+     "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
+    },
+    {
+     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
+     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
+     "source": "Semiconductor Today",
+     "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
+    },
+    {
+     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
+     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
+     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
+     "source": "Semiconductor Today",
+     "zh": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects"
     }
    ]
   },
@@ -1098,6 +1090,14 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+     "link": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+     "pubDate": "Sat, 12 Dec 2026 02:04:17 +0000",
+     "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay…",
+     "source": "STAT News",
+     "zh": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it"
+    },
+    {
      "title": "Takeda outlines ambitions to maintain leadership in orexin space",
      "link": "https://endpoints.news/takeda-outlines-ambitions-to-maintain-leadership-in-orexin-space/",
      "pubDate": "Fri, 11 Dec 2026 20:09:57 +0000",
@@ -1200,14 +1200,6 @@ window.INDUSTRY_DATA = {
      "summary": "BioNTech won't back a new company spun out by its co-founders, putting the future of the startup into question and suggesting a break between the German biotech and the husband-and-wife duo who built it. In ...",
      "source": "Endpoints News",
      "zh": "BioNTech says it won't partner with founders' new company"
-    },
-    {
-     "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-     "link": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
-     "pubDate": "Fri, 11 Dec 2026 14:00:00 +0000",
-     "summary": "What does the future hold for Novartis after recent setbacks? This week on \"The Readout LOUD,\" listen to an in-depth interview with CEO Vas Narasimhan.",
-     "source": "STAT News",
-     "zh": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future"
     },
     {
      "title": "Lexicon aims for heart muscle disorder win for FDA-rejected diabetes drug",
@@ -1402,6 +1394,14 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence"
     },
     {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
+    },
+    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1432,6 +1432,14 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1506,36 +1514,20 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
-     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
-     "source": "SpaceNews",
-     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
     },
     {
-     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
-     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
-     "source": "Spaceflight Now",
-     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
-    },
-    {
-     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
-     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
-    },
-    {
-     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
-     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
-     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
     }
    ]
   },
@@ -1762,6 +1754,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？",
+     "link": "https://www.tmtpost.com/8237716.html",
+     "pubDate": "Sat, 12 Dec 2026 10:00:44 +0800",
+     "summary": "通用大模型加速向物理世界渗透，具身大脑独角兽的技术溢价开始松动。千亿资本豪赌之下，一场关乎生存的行业洗牌即将上演。",
+     "source": "钛媒体",
+     "zh": "通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？"
+    },
+    {
+     "title": "年进口超一亿吨大豆，中国如何与四大粮商争夺话语权？",
+     "link": "https://www.tmtpost.com/8237707.html",
+     "pubDate": "Sat, 12 Dec 2026 10:00:38 +0800",
+     "summary": "大豆贸易的话语权，不在于决定价格，而在于拥有采购选择权。",
+     "source": "钛媒体",
+     "zh": "年进口超一亿吨大豆，中国如何与四大粮商争夺话语权？"
+    },
+    {
+     "title": "被挤压的中腰部茶饮：坚守已是胜利",
+     "link": "https://www.huxiu.com/article/4912925.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 09:59:32 +0800",
+     "summary": "本文来自微信公众号： 品牌棱镜BrandPrism ，作者：苏敏，编辑：田甜 如今的茶饮行业，处于中间规模的品牌，正在面临更为严峻的生存境况。 向上，头部万店品牌凭规模、供应链和价格优势，持续占领市场空间；向下，新品牌和细分品类不断涌现，争夺消费者注意力。 不上不下的中腰部品牌，要坚守自己的地盘本就不易，稍不留神市场空间还会被越挤越窄。 于是，一些区域品牌在跨城扩张后选择收缩，部分中高端网红品牌重新调整定位，依靠热门品类走红的品牌则在短暂爆发后普遍遇到增长瓶颈。 观察这些品牌进退之间的选择，可以看到一个清晰的现实：在激烈的存量竞争里，稳定守住中腰部的市场占位，或许已经是不少品牌可以抵达的、还算",
+     "source": "虎嗅",
+     "zh": "被挤压的中腰部茶饮：坚守已是胜利"
+    },
+    {
+     "title": "梁杰财与吴继明",
+     "link": "https://www.huxiu.com/article/4912901.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 09:58:00 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 2026年11月25日21时20分许，纽约迎来了感恩节前夜最匆忙的归家潮。 曼哈顿与布鲁克林地面之上，千万扇窗户透出暖黄的灯光，烤箱里的火鸡渐渐飘出焦香，城北大学校园与中城写字楼的机房里，万亿参数的大模型正昼夜不息地推演着人类的明日； 可在柏油马路往下20英尺的地底隧道，直至钻出地面、架在布鲁克林半空运转了110年的地铁D线露天高架轨道上，初冬的寒风正裹着铁锈、潮气与刺耳的刹车啸叫呼啸而过。 42岁的广东厨师梁杰财刚在布鲁克林的粤菜馆后厨站满11个小时，拖着一身油烟与疲惫坐上夜班D线列车，再也没能平安走出汉密尔顿堡公园道站冰冷的月台。 几天后纽约",
+     "source": "虎嗅",
+     "zh": "梁杰财与吴继明"
+    },
+    {
+     "title": "从卖系统到按需付费，AI大厂能跑通医院生意吗？",
+     "link": "https://www.tmtpost.com/8237743.html",
+     "pubDate": "Sat, 12 Dec 2026 09:55:21 +0800",
+     "summary": "医疗场景用户可直接调用云知声模型，按需付费。",
+     "source": "钛媒体",
+     "zh": "从卖系统到按需付费，AI大厂能跑通医院生意吗？"
+    },
+    {
+     "title": "赵长鹏资本版图大洗牌：机器人投资反超Web3，豪掷9亿美元投科技",
+     "link": "https://www.tmtpost.com/8237551.html",
+     "pubDate": "Sat, 12 Dec 2026 09:55:16 +0800",
+     "summary": "超9亿美元投资，机器人站上C位。",
+     "source": "钛媒体",
+     "zh": "赵长鹏资本版图大洗牌：机器人投资反超Web3，豪掷9亿美元投科技"
+    },
+    {
      "title": "Personal Agent的最大增量，可能在老年人",
      "link": "https://www.tmtpost.com/8237599.html",
      "pubDate": "Sat, 12 Dec 2026 09:46:54 +0800",
@@ -1776,6 +1816,14 @@ window.INDUSTRY_DATA = {
      "summary": "游戏音乐，下一关在游戏之外。",
      "source": "钛媒体",
      "zh": "从《影之刃零》到《GTA 6》，游戏音乐打进高端局"
+    },
+    {
+     "title": "一场直播卖六亿，“女装界泡泡玛特”成新顶流",
+     "link": "https://www.huxiu.com/article/4912922.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 09:43:22 +0800",
+     "summary": "本文来自微信公众号： 界面新闻 ，作者：朱咏玲 从淘品牌起家的TWOI，正在成为当下新晋的“顶流”网红女装。 TWOI爆火的端倪在2025年出现。当年8月TWOI在上海开设首店时，因线下新开门店人多混乱、体验感不佳而公开道歉。 此后，随着TWOI加快线下开店步伐，大排长龙的情形又在各地上演。继北京和上海店后，2026年，TWOI又在成都和阿那亚落地了两家正式门店，并在深圳和杭州开出为期一周的快闪店。截至目前，TWOI在深圳、苏州、无锡又围挡了新店。 店铺越开越多，但TWOI的“稀缺性”不减，甚至有黄牛和代购从中发现了商机。 0.01元的快闪店入场资格，被炒到几十元到几百元不等；仅在直播间销售的",
+     "source": "虎嗅",
+     "zh": "一场直播卖六亿，“女装界泡泡玛特”成新顶流"
     },
     {
      "title": "Shopify 北美站转化率卡在 1.2%，结账页弃单六成是运费时效问题吗？",
@@ -1826,18 +1874,10 @@ window.INDUSTRY_DATA = {
      "zh": "什么叫舱门卡死打不开？"
     },
     {
-     "title": "Edge AI Daily 早报（12月12日）",
-     "link": "https://www.tmtpost.com/8237788.html",
-     "pubDate": "Sat, 12 Dec 2026 09:24:09 +0800",
-     "summary": "Anthropic上调AI灾难风险至不确定、推迟预训练，Model 4曝规避监督，Claude Duet开放公测；谷歌Chrome Gemini转为工作层，Meta Muse抢企业工作流；OpenAI落地上海并筹备IPO；AI交易转向模型，英伟达遭国会质询与融资重估，转向设备租赁；MATCH法案施压ASML，微软.NET零日被利用；亚马逊收购Fauna进家庭机器人，网联汽车安全法案引中方反对。",
-     "source": "钛媒体",
-     "zh": "Edge AI Daily 早报（12月12日）"
-    },
-    {
      "title": "Biology · Left to Solve",
      "link": "https://lefttosolve.com/biology",
      "pubDate": "Sat, 12 Dec 2026 01:22:24 +0000",
-     "summary": "Article URL: https://lefttosolve.com/biology Comments URL: https://news.ycombinator.com/item?id=50861594 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://lefttosolve.com/biology Comments URL: https://news.ycombinator.com/item?id=50861594 Points: 16 # Comments: 6",
      "source": "Hacker News",
      "zh": "Biology · Left to Solve"
     },
@@ -1877,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Pesto – free, open-source desktop client for Kubernetes",
      "link": "https://pesto.pt/",
      "pubDate": "Sat, 12 Dec 2026 01:08:24 +0000",
-     "summary": "Article URL: https://pesto.pt/ Comments URL: https://news.ycombinator.com/item?id=50861492 Points: 3 # Comments: 0",
+     "summary": "Article URL: https://pesto.pt/ Comments URL: https://news.ycombinator.com/item?id=50861492 Points: 8 # Comments: 1",
      "source": "Hacker News",
      "zh": "Pesto – free, open-source desktop client for Kubernetes"
     },
@@ -1914,22 +1954,6 @@ window.INDUSTRY_DATA = {
      "zh": "美妆的“战国时刻”：还在抄作业的品牌将面临淘汰"
     },
     {
-     "title": "强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年",
-     "link": "https://www.huxiu.com/article/4912911.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 08:09:53 +0800",
-     "summary": "本文来自微信公众号： 动脉网 ，作者：姚敬 12月初，强生宣布Monarch泌尿外科平台在美国商业化上市，首批手术在加州大学欧文分校医疗中心完成。 就在半个多月前，美敦力Hugo拿到普外科适应症的FDA 510(k)扩项许可，覆盖美国每年约350万台手术。随后，强生OTTAVA宣布首台商业装机落地休斯顿。再往前的10月，史赛克宣布向英国CMR Surgical投资4亿美元，换取部分优先股、Versius在美国市场的独家代理权，以及未来100%收购的选择权。 9月份，美敦力宣布向香港的康诺思腾投资约7亿美元，拿到这家公司手术机器人产品在部分美国以外市场的商业化权利。 一段时间内，3家全球医疗器械",
-     "source": "虎嗅",
-     "zh": "强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年"
-    },
-    {
-     "title": "创新药百亿BD大单扎堆，天价交易挤去水分还剩几何？",
-     "link": "https://www.huxiu.com/article/4912910.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 08:07:51 +0800",
-     "summary": "本文来自微信公众号： 动脉网 ，作者：张若望 近期，创新药BD交易“百亿元成交”的标题频频见于媒体，市场容易被这样的表述迷惑，而作为金融学者，看到这些百亿神话，第一反应不应当是兴奋，更理性的做法是穿透名义总包金额，看清确定性现金流。 从宣传口径来看，媒体口中的百亿多指以人民币计价的名义总包金额，约合十几亿美元，而且是“所有条件全部满足”才成立的金额上限。 从金融的视角来看，创新药BD交易的结构可以拆成确定首付+一组以临床、注册、销售节点为触发条件的或有里程碑付款+销售分成。金融实务里功能近似的工具叫contingent consideration或earnout或CVR，但在BD合同里通常用m",
-     "source": "虎嗅",
-     "zh": "创新药百亿BD大单扎堆，天价交易挤去水分还剩几何？"
-    },
-    {
      "title": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government&apos;s approach to incident response (Eric Geller/Cybersecurity Dive)",
      "link": "https://www.techmeme.com/261211/p39#a261211p39",
      "pubDate": "Fri, 11 Dec 2026 19:00:14 -0500",
@@ -1954,18 +1978,10 @@ window.INDUSTRY_DATA = {
      "zh": "DHS inspector general finds CISA didn&apos;t do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable (Lindsey Wilkinson/FedScoop)"
     },
     {
-     "title": "奥迪赴美建厂悬念：一场政治豪赌与两项可能冲突的承诺",
-     "link": "https://www.huxiu.com/article/4912908.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 07:12:03 +0800",
-     "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2026年12月10日，德国沃尔夫斯堡。大众集团监事会召开临时会议，讨论奥迪在美国建设第一座自有整车工厂的计划及集团北美战略。 三天前，奥迪自己的监事会刚刚一致通过美国建厂计划。一个半月前，美国总统唐纳德·特朗普（Donald Trump）已经在佐治亚州的一场中期选举助选集会上宣布了这项约40亿美元的投资。 但大众集团监事会当天没有进行表决。公司发言人表示，各方将继续磋商，争取在圣诞节前作出最终决定。 奥迪管理层在争取本公司员工代表支持美国建厂的过程中，承诺为奥迪位于德国的内卡苏尔姆工厂引入一款电动走量车型。大众品牌员",
-     "source": "虎嗅",
-     "zh": "奥迪赴美建厂悬念：一场政治豪赌与两项可能冲突的承诺"
-    },
-    {
      "title": "Cosmopolitan v5.0",
      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
      "pubDate": "Fri, 11 Dec 2026 23:10:41 +0000",
-     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 93 # Comments: 21",
+     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 109 # Comments: 27",
      "source": "Hacker News",
      "zh": "Cosmopolitan v5.0"
     },
@@ -1976,30 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "John Hewitt Jones / Politico : Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices &nbsp; &mdash;&nbsp; The White House is reviewing a plan for technology companies to fund an independent inst",
      "source": "Techmeme",
      "zh": "Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico)"
-    },
-    {
-     "title": "PostHog got attacked and what we're doing about it",
-     "link": "https://posthog.com/blog/posthog-attack-dec-2026",
-     "pubDate": "Fri, 11 Dec 2026 22:46:00 +0000",
-     "summary": "Article URL: https://posthog.com/blog/posthog-attack-dec-2026 Comments URL: https://news.ycombinator.com/item?id=50860362 Points: 80 # Comments: 47",
-     "source": "Hacker News",
-     "zh": "PostHog got attacked and what we're doing about it"
-    },
-    {
-     "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-     "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-     "pubDate": "Fri, 11 Dec 2026 22:44:19 +0000",
-     "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-     "source": "Ars Technica",
-     "zh": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report"
-    },
-    {
-     "title": "Discord is ditching Electron for a new Rust-based client",
-     "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-     "pubDate": "Fri, 11 Dec 2026 22:24:07 +0000",
-     "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-     "source": "Ars Technica",
-     "zh": "Discord is ditching Electron for a new Rust-based client"
     }
    ]
   },
@@ -2258,10 +2250,58 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+     "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+     "pubDate": "Sat, 12 Dec 2026 02:05:02 GMT",
+     "summary": "The government funding bill will extend funding at current levels through March 2027.",
+     "source": "CNBC",
+     "zh": "Senate passes funding bill, averting government shutdown with hours to spare"
+    },
+    {
+     "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+     "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 02:01:00 GMT",
+     "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+     "source": "MarketWatch",
+     "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
+    },
+    {
+     "title": "旨在避免美国政府于周六停摆的法案在参议院获得足够通过的票数",
+     "link": "https://finance.eastmoney.com/news/1352,202612123954160570.html",
+     "pubDate": "Sat, 12 Dec 2026 09:54:24 +0800",
+     "summary": "据报道，旨在避免美国政府于周六停摆的法案在参议院获得足够通过的票数，目前投票仍在继续。 （文章来源：财联社）",
+     "source": "东方财富股票",
+     "zh": "旨在避免美国政府于周六停摆的法案在参议院获得足够通过的票数"
+    },
+    {
+     "title": "我国居民医保个人缴费三年不涨",
+     "link": "https://finance.eastmoney.com/news/1352,202612123954159243.html",
+     "pubDate": "Sat, 12 Dec 2026 09:47:02 +0800",
+     "summary": "据央视新闻从12月12日召开的2026年全国医疗保障工作会议上获悉，1—11月，基本医保统筹基金（含生育保险）总收入2.81万亿元、总支出2.14万亿元，当期结存6656.18亿元，累计结存4.96万亿元，基金运行总体安全平稳，既为广大参保人看病就医提供了坚实保障，也为医疗机构和医药行业发展提供了有力支撑。 居民医保个人缴费三年不涨 财政补助三年连涨 国家医保局表示，2027年居民医保个人缴费标准明确为400元，在财政补助持续增长（2024年670元、2025年700元、2026年724元）的同时实现 个人缴费标准连续3年保持400元不变 。 灵活就业人员等参加职工医保人数持续增长 国家医保局",
+     "source": "东方财富股票",
+     "zh": "我国居民医保个人缴费三年不涨"
+    },
+    {
+     "title": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点",
+     "link": "https://wallstreetcn.com/articles/3787940",
+     "pubDate": "Sat, 12 Dec 2026 09:45:19 +0800",
+     "summary": "周五多位美联储官员表明强硬立场，无论来自政治层面的压力如何，货币政策路径将由数据主导。 美联储理事沃勒（Christopher Waller）周五表示，他收到了特朗普要求美联储降息的邮件，但看完后便将其删除，并 警告若在此时听从降息呼吁，反而会刺激需求并恶化通胀，最终推高美国国债收益率及抵押贷款等长期借贷成本。 沃勒表示，此前曾考虑支持更大幅度的加息，但美联储最新公布的鹰派点阵图已经释放出进一步收紧货币政策的信号，因此他最终支持仅加息25个基点。 沃勒指出，市场对明年1月加息的定价概率推升至约75%。 在他看来，12月和明年1月分别加息25个基点，对金融环境的实际收紧效应与12月一次性加息50",
+     "source": "华尔街见闻",
+     "zh": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点"
+    },
+    {
+     "title": "金融圈大事件！证券从业考试将迎重大调整！失效成绩可恢复、对机构处罚加重",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954158140.html",
+     "pubDate": "Sat, 12 Dec 2026 09:43:20 +0800",
+     "summary": "近日，中证协就《证券行业专业人员水平评价测试实施细则（2026年修订征求意见稿）》（下称《意见稿》）公开征求意见，本次是在此前规定基础上进行修订。征求意见截止日期为12月28日。 据悉，本次修订，一方面优化了成绩管理机制，新增失效测试成绩恢复制度。另一方面，新增细化了对机构违规处罚的规定。通过发送提醒函、约谈、限制十二个月或三十六个月测试报名或测试组织、采取相应自律措施，压实机构主体责任。此前旧规定的处罚主要是针对考生。 原规则在执行过程中逐步显现短板 为进一步完善证券行业专业人员水平评价测试制度，规范测试组织实施工作，压实各方主体责任，优化成绩管理机制，细化测试违规处理规则，中证协对《证券行",
+     "source": "东方财富股票",
+     "zh": "金融圈大事件！证券从业考试将迎重大调整！失效成绩可恢复、对机构处罚加重"
+    },
+    {
      "title": "未来5年逐步实现集采药“定额报销”",
      "link": "https://finance.eastmoney.com/news/1352,202612123954158049.html",
      "pubDate": "Sat, 12 Dec 2026 09:40:10 +0800",
-     "summary": "记者12月12日从2026年全国医疗保障工作会议上获悉，国家医保局将大力推进集采药品医保支付标准落地，用5年左右时间实现目录内集采药品医保支付标准实施到位。也就是说，未来集采药将按照集采中选价“定额报销”，超出部分由个人自付。 （文章来源：新华社）",
+     "summary": "记者12月12日从2026年全国医疗保障工作会议上获悉，国家医保局将大力推进集采药品医保支付标准落地，用5年左右时间实现目录内集采药品医保支付标准实施到位。也就是说，未来集采药将按照集采中选价“定额报销”，超出部分由个人自付。 医保支付标准俗称“医保支付价”，是医保基金对药品费用的支付基准。按照相关文件，对于确定支付标准的竞价药品、国家集采中选药品，其实际市场价格超出支付标准的，超出部分由参保人员承担；实际市场价格低于支付标准的，按照实际价格和医保规定报销。 这一政策此前已在上海等地进行探索。举例来说，若集采中选药品价格为5元，医保支付标准即为5元；若选择同通用名、同剂型、同规格的非中选药品，",
      "source": "东方财富股票",
      "zh": "未来5年逐步实现集采药“定额报销”"
     },
@@ -2274,35 +2314,27 @@ window.INDUSTRY_DATA = {
      "zh": "国家医保局：“三高”和乙肝患者初步实现“每年百元控慢病”"
     },
     {
-     "title": "国务院国资委：深入推进国有经济布局优化和结构调整 大力推进科技创新",
-     "link": "https://finance.eastmoney.com/news/1352,202612123954157734.html",
-     "pubDate": "Sat, 12 Dec 2026 09:37:34 +0800",
-     "summary": "12月11日，国务院国资委党委召开扩大会议。会议强调，国资央企要凝心聚力扎实做好明年和今后一个时期经济工作，切实发挥示范带头作用。要积极支撑扩大内需，聚焦“十五五”规划重大工程项目、“六张网”规划建设、“两重”“两新”等重点领域扩大有效投资，大力推动消费扩容提质，以新供给创造新需求，开辟企业发展新空间；推动经济转型发展，抓好新一轮国资国企改革方案实施，深入推进国有经济布局优化和结构调整，大力推进科技创新，提升体系化创新水平，有序推动产业创新，携手各类经营主体共同建设现代化产业体系，坚决落实区域协调发展战略、区域重大战略，积极助力构建 房地产 发展新模式；筑牢防风险底线，深入推进穿透式监管系统建",
+     "title": "纳斯达克100指数调整，纳入Anthropic等5家公司（12月21日生效）",
+     "link": "https://finance.eastmoney.com/news/11228,202612123954158382.html",
+     "pubDate": "Sat, 12 Dec 2026 09:38:21 +0800",
+     "summary": "中新经纬12月12日电 美东时间12月11日， 纳斯达克 公布 纳斯达克 100指数年度重组结果，该结果将于2026年12月21日(周一)开盘前生效。 Anthropic 、 通用汽车 、希尔顿、 金佰利 、Medline获纳入 纳斯达克 100指数，Alnylam、CoreWeave、Dexcom、Microchip、Old Dominion被移出。 （文章来源：中新经纬）",
      "source": "东方财富股票",
-     "zh": "国务院国资委：深入推进国有经济布局优化和结构调整 大力推进科技创新"
+     "zh": "纳斯达克100指数调整，纳入Anthropic等5家公司（12月21日生效）"
     },
     {
-     "title": "国家医保局：截至11月底 共追回医保基金312亿元",
-     "link": "https://finance.eastmoney.com/news/1350,202612123954157465.html",
-     "pubDate": "Sat, 12 Dec 2026 09:37:02 +0800",
-     "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局持续深化医保基金管理突出问题专项整治。截至11月底，共检查定点医药机构65万家，追回医保基金312亿元。 自查自纠主动退回医保基金107亿元 截至2026年11月底，全国定点医药机构事前提醒系统接入基本实现全覆盖，提醒1.9亿次、涉及金额335亿元。已向社会公开25万余条智能监管规则。43个 大数据 监管模型，覆盖各医疗场景、主体、要素和行为。定点机构通过自查自纠主动退回医保基金107亿元，占追回基金总额的34.2%。 追溯码严打“回流药” 涉案金额超30亿元 2025年以来，国家医保局运用药品追溯码全链条治理倒卖“回流药”，处理",
-     "source": "东方财富股票",
-     "zh": "国家医保局：截至11月底 共追回医保基金312亿元"
-    },
-    {
-     "title": "医保与定点机构即时结算资金占比超98%",
-     "link": "https://finance.eastmoney.com/news/1350,202612123954156989.html",
-     "pubDate": "Sat, 12 Dec 2026 09:36:18 +0800",
-     "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉，全国所有统筹地区均推进医保与定点医药机构即时结算， 即时结算金额占本地月度结算资金比例超98%，覆盖定点医疗机构比例超95% 。 2027年4月底前要完成年度清算 2026年，85个统筹地区探索按季度清算。2027年，所有统筹地区要 在2027年4月底前完成2026年度清算 ，清算资金占基金拨付比例降低到5%以下。2027年底前季度清算要力争覆盖40%以上的统筹地区。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "医保与定点机构即时结算资金占比超98%"
+     "title": "看看谁是庄家？贝森特的日元、美债干预全都失败了",
+     "link": "https://wallstreetcn.com/articles/3787942",
+     "pubDate": "Sat, 12 Dec 2026 09:37:26 +0800",
+     "summary": "美国财政部长贝森特试图通过政策干预和强硬表态影响市场走势，但事实证明，政策操作难以扭转由利率和资金流动所决定的市场方向。 三个月前，贝森特曾以“我现在是庄家”向日元空头发出警告，并试图通过扩大美债回购计划稳定债券市场。 然而，日元和美债收益率如今双双回到甚至突破干预前水平：日元重新跌至161附近，10年期美债收益率升至4.9%左右。 两场干预接连失效，暴露出贝森特政策操作的局限。无论是直接入场买入日元，还是通过回购改善美债市场流动性，都无法从根本上改变市场对美日利差、美国利率前景和财政风险的判断。 “这从一开始就像堂吉诃德大战风车。” Ninety One多资产收益主管John Stopfor",
+     "source": "华尔街见闻",
+     "zh": "看看谁是庄家？贝森特的日元、美债干预全都失败了"
     },
     {
      "title": "2027年新增107种药品可由医保报销",
      "link": "https://finance.eastmoney.com/news/1350,202612123954156712.html",
      "pubDate": "Sat, 12 Dec 2026 09:35:33 +0800",
      "summary": "记者从今天召开的2026年全国医疗保障工作会议上获悉， 国家医保局完成2026年国家医保药品目录调整，新增107个品种，调出34个品种，新版基本医保药品目录内药品达3331个。 2026版商保 创新药 目录品种增至28个，2个原商保 创新药 目录品种转入基本医保，实现“双目录”有效衔接。 支持医保商保同步结算 在个人充分授权和确保 数据安全 基础上，国家医保局将为符合条件的商业健康保险产品提供医保商保同步结算服务。优先对纳入商保 创新药 目录的产品提供同步结算支持。 34万家 医院 药店配备现行版医保目录新药 此前，国家医保局全面落地执行2025年版医保药品目录，34万家定点医药机构配备协议期",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "2027年新增107种药品可由医保报销"
     },
     {
@@ -2338,14 +2370,6 @@ window.INDUSTRY_DATA = {
      "zh": "宗馥莉现身宏胜集团颁奖现场"
     },
     {
-     "title": "一枚笔帽引发的医药专利战，有了新进展",
-     "link": "http://www.eeo.com.cn/2026/1212/1122700.shtml",
-     "pubDate": "Sat, 12 Dec 2026 09:21:00 +0800",
-     "summary": "翟振轶认为，药企有必要将知识产权风险管理延伸至供应链。对药企而言，即便是一枚外购的笔帽、一个针头出现知识产权纠纷，也可能影响整款药品的销售。",
-     "source": "经济观察网",
-     "zh": "一枚笔帽引发的医药专利战，有了新进展"
-    },
-    {
      "title": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍",
      "link": "https://finance.eastmoney.com/news/1344,202612123954146482.html",
      "pubDate": "Sat, 12 Dec 2026 09:06:01 +0800",
@@ -2368,14 +2392,6 @@ window.INDUSTRY_DATA = {
      "summary": "历时近五年， 海康威视 （002415.SZ）决定 终止分拆海康 机器人 上市计划 。 12月11日晚， 海康威视 公告称，董事会审议通过终止分拆所属子公司杭州海康 机器人 股份有限公司（简称“海康 机器人 ”）至深交所创业板上市的议案，并拟撤回相关上市申请文件。 该议案在提交董事会审议前，已经公司董事会审计委员会及独立董事专门会议审议通过。目前，该议案尚需提交公司股东会审议。 海康 机器人 的独立上市计划可追溯至2021年。 2021年12月30日，公司召开第五届董事会第七次会议，审议通过《关于授权公司经营层启动分拆子公司杭州海康 机器人 技术有限公司境内上市前期筹备工作的议案》，同意授权公",
      "source": "东方财富资讯",
      "zh": "历时近五年 海康威视宣布终止分拆海康机器人至创业板上市"
-    },
-    {
-     "title": "一觉醒来，国际油价重挫6%，黄金白银反弹",
-     "link": "http://www.eeo.com.cn/2026/1212/1122678.shtml",
-     "pubDate": "Sat, 12 Dec 2026 08:52:11 +0800",
-     "summary": "北京时间12月12日，21财经雷达数据显示，国际油价大幅收跌。美油、布油双双跌超6%，美油价格跌破77美元/桶，布油跌破85美元/桶。国际油价本周累跌超7%。 黄金白银反弹，现货黄金涨超1.2%，报3729美元/盎司，现货白银涨超1.5%，报43.81美元/盎司。 比特币深夜大跌，一度跌破46000美元，截至北京时间12月12日7:23，跌破47000美元关口，加密货币市场最近24小时近10万人爆仓。 消息面上，俄乌冲突传来最新消息。<...",
-     "source": "经济观察网",
-     "zh": "一觉醒来，国际油价重挫6%，黄金白银反弹"
     },
     {
      "title": "周三加息，周五印钞？美联储重启100亿美元短债购买，华尔街认为明年将大幅加码",
@@ -2402,22 +2418,6 @@ window.INDUSTRY_DATA = {
      "zh": "继Anthropic后 OpenAI冲刺2027年上半年IPO"
     },
     {
-     "title": "“转折点就在当下”！RISC-V开源架构获强推 10只超跌股真金白银回购增持",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954141167.html",
-     "pubDate": "Sat, 12 Dec 2026 08:25:44 +0800",
-     "summary": "近日，2026 RISC-V产业发展大会在上海举办，大会贯彻落实《 电子 信息制造业发展“十五五”规划》中RISC-V产业化的部署要求，汇聚IP、芯片设计、EDA等上下游企业以及科研院所、高校专家，围绕标准建设、软件生态、AI算力与行业落地集中交流。 奕斯伟计算 （01256.HK）高级副总裁、首席技术官何宁在演讲中给出判断：“RISC-V的转折点不在将来，就在当下！” RISC-V架构具备 低功耗、低成本等核心优势 中国工程院院士倪光南在2026 RISC-V产业发展大会上表示，AI端侧芯片的发展为RISC-V发展带来新机遇， 端侧推理和物理 AI智能体 应用将是RISC-V在AI领域的新增",
-     "source": "东方财富资讯",
-     "zh": "“转折点就在当下”！RISC-V开源架构获强推 10只超跌股真金白银回购增持"
-    },
-    {
-     "title": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护金融市场稳定运行",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954140978.html",
-     "pubDate": "Sat, 12 Dec 2026 08:19:05 +0800",
-     "summary": "中国人民 银行 党委召开会议 传达学习贯彻中央经济工作会议精神 12月11日，中国人民 银行 党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。中国人民 银行 各党委成员出席会议。 会议认为，习近平总书记在中央经济工作会议上的重要讲话，全面总结一年来经济工作和所取得的成绩，科学分析当前国际国内经济形势，系统部署明年经济工作的总体要求和政策取向，明确提出需要把握的若干重大问题，为做好明年经济工作提供了战略指引。李强总理的总结讲话，对贯彻落实习近平总书记重要讲话精神提出要求。国务院常务会议和全国金融系统工作会议对",
-     "source": "东方财富资讯",
-     "zh": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护金融市场稳定运行"
-    },
-    {
      "title": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，“新云”重挫",
      "link": "https://wallstreetcn.com/articles/3787870",
      "pubDate": "Sat, 12 Dec 2026 07:47:19 +0800",
@@ -2426,36 +2426,12 @@ window.INDUSTRY_DATA = {
      "zh": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，“新云”重挫"
     },
     {
-     "title": "华尔街见闻早餐FM-Radio | 2026年12月12日",
-     "link": "https://wallstreetcn.com/articles/3787939",
-     "pubDate": "Sat, 12 Dec 2026 07:39:00 +0800",
-     "summary": "华见早安之声 要闻精选 中国 中国国家主席 将于12月13日至16日赴美国出席二十国集团领导人峰会 。 何立峰 ：健全用好资本市场稳市机制，促进资本市场平稳运行。 中国央行 ：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准基金”功能。 国常会 听取要素市场化配置综合改革试点进展汇报，审议通过修改和废止部分行政法规决定草案。 商务部 部署推动消费扩容提质，优化消费品以旧换新政策，实施零售业创新提升工程。 海外 以色列 政权更迭， 埃森科特 任总理 ， 伊朗战事降级希望增加 ； 内塔尼亚胡 刚下台就谋划东山再起：社媒简介自称“下任总理”，誓言每天瓦解新政府。 美联储官员 放鹰",
-     "source": "华尔街见闻",
-     "zh": "华尔街见闻早餐FM-Radio | 2026年12月12日"
-    },
-    {
-     "title": "算法狂抛、地缘溢价消退，国际油价一夜暴跌6%创四个月新低",
-     "link": "https://wallstreetcn.com/articles/3787937",
-     "pubDate": "Sat, 12 Dec 2026 07:31:18 +0800",
-     "summary": "受中东地缘局势出现缓和信号、市场流动性萎缩以及算法交易基金大举抛售的多重打压，国际油价周五遭遇重挫，两大基准原油双双创下四个月新低。 12月11日， WTI原油期货下跌4.96美元，收于每桶76.95美元，跌幅为6.06%，盘中最低下探至75.68美元。 布伦特原油期货主力合约收于每桶84.54美元，跌幅达6.25%，盘中一度暴跌7%。 随着交易员在年末假期前逐步离场，原油期货未平仓合约数量降至2024年以来的最低水平。 趋势跟踪型商品交易顾问（CTA）等算法交易基金迅速转向看空并大举抛售，加剧了市场在低流动性环境下的剧烈波动，导致油价走势与隔夜风险资产的反弹出现明显背离。 高盛交易台评论指出",
-     "source": "华尔街见闻",
-     "zh": "算法狂抛、地缘溢价消退，国际油价一夜暴跌6%创四个月新低"
-    },
-    {
      "title": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine",
      "link": "https://seekingalpha.com/news/4681899-gold-reserve-files-complaint-against-uae-owned-company-to-defend-venezuela-mine?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 11 Dec 2026 18:09:26 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine"
-    },
-    {
-     "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
-     "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-     "pubDate": "Fri, 11 Dec 2026 22:52:25 GMT",
-     "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and had threatened not to stall government funding without a vote on his measure.",
-     "source": "CNBC",
-     "zh": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal"
     },
     {
      "title": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack",
@@ -2496,6 +2472,22 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "BioMarin wins FDA nod to expand Pompe therapy in adolescents"
+    },
+    {
+     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+     "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:27:00 GMT",
+     "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+     "source": "MarketWatch",
+     "zh": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
+    },
+    {
+     "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+     "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:23:00 GMT",
+     "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
+     "source": "MarketWatch",
+     "zh": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans"
     }
    ]
   },

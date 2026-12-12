@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/12 12:52:05",
+ "generated_at": "2026/12/12 13:11:54",
  "recent_days": 7,
  "industries": [
   {
@@ -217,36 +217,36 @@
      "zh": "刚刚，OpenAI被曝解散了数学团队"
     },
     {
-     "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-     "link": "https://arxiv.org/abs/2612.15599",
-     "pubDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seeming",
-     "source": "arXiv cs.AI",
-     "zh": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening"
+     "title": "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=3&sn=f37cbf59c6063f28ac55143b62e52b7e",
+     "pubDate": "Fri, 11 Dec 2026 12:04:00 +0800",
+     "summary": "Agent 自主构建高保真的仿真世界，在其中采集数据、训练和迭代策略。",
+     "source": "机器之心",
+     "zh": "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real"
     },
     {
-     "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-     "link": "https://arxiv.org/abs/2612.15625",
-     "pubDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI",
-     "source": "arXiv cs.AI",
-     "zh": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification"
+     "title": "openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=2&sn=656428d64dfec5f294978331cbdc96e5",
+     "pubDate": "Fri, 11 Dec 2026 12:04:00 +0800",
+     "summary": "已上线WorkSwarm。",
+     "source": "机器之心",
+     "zh": "openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分"
     },
     {
-     "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-     "link": "https://arxiv.org/abs/2612.15631",
-     "pubDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal ",
-     "source": "arXiv cs.AI",
-     "zh": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+     "title": "aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=1&sn=22b202010e718c4dc5f167ff2659ba05",
+     "pubDate": "Fri, 11 Dec 2026 12:04:00 +0800",
+     "summary": "兼顾专项决策能力与轻量化部署的新选择。",
+     "source": "机器之心",
+     "zh": "aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型"
     },
     {
-     "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-     "link": "https://arxiv.org/abs/2612.15677",
-     "pubDate": "Fri, 11 Dec 2026 00:00:00 -0500",
-     "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective in solving these prob",
-     "source": "arXiv cs.AI",
-     "zh": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems"
+     "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+     "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+     "pubDate": "Fri, 11 Dec 2026 03:32:19 +0000",
+     "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared fi",
+     "source": "MarkTechPost",
+     "zh": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code"
     }
    ]
   },
@@ -433,6 +433,22 @@
      "zh": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?"
     },
     {
+     "title": "Chip Industry Week In Review",
+     "link": "https://semiengineering.com/chip-industry-week-in-review-167/",
+     "pubDate": "Fri, 11 Dec 2026 08:01:36 +0000",
+     "summary": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Sem",
+     "source": "Semiconductor Engineering",
+     "zh": "芯片行业周回顾"
+    },
+    {
+     "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
+     "link": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
+     "pubDate": "Fri, 11 Dec 2026 08:01:00 +0000",
+     "summary": "Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow"
+    },
+    {
      "title": "CTO Interview with Sarah Osentoski of Vinci",
      "link": "https://semiwiki.com/eda/vinci/377271-cto-interview-with-sarah-osentoski-of-vinci/",
      "pubDate": "Thu, 10 Dec 2026 18:00:45 +0000",
@@ -465,28 +481,20 @@
      "zh": "TechWorks becomes UK Semiconductor to Systems Industry Association"
     },
     {
-     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
-     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
-     "source": "Semiconductor Today",
-     "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
+     "title": "The Future Of Memory: Where HBM Goes Next",
+     "link": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
+     "pubDate": "Thu, 10 Dec 2026 08:08:02 +0000",
+     "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "The Future Of Memory: Where HBM Goes Next"
     },
     {
-     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
-     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
-     "source": "Semiconductor Today",
-     "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
-    },
-    {
-     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
-     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
-     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
-     "source": "Semiconductor Today",
-     "zh": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects"
+     "title": "Closing The Silicon Photonics Verification Gap",
+     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
+     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
+     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Closing The Silicon Photonics Verification Gap"
     }
    ]
   },
@@ -841,6 +849,22 @@
    "total": 9,
    "items": [
     {
+     "title": "Tracker evolution",
+     "link": "https://www.pv-magazine.com/2026/12/12/tracker-evolution/",
+     "pubDate": "Sat, 12 Dec 2026 05:00:00 +0000",
+     "summary": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing wor",
+     "source": "pv magazine",
+     "zh": "Tracker evolution"
+    },
+    {
+     "title": "Sunrise Wind Powers On!",
+     "link": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/",
+     "pubDate": "Sat, 12 Dec 2026 04:48:26 +0000",
+     "summary": "The Offshore Wind Project Generated Its First Electricity While Construction Is Ongoing EAST SETAUKET, NY. — Sunrise Wind, New York’s largest offshore wind project, has generated its first electricity, according to project developer Orsted. Once construction is completed in late 2027, Sunrise Wind w",
+     "source": "CleanTechnica",
+     "zh": "Sunrise Wind Powers On!"
+    },
+    {
      "title": "BYD’s Electric Bus Sales Soar 232%",
      "link": "https://cleantechnica.com/2026/12/11/byds-electric-bus-sales-soar-232/",
      "pubDate": "Sat, 12 Dec 2026 03:28:27 +0000",
@@ -945,14 +969,6 @@
      "zh": "Governments Extend Long-Haul Flight Tax Exemptions Following Airline Lobbying"
     },
     {
-     "title": "US Army Testing More Driverless EVs Than Ever Before",
-     "link": "https://cleantechnica.com/2026/12/11/driverless-evs-us-defense-army-autonomous-fleet/",
-     "pubDate": "Fri, 11 Dec 2026 14:34:02 +0000",
-     "summary": "US self-driving vehicle innovators are lending their expertise to a driverless EV demonstration project at Fort Benning as part of a broader project to bring autonomous operation to the Army's fleet of 150,000 vehicles. The post US Army Testing More Driverless EVs Than Ever Before appeared first on ",
-     "source": "CleanTechnica",
-     "zh": "US Army Testing More Driverless EVs Than Ever Before"
-    },
-    {
      "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
      "link": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
      "pubDate": "Fri, 11 Dec 2026 09:07:04 -0500",
@@ -1023,14 +1039,6 @@
      "summary": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
      "source": "Energy Storage News",
      "zh": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions"
-    },
-    {
-     "title": "EU reforms electricity grid tariffs and connection rules",
-     "link": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules/",
-     "pubDate": "Fri, 11 Dec 2026 12:00:00 +0000",
-     "summary": "EU energy ministers have agreed to revise electricity network charges and connection rules, allowing targeted tariffs for large consumers and prioritizing projects ready to connect, while setting targets for smart meter deployment across the bloc. The post EU reforms electricity grid tariffs and con",
-     "source": "pv magazine",
-     "zh": "EU reforms electricity grid tariffs and connection rules"
     },
     {
      "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
@@ -1753,6 +1761,30 @@
    "total": 18,
    "items": [
     {
+     "title": "Coupang火箭配送入仓后回款周期拉长，韩国站还能不能做？",
+     "link": "https://www.baijing.cn/question/639374",
+     "pubDate": "Sat, 12 Dec 2026 05:02:02 +0000",
+     "summary": "刚入驻Coupang韩国站三个月，做小家电配件，团队5个人，月销售额约8万人民币。走火箭配送入仓后，订单确实起量了，但结算回款周期从后台显示的7天变成了实际近20天才到账，同时入仓后因为库存周转慢，部分SKU的仓储费吃掉了毛利。已经试过调整入仓比例、把慢动销款转成自发货，但转化率掉了一半。现在卡在到底是继续押火箭配送冲权重，还是退回自发货保现金流。想直接问：在韩国站做火箭配送，回款周期和入仓时效的平衡点一般怎么定？",
+     "source": "白鲸出海",
+     "zh": "Coupang火箭配送入仓后回款周期拉长，韩国站还能不能做？"
+    },
+    {
+     "title": "下架谷爱凌物料，掩盖不了波司登的真问题",
+     "link": "https://www.huxiu.com/article/4912956.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 13:00:38 +0800",
+     "summary": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队 四年前，中国服装品牌波司登将北京冬奥会冠军放进自己的橱窗，又在四年后，悄悄地把她从货架上撤了下来。 截止目前，波司登天猫、小红书和抖音旗舰店里，搜索“谷爱凌”、“谷爱凌同款”等提示词，不再有任何商品链接。 小红书11日12日前后对比 天猫和抖音已下架谷爱凌的物料 在天猫和抖音的波司登旗舰店搜索谷爱凌，已没有相关素材 12月11日晚间，波司登向界面新闻回应此事称，关于品牌代言人的相关信息，请以波司登官方渠道发布的内容为准。 下架谷爱凌物料的缘由要提到三天前，谷爱凌在社交平台发长文，悼念在纽约地铁遇袭身亡的42岁广东恩平籍厨师梁杰财。谷爱凌的",
+     "source": "虎嗅",
+     "zh": "下架谷爱凌物料，掩盖不了波司登的真问题"
+    },
+    {
+     "title": "Temu 美国全托管备货前，怎么用广告测款把 CPA 压在多少才敢下单？",
+     "link": "https://www.baijing.cn/question/639373",
+     "pubDate": "Sat, 12 Dec 2026 04:56:57 +0000",
+     "summary": "上个月给一款厨房硅胶垫做全托管测款，在 Facebook 和 TikTok 各投了 300 美金，落地页点击率 2.1%，加购率 4.7%，但后台核出来的单次购买成本到了 11 美金，比同类目其他款高出近一倍。团队就 3 个人，没有专职投手，素材是手机拍的。现在卡在要不要按这个 CPA 继续备货：如果按 Temu 的核价利润倒推，广告成本最多只能吃到 6 美金左右，可眼下素材和人群都还没跑开。想问问做过全托管测款的人，你们判断一个款能不能放量，是看 CPA 绝对值，还是看加购到下单的转化拐点？",
+     "source": "白鲸出海",
+     "zh": "Temu 美国全托管备货前，怎么用广告测款把 CPA 压在多少才敢下单？"
+    },
+    {
      "title": "法国配音排期卡住上线，4人本地化组该怎么排？",
      "link": "https://www.baijing.cn/question/639372",
      "pubDate": "Sat, 12 Dec 2026 04:41:46 +0000",
@@ -1849,14 +1881,6 @@
      "zh": "170套荒废别墅流拍，泰禾债务残局待解"
     },
     {
-     "title": "毛利高达75%的娃娃机，为什么没人玩了？",
-     "link": "https://www.huxiu.com/article/4912952.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 12:13:57 +0800",
-     "summary": "本文来自微信公众号： 深氪新消费 ，作者：唐纳德 这是深氪新消费第2349期分享： 它是怎么从风靡一时，到没什么人问津的呢？ 周末遛娃去哪里？不如去商场抓娃娃。 最近逛重庆万象城、北城天街甚至成都等不少城市的商场，都可以发现一个有趣的现象：几乎每个商场还摆着几排娃娃机，彩灯转着，爪子悬在一堆毛绒玩具上头。 然而，站着等机的人不多，多是被孩子拽住的家长。再往里走半层，排队的队伍挪到了另一头：VR摩托、赛车模拟器、滑梯矩阵，戴着眼镜的年轻人一队队往里进。 这是两个世界的人的娱乐爱好，一个是十年前的玩具，一个是智能时代的新玩物。 说白了，娃娃机没退场，只是它曾经占住的那片热闹，已经换了主人。那它是怎",
-     "source": "虎嗅",
-     "zh": "毛利高达75%的娃娃机，为什么没人玩了？"
-    },
-    {
      "title": "索尼 PlayStation CTO 维列加斯：AI 有望缓解游戏开发成本危机",
      "link": "https://www.ithome.com/1/040/882.htm",
      "pubDate": "Sat, 12 Dec 2026 04:13:19 GMT",
@@ -1879,14 +1903,6 @@
      "summary": "团队 5 个人，3 月刚把 TikTok Shop 英国本土店跑起来，现在日均 60 单左右，客单价 18 英镑上下，货从国内发到英国海外仓再本地履约。上周收到平台通知要求补充英国 VAT 号，否则影响店铺流量和结算。现在的问题是没人专门盯税务：运营 2 人排期满，财务是兼职按周来一次，注册 VAT 和后续季度申报的节奏完全排不进去。已经问过两家代理，报价差一倍，也试过自己看 HMRC 的注册流程，卡在需要本地地址和后续申报责任划分上。像我们这种 5 人小团队、月 GMV 三万多英镑的阶段，VAT 注册和申报是外包给代理还是内部兼着做更稳？",
      "source": "白鲸出海",
      "zh": "TikTok Shop 英国本土店刚起量，VAT 注册和申报排期该由谁盯？"
-    },
-    {
-     "title": "Shopify 北美站加购率不低但结账转化只有 1.1%，是选品备货的问题吗？",
-     "link": "https://www.baijing.cn/question/639368",
-     "pubDate": "Sat, 12 Dec 2026 03:24:23 +0000",
-     "summary": "我们做北美独立站，Shopify 建站，主推户外露营配件，SKU 大概 40 个，团队 6 人，去年 Q4 开始起量，月广告预算 1.5 万美元左右。现在加购率能到 8%，但结账转化只有 1.1%，而且退货率接近 12%，主要集中在两款折叠桌椅，客诉说实物比详情页显小。备货是提前 45 天从国内工厂走海运，爆款经常断货两周，滞销款又压着库存。已经试过改详情页尺寸对比图、加购后邮件挽回、把退货率高的两款降价清货，但转化没起来。想确认这种加购高、结账低、退货高的情况，到底该先动选品和备货结构，还是先查结账流程？判断标准是什么？",
-     "source": "白鲸出海",
-     "zh": "Shopify 北美站加购率不低但结账转化只有 1.1%，是选品备货的问题吗？"
     },
     {
      "title": "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场",
@@ -1913,22 +1929,6 @@
      "zh": "OpenAI 计划于 2027 年初进行 IPO"
     },
     {
-     "title": "印度站跨境卖家合规要求下，选品和备货节奏该怎么调整？",
-     "link": "https://www.baijing.cn/question/639367",
-     "pubDate": "Sat, 12 Dec 2026 02:56:55 +0000",
-     "summary": "我们做手机配件，去年底开始做印度站，团队6个人，月备货预算大概8万人民币。上个月有两批货因为BIS认证和WPC的ETA问题卡在清关，滞留了18天，退货率也从4%涨到9%。现在不敢大批量备货，但小批量又压不住物流成本。已经试过找本地清关代理、提前做认证，但认证周期和选品节奏对不上，卡在不知道该按合规周期倒推备货，还是先小批量测款再补货。想请教做印度站的同行，你们选品时怎么把BIS和WPC认证时间算进备货计划？退货率高的品类是不是干脆不碰？",
-     "source": "白鲸出海",
-     "zh": "印度站跨境卖家合规要求下，选品和备货节奏该怎么调整？"
-    },
-    {
-     "title": "半导体股成为焦点：留意这只ETF还可能跌多深",
-     "link": "https://www.tmtpost.com/8237986.html",
-     "pubDate": "Sat, 12 Dec 2026 10:54:31 +0800",
-     "summary": "在科技行业整体起起落落的大背景下，半导体股票可能正逼近一个关键点位。请警惕这些信号。",
-     "source": "钛媒体",
-     "zh": "半导体股成为焦点：留意这只ETF还可能跌多深"
-    },
-    {
      "title": "2025 年泰州第二，2026 年前三季度第五，兴化掉在哪一步",
      "link": "https://www.tmtpost.com/8237812.html",
      "pubDate": "Sat, 12 Dec 2026 10:50:00 +0800",
@@ -1945,6 +1945,14 @@
      "zh": "海外钨矿加快开发，中国钨产业为何难以被替代？"
     },
     {
+     "title": "“不为挣钱”教别人卖货，俞敏洪走上罗永浩的“老路”？",
+     "link": "https://www.tmtpost.com/8237703.html",
+     "pubDate": "Sat, 12 Dec 2026 10:42:00 +0800",
+     "summary": "随着俞敏洪亲自下场创办新东方电商学堂，电商培训赛道或再起风云。",
+     "source": "钛媒体",
+     "zh": "“不为挣钱”教别人卖货，俞敏洪走上罗永浩的“老路”？"
+    },
+    {
      "title": "Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn&apos;t finalized; Iconiq closed a $5.75B fund in 2024, its largest ever (Natasha Mascarenhas/Bloomberg)",
      "link": "https://www.techmeme.com/261211/p42#a261211p42",
      "pubDate": "Fri, 11 Dec 2026 21:35:01 -0500",
@@ -1956,7 +1964,7 @@
      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
      "link": "https://blue-continuum.com/the-invention-of-immortality",
      "pubDate": "Sat, 12 Dec 2026 02:04:11 +0000",
-     "summary": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?id=50861843 Points: 11 # Comments: 0",
+     "summary": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?id=50861843 Points: 16 # Comments: 0",
      "source": "Hacker News",
      "zh": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection"
     },
@@ -1964,7 +1972,7 @@
      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
      "link": "https://eraofai.org/",
      "pubDate": "Sat, 12 Dec 2026 01:34:36 +0000",
-     "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 21 # Comments: 7",
+     "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 26 # Comments: 10",
      "source": "Hacker News",
      "zh": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
     },
@@ -1980,7 +1988,7 @@
      "title": "How Diplomats See the World",
      "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
      "pubDate": "Sat, 12 Dec 2026 01:09:04 +0000",
-     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 59 # Comments: 15",
+     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 83 # Comments: 23",
      "source": "Hacker News",
      "zh": "How Diplomats See the World"
     },
@@ -2249,6 +2257,30 @@
    "total": 13,
    "items": [
     {
+     "title": "中国建筑模块化数据中心智能工厂在南京投产",
+     "link": "https://finance.eastmoney.com/news/11219,202612123954194483.html",
+     "pubDate": "Sat, 12 Dec 2026 12:56:10 +0800",
+     "summary": "中国建筑 12日消息，近日， 中国建筑 模块化 数据中心 智能工厂在南京正式投产。智能工厂对标工信部卓越级智能工厂标准建造，占地约4万平方米，由中央数据集成控制、机电部品智能制造、箱体智能制造、箱体智能涂装、机电系统集成装配等五大单元39个工位构成，配置系列智能装备65台（套），工厂预制化率超90%，生产效率提升50%以上，产能达到年产1200台（套）。产品涵盖柴发、 电力 、IT、制冷、辅助五大类13项标准模块，智能化柔性生产能力位居行业前列。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "中国建筑模块化数据中心智能工厂在南京投产"
+    },
+    {
+     "title": "底座已建好 AI和平台技术究竟能帮药企走多远",
+     "link": "https://hk.eastmoney.com/news/11362,202612123954194310.html",
+     "pubDate": "Sat, 12 Dec 2026 12:53:00 +0800",
+     "summary": "以“十年·引领·创变”为主题的和铂医药2026全球创新日日前在沪举行，与会嘉宾共同探讨生物医药创新的发展方向与产业机遇。 会场之内，AI制药仍是聚焦热点。当下，AI已能优化分子，但行业真正卡点在临床验证。大家更关心的是，当疾病复杂性远超单一分子通路时， AI和平台技术究竟能帮药企走多远 。 从引入到输出 过去十年，中国 创新药 产业加速从技术积累迈向全球创新，而和铂医药作为这一进程的参与者与推动者，依托自有抗体技术平台、差异化研发管线及全球合作网络，持续推动技术创新向临床价值转化。 “十年前一提到国际合作，肯定想如何引进、如何对接国外的先进技术、先进理念和先进人才。”和铂医药创始人、董事长兼首",
+     "source": "东方财富股票",
+     "zh": "底座已建好 AI和平台技术究竟能帮药企走多远"
+    },
+    {
+     "title": "2026传感器大会在河南郑州开幕",
+     "link": "http://www.eeo.com.cn/2026/1212/1123025.shtml",
+     "pubDate": "Sat, 12 Dec 2026 12:52:13 +0800",
+     "summary": "本报讯 （记者肖艳青）12月12日，2026传感器大会在河南郑州开幕。 据悉，本届大会以“感知世界 智创未来”为主题，围绕“强产业、强合作、强品牌”目标，汇聚传感器领域两院院士、知名科学家、领军企业家暨政府主管部门代表，聚焦传感技术前沿方向、产业变革趋势暨生态建设热点，开展主旨演讲、高端对话与深度对接，共谋传感器赋能新质生产力发展新路径。 （编辑 李家琪）",
+     "source": "经济观察网",
+     "zh": "2026传感器大会在河南郑州开幕"
+    },
+    {
      "title": "抚顺特钢：全球首个25吨级GH3535镍基高温合金自耗锭通过现场鉴证",
      "link": "https://finance.eastmoney.com/news/11219,202612123954194283.html",
      "pubDate": "Sat, 12 Dec 2026 12:39:47 +0800",
@@ -2279,22 +2311,6 @@
      "summary": "北京时间12月12日凌晨，美股三大指数收盘涨跌不一。 道琼斯工业平均指数报48993.88点，跌0.31%； 纳斯达克 指数报23587.96点，涨1.09%；标普500指数报7066.17点，涨0.28% 。 国际油价周五大幅跳水： 布伦特原油一度跌破85美元/桶，WTI跌幅超过5% 。油价回落带动通胀预期降温，市场对美联储进一步激进加息的担忧边际缓解，对利率更敏感的科技成长股获得估值端喘息空间。 费城 半导体 指数大涨4.24% ，成分股全线上涨。 莱迪思半导体 涨8.98%； 博通 涨8.72%，其四季度AI 半导体 收入同比增长245% ，业绩超出预期；SITIME涨8.68%，COH",
      "source": "东方财富股票",
      "zh": "油价跳水送来反弹窗口？费半指数涨超4%，存储芯片集体“回血”，英伟达也反弹了"
-    },
-    {
-     "title": "链通、势聚、业兴：业界共议铁矿石市场新秩序",
-     "link": "https://finance.eastmoney.com/news/11219,202612123954192675.html",
-     "pubDate": "Sat, 12 Dec 2026 12:26:07 +0800",
-     "summary": "中经记者杜丽娟北京报道 12月10日，由北京 铁矿石 交易中心（以下简称“北铁中心”）主办的中国 铁矿石 现货交易平台第十二届会员大会在北京召开。本次大会以“链通、势聚、业兴”为主题，汇聚了来自政府部门、行业协会，国内外钢厂、矿山、贸易和 港口 企业、交易及指数机构等嘉宾参会。 中国钢铁 工业协会副会长刘安栋在致辞中指出，北铁指数锚定中国 港口 现货真实成交，源自市场、反映市场、服务市场，未来要走好从有到强、从强到用的长远道路。他呼吁行业企业以真实成交为本、以场景落地为要，共同推进北铁指数做“实”做“准”、应用做“广”做“深”，携手共建公平、透明、可持续的 铁矿石 市场新秩序。 中国矿产资源集",
-     "source": "东方财富股票",
-     "zh": "链通、势聚、业兴：业界共议铁矿石市场新秩序"
-    },
-    {
-     "title": "*ST八钢“甩包袱”：拟8.06亿元转让131万吨炼钢产能指标",
-     "link": "https://finance.eastmoney.com/news/11215,202612123954193075.html",
-     "pubDate": "Sat, 12 Dec 2026 12:26:02 +0800",
-     "summary": "12月8日， *ST八钢 （600581.SH）公告披露，其拟以非公开协议转让方式，将旗下2座40吨转炉对应的 131万吨炼钢产能指标 ，转让给关联方A公司，交易总价 8.0565亿元 （含增值税）。本次交易属于关联交易，不构成重大资产重组，已通过公司第九届董事会第十四次会议审议，后续尚需股东大会审议批准。 兰格 钢铁 网研究中心副主任葛昕在接受《中国经营报》记者采访时表示，本次交易通过“指标流转+物理出清”模式实现低效产能合规退出。对 *ST八钢 而言，可将长期闲置的产能变现，补充现金流；对区域市场而言，有助于化解当地 普钢 同质化竞争。 转让闲置产能指标 据公告披露，上述交易以2026年3",
-     "source": "东方财富股票",
-     "zh": "*ST八钢“甩包袱”：拟8.06亿元转让131万吨炼钢产能指标"
     },
     {
      "title": "宜家用992个单词，写了一本给AI看的产品目录",
@@ -2407,14 +2423,6 @@
      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
      "source": "MarketWatch",
      "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
-    },
-    {
-     "title": "拟禁止在飞机上使用充电宝，民航局公开征求意见",
-     "link": "http://www.eeo.com.cn/2026/1212/1122788.shtml",
-     "pubDate": "Sat, 12 Dec 2026 10:26:12 +0800",
-     "summary": "12月11日，据中国民用航空局消息，中国民航局在征求有关单位意见的基础上，形成了《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》，现向社会公开征求意见。 其中提到，充电宝只能在手提行李中携带或随身携带，严禁在托运行李中携带；禁止携带未标明额定能量的充电宝；禁止携带漏液、鼓包、破损、变形等存在安全缺陷的充电宝；旅客所持境内购买的列入3C 认证范围的充电宝须取得 CCC 强制性产品认证；不得在机上...",
-     "source": "经济观察网",
-     "zh": "拟禁止在飞机上使用充电宝，民航局公开征求意见"
     },
     {
      "title": "英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累",

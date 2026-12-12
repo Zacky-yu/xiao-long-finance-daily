@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 09:12:01",
+ "generated_at": "2026/12/12 09:31:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1298,6 +1298,14 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
+     "title": "What comes next for the Space Development Agency",
+     "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+     "pubDate": "Sat, 12 Dec 2026 01:10:18 +0000",
+     "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews .",
+     "source": "SpaceNews",
+     "zh": "What comes next for the Space Development Agency"
+    },
+    {
      "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
      "pubDate": "Fri, 11 Dec 2026 21:01:24 +0000",
@@ -1394,14 +1402,6 @@ window.INDUSTRY_DATA = {
      "zh": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence"
     },
     {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
-    },
-    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1432,14 +1432,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1514,28 +1506,36 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
-    },
-    {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
-    },
-    {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
      "source": "SpaceNews",
      "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+    },
+    {
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+    },
+    {
+     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
+     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
     }
    ]
   },
@@ -1762,6 +1762,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "厦门翔安国际机场已具备投用条件，计划明年 1 月 21 日投入运营",
+     "link": "https://www.ithome.com/1/040/820.htm",
+     "pubDate": "Sat, 12 Dec 2026 01:26:15 GMT",
+     "summary": "IT之家 12 月 12 日消息，厦门翔业集团有限公司今天（12 日）上午通过公众号宣布，厦门翔安国际机场已具备投用条件，目前正有序推进转场工作，计划于 2027 年 1 月 21 日零时起 投入运营。 届时厦门高崎国际机场将同步关闭 。 据央视新闻报道，厦门翔安国际机场作为国家“十四五”重大交通枢纽工程，位于厦门市翔安区大嶝岛，核心区规划面积 20.16 平方公里，定位为 我国重要的国际机场、区域枢纽机场、两岸交流门户机场 。 IT之家从报道中获悉，一期建成投运后，可满足年旅客吞吐量 4500 万人次、货邮吞吐量 75 万吨、飞机起降 38 万架次的使用需求，约为厦门高崎国际机场的两倍。",
+     "source": "IT之家",
+     "zh": "厦门翔安国际机场已具备投用条件，计划明年 1 月 21 日投入运营"
+    },
+    {
+     "title": "Shopee菲律宾COD拒收率飙到18%，备货和退货该怎么重新算？",
+     "link": "https://www.baijing.cn/question/639363",
+     "pubDate": "Sat, 12 Dec 2026 01:21:08 +0000",
+     "summary": "上个月菲律宾站COD订单拒收率从9%冲到18%，我们做的是手机配件类目（数据线、充电头、支架共40多个SKU），团队6个人，刚过起量阶段，日均单量300左右。现在的问题是：拒收包裹退回海外仓后，二次上架的动销明显变慢，有几款数据线退货回来包装压坏只能报损，单个SKU备货周期从25天拉长到40天，资金压在滞销库存上差不多占了月流水的三成。已经试过在标题和详情页加“COD请确认收货”提示、把客单价高的套装改成预付优惠，拒收率只降到15%左右。卡在选品和备货节奏上：是不是该把低单价、易损的SKU从COD里剔掉，只保留高客单做预付？想听听大家判断哪些品类适合继续跑COD、备货深度按什么标准压。",
+     "source": "白鲸出海",
+     "zh": "Shopee菲律宾COD拒收率飙到18%，备货和退货该怎么重新算？"
+    },
+    {
+     "title": "抖音持续打击治理色情低俗内容：今年累计配合有关部门抓获 214 人，月均处置 38.2 万条违规信息",
+     "link": "https://www.ithome.com/1/040/819.htm",
+     "pubDate": "Sat, 12 Dec 2026 01:18:50 GMT",
+     "summary": "IT之家 12 月 12 日消息，据抖音黑板报，近期平台色情低俗违规行为不断演变，呈现出团伙化、跨境化特征，违规链条日趋复杂。对此，抖音持续升级治理能力，压缩违规内容生存空间。 2026 年以来，抖音加强违法犯罪线索挖掘，上报展示淫秽色情、色情导流等违法犯罪行为线索，累计配合有关部门抓获 214 人；在日常治理基础上， 挖掘 AI 生成低俗内容等新型违规，升级风险识别和处置，阻断违规内容传播，月均处置涉色情低俗内容 38.2 万条 。 典型案例一：直播间裸露隐私部位，涉嫌传播淫秽物品，3 人被采取刑事强制措施 平台发现，部分主播在直播过程中，通过俯身、开合腿等特定肢体动作，暴露身体敏感部位，以",
+     "source": "IT之家",
+     "zh": "抖音持续打击治理色情低俗内容：今年累计配合有关部门抓获 214 人，月均处置 38.2 万条违规信息"
+    },
+    {
+     "title": "在与医疗无关的对话中，ChatGPT 识别用户中风前兆并成功预警",
+     "link": "https://www.ithome.com/1/040/818.htm",
+     "pubDate": "Sat, 12 Dec 2026 01:16:04 GMT",
+     "summary": "IT之家 12 月 12 日消息，当地时间 11 日，据英国 BBC 报道，OpenAI 旗下聊天机器人 ChatGPT 在一次与医疗无关的技术支持对话中，察觉一名 60 岁男子出现中风征兆 ，并提醒他立即就医。 男子原本是在向 ChatGPT 咨询电脑问题，但聊天机器人从他发来的消息中 发现文字表达出现错乱 ，随即建议他拨打急救电话，提醒他可能正出现神经系统异常。 这名仅以 A.为名的男子随后前往耶路撒冷的沙雷泽德克医疗中心。经检查，医护人员确认他发生了俗称“小中风”的短暂性脑缺血发作（TIA），并安排他住院数日。 A.表示，自己很庆幸当时听从了 ChatGPT 的建议，也把它当作一位“好朋",
+     "source": "IT之家",
+     "zh": "在与医疗无关的对话中，ChatGPT 识别用户中风前兆并成功预警"
+    },
+    {
+     "title": "部分用户反馈 Microsoft 365 Office 反复自动退出账号，微软尚未回应",
+     "link": "https://www.ithome.com/1/040/817.htm",
+     "pubDate": "Sat, 12 Dec 2026 01:15:23 GMT",
+     "summary": "IT之家 12 月 12 日消息，据外媒 neowin 报道，近期有部分用户在 Reddit 论坛上反映自己的 Microsoft 365 Office 突然自动退出登录，许可证也随之失效， 不过用户重新登录后便能恢复正常，但之后可能又会自动退出登录 。 外媒表示，目前有一种能够解决激活问题的临时方法：首先关闭所有 Office 应用，然后重置位于 % localappdata%\\Microsoft 目录下的 OneAuth 和 IdentityCache 文件夹。完成后重新启动 Office 应用并登录账户，即可尝试恢复许可证激活状态。 需要注意的是，目前用户反馈的故障表现并不完全相同，尚无",
+     "source": "IT之家",
+     "zh": "部分用户反馈 Microsoft 365 Office 反复自动退出账号，微软尚未回应"
+    },
+    {
+     "title": "盖茨锐评黄仁勋复职风波：他很出色，但没他英伟达也能蓬勃发展",
+     "link": "https://www.ithome.com/1/040/815.htm",
+     "pubDate": "Sat, 12 Dec 2026 01:08:11 GMT",
+     "summary": "IT之家 12 月 12 日消息，彭博社昨日（12 月 11 日）发布博文，报道称针对黄仁勋复职风波，微软联合创始人比尔 · 盖茨（Bill Gates）罕见就政商关系发声， 直言政府直接介入企业董事会“非常不寻常”，这不是事情应有的运作方式。 盖茨在接受采访时表示，政府不该打电话给董事会并影响企业决策。他还提到，美国政府在英伟达竞争对手英特尔持有股份，这种角色交织值得警惕。 彭博社报道这场风波始于 11 月 12 日，英伟达董事会因婚外情等因素，当天宣布罢免黄仁勋。不过仅时隔 11 天，在特朗普干预下，黄仁勋重新出任首席执行官。消息震动硅谷，也引发外界对英伟达治理独立性的质疑。 盖茨认为，英",
+     "source": "IT之家",
+     "zh": "盖茨锐评黄仁勋复职风波：他很出色，但没他英伟达也能蓬勃发展"
+    },
+    {
      "title": "OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune)",
      "link": "https://www.techmeme.com/261211/p40#a261211p40",
      "pubDate": "Fri, 11 Dec 2026 20:00:52 -0500",
@@ -1786,14 +1834,6 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容"
     },
     {
-     "title": "消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%",
-     "link": "https://www.ithome.com/1/040/813.htm",
-     "pubDate": "Sat, 12 Dec 2026 00:49:18 GMT",
-     "summary": "IT之家 12 月 12 日消息，《华尔街日报》北京时间今天（12 日）上午报道称，OpenAI 今年第四季度多个核心业务板块的营收表现均未达到预期， 其中企业产品的销售额较目标低 42% 。 报道还指出，OpenAI 面向重要客户的销售额在 11 月大幅下滑，与此同时，公司在争取大型客户广告业务方面也进展不顺。 为扭转此前产品发布遇冷的局面，OpenAI 推出了新模型 GPT-6.3 Astra。报道指出，上个月发布的上一代 Astra 模型受到部分早期用户批评，被评价为表现不稳定、风格古怪，还有用户抱怨使用体验令人沮丧。 上一代模型未能获得理想反响，也给 OpenAI 带来了新的压力。公司",
-     "source": "IT之家",
-     "zh": "消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42%"
-    },
-    {
      "title": "当减重变成长期治疗，谁来支付这张账单？",
      "link": "https://www.huxiu.com/article/4912914.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 08:46:28 +0800",
@@ -1802,44 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "当减重变成长期治疗，谁来支付这张账单？"
     },
     {
-     "title": "保时捷表态：不会人为限制产量，更不会借此提高售价",
-     "link": "https://www.ithome.com/1/040/811.htm",
-     "pubDate": "Sat, 12 Dec 2026 00:33:04 GMT",
-     "summary": "IT之家 12 月 12 日消息，保时捷希望进一步提高盈利能力，但并不打算通过人为压低产量、抬高售价来实现这一目标。尽管全面重组战略将推动品牌进一步向高端市场转型，保时捷仍强调，不会放弃入门级车型。 当地时间 9 日，保时捷北美公司 CEO 蒂莫 · 雷施在接受《汽车新闻》采访时明确表示：“我们的战略绝不是人为压低销量，再以此为由提高价格。 恰恰相反 。” 今年 10 月，保时捷 CEO 骆明楷公布了一份转型计划，使外界担忧品牌会进一步走向“高端化”和“小众化”，甚至牺牲主流消费者的利益。 据了解，该战略旨在通过将业务重心 更多转向高利润率领域 来改善盈利能力。 保时捷希望将全球年交付量的盈亏",
-     "source": "IT之家",
-     "zh": "保时捷表态：不会人为限制产量，更不会借此提高售价"
-    },
-    {
-     "title": "曝三星调控 Galaxy S27 系列手机定价：标准版不涨价、Ultra 涨幅低于 10%",
-     "link": "https://www.ithome.com/1/040/810.htm",
-     "pubDate": "Sat, 12 Dec 2026 00:32:16 GMT",
-     "summary": "IT之家 12 月 12 日消息，科技媒体 sammyguru 昨日（12 月 11 日）发布博文，报道称三星计划调整 Galaxy S27 系列旗舰手机定价策略， 正考虑对不同机型采取差异化定价，从而遏制涨价对销量的影响。 消息源称三星已与韩国运营商进行磋商，暂定方案是让 Galaxy S27 与 Galaxy S27+ 的起售价维持在与前代相同的水平，从而避免入门旗舰再次涨价。 IT之家援引博文介绍，定位更高的 Galaxy S27 Pro 与 Galaxy S27 Ultra 则可能小幅上调， 其中 Ultra 的涨幅预计控制在个位数百分比区间。 该媒体指出这一方案目前仅针对韩国市场，其",
-     "source": "IT之家",
-     "zh": "曝三星调控 Galaxy S27 系列手机定价：标准版不涨价、Ultra 涨幅低于 10%"
-    },
-    {
      "title": "美妆的“战国时刻”：还在抄作业的品牌将面临淘汰",
      "link": "https://www.huxiu.com/article/4912912.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 08:31:38 +0800",
      "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 今天是双十二，我写一篇现在的市场现状与历史最接近的状态，以便从历史规律中更好的预测市场的趋势。 先亮一组数。2021年到2025年，化妆品品牌企业的平均营销费用率从33.36%干到了45.53%，同期平均扣非利润率从17.56%掉到了11.34%。营销多花了十二个点，利润少了六个点。这不是“竞争激烈”四个字能糊弄过去的，这是一个结构性的信号：花钱买模仿资格的成本在飙升，而模仿带来的回报在塌方。 再把镜头拉远一点。2025年美妆全渠道交易额1.1万亿，同比只增长了2.83%，国货份额冲到了57.37%，但与此同时，全年被淘汰的品牌数量是2.69万",
      "source": "虎嗅",
      "zh": "美妆的“战国时刻”：还在抄作业的品牌将面临淘汰"
-    },
-    {
-     "title": "京东首批全职骑手、快递小哥入住上海徐汇“服务者之家”：免费住宿、最多可节省 2 小时上班通勤时间",
-     "link": "https://www.ithome.com/1/040/809.htm",
-     "pubDate": "Sat, 12 Dec 2026 00:28:43 GMT",
-     "summary": "IT之家 12 月 12 日消息，据“京东物流黑板报”，近日首批京东全职骑手、快递小哥已陆续入住位于上海市徐汇区的京东“服务者之家”。这是京东在华东地区落地的首个“服务者之家”， 目前对符合入住条件的京东全职骑手及快递小哥免费提供住宿 ，进一步降低一线服务者居住成本、实现就近安居。 据报道，这一“服务者之家”紧邻上海南站交通枢纽，地铁 1 号线、3 号线、15 号线通达，周边商圈密集，方便在附近送单的骑手、快递小哥就近工作和生活。 公寓房间均配有空调、独立卫浴，同时设有厨房、洗衣房、会客厅等公共生活设施 。 例如，京东全职骑手刘志鹏此前租住地距离日常配送商圈七八公里，入住“服务者之家”后，每天",
-     "source": "IT之家",
-     "zh": "京东首批全职骑手、快递小哥入住上海徐汇“服务者之家”：免费住宿、最多可节省 2 小时上班通勤时间"
-    },
-    {
-     "title": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上 IPO 纪录",
-     "link": "https://www.ithome.com/1/040/808.htm",
-     "pubDate": "Sat, 12 Dec 2026 00:25:18 GMT",
-     "summary": "IT之家 12 月 12 日消息，科技媒体 Business Insider 今天（12 月 12 日）发布博文，报道称 OpenAI 正在加速推进上市进程， 乐观预估可在 2027 年上半年完成上市，并有可能刷新人类 IPO 上市纪录。 知情人士透露，OpenAI 公司已私下向 IPO 行业人士表示，对 2027 年上半年完成上市持乐观态度， 并力争最早在 2027 年初做好上市准备。 OpenAI 首席财务官萨拉 · 弗莱尔与总裁格雷格 · 布罗克曼此前曾公开提及，公司可能于 2027 年启动上市。最新消息进一步收窄了外界对上市时间窗口的预期，也让 OpenAI 的资本化进程持续升温。 从",
-     "source": "IT之家",
-     "zh": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上 IPO 纪录"
     },
     {
      "title": "强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年",
@@ -1901,7 +1909,7 @@ window.INDUSTRY_DATA = {
      "title": "Cosmopolitan v5.0",
      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
      "pubDate": "Fri, 11 Dec 2026 23:10:41 +0000",
-     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 76 # Comments: 15",
+     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 86 # Comments: 19",
      "source": "Hacker News",
      "zh": "Cosmopolitan v5.0"
     },
@@ -1917,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "PostHog got attacked and what we're doing about it",
      "link": "https://posthog.com/blog/posthog-attack-dec-2026",
      "pubDate": "Fri, 11 Dec 2026 22:46:00 +0000",
-     "summary": "Article URL: https://posthog.com/blog/posthog-attack-dec-2026 Comments URL: https://news.ycombinator.com/item?id=50860362 Points: 75 # Comments: 40",
+     "summary": "Article URL: https://posthog.com/blog/posthog-attack-dec-2026 Comments URL: https://news.ycombinator.com/item?id=50860362 Points: 77 # Comments: 45",
      "source": "Hacker News",
      "zh": "PostHog got attacked and what we're doing about it"
     },
@@ -1957,7 +1965,7 @@ window.INDUSTRY_DATA = {
      "title": "Detecting unreported random number generation in scientific papers",
      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
      "pubDate": "Fri, 11 Dec 2026 21:40:53 +0000",
-     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 81 # Comments: 6",
+     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 92 # Comments: 7",
      "source": "Hacker News",
      "zh": "Detecting unreported random number generation in scientific papers"
     },
@@ -1965,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Portable Markdown – A PDF Alternative",
      "link": "https://portablemarkdown.com",
      "pubDate": "Fri, 11 Dec 2026 21:32:56 +0000",
-     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 176 # Comments: 84",
+     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 184 # Comments: 90",
      "source": "Hacker News",
      "zh": "Portable Markdown – A PDF Alternative"
     },
@@ -1973,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "A kind thing more people should do",
      "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
      "pubDate": "Fri, 11 Dec 2026 21:23:24 +0000",
-     "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 69 # Comments: 17",
+     "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 73 # Comments: 17",
      "source": "Hacker News",
      "zh": "A kind thing more people should do"
     },
@@ -1989,17 +1997,9 @@ window.INDUSTRY_DATA = {
      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
      "pubDate": "Fri, 11 Dec 2026 21:12:51 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 206 # Comments: 73",
+     "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 213 # Comments: 83",
      "source": "Hacker News",
      "zh": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
-    },
-    {
-     "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-     "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-     "pubDate": "Fri, 11 Dec 2026 20:07:30 +0000",
-     "summary": "Voyager 1 is now more than one light-day from Earth.",
-     "source": "Ars Technica",
-     "zh": "Voyager 1 stopped communicating, so NASA tried turning it off and on again"
     }
    ]
   },
@@ -2258,20 +2258,60 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-     "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 01:02:00 GMT",
-     "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-     "source": "MarketWatch",
-     "zh": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff"
+     "title": "三部门发布平潭综合实验区货物进出口税收政策",
+     "link": "https://finance.eastmoney.com/news/1352,202612123954153046.html",
+     "pubDate": "Sat, 12 Dec 2026 09:19:19 +0800",
+     "summary": "新华财经北京12月12日电（记者申铖） 记者12月11日从财政部了解到，为加快平潭 综合 实验区（以下简称平潭）开放发展，经国务院同意，财政部联合海关总署、税务总局印发《关于平潭 综合 实验区货物进出口税收政策的通知》，自2027年1月1日起实施。 根据三部门发布的通知，平潭主岛与中华人民共和国关境外其他国家和地区之间设立“一线”，平潭主岛与中华人民共和国关境内的其他地区（以下简称内地）之间设立“二线”。平潭主岛实施货物“一线”放开、“二线”管住的税收政策。 关于“一线”放开，此次发布的政策明确，免税主体为在平潭主岛登记注册并具有独立法人资格的企业、平潭主岛内的事业单位和部分民办非企业单位，保",
+     "source": "东方财富股票",
+     "zh": "三部门发布平潭综合实验区货物进出口税收政策"
     },
     {
-     "title": "厦门翔安国际机场计划2027年1月21日零时起投入运营",
-     "link": "https://finance.eastmoney.com/news/1355,202612123954145365.html",
-     "pubDate": "Sat, 12 Dec 2026 08:57:20 +0800",
-     "summary": "厦门翔业集团有限公司发布关于厦门翔安国际 机场 转场时间的公告称，厦门翔安国际 机场 已具备投用条件，目前正有序推进转场工作，计划于2027年1月21日零时起投入运营。届时厦门高崎国际 机场 将同步关闭。 （文章来源：财联社）",
+     "title": "特朗普称普京已同意新年期间实施停火",
+     "link": "https://finance.eastmoney.com/news/1959,202612123954152946.html",
+     "pubDate": "Sat, 12 Dec 2026 09:18:13 +0800",
+     "summary": "新华财经华盛顿12月11日电（记者黄强徐剑梅） 美国总统特朗普11日在社交媒体发文说，俄罗斯总统普京已同意于2026年12月31日至2027年1月2日，以及2027年1月6日至8日期间在俄乌战场实施“节日停火”。 （文章来源：新华社）",
      "source": "东方财富股票",
-     "zh": "厦门翔安国际机场计划2027年1月21日零时起投入运营"
+     "zh": "特朗普称普京已同意新年期间实施停火"
+    },
+    {
+     "title": "英伟达市值9天蒸发4.8万亿元",
+     "link": "https://finance.eastmoney.com/news/11228,202612123954152738.html",
+     "pubDate": "Sat, 12 Dec 2026 09:17:03 +0800",
+     "summary": "随着美股科技股迎来反弹，今日 英伟达 收涨1.56%。但经历前期一轮显著回调，本月至今， 英伟达 股价仍大幅下挫。 数据显示，12月1日至12月11日的 9个交易日内 ， 英伟达 股价 累计下跌16.26% ，总市值由3.7757万亿美元回落至3.0607万亿美元，合计 蒸发7150亿美元，折合人民币约4.8万亿元 。 消息面上，英伟达正向部分新入职员工发放额外股票奖励，以弥补其入职时股票奖励因股价下跌而缩水的损失。 来源：财联社 （文章来源：中国侨网）",
+     "source": "东方财富股票",
+     "zh": "英伟达市值9天蒸发4.8万亿元"
+    },
+    {
+     "title": "前11个月深圳外贸进出口5.8万亿元 同比增长超四成",
+     "link": "https://finance.eastmoney.com/news/1352,202612123954153895.html",
+     "pubDate": "Sat, 12 Dec 2026 09:17:00 +0800",
+     "summary": "据深圳海关统计，今年前11个月，深圳市累计进出口5.8万亿元人民币，同比（下同）增长41.1%。其中，出口3.01万亿元，增长21%；进口2.79万亿元，增长72%。 （文章来源：人民财讯）",
+     "source": "东方财富股票",
+     "zh": "前11个月深圳外贸进出口5.8万亿元 同比增长超四成"
+    },
+    {
+     "title": "申万宏源党委书记、董事长刘健：以“三大投行”作答金融“五篇大文章”",
+     "link": "https://finance.eastmoney.com/news/11219,202612123954152815.html",
+     "pubDate": "Sat, 12 Dec 2026 09:15:28 +0800",
+     "summary": "编者按 近期，中国证监会明确“十五五”时期资本市场八大工作方向。其中，在推进行业机构高质量发展方面，要求“进一步加快建设一流投资 银行 和投资机构。更加突出功能性要求，持续推动行业机构专注主业、完善治理、错位发展，提升 综合 实力与 专业服务 能力。积极培育良好的行业文化与投资文化”。 聚焦证券行业“十五五”时期新使命，上海证券报社联合中国证券业协会进行一线调研，推出“金融向实·证券力量——‘十五五’券业新使命”专题报道，以证券公司各条线业务发展典型案例为样本，剖析证券行业在战略转型、业务创新、合规风控、履行社会责任等领域的新探索、新模式，透视证券行业如何在服务科技创新、居民资产配置、助力金融",
+     "source": "东方财富股票",
+     "zh": "申万宏源党委书记、董事长刘健：以“三大投行”作答金融“五篇大文章”"
+    },
+    {
+     "title": "中东部大范围雨雪冰冻天气开启 多地气温将全天处于冰点之下",
+     "link": "https://finance.eastmoney.com/news/11790,202612123954150330.html",
+     "pubDate": "Sat, 12 Dec 2026 09:11:57 +0800",
+     "summary": "今天（12日），受新一股冷空气影响，中东部大范围雨雪冰冻天气开启。本轮过程中，最强降雪时段为14日至15日，河南、湖北等局地有暴雪至大暴雪，具有一定极端性，公众需关注预警预报信息，尽量避开强降雪时段出行。南北方多地寒意加重，将大范围刷新今冬气温新低，天津、济南等地下周初将开启“全天冰冻”模式，需注意防寒保暖，谨防感冒。 （文章来源：每日经济新闻）",
+     "source": "东方财富股票",
+     "zh": "中东部大范围雨雪冰冻天气开启 多地气温将全天处于冰点之下"
+    },
+    {
+     "title": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954146482.html",
+     "pubDate": "Sat, 12 Dec 2026 09:06:01 +0800",
+     "summary": "美东时间周五，埃隆·马斯克在X平台发文称，未来2至3年内， AI智能体 （AI Agents）消耗的token量将达到人类用户的1000倍。 他引用了a16z基于OpenRouter数据制作的图表：截至11月30日， AI智能体 类API密钥每周消耗token规模达203万亿，而人类用户仅为24.4万亿。 按当前数据计算， AI智能体 token消耗量约为人类的8.3倍。这意味着要兑现马斯克的预测，二者之间的差距还需要再扩大约120倍。不过，马斯克并未给出支撑该判断的配套数据，仅仅是做出预测。 a16z发表该图表并配文：“今年2月，AI智能体超越人类，成为AI最大使用方，目前其消耗token量",
+     "source": "东方财富资讯",
+     "zh": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍"
     },
     {
      "title": "一觉醒来，国际油价重挫6%，黄金白银反弹",
@@ -2290,22 +2330,6 @@ window.INDUSTRY_DATA = {
      "zh": "周三加息，周五印钞？美联储重启100亿美元短债购买，华尔街认为明年将大幅加码"
     },
     {
-     "title": "江门市新生代企业家座谈会召开",
-     "link": "https://finance.eastmoney.com/news/11790,202612123954145126.html",
-     "pubDate": "Sat, 12 Dec 2026 08:46:00 +0800",
-     "summary": "据江门发布，12月11日，江门市新生代企业家座谈会召开。市委书记，市人大常委会党组书记、主任陈杰表示，江门坚定支持民营经济做大做优做强，立足“承东启西”区位优势，深度参与珠江口东西两岸融合发展，加快构建“13158”新型工业体系、“一轴两山三区四岸多点支撑”城市更新总体格局、星河璀璨“10150”人才体系，着力打造产业友好型、企业友好型、企业家友好型营商环境，为企业发展创造更多机遇、提供更好条件、开拓更大空间。 （文章来源：人民财讯）",
-     "source": "东方财富股票",
-     "zh": "江门市新生代企业家座谈会召开"
-    },
-    {
-     "title": "美乌总统通话 乌方称支持停火提议",
-     "link": "https://finance.eastmoney.com/news/1351,202612123954144965.html",
-     "pubDate": "Sat, 12 Dec 2026 08:45:21 +0800",
-     "summary": "当地时间11日，乌克兰总统泽连斯基在社交媒体上发文称，他与美国总统特朗普进行了超过50分钟的通话，双方团队正在按照此前达成的协议筹备俄乌冲突爆发以来最大规模的战俘交换，期待很快得到落实。 泽连斯基表示，乌克兰支持美方提出的停火提议，目前正在讨论的停火日期为12月24日至26日、12月31日至明年1月2日以及1月6日至8日，累计9天。 泽连斯基还表示，希望乌俄双方在此次停火结束后不再重启战事，并以此为契机，通过谈判实现持久和平。他期待双方团队尽快敲定相关细节，并推进此次通话中提出的各项建议。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "美乌总统通话 乌方称支持停火提议"
-    },
-    {
      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
      "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
      "pubDate": "Sat, 12 Dec 2026 00:45:12 GMT",
@@ -2314,28 +2338,28 @@ window.INDUSTRY_DATA = {
      "zh": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada"
     },
     {
-     "title": "昨夜，美股AI芯片大涨",
-     "link": "https://finance.eastmoney.com/news/11223,202612123954144784.html",
-     "pubDate": "Sat, 12 Dec 2026 08:40:34 +0800",
-     "summary": "当地时间周五（12月11日），美股成交重新集中于 AI芯片 与高弹性成长股，三大指数涨跌不一，纳指反弹逾1%。盘面上， 费城 半导体 指数涨超4% ， 博通 涨超8%， 美光科技 涨逾6%，META涨近6%。 OpenAI正式发布全新旗舰模型GPT-6.3 Astra ，相关产业动态提振 半导体 板块情绪。与此同时， 戴尔科技 跌8.85%，市场担忧 英伟达 调整AI硬件供应模式，进而冲击戴尔的服务器订单。 纳指反弹 中概股盘中大涨逾4% 当地时间周五，美股三大股指收盘涨跌不一， 道指跌0.31%报48993.88点，标普500指数涨0.28%报7066.17点，纳指涨1.09%报23587.",
-     "source": "东方财富股票",
-     "zh": "昨夜，美股AI芯片大涨"
+     "title": "“转折点就在当下”！RISC-V开源架构获强推 10只超跌股真金白银回购增持",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954141167.html",
+     "pubDate": "Sat, 12 Dec 2026 08:25:44 +0800",
+     "summary": "近日，2026 RISC-V产业发展大会在上海举办，大会贯彻落实《 电子 信息制造业发展“十五五”规划》中RISC-V产业化的部署要求，汇聚IP、芯片设计、EDA等上下游企业以及科研院所、高校专家，围绕标准建设、软件生态、AI算力与行业落地集中交流。 奕斯伟计算 （01256.HK）高级副总裁、首席技术官何宁在演讲中给出判断：“RISC-V的转折点不在将来，就在当下！” RISC-V架构具备 低功耗、低成本等核心优势 中国工程院院士倪光南在2026 RISC-V产业发展大会上表示，AI端侧芯片的发展为RISC-V发展带来新机遇， 端侧推理和物理 AI智能体 应用将是RISC-V在AI领域的新增",
+     "source": "东方财富资讯",
+     "zh": "“转折点就在当下”！RISC-V开源架构获强推 10只超跌股真金白银回购增持"
     },
     {
-     "title": "分拆终止！海康机器人IPO拟“撤单”",
-     "link": "https://finance.eastmoney.com/news/11215,202612123954144878.html",
-     "pubDate": "Sat, 12 Dec 2026 08:40:19 +0800",
-     "summary": "筹划近五年， 海康威视 （002415）分拆海康 机器人 上市事项迎来重大转折。 12月11日晚间， 海康威视 发布公告称，公司当日召开第六届董事会第十二次会议，审议通过相关议案，同意 终止分拆所属控股子公司杭州海康 机器人 股份有限公司 （简称“海康 机器人 ”）至深交所创业板上市，并撤回相关上市申请文件。 分拆上市戛然而止 对于终止分拆上市的原因， 海康威视 在公告中表示，公司自筹划本次分拆上市事项以来，积极推进相关事宜，并严格按照相关法律法规和规范性文件的要求履行决策程序和信息披露义务。 综合 考虑目前市场环境变化等因素 ，经与相关各方充分沟通及审慎论证，公司决定终止分拆海康 机器人 至",
-     "source": "东方财富股票",
-     "zh": "分拆终止！海康机器人IPO拟“撤单”"
+     "title": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护金融市场稳定运行",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954140978.html",
+     "pubDate": "Sat, 12 Dec 2026 08:19:05 +0800",
+     "summary": "中国人民 银行 党委召开会议 传达学习贯彻中央经济工作会议精神 12月11日，中国人民 银行 党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。中国人民 银行 各党委成员出席会议。 会议认为，习近平总书记在中央经济工作会议上的重要讲话，全面总结一年来经济工作和所取得的成绩，科学分析当前国际国内经济形势，系统部署明年经济工作的总体要求和政策取向，明确提出需要把握的若干重大问题，为做好明年经济工作提供了战略指引。李强总理的总结讲话，对贯彻落实习近平总书记重要讲话精神提出要求。国务院常务会议和全国金融系统工作会议对",
+     "source": "东方财富资讯",
+     "zh": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护金融市场稳定运行"
     },
     {
-     "title": "以新防长：无意吞并加沙土地 恢复打击定居者暴力",
-     "link": "https://finance.eastmoney.com/news/1959,202612123954144413.html",
-     "pubDate": "Sat, 12 Dec 2026 08:38:39 +0800",
-     "summary": "以色列国防部11日发表声明，以新任国防部长阿维格多·利伯曼当天与以国防军总参谋部高级军官举行会议时表示，以方“无意吞并”叙利亚、黎巴嫩和加沙地带的土地，同时他将恢复打击约旦河西岸极端定居者的暴力行为。利伯曼称，以色列“无意以任何形式吞并”上述土地，但不会留下任何让恐怖组织有机可乘的“真空”。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "以新防长：无意吞并加沙土地 恢复打击定居者暴力"
+     "title": "国常会：要靠前发力保持明年经济平稳运行 对已经明确的举措抓紧推动实施",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954140490.html",
+     "pubDate": "Sat, 12 Dec 2026 08:08:10 +0800",
+     "summary": "李强主持召开国务院常务会议 对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置 综合 改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》 国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置 综合 改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》。 会议强调，要自觉把思想和行动统一到党中央关于经济形势的科学判断和对明年经济工作的决策部署上来，对发展环境中的新情况新变化做到心中有数，对经济运行中的风险挑战",
+     "source": "东方财富资讯",
+     "zh": "国常会：要靠前发力保持明年经济平稳运行 对已经明确的举措抓紧推动实施"
     },
     {
      "title": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，“新云”重挫",
@@ -2360,6 +2384,22 @@ window.INDUSTRY_DATA = {
      "summary": "受中东地缘局势出现缓和信号、市场流动性萎缩以及算法交易基金大举抛售的多重打压，国际油价周五遭遇重挫，两大基准原油双双创下四个月新低。 12月11日， WTI原油期货下跌4.96美元，收于每桶76.95美元，跌幅为6.06%，盘中最低下探至75.68美元。 布伦特原油期货主力合约收于每桶84.54美元，跌幅达6.25%，盘中一度暴跌7%。 随着交易员在年末假期前逐步离场，原油期货未平仓合约数量降至2024年以来的最低水平。 趋势跟踪型商品交易顾问（CTA）等算法交易基金迅速转向看空并大举抛售，加剧了市场在低流动性环境下的剧烈波动，导致油价走势与隔夜风险资产的反弹出现明显背离。 高盛交易台评论指出",
      "source": "华尔街见闻",
      "zh": "算法狂抛、地缘溢价消退，国际油价一夜暴跌6%创四个月新低"
+    },
+    {
+     "title": "清晨集体拉升！美联储传来大消息！",
+     "link": "https://stock.eastmoney.com/news/11228,202612123953965912.html",
+     "pubDate": "Sat, 12 Dec 2026 07:23:09 +0800",
+     "summary": "科技股反弹！ 北京时间12日清晨， 纳指拉涨超1% 。芯片股强势拉升， 费城 半导体 指数涨超4% 。个股方面， 博通 涨近9%， 美光科技 涨6.62%， 阿斯麦 涨超5%， 应用材料 涨超4%，ARM、超微 半导体 （AMD）涨超3%， 英特尔 、 迈威尔科技 、 高通 涨超2%。 中国资产同样集体走高， 纳斯达克 中国金龙指数涨2.89% 。热门中概股中， 理想汽车 、 BOSS直聘 涨超7%， 百度 集团涨6.94%， 蔚来 涨6.85%， 唯品会 涨超5%，小鹏 汽车 、 拼多多 涨超4%， 携程 集团、 京东 集团、 哔哩哔哩 、 网易 涨超3%， 阿里巴巴 涨超2%。 美股航空股",
+     "source": "东方财富资讯",
+     "zh": "清晨集体拉升！美联储传来大消息！"
+    },
+    {
+     "title": "财务造假！这只A股将被*ST！如何赔付投资者？",
+     "link": "https://stock.eastmoney.com/news/11134,202612123953965744.html",
+     "pubDate": "Sat, 12 Dec 2026 07:19:00 +0800",
+     "summary": "又见中介机构先行赔付！ 12 月 11 日晚间，科创板股票 晶华微 收到浙江证监局 《行政处罚事先告知书》 ，公司因IPO发行文件造假等， 可能被重大违法强制退市 。 公司股票将于12月14日停牌一天，12月15日起复牌并被实施退市风险警示，A股简称变更为“ *ST晶华 ”。截至12月11日收盘， 晶华微 股价14.29元/股，总市值17.28亿元。截至11月30日，股东总人数8273人。 国泰海通 、天健会计师事务所、德恒律师事务所等中介机构，将设立专项基金先行赔付适格投资者。 晶华微 将被*ST 12月11日晚间，晶华微公告称，公司及控股股东吕汉泉因涉嫌信息披露违法违规被中国证监会立案调查",
+     "source": "东方财富资讯",
+     "zh": "财务造假！这只A股将被*ST！如何赔付投资者？"
     },
     {
      "title": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine",
@@ -2394,14 +2434,6 @@ window.INDUSTRY_DATA = {
      "zh": "特朗普要求降息的邮件“读完就删了”，美联储理事Waller：由于鹰派点阵图才同意仅加息25基点"
     },
     {
-     "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-     "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 22:33:00 GMT",
-     "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-     "source": "MarketWatch",
-     "zh": "19 stocks that were up at least 5% as the S&P 500 sank this week"
-    },
-    {
      "title": "NeoTerrex closes $630.04K in first tranche of offering",
      "link": "https://seekingalpha.com/news/4681896-neoterrex-closes-63004k-in-first-tranche-of-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 11 Dec 2026 17:32:28 -0500",
@@ -2426,22 +2458,6 @@ window.INDUSTRY_DATA = {
      "zh": "BioMarin wins FDA nod to expand Pompe therapy in adolescents"
     },
     {
-     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-     "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 22:27:00 GMT",
-     "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-     "source": "MarketWatch",
-     "zh": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
-    },
-    {
-     "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-     "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 22:23:00 GMT",
-     "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
-     "source": "MarketWatch",
-     "zh": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans"
-    },
-    {
      "title": "J-Star receives Nasdaq minimum shares deficiency notice",
      "link": "https://seekingalpha.com/news/4681894-j-star-receives-nasdaq-minimum-shares-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Fri, 11 Dec 2026 17:18:44 -0500",
@@ -2458,28 +2474,12 @@ window.INDUSTRY_DATA = {
      "zh": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall"
     },
     {
-     "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-     "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 22:08:00 GMT",
-     "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
-     "source": "MarketWatch",
-     "zh": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began"
-    },
-    {
      "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
      "link": "https://wallstreetcn.com/articles/3787929",
      "pubDate": "Sat, 12 Dec 2026 06:05:35 +0800",
      "summary": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。 周五，芝加哥联储主席Austan Goolsbee表示， 服务价格涨势令人\"不安\"，通胀不仅未能持续降温，甚至可能正在重新升温。他警告，若当前局面未能改善，美联储\"前进的路径将更加陡峭\"。 同日，里士满联储主席Tom Barkin指出， 企业正面临广泛的成本上涨压力，且有意将其转嫁给消费者，这一趋势预计将在明年一季度对价格产生显著冲击。不过，Barkin在节奏上持较为审慎的立场，倾向于\"缓慢而稳健\"的加息方式。 市场对上述表态高度关注。美联储本周三将基准利率上调25个基点至4",
      "source": "华尔街见闻",
      "zh": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧"
-    },
-    {
-     "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-     "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-     "pubDate": "Fri, 11 Dec 2026 22:00:00 GMT",
-     "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
-     "source": "MarketWatch",
-     "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
     },
     {
      "title": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 02:52:00",
+ "generated_at": "2026/12/13 03:12:21",
  "recent_days": 7,
  "industries": [
   {
@@ -591,7 +591,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 21:46:09 +0000",
      "summary": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
      "source": "The Robot Report",
-     "zh": "黑森林实验室收购模仿机器人"
+     "zh": "Black Forest Labs acquires mimic robotics"
     },
     {
      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
@@ -615,7 +615,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 10:49:26 +0000",
      "summary": "Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn’t it be great if you could give yourself the ",
      "source": "Robohub",
-     "zh": "你能帮我一下吗？研究人员正在开发可穿戴机器人肢体"
+     "zh": "Can you lend me a hand? Researchers are developing wearable robotic limbs"
     },
     {
      "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
@@ -863,7 +863,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 10:00:00 -0600",
      "summary": "Spain is the latest European country to swing to the right, as the conservative People’s Party (PP) claimed victory in parliamentary elections on 29th November and could form a coalition with the far-right Vox party. This came as voters ousted one of the continent’s most prominent left-wing leaders,",
      "source": "OilPrice",
-     "zh": "西班牙的右倾可能会改变其能源未来"
+     "zh": "Spain’s Shift to the Right Could Transform Its Energy Future"
     },
     {
      "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
@@ -927,7 +927,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 05:00:00 +0000",
      "summary": "Solar trackers are typically assembled in the field, but some tracker manufacturers have moved to what the industry calls “prefabricated” and “pre-assembled” approaches. Leading manufacturers argue their approach makes deployment simpler and faster by doing more of the assembly and manufacturing wor",
      "source": "pv magazine",
-     "zh": "追踪器进化"
+     "zh": "Tracker evolution"
     },
     {
      "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
@@ -959,7 +959,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 17:00:00 -0600",
      "summary": "Judging by the number of oil deals signed in Caracas lately and the headlines announcing active appetite for Venezuelan heavy crude on the US Gulf Coast, a much-talked-about return to 2 million b/d production might sound within reach for the Latin American producer. The picture at Venezuela’s ports ",
      "source": "OilPrice",
-     "zh": "委内瑞拉石油复苏背后的严峻经济"
+     "zh": "The Harsh Economics Behind Venezuela’s Oil Comeback"
     },
     {
      "title": "Will America's New Permitting Law Actually Lower Your Power Bill?",
@@ -983,7 +983,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:00:00 -0600",
      "summary": "For years, the United States has struggled with a problem that affects nearly every segment of its energy industry. Companies can identify commercially attractive projects, secure financing, and establish a market for their products, only to spend years navigating the regulatory process before const",
      "source": "OilPrice",
-     "zh": "旨在释放美国能源潜力的新法律的内部内容"
+     "zh": "Inside the New Law Designed to Unlock America’s Energy Potential"
     },
     {
      "title": "Residential solar is down in the US, but a rebound could be coming",
@@ -1023,7 +1023,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 12:29:13 +0000",
      "summary": "News round-up of the Australian solar market with tender results from NSW awarding 1.8GW solar PV, Frontier Energy's financial close on Waroona solar-plus-storage project and Vertis Energy distributed energy partnership.",
      "source": "PV Tech",
-     "zh": "澳大利亚综述：新南威尔士州招标结果、Frontier 融资结束、Vertis 投资 4 亿澳元发展分布式能源"
+     "zh": "Australia ROUND-UP: NSW tender results, Frontier’s financing close and Vertis invests AU$400m in distributed energy"
     },
     {
      "title": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions",
@@ -1031,7 +1031,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 12:08:52 +0000",
      "summary": "How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, and what is the picture looking forward?",
      "source": "Energy Storage News",
-     "zh": "从 MACSE 到商人？：意大利 BESS 行业如何通过国家支持拍卖的“冷水浴”走向成熟"
+     "zh": "From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold shower’ of state-backed auctions"
     },
     {
      "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
@@ -1047,7 +1047,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 10:08:06 +0000",
      "summary": "China’s PV manufacturing slump is not over, but the market is beginning to rebalance, according to the country's solar trade body.",
      "source": "PV Tech",
-     "zh": "2026年中国光伏回顾：行业从价格战走向整合"
+     "zh": "2026 China PV review: industry moving from price wars to consolidation"
     },
     {
      "title": "Masdar signs PPA for 400MW floating solar project in Malaysia",
@@ -1071,7 +1071,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 03:30:00 -0500",
      "summary": "See more from Canary Media’s ​“Chart of the Week” column . Electric cars are catching on around the world — and the tech just hit a major milestone in Europe. Battery-electric cars outsold purely gasoline-fueled cars in the European Union between November 2025 and October 2026, according to data fro",
      "source": "Canary Media",
-     "zh": "由于高油价，电动汽车在欧洲获胜"
+     "zh": "EVs are winning in Europe, thanks to high gas prices"
     },
     {
      "title": "Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors",
@@ -1079,7 +1079,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 08:19:41 +0000",
      "summary": "Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.",
      "source": "Energy Storage News",
-     "zh": "Saft与RS Asset Advisors在日本签署200MWh电池存储供应协议"
+     "zh": "Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors"
     }
    ]
   },
@@ -1103,7 +1103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 15:00:05 +0000",
      "summary": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and e",
      "source": "GEN",
-     "zh": "红波：新研究显示血液交换对患有镰状细胞病的成年人有益"
+     "zh": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease"
     },
     {
      "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
@@ -1111,7 +1111,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
      "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
      "source": "STAT News",
-     "zh": "STAT+：Beam Therapeutics 针对镰状细胞病的 CRISPR 疗法取得了强劲成果"
+     "zh": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results"
     },
     {
      "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
@@ -1135,7 +1135,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 09:30:00 +0000",
      "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
      "source": "STAT News",
-     "zh": "STAT+：骨髓瘤研究人员正在努力解决一个曾经感觉遥不可及的词：治愈"
+     "zh": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure"
     },
     {
      "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
@@ -1143,7 +1143,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 02:04:17 +0000",
      "summary": "The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay…",
      "source": "STAT News",
-     "zh": "STAT+：国会通过了带有“瘦身”医疗计划的权宜之计的拨款法案。这是里面的内容"
+     "zh": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it"
     },
     {
      "title": "Takeda outlines ambitions to maintain leadership in orexin space",
@@ -1183,7 +1183,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 12:12:00 -0500",
      "summary": "The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug.",
      "source": "BioPharma Dive",
-     "zh": "OrbiMed 支持的 Pinnacle 反向合并； Novo 基金会任命新首席执行官"
+     "zh": "OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO"
     },
     {
      "title": "Parkinson’s-Related Protein Changes Linked to Early Cognitive Decline and Potential Drug Targets",
@@ -1471,7 +1471,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 03:02:41 +0000",
      "summary": "NASA selected Rocket Lab and Impulse Space to build spacecraft for its Geospace Dynamics Constellation (GDC). The post NASA Picks Rocket Lab, Impulse Space for Space Weather Mission appeared first on Payload .",
      "source": "Payload",
-     "zh": "NASA 选择脉冲空间火箭实验室执行太空天气任务"
+     "zh": "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission"
     },
     {
      "title": "SpaceX launches classified payload for the National Reconnaissance Office",
@@ -1495,7 +1495,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 16:10:43 +0000",
      "summary": "True Anomaly unveiled its new Autonomy at the Contested Edge (ACE) flight software on Wednesday—laying the groundwork for fully autonomous operations in orbit The post True Anomaly Unveils Flight Autonomy Software appeared first on Payload .",
      "source": "Payload",
-     "zh": "True Anomaly 推出飞行自主软件"
+     "zh": "True Anomaly Unveils Flight Autonomy Software"
     },
     {
      "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
@@ -1511,7 +1511,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
      "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its […] The post AnySignal Launches AstroModem S1, the First SDN-Compatible Rad",
      "source": "SpaceNews",
-     "zh": "AnySignal 推出 AstroModem S1，这是首款商业规模的 SDN 兼容无线电"
+     "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
      "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
@@ -1519,7 +1519,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
      "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
-     "zh": "Aitech 和 APL 在 NASA 更新之前加入 SR-1 Freedom"
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
     },
     {
      "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
@@ -1591,7 +1591,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 10:06:50 +0000",
      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
      "source": "SecurityWeek",
-     "zh": "AI 辅助狩猎使 GitHub 漏洞赏金支出接近 100 万美元"
+     "zh": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million"
     },
     {
      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
@@ -1607,7 +1607,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 21:13:30 GMT",
      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
      "source": "Dark Reading",
-     "zh": "国际警察击落 Chaos 勒索软件并逮捕 4 人"
+     "zh": "International Police Take Down Chaos Ransomware, Arrest 4"
     },
     {
      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -1754,6 +1754,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
+     "link": "https://www.techmeme.com/261212/p17#a261212p17",
+     "pubDate": "Sat, 12 Dec 2026 14:00:01 -0500",
+     "summary": "Dietrich Knauth / Reuters : Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog &nbsp; &mdash;&nbsp; Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18,",
+     "source": "Techmeme",
+     "zh": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)"
+    },
+    {
+     "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+     "link": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+     "pubDate": "Sat, 12 Dec 2026 18:43:23 +0000",
+     "summary": "Article URL: https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds Comments URL: https://news.ycombinator.com/item?id=50868206 Points: 17 # Comments: 3",
+     "source": "Hacker News",
+     "zh": "Anthropic employees using newfound wealth to build sprawling doomsday compounds"
+    },
+    {
      "title": "是时候对谷爱凌祛魅了",
      "link": "https://www.huxiu.com/article/4913054.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 02:19:45 +0800",
@@ -1765,7 +1781,7 @@ window.INDUSTRY_DATA = {
      "title": "OpenAI proves the abc conjecture [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
      "pubDate": "Sat, 12 Dec 2026 18:11:14 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 88 # Comments: 45",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 178 # Comments: 118",
      "source": "Hacker News",
      "zh": "OpenAI proves the abc conjecture [pdf]"
     },
@@ -1778,10 +1794,18 @@ window.INDUSTRY_DATA = {
      "zh": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)"
     },
     {
+     "title": "QEMU is wasting your time",
+     "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+     "pubDate": "Sat, 12 Dec 2026 17:52:08 +0000",
+     "summary": "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 38 # Comments: 8",
+     "source": "Hacker News",
+     "zh": "QEMU is wasting your time"
+    },
+    {
      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
      "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
      "pubDate": "Sat, 12 Dec 2026 17:42:47 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 20 # Comments: 3",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 58 # Comments: 9",
      "source": "Hacker News",
      "zh": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more"
     },
@@ -1797,7 +1821,7 @@ window.INDUSTRY_DATA = {
      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
      "link": "https://github.com/McFredward/TableTop-Beamer",
      "pubDate": "Sat, 12 Dec 2026 17:02:50 +0000",
-     "summary": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 83 # Comments: 12",
+     "summary": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 107 # Comments: 17",
      "source": "Hacker News",
      "zh": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games"
     },
@@ -1877,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Southern Ocean nears ominous shell-dissolving threshold",
      "link": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
      "pubDate": "Sat, 12 Dec 2026 15:44:21 +0000",
-     "summary": "Article URL: https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold Comments URL: https://news.ycombinator.com/item?id=50866496 Points: 82 # Comments: 76",
+     "summary": "Article URL: https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold Comments URL: https://news.ycombinator.com/item?id=50866496 Points: 98 # Comments: 98",
      "source": "Hacker News",
      "zh": "Southern Ocean nears ominous shell-dissolving threshold"
     },
@@ -1904,14 +1928,6 @@ window.INDUSTRY_DATA = {
      "summary": "Rachel Millard / Financial Times : The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites &ldquo;remain safe and secure&rdquo; &nbsp; &mdash;&nbsp; The organisation spearheading British nuclear fusion efforts is the latest victim of su",
      "source": "Techmeme",
      "zh": "The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites \"remain safe and secure\" (Rachel Millard/Financial Times)"
-    },
-    {
-     "title": "Where We Live, and Where We Don't",
-     "link": "https://wherewelive.bogachev.fr/",
-     "pubDate": "Sat, 12 Dec 2026 15:10:30 +0000",
-     "summary": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 87 # Comments: 34",
-     "source": "Hacker News",
-     "zh": "Where We Live, and Where We Don't"
     },
     {
      "title": "FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录",
@@ -1962,28 +1978,12 @@ window.INDUSTRY_DATA = {
      "zh": "GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃"
     },
     {
-     "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-     "link": "https://github.com/dadanobel/ptolemy",
-     "pubDate": "Sat, 12 Dec 2026 14:46:13 +0000",
-     "summary": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 53 # Comments: 15",
-     "source": "Hacker News",
-     "zh": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon"
-    },
-    {
      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
      "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
      "source": "WIRED",
      "zh": "AI Security Risks Have Created a ‘Closing Window of Peril’"
-    },
-    {
-     "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company&apos;s focus on biomedical research, choosing which scientific problems to work on, and more (Nature)",
-     "link": "https://www.techmeme.com/261212/p11#a261212p11",
-     "pubDate": "Sat, 12 Dec 2026 07:50:01 -0500",
-     "summary": "Nature : Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more &nbsp; &mdash;&nbsp; - Nisha Gaind&nbsp; &mdash;&nbsp; Search author on:&nbsp; &mdash;&nbsp; PubMed Google Scholar&nbsp; &mdash; Davide Cast",
-     "source": "Techmeme",
-     "zh": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company&apos;s focus on biomedical research, choosing which scientific problems to work on, and more (Nature)"
     },
     {
      "title": "For sale: Custom space program, ready to launch",
@@ -2001,6 +2001,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What does the toggle switch do on your GPU?",
+     "link": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+     "pubDate": "Sat, 12 Dec 2026 19:00:00 +0000",
+     "summary": "Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it's best to understand what you may be changing when you press it.",
+     "source": "Engadget",
+     "zh": "What does the toggle switch do on your GPU?"
+    },
+    {
+     "title": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk",
+     "link": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/",
+     "pubDate": "Sat, 12 Dec 2026 18:50:24 +0000",
+     "summary": "If you’re like me and bought an iPhone Duo, you’re likely a bit disappointed by the options on the market to prop it up on a table. Apple’s official $129 folio with kickstand is expensive, flimsy, and gets in the way of the outer display. MagSafe wallets that turn into kickstands are too tall for th",
+     "source": "9to5Mac",
+     "zh": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk"
+    },
     {
      "title": "Don't misread your Apple Watch's readiness score. Here's what it means",
      "link": "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
@@ -2040,14 +2056,6 @@ window.INDUSTRY_DATA = {
      "summary": "See how a custom Siri shortcut can help protect you during a traffic stop, and learn how to set it up on your iPhone before the next time you're pulled over.",
      "source": "Engadget",
      "zh": "Set up this custom Siri shortcut for peace of mind while driving"
-    },
-    {
-     "title": "Buying AirPods as a Christmas gift? Here's how to pick the right model",
-     "link": "https://www.engadget.com/2344361/airpods-christmas-gift-buying-guide/",
-     "pubDate": "Sat, 12 Dec 2026 17:30:00 +0000",
-     "summary": "The right pick depends on the features you're after.",
-     "source": "Engadget",
-     "zh": "Buying AirPods as a Christmas gift? Here's how to pick the right model"
     },
     {
      "title": "Apple Pay gets another way to buy now and pay later",
@@ -2095,7 +2103,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 15:27:06 +0000",
      "summary": "Anthropic now has two iPhone apps that work with Apple CarPlay. more…",
      "source": "9to5Mac",
-     "zh": "CarPlay 现在有两个不同的 Claude 应用程序"
+     "zh": "CarPlay now has two different Claude apps"
     },
     {
      "title": "Apple @ Work: AI is coming to Apple device management the same way it came to everything else",
@@ -2144,14 +2152,6 @@ window.INDUSTRY_DATA = {
      "summary": "After four ultrawide picks, I went long. Sony's sub-1kg super-telephoto is light and well-balanced enough to hand-hold all day, and it made wildlife photography fun again.",
      "source": "DPReview",
      "zh": "Dale’s Gear of the Year: The Sony 600mm F6.3 GM made me leave my tripod at home"
-    },
-    {
-     "title": "Apple holiday weekend deals: AirPods Pro 3 $100 off, Silver (RED) $130 off, MacBook $400+ off, more from $15",
-     "link": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
-     "pubDate": "Sat, 12 Dec 2026 12:56:14 +0000",
-     "summary": "As the Amazon 2026 Holiday Sale continues we have the return of AirPods Pro 3 back down at the wild $100 off (get in there before shipping slips beyond Christmas), Apple’s new Silver (RED) AirPods Max 2 dropping to the best price ever at $130 off , and the lowest price ever on AirPods 5 with Wireles",
-     "source": "9to5Mac",
-     "zh": "Apple holiday weekend deals: AirPods Pro 3 $100 off, Silver (RED) $130 off, MacBook $400+ off, more from $15"
     },
     {
      "title": "Deals: Pixel 11 Pro and Pixel 11 Pro XL are up to 20% off, come with a free Pixel Watch 5",
@@ -2223,7 +2223,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 23:15:20 +0000",
      "summary": "OpenAI calls new GPT-6.3 Astra its fastest frontier model yet.",
      "source": "Android Authority",
-     "zh": "OpenAI 推出 GPT-6.3 Astra，提供理解声音和视频的新方法"
+     "zh": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video"
     },
     {
      "title": "Pixel 11 Pro 512GB is still $350 off at its Black Friday price",
@@ -2249,6 +2249,22 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "特朗普签署短期拨款法案 避免美国政府停摆",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954259413.html",
+     "pubDate": "Sun, 13 Dec 2026 02:58:56 +0800",
+     "summary": "当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月19日。 美国国会参议院11日晚在午夜拨款截止期限前数小时通过该法案。随着民主党在11月中期选举中赢得国会两院多数席位，新一轮政府拨款谈判将在民主党掌控国会后展开。 根据该法案，美国退伍军人事务部、军事建设项目及国会立法部门将获得本财年全年拨款，其余政府部门的拨款将于明年3月到期。特朗普当天对记者表示，美国政府不会停摆。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "特朗普签署短期拨款法案 避免美国政府停摆"
+    },
+    {
+     "title": "智利正式启用宇宙动态持续记录天文台",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954259368.html",
+     "pubDate": "Sun, 13 Dec 2026 02:44:25 +0800",
+     "summary": "据智利总统府消息，配备目前世界最大数码相机的薇拉·鲁宾天文台11日在智利正式启用。 智利总统卡斯特当天出席天文台正式启用仪式时说，薇拉·鲁宾天文台持续积累的观测数据，将形成一部意义非凡的“宇宙电影”。 薇拉·鲁宾天文台坐落于智利北部科金博大区帕琼山山顶，于2015年开始建造，投资约8亿美元。该天文台配备一台主镜直径8.4米的望远镜和一部32亿像素的数码相机，后者是迄今最大的数码相机。该天文台有助于人类深化对暗物质和暗能量的认识，探究银河系形成过程，探测小行星、彗星及其他天文现象。薇拉·鲁宾天文台自今年6月起开始利用望远镜定期扫描南半球可观测天空，持续记录宇宙中天体的位置和亮度变化。该项目计划持",
+     "source": "东方财富股票",
+     "zh": "智利正式启用宇宙动态持续记录天文台"
+    },
     {
      "title": "These investors didn’t blink when their retirement accounts fell 30%",
      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
@@ -2346,14 +2362,6 @@ window.INDUSTRY_DATA = {
      "zh": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险"
     },
     {
-     "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954258934.html",
-     "pubDate": "Sun, 13 Dec 2026 01:17:17 +0800",
-     "summary": "当地时间12日，伊朗伊斯兰革命卫队宣布，一架美军MQ-9 无人机 被识别、拦截并击落。事件发生时，该 无人机 侵入了伊朗位于布什尔以南的领空。 伊朗伊斯兰革命卫队警告称，伊朗领空是该国武装力量的“红线”，任何敌方飞行器对该领空的侵犯或违规进入，都将遭到坚决的防空反击。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "伊朗称一架美军MQ-9无人机在布什尔以南被击落"
-    },
-    {
      "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
      "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
      "pubDate": "Sat, 12 Dec 2026 17:11:14 GMT",
@@ -2362,20 +2370,12 @@ window.INDUSTRY_DATA = {
      "zh": "Trump accuses Zelenskyy of obstructing peace efforts in tense call"
     },
     {
-     "title": "塞内加尔一居民楼倒塌 至少7人死亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954258817.html",
-     "pubDate": "Sun, 13 Dec 2026 01:04:00 +0800",
-     "summary": "当地时间11日晚上，塞内加尔首都达喀尔一栋4层居民楼倒塌，造成至少7人死亡。 事故发生后，救援人员从废墟中找到7名遇难者遗体，另有1名幸存者获救，并被送往 医院 接受治疗。 目前，事故原因及是否仍有人员被困正在进一步核实。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "塞内加尔一居民楼倒塌 至少7人死亡"
-    },
-    {
      "title": "Microsoft 365 outage hits desktop clients, company says",
      "link": "https://seekingalpha.com/news/4681911-microsoft-365-outage-hits-desktop-clients?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 12 Dec 2026 12:01:42 -0500",
      "summary": "",
      "source": "Seeking Alpha",
-     "zh": "公司称 Microsoft 365 中断影响桌面客户端"
+     "zh": "Microsoft 365 outage hits desktop clients, company says"
     },
     {
      "title": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation",
@@ -2423,7 +2423,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 14:00:06 GMT",
      "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
      "source": "Financial Times",
-     "zh": "伊朗扩大袭击以遏制海湾石油出口"
+     "zh": "Iran expands attacks to throttle Gulf oil exports"
     },
     {
      "title": "一年多生30万个娃！辅助生殖进医保",
@@ -2527,7 +2527,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Sat, 12 Dec 2026 08:45:03 EST",
      "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought predictio",
      "source": "ScienceDaily",
-     "zh": "五千分之一的希格斯玻色子衰变可能揭示自然的基本秘密"
+     "zh": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature"
     },
     {
      "title": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
@@ -2575,7 +2575,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 22:10:00 +0000",
      "summary": "A protein in mitochondria, the powerhouses of cells, has a second job that may explain inflammation in autoimmune diseases.",
      "source": "Live Science",
-     "zh": "早期研究提示，与线粒体相关的炎症可能解释狼疮​​和克罗恩病"
+     "zh": "Inflammation linked to mitochondria may explain lupus and Crohn's disease, early study hints"
     },
     {
      "title": "From Earth, a new view of the universe",
@@ -2583,7 +2583,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Fri, 11 Dec 2026 13:55:00 -0500",
      "summary": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
      "source": "MIT News",
-     "zh": "从地球看宇宙的新视角"
+     "zh": "From Earth, a new view of the universe"
     },
     {
      "title": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'",
@@ -2647,7 +2647,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 16:55:00 -0500",
      "summary": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
      "source": "MIT News",
-     "zh": "Sophia Henneberg 和 Shu-Heng Shao 荣获能源部早期职业奖"
+     "zh": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards"
     },
     {
      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
@@ -2655,7 +2655,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 15:15:14 +0000",
      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
      "source": "Ars Technica Science",
-     "zh": "美国需要稀土矿物。这家初创公司有一种更干净的方式来获取它们。"
+     "zh": "The US needs rare earth minerals. This startup has a cleaner way to get them."
     },
     {
      "title": "Evidence for climate change’s impact on health continues to mount",
@@ -2663,7 +2663,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 15:00:00 +0000",
      "summary": "In February, the Trump administration rescinded a rule to regulate greenhouse gas emissions if they pose a health threat. This is researchers’ response.",
      "source": "Science News",
-     "zh": "气候变化对健康影响的证据持续增加"
+     "zh": "Evidence for climate change’s impact on health continues to mount"
     },
     {
      "title": "A second person has died from alpha-gal syndrome",
@@ -2671,7 +2671,7 @@ window.INDUSTRY_DATA = {
      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
      "summary": "Scientists don’t yet know just how deadly alpha-gal syndrome is, but the ticks that cause the red meat allergy have expanded their range.",
      "source": "Science News",
-     "zh": "第二人死于α-gal综合症"
+     "zh": "A second person has died from alpha-gal syndrome"
     },
     {
      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",

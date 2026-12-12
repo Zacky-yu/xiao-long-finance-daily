@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/13 00:09:56",
+ "generated_at": "2026/12/13 00:30:03",
  "recent_days": 7,
  "industries": [
   {
@@ -286,7 +286,7 @@
      "pubDate": "Sat, 12 Dec 2026 06:19:29 GMT",
      "summary": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the st",
      "source": "DIGITIMES",
-     "zh": "三星、台积电、特斯拉争夺德克萨斯州工程师"
+     "zh": "三星、台积电、特斯拉在德克萨斯州争夺工程师"
     },
     {
      "title": "Open-cell monitor panels edge up while notebook panels slip in December",
@@ -337,28 +337,12 @@
      "zh": "Wolfspeed 首席执行官 Robert Feurle 谈从晶体到芯片的垂直整合的力量"
     },
     {
-     "title": "ecsn predicts growth for early 2027 but slow in second half",
-     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 17:01:10 +0000",
-     "summary": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "ecsn 预计 2027 年初将出现增长，但下半年将放缓"
-    },
-    {
      "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
      "pubDate": "Fri, 11 Dec 2026 16:00:55 +0000",
      "summary": "An AI accelerator can perform enormous numbers of calculations, but it can only work as fast as its memory supplies the data. Making the transistors smaller can improve the compute engine. Moving memory closer and giving it a wider connection can improve how much of that engine gets used. That secon",
      "source": "SemiWiki",
      "zh": "半导体封装正在成为芯片创新竞赛的重要组成部分"
-    },
-    {
-     "title": "Antaris space AI company raises $3m investment for expansion",
-     "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 15:35:45 +0000",
-     "summary": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
-     "source": "Electronics Weekly",
-     "zh": "Antaris 太空人工智能公司筹集 300 万美元投资用于扩张"
     },
     {
      "title": "Sabi and AMD Control AI with Your Thoughts",
@@ -369,44 +353,12 @@
      "zh": "Sabi 和 AMD 用您的想法控制 AI"
     },
     {
-     "title": "Dissension In Comms",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dissension-in-comms-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 14:20:12 +0000",
-     "summary": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "通讯中的分歧"
-    },
-    {
      "title": "Panther Lake: Intel’s First Chip on 18A",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/",
      "pubDate": "Fri, 11 Dec 2026 14:00:26 +0000",
      "summary": "A processor launch makes years of engineering look like a single event. Intel Technology’s Talking Tech documentary The Making of Panther Lake stretches that moment back out, following the chip that became Intel Core Ultra Series 3 from product planning to its first customer shipment. Interviews rec",
      "source": "SemiWiki",
      "zh": "Panther Lake：英特尔首款 18A 芯片"
-    },
-    {
-     "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
-     "link": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 11:20:12 +0000",
-     "summary": "Raytheon has completed a 23,000 square-foot expansion of its radar manufacturing facility in Andover, Massachusetts. Supported by a $53 million capital investment, it will speed production of its Lower Tier […] The post Raytheon completes radar manufacturing facility expansion for LTAMDS appeared fi",
-     "source": "Electronics Weekly",
-     "zh": "雷神公司完成 LAMDS 雷达制造设施扩建"
-    },
-    {
-     "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
-     "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:52 +0000",
-     "summary": "The UK Space Agency (UKSA) is making a call for proposals to deliver what it describes as a critical PNT (Position, Navigation and Timing) capability for hydrographic studies. For example, […] The post UK Space Agency calls for proposals to update hydrographic PNT capability appeared first on Electr",
-     "source": "Electronics Weekly",
-     "zh": "英国航天局呼吁提出更新水文 PNT 能力的提案"
-    },
-    {
-     "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:37 +0000",
-     "summary": "The most popular articles on the site cover electric propulsion for hydrogen-powered aircraft, UK semiconductor funding increasing sixfold, and Nscale postponing its IPO to Q1 2027. The post Most Read – Elektra winners, TSMC fab, Airbus and Toshiba appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "阅读最多 – Elektra 获奖者、台积电晶圆厂、空客和东芝"
     },
     {
      "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
@@ -495,6 +447,46 @@
      "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "缩小硅光子学验证差距"
+    },
+    {
+     "title": "A Little AI Goes A Long Way",
+     "link": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
+     "pubDate": "Thu, 10 Dec 2026 08:04:39 +0000",
+     "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "一点人工智能大有帮助"
+    },
+    {
+     "title": "Scaling Data Centers Exposes An Interconnect Gap",
+     "link": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
+     "pubDate": "Thu, 10 Dec 2026 08:02:49 +0000",
+     "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "扩展数据中心暴露了互连差距"
+    },
+    {
+     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
+     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
+     "source": "Semiconductor Today",
+     "zh": "Modulight 成为三大半导体设备制造商之一的生产供应商"
+    },
+    {
+     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
+     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
+     "source": "Semiconductor Today",
+     "zh": "NIMS 和 NGK 报告 α 相氧化镓的电子迁移率创纪录"
+    },
+    {
+     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
+     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
+     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
+     "source": "Semiconductor Today",
+     "zh": "Scintil 和 SemiNex 合作开发用于 DWDM 光计算互连的高功率集成激光器"
     }
    ]
   },
@@ -574,7 +566,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:52:24 +0000",
      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-r",
      "source": "Robohub",
-     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian 合作"
+     "zh": "机器人谈话第 174 集 – 有弹性的水生机器人，与 Nina Mahmoudian"
     },
     {
      "title": "How Hai Robotics doubled its contracted robots in three months",
@@ -870,7 +862,7 @@
      "pubDate": "Sat, 12 Dec 2026 10:00:00 +0000",
      "summary": "According to the companies, the higher-power PEM stacks could halve costs. Meanwhile, the fire in Rotterdam raises questions about safety and security. The post The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain appeared first on pv magazine Global .",
      "source": "pv magazine",
-     "zh": "氢流：Reolum 选择 EH2 用于西班牙 200 MW 电解槽"
+     "zh": "氢气流：Reolum 选择 EH2 用于西班牙 200 MW 电解槽"
     },
     {
      "title": "Greece passes law letting households, businesses share renewable power",
@@ -966,7 +958,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:30:00 -0600",
      "summary": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country's competition watchdog found that margins have increased and some stations are charging motorists considerably more simply because they can. Chancellor John Healey told retailers on Friday to \"drop their prices,",
      "source": "OilPrice",
-     "zh": "价格暴跌之际，美国石油钻探活动小幅增加"
+     "zh": "价格暴跌之际，美国石油钻探规模不断增加"
     },
     {
      "title": "Inside the New Law Designed to Unlock America’s Energy Potential",
@@ -1206,7 +1198,7 @@
      "pubDate": "Fri, 11 Dec 2026 16:23:08 +0000",
      "summary": "Flemming Konradsen intends to keep a steady hand on the tiller of the Novo Nordisk Foundation when he moves into the corner office as CEO at the start of next year. “We ...",
      "source": "Endpoints News",
-     "zh": "诺和诺德基金会即将上任的首席执行官谈其心脏代谢重点和超越实验室"
+     "zh": "诺和诺德基金会即将上任的首席执行官谈其心脏代谢重点并超越实验室"
     },
     {
      "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
@@ -1574,7 +1566,7 @@
      "pubDate": "Sat, 12 Dec 2026 15:40:06 +0530",
      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' ",
      "source": "The Hacker News",
-     "zh": "NemesIIS 黑客使用 ARTEX AI 寻找可保留补丁后访问权限的 ASP.NET 密钥"
+     "zh": "NemesIIS 黑客使用 ARTEX AI 寻找可以保留补丁后访问权限的 ASP.NET 密钥"
     },
     {
      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
@@ -1654,7 +1646,7 @@
      "pubDate": "Fri, 11 Dec 2026 22:11:37 +0530",
      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 ",
      "source": "The Hacker News",
-     "zh": "黑客利用关键的 Vite 缺陷通过隐藏在电池化学数据中的 Shellcode 部署 Havoc"
+     "zh": "黑客利用关键的 Vite 漏洞通过隐藏在电池化学数据中的 Shellcode 部署 Havoc"
     },
     {
      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
@@ -1702,7 +1694,7 @@
      "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
      "source": "Krebs on Security",
-     "zh": "受制裁的交易所 Cryptomus 重塑品牌，采用僵尸网络模式"
+     "zh": "受制裁的交易所 Cryptomus 重塑品牌，拥抱僵尸网络模式"
     },
     {
      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
@@ -1753,12 +1745,28 @@
    "total": 18,
    "items": [
     {
+     "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+     "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+     "pubDate": "Sat, 12 Dec 2026 16:12:00 +0000",
+     "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+     "source": "TechCrunch",
+     "zh": "Skylight Buddy 是一款适合儿童的小工具，可将家务和日常事务变成游戏"
+    },
+    {
+     "title": "印度能有什么好东西？",
+     "link": "https://www.huxiu.com/article/4913050.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 00:09:57 +0800",
+     "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：钱鸣 近期上博东馆的《环宇璀璨：大都会艺术博物馆珠宝珍藏展》人气极旺。这批在纽约大都会（MET）本馆与香港巡展均需购票的重磅馆藏，到了上海免票又免预约，实打实省下一笔“沪币”，即便是周三的早晨馆里依旧人潮汹涌。 因为关注南亚纺织史与广义伊斯兰文化圈（Islamicate），穿过人群后，我的脚步很自然停在了莫卧儿风韵那组暗调玻璃柜前。 ｜上海博物馆东馆展出的19世纪印度带鞘玉柄匕首（纽约大都会艺术博物馆藏，图片由作者拍摄） 正贴着玻璃细看那柄19世纪软玉卷柄嵌宝匕首与同柜的印度金饰时，耳边飘来旁边两位观众的闲聊。 其中一位凑近瞄了眼展签上“19世纪，印度",
+     "source": "虎嗅",
+     "zh": "印度能有什么好东西？"
+    },
+    {
      "title": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times)",
      "link": "https://www.techmeme.com/261212/p14#a261212p14",
      "pubDate": "Sat, 12 Dec 2026 10:45:01 -0500",
      "summary": "Peter Campbell / Financial Times : Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken &nbsp; &mdash;&nbsp; Carrier says some of its data was affected during the attack on aviation payment processor",
      "source": "Techmeme",
-     "zh": "维珍航空 (Virgin Atlantic)、瑞安航空 (Ryanair) 和 Jet2 表示，客户数据受到支付处理商 Apexx 漏洞的影响；瑞安航空称约 50 万客户详细信息被盗取（Peter Campbell/金融时报）"
+     "zh": "维珍航空 (Virgin Atlantic)、瑞安航空 (Ryanair) 和 Jet2 表示，客户数据受到支付处理商 Apexx 漏洞的影响；瑞安航空称大约 50 万客户详细信息被盗取（Peter Campbell/金融时报）"
     },
     {
      "title": "领克预告首款量产性能 SUV，配车顶激光雷达",
@@ -1780,7 +1788,7 @@
      "title": "Where We Live, and Where We Don't",
      "link": "https://wherewelive.bogachev.fr/",
      "pubDate": "Sat, 12 Dec 2026 15:10:30 +0000",
-     "summary": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 16 # Comments: 2",
+     "summary": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 21 # Comments: 4",
      "source": "Hacker News",
      "zh": "我们居住的地方和不居住的地方"
     },
@@ -1836,7 +1844,7 @@
      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
      "link": "https://github.com/dadanobel/ptolemy",
      "pubDate": "Sat, 12 Dec 2026 14:46:13 +0000",
-     "summary": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 6 # Comments: 4",
+     "summary": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 10 # Comments: 5",
      "source": "Hacker News",
      "zh": "Ptolemy – 适用于 Apple Silicon 的 3D 加速 Mac OS 9 和 X 模拟器"
     },
@@ -1852,7 +1860,7 @@
      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
      "link": "https://github.com/Azzurriii/egron",
      "pubDate": "Sat, 12 Dec 2026 14:06:24 +0000",
-     "summary": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 21 # Comments: 7",
+     "summary": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 22 # Comments: 9",
      "source": "Hacker News",
      "zh": "Show HN：Egron，一款秉承 Little Snitch 精神的开源 macOS 防火墙"
     },
@@ -1876,7 +1884,7 @@
      "title": "Which UK city leaves you with the most money after rent?",
      "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
      "pubDate": "Sat, 12 Dec 2026 12:44:34 +0000",
-     "summary": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 Comments URL: https://news.ycombinator.com/item?id=50865159 Points: 36 # Comments: 35",
+     "summary": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 Comments URL: https://news.ycombinator.com/item?id=50865159 Points: 44 # Comments: 38",
      "source": "Hacker News",
      "zh": "哪个英国城市给你留下的租金后最多的钱？"
     },
@@ -1908,7 +1916,7 @@
      "title": "What the Old Internet Was and Why It Was Better",
      "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
      "pubDate": "Sat, 12 Dec 2026 11:29:24 +0000",
-     "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 88 # Comments: 85",
+     "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 96 # Comments: 98",
      "source": "Hacker News",
      "zh": "旧互联网是什么以及为什么它更好"
     },
@@ -1929,14 +1937,6 @@
      "zh": "宇航员，其他人写给亚瑟·C·克拉克的信需要你帮助数字化"
     },
     {
-     "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-     "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
-     "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-     "source": "WIRED",
-     "zh": "Cosy Earth 拥抱毛毯促销：节省 25%"
-    },
-    {
      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
      "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
@@ -1945,52 +1945,44 @@
      "zh": "WhatsApp 正在推出诈骗警报工具。这是它的工作原理"
     },
     {
-     "title": "Texas&apos; grid operator: 286 of 429 data center projects seeking grid connections don&apos;t yet have a customer; it is delaying 18 projects totaling 11GW of demand (Naureen S Malik/Bloomberg)",
-     "link": "https://www.techmeme.com/261212/p10#a261212p10",
-     "pubDate": "Sat, 12 Dec 2026 02:50:00 -0500",
-     "summary": "Naureen S Malik / Bloomberg : Texas' grid operator: 286 of 429 data center projects seeking grid connections don't yet have a customer; it is delaying 18 projects totaling 11GW of demand &nbsp; &mdash;&nbsp; Two-thirds of the data center projects seeking to hook up to Texas' power supplies don't yet",
-     "source": "Techmeme",
-     "zh": "德克萨斯州电网运营商：429个寻求并网的数据中心项目中有286个尚未拥有客户；它推迟了 18 个项目，总需求量为 11GW（Naureen S Malik/彭博社）"
+     "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+     "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
+     "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+     "source": "WIRED",
+     "zh": "Cosy Earth 拥抱毛毯促销：节省 25%"
     },
     {
-     "title": "Zeta Global closes its $525M acquisition of enterprise customer data platform Tealium, with ~$200M more tied to Tealium&apos;s financial performance in 2027-2029 (Ali Azhar/HPCwire)",
-     "link": "https://www.techmeme.com/261212/p9#a261212p9",
-     "pubDate": "Sat, 12 Dec 2026 02:40:33 -0500",
-     "summary": "Ali Azhar / HPCwire : Zeta Global closes its $525M acquisition of enterprise customer data platform Tealium, with ~$200M more tied to Tealium's financial performance in 2027-2029 &nbsp; &mdash;&nbsp; Zeta Global has closed its acquisition of Tealium.&nbsp; The $525M deal is the latest in a series of",
-     "source": "Techmeme",
-     "zh": "Zeta Global 完成了对企业客户数据平台 Tealium 的 5.25 亿美元收购，其中约 2 亿美元与 Tealium 2027-2029 年的财务业绩挂钩 (Ali Azhar/HPCwire)"
+     "title": "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑",
+     "link": "https://www.tmtpost.com/8238148.html",
+     "pubDate": "Sat, 12 Dec 2026 18:07:22 +0800",
+     "summary": "谁是具身智能中的“藤真”？",
+     "source": "钛媒体",
+     "zh": "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑"
     },
     {
-     "title": "墨西哥海关现在查RFC这么严，没税号的包裹还能怎么发？",
-     "link": "https://www.baijing.cn/question/639383",
-     "pubDate": "Sat, 12 Dec 2026 07:01:53 +0000",
-     "summary": "上周一批发墨西哥城的手机配件，共340票，走的是专线小包，结果有60多票在清关环节被卡，货代反馈是收件人RFC税号与申报信息不匹配，要求补税号或退运。我们做3C配件独立站，墨西哥站刚起量两个月，日均40单左右，团队5个人，之前一直用货代的双清包税渠道，没太在意RFC。现在货代说墨西哥海关对RFC校验收紧了，没税号的包裹查验率明显上升。已经试过让客人在下单时补填RFC，但转化率掉了差不多15%，很多客人根本没有税号。卡在既要合规又不能把下单门槛抬太高这一步，想问下现在墨西哥发货RFC这块的合规底线到底怎么把握？",
-     "source": "白鲸出海",
-     "zh": "墨西哥海关现在查RFC这么严，没税号的包裹还能怎么发？"
+     "title": "固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？",
+     "link": "https://www.tmtpost.com/8238170.html",
+     "pubDate": "Sat, 12 Dec 2026 18:06:59 +0800",
+     "summary": "中科海奥最新拿下IGBT均压专利。",
+     "source": "钛媒体",
+     "zh": "固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？"
     },
     {
-     "title": "TikTok Shop 英国本土店放量后，VAT 和广告投放成本怎么一起算才不亏？",
-     "link": "https://www.baijing.cn/question/639382",
-     "pubDate": "Sat, 12 Dec 2026 06:53:54 +0000",
-     "summary": "我们做英国本土店，团队 6 个人，主推家居收纳，月广告预算约 1.2 万英镑，TikTok Ads 的 CPA 从 8 英镑涨到 14 英镑，起量后单量翻倍但利润反而变薄。已经试过把预算往 Spark Ads 和达人短视频倾斜，也核算过 VAT 注册后的进项抵扣，但卡在广告费、平台佣金和进口 VAT 三者叠加后，到底该按含税还是不含税口径算单件毛利。现在放量就亏、不放量又压不住 CPA，想直接问：英国本土店在投放成本上升阶段，判断一个 SKU 是否继续放量的税务与成本核算标准是什么？",
-     "source": "白鲸出海",
-     "zh": "TikTok Shop 英国本土店放量后，VAT 和广告投放成本怎么一起算才不亏？"
+     "title": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
+     "link": "https://www.tmtpost.com/8238236.html",
+     "pubDate": "Sat, 12 Dec 2026 18:06:56 +0800",
+     "summary": "量子计算机还没来，AI先动手了。",
+     "source": "钛媒体",
+     "zh": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁"
     },
     {
-     "title": "北美独立站 Shopify 结账转化率卡在 1.9%，是物流时效还是支付方式的问题？",
-     "link": "https://www.baijing.cn/question/639381",
-     "pubDate": "Sat, 12 Dec 2026 06:38:50 +0000",
-     "summary": "我们做北美独立站，Shopify 建站，品类是户外露营配件，团队 6 人，目前月广告预算 3 万美元左右，属于起量阶段。近三个月结账页转化率一直卡在 1.9%，加购到结账的流失率接近 62%。已经试过优化 PDP 图片、加信任徽章、开 Shop Pay，也接了 PayPal，但没明显起色。后台看加拿大订单的支付失败率比美国高出一截，物流上我们海外仓在美西，加拿大客户下单后预计送达要 7-10 天，回款周期因为用了第三方收款要 T+3 到 T+5。现在不确定该先补加拿大本地的支付方式，还是先把履约时效压到 5 天内，这两件事预算只能先做一件，判断优先级应该看哪个指标？",
-     "source": "白鲸出海",
-     "zh": "北美独立站 Shopify 结账转化率卡在 1.9%，是物流时效还是支付方式的问题？"
-    },
-    {
-     "title": "亚马逊欧洲站 KYC 补件要求变严后，德国法国英国西班牙四个站点该按什么顺序处理？",
-     "link": "https://www.baijing.cn/question/639380",
-     "pubDate": "Sat, 12 Dec 2026 06:23:50 +0000",
-     "summary": "上周收到亚马逊欧洲站通知，说我的卖家账户需要重新提交 KYC 材料，涉及德国、法国、英国、西班牙四个站点，要求 14 天内补齐，逾期就暂停对应站点的销售权限。我们做的是宠物用品，团队 6 个人，欧洲站刚起量，月销大概 8 万欧元，主要靠 FBA。之前注册时提交过营业执照和法人身份证，这次后台又要求补充受益人信息和对公账户证明。我已经上传了营业执照和法人护照，但德国站显示“审核中”卡了 5 天没动静，法国站提示地址证明格式不符被退回一次。现在不确定是该四个站点同时推进，还是先集中把德国站跑通再复制到其他站点，也担心补件期间广告和库存节奏怎么排。想问的是：这种多站点同时触发 KYC 的情况，按什么",
-     "source": "白鲸出海",
-     "zh": "亚马逊欧洲站 KYC 补件要求变严后，德国法国英国西班牙四个站点该按什么顺序处理？"
+     "title": "腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台",
+     "link": "https://www.tmtpost.com/8237989.html",
+     "pubDate": "Sat, 12 Dec 2026 17:55:14 +0800",
+     "summary": "字节接流量，腾讯挖存量。",
+     "source": "钛媒体",
+     "zh": "腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台"
     }
    ]
   },
@@ -2000,6 +1992,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "What the check marks and symbols next to your Android text message mean",
+     "link": "https://www.engadget.com/2337936/android-text-messages-check-marks-symbols-explained/",
+     "pubDate": "Sat, 12 Dec 2026 16:15:00 +0000",
+     "summary": "If you've ever wondered why some Android text messages show check marks and others don't, here's what those symbols mean and what makes them appear.",
+     "source": "Engadget",
+     "zh": "Android 短信旁边的复选标记和符号的含义是什么"
+    },
     {
      "title": "Apple Watch keeps getting smarter with three December app launches",
      "link": "https://9to5mac.com/2026/12/12/new-apple-watch-apps-december-2026/",
@@ -2055,14 +2055,6 @@
      "summary": "After more than 30 years, Bird's sci-fi noir is finally here.",
      "source": "Engadget",
      "zh": "导演布拉德·伯德 (Brad Bird) 谈雷·冈恩 (Ray Gunn)、人工智能以及他对新动画师的建议"
-    },
-    {
-     "title": "Do solar panels need to be in direct sunlight?",
-     "link": "https://www.engadget.com/2337920/do-solar-panels-need-direct-sunlight/",
-     "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
-     "summary": "If your home doesn't get direct sunlight all day, here's what that means for solar panels and how to judge whether they're still worth the investment for you.",
-     "source": "Engadget",
-     "zh": "太阳能电池板需要在阳光直射下吗？"
     },
     {
      "title": "Apple @ Work: AI is coming to Apple device management the same way it came to everything else",
@@ -2134,7 +2126,7 @@
      "pubDate": "Sat, 12 Dec 2026 11:00:23 +0000",
      "summary": "The iPhone 18 Pro Max has the biggest battery, but can it outlast the latest Pixel and Galaxy?",
      "source": "Android Authority",
-     "zh": "我测试了三款最好的旗舰手机电池，我会选择 Pixel 11 Pro XL"
+     "zh": "我测试了三款最好的旗舰手机电池，我选择 Pixel 11 Pro XL"
     },
     {
      "title": "Google is shutting down the Nest app: Do these 3 things before January 25",
@@ -2248,6 +2240,22 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+     "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+     "pubDate": "Sat, 12 Dec 2026 16:28:45 GMT",
+     "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+     "source": "CNBC",
+     "zh": "从体育组合到选举合同，卡尔希的大宗交易都在这里发生"
+    },
+    {
+     "title": "Beam updates Phase 1/2 trial data for sickle cell disease therapy",
+     "link": "https://seekingalpha.com/news/4681910-beam-updates-data-sickle-cell-disease-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 11:13:51 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Beam 更新镰状细胞病治疗 1/2 期试验数据"
+    },
     {
      "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
      "link": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
@@ -2409,14 +2417,6 @@
      "zh": "伊朗扩大袭击以遏制海湾石油出口"
     },
     {
-     "title": "Vanda announces FDA rejection of skin disorder drug",
-     "link": "https://seekingalpha.com/news/4681908-vanda-gets-fda-rejection-skin-disorder-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 08:59:43 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Vanda 宣布 FDA 拒绝皮肤病药物"
-    },
-    {
      "title": "一年多生30万个娃！辅助生殖进医保",
      "link": "http://www.eeo.com.cn/2026/1212/1123699.shtml",
      "pubDate": "Sat, 12 Dec 2026 21:52:12 +0800",
@@ -2479,14 +2479,6 @@
      "summary": "Authorities are not ruling out sabotage as incident devastates small town south-west of Belgrade",
      "source": "Financial Times",
      "zh": "塞尔维亚军工厂发生爆炸 数百人受伤"
-    },
-    {
-     "title": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
-     "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-     "pubDate": "Sat, 12 Dec 2026 12:00:01 GMT",
-     "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
-     "source": "CNBC",
-     "zh": "为什么美国最大的二手车拍卖会不担心 Carvana"
     }
    ]
   },
@@ -2622,7 +2614,7 @@
      "pubDate": "Fri, 11 Dec 2026 16:00:00 +0000",
      "summary": "Multiple breeds of roller pigeons do spontaneous backflips, even in the air. The cause may be a broken gene.",
      "source": "Science News",
-     "zh": "这个基因让滚轴鸽子能够后空翻"
+     "zh": "这个基因使滚轴鸽子能够后空翻"
     },
     {
      "title": "An AI ‘smellorator’ serves up made-to-order scents",
@@ -2654,7 +2646,7 @@
      "pubDate": "Thu, 10 Dec 2026 15:15:14 +0000",
      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
      "source": "Ars Technica Science",
-     "zh": "美国需要稀土矿物。这家初创公司有一种更干净的方式来获取它们。"
+     "zh": "美国需要稀土矿。这家初创公司有一种更干净的方式来获取它们。"
     },
     {
      "title": "Evidence for climate change’s impact on health continues to mount",

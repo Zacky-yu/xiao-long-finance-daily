@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 06:12:00",
+ "generated_at": "2026/12/13 06:32:11",
  "recent_days": 7,
  "industries": [
   {
@@ -338,12 +338,28 @@ window.INDUSTRY_DATA = {
      "zh": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip"
     },
     {
+     "title": "ecsn predicts growth for early 2027 but slow in second half",
+     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 17:01:10 +0000",
+     "summary": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "ecsn predicts growth for early 2027 but slow in second half"
+    },
+    {
      "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
      "pubDate": "Fri, 11 Dec 2026 16:00:55 +0000",
      "summary": "An AI accelerator can perform enormous numbers of calculations, but it can only work as fast as its memory supplies the data. Making the transistors smaller can improve the compute engine. Moving memory closer and giving it a wider connection can improve how much of that engine gets used. That secon",
      "source": "SemiWiki",
      "zh": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race"
+    },
+    {
+     "title": "Antaris space AI company raises $3m investment for expansion",
+     "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 15:35:45 +0000",
+     "summary": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
+     "source": "Electronics Weekly",
+     "zh": "Antaris space AI company raises $3m investment for expansion"
     },
     {
      "title": "Sabi and AMD Control AI with Your Thoughts",
@@ -354,12 +370,44 @@ window.INDUSTRY_DATA = {
      "zh": "Sabi and AMD Control AI with Your Thoughts"
     },
     {
+     "title": "Dissension In Comms",
+     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dissension-in-comms-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 14:20:12 +0000",
+     "summary": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Dissension In Comms"
+    },
+    {
      "title": "Panther Lake: Intel’s First Chip on 18A",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/",
      "pubDate": "Fri, 11 Dec 2026 14:00:26 +0000",
      "summary": "A processor launch makes years of engineering look like a single event. Intel Technology’s Talking Tech documentary The Making of Panther Lake stretches that moment back out, following the chip that became Intel Core Ultra Series 3 from product planning to its first customer shipment. Interviews rec",
      "source": "SemiWiki",
      "zh": "Panther Lake: Intel’s First Chip on 18A"
+    },
+    {
+     "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
+     "link": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 11:20:12 +0000",
+     "summary": "Raytheon has completed a 23,000 square-foot expansion of its radar manufacturing facility in Andover, Massachusetts. Supported by a $53 million capital investment, it will speed production of its Lower Tier […] The post Raytheon completes radar manufacturing facility expansion for LTAMDS appeared fi",
+     "source": "Electronics Weekly",
+     "zh": "Raytheon completes radar manufacturing facility expansion for LTAMDS"
+    },
+    {
+     "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
+     "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 10:06:52 +0000",
+     "summary": "The UK Space Agency (UKSA) is making a call for proposals to deliver what it describes as a critical PNT (Position, Navigation and Timing) capability for hydrographic studies. For example, […] The post UK Space Agency calls for proposals to update hydrographic PNT capability appeared first on Electr",
+     "source": "Electronics Weekly",
+     "zh": "UK Space Agency calls for proposals to update hydrographic PNT capability"
+    },
+    {
+     "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
+     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
+     "pubDate": "Fri, 11 Dec 2026 10:06:37 +0000",
+     "summary": "The most popular articles on the site cover electric propulsion for hydrogen-powered aircraft, UK semiconductor funding increasing sixfold, and Nscale postponing its IPO to Q1 2027. The post Most Read – Elektra winners, TSMC fab, Airbus and Toshiba appeared first on Electronics Weekly .",
+     "source": "Electronics Weekly",
+     "zh": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba"
     },
     {
      "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
@@ -448,46 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Closing The Silicon Photonics Verification Gap"
-    },
-    {
-     "title": "A Little AI Goes A Long Way",
-     "link": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
-     "pubDate": "Thu, 10 Dec 2026 08:04:39 +0000",
-     "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "A Little AI Goes A Long Way"
-    },
-    {
-     "title": "Scaling Data Centers Exposes An Interconnect Gap",
-     "link": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:02:49 +0000",
-     "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Scaling Data Centers Exposes An Interconnect Gap"
-    },
-    {
-     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
-     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
-     "source": "Semiconductor Today",
-     "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
-    },
-    {
-     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
-     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
-     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
-     "source": "Semiconductor Today",
-     "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
-    },
-    {
-     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
-     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
-     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
-     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
-     "source": "Semiconductor Today",
-     "zh": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects"
     }
    ]
   },
@@ -1746,20 +1754,20 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "I found re-used images in Alzheimer's papers",
-     "link": "https://science.caseyhandmer.com/alzheimers/",
-     "pubDate": "Sat, 12 Dec 2026 21:44:48 +0000",
-     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 10 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "I found re-used images in Alzheimer's papers"
+     "title": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&apos;d spent a lot or all their free time differently (Derek Thompson)",
+     "link": "https://www.techmeme.com/261212/p20#a261212p20",
+     "pubDate": "Sat, 12 Dec 2026 17:11:06 -0500",
+     "summary": "Derek Thompson : Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently &nbsp; &mdash;&nbsp; Several months ago, an executive at Spotify told me something I couldn't shake out of my head.",
+     "source": "Techmeme",
+     "zh": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&apos;d spent a lot or all their free time differently (Derek Thompson)"
     },
     {
-     "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-     "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-     "pubDate": "Sat, 12 Dec 2026 21:35:37 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50869920 Points: 8 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
+     "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+     "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+     "pubDate": "Sat, 12 Dec 2026 22:10:44 +0000",
+     "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+     "source": "TechCrunch",
+     "zh": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party"
     },
     {
      "title": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)",
@@ -1768,38 +1776,6 @@ window.INDUSTRY_DATA = {
      "summary": "NBC News : Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors &nbsp; &mdash;&nbsp; An NBC News investigation based on exclusively obtained data revealed a wave of debt and despair in New Jer",
      "source": "Techmeme",
      "zh": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)"
-    },
-    {
-     "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-     "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-     "pubDate": "Sat, 12 Dec 2026 21:13:04 +0000",
-     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 15 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Zinc: An OCaml Bytecode CPU on FPGA"
-    },
-    {
-     "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-     "link": "https://100toolkit.com/blog/uvb-76/",
-     "pubDate": "Sat, 12 Dec 2026 21:12:56 +0000",
-     "summary": "Article URL: https://100toolkit.com/blog/uvb-76/ Comments URL: https://news.ycombinator.com/item?id=50869673 Points: 16 # Comments: 3",
-     "source": "Hacker News",
-     "zh": "AI has cracked Russia's doomsday radio, the most famous numbers station"
-    },
-    {
-     "title": "Claude Ultra Plan now only 10x Pro",
-     "link": "https://claude.com/pricing",
-     "pubDate": "Sat, 12 Dec 2026 21:12:15 +0000",
-     "summary": "Article URL: https://claude.com/pricing Comments URL: https://news.ycombinator.com/item?id=50869666 Points: 28 # Comments: 13",
-     "source": "Hacker News",
-     "zh": "Claude Ultra Plan now only 10x Pro"
-    },
-    {
-     "title": "The Making of a Market Maker (2025)",
-     "link": "https://colossus.com/article/thomas-peterffy-market-maker/",
-     "pubDate": "Sat, 12 Dec 2026 20:57:52 +0000",
-     "summary": "Article URL: https://colossus.com/article/thomas-peterffy-market-maker/ Comments URL: https://news.ycombinator.com/item?id=50869526 Points: 5 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "The Making of a Market Maker (2025)"
     },
     {
      "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&apos;s Lovot, Sharp&apos;s Poketomo, and more (Bloomberg)",
@@ -1874,14 +1850,6 @@ window.INDUSTRY_DATA = {
      "zh": "OpenWrt 项目缩短稳定版本的支持时间"
     },
     {
-     "title": "The best apps for tracking your reading and discovering new books",
-     "link": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
-     "pubDate": "Sat, 12 Dec 2026 16:35:55 +0000",
-     "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
-     "source": "TechCrunch",
-     "zh": "The best apps for tracking your reading and discovering new books"
-    },
-    {
      "title": "印度能有什么好东西？",
      "link": "https://www.huxiu.com/article/4913050.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 00:09:57 +0800",
@@ -1904,14 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "根据发表在《PLOS Neglected Tropical Diseases》期刊上的一项研究，参加音乐节等大型活动的人为减少被蚊子叮咬，可能需要少喝啤酒或者少与人同床共枕，虽然这么做可能会减少生活的乐趣。研究人员邀请荷兰 Lowlands 音乐节的成年参与者填写匿名问卷，内容包括从个人卫生到物质使用等。然后研究人员要求每位参与者向一个装有蚊子和糖喂食器的有机玻璃盒吹气。通过这种方式激活蚊子后，参与者将右臂贴在笼子侧面，笼壁上的小孔能让参与者身上的气味分子飘进去，同时能防止蚊子叮咬。盒子下方架设的摄像头记录下了每只蚊子试图落在参与者手臂上的次数。有 524 名参与者参与研究，在剔除了使用驱蚊剂",
      "source": "Solidot",
      "zh": "在音乐节上蚊子对缺少责任感的人更感兴趣"
-    },
-    {
-     "title": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times)",
-     "link": "https://www.techmeme.com/261212/p14#a261212p14",
-     "pubDate": "Sat, 12 Dec 2026 10:45:01 -0500",
-     "summary": "Peter Campbell / Financial Times : Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken &nbsp; &mdash;&nbsp; Carrier says some of its data was affected during the attack on aviation payment processor",
-     "source": "Techmeme",
-     "zh": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times)"
     },
     {
      "title": "科学家揭示灯塔水母返老还童的秘密",
@@ -1984,6 +1944,54 @@ window.INDUSTRY_DATA = {
      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
      "source": "Ars Technica",
      "zh": "For sale: Custom space program, ready to launch"
+    },
+    {
+     "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+     "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+     "pubDate": "Sat, 12 Dec 2026 12:00:00 +0000",
+     "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+     "source": "WIRED",
+     "zh": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion"
+    },
+    {
+     "title": "The Arctic Gets a Failing Report Card for 2026",
+     "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+     "pubDate": "Sat, 12 Dec 2026 11:30:00 +0000",
+     "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
+     "source": "WIRED",
+     "zh": "The Arctic Gets a Failing Report Card for 2026"
+    },
+    {
+     "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+     "link": "https://www.wired.com/story/gifts-for-book-lovers/",
+     "pubDate": "Sat, 12 Dec 2026 11:04:00 +0000",
+     "summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
+     "source": "WIRED",
+     "zh": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets"
+    },
+    {
+     "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+     "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+     "pubDate": "Sat, 12 Dec 2026 11:00:57 +0000",
+     "summary": "95,000 pages: A transcription odyssey.",
+     "source": "Ars Technica",
+     "zh": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing"
+    },
+    {
+     "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+     "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
+     "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+     "source": "WIRED",
+     "zh": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent"
+    },
+    {
+     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+     "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
+     "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+     "source": "WIRED",
+     "zh": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works"
     }
    ]
   },
@@ -1993,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
+     "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
+     "pubDate": "Sat, 12 Dec 2026 22:15:00 +0000",
+     "summary": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
+     "source": "Engadget",
+     "zh": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?"
+    },
     {
      "title": "Android Auto's new redesign is available in a limited beta",
      "link": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
@@ -2048,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "Smart home gadgets add convenience, but they may also add to your power bill. Find out why and what you can do to keep your energy costs in check.",
      "source": "Engadget",
      "zh": "Are your smart home devices increasing your electric bill?"
-    },
-    {
-     "title": "What is considered a midrange graphics card?",
-     "link": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
-     "pubDate": "Sat, 12 Dec 2026 20:45:00 +0000",
-     "summary": "Overwhelmed by GPU specs and high prices? Learn what actually defines a midrange graphics card, including the VRAM, frame rates and upscaling to look for.",
-     "source": "Engadget",
-     "zh": "What is considered a midrange graphics card?"
     },
     {
      "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
@@ -2242,6 +2250,14 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ",
+     "link": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 17:13:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ"
+    },
+    {
      "title": "Trump signs funding bill to avoid government shutdown",
      "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
      "pubDate": "Sat, 12 Dec 2026 22:01:53 GMT",
@@ -2416,14 +2432,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Microsoft 365 outage hits desktop clients, company says"
-    },
-    {
-     "title": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation",
-     "link": "https://seekingalpha.com/news/4681877-real-estate-stocks-decline-on-fed-rate-hike-2027-could-see-slowing-housing-inflation?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 12:00:59 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation"
     },
     {
      "title": "中邮证券黄付生：消费有望回到前期高点 未来要扩大服务型消费",

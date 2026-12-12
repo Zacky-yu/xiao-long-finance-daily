@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/12 07:52:05",
+ "generated_at": "2026/12/12 08:12:06",
  "recent_days": 7,
  "industries": [
   {
@@ -1313,14 +1313,6 @@
      "zh": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you"
     },
     {
-     "title": "Historical Wind Tunnel Gallery",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-     "pubDate": "Fri, 11 Dec 2026 19:22:28 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright ",
-     "source": "NASA",
-     "zh": "Historical Wind Tunnel Gallery"
-    },
-    {
      "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
      "link": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
      "pubDate": "Fri, 11 Dec 2026 19:00:00 +0000",
@@ -1337,46 +1329,6 @@
      "zh": "Watch the Geminid meteor shower peak online with these free livestreams"
     },
     {
-     "title": "Basic Object Motion",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-     "pubDate": "Fri, 11 Dec 2026 17:05:34 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its ",
-     "source": "NASA",
-     "zh": "Basic Object Motion"
-    },
-    {
-     "title": "Motion of Free Falling Object",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-     "pubDate": "Fri, 11 Dec 2026 17:04:57 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free ",
-     "source": "NASA",
-     "zh": "Motion of Free Falling Object"
-    },
-    {
-     "title": "Free Fall without Air Resistance",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-     "pubDate": "Fri, 11 Dec 2026 17:04:40 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the obje",
-     "source": "NASA",
-     "zh": "Free Fall without Air Resistance"
-    },
-    {
-     "title": "Falling Object with Air Resistance",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-     "pubDate": "Fri, 11 Dec 2026 17:04:24 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object",
-     "source": "NASA",
-     "zh": "Falling Object with Air Resistance"
-    },
-    {
-     "title": "Aircraft Motion – Newton’s first law",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-     "pubDate": "Fri, 11 Dec 2026 17:03:30 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a strai",
-     "source": "NASA",
-     "zh": "Aircraft Motion – Newton’s first law"
-    },
-    {
      "title": "Not guilty! Black holes may not kill their galaxies after all",
      "link": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all",
      "pubDate": "Fri, 11 Dec 2026 17:00:00 +0000",
@@ -1391,6 +1343,14 @@
      "summary": "After unexpectedly going quiet last month, NASA's intrepid Voyager 1 probe has phoned home from interstellar space.",
      "source": "Space.com",
      "zh": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence"
+    },
+    {
+     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
+     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
     },
     {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
@@ -1423,6 +1383,14 @@
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
+    },
+    {
+     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
+     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1497,12 +1465,36 @@
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
+     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
+     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+    },
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
+     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+    },
+    {
      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
      "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
      "source": "SpaceNews",
      "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+    },
+    {
+     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
+     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
     },
     {
      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
@@ -1527,6 +1519,14 @@
      "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
      "source": "Spaceflight Now",
      "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
+    },
+    {
+     "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+     "link": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+     "pubDate": "Sat, 05 Dec 2026 04:50:41 +0000",
+     "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand"
     }
    ]
   },
@@ -1753,36 +1753,76 @@
    "total": 18,
    "items": [
     {
+     "title": "米其林标杆级夏季胎 Pilot Sport 4 S 迎来继任者，全新 S 6 将主打公路与赛道兼顾",
+     "link": "https://www.ithome.com/1/040/804.htm",
+     "pubDate": "Sat, 12 Dec 2026 00:05:12 GMT",
+     "summary": "IT之家 12 月 12 日消息，米其林标杆级夏季轮胎迎来换代。当地时间 12 月 10 日，米其林正式发布全新 Pilot Sport S 6，接替多年来广泛使用的 Pilot Sport 4 S。 Pilot Sport S 6 将于 2027 年 3 月上市，首发提供 51 种规格，适配范围 覆盖众多高性能车型 ，米其林希望通过这款轮胎，兼顾日常公路驾驶与赛道驾驶需求。 随着 Pilot Sport S 6 到来，米其林也将结束 Pilot Sport 4 S 的生产。作为多年来跑车和运动型轿车的常见配套轮胎，Pilot Sport 4 S 将由 S 6 直接接替 ，不会继续与新款并行销",
+     "source": "IT之家",
+     "zh": "米其林标杆级夏季胎 Pilot Sport 4 S 迎来继任者，全新 S 6 将主打公路与赛道兼顾"
+    },
+    {
+     "title": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government&apos;s approach to incident response (Eric Geller/Cybersecurity Dive)",
+     "link": "https://www.techmeme.com/261211/p39#a261211p39",
+     "pubDate": "Fri, 11 Dec 2026 19:00:14 -0500",
+     "summary": "Eric Geller / Cybersecurity Dive : Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response &nbsp; &mdash;&nbsp; Many efforts outlined in Trump's directive are already underway and remain mostly unful",
+     "source": "Techmeme",
+     "zh": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government&apos;s approach to incident response (Eric Geller/Cybersecurity Dive)"
+    },
+    {
+     "title": "奥斯卡导演操刀：“贾老板”汀布莱克纪录片在苹果 Apple TV 开播",
+     "link": "https://www.ithome.com/1/040/803.htm",
+     "pubDate": "Fri, 11 Dec 2026 23:56:47 GMT",
+     "summary": "IT之家 12 月 12 日消息，科技媒体 MacRumors 发布博文， 报道称苹果公司出品的 4 集纪录片《TIMBERLAKE》已于昨日（12 月 11 日）在 Apple TV 上线，前两集率先与观众见面。 这部作品聚焦歌手兼演员贾斯汀 · 汀布莱克（Justin Timberlake）的生活与事业，由奥斯卡奖得主费舍尔 · 史蒂文斯（Fisher Stevens）执导，回顾跨越 30 年的音乐与流行文化历程。 IT之家注：由于他的商业版图庞大，在服装、餐饮、酒类、科技、体育等领域全面布局，粉丝觉得他“简直就是大 boss”，于是用“贾老板”来表达。 纪录片追溯了汀布莱克从童年时光、超",
+     "source": "IT之家",
+     "zh": "奥斯卡导演操刀：“贾老板”汀布莱克纪录片在苹果 Apple TV 开播"
+    },
+    {
+     "title": "联想旗下摩托罗拉新款 AI 耳机曝光：自带摄像头，预计 CES 2027 亮相",
+     "link": "https://www.ithome.com/1/040/802.htm",
+     "pubDate": "Fri, 11 Dec 2026 23:56:07 GMT",
+     "summary": "IT之家 12 月 12 日消息，据外媒 Android Headlines 报道，联想旗下摩托罗拉正在开发一款自带摄像头的耳机，其主打 AI 功能，预计将于 2027 年国际消费电子展（CES 2027）发布。 据报道，这款产品整体延续了摩托罗拉去年 4 月推出的 Buds Loop 开放式耳挂设计，耳机的充电盒采用了更加圆润的造型。相比之下，Buds Loop 的充电盒更加方正。 目前有关新款耳机功能的信息仍不明确，但外界猜测，摩托罗拉的 Qira AI 助手可能会调用摄像头，为用户提供帮助。例如，AI 可以识别路牌上的文字，并通过耳机语音播报内容；对于残障人士而言，摄像头也可能提供一定的",
+     "source": "IT之家",
+     "zh": "联想旗下摩托罗拉新款 AI 耳机曝光：自带摄像头，预计 CES 2027 亮相"
+    },
+    {
+     "title": "数学家陶哲轩警示：AI 重塑数学研究生态，必须改变培养学生的方式",
+     "link": "https://www.ithome.com/1/040/801.htm",
+     "pubDate": "Fri, 11 Dec 2026 23:53:31 GMT",
+     "summary": "IT之家 12 月 12 日消息，数千名数学专业学生开始攻读多年制研究生课程时，AI 程序甚至还无法数清“strawberry”一词中有几个字母“R”。而当这批学生即将毕业时，AI 可以迅速攻克数学界最重大的未解难题。 知名数学家、加州大学洛杉矶分校教授陶哲轩指出，这场剧变给数学界的年轻一代 带来了不小的挑战 。 当地时间 9 日，陶哲轩在《每日秀》节目上呼吁：“我们必须改变培养学生的方式，也必须重新思考什么样的成果才算是对数学作出了有价值的贡献。” 据《商业内幕》报道，多名身处这场变革之中的数学学生认为，面对学科环境的急剧变化，自己开始争分夺秒地调整自己，但所做的努力 或许最终徒劳无功 。 ",
+     "source": "IT之家",
+     "zh": "数学家陶哲轩警示：AI 重塑数学研究生态，必须改变培养学生的方式"
+    },
+    {
+     "title": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)",
+     "link": "https://www.techmeme.com/261211/p38#a261211p38",
+     "pubDate": "Fri, 11 Dec 2026 18:48:35 -0500",
+     "summary": "Wall Street Journal : Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% &nbsp; &mdash;&nbsp; Executives acknowledge poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with",
+     "source": "Techmeme",
+     "zh": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)"
+    },
+    {
+     "title": "英特尔酷睿 Ultra 9 4970K BFC 处理器跑分曝光，单核较 285K 高约 19.7%",
+     "link": "https://www.ithome.com/1/040/800.htm",
+     "pubDate": "Fri, 11 Dec 2026 23:45:01 GMT",
+     "summary": "IT之家 12 月 12 日消息，科技媒体 Wccftech 最新发布博文， 报道称英特尔酷睿 Ultra 9 4970K BFC 处理器昨日（12 月 11 日）现身 Geekbench 跑分平台。 IT之家援引博文介绍，英特尔酷睿 Ultra 9 4970K BFC 隶属 Nova Lake-S 系列，拥有 28 个核心，定位高端市场，最高频率可达 5.48GHz。 跑分方面，该处理器在 Geekbench 7 测试中，它交出单核 3,372 分、多核 27,775 分的成绩；在旧版 Geekbench 6 中，单核与多核分别为 3,295 分和 19,990 分。 IT之家附上代际跑分对",
+     "source": "IT之家",
+     "zh": "英特尔酷睿 Ultra 9 4970K BFC 处理器跑分曝光，单核较 285K 高约 19.7%"
+    },
+    {
+     "title": "开发者推出第三方同步应用 Galaxios，让 Galaxy Watch 7 及后续机型可与苹果 iPhone 配对",
+     "link": "https://www.ithome.com/1/040/799.htm",
+     "pubDate": "Fri, 11 Dec 2026 23:38:04 GMT",
+     "summary": "IT之家 12 月 12 日消息，曾有一段时间，三星 Galaxy Watch 智能手表可以与 iPhone 配对使用，但三星转向 Wear OS 系统后，便取消了对 iPhone 的支持。因此，新款 Galaxy Watch 目前只能与安卓手机配合使用。 不过，近日有独立开发者 SherifRahim 基于此前 WatchBridge 项目的成果开发了一款名为 Galaxios 的免费开源 App，允许 Galaxy Watch 7 及后续机型与苹果 iPhone 配对。 如果用户进一步安装可选配套应用，还能将 Galaxy Watch 的活动和睡眠数据同步至 Apple 健康应用，同时支持",
+     "source": "IT之家",
+     "zh": "开发者推出第三方同步应用 Galaxios，让 Galaxy Watch 7 及后续机型可与苹果 iPhone 配对"
+    },
+    {
      "title": "DHS inspector general finds CISA didn&apos;t do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable (Lindsey Wilkinson/FedScoop)",
      "link": "https://www.techmeme.com/261211/p37#a261211p37",
      "pubDate": "Fri, 11 Dec 2026 18:30:01 -0500",
      "summary": "Lindsey Wilkinson / FedScoop : DHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable &nbsp; &mdash;&nbsp; Its Continuous Diagnostics and Mitigation program supports 96 federal agencies by providing a",
      "source": "Techmeme",
      "zh": "DHS inspector general finds CISA didn&apos;t do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable (Lindsey Wilkinson/FedScoop)"
-    },
-    {
-     "title": "苹果回应 iOS 27 AirPods 自定义均衡器“设计简单”：有意为之，尊重音乐创作者原始意图",
-     "link": "https://www.ithome.com/1/040/794.htm",
-     "pubDate": "Fri, 11 Dec 2026 23:22:19 GMT",
-     "summary": "IT之家 12 月 12 日消息，苹果在今年推出的 iOS 27 中，终于为 AirPods 用户加入了期待已久的自定义均衡器（Custom EQ）功能，允许用户自行调整耳机的高频、中频和低频表现，从而获得更符合个人喜好的听感，不过有用户认为相应界面设计的过于简单，难以进行高度自定义。 对此，苹果在接受外媒 Engadget 采访时表示，这项功能之所以设计得相对简单，正是公司“有意为之”。 苹果声学工程师 Andy Greenwood 表示，自定义均衡器看起来似乎非常简单，但这恰恰是苹果希望达到的效果。他认为均衡器是声音处理的基本组成部分， 苹果希望在产品出厂时就完成绝大部分声音调校，让用户拿",
-     "source": "IT之家",
-     "zh": "苹果回应 iOS 27 AirPods 自定义均衡器“设计简单”：有意为之，尊重音乐创作者原始意图"
-    },
-    {
-     "title": "曝英伟达为近期入职新员工追加股票奖励，补偿股价缩水",
-     "link": "https://www.ithome.com/1/040/793.htm",
-     "pubDate": "Fri, 11 Dec 2026 23:21:34 GMT",
-     "summary": "IT之家 12 月 12 日消息，《商业内幕》今天（12 日）凌晨援引知情人士消息称，英伟达开始新员工追加股票奖励，以弥补公司股价下跌后遭受的损失。与此同时，公司仍未摆脱丑闻带来的股价冲击。 消息称英伟达推出了新员工补偿性股票奖励，帮助近期入职的员工弥补最初获授股票的价值缩水。与在公司工作多年的老员工不同，这批新员工 没有赶上 AI 热潮带来的股价暴涨 ，也未能从中获得同等收益。 自 11 月针对 CEO 黄仁勋的调查消息首次曝光以来，英伟达股价已累计下跌约 32%。 这项安排只是英伟达近期一系列调整措施的一部分，目的在于经历动荡的一个月后 改善员工士气，并提高员工留任率 。过去一个月，黄仁勋",
-     "source": "IT之家",
-     "zh": "曝英伟达为近期入职新员工追加股票奖励，补偿股价缩水"
-    },
-    {
-     "title": "代码显示谷歌正为 Android 系统电话应用开发由 Nano Banana 驱动的个性化来电名片功能“Remix”",
-     "link": "https://www.ithome.com/1/040/792.htm",
-     "pubDate": "Fri, 11 Dec 2026 23:13:25 GMT",
-     "summary": "IT之家 12 月 12 日消息，据 Android Authority 报道，谷歌正在为安卓系统电话应用（Phone）开发一项由 Nano Banana 驱动的全新“Remix”功能，允许用户通过文字提示词重新设计来电名片（Calling Cards）中的个人照片。 外媒拆解谷歌 Phone 应用最新测试版本 249.0.1032220020-publicbeta-pixel2026 ，发现相应版本中已出现了相关功能的预览信息。在“Remix”功能正式上线后，电话应用首次启用时预计会显示简短的功能介绍，随后用户可以在自己的来电名片上看到新增的“Remix photo（重新设计照片）”按钮。不",
-     "source": "IT之家",
-     "zh": "代码显示谷歌正为 Android 系统电话应用开发由 Nano Banana 驱动的个性化来电名片功能“Remix”"
     },
     {
      "title": "奥迪赴美建厂悬念：一场政治豪赌与两项可能冲突的承诺",
@@ -1801,20 +1841,12 @@
      "zh": "微信小微的真问题是还没有找到真需求"
     },
     {
-     "title": "微软紧急修复 2 大高危漏洞，示警黑客攻击进入 AI 自动化时代",
-     "link": "https://www.ithome.com/1/040/791.htm",
-     "pubDate": "Fri, 11 Dec 2026 23:10:49 GMT",
-     "summary": "IT之家 12 月 12 日消息，微软安全响应中心昨日（12 月 11 日周五）发布安全公告， 宣布正在追踪 2 个高危安全漏洞，且现有证据表明已经有黑客利用漏洞攻击用户。 其中追踪编号 CVE-2026-142748（代号 NemesIIS）影响 .NET Framework 上的 ASP.NET ，属于运行时编译管道中的远程代码执行漏洞，攻击者无需身份验证、无需用户交互即可执行任意代码，微软已于 12 月 8 日发布补丁。 另一个追踪编号为 CVE-2026-105519，影响 IIS，可让未授权攻击者绕过应用访问限制，在部分配置下同样可实现远程代码执行，微软已于 12 月 10 日通过带",
-     "source": "IT之家",
-     "zh": "微软紧急修复 2 大高危漏洞，示警黑客攻击进入 AI 自动化时代"
-    },
-    {
-     "title": "Cosmopolitan v5.0.0",
+     "title": "Cosmopolitan v5.0",
      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
      "pubDate": "Fri, 11 Dec 2026 23:10:41 +0000",
-     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 14 # Comments: 0",
+     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 39 # Comments: 3",
      "source": "Hacker News",
-     "zh": "Cosmopolitan v5.0.0"
+     "zh": "Cosmopolitan v5.0"
     },
     {
      "title": "两个案例的比较：幸福感高就会多生孩子吗？",
@@ -1823,22 +1855,6 @@
      "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起 全球最幸福国家意味着什么？ 每年发布的世界幸福报告常常带给大众一些出乎意料。比如今年的哥斯达黎加和以色列跻身全球幸福前十，不少人可能会感到疑惑：哥斯达黎加是个中美洲国家，经济水平并不顶尖；以色列长期处在地缘冲突的阴影之下，时常面临着安全的威胁，为什么它们的国民生活自评分数能够名列前茅？ 想要理解这个问题，首先要理解这份幸福榜单是怎么回事。 这份榜单的核心指标是坎特里尔阶梯调查：受访者把自己想象站在一架梯子上，0分代表最坏的生活，10分代表最好的生活，对自己当下的整体生活状态打分，国家得分采用三年滚动均值来降低短期波动的干扰。 很多人会误以为",
      "source": "虎嗅",
      "zh": "两个案例的比较：幸福感高就会多生孩子吗？"
-    },
-    {
-     "title": "受 AI 驱动网络攻击影响，美国马里兰州进入紧急状态",
-     "link": "https://www.ithome.com/1/040/790.htm",
-     "pubDate": "Fri, 11 Dec 2026 23:06:01 GMT",
-     "summary": "IT之家 12 月 12 日消息，据《商业内幕》报道，当地时间 11 日，马里兰州州长韦斯 · 摩尔宣布该州进入紧急状态。此前，美国多个州的失业保险系统遭到 AI 驱动的网络攻击。 本周共有 17 个州成为攻击目标，马里兰州也在其中。摩尔将这波攻击称为“协调一致、由 AI 驱动的网络安全事件”。截至当日，该州的失业保险系统仍未恢复运行。 摩尔在新闻发布会上警告：“这类事件正变得越来越频繁，几乎每天都会发生。过去六个月， 全美网络攻击发生率翻了一番 。” 新泽西州、得克萨斯州和堪萨斯州 的失业救济在线申请门户也处于关闭状态。联邦官员当日透露，此次攻击造成的整体损失仍在评估中。 美国劳工部长基思 ",
-     "source": "IT之家",
-     "zh": "受 AI 驱动网络攻击影响，美国马里兰州进入紧急状态"
-    },
-    {
-     "title": "因不满 Rockstar 公司：评测者为《GTA 6》打出中评，致游戏 Metacritic 评分从 99 降至 98",
-     "link": "https://www.ithome.com/1/040/789.htm",
-     "pubDate": "Fri, 11 Dec 2026 23:04:44 GMT",
-     "summary": "IT之家 12 月 12 日消息，Rockstar 旗下备受期待的《侠盗猎车手 6》（GTA 6）近日在知名游戏评分汇总网站 Metacritic 上遭遇评分下滑，媒体综合评分从 99 分降至 98 分，失去了此前与 N64 平台《塞尔达传说：时之笛》并列的 99 分成绩。 12 月 10 日，在外界关注 TGA 游戏大奖期间，一篇由 The Jimquisition 发布的《GTA 6》评测拉低了游戏的综合评分。 这篇评测给出 7 分（满分 10 分）的评价（是目前 PS5 平台 160 份评价中唯一给中评的评测） ，使《GTA 6》在 Metacritic 上的媒体平均分从 99 分降至 ",
-     "source": "IT之家",
-     "zh": "因不满 Rockstar 公司：评测者为《GTA 6》打出中评，致游戏 Metacritic 评分从 99 降至 98"
     },
     {
      "title": "Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico)",
@@ -1860,7 +1876,7 @@
      "title": "PostHog got attacked and what we're doing about it",
      "link": "https://posthog.com/blog/posthog-attack-dec-2026",
      "pubDate": "Fri, 11 Dec 2026 22:46:00 +0000",
-     "summary": "Article URL: https://posthog.com/blog/posthog-attack-dec-2026 Comments URL: https://news.ycombinator.com/item?id=50860362 Points: 21 # Comments: 7",
+     "summary": "Article URL: https://posthog.com/blog/posthog-attack-dec-2026 Comments URL: https://news.ycombinator.com/item?id=50860362 Points: 35 # Comments: 16",
      "source": "Hacker News",
      "zh": "PostHog got attacked and what we're doing about it"
     },
@@ -1897,22 +1913,6 @@
      "zh": "Discord is ditching Electron for a new Rust-based client"
     },
     {
-     "title": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic&apos;s market cap as a \"comparable\" (Katie Roof/Business Insider)",
-     "link": "https://www.techmeme.com/261211/p33#a261211p33",
-     "pubDate": "Fri, 11 Dec 2026 17:21:11 -0500",
-     "summary": "Katie Roof / Business Insider : Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a &ldquo;comparable&rdquo; &nbsp; &mdash;&nbsp; On the heels of Anthropic's public debut last month, ChatGPT-maker OpenAI is now tel",
-     "source": "Techmeme",
-     "zh": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic&apos;s market cap as a \"comparable\" (Katie Roof/Business Insider)"
-    },
-    {
-     "title": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)",
-     "link": "https://www.techmeme.com/261211/p32#a261211p32",
-     "pubDate": "Fri, 11 Dec 2026 16:55:03 -0500",
-     "summary": "Adam Kovac / Scientific American : Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse &nbsp; &mdash;&nbsp; A group of cryptography experts say preventing researchers from using models such as ",
-     "source": "Techmeme",
-     "zh": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)"
-    },
-    {
      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
      "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
      "pubDate": "Fri, 11 Dec 2026 21:44:27 +0000",
@@ -1924,7 +1924,7 @@
      "title": "Detecting unreported random number generation in scientific papers",
      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
      "pubDate": "Fri, 11 Dec 2026 21:40:53 +0000",
-     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 29 # Comments: 4",
+     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 43 # Comments: 4",
      "source": "Hacker News",
      "zh": "Detecting unreported random number generation in scientific papers"
     },
@@ -1932,17 +1932,17 @@
      "title": "Portable Markdown – A PDF Alternative",
      "link": "https://portablemarkdown.com",
      "pubDate": "Fri, 11 Dec 2026 21:32:56 +0000",
-     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 100 # Comments: 46",
+     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 115 # Comments: 53",
      "source": "Hacker News",
      "zh": "Portable Markdown – A PDF Alternative"
     },
     {
-     "title": "A Kind Thing More People Should Do",
+     "title": "A kind thing more people should do",
      "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
      "pubDate": "Fri, 11 Dec 2026 21:23:24 +0000",
-     "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 43 # Comments: 11",
+     "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 48 # Comments: 11",
      "source": "Hacker News",
-     "zh": "A Kind Thing More People Should Do"
+     "zh": "A kind thing more people should do"
     },
     {
      "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -1956,7 +1956,7 @@
      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
      "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
      "pubDate": "Fri, 11 Dec 2026 21:12:51 +0000",
-     "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 139 # Comments: 49",
+     "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 156 # Comments: 57",
      "source": "Hacker News",
      "zh": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
     },
@@ -2249,52 +2249,68 @@
    "total": 13,
    "items": [
     {
-     "title": "博瑞医药：融资净买入290.14万元，融资余额9.52亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612123954015019.html",
-     "pubDate": "Sat, 12 Dec 2026 07:45:13 +0800",
-     "summary": "交易所最新数据显示，博瑞医药于2026年12月11日获融资买入1943.36万元，融资偿还1653.22万元， 当日融资净买入290.14万元。 目前，该股融资余额9.52亿，占流通市值比例为8.14%。 该股当日融券卖出0股，融券偿还7200股， 融券净偿还7200股。 目前，该股融券余量11.02万股，融券余额295.63万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
+     "title": "天智航：融资净买入139.23万元，融资余额3.99亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612123954111540.html",
+     "pubDate": "Sat, 12 Dec 2026 07:59:34 +0800",
+     "summary": "交易所最新数据显示，天智航于2026年12月11日获融资买入1161.67万元，融资偿还1022.44万元， 当日融资净买入139.23万元。 目前，该股融资余额3.99亿，占流通市值比例为7.38%。 该股当日融券卖出0股，融券偿还1000股， 融券净偿还1000股。 目前，该股融券余量8500股，融券余额9.86万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责",
      "source": "东方财富股票",
-     "zh": "博瑞医药：融资净买入290.14万元，融资余额9.52亿元"
+     "zh": "天智航：融资净买入139.23万元，融资余额3.99亿元"
     },
     {
-     "title": "江盐集团：融资净偿还72.3万元，融资余额1.73亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612123954014878.html",
-     "pubDate": "Sat, 12 Dec 2026 07:45:12 +0800",
-     "summary": "交易所最新数据显示，江盐集团于2026年12月11日获融资买入135.73万元，融资偿还208.03万元， 当日融资净偿还72.3万元。 目前，该股融资余额1.73亿，占流通市值比例为4.49%。 该股当日无融券交易。目前，该股融券余量400股，融券余额2400元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型",
+     "title": "北芯生命：融资净偿还116.57万元，融资余额1.04亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612123954111287.html",
+     "pubDate": "Sat, 12 Dec 2026 07:59:33 +0800",
+     "summary": "交易所最新数据显示，北芯生命于2026年12月11日获融资买入153.69万元，融资偿还270.26万元， 当日融资净偿还116.57万元。 目前，该股融资余额1.04亿，占流通市值比例为9.41%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "江盐集团：融资净偿还72.3万元，融资余额1.73亿元"
+     "zh": "北芯生命：融资净偿还116.57万元，融资余额1.04亿元"
     },
     {
-     "title": "三角轮胎：融资净偿还329.88万元，融资余额2.06亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612123954013236.html",
-     "pubDate": "Sat, 12 Dec 2026 07:44:59 +0800",
-     "summary": "交易所最新数据显示， 三角轮胎 于2026年12月11日获融资买入228.61万元，融资偿还558.49万元， 当日融资净偿还329.88万元。 目前，该股融资余额2.06亿，占流通市值比例为2.31%。 该股当日融券卖出100股，融券偿还400股， 融券净偿还300股。 目前，该股融券余量10.31万股，融券余额115.05万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容",
+     "title": "品高股份：融资净偿还1503.27万元，融资余额3.21亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612123954110863.html",
+     "pubDate": "Sat, 12 Dec 2026 07:59:28 +0800",
+     "summary": "交易所最新数据显示， 品高股份 于2026年12月11日获融资买入2516.08万元，融资偿还4019.35万元， 当日融资净偿还1503.27万元。 目前，该股融资余额3.21亿，占流通市值比例为3.99%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "三角轮胎：融资净偿还329.88万元，融资余额2.06亿元"
+     "zh": "品高股份：融资净偿还1503.27万元，融资余额3.21亿元"
     },
     {
-     "title": "品茗科技：融资净买入87.07万元，融资余额2.62亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612123954012753.html",
-     "pubDate": "Sat, 12 Dec 2026 07:44:54 +0800",
-     "summary": "交易所最新数据显示， 品茗科技 于2026年12月11日获融资买入338.77万元，融资偿还251.71万元， 当日融资净买入87.07万元。 目前，该股融资余额2.62亿，占流通市值比例为6.13%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
+     "title": "瑞可达：融资净偿还295.27万元，融资余额5.76亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612123954110753.html",
+     "pubDate": "Sat, 12 Dec 2026 07:59:24 +0800",
+     "summary": "交易所最新数据显示， 瑞可达 于2026年12月11日获融资买入3746.20万元，融资偿还4041.48万元， 当日融资净偿还295.27万元。 目前，该股融资余额5.76亿，占流通市值比例为6.22%。 该股当日融券卖出0股，融券偿还4200股， 融券净偿还4200股。 目前，该股融券余量9.55万股，融券余额306.62万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容",
      "source": "东方财富股票",
-     "zh": "品茗科技：融资净买入87.07万元，融资余额2.62亿元"
+     "zh": "瑞可达：融资净偿还295.27万元，融资余额5.76亿元"
     },
     {
-     "title": "北巴传媒：融资净偿还365.75万元，融资余额1.17亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612123954012239.html",
-     "pubDate": "Sat, 12 Dec 2026 07:44:53 +0800",
-     "summary": "交易所最新数据显示，北巴传媒于2026年12月11日获融资买入233.51万元，融资偿还599.27万元， 当日融资净偿还365.75万元。 目前，该股融资余额1.17亿，占流通市值比例为4.82%。 该股当日融券卖出0股，融券偿还1.45万股， 融券净偿还1.45万股。 目前，该股融券余量4.39万股，融券余额13.21万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏承担",
+     "title": "格灵深瞳：融资净买入101.51万元，融资余额1.7亿元",
+     "link": "https://stock.eastmoney.com/news/1697,202612123954110632.html",
+     "pubDate": "Sat, 12 Dec 2026 07:59:24 +0800",
+     "summary": "交易所最新数据显示， 格灵深瞳 于2026年12月11日获融资买入861.54万元，融资偿还760.02万元， 当日融资净买入101.51万元。 目前，该股融资余额1.70亿，占流通市值比例为4.59%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "北巴传媒：融资净偿还365.75万元，融资余额1.17亿元"
+     "zh": "格灵深瞳：融资净买入101.51万元，融资余额1.7亿元"
     },
     {
-     "title": "华锡有色：融资净偿还547.72万元，融资余额2.09亿元",
-     "link": "https://stock.eastmoney.com/news/1697,202612123954011939.html",
-     "pubDate": "Sat, 12 Dec 2026 07:44:51 +0800",
-     "summary": "交易所最新数据显示，华锡有色于2026年12月11日获融资买入938.09万元，融资偿还1485.81万元， 当日融资净偿还547.72万元。 目前，该股融资余额2.09亿，占流通市值比例为1.66%。 该股当日融券卖出400股，融券偿还1900股， 融券净偿还1500股。 目前，该股融券余量5.09万股，融券余额233.43万元。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。东方财富发布此内容旨在传播更多信息，与本平台立场无关。东方财富力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准，东方财富不对因该资料全部或部分内容而引致的盈亏",
+     "title": "卓锦股份：融资净偿还80.75万元，融资余额1302.47万元",
+     "link": "https://stock.eastmoney.com/news/1697,202612123954110556.html",
+     "pubDate": "Sat, 12 Dec 2026 07:59:23 +0800",
+     "summary": "交易所最新数据显示， 卓锦股份 于2026年12月11日获融资买入75.89万元，融资偿还156.64万元， 当日融资净偿还80.75万元。 目前，该股融资余额1302.47万，占流通市值比例为1.50%。 该股当日无融券交易，融券余额为0。 免责声明：本文基于AI生产，仅供参考，不构成任何投资建议，据此操作风险自担。 东方财富 发布此内容旨在传播更多信息，与本平台立场无关。 东方财富 力求但不保证数据的完全准确，如有错漏请以中国证监会指定上市公司信息披露媒体为准， 东方财富 不对因该资料全部或部分内容而引致的盈亏承担任何责任。用户个人对服务的使用承担风险，东方财富对此不作任何类型的担保。",
      "source": "东方财富股票",
-     "zh": "华锡有色：融资净偿还547.72万元，融资余额2.09亿元"
+     "zh": "卓锦股份：融资净偿还80.75万元，融资余额1302.47万元"
+    },
+    {
+     "title": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，“新云”重挫",
+     "link": "https://wallstreetcn.com/articles/3787870",
+     "pubDate": "Sat, 12 Dec 2026 07:47:19 +0800",
+     "summary": "受国际油价大幅回落及科技股逢低买盘推动，美股周五在经历前一交易日全线重挫后小幅收涨，但三大股指全周仍录得显著跌幅。 周五标普500涨0.28%，纳斯达克综合指数涨1.09%，道琼斯工业指数跌0.31% 。 费城半导体指数大涨4.24%，博通涨8.72%、美光涨6.62%领衔科技股收复失地；油价崩跌拖累能源板块，雪佛龙跌5.53%。 中东地缘政治局势出现缓和迹象，带动布伦特原油期货周五重挫约6%，跌至8月以来最低水平。 燃料成本压力骤减提振了航空及邮轮板块，同时带动长期美债收益率下行，为高估值科技股提供了喘息空间。不过， 美联储官员在午后释放的鹰派加息信号，限制了大盘的最终涨幅。 地缘政治降温引",
+     "source": "华尔街见闻",
+     "zh": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，“新云”重挫"
+    },
+    {
+     "title": "周三加息，周五印钞？美联储重启100亿美元短债购买，华尔街认为明年将大幅加码",
+     "link": "https://wallstreetcn.com/articles/3787936",
+     "pubDate": "Sat, 12 Dec 2026 07:44:05 +0800",
+     "summary": "美联储主席沃什宣布加息25个基点仅两天后，纽约联储公开市场操作台于周五公布最新购债计划。 12月11日周五，纽约联储公开市场操作台在其网站上公布最新购债计划， 宣布将在12月14日至明年1月14日的月度周期内额外购买约100亿美元美国国库券，用于储备管理，并同步进行约124亿美元的到期再投资购买。 此举正式结束了自8月初以来长达四个月的储备管理购买暂停期， 也意味着主张大幅缩表的沃什在加息48小时后便重新开始扩张资产负债表。 尽管美联储表示对融资市场的平稳运行抱有信心，且官方强调此举仅为防范年底市场失衡的预防性技术操作，并不代表货币政策或资产负债表战略转向，但市场更关注其背后的流动性压力。 据",
+     "source": "华尔街见闻",
+     "zh": "周三加息，周五印钞？美联储重启100亿美元短债购买，华尔街认为明年将大幅加码"
     },
     {
      "title": "华尔街见闻早餐FM-Radio | 2026年12月12日",
@@ -2343,14 +2359,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine"
-    },
-    {
-     "title": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，金银走高",
-     "link": "https://wallstreetcn.com/articles/3787870",
-     "pubDate": "Sat, 12 Dec 2026 06:56:42 +0800",
-     "summary": "受国际油价大幅回落及科技股逢低买盘推动，美股周五在经历前一交易日全线重挫后小幅收涨，但三大股指全周仍录得显著跌幅。 周五标普500涨0.28%报7066.17点，纳斯达克综合指数涨1.09%报23587.96点，道琼斯工业指数跌0.31%报48993.88点。费城半导体指数大涨4.24%，博通涨8.72%、美光涨6.62%领衔科技股收复失地；油价崩跌拖累能源板块，雪佛龙跌5.53%。 中东地缘政治局势出现缓和迹象，带动布伦特原油期货周五重挫约6%，跌至8月以来最低水平。 燃料成本压力骤减提振了航空及邮轮板块，同时带动长期美债收益率下行，为高估值科技股提供了喘息空间。不过， 美联储官员在午后释放",
-     "source": "华尔街见闻",
-     "zh": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，金银走高"
     },
     {
      "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
@@ -2479,14 +2487,6 @@
      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
      "source": "MarketWatch",
      "zh": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
-    },
-    {
-     "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类1000倍",
-     "link": "https://wallstreetcn.com/articles/3787938",
-     "pubDate": "Sat, 12 Dec 2026 05:50:19 +0800",
-     "summary": "AI智能体正在成为AI算力需求增长的主要驱动力。 马斯克于当地时间12月11日在社交平台X上转发风险投资机构Andreessen Horowitz（a16z）的相关数据，并表示：“未来两至三年，智能体使用的Token将是人类的1000倍。” a16z当天发布的分析显示，AI智能体早在今年2月就已超过人类用户，AI智能体目前每周消耗的Token已接近人类用户的10倍。目前AI智能体每周消耗约203万亿个Token，人类用户约为24万亿个，混合使用场景约为23万亿个。 同时a16z指出，缓存技术正在大幅降低智能体的Token使用成本，使其能够以更低成本执行大量连续任务。随着智能体使用规模扩大，To",
-     "source": "华尔街见闻",
-     "zh": "马斯克：未来两至三年AI智能体Token消耗量将达人类1000倍"
     }
    ]
   },

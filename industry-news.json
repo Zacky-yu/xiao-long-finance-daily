@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/13 03:12:21",
+ "generated_at": "2026/12/13 03:32:02",
  "recent_days": 7,
  "industries": [
   {
@@ -1761,10 +1761,18 @@
      "zh": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)"
     },
     {
+     "title": "Introducing Powercore | Tesla Megapack",
+     "link": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
+     "pubDate": "Sat, 12 Dec 2026 18:53:49 +0000",
+     "summary": "Article URL: https://www.youtube.com/watch?v=ttP8a-bwyMs Comments URL: https://news.ycombinator.com/item?id=50868312 Points: 7 # Comments: 2",
+     "source": "Hacker News",
+     "zh": "Introducing Powercore | Tesla Megapack"
+    },
+    {
      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
      "link": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
      "pubDate": "Sat, 12 Dec 2026 18:43:23 +0000",
-     "summary": "Article URL: https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds Comments URL: https://news.ycombinator.com/item?id=50868206 Points: 17 # Comments: 3",
+     "summary": "Article URL: https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds Comments URL: https://news.ycombinator.com/item?id=50868206 Points: 35 # Comments: 19",
      "source": "Hacker News",
      "zh": "Anthropic employees using newfound wealth to build sprawling doomsday compounds"
     },
@@ -1780,7 +1788,7 @@
      "title": "OpenAI proves the abc conjecture [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
      "pubDate": "Sat, 12 Dec 2026 18:11:14 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 178 # Comments: 118",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 203 # Comments: 167",
      "source": "Hacker News",
      "zh": "OpenAI proves the abc conjecture [pdf]"
     },
@@ -1796,7 +1804,7 @@
      "title": "QEMU is wasting your time",
      "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
      "pubDate": "Sat, 12 Dec 2026 17:52:08 +0000",
-     "summary": "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 38 # Comments: 8",
+     "summary": "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 47 # Comments: 11",
      "source": "Hacker News",
      "zh": "QEMU is wasting your time"
     },
@@ -1804,7 +1812,7 @@
      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
      "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
      "pubDate": "Sat, 12 Dec 2026 17:42:47 +0000",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 58 # Comments: 9",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 67 # Comments: 14",
      "source": "Hacker News",
      "zh": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more"
     },
@@ -1820,7 +1828,7 @@
      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
      "link": "https://github.com/McFredward/TableTop-Beamer",
      "pubDate": "Sat, 12 Dec 2026 17:02:50 +0000",
-     "summary": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 107 # Comments: 17",
+     "summary": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 112 # Comments: 22",
      "source": "Hacker News",
      "zh": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games"
     },
@@ -1895,14 +1903,6 @@
      "summary": "Peter Campbell / Financial Times : Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken &nbsp; &mdash;&nbsp; Carrier says some of its data was affected during the attack on aviation payment processor",
      "source": "Techmeme",
      "zh": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times)"
-    },
-    {
-     "title": "Southern Ocean nears ominous shell-dissolving threshold",
-     "link": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-     "pubDate": "Sat, 12 Dec 2026 15:44:21 +0000",
-     "summary": "Article URL: https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold Comments URL: https://news.ycombinator.com/item?id=50866496 Points: 98 # Comments: 98",
-     "source": "Hacker News",
-     "zh": "Southern Ocean nears ominous shell-dissolving threshold"
     },
     {
      "title": "科学家揭示灯塔水母返老还童的秘密",
@@ -2001,6 +2001,22 @@
    "total": 7,
    "items": [
     {
+     "title": "How to find and launch Googlebook's hidden Glowbar Disco app",
+     "link": "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
+     "pubDate": "Sat, 12 Dec 2026 19:15:00 +0000",
+     "summary": "Light up the world's nerdiest disco inferno.",
+     "source": "Engadget",
+     "zh": "How to find and launch Googlebook's hidden Glowbar Disco app"
+    },
+    {
+     "title": "Gemini Live redesign now lets you talk and type in real time",
+     "link": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+     "pubDate": "Sat, 12 Dec 2026 19:14:06 +0000",
+     "summary": "Besides a new model and icon, Google is now rolling out a redesign of Gemini Live inside the Gemini app. more…",
+     "source": "9to5Google",
+     "zh": "Gemini Live redesign now lets you talk and type in real time"
+    },
+    {
      "title": "What does the toggle switch do on your GPU?",
      "link": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
      "pubDate": "Sat, 12 Dec 2026 19:00:00 +0000",
@@ -2047,14 +2063,6 @@
      "summary": "High RAM prices have caused a significant drop in PC shipments, but that's good news for companies like AMD, which stand to benefit significantly.",
      "source": "Engadget",
      "zh": "People are buying fewer PCs, and AMD is actually happy about this"
-    },
-    {
-     "title": "Set up this custom Siri shortcut for peace of mind while driving",
-     "link": "https://www.engadget.com/2337952/siri-shortcut-for-driving-pulled-over-safety/",
-     "pubDate": "Sat, 12 Dec 2026 17:45:00 +0000",
-     "summary": "See how a custom Siri shortcut can help protect you during a traffic stop, and learn how to set it up on your iPhone before the next time you're pulled over.",
-     "source": "Engadget",
-     "zh": "Set up this custom Siri shortcut for peace of mind while driving"
     },
     {
      "title": "Apple Pay gets another way to buy now and pay later",
@@ -2231,14 +2239,6 @@
      "summary": "The 512GB Google Pixel 11 Pro is still 29% off on Amazon, holding its Black Friday price.",
      "source": "Android Authority",
      "zh": "Pixel 11 Pro 512GB is still $350 off at its Black Friday price"
-    },
-    {
-     "title": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets",
-     "link": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
-     "pubDate": "Fri, 11 Dec 2026 21:06:05 +0000",
-     "summary": "The new chip could bring more powerful on-device AI to smartphones.",
-     "source": "Android Authority",
-     "zh": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets"
     }
    ]
   },
@@ -2248,6 +2248,22 @@
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+     "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 19:16:00 GMT",
+     "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+     "source": "MarketWatch",
+     "zh": "Over 65? You have 2 years left to convert to a Roth with this tax break."
+    },
+    {
+     "title": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
+     "link": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 14:15:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. govt. shutdown averted as Trump signs short-term funding bill"
+    },
     {
      "title": "特朗普签署短期拨款法案 避免美国政府停摆",
      "link": "https://finance.eastmoney.com/news/1351,202612133954259413.html",
@@ -2305,6 +2321,14 @@
      "zh": "筹划半年多后 王力安防终止定增！股价较年内高点腰斩"
     },
     {
+     "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+     "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+     "pubDate": "Sat, 12 Dec 2026 18:00:01 GMT",
+     "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+     "source": "CNBC",
+     "zh": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb"
+    },
+    {
      "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
      "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 17:57:00 GMT",
@@ -2345,14 +2369,6 @@
      "zh": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers"
     },
     {
-     "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-     "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 17:27:00 GMT",
-     "summary": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
-     "source": "MarketWatch",
-     "zh": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds"
-    },
-    {
      "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
      "link": "https://finance.eastmoney.com/news/1351,202612133954259082.html",
      "pubDate": "Sun, 13 Dec 2026 01:24:52 +0800",
@@ -2391,22 +2407,6 @@
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Beam updates Phase 1/2 trial data for sickle cell disease therapy"
-    },
-    {
-     "title": "Insider trades: Tesla, Target, Kinder Morgan among notable names",
-     "link": "https://seekingalpha.com/news/4681797-insider-trades-tesla-target-kinder-morgan-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 11:03:04 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Insider trades: Tesla, Target, Kinder Morgan among notable names"
-    },
-    {
-     "title": "&apos;Not a glass-half-empty market&apos;: Pimco sees fixed income ETFs as key tool for fighting volatility",
-     "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-     "pubDate": "Sat, 12 Dec 2026 16:00:01 GMT",
-     "summary": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-     "source": "CNBC",
-     "zh": "&apos;Not a glass-half-empty market&apos;: Pimco sees fixed income ETFs as key tool for fighting volatility"
     },
     {
      "title": "中邮证券黄付生：消费有望回到前期高点 未来要扩大服务型消费",

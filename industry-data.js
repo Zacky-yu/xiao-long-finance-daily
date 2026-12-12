@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 21:12:01",
+ "generated_at": "2026/12/12 21:31:58",
  "recent_days": 7,
  "industries": [
   {
@@ -650,6 +650,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Lynk & Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200",
+     "link": "https://cnevpost.com/2026/12/12/lynk-co-launches-900l-hybrid-suv/",
+     "pubDate": "Sat, 12 Dec 2026 13:11:13 +0000",
+     "summary": "The 900L starts at 289,800 yuan ($43,200) with a limited-time trade-in offer and delivers a CLTC electric range of up to 430 km. Read the full article on CnEVPost : Lynk & Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200",
+     "source": "CnEVPost",
+     "zh": "Lynk & Co launches flagship 900L 7-seat plug-in hybrid SUV in China starting at $43,200"
+    },
+    {
      "title": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff",
      "link": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
      "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
@@ -784,14 +792,6 @@ window.INDUSTRY_DATA = {
      "summary": "The hybrid version of the third-generation Qin Plus already launched in China in October, with a starting price of about $11,910. Read the full article on CnEVPost : BYD to launch third-gen Qin Plus EV on December 16",
      "source": "CnEVPost",
      "zh": "BYD to launch third-gen Qin Plus EV on December 16"
-    },
-    {
-     "title": "Xpeng launches Mona L05 in Thailand as first overseas stop, set to enter Europe in January",
-     "link": "https://cnevpost.com/2026/12/11/xpeng-launches-mona-l05-thailand-to-enter-europe-jan/",
-     "pubDate": "Fri, 11 Dec 2026 06:36:26 +0000",
-     "summary": "Mona L05 orders reached 554 units in its first week on sale in Thailand, setting a first-week sales record for Xpeng in the local market. Read the full article on CnEVPost : Xpeng launches Mona L05 in Thailand as first overseas stop, set to enter Europe in January",
-     "source": "CnEVPost",
-     "zh": "Xpeng launches Mona L05 in Thailand as first overseas stop, set to enter Europe in January"
     },
     {
      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
@@ -1546,6 +1546,14 @@ window.INDUSTRY_DATA = {
    "total": 5,
    "items": [
     {
+     "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+     "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+     "pubDate": "Sat, 12 Dec 2026 17:18:35 +0530",
+     "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the de",
+     "source": "The Hacker News",
+     "zh": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps"
+    },
+    {
      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
      "pubDate": "Sat, 12 Dec 2026 16:23:27 +0530",
@@ -1706,14 +1714,6 @@ window.INDUSTRY_DATA = {
      "zh": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model"
     },
     {
-     "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-     "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-     "pubDate": "Fri, 11 Dec 2026 18:10:00 +0530",
-     "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, ",
-     "source": "The Hacker News",
-     "zh": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack"
-    },
-    {
      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
      "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
      "pubDate": "Fri, 11 Dec 2026 12:15:28 +0000",
@@ -1762,12 +1762,44 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "深拆女子运动员近5年收入榜单：增长越亮眼，偏科越难掩",
+     "link": "https://www.huxiu.com/article/4913033.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 21:09:58 +0800",
+     "summary": "本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《深拆女子运动员近5年收入榜单：增长越亮眼，偏科越难掩｜读报告》 体育商业媒体Sportico近期公布2026年收入最高的女运动员榜单，22岁的科科·高芙连续第四年坐在收入榜榜首。2026年她入账约4180万美元，但这一年，她并没有拿下一个大满贯。 一个没有大满贯的年份，高芙依然稳居第一，靠的不是奖金，是约3400万美元的场外收入。 这是Sportico第六次发布女运动员收入榜。2021年首届榜单中，大坂直美以5520万美元登顶，前十合计约1.27亿美元。数字在涨，但涨的是总数，偏的是结构。 钱从哪来、流向谁？比赛奖金、项目生态和个人影",
+     "source": "虎嗅",
+     "zh": "深拆女子运动员近5年收入榜单：增长越亮眼，偏科越难掩"
+    },
+    {
+     "title": "光荣特库摩宣布《三国志 15》全力开发中，将带来前所未见的进化",
+     "link": "https://www.ithome.com/1/041/043.htm",
+     "pubDate": "Sat, 12 Dec 2026 13:08:27 GMT",
+     "summary": "IT之家 12 月 12 日消息，光荣特库摩今日发布了《三国志》系列 40 周年纪念视频。并宣布《三国志 15》目前正在全力开发中，并表示新作将带来“前所未见的进化”。 《三国志》系列于 1985 年 12 月 10 日推出首部作品，至今已有 40 年历史。光荣特库摩发布的纪念视频回顾了系列发展历程，并以《三国志 15》的开发消息作为后续作品的预告。 目前，官方尚未公布《三国志 15》的具体玩法、游戏系统、发售平台及上市时间等信息。IT之家后续将保持关注。",
+     "source": "IT之家",
+     "zh": "光荣特库摩宣布《三国志 15》全力开发中，将带来前所未见的进化"
+    },
+    {
+     "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%",
+     "link": "https://www.ithome.com/1/041/042.htm",
+     "pubDate": "Sat, 12 Dec 2026 13:07:08 GMT",
+     "summary": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0 &nbsp;将带来改善：开启防窥后，亮度比上代提高 40%。 IT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版 “隐私屏幕 2.0” ，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。 在 Galaxy S26 Ultra 旗舰机型上，三星首次引入了“隐私屏幕”（Privacy Display）功能，通过特殊 OLED 面板控制像素光线的出射方向，从而收窄屏幕侧向可视角度，降低旁人偷看屏幕内",
+     "source": "IT之家",
+     "zh": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%"
+    },
+    {
      "title": "合同负债少 59 亿，茅台现金却翻倍了",
      "link": "https://www.huxiu.com/article/4913031.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 21:01:47 +0800",
      "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣，原文标题：《合同负债少 59 亿，茅台现金却翻倍了》 12月11日，贵州茅台公告2026年中期权益分派：以总股本约12.5亿股为基数，每股派发现金红利25.60元（含税），合计320.02亿元，股权登记日12月17日。这是茅台2024年启动中期分红以来金额最高的一次。 10月底披露的三季报里，还有两组方向相反的数。 一组是合同负债：2026年9月末20.84亿元，比年初的80.07亿元少59.22亿元，降73.97%。 另一组是经营活动现金流净额：前三季度840.59亿元，同比增加120.07%。 预收款少了七成，现金却翻了一倍多。",
      "source": "虎嗅",
      "zh": "合同负债少 59 亿，茅台现金却翻倍了"
+    },
+    {
+     "title": "漫威宣布《复仇者联盟 5》预售票房破 2 亿，中国内地 12 月 16 日全球领先上映",
+     "link": "https://www.ithome.com/1/041/041.htm",
+     "pubDate": "Sat, 12 Dec 2026 13:01:06 GMT",
+     "summary": "IT之家 12 月 12 日消息，漫威影业今日宣布《复仇者联盟 5》预售票房破 2 亿，中国内地将于 12 月 16 日全球领先上映。 《复仇者联盟 5》电影票预售于 12 月 4 日正式开启 ，影片将讲述多元宇宙的故事，会链接 X 战警、神奇四侠等超级英雄的世界。而毁灭博士在故事里将执行他的计划 —— 多元宇宙碰撞导致了他的家庭破碎，因此他决定创造一个全新秩序的宇宙。 IT之家注意到，目前，《复仇者联盟 5》发行通知已出， 12 月 16 日 9 点中国大陆首映 ，没有像《复仇者联盟 4》那样的零点场首映。 本片将由罗素兄弟回归执导，小罗伯特・唐尼、克里斯・埃文斯、克里斯・海姆斯沃斯、佩德罗",
+     "source": "IT之家",
+     "zh": "漫威宣布《复仇者联盟 5》预售票房破 2 亿，中国内地 12 月 16 日全球领先上映"
     },
     {
      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
@@ -1826,14 +1858,6 @@ window.INDUSTRY_DATA = {
      "zh": "谷爱凌和部分舆论，都病了"
     },
     {
-     "title": "地位大变，楼市有戏了？",
-     "link": "https://www.huxiu.com/article/4913024.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 20:43:59 +0800",
-     "summary": "本文来自微信公众号： 叶檀财经 ，作者：叶檀财经团队 无论你对世界抱有什么期待，世界都不会如你所愿；而幸运的是，无论世界对你有什么期待，你也无须如它所愿——大卫·怀特。 第一次听到这句话，是因为2024年爆火的韩国综艺节目——《思想验证区域》的女嘉宾河美娜。 作为穷苦人家的孩子，何美娜靠自身努力考上首尔大学，在世人眼中，她已经实现了鲤鱼跃龙门式的阶层跃迁，但她自己清楚，人生没那么简单，不会因为一次考试就彻底改头换面。 对于贫穷，何美娜的理解远远超出穷人和非穷人的理解维度。 她说，贫困问题最让人郁闷的部分是，常常由非贫困的人发起讨论。这导致很多重要细节都消失在纸上谈兵的状态下。 很多人误以为，贫",
-     "source": "虎嗅",
-     "zh": "地位大变，楼市有戏了？"
-    },
-    {
      "title": "原道 B90 动圈平头耳机开售：14.8mm 动圈、类钢琴烤漆幻彩腔体，249 元起",
      "link": "https://www.ithome.com/1/041/039.htm",
      "pubDate": "Sat, 12 Dec 2026 12:37:06 GMT",
@@ -1848,30 +1872,6 @@ window.INDUSTRY_DATA = {
      "summary": "IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 上市，搭载 900V 超级电混，共推出四款车型，官方指导价 30.98 万元起，限时置换价 28.98 万元起。 320 长续航 Halo 官方指导价 30.98 万元，限时置换价 28.98 万元 320 长续航 Ultra 官方指导价 32.98 万元，限时置换价 30.98 万元 430 超长续航 Ultra 官方指导价 34.98 万元，限时置换价 32.98 万元 430 长续航 Ultra+ 官方指导价 36.98 万元，限时置换价 34.98 万元 据IT之家了解，新车长宽高分别为 5280/1999/1810",
      "source": "IT之家",
      "zh": "领克 900L 旗舰大七座 SUV 上市：全系标配 EM-P 900V 超级电混，限时置换价 28.98 万元起"
-    },
-    {
-     "title": "DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，前端升级至 React 19",
-     "link": "https://www.ithome.com/1/041/036.htm",
-     "pubDate": "Sat, 12 Dec 2026 12:31:45 GMT",
-     "summary": "IT之家 12 月 12 日消息，DeepSeek Harness 0.3.0-rc.1 版本今日正式发布。 作为 0.3.0 系列的首个候选版本，本次更新汇总了自 v0.2.2-rc.5 以来的主要变化，涉及新功能、交互体验、问题修复及开发者接口调整。 新版本新增代码审阅页面，可集中查看和处理与用户相关的 PR，并在页面内与智能体协作审阅；同时加入 MCP 和 CLI 连接器管理能力，提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉等官方连接器，支持统一管理账号与授权、按需加载 MCP 工具，以及从 Codex 和 Claude Code 导入 MCP 服务器。 在",
-     "source": "IT之家",
-     "zh": "DeepSeek Harness 0.3.0 首个候选版本发布：支持 QQ、Telegram、飞书等插件，前端升级至 React 19"
-    },
-    {
-     "title": "海康威视：终止分拆控股子公司海康机器人上市",
-     "link": "https://www.ithome.com/1/041/035.htm",
-     "pubDate": "Sat, 12 Dec 2026 12:26:56 GMT",
-     "summary": "IT之家 12 月 12 日消息，海康威视 12 月 11 日晚间公告称，公司董事会审议通过议案， 同意终止分拆所属控股子公司杭州海康机器人股份有限公司至深交所创业板上市并撤回相关上市申请文件 。 公司承诺自公告披露之日起一个月内，不再筹划重大资产重组事项 (含分拆上市)。 IT之家注意到， 海康威视筹划海康机器人分拆上市已久 。公告显示，2021 年 12 月， 海康威视董事会同意授权公司经营层启动分拆海康机器人至境内上市的前期筹备工作 。2022 年， 海康威视董事会、股东大会审议通过相关分拆上市议案 。2023 年 3 月， 海康机器人向深交所创业板递交申请材料并获受理 。 公开资料显示",
-     "source": "IT之家",
-     "zh": "海康威视：终止分拆控股子公司海康机器人上市"
-    },
-    {
-     "title": "井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入",
-     "link": "https://www.ithome.com/1/041/034.htm",
-     "pubDate": "Sat, 12 Dec 2026 12:20:26 GMT",
-     "summary": "IT之家 12 月 12 日消息，据新华社报道，12 月 12 日，蚂蚁集团董事长井贤栋在香港举行的 ATEC2026 科技精英赛总决赛上致辞表示， 蚂蚁集团将在 AI 时代加大在港战略投入 ，围绕 AI 科研、AI 应用等领域开展探索，参与香港人工智能产业生态建设。 井贤栋表示，香港拥有全球领先的金融体系、一流的科创氛围和具有全球视野的人才，又与大湾区深度联动。科研成果有机会在丰富的产业场景中接受检验，也有机会更好地迈向全球市场。“这是香港对全球科技创新的独特价值。” “香港一直是蚂蚁迈向全球市场的重要支点。”井贤栋说，近年来蚂蚁持续投入 AI 基础研究与应用探索，希望让 AI 走进真实世界",
-     "source": "IT之家",
-     "zh": "井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入"
     },
     {
      "title": "For sale: Custom space program, ready to launch",
@@ -1901,7 +1901,7 @@ window.INDUSTRY_DATA = {
      "title": "Majority of proposed data centres in Texas do not have customers",
      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
      "pubDate": "Sat, 12 Dec 2026 11:27:47 +0000",
-     "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 15 # Comments: 2",
+     "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 25 # Comments: 5",
      "source": "Hacker News",
      "zh": "Majority of proposed data centres in Texas do not have customers"
     },
@@ -1925,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Building a Peer to Peer \"Internet\"",
      "link": "https://github.com/plainprince/pwb",
      "pubDate": "Sat, 12 Dec 2026 10:35:10 +0000",
-     "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 29 # Comments: 16",
+     "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 35 # Comments: 18",
      "source": "Hacker News",
      "zh": "Show HN: Building a Peer to Peer \"Internet\""
     },
@@ -1949,23 +1949,15 @@ window.INDUSTRY_DATA = {
      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
      "pubDate": "Sat, 12 Dec 2026 10:20:18 +0000",
-     "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 21 # Comments: 10",
+     "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 23 # Comments: 10",
      "source": "Hacker News",
      "zh": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage"
-    },
-    {
-     "title": "One-shot fifteen minute game creation as an AI benchmark",
-     "link": "https://news.ycombinator.com/item?id=50864361",
-     "pubDate": "Sat, 12 Dec 2026 10:19:00 +0000",
-     "summary": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired b",
-     "source": "Hacker News",
-     "zh": "One-shot fifteen minute game creation as an AI benchmark"
     },
     {
      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
      "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
      "pubDate": "Sat, 12 Dec 2026 10:14:16 +0000",
-     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 32 # Comments: 21",
+     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 50 # Comments: 27",
      "source": "Hacker News",
      "zh": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent"
     },
@@ -2000,6 +1992,14 @@ window.INDUSTRY_DATA = {
      "summary": "字节接流量，腾讯挖存量。",
      "source": "钛媒体",
      "zh": "腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台"
+    },
+    {
+     "title": "2026年，打工人给AI烧了多少钱？",
+     "link": "https://www.tmtpost.com/8238085.html",
+     "pubDate": "Sat, 12 Dec 2026 17:55:09 +0800",
+     "summary": "AI付费正在从个人消费变成生产成本。",
+     "source": "钛媒体",
+     "zh": "2026年，打工人给AI烧了多少钱？"
     }
    ]
   },
@@ -2009,6 +2009,22 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "7 great gifts for any iPhone user",
+     "link": "https://www.engadget.com/2343844/best-gifts-for-iphone-users/",
+     "pubDate": "Sat, 12 Dec 2026 13:15:00 +0000",
+     "summary": "If you're shopping for an iPhone owner, you have plenty of gift options they'll love, at a range of prices.",
+     "source": "Engadget",
+     "zh": "7 great gifts for any iPhone user"
+    },
+    {
+     "title": "Want to find your Spotify Wrapped Audio Twin? So do many others, and they're petitioning for it",
+     "link": "https://www.engadget.com/2341930/spotify-wrapped-audio-twin-find-yours-petitions/",
+     "pubDate": "Sat, 12 Dec 2026 13:15:00 +0000",
+     "summary": "Spotify says it has no plans to let matched listeners connect.",
+     "source": "Engadget",
+     "zh": "Want to find your Spotify Wrapped Audio Twin? So do many others, and they're petitioning for it"
+    },
     {
      "title": "I tested YouTube’s mobile data usage, and one setting mattered more than any other",
      "link": "https://www.androidauthority.com/youtube-mobile-data-usage-3745189/",
@@ -2226,28 +2242,12 @@ window.INDUSTRY_DATA = {
      "zh": "Netflix will stream the next two FIFA World Cups in the US"
     },
     {
-     "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
-     "link": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
-     "pubDate": "Fri, 11 Dec 2026 18:25:15 +0000",
-     "summary": "A researcher claimed to have accessed millions of passport and visa applications in vulnerable immigration systems.",
-     "source": "Engadget",
-     "zh": "Travel documents for tech figures, royals and world leaders were reportedly exposed"
-    },
-    {
      "title": "The iPhone Duo may have fixed foldable cases, and I hope Android phones take note",
      "link": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
      "pubDate": "Fri, 11 Dec 2026 18:13:00 +0000",
      "summary": "A hidden setting on the iPhone Duo shifts the screen 1.4mm to the right, and that gives foldable cases the extra room they need to work right. more…",
      "source": "9to5Google",
      "zh": "The iPhone Duo may have fixed foldable cases, and I hope Android phones take note"
-    },
-    {
-     "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android",
-     "link": "https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/",
-     "pubDate": "Fri, 11 Dec 2026 18:05:43 +0000",
-     "summary": "YouTube Music for Android is rolling out a redesign of the Now Playing screen that adds a split view for Lyrics and other screens. more…",
-     "source": "9to5Google",
-     "zh": "YouTube Music Now Playing redesign adds split view for Lyrics on Android"
     }
    ]
   },
@@ -2257,6 +2257,62 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "受雨雪冰冻天气影响 长三角铁路部分线路列车临时停运",
+     "link": "https://finance.eastmoney.com/news/1350,202612123954245774.html",
+     "pubDate": "Sat, 12 Dec 2026 21:17:34 +0800",
+     "summary": "记者从中国铁路上海局集团有限公司（以下简称上铁集团）获悉，根据中央气象台预报，未来10天，中东部有大范围雨雪冰冻。为确保 铁路运输 和旅客出行安全，上铁集团密切关注本轮低温雨雪冰冻天气影响范围，及时启动应急响应，采取超前预警、主动避险等措施，动态调整列车开行方案，计划对12月13日郑徐 高铁 、合蚌 高铁 、合福 高铁 、郑阜高铁、京港高铁、徐盐高铁、连镇高铁、徐连高铁、京九铁路等线路部分区段部分时段途经列车，采取临时停运措施。 下一步，铁路部门将密切关注天气变化，根据雨雪冰冻影响程度，动态调整列车开行方案，保障旅客安全出行需要。具体列车开行信息，请关注车站公告或致电铁路12306客服热线查询",
+     "source": "东方财富股票",
+     "zh": "受雨雪冰冻天气影响 长三角铁路部分线路列车临时停运"
+    },
+    {
+     "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+     "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 13:17:00 GMT",
+     "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+     "source": "MarketWatch",
+     "zh": "19 stocks that were up at least 5% as the S&P 500 sank this week"
+    },
+    {
+     "title": "以旧换新政策着眼长期撬动消费",
+     "link": "https://finance.eastmoney.com/news/1352,202612123954246122.html",
+     "pubDate": "Sat, 12 Dec 2026 21:16:51 +0800",
+     "summary": "2027年，以旧换新政策有新变化。 当一些直播间还在贩卖“国补退场”焦虑时，中央经济工作会议以一句“优化消费品以旧换新政策”一锤定音。 外界普遍认为，这意味着2027年“国补”将延续。不过，“优化”二字背后藏着重要变化。 政策调整首先落在供给端。 过去几年，以旧换新是促消费的有力抓手。截至2026年11月底，2026年消费品以旧换新累计带动相关商品销售 超2.2万亿元 ，惠及 超2.85亿人次 。 实打实的补贴，让大量家庭更新了老旧家电、 汽车 ，有力拉动消费。 不过政策也在进行动态调整。2026年一些变化为未来明晰方向。例如，家电补贴品类精简，资金向一级能效产品集中；数码补贴扩容，新增智能眼",
+     "source": "东方财富股票",
+     "zh": "以旧换新政策着眼长期撬动消费"
+    },
+    {
+     "title": "161家机构调研002472",
+     "link": "https://finance.eastmoney.com/news/11215,202612123954245639.html",
+     "pubDate": "Sat, 12 Dec 2026 21:14:14 +0800",
+     "summary": "【导读】161家机构调研 双环传动 最近一周（12月7日—11日），132家上市公司披露获机构调研。 双环传动 获 161家机构调研 ，调研机构数位居榜首，明显领先；奥比中光、 天顺风能 、 秦川机床 、 周大生 等分别有81家、77家、52家、51家机构调研。 双环传动 的调研记录显示，包括161家境内外知名机构在内的 223名投资者 于12月8日参与公司线上调研， 双环 传动董秘和环动科技研发总监进行交流，参加调研的公募基金有华夏基金、中欧基金、汇添富基金等，私募基金有高毅、淡水泉等，外资机构有淡马锡、 摩根士丹利 等。 双环 传动是传动用齿轮及齿轮零件 行业龙头 企业，投资者交流主要关注",
+     "source": "东方财富股票",
+     "zh": "161家机构调研002472"
+    },
+    {
+     "title": "不止DeepSeek！多家头部大模型厂商正与华为昇腾展开合作",
+     "link": "https://finance.eastmoney.com/news/1355,202612123954246056.html",
+     "pubDate": "Sat, 12 Dec 2026 21:13:36 +0800",
+     "summary": "在中国 AI芯片 加速放量的背景下，国内算力厂商要构建自主创新的AI算力生态，其发力方向正从硬件性能延伸至软件生态及商业化效率。其中，如何突破CUDA构筑多年的软件生态壁垒，降低开发者的使用门槛，是当前国内算力厂商需要面对的重要课题。 12月12日，在2026昇腾开源软件大会期间，针对昇腾与CUDA生态之间的差距， 华为昇腾 发言人对包括《每日经济新闻》记者在内的媒体表示，尽管双方芯片架构、集群架构存在天然差异，底层实现方式也有所不同，但经过过去几年的发展，尤其是近一年来的开源生态建设，双方在 功能与使用效率上已基本相当 。他还强调：“我们不是说去替代谁，而是在构建全新的生态体系。” 随着软件",
+     "source": "东方财富股票",
+     "zh": "不止DeepSeek！多家头部大模型厂商正与华为昇腾展开合作"
+    },
+    {
+     "title": "塞尔维亚军工厂爆炸事故已致11人死亡",
+     "link": "https://finance.eastmoney.com/news/1351,202612123954245553.html",
+     "pubDate": "Sat, 12 Dec 2026 21:12:46 +0800",
+     "summary": "当地时间12日14时，塞尔维亚内务部紧急情况司司长丘希奇在塞国民议会有关委员会会议上表示，当天发生在贝尔格莱德郊区巴里奇的 军工 厂爆炸事故已造成11人死亡，另有 1642 人寻求医疗救助。 目前，事故救援及调查工作仍在进行。 当地时间12日凌晨3时30分左右，位于塞尔维亚首都贝尔格莱德西南郊区巴里奇地区的一家 军工 企业发生爆炸，周边居民震感明显，部分建筑物受损，门窗震碎。爆炸发生后，大量警方、消防及急救人员已赴现场。 据悉，这是过去二十年来巴里奇发生的第二次重大爆炸。2006年的一次爆炸将炸药厂的一处设施夷为平地，造成三名工人死亡，三人受伤。 （文章来源：央视新闻）",
+     "source": "东方财富股票",
+     "zh": "塞尔维亚军工厂爆炸事故已致11人死亡"
+    },
+    {
+     "title": "从扩内需促消费到AI变革下半场：经济学家谈2027年经济增长动力",
+     "link": "https://finance.eastmoney.com/news/11383,202612123954246213.html",
+     "pubDate": "Sat, 12 Dec 2026 21:11:22 +0800",
+     "summary": "红星资本局12月12日消息，12月11日至12日，“《财经》年会2027：预测与战略暨2026财富管理论坛”在北京举行。 会上，围绕2027年中国经济增长动力，第十四届全国政协委员、中国发展研究基金会理事长、国务院发展研究中心原副主任张军扩与 摩根士丹利 中国首席经济学家邢自强分别发表看法，从社会保障与消费、外需与内需转换、AI变革等角度提出判断。 张军扩：外需支撑或面临变数，扩内需必须靠改革 张军扩指出，2026年中国经济运行的一个突出特征，是 外需强劲弥补了内需疲弱 。前10个月，以美元计价的出口同比增长22.7%。但他提醒，支撑外需超常增长表现的全球AI投资热潮、部分产品涨价和出口结构升",
+     "source": "东方财富股票",
+     "zh": "从扩内需促消费到AI变革下半场：经济学家谈2027年经济增长动力"
+    },
     {
      "title": "Trump&apos;s approval rating on inflation just hit a new all-time low, CNBC survey shows",
      "link": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
@@ -2290,14 +2346,6 @@ window.INDUSTRY_DATA = {
      "zh": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go"
     },
     {
-     "title": "多项神经重症脑机接口科研成果在津发布",
-     "link": "https://finance.eastmoney.com/news/1350,202612123954244255.html",
-     "pubDate": "Sat, 12 Dec 2026 20:58:47 +0800",
-     "summary": "记者12日从神经重症 脑机接口 大会上获悉，多项基于 脑机接口 技术的神经重症科研成果在天津发布，涵盖脑功能监测、智能诊断、神经调控和临床康复等领域，为意识障碍、重症脑损伤、卒中后功能障碍等神经重症患者提供新的技术手段。 天津大学医学部副主任刘秀云表示，神经重症对脑功能监测、 精准诊断 和康复治疗要求较高，医工交叉融合正推动 脑机接口 技术从基础研究、临床试验向规模化应用迈进。 据悉，天津大学脑机交互与人机共融海河实验室已自主研发30余款“神工”系列脑机交互产品。2025年，该实验室联合天津市环湖 医院 、首都医科大学宣武 医院 等机构，启动全球首个神经重症脑机接口多中心临床试验。 本次大会由",
-     "source": "东方财富股票",
-     "zh": "多项神经重症脑机接口科研成果在津发布"
-    },
-    {
      "title": "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit",
      "link": "https://seekingalpha.com/news/4681906-anthropic-join-nasdaq-100-coreweave-exit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 12 Dec 2026 07:55:28 -0500",
@@ -2312,38 +2360,6 @@ window.INDUSTRY_DATA = {
      "summary": "美联储主席沃什一句“我不会说我对股市本身特别关注”，迅速引发华尔街热议。 这番表态不禁让人想起2018年第四季度：当时，鲍威尔领导下的美联储坚持鹰派立场，即使股市大幅下跌、金融条件持续收紧，仍继续加息，最终在2019年初转向。 12月9日，在最新一次FOMC新闻发布会上，沃什表示，相比股市本身，他更关注金融市场整体状况，通过债券、外汇和大宗商品等多个市场衡量金融条件。这意味着，股市涨跌并非其判断货币政策的核心依据，也让市场开始质疑美联储是否还会在股市承压时及时出手。 2018年的经历让这种担忧更具现实意味。当年，美联储持续加息和缩表，市场调整逐渐演变为金融条件收紧，最终促使政策立场发生转变。 ",
      "source": "华尔街见闻",
      "zh": "“并不特别关注股市”！华尔街热议沃什这句话：2018会再现吗？"
-    },
-    {
-     "title": "002415终止分拆，撤回子公司IPO申请",
-     "link": "https://finance.eastmoney.com/news/11215,202612123954243887.html",
-     "pubDate": "Sat, 12 Dec 2026 20:48:00 +0800",
-     "summary": "海康威视 (002415)12月11日晚间公告，公司董事会审议通过议案，同意 终止分拆控股子公司杭州海康 机器人 股份有限公司 （简称“海康 机器人 ”）至深交所创业板上市，并撤回全部上市申请文件。 这项筹划近五年的资本运作，在受理三年多后，正式画上句号。议案尚需提交公司股东会审议。 2021年12月30日， 海康威视 董事会授权启动前期筹备，2022年6月及12月董事会先后审议通过分拆上市相关议案，2022年12月26日临时股东大会审议通过并授权董事会办理相关事宜，2023年3月7日海康 机器人 创业板IPO申请获深交所受理。 按照原招股计划，海康 机器人 拟募资约60亿元 ，其中，15.3",
-     "source": "东方财富股票",
-     "zh": "002415终止分拆，撤回子公司IPO申请"
-    },
-    {
-     "title": "华为计算产品线总裁张熙伟：将加速原生创新 支撑下一代10T级模型预训练",
-     "link": "https://finance.eastmoney.com/news/1350,202612123954243767.html",
-     "pubDate": "Sat, 12 Dec 2026 20:41:08 +0800",
-     "summary": "在2026昇腾开源软件大会上，华为副总裁、计算产品线总裁张熙伟表示，昇腾将加速原生创新，进一步提升软件生态易用性，围绕融合算子、并行加速、系统稳定性等方面持续构筑能力，支撑下一代10T级模型预训练。同时，昇腾全面拥抱Triton、PyTorch、vLLM、SGLang、verl等三方开源社区，原生共建支撑开发者自主创新，并面向未来Agentic AI、Physical AI、自动驾驶等前沿领域持续投入。昇腾将持续投入生态算力基础设施建设，提供数十万张开发板、数万卡的社区算力资源，打造开发者成长与能力进阶体系，支持开发者快速基于昇腾创新实践。 （文章来源：科创板日报）",
-     "source": "东方财富股票",
-     "zh": "华为计算产品线总裁张熙伟：将加速原生创新 支撑下一代10T级模型预训练"
-    },
-    {
-     "title": "塞尔维亚军工厂爆炸事故已致7人死亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612123954243242.html",
-     "pubDate": "Sat, 12 Dec 2026 20:36:40 +0800",
-     "summary": "塞尔维亚警方12日说，当天凌晨在塞尔维亚首都贝尔格莱德郊区发生的 军工 厂爆炸事故已造成7人死亡。 （文章来源：央视新闻）",
-     "source": "东方财富股票",
-     "zh": "塞尔维亚军工厂爆炸事故已致7人死亡"
-    },
-    {
-     "title": "奥联电子前控股股东两连转让股份，控股股东变为骏图天泽，实控人变更为陈扬",
-     "link": "https://finance.eastmoney.com/news/11215,202612123954243526.html",
-     "pubDate": "Sat, 12 Dec 2026 20:33:52 +0800",
-     "summary": "12月11日， 奥联电子 （300585）发布公告，公司控股股东广西瑞盈 资产管理 有限公司协议转让部分股份事宜已完成过户，控制权发生变更。公司控股股东由瑞盈资产变更为骏图天泽，实际控制人由钱明飞先生变更为陈扬先生。 根据转让协议约定，瑞盈资产拟将其持有的公司股份27,720,000股（占上市公司总股本的 16.20%）协议转让给骏图天泽， 股份性质为无限售流通股。瑞盈资产拟将其持有的公司股份8,555,556 股（占上市公司总股本的5%）协议转让给衢州信安广合，股份性质为无限售流通股。 本次过户日期为12月10日，衢州信安广合协议受让的856万股股份（占总股本的5.00%）已完成过户登记。此",
-     "source": "东方财富股票",
-     "zh": "奥联电子前控股股东两连转让股份，控股股东变为骏图天泽，实控人变更为陈扬"
     },
     {
      "title": "突然！一年16倍的大牛股 实控人被立案调查！",
@@ -2480,22 +2496,6 @@ window.INDUSTRY_DATA = {
      "summary": "借由上市公司陆续发布回购公告，公募四季度以来调仓操作浮现。从现有披露情况来看，公募四季度调仓呈现三条主线：CPO、 半导体 、 高端装备 。 在CPO上游材料环节 ，财通基金金梓才增持 电子 陶瓷个股 三环集团 、减持覆 铜 板材 料 南亚新材 ；中游配套厂商 永鼎股份 被中航基金韩浩减持；作为光模块基板载体，多位基金经理对 PCB 个股存在调仓分歧：永赢基金任桀增持 生益电子 、 鹏鼎控股 同时减持 沪电股份 ，华商基金胡中原增持 世运电路 。 半导体 产业链中 ，在量测检测设备赛道，银华基金方建增持 精测电子 、减持 中科飞测 ，同时减持 华海清科 、 拓荆科技 等前道工艺设备以及配套零部",
      "source": "东方财富资讯",
      "zh": "公募最新调仓路径呈现 聚焦三大主线：CPO、半导体、高端装备"
-    },
-    {
-     "title": "OpenAI首款硬件设备将“跳票” 或与苹果有关",
-     "link": "https://stock.eastmoney.com/news/1416,202612123954227889.html",
-     "pubDate": "Sat, 12 Dec 2026 17:55:36 +0800",
-     "summary": "当地时间12月11日，据《财富》报道， OpenAI将不会按计划在2026年发布首款消费级硬件设备，该设备的首次亮相时间被推迟到2027年，推迟原因不明 。 OpenAI首席执行官萨姆奥尔特曼（Sam Altman）表示，产品信息泄露“可能即将发生”。 此次变化正值OpenAI与 苹果 就硬件相关的商业秘密诉讼陷入僵局之际。当地时间11月30日， 苹果 在提交给美国加利福尼亚州北区联邦地区法院的最新文件中称，已经查实 至少481项 其认为被OpenAI通过挖角员工等方式窃取的商业秘密，并表示这一数字“只是冰山一角”。 苹果 方面称，随着进一步审查证据，预计还会发现更多涉嫌泄密的事项。 首次亮相",
-     "source": "东方财富资讯",
-     "zh": "OpenAI首款硬件设备将“跳票” 或与苹果有关"
-    },
-    {
-     "title": "How to tell whether AI is safe",
-     "link": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
-     "pubDate": "Sat, 12 Dec 2026 05:00:37 GMT",
-     "summary": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
-     "source": "Financial Times",
-     "zh": "How to tell whether AI is safe"
     }
    ]
   },

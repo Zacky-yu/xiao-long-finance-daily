@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 11:51:56",
+ "generated_at": "2026/12/12 12:11:53",
  "recent_days": 7,
  "industries": [
   {
@@ -1762,12 +1762,36 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "“制造业第一县”寻找第二增长曲线",
+     "link": "https://www.huxiu.com/article/4912945.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 12:00:25 +0800",
+     "summary": "本文来自微信公众号： 城市进化论 ，作者：刘颂辉 一把做了半个世纪的齿轮刀具，正在递向人形机器人的关节。 江阴塞特精密的施工现场，投资超10亿元的机器人关节减速器齿轮刀具项目正加紧建设。董事长沈云彪把高精度小模数齿轮刀具做到连续9年全国第一。现在，他押注的是人形机器人。 塞特精密所在的江阴，是全国第二个GDP迈过5000亿元的县级市，“中国制造业第一县”。但这座“县域王者”的土地开发强度已达44%，增量空间见底。 第二增长曲线从哪来？城市进化论日前走进江阴调研发现，当地正在用行动作答——向存量土地要空间，向产业链高处要位势。 1 冲刺年关 年底收官在即，集装箱卡车在长江南岸的江阴来往不息，“项",
+     "source": "虎嗅",
+     "zh": "“制造业第一县”寻找第二增长曲线"
+    },
+    {
+     "title": "从技术破圈儿到商业进化——八家AI芯片公司的成长逻辑",
+     "link": "https://www.huxiu.com/article/4912941.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 11:48:22 +0800",
+     "summary": "本文来自微信公众号： 开眼AI观 ，作者：袁坤，原文标题：《从技术破圈儿到商业进化——八家AI芯片公司的成长逻辑》 开眼AI观｜产业深潜03 持续关注AI产业，主要研究创业公司、技术路线和商业机会。 一、先看结论 规模经济的来源不只是业务扩张，更有资产复用。 场景驱动型公司需要平台化来突破成长上限，平台驱动型公司需要场景化来完成价值兑现。 生态的价值不在于广度，而在于转化效率和控制权。 技术路线要有前瞻性，商业路径要有连贯性。 二、八家公司，四种商业成长机制 在本专栏图鉴已分析过的10家公司中，除淬思科技和合见工软属于EDA工具类型外，本文将对其他8家AI芯片公司从技术到商业进行横向对比，旨在",
+     "source": "虎嗅",
+     "zh": "从技术破圈儿到商业进化——八家AI芯片公司的成长逻辑"
+    },
+    {
      "title": "TikTok Shop 英国本土店刚起量，VAT 注册和申报排期该由谁盯？",
      "link": "https://www.baijing.cn/question/639369",
      "pubDate": "Sat, 12 Dec 2026 03:46:16 +0000",
      "summary": "团队 5 个人，3 月刚把 TikTok Shop 英国本土店跑起来，现在日均 60 单左右，客单价 18 英镑上下，货从国内发到英国海外仓再本地履约。上周收到平台通知要求补充英国 VAT 号，否则影响店铺流量和结算。现在的问题是没人专门盯税务：运营 2 人排期满，财务是兼职按周来一次，注册 VAT 和后续季度申报的节奏完全排不进去。已经问过两家代理，报价差一倍，也试过自己看 HMRC 的注册流程，卡在需要本地地址和后续申报责任划分上。像我们这种 5 人小团队、月 GMV 三万多英镑的阶段，VAT 注册和申报是外包给代理还是内部兼着做更稳？",
      "source": "白鲸出海",
      "zh": "TikTok Shop 英国本土店刚起量，VAT 注册和申报排期该由谁盯？"
+    },
+    {
+     "title": "那些把思考外包给AI的人，大脑已经被改变",
+     "link": "https://www.huxiu.com/article/4912939.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 11:40:00 +0800",
+     "summary": "四年过去，AI不再仅仅是工具，它正在成为我们认知的假肢。 从世界顶尖大学的&ldquo;教育自残&rdquo;，到普通人面对生活琐事的&ldquo;决策瘫痪&rdquo;，一场关于人类心智的&ldquo;去技能化&rdquo;实验正在悄然进行。当思考变得多余，我们还能称自己为&ldquo;智人&rdquo;吗？ 本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust，原文标题：《ChatGPT发布四周年：那些把思考外包给AI的人，大脑已经被改变》，头图来自：AI生成 2022年底，ChatGPT问世。那一刻，仿佛打开了&ldquo;未来&rdquo;的大门。那时的我们，带着惊奇、恐慌与兴奋",
+     "source": "虎嗅",
+     "zh": "那些把思考外包给AI的人，大脑已经被改变"
     },
     {
      "title": "A股厂商接连拿下亿美元级光纤连接器大单",
@@ -1778,12 +1802,12 @@ window.INDUSTRY_DATA = {
      "zh": "A股厂商接连拿下亿美元级光纤连接器大单"
     },
     {
-     "title": "AI 正在改变世界，世界也在改变AI",
+     "title": "AI正在改变世界，世界也在改变AI",
      "link": "https://www.huxiu.com/article/4912938.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 11:30:00 +0800",
-     "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹，原文标题：《AI 正在改变世界，世界也在改变 AI》 把2026分散的AI变化连成一张图，每一次变化，都是同一张大网的一部分。 — 2026年接近尾声，有两组看起来不太一致的数据。 第一组来自模型聚合平台OpenRouter：从1月初到11月下旬，其平台上的付费Token使用量增长了约52倍；与此同时，每百万Token的混合价格下降了约84%，付费支出增长约8.4倍。 一个值得注意的现象：智能调用越来越便宜，人们对它的使用却增长得更快。 另一组数据来自一项针对研究人员的实验。 在Anthropic与研究者合作开展的一项实验中，获得Clau",
+     "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹，头图来自：AI生成 把2026分散的AI变化连成一张图，每一次变化，都是同一张大网的一部分。 2026年接近尾声，有两组看起来不太一致的数据。 第一组来自模型聚合平台OpenRouter：从1月初到11月下旬，其平台上的付费Token使用量增长了约52倍；与此同时，每百万Token的混合价格下降了约84%，付费支出增长约8.4倍。 一个值得注意的现象：智能调用越来越便宜，人们对它的使用却增长得更快。 另一组数据来自一项针对研究人员的实验。 在Anthropic与研究者合作开展的一项实验中，获得Claude Code使用权限的研究人员，在六",
      "source": "虎嗅",
-     "zh": "AI 正在改变世界，世界也在改变AI"
+     "zh": "AI正在改变世界，世界也在改变AI"
     },
     {
      "title": "Linux 之父托瓦兹主张给路径组件设大小限制，以防止文件 / 目录名称过长",
@@ -1810,14 +1834,6 @@ window.INDUSTRY_DATA = {
      "zh": "国铁澄清：铁路畅行积分并非年底统一清零，而是实行滚动有效期"
     },
     {
-     "title": "ChatGPT发布四周年：那些把思考外包给AI的人，大脑已经被改变",
-     "link": "https://www.huxiu.com/article/4912939.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 11:18:27 +0800",
-     "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 四年过去，AI不再仅仅是工具，它正在成为我们认知的假肢。 从世界顶尖大学的“教育自残”，到普通人面对生活琐事的“决策瘫痪”，一场关于人类心智的“去技能化”实验正在悄然进行。当思考变得多余，我们还能称自己为“智人”吗？ 2022年底，ChatGPT问世。那一刻，仿佛打开了“未来”的大门。那时的我们，带着惊奇、恐慌与兴奋，以为自己拿到了一把通向未来的钥匙。 四年过去，AI不再是遥远的科幻名词，而成了日常生活的“操作系统”：写邮件？问它。写论文？交给它。写简历、写代码、写产品文案、做PPT、解人生困惑、预测风险、建议午餐……“先问AI一下”",
-     "source": "虎嗅",
-     "zh": "ChatGPT发布四周年：那些把思考外包给AI的人，大脑已经被改变"
-    },
-    {
      "title": "GPT-6.3 Astra，抱歉，这次我真的眩晕瘫坐了...",
      "link": "https://www.huxiu.com/article/4912937.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 11:15:24 +0800",
@@ -1826,28 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "GPT-6.3 Astra，抱歉，这次我真的眩晕瘫坐了..."
     },
     {
-     "title": "2026年，打工人给AI烧了多少钱？",
-     "link": "https://www.huxiu.com/article/4912936.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 11:15:23 +0800",
-     "summary": "本文来自微信公众号： 定焦One ，编辑：王汉星，作者：定焦One团队 AI付费正在从个人消费变成生产成本。 定焦One（dingjiaoone）原创 2026年即将结束，不少人的年度账单上，多了一项固定开支：AI。 今年6月，长期提供免费服务的豆包正式推出付费版本，最高月费达到500元。12月初，OpenAI公布了一组新数据，ChatGPT周活跃用户达到12亿，付费订阅用户超过1亿。CNNIC《生成式人工智能应用发展报告（2026）》显示，截至2026年上半年，中国生成式AI用户规模已超7亿，普及率突破50%，日均Token调用量突破500万亿，2年间暴增5000倍。 越来越多的人开始使用A",
-     "source": "虎嗅",
-     "zh": "2026年，打工人给AI烧了多少钱？"
-    },
-    {
      "title": "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场",
      "link": "https://www.tmtpost.com/8237660.html",
      "pubDate": "Sat, 12 Dec 2026 11:12:54 +0800",
      "summary": "量子计算的“iPhone时刻”还没到来。",
      "source": "钛媒体",
      "zh": "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场"
-    },
-    {
-     "title": "黄仁勋年薪只剩1美元，为什么就是不能归零？",
-     "link": "https://www.huxiu.com/article/4912935.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 11:10:58 +0800",
-     "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《黄仁勋年薪只剩 1 美元，为什么就是不能归零？》 前几天，黄仁勋领下了复任CEO之后，董事会的「小施惩戒」：作为回归的条件之一，黄仁勋的基本年薪被降至1美元，失去未归属股权，且下一轮不获新股权奖励。 当然了，对于一位身家早就突破千亿美元、每天醒来都在见证自家公司市值刷新人类商业史纪录的超级富豪来说，1美元当然无所谓啊，反正在英伟达食堂里这连咖啡都买不到，在加州还要被扣掉几美分的预扣税。 如果你熟悉硅谷和华尔街的商业传统，就会知道老黄早就不是孤例。 从早年的乔布斯、Google创始人拉里·佩奇和谢尔盖·布林，到后来的扎克伯格、",
-     "source": "虎嗅",
-     "zh": "黄仁勋年薪只剩1美元，为什么就是不能归零？"
     },
     {
      "title": "劳斯莱斯新纯电 SUV 路测图曝光，对开式车门设计",
@@ -1957,7 +1957,7 @@ window.INDUSTRY_DATA = {
      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
      "link": "https://blue-continuum.com/the-invention-of-immortality",
      "pubDate": "Sat, 12 Dec 2026 02:04:11 +0000",
-     "summary": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?id=50861843 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?id=50861843 Points: 9 # Comments: 0",
      "source": "Hacker News",
      "zh": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection"
     },
@@ -1973,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
      "link": "https://eraofai.org/",
      "pubDate": "Sat, 12 Dec 2026 01:34:36 +0000",
-     "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 13 # Comments: 2",
+     "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 18 # Comments: 4",
      "source": "Hacker News",
      "zh": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
     },
@@ -1989,7 +1989,7 @@ window.INDUSTRY_DATA = {
      "title": "How Diplomats See the World",
      "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
      "pubDate": "Sat, 12 Dec 2026 01:09:04 +0000",
-     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 32 # Comments: 7",
+     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 42 # Comments: 11",
      "source": "Hacker News",
      "zh": "How Diplomats See the World"
     },
@@ -2258,44 +2258,12 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
-     "title": "日媒称华盛顿号航母返回日本",
-     "link": "https://finance.eastmoney.com/news/1959,202612123954189667.html",
-     "pubDate": "Sat, 12 Dec 2026 11:40:59 +0800",
-     "summary": "据日本朝日电视台报道，当地时间12月12日上午9时，美国海军“乔治·华盛顿”号核动力航空母舰抵达位于日本神奈川县的美军横须贺基地。据了解，“乔治·华盛顿”号于今年5月下旬驶离横须贺基地，随后在中东地区执行任务，此次是该航母时隔约7个月返回横须贺基地。 （文章来源：CCTV国际时讯）",
-     "source": "东方财富股票",
-     "zh": "日媒称华盛顿号航母返回日本"
-    },
-    {
-     "title": "四川：统筹推动传统产业转型升级、新兴产业发展壮大和未来产业前瞻布局",
-     "link": "https://finance.eastmoney.com/news/1355,202612123954189557.html",
-     "pubDate": "Sat, 12 Dec 2026 11:36:00 +0800",
-     "summary": "据四川发布，12月11日，省委副书记、省长施小琳主持召开省政府第84次常务会议。会议强调，要扎实抓好各项任务落实，培育和激发内需潜力，推动消费扩容提质，谋划实施更多“有根产业、有效投资、有持续税源”项目；推动经济转型发展，以科技创新引领产业创新，统筹推动传统产业转型升级、新兴产业发展壮大和未来产业前瞻布局，深入实施“ 人工智能 +”一号创新工程；深化改革扩大开放，落实全国 统一大市场 建设部署，抓好数字政府建设等工作，建强开放通道枢纽，深入推进“三网”融合，加快外贸突围攻坚；促进区域城乡协调发展，做优成都极核功能，支持省域经济副中心和区域中心城市建设，深化 新型城镇化 试点，加快推进乡村全面振",
-     "source": "东方财富股票",
-     "zh": "四川：统筹推动传统产业转型升级、新兴产业发展壮大和未来产业前瞻布局"
-    },
-    {
-     "title": "吴晓求：长线资金考核不能过于市场化 建议把考核周期拉长",
-     "link": "https://finance.eastmoney.com/news/11383,202612123954189410.html",
-     "pubDate": "Sat, 12 Dec 2026 11:31:51 +0800",
-     "summary": "中国人民大学学术委员会副主任、国家金融研究院院长吴晓求今日在《财经》年会2027暨2026财富管理论坛上表示，要常态化建立市场的稳定机制，这就需要国家的类平准基金等考核不能过于市场化。吴晓求建议把考核周期拉长。其中，商业保险、社保基金、 养老金 等长期资金可以拉至3到5年考核，国家队资金可以拉至10年考核。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "吴晓求：长线资金考核不能过于市场化 建议把考核周期拉长"
-    },
-    {
      "title": "“23*5”交易第一周，美股有哪些特点？",
      "link": "https://wallstreetcn.com/articles/3787945",
      "pubDate": "Sat, 12 Dec 2026 11:29:20 +0800",
      "summary": "美股交易时间延长至“23×5”后的首周，市场并未出现交易量激增，但夜间交易的参与结构和市场格局已显现出一些新变化。 12月12日，据彭博报道，交易所推出夜间交易后，前四个交易时段日均成交额升至82亿美元，高于8月的74亿美元。科技股和AI相关ETF占据成交榜单前列，五家美国交易所首个交易日晚间便拿下约四分之一的成交额，但机构投资者整体仍以观望为主。 从交易标的看，夜间市场延续了日间交易的热门方向，英伟达、美光以及半导体杠杆ETF成为成交主力，低价股则在成交股数排名中占据较大比重。 少数热门证券贡献了夜间市场的大部分交易量，集中度明显高于日间市场。 从参与者看，散户和亚洲投资者对延长交易时段表现",
      "source": "华尔街见闻",
      "zh": "“23*5”交易第一周，美股有哪些特点？"
-    },
-    {
-     "title": "从“备选”走向“主桌” RISC-V竞逐AI增量市场",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954189321.html",
-     "pubDate": "Sat, 12 Dec 2026 11:28:59 +0800",
-     "summary": "从 物联网 到 人工智能 、通用服务器，RISC-V（第五代精简指令集）正在向更广阔的应用空间拓展。在近日于上海张江举行的2026 RISC-V产业发展大会上，除了传统嵌入式系统，端侧AI与具身智能、服务器与高性能计算成为今年大会的一大亮点。 近年来，全球RISC-V芯片出货量正持续高速增长，产业正处于从标准确立走向规模落地的关键窗口期。数据显示，2025年全球RISC-V芯片出货达70亿颗、中国占46%，而中国RISC-V芯片产值仅占全国IC设计业销售额的3.1%。 多位业内人士认为， AI应用 的多样化需求，正为具备开放、可定制等特点的RISC-V打开增量空间，推动其从成本替代迈向高价值创",
-     "source": "东方财富股票",
-     "zh": "从“备选”走向“主桌” RISC-V竞逐AI增量市场"
     },
     {
      "title": "完善稳市机制何以重要 | 经观社论",
@@ -2306,44 +2274,12 @@ window.INDUSTRY_DATA = {
      "zh": "完善稳市机制何以重要 | 经观社论"
     },
     {
-     "title": "营收不及预期后 OpenAI CEO用新模型“求原谅”",
-     "link": "https://hk.eastmoney.com/news/1535,202612123954189067.html",
-     "pubDate": "Sat, 12 Dec 2026 11:25:17 +0800",
-     "summary": "OpenAI发布新一代旗舰模型GPT-6.3 Astra，重点升级代码开发、音视频理解和长时间复杂任务处理能力，并将付费用户的模型使用额度提高至上一代的三倍。OpenAI CEO萨姆·奥尔特曼（Sam Altman）发文称：“请大家原谅上一代模型的表现，团队这次拿出了真正的实力。”致歉背后更直接的压力，来自不及预期的营收表现，与持续下滑的公司估值。据报道，OpenAI第四季度企业产品收入低于内部目标42%，广告收入也未达到预期。OpenAI仍在推进新一轮融资，但融资与估值目标已下调。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "营收不及预期后 OpenAI CEO用新模型“求原谅”"
-    },
-    {
-     "title": "蚂蚁集团董事长井贤栋：AI时代将加大在港战略投入",
-     "link": "https://finance.eastmoney.com/news/1416,202612123954189182.html",
-     "pubDate": "Sat, 12 Dec 2026 11:23:46 +0800",
-     "summary": "12月12日，在香港举行的 ATEC2026科技精英赛总决赛上，蚂蚁集团董事长井贤栋表示：香港是探索前沿科技、开展国际合作的重要平台，在科研成果走向产业应用和全球市场的过程中具有独特价值。蚂蚁集团将在AI时代加大在港战略投入，围绕AI科研、 AI应用 等领域开展探索，参与香港 人工智能 产业生态建设。 井贤栋表示，香港拥有全球领先的金融体系、一流的科创氛围和具有全球视野的人才，又与大湾区深度联动。科研成果有机会在丰富的产业场景中接受检验，也有机会更好地迈向全球市场。 （文章来源：界面新闻）",
-     "source": "东方财富股票",
-     "zh": "蚂蚁集团董事长井贤栋：AI时代将加大在港战略投入"
-    },
-    {
-     "title": "又一单先行赔付启动 晶华微涉嫌欺诈发行 国泰海通拟联手天健、德恒行动",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954189249.html",
-     "pubDate": "Sat, 12 Dec 2026 11:23:03 +0800",
-     "summary": "继 国海证券 拟为田野股份投资者先行赔付后，时隔一周，又一家券商公布先行赔付安排，这次是 国泰海通 。 12月11日晚间，科创板上市公司 晶华微 披露，公司因涉嫌欺诈发行、信息披露违法违规，面临1.1亿元罚款，股票可能被实施重大违法强制退市。 晶华微 于2022年7月登陆科创板，保荐机构、主承销商为原海通证券。 同日， 国泰海通 发布公告，拟出资设立 晶华微 事件相关先行赔付专项基金。一同表态的还有会计师事务所和律师事务所。 中介机构执业情况尚在核查，已经有了赔付安排。不过，值得关注的是， 国泰海通 在公告中还说明，参与设立专项基金不代表公司对晶华微涉嫌违法违规及可能面临的退市事宜负有责任。先",
-     "source": "东方财富资讯",
-     "zh": "又一单先行赔付启动 晶华微涉嫌欺诈发行 国泰海通拟联手天健、德恒行动"
-    },
-    {
      "title": "华熙生物的流量战争",
      "link": "http://www.eeo.com.cn/2026/1212/1122877.shtml",
      "pubDate": "Sat, 12 Dec 2026 11:17:36 +0800",
      "summary": "为了保持市场规模，品牌要投入更多的营销费用，而作为费用主阵地的各类电商平台，回报率大幅降低，品牌由此陷入了“不投入则没有市场，有市场则没有利润”的恶性循环。赵燕称，华熙生物并不是反对流量，更不是放弃规模，而是反对没有合理经营回报、不能形成长期资产的低效投入。",
      "source": "经济观察网",
      "zh": "华熙生物的流量战争"
-    },
-    {
-     "title": "国务院国资委：抓好新一轮国资国企改革方案实施",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954187590.html",
-     "pubDate": "Sat, 12 Dec 2026 11:03:05 +0800",
-     "summary": "12月11日，国务院国资委党委召开扩大会议，传达学习习近平总书记在中央经济工作会议上的重要讲话精神，学习贯彻中央政治局会议和党外人士座谈会精神，紧密结合国资央企实际研究贯彻落实举措，强调要深入学习贯彻习近平经济思想，深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，自觉把思想和行动统一到党中央对形势的科学判断上来，以钉钉子精神抓好中央经济工作会议部署的贯彻落实，坚持稳中求进工作总基调，持续做强做优做大国有企业和国有资本，在稳就业、稳企业、稳市场、稳预期上主动作为，为推动经济持续向新向优向好发展提供更有力支撑，以实际行动迎接党的二十一大胜利召开。国务院国资委党委书记、主任程福波主持会议并讲",
-     "source": "东方财富资讯",
-     "zh": "国务院国资委：抓好新一轮国资国企改革方案实施"
     },
     {
      "title": "欧盟供应链去风险升级，哪些产品最先受到影响",
@@ -2360,14 +2296,6 @@ window.INDUSTRY_DATA = {
      "summary": "过去，企业参加建设工程投标，可凭地方信用评价获得额外加分。依据上海市住房和城乡建设管理委员会（下称“上海市住建委”）2026年12月1日发布通知，自当日起，自当日起，在上海市建设市场信息服务平台（上海市公共资源交易平台建设工程招投标分平台）发布招标公告、资格预审公告的建设工程项目，暂停应用勘察、设计、监理、建筑业企业信用评价结果；招标文件或资格预审文件中设置的信用评价评审得分，统一按该项分值满分计取。",
      "source": "经济观察网",
      "zh": "地方国资招标生变"
-    },
-    {
-     "title": "华为徐直军：今年收入有望超万亿元 昇腾发货量突破百万",
-     "link": "https://stock.eastmoney.com/news/1416,202612123954175722.html",
-     "pubDate": "Sat, 12 Dec 2026 10:36:05 +0800",
-     "summary": "在“2026全球核心供应伙伴大会”上，华为轮值董事长徐直军表示， 今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币 ，整体好于预期。 面对风云变幻的世界局势和日新月异的技术发展，徐直军指出，从全球及中国来看，算力基础设施是未来十年确定性的最大机会，增长方向就是AI、算力。整个 电子 产业和 半导体 产业的增长机会均来自AI需求增长，科技变革和产业发展的速度远超历史上任何一次技术革命。要走向AGI、走向 物理AI ，算力过去是、未来也将继续是 人工智能 的关键，更是中国 人工智能 战略实现的关键。算力基础设施、网络联接和端侧应用将带来巨大市场机会，必须共同牢牢抓住。 在算力方面，徐直军透",
-     "source": "东方财富资讯",
-     "zh": "华为徐直军：今年收入有望超万亿元 昇腾发货量突破百万"
     },
     {
      "title": "170 套荒废别墅流拍，泰禾债务残局待解",
@@ -2392,14 +2320,6 @@ window.INDUSTRY_DATA = {
      "summary": "12月11日，据中国民用航空局消息，中国民航局在征求有关单位意见的基础上，形成了《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》，现向社会公开征求意见。 其中提到，充电宝只能在手提行李中携带或随身携带，严禁在托运行李中携带；禁止携带未标明额定能量的充电宝；禁止携带漏液、鼓包、破损、变形等存在安全缺陷的充电宝；旅客所持境内购买的列入3C 认证范围的充电宝须取得 CCC 强制性产品认证；不得在机上...",
      "source": "经济观察网",
      "zh": "拟禁止在飞机上使用充电宝，民航局公开征求意见"
-    },
-    {
-     "title": "华为轮值董事长徐直军：2026年昇腾发货量突破百万 未来5年昇腾有望取得10倍增长",
-     "link": "https://finance.eastmoney.com/news/1345,202612123954165168.html",
-     "pubDate": "Sat, 12 Dec 2026 10:24:25 +0800",
-     "summary": "华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，2026年昇腾发货量突破百万，发货大幅增长，超出年初预期，未来5年昇腾有望取得10倍增长。昇腾芯片将以几乎一年一代算力翻倍的速度持续演进，为中国乃至世界的AI算力构筑坚固根基。但未来几年制约我们发展的主要短板还是供应不足，有供应才有格局。 华为今年营收有望首次突破万亿元 12月12日，据来自华为官方“心声社区”的信息显示，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上表示，华为经受住了最严峻的考验，今年（2026年）公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。 ",
-     "source": "东方财富资讯",
-     "zh": "华为轮值董事长徐直军：2026年昇腾发货量突破百万 未来5年昇腾有望取得10倍增长"
     },
     {
      "title": "英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累",
@@ -2458,14 +2378,6 @@ window.INDUSTRY_DATA = {
      "zh": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点"
     },
     {
-     "title": "金融圈大事件！证券从业考试将迎重大调整！失效成绩可恢复、对机构处罚加重",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954158140.html",
-     "pubDate": "Sat, 12 Dec 2026 09:43:20 +0800",
-     "summary": "近日，中证协就《证券行业专业人员水平评价测试实施细则（2026年修订征求意见稿）》（下称《意见稿》）公开征求意见，本次是在此前规定基础上进行修订。征求意见截止日期为12月28日。 据悉，本次修订，一方面优化了成绩管理机制，新增失效测试成绩恢复制度。另一方面，新增细化了对机构违规处罚的规定。通过发送提醒函、约谈、限制十二个月或三十六个月测试报名或测试组织、采取相应自律措施，压实机构主体责任。此前旧规定的处罚主要是针对考生。 原规则在执行过程中逐步显现短板 为进一步完善证券行业专业人员水平评价测试制度，规范测试组织实施工作，压实各方主体责任，优化成绩管理机制，细化测试违规处理规则，中证协对《证券行",
-     "source": "东方财富资讯",
-     "zh": "金融圈大事件！证券从业考试将迎重大调整！失效成绩可恢复、对机构处罚加重"
-    },
-    {
      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 01:31:00 GMT",
@@ -2496,6 +2408,94 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine"
+    },
+    {
+     "title": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack",
+     "link": "https://seekingalpha.com/news/4681898-pan-american-energy-defines-nearly-12m-tonnes-of-lithium-resources-at-big-mack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:43:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack"
+    },
+    {
+     "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+     "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:33:00 GMT",
+     "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+     "source": "MarketWatch",
+     "zh": "19 stocks that were up at least 5% as the S&P 500 sank this week"
+    },
+    {
+     "title": "NeoTerrex closes $630.04K in first tranche of offering",
+     "link": "https://seekingalpha.com/news/4681896-neoterrex-closes-63004k-in-first-tranche-of-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:32:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NeoTerrex closes $630.04K in first tranche of offering"
+    },
+    {
+     "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+     "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+     "pubDate": "Fri, 11 Dec 2026 22:29:18 GMT",
+     "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+     "source": "CNBC",
+     "zh": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens"
+    },
+    {
+     "title": "BioMarin wins FDA nod to expand Pompe therapy in adolescents",
+     "link": "https://seekingalpha.com/news/4681897-biomarin-wins-fda-nod-to-expand-pompe-therapy-in-adolescents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:27:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BioMarin wins FDA nod to expand Pompe therapy in adolescents"
+    },
+    {
+     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+     "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:27:00 GMT",
+     "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+     "source": "MarketWatch",
+     "zh": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
+    },
+    {
+     "title": "J-Star receives Nasdaq minimum shares deficiency notice",
+     "link": "https://seekingalpha.com/news/4681894-j-star-receives-nasdaq-minimum-shares-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:18:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "J-Star receives Nasdaq minimum shares deficiency notice"
+    },
+    {
+     "title": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall",
+     "link": "https://seekingalpha.com/news/4681895-kairos-pharma-gets-nyse-non-compliance-notice-over-equity-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:16:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall"
+    },
+    {
+     "title": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+     "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+     "pubDate": "Fri, 11 Dec 2026 21:43:24 GMT",
+     "summary": "The agency first cleared Foundayo for weight management in April.",
+     "source": "CNBC",
+     "zh": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity"
+    },
+    {
+     "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+     "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+     "pubDate": "Fri, 11 Dec 2026 21:42:31 GMT",
+     "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+     "source": "CNBC",
+     "zh": "Principal outage: What to know as millions of customers can’t access 401(k)s"
+    },
+    {
+     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+     "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+     "pubDate": "Fri, 11 Dec 2026 21:41:41 GMT",
+     "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+     "source": "CNBC",
+     "zh": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
     }
    ]
   },

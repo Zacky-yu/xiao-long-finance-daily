@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/12 23:32:11",
+ "generated_at": "2026/12/12 23:52:03",
  "recent_days": 7,
  "industries": [
   {
@@ -1753,12 +1753,36 @@
    "total": 18,
    "items": [
     {
+     "title": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times)",
+     "link": "https://www.techmeme.com/261212/p14#a261212p14",
+     "pubDate": "Sat, 12 Dec 2026 10:45:01 -0500",
+     "summary": "Peter Campbell / Financial Times : Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken &nbsp; &mdash;&nbsp; Carrier says some of its data was affected during the attack on aviation payment processor",
+     "source": "Techmeme",
+     "zh": "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times)"
+    },
+    {
+     "title": "领克预告首款量产性能 SUV，配车顶激光雷达",
+     "link": "https://www.ithome.com/1/041/054.htm",
+     "pubDate": "Sat, 12 Dec 2026 15:23:23 GMT",
+     "summary": "IT之家 12 月 12 日消息，领克 900L 旗舰大七座 SUV 今晚发布，本次发布会还预告了一款新车 —— 首款量产性能 SUV。 预告视频显示了车身侧面设计，可以看到新车采用较为低趴的造型设计，车顶搭载激光雷达，预计支持高阶辅助驾驶功能。此外，该车前脸预计采用家族式设计语言。 目前，官方暂未公布新车的命名以及上市时间，IT之家也会持续关注并带来跟进报道。",
+     "source": "IT之家",
+     "zh": "领克预告首款量产性能 SUV，配车顶激光雷达"
+    },
+    {
      "title": "The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites \"remain safe and secure\" (Rachel Millard/Financial Times)",
      "link": "https://www.techmeme.com/261212/p13#a261212p13",
      "pubDate": "Sat, 12 Dec 2026 10:10:46 -0500",
      "summary": "Rachel Millard / Financial Times : The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites &ldquo;remain safe and secure&rdquo; &nbsp; &mdash;&nbsp; The organisation spearheading British nuclear fusion efforts is the latest victim of su",
      "source": "Techmeme",
      "zh": "The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites \"remain safe and secure\" (Rachel Millard/Financial Times)"
+    },
+    {
+     "title": "Where We Live, and Where We Don't",
+     "link": "https://wherewelive.bogachev.fr/",
+     "pubDate": "Sat, 12 Dec 2026 15:10:30 +0000",
+     "summary": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 12 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Where We Live, and Where We Don't"
     },
     {
      "title": "FIA 国际汽联主席为比亚迪仰望 U9X 颁发证书，503.17km/h 刷新全球量产纯电汽车单向极速纪录",
@@ -1809,12 +1833,12 @@
      "zh": "GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃"
     },
     {
-     "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
-     "link": "https://www.ithome.com/1/041/048.htm",
-     "pubDate": "Sat, 12 Dec 2026 14:40:06 GMT",
-     "summary": "IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。 该版本是微软针对上述操作系统提供功能更新的最后一个版本，此后将不再获得新功能，但仍会继续接收安全更新。 根据微软发布的 Microsoft 365 管理中心通知，部分设备上的 Microsoft 365 Apps 已经更新至高于 2608 的版本，可能因此出现性能和可靠性问题。为解决这一问题，微软将从 2026 年 12 月开始，将符合条件的设备回滚至包含最新安全",
-     "source": "IT之家",
-     "zh": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版"
+     "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+     "link": "https://github.com/dadanobel/ptolemy",
+     "pubDate": "Sat, 12 Dec 2026 14:46:13 +0000",
+     "summary": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 5 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon"
     },
     {
      "title": "大模型企业探路具身智能：公开布局前，数据需求已先找上门",
@@ -1852,7 +1876,7 @@
      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
      "link": "https://github.com/Azzurriii/egron",
      "pubDate": "Sat, 12 Dec 2026 14:06:24 +0000",
-     "summary": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 10 # Comments: 5",
+     "summary": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 15 # Comments: 5",
      "source": "Hacker News",
      "zh": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
     },
@@ -1900,7 +1924,7 @@
      "title": "Which UK city leaves you with the most money after rent?",
      "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
      "pubDate": "Sat, 12 Dec 2026 12:44:34 +0000",
-     "summary": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 Comments URL: https://news.ycombinator.com/item?id=50865159 Points: 24 # Comments: 25",
+     "summary": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 Comments URL: https://news.ycombinator.com/item?id=50865159 Points: 35 # Comments: 31",
      "source": "Hacker News",
      "zh": "Which UK city leaves you with the most money after rent?"
     },
@@ -1932,17 +1956,9 @@
      "title": "What the Old Internet Was and Why It Was Better",
      "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
      "pubDate": "Sat, 12 Dec 2026 11:29:24 +0000",
-     "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 60 # Comments: 50",
+     "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 83 # Comments: 76",
      "source": "Hacker News",
      "zh": "What the Old Internet Was and Why It Was Better"
-    },
-    {
-     "title": "Majority of proposed data centres in Texas do not have customers",
-     "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
-     "pubDate": "Sat, 12 Dec 2026 11:27:47 +0000",
-     "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 58 # Comments: 24",
-     "source": "Hacker News",
-     "zh": "Majority of proposed data centres in Texas do not have customers"
     },
     {
      "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
@@ -1961,22 +1977,6 @@
      "zh": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing"
     },
     {
-     "title": "Show HN: Building a Peer to Peer \"Internet\"",
-     "link": "https://github.com/plainprince/pwb",
-     "pubDate": "Sat, 12 Dec 2026 10:35:10 +0000",
-     "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 71 # Comments: 37",
-     "source": "Hacker News",
-     "zh": "Show HN: Building a Peer to Peer \"Internet\""
-    },
-    {
-     "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-     "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
-     "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-     "source": "WIRED",
-     "zh": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent"
-    },
-    {
      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
      "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
@@ -1985,12 +1985,12 @@
      "zh": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works"
     },
     {
-     "title": "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑",
-     "link": "https://www.tmtpost.com/8238148.html",
-     "pubDate": "Sat, 12 Dec 2026 18:07:22 +0800",
-     "summary": "谁是具身智能中的“藤真”？",
-     "source": "钛媒体",
-     "zh": "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑"
+     "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+     "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
+     "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+     "source": "WIRED",
+     "zh": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent"
     }
    ]
   },
@@ -2000,6 +2000,22 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Your iPhone has a built-in gyroscope - here's what it's for",
+     "link": "https://www.engadget.com/2337929/iphone-built-in-gyroscope-what-for/",
+     "pubDate": "Sat, 12 Dec 2026 15:45:00 +0000",
+     "summary": "The gyroscope lets your iPhone detect whether it's being held in portrait or landscape mode, but it does a lot more than just rotate YouTube videos.",
+     "source": "Engadget",
+     "zh": "Your iPhone has a built-in gyroscope - here's what it's for"
+    },
+    {
+     "title": "Try this If your YouTube subscriptions aren't showing up In your feed",
+     "link": "https://www.engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this/",
+     "pubDate": "Sat, 12 Dec 2026 15:30:00 +0000",
+     "summary": "Missing uploads from channels you follow on YouTube? Between the moved Subs tab and algorithmic feeds, here's how to find and fix your subscription list.",
+     "source": "Engadget",
+     "zh": "Try this If your YouTube subscriptions aren't showing up In your feed"
+    },
     {
      "title": "CarPlay now has two different Claude apps",
      "link": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/",
@@ -2041,28 +2057,12 @@
      "zh": "How to use your phone to digitize old film negatives"
     },
     {
-     "title": "ChatGPT Plus vs Pro: What do you get with these pricy subscription plans?",
-     "link": "https://www.engadget.com/2337907/chatgpt-plus-vs-pro-what-get-with-subscription-plans/",
-     "pubDate": "Sat, 12 Dec 2026 14:30:00 +0000",
-     "summary": "While ChatGPT Plus and Pro subscriptions offer access to OpenAI's latest AI models and premium features, higher-priced tiers greatly expand what's included.",
-     "source": "Engadget",
-     "zh": "ChatGPT Plus vs Pro: What do you get with these pricy subscription plans?"
-    },
-    {
      "title": "Apple @ Work: AI is coming to Apple device management the same way it came to everything else",
      "link": "https://9to5mac.com/2026/12/12/ai-is-coming-to-apple-device-management-the-same-way-it-came-to-everything-else/",
      "pubDate": "Sat, 12 Dec 2026 14:19:00 +0000",
      "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organ",
      "source": "9to5Mac",
      "zh": "Apple @ Work: AI is coming to Apple device management the same way it came to everything else"
-    },
-    {
-     "title": "4 new Googlebook features coming in the December 2026 software update",
-     "link": "https://www.engadget.com/2338954/googlebook-december-2026-software-update-features/",
-     "pubDate": "Sat, 12 Dec 2026 14:15:00 +0000",
-     "summary": "Google's new Googlebooks didn't get off to the best start, but the company is quickly addressing some big issues with a December 2026 update.",
-     "source": "Engadget",
-     "zh": "4 new Googlebook features coming in the December 2026 software update"
     },
     {
      "title": "Huawei MatePad Air Z hands-on",
@@ -2249,6 +2249,22 @@
    "total": 13,
    "items": [
     {
+     "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+     "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 15:33:00 GMT",
+     "summary": "Nicky Hilton Rothschild has apologized for complaining about her nanny’s order in ‘lobster salad gate.’ It still raises the question: how should you handle lunch with your boss?",
+     "source": "MarketWatch",
+     "zh": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?"
+    },
+    {
+     "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+     "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 15:30:00 GMT",
+     "summary": "“My wife loves it and calls it her happy place.”",
+     "source": "MarketWatch",
+     "zh": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it."
+    },
+    {
      "title": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg",
      "link": "https://seekingalpha.com/news/4681909-scaramucci-says-bitcoin-slide-can-hit-30k?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 12 Dec 2026 10:19:18 -0500",
@@ -2313,14 +2329,6 @@
      "zh": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff"
     },
     {
-     "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-     "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 14:16:00 GMT",
-     "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
-     "source": "MarketWatch",
-     "zh": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?"
-    },
-    {
      "title": "Buffett&apos;s death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
      "link": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
      "pubDate": "Sat, 12 Dec 2026 14:07:16 GMT",
@@ -2337,20 +2345,20 @@
      "zh": "Iran expands attacks to throttle Gulf oil exports"
     },
     {
-     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 14:00:00 GMT",
-     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-     "source": "MarketWatch",
-     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
-    },
-    {
      "title": "Vanda announces FDA rejection of skin disorder drug",
      "link": "https://seekingalpha.com/news/4681908-vanda-gets-fda-rejection-skin-disorder-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 12 Dec 2026 08:59:43 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Vanda announces FDA rejection of skin disorder drug"
+    },
+    {
+     "title": "一年多生30万个娃！辅助生殖进医保",
+     "link": "http://www.eeo.com.cn/2026/1212/1123699.shtml",
+     "pubDate": "Sat, 12 Dec 2026 21:52:12 +0800",
+     "summary": "据央视新闻报道，记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局全面将适宜的辅助生殖项目纳入医保报销范围，2026年1—11月全国医保辅助生殖共惠及334.34万人次，涉及152.03万名参保人员，辅助生殖直接医保基金支出38.16亿元，支持诞生新生儿达31.73万人。 国家医保局稳步提升住院分娩医疗费用保障水平，全国基本实现生育保险政策范围内住院分娩“无自付”，有力减轻参保群众生育分娩费用负担。",
+     "source": "经济观察网",
+     "zh": "一年多生30万个娃！辅助生殖进医保"
     },
     {
      "title": "财政部：要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲",
@@ -2425,6 +2433,14 @@
      "zh": "Hundreds injured as Serbian arms factory rocked by explosions"
     },
     {
+     "title": "就业优先政策关键词：提高“两个比重”",
+     "link": "http://www.eeo.com.cn/2026/1212/1123682.shtml",
+     "pubDate": "Sat, 12 Dec 2026 19:57:00 +0800",
+     "summary": "今年中央经济工作会议在就业与收入方面的表述密度明显高于往年，就业不再是民生段落里的附属内容，首次被单列为一条独立政策，与财政、货币等宏观政策并列。这一变化说明，在经济增速目标外，增长能否转化为实实在在的岗位和工资，正成为衡量政策成效的重要标准。",
+     "source": "经济观察网",
+     "zh": "就业优先政策关键词：提高“两个比重”"
+    },
+    {
      "title": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马",
      "link": "https://wallstreetcn.com/articles/3787959",
      "pubDate": "Sat, 12 Dec 2026 19:38:07 +0800",
@@ -2471,22 +2487,6 @@
      "summary": "AI正在制造新的安全威胁，也为网络安全行业带来一轮投资热潮。 12月12日，据英国《金融时报》报道，AI工具的普及正在扩大钓鱼攻击规模，由AI驱动的自主攻击也愈发频繁。美国国家安全局本月还警告称，AI公司已取得突破性进展，对现有加密体系构成实质威胁。企业应对新型攻击、迁移至下一代加密标准的需求，正推动网络安全支出持续增长。 这一趋势已反映在股价表现上。 以网络安全软件为主营业务的Palo Alto Networks、CrowdStrike和Fortinet，今年股价均已翻倍，跻身标普500指数涨幅前十。追踪该板块的纳斯达克网络安全指数年内累计上涨50%，追平2020年创下的历史最高涨幅。 与之",
      "source": "华尔街见闻",
      "zh": "网络安全成年度最强主题！美股“网安三巨头”股价全部翻倍"
-    },
-    {
-     "title": "特朗普签署备忘录：联邦机构须一年内替换老旧系统，网络安全政策全面升级",
-     "link": "https://wallstreetcn.com/articles/3787960",
-     "pubDate": "Sat, 12 Dec 2026 18:24:13 +0800",
-     "summary": "美国总统特朗普签署第19号国家安全总统备忘录（NSPM-19），要求联邦民用机构在12个月内移除或替换过时系统，并全面运用人工智能强化网络防御，标志着特朗普政府在AI驱动的网络威胁背景下推出迄今最系统性的联邦网络安全政策框架。 备忘录于12月12日（当地时间11日）生效，核心措施包括要求各机构在30至180天内分阶段完成系统盘点、风险评估与漏洞修复，并将联邦拨款与州政府落实基本网络安全要求挂钩。 备忘录将AI统称为\"超级智能\"（SI），明确要求各机构\"凡可行处\"均须借助AI工具识别并修补网络漏洞 。 值得注意的是，备忘录并未直接安排替换老旧系统所需的资金，明文规定相关行动\"须视拨款可用情况而定",
-     "source": "华尔街见闻",
-     "zh": "特朗普签署备忘录：联邦机构须一年内替换老旧系统，网络安全政策全面升级"
-    },
-    {
-     "title": "公募最新调仓路径呈现 聚焦三大主线：CPO、半导体、高端装备",
-     "link": "https://stock.eastmoney.com/news/11134,202612123954228089.html",
-     "pubDate": "Sat, 12 Dec 2026 18:07:30 +0800",
-     "summary": "借由上市公司陆续发布回购公告，公募四季度以来调仓操作浮现。从现有披露情况来看，公募四季度调仓呈现三条主线：CPO、 半导体 、 高端装备 。 在CPO上游材料环节 ，财通基金金梓才增持 电子 陶瓷个股 三环集团 、减持覆 铜 板材 料 南亚新材 ；中游配套厂商 永鼎股份 被中航基金韩浩减持；作为光模块基板载体，多位基金经理对 PCB 个股存在调仓分歧：永赢基金任桀增持 生益电子 、 鹏鼎控股 同时减持 沪电股份 ，华商基金胡中原增持 世运电路 。 半导体 产业链中 ，在量测检测设备赛道，银华基金方建增持 精测电子 、减持 中科飞测 ，同时减持 华海清科 、 拓荆科技 等前道工艺设备以及配套零部",
-     "source": "东方财富资讯",
-     "zh": "公募最新调仓路径呈现 聚焦三大主线：CPO、半导体、高端装备"
     }
    ]
   },

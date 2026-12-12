@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 19:51:52",
+ "generated_at": "2026/12/12 20:12:11",
  "recent_days": 7,
  "industries": [
   {
@@ -258,6 +258,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "Is the US Running Out of People to Build Datacenters?",
+     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
+     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
+     "source": "SemiAnalysis",
+     "zh": "Is the US Running Out of People to Build Datacenters?"
+    },
+    {
      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
      "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
      "pubDate": "Sat, 12 Dec 2026 06:20:59 GMT",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
-    },
-    {
-     "title": "Closing The Silicon Photonics Verification Gap",
-     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
-     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Closing The Silicon Photonics Verification Gap"
     }
    ]
   },
@@ -1402,14 +1402,6 @@ window.INDUSTRY_DATA = {
      "zh": "Not guilty! Black holes may not kill their galaxies after all"
     },
     {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
-    },
-    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1440,14 +1432,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1522,20 +1506,36 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     },
     {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
+    },
+    {
+     "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+     "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "pubDate": "Sat, 05 Dec 2026 18:44:12 +0000",
+     "summary": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX launches intelligence-gathering satellites for the NRO"
     }
    ]
   },
@@ -1762,6 +1762,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+     "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+     "pubDate": "Sat, 12 Dec 2026 12:00:00 +0000",
+     "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+     "source": "WIRED",
+     "zh": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion"
+    },
+    {
+     "title": "梁杰财尸骨未寒，纽约地铁出现了“模仿犯”",
+     "link": "https://www.huxiu.com/article/4913016.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 19:45:01 +0800",
+     "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包 可以说，此刻模仿犯的出现，正是因为上一波犯人没得到应有的惩罚。如果持续下去，美国社会治安将会进一步恶化，而割裂也会越来越深。 梁杰财尸骨未寒，纽约地铁又出事了。 当地时间12月10日下午，三名未成年，14岁和15岁的男孩和15岁女孩，在纽约地铁上将一名23岁男子推倒在地，连续踢打。 据当地媒体报道，作案手法与半个月前那场夺走42岁华人厨师梁杰财生命的袭击“高度相似”。但未披露行凶者与受害者的国籍与身份。 （梁杰财事件资料图） “模仿犯罪”Copycat Crime出现了。 模仿犯罪的概念，由法国社会学家塔尔德提出，指犯罪的发生或形式受到",
+     "source": "虎嗅",
+     "zh": "梁杰财尸骨未寒，纽约地铁出现了“模仿犯”"
+    },
+    {
      "title": "2元面包工厂火成“景点”？一批烘焙工厂开始卖新鲜",
      "link": "https://www.huxiu.com/article/4913015.html?f=rss",
      "pubDate": "Sat, 12 Dec 2026 19:39:16 +0800",
@@ -1874,12 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "年末发旗舰手机，小米让人记住的却是眼镜和手表"
     },
     {
-     "title": "GPT-6.3 Astra实测：更快、更能做，但也有做不完的事",
-     "link": "https://www.huxiu.com/article/4913004.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 18:42:49 +0800",
-     "summary": "出品 | 虎嗅科技组 作者 | 梁卡尔 编辑 | 苗正卿 头图 | 视觉中国 &ldquo;重置已落地。&rdquo; 今天（ 12月11日 ）是OpenAI的11岁生日。GPT-6.3 Astra的用量是原来的3倍。两个值得庆祝的理由，&ldquo;赛博义父Tibo&rdquo;在社交媒体上大方宣布，这一消息。几小时后，他又宣布，额度完成重置。 &ldquo;好好享受吧&rdquo;，他说。作为OpenAI编程工具Codex的核心负责人，&ldquo;Tibo&rdquo;本名蒂博&middot;索蒂奥（ Thibault Sottiaux ）。北京时间12月12日凌晨3点11分（ 太平洋时",
-     "source": "虎嗅",
-     "zh": "GPT-6.3 Astra实测：更快、更能做，但也有做不完的事"
+     "title": "Show HN: Building a Peer to Peer \"Internet\"",
+     "link": "https://github.com/plainprince/pwb",
+     "pubDate": "Sat, 12 Dec 2026 10:35:10 +0000",
+     "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 6 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Show HN: Building a Peer to Peer \"Internet\""
     },
     {
      "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
@@ -1901,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
      "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
      "pubDate": "Sat, 12 Dec 2026 10:20:18 +0000",
-     "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 13 # Comments: 2",
+     "summary": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 13 # Comments: 5",
      "source": "Hacker News",
      "zh": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage"
     },
@@ -1984,22 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "Meir Orbach / CTech : Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock &nbsp; &mdash;&nbsp; Gen Labs had raised $34 million from investors including a16z crypto before being acquired.&nbsp; Its ",
      "source": "Techmeme",
      "zh": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)"
-    },
-    {
-     "title": "墨西哥海关现在查RFC这么严，没税号的包裹还能怎么发？",
-     "link": "https://www.baijing.cn/question/639383",
-     "pubDate": "Sat, 12 Dec 2026 07:01:53 +0000",
-     "summary": "上周一批发墨西哥城的手机配件，共340票，走的是专线小包，结果有60多票在清关环节被卡，货代反馈是收件人RFC税号与申报信息不匹配，要求补税号或退运。我们做3C配件独立站，墨西哥站刚起量两个月，日均40单左右，团队5个人，之前一直用货代的双清包税渠道，没太在意RFC。现在货代说墨西哥海关对RFC校验收紧了，没税号的包裹查验率明显上升。已经试过让客人在下单时补填RFC，但转化率掉了差不多15%，很多客人根本没有税号。卡在既要合规又不能把下单门槛抬太高这一步，想问下现在墨西哥发货RFC这块的合规底线到底怎么把握？",
-     "source": "白鲸出海",
-     "zh": "墨西哥海关现在查RFC这么严，没税号的包裹还能怎么发？"
-    },
-    {
-     "title": "Taiwan approves Qualcomm&apos;s ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News)",
-     "link": "https://www.techmeme.com/261212/p7#a261212p7",
-     "pubDate": "Sat, 12 Dec 2026 02:00:01 -0500",
-     "summary": "Bryan Chou / Taiwan News : Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices &nbsp; &mdash;&nbsp; Qualcomm to acquire all shares of Taiwan-based startup, whose eye-tracking technology is designed ",
-     "source": "Techmeme",
-     "zh": "Taiwan approves Qualcomm&apos;s ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News)"
     }
    ]
   },
@@ -2258,44 +2258,28 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana",
+     "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+     "pubDate": "Sat, 12 Dec 2026 12:00:01 GMT",
+     "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+     "source": "CNBC",
+     "zh": "Why the largest used car auction in the U.S. isn&apos;t worried about Carvana"
+    },
+    {
+     "title": "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres",
+     "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+     "pubDate": "Sat, 12 Dec 2026 12:00:01 GMT",
+     "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+     "source": "CNBC",
+     "zh": "&apos;Dunesday&apos; tickets for $300? Movie resale listings surge ahead of &apos;Avengers&apos; and &apos;Dune&apos; premieres"
+    },
+    {
      "title": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马",
      "link": "https://wallstreetcn.com/articles/3787959",
      "pubDate": "Sat, 12 Dec 2026 19:38:07 +0800",
      "summary": "当全球最受关注的AI公司CEO，面对重大决策时选择向一匹马征求意见，事情就变得有趣起来了。 如果你是一家全球顶级AI公司的CEO，手里掌握着当今最先进的大模型之一，身边聚集着世界上最聪明的一批工程师和科学家，那么遇到重大决策时，你会找谁商量？ Claude？公司的顶级研究员？董事会？还是华尔街的投资人？ Anthropic CEO Dario Amodei给出的答案，可能会让所有人意外：一匹马。 这匹马名叫Calypso，住在他位于意大利的度假住所。Amodei说，每当自己面临棘手的重大决定时，就会把问题讲给Calypso听，问问它怎么看，再观察它脸上的表情。 听起来有点像《动物庄园》里的情节",
      "source": "华尔街见闻",
      "zh": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马"
-    },
-    {
-     "title": "网络攻击致欧洲两家廉航超50万乘客信息泄露",
-     "link": "https://finance.eastmoney.com/news/1351,202612123954235839.html",
-     "pubDate": "Sat, 12 Dec 2026 19:35:35 +0800",
-     "summary": "欧洲两家廉价航空公司11日说，因一家第三方支付处理商遭网络攻击，这两家航司共计超过57.5万名乘客的个人信息泄露。另一家欧洲廉航同日也报告了网络攻击事件。 据路透社报道，欧洲最大廉价航空运营商爱尔兰瑞安航空表示，总部设在英国伦敦的支付处理商阿佩克斯公司遭网络攻击，导致该航司约50万名乘客个人数据泄露，包括姓名、联系方式和预订编号，但未涉及支付信息。 英国捷特二航空公司表示同样受到该网络攻击事件影响，涉及约7.5万名乘客的个人信息，包括20余人的支付信息。 匈牙利威兹航空公司说，该航司10日发现，多名乘客的账户遭未经授权访问，其 电子 邮箱地址泄露，但密码和 银行 卡信息未失窃。该航司未披露受影",
-     "source": "东方财富股票",
-     "zh": "网络攻击致欧洲两家廉航超50万乘客信息泄露"
-    },
-    {
-     "title": "地方先进制造业大会密集召开 各地绘就产业升级路线图",
-     "link": "https://finance.eastmoney.com/news/11219,202612123954235537.html",
-     "pubDate": "Sat, 12 Dec 2026 19:27:27 +0800",
-     "summary": "中经记者孙丽朝北京报道 今年9月16日至17日，全国先进制造业大会在北京召开，这是我国首次以先进制造业为主题召开的全国性会议。此后不到三个月，广东、天津、上海、安徽、河南、山西、山东七省份先后召开省级先进制造业大会。各地高规格集中传达全国会议精神，发布配套实施意见，明确产业集群、技术攻关、企业梯度培育任务。 将国家方向变成地方清单 在全国先进制造业大会召开之后不到一个月，10月9日，广东在全国率先召开省级先进制造业大会；随后天津、上海、安徽接续部署；进入12月，山东、河南、山西陆续召开会议，形成一波集中落地的高峰。一个共同特征是，这些会议普遍由省级主要领导出席，各市和省直有关部门负责人及企业代",
-     "source": "东方财富股票",
-     "zh": "地方先进制造业大会密集召开 各地绘就产业升级路线图"
-    },
-    {
-     "title": "五部门划定乳业升级路线图 目标到2030年培育2—3家千亿乳企",
-     "link": "https://finance.eastmoney.com/news/11219,202612123954235666.html",
-     "pubDate": "Sat, 12 Dec 2026 19:27:24 +0800",
-     "summary": "中经记者孙丽朝北京报道 一杯牛奶，一头连着广大农牧民的生计，一头牵着城乡居民的餐桌。作为事关全民营养健康、保障百姓福祉的基础民生产业，我国 乳业 发展迎来一份顶层设计的“升级路线图”。 近日，工业和信息化部、国家发展改革委等五部门联合发布的《乳制品产业提质升级指导意见》（以下简称《指导意见》）以推动高质量发展为主题，以供需高效适配为主线，以优化产业布局、强化创新驱动、推动绿色转型、深化品牌赋能、增进全链协同、筑牢安全底线为重点，聚焦建设现代化 乳业 体系作出了系统部署。 2030年核心竞争力进入世界先进行列 《指导意见》提出，到2030年， 乳业 全面提质升级，核心竞争力进入世界先进行列，产业",
-     "source": "东方财富股票",
-     "zh": "五部门划定乳业升级路线图 目标到2030年培育2—3家千亿乳企"
-    },
-    {
-     "title": "证监会开出1.1亿元巨额罚单",
-     "link": "https://finance.eastmoney.com/news/11134,202612123954235724.html",
-     "pubDate": "Sat, 12 Dec 2026 19:25:26 +0800",
-     "summary": "据中国证监会官网12月11日消息，近日，中国证监会对杭州晶 华微电子 股份有限公司（简称 晶华微 ）财务造假案件作出行政处罚事先告知。 经查， 晶华微 2022年相关披露文件虚增收入和利润，涉嫌欺诈发行、定期报告信息披露违法违规等。中国证监会拟对上市公司 罚款1.1亿元 ，对5名责任人员合计罚款4200万元并采取3-10年证券市场禁入措施。 晶华微 涉嫌触及 重大违法强制退市 情形，上交所将依法启动退市程序。 中国证监会已 冻结 晶华微 募集资金相关账户 。对可能涉及的犯罪线索，中国证监会将坚持应移尽移原则，严格按照《刑法》《最高人民检察院公安部关于公安机关管辖的刑事案件立案追诉标准的规定（二",
-     "source": "东方财富股票",
-     "zh": "证监会开出1.1亿元巨额罚单"
     },
     {
      "title": "今年AI领域的两大“核心变化”：Agent“真正跑通”与资本开支“爆表”",
@@ -2306,20 +2290,12 @@ window.INDUSTRY_DATA = {
      "zh": "今年AI领域的两大“核心变化”：Agent“真正跑通”与资本开支“爆表”"
     },
     {
-     "title": "伊朗革命卫队称一超级油轮在霍尔木兹海峡触雷起火",
-     "link": "https://finance.eastmoney.com/news/1351,202612123954235255.html",
-     "pubDate": "Sat, 12 Dec 2026 19:20:39 +0800",
-     "summary": "伊朗伊斯兰革命卫队海军12日发表声明说，11日晚，一艘载有超过200万桶原油的“违规”超级油轮在霍尔木兹海峡南部触雷，发生爆炸并起火。 声明说，该油轮机舱严重受损，目前被弃置于霍尔木兹海峡南部沿岸水域。 声明说，革命卫队海军持续监控霍尔木兹海峡通航情况，伊方有关部门将严肃处理任何违反已公布通航规定的行为。声明还指责美方要求油轮不公布触雷事件，以制造霍尔木兹海峡通航正常的假象。 （文章来源：新华社）",
-     "source": "东方财富股票",
-     "zh": "伊朗革命卫队称一超级油轮在霍尔木兹海峡触雷起火"
-    },
-    {
-     "title": "存储超级周期分化：DRAM涨势趋缓 NAND价格承压",
-     "link": "https://finance.eastmoney.com/news/11215,202612123954235146.html",
-     "pubDate": "Sat, 12 Dec 2026 19:17:32 +0800",
-     "summary": "中经记者陈佳岚深圳报道 在经历一年多的持续上涨后，全球存储市场正迎来新的变化。AI服务器需求持续增长，带动DRAM（动态随机存取存储器）产能向服务器及HBM（ 高带宽内存 ）倾斜；与此同时，手机、PC等 消费电子 市场需求疲软，渠道库存逐渐累积，NAND Flash（闪存）市场则开始面临价格松动压力。 12月8日，在TrendForce集邦咨询举办的MTS2027存储产业趋势研讨会上，TrendForce集邦咨询资深研究副总经理吴雅婷对《中国经营报》记者表示， 2027年存储市场仍将处于供需紧张状态，但不同产品的价格走势将出现分化 。一般型DRAM合约价格预计继续上涨，不过涨幅将逐步收窄；消费",
-     "source": "东方财富股票",
-     "zh": "存储超级周期分化：DRAM涨势趋缓 NAND价格承压"
+     "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+     "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+     "pubDate": "Sat, 12 Dec 2026 11:05:01 GMT",
+     "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+     "source": "CNBC",
+     "zh": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen"
     },
     {
      "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
@@ -2328,22 +2304,6 @@ window.INDUSTRY_DATA = {
      "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
      "source": "Financial Times",
      "zh": "US consumers stockpile goods and cancel flights in response to tech mayhem"
-    },
-    {
-     "title": "运价跳涨超七成 欧线集运本轮行情能走多远？",
-     "link": "https://futures.eastmoney.com/news/11233,202612123954233532.html",
-     "pubDate": "Sat, 12 Dec 2026 18:53:00 +0800",
-     "summary": "欧线集运运价出现反弹，以上海－鹿特丹航线为例，当前运价已较上月同期 上涨超过七成 。多名业内人士向财联社记者表示，短期运价仍有上行空间，涨势有望延续至12月底甚至2027年1月中旬。 “近期，欧线运价出现阶段性反弹，主要受年底集中出货、船公司运力调整以及欧洲 港口 拥堵等多重因素影响。”德迅大中华区海运 物流 负责人傅德瑞（Federico Falcone）告诉财联社记者，春节前集中出货结束后，需求可能出现季节性回落。由于本轮涨价趋于市场供需关系调整的结果，因此，能否持续至春节后，仍取决于实际货量、船公司运力部署以及欧洲 港口 运营效率。 现货运价方面，运去哪方面提供的数据显示，截至目前，欧线",
-     "source": "东方财富资讯",
-     "zh": "运价跳涨超七成 欧线集运本轮行情能走多远？"
-    },
-    {
-     "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
-     "link": "https://finance.eastmoney.com/news/1345,202612123954231673.html",
-     "pubDate": "Sat, 12 Dec 2026 18:28:01 +0800",
-     "summary": "商务部新闻发言人就约谈 通用汽车 等美国车企有关问题答记者问。 问：有消息人士表示，商务部近期约谈了 通用汽车 等美国车企，能否介绍有关情况？ 答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。 反观美国，近年来保护主义大行其道，对中国 汽车 加征高额关税、限制参加政府采购、出台歧视性补贴政策、限制网联车软硬件及整车在美国使用，现在又以所谓安全风险等为由，加快推动《2026年网联 汽车 安全法案》，拟限制中国网联 汽车 及相关软硬件在美",
-     "source": "东方财富资讯",
-     "zh": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问"
     },
     {
      "title": "网络安全成年度最强主题！美股“网安三巨头”股价全部翻倍",
@@ -2362,38 +2322,6 @@ window.INDUSTRY_DATA = {
      "zh": "特朗普签署备忘录：联邦机构须一年内替换老旧系统，网络安全政策全面升级"
     },
     {
-     "title": "公募最新调仓路径呈现 聚焦三大主线：CPO、半导体、高端装备",
-     "link": "https://stock.eastmoney.com/news/11134,202612123954228089.html",
-     "pubDate": "Sat, 12 Dec 2026 18:07:30 +0800",
-     "summary": "借由上市公司陆续发布回购公告，公募四季度以来调仓操作浮现。从现有披露情况来看，公募四季度调仓呈现三条主线：CPO、 半导体 、 高端装备 。 在CPO上游材料环节 ，财通基金金梓才增持 电子 陶瓷个股 三环集团 、减持覆 铜 板材 料 南亚新材 ；中游配套厂商 永鼎股份 被中航基金韩浩减持；作为光模块基板载体，多位基金经理对 PCB 个股存在调仓分歧：永赢基金任桀增持 生益电子 、 鹏鼎控股 同时减持 沪电股份 ，华商基金胡中原增持 世运电路 。 半导体 产业链中 ，在量测检测设备赛道，银华基金方建增持 精测电子 、减持 中科飞测 ，同时减持 华海清科 、 拓荆科技 等前道工艺设备以及配套零部",
-     "source": "东方财富资讯",
-     "zh": "公募最新调仓路径呈现 聚焦三大主线：CPO、半导体、高端装备"
-    },
-    {
-     "title": "OpenAI首款硬件设备将“跳票” 或与苹果有关",
-     "link": "https://stock.eastmoney.com/news/1416,202612123954227889.html",
-     "pubDate": "Sat, 12 Dec 2026 17:55:36 +0800",
-     "summary": "当地时间12月11日，据《财富》报道， OpenAI将不会按计划在2026年发布首款消费级硬件设备，该设备的首次亮相时间被推迟到2027年，推迟原因不明 。 OpenAI首席执行官萨姆奥尔特曼（Sam Altman）表示，产品信息泄露“可能即将发生”。 此次变化正值OpenAI与 苹果 就硬件相关的商业秘密诉讼陷入僵局之际。当地时间11月30日， 苹果 在提交给美国加利福尼亚州北区联邦地区法院的最新文件中称，已经查实 至少481项 其认为被OpenAI通过挖角员工等方式窃取的商业秘密，并表示这一数字“只是冰山一角”。 苹果 方面称，随着进一步审查证据，预计还会发现更多涉嫌泄密的事项。 首次亮相",
-     "source": "东方财富资讯",
-     "zh": "OpenAI首款硬件设备将“跳票” 或与苹果有关"
-    },
-    {
-     "title": "港股创业板即将退出历史舞台 改革释放哪些信号？",
-     "link": "https://hk.eastmoney.com/news/11223,202612123954224933.html",
-     "pubDate": "Sat, 12 Dec 2026 17:08:13 +0800",
-     "summary": "港股GEM改革迎来关键一步。 12月11日， 香港交易所 全资附属公司香港联合交易所有限公司（下称“联交所”）刊发咨询文件， 建议将GEM（创业板）并入主板 ，并新设有限度交易机制（RTM），同时就是否设立场外交易市场征询市场意见。本次咨询期将于2027年2月12日结束。 从咨询文件来看，此次改革并非简单取消一个上市板块，而是同时触及上市机制、持续监管、股份识别及停牌证券交易安排：一方面，通过新增《主板上市规则》第十八D章，保留中小企业专属上市渠道；另一方面，在维持市场质量和投资者保障的前提下，为部分停牌证券提供受约束的交易安排。 GEM并入主板后，现有上市公司如何衔接？中小企业上市门槛是否改",
-     "source": "东方财富资讯",
-     "zh": "港股创业板即将退出历史舞台 改革释放哪些信号？"
-    },
-    {
-     "title": "投资294万元炒股 全被骗子买成了车厘子？新型骗局曝光 4人被判刑",
-     "link": "https://finance.eastmoney.com/news/11790,202612123954222151.html",
-     "pubDate": "Sat, 12 Dec 2026 16:38:00 +0800",
-     "summary": "江苏的刘先生掏出 294万元 ，本想进场炒股。结果这笔钱一分都没进股市，全部被骗子拿去买了车厘子，用来洗白赃款。《骗局拆解室》本期拆解一个极度隐蔽、全新套路的炒股骗局。 骗局第一招：先让被骗人相信 很多骗局不会一上来就拿钱，反而先给被骗人“送钱”。 刘先生刷到一条炒股软件广告，广告里宣传该软件有海量资讯，还有内幕消息！并且能一对一指导，稳赚不赔。 下载软件后，刘先生在正规平台上买了几只骗子推荐的股票，结果全涨。这样的命中率让刘先生开始深信：这是遇到了真正有资源、有内幕的“专业”人士。 但真相是：根本没有内幕消息，这是一套概率骗局。 股市每天涨跌轮换，骗子海量群发不同的股票代码，总有一部分人刚好",
-     "source": "东方财富资讯",
-     "zh": "投资294万元炒股 全被骗子买成了车厘子？新型骗局曝光 4人被判刑"
-    },
-    {
      "title": "存储价格明年上半年见顶，NAND先于DRAM走弱？摩根大通：存储利润率有望穿越周期",
      "link": "https://wallstreetcn.com/articles/3787953",
      "pubDate": "Sat, 12 Dec 2026 15:43:32 +0800",
@@ -2408,14 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "利率居高不下与AI投资回报存疑，正成为美国经济2027年面临的两大潜在风险。 阿波罗全球管理公司首席经济学家Torsten Slok在最新发布的2027年展望报告中指出， 市场普遍预计明年美国经济增长约2%、通胀维持在3%左右，但这一基准情景面临两大考验：能源供应、财政赤字和债券供需变化可能使利率长期维持高位；与此同时，AI投资规模持续膨胀，但终端需求和实际回报尚未跟上。 在油市方面，霍尔木兹海峡通行量骤降，全球能源库存持续消耗，美国战略石油储备已降至1980年代以来最低水平。一旦出现新的供应冲击，油价和通胀可能面临更大上行压力。 AI领域的隐忧则在于投资与回报之间的落差。数据中心建设持续扩张",
      "source": "华尔街见闻",
      "zh": "利率与AI，2027年市场的双重考验"
-    },
-    {
-     "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-     "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-     "pubDate": "Sat, 12 Dec 2026 06:00:01 GMT",
-     "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
-     "source": "CNBC",
-     "zh": "Europe is betting on homegrown energy startups to power its AI ambitions"
     },
     {
      "title": "How to tell whether AI is safe",
@@ -2496,6 +2416,86 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine"
+    },
+    {
+     "title": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack",
+     "link": "https://seekingalpha.com/news/4681898-pan-american-energy-defines-nearly-12m-tonnes-of-lithium-resources-at-big-mack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:43:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack"
+    },
+    {
+     "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+     "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:33:00 GMT",
+     "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+     "source": "MarketWatch",
+     "zh": "19 stocks that were up at least 5% as the S&P 500 sank this week"
+    },
+    {
+     "title": "NeoTerrex closes $630.04K in first tranche of offering",
+     "link": "https://seekingalpha.com/news/4681896-neoterrex-closes-63004k-in-first-tranche-of-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:32:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NeoTerrex closes $630.04K in first tranche of offering"
+    },
+    {
+     "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+     "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+     "pubDate": "Fri, 11 Dec 2026 22:29:18 GMT",
+     "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+     "source": "CNBC",
+     "zh": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens"
+    },
+    {
+     "title": "BioMarin wins FDA nod to expand Pompe therapy in adolescents",
+     "link": "https://seekingalpha.com/news/4681897-biomarin-wins-fda-nod-to-expand-pompe-therapy-in-adolescents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:27:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BioMarin wins FDA nod to expand Pompe therapy in adolescents"
+    },
+    {
+     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+     "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:27:00 GMT",
+     "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+     "source": "MarketWatch",
+     "zh": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
+    },
+    {
+     "title": "J-Star receives Nasdaq minimum shares deficiency notice",
+     "link": "https://seekingalpha.com/news/4681894-j-star-receives-nasdaq-minimum-shares-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:18:44 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "J-Star receives Nasdaq minimum shares deficiency notice"
+    },
+    {
+     "title": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall",
+     "link": "https://seekingalpha.com/news/4681895-kairos-pharma-gets-nyse-non-compliance-notice-over-equity-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:16:40 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall"
+    },
+    {
+     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+     "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+     "pubDate": "Fri, 11 Dec 2026 21:41:41 GMT",
+     "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+     "source": "CNBC",
+     "zh": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
+    },
+    {
+     "title": "Cyber security stocks soar as AI fears mount",
+     "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+     "pubDate": "Fri, 11 Dec 2026 21:00:06 GMT",
+     "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+     "source": "Financial Times",
+     "zh": "Cyber security stocks soar as AI fears mount"
     }
    ]
   },
@@ -2505,6 +2505,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Winter solstice 2026: When does winter begin in the Northern Hemisphere?",
+     "link": "https://www.livescience.com/space/winter-solstice-2026-when-does-winter-begin-in-the-northern-hemisphere",
+     "pubDate": "Sat, 12 Dec 2026 12:00:00 +0000",
+     "summary": "The winter solstice on Dec. 21 brings the shortest day of 2026, and the southernmost sunrise and sunset of the year.",
+     "source": "Live Science",
+     "zh": "Winter solstice 2026: When does winter begin in the Northern Hemisphere?"
+    },
     {
      "title": "What happened to Nefertiti?",
      "link": "https://www.livescience.com/archaeology/ancient-egyptians/what-happened-to-nefertiti",
@@ -2608,14 +2616,6 @@ window.INDUSTRY_DATA = {
      "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of",
      "source": "ScienceDaily",
      "zh": "Earth may owe its existence to giant magnetic storms on dying stars"
-    },
-    {
-     "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
-     "link": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-     "pubDate": "Fri, 11 Dec 2026 10:00:00 +0000",
-     "summary": "Egyptologists talk about a 4,300-year-old death chapel with a 5-ton false door that visitors can see at the newly remodeled Penn Museum galleries.",
-     "source": "Live Science",
-     "zh": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians"
     },
     {
      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",

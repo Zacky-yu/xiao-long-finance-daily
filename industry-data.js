@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 06:32:11",
+ "generated_at": "2026/12/13 06:51:59",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "《巫师 4》TGA 2026 公布首支剧情预告片后愿望单突破百万，Lady Gaga 确认参演游戏",
+     "link": "https://www.ithome.com/1/041/055.htm",
+     "pubDate": "Sat, 12 Dec 2026 22:39:56 GMT",
+     "summary": "IT之家 12 月 13 日消息，据外媒 insider-gaming 报道，自 TGA2026 公布首支剧情预告片后，目前《巫师 4》（The Witcher 4）的愿望单数量已经突破 100 万份。 相应预告片不仅展示了全新的实机画面，还在结尾透露美国歌手 Lady Gaga 将参与游戏演出，其声音和形象都会出现在这款新作中。 关于 Lady Gaga 参与游戏制作的更多细节，预计官方将在 12 月 14 日发布的 Variety 专访中披露。此外 CD Projekt Red 还确认，此次 TGA 公布的《巫师 4》预告片全部采用游戏引擎实时渲染画面制作。 IT之家注意到，本次预告片展示",
+     "source": "IT之家",
+     "zh": "《巫师 4》TGA 2026 公布首支剧情预告片后愿望单突破百万，Lady Gaga 确认参演游戏"
+    },
+    {
      "title": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&apos;d spent a lot or all their free time differently (Derek Thompson)",
      "link": "https://www.techmeme.com/261212/p20#a261212p20",
      "pubDate": "Sat, 12 Dec 2026 17:11:06 -0500",
@@ -1770,12 +1778,60 @@ window.INDUSTRY_DATA = {
      "zh": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party"
     },
     {
+     "title": "I found re-used images in Alzheimer's papers",
+     "link": "https://science.caseyhandmer.com/alzheimers/",
+     "pubDate": "Sat, 12 Dec 2026 21:44:48 +0000",
+     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 91 # Comments: 33",
+     "source": "Hacker News",
+     "zh": "I found re-used images in Alzheimer's papers"
+    },
+    {
+     "title": "Ask HN: How unsafe are old devices?",
+     "link": "https://news.ycombinator.com/item?id=50869932",
+     "pubDate": "Sat, 12 Dec 2026 21:36:41 +0000",
+     "summary": "I read a news article that was quite sensationalist about \"the hackpocalypse\" urging us to throwaway our old routers and start hoarding toilet paper. But I made me wonder: my kids have hand me down android phones to play games on. I'm order to install things from the play store I had to log in to th",
+     "source": "Hacker News",
+     "zh": "Ask HN: How unsafe are old devices?"
+    },
+    {
+     "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+     "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+     "pubDate": "Sat, 12 Dec 2026 21:35:37 +0000",
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50869920 Points: 64 # Comments: 20",
+     "source": "Hacker News",
+     "zh": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
+    },
+    {
      "title": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)",
      "link": "https://www.techmeme.com/261212/p19#a261212p19",
      "pubDate": "Sat, 12 Dec 2026 16:26:04 -0500",
      "summary": "NBC News : Deep dive on the online gambling boom's effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ's AG unveiled rules to flag at-risk bettors &nbsp; &mdash;&nbsp; An NBC News investigation based on exclusively obtained data revealed a wave of debt and despair in New Jer",
      "source": "Techmeme",
      "zh": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)"
+    },
+    {
+     "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+     "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+     "pubDate": "Sat, 12 Dec 2026 21:13:04 +0000",
+     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 36 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Zinc: An OCaml Bytecode CPU on FPGA"
+    },
+    {
+     "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+     "link": "https://100toolkit.com/blog/uvb-76/",
+     "pubDate": "Sat, 12 Dec 2026 21:12:56 +0000",
+     "summary": "Article URL: https://100toolkit.com/blog/uvb-76/ Comments URL: https://news.ycombinator.com/item?id=50869673 Points: 35 # Comments: 9",
+     "source": "Hacker News",
+     "zh": "AI has cracked Russia's doomsday radio, the most famous numbers station"
+    },
+    {
+     "title": "Solid PODS – Open standard file system to solve Major Data Breaches",
+     "link": "https://solidcommunity.au/",
+     "pubDate": "Sat, 12 Dec 2026 20:27:23 +0000",
+     "summary": "Article URL: https://solidcommunity.au/ Comments URL: https://news.ycombinator.com/item?id=50869237 Points: 8 # Comments: 4",
+     "source": "Hacker News",
+     "zh": "Solid PODS – Open standard file system to solve Major Data Breaches"
     },
     {
      "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&apos;s Lovot, Sharp&apos;s Poketomo, and more (Bloomberg)",
@@ -1922,14 +1978,6 @@ window.INDUSTRY_DATA = {
      "zh": "马斯克 The Boring 无聊公司打通拉斯维加斯最新隧道，UNLV 首个校园车站将加入"
     },
     {
-     "title": "GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃",
-     "link": "https://www.ithome.com/1/041/049.htm",
-     "pubDate": "Sat, 12 Dec 2026 14:49:04 GMT",
-     "summary": "IT之家 12 月 12 日消息，GitHub 首席信息安全官（CISO）亚历克西斯 · 威尔士（Alexis Wales）于当地时间 12 月 10 日发布调查更新称，攻击者在 2026 年 5 月发生的一起安全事件中，窃取了约 4300 个 GitHub 内部代码仓库，而非此前公布的约 3800 个。 GitHub 调查还发现，攻击者曾在 11 个内部仓库中运行未经授权的 GitHub Actions 工作流，以获取这些工作流能够访问的机密信息。 GitHub 进一步取证调查后确认，攻击者于 2026 年 5 月 18 日通过一名员工的笔记本电脑获取 GitHub CLI OAuth 访问",
-     "source": "IT之家",
-     "zh": "GitHub 公布 5 月安全事件调查结果：黑客通过恶意 VS Code 扩展窃取凭证，约 4300 个内部代码仓库遭窃"
-    },
-    {
      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
      "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
@@ -1944,54 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
      "source": "Ars Technica",
      "zh": "For sale: Custom space program, ready to launch"
-    },
-    {
-     "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
-     "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-     "pubDate": "Sat, 12 Dec 2026 12:00:00 +0000",
-     "summary": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
-     "source": "WIRED",
-     "zh": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion"
-    },
-    {
-     "title": "The Arctic Gets a Failing Report Card for 2026",
-     "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
-     "pubDate": "Sat, 12 Dec 2026 11:30:00 +0000",
-     "summary": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
-     "source": "WIRED",
-     "zh": "The Arctic Gets a Failing Report Card for 2026"
-    },
-    {
-     "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
-     "link": "https://www.wired.com/story/gifts-for-book-lovers/",
-     "pubDate": "Sat, 12 Dec 2026 11:04:00 +0000",
-     "summary": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
-     "source": "WIRED",
-     "zh": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets"
-    },
-    {
-     "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-     "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-     "pubDate": "Sat, 12 Dec 2026 11:00:57 +0000",
-     "summary": "95,000 pages: A transcription odyssey.",
-     "source": "Ars Technica",
-     "zh": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing"
-    },
-    {
-     "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
-     "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
-     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
-     "summary": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
-     "source": "WIRED",
-     "zh": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent"
-    },
-    {
-     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-     "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-     "pubDate": "Sat, 12 Dec 2026 10:30:00 +0000",
-     "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-     "source": "WIRED",
-     "zh": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "How to recognize and stop spam Calendar invites on your Apple devices",
+     "link": "https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/",
+     "pubDate": "Sat, 12 Dec 2026 22:30:00 +0000",
+     "summary": "Spam Calendar invites are on the rise, and they can put your accounts at risk. Learn how to spot the scams and keep your iPhone and Mac protected.",
+     "source": "Engadget",
+     "zh": "How to recognize and stop spam Calendar invites on your Apple devices"
+    },
     {
      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
      "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
@@ -2056,14 +2064,6 @@ window.INDUSTRY_DATA = {
      "summary": "With the memory market continuing to price out users, some are considering going with older hardware like DDR4 RAM, but are the savings worth it?",
      "source": "Engadget",
      "zh": "The pros and cons of using DDR4 RAM over DDR5 for your next PC"
-    },
-    {
-     "title": "Are your smart home devices increasing your electric bill?",
-     "link": "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
-     "pubDate": "Sat, 12 Dec 2026 21:00:00 +0000",
-     "summary": "Smart home gadgets add convenience, but they may also add to your power bill. Find out why and what you can do to keep your energy costs in check.",
-     "source": "Engadget",
-     "zh": "Are your smart home devices increasing your electric bill?"
     },
     {
      "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
@@ -2250,12 +2250,68 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 22:45:00 GMT",
+     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+     "source": "MarketWatch",
+     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
+    },
+    {
+     "title": "特朗普：必须尽快修改有关未成年人犯罪的法律规定",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954268529.html",
+     "pubDate": "Sun, 13 Dec 2026 06:43:47 +0800",
+     "summary": "当地时间12月12日，美国总统特朗普在社交媒体“真实社交”上发文，就中国公民梁杰财遇袭身亡案再次表态。 特朗普称，涉案未成年嫌疑人可能面临的一年半拘禁期限过轻，必须尽快修改有关未成年人犯罪的法律规定。特朗普还称，这名嫌疑人未来仍可能对社会构成威胁，呼吁立即解决这一问题，而非等到类似事件再次发生。 此外，特朗普表示，梁杰财的家属已抵达美国，并将于18日参加葬礼。 （文章来源：央视新闻客户端）",
+     "source": "东方财富股票",
+     "zh": "特朗普：必须尽快修改有关未成年人犯罪的法律规定"
+    },
+    {
+     "title": "塞尔维亚加紧开展军工厂爆炸事故伤员救治和善后工作",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954267096.html",
+     "pubDate": "Sun, 13 Dec 2026 06:32:35 +0800",
+     "summary": "塞尔维亚看守政府总理马楚特12日说，当天凌晨在塞首都贝尔格莱德郊区发生的 军工 厂爆炸事故已造成11人死亡、1772人就医。塞政府决定将12月13日至15日定为全国哀悼日。 马楚特当天在政府紧急会议后举行的新闻发布会上说，爆炸事故造成严重财产损失，大量房屋受损或被毁。妥善安置受灾居民是政府下一阶段的工作重点之一，塞国家应急指挥部将制定具体方案，为受灾居民提供食品、衣物和住所。 （文章来源：新华社）",
+     "source": "东方财富股票",
+     "zh": "塞尔维亚加紧开展军工厂爆炸事故伤员救治和善后工作"
+    },
+    {
+     "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+     "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 22:30:00 GMT",
+     "summary": "“I finally decided on two separate brokerage accounts.”",
+     "source": "MarketWatch",
+     "zh": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?"
+    },
+    {
+     "title": "“订单排到明年3月”！百亿级市场，“机”会来了→",
+     "link": "https://finance.eastmoney.com/news/1348,202612133954265592.html",
+     "pubDate": "Sun, 13 Dec 2026 06:17:37 +0800",
+     "summary": "数据显示，2026年，我国家用康复辅具市场规模预计达 568亿元 ，康复 机器人 市场规模预计 超18亿元 。 养老科技产品受到越来越多老人欢迎，相关企业的订单也显著增长。上海一家企业生产的一款智能防抖手环， 订单已经排到了明年三月份 。 近期，国家发展改革委、民政部、国家卫生健康委、 教育 部四部门联合印发《“一老一小”服务体系建设实施方案》，明确提出鼓励发展适合养老场景的服务 机器人 、 智能穿戴 设备等新产品，支持在社区等场景设置体验区。政策东风之下，养老科技产品正加速走进老年人生活。 在上海市闵行区一个为老服务中心，不少养老科技产品已经开始为老人服务。助浴室里，工作人员展示了一款洗澡 ",
+     "source": "东方财富股票",
+     "zh": "“订单排到明年3月”！百亿级市场，“机”会来了→"
+    },
+    {
      "title": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ",
      "link": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 12 Dec 2026 17:13:29 -0500",
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ"
+    },
+    {
+     "title": "也门胡塞武装称对沙特实施五次军事行动",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954262795.html",
+     "pubDate": "Sun, 13 Dec 2026 06:13:18 +0800",
+     "summary": "当地时间12日，也门胡塞武装发表声明称，对沙特阿拉伯多处目标发动了打击。 同一天，沙特主导的多国联军发言人发表声明称，沙特防空系统当天拦截并摧毁了胡塞武装发射的导弹和 无人机 。 也门胡塞武装发表的声明称，胡塞武装实施了五次军事行动，分别打击了沙特能源设施、 港口 以及部队驻地等，所有军事行动均实现预定目标。沙特方面暂无回应。胡塞武装当天还表示，沙特此前对也门北部萨达省一座由胡塞武装安全情报机构管理的监狱发动空袭，已造成超过55人死亡。 12日，沙特主导的多国联军发言人发表声明称，沙特防空系统当天拦截并摧毁了两架由胡塞武装发射的 无人机 ，这两架 无人机 分别飞向沙特首都利雅得所在地区及沙特西",
+     "source": "东方财富股票",
+     "zh": "也门胡塞武装称对沙特实施五次军事行动"
+    },
+    {
+     "title": "全球优质农品来华为何首选上海？",
+     "link": "https://finance.eastmoney.com/news/1355,202612133954265881.html",
+     "pubDate": "Sun, 13 Dec 2026 06:05:02 +0800",
+     "summary": "2.2吨南非樱桃 ，从航班落地到发往各地商超，需要多久？近日，在上海浦东国际 机场 海关查验现场，全国首批南非樱桃的进口商这样描述通关效率：“ 锁住了果鲜，有效填补国内冬季鲜果供应空档 。”今年9月，南非樱桃获准输华，此番首次正式进入中国市场。 这样的“首发”故事，正在上海口岸密集上演。乌干达干辣椒、秘鲁香蕉、韩国甜柿、挪威棕色奶酪，南非西梅…… 全球优质 农产品 为何纷纷将上海作为叩开中国市场的“第一站”？ 通关提速 樱桃易腐、温控要求高、保鲜窗口期短。对这类生鲜产品来说，通关每快一分钟，鲜果品质就多一分保障。对海关而言，快是在守住安全底线的前提下，将流程衔接得更加紧凑。 浦东 机场 海关跨",
+     "source": "东方财富股票",
+     "zh": "全球优质农品来华为何首选上海？"
     },
     {
      "title": "Trump signs funding bill to avoid government shutdown",
@@ -2266,44 +2322,12 @@ window.INDUSTRY_DATA = {
      "zh": "Trump signs funding bill to avoid government shutdown"
     },
     {
-     "title": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954259886.html",
-     "pubDate": "Sun, 13 Dec 2026 05:58:47 +0800",
-     "summary": "也门海岸警卫队12日发表声明说，胡塞武装当天下午袭击其位于亚丁市塔瓦希区的总部及巡逻艇码头，造成人员伤亡和“严重财产损失”。 声明说，也门海岸警卫队此前拦截并扣押一艘涉嫌关联走私网络的船只。该走私网络涉嫌向胡塞武装走私燃料、武器、军事装备和导弹零部件。 一名也门政府消息人士12日表示，胡塞武装当天对也门海岸警卫队总部的袭击造成4名士兵死亡、7名士兵受伤，另有2人失踪。另据亚丁当地一名安全部门消息人士透露，胡塞武装对亚丁总统府和海岸警卫队总部发动弹道导弹袭击。 2014年，胡塞武装夺取也门首都萨那，也门政府被迫迁至南部城市亚丁。2015年，沙特主导的多国联军介入也门冲突，支持也门政府打击胡塞武装",
+     "title": "科技早新闻丨我国发现新物种粉花石莲；“马东铁”开通运营",
+     "link": "https://finance.eastmoney.com/news/1360,202612133954265641.html",
+     "pubDate": "Sun, 13 Dec 2026 06:00:00 +0800",
+     "summary": "早新闻来了 12日，由我国自主研发建造的全球首艘11.4万吨阿芙拉型甲醇双燃料油船“赋能北京”轮，从扬州中远海运重工有限公司码头启航前往韩国，开启首航之旅。（来源：中国新闻网） 中国科学院武汉植物园研究团队在四川省九龙县、康定市发现一种景天科石莲属新物种，根据其花色特征命名为粉花石莲。相关成果11日在线发表于《植物分类》。（来源：新华社） 图片来源：中国科学院武汉植物园 截至12日，南水北调东中线一期工程已通水十二年，累计向北方调水929亿立方米，为7省市近1.99亿人提供稳定可靠的水资源保障。（来源：央视新闻） 甘肃省博物馆12日发布消息称，该馆的“镇馆之宝” 铜 奔马，将于14日撤下“甘肃",
      "source": "东方财富股票",
-     "zh": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡"
-    },
-    {
-     "title": "以色列总理任命新任驻美大使",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954259656.html",
-     "pubDate": "Sun, 13 Dec 2026 05:52:08 +0800",
-     "summary": "当地时间12月12日，据美国方面消息，以色列总理埃森科特当天任命现任以色列驻德国大使罗恩·普罗索尔为新任驻美国大使。以色列官员表示，这项任命由埃森科特和新任外交部长拉皮德共同决定。 据悉，普罗索尔现年68岁，是一名资深职业外交官，曾担任以色列外交部总司长、以色列常驻联合国代表及驻英国大使。 （文章来源：央视新闻客户端）",
-     "source": "东方财富股票",
-     "zh": "以色列总理任命新任驻美大使"
-    },
-    {
-     "title": "“有奖发票+票根联动”密集落地 财政资金撬动持续消费循环",
-     "link": "https://finance.eastmoney.com/news/1352,202612123954252933.html",
-     "pubDate": "Sun, 13 Dec 2026 05:12:05 +0800",
-     "summary": "近期，广西、河南、江苏、海南、重庆、福建、四川等多地密集启动 “有奖发票+票根经济”联动促消费活动 。与以往一次性发钱拉动短期消费不同，这轮政策以数电发票作为开票依据，用红包和票根把激励导入下一次实体消费，让财政补贴变成持续的消费循环。 此前，财政部、商务部、税务总局联合发布的《关于开展有奖发票试点工作的通知》明确，试点城市从地市级及以上城市中产生，各省按名额推荐，直辖市单列，实施期为6个月；个人消费者凭票面金额不低于100元的发票参与抽奖，单张发票奖项金额原则上不超过800元。中央财政对试点城市分档安排奖补资金。 随着试点时间的结束，各地根据实际情况对政策进行了细化，持续带动消费。比如，四川",
-     "source": "东方财富股票",
-     "zh": "“有奖发票+票根联动”密集落地 财政资金撬动持续消费循环"
-    },
-    {
-     "title": "青海果洛玛沁来沪推介文旅好物 现场签约采购额618万元",
-     "link": "https://finance.eastmoney.com/news/1373,202612123954254991.html",
-     "pubDate": "Sun, 13 Dec 2026 04:52:00 +0800",
-     "summary": "12月12日，以“来自阿尼玛卿雪山的问候”为主题的“2026青海果洛玛沁文旅商暨农畜产品推介会（上海站）”在上海市环球港举行。推介会现场，两地企业达成 618万元采购协议 。 据悉，玛沁位于青海省东南部，是中华水塔重要水源涵养地、三江源核心保护区。上海市承担果洛全州6个县的东西部协作帮扶，虹口区直接对口支援玛沁县，持续在消费帮扶、产业培育、文旅共建等领域精准发力，打通玛沁好物进入上海商超、社区、电商平台的渠道。 玛沁县副县长峨旺庆热在致辞中表示，玛沁县正着力推进 农体文旅商融合发展 。其中，玛沁黑牦牛、白藏羊在海拔4000多米的无公害超净区，饮冰川雪水、食天然牧草，成为绿色有机、稀缺优质的全国",
-     "source": "东方财富股票",
-     "zh": "青海果洛玛沁来沪推介文旅好物 现场签约采购额618万元"
-    },
-    {
-     "title": "临港集团“基金+基地”加码生物医药 力争2030年产业投资达150亿元",
-     "link": "https://finance.eastmoney.com/news/1355,202612123954253777.html",
-     "pubDate": "Sun, 13 Dec 2026 04:47:11 +0800",
-     "summary": "近日，在上海漕河泾举行的“产融共生，同心共拓——生物医药与前沿产业创新发展对接会暨2026年临港蓝湾基金LP大会”上，临港蓝湾基金与赛炜科技、纽瑞特、佳量脑科学、商汤医疗、纳米维景、金珵科技、星翼芯能、沛塬 电子 、弓望传感、士泽生物、霖鼎光学共11家创新企业签约，项目涵盖生物医药、脑机智能等前沿赛道。 临港集团副总裁陈浩在会上透露，临港集团于2026年上半年正式布局建设的专业投资平台——临港投资公司，正着力构建“PE+VC+母基金+生态圈基金”全生命周期产业投资体系，推动“基金+直投”双轮驱动。力争到2030年，集团整体产业投资规模达到 150亿元 ，其中超过一半投向三大先导产业。 陈浩表示",
-     "source": "东方财富股票",
-     "zh": "临港集团“基金+基地”加码生物医药 力争2030年产业投资达150亿元"
+     "zh": "科技早新闻丨我国发现新物种粉花石莲；“马东铁”开通运营"
     },
     {
      "title": "Vance declares end of globalism as he hones populist pitch",
@@ -2328,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
      "source": "CNBC",
      "zh": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit"
-    },
-    {
-     "title": "国家统计局：防治统计造假 加强对扩大内需、就业、经济转型等方面的统计监测",
-     "link": "https://finance.eastmoney.com/news/1352,202612123954252879.html",
-     "pubDate": "Sun, 13 Dec 2026 04:18:39 +0800",
-     "summary": "12月11日，国家统计局党组召开扩大会议，传达学 习中央 经济工作会议精神。 会议强调，统计部门要紧紧围绕明年经济工作的总体要求、政策取向和重点任务，履职尽责、担当作为，更好发挥统计职能作用。 一是坚定不移防治统计造假，进一步提升统计督察效能，健全防治统计造假长效机制，持续提升统计数据质量。 二是认真开展第四次全国农业普查和各项常规统计调查，优化高质量发展 综合 绩效评价，强化对经济运行的监测分析，加强对扩大内需、就业、经济转型等方面的统计监测。 三是持续深化统计重点领域改革，健全现代化产业统计，完善有利于全国 统一大市场 建设的统计制度，强化科技创新统计，完善碳排放统计核算。 四是做优统计数",
-     "source": "东方财富股票",
-     "zh": "国家统计局：防治统计造假 加强对扩大内需、就业、经济转型等方面的统计监测"
     },
     {
      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
@@ -2400,22 +2416,6 @@ window.INDUSTRY_DATA = {
      "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
      "source": "CNBC",
      "zh": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb"
-    },
-    {
-     "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-     "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 17:57:00 GMT",
-     "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
-     "source": "MarketWatch",
-     "zh": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?"
-    },
-    {
-     "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-     "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-     "pubDate": "Sat, 12 Dec 2026 17:45:00 GMT",
-     "summary": "“My wife loves it and calls it her happy place.”",
-     "source": "MarketWatch",
-     "zh": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it."
     },
     {
      "title": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/12 14:11:49",
+ "generated_at": "2026/12/12 14:31:57",
  "recent_days": 7,
  "industries": [
   {
@@ -257,6 +257,54 @@
    "total": 9,
    "items": [
     {
+     "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
+     "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
+     "pubDate": "Sat, 12 Dec 2026 06:20:59 GMT",
+     "summary": "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence",
+     "source": "DIGITIMES",
+     "zh": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race"
+    },
+    {
+     "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
+     "link": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html",
+     "pubDate": "Sat, 12 Dec 2026 06:20:03 GMT",
+     "summary": "LG Innotek has begun mass production of flip-chip ball grid array (FC-BGA) substrates for PC processors and is reportedly supplying them to a major North American technology company as established substrate manufacturers focus on more profitable server products.",
+     "source": "DIGITIMES",
+     "zh": "LG Innotek reportedly ships PC CPU substrates to North American tech giant"
+    },
+    {
+     "title": "OpenAI enters China for hardware, not ChatGPT",
+     "link": "https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html",
+     "pubDate": "Sat, 12 Dec 2026 06:19:44 GMT",
+     "summary": "OpenAI has set up its first company in China, and it is not there to sell ChatGPT. Aolian (Shanghai) Supply Chain Management Co. is registered for supply chain management, procurement, and electronics hardware sales. The move gives OpenAI a legal base in China, where many of the suppliers building i",
+     "source": "DIGITIMES",
+     "zh": "OpenAI enters China for hardware, not ChatGPT"
+    },
+    {
+     "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
+     "link": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
+     "pubDate": "Sat, 12 Dec 2026 06:19:29 GMT",
+     "summary": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the st",
+     "source": "DIGITIMES",
+     "zh": "Samsung, TSMC, Tesla compete for engineers in Texas"
+    },
+    {
+     "title": "Open-cell monitor panels edge up while notebook panels slip in December",
+     "link": "https://www.digitimes.com/news/a20261211VL210/monitor-lcd-panel-2026-panel-tv.html",
+     "pubDate": "Sat, 12 Dec 2026 06:19:08 GMT",
+     "summary": "Global LCD panel prices are heading in three directions in December 2026. Monitor panel prices are edging up, TV panel prices have stalled, and notebook panel prices are still falling. Panel makers are cutting output and trying to pass on rising material costs, but weak demand limits how far they ca",
+     "source": "DIGITIMES",
+     "zh": "Open-cell monitor panels edge up while notebook panels slip in December"
+    },
+    {
+     "title": "Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute",
+     "link": "https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html",
+     "pubDate": "Sat, 12 Dec 2026 06:18:47 GMT",
+     "summary": "China's leading AI model developers are shifting from testing domestic accelerators to running production-scale workloads on them, a transition gathering pace as US lawmakers try to restrict a route Chinese companies still use to access American computing power: renting it remotely.",
+     "source": "DIGITIMES",
+     "zh": "Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute"
+    },
+    {
      "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
      "link": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
      "pubDate": "Fri, 11 Dec 2026 23:00:00 +0000",
@@ -289,28 +337,12 @@
      "zh": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip"
     },
     {
-     "title": "Column: How quantum computing accelerates and where it applies",
-     "link": "https://www.digitimes.com/news/a20261208PD215/columns-quantum-computing-data.html",
-     "pubDate": "Fri, 11 Dec 2026 17:33:00 GMT",
-     "summary": "General fault-tolerant quantum computers (GFTQCs) equipped with 100-200 logical qubits are expected to enter mass production in roughly two years, drawing intense spotlight to this emerging industry. Naturally, this excitement stems from the ability of quantum computers to execute quantum algorithms",
-     "source": "DIGITIMES",
-     "zh": "Column: How quantum computing accelerates and where it applies"
-    },
-    {
      "title": "ecsn predicts growth for early 2027 but slow in second half",
      "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
      "pubDate": "Fri, 11 Dec 2026 17:01:10 +0000",
      "summary": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
      "source": "Electronics Weekly",
      "zh": "ecsn predicts growth for early 2027 but slow in second half"
-    },
-    {
-     "title": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain",
-     "link": "https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html",
-     "pubDate": "Fri, 11 Dec 2026 17:01:00 GMT",
-     "summary": "Electronics companies are moving beyond medical equipment to help biotech firms develop manufacturing processes, a shift that stands out at the 2026 Healthcare+ Expo Taiwan. Over the past decade, Taiwan's electronics and biotech industries have moved from a supplier relationship toward technology co",
-     "source": "DIGITIMES",
-     "zh": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain"
     },
     {
      "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
@@ -361,14 +393,6 @@
      "zh": "Raytheon completes radar manufacturing facility expansion for LTAMDS"
     },
     {
-     "title": "Taiwan notebook industry, 3Q 2026",
-     "link": "https://www.digitimes.com/news/a20261211RS400/notebooks-shipments-demand-2026-taiwan.html?chid=2",
-     "pubDate": "Fri, 11 Dec 2026 10:31:00 GMT",
-     "summary": "This report tracks global notebook (NB) shipments and Taiwan-based NB ODM shipments for the third quarter of 2026 and the outlook for the fourth quarter, examining supply-side and demand-side factors, major NB vendor plans, global Chromebook shipments, CP",
-     "source": "DIGITIMES",
-     "zh": "Taiwan notebook industry, 3Q 2026"
-    },
-    {
      "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
      "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
      "pubDate": "Fri, 11 Dec 2026 10:06:52 +0000",
@@ -385,36 +409,12 @@
      "zh": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba"
     },
     {
-     "title": "SK chairman sees AI agents, humanoid robots driving memory demand",
-     "link": "https://www.digitimes.com/news/a20261211VL222/demand-chairman-sk-group-sk-hynix-chips.html",
-     "pubDate": "Fri, 11 Dec 2026 09:47:15 GMT",
-     "summary": "SK Group chairman Tae-won Chey expects demand for memory chips to remain strong as AI agents and humanoid robots change how memory is consumed, although companies investing in artificial intelligence may struggle to recoup their investments on schedule.",
-     "source": "DIGITIMES",
-     "zh": "SK chairman sees AI agents, humanoid robots driving memory demand"
-    },
-    {
-     "title": "Manufacturing, not design, remains China's hurdle to chip self-sufficiency",
-     "link": "https://www.digitimes.com/news/a20261211VL220/self-sufficiency-design-ai-chip-manufacturing-production.html",
-     "pubDate": "Fri, 11 Dec 2026 09:32:02 GMT",
-     "summary": "The main barrier to China's AI chip self-sufficiency is now manufacturing and packaging at volume, rather than chip design, according to a recent research report. While China would likely need several years to close the production gap with US chips, it could narrow the gap through system-level confi",
-     "source": "DIGITIMES",
-     "zh": "Manufacturing, not design, remains China's hurdle to chip self-sufficiency"
-    },
-    {
      "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
      "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-cumi-111226.shtml",
      "pubDate": "Fri, 11 Dec 2026 09:25:33 GMT",
      "summary": "Carborundum Universal Ltd (CUMI) of Chennai, India and Infineon Technologies AG of Munich, Germany have announced a strategic partnership to establish the largest silicon carbide (SiC) substrate wafer fabrication plant in India, supplying to compound semiconductor device manufacturers...",
      "source": "Semiconductor Today",
      "zh": "CUMI partners with Infineon to manufacture silicon carbide substrates in India"
-    },
-    {
-     "title": "Analysis: Nvidia breakup call echoes an idea Trump once floated",
-     "link": "https://www.digitimes.com/news/a20261209PD237/nvidia-jensen-huang-antitrust-security.html",
-     "pubDate": "Fri, 11 Dec 2026 09:18:22 GMT",
-     "summary": "Nvidia CEO Jensen Huang faced off with Democratic Senator Elizabeth Warren in public for the first time on December 3 (US time), at a Senate Banking Committee hearing on Capitol Hill. Warren, known for her aggressive regulatory stance, told reporters that investigators should examine whether Huang's",
-     "source": "DIGITIMES",
-     "zh": "Analysis: Nvidia breakup call echoes an idea Trump once floated"
     },
     {
      "title": "Nexstrom expands into Taiwan, partnering with ITRI to deploy 2D semiconductor technology towards foundry adoption",
@@ -1761,6 +1761,54 @@
    "total": 18,
    "items": [
     {
+     "title": "亚马逊欧洲站 KYC 补件要求变严后，德国法国英国西班牙四个站点该按什么顺序处理？",
+     "link": "https://www.baijing.cn/question/639380",
+     "pubDate": "Sat, 12 Dec 2026 06:23:50 +0000",
+     "summary": "上周收到亚马逊欧洲站通知，说我的卖家账户需要重新提交 KYC 材料，涉及德国、法国、英国、西班牙四个站点，要求 14 天内补齐，逾期就暂停对应站点的销售权限。我们做的是宠物用品，团队 6 个人，欧洲站刚起量，月销大概 8 万欧元，主要靠 FBA。之前注册时提交过营业执照和法人身份证，这次后台又要求补充受益人信息和对公账户证明。我已经上传了营业执照和法人护照，但德国站显示“审核中”卡了 5 天没动静，法国站提示地址证明格式不符被退回一次。现在不确定是该四个站点同时推进，还是先集中把德国站跑通再复制到其他站点，也担心补件期间广告和库存节奏怎么排。想问的是：这种多站点同时触发 KYC 的情况，按什么",
+     "source": "白鲸出海",
+     "zh": "亚马逊欧洲站 KYC 补件要求变严后，德国法国英国西班牙四个站点该按什么顺序处理？"
+    },
+    {
+     "title": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
+     "link": "https://www.techmeme.com/261212/p3#a261212p3",
+     "pubDate": "Sat, 12 Dec 2026 01:20:01 -0500",
+     "summary": "Bloomberg : Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations &nbsp; &mdash;&nbsp; Huawei Technologies Co.'s shipments of its Ascend AI computing products exceeded 1 million in 2026, beating expectat",
+     "source": "Techmeme",
+     "zh": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)"
+    },
+    {
+     "title": "6人感染5人死亡，为什么还说疫情可控？",
+     "link": "https://www.huxiu.com/article/4912963.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 14:18:47 +0800",
+     "summary": "本文来自微信公众号： 西直门洞健 ，作者：老孙去也 印度卫生部门正在面对一组颇为反常的数据。 12月9日晚，印度南部特伦甘纳邦卫生部门公布，6人确诊感染尼帕病毒，其中5人死亡，1人仍在接受治疗。 当天，印度国家联合疫情应对小组在评估当地防控工作后表示，疫情处于可控状态。 6人确诊，5人死亡，还能算可控？ 随后两天的数据，多少解释了印度卫生部门的底气。 12月10日，新增检测的67人全部呈阴性；12月11日，又有78人接受检测，结果仍全部为阴性。 截至12月11日晚，累计209人接受检测，确诊人数和死亡人数均未增加。699名接触者仍在接受隔离观察，其中447人居家隔离，252人在医院隔离。 不过",
+     "source": "虎嗅",
+     "zh": "6人感染5人死亡，为什么还说疫情可控？"
+    },
+    {
+     "title": "中央经济工作会议简评：别等楼市大招了，2027年真正的“灰犀牛”已经浮出水面",
+     "link": "https://www.huxiu.com/article/4912961.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 14:10:38 +0800",
+     "summary": "本文来自微信公众号： 盲牤 ，作者：盲牤 12月9日至10日，中央经济工作会议召开。比起12月7日的政治局会议知识一句话“推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。”会议对房地产的内容做了一些增加。 具体的要求与盲牤的解读如下： 图1｜中央经济工作会议房地产表述解读 这段表述承接了12月7日政治局会议，也增加了不少细节。其实这段话对于房地产行业来说是比较重要的内容，这意味着行业模式的重构，和相关利益主体的转型。但是对于普通购房者来说不会有直接的影响，当下对于需求端的政策刺激，依然是在存量政策中找空间。 把整篇通稿读完，我觉得2027年最需要关注的问题已经有所变化。房地产仍然重要",
+     "source": "虎嗅",
+     "zh": "中央经济工作会议简评：别等楼市大招了，2027年真正的“灰犀牛”已经浮出水面"
+    },
+    {
+     "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
+     "link": "https://www.ithome.com/1/040/900.htm",
+     "pubDate": "Sat, 12 Dec 2026 06:07:39 GMT",
+     "summary": "IT之家 12 月 12 日消息，由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布， 呼吁 Anthropic 与 OpenAI 调整近期出台的限制措施 ，在严格防滥用保障下， 向密码学界开放最先进的 AI 模型。 声明指出，两家公司此前表示， AI 的进步已暴露出部分保护数字基础设施的加密技术存在弱点 ，并因此宣布限制其模型用于研究广泛使用的加密技术安全性。 联署者认为，寻找漏洞对设计安全的密码学、保护依赖它的系统都至关重要，现行限制已经阻碍了这项工作。 声明强调，公众既有理由防止攻击者利用前沿模型入侵关键系统，也同样需要防御者抢在攻击者之前发现并修复漏洞。由",
+     "source": "IT之家",
+     "zh": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型"
+    },
+    {
+     "title": "鸿蒙智选创维热泵洗烘一体机 Pro 上架：提供 13kg 洗涤/ 9kg 烘干容量，接入华为智能家居生态，6499 元",
+     "link": "https://www.ithome.com/1/040/899.htm",
+     "pubDate": "Sat, 12 Dec 2026 06:03:16 GMT",
+     "summary": "IT之家 12 月 12 日消息，华为京东自营旗舰店现已上架鸿蒙智选创维热泵洗烘一体机 Pro 款，该产品集洗涤、烘干与衣物护理于一体的家用电器产品，支持洗烘双新一级能效标准，并具备星闪无线短距通信连接与鸿蒙智联生态交互功能， 定价 6499 元，部分地区国补后低至 5399 元 。 京东 鸿蒙智选创维热泵洗烘一体洗衣机 Pro 6499 元 直达链接 该机采用纯平全嵌造型，机身具备 850mm 标准高度，嵌入柜体时可实现 15mm 微缝贴合。正面舱门采用双层钢钻玻璃门设计，取物口直径为 365mm，内部滚筒筒径为 530mm，内部配有鱼鳍式提升筋。控制面板配备星环旋钮与显示屏，舱内设有支持人",
+     "source": "IT之家",
+     "zh": "鸿蒙智选创维热泵洗烘一体机 Pro 上架：提供 13kg 洗涤/ 9kg 烘干容量，接入华为智能家居生态，6499 元"
+    },
+    {
      "title": "南非独立站订单妥投超12天，新规后物流时效还能怎么压？",
      "link": "https://www.baijing.cn/question/639379",
      "pubDate": "Sat, 12 Dec 2026 06:00:34 +0000",
@@ -1825,6 +1873,14 @@
      "zh": "印尼美妆跨境备货，清真认证卡在供应链哪一环？"
     },
     {
+     "title": "盖茨称和马斯克没有不和，随时欢迎聊一聊",
+     "link": "https://www.ithome.com/1/040/898.htm",
+     "pubDate": "Sat, 12 Dec 2026 05:54:20 GMT",
+     "summary": "IT之家 12 月 12 日消息，在接受 CNBC 节目 Squawk Box 采访时， 微软联合创始人比尔 · 盖茨（Bill Gates）表示，他和全球首富埃隆 · 马斯克（Elon Musk）之间没有不和。 节目主持人安德鲁 · 罗斯 · 索尔金（Andrew Ross Sorkin）询问和马斯克的关系时，IT之家翻译盖茨回应如下： 我们 [指盖茨和马斯克] 之间没有不和。 他 [指马斯克] 做成了很多事，我非常钦佩。但我并不认同他把美国国际开发署（USAID）的员工全部解雇的做法，这引发了一场悲剧。 过去 25 年里，全球儿童死亡人数一直在下降，已经从每年 1,000 万降到了 500",
+     "source": "IT之家",
+     "zh": "盖茨称和马斯克没有不和，随时欢迎聊一聊"
+    },
+    {
      "title": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank (Wall Street Journal)",
      "link": "https://www.techmeme.com/261212/p2#a261212p2",
      "pubDate": "Sat, 12 Dec 2026 00:50:00 -0500",
@@ -1881,6 +1937,14 @@
      "zh": "日本手游预约期买量，素材和投放节奏该怎么配才能压住CPI？"
     },
     {
+     "title": "Notes on the TRACE Act",
+     "link": "https://neilmacintyre.com/posts/trace-act/",
+     "pubDate": "Sat, 12 Dec 2026 05:16:54 +0000",
+     "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Notes on the TRACE Act"
+    },
+    {
      "title": "即将执掌美国银行委员会：沃伦盯上英伟达，称黄仁勋证词前后矛盾",
      "link": "https://www.ithome.com/1/040/894.htm",
      "pubDate": "Sat, 12 Dec 2026 05:13:24 GMT",
@@ -1897,20 +1961,12 @@
      "zh": "Coupang 新规要求韩国境内责任人后，中国卖家入驻卡在资质这步怎么办？"
     },
     {
-     "title": "广珠（澳）高铁鹤洲至横琴段正式开工，加速澳门接入全国高铁网络",
-     "link": "https://www.ithome.com/1/040/893.htm",
-     "pubDate": "Sat, 12 Dec 2026 05:06:28 GMT",
-     "summary": "IT之家 12 月 12 日消息，据央视新闻报道，广珠（澳）高铁鹤洲至横琴段项目今天（12 日）在横琴粤澳深度合作区正式开工。作为国家高铁主通道的重要组成部分，该项目将 补齐珠江西岸轨道交通短板，加速澳门接入全国高铁网络 ，为琴澳一体化高质量发展注入新动能。 报道指出，广珠（澳）高铁是国家“八纵八横”高速铁路网中京哈 — 京港澳主通道的关键段落，同时纳入国家“十五五”规划纲要、粤港澳大湾区基础设施互联互通规划等多项国家级重点规划，是服务澳门融入国家发展大局、支撑横琴合作区建设的战略性门户工程、民心工程。 IT之家得知，本次开工的鹤洲至横琴段为项目先行实施段， 线路全长 15.6 公里，总投资超",
-     "source": "IT之家",
-     "zh": "广珠（澳）高铁鹤洲至横琴段正式开工，加速澳门接入全国高铁网络"
-    },
-    {
-     "title": "Coupang火箭配送入仓后回款周期拉长，韩国站还能不能做？",
-     "link": "https://www.baijing.cn/question/639374",
-     "pubDate": "Sat, 12 Dec 2026 05:02:02 +0000",
-     "summary": "刚入驻Coupang韩国站三个月，做小家电配件，团队5个人，月销售额约8万人民币。走火箭配送入仓后，订单确实起量了，但结算回款周期从后台显示的7天变成了实际近20天才到账，同时入仓后因为库存周转慢，部分SKU的仓储费吃掉了毛利。已经试过调整入仓比例、把慢动销款转成自发货，但转化率掉了一半。现在卡在到底是继续押火箭配送冲权重，还是退回自发货保现金流。想直接问：在韩国站做火箭配送，回款周期和入仓时效的平衡点一般怎么定？",
-     "source": "白鲸出海",
-     "zh": "Coupang火箭配送入仓后回款周期拉长，韩国站还能不能做？"
+     "title": "Interoperable Context",
+     "link": "https://interoperable-context.org/en/letter",
+     "pubDate": "Sat, 12 Dec 2026 05:00:39 +0000",
+     "summary": "Article URL: https://interoperable-context.org/en/letter Comments URL: https://news.ycombinator.com/item?id=50862783 Points: 3 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Interoperable Context"
     },
     {
      "title": "下架谷爱凌物料，掩盖不了波司登的真问题",
@@ -1919,22 +1975,6 @@
      "summary": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队 四年前，中国服装品牌波司登将北京冬奥会冠军放进自己的橱窗，又在四年后，悄悄地把她从货架上撤了下来。 截止目前，波司登天猫、小红书和抖音旗舰店里，搜索“谷爱凌”、“谷爱凌同款”等提示词，不再有任何商品链接。 小红书11日12日前后对比 天猫和抖音已下架谷爱凌的物料 在天猫和抖音的波司登旗舰店搜索谷爱凌，已没有相关素材 12月11日晚间，波司登向界面新闻回应此事称，关于品牌代言人的相关信息，请以波司登官方渠道发布的内容为准。 下架谷爱凌物料的缘由要提到三天前，谷爱凌在社交平台发长文，悼念在纽约地铁遇袭身亡的42岁广东恩平籍厨师梁杰财。谷爱凌的",
      "source": "虎嗅",
      "zh": "下架谷爱凌物料，掩盖不了波司登的真问题"
-    },
-    {
-     "title": "暴力熊推出追风者联名款 WireView II，给 16 针显卡供电加上负载均衡",
-     "link": "https://www.ithome.com/1/040/891.htm",
-     "pubDate": "Sat, 12 Dec 2026 04:58:03 GMT",
-     "summary": "IT之家 12 月 12 日消息，科技媒体 TechPowerUp 今天（12 月 12 日）发布博文，报道称暴力熊（Thermal Grizzly）联合追风者（Phanteks）， 推出 WireView II Phanteks Edition 显卡供电监控与保护设备。 IT之家援引博文介绍，这款配件是 Phanteks EX6 Ultra 套装的专属配件，为 12V-2x6（16 针）供电接口加入被动负载均衡功能。 它可以实时读取 12V-2x6 接口六条 +12V 供电线各自的电流，同时监测电压、温度和总功率。读数可通过 NexLinq 应用显示在机箱自带的 10 英寸 1600x720",
-     "source": "IT之家",
-     "zh": "暴力熊推出追风者联名款 WireView II，给 16 针显卡供电加上负载均衡"
-    },
-    {
-     "title": "英特尔开源 TSNC：游戏贴图最高可缩小至 1/18",
-     "link": "https://www.ithome.com/1/040/890.htm",
-     "pubDate": "Sat, 12 Dec 2026 04:47:43 GMT",
-     "summary": "IT之家 12 月 12 日消息，科技媒体 phoronix 昨日（12 月 11 日）发布博文，报道称英特尔给开发者送上“圣诞礼物”， 开源推出纹理集神经压缩技术 TSNC。 IT之家注：TSNC 全称为 Texture Set Neural Compression，主要用于优化实时渲染，针对基于物理的渲染材质占用资源过多的问题，解决降低存储、流传输、显存和 GPU 内存带宽的开销。 英特尔称，与未压缩的原始纹理相比，TSNC 最多可将显存占用缩小至 18 分之一。 通俗地说，游戏里一块材质往往由多张贴图叠加而成，体积很大。TSNC 借助神经网络压缩整套贴图，利用同一材质内各贴图之间的相关性",
-     "source": "IT之家",
-     "zh": "英特尔开源 TSNC：游戏贴图最高可缩小至 1/18"
     },
     {
      "title": "又快到年底了，手把手教你，到底应该怎么扔东西？",
@@ -1959,46 +1999,6 @@
      "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪，原文标题：《做完才付钱之外：一份 FAA 许可证，和一份没赔完的保单》 先摆一张表： 表1：SpaceX发射许可证LLO 19-110财务责任要求（肯尼迪航天中心发射） 任务类型 第三者责任险（FAA按MPL核定） 政府财产险 猎鹰9号/猎鹰重型·GTO任务&Starlink Group 4/5/6 5,300万美元 7,200万美元 猎鹰9号·LEO任务 8,600万美元 7,200万美元 载人龙飞船（不走一级返回陆地） 7,000万美元 7,200万美元 载人龙飞船（含一级返回陆地） 1亿美元 1亿美元 OneWeb任务/猎鹰重型Ara",
      "source": "虎嗅",
      "zh": "做完才付钱之外：一份 FAA 许可证，和一份没赔完的保单"
-    },
-    {
-     "title": "美妆市场57%的份额，买不到一张“用错了有人认账”的收据",
-     "link": "https://www.huxiu.com/article/4912950.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 12:15:10 +0800",
-     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 57.37%。2025年国货美妆的市占率，连续五年增长，纸面上是一场胜利。同一年另一个数字：全年淘汰品牌26941个，占活跃品牌总数的41.08%。份额在往国货这边挪，但牌桌上的人在加速出清。出清的是谁？不是原料端，巴斯夫们的高附加值活性物利润没有变薄；也不是流量平台，投流成本一直在涨。代价落在做品牌的人身上，最终落在消费者脸上。这篇文章想算的是一笔账：57%的份额里，有多少是真正装进国货品牌口袋的利润，有多少只是一笔在国货账上过了一道手的“流水”。 第一本账：毛利率73%，销售费用率49%，中间那一段被谁拿走了 珀莱雅2025年毛利率73.2",
-     "source": "虎嗅",
-     "zh": "美妆市场57%的份额，买不到一张“用错了有人认账”的收据"
-    },
-    {
-     "title": "170套荒废别墅流拍，泰禾债务残局待解",
-     "link": "https://www.huxiu.com/article/4912953.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 12:13:58 +0800",
-     "summary": "本文来自微信公众号： 经济观察网 ，作者：徐阳，原文标题：《170 套荒废别墅流拍，泰禾债务残局待解》 这并非枫桥别墅首次登上法拍平台，拍卖历程一波三折。 11月底，一场备受市场关注的司法拍卖黯然落幕。位于北京市顺义区潮白河畔的枫桥别墅170套房产，在阿里资产平台上以“0人报名、0次出价”的结果宣告流拍。 这批房产合计建筑面积达96384.45平方米，评估价为15.57亿元，起拍价设置为10.9亿元，折合起拍单价约1.13万元/平方米。以本次评估价15.57亿元为基准，起拍价约为七折。周边同类别墅项目挂牌单价普遍在2.6万元至4.2万元/平方米之间，对比市场挂牌价折价幅度更大。即便价格大幅让步",
-     "source": "虎嗅",
-     "zh": "170套荒废别墅流拍，泰禾债务残局待解"
-    },
-    {
-     "title": "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场",
-     "link": "https://www.tmtpost.com/8237660.html",
-     "pubDate": "Sat, 12 Dec 2026 11:12:54 +0800",
-     "summary": "量子计算的“iPhone时刻”还没到来。",
-     "source": "钛媒体",
-     "zh": "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场"
-    },
-    {
-     "title": "具身机器人的人才战：大脑在升值，算法年薪高达300万元",
-     "link": "https://www.tmtpost.com/8236799.html",
-     "pubDate": "Sat, 12 Dec 2026 11:06:00 +0800",
-     "summary": "大脑决定差异化，但差异化的价值兑现载体，在可预见的未来仍然是整机和核心硬件。",
-     "source": "钛媒体",
-     "zh": "具身机器人的人才战：大脑在升值，算法年薪高达300万元"
-    },
-    {
-     "title": "OpenAI 计划于 2027 年初进行 IPO",
-     "link": "https://www.tmtpost.com/8237829.html",
-     "pubDate": "Sat, 12 Dec 2026 10:57:00 +0800",
-     "summary": "OpenAI拟2027年初IPO，将面对公开市场估值清算。",
-     "source": "钛媒体",
-     "zh": "OpenAI 计划于 2027 年初进行 IPO"
     }
    ]
   },
@@ -2008,6 +2008,14 @@
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Motorola Signature 27 gets taken apart on video, here's how repairable it is",
+     "link": "https://www.gsmarena.com/motorola_signature_27_gets_taken_apart_on_video_heres_how_repairable_it_is-news-75882.php",
+     "pubDate": "Sat, 12 Dec 2026 07:07:02 +0100",
+     "summary": "The Motorola Signature 27 has been available for a few weeks now, so it's time for the YouTube channel PBKreviews to take it apart on video to show what's inside and how easy it is to repair. Spoiler alert: the phone gets a repairability score of 6.5 out of 10. It gets 1.5/2 for organization and len",
+     "source": "GSMArena",
+     "zh": "Motorola Signature 27 gets taken apart on video, here's how repairable it is"
+    },
     {
      "title": "vivo S70 Flagship Edition's key specs confirmed ahead of launch",
      "link": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php",
@@ -2175,14 +2183,6 @@
      "summary": "It’s a 5,000mAh power bank from Quad Lock, with 18W wired charging and Quad Lock MAG compatibility. more…",
      "source": "9to5Google",
      "zh": "MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that"
-    },
-    {
-     "title": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed",
-     "link": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php",
-     "pubDate": "Fri, 11 Dec 2026 20:11:02 +0100",
-     "summary": "OnePlus is expected to unveil the Turbo 7 series in China later this month. The company recently revealed the design and color options of the Turbo 7 Pro, and has now shared the first official look at the standard Turbo 7 as well. The Turbo 7 features a flat frame and a square rear camera module, si",
-     "source": "GSMArena",
-     "zh": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed"
     },
     {
      "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",

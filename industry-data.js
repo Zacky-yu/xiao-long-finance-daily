@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 12:11:53",
+ "generated_at": "2026/12/12 12:32:08",
  "recent_days": 7,
  "industries": [
   {
@@ -434,22 +434,6 @@ window.INDUSTRY_DATA = {
      "zh": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?"
     },
     {
-     "title": "Chip Industry Week In Review",
-     "link": "https://semiengineering.com/chip-industry-week-in-review-167/",
-     "pubDate": "Fri, 11 Dec 2026 08:01:36 +0000",
-     "summary": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Sem",
-     "source": "Semiconductor Engineering",
-     "zh": "芯片行业周回顾"
-    },
-    {
-     "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
-     "link": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
-     "pubDate": "Fri, 11 Dec 2026 08:01:00 +0000",
-     "summary": "Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow"
-    },
-    {
      "title": "CTO Interview with Sarah Osentoski of Vinci",
      "link": "https://semiwiki.com/eda/vinci/377271-cto-interview-with-sarah-osentoski-of-vinci/",
      "pubDate": "Thu, 10 Dec 2026 18:00:45 +0000",
@@ -482,20 +466,28 @@ window.INDUSTRY_DATA = {
      "zh": "TechWorks becomes UK Semiconductor to Systems Industry Association"
     },
     {
-     "title": "The Future Of Memory: Where HBM Goes Next",
-     "link": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
-     "pubDate": "Thu, 10 Dec 2026 08:08:02 +0000",
-     "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "The Future Of Memory: Where HBM Goes Next"
+     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
+     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
+     "source": "Semiconductor Today",
+     "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
     },
     {
-     "title": "Closing The Silicon Photonics Verification Gap",
-     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
-     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Closing The Silicon Photonics Verification Gap"
+     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
+     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
+     "source": "Semiconductor Today",
+     "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
+    },
+    {
+     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
+     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
+     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
+     "source": "Semiconductor Today",
+     "zh": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects"
     }
    ]
   },
@@ -1762,20 +1754,84 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
-     "title": "“制造业第一县”寻找第二增长曲线",
-     "link": "https://www.huxiu.com/article/4912945.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 12:00:25 +0800",
-     "summary": "本文来自微信公众号： 城市进化论 ，作者：刘颂辉 一把做了半个世纪的齿轮刀具，正在递向人形机器人的关节。 江阴塞特精密的施工现场，投资超10亿元的机器人关节减速器齿轮刀具项目正加紧建设。董事长沈云彪把高精度小模数齿轮刀具做到连续9年全国第一。现在，他押注的是人形机器人。 塞特精密所在的江阴，是全国第二个GDP迈过5000亿元的县级市，“中国制造业第一县”。但这座“县域王者”的土地开发强度已达44%，增量空间见底。 第二增长曲线从哪来？城市进化论日前走进江阴调研发现，当地正在用行动作答——向存量土地要空间，向产业链高处要位势。 1 冲刺年关 年底收官在即，集装箱卡车在长江南岸的江阴来往不息，“项",
-     "source": "虎嗅",
-     "zh": "“制造业第一县”寻找第二增长曲线"
+     "title": "英国站 FBA 仓储附加费涨了，四人小团队还要不要自建海外仓？",
+     "link": "https://www.baijing.cn/question/639371",
+     "pubDate": "Sat, 12 Dec 2026 04:26:35 +0000",
+     "summary": "我们做英国站家居收纳，团队四个人，月销约 4 万英镑，仓储配送一直全托管 FBA。这个季度后台账单里仓储附加费和月度库存费明显变重，单件履约成本从 2.1 英镑涨到 2.6 英镑左右，毛利率被压掉近 4 个点。人手就一个运营兼客服，旺季连补货排期都排不过来，更别说自己盯英国海外仓的入库和退货。已经对比过第三方仓报价，头程加仓储看似便宜，但退货换标和旺季爆仓风险没人手接。像我们这种规模，是继续扛 FBA 费用，还是值得抽人搭海外仓？判断的分界线到底看单量还是看周转天数？",
+     "source": "白鲸出海",
+     "zh": "英国站 FBA 仓储附加费涨了，四人小团队还要不要自建海外仓？"
     },
     {
-     "title": "从技术破圈儿到商业进化——八家AI芯片公司的成长逻辑",
-     "link": "https://www.huxiu.com/article/4912941.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 11:48:22 +0800",
-     "summary": "本文来自微信公众号： 开眼AI观 ，作者：袁坤，原文标题：《从技术破圈儿到商业进化——八家AI芯片公司的成长逻辑》 开眼AI观｜产业深潜03 持续关注AI产业，主要研究创业公司、技术路线和商业机会。 一、先看结论 规模经济的来源不只是业务扩张，更有资产复用。 场景驱动型公司需要平台化来突破成长上限，平台驱动型公司需要场景化来完成价值兑现。 生态的价值不在于广度，而在于转化效率和控制权。 技术路线要有前瞻性，商业路径要有连贯性。 二、八家公司，四种商业成长机制 在本专栏图鉴已分析过的10家公司中，除淬思科技和合见工软属于EDA工具类型外，本文将对其他8家AI芯片公司从技术到商业进行横向对比，旨在",
+     "title": "做完才付钱之外：一份 FAA 许可证，和一份没赔完的保单",
+     "link": "https://www.huxiu.com/article/4912954.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 12:19:50 +0800",
+     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪，原文标题：《做完才付钱之外：一份 FAA 许可证，和一份没赔完的保单》 先摆一张表： 表1：SpaceX发射许可证LLO 19-110财务责任要求（肯尼迪航天中心发射） 任务类型 第三者责任险（FAA按MPL核定） 政府财产险 猎鹰9号/猎鹰重型·GTO任务&Starlink Group 4/5/6 5,300万美元 7,200万美元 猎鹰9号·LEO任务 8,600万美元 7,200万美元 载人龙飞船（不走一级返回陆地） 7,000万美元 7,200万美元 载人龙飞船（含一级返回陆地） 1亿美元 1亿美元 OneWeb任务/猎鹰重型Ara",
      "source": "虎嗅",
-     "zh": "从技术破圈儿到商业进化——八家AI芯片公司的成长逻辑"
+     "zh": "做完才付钱之外：一份 FAA 许可证，和一份没赔完的保单"
+    },
+    {
+     "title": "美妆市场57%的份额，买不到一张“用错了有人认账”的收据",
+     "link": "https://www.huxiu.com/article/4912950.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 12:15:10 +0800",
+     "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 57.37%。2025年国货美妆的市占率，连续五年增长，纸面上是一场胜利。同一年另一个数字：全年淘汰品牌26941个，占活跃品牌总数的41.08%。份额在往国货这边挪，但牌桌上的人在加速出清。出清的是谁？不是原料端，巴斯夫们的高附加值活性物利润没有变薄；也不是流量平台，投流成本一直在涨。代价落在做品牌的人身上，最终落在消费者脸上。这篇文章想算的是一笔账：57%的份额里，有多少是真正装进国货品牌口袋的利润，有多少只是一笔在国货账上过了一道手的“流水”。 第一本账：毛利率73%，销售费用率49%，中间那一段被谁拿走了 珀莱雅2025年毛利率73.2",
+     "source": "虎嗅",
+     "zh": "美妆市场57%的份额，买不到一张“用错了有人认账”的收据"
+    },
+    {
+     "title": "170套荒废别墅流拍，泰禾债务残局待解",
+     "link": "https://www.huxiu.com/article/4912953.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 12:13:58 +0800",
+     "summary": "本文来自微信公众号： 经济观察网 ，作者：徐阳，原文标题：《170 套荒废别墅流拍，泰禾债务残局待解》 这并非枫桥别墅首次登上法拍平台，拍卖历程一波三折。 11月底，一场备受市场关注的司法拍卖黯然落幕。位于北京市顺义区潮白河畔的枫桥别墅170套房产，在阿里资产平台上以“0人报名、0次出价”的结果宣告流拍。 这批房产合计建筑面积达96384.45平方米，评估价为15.57亿元，起拍价设置为10.9亿元，折合起拍单价约1.13万元/平方米。以本次评估价15.57亿元为基准，起拍价约为七折。周边同类别墅项目挂牌单价普遍在2.6万元至4.2万元/平方米之间，对比市场挂牌价折价幅度更大。即便价格大幅让步",
+     "source": "虎嗅",
+     "zh": "170套荒废别墅流拍，泰禾债务残局待解"
+    },
+    {
+     "title": "毛利高达75%的娃娃机，为什么没人玩了？",
+     "link": "https://www.huxiu.com/article/4912952.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 12:13:57 +0800",
+     "summary": "本文来自微信公众号： 深氪新消费 ，作者：唐纳德 这是深氪新消费第2349期分享： 它是怎么从风靡一时，到没什么人问津的呢？ 周末遛娃去哪里？不如去商场抓娃娃。 最近逛重庆万象城、北城天街甚至成都等不少城市的商场，都可以发现一个有趣的现象：几乎每个商场还摆着几排娃娃机，彩灯转着，爪子悬在一堆毛绒玩具上头。 然而，站着等机的人不多，多是被孩子拽住的家长。再往里走半层，排队的队伍挪到了另一头：VR摩托、赛车模拟器、滑梯矩阵，戴着眼镜的年轻人一队队往里进。 这是两个世界的人的娱乐爱好，一个是十年前的玩具，一个是智能时代的新玩物。 说白了，娃娃机没退场，只是它曾经占住的那片热闹，已经换了主人。那它是怎",
+     "source": "虎嗅",
+     "zh": "毛利高达75%的娃娃机，为什么没人玩了？"
+    },
+    {
+     "title": "德国百年工厂要卖给中国？福特关厂、欧宝停产，欧洲汽车产能正被中国车企“接管”",
+     "link": "https://www.huxiu.com/article/4912951.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 12:12:56 +0800",
+     "summary": "本文来自微信公众号： 新浪科技 ，作者：努力码稿的小浪，原文标题：《德国百年工厂要卖给中国？福特关厂、欧宝停产，欧洲汽车产能正被中国车企「接管」》 今年下半年，中国车企在欧洲收购工厂的消息此起彼伏，欧洲汽车工厂的闲置产能，成了中国车企竞相评估考察的香饽饽。 全球第四大车企，欧洲汽车巨头Stellantis正在考虑与中国车企“共享”德国图林根艾森纳赫（Eisenach）的欧宝工厂——这家工厂近年来产能利用率约为一半。而广汽集团已经先后四次派出不同团队，细致地做了全方位的考察。 无独有偶，就在前两周，比亚迪与英国工业集团Ineos Automotive就收购法国安巴赫（Hambach）工厂进入排他",
+     "source": "虎嗅",
+     "zh": "德国百年工厂要卖给中国？福特关厂、欧宝停产，欧洲汽车产能正被中国车企“接管”"
+    },
+    {
+     "title": "GPSR 责任人信息卡在德国清关环节，回款周期被拖到 45 天该怎么算？",
+     "link": "https://www.baijing.cn/question/639370",
+     "pubDate": "Sat, 12 Dec 2026 04:08:28 +0000",
+     "summary": "做欧盟独立站家居收纳品类，起量阶段，团队 6 人，月 GMV 约 12 万欧元，主要发德国、法国。GPSR 生效后我们在包装和详情页都挂了欧盟责任人信息，但最近一批到德国的货被承运商要求补充责任人资质文件，清关多压了 5 天，原本 30 天的平台回款周期实际拖到 45 天，现金流一下紧了。已经换了两个海外仓服务商、也试过提前预审资料，卡在承运商和平台对责任人信息核验口径不一致这一步，不知道时效损耗该算进定价还是换履约路径。你们判断合规成本时，是按回款周期折算资金占用，还是只看单票物流加价？",
+     "source": "白鲸出海",
+     "zh": "GPSR 责任人信息卡在德国清关环节，回款周期被拖到 45 天该怎么算？"
+    },
+    {
+     "title": "当字节开始为故事下注",
+     "link": "https://www.huxiu.com/article/4912946.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 12:05:55 +0800",
+     "summary": "本文来自微信公众号： 新眸 ，作者：桑明强 当拍戏的门槛越来越低，另一些成本正在浮出水面。 新眸原创·作者|桑明强 今年11月5日，三个已经合作了两个多月的人，在北京的一座高铁站认出了彼此。据他们后来接受采访时的说法，平时连线工作时不开摄像头，碰面时，声音反倒比长相熟悉。 他们是《持械入宋》的主创。8月下旬，这部AI短剧在红果等平台上线，到11月初已连更十季，将近一千集。没人扮演剧中穿越到北宋的五名现代军人，也没有为他们搭过一座宋代的城池。故事来自番茄小说，作者是一位哈尔滨的英语老师，笔名茶根儿。 外界对这件事的好奇，很大一部分落在了成本和收益上。网上甚至有人替团队算出了挣多少钱的账。制片人张",
+     "source": "虎嗅",
+     "zh": "当字节开始为故事下注"
+    },
+    {
+     "title": "澳大利亚超市巨头伍尔沃思遭遇连环网络攻击之后：门店商品短缺、线上服务停摆",
+     "link": "https://www.ithome.com/1/040/878.htm",
+     "pubDate": "Sat, 12 Dec 2026 03:58:05 GMT",
+     "summary": "IT之家 12 月 12 日消息，据彭博社报道，距离圣诞节不到两周，过去一周接连发生的网络攻击，扰乱了澳大利亚最大连锁超市运营商伍尔沃思的运营，导致澳大利亚部分门店出现商品短缺。 当地时间 12 月 12 日，墨尔本费舍曼斯本德区门店的水果、蔬菜和乳制品货架上出现大量空位。当日上午约 10 时 30 分，悉尼邦迪枢纽门店处于库存不足但商品尚未售罄的状态，店内还出现了手写价签。 这是伍尔沃思持续恶化的危机中出现的最新问题。本月，该集团先后遭遇了 两次网络攻击 。伍尔沃思的网上购物网站已连续关闭五天，服务恢复时间仍未公布。 当地时间 8 日，伍尔沃思关闭了网上购物网站，以调查第二起网络攻击。就在几",
+     "source": "IT之家",
+     "zh": "澳大利亚超市巨头伍尔沃思遭遇连环网络攻击之后：门店商品短缺、线上服务停摆"
+    },
+    {
+     "title": "努比亚推出 WATCH Live4 智能手环：1.93 英寸显示屏、至高 7 天续航，299 元",
+     "link": "https://www.ithome.com/1/040/877.htm",
+     "pubDate": "Sat, 12 Dec 2026 03:57:45 GMT",
+     "summary": "IT之家 12 月 12 日消息，努比亚现已在京东上架 WATCH Live4 智能手环（官方描述为“智能手环”），定价为 299 元，将于 12 月 17 日发售。 京东 努比亚 WATCH Live4 智能手环 299 元 直达链接 该产品采用钛空灰配色与矩形表壳造型，尺寸为 48 × 40 × 10.5 mm，正面搭载一块 1.93 英寸显示屏，表框选用锌合金材质打造，右侧配有一枚实体旋转表冠，表带则采用硅胶材质。 该产品内置心率与血氧传感器，支持全天候心率异常检测、血氧饱和度追踪以及睡眠监测 2.0 分析功能。同时整合了步数统计、卡路里消耗计算、呼吸训练及女性月经周期记录等功能，并提供",
+     "source": "IT之家",
+     "zh": "努比亚推出 WATCH Live4 智能手环：1.93 英寸显示屏、至高 7 天续航，299 元"
     },
     {
      "title": "TikTok Shop 英国本土店刚起量，VAT 注册和申报排期该由谁盯？",
@@ -1786,28 +1842,12 @@ window.INDUSTRY_DATA = {
      "zh": "TikTok Shop 英国本土店刚起量，VAT 注册和申报排期该由谁盯？"
     },
     {
-     "title": "那些把思考外包给AI的人，大脑已经被改变",
-     "link": "https://www.huxiu.com/article/4912939.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 11:40:00 +0800",
-     "summary": "四年过去，AI不再仅仅是工具，它正在成为我们认知的假肢。 从世界顶尖大学的&ldquo;教育自残&rdquo;，到普通人面对生活琐事的&ldquo;决策瘫痪&rdquo;，一场关于人类心智的&ldquo;去技能化&rdquo;实验正在悄然进行。当思考变得多余，我们还能称自己为&ldquo;智人&rdquo;吗？ 本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust，原文标题：《ChatGPT发布四周年：那些把思考外包给AI的人，大脑已经被改变》，头图来自：AI生成 2022年底，ChatGPT问世。那一刻，仿佛打开了&ldquo;未来&rdquo;的大门。那时的我们，带着惊奇、恐慌与兴奋",
-     "source": "虎嗅",
-     "zh": "那些把思考外包给AI的人，大脑已经被改变"
-    },
-    {
-     "title": "A股厂商接连拿下亿美元级光纤连接器大单",
-     "link": "https://www.huxiu.com/article/4912940.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 11:33:30 +0800",
-     "summary": "本文来自微信公众号： 科创板日报 ，作者：黄修眉 AI数据中心高密度布线爆发之下，MPO、MMC、FAU、Shuffle Box“新四件套”（小k注：多芯推挽式连接器、微型多芯连接器、光纤阵列单元、光纤重排盒，分属连接器、耦合器件与配线管理三个环节）产业链正迎来新机遇。 2026年下半年来，杰普特、致尚科技接连披露上亿美元级订单或需求预测框架，中天科技中标15.18亿元MPO集采，A股光纤连接器军团打进北美AIDC市场。与此同时，杰普特、亨通光电、永鼎股份、远东股份合计近百亿元级扩产与资本开支计划密集落地。 订单、产能两条主线同步进入兑现周期，这个长期藏在机柜背后的“幕后环节”，正被推至行业聚",
-     "source": "虎嗅",
-     "zh": "A股厂商接连拿下亿美元级光纤连接器大单"
-    },
-    {
-     "title": "AI正在改变世界，世界也在改变AI",
-     "link": "https://www.huxiu.com/article/4912938.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 11:30:00 +0800",
-     "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹，头图来自：AI生成 把2026分散的AI变化连成一张图，每一次变化，都是同一张大网的一部分。 2026年接近尾声，有两组看起来不太一致的数据。 第一组来自模型聚合平台OpenRouter：从1月初到11月下旬，其平台上的付费Token使用量增长了约52倍；与此同时，每百万Token的混合价格下降了约84%，付费支出增长约8.4倍。 一个值得注意的现象：智能调用越来越便宜，人们对它的使用却增长得更快。 另一组数据来自一项针对研究人员的实验。 在Anthropic与研究者合作开展的一项实验中，获得Claude Code使用权限的研究人员，在六",
-     "source": "虎嗅",
-     "zh": "AI正在改变世界，世界也在改变AI"
+     "title": "现代起亚新专利：车辆探测到附近发生火灾能自动驶离避险",
+     "link": "https://www.ithome.com/1/040/876.htm",
+     "pubDate": "Sat, 12 Dec 2026 03:42:47 GMT",
+     "summary": "IT之家 12 月 12 日消息，据外媒 Carscoops 今天（12 日）凌晨报道，现代起亚提交了一项专利申请，提出让汽车在探测到附近发生火灾时， 自动驶离原停车位，转移到其他位置 。 专利提出，车辆通过一系列持续工作的传感器探测火情。具体包括 热传感器、温度传感器、烟雾探测传感器和摄像头 。探测到火情后，汽车可以采取多种应对措施。 车辆将可以调用自动驾驶功能， 自行驶离原停车位，前往更安全的地方 。现代汽车将这一过程称为“记忆与重放操作”：系统 记住车辆驶入原停车位时的路线，再沿原路返回 ，随后驶往与火源保持安全距离的新位置。 另一种方案则是 利用预先生成的停车场地图规划路线 。无论何种",
+     "source": "IT之家",
+     "zh": "现代起亚新专利：车辆探测到附近发生火灾能自动驶离避险"
     },
     {
      "title": "Linux 之父托瓦兹主张给路径组件设大小限制，以防止文件 / 目录名称过长",
@@ -1834,14 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "国铁澄清：铁路畅行积分并非年底统一清零，而是实行滚动有效期"
     },
     {
-     "title": "GPT-6.3 Astra，抱歉，这次我真的眩晕瘫坐了...",
-     "link": "https://www.huxiu.com/article/4912937.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 11:15:24 +0800",
-     "summary": "本文来自微信公众号： 数字生命卡兹克 ，作者：数字生命卡兹克，原文标题：《实测GPT-6.3 Astra，抱歉，这次我真的眩晕瘫坐了...》 大周末的，本来准备睡觉了。 然后，OpenAI突然就发模型了。 我昨天还跟朋友说，大概率不会发的，因为，按照过去两年的概率推算，OpenAI在周五发模型的概率，只有不到5%。 结果，还是来了emmm。 而这次GPT-6.3 Astra的发布，也让GPT-6.2 Astra成为了小丑，整个生命周期才不到25天，OpenAI就匆忙赶紧推出新模型替代，这也说明了，无论在外部口碑还是内部数据来看，GPT-6.2 Astra确实就是完完全全的失败了。 不过让我们擦",
-     "source": "虎嗅",
-     "zh": "GPT-6.3 Astra，抱歉，这次我真的眩晕瘫坐了..."
-    },
-    {
      "title": "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场",
      "link": "https://www.tmtpost.com/8237660.html",
      "pubDate": "Sat, 12 Dec 2026 11:12:54 +0800",
@@ -1858,36 +1890,12 @@ window.INDUSTRY_DATA = {
      "zh": "劳斯莱斯新纯电 SUV 路测图曝光，对开式车门设计"
     },
     {
-     "title": "HMD Global 推出新款 3.5mm 有线耳机，15.9 元",
-     "link": "https://www.ithome.com/1/040/845.htm",
-     "pubDate": "Sat, 12 Dec 2026 03:06:27 GMT",
-     "summary": "IT之家 12 月 12 日消息，HMD Global 现已在京东上架新款 3.5mm 有线耳机，定价为 15.9 元。 该产品采用白色外观，人体工程学设计。使用双边等长线，线缆上带有多功能按键和线控麦克风，适合搭配 HMD Touch 等产品使用。 京东 HMD 3.5mm 有线耳机 15.9 元 直达链接",
-     "source": "IT之家",
-     "zh": "HMD Global 推出新款 3.5mm 有线耳机，15.9 元"
-    },
-    {
      "title": "具身机器人的人才战：大脑在升值，算法年薪高达300万元",
      "link": "https://www.tmtpost.com/8236799.html",
      "pubDate": "Sat, 12 Dec 2026 11:06:00 +0800",
      "summary": "大脑决定差异化，但差异化的价值兑现载体，在可预见的未来仍然是整机和核心硬件。",
      "source": "钛媒体",
      "zh": "具身机器人的人才战：大脑在升值，算法年薪高达300万元"
-    },
-    {
-     "title": "捷克内务部遭“非常猛烈且严重”的网络攻击，多个政务系统预防性下线",
-     "link": "https://www.ithome.com/1/040/844.htm",
-     "pubDate": "Sat, 12 Dec 2026 03:04:48 GMT",
-     "summary": "IT之家 12 月 12 日消息，据央视新闻报道，当地时间 11 日，捷克内务部通报，其网络系统于当地时间 10 日遭到攻击， 多个政务系统预防性下线 。 当日，捷克内务部在社交媒体发表的声明说，部分系统当天已恢复运行， 但居民身份证件系统、外国人事务办理等服务仍受到影响 。有关部门已启动刑事调查，攻击的原因及来源尚未得到确认。 捷克内务部长卢博米尔 · 梅特纳尔在 11 日举行的新闻发布会上说， 此次网络攻击“非常猛烈且严重” ，但估计没有发生数据泄露。作为预防性措施，内务部在发现攻击后切断了相关系统的网络连接。 IT之家从报道中获悉，预计绝大多数政务系统最迟可在 14 日恢复。",
-     "source": "IT之家",
-     "zh": "捷克内务部遭“非常猛烈且严重”的网络攻击，多个政务系统预防性下线"
-    },
-    {
-     "title": "“没有 Flyme 的魅族手机”魅蓝 30 开启预售，首发价 899 元起",
-     "link": "https://www.ithome.com/1/040/843.htm",
-     "pubDate": "Sat, 12 Dec 2026 02:59:16 GMT",
-     "summary": "IT之家 12 月 12 日消息，魅族科技旗下魅蓝 30 现已在京东开启预售，首发价 899 元起，IT之家整理价格如下： 8GB+128GB 规格：预售价 999 元、 首发 899 元 ； 8GB+256GB 规格：预售价 1099 元、 首发 999 元 。 值得注意的是，官方配置表称该机预装系统是 Android 16，魅族京东自营旗舰店客服也确认，魅蓝 30 未搭载 Flyme。 京东 魅蓝 30 手机 899 元起 直达链接 该机正面配备一块 6.56 英寸 HD+ 120Hz LCD 面板，提供 5Mp 前置自拍摄像头；手机后置 13Mp 主摄和 2Mp 微距镜头。 该机搭载联发",
-     "source": "IT之家",
-     "zh": "“没有 Flyme 的魅族手机”魅蓝 30 开启预售，首发价 899 元起"
     },
     {
      "title": "OpenAI 计划于 2027 年初进行 IPO",
@@ -1946,34 +1954,18 @@ window.INDUSTRY_DATA = {
      "zh": "亚马逊欧洲站 KYC 审核要求法人地址证明后，德国法国老账号会被批量触发吗？"
     },
     {
-     "title": "沙特红人联盟佣金给到15%还倒亏，独立站投放成本该怎么算？",
-     "link": "https://www.baijing.cn/question/639365",
-     "pubDate": "Sat, 12 Dec 2026 02:08:36 +0000",
-     "summary": "独立站刚起量阶段，做中东美妆个护，团队5人，月投放预算约3万美元。Snapchat和TikTok投沙特、阿联酋，CPA从上线初期的8美元涨到现在的19美元，转化率只有0.9%。为了压获客成本，开了红人联盟，佣金给到15%加固定坑位费，结果红人带来的订单退款率接近三成，算上佣金和退货，单笔实际成本反而比纯投放还高。试过把佣金降到10%、只保留纯CPS合作，红人接单意愿明显下降，出单量掉了四成。现在卡在佣金比例和投放预算怎么分配上，想直接问结论：在中东做独立站，红人联盟的佣金上限该按什么标准定，才不至于把投放成本越摊越高？",
-     "source": "白鲸出海",
-     "zh": "沙特红人联盟佣金给到15%还倒亏，独立站投放成本该怎么算？"
-    },
-    {
      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
      "link": "https://blue-continuum.com/the-invention-of-immortality",
      "pubDate": "Sat, 12 Dec 2026 02:04:11 +0000",
-     "summary": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?id=50861843 Points: 9 # Comments: 0",
+     "summary": "Article URL: https://blue-continuum.com/the-invention-of-immortality Comments URL: https://news.ycombinator.com/item?id=50861843 Points: 10 # Comments: 0",
      "source": "Hacker News",
      "zh": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection"
-    },
-    {
-     "title": "Shopify 北美站转化率卡在 1.2%，结账页弃单六成是运费时效问题吗？",
-     "link": "https://www.baijing.cn/question/639364",
-     "pubDate": "Sat, 12 Dec 2026 01:41:54 +0000",
-     "summary": "独立站做宠物智能饮水机，主攻美国加拿大，团队 6 人，月广告预算约 3 万美元，起量阶段。Shopify 后台显示近 30 天加购转化 8.9%，但结账完成率只有 39%，整体转化率 1.2%，比三个月前的 1.8% 掉了三分之一。已经装了结账页插件做字段精简、也开了 Shop Pay，弃单邮件三封都跑了，回收率不到 5%。物流上现在美国海外仓发货 3-5 天妥投，加拿大从国内直发要 9-12 天，运费按实重算，客单价 89 美元的产品运费要 12-18 美元。回款走 Shopify Payments，账期 T+3 到 T+5。怀疑是加拿大时效和运费把整体转化拉下来了，但不确定该先补贴运费还是",
-     "source": "白鲸出海",
-     "zh": "Shopify 北美站转化率卡在 1.2%，结账页弃单六成是运费时效问题吗？"
     },
     {
      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
      "link": "https://eraofai.org/",
      "pubDate": "Sat, 12 Dec 2026 01:34:36 +0000",
-     "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 18 # Comments: 4",
+     "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 20 # Comments: 4",
      "source": "Hacker News",
      "zh": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
     },
@@ -1989,7 +1981,7 @@ window.INDUSTRY_DATA = {
      "title": "How Diplomats See the World",
      "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
      "pubDate": "Sat, 12 Dec 2026 01:09:04 +0000",
-     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 42 # Comments: 11",
+     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 47 # Comments: 11",
      "source": "Hacker News",
      "zh": "How Diplomats See the World"
     },
@@ -2258,6 +2250,54 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "吴晓求：建议对科创板、创业板大股东减持进一步加强约束 增加创造利润等要求",
+     "link": "https://stock.eastmoney.com/news/11134,202612123954190628.html",
+     "pubDate": "Sat, 12 Dec 2026 11:57:34 +0800",
+     "summary": "中国人民大学学术委员会副主任、国家金融研究院院长吴晓求今日在《财经》年会2027暨2026财富管理论坛上表示，大股东减持规则在此前已做了优化，但实践表明，对科创板和创业板的大股东还要再加以约束。“除了不能低于发行价、不能低于净资产等条件，可能还要增加一些创造利润的要求。” （文章来源：科创板日报）",
+     "source": "东方财富股票",
+     "zh": "吴晓求：建议对科创板、创业板大股东减持进一步加强约束 增加创造利润等要求"
+    },
+    {
+     "title": "天桥资本创始人：若历史模式重演 比特币可能跌至3万美元出头",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954190585.html",
+     "pubDate": "Sat, 12 Dec 2026 11:51:11 +0800",
+     "summary": "12月12日，财闻援引韩联社消息，美国对冲基金天桥资本（SkyBridge Capital）创始人安东尼·斯卡拉穆奇（Anthony Scaramucci）警告，若历史模式重演，比特币可能跌至3万美元初期水平。 斯卡拉穆奇在11日接受采访时表示：\"比特币正遭受市场厌弃，投资者恐慌性抛售可能导致其进入3万美元区间。\" 比特币去年10月曾创下12.6万美元历史高点，目前已较高点腰斩，近期维持在约4.7万美元。若要跌至3万美元初期，还需额外下跌约30%。考虑到比特币历史上曾多次经历高点回落超75%的剧烈调整，这一预测并非危言耸听。 彭博社指出，本轮下跌持续时间已为历史最长。比特币上次跌破4万美元为2",
+     "source": "东方财富股票",
+     "zh": "天桥资本创始人：若历史模式重演 比特币可能跌至3万美元出头"
+    },
+    {
+     "title": "华为徐直军：要有底线思维 提前做好AI关键供应产能准备和国产化替代",
+     "link": "https://finance.eastmoney.com/news/1355,202612123954190423.html",
+     "pubDate": "Sat, 12 Dec 2026 11:47:48 +0800",
+     "summary": "华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国 人工智能 战略落地。但面对未来技术发展和地缘政治的不确定性，若要实现共同的战略目标，我们还要面对三个关键挑战： 第一是供应资源挑战。AI需求大爆发，关键物料的用量倍速甚至几倍速增长，全球供应资源准备不足，物料、先进制程、底层装备等持续紧张，同时地缘政治和竞争还在不断加剧资源争夺，大家一定要有底线思维，提前做好产能准备和国产化替代，尤其是供应关键要素的持续、规模化供应能力和国产化替代，体系化构建端到端的产业链管理能力。供应未来将是我们的核心竞争力。 第二是先进性挑战。与西方大",
+     "source": "东方财富股票",
+     "zh": "华为徐直军：要有底线思维 提前做好AI关键供应产能准备和国产化替代"
+    },
+    {
+     "title": "日媒称华盛顿号航母返回日本",
+     "link": "https://finance.eastmoney.com/news/1959,202612123954189667.html",
+     "pubDate": "Sat, 12 Dec 2026 11:40:59 +0800",
+     "summary": "据日本朝日电视台报道，当地时间12月12日上午9时，美国海军“乔治·华盛顿”号核动力航空母舰抵达位于日本神奈川县的美军横须贺基地。据了解，“乔治·华盛顿”号于今年5月下旬驶离横须贺基地，随后在中东地区执行任务，此次是该航母时隔约7个月返回横须贺基地。 （文章来源：CCTV国际时讯）",
+     "source": "东方财富股票",
+     "zh": "日媒称华盛顿号航母返回日本"
+    },
+    {
+     "title": "岚图汽车换帅！蒋焘接棒，面前摆着三道难题",
+     "link": "https://finance.eastmoney.com/news/11223,202612123954190135.html",
+     "pubDate": "Sat, 12 Dec 2026 11:38:14 +0800",
+     "summary": "红星资本局12月12日消息，12月11日晚间， 岚图汽车 （07489.HK）在港交所发布公告，卢放因工作安排调整，自12月11日起辞任公司董事长、执行董事等职务，现任CEO 蒋焘接任董事长 。 此次人事调整完成后，蒋焘将同时担任 岚图汽车 董事长、党委书记、执行董事、总经理及CEO。摆在他面前的，是 岚图汽车 由盈转亏、增速放缓、高度依赖MPV单一车型 等问题。 卢放升任东风 汽车 核心高管 岚图 汽车 公告称，因工作安排调整，卢放已辞任公司董事长、执行董事等职务，蒋焘接任董事长，兼任岚图 汽车 战略规划与ESG委员会主席及提名委员会主席，并担任岚图汽车授权代表。相关人事变动均于12月11日",
+     "source": "东方财富股票",
+     "zh": "岚图汽车换帅！蒋焘接棒，面前摆着三道难题"
+    },
+    {
+     "title": "阿里健康与千问达成AI家庭健康管理战略合作",
+     "link": "https://finance.eastmoney.com/news/11231,202612123954189770.html",
+     "pubDate": "Sat, 12 Dec 2026 11:37:48 +0800",
+     "summary": "上证报中国证券网讯（记者何昕怡）12月10日，阿里健康宣布与千问达成战略合作：阿里健康自营供应链及履约能力将接入千问，同时，双方将共同构建健康管理与服务闭环的 AI智能体 。 据介绍，双方深度合作后，用户在千问进行健康问询时，可基于千问的记忆机制与人群分层能力，在对话框内获得贴合自身需求的药品、 保健品 、 医疗器械 选购服务，直接完成购买与配送。未来，双方还将在新药首发等场景探索联动。 千问作为 阿里巴巴 面向个人用户的AI助手，以AI交互能力服务超过3亿用户，是承接用户健康需求的重要入口。阿里健康则承担服务供给，凭借深厚的医药供给和远近场履约体系，可同时满足慢病用户的周期性购药与家庭急用药",
+     "source": "东方财富股票",
+     "zh": "阿里健康与千问达成AI家庭健康管理战略合作"
+    },
+    {
      "title": "“23*5”交易第一周，美股有哪些特点？",
      "link": "https://wallstreetcn.com/articles/3787945",
      "pubDate": "Sat, 12 Dec 2026 11:29:20 +0800",
@@ -2266,20 +2306,28 @@ window.INDUSTRY_DATA = {
      "zh": "“23*5”交易第一周，美股有哪些特点？"
     },
     {
-     "title": "完善稳市机制何以重要 | 经观社论",
-     "link": "http://www.eeo.com.cn/2026/1212/1122908.shtml",
-     "pubDate": "Sat, 12 Dec 2026 11:27:00 +0800",
-     "summary": "我们期待“资本市场稳市机制”尽快得以完善，由临时性举措转向制度性安排，从相机处置走向可预期、可持续的规范性处理模式，更好地保护投资者尤其是中小投资者的合法权益。",
-     "source": "经济观察网",
-     "zh": "完善稳市机制何以重要 | 经观社论"
+     "title": "从“备选”走向“主桌” RISC-V竞逐AI增量市场",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954189321.html",
+     "pubDate": "Sat, 12 Dec 2026 11:28:59 +0800",
+     "summary": "从 物联网 到 人工智能 、通用服务器，RISC-V（第五代精简指令集）正在向更广阔的应用空间拓展。在近日于上海张江举行的2026 RISC-V产业发展大会上，除了传统嵌入式系统，端侧AI与具身智能、服务器与高性能计算成为今年大会的一大亮点。 近年来，全球RISC-V芯片出货量正持续高速增长，产业正处于从标准确立走向规模落地的关键窗口期。数据显示，2025年全球RISC-V芯片出货达70亿颗、中国占46%，而中国RISC-V芯片产值仅占全国IC设计业销售额的3.1%。 多位业内人士认为， AI应用 的多样化需求，正为具备开放、可定制等特点的RISC-V打开增量空间，推动其从成本替代迈向高价值创",
+     "source": "东方财富资讯",
+     "zh": "从“备选”走向“主桌” RISC-V竞逐AI增量市场"
     },
     {
-     "title": "华熙生物的流量战争",
-     "link": "http://www.eeo.com.cn/2026/1212/1122877.shtml",
-     "pubDate": "Sat, 12 Dec 2026 11:17:36 +0800",
-     "summary": "为了保持市场规模，品牌要投入更多的营销费用，而作为费用主阵地的各类电商平台，回报率大幅降低，品牌由此陷入了“不投入则没有市场，有市场则没有利润”的恶性循环。赵燕称，华熙生物并不是反对流量，更不是放弃规模，而是反对没有合理经营回报、不能形成长期资产的低效投入。",
-     "source": "经济观察网",
-     "zh": "华熙生物的流量战争"
+     "title": "又一单先行赔付启动 晶华微涉嫌欺诈发行 国泰海通拟联手天健、德恒行动",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954189249.html",
+     "pubDate": "Sat, 12 Dec 2026 11:23:03 +0800",
+     "summary": "继 国海证券 拟为田野股份投资者先行赔付后，时隔一周，又一家券商公布先行赔付安排，这次是 国泰海通 。 12月11日晚间，科创板上市公司 晶华微 披露，公司因涉嫌欺诈发行、信息披露违法违规，面临1.1亿元罚款，股票可能被实施重大违法强制退市。 晶华微 于2022年7月登陆科创板，保荐机构、主承销商为原海通证券。 同日， 国泰海通 发布公告，拟出资设立 晶华微 事件相关先行赔付专项基金。一同表态的还有会计师事务所和律师事务所。 中介机构执业情况尚在核查，已经有了赔付安排。不过，值得关注的是， 国泰海通 在公告中还说明，参与设立专项基金不代表公司对晶华微涉嫌违法违规及可能面临的退市事宜负有责任。先",
+     "source": "东方财富资讯",
+     "zh": "又一单先行赔付启动 晶华微涉嫌欺诈发行 国泰海通拟联手天健、德恒行动"
+    },
+    {
+     "title": "国务院国资委：抓好新一轮国资国企改革方案实施",
+     "link": "https://finance.eastmoney.com/news/1344,202612123954187590.html",
+     "pubDate": "Sat, 12 Dec 2026 11:03:05 +0800",
+     "summary": "12月11日，国务院国资委党委召开扩大会议，传达学习习近平总书记在中央经济工作会议上的重要讲话精神，学习贯彻中央政治局会议和党外人士座谈会精神，紧密结合国资央企实际研究贯彻落实举措，强调要深入学习贯彻习近平经济思想，深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，自觉把思想和行动统一到党中央对形势的科学判断上来，以钉钉子精神抓好中央经济工作会议部署的贯彻落实，坚持稳中求进工作总基调，持续做强做优做大国有企业和国有资本，在稳就业、稳企业、稳市场、稳预期上主动作为，为推动经济持续向新向优向好发展提供更有力支撑，以实际行动迎接党的二十一大胜利召开。国务院国资委党委书记、主任程福波主持会议并讲",
+     "source": "东方财富资讯",
+     "zh": "国务院国资委：抓好新一轮国资国企改革方案实施"
     },
     {
      "title": "欧盟供应链去风险升级，哪些产品最先受到影响",
@@ -2290,20 +2338,12 @@ window.INDUSTRY_DATA = {
      "zh": "欧盟供应链去风险升级，哪些产品最先受到影响"
     },
     {
-     "title": "地方国资招标生变",
-     "link": "http://www.eeo.com.cn/2026/1212/1122751.shtml",
-     "pubDate": "Sat, 12 Dec 2026 10:37:01 +0800",
-     "summary": "过去，企业参加建设工程投标，可凭地方信用评价获得额外加分。依据上海市住房和城乡建设管理委员会（下称“上海市住建委”）2026年12月1日发布通知，自当日起，自当日起，在上海市建设市场信息服务平台（上海市公共资源交易平台建设工程招投标分平台）发布招标公告、资格预审公告的建设工程项目，暂停应用勘察、设计、监理、建筑业企业信用评价结果；招标文件或资格预审文件中设置的信用评价评审得分，统一按该项分值满分计取。",
-     "source": "经济观察网",
-     "zh": "地方国资招标生变"
-    },
-    {
-     "title": "170 套荒废别墅流拍，泰禾债务残局待解",
-     "link": "http://www.eeo.com.cn/2026/1212/1122809.shtml",
-     "pubDate": "Sat, 12 Dec 2026 10:35:46 +0800",
-     "summary": "北京顺义枫桥别墅170套房产第三次法拍流拍，起拍价10.9亿元、单价约1.13万元/平方米，较周边别墅折价明显。该资产涉及泰禾集团16亿元重组债务违约，存在土地证废止、产权分割受阻、部分建筑拆除及历史预售纠纷等硬伤，整体打包与高保证金门槛进一步劝退买家。泰禾逾期债务超666亿元，退市后资产处置艰难，折射出大宗问题资产在法拍市场中的去化困境。",
-     "source": "经济观察网",
-     "zh": "170 套荒废别墅流拍，泰禾债务残局待解"
+     "title": "临床试验乱象背后：谁来为受试者的安全“兜底”？",
+     "link": "https://insurance.eastmoney.com/news/1214,202612123954180697.html",
+     "pubDate": "Sat, 12 Dec 2026 10:50:27 +0800",
+     "summary": "“一份二三十页的知情同意书，几分钟就签完。” “病案上11处冒名签字，有的甚至发生在患者昏迷之后。” “用补贴、免费用药等好处诱导患者，甚至避重就轻地隐瞒风险。” …… 近日，央视网《锋面》栏目曝光了一系列临床试验乱象，引发行业讨论。国内资深药物警戒专家万帮喜参与过大大小小数十个临床试验项目，他在接受澎湃新闻记者采访时表示，一系列临床试验乱象最终指向的是一个灵魂拷问： 到底谁来真正保护受试者的安全 。 《中国新药注册临床试验进展年度报告（2025年）》显示，2025年我国药物临床试验登记总量 首次突破5000项 ，较2020年翻了一番。 “临床试验本质上是在未知中探寻药物安全性与有效性的过程。",
+     "source": "东方财富资讯",
+     "zh": "临床试验乱象背后：谁来为受试者的安全“兜底”？"
     },
     {
      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -2312,14 +2352,6 @@ window.INDUSTRY_DATA = {
      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
      "source": "MarketWatch",
      "zh": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
-    },
-    {
-     "title": "拟禁止在飞机上使用充电宝，民航局公开征求意见",
-     "link": "http://www.eeo.com.cn/2026/1212/1122788.shtml",
-     "pubDate": "Sat, 12 Dec 2026 10:26:12 +0800",
-     "summary": "12月11日，据中国民用航空局消息，中国民航局在征求有关单位意见的基础上，形成了《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》，现向社会公开征求意见。 其中提到，充电宝只能在手提行李中携带或随身携带，严禁在托运行李中携带；禁止携带未标明额定能量的充电宝；禁止携带漏液、鼓包、破损、变形等存在安全缺陷的充电宝；旅客所持境内购买的列入3C 认证范围的充电宝须取得 CCC 强制性产品认证；不得在机上...",
-     "source": "经济观察网",
-     "zh": "拟禁止在飞机上使用充电宝，民航局公开征求意见"
     },
     {
      "title": "英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累",
@@ -2336,14 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "AI商业化进入深水区，技术领先和用户增长之外，持续创造收入正成为更大的考验。 据《华尔街日报》近日获得的内部数据，OpenAI第四季度多项业务均未达到内部目标。 10月和11月，企业客户销售额环比仅增长1%，消费者业务增长6%，公司整体营收增速降至3%，较夏季和初秋明显放缓。其中，企业产品营收较目标低42%，是本季度业绩不及预期的主要体现。 增长放缓与GPT-6.2 Astra发布后的市场反响不佳密切相关。该模型未能有效带动用户支出增长，部分核心客户对其高级版本的消费较上一代模型同期大幅下降。与此同时，谷歌等竞争对手持续推出新模型，OpenAI此前获得的部分市场份额再次流失。 CEO Sam ",
      "source": "华尔街见闻",
      "zh": "四季度企业产品营收比目标低42%！OpenAI承认GPT-6.2 Astra“反响不佳”，寄望于GPT-6.3 Astra"
-    },
-    {
-     "title": "快递到付件盯上独居老人 代收链条待设闸",
-     "link": "http://www.eeo.com.cn/2026/1212/1122750.shtml",
-     "pubDate": "Sat, 12 Dec 2026 10:08:43 +0800",
-     "summary": "经济观察报记者采访国内快递企业的增值业务运营人士、北京一家顺丰网点的揽收负责人等了解到，这类针对独居老人的推销，依托快递代收货款，从下单到收款都在电商平台之外完成。",
-     "source": "经济观察网",
-     "zh": "快递到付件盯上独居老人 代收链条待设闸"
     },
     {
      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
@@ -2464,38 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "J-Star receives Nasdaq minimum shares deficiency notice"
-    },
-    {
-     "title": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall",
-     "link": "https://seekingalpha.com/news/4681895-kairos-pharma-gets-nyse-non-compliance-notice-over-equity-shortfall?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Fri, 11 Dec 2026 17:16:40 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Kairos Pharma gets NYSE non-compliance notice over equity shortfall"
-    },
-    {
-     "title": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-     "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-     "pubDate": "Fri, 11 Dec 2026 21:43:24 GMT",
-     "summary": "The agency first cleared Foundayo for weight management in April.",
-     "source": "CNBC",
-     "zh": "FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity"
-    },
-    {
-     "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-     "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-     "pubDate": "Fri, 11 Dec 2026 21:42:31 GMT",
-     "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-     "source": "CNBC",
-     "zh": "Principal outage: What to know as millions of customers can’t access 401(k)s"
-    },
-    {
-     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-     "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-     "pubDate": "Fri, 11 Dec 2026 21:41:41 GMT",
-     "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-     "source": "CNBC",
-     "zh": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider"
     }
    ]
   },

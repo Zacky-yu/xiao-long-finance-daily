@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 14:51:59",
+ "generated_at": "2026/12/12 15:12:09",
  "recent_days": 7,
  "industries": [
   {
@@ -850,6 +850,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "France considers 25 MW grid connections for hybrid solar and storage",
+     "link": "https://www.pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage/",
+     "pubDate": "Sat, 12 Dec 2026 07:00:00 +0000",
+     "summary": "France's energy regulator has backed a proposal to raise the connection threshold for hybrid solar and battery projects on medium-voltage distribution networks to 25 MW, while retaining a 17 MW limit on grid injections. The post France considers 25 MW grid connections for hybrid solar and storage ap",
+     "source": "pv magazine",
+     "zh": "France considers 25 MW grid connections for hybrid solar and storage"
+    },
+    {
      "title": "Spain allocates €581 million to 722 renewable energy projects",
      "link": "https://www.pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects/",
      "pubDate": "Sat, 12 Dec 2026 06:00:00 +0000",
@@ -1008,14 +1016,6 @@ window.INDUSTRY_DATA = {
      "summary": "The China Photovoltaic Industry Association (CPIA) says China's PV export value rose 16.9% year on year in the first 10 months of 2026 despite lower manufacturing output, while China Three Gorges has awarded about 5.24 GW in its first module procurement round for 2027. The post Chinese PV Industry B",
      "source": "pv magazine",
      "zh": "Chinese PV Industry Brief: PV exports up 16.9% as output falls"
-    },
-    {
-     "title": "EU cross-border tender backs eight solar projects in Finland, Bulgaria",
-     "link": "https://www.pv-magazine.com/2026/12/11/eu-cross-border-tender-backs-eight-solar-projects-in-finland-bulgaria/",
-     "pubDate": "Fri, 11 Dec 2026 13:00:00 +0000",
-     "summary": "The third round of the EU’s cross-border renewable energy program is investing €31.2 million ($33.8 million) across seven solar projects in Finland and one solar-plus-storage project in Bulgaria with a combined PV capacity of 500 MW. The post EU cross-border tender backs eight solar projects in Finl",
-     "source": "pv magazine",
-     "zh": "EU cross-border tender backs eight solar projects in Finland, Bulgaria"
     },
     {
      "title": "IMIP to develop 261MW solar PV plant in Indonesia",
@@ -1762,6 +1762,54 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "墨西哥海关现在查RFC这么严，没税号的包裹还能怎么发？",
+     "link": "https://www.baijing.cn/question/639383",
+     "pubDate": "Sat, 12 Dec 2026 07:01:53 +0000",
+     "summary": "上周一批发墨西哥城的手机配件，共340票，走的是专线小包，结果有60多票在清关环节被卡，货代反馈是收件人RFC税号与申报信息不匹配，要求补税号或退运。我们做3C配件独立站，墨西哥站刚起量两个月，日均40单左右，团队5个人，之前一直用货代的双清包税渠道，没太在意RFC。现在货代说墨西哥海关对RFC校验收紧了，没税号的包裹查验率明显上升。已经试过让客人在下单时补填RFC，但转化率掉了差不多15%，很多客人根本没有税号。卡在既要合规又不能把下单门槛抬太高这一步，想问下现在墨西哥发货RFC这块的合规底线到底怎么把握？",
+     "source": "白鲸出海",
+     "zh": "墨西哥海关现在查RFC这么严，没税号的包裹还能怎么发？"
+    },
+    {
+     "title": "Taiwan approves Qualcomm&apos;s ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News)",
+     "link": "https://www.techmeme.com/261212/p7#a261212p7",
+     "pubDate": "Sat, 12 Dec 2026 02:00:01 -0500",
+     "summary": "Bryan Chou / Taiwan News : Taiwan approves Qualcomm's ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices &nbsp; &mdash;&nbsp; Qualcomm to acquire all shares of Taiwan-based startup, whose eye-tracking technology is designed ",
+     "source": "Techmeme",
+     "zh": "Taiwan approves Qualcomm&apos;s ~$78M acquisition of New Taipei-based Ganzin Technology, which develops eye-tracking modules and software for wearable devices (Bryan Chou/Taiwan News)"
+    },
+    {
+     "title": "TikTok Shop 英国本土店放量后，VAT 和广告投放成本怎么一起算才不亏？",
+     "link": "https://www.baijing.cn/question/639382",
+     "pubDate": "Sat, 12 Dec 2026 06:53:54 +0000",
+     "summary": "我们做英国本土店，团队 6 个人，主推家居收纳，月广告预算约 1.2 万英镑，TikTok Ads 的 CPA 从 8 英镑涨到 14 英镑，起量后单量翻倍但利润反而变薄。已经试过把预算往 Spark Ads 和达人短视频倾斜，也核算过 VAT 注册后的进项抵扣，但卡在广告费、平台佣金和进口 VAT 三者叠加后，到底该按含税还是不含税口径算单件毛利。现在放量就亏、不放量又压不住 CPA，想直接问：英国本土店在投放成本上升阶段，判断一个 SKU 是否继续放量的税务与成本核算标准是什么？",
+     "source": "白鲸出海",
+     "zh": "TikTok Shop 英国本土店放量后，VAT 和广告投放成本怎么一起算才不亏？"
+    },
+    {
+     "title": "Counterpoint: Huawei&apos;s HiSilicon doubled its global smartphone chipset share YoY to 6% in Q3, driven by flagship models like the Kirin 9050 Pro-powered Mate 90 (Iris Deng/South China Morning Post)",
+     "link": "https://www.techmeme.com/261212/p6#a261212p6",
+     "pubDate": "Sat, 12 Dec 2026 01:50:00 -0500",
+     "summary": "Iris Deng / South China Morning Post : Counterpoint: Huawei's HiSilicon doubled its global smartphone chipset share YoY to 6% in Q3, driven by flagship models like the Kirin 9050 Pro-powered Mate 90 &nbsp; &mdash;&nbsp; Huawei Technologies' chip design arm, HiSilicon, doubled its global smartphone c",
+     "source": "Techmeme",
+     "zh": "Counterpoint: Huawei&apos;s HiSilicon doubled its global smartphone chipset share YoY to 6% in Q3, driven by flagship models like the Kirin 9050 Pro-powered Mate 90 (Iris Deng/South China Morning Post)"
+    },
+    {
+     "title": "中国耗费10年，终于在东南亚打穿了一个半岛",
+     "link": "https://www.huxiu.com/article/4912964.html?f=rss",
+     "pubDate": "Sat, 12 Dec 2026 14:50:00 +0800",
+     "summary": "本文来自微信公众号： 地球知识局 ，文字：杔格，原文标题：《刚刚，中国耗费10年，终于在东南亚打穿了一个半岛！》，头图来自：杔格 这次，中国在东南亚&ldquo;劈开&rdquo;大山，&ldquo;打穿&rdquo;两洋，连接了印度洋和太平洋。 是什么&ldquo;超级工程&rdquo;，让中国耗费了10年？ 这就是马来西亚东海岸铁路（ECRL），简称：马东铁。 ▼ 从更大的视角看，马东铁其实也是泛亚铁路网的一部分。 它将如何改变这个国家？对中国又意味着什么？ 我们专程走遍了整条线路，今天就给大家详细介绍下。 今天，2026年12月12日6时45分，随着首发列车K22次动车组列车 （动力集中",
+     "source": "虎嗅",
+     "zh": "中国耗费10年，终于在东南亚打穿了一个半岛"
+    },
+    {
+     "title": "“世界最大数码相机”鲁宾天文台正式启用：32 亿像素“宇宙电影”开拍，十年巡天瞄准暗物质与近 5 万颗新小行星",
+     "link": "https://www.ithome.com/1/040/936.htm",
+     "pubDate": "Sat, 12 Dec 2026 06:43:23 GMT",
+     "summary": "IT之家 12 月 12 日消息，据新华社今日报道，配备目前世界最大数码相机的薇拉 · 鲁宾天文台于当地时间 12 月 11 日在智利北部科金博大区帕琼山山顶正式启用。 智利总统何塞 · 安东尼奥 · 卡斯特出席启用仪式，美国能源部与国家科学基金会代表共同参加了当天的活动。 卡斯特在仪式上表示，过去人类拥有的始终是宇宙的静态照片，而鲁宾天文台持续积累的多年观测数据，将形成一部意义非凡的“宇宙电影”。他称“第一部宇宙电影将在智利拍摄”，并将该项目描述为一项面向全人类的科学合作。 鲁宾天文台由美国能源部与国家科学基金会共同资助，日常运营由 NSF NOIRLab 与 SLAC 国家加速器实验室承担",
+     "source": "IT之家",
+     "zh": "“世界最大数码相机”鲁宾天文台正式启用：32 亿像素“宇宙电影”开拍，十年巡天瞄准暗物质与近 5 万颗新小行星"
+    },
+    {
      "title": "月之暗面 Kimi 与华为昇腾完成 K3.1 Pro 超节点训推适配",
      "link": "https://www.ithome.com/1/040/929.htm",
      "pubDate": "Sat, 12 Dec 2026 06:40:32 GMT",
@@ -1800,14 +1848,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： AI Dancer ，作者：薛定谔的爆米花，原文标题：《起底今年最赚钱的 AI 应用公司：Higgsfield》 导语：过去两年，AI行业最焦灼的争论只有一个，钱到底会被底层大模型公司赚走，还是会被下游应用和Agent赚走？ 在文本和通用大模型赛道，这个问题或许还没到终局；但在视频生成赛道，胜负的天平已经率先发生了剧烈倾斜。 最好的样本，是一家总部挂在旧金山、大部分团队在哈萨克斯坦阿拉木图的公司—Higgsfield。正式产品上线20个月，它的年化营收运行率（ARR）已冲破15亿美元，新一轮融资估值接近150亿美元，把高盛、DST Global、英伟达、TCV、Accel",
      "source": "虎嗅",
      "zh": "起底今年最赚钱的AI 应用公司：Higgsfield"
-    },
-    {
-     "title": "中国耗费10年，终于在东南亚打穿了一个半岛",
-     "link": "https://www.huxiu.com/article/4912964.html?f=rss",
-     "pubDate": "Sat, 12 Dec 2026 14:35:43 +0800",
-     "summary": "本文来自微信公众号： 地球知识局 ，作者：地球知识局，原文标题：《刚刚，中国耗费10年，终于在东南亚打穿了一个半岛！》 中国太狠了，在东南亚打穿了一个半岛！ 这次，中国在东南亚“劈开”大山，“打穿”两洋，连接了印度洋和太平洋。 是什么“超级工程”，让中国耗费了10年？ 这就是马来西亚东海岸铁路（ECRL），简称：马东铁。 ▼ 从更大的视角看，马东铁其实也是泛亚铁路网的一部分。 它将如何改变这个国家？对中国又意味着什么？ 我们专程走遍了整条线路，今天就给大家详细介绍下。 点击下方，观看视频 总图附在视频号评论区，有需要的可以自取▼ 同时，我们就在第一现场，乘坐了首发列车，目前已经抵达本次列车终点",
-     "source": "虎嗅",
-     "zh": "中国耗费10年，终于在东南亚打穿了一个半岛"
     },
     {
      "title": "Mercor denies selling reasoning \"traces\" of frontier US models to Chinese labs, and says it&apos;s winding down its China business, which is <1% of its revenue (The Economist)",
@@ -1890,14 +1930,6 @@ window.INDUSTRY_DATA = {
      "zh": "中央经济工作会议简评：别等楼市大招了，2027年真正的“灰犀牛”已经浮出水面"
     },
     {
-     "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
-     "link": "https://www.ithome.com/1/040/900.htm",
-     "pubDate": "Sat, 12 Dec 2026 06:07:39 GMT",
-     "summary": "IT之家 12 月 12 日消息，由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布， 呼吁 Anthropic 与 OpenAI 调整近期出台的限制措施 ，在严格防滥用保障下， 向密码学界开放最先进的 AI 模型。 声明指出，两家公司此前表示， AI 的进步已暴露出部分保护数字基础设施的加密技术存在弱点 ，并因此宣布限制其模型用于研究广泛使用的加密技术安全性。 联署者认为，寻找漏洞对设计安全的密码学、保护依赖它的系统都至关重要，现行限制已经阻碍了这项工作。 声明强调，公众既有理由防止攻击者利用前沿模型入侵关键系统，也同样需要防御者抢在攻击者之前发现并修复漏洞。由",
-     "source": "IT之家",
-     "zh": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型"
-    },
-    {
      "title": "南非独立站订单妥投超12天，新规后物流时效还能怎么压？",
      "link": "https://www.baijing.cn/question/639379",
      "pubDate": "Sat, 12 Dec 2026 06:00:34 +0000",
@@ -1968,38 +2000,6 @@ window.INDUSTRY_DATA = {
      "summary": "Wall Street Journal : A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank &nbsp; &mdash;&nbsp; Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank's Masayoshi Son&nbsp; &mdas",
      "source": "Techmeme",
      "zh": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank (Wall Street Journal)"
-    },
-    {
-     "title": "Australia&apos;s largest grocer Woolworths faces store supply shortages after shutting systems and its site this week following a second cyberattack this month (Carmeli Argana/Bloomberg)",
-     "link": "https://www.techmeme.com/261212/p1#a261212p1",
-     "pubDate": "Sat, 12 Dec 2026 00:35:01 -0500",
-     "summary": "Carmeli Argana / Bloomberg : Australia's largest grocer Woolworths faces store supply shortages after shutting systems and its site this week following a second cyberattack this month &nbsp; &mdash;&nbsp; Woolworths Group Ltd. is facing shortfalls in its grocery supplies in some stores around Austra",
-     "source": "Techmeme",
-     "zh": "Australia&apos;s largest grocer Woolworths faces store supply shortages after shutting systems and its site this week following a second cyberattack this month (Carmeli Argana/Bloomberg)"
-    },
-    {
-     "title": "中国人形机器人，会重演无人机的“大疆时刻”吗？",
-     "link": "https://www.tmtpost.com/8238044.html",
-     "pubDate": "Sat, 12 Dec 2026 13:31:37 +0800",
-     "summary": "下个月，当中国厂商把最新款运到CES，按美国FCC新规，不仅在美商业销售被彻底叫停，连现场开机演示都面临极高合规风险。",
-     "source": "钛媒体",
-     "zh": "中国人形机器人，会重演无人机的“大疆时刻”吗？"
-    },
-    {
-     "title": "英国站仓储配送吃掉三成售价，选品和备货该怎么调？",
-     "link": "https://www.baijing.cn/question/639377",
-     "pubDate": "Sat, 12 Dec 2026 05:29:06 +0000",
-     "summary": "做家居收纳类目，英国站刚起量三个月，日单60上下，团队5人。FBA仓储加配送费算下来占到售价的31%，其中大件长边超40cm的SKU配送费比同类小件高出一倍多。现在备货靠国内集运拼柜，一次发两个月的量，退货率8%左右，退回来的货重新入仓还要再贴一笔处理费。试过把两三个SKU改小包装降尺寸段，配送费降了一点但客单价也跟着掉。卡在选品阶段怎么提前算清英仓配成本、备货批量该压到多小才不压库存又不缺货，这个取舍你们按什么标准定？",
-     "source": "白鲸出海",
-     "zh": "英国站仓储配送吃掉三成售价，选品和备货该怎么调？"
-    },
-    {
-     "title": "日本手游预约期买量，素材和投放节奏该怎么配才能压住CPI？",
-     "link": "https://www.baijing.cn/question/639376",
-     "pubDate": "Sat, 12 Dec 2026 05:17:05 +0000",
-     "summary": "我们是一款二次元卡牌手游，刚进日本预约期两周，团队12人，月投放预算约40万人民币，主要跑Google UAC和Meta，预约页转化率1.8%，CPI从最初18元涨到32元，量还没起来。素材试过静态立绘和15秒PV，PV点击率好但预约转化差。现在卡在要不要提前放大预算冲预约量，还是先优化素材和落地页再放量，怕后期上线买量成本更高。想请教有日本预约期经验的同行，这个阶段预算节奏和素材组合怎么取舍？",
-     "source": "白鲸出海",
-     "zh": "日本手游预约期买量，素材和投放节奏该怎么配才能压住CPI？"
     }
    ]
   },
@@ -2258,28 +2258,20 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "利率与AI，2027年市场的双重考验",
+     "link": "https://wallstreetcn.com/articles/3787951",
+     "pubDate": "Sat, 12 Dec 2026 14:46:08 +0800",
+     "summary": "利率居高不下与AI投资回报存疑，正成为美国经济2027年面临的两大潜在风险。 阿波罗全球管理公司首席经济学家Torsten Slok在最新发布的2027年展望报告中指出， 市场普遍预计明年美国经济增长约2%、通胀维持在3%左右，但这一基准情景面临两大考验：能源供应、财政赤字和债券供需变化可能使利率长期维持高位；与此同时，AI投资规模持续膨胀，但终端需求和实际回报尚未跟上。 在油市方面，霍尔木兹海峡通行量骤降，全球能源库存持续消耗，美国战略石油储备已降至1980年代以来最低水平。一旦出现新的供应冲击，油价和通胀可能面临更大上行压力。 AI领域的隐忧则在于投资与回报之间的落差。数据中心建设持续扩张",
+     "source": "华尔街见闻",
+     "zh": "利率与AI，2027年市场的双重考验"
+    },
+    {
      "title": "智驾收费争议再起，成本重压下艰难的选择题",
      "link": "http://www.eeo.com.cn/2026/1212/1123173.shtml",
      "pubDate": "Sat, 12 Dec 2026 14:25:41 +0800",
      "summary": "在用户已经为汽车智驾相关硬件付费的前提下，软件订阅模式要跑通，面对的是长期以来软件免费的用户消费习惯，这并非一朝一夕能改变的。",
      "source": "经济观察网",
      "zh": "智驾收费争议再起，成本重压下艰难的选择题"
-    },
-    {
-     "title": "地产老将转行卖果汁 5年超百万地产人离场：王石开训练馆 四川地产大亨抄底酒厂",
-     "link": "https://stock.eastmoney.com/news/11219,202612123954211072.html",
-     "pubDate": "Sat, 12 Dec 2026 14:24:57 +0800",
-     "summary": "“地产行业已经彻彻底底翻篇了。”林少洲在接受时代财经采访时表示。 近日，这位昔日明星职业经理人再度走入公众视野。时代财经了解到， 阳光100中国 （02608.HK）前CEO 林少洲与饮品品牌鲜绿园签署战略合作协议 ，双方合作成立特通事业部，共同拓展渠道市场，覆盖经销商、大B（大型企事业客户）、社群、商超、 餐饮 及其他特通客户。未来，双方还将在品牌升级和新产品研发等方面展开合作。 根据鲜绿园官网，鲜绿园由新交所主板上市公司中华食品工业集团（T4B.SI）全资控股，主要从事枇杷汁饮料的研发、生产和销售，首款瓶装果汁于2010年正式推向市场，是国内枇杷汁市场的龙头企业。中华食品工业集团公告显示，",
-     "source": "东方财富资讯",
-     "zh": "地产老将转行卖果汁 5年超百万地产人离场：王石开训练馆 四川地产大亨抄底酒厂"
-    },
-    {
-     "title": "特朗普喊话要求降息？美联储理事：总统的邮件“我看完就删了”",
-     "link": "https://stock.eastmoney.com/news/11722,202612123954209529.html",
-     "pubDate": "Sat, 12 Dec 2026 14:12:17 +0800",
-     "summary": "如果你收到美国总统要求下调基准利率的 电子 邮件，会做出什么反应？ 美联储理事克里斯托弗·沃勒理事对此的回答是：他看完邮件后就删掉了。 特朗普的邮件被“看完就删了” 本周，美联储宣布加息25个基点，并对外释放强劲鹰派信号，促使华尔街大幅加强了对美联储明年加息前景的预期。 这一决定引发美国总统特朗普的强烈不满，他在利率决议会前和会后都公开指责了美联储的决定，其助手还直接向美联储理事们发送邮件，要求美联储尽快降息。 然而，特朗普的施压似乎并没有对美联储官员们产生实质性影响。 美东时间周五，美联储理事克里斯托弗·沃勒回应称，他的确收到了特朗普总统发来的邮件，但看完邮件后，他认为，总统并没有提出什么新",
-     "source": "东方财富资讯",
-     "zh": "特朗普喊话要求降息？美联储理事：总统的邮件“我看完就删了”"
     },
     {
      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
@@ -2298,30 +2290,6 @@ window.INDUSTRY_DATA = {
      "zh": "A pro-business mayor is shaking up France’s presidential race"
     },
     {
-     "title": "调整就是机会！超500亿资金借ETF进场 这个板块更是被百亿资金加仓",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954207428.html",
-     "pubDate": "Sat, 12 Dec 2026 13:55:20 +0800",
-     "summary": "本周主要股指涨跌互现，沪深两市股票型ETF和跨境型ETF合计净流入524.85亿元。 行业主题上看，科创 半导体 相关ETF被资金看好，而 煤炭 、证券相关ETF被资金抛售。 超500亿资金借道ETF进场 本周沪深两市成交7.94万亿元，其中沪市成交3.82万亿元，深市成交4.12万亿元。截至最新收盘，沪指报收于3629.1点，全周上涨0.29%，深证成指报收于10684.36点，全周下跌0.16%。 Wind数据显示，本周沪深两市股票型ETF和跨境型ETF合计净流入524.85亿元，宽基指数ETF净流入404亿元，行业主题ETF净流出169亿元。 细分来看，主要宽基指数整体资金申赎统计显示，",
-     "source": "东方财富资讯",
-     "zh": "调整就是机会！超500亿资金借ETF进场 这个板块更是被百亿资金加仓"
-    },
-    {
-     "title": "电影《狂徒末路》剧组违规调用警力 公安部新闻传媒中心严正声明",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954201028.html",
-     "pubDate": "Sat, 12 Dec 2026 13:35:31 +0800",
-     "summary": "12月12日，公安部新闻 传媒 中心发布严正声明称，该中心近期获悉， 电影《狂徒末路》剧组冒用该中心名义，持《关于商请支持电影 拍摄工作的函》这一虚假文件，违规调用警力，严重损害公安部新闻 传媒 中心声誉。 经查，《关于商请支持电影 拍摄工作的函》为虚假文件，公章亦系伪造。 传媒 中心从未制作、签发该文件，也不是该影片指导单位，从未参与该影片任何摄制工作。 任何单位或个人以公安部新闻传媒中心名义，使用上述文件或类似文件开展的相关活动，均属冒用行为，与传媒中心无关。 鉴于电影《狂徒末路》剧组虚假发函造成的不良影响，公安部新闻传媒中心将依法追究其法律责任。 （文章来源：财联社）",
-     "source": "东方财富资讯",
-     "zh": "电影《狂徒末路》剧组违规调用警力 公安部新闻传媒中心严正声明"
-    },
-    {
-     "title": "AI新云服务商突然集体跳水！资金抛售！美股这一赛道发生了啥？",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954197989.html",
-     "pubDate": "Sat, 12 Dec 2026 13:27:58 +0800",
-     "summary": "AI新云服务商，股价集体大跌。 AI新云（Neocloud）服务商的“利空”消息正密集发酵。当地时间周五，美股三大AI新云服务商股价集体跳水，截至收盘，CoreWeave跌超7%，Nebius跌超6%，IREN大跌超12%。 从消息面看，AI新云服务商压力主要来自 英伟达 芯片出租方案、 纳斯达克 100指数调整以及 博通 对新云合作的最新表态。 日前， 英伟达 提出向外国客户出租芯片的方案，被视为新云企业的额外风险。该业务模式与新云公司采用的模式存在一定重叠，但目前尚不清楚该商业模式何时正式落地。一位新云厂商顾问称，对部分服务商而言， 租赁 可能只是可选方案，而非强制要求。 此外， 纳斯达克",
-     "source": "东方财富资讯",
-     "zh": "AI新云服务商突然集体跳水！资金抛售！美股这一赛道发生了啥？"
-    },
-    {
      "title": "华为徐直军：2026年公司经营规模有望突破万亿元，昇腾发货量突破百万",
      "link": "http://www.eeo.com.cn/2026/1212/1123081.shtml",
      "pubDate": "Sat, 12 Dec 2026 13:26:20 +0800",
@@ -2336,14 +2304,6 @@ window.INDUSTRY_DATA = {
      "summary": "据央视新闻报道，记者从今天召开的2026年全国医疗保障工作会议上获悉，国家医保局持续深化医保基金管理突出问题专项整治。截至11月底，共检查定点医药机构65万家，追回医保基金312亿元。 2025年以来，国家医保局运用药品追溯码全链条治理倒卖“回流药”，处理违法违规机构6.2万家，涉案金额超30亿元。国家医保局表示，力争用3年时间让医保定点医药机构成为价格公开、扫码追溯、无“回流药”的放心购药场所。对于倒卖“回...",
      "source": "经济观察网",
      "zh": "国家医保局：追溯码严打“回流药”"
-    },
-    {
-     "title": "美参议院通过拨款法案 待特朗普签署即可避免政府“停摆”",
-     "link": "https://finance.eastmoney.com/news/1344,202612123954195070.html",
-     "pubDate": "Sat, 12 Dec 2026 13:21:57 +0800",
-     "summary": "美国国会参议院通过一项拨款法案，为避免联邦政府在圣诞节期间陷入停摆扫清国会层面最后一道障碍。 法新社报道，美国参议院星期五（12月11日）晚上通过避免政府停摆的拨款法案，此时距离现行临时拨款法案到期仅剩数小时。 根据新的拨款法案，大多数联邦机构将获得维持运作到明年3月19日的资金；退伍军人项目、军事建设以及国会本身运作，也将获得全年经费支持。 国会众议院本周早些时候已通过这项拨款法案。 法案现提交到总统特朗普处等待签署生效，他此前已表示会予以支持。 （文章来源：国是直通车）",
-     "source": "东方财富资讯",
-     "zh": "美参议院通过拨款法案 待特朗普签署即可避免政府“停摆”"
     },
     {
      "title": "AI是“皇帝的新装”？知名空头查诺斯：会有赢家，但基建狂热或重演互联网泡沫",
@@ -2458,14 +2418,6 @@ window.INDUSTRY_DATA = {
      "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
     },
     {
-     "title": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点",
-     "link": "https://wallstreetcn.com/articles/3787940",
-     "pubDate": "Sat, 12 Dec 2026 09:45:19 +0800",
-     "summary": "周五多位美联储官员表明强硬立场，无论来自政治层面的压力如何，货币政策路径将由数据主导。 美联储理事沃勒（Christopher Waller）周五表示，他收到了特朗普要求美联储降息的邮件，但看完后便将其删除，并 警告若在此时听从降息呼吁，反而会刺激需求并恶化通胀，最终推高美国国债收益率及抵押贷款等长期借贷成本。 沃勒表示，此前曾考虑支持更大幅度的加息，但美联储最新公布的鹰派点阵图已经释放出进一步收紧货币政策的信号，因此他最终支持仅加息25个基点。 沃勒指出，市场对明年1月加息的定价概率推升至约75%。 在他看来，12月和明年1月分别加息25个基点，对金融环境的实际收紧效应与12月一次性加息50",
-     "source": "华尔街见闻",
-     "zh": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点"
-    },
-    {
      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 01:31:00 GMT",
@@ -2496,6 +2448,54 @@ window.INDUSTRY_DATA = {
      "summary": "",
      "source": "Seeking Alpha",
      "zh": "Gold Reserve files complaint against UAE-owned company to defend Venezuela mine"
+    },
+    {
+     "title": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack",
+     "link": "https://seekingalpha.com/news/4681898-pan-american-energy-defines-nearly-12m-tonnes-of-lithium-resources-at-big-mack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:43:14 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Pan American Energy defines nearly 1.2M tonnes of lithium resources at Big Mack"
+    },
+    {
+     "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+     "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:33:00 GMT",
+     "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+     "source": "MarketWatch",
+     "zh": "19 stocks that were up at least 5% as the S&P 500 sank this week"
+    },
+    {
+     "title": "NeoTerrex closes $630.04K in first tranche of offering",
+     "link": "https://seekingalpha.com/news/4681896-neoterrex-closes-63004k-in-first-tranche-of-offering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:32:28 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "NeoTerrex closes $630.04K in first tranche of offering"
+    },
+    {
+     "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+     "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+     "pubDate": "Fri, 11 Dec 2026 22:29:18 GMT",
+     "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+     "source": "CNBC",
+     "zh": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens"
+    },
+    {
+     "title": "BioMarin wins FDA nod to expand Pompe therapy in adolescents",
+     "link": "https://seekingalpha.com/news/4681897-biomarin-wins-fda-nod-to-expand-pompe-therapy-in-adolescents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Fri, 11 Dec 2026 17:27:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "BioMarin wins FDA nod to expand Pompe therapy in adolescents"
+    },
+    {
+     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+     "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+     "pubDate": "Fri, 11 Dec 2026 22:27:00 GMT",
+     "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
+     "source": "MarketWatch",
+     "zh": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue."
     }
    ]
   },

@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/12 22:52:01",
+ "generated_at": "2026/12/12 23:12:11",
  "recent_days": 7,
  "industries": [
   {
@@ -842,6 +842,14 @@ window.INDUSTRY_DATA = {
    "total": 9,
    "items": [
     {
+     "title": "California’s 300 MW of Customer Load Wasn’t 300 MW of Grid Flexibility",
+     "link": "https://cleantechnica.com/2026/12/12/californias-300-mw-of-customer-load-wasnt-300-mw-of-grid-flexibility/",
+     "pubDate": "Sat, 12 Dec 2026 14:57:02 +0000",
+     "summary": "California’s Enersponse evaluation shows why customer load, estimated demand response and planning capability are different measures of grid flexibility. The post California’s 300 MW of Customer Load Wasn’t 300 MW of Grid Flexibility appeared first on CleanTechnica .",
+     "source": "CleanTechnica",
+     "zh": "California’s 300 MW of Customer Load Wasn’t 300 MW of Grid Flexibility"
+    },
+    {
      "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
      "link": "https://www.pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain/",
      "pubDate": "Sat, 12 Dec 2026 10:00:00 +0000",
@@ -928,14 +936,6 @@ window.INDUSTRY_DATA = {
      "summary": "Following up on my report on BYD’s passenger vehicle sales in November, let’s have a look at the company’s commercial vehicle sales. Starting with the buses, BYD had a bug surge in sales in November. With 1,160 electric buses delivered, the company saw a 93.3% increase month over month (600 ... [con",
      "source": "CleanTechnica",
      "zh": "BYD’s Electric Bus Sales Soar 232%"
-    },
-    {
-     "title": "BYD Approaching Record Sales Results",
-     "link": "https://cleantechnica.com/2026/12/11/byd-approaching-record-sales-results/",
-     "pubDate": "Sat, 12 Dec 2026 03:04:05 +0000",
-     "summary": "BYD passenger vehicle sales rose very slightly in November, but that hides that there were actually huge changes underneath the surface. First, let’s have a look at the passenger vehicle sales chart, and then we’ll dig into those big changes. BYD had 493,087 passenger vehicle sales in November. Look",
-     "source": "CleanTechnica",
-     "zh": "BYD Approaching Record Sales Results"
     },
     {
      "title": "The Harsh Economics Behind Venezuela’s Oil Comeback",
@@ -1090,6 +1090,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease",
+     "link": "https://www.genengnews.com/topics/genome-editing/red-wave-new-study-shows-blood-exchange-benefits-adults-with-sickle-cell-disease/",
+     "pubDate": "Sat, 12 Dec 2026 15:00:05 +0000",
+     "summary": "About one-third of adults with SCD develop pulmonary hypertension, chronic kidney disease, or both, which puts them at higher risk of hospitalization and death. Led by investigators at the University of Maryland School of Medicine, the study reports a 34% reduction in hospitalizations, deaths, and e",
+     "source": "GEN",
+     "zh": "Red Wave: New Study Shows Blood Exchange Benefits Adults with Sickle Cell Disease"
+    },
+    {
+     "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+     "link": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+     "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
+     "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+     "source": "STAT News",
+     "zh": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results"
+    },
+    {
      "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
      "link": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
      "pubDate": "Sat, 12 Dec 2026 13:01:23 +0000",
@@ -1202,14 +1218,6 @@ window.INDUSTRY_DATA = {
      "zh": "STAT+: BioNTech’s deal with founders’ new startup falls apart"
     },
     {
-     "title": "STAT+: Up and down the ladder: The latest comings and goings",
-     "link": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
-     "pubDate": "Fri, 11 Dec 2026 14:53:36 +0000",
-     "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
-     "source": "STAT News",
-     "zh": "STAT+：上下阶梯：最新动态"
-    },
-    {
      "title": "This week in charts: the year in biotech M&A and IPOs",
      "link": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
      "pubDate": "Fri, 11 Dec 2026 07:00:00 -0500",
@@ -1258,14 +1266,6 @@ window.INDUSTRY_DATA = {
      "zh": "Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis"
     },
     {
-     "title": "Epigenomics Hits the Mark",
-     "link": "https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/",
-     "pubDate": "Thu, 10 Dec 2026 18:08:10 +0000",
-     "summary": "Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineering and Biotechnology News .",
-     "source": "GEN",
-     "zh": "Epigenomics Hits the Mark"
-    },
-    {
      "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
      "link": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
      "pubDate": "Thu, 10 Dec 2026 11:58:00 -0500",
@@ -1289,6 +1289,14 @@ window.INDUSTRY_DATA = {
    "accent": "#8b5cf6",
    "total": 6,
    "items": [
+    {
+     "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+     "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
+     "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
+     "summary": "Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.",
+     "source": "Space.com",
+     "zh": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?"
+    },
     {
      "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026",
@@ -1352,14 +1360,6 @@ window.INDUSTRY_DATA = {
      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright ",
      "source": "NASA",
      "zh": "Historical Wind Tunnel Gallery"
-    },
-    {
-     "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
-     "link": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
-     "pubDate": "Fri, 11 Dec 2026 19:00:00 +0000",
-     "summary": "Happy Hanukkah!",
-     "source": "Space.com",
-     "zh": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)"
     },
     {
      "title": "Basic Object Motion",
@@ -1754,6 +1754,14 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios)",
+     "link": "https://www.techmeme.com/261212/p12#a261212p12",
+     "pubDate": "Sat, 12 Dec 2026 09:55:47 -0500",
+     "summary": "Will Maddox / Axios : Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments &nbsp; &mdash;&nbsp; Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brai",
+     "source": "Techmeme",
+     "zh": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments (Will Maddox/Axios)"
+    },
+    {
      "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
      "link": "https://www.ithome.com/1/041/048.htm",
      "pubDate": "Sat, 12 Dec 2026 14:40:06 GMT",
@@ -1797,7 +1805,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
      "link": "https://github.com/Azzurriii/egron",
      "pubDate": "Sat, 12 Dec 2026 14:06:24 +0000",
-     "summary": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://github.com/Azzurriii/egron Comments URL: https://news.ycombinator.com/item?id=50865651 Points: 7 # Comments: 3",
      "source": "Hacker News",
      "zh": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
     },
@@ -1877,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Which UK city leaves you with the most money after rent?",
      "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
      "pubDate": "Sat, 12 Dec 2026 12:44:34 +0000",
-     "summary": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 Comments URL: https://news.ycombinator.com/item?id=50865159 Points: 18 # Comments: 20",
+     "summary": "Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026 Comments URL: https://news.ycombinator.com/item?id=50865159 Points: 21 # Comments: 23",
      "source": "Hacker News",
      "zh": "Which UK city leaves you with the most money after rent?"
     },
@@ -1909,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "What the Old Internet Was and Why It Was Better",
      "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
      "pubDate": "Sat, 12 Dec 2026 11:29:24 +0000",
-     "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 37 # Comments: 26",
+     "summary": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 43 # Comments: 38",
      "source": "Hacker News",
      "zh": "What the Old Internet Was and Why It Was Better"
     },
@@ -1917,7 +1925,7 @@ window.INDUSTRY_DATA = {
      "title": "Majority of proposed data centres in Texas do not have customers",
      "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
      "pubDate": "Sat, 12 Dec 2026 11:27:47 +0000",
-     "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 47 # Comments: 22",
+     "summary": "Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914 Comments URL: https://news.ycombinator.com/item?id=50864702 Points: 51 # Comments: 23",
      "source": "Hacker News",
      "zh": "Majority of proposed data centres in Texas do not have customers"
     },
@@ -1941,7 +1949,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: Building a Peer to Peer \"Internet\"",
      "link": "https://github.com/plainprince/pwb",
      "pubDate": "Sat, 12 Dec 2026 10:35:10 +0000",
-     "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 60 # Comments: 28",
+     "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 63 # Comments: 33",
      "source": "Hacker News",
      "zh": "Show HN: Building a Peer to Peer \"Internet\""
     },
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "中科海奥最新拿下IGBT均压专利。",
      "source": "钛媒体",
      "zh": "固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？"
-    },
-    {
-     "title": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
-     "link": "https://www.tmtpost.com/8238236.html",
-     "pubDate": "Sat, 12 Dec 2026 18:06:56 +0800",
-     "summary": "量子计算机还没来，AI先动手了。",
-     "source": "钛媒体",
-     "zh": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Do solar panels need to be in direct sunlight?",
+     "link": "https://www.engadget.com/2337920/do-solar-panels-need-direct-sunlight/",
+     "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
+     "summary": "If your home doesn't get direct sunlight all day, here's what that means for solar panels and how to judge whether they're still worth the investment for you.",
+     "source": "Engadget",
+     "zh": "Do solar panels need to be in direct sunlight?"
+    },
     {
      "title": "How to use your phone to digitize old film negatives",
      "link": "https://www.engadget.com/2337918/how-to-use-phone-digitize-old-film-negatives/",
@@ -2064,14 +2072,6 @@ window.INDUSTRY_DATA = {
      "summary": "Here are some common issues that can cause it.",
      "source": "Engadget",
      "zh": "Why your Windows laptop has the 'ran into a problem' screen and how to fix it"
-    },
-    {
-     "title": "How much energy does one AI question actually use?",
-     "link": "https://www.engadget.com/2337885/how-much-energy-one-ai-question-uses/",
-     "pubDate": "Sat, 12 Dec 2026 13:30:00 +0000",
-     "summary": "Wondering how much electricity one AI question actually uses? We break down per-prompt energy and water stats for ChatGPT, Gemini and Claude.",
-     "source": "Engadget",
-     "zh": "How much energy does one AI question actually use?"
     },
     {
      "title": "Google opens Android Auto beta to everyone as redesign rolls out",
@@ -2250,6 +2250,30 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "Notable analyst calls this week: Netflix, Target and Uber among top picks",
+     "link": "https://seekingalpha.com/news/4681668-notable-analyst-calls-this-week-netflix-target-and-uber-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 10:05:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Notable analyst calls this week: Netflix, Target and Uber among top picks"
+    },
+    {
+     "title": "Large banks, Principal Financial, IREN, Brighthouse lead losers: week's financials wrap",
+     "link": "https://seekingalpha.com/news/4681826-large-banks-principal-financial-iren-brighthouse-lead-losers-weeks-financials-wrap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 10:00:38 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Large banks, Principal Financial, IREN, Brighthouse lead losers: week's financials wrap"
+    },
+    {
+     "title": "临港集团“基金+基地”加码生物医药 力争2030年产业投资达150亿元",
+     "link": "https://finance.eastmoney.com/news/1355,202612123954253777.html",
+     "pubDate": "Sat, 12 Dec 2026 22:51:11 +0800",
+     "summary": "上证报中国证券网讯（记者宋薇萍）近日，在上海漕河泾举行的“产融共生，同心共拓——生物医药与前沿产业创新发展对接会暨2026年临港蓝湾基金LP大会”上，临港蓝湾基金与赛炜科技、纽瑞特、佳量脑科学、商汤医疗、纳米维景、金珵科技、星翼芯能、沛塬 电子 、弓望传感、士泽生物、霖鼎光学共11家创新企业签约，项目涵盖生物医药、脑机智能等前沿赛道。 临港集团副总裁陈浩在会上透露，临港集团于2026年上半年正式布局建设的专业投资平台——临港投资公司，正着力构建“PE+VC+母基金+生态圈基金”全生命周期产业投资体系，推动“基金+直投”双轮驱动。力争到2030年，集团整体产业投资规模达到 150亿元 ，其中超过",
+     "source": "东方财富股票",
+     "zh": "临港集团“基金+基地”加码生物医药 力争2030年产业投资达150亿元"
+    },
+    {
      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
      "pubDate": "Sat, 12 Dec 2026 14:45:00 GMT",
@@ -2258,36 +2282,44 @@ window.INDUSTRY_DATA = {
      "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
     },
     {
+     "title": "俄军称打击乌军多处交通和能源设施",
+     "link": "https://finance.eastmoney.com/news/1351,202612123954252743.html",
+     "pubDate": "Sat, 12 Dec 2026 22:45:00 +0800",
+     "summary": "俄罗斯国防部12日通报称，俄武装力量过去一夜使用 无人机 打击乌克兰军队使用的交通、能源设施和海上船只，命中多处目标。此外，过去一夜，俄防空部队还在多地拦截并摧毁了892架乌克兰固定翼 无人机 。 通报说，俄武装力量在苏梅州打击了两座为乌 军工 企业和能源基础设施供应 天然气 的配气站，在哈尔科夫州和赫尔松州打击了三座为乌 军工 企业供电的变电站并在扎波罗热市打击了一座乌军用来运输军用物资的桥梁。此外，俄军在乌克兰切尔诺莫斯克港打击了一艘载有乌军军用物资的船只。 通报还说，俄军使用“天竺葵” 无人机 打击了为乌克兰军队提供 通信服务 的乌电信公司的一处 数据中心 大楼。 另据俄首都莫斯科市市长",
+     "source": "东方财富股票",
+     "zh": "俄军称打击乌军多处交通和能源设施"
+    },
+    {
+     "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
+     "link": "https://finance.eastmoney.com/news/1355,202612123954253621.html",
+     "pubDate": "Sat, 12 Dec 2026 22:42:13 +0800",
+     "summary": "中新网哈尔滨12月12日电(记者王妮娜) 12月12日，黑龙江省对俄农业产业协会第二届第四次理事会在哈尔滨召开。记者从会上获悉，该协会成立十三年来，会员企业已发展至122家，与俄方共同种植面积达1000多万亩，累计回运大豆1500多万吨，为保障国家粮食安全、推动黑龙江对俄农业合作高质量发展作出积极贡献。 据黑龙江省对俄农业产业协会(以下简称“协会”)会长王福介绍，协会企业种植区域主要分布在俄罗斯远东地区滨海边疆区、阿穆尔州、哈巴罗夫斯克边疆区、犹太自治州等州(区)，主要种植大豆、玉米、小麦、大麦、水稻等农作物。相关企业对俄农业合作经过30年深耕，协会企业与当地政府和俄方合作伙伴建立了长期稳定的",
+     "source": "东方财富股票",
+     "zh": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆"
+    },
+    {
+     "title": "一条牛仔裤的突围：广西“世界裤都”逐绿向新",
+     "link": "https://finance.eastmoney.com/news/1355,202612123954253054.html",
+     "pubDate": "Sat, 12 Dec 2026 22:42:12 +0800",
+     "summary": "中新网广西玉林12月12日电(记者黄艳梅蒋雪林) 南流江畔，广西玉林(福绵)节能环保产业园内蒸汽管道纵横交错，污水处理设施昼夜不息。每天，超百万条牛仔裤在这片园区完成水洗，随后发往全球市场。这里支撑着“世界裤都”广西玉林市福绵区的产业底盘—— 全产业链年产值突破300亿元 (人民币，下同)， 年产牛仔服装12亿件(套) 。 福绵区是中国最大的牛仔休闲裤生产基地，集聚牛仔纺织服装经营主体超3000家，建成纺纱织布、水洗印染、成衣制造、电商贸易完整产业链。 12月12日，2026境外媒体玉林行活动走进福绵区，来自意大利、瑞典、越南、老挝、泰国、马来西亚等国家的境外媒体代表走进玉林(福绵)节能环保产",
+     "source": "东方财富股票",
+     "zh": "一条牛仔裤的突围：广西“世界裤都”逐绿向新"
+    },
+    {
+     "title": "塞军工厂爆炸波及邻近中企，20余名中方员工受伤",
+     "link": "https://finance.eastmoney.com/news/1355,202612123954252627.html",
+     "pubDate": "Sat, 12 Dec 2026 22:41:32 +0800",
+     "summary": "中国驻塞尔维亚大使馆12月12日证实，受当天凌晨在首都贝尔格莱德郊区发生的 军工 厂爆炸事故波及，邻近的两家中资企业的20余名中方员工受伤，无人死亡。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "塞军工厂爆炸波及邻近中企，20余名中方员工受伤"
+    },
+    {
      "title": "南水北调工程已累计向北方调水929亿立方米",
      "link": "https://finance.eastmoney.com/news/1355,202612123954252424.html",
      "pubDate": "Sat, 12 Dec 2026 22:39:33 +0800",
      "summary": "南水北调东中线一期工程已通水12周年。记者12月12日从中国南水北调集团获悉，南水北调东中线一期工程已累计向北方调水929亿立方米，为7个省市49座大中城市1.99亿人提供稳定可靠的水资源保障。 （文章来源：界面新闻）",
      "source": "东方财富股票",
      "zh": "南水北调工程已累计向北方调水929亿立方米"
-    },
-    {
-     "title": "八部门推进企业出海“高效办成一件事”",
-     "link": "https://finance.eastmoney.com/news/1352,202612123954252390.html",
-     "pubDate": "Sat, 12 Dec 2026 22:37:30 +0800",
-     "summary": "近日，商务部、外交部等八部门联合印发《关于推进企业出海服务“高效办成一件事”的通知》（以下简称《通知》），旨在通过跨部门沟通及协作联动，不断提升企业出海服务的标准化、规范化、便利化水平。 《通知》坚持问题和目标导向，从优化具体事项办理流程和推动关联事项办理集成等方面做出系统性安排，提出 6项工作举措 。 具体来看：一是明确“一件事”服务流程； 二发挥 地方海外 综合 服务平台作用；三是打造线下“一站式”服务窗口；四是推广应用对外投资等 电子 证照“一证通”；五是拓展出海“一类事”集成服务；六是积极探索创新，复制推广经验。 从“一件事”到“一类事” 谈及《通知》亮点，杭州卓信经济信息咨询有限公司",
-     "source": "东方财富股票",
-     "zh": "八部门推进企业出海“高效办成一件事”"
-    },
-    {
-     "title": "海康威视终止分拆海康机器人上市 股价较高点下跌超五成",
-     "link": "https://finance.eastmoney.com/news/11215,202612123954252263.html",
-     "pubDate": "Sat, 12 Dec 2026 22:37:08 +0800",
-     "summary": "12月11日晚， 海康威视 （002415.SZ）一纸公告为一场长达近五年的资本长跑画上了句号。 公司公告称，董事会审议通过终止分拆杭州海康 机器人 股份有限公司（以下简称“海康 机器人 ”）至深交所创业板上市的议案，并拟撤回相关上市申请文件。 《中国经营报》记者注意到，从2021年12月启动前期筹备，到2023年3月IPO获受理，再到此后三年半间 七次因财务资料过期中止审核 ，这场分拆最终以“ 综合 考虑目前市场环境变化等因素”收场。 海康威视 同步承诺，未来一个月内不再筹划重大资产重组事项。 业内人士认为，对于一家账面现金充裕、 机器人 业务全球市占率第一的巨头而言，主动叫停一场已经排队超",
-     "source": "东方财富股票",
-     "zh": "海康威视终止分拆海康机器人上市 股价较高点下跌超五成"
-    },
-    {
-     "title": "山东药玻实控人变更，国药集团入主！董事“大换血”！",
-     "link": "https://finance.eastmoney.com/news/11215,202612123954252561.html",
-     "pubDate": "Sat, 12 Dec 2026 22:31:39 +0800",
-     "summary": "12月11日晚间， 山东药玻 （600529）发布公告，公司本次发行新增股份 1.99亿股 已于当日完成新增股份登记、托管及股份限售手续。 本次权益变动系 山东药玻 2026年度向特定对象中国国际医药卫生有限公司（以下简称“国药国际”）及其全资子公司国药国际香港在境内注册的全资子公司山东耀新健康产业有限公司发行A股股票导致控股股东、实际控制人发生变化；同时，原控股股东山东鲁中投资有限责任公司（以下简称“鲁中投资”）持有的股份被动稀释。 本次权益变动前，鲁中投资持股比例19.50%，为公司控股股东，沂源县财政局为公司实际控制人。本次发行完成后，发行对象国药国际、山东耀新合计持有公司的股份比例为 ",
-     "source": "东方财富股票",
-     "zh": "山东药玻实控人变更，国药集团入主！董事“大换血”！"
     },
     {
      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
@@ -2304,22 +2336,6 @@ window.INDUSTRY_DATA = {
      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
      "source": "MarketWatch",
      "zh": "Congress avoided a government shutdown — but get ready for new budget battles next year"
-    },
-    {
-     "title": "英国核聚变机构遭网络攻击 欧洲网安风险警报不断",
-     "link": "https://finance.eastmoney.com/news/1354,202612123954250488.html",
-     "pubDate": "Sat, 12 Dec 2026 22:22:47 +0800",
-     "summary": "当地时间12月12日，据英国《金融时报》报道， 英国原子能管理局（UKAEA）遭遇 网络安全 事件 。 该机构负责牵头英国核聚变研发工作。英国原子能管理局表示，此次事件始于当地时间周三，目前已得到控制，恢复工作正在进行中。作为应对措施，该机构关闭了部分 微软 服务的访问权限。 据《泰晤士报》援引泄露的内部文件报道， 这场网络攻击直至周五晚间仍在处理过程中，内部通知提示员工，业务受干扰情况或将延续至下周 。官方已经提醒工作人员，部分核心业务、关键工作可能无法正常推进。隶属于英国政府 通信 总部（GCHQ）、专门负责国家关键基础设施网络威胁处置的 国家 网络安全 中心（NCSC） ，已经介入协助调",
-     "source": "东方财富股票",
-     "zh": "英国核聚变机构遭网络攻击 欧洲网安风险警报不断"
-    },
-    {
-     "title": "行业人士积极献策高质量共建“一带一路” 五个趋势值得关注",
-     "link": "https://finance.eastmoney.com/news/1351,202612123954251460.html",
-     "pubDate": "Sat, 12 Dec 2026 22:22:32 +0800",
-     "summary": "上证报中国证券网讯（记者宋薇萍）近日，在复旦大学主办的第十届“ 一带一路 ”与全球治理国际学术论坛上，与会专家以“高质量共建与高水平开放：开创‘ 一带一路 ’新局面”为主题展开交流分享。 复旦大学党委副书记方明表示，今年是“十五五”规划开局之年，复旦正构建“5+15+100”三级战略牵引体系，其中专设“全球治理与文明交流互鉴”战略领域。期待以本次论坛为契机，深化与共建国家在学科建设、学术研究、人才培养和资源共享等方面的合作，为高质量共建“ 一带一路 ”作出新的更大贡献。 复旦大学党委原书记、中国 教育 国际交流协会副会长、复旦大学一带一路及全球治理研究院院长焦扬表示，站在“十五五”开局的新起点",
-     "source": "东方财富股票",
-     "zh": "行业人士积极献策高质量共建“一带一路” 五个趋势值得关注"
     },
     {
      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
@@ -2378,6 +2394,14 @@ window.INDUSTRY_DATA = {
      "zh": "一年多生30万个娃！辅助生殖进医保"
     },
     {
+     "title": "财政部：要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲",
+     "link": "https://finance.eastmoney.com/news/1345,202612123954246459.html",
+     "pubDate": "Sat, 12 Dec 2026 21:33:34 +0800",
+     "summary": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议，传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。 会议指出，习近平总书记在中央经济工作会议上的重要讲话，全面总结2026年经济工作，深刻分析当前国内外形势，系统部署2027年工作，具有很强的政治性、思想性、指导性，为做好经济财政工作指明了前进方向、提供了根本遵循。财政部门要深入学习领会习近平总书记重要讲话精神，切实增强做好经济财政工作的责任感使命感，进一步把思想、认识、行动统一到党中央对形势的科学判断上来，把中央经济工作会议各项部署不折不扣落实到研究预算安排、实施财政政策、推进财税改革等全过程、各方面，扎实做好今年财政工作收官和",
+     "source": "东方财富资讯",
+     "zh": "财政部：要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲"
+    },
+    {
      "title": "Eli Lilly's Foundayo obesity pill approved in U.S. for diabetes",
      "link": "https://seekingalpha.com/news/4681907-eli-lillys-foundayo-approved-us-diabetes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sat, 12 Dec 2026 08:30:14 -0500",
@@ -2418,14 +2442,6 @@ window.INDUSTRY_DATA = {
      "zh": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go"
     },
     {
-     "title": "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit",
-     "link": "https://seekingalpha.com/news/4681906-anthropic-join-nasdaq-100-coreweave-exit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 07:55:28 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit"
-    },
-    {
      "title": "“并不特别关注股市”！华尔街热议沃什这句话：2018会再现吗？",
      "link": "https://wallstreetcn.com/articles/3787962",
      "pubDate": "Sat, 12 Dec 2026 20:52:15 +0800",
@@ -2434,12 +2450,20 @@ window.INDUSTRY_DATA = {
      "zh": "“并不特别关注股市”！华尔街热议沃什这句话：2018会再现吗？"
     },
     {
-     "title": "Why Vegas casinos are betting on 3:2 blackjack again",
-     "link": "https://seekingalpha.com/news/4681828-why-vegas-casinos-are-betting-on-32-blackjack-again?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 07:30:05 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Why Vegas casinos are betting on 3:2 blackjack again"
+     "title": "突然！一年16倍的大牛股 实控人被立案调查！",
+     "link": "https://stock.eastmoney.com/news/11215,202612123954243427.html",
+     "pubDate": "Sat, 12 Dec 2026 20:30:33 +0800",
+     "summary": "曾经15连板，一年大涨16倍，震惊市场的 天普股份 ，遇到了大麻烦。 12月11日， 天普股份 公告称，因 涉嫌信息披露违法违规 ，证监会决定对公司实际控制人、董事长杨龚轶凡，控股股东一致行动人中昊芯英，以及原实际控制人尤建义立案。 股价曾1年暴涨16倍 公开资料显示， 天普股份 的主营业务是 汽车 用高分子材料流体管路系统和密封系统零件及总成的研发、生产及销售。公司的主要产品是 汽车 用高分子流体管路系统、密封系统零件及总成。 在2025年，天普股份曾是A股最亮眼的公司之一。根据Wind统计，公司全年股价大涨 1645.35% ，并在当年8月至9月期间创下一波15连板的纪录。 起因是公司的 ",
+     "source": "东方财富资讯",
+     "zh": "突然！一年16倍的大牛股 实控人被立案调查！"
+    },
+    {
+     "title": "12月12日晚间央视新闻联播要闻集锦",
+     "link": "https://finance.eastmoney.com/news/1345,202612123954241911.html",
+     "pubDate": "Sat, 12 Dec 2026 20:20:13 +0800",
+     "summary": "今日摘要 1、习近平总书记在中央经济工作会议上的重要讲话，在中央和国家机关广大党员干部中引发热烈反响。大家表示，要更加紧密团结在以习近平同志为核心的党中央周围，凝心聚力、真抓实干，以实际行动迎接党的二十一大胜利召开。 2、我国将实施多项举措，推动明年经济持续向新向优向好。 3、系列报道【学习贯彻五中全会精神在基层】今天来看，北京西城、广东广州聚焦企业发展、百姓所急所盼，推动全会精神落地落实、见行见效。 4、各地一批重大工程项目建设扎实推进，助力高质量发展。 5、我国北斗应用规模持续向 新能源 、新基建、 新消费 等领域拓展。 6、国际社会高度期待习近平主席出席二十国集团领导人第二十一次峰会。 ",
+     "source": "东方财富资讯",
+     "zh": "12月12日晚间央视新闻联播要闻集锦"
     },
     {
      "title": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数",
@@ -2464,30 +2488,6 @@ window.INDUSTRY_DATA = {
      "summary": "今年中央经济工作会议在就业与收入方面的表述密度明显高于往年，就业不再是民生段落里的附属内容，首次被单列为一条独立政策，与财政、货币等宏观政策并列。这一变化说明，在经济增速目标外，增长能否转化为实实在在的岗位和工资，正成为衡量政策成效的重要标准。",
      "source": "经济观察网",
      "zh": "就业优先政策关键词：提高“两个比重”"
-    },
-    {
-     "title": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马",
-     "link": "https://wallstreetcn.com/articles/3787959",
-     "pubDate": "Sat, 12 Dec 2026 19:38:07 +0800",
-     "summary": "当全球最受关注的AI公司CEO，面对重大决策时选择向一匹马征求意见，事情就变得有趣起来了。 如果你是一家全球顶级AI公司的CEO，手里掌握着当今最先进的大模型之一，身边聚集着世界上最聪明的一批工程师和科学家，那么遇到重大决策时，你会找谁商量？ Claude？公司的顶级研究员？董事会？还是华尔街的投资人？ Anthropic CEO Dario Amodei给出的答案，可能会让所有人意外：一匹马。 这匹马名叫Calypso，住在他位于意大利的度假住所。Amodei说，每当自己面临棘手的重大决定时，就会把问题讲给Calypso听，问问它怎么看，再观察它脸上的表情。 听起来有点像《动物庄园》里的情节",
-     "source": "华尔街见闻",
-     "zh": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马"
-    },
-    {
-     "title": "今年AI领域的两大“核心变化”：Agent“真正跑通”与资本开支“爆表”",
-     "link": "https://wallstreetcn.com/articles/3787961",
-     "pubDate": "Sat, 12 Dec 2026 19:24:23 +0800",
-     "summary": "AI行业正在从技术能力的快速提升，走向商业价值的兑现。Agent编程的突破让AI开始真正参与复杂工作，而巨额基础设施投入也让行业不得不面对一个更现实的问题：钱投进去之后，究竟能赚回来多少？ 知名科技分析师Benedict Evans在2026年12月11日播出的a16z Show节目中指出， 今年AI行业出现了两个重要变化：一是Agent编程取得突破，AI不再只是回答问题、辅助写代码，而是开始具备完成复杂任务的能力；二是大型科技平台公司的资本开支持续攀升，AI基础设施投资已成为资本市场无法回避的议题。 Evans认为，这两项变化虽然分别发生在应用端和基础设施端，但最终都指向同一个问题：AI能否",
-     "source": "华尔街见闻",
-     "zh": "今年AI领域的两大“核心变化”：Agent“真正跑通”与资本开支“爆表”"
-    },
-    {
-     "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-     "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-     "pubDate": "Sat, 12 Dec 2026 11:05:01 GMT",
-     "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
-     "source": "CNBC",
-     "zh": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen"
     }
    ]
   },
@@ -2497,6 +2497,14 @@ window.INDUSTRY_DATA = {
    "accent": "#38bdf8",
    "total": 8,
    "items": [
+    {
+     "title": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator",
+     "link": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
+     "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
+     "summary": "Gravity can't be blocked by walls, metal or anything else. Physicists in Australia used that fact, an elevator counterweight and a decades-old gravity sensor to send the word \"gravity\" through a wall.",
+     "source": "Live Science",
+     "zh": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator"
+    },
     {
      "title": "Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro",
      "link": "https://www.livescience.com/technology/computing/bionic-eyes-inspired-by-carp-could-help-robots-see-with-4-times-the-pixel-density-of-an-iphone-18-pro",
@@ -2584,14 +2592,6 @@ window.INDUSTRY_DATA = {
      "summary": "Astronomers searched 2 trillion stars in thousands of galaxies for signs of alien intelligence in the largest-ever SETI survey of its kind. Despite a null result, the survey left researchers hopeful.",
      "source": "Live Science",
      "zh": "Largest-ever search for alien life ends on hopeful note: 'There's no reason to stop.'"
-    },
-    {
-     "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
-     "link": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
-     "pubDate": "Fri, 11 Dec 2026 17:07:15 +0000",
-     "summary": "Archaeologists have uncovered what is likely China's oldest complete suit of iron armor, raising questions about how the first emperor's real soldiers were equipped for battle.",
-     "source": "Live Science",
-     "zh": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb"
     },
     {
      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",

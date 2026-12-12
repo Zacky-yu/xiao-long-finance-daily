@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 05:32:13",
+ "generated_at": "2026/12/13 05:52:08",
  "recent_days": 7,
  "industries": [
   {
@@ -42,6 +42,22 @@ window.INDUSTRY_DATA = {
      "zh": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code"
     },
     {
+     "title": "Qwen-SVG离大谱，连声音都能Coding了",
+     "link": "https://www.qbitai.com/2026/12/516721.html",
+     "pubDate": "Sat, 12 Dec 2026 06:51:10 +0000",
+     "summary": "纯代码Coding出有声视频",
+     "source": "量子位",
+     "zh": "Qwen-SVG离大谱，连声音都能Coding了"
+    },
+    {
+     "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+     "link": "https://www.qbitai.com/2026/12/516713.html",
+     "pubDate": "Sat, 12 Dec 2026 04:21:43 +0000",
+     "summary": "机器人必须及时应对变化",
+     "source": "量子位",
+     "zh": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027"
+    },
+    {
      "title": "不建图谱、不用向量库，9B开源模型写代码读懂一周长视频",
      "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080178&idx=3&sn=a8d163224582fdd03323d0b28ffe38bb",
      "pubDate": "Sat, 12 Dec 2026 12:17:00 +0800",
@@ -64,6 +80,22 @@ window.INDUSTRY_DATA = {
      "summary": "代码动作统一表征，让纯仿真训练的 27B 模型零样本、实时操控双臂真机。",
      "source": "机器之心",
      "zh": "速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式"
+    },
+    {
+     "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+     "link": "https://www.qbitai.com/2026/12/516705.html",
+     "pubDate": "Sat, 12 Dec 2026 02:52:20 +0000",
+     "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+     "source": "量子位",
+     "zh": "听懂，正在成为端侧智能的“第一瓶颈”"
+    },
+    {
+     "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+     "link": "https://www.qbitai.com/2026/12/516677.html",
+     "pubDate": "Sat, 12 Dec 2026 02:40:24 +0000",
+     "summary": "把自家生态整闭环了…",
+     "source": "量子位",
+     "zh": "京东这个Personal Agent，已经进化到替我尽孝了"
     },
     {
      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
@@ -170,6 +202,22 @@ window.INDUSTRY_DATA = {
      "zh": "Easing power grid congestion"
     },
     {
+     "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+     "link": "https://www.qbitai.com/2026/12/516661.html",
+     "pubDate": "Fri, 11 Dec 2026 14:12:47 +0000",
+     "summary": "两款语音模型，一并放送",
+     "source": "量子位",
+     "zh": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的"
+    },
+    {
+     "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+     "link": "https://www.qbitai.com/2026/12/516571.html",
+     "pubDate": "Fri, 11 Dec 2026 13:53:48 +0000",
+     "summary": "SenseNova Realita",
+     "source": "量子位",
+     "zh": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜"
+    },
+    {
      "title": "万元级国产AI眼镜王炸！雷鸟iO+用上芯片光刻工艺、自研4B大模型，联合腾讯阿里字节搞定生态",
      "link": "https://zhidx.com/p/619693.html",
      "pubDate": "Fri, 11 Dec 2026 21:00:09 +0800",
@@ -200,54 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "近日，2026 RISC-V产业发展大会于上海召开。随着RISC-V从端侧加速走向服务器与智算中心，开放架构对真实业务的承载能力、配套的生态建设，成为本届大会关注的重点。 在本届大会展台上，搭载珠峰200（ZF200）处理器的 行业首款RISC-V企业级智算服务器中兴R6910 G4 重磅亮相。产品面向企业级智算场景打造，主打旗舰算力、绿色可靠与更低TCO，可支撑训练、科学计算、图像与数据分析等高性能负载，标志着RISC-V正从“能用”迈向“好用”。 在开幕式圆桌对话环节，与会嘉宾围绕RISC-V在高性能AI领域的发展现状及生态建设等议题展开探讨。中兴通讯副总裁唐雄表示：RISC-V的瓶颈不在",
      "source": "智东西",
      "zh": "深耕生态 中兴通讯全智算场景适配RISC-V"
-    },
-    {
-     "title": "全球首个！电信开源Skill优化独家秘方，复杂任务慌啥子嘛",
-     "link": "https://zhidx.com/p/618843.html",
-     "pubDate": "Fri, 11 Dec 2026 18:47:38 +0800",
-     "summary": "智东西 作者 | 杨京丽 编辑 | 李水青 随着智能体加速普及，围绕智能体扩展专业能力的Skill（技能包）生态正在迅速扩大。据Vercel旗下的公开技能目录skills.sh统计，目前该平台收录的公开Skill已 超过171万个 ，头部skill安装量 高达470万次 。 ▲公开技能目录skills.sh收录的Skill（图源：skills.sh） Skill数量不断增加，使用痛点也随之暴露。为了防止AI犯错，开发者习惯往SKILL.md里不断打补丁、加规矩，结果 文档越写越长，执行效果反而变差了 。几千字的文档里混杂着各种规则，每轮对话都要消耗大量Token，还容易让Agent抓不住重点、",
-     "source": "智东西",
-     "zh": "全球首个！电信开源Skill优化独家秘方，复杂任务慌啥子嘛"
-    },
-    {
-     "title": "前字节工程师创业，做出“唇语”打字机，2300元一套",
-     "link": "https://zhidx.com/p/619626.html",
-     "pubDate": "Fri, 11 Dec 2026 17:50:17 +0800",
-     "summary": "智东西 编译 | 孙小雯 编辑 | 云鹏 纳尼，语音输入已经进化到无声级别了？ 智东西12月11日消息，今天，美国无声输入初创公司Beyond Human Labs发布了其首款产品、夹在眼镜腿上的智能配件Telepath，并开放预定， 预售价350美元（约合人民币2335元） 。它通过无线电波采集信号，用户不用出声，动动嘴皮就能打字，在办公室、图书馆也能实现无声交流。 Telepath的用法类似语音听写的麦克风。只不过麦克风需要采集声音，Telepath可以直接采集口型，再通过机器学习模型将信号转成文字。目前，这款产品可连接电脑输入，该公司创始人阿尤什·库马尔（Ayush Kumar）透露，未",
-     "source": "智东西",
-     "zh": "前字节工程师创业，做出“唇语”打字机，2300元一套"
-    },
-    {
-     "title": "OpenAI悄悄在中国成立子公司，设在上海",
-     "link": "https://zhidx.com/p/619606.html",
-     "pubDate": "Fri, 11 Dec 2026 15:56:41 +0800",
-     "summary": "智东西 编译 | 程茜 编辑 | 心缘 智东西12月11日消息，今日，据企业信息查询平台企查查披露， OpenAI已在中国成立全资子公司 奥链（上海）供应链管理有限公司。 奥链（上海）供应链管理有限公司成立于 2026年10月12日 ，注册资本为50万元，注册地点为中国（上海）自由贸易试验区，法定代表人为 OpenAI税务副总裁Stephen Anthony Bonovich 。 该子公司由OpenAI海外控股实体 OAI International 100% 持股 。 经营范围的一般项目包括供应链管理服务、软件开发、货物进出口等， 自主展示（特色）项目包括采购代理服务、计算机软硬件及辅助设备",
-     "source": "智东西",
-     "zh": "OpenAI悄悄在中国成立子公司，设在上海"
-    },
-    {
-     "title": "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=3&sn=f37cbf59c6063f28ac55143b62e52b7e",
-     "pubDate": "Fri, 11 Dec 2026 12:04:00 +0800",
-     "summary": "Agent 自主构建高保真的仿真世界，在其中采集数据、训练和迭代策略。",
-     "source": "机器之心",
-     "zh": "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real"
-    },
-    {
-     "title": "openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=2&sn=656428d64dfec5f294978331cbdc96e5",
-     "pubDate": "Fri, 11 Dec 2026 12:04:00 +0800",
-     "summary": "已上线WorkSwarm。",
-     "source": "机器之心",
-     "zh": "openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分"
-    },
-    {
-     "title": "aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型",
-     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079922&idx=1&sn=22b202010e718c4dc5f167ff2659ba05",
-     "pubDate": "Fri, 11 Dec 2026 12:04:00 +0800",
-     "summary": "兼顾专项决策能力与轻量化部署的新选择。",
-     "source": "机器之心",
-     "zh": "aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Is the US Running Out of People to Build Datacenters?",
+     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
+     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
+     "source": "SemiAnalysis",
+     "zh": "Is the US Running Out of People to Build Datacenters?"
+    },
     {
      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
      "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
-    },
-    {
-     "title": "Closing The Silicon Photonics Verification Gap",
-     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
-     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Closing The Silicon Photonics Verification Gap"
     }
    ]
   },
@@ -1394,14 +1394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Falling Object with Air Resistance"
     },
     {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
-    },
-    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1432,14 +1424,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1514,20 +1498,28 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     },
     {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
     }
    ]
   },
@@ -1762,6 +1754,30 @@ window.INDUSTRY_DATA = {
      "zh": "Deep dive on the online gambling boom&apos;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&apos;s AG unveiled rules to flag at-risk bettors (NBC News)"
     },
     {
+     "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+     "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+     "pubDate": "Sat, 12 Dec 2026 21:13:04 +0000",
+     "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "Zinc: An OCaml Bytecode CPU on FPGA"
+    },
+    {
+     "title": "Claude Ultra Plan now only 10x Pro",
+     "link": "https://claude.com/pricing",
+     "pubDate": "Sat, 12 Dec 2026 21:12:15 +0000",
+     "summary": "Article URL: https://claude.com/pricing Comments URL: https://news.ycombinator.com/item?id=50869666 Points: 10 # Comments: 1",
+     "source": "Hacker News",
+     "zh": "Claude Ultra Plan now only 10x Pro"
+    },
+    {
+     "title": "The Making of a Market Maker (2025)",
+     "link": "https://colossus.com/article/thomas-peterffy-market-maker/",
+     "pubDate": "Sat, 12 Dec 2026 20:57:52 +0000",
+     "summary": "Article URL: https://colossus.com/article/thomas-peterffy-market-maker/ Comments URL: https://news.ycombinator.com/item?id=50869526 Points: 4 # Comments: 0",
+     "source": "Hacker News",
+     "zh": "The Making of a Market Maker (2025)"
+    },
+    {
      "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&apos;s Lovot, Sharp&apos;s Poketomo, and more (Bloomberg)",
      "link": "https://www.techmeme.com/261212/p18#a261212p18",
      "pubDate": "Sat, 12 Dec 2026 15:26:06 -0500",
@@ -1773,7 +1789,7 @@ window.INDUSTRY_DATA = {
      "title": "Is your son giving his computer an allowance?",
      "link": "https://dennis.text-incubation.com/",
      "pubDate": "Sat, 12 Dec 2026 20:15:32 +0000",
-     "summary": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 29 # Comments: 8",
+     "summary": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 36 # Comments: 14",
      "source": "Hacker News",
      "zh": "Is your son giving his computer an allowance?"
     },
@@ -1781,7 +1797,7 @@ window.INDUSTRY_DATA = {
      "title": "Deconstructing Creativity [pdf]",
      "link": "https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf",
      "pubDate": "Sat, 12 Dec 2026 20:03:57 +0000",
-     "summary": "Article URL: https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf Comments URL: https://news.ycombinator.com/item?id=50869011 Points: 4 # Comments: 0",
+     "summary": "Article URL: https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf Comments URL: https://news.ycombinator.com/item?id=50869011 Points: 7 # Comments: 0",
      "source": "Hacker News",
      "zh": "Deconstructing Creativity [pdf]"
     },
@@ -1797,7 +1813,7 @@ window.INDUSTRY_DATA = {
      "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
      "link": "https://github.com/victorcarrico/oiapeda",
      "pubDate": "Sat, 12 Dec 2026 19:07:04 +0000",
-     "summary": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol Comments URL: https://news.ycombinator.com/item?id=50868442 Points: 15 # Comments: 8",
+     "summary": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol Comments URL: https://news.ycombinator.com/item?id=50868442 Points: 16 # Comments: 8",
      "source": "Hacker News",
      "zh": "Show HN: OiaPeda, a tiny jukebox on your home WiFi"
     },
@@ -1810,14 +1826,6 @@ window.INDUSTRY_DATA = {
      "zh": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)"
     },
     {
-     "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-     "link": "https://github.com/tuct/alpstuga-esphome",
-     "pubDate": "Sat, 12 Dec 2026 18:35:46 +0000",
-     "summary": "Article URL: https://github.com/tuct/alpstuga-esphome Comments URL: https://news.ycombinator.com/item?id=50868134 Points: 8 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
-    },
-    {
      "title": "是时候对谷爱凌祛魅了",
      "link": "https://www.huxiu.com/article/4913054.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 02:19:45 +0800",
@@ -1826,28 +1834,12 @@ window.INDUSTRY_DATA = {
      "zh": "是时候对谷爱凌祛魅了"
     },
     {
-     "title": "The abc conjecture [pdf]",
-     "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-     "pubDate": "Sat, 12 Dec 2026 18:11:14 +0000",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 358 # Comments: 352",
-     "source": "Hacker News",
-     "zh": "The abc conjecture [pdf]"
-    },
-    {
      "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)",
      "link": "https://www.techmeme.com/261212/p16#a261212p16",
      "pubDate": "Sat, 12 Dec 2026 12:56:08 -0500",
      "summary": "Will Maddox / Axios : Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst &nbsp; &mdash;&nbsp; Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logis",
      "source": "Techmeme",
      "zh": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst (Will Maddox/Axios)"
-    },
-    {
-     "title": "QEMU is wasting your time",
-     "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-     "pubDate": "Sat, 12 Dec 2026 17:52:08 +0000",
-     "summary": "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 87 # Comments: 36",
-     "source": "Hacker News",
-     "zh": "QEMU is wasting your time"
     },
     {
      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work (Eli Tan/New York Times)",
@@ -2002,6 +1994,22 @@ window.INDUSTRY_DATA = {
    "total": 7,
    "items": [
     {
+     "title": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
+     "link": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/",
+     "pubDate": "Sat, 12 Dec 2026 21:33:21 +0000",
+     "summary": "If you’re an iPhone Duo owner like I am , you’ll constantly notice that most MagSafe accessories, whether that be a wallet or a battery bank, don’t fit on the iPhone Duo. Accessory makers are adapting, and this new 5K MagSafe battery bank from Baseus is an incredible solution for the iPhone Duo. mor",
+     "source": "9to5Mac",
+     "zh": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo"
+    },
+    {
+     "title": "5 of the most useful One UI apps built into your Samsung Galaxy phone",
+     "link": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
+     "pubDate": "Sat, 12 Dec 2026 21:30:00 +0000",
+     "summary": "These apps come pre-loaded on many newer Samsung devices, and they often outperform alternatives from Google and Apple.",
+     "source": "Engadget",
+     "zh": "5 of the most useful One UI apps built into your Samsung Galaxy phone"
+    },
+    {
      "title": "The pros and cons of using DDR4 RAM over DDR5 for your next PC",
      "link": "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
      "pubDate": "Sat, 12 Dec 2026 21:15:00 +0000",
@@ -2058,14 +2066,6 @@ window.INDUSTRY_DATA = {
      "zh": "Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware"
     },
     {
-     "title": "How to stop Apple Maps from using so much storage",
-     "link": "https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/",
-     "pubDate": "Sat, 12 Dec 2026 20:00:00 +0000",
-     "summary": "Is Apple Maps eating up your iPhone storage? Learn how to reclaim gigabytes of space by deleting offline maps, enabling Optimize Storage and clearing cache.",
-     "source": "Engadget",
-     "zh": "How to stop Apple Maps from using so much storage"
-    },
-    {
      "title": "The Samsung Galaxy S26 is down to $705",
      "link": "https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php",
      "pubDate": "Sat, 12 Dec 2026 20:32:02 +0100",
@@ -2120,14 +2120,6 @@ window.INDUSTRY_DATA = {
      "summary": "Samsung sounds like it is preparing battery upgrades for future Galaxy smartphones according to new leaks. more…",
      "source": "9to5Google",
      "zh": "Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade"
-    },
-    {
-     "title": "Apple Watch keeps getting smarter with three December app launches",
-     "link": "https://9to5mac.com/2026/12/12/new-apple-watch-apps-december-2026/",
-     "pubDate": "Sat, 12 Dec 2026 16:02:49 +0000",
-     "summary": "December isn’t even halfway over, and Apple Watch ( currently on sale from $179) has already picked up three popular apps this month. more…",
-     "source": "9to5Mac",
-     "zh": "Apple Watch keeps getting smarter with three December app launches"
     },
     {
      "title": "Huawei MatePad Air Z hands-on",

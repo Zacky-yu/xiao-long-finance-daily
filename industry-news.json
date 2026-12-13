@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/13 18:31:47",
+ "generated_at": "2026/12/13 18:51:57",
  "recent_days": 7,
  "industries": [
   {
@@ -8,6 +8,14 @@
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+     "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+     "pubDate": "Sun, 13 Dec 2026 10:25:40 +0000",
+     "summary": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 S",
+     "source": "MarkTechPost",
+     "zh": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species"
+    },
     {
      "title": "底层开源、基模反哺！昇腾跑出中国自主AI生态“正向循环”",
      "link": "https://zhidx.com/p/619832.html",
@@ -63,6 +71,30 @@
      "summary": "智东西 作者 | 许丽思 编辑 | 心缘 前脚刚发完GPT-6.3，OpenAI后脚又给数学界投下了一枚重磅炸弹，连夜挂出了12篇数学手稿，挑战多个超级难题！ 智东西12月13日报道，今早，OpenAI在GitHub上一次性公开了 12篇数学手稿及配套Lean形式化证明材料 ，声称其内部AI模型给出了扩展黎曼猜想（Extended Riemann Hypothesis）、abc猜想、Schanuel猜想等多项数学难题的证明。 此次OpenAI公开的12篇数学手稿，分属三个研究系列： 8篇聚焦 超越数理论， 涉及算术张量几何、Schanuel猜想及其p进版本、奇数ζ值的代数独立性、Mumford",
      "source": "智东西",
      "zh": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验"
+    },
+    {
+     "title": "Opus 5.5用代码生成视频仅60.9分！港科广新基准揭开视频交付盲区",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748569&idx=3&sn=7471acf26e508f16fa10dc81a7a60e21",
+     "pubDate": "Sun, 13 Dec 2026 07:18:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "Opus 5.5用代码生成视频仅60.9分！港科广新基准揭开视频交付盲区"
+    },
+    {
+     "title": "Claude霸榜最「爹味儿」AI！暗自篡改42.8%人类命令：我这是为你好",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748569&idx=2&sn=301952d0906fda22088c958a89c0753e",
+     "pubDate": "Sun, 13 Dec 2026 07:18:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "Claude霸榜最「爹味儿」AI！暗自篡改42.8%人类命令：我这是为你好"
+    },
+    {
+     "title": "OpenAI再出黎曼猜想与abc猜想新证明！连发12篇论文向数学皇冠发起总攻",
+     "link": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748569&idx=1&sn=84fb3ff349d83fa38449733703b3f4ec",
+     "pubDate": "Sun, 13 Dec 2026 07:18:00 +0800",
+     "summary": "",
+     "source": "新智元",
+     "zh": "OpenAI再出黎曼猜想与abc猜想新证明！连发12篇论文向数学皇冠发起总攻"
     },
     {
      "title": "Google may have paused its work with data labeling startup Mercor",
@@ -215,38 +247,6 @@
      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
      "source": "OpenAI",
      "zh": "Introducing GPT‑6.3 Astra"
-    },
-    {
-     "title": "Why dim software factories are the way forward",
-     "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-     "pubDate": "Fri, 11 Dec 2026 18:23:07 +0000",
-     "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
-     "source": "MIT Tech Review AI",
-     "zh": "Why dim software factories are the way forward"
-    },
-    {
-     "title": "10 years: From a landmark paper to one million AI eye screenings",
-     "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-     "pubDate": "Fri, 11 Dec 2026 17:00:02 +0000",
-     "summary": "Health & Bioscience",
-     "source": "Google Research",
-     "zh": "10 years: From a landmark paper to one million AI eye screenings"
-    },
-    {
-     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-     "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-     "pubDate": "Fri, 11 Dec 2026 16:10:27 +0000",
-     "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-     "source": "TechCrunch AI",
-     "zh": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
-    },
-    {
-     "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
-     "link": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
-     "pubDate": "Fri, 11 Dec 2026 15:00:00 +0000",
-     "summary": "We tested how AI handles clear questions and ambiguous business requests.",
-     "source": "KDnuggets",
-     "zh": "Can AI Pass a Data Science Interview but Fail the Actual Job?"
     }
    ]
   },
@@ -1289,6 +1289,14 @@
    "total": 6,
    "items": [
     {
+     "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+     "pubDate": "Sun, 13 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes"
+    },
+    {
      "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
      "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
      "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
@@ -1321,6 +1329,14 @@
      "zh": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it"
     },
     {
+     "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+     "pubDate": "Sat, 12 Dec 2026 05:05:00 +0000",
+     "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
+     "source": "NASA",
+     "zh": "APOD: 2026 December 12 – Phaethon’s Brood"
+    },
+    {
      "title": "What comes next for the Space Development Agency",
      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
      "pubDate": "Sat, 12 Dec 2026 01:10:18 +0000",
@@ -1343,6 +1359,38 @@
      "summary": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
      "source": "Space.com",
      "zh": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you"
+    },
+    {
+     "title": "Historical Wind Tunnel Gallery",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+     "pubDate": "Fri, 11 Dec 2026 19:22:28 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright ",
+     "source": "NASA",
+     "zh": "Historical Wind Tunnel Gallery"
+    },
+    {
+     "title": "Basic Object Motion",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+     "pubDate": "Fri, 11 Dec 2026 17:05:34 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its ",
+     "source": "NASA",
+     "zh": "Basic Object Motion"
+    },
+    {
+     "title": "Motion of Free Falling Object",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+     "pubDate": "Fri, 11 Dec 2026 17:04:57 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free ",
+     "source": "NASA",
+     "zh": "Motion of Free Falling Object"
+    },
+    {
+     "title": "Free Fall without Air Resistance",
+     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+     "pubDate": "Fri, 11 Dec 2026 17:04:40 +0000",
+     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the obje",
+     "source": "NASA",
+     "zh": "Free Fall without Air Resistance"
     },
     {
      "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
@@ -1479,38 +1527,6 @@
      "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
-    },
-    {
-     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
-     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
-     "source": "SpaceNews",
-     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
-    },
-    {
-     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
-     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
-     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
-     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
-    },
-    {
-     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
-     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
-     "source": "Spaceflight Now",
-     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
-    },
-    {
-     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
-     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-     "source": "Spaceflight Now",
-     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
     }
    ]
   },
@@ -1737,6 +1753,22 @@
    "total": 18,
    "items": [
     {
+     "title": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools",
+     "link": "https://www.wired.com/story/dyson-holiday-sale-december-2026/",
+     "pubDate": "Sun, 13 Dec 2026 10:45:00 +0000",
+     "summary": "This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.",
+     "source": "WIRED",
+     "zh": "Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools"
+    },
+    {
+     "title": "AI 疗法为什么还没有获批：数字疗法的第二本账",
+     "link": "https://www.huxiu.com/article/4913147.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 18:33:53 +0800",
+     "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先摆一个数字对比。 截至2026年9月4日，美国食品药品监督管理局（FDA）季度更新的“AI赋能医疗器械”清单累计授权数量定格在1614项。放射科一家吃掉1230项，占76.2%；510(k)通道占96.2%；2025年单年335项创历史峰值。 但在这1614项里，有一个格子是空的：用于精神或心理疾病治疗的生成式AI产品，数量是0。 不是1，不是个位数，是0。 FDA设备评估和放射健康中心（CDRH）主任Michelle Tarver在2025年11月6日的数字健康顾问委员会上亲口承认：授权过的AI医疗器械“超过1200项”，但“没有一项涉",
+     "source": "虎嗅",
+     "zh": "AI 疗法为什么还没有获批：数字疗法的第二本账"
+    },
+    {
      "title": "身陷「甩卖」传闻，万豪中国冤不冤？",
      "link": "https://www.huxiu.com/article/4913146.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 18:11:49 +0800",
@@ -1844,7 +1876,7 @@
      "title": "Ace Music V1 Flash: Local open weight text to song",
      "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
      "pubDate": "Sun, 13 Dec 2026 09:30:38 +0000",
-     "summary": "Article URL: https://github.com/ACE-Music/ACE-Music-V1-Flash Comments URL: https://news.ycombinator.com/item?id=50874344 Points: 10 # Comments: 3",
+     "summary": "Article URL: https://github.com/ACE-Music/ACE-Music-V1-Flash Comments URL: https://news.ycombinator.com/item?id=50874344 Points: 16 # Comments: 10",
      "source": "Hacker News",
      "zh": "Ace Music V1 Flash: Local open weight text to song"
     },
@@ -1884,7 +1916,7 @@
      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
      "pubDate": "Sun, 13 Dec 2026 08:54:24 +0000",
-     "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html Comments URL: https://news.ycombinator.com/item?id=50874099 Points: 10 # Comments: 0",
+     "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html Comments URL: https://news.ycombinator.com/item?id=50874099 Points: 11 # Comments: 0",
      "source": "Hacker News",
      "zh": "Tracing PostgreSQL Production Builds with eBPF and Dwarf"
     },
@@ -1959,22 +1991,6 @@
      "summary": "Rachel Brazil / Knowable Magazine : A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running &nbsp; &mdash;&nbsp; Fully automated setups would conduct experiments from A to Z &mdash; designing, executing, anal",
      "source": "Techmeme",
      "zh": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)"
-    },
-    {
-     "title": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)",
-     "link": "https://www.techmeme.com/261213/p9#a261213p9",
-     "pubDate": "Sun, 13 Dec 2026 01:55:02 -0500",
-     "summary": "TechNode : China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A &nbsp; &mdash;&nbsp; Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fu",
-     "source": "Techmeme",
-     "zh": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)"
-    },
-    {
-     "title": "Oxford Handbooks",
-     "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-     "pubDate": "Sun, 13 Dec 2026 06:54:47 +0000",
-     "summary": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk Comments URL: https://news.ycombinator.com/item?id=50873458 Points: 33 # Comments: 12",
-     "source": "Hacker News",
-     "zh": "Oxford Handbooks"
     }
    ]
   },
@@ -2233,102 +2249,6 @@
    "total": 13,
    "items": [
     {
-     "title": "国产滑雪手套订单已排至2027年",
-     "link": "https://finance.eastmoney.com/news/1355,202612133954333974.html",
-     "pubDate": "Sun, 13 Dec 2026 17:54:25 +0800",
-     "summary": "12月13日，随着新雪季到来，冰雪运动热度持续走高。滑雪手套是雪场上必不可少的防护装备。山东嘉祥是国内主要手套生产基地之一，年产各类手套约8000万双，其中滑雪手套占国内市场份额六成以上，出口量接近全国八成，目前当地正迎来生产旺季。企业负责人介绍，随着冰雪运动的普及，滑雪手套的需求量不断提升，内销外贸两旺。企业目前的订单已经排到了2027年3月底。（央视财经） （文章来源：每日经济新闻）",
-     "source": "东方财富股票",
-     "zh": "国产滑雪手套订单已排至2027年"
-    },
-    {
-     "title": "*ST启环：收盘价连续10个交易日低于1元 第二次提示面值退市风险",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954333676.html",
-     "pubDate": "Sun, 13 Dec 2026 17:45:06 +0800",
-     "summary": "上证智讯 12月13日晚间， *ST启环 发布公告称，截至2026年12月11日，公司股票收盘价格已 连续10个交易日均低于1元 。根据《深圳证券交易所股票上市规则》第9.2.1条规定，若公司股票收盘价连续20个交易日低于1元，公司股票将被深圳证券交易所 终止上市交易 ；根据第9.1.15条规定，因触及交易类强制退市情形而终止上市的股票不进入退市整理期。 本公告为公司股票收盘价格连续10个交易日均低于1元、可能触发交易类面值退市的 第二次终止上市 风险提示 公告 。公司已于2026年12月1日披露第一次 风险提示 公告（公告编号：2026-098）。 其他风险方面，公司目前处于 预重整阶段 ，",
-     "source": "东方财富股票",
-     "zh": "*ST启环：收盘价连续10个交易日低于1元 第二次提示面值退市风险"
-    },
-    {
-     "title": "博迈科：签署约12亿至17亿元液化天然气工厂模块建造合同",
-     "link": "https://finance.eastmoney.com/news/11219,202612133954333721.html",
-     "pubDate": "Sun, 13 Dec 2026 17:44:55 +0800",
-     "summary": "上证智讯 12月13日晚间， 博迈科 发布公告称，公司与联合体JFJV-2签署了液化 天然气 工厂模块建造合同，主要工作范围涵盖液化 天然气 工厂模块的设计、材料采购、建造、调试等，合同金额约为12亿元至17亿元，由固定价格部分和基于当前预估工作量计算的可变价格部分组成，最终合同金额将根据合同履行完毕时双方确认的实际完成工作量核算确定。 该合同对应LNG加拿大二期项目，为位于加拿大不列颠哥伦比亚省基蒂马特的现有LNG加拿大出口终端的扩建工程。合同自双方签字后生效，生效日期为2026年11月1日，计划于2029年9月完工；模块建造将在公司临港海洋重工建造基地完成，按实际工程进度和合同约定的节点付",
-     "source": "东方财富股票",
-     "zh": "博迈科：签署约12亿至17亿元液化天然气工厂模块建造合同"
-    },
-    {
-     "title": "华升股份：终止发行股份及支付现金购买易信科技97.4%股份并撤回申请",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954333576.html",
-     "pubDate": "Sun, 13 Dec 2026 17:44:47 +0800",
-     "summary": "上证智讯 12月13日晚间， 华升股份 发布公告称，公司于2026年12月13日召开第九届董事会第三十五次会议，审议通过《关于终止发行股份及支付现金购买资产并募集配套资金暨关联交易事项并撤回申请文件的议案》，同意终止本次交易并向上海证券交易所申请撤回相关申请文件。 原方案为，公司拟通过发行股份及支付现金的方式向白本通、张利民等25名交易对方购买深圳易信科技股份有限公司（以下简称“易信科技”）97.40%股份，并向控股股东湖南兴湘投资控股集团有限公司发行股份募集配套资金，标的资产交易作价约6.62亿元。鉴于本次交易推进时间较长，市场环境及有关情况已发生变化，为切实维护公司及全体股东的利益，经公司",
-     "source": "东方财富股票",
-     "zh": "华升股份：终止发行股份及支付现金购买易信科技97.4%股份并撤回申请"
-    },
-    {
-     "title": "博迈科：子公司签订约22亿至28亿元FPSO上部模块建造合同",
-     "link": "https://finance.eastmoney.com/news/11219,202612133954333476.html",
-     "pubDate": "Sun, 13 Dec 2026 17:44:41 +0800",
-     "summary": "上证智讯 12月13日晚间， 博迈科 发布公告称，公司全资子公司天津 博迈科 海洋工程有限公司（以下简称“天津 博迈科 ”）与SBM及SBM集团关联公司签署了海上浮式生产储卸油船（FPSO）上部模块建造合同，主要工作范围涵盖FPSO上部模块的设计、材料采购、建造等工作。SBM为SBM Offshore在瑞士设立的全资子公司。合同金额约为22亿元至28亿元，由固定价格部分和基于当前预估工作量计算的可变价格部分组成，最终合同金额将根据合同履行完毕时双方确认的实际完成工作量核算确定。合同自双方签字后生效，计划于2030年4月完工，施工地点为公司临港海洋重工建造基地，付款方式为按实际工程进度及合同约定",
-     "source": "东方财富股票",
-     "zh": "博迈科：子公司签订约22亿至28亿元FPSO上部模块建造合同"
-    },
-    {
-     "title": "冀中能源：公司及关联方峰峰集团未按规定披露关联交易被立案",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954333377.html",
-     "pubDate": "Sun, 13 Dec 2026 17:44:35 +0800",
-     "summary": "上证智讯 12月13日晚间， 冀中能源 发布公告称，公司于2026年12月12日收到中国证券监督管理委员会（以下简称“中国证监会”）下发的《立案告知书》（编号：证监立案字0162026013号），因涉嫌未按规定披露2025年度与关联方交易情况，根据《中华人民共和国证券法》《中华人民共和国行政处罚法》等法律法规，中国证监会决定对公司立案。 公司关联方 冀中能源 峰峰集团有限公司（以下简称“峰峰集团”）于2026年12月12日收到中国证监会下发的《立案告知书》（编号：证监立案字0162026014号），因涉嫌未按规定披露2025年度与关联方交易情况，中国证监会决定对峰峰集团立案。经自查发现，202",
-     "source": "东方财富股票",
-     "zh": "冀中能源：公司及关联方峰峰集团未按规定披露关联交易被立案"
-    },
-    {
-     "title": "年内收益已超92%！今年公募冠军能否跑出“翻倍基”？",
-     "link": "https://stock.eastmoney.com/news/11134,202612133954332265.html",
-     "pubDate": "Sun, 13 Dec 2026 17:17:00 +0800",
-     "summary": "在消费冲高、科技萎靡背景下，头部主动权益基金上周表现弱于市场平均。 截至12月11日，前十基金阵容与月初一致，但收益差距开始拉大：有基金年内收益突破 92% ，距离收益翻倍还差不到8个百分点；也有基金在上周下跌后，累计收益跌破70%，和第一名相差了20多个百分点。 券商中国记者统计的归因分析显示，重仓科技资产的基金表现平平，领跑者更多持仓在资源、医药等方向。进入12月，头部基金进攻性普遍放缓，“守收益”特征凸显。但持仓差异和科技、医药的分歧判断，仍在给最终排位增添变数。 前四名业绩差距超20个百分点 截至12月11日，杨宗昌管理的易方达供给改革A以 92.09% 的收益率，在近4400只主动权",
-     "source": "东方财富资讯",
-     "zh": "年内收益已超92%！今年公募冠军能否跑出“翻倍基”？"
-    },
-    {
-     "title": "代号“导火线” 香港证监会与廉政公署出手",
-     "link": "https://hk.eastmoney.com/news/11223,202612133954331937.html",
-     "pubDate": "Sun, 13 Dec 2026 17:03:45 +0800",
-     "summary": "香港证监会与香港廉政公署（以下简称“廉署”）今年3月联合展开的 代号为“导火线”（Fuse）的行动 ，迎来新进展。12月10日，廉署发布新闻公报称，正式落案起诉国泰君安证券（香港）有限公司时任股票资本市场部联合主管及其妻等共四人，控告四人 涉嫌清洗犯罪得益共逾2100万港元 。 据廉署披露，此前廉署与香港证监会采取代号“导火线”的联合行动，打击内幕交易及相关贪污行为。经深入调查后，廉署于12月10日早间正式起诉四名被告，案件于同日在东区裁判法院提讯。 四名被告分别为：39岁的潘举鹏，时任国泰君安证券（香港）有限公司股票资本市场部联合主管；其37岁妻子沈吟，为 银行 从业员；60岁的士司机李伟鸿",
-     "source": "东方财富资讯",
-     "zh": "代号“导火线” 香港证监会与廉政公署出手"
-    },
-    {
-     "title": "未按规定披露关联交易！冀中能源被证监会立案",
-     "link": "https://stock.eastmoney.com/news/11215,202612133954331663.html",
-     "pubDate": "Sun, 13 Dec 2026 17:02:21 +0800",
-     "summary": "冀中能源 （000937）12月13日晚公告，公司于12月12日收到中国证监会下发的《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，根据《中华人民共和国证券法》《中华人民共和国行政处罚法》等法律法规，中国证监会决定对公司立案。 公司关联方 冀中能源 峰峰集团有限公司（以下简称“峰峰集团”）同日收到中国证监会下发的《立案告知书》，同样因涉嫌未按规定披露2025年度与关联方交易情况被立案。 经 冀中能源 自查发现，2025年度，公司全资子公司与峰峰集团发生关联交易，公司未按规定进行信息披露。 冀中能源表示，立案调查期间，公司将积极配合中国证监会的调查工作，并严格按照相关法律法规和监",
-     "source": "东方财富资讯",
-     "zh": "未按规定披露关联交易！冀中能源被证监会立案"
-    },
-    {
-     "title": "从4元启动到30天翻倍 这只大牛股还在涨！下一只是谁？",
-     "link": "https://stock.eastmoney.com/news/11134,202612133954328612.html",
-     "pubDate": "Sun, 13 Dec 2026 16:27:31 +0800",
-     "summary": "12月11日，一家叫 华东重机 的公司一度涨停但又开板，一度“转绿”之后尾盘又强势拉回，近一个月股价已翻倍。同一天， 艾为电子 的股价在临近尾盘突然发力，直接斩获了一个低位“20cm”涨停。还有 艾森股份 这家公司，不仅被“ 举牌 ”而且也走出低位突破行情。 把上面的三家公司串联在一起，它们都有一个共性——即都与 半导体 有关。 事实上，除了上面提到的标的，近期同属 半导体 赛道的 恒运昌 、 江丰电子 、 拓荆科技 等都启动了低位反弹。但一边是部分个股上涨，另一边则是分化，那么， 半导体 板块有哪些超额收益与更加确定性的机会？ 文中视频为大家进一步展开分析。 从4块钱启动到股价翻倍 华东重机",
-     "source": "东方财富资讯",
-     "zh": "从4元启动到30天翻倍 这只大牛股还在涨！下一只是谁？"
-    },
-    {
-     "title": "“跨年行情”要来了？7位投研人士最新研判",
-     "link": "https://stock.eastmoney.com/news/11215,202612133954329694.html",
-     "pubDate": "Sun, 13 Dec 2026 16:07:50 +0800",
-     "summary": "政策托底信号持续加码，跨年窗口之下，A股行情将如何演绎？ 11月27日国常会首次提出“加力发挥‘国家队’稳市作用”，12月7日中央政治局会议强调“完善资本市场稳市机制”，中央经济工作会议明确“ 综合 运用降准降息等多种货币政策工具”，托底信号密集落地。 2026年末至2027年初这轮跨年行情有何预期？春季躁动会否提前启动？哪些方向值得重点关注？ 为此，中国基金报记者采访了：南方基金宏观策略部联席总经理唐小东；国泰基金首席量化官、量化投资部总监梁杏；中银新经济、中银研究精选基金经理杨成；富国基金投顾策略总监杨帆；金鹰基金首席经济学家、权益研究部总经理、基金经理杨刚；国联安基金经理俞善超；恒生前海",
-     "source": "东方财富资讯",
-     "zh": "“跨年行情”要来了？7位投研人士最新研判"
-    },
-    {
-     "title": "锁定退市！*ST瑞茂周一将迎最后交易日",
-     "link": "https://stock.eastmoney.com/news/11215,202612133954326212.html",
-     "pubDate": "Sun, 13 Dec 2026 15:57:47 +0800",
-     "summary": "多重退市风险并列的 *ST瑞茂 （600180）已锁定面值退市。 12月11日， *ST瑞茂 再次跌停，收盘价为0.62元/股，已 连续19个交易日低于1元 。即便后续1个交易日收获涨停，公司股价仍低于1元。由此，公司股票锁定面值退市。 根据规定，交易类退市不设退市整理期，因此，如 *ST瑞茂 后续确定退市，周一（14日）或是其在A股的最后一个交易日。 *ST瑞茂主要从事供应链管理业务，受大宗商品周期、供应链低毛利模式、资金成本压力、业务收缩等因素影响，上市公司自2022年起净利润持续下行， 2025年巨亏31.30亿元 ，今年以来仍在恶化。 在面值退市之前，公司股价曾出现一轮从0.45元/股",
-     "source": "东方财富资讯",
-     "zh": "锁定退市！*ST瑞茂周一将迎最后交易日"
-    },
-    {
      "title": "“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司",
      "link": "https://wallstreetcn.com/articles/3787977",
      "pubDate": "Sun, 13 Dec 2026 14:45:27 +0800",
@@ -2367,22 +2287,6 @@
      "summary": "在汽车行业竞争转向体系能力比拼的背景下，AI大模型、Agent工具正在深度改造车企的研发全流程。但AI幻觉、数据局限、量产一致性等风险，也让行业开始思考AI的应用边界。",
      "source": "经济观察网",
      "zh": "AI重构汽车研发：效率红利背后的边界在哪"
-    },
-    {
-     "title": "奔驰董事会调整：每一步都写着“重塑中国业务”的诉求",
-     "link": "http://www.eeo.com.cn/2026/1213/1124153.shtml",
-     "pubDate": "Sun, 13 Dec 2026 13:10:48 +0800",
-     "summary": "某种意义上，经历此次调整后，奔驰集团董事会已形成围绕中国业务的核心决策层。",
-     "source": "经济观察网",
-     "zh": "奔驰董事会调整：每一步都写着“重塑中国业务”的诉求"
-    },
-    {
-     "title": "汽车技术装备论坛举办 产业谋“十五五”协同升级",
-     "link": "http://www.eeo.com.cn/2026/1213/1124151.shtml",
-     "pubDate": "Sun, 13 Dec 2026 13:10:33 +0800",
-     "summary": "与会人士认为，高端装备与标准体系是汽车产业高质量发展的底层底座，只有打通政策、技术、制造、验证全链条，才能支撑新技术实现大规模量产落地。",
-     "source": "经济观察网",
-     "zh": "汽车技术装备论坛举办 产业谋“十五五”协同升级"
     },
     {
      "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
@@ -2471,6 +2375,118 @@
      "summary": "尽管美国经济依然保持强劲增长且失业率处于低位，但由于通胀问题迟迟未解，衰退风险正在显著上升。美联储已准备好持续加息直至击退通胀，这使其成为当前美国经济扩张面临的最大威胁。 这一威胁在近期被进一步放大。美联储在上周将基准利率上调25个基点至4%至4.25%区间，为年内第二次加息。更关键的是， 决策者明确释放信号，指出高通胀将持续存在，未来还需进行多次加息。由美联储主席Kevin Warsh领导的央行，正顶住来自特朗普总统要求降息的私下施压，将抗击通胀作为首要任务。 货币紧缩政策已对金融市场产生直接冲击。随着投资者对人工智能（AI）前景的乐观情绪降温，股市已从高点下跌约10%。同时，高盛编制的金融",
      "source": "华尔街见闻",
      "zh": "资深央行记者：压不住通胀，美联储可能扼杀美国经济"
+    },
+    {
+     "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+     "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 23:00:00 GMT",
+     "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+     "source": "MarketWatch",
+     "zh": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?"
+    },
+    {
+     "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+     "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 22:45:00 GMT",
+     "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+     "source": "MarketWatch",
+     "zh": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
+    },
+    {
+     "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+     "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 22:30:00 GMT",
+     "summary": "“I finally decided on two separate brokerage accounts.”",
+     "source": "MarketWatch",
+     "zh": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?"
+    },
+    {
+     "title": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ",
+     "link": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 17:13:29 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ"
+    },
+    {
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+     "pubDate": "Sat, 12 Dec 2026 22:01:53 GMT",
+     "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+     "source": "CNBC",
+     "zh": "Trump signs funding bill to avoid government shutdown"
+    },
+    {
+     "title": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit",
+     "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+     "pubDate": "Sat, 12 Dec 2026 20:28:14 GMT",
+     "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+     "source": "CNBC",
+     "zh": "Trump expected to sign Vietnam trade deal and meet China&apos;s Xi at G20 summit"
+    },
+    {
+     "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+     "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 19:50:00 GMT",
+     "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+     "source": "MarketWatch",
+     "zh": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse."
+    },
+    {
+     "title": "SA Asks: What should Tesla investors be watching for near term?",
+     "link": "https://seekingalpha.com/news/4681915-sa-asks-what-should-tesla-investors-be-watching-for-near-term?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 14:48:43 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "SA Asks: What should Tesla investors be watching for near term?"
+    },
+    {
+     "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+     "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 19:16:00 GMT",
+     "summary": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+     "source": "MarketWatch",
+     "zh": "Over 65? You have 2 years left to convert to a Roth with this tax break."
+    },
+    {
+     "title": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
+     "link": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 14:15:37 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "U.S. govt. shutdown averted as Trump signs short-term funding bill"
+    },
+    {
+     "title": "These investors didn’t blink when their retirement accounts fell 30%",
+     "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+     "pubDate": "Sat, 12 Dec 2026 18:41:00 GMT",
+     "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+     "source": "MarketWatch",
+     "zh": "These investors didn’t blink when their retirement accounts fell 30%"
+    },
+    {
+     "title": "Trump to dine with Xi after G20 summit next week",
+     "link": "https://seekingalpha.com/news/4681913-trump-to-dine-with-xi-after-g20-summit-next-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 13:33:00 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Trump to dine with Xi after G20 summit next week"
+    },
+    {
+     "title": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+     "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+     "pubDate": "Sat, 12 Dec 2026 18:00:01 GMT",
+     "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+     "source": "CNBC",
+     "zh": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb"
+    },
+    {
+     "title": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers",
+     "link": "https://seekingalpha.com/news/4681912-ryanair-wizz-air-jet2-report-data-breaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sat, 12 Dec 2026 12:29:12 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers"
     }
    ]
   },

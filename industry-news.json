@@ -1,5 +1,5 @@
 {
- "generated_at": "2026/12/13 23:12:05",
+ "generated_at": "2026/12/13 23:32:15",
  "recent_days": 7,
  "industries": [
   {
@@ -345,28 +345,12 @@
      "zh": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip"
     },
     {
-     "title": "ecsn predicts growth for early 2027 but slow in second half",
-     "link": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 17:01:10 +0000",
-     "summary": "The latest forecast released today by ecsn’s leadership group is for continued and quick growth for the UK and Ireland in the first half of 2027 but this will slow […] The post ecsn predicts growth for early 2027 but slow in second half appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "ecsn predicts growth for early 2027 but slow in second half"
-    },
-    {
      "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
      "pubDate": "Fri, 11 Dec 2026 16:00:55 +0000",
      "summary": "An AI accelerator can perform enormous numbers of calculations, but it can only work as fast as its memory supplies the data. Making the transistors smaller can improve the compute engine. Moving memory closer and giving it a wider connection can improve how much of that engine gets used. That secon",
      "source": "SemiWiki",
      "zh": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race"
-    },
-    {
-     "title": "Antaris space AI company raises $3m investment for expansion",
-     "link": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 15:35:45 +0000",
-     "summary": "Antaris, a space AI company, has raised $3 million in funding from Japanese investors including the Mirai Creation Fund IV managed by SPARX Asset Management. The Los Altos, California-based company […] The post Antaris space AI company raises $3m investment for expansion appeared first on Electronic",
-     "source": "Electronics Weekly",
-     "zh": "Antaris space AI company raises $3m investment for expansion"
     },
     {
      "title": "Sabi and AMD Control AI with Your Thoughts",
@@ -377,44 +361,12 @@
      "zh": "Sabi and AMD Control AI with Your Thoughts"
     },
     {
-     "title": "Dissension In Comms",
-     "link": "https://www.electronicsweekly.com/blogs/mannerisms/yarns/dissension-in-comms-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 14:20:12 +0000",
-     "summary": "There was dissension in the ranks over the forthcoming mobile variant of the WiMAX 802.16e wireless access standard at the 1996 3GSM World Congress. “The mass market is for ‘e’ […] The post Dissension In Comms appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Dissension In Comms"
-    },
-    {
      "title": "Panther Lake: Intel’s First Chip on 18A",
      "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/",
      "pubDate": "Fri, 11 Dec 2026 14:00:26 +0000",
      "summary": "A processor launch makes years of engineering look like a single event. Intel Technology’s Talking Tech documentary The Making of Panther Lake stretches that moment back out, following the chip that became Intel Core Ultra Series 3 from product planning to its first customer shipment. Interviews rec",
      "source": "SemiWiki",
      "zh": "Panther Lake: Intel’s First Chip on 18A"
-    },
-    {
-     "title": "Raytheon completes radar manufacturing facility expansion for LTAMDS",
-     "link": "https://www.electronicsweekly.com/news/business/raytheon-completes-radar-manufacturing-facility-expansion-for-ltamds-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 11:20:12 +0000",
-     "summary": "Raytheon has completed a 23,000 square-foot expansion of its radar manufacturing facility in Andover, Massachusetts. Supported by a $53 million capital investment, it will speed production of its Lower Tier […] The post Raytheon completes radar manufacturing facility expansion for LTAMDS appeared fi",
-     "source": "Electronics Weekly",
-     "zh": "Raytheon completes radar manufacturing facility expansion for LTAMDS"
-    },
-    {
-     "title": "UK Space Agency calls for proposals to update hydrographic PNT capability",
-     "link": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:52 +0000",
-     "summary": "The UK Space Agency (UKSA) is making a call for proposals to deliver what it describes as a critical PNT (Position, Navigation and Timing) capability for hydrographic studies. For example, […] The post UK Space Agency calls for proposals to update hydrographic PNT capability appeared first on Electr",
-     "source": "Electronics Weekly",
-     "zh": "UK Space Agency calls for proposals to update hydrographic PNT capability"
-    },
-    {
-     "title": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba",
-     "link": "https://www.electronicsweekly.com/blogs/electro-ramblings/latest-news/most-read-elektra-winners-tsmc-fab-airbus-and-toshiba-2026-12/",
-     "pubDate": "Fri, 11 Dec 2026 10:06:37 +0000",
-     "summary": "The most popular articles on the site cover electric propulsion for hydrogen-powered aircraft, UK semiconductor funding increasing sixfold, and Nscale postponing its IPO to Q1 2027. The post Most Read – Elektra winners, TSMC fab, Airbus and Toshiba appeared first on Electronics Weekly .",
-     "source": "Electronics Weekly",
-     "zh": "Most Read – Elektra winners, TSMC fab, Airbus and Toshiba"
     },
     {
      "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
@@ -495,6 +447,46 @@
      "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "Closing The Silicon Photonics Verification Gap"
+    },
+    {
+     "title": "A Little AI Goes A Long Way",
+     "link": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
+     "pubDate": "Thu, 10 Dec 2026 08:04:39 +0000",
+     "summary": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end. The post A Little AI Goes A Long Way appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "A Little AI Goes A Long Way"
+    },
+    {
+     "title": "Scaling Data Centers Exposes An Interconnect Gap",
+     "link": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
+     "pubDate": "Thu, 10 Dec 2026 08:02:49 +0000",
+     "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability. The post Scaling Data Centers Exposes An Interconnect Gap appeared first on Semiconductor Engineering .",
+     "source": "Semiconductor Engineering",
+     "zh": "Scaling Data Centers Exposes An Interconnect Gap"
+    },
+    {
+     "title": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/modulight-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 12:52:05 GMT",
+     "summary": "Modulight Corp of Tampere, Finland (an ISO-certified designer and manufacturer of biomedical lasers and systems for genetics, oncology and ophthalmology, as well as flow cytometry, microscopy, semiconductor, quantum, and defense applications) has received production supplier status for its first pro",
+     "source": "Semiconductor Today",
+     "zh": "Modulight qualifies as production supplier to one of three largest semiconductor equipment makers"
+    },
+    {
+     "title": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/nims-ngk-091226.shtml",
+     "pubDate": "Wed, 9 Dec 2026 11:11:27 GMT",
+     "summary": "Japan’s National Institute for Materials Science (NIMS) and NGK Corp have achieved the highest electron mobility reported for alpha-phase gallium oxide (α-Ga2O3). Their findings could help to improve the energy efficiency of future power electronic devices (Science and Technology of Advanced Materia",
+     "source": "Semiconductor Today",
+     "zh": "NIMS and NGK report record electron mobility for alpha-phase gallium oxide"
+    },
+    {
+     "title": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects",
+     "link": "https://www.semiconductor-today.com/news_items/2026/dec/scintil-seminex-081226.shtml",
+     "pubDate": "Tue, 8 Dec 2026 22:16:28 GMT",
+     "summary": "Scintil Photonics of Grenoble, France (a fabless firm developing and commercializing silicon photonic integrated circuits with integrated lasers for AI data centers) and SemiNex Corp of Danvers, MA, USA – which designs and makes indium phosphide (InP) semiconductor optical amplifiers (SOAs), DFB las",
+     "source": "Semiconductor Today",
+     "zh": "Scintil and SemiNex collaborate on high-power integrated lasers for DWDM optical compute interconnects"
     }
    ]
   },
@@ -841,6 +833,14 @@
    "total": 9,
    "items": [
     {
+     "title": "A $6 Million Seabed Mining Auction, and No Revenue Share for American Samoa",
+     "link": "https://cleantechnica.com/2026/12/13/american-samoa-seabed-auction-revenue-share/",
+     "pubDate": "Sun, 13 Dec 2026 15:19:37 +0000",
+     "summary": "The company that pushed Washington to open seabed leases near American Samoa did not show up to bid. When the auction closed on November 19, Wetstone U.S. Ventures was the sole bidder, offering the $3 million minimum on each of two areas covering 31.5 million acres. The provisional federal high ... ",
+     "source": "CleanTechnica",
+     "zh": "A $6 Million Seabed Mining Auction, and No Revenue Share for American Samoa"
+    },
+    {
      "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
      "link": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/",
      "pubDate": "Sun, 13 Dec 2026 12:06:25 +0000",
@@ -903,14 +903,6 @@
      "summary": "The BBC show Not MY Problem sees two “online satirists” discussing “the weird and worrying things happening in the world.” Watch a clip of the two hosts discussing data centres and “weird and worrying” is exactly what comes to mind. Thanks to the BBC, they’re also very much happening. In a recent ep",
      "source": "OilPrice",
      "zh": "64% of Britons Say New Data Centers Would Hurt the Environment"
-    },
-    {
-     "title": "Why Is Anti-Renewable Energy A Conservative Principle?",
-     "link": "https://cleantechnica.com/2026/12/12/why-is-anti-renewable-energy-a-conservative-principle/",
-     "pubDate": "Sat, 12 Dec 2026 16:35:32 +0000",
-     "summary": "While I was editing David Waterworth’s article on Australia’s renewable energy progress last night, a few lines caught my attention and got me reflecting. David wrote: “Possible hindrances would include extra demand from anticipated data centres coupled with political forces which are moving towards",
-     "source": "CleanTechnica",
-     "zh": "Why Is Anti-Renewable Energy A Conservative Principle?"
     },
     {
      "title": "Spain’s Shift to the Right Could Transform Its Energy Future",
@@ -1753,12 +1745,44 @@
    "total": 18,
    "items": [
     {
+     "title": "AI组织提效，究竟在提什么效？",
+     "link": "https://www.huxiu.com/article/4913171.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 23:18:53 +0800",
+     "summary": "本文来自微信公众号： 橙竹洞见 ，作者：竺大炜 一份月报，从三周变成一天半。但我的工作强度，反而更大了。 一次尝试 最近，我尝试用AI重新做了一次团队的月度综合报告。 过去，这份报告通常需要5～6个人协作完成，整个周期大约两到三周。 传统的工作方式比较典型：每个人负责一个模块，分别收集资料、整理数据、分析问题、制作PPT。 第一轮完成后，我把各个模块汇总起来，寻找整份报告的主题和主线，再安排各模块分头修改，最后由我统一整合、调整格式、优化表达。 整个过程有不少等待和反复。 有时候，大家各自的分析都没有问题，但放在一起就会出现逻辑冲突；有时候，单个模块已经做得不错，却和整份报告的主线不太匹配，需",
+     "source": "虎嗅",
+     "zh": "AI组织提效，究竟在提什么效？"
+    },
+    {
+     "title": "类魂游戏《堕落之主 2》预购冲到 Steam 国区热销榜前 40，开发商感谢中国玩家",
+     "link": "https://www.ithome.com/1/041/257.htm",
+     "pubDate": "Sun, 13 Dec 2026 15:13:13 GMT",
+     "summary": "IT之家 12 月 13 日消息，类魂游戏《堕落之主 2》近日开始预购。开发商 CI Games 如今确认，本作预购量相比《堕落之主》翻了一倍。 据 CI Games 创始人兼 CEO Marek Tyminski 透露，本作在美国的预购量相比 1 代翻了一倍，德国为 2.3 倍， 中国为 6 倍 ，82% 玩家选择了终极版。 同时这名 CEO 还特别用中文发 X：“预购开启几小时， 《堕落之主 2》冲到 Steam 国区热销榜前 40 。 谢谢中国玩家 ，我们看到了。全程中文配音，2027 年 4 月 29 日见。” IT之家注意到，《堕落之主 2》将在 2027 年 4 月 29 日发售，",
+     "source": "IT之家",
+     "zh": "类魂游戏《堕落之主 2》预购冲到 Steam 国区热销榜前 40，开发商感谢中国玩家"
+    },
+    {
+     "title": "《CS2》新加坡 Major 2026 决赛：黑豹 3:1 Navi 队史首夺 Major 冠军",
+     "link": "https://www.ithome.com/1/041/256.htm",
+     "pubDate": "Sun, 13 Dec 2026 15:02:15 GMT",
+     "summary": "IT之家 12 月 13 日消息，今晚刚刚结束的 2026《CS2》PGL 新加坡 Major 决赛中，FURIA 黑豹以 3:1 的比分战胜 NAVI， 队史首次夺得 Major 冠军 。FalleN 时隔十年再次斩获 Major 冠军创造历史，并荣升 Major 三冠王，molodoy 荣膺 MVP。 IT之家附赛况如下： FURIA 13-5 NAVI，大比分 1-0。 图一 Dust2，molodoy 三杀赢下手枪局吹响进攻号角，卡神、黑闪均两度 3 杀，黑豹各点开花杀穿 NAVI 防线，半场豪取 10 分。换边 NAVI 仅追 3 分，黑豹经济局狂哥、老头两把手枪 3 杀翻盘，巴西队",
+     "source": "IT之家",
+     "zh": "《CS2》新加坡 Major 2026 决赛：黑豹 3:1 Navi 队史首夺 Major 冠军"
+    },
+    {
      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
      "pubDate": "Sun, 13 Dec 2026 15:00:00 +0000",
      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
      "source": "TechCrunch",
      "zh": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+    },
+    {
+     "title": "安钛克 C2M ARGB 小行星机箱开售，399 元",
+     "link": "https://www.ithome.com/1/041/255.htm",
+     "pubDate": "Sun, 13 Dec 2026 14:58:54 GMT",
+     "summary": "IT之家 12 月 13 日消息，安钛克 C2M ARGB 小行星机箱现已在京东开售，新品主打海景房设计，底部电源舱采用通风孔设计，增强散热性能， 售价 399 元 。 据介绍，这款机箱采用无立柱结构搭配侧透，带来全景视野，为玩家展示内部硬件细节。机箱的金属侧面板拥有大面积 Mesh 开孔处理，顶盖、电源进风位装有防尘网。顶部、侧面板均支持免工具快拆安装。 同时，该机箱尺寸为 440 x 222 x 440 mm，支持 Mini-ITX 和 M-ATX 规格的主板。前置 IO 为 1 个 USB 3.2 Gen2 Type-C 接口（IT之家注：10 Gbps）、1 个 USB 3.0 接口以",
+     "source": "IT之家",
+     "zh": "安钛克 C2M ARGB 小行星机箱开售，399 元"
     },
     {
      "title": "货不对板：高中生花 3286 元买“i9 级处理器”电脑、使用卡顿严重，法院判决商家全额退款并赔偿",
@@ -1812,31 +1836,31 @@
      "title": "First Steps on a New Server",
      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
      "pubDate": "Sun, 13 Dec 2026 14:28:14 +0000",
-     "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 41 # Comments: 26",
+     "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 70 # Comments: 44",
      "source": "Hacker News",
      "zh": "First Steps on a New Server"
-    },
-    {
-     "title": "海贝 R6 III Ultimate Edition 音乐播放器上市，3298 元",
-     "link": "https://www.ithome.com/1/041/251.htm",
-     "pubDate": "Sun, 13 Dec 2026 14:24:46 GMT",
-     "summary": "IT之家 12 月 13 日消息，海贝 HiBy R6 III Ultimate Edition 音乐播放器现已发售，新品采用黄铜机身设计，全球限量 800 台， 售价 3298 元 。 据介绍，这款播放器配备四颗 CS43198 组成的 DAC 阵列，大幅提升声音密度。A 类耳放输出由 2 颗 OPA1652 运放驱动 +16 颗人工匹配的晶体管组成，搭配 4 颗 ELNA 音频电容。 同时，该播放器支持 A/AB 类耳放输出，配备 4500mAh 大电池，单端播放时间可达 11 小时。搭载高通骁龙 665 芯片，拥有 8GB 内存和 128GB 存储空间，拥有 Android 12 开放式",
-     "source": "IT之家",
-     "zh": "海贝 R6 III Ultimate Edition 音乐播放器上市，3298 元"
     },
     {
      "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
      "link": "https://hackios.appaiproxy.com/",
      "pubDate": "Sun, 13 Dec 2026 14:21:09 +0000",
-     "summary": "Article URL: https://hackios.appaiproxy.com/ Comments URL: https://news.ycombinator.com/item?id=50876712 Points: 5 # Comments: 0",
+     "summary": "Article URL: https://hackios.appaiproxy.com/ Comments URL: https://news.ycombinator.com/item?id=50876712 Points: 6 # Comments: 1",
      "source": "Hacker News",
      "zh": "A list of 300+ Android phones running iOS 16.7 to iOS 27"
+    },
+    {
+     "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
+     "link": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
+     "pubDate": "Sun, 13 Dec 2026 14:15:04 +0000",
+     "summary": "Article URL: https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html Comments URL: https://news.ycombinator.com/item?id=50876647 Points: 5 # Comments: 6",
+     "source": "Hacker News",
+     "zh": "Running Qwen 3.5 4B locally with Ollama and OpenCode"
     },
     {
      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
      "pubDate": "Sun, 13 Dec 2026 14:14:38 +0000",
-     "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 17 # Comments: 5",
+     "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 25 # Comments: 11",
      "source": "Hacker News",
      "zh": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot"
     },
@@ -1849,14 +1873,6 @@
      "zh": "手握全球70%产量的非洲钴王，把自己玩死了"
     },
     {
-     "title": "现代胜达中期改款官图公布：全新外观设计，现款 19.58 万元起",
-     "link": "https://www.ithome.com/1/041/249.htm",
-     "pubDate": "Sun, 13 Dec 2026 14:03:41 GMT",
-     "summary": "IT之家 12 月 13 日消息，12 月 9 日，现代汽车正式发布 The new SANTA FE（中期改款胜达）内外饰设计官图，新车为第五代胜达的部分变更车型。 官方介绍称，新车延续胜达标志性的方盒子轮廓，前脸采用受城市建筑照明启发的垂直 H-Edge Lighting，配合水平贯穿中央灯带与纤细大灯，黑色高光格栅与立体保险杠、护板共同强化 SUV 形象。 车身侧面保留直线比例与水平腰线，换装全新设计轮圈；尾部沿用同款 H 形灯组，垂直水平组合尾灯搭配中央灯带，尾门与保险杠按客户反馈做立体修整，保留宽大开口。 配色方面，普通版新增 Agave Green Metallic（龙舌兰绿金属漆",
-     "source": "IT之家",
-     "zh": "现代胜达中期改款官图公布：全新外观设计，现款 19.58 万元起"
-    },
-    {
      "title": "塔图姆拿下MVP，重新认识美国运动医学",
      "link": "https://www.huxiu.com/article/4913166.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 21:53:51 +0800",
@@ -1865,28 +1881,12 @@
      "zh": "塔图姆拿下MVP，重新认识美国运动医学"
     },
     {
-     "title": "九霄云行公布超音速研制规划，首架技术验证机计划 2027 年首飞",
-     "link": "https://www.ithome.com/1/041/248.htm",
-     "pubDate": "Sun, 13 Dec 2026 13:39:24 GMT",
-     "summary": "IT之家 12 月 13 日消息，12 月 9 日，成都九霄云行航空科技有限公司（以下简称“九霄云行”）在第十六届中国航展期间对外公布了其超音速及动力系统研制规划，明确“动力先行、先货后客”的发展路线， 首架技术验证机计划 2027 年开展首飞 。 据介绍，今年 7 月，企业自主研制的九霄系列发动机完成 120 秒地面长时间点火试验，试验过程中发动机工作稳定，主要参数达到预期。地面长时点火是检验动力系统持续工作能力的基础环节，企业已经留存完整试验记录，相关性能指标仍有待后续飞行试验进一步验证。 ▲ 宣传视频截图，下同 IT之家从官方介绍获悉，超音速动力研发技术壁垒较高，相比亚音速航空发动机，超",
-     "source": "IT之家",
-     "zh": "九霄云行公布超音速研制规划，首架技术验证机计划 2027 年首飞"
-    },
-    {
      "title": "Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate (Financial Times)",
      "link": "https://www.techmeme.com/261213/p13#a261213p13",
      "pubDate": "Sun, 13 Dec 2026 08:35:00 -0500",
      "summary": "Financial Times : Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate &nbsp; &mdash;&nbsp; Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK",
      "source": "Techmeme",
      "zh": "Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate (Financial Times)"
-    },
-    {
-     "title": "综艺观察室，怎么越来越像《新老娘舅》",
-     "link": "https://www.huxiu.com/article/4913165.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 21:34:52 +0800",
-     "summary": "本文来自微信公众号： 叁拾代 ，作者：叁拾代 观察室最初是综艺对网络reaction形式的借用，在国内，它还是制作方为招商、合规和调整节奏而制造的「第二现场」。近几年，它开始自己生产话题，观点、爆梗、以至于争议从观察室里传出来，观众对它的要求也从「解释」变成了「表态」。当观察室越来越成为综艺重要的组成部分，这间屋子里的人扮演的角色、被赋予的期待也随之变化。 访谈|王珊珊（北京） 何洁试图向观众们证明自己在节目中的话只是无心之举。不久前，她在接受一档播客采访时，公开回应了自己在《后会友期》观察室里「超女前三我都不爽」的言论，表示只是开玩笑，自己讲话太快了。 观众对综艺观察室的态度和要求的确变得更",
-     "source": "虎嗅",
-     "zh": "综艺观察室，怎么越来越像《新老娘舅》"
     },
     {
      "title": "OpenAI 发布扩展黎曼猜想证明",
@@ -1900,7 +1900,7 @@
      "title": "Apple's password reset is offline with error 503",
      "link": "https://iforgot.apple.com/",
      "pubDate": "Sun, 13 Dec 2026 12:37:27 +0000",
-     "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 83 # Comments: 24",
+     "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 94 # Comments: 30",
      "source": "Hacker News",
      "zh": "Apple's password reset is offline with error 503"
     },
@@ -1935,14 +1935,6 @@
      "summary": "Ben Cohen / Wall Street Journal : Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alp&ouml;ge, sees record enrollment of 70 students as AI transforms math &nbsp; &mdash;&nbsp; A notoriously difficult class at Harvard has never been more popular.&nbsp; Now its",
      "source": "Techmeme",
      "zh": "Harvard&apos;s Math 55, dubbed the world&apos;s hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math (Ben Cohen/Wall Street Journal)"
-    },
-    {
-     "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-     "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-     "pubDate": "Sun, 13 Dec 2026 11:30:43 +0000",
-     "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 72 # Comments: 42",
-     "source": "Hacker News",
-     "zh": "Engineered fabric cools skin by up to 12°C in extreme heat"
     },
     {
      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
@@ -2001,6 +1993,30 @@
    "total": 7,
    "items": [
     {
+     "title": "iOS 28 could revamp iPhone multitasking, per report",
+     "link": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+     "pubDate": "Sun, 13 Dec 2026 15:25:00 +0000",
+     "summary": "As Apple ramps up work on iOS 28 , the company is reportedly focusing on improving the multitasking experience for iPhone users. The news comes as Apple debuted powerful new multitasking features specifically for iPhone Duo this year. 9to5Mac is supported by Sony : Sony’s Noise Cancelling Headphones",
+     "source": "9to5Mac",
+     "zh": "iOS 28 could revamp iPhone multitasking, per report"
+    },
+    {
+     "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+     "link": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+     "pubDate": "Sun, 13 Dec 2026 15:24:39 +0000",
+     "summary": "Apple last redesigned the Apple Watch in 2024 with the Apple Watch Series 10, introducing the new thinner design language we have today. The other Apple Watches in the lineup, the SE and Ultra, have gone quite some time with no redesign. According to the Power On newsletter , all three of those migh",
+     "source": "9to5Mac",
+     "zh": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report"
+    },
+    {
+     "title": "The common mistake that's filling your iPhone's storage (and how to fix it)",
+     "link": "https://www.engadget.com/2338787/common-mistake-filling-iphone-storage/",
+     "pubDate": "Sun, 13 Dec 2026 15:15:00 +0000",
+     "summary": "There are some obvious storage hogs on any iPhone, like photos and apps, but you might be forgetting one major source of storage-related headaches.",
+     "source": "Engadget",
+     "zh": "The common mistake that's filling your iPhone's storage (and how to fix it)"
+    },
+    {
      "title": "What the small water drop icon means on your Samsung Galaxy phone",
      "link": "https://www.engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning/",
      "pubDate": "Sun, 13 Dec 2026 15:00:00 +0000",
@@ -2039,14 +2055,6 @@
      "summary": "Don't sit around watching basic cable on your next trip.",
      "source": "Engadget",
      "zh": "Don't throw away your old Fire TV stick — use it for travel instead"
-    },
-    {
-     "title": "How to clear your browser cache and cookies for just one website",
-     "link": "https://www.engadget.com/2338769/how-to-clear-browser-cache-cookie-for-one-website/",
-     "pubDate": "Sun, 13 Dec 2026 14:00:00 +0000",
-     "summary": "You can clear the cache and cookies for a single site without wiping out your entire browser.",
-     "source": "Engadget",
-     "zh": "How to clear your browser cache and cookies for just one website"
     },
     {
      "title": "How I’m setting up my Google Pixel to unplug for a week",
@@ -2177,22 +2185,6 @@
      "zh": "Gemini Live redesign now lets you talk and type in real time"
     },
     {
-     "title": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk",
-     "link": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/",
-     "pubDate": "Sat, 12 Dec 2026 18:50:24 +0000",
-     "summary": "If you’re like me and bought an iPhone Duo, you’re likely a bit disappointed by the options on the market to prop it up on a table. Apple’s official $129 folio with kickstand is expensive, flimsy, and gets in the way of the outer display. MagSafe wallets that turn into kickstands are too tall for th",
-     "source": "9to5Mac",
-     "zh": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk"
-    },
-    {
-     "title": "Apple Pay gets another way to buy now and pay later",
-     "link": "https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/",
-     "pubDate": "Sat, 12 Dec 2026 17:03:02 +0000",
-     "summary": "Apple Pay is gaining another buy now, pay later option for iPhone and iPad users in the US. more…",
-     "source": "9to5Mac",
-     "zh": "Apple Pay gets another way to buy now and pay later"
-    },
-    {
      "title": "Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade",
      "link": "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
      "pubDate": "Sat, 12 Dec 2026 16:05:00 +0000",
@@ -2249,6 +2241,38 @@
    "total": 13,
    "items": [
     {
+     "title": "伊朗革命卫队海军：两艘违规油轮在霍尔木兹海峡撞上水雷后发生爆炸并起火",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954386249.html",
+     "pubDate": "Sun, 13 Dec 2026 23:17:09 +0800",
+     "summary": "伊朗革命卫队海军：两艘违规油轮在霍尔木兹海峡撞上水雷后发生爆炸并起火。 （文章来源：新浪财经快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗革命卫队海军：两艘违规油轮在霍尔木兹海峡撞上水雷后发生爆炸并起火"
+    },
+    {
+     "title": "伊朗革命卫队：又有两艘油轮触雷爆炸今日已有五艘起火",
+     "link": "https://finance.eastmoney.com/news/1351,202612133954386168.html",
+     "pubDate": "Sun, 13 Dec 2026 23:16:13 +0800",
+     "summary": "伊朗革命卫队：过去数小时内，又有两艘违规油轮在霍尔木兹海峡水域触碰水雷后发生剧烈爆炸并起火。其中一艘油轮位于加纳姆岛北部水域，另一艘位于霍尔木兹海峡东部，两艘油轮均在触碰水雷后发生爆炸并起火。 随着这两起事件发生，自今日凌晨以来，在霍尔木兹海峡水域因触碰水雷而发生爆炸并起火的违规油轮数量已增至五艘 。伊朗革命卫队海军发出严正警告，整个霍尔木兹海峡均处于该部队的情报监控、智能监测和行动管控之下。这条战略水道绝非无视规定、试探未经授权航线的场所，任何违反伊朗共和国公布的海上通行规定的行为，都将依据相关规定受到坚决处置。 （文章来源：金十数据快讯）",
+     "source": "东方财富股票",
+     "zh": "伊朗革命卫队：又有两艘油轮触雷爆炸今日已有五艘起火"
+    },
+    {
+     "title": "长江经济带城市协同发展能力指数（2026）在沪发布 11个都市圈科创协同指数提升明显",
+     "link": "https://finance.eastmoney.com/news/1352,202612133954377263.html",
+     "pubDate": "Sun, 13 Dec 2026 23:14:04 +0800",
+     "summary": "日前，华东师范大学在沪发布长江经济带城市协同发展能力指数（2026）（以下简称“报告”）。报告显示，长江经济带110座城市 综合 指数平均值为 18.20分 ，增幅为 5.32% 。纳入评价的11个都市圈科创协同指数较上年均有提高， 上海连续12年位居城市 综合 排名首位 。 长江经济带城市协同发展能力指数已连续12年发布。指数的评价指标体系包括经济发展、科技创新、交流服务和生态支撑四个领域18项指标，并借助空间经济学定量方法和近三年城市数据均值，对长江经济带110座地级及以上城市协同发展能力进行计算打分。 指数研制首席专家、华东师范大学城市发展研究院院长曾刚介绍，为更好反映城市参与跨区域合作",
+     "source": "东方财富股票",
+     "zh": "长江经济带城市协同发展能力指数（2026）在沪发布 11个都市圈科创协同指数提升明显"
+    },
+    {
+     "title": "博迈科：签约22亿元至28亿元FPSO上部模块建造合同",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954386767.html",
+     "pubDate": "Sun, 13 Dec 2026 23:10:15 +0800",
+     "summary": "中证智能财讯 博迈科 （603727）12月13日晚间公告，公司全资子公司天津 博迈科 海洋工程有限公司与Single Buoy Moorings Inc.（简称“SBM”）及SBM集团关联公司签署海上浮式生产储卸油船（FPSO）上部模块建造合同，合同金额约22亿元至28亿元。 合同主要工作范围涵盖FPSO上部模块的设计、材料采购、建造等，金额由固定价格部分和基于当前预估工作量计算的可变价格部分组成，最终合同金额将根据合同履行完毕时双方确认的实际完成工作量核算确定。合同自双方签字后生效，计划于2030年4月完工，交货方式为FOB（公司码头船上交货），模块建造将在公司临港海洋重工建造基地完成。 ",
+     "source": "东方财富股票",
+     "zh": "博迈科：签约22亿元至28亿元FPSO上部模块建造合同"
+    },
+    {
      "title": "伊朗外长阿拉格齐：伊朗准备扩大与利比亚在政治、经济和安全领域的联系",
      "link": "https://finance.eastmoney.com/news/1351,202612133954381981.html",
      "pubDate": "Sun, 13 Dec 2026 23:05:03 +0800",
@@ -2257,12 +2281,12 @@
      "zh": "伊朗外长阿拉格齐：伊朗准备扩大与利比亚在政治、经济和安全领域的联系"
     },
     {
-     "title": "俄罗斯国防部：袭击了位于敖德萨的一个物流中心和彼得罗夫斯克地区的火车站",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954381879.html",
-     "pubDate": "Sun, 13 Dec 2026 23:01:26 +0800",
-     "summary": "俄罗斯国防部：我们袭击了位于敖德萨地区的一个 物流 中心和位于第聂伯罗彼得罗夫斯克地区的一个火车站。 （文章来源：金十数据快讯）",
+     "title": "欧克科技：支持有泽新材PI膜及FCCL扩产 赋能深圳飞仕达聚焦高端应用",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954384594.html",
+     "pubDate": "Sun, 13 Dec 2026 23:04:25 +0800",
+     "summary": "中证智能财讯 欧克科技 （001223）12月13日晚间披露的投资者关系活动记录表显示，公司2026年3月召开董事会审议通过对控股子公司江西有泽 新材料 科技有限公司增资事项，增资金额为 6432.33万元 ，支持有泽新材推进PI膜及FCCL扩大产能。 记录表显示，2026年公司通过增资方式取得深圳市飞仕达 机械设备 有限公司控股权。完成控股以来，深圳飞仕达品牌影响力、市场拓展能力、业务布局及交付保障能力等得到改善，业务进一步向 高多层板、HDI等高端应用场景 聚焦，客户结构持续优化；依托上市公司支持，其资金实力、生产基地、技术研发能力及人才引育能力得到增强。深圳飞仕达正有序开展 PCB 高精",
      "source": "东方财富股票",
-     "zh": "俄罗斯国防部：袭击了位于敖德萨的一个物流中心和彼得罗夫斯克地区的火车站"
+     "zh": "欧克科技：支持有泽新材PI膜及FCCL扩产 赋能深圳飞仕达聚焦高端应用"
     },
     {
      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
@@ -2281,22 +2305,6 @@
      "zh": "Icahn Enterprises faces mounting financial pressure as $1.4B debt payment looms"
     },
     {
-     "title": "创业板公司积极响应中央经济工作会议部署安排：把信心转化为研发和订单",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954381492.html",
-     "pubDate": "Sun, 13 Dec 2026 22:56:00 +0800",
-     "summary": "证券时报记者吴少龙 近日，中央经济工作会议召开。会议围绕“ 因地制宜发展新质生产力、加快建设现代化产业体系 ”“ 推动科技创新和产业创新深度融合 ”等作出一系列部署。会后， 汇川技术 、 长盈精密 、 鼎龙股份 、 华大九天 、 长华化学 等创业板公司先后发声。 汇川技术 相关负责人表示，这次会议为制造业高质量发展进一步指明了方向，也让工业科技企业深受鼓舞、倍增信心。该名负责人称， 新质生产力已经成为制造业实实在在的转型升级主战场 。 汇川技术 所处的工业自动化领域，正是连接传统产业改造与新兴产业培育的枢纽——变频器、伺服系统、PLC等自动化核心部件，既是传统制造提质增效的“倍增器”，也是智能",
-     "source": "东方财富股票",
-     "zh": "创业板公司积极响应中央经济工作会议部署安排：把信心转化为研发和订单"
-    },
-    {
-     "title": "人工智能热潮推动多国电脑价格创纪录上涨",
-     "link": "https://finance.eastmoney.com/news/1351,202612133954379291.html",
-     "pubDate": "Sun, 13 Dec 2026 22:54:32 +0800",
-     "summary": "英国《金融时报》分析的数据显示，截至11月，美国电脑价格同比上涨10.5％；截至10月，欧元区电脑价格同比上涨超过13％，加拿大上涨10.8％，英国上涨近8％。尽管各个国家和地区统计机构对“电脑”的界定不尽相同，但相关涨幅均创各自现行统计序列启动约十年来的新高，并达到当地整体通胀率的两倍以上。 摩根大通 经济学家阿比尔·莱因哈特表示， 存储芯片 价格上涨预计将为美国核心通胀贡献20至40个基点，其中约一半影响已经显现。莱因哈特认为， 人工智能 投资浪潮虽不是美国通胀前景面临的“最主要风险”，但正通过科技产品涨价及其对家庭财富的影响推升通胀。此外，涨价压力还出现向电脑以外领域扩散的迹象。野村证券",
-     "source": "东方财富股票",
-     "zh": "人工智能热潮推动多国电脑价格创纪录上涨"
-    },
-    {
      "title": "Stocks sidestepping AI-driven volatility - Goldman",
      "link": "https://seekingalpha.com/news/4681927-stocks-sidestepping-ai-driven-volatility-goldman?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
      "pubDate": "Sun, 13 Dec 2026 09:54:24 -0500",
@@ -2313,28 +2321,20 @@
      "zh": "Ahead of G20, Vance presses corporate leaders to share AI-driven wealth with workers"
     },
     {
-     "title": "新股优邦科技，23201个中签号出炉！发行价28.08元/股，股东包括富士康与社保基金等",
-     "link": "https://finance.eastmoney.com/news/11215,202612133954380324.html",
-     "pubDate": "Sun, 13 Dec 2026 22:53:59 +0800",
-     "summary": "12月14日， 优邦科技 （301639.SZ）正式发布首次公开发行股票并在创业板上市网上摇号中签结果公告。本次网上定价发行共摇出 23201个中签号码 ，每个中签号码可认购500股 优邦科技 A股股票，中签投资者须在当日完成认购资金缴款。具体中签结果如下： 图片来源：公告截图 此前，公司于2026年12月10日晚披露了网上申购情况与中签率，最终网上发行中签率为 0.0165826342% 。 发行市盈率低于行业平均静态市盈率 优邦科技 是一家主营 电子 装联材料及配套 自动化设备 研发、生产与销售的高新技术企业。公司拥有 电子 胶粘剂、 电子 焊接材料、湿化学品及 自动化设备 四大业务板块，",
-     "source": "东方财富股票",
-     "zh": "新股优邦科技，23201个中签号出炉！发行价28.08元/股，股东包括富士康与社保基金等"
-    },
-    {
-     "title": "时隔15年，伊朗外长访问利比亚，庞大的外交和经济代表团，谋求打破外交孤立、协调国际立场",
-     "link": "https://finance.eastmoney.com/news/1959,202612133954380621.html",
-     "pubDate": "Sun, 13 Dec 2026 22:52:42 +0800",
-     "summary": "伊朗外交部长阿拉格齐时隔15年首次访问利比亚西部，与受联合国承认的利比亚政府官员会面，就国际问题协调立场。 利比亚代外长巴乌尔（右）与伊朗外交部长阿拉格齐12月13日在的黎波里的记者会上，手持纪念礼物合影。（法新社） 法新社引述伊朗官方媒体报道，阿拉格齐12月13日夜间率领一个庞大的外交和经济代表团抵达利比亚黎波里。 阿拉格齐与利比亚代外长巴乌尔（Taher El-Baour）举行了会谈，并预计会见总理德贝巴（Abdelhamid Dbeibah）以及总统委员会主席门菲（Mohamed al-Menfi）。 利比亚外交部说，阿拉格齐此行旨在“深化政治磋商”，并就国际问题协调立场。外交部也说，这",
-     "source": "东方财富股票",
-     "zh": "时隔15年，伊朗外长访问利比亚，庞大的外交和经济代表团，谋求打破外交孤立、协调国际立场"
-    },
-    {
      "title": "财政部明年将发行超长期特别国债 支持“两重”建设“两新”工作",
      "link": "http://www.eeo.com.cn/2026/1213/1124695.shtml",
      "pubDate": "Sun, 13 Dec 2026 22:52:09 +0800",
      "summary": "记者12日从财政部了解到，明年将实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。发行超长期特别国债，支持“两重”建设、“两新”工作等。 安排地方政府专项债券，用于项目建设、补充政府性基金财力、清理政府拖欠企业账款。优化财政支出结构，更加注重惠民生、促消费、增后劲。加强财政政策与金融等其他政策协调配合，优化财政金融协同促内需政策。加大对地方转移支付力度，切实兜牢基层“三...",
      "source": "经济观察网",
      "zh": "财政部明年将发行超长期特别国债 支持“两重”建设“两新”工作"
+    },
+    {
+     "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+     "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+     "pubDate": "Sun, 13 Dec 2026 14:50:37 GMT",
+     "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+     "source": "CNBC",
+     "zh": "What is neuralese? Why Microsoft is worried about how AI agents communicate"
     },
     {
      "title": "Armani is said to near deal to sell 15% stake by year-end",
@@ -2375,14 +2375,6 @@
      "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
      "source": "CNBC",
      "zh": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz"
-    },
-    {
-     "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-     "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-     "pubDate": "Sun, 13 Dec 2026 13:37:55 GMT",
-     "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
-     "source": "CNBC",
-     "zh": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market"
     },
     {
      "title": "Serbia seeks cause of arms factory explosions as death toll rises",

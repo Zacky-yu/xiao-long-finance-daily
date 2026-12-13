@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 18:11:55",
+ "generated_at": "2026/12/13 18:31:47",
  "recent_days": 7,
  "industries": [
   {
@@ -1290,14 +1290,6 @@ window.INDUSTRY_DATA = {
    "total": 6,
    "items": [
     {
-     "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-     "pubDate": "Sun, 13 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes"
-    },
-    {
      "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
      "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14",
      "pubDate": "Sat, 12 Dec 2026 15:00:00 +0000",
@@ -1330,14 +1322,6 @@ window.INDUSTRY_DATA = {
      "zh": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it"
     },
     {
-     "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-     "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-     "pubDate": "Sat, 12 Dec 2026 05:05:00 +0000",
-     "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writt",
-     "source": "NASA",
-     "zh": "APOD: 2026 December 12 – Phaethon’s Brood"
-    },
-    {
      "title": "What comes next for the Space Development Agency",
      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
      "pubDate": "Sat, 12 Dec 2026 01:10:18 +0000",
@@ -1360,38 +1344,6 @@ window.INDUSTRY_DATA = {
      "summary": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
      "source": "Space.com",
      "zh": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you"
-    },
-    {
-     "title": "Historical Wind Tunnel Gallery",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-     "pubDate": "Fri, 11 Dec 2026 19:22:28 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright ",
-     "source": "NASA",
-     "zh": "Historical Wind Tunnel Gallery"
-    },
-    {
-     "title": "Basic Object Motion",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-     "pubDate": "Fri, 11 Dec 2026 17:05:34 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its ",
-     "source": "NASA",
-     "zh": "Basic Object Motion"
-    },
-    {
-     "title": "Motion of Free Falling Object",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-     "pubDate": "Fri, 11 Dec 2026 17:04:57 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free ",
-     "source": "NASA",
-     "zh": "Motion of Free Falling Object"
-    },
-    {
-     "title": "Free Fall without Air Resistance",
-     "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-     "pubDate": "Fri, 11 Dec 2026 17:04:40 +0000",
-     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the obje",
-     "source": "NASA",
-     "zh": "Free Fall without Air Resistance"
     },
     {
      "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
@@ -1528,6 +1480,38 @@ window.INDUSTRY_DATA = {
      "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
      "source": "NASASpaceflight",
      "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+    },
+    {
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
+    },
+    {
+     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+     "link": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+     "pubDate": "Tue, 08 Dec 2026 02:45:00 +0000",
+     "summary": "On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space… The post NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope appeared first on NASASpaceFlight.com .",
+     "source": "NASASpaceflight",
+     "zh": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope"
+    },
+    {
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
     }
    ]
   },
@@ -1754,6 +1738,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "身陷「甩卖」传闻，万豪中国冤不冤？",
+     "link": "https://www.huxiu.com/article/4913146.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 18:11:49 +0800",
+     "summary": "本文来自微信公众号： 旅经BOT ，作者：林锐驰，编辑：Choii，原文标题：《身陷「甩卖」传闻，万豪中国冤不冤？》 11月25日，北京东直门JW万豪酒店正式开业，成为万豪集团在大中华区的第800家门店。 从600店到700店，万豪中国用了一年，跨越到800家，时间已缩减至约8个月，万豪在中国的扩张速度肉眼可见地在加快。 但就在开店里程碑落地半个月后，业内却突然传出万豪可能要出售中国业务的消息。 万豪出售中国区业务传闻 幸好，万豪方面随即公开回应，明确表示目前没有计划调整在大中华区的业务所有权或运营模式。 传闻虽然很快被官方否认，但业内之所以会觉得「合情合理」，其实源自这两年大众对高端酒店的体",
+     "source": "虎嗅",
+     "zh": "身陷「甩卖」传闻，万豪中国冤不冤？"
+    },
+    {
+     "title": "大我 Bigme 推出 4G 通话阅读器 B6 Pro 黑白墨水屏版：6 英寸、300PPI，1999 元",
+     "link": "https://www.ithome.com/1/041/221.htm",
+     "pubDate": "Sun, 13 Dec 2026 10:09:43 GMT",
+     "summary": "IT之家 12 月 13 日消息，大我 Bigme 此前推出了彩墨屏阅读器 B6 Pro，本周官方又推出了黑白墨水屏版本， 售价 1999 元 。 新版 B6 Pro 搭载 6 英寸 300PPI 黑白墨水屏，支持 36 级冷暖双色温前光调节；搭载 天玑 1080 处理器，配备 8GB 内存 + 256GB 存储；屏幕刷新率最高可达 75 帧 / 秒，提供默认、杂志、漫画、视频 4 种全局刷新模式。 这款新品重约 176g、厚 6.98mm，内置 4G 全网通 模块，支持 SIM 卡通话、短信与移动数据连接；搭载 Android 14 开放系统，支持第三方应用自由下载安装。 IT之家附这款产品",
+     "source": "IT之家",
+     "zh": "大我 Bigme 推出 4G 通话阅读器 B6 Pro 黑白墨水屏版：6 英寸、300PPI，1999 元"
+    },
+    {
      "title": "等等党2027也下不去手买手机电脑了",
      "link": "https://www.tmtpost.com/8238730.html",
      "pubDate": "Sun, 13 Dec 2026 18:00:55 +0800",
@@ -1784,6 +1784,22 @@ window.INDUSTRY_DATA = {
      "summary": "别到最后，双方终于弄明白了娃哈哈究竟属于谁，却发现消费者已经不属于娃哈哈了。",
      "source": "钛媒体",
      "zh": "宗馥莉，正在打一场没有赢家的战争"
+    },
+    {
+     "title": "爆料称顽皮狗新作《星际：异端先知》仍计划 2027 年末发售",
+     "link": "https://www.ithome.com/1/041/214.htm",
+     "pubDate": "Sun, 13 Dec 2026 09:53:54 GMT",
+     "summary": "IT之家 12 月 13 日消息，爆料人士 NateTheHate（又名 NateDrake）近日在 ResetEra 论坛表示， 顽皮狗新作《星际：异端先知》目前仍计划 2027 年末发售 。 顽皮狗曾在此前确认，将于 2027 年全面揭晓《星际：异端先知》，新的《最后生还者》项目也已启动开发。 据IT之家了解，《星际：异端先知》是一款科幻冒险游戏，由塔蒂 · 加布里埃尔饰演主角乔丹 ·A· 穆恩。乔丹是一名危险的赏金猎人，意外被困在遥远的、数百年前就与外界宇宙失联的森皮里亚星球。",
+     "source": "IT之家",
+     "zh": "爆料称顽皮狗新作《星际：异端先知》仍计划 2027 年末发售"
+    },
+    {
+     "title": "疑似蔚来 ES8 年度改款谍照曝光，现款售价 40.68 万起",
+     "link": "https://www.ithome.com/1/041/213.htm",
+     "pubDate": "Sun, 13 Dec 2026 09:53:19 GMT",
+     "summary": "IT之家 12 月 13 日消息，博主 @SugarDesign 今日分享了一张疑似蔚来 ES8 年度改款谍照，预示新车正在路上。 从图上看，曝光车型采用前部低伪装，四门厚伪装。该博主称：“大概率是要 换新门把手 了，前脸的大开口线还是在的，老车主悬着的心终于放下了”。 ▲ 现款蔚来 ES8 据IT之家此前报道， 全新蔚来 ES8 于 2025 年 9 月 20 日上市 ， 整车方案售价 40.68 万-44.68 万元 、租电方案购买 29.88 万-33.88 万元。全新 ES8 车长达到 5280mm，轴距 3130mm。该车基于全域 900V 高压架构打造，拥有 31 个高性能感知硬件",
+     "source": "IT之家",
+     "zh": "疑似蔚来 ES8 年度改款谍照曝光，现款售价 40.68 万起"
     },
     {
      "title": "从互联网到AI：真正的革命，不是把旧工作做得更快",
@@ -1829,7 +1845,7 @@ window.INDUSTRY_DATA = {
      "title": "Ace Music V1 Flash: Local open weight text to song",
      "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
      "pubDate": "Sun, 13 Dec 2026 09:30:38 +0000",
-     "summary": "Article URL: https://github.com/ACE-Music/ACE-Music-V1-Flash Comments URL: https://news.ycombinator.com/item?id=50874344 Points: 6 # Comments: 1",
+     "summary": "Article URL: https://github.com/ACE-Music/ACE-Music-V1-Flash Comments URL: https://news.ycombinator.com/item?id=50874344 Points: 10 # Comments: 3",
      "source": "Hacker News",
      "zh": "Ace Music V1 Flash: Local open weight text to song"
     },
@@ -1858,30 +1874,6 @@ window.INDUSTRY_DATA = {
      "zh": "消息称比亚迪天神之眼辅助驾驶明年将在欧洲正式启用，包含城市领航"
     },
     {
-     "title": "长三角首个“华龙一号”核电项目，中广核浙江三澳 2 号机组首次并网成功",
-     "link": "https://www.ithome.com/1/041/197.htm",
-     "pubDate": "Sun, 13 Dec 2026 09:15:41 GMT",
-     "summary": "IT之家 12 月 13 日消息，据“苍南核电”公众号，2026 年 12 月 13 日 12 时 38 分，长三角首个“华龙一号”核电项目 —— 中广核浙江 三澳核电项目 2 号机组首次并网成功，发出第一度电，标志着机组正式具备向电网输入电力的能力，向着正式投产目标迈出关键一步。 IT之家从官方介绍获悉，中广核三澳核电项目是 全国首个引入民营资本的核电项目 ，也是目前民营资本占比最高的核电项目。三澳核电项目 2 号机组于 2021 年 12 月 30 日开工建设，是中广核今年并网的第 4 台核电机组，并网后经现场确认，机组运行状态良好，各项技术指标符合设计预期。接下来，机组将进入带负荷试运行",
-     "source": "IT之家",
-     "zh": "长三角首个“华龙一号”核电项目，中广核浙江三澳 2 号机组首次并网成功"
-    },
-    {
-     "title": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布",
-     "link": "https://www.ithome.com/1/041/196.htm",
-     "pubDate": "Sun, 13 Dec 2026 09:14:19 GMT",
-     "summary": "IT之家 12 月 13 日消息，科技媒体 Sammobile 今日发文，报道称三星正开发 Galaxy Watch 9 Golf Edition 和 Galaxy Watch Ultra 2 Golf Edition，这两款高尔夫特别版手表有望近期发布。 IT之家从原报道获悉，这两款手表的全新表盘已经曝光，并且 Galaxy Watch Ultra 2 Golf Edition 的渲染图也已经流出。 从图片中我们可以看到，这款高尔夫特别版产品在表带两侧加入绿色装饰， 表盘原本的橙色装饰也被替换为绿色 ，突出高尔夫特别版的身份。 同时，两款特别版手表的专属表盘上带有两根高尔夫球杆图案，并提供紫",
-     "source": "IT之家",
-     "zh": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布"
-    },
-    {
-     "title": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分",
-     "link": "https://www.ithome.com/1/041/195.htm",
-     "pubDate": "Sun, 13 Dec 2026 09:07:08 GMT",
-     "summary": "IT之家 12 月 13 日消息，今年 9 月，腾讯 WorkBuddy 推出教师积分福利，通过“中国教师”小程序完成认证的各级各类学校在职教师，即可免费领取 1000 积分。 腾讯 WorkBuddy 今日宣布，即日起， 认证奖励将从 1000 积分升级至 2000 积分 ，同时活动计划将持续至 2027 年 3 月 31 日，具体以活动页面为准。 首次领取限量 100 万份 ，先到先得。 IT之家注意到， 对于已经领过 1000 积分的老师 ，用原领取账号登录，进入活动页点击“立即领取”，可再领 1000 积分。不用重新认证，原积分用完或过期了也能补领。 补领不占名额 。 相关阅读： 《 ",
-     "source": "IT之家",
-     "zh": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分"
-    },
-    {
      "title": "算力签在纸上，四道门砍掉八成",
      "link": "https://www.huxiu.com/article/4913138.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 17:03:43 +0800",
@@ -1893,7 +1885,7 @@ window.INDUSTRY_DATA = {
      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
      "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
      "pubDate": "Sun, 13 Dec 2026 08:54:24 +0000",
-     "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html Comments URL: https://news.ycombinator.com/item?id=50874099 Points: 8 # Comments: 0",
+     "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html Comments URL: https://news.ycombinator.com/item?id=50874099 Points: 10 # Comments: 0",
      "source": "Hacker News",
      "zh": "Tracing PostgreSQL Production Builds with eBPF and Dwarf"
     },
@@ -1912,14 +1904,6 @@ window.INDUSTRY_DATA = {
      "summary": "我们做中东独立站，阿联酋和沙特都跑，主推 200-400 迪拉姆的家居收纳，团队一共 3 个人：1 个投手、1 个客服兼订单跟进、我自己管供应链和财务。现在阿联酋站 COD 订单占到 62%，用的是本地一家派送商做末端，签收率只有 71%，拒收和二次派送的成本把毛利吃掉一大半。客服每天手动 WhatsApp 确认地址和派送时间，一天最多处理 80 单，起量后完全跟不上，周末积压的订单要到周二才能确认完。试过在下单页加确认弹窗、也试过派送前统一发模板消息，签收率只涨了 3 个点。卡在人力排期上：是先加一个阿语客服做分时段确认，还是把确认环节前置到投放落地页？想听听同样小团队做阿联酋 COD 的同",
      "source": "白鲸出海",
      "zh": "阿联酋独立站 COD 订单占比 6 成，3 人团队怎么排物流跟进节奏？"
-    },
-    {
-     "title": "宽松世代又如何",
-     "link": "https://www.huxiu.com/article/4913134.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 16:30:57 +0800",
-     "summary": "本文来自微信公众号： 刘知趣 ，作者：刘知趣 2002年4月，日本文部科学省在全国公立中小学全面推行「宽松教育」（Yutori Education）。这项改革将中小学必修课程内容减少约30%，全面实行双休制，淡化分数排名，试图把学生从应试的高压中解放出来，培养自主探索的「生存能力」。 第一批完整经历这场改革的年轻人，后来被称为是「宽松世代」（Yutori Generation）。2016年，同名日剧《宽松世代又如何》，讲述了这一代人长大后的真实处境：政策制定者原本想给他们一个自由、轻松的成长环境，但当这代人真正步入社会时，并没有迎来想象中的从容。 公立学校少教的内容，需要家庭自行掏钱去上私立学",
-     "source": "虎嗅",
-     "zh": "宽松世代又如何"
     },
     {
      "title": "B站被约谈：分发出去的东西，谁负责",
@@ -1989,7 +1973,7 @@ window.INDUSTRY_DATA = {
      "title": "Oxford Handbooks",
      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
      "pubDate": "Sun, 13 Dec 2026 06:54:47 +0000",
-     "summary": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk Comments URL: https://news.ycombinator.com/item?id=50873458 Points: 31 # Comments: 12",
+     "summary": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk Comments URL: https://news.ycombinator.com/item?id=50873458 Points: 33 # Comments: 12",
      "source": "Hacker News",
      "zh": "Oxford Handbooks"
     }

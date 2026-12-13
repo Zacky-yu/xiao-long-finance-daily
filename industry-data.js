@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 22:09:52",
+ "generated_at": "2026/12/13 22:29:44",
  "recent_days": 7,
  "industries": [
   {
@@ -1754,6 +1754,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "手握全球70%产量的非洲钴王，把自己玩死了",
+     "link": "https://www.huxiu.com/article/4913167.html?f=rss",
+     "pubDate": "Sun, 13 Dec 2026 22:10:57 +0800",
+     "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 如果有一个国家，手里攥着全人类某种战略资源70%的产量，会发生什么？ 绝大部分人会猜，它可以拿着这张牌卡全世界脖子，大家都得对它点头哈腰。再不济，也能让各国排着队过来被收割，人在家中坐，财源滚滚来，应该睡觉都能笑醒吧。 刚果（金）含泪表示： 01、非洲钴王，给世界断供 11月23日，刚果（金）发出一纸行政禁令，无限期暂停全国所有矿场的钴出口，即便是已经获批出口许可、但未能在12月之前完成离境发运的货物，也必须就地截停。 刚果（金），全称为刚果民主共和国，它是非洲面积第二大国家，也是全球最重要的战略矿产供应国之一。 由于刚果（金）占全球矿山钴",
+     "source": "虎嗅",
+     "zh": "手握全球70%产量的非洲钴王，把自己玩死了"
+    },
+    {
+     "title": "现代胜达中期改款官图公布：全新外观设计，现款 19.58 万元起",
+     "link": "https://www.ithome.com/1/041/249.htm",
+     "pubDate": "Sun, 13 Dec 2026 14:03:41 GMT",
+     "summary": "IT之家 12 月 13 日消息，12 月 9 日，现代汽车正式发布 The new SANTA FE（中期改款胜达）内外饰设计官图，新车为第五代胜达的部分变更车型。 官方介绍称，新车延续胜达标志性的方盒子轮廓，前脸采用受城市建筑照明启发的垂直 H-Edge Lighting，配合水平贯穿中央灯带与纤细大灯，黑色高光格栅与立体保险杠、护板共同强化 SUV 形象。 车身侧面保留直线比例与水平腰线，换装全新设计轮圈；尾部沿用同款 H 形灯组，垂直水平组合尾灯搭配中央灯带，尾门与保险杠按客户反馈做立体修整，保留宽大开口。 配色方面，普通版新增 Agave Green Metallic（龙舌兰绿金属漆",
+     "source": "IT之家",
+     "zh": "现代胜达中期改款官图公布：全新外观设计，现款 19.58 万元起"
+    },
+    {
      "title": "塔图姆拿下MVP，重新认识美国运动医学",
      "link": "https://www.huxiu.com/article/4913166.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 21:53:51 +0800",
@@ -1784,6 +1800,14 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 叁拾代 ，作者：叁拾代 观察室最初是综艺对网络reaction形式的借用，在国内，它还是制作方为招商、合规和调整节奏而制造的「第二现场」。近几年，它开始自己生产话题，观点、爆梗、以至于争议从观察室里传出来，观众对它的要求也从「解释」变成了「表态」。当观察室越来越成为综艺重要的组成部分，这间屋子里的人扮演的角色、被赋予的期待也随之变化。 访谈|王珊珊（北京） 何洁试图向观众们证明自己在节目中的话只是无心之举。不久前，她在接受一档播客采访时，公开回应了自己在《后会友期》观察室里「超女前三我都不爽」的言论，表示只是开玩笑，自己讲话太快了。 观众对综艺观察室的态度和要求的确变得更",
      "source": "虎嗅",
      "zh": "综艺观察室，怎么越来越像《新老娘舅》"
+    },
+    {
+     "title": "Ask HN: Best Podcasts of 2026?",
+     "link": "https://news.ycombinator.com/item?id=50876124",
+     "pubDate": "Sun, 13 Dec 2026 13:22:22 +0000",
+     "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 6 # Comments: 5",
+     "source": "Hacker News",
+     "zh": "问 HN：2026 年最佳播客？"
     },
     {
      "title": "可用于睡眠呼吸暂停预筛查，中国科学院开发出柔性呼吸监测平台",
@@ -1826,18 +1850,10 @@ window.INDUSTRY_DATA = {
      "zh": "OpenAI 发布扩展黎曼猜想证明"
     },
     {
-     "title": "出货量近乎腰斩，日本相机在中国市场 10 月同比暴跌 49%",
-     "link": "https://www.ithome.com/1/041/243.htm",
-     "pubDate": "Sun, 13 Dec 2026 12:53:41 GMT",
-     "summary": "IT之家 12 月 13 日消息，据日本相机影像器材工业协会（CIPA）公布的 2026 年 10 月统计，全球数码相机出货 78.09 万台，同比下降 23%；其中对华出货 13.81 万台， 同比下降 49% 。 IT之家从 CIPA 统计获悉，10 月日本本土数码相机出货 10.61 万台，同比增长 0.7%；固定镜头相机出货 26.31 万台，同比下降 8.7%；可换镜头相机出货 51.78 万台，同比下降 28.7%。 10 月全球数码相机出货金额约 783.45 亿日元 （IT之家注：现汇率约合 32.51 亿元人民币） ，为上年同月的 81.6%；当月生产 68.10 万台，为上",
-     "source": "IT之家",
-     "zh": "出货量近乎腰斩，日本相机在中国市场 10 月同比暴跌 49%"
-    },
-    {
      "title": "Apple's password reset is offline with error 503",
      "link": "https://iforgot.apple.com/",
      "pubDate": "Sun, 13 Dec 2026 12:37:27 +0000",
-     "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 11 # Comments: 1",
+     "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 28 # Comments: 6",
      "source": "Hacker News",
      "zh": "苹果密码重置离线，错误503"
     },
@@ -1864,14 +1880,6 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 真格基金 ，编辑：Cindy，作者：与你同在的 12月，我们来到《北大AI创业与投资课》。真格基金联合创始人王强、北京国际数学研究中心教授袁新意、真格基金管理合伙人刘元、AI创投课发起人刘勇与北大同学们展开交流，探讨AI时代年轻人的学习、工作与独立思考。 今年是数学备受关注的一年。从北大数院到菲奖得主，到34岁的Anthropic数学家Levent Alpöge宣布他和Claude合作证明了困扰数学界167年的黎曼猜想，我们都好奇，AI能替代什么，又有什么是它无法替代的？ 王老师和袁教授从科学研究聊起，聊到人「智」的诞生，聊到人天生的好奇心，聊到人的理性与感性，也花了很长",
      "source": "虎嗅",
      "zh": "王强对话袁新意：当理性不再稀缺"
-    },
-    {
-     "title": "特斯拉：与SpaceX“联姻” 告吹，单飞身价还不便宜？",
-     "link": "https://www.huxiu.com/article/4913160.html?f=rss",
-     "pubDate": "Sun, 13 Dec 2026 20:06:49 +0800",
-     "summary": "本文来自微信公众号： 海豚研究 ，作者：海豚君，原文标题：《特斯拉：与 SpaceX“联姻” 告吹，单飞身价还不便宜？》 美东时间12月7日，特斯拉与SpaceX宣布终止合并讨论。双方未能就估值等条款达成一致，独立特别委员会随之解散，顾问聘用也一并终止。 当天，特斯拉下跌10.4%至368.12美元，市值约1.45万亿美元，收盘价跌破10月20日的373.71美元。SpaceX下跌2.9%，同期纳指100 ETF（QQQ）下跌1.6%。 海豚君的判断是：特斯拉失去了短期催化，但大跌之后估值仍不便宜；SpaceX避免了合并带来的股权稀释，但本身估值不低。 本文重点看三件事： 1）合并为什么失败？",
-     "source": "虎嗅",
-     "zh": "特斯拉：与SpaceX“联姻” 告吹，单飞身价还不便宜？"
     },
     {
      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
@@ -1909,7 +1917,7 @@ window.INDUSTRY_DATA = {
      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
      "pubDate": "Sun, 13 Dec 2026 11:30:43 +0000",
-     "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 48 # Comments: 26",
+     "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 56 # Comments: 30",
      "source": "Hacker News",
      "zh": "工程面料在极热条件下可使皮肤降温高达 12°C"
     },
@@ -1933,7 +1941,7 @@ window.INDUSTRY_DATA = {
      "title": "Disappearing White Christmas",
      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
      "pubDate": "Sun, 13 Dec 2026 10:33:27 +0000",
-     "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 101 # Comments: 60",
+     "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 126 # Comments: 68",
      "source": "Hacker News",
      "zh": "消失的白色圣诞节"
     },
@@ -1984,14 +1992,6 @@ window.INDUSTRY_DATA = {
      "summary": "读懂中央经济工作会议|中财大副校长李涛：稳楼市股市，重在建长效机制",
      "source": "钛媒体",
      "zh": "读懂中央经济工作会议|中财大副校长李涛：稳楼市股市，重在建长效机制"
-    },
-    {
-     "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-     "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-     "pubDate": "Sun, 13 Dec 2026 08:54:24 +0000",
-     "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html Comments URL: https://news.ycombinator.com/item?id=50874099 Points: 30 # Comments: 0",
-     "source": "Hacker News",
-     "zh": "使用 eBPF 和 Dwarf 跟踪 PostgreSQL 生产构建"
     }
    ]
   },
@@ -2001,6 +2001,14 @@ window.INDUSTRY_DATA = {
    "accent": "#a855f7",
    "total": 7,
    "items": [
+    {
+     "title": "Don't throw away your old Fire TV stick — use it for travel instead",
+     "link": "https://www.engadget.com/2338773/dont-throw-away-old-fire-tv-stick-use-for-travel/",
+     "pubDate": "Sun, 13 Dec 2026 14:15:00 +0000",
+     "summary": "Don't sit around watching basic cable on your next trip.",
+     "source": "Engadget",
+     "zh": "不要扔掉旧的 Fire TV 棒——用它来旅行"
+    },
     {
      "title": "How to clear your browser cache and cookies for just one website",
      "link": "https://www.engadget.com/2338769/how-to-clear-browser-cache-cookie-for-one-website/",
@@ -2130,14 +2138,6 @@ window.INDUSTRY_DATA = {
      "zh": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告"
     },
     {
-     "title": "When is buying a smartwatch with a data plan worth the extra cost?",
-     "link": "https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/",
-     "pubDate": "Sun, 13 Dec 2026 01:30:00 +0000",
-     "summary": "Before you add another monthly bill, see what a smartwatch can do on its own and which activities might make a data plan worth the extra money.",
-     "source": "Engadget",
-     "zh": "什么时候购买带有数据套餐的智能手表值得额外花费？"
-    },
-    {
      "title": "The Ultrahuman Ring Pro is 22% off with our special discount code",
      "link": "https://www.gsmarena.com/the_ultrahuman_ring_pro_is_22_off_with_our_special_discount_code-news-75873.php",
      "pubDate": "Sun, 13 Dec 2026 01:31:02 +0100",
@@ -2249,6 +2249,14 @@ window.INDUSTRY_DATA = {
    "accent": "#eab308",
    "total": 13,
    "items": [
+    {
+     "title": "Anthropic’s early investor calls for AI training pause as market pressures mount",
+     "link": "https://seekingalpha.com/news/4681922-anthropic-s-early-investor-calls-for-ai-training-pause-as-market-pressures-mount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+     "pubDate": "Sun, 13 Dec 2026 09:18:59 -0500",
+     "summary": "",
+     "source": "Seeking Alpha",
+     "zh": "Anthropic 的早期投资者呼吁随着市场压力的增加暂停人工智能培训"
+    },
     {
      "title": "Notable healthcare headlines for the week: J&J, Bristol Myers and Eli Lilly in focus",
      "link": "https://seekingalpha.com/news/4681874-notable-healthcare-headlines-for-the-week-j-and-j-bristol-myers-and-eli-lilly-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
@@ -2440,14 +2448,6 @@ window.INDUSTRY_DATA = {
      "summary": "证券日报网讯12月13日，钶锐锶发布公告称，公司将于2026年12月29日召开2026年第二次临时股东会。 （编辑 赵思卓）",
      "source": "经济观察网",
      "zh": "钶锐锶：公司将于2026年12月29日召开2026年第二次临时股东会"
-    },
-    {
-     "title": "Value stocks outperform growth by widest margin since 2000 - WSJ",
-     "link": "https://seekingalpha.com/news/4681919-value-stocks-outperform-growth-by-widest-margin-since-2000---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sun, 13 Dec 2026 07:25:01 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "价值股跑赢成长股，幅度为 2000 年以来最大 - 华尔街日报"
     },
     {
      "title": "下周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报",

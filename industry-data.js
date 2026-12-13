@@ -1,6 +1,6 @@
 // industry-data.js - auto-generated
 window.INDUSTRY_DATA = {
- "generated_at": "2026/12/13 09:39:44",
+ "generated_at": "2026/12/13 09:52:03",
  "recent_days": 7,
  "industries": [
   {
@@ -9,6 +9,14 @@ window.INDUSTRY_DATA = {
    "accent": "#ff5a1f",
    "total": 16,
    "items": [
+    {
+     "title": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验",
+     "link": "https://zhidx.com/p/619812.html",
+     "pubDate": "Sun, 13 Dec 2026 08:44:55 +0800",
+     "summary": "智东西 作者 | 许丽思 编辑 | 心缘 前脚刚发完GPT-6.3，OpenAI后脚又给数学界投下了一枚重磅炸弹，连夜挂出了12篇数学手稿，挑战多个超级难题！ 智东西12月13日报道，今早，OpenAI在GitHub上一次性公开了 12篇数学手稿及配套Lean形式化证明材料 ，声称其内部AI模型给出了扩展黎曼猜想（Extended Riemann Hypothesis）、abc猜想、Schanuel猜想等多项数学难题的证明。 此次OpenAI公开的12篇数学手稿，分属三个研究系列： 8篇聚焦 超越数理论， 涉及算术张量几何、Schanuel猜想及其p进版本、奇数ζ值的代数独立性、Mumford",
+     "source": "智东西",
+     "zh": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验"
+    },
     {
      "title": "Google may have paused its work with data labeling startup Mercor",
      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -240,14 +248,6 @@ window.INDUSTRY_DATA = {
      "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Acti",
      "source": "MarkTechPost",
      "zh": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding"
-    },
-    {
-     "title": "深耕生态 中兴通讯全智算场景适配RISC-V",
-     "link": "https://zhidx.com/p/619665.html",
-     "pubDate": "Fri, 11 Dec 2026 18:49:28 +0800",
-     "summary": "近日，2026 RISC-V产业发展大会于上海召开。随着RISC-V从端侧加速走向服务器与智算中心，开放架构对真实业务的承载能力、配套的生态建设，成为本届大会关注的重点。 在本届大会展台上，搭载珠峰200（ZF200）处理器的 行业首款RISC-V企业级智算服务器中兴R6910 G4 重磅亮相。产品面向企业级智算场景打造，主打旗舰算力、绿色可靠与更低TCO，可支撑训练、科学计算、图像与数据分析等高性能负载，标志着RISC-V正从“能用”迈向“好用”。 在开幕式圆桌对话环节，与会嘉宾围绕RISC-V在高性能AI领域的发展现状及生态建设等议题展开探讨。中兴通讯副总裁唐雄表示：RISC-V的瓶颈不在",
-     "source": "智东西",
-     "zh": "深耕生态 中兴通讯全智算场景适配RISC-V"
     }
    ]
   },
@@ -257,6 +257,14 @@ window.INDUSTRY_DATA = {
    "accent": "#22d3ee",
    "total": 9,
    "items": [
+    {
+     "title": "Is the US Running Out of People to Build Datacenters?",
+     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+     "pubDate": "Sat, 12 Dec 2026 08:22:29 GMT",
+     "summary": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
+     "source": "SemiAnalysis",
+     "zh": "Is the US Running Out of People to Build Datacenters?"
+    },
     {
      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
      "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
@@ -488,14 +496,6 @@ window.INDUSTRY_DATA = {
      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor Engineering .",
      "source": "Semiconductor Engineering",
      "zh": "The Future Of Memory: Where HBM Goes Next"
-    },
-    {
-     "title": "Closing The Silicon Photonics Verification Gap",
-     "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
-     "pubDate": "Thu, 10 Dec 2026 08:06:36 +0000",
-     "summary": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The post Closing The Silicon Photonics Verification Gap appeared first on Semiconductor Engineering .",
-     "source": "Semiconductor Engineering",
-     "zh": "Closing The Silicon Photonics Verification Gap"
     }
    ]
   },
@@ -1394,14 +1394,6 @@ window.INDUSTRY_DATA = {
      "zh": "Falling Object with Air Resistance"
     },
     {
-     "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-     "link": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-     "pubDate": "Fri, 11 Dec 2026 13:32:43 +0000",
-     "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities"
-    },
-    {
      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
      "pubDate": "Fri, 11 Dec 2026 13:27:41 +0000",
@@ -1432,14 +1424,6 @@ window.INDUSTRY_DATA = {
      "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
      "source": "Spaceflight Now",
      "zh": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket"
-    },
-    {
-     "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-     "link": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-     "pubDate": "Fri, 11 Dec 2026 01:46:57 +0000",
-     "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal"
     },
     {
      "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -1514,20 +1498,28 @@ window.INDUSTRY_DATA = {
      "zh": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale"
     },
     {
-     "title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
-     "link": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
-     "pubDate": "Tue, 08 Dec 2026 22:30:22 +0000",
-     "summary": "NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the… The post Aitech and APL join SR-1 Freedom ahead of NASA update appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Aitech and APL join SR-1 Freedom ahead of NASA update"
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "pubDate": "Tue, 08 Dec 2026 16:09:19 +0000",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, S",
+     "source": "SpaceNews",
+     "zh": "Craft Prospect builds the foundations of Smart, Secure, Space"
     },
     {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "link": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "pubDate": "Tue, 08 Dec 2026 19:55:38 +0000",
-     "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-     "source": "NASASpaceflight",
-     "zh": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled"
+     "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+     "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+     "pubDate": "Mon, 07 Dec 2026 22:45:02 +0000",
+     "summary": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the",
+     "source": "Spaceflight Now",
+     "zh": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos"
+    },
+    {
+     "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "pubDate": "Mon, 07 Dec 2026 15:08:07 +0000",
+     "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+     "source": "Spaceflight Now",
+     "zh": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat"
     }
    ]
   },
@@ -1754,6 +1746,22 @@ window.INDUSTRY_DATA = {
    "total": 18,
    "items": [
     {
+     "title": "明基“MA320UG”31.5 英寸镜面显示器发售：专为 Mac 影像创作者打造，4K 120Hz + 双雷电 4，6499 元",
+     "link": "https://www.ithome.com/1/041/094.htm",
+     "pubDate": "Sun, 13 Dec 2026 01:40:12 GMT",
+     "summary": "IT之家 12 月 13 日消息，明基 BenQ 旗下专为 Mac 影像创作者打造的显示器产品“MA320UG”现已在京东开启首销，该机采用 Nano Gloss Panel 镜面面板，主打 4K 120Hz，定价为 6999 元， 首发价 6499 元 。 京东 明基（BenQ）MA320UG 显示器 券后 6499 元 领 500 元券 该机配备一块 31.5 英寸 3840×2160 分辨率 120Hz 刷新率 IPS + LED，提供 5ms 响应时间，450nits 亮度、2000:1 原生对比度，拥有 VESA DisplayHDR 400 认证，覆盖 &nbsp;99% sRGB",
+     "source": "IT之家",
+     "zh": "明基“MA320UG”31.5 英寸镜面显示器发售：专为 Mac 影像创作者打造，4K 120Hz + 双雷电 4，6499 元"
+    },
+    {
+     "title": "马斯克驳斥特斯拉与 SpaceX 合并谈判溢价传闻：假新闻",
+     "link": "https://www.ithome.com/1/041/093.htm",
+     "pubDate": "Sun, 13 Dec 2026 01:34:06 GMT",
+     "summary": "IT之家 12 月 13 日消息，埃隆 · 马斯克当地时间 12 月 11 日在 X 平台上发文辟谣，驳斥了有关特斯拉与 SpaceX 合并案（现已终止）的传言。这位首席执行官言简意赅地表示，声称他更直接地参与了谈判的报道纯属“假新闻（Fake news）”。 这一回应针对的是查尔斯 · 加斯帕里诺（Charles Gasparino）当天早些时候发表的一篇专栏文章。文章称，一位共同大股东透露，在失败的合并谈判中，马斯克曾试图为特斯拉股东争取高额溢价，并要求 SpaceX 降价。 文章引用了一个“内部预期数字（whisper number）”，即 15% 的溢价，并暗示 SpaceX 特别委员",
+     "source": "IT之家",
+     "zh": "马斯克驳斥特斯拉与 SpaceX 合并谈判溢价传闻：假新闻"
+    },
+    {
      "title": "认知债务与认知外包：守住判断权，对抗AI时代的伪共识",
      "link": "https://www.huxiu.com/article/4913072.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 09:32:22 +0800",
@@ -1776,6 +1784,22 @@ window.INDUSTRY_DATA = {
      "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 一名网约车司机发现派单突然减少，一名外卖骑手的账号因“异常行为”被限制，一名自由职业者的服务排名在没有通知的情况下下降。面对询问，平台往往只能给出一个笼统答案：这是系统根据综合数据作出的判断。 劳动者希望知道原因，平台则强调算法复杂、涉及商业秘密，公开规则还可能被人利用。双方最后常把解决方案归结为一句话：提高算法透明度。 但如果平台真的公开全部源代码，一名骑手就能理解自己为什么被处罚吗？一个普通劳动者有能力审查不断更新的模型、参数、数据管道和实时调度系统吗？ 答案显然是否定的。算法治理真正需要的，不是让每个人看见所有代码，而是让受影响的人知道哪些数",
      "source": "虎嗅",
      "zh": "算法透明，不是把源代码公开"
+    },
+    {
+     "title": "荣耀 X10 Note“阔直板”平板上架京东：7.5 英寸屏、三色可选，预计 12 月 30 日发布",
+     "link": "https://www.ithome.com/1/041/092.htm",
+     "pubDate": "Sun, 13 Dec 2026 01:18:37 GMT",
+     "summary": "IT之家 12 月 13 日消息，荣耀京东自营旗舰店显示，荣耀 X10 Note“阔直板”平板已上架，等待 12 月 30 日“开抢”。另外，商品详情页显示， 新机配备 7.5 英寸屏幕，提供曜石黑、月影白和鸿福红三款配色 。 IT之家附荣耀 X10 Note 官图如下： 曜石黑 月影白 鸿福红 据IT之家此前报道，博主 @体验more 透露， 称荣耀 X10 Note 搭载了 7.45± 英寸 1080P LCD 屏 ，摄像头 50MP，可插卡，将于 12 月中下旬发布，属于“能当手机用的入门级平板”。 博主 @数码闲聊站 也在 12 月 5 日曝光了荣耀 X10 Note 部分规格 。该机",
+     "source": "IT之家",
+     "zh": "荣耀 X10 Note“阔直板”平板上架京东：7.5 英寸屏、三色可选，预计 12 月 30 日发布"
+    },
+    {
+     "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元",
+     "link": "https://www.ithome.com/1/041/091.htm",
+     "pubDate": "Sun, 13 Dec 2026 01:15:37 GMT",
+     "summary": "IT之家 12 月 13 日消息，据 CNBC 报道，当地时间周四发布的一份新报告指出，由于人工智能（AI）导致应届大学毕业生的白领就业机会减少，这可能给美国经济带来数十亿美元的损失，并导致劳动力市场其他领域的萎缩。 经济分析公司 Implan 表示，刚获得学位的毕业生正面临更严峻的就业市场，这将导致他们的收入降低、消费能力减弱。Implan 估计，由于这些流失的就业岗位，美国国内生产总值（GDP）每年可能损失约 110 亿美元 （IT之家注：现汇率约合 736.52 亿元人民币） 。 “这令人担忧。我认为经济正在经历结构性变革，”进行这项分析的 Implan 经济学家纳黛杰 · 恩戈姆西（N",
+     "source": "IT之家",
+     "zh": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元"
     },
     {
      "title": "房地产何以乘杠杆而上，股票市场何以久经沉浮？",
@@ -1826,44 +1850,12 @@ window.INDUSTRY_DATA = {
      "zh": "传音应用商店在尼日利亚的审核排期到底有多久？"
     },
     {
-     "title": "自动“喜加一”：开发者推出 Free Game Claimer 浏览器扩展，可自动领取各大平台限免游戏",
-     "link": "https://www.ithome.com/1/041/087.htm",
-     "pubDate": "Sun, 13 Dec 2026 00:54:36 GMT",
-     "summary": "IT之家 12 月 13 日消息，据外媒 VideoCardz 报道称，一位 GitHub 用户 spin311 开发了一款自动化浏览器扩展程序 Free Game Claimer，可以自动领取各大平台免费“喜加一”游戏，支持 Chrome 及 &nbsp;Firefox &nbsp;使用。 据报道，目前这款扩展支持 Steam、Epic 游戏商城、GOG、IndieGala 和 Prime Gaming 五大游戏平台。用户需要先登录对应平台，但扩展程序会直接调用浏览器中保存的登录会话，因此不会要求用户额外提供账户密码。 在完成平台登录后，Free Game Claimer 便可以按照设定的时",
-     "source": "IT之家",
-     "zh": "自动“喜加一”：开发者推出 Free Game Claimer 浏览器扩展，可自动领取各大平台限免游戏"
-    },
-    {
-     "title": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代",
-     "link": "https://www.ithome.com/1/041/086.htm",
-     "pubDate": "Sun, 13 Dec 2026 00:44:10 GMT",
-     "summary": "IT之家 12 月 13 日消息，华为“心声社区”日前发布华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国人工智能战略落地。但面对未来技术发展和地缘政治的不确定性，若要实现共同的战略目标，我们还要面对三个关键挑战： 第一是供应资源挑战。 AI 需求大爆发，关键物料的用量倍速甚至几倍速增长，全球供应资源准备不足，物料、先进制程、底层装备等持续紧张，同时地缘政治和竞争还在不断加剧资源争夺，大家一定要有底线思维， 提前做好产能准备和国产化替代 ，尤其是供应关键要素的持续、规模化供应能力和国产化替代，体系化构建端到端的产业链管理能力。供应未来将是我们的",
-     "source": "IT之家",
-     "zh": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代"
-    },
-    {
-     "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见",
-     "link": "https://www.ithome.com/1/041/085.htm",
-     "pubDate": "Sun, 13 Dec 2026 00:42:07 GMT",
-     "summary": "IT之家 12 月 13 日消息，据外媒 The Decoder 报道，英国人工智能安全研究所（AISI）近日发布首批《前沿 AI 模型安全开发技术指南》，旨在为开发能力最强的 AI 系统制定更完善的安全规范。 IT之家注意到，此次公布的《技术指南》目前处于征求意见阶段，相应《指南》主要涉及“高风险 AI 内部应用监控”、“自动化 AI 研究透明度”，以及“重大项目关键阶段前的风险记录”三大领域，针对“如何监控前沿 AI 系统的高风险内部使用场景”、“如何提高自动化 AI 研发过程的透明度”，以及“如何在项目进入关键阶段前记录和评估潜在风险”提出了一系列建议。 英国人工智能安全研究所指出，AI",
-     "source": "IT之家",
-     "zh": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见"
-    },
-    {
      "title": "解读Agent 时代AI 应用的商业模式与创业机会",
      "link": "https://www.huxiu.com/article/4913062.html?f=rss",
      "pubDate": "Sun, 13 Dec 2026 08:39:20 +0800",
      "summary": "本文来自微信公众号： 出海同学会 ，作者：出海同学会，原文标题：《干货｜ 解读Agent 时代 AI 应用的商业模式与创业机会》 在上篇，我们讨论了DevDay之后模型公司与应用开发者的关系，以及应用如何在Agent生态中保留独立价值。 本篇聚焦三个问题：中国创业团队在AI出海中还有哪些优势？平台能力不断扩张，创业公司的机会在哪里？大模型创造的价值，最终会沉淀在哪些公司？ 当模型平台开始掌握用户入口、Token消费与应用分发，AI产业的分工也在发生变化。模型能力之外，硬件供应链、垂直服务和线下资源的组织能力，可能成为创业公司获得独立商业价值的重要基础。 [一页精华]. [本期课代表]. SEA",
      "source": "虎嗅",
      "zh": "解读Agent 时代AI 应用的商业模式与创业机会"
-    },
-    {
-     "title": "小米 AI 音箱、智能家庭面板、Xiaomi Sound Move 等停止更新维护",
-     "link": "https://www.ithome.com/1/041/083.htm",
-     "pubDate": "Sun, 13 Dec 2026 00:37:41 GMT",
-     "summary": "IT之家 12 月 13 日消息，小米官网安全中心现更新智能硬件产品终止软件支持产品列表。IT之家注意到，物联网产品板块显示，多款智能音箱停止更新维护，具体如下： 小爱音箱 mini 小米小爱音箱 Play (LX05) Redmi 小爱音箱 Play 小米小爱音箱万能遥控版 小米小爱音箱 HD 小米 AI 音箱 小米小爱音箱 Pro（LX06） 小米 AI 音箱（第二代） 小爱触屏音箱 小爱音箱 小米智能家庭面板 Redmi 小爱触屏音箱 8 小爱触屏音箱 Pro 8 Xiaomi Sound 小爱音箱 Art Redmi 小爱触屏音箱 Pro 8 英寸 小爱音箱 Art 电池版 Xiaom",
-     "source": "IT之家",
-     "zh": "小米 AI 音箱、智能家庭面板、Xiaomi Sound Move 等停止更新维护"
     },
     {
      "title": "Installing PWA just became way easier",
@@ -2250,6 +2242,46 @@ window.INDUSTRY_DATA = {
    "total": 13,
    "items": [
     {
+     "title": "百时美施贵宝公布赞赋联合方案III期数据：RRMM患者中位PFS延长至两倍以上",
+     "link": "https://finance.eastmoney.com/news/11228,202612133954280181.html",
+     "pubDate": "Sun, 13 Dec 2026 09:39:19 +0800",
+     "summary": "当地时间12月12日， 百时美施贵宝 首次公布了关键III期EXCALIBER-RRMM研究（NCT04975997）双主要终点之一无进展生存期（PFS）的预设中期分析结果。该研究评估了赞赋?（iberdomide）联合达雷妥尤单抗和地塞米松（IberDd）对比达雷妥尤单抗联合硼替佐米及地塞米松（DVd）在复发或难治性多发性骨髓瘤（RRMM）患者中的疗效与安全性。EXCALIBER-RRMM中，赞赋联合达雷妥尤单抗和地塞米松对比达雷妥尤单抗联合硼替佐米和地塞米松，可使无进展生存期延长至两倍以上（42.1个月 vs. 19.7个月）。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "百时美施贵宝公布赞赋联合方案III期数据：RRMM患者中位PFS延长至两倍以上"
+    },
+    {
+     "title": "主动ETF总规模降至217.73亿元，部分首发资金“不亏即退出”？| 主动ETF周报",
+     "link": "https://stock.eastmoney.com/news/11215,202612133954280059.html",
+     "pubDate": "Sun, 13 Dec 2026 09:37:42 +0800",
+     "summary": "本周（12月7日~12月13日），A股震荡分化，沪指收红，其他主要指数多数调整。在此背景下，18只主动ETF多数出现净值回升，10只产品（上周4只）净值保持在1元面值上方。 资金流向方面，本周18只产品中仅摩根 大盘成长 主动ETF净流入0.18亿元，其余17只产品均出现不同程度净流出，其中净流出前4的产品单位净值均在1元上方，显现出部分首发资金“不亏即退出”的迹象。由此，主动ETF总规模进一步缩水至 217.73亿元 ，本周缩水额达16.12亿元。 部分首发资金“不亏即退出”？ 主动ETF总规模降至217.73亿元 市场表现方面，本周18只主动ETF随大盘先扬后抑，当周14只产品上涨，3只下",
+     "source": "东方财富股票",
+     "zh": "主动ETF总规模降至217.73亿元，部分首发资金“不亏即退出”？| 主动ETF周报"
+    },
+    {
+     "title": "周末利好频出，下周一、周二大事落地！A股怎么走？机构建议关注这些方向",
+     "link": "https://finance.eastmoney.com/news/11215,202612133954280237.html",
+     "pubDate": "Sun, 13 Dec 2026 09:36:00 +0800",
+     "summary": "本文分为两大部分： 行情复盘与展望，周末及下周消息面梳理。 刚过去的交易周（12月7日至12月11日），A股市场 先扬后抑 ，周四放量分歧，周五有所修复。以万得全A为例，日线或周线上都有较明显的“反弹后震荡”痕迹，虽说接下来“可上可下”，但悲观情绪较11月27日前明显缓和。 本周具体行情，我们继续结合下方图表回顾。 再分享几则机构观点。 方正证券 指出，本周市场在较为密集的宏观事件作用下，保持了较好的韧性，平稳渡过了输入性风险的考验。其认为， 跨年行情仍有可观的上涨空间 ，在流动性和风险偏好改善的驱动下，中小成长风格修复更为明确。 具体来看，本周经济工作会议整体定调以稳为主，接下来将进入部委层",
+     "source": "东方财富股票",
+     "zh": "周末利好频出，下周一、周二大事落地！A股怎么走？机构建议关注这些方向"
+    },
+    {
+     "title": "泡泡玛特美国首家全球旗舰店将于12月18日开业",
+     "link": "https://finance.eastmoney.com/news/11362,202612133954279937.html",
+     "pubDate": "Sun, 13 Dec 2026 09:32:55 +0800",
+     "summary": "12月12日， 泡泡玛特 宣布，将于纽约第五大道开设其在美国的首家全球旗舰店。该旗舰店位于第五大道680号，将于美国东部时间12月18日上午10点正式开业。 （文章来源：界面新闻）",
+     "source": "东方财富股票",
+     "zh": "泡泡玛特美国首家全球旗舰店将于12月18日开业"
+    },
+    {
+     "title": "奥迪A6L低至26万，换代后月销不到5000辆",
+     "link": "https://finance.eastmoney.com/news/11262,202612133954279885.html",
+     "pubDate": "Sun, 13 Dec 2026 09:29:00 +0800",
+     "summary": "曾经动辄四五十万元的 豪华 行政级轿车奥迪A6L，如今正经历 量价双跌 。 蓝鲸记者注意到，目前经销商端A6L 最低26万元起 。懂车帝显示，2026款奥迪A6L 40 TFSI 豪华 动感型补贴后26.71万元起， 汽车之家 同一车型报价26.96万元起，置换价格低至25.66万元。 该车型指导价为42.79万元，较指导价优惠约16万元。 对此，蓝鲸记者致电多家奥迪经销商核实。销售人员表示，上述26万元起的车型为第八代（C8）A6L 豪华 动感型，此前终端优惠后售价一度低至26万元，目前该车型已售罄停产，第八代A6L中，45 TFSI臻选动感型仍在售，裸车价27万元，落地价不到30万元。 今",
+     "source": "东方财富股票",
+     "zh": "奥迪A6L低至26万，换代后月销不到5000辆"
+    },
+    {
      "title": "比尔·盖茨，发出警告",
      "link": "https://finance.eastmoney.com/news/1360,202612133954278431.html",
      "pubDate": "Sun, 13 Dec 2026 09:21:38 +0800",
@@ -2258,28 +2290,20 @@ window.INDUSTRY_DATA = {
      "zh": "比尔·盖茨，发出警告"
     },
     {
-     "title": "“行政标杆”奥迪A6L低至26万，换代后月销不到5000辆",
+     "title": "“行政标杆”奥迪A6L低至26万 换代后月销不到5000辆",
      "link": "https://finance.eastmoney.com/news/1348,202612133954278553.html",
      "pubDate": "Sun, 13 Dec 2026 09:20:00 +0800",
-     "summary": "蓝鲸新闻12月13日讯（记者陆鹏鹏） 曾经动辄四五十万元的 豪华 行政级轿车奥迪A6L，如今正经历 量价双跌 。 蓝鲸记者注意到，目前经销商端A6L 最低26万元起 。懂车帝显示，2026款奥迪A6L 40 TFSI 豪华 动感型补贴后26.71万元起， 汽车之家 同一车型报价26.96万元起，置换价格低至25.66万元。 该车型指导价为42.79万元，较指导价优惠约16万元。 对此，蓝鲸记者致电多家奥迪经销商核实。销售人员表示，上述26万元起的车型为第八代（C8）A6L 豪华 动感型，此前终端优惠后售价一度低至26万元，目前该车型已售罄停产，第八代A6L中，45 TFSI臻选动感型仍在售，裸",
-     "source": "东方财富股票",
-     "zh": "“行政标杆”奥迪A6L低至26万，换代后月销不到5000辆"
+     "summary": "曾经动辄四五十万元的 豪华 行政级轿车奥迪A6L，如今正经历 量价双跌 。 蓝鲸记者注意到，目前经销商端A6L 最低26万元起 。懂车帝显示，2026款奥迪A6L 40 TFSI 豪华 动感型补贴后26.71万元起， 汽车之家 同一车型报价26.96万元起，置换价格低至25.66万元。 该车型指导价为42.79万元，较指导价优惠约16万元。 对此，蓝鲸记者致电多家奥迪经销商核实。销售人员表示，上述26万元起的车型为第八代（C8）A6L 豪华 动感型，此前终端优惠后售价一度低至26万元，目前该车型已售罄停产，第八代A6L中，45 TFSI臻选动感型仍在售，裸车价27万元，落地价不到30万元。 今",
+     "source": "东方财富资讯",
+     "zh": "“行政标杆”奥迪A6L低至26万 换代后月销不到5000辆"
     },
     {
      "title": "上万股民踩雷！新老实控人双双被立案 去年狂涨16倍 如今年内跌超七成",
      "link": "https://finance.eastmoney.com/news/1345,202612133954277990.html",
      "pubDate": "Sun, 13 Dec 2026 09:18:34 +0800",
      "summary": "12月11日晚间， 天普股份 发布公告称，公司实际控制人、董事长杨龚轶凡，控股股东一致行动人中昊芯英（杭州）科技股份有限公司，原实际控制人尤建义，于当日收到证监会下发的《立案告知书》。因涉嫌信息披露违法违规，证监会决定对上述三方进行立案。 天普股份 称，公司将持续关注该事项的进展情况，并严格按照相关法律法规的规定和监管要求及时履行信息披露义务。敬请广大投资者理性投资，注意投资风险。 公开资料显示， 天普股份 的主营业务是 汽车 用高分子材料流体管路系统和密封系统零件及总成的研发、生产及销售。公司的主要产品是 汽车 用高分子流体管路系统、密封系统零件及总成。截至2026年9月末，天普股份股东户数",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "上万股民踩雷！新老实控人双双被立案 去年狂涨16倍 如今年内跌超七成"
-    },
-    {
-     "title": "中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态",
-     "link": "https://finance.eastmoney.com/news/11790,202612133954277771.html",
-     "pubDate": "Sun, 13 Dec 2026 09:15:23 +0800",
-     "summary": "未来三天（12月13日至15日），中东部仍有大范围雨雪冰冻天气，雪线将继续南压，可至湖南中部至贵州东部，局地降雪量同期罕见，具有一定极端性，公众需关注预警预报，外出注意交通安全。同时，大部地区气温持续走低，南北方气温将大面积创新低，河南、湖北、陕西气温将接近或跌破历史极值，需加强保暖措施。 （文章来源：财联社）",
-     "source": "东方财富股票",
-     "zh": "中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态"
     },
     {
      "title": "抢购罐头、取消航班：美国消费者开始为“科技飓风”做准备",
@@ -2290,19 +2314,11 @@ window.INDUSTRY_DATA = {
      "zh": "抢购罐头、取消航班：美国消费者开始为“科技飓风”做准备"
     },
     {
-     "title": "受降雪大雾影响 河南境内多条高速公路临时管控",
-     "link": "https://finance.eastmoney.com/news/11790,202612133954277673.html",
-     "pubDate": "Sun, 13 Dec 2026 09:12:32 +0800",
-     "summary": "据河南省 高速公路 路警联合指挥中心，受降雪和大雾天气影响，河南境内多条 高速公路 路面因道路湿滑、能见度下降，不具备安全通行条件，为此，交管部门实施临时交通管制。 截至今天7时15分： 因降雪，禁止所有车辆上站的路段有： 京港澳高速：西平站—明港站； 二广高速：济源北站—下汤西站； 盐洛高速：吕店大谷关站—宣化站； 宁洛高速：叶县北站—温泉站； 大广高速：滑县站—慈周寨站、平舆杨埠站—正阳岳城站； 许广高速：平顶山站—泌阳东站； 沪陕高速：泌阳站； 淮内高速：明港 机场 南站—正阳南站； 商南高速：小岳寺站—杨庄站； 许信高速：西平西站—薄山湖站； 菏宝高速：邵原站—济源南站； 呼北高速：灵",
-     "source": "东方财富股票",
-     "zh": "受降雪大雾影响 河南境内多条高速公路临时管控"
-    },
-    {
      "title": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相",
      "link": "https://stock.eastmoney.com/news/11134,202612133954278020.html",
      "pubDate": "Sun, 13 Dec 2026 09:08:05 +0800",
      "summary": "迎来60周年的国际消费类 电子 产品展览会（CES）正在完成一次清晰的路线切换。 近日，美国消费技术协会（CTA）召开发布会，披露CES 2027整体规划。本届展会定于明年1月6日至9日在拉斯维加斯举办。这场长期以消费家电、终端产品见长的科技大展，将把 物理AI 、人形 机器人 落地应用设为核心主线 ，AI基础设施、 机器人 产业链B2B展区规模显著扩容，标志着具身智能从概念演示加速走向产业落地验证。 据悉，此次整体展览面积将从 24.2万平方米扩大至26.7万平方米 ，增幅为10.4%，预计吸引全球至少4100家企业参展。 机器人 产业企业的展览空间将大幅扩大，CTA将在主展馆拉斯维加斯会展",
-     "source": "东方财富股票",
+     "source": "东方财富资讯",
      "zh": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相"
     },
     {
@@ -2312,6 +2328,14 @@ window.INDUSTRY_DATA = {
      "summary": "家长要做的，不是让孩子承担 “不该承担的责任”，而是帮他们分清 “什么是你的错，什么不是你的错”，让孩子知道 “你不用为所有事负责”。",
      "source": "经济观察网",
      "zh": "孩子爱说这4句话，说明他骨子里很自卑，家长要多留意"
+    },
+    {
+     "title": "【金融头条】比特币信任重估",
+     "link": "http://www.eeo.com.cn/2026/1213/1123862.shtml",
+     "pubDate": "Sun, 13 Dec 2026 08:57:00 +0800",
+     "summary": "本轮暴跌的本质，并非“比特币归零”式的价值否定，而是数字资产的底层信任逻辑被重估。",
+     "source": "经济观察网",
+     "zh": "【金融头条】比特币信任重估"
     },
     {
      "title": "机器人产业链重回焦点！双环传动获机构高度关注",
@@ -2344,22 +2368,6 @@ window.INDUSTRY_DATA = {
      "summary": "Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success",
      "source": "Financial Times",
      "zh": "Vance declares end of globalism as he hones populist pitch"
-    },
-    {
-     "title": "五家交易所“加时”！这是机遇还是风险？小心掉入“市场先生”的陷阱",
-     "link": "https://fund.eastmoney.com/news/11383,202612133954271140.html",
-     "pubDate": "Sun, 13 Dec 2026 07:17:00 +0800",
-     "summary": "美国 纳斯达克 等5家交易所近期正式启动 每周5天、每天23小时交易制度 。 23小时交易制度，听起来很美，但也有可能成为一种 反向的力量 。在实行T+0和无涨跌幅限制的美股和港股，散户交易量已从多年前占绝大多数份额掉落至目前仅占20%以下。在交易极为便利的情况下，投资者如果无法克服交易的冲动， 很容易演变成一种自我伤害 。 人们容易对短期信息反应过度， 交易过于便利容易诱发鲁莽行事 ，是投资者无法承受之重。对于整个社会来说，最近几十年的经济震荡均以资产泡沫的破裂为开端，脱实向虚往往引发经济危机。普通人的一生太短，不足以从自身经历中真正领会投机的杀伤力，管理层一定不能从制度上为助长太多投机提供",
-     "source": "东方财富资讯",
-     "zh": "五家交易所“加时”！这是机遇还是风险？小心掉入“市场先生”的陷阱"
-    },
-    {
-     "title": "“火锅在家吃”带来行业新课题",
-     "link": "http://www.eeo.com.cn/2026/1213/1123772.shtml",
-     "pubDate": "Sun, 13 Dec 2026 07:13:13 +0800",
-     "summary": "数据来源 京东消费及产业发展研究院 寒风一起，火锅便成了中国人餐桌上的“顶流”。从川渝的麻辣红汤到潮汕的鲜切牛肉，从老北京的铜锅涮肉...",
-     "source": "经济观察网",
-     "zh": "“火锅在家吃”带来行业新课题"
     },
     {
      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -2472,22 +2480,6 @@ window.INDUSTRY_DATA = {
      "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
      "source": "CNBC",
      "zh": "&apos;Not crawl under your desk&apos; situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb"
-    },
-    {
-     "title": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers",
-     "link": "https://seekingalpha.com/news/4681912-ryanair-wizz-air-jet2-report-data-breaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 12:29:12 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers"
-    },
-    {
-     "title": "Microsoft 365 outage hits desktop clients, company says",
-     "link": "https://seekingalpha.com/news/4681911-microsoft-365-outage-hits-desktop-clients?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-     "pubDate": "Sat, 12 Dec 2026 12:01:42 -0500",
-     "summary": "",
-     "source": "Seeking Alpha",
-     "zh": "Microsoft 365 outage hits desktop clients, company says"
     }
    ]
   },
